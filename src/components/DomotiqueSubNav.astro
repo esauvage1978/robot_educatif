@@ -4,11 +4,12 @@ interface Props {
 }
 
 const { currentCategory = '' } = Astro.props;
+const currentPath = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
 
 const categories = [
 	{ label: '⚡ Configurateur projet', slug: 'configurateur', href: '/domotique/configurateur-projet-domotique/' },
-	{ label: 'Guide débuter', slug: 'guide-debuter', href: '/domotique/debuter-en-domotique-guide-complet/' },
-	{ label: 'Débuter', slug: 'debuter', href: '/domotique/rubrique/debuter/' },
+	{ label: 'Guide complet du débutant', slug: 'guide-debuter', href: '/domotique/debuter-en-domotique-guide-complet/', title: 'Le parcours pas à pas, du projet à la première automatisation' },
+	{ label: 'Premières questions', slug: 'debuter', href: '/domotique/rubrique/debuter/', title: 'Rubrique Débuter : par où commencer, quel protocole, quel système' },
 	{ label: 'Home Assistant', slug: 'home-assistant', href: '/domotique/rubrique/home-assistant/' },
 	{ label: 'Projets ESP32', slug: 'esp32', href: '/domotique/rubrique/esp32/' },
 	{ label: 'Guides d\'achat', slug: 'guides-achat', href: '/domotique/rubrique/guides-achat/' },
@@ -22,12 +23,22 @@ const categories = [
 			<a 
 				href={cat.href}
 				class:list={['subnav-item', { active: currentCategory === cat.slug }]}
+				aria-current={currentCategory === cat.slug ? (currentPath === cat.href ? 'page' : 'true') : undefined}
+				title={cat.title}
 			>
 				{cat.label}
 			</a>
 		))}
 	</div>
 </nav>
+
+<script>
+	// Sur mobile, l'onglet actif peut être hors champ : on fait défiler la barre (pas la page) jusqu'à lui.
+	document.querySelectorAll<HTMLElement>('.domotique-subnav .subnav-scroll').forEach((bar) => {
+		const active = bar.querySelector<HTMLElement>('.subnav-item.active');
+		if (active && bar.scrollWidth > bar.clientWidth) bar.scrollLeft = Math.max(0, active.getBoundingClientRect().left - bar.getBoundingClientRect().left + bar.scrollLeft - 16);
+	});
+</script>
 
 <style>
 	.domotique-subnav {
@@ -73,9 +84,10 @@ const categories = [
 	}
 	
 	.subnav-item.active {
-		color: var(--accent);
-		border-bottom-color: var(--accent);
-		font-weight: 600;
+		color: var(--re-teal-700, #115E59);
+		background: var(--re-teal-50, #F0FDFA);
+		border-bottom: 3px solid var(--re-teal, #0F766E);
+		font-weight: 700;
 	}
 	
 	@media (max-width: 768px) {

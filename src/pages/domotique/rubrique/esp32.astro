@@ -1,0 +1,463 @@
+---
+/**
+ * Rubrique ESP32 : page d'entrée vers les guides ESP32, ESPHome et Home Assistant.
+ * Remplace l'ancien esp32.md (même URL, même titre, même description).
+ */
+import DomotiqueRubriqueHub from '../../../layouts/DomotiqueRubriqueHub.astro';
+import StructuredDataFaq from '../../../components/StructuredDataFaq.astro';
+import { withBase } from '../../../lib/siteUrl';
+
+const title = 'Projets ESP32 avec ESPHome : cartes, capteurs, idées';
+const description =
+	"Projets ESP32 et ESPHome : quelle carte choisir (ESP32, S3, C3, C6, H2), un capteur de température, une porte de garage pilotée au smartphone et 10 idées de projets.";
+
+const L = {
+	carte: '/domotique/quelle-carte-esp32-choisir-domotique/',
+	capteur: '/domotique/esp32-esphome-capteur-temperature/',
+	garage: '/domotique/ouvrir-porte-garage-smartphone-esp32-esphome/',
+	idees: '/domotique/projets-esp32-domotique/',
+	kit: '/domotique/unboxing-kit-electrohobby-esp32/',
+};
+
+const img = (name: string) => ({
+	src: withBase(`/images/domotique/esp32-rubrique/vignette-${name}-800.webp`),
+	srcset: [400, 800, 1200].map((w) => `${withBase(`/images/domotique/esp32-rubrique/vignette-${name}-${w}.webp`)} ${w}w`).join(', '),
+});
+
+/** Cartes de la grille : niveaux repris des guides eux-mêmes, aucun budget ni durée ajouté. */
+const cards = [
+	{
+		key: 'carte',
+		type: 'Guide',
+		title: 'Quelle carte ESP32 choisir ?',
+		result: "Les cinq puces (ESP32, S3, C3, C6, H2) comparées d'après les fiches Espressif : Wi-Fi, Bluetooth, Thread, USB.",
+		level: 'Débutant',
+		action: 'Choisir une carte',
+		href: L.carte,
+		alt: 'Carte ESP32 DevKit WROOM-32 et ESP32-C3 Super Mini, photographiées à l’atelier',
+	},
+	{
+		key: 'temperature',
+		type: 'Tutoriel',
+		title: 'Premier capteur de température avec ESPHome',
+		result: 'Un capteur DHT22 ou BME280 sur un ESP32, visible dans Home Assistant, avec le fichier YAML et le dépannage.',
+		level: 'Débutant',
+		action: 'Créer mon capteur',
+		href: L.capteur,
+		featured: true,
+		alt: 'Carte ESP32 DevKit photographiée à l’atelier, à côté d’un pictogramme de thermomètre',
+	},
+	{
+		key: 'garage',
+		type: 'Tutoriel',
+		title: 'Piloter une porte de garage',
+		result: "Un relais sur l'entrée « bouton poussoir » de la motorisation et un contact reed pour savoir si la porte est ouverte.",
+		level: 'Intermédiaire',
+		note: 'La motorisation doit avoir une entrée bouton poussoir (voir sa notice).',
+		action: 'Voir le montage',
+		href: L.garage,
+		alt: 'Module relais et interrupteurs reed photographiés à l’atelier, pictogramme de garage',
+	},
+	{
+		key: 'idees',
+		type: 'Inspiration',
+		title: 'Idées de projets ESP32',
+		result: 'Des idées classées par besoin et par niveau : présence, fuite d’eau, météo, LED, compteur… chacune renvoie à sa fiche projet.',
+		level: 'Tous niveaux',
+		action: 'Voir les idées',
+		href: L.idees,
+		alt: 'Capteurs du kit reçu : lumière TEMT6000, niveau d’eau, micro INMP441 et ultrasons HC-SR04',
+	},
+	{
+		key: 'kit',
+		type: 'Unboxing',
+		title: 'Découvrir le kit ElectroHobby reçu',
+		result: 'L’inventaire du colis offert par ElectroHobby.es : utile pour voir le matériel, pas une étape obligatoire.',
+		optional: true,
+		action: 'Voir le contenu du kit',
+		href: L.kit,
+		alt: 'Colis ElectroHobby.es dans son papier bulle et contenu du colis ouvert',
+	},
+];
+
+const faqSchema = [
+	{
+		question: 'Par quelle carte ESP32 commencer ?',
+		answer:
+			'Une DevKit clairement identifiée (ESP32 classique ou ESP32-C6) est plus simple qu’une carte minuscule aux boutons cachés. Notre guide des cartes détaille les différences.',
+	},
+	{
+		question: 'Faut-il savoir souder pour un premier projet ?',
+		answer:
+			'Non, pour un capteur de température ou un premier nœud sur plaque d’essai. Les installations définitives se font ensuite avec des borniers ou des headers.',
+	},
+	{
+		question: 'ESPHome ou Tasmota ?',
+		answer:
+			'ESPHome s’intègre nativement à Home Assistant et correspond à nos tutoriels. Tasmota reste pertinent si vous êtes déjà entièrement sur MQTT.',
+	},
+	{
+		question: 'Peut-on l’utiliser en appartement locataire ?',
+		answer:
+			'Oui : les capteurs sur batterie et les nœuds alimentés en USB ne demandent pas de saignées. Privilégiez des relais sur prise si vous ne pouvez pas toucher l’installation fixe.',
+	},
+	{
+		question: 'Le premier flash se fait-il en USB ?',
+		answer:
+			'Oui. Ensuite, une fois l’appareil adopté, les mises à jour peuvent passer en OTA, sans câble.',
+	},
+];
+
+const next = [
+	{ href: '/domotique/rubrique/home-assistant/', label: 'Démarrer avec Home Assistant', hint: 'installer le serveur qui recevra vos capteurs' },
+	{ href: '/domotique/home-assistant-green-vs-raspberry-pi-5/', label: 'Home Assistant Green ou Raspberry Pi 5', hint: 'choisir le matériel du serveur' },
+	{ href: '/domotique/installer-esphome-home-assistant/', label: 'Installer ESPHome dans Home Assistant', hint: 'préparer l’outil qui crée le programme de la carte' },
+	{ href: '/domotique/flasher-code-esp32-esphome/', label: 'Flasher une carte ESP32 par USB', hint: 'la première installation sur la carte' },
+	{ href: '/domotique/bases-cablage-esp32-gpio/', label: 'Bases du câblage GPIO', hint: 'brancher un capteur sans abîmer la carte' },
+	{ href: '/domotique/mises-a-jour-ota-esphome/', label: 'Mises à jour sans fil (OTA)', hint: 'modifier la carte sans la débrancher' },
+	{ href: '/domotique/projets-esp32/', label: 'Toutes les fiches projets ESP32', hint: 'matériel, câblage et YAML projet par projet' },
+	{ href: '/domotique/debuter-domotique-par-ou-commencer/', label: 'Débuter en domotique', hint: 'si la maison connectée est nouvelle pour vous' },
+];
+---
+
+<DomotiqueRubriqueHub
+	title={title}
+	description={description}
+	pubDate={new Date('2026-10-23')}
+	updatedDate={new Date('2026-11-28T12:00:00+01:00')}
+	category="esp32"
+	breadcrumbLabel="Projets ESP32"
+	kicker="ESP32 · ESPHome · Home Assistant"
+	formHeading="Une question sur votre projet ESP32 ?"
+	formIntro="Un doute sur une carte, un branchement ou un fichier YAML ? Écrivez-nous, nous répondons par e-mail."
+>
+	<StructuredDataFaq items={faqSchema} />
+	<Fragment slot="intro">
+		<p class="rh-lead"><strong>Découvrez les cartes</strong> ESP32, <strong>créez un capteur</strong> et <strong>connectez un équipement</strong> de la maison, puis pilotez-le depuis Home Assistant grâce à ESPHome. <span class="e32-lead-more">Nos guides vont du choix de la carte au montage complet.</span></p>
+		<div class="rh-actions">
+			<a class="re-btn" href={withBase(L.capteur)}>Réaliser mon premier capteur</a>
+			<a class="re-btn re-btn--ghost" href={withBase(L.carte)}>Choisir ma carte ESP32</a>
+		</div>
+	</Fragment>
+
+	<figure slot="media" class="e32-hero-fig">
+		<div class="e32-hero-pair">
+			<a href={withBase(L.carte)} class="e32-hero-img">
+				<img
+					src={withBase('/images/domotique/esp32-rubrique/hero-esp32-devkit-480.webp')}
+					srcset={`${withBase('/images/domotique/esp32-rubrique/hero-esp32-devkit-480.webp')} 480w, ${withBase('/images/domotique/esp32-rubrique/hero-esp32-devkit-720.webp')} 720w`}
+					sizes="(min-width: 900px) 260px, 46vw"
+					width="480"
+					height="360"
+					alt="Carte ESP32 DevKit WROOM-32 à connecteur USB-C, photographiée à l’atelier"
+					fetchpriority="high"
+					decoding="async"
+				/>
+				<span class="e32-hero-tag">La carte</span>
+			</a>
+			<a href={withBase(L.garage)} class="e32-hero-img">
+				<img
+					src={withBase('/images/domotique/esp32-rubrique/hero-garage-motorisation-480.webp')}
+					srcset={`${withBase('/images/domotique/esp32-rubrique/hero-garage-motorisation-480.webp')} 480w, ${withBase('/images/domotique/esp32-rubrique/hero-garage-motorisation-720.webp')} 720w`}
+					sizes="(min-width: 900px) 260px, 46vw"
+					width="480"
+					height="360"
+					alt="Motorisation de porte de garage au plafond, l’équipement piloté dans le tutoriel porte de garage"
+					decoding="async"
+				/>
+				<span class="e32-hero-tag">Un projet</span>
+			</a>
+		</div>
+		<figcaption>À gauche, un ESP32 DevKit du kit reçu. À droite, la motorisation commandée dans le <a href={withBase(L.garage)}>tutoriel porte de garage</a> (photo : <a href="https://commons.wikimedia.org/wiki/File:LiftMaster_Security%2B_2.0_P3_Garage_Door_Motor_Opener.jpg">Tony Webster</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>).</figcaption>
+	</figure>
+
+	<!-- B. Par où commencer -->
+	<section class="rh-section e32-start" aria-labelledby="e32-start-t">
+		<div class="rh-wrap">
+			<h2 id="e32-start-t">Par où commencer ?</h2>
+			<ol class="e32-steps">
+				<li>
+					<span class="e32-step-n" aria-hidden="true">1</span>
+					<div>
+						<strong>Comprendre</strong>
+						<p>Qui fait quoi entre la carte, ESPHome et Home Assistant.</p>
+						<a class="re-link" href="#comprendre">Lire l’explication</a>
+					</div>
+				</li>
+				<li>
+					<span class="e32-step-n" aria-hidden="true">2</span>
+					<div>
+						<strong>Choisir sa carte</strong>
+						<p>Un DevKit classique suffit pour un premier capteur Wi-Fi.</p>
+						<a class="re-link" href={withBase(L.carte)}>Comparer les cartes</a>
+					</div>
+				</li>
+				<li>
+					<span class="e32-step-n" aria-hidden="true">3</span>
+					<div>
+						<strong>Réaliser son premier projet</strong>
+						<p>Le capteur de température, avec le code complet.</p>
+						<a class="re-link" href={withBase(L.capteur)}>Ouvrir le tutoriel</a>
+					</div>
+				</li>
+			</ol>
+		</div>
+	</section>
+
+	<!-- C. Guides et projets -->
+	<section class="rh-section" aria-labelledby="e32-guides-t">
+		<div class="rh-wrap">
+			<h2 id="e32-guides-t">Guides et projets</h2>
+			<p class="rh-sub">Cinq ressources, du choix de la carte au montage complet. Les niveaux sont ceux indiqués dans chaque guide.</p>
+			<ul class="e32-grid" role="list">
+				{cards.map((c) => {
+					const im = img(c.key);
+					return (
+						<li class:list={['e32-card', `e32-card--${c.key}`, c.featured && 'e32-card--featured', c.optional && 'e32-card--optional']}>
+							<a class="e32-card__media" href={withBase(c.href)} tabindex="-1" aria-hidden="true">
+								<img src={im.src} srcset={im.srcset} sizes="(min-width: 1100px) 380px, (min-width: 700px) 46vw, 92vw" width="800" height="500" alt={c.alt} loading="lazy" decoding="async" />
+							</a>
+							<div class="e32-card__body">
+								<p class="e32-card__meta">
+									<span class="e32-type">{c.type}</span>
+									{c.level && <span class="e32-level">Niveau : {c.level}</span>}
+									{c.featured && <span class="e32-badge">Premier projet conseillé</span>}
+									{c.optional && <span class="e32-level">Facultatif</span>}
+								</p>
+								<h3 class="e32-card__title"><a href={withBase(c.href)}>{c.title}</a></h3>
+								<p class="e32-card__result">{c.result}</p>
+								{c.note && <p class="e32-card__note">{c.note}</p>}
+								<a class:list={['re-btn re-btn--sm', !c.featured && 're-btn--ghost']} href={withBase(c.href)} aria-label={`${c.action} : ${c.title}`}>{c.action}</a>
+							</div>
+						</li>
+					);
+				})}
+			</ul>
+		</div>
+	</section>
+
+	<!-- D. Rôle de chaque brique -->
+	<section class="rh-section" id="comprendre" aria-labelledby="e32-role-t">
+		<div class="rh-wrap">
+			<h2 id="e32-role-t">ESP32, ESPHome, Home Assistant : qui fait quoi ?</h2>
+			<ol class="e32-chain" role="list">
+				<li class="e32-chain__item">
+					<span class="e32-chain__k">ESP32</span>
+					<strong>La carte électronique</strong>
+					<p>Un microcontrôleur Espressif sur lequel on branche capteurs et relais. Les modèles n’ont pas tous les mêmes fonctions : Bluetooth, Thread ou USB natif varient, et l’ESP32-H2 n’a pas de Wi-Fi.</p>
+				</li>
+				<li class="e32-chain__link" aria-hidden="true"><span>micrologiciel</span></li>
+				<li class="e32-chain__item">
+					<span class="e32-chain__k">ESPHome</span>
+					<strong>Le logiciel sur la carte</strong>
+					<p>Vous décrivez la carte et ses capteurs dans un fichier YAML. ESPHome en fait un micrologiciel que l’on installe une première fois par USB, puis à distance.</p>
+				</li>
+				<li class="e32-chain__link" aria-hidden="true"><span>réseau local</span></li>
+				<li class="e32-chain__item">
+					<span class="e32-chain__k">Home Assistant</span>
+					<strong>L’interface de la maison</strong>
+					<p>Il reconnaît l’appareil ESPHome, affiche ses mesures et ses commandes, et les utilise dans vos automatisations. Il tourne sur un serveur à part.</p>
+				</li>
+			</ol>
+			<p class="e32-chain__note">Chaque projet demande un peu de configuration : choisir les broches, adapter le YAML, puis flasher la carte. Les tutoriels détaillent ces étapes.</p>
+		</div>
+	</section>
+
+	<!-- E. Quelle carte pour commencer -->
+	<section class="rh-section" aria-labelledby="e32-board-t">
+		<div class="rh-wrap e32-board">
+			<div>
+				<h2 id="e32-board-t">Quelle carte pour commencer ?</h2>
+				<p><strong>Une carte ESP32 classique au format DevKit (ESP32-WROOM-32)</strong>, la plus documentée dans ESPHome. C’est aussi le format des deux cartes du kit reçu.</p>
+				<ul class="e32-board__list">
+					<li>Projet caméra : regardez plutôt l’ESP32-S3.</li>
+					<li>Appareil Thread : l’ESP32-C6 (ou l’ESP32-H2, sans Wi-Fi).</li>
+					<li>Nos fiches projets sont rédigées avec un ESP32-C6 DevKitC.</li>
+				</ul>
+			</div>
+			<a class="re-btn re-btn--teal" href={withBase(L.carte)}>Comparer les 5 familles de cartes</a>
+		</div>
+	</section>
+
+	<!-- F. Le kit reçu -->
+	<section class="rh-section" aria-labelledby="e32-kit-t">
+		<div class="rh-wrap">
+			<div class="e32-kit">
+				<a class="e32-kit__photo" href={withBase(L.kit)}>
+					<img
+						src={withBase('/images/domotique/electrohobby-unboxing/14-colis-ouvert-cartes-electrohobby.webp')}
+						width="1600"
+						height="2133"
+						alt="Colis ElectroHobby.es ouvert, avec les modules ESP32, les câbles Dupont et deux cartes mémo"
+						loading="lazy"
+						decoding="async"
+					/>
+				</a>
+				<div class="e32-kit__text">
+					<h2 id="e32-kit-t"><span class="e32-kit__k">Dans l’atelier :</span> découverte du kit ESP32</h2>
+					<p class="e32-kit__gift"><strong>Produit offert</strong> par ElectroHobby.es, reçu le 19 novembre 2026. Aucun essai n’a encore été réalisé : la page présente le contenu, pas un test.</p>
+					<p>Deux ESP32 DevKit, un ESP32-C3 Super Mini, un module relais et plusieurs capteurs. Ils serviront aux prochains montages : station météo, suivi de niveau d’eau, détection d’ouverture.</p>
+					<a class="re-link" href={withBase(L.kit)}>Lire l’unboxing complet</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- G. FAQ -->
+	<section class="rh-section e32-faq" aria-labelledby="e32-faq-t">
+		<div class="rh-wrap">
+			<h2 id="e32-faq-t">FAQ</h2>
+			{faqSchema.map((item) => (
+				<div class="e32-faq__item">
+					<h3>{item.question}</h3>
+					{item.question === 'Par quelle carte ESP32 commencer ?' && (
+						<p>
+							Une DevKit clairement identifiée (ESP32 classique ou ESP32-C6) est plus simple qu’une carte minuscule aux boutons cachés. Notre{' '}
+							<a href={withBase(L.carte)}>guide des cartes</a> détaille les différences.
+						</p>
+					)}
+					{item.question === 'Le premier flash se fait-il en USB ?' && (
+						<p>
+							Oui. Le{' '}
+							<a href={withBase('/domotique/flasher-code-esp32-esphome/')}>premier flash se fait en USB</a>. Ensuite, une fois l’appareil adopté, les{' '}
+							<a href={withBase('/domotique/mises-a-jour-ota-esphome/')}>mises à jour peuvent passer en OTA</a>, sans câble.
+						</p>
+					)}
+					{item.question !== 'Par quelle carte ESP32 commencer ?' && item.question !== 'Le premier flash se fait-il en USB ?' && <p>{item.answer}</p>}
+				</div>
+			))}
+		</div>
+	</section>
+
+	<!-- H. Pour continuer -->
+	<section class="rh-section" aria-labelledby="e32-next-t">
+		<div class="rh-wrap">
+			<h2 id="e32-next-t">Pour continuer</h2>
+			<ul class="e32-next" role="list">
+				{next.map((n) => (
+					<li><a href={withBase(n.href)}><strong>{n.label}</strong><span>{n.hint}</span></a></li>
+				))}
+			</ul>
+			<p class="e32-more">Autres rubriques :
+				<a href={withBase('/domotique/rubrique/')}>toutes les rubriques domotique</a>,
+				<a href={withBase('/domotique/rubrique/guides-achat/')}>guides d’achat domotique</a>,
+				<a href={withBase('/domotique/rubrique/robots-aspirateurs/')}>robots aspirateurs et Home Assistant</a>.
+			</p>
+		</div>
+	</section>
+</DomotiqueRubriqueHub>
+
+<style>
+	/* Visuel du premier écran : deux photos de taille raisonnable, jamais une grande photo verticale. */
+	.e32-hero-fig { margin: 0; }
+	.e32-hero-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; }
+	.e32-hero-img { position: relative; display: block; border-radius: var(--re-radius); overflow: hidden; background: #fff; box-shadow: var(--re-shadow-sm); }
+	.e32-hero-img img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+	.e32-hero-tag { position: absolute; left: 0.5rem; bottom: 0.5rem; padding: 0.15rem 0.55rem; border-radius: 999px; background: rgba(255, 255, 255, 0.94); color: var(--re-teal-700); font-size: var(--re-fs-xs); font-weight: 800; }
+	.e32-hero-fig figcaption { margin-top: 0.45rem; font-size: 0.75rem; line-height: 1.4; color: var(--re-muted); }
+	.e32-hero-fig figcaption a { color: var(--re-teal); }
+
+	/* B. Étapes */
+	.e32-steps { list-style: none; margin: 0.75rem 0 0; padding: 0; display: grid; gap: 0.75rem; grid-template-columns: 1fr; counter-reset: none; }
+	@media (min-width: 700px) { .e32-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+	.e32-steps li { display: flex; gap: 0.75rem; align-items: flex-start; padding: 0.85rem 1rem; background: var(--re-surface); border: 1px solid var(--re-line); border-radius: var(--re-radius); }
+	@media (max-width: 699px) {
+		.e32-steps { gap: 0; background: var(--re-surface); border: 1px solid var(--re-line); border-radius: var(--re-radius); }
+		.e32-steps li { border: 0; border-radius: 0; padding: 0.6rem 0.8rem; background: none; }
+		.e32-steps li + li { border-top: 1px solid var(--re-line); }
+		.e32-steps li { align-items: center; }
+		.e32-steps li > div { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.25rem 0.75rem; width: 100%; }
+		.e32-steps li p { display: none; }
+		.e32-steps li .re-link { min-height: 44px; }
+		.e32-lead-more { display: none; }
+		.e32-hero-fig figcaption { font-size: 0.7rem; }
+	}
+	.e32-steps strong { display: block; color: var(--re-ink); font-family: var(--font-heading); }
+	.e32-steps p { margin: 0.15rem 0 0.35rem; font-size: var(--re-fs-sm); }
+	.e32-steps .re-link { display: inline-flex; align-items: center; min-height: 32px; font-size: var(--re-fs-sm); }
+	.e32-step-n { flex: none; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--re-teal); color: #fff; font-weight: 800; }
+
+	/* C. Grille de cartes : 3 + 2 équilibrés sur grand écran */
+	.e32-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--rh-gap); grid-template-columns: minmax(0, 1fr); }
+	@media (min-width: 700px) { .e32-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .e32-card--kit { grid-column: 1 / -1; } }
+	@media (min-width: 1100px) {
+		.e32-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+		.e32-card { grid-column: span 2; }
+		.e32-card--idees, .e32-card--kit { grid-column: span 3; }
+	}
+	.e32-card { display: flex; flex-direction: column; background: var(--re-surface); border: 1px solid var(--re-line); border-radius: var(--re-radius-lg); overflow: hidden; box-shadow: var(--re-shadow-sm); }
+	.e32-card--featured { border: 2px solid var(--re-orange); box-shadow: 0 6px 20px rgba(194, 65, 12, 0.12); }
+	.e32-card--optional { background: var(--re-bg); }
+	.e32-card__media { display: block; background: var(--re-teal-50); }
+	.e32-card__media img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
+	@media (min-width: 700px) and (max-width: 1099px) {
+		.e32-card--kit { flex-direction: row; }
+		.e32-card--kit .e32-card__media { flex: 0 0 46%; display: flex; align-items: center; }
+	}
+	@media (min-width: 1100px) {
+		.e32-card--idees, .e32-card--kit { flex-direction: row; }
+		.e32-card--idees .e32-card__media, .e32-card--kit .e32-card__media { flex: 0 0 48%; display: flex; align-items: center; }
+	}
+	.e32-card__body { display: flex; flex-direction: column; gap: 0.45rem; padding: 0.95rem 1.05rem 1.1rem; flex: 1; }
+	.e32-card__meta { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0; font-size: var(--re-fs-xs); }
+	.e32-type { padding: 0.1rem 0.55rem; border-radius: 999px; background: var(--re-teal-100); color: var(--re-teal-700); font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; }
+	.e32-level { padding: 0.1rem 0.55rem; border-radius: 999px; background: #F1F5F9; color: var(--re-text); font-weight: 600; }
+	.e32-badge { padding: 0.1rem 0.55rem; border-radius: 999px; background: var(--re-orange-soft); color: var(--re-orange-hover); font-weight: 800; }
+	.e32-card__title { margin: 0; font-size: 1.15rem; line-height: 1.25; }
+	.e32-card__title a { color: var(--re-ink); text-decoration: none; }
+	.e32-card__title a:hover { color: var(--re-teal); text-decoration: underline; }
+	.e32-card__result { margin: 0; font-size: var(--re-fs-sm); line-height: 1.5; }
+	.e32-card__note { margin: 0; font-size: var(--re-fs-xs); color: var(--re-muted); }
+	.e32-card__body .re-btn { margin-top: auto; align-self: flex-start; }
+
+	/* D. Chaîne en trois blocs */
+	.e32-chain { list-style: none; margin: 0.75rem 0 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.4rem; }
+	@media (min-width: 900px) { .e32-chain { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr); align-items: stretch; gap: 0.5rem; } }
+	.e32-chain__item { padding: 0.9rem 1rem; background: var(--re-surface); border: 1px solid var(--re-line); border-top: 4px solid var(--re-teal); border-radius: var(--re-radius); }
+	.e32-chain__item:last-child { border-top-color: var(--re-orange); }
+	.e32-chain__k { display: block; font-family: var(--font-heading); font-weight: 800; font-size: 1.1rem; color: var(--re-ink); }
+	.e32-chain__item strong { display: block; font-size: var(--re-fs-sm); color: var(--re-teal-700); }
+	.e32-chain__item p { margin: 0.35rem 0 0; font-size: var(--re-fs-sm); line-height: 1.5; }
+	.e32-chain__link { display: flex; align-items: center; justify-content: center; gap: 0.35rem; font-size: var(--re-fs-xs); color: var(--re-muted); }
+	.e32-chain__link::before { content: '↓'; font-size: 1.1rem; color: var(--re-teal); font-weight: 800; }
+	@media (min-width: 900px) { .e32-chain__link { flex-direction: column; padding: 0 0.15rem; } .e32-chain__link::before { content: '→'; } }
+	.e32-chain__note { margin: 0.75rem 0 0; font-size: var(--re-fs-sm); color: var(--re-muted); }
+
+	/* E. Conseil de carte */
+	.e32-board { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; align-items: center; padding: 1.1rem 1.25rem; background: var(--re-teal-50); border: 1px solid var(--re-teal-100); border-radius: var(--re-radius-lg); }
+	@media (min-width: 900px) { .e32-board { grid-template-columns: minmax(0, 1fr) auto; padding: 1.4rem 1.75rem; } }
+	.e32-board h2 { margin: 0 0 0.4rem; font-size: var(--re-fs-xl); color: var(--re-ink); }
+	.e32-board p { margin: 0 0 0.5rem; }
+	.e32-board__list { margin: 0; padding-left: 1.1rem; font-size: var(--re-fs-sm); }
+	.e32-board__list li { margin: 0.2rem 0; }
+	.e32-board .re-btn { justify-self: start; }
+
+	/* F. Kit reçu : photo verticale contenue, cadrée sans déformation */
+	.e32-kit { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; padding: 1rem; background: var(--re-surface); border: 1px solid var(--re-line); border-radius: var(--re-radius-lg); }
+	@media (min-width: 700px) { .e32-kit { grid-template-columns: 240px minmax(0, 1fr); align-items: center; gap: 1.5rem; padding: 1.25rem; } }
+	.e32-kit__photo { display: block; border-radius: var(--re-radius); overflow: hidden; background: var(--re-bg); }
+	.e32-kit__photo img { display: block; width: 100%; height: 220px; object-fit: cover; object-position: 50% 35%; }
+	@media (min-width: 700px) { .e32-kit__photo img { height: 260px; } }
+	.e32-kit__k { color: var(--re-orange-hover); }
+	.e32-kit h2 { margin: 0.1rem 0 0.5rem; font-size: var(--re-fs-lg); color: var(--re-ink); }
+	.e32-kit p { margin: 0 0 0.6rem; font-size: var(--re-fs-sm); }
+	.e32-kit__gift { padding: 0.5rem 0.75rem; border-left: 4px solid var(--re-orange); background: var(--re-orange-soft); border-radius: 0 var(--re-radius-sm) var(--re-radius-sm) 0; color: var(--re-ink); }
+
+	/* G. Suites logiques */
+	.e32-next { list-style: none; margin: 0.75rem 0 0; padding: 0; display: grid; gap: 0.6rem; grid-template-columns: minmax(0, 1fr); }
+	@media (min-width: 700px) { .e32-next { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+	@media (min-width: 1100px) { .e32-next { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+	.e32-next a { display: flex; flex-direction: column; gap: 0.15rem; height: 100%; min-height: 44px; box-sizing: border-box; padding: 0.7rem 0.9rem; background: var(--re-surface); border: 1px solid var(--re-line); border-radius: var(--re-radius); text-decoration: none; color: var(--re-text); }
+	.e32-next a:hover { border-color: var(--re-teal); }
+	.e32-next strong { color: var(--re-teal-700); font-size: var(--re-fs-sm); }
+	.e32-next span { font-size: var(--re-fs-xs); color: var(--re-muted); }
+	.e32-more { margin: 0.9rem 0 0; font-size: var(--re-fs-sm); color: var(--re-muted); }
+	.e32-more a { color: var(--re-teal); }
+	.e32-card .re-btn--sm { min-height: 44px; }
+
+	.e32-faq__item { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--re-line); }
+	.e32-faq__item:first-of-type { margin-top: 0.5rem; padding-top: 0; border-top: 0; }
+	.e32-faq h3 { margin: 0 0 0.35rem; font-size: 1.05rem; color: var(--re-ink); }
+	.e32-faq p { margin: 0; font-size: var(--re-fs-sm); line-height: 1.55; }
+	.e32-faq a { color: var(--re-teal); }
+</style>
