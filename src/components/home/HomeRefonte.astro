@@ -83,9 +83,36 @@ const href = (h: string) => (isHash(h) ? h : withBase(h));
 	</ul>
 </section>
 
-<section class="rs" id={t.ages ? 'par-age' : undefined} aria-labelledby={t.ages ? 'ra-title' : undefined} aria-label={t.ages ? undefined : feat.kicker}>
+{season?.id === 'noel-2026' && feat.img && (
+	<section class="rnoel" aria-labelledby="rnoel-title">
+		<div class="rnoel__in">
+			<img
+				class="rnoel__img"
+				src={withBase(feat.img)}
+				alt={feat.imgAlt}
+				width="480"
+				height="270"
+				loading="eager"
+				decoding="async"
+			/>
+			<div class="rnoel__body">
+				<span class="rnoel__kicker">{feat.kicker}</span>
+				<h2 id="rnoel-title">{feat.title}</h2>
+				<p>{feat.text}</p>
+				<div class="rnoel__ctas">
+					<a class="re-btn" href={withBase(feat.href)}>{feat.cta}</a>
+					{feat.bfHref && feat.bfCta && (
+						<a class="re-btn re-btn--ghost" href={withBase(feat.bfHref)}>{feat.bfCta}</a>
+					)}
+				</div>
+			</div>
+		</div>
+	</section>
+)}
+
+{t.ages && (
+<section class="rs" id="par-age" aria-labelledby="ra-title">
 	<div class="rs__in">
-		{t.ages && <>
 		<header class="rs__head">
 			<h2 id="ra-title">{t.ages.title}</h2>
 			<p>{t.ages.lead}</p>
@@ -108,18 +135,35 @@ const href = (h: string) => (isHash(h) ? h : withBase(h));
 				</li>
 			))}
 		</ul>
-		</>}
-		<aside class="rsea" aria-label={feat.kicker}>
-			{feat.img && <img class="rsea__img" src={withBase(feat.img)} alt={feat.imgAlt} width="480" height="270" loading="lazy" decoding="async" />}
-			<div class="rsea__body">
-				<span class="rsea__kicker">{feat.kicker}</span>
-				<strong>{feat.title}</strong>
-				<p>{feat.text}</p>
-			</div>
-			<a class="re-btn re-btn--teal" href={withBase(feat.href)}>{feat.cta}</a>
-		</aside>
+		{season?.id !== 'noel-2026' && (
+			<aside class="rsea" aria-label={feat.kicker}>
+				{feat.img && <img class="rsea__img" src={withBase(feat.img)} alt={feat.imgAlt} width="480" height="270" loading="lazy" decoding="async" />}
+				<div class="rsea__body">
+					<span class="rsea__kicker">{feat.kicker}</span>
+					<strong>{feat.title}</strong>
+					<p>{feat.text}</p>
+				</div>
+				<a class="re-btn re-btn--teal" href={withBase(feat.href)}>{feat.cta}</a>
+			</aside>
+		)}
 	</div>
 </section>
+)}
+{!t.ages && season?.id !== 'noel-2026' && (
+	<section class="rs" aria-label={feat.kicker}>
+		<div class="rs__in">
+			<aside class="rsea" aria-label={feat.kicker}>
+				{feat.img && <img class="rsea__img" src={withBase(feat.img)} alt={feat.imgAlt} width="480" height="270" loading="lazy" decoding="async" />}
+				<div class="rsea__body">
+					<span class="rsea__kicker">{feat.kicker}</span>
+					<strong>{feat.title}</strong>
+					<p>{feat.text}</p>
+				</div>
+				<a class="re-btn re-btn--teal" href={withBase(feat.href)}>{feat.cta}</a>
+			</aside>
+		</div>
+	</section>
+)}
 
 {products.length > 0 && (
 	<section class="rs rs--alt" aria-labelledby="rp-title">
@@ -321,6 +365,27 @@ const href = (h: string) => (isHash(h) ? h : withBase(h));
 	.ra__body dt::after { content: ' :'; }
 	.ra__body dd { margin: 0; color: var(--re-text); }
 
+	.rnoel { padding: 0 clamp(1rem, 4vw, 2rem) 0.25rem; }
+	.rnoel__in {
+		max-width: var(--re-wrap);
+		margin: -0.25rem auto 0;
+		display: grid;
+		grid-template-columns: minmax(200px, 320px) minmax(0, 1fr);
+		gap: 1.15rem 1.6rem;
+		align-items: center;
+		padding: 1rem 1.15rem;
+		background: #fff;
+		border: 1px solid var(--re-line);
+		border-radius: var(--re-radius);
+		box-shadow: var(--re-shadow-sm);
+	}
+	.rnoel__img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--re-radius-sm); display: block; }
+	.rnoel__body { display: flex; flex-direction: column; gap: 0.3rem; min-width: 0; }
+	.rnoel__kicker { margin: 0; font-size: var(--re-fs-xs); font-weight: 800; color: var(--re-teal-700); text-transform: uppercase; letter-spacing: 0.04em; }
+	.rnoel__body h2 { font-family: var(--font-heading); font-weight: 800; font-size: var(--re-fs-lg); color: var(--re-ink); margin: 0; line-height: 1.25; }
+	.rnoel__body p { margin: 0; font-size: var(--re-fs-sm); color: var(--re-text); line-height: 1.5; }
+	.rnoel__ctas { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.45rem; }
+
 	.rsea { margin-top: 1.25rem; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 1rem 1.25rem; align-items: center; padding: 0.85rem 1rem; background: var(--re-orange-soft); border: 1px solid #FED7AA; border-radius: var(--re-radius); }
 	.rsea__img { width: 168px; height: 95px; object-fit: cover; border-radius: var(--re-radius-sm); }
 	.rsea__body { display: flex; flex-direction: column; gap: 0.15rem; }
@@ -387,6 +452,12 @@ const href = (h: string) => (isHash(h) ? h : withBase(h));
 		.ra { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 		.rsea { grid-template-columns: minmax(0, 1fr) auto; }
 		.rsea__img { display: none; }
+		.rnoel__in { grid-template-columns: minmax(180px, 240px) minmax(0, 1fr); }
+	}
+	@media (max-width: 700px) {
+		.rnoel { padding-top: 0.5rem; }
+		.rnoel__in { grid-template-columns: 1fr; padding: 0.85rem; }
+		.rnoel__ctas .re-btn { flex: 1 1 auto; }
 	}
 	@media (max-width: 600px) {
 		.ra, .rp, .rj, .rl, .rt__list { grid-template-columns: 1fr; }

@@ -1,7 +1,7 @@
 ---
 import { withBase } from '../lib/siteUrl';
-import { isNoelGuidePage, normalizePathname } from '../lib/christmasBannerPaths.mjs';
-import { activeSeason, HOME_PATHS } from '../data/seasonal.mjs';
+import { isNoelGuidePage } from '../lib/christmasBannerPaths.mjs';
+import { activeSeason } from '../data/seasonal.mjs';
 
 const ENABLE_CHRISTMAS_BANNER = true;
 
@@ -17,9 +17,11 @@ const lang = inLang('de')
 				? 'nl'
 				: inLang('ca')
 					? 'ca'
-					: inLang('en') || inLang('uk') || inLang('us')
-						? 'en'
-						: 'fr';
+					: inLang('uk')
+						? 'uk'
+						: inLang('en') || inLang('us')
+							? 'en'
+							: 'fr';
 
 const COPY = {
 	fr: {
@@ -42,6 +44,13 @@ const COPY = {
 		text: 'Find the right coding robot by age and budget',
 		cta: 'See the guide',
 		href: '/ca/educational-robot-christmas-gifts-2026/',
+	},
+	uk: {
+		aria: 'Christmas gift guide',
+		title: 'Christmas gift guide 2026',
+		text: 'Find the right coding robot by age and budget',
+		cta: 'See the guide',
+		href: '/uk/educational-robot-christmas-gifts-2026/',
 	},
 	de: {
 		aria: 'Weihnachtsgeschenke',
@@ -78,7 +87,6 @@ const now = new Date();
 const showBanner =
 	ENABLE_CHRISTMAS_BANNER &&
 	activeSeason(now)?.id === 'noel-2026' &&
-	!HOME_PATHS.has(normalizePathname(Astro.url.pathname)) &&
 	!isNoelGuidePage(Astro.url.pathname);
 ---
 
