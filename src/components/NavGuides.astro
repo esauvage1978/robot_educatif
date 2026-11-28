@@ -55,7 +55,11 @@ const here =
 				<ul role="none">
 					{group.links.map((link) => (
 						<li role="none">
-							<a href={withBase(link.href)} role="menuitem">
+							<a
+								href={withBase(link.href)}
+								role="menuitem"
+								class:list={{ 'nav-guides__all': link.seeAll }}
+							>
 								<span>{link.label}</span>
 								{link.hint ? <span class="nav-guides__hint">{link.hint}</span> : null}
 							</a>
@@ -189,6 +193,9 @@ const here =
 		letter-spacing: 0.04em;
 		color: rgb(var(--gray-dark));
 	}
+	.nav-guides__group {
+		min-width: 0;
+	}
 	.nav-guides__group ul {
 		margin: 0;
 		padding: 0;
@@ -202,12 +209,24 @@ const here =
 		flex-wrap: wrap;
 		gap: 0.35rem;
 		align-items: baseline;
+		min-width: 0;
 		text-decoration: none;
 		color: var(--primary);
 		font-weight: 600;
 		font-size: 0.92rem;
 		padding: 0.2rem 0;
 		border-radius: 4px;
+	}
+	.nav-guides__group a span {
+		min-width: 0;
+		overflow-wrap: anywhere;
+		word-break: break-word;
+	}
+	.nav-guides__all {
+		margin-top: 0.2rem;
+	}
+	.nav-guides__all span {
+		font-weight: 800;
 	}
 	.nav-guides__group a:focus-visible {
 		outline: 2px solid var(--primary);
