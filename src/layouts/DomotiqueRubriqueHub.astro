@@ -1,0 +1,186 @@
+---
+/**
+ * Template « page d'entrée de rubrique » domotique (refonte 2026-11).
+ * En-tête compact, contenu sur la largeur utile, sans colonne latérale ni temps de lecture.
+ * Appliqué à la rubrique ESP32 uniquement : les autres rubriques gardent DomotiqueHub.astro
+ * tant que leur contenu n'a pas été revu.
+ */
+import '../styles/global.css';
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import DomotiqueSubNav from '../components/DomotiqueSubNav.astro';
+import DomotiqueBreadcrumbNav from '../components/DomotiqueBreadcrumbNav.astro';
+import StructuredDataArticle from '../components/StructuredDataArticle.astro';
+import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
+import PageRatingWidget from '../components/PageRatingWidget.astro';
+import ArticleQuestionForm from '../components/ArticleQuestionForm.astro';
+import { withBase } from '../lib/siteUrl';
+import { withImageVersion } from '../lib/imageVersion';
+import { resolveArticleOgImage } from '../lib/articleOgImage.mjs';
+
+interface Props {
+	title: string;
+	description: string;
+	pubDate: Date;
+	updatedDate?: Date;
+	category: string;
+	/** Libellé court du fil d'Ariane et de l'onglet actif. */
+	breadcrumbLabel: string;
+	/** Petit surtitre au-dessus du H1. */
+	kicker?: string;
+	formHeading?: string;
+	formIntro?: string;
+}
+
+const {
+	title,
+	description,
+	pubDate,
+	updatedDate,
+	category,
+	breadcrumbLabel,
+	kicker,
+	formHeading,
+	formIntro,
+} = Astro.props;
+
+// Mêmes calculs que DomotiqueHub/DomotiquePost pour garder l'image OG et le JSON-LD Article inchangés.
+const articleSlug = 'domotique-hub';
+const thumbnailImage = withImageVersion(`/images/blog-thumbnails/${articleSlug}.png`);
+const ogImageForHead = resolveArticleOgImage({ heroImage: '', articleSlug }) ?? undefined;
+const selfPath = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
+const shownDate = updatedDate ?? pubDate;
+const dateText = shownDate.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+
+<html lang="fr">
+	<head>
+		<BaseHead
+			title={title}
+			description={description}
+			image={ogImageForHead}
+			ogType="article"
+			pubDate={pubDate}
+			updatedDate={updatedDate}
+		/>
+		<StructuredDataArticle
+			title={title}
+			description={description}
+			pubDate={pubDate}
+			updatedDate={updatedDate}
+			heroImage={thumbnailImage}
+			articleSlug={articleSlug}
+		/>
+		<StructuredDataBreadcrumb
+			items={[
+				{ name: 'Accueil', url: withBase('/') },
+				{ name: 'Domotique', url: withBase('/domotique/') },
+				{ name: title, url: withBase(selfPath) },
+			]}
+		/>
+	</head>
+	<body class="rubrique-hub-page">
+		<Header />
+		<DomotiqueSubNav currentCategory={category} />
+		<main class="rh" data-rubrique={category}>
+			<header class="rh-hero">
+				<div class="rh-wrap rh-hero__grid">
+					<div class="rh-hero__text">
+						<DomotiqueBreadcrumbNav currentLabel={breadcrumbLabel} />
+						{kicker && <p class="rh-kicker">{kicker}</p>}
+						<h1>{title}</h1>
+						<slot name="intro" />
+						<p class="rh-byline" data-pagefind-ignore="all">
+							Par <a href={withBase('/about/')}>Emmanuel Sauvage</a>
+							<span aria-hidden="true">·</span>
+							<span>{updatedDate ? 'Mis à jour le ' : ''}<time datetime={shownDate.toISOString()}>{dateText}</time></span>
+						</p>
+					</div>
+					<div class="rh-hero__media">
+						<slot name="media" />
+					</div>
+				</div>
+			</header>
+
+			<div class="rh-content">
+				<slot />
+			</div>
+
+			<div class="rh-wrap rh-end">
+				<PageRatingWidget lang="fr" />
+				<ArticleQuestionForm lang="fr" pageTitle={title} heading={formHeading} intro={formIntro} compact />
+			</div>
+		</main>
+		<Footer />
+	</body>
+</html>
+
+<style is:global>
+	main.rh {
+		--rh-gap: clamp(1rem, 2.4vw, 1.5rem);
+		width: 100%;
+		max-width: none;
+		margin: 0;
+		padding: 0;
+		color: var(--re-text);
+	}
+	.rh-wrap {
+		width: min(var(--re-wrap), calc(100% - 2rem));
+		margin-inline: auto;
+		box-sizing: border-box;
+	}
+	/* Le sous-menu domotique garde sa marge habituelle ailleurs ; ici l'en-tête suit de près. */
+	.rubrique-hub-page .domotique-subnav { margin-bottom: 0; }
+
+	.rh-hero {
+		background: linear-gradient(180deg, var(--re-teal-50) 0%, var(--re-bg) 100%);
+		border-bottom: 1px solid var(--re-line);
+		padding: 1rem 0 1.5rem;
+	}
+	.rh-hero__grid {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr);
+		gap: 1.25rem;
+		align-items: center;
+	}
+	@media (min-width: 900px) {
+		.rh-hero__grid { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 2.25rem; }
+		.rh-hero { padding: 1.25rem 0 2rem; }
+	}
+	.rh-hero .breadcrumb { font-size: var(--re-fs-xs); margin: 0 0 0.6rem; color: var(--re-muted); }
+	.rh-hero .breadcrumb a { color: var(--re-teal); }
+	.rh-kicker {
+		margin: 0 0 0.35rem;
+		font-family: var(--font-heading);
+		font-size: var(--re-fs-xs);
+		font-weight: 800;
+		letter-spacing: 0.06em;
+		text-transform: uppercase;
+		color: var(--re-teal);
+	}
+	.rh-hero h1 {
+		margin: 0 0 0.6rem;
+		font-size: clamp(1.6rem, 3.6vw, 2.35rem);
+		line-height: 1.15;
+		color: var(--re-ink);
+	}
+	.rh-lead { margin: 0 0 0.9rem; font-size: var(--re-fs-base); line-height: 1.55; max-width: 40rem; }
+	.rh-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0 0 0.9rem; }
+	.rh-byline { margin: 0; font-size: var(--re-fs-xs); color: var(--re-muted); display: flex; flex-wrap: wrap; gap: 0.35rem; }
+	.rh-byline a { color: var(--re-teal); font-weight: 700; }
+
+	.rh-content { display: block; }
+	.rh-section { padding: var(--re-section-y) 0 0; }
+	.rh-section > .rh-wrap > h2,
+	.rh-section h2.rh-h2 {
+		margin: 0 0 0.4rem;
+		font-size: var(--re-fs-xl);
+		line-height: 1.2;
+		color: var(--re-ink);
+	}
+	.rh-sub { margin: 0 0 1.1rem; color: var(--re-muted); max-width: 46rem; }
+
+	.rh-end { padding: var(--re-section-y) 0 2rem; }
+	.rh-end .aqf { max-width: none; margin: 1.25rem 0 0; }
+</style>

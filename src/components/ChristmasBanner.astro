@@ -1,6 +1,6 @@
 ---
 import { withBase } from '../lib/siteUrl';
-import { isNoelGuidePage, normalizePathname } from '../lib/christmasBannerPaths.mjs';
+import { isNoelGuidePage, isSeasonalBannerHidden, normalizePathname } from '../lib/christmasBannerPaths.mjs';
 import { activeSeason, HOME_PATHS } from '../data/seasonal.mjs';
 
 const ENABLE_CHRISTMAS_BANNER = true;
@@ -79,7 +79,8 @@ const showBanner =
 	ENABLE_CHRISTMAS_BANNER &&
 	activeSeason(now)?.id === 'noel-2026' &&
 	!HOME_PATHS.has(normalizePathname(Astro.url.pathname)) &&
-	!isNoelGuidePage(Astro.url.pathname);
+	!isNoelGuidePage(Astro.url.pathname) &&
+	!isSeasonalBannerHidden(Astro.url.pathname);
 ---
 
 {showBanner && (

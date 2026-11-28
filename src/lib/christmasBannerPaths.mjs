@@ -21,3 +21,15 @@ export function normalizePathname(pathname) {
 export function isNoelGuidePage(pathname) {
 	return NOEL_GUIDE_PATHS.has(normalizePathname(pathname));
 }
+
+/**
+ * Pages où le bandeau saisonnier « cadeaux robots » n'a pas de rapport avec le parcours
+ * (rubriques domotique orientées projets). Aucune variante contextuelle : pas de contenu cadeau ESP32.
+ */
+export const NO_SEASONAL_BANNER_PATHS = new Set([
+	'/domotique/rubrique/esp32/',
+]);
+
+export function isSeasonalBannerHidden(pathname) {
+	return NO_SEASONAL_BANNER_PATHS.has(normalizePathname(pathname));
+}
