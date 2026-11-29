@@ -1,11 +1,11 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "Buying guides: programmable robots, Raspberry Pi and smart home"
-description: "Our buying guides in one place: robots by age, Arduino kits, Raspberry Pi 5 RAM, Zigbee dongles and smart plugs."
-updated: "23 October 2026"
+title: "US buying guides: programmable robots, Arduino kits and smart home"
+description: "American parent hub — coding robots by grade, mBlock on Windows, Raspberry Pi 5 RAM, ESP32/ESPHome and Zigbee picks with Amazon.com links (USD)."
+updated: "29 November 2026"
 ---
 
-Choosing a first coding robot, an Arduino kit, a Raspberry Pi or smart-home gear? Start here: each guide answers one buying question.
+Choosing a first coding robot for a US classroom or living room, an Arduino kit, a Raspberry Pi or smart-home gear? Start here: each guide answers one buying question with **Amazon.com** (affiliate tag roboteducatif-20) and typical **USD** bands where we list them.
 
 <div class="tableau empile">
 <table>

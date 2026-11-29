@@ -10,6 +10,10 @@ interface Props {
 const { marketKey } = Astro.props;
 const c = BEST_PROGRAMMABLE_ROBOT_ANGLO[marketKey];
 const p = c.prefix;
+const giftsHeading =
+	marketKey === 'us'
+		? 'Holiday gifts (Christmas, Hanukkah, birthdays): US timing tips'
+		: 'Christmas and birthday gifts: practical tips';
 ---
 
 <AffiliateDisclosure locale="en" />
@@ -26,13 +30,13 @@ const p = c.prefix;
 <ComparisonTable
 	market={c.market}
 	locale="en"
-	title="Quick comparison (ages 5–14)"
+	title={c.compareTitle}
 	products={[
-		{ id: 'botley-2', badge: 'Best 5–7 years' },
-		{ id: 'mbot', badge: 'Best 8–12 years' },
-		{ id: 'mbot2', badge: 'Best 10–14 years' },
+		{ id: 'botley-2', badge: marketKey === 'us' ? 'Grades K–2' : 'Best 5–7 years' },
+		{ id: 'mbot', badge: marketKey === 'us' ? 'Grades 3–6' : 'Best 8–12 years' },
+		{ id: 'mbot2', badge: marketKey === 'us' ? 'Grades 5–8' : 'Best 10–14 years' },
 		{ id: 'codey-rocky', badge: 'Scratch + sensors' },
-		{ id: 'elegoo-robot-car', badge: 'Teen Arduino' },
+		{ id: 'elegoo-robot-car', badge: marketKey === 'us' ? 'High school Arduino' : 'Teen Arduino' },
 	]}
 />
 
@@ -46,7 +50,11 @@ const p = c.prefix;
 <figure>
 	<img
 		src="/images/products/mbot2.webp"
-		alt="Makeblock mBot2 programmable robot with ultrasonic sensors"
+		alt={
+			marketKey === 'us'
+				? 'Makeblock mBot2 programmable STEM robot with ultrasonic sensor — typical US middle-school kit'
+				: 'Makeblock mBot2 programmable robot with ultrasonic sensors'
+		}
 		width="600"
 		height="600"
 		loading="lazy"
@@ -54,12 +62,13 @@ const p = c.prefix;
 	/>
 </figure>
 
-<h2>Christmas and birthday gifts: practical tips</h2>
+<h2>{giftsHeading}</h2>
 <ul>
 	<li>
 		Match the kit to the child’s <strong>real age and patience</strong>, not the box art — use our{' '}
-		<a href={`${p}best-robot-for-an-8-year-old/`}>8-year</a>, <a href={`${p}best-robot-for-a-10-year-old/`}>10-year</a> and{' '}
-		<a href={`${p}best-robot-for-a-12-year-old/`}>12-year</a> guides.
+		<a href={`${p}best-robot-for-an-8-year-old/`}>{marketKey === 'us' ? 'grade 3–4 (about age 8)' : '8-year'}</a>,{' '}
+		<a href={`${p}best-robot-for-a-10-year-old/`}>{marketKey === 'us' ? 'grade 5 (about age 10)' : '10-year'}</a> and{' '}
+		<a href={`${p}best-robot-for-a-12-year-old/`}>{marketKey === 'us' ? 'grade 7 (about age 12)' : '12-year'}</a> guides.
 	</li>
 	<li>
 		Charge batteries and install <a href={`${p}install-mblock-5-windows/`}>mBlock 5</a> before unwrapping day so the first session is not
@@ -70,7 +79,7 @@ const p = c.prefix;
 	))}
 </ul>
 
-<h2>1. Match the robot to the child, not the marketing</h2>
+<h2>{c.matchHeading}</h2>
 <ul>
 	<li>
 		<strong>{marketKey === 'us' ? '5–7 years' : marketKey === 'uk' ? 'Ages 5–7' : 'Grades 1–3'}</strong> — {c.ageBullets.young}; see our{' '}
@@ -81,14 +90,17 @@ const p = c.prefix;
 	<li><strong>{marketKey === 'us' ? '13+ with an adult' : marketKey === 'uk' ? 'Ages 13+ with an adult' : 'Secondary + adult helper'}</strong> — {c.ageBullets.teen}.</li>
 </ul>
 
-<h2>2. Three criteria that matter</h2>
-<p>
-	<strong>Software still maintained</strong> (tutorials, community), <strong>at least two types of challenge</strong> (line follow,
-	obstacle, light…), and <strong>total budget</strong> including batteries and storage. If you choose Makeblock, start with{' '}
-	<a href={`${p}install-mblock-5-windows/`}>installing mBlock 5 on Windows</a>.
-</p>
+{c.schoolsBody ? (
+	<>
+		<h2>{c.schoolsHeading}</h2>
+		<p set:html={c.schoolsBody} />
+	</>
+) : null}
 
-<h2>Manufacturer specs (reference)</h2>
+<h2>{c.criteriaHeading}</h2>
+<p set:html={c.criteriaBody} />
+
+<h2>{c.specsHeading}</h2>
 <p set:html={c.specsLead} />
 
 <div class="tableau empile">
@@ -148,21 +160,22 @@ const p = c.prefix;
 	</table>
 </div>
 
-<h2>3. Age guides on this site</h2>
+<h2>{c.guidesHeading}</h2>
+{c.guidesLead ? <p set:html={c.guidesLead} /> : null}
 <p>
 	<a href={`${p}best-robot-for-an-8-year-old/`}>Robot for 8 years</a> · <a href={`${p}best-robot-for-a-10-year-old/`}>10 years</a> ·{' '}
 	<a href={`${p}best-robot-for-a-12-year-old/`}>12 years</a> · <a href={`${p}mbot-vs-mbot2/`}>mBot vs mBot2</a> ·{' '}
 	<a href={`${p}makeblock-brand/`}>Makeblock brand hub</a>
 </p>
 
-<h2>Common mistakes</h2>
+<h2>{c.mistakesHeading}</h2>
 <ul>
 	<li>Buying the cheapest kit with {c.mistakeDoc}.</li>
 	<li>Underestimating adult time for drivers, Bluetooth and first login.</li>
 	<li>Choosing a teen Arduino kit for a 7-year-old who still prefers play without a laptop.</li>
+	{c.mistakesExtra.map((line) => (
+		<li set:html={line} />
+	))}
 </ul>
 
-<p>
-	<strong>In short:</strong> the best robot is the one that will actually be used — clear software, varied challenges, honest budget. Start
-	from an age guide, then {c.closing}.
-</p>
+<p set:html={c.shortClosing} />

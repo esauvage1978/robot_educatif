@@ -1,8 +1,8 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "Best coding robot for an 8-year-old"
-description: "At 8, move from arrow sequences to Scratch-style blocks, sensors and a short build. mBot, Codey Rocky or the ELEGOO Penguin Bot: criteria, budget, setup and what to check."
-updated: "31 October 2026"
+title: "Best coding robot for an 8-year-old (US grades 2–3)"
+description: "US parent guide at age 8: Scratch-style blocks, ultrasonic sensors and short builds. mBot, Codey Rocky or ELEGOO Penguin Bot — Amazon.com picks and setup."
+updated: "29 November 2026"
 faqSchema:
   - question: "Which coding robot is best for an 8-year-old?"
     answer: "The Makeblock mBot is the usual reference: a short build, Scratch-style blocks in mBlock, an ultrasonic sensor and line following. Codey Rocky suits a child who wants no assembly; the ELEGOO Penguin Bot is a smaller, playful build on a tighter budget."
@@ -12,9 +12,9 @@ faqSchema:
     answer: "No. mBlock 5 runs on Windows, macOS and tablets. Check Makeblock's current system requirements against the device you will actually use before buying."
 ---
 
-Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. Prices vary by country and change often, so no figure is quoted here: open the link for your shop and confirm today's price, the exact kit name and the delivery date.
+Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. Prices on **Amazon.com** change often — confirm today's **USD** listing, box contents and delivery window before you buy.
 
-**At 8, choose a robot programmed in blocks, with at least one sensor, that an adult can assemble in one sitting.** In England this is often Year 3; in the US, 3rd grade. A child this age can usually stay with a motivating task for 20 to 40 minutes, read a short instruction on their own and explain a simple program to you or to a friend. If they are still happier with an arrow remote and reading is slow, the [7-year guide](/en/best-robot-for-a-7-year-old/) is the better fit.
+**At 8 (typically US grade 3), choose a robot programmed in blocks, with at least one sensor, that an adult can assemble in one sitting.** A child this age can usually stay with a motivating task for 20 to 40 minutes, read a short instruction on their own and explain a simple program to you or to a friend. If they are still happier with an arrow remote and reading is slow, the [7-year guide](/en/best-robot-for-a-7-year-old/) is the better fit.
 
 This is the age of small projects rather than single sequences: follow a black line, stop before a wall, scroll a word across a matrix of LEDs. Two names will come up again and again. **Scratch** is a free visual programming language where you snap coloured blocks together, like building bricks of code, instead of typing. **mBlock** is Makeblock's software, built on Scratch, which adds the blocks needed to drive a real robot. A child who has seen Scratch at school recognises mBlock immediately.
 

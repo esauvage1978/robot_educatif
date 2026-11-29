@@ -1,9 +1,9 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "Which educational robot to choose in 2026?"
-description: "2026 buying guide: robot families, age×budget table, blocks or Python. UK/US prices, troubleshooting and FAQs (October 2026)."
-updated: "31 October 2026"
-schemaUpdated: "2026-10-31"
+title: "Which educational coding robot to buy in 2026? (US families)"
+description: "2026 US buying guide: robot families, grade×budget table, Scratch blocks vs Python. Amazon.com price bands, FAQs and links by age (October 2026)."
+updated: "29 November 2026"
+schemaUpdated: "2026-11-29"
 faqSchema:
   - question: "Which robot for a child who has never coded?"
     answer: "Ages 5–7: start with our screen-free buying guide for young children. From about 8 with a Windows PC, a classic Makeblock mBot is the most documented first step on this site."
@@ -52,10 +52,10 @@ This guide is deliberately **structured by product families**: you identify your
 
 | Profile | Main need | Robot family to prioritise |
 |--------|------------------|-------------------------------------------|
-| **Discovery ages 5–7**, little screen time | Logic, sequences, physical play | [Screen-free robots (ages 4–7)](/en/best-robot-for-a-5-year-old/), coding games, simple board / mobile robots |
-| **Light secondary ages 7–10**, PC at home | Scratch-style blocks, sensors, challenges | **Makeblock** (mBot…), sometimes **LEGO SPIKE Essential** if budget allows |
-| **Passion ages 10–14**, long project | Scratch + text, varied sensors | **mBot2**, **Codey Rocky**, **LEGO SPIKE Prime**, boards like **CyberPi** |
-| **Teen / sixth form**, technical autonomy | Python, Linux, tinkering | [Raspberry Pi getting started](/en/raspberry-pi-3-getting-started/), sensor kits, sometimes robot + board |
+| **Grades K–2**, little screen time | Logic, sequences, physical play | [Screen-free robots (ages 4–7)](/en/best-robot-for-a-5-year-old/), coding games, simple board / mobile robots |
+| **Grades 3–5**, Windows PC at home | Scratch-style blocks, sensors, challenges | **Makeblock** (mBot…), sometimes **LEGO SPIKE Essential** if budget allows |
+| **Grades 6–8**, long project | Scratch + text, varied sensors | **mBot2**, **Codey Rocky**, **LEGO SPIKE Prime**, boards like **CyberPi** |
+| **High school**, technical autonomy | Python, Linux, tinkering | [Raspberry Pi getting started](/en/raspberry-pi-3-getting-started/), sensor kits, sometimes robot + board |
 
 If you are already stuck between two Makeblock models, continue with [mBot vs mBot2](/en/mbot-vs-mbot2/) or [mBot vs Codey Rocky](/en/mbot-vs-codey-rocky/).
 

@@ -84,6 +84,8 @@ const copy = {
 		note: 'Affiliate links: if you buy through them, ROBOT éducatif may earn a commission, at no extra cost to you. Each shop sets the minimum spend, excluded products and whether codes can be combined. Read those conditions on the shop before you pay.',
 		caNote:
 			'This Canada page does not show a British or euro price as if it were Canadian. There is no Canadian-dollar snapshot: use the price Amazon.ca displays for the named model.',
+		usNote:
+			'Amazon.com links on this page use affiliate tag roboteducatif-20. US dollar prices are not frozen on this site — open each listing on Amazon.com and confirm today’s price before Black Friday checkout (sales tax depends on your state).',
 		ukNote: mention
 			? `Amazon.co.uk prices below were read on ${snap?.releveAffichage} (Europe/Paris). ${mention}`
 			: 'Amazon.co.uk prices are shown only when the latest snapshot includes a pound price for that model.',
@@ -415,7 +417,8 @@ const shellyShop =
 				? 'https://www.shelly.com/es'
 				: 'https://www.shelly.com/en';
 const shellyUrl = `https://www.awin1.com/cread.php?awinmid=114660&awinaffid=3126073&ued=${encodeURIComponent(shellyShop)}`;
-const priceNote = market === 'ca' ? c.caNote : market === 'uk' || locale === 'en' ? c.ukNote : c.priceNote;
+const priceNote =
+	market === 'ca' ? c.caNote : market === 'us' ? c.usNote : market === 'uk' ? c.ukNote : c.priceNote;
 
 const cards = PRODUCTS.map((p) => {
 	const offer = amazonOffer(market, p.asin);

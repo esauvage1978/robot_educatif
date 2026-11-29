@@ -14,13 +14,19 @@ import { EN_PAGES, slugOf } from '../lib/i18n.mjs';
 const { market: propMarket, lang = 'en' } = Astro.props;
 const market = propMarket ?? (Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '').startsWith('/ca') ? 'ca' : Astro.url.pathname.includes('/en') ? 'us' : 'uk');
 const isCa = market === 'ca';
-const catalogMarket = isCa ? 'ca' : market === 'us' ? 'us' : 'uk';
+const isUs = market === 'us';
+const catalogMarket = isCa ? 'ca' : isUs ? 'us' : 'uk';
 const TITLE = isCa
 	? 'Coding robots & smart home — guides for Canada'
-	: 'Coding robots & smart home — guides for UK, US & Canada';
+	: isUs
+		? 'US educational coding robots & smart home — parent guides (2026)'
+		: 'Coding robots & smart home — guides for UK, US & Canada';
 const DESCRIPTION = isCa
 	? 'Independent guides for Canadian families and teachers: coding robots by age, Arduino kits, Raspberry Pi and mBlock. Shop links open Amazon.ca; the price is the one shown there.'
-	: 'Independent guides for parents and teachers: coding robots by age, Arduino kits, Raspberry Pi, mBlock tutorials, and smart home for UK, US and Canadian homes.';
+	: isUs
+		? 'Independent buying guides for US parents and teachers: programmable robots by grade, mBlock on Windows, Arduino kits and ESPHome — Amazon.com links (USD) with age 6–15 comparisons.'
+		: 'Independent guides for parents and teachers: coding robots by age, Arduino kits, Raspberry Pi, mBlock tutorials, and smart home for UK, US and Canadian homes.';
+const HOME_PREFIX = isCa ? '/ca/' : isUs ? '/en/' : '/uk/';
 const card = (href) => {
 	const p = EN_PAGES.find((x) => x.href === href);
 	const ill = getIllustration(slugOf(p.fr));
@@ -34,8 +40,19 @@ const heroMbot2Href = amazonListingUrl({
 	query: 'Makeblock mBot2',
 	market: catalogMarket,
 });
-const heroAmazonLabel = isCa ? "See today's price" : 'See on Amazon';
-const christmasHref = isCa ? '/ca/educational-robot-christmas-gifts-2026/' : '/en/educational-robot-christmas-gifts-2026/';
+const heroAmazonLabel = isCa || isUs ? "See today's price on Amazon" : 'See on Amazon';
+const christmasHref = isCa
+	? '/ca/educational-robot-christmas-gifts-2026/'
+	: isUs
+		? '/en/educational-robot-christmas-gifts-2026/'
+		: '/en/educational-robot-christmas-gifts-2026/';
+const heroBadge = isUs ? '🦃 Updated for US families — fall 2026' : '🎄 Christmas 2026 guide updated';
+const heroH1 = isUs
+	? 'Pick a coding robot <em>by US grade level</em>, not marketing hype'
+	: 'The right educational robot, <em>chosen by age</em> for your child';
+const heroLead = isUs
+	? 'mBot, Botley, Arduino car kits: independent comparisons for grades 1–8 with Amazon.com links, Windows mBlock setup tips and smart-home guides for American homes.'
+	: 'mBot, coding robots, Arduino kits: our comparisons by age (6 to 15) to give a gift that actually teaches coding.';
 const heroImage = withImageVersion(withBase('/mbot2-hero-v2.webp'));
 const comparisons = [
 	{
@@ -54,12 +71,43 @@ const tutorials = [
 	{ ...card('/en/first-mbot-program/'), desc: 'Upload a first Scratch-style project: motors, ultrasonic sensor and line follower in one session.' },
 	{ ...card('/en/arduino-robot-kit-for-kids/'), desc: 'Where typed C/C++ Arduino cars fit after block coding — wiring safety and IDE basics.' },
 ];
-const ages = [
-	{ badge: 'Ages 6–8', title: 'First coding robot', text: 'Block coding, ready-built robot, simple sensor challenges', detail: 'Typical pick: mBot with adult help for screws and USB — about 90 minutes first session.', href: '/en/best-programmable-robot-for-kids/' },
-	{ badge: 'Ages 9–12', title: 'Blocks to Python', text: 'Scratch-style blocks first, then typed Python on mBot2', detail: 'mBot2 adds Wi‑Fi and CyberPi; budget 30–60 min for Bluetooth pairing on Windows.', href: '/en/best-programmable-robot-for-kids/' },
-	{ badge: 'Ages 13+', title: 'Arduino robot kits', text: 'Wiring, C/C++ in the Arduino IDE, longer projects', detail: 'ELEGOO Smart Robot Car after mBlock — solderless breadboard and motor drivers.', href: '/en/arduino-robot-kit-for-kids/' },
-	{ badge: 'Ages 12+', title: 'Raspberry Pi', text: 'A real Linux computer for Python, cameras and home projects', detail: 'Pi 5 (4 GB+) for Home Assistant or vision — compare Pi 3/4/5 before buying.', href: '/en/raspberry-pi-3-vs-4-vs-5/' },
-];
+const ages = isUs
+	? [
+			{
+				badge: 'Grades 1–3',
+				title: 'First screen-light robot',
+				text: 'Arrow-card Botley or short mBlock demos with an adult',
+				detail: 'Budget one hour for USB drivers on a Windows laptop — common in US homework setup.',
+				href: '/en/best-programmable-robot-for-kids/',
+			},
+			{
+				badge: 'Grades 3–6',
+				title: 'Scratch blocks on wheels',
+				text: 'Makeblock mBot, line follower and ultrasonic missions',
+				detail: 'Pairs with many district Scratch units; confirm Amazon.com bundle has the ultrasonic module.',
+				href: '/en/best-programmable-robot-for-kids/',
+			},
+			{
+				badge: 'Grades 6–8',
+				title: 'Python-ready mBot2',
+				text: 'CyberPi display, Wi‑Fi labs, longer STEM fair projects',
+				detail: 'Plan 45–60 minutes first Bluetooth session on Windows 11 before after-school club night.',
+				href: '/en/best-programmable-robot-for-kids/',
+			},
+			{
+				badge: 'High school+',
+				title: 'Arduino & Raspberry Pi',
+				text: 'Typed C++ cars or Linux boards for AP-style projects',
+				detail: 'ELEGOO car or Pi 5 — compare RAM before buying sensors for Home Assistant.',
+				href: '/en/arduino-robot-kit-for-kids/',
+			},
+		]
+	: [
+			{ badge: 'Ages 6–8', title: 'First coding robot', text: 'Block coding, ready-built robot, simple sensor challenges', detail: 'Typical pick: mBot with adult help for screws and USB — about 90 minutes first session.', href: `${HOME_PREFIX}best-programmable-robot-for-kids/` },
+			{ badge: 'Ages 9–12', title: 'Blocks to Python', text: 'Scratch-style blocks first, then typed Python on mBot2', detail: 'mBot2 adds Wi‑Fi and CyberPi; budget 30–60 min for Bluetooth pairing on Windows.', href: `${HOME_PREFIX}best-programmable-robot-for-kids/` },
+			{ badge: 'Ages 13+', title: 'Arduino robot kits', text: 'Wiring, C/C++ in the Arduino IDE, longer projects', detail: 'ELEGOO Smart Robot Car after mBlock — solderless breadboard and motor drivers.', href: `${HOME_PREFIX}arduino-robot-kit-for-kids/` },
+			{ badge: 'Ages 12+', title: 'Raspberry Pi', text: 'A real Linux computer for Python, cameras and home projects', detail: 'Pi 5 (4 GB+) for Home Assistant or vision — compare Pi 3/4/5 before buying.', href: `${HOME_PREFIX}raspberry-pi-3-vs-4-vs-5/` },
+		];
 
 import { getProductImage } from '../lib/amazonImage';
 import { buildHomePopularProducts } from '../lib/homePopularProducts.mjs';
@@ -633,21 +681,29 @@ const popularProducts = popularBase.map((product) => ({
 			<section class="hero">
 				<div class="hero-inner">
 					<div class="hero-content">
-						<span class="badge">🎄 Christmas 2026 guide updated</span>
-						<h1>The right educational robot, <em>chosen by age</em> for your child</h1>
-						<p class="hero-lead">
-							mBot, coding robots, Arduino kits: our comparisons by age (6 to 15) to give a gift that actually teaches coding.
-						</p>
+						<span class="badge">{heroBadge}</span>
+						<h1 set:html={heroH1} />
+						<p class="hero-lead">{heroLead}</p>
 						<div class="hero-ctas">
 							<a href={withBase(christmasHref)} class="btn btn-primary">
-								<span class="hide-m">See the Christmas </span><span class="show-m">Christmas </span>guide →
+								{isUs ? (
+									<>
+										<span class="hide-m">Holiday robot gifts </span>
+										<span class="show-m">Holiday gifts </span>2026 →
+									</>
+								) : (
+									<>
+										<span class="hide-m">See the Christmas </span>
+										<span class="show-m">Christmas </span>guide →
+									</>
+								)}
 							</a>
-							<a href={withBase('/en/best-programmable-robot-for-kids/')} class="btn btn-secondary">
-								Choose by age
+							<a href={withBase(`${HOME_PREFIX}best-programmable-robot-for-kids/`)} class="btn btn-secondary">
+								{isUs ? 'Compare by grade' : 'Choose by age'}
 							</a>
 						</div>
 						<div class="trust-signals">
-							<span>📚 <b>{EN_PAGES.length} guides</b> in English</span>
+							<span>📚 <b>{EN_PAGES.length} guides</b> {isUs ? 'for US readers' : 'in English'}</span>
 						</div>
 					</div>
 					<div class="hero-card">
@@ -683,10 +739,17 @@ const popularProducts = popularBase.map((product) => ({
 								<h2>Shopping from Canada</h2>
 								<p>The buttons on this page open <strong>Amazon.ca</strong>. There is no Canadian-dollar price list on the site, so the price to use is the one Amazon.ca shows, GST or HST included at checkout. The buying guides themselves are the English ones, starting with <a href={withBase('/en/best-programmable-robot-for-kids/')}>robots by age</a> and <a href={withBase('/ca/educational-robot-christmas-gifts-2026/')}>Christmas gifts</a>.</p>
 							</>
+						) : isUs ? (
+							<>
+								<h2>Shopping from the United States</h2>
+								<p>
+									Buttons on this homepage open <strong>Amazon.com</strong> (affiliate tag roboteducatif-20). Prices appear in <strong>USD</strong>; your state adds sales tax at checkout. Need UK VAT pricing or Type G plug notes? Use the <a href={withBase('/uk/')}>UK homepage</a> instead. Canadian shoppers: <a href={withBase('/ca/')}>Amazon.ca hub</a>.
+								</p>
+							</>
 						) : (
 							<>
 								<h2>🇨🇦 Canadian readers</h2>
-								<p>The <a href={withBase('/ca/')}>Canada homepage</a> uses <strong>Amazon.ca</strong> links. <strong>US readers</strong> use <a href={withBase('/us/')}>/us/</a> with <strong>Amazon.com</strong> links. <strong>UK readers</strong> use <a href={withBase('/uk/')}>/uk/</a>, with Type G plug examples. Start with <a href={withBase('/en/best-programmable-robot-for-kids/')}>buying guides</a>.</p>
+								<p>The <a href={withBase('/ca/')}>Canada homepage</a> uses <strong>Amazon.ca</strong> links. <strong>US readers</strong> use <a href={withBase('/en/')}>/en/</a> with <strong>Amazon.com</strong> links. <strong>UK readers</strong> use <a href={withBase('/uk/')}>/uk/</a>, with Type G plug examples. Start with <a href={withBase('/uk/best-programmable-robot-for-kids/')}>buying guides</a>.</p>
 							</>
 						)}
 					</div>

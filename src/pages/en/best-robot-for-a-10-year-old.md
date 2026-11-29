@@ -1,13 +1,13 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "Best robot for a 10-year-old (Christmas 2026)"
-description: "Which coding robot at 10? mBot2, Ranger or Codey Rocky: level, languages and our number-one pick."
-updated: "29 October 2026"
+title: "Best coding robot for a 10-year-old (US 5th grade, 2026)"
+description: "Which STEM robot at age 10 / grade 5? mBot2, Ranger or Codey Rocky — languages, Amazon.com bundles and our top US pick."
+updated: "29 November 2026"
 ---
 
-Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. No price is shown: offers change, and a figure copied from a French shop would not be a checked price in the UK, the US or Canada. Open the link for your shop, then confirm today's price, the exact kit name and delivery.
+Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. Offers on **Amazon.com** change daily — open the listing for your ASIN, confirm today's **USD** price, the exact kit name and delivery before checkout (sales tax varies by state).
 
-**At 10, buy a robot that starts in blocks and can move to Python, if you want one purchase to last.** In England this is often Year 5; in the US, 5th grade. If the child is happy in Scratch-style blocks and the budget is tighter, the original mBot is still the right robot. If they mostly want to build three different machines, look at mBot Ranger. An Arduino car is a different hobby: the maker of the ELEGOO Smart Robot Car V4.0 rates it 13+, so at 10 it is an adult-led project, not a toy they wire alone.
+**At 10 (US grade 5), buy a robot that starts in blocks and can move to Python if you want one purchase to last through middle school.** If the child is happy in Scratch-style blocks and the budget is tighter, the original mBot is still the right robot. If they mostly want to build three different machines, look at mBot Ranger. An Arduino car is a different hobby: the maker of the ELEGOO Smart Robot Car V4.0 rates it 13+, so at 10 it is an adult-led project, not a toy they wire alone.
 
 Plan about an hour of your time before the first session to [install mBlock 5](/en/install-mblock-5-windows/) and check the connection. The child should not meet a driver error as their first coding experience.
 
