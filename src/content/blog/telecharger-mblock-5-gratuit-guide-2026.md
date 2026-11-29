@@ -163,7 +163,6 @@ Vous téléchargez mBlock 5 pour préparer un cadeau ou équiper un atelier ? Vo
     <p style="margin:0 0 0.75rem;font-weight:700;"><a href="https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">Tarif indicatif : ~85–109 € (vérifier le prix du jour)</a></p>
     <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
       <a href="https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank" class="affiliate-link" data-product-id="mbot" data-placement="content" style="background:#ff9900;color:#111;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Voir le prix du jour sur Amazon</a>
-      
     </div>
   </div>
   <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
@@ -172,7 +171,6 @@ Vous téléchargez mBlock 5 pour préparer un cadeau ou équiper un atelier ? Vo
     <p style="margin:0 0 0.75rem;font-weight:700;"><a href="https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">Tarif indicatif : ~159–179 € (vérifier le prix du jour)</a></p>
     <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
       <a href="https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank" class="affiliate-link" data-product-id="mbot2" data-placement="content" style="background:#ff9900;color:#111;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Voir le prix du jour sur Amazon</a>
-      
     </div>
   </div>
 </div>

@@ -34,8 +34,6 @@ relatedLinks:
     <p class="noel26-price"><a href="https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21" target="_blank" rel="nofollow sponsored noopener">89,99 € sur Amazon.fr le 9 novembre 2026</a></p>
     <div class="noel26-btns">
       <a href="https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21" target="_blank" rel="nofollow sponsored noopener" class="noel26-btn noel26-btn--amz">🛒 Voir sur Amazon →</a>
-      
-      
     </div>
   </article>
   <article class="noel26-card">
@@ -45,8 +43,6 @@ relatedLinks:
     <p class="noel26-price"><a href="https://www.amazon.fr/dp/B07CGH8NZ7?tag=manuso06-21" target="_blank" rel="nofollow sponsored noopener">149,99 € sur Amazon.fr le 9 novembre 2026</a></p>
     <div class="noel26-btns">
       <a href="https://www.amazon.fr/dp/B07CGH8NZ7?tag=manuso06-21" target="_blank" rel="nofollow sponsored noopener" class="noel26-btn noel26-btn--amz">🛒 Voir sur Amazon →</a>
-      
-      
     </div>
   </article>
   <article class="noel26-card">
@@ -56,8 +52,6 @@ relatedLinks:
     <p class="noel26-price"><a href="https://www.amazon.fr/dp/B07GVD6GQH?tag=manuso06-21" target="_blank" rel="nofollow sponsored noopener">39,99 € sur Amazon.fr le 9 novembre 2026</a></p>
     <div class="noel26-btns">
       <a href="https://www.amazon.fr/dp/B07GVD6GQH?tag=manuso06-21" target="_blank" rel="nofollow sponsored noopener" class="noel26-btn noel26-btn--amz">🛒 Voir sur Amazon →</a>
-      
-      
     </div>
   </article>
   </div>
