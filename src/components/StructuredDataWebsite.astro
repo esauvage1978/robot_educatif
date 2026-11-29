@@ -25,9 +25,8 @@ const organizationJsonLd = {
 	name: SITE_TITLE,
 	url: siteUrl,
 	logo: new URL('/favicon.png', Astro.site).toString(),
-	sameAs: [],
 };
 ---
 
-<script type="application/ld+json" set:html={JSON.stringify(websiteJsonLd)} />
-<script type="application/ld+json" set:html={JSON.stringify(organizationJsonLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(websiteJsonLd).replace(/</g, '\\u003c')} />
+<script type="application/ld+json" set:html={JSON.stringify(organizationJsonLd).replace(/</g, '\\u003c')} />

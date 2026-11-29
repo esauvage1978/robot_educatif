@@ -29,4 +29,4 @@ const list =
 		: null;
 ---
 
-{list && <script type="application/ld+json" set:html={JSON.stringify(list)} />}
+{list && <script type="application/ld+json" set:html={JSON.stringify(list).replace(/</g, '\\u003c')} />}

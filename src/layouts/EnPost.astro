@@ -20,6 +20,7 @@ import { resolveArticleOgImage } from '../lib/articleOgImage.mjs';
 import { withBase } from '../lib/siteUrl';
 import ArticleByline from '../components/ArticleByline.astro';
 import StructuredDataArticle from '../components/StructuredDataArticle.astro';
+import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
 import { guideArticleDates } from '../lib/guideArticleDates.mjs';
 import EditorialReadAlso from '../components/EditorialReadAlso.astro';
 import GscIntentCta from '../components/GscIntentCta.astro';
@@ -50,6 +51,7 @@ const reviewPage = reviewPageForPath(_n);
 const isReviewLayout = Boolean(reviewPage?.review);
 const reviewOffer = reviewPage?.offer ?? null;
 const gscIntent = gscIntentForPath(Astro.url.pathname);
+const homeUrl = isNlPage ? '/nl/' : _n.startsWith('/uk/') ? '/uk/' : _n.startsWith('/ca/') ? '/ca/' : '/en/';
 const noelHref =
 	NOEL_PATHS[
 		Astro.url.pathname.includes('/uk/')
@@ -70,6 +72,7 @@ const noelHref =
 			heroImage={ogImage}
 			articleSlug={articleSlug}
 		/>
+		<StructuredDataBreadcrumb items={[{ name: 'Home', url: homeUrl }, { name: title, url: _n }]} />
 		<StructuredDataFaq items={fm.faqSchema} />
 		<style>
 			main {

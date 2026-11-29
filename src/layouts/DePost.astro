@@ -18,6 +18,7 @@ import { resolveArticleOgImage } from '../lib/articleOgImage.mjs';
 import { withBase } from '../lib/siteUrl';
 import ArticleByline from '../components/ArticleByline.astro';
 import StructuredDataArticle from '../components/StructuredDataArticle.astro';
+import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
 import { guideArticleDates } from '../lib/guideArticleDates.mjs';
 import EditorialReadAlso from '../components/EditorialReadAlso.astro';
 import GscIntentCta from '../components/GscIntentCta.astro';
@@ -56,6 +57,7 @@ const noelHref = NOEL_PATHS.de;
 			heroImage={ogImage}
 			articleSlug={articleSlug}
 		/>
+		<StructuredDataBreadcrumb items={[{ name: 'Startseite', url: '/de/' }, { name: title, url: Astro.url.pathname.endsWith('/') ? Astro.url.pathname : Astro.url.pathname + '/' }]} />
 		<StructuredDataFaq items={fm.faqSchema} />
 		<style>
 			main {

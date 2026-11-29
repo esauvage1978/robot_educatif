@@ -22,4 +22,4 @@ const breadcrumbJsonLd = {
 };
 ---
 
-<script type="application/ld+json" set:html={JSON.stringify(breadcrumbJsonLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(breadcrumbJsonLd).replace(/</g, '\\u003c')} />
