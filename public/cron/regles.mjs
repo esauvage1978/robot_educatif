@@ -412,7 +412,7 @@ function membreActif(valeur) {
   return /active|join|approved|accepted/.test(s);
 }
 
-export function fluxDuTableau(texte) {
+export function fluxDuTableau(texte, options = {}) {
   const table = parserCsv(texte);
   if (table.length < 2) return [];
   const headers = table[0].map((h) => h.trim().toLowerCase().replace(/\s+/g, ' '));
@@ -428,7 +428,7 @@ export function fluxDuTableau(texte) {
   for (const cells of table.slice(1)) {
     const mid = String(cells[iAdv] || '').trim();
     const fid = String(cells[iFeed] || '').trim();
-    if (!MIDS.has(mid) || !/^\d+$/.test(fid)) continue;
+    if ((!options.tous && !MIDS.has(mid)) || !/^\d+$/.test(fid)) continue;
     if (iMem >= 0 && !membreActif(cells[iMem])) continue;
     feeds.push({
       mid,

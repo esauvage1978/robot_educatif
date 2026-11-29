@@ -4,6 +4,9 @@
  * Clé : variable AWIN_FEED_API_KEY, ou ../../prive/awin-product-feed.key
  * (en local : scan3dlab/prive/ ; sur le serveur : un cran au-dessus de la racine du site).
  * Amazon et le HTML des boutiques ne sont pas lus.
+ * Étape supplémentaire : contrôle des liens /go/ partenaires (hors Amazon) dans les flux,
+ * rapport quotidien dans data_update, prix partenaires ajoutés à prix-suivis.json.
+ * Aucune requête vers les sites marchands, aucun clic Awin.
  */
 import fs from 'node:fs';
 import os from 'node:os';
@@ -25,6 +28,7 @@ import {
   normaliserLigne,
   selectionner,
 } from './regles.mjs';
+import { chargerLiensPartenaires, creerControle, dossierDataUpdate, eanNormal as eanNormalLien } from './controle-liens.mjs';
 
 const ici = path.dirname(fileURLToPath(import.meta.url));
 const fichierPrix = path.join(ici, '..', 'prix-du-jour.json');
@@ -325,6 +329,37 @@ async function main() {
     return;
   }
 
+  const racineSite = path.join(ici, '..', '..');
+  const chargeLiens = chargerLiensPartenaires(racineSite);
+  const controle = creerControle({
+    liens: chargeLiens.liens,
+    aujourdhui,
+    site: path.basename(racineSite),
+    domaine: chargeLiens.domaine || '',
+    dossierRapports: dossierDataUpdate(racineSite),
+  });
+  const midsPartenaires = new Set(PARTENAIRES.map((p) => p.mid));
+  const extras = new Set(controle.midsALire().filter((mid) => !midsPartenaires.has(mid)));
+  for (const mid of extras) {
+    if (!parMid.has(mid)) parMid.set(mid, []);
+  }
+  const feedsTous = fluxDuTableau(texteListe, { tous: true });
+  for (const feed of feedsTous) {
+    if (!extras.has(feed.mid)) continue;
+    parMid.get(feed.mid).push(feed);
+  }
+  for (const mid of extras) {
+    const liste = parMid.get(mid) || [];
+    if (FLUX_SANS_PLAFOND.has(String(mid))) continue;
+    const meilleur = new Map();
+    for (const feed of liste) {
+      const deja = meilleur.get(feed.langue || '*');
+      if (!deja || feed.produits > deja.produits) meilleur.set(feed.langue || '*', feed);
+    }
+    liste.length = 0;
+    liste.push(...meilleur.values());
+  }
+
   const suivis = lireSuivis();
   const suivisParEan = new Map(suivis.flatMap((p) => p.eans14.map((e) => [e, p])));
   const trouves = new Map();
@@ -369,11 +404,13 @@ async function main() {
           if (chercher && p.mid === chercherMid && chercher.test(String(row.product_name || ''))) {
             console.log(`[chercher] ${p.nom} | ${String(row.product_name || '').slice(0, 120)} | marque=${row.brand_name || ''} | ean=${row.ean || ''} | prix=${row.search_price || ''} | stock=${row.in_stock || ''} | id=${row.merchant_product_id || row.aw_product_id || ''}`);
           }
+          controle.voir(p.mid, ligne, row);
           if (!ligne) return;
           if (mots.length && mots.some((mot) => String(ligne.nom || '').toLowerCase().includes(mot))) return;
           duMid.push(ligne);
           lus += 1;
         });
+        controle.marquerFeed(p.mid, 'ok');
         if (FLUX_SANS_PLAFOND.has(String(p.mid))) {
           const mem = Math.round(process.memoryUsage().rss / 1e6);
           console.log(`${p.nom} flux ${feed.fid} : ${info.lignes} lignes lues, ${lus} retenues, ${Math.round(info.taille / 1e6)} Mo compressé, ${Math.round(info.octets / 1e6)} Mo décompressé, ${Math.round((Date.now() - debut) / 1000)} s, mémoire ${mem} Mo.`);
@@ -384,6 +421,7 @@ async function main() {
         duMid.length = lignesAvant;
         ok = false;
         etat.get(p.mid).code = rediger(err.message, cle).slice(0, 80);
+        controle.marquerFeed(p.mid, 'erreur');
         console.error(`${p.nom} flux ${feed.fid} : ${rediger(err.message, cle)}`);
       }
     }
@@ -392,6 +430,22 @@ async function main() {
       complets.push(p.mid);
       etat.get(p.mid).flux = 'ok';
       for (const ligne of duMid) lignes.push(ligne);
+    }
+  }
+
+  for (const mid of extras) {
+    const liste = parMid.get(mid) || [];
+    if (!liste.length) continue;
+    for (const feed of liste) {
+      try {
+        await lireFluxEnContinu(cle, feed, mid, (ligne, row) => {
+          controle.voir(mid, ligne, row);
+        });
+        controle.marquerFeed(mid, 'ok');
+      } catch (err) {
+        controle.marquerFeed(mid, 'erreur');
+        console.error(`Contrôle liens mid ${mid} flux ${feed.fid} : ${rediger(err.message, cle)}`);
+      }
     }
   }
 
@@ -414,8 +468,23 @@ async function main() {
   ecrire(fichierHistorique, historique);
   ecrire(fichierPrix, publication);
   if (fs.existsSync(path.dirname(fichierSrc))) ecrire(fichierSrc, publication);
-  if (suivis.length) {
-    const lusParMid = new Set(complets);
+  const etatConnu = new Map();
+  for (const p of PARTENAIRES) {
+    const liste = parMid.get(p.mid) || [];
+    if (!liste.length) etatConnu.set(String(p.mid), 'absent');
+    else if (complets.includes(p.mid)) etatConnu.set(String(p.mid), 'ok');
+    else etatConnu.set(String(p.mid), 'erreur');
+  }
+  let resultatLiens = { offres: [], totaux: { liensNonAmazon: 0, parVerdict: {} } };
+  try {
+    resultatLiens = controle.finaliser({ etatConnu });
+  } catch (err) {
+    console.error(`Contrôle des liens partenaires : ${err.message}`);
+  }
+
+  const lusParMid = new Set(complets);
+  const offresLiens = resultatLiens.offres || [];
+  if (suivis.length || offresLiens.length) {
     const prixSuivis = {
       version: 1,
       genereLe: aujourdhui,
@@ -427,6 +496,30 @@ async function main() {
         offres: [...trouves.values()].filter((o) => o.ean === s.ean && lusParMid.has(o.mid)),
       })),
     };
+    for (const offre of offresLiens) {
+      const ean14 = offre.ean14 || eanNormal(offre.ean) || eanNormalLien(offre.ean);
+      let prod = prixSuivis.produits.find((s) => eanNormal(s.ean) === ean14 || s.ean === offre.ean);
+      if (!prod) {
+        prod = { ean: offre.ean, nom: offre.nom, asin: offre.asin || '', offres: [] };
+        prixSuivis.produits.push(prod);
+      }
+      if (prod.offres.some((o) => String(o.mid) === String(offre.mid))) continue;
+      prod.offres.push({
+        ean: prod.ean,
+        eanBoutique: offre.eanBoutique,
+        nom: offre.nom,
+        asin: offre.asin || prod.asin || '',
+        mid: offre.mid,
+        boutique: offre.boutique,
+        prix: offre.prix,
+        devise: offre.devise,
+        url: offre.url,
+        nomBoutique: offre.nomBoutique,
+        idBoutique: offre.idBoutique,
+        stock: offre.stock,
+        releve: offre.releve,
+      });
+    }
     ecrire(fichierSuivisPublic, prixSuivis);
     if (fs.existsSync(path.dirname(fichierSuivisSrc))) ecrire(fichierSuivisSrc, prixSuivis);
     for (const s of prixSuivis.produits) {
