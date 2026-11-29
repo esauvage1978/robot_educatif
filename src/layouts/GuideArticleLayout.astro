@@ -17,6 +17,19 @@ import StructuredDataFaq from '../components/StructuredDataFaq.astro';
 import AffiliateDisclosure from '../components/AffiliateDisclosure.astro';
 import GuideIcon from '../components/guide-template/GuideIcon.astro';
 import GuideProductCard from '../components/guide-template/GuideProductCard.astro';
+import GuidePageRating from '../components/guide-template/GuidePageRating.astro';
+import ArticleQuestionForm from '../components/ArticleQuestionForm.astro';
+import ArticleEngagement from '../components/ArticleEngagement.astro';
+import ShareButtons from '../components/ShareButtons.astro';
+import FollowBlock from '../components/FollowBlock.astro';
+import PinterestShare from '../components/PinterestShare.astro';
+import EditorialReadAlso from '../components/EditorialReadAlso.astro';
+import GscIntentCta from '../components/GscIntentCta.astro';
+import ChooseRobotBox from '../components/ChooseRobotBox.astro';
+import { CHOOSE_ROBOT_SLUGS } from '../lib/chooseRobotLinks';
+import { gscIntentForSlug } from '../lib/gscIntentPages.mjs';
+import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
+import { categoryToSlug } from '../lib/categories';
 import { withBase } from '../lib/siteUrl';
 import type { GuideTemplate } from '../data/guideTemplates/types';
 
@@ -30,9 +43,47 @@ interface Props {
 	/** Page d'aperçu : noindex, pas de suivi de vue, pas de JSON-LD */
 	preview?: boolean;
 	minutes?: number;
+	shareTitle?: string;
+	shareDescription?: string;
+	categories?: string[];
+	relatedLinks?: { title: string; href: string }[];
 }
 
-const { guide, title, description, pubDate, updatedDate, articleSlug, preview = false, minutes } = Astro.props;
+const {
+	guide,
+	title,
+	description,
+	pubDate,
+	updatedDate,
+	articleSlug,
+	preview = false,
+	minutes,
+	shareTitle,
+	shareDescription,
+	categories = [],
+	relatedLinks = [],
+} = Astro.props;
+
+/* Mêmes blocs que BlogPost (aucune régression) : prix du jour + partenaires (GscIntentCta),
+   « À lire aussi » éditorial, liens de l'ancienne colonne, partage, suivre, notation, question, vues. */
+const articlePath = `/${articleSlug}/`;
+const gscIntent = gscIntentForSlug(articleSlug);
+const noelHref = NOEL_PATHS.fr;
+const chooseRobotAges = CHOOSE_ROBOT_SLUGS[articleSlug];
+const supabaseUrl = import.meta.env.PUBLIC_SUPABASE_URL?.replace(/\/$/, '') ?? '';
+const supabaseKey = import.meta.env.PUBLIC_SUPABASE_ANON_KEY ?? '';
+const showArticleEngagement = Boolean(supabaseUrl && supabaseKey && articleSlug && !preview);
+const pageUrl = new URL(articlePath, Astro.site).toString();
+let pinterestMediaUrl = '';
+try {
+	const fs = await import('node:fs');
+	const path = await import('node:path');
+	if (fs.existsSync(path.join(process.cwd(), 'public', 'pinterest', `${articleSlug}-1.jpg`))) {
+		pinterestMediaUrl = new URL(`/pinterest/${articleSlug}-1.jpg`, Astro.site).toString();
+	}
+} catch {
+	// pas d'image Pinterest
+}
 
 const stripHtml = (s: string) =>
 	s
@@ -126,6 +177,27 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 								</p>
 							</div>
 						</div>
+						{(categories.length > 0 || pinterestMediaUrl || showArticleEngagement) && (
+							<div class="gt-meta">
+								{categories.length > 0 && (
+									<ul class="gt-cats" aria-label="Catégories de l’article">
+										{categories.map((cat) => (
+											<li><a href={withBase(`/categorie/${categoryToSlug(cat)}/`)}>{cat}</a></li>
+										))}
+									</ul>
+								)}
+								{showArticleEngagement && <ArticleEngagement articleSlug={articleSlug} variant="hero" />}
+								{pinterestMediaUrl && (
+									<PinterestShare
+										url={pageUrl}
+										description={`${title} - ${shareDescription ?? description}`}
+										media={pinterestMediaUrl}
+										variant="button"
+										class="pinterest-hero-button"
+									/>
+								)}
+							</div>
+						)}
 					</div>
 					<figure class="gt-hero__media">
 						<img
@@ -187,8 +259,23 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 					</div>
 				</section>
 
-				<div class="gt-prose prose">
+				{gscIntent && (
+					<section class="gt-compare" aria-labelledby="gt-compare-title">
+						<h2 id="gt-compare-title" class="gt-h2">Comparer les prix du jour et les boutiques</h2>
+						<p class="gt-section-intro">
+							Les prix bougent souvent avant Noël. Ce comparatif reprend les modèles du guide avec le dernier prix relevé sur Amazon.fr et les autres boutiques partenaires où les trouver.
+						</p>
+						<div class="gt-compare__inner prose">
+							{!gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
+							{!gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
+						</div>
+					</section>
+				)}
+
+				<div class:list={['gt-prose prose', `prose--slug-${articleSlug}`]}>
 					<slot />
+					{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
+					{chooseRobotAges && <ChooseRobotBox ages={chooseRobotAges} />}
 				</div>
 
 				<section class="gt-faq" aria-labelledby="gt-faq-title">
@@ -221,6 +308,30 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 							</li>
 						))}
 					</ul>
+					<EditorialReadAlso pathname={articlePath} />
+					{relatedLinks.length > 0 && (
+						<div class="gt-related">
+							<h3 class="gt-related__title">Sur le même sujet</h3>
+							<ul>
+								{relatedLinks.map((l) => (
+									<li><a href={withBase(l.href)}>{l.title}</a></li>
+								))}
+							</ul>
+						</div>
+					)}
+				</section>
+
+				<section class="gt-engage" aria-label="Partager, noter et poser une question">
+					<div class="gt-engage__row">
+						<ShareButtons
+							url={withBase(articlePath)}
+							title={shareTitle ?? title}
+							description={shareDescription ?? description}
+						/>
+						<FollowBlock />
+					</div>
+					<GuidePageRating />
+					<ArticleQuestionForm lang="fr" pageTitle={title} />
 				</section>
 			</div>
 		</main>
@@ -397,6 +508,62 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 	.guide-tpl .gt-readalso__text { color: var(--gt-muted); padding: 0 1rem; font-size: 0.93rem; line-height: 1.5; }
 	.guide-tpl .gt-readalso__card:hover .gt-readalso__title { text-decoration: underline; }
 
+	/* Catégories, Pinterest */
+	.guide-tpl .gt-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 0.9rem; margin-top: 1.1rem; }
+	.guide-tpl .gt-cats { display: flex; flex-wrap: wrap; gap: 0.4rem; list-style: none; margin: 0; padding: 0; }
+	.guide-tpl .gt-cats a {
+		display: inline-block; padding: 0.3rem 0.7rem; border-radius: 999px; background: var(--gt-sage);
+		color: var(--gt-green); font-size: 0.85rem; font-weight: 600; text-decoration: none; border: 1px solid var(--gt-sage-strong);
+	}
+	.guide-tpl .gt-cats a:hover { background: var(--gt-sage-strong); }
+
+	/* Comparatif prix du jour (GscIntentCta) */
+	.guide-tpl .gt-compare { margin-bottom: 3rem; }
+	.guide-tpl .gt-compare__inner {
+		background: var(--gt-card); border: 1px solid var(--gt-border); border-radius: var(--gt-radius);
+		padding: 1.25rem 1.5rem; box-shadow: var(--gt-shadow); width: 100%; overflow-x: auto;
+	}
+	.guide-tpl .gt-compare__inner > :first-child { margin-top: 0; }
+
+	/* À lire aussi éditorial + liens de l'ancienne colonne */
+	.guide-tpl .gt-readalso .editorial-read-also { margin: 1.5rem 0 0; padding: 0; border: 0; background: none; }
+	.guide-tpl .gt-readalso .editorial-read-also h2 {
+		position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+	}
+	.guide-tpl .gt-readalso .editorial-read-also ul,
+	.guide-tpl .gt-related ul {
+		list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem 1.25rem;
+	}
+	.guide-tpl .gt-readalso .editorial-read-also li,
+	.guide-tpl .gt-related li { margin: 0; padding: 0; }
+	.guide-tpl .gt-readalso .editorial-read-also li::before,
+	.guide-tpl .gt-related li::before { content: none; }
+	.guide-tpl .gt-readalso .editorial-read-also li a,
+	.guide-tpl .gt-related li a {
+		display: block; padding: 0.7rem 0.9rem; background: var(--gt-card); border: 1px solid var(--gt-border);
+		border-radius: 12px; color: var(--gt-green-2); font-weight: 600; text-decoration: none; line-height: 1.35;
+	}
+	.guide-tpl .gt-readalso .editorial-read-also li a:hover,
+	.guide-tpl .gt-related li a:hover { border-color: var(--gt-sage-strong); background: var(--gt-sage); }
+	.guide-tpl .gt-related { margin-top: 1.5rem; }
+	.guide-tpl .gt-related__title { font-size: 1.05rem; color: var(--gt-text); margin: 0 0 0.6rem; }
+
+	/* Partage, notation, question */
+	.guide-tpl .gt-engage { margin-top: 3rem; display: grid; gap: 1.25rem; }
+	.guide-tpl .gt-engage__row {
+		display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;
+		background: var(--gt-card); border: 1px solid var(--gt-border); border-radius: var(--gt-radius); padding: 1rem 1.25rem;
+	}
+	.guide-tpl .gt-engage__row > * { margin: 0 !important; }
+	.guide-tpl .gt-engage #pr-widget { margin: 0 !important; border-radius: var(--gt-radius) !important; background: var(--gt-sage) !important; border-color: var(--gt-sage-strong) !important; }
+	.guide-tpl .gt-engage #pr-send { background: var(--gt-green) !important; }
+	.guide-tpl .gt-engage .pr-reasons button.on { background: var(--gt-green) !important; border-color: var(--gt-green) !important; }
+
+	/* Partenaires sur les fiches */
+	.guide-tpl .gp-card__partners { margin: 0.35rem 0 0; font-size: 0.85rem; color: var(--gt-muted); display: flex; flex-wrap: wrap; justify-content: center; gap: 0.35rem 0.6rem; }
+	.guide-tpl .gp-card__partners a { color: var(--gt-green-2); font-weight: 600; }
+	.guide-tpl .gp-card__price { margin: 0; font-size: 0.88rem; color: var(--gt-text); }
+
 	/* Tablette */
 	@media (max-width: 1060px) {
 		.guide-tpl .gt-points__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -425,5 +592,8 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 		.guide-tpl .gp-btn { white-space: normal; }
 		.guide-tpl .gt-prose { padding: 1.25rem 1.1rem; }
 		.guide-tpl .gt-readalso__grid { grid-template-columns: 1fr; }
+		.guide-tpl .gt-readalso .editorial-read-also ul, .guide-tpl .gt-related ul { grid-template-columns: 1fr; }
+		.guide-tpl .gt-compare__inner { padding: 1rem; }
+		.guide-tpl .gt-engage__row { flex-direction: column; align-items: flex-start; }
 	}
 </style>

@@ -72,6 +72,13 @@ export const guideRobotEnfant5Ans: GuideTemplate = {
 				"Une télécommande à flèches pour enregistrer une séquence jusqu'à 150 étapes, un capteur d'obstacles (un petit « œil » qui repère ce qui se trouve devant lui), 40 cartes de programmation, six plaques de jeu et 27 pièces pour construire des obstacles.",
 			toKnow:
 				"Plus cher que la souris Code & Go. Il faut un peu de place au sol, et l'adulte doit accompagner les premières séances pour expliquer les cartes de défis.",
+			partners: [
+				{
+					label: 'Cultura',
+					url: 'https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Dbotley%2Brobot%2Bprogrammable',
+				},
+				{ label: 'Eurekakids', url: 'https://www.awin1.com/cread.php?awinmid=131482&awinaffid=3126073&ued=https%3A%2F%2Fwww.eurekakids.fr%2F' },
+			],
 		},
 		{
 			id: 'code-and-go',
@@ -88,6 +95,13 @@ export const guideRobotEnfant5Ans: GuideTemplate = {
 				"Un plateau modulable avec murs, tunnels et cartes défis ; la souris se programme avec des boutons colorés sur son dos. Le principe se comprend en quelques minutes et le prix reste doux.",
 			toKnow:
 				"Pas de capteur : la souris suit exactement les ordres donnés, sans s'adapter. Les enfants à l'aise s'en lassent plus vite, et le labyrinthe comporte de petites pièces à ranger.",
+			partners: [
+				{
+					label: 'Cultura',
+					url: 'https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Dsouris%2Brobot%2Bprogrammable',
+				},
+				{ label: 'Eurekakids', url: 'https://www.awin1.com/cread.php?awinmid=131482&awinaffid=3126073&ued=https%3A%2F%2Fwww.eurekakids.fr%2F' },
+			],
 		},
 	],
 	faqTitle: 'FAQ, questions fréquentes',

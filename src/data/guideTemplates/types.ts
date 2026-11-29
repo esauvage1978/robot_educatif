@@ -26,6 +26,8 @@ export interface GuideProduct {
 	forWho: string;
 	strengths: string;
 	toKnow: string;
+	/** Autres boutiques partenaires (liens affiliés Awin, réécrits en /go/ au build) */
+	partners?: { label: string; url: string }[];
 }
 
 export interface GuideFaqItem {

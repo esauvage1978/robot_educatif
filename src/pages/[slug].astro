@@ -38,6 +38,10 @@ const guideTemplate = guideTemplateFor(articleSlug);
 		pubDate={post.data.pubDate}
 		updatedDate={post.data.updatedDate}
 		articleSlug={articleSlug}
+		shareTitle={post.data.shareTitle}
+		shareDescription={post.data.shareDescription}
+		categories={post.data.categories}
+		relatedLinks={post.data.relatedLinks}
 		minutes={Number.isFinite(minutesRead) ? minutesRead : undefined}
 	>
 		<Content />

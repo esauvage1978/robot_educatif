@@ -25,6 +25,10 @@ const { Content } = await render(post);
 	pubDate={post.data.pubDate}
 	updatedDate={post.data.updatedDate}
 	articleSlug={SLUG}
+	shareTitle={post.data.shareTitle}
+	shareDescription={post.data.shareDescription}
+	categories={post.data.categories}
+	relatedLinks={post.data.relatedLinks}
 	preview={true}
 >
 	<Content />

@@ -49,5 +49,13 @@ const href = `https://www.amazon.fr/dp/${product.asin}?tag=${amazonTag}`;
 			Voir le prix sur Amazon <GuideIcon name="arrow" size={18} />
 		</a>
 		<p class="gp-card__affiliate">Lien affilié</p>
+		{product.partners && product.partners.length > 0 && (
+			<p class="gp-card__partners">
+				<span>Aussi chez :</span>
+				{product.partners.map((pt) => (
+					<a href={pt.url} target="_blank" rel="sponsored nofollow noopener">{pt.label}</a>
+				))}
+			</p>
+		)}
 	</div>
 </article>
