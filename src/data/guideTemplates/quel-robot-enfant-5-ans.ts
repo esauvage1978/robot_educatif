@@ -62,6 +62,7 @@ export const guideRobotEnfant5Ans: GuideTemplate = {
 			name: 'Botley 2.0',
 			kicker: 'Learning Resources · robot de sol programmable',
 			asin: 'B083T58PKM',
+			ean: '0765023029383',
 			image: '/images/products/botley-2.webp',
 			imageAlt: 'Robot Botley 2.0 de Learning Resources avec sa télécommande à flèches',
 			imageWidth: 600,
@@ -75,9 +76,10 @@ export const guideRobotEnfant5Ans: GuideTemplate = {
 			partners: [
 				{
 					label: 'Cultura',
+					mid: '113876',
 					url: 'https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Dbotley%2Brobot%2Bprogrammable',
 				},
-				{ label: 'Eurekakids', url: 'https://www.awin1.com/cread.php?awinmid=131482&awinaffid=3126073&ued=https%3A%2F%2Fwww.eurekakids.fr%2F' },
+				{ label: 'Eurekakids', mid: '131482', url: 'https://www.awin1.com/cread.php?awinmid=131482&awinaffid=3126073&ued=https%3A%2F%2Fwww.eurekakids.fr%2F' },
 			],
 		},
 		{
@@ -85,6 +87,7 @@ export const guideRobotEnfant5Ans: GuideTemplate = {
 			name: 'Code & Go, la souris robot',
 			kicker: 'Learning Resources · kit souris et labyrinthe',
 			asin: 'B01A5YMCH4',
+			ean: '0765023028317',
 			image: '/images/products/code-and-go-souris.webp',
 			imageAlt: 'Souris robot Code & Go de Learning Resources avec son labyrinthe modulable',
 			imageWidth: 600,
@@ -98,9 +101,10 @@ export const guideRobotEnfant5Ans: GuideTemplate = {
 			partners: [
 				{
 					label: 'Cultura',
+					mid: '113876',
 					url: 'https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Dsouris%2Brobot%2Bprogrammable',
 				},
-				{ label: 'Eurekakids', url: 'https://www.awin1.com/cread.php?awinmid=131482&awinaffid=3126073&ued=https%3A%2F%2Fwww.eurekakids.fr%2F' },
+				{ label: 'Eurekakids', mid: '131482', url: 'https://www.awin1.com/cread.php?awinmid=131482&awinaffid=3126073&ued=https%3A%2F%2Fwww.eurekakids.fr%2F' },
 			],
 		},
 	],

@@ -6,8 +6,12 @@
  * Amazon et le HTML des boutiques ne sont pas lus.
  */
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import zlib from 'node:zlib';
+import { Readable } from 'node:stream';
+import { pipeline } from 'node:stream/promises';
+import { StringDecoder } from 'node:string_decoder';
 import { fileURLToPath } from 'node:url';
 import { affidDuSite, lireRegistre, partenairesPrix } from './partenaires-md.mjs';
 import {
@@ -16,8 +20,9 @@ import {
   assertAucunAmazon,
   dateParis,
   fluxDuTableau,
+  hrefAwin,
   integrer,
-  lignesDepuisCsv,
+  normaliserLigne,
   selectionner,
 } from './regles.mjs';
 
@@ -25,6 +30,15 @@ const ici = path.dirname(fileURLToPath(import.meta.url));
 const fichierPrix = path.join(ici, '..', 'prix-du-jour.json');
 const fichierHistorique = path.join(ici, 'historique.json');
 const fichierSrc = path.join(ici, '..', '..', 'src', 'data', 'promos', 'publication.json');
+// Produits suivis par EAN (fiches du site) : prix et date de relevé par boutique partenaire.
+const fichierSuivis = path.join(ici, 'suivis-ean.json');
+const fichierSuivisPublic = path.join(ici, '..', 'prix-suivis.json');
+const fichierSuivisSrc = path.join(ici, '..', '..', 'src', 'data', 'promos', 'prix-suivis.json');
+// Plafonds historiques (40 Mo compressé, 80 Mo décompressé), conservés pour les autres flux afin
+// de garder leurs résultats inchangés. Les flux listés ici sont lus en continu sans plafond.
+const PLAFOND_COMPRESSE = 40_000_000;
+const PLAFOND_DECOMPRESSE = 80_000_000;
+const FLUX_SANS_PLAFOND = new Set(['113876']); // Cultura FR
 const COLONNES = [
   'aw_deep_link', 'product_name', 'aw_product_id', 'merchant_product_id', 'merchant_id', 'merchant_name',
   'search_price', 'currency', 'merchant_deep_link', 'in_stock', 'is_for_sale', 'product_price_old', 'rrp_price',
@@ -81,13 +95,157 @@ function urlFluxComplet(cle, feed) {
   return `https://productdata.awin.com/datafeed/download/apikey/${encodeURIComponent(cle)}/language/${feed.langue}/fid/${feed.fid}/format/csv/delimiter/%2C/compression/gzip/adultcontent/0/`;
 }
 
-async function telechargerFlux(cle, feed) {
-  try {
-    return await lire(urlFlux(cle, feed), cle);
-  } catch (err) {
-    if (String(err.message || '').startsWith('http-')) return lire(urlFluxComplet(cle, feed), cle);
-    throw err;
+async function telechargerVers(url, cle, fichier) {
+  const u = new URL(url);
+  if (u.hostname !== 'productdata.awin.com') throw new Error('hote-refuse');
+  const res = await fetch(url, {
+    redirect: 'manual',
+    signal: AbortSignal.timeout(900000),
+    headers: { 'User-Agent': 'scan3dlab-releve-prix/1 (+https://scan3dlab.com/baisses-de-prix/)', Accept: 'text/csv,application/gzip,*/*' },
+  });
+  if (res.status >= 300 && res.status < 400) {
+    const loc = res.headers.get('location');
+    if (!loc) throw new Error(`http-${res.status}`);
+    const next = new URL(loc, url);
+    if (next.hostname !== 'productdata.awin.com') throw new Error('redirection-refusee');
+    return telechargerVers(next.toString(), cle, fichier);
   }
+  if (!res.ok) throw new Error(`http-${res.status} ${rediger(await res.text(), cle)}`);
+  await pipeline(Readable.fromWeb(res.body), fs.createWriteStream(fichier));
+  return fs.statSync(fichier).size;
+}
+
+/**
+ * Lecteur CSV en continu, mêmes règles que parserCsv (regles.mjs) : guillemets doublés,
+ * \r ignoré hors guillemets, lignes entièrement vides écartées, BOM retiré en tête.
+ */
+class CsvEnContinu {
+  constructor(surLigne) {
+    this.surLigne = surLigne;
+    this.row = [];
+    this.cur = '';
+    this.quote = false;
+    this.guillemetEnAttente = false;
+    this.debut = true;
+  }
+  emettre() {
+    const row = this.row;
+    this.row = [];
+    if (row.some((c) => String(c).trim() !== '')) this.surLigne(row);
+  }
+  pousser(texte) {
+    let src = texte;
+    if (this.debut && src.length) {
+      src = src.replace(/^\uFEFF/, '');
+      this.debut = false;
+    }
+    for (let i = 0; i < src.length; i++) {
+      const c = src[i];
+      if (this.guillemetEnAttente) {
+        this.guillemetEnAttente = false;
+        if (c === '"') {
+          this.cur += '"';
+          continue;
+        }
+        this.quote = false;
+      }
+      if (this.quote) {
+        if (c === '"') this.guillemetEnAttente = true;
+        else this.cur += c;
+      } else if (c === '"') this.quote = true;
+      else if (c === ',') {
+        this.row.push(this.cur);
+        this.cur = '';
+      } else if (c === '\n') {
+        this.row.push(this.cur);
+        this.cur = '';
+        this.emettre();
+      } else if (c !== '\r') this.cur += c;
+    }
+  }
+  finir() {
+    if (this.guillemetEnAttente) {
+      this.guillemetEnAttente = false;
+      this.quote = false;
+    }
+    if (this.cur.length || this.row.length) {
+      this.row.push(this.cur);
+      this.cur = '';
+      this.emettre();
+    }
+  }
+}
+
+function eanNormal(valeur) {
+  const chiffres = String(valeur || '').replace(/\D/g, '');
+  if (chiffres.length < 8 || chiffres.length > 14) return '';
+  return chiffres.padStart(14, '0');
+}
+
+/**
+ * Télécharge le flux vers un fichier temporaire, puis le décompresse et le lit par morceaux.
+ * Les lignes normalisées passent par surLigne(ligne, row) au fil de la lecture.
+ */
+async function lireFluxEnContinu(cle, feed, mid, surLigne) {
+  const tmp = path.join(os.tmpdir(), `releve-awin-${feed.fid}-${process.pid}-${Date.now()}.csv.gz`);
+  const plafond = !FLUX_SANS_PLAFOND.has(String(mid));
+  try {
+    try {
+      await telechargerVers(urlFlux(cle, feed), cle, tmp);
+    } catch (err) {
+      if (!String(err.message || '').startsWith('http-')) throw err;
+      await telechargerVers(urlFluxComplet(cle, feed), cle, tmp);
+    }
+    const taille = fs.statSync(tmp).size;
+    if (plafond && taille > PLAFOND_COMPRESSE) throw new Error('fichier-trop-gros');
+    const tete = Buffer.alloc(2);
+    const fd = fs.openSync(tmp, 'r');
+    fs.readSync(fd, tete, 0, 2, 0);
+    fs.closeSync(fd);
+    const gz = taille > 2 && tete[0] === 0x1f && tete[1] === 0x8b;
+    const source = fs.createReadStream(tmp, { highWaterMark: 1 << 20 });
+    const flux = gz ? source.pipe(zlib.createGunzip()) : source;
+    let headers = null;
+    let lignes = 0;
+    const csv = new CsvEnContinu((cells) => {
+      if (!headers) {
+        headers = cells.map((h) => h.replace(/^\uFEFF/, '').trim().toLowerCase());
+        return;
+      }
+      const row = {};
+      headers.forEach((h, i) => {
+        row[h] = cells[i] ?? '';
+      });
+      const ligne = normaliserLigne(row, mid);
+      if (ligne && !ligne.langue && feed.langue) ligne.langue = feed.langue;
+      surLigne(ligne, row);
+      lignes += 1;
+    });
+    const decodeur = new StringDecoder('utf8');
+    let octets = 0;
+    for await (const morceau of flux) {
+      octets += morceau.length;
+      if (plafond && octets > PLAFOND_DECOMPRESSE) {
+        flux.destroy();
+        source.destroy();
+        throw new Error('fichier-trop-gros');
+      }
+      csv.pousser(decodeur.write(morceau));
+    }
+    csv.pousser(decodeur.end());
+    csv.finir();
+    return { taille, octets, lignes };
+  } finally {
+    fs.rmSync(tmp, { force: true });
+  }
+}
+
+function lireSuivis() {
+  if (!fs.existsSync(fichierSuivis)) return [];
+  const data = JSON.parse(fs.readFileSync(fichierSuivis, 'utf8'));
+  return (Array.isArray(data.produits) ? data.produits : [])
+    .map((p) => ({ ...p, ean14: eanNormal(p.ean), eans14: [p.ean, ...(p.eanAlternatifs || [])].map(eanNormal).filter(Boolean) }))
+    .filter((p) => p.ean14);
 }
 
 function historiqueLu() {
@@ -138,12 +296,19 @@ async function main() {
     return;
   }
   const feeds = fluxDuTableau(texteListe);
+  if (process.argv.includes('--liste-brute')) {
+    for (const f of feeds) console.log(`${f.mid} ${f.fid} ${f.langue} ${f.produits} ${f.nom}`);
+    return;
+  }
   const parMid = new Map(PARTENAIRES.map((p) => [p.mid, []]));
   for (const feed of feeds) {
     const liste = parMid.get(feed.mid);
     if (liste) liste.push(feed);
   }
-  for (const liste of parMid.values()) {
+  for (const [mid, liste] of parMid) {
+    // Cultura publie un catalogue en plusieurs flux de même langue (livres, jeux et jouets, etc.) :
+    // on les lit tous, sinon seul le plus gros (les livres) est retenu.
+    if (FLUX_SANS_PLAFOND.has(String(mid))) continue;
     const meilleur = new Map();
     for (const feed of liste) {
       const deja = meilleur.get(feed.langue || '*');
@@ -160,6 +325,13 @@ async function main() {
     return;
   }
 
+  const suivis = lireSuivis();
+  const suivisParEan = new Map(suivis.flatMap((p) => p.eans14.map((e) => [e, p])));
+  const trouves = new Map();
+  const argChercher = process.argv.find((a) => a.startsWith('--chercher='));
+  const chercher = argChercher ? new RegExp(argChercher.slice('--chercher='.length), 'i') : null;
+  const argMid = process.argv.find((a) => a.startsWith('--chercher-mid='));
+  const chercherMid = argMid ? argMid.slice('--chercher-mid='.length) : '113876';
   const partenaires = PARTENAIRES.map((p) => ({
     id: p.id, mid: p.mid, nom: p.nom, marque: p.marque, pages: p.pages,
     flux: (parMid.get(p.mid) || []).length ? 'erreur' : 'absent', lus: 0, retenus: 0,
@@ -174,16 +346,42 @@ async function main() {
     let lus = 0;
     const duMid = [];
     for (const feed of liste) {
+      const lusAvant = lus;
+      const lignesAvant = duMid.length;
       try {
-        const csv = await telechargerFlux(cle, feed);
-        const rows = lignesDepuisCsv(csv, p.mid, feed.langue);
         const mots = (p.exclure || []).map((mot) => String(mot).toLowerCase());
-        const gardes = mots.length
-          ? rows.filter((ligne) => !mots.some((mot) => String(ligne.nom || '').toLowerCase().includes(mot)))
-          : rows;
-        duMid.push(...gardes);
-        lus += gardes.length;
+        const debut = Date.now();
+        const info = await lireFluxEnContinu(cle, feed, p.mid, (ligne, row) => {
+          if (suivisParEan.size) {
+            const ean = eanNormal(row.ean || row.product_gtin || '');
+            const suivi = ean && suivisParEan.get(ean);
+            if (suivi) {
+              const cle2 = `${suivi.ean14}|${p.mid}`;
+              const deja = trouves.get(cle2);
+              const offre = ligne
+                ? { prix: ligne.prix, devise: ligne.devise, url: hrefAwin(p.mid, ligne.url) || '', nomBoutique: ligne.nom, idBoutique: ligne.id, stock: true }
+                : { prix: null, devise: '', url: '', nomBoutique: String(row.product_name || '').slice(0, 180), idBoutique: String(row.merchant_product_id || row.aw_product_id || ''), stock: false };
+              if (!deja || (offre.prix != null && (deja.prix == null || offre.prix < deja.prix))) {
+                trouves.set(cle2, { ean: suivi.ean, eanBoutique: String(row.ean || row.product_gtin || ''), nom: suivi.nom, asin: suivi.asin || '', mid: p.mid, boutique: p.nom, ...offre, releve: aujourdhui });
+              }
+            }
+          }
+          if (chercher && p.mid === chercherMid && chercher.test(String(row.product_name || ''))) {
+            console.log(`[chercher] ${p.nom} | ${String(row.product_name || '').slice(0, 120)} | marque=${row.brand_name || ''} | ean=${row.ean || ''} | prix=${row.search_price || ''} | stock=${row.in_stock || ''} | id=${row.merchant_product_id || row.aw_product_id || ''}`);
+          }
+          if (!ligne) return;
+          if (mots.length && mots.some((mot) => String(ligne.nom || '').toLowerCase().includes(mot))) return;
+          duMid.push(ligne);
+          lus += 1;
+        });
+        if (FLUX_SANS_PLAFOND.has(String(p.mid))) {
+          const mem = Math.round(process.memoryUsage().rss / 1e6);
+          console.log(`${p.nom} flux ${feed.fid} : ${info.lignes} lignes lues, ${lus} retenues, ${Math.round(info.taille / 1e6)} Mo compressé, ${Math.round(info.octets / 1e6)} Mo décompressé, ${Math.round((Date.now() - debut) / 1000)} s, mémoire ${mem} Mo.`);
+        }
       } catch (err) {
+        // Flux interrompu (plafond, réseau) : rien n'est compté pour ce flux, comme avant la lecture en continu.
+        lus = lusAvant;
+        duMid.length = lignesAvant;
         ok = false;
         etat.get(p.mid).code = rediger(err.message, cle).slice(0, 80);
         console.error(`${p.nom} flux ${feed.fid} : ${rediger(err.message, cle)}`);
@@ -193,7 +391,7 @@ async function main() {
     if (ok) {
       complets.push(p.mid);
       etat.get(p.mid).flux = 'ok';
-      lignes.push(...duMid);
+      for (const ligne of duMid) lignes.push(ligne);
     }
   }
 
@@ -216,6 +414,25 @@ async function main() {
   ecrire(fichierHistorique, historique);
   ecrire(fichierPrix, publication);
   if (fs.existsSync(path.dirname(fichierSrc))) ecrire(fichierSrc, publication);
+  if (suivis.length) {
+    const lusParMid = new Set(complets);
+    const prixSuivis = {
+      version: 1,
+      genereLe: aujourdhui,
+      source: 'Flux produits Awin (relevé quotidien « Releve baisses de prix Awin »)',
+      produits: suivis.map((s) => ({
+        ean: s.ean,
+        nom: s.nom,
+        asin: s.asin || '',
+        offres: [...trouves.values()].filter((o) => o.ean === s.ean && lusParMid.has(o.mid)),
+      })),
+    };
+    ecrire(fichierSuivisPublic, prixSuivis);
+    if (fs.existsSync(path.dirname(fichierSuivisSrc))) ecrire(fichierSuivisSrc, prixSuivis);
+    for (const s of prixSuivis.produits) {
+      console.log(`[suivi] ${s.nom} ${s.ean} : ${s.offres.length ? s.offres.map((o) => `${o.boutique} ${o.prix ?? 'indisponible'} ${o.devise}`).join(', ') : 'aucune offre'}`);
+    }
+  }
   console.log(`${aujourdhui} : ${lignes.length} lignes, ${produits.length} produits affichés, ${complets.length} programmes lus.`);
 }
 

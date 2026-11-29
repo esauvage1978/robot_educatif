@@ -19,6 +19,8 @@ export interface GuideProduct {
 	kicker: string;
 	/** ASIN Amazon.fr vérifié (fiche /dp/ du bon modèle) */
 	asin: string;
+	/** EAN du produit (rattachement aux relevés de prix des boutiques partenaires) */
+	ean?: string;
 	image: string;
 	imageAlt: string;
 	imageWidth: number;
@@ -30,8 +32,8 @@ export interface GuideProduct {
 	partners?: {
 		label: string;
 		url: string;
-		/** Identifiant produit dans le relevé Awin (« mid:id » de src/data/promos/publication.json). Sans lui, pas de prix affiché. */
-		feedId?: string;
+		/** Identifiant Awin de la boutique (mid) : sert à lire son prix dans src/data/promos/prix-suivis.json. */
+		mid?: string;
 	}[];
 }
 
