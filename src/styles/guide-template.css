@@ -327,8 +327,8 @@
 .guide-tpl .gt-readalso--generic .editorial-read-also { margin: 0 0 1.5rem; padding: 0; border: 0; }
 .guide-tpl .gt-readalso--generic .editorial-read-also h2 {
 	position: static; width: auto; height: auto; overflow: visible; clip: auto; white-space: normal;
-	font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif; color: var(--gt-green);
-	font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); margin: 0 0 0.8rem; line-height: 1.2;
+	font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif !important; color: var(--gt-green) !important;
+	font-size: clamp(1.35rem, 1.15rem + 0.8vw, 1.75rem) !important; margin: 0 0 0.8rem !important; line-height: 1.2;
 }
 .guide-tpl .gt-readalso--generic .gt-related { margin-top: 0; }
 .guide-tpl .gt-related__title.gt-h2 { font-size: clamp(1.35rem, 1.15rem + 0.8vw, 1.75rem); color: var(--gt-green); margin: 0 0 0.8rem; }
@@ -345,3 +345,30 @@
 .guide-tpl div.gt-breadcrumb .breadcrumb { font-size: 0.9rem; color: var(--gt-muted); margin: 0 0 1.25rem; }
 .guide-tpl div.gt-breadcrumb .breadcrumb a { color: var(--gt-muted); text-decoration: none; }
 .guide-tpl div.gt-breadcrumb .breadcrumb a:hover { color: var(--gt-green); text-decoration: underline; }
+
+/* Articles : le texte occupe toute la colonne, sans carte, pour que les encarts du texte
+   (FAQ, prix du jour, tableaux, boîtes produits) aient la même largeur que les autres blocs. */
+.guide-tpl--article .gt-prose {
+	background: none !important; border: 0 !important; box-shadow: none !important; border-radius: 0 !important;
+	padding: 0 !important; margin: 0 0 2.5rem;
+}
+.guide-tpl--article .gt-prose > section,
+.guide-tpl--article .gt-prose > aside,
+.guide-tpl--article .gt-prose > div,
+.guide-tpl--article .gt-prose > details,
+.guide-tpl--article .gt-prose > table,
+.guide-tpl--article .gt-prose > figure { margin-left: 0; margin-right: 0; max-width: 100%; }
+.guide-tpl--article .gt-prose > section,
+.guide-tpl--article .gt-prose > aside,
+.guide-tpl--article .gt-prose > .gt-faq--inline { width: 100%; }
+.guide-tpl--article .gt-prose .gt-faq--inline {
+	background: var(--gt-card); border: 1px solid var(--gt-border); border-radius: var(--gt-radius);
+	box-shadow: var(--gt-shadow); padding: 1.4rem var(--gt-pad) 0.9rem;
+}
+/* Emplacements optionnels restés vides : en-tête sur une colonne, pas de bloc fantôme */
+.guide-tpl .gt-hero:not(:has(.gt-hero__media img)) { grid-template-columns: minmax(0, 1fr); }
+.guide-tpl .gt-hero__media:not(:has(img)) { display: none; }
+.guide-tpl .gt-meta:not(:has(*)) { display: none; }
+.guide-tpl .gt-before:not(:has(*)) { display: none; }
+.guide-tpl .gt-engage__row:not(:has(*)) { display: none; }
+.guide-tpl .gt-hero--text .gt-hero__text, .guide-tpl .gt-hero:not(:has(.gt-hero__media img)) .gt-hero__text { max-width: 60rem; }
