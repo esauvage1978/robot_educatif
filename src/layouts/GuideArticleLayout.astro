@@ -596,4 +596,25 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 		.guide-tpl .gt-compare__inner { padding: 1rem; }
 		.guide-tpl .gt-engage__row { flex-direction: column; align-items: flex-start; }
 	}
+
+	/* Un seul conteneur pour tous les blocs : même largeur et mêmes marges que le corps de l'article */
+	.guide-tpl { --gt-pad: 1.75rem; }
+	.guide-tpl-body .christmas-banner-inner { width: min(1160px, 100% - 74px); max-width: none; margin-left: auto; margin-right: auto; padding-left: 0; padding-right: 0; box-sizing: border-box; }
+	.guide-tpl .gt-wrap > *, .guide-tpl .gt-faq, .guide-tpl .gt-faq__list, .guide-tpl .gt-engage > * { width: 100%; max-width: none; margin-left: 0; margin-right: 0; }
+	.guide-tpl .gt-compare__inner { padding: 0 !important; background: none !important; border: 0 !important; box-shadow: none !important; }
+	.guide-tpl .gt-compare__inner > .gsc-intent-pick, .guide-tpl .gt-compare__inner > .gsc-intent-table { width: 100%; max-width: none; margin-left: 0 !important; margin-right: 0 !important; }
+	.guide-tpl .gt-readalso .editorial-read-also ul, .guide-tpl .gt-related ul { padding-left: 0 !important; padding-right: 0 !important; margin-left: 0; margin-right: 0; }
+	.guide-tpl .gt-engage .aqf { width: 100% !important; max-width: none !important; margin: 0 !important; box-sizing: border-box; }
+	.guide-tpl .gt-engage #pr-widget { width: 100% !important; max-width: none !important; }
+	.guide-tpl .gt-prose, .guide-tpl .gt-answer, .guide-tpl .gp-card, .guide-tpl .gt-engage__row,
+	.guide-tpl .gt-engage #pr-widget, .guide-tpl .gt-engage .aqf, .guide-tpl .gt-products .affiliate-disclosure {
+		padding-left: var(--gt-pad) !important; padding-right: var(--gt-pad) !important;
+	}
+	@media (max-width: 760px) {
+		.guide-tpl { --gt-pad: 1.1rem; }
+		.guide-tpl-body .christmas-banner-inner { width: calc(100% - 64px); }
+		.guide-tpl .gt-hero { padding-left: var(--gt-pad); padding-right: var(--gt-pad); }
+		.guide-tpl .gt-engage__row { align-items: stretch; }
+		.guide-tpl .gt-engage__row > * { width: 100%; max-width: none; }
+	}
 </style>
