@@ -79,4 +79,6 @@ export interface GuideTemplate {
 	faq: GuideFaqItem[];
 	readAlsoTitle: string;
 	readAlso: GuideReadAlso[];
+	/** Retire les liens Cultura / partenaire des encarts prix du jour quand ces boutiques ne vendent pas les modèles de l'article. */
+	hidePartnerShopsInPriceBlocks?: boolean;
 }

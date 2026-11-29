@@ -266,15 +266,15 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 							Les prix bougent souvent avant Noël. Ce comparatif reprend les modèles du guide avec le dernier prix relevé sur Amazon.fr et les autres boutiques partenaires où les trouver.
 						</p>
 						<div class="gt-compare__inner prose">
-							{!gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
-							{!gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
+							{!gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
+							{!gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
 						</div>
 					</section>
 				)}
 
 				<div class:list={['gt-prose prose', `prose--slug-${articleSlug}`]}>
 					<slot />
-					{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
+					{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
 					{chooseRobotAges && <ChooseRobotBox ages={chooseRobotAges} />}
 				</div>
 
