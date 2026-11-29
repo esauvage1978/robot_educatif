@@ -8,13 +8,12 @@ import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import ArticleEngagement from '../components/ArticleEngagement.astro';
-import Sidebar from '../components/Sidebar.astro';
+import ArticleTemplateShell from '../components/article-template/ArticleTemplateShell.astro';
 import StructuredDataArticle from '../components/StructuredDataArticle.astro';
 import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
 import StructuredDataFaq from '../components/StructuredDataFaq.astro';
 import TutorialProductBox from '../components/TutorialProductBox.astro';
 import GuideOfferRail from '../components/GuideOfferRail.astro';
-import ReviewLayoutStyle from '../components/ReviewLayoutStyle.astro';
 import { reviewPageForPath } from '../lib/reviewOffers.mjs';
 import ChooseRobotBox from '../components/ChooseRobotBox.astro';
 import { CHOOSE_ROBOT_SLUGS } from '../lib/chooseRobotLinks';
@@ -215,125 +214,105 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 		)}
 	</head>
 
-	<body>
+	<body class="guide-tpl-body">
 		<Header />
-		<main>
-			{!isReviewLayout && <section class="hero-article">
-				<div class="hero-article-content">
+		<ArticleTemplateShell
+			lang="fr"
+			title={title}
+			description={description}
+			crumbs={articleSlug ? [{ label: 'Accueil', href: '/' }, { label: 'Blog', href: '/blog/' }, { label: title }] : []}
+			relatedLinks={relatedLinks}
+			proseClass={articleSlug ? `prose--slug-${articleSlug}` : false}
+		>
+			<Fragment slot="byline">
+				<ArticleByline
+					lang="fr"
+					date={updatedDate ?? pubDate}
+					updated={Boolean(updatedDate)}
+					minutes={minutes}
+				/>
+			</Fragment>
+			{(categories.length > 0 || showArticleEngagement || articleSlug) && (
+				<Fragment slot="meta">
 					{articleSlug && pinterestMediaUrl && (
-						<img 
-							src={pinterestMediaUrl} 
+						<img
+							src={pinterestMediaUrl}
 							alt={title}
 							data-pin-media={pinterestMediaUrl}
 							style="position: absolute; left: -9999px; width: 1px; height: 1px;"
 							aria-hidden="true"
 						/>
 					)}
-					{
-						(categories.length > 0 || showArticleEngagement || articleSlug) && (
-							<div class="hero-article-toolbar">
-								{
-									categories.length > 0 && (
-										<ul class="hero-categories" aria-label="Catégories de l’article">
-											{categories.map((cat) => (
-												<li>
-													<a href={withBase(`/categorie/${categoryToSlug(cat)}/`)}>{cat}</a>
-												</li>
-											))}
-										</ul>
-									)
-								}
-								{showArticleEngagement ? (
-									<ArticleEngagement articleSlug={articleSlug!} variant="hero" />
-								) : null}
-								{articleSlug && (
-									<PinterestShare
-										url={pageUrl}
-										description={`${title} - ${shareDescription ?? description}`}
-										media={pinterestMediaUrl}
-										variant="button"
-										class="pinterest-hero-button"
-									/>
-								)}
-							</div>
-						)
-					}
-					<h1>{title}</h1>
-					<p class="hero-desc">{description}</p>
-					<ArticleByline
-						lang="fr"
-						date={updatedDate ?? pubDate}
-						updated={Boolean(updatedDate)}
-						minutes={minutes}
-					/>
-				</div>
-				{heroIsImageMetadata && (
-					<div class="hero-article-media">
-						<Image width={1600} height={760} src={resolvedImageForMeta} alt={title} data-pagefind-meta="image" />
-					</div>
-				)}
-				{heroImagePathWithVersion && (
-					<div class="hero-article-media">
-						{illustration ? (
-							<>
-								<img src={heroImagePathWithVersion} alt={illustration.alt} width="960" height="540" fetchpriority="high" decoding="async" data-pagefind-meta="image" />
-								<p class="ai-illustration-caption">Illustration générée par IA</p>
-							</>
-						) : (
-							<img src={heroImagePathWithVersion} alt={title} width="1200" height="630" loading="lazy" data-pagefind-meta="image" />
-						)}
-					</div>
-				)}
-			</section>}
-			<div class:list={['page-layout page-layout--with-sidebar', isReviewLayout && 'page-layout--review']}>
-				<article>
-					{isReviewLayout && (
-						<header class="article-header article-header--review">
-							<ArticleByline
-								lang="fr"
-								date={updatedDate ?? pubDate}
-								updated={Boolean(updatedDate)}
-								minutes={minutes}
-							/>
-							{categories.length > 0 && (
-								<ul class="hero-categories" aria-label="Catégories de l’article">
-									{categories.map((cat) => (
-										<li>
-											<a href={withBase(`/categorie/${categoryToSlug(cat)}/`)}>{cat}</a>
-										</li>
-									))}
-								</ul>
-							)}
-							<h1>{title}</h1>
-							<p>{description}</p>
-						</header>
+					{categories.length > 0 && (
+						<ul class="hero-categories gt-cats" aria-label="Catégories de l’article">
+							{categories.map((cat) => (
+								<li>
+									<a href={withBase(`/categorie/${categoryToSlug(cat)}/`)}>{cat}</a>
+								</li>
+							))}
+						</ul>
 					)}
-					<div class:list={['prose', articleSlug ? `prose--slug-${articleSlug}` : false]}>
-						{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
-						{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
-						<slot />
-						{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
-						<EditorialReadAlso pathname={Astro.url.pathname} />
-						{chooseRobotAges && <ChooseRobotBox ages={chooseRobotAges} />}
-						{tutorialProducts && tutorialProducts.length > 0 && (
-							<TutorialProductBox
-								productIds={tutorialProducts}
-								guideUrl={tutorialGuide?.url}
-								guideTitle={tutorialGuide?.title}
-							/>
-						)}
-					</div>
+					{showArticleEngagement ? <ArticleEngagement articleSlug={articleSlug!} variant="hero" /> : null}
 					{articleSlug && (
-						<>
-							<ShareButtons 
-								url={withBase(`/${articleSlug}/`)}
-								title={shareTitle ?? title}
-								description={shareDescription ?? description}
-							/>
-							<FollowBlock />
-						</>
+						<PinterestShare
+							url={pageUrl}
+							description={`${title} - ${shareDescription ?? description}`}
+							media={pinterestMediaUrl}
+							variant="button"
+							class="pinterest-hero-button"
+						/>
 					)}
-					<!-- page-rating-v1 -->
+				</Fragment>
+			)}
+			{heroIsImageMetadata && (
+				<Fragment slot="media">
+					<Image width={1600} height={760} src={resolvedImageForMeta} alt={title} data-pagefind-meta="image" />
+				</Fragment>
+			)}
+			{!heroIsImageMetadata && heroImagePathWithVersion && (
+				<Fragment slot="media">
+					{illustration ? (
+						<>
+							<img src={heroImagePathWithVersion} alt={illustration.alt} width="960" height="540" fetchpriority="high" decoding="async" data-pagefind-meta="image" />
+							<p class="ai-illustration-caption">Illustration générée par IA</p>
+						</>
+					) : (
+						<img src={heroImagePathWithVersion} alt={title} width="1200" height="630" loading="lazy" data-pagefind-meta="image" />
+					)}
+				</Fragment>
+			)}
+			{reviewOffer && (
+				<Fragment slot="before">
+					<GuideOfferRail offer={reviewOffer} />
+				</Fragment>
+			)}
+			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
+			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
+			<slot />
+			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
+			{chooseRobotAges && <ChooseRobotBox ages={chooseRobotAges} />}
+			{tutorialProducts && tutorialProducts.length > 0 && (
+				<TutorialProductBox
+					productIds={tutorialProducts}
+					guideUrl={tutorialGuide?.url}
+					guideTitle={tutorialGuide?.title}
+				/>
+			)}
+			<Fragment slot="readalso">
+				<EditorialReadAlso pathname={Astro.url.pathname} />
+			</Fragment>
+			{articleSlug && (
+				<Fragment slot="engage-row">
+					<ShareButtons
+						url={withBase(`/${articleSlug}/`)}
+						title={shareTitle ?? title}
+						description={shareDescription ?? description}
+					/>
+					<FollowBlock />
+				</Fragment>
+			)}
+			<Fragment slot="engage">
+<!-- page-rating-v1 -->
 <section id="pr-widget" class="pr-widget" aria-labelledby="pr-title">
 <style>#pr-widget{margin:1.6rem 0 1rem;padding:1rem 1.1rem;border-radius:12px;border:1px solid rgba(43,125,233,.22);background:linear-gradient(135deg,rgba(43,125,233,.07),rgba(43,125,233,.02));max-width:100%;box-sizing:border-box}#pr-title{margin:0 0 .55rem;font-size:1.05rem;line-height:1.35;font-weight:700}#pr-stars{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .5rem}.pr-star{font:inherit;cursor:pointer;border:1px solid rgba(0,0,0,.12);background:#fff;border-radius:8px;padding:.25rem .45rem;line-height:1;font-size:1.35rem;color:#c4c9d4;transition:transform .12s,color .12s}.pr-star.on{color:#f5b301;border-color:rgba(245,179,1,.45)}.pr-star:focus-visible{outline:2px solid #2b7de9;outline-offset:2px}#pr-avg{font-size:.88rem;opacity:.85;margin-left:.25rem}#pr-thx,#pr-feed{margin-top:.65rem;font-size:.92rem}#pr-feed[hidden],#pr-thx[hidden],#pr-stars[hidden]{display:none!important}.pr-reasons{display:flex;flex-wrap:wrap;gap:.4rem;margin:.45rem 0}.pr-reasons button{font:inherit;font-size:.82rem;padding:.35rem .55rem;border-radius:999px;border:1px solid rgba(0,0,0,.14);background:#fff;cursor:pointer}.pr-reasons button.on{background:#2b7de9;color:#fff;border-color:#2b7de9}#pr-txt{width:100%;max-width:420px;margin:.45rem 0;padding:.45rem .55rem;border-radius:8px;border:1px solid rgba(0,0,0,.15);font:inherit;font-size:.88rem}#pr-send{font:inherit;font-size:.88rem;padding:.4rem .75rem;border-radius:8px;border:0;background:#2b7de9;color:#fff;cursor:pointer}@media(max-width:600px){.pr-star{font-size:1.55rem;padding:.35rem .55rem}#pr-txt{max-width:100%}}</style>
 <p id="pr-title">Cette page vous a-t-elle été utile ?</p>
@@ -349,17 +328,11 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 <button type="button" id="pr-send">Envoyer</button></div>
 <input type="text" id="pr-hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0" />
 </section>
-<script>(function(){/*mnz-click-v1*/var A="https://manuso.fr/rating_api.php",B="https://manuso.fr/realtime_api.php";var site=location.hostname.replace(/^www\./,""),path=location.pathname||"/";if(!/\/$/.test(path))path+="/";var lc=0;function tc(ev){if(ev.type==="auxclick"&&ev.button!==1)return;var a=ev.target&&ev.target.closest?ev.target.closest("a"):null;if(!a)return;var h=a.href||"";if(!/^https?:\/\//i.test(h))return;var hn="";try{hn=new URL(h).hostname.replace(/^www\./,"")}catch(e){}if((hn===site||hn==="manuso.fr")&&!/\/go\/|\/r\.php/i.test(h))return;if(Date.now()-lc<400)return;lc=Date.now();var lb=((a.innerText||a.getAttribute("aria-label")||a.title||"").replace(/\s+/g," ").trim()).slice(0,80);var u=B+"?track_click=1&site="+encodeURIComponent(site)+"&page="+encodeURIComponent(path)+"&label="+encodeURIComponent(lb)+"&url="+encodeURIComponent(h);var ok=0;try{if(navigator.sendBeacon)ok=navigator.sendBeacon(u)?1:0}catch(e){}if(!ok){try{fetch(u,{mode:"no-cors",keepalive:1})}catch(e){}try{(new Image()).src=u}catch(e){}}}document.addEventListener("click",tc,1);document.addEventListener("auxclick",tc,1);var w=document.getElementById("pr-widget");if(!w)return;var i=["Merci !","Note moyenne"],$=function(id){return document.getElementById(id)};var ls="pr_voted_"+site+"_"+path.replace(/\//g,"_"),tok="",t0=Date.now(),tm=0,sc=0,rs="";function avg(n,c){var e=$("pr-avg");e.textContent=c?i[1]+" "+n.toFixed(1).replace(".",",")+"/5 ("+c+")":""}function paint(n){w.querySelectorAll(".pr-star").forEach(function(b){var v=+b.dataset.v;b.classList.toggle("on",v<=n);});}function post(n,o){o=o||{};if(!tok)return Promise.resolve();return fetch(A,{method:"POST",headers:{"Content-Type":"application/json"},keepalive:1,body:JSON.stringify({action:"vote",site:site,path:path,score:n,token:tok,hp:($("pr-hp")||{}).value||"",reason:o.reason!==undefined?o.reason:rs,comment:o.comment||""})}).then(function(r){return r.json()}).then(function(d){if(d&&d.ok&&!d.ignored){avg(+d.avg||n,+d.count||1);try{localStorage.setItem(ls,n)}catch(e){}}})}function queue(n,o,cb){clearTimeout(tm);var wms=Math.max(350,3200-(Date.now()-t0));tm=setTimeout(function(){post(n,o).then(function(){if(cb)cb()})},wms)}fetch(A+"?action=token&site="+encodeURIComponent(site)+"&path="+encodeURIComponent(path)).then(function(r){return r.json()}).then(function(d){if(!d||!d.ok)return;tok=d.token;t0=Date.now();avg(+d.avg,+d.count);var o=0;try{o=+localStorage.getItem(ls)||0}catch(e){}if(o>0&&o<6){paint(o);sc=o}});w.querySelectorAll(".pr-star").forEach(function(b){b.onclick=function(){var n=+b.dataset.v;paint(n);sc=n;if(n>3){$("pr-feed").hidden=1;$("pr-thx").hidden=0;queue(n)}else{$("pr-thx").hidden=1;$("pr-feed").hidden=0;queue(n)}}});$("pr-feed").onclick=function(ev){var t=ev.target.closest("[data-reason]");if(!t||!sc)return;rs=t.dataset.reason;w.querySelectorAll("[data-reason]").forEach(function(x){x.classList.toggle("on",x===t)});queue(sc,{reason:rs,comment:($("pr-txt").value||"").slice(0,180)})};$("pr-send").onclick=function(){if(!sc)return;queue(sc,{reason:rs,comment:($("pr-txt").value||"").slice(0,180)},function(){$("pr-feed").hidden=1;$("pr-thx").hidden=0})};})();</script>
+<script>(function(){/*mnz-click-v1*/var A="https://manuso.fr/rating_api.php",B="https://manuso.fr/realtime_api.php";var site=location.hostname.replace(/^www\./,""),path=location.pathname||"/";if(!/\/$/.test(path))path+="/";var lc=0;function tc(ev){if(ev.type==="auxclick"&&ev.button!==1)return;var a=ev.target&&ev.target.closest?ev.target.closest("a"):null;if(!a)return;var h=a.href||"";if(!/^https?:\/\//i.test(h))return;var hn="";try{hn=new URL(h).hostname.replace(/^www\./,"")}catch(e){}if((hn===site||hn==="manuso.fr")&&!/\/go\/|\/r\.php/i.test(h))return;if(Date.now()-lc<400)return;lc=Date.now();var lb=((a.innerText||a.getAttribute("aria-label")||a.title||"").replace(/\s+/g," ").trim()).slice(0,80);var u=B+"?track_click=1&site="+encodeURIComponent(site)+"&page="+encodeURIComponent(path)+"&label="+encodeURIComponent(lb)+"&url="+encodeURIComponent(h);var ok=0;try{if(navigator.sendBeacon)ok=navigator.sendBeacon(u)?1:0}catch(e){}if(!ok){try{fetch(u,{mode:"no-cors",keepalive:1})}catch(e){}try{(new Image()).src=u}catch(e){}}}document.addEventListener("click",tc,1);document.addEventListener("auxclick",tc,1);var w=document.getElementById("pr-widget");if(!w)return;var i=["Merci !","Note moyenne"],$=function(id){return document.getElementById(id)};var ls="pr_voted_"+site+"_"+path.replace(/\//g,"_"),tok="",t0=Date.now(),tm=0,sc=0,rs="";function avg(n,c){var e=$("pr-avg");e.textContent=c?i[1]+" "+n.toFixed(1).replace(".",",")+"/5 ("+c+")":""}function paint(n){w.querySelectorAll(".pr-star").forEach(function(b){var v=+b.dataset.v;b.classList.toggle("on",v<=n);});}function post(n,o){o=o||{};if(!tok)return Promise.resolve();return fetch(A,{method:"POST",headers:{"Content-Type":"application/json"},keepalive:1,body:JSON.stringify({action:"vote",site:site,path:path,score:n,token:tok,hp:($("pr-hp")||{}).value||"",reason:o.reason!==undefined?o.reason:rs,comment:o.comment||""})}).then(function(r){return r.json()}).then(function(d){if(d&&d.ok&&!d.ignored){avg(+d.avg||n,+d.count||1);try{localStorage.setItem(ls,n)}catch(e){}}})}function queue(n,o,cb){clearTimeout(tm);var wms=Math.max(350,3200-(Date.now()-t0));tm=setTimeout(function(){post(n,o).then(function(){if(cb)cb()})},wms)}fetch(A+"?action=token&site="+encodeURIComponent(site)+"&path="+encodeURIComponent(path)+"&t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){if(!d||!d.ok)return;tok=d.token;t0=Date.now();avg(+d.avg,+d.count);var o=0;try{o=+localStorage.getItem(ls)||0}catch(e){}if(o>0&&o<6){paint(o);sc=o}});w.querySelectorAll(".pr-star").forEach(function(b){b.onclick=function(){var n=+b.dataset.v;paint(n);sc=n;if(n>3){$("pr-feed").hidden=1;$("pr-thx").hidden=0;queue(n)}else{$("pr-thx").hidden=1;$("pr-feed").hidden=0;queue(n)}}});$("pr-feed").onclick=function(ev){var t=ev.target.closest("[data-reason]");if(!t||!sc)return;rs=t.dataset.reason;w.querySelectorAll("[data-reason]").forEach(function(x){x.classList.toggle("on",x===t)});queue(sc,{reason:rs,comment:($("pr-txt").value||"").slice(0,180)})};$("pr-send").onclick=function(){if(!sc)return;queue(sc,{reason:rs,comment:($("pr-txt").value||"").slice(0,180)},function(){$("pr-feed").hidden=1;$("pr-thx").hidden=0})};})();</script>
 <!-- /page-rating-v1 -->
 <ArticleQuestionForm lang="fr" pageTitle={title} />
-				</article>
-				<div class="guide-rail">
-					{isReviewLayout && <ReviewLayoutStyle />}
-					{reviewOffer && <GuideOfferRail offer={reviewOffer} />}
-					<Sidebar variant="guide" relatedLinks={relatedLinks} />
-				</div>
-			</div>
-		</main>
+			</Fragment>
+		</ArticleTemplateShell>
 		<Footer suppressPagePathTracking={Boolean(articleSlug)} />
 		
 		{articleSlug && (

@@ -35,6 +35,13 @@ function schema() {
     '@type': explication ? 'Article' : 'CollectionPage',
     name: explication ? T.titreExplication : T.titre,
     inLanguage: lang,
+    ...(explication
+      ? {
+          headline: explication ? T.titreExplication : T.titre,
+          author: { '@type': 'Person', name: 'Emmanuel Sauvage', url: 'https://robot-educatif.info/about/' },
+          datePublished: genereLe || '2026-11-08',
+        }
+      : {}),
     ...(genereLe ? { dateModified: genereLe } : {}),
   };
 }

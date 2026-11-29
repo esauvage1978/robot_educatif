@@ -7,9 +7,8 @@ import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import DomotiqueSubNav from '../components/DomotiqueSubNav.astro';
-import Sidebar from '../components/Sidebar.astro';
+import ArticleTemplateShell from '../components/article-template/ArticleTemplateShell.astro';
 import GuideOfferRail from '../components/GuideOfferRail.astro';
-import ReviewLayoutStyle from '../components/ReviewLayoutStyle.astro';
 import { reviewPageForPath } from '../lib/reviewOffers.mjs';
 import StructuredDataArticle from '../components/StructuredDataArticle.astro';
 import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
@@ -192,51 +191,61 @@ const noelHref = NOEL_PATHS.fr;
 			}
 		</style>
 	</head>
-	<body>
+	<body class="guide-tpl-body">
 		<Header />
 		<DomotiqueSubNav currentCategory={subnavCategory} />
 		
-		<main>
-			<div class:list={['page-layout page-layout--with-sidebar', isReviewLayout && 'page-layout--review']}>
-			<article>
-				<header class:list={['article-header', isReviewLayout && 'article-header--review']}>
+		<ArticleTemplateShell
+			lang={pageLang}
+			title={title}
+			description={description}
+			relatedLinks={guideRelated}
+			extraProseClass="article-content"
+			variant="domotique"
+		>
+			<Fragment slot="breadcrumb">
+				<div class="gt-breadcrumb">
 					<DomotiqueBreadcrumbNav currentLabel={breadcrumbLabel} />
-					<span class="category-badge">{category === 'home-assistant' ? 'Home Assistant' : category === 'esp32' ? 'ESP32' : (badgeTx[category] ?? badgeTx._)[pageLang]}</span>
-					<h1>{title}</h1>
-<p style="font-size: 1.1rem; color: rgb(var(--gray-dark)); margin-top: 0.5rem;">{description}</p>
-					<ArticleByline
-						lang={pageLang}
-						date={updatedDate ?? pubDate}
-						updated={Boolean(updatedDate)}
-						minutes={minutes}
-					/>
-				</header>
-				{(realHero || illustration) && !isReviewLayout && (realHero || hubContentIllustration) && (
+				</div>
+			</Fragment>
+			<Fragment slot="kicker">
+				<span class="category-badge">{category === 'home-assistant' ? 'Home Assistant' : category === 'esp32' ? 'ESP32' : (badgeTx[category] ?? badgeTx._)[pageLang]}</span>
+			</Fragment>
+			<Fragment slot="byline">
+				<ArticleByline
+					lang={pageLang}
+					date={updatedDate ?? pubDate}
+					updated={Boolean(updatedDate)}
+					minutes={minutes}
+				/>
+			</Fragment>
+			{(realHero || illustration) && (realHero || hubContentIllustration) && (
+				<Fragment slot="media">
 					<figure class="domotique-illustration">
 						<img src={thumbnailImage} alt={realHero ? title : illustration.alt} width="960" height="540" fetchpriority="high" decoding="async" />
 						{!realHero && illustration && (
 						<figcaption class="ai-illustration-caption">Illustration générée par IA</figcaption>
 						)}
 					</figure>
-				)}
-
-				<div class="article-content prose">
-								{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
-								{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
-								<slot />
-								{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
-								<EditorialReadAlso />
-							</div>
-							<PageRatingWidget lang={pageLang} />
-							<ArticleQuestionForm lang={pageLang} pageTitle={title} />
-			</article>
-			<div class="guide-rail">
-				{isReviewLayout && <ReviewLayoutStyle />}
-				{reviewOffer && <GuideOfferRail offer={reviewOffer} />}
-				<Sidebar variant="guide" relatedLinks={guideRelated} />
-			</div>
-			</div>
-		</main>
+				</Fragment>
+			)}
+			{reviewOffer && (
+				<Fragment slot="before">
+					<GuideOfferRail offer={reviewOffer} />
+				</Fragment>
+			)}
+			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
+			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
+			<slot />
+			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
+			<Fragment slot="readalso">
+				<EditorialReadAlso />
+			</Fragment>
+			<Fragment slot="engage">
+				<PageRatingWidget lang={pageLang} />
+				<ArticleQuestionForm lang={pageLang} pageTitle={title} />
+			</Fragment>
+		</ArticleTemplateShell>
 		
 		<Footer />
 	</body>

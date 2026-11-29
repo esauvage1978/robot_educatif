@@ -10,6 +10,7 @@ import { rehypePrependBaseForInternalLinks } from './src/rehype/rehype-prepend-b
 import { rehypePrependBaseForPublicImages } from './src/rehype/rehype-prepend-base-public-images.mjs';
 import { rehypeImageSize } from './src/lib/rehype-image-size.mjs';
 import { rehypeFaqSchema } from './src/rehype/rehype-faq-schema.mjs';
+import { rehypeFaqAccordion } from './src/rehype/rehype-faq-accordion.mjs';
 import { remarkReadingTime } from './src/lib/remark-reading-time.mjs';
 import { normalizeAstroBase } from './src/lib/astroBase.mjs';
 import { vitePluginDevWampUrlMirror } from './src/vite/dev-wamp-url-mirror.mjs';
@@ -115,6 +116,11 @@ export default defineConfig({
 				}
 				
 				// Exclude internal pages, 404, and search
+				// Pages d'aperçu (noindex) : jamais dans le sitemap
+				if (path.startsWith('/apercu/')) {
+					return false;
+				}
+
 				if (path.includes('/stats-articles-interne') || path.endsWith('/404') || isSearchPagePath(path)) {
 					return false;
 				}
@@ -166,7 +172,7 @@ return true;
 	},
 	markdown: {
 		remarkPlugins: [remarkReadingTime],
-		rehypePlugins: [rehypeRepairMarkdownLinks, rehypeAmazonExternalLinks, rehypePrependBaseForPublicImages, rehypePrependBaseForInternalLinks, rehypeImageSize, rehypeFaqSchema],
+		rehypePlugins: [rehypeRepairMarkdownLinks, rehypeAmazonExternalLinks, rehypePrependBaseForPublicImages, rehypePrependBaseForInternalLinks, rehypeImageSize, rehypeFaqSchema, rehypeFaqAccordion],
 	},
 	vite: {
 		plugins: [vitePluginDevWampUrlMirror()],
