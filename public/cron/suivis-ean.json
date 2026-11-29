@@ -1,0 +1,27 @@
+{
+  "description": "Produits suivis par EAN dans les flux Awin (prix et date par boutique partenaire, écrits dans prix-suivis.json). EAN vérifiés le 29/11/2026 : fiche Amazon (GTIN) et fabricant.",
+  "produits": [
+    {
+      "ean": "0765023029383",
+      "nom": "Botley 2.0 (Learning Resources LER2938)",
+      "asin": "B083T58PKM",
+      "source": "UPC 765023029383 : fiche Amazon B083T58PKM et learningresources.com (LER2938)"
+    },
+    {
+      "ean": "0765023028317",
+      "nom": "Code & Go, souris robot (Learning Resources LER2831)",
+      "asin": "B01A5YMCH4",
+      "source": "GTIN 00765023028317 : fiche Amazon B01A5YMCH4 ; UPC fabricant LER2831"
+    },
+    {
+      "ean": "6928819507647",
+      "eanAlternatifs": [
+        "0193122000161",
+        "6928819509450"
+      ],
+      "nom": "Codey Rocky (Makeblock P1030024)",
+      "asin": "B07CGH8NZ7",
+      "source": "GTIN 06928819507647 et UPC 193122000161 : fiche Amazon B07CGH8NZ7 ; 6928819509450 = réf. P1030069 du même robot"
+    }
+  ]
+}
