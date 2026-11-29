@@ -9,9 +9,8 @@ import BaseHead from '../components/BaseHead.astro';
 import StructuredDataFaq from '../components/StructuredDataFaq.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import Sidebar from '../components/Sidebar.astro';
+import ArticleTemplateShell from '../components/article-template/ArticleTemplateShell.astro';
 import GuideOfferRail from '../components/GuideOfferRail.astro';
-import ReviewLayoutStyle from '../components/ReviewLayoutStyle.astro';
 import { reviewPageForPath } from '../lib/reviewOffers.mjs';
 import { findPair, slugOf } from '../lib/i18n.mjs';
 import { EN_ASIDE_HUB_LINKS } from '../lib/enAsideHubLinks.mjs';
@@ -20,6 +19,7 @@ import { resolveArticleOgImage } from '../lib/articleOgImage.mjs';
 import { withBase } from '../lib/siteUrl';
 import ArticleByline from '../components/ArticleByline.astro';
 import StructuredDataArticle from '../components/StructuredDataArticle.astro';
+import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
 import { guideArticleDates } from '../lib/guideArticleDates.mjs';
 import EditorialReadAlso from '../components/EditorialReadAlso.astro';
 import GscIntentCta from '../components/GscIntentCta.astro';
@@ -50,6 +50,7 @@ const reviewPage = reviewPageForPath(_n);
 const isReviewLayout = Boolean(reviewPage?.review);
 const reviewOffer = reviewPage?.offer ?? null;
 const gscIntent = gscIntentForPath(Astro.url.pathname);
+const homeUrl = isNlPage ? '/nl/' : _n.startsWith('/uk/') ? '/uk/' : _n.startsWith('/ca/') ? '/ca/' : '/en/';
 const noelHref =
 	NOEL_PATHS[
 		Astro.url.pathname.includes('/uk/')
@@ -70,6 +71,7 @@ const noelHref =
 			heroImage={ogImage}
 			articleSlug={articleSlug}
 		/>
+		<StructuredDataBreadcrumb items={[{ name: 'Home', url: homeUrl }, { name: title, url: _n }]} />
 		<StructuredDataFaq items={fm.faqSchema} />
 		<style>
 			main {
@@ -281,54 +283,47 @@ const noelHref =
 		}
 		</style>
 	</head>
-	<body>
+	<body class="guide-tpl-body">
 		<Header />
-		<main>
-			{!isReviewLayout && (
-			<section class="hero-article">
-				<div class="hero-article-content">
-					<h1>{title}</h1>
-					<p class="hero-desc">{description}</p>
-					<ArticleByline lang={pageLang} dateText={updated} updated={Boolean(updated)} minutes={readingMinutes} />
-				</div>
-				{ill && (
-					<div class="hero-article-media">
-						<img src={withBase(ill.src)} alt={ill.alt || title} width="960" height="540" fetchpriority="high" decoding="async" />
-						{!ill.real && (
+		<ArticleTemplateShell
+			lang={pageLang}
+			title={title}
+			description={description}
+			crumbs={[{ label: 'Home', href: homeUrl }, { label: title }]}
+			relatedLinks={hubRelated}
+		>
+			<Fragment slot="byline">
+				<ArticleByline lang={pageLang} dateText={updated} updated={Boolean(updated)} minutes={readingMinutes} />
+			</Fragment>
+			{ill && (
+				<Fragment slot="media">
+					<img src={withBase(ill.src)} alt={ill.alt || title} width="960" height="540" fetchpriority="high" decoding="async" />
+					{!ill.real && (
 						<p class="ai-illustration-caption">AI-generated illustration</p>
-						)}
-					</div>
-				)}
-			</section>
-			)}
-			<div class:list={['page-layout page-layout--with-sidebar', isReviewLayout && 'page-layout--review']}>
-				<article>
-					{isReviewLayout && (
-						<header class="article-header article-header--review">
-							<ArticleByline lang={pageLang} dateText={updated} updated={Boolean(updated)} minutes={readingMinutes} />
-							<h1>{title}</h1>
-							<p>{description}</p>
-						</header>
 					)}
-					<div class="prose">
-						<HubEssentials />
-						{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
-						{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
-						<slot />
-						{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
-						<EditorialReadAlso />
-					</div>
-					<ShareButtons url={withBase(sharePath)} title={shareTitle ?? title} description={shareDescription ?? description} lang={pageLang} />
-					<PageRatingWidget lang={pageLang} />
-					<ArticleQuestionForm lang={pageLang} pageTitle={title} />
-				</article>
-				<div class="guide-rail">
-					{isReviewLayout && <ReviewLayoutStyle />}
-					{reviewOffer && <GuideOfferRail offer={reviewOffer} />}
-					<Sidebar variant="guide" relatedLinks={hubRelated} />
-				</div>
-			</div>
-		</main>
+				</Fragment>
+			)}
+			{reviewOffer && (
+				<Fragment slot="before">
+					<GuideOfferRail offer={reviewOffer} />
+				</Fragment>
+			)}
+			<HubEssentials />
+			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
+			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
+			<slot />
+			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
+			<Fragment slot="readalso">
+				<EditorialReadAlso />
+			</Fragment>
+			<Fragment slot="engage-row">
+				<ShareButtons url={withBase(sharePath)} title={shareTitle ?? title} description={shareDescription ?? description} lang={pageLang} />
+			</Fragment>
+			<Fragment slot="engage">
+				<PageRatingWidget lang={pageLang} />
+				<ArticleQuestionForm lang={pageLang} pageTitle={title} />
+			</Fragment>
+		</ArticleTemplateShell>
 		<Footer />
 	</body>
 </html>

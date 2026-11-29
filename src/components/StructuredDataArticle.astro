@@ -1,5 +1,5 @@
 ---
-import { SITE_TITLE, ARTICLE_AUTHOR } from '../consts';
+import { SITE_TITLE } from '../consts';
 import type { ImageMetadata } from 'astro';
 
 interface Props {
@@ -28,7 +28,7 @@ const articleJsonLd = {
 	dateModified: (updatedDate ?? pubDate).toISOString(),
 	author: {
 		'@type': 'Person',
-		name: ARTICLE_AUTHOR,
+		name: 'Emmanuel Sauvage',
 	},
 	publisher: {
 		'@type': 'Organization',
@@ -46,4 +46,4 @@ const articleJsonLd = {
 };
 ---
 
-<script type="application/ld+json" set:html={JSON.stringify(articleJsonLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(articleJsonLd).replace(/</g, '\\u003c')} />

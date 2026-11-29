@@ -26,6 +26,8 @@ interface Props {
 	locale?: string;
 	/** `cards` : grille de fiches avec lien affilié, sans tableau. */
 	variant?: 'table' | 'cards';
+	/** Masque les liens Cultura et partenaire (opt-in, false par défaut : rendu inchangé ailleurs). */
+	withoutPartnerShops?: boolean;
 }
 
 const pathname = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
@@ -46,6 +48,7 @@ const {
 	amazonBtnLabel = labels.amazonBtn,
 	priceMentionText = defaultMention,
 	variant = 'table',
+	withoutPartnerShops = false,
 } = Astro.props;
 
 const catalogMap = catalog || {};
@@ -59,6 +62,7 @@ const products = rawList
 		if (!p) return null;
 		return {
 			...p,
+			...(withoutPartnerShops ? { culturaUrl: '', partnerUrl: '' } : {}),
 			displayBadge: customBadge || p.badge || '',
 		};
 	})

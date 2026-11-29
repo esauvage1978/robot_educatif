@@ -1,0 +1,160 @@
+---
+/**
+ * Gabarit d'article commun (maquette validée par Emmanuel Sauvage le 29/11/2026).
+ * Même mise en page que GuideArticleLayout, pour tous les articles du site, dans toutes les langues :
+ * fil d'Ariane, en-tête (titre, chapeau, auteur, catégories, illustration), texte de l'article,
+ * « À lire aussi » + « Sur le même sujet » (liens de l'ancienne colonne latérale), partage, notation, question.
+ * Tous les blocs partagent la largeur du corps de l'article (.gt-wrap).
+ * Seule la mise en page change : le texte, les encarts prix et tous les liens restent ceux du gabarit d'origine.
+ */
+import '../../styles/guide-template.css';
+import { getCollection } from 'astro:content';
+import { resolveRelatedThumbs } from '../../lib/sidebarRelatedThumb';
+import { withBase } from '../../lib/siteUrl';
+
+type Lang = 'fr' | 'en' | 'de' | 'es' | 'it' | 'nl';
+interface Crumb {
+	label: string;
+	href?: string;
+}
+interface Props {
+	lang?: Lang;
+	title: string;
+	description?: string;
+	/** Fil d'Ariane visible (le dernier élément est la page courante). Ignoré si le slot « breadcrumb » est fourni. */
+	crumbs?: Crumb[];
+	/** Liens de l'ancienne colonne latérale (même résolution que Sidebar variant="guide"). */
+	relatedLinks?: { title: string; href: string }[];
+	/** Classe(s) supplémentaire(s) du bloc texte (ex. prose--slug-…) */
+	proseClass?: string | false;
+	/** Classe du conteneur de texte d'origine (ex. article-content) */
+	extraProseClass?: string;
+	variant?: string;
+}
+
+const {
+	lang = 'fr',
+	title,
+	description,
+	crumbs = [],
+	relatedLinks,
+	proseClass,
+	extraProseClass,
+	variant = 'article',
+} = Astro.props;
+
+const L = {
+	fr: { crumbs: "Fil d'Ariane", same: 'Sur le même sujet', engage: 'Partager, noter et poser une question' },
+	en: { crumbs: 'Breadcrumb', same: 'On the same topic', engage: 'Share, rate and ask a question' },
+	de: { crumbs: 'Brotkrumen-Navigation', same: 'Zum selben Thema', engage: 'Teilen, bewerten und eine Frage stellen' },
+	es: { crumbs: 'Ruta de navegación', same: 'Sobre el mismo tema', engage: 'Compartir, valorar y hacer una pregunta' },
+	it: { crumbs: 'Percorso di navigazione', same: 'Sullo stesso argomento', engage: 'Condividi, valuta e fai una domanda' },
+	nl: { crumbs: 'Kruimelpad', same: 'Over hetzelfde onderwerp', engage: 'Delen, beoordelen en een vraag stellen' },
+}[lang] ?? {
+	crumbs: "Fil d'Ariane",
+	same: 'Sur le même sujet',
+	engage: 'Partager, noter et poser une question',
+};
+
+const pathname = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
+let related: { href: string; title: string; imgSrc: string; imgAlt: string }[] = [];
+if (relatedLinks?.length) {
+	const allPosts = await getCollection('blog');
+	const domotiquePosts = await getCollection('domotique');
+	related = resolveRelatedThumbs(relatedLinks, pathname, allPosts, domotiquePosts);
+}
+const hasMedia = Astro.slots.has('media');
+const hasMeta = Astro.slots.has('meta');
+const hasBefore = Astro.slots.has('before');
+const hasEngageRow = Astro.slots.has('engage-row');
+---
+
+<main class:list={['guide-tpl', 'guide-tpl--article']} data-guide-template={`${variant}-v1`}>
+	<div class="gt-wrap">
+		{Astro.slots.has('breadcrumb') ? (
+			<slot name="breadcrumb" />
+		) : (
+			crumbs.length > 0 && (
+				<nav class="gt-breadcrumb" aria-label={L.crumbs}>
+					<ol>
+						{crumbs.map((c, i) => (
+							<li>
+								{c.href && i < crumbs.length - 1 ? (
+									<a href={withBase(c.href)}>{c.label}</a>
+								) : (
+									<span aria-current="page">{c.label}</span>
+								)}
+							</li>
+						))}
+					</ol>
+				</nav>
+			)
+		)}
+
+		<header class:list={['gt-hero', !hasMedia && 'gt-hero--text']}>
+			<div class="gt-hero__text">
+				<slot name="kicker" />
+				<h1 class="gt-title">{title}</h1>
+				{description && <p class="gt-lede">{description}</p>}
+				<div class="gt-author gt-author--byline"><slot name="byline" /></div>
+				{hasMeta && (
+					<div class="gt-meta">
+						<slot name="meta" />
+					</div>
+				)}
+			</div>
+			{hasMedia && (
+				<div class="gt-hero__media">
+					<slot name="media" />
+				</div>
+			)}
+		</header>
+
+		{hasBefore && (
+			<div class="gt-before">
+				<slot name="before" />
+			</div>
+		)}
+
+		<div class:list={['gt-prose prose', proseClass, extraProseClass]}>
+			<slot />
+		</div>
+
+		<section class="gt-readalso gt-readalso--generic">
+			<slot name="readalso" />
+			{related.length > 0 && (
+				<div class="gt-related" data-pagefind-ignore="all">
+					<h2 class="gt-related__title gt-h2">{L.same}</h2>
+					<ul>
+						{related.map((item) => (
+							<li>
+								<a href={withBase(item.href)}>
+									{item.imgSrc && (
+										<img
+											src={withBase(item.imgSrc)}
+											alt=""
+											width="112"
+											height="84"
+											loading="lazy"
+											decoding="async"
+										/>
+									)}
+									<span>{item.title}</span>
+								</a>
+							</li>
+						))}
+					</ul>
+				</div>
+			)}
+		</section>
+
+		<section class="gt-engage" aria-label={L.engage}>
+			{hasEngageRow && (
+				<div class="gt-engage__row">
+					<slot name="engage-row" />
+				</div>
+			)}
+			<slot name="engage" />
+		</section>
+	</div>
+</main>

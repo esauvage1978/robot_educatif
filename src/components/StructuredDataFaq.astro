@@ -21,4 +21,4 @@ const faqJsonLd =
 		: null;
 ---
 
-{faqJsonLd && <script type="application/ld+json" set:html={JSON.stringify(faqJsonLd)} />}
+{faqJsonLd && <script type="application/ld+json" set:html={JSON.stringify(faqJsonLd).replace(/</g, '\\u003c')} />}

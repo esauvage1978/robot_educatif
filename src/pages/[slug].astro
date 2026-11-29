@@ -2,6 +2,8 @@
 import { type CollectionEntry, getCollection, render } from 'astro:content';
 import BlogPost from '../layouts/BlogPost.astro';
 import { articleSlugFromId } from '../lib/articleSlug';
+import GuideArticleLayout from '../layouts/GuideArticleLayout.astro';
+import { guideTemplateFor } from '../data/guideTemplates/index';
 
 export async function getStaticPaths() {
 	const posts = await getCollection('blog');
@@ -24,8 +26,28 @@ const fromBody = rawBody
 	? Math.max(1, Math.round(rawBody.replace(/<[^>]+>/g, ' ').trim().split(/\s+/).filter(Boolean).length / 200))
 	: NaN;
 const minutesRead = Number.isFinite(fromRemark) && fromRemark > 0 ? fromRemark : fromBody;
+/** Gabarit « guide d'achat » : seulement pour les articles listés dans src/data/guideTemplates/index.ts */
+const guideTemplate = guideTemplateFor(articleSlug);
 ---
 
-<BlogPost {...post.data} articleSlug={articleSlug} faqSchema={remarkPluginFrontmatter?.faqSchema} minutes={Number.isFinite(minutesRead) ? minutesRead : undefined}>
-	<Content />
-</BlogPost>
+{guideTemplate ? (
+	<GuideArticleLayout
+		guide={guideTemplate}
+		title={post.data.title}
+		description={post.data.description}
+		pubDate={post.data.pubDate}
+		updatedDate={post.data.updatedDate}
+		articleSlug={articleSlug}
+		shareTitle={post.data.shareTitle}
+		shareDescription={post.data.shareDescription}
+		categories={post.data.categories}
+		relatedLinks={post.data.relatedLinks}
+		minutes={Number.isFinite(minutesRead) ? minutesRead : undefined}
+	>
+		<Content />
+	</GuideArticleLayout>
+) : (
+	<BlogPost {...post.data} articleSlug={articleSlug} faqSchema={remarkPluginFrontmatter?.faqSchema} minutes={Number.isFinite(minutesRead) ? minutesRead : undefined}>
+		<Content />
+	</BlogPost>
+)}
