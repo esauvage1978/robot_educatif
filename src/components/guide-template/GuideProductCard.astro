@@ -1,0 +1,53 @@
+---
+/**
+ * Fiche produit du gabarit « guide d'achat ».
+ * Lien Amazon.fr /dp/ vérifié (réécrit en /go/ au build par scripts/go-links.mjs), sans note ni avis.
+ */
+import type { GuideProduct } from '../../data/guideTemplates/types';
+import GuideIcon from './GuideIcon.astro';
+import { withBase } from '../../lib/siteUrl';
+
+interface Props {
+	product: GuideProduct;
+	amazonTag?: string;
+}
+const { product, amazonTag = 'manuso06-21' } = Astro.props;
+const href = `https://www.amazon.fr/dp/${product.asin}?tag=${amazonTag}`;
+---
+
+<article class="gp-card" id={product.id} aria-labelledby={`${product.id}-title`}>
+	<div class="gp-card__media">
+		<img
+			src={withBase(product.image)}
+			alt={product.imageAlt}
+			width={product.imageWidth}
+			height={product.imageHeight}
+			loading="lazy"
+			decoding="async"
+		/>
+	</div>
+	<div class="gp-card__body">
+		<p class="gp-card__kicker">{product.kicker}</p>
+		<h3 class="gp-card__title" id={`${product.id}-title`}>{product.name}</h3>
+		<dl class="gp-card__facts">
+			<div class="gp-card__fact">
+				<dt><GuideIcon name="user" size={18} /> Pour qui ?</dt>
+				<dd>{product.forWho}</dd>
+			</div>
+			<div class="gp-card__fact">
+				<dt><GuideIcon name="star" size={18} /> Les points forts</dt>
+				<dd>{product.strengths}</dd>
+			</div>
+			<div class="gp-card__fact">
+				<dt><GuideIcon name="info" size={18} /> À savoir</dt>
+				<dd>{product.toKnow}</dd>
+			</div>
+		</dl>
+	</div>
+	<div class="gp-card__cta">
+		<a class="gp-btn gp-btn--primary" href={href} target="_blank" rel="sponsored nofollow noopener">
+			Voir le prix sur Amazon <GuideIcon name="arrow" size={18} />
+		</a>
+		<p class="gp-card__affiliate">Lien affilié</p>
+	</div>
+</article>

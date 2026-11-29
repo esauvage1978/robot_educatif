@@ -115,6 +115,11 @@ export default defineConfig({
 				}
 				
 				// Exclude internal pages, 404, and search
+				// Pages d'aperçu (noindex) : jamais dans le sitemap
+				if (path.startsWith('/apercu/')) {
+					return false;
+				}
+
 				if (path.includes('/stats-articles-interne') || path.endsWith('/404') || isSearchPagePath(path)) {
 					return false;
 				}

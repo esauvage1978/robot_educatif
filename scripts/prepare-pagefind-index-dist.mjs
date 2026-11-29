@@ -13,6 +13,7 @@ const SKIP_PATH_PARTS = [
 	'/stats-articles-interne',
 	'/gestion-des-cookies',
 	'/go/',
+	'/apercu/',
 	'/404',
 ];
 

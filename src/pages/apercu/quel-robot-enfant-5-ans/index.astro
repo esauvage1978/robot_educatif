@@ -1,0 +1,31 @@
+---
+/**
+ * Aperçu de validation du gabarit « guide d'achat » (noindex, nofollow).
+ * Hors sitemap (astro.config.mjs), hors recherche interne, aucun lien depuis le site.
+ * À supprimer une fois le gabarit validé et appliqué à l'article réel.
+ */
+import { getCollection, render } from 'astro:content';
+import GuideArticleLayout from '../../../layouts/GuideArticleLayout.astro';
+import { articleSlugFromId } from '../../../lib/articleSlug';
+import { guideTemplateFor } from '../../../data/guideTemplates/index';
+
+const SLUG = 'quel-robot-acheter-enfant-5-ans-guide-achat';
+const posts = await getCollection('blog');
+const post = posts.find((p) => articleSlugFromId(p.id) === SLUG);
+if (!post) throw new Error(`[apercu] article introuvable : ${SLUG}`);
+const guide = guideTemplateFor(SLUG);
+if (!guide) throw new Error(`[apercu] gabarit introuvable : ${SLUG}`);
+const { Content } = await render(post);
+---
+
+<GuideArticleLayout
+	guide={guide}
+	title={post.data.title}
+	description={post.data.description}
+	pubDate={post.data.pubDate}
+	updatedDate={post.data.updatedDate}
+	articleSlug={SLUG}
+	preview={true}
+>
+	<Content />
+</GuideArticleLayout>
