@@ -1,6 +1,8 @@
 # robot-educatif.info
 > Pages stratégiques pour crawlers IA et moteurs (Brave Search, GPTBot, Perplexity, Claude, Google-Extended).
 
+Version intégrale des pages listées (Markdown, sans menus) : https://robot-educatif.info/llms-full.txt
+
 ## Documentation
 - [Sitemap](https://robot-educatif.info/sitemap-index.xml): index complet du site
 
