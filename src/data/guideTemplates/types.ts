@@ -27,7 +27,12 @@ export interface GuideProduct {
 	strengths: string;
 	toKnow: string;
 	/** Autres boutiques partenaires (liens affiliés Awin, réécrits en /go/ au build) */
-	partners?: { label: string; url: string }[];
+	partners?: {
+		label: string;
+		url: string;
+		/** Identifiant produit dans le relevé Awin (« mid:id » de src/data/promos/publication.json). Sans lui, pas de prix affiché. */
+		feedId?: string;
+	}[];
 }
 
 export interface GuideFaqItem {

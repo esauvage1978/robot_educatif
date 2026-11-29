@@ -2,10 +2,18 @@
 /**
  * Fiche produit du gabarit « guide d'achat ».
  * Lien Amazon.fr /dp/ vérifié (réécrit en /go/ au build par scripts/go-links.mjs), sans note ni avis.
+ * Prix : uniquement ceux des relevés automatiques, lus au build.
+ *  - Amazon : src/data/amazon-latest.json (tâche planifiée AffiliePrixAmazon / AffiliationMajPrixAmazon),
+ *    via amazonOffer(), comme les encarts « prix du jour ». Pas de prix si le relevé a plus de 24 h.
+ *  - Partenaires Awin : src/data/promos/publication.json (tâche « Releve baisses de prix Awin »),
+ *    seulement si la boutique a une ligne produit identifiée par `feedId` (« mid:id »). Sinon, lien sans prix.
  */
 import type { GuideProduct } from '../../data/guideTemplates/types';
 import GuideIcon from './GuideIcon.astro';
 import { withBase } from '../../lib/siteUrl';
+import { amazonOffer } from '../../lib/amazonPriceStore.mjs';
+import { fmtMarketPrice } from '../../lib/amazonMarket.mjs';
+import awinReleve from '../../data/promos/publication.json';
 
 interface Props {
 	product: GuideProduct;
@@ -13,6 +21,26 @@ interface Props {
 }
 const { product, amazonTag = 'manuso06-21' } = Astro.props;
 const href = `https://www.amazon.fr/dp/${product.asin}?tag=${amazonTag}`;
+
+const offer = amazonOffer('fr', product.asin);
+const releveJour = (s: string) => String(s || '').split(/\s+/)[0];
+const amazonDate = offer ? releveJour(offer.releve) : '';
+
+const awinRows: any[] = Array.isArray((awinReleve as any)?.produits) ? (awinReleve as any).produits : [];
+const frDate = (iso: string) => {
+	const [y, m, d] = String(iso || '').split('-');
+	return y && m && d ? `${d}/${m}/${y}` : '';
+};
+const partners = (product.partners || []).map((pt) => {
+	const row = pt.feedId ? awinRows.find((r) => r && r.id === pt.feedId && r.devise === 'EUR' && r.prix != null) : null;
+	return {
+		...pt,
+		price: row ? fmtMarketPrice(row.prix, 'fr') : '',
+		date: row ? frDate(row.releve) : '',
+	};
+});
+const pricedPartners = partners.filter((p) => p.price);
+const partnerDates = [...new Set(pricedPartners.map((p) => p.date).filter(Boolean))];
 ---
 
 <article class="gp-card" id={product.id} aria-labelledby={`${product.id}-title`}>
@@ -45,16 +73,34 @@ const href = `https://www.amazon.fr/dp/${product.asin}?tag=${amazonTag}`;
 		</dl>
 	</div>
 	<div class="gp-card__cta">
+		{offer && (
+			<p class="gp-card__amazon-price">
+				<strong>{offer.label}</strong> sur Amazon.fr
+				{amazonDate && <span class="gp-card__date">Relevé le {amazonDate}</span>}
+			</p>
+		)}
 		<a class="gp-btn gp-btn--primary" href={href} target="_blank" rel="sponsored nofollow noopener">
-			Voir le prix sur Amazon <GuideIcon name="arrow" size={18} />
+			{offer ? 'Voir l’offre sur Amazon' : 'Voir le prix sur Amazon'} <GuideIcon name="arrow" size={18} />
 		</a>
 		<p class="gp-card__affiliate">Lien affilié</p>
-		{product.partners && product.partners.length > 0 && (
+		{partners.length > 0 && (
 			<p class="gp-card__partners">
 				<span>Aussi chez :</span>
-				{product.partners.map((pt) => (
-					<a href={pt.url} target="_blank" rel="sponsored nofollow noopener">{pt.label}</a>
+				{partners.map((pt, i) => (
+					<>
+						{i > 0 && <span aria-hidden="true">·</span>}
+						<a href={pt.url} target="_blank" rel="sponsored nofollow noopener">{pt.label}</a>
+						{pt.price && <span class="gp-card__partner-price">{pt.price}</span>}
+					</>
 				))}
+			</p>
+		)}
+		{pricedPartners.length > 0 && partnerDates.length > 0 && (
+			<p class="gp-card__date gp-card__date--partners">Prix boutiques relevés le {partnerDates.join(', ')}</p>
+		)}
+		{partners.length > pricedPartners.length && (
+			<p class="gp-card__date gp-card__date--partners">
+				{pricedPartners.length === 0 ? 'Prix à consulter sur le site de chaque boutique.' : 'Autres boutiques : prix à consulter sur leur site.'}
 			</p>
 		)}
 	</div>
