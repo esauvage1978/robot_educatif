@@ -78,7 +78,7 @@ La presa smart è il primo dispositivo domotico più semplice da adottare, ma an
 
 ## 4. Esempio: le prese Shelly
 
-Shelly vende le sue prese in **versioni per paese** (europea Schuko, UK, USA), con Wi-Fi, controllo locale e integrazione con Home Assistant. Scegliete la versione adatta nella [gamma di prese Shelly](https://www.shelly.com/collections/smart-plugs). Per l'illuminazione cablata nell'impianto, il relè [Shelly 1 Gen4](https://www.shelly.com/it/products/shelly-1-gen4) accetta **110–240 V AC** e commuta fino a **16 A a 240 V** ([Shelly Knowledge Base](https://kb.shelly.cloud/knowledge-base/shelly-1-gen4)). Si installa dietro un interruttore, ed è un lavoro da elettricista: confronto completo in [Shelly Gen4: quale modulo scegliere](/it/shelly-gen4-quale-modulo-scegliere/).
+Shelly vende le sue prese in **versioni per paese** (europea Schuko, UK, USA), con Wi-Fi, controllo locale e integrazione con Home Assistant. Scegliete la versione adatta nella [Shelly Plug S Gen3](https://www.shelly.com/it/products/shelly-plug-s-gen3). Per l'illuminazione cablata nell'impianto, il relè [Shelly 1 Gen4](https://www.shelly.com/it/products/shelly-1-gen4) accetta **110–240 V AC** e commuta fino a **16 A a 240 V** ([Shelly Knowledge Base](https://kb.shelly.cloud/knowledge-base/shelly-1-gen4)). Si installa dietro un interruttore, ed è un lavoro da elettricista: confronto completo in [Shelly Gen4: quale modulo scegliere](/it/shelly-gen4-quale-modulo-scegliere/).
 
 ## 5. Aggiungere una presa a Home Assistant
 

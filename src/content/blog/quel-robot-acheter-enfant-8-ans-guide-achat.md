@@ -23,9 +23,9 @@ relatedLinks:
     href: "/mbot-mon-premier-robot-educatif/"
 ---
 
-<section class="noel26-selection" aria-label="Sélection Noël 2026 : meilleurs robots programmables 7–8 ans (Amazon, Cultura & partenaires)">
-  <h2 class="noel26-title">🎄 Sélection Noël 2026 : meilleurs robots programmables 7–8 ans (Amazon, Cultura & partenaires)</h2>
-  <p class="noel26-sub">Comparez la disponibilité et les tarifs Noël 2026 chez nos marchands partenaires (Amazon FR, Cultura FR et boutiques spécialisées) :</p>
+<section class="noel26-selection" aria-label="Sélection Noël 2026 : meilleurs robots programmables 7–8 ans (Amazon)">
+  <h2 class="noel26-title">🎄 Sélection Noël 2026 : meilleurs robots programmables 7–8 ans (Amazon)</h2>
+  <p class="noel26-sub">Comparez la disponibilité et les tarifs Noël 2026 chez Amazon :</p>
   <div class="noel26-grid">
   <article class="noel26-card">
     <div class="noel26-badge">🏆 Référence 8–12 ans</div>
@@ -34,8 +34,6 @@ relatedLinks:
     <p class="noel26-price"><a href="https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21" target="_blank" rel="nofollow sponsored noopener">89,99 € sur Amazon.fr le 9 novembre 2026</a></p>
     <div class="noel26-btns">
       <a href="https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21" target="_blank" rel="nofollow sponsored noopener" class="noel26-btn noel26-btn--amz">🛒 Voir sur Amazon →</a>
-      <a href="https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Dmbot%2Bmakeblock" target="_blank" rel="nofollow sponsored noopener" class="noel26-btn noel26-btn--cultura">🎨 Voir chez Cultura →</a>
-      <a href="https://www.awin1.com/cread.php?awinmid=127267&awinaffid=3126073&ued=https%3A%2F%2Fshop.makerfire.com%2F" target="_blank" rel="nofollow sponsored noopener" class="noel26-btn noel26-btn--partner">⚡ Voir chez Makerfire →</a>
     </div>
   </article>
   <article class="noel26-card">
@@ -45,8 +43,6 @@ relatedLinks:
     <p class="noel26-price"><a href="https://www.amazon.fr/dp/B07CGH8NZ7?tag=manuso06-21" target="_blank" rel="nofollow sponsored noopener">149,99 € sur Amazon.fr le 9 novembre 2026</a></p>
     <div class="noel26-btns">
       <a href="https://www.amazon.fr/dp/B07CGH8NZ7?tag=manuso06-21" target="_blank" rel="nofollow sponsored noopener" class="noel26-btn noel26-btn--amz">🛒 Voir sur Amazon →</a>
-      <a href="https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Dcodey%2Brocky%2Bmakeblock" target="_blank" rel="nofollow sponsored noopener" class="noel26-btn noel26-btn--cultura">🎨 Voir chez Cultura →</a>
-      <a href="https://www.awin1.com/cread.php?awinmid=131482&awinaffid=3126073&ued=https%3A%2F%2Fwww.eurekakids.fr%2F" target="_blank" rel="nofollow sponsored noopener" class="noel26-btn noel26-btn--partner">⚡ Voir chez Eurekakids →</a>
     </div>
   </article>
   <article class="noel26-card">
@@ -56,8 +52,6 @@ relatedLinks:
     <p class="noel26-price"><a href="https://www.amazon.fr/dp/B07GVD6GQH?tag=manuso06-21" target="_blank" rel="nofollow sponsored noopener">39,99 € sur Amazon.fr le 9 novembre 2026</a></p>
     <div class="noel26-btns">
       <a href="https://www.amazon.fr/dp/B07GVD6GQH?tag=manuso06-21" target="_blank" rel="nofollow sponsored noopener" class="noel26-btn noel26-btn--amz">🛒 Voir sur Amazon →</a>
-      <a href="https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Drobot%2Bprogrammable%2Benfant" target="_blank" rel="nofollow sponsored noopener" class="noel26-btn noel26-btn--cultura">🎨 Voir chez Cultura →</a>
-      <a href="https://www.awin1.com/cread.php?awinmid=127267&awinaffid=3126073&ued=https%3A%2F%2Fshop.makerfire.com%2F" target="_blank" rel="nofollow sponsored noopener" class="noel26-btn noel26-btn--partner">⚡ Voir chez Makerfire →</a>
     </div>
   </article>
   </div>

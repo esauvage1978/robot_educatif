@@ -5,7 +5,7 @@ description: "Comparativa de los módulos Shelly Gen4 empotrables: carga máxima
 updated: "23 de octubre de 2026"
 ---
 
-Los módulos **Shelly Gen4** se instalan detrás de un interruptor o enchufe existente y convierten en «inteligentes» luces, persianas o aparatos sin cambiar los mecanismos. Todos los modelos de esta página admiten **Wi-Fi, Bluetooth, Zigbee 3.0 y Matter** y funcionan con la app de Shelly, Home Assistant, Google Home, Alexa y SmartThings. No los hemos probado: los datos proceden de la [base de conocimiento oficial de Shelly](https://kb.shelly.cloud/knowledge-base/) y de la [tienda Shelly España](https://www.shelly.com/es), consultadas el 23 de octubre de 2026.
+Los módulos **Shelly Gen4** se instalan detrás de un interruptor o enchufe existente y convierten en «inteligentes» luces, persianas o aparatos sin cambiar los mecanismos. Todos los modelos de esta página admiten **Wi-Fi, Bluetooth, Zigbee 3.0 y Matter** y funcionan con la app de Shelly, Home Assistant, Google Home, Alexa y SmartThings. No los hemos probado: los datos proceden de la [base de conocimiento oficial de Shelly](https://kb.shelly.cloud/knowledge-base/) y de la [tienda Shelly España](https://www.shelly.com/es/products/shelly-1-gen4), consultadas el 23 de octubre de 2026.
 
 <aside class="article-callout" role="note"><p><strong>Seguridad</strong></p><p>Estos módulos se conectan a la red de 230 V. La instalación en la caja de mecanismos debe hacerla un instalador electricista autorizado, conforme al REBT.</p></aside>
 

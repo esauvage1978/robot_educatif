@@ -100,7 +100,7 @@ A smart home doesn't have to start with a big hub and a weekend of wiring. This 
 
 ## 4. A step-by-step path {#steps}
 
-**Step 1: start with Wi-Fi and no hub.** One or two smart plugs with energy monitoring let you schedule a lamp and see what your appliances really use. Shelly makes plugs in local versions: see the [Shelly smart plug range](https://www.shelly.com/collections/smart-plugs) and pick the UK or US model.
+**Step 1: start with Wi-Fi and no hub.** One or two smart plugs with energy monitoring let you schedule a lamp and see what your appliances really use. Shelly makes plugs in local versions: see the [Shelly Plug S Gen3](https://www.shelly.com/en/products/shelly-plug-s-gen3) and pick the UK or US model.
 
 **Step 2: add a home hub.** For local control, install [Home Assistant](https://www.home-assistant.io/) on a ready-made **Home Assistant Green** or on a **Raspberry Pi 5**: compare them in [Home Assistant Green vs Raspberry Pi 5](/en/smart-home/home-assistant-green-vs-raspberry-pi-5/).
 

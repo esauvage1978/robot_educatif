@@ -78,7 +78,7 @@ El enchufe inteligente es el primer aparato domótico más fácil de adoptar, pe
 
 ## 4. Ejemplo: los enchufes Shelly
 
-Shelly vende sus enchufes en **versiones por país** (europea Schuko, UK, EE. UU.), con Wi-Fi, control local e integración con Home Assistant. Elige tu versión en la [gama de enchufes Shelly](https://www.shelly.com/collections/smart-plugs). Para la iluminación cableada en la instalación, el relé [Shelly 1 Gen4](https://www.shelly.com/es/products/shelly-1-gen4) admite **110–240 V AC** y conmuta hasta **16 A a 240 V** ([Shelly Knowledge Base](https://kb.shelly.cloud/knowledge-base/shelly-1-gen4)). Se instala detrás de un interruptor, y es un trabajo para un instalador autorizado: comparativa completa en [Shelly Gen4: qué módulo elegir](/es/shelly-gen4-que-modulo-elegir/).
+Shelly vende sus enchufes en **versiones por país** (europea Schuko, UK, EE. UU.), con Wi-Fi, control local e integración con Home Assistant. Elige tu versión en la [Shelly Plug S Gen3](https://www.shelly.com/es/products/shelly-plug-s-gen3). Para la iluminación cableada en la instalación, el relé [Shelly 1 Gen4](https://www.shelly.com/es/products/shelly-1-gen4) admite **110–240 V AC** y conmuta hasta **16 A a 240 V** ([Shelly Knowledge Base](https://kb.shelly.cloud/knowledge-base/shelly-1-gen4)). Se instala detrás de un interruptor, y es un trabajo para un instalador autorizado: comparativa completa en [Shelly Gen4: qué módulo elegir](/es/shelly-gen4-que-modulo-elegir/).
 
 ## 5. Añadir un enchufe a Home Assistant
 

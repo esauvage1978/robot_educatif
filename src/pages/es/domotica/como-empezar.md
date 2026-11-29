@@ -83,7 +83,7 @@ Una casa inteligente no tiene por qué empezar con una gran central y un fin de 
 
 ## 4. Un camino paso a paso
 
-**Paso 1: empezar con Wi-Fi, sin central.** Uno o dos enchufes inteligentes con medición de consumo bastan para programar una lámpara y ver cuánto gastan de verdad tus aparatos. Shelly ofrece enchufes en versiones por país: consulta la [gama de enchufes Shelly](https://www.shelly.com/collections/smart-plugs) y elige la versión europea (Schuko).
+**Paso 1: empezar con Wi-Fi, sin central.** Uno o dos enchufes inteligentes con medición de consumo bastan para programar una lámpara y ver cuánto gastan de verdad tus aparatos. Shelly ofrece enchufes en versiones por país: consulta la [Shelly Plug S Gen3](https://www.shelly.com/es/products/shelly-plug-s-gen3) y elige la versión europea (Schuko).
 
 **Paso 2: añadir una central.** Para el control local, instala [Home Assistant](https://www.home-assistant.io/) en un **Home Assistant Green** listo para usar o en una **Raspberry Pi 5**: comparativa en [Home Assistant Green vs Raspberry Pi 5](/es/domotica/home-assistant-green-vs-raspberry-pi-5/).
 

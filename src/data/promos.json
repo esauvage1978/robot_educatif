@@ -1,17 +1,5 @@
 [
  {
-  "id": "cultura-noel-2026",
-  "merchant": "Cultura FR",
-  "topic": "Robots éducatifs, jeux STEM & loisirs créatifs",
-  "code": "",
-  "title": "Sélection cadeaux Noël 2026 : robots programmables (Makeblock, Botley), kits scientifiques et retrait gratuit en magasin",
-  "start": "2026-10-01",
-  "end": "2026-12-31",
-  "verified": "2026-10-26",
-  "url": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Drobot%2Bprogrammable",
-  "lang": "fr"
- },
- {
   "id": "3649950",
   "merchant": "Creality (boutique officielle FR)",
   "topic": "Imprimantes 3D",
@@ -112,23 +100,11 @@
   "merchant": "Shelly FR",
   "topic": "Modules domotiques Wi-Fi & Zigbee",
   "code": "",
-  "title": "Gamme Shelly Gen3 (Shelly 1PM Mini, Plug S, Pro) pour chauffage fil pilote et suivi conso sous Home Assistant / Homey",
+  "title": "Shelly Plug S Gen3 pour suivi de consommation sous Home Assistant / Homey",
   "start": "2026-10-01",
   "end": "2026-12-31",
   "verified": "2026-10-26",
-  "url": "https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr",
-  "lang": "fr"
- },
- {
-  "id": "makerfire-2026",
-  "merchant": "Makerfire",
-  "topic": "Robots éducatifs, kits STEM & drones",
-  "code": "",
-  "title": "Sélection Noël 2026 : kits robotiques programmables et drones d'initiation",
-  "start": "2026-10-01",
-  "end": "2026-12-31",
-  "verified": "2026-10-26",
-  "url": "https://www.awin1.com/cread.php?awinmid=127267&awinaffid=3126073&ued=https%3A%2F%2Fshop.makerfire.com%2F",
+  "url": "https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-plug-s-gen3",
   "lang": "fr"
  },
  {

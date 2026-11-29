@@ -100,7 +100,7 @@ Ein Smart Home muss nicht mit einer großen Zentrale und einem Wochenende voller
 
 ## 4. Ein Weg Schritt für Schritt {#weg}
 
-**Schritt 1: mit WLAN und ohne Zentrale beginnen.** Eine oder zwei smarte Steckdosen mit Energiemessung reichen, um eine Lampe zu planen und zu sehen, was Ihre Geräte wirklich verbrauchen. Shelly bietet Steckdosen in Länderversionen an: siehe das [Shelly-Steckdosensortiment](https://www.shelly.com/collections/smart-plugs) und die EU-Version (Schuko) wählen.
+**Schritt 1: mit WLAN und ohne Zentrale beginnen.** Eine oder zwei smarte Steckdosen mit Energiemessung reichen, um eine Lampe zu planen und zu sehen, was Ihre Geräte wirklich verbrauchen. Shelly bietet Steckdosen in Länderversionen an: siehe das [Shelly-Steckdosensortiment](https://www.shelly.com/de/products/shelly-plug-s-gen3) und die EU-Version (Schuko) wählen.
 
 **Schritt 2: eine Zentrale ergänzen.** Für lokale Steuerung installieren Sie [Home Assistant](https://www.home-assistant.io/) auf einem fertigen **Home Assistant Green** oder auf einem **Raspberry Pi 5**: Vergleich in [Home Assistant Green vs Raspberry Pi 5](/de/smart-home/home-assistant-green-vs-raspberry-pi-5/).
 

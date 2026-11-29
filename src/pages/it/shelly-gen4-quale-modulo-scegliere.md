@@ -15,7 +15,7 @@ faqSchema:
 
 Alcuni link possono essere di affiliazione (Shelly ufficiale o Amazon.it tramite `/go/`).
 
-I moduli **Shelly Gen4** si installano dietro un interruttore o una presa esistente e rendono "smart" luci, tapparelle o apparecchi senza cambiare le placche. Tutti i modelli di questa pagina supportano **Wi-Fi, Bluetooth, Zigbee 3.0 e Matter** e funzionano con l'app Shelly, Home Assistant, Google Home, Alexa e SmartThings. Non li abbiamo testati: i dati qui sotto provengono dalla [knowledge base ufficiale Shelly](https://kb.shelly.cloud/knowledge-base/) e dal [negozio Shelly Italia](https://www.shelly.com/it), consultati il 23 ottobre 2026.
+I moduli **Shelly Gen4** si installano dietro un interruttore o una presa esistente e rendono "smart" luci, tapparelle o apparecchi senza cambiare le placche. Tutti i modelli di questa pagina supportano **Wi-Fi, Bluetooth, Zigbee 3.0 e Matter** e funzionano con l'app Shelly, Home Assistant, Google Home, Alexa e SmartThings. Non li abbiamo testati: i dati qui sotto provengono dalla [knowledge base ufficiale Shelly](https://kb.shelly.cloud/knowledge-base/) e dal [negozio Shelly Italia](https://www.shelly.com/it/products/shelly-1-mini-gen4), consultati il 23 ottobre 2026.
 
 <aside class="article-callout" role="note"><p><strong>Sicurezza</strong></p><p>Questi moduli si collegano alla rete a 230 V. L'installazione nella scatola da incasso va affidata a un elettricista qualificato, nel rispetto della norma CEI 64-8.</p></aside>
 
@@ -127,7 +127,7 @@ I modelli Gen4 sono riconosciuti in locale dall'integrazione Shelly di Home Assi
 
 ## 4. Dove comprare
 
-Tutti i modelli sono venduti sul [negozio ufficiale Shelly Italia](https://www.shelly.com/it) (affiliazione). In alternativa su Amazon.it: <a href="/go/az-it-0671e9bd00/" rel="sponsored nofollow noopener">ricerca moduli Shelly</a> — verificate modello Gen4 e tensione 230 V.
+Tutti i modelli sono venduti sul [negozio ufficiale Shelly Italia](https://www.shelly.com/it/products/shelly-1-mini-gen4) (affiliazione). In alternativa su Amazon.it: <a href="/go/az-it-0671e9bd00/" rel="sponsored nofollow noopener">ricerca moduli Shelly</a> — verificate modello Gen4 e tensione 230 V.
 
 **In breve:** 1 Gen4 per comandare, 1PM Gen4 per comandare e misurare, 2PM per due canali o tapparelle, i4 per i pulsanti, 1L se manca il neutro.
 

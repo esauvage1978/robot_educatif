@@ -143,6 +143,6 @@ Kein ungeschütztes Port-Forwarding auf Port 8123.
 - [Türsensor + Benachrichtigung](/de/smart-home/raspberry-pi-tuersensor-benachrichtigung/)
 - [Notstrom / USV](/de/smart-home/home-assistant-notstrom-usv/)
 
-Erste WLAN-Geräte ohne Tüfteln: [Shelly Steckdosen (EU/Schuko)](https://www.shelly.com/collections/smart-plugs) in der passenden Länderversion.
+Erste WLAN-Geräte ohne Tüfteln: die [Shelly Plug S Gen3 (EU/Schuko)](https://www.shelly.com/de/products/shelly-plug-s-gen3).
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)

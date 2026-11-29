@@ -1,7 +1,7 @@
 {
  "site": "robot-educatif.info",
- "updated": "2026-11-25T20:29:59.144Z",
- "count": 1933,
+ "updated": "2026-11-29T16:11:05.644Z",
+ "count": 2093,
  "links": {
   "aw-100407-4c2e3e8a07": {
    "url": "https://www.awin1.com/awclick.php?mid=100407&id=3126073",
@@ -221,6 +221,14 @@
   },
   "aw-113876-996f63bbcd": {
    "url": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Draspberry%2Bpi%2B5",
+   "merchant": "awin",
+   "country": "",
+   "mid": "113876",
+   "dest": "www.cultura.com",
+   "affid": "3126073"
+  },
+  "aw-113876-9f1cc2866b": {
+   "url": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fp-robot-souris-code-go-10951811.html",
    "merchant": "awin",
    "country": "",
    "mid": "113876",
@@ -699,6 +707,14 @@
    "dest": "www.shelly.com",
    "affid": "3126073"
   },
+  "aw-114660-3d8fb51583": {
+   "url": "https://www.awin1.com/cread.php?awinmid=114660&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Fit%2Fproducts%2Fshelly-plus-1pm",
+   "merchant": "awin",
+   "country": "",
+   "mid": "114660",
+   "dest": "www.shelly.com",
+   "affid": "3126073"
+  },
   "aw-114660-4f984fbfa2": {
    "url": "https://www.awin1.com/cread.php?awinmid=114660&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Fes",
    "merchant": "awin",
@@ -709,6 +725,22 @@
   },
   "aw-114660-7036eae3ba": {
    "url": "https://www.awin1.com/cread.php?awinmid=114660&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr",
+   "merchant": "awin",
+   "country": "",
+   "mid": "114660",
+   "dest": "www.shelly.com",
+   "affid": "3126073"
+  },
+  "aw-114660-869b4310af": {
+   "url": "https://www.awin1.com/cread.php?awinmid=114660&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-pro-3em-v2",
+   "merchant": "awin",
+   "country": "",
+   "mid": "114660",
+   "dest": "www.shelly.com",
+   "affid": "3126073"
+  },
+  "aw-114660-a9cbfad4cd": {
+   "url": "https://www.awin1.com/cread.php?awinmid=114660&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Fen%2Fproducts%2Fshelly-plus-1pm",
    "merchant": "awin",
    "country": "",
    "mid": "114660",
@@ -738,6 +770,22 @@
    "mid": "114660",
    "dest": "www.shelly.com",
    "affid": "2818852"
+  },
+  "aw-114660-ecfed3907c": {
+   "url": "https://www.awin1.com/cread.php?awinmid=114660&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Fde%2Fproducts%2Fshelly-plus-1pm",
+   "merchant": "awin",
+   "country": "",
+   "mid": "114660",
+   "dest": "www.shelly.com",
+   "affid": "3126073"
+  },
+  "aw-114660-f74a2844f7": {
+   "url": "https://www.awin1.com/cread.php?awinmid=114660&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Fes%2Fproducts%2Fshelly-plus-1pm",
+   "merchant": "awin",
+   "country": "",
+   "mid": "114660",
+   "dest": "www.shelly.com",
+   "affid": "3126073"
   },
   "aw-114674-08b5ea6530": {
    "url": "https://www.awin1.com/cread.php?awinmid=114674&awinaffid=3126073&ued=https%3A%2F%2Ffr.narwal.com%2Fproducts%2Fnarwal-flow-aspirateur-robot-laveur%3Fvariant%3D51730469388593",
@@ -1339,6 +1387,14 @@
    "dest": "",
    "affid": ""
   },
+  "aw-121790-02155ad5ad": {
+   "url": "https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-1pm-mini-gen3",
+   "merchant": "awin",
+   "country": "",
+   "mid": "121790",
+   "dest": "www.shelly.com",
+   "affid": "3126073"
+  },
   "aw-121790-040366de94": {
    "url": "https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-plug-s-gen3",
    "merchant": "awin",
@@ -1363,8 +1419,24 @@
    "dest": "www.shelly.com",
    "affid": "3126073"
   },
+  "aw-121790-1fb885b97c": {
+   "url": "https://www.awin1.com/cread.php?awinmid=121790&awinaffid=2818852&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-plus-1pm",
+   "merchant": "awin",
+   "country": "",
+   "mid": "121790",
+   "dest": "www.shelly.com",
+   "affid": "2818852"
+  },
   "aw-121790-351b687be5": {
    "url": "https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-1-gen4",
+   "merchant": "awin",
+   "country": "",
+   "mid": "121790",
+   "dest": "www.shelly.com",
+   "affid": "3126073"
+  },
+  "aw-121790-38fbf93eaf": {
+   "url": "https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-2pm-gen3-1",
    "merchant": "awin",
    "country": "",
    "mid": "121790",
@@ -1874,6 +1946,14 @@
    "mid": "128973",
    "dest": "",
    "affid": ""
+  },
+  "aw-128973-76d544f81f": {
+   "url": "https://www.awin1.com/cread.php?awinmid=128973&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Fes%2Fproducts%2Fshelly-plus-1pm",
+   "merchant": "awin",
+   "country": "",
+   "mid": "128973",
+   "dest": "www.shelly.com",
+   "affid": "3126073"
   },
   "aw-129263-ff67667872": {
    "url": "https://www.awin1.com/awclick.php?mid=129263&id=3126073",
@@ -5485,6 +5565,12 @@
    "country": "DE",
    "tag": "roboteducat00-21"
   },
+  "az-de-5d8b280f04": {
+   "url": "https://www.amazon.de/dp/B0DKD4BZFV?tag=roboteducat00-21",
+   "merchant": "amazon",
+   "country": "DE",
+   "tag": "roboteducat00-21"
+  },
   "az-de-61e92b2895": {
    "url": "https://www.amazon.de/dp/B0CM46P7MC?tag=roboteducat00-21",
    "merchant": "amazon",
@@ -6105,6 +6191,12 @@
   },
   "az-es-22e7eac279": {
    "url": "https://www.amazon.es/dp/B07TKF36YV?tag=roboteducat07-21",
+   "merchant": "amazon",
+   "country": "ES",
+   "tag": "roboteducat07-21"
+  },
+  "az-es-2538949c6c": {
+   "url": "https://www.amazon.es/dp/B0DKD4BZFV?tag=roboteducat07-21",
    "merchant": "amazon",
    "country": "ES",
    "tag": "roboteducat07-21"
@@ -7167,6 +7259,12 @@
   },
   "az-fr-35b5bf2089": {
    "url": "https://www.amazon.fr/dp/B0G1ZJHG9Y?tag=manuso06-21",
+   "merchant": "amazon",
+   "country": "FR",
+   "tag": "manuso06-21"
+  },
+  "az-fr-366e2a0c8e": {
+   "url": "https://www.amazon.fr/dp/B0DKD4BZFV?tag=manuso06-21",
    "merchant": "amazon",
    "country": "FR",
    "tag": "manuso06-21"
@@ -10957,6 +11055,12 @@
    "country": "IT",
    "tag": "roboteducat0f-21"
   },
+  "az-it-e09ebfd630": {
+   "url": "https://www.amazon.it/dp/B0DKD4BZFV?tag=roboteducat0f-21",
+   "merchant": "amazon",
+   "country": "IT",
+   "tag": "roboteducat0f-21"
+  },
   "az-it-e105c2a324": {
    "url": "https://www.amazon.it/dp/B09P3S9QJQ?tag=roboteducat0f-21",
    "merchant": "amazon",
@@ -11047,8 +11151,50 @@
    "country": "IT",
    "tag": "roboteducat0f-21"
   },
+  "az-nl-0dc6605c70": {
+   "url": "https://www.amazon.nl/dp/B07GVD6GQH?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
+  },
+  "az-nl-0dd3b05ed2": {
+   "url": "https://www.amazon.nl/dp/B0919F9CKS?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
+  },
+  "az-nl-392c2d8bac": {
+   "url": "https://www.amazon.nl/dp/B0CK2FCG1K?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
+  },
   "az-nl-40f8f5eb62": {
    "url": "https://www.amazon.nl/?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
+  },
+  "az-nl-6f9dc9a730": {
+   "url": "https://www.amazon.nl/dp/B083T58PKM?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
+  },
+  "az-nl-9d4459b0ba": {
+   "url": "https://www.amazon.nl/dp/B01A5YMCH4?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
+  },
+  "az-nl-abd2f5377c": {
+   "url": "https://www.amazon.nl/dp/B078Y9RYM2?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
+  },
+  "az-nl-b3a60197ff": {
+   "url": "https://www.amazon.nl/dp/B07XR98YYQ?tag=manuso0607-21",
    "merchant": "amazon",
    "country": "NL",
    "tag": "manuso0607-21"
@@ -11059,14 +11205,32 @@
    "country": "NL",
    "tag": "manuso0607-21"
   },
+  "az-nl-dac533d058": {
+   "url": "https://www.amazon.nl/dp/B0G1ZKHX1W?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
+  },
   "az-nl-dc1bbdc7f6": {
    "url": "https://www.amazon.nl/dp/B09B7TBSP1?tag=manuso0607-21",
    "merchant": "amazon",
    "country": "NL",
    "tag": "manuso0607-21"
   },
+  "az-nl-ec1e9bb60e": {
+   "url": "https://www.amazon.nl/dp/B07CGH8NZ7?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
+  },
   "az-nl-f1d3e7b492": {
    "url": "https://www.amazon.nl/dp/B07QN7ZJF9?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
+  },
+  "az-nl-f3185754e3": {
+   "url": "https://www.amazon.nl/dp/B0DKD4BZFV?tag=manuso0607-21",
    "merchant": "amazon",
    "country": "NL",
    "tag": "manuso0607-21"
@@ -12456,6 +12620,1094 @@
    "merchant": "amazon",
    "country": "NL",
    "tag": "manuso0607-21"
+  },
+  "aw-11447-223f23e559": {
+   "url": "https://www.awin1.com/cread.php?awinmid=11447&awinaffid=3126073&ued=https%3A%2F%2Fde.elv.com%2Fp%2Fhomematic-ip-smart-home-set-raumklima-mit-access-point-2-2-heizkrperthermostate-P258593%2F",
+   "merchant": "awin",
+   "country": "",
+   "mid": "11447",
+   "dest": "de.elv.com",
+   "affid": "3126073"
+  },
+  "aw-11447-229414af2b": {
+   "url": "https://www.awin1.com/cread.php?awinmid=11447&awinaffid=3126073&ued=https%3A%2F%2Fde.elv.com%2Fp%2Fhomematic-ip-smart-home-set-raumklima-access-point-2-heizkrperthermostat-fenster-trkontakte-P258589%2F",
+   "merchant": "awin",
+   "country": "",
+   "mid": "11447",
+   "dest": "de.elv.com",
+   "affid": "3126073"
+  },
+  "aw-11447-2f624aa84e": {
+   "url": "https://www.awin1.com/cread.php?awinmid=11447&awinaffid=3126073&ued=https%3A%2F%2Fde.elv.com%2Fp%2Fhomematic-ip-set-heizen-mit-access-point-2x-heizkrperthermostat-hmip-etrv-2-P255404%2F",
+   "merchant": "awin",
+   "country": "",
+   "mid": "11447",
+   "dest": "de.elv.com",
+   "affid": "3126073"
+  },
+  "aw-11447-3bc237d22f": {
+   "url": "https://www.awin1.com/cread.php?awinmid=11447&awinaffid=3126073&ued=https%3A%2F%2Fde.elv.com%2Fp%2Fdnt-elektronischer-heizkoerperthermostat-thermotune-stand-alone-ca-4-jahre-batterielaufzeit-P252815%2F",
+   "merchant": "awin",
+   "country": "",
+   "mid": "11447",
+   "dest": "de.elv.com",
+   "affid": "3126073"
+  },
+  "aw-11447-6b315b5a6a": {
+   "url": "https://www.awin1.com/cread.php?awinmid=11447&awinaffid=3126073&ued=https%3A%2F%2Fde.elv.com%2Fp%2Fhomematic-ip-smart-home-set-raumklima-mit-access-point-2-4-heizkrperthermostate-P258585%2F",
+   "merchant": "awin",
+   "country": "",
+   "mid": "11447",
+   "dest": "de.elv.com",
+   "affid": "3126073"
+  },
+  "aw-11447-77302b885e": {
+   "url": "https://www.awin1.com/cread.php?awinmid=11447&awinaffid=3126073&ued=https%3A%2F%2Fde.elv.com%2Fp%2Feqiva-3er-set-bluetooth-smart-heizkoerperthermostat-mit-app-steuerung-P121764%2F",
+   "merchant": "awin",
+   "country": "",
+   "mid": "11447",
+   "dest": "de.elv.com",
+   "affid": "3126073"
+  },
+  "aw-11447-7ab675d659": {
+   "url": "https://www.awin1.com/cread.php?awinmid=11447&awinaffid=3126073&ued=https%3A%2F%2Fde.elv.com%2Fp%2Fhomematic-ip-smart-home-set-raumklima-mit-access-point-2-heizkrperthermostate-flex-P255402%2F",
+   "merchant": "awin",
+   "country": "",
+   "mid": "11447",
+   "dest": "de.elv.com",
+   "affid": "3126073"
+  },
+  "aw-11447-88ead6faec": {
+   "url": "https://www.awin1.com/cread.php?awinmid=11447&awinaffid=3126073&ued=https%3A%2F%2Fde.elv.com%2Fp%2Feqiva-bluetooth-smart-heizkoerperthermostat-mit-app-steuerung-P141771%2F",
+   "merchant": "awin",
+   "country": "",
+   "mid": "11447",
+   "dest": "de.elv.com",
+   "affid": "3126073"
+  },
+  "aw-11447-a6b9a2140e": {
+   "url": "https://www.awin1.com/cread.php?awinmid=11447&awinaffid=3126073&ued=https%3A%2F%2Fde.elv.com%2Fp%2Fphoscon-smart-home-dimmer-switch-kobold-zigbee-P254586%2F",
+   "merchant": "awin",
+   "country": "",
+   "mid": "11447",
+   "dest": "de.elv.com",
+   "affid": "3126073"
+  },
+  "aw-11447-b0c14fae62": {
+   "url": "https://www.awin1.com/cread.php?awinmid=11447&awinaffid=3126073&ued=https%3A%2F%2Fde.elv.com%2Fp%2Fhomematic-ip-smart-home-3er-set-heizkoerperthermostat-hmip-etrv-2-P144457%2F",
+   "merchant": "awin",
+   "country": "",
+   "mid": "11447",
+   "dest": "de.elv.com",
+   "affid": "3126073"
+  },
+  "aw-11447-f156b1c9e6": {
+   "url": "https://www.awin1.com/cread.php?awinmid=11447&awinaffid=3126073&ued=https%3A%2F%2Fde.elv.com%2Fp%2Fhomematic-ip-smart-home-2er-set-heizkoerperthermostat-hmip-etrv-2-P253259%2F",
+   "merchant": "awin",
+   "country": "",
+   "mid": "11447",
+   "dest": "de.elv.com",
+   "affid": "3126073"
+  },
+  "aw-11447-feacb6fda8": {
+   "url": "https://www.awin1.com/cread.php?awinmid=11447&awinaffid=3126073&ued=https%3A%2F%2Fde.elv.com%2Fp%2Fhomematic-ip-smart-home-set-wassersensor-mit-access-point-2-und-zwei-wassersensoren-P255403%2F",
+   "merchant": "awin",
+   "country": "",
+   "mid": "11447",
+   "dest": "de.elv.com",
+   "affid": "3126073"
+  },
+  "aw-114674-158ce054f6": {
+   "url": "https://www.awin1.com/cread.php?awinmid=114674&awinaffid=3126073&ued=https%3A%2F%2Ffr.narwal.com%2Fproducts%2Fnarwal-flow-2-aspirateur-robot-laveur%3Fvariant%3D53737511485745",
+   "merchant": "awin",
+   "country": "",
+   "mid": "114674",
+   "dest": "fr.narwal.com",
+   "affid": "3126073"
+  },
+  "aw-114674-192d207fb3": {
+   "url": "https://www.awin1.com/cread.php?awinmid=114674&awinaffid=3126073&ued=https%3A%2F%2Ffr.narwal.com%2Fproducts%2Fnarwal-freo-20%3Fvariant%3D57706911301937",
+   "merchant": "awin",
+   "country": "",
+   "mid": "114674",
+   "dest": "fr.narwal.com",
+   "affid": "3126073"
+  },
+  "aw-114674-483227cabd": {
+   "url": "https://www.awin1.com/cread.php?awinmid=114674&awinaffid=3126073&ued=https%3A%2F%2Ffr.narwal.com%2Fproducts%2Fnarwal-freo-20%3Fvariant%3D56059722367281",
+   "merchant": "awin",
+   "country": "",
+   "mid": "114674",
+   "dest": "fr.narwal.com",
+   "affid": "3126073"
+  },
+  "aw-114674-4ab2b5797b": {
+   "url": "https://www.awin1.com/cread.php?awinmid=114674&awinaffid=3126073&ued=https%3A%2F%2Ffr.narwal.com%2Fproducts%2Fnarwal-flow-2-aspirateur-robot-laveur%3Fvariant%3D57691487404337",
+   "merchant": "awin",
+   "country": "",
+   "mid": "114674",
+   "dest": "fr.narwal.com",
+   "affid": "3126073"
+  },
+  "aw-114674-785be94849": {
+   "url": "https://www.awin1.com/cread.php?awinmid=114674&awinaffid=3126073&ued=https%3A%2F%2Ffr.narwal.com%2Fproducts%2Fnarwal-flow-2-aspirateur-robot-laveur%3Fvariant%3D55577178734897",
+   "merchant": "awin",
+   "country": "",
+   "mid": "114674",
+   "dest": "fr.narwal.com",
+   "affid": "3126073"
+  },
+  "aw-114674-7955f19153": {
+   "url": "https://www.awin1.com/cread.php?awinmid=114674&awinaffid=3126073&ued=https%3A%2F%2Ffr.narwal.com%2Fproducts%2Fnarwal-freo-20-edge%3Fvariant%3D56064641138993",
+   "merchant": "awin",
+   "country": "",
+   "mid": "114674",
+   "dest": "fr.narwal.com",
+   "affid": "3126073"
+  },
+  "aw-114674-b4678c2c9b": {
+   "url": "https://www.awin1.com/cread.php?awinmid=114674&awinaffid=3126073&ued=https%3A%2F%2Ffr.narwal.com%2Fproducts%2Fnarwal-v50-station%3Fvariant%3D56083915964721",
+   "merchant": "awin",
+   "country": "",
+   "mid": "114674",
+   "dest": "fr.narwal.com",
+   "affid": "3126073"
+  },
+  "aw-114674-bbfcc66333": {
+   "url": "https://www.awin1.com/cread.php?awinmid=114674&awinaffid=3126073&ued=https%3A%2F%2Ffr.narwal.com%2Fproducts%2Fnarwal-flow-2-aspirateur-robot-laveur%3Fvariant%3D57691487437105",
+   "merchant": "awin",
+   "country": "",
+   "mid": "114674",
+   "dest": "fr.narwal.com",
+   "affid": "3126073"
+  },
+  "aw-114674-e077d6572d": {
+   "url": "https://www.awin1.com/cread.php?awinmid=114674&awinaffid=3126073&ued=https%3A%2F%2Ffr.narwal.com%2Fproducts%2Fnarwal-v50-station%3Fvariant%3D56083915997489",
+   "merchant": "awin",
+   "country": "",
+   "mid": "114674",
+   "dest": "fr.narwal.com",
+   "affid": "3126073"
+  },
+  "aw-126615-1da836e392": {
+   "url": "https://www.awin1.com/cread.php?awinmid=126615&awinaffid=3126073&ued=https%3A%2F%2Fwww.1fodiscount.com%2Fp227154-tete-thermostatique-connectee-ezviz-t55%2F%3F_s%3Dawin",
+   "merchant": "awin",
+   "country": "",
+   "mid": "126615",
+   "dest": "www.1fodiscount.com",
+   "affid": "3126073"
+  },
+  "aw-126615-59da750e7f": {
+   "url": "https://www.awin1.com/cread.php?awinmid=126615&awinaffid=3126073&ued=https%3A%2F%2Fwww.1fodiscount.com%2Fp134035-jeu-educatif-sonodingo%2F%3F_s%3Dawin",
+   "merchant": "awin",
+   "country": "",
+   "mid": "126615",
+   "dest": "www.1fodiscount.com",
+   "affid": "3126073"
+  },
+  "aw-126615-5d50bc0973": {
+   "url": "https://www.awin1.com/cread.php?awinmid=126615&awinaffid=3126073&ued=https%3A%2F%2Fwww.1fodiscount.com%2Fp127433-jeu-educatif-sylladingo-cp-cm1%2F%3F_s%3Dawin",
+   "merchant": "awin",
+   "country": "",
+   "mid": "126615",
+   "dest": "www.1fodiscount.com",
+   "affid": "3126073"
+  },
+  "aw-14433-005b8ec53a": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fbeutellose-staubsauger%2Fblizzard-cx1-beutelloser-bodenstaubsauger-obsidianschwarz-4065327330656%3Fecf%3D27NgjK5loIPttjX20LxyE90ZsJhbdAUX4iLQLCcSa4CJYaR2WKusgswwBB4bk4M7AtjA3i0TojAmEKl2dCRZzmURjm7%252FvxpFIHGP9d2lsnc%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-02f51ef4d7": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fzubehoer%2Fstaubsaugerbeutel-und-staubsaugerfilter%2Faef142-austauschfilter-staubsauger-zubehoer-4055204915205%3Fecf%3DeKTCoi2W8gqfLnDpbbVfPWtE90pVhtYUbV%252BJY6xyOZkr9d4%252BmgQt413QK%252F66L5Zbk9m2cheEKHrPeXTwTW3FtV9UazGoxXlYwciKDwLFNfQ%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-199f527aca": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fzubehoer%2Fbodenpflege%2Fsbb-300-3-parquet-twister-staubsauger-zubehoer-schwarz-4047479296974%3Fecf%3DijjvSOewUunH410GUYqfWQSNWsiYfVWNK0QYlPzoIr7EnUuKdbCV%252Bf3ePsujQzNvNQRmJbKgt1GuuvZ7BYc8N8%252BD01LBUX3%252BCrnsXLrf3Iw%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-22d2de40e6": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fzubehoer%2Fbodenpflege%2Fsbb-400-3-parquet-twister-xl-staubsauger-zubehoer-schwarz-4047479296981%3Fecf%3DoWJ5vukVeBxl4gzIVYYPVGYNostq8ekX5qldUYdEt292kmkq1gabsa3SIjoH2Iyd0K%252FKRceTz61U%252BEqU4IUTW5eLNpnlHMXsU9d5aGhbdgA%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-37d4202273": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fzubehoer%2Fbodenpflege%2Fbhzukit-zubehoer-set-unlimited-staubsauger-zubehoer-4061856737126%3Fecf%3D0pf8ZE4LTVZVXOCMFHlxtPNARvHwLYUlv%252FOe5DE5STbxAqAL9sZM9BmDJFseqTUX%252Fz%252FNFFD1gkLwK0Vm1BeQeXeJFpvCOy%252BO3B3HfZKRpvo%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-41b89471ee": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fzubehoer%2Fbodenpflege%2Fakit15-staubsauger-zubehoer-4058405633947%3Fecf%3D6do8c1NAOUZ6B%252BAwgZFhbDq7ueSGoCxU2Om9Gx1XK1EOSUcV3rmsk7U5Ig6JSi0Na2UhhbPXyqSIh8MUpx0o77jRdV3Yn0CT6l6EfUxRYNs%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-477ccf4165": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fzubehoer%2Fstaubsaugerbeutel-und-staubsaugerfilter%2Faef142-austauschfilter-staubsauger-zubehoer-4055204915205%3Fecf%3DDtCDwWHAL1fZHS6wA7JN8jWJPGYI%252BW4QCVVo7fcvjOgXi7jV3yd1xWFv8wGCShavgt6bUmkzOHOhq3eYukcyzFKRzQIGkpfPqDSIeAr3uRM%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-595f05266b": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fstaubsauger%2Fguard-m1-parquet-xl-bodenstaubsauger-brillantweiss-4065465010977%3Fecf%3DPC29bvDFYODX%252BivQJhuVieIS1UoUt72XsY54CBb9G2cPXWZ9qTX%252FO60WbpMxzN4N9tT6FBtqs0LE8l50xkJSIWkPCT3Hjgf%252BorvQYi7asdk%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-5b6a17b041": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fstaubsauger%2Ftriflex-hx2-carcare-akku-staubsauger-lotosweiss-4065327763294%3Fecf%3Dbv%252B3kJts2Kc%252F8%252B4Z1vb7L7kXnhKsOYYaJVJS0PAxzhOYOHUEH7yZ323qv0wLKO8uKODOCYCikV%252FVy8DwPTvA8Rrol9sThHUkjVCWu%252BgReho%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-667ca832a0": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fbeutellose-staubsauger%2Fbgc05a220a-beutelloser-bodenstaubsauger-steingrau-4061856108834%3Fecf%3DAjkJnrFuFeAfitoPGQ0AzXas5bDJ%252BD7lFDyHIgPFmNcvUqnZstx1rdPunGRASkJX40YWRrOFR6z5fw%252FB1KXurE%252BWgGYScgxpzehjdCT0rJM%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-816b90c7dd": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fzubehoer%2Fbodenpflege%2Fhaar-und-fussel-entfernungsduese-staubsauger-zubehoer-4051168762336%3Fecf%3D8dCXLQHcnQaAGt6e3XADZ4hMF8W%252BOsRQ6hKH9%252F8R4e5jImzOgdQKU7wulJtKpEBxORC3ETb%252B04Ugm5qEt%252BfY6SkMsfccexWGnqyL%252FzUIgbI%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-8ed3584066": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fstaubsauger%2Frh-6-a-35-wo-x-pert-7.60-akku-stielstaubsauger-4065327993578%3Fecf%3DepIghJzl5VHKdrTMpNjIJII%252BjW1243irPktf98jhXBHHGnqyZKMEXi6MTb7cpF6fdKCTqCV2sevSPLtFhJP8KS6mm7nl5ynwSLmuk%252BW13Z0%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-99ab5b15c2": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fstaubsauger%2Frh9a30wo-x-force-flex-13.60-allergy-akku-stielstaubsauger-4065327951523%3Fecf%3DPmH90OHm%252FEwMLKaAlT94IEsWT%252FzkjMQDyS0IeUN%252BakE3xV1vGK9MslYk%252BkpNdkh2HZJNlBnG0TS1059Q5b%252BgA%252BcdUzYknlsE2JHDy7HIPUg%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-9b9ff4af7a": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fstaubsauger%2Ftriflex-hx2-carcare-akku-staubsauger-lotosweiss-4065327763294%3Fecf%3Dr%252B81Arnv9uufr2V48er8RUdhGgKe8GkOA7WdWDfMRMqj5MbH0MZnk3daUPhIncBs%252FR9%252Bj5INdoFxOImmpQPTsSGEg209kJu2cZbkEZtLdfs%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-a3df3180e0": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fstaubsauger%2Fhv-7175-akku-stielstaubsauger-4065465202044%3Fecf%3DzBA5jeF2zoJBvwhDRnnebVwc3cBcHsykVtgz0Q06I1skqX0MR8aF9qIb96N1l%252BIXPhCrFe0KGIS9nRcpSdWW7wMssOyTKnWYIXggecIHxyM%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-ab92a765cf": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fstaubsauger%2Fguard-m1-parquet-xl-bodenstaubsauger-brillantweiss-4065465010977%3Fecf%3DcqfIIL5qHIgHWzjMNbBpyYJkmpj7h9BqXDHhrLHRsZ7Dj1RbhtoMAaJzw3ChSBEvIC4CWMCX1YoqXpHSVC6wZPMGXELRCvsz8s%252FrS9gk4D0%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-b0b4d4af6c": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fzubehoer%2Fstaubsaugerbeutel-und-staubsaugerfilter%2F6601-p-staubsaugerbeutel-4058405031330%3Fecf%3DldinITgUOypDP%252F4W9pQXsnaqPF%252B3m%252BXUM5Eu9FCemNGLDZ9onhmZrIcbk2o%252B9fspHYf4Qb74ktDpq6QkjBby69YhOtpPq8PE7khwwHmOavs%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-b0f6f5c24a": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fbeutellose-staubsauger%2Fboost-cx1-blue-pulse-beutelloser-bodenstaubsauger-obsidianschwarz-4065465223421%3Fecf%3DJeFrX0Hs%252FEZsCVd7AJhCz9Hpj3YLL4v%252BRBB%252BhYa1%252Bd1JcHOIDW2F7n5FFSAdoH8zEzl3KxggHCFyQKOC6MYrbHsMl%252FX6LmT6fzo3bkSK0ts%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-ba4cbc94ca": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fsmart-home%2Fkomfort%2Fsonstiges-zubehoer-hausautomation%2Fwandthermostat-mit-luftfeuchtigkeitssensor-4058405343341%3Fecf%3DbxPZw1LO2UwzB8bOmhiqj304Txsg1oDPHrHbHKejkg0%252FhKfea0hpwFoHeGBIjtDyviBS4lLTeojd4AIF5xJukcsF%252BPPJSI1PYYYSx6psv8Y%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-bcab0d0b12": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fstaubsauger%2Ftriflex-hx2-sprinter-akku-staubsauger-kaschmirgrau-4065327330984%3Fecf%3DHX7xcaDs%252FRBGH4f2fjPQdcoDWUcQFnNkcIkjqp7N70IB52kTdsuqeefMZ%252Fo8Y8GE%252FDpEzZseobMwnmxc1zFDwxwgLxW9v71tNQm3fh7%252FBD0%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-bee3e8143e": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fzubehoer%2Fbodenpflege%2Fdeo-perlen-fruehlingsbrise-staubsauger-zubehoer-4051168762374%3Fecf%3DV23hqphBozHOe3qWLeHFKungt49xi0N1TpEWBvvFZXqo9%252F4csN%252FK8QZjBENozaUKdsYsPOlM3cOxfPcKZyhyM7WR27SzsjZXUy4aNQJRo%252Bs%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-c0b3078b8e": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fzubehoer%2Fbodenpflege%2Fakit15-staubsauger-zubehoer-4058405633947%3Fecf%3DNOFvDu%252FRwRTJhY1Q%252BM09lt1sszBXA0KrQ%252B0XYwY14scJS2IHCLTp3YoCUgClJwbJxE8%252F%252BvAomJDc9bnjuxAtowx1Ic%252F6Hc46Qw1jbX5tE6k%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-c0ca889186": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fstaubsauger%2Frh-6-a-35-wo-x-pert-7.60-akku-stielstaubsauger-4065327993578%3Fecf%3DceMSU9VPhAHq6LCQDVwff5mOqKeRnYFknUd9dwu%252BkRtC7uw33hfEulBKBJU6k0gdrhMntmUJTdE%252FOg7Tgp%252BRpjyApUdf0wsjF4tA6ar7SJw%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-c5d03315cb": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fbeutellose-staubsauger%2Fboost-cx1-blue-pulse-beutelloser-bodenstaubsauger-obsidianschwarz-4065465223421%3Fecf%3DuMjEqnF78wxKoKbir9cUdo4Kyxrkv2bW%252BOrv1SvK1ITQgzRdAsZe%252Fq7IXil8YYaYa%252FkyRYnCSijY0YRzZ20fe6jPW7TpOQZDEotp9MXdBkI%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-d3ffb9d9bd": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fzubehoer%2Fbodenpflege%2Fdeo-perlen-fruehlingsbrise-staubsauger-zubehoer-4051168762374%3Fecf%3DtKElgvcvSFGhaeHuQlayrqMl178oBN7K3jLlE4D5IHqpUigVGnxsAWXqBNfdGHbV97uilXVqwAQoY8p0%252BZ1QyRPzFTOGMyYLa3332scNdGI%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-de3312454b": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fzubehoer%2Fbodenpflege%2Fparkett-schonduese-staubsauger-zubehoer-4051168761803%3Fecf%3D8gLSOOotlCmAI7sgQ43SZXaiucpB0TtNGOGDcnOGtAdEU7tdukijXYFX33Np3YgcWSuESEOWuyPJTFVG3o%252B%252FGLekLvTmrZOlP8GvCbLq%252BGc%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-f09891216e": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fbeutellose-staubsauger%2Fbgc05a220a-beutelloser-bodenstaubsauger-steingrau-4061856108834%3Fecf%3D6CCtvG7VCWB4c1dOsn40Ee7clfPDwFTwIv527Dqsr82p5xW%252FEwVNwGS4yrXDo41Tzq1SRDlVmQ85ma2RcI5sM5FFCuewCo2ntlYx4FnoSzo%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-f0ca940347": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fstaubsauger%2Fguard-l1-bodenstaubsauger-nordicblau-4065465006284%3Fecf%3Da4ZoRoH7SV%252Fd4983n3T4%252BWuLvTn9nDQnUlZvV%252B8PgOHUqXWpDbz4NRKIyhHn2E%252FF22CRKSMMjs8Yt5cnL%252Fo%252BT6m4%252BQilUJwlOLHFtLzg%252B0E%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-f905247528": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fstaubsauger%2Fguard-l1-bodenstaubsauger-nordicblau-4065465006284%3Fecf%3DE%252B88NzGGYer7zMrFGU1un6oUV36o2iqFNA8qS3lTPOkNCQKBpMCGHb44nASyz1lzmRLWX%252FfTgP7aBTSNQggLTILEk2YQiGyeLLxQ3UyuJLU%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-fc487e7224": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fakku-staubsauger%2Fvch-3-compact-comfort-akku-handstaubsauger-20-min-laufzeit-hepa-filter-0-17-l-staubvolumen-4065465413969%3Fecf%3DADNMqEU9usuU4qMTLl8n15p0zhTLKueyb3z77xRpHou62jO4jmxgaMsp9ZH9l4KlX4gsOALJp1Em0tHOh%252FUk0%252FxdQ8DkWKJQmWd6MST7QYw%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-fd1a2ced25": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fzubehoer%2Fbodenpflege%2Fparkett-schonduese-staubsauger-zubehoer-4051168761803%3Fecf%3Dlt1qoyvBL28vL43dw66lWNS0%252FWH30PijHXE4J907hNJ0yfPpig80n5ZN0jei490nVB7UztEmMR1kFtx2DPiX6gTxwaLb1Yr1w4GfQS46cP0%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-14433-fdcb378e93": {
+   "url": "https://www.awin1.com/cread.php?awinmid=14433&awinaffid=3126073&ued=https%3A%2F%2Fwww.euronics.de%2Fhaus-und-haushalt%2Fstaubsaugen-und-reinigen%2Fzubehoer%2Fstaubsaugerbeutel-und-staubsaugerfilter%2F6601-p-staubsaugerbeutel-4058405031330%3Fecf%3D6tpHg2gsH0I8tlom69DEnsQINEscR6Hbob%252BVLnmBcsScT14eril4RMItlN2cjFbTjFU3%252BRabIuzrDSDn6s%252FnzXiwSAouaShhPNUKVVrf5LI%253D",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14433",
+   "dest": "www.euronics.de",
+   "affid": "3126073"
+  },
+  "aw-16001-09d6a9c522": {
+   "url": "https://www.awin1.com/cread.php?awinmid=16001&awinaffid=3126073&ued=https%3A%2F%2Fwww.comspot.de%2FEve-Thermo-Smartes-Heizkoerperthermostat-5.-Gen.-3er-Pack-Weiss-Matter%2F1082249%3Futm_source%3Dawin%26utm_medium%3Daffiliate%26utm_campaign%3Didealo",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "16001",
+   "dest": "www.comspot.de",
+   "affid": "3126073"
+  },
+  "aw-16001-26d59a205e": {
+   "url": "https://www.awin1.com/cread.php?awinmid=16001&awinaffid=3126073&ued=https%3A%2F%2Fwww.comspot.de%2FEve-Thermo-Smartes-Heizkoerperthermostat-2er-Pack-Weiss%2F1082246%3Futm_source%3Dawin%26utm_medium%3Daffiliate%26utm_campaign%3Dproductlist%26sPartner%3Dawin",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "16001",
+   "dest": "www.comspot.de",
+   "affid": "3126073"
+  },
+  "aw-16001-4873a5faca": {
+   "url": "https://www.awin1.com/cread.php?awinmid=16001&awinaffid=3126073&ued=https%3A%2F%2Fwww.comspot.de%2FEve-Thermo-Smartes-Heizkoerperthermostat-5.-Gen.-2er-Pack-Weiss-Matter%2F1082248%3Futm_source%3Dawin%26utm_medium%3Daffiliate%26utm_campaign%3Didealo",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "16001",
+   "dest": "www.comspot.de",
+   "affid": "3126073"
+  },
+  "aw-16001-6b11a79b75": {
+   "url": "https://www.awin1.com/cread.php?awinmid=16001&awinaffid=3126073&ued=https%3A%2F%2Fwww.comspot.de%2FEve-Thermo-Smartes-Heizkoerperthermostat-3er-Pack-Weiss%2F1082247%3Futm_source%3Dawin%26utm_medium%3Daffiliate%26utm_campaign%3Didealo",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "16001",
+   "dest": "www.comspot.de",
+   "affid": "3126073"
+  },
+  "aw-16001-6ff51a7f05": {
+   "url": "https://www.awin1.com/cread.php?awinmid=16001&awinaffid=3126073&ued=https%3A%2F%2Fwww.comspot.de%2FEve-Smartes-Thermostat-3er-Pack-Weiss-Matter%2F1082250%3Futm_source%3Dawin%26utm_medium%3Daffiliate%26utm_campaign%3Didealo",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "16001",
+   "dest": "www.comspot.de",
+   "affid": "3126073"
+  },
+  "aw-16001-8d154c0b93": {
+   "url": "https://www.awin1.com/cread.php?awinmid=16001&awinaffid=3126073&ued=https%3A%2F%2Fwww.comspot.de%2FEve-Thermo-Smartes-Heizkoerperthermostat-3er-Pack-Weiss%2F1082247%3Futm_source%3Dawin%26utm_medium%3Daffiliate%26utm_campaign%3Dproductlist%26sPartner%3Dawin",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "16001",
+   "dest": "www.comspot.de",
+   "affid": "3126073"
+  },
+  "aw-16001-c9a9512c41": {
+   "url": "https://www.awin1.com/cread.php?awinmid=16001&awinaffid=3126073&ued=https%3A%2F%2Fwww.comspot.de%2FBosch-Smart-Home-Raumthermostat-II-230V%2F1018464%3Futm_source%3Dawin%26utm_medium%3Daffiliate%26utm_campaign%3Didealo",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "16001",
+   "dest": "www.comspot.de",
+   "affid": "3126073"
+  },
+  "aw-16001-e9e83eb86e": {
+   "url": "https://www.awin1.com/cread.php?awinmid=16001&awinaffid=3126073&ued=https%3A%2F%2Fwww.comspot.de%2FEve-Smartes-Thermostat-3er-Pack-Weiss-Matter%2F1082250%3Futm_source%3Dawin%26utm_medium%3Daffiliate%26utm_campaign%3Dproductlist%26sPartner%3Dawin",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "16001",
+   "dest": "www.comspot.de",
+   "affid": "3126073"
+  },
+  "aw-16001-fe90c19bb0": {
+   "url": "https://www.awin1.com/cread.php?awinmid=16001&awinaffid=3126073&ued=https%3A%2F%2Fwww.comspot.de%2FEve-Thermo-Smartes-Heizkoerperthermostat-2er-Pack-Weiss%2F1082246%3Futm_source%3Dawin%26utm_medium%3Daffiliate%26utm_campaign%3Didealo",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "16001",
+   "dest": "www.comspot.de",
+   "affid": "3126073"
+  },
+  "aw-21287-27491a374a": {
+   "url": "https://www.awin1.com/cread.php?awinmid=21287&awinaffid=3126073&ued=https%3A%2F%2Fwww.irobot.it%2Firobot_roomba%2Froomba_205_combo_dustcompactor_ottime_condizioni_p_18748RA-817185",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "21287",
+   "dest": "www.irobot.it",
+   "affid": "3126073"
+  },
+  "aw-21287-2ce6d755f2": {
+   "url": "https://www.awin1.com/cread.php?awinmid=21287&awinaffid=3126073&ued=https%3A%2F%2Fwww.irobot.it%2Firobot_roomba%2Froomba_plus_405_combo_autowash_dock_p_18749817206",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "21287",
+   "dest": "www.irobot.it",
+   "affid": "3126073"
+  },
+  "aw-21287-37ca9685b3": {
+   "url": "https://www.awin1.com/cread.php?awinmid=21287&awinaffid=3126073&ued=https%3A%2F%2Fwww.irobot.it%2Firobot_roomba%2Froomba_205_combo_dustcompactor_ottime_condizioni_p_18748RA-817186",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "21287",
+   "dest": "www.irobot.it",
+   "affid": "3126073"
+  },
+  "aw-21287-429d49f20c": {
+   "url": "https://www.awin1.com/cread.php?awinmid=21287&awinaffid=3126073&ued=https%3A%2F%2Fwww.irobot.it%2Firobot_roomba%2Froomba_max_705_combo_autowash_dock_total_kit_p_20410819076",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "21287",
+   "dest": "www.irobot.it",
+   "affid": "3126073"
+  },
+  "aw-21287-526ab0a3c6": {
+   "url": "https://www.awin1.com/cread.php?awinmid=21287&awinaffid=3126073&ued=https%3A%2F%2Fwww.irobot.it%2Firobot_roomba%2Froomba_205_combo_dustcompactor_buone_condizioni_p_18748RB-817185",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "21287",
+   "dest": "www.irobot.it",
+   "affid": "3126073"
+  },
+  "aw-21287-54d0753c67": {
+   "url": "https://www.awin1.com/cread.php?awinmid=21287&awinaffid=3126073&ued=https%3A%2F%2Fwww.irobot.it%2Firobot_roomba%2Froomba_plus_505_combo_autowash__p_19640817228",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "21287",
+   "dest": "www.irobot.it",
+   "affid": "3126073"
+  },
+  "aw-21287-82972604c4": {
+   "url": "https://www.awin1.com/cread.php?awinmid=21287&awinaffid=3126073&ued=https%3A%2F%2Fwww.irobot.it%2Firobot_roomba%2Froomba_combo_105_autoempty_panni_riutilizzabili_p_18746819064",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "21287",
+   "dest": "www.irobot.it",
+   "affid": "3126073"
+  },
+  "aw-21287-8a2c79272c": {
+   "url": "https://www.awin1.com/cread.php?awinmid=21287&awinaffid=3126073&ued=https%3A%2F%2Fwww.irobot.it%2Firobot_roomba%2Froomba_105_combo_ottime_condizioni_p_18747RA-817150",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "21287",
+   "dest": "www.irobot.it",
+   "affid": "3126073"
+  },
+  "aw-21287-92e7814399": {
+   "url": "https://www.awin1.com/cread.php?awinmid=21287&awinaffid=3126073&ued=https%3A%2F%2Fwww.irobot.it%2Firobot_roomba%2Froomba_combo_i5_ottime_condizioni_p_15678RA-813359",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "21287",
+   "dest": "www.irobot.it",
+   "affid": "3126073"
+  },
+  "aw-21287-99b0f17783": {
+   "url": "https://www.awin1.com/cread.php?awinmid=21287&awinaffid=3126073&ued=https%3A%2F%2Fwww.irobot.it%2Firobot_roomba%2Froomba_205_combo_dustcompactor_panni_p_20153819075",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "21287",
+   "dest": "www.irobot.it",
+   "affid": "3126073"
+  },
+  "aw-21287-9a8f827858": {
+   "url": "https://www.awin1.com/cread.php?awinmid=21287&awinaffid=3126073&ued=https%3A%2F%2Fwww.irobot.it%2Firobot_roomba%2Froomba_max_705_combo_autowash_dock_ottime_condizioni_p_18979RA-817259",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "21287",
+   "dest": "www.irobot.it",
+   "affid": "3126073"
+  },
+  "aw-21287-b0ab877d88": {
+   "url": "https://www.awin1.com/cread.php?awinmid=21287&awinaffid=3126073&ued=https%3A%2F%2Fwww.irobot.it%2Firobot_roomba%2Froomba_105_combo_autoempty_dock_ottime_condizioni_p_18746RA-817171",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "21287",
+   "dest": "www.irobot.it",
+   "affid": "3126073"
+  },
+  "aw-21287-b64bccf990": {
+   "url": "https://www.awin1.com/cread.php?awinmid=21287&awinaffid=3126073&ued=https%3A%2F%2Fwww.irobot.it%2Firobot_roomba%2Froomba_max_705_dock_di_svuotamento_automatico_ottime_condizioni_p_18821RA-817247",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "21287",
+   "dest": "www.irobot.it",
+   "affid": "3126073"
+  },
+  "aw-21287-d81f271256": {
+   "url": "https://www.awin1.com/cread.php?awinmid=21287&awinaffid=3126073&ued=https%3A%2F%2Fwww.irobot.it%2Firobot_roomba%2Froomba_max_705_dock_di_svuotamento_automatico_p_18821817247",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "21287",
+   "dest": "www.irobot.it",
+   "affid": "3126073"
+  },
+  "aw-21287-e4399064c8": {
+   "url": "https://www.awin1.com/cread.php?awinmid=21287&awinaffid=3126073&ued=https%3A%2F%2Fwww.irobot.it%2Firobot_roomba%2Froomba_combo_i8_ottime_condizioni_p_15533RA-813517",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "21287",
+   "dest": "www.irobot.it",
+   "affid": "3126073"
+  },
+  "aw-21287-f45f94e61b": {
+   "url": "https://www.awin1.com/cread.php?awinmid=21287&awinaffid=3126073&ued=https%3A%2F%2Fwww.irobot.it%2Firobot_roomba%2Froomba_105_combo_panni_di_ricambio_p_18747819050",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "21287",
+   "dest": "www.irobot.it",
+   "affid": "3126073"
+  },
+  "aw-23030-246fcf3e23": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23030&awinaffid=3126073&ued=https%3A%2F%2Fwww.comet.it%2Fezviz-robot-aspirapolvere-e-lavapavimenti-rs20-max-bianco-EZV000023-prdtt",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23030",
+   "dest": "www.comet.it",
+   "affid": "3126073"
+  },
+  "aw-23030-2911e6a15c": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23030&awinaffid=3126073&ued=https%3A%2F%2Fwww.comet.it%2Fhoover-aspirapolvere-a-bastone-2-in-1-hf1m10hx-011-HVE00425A-prdtt",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23030",
+   "dest": "www.comet.it",
+   "affid": "3126073"
+  },
+  "aw-23030-455f11ec3f": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23030&awinaffid=3126073&ued=https%3A%2F%2Fwww.comet.it%2Fblack-decker-bhsm1615dsm-BLE02729Z-prdtt",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23030",
+   "dest": "www.comet.it",
+   "affid": "3126073"
+  },
+  "aw-23030-4a67cc70d5": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23030&awinaffid=3126073&ued=https%3A%2F%2Fwww.comet.it%2Fpolti-lavapavimenti-rollysteam-wd10-VAP00213D-prdtt",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23030",
+   "dest": "www.comet.it",
+   "affid": "3126073"
+  },
+  "aw-23030-5b0c287b95": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23030&awinaffid=3126073&ued=https%3A%2F%2Fwww.comet.it%2Fhaier-aspirapolvere-elettrica-hcvm5s50px-011-HAI00473M-prdtt",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23030",
+   "dest": "www.comet.it",
+   "affid": "3126073"
+  },
+  "aw-23030-6263fd9247": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23030&awinaffid=3126073&ued=https%3A%2F%2Fwww.comet.it%2Fdyson-aspirapolvere-senza-filo-v12s-detect-slim-submarine-DYS003472-prdtt",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23030",
+   "dest": "www.comet.it",
+   "affid": "3126073"
+  },
+  "aw-23030-7042b4f6fd": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23030&awinaffid=3126073&ued=https%3A%2F%2Fwww.comet.it%2Fblack-decker-steam-mop-fsm1616-BLE021989-prdtt",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23030",
+   "dest": "www.comet.it",
+   "affid": "3126073"
+  },
+  "aw-23030-875dad3fe5": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23030&awinaffid=3126073&ued=https%3A%2F%2Fwww.comet.it%2Fdreame-filtro-aspirapolvere-hhp1-grigio-DRM00021D-prdtt",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23030",
+   "dest": "www.comet.it",
+   "affid": "3126073"
+  },
+  "aw-23030-945a56e8d8": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23030&awinaffid=3126073&ued=https%3A%2F%2Fwww.comet.it%2Ftineco-aspirapolvere-lavapavimenti-floor-one-s9-artist-premium-argento-TIN00001V-prdtt",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23030",
+   "dest": "www.comet.it",
+   "affid": "3126073"
+  },
+  "aw-23030-a590594195": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23030&awinaffid=3126073&ued=https%3A%2F%2Fwww.comet.it%2Fshark-ninja-aspirapolvere-portatile-senza-filo-powerlite-clean-empty-bu3624eut-SRK000554-prdtt",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23030",
+   "dest": "www.comet.it",
+   "affid": "3126073"
+  },
+  "aw-23030-ac2a903ad8": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23030&awinaffid=3126073&ued=https%3A%2F%2Fwww.comet.it%2Fdyson-aspirapolvere-pencilvac-fluffycones-DYS00349K-prdtt",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23030",
+   "dest": "www.comet.it",
+   "affid": "3126073"
+  },
+  "aw-23030-b7e534d1e0": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23030&awinaffid=3126073&ued=https%3A%2F%2Fwww.comet.it%2Ftineco-lavapavimenti-aspirapolvere-senza-fil-floor-one-s7-stretch-blue-black-TIN000024-prdtt",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23030",
+   "dest": "www.comet.it",
+   "affid": "3126073"
+  },
+  "aw-23030-b8be5f208d": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23030&awinaffid=3126073&ued=https%3A%2F%2Fwww.comet.it%2Fbosch-aspirapolvere-con-sacco-bgls2ba1-nero-BOS02071W-prdtt",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23030",
+   "dest": "www.comet.it",
+   "affid": "3126073"
+  },
+  "aw-23030-b91015d3a8": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23030&awinaffid=3126073&ued=https%3A%2F%2Fwww.comet.it%2Fmiele-sacchetto-per-la-polvere-kk-hyclean-MIE01332S-prdtt",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23030",
+   "dest": "www.comet.it",
+   "affid": "3126073"
+  },
+  "aw-23030-cb92e351fb": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23030&awinaffid=3126073&ued=https%3A%2F%2Fwww.comet.it%2Fshark-ninja-scopa-ricaricabile-powerdetect-lite-cordless-vacuum-bu1624eu-SRK00043E-prdtt",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23030",
+   "dest": "www.comet.it",
+   "affid": "3126073"
+  },
+  "aw-23030-dc02cd975a": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23030&awinaffid=3126073&ued=https%3A%2F%2Fwww.comet.it%2Ftineco-lavapavimenti-floor-one-s5-max-TIN00005W-prdtt",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23030",
+   "dest": "www.comet.it",
+   "affid": "3126073"
+  },
+  "aw-23030-ec308a782c": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23030&awinaffid=3126073&ued=https%3A%2F%2Fwww.comet.it%2Firobot-roomba-plus-775-combo-robot-stazione-autowash-white-IRO00157I-prdtt",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23030",
+   "dest": "www.comet.it",
+   "affid": "3126073"
+  },
+  "aw-23030-ecfb2551ef": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23030&awinaffid=3126073&ued=https%3A%2F%2Fwww.comet.it%2Fecovacs-robot-aspirapolvere-deebot-mini-blue-bianco-ECV00005Z-prdtt",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23030",
+   "dest": "www.comet.it",
+   "affid": "3126073"
+  },
+  "aw-23030-f23007c8ec": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23030&awinaffid=3126073&ued=https%3A%2F%2Fwww.comet.it%2Fbosch-aspirapolvere-senza-sacco-bgs05x240-BOS017722-prdtt",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23030",
+   "dest": "www.comet.it",
+   "affid": "3126073"
+  },
+  "aw-23030-f9e53bcf44": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23030&awinaffid=3126073&ued=https%3A%2F%2Fwww.comet.it%2Fmova-aspirapolvere-lavapavimenti-x4-pro-MOV00006C-prdtt",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23030",
+   "dest": "www.comet.it",
+   "affid": "3126073"
+  },
+  "aw-23309-1f233237d8": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23309&awinaffid=3126073&ued=https%3A%2F%2Fwww.rowenta.it%2Fp%2Fx-force-flex-1080-allergyaspirapolvere-senza-filo120awautonomia-60-min%2F7211005469",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23309",
+   "dest": "www.rowenta.it",
+   "affid": "3126073"
+  },
+  "aw-23309-34cb97d3ed": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23309&awinaffid=3126073&ued=https%3A%2F%2Fwww.rowenta.it%2Fp%2Fx-force-1460-animal-care%2F2211401150",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23309",
+   "dest": "www.rowenta.it",
+   "affid": "3126073"
+  },
+  "aw-23309-67040451ca": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23309&awinaffid=3126073&ued=https%3A%2F%2Fwww.rowenta.it%2Fp%2Fpower-xxl-vacuum-cleaner-parquet-kit%2F2211401151",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23309",
+   "dest": "www.rowenta.it",
+   "affid": "3126073"
+  },
+  "aw-23309-958150c714": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23309&awinaffid=3126073&ued=https%3A%2F%2Fwww.rowenta.it%2Fp%2Fcompact-power-xxl-aspirapolvere-senza-sacco%2F7211005056",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23309",
+   "dest": "www.rowenta.it",
+   "affid": "3126073"
+  },
+  "aw-23309-c218111d61": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23309&awinaffid=3126073&ued=https%3A%2F%2Fwww.rowenta.it%2Fp%2Fx-force-flex-1360-modello-allergy-aspirapolvere-senza-filo%2F2211401275",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23309",
+   "dest": "www.rowenta.it",
+   "affid": "3126073"
+  },
+  "aw-23309-e4391ab2c2": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23309&awinaffid=3126073&ued=https%3A%2F%2Fwww.rowenta.it%2Fp%2Fx-force-flex-1660-modello-aqua-aspirapolvere-senza-filo-aspirazione-elevata-315-aw%2F2211401420",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23309",
+   "dest": "www.rowenta.it",
+   "affid": "3126073"
+  },
+  "aw-23309-fe7d249f4a": {
+   "url": "https://www.awin1.com/cread.php?awinmid=23309&awinaffid=3126073&ued=https%3A%2F%2Fwww.rowenta.it%2Fp%2Fsilence-force-cyclonic-effitech-aspirapolvere-a-traino-modello-parquet%2F2211401222",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "23309",
+   "dest": "www.rowenta.it",
+   "affid": "3126073"
+  },
+  "aw-32299-cdf7420080": {
+   "url": "https://www.awin1.com/cread.php?awinmid=32299&awinaffid=3126073&ued=https%3A%2F%2Fwww.sharkninja.it%2Faspirapolvere-senza-filo-shark-powerdetect-con-autosvuotamento-e-doppia-batteria---nero%2FIP3258EUT.html",
+   "merchant": "awin",
+   "country": "IT",
+   "mid": "32299",
+   "dest": "www.sharkninja.it",
+   "affid": "3126073"
+  },
+  "aw-61127-c44090a4e6": {
+   "url": "https://www.awin1.com/cread.php?awinmid=61127&awinaffid=3126073&ued=https%3A%2F%2Fus.elegoo.com%2Fproducts%2Ffilament-vacuum-storage-bags-kit%3Fvariant%3D44479724716135",
+   "merchant": "awin",
+   "country": "",
+   "mid": "61127",
+   "dest": "us.elegoo.com",
+   "affid": "3126073"
+  },
+  "aw-77138-1cdaabf576": {
+   "url": "https://www.awin1.com/cread.php?awinmid=77138&awinaffid=3126073&ued=https%3A%2F%2Fwww.powerplanetonline.com%2Fes%2Fniimbot-b3s-p-gris",
+   "merchant": "awin",
+   "country": "",
+   "mid": "77138",
+   "dest": "www.powerplanetonline.com",
+   "affid": "3126073"
+  },
+  "aw-77138-25e278f475": {
+   "url": "https://www.awin1.com/cread.php?awinmid=77138&awinaffid=3126073&ued=https%3A%2F%2Fwww.powerplanetonline.com%2Fes%2Faqara-hub-m3-negro",
+   "merchant": "awin",
+   "country": "",
+   "mid": "77138",
+   "dest": "www.powerplanetonline.com",
+   "affid": "3126073"
+  },
+  "aw-77138-285e218de3": {
+   "url": "https://www.awin1.com/cread.php?awinmid=77138&awinaffid=3126073&ued=https%3A%2F%2Fwww.powerplanetonline.com%2Fes%2Fcepillo-de-dientes-electrico-oral-b-pro-series-1-crossaction-azul",
+   "merchant": "awin",
+   "country": "",
+   "mid": "77138",
+   "dest": "www.powerplanetonline.com",
+   "affid": "3126073"
+  },
+  "aw-77138-321209aefc": {
+   "url": "https://www.awin1.com/cread.php?awinmid=77138&awinaffid=3126073&ued=https%3A%2F%2Fwww.powerplanetonline.com%2Fes%2Fcepillo-de-dientes-electrico-oral-b-io-series-3-negro",
+   "merchant": "awin",
+   "country": "",
+   "mid": "77138",
+   "dest": "www.powerplanetonline.com",
+   "affid": "3126073"
+  },
+  "aw-77138-40fc579f7a": {
+   "url": "https://www.awin1.com/cread.php?awinmid=77138&awinaffid=3126073&ued=https%3A%2F%2Fwww.powerplanetonline.com%2Fes%2Fxiaomi-aqara-smart-wall-switch-h1-single-zigbee-3-0-blanco",
+   "merchant": "awin",
+   "country": "",
+   "mid": "77138",
+   "dest": "www.powerplanetonline.com",
+   "affid": "3126073"
+  },
+  "aw-77138-419bd0c6a6": {
+   "url": "https://www.awin1.com/cread.php?awinmid=77138&awinaffid=3126073&ued=https%3A%2F%2Fwww.powerplanetonline.com%2Fes%2Frobot-aspirador-roborock-qrevo-curv-2-prox-blanco",
+   "merchant": "awin",
+   "country": "",
+   "mid": "77138",
+   "dest": "www.powerplanetonline.com",
+   "affid": "3126073"
+  },
+  "aw-77138-48c457f2d0": {
+   "url": "https://www.awin1.com/cread.php?awinmid=77138&awinaffid=3126073&ued=https%3A%2F%2Fwww.powerplanetonline.com%2Fes%2Fxiaomi-vacuum-cleaner-p30-aspirador-de-escoba",
+   "merchant": "awin",
+   "country": "",
+   "mid": "77138",
+   "dest": "www.powerplanetonline.com",
+   "affid": "3126073"
+  },
+  "aw-77138-661037acd1": {
+   "url": "https://www.awin1.com/cread.php?awinmid=77138&awinaffid=3126073&ued=https%3A%2F%2Fwww.powerplanetonline.com%2Fes%2Ftubo-termorretractil-niimbot-hs-200m-blanco",
+   "merchant": "awin",
+   "country": "",
+   "mid": "77138",
+   "dest": "www.powerplanetonline.com",
+   "affid": "3126073"
+  },
+  "aw-77138-695ea8076c": {
+   "url": "https://www.awin1.com/cread.php?awinmid=77138&awinaffid=3126073&ued=https%3A%2F%2Fwww.powerplanetonline.com%2Fes%2Festacion-auto-vaciado-xiaomi-mi-robot-vacuum-mop-2-ultra",
+   "merchant": "awin",
+   "country": "",
+   "mid": "77138",
+   "dest": "www.powerplanetonline.com",
+   "affid": "3126073"
+  },
+  "aw-77138-6ecd4b9a78": {
+   "url": "https://www.awin1.com/cread.php?awinmid=77138&awinaffid=3126073&ued=https%3A%2F%2Fwww.powerplanetonline.com%2Fes%2Frobot-aspirador-xiaomi-vacuum-6-max",
+   "merchant": "awin",
+   "country": "",
+   "mid": "77138",
+   "dest": "www.powerplanetonline.com",
+   "affid": "3126073"
+  },
+  "aw-77138-7cc9c17e16": {
+   "url": "https://www.awin1.com/cread.php?awinmid=77138&awinaffid=3126073&ued=https%3A%2F%2Fwww.powerplanetonline.com%2Fes%2Fniimbot-b21-pro-verde-oscuro",
+   "merchant": "awin",
+   "country": "",
+   "mid": "77138",
+   "dest": "www.powerplanetonline.com",
+   "affid": "3126073"
+  },
+  "aw-77138-940737c15a": {
+   "url": "https://www.awin1.com/cread.php?awinmid=77138&awinaffid=3126073&ued=https%3A%2F%2Fwww.powerplanetonline.com%2Fes%2Frobot-aspirador-karcher-rvm-4-comfort-300-l-blanco",
+   "merchant": "awin",
+   "country": "",
+   "mid": "77138",
+   "dest": "www.powerplanetonline.com",
+   "affid": "3126073"
+  },
+  "aw-77138-a6b4256bed": {
+   "url": "https://www.awin1.com/cread.php?awinmid=77138&awinaffid=3126073&ued=https%3A%2F%2Fwww.powerplanetonline.com%2Fes%2Fxiaomi-robot-vacuum-6-blanco",
+   "merchant": "awin",
+   "country": "",
+   "mid": "77138",
+   "dest": "www.powerplanetonline.com",
+   "affid": "3126073"
+  },
+  "aw-77138-c788c8ff92": {
+   "url": "https://www.awin1.com/cread.php?awinmid=77138&awinaffid=3126073&ued=https%3A%2F%2Fwww.powerplanetonline.com%2Fes%2Fxiaomi-dust-mite-vacuum-cleaner-2-pro-blanco",
+   "merchant": "awin",
+   "country": "",
+   "mid": "77138",
+   "dest": "www.powerplanetonline.com",
+   "affid": "3126073"
+  },
+  "aw-77138-d8fa666a03": {
+   "url": "https://www.awin1.com/cread.php?awinmid=77138&awinaffid=3126073&ued=https%3A%2F%2Fwww.powerplanetonline.com%2Fes%2Faqara-p2-blanco",
+   "merchant": "awin",
+   "country": "",
+   "mid": "77138",
+   "dest": "www.powerplanetonline.com",
+   "affid": "3126073"
+  },
+  "aw-77138-dae0d9ce3f": {
+   "url": "https://www.awin1.com/cread.php?awinmid=77138&awinaffid=3126073&ued=https%3A%2F%2Fwww.powerplanetonline.com%2Fes%2Faspirador-escoba-xiaomi-mijia-vacuum-cleaner-4-pro",
+   "merchant": "awin",
+   "country": "",
+   "mid": "77138",
+   "dest": "www.powerplanetonline.com",
+   "affid": "3126073"
+  },
+  "aw-77138-e5a319a777": {
+   "url": "https://www.awin1.com/cread.php?awinmid=77138&awinaffid=3126073&ued=https%3A%2F%2Fwww.powerplanetonline.com%2Fes%2Fpack-x2-filtros-xiaomi-dust-mite-vacuum-cleaner",
+   "merchant": "awin",
+   "country": "",
+   "mid": "77138",
+   "dest": "www.powerplanetonline.com",
+   "affid": "3126073"
+  },
+  "aw-8059-07e3a6de05": {
+   "url": "https://www.awin1.com/cread.php?awinmid=8059&awinaffid=3126073&ued=https%3A%2F%2Fwww.sharkninja.co.uk%2Fshark-powerdetect-cordless-pet-vacuum-cleaner-black-ip1223uktdb%2FIP1223UKTDB.html",
+   "merchant": "awin",
+   "country": "GB",
+   "mid": "8059",
+   "dest": "www.sharkninja.co.uk",
+   "affid": "3126073"
+  },
+  "aw-8059-2f145f6218": {
+   "url": "https://www.awin1.com/cread.php?awinmid=8059&awinaffid=3126073&ued=https%3A%2F%2Fwww.sharkninja.co.uk%2Fshark-powerdetect-speed-luxe-collection-clean-empty-cordless-vacuum%2FIA3246UKTBL.html",
+   "merchant": "awin",
+   "country": "GB",
+   "mid": "8059",
+   "dest": "www.sharkninja.co.uk",
+   "affid": "3126073"
+  },
+  "aw-8059-58d769d078": {
+   "url": "https://www.awin1.com/cread.php?awinmid=8059&awinaffid=3126073&ued=https%3A%2F%2Fwww.sharkninja.co.uk%2Fshark-detect-pet-pro-corded-upright-vacuum-la450ukt%2FLA450UKT.html",
+   "merchant": "awin",
+   "country": "GB",
+   "mid": "8059",
+   "dest": "www.sharkninja.co.uk",
+   "affid": "3126073"
+  },
+  "aw-8059-d2017c24cd": {
+   "url": "https://www.awin1.com/cread.php?awinmid=8059&awinaffid=3126073&ued=https%3A%2F%2Fwww.sharkninja.co.uk%2Fshark-aquareach-hard-surface-vacuum-mop-system%2FWD550UK.html",
+   "merchant": "awin",
+   "country": "GB",
+   "mid": "8059",
+   "dest": "www.sharkninja.co.uk",
+   "affid": "3126073"
+  },
+  "aw-8059-f322fe9359": {
+   "url": "https://www.awin1.com/cread.php?awinmid=8059&awinaffid=3126073&ued=https%3A%2F%2Fwww.sharkninja.co.uk%2Fshark-wandvac-cordless-handheld-vacuum-cleaner-wv200uk%2FWV200UK.html",
+   "merchant": "awin",
+   "country": "GB",
+   "mid": "8059",
+   "dest": "www.sharkninja.co.uk",
+   "affid": "3126073"
+  },
+  "aw-82873-224003bdfe": {
+   "url": "https://www.awin1.com/cread.php?awinmid=82873&awinaffid=3126073&ued=https%3A%2F%2Fit.narwal.com%2Fproducts%2Fnarwal-v50-station-aspirapolvere-senza-fili%3Fvariant%3D54464842694929",
+   "merchant": "awin",
+   "country": "",
+   "mid": "82873",
+   "dest": "it.narwal.com",
+   "affid": "3126073"
+  },
+  "aw-82873-b20d4baed5": {
+   "url": "https://www.awin1.com/cread.php?awinmid=82873&awinaffid=3126073&ued=https%3A%2F%2Fit.narwal.com%2Fproducts%2Fnarwal-flow-2-robot-aspirapolvere-e-lavapavimenti%3Fvariant%3D53381914591505",
+   "merchant": "awin",
+   "country": "",
+   "mid": "82873",
+   "dest": "it.narwal.com",
+   "affid": "3126073"
+  },
+  "aw-82873-bc1c932c4a": {
+   "url": "https://www.awin1.com/cread.php?awinmid=82873&awinaffid=3126073&ued=https%3A%2F%2Fit.narwal.com%2Fproducts%2Fnarwal-v50-station-aspirapolvere-senza-fili%3Fvariant%3D54464842662161",
+   "merchant": "awin",
+   "country": "",
+   "mid": "82873",
+   "dest": "it.narwal.com",
+   "affid": "3126073"
+  },
+  "aw-82873-f8144eb153": {
+   "url": "https://www.awin1.com/cread.php?awinmid=82873&awinaffid=3126073&ued=https%3A%2F%2Fit.narwal.com%2Fproducts%2Fnarwal-flow-2-robot-aspirapolvere-e-lavapavimenti%3Fvariant%3D53381914624273",
+   "merchant": "awin",
+   "country": "",
+   "mid": "82873",
+   "dest": "it.narwal.com",
+   "affid": "3126073"
   }
  }
 }

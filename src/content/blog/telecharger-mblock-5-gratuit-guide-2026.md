@@ -44,7 +44,7 @@ faqSchema:
 <strong>💡 Vous ne voulez rien installer ?</strong> Ouvrez l’<strong>IDE</strong> (environnement de développement intégré : la fenêtre où l’on assemble les blocs) officiel <a href="https://ide.mblock.cc/" rel="noopener noreferrer" target="_blank" style="font-weight:700;color:#0f766e;text-decoration:underline;">ide.mblock.cc</a> (mBlock en ligne), puis suivez notre guide <a href="/mblock-en-ligne-programmer-sans-installer/" style="font-weight:700;color:#0f766e;text-decoration:underline;">mBlock en ligne en français</a>. Cette page-ci sert uniquement à <strong>télécharger</strong> l’application bureau Windows/Mac.
 </div>
 
-<p style="font-size:0.95rem;color:#475569;margin:0 0 1rem;"><strong>Liens affiliés.</strong> Certains liens Amazon et Cultura ci-dessous sont des liens partenaires : nous pouvons percevoir une commission sur achat éligible, sans surcoût pour vous. Vérifiez le prix du jour sur le site marchand.</p>
+<p style="font-size:0.95rem;color:#475569;margin:0 0 1rem;"><strong>Liens affiliés.</strong> Certains liens Amazon ci-dessous sont des liens partenaires : nous pouvons percevoir une commission sur achat éligible, sans surcoût pour vous. Vérifiez le prix du jour sur le site marchand.</p>
 
 <div class="callout-quick" style="border:2px solid #2b7de9;border-radius:12px;padding:1rem 1.2rem;margin:0 0 1.25rem;background:#f2f7ff;color:#1f2430;">
 <strong>Réponse directe (octobre 2026)</strong> — Pour <strong>télécharger mBlock 5 gratuitement</strong>, ouvrez la page officielle <a href="https://www.mblock.cc/en-us/download/">Makeblock Download</a> (libellés en anglais, normal), récupérez l’installateur <strong>Windows 10/11 (64 bits)</strong> ou <strong>Mac</strong> (~380&nbsp;Mo), cliquez <strong>Oui</strong> sur le <strong>contrôle de compte utilisateur (UAC)</strong> de Windows, laissez l’installation se terminer, puis validez le <strong>pilote CH340</strong> pour brancher un <a href="/mbot-mon-premier-robot-educatif/">mBot</a> en USB. Sans droits administrateur : <a href="/mblock-en-ligne-programmer-sans-installer/">mBlock en ligne</a>.
@@ -63,7 +63,7 @@ faqSchema:
 <li><a href="#macos">Installation sur Mac (macOS), Linux et Chromebook</a></li>
 <li><a href="#sans-installation">Alternative sur navigateur (sans droits administrateur)</a></li>
 <li><a href="#apres-telechargement">Passer mBlock 5 en français et brancher le mBot</a></li>
-<li><a href="#equipement-noel">Avec quel robot utiliser mBlock 5 ? (Offres Amazon &amp; Cultura)</a></li>
+<li><a href="#equipement-noel">Avec quel robot utiliser mBlock 5 ? (Offres Amazon)</a></li>
 <li><a href="#depannage">Dépannage téléchargement et installation</a></li>
 </ul>
 </div>
@@ -152,7 +152,7 @@ Et si vous hésitez encore entre la version bureau PC/Mac, l'application mobile/
 
 <h2 id="equipement-noel">7. Avec quel robot utiliser mBlock 5 ? (Offres partenaires)</h2>
 
-L’encart produit en fin d’article résume les liens mBot / mBot2 du tutoriel. **Les cartes ci-dessous** détaillent les modèles les plus demandés avec tarifs indicatifs et boutons Amazon / Cultura (vérifiez le prix du jour).
+L’encart produit en fin d’article résume les liens mBot / mBot2 du tutoriel. **Les cartes ci-dessous** détaillent les modèles les plus demandés avec tarifs indicatifs et boutons Amazon (vérifiez le prix du jour).
 
 Vous téléchargez mBlock 5 pour préparer un cadeau ou équiper un atelier ? Voici les robots Makeblock officiellement pris en charge :
 
@@ -163,7 +163,6 @@ Vous téléchargez mBlock 5 pour préparer un cadeau ou équiper un atelier ? Vo
     <p style="margin:0 0 0.75rem;font-weight:700;"><a href="https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">Tarif indicatif : ~85–109 € (vérifier le prix du jour)</a></p>
     <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
       <a href="https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank" class="affiliate-link" data-product-id="mbot" data-placement="content" style="background:#ff9900;color:#111;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Voir le prix du jour sur Amazon</a>
-      <a href="https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Dmbot%2Bmakeblock" rel="sponsored nofollow noopener" target="_blank" style="background:#004b93;color:#fff;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Voir chez Cultura</a>
     </div>
   </div>
   <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
@@ -172,7 +171,6 @@ Vous téléchargez mBlock 5 pour préparer un cadeau ou équiper un atelier ? Vo
     <p style="margin:0 0 0.75rem;font-weight:700;"><a href="https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">Tarif indicatif : ~159–179 € (vérifier le prix du jour)</a></p>
     <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
       <a href="https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank" class="affiliate-link" data-product-id="mbot2" data-placement="content" style="background:#ff9900;color:#111;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Voir le prix du jour sur Amazon</a>
-      <a href="https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Dmbot2%2Bmakeblock" rel="sponsored nofollow noopener" target="_blank" style="background:#004b93;color:#fff;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Voir chez Cultura</a>
     </div>
   </div>
 </div>
