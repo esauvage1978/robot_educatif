@@ -8,9 +8,8 @@ import BaseHead from '../components/BaseHead.astro';
 import StructuredDataFaq from '../components/StructuredDataFaq.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import Sidebar from '../components/Sidebar.astro';
+import ArticleTemplateShell from '../components/article-template/ArticleTemplateShell.astro';
 import GuideOfferRail from '../components/GuideOfferRail.astro';
-import ReviewLayoutStyle from '../components/ReviewLayoutStyle.astro';
 import { reviewPageForPath } from '../lib/reviewOffers.mjs';
 import { findPair, ES_PAGES, slugOf } from '../lib/i18n.mjs';
 import { ES_ASIDE_HUB_LINKS } from '../lib/esAsideHubLinks.mjs';
@@ -276,52 +275,42 @@ const noelHref = NOEL_PATHS.es;
 	</head>
 	<body>
 		<Header />
-		<main>
-			{!isReviewLayout && (
-			<section class="hero-article">
-				<div class="hero-article-content">
-					<h1>{title}</h1>
-					<p class="hero-desc">{description}</p>
-					<ArticleByline lang="es" dateText={updated} updated={Boolean(updated)} minutes={readingMinutes} />
-				</div>
-				{ill && (
-					<div class="hero-article-media">
-						<img src={withBase(ill.src)} alt={`Ilustración: ${title}`} width="960" height="540" fetchpriority="high" decoding="async" />
-						{!ill.real && (
+		<ArticleTemplateShell
+			lang="es"
+			title={title}
+			description={description}
+			crumbs={[{ label: 'Inicio', href: '/es/' }, { label: title }]}
+			relatedLinks={hubRelated}
+		>
+			<Fragment slot="byline">
+				<ArticleByline lang="es" dateText={updated} updated={Boolean(updated)} minutes={readingMinutes} />
+			</Fragment>
+			{ill && (
+				<Fragment slot="media">
+					<img src={withBase(ill.src)} alt={`Ilustración: ${title}`} width="960" height="540" fetchpriority="high" decoding="async" />
+					{!ill.real && (
 						<p class="ai-illustration-caption">Ilustración generada con IA</p>
-						)}
-					</div>
-				)}
-			</section>
-			)}
-			<div class:list={['page-layout page-layout--with-sidebar', isReviewLayout && 'page-layout--review']}>
-				<article>
-					{isReviewLayout && (
-						<header class="article-header article-header--review">
-							<ArticleByline lang="es" dateText={updated} updated={Boolean(updated)} minutes={readingMinutes} />
-							<h1>{title}</h1>
-							<p>{description}</p>
-						</header>
 					)}
-					<div class="prose">
-						<HubEssentials />
-						{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
-						{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
-						<slot />
-						{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
-						<EditorialReadAlso />
-					</div>
-					<PageRatingWidget lang="es" />
-
-<ArticleQuestionForm lang="es" pageTitle={title} />
-				</article>
-				<div class="guide-rail">
-					{isReviewLayout && <ReviewLayoutStyle />}
-					{reviewOffer && <GuideOfferRail offer={reviewOffer} />}
-					<Sidebar variant="guide" relatedLinks={hubRelated} />
-				</div>
-			</div>
-		</main>
+				</Fragment>
+			)}
+			{reviewOffer && (
+				<Fragment slot="before">
+					<GuideOfferRail offer={reviewOffer} />
+				</Fragment>
+			)}
+			<HubEssentials />
+			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
+			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
+			<slot />
+			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
+			<Fragment slot="readalso">
+				<EditorialReadAlso />
+			</Fragment>
+			<Fragment slot="engage">
+				<PageRatingWidget lang="es" />
+				<ArticleQuestionForm lang="es" pageTitle={title} />
+			</Fragment>
+		</ArticleTemplateShell>
 		<Footer />
 	</body>
 </html>

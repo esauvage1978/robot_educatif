@@ -34,6 +34,9 @@ const IGNORE_SELECTORS = [
 	'.share-buttons',
 	'.follow-block',
 	'.hero-article-toolbar',
+	'.gt-breadcrumb',
+	'.gt-meta',
+	'.gt-related',
 	'.pinterest-hero-button',
 	'.article-question-form',
 	'.page-rating',
@@ -114,7 +117,7 @@ function patchHtml(raw, urlPath) {
 
 	if (!imageEl?.length) {
 		imageEl = $main
-			.find('.hero-article-media img, .hero img, article img, .prose img')
+			.find('.hero-article-media img, .gt-hero__media img, .hero img, article img, .prose img')
 			.filter((_, img) => !isAuthorOrDecorativeSrc($(img).attr('src') || ''))
 			.first();
 	}
