@@ -50,10 +50,10 @@ const copy = {
 		seeOffer: 'View the offer →',
 		robotsTitle: 'Robots readers compare before Black Friday',
 		homeTitle: 'Smart home: two Zigbee devices, and Shelly',
-		shellyName: 'Shelly micromodules',
-		shellyDesc: 'Wi-Fi or Zigbee relays. The price is on the Shelly shop, not in the Amazon snapshot.',
+		shellyName: 'Shelly Plus 1PM',
+		shellyDesc: 'Wi-Fi micromodule with power metering. The price is on the Shelly product page, not in the Amazon snapshot.',
 		shellyPrice: 'Price on Shelly',
-		shellyCta: 'Shelly shop →',
+		shellyCta: 'Shelly Plus 1PM →',
 		priceLabel: 'Snapshot price',
 		amazonCta: 'View on Amazon →',
 		guidesTitle: 'Choose by age before you buy',
@@ -138,10 +138,10 @@ const copy = {
 		seeOffer: 'Angebot ansehen →',
 		robotsTitle: 'Roboter, die vor dem Black Friday verglichen werden',
 		homeTitle: 'Smart Home: zwei Zigbee-Geräte und Shelly',
-		shellyName: 'Shelly-Module',
-		shellyDesc: 'WLAN- oder Zigbee-Relais. Der Preis steht im Shelly-Shop, nicht im Amazon-Preisstand.',
+		shellyName: 'Shelly Plus 1PM',
+		shellyDesc: 'WLAN-Mikromodul mit Verbrauchsmessung. Der Preis steht auf der Shelly-Produktseite, nicht im Amazon-Preisstand.',
 		shellyPrice: 'Preis bei Shelly',
-		shellyCta: 'Shelly-Shop →',
+		shellyCta: 'Shelly Plus 1PM →',
 		priceLabel: 'Preisstand',
 		amazonCta: 'Bei Amazon ansehen →',
 		guidesTitle: 'Zuerst das Alter, dann der Preis',
@@ -229,10 +229,10 @@ const copy = {
 		seeOffer: 'Vedi l’offerta →',
 		robotsTitle: 'Robot da confrontare prima del Black Friday',
 		homeTitle: 'Domotica: due dispositivi Zigbee e Shelly',
-		shellyName: 'Moduli Shelly',
-		shellyDesc: 'Relè Wi-Fi o Zigbee. Il prezzo è sul negozio Shelly, non nel rilevamento Amazon.',
+		shellyName: 'Shelly Plus 1PM',
+		shellyDesc: 'Micromodulo Wi-Fi con misura dei consumi. Il prezzo è sulla scheda Shelly, non nel rilevamento Amazon.',
 		shellyPrice: 'Prezzo su Shelly',
-		shellyCta: 'Negozio Shelly →',
+		shellyCta: 'Shelly Plus 1PM →',
 		priceLabel: 'Prezzo rilevato',
 		amazonCta: 'Vedi su Amazon →',
 		guidesTitle: 'Prima l’età, poi il prezzo',
@@ -315,10 +315,10 @@ const copy = {
 		seeOffer: 'Ver la oferta →',
 		robotsTitle: 'Robots que se comparan antes del Black Friday',
 		homeTitle: 'Domótica: dos aparatos Zigbee y Shelly',
-		shellyName: 'Módulos Shelly',
-		shellyDesc: 'Relés Wi-Fi o Zigbee. El precio está en la tienda Shelly, no en el relevo de Amazon.',
+		shellyName: 'Shelly Plus 1PM',
+		shellyDesc: 'Micromódulo Wi-Fi con medida de consumo. El precio está en la ficha Shelly, no en el relevo de Amazon.',
 		shellyPrice: 'Precio en Shelly',
-		shellyCta: 'Tienda Shelly →',
+		shellyCta: 'Shelly Plus 1PM →',
 		priceLabel: 'Precio relevado',
 		amazonCta: 'Ver en Amazon →',
 		guidesTitle: 'Primero la edad, luego el precio',
@@ -406,14 +406,8 @@ const buyingGuidesHref =
 		: locale === 'en'
 			? hrefFor('/en/smart-home/buying-guides/')
 			: null;
-const shellyShop =
-	locale === 'de'
-		? 'https://www.shelly.com/de'
-		: locale === 'it'
-			? 'https://www.shelly.com/it'
-			: locale === 'es'
-				? 'https://www.shelly.com/es'
-				: 'https://www.shelly.com/en';
+const shellyLocale = locale === 'de' || locale === 'it' || locale === 'es' ? locale : 'en';
+const shellyShop = `https://www.shelly.com/${shellyLocale}/products/shelly-plus-1pm`;
 const shellyUrl = `https://www.awin1.com/cread.php?awinmid=114660&awinaffid=3126073&ued=${encodeURIComponent(shellyShop)}`;
 const priceNote = market === 'ca' ? c.caNote : market === 'uk' || locale === 'en' ? c.ukNote : c.priceNote;
 

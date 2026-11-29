@@ -100,14 +100,8 @@ const copy: Record<
 
 const c = copy[lang] ?? copy.fr;
 
-const shellyUrl =
-	lang === 'de'
-		? 'https://www.shelly.com/de'
-		: lang === 'it'
-			? 'https://www.shelly.com/it'
-			: lang === 'es'
-				? 'https://www.shelly.com/es'
-				: 'https://www.shelly.com/fr';
+const shellyLocale = lang === 'de' || lang === 'it' || lang === 'es' ? lang : 'fr';
+const shellyUrl = `https://www.shelly.com/${shellyLocale}/products/shelly-pro-3em-v2`;
 
 const imouMid = { fr: '122426', en: '122426', uk: '122426', ca: '122426', de: '125816', it: '122428', es: '122426' }[lang] ?? '122426';
 const imouUrl = lang === 'de' ? 'https://store.imou.com/de-de/' : lang === 'it' ? 'https://store.imou.com/it-it' : 'https://store.imou.com/';
@@ -132,7 +126,7 @@ const rows: Row[] = [
 	},
 	{
 		name: 'Shelly Pro 2PM / Pro 3EM',
-		role: lang === 'fr' ? 'Rail DIN, mesure conso, volets' : 'DIN rail, energy metering',
+		role: lang === 'fr' ? 'Rail DIN, mesure de consommation (Pro 3EM)' : 'DIN rail, energy metering (Pro 3EM)',
 		price: `≈ 35–95 ${t.sym}`,
 		amzQ: 'Shelly Pro 2PM 3EM',
 		extra: { href: aw('114660', shellyUrl), label: 'Shelly →' },

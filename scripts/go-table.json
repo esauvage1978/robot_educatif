@@ -1,7 +1,7 @@
 {
  "site": "robot-educatif.info",
- "updated": "2026-11-25T20:29:59.144Z",
- "count": 1933,
+ "updated": "2026-11-29T15:33:45.627Z",
+ "count": 1957,
  "links": {
   "aw-100407-4c2e3e8a07": {
    "url": "https://www.awin1.com/awclick.php?mid=100407&id=3126073",
@@ -221,6 +221,14 @@
   },
   "aw-113876-996f63bbcd": {
    "url": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Draspberry%2Bpi%2B5",
+   "merchant": "awin",
+   "country": "",
+   "mid": "113876",
+   "dest": "www.cultura.com",
+   "affid": "3126073"
+  },
+  "aw-113876-9f1cc2866b": {
+   "url": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fp-robot-souris-code-go-10951811.html",
    "merchant": "awin",
    "country": "",
    "mid": "113876",
@@ -699,6 +707,14 @@
    "dest": "www.shelly.com",
    "affid": "3126073"
   },
+  "aw-114660-3d8fb51583": {
+   "url": "https://www.awin1.com/cread.php?awinmid=114660&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Fit%2Fproducts%2Fshelly-plus-1pm",
+   "merchant": "awin",
+   "country": "",
+   "mid": "114660",
+   "dest": "www.shelly.com",
+   "affid": "3126073"
+  },
   "aw-114660-4f984fbfa2": {
    "url": "https://www.awin1.com/cread.php?awinmid=114660&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Fes",
    "merchant": "awin",
@@ -709,6 +725,22 @@
   },
   "aw-114660-7036eae3ba": {
    "url": "https://www.awin1.com/cread.php?awinmid=114660&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr",
+   "merchant": "awin",
+   "country": "",
+   "mid": "114660",
+   "dest": "www.shelly.com",
+   "affid": "3126073"
+  },
+  "aw-114660-869b4310af": {
+   "url": "https://www.awin1.com/cread.php?awinmid=114660&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-pro-3em-v2",
+   "merchant": "awin",
+   "country": "",
+   "mid": "114660",
+   "dest": "www.shelly.com",
+   "affid": "3126073"
+  },
+  "aw-114660-a9cbfad4cd": {
+   "url": "https://www.awin1.com/cread.php?awinmid=114660&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Fen%2Fproducts%2Fshelly-plus-1pm",
    "merchant": "awin",
    "country": "",
    "mid": "114660",
@@ -738,6 +770,22 @@
    "mid": "114660",
    "dest": "www.shelly.com",
    "affid": "2818852"
+  },
+  "aw-114660-ecfed3907c": {
+   "url": "https://www.awin1.com/cread.php?awinmid=114660&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Fde%2Fproducts%2Fshelly-plus-1pm",
+   "merchant": "awin",
+   "country": "",
+   "mid": "114660",
+   "dest": "www.shelly.com",
+   "affid": "3126073"
+  },
+  "aw-114660-f74a2844f7": {
+   "url": "https://www.awin1.com/cread.php?awinmid=114660&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Fes%2Fproducts%2Fshelly-plus-1pm",
+   "merchant": "awin",
+   "country": "",
+   "mid": "114660",
+   "dest": "www.shelly.com",
+   "affid": "3126073"
   },
   "aw-114674-08b5ea6530": {
    "url": "https://www.awin1.com/cread.php?awinmid=114674&awinaffid=3126073&ued=https%3A%2F%2Ffr.narwal.com%2Fproducts%2Fnarwal-flow-aspirateur-robot-laveur%3Fvariant%3D51730469388593",
@@ -1339,6 +1387,14 @@
    "dest": "",
    "affid": ""
   },
+  "aw-121790-02155ad5ad": {
+   "url": "https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-1pm-mini-gen3",
+   "merchant": "awin",
+   "country": "",
+   "mid": "121790",
+   "dest": "www.shelly.com",
+   "affid": "3126073"
+  },
   "aw-121790-040366de94": {
    "url": "https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-plug-s-gen3",
    "merchant": "awin",
@@ -1363,8 +1419,24 @@
    "dest": "www.shelly.com",
    "affid": "3126073"
   },
+  "aw-121790-1fb885b97c": {
+   "url": "https://www.awin1.com/cread.php?awinmid=121790&awinaffid=2818852&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-plus-1pm",
+   "merchant": "awin",
+   "country": "",
+   "mid": "121790",
+   "dest": "www.shelly.com",
+   "affid": "2818852"
+  },
   "aw-121790-351b687be5": {
    "url": "https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-1-gen4",
+   "merchant": "awin",
+   "country": "",
+   "mid": "121790",
+   "dest": "www.shelly.com",
+   "affid": "3126073"
+  },
+  "aw-121790-38fbf93eaf": {
+   "url": "https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-2pm-gen3-1",
    "merchant": "awin",
    "country": "",
    "mid": "121790",
@@ -1874,6 +1946,14 @@
    "mid": "128973",
    "dest": "",
    "affid": ""
+  },
+  "aw-128973-76d544f81f": {
+   "url": "https://www.awin1.com/cread.php?awinmid=128973&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Fes%2Fproducts%2Fshelly-plus-1pm",
+   "merchant": "awin",
+   "country": "",
+   "mid": "128973",
+   "dest": "www.shelly.com",
+   "affid": "3126073"
   },
   "aw-129263-ff67667872": {
    "url": "https://www.awin1.com/awclick.php?mid=129263&id=3126073",
@@ -5485,6 +5565,12 @@
    "country": "DE",
    "tag": "roboteducat00-21"
   },
+  "az-de-5d8b280f04": {
+   "url": "https://www.amazon.de/dp/B0DKD4BZFV?tag=roboteducat00-21",
+   "merchant": "amazon",
+   "country": "DE",
+   "tag": "roboteducat00-21"
+  },
   "az-de-61e92b2895": {
    "url": "https://www.amazon.de/dp/B0CM46P7MC?tag=roboteducat00-21",
    "merchant": "amazon",
@@ -6105,6 +6191,12 @@
   },
   "az-es-22e7eac279": {
    "url": "https://www.amazon.es/dp/B07TKF36YV?tag=roboteducat07-21",
+   "merchant": "amazon",
+   "country": "ES",
+   "tag": "roboteducat07-21"
+  },
+  "az-es-2538949c6c": {
+   "url": "https://www.amazon.es/dp/B0DKD4BZFV?tag=roboteducat07-21",
    "merchant": "amazon",
    "country": "ES",
    "tag": "roboteducat07-21"
@@ -7167,6 +7259,12 @@
   },
   "az-fr-35b5bf2089": {
    "url": "https://www.amazon.fr/dp/B0G1ZJHG9Y?tag=manuso06-21",
+   "merchant": "amazon",
+   "country": "FR",
+   "tag": "manuso06-21"
+  },
+  "az-fr-366e2a0c8e": {
+   "url": "https://www.amazon.fr/dp/B0DKD4BZFV?tag=manuso06-21",
    "merchant": "amazon",
    "country": "FR",
    "tag": "manuso06-21"
@@ -10957,6 +11055,12 @@
    "country": "IT",
    "tag": "roboteducat0f-21"
   },
+  "az-it-e09ebfd630": {
+   "url": "https://www.amazon.it/dp/B0DKD4BZFV?tag=roboteducat0f-21",
+   "merchant": "amazon",
+   "country": "IT",
+   "tag": "roboteducat0f-21"
+  },
   "az-it-e105c2a324": {
    "url": "https://www.amazon.it/dp/B09P3S9QJQ?tag=roboteducat0f-21",
    "merchant": "amazon",
@@ -11047,8 +11151,50 @@
    "country": "IT",
    "tag": "roboteducat0f-21"
   },
+  "az-nl-0dc6605c70": {
+   "url": "https://www.amazon.nl/dp/B07GVD6GQH?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
+  },
+  "az-nl-0dd3b05ed2": {
+   "url": "https://www.amazon.nl/dp/B0919F9CKS?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
+  },
+  "az-nl-392c2d8bac": {
+   "url": "https://www.amazon.nl/dp/B0CK2FCG1K?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
+  },
   "az-nl-40f8f5eb62": {
    "url": "https://www.amazon.nl/?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
+  },
+  "az-nl-6f9dc9a730": {
+   "url": "https://www.amazon.nl/dp/B083T58PKM?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
+  },
+  "az-nl-9d4459b0ba": {
+   "url": "https://www.amazon.nl/dp/B01A5YMCH4?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
+  },
+  "az-nl-abd2f5377c": {
+   "url": "https://www.amazon.nl/dp/B078Y9RYM2?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
+  },
+  "az-nl-b3a60197ff": {
+   "url": "https://www.amazon.nl/dp/B07XR98YYQ?tag=manuso0607-21",
    "merchant": "amazon",
    "country": "NL",
    "tag": "manuso0607-21"
@@ -11059,14 +11205,32 @@
    "country": "NL",
    "tag": "manuso0607-21"
   },
+  "az-nl-dac533d058": {
+   "url": "https://www.amazon.nl/dp/B0G1ZKHX1W?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
+  },
   "az-nl-dc1bbdc7f6": {
    "url": "https://www.amazon.nl/dp/B09B7TBSP1?tag=manuso0607-21",
    "merchant": "amazon",
    "country": "NL",
    "tag": "manuso0607-21"
   },
+  "az-nl-ec1e9bb60e": {
+   "url": "https://www.amazon.nl/dp/B07CGH8NZ7?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
+  },
   "az-nl-f1d3e7b492": {
    "url": "https://www.amazon.nl/dp/B07QN7ZJF9?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
+  },
+  "az-nl-f3185754e3": {
+   "url": "https://www.amazon.nl/dp/B0DKD4BZFV?tag=manuso0607-21",
    "merchant": "amazon",
    "country": "NL",
    "tag": "manuso0607-21"

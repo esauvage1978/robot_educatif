@@ -83,7 +83,7 @@ The smart plug is the easiest first smart home device, but it is also the one wh
 
 ## 4. Example: Shelly plugs
 
-Shelly sells its plugs in **local versions** (UK Type G, US Type A/B, EU), with Wi-Fi, local control and Home Assistant integration. Choose your country version from the [Shelly smart plug range](https://www.shelly.com/collections/smart-plugs). For hard-wired lighting, the [Shelly 1 Gen4](https://www.shelly.com/products/shelly-1-gen4) relay accepts **110–240 V AC** and switches up to **16 A at 240 V** ([Shelly knowledge base](https://kb.shelly.cloud/knowledge-base/shelly-1-gen4)), so one model suits both countries. It must be installed behind a switch by someone qualified, in line with UK (Part P) or US (local code) rules.
+Shelly sells its plugs in **local versions** (UK Type G, US Type A/B, EU), with Wi-Fi, local control and Home Assistant integration. The [Shelly Plug S Gen3](https://www.shelly.com/en/products/shelly-plug-s-gen3) is one EU model with local control; choose the UK or US version of that product if you need a different plug. For hard-wired lighting, the [Shelly 1 Gen4](https://www.shelly.com/products/shelly-1-gen4) relay accepts **110–240 V AC** and switches up to **16 A at 240 V** ([Shelly knowledge base](https://kb.shelly.cloud/knowledge-base/shelly-1-gen4)), so one model suits both countries. It must be installed behind a switch by someone qualified, in line with UK (Part P) or US (local code) rules.
 
 ## 5. Adding a plug to Home Assistant
 

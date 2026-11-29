@@ -95,7 +95,7 @@ Una casa smart non deve per forza cominciare con una grande centralina e un fine
 
 ## 4. Un percorso passo dopo passo {#percorso}
 
-**Passo 1: iniziare con il Wi-Fi, senza centralina.** Una o due prese smart con misura dei consumi bastano per programmare una lampada e scoprire quanto consumano davvero i vostri apparecchi. Shelly propone prese in versioni per i diversi paesi: guardate la [gamma di prese Shelly](https://www.shelly.com/collections/smart-plugs) e scegliete la versione europea.
+**Passo 1: iniziare con il Wi-Fi, senza centralina.** Una o due prese smart con misura dei consumi bastano per programmare una lampada e scoprire quanto consumano davvero i vostri apparecchi. Shelly propone prese in versioni per i diversi paesi: la [Shelly Plug S Gen3](https://www.shelly.com/it/products/shelly-plug-s-gen3) è un modello europeo con controllo locale.
 
 **Passo 2: aggiungere una centralina.** Per il controllo locale installate [Home Assistant](https://www.home-assistant.io/) su un **Home Assistant Green** già pronto oppure su un **Raspberry Pi 5**: confronto in [Home Assistant Green vs Raspberry Pi 5](/it/domotica/home-assistant-green-vs-raspberry-pi-5/).
 

@@ -18,9 +18,6 @@
     "description": "Robot éducatif parfait pour débuter la programmation",
     "badge": "Meilleur choix 8 ans",
     "priceRange": "89,99 €",
-    "culturaUrl": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Dmbot%2Bmakeblock",
-    "partnerLabel": "Voir chez Makerfire",
-    "partnerUrl": "https://www.awin1.com/cread.php?awinmid=127267&awinaffid=3126073&ued=https%3A%2F%2Fshop.makerfire.com%2F",
     "prixReleveLe": "04/11/2026 14:02",
     "imageAmazon": "https://m.media-amazon.com/images/I/51efkM7oo8L._SL500_.jpg"
   },
@@ -43,9 +40,6 @@
     "description": "Version avancée avec support Python et fonctions IA",
     "badge": "Meilleur choix 10 ans",
     "priceRange": "167,95 €",
-    "culturaUrl": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Dmbot2%2Bmakeblock",
-    "partnerLabel": "Voir chez Makerfire",
-    "partnerUrl": "https://www.awin1.com/cread.php?awinmid=127267&awinaffid=3126073&ued=https%3A%2F%2Fshop.makerfire.com%2F",
     "prixReleveLe": "04/11/2026 14:02",
     "imageAmazon": "https://m.media-amazon.com/images/I/518nKZVN9sL._SL500_.jpg"
   },
@@ -68,9 +62,6 @@
     "description": "Carte de développement éducative pour projets avancés",
     "badge": "Choix polyvalent",
     "priceRange": "60 €",
-    "culturaUrl": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Dcyberpi%2Bmakeblock",
-    "partnerLabel": "Voir chez SparkBlocks",
-    "partnerUrl": "https://www.awin1.com/cread.php?awinmid=130419&awinaffid=3126073&ued=https%3A%2F%2Fsparkblocks.ca%2F",
     "prixReleveLe": "04/11/2026 14:02",
     "imageAmazon": "https://m.media-amazon.com/images/I/41+xT8XzP0L._SL500_.jpg"
   },
@@ -92,9 +83,6 @@
     "description": "Kit Arduino complet pour apprendre la robotique",
     "badge": "Meilleur rapport qualité-prix",
     "priceRange": "79,99 €",
-    "culturaUrl": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Dkit%2Brobot%2Bprogrammable%2Barduino",
-    "partnerLabel": "Voir chez Makerfire",
-    "partnerUrl": "https://www.awin1.com/cread.php?awinmid=127267&awinaffid=3126073&ued=https%3A%2F%2Fshop.makerfire.com%2F",
     "prixReleveLe": "16/11/2026 06:10",
     "imageAmazon": "https://m.media-amazon.com/images/I/51HWb2FqOwL._SL500_.jpg"
   },
@@ -116,9 +104,6 @@
     "description": "Robot bipède ludique pour découvrir Arduino",
     "badge": "Petit budget",
     "priceRange": "37,99 €",
-    "culturaUrl": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Drobot%2Bprogrammable%2Benfant",
-    "partnerLabel": "Voir chez Makerfire",
-    "partnerUrl": "https://www.awin1.com/cread.php?awinmid=127267&awinaffid=3126073&ued=https%3A%2F%2Fshop.makerfire.com%2F",
     "prixReleveLe": "16/11/2026 06:10",
     "imageAmazon": "https://m.media-amazon.com/images/I/41Xp5it2fmL._SL500_.jpg"
   },
@@ -142,7 +127,6 @@
     "description": "Nano-ordinateur puissant pour robotique avancée",
     "badge": "Recommandé",
     "priceRange": "139,23 €",
-    "culturaUrl": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Draspberry%2Bpi%2B5",
     "partnerLabel": "Voir chez SparkFun",
     "partnerUrl": "https://www.sparkfun.com/?aff=WRBz4h1uMN",
     "prixReleveLe": "04/11/2026 14:02",
@@ -168,7 +152,6 @@
     "description": "Version 8GB pour projets gourmands en mémoire",
     "badge": "Version avancée",
     "priceRange": "209,09 €",
-    "culturaUrl": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Draspberry%2Bpi%2B5",
     "partnerLabel": "Voir chez SparkFun",
     "partnerUrl": "https://www.sparkfun.com/?aff=WRBz4h1uMN",
     "prixReleveLe": "04/11/2026 14:02",
@@ -195,10 +178,7 @@
     "priceRange": "189,99 €",
     "prixReleveLe": "06/11/2026 11:23",
     "amazonSearchQuery": "Makeblock mBot Ranger",
-    "modelGo": "/go/az-fr-56025dcab5/",
-    "culturaUrl": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Dmbot%2Branger%2Bmakeblock",
-    "partnerLabel": "Voir chez Makerfire",
-    "partnerUrl": "https://www.awin1.com/cread.php?awinmid=127267&awinaffid=3126073&ued=https%3A%2F%2Fshop.makerfire.com%2F"
+    "modelGo": "/go/az-fr-56025dcab5/"
   },
   "codey-rocky": {
     "id": "codey-rocky",
@@ -220,9 +200,6 @@
     "badge": "Plus ludique",
     "priceRange": "150 €",
     "modelGo": "/go/az-fr-8eda7036cb/",
-    "culturaUrl": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Dcodey%2Brocky%2Bmakeblock",
-    "partnerLabel": "Voir chez Eurekakids",
-    "partnerUrl": "https://www.awin1.com/cread.php?awinmid=131482&awinaffid=3126073&ued=https%3A%2F%2Fwww.eurekakids.fr%2F",
     "prixReleveLe": "04/11/2026 14:02",
     "imageAmazon": "https://m.media-amazon.com/images/I/51Kv5QjKw8L._SL500_.jpg"
   },
@@ -246,9 +223,6 @@
     "description": "Robot de codage sans écran pour débuter dès 5 ans",
     "amazonIndispo": false,
     "priceRange": "103,20 €",
-    "culturaUrl": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Dbotley%2Brobot%2Bprogrammable",
-    "partnerLabel": "Voir chez Eurekakids",
-    "partnerUrl": "https://www.awin1.com/cread.php?awinmid=131482&awinaffid=3126073&ued=https%3A%2F%2Fwww.eurekakids.fr%2F",
     "prixReleveLe": "09/11/2026 06:14"
   },
   "code-and-go-souris": {
@@ -270,9 +244,7 @@
     ],
     "description": "Jeu de logique avec souris robot programmable",
     "priceRange": "68,06 €",
-    "culturaUrl": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Dsouris%2Brobot%2Bprogrammable",
-    "partnerLabel": "Voir chez Eurekakids",
-    "partnerUrl": "https://www.awin1.com/cread.php?awinmid=131482&awinaffid=3126073&ued=https%3A%2F%2Fwww.eurekakids.fr%2F",
+    "culturaUrl": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fp-robot-souris-code-go-10951811.html",
     "prixReleveLe": "04/11/2026 14:02",
     "imageAmazon": "https://m.media-amazon.com/images/I/41a8CIPkL0L._SL500_.jpg"
   },
@@ -291,9 +263,6 @@
     ],
     "description": "Kit pour apprendre l'électronique Arduino",
     "priceRange": "46 €",
-    "culturaUrl": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Dkit%2Barduino%2Bdebutant",
-    "partnerLabel": "Voir chez SparkBlocks",
-    "partnerUrl": "https://www.awin1.com/cread.php?awinmid=130419&awinaffid=3126073&ued=https%3A%2F%2Fsparkblocks.ca%2F",
     "prixReleveLe": "04/11/2026 14:02",
     "imageAmazon": "https://m.media-amazon.com/images/I/51XTA1UIvWL._SL500_.jpg"
   },
@@ -312,9 +281,6 @@
     ],
     "description": "Voiture robot connectée à base d'ESP32",
     "priceRange": "69,95 €",
-    "culturaUrl": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Dkit%2Brobot%2Bprogrammable",
-    "partnerLabel": "Voir chez Makerfire",
-    "partnerUrl": "https://www.awin1.com/cread.php?awinmid=127267&awinaffid=3126073&ued=https%3A%2F%2Fshop.makerfire.com%2F",
     "prixReleveLe": "04/11/2026 14:02",
     "imageAmazon": "https://m.media-amazon.com/images/I/41EMt+aj4bL._SL500_.jpg"
   },
@@ -333,7 +299,6 @@
     ],
     "description": "Voiture robot Python pour Raspberry Pi (carte non incluse)",
     "priceRange": "69,95 €",
-    "culturaUrl": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Drobot%2Braspberry%2Bpi",
     "partnerLabel": "Voir chez SunFounder",
     "partnerUrl": "https://www.sunfounder.com/?ref=acxklqal",
     "prixReleveLe": "04/11/2026 14:02",
@@ -355,7 +320,6 @@
     ],
     "description": "Robot voiture IA pour Raspberry Pi (carte non incluse)",
     "priceRange": "89,99 €",
-    "culturaUrl": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Drobot%2Braspberry%2Bpi",
     "partnerLabel": "Voir chez SunFounder",
     "partnerUrl": "https://www.sunfounder.com/?ref=acxklqal",
     "prixReleveLe": "04/11/2026 14:02",
@@ -367,7 +331,10 @@
     "shortName": "Roborock Q7 M5",
     "asin": "B0DT4FJJXM",
     "ages": "Adulte",
-    "languages": ["App mobile", "Home Assistant"],
+    "languages": [
+      "App mobile",
+      "Home Assistant"
+    ],
     "image": "/images/products/roborock-q7-m5.webp",
     "pros": [
       "Navigation LiDAR",

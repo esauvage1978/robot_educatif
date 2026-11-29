@@ -36,8 +36,8 @@ const copy = {
 			{
 				asin: null,
 				query: 'Shelly Plus 1PM',
-				title: 'Micromodules Shelly (Wi-Fi / Zigbee / Pro)',
-				role: 'Relais, fil pilote, mesure de consommation. Plusieurs références : le prix se lit sur la fiche Shelly.',
+				title: 'Shelly Plus 1PM',
+				role: 'Relais Wi-Fi avec mesure de consommation. Le prix se lit sur la fiche Shelly Plus 1PM.',
 				shelly: true,
 			},
 			{
@@ -70,8 +70,8 @@ const copy = {
 			{
 				asin: null,
 				query: 'Shelly Plus 1PM',
-				title: 'Shelly modules (Wi-Fi / Zigbee / Pro)',
-				role: 'Relays, pilot wire, energy metering. Several models: read the price on Shelly.',
+				title: 'Shelly Plus 1PM',
+				role: 'Wi-Fi relay with energy metering. The price is on the Shelly Plus 1PM product page.',
 				shelly: true,
 			},
 			{
@@ -104,8 +104,8 @@ const copy = {
 			{
 				asin: null,
 				query: 'Shelly Plus 1PM',
-				title: 'Shelly-Module (WLAN / Zigbee / Pro)',
-				role: 'Relais, Pilotlinie, Verbrauchsmessung. Mehrere Modelle: Preis auf der Shelly-Seite.',
+				title: 'Shelly Plus 1PM',
+				role: 'WLAN-Relais mit Verbrauchsmessung. Der Preis steht auf der Shelly Plus 1PM-Produktseite.',
 				shelly: true,
 			},
 			{
@@ -138,8 +138,8 @@ const copy = {
 			{
 				asin: null,
 				query: 'Shelly Plus 1PM',
-				title: 'Moduli Shelly (Wi-Fi / Zigbee / Pro)',
-				role: 'Relè, filo pilota, misura dei consumi. Più modelli: il prezzo è sulla scheda Shelly.',
+				title: 'Shelly Plus 1PM',
+				role: 'Relè Wi-Fi con misura dei consumi. Il prezzo è sulla scheda Shelly Plus 1PM.',
 				shelly: true,
 			},
 			{
@@ -172,8 +172,8 @@ const copy = {
 			{
 				asin: null,
 				query: 'Shelly Plus 1PM',
-				title: 'Micromódulos Shelly (Wi-Fi / Zigbee / Pro)',
-				role: 'Relés, hilo piloto, medida de consumo. Varias referencias: el precio está en Shelly.',
+				title: 'Shelly Plus 1PM',
+				role: 'Relé Wi-Fi con medida de consumo. El precio está en la ficha Shelly Plus 1PM.',
 				shelly: true,
 			},
 			{
@@ -189,18 +189,11 @@ const copy = {
 };
 
 const c = copy[locale] || copy.fr;
-const shellyShop =
-	locale === 'de'
-		? 'https://www.shelly.com/de'
-		: locale === 'it'
-			? 'https://www.shelly.com/it'
-			: locale === 'es'
-				? 'https://www.shelly.com/es'
-				: locale === 'en'
-					? 'https://www.shelly.com/en'
-					: 'https://www.shelly.com/fr';
+const shellyLocale = locale === 'de' || locale === 'it' || locale === 'es' || locale === 'en' || locale === 'fr' ? locale : 'fr';
+const shellyShop = `https://www.shelly.com/${shellyLocale}/products/shelly-plus-1pm`;
 const shellyAff = locale === 'fr' ? '2818852' : '3126073';
-const shellyUrl = `https://www.awin1.com/cread.php?awinmid=114660&awinaffid=${shellyAff}&ued=${encodeURIComponent(shellyShop)}`;
+const shellyMid = locale === 'fr' ? '121790' : (locale === 'es' ? '128973' : '114660');
+const shellyUrl = `https://www.awin1.com/cread.php?awinmid=${shellyMid}&awinaffid=${shellyAff}&ued=${encodeURIComponent(shellyShop)}`;
 
 const items = c.items.map((item) => {
 	const offer = item.asin ? amazonOffer(market, item.asin) : null;

@@ -14,11 +14,11 @@ faqSchema:
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
-Euro amounts below are Amazon.com readings. They are not converted. Cultura, Eurekakids, and Makerfire are French shops named in the original shortlist.
+Euro amounts below are Amazon.com readings. They are not converted. Cultura is a French shop named in the shortlist where a product page is available.
 
-## Christmas 2026 shortlist: educational robots for age 6 (Amazon, Cultura, and partners)
+## Christmas 2026 shortlist: educational robots for age 6 (Amazon and Cultura)
 
-Compare Christmas 2026 availability and prices at partner shops (Amazon, Cultura in France, and specialist stores):
+Compare Christmas 2026 availability and prices on Amazon and, for the Code & Go mouse, at Cultura in France:
 
 ### Best screen-free (ages 5–7): Learning Resources Botley 2.0 (46-piece kit)
 
@@ -27,8 +27,8 @@ Immediate programming with an arrow remote, obstacle detection, and black-line f
 **around $110 euros on Amazon.com.**
 
 <a href="https://www.amazon.com/dp/B083T5G5ZK?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a>
-<a href="https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Dbotley%2Brobot%2Bprogrammable" target="_blank" rel="nofollow sponsored noopener">See it at Cultura</a>
-<a href="https://www.awin1.com/cread.php?awinmid=131482&awinaffid=3126073&ued=https%3A%2F%2Fwww.eurekakids.fr%2F" target="_blank" rel="nofollow sponsored noopener">See it at Eurekakids</a>
+
+
 
 ### Grows into Scratch (ages 6–12): Makeblock Codey Rocky
 
@@ -37,8 +37,8 @@ An expressive robot that arrives assembled, with an LED matrix, color and sound 
 **Indicative range: about 139–159 euros (check today's price).**
 
 <a href="https://www.amazon.com/dp/B07CGH8NZ7?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a>
-<a href="https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Dcodey%2Brocky%2Bmakeblock" target="_blank" rel="nofollow sponsored noopener">See it at Cultura</a>
-<a href="https://www.awin1.com/cread.php?awinmid=127267&awinaffid=3126073&ued=https%3A%2F%2Fshop.makerfire.com%2F" target="_blank" rel="nofollow sponsored noopener">See it at Makerfire</a>
+
+
 
 ### Small logic budget (ages 4–7): Learning Resources Code & Go (Colby the robot mouse)
 
@@ -47,8 +47,8 @@ A modular board game with a maze, tunnels, challenge cards, and direct programmi
 **Indicative range: about 55–69 euros (check today's price).**
 
 <a href="https://www.amazon.com/dp/B01A5YMCH4?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a>
-<a href="https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Dsouris%2Brobot%2Bprogrammable" target="_blank" rel="nofollow sponsored noopener">See it at Cultura</a>
-<a href="https://www.awin1.com/cread.php?awinmid=131482&awinaffid=3126073&ued=https%3A%2F%2Fwww.eurekakids.fr%2F" target="_blank" rel="nofollow sponsored noopener">See it at Eurekakids</a>
+<a href="https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fp-robot-souris-code-go-10951811.html" target="_blank" rel="nofollow sponsored noopener">See it at Cultura</a>
+
 
 **At 6, the best robot is the one the child can program alone in under ten minutes, without reading well.** In France this is CP, the first year of elementary school: reading is just starting, the wish to “do it myself” surges, and patience is still short. A robot that is too simple bores them in a week. A robot that is too technical ends up in the cupboard. This guide helps you aim between the two.
 

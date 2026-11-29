@@ -108,7 +108,7 @@ export const PRODUCTS = {
 		label: 'Shelly Pro 3EM',
 		priceEur: 95,
 		image: '/images/models/shelly-pro-3em.webp',
-		buyUrl: shellyUrl('/products/shelly-pro-3em'),
+		buyUrl: shellyUrl('/products/shelly-pro-3em-v2'),
 		buyLabel: 'Voir sur Shelly',
 	},
 	'shelly-plug-s-gen3': {
