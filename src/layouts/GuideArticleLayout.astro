@@ -246,6 +246,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 		padding: 1.25rem 0 3rem;
 		overflow-x: clip;
 	}
+	.guide-tpl *, .guide-tpl *::before, .guide-tpl *::after { box-sizing: border-box; }
 	.guide-tpl .gt-wrap {
 		width: min(1180px, 100% - 2.5rem);
 		margin: 0 auto;
@@ -374,7 +375,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 	/* Texte de l'article */
 	.guide-tpl .gt-prose {
 		background: var(--gt-card); border: 1px solid var(--gt-border); border-radius: var(--gt-radius);
-		padding: 2rem 2.25rem; margin-bottom: 3rem; max-width: none; box-shadow: var(--gt-shadow);
+		width: 100%; padding: 2rem 2.25rem; margin: 0 0 3rem; max-width: none; box-shadow: var(--gt-shadow); overflow-wrap: anywhere;
 	}
 	.guide-tpl .gt-prose > :first-child { margin-top: 0; }
 	.guide-tpl .gt-prose h2 { font-family: Georgia, 'Times New Roman', serif; color: var(--gt-green); font-size: 1.55rem; margin: 2rem 0 0.75rem; }
@@ -406,7 +407,8 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 	/* Mobile */
 	@media (max-width: 760px) {
 		.guide-tpl { padding-top: 0.75rem; }
-		.guide-tpl .gt-wrap { width: calc(100% - 2rem); }
+		.guide-tpl *, .guide-tpl *::before, .guide-tpl *::after { box-sizing: border-box; }
+	.guide-tpl .gt-wrap { width: calc(100% - 2rem); }
 		.guide-tpl .gt-breadcrumb ol { font-size: 0.82rem; margin-bottom: 0.9rem; }
 		.guide-tpl .gt-hero { grid-template-columns: 1fr; gap: 1.25rem; margin-bottom: 1.5rem; }
 		.guide-tpl .gt-lede { font-size: 1.05rem; }
