@@ -77,6 +77,9 @@
 }
 .guide-tpl .gp-btn--primary { background: var(--gt-green); color: #fff; }
 .guide-tpl .gp-btn--primary:hover { background: var(--gt-green-2); color: #fff; transform: translateY(-1px); }
+.guide-tpl .gp-btn--ghost { background: transparent; color: var(--gt-green); border: 2px solid var(--gt-green); }
+.guide-tpl .gp-btn--ghost:hover { background: var(--gt-green); color: #fff; }
+.guide-tpl .gp-card__cta .gp-btn + .gp-card__affiliate + .gp-card__amazon-price { margin-top: 0.9rem; }
 .guide-tpl .gp-btn:focus-visible, .guide-tpl summary:focus-visible, .guide-tpl .gt-readalso__card:focus-visible {
 	outline: 3px solid #e0a43a; outline-offset: 2px;
 }

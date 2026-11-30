@@ -17,8 +17,8 @@ export interface GuideProduct {
 	name: string;
 	/** Petite ligne sous le nom (marque, type de robot) */
 	kicker: string;
-	/** ASIN Amazon.fr vérifié (fiche /dp/ du bon modèle) */
-	asin: string;
+	/** ASIN Amazon vérifié (fiche /dp/ du bon modèle) sur le marché de la page ; absent si le produit n'est pas vendu sur ce marché */
+	asin?: string;
 	/** EAN du produit (rattachement aux relevés de prix des boutiques partenaires) */
 	ean?: string;
 	image: string;
@@ -35,6 +35,13 @@ export interface GuideProduct {
 		/** Identifiant Awin de la boutique (mid) : sert à lire son prix dans src/data/promos/prix-suivis.json. */
 		mid?: string;
 	}[];
+	/** Boutique officielle de la marque (lien non affilié) : prix public et date de relevé saisis à la main */
+	shop?: {
+		label: string;
+		url: string;
+		price?: string;
+		date?: string;
+	};
 }
 
 export interface GuideFaqItem {

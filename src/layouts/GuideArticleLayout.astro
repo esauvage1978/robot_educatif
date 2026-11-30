@@ -20,6 +20,7 @@ import GuideIcon from '../components/guide-template/GuideIcon.astro';
 import GuideLocalToc from '../components/guide-template/GuideLocalToc.astro';
 import GuideProductCard from '../components/guide-template/GuideProductCard.astro';
 import GuidePageRating from '../components/guide-template/GuidePageRating.astro';
+import PageRatingWidget from '../components/PageRatingWidget.astro';
 import ArticleQuestionForm from '../components/ArticleQuestionForm.astro';
 import ArticleEngagement from '../components/ArticleEngagement.astro';
 import ShareButtons from '../components/ShareButtons.astro';
@@ -49,6 +50,16 @@ interface Props {
 	shareDescription?: string;
 	categories?: string[];
 	relatedLinks?: { title: string; href: string }[];
+	/** Langue de la page (fr par défaut). Les autres langues servent aux articles traduits (domotique). */
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	/** Attribut html lang (ex. en-GB pour /uk/). Par défaut : lang. */
+	htmlLang?: string;
+	/** Marché Amazon des fiches produits (fr par défaut). */
+	market?: 'fr' | 'us' | 'uk' | 'ca' | 'de' | 'it' | 'es' | 'nl';
+	/** Chemin public de l'article si différent de /{articleSlug}/ (ex. /domotique/…/, /en/smart-home/…/). */
+	articlePath?: string;
+	/** Accueil de la langue pour le fil d'Ariane JSON-LD (/ par défaut). */
+	homeHref?: string;
 }
 
 const {
@@ -64,14 +75,28 @@ const {
 	shareDescription,
 	categories = [],
 	relatedLinks = [],
+	lang = 'fr',
+	htmlLang,
+	market = 'fr',
+	homeHref = '/',
 } = Astro.props;
+
+const UI = {
+	fr: { home: 'Accueil', crumbAria: "Fil d'Ariane", updated: 'Mis à jour le', minRead: 'min de lecture', cats: 'Catégories de l’article', related: 'Sur le même sujet', engage: 'Partager, noter et poser une question', toc: 'Sommaire', dateLocale: 'fr-FR' },
+	en: { home: 'Home', crumbAria: 'Breadcrumb', updated: 'Updated', minRead: 'min read', cats: 'Article categories', related: 'On the same topic', engage: 'Share, rate and ask a question', toc: 'Contents', dateLocale: 'en-GB' },
+	de: { home: 'Startseite', crumbAria: 'Brotkrümelnavigation', updated: 'Aktualisiert am', minRead: 'Min. Lesezeit', cats: 'Kategorien', related: 'Zum selben Thema', engage: 'Teilen, bewerten und eine Frage stellen', toc: 'Inhalt', dateLocale: 'de-DE' },
+	it: { home: 'Home', crumbAria: 'Percorso', updated: 'Aggiornato il', minRead: 'min di lettura', cats: 'Categorie', related: 'Sullo stesso argomento', engage: 'Condividi, valuta e fai una domanda', toc: 'Indice', dateLocale: 'it-IT' },
+	es: { home: 'Inicio', crumbAria: 'Ruta de navegación', updated: 'Actualizado el', minRead: 'min de lectura', cats: 'Categorías', related: 'Sobre el mismo tema', engage: 'Compartir, valorar y hacer una pregunta', toc: 'Índice', dateLocale: 'es-ES' },
+	nl: { home: 'Home', crumbAria: 'Kruimelpad', updated: 'Bijgewerkt op', minRead: 'min lezen', cats: 'Categorieën', related: 'Over hetzelfde onderwerp', engage: 'Delen, beoordelen en een vraag stellen', toc: 'Inhoud', dateLocale: 'nl-NL' },
+}[lang];
+const isFr = lang === 'fr';
 
 /* Mêmes blocs que BlogPost (aucune régression) : prix du jour + partenaires (GscIntentCta),
    « À lire aussi » éditorial, liens de l'ancienne colonne, partage, suivre, notation, question, vues. */
-const articlePath = `/${articleSlug}/`;
-const gscIntent = gscIntentForSlug(articleSlug);
+const articlePath = Astro.props.articlePath ?? `/${articleSlug}/`;
+const gscIntent = isFr ? gscIntentForSlug(articleSlug) : null;
 const noelHref = NOEL_PATHS.fr;
-const chooseRobotAges = CHOOSE_ROBOT_SLUGS[articleSlug];
+const chooseRobotAges = isFr ? CHOOSE_ROBOT_SLUGS[articleSlug] : undefined;
 const supabaseUrl = import.meta.env.PUBLIC_SUPABASE_URL?.replace(/\/$/, '') ?? '';
 const supabaseKey = import.meta.env.PUBLIC_SUPABASE_ANON_KEY ?? '';
 const showArticleEngagement = Boolean(supabaseUrl && supabaseKey && articleSlug && !preview);
@@ -96,12 +121,12 @@ const stripHtml = (s: string) =>
 		.trim();
 const faqSchema = guide.faq.map((f) => ({ question: f.question, answer: stripHtml(f.answerHtml) }));
 const shownDate = updatedDate ?? pubDate;
-const dateLabel = shownDate.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+const dateLabel = shownDate.toLocaleDateString(UI.dateLocale, { day: 'numeric', month: 'long', year: 'numeric' });
 const ogImage = guide.illustration.src;
 const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 ---
 
-<html lang="fr">
+<html lang={htmlLang ?? lang}>
 	<head>
 		<BaseHead
 			title={title}
@@ -125,12 +150,12 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 				/>
 				<StructuredDataBreadcrumb
 					items={[
-						{ name: 'Accueil', url: withBase('/') },
+						{ name: UI.home, url: withBase(homeHref) },
 						...guide.breadcrumb
 							.slice(1, -1)
 							.filter((c) => c.href)
 							.map((c) => ({ name: c.label, url: withBase(c.href!) })),
-						{ name: lastCrumb.label, url: withBase(`/${articleSlug}/`) },
+						{ name: lastCrumb.label, url: withBase(articlePath) },
 					]}
 				/>
 				<StructuredDataFaq items={faqSchema} />
@@ -142,7 +167,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 		<Header />
 		<main class="guide-tpl" data-guide-template="v1" data-pagefind-ignore={preview ? 'all' : undefined}>
 			<div class="gt-wrap">
-				<nav class="gt-breadcrumb" aria-label="Fil d'Ariane">
+				<nav class="gt-breadcrumb" aria-label={UI.crumbAria}>
 					<ol>
 						{guide.breadcrumb.map((c, i) => (
 							<li>
@@ -174,15 +199,15 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 								</p>
 								<p class="gt-author__role">{guide.authorRole}</p>
 								<p class="gt-author__meta">
-									Mis à jour le <time datetime={shownDate.toISOString()}>{dateLabel}</time>
-									{minutes ? <span> · {minutes} min de lecture</span> : null}
+									{UI.updated} <time datetime={shownDate.toISOString()}>{dateLabel}</time>
+									{minutes ? <span> · {minutes} {UI.minRead}</span> : null}
 								</p>
 							</div>
 						</div>
 						{(categories.length > 0 || pinterestMediaUrl || showArticleEngagement) && (
 							<div class="gt-meta">
 								{categories.length > 0 && (
-									<ul class="gt-cats" aria-label="Catégories de l’article">
+									<ul class="gt-cats" aria-label={UI.cats}>
 										{categories.map((cat) => (
 											<li><a href={withBase(`/categorie/${categoryToSlug(cat)}/`)}>{cat}</a></li>
 										))}
@@ -216,7 +241,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 				</header>
 
 				<div class="gt-body">
-					<GuideLocalToc />
+					<GuideLocalToc title={UI.toc} />
 					<div class="gt-body__main">
 				<section class="gt-answer" aria-labelledby="gt-answer-title">
 					<div class="gt-answer__icon"><GuideIcon name="bolt" size={26} /></div>
@@ -258,9 +283,9 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 				<section class="gt-products" id="modeles" aria-labelledby="gt-products-title">
 					<h2 id="gt-products-title" class="gt-h2">{guide.productsTitle}</h2>
 					<p class="gt-section-intro">{guide.productsIntro}</p>
-					<AffiliateDisclosure variant="compact" />
+					{guide.products.some((p) => p.asin) && <AffiliateDisclosure variant="compact" locale={lang} />}
 					<div class="gt-products__list">
-						{guide.products.map((product) => <GuideProductCard product={product} />)}
+						{guide.products.map((product) => <GuideProductCard product={product} market={market} lang={lang} />)}
 					</div>
 				</section>
 
@@ -316,7 +341,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 					<EditorialReadAlso pathname={articlePath} />
 					{relatedLinks.length > 0 && (
 						<div class="gt-related">
-							<h3 class="gt-related__title">Sur le même sujet</h3>
+							<h3 class="gt-related__title">{UI.related}</h3>
 							<ul>
 								{relatedLinks.map((l) => (
 									<li><a href={withBase(l.href)}>{l.title}</a></li>
@@ -326,17 +351,18 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 					)}
 				</section>
 
-				<section class="gt-engage" aria-label="Partager, noter et poser une question">
+				<section class="gt-engage" aria-label={UI.engage}>
 					<div class="gt-engage__row">
 						<ShareButtons
 							url={withBase(articlePath)}
 							title={shareTitle ?? title}
 							description={shareDescription ?? description}
+							lang={lang}
 						/>
-						<FollowBlock />
+						<FollowBlock lang={lang} />
 					</div>
-					<GuidePageRating />
-					<ArticleQuestionForm lang="fr" pageTitle={title} />
+					{isFr ? <GuidePageRating /> : <PageRatingWidget lang={lang} />}
+					<ArticleQuestionForm lang={lang} pageTitle={title} />
 				</section>
 					</div>
 				</div>
