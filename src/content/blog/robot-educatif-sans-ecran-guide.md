@@ -139,7 +139,7 @@ Le Bee-Bot TTS (B08BTJFYT3) se programme avec les flèches de son dos et avance 
 
 ### Botley 2.0, quand la séquence s’allonge
 
-La fiche B083T58PKM le situe à partir de 5 ans et le décrit sans écran : l’enfant programme des détours et des parcours depuis une télécommande à flèches. À 4 ans, il n’a d’intérêt que si l’enfant enchaîne déjà plusieurs déplacements sans s’énerver. Sinon, le Tale-Bot, le Code & Go ou le Bee-Bot arrivent avant. Le [guide 5 ans](/quel-robot-acheter-enfant-5-ans-guide-achat/) et le [guide 6 ans](/robot-enfant-6-ans/) détaillent ce palier.
+La fiche B083T58PKM le situe à partir de 5 ans et le décrit sans écran : l’enfant programme des détours et des parcours depuis une télécommande à flèches. À 4 ans, il n’a d’intérêt que si l’enfant enchaîne déjà plusieurs déplacements sans s’énerver. Sinon, le Tale-Bot, le Code & Go ou le Bee-Bot arrivent avant. Le [guide 5 ans](/quel-robot-acheter-enfant-5-ans-guide-achat/) et le [guide 6 ans](/quel-robot-acheter-enfant-6-ans-guide-achat/) détaillent ce palier.
 
 ![Botley 2.0 avec sa télécommande à flèches](/images/products/botley-2.webp)
 
@@ -153,7 +153,7 @@ Vers 3 ou 4 ans, la séance dure souvent cinq à dix minutes et l’adulte reste
 
 À 5 ans, l’enfant tient plutôt dix à vingt minutes et commence à corriger un ordre avec de l’aide. Botley 2.0 est le modèle dont la fiche dit explicitement « sans écran » et « 5 ans et plus ». Code & Go et Bee-Bot restent justes si le labyrinthe ou la grille plaisent déjà. Le cadre est dans [quel robot à 5 ans](/quel-robot-acheter-enfant-5-ans-guide-achat/) et dans [programmation : à quel âge commencer](/programmation-enfant-a-quel-age-commencer/).
 
-À 6 ans, Botley 2.0 reste le choix sans tablette le plus complet de cette liste. Code & Go sert encore de rappel, avec des défis plus courts. Le [guide 6 ans](/robot-enfant-6-ans/) compare cette étape avec des robots qui, eux, utilisent un écran.
+À 6 ans, Botley 2.0 reste le choix sans tablette le plus complet de cette liste. Code & Go sert encore de rappel, avec des défis plus courts. Le [guide 6 ans](/quel-robot-acheter-enfant-6-ans-guide-achat/) compare cette étape avec des robots qui, eux, utilisent un écran.
 
 Vers 7 ans, beaucoup d’enfants lisent une consigne simple et tiennent vingt à trente minutes quand le défi est clair. Un robot sans écran continue d’obliger à prévoir tout le trajet avant d’appuyer. Il devient court quand l’enfant veut relire son programme, ajouter une condition ou le montrer sur l’ordinateur. La bascule est décrite dans le [guide 7 ans](/quel-robot-acheter-enfant-7-ans-guide-achat/).
 

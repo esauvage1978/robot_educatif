@@ -112,7 +112,7 @@ export const guideRobotEnfant5Ans: GuideTemplate = {
 		{
 			question: 'Et si mon enfant se lasse ?',
 			answerHtml:
-				"Changez de terrain plutôt que de robot : un parcours dans le couloir, un trésor à atteindre, une histoire à raconter avec le robot. Les cartes défis aident aussi à varier. Quand les parcours deviennent trop faciles, passez au guide <a href=\"/robot-enfant-6-ans/\">robot enfant 6 ans</a>, où l'on trouve des robots un peu plus riches comme Codey Rocky.",
+				"Changez de terrain plutôt que de robot : un parcours dans le couloir, un trésor à atteindre, une histoire à raconter avec le robot. Les cartes défis aident aussi à varier. Quand les parcours deviennent trop faciles, passez au guide <a href=\"/quel-robot-acheter-enfant-6-ans-guide-achat/\">robot enfant 6 ans</a>, où l'on trouve des robots un peu plus riches comme Codey Rocky.",
 		},
 		{
 			question: 'Mon enfant a plutôt 4 ans, que choisir ?',
@@ -132,9 +132,9 @@ export const guideRobotEnfant5Ans: GuideTemplate = {
 		},
 		{
 			title: 'Quel robot pour un enfant de 6 ans ?',
-			href: '/robot-enfant-6-ans/',
+			href: '/quel-robot-acheter-enfant-6-ans-guide-achat/',
 			text: 'Botley 2.0, Codey Rocky et Code & Go comparés pour l’entrée au CP.',
-			image: '/images/blog-thumbnails/robot-enfant-6-ans.webp',
+			image: '/images/blog-thumbnails/quel-robot-acheter-enfant-6-ans-guide-achat.webp',
 		},
 		{
 			title: 'Robots éducatifs sans écran',

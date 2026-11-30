@@ -2,7 +2,7 @@
 title: "Robot enfant 8 ans : quel robot programmable offrir en 2026 ?"
 description: "Quel robot programmable pour un enfant de 7-8 ans ? Scratch, capteurs, montage simple : les critères qui comptent et les modèles adaptés pour débuter la robotique."
 pubDate: "2026-03-18"
-updatedDate: "2026-10-13"
+updatedDate: "2026-11-30"
 heroImage: "../../assets/mbot/mbot-hero.png"
 amazonPreset: "mbot"
 categories:
@@ -22,49 +22,15 @@ relatedLinks:
   - title: "mBot — premier robot éducatif"
     href: "/mbot-mon-premier-robot-educatif/"
 ---
-
-<section class="noel26-selection" aria-label="Sélection Noël 2026 : meilleurs robots programmables 7–8 ans (Amazon)">
-  <h2 class="noel26-title">🎄 Sélection Noël 2026 : meilleurs robots programmables 7–8 ans (Amazon)</h2>
-  <p class="noel26-sub">Comparez la disponibilité et les tarifs Noël 2026 chez Amazon :</p>
-  <div class="noel26-grid">
-  <article class="noel26-card">
-    <div class="noel26-badge">🏆 Référence 8–12 ans</div>
-    <h3 class="noel26-name"><a href="https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21" target="_blank" rel="nofollow sponsored noopener">Makeblock mBot v1.1 (Bluetooth)</a></h3>
-    <p class="noel26-desc">Châssis aluminium, capteur ultrason, suivi de ligne et programmation par blocs Scratch (mBlock 5).</p>
-    <p class="noel26-price"><a href="https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21" target="_blank" rel="nofollow sponsored noopener">89,99 € sur Amazon.fr le 9 novembre 2026</a></p>
-    <div class="noel26-btns">
-      <a href="https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21" target="_blank" rel="nofollow sponsored noopener" class="noel26-btn noel26-btn--amz">🛒 Voir sur Amazon →</a>
-    </div>
-  </article>
-  <article class="noel26-card">
-    <div class="noel26-badge">🎮 Sans montage (6–10 ans)</div>
-    <h3 class="noel26-name"><a href="https://www.amazon.fr/dp/B07CGH8NZ7?tag=manuso06-21" target="_blank" rel="nofollow sponsored noopener">Makeblock Codey Rocky</a></h3>
-    <p class="noel26-desc">Prêt à jouer dès la sortie de boîte : écran LED personnalisable, gyroscope, capteurs et programmation mBlock sur tablette ou PC.</p>
-    <p class="noel26-price"><a href="https://www.amazon.fr/dp/B07CGH8NZ7?tag=manuso06-21" target="_blank" rel="nofollow sponsored noopener">149,99 € sur Amazon.fr le 9 novembre 2026</a></p>
-    <div class="noel26-btns">
-      <a href="https://www.amazon.fr/dp/B07CGH8NZ7?tag=manuso06-21" target="_blank" rel="nofollow sponsored noopener" class="noel26-btn noel26-btn--amz">🛒 Voir sur Amazon →</a>
-    </div>
-  </article>
-  <article class="noel26-card">
-    <div class="noel26-badge">🐧 Petit budget bipède</div>
-    <h3 class="noel26-name"><a href="https://www.amazon.fr/dp/B07GVD6GQH?tag=manuso06-21" target="_blank" rel="nofollow sponsored noopener">ELEGOO Penguin Bot V2.0</a></h3>
-    <p class="noel26-desc">Robot bipède ludique qui marche, danse et évite les obstacles. Parfait pour un premier montage accompagné en famille.</p>
-    <p class="noel26-price"><a href="https://www.amazon.fr/dp/B07GVD6GQH?tag=manuso06-21" target="_blank" rel="nofollow sponsored noopener">39,99 € sur Amazon.fr le 9 novembre 2026</a></p>
-    <div class="noel26-btns">
-      <a href="https://www.amazon.fr/dp/B07GVD6GQH?tag=manuso06-21" target="_blank" rel="nofollow sponsored noopener" class="noel26-btn noel26-btn--amz">🛒 Voir sur Amazon →</a>
-    </div>
-  </article>
-  </div>
-</section>
-
-
 **Sept ou huit ans** est souvent le bon moment pour passer de la « petite séquence » à de vrais petits **projets** : faire suivre une ligne au robot, éviter un obstacle, afficher un message sur une matrice de LEDs. Les enfants lisent mieux les consignes, tiennent **20–40 minutes** sur une tâche motivante et peuvent commencer à **expliquer** leur programme à un adulte ou à un camarade.
 
 > **Note** : ce guide couvre **7 et 8 ans** dans la continuité de notre catégorie **« À partir de 8 ans »** sur le site — les repères pédagogiques se chevauchent : adaptez selon l’expérience de votre enfant (déjà baigné dans les jeux de logique ou vraiment novice).
 
+Les prix déjà publiés en tête de cette page, relevés sur Amazon.fr le 9 novembre 2026, étaient de **89,99 €** pour le [Makeblock mBot v1.1 (Bluetooth)](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21), **149,99 €** pour le [Codey Rocky](https://www.amazon.fr/dp/B07CGH8NZ7?tag=manuso06-21) et **39,99 €** pour l’[ELEGOO Penguin Bot V2.0](https://www.amazon.fr/dp/B07GVD6GQH?tag=manuso06-21). La [souris Code & Go](https://www.amazon.fr/dp/B01A5YMCH4?tag=manuso06-21), en kit, était à **68,06 €** le même jour. Le prix du jour sur la fiche fait foi.
+
 ## Repères par rapport à 5–6 ans
 
-Votre enfant a plutôt 6 ans ? Lisez d'abord notre **[guide robot enfant 6 ans](/robot-enfant-6-ans/)**, pensé pour les lecteurs débutants. Pour un enfant de 7 ans (CE1), notre **[guide robot enfant 7 ans](/quel-robot-acheter-enfant-7-ans-guide-achat/)** aide à choisir entre robot sans écran et premier robot Scratch.
+Votre enfant a plutôt 6 ans ? Lisez d'abord notre **[guide robot enfant 6 ans](/quel-robot-acheter-enfant-6-ans-guide-achat/)**, pensé pour les lecteurs débutants. Pour un enfant de 7 ans (CE1), notre **[guide robot enfant 7 ans](/quel-robot-acheter-enfant-7-ans-guide-achat/)** aide à choisir entre robot sans écran et premier robot Scratch.
 
 - **Scratch** (ou équivalent blocs) devient accessible : l’enfant accepte de **déboguer** (« ça ne marche pas, je change l’ordre des blocs »).
 - **Montage** : kits avec vis et notice illustrée sont envisageables si un adulte est disponible les premières fois.
@@ -103,7 +69,7 @@ La [souris Code &amp; Go](https://www.amazon.fr/dp/B01A5YMCH4?tag=manuso06-21), 
 ## Pièges à éviter
 
 - **Surestimer l’autonomie** : à 7–8 ans, l’installation logicielle et les premiers pilotes restent souvent **familiaux**.
-- **Choisir uniquement sur la fiche « à partir de X ans »** : croisez avec les **avis** (solidité, notice, SAV).
+- **Choisir uniquement sur la fiche « à partir de X ans »** : croisez avec la notice, la solidité et le SAV.
 - **Négliger le stockage** : une boîte compartimentée pour le kit évite la perte de vis et la frustration.
 
 ## La suite logique : 10 ans et plus
