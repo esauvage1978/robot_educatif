@@ -7,6 +7,7 @@ import { guideRobotEnfant8Ans } from './quel-robot-enfant-8-ans';
 import { guideRobotEnfant10Ans } from './quel-robot-enfant-10-ans';
 import { guideRobotEnfant12Ans } from './quel-robot-enfant-12-ans';
 import { guideRobotProgrammable14Ans } from './quel-robot-programmable-14-ans';
+import { guideKitRobotiqueAdulte } from './kit-robotique-adulte-debutant';
 
 /**
  * Articles branchés sur le gabarit « guide d'achat » (GuideArticleLayout).
@@ -21,6 +22,7 @@ export const GUIDE_TEMPLATES: Record<string, GuideTemplate> = {
 	'quel-robot-acheter-enfant-10-ans-guide-achat': guideRobotEnfant10Ans,
 	'quel-robot-acheter-enfant-12-ans-guide-achat': guideRobotEnfant12Ans,
 	'robot-programmable-14-ans-ado': guideRobotProgrammable14Ans,
+	'kit-robotique-adulte-debutant': guideKitRobotiqueAdulte,
 };
 
 export function guideTemplateFor(slug: string | undefined): GuideTemplate | null {

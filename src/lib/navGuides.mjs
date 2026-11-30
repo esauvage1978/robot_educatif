@@ -15,6 +15,7 @@ export const NAV_GUIDES_FR = {
 				{ href: '/quel-robot-acheter-enfant-10-ans-guide-achat/', label: '10 ans', hint: 'Blocs et Python' },
 				{ href: '/quel-robot-acheter-enfant-12-ans-guide-achat/', label: '12 ans', hint: 'Kits à construire' },
 				{ href: '/robot-programmable-14-ans-ado/', label: '14 ans', hint: 'Arduino et Python' },
+				{ href: '/kit-robotique-adulte-debutant/', label: 'Adulte', hint: 'Débutant' },
 			],
 		},
 		{

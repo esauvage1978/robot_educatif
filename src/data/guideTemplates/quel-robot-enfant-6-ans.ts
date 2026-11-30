@@ -9,7 +9,7 @@ export const guideRobotEnfant6Ans: GuideTemplate = {
 	],
 	h1: 'Quel robot choisir pour un enfant de 6 ans ?',
 	lede:
-		"À 6 ans, le meilleur robot est celui que l'enfant peut programmer seul en moins de dix minutes, sans savoir bien lire. C'est l'âge du CP : la lecture démarre à peine, l'envie de « faire tout seul » explose, et la patience reste courte. Voici les critères qui comptent et les trois modèles que nous conseillons.",
+		"À 6 ans, le meilleur robot est celui que l'enfant peut programmer seul en moins de dix minutes, alors qu'il commence tout juste à lire. C'est l'âge du CP : il déchiffre des mots courts, mais pas encore une consigne entière ; l'envie de « faire tout seul » explose, et la patience reste courte. Voici les critères qui comptent et les trois modèles que nous conseillons.",
 	authorRole: 'Rédacteur spécialisé en éducation et numérique pour les enfants',
 	illustration: {
 		src: '/images/illustrations/robot-enfant-6-ans.webp',
@@ -30,9 +30,9 @@ export const guideRobotEnfant6Ans: GuideTemplate = {
 	points: [
 		{
 			icon: 'learn',
-			title: 'Une programmation lisible sans lire',
+			title: 'Une programmation adaptée au début de la lecture',
 			text:
-				"Cartes fléchées, boutons sur le dos du robot, blocs de couleur ou pictogrammes : l'enfant doit comprendre l'interface sans vous demander de lire à sa place. C'est le critère numéro un.",
+				"Cartes fléchées, boutons sur le dos du robot, blocs de couleur ou pictogrammes, avec au plus quelques mots courts (« avance », « tourne ») qu'il s'amuse à déchiffrer : l'enfant doit comprendre l'interface sans vous demander de lire à sa place. C'est le critère numéro un.",
 		},
 		{
 			icon: 'screen',
@@ -155,10 +155,10 @@ export const guideRobotEnfant6Ans: GuideTemplate = {
 			image: '/images/blog-thumbnails/quel-robot-acheter-enfant-8-ans-guide-achat.webp',
 		},
 		{
-			title: 'Robots éducatifs sans écran',
-			href: '/robot-educatif-sans-ecran-guide/',
-			text: 'Comment apprendre la logique de la programmation sans tablette.',
-			image: '/images/blog-thumbnails/robot-educatif-sans-ecran-guide.webp',
+			title: 'Quel robot pour un enfant de 7 ans ?',
+			href: '/quel-robot-acheter-enfant-7-ans-guide-achat/',
+			text: 'Quand il lit seul : les premiers blocs à l’écran, ou un robot à monter à deux.',
+			image: '/images/blog-thumbnails/quel-robot-acheter-enfant-7-ans-guide-achat.webp',
 		},
 	],
 };
