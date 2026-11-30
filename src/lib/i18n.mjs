@@ -498,7 +498,7 @@ const EN_RATTACHEES = [
 	{ fr: '/python-listes-et-chaines/', en: '/en/python-lists-and-strings/' },
 	{ fr: '/robot-educatif-sans-ecran-guide/', en: '/en/screen-free-educational-robots/' },
 	{ fr: '/python-inter-venv-pip/', en: '/en/python-intermediate-venv-pip/' },
-	{ fr: '/robot-enfant-6-ans/', en: '/en/educational-robot-age-6/' },
+	{ fr: '/quel-robot-acheter-enfant-6-ans-guide-achat/', en: '/en/educational-robot-age-6/' },
 	{ fr: '/python-variables-affichage/', en: '/en/python-variables-and-print/' },
 	{ fr: '/robot-moins-de-50-euros/', en: '/en/educational-robot-under-50/' },
 	{ fr: '/robot-pedagogique-ecole/', en: '/en/robots-for-school/' },

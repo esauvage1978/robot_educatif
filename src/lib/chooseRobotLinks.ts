@@ -7,7 +7,7 @@ export type AgeGuide = 5 | 6 | 8 | 10 | 12;
 
 export const AGE_GUIDES: Record<AgeGuide, { href: string; label: string }> = {
 	5: { href: '/quel-robot-acheter-enfant-5-ans-guide-achat/', label: 'Robot pour un enfant de 5 ans' },
-	6: { href: '/robot-enfant-6-ans/', label: 'Robot pour un enfant de 6 ans' },
+	6: { href: '/quel-robot-acheter-enfant-6-ans-guide-achat/', label: 'Robot pour un enfant de 6 ans' },
 	8: { href: '/quel-robot-acheter-enfant-8-ans-guide-achat/', label: 'Robot pour un enfant de 8 ans' },
 	10: { href: '/quel-robot-acheter-enfant-10-ans-guide-achat/', label: 'Robot pour un enfant de 10 ans' },
 	12: { href: '/quel-robot-acheter-enfant-12-ans-guide-achat/', label: 'Robot pour un ado de 12 ans' },

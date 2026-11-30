@@ -6,6 +6,15 @@ Version intégrale des pages listées (Markdown, sans menus) : https://robot-edu
 ## Documentation
 - [Sitemap](https://robot-educatif.info/sitemap-index.xml): index complet du site
 
+## Guides par âge (FR)
+
+- [Quel robot choisir pour un enfant de 4 ans ?](https://robot-educatif.info/robot-enfant-4-ans/): robots de sol sans écran, consignes très courtes.
+- [Quel robot choisir pour un enfant de 5 ans ?](https://robot-educatif.info/quel-robot-acheter-enfant-5-ans-guide-achat/): enfant non lecteur, robots à flèches et pictogrammes (Botley 2.0, Code & Go).
+- [Quel robot choisir pour un enfant de 6 ans ?](https://robot-educatif.info/quel-robot-acheter-enfant-6-ans-guide-achat/): début de la lecture (CP), cartes fléchées et mots courts, premiers blocs (Botley 2.0, Codey Rocky, Code & Go).
+- [Quel robot choisir pour un enfant de 7 ans ?](https://robot-educatif.info/quel-robot-acheter-enfant-7-ans-guide-achat/): enfant lecteur (CE1), passage aux blocs type Scratch ou robot à monter (Codey Rocky, mBot).
+- [Quel robot choisir pour un enfant de 8 ans ?](https://robot-educatif.info/quel-robot-acheter-enfant-8-ans-guide-achat/): Scratch, capteurs et premier montage.
+- [Quel kit robotique pour un adulte débutant ?](https://robot-educatif.info/kit-robotique-adulte-debutant/): adulte qui débute en robotique ou en programmation, kits Arduino, ESP32 et Raspberry Pi sans soudure.
+
 ## Pages stratégiques
 
 - [Robot programmable enfant : guides d&#39;achat, mBlock et tutos 2026](https://robot-educatif.info/): Quel robot programmable offrir à un enfant ? Guides par âge (5, 8, 10, 12 ans), mBlock 5 en ligne ou à télécharger, mBot, Arduino et programmation pour la

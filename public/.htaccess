@@ -90,6 +90,7 @@
 	RewriteRule ^domotique/volet-roulant-sans-neutral/?$ /domotique/projets/volet-roulant-connecte/ [R=301,L,NC]
 	RewriteRule ^python-listes-et-boucles-for/?$ /python-boucles-for-while/ [R=301,L,NC]
 	RewriteRule ^meilleur-robot-educatif-6-ans/?$ /quel-robot-acheter-enfant-6-ans-guide-achat/ [R=301,L,NC]
+	RewriteRule ^robot-enfant-6-ans/?$ /quel-robot-acheter-enfant-6-ans-guide-achat/ [R=301,L,NC]
 	RewriteRule ^en/robot-for-8-year-old/?$ /en/best-robot-for-an-8-year-old/ [R=301,L,NC]
 	RewriteRule ^en/robot-for-10-year-old/?$ /en/best-robot-for-a-10-year-old/ [R=301,L,NC]
 	RewriteRule ^en/robot-for-12-year-old/?$ /en/best-robot-for-a-12-year-old/ [R=301,L,NC]

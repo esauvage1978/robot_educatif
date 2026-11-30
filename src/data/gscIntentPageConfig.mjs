@@ -71,6 +71,49 @@ export const GSC_INTENT_KEYS = {
 		],
 		conclusion: { id: 'mbot', badge: 'Notre recommandation 8 ans' },
 	},
+	'guide-6': {
+		locale: 'fr',
+		market: 'fr',
+		pick: [
+			{ id: 'botley-2', badge: 'Meilleur sans écran' },
+			{ id: 'codey-rocky', badge: "Pour aller jusqu'à Scratch" },
+		],
+		table: [
+			{ id: 'botley-2', badge: 'Meilleur sans écran' },
+			{ id: 'codey-rocky', badge: "Pour aller jusqu'à Scratch" },
+			{ id: 'code-and-go-souris', badge: 'Petit budget' },
+		],
+		conclusion: { id: 'botley-2', badge: 'Notre choix 6 ans' },
+	},
+	'guide-7': {
+		locale: 'fr',
+		market: 'fr',
+		pick: [
+			{ id: 'botley-2', badge: 'Meilleur sans écran' },
+			{ id: 'codey-rocky', badge: 'Meilleur premier robot Scratch' },
+		],
+		table: [
+			{ id: 'botley-2', badge: 'Sans écran' },
+			{ id: 'code-and-go-souris', badge: 'Petit budget' },
+			{ id: 'codey-rocky', badge: 'Scratch' },
+			{ id: 'mbot', badge: 'À construire, à deux' },
+		],
+		conclusion: { id: 'codey-rocky', badge: 'Si prêt pour les blocs' },
+	},
+	'guide-14': {
+		locale: 'fr',
+		market: 'fr',
+		pick: [
+			{ id: 'elegoo-robot-car', badge: 'Meilleur choix Arduino' },
+			{ id: 'raspberry-pi-5-8gb', badge: 'Projets avancés' },
+		],
+		table: [
+			{ id: 'elegoo-robot-car', badge: 'Arduino' },
+			{ id: 'raspberry-pi-5-8gb', badge: 'Linux' },
+			{ id: 'cyberpi', badge: 'Python accessible' },
+		],
+		conclusion: { id: 'elegoo-robot-car', badge: 'Si les moteurs attirent' },
+	},
 	'hub-best-robot': {
 		locale: 'fr',
 		market: 'fr',
@@ -159,6 +202,9 @@ export const GSC_INTENT_PATHS = {
 	'/it/robot-programmabile-8-anni/': 'guide-8',
 	'/es/robot-programable-8-anos/': 'guide-8',
 	'/en/best-robot-for-an-8-year-old/': 'guide-8',
+	'/quel-robot-acheter-enfant-6-ans-guide-achat/': 'guide-6',
+	'/quel-robot-acheter-enfant-7-ans-guide-achat/': 'guide-7',
+	'/robot-programmable-14-ans-ado/': 'guide-14',
 	'/meilleur-robot-programmable-enfant-2026/': 'hub-best-robot',
 	'/de/bester-programmierbarer-roboter-fuer-kinder/': 'hub-best-robot',
 	'/it/miglior-robot-programmabile-per-bambini/': 'hub-best-robot',

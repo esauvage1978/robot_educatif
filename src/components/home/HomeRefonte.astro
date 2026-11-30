@@ -121,7 +121,7 @@ const href = (h: string) => (isHash(h) ? h : withBase(h));
 			{t.ages.items.map((a, i) => (
 				<li>
 					<a class="ra__card" href={withBase(a.href)}>
-						<EdImg base={AGE_IMG[i]} alt="" label={t.ill} />
+						<EdImg base={a.img ? `/images/editorial/re-${a.img}` : AGE_IMG[i]} alt="" label={t.ill} />
 						<div class="ra__body">
 							<span class="ra__age">{a.age}</span>
 							<h3>{a.title}</h3>
