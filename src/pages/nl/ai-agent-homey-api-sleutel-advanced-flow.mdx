@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 lang: nl
 title: "Een AI-agent maakt mijn Homey Advanced Flows met een API-sleutel"
-description: "Praktijkervaring: een API-sleutel van de Homey Pro mini voor een Grok AI-agent, die met één zin een Advanced Flow maakt en het huis bedient met spraak of een prompt."
+description: "Praktijkervaring: een API-sleutel van de Homey Pro voor een Grok AI-agent, die met één zin een Advanced Flow maakt en het huis bedient met spraak of een prompt."
 updated: "25 november 2026"
 heroImage: "/images/domotique/homey-agent-ia/conversation-agent-ia-homey.webp"
 ---
@@ -20,7 +20,7 @@ export const Shot = ({src, alt, caption, w, h, max}) => (
 
 *Thuis getest op 25 november 2026.*
 
-Vanavond heb ik de Flow-editor niet geopend. Ik schreef één zin aan een AI-agent (in het Frans): "kun je een advanced flow maken die het buitenstopcontact om 18 uur aanzet en om 21 uur uitzet?" Een minuut later stond de Advanced Flow, ingeschakeld, op mijn **Homey Pro mini**. Zo is het gekoppeld, dit heb ik daarna gecontroleerd, en daarom blijf ik voorzichtig.
+Vanavond heb ik de Flow-editor niet geopend. Ik schreef één zin aan een AI-agent (in het Frans): "kun je een advanced flow maken die het buitenstopcontact om 18 uur aanzet en om 21 uur uitzet?" Een minuut later stond de Advanced Flow, ingeschakeld, op mijn **Homey Pro**. Zo is het gekoppeld, dit heb ik daarna gecontroleerd, en daarom blijf ik voorzichtig.
 
 ## Wat ik deed, in het kort
 
@@ -38,7 +38,7 @@ Dezelfde agent bedient ook de apparaten in huis: op mijn Homey zijn dat de apps 
 
 Homey Pro biedt een **Web API**: de Homey-app, Alexa en Google Assistant gebruiken die om apparaten te bedienen en Flows te starten. Een **API-sleutel** is een toegangstoken dat u zelf op uw Homey aanmaakt, zodat een extern hulpmiddel die API kan aanroepen.
 
-Volgens de documentatie van Athom maakt u API-sleutels aan op recente Homey Pro-modellen (ook de Homey Pro mini); bij het aanmaken **kiest u de rechten**, de sleutel wordt **maar één keer getoond** en is **altijd in te trekken**. Eén detail telt: op het officiële forum legt een ontwikkelaar van Athom uit dat OAuth-clients van de Web API bepaalde gevoelige rechten niet krijgen, zoals Flows of Advanced Flows aanmaken, en verwijst naar API-sleutels die u op uw eigen Homey aanmaakt. Daarmee zijn ze het juiste middel voor een agent die automatiseringen moet **aanmaken**.
+Volgens de documentatie van Athom maakt u API-sleutels aan op recente Homey Pro-modellen (modellen 2023 en 2026, en ook de Homey Pro mini); bij het aanmaken **kiest u de rechten**, de sleutel wordt **maar één keer getoond** en is **altijd in te trekken**. Eén detail telt: op het officiële forum legt een ontwikkelaar van Athom uit dat OAuth-clients van de Web API bepaalde gevoelige rechten niet krijgen, zoals Flows of Advanced Flows aanmaken, en verwijst naar API-sleutels die u op uw eigen Homey aanmaakt. Daarmee zijn ze het juiste middel voor een agent die automatiseringen moet **aanmaken**.
 
 ## De sleutel aanmaken en de rechten kiezen
 
@@ -112,17 +112,17 @@ Ik koos om praktische redenen voor een API-sleutel met een Grok-agent: ik gebrui
 
 ## Het materiaal
 
-Alles draait op een Homey Pro mini; het [uitpakken en installeren](/en/smart-home/homey-pro-mini-unboxing-setup/) staat in een artikel in het Engels. Twijfelt u tussen centrales: [Home Assistant, Jeedom of Homey](/en/smart-home/home-assistant-jeedom-homey-which-hub/) (in het Engels).
+Alles draait op een Homey Pro (model 2026); het [uitpakken en installeren](/en/smart-home/homey-pro-unboxing-setup/) staat in een artikel in het Engels. Twijfelt u tussen centrales: [Home Assistant, Jeedom of Homey](/en/smart-home/home-assistant-jeedom-homey-which-hub/) (in het Engels).
 
 <ProductBox
-  productId="homey-pro-mini-agent"
-  name="Homey Pro mini"
-  asin="B0G1ZKHX1W"
-  image="/images/domotique/homey/homey-pro-mini-boitier-dessus.webp"
-  description="De compacte domoticacentrale van Athom uit deze test: Zigbee, Matter en Thread, lokale API-sleutels."
+  productId="homey-pro-2026-agent"
+  name="Homey Pro (2026)"
+  asin="B0G1ZJHG9Y"
+  image="/images/models/homey-pro-2026.webp"
+  description="De domoticacentrale van Athom uit deze test: Z-Wave Plus, Zigbee, Matter, Thread, wifi, BLE, 433 MHz en infrarood, API-sleutels op de centrale."
   pros={['API-sleutels op de centrale, in te trekken', 'Flows draaien lokaal', 'Visuele Advanced Flows']}
-  cons={["API-sleutels alleen op recente Homey Pro", "De sleutel opent het huis: veilig bewaren"]}
-  officialUrl="https://homey.app/nl-nl/homey-pro-mini/"
+  cons={["Geen RJ45-aansluiting: Ethernet-adapter apart verkrijgbaar", "De sleutel opent het huis: veilig bewaren"]}
+  officialUrl="https://homey.app/nl-nl/homey-pro/"
 />
 
 Voor gebruik zoals het mijne volstaat een weerbestendig Zigbee-buitenstopcontact. Dit is een voorbeeld op Amazon (Zigbee 3.0, IP44, verbruiksmeting); ik heb het niet getest. Controleer de compatibiliteit in de Homey App Store voordat u koopt.
@@ -156,12 +156,12 @@ Volgens een ontwikkelaar van Athom op het officiële forum zijn API-sleutels all
 - [Create and use API Keys on Homey Pro](https://support.homey.app/hc/en-us/articles/8178797067292-Create-and-use-API-Keys-on-Homey-Pro) (Homey-hulp, Engels)
 - [Documentatie van de Homey Web API](https://api.developer.homey.app/) (Athom, Engels)
 - [Web API client scopes](https://community.homey.app/t/web-api-client-scopes/146746) (officieel Homey-forum, antwoord van Athom)
-- [Homey Pro mini: lokale API-sleutels en lokale verwerking](https://homey.app/nl-nl/homey-pro-mini/) (Athom)
+- [Homey Pro: officiële pagina en lokale verwerking](https://homey.app/nl-nl/homey-pro/) (Athom)
 - [How to connect Homey to ChatGPT](https://support.homey.app/hc/en-us/articles/27950286160540-How-to-connect-Homey-to-ChatGPT) en [How to connect Homey to Claude](https://support.homey.app/hc/en-us/articles/27951048410652-How-to-connect-Homey-to-Claude) (Homey-hulp)
 
 **Lees ook**
 
 - [Slimme garagedeur: NodOn-relais en Homey Pro](/nl/garage-deur-nodon-homey/)
-- [Homey Pro mini: uitpakken en installeren](/en/smart-home/homey-pro-mini-unboxing-setup/) (in het Engels)
+- [Homey Pro: uitpakken en installeren](/en/smart-home/homey-pro-unboxing-setup/) (in het Engels)
 
 Terug naar de [Nederlandse startpagina](/nl/).

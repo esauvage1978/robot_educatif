@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/EnPost.astro
 title: "An AI agent builds my Homey Advanced Flows with an API key"
-description: "Hands-on: a Homey Pro mini API key given to a Grok AI agent, which creates an Advanced Flow from one sentence and controls the home by voice or by typed prompt."
+description: "Hands-on: a Homey Pro API key given to a Grok AI agent, which creates an Advanced Flow from one sentence and controls the home by voice or by typed prompt."
 updated: "25 November 2026"
 heroImage: "/images/domotique/homey-agent-ia/conversation-agent-ia-homey.webp"
 ---
@@ -17,7 +17,7 @@ export const Shot = ({src, alt, caption, w, h, max}) => (
 
 *Tested at home on 25 November 2026.*
 
-Tonight I did not open the Flow editor. I wrote one sentence to an AI agent: "can you create an advanced flow that turns the outdoor plug on at 6pm and off at 9pm" (I wrote it in French). A minute later the Advanced Flow existed, enabled, on my **Homey Pro mini**. Here is how it is wired, what I checked afterwards, and why I stay careful.
+Tonight I did not open the Flow editor. I wrote one sentence to an AI agent: "can you create an advanced flow that turns the outdoor plug on at 6pm and off at 9pm" (I wrote it in French). A minute later the Advanced Flow existed, enabled, on my **Homey Pro**. Here is how it is wired, what I checked afterwards, and why I stay careful.
 
 ## What I did, in short
 
@@ -35,7 +35,7 @@ The same agent also controls the devices in the house: on my Homey, these are th
 
 Homey Pro exposes a **Web API**: the Homey app, Alexa and Google Assistant use it to control devices and start Flows. An **API key** is an access token you create yourself on your Homey so an outside tool can call that API.
 
-According to Athom's documentation, API keys are created on recent Homey Pro models (including Homey Pro mini); when you create one, **you choose its permissions**, it is **shown only once**, and it can be **revoked at any time**. One detail matters here: on the official forum, an Athom developer explains that OAuth Web API clients cannot get certain sensitive rights, such as creating Flows or Advanced Flows, and points to API keys created on your own Homey instead. That makes them the right tool for an agent that has to **create** automations.
+According to Athom's documentation, API keys are created on recent Homey Pro models (2023 and 2026 models, and also Homey Pro mini); when you create one, **you choose its permissions**, it is **shown only once**, and it can be **revoked at any time**. One detail matters here: on the official forum, an Athom developer explains that OAuth Web API clients cannot get certain sensitive rights, such as creating Flows or Advanced Flows, and points to API keys created on your own Homey instead. That makes them the right tool for an agent that has to **create** automations.
 
 ## Creating the key and choosing its rights
 
@@ -109,7 +109,7 @@ I chose an API key with a Grok agent for a practical reason: I already use this 
 
 ## The hardware
 
-Everything runs on a Homey Pro mini, which I [unboxed and set up here](/en/smart-home/homey-pro-mini-unboxing-setup/). To choose between hubs, see [Home Assistant, Jeedom or Homey](/en/smart-home/home-assistant-jeedom-homey-which-hub/). Availability of the Homey Pro mini varies by country: see the [official Homey Pro mini page](https://homey.app/en-gb/homey-pro-mini/). For a schedule like mine, any weatherproof outdoor smart plug supported by your Homey will do; check the Homey App Store before buying.
+Everything runs on a Homey Pro (2026 model), which I [unboxed and set up here](/en/smart-home/homey-pro-unboxing-setup/). To choose between hubs, see [Home Assistant, Jeedom or Homey](/en/smart-home/home-assistant-jeedom-homey-which-hub/). Availability of the Homey Pro varies by country: see the [official Homey Pro page](https://homey.app/en-gb/homey-pro/). For a schedule like mine, any weatherproof outdoor smart plug supported by your Homey will do; check the Homey App Store before buying.
 
 ## Frequently asked questions
 
@@ -130,13 +130,12 @@ According to an Athom developer on the official forum, API keys are only availab
 - [Create and use API Keys on Homey Pro](https://support.homey.app/hc/en-us/articles/8178797067292-Create-and-use-API-Keys-on-Homey-Pro) (Homey help)
 - [Homey Web API documentation](https://api.developer.homey.app/) (Athom)
 - [Web API client scopes](https://community.homey.app/t/web-api-client-scopes/146746) (official Homey forum, Athom reply)
-- [Homey Pro mini: local API keys and local processing](https://homey.app/en-gb/homey-pro-mini/) (Athom)
+- [Homey Pro: official page and local processing](https://homey.app/en-gb/homey-pro/) (Athom)
 - [How to connect Homey to ChatGPT](https://support.homey.app/hc/en-us/articles/27950286160540-How-to-connect-Homey-to-ChatGPT) and [How to connect Homey to Claude](https://support.homey.app/hc/en-us/articles/27951048410652-How-to-connect-Homey-to-Claude) (Homey help)
 
 **Further reading**
 
-- [Homey Pro mini review: unboxing and setup](/en/smart-home/homey-pro-mini-unboxing-setup/)
-- [Connected garage door: NodOn relay and Homey Pro](/en/smart-home/garage-door-nodon-relay-homey/)
 - [Homey Pro review: unboxing and setup](/en/smart-home/homey-pro-unboxing-setup/)
+- [Connected garage door: NodOn relay and Homey Pro](/en/smart-home/garage-door-nodon-relay-homey/)
 
 Section hub: [smart home](/en/smart-home/).

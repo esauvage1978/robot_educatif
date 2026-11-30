@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/EsPost.astro
 title: "Un agente de IA crea mis Advanced Flows de Homey con una clave API"
-description: "Experiencia práctica: una clave API de Homey Pro mini confiada a un agente de IA Grok, que crea un Advanced Flow con una frase y controla la casa por voz o con un prompt."
+description: "Experiencia práctica: una clave API de Homey Pro confiada a un agente de IA Grok, que crea un Advanced Flow con una frase y controla la casa por voz o con un prompt."
 updated: "25 de noviembre de 2026"
 heroImage: "/images/domotique/homey-agent-ia/conversation-agent-ia-homey.webp"
 ---
@@ -19,7 +19,7 @@ export const Shot = ({src, alt, caption, w, h, max}) => (
 
 *Probado en casa el 25 de noviembre de 2026.*
 
-Esta noche no abrí el editor de Flows. Escribí una frase a un agente de IA (en francés): «¿puedes crearme un advanced flow que encienda el enchufe exterior a las 18 h y lo apague a las 21 h?». Un minuto después, el Advanced Flow ya existía, activado, en mi **Homey Pro mini**. Así está conectado, esto es lo que comprobé después y por eso sigo siendo prudente.
+Esta noche no abrí el editor de Flows. Escribí una frase a un agente de IA (en francés): «¿puedes crearme un advanced flow que encienda el enchufe exterior a las 18 h y lo apague a las 21 h?». Un minuto después, el Advanced Flow ya existía, activado, en mi **Homey Pro**. Así está conectado, esto es lo que comprobé después y por eso sigo siendo prudente.
 
 ## Lo que hice, en resumen
 
@@ -37,7 +37,7 @@ El mismo agente controla también los aparatos de la casa: en mi Homey son las a
 
 Homey Pro ofrece una **Web API**: la usan la app Homey, Alexa y Google Assistant para controlar los aparatos y lanzar Flows. Una **clave API** es un token de acceso que creas tú mismo en tu Homey para que una herramienta externa pueda llamar a esa API.
 
-Según la documentación de Athom, las claves API se crean en los modelos recientes de Homey Pro (incluido Homey Pro mini); al crearla **eliges sus permisos**, la clave **solo se muestra una vez** y se puede **revocar en cualquier momento**. Un detalle importa: en el foro oficial, un desarrollador de Athom explica que los clientes OAuth de la Web API no obtienen ciertos derechos sensibles, como crear Flows o Advanced Flows, y remite a las claves API creadas en tu propio Homey. Es, por tanto, la herramienta adecuada para un agente que tiene que **crear** automatizaciones.
+Según la documentación de Athom, las claves API se crean en los modelos recientes de Homey Pro (modelos 2023 y 2026, y también Homey Pro mini); al crearla **eliges sus permisos**, la clave **solo se muestra una vez** y se puede **revocar en cualquier momento**. Un detalle importa: en el foro oficial, un desarrollador de Athom explica que los clientes OAuth de la Web API no obtienen ciertos derechos sensibles, como crear Flows o Advanced Flows, y remite a las claves API creadas en tu propio Homey. Es, por tanto, la herramienta adecuada para un agente que tiene que **crear** automatizaciones.
 
 ## Crear la clave y elegir sus derechos
 
@@ -111,17 +111,17 @@ Elegí una clave API con un agente Grok por un motivo práctico: ya uso este age
 
 ## El material
 
-Todo funciona en un Homey Pro mini, que [desembalé e instalé aquí](/es/domotica/test-homey-pro-mini-unboxing-instalacion/). Para elegir entre varias centrales: [Home Assistant, Jeedom u Homey](/es/domotica/home-assistant-jeedom-homey-que-sistema/).
+Todo funciona en un Homey Pro (modelo 2026), que [desembalé e instalé aquí](/es/domotica/test-homey-pro-unboxing-instalacion/). Para elegir entre varias centrales: [Home Assistant, Jeedom u Homey](/es/domotica/home-assistant-jeedom-homey-que-sistema/).
 
 <ProductBox
-  productId="homey-pro-mini-agent"
-  name="Homey Pro mini"
-  asin="B0G1ZKHX1W"
-  image="/images/domotique/homey/homey-pro-mini-boitier-dessus.webp"
-  description="La centralita domótica compacta de Athom usada en esta prueba: Zigbee, Matter y Thread, claves API locales."
+  productId="homey-pro-2026-agent"
+  name="Homey Pro (2026)"
+  asin="B0G1ZJHG9Y"
+  image="/images/models/homey-pro-2026.webp"
+  description="La centralita domótica de Athom usada en esta prueba: Z-Wave Plus, Zigbee, Matter, Thread, Wi-Fi, BLE, 433 MHz e infrarrojos, claves API creadas en la centralita."
   pros={['Claves API creadas en la centralita, revocables', 'Flows ejecutados en local', 'Advanced Flows visuales']}
-  cons={["Claves API solo en los Homey Pro recientes", "La clave abre la casa: guárdala en lugar seguro"]}
-  officialUrl="https://homey.app/es-es/homey-pro-mini/"
+  cons={["Sin toma RJ45: adaptador Ethernet vendido aparte", "La clave abre la casa: guárdala en lugar seguro"]}
+  officialUrl="https://homey.app/es-es/homey-pro/"
 />
 
 Para un uso como el mío basta un enchufe exterior Zigbee resistente a la intemperie. Este es un ejemplo disponible en Amazon (Zigbee 3.0, IP44, medición de consumo); no lo he probado. Comprueba la compatibilidad en la App Store de Homey y el tipo de enchufe de tu país antes de comprar.
@@ -155,13 +155,12 @@ Según un desarrollador de Athom en el foro oficial, las claves API solo están 
 - [Create and use API Keys on Homey Pro](https://support.homey.app/hc/en-us/articles/8178797067292-Create-and-use-API-Keys-on-Homey-Pro) (ayuda de Homey, en inglés)
 - [Documentación de la Homey Web API](https://api.developer.homey.app/) (Athom, en inglés)
 - [Web API client scopes](https://community.homey.app/t/web-api-client-scopes/146746) (foro oficial de Homey, respuesta de Athom)
-- [Homey Pro mini: claves API locales y procesamiento local](https://homey.app/es-es/homey-pro-mini/) (Athom)
+- [Homey Pro: página oficial y procesamiento local](https://homey.app/es-es/homey-pro/) (Athom)
 - [How to connect Homey to ChatGPT](https://support.homey.app/hc/en-us/articles/27950286160540-How-to-connect-Homey-to-ChatGPT) y [How to connect Homey to Claude](https://support.homey.app/hc/en-us/articles/27951048410652-How-to-connect-Homey-to-Claude) (ayuda de Homey)
 
 **Lee también**
 
-- [Homey Pro mini: unboxing e instalación](/es/domotica/test-homey-pro-mini-unboxing-instalacion/)
+- [Prueba del Homey Pro: unboxing e instalación](/es/domotica/test-homey-pro-unboxing-instalacion/)
 - [Puerta de garaje conectada: relé NodOn y Homey Pro](/es/domotica/puerta-garaje-rele-nodon-homey/)
-- [Homey Pro: unboxing e instalación](/es/domotica/test-homey-pro-unboxing-instalacion/)
 
 Sección: [domótica](/es/domotica/).
