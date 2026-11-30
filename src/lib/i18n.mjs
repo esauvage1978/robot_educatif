@@ -354,6 +354,16 @@ const EN_RATTACHEES = [
 		es: '/es/domotica/test-gmktec-m6-ultra-servidor-domotica-home-assistant/',
 		nl: '/nl/gmktec-m6-ultra-home-assistant-server/',
 	},
+	{
+		fr: '/domotique/test-heatzy-pilote-pro-fil-pilote-homey/',
+		en: '/en/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/',
+		uk: '/uk/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/',
+		ca: '/ca/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/',
+		de: '/de/smart-home/heatzy-pilote-pro-test-steuerdraht-homey/',
+		it: '/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/',
+		es: '/es/domotica/prueba-heatzy-pilote-pro-hilo-piloto-homey/',
+		nl: '/nl/heatzy-pilote-pro-test-stuurdraad-homey/',
+	},
 	{ fr: '/partenariat/', en: '/about/' },
 	{ fr: '/categorie/', en: '/en/buying-guides/' },
 	{ fr: '/categorie/cadeaux/', en: '/en/robotics-gift-ideas-by-age/' },
@@ -619,6 +629,7 @@ export const EN_PAGES = [
 	{ href: '/en/smart-home/ai-agent-homey-api-key-advanced-flow/', fr: '/domotique/agent-ia-homey-cle-api-advanced-flow/', title: 'An AI agent builds my Homey Advanced Flows with an API key' },
 
 	{ href: '/en/smart-home/gmktec-m6-ultra-home-assistant-server/', fr: '/domotique/test-gmktec-m6-ultra-serveur-domotique-home-assistant/', title: 'GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant' },
+	{ href: '/en/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/', fr: '/domotique/test-heatzy-pilote-pro-fil-pilote-homey/', title: 'Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro' },
 
 ];
 // Pages /de/ publiées (cartes accueil, menu latéral).
@@ -707,6 +718,7 @@ export const DE_PAGES = [
 	{ href: '/de/smart-home/electrohobby-esp32-kit-auspacken/', fr: '/domotique/unboxing-kit-electrohobby-esp32/', title: 'ElectroHobby.es-Kit ausgepackt: 2 ESP32-DevKit und Sensoren (Geschenk der Marke)' },
 	{ href: '/de/smart-home/ki-agent-homey-api-schluessel-advanced-flow/', fr: '/domotique/agent-ia-homey-cle-api-advanced-flow/', title: 'Ein KI-Agent erstellt meine Homey Advanced Flows per API-Schlüssel' },
 	{ href: '/de/smart-home/gmktec-m6-ultra-home-assistant-server/', fr: '/domotique/test-gmktec-m6-ultra-serveur-domotique-home-assistant/', title: 'GMKtec M6 Ultra als Smart-Home-Server: Home Assistant, Homey und lokaler Sprachassistent' },
+	{ href: '/de/smart-home/heatzy-pilote-pro-test-steuerdraht-homey/', fr: '/domotique/test-heatzy-pilote-pro-fil-pilote-homey/', title: 'Heatzy Pilote Pro im Test: Montage am Steuerdraht und Steuerung mit Homey Pro' },
 
 ];
 // Pages /it/ publiées.
@@ -795,6 +807,7 @@ export const IT_PAGES = [
 	{ href: '/it/domotica/unboxing-kit-electrohobby-esp32/', fr: '/domotique/unboxing-kit-electrohobby-esp32/', title: 'Unboxing del kit ElectroHobby.es: 2 ESP32 DevKit e sensori (prodotto offerto)' },
 	{ href: '/it/domotica/agente-ia-homey-chiave-api-advanced-flow/', fr: '/domotique/agent-ia-homey-cle-api-advanced-flow/', title: 'Un agente IA crea i miei Advanced Flow Homey con una chiave API' },
 	{ href: '/it/domotica/test-gmktec-m6-ultra-server-domotica-home-assistant/', fr: '/domotique/test-gmktec-m6-ultra-serveur-domotique-home-assistant/', title: 'GMKtec M6 Ultra come server di domotica: Home Assistant, Homey e assistente vocale locale' },
+	{ href: '/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/', fr: '/domotique/test-heatzy-pilote-pro-fil-pilote-homey/', title: 'Prova del Heatzy Pilote Pro: installazione su filo pilota e controllo con Homey Pro' },
 
 ];
 // Pages /es/ publiées.
@@ -850,6 +863,7 @@ export const ES_PAGES = [
 	{ href: '/es/domotica/agente-ia-homey-clave-api-advanced-flow/', fr: '/domotique/agent-ia-homey-cle-api-advanced-flow/', title: 'Un agente de IA crea mis Advanced Flows de Homey con una clave API' },
 
 	{ href: '/es/domotica/test-gmktec-m6-ultra-servidor-domotica-home-assistant/', fr: '/domotique/test-gmktec-m6-ultra-serveur-domotique-home-assistant/', title: 'GMKtec M6 Ultra como servidor de domótica: Home Assistant, Homey y asistente de voz local' },
+	{ href: '/es/domotica/prueba-heatzy-pilote-pro-hilo-piloto-homey/', fr: '/domotique/test-heatzy-pilote-pro-fil-pilote-homey/', title: 'Prueba del Heatzy Pilote Pro: instalación con hilo piloto y control con Homey Pro' },
 
 ];
 

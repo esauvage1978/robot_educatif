@@ -1,0 +1,157 @@
+---
+layout: ../../../layouts/GuideMdxPage.astro
+title: "Prova del Heatzy Pilote Pro: installazione su filo pilota e controllo con Homey Pro"
+description: "Prova sul campo di tre termostati Heatzy Pilote Pro su radiatori Blyss a filo pilota: installazione semplice con morsetti Wago, abbinamento Wi-Fi, app Heatzy, integrazione con Homey Pro e un Advanced Flow creato dall’IA di Homey."
+pubDate: "2026-11-30"
+updatedDate: "2026-11-30"
+guide: "test-heatzy-pilote-pro-fil-pilote-homey"
+market: "it"
+lang: "it"
+homeHref: "/it/"
+minutesRead: 8
+heroImage: "/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-hero-1200.webp"
+---
+export const Photo = ({src, alt, caption, w, h, max}) => (
+  <figure style={{margin: '1.5rem auto', maxWidth: max || '520px'}}>
+    <img src={src} alt={alt} loading="lazy" decoding="async" width={w} height={h} style={{width: '100%', height: 'auto', borderRadius: '10px', border: '1px solid #e3e6ea'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>{caption}</figcaption>
+  </figure>
+);
+
+export const Pair = ({children}) => (
+  <div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1rem', margin: '1.5rem 0', alignItems: 'start'}}>{children}</div>
+);
+
+*Disponibile anche in [francese](/domotique/test-heatzy-pilote-pro-fil-pilote-homey/).*
+
+*Provato a casa il 30 novembre 2026. I tre moduli mi sono stati forniti da Heatzy.*
+
+## Cosa ho installato
+
+Heatzy mi ha inviato **tre Heatzy Pilote Pro**. Li ho installati lo stesso giorno su tre radiatori elettrici **Blyss** a filo pilota: la camera dei genitori, la camera di Gabin e una terza stanza. Poi li ho aggiunti al mio **Homey Pro**, che gestisce già il resto della casa.
+
+Il Pilote Pro si inserisce tra l'alimentazione e il radiatore. Dà i suoi comandi tramite il **filo pilota** (*fil pilote*), il filo nero che permette di comandare un radiatore elettrico senza toccarne l'elettronica. Heatzy lo descrive come uno standard in Francia: i radiatori venduti altrove spesso non lo hanno. Secondo Heatzy il modulo aggiunge una sonda di temperatura, uno schermo touch e il rilevamento di presenza: si imposta una vera temperatura in gradi, non solo le modalità Comfort, Eco o Antigelo.
+
+## Unboxing: un modulo già cablato
+
+Heatzy indica nella scatola il modulo, due viti per il fissaggio a muro, un biadesivo e un manuale. Il cavo arriva già collegato al modulo, e il filo pilota porta un'etichetta "Pilot wire Black": impossibile sbagliare filo.
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-module-cable.webp" alt="Heatzy Pilote Pro appena estratto dalla scatola con il cavo bianco arrotolato e l’etichetta Pilot wire Black sul filo nero" caption="Il modulo e il suo cavo, filo pilota etichettato. Foto: Emmanuel Sauvage" w={900} h={1200} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-visserie.webp" alt="Sacchetto di viti e tasselli fornito con il Heatzy Pilote Pro" caption="Le viti fornite per fissare il modulo al muro. Foto: Emmanuel Sauvage" w={900} h={1200} />
+</Pair>
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-notice.webp" alt="Manuale cartaceo del Heatzy Pilote Pro in francese: Contrôlez votre chauffage à distance" caption="Il manuale (in francese): «Controllate il riscaldamento a distanza». Foto: Emmanuel Sauvage" w={1200} h={900} max="620px" />
+
+## L'installazione, radiatore per radiatore
+
+L'installazione è stata **semplice e rapida, senza competenze particolari**. Per ogni radiatore ho seguito gli stessi passaggi:
+
+1. **Staccare la corrente** dall'interruttore del circuito dei radiatori.
+2. **Staccare il radiatore** dal supporto a muro per raggiungere la scatola da incasso.
+3. **Sostituire il mammut nero con tre morsetti Wago**: uno per la fase, uno per il neutro, uno per il filo pilota.
+4. **Collegare i fili del modulo** nei Wago con quelli del muro e del radiatore: fase con fase, neutro con neutro, filo pilota con filo pilota.
+5. Riagganciare il radiatore, ridare corrente, poi passare all'abbinamento.
+
+I Wago hanno un vero vantaggio sul mammut: ogni filo si blocca sotto una leva, senza viti da stringere alla cieca dietro il radiatore, e si vede subito se il filo è inserito bene.
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-radiateur-blyss-depose.webp" alt="Radiatore elettrico Blyss staccato e appoggiato a terra davanti al supporto a muro" caption="Il primo radiatore Blyss staccato dal supporto. Foto: Emmanuel Sauvage" w={900} h={1200} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-radiateur-depose-chambre-enfant.webp" alt="Radiatore a terra in una cameretta, sotto la scatola da incasso aperta" caption="Stessa operazione nella camera di Gabin. Foto: Emmanuel Sauvage" w={900} h={1200} />
+</Pair>
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-domino-fil-pilote-avant-2.webp" alt="Scatola da incasso con il vecchio mammut nero e il filo pilota etichettato prima dell’installazione" caption="Prima: il vecchio mammut nero. Foto: Emmanuel Sauvage" w={900} h={1200} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-wago-boite-encastrement.webp" alt="Morsetti Wago a leva arancione collegati all’uscita della scatola da incasso" caption="Dopo: i Wago al posto del mammut. Foto: Emmanuel Sauvage" w={900} h={1200} />
+</Pair>
+
+## La sorpresa: un filo pilota collegato a niente
+
+È la scoperta di questa prova. Aprendo la scatola da incasso della camera dei genitori, ho visto il filo nero del radiatore, etichettato **«PILOTE»**, finire in un piccolo morsetto fissato sulla piastra, **senza mai raggiungere il mammut** dove arrivavano fase e neutro.
+
+In altre parole, questo radiatore non riceveva alcun comando dal filo pilota. Qualsiasi programmazione passata da quel filo (Comfort, Eco, Antigelo) lo ignorava: seguiva solo la propria regolazione. Il Heatzy ha risolto il problema allo stesso tempo, perché ora il filo pilota è collegato al modulo.
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-boite-encastrement-fil-pilote-avant.webp" alt="Scatola da incasso aperta: mammut con fase e neutro, e filo nero etichettato PILOTE che finisce in un piccolo morsetto sulla piastra senza essere collegato" caption="Il filo «PILOTE» finisce in un morsetto separato, lontano dal mammut: non era collegato a niente. Foto: Emmanuel Sauvage" w={900} h={1200} />
+
+Se il vostro radiatore a filo pilota sembra «ignorare» la programmazione, staccatelo e controllate: potrebbe essere la stessa cosa.
+
+## Abbinamento: 60 secondi per la password Wi-Fi
+
+Due consigli che avrei voluto avere prima di cominciare:
+
+- **Preparate la password Wi-Fi prima di avviare l'abbinamento.** La finestra dura solo **60 secondi**. Heatzy richiede una rete a 2,4 GHz.
+- **Per avviare l'abbinamento, premete per 5 secondi il pulsante più a sinistra** del modulo.
+
+Buona idea di Heatzy: **sul retro del modulo sono stampate delle mini istruzioni**. Ricordano i passaggi proprio quando servono. Per questo evito il biadesivo fornito, che le nasconderebbe: **avvito il modulo al muro** con le viti della scatola, e le istruzioni restano leggibili staccandolo.
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-installe-blyss.webp" alt="Heatzy Pilote Pro collegato accanto a un radiatore Blyss, schermo acceso, appoggiato al muro prima del fissaggio" caption="Collegato e acceso, prima del fissaggio. Foto: Emmanuel Sauvage" w={900} h={1200} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-fixe-mur.webp" alt="Heatzy Pilote Pro avvitato al muro sopra il radiatore elettrico, cavo bianco lungo il muro" caption="Avvitato al muro sopra il radiatore. Foto: Emmanuel Sauvage" w={900} h={1200} />
+</Pair>
+
+## L'app Heatzy: semplice, con un trucco da conoscere
+
+Una volta abbinato, il modulo compare nell'app Heatzy con il suo identificativo tecnico, con le modalità Off, Comfort, Eco e Antigelo. Per dargli un vero nome ho dovuto cercare: **bisogna toccare due volte di seguito il nome del modulo**, come spiega il [wiki Heatzy](https://wiki.heatzy.com/portal/fr/kb/articles/comment-renommer-supprimer-un-produit-24-1-2025-1) (in francese). Non è intuitivo, ma una volta capito è veloce.
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-appli-module-ajoute.webp" alt="App Heatzy: modulo aggiunto con i pulsanti Off, Comfort, Eco e Antigelo, identificativo nascosto" caption="Il modulo nell'app Heatzy (identificativo sfocato). Screenshot: Emmanuel Sauvage" w={720} h={313} max="620px" />
+
+Su Google Play l'app Heatzy aveva **1,7 su 5 con 635 recensioni** al momento della prova. Da noi, però, **è andato tutto bene**: i tre moduli sono stati aggiunti, rinominati e gestiti senza problemi.
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-appli-play-store.webp" alt="Scheda Google Play dell’app Heatzy: 1,7 su 5 con 635 recensioni, PEGI 3" caption="Il voto dell'app su Google Play il 30 novembre 2026. Screenshot: Emmanuel Sauvage" w={600} h={472} max="420px" />
+
+## Integrazione con Homey Pro
+
+Lato Homey, la configurazione si è ridotta a questo: aggiungere i moduli nell'app Heatzy, rinominarli, poi aggiungerli al Homey Pro. Homey usa l'**app Heatzy del suo App Store**. È un'app comunitaria sviluppata da Olivier Zalmanski e salutata da Heatzy sul suo blog. Secondo il suo sviluppatore passa dall'API cloud di Heatzy, non da un collegamento locale. Funziona quindi con Homey Pro, ma non con Homey Bridge.
+
+I moduli sono stati rilevati subito. Il radiatore della camera dei genitori è comparso con la **temperatura impostata (19 °C)** e quella **misurata (20,5 °C)**, accanto all'umidità della stanza.
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-homey-nouvel-appareil-gabin.webp" alt="Homey: schermata Nuovi dispositivi rilevati con il radiatore Gabin selezionato" caption="Homey rileva il modulo della camera di Gabin. Screenshot: Emmanuel Sauvage" w={600} h={546} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-homey-chambre-parent.webp" alt="Homey: camera dei genitori con il radiatore, temperatura impostata 19 gradi, misurata 20,5 gradi, energia 0 W" caption="Impostati 19 °C, misurati 20,5 °C. Screenshot: Emmanuel Sauvage" w={495} h={1100} max="300px" />
+</Pair>
+
+## Un Advanced Flow completo, creato dall'IA di Homey
+
+Per la camera dei genitori ho chiesto all'IA di Homey un Advanced Flow: **17 °C di giorno e 18 °C di notte**. È lo stesso principio della mia prova di un [agente IA che crea i miei Advanced Flow Homey](/it/domotica/agente-ia-homey-chiave-api-advanced-flow/): una frase, e il flow compare nella scheda Flow.
+
+Il flow generato, «Chauffage chambre Heatzy», copre molto più di due orari:
+
+- **alle 22**, imposta il radiatore a **18 °C**;
+- **alle 7**, lo riporta a **17 °C**;
+- a ogni cambio di temperatura impostata **disattiva la programmazione Heatzy**, così l'app e Homey non si contraddicono;
+- un terzo ramo reagisce **a ogni variazione della temperatura misurata**: verifica se l'ora è **tra le 7 e le 22** e confronta la temperatura con diverse **soglie (16,5, 17,5, 18,5 e 21 °C)**, per gestire i vari casi di giorno e di notte.
+
+È un flow completo, che tiene conto delle situazioni più comuni invece di limitarsi a due orari.
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-homey-advanced-flow.webp" alt="Advanced Flow Homey Chauffage chambre Heatzy: trigger 22:00 e 07:00 che impostano 18 °C e 17 °C, programmazione Heatzy disattivata e logica a soglie di temperatura" caption="L'Advanced Flow creato dall'IA di Homey: orari di giorno e di notte più una logica a soglie (interfaccia in francese). Screenshot: Emmanuel Sauvage" w={1073} h={624} max="900px" />
+
+## E i consumi?
+
+**Non ho ancora abbastanza esperienza.** Durante la prova Homey mostrava **0 W** per la camera dei genitori. Era logico: la stanza era a 20,5 °C con 19 °C impostati, quindi il radiatore non scaldava. Aggiornerò questo articolo dopo qualche settimana di riscaldamento, con ciò che misuro davvero.
+
+## Il mio giudizio dopo l'installazione
+
+**Cosa mi è piaciuto**
+
+- Un'installazione semplice e rapida, senza competenze particolari, su tre radiatori in una giornata.
+- Il cavo già montato e il filo pilota etichettato: nessuna esitazione nel collegamento.
+- Le mini istruzioni sul retro del modulo.
+- L'integrazione con Homey Pro, con temperatura impostata e misurata nella stessa app del resto della casa.
+- Una diagnosi gratuita: l'installazione ha rivelato un filo pilota mai collegato.
+
+**Da sapere**
+
+- Serve un filo pilota. Senza, Heatzy propone il Pilote Relais.
+- La finestra di abbinamento di 60 secondi richiede la password Wi-Fi pronta.
+- La rinomina con doppio tocco nell'app non è facile da trovare.
+- In Homey l'integrazione dipende da Internet e dai server Heatzy.
+- Il voto dell'app su Google Play è basso, anche se non ho avuto problemi.
+
+## Fonti
+
+- [Heatzy Pilote Pro: scheda prodotto, funzioni, dimensioni e contenuto della scatola](https://heatzy.com/products/heatzy-pilote-pro) (Heatzy, in francese, prezzo rilevato il 30/11/2026)
+- [Come rinominare o eliminare un prodotto](https://wiki.heatzy.com/portal/fr/kb/articles/comment-renommer-supprimer-un-produit-24-1-2025-1) (wiki Heatzy, in francese)
+- [I prodotti Heatzy ora integrabili con Homey](https://heatzy.com/blogs/heatzy/les-produits-heatzy-homey) (blog Heatzy, 31 agosto 2026, in francese)
+- [App Heatzy per Homey](https://homey.app/it-it/app/com.heatzy/) (App Store Homey) e [discussione dello sviluppatore](https://community.homey.app/t/app-pro-heatzy/76406) (forum Homey, in inglese)
+
+Sezione: [domotica](/it/domotica/).

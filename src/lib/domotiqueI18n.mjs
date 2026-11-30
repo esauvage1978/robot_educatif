@@ -216,6 +216,12 @@ export const DOMOTIQUE_SLUGS = {
 		it: 'test-gmktec-m6-ultra-server-domotica-home-assistant',
 		es: 'test-gmktec-m6-ultra-servidor-domotica-home-assistant',
 	},
+	'test-heatzy-pilote-pro-fil-pilote-homey': {
+		en: 'heatzy-pilote-pro-review-pilot-wire-homey',
+		de: 'heatzy-pilote-pro-test-steuerdraht-homey',
+		it: 'test-heatzy-pilote-pro-filo-pilota-homey',
+		es: 'prueba-heatzy-pilote-pro-hilo-piloto-homey',
+	},
 };
 
 export const DOMOTIQUE_BASE = {

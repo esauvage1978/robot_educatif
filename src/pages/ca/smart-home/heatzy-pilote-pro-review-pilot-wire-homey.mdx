@@ -1,0 +1,158 @@
+---
+layout: ../../../layouts/GuideMdxPage.astro
+title: "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
+description: "Field test of three Heatzy Pilote Pro thermostats on Blyss pilot-wire radiators: simple installation with Wago connectors, Wi-Fi pairing, Heatzy app, Homey Pro integration and an Advanced Flow built by Homey AI."
+pubDate: "2026-11-30"
+updatedDate: "2026-11-30"
+guide: "test-heatzy-pilote-pro-fil-pilote-homey"
+market: "ca"
+lang: "en"
+htmlLang: "en-CA"
+homeHref: "/ca/"
+minutesRead: 8
+heroImage: "/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-hero-1200.webp"
+---
+export const Photo = ({src, alt, caption, w, h, max}) => (
+  <figure style={{margin: '1.5rem auto', maxWidth: max || '520px'}}>
+    <img src={src} alt={alt} loading="lazy" decoding="async" width={w} height={h} style={{width: '100%', height: 'auto', borderRadius: '10px', border: '1px solid #e3e6ea'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>{caption}</figcaption>
+  </figure>
+);
+
+export const Pair = ({children}) => (
+  <div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1rem', margin: '1.5rem 0', alignItems: 'start'}}>{children}</div>
+);
+
+*Also available in [French](/domotique/test-heatzy-pilote-pro-fil-pilote-homey/).*
+
+*Tested at home on 30 November 2026. The three modules were given to me by Heatzy.*
+
+## What I installed
+
+Heatzy sent me **three Heatzy Pilote Pro** modules. I fitted them the same day to three **Blyss** electric radiators with a pilot wire: our bedroom, Gabin's bedroom and a third room. Then I added them to my **Homey Pro**, which already runs the rest of the house.
+
+The Pilote Pro sits between the power supply and the radiator. It gives orders through the **pilot wire** (*fil pilote*), the black wire that lets you control an electric radiator without touching its electronics. Heatzy describes pilot wire as a standard in France, so radiators sold elsewhere may not have one. According to Heatzy, the module adds a temperature sensor, a touch screen and presence detection: you set a real temperature in degrees, not just Comfort, Eco or Frost-protection modes.
+
+## Unboxing: a pre-wired module
+
+Heatzy lists the module, two wall screws, a double-sided adhesive pad and a manual in the box. The module comes with its cable already attached, and the pilot wire carries a "Pilot wire Black" label: you cannot mix up the wires.
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-module-cable.webp" alt="Heatzy Pilote Pro out of the box with its coiled white cable and the Pilot wire Black label on the black wire" caption="The module and its cable, pilot wire labelled. Photo: Emmanuel Sauvage" w={900} h={1200} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-visserie.webp" alt="Bag of screws and wall plugs supplied with the Heatzy Pilote Pro" caption="The screws supplied to fix the module to the wall. Photo: Emmanuel Sauvage" w={900} h={1200} />
+</Pair>
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-notice.webp" alt="Heatzy Pilote Pro paper manual, in French: Contrôlez votre chauffage à distance" caption="The manual (in French): 'Control your heating remotely'. Photo: Emmanuel Sauvage" w={1200} h={900} max="620px" />
+
+## Installation, radiator by radiator
+
+The install was **quick and easy, with no special skills**. For each radiator I followed the same steps:
+
+1. **Switch off the power** at the breaker for the radiator circuit.
+2. **Unhook the radiator** from its wall bracket to reach the wall box.
+3. **Replace the black screw terminal block with three Wago connectors**: one for live, one for neutral, one for the pilot wire.
+4. **Connect the module's wires** in the Wagos with those from the wall and the radiator: live to live, neutral to neutral, pilot wire to pilot wire.
+5. Hang the radiator back, switch the power on, then move on to pairing.
+
+Wago connectors have a real advantage over a screw block: each wire clips under a lever, with no screw to tighten blind behind the radiator, and you can see straight away whether the wire is fully in.
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-radiateur-blyss-depose.webp" alt="Blyss electric radiator unhooked and lying on the floor in front of its wall bracket" caption="The first Blyss radiator off its bracket. Photo: Emmanuel Sauvage" w={900} h={1200} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-radiateur-depose-chambre-enfant.webp" alt="Radiator lying on the floor in a child's bedroom, below the open wall box" caption="Same job in Gabin's bedroom. Photo: Emmanuel Sauvage" w={900} h={1200} />
+</Pair>
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-domino-fil-pilote-avant-2.webp" alt="Wall box with the old black screw terminal block and the labelled pilot wire before installation" caption="Before: the old black terminal block. Photo: Emmanuel Sauvage" w={900} h={1200} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-wago-boite-encastrement.webp" alt="Wago lever connectors with orange levers wired at the wall box outlet" caption="After: Wago connectors instead of the screw block. Photo: Emmanuel Sauvage" w={900} h={1200} />
+</Pair>
+
+## The surprise: a pilot wire connected to nothing
+
+This is the big finding of the test. When I opened the wall box in our bedroom, I saw the radiator's black wire, labelled **"PILOTE"**, end in a small terminal block fixed to the bracket plate, **never reaching the terminal block** where live and neutral arrived.
+
+In other words, this radiator received no orders through its pilot wire. Any schedule sent over that wire (Comfort, Eco, Frost protection) went straight past it: it only followed its own setting. The Heatzy fixed that at the same time, since the pilot wire is now connected to the module.
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-boite-encastrement-fil-pilote-avant.webp" alt="Open wall box: terminal block with live and neutral, and a black wire labelled PILOTE ending in a small terminal on the plate, not connected" caption="The wire labelled 'PILOTE' ends in a separate terminal, away from the block: it was connected to nothing. Photo: Emmanuel Sauvage" w={900} h={1200} />
+
+If your pilot-wire radiator seems to "ignore" your schedule, take it off the wall and look: it may be the same story.
+
+## Pairing: 60 seconds to type your Wi-Fi password
+
+Two tips I wish I had known before starting:
+
+- **Get your Wi-Fi password ready before you start pairing.** The window lasts only **60 seconds**. Heatzy requires a 2.4 GHz network.
+- **To start pairing, press the left-most button on the module for 5 seconds.**
+
+A good idea from Heatzy: **a mini guide is printed on the back of the module**. It reminds you of the steps when you need them. So I skip the supplied double-sided pad, which would hide it: I **screw the module to the wall** with the screws from the box, and the guide stays readable when you unhook it.
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-installe-blyss.webp" alt="Heatzy Pilote Pro plugged in next to a Blyss radiator, screen on, resting against the wall before mounting" caption="Connected and on, before mounting. Photo: Emmanuel Sauvage" w={900} h={1200} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-fixe-mur.webp" alt="Heatzy Pilote Pro screwed to the wall above the electric radiator, white cable running down the wall" caption="Screwed to the wall above the radiator. Photo: Emmanuel Sauvage" w={900} h={1200} />
+</Pair>
+
+## The Heatzy app: simple, with one trick to know
+
+Once paired, the module appears in the Heatzy app under its technical ID, with Off, Comfort, Eco and Frost-protection modes. Giving it a proper name took some searching: **you have to tap the module's name twice in a row** to edit it, as the [Heatzy wiki](https://wiki.heatzy.com/portal/fr/kb/articles/comment-renommer-supprimer-un-produit-24-1-2025-1) explains (in French). Not intuitive, but quick once you know.
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-appli-module-ajoute.webp" alt="Heatzy app: module added with Off, Comfort, Eco and Frost-protection buttons, ID hidden" caption="The module in the Heatzy app (ID blurred). Screenshot: Emmanuel Sauvage" w={720} h={313} max="620px" />
+
+On Google Play, the Heatzy app showed **1.7 out of 5 from 635 reviews** at the time of testing. At our place, though, **everything went smoothly**: the three modules were added, renamed and controlled without a hitch.
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-appli-play-store.webp" alt="Google Play listing of the Heatzy app: 1.7 out of 5 from 635 reviews, PEGI 3" caption="The app's Google Play rating on 30 November 2026. Screenshot: Emmanuel Sauvage" w={600} h={472} max="420px" />
+
+## Homey Pro integration
+
+On the Homey side, setup came down to this: add the modules in the Heatzy app, rename them, then add them to the Homey Pro. Homey uses the **Heatzy app from its App Store**. It is a community app, developed by Olivier Zalmanski and welcomed by Heatzy on its blog. According to its developer, it goes through Heatzy's cloud API, not a local link. So it works with Homey Pro, but not with Homey Bridge.
+
+The modules were detected straight away. The radiator in our bedroom appeared with its **setpoint (19 °C)** and the **measured temperature (20.5 °C)**, next to the room's humidity.
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-homey-nouvel-appareil-gabin.webp" alt="Homey: New devices detected screen with the Gabin radiator ticked" caption="Homey detects the module in Gabin's room. Screenshot: Emmanuel Sauvage" w={600} h={546} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-homey-chambre-parent.webp" alt="Homey: master bedroom with the radiator, setpoint 19 degrees, 20.5 degrees measured, energy 0 W" caption="Setpoint 19 °C, 20.5 °C measured. Screenshot: Emmanuel Sauvage" w={495} h={1100} max="300px" />
+</Pair>
+
+## A complete Advanced Flow, built by Homey's AI
+
+For our bedroom, I asked Homey's AI for an Advanced Flow: **17 °C during the day and 18 °C at night**. It is the same idea as in my test of an [AI agent that builds my Homey Advanced Flows](/ca/smart-home/ai-agent-homey-api-key-advanced-flow/): one sentence, and the flow appears in the Flow tab.
+
+The generated flow, "Chauffage chambre Heatzy", covers much more than two times of day:
+
+- **At 10 pm**, it sets the radiator to **18 °C**;
+- **At 7 am**, it sets it back to **17 °C**;
+- on each setpoint change, it **turns off the Heatzy schedule**, so the Heatzy app and Homey do not contradict each other;
+- a third branch reacts **to every change in measured temperature**: it checks whether the time is **between 7 am and 10 pm** and compares the temperature with several **thresholds (16.5, 17.5, 18.5 and 21 °C)**, to handle the different cases by day and by night.
+
+It is a complete flow that takes common situations into account instead of stopping at two schedules.
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-homey-advanced-flow.webp" alt="Homey Advanced Flow Chauffage chambre Heatzy: 22:00 and 07:00 triggers setting 18 °C and 17 °C, Heatzy schedule turned off, and temperature threshold logic" caption="The Advanced Flow built by Homey's AI: day and night times plus threshold logic (interface in French). Screenshot: Emmanuel Sauvage" w={1073} h={624} max="900px" />
+
+## What about energy use?
+
+I **do not have enough hindsight yet**. During the test, Homey showed **0 W** for our bedroom. That made sense: the room was at 20.5 °C for a 19 °C setpoint, so the radiator was not heating. I will update this article after a few weeks of heating, with what I actually measure.
+
+## My verdict after installation
+
+**What I liked**
+
+- A quick and easy install, with no special skills, on three radiators in one day.
+- The pre-wired cable and labelled pilot wire: no hesitation when connecting.
+- The mini guide on the back of the module.
+- Homey Pro integration, with setpoint and temperature in the same app as the rest of the house.
+- A free diagnosis: the install revealed a pilot wire that had never been connected.
+
+**Good to know**
+
+- You need a pilot wire. Without one, Heatzy offers the Pilote Relais.
+- The 60-second pairing window means having your Wi-Fi password ready.
+- Renaming with a double tap in the app is not easy to find.
+- In Homey, the integration depends on the Internet and Heatzy's servers.
+- The app's Google Play rating is low, even though I hit no problems.
+
+## Sources
+
+- [Heatzy Pilote Pro: product page, features, dimensions and box contents](https://heatzy.com/products/heatzy-pilote-pro) (Heatzy, in French, price checked on 30 November 2026)
+- [How to rename or delete a product](https://wiki.heatzy.com/portal/fr/kb/articles/comment-renommer-supprimer-un-produit-24-1-2025-1) (Heatzy wiki, in French)
+- [Heatzy products can now be integrated with Homey](https://heatzy.com/blogs/heatzy/les-produits-heatzy-homey) (Heatzy blog, 31 August 2026, in French)
+- [Heatzy app for Homey](https://homey.app/en-us/app/com.heatzy/) (Homey App Store) and [the developer's thread](https://community.homey.app/t/app-pro-heatzy/76406) (Homey forum)
+
+Section: [smart home](/ca/smart-home/).

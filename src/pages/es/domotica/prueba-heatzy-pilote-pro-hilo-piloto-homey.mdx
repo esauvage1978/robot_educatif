@@ -1,0 +1,157 @@
+---
+layout: ../../../layouts/GuideMdxPage.astro
+title: "Prueba del Heatzy Pilote Pro: instalación con hilo piloto y control con Homey Pro"
+description: "Prueba real de tres termostatos Heatzy Pilote Pro en radiadores Blyss con hilo piloto: instalación sencilla con bornes Wago, emparejamiento wifi, app Heatzy, integración con Homey Pro y un Advanced Flow creado por la IA de Homey."
+pubDate: "2026-11-30"
+updatedDate: "2026-11-30"
+guide: "test-heatzy-pilote-pro-fil-pilote-homey"
+market: "es"
+lang: "es"
+homeHref: "/es/"
+minutesRead: 8
+heroImage: "/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-hero-1200.webp"
+---
+export const Photo = ({src, alt, caption, w, h, max}) => (
+  <figure style={{margin: '1.5rem auto', maxWidth: max || '520px'}}>
+    <img src={src} alt={alt} loading="lazy" decoding="async" width={w} height={h} style={{width: '100%', height: 'auto', borderRadius: '10px', border: '1px solid #e3e6ea'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>{caption}</figcaption>
+  </figure>
+);
+
+export const Pair = ({children}) => (
+  <div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1rem', margin: '1.5rem 0', alignItems: 'start'}}>{children}</div>
+);
+
+*También disponible en [francés](/domotique/test-heatzy-pilote-pro-fil-pilote-homey/).*
+
+*Probado en casa el 30 de noviembre de 2026. Heatzy me cedió los tres módulos.*
+
+## Lo que instalé
+
+Heatzy me envió **tres Heatzy Pilote Pro**. Los instalé el mismo día en tres radiadores eléctricos **Blyss** con hilo piloto: el dormitorio principal, la habitación de Gabin y una tercera habitación. Después los añadí a mi **Homey Pro**, que ya gestiona el resto de la casa.
+
+El Pilote Pro se coloca entre la alimentación y el radiador. Da sus órdenes por el **hilo piloto** (*fil pilote*), el cable negro que permite controlar un radiador eléctrico sin tocar su electrónica. Heatzy lo describe como un estándar en Francia: los radiadores vendidos en otros países a menudo no lo tienen. Según Heatzy, el módulo añade una sonda de temperatura, una pantalla táctil y detección de presencia: se fija una temperatura real en grados, no solo los modos Confort, Eco o Antihielo.
+
+## Unboxing: un módulo ya cableado
+
+Heatzy indica que la caja trae el módulo, dos tornillos para la pared, un adhesivo de doble cara y un manual. El cable llega ya conectado al módulo, y el hilo piloto lleva una etiqueta «Pilot wire Black»: imposible confundirse de cable.
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-module-cable.webp" alt="Heatzy Pilote Pro recién sacado de la caja con su cable blanco enrollado y la etiqueta Pilot wire Black en el cable negro" caption="El módulo y su cable, hilo piloto etiquetado. Foto: Emmanuel Sauvage" w={900} h={1200} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-visserie.webp" alt="Bolsa de tornillos y tacos incluida con el Heatzy Pilote Pro" caption="Los tornillos incluidos para fijar el módulo a la pared. Foto: Emmanuel Sauvage" w={900} h={1200} />
+</Pair>
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-notice.webp" alt="Manual en papel del Heatzy Pilote Pro en francés: Contrôlez votre chauffage à distance" caption="El manual (en francés): «Controle su calefacción a distancia». Foto: Emmanuel Sauvage" w={1200} h={900} max="620px" />
+
+## La instalación, radiador a radiador
+
+La instalación fue **sencilla y rápida, sin conocimientos especiales**. En cada radiador seguí los mismos pasos:
+
+1. **Cortar la corriente** en el diferencial del circuito de los radiadores.
+2. **Descolgar el radiador** de su soporte para llegar a la caja de empotrar.
+3. **Sustituir la regleta negra por tres conectores Wago**: uno para la fase, otro para el neutro y otro para el hilo piloto.
+4. **Conectar los cables del módulo** en los Wago con los de la pared y del radiador: fase con fase, neutro con neutro, hilo piloto con hilo piloto.
+5. Volver a colgar el radiador, dar la corriente y pasar al emparejamiento.
+
+Los Wago tienen una ventaja real sobre la regleta: cada cable se sujeta bajo una palanca, sin tornillos que apretar a ciegas detrás del radiador, y se ve enseguida si el cable está bien metido.
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-radiateur-blyss-depose.webp" alt="Radiador eléctrico Blyss descolgado y apoyado en el suelo delante de su soporte de pared" caption="El primer radiador Blyss fuera de su soporte. Foto: Emmanuel Sauvage" w={900} h={1200} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-radiateur-depose-chambre-enfant.webp" alt="Radiador en el suelo de una habitación infantil, bajo la caja de empotrar abierta" caption="La misma operación en la habitación de Gabin. Foto: Emmanuel Sauvage" w={900} h={1200} />
+</Pair>
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-domino-fil-pilote-avant-2.webp" alt="Caja de empotrar con la antigua regleta negra y el hilo piloto etiquetado antes de la instalación" caption="Antes: la antigua regleta negra. Foto: Emmanuel Sauvage" w={900} h={1200} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-wago-boite-encastrement.webp" alt="Conectores Wago de palanca naranja conectados a la salida de la caja de empotrar" caption="Después: conectores Wago en lugar de la regleta. Foto: Emmanuel Sauvage" w={900} h={1200} />
+</Pair>
+
+## La sorpresa: un hilo piloto conectado a nada
+
+Es el descubrimiento de esta prueba. Al abrir la caja de empotrar del dormitorio principal, vi que el cable negro del radiador, etiquetado **«PILOTE»**, acababa en una pequeña regleta fijada a la placa, **sin llegar nunca a la regleta** donde llegaban la fase y el neutro.
+
+Dicho de otro modo, este radiador no recibía ninguna orden por su hilo piloto. Cualquier programación enviada por ese cable (Confort, Eco, Antihielo) pasaba de largo: solo seguía su propio ajuste. El Heatzy lo resolvió de paso, porque el hilo piloto ahora está conectado al módulo.
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-boite-encastrement-fil-pilote-avant.webp" alt="Caja de empotrar abierta: regleta con fase y neutro, y cable negro etiquetado PILOTE que acaba en una pequeña regleta en la placa sin estar conectado" caption="El cable «PILOTE» acaba en una regleta aparte, lejos de la principal: no estaba conectado a nada. Foto: Emmanuel Sauvage" w={900} h={1200} />
+
+Si su radiador con hilo piloto parece «ignorar» la programación, descuélguelo y mire: quizá le pase lo mismo.
+
+## Emparejamiento: 60 segundos para la contraseña del wifi
+
+Dos consejos que me habría gustado tener antes de empezar:
+
+- **Prepare la contraseña del wifi antes de lanzar el emparejamiento.** La ventana dura solo **60 segundos**. Heatzy exige una red de 2,4 GHz.
+- **Para lanzar el emparejamiento, pulse 5 segundos el botón situado más a la izquierda** del módulo.
+
+Buena idea de Heatzy: **en la parte trasera del módulo hay una mini guía impresa**. Recuerda los pasos justo cuando hacen falta. Por eso evito el adhesivo de doble cara incluido, que la taparía: **atornillo el módulo a la pared** con los tornillos de la caja, y la guía sigue a mano al descolgarlo.
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-installe-blyss.webp" alt="Heatzy Pilote Pro conectado junto a un radiador Blyss, pantalla encendida, apoyado en la pared antes de fijarlo" caption="Conectado y encendido, antes de fijarlo. Foto: Emmanuel Sauvage" w={900} h={1200} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-fixe-mur.webp" alt="Heatzy Pilote Pro atornillado a la pared sobre el radiador eléctrico, cable blanco a lo largo de la pared" caption="Atornillado a la pared sobre el radiador. Foto: Emmanuel Sauvage" w={900} h={1200} />
+</Pair>
+
+## La app Heatzy: sencilla, con un truco que conviene saber
+
+Una vez emparejado, el módulo aparece en la app Heatzy con su identificador técnico, con los modos Off, Confort, Eco y Antihielo. Para darle un nombre de verdad tuve que buscar: **hay que tocar dos veces seguidas el nombre del módulo**, como explica la [wiki de Heatzy](https://wiki.heatzy.com/portal/fr/kb/articles/comment-renommer-supprimer-un-produit-24-1-2025-1) (en francés). No es intuitivo, pero una vez sabido es rápido.
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-appli-module-ajoute.webp" alt="App Heatzy: módulo añadido con los botones Off, Confort, Eco y Antihielo, identificador oculto" caption="El módulo en la app Heatzy (identificador difuminado). Captura: Emmanuel Sauvage" w={720} h={313} max="620px" />
+
+En Google Play, la app Heatzy tenía **1,7 sobre 5 con 635 opiniones** en el momento de la prueba. En casa, sin embargo, **todo fue bien**: los tres módulos se añadieron, se renombraron y se controlaron sin problemas.
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-appli-play-store.webp" alt="Ficha de Google Play de la app Heatzy: 1,7 sobre 5 con 635 opiniones, PEGI 3" caption="La nota de la app en Google Play el 30 de noviembre de 2026. Captura: Emmanuel Sauvage" w={600} h={472} max="420px" />
+
+## Integración con Homey Pro
+
+En Homey, la configuración se limitó a esto: añadir los módulos en la app Heatzy, renombrarlos y añadirlos al Homey Pro. Homey usa la **app Heatzy de su App Store**. Es una app comunitaria desarrollada por Olivier Zalmanski y celebrada por Heatzy en su blog. Según su desarrollador, pasa por la API en la nube de Heatzy, no por una conexión local. Funciona por tanto con Homey Pro, pero no con Homey Bridge.
+
+Los módulos se detectaron enseguida. El radiador del dormitorio principal apareció con su **consigna (19 °C)** y la **temperatura medida (20,5 °C)**, junto a la humedad de la habitación.
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-homey-nouvel-appareil-gabin.webp" alt="Homey: pantalla Nuevos dispositivos detectados con el radiador Gabin marcado" caption="Homey detecta el módulo de la habitación de Gabin. Captura: Emmanuel Sauvage" w={600} h={546} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-homey-chambre-parent.webp" alt="Homey: dormitorio principal con el radiador, consigna 19 grados, 20,5 grados medidos, energía 0 W" caption="Consigna 19 °C, 20,5 °C medidos. Captura: Emmanuel Sauvage" w={495} h={1100} max="300px" />
+</Pair>
+
+## Un Advanced Flow completo, creado por la IA de Homey
+
+Para el dormitorio principal pedí a la IA de Homey un Advanced Flow: **17 °C de día y 18 °C de noche**. Es el mismo principio que en mi prueba de un [agente de IA que crea mis Advanced Flows de Homey](/es/domotica/agente-ia-homey-clave-api-advanced-flow/): una frase, y el flow aparece en la pestaña Flow.
+
+El flow generado, «Chauffage chambre Heatzy», cubre mucho más que dos horarios:
+
+- **A las 22 h**, pone el radiador a **18 °C**;
+- **a las 7 h**, lo devuelve a **17 °C**;
+- en cada cambio de consigna **desactiva la programación de Heatzy**, para que la app y Homey no se contradigan;
+- una tercera rama reacciona **a cada cambio de la temperatura medida**: comprueba si la hora está **entre las 7 h y las 22 h** y compara la temperatura con varios **umbrales (16,5, 17,5, 18,5 y 21 °C)**, para tratar los distintos casos de día y de noche.
+
+Es un flow completo, que tiene en cuenta las situaciones habituales en lugar de quedarse en dos horarios.
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-homey-advanced-flow.webp" alt="Advanced Flow de Homey Chauffage chambre Heatzy: disparadores 22:00 y 07:00 que fijan 18 °C y 17 °C, programación de Heatzy desactivada y lógica de umbrales de temperatura" caption="El Advanced Flow creado por la IA de Homey: horarios de día y de noche más una lógica de umbrales (interfaz en francés). Captura: Emmanuel Sauvage" w={1073} h={624} max="900px" />
+
+## ¿Y el consumo?
+
+**Todavía no tengo perspectiva.** Durante la prueba, Homey mostraba **0 W** para el dormitorio principal. Era lógico: la habitación estaba a 20,5 °C con una consigna de 19 °C, así que el radiador no calentaba. Actualizaré este artículo tras unas semanas de calefacción, con lo que mida de verdad.
+
+## Mi opinión tras la instalación
+
+**Lo que me gustó**
+
+- Una instalación sencilla y rápida, sin conocimientos especiales, en tres radiadores en un día.
+- El cable ya montado y el hilo piloto etiquetado: ninguna duda al conectar.
+- La mini guía en la parte trasera del módulo.
+- La integración con Homey Pro, con consigna y temperatura en la misma app que el resto de la casa.
+- Un diagnóstico gratis: la instalación reveló un hilo piloto que nunca se había conectado.
+
+**A tener en cuenta**
+
+- Hace falta un hilo piloto. Sin él, Heatzy propone el Pilote Relais.
+- La ventana de emparejamiento de 60 segundos obliga a tener lista la contraseña del wifi.
+- Renombrar con un doble toque en la app no es fácil de descubrir.
+- En Homey, la integración depende de Internet y de los servidores de Heatzy.
+- La nota de la app en Google Play es baja, aunque yo no tuve ningún problema.
+
+## Fuentes
+
+- [Heatzy Pilote Pro: ficha de producto, funciones, dimensiones y contenido de la caja](https://heatzy.com/products/heatzy-pilote-pro) (Heatzy, en francés, precio consultado el 30/11/2026)
+- [Cómo renombrar o eliminar un producto](https://wiki.heatzy.com/portal/fr/kb/articles/comment-renommer-supprimer-un-produit-24-1-2025-1) (wiki de Heatzy, en francés)
+- [Los productos Heatzy ya se pueden integrar en Homey](https://heatzy.com/blogs/heatzy/les-produits-heatzy-homey) (blog de Heatzy, 31 de agosto de 2026, en francés)
+- [App Heatzy para Homey](https://homey.app/es-es/app/com.heatzy/) (App Store de Homey) e [hilo del desarrollador](https://community.homey.app/t/app-pro-heatzy/76406) (foro de Homey, en inglés)
+
+Sección: [domótica](/es/domotica/).

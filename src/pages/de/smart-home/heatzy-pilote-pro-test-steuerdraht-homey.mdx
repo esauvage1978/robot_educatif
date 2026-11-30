@@ -1,0 +1,157 @@
+---
+layout: ../../../layouts/GuideMdxPage.astro
+title: "Heatzy Pilote Pro im Test: Montage am Steuerdraht und Steuerung mit Homey Pro"
+description: "Praxistest von drei Heatzy-Pilote-Pro-Thermostaten an Blyss-Heizkörpern mit Steuerdraht: einfache Montage mit Wago-Klemmen, WLAN-Kopplung, Heatzy-App, Einbindung in Homey Pro und ein Advanced Flow von Homeys KI."
+pubDate: "2026-11-30"
+updatedDate: "2026-11-30"
+guide: "test-heatzy-pilote-pro-fil-pilote-homey"
+market: "de"
+lang: "de"
+homeHref: "/de/"
+minutesRead: 8
+heroImage: "/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-hero-1200.webp"
+---
+export const Photo = ({src, alt, caption, w, h, max}) => (
+  <figure style={{margin: '1.5rem auto', maxWidth: max || '520px'}}>
+    <img src={src} alt={alt} loading="lazy" decoding="async" width={w} height={h} style={{width: '100%', height: 'auto', borderRadius: '10px', border: '1px solid #e3e6ea'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>{caption}</figcaption>
+  </figure>
+);
+
+export const Pair = ({children}) => (
+  <div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1rem', margin: '1.5rem 0', alignItems: 'start'}}>{children}</div>
+);
+
+*Auch auf [Französisch](/domotique/test-heatzy-pilote-pro-fil-pilote-homey/) verfügbar.*
+
+*Zu Hause getestet am 30. November 2026. Die drei Module hat mir Heatzy zur Verfügung gestellt.*
+
+## Was ich installiert habe
+
+Heatzy hat mir **drei Heatzy Pilote Pro** geschickt. Ich habe sie am selben Tag an drei **Blyss**-Elektroheizkörpern mit Steuerdraht montiert: im Elternschlafzimmer, in Gabins Zimmer und in einem dritten Raum. Danach habe ich sie in meine **Homey Pro** eingebunden, die den Rest des Hauses bereits steuert.
+
+Der Pilote Pro sitzt zwischen Stromzufuhr und Heizkörper. Er gibt seine Befehle über den **Steuerdraht** (*fil pilote*), die schwarze Ader, mit der man einen Elektroheizkörper steuert, ohne seine Elektronik anzufassen. Heatzy bezeichnet den Steuerdraht als Standard in Frankreich; Heizkörper aus anderen Ländern haben ihn oft nicht. Laut Heatzy bringt das Modul einen Temperaturfühler, ein Touch-Display und eine Anwesenheitserkennung mit: Man stellt eine echte Temperatur in Grad ein, nicht nur die Modi Komfort, Eco oder Frostschutz.
+
+## Auspacken: ein vorverkabeltes Modul
+
+Laut Heatzy liegen im Karton das Modul, zwei Wandschrauben, ein doppelseitiges Klebepad und eine Anleitung. Das Kabel ist bereits am Modul angeschlossen, und der Steuerdraht trägt ein Etikett „Pilot wire Black“: Verwechseln ist ausgeschlossen.
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-module-cable.webp" alt="Heatzy Pilote Pro ausgepackt mit aufgerolltem weißem Kabel und Etikett Pilot wire Black an der schwarzen Ader" caption="Das Modul mit Kabel, Steuerdraht beschriftet. Foto: Emmanuel Sauvage" w={900} h={1200} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-visserie.webp" alt="Beutel mit Schrauben und Dübeln, mitgeliefert zum Heatzy Pilote Pro" caption="Die mitgelieferten Schrauben für die Wandmontage. Foto: Emmanuel Sauvage" w={900} h={1200} />
+</Pair>
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-notice.webp" alt="Papieranleitung des Heatzy Pilote Pro auf Französisch: Contrôlez votre chauffage à distance" caption="Die Anleitung (auf Französisch): „Steuern Sie Ihre Heizung aus der Ferne“. Foto: Emmanuel Sauvage" w={1200} h={900} max="620px" />
+
+## Die Montage, Heizkörper für Heizkörper
+
+Die Montage war **einfach und schnell, ohne besondere Kenntnisse**. Für jeden Heizkörper bin ich gleich vorgegangen:
+
+1. **Strom abschalten** an der Sicherung des Heizkreises.
+2. **Heizkörper abnehmen**, um an die Unterputzdose zu kommen.
+3. **Die schwarze Lüsterklemme durch drei Wago-Klemmen ersetzen**: eine für die Phase, eine für den Neutralleiter, eine für den Steuerdraht.
+4. **Die Adern des Moduls** in den Wago-Klemmen mit denen aus der Wand und vom Heizkörper verbinden: Phase mit Phase, Neutralleiter mit Neutralleiter, Steuerdraht mit Steuerdraht.
+5. Heizkörper wieder einhängen, Strom einschalten, dann koppeln.
+
+Wago-Klemmen haben gegenüber der Lüsterklemme einen echten Vorteil: Jede Ader wird unter einem Hebel eingeklemmt, ohne blind hinter dem Heizkörper zu schrauben, und man sieht sofort, ob sie richtig steckt.
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-radiateur-blyss-depose.webp" alt="Blyss-Elektroheizkörper abgenommen und vor seiner Wandhalterung auf den Boden gelegt" caption="Der erste Blyss-Heizkörper, von der Halterung genommen. Foto: Emmanuel Sauvage" w={900} h={1200} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-radiateur-depose-chambre-enfant.webp" alt="Heizkörper auf dem Boden eines Kinderzimmers unter der geöffneten Unterputzdose" caption="Dasselbe in Gabins Zimmer. Foto: Emmanuel Sauvage" w={900} h={1200} />
+</Pair>
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-domino-fil-pilote-avant-2.webp" alt="Unterputzdose mit alter schwarzer Lüsterklemme und beschriftetem Steuerdraht vor der Montage" caption="Vorher: die alte schwarze Lüsterklemme. Foto: Emmanuel Sauvage" w={900} h={1200} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-wago-boite-encastrement.webp" alt="Wago-Hebelklemmen mit orangefarbenen Hebeln am Ausgang der Unterputzdose" caption="Nachher: Wago-Klemmen statt Lüsterklemme. Foto: Emmanuel Sauvage" w={900} h={1200} />
+</Pair>
+
+## Die Überraschung: ein Steuerdraht, der nirgends angeschlossen war
+
+Das ist die Entdeckung dieses Tests. Als ich die Unterputzdose im Elternschlafzimmer öffnete, sah ich die schwarze, mit **„PILOTE“** beschriftete Ader des Heizkörpers in einer kleinen Klemme an der Halteplatte enden, **ohne je die Lüsterklemme zu erreichen**, an der Phase und Neutralleiter ankamen.
+
+Dieser Heizkörper bekam also keinen einzigen Befehl über seinen Steuerdraht. Jede Programmierung über diese Ader (Komfort, Eco, Frostschutz) ging an ihm vorbei: Er folgte nur seiner eigenen Einstellung. Der Heatzy hat das gleich mit behoben, denn der Steuerdraht ist jetzt am Modul angeschlossen.
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-boite-encastrement-fil-pilote-avant.webp" alt="Geöffnete Unterputzdose: Lüsterklemme mit Phase und Neutralleiter, schwarze Ader mit Etikett PILOTE endet unverbunden in einer kleinen Klemme auf der Platte" caption="Die Ader „PILOTE“ endet in einer separaten Klemme, abseits der Lüsterklemme: Sie war nirgends angeschlossen. Foto: Emmanuel Sauvage" w={900} h={1200} />
+
+Wenn Ihr Heizkörper mit Steuerdraht Ihre Programmierung zu „ignorieren“ scheint, nehmen Sie ihn ab und schauen Sie nach: Vielleicht ist es dasselbe.
+
+## Kopplung: 60 Sekunden für das WLAN-Passwort
+
+Zwei Tipps, die ich gern vorher gekannt hätte:
+
+- **Legen Sie das WLAN-Passwort bereit, bevor Sie die Kopplung starten.** Das Zeitfenster dauert nur **60 Sekunden**. Heatzy verlangt ein 2,4-GHz-Netz.
+- **Zum Starten der Kopplung 5 Sekunden lang die Taste ganz links** am Modul drücken.
+
+Gute Idee von Heatzy: **Auf der Rückseite des Moduls ist eine Kurzanleitung aufgedruckt.** Sie erinnert an die Handgriffe, wenn man sie braucht. Deshalb verzichte ich auf das mitgelieferte Klebepad, das sie verdecken würde: Ich **schraube das Modul an die Wand**, und die Anleitung bleibt lesbar, wenn man es abnimmt.
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-installe-blyss.webp" alt="Heatzy Pilote Pro neben einem Blyss-Heizkörper angeschlossen, Display an, vor der Wandmontage" caption="Angeschlossen und eingeschaltet, vor der Montage. Foto: Emmanuel Sauvage" w={900} h={1200} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-fixe-mur.webp" alt="Heatzy Pilote Pro über dem Elektroheizkörper an die Wand geschraubt, weißes Kabel an der Wand" caption="Über dem Heizkörper an die Wand geschraubt. Foto: Emmanuel Sauvage" w={900} h={1200} />
+</Pair>
+
+## Die Heatzy-App: einfach, mit einem Kniff
+
+Nach der Kopplung erscheint das Modul in der Heatzy-App unter seiner technischen Kennung, mit den Modi Aus, Komfort, Eco und Frostschutz. Für einen richtigen Namen musste ich suchen: **Man tippt zweimal hintereinander auf den Namen des Moduls**, wie das [Heatzy-Wiki](https://wiki.heatzy.com/portal/fr/kb/articles/comment-renommer-supprimer-un-produit-24-1-2025-1) (auf Französisch) erklärt. Nicht intuitiv, aber schnell, wenn man es weiß.
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-appli-module-ajoute.webp" alt="Heatzy-App: Modul hinzugefügt mit den Tasten Aus, Komfort, Eco und Frostschutz, Kennung verdeckt" caption="Das Modul in der Heatzy-App (Kennung unkenntlich gemacht). Screenshot: Emmanuel Sauvage" w={720} h={313} max="620px" />
+
+Bei Google Play hatte die Heatzy-App zum Testzeitpunkt **1,7 von 5 Sternen bei 635 Bewertungen**. Bei uns lief trotzdem **alles reibungslos**: Die drei Module wurden ohne Probleme hinzugefügt, umbenannt und gesteuert.
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-appli-play-store.webp" alt="Google-Play-Eintrag der Heatzy-App: 1,7 von 5 bei 635 Bewertungen, PEGI 3" caption="Die Bewertung der App bei Google Play am 30. November 2026. Screenshot: Emmanuel Sauvage" w={600} h={472} max="420px" />
+
+## Einbindung in die Homey Pro
+
+Auf Homey-Seite war die Einrichtung schnell erledigt: Module in der Heatzy-App hinzufügen, umbenennen, dann in der Homey Pro hinzufügen. Homey nutzt die **App Heatzy aus seinem App Store**. Das ist eine Community-App von Olivier Zalmanski, die Heatzy in seinem Blog begrüßt hat. Laut ihrem Entwickler läuft sie über die Cloud-API von Heatzy, nicht über eine lokale Verbindung. Sie funktioniert daher mit der Homey Pro, aber nicht mit der Homey Bridge.
+
+Die Module wurden sofort erkannt. Der Heizkörper im Elternschlafzimmer erschien mit seiner **Solltemperatur (19 °C)** und der **gemessenen Temperatur (20,5 °C)**, neben der Luftfeuchtigkeit des Raums.
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-homey-nouvel-appareil-gabin.webp" alt="Homey: Bildschirm Neue Geräte erkannt mit dem angehakten Heizkörper Gabin" caption="Homey erkennt das Modul in Gabins Zimmer. Screenshot: Emmanuel Sauvage" w={600} h={546} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-homey-chambre-parent.webp" alt="Homey: Elternschlafzimmer mit Heizkörper, Solltemperatur 19 Grad, gemessen 20,5 Grad, Energie 0 W" caption="Soll 19 °C, gemessen 20,5 °C. Screenshot: Emmanuel Sauvage" w={495} h={1100} max="300px" />
+</Pair>
+
+## Ein vollständiger Advanced Flow, erstellt von Homeys KI
+
+Für das Elternschlafzimmer habe ich Homeys KI um einen Advanced Flow gebeten: **17 °C tagsüber und 18 °C nachts**. Das Prinzip kennen Sie aus meinem Test eines [KI-Agenten, der meine Homey Advanced Flows erstellt](/de/smart-home/ki-agent-homey-api-schluessel-advanced-flow/): ein Satz, und der Flow erscheint im Flow-Tab.
+
+Der erzeugte Flow „Chauffage chambre Heatzy“ deckt weit mehr ab als zwei Uhrzeiten:
+
+- **Um 22 Uhr** stellt er den Heizkörper auf **18 °C**;
+- **um 7 Uhr** wieder auf **17 °C**;
+- bei jeder Änderung der Solltemperatur **schaltet er den Heatzy-Zeitplan ab**, damit sich App und Homey nicht widersprechen;
+- ein dritter Zweig reagiert **auf jede Änderung der gemessenen Temperatur**: Er prüft, ob es **zwischen 7 und 22 Uhr** ist, und vergleicht die Temperatur mit mehreren **Schwellen (16,5, 17,5, 18,5 und 21 °C)**, um die verschiedenen Fälle bei Tag und bei Nacht abzudecken.
+
+Ein vollständiger Flow, der die üblichen Situationen berücksichtigt, statt bei zwei Zeitplänen stehen zu bleiben.
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-homey-advanced-flow.webp" alt="Homey Advanced Flow Chauffage chambre Heatzy: Auslöser 22:00 und 07:00 setzen 18 °C und 17 °C, Heatzy-Zeitplan aus, Logik mit Temperaturschwellen" caption="Der Advanced Flow von Homeys KI: Tag- und Nachtzeiten plus Schwellenlogik (Oberfläche auf Französisch). Screenshot: Emmanuel Sauvage" w={1073} h={624} max="900px" />
+
+## Und der Verbrauch?
+
+Dafür **fehlt mir noch die Erfahrung**. Beim Test zeigte Homey für das Elternschlafzimmer **0 W** an. Das war logisch: Der Raum hatte 20,5 °C bei 19 °C Soll, der Heizkörper heizte also nicht. Ich aktualisiere diesen Artikel nach einigen Wochen Heizbetrieb mit echten Messwerten.
+
+## Mein Fazit nach der Montage
+
+**Was mir gefallen hat**
+
+- Eine einfache und schnelle Montage ohne besondere Kenntnisse, an drei Heizkörpern an einem Tag.
+- Das vormontierte Kabel und der beschriftete Steuerdraht: kein Zögern beim Anschließen.
+- Die Kurzanleitung auf der Rückseite des Moduls.
+- Die Einbindung in die Homey Pro, mit Solltemperatur und Temperatur in derselben App wie der Rest des Hauses.
+- Eine kostenlose Diagnose: Die Montage hat einen nie angeschlossenen Steuerdraht aufgedeckt.
+
+**Gut zu wissen**
+
+- Ein Steuerdraht ist Pflicht. Ohne ihn bietet Heatzy das Pilote Relais an.
+- Das 60-Sekunden-Fenster beim Koppeln verlangt ein bereitliegendes WLAN-Passwort.
+- Das Umbenennen per Doppeltipp in der App ist schwer zu finden.
+- In Homey hängt die Anbindung vom Internet und von den Heatzy-Servern ab.
+- Die Bewertung der App bei Google Play ist niedrig, auch wenn ich keine Probleme hatte.
+
+## Quellen
+
+- [Heatzy Pilote Pro: Produktseite, Funktionen, Maße und Lieferumfang](https://heatzy.com/products/heatzy-pilote-pro) (Heatzy, Französisch, Preis am 30.11.2026 geprüft)
+- [Ein Produkt umbenennen oder löschen](https://wiki.heatzy.com/portal/fr/kb/articles/comment-renommer-supprimer-un-produit-24-1-2025-1) (Heatzy-Wiki, Französisch)
+- [Heatzy-Produkte jetzt in Homey integrierbar](https://heatzy.com/blogs/heatzy/les-produits-heatzy-homey) (Heatzy-Blog, 31. August 2026, Französisch)
+- [Heatzy-App für Homey](https://homey.app/de-de/app/com.heatzy/) (Homey App Store) und [Thread des Entwicklers](https://community.homey.app/t/app-pro-heatzy/76406) (Homey-Forum, Englisch)
+
+Rubrik: [Smart Home](/de/smart-home/).

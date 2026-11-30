@@ -1,0 +1,155 @@
+---
+layout: ../../layouts/GuideMdxPage.astro
+title: "Heatzy Pilote Pro getest: installatie op de stuurdraad en bediening met Homey Pro"
+description: "Praktijktest van drie Heatzy Pilote Pro-thermostaten op Blyss-radiatoren met stuurdraad: eenvoudige installatie met Wago-klemmen, wifi-koppeling, Heatzy-app, koppeling met Homey Pro en een Advanced Flow gemaakt door de AI van Homey."
+pubDate: "2026-11-30"
+updatedDate: "2026-11-30"
+guide: "test-heatzy-pilote-pro-fil-pilote-homey"
+market: "nl"
+lang: "nl"
+homeHref: "/nl/"
+minutesRead: 8
+heroImage: "/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-hero-1200.webp"
+---
+export const Photo = ({src, alt, caption, w, h, max}) => (
+  <figure style={{margin: '1.5rem auto', maxWidth: max || '520px'}}>
+    <img src={src} alt={alt} loading="lazy" decoding="async" width={w} height={h} style={{width: '100%', height: 'auto', borderRadius: '10px', border: '1px solid #e3e6ea'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>{caption}</figcaption>
+  </figure>
+);
+
+export const Pair = ({children}) => (
+  <div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1rem', margin: '1.5rem 0', alignItems: 'start'}}>{children}</div>
+);
+
+*Ook beschikbaar in het [Frans](/domotique/test-heatzy-pilote-pro-fil-pilote-homey/) en het [Engels](/en/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/).*
+
+*Thuis getest op 30 november 2026. Heatzy stelde de drie modules ter beschikking.*
+
+## Wat ik heb geïnstalleerd
+
+Heatzy stuurde me **drie Heatzy Pilote Pro**-modules. Ik heb ze op dezelfde dag geplaatst op drie elektrische **Blyss**-radiatoren met stuurdraad: de ouderslaapkamer, de kamer van Gabin en een derde kamer. Daarna heb ik ze toegevoegd aan mijn **Homey Pro**, die de rest van het huis al aanstuurt.
+
+De Pilote Pro zit tussen de voeding en de radiator. Hij geeft zijn opdrachten via de **stuurdraad** (*fil pilote*), de zwarte draad waarmee je een elektrische radiator aanstuurt zonder aan de elektronica te komen. Heatzy noemt de stuurdraad een standaard in Frankrijk; radiatoren uit andere landen hebben hem vaak niet. Volgens Heatzy voegt de module een temperatuursensor, een aanraakscherm en aanwezigheidsdetectie toe: je stelt een echte temperatuur in graden in, niet alleen de standen Comfort, Eco of Vorstbeveiliging.
+
+## Uitpakken: een voorbedrade module
+
+Volgens Heatzy zitten in de doos de module, twee muurschroeven, een dubbelzijdige plakstrip en een handleiding. De kabel zit al aan de module vast en de stuurdraad heeft een label "Pilot wire Black": vergissen is onmogelijk.
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-module-cable.webp" alt="Heatzy Pilote Pro net uitgepakt met opgerolde witte kabel en het label Pilot wire Black op de zwarte draad" caption="De module en de kabel, stuurdraad gelabeld. Foto: Emmanuel Sauvage" w={900} h={1200} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-visserie.webp" alt="Zakje schroeven en pluggen meegeleverd met de Heatzy Pilote Pro" caption="De meegeleverde schroeven voor muurbevestiging. Foto: Emmanuel Sauvage" w={900} h={1200} />
+</Pair>
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-notice.webp" alt="Papieren handleiding van de Heatzy Pilote Pro in het Frans: Contrôlez votre chauffage à distance" caption="De handleiding (in het Frans): 'Bedien uw verwarming op afstand'. Foto: Emmanuel Sauvage" w={1200} h={900} max="620px" />
+
+## De installatie, radiator per radiator
+
+De installatie was **eenvoudig en snel, zonder bijzondere kennis**. Per radiator volgde ik dezelfde stappen:
+
+1. **Stroom uitschakelen** via de groep van de radiatoren.
+2. **De radiator van de muur halen** om bij de inbouwdoos te komen.
+3. **Het zwarte kroonsteentje vervangen door drie Wago-klemmen**: één voor de fase, één voor de nul, één voor de stuurdraad.
+4. **De draden van de module** in de Wago-klemmen verbinden met die uit de muur en van de radiator: fase met fase, nul met nul, stuurdraad met stuurdraad.
+5. Radiator terughangen, stroom aan, dan koppelen.
+
+Wago-klemmen hebben een echt voordeel boven een kroonsteentje: elke draad klemt onder een hendel, zonder blind te schroeven achter de radiator, en je ziet meteen of de draad goed zit.
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-radiateur-blyss-depose.webp" alt="Elektrische Blyss-radiator van de muur gehaald en op de grond gelegd voor de muurbeugel" caption="De eerste Blyss-radiator van de beugel. Foto: Emmanuel Sauvage" w={900} h={1200} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-radiateur-depose-chambre-enfant.webp" alt="Radiator op de grond in een kinderkamer, onder de geopende inbouwdoos" caption="Hetzelfde in de kamer van Gabin. Foto: Emmanuel Sauvage" w={900} h={1200} />
+</Pair>
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-domino-fil-pilote-avant-2.webp" alt="Inbouwdoos met het oude zwarte kroonsteentje en de gelabelde stuurdraad vóór de installatie" caption="Vooraf: het oude zwarte kroonsteentje. Foto: Emmanuel Sauvage" w={900} h={1200} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-wago-boite-encastrement.webp" alt="Wago-hendelklemmen met oranje hendels aangesloten bij de uitgang van de inbouwdoos" caption="Achteraf: Wago-klemmen in plaats van het kroonsteentje. Foto: Emmanuel Sauvage" w={900} h={1200} />
+</Pair>
+
+## De verrassing: een stuurdraad die nergens op aangesloten was
+
+Dat is de ontdekking van deze test. Toen ik de inbouwdoos in de ouderslaapkamer opende, zag ik de zwarte draad van de radiator, met het label **"PILOTE"**, eindigen in een klein klemmetje op de montageplaat, **zonder ooit het kroonsteentje te bereiken** waar fase en nul aankwamen.
+
+Deze radiator kreeg dus geen enkele opdracht via zijn stuurdraad. Elke programmering via die draad (Comfort, Eco, Vorstbeveiliging) ging aan hem voorbij: hij volgde alleen zijn eigen instelling. De Heatzy loste dat meteen op, want de stuurdraad is nu op de module aangesloten.
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-boite-encastrement-fil-pilote-avant.webp" alt="Geopende inbouwdoos: kroonsteentje met fase en nul, en een zwarte draad met label PILOTE die los eindigt in een klein klemmetje op de plaat" caption="De draad 'PILOTE' eindigt in een apart klemmetje, los van het kroonsteentje: hij was nergens op aangesloten. Foto: Emmanuel Sauvage" w={900} h={1200} />
+
+Lijkt uw radiator met stuurdraad uw programmering te "negeren"? Haal hem van de muur en kijk: misschien is het hetzelfde verhaal.
+
+## Koppelen: 60 seconden voor het wifiwachtwoord
+
+Twee tips die ik vooraf had willen weten:
+
+- **Leg het wifiwachtwoord klaar voordat u het koppelen start.** Het venster duurt maar **60 seconden**. Heatzy vraagt een 2,4 GHz-netwerk.
+- **Om te koppelen drukt u 5 seconden op de knop helemaal links** op de module.
+
+Goed idee van Heatzy: **op de achterkant van de module staat een korte handleiding gedrukt.** Die herinnert je aan de stappen op het moment dat je ze nodig hebt. Daarom laat ik de meegeleverde plakstrip liggen, die haar zou bedekken: ik **schroef de module aan de muur**, en de handleiding blijft leesbaar als je hem eraf haalt.
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-installe-blyss.webp" alt="Heatzy Pilote Pro aangesloten naast een Blyss-radiator, scherm aan, tegen de muur vóór bevestiging" caption="Aangesloten en aan, vóór de bevestiging. Foto: Emmanuel Sauvage" w={900} h={1200} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-fixe-mur.webp" alt="Heatzy Pilote Pro aan de muur geschroefd boven de elektrische radiator, witte kabel langs de muur" caption="Boven de radiator aan de muur geschroefd. Foto: Emmanuel Sauvage" w={900} h={1200} />
+</Pair>
+
+## De Heatzy-app: eenvoudig, met één trucje
+
+Na het koppelen verschijnt de module in de Heatzy-app onder zijn technische ID, met de standen Uit, Comfort, Eco en Vorstbeveiliging. Om hem een echte naam te geven moest ik zoeken: **je tikt twee keer achter elkaar op de naam van de module**, zoals de [Heatzy-wiki](https://wiki.heatzy.com/portal/fr/kb/articles/comment-renommer-supprimer-un-produit-24-1-2025-1) (in het Frans) uitlegt. Niet intuïtief, maar snel als je het weet.
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-appli-module-ajoute.webp" alt="Heatzy-app: module toegevoegd met de knoppen Uit, Comfort, Eco en Vorstbeveiliging, ID verborgen" caption="De module in de Heatzy-app (ID vervaagd). Schermafbeelding: Emmanuel Sauvage" w={720} h={313} max="620px" />
+
+Op Google Play had de Heatzy-app op het moment van de test **1,7 van 5 bij 635 beoordelingen**. Bij ons ging toch **alles goed**: de drie modules werden zonder problemen toegevoegd, hernoemd en bediend.
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-appli-play-store.webp" alt="Google Play-pagina van de Heatzy-app: 1,7 van 5 bij 635 beoordelingen, PEGI 3" caption="De beoordeling van de app op Google Play op 30 november 2026. Schermafbeelding: Emmanuel Sauvage" w={600} h={472} max="420px" />
+
+## Koppeling met Homey Pro
+
+Aan de Homey-kant kwam het hierop neer: modules toevoegen in de Heatzy-app, hernoemen en daarna toevoegen aan de Homey Pro. Homey gebruikt de **Heatzy-app uit zijn App Store**. Dat is een community-app van Olivier Zalmanski, die Heatzy op zijn blog verwelkomde. Volgens de ontwikkelaar loopt hij via de cloud-API van Heatzy, niet via een lokale verbinding. Hij werkt dus met Homey Pro, maar niet met Homey Bridge.
+
+De modules werden meteen gevonden. De radiator in de ouderslaapkamer verscheen met zijn **ingestelde temperatuur (19 °C)** en de **gemeten temperatuur (20,5 °C)**, naast de luchtvochtigheid in de kamer.
+
+<Pair>
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-homey-nouvel-appareil-gabin.webp" alt="Homey: scherm Nieuwe apparaten gevonden met de radiator Gabin aangevinkt" caption="Homey vindt de module in de kamer van Gabin. Schermafbeelding: Emmanuel Sauvage" w={600} h={546} />
+  <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-homey-chambre-parent.webp" alt="Homey: ouderslaapkamer met radiator, ingesteld 19 graden, gemeten 20,5 graden, energie 0 W" caption="Ingesteld 19 °C, gemeten 20,5 °C. Schermafbeelding: Emmanuel Sauvage" w={495} h={1100} max="300px" />
+</Pair>
+
+## Een complete Advanced Flow, gemaakt door de AI van Homey
+
+Voor de ouderslaapkamer vroeg ik de AI van Homey om een Advanced Flow: **17 °C overdag en 18 °C 's nachts**. Hetzelfde principe als in mijn test van een [AI-agent die mijn Homey Advanced Flows maakt](/nl/ai-agent-homey-api-sleutel-advanced-flow/): één zin, en de flow verschijnt in het tabblad Flow.
+
+De gegenereerde flow, "Chauffage chambre Heatzy", doet veel meer dan twee tijdstippen:
+
+- **om 22.00 uur** zet hij de radiator op **18 °C**;
+- **om 7.00 uur** terug op **17 °C**;
+- bij elke wijziging van de ingestelde temperatuur **schakelt hij het Heatzy-schema uit**, zodat de app en Homey elkaar niet tegenspreken;
+- een derde tak reageert **op elke verandering van de gemeten temperatuur**: hij controleert of het **tussen 7.00 en 22.00 uur** is en vergelijkt de temperatuur met meerdere **drempels (16,5, 17,5, 18,5 en 21 °C)**, om de verschillende situaties overdag en 's nachts af te handelen.
+
+Een complete flow die rekening houdt met de gangbare situaties, in plaats van bij twee schema's te blijven.
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-homey-advanced-flow.webp" alt="Homey Advanced Flow Chauffage chambre Heatzy: triggers 22:00 en 07:00 die 18 °C en 17 °C instellen, Heatzy-schema uit en logica met temperatuurdrempels" caption="De Advanced Flow van de AI van Homey: dag- en nachttijden plus drempellogica (interface in het Frans). Schermafbeelding: Emmanuel Sauvage" w={1073} h={624} max="900px" />
+
+## En het verbruik?
+
+Daarvoor **heb ik nog te weinig ervaring**. Tijdens de test toonde Homey **0 W** voor de ouderslaapkamer. Logisch: de kamer was 20,5 °C bij een instelling van 19 °C, dus de radiator verwarmde niet. Ik werk dit artikel bij na een paar weken stoken, met wat ik echt meet.
+
+## Mijn oordeel na de installatie
+
+**Wat me beviel**
+
+- Een eenvoudige en snelle installatie zonder bijzondere kennis, op drie radiatoren in één dag.
+- De voorgemonteerde kabel en de gelabelde stuurdraad: geen twijfel bij het aansluiten.
+- De korte handleiding op de achterkant van de module.
+- De koppeling met Homey Pro, met ingestelde en gemeten temperatuur in dezelfde app als de rest van het huis.
+- Een gratis diagnose: de installatie bracht een nooit aangesloten stuurdraad aan het licht.
+
+**Goed om te weten**
+
+- Een stuurdraad is nodig. Zonder biedt Heatzy de Pilote Relais aan.
+- Het koppelvenster van 60 seconden vraagt om een klaarliggend wifiwachtwoord.
+- Hernoemen met een dubbele tik in de app is niet makkelijk te vinden.
+- In Homey hangt de koppeling af van internet en de servers van Heatzy.
+- De beoordeling van de app op Google Play is laag, al had ik geen enkel probleem.
+
+## Bronnen
+
+- [Heatzy Pilote Pro: productpagina, functies, afmetingen en inhoud van de doos](https://heatzy.com/products/heatzy-pilote-pro) (Heatzy, in het Frans, prijs gecontroleerd op 30-11-2026)
+- [Een product hernoemen of verwijderen](https://wiki.heatzy.com/portal/fr/kb/articles/comment-renommer-supprimer-un-produit-24-1-2025-1) (Heatzy-wiki, in het Frans)
+- [Heatzy-producten nu te koppelen aan Homey](https://heatzy.com/blogs/heatzy/les-produits-heatzy-homey) (Heatzy-blog, 31 augustus 2026, in het Frans)
+- [Heatzy-app voor Homey](https://homey.app/nl-nl/app/com.heatzy/) (Homey App Store) en [topic van de ontwikkelaar](https://community.homey.app/t/app-pro-heatzy/76406) (Homey-forum, in het Engels)

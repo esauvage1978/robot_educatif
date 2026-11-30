@@ -1,0 +1,34 @@
+---
+/**
+ * Pages MDX traduites (src/pages/{en,uk,ca,de,it,es,nl}/…) d'un article domotique sur le gabarit « guide d'achat ».
+ * Frontmatter attendu : title, description, pubDate, updatedDate, guide (slug FR), market, lang, htmlLang?, homeHref?, shareDescription?
+ */
+import GuideArticleLayout from './GuideArticleLayout.astro';
+import { domotiqueGuideFor, type GuideMarket } from '../data/guideTemplates/domotique';
+
+const fm = (Astro.props as any).frontmatter ?? Astro.props;
+const market = (fm.market || 'us') as GuideMarket;
+const guide = domotiqueGuideFor(fm.guide, market);
+if (!guide) throw new Error(`[GuideMdxPage] gabarit introuvable : ${fm.guide} / ${market}`);
+const path = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
+const articlePath = path.endsWith('/') ? path : `${path}/`;
+const minutes = Number(fm.minutesRead);
+---
+
+<GuideArticleLayout
+	guide={guide}
+	title={fm.title}
+	description={fm.description}
+	pubDate={new Date(fm.pubDate)}
+	updatedDate={fm.updatedDate ? new Date(fm.updatedDate) : undefined}
+	articleSlug={fm.engagementSlug || articlePath.replace(/^\/|\/$/g, '').replace(/\//g, '-')}
+	articlePath={articlePath}
+	lang={fm.lang || 'en'}
+	htmlLang={fm.htmlLang}
+	market={market}
+	homeHref={fm.homeHref || '/en/'}
+	shareDescription={fm.shareDescription}
+	minutes={Number.isFinite(minutes) && minutes > 0 ? minutes : undefined}
+>
+	<slot />
+</GuideArticleLayout>
