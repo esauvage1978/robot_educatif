@@ -3,7 +3,7 @@
  * Gabarit « guide d'achat » (maquette validée par Emmanuel Sauvage le 29/11/2026, en test).
  * Blocs : fil d'Ariane, titre + chapeau + auteur, illustration, « La réponse en 30 secondes »,
  * points à vérifier (cartes sur ordinateur, liste repliable sur mobile), fiches produits,
- * texte de l'article (MDX), FAQ en accordéon (JSON-LD FAQPage fidèle), « À lire aussi ».
+ * sommaire sticky local, texte de l'article (MDX), FAQ en accordéon (JSON-LD FAQPage fidèle), « À lire aussi ».
  * Branché uniquement sur les articles listés dans src/data/guideTemplates/index.ts.
  */
 import '../styles/global.css';
@@ -17,6 +17,7 @@ import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.ast
 import StructuredDataFaq from '../components/StructuredDataFaq.astro';
 import AffiliateDisclosure from '../components/AffiliateDisclosure.astro';
 import GuideIcon from '../components/guide-template/GuideIcon.astro';
+import GuideLocalToc from '../components/guide-template/GuideLocalToc.astro';
 import GuideProductCard from '../components/guide-template/GuideProductCard.astro';
 import GuidePageRating from '../components/guide-template/GuidePageRating.astro';
 import ArticleQuestionForm from '../components/ArticleQuestionForm.astro';
@@ -214,6 +215,9 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 					</figure>
 				</header>
 
+				<div class="gt-body">
+					<GuideLocalToc />
+					<div class="gt-body__main">
 				<section class="gt-answer" aria-labelledby="gt-answer-title">
 					<div class="gt-answer__icon"><GuideIcon name="bolt" size={26} /></div>
 					<div class="gt-answer__body">
@@ -334,6 +338,8 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 					<GuidePageRating />
 					<ArticleQuestionForm lang="fr" pageTitle={title} />
 				</section>
+					</div>
+				</div>
 			</div>
 		</main>
 		<Footer suppressPagePathTracking={preview} />

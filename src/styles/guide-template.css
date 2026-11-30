@@ -372,3 +372,76 @@
 .guide-tpl .gt-before:not(:has(*)) { display: none; }
 .guide-tpl .gt-engage__row:not(:has(*)) { display: none; }
 .guide-tpl .gt-hero--text .gt-hero__text, .guide-tpl .gt-hero:not(:has(.gt-hero__media img)) .gt-hero__text { max-width: 60rem; }
+
+
+/* Sommaire sticky local (lot 0) : rail a droite des 1024px, liste repliable sur mobile.
+   Le heros et le fil d'Ariane restent sur toute la largeur du .gt-wrap. */
+.guide-tpl .gt-body { width: 100%; }
+.guide-tpl .gt-body__main { min-width: 0; }
+.guide-tpl .gt-toc {
+	background: var(--gt-card);
+	border: 1px solid var(--gt-border);
+	border-radius: var(--gt-radius);
+	box-shadow: var(--gt-shadow);
+	padding: 1rem 1.1rem 1.15rem;
+	margin: 0 0 1.75rem;
+}
+.guide-tpl .gt-toc__title {
+	font-family: Georgia, 'Times New Roman', serif;
+	color: var(--gt-green);
+	font-size: 1.05rem;
+	font-weight: 700;
+	margin: 0 0 0.55rem;
+}
+.guide-tpl .gt-toc__list { list-style: none; margin: 0; padding: 0; }
+.guide-tpl .gt-toc__list li { margin: 0.28rem 0; }
+.guide-tpl .gt-toc__list a {
+	color: var(--gt-muted);
+	text-decoration: none;
+	font-size: 0.9rem;
+	line-height: 1.35;
+	display: block;
+	border-left: 3px solid transparent;
+	padding: 0.15rem 0 0.15rem 0.65rem;
+}
+.guide-tpl .gt-toc__list a:hover { color: var(--gt-green); text-decoration: underline; }
+.guide-tpl .gt-toc__list a.is-active,
+.guide-tpl .gt-toc__list a[aria-current='true'] {
+	color: var(--gt-green);
+	font-weight: 700;
+	border-left-color: var(--gt-green);
+}
+.guide-tpl .gt-toc__desktop { display: none; }
+.guide-tpl .gt-toc__mobile { display: block; }
+.guide-tpl .gt-toc__summary {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	cursor: pointer;
+	list-style: none;
+}
+.guide-tpl .gt-toc__summary::-webkit-details-marker { display: none; }
+.guide-tpl .gt-toc__summary .gt-toc__title { margin: 0; }
+.guide-tpl .gt-toc__chev { color: var(--gt-muted); }
+.guide-tpl .gt-toc__mobile[open] .gt-toc__chev { transform: rotate(180deg); }
+.guide-tpl .gt-toc__mobile .gt-toc__list { margin-top: 0.7rem; }
+@media (min-width: 1024px) {
+	.guide-tpl .gt-body {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) 230px;
+		gap: 1.75rem;
+		align-items: start;
+	}
+	.guide-tpl .gt-toc {
+		order: 2;
+		position: sticky;
+		top: 5.5rem;
+		max-height: calc(100vh - 7rem);
+		overflow: auto;
+		margin: 0;
+		z-index: 2;
+	}
+	.guide-tpl .gt-body__main { order: 1; }
+	.guide-tpl .gt-toc__desktop { display: block; }
+	.guide-tpl .gt-toc__mobile { display: none; }
+}
