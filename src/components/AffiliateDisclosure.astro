@@ -1,7 +1,7 @@
 ---
 interface Props {
 	variant?: 'full' | 'compact';
-	locale?: 'fr' | 'en' | 'de' | 'it' | 'es';
+	locale?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
 	html?: string;
 }
 
@@ -18,6 +18,7 @@ const bodies: Record<string, string> = {
 	de: '<strong>Hinweis:</strong> Dieser Artikel enthält Amazon-Partnerlinks. Als Amazon-Partner verdienen wir an qualifizierten Käufen, ohne Mehrkosten für Sie.',
 	it: '<strong>Informativa:</strong> Questa guida contiene link affiliati Amazon. In qualità di Associate Amazon percepiamo una commissione sugli acquisti idonei, senza costi aggiuntivi.',
 	es: '<strong>Aviso:</strong> Esta guía incluye enlaces de afiliado de Amazon. Como Asociado de Amazon obtenemos ingresos por compras cualificadas, sin coste extra para usted.',
+	nl: '<strong>Let op:</strong> Deze gids bevat affiliatelinks naar Amazon. Als Amazon-partner verdienen wij aan in aanmerking komende aankopen, zonder extra kosten voor u.',
 };
 const inner = html || bodies[locale] || defaultFr;
 ---
