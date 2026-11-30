@@ -125,6 +125,12 @@ It is a complete flow that takes common situations into account instead of stopp
 
 <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-homey-advanced-flow.webp" alt="Homey Advanced Flow Chauffage chambre Heatzy: 22:00 and 07:00 triggers setting 18 °C and 17 °C, Heatzy schedule turned off, and temperature threshold logic" caption="The Advanced Flow built by Homey's AI: day and night times plus threshold logic (interface in French). Screenshot: Emmanuel Sauvage" w={1073} h={624} max="900px" />
 
+## All 3 radiators run from Homey
+
+The result shows in Homey's **Climate** view, which groups the three equipped radiators: **Gabin** at 18.4 °C for a **17.0 °C** setpoint, **Chambre parent** (parents' room) at 17.3 °C for **17.0 °C** and **Arthur** at 18.0 °C for **17.0 °C**, filed under the zones Chambre d'enfants, Chambre de maître and Chambre Enfant 2. All three modules follow the 17 °C daytime setpoint set by the flow: control is centralised, in the same place as the rest of the house.
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-homey-climat-3-radiateurs.webp" alt="Homey Climate view: radiators Gabin 18.4 °C, Chambre parent 17.3 °C and Arthur 18.0 °C, all with a 17.0 °C setpoint, plus three bedroom zones" caption="The 3 radiators at the 17 °C daytime setpoint in Homey's Climate view (interface in French). Screenshot: Emmanuel Sauvage" w={600} h={1177} max="340px" />
+
 ## What about energy use?
 
 I **do not have enough hindsight yet**. During the test, Homey showed **0 W** for our bedroom. That made sense: the room was at 20.5 °C for a 19 °C setpoint, so the radiator was not heating. I will update this article after a few weeks of heating, with what I actually measure.

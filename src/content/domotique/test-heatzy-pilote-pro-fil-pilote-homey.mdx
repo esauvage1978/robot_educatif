@@ -120,6 +120,12 @@ C'est un flow complet, qui prend en compte les situations courantes au lieu de s
 
 <Photo src="/images/domotique/heatzy-pilote-pro/heatzy-homey-advanced-flow.webp" alt="Advanced Flow Homey Chauffage chambre Heatzy : déclencheurs 22:00 et 07:00 qui règlent 18 °C et 17 °C, désactivation de la programmation Heatzy et logique de seuils de température" caption="L'Advanced Flow généré par l'IA de Homey : horaires de jour et de nuit, plus une logique de seuils. Capture : Emmanuel Sauvage" w={1073} h={624} max="900px" />
 
+## Les 3 radiateurs pilotés depuis Homey
+
+Le résultat se lit dans la vue **Climat** de Homey, qui regroupe les trois radiateurs équipés : **Gabin** à 18,4 °C pour une consigne de **17,0 °C**, **Chambre parent** à 17,3 °C pour **17,0 °C** et **Arthur** à 18,0 °C pour **17,0 °C**, rangés dans les zones Chambre d'enfants, Chambre de maître et Chambre Enfant 2. Les trois modules suivent bien la consigne de jour de 17 °C fixée par le flow : le pilotage est centralisé, au même endroit que le reste de la maison.
+
+<Photo src="/images/domotique/heatzy-pilote-pro/heatzy-homey-climat-3-radiateurs.webp" alt="Vue Climat de Homey : radiateurs Gabin 18,4 °C, Chambre parent 17,3 °C et Arthur 18,0 °C, tous avec une consigne de 17,0 °C, et les zones Chambre d'enfants, Chambre de maître et Chambre Enfant 2" caption="Les 3 radiateurs à la consigne de jour de 17 °C dans la vue Climat de Homey. Capture : Emmanuel Sauvage" w={600} h={1177} max="340px" />
+
 ## Et la consommation ?
 
 Je n'ai **pas encore de recul**. Au moment du test, Homey affichait **0 W** pour la chambre parents. C'était logique : la pièce était à 20,5 °C pour une consigne de 19 °C, donc le radiateur ne chauffait pas. Je mettrai cet article à jour après quelques semaines de chauffe, avec ce que je mesure vraiment.

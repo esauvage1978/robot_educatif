@@ -74,7 +74,7 @@ export const heatzyPiloteProEn: GuideTemplate = {
 			shop: {
 				label: 'heatzy.com',
 				url: 'https://heatzy.com/products/heatzy-pilote-pro',
-				price: '€79.00',
+				price: 'EUR 79.00',
 				date: '30 November 2026',
 			},
 		},
