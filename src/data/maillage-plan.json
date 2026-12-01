@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-25T10:29:46.069Z",
-  "pageCount": 1063,
+  "generatedAt": "2026-12-01T07:45:27.393Z",
+  "pageCount": 1084,
   "outbound": {
     "/about/": [
       {
@@ -110,10 +110,6 @@
     ],
     "/ca/accessories/": [
       {
-        "href": "/ca/black-friday/",
-        "title": "Black Friday 2026 — educational robots and smart home"
-      },
-      {
         "href": "/ca/price-drops/",
         "title": "Price Drops"
       },
@@ -124,6 +120,10 @@
       {
         "href": "/ca/",
         "title": "Coding robots & smart home — guides for Canada"
+      },
+      {
+        "href": "/ca/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
+        "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
       },
       {
         "href": "/ca/price-drops/how-we-measure/",
@@ -146,16 +146,16 @@
     ],
     "/ca/black-friday/": [
       {
+        "href": "/ca/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
+        "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
+      },
+      {
         "href": "/ca/price-drops/how-we-measure/",
         "title": "HOW WE Measure"
       },
       {
         "href": "/ca/price-drops/",
         "title": "Price Drops"
-      },
-      {
-        "href": "/ca/accessories/",
-        "title": "Accessories for the boards and robots already covered"
       }
     ],
     "/ca/educational-robot-christmas-gifts-2026/": [
@@ -168,8 +168,8 @@
         "title": "HOW WE Measure"
       },
       {
-        "href": "/ca/smart-home/esp32-smart-home-project-ideas/",
-        "title": "Esp32 Smart Home Project Ideas"
+        "href": "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       }
     ],
     "/ca/": [
@@ -182,8 +182,8 @@
         "title": "Esp32 Smart Home Project Ideas"
       },
       {
-        "href": "/ca/black-friday/",
-        "title": "Black Friday 2026 — educational robots and smart home"
+        "href": "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       }
     ],
     "/ca/price-drops/how-we-measure/": [
@@ -212,10 +212,6 @@
       {
         "href": "/ca/accessories/",
         "title": "Accessories for the boards and robots already covered"
-      },
-      {
-        "href": "/ca/smart-home/esp32-smart-home-project-ideas/",
-        "title": "Esp32 Smart Home Project Ideas"
       }
     ],
     "/ca/smart-home/esp32-smart-home-project-ideas/": [
@@ -224,12 +220,40 @@
         "title": "HOW WE Measure"
       },
       {
-        "href": "/ca/price-drops/",
-        "title": "Price Drops"
+        "href": "/ca/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
+        "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
       },
       {
-        "href": "/ca/accessories/",
-        "title": "Accessories for the boards and robots already covered"
+        "href": "/ca/price-drops/",
+        "title": "Price Drops"
+      }
+    ],
+    "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/": [
+      {
+        "href": "/ca/educational-robot-christmas-gifts-2026/",
+        "title": "Educational Robot Christmas Gifts 2026"
+      },
+      {
+        "href": "/ca/black-friday/",
+        "title": "Black Friday 2026 — educational robots and smart home"
+      },
+      {
+        "href": "/ca/best-programmable-robot-for-kids/",
+        "title": "Best Programmable Robot FOR Kids"
+      }
+    ],
+    "/ca/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/": [
+      {
+        "href": "/ca/black-friday/",
+        "title": "Black Friday 2026 — educational robots and smart home"
+      },
+      {
+        "href": "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
+      },
+      {
+        "href": "/ca/smart-home/esp32-smart-home-project-ideas/",
+        "title": "Esp32 Smart Home Project Ideas"
       }
     ],
     "/calculateur-budget-robot-classe/": [
@@ -266,12 +290,12 @@
         "title": "Quel robot acheter pour un enfant de 6 ans ? Guide cadeaux Noël 2026"
       },
       {
-        "href": "/programmation/python/",
-        "title": "Python débutant — parcours gratuit en 10 leçons (2026)"
+        "href": "/domotique/test-gmktec-m6-ultra-serveur-domotique-home-assistant/",
+        "title": "Test GMKtec M6 Ultra en serveur domotique : Home Assistant, Homey et assistant vocal local"
       },
       {
-        "href": "/raspberry-pi-3-vs-4-vs-5-comparatif-2026/",
-        "title": "Raspberry Pi 3 vs 4 vs 5 : lequel acheter en 2026 ? Comparatif et tableau"
+        "href": "/programmation/python/",
+        "title": "Python débutant — parcours gratuit en 10 leçons (2026)"
       }
     ],
     "/compatibilite-makeblock/": [
@@ -462,12 +486,12 @@
         "title": "Tale-Bot Pro von Matatalab: Test, Erfahrungen und Alter (5–9 Jahre)"
       },
       {
-        "href": "/de/mbot-aktivitaet-entfernung-messen/",
-        "title": "mBot-Aktivität: Entfernungen messen (Ultraschallsensor)"
+        "href": "/de/smart-home/heatzy-pilote-pro-test-steuerdraht-homey/",
+        "title": "Heatzy Pilote Pro im Test: Montage am Steuerdraht und Steuerung mit Homey Pro"
       },
       {
-        "href": "/de/zubehoer/",
-        "title": "Zubehör für die bereits vorgestellten Roboter und Boards"
+        "href": "/de/mbot-aktivitaet-entfernung-messen/",
+        "title": "mBot-Aktivität: Entfernungen messen (Ultraschallsensor)"
       }
     ],
     "/de/bildungsroboter-2026-2027-kalender-kaufberater/": [
@@ -1274,12 +1298,12 @@
         "title": "Tale-Bot Pro von Matatalab: Test, Erfahrungen und Alter (5–9 Jahre)"
       },
       {
-        "href": "/de/ab-welchem-alter-programmieren-kinder/",
-        "title": "Ab welchem Alter programmieren Kinder? Leitfaden 2026"
+        "href": "/de/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra als Smart-Home-Server: Home Assistant, Homey und lokaler Sprachassistent"
       },
       {
-        "href": "/de/vier-gewinnt-python-6-komplettes-spiel/",
-        "title": "Vier gewinnt in Python, Kapitel 6: die ganze Partie"
+        "href": "/de/ab-welchem-alter-programmieren-kinder/",
+        "title": "Ab welchem Alter programmieren Kinder? Leitfaden 2026"
       }
     ],
     "/de/python-datentypen-eingabe/": [
@@ -1572,8 +1596,8 @@
         "title": "Home Assistant auf Raspberry Pi 5 installieren: Anleitung 2026 (DE)"
       },
       {
-        "href": "/de/smart-home/raspberry-pi-wetterstation-bme280/",
-        "title": "Wetterstation mit BME280 am Raspberry Pi und SQLite-Historie"
+        "href": "/de/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra als Smart-Home-Server: Home Assistant, Homey und lokaler Sprachassistent"
       }
     ],
     "/de/smart-home/erste-smart-home-geraete-kaufen/": [
@@ -1662,16 +1686,16 @@
     ],
     "/de/smart-home/esphome-ota-updates/": [
       {
+        "href": "/de/smart-home/garagentor-vernetzt/",
+        "title": "Garagentor Vernetzt"
+      },
+      {
+        "href": "/de/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra als Smart-Home-Server: Home Assistant, Homey und lokaler Sprachassistent"
+      },
+      {
         "href": "/de/smart-home/error/",
         "title": "Error"
-      },
-      {
-        "href": "/de/smart-home/homey-pro-mini-auspacken-einrichtung/",
-        "title": "Homey Pro mini: Auspacken und Einrichtung (Teil 1)"
-      },
-      {
-        "href": "/de/smart-home/smarte-steckdosen/",
-        "title": "Smarte Steckdosen (Schuko) für Home Assistant: Ratgeber 2026"
       }
     ],
     "/de/smart-home/fehlercodes-stoerungen-zigbee-home-assistant-shelly/": [
@@ -1698,8 +1722,8 @@
         "title": "Home Assistant, Jeedom, Homey: FHEM-Alternative und welche Smart-Home-Zentrale?"
       },
       {
-        "href": "/de/smart-home/smart-home-mietwohnung-ohne-bohren/",
-        "title": "Smart Home in der Mietwohnung: was ohne Bohren geht (DE, AT, CH)"
+        "href": "/de/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra als Smart-Home-Server: Home Assistant, Homey und lokaler Sprachassistent"
       }
     ],
     "/de/smart-home/garagentor-smartphone-esp32-esphome/": [
@@ -1728,6 +1752,34 @@
       {
         "href": "/de/smart-home/esphome-ota-updates/",
         "title": "ESPHome-OTA-Updates ohne Kabel"
+      }
+    ],
+    "/de/smart-home/gmktec-m6-ultra-home-assistant-server/": [
+      {
+        "href": "/de/smart-home/fehlercodes-stoerungen-zigbee-home-assistant-shelly/",
+        "title": "Fehlercodes Stoerungen Zigbee Home Assistant Shelly"
+      },
+      {
+        "href": "/de/smart-home/smart-home-protokolle-zigbee-wifi-thread-matter/",
+        "title": "Smart-Home-Protokolle: Zigbee, WLAN, Z-Wave, Thread und Matter erklärt"
+      },
+      {
+        "href": "/de/smart-home/smart-home-2027-home-assistant-homey-jeedom-alexa/",
+        "title": "Smart Home 2027: Home Assistant, Homey, Jeedom oder Alexa im Vergleich"
+      }
+    ],
+    "/de/smart-home/heatzy-pilote-pro-test-steuerdraht-homey/": [
+      {
+        "href": "/de/smart-home/welche-smart-home-zentrale-fuer-einsteiger/",
+        "title": "Welche Smart-Home-Zentrale für Einsteiger?"
+      },
+      {
+        "href": "/de/smart-home/saugroboter-home-assistant/",
+        "title": "Saugroboter mit Home Assistant: Marken, Integration und lokale Steuerung"
+      },
+      {
+        "href": "/de/smart-home/smart-home-2027-home-assistant-homey-jeedom-alexa/",
+        "title": "Smart Home 2027: Home Assistant, Homey, Jeedom oder Alexa im Vergleich"
       }
     ],
     "/de/smart-home/home-assistant-2026-10-matter-reolink-tuya-batterien/": [
@@ -1768,8 +1820,8 @@
         "title": "Garagentor per Smartphone: ESP32, ESPHome und Home Assistant"
       },
       {
-        "href": "/de/smart-home/einstieg/",
-        "title": "Smart Home für Einsteiger (DE, AT, CH): wo anfangen 2026?"
+        "href": "/de/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra als Smart-Home-Server: Home Assistant, Homey und lokaler Sprachassistent"
       }
     ],
     "/de/smart-home/home-assistant-notstrom-usv/": [
@@ -1806,12 +1858,12 @@
         "title": "ElectroHobby.es-Kit ausgepackt: 2 ESP32-DevKit, ESP32-C3 Super Mini und Sensoren (Geschenk der Marke)"
       },
       {
-        "href": "/de/smart-home/fehlercodes-stoerungen-zigbee-home-assistant-shelly/",
-        "title": "Fehlercodes Stoerungen Zigbee Home Assistant Shelly"
+        "href": "/de/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra als Smart-Home-Server: Home Assistant, Homey und lokaler Sprachassistent"
       },
       {
-        "href": "/de/smart-home/smart-home-glossar/",
-        "title": "Smart-Home-Glossar: wichtige Begriffe"
+        "href": "/de/smart-home/fehlercodes-stoerungen-zigbee-home-assistant-shelly/",
+        "title": "Fehlercodes Stoerungen Zigbee Home Assistant Shelly"
       }
     ],
     "/de/smart-home/homey-pro-mini-auspacken-einrichtung/": [
@@ -1820,12 +1872,12 @@
         "title": "Garagentor Vernetzt"
       },
       {
-        "href": "/de/smart-home/ersatzteile-sensoren-kompatible-guenstiger/",
-        "title": "Ersatzteile Sensoren Kompatible Guenstiger"
+        "href": "/de/smart-home/heatzy-pilote-pro-test-steuerdraht-homey/",
+        "title": "Heatzy Pilote Pro im Test: Montage am Steuerdraht und Steuerung mit Homey Pro"
       },
       {
-        "href": "/de/smart-home/themen/",
-        "title": "Themen"
+        "href": "/de/smart-home/ersatzteile-sensoren-kompatible-guenstiger/",
+        "title": "Ersatzteile Sensoren Kompatible Guenstiger"
       }
     ],
     "/de/smart-home/": [
@@ -1840,6 +1892,20 @@
       {
         "href": "/de/smart-home/matter-thread-zigbee-wifi-protokoll-wahl-2027/",
         "title": "Matter, Thread, Zigbee oder Wi-Fi 2027: Unterschiede und Protokollwahl"
+      }
+    ],
+    "/de/smart-home/ki-agent-homey-api-schluessel-advanced-flow/": [
+      {
+        "href": "/de/smart-home/heatzy-pilote-pro-test-steuerdraht-homey/",
+        "title": "Heatzy Pilote Pro im Test: Montage am Steuerdraht und Steuerung mit Homey Pro"
+      },
+      {
+        "href": "/de/smart-home/smart-home-protokolle-zigbee-wifi-thread-matter/",
+        "title": "Smart-Home-Protokolle: Zigbee, WLAN, Z-Wave, Thread und Matter erklärt"
+      },
+      {
+        "href": "/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/",
+        "title": "Kompatibilitaetsmatrix Home Assistant Homey Zigbee Matter"
       }
     ],
     "/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/": [
@@ -1880,8 +1946,8 @@
         "title": "Smart-Home-Anfängerfehler (FAQ)"
       },
       {
-        "href": "/de/smart-home/esp32-esphome-temperatursensor/",
-        "title": "ESP32-Temperatursensor mit ESPHome für Home Assistant"
+        "href": "/de/smart-home/ki-agent-homey-api-schluessel-advanced-flow/",
+        "title": "Ein KI-Agent erstellt meine Homey Advanced Flows per API-Schlüssel"
       }
     ],
     "/de/smart-home/projekte/": [
@@ -1946,12 +2012,12 @@
         "title": "Saugroboter mit Home Assistant: Marken, Integration und lokale Steuerung"
       },
       {
-        "href": "/de/smart-home/smarte-steckdosen/",
-        "title": "Smarte Steckdosen (Schuko) für Home Assistant: Ratgeber 2026"
+        "href": "/de/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra als Smart-Home-Server: Home Assistant, Homey und lokaler Sprachassistent"
       },
       {
-        "href": "/de/smart-home/",
-        "title": "Smart-Home-Ratgeber für Deutschland, Österreich und die Schweiz"
+        "href": "/de/smart-home/smarte-steckdosen/",
+        "title": "Smarte Steckdosen (Schuko) für Home Assistant: Ratgeber 2026"
       }
     ],
     "/de/smart-home/saugroboter-home-assistant/": [
@@ -1984,16 +2050,16 @@
     ],
     "/de/smart-home/saugroboter-unter-200-euro/": [
       {
+        "href": "/de/smart-home/heatzy-pilote-pro-test-steuerdraht-homey/",
+        "title": "Heatzy Pilote Pro im Test: Montage am Steuerdraht und Steuerung mit Homey Pro"
+      },
+      {
         "href": "/de/smart-home/smart-home-mietwohnung-ohne-bohren/",
         "title": "Smart Home in der Mietwohnung: was ohne Bohren geht (DE, AT, CH)"
       },
       {
         "href": "/de/smart-home/matter-1-6-neue-funktionen-nfc-einrichtung/",
         "title": "Matter 1.6 (17. Juni 2026): NFC, Multi-Admin und Auswirkungen auf Smart Home"
-      },
-      {
-        "href": "/de/smart-home/smart-home-glossar/",
-        "title": "Smart-Home-Glossar: wichtige Begriffe"
       }
     ],
     "/de/smart-home/saugroboter-wischstation-selbstreinigung/": [
@@ -2016,12 +2082,12 @@
         "title": "Smart-Home-Trends 2027: CES, mmWave, lokale KI und Energie ohne Abo"
       },
       {
-        "href": "/de/smart-home/garagentor-vernetzt/",
-        "title": "Garagentor Vernetzt"
+        "href": "/de/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra als Smart-Home-Server: Home Assistant, Homey und lokaler Sprachassistent"
       },
       {
-        "href": "/de/smart-home/homey-pro-mini-auspacken-einrichtung/",
-        "title": "Homey Pro mini: Auspacken und Einrichtung (Teil 1)"
+        "href": "/de/smart-home/garagentor-vernetzt/",
+        "title": "Garagentor Vernetzt"
       }
     ],
     "/de/smart-home/smart-home-anfaengerfehler-faq/": [
@@ -2030,12 +2096,12 @@
         "title": "Vernetztes Garagentor: NodOn-Relais und Homey Pro"
       },
       {
-        "href": "/de/smart-home/zigbee2mqtt-oder-zha-home-assistant/",
-        "title": "Zigbee2MQTT oder ZHA in Home Assistant: welche Lösung?"
+        "href": "/de/smart-home/ki-agent-homey-api-schluessel-advanced-flow/",
+        "title": "Ein KI-Agent erstellt meine Homey Advanced Flows per API-Schlüssel"
       },
       {
-        "href": "/de/smart-home/fehlercodes-stoerungen-zigbee-home-assistant-shelly/",
-        "title": "Fehlercodes Stoerungen Zigbee Home Assistant Shelly"
+        "href": "/de/smart-home/zigbee2mqtt-oder-zha-home-assistant/",
+        "title": "Zigbee2MQTT oder ZHA in Home Assistant: welche Lösung?"
       }
     ],
     "/de/smart-home/smart-home-einstieg-kompletter-leitfaden/": [
@@ -2090,8 +2156,8 @@
         "title": "Heimautomatisierung: erste Smart-Home-Automatisierungen"
       },
       {
-        "href": "/de/smart-home/smart-home-trends-2027-ces-mmwave-lokale-ki-energie/",
-        "title": "Smart-Home-Trends 2027: CES, mmWave, lokale KI und Energie ohne Abo"
+        "href": "/de/smart-home/heatzy-pilote-pro-test-steuerdraht-homey/",
+        "title": "Heatzy Pilote Pro im Test: Montage am Steuerdraht und Steuerung mit Homey Pro"
       }
     ],
     "/de/smart-home/smart-home-trends-2027-ces-mmwave-lokale-ki-energie/": [
@@ -2142,12 +2208,12 @@
         "title": "Saugroboter mit Home Assistant: Marken, Integration und lokale Steuerung"
       },
       {
-        "href": "/de/smart-home/raspberry-pi-wetterstation-bme280/",
-        "title": "Wetterstation mit BME280 am Raspberry Pi und SQLite-Historie"
+        "href": "/de/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra als Smart-Home-Server: Home Assistant, Homey und lokaler Sprachassistent"
       },
       {
-        "href": "/de/smart-home/solar-aussenkamera-iegeek/",
-        "title": "Solar-Außenkamera: Kaufberatung ieGeek (S7, ZY-C2, ZS-GX4S, ZY-G4)"
+        "href": "/de/smart-home/raspberry-pi-wetterstation-bme280/",
+        "title": "Wetterstation mit BME280 am Raspberry Pi und SQLite-Historie"
       }
     ],
     "/de/smart-home/welche-esp32-platine-smart-home/": [
@@ -2918,16 +2984,16 @@
     ],
     "/en/buying-guides/": [
       {
+        "href": "/en/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
+      },
+      {
         "href": "/en/educational-robot-over-1000/",
         "title": "Educational robots over 1,000 euros: an expert guide (2026)"
       },
       {
         "href": "/en/mbot-ultrasonic-1-measure-distance/",
         "title": "mBot ultrasonic sensor (1/4): measure a distance"
-      },
-      {
-        "href": "/en/scratch-school-home-getting-started/",
-        "title": "Scratch at school or home: where to start in 2026?"
       }
     ],
     "/en/cheap-educational-robot-tradeoffs/": [
@@ -3636,12 +3702,12 @@
         "title": "Connect Four in Python (1/6) — grid spec and 6×7 data structure"
       },
       {
-        "href": "/en/mbot-ultrasonic-3-parking-sensor/",
-        "title": "mBot ultrasonic sensor (3/4): a better parking radar"
+        "href": "/en/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
-        "href": "/en/eilik-desktop-companion/",
-        "title": "Eilik: a desktop companion, not a coding kit"
+        "href": "/en/mbot-ultrasonic-3-parking-sensor/",
+        "title": "mBot ultrasonic sensor (3/4): a better parking radar"
       }
     ],
     "/en/mbot-my-first-educational-robot/": [
@@ -3790,12 +3856,12 @@
         "title": "ZHA — « Failed to probe » / appairage impossible"
       },
       {
-        "href": "/en/smart-home/esp32-esphome-temperature-sensor/",
-        "title": "ESP32 + ESPHome room sensor for Home Assistant"
+        "href": "/en/smart-home/ai-agent-homey-api-key-advanced-flow/",
+        "title": "An AI agent builds my Homey Advanced Flows with an API key"
       },
       {
-        "href": "/en/smart-home/smart-home-2027-home-assistant-homey-jeedom-alexa/",
-        "title": "Smart home 2027: Home Assistant vs Homey vs Jeedom vs Alexa"
+        "href": "/en/smart-home/esp32-esphome-temperature-sensor/",
+        "title": "ESP32 + ESPHome room sensor for Home Assistant"
       }
     ],
     "/en/mbot2-vs-cyberpi/": [
@@ -3916,12 +3982,12 @@
         "title": "Python intermediate: regular expressions (the re module)"
       },
       {
-        "href": "/en/python-todo-course/",
-        "title": "A todo notebook in Python, six chapters"
+        "href": "/en/smart-home/ai-agent-homey-api-key-advanced-flow/",
+        "title": "An AI agent builds my Homey Advanced Flows with an API key"
       },
       {
-        "href": "/en/",
-        "title": "Coding robots & smart home — guides for UK, US & Canada"
+        "href": "/en/python-todo-course/",
+        "title": "A todo notebook in Python, six chapters"
       }
     ],
     "/en/programming-gifts-for-teens/": [
@@ -4500,16 +4566,16 @@
     ],
     "/en/python-loops-for-while/": [
       {
+        "href": "/en/smart-home/ai-agent-homey-api-key-advanced-flow/",
+        "title": "An AI agent builds my Homey Advanced Flows with an API key"
+      },
+      {
         "href": "/en/smart-home/error/sonoff-zbmini-l2-led-blink/",
         "title": "Sonoff ZBMini-L2 — clignotement LED (sans neutre / charge < 3 W)"
       },
       {
         "href": "/en/python-journal-course/",
         "title": "A log journal CLI in Python, six chapters"
-      },
-      {
-        "href": "/en/class-robot-budget-calculator/",
-        "title": "Class Robot Budget Calculator"
       }
     ],
     "/en/python-mini-terminal-game/": [
@@ -5058,6 +5124,20 @@
         "title": "Sonoff ZBDongle-E — EZSP / pilote Ember (firmware 7.4+)"
       }
     ],
+    "/en/smart-home/ai-agent-homey-api-key-advanced-flow/": [
+      {
+        "href": "/en/smart-home/error/hue-motion-red-led-zigbee/",
+        "title": "Hue Motion — LED rouge au passage (Zigbee / pile)"
+      },
+      {
+        "href": "/en/smart-home/error/mbot-motor-reverse/",
+        "title": "mBot — moteur qui tourne à l’envers"
+      },
+      {
+        "href": "/en/smart-home/matter-1-6-new-features-nfc-setup/",
+        "title": "Matter 1.6 (17 June 2026): NFC pairing, multi-admin and your smart home"
+      }
+    ],
     "/en/smart-home/begin-smart-home-complete-guide/": [
       {
         "href": "/en/best-robot-for-a-10-year-old/",
@@ -5068,8 +5148,8 @@
         "title": "Raspberry Pi PIR motion sensor for Home Assistant lighting"
       },
       {
-        "href": "/en/smart-home/which-esp32-board-for-smart-home/",
-        "title": "Which ESP32 board for smart home: classic, S3, C3, C6 or H2?"
+        "href": "/en/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       }
     ],
     "/en/smart-home/best-zigbee-dongle-home-assistant/": [
@@ -5082,8 +5162,8 @@
         "title": "Smart home guides for the UK and US"
       },
       {
-        "href": "/en/smart-home/error/tapo-p110-klap-1002/",
-        "title": "Tapo P110 — erreur 1002 / KLAP handshake failed (HA)"
+        "href": "/en/smart-home/garage-door-smartphone-esp32-esphome/",
+        "title": "Open your garage door from your phone with ESP32, ESPHome and Home Assistant"
       }
     ],
     "/en/smart-home/buying-guides/": [
@@ -5134,12 +5214,12 @@
         "title": "Connected Garage Door"
       },
       {
-        "href": "/en/smart-home/error/shelly-dimmer-calibration-failed/",
-        "title": "Shelly Dimmer 2 — calibration failed (flicker / charge < 10 W)"
+        "href": "/en/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
-        "href": "/en/smart-home/robot-vacuums/",
-        "title": "Robot vacuum cleaners: choose well and integrate them with Home Assistant"
+        "href": "/en/smart-home/projects/electric-gate-from-phone/",
+        "title": "Operate an electric gate from your phone"
       }
     ],
     "/en/smart-home/error/": [
@@ -5278,16 +5358,16 @@
     ],
     "/en/smart-home/first-smart-home-automations/": [
       {
+        "href": "/en/smart-home/error/switchbot-hub2-matter-sync/",
+        "title": "SwitchBot Hub 2 — Matter bridge sync error (limite entités)"
+      },
+      {
         "href": "/en/smart-home/esphome-ota-updates/",
         "title": "ESPHome OTA updates without a cable"
       },
       {
         "href": "/en/smart-home/error/shelly-offline/",
         "title": "Shelly — « Device offline » / injoignable"
-      },
-      {
-        "href": "/en/smart-home/error/zha-probe-failed/",
-        "title": "ZHA — « Failed to probe » / appairage impossible"
       }
     ],
     "/en/smart-home/first-smart-home-devices-to-buy/": [
@@ -5314,8 +5394,8 @@
         "title": "Sonoff ZBDongle-E — EZSP / pilote Ember (firmware 7.4+)"
       },
       {
-        "href": "/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/",
-        "title": "Smart-home protocols: Zigbee, Wi-Fi, Thread, Matter"
+        "href": "/en/smart-home/ai-agent-homey-api-key-advanced-flow/",
+        "title": "An AI agent builds my Homey Advanced Flows with an API key"
       }
     ],
     "/en/smart-home/garage-door-nodon-relay-homey/": [
@@ -5356,11 +5436,15 @@
         "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
       },
       {
-        "href": "/en/smart-home/esp32-projects/ws2812-led-lighting/",
-        "title": "WS2812 LED lighting on ESP32 with ESPHome"
+        "href": "/en/smart-home/spare-parts-sensors-compatible-budget/",
+        "title": "Spare Parts Sensors Compatible Budget"
       }
     ],
     "/en/smart-home/getting-started/": [
+      {
+        "href": "/en/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
+        "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
+      },
       {
         "href": "/en/smart-home/esp32-projects/",
         "title": "ESP32 projects with ESPHome and Home Assistant"
@@ -5368,10 +5452,34 @@
       {
         "href": "/en/smart-home/best-zigbee-dongle-home-assistant/",
         "title": "Best Zigbee dongle for Home Assistant (2026): compared"
+      }
+    ],
+    "/en/smart-home/gmktec-m6-ultra-home-assistant-server/": [
+      {
+        "href": "/en/smart-home/robot-vacuums/",
+        "title": "Robot vacuum cleaners: choose well and integrate them with Home Assistant"
       },
       {
-        "href": "/en/smart-home/raspberry-pi-co2-scd41-home-assistant/",
-        "title": "Raspberry Pi CO₂ sensor (SCD41) with Home Assistant and MQTT"
+        "href": "/en/smart-home/raspberry-pi-door-sensor-notification/",
+        "title": "Door reed sensor on Raspberry Pi with phone notifications"
+      },
+      {
+        "href": "/en/smart-home/home-assistant/",
+        "title": "Home Assistant: installation, Zigbee and Raspberry Pi projects"
+      }
+    ],
+    "/en/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/": [
+      {
+        "href": "/en/smart-home/error/homey-zigbee-full/",
+        "title": "Homey Pro / Mini — « Zigbee network full »"
+      },
+      {
+        "href": "/en/smart-home/robot-vacuum-navigation-lidar-camera-gyro/",
+        "title": "Robot vacuum navigation: LiDAR, camera or gyro—what actually changes"
+      },
+      {
+        "href": "/en/smart-home/error/arduino-permission-denied-linux/",
+        "title": "Arduino / mBlock — permission denied sur le port série (Linux)"
       }
     ],
     "/en/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/": [
@@ -5390,16 +5498,16 @@
     ],
     "/en/smart-home/home-assistant-backup-power-ups/": [
       {
+        "href": "/en/smart-home/error/tapo-c220-rtsp-401/",
+        "title": "Tapo C220 — flux RTSP/ONVIF coupé (Error 401)"
+      },
+      {
         "href": "/en/smart-home/electrohobby-esp32-kit-unboxing/",
         "title": "ElectroHobby.es kit unboxing: 2 ESP32 DevKit boards, ESP32-C3 Super Mini and sensors (gifted)"
       },
       {
         "href": "/en/smart-home/raspberry-pi-weather-station-bme280/",
         "title": "Raspberry Pi weather station with BME280 and SQLite history (step-by-step)"
-      },
-      {
-        "href": "/en/smart-home/smart-home-2027-home-assistant-homey-jeedom-alexa/",
-        "title": "Smart home 2027: Home Assistant vs Homey vs Jeedom vs Alexa"
       }
     ],
     "/en/smart-home/home-assistant-green-vs-raspberry-pi-5/": [
@@ -5488,16 +5596,16 @@
     ],
     "/en/smart-home/install-esphome-home-assistant/": [
       {
-        "href": "/en/smart-home/esp32-projects/ws2812-led-lighting/",
-        "title": "WS2812 LED lighting on ESP32 with ESPHome"
-      },
-      {
         "href": "/en/smart-home/error/sonoff-zbmini-l2-led-blink/",
         "title": "Sonoff ZBMini-L2 — clignotement LED (sans neutre / charge < 3 W)"
       },
       {
         "href": "/en/smart-home/error/shelly-pro-3em-negative-power/",
         "title": "Shelly Pro 3EM — puissance négative (CT)"
+      },
+      {
+        "href": "/en/smart-home/error/tapo-p110-klap-1002/",
+        "title": "Tapo P110 — erreur 1002 / KLAP handshake failed (HA)"
       }
     ],
     "/en/smart-home/install-home-assistant-raspberry-pi-5/": [
@@ -5506,12 +5614,12 @@
         "title": "Sonoff Bridge Pro — coordinateur offline (eWeLink)"
       },
       {
-        "href": "/en/smart-home/raspberry-pi-pir-motion-lighting/",
-        "title": "Raspberry Pi PIR motion sensor for Home Assistant lighting"
+        "href": "/en/smart-home/error/tapo-p110-klap-1002/",
+        "title": "Tapo P110 — erreur 1002 / KLAP handshake failed (HA)"
       },
       {
-        "href": "/en/smart-home/smart-home-beginner-mistakes-faq/",
-        "title": "Smart home beginner mistakes (FAQ)"
+        "href": "/en/smart-home/raspberry-pi-pir-motion-lighting/",
+        "title": "Raspberry Pi PIR motion sensor for Home Assistant lighting"
       }
     ],
     "/en/smart-home/matter-1-6-new-features-nfc-setup/": [
@@ -5572,16 +5680,16 @@
     ],
     "/en/smart-home/raspberry-pi-pir-motion-lighting/": [
       {
-        "href": "/en/smart-home/error/switchbot-hub2-matter-sync/",
-        "title": "SwitchBot Hub 2 — Matter bridge sync error (limite entités)"
-      },
-      {
-        "href": "/en/smart-home/esp32-projects/ws2812-led-lighting/",
-        "title": "WS2812 LED lighting on ESP32 with ESPHome"
-      },
-      {
         "href": "/en/smart-home/error/aqara-hub-m3-matter-migration/",
         "title": "Aqara Hub M3 — erreur migration Matter / perte capteurs Zigbee"
+      },
+      {
+        "href": "/en/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/",
+        "title": "Matter, Thread, Zigbee or Wi-Fi in 2027: differences and which to choose"
+      },
+      {
+        "href": "/en/smart-home/esp32-smart-home-project-ideas/",
+        "title": "Esp32 Smart Home Project Ideas"
       }
     ],
     "/en/smart-home/raspberry-pi-pir-motion-sensor-lighting/": [
@@ -5674,12 +5782,12 @@
         "title": "mBot3 release date rumors and alternatives (mBot2 Rover, 2026)"
       },
       {
-        "href": "/en/smart-home/projects/electric-gate-from-phone/",
-        "title": "Operate an electric gate from your phone"
+        "href": "/en/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
-        "href": "/en/smart-home/error/homey-mini-bootloop-usb/",
-        "title": "Homey Mini — LED rouge fixe, bootloop (alimentation USB-C)"
+        "href": "/en/smart-home/projects/electric-gate-from-phone/",
+        "title": "Operate an electric gate from your phone"
       }
     ],
     "/en/smart-home/smart-home-2027-home-assistant-homey-jeedom-alexa/": [
@@ -5688,12 +5796,12 @@
         "title": "Shelly — « Device offline » / injoignable"
       },
       {
-        "href": "/en/smart-home/error/aqara-thermostat-calibration/",
-        "title": "Aqara T1 — écart de température / vanne qui claque"
+        "href": "/en/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
-        "href": "/en/smart-home/raspberry-pi-weather-station-bme280/",
-        "title": "Raspberry Pi weather station with BME280 and SQLite history (step-by-step)"
+        "href": "/en/smart-home/error/aqara-thermostat-calibration/",
+        "title": "Aqara T1 — écart de température / vanne qui claque"
       }
     ],
     "/en/smart-home/smart-home-beginner-mistakes-faq/": [
@@ -5726,16 +5834,16 @@
     ],
     "/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/": [
       {
+        "href": "/en/smart-home/error/tapo-p110-klap-1002/",
+        "title": "Tapo P110 — erreur 1002 / KLAP handshake failed (HA)"
+      },
+      {
         "href": "/en/smart-home/flash-esp32-esphome/",
         "title": "Flash an ESP32 with ESPHome (USB, boot)"
       },
       {
         "href": "/en/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/",
         "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
-      },
-      {
-        "href": "/en/smart-home/error/homey-mini-bootloop-usb/",
-        "title": "Homey Mini — LED rouge fixe, bootloop (alimentation USB-C)"
       }
     ],
     "/en/smart-home/smart-home-renters-no-drilling/": [
@@ -5856,12 +5964,12 @@
         "title": "Homey — Cloud Bridge disconnected / ETIMEDOUT"
       },
       {
-        "href": "/en/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/",
-        "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
+        "href": "/en/smart-home/esp32-projects/ws2812-led-lighting/",
+        "title": "WS2812 LED lighting on ESP32 with ESPHome"
       },
       {
-        "href": "/en/smart-home/getting-started-guides/",
-        "title": "Getting started in home automation: beginner guides hub"
+        "href": "/en/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/",
+        "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
       }
     ],
     "/en/smart-home/zigbee2mqtt-vs-zha-home-assistant/": [
@@ -5978,16 +6086,16 @@
     ],
     "/es/10-proyectos-mbot-gratis-clase/": [
       {
+        "href": "/es/mbot3-fecha-lanzamiento-rumores-mbot2-rover-alternativas/",
+        "title": "mBot3: fecha de lanzamiento, rumores y alternativas (mBot2 Rover, 2026)"
+      },
+      {
         "href": "/es/conecta-4-python-1-tablero/",
         "title": "Conecta 4 en Python, capítulo 1: el tablero 6×7"
       },
       {
         "href": "/es/conecta-4-python-4-cuatro-en-linea/",
         "title": "Conecta 4 en Python, capítulo 4: cuatro en línea"
-      },
-      {
-        "href": "/es/domotica/camara-vigilancia-exterior-solar-iegeek/",
-        "title": "Cámara de vigilancia exterior solar: cómo elegir (ieGeek S7, ZY-C2, ZS-GX4S, ZY-G4)"
       }
     ],
     "/es/a-que-edad-empezar-programacion-ninos/": [
@@ -6092,8 +6200,8 @@
         "title": "mBlock 5, app o Python: ¿qué software para el mBot?"
       },
       {
-        "href": "/es/domotica/temas/",
-        "title": "Temas"
+        "href": "/es/domotica/prueba-heatzy-pilote-pro-hilo-piloto-homey/",
+        "title": "Prueba del Heatzy Pilote Pro: instalación con hilo piloto y control con Homey Pro"
       }
     ],
     "/es/actividad-scratch-el-cuadrado/": [
@@ -6190,8 +6298,8 @@
         "title": "Raspberry Pi 3 vs 4 vs 5: ¿cuál comprar en 2026?"
       },
       {
-        "href": "/es/mbot-vs-lego-robot/",
-        "title": "mBot vs robot LEGO: ¿cuál es mejor?"
+        "href": "/es/domotica/temas/",
+        "title": "Temas"
       }
     ],
     "/es/conecta-4-python-1-tablero/": [
@@ -6204,8 +6312,8 @@
         "title": "Proyectos"
       },
       {
-        "href": "/es/mbot3-fecha-lanzamiento-rumores-mbot2-rover-alternativas/",
-        "title": "mBot3: fecha de lanzamiento, rumores y alternativas (mBot2 Rover, 2026)"
+        "href": "/es/regalo-navidad-robot-educativo-2026/",
+        "title": "Regalo Navidad Robot Educativo 2026"
       }
     ],
     "/es/conecta-4-python-2-gravedad/": [
@@ -6288,8 +6396,8 @@
         "title": "¿Qué robot educativo elegir en 2026?"
       },
       {
-        "href": "/es/domotica/mejor-dongle-zigbee-home-assistant/",
-        "title": "Mejor dongle Zigbee para Home Assistant (2026): comparativa"
+        "href": "/es/domotica/agente-ia-homey-clave-api-advanced-flow/",
+        "title": "Un agente de IA crea mis Advanced Flows de Homey con una clave API"
       }
     ],
     "/es/crear-cuenta-mblock/": [
@@ -6334,6 +6442,20 @@
         "title": "Glosario de domótica: términos esenciales"
       }
     ],
+    "/es/domotica/agente-ia-homey-clave-api-advanced-flow/": [
+      {
+        "href": "/es/domotica/puerta-garaje-conectada/",
+        "title": "Puerta Garaje Conectada"
+      },
+      {
+        "href": "/es/domotica/home-assistant-green-vs-raspberry-pi-5/",
+        "title": "Home Assistant Green vs Raspberry Pi 5: ¿cuál elegir (2026)?"
+      },
+      {
+        "href": "/es/domotica/temas/",
+        "title": "Temas"
+      }
+    ],
     "/es/domotica/bases-cableado-esp32-gpio/": [
       {
         "href": "/es/accesorios/",
@@ -6358,8 +6480,8 @@
         "title": "Temas"
       },
       {
-        "href": "/es/domotica/primeros-dispositivos-domotica-comprar/",
-        "title": "Primeros dispositivos de domótica a comprar"
+        "href": "/es/domotica/prueba-heatzy-pilote-pro-hilo-piloto-homey/",
+        "title": "Prueba del Heatzy Pilote Pro: instalación con hilo piloto y control con Homey Pro"
       }
     ],
     "/es/domotica/codigos-error-solucion-zigbee-home-assistant-shelly/": [
@@ -6386,8 +6508,8 @@
         "title": "Proyectos"
       },
       {
-        "href": "/es/domotica/enchufes-inteligentes/",
-        "title": "Enchufes inteligentes para Home Assistant en España: guía 2026"
+        "href": "/es/domotica/esp32-esphome-sensor-temperatura/",
+        "title": "Sensor de temperatura ESP32 + ESPHome para Home Assistant: tutorial completo"
       }
     ],
     "/es/domotica/domotica-alquiler-sin-obras/": [
@@ -6424,12 +6546,12 @@
         "title": "Crear una cuenta de mBlock 5"
       },
       {
-        "href": "/es/domotica/esp32-esphome-sensor-temperatura/",
-        "title": "Sensor de temperatura ESP32 + ESPHome para Home Assistant: tutorial completo"
-      },
-      {
         "href": "/es/domotica/robot-aspirador-menos-200-euros/",
         "title": "Robot aspirador por menos de 200 €: selección 2026"
+      },
+      {
+        "href": "/es/domotica/raspberry-pi-co2-scd41-home-assistant/",
+        "title": "Sensor CO2 SCD41 en Raspberry Pi + Home Assistant: tutorial con código"
       }
     ],
     "/es/domotica/error/": [
@@ -6452,12 +6574,12 @@
         "title": "Proyectos"
       },
       {
-        "href": "/es/domotica/matter-thread-zigbee-wifi-que-protocolo-2027/",
-        "title": "Matter, Thread, Zigbee o Wi-Fi en 2027: diferencias y qué protocolo elegir"
+        "href": "/es/domotica/esp32-esphome-sensor-temperatura/",
+        "title": "Sensor de temperatura ESP32 + ESPHome para Home Assistant: tutorial completo"
       },
       {
-        "href": "/es/domotica/primeros-dispositivos-domotica-comprar/",
-        "title": "Primeros dispositivos de domótica a comprar"
+        "href": "/es/domotica/matter-thread-zigbee-wifi-que-protocolo-2027/",
+        "title": "Matter, Thread, Zigbee o Wi-Fi en 2027: diferencias y qué protocolo elegir"
       }
     ],
     "/es/domotica/esp32-esphome-sensor-temperatura/": [
@@ -6480,12 +6602,12 @@
         "title": "Cámara de vigilancia exterior solar: cómo elegir (ieGeek S7, ZY-C2, ZS-GX4S, ZY-G4)"
       },
       {
-        "href": "/es/domotica/unboxing-kit-electrohobby-esp32/",
-        "title": "Unboxing del kit ElectroHobby.es: 2 ESP32 DevKit, ESP32-C3 Super Mini y sensores (producto cedido)"
+        "href": "/es/domotica/prueba-heatzy-pilote-pro-hilo-piloto-homey/",
+        "title": "Prueba del Heatzy Pilote Pro: instalación con hilo piloto y control con Homey Pro"
       },
       {
-        "href": "/es/domotica/matter-thread-zigbee-wifi-que-protocolo-2027/",
-        "title": "Matter, Thread, Zigbee o Wi-Fi en 2027: diferencias y qué protocolo elegir"
+        "href": "/es/domotica/unboxing-kit-electrohobby-esp32/",
+        "title": "Unboxing del kit ElectroHobby.es: 2 ESP32 DevKit, ESP32-C3 Super Mini y sensores (producto cedido)"
       }
     ],
     "/es/domotica/glosario-domotica/": [
@@ -6652,8 +6774,8 @@
         "title": "Matriz Compatibilidad Home Assistant Homey Zigbee Matter"
       },
       {
-        "href": "/es/domotica/enchufes-inteligentes/",
-        "title": "Enchufes inteligentes para Home Assistant en España: guía 2026"
+        "href": "/es/domotica/errores-principiante-domotica-faq/",
+        "title": "Errores de principiante en domótica (FAQ)"
       }
     ],
     "/es/domotica/primeras-automatizaciones-domotica/": [
@@ -6700,16 +6822,12 @@
     ],
     "/es/domotica/proyectos/": [
       {
-        "href": "/es/domotica/puerta-garaje-conectada/",
-        "title": "Puerta Garaje Conectada"
+        "href": "/es/mblock-que-software/",
+        "title": "mBlock 5, app o Python: ¿qué software para el mBot?"
       },
       {
         "href": "/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/",
         "title": "Matriz Compatibilidad Home Assistant Homey Zigbee Matter"
-      },
-      {
-        "href": "/es/mblock-que-software/",
-        "title": "mBlock 5, app o Python: ¿qué software para el mBot?"
       },
       {
         "href": "/es/python-conecta-4-1-cuadricula/",
@@ -6730,18 +6848,32 @@
         "title": "Actualizaciones OTA ESPHome sin cable"
       }
     ],
+    "/es/domotica/prueba-heatzy-pilote-pro-hilo-piloto-homey/": [
+      {
+        "href": "/es/domotica/puerta-garaje-conectada/",
+        "title": "Puerta Garaje Conectada"
+      },
+      {
+        "href": "/es/domotica/raspberry-pi-sensor-puerta-notificacion/",
+        "title": "Sensor de apertura de puerta (reed) en Raspberry Pi con notificación al móvil"
+      },
+      {
+        "href": "/es/domotica/robot-aspirador-home-assistant/",
+        "title": "Robot aspirador compatible con Home Assistant: marcas e integración"
+      }
+    ],
     "/es/domotica/puerta-garaje-conectada/": [
+      {
+        "href": "/es/python-packaging-pyproject/",
+        "title": "pyproject.toml: empaquetado moderno en Python"
+      },
+      {
+        "href": "/es/domotica/prueba-heatzy-pilote-pro-hilo-piloto-homey/",
+        "title": "Prueba del Heatzy Pilote Pro: instalación con hilo piloto y control con Homey Pro"
+      },
       {
         "href": "/es/domotica/codigos-error-solucion-zigbee-home-assistant-shelly/",
         "title": "Codigos Error Solucion Zigbee Home Assistant Shelly"
-      },
-      {
-        "href": "/es/domotica/proyectos/",
-        "title": "Proyectos"
-      },
-      {
-        "href": "/es/domotica/unboxing-kit-electrohobby-esp32/",
-        "title": "Unboxing del kit ElectroHobby.es: 2 ESP32 DevKit, ESP32-C3 Super Mini y sensores (producto cedido)"
       }
     ],
     "/es/domotica/puerta-garaje-rele-nodon-homey/": [
@@ -6764,12 +6896,12 @@
         "title": "Eilik: un compañero de mesa, no un kit de código"
       },
       {
-        "href": "/es/domotica/matter-1-6-novedades-nfc-casa-inteligente/",
-        "title": "Matter 1.6 (17 junio 2026): NFC, multi-admin y hogar inteligente"
+        "href": "/es/domotica/test-gmktec-m6-ultra-servidor-domotica-home-assistant/",
+        "title": "GMKtec M6 Ultra como servidor de domótica: Home Assistant, Homey y asistente de voz local"
       },
       {
-        "href": "/es/domotica/instalar-home-assistant-raspberry-pi-5/",
-        "title": "Instalar Home Assistant en Raspberry Pi 5: guía completa 2026"
+        "href": "/es/domotica/matter-1-6-novedades-nfc-casa-inteligente/",
+        "title": "Matter 1.6 (17 junio 2026): NFC, multi-admin y hogar inteligente"
       }
     ],
     "/es/domotica/que-box-domotica-elegir-principiante/": [
@@ -6844,16 +6976,16 @@
     ],
     "/es/domotica/raspberry-pi-sensor-puerta-notificacion/": [
       {
+        "href": "/es/domotica/test-gmktec-m6-ultra-servidor-domotica-home-assistant/",
+        "title": "GMKtec M6 Ultra como servidor de domótica: Home Assistant, Homey y asistente de voz local"
+      },
+      {
         "href": "/es/domotica/test-homey-pro-unboxing-instalacion/",
         "title": "Prueba del Homey Pro: unboxing e instalación (parte 1)"
       },
       {
         "href": "/es/domotica/sensor-temperatura-zigbee/",
         "title": "Sensor temperatura Zigbee Home Assistant: comparativa 2026"
-      },
-      {
-        "href": "/es/domotica/primeros-dispositivos-domotica-comprar/",
-        "title": "Primeros dispositivos de domótica a comprar"
       }
     ],
     "/es/domotica/repuestos-sensores-compatibles-baratos/": [
@@ -6862,12 +6994,12 @@
         "title": "Glosario de domótica: términos esenciales"
       },
       {
-        "href": "/es/domotica/raspberry-pi-sensor-movimiento-luces/",
-        "title": "PIR en Raspberry Pi: luces con Home Assistant"
+        "href": "/es/domotica/agente-ia-homey-clave-api-advanced-flow/",
+        "title": "Un agente de IA crea mis Advanced Flows de Homey con una clave API"
       },
       {
-        "href": "/es/domotica/proyectos-esp32-domotica/",
-        "title": "10 proyectos ESP32 para domótica con ESPHome y Home Assistant"
+        "href": "/es/domotica/raspberry-pi-sensor-movimiento-luces/",
+        "title": "PIR en Raspberry Pi: luces con Home Assistant"
       }
     ],
     "/es/domotica/respaldo-electrico-home-assistant/": [
@@ -6956,16 +7088,16 @@
     ],
     "/es/domotica/temas/": [
       {
+        "href": "/es/black-friday/",
+        "title": "Black Friday 2026 — robots educativos y domótica"
+      },
+      {
         "href": "/es/domotica/enchufes-inteligentes/",
         "title": "Enchufes inteligentes para Home Assistant en España: guía 2026"
       },
       {
         "href": "/es/domotica/tendencias-domotica-2027-ces-mmwave-ia-local-energia/",
         "title": "Tendencias domótica 2027: CES, mmWave, IA local y energía sin suscripción"
-      },
-      {
-        "href": "/es/domotica/proyectos/",
-        "title": "Proyectos"
       }
     ],
     "/es/domotica/tendencias-domotica-2027-ces-mmwave-ia-local-energia/": [
@@ -6980,6 +7112,20 @@
       {
         "href": "/es/domotica/glosario-domotica/",
         "title": "Glosario de domótica: términos esenciales"
+      }
+    ],
+    "/es/domotica/test-gmktec-m6-ultra-servidor-domotica-home-assistant/": [
+      {
+        "href": "/es/domotica/robot-aspirador-menos-200-euros/",
+        "title": "Robot aspirador por menos de 200 €: selección 2026"
+      },
+      {
+        "href": "/es/domotica/que-placa-esp32-domotica/",
+        "title": "Qué placa ESP32 elegir para domótica: ESP32, S3, C3, C6 o H2"
+      },
+      {
+        "href": "/es/domotica/temas/",
+        "title": "Temas"
       }
     ],
     "/es/domotica/test-homey-pro-mini-unboxing-instalacion/": [
@@ -7012,16 +7158,16 @@
     ],
     "/es/domotica/unboxing-kit-electrohobby-esp32/": [
       {
-        "href": "/es/domotica/puerta-garaje-conectada/",
-        "title": "Puerta Garaje Conectada"
-      },
-      {
         "href": "/es/domotica/temas/",
         "title": "Temas"
       },
       {
         "href": "/es/domotica/zigbee2mqtt-o-zha-home-assistant/",
         "title": "Zigbee2MQTT o ZHA: cuál elegir para Home Assistant"
+      },
+      {
+        "href": "/es/domotica/proyectos/porton-electrico-desde-el-telefono/",
+        "title": "Abrir un portón eléctrico desde el teléfono"
       }
     ],
     "/es/domotica/zigbee2mqtt-o-zha-home-assistant/": [
@@ -7062,8 +7208,8 @@
         "title": "Conecta 4 en Python, capítulo 4: cuatro en línea"
       },
       {
-        "href": "/es/regalo-navidad-robot-educativo-2026/",
-        "title": "Regalo Navidad Robot Educativo 2026"
+        "href": "/es/mbot3-fecha-lanzamiento-rumores-mbot2-rover-alternativas/",
+        "title": "mBot3: fecha de lanzamiento, rumores y alternativas (mBot2 Rover, 2026)"
       }
     ],
     "/es/ideas-regalo-robotica-por-edad/": [
@@ -7132,8 +7278,8 @@
         "title": "Equipo de robótica para inquilinos: qué elegir sin taller"
       },
       {
-        "href": "/es/mbot3-fecha-lanzamiento-rumores-mbot2-rover-alternativas/",
-        "title": "mBot3: fecha de lanzamiento, rumores y alternativas (mBot2 Rover, 2026)"
+        "href": "/es/domotica/tendencias-domotica-2027-ces-mmwave-ia-local-energia/",
+        "title": "Tendencias domótica 2027: CES, mmWave, IA local y energía sin suscripción"
       }
     ],
     "/es/lego-education-computer-science-ai-2026-alternativas-spike-prime/": [
@@ -7310,12 +7456,12 @@
         "title": "Robot programable para 8 años: bloques y sensores"
       },
       {
-        "href": "/es/mblock-online-sin-instalar/",
-        "title": "mBlock online (ide.mblock.cc): programar sin instalar"
+        "href": "/es/domotica/agente-ia-homey-clave-api-advanced-flow/",
+        "title": "Un agente de IA crea mis Advanced Flows de Homey con una clave API"
       },
       {
-        "href": "/es/domotica/raspberry-pi-sensor-movimiento-luces/",
-        "title": "PIR en Raspberry Pi: luces con Home Assistant"
+        "href": "/es/mblock-online-sin-instalar/",
+        "title": "mBlock online (ide.mblock.cc): programar sin instalar"
       }
     ],
     "/es/mbot-mi-primer-robot-educativo/": [
@@ -7328,8 +7474,8 @@
         "title": "Robot aspirador por menos de 200 €: selección 2026"
       },
       {
-        "href": "/es/domotica/primeras-automatizaciones-domotica/",
-        "title": "Primeras automatizaciones domóticas útiles"
+        "href": "/es/mbot-vs-lego-robot/",
+        "title": "mBot vs robot LEGO: ¿cuál es mejor?"
       }
     ],
     "/es/mbot-opinion-vale-la-pena/": [
@@ -7348,23 +7494,19 @@
     ],
     "/es/mbot-ultrasonidos-4-ralentizar-obstaculo/": [
       {
-        "href": "/es/python-packaging-pyproject/",
-        "title": "pyproject.toml: empaquetado moderno en Python"
-      },
-      {
         "href": "/es/conecta-4-python-4-cuatro-en-linea/",
         "title": "Conecta 4 en Python, capítulo 4: cuatro en línea"
       },
       {
         "href": "/es/lego-education-computer-science-ai-2026-alternativas-spike-prime/",
         "title": "LEGO Education Computer Science & AI (2026): precio y alternativas a Spike"
+      },
+      {
+        "href": "/es/domotica/proyectos/porton-electrico-desde-el-telefono/",
+        "title": "Abrir un portón eléctrico desde el teléfono"
       }
     ],
     "/es/mbot-vs-lego-robot/": [
-      {
-        "href": "/es/black-friday/",
-        "title": "Black Friday 2026 — robots educativos y domótica"
-      },
       {
         "href": "/es/arduino-c/",
         "title": "Aprender Arduino C — recorrido de robótica para principiantes"
@@ -7372,6 +7514,10 @@
       {
         "href": "/es/robot-programable-5-anos/",
         "title": "Robot a los 5 años sin pantalla: Botley, Bee-Bot o Code & Go"
+      },
+      {
+        "href": "/es/domotica/matter-thread-zigbee-wifi-que-protocolo-2027/",
+        "title": "Matter, Thread, Zigbee o Wi-Fi en 2027: diferencias y qué protocolo elegir"
       }
     ],
     "/es/mbot-vs-mbot2/": [
@@ -7454,8 +7600,8 @@
         "title": "Instalar Home Assistant en Raspberry Pi 5: guía completa 2026"
       },
       {
-        "href": "/es/mbot-vs-lego-robot/",
-        "title": "mBot vs robot LEGO: ¿cuál es mejor?"
+        "href": "/es/domotica/domotica-alquiler-sin-obras/",
+        "title": "Domótica en alquiler: ¿qué se puede instalar sin obras?"
       }
     ],
     "/es/primeros-pasos-mblock-5/": [
@@ -7552,8 +7698,8 @@
         "title": "Robot programable para niños de 10 años: mejores opciones (2026)"
       },
       {
-        "href": "/es/mbot-ultrasonidos-4-ralentizar-obstaculo/",
-        "title": "mBot ultrasonidos (4/4): ralentizar ante obstáculo"
+        "href": "/es/domotica/puerta-garaje-conectada/",
+        "title": "Puerta Garaje Conectada"
       }
     ],
     "/es/python-pathlib/": [
@@ -7576,12 +7722,12 @@
         "title": "Regalo Navidad Robot Educativo 2026"
       },
       {
-        "href": "/es/10-proyectos-mbot-gratis-clase/",
-        "title": "10 proyectos mBot gratis para el aula (fichas PDF + soluciones)"
+        "href": "/es/domotica/prueba-heatzy-pilote-pro-hilo-piloto-homey/",
+        "title": "Prueba del Heatzy Pilote Pro: instalación con hilo piloto y control con Homey Pro"
       },
       {
-        "href": "/es/actividad-mbot-medir-distancias/",
-        "title": "Actividad mBot: medir distancias (sensor ultrasónico)"
+        "href": "/es/10-proyectos-mbot-gratis-clase/",
+        "title": "10 proyectos mBot gratis para el aula (fichas PDF + soluciones)"
       }
     ],
     "/es/raspberry-pi-3-primeros-pasos/": [
@@ -7628,16 +7774,16 @@
     ],
     "/es/raspberry-pi-5-que-ram/": [
       {
+        "href": "/es/domotica/prueba-heatzy-pilote-pro-hilo-piloto-homey/",
+        "title": "Prueba del Heatzy Pilote Pro: instalación con hilo piloto y control con Homey Pro"
+      },
+      {
         "href": "/es/domotica/que-box-domotica-elegir-principiante/",
         "title": "Qué box domótica elegir (principiante)"
       },
       {
         "href": "/es/robot-programable-10-anos/",
         "title": "Robot programable para niños de 10 años: mejores opciones (2026)"
-      },
-      {
-        "href": "/es/domotica/camara-vigilancia-exterior-solar-iegeek/",
-        "title": "Cámara de vigilancia exterior solar: cómo elegir (ieGeek S7, ZY-C2, ZS-GX4S, ZY-G4)"
       }
     ],
     "/es/regalo-navidad-robot-educativo-2026/": [
@@ -7856,12 +8002,12 @@
         "title": "Accesorios mBot: sensores mBuild, packs y extensiones (guía 2026)"
       },
       {
-        "href": "/es/domotica/como-empezar/",
-        "title": "Domótica para principiantes: ¿por dónde empezar en 2026?"
+        "href": "/es/mbot-vs-lego-robot/",
+        "title": "mBot vs robot LEGO: ¿cuál es mejor?"
       },
       {
-        "href": "/es/python-tipos-y-entrada/",
-        "title": "Python 3 input: tipos y pedir un valor (lección 3)"
+        "href": "/es/domotica/como-empezar/",
+        "title": "Domótica para principiantes: ¿por dónde empezar en 2026?"
       }
     ],
     "/es/socios/": [
@@ -7870,12 +8016,12 @@
         "title": "Qué box domótica elegir (principiante)"
       },
       {
-        "href": "/es/mbot-vs-lego-robot/",
-        "title": "mBot vs robot LEGO: ¿cuál es mejor?"
-      },
-      {
         "href": "/es/actividad-mbot-desfilar-texto/",
         "title": "Actividad mBot: hacer desfilar un texto en la matriz LED"
+      },
+      {
+        "href": "/es/domotica/temas/",
+        "title": "Temas"
       }
     ],
     "/es/software-mblock-cual-elegir/": [
@@ -7908,16 +8054,16 @@
     ],
     "/es/thymio-3-opinion-precio-vs-mbot2/": [
       {
+        "href": "/es/mbot-vs-mbot2/",
+        "title": "mBot vs mBot2: diferencias, precios y cuál elegir"
+      },
+      {
         "href": "/es/domotica/sensor-temperatura-zigbee/",
         "title": "Sensor temperatura Zigbee Home Assistant: comparativa 2026"
       },
       {
         "href": "/es/robot-programable-10-anos/",
         "title": "Robot programable para niños de 10 años: mejores opciones (2026)"
-      },
-      {
-        "href": "/es/mblock-vs-scratch/",
-        "title": "mBlock o Scratch: ¿cuál elegir para empezar?"
       }
     ],
     "/es/unboxing-osoyoo-sport-car-v1/": [
@@ -7930,8 +8076,8 @@
         "title": "Kit Raspberry Pi 3: puesta en marcha e instalación del sistema"
       },
       {
-        "href": "/es/mbot-vs-lego-robot/",
-        "title": "mBot vs robot LEGO: ¿cuál es mejor?"
+        "href": "/es/robot-programable-14-anos/",
+        "title": "Robot programable para 14 años"
       }
     ],
     "/es/uso-osoyoo-sport-car-v1/": [
@@ -7950,16 +8096,16 @@
     ],
     "/generateur-fiche-seance-robotique-pdf/": [
       {
-        "href": "/quel-robot-acheter-enfant-6-ans-guide-achat/",
-        "title": "Robot enfant 6 ans : quel robot éducatif choisir en 2026"
-      },
-      {
         "href": "/marque-raspberry-pi/",
         "title": "Raspberry Pi : notre avis sur la marque (Pi 3, 4, 5)"
       },
       {
         "href": "/programmation/python-avance/",
         "title": "Python avancé — générateurs, async, typage, packaging"
+      },
+      {
+        "href": "/domotique/code-erreur/ha-usb-probe-yellow/",
+        "title": "Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)"
       }
     ],
     "/": [
@@ -8190,8 +8336,22 @@
         "title": "Stazione meteo Raspberry Pi con BME280 e storico SQLite: tutorial + codice"
       },
       {
-        "href": "/it/robot-programmabile-6-anni/",
-        "title": "Robot programmabile a 6 anni, in prima elementare"
+        "href": "/it/miglior-robot-programmabile-per-bambini/",
+        "title": "Robot programmabile bambini: confronto per età (Natale 2026)"
+      }
+    ],
+    "/it/domotica/agente-ia-homey-chiave-api-advanced-flow/": [
+      {
+        "href": "/it/eilik-robot-da-tavolo/",
+        "title": "Eilik: un compagno da tavolo, non un kit di codice"
+      },
+      {
+        "href": "/it/domotica/error/",
+        "title": "Error"
+      },
+      {
+        "href": "/it/domotica/raspberry-pi-stazione-meteo-bme280/",
+        "title": "Stazione meteo Raspberry Pi con BME280 e storico SQLite: tutorial + codice"
       }
     ],
     "/it/domotica/aggiornamenti-ota-esphome/": [
@@ -8224,19 +8384,23 @@
     ],
     "/it/domotica/basi-cablaggio-esp32-gpio/": [
       {
-        "href": "/it/python-packaging-pyproject/",
-        "title": "pyproject.toml: packaging Python moderno (guida)"
-      },
-      {
         "href": "/it/domotica/test-homey-pro-unboxing-installazione/",
         "title": "Prova Homey Pro: unboxing e installazione (parte 1)"
       },
       {
         "href": "/it/domotica/porta-garage-smartphone-esp32-esphome/",
         "title": "Aprire il garage dallo smartphone con ESP32, ESPHome e Home Assistant"
+      },
+      {
+        "href": "/it/domotica/raspberry-pi-sensore-porta-notifica/",
+        "title": "Sensore apertura porta (reed) su Raspberry Pi con notifica smartphone"
       }
     ],
     "/it/domotica/casa-intelligente-2027-home-assistant-homey-jeedom-alexa/": [
+      {
+        "href": "/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/",
+        "title": "Prova del Heatzy Pilote Pro: installazione su filo pilota e controllo con Homey Pro"
+      },
       {
         "href": "/it/domotica/quale-box-domotica-per-principianti/",
         "title": "Quale box domotica per principianti?"
@@ -8244,10 +8408,6 @@
       {
         "href": "/it/domotica/robot-aspirapolvere-home-assistant/",
         "title": "Robot aspirapolvere compatibile con Home Assistant: marche e integrazione"
-      },
-      {
-        "href": "/it/domotica/sensore-temperatura-zigbee/",
-        "title": "Sensore Zigbee temperatura: SNZB-02D, Aqara (Home Assistant)"
       }
     ],
     "/it/domotica/codici-errore-risoluzione-zigbee-home-assistant-shelly/": [
@@ -8260,8 +8420,8 @@
         "title": "Aggiornamenti OTA ESPHome senza cavo"
       },
       {
-        "href": "/it/domotica/telecamera-esterna-solare-iegeek/",
-        "title": "Telecamera solare esterna ieGeek: guida acquisto (S7, ZY-C2…)"
+        "href": "/it/domotica/agente-ia-homey-chiave-api-advanced-flow/",
+        "title": "Un agente IA crea i miei Advanced Flow Homey con una chiave API"
       }
     ],
     "/it/domotica/come-iniziare/": [
@@ -8330,8 +8490,8 @@
         "title": "Domotica per principianti: da dove iniziare nel 2026?"
       },
       {
-        "href": "/it/domotica/flashare-esp32-esphome/",
-        "title": "Flashare un ESP32 con ESPHome (USB)"
+        "href": "/it/domotica/raspberry-pi-stazione-meteo-bme280/",
+        "title": "Stazione meteo Raspberry Pi con BME280 e storico SQLite: tutorial + codice"
       }
     ],
     "/it/domotica/flashare-esp32-esphome/": [
@@ -8354,12 +8514,12 @@
         "title": "Sensore PIR su Raspberry Pi per accendere le luci con Home Assistant"
       },
       {
-        "href": "/it/domotica/miglior-chiavetta-zigbee-home-assistant/",
-        "title": "Miglior chiavetta Zigbee per Home Assistant (2026): confronto"
+        "href": "/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/",
+        "title": "Prova del Heatzy Pilote Pro: installazione su filo pilota e controllo con Homey Pro"
       },
       {
-        "href": "/it/domotica/zigbee2mqtt-o-zha-home-assistant/",
-        "title": "Zigbee2MQTT o ZHA: quale stack per Home Assistant?"
+        "href": "/it/domotica/miglior-chiavetta-zigbee-home-assistant/",
+        "title": "Miglior chiavetta Zigbee per Home Assistant (2026): confronto"
       }
     ],
     "/it/domotica/home-assistant-2026-10-matter-reolink-tuya-batterie/": [
@@ -8372,8 +8532,8 @@
         "title": "Telecamera solare esterna ieGeek: guida acquisto (S7, ZY-C2…)"
       },
       {
-        "href": "/it/domotica/esp32-esphome-sensore-temperatura/",
-        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant"
+        "href": "/it/domotica/error/",
+        "title": "Error"
       }
     ],
     "/it/domotica/home-assistant-green-vs-raspberry-pi-5/": [
@@ -8386,8 +8546,8 @@
         "title": "Sensore PIR su Raspberry Pi per accendere le luci con Home Assistant"
       },
       {
-        "href": "/it/domotica/matter-thread-zigbee-wifi-quale-protocollo-2027/",
-        "title": "Matter, Thread, Zigbee o Wi-Fi nel 2027: differenze e quale protocollo scegliere"
+        "href": "/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/",
+        "title": "Prova del Heatzy Pilote Pro: installazione su filo pilota e controllo con Homey Pro"
       }
     ],
     "/it/domotica/home-assistant-jeedom-homey-quale-sistema/": [
@@ -8462,16 +8622,16 @@
     ],
     "/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/": [
       {
+        "href": "/it/domotica/esp32-esphome-sensore-temperatura/",
+        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant"
+      },
+      {
         "href": "/it/domotica/installare-esphome-home-assistant/",
         "title": "Installare ESPHome in Home Assistant"
       },
       {
         "href": "/it/domotica/progetti/",
         "title": "Progetti"
-      },
-      {
-        "href": "/it/domotica/unboxing-kit-electrohobby-esp32/",
-        "title": "Unboxing del kit ElectroHobby.es: 2 ESP32 DevKit, ESP32-C3 Super Mini e sensori (prodotto offerto)"
       }
     ],
     "/it/domotica/matter-1-6-novita-nfc-smart-home/": [
@@ -8560,19 +8720,23 @@
     ],
     "/it/domotica/prese-smart/": [
       {
+        "href": "/it/domotica/test-gmktec-m6-ultra-server-domotica-home-assistant/",
+        "title": "GMKtec M6 Ultra come server di domotica: Home Assistant, Homey e assistente vocale locale"
+      },
+      {
         "href": "/it/domotica/installare-home-assistant-raspberry-pi-5/",
         "title": "Installare Home Assistant su Raspberry Pi 5: guida completa 2026"
       },
       {
         "href": "/it/domotica/home-assistant-2026-10-matter-reolink-tuya-batterie/",
         "title": "Home Assistant 2026.10 (7 ott 2026): Matter, Reolink, Tuya locale e batterie"
-      },
-      {
-        "href": "/it/domotica/matter-thread-zigbee-wifi-quale-protocollo-2027/",
-        "title": "Matter, Thread, Zigbee o Wi-Fi nel 2027: differenze e quale protocollo scegliere"
       }
     ],
     "/it/domotica/prime-automazioni-domotica/": [
+      {
+        "href": "/it/domotica/esp32-esphome-sensore-temperatura/",
+        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant"
+      },
       {
         "href": "/it/domotica/installare-esphome-home-assistant/",
         "title": "Installare ESPHome in Home Assistant"
@@ -8580,17 +8744,9 @@
       {
         "href": "/it/domotica/raspberry-pi-stazione-meteo-bme280/",
         "title": "Stazione meteo Raspberry Pi con BME280 e storico SQLite: tutorial + codice"
-      },
-      {
-        "href": "/it/domotica/primi-dispositivi-domotica-da-comprare/",
-        "title": "Primi dispositivi domotica da comprare"
       }
     ],
     "/it/domotica/primi-dispositivi-domotica-da-comprare/": [
-      {
-        "href": "/it/domotica/progetti/cancello-elettrico-dal-telefono/",
-        "title": "Aprire un cancello elettrico dal telefono"
-      },
       {
         "href": "/it/domotica/domotica-in-affitto-senza-lavori/",
         "title": "Domotica in affitto: cosa si può installare senza lavori?"
@@ -8598,6 +8754,10 @@
       {
         "href": "/it/domotica/casa-intelligente-2027-home-assistant-homey-jeedom-alexa/",
         "title": "Casa intelligente 2027: confronto Home Assistant, Homey, Jeedom e Alexa"
+      },
+      {
+        "href": "/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/",
+        "title": "Prova del Heatzy Pilote Pro: installazione su filo pilota e controllo con Homey Pro"
       }
     ],
     "/it/domotica/progetti/": [
@@ -8610,8 +8770,8 @@
         "title": "Aggiornamenti OTA ESPHome senza cavo"
       },
       {
-        "href": "/it/domotica/installare-esphome-home-assistant/",
-        "title": "Installare ESPHome in Home Assistant"
+        "href": "/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/",
+        "title": "Prova del Heatzy Pilote Pro: installazione su filo pilota e controllo con Homey Pro"
       }
     ],
     "/it/domotica/progetti-esp32-domotica/": [
@@ -8630,16 +8790,16 @@
     ],
     "/it/domotica/protocolli-domotica-zigbee-wifi-thread-matter/": [
       {
+        "href": "/it/domotica/agente-ia-homey-chiave-api-advanced-flow/",
+        "title": "Un agente IA crea i miei Advanced Flow Homey con una chiave API"
+      },
+      {
+        "href": "/it/domotica/esp32-esphome-sensore-temperatura/",
+        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant"
+      },
+      {
         "href": "/it/domotica/installare-esphome-home-assistant/",
         "title": "Installare ESPHome in Home Assistant"
-      },
-      {
-        "href": "/it/domotica/error/",
-        "title": "Error"
-      },
-      {
-        "href": "/it/domotica/prime-automazioni-domotica/",
-        "title": "Prime automazioni domotica utili"
       }
     ],
     "/it/domotica/quale-box-domotica-per-principianti/": [
@@ -8666,8 +8826,8 @@
         "title": "Matter, Thread, Zigbee o Wi-Fi nel 2027: differenze e quale protocollo scegliere"
       },
       {
-        "href": "/it/domotica/installare-esphome-home-assistant/",
-        "title": "Installare ESPHome in Home Assistant"
+        "href": "/it/domotica/esp32-esphome-sensore-temperatura/",
+        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant"
       }
     ],
     "/it/domotica/raspberry-pi-co2-scd41-home-assistant/": [
@@ -8700,16 +8860,16 @@
     ],
     "/it/domotica/raspberry-pi-sensore-porta-notifica/": [
       {
+        "href": "/it/domotica/agente-ia-homey-chiave-api-advanced-flow/",
+        "title": "Un agente IA crea i miei Advanced Flow Homey con una chiave API"
+      },
+      {
         "href": "/it/domotica/robot-aspirapolvere-navigazione-lidar/",
         "title": "Robot aspirapolvere: LiDAR vs telecamera (2026)"
       },
       {
         "href": "/it/domotica/installare-home-assistant-raspberry-pi-5/",
         "title": "Installare Home Assistant su Raspberry Pi 5: guida completa 2026"
-      },
-      {
-        "href": "/it/domotica/matter-1-6-novita-nfc-smart-home/",
-        "title": "Matter 1.6 (17 giugno 2026): NFC, multi-admin e casa intelligente"
       }
     ],
     "/it/domotica/raspberry-pi-stazione-meteo-bme280/": [
@@ -8774,12 +8934,12 @@
         "title": "Sensore apertura porta (reed) su Raspberry Pi con notifica smartphone"
       },
       {
-        "href": "/it/domotica/progetti/cancello-elettrico-dal-telefono/",
-        "title": "Aprire un cancello elettrico dal telefono"
+        "href": "/it/domotica/agente-ia-homey-chiave-api-advanced-flow/",
+        "title": "Un agente IA crea i miei Advanced Flow Homey con una chiave API"
       },
       {
-        "href": "/it/domotica/telecamera-esterna-solare-iegeek/",
-        "title": "Telecamera solare esterna ieGeek: guida acquisto (S7, ZY-C2…)"
+        "href": "/it/domotica/progetti/cancello-elettrico-dal-telefono/",
+        "title": "Aprire un cancello elettrico dal telefono"
       }
     ],
     "/it/domotica/robot-lavapavimenti-stazione-autopulente/": [
@@ -8812,16 +8972,16 @@
     ],
     "/it/domotica/telecamera-esterna-solare-iegeek/": [
       {
+        "href": "/it/domotica/esp32-esphome-sensore-temperatura/",
+        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant"
+      },
+      {
         "href": "/it/domotica/installare-esphome-home-assistant/",
         "title": "Installare ESPHome in Home Assistant"
       },
       {
         "href": "/it/domotica/quale-scheda-esp32-domotica/",
         "title": "Quale scheda ESP32 per la domotica? Confronto chip 2026"
-      },
-      {
-        "href": "/it/domotica/robot-aspirapolvere-home-assistant/",
-        "title": "Robot aspirapolvere compatibile con Home Assistant: marche e integrazione"
       }
     ],
     "/it/domotica/temi/": [
@@ -8852,7 +9012,39 @@
         "title": "Matrice Compatibilita Home Assistant Homey Zigbee Matter"
       }
     ],
+    "/it/domotica/test-gmktec-m6-ultra-server-domotica-home-assistant/": [
+      {
+        "href": "/it/domotica/test-homey-pro-unboxing-installazione/",
+        "title": "Prova Homey Pro: unboxing e installazione (parte 1)"
+      },
+      {
+        "href": "/it/domotica/porta-garage-smartphone-esp32-esphome/",
+        "title": "Aprire il garage dallo smartphone con ESP32, ESPHome e Home Assistant"
+      },
+      {
+        "href": "/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/",
+        "title": "Prova del Heatzy Pilote Pro: installazione su filo pilota e controllo con Homey Pro"
+      }
+    ],
+    "/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/": [
+      {
+        "href": "/it/python-packaging-pyproject/",
+        "title": "pyproject.toml: packaging Python moderno (guida)"
+      },
+      {
+        "href": "/it/domotica/backup-elettrico-home-assistant/",
+        "title": "Backup elettrico per Home Assistant: UPS o power station, autonomia e spegnimento sicuro"
+      },
+      {
+        "href": "/it/domotica/progetti/cancello-elettrico-dal-telefono/",
+        "title": "Aprire un cancello elettrico dal telefono"
+      }
+    ],
     "/it/domotica/test-homey-pro-mini-unboxing-installazione/": [
+      {
+        "href": "/it/domotica/test-gmktec-m6-ultra-server-domotica-home-assistant/",
+        "title": "GMKtec M6 Ultra come server di domotica: Home Assistant, Homey e assistente vocale locale"
+      },
       {
         "href": "/it/domotica/sensore-temperatura-zigbee/",
         "title": "Sensore Zigbee temperatura: SNZB-02D, Aqara (Home Assistant)"
@@ -8860,10 +9052,6 @@
       {
         "href": "/it/domotica/home-assistant-2026-10-matter-reolink-tuya-batterie/",
         "title": "Home Assistant 2026.10 (7 ott 2026): Matter, Reolink, Tuya locale e batterie"
-      },
-      {
-        "href": "/it/domotica/domotica-in-affitto-senza-lavori/",
-        "title": "Domotica in affitto: cosa si può installare senza lavori?"
       }
     ],
     "/it/domotica/test-homey-pro-unboxing-installazione/": [
@@ -8914,8 +9102,8 @@
         "title": "mBlock o Scratch: quale scegliere per iniziare?"
       },
       {
-        "href": "/it/miglior-robot-programmabile-per-bambini/",
-        "title": "Robot programmabile bambini: confronto per età (Natale 2026)"
+        "href": "/it/domotica/agente-ia-homey-chiave-api-advanced-flow/",
+        "title": "Un agente IA crea i miei Advanced Flow Homey con una chiave API"
       },
       {
         "href": "/it/domotica/progetti/cancello-elettrico-dal-telefono/",
@@ -8928,12 +9116,12 @@
         "title": "Partner"
       },
       {
-        "href": "/it/forza-quattro-python/",
-        "title": "Forza Quattro in Python: sei capitoli nel terminale"
+        "href": "/it/domotica/test-gmktec-m6-ultra-server-domotica-home-assistant/",
+        "title": "GMKtec M6 Ultra come server di domotica: Home Assistant, Homey e assistente vocale locale"
       },
       {
-        "href": "/it/domotica/porta-garage-connessa/",
-        "title": "Porta Garage Connessa"
+        "href": "/it/forza-quattro-python/",
+        "title": "Forza Quattro in Python: sei capitoli nel terminale"
       }
     ],
     "/it/forza-quattro-python-2-visualizzazione/": [
@@ -8946,8 +9134,8 @@
         "title": "ELEGOO: il nostro parere sul marchio (Smart Robot Car V4.0)"
       },
       {
-        "href": "/it/miglior-robot-educativo-2026/",
-        "title": "Quale robot educativo scegliere nel 2026?"
+        "href": "/it/attivita-mbot-far-lampeggiare-led/",
+        "title": "Programma mBot: far lampeggiare i LED (mBlock)"
       }
     ],
     "/it/forza-quattro-python-3-turni/": [
@@ -8980,16 +9168,16 @@
     ],
     "/it/forza-quattro-python-5-pareggio/": [
       {
-        "href": "/it/miglior-robot-educativo-2026/",
-        "title": "Quale robot educativo scegliere nel 2026?"
-      },
-      {
         "href": "/it/installare-mblock-5-windows/",
         "title": "Installare mBlock 5 su Windows 10/11 (driver CH340)"
       },
       {
         "href": "/it/forza-quattro-python-3-turni/",
         "title": "Forza Quattro in Python, capitolo 3: colonne e turni"
+      },
+      {
+        "href": "/it/robot-programmabile-12-anni/",
+        "title": "Robot programmabile 12 anni: mBot2, ELEGOO o Raspberry Pi 5"
       }
     ],
     "/it/forza-quattro-python-6-partita-completa/": [
@@ -9372,8 +9560,8 @@
     ],
     "/it/miglior-robot-programmabile-per-bambini/": [
       {
-        "href": "/it/eilik-robot-da-tavolo/",
-        "title": "Eilik: un compagno da tavolo, non un kit di codice"
+        "href": "/it/creare-account-mblock/",
+        "title": "Creare un account mBlock 5"
       },
       {
         "href": "/it/shelly-gen4-quale-modulo-scegliere/",
@@ -9386,16 +9574,16 @@
     ],
     "/it/note-legali/": [
       {
+        "href": "/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/",
+        "title": "Prova del Heatzy Pilote Pro: installazione su filo pilota e controllo con Homey Pro"
+      },
+      {
         "href": "/it/partner/",
         "title": "Partner"
       },
       {
         "href": "/it/domotica/quale-scheda-esp32-domotica/",
         "title": "Quale scheda ESP32 per la domotica? Confronto chip 2026"
-      },
-      {
-        "href": "/it/installare-mblock-5-windows/",
-        "title": "Installare mBlock 5 su Windows 10/11 (driver CH340)"
       }
     ],
     "/it/partner/aosu-da/": [
@@ -9414,16 +9602,16 @@
     ],
     "/it/partner/": [
       {
+        "href": "/it/mbot3-data-uscita-voci-mbot2-rover-alternative/",
+        "title": "mBot3: data di uscita, voci e alternative (mBot2 Rover, 2026)"
+      },
+      {
         "href": "/it/unboxing-osoyoo-sport-car-v1/",
         "title": "Unboxing OSOYOO Sport Car V1.0: tutto nella confezione, batteria ricaricabile inclusa, 6 lezioni gratuite (Wi-Fi, ostacoli, seguito linea)"
       },
       {
         "href": "/it/mblock-bluetooth-problemi/",
         "title": "mBlock Bluetooth: il mBot non si connette (soluzioni)"
-      },
-      {
-        "href": "/it/robot-programmabile-5-anni/",
-        "title": "Robot a 5 anni senza schermo: Botley, Bee-Bot o Code & Go"
       }
     ],
     "/it/primi-passi-mblock-5/": [
@@ -9530,12 +9718,12 @@
         "title": "Forza Quattro in Python: sei capitoli nel terminale"
       },
       {
-        "href": "/it/domotica/progetti/",
-        "title": "Progetti"
+        "href": "/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/",
+        "title": "Prova del Heatzy Pilote Pro: installazione su filo pilota e controllo con Homey Pro"
       },
       {
-        "href": "/it/domotica/basi-cablaggio-esp32-gpio/",
-        "title": "Cablaggio ESP32: GPIO, 3,3 V, pull-up"
+        "href": "/it/domotica/progetti/",
+        "title": "Progetti"
       }
     ],
     "/it/python-pathlib/": [
@@ -9712,12 +9900,12 @@
         "title": "mBlock Bluetooth: il mBot non si connette (soluzioni)"
       },
       {
-        "href": "/it/progetti-mbot-un-ora/",
-        "title": "Programmare mBot in 1 ora: idee di sfide e metodo"
+        "href": "/it/miglior-robot-educativo-2026/",
+        "title": "Quale robot educativo scegliere nel 2026?"
       },
       {
-        "href": "/it/domotica/test-homey-pro-mini-unboxing-installazione/",
-        "title": "Test Homey Pro mini: unboxing e installazione (parte 1)"
+        "href": "/it/progetti-mbot-un-ora/",
+        "title": "Programmare mBot in 1 ora: idee di sfide e metodo"
       }
     ],
     "/it/robot-programmabile-12-anni/": [
@@ -9772,15 +9960,11 @@
         "title": "Robot aspirapolvere sotto 200 euro: la nostra selezione 2026"
       },
       {
-        "href": "/it/mbot3-data-uscita-voci-mbot2-rover-alternative/",
-        "title": "mBot3: data di uscita, voci e alternative (mBot2 Rover, 2026)"
+        "href": "/it/domotica/home-assistant-jeedom-homey-quale-sistema/",
+        "title": "Home Assistant, Jeedom, Homey o box commerciali: quale « cervello » per la domotica?"
       }
     ],
     "/it/robot-programmabile-6-anni/": [
-      {
-        "href": "/it/creare-account-mblock/",
-        "title": "Creare un account mBlock 5"
-      },
       {
         "href": "/it/robot-programmabile-14-anni/",
         "title": "Robot programmabile a 14 anni"
@@ -9788,6 +9972,10 @@
       {
         "href": "/it/software-mblock-quale-scegliere/",
         "title": "mBlock 5, app o Python: quale software per mBot?"
+      },
+      {
+        "href": "/it/domotica/quale-scheda-esp32-domotica/",
+        "title": "Quale scheda ESP32 per la domotica? Confronto chip 2026"
       }
     ],
     "/it/robot-programmabile-7-anni/": [
@@ -9884,8 +10072,8 @@
         "title": "Tendenze domotica 2027: CES, mmWave, IA locale ed energia senza abbonamento"
       },
       {
-        "href": "/it/miglior-robot-programmabile-per-bambini/",
-        "title": "Robot programmabile bambini: confronto per età (Natale 2026)"
+        "href": "/it/miglior-robot-educativo-2026/",
+        "title": "Quale robot educativo scegliere nel 2026?"
       }
     ],
     "/it/sphero-blueprint-robotics-recensione-robot-modulare/": [
@@ -9918,16 +10106,16 @@
     ],
     "/it/unboxing-osoyoo-sport-car-v1/": [
       {
-        "href": "/it/mbot3-data-uscita-voci-mbot2-rover-alternative/",
-        "title": "mBot3: data di uscita, voci e alternative (mBot2 Rover, 2026)"
-      },
-      {
         "href": "/it/lego-education-computer-science-ai-2026-alternative-spike-prime/",
         "title": "LEGO Education Computer Science & AI (2026): prezzo e alternative a Spike"
       },
       {
         "href": "/it/domotica/home-assistant-jeedom-homey-quale-sistema/",
         "title": "Home Assistant, Jeedom, Homey o box commerciali: quale « cervello » per la domotica?"
+      },
+      {
+        "href": "/it/shelly-gen4-quale-modulo-scegliere/",
+        "title": "Shelly Gen4: quale modulo scegliere per la domotica (1, 1PM, 2PM, i4, 1L)"
       }
     ],
     "/it/utilizzo-osoyoo-sport-car-v1/": [
@@ -9972,6 +10160,28 @@
         "title": "Kit robotique adulte et débutant : lequel choisir en 2026"
       }
     ],
+    "/nl/ai-agent-homey-api-sleutel-advanced-flow/": [
+      {
+        "href": "/nl/kerstcadeau-leerrobot-2026/",
+        "title": "Kerstcadeau Leerrobot 2026"
+      },
+      {
+        "href": "/nl/",
+        "title": "Educatieve robots — gidsen, robots en programmeren"
+      },
+      {
+        "href": "/nl/heatzy-pilote-pro-test-stuurdraad-homey/",
+        "title": "Heatzy Pilote Pro getest: installatie op de stuurdraad en bediening met Homey Pro"
+      },
+      {
+        "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
+        "title": "Beste Programmeerbare Robot Voor Kinderen"
+      },
+      {
+        "href": "/nl/garage-deur-nodon-homey/",
+        "title": "Slimme garagedeur: NodOn-relais en Homey Pro"
+      }
+    ],
     "/nl/beste-programmeerbare-robot-voor-kinderen/": [
       {
         "href": "/nl/garage-deur-nodon-homey/",
@@ -9986,34 +10196,78 @@
         "title": "Topics"
       },
       {
-        "href": "/nl/",
-        "title": "Educatieve robots — gidsen, robots en programmeren"
+        "href": "/nl/ai-agent-homey-api-sleutel-advanced-flow/",
+        "title": "Een AI-agent maakt mijn Homey Advanced Flows met een API-sleutel"
       },
       {
-        "href": "/nl/kerstcadeau-leerrobot-2026/",
-        "title": "Kerstcadeau Leerrobot 2026"
+        "href": "/nl/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra als domoticaserver: Home Assistant, Homey en lokale spraakassistent"
       }
     ],
     "/nl/garage-deur-nodon-homey/": [
-      {
-        "href": "/nl/prijsdalingen/hoe-we-meten/",
-        "title": "Hoe prijsdalingen worden gemeten"
-      },
       {
         "href": "/nl/mbot-vs-lego-robot/",
         "title": "mBot vs LEGO-robot: welke is beter?"
       },
       {
-        "href": "/nl/smart-home/topics/",
-        "title": "Topics"
+        "href": "/nl/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra als domoticaserver: Home Assistant, Homey en lokale spraakassistent"
+      },
+      {
+        "href": "/nl/heatzy-pilote-pro-test-stuurdraad-homey/",
+        "title": "Heatzy Pilote Pro getest: installatie op de stuurdraad en bediening met Homey Pro"
+      },
+      {
+        "href": "/nl/ai-agent-homey-api-sleutel-advanced-flow/",
+        "title": "Een AI-agent maakt mijn Homey Advanced Flows met een API-sleutel"
       },
       {
         "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
         "title": "Beste Programmeerbare Robot Voor Kinderen"
+      }
+    ],
+    "/nl/gmktec-m6-ultra-home-assistant-server/": [
+      {
+        "href": "/nl/smart-home/topics/",
+        "title": "Topics"
       },
       {
-        "href": "/nl/",
-        "title": "Educatieve robots — gidsen, robots en programmeren"
+        "href": "/nl/partners/",
+        "title": "Partners — samenwerkingen per markt"
+      },
+      {
+        "href": "/nl/heatzy-pilote-pro-test-stuurdraad-homey/",
+        "title": "Heatzy Pilote Pro getest: installatie op de stuurdraad en bediening met Homey Pro"
+      },
+      {
+        "href": "/nl/ai-agent-homey-api-sleutel-advanced-flow/",
+        "title": "Een AI-agent maakt mijn Homey Advanced Flows met een API-sleutel"
+      },
+      {
+        "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
+        "title": "Beste Programmeerbare Robot Voor Kinderen"
+      }
+    ],
+    "/nl/heatzy-pilote-pro-test-stuurdraad-homey/": [
+      {
+        "href": "/nl/garage-deur-nodon-homey/",
+        "title": "Slimme garagedeur: NodOn-relais en Homey Pro"
+      },
+      {
+        "href": "/nl/lego-education-merk/",
+        "title": "LEGO Education: merkgids SPIKE, WeDo en BricQ"
+      },
+      {
+        "href": "/nl/prijsdalingen/",
+        "title": "Prijsdalingen bij partners"
+      },
+      {
+        "href": "/nl/ai-agent-homey-api-sleutel-advanced-flow/",
+        "title": "Een AI-agent maakt mijn Homey Advanced Flows met een API-sleutel"
+      },
+      {
+        "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
+        "title": "Beste Programmeerbare Robot Voor Kinderen"
       }
     ],
     "/nl/": [
@@ -10026,8 +10280,8 @@
         "title": "Esp32 Projects"
       },
       {
-        "href": "/nl/kerstcadeau-leerrobot-2026/",
-        "title": "Kerstcadeau Leerrobot 2026"
+        "href": "/nl/ai-agent-homey-api-sleutel-advanced-flow/",
+        "title": "Een AI-agent maakt mijn Homey Advanced Flows met een API-sleutel"
       },
       {
         "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
@@ -10052,12 +10306,12 @@
         "title": "Aosu DA"
       },
       {
-        "href": "/nl/garage-deur-nodon-homey/",
-        "title": "Slimme garagedeur: NodOn-relais en Homey Pro"
+        "href": "/nl/ai-agent-homey-api-sleutel-advanced-flow/",
+        "title": "Een AI-agent maakt mijn Homey Advanced Flows met een API-sleutel"
       },
       {
-        "href": "/nl/lego-education-merk/",
-        "title": "LEGO Education: merkgids SPIKE, WeDo en BricQ"
+        "href": "/nl/garage-deur-nodon-homey/",
+        "title": "Slimme garagedeur: NodOn-relais en Homey Pro"
       }
     ],
     "/nl/lego-education-merk/": [
@@ -10066,20 +10320,20 @@
         "title": "Partners — samenwerkingen per markt"
       },
       {
-        "href": "/nl/prijsdalingen/",
-        "title": "Prijsdalingen bij partners"
+        "href": "/nl/prijsdalingen/hoe-we-meten/",
+        "title": "Hoe prijsdalingen worden gemeten"
       },
       {
         "href": "/nl/smart-home/topics/",
         "title": "Topics"
       },
       {
-        "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
-        "title": "Beste Programmeerbare Robot Voor Kinderen"
+        "href": "/nl/ai-agent-homey-api-sleutel-advanced-flow/",
+        "title": "Een AI-agent maakt mijn Homey Advanced Flows met een API-sleutel"
       },
       {
-        "href": "/nl/garage-deur-nodon-homey/",
-        "title": "Slimme garagedeur: NodOn-relais en Homey Pro"
+        "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
+        "title": "Beste Programmeerbare Robot Voor Kinderen"
       }
     ],
     "/nl/mbot-vs-lego-robot/": [
@@ -10088,42 +10342,42 @@
         "title": "Beste Programmeerbare Robot Voor Kinderen"
       },
       {
+        "href": "/nl/prijsdalingen/hoe-we-meten/",
+        "title": "Hoe prijsdalingen worden gemeten"
+      },
+      {
         "href": "/nl/partners/",
         "title": "Partners — samenwerkingen per markt"
       },
       {
-        "href": "/nl/",
-        "title": "Educatieve robots — gidsen, robots en programmeren"
+        "href": "/nl/ai-agent-homey-api-sleutel-advanced-flow/",
+        "title": "Een AI-agent maakt mijn Homey Advanced Flows met een API-sleutel"
       },
       {
         "href": "/nl/garage-deur-nodon-homey/",
         "title": "Slimme garagedeur: NodOn-relais en Homey Pro"
-      },
-      {
-        "href": "/nl/kerstcadeau-leerrobot-2026/",
-        "title": "Kerstcadeau Leerrobot 2026"
       }
     ],
     "/nl/partners/aosu-da/": [
+      {
+        "href": "/nl/garage-deur-nodon-homey/",
+        "title": "Slimme garagedeur: NodOn-relais en Homey Pro"
+      },
       {
         "href": "/nl/smart-home/error/",
         "title": "Error"
       },
       {
-        "href": "/nl/garage-deur-nodon-homey/",
-        "title": "Slimme garagedeur: NodOn-relais en Homey Pro"
+        "href": "/nl/prijsdalingen/",
+        "title": "Prijsdalingen bij partners"
       },
       {
-        "href": "/nl/lego-education-merk/",
-        "title": "LEGO Education: merkgids SPIKE, WeDo en BricQ"
+        "href": "/nl/ai-agent-homey-api-sleutel-advanced-flow/",
+        "title": "Een AI-agent maakt mijn Homey Advanced Flows met een API-sleutel"
       },
       {
         "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
         "title": "Beste Programmeerbare Robot Voor Kinderen"
-      },
-      {
-        "href": "/nl/",
-        "title": "Educatieve robots — gidsen, robots en programmeren"
       }
     ],
     "/nl/partners/": [
@@ -10132,12 +10386,12 @@
         "title": "LEGO Education: merkgids SPIKE, WeDo en BricQ"
       },
       {
-        "href": "/nl/kerstcadeau-leerrobot-2026/",
-        "title": "Kerstcadeau Leerrobot 2026"
-      },
-      {
         "href": "/nl/smart-home/error/",
         "title": "Error"
+      },
+      {
+        "href": "/nl/ai-agent-homey-api-sleutel-advanced-flow/",
+        "title": "Een AI-agent maakt mijn Homey Advanced Flows met een API-sleutel"
       },
       {
         "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
@@ -10150,6 +10404,10 @@
     ],
     "/nl/prijsdalingen/hoe-we-meten/": [
       {
+        "href": "/nl/lego-education-merk/",
+        "title": "LEGO Education: merkgids SPIKE, WeDo en BricQ"
+      },
+      {
         "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
         "title": "Beste Programmeerbare Robot Voor Kinderen"
       },
@@ -10158,46 +10416,38 @@
         "title": "Unboxing van de ElectroHobby.es-kit: 2 ESP32 DevKit, ESP32-C3 Super Mini en sensors (cadeau van het merk)"
       },
       {
+        "href": "/nl/ai-agent-homey-api-sleutel-advanced-flow/",
+        "title": "Een AI-agent maakt mijn Homey Advanced Flows met een API-sleutel"
+      },
+      {
         "href": "/nl/garage-deur-nodon-homey/",
         "title": "Slimme garagedeur: NodOn-relais en Homey Pro"
-      },
-      {
-        "href": "/nl/",
-        "title": "Educatieve robots — gidsen, robots en programmeren"
-      },
-      {
-        "href": "/nl/kerstcadeau-leerrobot-2026/",
-        "title": "Kerstcadeau Leerrobot 2026"
       }
     ],
     "/nl/prijsdalingen/": [
       {
-        "href": "/nl/lego-education-merk/",
-        "title": "LEGO Education: merkgids SPIKE, WeDo en BricQ"
-      },
-      {
-        "href": "/nl/smart-home/esp32-projects/",
-        "title": "Esp32 Projects"
+        "href": "/nl/smart-home/error/",
+        "title": "Error"
       },
       {
         "href": "/nl/smart-home/topics/",
         "title": "Topics"
       },
       {
-        "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
-        "title": "Beste Programmeerbare Robot Voor Kinderen"
+        "href": "/nl/kerstcadeau-leerrobot-2026/",
+        "title": "Kerstcadeau Leerrobot 2026"
       },
       {
-        "href": "/nl/garage-deur-nodon-homey/",
-        "title": "Slimme garagedeur: NodOn-relais en Homey Pro"
+        "href": "/nl/ai-agent-homey-api-sleutel-advanced-flow/",
+        "title": "Een AI-agent maakt mijn Homey Advanced Flows met een API-sleutel"
+      },
+      {
+        "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
+        "title": "Beste Programmeerbare Robot Voor Kinderen"
       }
     ],
     "/nl/smart-home/error/": [
       {
-        "href": "/nl/prijsdalingen/",
-        "title": "Prijsdalingen bij partners"
-      },
-      {
         "href": "/nl/lego-education-merk/",
         "title": "LEGO Education: merkgids SPIKE, WeDo en BricQ"
       },
@@ -10206,12 +10456,16 @@
         "title": "Topics"
       },
       {
-        "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
-        "title": "Beste Programmeerbare Robot Voor Kinderen"
+        "href": "/nl/heatzy-pilote-pro-test-stuurdraad-homey/",
+        "title": "Heatzy Pilote Pro getest: installatie op de stuurdraad en bediening met Homey Pro"
       },
       {
-        "href": "/nl/garage-deur-nodon-homey/",
-        "title": "Slimme garagedeur: NodOn-relais en Homey Pro"
+        "href": "/nl/ai-agent-homey-api-sleutel-advanced-flow/",
+        "title": "Een AI-agent maakt mijn Homey Advanced Flows met een API-sleutel"
+      },
+      {
+        "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
+        "title": "Beste Programmeerbare Robot Voor Kinderen"
       }
     ],
     "/nl/smart-home/esp32-projects/": [
@@ -10228,12 +10482,12 @@
         "title": "Slimme garagedeur: NodOn-relais en Homey Pro"
       },
       {
-        "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
-        "title": "Beste Programmeerbare Robot Voor Kinderen"
+        "href": "/nl/ai-agent-homey-api-sleutel-advanced-flow/",
+        "title": "Een AI-agent maakt mijn Homey Advanced Flows met een API-sleutel"
       },
       {
-        "href": "/nl/",
-        "title": "Educatieve robots — gidsen, robots en programmeren"
+        "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
+        "title": "Beste Programmeerbare Robot Voor Kinderen"
       }
     ],
     "/nl/smart-home/topics/": [
@@ -10246,16 +10500,16 @@
         "title": "Esp32 Projects"
       },
       {
-        "href": "/nl/partners/aosu-da/",
-        "title": "Aosu DA"
+        "href": "/nl/heatzy-pilote-pro-test-stuurdraad-homey/",
+        "title": "Heatzy Pilote Pro getest: installatie op de stuurdraad en bediening met Homey Pro"
+      },
+      {
+        "href": "/nl/ai-agent-homey-api-sleutel-advanced-flow/",
+        "title": "Een AI-agent maakt mijn Homey Advanced Flows met een API-sleutel"
       },
       {
         "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
         "title": "Beste Programmeerbare Robot Voor Kinderen"
-      },
-      {
-        "href": "/nl/garage-deur-nodon-homey/",
-        "title": "Slimme garagedeur: NodOn-relais en Homey Pro"
       }
     ],
     "/nl/unboxing-kit-electrohobby-esp32/": [
@@ -10272,12 +10526,12 @@
         "title": "Topics"
       },
       {
-        "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
-        "title": "Beste Programmeerbare Robot Voor Kinderen"
+        "href": "/nl/ai-agent-homey-api-sleutel-advanced-flow/",
+        "title": "Een AI-agent maakt mijn Homey Advanced Flows met een API-sleutel"
       },
       {
-        "href": "/nl/garage-deur-nodon-homey/",
-        "title": "Slimme garagedeur: NodOn-relais en Homey Pro"
+        "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
+        "title": "Beste Programmeerbare Robot Voor Kinderen"
       }
     ],
     "/outil-quel-robot-enfant/": [
@@ -10560,12 +10814,12 @@
         "title": "Coding robots & smart home — guides for UK, US & Canada"
       },
       {
-        "href": "/uk/black-friday/",
-        "title": "Black Friday 2026 — educational robots and smart home"
+        "href": "/uk/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
-        "href": "/uk/best-programmable-robot-for-kids/",
-        "title": "Best Programmable Robot FOR Kids"
+        "href": "/uk/black-friday/",
+        "title": "Black Friday 2026 — educational robots and smart home"
       }
     ],
     "/uk/best-programmable-robot-for-kids/": [
@@ -10578,15 +10832,11 @@
         "title": "Accessories for the boards and robots already covered"
       },
       {
-        "href": "/uk/price-drops/how-we-measure/",
-        "title": "HOW WE Measure"
+        "href": "/uk/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
+        "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
       }
     ],
     "/uk/black-friday/": [
-      {
-        "href": "/uk/smart-home/esp32-smart-home-project-ideas/",
-        "title": "Esp32 Smart Home Project Ideas"
-      },
       {
         "href": "/uk/best-programmable-robot-for-kids/",
         "title": "Best Programmable Robot FOR Kids"
@@ -10594,6 +10844,10 @@
       {
         "href": "/uk/educational-robot-christmas-gifts-2026/",
         "title": "Educational Robot Christmas Gifts 2026"
+      },
+      {
+        "href": "/uk/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
+        "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
       }
     ],
     "/uk/educational-robot-christmas-gifts-2026/": [
@@ -10608,16 +10862,20 @@
       {
         "href": "/uk/accessories/",
         "title": "Accessories for the boards and robots already covered"
+      },
+      {
+        "href": "/uk/smart-home/esp32-smart-home-project-ideas/",
+        "title": "Esp32 Smart Home Project Ideas"
       }
     ],
     "/uk/": [
       {
-        "href": "/uk/black-friday/",
-        "title": "Black Friday 2026 — educational robots and smart home"
-      },
-      {
         "href": "/uk/price-drops/how-we-measure/",
         "title": "HOW WE Measure"
+      },
+      {
+        "href": "/uk/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
         "href": "/uk/price-drops/",
@@ -10630,26 +10888,26 @@
         "title": "Accessories for the boards and robots already covered"
       },
       {
-        "href": "/uk/smart-home/esp32-smart-home-project-ideas/",
-        "title": "Esp32 Smart Home Project Ideas"
+        "href": "/uk/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
-        "href": "/uk/price-drops/",
-        "title": "Price Drops"
+        "href": "/uk/smart-home/esp32-smart-home-project-ideas/",
+        "title": "Esp32 Smart Home Project Ideas"
       }
     ],
     "/uk/price-drops/": [
       {
-        "href": "/uk/smart-home/esp32-smart-home-project-ideas/",
-        "title": "Esp32 Smart Home Project Ideas"
+        "href": "/uk/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
+        "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
+      },
+      {
+        "href": "/uk/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
         "href": "/uk/price-drops/how-we-measure/",
         "title": "HOW WE Measure"
-      },
-      {
-        "href": "/uk/black-friday/",
-        "title": "Black Friday 2026 — educational robots and smart home"
       }
     ],
     "/uk/smart-home/esp32-smart-home-project-ideas/": [
@@ -10664,6 +10922,34 @@
       {
         "href": "/uk/price-drops/",
         "title": "Price Drops"
+      }
+    ],
+    "/uk/smart-home/gmktec-m6-ultra-home-assistant-server/": [
+      {
+        "href": "/uk/smart-home/esp32-smart-home-project-ideas/",
+        "title": "Esp32 Smart Home Project Ideas"
+      },
+      {
+        "href": "/uk/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
+        "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
+      },
+      {
+        "href": "/uk/black-friday/",
+        "title": "Black Friday 2026 — educational robots and smart home"
+      }
+    ],
+    "/uk/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/": [
+      {
+        "href": "/uk/black-friday/",
+        "title": "Black Friday 2026 — educational robots and smart home"
+      },
+      {
+        "href": "/uk/smart-home/esp32-smart-home-project-ideas/",
+        "title": "Esp32 Smart Home Project Ideas"
+      },
+      {
+        "href": "/uk/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       }
     ],
     "/10-projets-mbot-gratuits-classe-faciles/": [
@@ -10878,16 +11164,16 @@
     ],
     "/cadeau-geek-ado-programmation/": [
       {
-        "href": "/quel-robot-acheter-enfant-6-ans-guide-achat/",
-        "title": "Robot enfant 6 ans : quel robot éducatif choisir en 2026"
-      },
-      {
         "href": "/domotique/mises-a-jour-ota-esphome/",
         "title": "Mises à jour OTA ESPHome sans câble"
       },
       {
         "href": "/mbot-vs-lego-robot-lequel-est-le-meilleur/",
         "title": "mBot vs Lego robot : lequel est le meilleur ?"
+      },
+      {
+        "href": "/domotique/code-erreur/arduino-permission-denied-linux/",
+        "title": "Arduino / mBlock — permission denied sur le port série (Linux)"
       }
     ],
     "/cadeau-robot-enfant-10-ans/": [
@@ -11106,12 +11392,12 @@
         "title": "Projets ESP32 domotique (ESPHome)"
       },
       {
-        "href": "/mbot3-date-sortie-rumeurs-mbot2-rover-alternatives/",
-        "title": "mBot3 : date de sortie, rumeurs et alternatives (mBot2 Rover, 2026)"
+        "href": "/domotique/test-gmktec-m6-ultra-serveur-domotique-home-assistant/",
+        "title": "Test GMKtec M6 Ultra en serveur domotique : Home Assistant, Homey et assistant vocal local"
       },
       {
-        "href": "/configurateur-kit-robotique-classe/",
-        "title": "Configurateur KIT Robotique Classe"
+        "href": "/mbot3-date-sortie-rumeurs-mbot2-rover-alternatives/",
+        "title": "mBot3 : date de sortie, rumeurs et alternatives (mBot2 Rover, 2026)"
       }
     ],
     "/marque-elegoo/": [
@@ -11946,12 +12232,12 @@
         "title": "Arduino / mBlock — permission denied sur le port série (Linux)"
       },
       {
-        "href": "/python-carnet-todo-6-projet-complet/",
-        "title": "Carnet Todo en Python (6/6) — projet complet et extensions"
+        "href": "/domotique/test-heatzy-pilote-pro-fil-pilote-homey/",
+        "title": "Test Heatzy Pilote Pro : installation sur fil pilote et pilotage avec Homey Pro"
       },
       {
-        "href": "/mblock-depannage-codes-erreurs-mbot-arduino/",
-        "title": "mBlock & Arduino : codes erreurs, téléversement et dépannage mBot"
+        "href": "/python-carnet-todo-6-projet-complet/",
+        "title": "Carnet Todo en Python (6/6) — projet complet et extensions"
       }
     ],
     "/python-erreurs-debogage/": [
@@ -11960,12 +12246,12 @@
         "title": "Projet Agenda CLI (2/6) — données, pathlib et JSON"
       },
       {
-        "href": "/projet-av-journal-4-asyncio-batch/",
-        "title": "Projet Journal CLI (4/6) : asyncio et batch"
+        "href": "/domotique/test-gmktec-m6-ultra-serveur-domotique-home-assistant/",
+        "title": "Test GMKtec M6 Ultra en serveur domotique : Home Assistant, Homey et assistant vocal local"
       },
       {
-        "href": "/python-inter-pathlib/",
-        "title": "Python intermédiaire — pathlib : chemins et fichiers"
+        "href": "/projet-av-journal-4-asyncio-batch/",
+        "title": "Projet Journal CLI (4/6) : asyncio et batch"
       }
     ],
     "/python-fichiers-texte/": [
@@ -12598,20 +12884,6 @@
         "title": "Contact reed sur Raspberry Pi : ntfy, MQTT et Home Assistant"
       }
     ],
-    "/quel-robot-acheter-enfant-6-ans-guide-achat/": [
-      {
-        "href": "/serie-capteur-ultrason-mbot-2-radar-recul-paliers/",
-        "title": "Capteur ultrason mBot (2/4) : radar de recul (paliers)"
-      },
-      {
-        "href": "/python-inter-poo-classes/",
-        "title": "Python intermédiaire : classes et POO"
-      },
-      {
-        "href": "/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab/",
-        "title": "Déballage Tale-Bot Pro Matatalab : photos et premiers pas"
-      }
-    ],
     "/robot-moins-de-100-euros/": [
       {
         "href": "/domotique/premieres-automatisations-domotique/",
@@ -12892,6 +13164,20 @@
         "title": "Scratch école ou maison : par où commencer en 2026 ?"
       }
     ],
+    "/domotique/agent-ia-homey-cle-api-advanced-flow/": [
+      {
+        "href": "/domotique/projets-esp32/",
+        "title": "Projets Esp32"
+      },
+      {
+        "href": "/domotique/ouvrir-porte-garage-smartphone-esp32-esphome/",
+        "title": "Ouvrir sa porte de garage depuis son smartphone avec un ESP32, ESPHome et Home Assistant"
+      },
+      {
+        "href": "/domotique/code-erreur/homey-pro-red-ring-recovery/",
+        "title": "Homey Pro : recovery eMMC (anneau rouge)"
+      }
+    ],
     "/domotique/bases-cablage-esp32-gpio/": [
       {
         "href": "/domotique/code-erreur/zha-probe-failed/",
@@ -12912,12 +13198,12 @@
         "title": "Robot aspirateur : navigation LiDAR, caméra ou gyroscope, ce qui change vraiment"
       },
       {
-        "href": "/domotique/ouvrir-porte-garage-smartphone-esp32-esphome/",
-        "title": "Ouvrir sa porte de garage depuis son smartphone avec un ESP32, ESPHome et Home Assistant"
+        "href": "/domotique/code-erreur/ha-supervisor-emmc-recorder/",
+        "title": "Home Assistant — eMMC faible durée de vie / Recorder SQLite verrouillée"
       },
       {
-        "href": "/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/",
-        "title": "Matrice Compatibilite Home Assistant Homey Zigbee Matter"
+        "href": "/domotique/ouvrir-porte-garage-smartphone-esp32-esphome/",
+        "title": "Ouvrir sa porte de garage depuis son smartphone avec un ESP32, ESPHome et Home Assistant"
       }
     ],
     "/domotique/capteur-temperature-zigbee/": [
@@ -13006,16 +13292,16 @@
     ],
     "/domotique/flasher-code-esp32-esphome/": [
       {
-        "href": "/domotique/codes-erreurs-depannage-zigbee-home-assistant-shelly/",
-        "title": "Codes Erreurs Depannage Zigbee Home Assistant Shelly"
-      },
-      {
         "href": "/domotique/premieres-automatisations-domotique/",
         "title": "Premières automatisations domotique utiles"
       },
       {
         "href": "/domotique/quelle-box-domotique-choisir-debutant/",
         "title": "Quelle box domotique choisir quand on débute ?"
+      },
+      {
+        "href": "/domotique/code-erreur/ha-yellow-poe-cm4/",
+        "title": "Home Assistant Yellow — PoE / CM4 ne démarre pas (LED jaune)"
       }
     ],
     "/domotique/glossaire-domotique/": [
@@ -13034,16 +13320,16 @@
     ],
     "/domotique/home-assistant-2026-10-nouveautes-matter-reolink-tuya-batteries/": [
       {
+        "href": "/domotique/agent-ia-homey-cle-api-advanced-flow/",
+        "title": "Un agent IA crée mes Advanced Flows Homey avec une clé API"
+      },
+      {
         "href": "/domotique/code-erreur/aqara-thermostat-calibration/",
         "title": "Aqara T1 — écart de température / vanne qui claque"
       },
       {
         "href": "/domotique/glossaire-domotique/",
         "title": "Glossaire de la domotique : termes essentiels"
-      },
-      {
-        "href": "/domotique/ouvrir-porte-garage-smartphone-esp32-esphome/",
-        "title": "Ouvrir sa porte de garage depuis son smartphone avec un ESP32, ESPHome et Home Assistant"
       }
     ],
     "/domotique/home-assistant-green-vs-raspberry-pi-5/": [
@@ -13084,8 +13370,8 @@
         "title": "Piloter un radiateur électrique (fil pilote ou contacteur) avec Shelly et Zigbee sous Home Assistant ou Homey : schéma diode, délestage et économies"
       },
       {
-        "href": "/domotique/code-erreur/ha-supervisor-emmc-recorder/",
-        "title": "Home Assistant — eMMC faible durée de vie / Recorder SQLite verrouillée"
+        "href": "/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/",
+        "title": "Matrice Compatibilite Home Assistant Homey Zigbee Matter"
       }
     ],
     "/domotique/home-assistant-zigbee2mqtt-ou-zha/": [
@@ -13168,8 +13454,8 @@
         "title": "Secours électrique domotique (Home Assistant, Homey, box Internet) : calculer l'autonomie réelle et automatiser sur coupure avec Shelly et station EcoFlow / ALLPOWERS"
       },
       {
-        "href": "/domotique/code-erreur/arduino-uno-r4-bossac-dfu/",
-        "title": "Arduino Uno R4 WiFi — erreur bossac / mode DFU"
+        "href": "/domotique/code-erreur/ha-usb-probe-yellow/",
+        "title": "Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)"
       }
     ],
     "/domotique/mises-a-jour-ota-esphome/": [
@@ -13238,8 +13524,8 @@
         "title": "Meilleure clé Zigbee pour Home Assistant 2026 : comparatif"
       },
       {
-        "href": "/domotique/matter-1-6-nouveautes-nfc-maison-connectee/",
-        "title": "Matter 1.6 (17 juin 2026) : NFC, multi-admin et impact sur votre maison connectée"
+        "href": "/domotique/code-erreur/ha-supervisor-emmc-recorder/",
+        "title": "Home Assistant — eMMC faible durée de vie / Recorder SQLite verrouillée"
       }
     ],
     "/domotique/premiers-appareils-domotique-acheter/": [
@@ -13318,12 +13604,12 @@
         "title": "Pieces Detachees Capteurs Compatibles Moins Cher"
       },
       {
-        "href": "/domotique/code-erreur/tapo-p110-klap-1002/",
-        "title": "Tapo P110 — erreur 1002 / KLAP handshake failed (HA)"
-      },
-      {
         "href": "/domotique/domotique-location-sans-travaux/",
         "title": "Domotique en location : que peut-on installer sans travaux ?"
+      },
+      {
+        "href": "/domotique/home-assistant-zigbee2mqtt-ou-zha/",
+        "title": "Zigbee2MQTT ou ZHA : lequel choisir pour Home Assistant ?"
       }
     ],
     "/domotique/raspberry-pi-capteur-co2-scd41-home-assistant/": [
@@ -13364,8 +13650,8 @@
         "title": "Pieces Detachees Capteurs Compatibles Moins Cher"
       },
       {
-        "href": "/domotique/debuter-en-domotique-guide-complet/",
-        "title": "Débuter en domotique : le guide complet"
+        "href": "/domotique/raspberry-pi-capteur-co2-scd41-home-assistant/",
+        "title": "Capteur CO2 SCD41 sur Raspberry Pi + Home Assistant : tuto complet avec code"
       }
     ],
     "/domotique/raspberry-pi-station-meteo-bme280-historique/": [
@@ -13480,6 +13766,34 @@
         "title": "Robot aspirateur laveur : types de serpillière et stations, comment choisir"
       }
     ],
+    "/domotique/test-gmktec-m6-ultra-serveur-domotique-home-assistant/": [
+      {
+        "href": "/domotique/codes-erreurs-depannage-zigbee-home-assistant-shelly/",
+        "title": "Codes Erreurs Depannage Zigbee Home Assistant Shelly"
+      },
+      {
+        "href": "/domotique/quelle-box-domotique-choisir-debutant/",
+        "title": "Quelle box domotique choisir quand on débute ?"
+      },
+      {
+        "href": "/domotique/debuter-en-domotique-guide-complet/",
+        "title": "Débuter en domotique : le guide complet"
+      }
+    ],
+    "/domotique/test-heatzy-pilote-pro-fil-pilote-homey/": [
+      {
+        "href": "/domotique/code-erreur/ha-yellow-poe-cm4/",
+        "title": "Home Assistant Yellow — PoE / CM4 ne démarre pas (LED jaune)"
+      },
+      {
+        "href": "/domotique/",
+        "title": "Domotique — guides et projets"
+      },
+      {
+        "href": "/domotique/quelle-carte-esp32-choisir-domotique/",
+        "title": "Quelle carte ESP32 choisir pour la domotique : ESP32, S3, C3, C6 ou H2 ?"
+      }
+    ],
     "/domotique/test-homey-pro-deballage-installation/": [
       {
         "href": "/domotique/erreurs-debutant-domotique-faq/",
@@ -13532,16 +13846,16 @@
         "title": "Quelle carte ESP32 choisir pour la domotique : ESP32, S3, C3, C6 ou H2 ?"
       },
       {
+        "href": "/domotique/code-erreur/ha-usb-probe-yellow/",
+        "title": "Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)"
+      },
+      {
         "href": "/domotique/",
         "title": "Domotique — guides et projets"
       },
       {
         "href": "/domotique/rubrique/home-assistant/",
         "title": "Home Assistant : installation, Zigbee et projets Raspberry Pi"
-      },
-      {
-        "href": "/domotique/code-erreur/aqara-interview-sleep/",
-        "title": "Aqara — interview failed (capteur endormi)"
       }
     ],
     "/en/smart-home/projects/electric-gate-from-phone/": [
@@ -13590,6 +13904,10 @@
     ],
     "/it/domotica/progetti/cancello-elettrico-dal-telefono/": [
       {
+        "href": "/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/",
+        "title": "Prova del Heatzy Pilote Pro: installazione su filo pilota e controllo con Homey Pro"
+      },
+      {
         "href": "/it/domotica/ricambi-sensori-compatibili-economici/",
         "title": "Ricambi Sensori Compatibili Economici"
       },
@@ -13604,10 +13922,6 @@
       {
         "href": "/it/domotica/temi/",
         "title": "Temi"
-      },
-      {
-        "href": "/it/domotica/matter-1-6-novita-nfc-smart-home/",
-        "title": "Matter 1.6 (17 giugno 2026): NFC, multi-admin e casa intelligente"
       }
     ],
     "/es/domotica/proyectos/porton-electrico-desde-el-telefono/": [
@@ -16298,19 +16612,23 @@
     ],
     "/uk/buying-guides/": [
       {
+        "href": "/uk/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
+      },
+      {
         "href": "/uk/educational-robot-over-1000/",
         "title": "Educational Robot Over 1000"
       },
       {
         "href": "/uk/mbot-ultrasonic-1-measure-distance/",
         "title": "Mbot Ultrasonic 1 Measure Distance"
-      },
-      {
-        "href": "/uk/scratch-school-home-getting-started/",
-        "title": "Scratch School Home Getting Started"
       }
     ],
     "/ca/buying-guides/": [
+      {
+        "href": "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
+      },
       {
         "href": "/ca/educational-robot-over-1000/",
         "title": "Educational Robot Over 1000"
@@ -16318,10 +16636,6 @@
       {
         "href": "/ca/mbot-ultrasonic-1-measure-distance/",
         "title": "Mbot Ultrasonic 1 Measure Distance"
-      },
-      {
-        "href": "/ca/scratch-school-home-getting-started/",
-        "title": "Scratch School Home Getting Started"
       }
     ],
     "/uk/cheap-educational-robot-tradeoffs/": [
@@ -17674,12 +17988,12 @@
         "title": "Python Connect Four 1 Grid Setup"
       },
       {
-        "href": "/uk/mbot-ultrasonic-3-parking-sensor/",
-        "title": "Mbot Ultrasonic 3 Parking Sensor"
+        "href": "/uk/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
-        "href": "/uk/eilik-desktop-companion/",
-        "title": "Eilik Desktop Companion"
+        "href": "/uk/mbot-ultrasonic-3-parking-sensor/",
+        "title": "Mbot Ultrasonic 3 Parking Sensor"
       }
     ],
     "/ca/mbot-mbot2-ranger-prices-2026/": [
@@ -17688,12 +18002,12 @@
         "title": "Python Connect Four 1 Grid Setup"
       },
       {
-        "href": "/ca/mbot-ultrasonic-3-parking-sensor/",
-        "title": "Mbot Ultrasonic 3 Parking Sensor"
+        "href": "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
-        "href": "/ca/eilik-desktop-companion/",
-        "title": "Eilik Desktop Companion"
+        "href": "/ca/mbot-ultrasonic-3-parking-sensor/",
+        "title": "Mbot Ultrasonic 3 Parking Sensor"
       }
     ],
     "/uk/mbot-my-first-educational-robot/": [
@@ -17982,12 +18296,12 @@
         "title": "ZHA Probe Failed"
       },
       {
-        "href": "/uk/smart-home/esp32-esphome-temperature-sensor/",
-        "title": "Esp32 Esphome Temperature Sensor"
+        "href": "/uk/smart-home/ai-agent-homey-api-key-advanced-flow/",
+        "title": "AI Agent Homey API KEY Advanced Flow"
       },
       {
-        "href": "/uk/smart-home/smart-home-2027-home-assistant-homey-jeedom-alexa/",
-        "title": "Smart Home 2027 Home Assistant Homey Jeedom Alexa"
+        "href": "/uk/smart-home/esp32-esphome-temperature-sensor/",
+        "title": "Esp32 Esphome Temperature Sensor"
       }
     ],
     "/ca/mbot2-makeblock-what-it-teaches/": [
@@ -17996,12 +18310,12 @@
         "title": "ZHA Probe Failed"
       },
       {
-        "href": "/ca/smart-home/esp32-esphome-temperature-sensor/",
-        "title": "Esp32 Esphome Temperature Sensor"
+        "href": "/ca/smart-home/ai-agent-homey-api-key-advanced-flow/",
+        "title": "AI Agent Homey API KEY Advanced Flow"
       },
       {
-        "href": "/ca/smart-home/smart-home-2027-home-assistant-homey-jeedom-alexa/",
-        "title": "Smart Home 2027 Home Assistant Homey Jeedom Alexa"
+        "href": "/ca/smart-home/esp32-esphome-temperature-sensor/",
+        "title": "Esp32 Esphome Temperature Sensor"
       }
     ],
     "/uk/mbot2-vs-cyberpi/": [
@@ -19334,19 +19648,23 @@
     ],
     "/uk/python-loops-for-while/": [
       {
+        "href": "/uk/smart-home/ai-agent-homey-api-key-advanced-flow/",
+        "title": "AI Agent Homey API KEY Advanced Flow"
+      },
+      {
         "href": "/uk/smart-home/error/sonoff-zbmini-l2-led-blink/",
         "title": "Sonoff Zbmini L2 LED Blink"
       },
       {
         "href": "/uk/python-journal-course/",
         "title": "Python Journal Course"
-      },
-      {
-        "href": "/uk/class-robot-budget-calculator/",
-        "title": "Class Robot Budget Calculator"
       }
     ],
     "/ca/python-loops-for-while/": [
+      {
+        "href": "/ca/smart-home/ai-agent-homey-api-key-advanced-flow/",
+        "title": "AI Agent Homey API KEY Advanced Flow"
+      },
       {
         "href": "/ca/smart-home/error/sonoff-zbmini-l2-led-blink/",
         "title": "Sonoff Zbmini L2 LED Blink"
@@ -19354,10 +19672,6 @@
       {
         "href": "/ca/python-journal-course/",
         "title": "Python Journal Course"
-      },
-      {
-        "href": "/ca/class-robot-budget-calculator/",
-        "title": "Class Robot Budget Calculator"
       }
     ],
     "/uk/python-mini-terminal-game/": [
@@ -20452,6 +20766,34 @@
         "title": "Sonoff Zbdongle Ezsp Ember Zbdongle E"
       }
     ],
+    "/uk/smart-home/ai-agent-homey-api-key-advanced-flow/": [
+      {
+        "href": "/uk/smart-home/error/hue-motion-red-led-zigbee/",
+        "title": "HUE Motion RED LED Zigbee"
+      },
+      {
+        "href": "/uk/smart-home/error/mbot-motor-reverse/",
+        "title": "Mbot Motor Reverse"
+      },
+      {
+        "href": "/uk/smart-home/matter-1-6-new-features-nfc-setup/",
+        "title": "Matter 1 6 NEW Features NFC Setup"
+      }
+    ],
+    "/ca/smart-home/ai-agent-homey-api-key-advanced-flow/": [
+      {
+        "href": "/ca/smart-home/error/hue-motion-red-led-zigbee/",
+        "title": "HUE Motion RED LED Zigbee"
+      },
+      {
+        "href": "/ca/smart-home/error/mbot-motor-reverse/",
+        "title": "Mbot Motor Reverse"
+      },
+      {
+        "href": "/ca/smart-home/matter-1-6-new-features-nfc-setup/",
+        "title": "Matter 1 6 NEW Features NFC Setup"
+      }
+    ],
     "/uk/smart-home/begin-smart-home-complete-guide/": [
       {
         "href": "/uk/best-robot-for-a-10-year-old/",
@@ -20462,8 +20804,8 @@
         "title": "Raspberry PI PIR Motion Sensor Lighting"
       },
       {
-        "href": "/uk/smart-home/which-esp32-board-for-smart-home/",
-        "title": "Which Esp32 Board FOR Smart Home"
+        "href": "/uk/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       }
     ],
     "/ca/smart-home/begin-smart-home-complete-guide/": [
@@ -20476,8 +20818,8 @@
         "title": "Raspberry PI PIR Motion Sensor Lighting"
       },
       {
-        "href": "/ca/smart-home/which-esp32-board-for-smart-home/",
-        "title": "Which Esp32 Board FOR Smart Home"
+        "href": "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       }
     ],
     "/uk/smart-home/best-zigbee-dongle-home-assistant/": [
@@ -20490,8 +20832,8 @@
         "title": "Smart Home"
       },
       {
-        "href": "/uk/smart-home/error/tapo-p110-klap-1002/",
-        "title": "Tapo P110 Klap 1002"
+        "href": "/uk/smart-home/garage-door-smartphone-esp32-esphome/",
+        "title": "Garage Door Smartphone Esp32 Esphome"
       }
     ],
     "/ca/smart-home/best-zigbee-dongle-home-assistant/": [
@@ -20504,8 +20846,8 @@
         "title": "Smart Home"
       },
       {
-        "href": "/ca/smart-home/error/tapo-p110-klap-1002/",
-        "title": "Tapo P110 Klap 1002"
+        "href": "/ca/smart-home/garage-door-smartphone-esp32-esphome/",
+        "title": "Garage Door Smartphone Esp32 Esphome"
       }
     ],
     "/uk/smart-home/buying-guides/": [
@@ -20598,12 +20940,12 @@
         "title": "Connected Garage Door"
       },
       {
-        "href": "/uk/smart-home/error/shelly-dimmer-calibration-failed/",
-        "title": "Shelly Dimmer Calibration Failed"
+        "href": "/uk/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
-        "href": "/uk/smart-home/robot-vacuums/",
-        "title": "Robot Vacuums"
+        "href": "/uk/smart-home/projects/electric-gate-from-phone/",
+        "title": "Electric Gate From Phone"
       }
     ],
     "/ca/smart-home/electrohobby-esp32-kit-unboxing/": [
@@ -20612,12 +20954,12 @@
         "title": "Connected Garage Door"
       },
       {
-        "href": "/ca/smart-home/error/shelly-dimmer-calibration-failed/",
-        "title": "Shelly Dimmer Calibration Failed"
+        "href": "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
-        "href": "/ca/smart-home/robot-vacuums/",
-        "title": "Robot Vacuums"
+        "href": "/ca/smart-home/projects/electric-gate-from-phone/",
+        "title": "Electric Gate From Phone"
       }
     ],
     "/uk/smart-home/error/": [
@@ -20862,19 +21204,23 @@
     ],
     "/uk/smart-home/first-smart-home-automations/": [
       {
+        "href": "/uk/smart-home/error/switchbot-hub2-matter-sync/",
+        "title": "Switchbot Hub2 Matter Sync"
+      },
+      {
         "href": "/uk/smart-home/esphome-ota-updates/",
         "title": "Esphome OTA Updates"
       },
       {
         "href": "/uk/smart-home/error/shelly-offline/",
         "title": "Shelly Offline"
-      },
-      {
-        "href": "/uk/smart-home/error/zha-probe-failed/",
-        "title": "ZHA Probe Failed"
       }
     ],
     "/ca/smart-home/first-smart-home-automations/": [
+      {
+        "href": "/ca/smart-home/error/switchbot-hub2-matter-sync/",
+        "title": "Switchbot Hub2 Matter Sync"
+      },
       {
         "href": "/ca/smart-home/esphome-ota-updates/",
         "title": "Esphome OTA Updates"
@@ -20882,10 +21228,6 @@
       {
         "href": "/ca/smart-home/error/shelly-offline/",
         "title": "Shelly Offline"
-      },
-      {
-        "href": "/ca/smart-home/error/zha-probe-failed/",
-        "title": "ZHA Probe Failed"
       }
     ],
     "/uk/smart-home/first-smart-home-devices-to-buy/": [
@@ -20926,8 +21268,8 @@
         "title": "Sonoff Zbdongle Ezsp Ember Zbdongle E"
       },
       {
-        "href": "/uk/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/",
-        "title": "Smart Home Protocols Zigbee Wifi Thread Matter"
+        "href": "/uk/smart-home/ai-agent-homey-api-key-advanced-flow/",
+        "title": "AI Agent Homey API KEY Advanced Flow"
       }
     ],
     "/ca/smart-home/flash-esp32-esphome/": [
@@ -20940,8 +21282,8 @@
         "title": "Sonoff Zbdongle Ezsp Ember Zbdongle E"
       },
       {
-        "href": "/ca/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/",
-        "title": "Smart Home Protocols Zigbee Wifi Thread Matter"
+        "href": "/ca/smart-home/ai-agent-homey-api-key-advanced-flow/",
+        "title": "AI Agent Homey API KEY Advanced Flow"
       }
     ],
     "/uk/smart-home/garage-door-nodon-relay-homey/": [
@@ -21010,8 +21352,8 @@
         "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
       },
       {
-        "href": "/uk/smart-home/esp32-projects/ws2812-led-lighting/",
-        "title": "Ws2812 LED Lighting"
+        "href": "/uk/smart-home/spare-parts-sensors-compatible-budget/",
+        "title": "Spare Parts Sensors Compatible Budget"
       }
     ],
     "/ca/smart-home/getting-started-guides/": [
@@ -21024,11 +21366,15 @@
         "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
       },
       {
-        "href": "/ca/smart-home/esp32-projects/ws2812-led-lighting/",
-        "title": "Ws2812 LED Lighting"
+        "href": "/ca/smart-home/spare-parts-sensors-compatible-budget/",
+        "title": "Spare Parts Sensors Compatible Budget"
       }
     ],
     "/uk/smart-home/getting-started/": [
+      {
+        "href": "/uk/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
+        "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
+      },
       {
         "href": "/uk/smart-home/esp32-projects/",
         "title": "Esp32 Projects"
@@ -21036,13 +21382,13 @@
       {
         "href": "/uk/smart-home/best-zigbee-dongle-home-assistant/",
         "title": "Best Zigbee Dongle Home Assistant"
-      },
-      {
-        "href": "/uk/smart-home/raspberry-pi-co2-scd41-home-assistant/",
-        "title": "Raspberry PI CO2 Scd41 Home Assistant"
       }
     ],
     "/ca/smart-home/getting-started/": [
+      {
+        "href": "/ca/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
+        "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
+      },
       {
         "href": "/ca/smart-home/esp32-projects/",
         "title": "Esp32 Projects"
@@ -21050,10 +21396,6 @@
       {
         "href": "/ca/smart-home/best-zigbee-dongle-home-assistant/",
         "title": "Best Zigbee Dongle Home Assistant"
-      },
-      {
-        "href": "/ca/smart-home/raspberry-pi-co2-scd41-home-assistant/",
-        "title": "Raspberry PI CO2 Scd41 Home Assistant"
       }
     ],
     "/uk/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/": [
@@ -21086,19 +21428,23 @@
     ],
     "/uk/smart-home/home-assistant-backup-power-ups/": [
       {
+        "href": "/uk/smart-home/error/tapo-c220-rtsp-401/",
+        "title": "Tapo C220 Rtsp 401"
+      },
+      {
         "href": "/uk/smart-home/electrohobby-esp32-kit-unboxing/",
         "title": "Electrohobby Esp32 KIT Unboxing"
       },
       {
         "href": "/uk/smart-home/raspberry-pi-weather-station-bme280/",
         "title": "Raspberry PI Weather Station Bme280"
-      },
-      {
-        "href": "/uk/smart-home/smart-home-2027-home-assistant-homey-jeedom-alexa/",
-        "title": "Smart Home 2027 Home Assistant Homey Jeedom Alexa"
       }
     ],
     "/ca/smart-home/home-assistant-backup-power-ups/": [
+      {
+        "href": "/ca/smart-home/error/tapo-c220-rtsp-401/",
+        "title": "Tapo C220 Rtsp 401"
+      },
       {
         "href": "/ca/smart-home/electrohobby-esp32-kit-unboxing/",
         "title": "Electrohobby Esp32 KIT Unboxing"
@@ -21106,10 +21452,6 @@
       {
         "href": "/ca/smart-home/raspberry-pi-weather-station-bme280/",
         "title": "Raspberry PI Weather Station Bme280"
-      },
-      {
-        "href": "/ca/smart-home/smart-home-2027-home-assistant-homey-jeedom-alexa/",
-        "title": "Smart Home 2027 Home Assistant Homey Jeedom Alexa"
       }
     ],
     "/uk/smart-home/home-assistant-green-vs-raspberry-pi-5/": [
@@ -21282,23 +21624,19 @@
     ],
     "/uk/smart-home/install-esphome-home-assistant/": [
       {
-        "href": "/uk/smart-home/esp32-projects/ws2812-led-lighting/",
-        "title": "Ws2812 LED Lighting"
-      },
-      {
         "href": "/uk/smart-home/error/sonoff-zbmini-l2-led-blink/",
         "title": "Sonoff Zbmini L2 LED Blink"
       },
       {
         "href": "/uk/smart-home/error/shelly-pro-3em-negative-power/",
         "title": "Shelly PRO 3EM Negative Power"
+      },
+      {
+        "href": "/uk/smart-home/error/tapo-p110-klap-1002/",
+        "title": "Tapo P110 Klap 1002"
       }
     ],
     "/ca/smart-home/install-esphome-home-assistant/": [
-      {
-        "href": "/ca/smart-home/esp32-projects/ws2812-led-lighting/",
-        "title": "Ws2812 LED Lighting"
-      },
       {
         "href": "/ca/smart-home/error/sonoff-zbmini-l2-led-blink/",
         "title": "Sonoff Zbmini L2 LED Blink"
@@ -21306,6 +21644,10 @@
       {
         "href": "/ca/smart-home/error/shelly-pro-3em-negative-power/",
         "title": "Shelly PRO 3EM Negative Power"
+      },
+      {
+        "href": "/ca/smart-home/error/tapo-p110-klap-1002/",
+        "title": "Tapo P110 Klap 1002"
       }
     ],
     "/uk/smart-home/install-home-assistant-raspberry-pi-5/": [
@@ -21314,12 +21656,12 @@
         "title": "Sonoff Zigbee Bridge PRO Offline"
       },
       {
-        "href": "/uk/smart-home/raspberry-pi-pir-motion-lighting/",
-        "title": "Raspberry PI PIR Motion Lighting"
+        "href": "/uk/smart-home/error/tapo-p110-klap-1002/",
+        "title": "Tapo P110 Klap 1002"
       },
       {
-        "href": "/uk/smart-home/smart-home-beginner-mistakes-faq/",
-        "title": "Smart Home Beginner Mistakes FAQ"
+        "href": "/uk/smart-home/raspberry-pi-pir-motion-lighting/",
+        "title": "Raspberry PI PIR Motion Lighting"
       }
     ],
     "/ca/smart-home/install-home-assistant-raspberry-pi-5/": [
@@ -21328,12 +21670,12 @@
         "title": "Sonoff Zigbee Bridge PRO Offline"
       },
       {
-        "href": "/ca/smart-home/raspberry-pi-pir-motion-lighting/",
-        "title": "Raspberry PI PIR Motion Lighting"
+        "href": "/ca/smart-home/error/tapo-p110-klap-1002/",
+        "title": "Tapo P110 Klap 1002"
       },
       {
-        "href": "/ca/smart-home/smart-home-beginner-mistakes-faq/",
-        "title": "Smart Home Beginner Mistakes FAQ"
+        "href": "/ca/smart-home/raspberry-pi-pir-motion-lighting/",
+        "title": "Raspberry PI PIR Motion Lighting"
       }
     ],
     "/uk/smart-home/matter-1-6-new-features-nfc-setup/": [
@@ -21450,30 +21792,30 @@
     ],
     "/uk/smart-home/raspberry-pi-pir-motion-lighting/": [
       {
-        "href": "/uk/smart-home/error/switchbot-hub2-matter-sync/",
-        "title": "Switchbot Hub2 Matter Sync"
-      },
-      {
-        "href": "/uk/smart-home/esp32-projects/ws2812-led-lighting/",
-        "title": "Ws2812 LED Lighting"
-      },
-      {
         "href": "/uk/smart-home/error/aqara-hub-m3-matter-migration/",
         "title": "Aqara HUB M3 Matter Migration"
+      },
+      {
+        "href": "/uk/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/",
+        "title": "Matter Thread Zigbee Wifi Which Protocol 2027"
+      },
+      {
+        "href": "/uk/smart-home/esp32-smart-home-project-ideas/",
+        "title": "Esp32 Smart Home Project Ideas"
       }
     ],
     "/ca/smart-home/raspberry-pi-pir-motion-lighting/": [
       {
-        "href": "/ca/smart-home/error/switchbot-hub2-matter-sync/",
-        "title": "Switchbot Hub2 Matter Sync"
-      },
-      {
-        "href": "/ca/smart-home/esp32-projects/ws2812-led-lighting/",
-        "title": "Ws2812 LED Lighting"
-      },
-      {
         "href": "/ca/smart-home/error/aqara-hub-m3-matter-migration/",
         "title": "Aqara HUB M3 Matter Migration"
+      },
+      {
+        "href": "/ca/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/",
+        "title": "Matter Thread Zigbee Wifi Which Protocol 2027"
+      },
+      {
+        "href": "/ca/smart-home/esp32-smart-home-project-ideas/",
+        "title": "Esp32 Smart Home Project Ideas"
       }
     ],
     "/uk/smart-home/raspberry-pi-pir-motion-sensor-lighting/": [
@@ -21650,12 +21992,12 @@
         "title": "Mbot3 Release Date Rumors Mbot2 Rover Alternatives"
       },
       {
-        "href": "/uk/smart-home/projects/electric-gate-from-phone/",
-        "title": "Electric Gate From Phone"
+        "href": "/uk/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
-        "href": "/uk/smart-home/error/homey-mini-bootloop-usb/",
-        "title": "Homey Mini Bootloop USB"
+        "href": "/uk/smart-home/projects/electric-gate-from-phone/",
+        "title": "Electric Gate From Phone"
       }
     ],
     "/ca/smart-home/robot-vacuums/": [
@@ -21664,12 +22006,12 @@
         "title": "Mbot3 Release Date Rumors Mbot2 Rover Alternatives"
       },
       {
-        "href": "/ca/smart-home/projects/electric-gate-from-phone/",
-        "title": "Electric Gate From Phone"
+        "href": "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
-        "href": "/ca/smart-home/error/homey-mini-bootloop-usb/",
-        "title": "Homey Mini Bootloop USB"
+        "href": "/ca/smart-home/projects/electric-gate-from-phone/",
+        "title": "Electric Gate From Phone"
       }
     ],
     "/uk/smart-home/smart-home-2027-home-assistant-homey-jeedom-alexa/": [
@@ -21678,12 +22020,12 @@
         "title": "Shelly Offline"
       },
       {
-        "href": "/uk/smart-home/error/aqara-thermostat-calibration/",
-        "title": "Aqara Thermostat Calibration"
+        "href": "/uk/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
-        "href": "/uk/smart-home/raspberry-pi-weather-station-bme280/",
-        "title": "Raspberry PI Weather Station Bme280"
+        "href": "/uk/smart-home/error/aqara-thermostat-calibration/",
+        "title": "Aqara Thermostat Calibration"
       }
     ],
     "/ca/smart-home/smart-home-2027-home-assistant-homey-jeedom-alexa/": [
@@ -21692,12 +22034,12 @@
         "title": "Shelly Offline"
       },
       {
-        "href": "/ca/smart-home/error/aqara-thermostat-calibration/",
-        "title": "Aqara Thermostat Calibration"
+        "href": "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
-        "href": "/ca/smart-home/raspberry-pi-weather-station-bme280/",
-        "title": "Raspberry PI Weather Station Bme280"
+        "href": "/ca/smart-home/error/aqara-thermostat-calibration/",
+        "title": "Aqara Thermostat Calibration"
       }
     ],
     "/uk/smart-home/smart-home-beginner-mistakes-faq/": [
@@ -21758,19 +22100,23 @@
     ],
     "/uk/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/": [
       {
+        "href": "/uk/smart-home/error/tapo-p110-klap-1002/",
+        "title": "Tapo P110 Klap 1002"
+      },
+      {
         "href": "/uk/smart-home/flash-esp32-esphome/",
         "title": "Flash Esp32 Esphome"
       },
       {
         "href": "/uk/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/",
         "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
-      },
-      {
-        "href": "/uk/smart-home/error/homey-mini-bootloop-usb/",
-        "title": "Homey Mini Bootloop USB"
       }
     ],
     "/ca/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/": [
+      {
+        "href": "/ca/smart-home/error/tapo-p110-klap-1002/",
+        "title": "Tapo P110 Klap 1002"
+      },
       {
         "href": "/ca/smart-home/flash-esp32-esphome/",
         "title": "Flash Esp32 Esphome"
@@ -21778,10 +22124,6 @@
       {
         "href": "/ca/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/",
         "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
-      },
-      {
-        "href": "/ca/smart-home/error/homey-mini-bootloop-usb/",
-        "title": "Homey Mini Bootloop USB"
       }
     ],
     "/uk/smart-home/smart-home-renters-no-drilling/": [
@@ -22014,12 +22356,12 @@
         "title": "Homey Mini Cloud Bridge Timeout"
       },
       {
-        "href": "/uk/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/",
-        "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
+        "href": "/uk/smart-home/esp32-projects/ws2812-led-lighting/",
+        "title": "Ws2812 LED Lighting"
       },
       {
-        "href": "/uk/smart-home/getting-started-guides/",
-        "title": "Getting Started Guides"
+        "href": "/uk/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/",
+        "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
       }
     ],
     "/ca/smart-home/zigbee-temperature-sensor/": [
@@ -22028,12 +22370,12 @@
         "title": "Homey Mini Cloud Bridge Timeout"
       },
       {
-        "href": "/ca/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/",
-        "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
+        "href": "/ca/smart-home/esp32-projects/ws2812-led-lighting/",
+        "title": "Ws2812 LED Lighting"
       },
       {
-        "href": "/ca/smart-home/getting-started-guides/",
-        "title": "Getting Started Guides"
+        "href": "/ca/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/",
+        "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
       }
     ],
     "/uk/smart-home/zigbee2mqtt-vs-zha-home-assistant/": [
@@ -24410,7 +24752,7 @@
     ]
   },
   "stats": {
-    "pagesWithSupplement": 1617,
+    "pagesWithSupplement": 1640,
     "b09InKnown": 63
   }
 }
