@@ -23,6 +23,8 @@ export const guideRobotEnfant10Ans: GuideTemplate = {
 			"Notre choix n°1 à 10 ans est le <strong>mBot2</strong> : carte CyberPi, Scratch puis Python, Wi-Fi et IoT. Le kit <strong>ELEGOO</strong> convient pour un montage Arduino avec un adulte. <strong>Codey Rocky</strong> reste plus ludique pour un enfant qui débute encore les blocs.",
 		ctaLabel: 'Découvrir les modèles',
 		ctaHref: '#modeles',
+		ctaProductLabel: "Voir le mBot2",
+		ctaProductHref: '/go/az-fr-1aa86e758c/',
 	},
 	pointsTitle: 'Ce qui compte pour un achat qui dure',
 	points: [

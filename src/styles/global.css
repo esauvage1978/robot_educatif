@@ -536,6 +536,30 @@ html[data-theme='light'] .prose aside.article-callout {
 	margin: 0.28rem 0;
 }
 
+.home-quick-toc {
+	margin: 0.75rem 0 1rem;
+}
+
+.prose .guide-maillage,
+.home .guide-maillage {
+	margin: 0.85rem 0 1.35rem;
+	padding: 0.75rem 1rem;
+	border: 1px solid color-mix(in oklab, var(--accent-dark) 22%, var(--surface-border));
+	border-radius: 12px;
+	background: color-mix(in oklab, var(--accent-dark) 6%, var(--page-bg-elevated));
+}
+
+.prose .guide-maillage ul,
+.home .guide-maillage ul {
+	margin: 0;
+	padding-left: 1.1rem;
+}
+
+.prose .guide-maillage li,
+.home .guide-maillage li {
+	margin: 0.3rem 0;
+}
+
 .prose .callout-no-install,
 .prose .callout-quick,
 .prose .callout-web-pillar {

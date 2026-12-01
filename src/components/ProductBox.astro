@@ -367,11 +367,17 @@ if (officialUrl && primary?.href !== officialUrl) extras.push({ href: officialUr
 			{primary && (
 				<div class="product-cta-group">
 					{primary.href === amazonUrl ? (
-						<Button href={amazonUrl} variant="amazon" target="_blank" rel={sponsoredRel}>
+						<Button href={amazonUrl} variant="amazon" target="_blank" rel={sponsoredRel} data-go="amazon">
 							{primary.label} →
 						</Button>
 					) : (
-						<a class="product-primary" href={primary.href} target="_blank" rel={primary.sponsored ? sponsoredRel : plainRel}>
+						<a
+							class="product-primary"
+							href={primary.href}
+							target="_blank"
+							rel={primary.sponsored ? sponsoredRel : plainRel}
+							data-go={primary.href.includes('/go/') ? 'amazon' : undefined}
+						>
 							{primary.label} →
 						</a>
 					)}

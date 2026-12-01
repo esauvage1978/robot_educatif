@@ -28,10 +28,11 @@ interface Props {
 	h1After?: string;
 	guideCount?: number;
 	hero?: { name: string; ages?: string; image: string; href?: string; buyLabel?: string } | null;
+	quickToc?: { href: string; label: string }[];
 	products?: any[];
 	latest?: LatestItem[];
 }
-const { lang, h1, h1Em, h1After, guideCount, hero, products = [], latest = [] } = Astro.props;
+const { lang, h1, h1Em, h1After, guideCount, hero, products = [], latest = [], quickToc = [] } = Astro.props;
 const t = HOME_RE[lang] || HOME_RE.en;
 const smartLang = (['fr', 'de', 'it', 'es', 'nl'].includes(lang) ? lang : 'en') as 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
 const season = activeSeason();
@@ -45,6 +46,16 @@ const href = (h: string) => (isHash(h) ? h : withBase(h));
 			<p class="rh__kicker">{t.hero.kicker}</p>
 			<h1 id="rh-title">{h1}{h1Em && <> <em>{h1Em}</em></>}{h1After && <> {h1After}</>}</h1>
 			<p class="rh__lead">{t.hero.lead}</p>
+			{quickToc.length > 0 && (
+				<nav class="article-toc home-quick-toc" aria-label="Sommaire de la page d'accueil">
+					<p class="article-toc-title">Sur cette page</p>
+					<ul>
+						{quickToc.map((item) => (
+							<li><a href={href(item.href)}>{item.label}</a></li>
+						))}
+					</ul>
+				</nav>
+			)}
 			<div class="rh__ctas">
 				<a class="re-btn" href={withBase(t.hero.cta1Href)}>{t.hero.cta1}</a>
 				<a class="re-btn re-btn--ghost" href={href(t.hero.cta2Href || '#par-age')}>{t.hero.cta2}</a>
@@ -63,7 +74,7 @@ const href = (h: string) => (isHash(h) ? h : withBase(h));
 						<span class="rh__plabel">{t.hero.productCaption}</span>
 						<strong>{hero.name}</strong>
 						{hero.ages && <span class="rh__page">{hero.ages}</span>}
-						{hero.href && <a class="re-link" href={hero.href} rel="sponsored nofollow noopener" target="_blank">{hero.buyLabel}</a>}
+						{hero.href && <a class="re-link" href={href(hero.href)} rel="sponsored nofollow noopener" target={hero.href.startsWith("/") ? undefined : "_blank"}>{hero.buyLabel}</a>}
 					</div>
 				</div>
 			)}

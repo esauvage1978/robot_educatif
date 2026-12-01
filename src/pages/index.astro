@@ -13,6 +13,7 @@ import { resolveArticleThumbnail, getGeneratedThumbnailPath } from '../lib/artic
 import { withBase } from '../lib/siteUrl';
 import { withImageVersion } from '../lib/imageVersion';
 import { amazonDpUrl } from '../lib/amazonMarket.mjs';
+import { productAffiliateHref } from '../lib/productGoUrl.mjs';
 import { catalogForMarket } from '../lib/marketProducts.mjs';
 import { buildHomeProductCards } from '../lib/homePopularProducts.mjs';
 import { groupLatest } from '../lib/homeLatest';
@@ -75,7 +76,12 @@ const HOME_DESCRIPTION =
 				h1Em="choisi selon l'âge"
 				h1After="pour votre enfant"
 				guideCount={guideCount}
-				hero={heroMbot2 ? { name: heroMbot2.shortName || heroMbot2.name, ages: heroMbot2.ages, image: '/images/products/mbot2.webp', href: heroMbot2.asin && !heroMbot2.amazonIndispo ? amazonDpUrl(heroMbot2.asin, 'fr') : undefined, buyLabel: 'Voir sur Amazon' } : null}
+				quickToc={[
+					{ href: "#par-age", label: "Guides par âge" },
+					{ href: "/meilleur-robot-programmable-enfant-2026/", label: "Comparatif robots 2026" },
+					{ href: "/10-projets-mbot-gratuits-classe-faciles/", label: "10 projets mBot" },
+				]}
+				hero={heroMbot2 ? { name: heroMbot2.shortName || heroMbot2.name, ages: heroMbot2.ages, image: '/images/products/mbot2.webp', href: heroMbot2.asin && !heroMbot2.amazonIndispo ? productAffiliateHref({ productId: 'mbot2', market: 'fr', fallbackHref: amazonDpUrl(heroMbot2.asin, 'fr') }) : undefined, buyLabel: 'Voir sur Amazon' } : null}
 				products={products}
 				latest={latest}
 			/>

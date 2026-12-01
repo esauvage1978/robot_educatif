@@ -80,6 +80,18 @@
 					.slice(0, 48)
 			);
 		}
+		function isGoRedirect(url, a) {
+			if (url.hostname !== location.hostname) return false;
+			if (a.getAttribute('data-go')) return true;
+			return /^\/go\//.test(url.pathname);
+		}
+		function merchantFromGo(a, url) {
+			var attr = a.getAttribute('data-go');
+			if (attr) return clean(attr);
+			if (/^\/go\/az-/.test(url.pathname)) return 'amazon';
+			if (/^\/go\/aw-/.test(url.pathname)) return 'awin';
+			return 'go_redirect';
+		}
 		function onClick(e) {
 			if (e.type === 'auxclick' && e.button !== 1) return;
 			var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
@@ -88,6 +100,24 @@
 			try {
 				url = new URL(a.href, location.href);
 			} catch (err) {
+				return;
+			}
+			if (isGoRedirect(url, a)) {
+				if (typeof window.gtag !== 'function') return;
+				var productName = productOf(a, url);
+				var goMerchant = merchantFromGo(a, url);
+				window.gtag('event', 'affiliate_click', {
+					link_url: url.href.slice(0, 500),
+					merchant: goMerchant,
+					product: productName,
+					product_name: productName,
+					placement: placementOf(a),
+					page_path: location.pathname,
+					page_type: pageTypeOf(),
+					link_id: linkIdOf(a, url),
+					outbound: true,
+					link_type: 'go_redirect',
+				});
 				return;
 			}
 			if (url.hostname === location.hostname) return;
