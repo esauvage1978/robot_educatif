@@ -249,9 +249,20 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 						<h2 id="gt-answer-title" class="gt-answer__title">{guide.answer.title}</h2>
 						<p set:html={guide.answer.html} />
 					</div>
-					<a class="gp-btn gp-btn--primary gt-answer__cta" href={guide.answer.ctaHref}>
-						{guide.answer.ctaLabel} <GuideIcon name="arrow" size={18} />
-					</a>
+					<div class="gt-answer__ctas">
+						{guide.answer.ctaProductHref && (
+							<a
+								class="gp-btn gp-btn--primary gt-answer__cta"
+								href={withBase(guide.answer.ctaProductHref)}
+								rel="sponsored nofollow noopener"
+							>
+								{guide.answer.ctaProductLabel} <GuideIcon name="arrow" size={18} />
+							</a>
+						)}
+						<a class="gp-btn gp-btn--primary gt-answer__cta" href={guide.answer.ctaHref.startsWith('#') ? guide.answer.ctaHref : withBase(guide.answer.ctaHref)}>
+							{guide.answer.ctaLabel} <GuideIcon name="arrow" size={18} />
+						</a>
+					</div>
 				</section>
 
 				<section class="gt-points" aria-labelledby="gt-points-title">

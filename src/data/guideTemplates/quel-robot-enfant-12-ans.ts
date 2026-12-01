@@ -23,6 +23,8 @@ export const guideRobotEnfant12Ans: GuideTemplate = {
 			"Pour débuter avec Python, le <strong>mBot2</strong> reste la référence collège (Scratch puis Python, IoT). Pour apprendre Arduino, le kit <strong>ELEGOO</strong> est le plus concret. Pour des projets avancés (vision, Linux), le <strong>Raspberry Pi 5 8 Go</strong> devient pertinent, en prévoyant alimentation, carte mémoire et boîtier.",
 		ctaLabel: 'Découvrir les modèles',
 		ctaHref: '#modeles',
+		ctaProductLabel: "Voir le mBot2",
+		ctaProductHref: '/go/az-fr-1aa86e758c/',
 	},
 	pointsTitle: 'Critères sérieux à ce niveau',
 	points: [

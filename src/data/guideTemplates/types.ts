@@ -75,6 +75,9 @@ export interface GuideTemplate {
 		html: string;
 		ctaLabel: string;
 		ctaHref: string;
+		/** CTA affilié optionnel (ex. mBot2 en /go/), au-dessus de la ligne de flottaison. */
+		ctaProductLabel?: string;
+		ctaProductHref?: string;
 	};
 	pointsTitle: string;
 	pointsIntro?: string;
