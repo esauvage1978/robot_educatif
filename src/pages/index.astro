@@ -21,11 +21,17 @@ import { getProductImage } from '../lib/amazonImage';
 import { withImageVersion } from '../lib/imageVersion';
 import { catalogForMarket } from '../lib/marketProducts.mjs';
 import { buildHomePopularProducts } from '../lib/homePopularProducts.mjs';
+import { productAffiliateHref } from '../lib/productGoUrl.mjs';
 
 const { catalog } = await catalogForMarket('fr', 'fr');
 const heroMbot2 = catalog.mbot2;
 const popularProducts = await buildHomePopularProducts('fr', 'fr');
 const heroMbot2Price = heroMbot2 && !heroMbot2.amazonIndispo ? heroMbot2.priceRange : '';
+const heroMbot2Href = productAffiliateHref({
+	productId: 'mbot2',
+	market: 'fr',
+	fallbackHref: `https://www.amazon.fr/dp/B0919F9CKS?tag=${AMAZON_AFFILIATE_TAG}`,
+});
 
 const allPosts = await getCollection('blog');
 const latestPosts = [...allPosts].sort(compareBlogPostsByPublicationDesc).slice(0, 4);
@@ -606,6 +612,14 @@ const guideCount = allPosts.length;
 						<p class="hero-lead">
 							mBot, robots programmables, kits Arduino : nos comparatifs par âge (6 à 15 ans) pour offrir un cadeau qui apprend vraiment à coder.
 						</p>
+						<nav class="article-toc home-quick-toc" aria-label="Sommaire de la page d'accueil">
+							<p class="article-toc-title">Sur cette page</p>
+							<ul>
+								<li><a href="#par-age">Guides par âge</a></li>
+								<li><a href={withBase('/meilleur-robot-programmable-enfant-2026/')}>Comparatif robots 2026</a></li>
+								<li><a href={withBase('/10-projets-mbot-gratuits-classe-faciles/')}>10 projets mBot</a></li>
+							</ul>
+						</nav>
 						<div class="hero-ctas">
 						<a href={withBase('/robot-educatif-cadeau-noel-2026/')} class="btn btn-primary">
 							<span class="hide-m">Voir le guide cadeaux </span><span class="show-m">Guide </span>Noël →
@@ -631,8 +645,14 @@ const guideCount = allPosts.length;
 									</small>
 								)}
 							</div>
-							<a href={`https://www.amazon.fr/dp/B0919F9CKS?tag=${AMAZON_AFFILIATE_TAG}`} class="card-cta" rel="sponsored nofollow noopener" target="_blank">
-								Voir sur Amazon
+							<a
+								href={withBase(heroMbot2Href)}
+								class="card-cta"
+								data-go="amazon"
+								rel="sponsored nofollow noopener"
+								target="_blank"
+							>
+								Voir l’offre sur Amazon
 							</a>
 						</div>
 					</div>
@@ -642,7 +662,7 @@ const guideCount = allPosts.length;
 			<HomeIntentPaths />
 			<SiteQuickAccess layout="home" />
 			
-			<section class="section">
+			<section class="section" id="par-age">
 				<div class="container">
 					<div class="section-header">
 						<h2>Choisir un robot par âge</h2>

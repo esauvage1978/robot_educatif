@@ -57,6 +57,7 @@ export function gscIntentForPath(pathname) {
 		].some((s) => path.includes(s))
 	) {
 		intent.skipInjectTable = true;
+		intent.skipInjectPick = true;
 	}
 	if (
 		key === 'hub-best-robot' &&

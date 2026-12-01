@@ -27,6 +27,8 @@ interface Props {
 	locale?: string;
 	/** `cards` : grille de fiches avec lien affilié, sans tableau. */
 	variant?: 'table' | 'cards';
+	/** Ancre HTML pour lien « Voir le comparatif » depuis le haut de page. */
+	anchorId?: string;
 }
 
 const pathname = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
@@ -47,6 +49,7 @@ const {
 	amazonBtnLabel = labels.amazonBtn,
 	priceMentionText = defaultMention,
 	variant = 'table',
+	anchorId = '',
 } = Astro.props;
 
 const catalogMap = catalog || {};
@@ -105,7 +108,10 @@ const showCultura = cfg.showCultura;
 const showPartner = market === 'fr';
 ---
 
-<div class:list={['comparison-container', variant === 'cards' && 'comparison-container--cards']}>
+<div
+	id={anchorId || undefined}
+	class:list={['comparison-container', variant === 'cards' && 'comparison-container--cards']}
+>
 	{title && <h3 class="comparison-title">{title}</h3>}
 
 	<div class="comparison-cards" aria-label={title || 'Comparatif produits'}>
@@ -172,7 +178,13 @@ const showPartner = market === 'fr';
 					return (
 						<tr>
 							<td class="model-cell">
-								<a href={modelHref} target="_blank" rel="nofollow sponsored noopener" class="model-link">
+								<a
+									href={modelHref}
+									target="_blank"
+									rel="nofollow sponsored noopener"
+									class="model-link"
+									data-go="amazon"
+								>
 									<img src={imgSrc} alt={name} width="108" height="108" class="table-img" loading="lazy" decoding="async" />
 									<div class="model-text">
 										<strong class="model-name">{name}</strong>
@@ -187,14 +199,20 @@ const showPartner = market === 'fr';
 							</td>
 							<td>{langs.join(', ')}</td>
 							<td class="price-cell">
-								<a href={amzUrl} target="_blank" rel="nofollow sponsored noopener" class="price-link">
+								<a href={amzUrl} target="_blank" rel="nofollow sponsored noopener" class="price-link" data-go="amazon">
 									{priceLabel(product)}
 								</a>
 							</td>
 							<td class="pros-cell">{pros.slice(0, 2).join(' • ')}</td>
 							<td class="action-cell">
 								<div class="table-offers">
-									<a href={amzUrl} class="table-btn amz-btn" target="_blank" rel="nofollow sponsored noopener">
+									<a
+										href={amzUrl}
+										class="table-btn amz-btn"
+										target="_blank"
+										rel="nofollow sponsored noopener"
+										data-go="amazon"
+									>
 										{amazonBtnLabel}
 									</a>
 									{(showCultura && product.culturaUrl) || (showPartner && product.partnerUrl) ? (
@@ -425,11 +443,12 @@ const showPartner = market === 'fr';
 		display: block;
 		width: 100%;
 		box-sizing: border-box;
-		padding: 0.4rem 0.45rem;
+		padding: 0.65rem 0.75rem;
+		min-height: 2.75rem;
 		font-weight: 700;
-		border-radius: 6px;
+		border-radius: 8px;
 		text-decoration: none !important;
-		font-size: 0.75rem;
+		font-size: 0.82rem;
 		white-space: normal;
 		text-align: center;
 		line-height: 1.25;
