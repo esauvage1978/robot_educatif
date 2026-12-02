@@ -81,6 +81,8 @@
 
 	# Guides mBlock : consolider vers page principale installation
 	RewriteRule ^installer-mblock-windows-11-guide-facile/?$ /installer-mblock-5-sous-windows-10/ [R=301,L,NC]
+	RewriteRule ^it/mblock-quale-software/?$ /it/software-mblock-quale-scegliere/ [R=301,L,NC]
+	RewriteRule ^es/mblock-que-software/?$ /es/software-mblock-cual-elegir/ [R=301,L,NC]
 
 	# Pages citées dans les articles mais jamais publiées, ou anciens slugs
 	RewriteRule ^domotique/100-projets-domotique-utiles-2026/?$ /domotique/configurateur-projet-domotique/ [R=301,L,NC]
