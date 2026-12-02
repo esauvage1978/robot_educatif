@@ -258,7 +258,7 @@ const STATIC_LANG_PAIRS = [
 	{ fr: '/mon-premier-programme-mbot/', en: '/en/first-mbot-program/', de: '/de/erstes-mbot-programm/' },
 	{ fr: '/mblock-bluetooth-erreurs-frequentes-depannage/', en: '/en/mblock-bluetooth-troubleshooting/', de: '/de/mblock-bluetooth-probleme/', es: '/es/mblock-bluetooth-solucion/', it: '/it/mblock-bluetooth-problemi/' },
 	{ fr: '/sinscrire-sur-mblock/', en: '/en/create-mblock-account/', de: '/de/mblock-konto-erstellen/', it: '/it/creare-account-mblock/', es: '/es/crear-cuenta-mblock/' },
-	{ fr: '/logiciel-mblock-makeblock-mbot-quel-choisir/', en: '/en/mblock-software-which-to-choose/', de: '/de/mblock-software-welche-waehlen/', it: '/it/mblock-quale-software/', es: '/es/mblock-que-software/' },
+	{ fr: '/logiciel-mblock-makeblock-mbot-quel-choisir/', en: '/en/mblock-software-which-to-choose/', de: '/de/mblock-software-welche-waehlen/', it: '/it/software-mblock-quale-scegliere/', es: '/es/software-mblock-cual-elegir/', nl: '/nl/mblock-software-welke-kiezen/' },
 	{ fr: '/scratch-creer-un-jeu-video-premiere-partie/', en: '/en/scratch-video-game-scrolling-backdrop/', de: '/de/scratch-spiel-hintergrund-verschieben/', it: '/it/scratch-gioco-scorrere-lo-sfondo/', es: '/es/scratch-juego-desplazar-el-fondo/' },
 	{ fr: '/robot-educatif-eilik-compagnon/', en: '/en/eilik-desktop-companion/', de: '/de/eilik-tischroboter/', it: '/it/eilik-robot-da-tavolo/', es: '/es/eilik-robot-de-mesa/' },
 	{ fr: '/idees-cadeaux-robotique-noel-rentree-anniversaire/', en: '/en/robotics-gift-ideas-by-age/', de: '/de/robotik-geschenkideen-nach-alter/', it: '/it/idee-regalo-robotica-per-eta/', es: '/es/ideas-regalo-robotica-por-edad/' },

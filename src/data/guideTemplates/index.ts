@@ -8,6 +8,7 @@ import { guideRobotEnfant10Ans } from './quel-robot-enfant-10-ans';
 import { guideRobotEnfant12Ans } from './quel-robot-enfant-12-ans';
 import { guideRobotProgrammable14Ans } from './quel-robot-programmable-14-ans';
 import { guideKitRobotiqueAdulte } from './kit-robotique-adulte-debutant';
+import { logicielMblockGuides } from './logiciel-mblock/index';
 
 /**
  * Articles branchés sur le gabarit « guide d'achat » (GuideArticleLayout).
@@ -23,6 +24,7 @@ export const GUIDE_TEMPLATES: Record<string, GuideTemplate> = {
 	'quel-robot-acheter-enfant-12-ans-guide-achat': guideRobotEnfant12Ans,
 	'robot-programmable-14-ans-ado': guideRobotProgrammable14Ans,
 	'kit-robotique-adulte-debutant': guideKitRobotiqueAdulte,
+	'logiciel-mblock-makeblock-mbot-quel-choisir': logicielMblockGuides.fr,
 };
 
 export function guideTemplateFor(slug: string | undefined): GuideTemplate | null {
