@@ -5,10 +5,11 @@
  */
 import GuideArticleLayout from './GuideArticleLayout.astro';
 import { domotiqueGuideFor, type GuideMarket } from '../data/guideTemplates/domotique';
+import { mblockSoftwareGuideFor } from '../data/guideTemplates/mblock-software';
 
 const fm = (Astro.props as any).frontmatter ?? Astro.props;
 const market = (fm.market || 'us') as GuideMarket;
-const guide = domotiqueGuideFor(fm.guide, market);
+const guide = domotiqueGuideFor(fm.guide, market) ?? mblockSoftwareGuideFor(fm.guide, market);
 if (!guide) throw new Error(`[GuideMdxPage] gabarit introuvable : ${fm.guide} / ${market}`);
 const path = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
 const articlePath = path.endsWith('/') ? path : `${path}/`;
