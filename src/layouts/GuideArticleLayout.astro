@@ -17,13 +17,12 @@ import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.ast
 import StructuredDataFaq from '../components/StructuredDataFaq.astro';
 import AffiliateDisclosure from '../components/AffiliateDisclosure.astro';
 import GuideIcon from '../components/guide-template/GuideIcon.astro';
-import GuideLocalToc from '../components/guide-template/GuideLocalToc.astro';
 import GuideProductCard from '../components/guide-template/GuideProductCard.astro';
 import GuidePageRating from '../components/guide-template/GuidePageRating.astro';
 import PageRatingWidget from '../components/PageRatingWidget.astro';
 import ArticleQuestionForm from '../components/ArticleQuestionForm.astro';
 import ArticleEngagement from '../components/ArticleEngagement.astro';
-import ShareButtons from '../components/ShareButtons.astro';
+import ShareBarVisuel from '../components/ShareBarVisuel.astro';
 import FollowBlock from '../components/FollowBlock.astro';
 import PinterestShare from '../components/PinterestShare.astro';
 import EditorialReadAlso from '../components/EditorialReadAlso.astro';
@@ -241,7 +240,6 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 				</header>
 
 				<div class="gt-body">
-					<GuideLocalToc title={UI.toc} />
 					<div class="gt-body__main">
 				<section class="gt-answer" aria-labelledby="gt-answer-title">
 					<div class="gt-answer__icon"><GuideIcon name="bolt" size={26} /></div>
@@ -364,7 +362,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 
 				<section class="gt-engage" aria-label={UI.engage}>
 					<div class="gt-engage__row">
-						<ShareButtons
+						<ShareBarVisuel
 							url={withBase(articlePath)}
 							title={shareTitle ?? title}
 							description={shareDescription ?? description}

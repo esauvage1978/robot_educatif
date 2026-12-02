@@ -450,3 +450,29 @@
 	.guide-tpl .gt-toc__desktop { display: block; }
 	.guide-tpl .gt-toc__mobile { display: none; }
 }
+
+/* 2026-12-02 : plus de colonne / sommaire sticky (modele article RE 5 ans) */
+.guide-tpl .gt-toc,
+.guide-tpl .gp-toc,
+.guide-pilote .gp-toc,
+.gp1-toc,
+.page-index-rail,
+nav.sommaire-sticky,
+nav.sommaire {
+  display: none !important;
+}
+@media (width >= 1024px) {
+  .guide-tpl .gt-body,
+  .guide-pilote .gp-body,
+  .gp1-body,
+  .gp-body {
+    display: block !important;
+    grid-template-columns: none !important;
+  }
+  .guide-tpl .gt-body__main,
+  .guide-pilote .gp-main,
+  .gp1-main {
+    width: 100%;
+    max-width: none;
+  }
+}
