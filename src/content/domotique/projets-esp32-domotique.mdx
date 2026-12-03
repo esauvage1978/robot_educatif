@@ -2,7 +2,7 @@
 title: Projets ESP32 domotique (ESPHome)
 description: "Projets ESP32 + ESPHome pour Home Assistant : température, garage, présence, compteur, fuite, météo, arrosage, sonnette, ouvertures, LED, niveau de sel adoucisseur."
 pubDate: 2026-10-18T00:00:00Z
-updatedDate: 2026-10-31T00:00:00Z
+updatedDate: 2026-12-03T00:00:00Z
 category: "esp32"
 products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 9
@@ -53,6 +53,23 @@ Tous les projets utilisent la même carte de commande. Le choix de la carte est 
 
 <Esp32ProjectsHubGrid lang="fr" />
 
+## Quelle carte ESP32 pour quel projet ?
+
+| Carte | Connectivité | Idéale pour |
+|---|---|---|
+| ESP32 classique (DevKit) | Wi-Fi 4, Bluetooth classique et BLE, double cœur | capteurs, relais, proxy Bluetooth pour Home Assistant |
+| ESP32-C3 | Wi-Fi 4 et BLE 5, un cœur RISC-V, très compacte | petits capteurs peu coûteux |
+| ESP32-C6 | Wi-Fi 6, BLE 5 et radio 802.15.4 (Thread, Zigbee) | nouveaux projets, prêts pour Matter et Thread |
+| ESP32-S3 | Wi-Fi 4 et BLE 5, double cœur, USB natif | caméra, assistant vocal local, écran |
+
+## Par où commencer : un parcours en 3 projets
+
+1. **Capteur de température et d'humidité** : premier flashage, premier fichier YAML, première entité dans Home Assistant.
+2. **Capteur d'ouverture de porte ou de fenêtre** : une entrée GPIO avec résistance de rappel (pull-up) et une première automatisation.
+3. **Détecteur de présence mmWave (LD2410)** : un capteur en liaison série (UART), réglable depuis Home Assistant.
+
+Ces trois montages couvrent les bases communes au reste du tableau (LED, arrosage, compteur d'énergie).
+
 ## Avant de commencer : ESP32 ou Zigbee ?
 
 Le choix dépend de ce que vous cherchez. Un capteur ESP32 se personnalise à l'infini (n'importe quel capteur I²C, SPI ou GPIO) et se connecte directement au Wi-Fi sans coordinateur. Un capteur Zigbee fonctionne sur pile et se pose n'importe où, à condition de posséder un coordinateur. Pour un capteur sur pile à coller sur une vitre, le Zigbee est souvent plus pratique ; pour un projet sur mesure alimenté en USB, l'ESP32 est plus souple. La comparaison de prix dépend du vendeur : vérifiez-la au moment de l'achat.
@@ -85,6 +102,28 @@ Ces projets n'ont pas encore leur page détaillée :
 <p class="shelly-encart-note">Lien affilié : si vous achetez via ce lien, le site peut percevoir une commission, sans surcoût pour vous.</p>
 </div>
 
+## FAQ : questions fréquentes sur l'ESP32 et ESPHome
+
+### Faut-il savoir programmer pour utiliser ESPHome ?
+
+Non. ESPHome se configure avec un court fichier YAML qui déclare la carte, le Wi-Fi et les capteurs ; le programme est généré automatiquement. Il suffit de reprendre et d'adapter les exemples de chaque projet.
+
+### ESPHome est-il gratuit ?
+
+Oui. ESPHome est un logiciel libre, intégré à Home Assistant sous forme de module complémentaire (Device Builder), sans abonnement.
+
+### Un capteur ESP32 fonctionne-t-il sans internet ?
+
+Oui. L'ESP32 communique avec Home Assistant sur le réseau local (API native d'ESPHome) ; internet ne sert qu'à installer ESPHome et ses mises à jour.
+
+### ESP32 ou ESP8266 pour un nouveau projet ?
+
+L'ESP8266 fonctionne toujours, mais pour un nouveau montage l'ESP32 est préférable : plus de broches GPIO, le Bluetooth, plus de mémoire, et des modèles récents comme le C6 compatibles Thread.
+
+### Comment alimenter un ESP32 ?
+
+Avec un chargeur USB 5 V de qualité (1 A suffit généralement pour un capteur) ou une alimentation basse tension certifiée CE. Pour un capteur sur pile pendant des mois, le Zigbee reste plus adapté qu'un ESP32 en Wi-Fi.
+
 ## Pour aller plus loin
 
 - [Tuto complet : capteur de température ESP32 + ESPHome](/domotique/esp32-esphome-capteur-temperature/)
@@ -94,4 +133,4 @@ Ces projets n'ont pas encore leur page détaillée :
 
 Les liens Amazon et Shelly de cette page sont des liens affiliés : le site peut percevoir une commission sans surcoût pour vous.
 
-<small>Mis à jour le 31 octobre 2026.</small>
+<small>Mis à jour le 3 décembre 2026.</small>
