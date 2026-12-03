@@ -2,7 +2,7 @@
 title: "mBot2 vs CyberPi : robot ou carte programmable Makeblock ?"
 description: "mBot2 vs CyberPi : robot roulant ou carte WiFi. Prix, usages, schéma récapitulatif."
 pubDate: "2026-03-30"
-updatedDate: "2026-11-10"
+updatedDate: "2026-12-03"
 heroImage: "../../assets/blog-heroes/hero-mbot-vs.webp"
 categories:
   - "Comparatif"
@@ -56,3 +56,21 @@ Si l’ado veut surtout **Linux**, **serveur**, **Python hors robot**, lisez [Ra
 ---
 
 **En résumé** : **mBot2** pour la **robotique mobile** et les défis « sur le terrain » ; **CyberPi** pour la **carte** et des **projets ouverts**. Si vous hésitez encore, demandez à l’élève : il veut montrer **quoi** en premier — une **vidéo de robot** ou un **objet / interface** sur l’écran ?
+
+## Questions fréquentes
+
+### Quelle différence entre le mBot2 et la CyberPi ?
+
+Le mBot2 est un robot roulant complet, prêt à se déplacer et à relever des défis sur le terrain. La CyberPi est une carte programmable avec écran et Wi-Fi, pensée pour des projets ouverts (objets, interfaces, capteurs) plutôt que pour rouler.
+
+### La CyberPi est-elle incluse dans le mBot2 ?
+
+La CyberPi est la carte de commande du mBot2. Achetée seule, elle sert à d'autres montages que le robot roulant. Vérifiez le contenu exact sur la fiche du produit avant d'acheter.
+
+### Peut-on programmer les deux avec mBlock ?
+
+Oui. mBlock prend en charge le mBot2 et la CyberPi, en blocs puis en Python.
+
+### Lequel choisir pour une classe ?
+
+Le mBot2 si l'objectif est la robotique mobile et les défis de déplacement. La CyberPi si l'objectif est de construire des objets connectés ou des interfaces. Les deux peuvent se succéder dans une même année scolaire.
