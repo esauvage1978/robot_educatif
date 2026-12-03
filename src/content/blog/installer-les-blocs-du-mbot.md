@@ -74,3 +74,17 @@ Ensuite, vous pouvez enchaîner avec [Mon premier programme mBot](/mon-premier-p
 - **Extensions** : pour des capteurs ou kits supplémentaires, utilisez le gestionnaire d’**extensions** Makeblock (selon la version) pour ajouter des blocs complémentaires.
 
 Pour aller plus loin sur le robot, voir aussi la présentation [mBot, mon premier robot éducatif](/mbot-mon-premier-robot-educatif/).
+
+## Questions fréquentes
+
+### Où sont les blocs du mBot dans mBlock ?
+
+Les blocs propres au mBot (moteurs, capteurs, LED, buzzer) apparaissent dans la palette une fois l'appareil **mBot** ajouté dans la zone **Appareils**. Sans cet ajout, seules les catégories de blocs générales sont visibles.
+
+### Les blocs du mBot sont-ils les mêmes pour le mBot2 ?
+
+Non. Le mBot2 utilise une autre carte (CyberPi) et d'autres blocs. Ajoutez le bon appareil dans mBlock selon le robot que vous avez.
+
+### Faut-il connecter le robot pour ajouter les blocs ?
+
+Non. L'ajout de l'appareil dans mBlock suffit pour voir les blocs. La connexion USB ou Bluetooth n'est nécessaire que pour tester ou envoyer le programme au robot.
