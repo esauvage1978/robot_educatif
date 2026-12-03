@@ -2,7 +2,7 @@
 title: "Mise en route Raspberry Pi 3 : installation complète"
 description: "Mise en route d’un Raspberry Pi 3 modèle B : carte, Imager, Wi-Fi, SSH, premier démarrage et accès à distance. Photos du montage, du carton au premier boot."
 pubDate: "2020-05-01"
-updatedDate: "2026-03-30"
+updatedDate: "2026-12-03"
 heroImage: "../../assets/blog-heroes/hero-raspberry.webp"
 amazonPreset: raspberry
 categories:
@@ -211,3 +211,21 @@ Aucune carte microSD ni aucun livre n'a de fiche vérifiée ici. *Partenaire Ama
 ---
 
 **En résumé** : **Raspberry Pi Imager** + **Raspberry Pi OS**, **options avancées** pour SSH/Wi‑Fi, **mises à jour** `apt`, puis **SSH** et **VNC** selon vos besoins — vous avez une base saine pour tout ce qui vient après sur un **Raspberry Pi 3 Modèle B**.
+
+## Questions fréquentes
+
+### Quelle carte microSD pour un Raspberry Pi 3 ?
+
+Une carte microSD de bonne qualité, de classe 10 ou A1, d'au moins 16 Go suffit pour Raspberry Pi OS. Une carte de marque connue limite les erreurs d'écriture et les corruptions.
+
+### Faut-il un écran et un clavier pour démarrer un Raspberry Pi 3 ?
+
+Non, si vous préparez la carte avec Raspberry Pi Imager et renseignez le Wi-Fi et SSH dans les options avancées. Vous pouvez alors vous connecter à distance depuis un autre ordinateur. Un écran et un clavier restent utiles pour le premier dépannage.
+
+### Le Raspberry Pi 3 peut-il faire tourner Home Assistant ?
+
+Oui, Home Assistant s'installe sur un Raspberry Pi 3, mais les développeurs de Zigbee2MQTT conseillent au moins un Raspberry Pi 4. Pour un usage confortable et évolutif, un Pi 4 ou un Pi 5 est préférable.
+
+### Que faire si le Raspberry Pi 3 ne démarre pas ?
+
+Vérifiez l'alimentation (chargeur adapté au Pi 3), réécrivez la carte SD avec Imager et essayez une autre carte si le voyant d'activité ne clignote pas. Le détail est dans la section « Dépannage express » plus haut.
