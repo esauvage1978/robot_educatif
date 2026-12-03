@@ -2,7 +2,7 @@
 title: "Accessoires mBot : capteurs, packs et pièces à acheter"
 description: "Quels accessoires mBot acheter ? Capteurs, extensions, packs mBuild, pièces détachées. Guide composants 2026."
 pubDate: "2026-03-30"
-updatedDate: "2026-11-09"
+updatedDate: "2026-12-03"
 heroImage: "../../assets/mbot/mbot-hero.png"
 amazonPreset: mbot
 categories:
@@ -91,6 +91,12 @@ Oui si le **prix au détail** des pièces vous ferait payer plus cher séparéme
 
 **Dois-je prendre une deuxième batterie ?**  
 Utile en **club** ou **journée projet** ; à la maison, des piles rechargeables de qualité suffisent souvent.
+
+**Quel accessoire acheter en premier pour le mBot ?**  
+Un capteur qui ouvre un nouvel objectif, par exemple un capteur de suivi de ligne ou un capteur de distance supplémentaire si le kit ne le propose pas déjà. Un seul nouvel objectif relance l'intérêt sans multiplier les achats.
+
+**Les accessoires du mBot sont-ils compatibles avec le mBot2 ?**  
+Pas tous. Vérifiez la compatibilité sur la fiche du produit avant d'acheter un accessoire prévu pour l'autre robot.
 
 ## Le robot qui contient déjà ces capteurs
 
