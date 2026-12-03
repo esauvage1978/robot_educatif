@@ -2,7 +2,7 @@
 title: "mBot2 Makeblock : prix et ce qu'il apprend (2026)"
 description: "mBot2 Makeblock : 127,48 € sur Amazon.fr le 10 novembre 2026, Scratch et Python, à partir de 10 ans selon la fiche. Le comparatif avec le mBot détaille le choix."
 pubDate: "2023-04-10"
-updatedDate: 2026-11-10
+updatedDate: 2026-12-03
 heroImage: "../../assets/mbot2/mbot2-hero.jpg"
 categories:
   - "Robot éducatif"
@@ -29,3 +29,21 @@ Le plus bas des 30 jours précédents, dans le même relevé, est 135,61 €. Le
 Le titre de la fiche indique 10 ans et plus. Pour un enfant de cet âge, le [guide 10 ans](/quel-robot-acheter-enfant-10-ans-guide-achat/) compare ce robot aux autres kits du même moment. Le logiciel est [mBlock](/logiciel-mblock-makeblock-mbot-quel-choisir/) : blocs d'abord, Python ensuite, sur le même robot.
 
 Les accessoires ne sont pas interchangeables avec ceux du mBot sans le vérifier sur la fiche du comparatif. Un livre « Python robotique » n'est pas le mode d'emploi du mBot2.
+
+## Questions fréquentes
+
+### À partir de quel âge le mBot2 est-il adapté ?
+
+La fiche indique 10 ans et plus. Un enfant plus jeune peut l'utiliser avec un adulte, mais le [guide 10 ans](/quel-robot-acheter-enfant-10-ans-guide-achat/) compare ce robot aux autres kits du même âge.
+
+### Le mBot2 se programme-t-il en blocs ou en Python ?
+
+Les deux, dans mBlock. On commence par les blocs, puis on passe au Python sur le même robot. Voir [quel logiciel mBlock choisir](/logiciel-mblock-makeblock-mbot-quel-choisir/).
+
+### Quelle différence entre le mBot et le mBot2 ?
+
+Le mBot2 est une évolution du mBot, avec une carte CyberPi et des possibilités supplémentaires. La comparaison détaillée est dans [mBot vs mBot2](/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/).
+
+### Les accessoires du mBot fonctionnent-ils sur le mBot2 ?
+
+Pas tous. Vérifiez la compatibilité sur la fiche du produit avant d'acheter un accessoire prévu pour l'autre robot.
