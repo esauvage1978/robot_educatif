@@ -2,7 +2,7 @@
 layout: ../../../layouts/DePost.astro
 title: "10 ESP32-Projekte fürs Smart Home mit ESPHome"
 description: "Von Temperatur und Notfall-Taster bis CO₂, mmWave und lokalem Sprachassistent — ESP32-Ideen für Home Assistant, Preise beim Händler prüfen, 230-V-Regeln in DE beachten."
-updated: "24. Oktober 2026"
+updated: "3. Dezember 2026"
 ---
 
 <figure>
@@ -87,3 +87,25 @@ Zigbee-Einstieg: [Temperatursensor](/de/smart-home/zigbee-temperatursensor/), [S
 Ressourcen: [esphome.io](https://esphome.io), [Home-Assistant-Community](https://community.home-assistant.io).
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)
+
+## FAQ: ESP32-Projekte fürs Smart Home
+
+### Welches ESP32-Projekt eignet sich für den Einstieg?
+
+Der Temperatursensor mit DHT22 oder BME280. Er braucht wenig Bauteile, dauert ein bis zwei Stunden und zeigt, wie man ESPHome installiert und einen Sensor in Home Assistant einbindet.
+
+### Muss ich programmieren können, um ESPHome zu nutzen?
+
+Nein. ESPHome wird mit einer kurzen YAML-Datei eingerichtet, die Board, WLAN und Sensoren beschreibt. Das Programm wird daraus automatisch erzeugt.
+
+### Ist ESPHome kostenlos?
+
+Ja. ESPHome ist freie Software und lässt sich in Home Assistant als Add-on installieren, ohne Abonnement.
+
+### ESP32 oder ESP8266 für ein neues Projekt?
+
+Der ESP8266 funktioniert weiterhin, für neue Projekte ist der ESP32 aber die bessere Wahl: mehr GPIO-Pins, Bluetooth und neuere Varianten wie der C6 mit Thread-Unterstützung.
+
+### Braucht ein ESP32-Sensor Internet?
+
+Nein. Der ESP32 spricht im lokalen Netz mit Home Assistant. Internet wird nur für die Installation und Updates von ESPHome gebraucht.
