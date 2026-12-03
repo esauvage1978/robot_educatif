@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Kit robot Arduino per bambini: come sceglierlo (2026)"
 description: "ELEGOO auto robot V4 a 75,99 € e Penguin Bot a 47,49 € su Amazon.it (16 novembre 2026): età, contenuto della scatola e primi passi con l'Arduino IDE."
-updated: "16 novembre 2026"
+updated: "3 dicembre 2026"
 ---
 
 Un kit robot Arduino è una scatola di componenti: scheda di controllo, motori, sensori, telaio e cavi. Il bambino lo monta e lo programma in C/C++ con l'[Arduino IDE](https://www.arduino.cc/en/software), gratuito. È un passo oltre un robot a blocchi come l'mBot. Più cablaggio, più codice da scrivere, e sono proprio queste le competenze che restano per altri progetti di elettronica.
@@ -132,3 +132,21 @@ Un robot che gira su se stesso ha un motore invertito, o due motori che non vann
 Uno sketch che non compila di solito manca di una libreria (AFMotor, Servo, NewPing) o di un punto e virgola o di una parentesi graffa. Le librerie si installano dal gestore dell'IDE.
 
 Dopo l'auto, un adolescente può passare a una ESP32 e a sensori collegati a Home Assistant. I punti di partenza sono i [progetti ESP32](/it/domotica/progetti-esp32-domotica/) e il [sensore di temperatura ESPHome](/it/domotica/esp32-esphome-sensore-temperatura/).
+
+## FAQ
+
+### Da che età ha senso un kit robot Arduino?
+
+In generale dai 12 anni, con un adulto per i primi montaggi e per l'IDE. ELEGOO indica 13+ per l'auto robot di questa pagina. Il Penguin Bot è indicato dagli 8 anni, sempre con un adulto accanto. Prima di questa età, un robot a blocchi come l'mBot è di solito più adatto.
+
+### L'Arduino IDE è gratuito?
+
+Sì. Si scarica da arduino.cc e funziona su Windows, Mac e Linux. Non serve un abbonamento per caricare gli esempi del kit (Blink, poi gli sketch ELEGOO tipo `01-Forward`).
+
+### Il programma si carica ma il robot non si muove. Perché?
+
+Nella maggior parte dei casi le pile sono scariche o inserite al contrario, l'interruttore è spento, oppure un motore ha i fili invertiti. La sola alimentazione USB spesso non basta per i motori: occorre accendere il pacco batterie.
+
+### Che differenza c'è con un mBot?
+
+L'mBot si programma soprattutto a blocchi, con meno cablaggio. Un kit Arduino si monta pezzo per pezzo e si programma in C/C++ nell'Arduino IDE: più lavoro, più visibilità su fili, pin e codice, utile a partire dalle medie o per un adolescente già motivato.
