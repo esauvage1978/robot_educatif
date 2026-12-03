@@ -4,7 +4,7 @@ description: "Mettre l’interface en français, puis créer un compte mBlock : 
 pubDate: "2020-04-07"
 heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
 amazonPreset: scratch
-updatedDate: "2026-03-30"
+updatedDate: "2026-12-03"
 categories:
   - "mBlock"
   - "Scratch"
@@ -126,3 +126,21 @@ Après validation, **consultez votre messagerie** : Makeblock envoie en principe
 Une fois connecté, vous pourrez enchaîner sur un [premier programme pour le mBot](/mon-premier-programme-mbot/) ou continuer à apprendre les bases de l’[interface mBlock 5](/premier-pas-avec-mblock-5/).
 
 **À lire aussi** : [mBlock ou Scratch ?](/mblock-vs-scratch-lequel-choisir/)
+
+## FAQ : s'inscrire sur mBlock
+
+### Faut-il un compte mBlock pour programmer ?
+
+Non pour essayer. L'éditeur mBlock (application ou version en ligne) s'utilise sans compte. Un compte sert surtout à enregistrer les projets en ligne et à les retrouver sur un autre ordinateur.
+
+### Un enfant de moins de 16 ans peut-il créer un compte ?
+
+mBlock demande si l'utilisateur a 16 ans ou plus et affiche des informations adaptées aux plus jeunes. Un parent ou un enseignant peut créer le compte, dans le respect de la politique du logiciel et des règles locales sur les données des mineurs.
+
+### Je ne reçois pas l'e-mail de confirmation, que faire ?
+
+Vérifiez le dossier des courriers indésirables et que l'adresse saisie est correcte. Si rien n'arrive, demandez un nouvel envoi depuis l'écran de connexion ou contactez le support Makeblock.
+
+### mBlock est-il gratuit ?
+
+L'éditeur mBlock est gratuit. Certains services ou contenus peuvent être payants : vérifiez sur le site officiel de Makeblock avant de souscrire quoi que ce soit.
