@@ -14,6 +14,7 @@ import StructuredDataArticle from '../components/StructuredDataArticle.astro';
 import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
 import DomotiqueBreadcrumbNav from '../components/DomotiqueBreadcrumbNav.astro';
 import EditorialReadAlso from '../components/EditorialReadAlso.astro';
+import ShareBarVisuel from '../components/ShareBarVisuel.astro';
 import GscIntentCta from '../components/GscIntentCta.astro';
 import { gscIntentForPath } from '../lib/gscIntentPages.mjs';
 import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
@@ -240,6 +241,9 @@ const noelHref = NOEL_PATHS.fr;
 			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
 			<Fragment slot="readalso">
 				<EditorialReadAlso />
+			</Fragment>
+			<Fragment slot="engage-row">
+				<ShareBarVisuel url={withBase(selfPath)} title={title} description={description} lang={pageLang} />
 			</Fragment>
 			<Fragment slot="engage">
 				<PageRatingWidget lang={pageLang} />
