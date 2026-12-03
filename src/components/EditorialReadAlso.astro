@@ -1,7 +1,9 @@
 ---
+import { getCollection } from 'astro:content';
 import { withBase } from '../lib/siteUrl';
 import { READ_ALSO_HEADING, detectContentLang, MAILLAGE_EXCLUDE_PATHS } from '../lib/maillageLocales.mjs';
 import { isInvalidAnchorTitle, humanizeUrlPath, normalizeMaillageHref } from '../lib/maillagePageTitles.mjs';
+import { resolveRelatedThumbs } from '../lib/sidebarRelatedThumb';
 import planData from '../data/maillage-plan.json';
 
 type Props = {
@@ -33,14 +35,22 @@ if (!links.length) {
 
 const lang = detectContentLang(path);
 const heading = READ_ALSO_HEADING[lang] ?? READ_ALSO_HEADING.en;
+const allPosts = await getCollection('blog');
+const domotiquePosts = await getCollection('domotique');
+const cards = resolveRelatedThumbs(links, path, allPosts, domotiquePosts);
 ---
 
 <section class="editorial-read-also" data-pagefind-ignore="all" aria-labelledby="editorial-read-also-title">
 	<h2 id="editorial-read-also-title">{heading}</h2>
-	<ul>
-		{links.map((link) => (
+	<ul class="gt-readalso__grid">
+		{cards.map((link) => (
 			<li>
-				<a href={withBase(link.href)}>{link.title}</a>
+				<a class="gt-readalso__card" href={withBase(link.href)}>
+					{link.imgSrc && (
+						<img src={withBase(link.imgSrc)} alt="" width="1200" height="630" loading="lazy" decoding="async" />
+					)}
+					<span class="gt-readalso__title">{link.title}</span>
+				</a>
 			</li>
 		))}
 	</ul>
@@ -55,12 +65,5 @@ const heading = READ_ALSO_HEADING[lang] ?? READ_ALSO_HEADING.en;
 	.editorial-read-also h2 {
 		font-size: 1.15rem;
 		margin: 0 0 0.75rem;
-	}
-	.editorial-read-also ul {
-		margin: 0;
-		padding-left: 1.25rem;
-	}
-	.editorial-read-also li {
-		margin: 0.35rem 0;
 	}
 </style>

@@ -476,3 +476,53 @@ nav.sommaire {
     max-width: none;
   }
 }
+
+/* 2026-12-03 : cartes « À lire aussi » avec vignette propre (modèle pilote validé) */
+.guide-tpl .gt-readalso .editorial-read-also ul.gt-readalso__grid {
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 1.1rem;
+}
+.guide-tpl .gt-readalso .editorial-read-also a.gt-readalso__card {
+	display: flex;
+	flex-direction: column;
+	gap: 0.35rem;
+	height: 100%;
+	text-decoration: none;
+	background: var(--gt-card);
+	border: 1px solid var(--gt-border);
+	border-radius: var(--gt-radius);
+	overflow: hidden;
+	box-shadow: var(--gt-shadow);
+	padding: 0 0 1rem;
+	color: inherit;
+	font-weight: inherit;
+}
+.guide-tpl .gt-readalso .editorial-read-also a.gt-readalso__card img {
+	width: 100%;
+	height: auto;
+	aspect-ratio: 1200 / 630;
+	object-fit: cover;
+	display: block;
+	margin: 0 0 0.5rem;
+	border-radius: 0;
+	flex-shrink: 0;
+}
+.guide-tpl .gt-readalso .editorial-read-also a.gt-readalso__card .gt-readalso__title {
+	font-weight: 700;
+	color: var(--gt-green);
+	padding: 0 1rem;
+	line-height: 1.35;
+}
+.guide-tpl .gt-readalso .editorial-read-also a.gt-readalso__card:hover {
+	border-color: var(--gt-sage-strong);
+	background: var(--gt-card);
+}
+.guide-tpl .gt-readalso .editorial-read-also a.gt-readalso__card:hover .gt-readalso__title {
+	text-decoration: underline;
+}
+@media (max-width: 760px) {
+	.guide-tpl .gt-readalso .editorial-read-also ul.gt-readalso__grid {
+		grid-template-columns: 1fr;
+	}
+}
+
