@@ -293,3 +293,21 @@ Sur une entrée à un seul bouton, chaque impulsion fait « ouvrir / arrêter / 
 - Home Assistant, accès à distance : https://www.home-assistant.io/docs/configuration/remote/
 
 À lire aussi : [capteur ESP32 + ESPHome](/domotique/esp32-esphome-capteur-temperature/), [projets ESP32 domotique](/domotique/projets-esp32-domotique/) et [capteur d'ouverture de porte sur Raspberry Pi](/domotique/raspberry-pi-capteur-ouverture-porte-notification/).
+
+## Questions fréquentes
+
+### Peut-on ouvrir une porte de garage avec un ESP32 sans modifier la motorisation ?
+
+Oui, à condition d'utiliser l'entrée « contact sec » basse tension de la motorisation, prévue pour un bouton poussoir. Le relais est câblé en parallèle de ce bouton et n'envoie qu'une impulsion courte. Ne câblez jamais le relais sur le secteur de la motorisation.
+
+### Pourquoi une impulsion courte et non un relais maintenu ?
+
+Une motorisation de garage attend une impulsion, comme un appui sur le bouton. Un relais maintenu fermé peut être interprété comme un bouton bloqué. Le code ESPHome de ce tutoriel envoie donc une impulsion courte.
+
+### À quoi sert le capteur reed ?
+
+Il indique si la porte est fermée (aimant en face du capteur). Home Assistant peut ainsi afficher l'état réel de la porte et éviter une commande incohérente.
+
+### Faut-il un accès à distance pour commander la porte depuis l'extérieur ?
+
+Pour commander depuis l'extérieur du réseau local, il faut un accès à distance à Home Assistant (service officiel ou solution équivalente). Sur place, le réseau local suffit.
