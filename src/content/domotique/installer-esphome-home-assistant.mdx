@@ -2,7 +2,7 @@
 title: "Installer ESPHome dans Home Assistant : projet ESPHome pas à pas"
 description: "Projet ESPHome dans Home Assistant : add-on Device Builder, secrets.yaml, premier ESP32-C6 et adoption. Matériel, GPIO, YAML ESPHome."
 pubDate: 2026-10-30T00:00:00Z
-updatedDate: 2026-11-17
+updatedDate: 2026-12-03
 category: "esp32"
 products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 7
@@ -13,6 +13,8 @@ faqSchema:
     answer: "Il garde Wi-Fi, OTA et clé API chiffrée hors des fichiers d'appareils que vous partagez ou versionnez."
   - question: "Quelle carte pour un premier projet ESPHome ?"
     answer: "ESP32-C6 DevKitC-1 : Wi-Fi 2,4 GHz, USB-C, bien documentée sur ESPHome et dans nos tutoriels GPIO."
+  - question: "Le premier flash doit-il se faire en USB ?"
+    answer: "Oui. Le premier programme s'installe par câble USB. Une fois l'appareil adopté dans Home Assistant, les mises à jour suivantes peuvent se faire en OTA, sans câble."
 ---
 
 import ProductBox from '../../components/ProductBox.astro';
@@ -134,4 +136,22 @@ Le premier flash se fait par câble USB : suivez [flasher un ESP32 avec ESPHome]
 
 Suite : choisissez un [projet ESP32](/domotique/projets-esp32-domotique/) et vérifiez les bases du [câblage GPIO](/domotique/bases-cablage-esp32-gpio/).
 
-<small>Mis à jour le 17 novembre 2026. Sources : [documentation ESPHome](https://esphome.io/) et [documentation Home Assistant](https://www.home-assistant.io/). Vérifiez les noms de menus sur votre version.</small>
+## FAQ
+
+### Où installer ESPHome si je n'ai pas Home Assistant OS ?
+
+Sur Container ou Core, installez ESPHome séparément (pip ou Docker) puis ouvrez le tableau de bord sur le port 6052.
+
+### Pourquoi secrets.yaml est-il obligatoire ?
+
+Il garde Wi-Fi, OTA et clé API chiffrée hors des fichiers d'appareils que vous partagez ou versionnez.
+
+### Quelle carte pour un premier projet ESPHome ?
+
+ESP32-C6 DevKitC-1 : Wi-Fi 2,4 GHz, USB-C, bien documentée sur ESPHome et dans nos tutoriels GPIO.
+
+### Le premier flash doit-il se faire en USB ?
+
+Oui. Le premier programme s'installe par câble USB. Une fois l'appareil adopté dans Home Assistant, les mises à jour suivantes peuvent se faire en OTA, sans câble.
+
+<small>Mis à jour le 3 décembre 2026. Sources : [documentation ESPHome](https://esphome.io/) et [documentation Home Assistant](https://www.home-assistant.io/). Vérifiez les noms de menus sur votre version.</small>
