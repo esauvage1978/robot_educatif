@@ -20,7 +20,7 @@ import { CHOOSE_ROBOT_SLUGS } from '../lib/chooseRobotLinks';
 import PinterestShare from '../components/PinterestShare.astro';
 import FollowBlock from '../components/FollowBlock.astro';
 import ArticleByline from '../components/ArticleByline.astro';
-import ShareButtons from '../components/ShareButtons.astro';
+import ShareBarVisuel from '../components/ShareBarVisuel.astro';
 import { categoryToSlug } from '../lib/categories';
 import { resolveHeroImage } from '../lib/contentHeroImage';
 import { resolveArticleImage } from '../lib/articleThumbnail';
@@ -303,10 +303,11 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 			</Fragment>
 			{articleSlug && (
 				<Fragment slot="engage-row">
-					<ShareButtons
+					<ShareBarVisuel
 						url={withBase(`/${articleSlug}/`)}
 						title={shareTitle ?? title}
 						description={shareDescription ?? description}
+						media={pinterestMediaUrl}
 					/>
 					<FollowBlock />
 				</Fragment>
