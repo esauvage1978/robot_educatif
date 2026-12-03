@@ -3,7 +3,7 @@ title: "Activité facile avec scratch : le carré"
 description: "Aujourd’hui je vous propose votre première activité pour découvrir scratch. Le but sera de déplacer le lutin autour d’un carré"
 pubDate: "2020-04-10"
 heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
-updatedDate: "2026-03-29"
+updatedDate: "2026-12-03"
 categories:
   - "Activité"
   - "Scratch"
@@ -114,3 +114,21 @@ Les trois lignes après l’événement remettent le lutin au départ : on peut 
 Changez la longueur du côté, par exemple 100 ou 150 pas. Pour un triangle équilatéral, répétez 3 fois et tournez de 120° (360 divisé par 3). Pour un hexagone, répétez 6 fois et tournez de 60°.
 
 La suite sur un robot est le [premier programme mBot](/mon-premier-programme-mbot/). Pour choisir entre les deux logiciels, lisez [mBlock ou Scratch](/mblock-vs-scratch-lequel-choisir/).
+
+## Questions fréquentes
+
+### Pourquoi mon lutin ne dessine-t-il pas de carré ?
+
+Vérifiez l'angle de rotation : pour un carré, le lutin doit tourner de **90°** à chaque coin. Un angle de 60° ou de 120° donne un autre polygone. Vérifiez aussi que la distance parcourue est la même sur les quatre côtés.
+
+### Comment dessiner un carré avec une boucle ?
+
+Utilisez le bloc **répéter 4 fois** avec, à l'intérieur, « avancer de … pas » puis « tourner de 90° ». La boucle évite de recopier quatre fois les mêmes blocs.
+
+### Peut-on faire cette activité sans compte Scratch ?
+
+Oui. Scratch s'utilise en ligne sur scratch.mit.edu ou avec l'éditeur hors ligne, sans compte pour créer un projet. Un compte sert à enregistrer et partager ses projets.
+
+### Cette activité fonctionne-t-elle dans mBlock ?
+
+Oui. mBlock reprend les blocs de mouvement de Scratch. On peut ensuite ajouter les blocs du mBot pour faire tracer le carré au robot.
