@@ -3,7 +3,7 @@ layout: ../../layouts/GuideMdxPage.astro
 title: "mBlock 5, app or Python: which software for mBot?"
 description: "PC, tablet or browser: which Makeblock software for mBot and mBot2? A clear comparison by computer, admin rights and robot model."
 pubDate: "2026-03-30"
-updatedDate: "2026-12-02"
+updatedDate: "2026-12-03"
 guide: logiciel-mblock-makeblock-mbot-quel-choisir
 market: us
 lang: en
@@ -75,3 +75,29 @@ For a **Makeblock robot** workshop, start from **mBlock**, not Scratch alone.
 ## Summary
 
 Install the **desktop app** on your main robot machine; keep the **web IDE** on locked PCs; open **Python** only when **block logic** is solid. Still unsure about Scratch? Read [mBlock or Scratch?](/en/mblock-vs-scratch/).
+
+## FAQ: which mBlock software should I choose?
+
+### Can I use mBlock without installing anything?
+
+Yes. The web IDE at [ide.mblock.cc](https://ide.mblock.cc/) runs in Chrome or Edge with no installation. It is the simplest option on a locked school computer or for a short workshop.
+
+### Is the mBlock app or the web version better for connecting the robot?
+
+For a real robot connected by USB or Bluetooth, the desktop app is usually more reliable. The browser version can need **mLink** to talk to the robot, and Bluetooth can be less stable depending on the browser and the machine.
+
+### Is mBlock free?
+
+The mBlock editor (desktop app and web IDE) is free to use. Some extra services, add-ons or store items may be paid: check the official Makeblock site before you sign up for anything.
+
+### Do I need an mBlock account?
+
+You can try the editor without creating an account. An account is mainly useful to save projects in the cloud and open them again on another computer.
+
+### Does mBlock work with mBot and mBot2?
+
+Yes, both robots are supported, but the blocks and extensions differ between models. Add the right device in mBlock first, then see [install mBot blocks](/en/install-mbot-blocks/) if the motor or sensor blocks do not appear.
+
+### Should beginners start with Python in mBlock?
+
+No. Start with blocks until sequences, loops and conditions are clear, then switch to Python. Python is a good next step for secondary school learners who already understand block logic.
