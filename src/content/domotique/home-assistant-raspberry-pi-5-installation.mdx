@@ -754,3 +754,21 @@ Créer automatisation inverse :
 - [Capteur d'ouverture de porte avec notification](/domotique/raspberry-pi-capteur-ouverture-porte-notification/)
 
 Pour garder la domotique en marche pendant une coupure de courant : [secours électrique pour Home Assistant](/domotique/secours-electrique-home-assistant-onduleur-station/).
+
+## FAQ
+
+### Faut-il une carte microSD ou un SSD NVMe pour Home Assistant sur Raspberry Pi 5 ?
+
+Les deux fonctionnent. La microSD est l'option la plus simple pour débuter. Le boot direct sur SSD NVMe est plus rapide et plus durable, et évite l'usure d'une carte SD, qui peut se corrompre après 6 à 12 mois d'écritures.
+
+### homeassistant.local ne s'ouvre pas, que faire ?
+
+Essayez l'adresse IP du Raspberry Pi, visible dans l'interface de votre box. Vérifiez aussi que le Pi et l'ordinateur sont sur le même réseau, et que le câble Ethernet est bien branché si vous n'utilisez pas le Wi-Fi.
+
+### Le dongle Zigbee n'est pas détecté par ZHA, pourquoi ?
+
+Branchez-le sur un port USB et, si possible, utilisez une rallonge USB pour l'éloigner du boîtier et des ports USB 3, qui peuvent perturber le Zigbee. Vérifiez ensuite dans ZHA que le bon port série est sélectionné.
+
+### Quelle solution d'accès distant choisir ?
+
+Nabu Casa est la méthode recommandée, mais payante. DuckDNS avec Let's Encrypt est gratuite. Tailscale crée un VPN gratuit et sécurisé, sans ouvrir de port sur la box.
