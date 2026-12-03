@@ -2,7 +2,7 @@
 layout: ../../../layouts/EsPost.astro
 title: "10 proyectos ESP32 para domótica con ESPHome y Home Assistant"
 description: "Proyectos ESP32 + ESPHome: sensores, relés, LED, estación meteo, voz local y pantalla e-paper. Del principiante al avanzado, con enlaces a tutoriales."
-updated: "2 de noviembre de 2026"
+updated: "3 de diciembre de 2026"
 shareTitle: "10 proyectos ESP32 domótica"
 shareDescription: "Hub de proyectos ESP32 con ESPHome: por dificultad y enlaces a guías paso a paso."
 ---
@@ -104,7 +104,24 @@ Los precios del material cambian a menudo: los presupuestos son **estimaciones q
 
 ## La base: una placa ESP32-C6
 
-Todos los proyectos usan la misma placa de control. La elección se explica en [qué placa ESP32 para domótica](/es/domotica/que-placa-esp32-domotica/). [Buscar ESP32-C6 DevKit en Amazon.es](https://www.amazon.es/dp/B0CHKTWN7F?tag=roboteducat07-21) (enlace de afiliado).
+Todos los proyectos usan la misma placa de control. La elección se explica en [qué placa ESP32 para domótica](/es/domotica/que-placa-esp32-domotica/). [Ver la ESP32-C6 DevKit en Amazon.es](https://www.amazon.es/dp/B0CHKTWN7F?tag=roboteducat07-21) (enlace de afiliado).
+
+### Qué ESP32 elegir para cada proyecto
+
+| Placa | Conectividad | Ideal para |
+|---|---|---|
+| ESP32 clásica (DevKit) | Wi-Fi 4 + Bluetooth clásico y BLE, doble núcleo | sensores, relés, proxy Bluetooth de Home Assistant |
+| ESP32-C3 | Wi-Fi 4 + BLE 5, un núcleo RISC-V, muy compacta | sensores pequeños y baratos |
+| ESP32-C6 | Wi-Fi 6 + BLE 5 + radio 802.15.4 (Thread/Zigbee) | proyectos nuevos y preparados para Matter/Thread |
+| ESP32-S3 | Wi-Fi 4 + BLE 5, doble núcleo, USB nativo | cámaras, voz local, pantallas |
+
+## Por dónde empezar: ruta en 3 proyectos
+
+1. **Sensor de temperatura y humedad**: aprendes a flashear, a escribir el primer YAML y a ver la entidad en Home Assistant.
+2. **Sensor de apertura de puerta o ventana**: añades una entrada GPIO con pull-up y una automatización.
+3. **Detector de presencia mmWave (LD2410)**: pasas a un sensor UART, con ajustes de sensibilidad desde Home Assistant.
+
+Con estos tres, el resto de la tabla (LED, riego, energía) usa las mismas bases.
 
 ## Tutoriales básicos
 
@@ -129,6 +146,28 @@ Ninguno de los proyectos exige tocar los 230 V: los sensores funcionan a 3,3 V y
 - **Sensor de CO₂:** un MH-Z19B mide el CO₂; por encima de unos 1 000 ppm conviene ventilar.
 - **Asistente de voz local:** M5Stack Atom Echo o Home Assistant Voice Preview Edition.
 - **Calidad del aire completa:** BME680 + sensor de partículas PMS5003.
+
+## FAQ: preguntas frecuentes sobre ESP32 y ESPHome
+
+### ¿Necesito saber programar para usar ESPHome?
+
+No. ESPHome se configura con un archivo YAML corto en el que declaras la placa, el Wi-Fi y los sensores; el firmware se genera solo. Basta con copiar y adaptar los ejemplos de cada guía.
+
+### ¿ESPHome es gratuito?
+
+Sí. ESPHome es un proyecto de código abierto, integrado en Home Assistant como complemento (Device Builder), sin suscripción.
+
+### ¿Funciona sin conexión a internet?
+
+Sí. El ESP32 habla con Home Assistant por la red local (API nativa de ESPHome); internet solo hace falta para descargar ESPHome y las actualizaciones.
+
+### ¿ESP32 o ESP8266 para un proyecto nuevo?
+
+El ESP8266 sigue funcionando, pero para un proyecto nuevo conviene un ESP32: más pines GPIO, Bluetooth, más memoria y modelos recientes como el C6 con Thread.
+
+### ¿Cómo alimento un ESP32?
+
+Con un cargador USB de 5 V de calidad (1 A suele bastar para un sensor) o una fuente certificada CE de baja tensión. Para un sensor de pila durante meses, Zigbee suele ser más adecuado que un ESP32 con Wi-Fi.
 
 ## Para profundizar
 

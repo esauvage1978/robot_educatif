@@ -2,10 +2,19 @@
 layout: ../../layouts/EnPost.astro
 title: "How to install mBlock 5 on Windows 10 and 11 (step by step)"
 description: "Download and install mBlock 5, Makeblock's free block-coding app, on Windows 10 or 11: official download, SmartScreen and UAC prompts, and quick fixes."
-updated: "21 October 2026"
+updated: "3 December 2026"
 ---
 
 **mBlock 5 is free** to download from the official site, [mblock.cc](https://www.mblock.cc/en-us/download/). It is [Makeblock](/en/makeblock-brand/)'s Scratch-based app for coding robots such as the **mBot** and **mBot2**, and it can also switch to Python. This guide takes you through installing it on Windows 10 or 11.
+
+## In short
+
+| Step | What happens | Time |
+|---|---|---|
+| 1. Download | `.exe` from mblock.cc (about 380 MB) | 1–3 min |
+| 2. Install | accept the UAC prompt, the install starts straight away | 1–2 min |
+| 3. USB driver | accept the CH340 driver window for an mBot | under 1 min |
+| 4. First launch | choose your robot, connect it, switch language | 2 min |
 
 ## Before you start
 
@@ -28,9 +37,21 @@ No PC? mBlock also runs in a browser at [ide.mblock.cc](https://ide.mblock.cc/),
 3. The installer runs on its own, with a progress bar.
 4. When you see **Finish**, mBlock is installed and a shortcut appears on the desktop.
 
-## Step 3: First launch
+## Step 3: Install the mBot USB driver (CH340)
 
-Open mBlock 5, then pick your device (for example **mBot** or **mBot2**) in the **Devices** panel. You can change the interface language in the app settings.
+At the end of the installation, a small **Driver Setup (CH340 / CH341SER)** window opens on top of the installer. Click **Install** and wait for *Driver install success*. Do not close it: without this driver, Windows does not show the original mBot as a **COM** port when you plug it in by USB.
+
+The mBot2 and CyberPi connect through their own USB link and are usually recognised by Windows 10 and 11 without this step.
+
+## Step 4: First launch and connection
+
+1. Open mBlock 5 from the desktop shortcut.
+2. In the **Devices** panel, click **Add** and pick your robot (for example **mBot** or **mBot2**).
+3. Plug the robot in with a USB **data** cable and switch it on.
+4. Click **Connect**, choose the **USB** tab, select the COM port and confirm.
+5. Change the interface language from the language (globe) menu in the top bar if needed.
+
+No account is required to code offline; signing in only adds cloud saving.
 
 ## Quick fixes
 
@@ -60,6 +81,14 @@ Open mBlock 5, then pick your device (for example **mBot** or **mBot2**) in the 
 <td data-label="Problem"><span class="td-val">Robot not detected</span></td>
 <td data-label="What to try"><span class="td-val">Plug it in by USB first; for Bluetooth on mBot, see Makeblock's help pages.</span></td>
 </tr>
+<tr>
+<td data-label="Problem"><span class="td-val">No COM port in the Connect window</span></td>
+<td data-label="What to try"><span class="td-val">Install the CH340 driver (mBot), try another USB port and a cable that carries data, not a charge-only cable.</span></td>
+</tr>
+<tr>
+<td data-label="Problem"><span class="td-val">mBlock opens but stays blank</span></td>
+<td data-label="What to try"><span class="td-val">Restart the PC, update the graphics driver, then reinstall the latest version from mblock.cc.</span></td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -67,6 +96,12 @@ Open mBlock 5, then pick your device (for example **mBot** or **mBot2**) in the 
 ## FAQ
 
 **Is mBlock 5 free?** Yes, the app and the browser version are free from Makeblock.
+
+**Which Windows versions are supported?** Windows 10 and Windows 11, 64-bit, according to the official download page. Older versions are not covered by this guide.
+
+**Do I need an account to use mBlock 5?** No. You can code and upload programs offline without signing in; an account only adds cloud saving and sharing.
+
+**Why doesn't my mBot show up as a COM port?** The CH340 USB driver is missing or the cable only charges. Reinstall the driver from the installer window or the official Makeblock page, then try another USB port and cable.
 
 **Does it work on a Mac or a Chromebook?** There is a macOS version on the same download page; on a Chromebook, use the browser version.
 
