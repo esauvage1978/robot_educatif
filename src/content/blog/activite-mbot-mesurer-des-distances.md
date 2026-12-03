@@ -4,7 +4,7 @@ description: "Activité mBot : mesurer une distance avec le capteur ultrason et 
 pubDate: "2020-04-21"
 heroImage: "../../assets/mbot/mbot-hero.png"
 amazonPreset: mbot
-updatedDate: "2026-03-29"
+updatedDate: "2026-12-03"
 categories:
   - "Activité"
   - "mBot"
@@ -116,3 +116,21 @@ Ici, `data` est la variable qui contient la distance lue ; on forme une **chaîn
 Pour prolonger avec le **mBot**, la **robotique** et l’**algorithmique**, poursuivez avec les autres fiches du site : [activités mBot](/categorie/mbot/), [détecteur d’intrusion](/activite-mbot-detecteur-dintrusion/) (même famille de capteur), et les guides **mBlock** dans la colonne « À lire aussi ».
 
 **Pour la classe** : nos [10 projets mBot gratuits](/10-projets-mbot-gratuits-classe-faciles/) proposent une progression complète en 10 séances, avec fiches élèves et corrigés en PDF.
+
+## Questions fréquentes
+
+### Quelle est la portée du capteur à ultrasons du mBot ?
+
+Le capteur à ultrasons du mBot mesure des distances de quelques centimètres à environ 4 mètres, selon la fiche du constructeur. Les objets mous, inclinés ou très fins renvoient mal l'écho et donnent des mesures instables.
+
+### Pourquoi la distance affichée change-t-elle tout le temps ?
+
+Le capteur envoie des ultrasons et mesure le temps de retour de l'écho. Un objet qui bouge, une surface oblique ou un obstacle proche peuvent faire varier la mesure. Faites plusieurs lectures et gardez le robot bien en face de l'obstacle.
+
+### Pourquoi faut-il convertir le nombre en texte pour l'afficher ?
+
+L'affichage sur la matrice LED attend du texte, alors que le capteur renvoie un nombre. Les approches décrites plus haut (bloc personnalisé ou passage par le code Arduino) servent à faire cette conversion.
+
+### Cette activité convient-elle au collège ?
+
+Oui. Elle illustre une mesure physique, une variable et une conversion de type, et se prête à une séance de technologie ou de mathématiques.
