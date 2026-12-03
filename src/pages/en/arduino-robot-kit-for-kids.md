@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "Arduino robot kit for kids: how to choose (2026)"
 description: "ELEGOO Smart Robot Car V4.0 on Amazon.com (around £70–80), Penguin Bot, age and first Arduino IDE steps. UK prices, not a converted euro price."
-updated: "16 November 2026"
+updated: "3 December 2026"
 ---
 
 An Arduino robot kit is a box of parts: a controller board, motors, sensors, a chassis and wires. Your child builds it, then programs it in C/C++ with the free [Arduino IDE](https://www.arduino.cc/en/software). It is a step on from a block-based robot such as the mBot. There is more wiring and more typing, and those are the skills that carry over to other electronics.
@@ -130,3 +130,13 @@ A robot that spins in a circle has one motor reversed, or two motors that do not
 A sketch that will not compile is usually a missing library (AFMotor, Servo, NewPing) or a missing semicolon or brace. Install libraries from the IDE library manager.
 
 After the car, a teenager can move to an ESP32 and sensors that talk to Home Assistant. Starting points are the [ESP32 project ideas](/en/smart-home/esp32-smart-home-project-ideas/) and the [ESPHome temperature sensor](/en/smart-home/esp32-esphome-temperature-sensor/).
+
+## FAQ
+
+### Which Arduino robot kit is a good Christmas present?
+
+For a child aged 8 to 10, the Penguin Bot is the gentlest to start with, with an adult for the build. For a teenager aged 12 and over who likes building things, the ELEGOO car offers more sensors and projects. Either way, plan for someone to install the Arduino IDE the first time: that is often the step that blocks people.
+
+### Arduino or Raspberry Pi for a first robot?
+
+Arduino suits a first robot: the board is simple and sturdy, and it is programmed in C from the Arduino IDE. The Raspberry Pi is a small full computer, better for projects with a camera, a screen or a server.
