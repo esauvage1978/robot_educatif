@@ -5,7 +5,6 @@ import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
 import DomotiqueSubNav from '../components/DomotiqueSubNav.astro';
-import Sidebar from '../components/Sidebar.astro';
 import ToolResolutionBanner from '../components/ToolResolutionBanner.astro';
 import { URL_CODES_ERREURS_CANON } from '../lib/siteToolUrls.mjs';
 import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
@@ -14,6 +13,7 @@ import { ARTICLE_AUTHOR } from '../consts';
 import { withBase } from '../lib/siteUrl';
 import StructuredDataArticle from '../components/StructuredDataArticle.astro';
 import EditorialReadAlso from '../components/EditorialReadAlso.astro';
+import ShareBarVisuel from '../components/ShareBarVisuel.astro';
 import { resolveDomotiqueToolOgImage } from '../lib/toolPageOgImage.mjs';
 
 interface Props {
@@ -142,7 +142,7 @@ import PageRatingWidget from '../components/PageRatingWidget.astro';
 		<Header />
 		{lang === 'fr' && <DomotiqueSubNav currentCategory="home-assistant" />}
 		<main>
-			<div class="page-layout page-layout--with-sidebar">
+			<div class="page-layout">
 			<article>
 				{!skipDefaultBreadcrumb && (
 				<div class="article-content" style="padding-top: 1.25rem; padding-bottom: 0;">
@@ -170,11 +170,12 @@ import PageRatingWidget from '../components/PageRatingWidget.astro';
 					<EditorialReadAlso pathname={articlePath} />
 				</div>
 				<div class="article-content">
+					<ShareBarVisuel url={withBase(articlePath)} title={title} description={description} lang={lang} />
 					<PageRatingWidget lang={lang} />
 <ArticleQuestionForm lang={formLang} pageTitle={title} />
 				</div>
 			</article>
-			<Sidebar variant="guide" />
+			{/* modele valide : pas de colonne sommaire */}
 			</div>
 		</main>
 		<Footer />
