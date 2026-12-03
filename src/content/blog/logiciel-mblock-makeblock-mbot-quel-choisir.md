@@ -2,7 +2,7 @@
 title: "mBlock 5, app ou Python : quel logiciel pour mBot ?"
 description: "PC, tablette ou navigateur : quel logiciel Makeblock choisir pour mBot et mBot2 selon l'âge et le niveau ? Comparatif clair."
 pubDate: "2026-03-30"
-updatedDate: "2026-12-02"
+updatedDate: "2026-12-03"
 heroImage: "../../assets/lot1/mblock-ide-hero.png"
 amazonPreset: mbot
 categories:
@@ -85,3 +85,29 @@ Pour un atelier **robot Makeblock**, on part presque toujours de **mBlock**, pas
 ## En résumé
 
 Installez l’**application** sur la machine principale du projet robot ; gardez le **Web** pour les postes verrouillés ou les démos rapides ; n’ouvrez le **Python** que quand la **logique des blocs** est solide. Le logiciel n’est qu’un outil : le **projet** et la **compréhension** restent au centre — complétez avec [mBlock ou Scratch ?](/mblock-vs-scratch-lequel-choisir/) quand la question se pose encore.
+
+## FAQ : quel logiciel mBlock choisir ?
+
+### Peut-on utiliser mBlock sans rien installer ?
+
+Oui. L'éditeur en ligne [ide.mblock.cc](https://ide.mblock.cc/) fonctionne dans Chrome ou Edge sans installation. C'est l'option la plus simple sur un ordinateur d'école verrouillé ou pour un atelier court.
+
+### Application mBlock ou version web pour connecter le robot ?
+
+Pour un vrai robot branché en USB ou en Bluetooth, l'application de bureau est en général plus fiable. La version navigateur peut avoir besoin de **mLink** pour parler au robot, et le Bluetooth peut être moins stable selon le navigateur et la machine.
+
+### mBlock est-il gratuit ?
+
+L'éditeur mBlock (application de bureau et version web) est gratuit. Certains services, extensions ou articles de la boutique peuvent être payants : vérifiez sur le site officiel de Makeblock avant de souscrire quoi que ce soit.
+
+### Faut-il un compte mBlock ?
+
+On peut essayer l'éditeur sans créer de compte. Un compte sert surtout à enregistrer les projets en ligne et à les retrouver sur un autre ordinateur.
+
+### mBlock fonctionne-t-il avec mBot et mBot2 ?
+
+Oui, les deux robots sont pris en charge, mais les blocs et les extensions diffèrent selon le modèle. Ajoutez d'abord le bon appareil dans mBlock, puis consultez [installer les blocs du mBot](/installer-les-blocs-du-mbot/) si les blocs moteurs ou capteurs n'apparaissent pas.
+
+### Faut-il commencer par Python dans mBlock ?
+
+Non. Commencez par les blocs jusqu'à ce que les séquences, les boucles et les conditions soient claires, puis passez à Python. Python est une bonne suite pour les collégiens qui maîtrisent déjà la logique des blocs.
