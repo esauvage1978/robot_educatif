@@ -1,9 +1,9 @@
 ---
 layout: ../../layouts/GuideMdxPage.astro
 title: "mBlock 5, app o Python: ¿qué software para el mBot?"
-description: "PC, tablet o navegador: ¿qué software Makeblock para mBot y mBot2? Comparativa clara según equipo, permisos y modelo."
+description: "PC, tableta o navegador: ¿qué software Makeblock para mBot y mBot2? Comparativa clara según el equipo, los permisos de instalación y el modelo de robot."
 pubDate: "2026-03-30"
-updatedDate: "2026-12-02"
+updatedDate: "2026-12-04"
 guide: logiciel-mblock-makeblock-mbot-quel-choisir
 market: es
 lang: es
@@ -51,3 +51,25 @@ Tras la fase de bloques. [mBot2](/es/mbot-vs-mbot2/), [CyberPi](/es/makeblock-cy
 ## Resumen
 
 **App** en el PC principal, **web** en equipos bloqueados, **Python** cuando los bloques se entienden. [mBlock vs Scratch](/es/mblock-vs-scratch/).
+
+## FAQ
+
+### ¿Se puede usar mBlock sin instalar nada?
+
+Sí. El IDE web de [ide.mblock.cc](https://ide.mblock.cc/) funciona en Chrome o Edge, sin instalación. Es la opción más simple en un ordenador escolar bloqueado o para un taller corto.
+
+### ¿Es mejor la app de escritorio o la versión web para conectar el robot?
+
+Para un robot real por USB o Bluetooth, la app de escritorio suele ser más fiable. La versión del navegador puede necesitar **mLink**, y el Bluetooth es a veces menos estable según el navegador.
+
+### ¿mBlock es gratis?
+
+El editor mBlock (app y versión web) es gratuito. Algunos servicios o complementos pueden ser de pago: compruébalo en el sitio oficial de Makeblock.
+
+### ¿Hace falta una cuenta mBlock?
+
+Puedes probar el editor sin crear una cuenta. La cuenta sirve sobre todo para guardar proyectos en la nube y abrirlos en otro ordenador.
+
+### ¿Conviene empezar por Python en mBlock?
+
+No. Empieza con bloques hasta dominar secuencias, bucles y condiciones; Python es un buen siguiente paso en secundaria.

@@ -2,7 +2,7 @@
 layout: ../../../layouts/EnPost.astro
 title: "Best Zigbee dongle for Home Assistant (2026): compared"
 description: "SONOFF ZBDongle-E, Home Assistant Connect ZBT-2, SONOFF Dongle Lite MG21 or ConBee II? Chips, Thread support, ZHA and Zigbee2MQTT compatibility compared."
-updated: "17 November 2026"
+updated: "4 December 2026"
 ---
 
 On **robot-educatif.info**, we compare Zigbee USB coordinators for readers running **Home Assistant** in the UK or the US. To control Zigbee devices, you need a **coordinator**: a USB stick with a 2.4 GHz radio. The table uses manufacturer specs; real range depends on walls and mesh repeaters.
@@ -102,7 +102,7 @@ Cross-read: [compatibility matrix](/en/smart-home/compatibility-matrix-home-assi
 
 Choosing a hub? See [Home Assistant Green vs Raspberry Pi 5](/en/smart-home/home-assistant-green-vs-raspberry-pi-5/).
 
-## FAQ {#faq}
+## FAQ
 
 ### Does any dongle work in the UK and the US?
 
@@ -115,3 +115,11 @@ Start with **ZHA** if you only use Home Assistant. Pick **Zigbee2MQTT** when you
 ### Do I need Thread on the coordinator?
 
 Not in 2026 for Zigbee-only homes. **ZBT-2** is future-proof if you plan Thread border routing on the same stick later.
+
+### Should I use a USB extension with the dongle?
+
+Yes. A short USB extension, away from the computer and the Wi-Fi router, cuts 2.4 GHz interference and makes the mesh more reliable.
+
+### Can I run two Zigbee coordinators in the same house?
+
+Not on the same stick, and two sticks mean two separate Zigbee networks. For one home, pick a single coordinator and stay on ZHA or Zigbee2MQTT.

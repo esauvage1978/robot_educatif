@@ -1,8 +1,8 @@
 ---
 layout: ../../../layouts/ItPost.astro
-title: "Zigbee, Wi-Fi, Z-Wave, Thread o Matter: quale protocollo domotico scegliere?"
-description: "Protocolli domotici spiegati in modo semplice: frequenze, mesh, gateway, consumi e compatibilità con Home Assistant. Tabella comparativa e consigli per iniziare in Italia."
-updated: "17 novembre 2026"
+title: "Zigbee, Wi-Fi, Thread o Matter: quale protocollo scegliere?"
+description: "Protocolli domotici spiegati in modo semplice: frequenze, mesh, gateway, consumi e compatibilità con Home Assistant, con una tabella e consigli per l’Italia."
+updated: "4 dicembre 2026"
 ---
 
 Alcuni link sono di affiliazione (`/go/`): possono generare una commissione senza costi aggiuntivi.
@@ -109,7 +109,7 @@ Z-Wave trasmette intorno a **868,4 MHz** in Europa, lontano dal Wi-Fi, con meno 
 
 Per il resto del percorso: [domotica per principianti](/it/domotica/come-iniziare/), la [matrice compatibilità HA / Homey](/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/) e [Home Assistant, Jeedom, Homey o box commerciali](/it/domotica/home-assistant-jeedom-homey-quale-sistema/).
 
-## FAQ {#faq}
+## FAQ
 
 ### Meglio Zigbee o Matter per chi inizia con Home Assistant?
 
@@ -122,5 +122,13 @@ Sì con Home Assistant su PC o Raspberry Pi: un coordinatore USB (es. ZBDongle-E
 ### Il Wi-Fi 2,4 GHz interferisce con lo Zigbee?
 
 Spesso sì: usate una prolunga USB e separate i canali Wi-Fi e Zigbee sul router.
+
+### Z-Wave serve ancora in Italia?
+
+Meno che Zigbee o Matter per chi parte oggi: pochi dispositivi nuovi e un dongle dedicato. Ha senso soprattutto se avete già una rete Z-Wave.
+
+### Thread e Matter sono la stessa cosa?
+
+No. Thread è la rete radio; Matter è il linguaggio comune sopra Thread (o Wi-Fi). Per Home Assistant, Matter è utile se volete lo stesso dispositivo anche su Apple Home o Google Home.
 
 [Tutte le guide](/it/domotica/)

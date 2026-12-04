@@ -1,8 +1,8 @@
 ---
 layout: ../../layouts/EnPost.astro
 title: "Arduino robot kit for kids: how to choose (2026)"
-description: "ELEGOO Smart Robot Car V4.0 on Amazon.com (around £70–80), Penguin Bot, age and first Arduino IDE steps. UK prices, not a converted euro price."
-updated: "3 December 2026"
+description: "ELEGOO Smart Robot Car V4.0 or Penguin Bot: recommended ages, what is in the box, and the first Arduino IDE steps. Check today’s price before you buy."
+updated: "4 December 2026"
 ---
 
 An Arduino robot kit is a box of parts: a controller board, motors, sensors, a chassis and wires. Your child builds it, then programs it in C/C++ with the free [Arduino IDE](https://www.arduino.cc/en/software). It is a step on from a block-based robot such as the mBot. There is more wiring and more typing, and those are the skills that carry over to other electronics.
@@ -140,3 +140,15 @@ For a child aged 8 to 10, the Penguin Bot is the gentlest to start with, with an
 ### Arduino or Raspberry Pi for a first robot?
 
 Arduino suits a first robot: the board is simple and sturdy, and it is programmed in C from the Arduino IDE. The Raspberry Pi is a small full computer, better for projects with a camera, a screen or a server.
+
+### Is the ELEGOO Smart Robot Car suitable under 12?
+
+The maker lists 13+. Under 12, only buy it if an adult leads the wiring and the Arduino IDE. It is not a Scratch-style first robot.
+
+### Which USB cable do I need?
+
+Use a **data** cable, not a charge-only lead. If the computer does not see the board, try another cable and port, then install the official USB driver from the kit guide.
+
+### Do I need the Arduino IDE on day one?
+
+Yes for these kits: the first session is often blocked by the install. Plan an adult to set up the IDE and the board driver before the child starts building.
