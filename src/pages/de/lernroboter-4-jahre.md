@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/DePost.astro
-title: "Lernroboter mit 4 Jahren: was sich lohnt"
+title: "Lernroboter mit 4 Jahren: Tasten, Karten, ohne Bildschirm"
 description: "Mit 4 Jahren einen Roboter ohne Bildschirm, mit großen Tasten oder Karten. Was ein Kind schafft, was Sie weglassen, und worauf die Packung geprüft werden muss."
 updated: "29. Oktober 2026"
 ---
@@ -45,7 +45,7 @@ Einen Bausatz mit kleinen Schrauben kaufen. Der erste Erfolg ist ein Roboter, de
 
 Der [Ratgeber für 5 Jahre](/de/lernroboter-5-jahre/) ist der nächste Schritt. Die [Übersicht nach Alter](/de/bester-programmierbarer-roboter-fuer-kinder/) zeigt die späteren Modelle.
 
-## Fragen
+## FAQ
 
 ### Braucht ein Vierjähriger ein Tablet?
 
@@ -54,3 +54,15 @@ Nein. Tasten oder Karten genügen.
 ### Wie lange bleibt der Roboter in Gebrauch?
 
 Solange die Wege länger werden. Viele Kinder wechseln um das 6. Lebensjahr. Das ist kein Fehlkauf, wenn die ersten Monate kurz und spielerisch waren.
+
+### Welche Marke mit 4 Jahren?
+
+Achten Sie auf große Tasten oder Karten, keine kleine App-Pflicht und eine feste Bauweise. Der Name zählt weniger als die Bedienung ohne Bildschirm.
+
+### Kann das Kind allein spielen?
+
+Kurze, beaufsichtigte Einheiten reichen. Ein Vierjähriger braucht oft die Hand eines Erwachsenen, dann wiederholt er die Strecke allein.
+
+### Lohnt sich ein teures Set?
+
+Nur wenn die Wege länger werden und das Kind oft damit spielt. Ein einfaches Tastenmodell schlägt ein unbenutztes Premium-Set.

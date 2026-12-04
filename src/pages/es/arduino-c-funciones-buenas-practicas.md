@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/EsPost.astro
-title: "Funciones Arduino: crear y llamar funciones en C"
-description: "Funciones Arduino: alcance, DRY, código legible, evitar globales. 20 ejercicios con soluciones."
+title: "Funciones Arduino en C: crear, llamar y buenas prácticas"
+description: "Funciones en Arduino C: cómo crearlas y llamarlas, alcance, principio DRY y cómo evitar las variables globales. Veinte ejercicios con soluciones comentadas."
 updated: "31 de octubre de 2026"
 ---
 
@@ -331,5 +331,27 @@ void loop() {
 }</code></pre>
 </div>
 </details>
+
+## FAQ
+
+### ¿Para qué sirve una función en Arduino?
+
+Para nombrar un trozo de código reutilizable: leer un sensor, mover un motor o esperar un tiempo, sin copiar las mismas líneas en `loop()`.
+
+### ¿Dónde debo declarar las funciones?
+
+Encima de `setup()` y `loop()`, o declara el prototipo arriba y escribe el cuerpo más abajo. Así el compilador conoce la función antes de la llamada.
+
+### ¿Puedo usar variables globales?
+
+Lo menos posible. Pasa los datos como argumentos y devuelve un resultado: el código se lee mejor y se evitan efectos laterales difíciles de depurar.
+
+### ¿Qué es el principio DRY?
+
+«Don't Repeat Yourself»: si un bloque se copia tres veces, conviértelo en una función. Un único cambio basta para las tres llamadas.
+
+### ¿Cuántos argumentos tiene sentido pasar?
+
+Dos o tres claros suelen bastar. Si la lista crece, agrupa datos en una estructura o divide la función en pasos más cortos.
 
 *Autor: Emmanuel Sauvage.*

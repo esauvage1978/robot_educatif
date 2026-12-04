@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/EsPost.astro
-title: "Abrir la puerta del garaje desde el móvil con ESP32, ESPHome y Home Assistant"
-description: "Tutorial seguro: relé en contacto seco en paralelo al pulsador, sensor reed, entidad cover en la app, YAML ESPHome completo."
+title: "Puerta de garaje con ESP32, ESPHome y Home Assistant"
+description: "Tutorial seguro: relé en contacto seco en paralelo al pulsador, sensor reed y entidad cover. YAML ESPHome completo y precauciones de cableado incluidas."
 updated: "24 de octubre de 2026"
 ---
 
@@ -177,5 +177,27 @@ Tras corte de luz el ESP32 reinicia solo; relé en reposo (`ALWAYS_OFF`).
 `open_action` solo impulsa si el reed dice «cerrado» y `close_action` si «abierto», evitando cerrar por error con un solo botón.
 
 Más: [sensor ESP32 ESPHome](/es/domotica/esp32-esphome-sensor-temperatura/), [proyectos ESP32](/es/domotica/proyectos-esp32-domotica/), [sensor de puerta en Raspberry Pi](/es/domotica/raspberry-pi-sensor-puerta-notificacion/).
+
+## FAQ
+
+### ¿Es seguro conectar un relé al motor?
+
+Solo en paralelo al pulsador, en contacto seco, nunca a la alimentación del motor. Si dudas de los bornes, para y consulta a un profesional.
+
+### ¿Para qué sirve el sensor reed?
+
+Indica si la puerta está abierta o cerrada. Así la entidad `cover` no lanza un cierre si ya está cerrada, y puedes avisar si lleva mucho rato abierta.
+
+### ¿El primer flasheo es por USB?
+
+Sí. Luego las actualizaciones pueden ir por OTA. Ajusta el pulso (a menudo 0,5–1 s) según el manual del motor.
+
+### ¿Qué ocurre tras un corte de luz?
+
+El ESP32 reinicia solo y el relé debe quedar en reposo (`ALWAYS_OFF`), para no dar un impulso al volver la corriente.
+
+### ¿Puedo abrirlo desde el móvil?
+
+Sí, una vez la entidad está en Home Assistant: una tarjeta con confirmación evita pulsaciones accidentales. El mismo principio sirve en la app oficial.
 
 [Todas las guías](/es/domotica/)

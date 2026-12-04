@@ -1,6 +1,6 @@
 ---
-title: "Mon premier programme mBot"
-description: "Premier programme mBlock 5 pour mBot : bouton capteur, LED RGB, boucle, connexion Bluetooth. Guide débutant avec captures."
+title: "Mon premier programme mBot dans mBlock 5 : pas à pas"
+description: "Premier programme mBlock 5 pour le mBot : bouton de la carte, LED RGB, boucle et connexion Bluetooth. Guide débutant, avec captures d’écran pour chaque étape."
 pubDate: "2020-04-09"
 heroImage: "../../assets/mbot/mbot-hero.png"
 updatedDate: "2026-12-03"
@@ -117,7 +117,7 @@ Vous pouvez **ouvrir directement** le projet décrit dans cet article :
 
 Pour aller plus loin : faites **répéter** la mélodie tant que le bouton est maintenu, ou en boucle, en ajoutant des blocs **répéter** / **pour toujours** (attention aux comportements inattendus — testez au fur et à mesure).
 
-## Questions fréquentes
+## FAQ
 
 ### Que fait ce premier programme mBot ?
 
@@ -134,6 +134,10 @@ L'USB est souvent le plus simple pour tester. Si la connexion Bluetooth pose pro
 ### Le programme ne se lance pas sur le robot, que vérifier ?
 
 Vérifiez que le bon appareil (mBot) est sélectionné dans mBlock, que le robot est connecté, et que le programme a bien été téléversé après la dernière modification. Le microprogramme (firmware) du robot peut aussi devoir être mis à jour depuis mBlock.
+
+### Ce programme fonctionne-t-il aussi avec le mBot2 ?
+
+Les idées (bouton, LED, boucle) restent les mêmes, mais l’appareil à ajouter dans mBlock est le mBot2 / CyberPi, avec d’autres blocs.
 
 ## Aller plus loin avec Scratch
 

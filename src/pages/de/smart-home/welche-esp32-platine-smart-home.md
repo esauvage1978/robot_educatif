@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/DePost.astro
 title: "ESP32-Platine fürs Smart Home: ESP32, S3, C3, C6, H2"
-description: "Espressif-Chips für ESPHome: Kerne, WLAN, Bluetooth, Thread/Zigbee und GPIO. Welche DevKit für Sensor, Kamera oder Thread?"
+description: "Espressif-Chips für ESPHome im Überblick: Kerne, WLAN, Bluetooth, Thread oder Zigbee und GPIO. Welche DevKit-Platine für Sensor, Kamera oder Thread-Mesh."
 updated: "2. November 2026"
 ---
 
@@ -114,9 +114,24 @@ Danach: [ESPHome-Temperatursensor](/de/smart-home/esp32-esphome-temperatursensor
 
 ## FAQ
 
-- **ESPHome oder Arduino IDE?** **ESPHome** (YAML-Konfiguration, OTA-Updates) für schnelle Sensoren; **Arduino IDE** wenn Sie C++ selbst schreiben wollen.
-- **Welcher Zigbee-Stick?** Siehe [bester Zigbee-Stick für Home Assistant](/de/smart-home/bester-zigbee-stick-home-assistant/).
-- **Raspberry Pi oder ESP32?** Der **Pi** ist ein vollständiger Linux-Server (Home Assistant OS); der **ESP32** ist ein günstiger **WLAN-Mikrocontroller** für einen einzelnen Sensor — oft **beides** im Haus.
-- **Flash 4 MB reicht?** Ja für Temperatur/Relais; **Kamera** braucht oft **8 MB + PSRAM**.
+### ESPHome oder Arduino IDE?
+
+**ESPHome** (YAML-Konfiguration, OTA-Updates) eignet sich für schnelle Sensoren. Die **Arduino IDE** bleibt die bessere Wahl, wenn Sie C++ selbst schreiben wollen.
+
+### Welcher Zigbee-Stick passt dazu?
+
+Der ESP32 ersetzt den Stick nicht. Für das Mesh brauchen Sie weiterhin einen Stick an Home Assistant — siehe [bester Zigbee-Stick für Home Assistant](/de/smart-home/bester-zigbee-stick-home-assistant/).
+
+### Raspberry Pi oder ESP32?
+
+Der **Pi** ist ein vollständiger Linux-Server (Home Assistant OS); der **ESP32** ist ein günstiger **WLAN-Mikrocontroller** für einen einzelnen Sensor. Im Haus nutzt man oft **beides**.
+
+### Reichen 4 MB Flash?
+
+Ja für Temperatur oder ein Relais. Eine **Kamera** braucht oft **8 MB und PSRAM**.
+
+### Welche Platine für den ersten Sensor?
+
+Ein klassisches DevKit (ESP32 oder ESP32-C6) mit klar beschrifteten GPIO reicht. Super-Mini-Boards sparen Platz, erschweren aber das erste Flashen und das Verkabeln.
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/). Wir haben auch das [Unboxing des ElectroHobby.es-Kits](/de/smart-home/electrohobby-esp32-kit-auspacken/) veröffentlicht (Geschenk der Marke): 2 ESP32-DevKit, ein ESP32-C3 Super Mini und Sensoren, für kommende Projekte.

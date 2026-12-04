@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/DePost.astro
 title: "Python pathlib: Pfade und Dateien (Path, UTF-8, glob)"
-description: "pathlib-Tutorial: Path, portable Pfade, UTF-8, glob. 20 Übungen. Funktioniert mit reinen Python-Dateien — kein Roboter nötig."
+description: "pathlib-Tutorial in Python: Path-Objekt, portable Pfade, UTF-8-Dateien und glob. Zwanzig Übungen, ganz ohne Roboter, nur mit Dateien auf dem Rechner."
 updated: "31. Oktober 2026"
 ---
 
@@ -297,5 +297,27 @@ Lege einen Ordner `sensor_logs/` an, schreibe drei `.txt`-Dateien mit `Path.writ
 Übungsbücher (Partnerlinks):
 
 - Python pathlib / Dateien
+
+## FAQ
+
+### Warum pathlib und nicht `os.path`?
+
+`Path` verbindet den Pfad und die Operationen in einem Objekt: existiert, liest, schreibt, durchläuft. Der Code bleibt klarer und läuft unter Windows wie unter Linux.
+
+### Wie öffne ich eine Datei in UTF-8?
+
+Mit `Path("daten.txt").read_text(encoding="utf-8")` und `write_text(..., encoding="utf-8")`. Die Kodierung gehört immer dazu, sonst gibt es böse Überraschungen.
+
+### Was macht `glob`?
+
+Es listet Dateien zu einem Muster, etwa `Path("logs").glob("*.txt")`. So durchläuft man typischerweise einen Ordner mit Sensordaten oder Kopien.
+
+### Braucht man dafür einen Roboter?
+
+Nein. Ein Python-Interpreter und ein paar Textdateien reichen. Derselbe Code dient später auch für Logs eines Roboters oder eines ESP32.
+
+### Wie geht es weiter?
+
+Mit [Klassen und OOP](/python-inter-poo-classes/), um Daten und Verhalten zu strukturieren, wenn Dateien allein nicht mehr genügen.
 
 *Autor: Emmanuel Sauvage · Stand 31. Oktober 2026.*

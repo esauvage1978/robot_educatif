@@ -1,5 +1,5 @@
 ---
-title: "Python — boucles for et while"
+title: "Python : boucles for et while, range et break (cours)"
 description: "range(début, fin, pas), parcourir une chaîne, while avec compteur, break et continue ; quand choisir for ou while ; 20 exercices avec solutions repliables."
 pubDate: 2026-03-28
 updatedDate: 2026-03-29
@@ -336,6 +336,28 @@ while True:
 ## Suite du parcours
 
 Les [fonctions](/python-fonctions/) permettent de **nommer** un morceau de code réutilisable — par exemple `afficher_carrés(n)` ou `demander_nombre_positif()`.
+
+## FAQ
+
+### Quand utiliser `for` plutôt que `while` ?
+
+`for` parcourt une séquence ou un `range` dont on connaît la fin. `while` sert quand on répète tant qu’une condition reste vraie, par exemple une saisie ou un jeu.
+
+### Que fait `range(début, fin, pas)` ?
+
+Il produit une suite d’entiers, la fin étant exclue. `range(1, 5)` donne 1, 2, 3, 4. Le pas peut être négatif pour compter à rebours.
+
+### À quoi servent `break` et `continue` ?
+
+`break` sort tout de suite de la boucle. `continue` saute le reste du tour et passe à l’itération suivante. À utiliser avec parcimonie, pour garder le code lisible.
+
+### Peut-on boucler sur une chaîne ?
+
+Oui : `for lettre in "python":` parcourt chaque caractère. C’est le même principe que pour une liste.
+
+### Combien d’exercices y a-t-il dans cette leçon ?
+
+Vingt exercices corrigés, du simple `range` jusqu’à une petite boucle de jeu. Les solutions sont repliées sous chaque énoncé.
 
 ## Amazon (partenaire)
 

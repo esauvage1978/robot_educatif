@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/DePost.astro
 title: "Smart Home für Einsteiger (DE, AT, CH): wo anfangen 2026?"
-description: "Ein praktischer erster Smart-Home-Plan für Wohnungen und Häuser im deutschsprachigen Raum: WLAN, Zigbee, Thread und Matter erklärt, was zuerst kaufen und welche Elektro-Regeln gelten."
+description: "Ein praktischer erster Smart-Home-Plan für DE, AT und CH: WLAN, Zigbee, Thread und Matter erklärt, was zuerst kaufen und welche Zentrale zum Einstieg passt."
 updated: "17. November 2026"
 ---
 
@@ -129,5 +129,13 @@ Home Assistant ist flexibel und lokal; Homey mini vereint viele Funkprotokolle o
 ### Welche ESP32-Karte für erste Sensoren?
 
 Klassisches DevKitC für ESPHome — siehe [Welche ESP32-Platine](/de/smart-home/welche-esp32-platine-smart-home/) und [ESP32-Projekte](/de/smart-home/esp32-projekte/).
+
+### Reicht WLAN für den Einstieg?
+
+Ja für Steckdosen, Lampen und Kameras. Zigbee oder Thread lohnen sich, sobald viele kleine Sensoren und ein stabiles Mesh gefragt sind.
+
+### Was zuerst kaufen?
+
+Eine zuverlässige Zentrale oder Home Assistant, dann zwei, drei Geräte eines Protokolls. Mischen Sie nicht fünf Funkstandards im ersten Monat.
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)

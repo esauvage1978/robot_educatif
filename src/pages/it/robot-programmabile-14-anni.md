@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/ItPost.astro
-title: "Robot programmabile a 14 anni"
+title: "Robot programmabile a 14 anni: Arduino, Python o mBot2"
 description: "A 14 anni, spesso in terza media: una piattaforma aperta. C Arduino su un'auto robot, Python su Raspberry Pi, o mBot2 se il robot deve muoversi il primo giorno."
 updated: "29 ottobre 2026"
 ---
@@ -45,7 +45,7 @@ ELEGOO: uno sketch di esempio muove l'auto e lui cambia un valore di velocità. 
 
 La [guida dei 10 anni](/it/robot-programmabile-10-anni/) se l'esperienza di coding è più giovane dell'età. La [panoramica](/it/miglior-robot-programmabile-per-bambini/) se state scegliendo tra più figli.
 
-## Domande
+## FAQ
 
 ### Un drone o un braccio robotico per i 14 anni?
 
@@ -54,3 +54,15 @@ Solo dopo che una delle tre strade funziona. Un drone aggiunge regole di sicurez
 ### Deve saldare?
 
 Non con questi tre inizi. La saldatura arriva dopo, sorvegliata, quando un progetto la richiede davvero.
+
+### Conviene partire da Arduino o da Python?
+
+Se il robot deve muoversi subito, un kit Arduino in C è più diretto. Python su Raspberry Pi arriva dopo, quando serve un computer vero e non solo un telaio.
+
+### mBot2 a 14 anni è troppo semplice?
+
+No, se serve un primo robot che si muove in un pomeriggio. Poi si può passare ad Arduino o al Raspberry Pi senza buttare il lavoro sulla logica.
+
+### Serve un computer potente?
+
+No. Per Arduino e mBot2 basta un PC o un portatile recente. Per Python su Raspberry Pi, la scheda stessa è il computer.
