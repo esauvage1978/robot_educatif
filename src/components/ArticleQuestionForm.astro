@@ -1,5 +1,5 @@
 ---
-import { CONTACT_FORM_WEBHOOK_URL, CONTACT_EMAIL } from '../consts';
+import { CONTACT_EMAIL } from '../consts';
 interface Props { lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl'; pageTitle?: string }
 const { lang = 'fr', pageTitle = '' } = Astro.props;
 const T = {
@@ -11,7 +11,7 @@ const T = {
 	nl: { h: 'Vraag over dit artikel of advies nodig? Stel hem hier', p: 'Twijfel tussen twee modellen of hulp bij een opbouw? Mail ons, we reageren snel per e-mail.', name: 'Naam', email: 'E-mail', msg: 'Uw vraag', rgpd: 'Ik ga akkoord met e-mailcontact over mijn verzoek.', send: 'Vraag versturen', sending: 'Bezig met versturen…', ok: 'Bedankt! Uw vraag is verstuurd, we antwoorden per e-mail.', err: 'Versturen mislukt. Probeer het zo opnieuw of mail ', req: 'Vul alle velden in en vink het vakje aan.', objet: 'Vraag vanuit artikel: ' },
 }[lang];
 ---
-<section class="aqf" aria-labelledby="aqf-t" data-webhook={CONTACT_FORM_WEBHOOK_URL} data-email={CONTACT_EMAIL} data-objet={T.objet} data-title={pageTitle} data-ok={T.ok} data-err={T.err} data-req={T.req} data-sending={T.sending} data-send={T.send}>
+<section class="aqf" aria-labelledby="aqf-t" data-email={CONTACT_EMAIL} data-objet={T.objet} data-title={pageTitle} data-ok={T.ok} data-err={T.err} data-req={T.req} data-sending={T.sending} data-send={T.send}>
 	<h2 id="aqf-t">{T.h}</h2>
 	<p class="aqf-sub">{T.p}</p>
 	<form class="aqf-form" novalidate>
@@ -32,6 +32,7 @@ const T = {
 		const st = box.querySelector('.aqf-status') as HTMLElement;
 		const btn = box.querySelector('.aqf-btn') as HTMLButtonElement;
 		const d = box.dataset;
+		const formTs = Math.floor(Date.now() / 1000);
 		form.addEventListener('submit', async (e) => {
 			e.preventDefault();
 			const f = new FormData(form);
@@ -41,9 +42,25 @@ const T = {
 			if (!v('name') || !v('message') || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !f.get('rgpd')) { st.className = 'aqf-status is-err'; st.textContent = d.req || ''; return; }
 			btn.disabled = true; btn.textContent = d.sending || '';
 			const now = new Date().toISOString();
-			const body = new URLSearchParams({ name: v('name'), email, message: v('message'), objet: (d.objet || '') + (d.title || document.title), page: location.href, source: 'robot-educatif.info', rgpd: 'true', privacy_policy_accepted: 'true', privacy_policy_accepted_at: now, submitted_at: now, lang: document.documentElement.lang || '' }).toString();
+			const body = JSON.stringify({
+				name: v('name'),
+				email,
+				message: v('message'),
+				objet: (d.objet || '') + (d.title || document.title),
+				page: location.href,
+				source: 'robot-educatif.info',
+				rgpd: 'true',
+				privacy_policy_accepted: 'true',
+				privacy_policy_accepted_at: now,
+				submitted_at: now,
+				lang: document.documentElement.lang || '',
+				website: v('website'),
+				form_ts: formTs,
+			});
 			try {
-				await fetch(d.webhook || '', { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body });
+				const res = await fetch('/api/contact.php', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body });
+				const payload = await res.json().catch(() => ({}));
+				if (!res.ok || payload.ok !== true) throw new Error('send_failed');
 				st.className = 'aqf-status is-ok'; st.textContent = d.ok || ''; form.reset();
 			} catch {
 				st.className = 'aqf-status is-err'; st.textContent = (d.err || '') + (d.email || '') + '.';

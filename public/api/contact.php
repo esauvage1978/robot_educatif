@@ -38,11 +38,29 @@ if (!is_array($data) || empty($data)) {
     exit;
 }
 
-$honeypot = trim((string)($data['website'] ?? ''));
-if ($honeypot !== '') {
+$silentOk = static function (): void {
     http_response_code(200);
     echo json_encode(['ok' => true]);
     exit;
+};
+
+$honeypot = trim((string)($data['website'] ?? $data['homepage'] ?? $data['fax'] ?? ''));
+if ($honeypot !== '') {
+    $silentOk();
+}
+
+$nowTs = time();
+$formTsRaw = $data['form_ts'] ?? $data['loaded_at'] ?? $data['form_started'] ?? '';
+if (!is_numeric($formTsRaw)) {
+    $silentOk();
+}
+$formTs = (int) $formTsRaw;
+if ($formTs > 20000000000) {
+    $formTs = intdiv($formTs, 1000);
+}
+$elapsed = $nowTs - $formTs;
+if ($formTs <= 0 || $elapsed < 3 || $elapsed > 86400) {
+    $silentOk();
 }
 
 $cleanHeader = static function (string $v): string {
@@ -58,6 +76,74 @@ $message = trim(str_replace("\0", '', (string)($data['message'] ?? '')));
 
 if ($objet === '') {
     $objet = 'Contact';
+}
+
+$haystack = mb_strtolower($name . "\n" . $company . "\n" . $objet . "\n" . $message, 'UTF-8');
+$spamPatterns = [
+    '/vicecity/u',
+    '/\bcasinos?\b/u',
+    '/\bbetting\b/u',
+    '/\bbookmakers?\b/u',
+    '/\bjackpots?\b/u',
+    '/claim\s+your\s+reward/u',
+    '/fantastic\s+win/u',
+    '/\byou\s+won\b/u',
+    '/\bfree\s+spins?\b/u',
+    '/paris\s+sportifs/u',
+    '/\bgains?\s+garantis?\b/u',
+    '/\bonline\s+casino\b/u',
+    '/\bsports?\s+bet(?:ting|s)?\b/u',
+    '/\bwager(?:ing)?\b/u',
+];
+foreach ($spamPatterns as $re) {
+    if (preg_match($re, $haystack)) {
+        $silentOk();
+    }
+}
+if (preg_match('/\b(?:example|demo)\b/u', mb_strtolower($name, 'UTF-8'))) {
+    $silentOk();
+}
+
+$allowedLinkRoots = [
+    'robot-educatif.info',
+    'amazon.fr',
+    'amazon.de',
+    'amazon.it',
+    'amazon.es',
+    'amazon.co.uk',
+    'amazon.com',
+    'amzn.to',
+    'amzn.eu',
+    'makeblock.com',
+    'mblock.cc',
+    'matatalab.com',
+    'matatastudio.com',
+    'scratch.mit.edu',
+    'raspberrypi.com',
+    'raspberrypi.org',
+    'arduino.cc',
+    'esphome.io',
+    'home-assistant.io',
+    'github.com',
+    'wikipedia.org',
+];
+$linkHostAllowed = static function (string $host) use ($allowedLinkRoots): bool {
+    $host = strtolower($host);
+    foreach ($allowedLinkRoots as $root) {
+        if ($host === $root || str_ends_with($host, '.' . $root)) {
+            return true;
+        }
+    }
+    return false;
+};
+if (preg_match_all('/https?:\/\/[^\s<>"\']+|www\.[^\s<>"\']+/iu', $message . ' ' . $company, $urlMatches)) {
+    foreach ($urlMatches[0] as $url) {
+        $candidate = preg_match('/^www\./i', $url) === 1 ? ('http://' . $url) : $url;
+        $linkHost = parse_url($candidate, PHP_URL_HOST);
+        if (!is_string($linkHost) || $linkHost === '' || !$linkHostAllowed($linkHost)) {
+            $silentOk();
+        }
+    }
 }
 
 if (

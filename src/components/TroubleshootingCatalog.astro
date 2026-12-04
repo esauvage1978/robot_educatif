@@ -4,7 +4,6 @@ import RepairCaution from './RepairCaution.astro';
 import { PROFESSIONAL_ASSISTANCE, PROFESSIONAL_ASSISTANCE_ROBOT } from '../data/repairCompliance.mjs';
 import { TROUBLE_UI } from '../data/smartHomeTroubleshooting.mjs';
 import { PRODUCTS, buildRenderEntries } from '../data/unifiedErrorCatalog.mjs';
-import { CONTACT_FORM_WEBHOOK_URL } from '../consts';
 
 interface Props {
 	lang: 'fr' | 'en' | 'de' | 'it' | 'es';
@@ -143,7 +142,6 @@ const filterUi = {
 	data-tsc
 	data-lang={lang}
 	data-default-category={defaultCategorySlug}
-	data-webhook={CONTACT_FORM_WEBHOOK_URL}
 	data-propose-ok={filterUi.proposeOk}
 	data-propose-err={filterUi.proposeErr}
 	data-propose-sending={filterUi.proposeSending}
@@ -602,7 +600,6 @@ const filterUi = {
 		const proposeBox = root.querySelector('[data-tsc-propose]');
 		const proposeForm = root.querySelector('.tsc-propose-form');
 		const proposeStatus = root.querySelector('.tsc-propose-status');
-		const webhook = root.getAttribute('data-webhook') || '';
 		const selectedCard = root.querySelector('[data-selected-product-card]');
 		const selectedImg = root.querySelector('[data-selected-product-img]');
 		const selectedName = root.querySelector('[data-selected-product-name]');
@@ -890,46 +887,12 @@ const filterUi = {
 				btn.disabled = true;
 				btn.textContent = root.getAttribute('data-propose-sending') || '…';
 			}
-			const msgLabels =
-				lang === 'en'
-					? { cat: 'Category', brand: 'Brand', product: 'Product', code: 'Error code' }
-					: lang === 'de'
-						? { cat: 'Kategorie', brand: 'Marke', product: 'Produkt', code: 'Fehlercode' }
-						: lang === 'it'
-							? { cat: 'Categoria', brand: 'Marca', product: 'Prodotto', code: 'Codice errore' }
-							: lang === 'es'
-								? { cat: 'Categoría', brand: 'Marca', product: 'Producto', code: 'Código' }
-								: { cat: 'Catégorie', brand: 'Marque', product: 'Produit', code: 'Code' };
-			const message =
-				`${msgLabels.cat}: ${payload.category}\n${msgLabels.brand}: ${payload.brand}\n${msgLabels.product}: ${payload.product}\n${msgLabels.code}: ${payload.error_code}\n\n${payload.description}`;
 			try {
 				await fetch('/api/errors.php?action=propose', {
 					method: 'POST',
 					headers: { 'Content-Type': 'application/json' },
 					body: JSON.stringify(payload),
 				});
-				if (webhook) {
-					const now = new Date().toISOString();
-					const body = new URLSearchParams({
-						name: 'Proposition catalogue erreurs',
-						email: payload.email || 'contact@robot-educatif.info',
-						message,
-						objet: 'Proposition produit / code erreur — catalogue',
-						page: payload.page_url,
-						source: 'robot-educatif.info',
-						rgpd: 'true',
-						privacy_policy_accepted: 'true',
-						privacy_policy_accepted_at: now,
-						submitted_at: now,
-						lang,
-					}).toString();
-					await fetch(webhook, {
-						method: 'POST',
-						mode: 'no-cors',
-						headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-						body,
-					});
-				}
 				proposeStatus.textContent = root.getAttribute('data-propose-ok') || '';
 				proposeForm.reset();
 			} catch {
