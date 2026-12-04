@@ -128,3 +128,20 @@ Backup elettrico: [UPS e stazione](/it/domotica/backup-elettrico-home-assistant/
 *Affiliazione Amazon.it tag roboteducat0f-21.*
 
 [Tutte le guide](/it/domotica/)
+## FAQ
+
+### Come scaricare Home Assistant OS per Raspberry Pi 5?
+
+Con **Raspberry Pi Imager**: scegliete Raspberry Pi 5, poi *Other specific-purpose OS → Home Assistants and home automation → Home Assistant*, e scrivete l'immagine sulla scheda microSD o sull'SSD NVMe. Il passo 1 della guida descrive la procedura.
+
+### Meglio microSD o SSD NVMe per Home Assistant su Raspberry Pi 5?
+
+Funzionano entrambi. La microSD è la soluzione più semplice per iniziare. L'avvio diretto da SSD NVMe è più rapido ed evita l'usura di una scheda SD, che dopo mesi di scritture può corrompersi (vedi la tabella Troubleshooting).
+
+### homeassistant.local non si apre, cosa fare?
+
+Provate l'indirizzo IP del Raspberry Pi, visibile nell'interfaccia del router. Controllate anche che il Pi e il computer siano sulla stessa rete e che il cavo Ethernet sia collegato.
+
+### Il dongle Zigbee non viene rilevato da ZHA, perché?
+
+Provate un'altra porta USB, cambiate cavo e riavviate il Pi. Poi verificate in *Impostazioni → Sistema → Hardware* che compaia la porta seriale del dongle.

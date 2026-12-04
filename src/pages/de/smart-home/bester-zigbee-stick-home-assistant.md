@@ -82,3 +82,20 @@ Hardware von SONOFF und Home Assistant wird über offizielle Händler und große
 Sie suchen eine Zentrale? Siehe [Home Assistant Green vs Raspberry Pi 5](/de/smart-home/home-assistant-green-vs-raspberry-pi-5/).
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)
+## FAQ
+
+### Welcher ist der beste Zigbee-Stick für Home Assistant?
+
+Für die meisten Nutzer der **SONOFF ZBDongle-E** (EFR32MG21, externe Antenne, gut dokumentiert). Wer den offiziellen Support von Nabu Casa und Thread möchte, nimmt den **Home Assistant Connect ZBT-2**. Für kleine Wohnungen und das kleinste Budget reicht der **SONOFF Dongle Lite MG21**.
+
+### Welche Alternative gibt es zum Home Assistant Connect ZBT-2?
+
+Der **SONOFF ZBDongle-E** mit demselben Chiphersteller (Silicon Labs) und externer Antenne. Er läuft mit ZHA und Zigbee2MQTT, ist aber nicht standardmäßig für Thread ausgelegt. Die Unterschiede stehen in der Vergleichstabelle oben.
+
+### Brauche ich ZHA oder Zigbee2MQTT?
+
+**ZHA** ist in Home Assistant eingebaut und der einfachste Weg für Einsteiger. **Zigbee2MQTT** unterstützt eine sehr große Geräteliste, braucht aber ein MQTT-Broker-Add-on. Alle vier Sticks dieser Seite funktionieren mit beiden.
+
+### Wie verbinde ich den Zigbee-Stick richtig?
+
+Mit einem **USB-Verlängerungskabel** von etwa 1 m, weg vom Computer und von USB-3-Anschlüssen, die 2,4 GHz stören. Zigbee- und WLAN-Kanäle trennen und früh netzbetriebene Zigbee-Geräte ergänzen, die als Repeater arbeiten.
