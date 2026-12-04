@@ -11,8 +11,8 @@ export const AMAZON_AFFILIATE_TAG = 'manuso06-21';
 export const GA_MEASUREMENT_ID = 'G-PST9T1NFNX';
 
 /**
- * Webhook formulaire contact (POST `application/x-www-form-urlencoded`).
- * Développement local : défaut ci-dessous. Production : définir `PUBLIC_CONTACT_FORM_WEBHOOK_URL` (build / hébergeur).
+ * Webhook formulaire contact, réservé au relais serveur (`public/api/contact.php` et `errors.php`).
+ * Ne pas l’importer dans les pages : l’URL ne doit plus apparaître dans le HTML ou le JS public.
  */
 const DEFAULT_CONTACT_FORM_WEBHOOK_URL =
 	'https://webhooky.builders/webhook/form/0b40160efaa3d0a7b357-6d27-4652-95f5-3aa3e74da565';
