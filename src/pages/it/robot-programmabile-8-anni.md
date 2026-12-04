@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/ItPost.astro
 title: "Robot programmabile a 8 anni: blocchi e sensori"
-description: "A 8 anni, spesso in terza elementare: dai percorsi a frecce ai blocchi tipo Scratch, un sensore e un montaggio in una sera. mBot, Codey Rocky o ELEGOO Penguin Bot: criteri, budget, configurazione e verifiche."
+description: "A 8 anni, spesso in terza elementare: dai percorsi a frecce ai blocchi tipo Scratch, un sensore e un montaggio in una sera, con mBot, Codey Rocky o ELEGOO."
 updated: "31 ottobre 2026"
 faqSchema:
   - question: "Quale robot programmabile scegliere per un bambino di 8 anni?"
@@ -74,7 +74,7 @@ Se il Bluetooth non si collega mai, è un problema di configurazione, non un seg
 
 Le guide dei [6](/it/robot-programmabile-6-anni/) e dei [7 anni](/it/robot-programmabile-7-anni/) sono il passo indietro se i blocchi si rivelano prematuri. Quando il bambino vuole codice testuale, dati o una telecamera, la [guida dei 10 anni](/it/robot-programmabile-10-anni/) tratta l'mBot2. La [panoramica dei robot programmabili per bambini](/it/miglior-robot-programmabile-per-bambini/) mette tutte le età una accanto all'altra, e [Scratch a scuola e a casa](/it/scratch-scuola-casa-inizio/) aiuta se la classe usa già Scratch.
 
-## Domande dei genitori
+## FAQ
 
 ### Scratch e mBlock sono la stessa cosa?
 
@@ -87,3 +87,11 @@ No. mBlock 5 gira anche su macOS e sui tablet. Controllate i requisiti di sistem
 ### Conviene comprare subito l'mBot2?
 
 Solo se il bambino usa già Scratch con disinvoltura e sapete che passerà a Python entro uno o due anni. Altrimenti l'mBot offre gli stessi primi due anni di progetti a un prezzo più basso, e [mBot vs mBot2](/it/mbot-vs-mbot2/) spiega per cosa paghereste la differenza.
+
+### Serve già un sensore a 8 anni?
+
+Sì, uno basta: ultrasuoni o linea. È il primo contatto con una misura e una condizione. Il resto degli accessori può aspettare che i primi programmi funzionino.
+
+### Quanto tempo serve per il primo progetto?
+
+Un montaggio e un programma corto stanno in una sera, se l’adulto ha già installato mBlock. Meglio una sessione breve e riuscita che un kit aperto tutto in una volta.

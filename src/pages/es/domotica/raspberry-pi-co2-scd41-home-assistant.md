@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/EsPost.astro
-title: "Sensor CO2 SCD41 en Raspberry Pi + Home Assistant: tutorial con código"
-description: "Medir CO2, temperatura y humedad con SCD40/SCD41 en Raspberry Pi 4 o 5, publicación MQTT y descubrimiento en Home Assistant. Python y systemd."
+title: "Sensor CO2 SCD41 en Raspberry Pi y Home Assistant"
+description: "Medir CO2, temperatura y humedad con un SCD40 o SCD41 en Raspberry Pi 4 o 5, publicación MQTT y descubrimiento en Home Assistant, con Python y systemd."
 updated: "24 de octubre de 2026"
 ---
 
@@ -88,5 +88,27 @@ Sensor derivado sobre CO2 (subida rápida en 10 min) avisa antes que un umbral f
 Alimentación 3,3 V en Pi; esperar `data_ready`; no pegar el sensor al Pi ni a ventana; funcionamiento continuo para autocalibración.
 
 Más: [instalar Home Assistant](/es/domotica/instalar-home-assistant-raspberry-pi-5/), [estación meteo BME280](/es/domotica/raspberry-pi-estacion-meteo-bme280/).
+
+## FAQ
+
+### ¿SCD40 o SCD41?
+
+Los dos miden CO2, temperatura y humedad por I2C. El SCD41 es la referencia más reciente; el SCD40 sigue siendo válido si ya lo tienes. El cableado y el script son casi iguales.
+
+### ¿Por qué MQTT y no un cable directo a Home Assistant?
+
+MQTT permite que el script Python en la Pi publique los valores y que HA los descubra, aunque HA no esté en la misma tarjeta. Un servicio systemd mantiene el programa en marcha.
+
+### ¿Dónde colocar el sensor?
+
+No lo pegues a la Pi ni a una ventana. Una estantería en la zona de respiración da una medida más útil que un rincón al lado de la fuente de calor de la placa.
+
+### ¿Hay que dejarlo encendido todo el rato?
+
+Sí, sobre todo para la autocalibración. Un sensor que se apaga a menudo deriva. Espera también a `data_ready` antes de fiarte de la primera cifra.
+
+### ¿Qué umbral tiene sentido en casa?
+
+Muchas guías avisan hacia 1000 ppm para ventilar. En una habitación pequeña, una subida rápida en diez minutos puede avisar antes que un umbral fijo.
 
 [Todas las guías](/es/domotica/)

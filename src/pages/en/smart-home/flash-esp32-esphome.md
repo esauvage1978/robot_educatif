@@ -1,8 +1,19 @@
 ---
 layout: ../../../layouts/EnPost.astro
-title: Flash an ESP32 with ESPHome (USB, boot)
-description: "First ESP32-C6 flash with ESPHome: USB cable, CP210x/CH340 drivers, ESPHome Web, boot mode and fixes."
+title: "Flash an ESP32 with ESPHome: USB, boot and fixes"
+description: "First ESP32-C6 flash with ESPHome: a proper USB data cable, CP210x or CH340 drivers, ESPHome Web, boot mode, and the usual fixes when the port stays silent."
 updated: "30 October 2026"
+faqSchema:
+  - question: "The serial port does not appear. What now?"
+    answer: "Use a data USB cable, not a charge-only lead, and install the CP210x or CH340 driver that matches the board. Close other programs that may hold the port, then try a different cable or USB socket."
+  - question: "Do I need to hold the boot button?"
+    answer: "Often on the first flash, yes: hold BOOT, tap RESET, then start the flash in ESPHome Web. Later updates can go over the air once the device is on Wi-Fi."
+  - question: "Why will it not join Wi-Fi?"
+    answer: "ESP32 boards use 2.4 GHz, not a 5 GHz-only network. Check the SSID and password in secrets.yaml, and avoid a guest network with client isolation."
+  - question: "Can I flash from the browser?"
+    answer: "Yes, with ESPHome Web in a Chromium-based browser that can access the serial port. The Home Assistant ESPHome add-on is the alternative if you prefer to compile on your server."
+  - question: "Which board should I pick for a first sensor?"
+    answer: "A clearly labelled DevKit (ESP32 or ESP32-C6) is easier than a tiny board with hidden buttons. The temperature sensor guide is a good first project after a successful flash."
 ---
 **Flashing** an ESP32 board means writing its program into its memory for the first time. This first write must go through a USB cable, because a brand-new board knows neither your Wi-Fi network nor ESPHome, the software that prepares that program from a configuration file called YAML (a plain text that describes what the board must do). After that, every update goes over the network without a cable, which is called an [OTA update](/en/smart-home/esphome-ota-updates/). This tutorial walks you step by step through that first flash with an ESP32-C6 DevKitC-1, a small electronic board with Wi-Fi, from a Windows, macOS or Linux computer.
 
@@ -55,6 +66,28 @@ In ESPHome Web, open **Logs** after installing: the startup lines should show th
 | Write interrupted | Unreliable cable or USB hub | Plug straight into the computer |
 | Board reboots in a loop | Invalid config or reserved pin | Read the logs; see [GPIO wiring basics](/en/smart-home/esp32-wiring-gpio-basics/) |
 | No Wi-Fi connection | 5 GHz-only network or wrong password | Use 2.4 GHz, check `secrets.yaml` |
+
+## FAQ
+
+### The serial port does not appear. What now?
+
+Use a data USB cable, not a charge-only lead, and install the CP210x or CH340 driver that matches the board. Close other programs that may hold the port, then try a different cable or USB socket.
+
+### Do I need to hold the boot button?
+
+Often on the first flash, yes: hold BOOT, tap RESET, then start the flash in ESPHome Web. Later updates can go over the air once the device is on Wi-Fi.
+
+### Why will it not join Wi-Fi?
+
+ESP32 boards use 2.4 GHz, not a 5 GHz-only network. Check the SSID and password in `secrets.yaml`, and avoid a guest network with client isolation.
+
+### Can I flash from the browser?
+
+Yes, with [ESPHome Web](https://web.esphome.io/) in a Chromium-based browser that can access the serial port. The Home Assistant ESPHome add-on is the alternative if you prefer to compile on your server.
+
+### Which board should I pick for a first sensor?
+
+A clearly labelled DevKit (ESP32 or ESP32-C6) is easier than a tiny board with hidden buttons. The [temperature sensor guide](/en/smart-home/esp32-esphome-temperature-sensor/) is a good first project after a successful flash.
 
 ## What next?
 

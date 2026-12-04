@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/EnPost.astro
 title: "Door reed sensor on Raspberry Pi with phone notifications"
-description: "Wire a magnetic door contact to GPIO, push alerts via ntfy and optional Home Assistant MQTT discovery—full Python script and systemd unit."
+description: "Wire a magnetic door contact to a Raspberry Pi GPIO pin, then push phone alerts via ntfy and optional Home Assistant MQTT discovery, with a systemd unit."
 updated: "2 November 2026"
 shareTitle: "Raspberry Pi door reed sensor + ntfy"
 shareDescription: "gpiozero on Pi 4/5, free push alerts, optional MQTT discovery in Home Assistant."
@@ -229,5 +229,27 @@ Run the script **without** `NTFY_URL` if you only want this HA automation.
 Sources: [gpiozero Button](https://gpiozero.readthedocs.io/en/stable/api_input.html#button) · [ntfy publish](https://docs.ntfy.sh/publish/) · [HA MQTT binary sensor](https://www.home-assistant.io/integrations/binary_sensor.mqtt/).
 
 Also: [garage door ESP32](/en/smart-home/garage-door-smartphone-esp32-esphome/) · [PIR motion](/en/smart-home/raspberry-pi-pir-motion-lighting/).
+
+## FAQ
+
+### Which GPIO pin should I use?
+
+Any free input pin works; the article uses a gpiozero `Button` on a chosen BCM pin, with the other side of the reed switch to ground. Double-check the pinout of your Pi 4 or Pi 5 before you wire it.
+
+### Why ntfy for the phone alert?
+
+It is simple: a `curl` or an HTTP publish from the Pi reaches the phone app, with no extra account on a home-automation cloud. You can still add Home Assistant later via MQTT discovery.
+
+### Does this work if Home Assistant is down?
+
+Yes, if the Pi script and ntfy still run. The MQTT part is optional; the door contact and the notification do not depend on HA being up.
+
+### How do I avoid a flood of notifications?
+
+Add a short debounce (around 0.3 s) and, if needed, a cooldown so a bouncing magnet does not send ten messages. Test the contact by hand before you leave it overnight.
+
+### Can I use this on a garage door?
+
+Yes for the “open / closed” state, as long as the reed switch is mounted reliably. For a motorised door, a dry-contact relay is a different project: see the [ESP32 garage door guide](/en/smart-home/garage-door-smartphone-esp32-esphome/).
 
 [All smart-home guides](/en/smart-home/)

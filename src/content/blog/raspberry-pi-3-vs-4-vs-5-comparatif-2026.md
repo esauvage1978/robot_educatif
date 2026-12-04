@@ -1,5 +1,5 @@
 ---
-title: "Raspberry Pi 3 vs 4 vs 5 : lequel acheter en 2026 ? Comparatif et tableau"
+title: "Raspberry Pi 3 vs 4 vs 5 : quel modèle acheter en 2026"
 description: "Raspberry Pi 3, 4 ou 5 : tableau comparatif (processeur, RAM jusqu'à 16 Go, USB 3, PCIe, alimentation), quel modèle pour quel projet et lequel acheter en 2026."
 pubDate: "2026-03-30"
 updatedDate: "2026-10-13"
@@ -203,3 +203,25 @@ Les prix des Raspberry Pi **bougent souvent** (ruptures, marges revendeur, TVA, 
 ---
 
 **En bref** : **Pi 3** = **référence historique** utile mais **serrée** ; **Pi 4** = un bon compromis réseau et USB pour beaucoup de projets ; **Pi 5** = **plafond performance et RAM**, au prix de la **complexité thermique** et du **coût**.
+
+## FAQ
+
+### Faut-il encore acheter un Raspberry Pi 3 en 2026 ?
+
+Seulement si vous en avez déjà un, ou pour un usage très léger. Pour un achat neuf, le Pi 4 ou le Pi 5 restent plus raisonnables, surtout dès qu’il y a de l’USB 3 ou plusieurs programmes.
+
+### Pi 4 ou Pi 5 pour un premier projet ?
+
+Le Pi 4 reste un bon compromis réseau et USB. Le Pi 5 gagne en puissance et en RAM, mais demande l’alimentation 27 W, un peu plus d’attention à la chaleur, et un budget plus élevé.
+
+### Quelle alimentation pour le Pi 5 ?
+
+L’alimentation officielle 27 W, ou un chargeur USB-C de qualité qui fournit vraiment 5 V et 5 A. Une alim de Pi 4 peut démarrer la carte, puis montrer ses limites dès qu’un port USB tire du courant.
+
+### 4 Go ou 8 Go de RAM ?
+
+4 Go suffisent pour un premier robot ou un serveur léger. 8 Go (ou plus sur le Pi 5) deviennent utiles dès qu’une caméra ou plusieurs services tournent en même temps.
+
+### Le Pi 5 remplace-t-il un ordinateur ?
+
+Pour le web, le code et un peu de bureautique, oui, avec écran, clavier et une carte microSD correcte. Pour un jeu récent ou un montage vidéo lourd, non.

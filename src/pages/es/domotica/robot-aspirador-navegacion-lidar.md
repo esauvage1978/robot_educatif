@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/EsPost.astro
 title: "Robot aspirador LiDAR vs cámara: qué cambia (2026)"
-description: "LiDAR, cámara vSLAM, giroscopio o aleatorio: tabla comparativa, mapas, habitaciones y Home Assistant. Evitación de obstáculos explicada."
+description: "LiDAR, cámara vSLAM, giroscopio o recorrido aleatorio: tabla comparativa, mapas por habitaciones e integración en Home Assistant. Qué cambia de verdad en 2026."
 updated: "17 de noviembre de 2026"
 shareTitle: "Navegación LiDAR en robots aspiradores"
 shareDescription: "Compara LiDAR, cámara, giroscopio y aleatorio: mapa, limpieza por habitación y domótica."
@@ -107,6 +107,14 @@ LiDAR sigue siendo más estable de noche; la cámara puede bastar si todas las e
 ### ¿Puedo integrarlo sin nube?
 
 Depende del modelo; consulte nuestra tabla [Home Assistant](/es/domotica/robot-aspirador-home-assistant/) y el [test Homey Pro mini](/es/domotica/test-homey-pro-mini-unboxing-instalacion/) si combina aspirador con otras radios.
+
+### ¿El LiDAR evita mejor los obstáculos?
+
+Ayuda a mapear y a no perderse, pero la evitación fina de cables o calcetines depende de otros sensores (cámaras, ToF). Mire la ficha del modelo, no solo la palabra LiDAR.
+
+### ¿Sirve un robot solo con giroscopio?
+
+En un estudio despejado, a veces. En un piso con varias habitaciones, LiDAR o una cámara vSLAM dan un mapa mucho más útil para programar zonas y horarios.
 
 Búsqueda orientativa en Amazon.es: <a href="/go/az-es-2035357ee8/" rel="sponsored nofollow noopener">robots aspirador LiDAR</a> (verifique modelo y precio del día).
 

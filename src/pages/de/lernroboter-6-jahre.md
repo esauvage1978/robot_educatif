@@ -43,7 +43,7 @@ Kein Coding, kein Bildschirm: Botley. Tablet ja, ein Roboter für mehrere Jahre:
 
 Vorher: [5 Jahre](/de/lernroboter-5-jahre/). Danach: [7 Jahre](/de/lernroboter-7-jahre/). Software: [mBlock 5 unter Windows](/de/mblock-5-installieren-windows/). [Übersicht](/de/bester-programmierbarer-roboter-fuer-kinder/).
 
-## Fragen
+## FAQ
 
 ### Braucht ein Sechsjähriger ein Tablet?
 
@@ -52,3 +52,15 @@ Nein. Botley und die Maus arbeiten mit Tasten. Ein Tablet braucht nur Codey Rock
 ### Hält das bis nächstes Jahr?
 
 Ein Pfeil-Roboter trägt meist noch ein bis zwei Jahre neue Wege. Ein Block-Roboter wie Codey Rocky länger, wenn der Bildschirm in Ordnung ist.
+
+### Welche Art von Roboter zur Einschulung?
+
+Pfeile oder eine Labyrinth-Maus, wenn das Kind noch nicht liest. Blöcke (Codey Rocky, mBot) sobald ein kurzer Bildschirm und ein Erwachsener dabei sind.
+
+### Braucht man gleich Zubehör und Erweiterungen?
+
+Nein. Erst die Grundwege beherrschen. Zusatzpacks lohnen sich, wenn das Kind oft spielt und die Standardstrecken langweilig werden.
+
+### Kann das Kind allein üben?
+
+Kurze, beaufsichtigte Einheiten reichen. Mit 6 Jahren braucht es oft noch die Hand eines Erwachsenen, dann wiederholt es die Strecke allein.

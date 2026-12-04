@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/DePost.astro
-title: "Home Assistant auf Raspberry Pi 5 installieren: Anleitung 2026 (DE)"
-description: "Home Assistant OS auf Raspberry Pi 5: Imager, NVMe-Boot, Netzwerk, Backups, HACS, ZHA mit Zigbee-Stick und sicherer Fernzugriff — Zeitzone Europe/Berlin, 230 V Schuko-Umfeld."
+title: "Home Assistant auf Raspberry Pi 5: Installation 2026"
+description: "Home Assistant OS auf dem Raspberry Pi 5: Imager, NVMe-Boot, Netzwerk, Backups, HACS, ZHA mit Zigbee-Stick und sicherer Fernzugriff, Schritt für Schritt."
 updated: "24. Oktober 2026"
 ---
 
@@ -144,5 +144,27 @@ Kein ungeschütztes Port-Forwarding auf Port 8123.
 - [Notstrom / USV](/de/smart-home/home-assistant-notstrom-usv/)
 
 Erste WLAN-Geräte ohne Tüfteln: die [Shelly Plug S Gen3 (EU/Schuko)](https://www.shelly.com/de/products/shelly-plug-s-gen3).
+
+## FAQ
+
+### Reicht eine microSD-Karte, oder braucht man NVMe?
+
+Eine gute microSD reicht zum Start. NVMe ist schneller und haltbarer, sobald das System dauerhaft läuft und viele Integrationen dazukommen. Der Pi 5 braucht dafür den passenden Adapter.
+
+### Welche Stromversorgung?
+
+Die offizielle 27-W-USB-C-Versorgung, oder ein hochwertiges Netzteil, das wirklich 5 V und 5 A liefert. Eine ältere Pi-4-Versorgung startet die Karte oft, wird aber knapp, sobald USB-Geräte Strom ziehen.
+
+### Wann den Zigbee-Stick anschließen?
+
+Erst wenn Home Assistant OS läuft und das Onboarding fertig ist. Dann ZHA oder Zigbee2MQTT einrichten und den Stick an einen kurzen USB-Verlängerungskabel setzen, nicht direkt hinter dem Gehäuse.
+
+### Braucht man HACS sofort?
+
+Nein. Installieren Sie HACS, wenn eine Integration oder eine Karte fehlt, die nicht im Kern steckt. Vorher ein Backup machen, und nur bekannte Repositories nutzen.
+
+### Wie greift man sicher von unterwegs zu?
+
+Nicht die Instanz einfach ins offene Internet legen. Nutzen Sie einen sicheren Fernzugriff (VPN oder die offizielle Cloud, wenn Sie sie akzeptieren) und halten Sie Backups bereit.
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)
