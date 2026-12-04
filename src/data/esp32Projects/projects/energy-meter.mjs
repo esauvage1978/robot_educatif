@@ -116,11 +116,11 @@ export const project = {
 	yaml,
 	locales: {
 		fr: {
-			title: `Compteur Linky ESP32 ESPHome (LED/TIC)`,
+			title: `Compteur Linky ESP32 et ESPHome : LED, TIC, Home Assistant`,
 			description:
 				
 				
-				`Suivez puissance et énergie Linky dans Home Assistant : capteur optique ou TIC, ESP32-C6, YAML et précautions. Matériel, schéma GPIO, YAML ESPHome et Home`,
+				`Suivez la puissance et l’énergie du Linky dans Home Assistant : capteur optique ou TIC, ESP32-C6, YAML ESPHome et précautions de câblage, sans toucher au 230 V.`,
 			h1: 'Compteur Linky (impulsions LED et TIC)',
 			objective:
 				'Vous allez suivre la consommation électrique de votre maison dans Home Assistant, le logiciel qui réunit vos appareils connectés, sans jamais toucher au courant 230 V. Le Linky, le compteur communicant des foyers français, clignote à chaque fraction de kilowattheure consommée ; un capteur optique posé devant cette petite LED d’impulsions envoie ces éclairs à un ESP32, une petite carte électronique équipée du Wi-Fi. La carte en déduit la puissance instantanée en watts (W) et l’énergie cumulée en kilowattheures (kWh), directement utilisables dans le tableau de bord Énergie.',
@@ -177,6 +177,8 @@ export const project = {
 				{ question: 'LED d’impulsions ou TIC : quelle méthode choisir ?', answer: 'La LED est la plus simple et la plus sûre pour obtenir puissance et énergie. La TIC donne plus d’informations (index par tarif, abonnement), mais impose une interface isolée adaptée et un composant de décodage ESPHome à vérifier.' },
 				{ question: 'Puis-je faire la même chose avec un compteur d’eau ou de gaz ?', answer: 'Oui si le compteur fournit des impulsions (contact sec ou capteur optique) : le même principe pulse_meter s’applique en changeant l’unité et le facteur.' },
 				{ question: 'Les valeurs sont-elles exactes ?', answer: 'Elles reflètent les impulsions du compteur : l’énergie cumulée est fiable si aucune impulsion n’est perdue ; la puissance est une moyenne sur l’intervalle entre deux impulsions.' },
+				{ question: 'Faut-il un électricien pour le capteur optique ?', answer: 'Non. Le capteur se pose devant la LED, sans contact avec le compteur ni le 230 V. N’ouvrez jamais le capot plombé. Pour la TIC, utilisez seulement une interface isolée prête à l’emploi, ou faites appel à un professionnel.' },
+				{ question: 'Pourquoi un ESP32-C6 plutôt qu’un ESP32 classique ?', answer: 'Le C6 gère bien le Wi-Fi 2,4 GHz et convient à ce projet. Un ESP32 ou un ESP32-S3 classique marche aussi avec le même principe pulse_meter, à condition d’adapter la broche GPIO dans le YAML.' },
 			],
 		},
 		en: {

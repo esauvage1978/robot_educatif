@@ -90,7 +90,7 @@ Sur un **gros projet**, une montée de version majeure peut **changer des API** 
 - **[pip user guide](https://pip.pypa.io/en/stable/user_guide/)** : options utiles (`install`, `freeze`, contraintes).
 - **[The Python Package Index (PyPI)](https://pypi.org/)** : recherche de paquets et métadonnées officielles.
 
-## Questions fréquentes
+## FAQ
 
 **Pourquoi `venv` plutôt que `pip install --user` ?**  
 `--user` installe dans un dossier utilisateur **partagé** par tous vos scripts. Un **venv** isole **un projet** sans mélanger les versions.
@@ -100,6 +100,12 @@ Non : ajoutez `.venv/` au **`.gitignore`** et versionnez **`requirements.txt`**.
 
 **`pip` dit « externally managed environment » (Linux) ?**  
 Certaines distributions bloquent `pip` global. Créez un **venv** (recommandé) ou utilisez le paquet système (`apt install python3-xxx`).
+
+**Comment activer le venv sous Windows ?**  
+Dans PowerShell : `python -m venv .venv` puis `.\.venv\Scripts\Activate.ps1`. Si l’exécution de scripts est bloquée, autorisez-la pour la session ou utilisez `cmd` avec `.venv\Scripts\activate.bat`.
+
+**À quoi sert `requirements.txt` ?**  
+Il fige les paquets et leurs versions pour recréer le même environnement ailleurs. Après `pip install`, lancez `pip freeze > requirements.txt` et gardez ce fichier dans Git.
 
 ## Exercices (20)
 

@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/EsPost.astro
-title: "¿Qué robot educativo elegir en 2026?"
-description: "Guía de compra 2026: familias de robots, tabla edad×presupuesto, Scratch o Python. Criterios, Amazon.es y resolución de problemas (octubre 2026)."
+title: "¿Qué robot educativo elegir en 2026? Guía por edad"
+description: "Guía de compra 2026: familias de robots educativos, tabla edad y presupuesto, Scratch o Python. Criterios, Amazon.es y resolución de problemas habituales."
 updated: "31 de octubre de 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
@@ -155,7 +155,7 @@ Cruza la sección 1 y la tabla: un **niño de 8 años** con adulto disponible pa
 - Opinión enfocada: [¿merece la pena el mBot?](/es/mbot-opinion-vale-la-pena/)
 - Profundizaciones de presupuesto: [200–500 €](/es/robot-educativo-200-500-euros/), [500–1000 €](/quel-robot-educatif-entre-500-et-1000-euros-guide-2026/) (guía detallada solo en francés), [más de 1000 €](/quel-robot-educatif-plus-de-1000-euros-guide-expert-2026/) (francés), [alrededor de 200 €](/quel-robot-educatif-autour-de-200-euros-guide-2026/) (francés)
 
-## Preguntas frecuentes
+## FAQ
 
 ### ¿Qué robot para principiantes?
 
@@ -172,6 +172,10 @@ Cruza la sección 1 y la tabla: un **niño de 8 años** con adulto disponible pa
 ### ¿LEGO o Makeblock?
 
 [mBot vs LEGO](/es/mbot-vs-lego-robot/).
+
+### ¿Qué presupuesto tiene sentido en 2026?
+
+Empieza por el perfil de edad y el uso real, no por el precio más alto. Un mBot o un robot de botones usado a menudo vale más que un kit caro que se queda en la caja.
 
 ## Enlaces Amazon (búsqueda afiliada)
 

@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/EnPost.astro
-title: "ESP32 + ESPHome room sensor for Home Assistant"
-description: "Build a room temperature and humidity sensor with ESP32, DHT22 or BME280 and ESPHome—wiring sketch, minimal YAML, and links to full ESPHome docs."
+title: "ESP32 + ESPHome: room temperature sensor for Home Assistant"
+description: "Build a room temperature and humidity sensor with ESP32, DHT22 or BME280 and ESPHome: wiring sketch, a minimal YAML file, and links to the official docs."
 updated: "2 November 2026"
 ---
 
@@ -96,5 +96,27 @@ Example: turn on radiator plug when below 19 °C between 06:00–22:00—same pa
 - **Readings high:** sensor too close to the ESP32—extend with 20–30 cm wires; optional `offset` filter in YAML.
 
 Prefer no soldering and battery life? Use [Zigbee temperature sensors](/en/smart-home/zigbee-temperature-sensor/) instead.
+
+## FAQ
+
+### DHT22 or BME280 for a first sensor?
+
+The DHT22 is cheaper and fine for a room. The BME280 is more stable and also reports pressure. Wiring changes, but the ESPHome idea stays the same.
+
+### Why are the readings too high?
+
+The sensor often sits too close to the ESP32, which warms up. Use 20–30 cm wires and, if needed, an `offset` filter in YAML.
+
+### The DHT22 shows NaN. What now?
+
+Check the wiring, the GPIO pin in the YAML, and set `update_interval` to at least 2 seconds. A loose jumper is a common cause.
+
+### Can I skip soldering?
+
+Yes, with a breadboard and Dupont wires for a first test. For a permanent node, soldered joints or a JST connector last longer. Battery Zigbee sensors remain an alternative.
+
+### Does this work on Wi-Fi 5 GHz?
+
+No. ESP32 boards join 2.4 GHz networks. Guest isolation or a charge-only USB cable also prevent flashing or Wi-Fi.
 
 More DIY paths: [ESP32 smart home project ideas](/en/smart-home/esp32-smart-home-project-ideas/) · [Getting started with smart home](/en/smart-home/getting-started/) · [All smart-home guides](/en/smart-home/)

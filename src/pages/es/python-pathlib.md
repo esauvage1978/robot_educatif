@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/EsPost.astro
 title: "Python pathlib: rutas y archivos (Path, UTF-8, glob)"
-description: "Tutorial pathlib: Path, rutas portables, UTF-8, glob. 20 ejercicios. Funciona con simples archivos Python — no necesitas robot."
+description: "Tutorial pathlib en Python: objeto Path, rutas portables, archivos UTF-8 y patrones glob. Veinte ejercicios, sin robot, solo con archivos en el ordenador."
 updated: "31 de octubre de 2026"
 ---
 
@@ -304,5 +304,27 @@ Crea una carpeta `sensor_logs/`, escribe tres archivos `.txt` con `Path.write_te
 Libros de ejercicios (enlaces de afiliado):
 
 - Python pathlib / archivos
+
+## FAQ
+
+### ¿Por qué pathlib y no `os.path`?
+
+`Path` une la ruta y las operaciones en un solo objeto: existe, lee, escribe, recorre. El código es más claro y se porta mejor entre Windows y Linux.
+
+### ¿Cómo abro un archivo en UTF-8?
+
+`Path("datos.txt").read_text(encoding="utf-8")` y `write_text(..., encoding="utf-8")`. Indica siempre la codificación para evitar sorpresas.
+
+### ¿Qué hace `glob`?
+
+Lista archivos que coinciden con un patrón, por ejemplo `Path("logs").glob("*.txt")`. Es la forma habitual de recorrer una carpeta de sensores o copias.
+
+### ¿Hace falta un robot para esta lección?
+
+No. Basta un intérprete Python y unos archivos de texto. El mismo código servirá luego para logs de un robot o de un ESP32.
+
+### ¿Qué viene después?
+
+Las [clases y la POO](/python-inter-poo-classes/), para estructurar datos y comportamiento cuando los archivos ya no bastan.
 
 *Autor: Emmanuel Sauvage · actualizado el 31 de octubre de 2026.*

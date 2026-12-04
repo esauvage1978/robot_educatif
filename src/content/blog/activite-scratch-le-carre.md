@@ -1,6 +1,6 @@
 ---
-title: "Activité facile avec scratch : le carré"
-description: "Aujourd’hui je vous propose votre première activité pour découvrir scratch. Le but sera de déplacer le lutin autour d’un carré"
+title: "Activité Scratch : dessiner un carré, première leçon"
+description: "Première activité Scratch : faire le tour d’un carré avec le lutin (avancer et tourner de 90°). Idéal pour découvrir les blocs de mouvement en 2026."
 pubDate: "2020-04-10"
 heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
 updatedDate: "2026-12-03"
@@ -115,7 +115,7 @@ Changez la longueur du côté, par exemple 100 ou 150 pas. Pour un triangle équ
 
 La suite sur un robot est le [premier programme mBot](/mon-premier-programme-mbot/). Pour choisir entre les deux logiciels, lisez [mBlock ou Scratch](/mblock-vs-scratch-lequel-choisir/).
 
-## Questions fréquentes
+## FAQ
 
 ### Pourquoi mon lutin ne dessine-t-il pas de carré ?
 
@@ -132,3 +132,7 @@ Oui. Scratch s'utilise en ligne sur scratch.mit.edu ou avec l'éditeur hors lign
 ### Cette activité fonctionne-t-elle dans mBlock ?
 
 Oui. mBlock reprend les blocs de mouvement de Scratch. On peut ensuite ajouter les blocs du mBot pour faire tracer le carré au robot.
+
+### Faut-il connaître Scratch avant cette activité ?
+
+Non. Dessiner un carré est justement un premier programme : avancer, tourner, puis répéter. On peut l’expliquer en dix minutes, à la maison ou en classe.

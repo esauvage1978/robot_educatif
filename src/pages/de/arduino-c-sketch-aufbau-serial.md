@@ -281,4 +281,26 @@ void loop() {}</code></pre>
 
 ---
 
+## FAQ
+
+### Was ist ein Sketch?
+
+Ein Sketch ist das Arduino-Programm: `setup()` läuft einmal beim Start, `loop()` wiederholt sich danach unendlich. Dazwischen steht Ihre Logik.
+
+### Wozu dient `Serial`?
+
+`Serial.begin(9600)` öffnet die Verbindung zum Rechner. `print` und `println` zeigen Werte zum Debuggen, ohne schon ein Display am Board zu brauchen.
+
+### Warum bleibt `loop()` leer in manchen Übungen?
+
+Weil die Lektion zuerst `setup()` und Serial zeigt. Sobald etwas sich wiederholen soll — blinken, messen, warten — gehört es in `loop()`.
+
+### Welche Baudrate soll ich einstellen?
+
+Dieselbe in `Serial.begin` und im seriellen Monitor, oft 9600. Unterschiedliche Werte liefern nur Zeichensalat.
+
+### Wie geht es nach Lektion 1 weiter?
+
+Mit [Datentypen, Variablen und Konstanten](/de/arduino-c-datentypen-variablen/). Die [Kursübersicht Arduino C](/de/arduino/) zeigt den ganzen Pfad.
+
 Weiter: [Lektion 2: Datentypen, Variablen und Konstanten](/de/arduino-c-datentypen-variablen/) → · [Zur Kursübersicht](/de/arduino/)

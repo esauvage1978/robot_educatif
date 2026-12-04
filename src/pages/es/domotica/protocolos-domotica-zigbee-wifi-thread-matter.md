@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/EsPost.astro
-title: "Zigbee, Wi-Fi, Z-Wave, Thread o Matter: ¿qué protocolo domótico elegir?"
-description: "Protocolos domóticos explicados de forma sencilla: frecuencias, malla, pasarela, consumo y compatibilidad con Home Assistant. Tabla comparativa y consejos para empezar."
+title: "Zigbee, Wi-Fi, Thread o Matter: qué protocolo elegir"
+description: "Protocolos domóticos explicados con calma: frecuencias, malla, pasarela, consumo y compatibilidad con Home Assistant. Tabla comparativa y claves para elegir."
 updated: "24 de octubre de 2026"
 ---
 
@@ -93,5 +93,27 @@ Z-Wave emite en **868,4 MHz** en Europa, lejos del Wi-Fi, con menos interferenci
 - **Quieres montar tus sensores**: [ESP32 con ESPHome](/es/domotica/esp32-esphome-sensor-temperatura/) usa Wi-Fi; algunas placas recientes también Thread (ver [qué placa ESP32 elegir](/es/domotica/que-placa-esp32-domotica/)).
 
 Para el resto del camino (presupuesto, primer equipo, «cerebro» de la casa), mira [Domótica para principiantes](/es/domotica/como-empezar/) y [Home Assistant, Jeedom, Homey o caja comercial](/es/domotica/home-assistant-jeedom-homey-que-sistema/).
+
+## FAQ
+
+### ¿Zigbee o Wi-Fi para empezar?
+
+Wi-Fi es sencillo si ya tienes la red, pero satura el router con muchos aparatos. Zigbee encaja mejor para sensores y bombillas, con un dongle en Home Assistant.
+
+### ¿Hace falta Matter sí o sí?
+
+No. Matter ayuda si quieres el mismo accesorio en Apple, Google y Amazon. Un sistema ya estable en Zigbee o Wi-Fi no obliga a cambiarlo todo.
+
+### ¿Thread es lo mismo que Matter?
+
+No. Thread es la red de malla de baja potencia; Matter es el lenguaje común. Muchos dispositivos Matter usan Thread, pero no todos.
+
+### ¿Z-Wave sigue teniendo sentido?
+
+Sí en casas grandes o con mucho hormigón, si aceptas un dongle Z-Wave y un catálogo más reducido que el de Zigbee.
+
+### ¿Puedo mezclar varios protocolos?
+
+Sí, Home Assistant los reúne. Para el primer mes, elige uno o dos y no cinco: la malla se construye con varios dispositivos del mismo estándar.
 
 [Todas las guías](/es/domotica/)

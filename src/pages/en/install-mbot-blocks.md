@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/EnPost.astro
 title: "Install mBot blocks in mBlock 5 (real screenshots)"
-description: "Add mBot or mBot2 as a device in mBlock 5: real interface captures, orange block palette, model choice and troubleshooting — October 2026."
+description: "Add mBot or mBot2 as a device in mBlock 5: real interface captures, the orange block palette, model choice and troubleshooting, updated October 2026."
 updated: "31 October 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
@@ -124,6 +124,12 @@ Scratch alone does not drive Makeblock hardware. For mBot, use **mBlock** — co
 
 **Do I need a Makeblock account?**  
 Often not to add the device locally; sign-in may be required for cloud projects — not for this step.
+
+**mBot and mBot2: same blocks?**  
+No. mBot2 uses CyberPi and a different palette. Add the exact device that matches the robot on the desk.
+
+**Can I add the blocks in the browser IDE?**  
+Yes, at ide.mblock.cc. Add the mBot device there too; uploading still needs USB or the browser extension.
 
 ## Indicative prices (October 2026)
 

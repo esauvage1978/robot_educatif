@@ -1,6 +1,6 @@
 ---
-title: "Installer les blocs du mBot"
-description: "Ajouter le robot mBot comme appareil dans mBlock 5 pour afficher les blocs orange (moteurs, capteurs, LED). Guide pas à pas."
+title: "Installer les blocs mBot dans mBlock 5 : guide pas à pas"
+description: "Ajouter le robot mBot comme appareil dans mBlock 5 pour afficher les blocs orange : moteurs, capteurs et LED. Guide pas à pas, avec captures d’écran."
 pubDate: "2020-04-08"
 heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
 updatedDate: "2026-10-28"
@@ -75,7 +75,7 @@ Ensuite, vous pouvez enchaîner avec [Mon premier programme mBot](/mon-premier-p
 
 Pour aller plus loin sur le robot, voir aussi la présentation [mBot, mon premier robot éducatif](/mbot-mon-premier-robot-educatif/).
 
-## Questions fréquentes
+## FAQ
 
 ### Où sont les blocs du mBot dans mBlock ?
 
@@ -88,3 +88,11 @@ Non. Le mBot2 utilise une autre carte (CyberPi) et d'autres blocs. Ajoutez le bo
 ### Faut-il connecter le robot pour ajouter les blocs ?
 
 Non. L'ajout de l'appareil dans mBlock suffit pour voir les blocs. La connexion USB ou Bluetooth n'est nécessaire que pour tester ou envoyer le programme au robot.
+
+### Les blocs orange n’apparaissent pas, que vérifier ?
+
+Vérifiez que l’appareil ajouté est bien **mBot** (et non mBot2 ou un autre modèle), puis rouvrez le projet. Sur certains PC, un redémarrage de mBlock 5 affiche la palette.
+
+### Peut-on ajouter les blocs mBot dans le navigateur ?
+
+Oui, sur l’IDE en ligne ide.mblock.cc. Il faut aussi y ajouter l’appareil mBot ; le téléversement se fait ensuite en USB ou via l’extension du navigateur.
