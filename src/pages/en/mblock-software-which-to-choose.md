@@ -1,9 +1,9 @@
 ---
 layout: ../../layouts/GuideMdxPage.astro
 title: "mBlock 5, app or Python: which software for mBot?"
-description: "PC, tablet or browser: which Makeblock software for mBot and mBot2? A clear comparison by computer, admin rights and robot model."
+description: "PC, tablet or browser: which Makeblock software for mBot and mBot2? A clear comparison by computer, admin rights and robot model, for class or home."
 pubDate: "2026-03-30"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-04"
 guide: logiciel-mblock-makeblock-mbot-quel-choisir
 market: us
 lang: en

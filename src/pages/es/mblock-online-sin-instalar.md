@@ -1,8 +1,8 @@
 ---
 layout: ../../layouts/EsPost.astro
 title: "mBlock online (ide.mblock.cc): programar sin instalar"
-description: "Programar mBot online en ide.mblock.cc sin instalar: conexión, mLink, guardar .mblock en local. Guía gratuita 2026 para Chrome y Edge."
-updated: "30 de octubre de 2026"
+description: "Programa un mBot en ide.mblock.cc sin instalar nada: Chrome o Edge, USB o Bluetooth con mLink, y guarda tu archivo .mblock en el ordenador. Guía gratuita 2026."
+updated: "4 de diciembre de 2026"
 ---
 
 Algunos enlaces de esta página son de afiliados. Si compras a través de ellos, podemos recibir una comisión sin coste adicional. Comprueba el precio del día en la ficha de la tienda.
@@ -93,7 +93,7 @@ Los robots educativos Makeblock se programan desde `ide.mblock.cc`. Verifica el 
 - **[Makeblock mBot2 CyberPi (aprox. 10–14 años)](https://www.amazon.es/dp/B0919F9CKS?tag=roboteducat07-21)** — pantalla a color, Wi‑Fi, batería · bloques y Python
 - **[Makeblock Codey Rocky (aprox. 6–12 años)](https://www.amazon.es/dp/B07CGH8NZ7?tag=roboteducat07-21)** — listo para jugar, matriz LED · Scratch y Python
 
-<h2 id="faq">7. FAQ — mBlock online</h2>
+## FAQ
 
 ### ¿Cómo abrir mBlock online gratis?
 
@@ -110,6 +110,11 @@ Usa **Archivo → Guardar en el ordenador** para obtener tu archivo `.mblock` en
 ### ¿Cuándo preferir la versión PC/Mac para descargar?
 
 Cuando trabajas sin conexión o debes actualizar el firmware USB del mBot: sigue [Descargar mBlock 5 gratis](/es/descargar-mblock-5-gratis/).
+
+### ¿Sirven Firefox o Safari para un mBot real?
+
+No para todas las funciones de hardware de Makeblock. Copia `https://ide.mblock.cc/` en **Google Chrome** o **Microsoft Edge**, los navegadores plenamente compatibles con USB y Bluetooth.
+
 
 ## Consejos de aula para ide.mblock.cc
 

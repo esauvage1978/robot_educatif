@@ -2,7 +2,7 @@
 layout: ../../layouts/EsPost.astro
 title: "Tale-Bot Pro de Matatalab: opinión, prueba y edad (5-9 años)"
 description: "Opinión sobre el Tale-Bot Pro de Matatalab, un robot que enseña a programar sin pantalla. Contenido del kit, funcionamiento, edad ideal, límites y alternativas."
-updated: "31 de octubre de 2026"
+updated: "4 de diciembre de 2026"
 faqSchema:
   - question: "¿El Tale-Bot Pro necesita una tableta, un smartphone o una cuenta?"
     answer: "No para jugar: bastan las teclas y las cartas. La aplicación de Matatalab sirve sobre todo para actualizar el software interno del robot."
@@ -109,7 +109,7 @@ El Tale-Bot Pro no es el único robot que permite programar sin pantalla. Aquí 
 
 Elige el Tale-Bot Pro si a tu hijo le gustan las historias y los personajes, Botley si quieres retos más lógicos, y el ratón Code & Go si buscas un regalo de presupuesto reducido para compartir entre hermanos. Cuando tu hijo quiera programar en pantalla con bloques de colores, el [mBot](/es/mbot-mi-primer-robot-educativo/) es una etapa natural, hacia los 8 o 9 años.
 
-## Preguntas frecuentes
+## FAQ
 
 ### ¿El Tale-Bot Pro necesita una tableta, un smartphone o una cuenta?
 
