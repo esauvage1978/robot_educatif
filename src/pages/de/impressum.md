@@ -2,7 +2,7 @@
 layout: ../../layouts/DePost.astro
 title: "Impressum und rechtliche Hinweise"
 description: "Impressum von Robot Éducatif: Herausgeber, Hosting, Affiliate-Links, Datenschutz, Urheberrecht und Haftung. Deutsche Übersetzung der französischen Mentions légales."
-updated: "22. Oktober 2026"
+updated: "4. Dezember 2026"
 ---
 
 Deutsche Übersetzung der [französischen Mentions légales](/mentions-legales/) (Stand der Originalfassung: 30. März 2026). Bei Abweichungen gilt die französische Fassung.
@@ -11,11 +11,15 @@ Deutsche Übersetzung der [französischen Mentions légales](/mentions-legales/)
 
 Die Website ROBOT éducatif (im Folgenden „die Website“) wird herausgegeben von:
 
-**Emmanuel SAUVAGE**, 10 rue des Acacias, 59193 Erquinghem-Lys, Frankreich (Angaben gemäß § 5 DDG).
+**Sauvtek SARL**, SARL mit einem Stammkapital von 1.000 € (Frankreich).
 
-Emmanuel SAUVAGE ist Verantwortlicher im Sinne der Verordnung (EU) 2016/679 (DSGVO) für die in der Datenschutzerklärung beschriebenen Verarbeitungen personenbezogener Daten.
+Sitz: 10 rue des Acacias, 59193 Erquinghem-Lys, Frankreich (Angaben gemäß § 5 DDG).
 
-Website / Kontakt: [emmanuelsauvage.fr](https://emmanuelsauvage.fr/)
+SIRET: 133 473 710 00019 — USt-IdNr.: FR01133473710
+
+Website: [sauvtek.com](https://sauvtek.com) — E-Mail: [contact@sauvtek.com](mailto:contact@sauvtek.com)
+
+Verantwortlich für den Inhalt und Verantwortlicher im Sinne der Verordnung (EU) 2016/679 (DSGVO): **Emmanuel SAUVAGE**.
 
 Die technische Entwicklung und Wartung der Website übernimmt ebenfalls Emmanuel SAUVAGE.
 
