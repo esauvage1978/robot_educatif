@@ -1,6 +1,6 @@
 ---
 title: "Activité mBot : Détecteur d’intrusion"
-description: "Détecteur d'intrusion avec mBot : capteur ultrason surveille un seuil, LED et buzzer alertent. Variables et conditions."
+description: "Activité mBot détecteur d’intrusion : le capteur ultrason du mBot surveille une distance seuil, LED rouges et buzzer alertent. Programme pas à pas et variables."
 pubDate: "2020-04-28"
 heroImage: "../../assets/mbot/mbot-hero.png"
 updatedDate: "2026-03-31"
@@ -287,3 +287,20 @@ Si tu veux progresser, voici une progression “facile” :
 Et si tu veux aller plus loin en programmation, Scratch/mBlock sont une très bonne porte d’entrée : le plus important, c’est de comprendre **variables + conditions + boucles**.
 
 **Pour la classe** : nos [10 projets mBot gratuits](/10-projets-mbot-gratuits-classe-faciles/) proposent une progression complète en 10 séances, avec fiches élèves et corrigés en PDF.
+## FAQ
+
+### Comment fonctionne le détecteur d'intrusion avec le mBot ?
+
+Le **capteur à ultrasons** mesure la distance devant le robot. Quand un objet ou une personne entre dans la zone et passe sous le seuil choisi, le mBot déclenche une alerte : LED rouges, visage mécontent sur la matrice LED et un bip.
+
+### Quel capteur du mBot utiliser pour détecter une intrusion ?
+
+Le capteur à ultrasons, déjà fourni avec le mBot. Pour des mesures stables, place le robot face à la zone à surveiller et évite les surfaces molles ou inclinées qui renvoient mal le son.
+
+### Comment régler la distance de détection ?
+
+En changeant la valeur du seuil dans la condition du programme. Pour progresser, refais l'activité en changeant un seul paramètre, par exemple un seuil de 3 cm puis de 5 cm.
+
+### Peut-on compter les intrusions ?
+
+Oui. Dans la version améliorée, une **variable** compte le nombre d'intrusions et l'affiche. C'est un bon exercice sur les variables, les conditions et les boucles.
