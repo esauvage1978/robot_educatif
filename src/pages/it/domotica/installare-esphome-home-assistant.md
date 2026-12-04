@@ -102,3 +102,20 @@ Il primo flash avviene via cavo USB: seguite [flashare un ESP32 con ESPHome](/it
 Avanti: scegliete un [progetto ESP32](/it/domotica/progetti-esp32-domotica/) e rivedete le [basi del cablaggio GPIO](/it/domotica/basi-cablaggio-esp32-gpio/).
 
 <small>Aggiornato il 30 ottobre 2026. Fonti: [documentazione ESPHome](https://esphome.io/) e [documentazione Home Assistant](https://www.home-assistant.io/). Verificate i nomi dei menu sulla vostra versione.</small>
+## FAQ
+
+### Dove installare ESPHome se non ho Home Assistant OS?
+
+Su Container o Core, installate ESPHome separatamente (pip o Docker) e aprite la dashboard sulla porta 6052 (metodo B di questa guida).
+
+### Perché secrets.yaml è obbligatorio?
+
+Tiene Wi‑Fi, OTA e chiave API cifrata fuori dai file dei dispositivi che condividete o versionate.
+
+### Quale scheda per un primo progetto ESPHome?
+
+ESP32-C6 DevKitC-1: Wi‑Fi 2,4 GHz, USB-C, ben documentata su ESPHome.
+
+### Il primo flash deve avvenire via USB?
+
+Sì. Il primo programma si installa con il cavo USB. Una volta adottato il dispositivo in Home Assistant, gli aggiornamenti successivi possono avvenire via OTA, senza cavo.
