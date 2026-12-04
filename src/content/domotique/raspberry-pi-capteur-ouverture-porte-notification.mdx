@@ -1,6 +1,6 @@
 ---
 title: "Contact reed sur Raspberry Pi : ntfy, MQTT et Home Assistant"
-description: "Un interrupteur magnétique (reed) sur Raspberry Pi 4 ou 5 pour détecter une porte ouverte : notification push gratuite avec ntfy et capteur binaire Home Assistant via MQTT. Code gpiozero commenté par blocs."
+description: "Interrupteur reed sur Raspberry Pi 4 ou 5 : notification push gratuite avec ntfy et capteur binaire Home Assistant via MQTT, script gpiozero à l’appui."
 pubDate: 2026-10-19T00:00:00Z
 category: "home-assistant"
 priority: 6
@@ -298,3 +298,25 @@ Les deux sont possibles : ntfy fonctionne sans HA ; la découverte automatique M
 - Home Assistant, MQTT binary sensor : https://www.home-assistant.io/integrations/binary_sensor.mqtt/
 
 À lire aussi : [ouvrir sa porte de garage depuis son smartphone](/domotique/ouvrir-porte-garage-smartphone-esp32-esphome/), [détecteur de présence PIR](/domotique/raspberry-pi-detecteur-presence-pir-eclairage/) et [retour à la rubrique domotique](/domotique/).
+
+## FAQ
+
+### Quelle broche GPIO utiliser ?
+
+N’importe quelle entrée libre convient ; l’article utilise un `Button` gpiozero sur une broche BCM, l’autre côté du reed à la masse. Vérifiez le pinout de votre Pi 4 ou Pi 5 avant de câbler.
+
+### Pourquoi ntfy pour l’alerte téléphone ?
+
+C’est simple : un `curl` ou un publish HTTP depuis le Pi atteint l’application, sans compte sur un cloud domotique. Vous pourrez ajouter Home Assistant plus tard via MQTT.
+
+### Est-ce que ça marche si Home Assistant est arrêté ?
+
+Oui, si le script du Pi et ntfy tournent encore. La partie MQTT est optionnelle ; le contact et la notification n’en dépendent pas.
+
+### Comment éviter une rafale de notifications ?
+
+Ajoutez un court debounce (environ 0,3 s) et, au besoin, un délai minimum entre deux messages. Testez le contact à la main avant de le laisser une nuit.
+
+### Peut-on s’en servir sur une porte de garage ?
+
+Oui pour l’état ouvert / fermé, si l’aimant est bien fixé. Pour une porte motorisée, un relais à contact sec est un autre projet : voir le [guide ESP32 porte de garage](/domotique/ouvrir-porte-garage-smartphone-esp32-esphome/).

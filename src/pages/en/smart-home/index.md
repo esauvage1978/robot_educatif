@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/EnPost.astro
-title: "Smart home guides for the UK and US"
-description: "Independent smart home guides adapted for UK and US homes: getting started, Home Assistant hubs, Zigbee dongles and smart plugs, with the plug, voltage and certification rules that apply."
+title: "Smart home guides for UK and US homes: where to start"
+description: "Independent smart home guides for UK and US homes: getting started, Home Assistant hubs, Zigbee dongles and smart plugs, with local plug and voltage rules."
 updated: "24 October 2026"
 ---
 
@@ -60,3 +60,26 @@ Below are all **26 guides** in this section, grouped by topic. Specifications co
 - [Solar outdoor security cameras](/en/smart-home/solar-outdoor-security-camera-iegeek/) — ieGeek S7, ZY-C2, ZS-GX4S, ZY-G4 compared
 
 **Where to start:** new to the smart home? Read [Smart home for beginners](/en/smart-home/getting-started/), then choose your hub in [Home Assistant Green vs Raspberry Pi 5](/en/smart-home/home-assistant-green-vs-raspberry-pi-5/).
+
+## FAQ
+
+### Where should a UK or US beginner start?
+
+Read the [getting-started guide](/en/smart-home/getting-started/), then pick a hub with [Home Assistant Green vs Raspberry Pi 5](/en/smart-home/home-assistant-green-vs-raspberry-pi-5/).
+
+### Do I need Home Assistant, or is a brand app enough?
+
+A brand app is enough for a few bulbs or plugs. Home Assistant becomes useful when you mix brands, want local automations, or want to avoid several subscriptions.
+
+### Which Zigbee dongle should I buy first?
+
+A well-supported stick such as a Home Assistant Connect ZBT-2 or a comparable CC2652/EFR32 dongle is enough to start. See our [Zigbee dongle comparison](/en/smart-home/best-zigbee-dongle-home-assistant/).
+
+### Will a US guide work in the UK (or the reverse)?
+
+The concepts do, the plugs, voltages and some listings do not. This hub signs posts to the market that matches your sockets and stores.
+
+### Can I start with ESP32 projects without a full hub?
+
+Yes, a first ESPHome sensor can run on the bench. You will get more value once Home Assistant can adopt the device and show it in the dashboard.
+

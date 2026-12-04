@@ -1,6 +1,6 @@
 ---
 title: "Installer Home Assistant sur Raspberry Pi 5 : guide complet 2026"
-description: "Tutoriel pas à pas : installer Home Assistant OS sur Raspberry Pi 5, boot NVMe, configuration réseau, HACS, sauvegardes, dongles Zigbee, accès distant sécurisé. Actualisé octobre 2026."
+description: "Tutoriel : installer Home Assistant OS sur Raspberry Pi 5, boot NVMe, réseau, HACS, sauvegardes, dongle Zigbee et accès distant sécurisé (octobre 2026)."
 pubDate: 2026-10-18T00:00:00Z
 category: "home-assistant"
 products: ["raspberry-pi-5", "sonoff-zbdongle-e"]
@@ -772,3 +772,7 @@ Essayez un autre port USB, changez de câble, puis redémarrez le Pi. Vérifiez 
 ### Quelle solution d'accès distant choisir ?
 
 Nabu Casa est la méthode recommandée, mais payante. DuckDNS avec Let's Encrypt est gratuite. Tailscale crée un VPN gratuit et sécurisé, sans ouvrir de port sur la box.
+
+### Faut-il l’alimentation officielle du Raspberry Pi 5 ?
+
+Oui, une alimentation USB-C 27 W adaptée évite les redémarrages quand un SSD, un dongle et d’autres périphériques sont branchés. Un chargeur de téléphone est une cause fréquente d’instabilité.

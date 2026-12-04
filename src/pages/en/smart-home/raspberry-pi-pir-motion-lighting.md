@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/EnPost.astro
 title: "Raspberry Pi PIR motion sensor for Home Assistant lighting"
-description: "HC-SR501 on GPIO, MQTT occupancy to Home Assistant, automation to turn lights on and off—beginner wiring guide with glossary."
+description: "Wire an HC-SR501 PIR motion sensor on a Raspberry Pi GPIO pin, send MQTT occupancy to Home Assistant, then automate the lights in this beginner guide."
 updated: "2 November 2026"
 shareTitle: "Raspberry Pi PIR motion lighting with Home Assistant"
 shareDescription: "Wire HC-SR501 to GPIO4, publish MQTT occupancy, automate hall lights—no mains on the Pi."
@@ -144,14 +144,25 @@ Run the script as a service with MQTT environment variables — same pattern as 
 
 ## FAQ
 
-**Light flickers on/off?**  
-Use automation **mode: restart** so each new motion resets the off timer.
+### The light flickers on and off. Why?
 
-**False triggers at boot?**  
-Wait ~60 s after power-up for PIR warm-up.
+Use automation **mode: restart** so each new motion resets the off timer, instead of stacking conflicting delays.
 
-**Pi 5 GPIO errors?**  
-Install `python3-lgpio`; use venv with `--system-site-packages`.
+### False triggers just after boot?
+
+Wait about 60 seconds after power-up for the PIR to warm up before you trust the first readings.
+
+### GPIO errors on a Raspberry Pi 5?
+
+Install `python3-lgpio` and use a venv with `--system-site-packages` so gpiozero can talk to the Pi 5 GPIO.
+
+### Will a heater or a sunny window fool the sensor?
+
+Yes. Avoid aiming the PIR at radiators, direct sun or strong draughts. That is the most common source of false occupancy.
+
+### Can I use this without Home Assistant?
+
+Yes: the Python script can still print or log motion. MQTT and the light automation are optional once the sensor reading is reliable.
 
 ## Troubleshooting
 

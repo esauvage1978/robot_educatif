@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/EnPost.astro
 title: "pyproject.toml: modern Python packaging (guide)"
-description: "Learn pyproject.toml (PEP 621): venv, python -m build, wheels, console_scripts and salutcli mini-project. 20 exercises. Updated October 2026."
+description: "Learn pyproject.toml (PEP 621): venv, python -m build, wheels, console_scripts and a salutcli mini-project, plus 20 guided exercises (October 2026)."
 updated: "31 October 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
@@ -11,6 +11,10 @@ faqSchema:
     answer: "From the project root with an active venv, run pip install -e . (editable install). Source changes are picked up without reinstalling each time."
   - question: "Which command builds a wheel and an sdist?"
     answer: "After pip install build, run python -m build at the project root. Output files appear in dist/ (.whl and .tar.gz)."
+  - question: "What does [project.scripts] do?"
+    answer: "It creates a command (for example salutcli) after pip install. You then run the tool without calling python on the file."
+  - question: "Can I keep a src/ layout?"
+    answer: "Yes. Point setuptools at src in [tool.setuptools.packages.find] so tests and the package stay clearly separated."
 ---
 
 **Short answer (October 2026):** to make a Python project **installable** with **`pip`** (Python’s package installer), describe it in **`pyproject.toml`** following **PEP 621** — a **PEP** (*Python Enhancement Proposal*, an official language change proposal). Build a **wheel** (`.whl` archive) with **`python -m build`**, then test with **`pip install -e .`** or **`pip install dist/….whl`**. This lesson sits on the [advanced Python track](/programmation/python-avance/) after [advanced typing](/python-av-typing-avance/) and leads into the [CLI journal packaging chapter (6/6)](/projet-av-journal-6-package-pyproject/).
@@ -169,6 +173,10 @@ where = ["src"]
 **Wheel vs sdist?** A **wheel** installs as-is; an **sdist** is rebuilt from source on install.
 
 **Do I still need `setup.py`?** For new projects, **`pyproject.toml` only** with setuptools ≥ 61 is standard.
+
+**What does `[project.scripts]` do?** It creates a command (for example `salutcli`) after `pip install`. You then run the tool without calling `python` on the file.
+
+**Can I keep a src/ layout?** Yes. Point setuptools at `src` in `[tool.setuptools.packages.find]` so tests and the package stay clearly separated.
 
 ## External resources
 

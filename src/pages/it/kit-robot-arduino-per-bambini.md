@@ -150,3 +150,7 @@ Nella maggior parte dei casi le pile sono scariche o inserite al contrario, l'in
 ### Che differenza c'è con un mBot?
 
 L'mBot si programma soprattutto a blocchi, con meno cablaggio. Un kit Arduino si monta pezzo per pezzo e si programma in C/C++ nell'Arduino IDE: più lavoro, più visibilità su fili, pin e codice, utile a partire dalle medie o per un adolescente già motivato.
+
+### Serve un computer potente?
+
+No. L'Arduino IDE è leggero e basta un PC o un portatile recente con una porta USB. Lo spazio su disco è modestissimo rispetto a un ambiente 3D o a una VM.

@@ -1,6 +1,6 @@
 ---
 title: "Installer ESPHome dans Home Assistant : projet ESPHome pas à pas"
-description: "Projet ESPHome dans Home Assistant : add-on Device Builder, secrets.yaml, premier ESP32-C6 et adoption. Matériel, GPIO, YAML ESPHome."
+description: "Installer le complément ESPHome dans Home Assistant : Device Builder, secrets.yaml, premier ESP32-C6, adoption, matériel, GPIO et fichier YAML, pas à pas."
 pubDate: 2026-10-30T00:00:00Z
 updatedDate: 2026-12-03
 category: "esp32"
@@ -153,5 +153,9 @@ ESP32-C6 DevKitC-1 : Wi-Fi 2,4 GHz, USB-C, bien documentée sur ESPHome et dans 
 ### Le premier flash doit-il se faire en USB ?
 
 Oui. Le premier programme s'installe par câble USB. Une fois l'appareil adopté dans Home Assistant, les mises à jour suivantes peuvent se faire en OTA, sans câble.
+
+### ESPHome fonctionne-t-il avec un ESP32 déjà flashé en Tasmota ?
+
+Oui, en le reflashant par USB avec un firmware ESPHome. Sauvegardez d’abord vos réglages Tasmota : le passage écrase le firmware existant.
 
 <small>Mis à jour le 3 décembre 2026. Sources : [documentation ESPHome](https://esphome.io/) et [documentation Home Assistant](https://www.home-assistant.io/). Vérifiez les noms de menus sur votre version.</small>
