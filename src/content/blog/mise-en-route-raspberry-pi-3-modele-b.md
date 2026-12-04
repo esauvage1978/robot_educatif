@@ -212,7 +212,7 @@ Aucune carte microSD ni aucun livre n'a de fiche vérifiée ici. *Partenaire Ama
 
 **En résumé** : **Raspberry Pi Imager** + **Raspberry Pi OS**, **options avancées** pour SSH/Wi‑Fi, **mises à jour** `apt`, puis **SSH** et **VNC** selon vos besoins — vous avez une base saine pour tout ce qui vient après sur un **Raspberry Pi 3 Modèle B**.
 
-## Questions fréquentes
+## FAQ
 
 ### Quelle carte microSD pour un Raspberry Pi 3 ?
 
@@ -229,3 +229,7 @@ Oui, Home Assistant s'installe sur un Raspberry Pi 3, mais les développeurs de 
 ### Que faire si le Raspberry Pi 3 ne démarre pas ?
 
 Vérifiez l'alimentation (chargeur adapté au Pi 3), réécrivez la carte SD avec Imager et essayez une autre carte si le voyant d'activité ne clignote pas. Le détail est dans la section « Dépannage express » plus haut.
+
+### Le Raspberry Pi 3 suffit-il encore en 2026 ?
+
+Oui pour apprendre Linux, le GPIO et des petits serveurs. Pour Home Assistant chargé, un NAS ou de la vision, un Pi 4 ou un Pi 5 est nettement plus confortable. Le Pi 3 reste un excellent laboratoire.

@@ -8,6 +8,12 @@ faqSchema:
     answer: "It is often aimed at ages 6 and up. It fits 6–10-year-olds for Scratch and mBlock, then a light step up to Python. At 6–8, an adult usually helps with updates, Bluetooth pairing, and the first uploads."
   - question: "How is Codey Rocky different from an mBot?"
     answer: "Codey Rocky is ready to use, with little mechanical assembly: a programmable head (Codey) plus a mobile base (Rocky). A classic mBot is a kit you screw together. Codey Rocky is more of an expressive companion than a chassis you build from scratch."
+  - question: "Does it work with Scratch and Python?"
+    answer: "Yes. You start with Scratch-style blocks in mBlock, then move to Python on the same robot when the child is ready, without changing hardware."
+  - question: "Is Bluetooth pairing difficult?"
+    answer: "The first pairing and driver install can take a little time on some PCs, especially at ages 6–8. An adult should handle updates and the first upload; later sessions are usually quicker."
+  - question: "Is it suitable for a classroom?"
+    answer: "Yes, because there is almost no assembly and the sensors are built in. Budget a short setup session for mBlock and pairing before the first lesson."
 ---
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
@@ -87,3 +93,26 @@ To compare with other Makeblock approaches, see [CyberPi](/en/makeblock-cyberpi-
 **Codey Rocky** is a strong candidate for a **class or a family** that wants a **cute**, **sensor-rich** robot **aligned with mBlock**, with a possible step up to **Python**. The software and Bluetooth need a minimum of **care** at the start, but the teaching potential is clear for **elementary school and the start of middle school**. The resources above give **sample programs** you can reuse or adapt for your sequences.
 
 <span class="visually-hidden" aria-hidden="true">Archived Pinterest links: <a href="https://www.pinterest.com/pin/create/button/?url=%2Frobot-educatif-codey-rocky-makeblock%2F&amp;description=Codey%20Rocky%20Makeblock%20%3A%20capteurs%2C%20mBlock%2C%20Scratch%20puis%20Python.%20Public%206%20ans%20et%20plus%2C%20sans%20montage%20%C3%A0%20faire.">Pinterest A</a> · <a href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Frobot-educatif.info%2Frobot-educatif-codey-rocky-makeblock%2F&amp;description=Codey+Rocky+%28Makeblock%29+%3A+robot+%C3%A9ducatif+Scratch+et+Python+-+Codey+Rocky+Makeblock+%3A+capteurs%2C+mBlock%2C+Scratch+puis+Python.+Public+6+ans+et+plus%2C+sans+montage+%C3%A0+faire.">Pinterest B</a></span>
+
+## FAQ
+
+### What age is Codey Rocky for?
+
+It is often aimed at ages 6 and up. It fits 6–10-year-olds for Scratch and mBlock, then a light step up to Python. At 6–8, an adult usually helps with updates, Bluetooth pairing, and the first uploads.
+
+### How is Codey Rocky different from an mBot?
+
+Codey Rocky is ready to use, with little mechanical assembly: a programmable head (Codey) plus a mobile base (Rocky). A classic mBot is a kit you screw together.
+
+### Does it work with Scratch and Python?
+
+Yes. You start with Scratch-style blocks in mBlock, then move to Python on the same robot when the child is ready, without changing hardware.
+
+### Is Bluetooth pairing difficult?
+
+The first pairing and driver install can take a little time on some PCs, especially at ages 6–8. An adult should handle updates and the first upload.
+
+### Is it suitable for a classroom?
+
+Yes, because there is almost no assembly and the sensors are built in. Budget a short setup session for mBlock and pairing before the first lesson.
+

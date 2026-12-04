@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/EsPost.astro
 title: "pyproject.toml: empaquetado moderno en Python"
-description: "pyproject.toml (PEP 621): venv, python -m build, wheel, console_scripts y mini-proyecto salutcli. 20 ejercicios, octubre 2026."
+description: "Guía pyproject.toml (PEP 621): venv, python -m build, wheel, console_scripts y el mini-proyecto salutcli, con 20 ejercicios. Actualizado en octubre 2026."
 updated: "31 de octubre de 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
@@ -11,6 +11,10 @@ faqSchema:
     answer: "En la raíz del proyecto, con venv activo: pip install -e . Los cambios en el código se ven sin reinstalar."
   - question: "¿Qué comando genera wheel y sdist?"
     answer: "Tras pip install build, ejecuta python -m build en la raíz. Los archivos aparecen en dist/ (.whl y .tar.gz)."
+  - question: "¿Para qué sirve [project.scripts]?"
+    answer: "Crea un comando (por ejemplo salutcli) después de pip install, para ejecutar la herramienta sin llamar a python sobre el archivo."
+  - question: "¿Puedo usar una carpeta src/?"
+    answer: "Sí. Indica a setuptools que busque en src con [tool.setuptools.packages.find] para separar tests y paquete."
 ---
 
 **Respuesta directa (octubre de 2026):** para hacer un proyecto **instalable** con **`pip`** (instalador de paquetes Python), descríbelo en **`pyproject.toml`** según **PEP 621** — **PEP** significa *Python Enhancement Proposal* (propuesta oficial de mejora del lenguaje). Construye un **wheel** (`.whl`) con **`python -m build`** y prueba con **`pip install -e .`**. Lección del [recorrido Python avanzado](/programmation/python-avance/) tras el [tipado avanzado](/python-av-typing-avance/) y enlazada al [capítulo packaging (6/6) del journal CLI](/projet-av-journal-6-package-pyproject/).
@@ -390,6 +394,29 @@ Proyecto guiado: [hub journal CLI](/programmation/projet-python-avance-journal/)
 - [Hub Python avanzado](/programmation/python-avance/)
 - [Hub intermedio](/programmation/python-intermediaire/)
 - [venv y pip](/python-inter-venv-pip/)
+
+
+## FAQ
+
+### ¿Hace falta publicar en PyPI para aprender esto?
+
+No. Las ruedas locales y `pip install` bastan. PyPI sirve para **publicar** el proyecto para otras personas.
+
+### ¿Qué diferencia hay entre wheel y sdist?
+
+Una **wheel** se instala tal cual; un **sdist** se reconstruye desde el código en la instalación.
+
+### ¿Sigo necesitando `setup.py`?
+
+En un proyecto nuevo, **`pyproject.toml` basta** con setuptools ≥ 61. Es el formato estándar actual (PEP 621).
+
+### ¿Para qué sirve `[project.scripts]`?
+
+Crea un comando (por ejemplo `salutcli`) después de `pip install`. Así ejecutas la herramienta sin llamar a `python` sobre el archivo.
+
+### ¿Puedo usar una carpeta `src/`?
+
+Sí. Indica a setuptools que busque en `src` con `[tool.setuptools.packages.find]` para separar claramente tests y paquete.
 
 ## Amazon (afiliado)
 

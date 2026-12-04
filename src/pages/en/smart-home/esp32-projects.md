@@ -64,3 +64,11 @@ ESPHome integrates natively with Home Assistant and fits our tutorials. Tasmota 
 ### Will ESP32 work in a rental flat?
 
 Yes: battery sensors and USB-powered nodes do not require chasing walls. Stick to plug-in relays if you cannot touch fixed wiring.
+
+### Does the first flash need a USB cable?
+
+Yes. After the device is adopted in Home Assistant, later updates can go over the air (OTA), without a cable.
+
+### Which project should I start with?
+
+A temperature sensor or a simple door contact is enough to learn ESPHome, YAML and adoption. The garage-door project can wait until you are comfortable with a first successful flash.

@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/DePost.astro
 title: "Smart-Home-Ratgeber für Deutschland, Österreich und die Schweiz"
-description: "Unabhängige Smart-Home-Ratgeber für den deutschsprachigen Raum: Einstieg, Home-Assistant-Zentralen, Zigbee-Sticks und smarte Steckdosen, mit den geltenden Regeln zu Stecker, Spannung und Kennzeichnung."
+description: "Unabhängige Smart-Home-Ratgeber für D-A-CH: Einstieg, Home-Assistant-Zentralen, Zigbee-Sticks und smarte Steckdosen, mit Regeln zu Stecker und Spannung."
 updated: "24. Oktober 2026"
 ---
 
@@ -60,3 +60,26 @@ Hier finden Sie alle **26 Ratgeber** dieser Rubrik, nach Themen sortiert. Techni
 - [Solar-Außenkamera](/de/smart-home/solar-aussenkamera-iegeek/) — Kaufberatung ieGeek S7, ZY-C2, ZS-GX4S, ZY-G4
 
 **Unsere Empfehlung:** Neu im Smart Home? Beginnen Sie mit [Smart Home für Einsteiger](/de/smart-home/einstieg/) und wählen Sie dann Ihre Zentrale mit [Home Assistant Green vs Raspberry Pi 5](/de/smart-home/home-assistant-green-vs-raspberry-pi-5/).
+
+## FAQ
+
+### Womit soll ich als Einsteiger beginnen?
+
+Lesen Sie den [Einstiegsratgeber](/de/smart-home/einstieg/) und wählen Sie dann die Zentrale mit [Home Assistant Green vs Raspberry Pi 5](/de/smart-home/home-assistant-green-vs-raspberry-pi-5/).
+
+### Brauche ich Home Assistant oder reicht die App der Marke?
+
+Für ein paar Lampen oder Steckdosen reicht die Hersteller-App. Home Assistant lohnt sich, wenn Marken gemischt, Automationen lokal oder mehrere Abos vermieden werden sollen.
+
+### Welchen Zigbee-Stick zuerst kaufen?
+
+Ein gut unterstützter Stick (etwa Home Assistant Connect ZBT-2 oder ein vergleichbarer CC2652/EFR32-Dongle) reicht zum Start. Siehe unseren [Zigbee-Stick-Vergleich](/de/smart-home/bester-zigbee-stick-home-assistant/).
+
+### Gelten die Tipps auch in Österreich oder der Schweiz?
+
+Ja für Konzepte und Protokolle. Stecker, Spannung und Shops prüfen Sie bitte lokal; dieser Hub ist auf D-A-CH ausgelegt.
+
+### Kann ich ohne Zentrale mit ESP32 starten?
+
+Ja, ein erster ESPHome-Sensor läuft auf dem Schreibtisch. Mehr Nutzen entsteht, sobald Home Assistant das Gerät übernimmt und im Dashboard zeigt.
+

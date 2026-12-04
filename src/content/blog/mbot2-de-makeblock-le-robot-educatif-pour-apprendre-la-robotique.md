@@ -30,7 +30,7 @@ Le titre de la fiche indique 10 ans et plus. Pour un enfant de cet âge, le [gui
 
 Les accessoires ne sont pas interchangeables avec ceux du mBot sans le vérifier sur la fiche du comparatif. Un livre « Python robotique » n'est pas le mode d'emploi du mBot2.
 
-## Questions fréquentes
+## FAQ
 
 ### À partir de quel âge le mBot2 est-il adapté ?
 
@@ -47,3 +47,7 @@ Le mBot2 est une évolution du mBot, avec une carte CyberPi et des possibilités
 ### Les accessoires du mBot fonctionnent-ils sur le mBot2 ?
 
 Pas tous. Vérifiez la compatibilité sur la fiche du produit avant d'acheter un accessoire prévu pour l'autre robot.
+
+### Faut-il un ordinateur puissant pour mBlock ?
+
+Non. Un PC ou un portable récent avec USB et, plus tard, Bluetooth suffit. L’installation de mBlock et la première carte du robot prennent surtout du temps de configuration, pas de puissance de calcul.

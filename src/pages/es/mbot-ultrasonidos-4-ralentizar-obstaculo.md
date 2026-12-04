@@ -10,6 +10,10 @@ faqSchema:
     answer: "La distancia en centímetros hasta un obstáculo delante del robot. El programa convierte ese valor en velocidad de motores con los umbrales que elijáis."
   - question: "¿El mBot2 sirve para este tutorial?"
     answer: "Sí, con bloques mBot activos y el módulo de ultrasonidos delantero conectado. Los umbrales en cm son valores de partida; ajustadlos en vuestro suelo."
+  - question: "¿Y si el robot no frena a tiempo?"
+    answer: "Probad un obstáculo plano y vertical, alejad las manos del sensor y subid un poco el umbral en centímetros. Un objeto blando o inclinado devuelve mal el eco."
+  - question: "¿Hace falta Bluetooth para esta actividad?"
+    answer: "No: en esta serie se trabaja en USB para evitar los problemas de radio al ajustar los umbrales. El Bluetooth se puede añadir después, una vez el programa es fiable."
 ---
 
 Algunos enlaces de esta página son de afiliados. Si compras a través de ellos, podemos recibir una comisión sin coste extra para ti.
@@ -182,6 +186,14 @@ Antes de comprar un sensor de repuesto, comprobad el puerto **RJ25** delantero (
 ### ¿mBot2?
 
 Sí, con ultrasonidos operativo. Ajustad umbrales en vuestro suelo.
+
+### ¿Y si el robot no frena a tiempo?
+
+Probad un obstáculo plano y vertical, alejad las manos del sensor y subid un poco el umbral en centímetros. Un objeto blando o inclinado devuelve mal el eco.
+
+### ¿Hace falta Bluetooth para esta actividad?
+
+No: en esta serie se trabaja en USB para evitar los problemas de radio al ajustar los umbrales. El Bluetooth se puede añadir después, una vez el programa es fiable.
 
 ---
 

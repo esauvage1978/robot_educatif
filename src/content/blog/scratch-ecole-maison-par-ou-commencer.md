@@ -1,6 +1,6 @@
 ---
 title: "Scratch école ou maison : par où commencer en 2026 ?"
-description: "Structurer l'apprentissage Scratch classe/domicile : différences, progression par projets, ressources et validation autonome."
+description: "Scratch à l’école ou à la maison en 2026 : différences de rythme, progression par projets, ressources officielles et pistes pour valider en autonomie."
 pubDate: "2026-03-30"
 updatedDate: "2026-10-13"
 heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
@@ -162,3 +162,27 @@ Non : l’apprentissage à la maison peut **compléter** ; l’important est la 
 ---
 
 **En résumé** : à la maison, la **routine** et un **projet finissable** comptent plus que le nombre de tutoriels vus. À l’école, la **consigne claire** et le **pair** font souvent le reste — le schéma en tête de cet article aide à ne pas mélanger les deux contextes.
+
+
+## FAQ
+
+### Scratch à l’école et à la maison, est-ce le même parcours ?
+
+L’outil est le même, mais le rythme change : en classe on avance par séances courtes, à la maison on peut reprendre un projet plus longtemps. L’article propose une progression commune par projets.
+
+### Faut-il un compte Scratch obligatoire ?
+
+Pour découvrir les blocs, l’éditeur en ligne ou le logiciel hors ligne suffisent. Un compte devient utile pour sauvegarder et partager des projets dans la communauté.
+
+### À partir de quel âge commencer ?
+
+Autour de 7–8 ans avec un adulte pour les premiers blocs, puis en autonomie progressive. Au collège, Scratch reste un bon support pour des projets plus structurés.
+
+### Comment valider ce que l’enfant a compris ?
+
+Demandez-lui de remixer un projet existant (changer un sprite, un score, un décor) plutôt que de recopier un tutoriel. Cette variation montre s’il maîtrise les blocs.
+
+### Faut-il passer ensuite à Python ou à un robot ?
+
+Quand les boucles et les variables sont à l’aise, un robot à blocs (mBot) ou une première leçon Python sont des suites naturelles. Inutile de forcer le passage tant que Scratch amuse encore.
+

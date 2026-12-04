@@ -1,8 +1,19 @@
 ---
 layout: ../../../layouts/EnPost.astro
 title: "Install Home Assistant on Raspberry Pi 5 (2026 condensed guide)"
-description: "Flash Home Assistant OS on Raspberry Pi 5 with Raspberry Pi Imager, first login, updates, ZHA and backups—plus links to official documentation."
+description: "Flash Home Assistant OS on a Raspberry Pi 5 with Raspberry Pi Imager: first login, updates, ZHA, backups and the official documentation, written for 2026."
 updated: "24 October 2026"
+faqSchema:
+  - question: "microSD or NVMe SSD for Home Assistant on a Pi 5?"
+    answer: "Both work. A microSD card is the simplest way to start. Direct boot from an NVMe SSD is faster and lasts longer, and it avoids SD cards wearing out after months of writes."
+  - question: "homeassistant.local will not open. What now?"
+    answer: "Try the Raspberry Pi IP address, shown in your router. Check that the Pi and the computer are on the same network, and use Ethernet if Wi-Fi is unreliable."
+  - question: "Why is the Zigbee dongle missing in ZHA?"
+    answer: "Try another USB port, change the cable, then reboot the Pi. In Settings, System, Hardware, check that the serial port appears."
+  - question: "Which remote-access option should I pick?"
+    answer: "Nabu Casa is the officially supported, paid option. DuckDNS with Let's Encrypt is free. Tailscale builds a free VPN without opening a port on the router."
+  - question: "Do I need the official Raspberry Pi power supply?"
+    answer: "Yes, a proper 27 W USB-C supply avoids brownouts, especially with an SSD, a dongle and peripherals. A random phone charger is a common cause of random reboots."
 ---
 
 *Also available in [French](/domotique/home-assistant-raspberry-pi-5-installation/).*
@@ -92,5 +103,28 @@ When living-room temperature drops below 19 °C between 06:00 and 22:00, turn on
 - [Door reed notifications](/en/smart-home/raspberry-pi-door-sensor-notification/)  
 - [PIR motion lighting](/en/smart-home/raspberry-pi-pir-motion-lighting/)  
 - [Backup power for Home Assistant](/en/smart-home/home-assistant-backup-power-ups/)
+
+
+## FAQ
+
+### microSD or NVMe SSD for Home Assistant on a Pi 5?
+
+Both work. A microSD card is the simplest way to start. Direct boot from an NVMe SSD is faster and lasts longer, and it avoids SD cards wearing out after months of writes.
+
+### homeassistant.local will not open. What now?
+
+Try the Raspberry Pi’s IP address, shown in your router. Check that the Pi and the computer are on the same network, and use Ethernet if Wi-Fi is unreliable.
+
+### Why is the Zigbee dongle missing in ZHA?
+
+Try another USB port, change the cable, then reboot the Pi. In Settings → System → Hardware, check that the serial port (`/dev/ttyUSB0` or `/dev/ttyACM0`) appears.
+
+### Which remote-access option should I pick?
+
+Nabu Casa is the officially supported, paid option. DuckDNS with Let’s Encrypt is free. Tailscale builds a free VPN without opening a port on the router.
+
+### Do I need the official Raspberry Pi power supply?
+
+Yes, a proper 27 W USB-C supply avoids brownouts, especially with an SSD, a dongle and peripherals. A random phone charger is a common cause of random reboots.
 
 [All smart-home guides](/en/smart-home/)

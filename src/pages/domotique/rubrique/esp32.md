@@ -1,6 +1,6 @@
 ---
 layout: ../../../layouts/DomotiqueHub.astro
-title: "Projets ESP32 avec ESPHome et Home Assistant"
+title: "Projets ESP32 avec ESPHome : cartes, capteurs, idées"
 description: "Projets ESP32 et ESPHome : quelle carte choisir (ESP32, S3, C3, C6, H2), un capteur de température, une porte de garage pilotée au smartphone et 10 idées de projets."
 pubDate: 2026-10-23
 category: esp32
@@ -62,3 +62,26 @@ L'ESP32 coûte peu, se programme sans écrire de code grâce à ESPHome et s'int
 **Une carte ESP32 classique (DevKitC) pour commencer**, la plus documentée dans ESPHome. Passez à l'ESP32-S3 pour une caméra, à l'ESP32-C6 pour Thread : voir [quelle carte ESP32 choisir](/domotique/quelle-carte-esp32-choisir-domotique/).
 
 Votre ESP32 aura besoin d'un serveur : rubrique [Home Assistant](/domotique/rubrique/home-assistant/).
+
+## FAQ
+
+### Par quelle carte ESP32 commencer ?
+
+Une DevKit clairement identifiée (ESP32 classique ou ESP32-C6) est plus simple qu’une carte minuscule aux boutons cachés. Notre [guide des cartes](/domotique/quelle-carte-esp32-choisir-domotique/) détaille les différences.
+
+### Faut-il savoir souder pour un premier projet ?
+
+Non, pour un capteur de température ou un premier nœud sur plaque d’essai. Les installations définitives se font ensuite avec des borniers ou des headers.
+
+### ESPHome ou Tasmota ?
+
+ESPHome s’intègre nativement à Home Assistant et correspond à nos tutoriels. Tasmota reste pertinent si vous êtes déjà entièrement sur MQTT.
+
+### Peut-on l’utiliser en appartement locataire ?
+
+Oui : les capteurs sur batterie et les nœuds alimentés en USB ne demandent pas de saignées. Privilégiez des relais sur prise si vous ne pouvez pas toucher l’installation fixe.
+
+### Le premier flash se fait-il en USB ?
+
+Oui. Ensuite, une fois l’appareil adopté, les mises à jour peuvent passer en OTA, sans câble.
+
