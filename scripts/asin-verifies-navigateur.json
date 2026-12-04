@@ -1,0 +1,35 @@
+{
+  "generated": "2026-12-04",
+  "source": "Verification navigateur amazon.com (code postal 10001) et amazon.ca (M5V 3L9), lot 1. resultats_lot1_maj.csv prioritaire sur resultats_lot1.csv. Equivalents retenus uniquement apres comparaison du nom du produit source, sans mention a confirmer.",
+  "meme_asin_dispo": {
+    "B083T58PKM": ["us", "ca"],
+    "B01A5YMCH4": ["us", "ca"],
+    "B083T5G5ZK": ["us"],
+    "B0919F9CKS": ["us", "ca"],
+    "B07CGH8NZ7": ["us", "ca", "de"],
+    "B0CK3L9WD3": ["us"],
+    "B0BBZY9L59": ["us", "ca"],
+    "B0B6P22YJC": ["us"],
+    "B0CXVKSG19": ["us"],
+    "B0FLJBVL5B": ["us"]
+  },
+  "equivalents": {
+    "B07XR98YYQ": { "us": "B0CCYLQZMB", "ca": "B00SK5RUQY" },
+    "B0CT4P893Q": { "us": "B0CSWB3V4Y" },
+    "B07KG4JHBH": { "us": "B01DY3OTHO" },
+    "B0H4ZSKDLR": { "us": "B0HMZLKG6P" },
+    "B0CR44FK54": { "us": "B0GYWJMNWK" },
+    "B01CD5VC92": { "us": "B01N13X8V1" }
+  },
+  "notes": {
+    "ignores_a_confirmer": [
+      "B09LYTM5BC US/CA (TaleBot / lots)",
+      "B078Y9RYM2 et B07474MMB5 US/CA (Elegoo V4 avec camera)"
+    ],
+    "titre_different_non_retargetes": {
+      "B0CM46P7MC": "Attendu: alim officielle Raspberry Pi 5 27 W. Sur amazon.com: casque BabbleCom. Sur FR/DE/NL/IT/ES le releve prix-central confirme le bon produit (18,81 EUR FR le 2026-12-04). Pas d autre ASIN US/CA dans le releve. FR inchange.",
+      "B08W2JHFDB": "Attendu: LEGO Education SPIKE Essential. Lien probablement faux (US: cadeau Saint-Valentin). ASIN du bon produit dans le releve: B09LMS9YXX, indisponible FR et US. Non corrige.",
+      "B0DNMBPL5L": "Attendu: Beatbot AquaSense 2 Pro (piscinebot, y compris FR). Le releve FR confirme ce titre mais sans prix. Sur amazon.com: Beatbot Sora 70. Pas d autre ASIN US dans le releve. FR inchange."
+    }
+  }
+}

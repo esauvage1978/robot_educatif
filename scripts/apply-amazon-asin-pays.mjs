@@ -1,11 +1,12 @@
 #!/usr/bin/env node
-// apply-amazon-asin-pays.mjs (04/12/2026)
+// apply-amazon-asin-pays.mjs (04/12/2026, lot 1 US/CA navigateur)
 // Avant go-links : sur les pages traduites, remplace le domaine Amazon d'un lien /dp/
-// par la boutique de la langue de la page, seulement si le même ASIN est confirmé
-// disponible sur cette boutique (scripts/asin-dispo-par-pays.json).
-// Ne touche pas aux pages FR (ni fr-régions), ni aux pages /partenaires/, ni à US/CA
-// (disponibilité non vérifiée), ni aux ASIN sans prix relevé.
-// Ne change pas l'ASIN. Les tags sont ensuite posés par apply-amazon-tags-site.mjs.
+// par la boutique de la langue de la page, si le meme ASIN est confirme disponible
+// (scripts/asin-dispo-par-pays.json et scripts/asin-verifies-navigateur.json).
+// Les equivalents verifies remplacent l'ASIN uniquement sur les pages de ce pays.
+// Ne touche pas aux pages FR (ni fr-regions), ni aux pages /partenaires/.
+// US/CA : uniquement les ASIN verifies au navigateur (meme ASIN dispo ou equivalent).
+// Les tags sont ensuite poses par apply-amazon-tags-site.mjs.
 // Usage : node scripts/apply-amazon-asin-pays.mjs <dist> --site <id> [--check]
 import fs from 'node:fs';
 import path from 'node:path';
@@ -23,6 +24,15 @@ const allowFile = path.join(here, 'asin-dispo-par-pays.json');
 if (!fs.existsSync(allowFile)) { console.error('apply-amazon-asin-pays : asin-dispo-par-pays.json introuvable'); process.exit(2); }
 const allow = JSON.parse(fs.readFileSync(allowFile, 'utf8')).sites[site] || {};
 
+const browserFile = path.join(here, 'asin-verifies-navigateur.json');
+let browserDispo = {};
+let browserEquiv = {};
+if (fs.existsSync(browserFile)) {
+  const b = JSON.parse(fs.readFileSync(browserFile, 'utf8'));
+  browserDispo = b.meme_asin_dispo || {};
+  browserEquiv = b.equivalents || {};
+}
+
 const LANG_MARKET = {
   en: 'us', uk: 'uk', ca: 'ca', de: 'de', it: 'it', es: 'es', nl: 'nl',
   belgique: 'fr', suisse: 'fr', luxembourg: 'fr', monaco: 'fr',
@@ -35,18 +45,12 @@ const HOST_MARKET = {
   'amazon.fr': 'fr', 'amazon.de': 'de', 'amazon.it': 'it', 'amazon.es': 'es',
   'amazon.nl': 'nl', 'amazon.co.uk': 'uk', 'amazon.com': 'us', 'amazon.ca': 'ca',
 };
-// pays sans compte : on ne crée pas de lien vers ces boutiques
+// pays sans compte : on ne cree pas de lien vers ces boutiques
 const NO_ACCOUNT = /amazon\.(com\.be|com\.au|co\.jp|se|pl|com\.br|com\.mx|sg|in|ae|sa|com\.tr)\b/i;
 
 const DP_RE = /((?:https?:)?(?:\\?\/){2}(?:www\.)?(amazon\.(?:fr|de|it|es|nl|co\.uk|com|ca|com\.be))(?![.\w-])[^"'\s<>]*?\/(?:dp|gp\/product|gp\/aw\/d)\/([A-Z0-9]{10})(\b[^"'\s<>]*)?)/gi;
 
-const GO_HREF_RE = /((?:href\s*=\s*)(["']))(\/(?:[^"']+\/)?go\/(az-[a-z]+-[a-z0-9]+))\/?(\2)/gi;
-
 function loadGoTable() {
-  const candidates = [
-    path.join(here, 'go-table.json'),
-    path.join(root, 'go-table.php'),
-  ];
   const map = {};
   const jsonFile = path.join(here, 'go-table.json');
   if (fs.existsSync(jsonFile)) {
@@ -59,7 +63,7 @@ function loadGoTable() {
   return map;
 }
 
-const stats = { files: 0, changed: 0, replaced: 0, goExpanded: 0, skipped_us_ca: 0, skipped_nondispo: 0, skipped_fr: 0, skipped_be: 0 };
+const stats = { files: 0, changed: 0, replaced: 0, remapped: 0, goExpanded: 0, skipped_us_ca: 0, skipped_nondispo: 0, skipped_fr: 0, skipped_be: 0 };
 
 function marketOfPage(rel) {
   const segs = rel.replaceAll('\\', '/').split('/').filter(Boolean);
@@ -75,13 +79,41 @@ function marketOfHost(host) {
   return HOST_MARKET[h] || '';
 }
 
+function isSameDispo(asin, toMarket) {
+  const fromSurvey = allow[asin] || [];
+  const fromBrowser = browserDispo[asin] || [];
+  return fromSurvey.includes(toMarket) || fromBrowser.includes(toMarket);
+}
+
+function equivOf(asin, toMarket) {
+  const e = browserEquiv[asin];
+  return (e && e[toMarket]) || null;
+}
+
 function shouldRetarget(asin, fromMarket, toMarket) {
   if (!toMarket || toMarket === 'fr') { stats.skipped_fr++; return false; }
-  if (toMarket === 'us' || toMarket === 'ca') { stats.skipped_us_ca++; return false; }
+  const eq = equivOf(asin, toMarket);
+  if (eq) return fromMarket !== toMarket || eq !== asin;
+  if (toMarket === 'us' || toMarket === 'ca') {
+    if (!isSameDispo(asin, toMarket)) { stats.skipped_us_ca++; return false; }
+    return fromMarket !== toMarket;
+  }
   if (fromMarket === toMarket) return false;
-  const ok = allow[asin] || [];
-  if (!ok.includes(toMarket)) { stats.skipped_nondispo++; return false; }
+  if (!isSameDispo(asin, toMarket)) { stats.skipped_nondispo++; return false; }
   return true;
+}
+
+function rewriteHost(full, wantHost) {
+  return full.replace(/^(https?:)?((?:\\?\/){2})(?:www\.)?amazon\.[a-z.]+/i, (_, proto, slashes) => {
+    const p = proto || 'https:';
+    return p + slashes.replace(/\\\//g, '/') + wantHost;
+  }).replace(/^(https?:\/\/)(?:www\.)?amazon\.[a-z.]+/i, 'https://' + wantHost);
+}
+
+function rewriteAsin(full, fromAsin, toAsin) {
+  if (!toAsin || toAsin === fromAsin) return full;
+  const re = new RegExp('((?:\\?\/)(?:dp|gp(?:\\?\/)product|gp(?:\\?\/)aw(?:\\?\/)d)(?:\\?\/))' + fromAsin + '\b', 'gi');
+  return full.replace(re, '$1' + toAsin);
 }
 
 function rewriteUrl(full, host, asin, toMarket) {
@@ -89,11 +121,12 @@ function rewriteUrl(full, host, asin, toMarket) {
   if (!shouldRetarget(asin, from, toMarket)) return full;
   const wantHost = HOST[toMarket];
   if (!wantHost) return full;
+  const eq = equivOf(asin, toMarket);
   stats.replaced++;
-  return full.replace(/^(https?:)?((?:\\?\/){2})(?:www\.)?amazon\.[a-z.]+/i, (_, proto, slashes) => {
-    const p = proto || 'https:';
-    return p + slashes.replace(/\\\//g, '/') + wantHost;
-  }).replace(/^(https?:\/\/)(?:www\.)?amazon\.[a-z.]+/i, 'https://' + wantHost);
+  if (eq && eq !== asin) stats.remapped++;
+  let out = rewriteHost(full, wantHost);
+  if (eq) out = rewriteAsin(out, asin, eq);
+  return out;
 }
 
 let goTable = {};
@@ -142,7 +175,7 @@ for (const f of walk(root, [])) {
   const rel = path.relative(root, f);
   const toMarket = marketOfPage(rel);
   const t = fs.readFileSync(f, 'utf8');
-  if (!/amazon\./i.test(t)) continue;
+  if (!/amazon\./i.test(t) && !/\/go\/az-/.test(t)) continue;
   stats.files++;
   const o = fixHtml(t, toMarket);
   if (o !== t) {
