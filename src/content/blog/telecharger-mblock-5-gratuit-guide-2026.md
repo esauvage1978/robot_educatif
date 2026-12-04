@@ -1,9 +1,9 @@
 ---
 title: "Télécharger mBlock 5 gratuit : lien officiel et IDE en ligne"
 headline: "Télécharger mBlock 5 gratuit : lien officiel et IDE en ligne"
-description: "Téléchargez mBlock 5 gratis sur le site officiel Makeblock (Windows, Mac) ou codez sur ide.mblock.cc sans installer. Pilote CH340 mBot, UAC et dépannage — guide oct. 2026."
+description: "Téléchargez mBlock 5 gratuit sur le site officiel Makeblock (Windows, Mac) ou codez sur ide.mblock.cc sans installer. Pilote CH340 du mBot, UAC et dépannage."
 pubDate: "2026-04-18"
-updatedDate: "2026-10-31"
+updatedDate: "2026-12-04"
 heroImage: "../../assets/lot3/mblock5-download-hero.webp"
 amazonPreset: mbot
 articleJsonLd: true

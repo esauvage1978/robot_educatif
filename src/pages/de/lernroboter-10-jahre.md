@@ -1,8 +1,8 @@
 ---
 layout: ../../layouts/DePost.astro
 title: "Lernroboter 10 Jahre: die 6 besten (2026)"
-description: "Welcher Roboter mit 10 Jahren? mBot2, Ranger, Codey Rocky: Niveau, Sprachen und unsere Nr. 1."
-updated: "29. Oktober 2026"
+description: "Welcher Lernroboter mit 10 Jahren? Vergleich von mBot2, mBot, Ranger und Codey Rocky im Überblick: Niveau, Sprachen, Aufbauzeit und unsere Empfehlung 2026."
+updated: "4. Dezember 2026"
 ---
 
 Einige Links sind Partnerlinks. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision, ohne Mehrkosten für Sie. Ein Preis steht hier bewusst nicht. Prüfen Sie den Tagespreis bei Amazon.de. Angaben aus Frankreich werden hier nicht als deutscher Preis ausgegeben.
@@ -44,7 +44,11 @@ Budget da, der Roboter soll Jahre bleiben: mBot2. Bei Blöcken bleiben: mBot. Me
 
 Mit [12 Jahren](/de/lernroboter-12-jahre/) werden Raspberry Pi und ein längerer Arduino-Aufbau zum Thema. Erstes Programm beim mBot: [erstes mBot-Programm](/de/erstes-mbot-programm/).
 
-## Fragen
+## FAQ
+
+### Welcher Roboter mit 10 Jahren?
+
+**mBot2** für Blöcke und Python, **mBot** wenn Sie vor allem bei Blöcken bleiben. Vor dem ersten Einsatz [mBlock 5 installieren](/de/mblock-5-installieren-windows/).
 
 ### Ist Python mit 10 Pflicht?
 
@@ -54,7 +58,10 @@ Nein. Blöcke genügen. Python ist der Grund für mBot2, wenn derselbe Roboter i
 
 Den ersten Aufbau gemeinsam machen. Eine halbe Stunde mit der Anleitung ist normal. Danach kann das Kind die Programmierung führen.
 
-## Häufige Fragen
+### Reicht der ursprüngliche mBot?
 
-### Welcher Roboter mit 10 Jahren?
-**mBot2** für Blöcke und Python, **mBot** wenn Sie vor allem bei Blöcken bleiben. Vor dem ersten Einsatz [mBlock 5 installieren](/de/mblock-5-installieren-windows/).
+Ja, wenn das Kind bei den Blöcken bleibt und das Budget enger ist. Die Laufzeit mit AA ist kürzer, und Python hat weniger Spielraum als beim mBot2.
+
+### Ist der ELEGOO Smart Robot Car mit 10 geeignet?
+
+Der Hersteller nennt 13+. Mit 10 nur kaufen, wenn Sie Verdrahtung und Arduino IDE führen: das ist kein Scratch-Spielzeug.

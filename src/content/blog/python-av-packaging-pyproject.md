@@ -2,7 +2,7 @@
 title: "Python avancé — packaging moderne avec pyproject.toml"
 description: "Packaging Python moderne : pyproject.toml, métadonnées PEP 621, wheel et commande console. Vingt exercices pour livrer un petit outil utilisable en console."
 pubDate: 2026-03-29
-updatedDate: 2026-03-29
+updatedDate: 2026-12-04
 series: Python avancé
 seriesOrder: 6
 tags: ["Python", "Programmation", "Avancé"]
@@ -249,6 +249,29 @@ dev = ["pytest>=7"]</code></pre>
 ## Fin du parcours avancé
 
 Projet guidé : [Analyseur de journal CLI](/programmation/projet-python-avance-journal) — met en œuvre packaging, typage et modules avancés.
+
+
+## FAQ
+
+### Pourquoi passer à pyproject.toml ?
+
+C’est le fichier unique reconnu par les outils modernes (pip, build, setuptools, hatch, uv) pour les métadonnées et la compilation. Un `setup.py` seul ne suffit plus pour un paquet propre.
+
+### Comment déclarer une commande console ?
+
+Dans `[project.scripts]` (PEP 621) : `mon-outil = "monpkg.cli:main"`. Après `pip install .`, la commande est disponible dans l’environnement.
+
+### Faut-il encore un setup.py ?
+
+Non pour un projet nouveau. `pyproject.toml` + un backend (`setuptools` ou `hatchling`) suffisent à produire une wheel et un sdist.
+
+### Wheel ou sdist : que publier ?
+
+Publiez les deux sur PyPI : la wheel s’installe plus vite, le sdist permet de reconstruire. Les vingt exercices de cette leçon couvrent les deux.
+
+### uv remplace-t-il pip et setuptools ?
+
+`uv` accélère l’installation et le verrouillage des dépendances, mais il s’appuie toujours sur les métadonnées de `pyproject.toml`. Il ne remplace pas le fichier, il le consomme.
 
 ## Amazon (partenaire)
 
