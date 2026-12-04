@@ -103,6 +103,7 @@ const bfHref = isNl
 				<ul>
 					<li><a href={withBase('/nl/prijsdalingen/')}>Prijsdalingen</a></li>
 					<li data-nav="partenaires"><a href={partenairesHref}>{partenairesLabel}</a></li>
+					<li data-nav="produit-en-test"><a href={withBase(isNl ? '/nl/partnership/' : isDe ? '/de/partnerschaft/' : isIt ? '/it/partnership/' : isEs ? '/es/colaboracion/' : isAnglo ? '/en/partnership/' : '/partenariat/')}>{isNl ? 'Een product aanbieden om te testen' : isDe ? 'Ein Produkt zum Testen anbieten' : isIt ? 'Proporre un prodotto da testare' : isEs ? 'Proponer un producto para probarlo' : isAnglo ? 'Offer a product for testing' : 'Proposer un produit à tester'}</a></li>
 					<li><a href={withBase('/en/smart-home/')}>Slim huis</a></li>
 					<li><a href={withBase('/en/')}>Engelse gidsen</a></li>
 				</ul>
@@ -140,6 +141,7 @@ const bfHref = isNl
 				<ul>
 					<li><a href={withBase('/it/note-legali/')}>Note legali</a></li>
 					<li><a href={withBase('/contact/')} hreflang="fr">Contatto (FR)</a></li>
+					<li data-nav="produit-en-test"><a href={withBase('/it/partnership/')}>Proporre un prodotto da testare</a></li>
 					<li><a href={withBase('/politique-de-confidentialite/')} hreflang="fr">Privacy (FR)</a></li>
 					<li><a href={withBase('/')} hreflang="fr" lang="fr">Version française</a></li>
 				</ul>
@@ -182,6 +184,7 @@ const bfHref = isNl
 				<ul>
 					<li><a href={withBase('/es/aviso-legal/')}>Aviso legal</a></li>
 					<li><a href={withBase('/contact/')} hreflang="fr">Contacto (FR)</a></li>
+					<li data-nav="produit-en-test"><a href={withBase('/es/colaboracion/')}>Proponer un producto para probarlo</a></li>
 					<li><a href={withBase('/politique-de-confidentialite/')} hreflang="fr">Privacidad (FR)</a></li>
 					<li><a href={withBase('/')} hreflang="fr" lang="fr">Version française</a></li>
 				</ul>
@@ -215,6 +218,7 @@ const bfHref = isNl
 				<ul>
 					<li><a href={withBase('/de/impressum/')}>Impressum</a></li>
 					<li><a href={withBase('/contact/')} hreflang="fr">Kontakt (FR)</a></li>
+					<li data-nav="produit-en-test"><a href={withBase('/de/partnerschaft/')}>Ein Produkt zum Testen anbieten</a></li>
 					<li><a href={withBase('/politique-de-confidentialite/')} hreflang="fr">Datenschutz (FR)</a></li>
 					<li><a href={withBase('/')} hreflang="fr" lang="fr">Version française</a></li>
 				</ul>
@@ -248,6 +252,7 @@ const bfHref = isNl
 				<ul>
 					<li><a href={withBase('/contact/')} hreflang="fr">Contact</a></li>
 					<li data-nav="partenaires-en"><a href={partenairesHref}>{partenairesLabel}</a></li>
+					<li data-nav="produit-en-test"><a href={withBase(isNl ? '/nl/partnership/' : isDe ? '/de/partnerschaft/' : isIt ? '/it/partnership/' : isEs ? '/es/colaboracion/' : isAnglo ? '/en/partnership/' : '/partenariat/')}>{isNl ? 'Een product aanbieden om te testen' : isDe ? 'Ein Produkt zum Testen anbieten' : isIt ? 'Proporre un prodotto da testare' : isEs ? 'Proponer un producto para probarlo' : isAnglo ? 'Offer a product for testing' : 'Proposer un produit à tester'}</a></li>
 					<li><a href={withBase('/mentions-legales/')} hreflang="fr">Legal notice (FR)</a></li>
 					<li><a href={withBase('/politique-de-confidentialite/')} hreflang="fr">Privacy (FR)</a></li>
 					<li><a href={withBase('/')} hreflang="fr" lang="fr">Version française</a></li>
@@ -295,7 +300,7 @@ const bfHref = isNl
 				<h3>Le site</h3>
 				<ul>
 					<li><a href={withBase('/about/')}>À propos</a></li>
-					<li><a href={withBase('/partenariat/')}>Partenariat</a></li>
+					<li><a href={withBase('/partenariat/')}>Proposer un produit à tester</a></li>
 					<li data-nav="partenaires"><a href={partenairesHref}>{partenairesLabel}</a></li>
 					<li><a href={withBase('/codes-promo/')}>Codes promo et bons plans</a></li>
 					<li><a href={withBase('/contact/')}>Contact</a></li>

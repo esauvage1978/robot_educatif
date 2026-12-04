@@ -1,0 +1,54 @@
+---
+import BaseHead from '../../components/BaseHead.astro';
+import Footer from '../../components/Footer.astro';
+import Header from '../../components/Header.astro';
+import PageColumns from '../../components/PageColumns.astro';
+import ShareBarVisuel from '../../components/ShareBarVisuel.astro';
+import ProduitEnTestCorps from '../../components/produit-en-test/ProduitEnTestCorps.astro';
+import TEXTES from '../../components/produit-en-test/produit-en-test.json';
+import SITES from '../../components/produit-en-test/sites-produit-en-test.json';
+import { withBase } from '../../lib/siteUrl';
+
+const lang = 'de' as const;
+const S = (SITES as any).robot_educatif;
+const T = (TEXTES as any)[lang];
+const home = { fr: '/', en: '/en/', de: '/de/', it: '/it/', es: '/es/', nl: '/nl/' }[lang]!;
+const accueil = { fr: 'Accueil', en: 'Home', de: 'Startseite', it: 'Home', es: 'Inicio', nl: 'Home' }[lang]!;
+const htmlLang = { fr: 'fr', en: 'en', de: 'de', it: 'it', es: 'es', nl: 'nl' }[lang]!;
+const pageUrl = new URL(Astro.url.pathname, Astro.site ?? 'https://robot-educatif.fr').href;
+---
+
+<!doctype html>
+<html lang={htmlLang}>
+	<head>
+		<BaseHead title={T.title} description={T.description} />
+	</head>
+	<body>
+		<Header />
+		<main>
+			<PageColumns sommaire={false}>
+				<nav class="pet-fil" aria-label={accueil}>
+					<a href={withBase(home)}>{accueil}</a>
+					<span aria-hidden="true"> › </span>
+					<span>{T.h1}</span>
+				</nav>
+				<div class="pet-page prose">
+					<p class="pet-kicker">{T.kicker}</p>
+					<h1>{T.h1}</h1>
+					<p class="pet-chapo">{T.chapo}</p>
+					<p class="pet-meta">{T.maj}</p>
+					<ProduitEnTestCorps lang={lang} nom={S.nom} theme={S.theme[lang]} langues={S.langues[lang]} contact="/contact/" />
+					<ShareBarVisuel url={pageUrl} title={T.title} description={T.description} lang={lang} />
+				</div>
+			</PageColumns>
+		</main>
+		<Footer />
+	</body>
+</html>
+<style is:global>
+	.pet-fil { padding: 1rem 0 0; font-size: 0.95rem; max-width: 74rem; margin-inline: auto; }
+	.pet-page { max-width: 74rem; margin-inline: auto; padding: 1rem 0 3rem; }
+	.pet-kicker { font-weight: 700; text-transform: uppercase; letter-spacing: .04em; font-size: .8rem; }
+	.pet-chapo { font-size: 1.15rem; }
+	.pet-meta { font-size: .85rem; opacity: .8; }
+</style>

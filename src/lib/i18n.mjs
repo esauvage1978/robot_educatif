@@ -17,6 +17,7 @@ const DOMOTIQUE_LANG_PAIRS = Object.entries(DOMOTIQUE_SLUGS).map(([frSlug]) => (
 
 // Paires FR/EN pour hreflang et sélecteur de langue (chemins sans base).
 const STATIC_LANG_PAIRS = [
+	{ fr: '/partenariat/', en: '/en/partnership/', uk: '/uk/partnership/', ca: '/ca/partnership/', de: '/de/partnerschaft/', it: '/it/partnership/', es: '/es/colaboracion/', nl: '/nl/partnership/' },
 	{ fr: '/', en: '/en/', uk: '/uk/', ca: '/ca/', de: '/de/', it: '/it/', es: '/es/', nl: '/nl/' },
 	{ fr: '/belgique/' },
 	{ fr: '/suisse/' },
