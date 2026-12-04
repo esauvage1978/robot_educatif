@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/DePost.astro
 title: "Zigbee2MQTT oder ZHA in Home Assistant: welche Lösung?"
-description: "ZHA vs Zigbee2MQTT in Home Assistant: Unterschiede, USB-Stick mit Verlängerung, Mosquitto, typische Fehler — ohne erfundene Reichweiten."
+description: "Home Assistant: ZHA oder Zigbee2MQTT? Unterschiede bei Einrichtung, MQTT-Broker, Geräteunterstützung und Wechsel, USB-Stick und typische Fehler im Überblick."
 updated: "3. November 2026"
 ---
 
@@ -112,3 +112,20 @@ Migration **ohne Neukopplung** ist offiziell nur **innerhalb ZHA** (Stick tausch
 Weiter: [Home Assistant Pi 5](/de/smart-home/home-assistant-raspberry-pi-5-installation/), [Temperatursensor](/de/smart-home/zigbee-temperatursensor/), [Steckdosen](/de/smart-home/smarte-steckdosen/).
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)
+## FAQ
+
+### ZHA oder Zigbee2MQTT: was ist besser für Einsteiger?
+
+**ZHA**: Es ist in Home Assistant integriert und braucht keinen MQTT-Broker. Für 5 bis 20 Standardgeräte ist ZHA die einfachste Wahl.
+
+### Wann lohnt sich Zigbee2MQTT?
+
+Wenn Sie tüfteln, exotische Geräte nutzen oder MQTT auch außerhalb von Home Assistant verwenden möchten. Zigbee2MQTT hat eine eigene Weboberfläche und einen Online-Gerätekatalog.
+
+### Kann man von ZHA zu Zigbee2MQTT wechseln, ohne neu zu koppeln?
+
+Praktisch nein: Ein Wechsel zwischen ZHA und Zigbee2MQTT bedeutet **Neu-Pairing**. Eine Migration ohne Neukopplung ist offiziell nur innerhalb von ZHA möglich (Stick tauschen mit Backup). Legen Sie vorher ein vollständiges HA-Backup an.
+
+### Warum fallen Zigbee-Geräte immer wieder raus?
+
+Oft wegen Störungen durch WLAN oder eines schwachen Mesh. Fixieren Sie den WLAN-Kanal und ergänzen Sie **netzbetriebene Zigbee-Repeater** wie Schuko-Steckdosen. Eine Lampe, die am Wandschalter ausgeschaltet wird, schwächt das Mesh ebenfalls.

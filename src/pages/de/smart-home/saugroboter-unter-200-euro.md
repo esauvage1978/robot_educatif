@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/DePost.astro
-title: "Saugroboter unter 200 Euro: LiDAR und Home Assistant (2026)"
-description: "Leistungsfähige Saugroboter im Budget-Segment mit LiDAR und App — worauf Sie in DE achten sollten, ohne erfundene Preise. Roborock Q7 M5, Dreame, Xiaomi im Überblick."
+title: "Saugroboter und Wischroboter unter 200 Euro mit LiDAR (2026)"
+description: "Saugroboter und Wischroboter unter 200 Euro im Vergleich: Roborock Q7 M5 mit LiDAR, Dreame und Xiaomi, Wischfunktion, Home Assistant. Welche Modelle meiden?"
 updated: "24. Oktober 2026"
 ---
 
@@ -111,3 +111,20 @@ Mit etwas höherem Budget: Modelle mit **Auto-Entleerungsstation** — seltener 
 Weitere Saugroboter [bei Amazon.de suchen](https://www.amazon.de/dp/B0DT4FJJXM?tag=roboteducat00-21) (Werbelink).
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)
+## FAQ
+
+### Welcher Saugroboter unter 200 Euro ist empfehlenswert?
+
+Der **Roborock Q7 M5**: LiDAR-Navigation statt Zufallsfahren, laut Hersteller rund 4200 Pa Saugleistung und bis ca. 180 Minuten Laufzeit. Er lässt sich über die offizielle Roborock-Integration in Home Assistant einbinden.
+
+### Gibt es Saug- und Wischroboter unter 200 Euro?
+
+Ja, aber in dieser Preisklasse ist das Wischen nur eine **leichte Feuchtpflege** mit einem einfachen feuchten Pad, kein Scheuern. Der Q7 M5 hat ein solches Pad ohne Rotation.
+
+### Reicht ein Saugroboter bis 200 Euro für 200 m²?
+
+Die Laufzeit des Q7 M5 liegt laut Hersteller bei bis ca. 180 Minuten. Für große Flächen zählen vor allem eine gute Kartierung (LiDAR) und die Möglichkeit, das Laden und Weitersaugen automatisch zu steuern. Prüfen Sie die Herstellerangaben zum jeweiligen Modell.
+
+### Welche Saugroboter sollte man meiden?
+
+Reine **Zufallsnavigation** (nur Infrarot), unbekannte No-Name-Marken ohne Support in Deutschland und Modelle mit sehr niedriger Saugleistung für Teppich (unter 2000 Pa laut Hersteller).

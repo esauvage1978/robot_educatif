@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/EnPost.astro
 title: "Smart plugs for Home Assistant in the UK and US (2026 guide)"
-description: "How to choose a smart plug for a UK (Type G, 230V, 13A) or US (Type A/B, 120V, 15A) home: Zigbee vs Wi-Fi vs Matter, energy monitoring, certification and Home Assistant set-up."
+description: "Home Assistant smart plugs for UK (Type G, 230V, 13A) and US (Type A/B, 120V, 15A): Zigbee vs Wi-Fi vs Matter, energy monitoring and set-up with ZHA or Z2M."
 updated: "21 October 2026"
 ---
 
@@ -99,3 +99,20 @@ Shelly sells its plugs in **local versions** (UK Type G, US Type A/B, EU), with 
 Getting started from scratch? Read [smart home for beginners](/en/smart-home/getting-started/).
 
 [All smart-home guides](/en/smart-home/)
+## FAQ
+
+### What are the best smart plugs for Home Assistant?
+
+A **Zigbee** plug if you already run Home Assistant with a [Zigbee dongle](/en/smart-home/best-zigbee-dongle-home-assistant/): it works locally and acts as a mesh repeater. A **Matter** plug (Wi-Fi or Thread) if you want to avoid lock-in, since it also works with Apple Home, Google Home, Alexa and SmartThings.
+
+### How do I add a smart plug to Home Assistant?
+
+For a Zigbee plug, open the ZHA or Zigbee2MQTT integration, choose *Add device*, then hold the plug's button until its LED flashes. For a Wi-Fi plug, set it up with the maker's app first (Shelly is discovered automatically on the local network). For a Matter plug, scan the Matter QR code from the Home Assistant companion app.
+
+### Can I use the same smart plug in the UK and the US?
+
+No. UK plugs are Type G, 230 V, 13 A; US plugs are Type A/B, 120 V, 15 A. Buy the version made for your country's socket and voltage.
+
+### What can a smart plug with energy monitoring do?
+
+It can tell when an appliance has finished: for example, when the washing machine's power drops below a few watts for two minutes, Home Assistant sends a phone notification. It can also cut standby power at night on a schedule.

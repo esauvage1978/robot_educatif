@@ -1,6 +1,6 @@
 ---
-title: "Robot aspirateur : navigation LiDAR, caméra ou gyroscope, ce qui change vraiment"
-description: "Comment un robot aspirateur se repère : navigation aléatoire, gyroscope, caméra (vSLAM) ou LiDAR, et évitement d'obstacles. Tableau comparatif, impact sur la cartographie, le nettoyage par pièce et la domotique."
+title: "Aspirateur robot navigation intelligente : LiDAR ou caméra ?"
+description: "Aspirateur robot à navigation intelligente : LiDAR, caméra (vSLAM) ou gyroscope et évitement d’obstacles. Comparatif, effet sur la carte et nettoyage par pièce."
 pubDate: 2026-10-23T00:00:00Z
 category: "robots-aspirateurs"
 priority: 12
@@ -77,3 +77,20 @@ La navigation sert à se repérer ; l'**évitement d'obstacles** sert à ne pas 
 ## Navigation et domotique
 
 Une carte précise, c'est ce qui permet à Home Assistant de dire « nettoie la cuisine » plutôt que « nettoie tout ». La disponibilité du nettoyage par pièce dépend de l'intégration de la marque : voir notre tableau [robots aspirateurs compatibles Home Assistant](/domotique/robot-aspirateur-compatible-home-assistant/). Pour la serpillière et les stations, voir [robot aspirateur laveur](/domotique/robot-aspirateur-laveur-serpilliere-station/).
+## FAQ
+
+### Qu'est-ce que la navigation LiDAR sur un robot aspirateur ?
+
+Un laser rotatif, logé dans une tourelle sur le dessus du robot, mesure les distances à 360°. Le robot dessine une carte précise de la maison, se relocalise vite s'il est déplacé et fonctionne dans l'obscurité. La tourelle ajoute de la hauteur : vérifiez qu'il passe sous vos meubles bas.
+
+### Un robot aspirateur avec caméra se repère-t-il aussi bien ?
+
+La caméra (vSLAM) reconnaît des repères visuels comme le plafond ou les meubles et permet aussi une carte et le nettoyage par pièce. En revanche, son fonctionnement dépend de l'éclairage, alors que le LiDAR fonctionne dans le noir.
+
+### Quelle navigation pour un robot aspirateur « intelligent » ?
+
+Le LiDAR, ou la caméra vSLAM si la pièce est éclairée. Les robots à navigation aléatoire ou à gyroscope ne gardent pas de carte précise et passent plusieurs fois au même endroit ou oublient des zones.
+
+### La navigation change-t-elle l'intégration à la domotique ?
+
+Oui. Une carte précise permet à Home Assistant de lancer le nettoyage d'une seule pièce. La disponibilité du nettoyage par pièce dépend de l'intégration de la marque : voir [robots aspirateurs compatibles Home Assistant](/domotique/robot-aspirateur-compatible-home-assistant/).
