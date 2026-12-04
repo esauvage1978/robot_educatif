@@ -1,0 +1,71 @@
+---
+/**
+ * Page « Envoyer un produit en test » (marques) — corps commun, 6 langues.
+ * Textes : produit-en-test.json (généré). Site : nom, theme, langues, contact de l'édition.
+ */
+import TEXTES from './produit-en-test.json';
+
+interface Props {
+  lang: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+  nom: string;
+  theme: string;
+  langues: string;
+  contact: string;
+  email?: string;
+}
+const { lang, nom, theme, langues, contact, email } = Astro.props;
+const T = (TEXTES as Record<string, any>)[lang] ?? (TEXTES as Record<string, any>).fr;
+const rempl = (s: string) => s.replace('{nom}', nom).replace('{theme}', theme).replace('{langues}', langues);
+---
+<div class="pet">
+  <h2 id="pourquoi">{T.site_h}</h2>
+  <p>{rempl(T.site_p1)}</p>
+  <p>{T.site_p2}</p>
+
+  <h2 id="charte">{T.charte_h}</h2>
+  <ul class="pet-charte">
+    {T.charte.map((li: string) => <li set:html={li} />)}
+  </ul>
+  <p>{T.charte_fin}</p>
+
+  <h2 id="deroule">{T.steps_h}</h2>
+  <h3>{T.accept_h}</h3>
+  <p>{T.accept_intro}</p>
+  <ul>
+    {T.accept.map((li: string) => <li>{li}</li>)}
+  </ul>
+  <p><strong>{T.accept_fin}</strong></p>
+  <ol class="pet-etapes">
+    {T.steps.map((li: string) => <li>{li}</li>)}
+  </ol>
+  <h3>{T.get_h}</h3>
+  <ul>
+    {T.get.map((li: string) => <li>{li}</li>)}
+  </ul>
+
+  <section class="pet-cta" id="proposer">
+    <p class="pet-cta-titre">{T.cta_h}</p>
+    <p>{T.cta_p}</p>
+    <p class="pet-cta-actions">
+      <a class="pet-btn" href={contact}>{T.cta_btn}</a>
+      {email && <a class="pet-mail" href={`mailto:${email}`}>{email}</a>}
+    </p>
+  </section>
+
+  <p class="pet-secondaire">{T.secondaire}</p>
+  <p class="pet-signature"><strong>{T.signature}</strong></p>
+</div>
+<style>
+  .pet { max-width: none; }
+  .pet h2 { margin-top: 2.2rem; }
+  .pet h3 { margin-top: 1.4rem; }
+  .pet li { margin: .35rem 0; }
+  .pet-cta { margin-top: 2.2rem; padding: 1.25rem 1.4rem; border: 1px solid #e5e0d6; border-left: 5px solid #0f2a44; border-radius: 14px; background: #fff; }
+  .pet-cta h2 { margin-top: 0; }
+  .pet-cta-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.2rem; }
+  .pet-btn { display: inline-block; padding: .7rem 1.2rem; border-radius: 999px; background: #0f2a44; color: #fff !important; font-weight: 700; text-decoration: none; }
+  .pet-btn:hover { filter: brightness(1.12); }
+  .pet-cta-titre { font-size: 1.4rem; font-weight: 800; margin: 0 0 .6rem; }
+  .pet-secondaire { margin-top: 1.8rem; font-size: .92rem; opacity: .85; }
+  .pet-signature { margin-top: .6rem; }
+</style>
