@@ -290,7 +290,7 @@ function echapper(s) {
   return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
 
-const HORS_ARTICLE = /\/(affiliation|affiliate|affiliazione|afiliacion|transpar|werbehinweis|mentions|impressum|privacy|confidential|cookies|contact|kontakt|contatti|contacto|a-propos|about|ueber-uns|chi-siamo|partenariat|partnership|404)(\/|$)/;
+const HORS_ARTICLE = /\/(affiliation|affiliate|affiliazione|afiliacion|transpar|werbehinweis|mentions|impressum|privacy|confidential|cookies|contact|kontakt|contatti|contacto|a-propos|about|ueber-uns|chi-siamo|partenariat|partnership|annoncer|advertise|werben|pubblicita|anunciar|adverteren|404)(\/|$)/;
 
 /** Liens éditoriaux manuels quand la détection automatique ne trouve rien (B08). */
 const EDITORIAL_LINKS = {
