@@ -101,3 +101,21 @@ Keines der beiden Geräte hat Zigbee eingebaut. Stecken Sie einen USB-Koordinato
 **Fazit:** Green für null Aufwand; Pi 5 für Leistung und Flexibilität.
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)
+
+## FAQ
+
+### Gibt es einen Nachfolger des Home Assistant Green?
+
+Diese Seite vergleicht den Green mit dem Raspberry Pi 5 anhand der offiziellen Seiten, geprüft am 21. Oktober 2026. Ob ein Nachfolger angekündigt ist, lesen Sie direkt auf der [offiziellen Seite des Home Assistant Green](https://www.home-assistant.io/green/).
+
+### Home Assistant Green als Alternative zum Raspberry Pi 5: wann lohnt es sich?
+
+Wenn Sie eine **leise, fertige Box** möchten, die Sie nur per Ethernet und Strom anschließen und dann unter homeassistant.local:8123 öffnen. Für mehr Leistung (8 GB RAM), eine NVMe-SSD oder die GPIO-Leiste ist der Raspberry Pi 5 die flexiblere Wahl, allerdings müssen Netzteil, Gehäuse, Kühler und Speicher ergänzt werden.
+
+### Hat der Home Assistant Green WLAN?
+
+Nein, der Green hat **nur Ethernet**. Für eine Smart-Home-Zentrale ist eine Kabelverbindung ohnehin die stabilere Lösung.
+
+### Kann ich Zigbee-Geräte mit dem Green oder dem Pi 5 steuern?
+
+Nicht direkt: Keines der beiden Geräte hat Zigbee eingebaut. Sie brauchen einen USB-Zigbee-Koordinator an einem kurzen Verlängerungskabel, siehe [der beste Zigbee-Stick für Home Assistant](/de/smart-home/bester-zigbee-stick-home-assistant/).
