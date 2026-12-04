@@ -1,6 +1,6 @@
 ---
-title: "S’inscrire sur mBlock 5"
-description: "Mettre l’interface en français, puis créer un compte mBlock : menu compte, e-mail, âge, mot de passe et confirmation — avec captures en français."
+title: "S’inscrire sur mBlock 5 : compte, e-mail et âge"
+description: "S’inscrire sur mBlock 5 : interface en français, e-mail, âge, mot de passe, confirmation par courriel et captures d’écran. Un guide gratuit, pas à pas."
 pubDate: "2020-04-07"
 heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
 amazonPreset: scratch
@@ -127,7 +127,7 @@ Une fois connecté, vous pourrez enchaîner sur un [premier programme pour le mB
 
 **À lire aussi** : [mBlock ou Scratch ?](/mblock-vs-scratch-lequel-choisir/)
 
-## FAQ : s'inscrire sur mBlock
+## FAQ
 
 ### Faut-il un compte mBlock pour programmer ?
 
@@ -144,3 +144,8 @@ Vérifiez le dossier des courriers indésirables et que l'adresse saisie est cor
 ### mBlock est-il gratuit ?
 
 L'éditeur mBlock est gratuit. Certains services ou contenus peuvent être payants : vérifiez sur le site officiel de Makeblock avant de souscrire quoi que ce soit.
+
+
+### Peut-on s’en servir à l’école sans adresse personnelle ?
+
+Oui, pour programmer sans compte. Si un compte est exigé par l’établissement, un enseignant ou un parent le crée avec une adresse autorisée par la charte, et l’élève enregistre aussi une copie .mblock en local.

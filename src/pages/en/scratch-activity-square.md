@@ -162,7 +162,7 @@ You have just discovered a useful rule: for a regular shape with n sides, you re
 
 If this first program was fun, the next step on a real robot is the [first mBot program](/en/first-mbot-program/). And if you hesitate between the two programs, read [mBlock or Scratch: which one should you choose?](/en/mblock-vs-scratch/).
 
-## Frequently asked questions
+## FAQ
 
 ### How do you draw a square in Scratch?
 
@@ -179,5 +179,9 @@ No, the motion, control and pen blocks are the same, because mBlock 5 is built o
 ### The sprite draws no line. What should I do?
 
 Check that the block that puts the pen down (“pen down”) runs before the movements, and that it is not followed by a block that lifts the pen too early. Also check that the Pen extension has been added.
+
+### Can I change the size of the square?
+
+Yes. Change the number of steps in the “move … steps” block: 100 draws a smaller square, 300 a larger one. Keep the 90° turns, or the figure will no longer be a square. If the sprite leaves the stage, start closer to the centre.
 
 *Author: Emmanuel Sauvage.*

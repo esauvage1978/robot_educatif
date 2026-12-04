@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/ItPost.astro
 title: "Robot programmabile 12 anni: mBot2, ELEGOO o Raspberry Pi 5"
-description: "Tre strade a 12–14 anni: mBot2, ELEGOO Smart Robot Car V4.0 e Raspberry Pi 5. Controllate il prezzo del giorno su Amazon.it."
+description: "A 12–14 anni, tre strade: mBot2 per blocchi e Python, kit ELEGOO per Arduino con un adulto, o Raspberry Pi 5. Come scegliere, senza un prezzo inventato."
 updated: "9 novembre 2026"
 ---
 
@@ -45,7 +45,11 @@ mBot2: il robot si muove da un programma a blocchi e da un breve esempio Python.
 
 La [guida dei 14 anni](/it/robot-programmabile-14-anni/) è per i linguaggi di testo e i progetti che non stanno più in una sola scatola. La [panoramica](/it/miglior-robot-programmabile-per-bambini/) tiene visibili le opzioni più giovani.
 
-## Domande
+## FAQ
+
+### Quale robot programmabile a 12 anni per primo?
+
+**mBot2** per blocchi e poi Python. **ELEGOO** per Arduino con un adulto. **Raspberry Pi 5** se serve Linux e progetti lunghi.
 
 ### 12 anni sono troppo presto per Arduino?
 
@@ -55,7 +59,10 @@ Non per un kit con manuale, se un adulto guida il cablaggio. Troppo presto è un
 
 Uno dei due. Due piattaforme vogliono due configurazioni e un robot che non si finisce. La seconda si aggiunge quando la prima è davvero usata.
 
-## Domande frequenti
+### Serve già Python a 12 anni?
 
-### Quale robot programmabile a 12 anni per primo?
-**mBot2** per blocchi e poi Python. **ELEGOO** per Arduino con un adulto. **Raspberry Pi 5** se serve Linux e progetti lunghi.
+No. Si può iniziare a blocchi su mBot2 e passare a Python quando il progetto lo chiede. Python subito ha senso se l'obiettivo è proprio imparare il testo, non solo far muovere il robot.
+
+### Dove controllo il prezzo?
+
+Sulla scheda del venditore, il giorno dell'acquisto. Non indichiamo un prezzo fisso: le offerte Amazon.it cambiano spesso.
