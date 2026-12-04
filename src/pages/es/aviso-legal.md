@@ -9,9 +9,9 @@ Traducción al español de las [mentions légales francesas](/mentions-legales/)
 
 ## 1. Editor
 
-El sitio ROBOT éducatif (en adelante, «el sitio») está editado por **Emmanuel SAUVAGE**, Erquinghem-Lys (Francia), responsable del tratamiento en el sentido del Reglamento (UE) 2016/679 (RGPD) para los tratamientos de datos personales descritos en la política de privacidad.
+El sitio ROBOT éducatif (en adelante, «el sitio») está editado por **Sauvtek SARL**, SARL con un capital social de 1.000 € (Francia). Domicilio social: 10 rue des Acacias, 59193 Erquinghem-Lys, France. SIRET: 133 473 710 00019. IVA: FR01133473710. Director de la publicación: Emmanuel SAUVAGE. Sitio: [sauvtek.com](https://sauvtek.com).
 
-Web / contacto: [emmanuelsauvage.fr](https://emmanuelsauvage.fr/)
+Web / contacto: [sauvtek.com](https://sauvtek.com/)
 
 El desarrollo técnico y el mantenimiento del sitio también corren a cargo de Emmanuel SAUVAGE.
 
@@ -31,7 +31,7 @@ Algunos enlaces del sitio son enlaces de afiliación: si realizas una compra vá
 
 ## 5. Datos personales
 
-El tratamiento de los datos personales se describe en detalle en la [política de privacidad](/politique-de-confidentialite/) (en francés). Los usuarios disponen de los derechos de acceso, rectificación, supresión, limitación, oposición y portabilidad previstos en el RGPD, que pueden ejercer a través de los datos de contacto indicados en [emmanuelsauvage.fr](https://emmanuelsauvage.fr/).
+El tratamiento de los datos personales se describe en detalle en la [política de privacidad](/politique-de-confidentialite/) (en francés). Los usuarios disponen de los derechos de acceso, rectificación, supresión, limitación, oposición y portabilidad previstos en el RGPD, que pueden ejercer a través de los datos de contacto indicados en [sauvtek.com](https://sauvtek.com/).
 
 ## 6. Propiedad intelectual
 

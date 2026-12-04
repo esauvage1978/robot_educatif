@@ -9,9 +9,9 @@ Traduzione italiana delle [mentions légales francesi](/mentions-legales/) (vers
 
 ## 1. Editore
 
-Il sito ROBOT éducatif (di seguito "il sito") è pubblicato da **Emmanuel SAUVAGE**, Erquinghem-Lys (Francia), titolare del trattamento ai sensi del Regolamento (UE) 2016/679 (GDPR) per i trattamenti di dati personali descritti nell'informativa sulla privacy.
+Il sito ROBOT éducatif (di seguito "il sito") è pubblicato da **Sauvtek SARL**, SARL con capitale sociale di 1.000 € (Francia). Sede legale: 10 rue des Acacias, 59193 Erquinghem-Lys, France. SIRET: 133 473 710 00019. P. IVA: FR01133473710. Direttore della pubblicazione: Emmanuel SAUVAGE. Sito: [sauvtek.com](https://sauvtek.com).
 
-Sito / contatto: [emmanuelsauvage.fr](https://emmanuelsauvage.fr/)
+Sito / contatto: [sauvtek.com](https://sauvtek.com/)
 
 Lo sviluppo tecnico e la manutenzione del sito sono curati anch'essi da Emmanuel SAUVAGE.
 
@@ -31,7 +31,7 @@ Alcuni link del sito sono link di affiliazione: se effettuate un acquisto idoneo
 
 ## 5. Dati personali
 
-Il trattamento dei dati personali è descritto in dettaglio nell'[informativa sulla privacy](/politique-de-confidentialite/) (in francese). Gli utenti dispongono dei diritti di accesso, rettifica, cancellazione, limitazione, opposizione e portabilità previsti dal GDPR, esercitabili tramite i recapiti indicati su [emmanuelsauvage.fr](https://emmanuelsauvage.fr/).
+Il trattamento dei dati personali è descritto in dettaglio nell'[informativa sulla privacy](/politique-de-confidentialite/) (in francese). Gli utenti dispongono dei diritti di accesso, rettifica, cancellazione, limitazione, opposizione e portabilità previsti dal GDPR, esercitabili tramite i recapiti indicati su [sauvtek.com](https://sauvtek.com/).
 
 ## 6. Proprietà intellettuale
 
