@@ -130,3 +130,20 @@ Dreht sich der Roboter im Kreis, ist ein Motor vertauscht oder die beiden Motore
 Kompiliert der Sketch nicht, fehlt meist eine Bibliothek (AFMotor, Servo, NewPing) oder ein Semikolon oder eine Klammer. Bibliotheken kommen über die Bibliotheksverwaltung der IDE.
 
 Danach kann ein Teenager zur ESP32 wechseln und Sensoren an Home Assistant anschließen. Einstiege sind die [ESP32-Projektideen](/de/smart-home/esp32-smart-home-projektideen/) und der [ESPHome-Temperatursensor](/de/smart-home/esp32-esphome-temperatursensor/).
+## FAQ
+
+### Welcher Arduino-Roboterbausatz für Kinder?
+
+Das **ELEGOO Smart Robot Car V4.0**, das ELEGOO mit 13+ angibt: UNO-kompatible Platine, Ultraschallsensor, Linienverfolgung und Infrarot-Fernbedienung. Für jüngere Kinder ab etwa 8 Jahren ist der kleinere **ELEGOO Penguin Bot** die Arduino-Option dieser Seite, mit einem Erwachsenen daneben.
+
+### Ab welchem Alter eignet sich ein Arduino-Bausatz?
+
+Mit etwa **12 Jahren** ist C/C++ in der Arduino IDE ein vernünftiger Einstieg, mit 10 Jahren, wenn ein Erwachsener dabeisitzt. Darunter ist ein Roboter mit Blöcken wie der mBot meist der ruhigere Start. Die Tabelle « Passt das Alter? » zeigt die Empfehlung je Altersgruppe.
+
+### Arduino-Roboter oder mBot: was ist der Unterschied?
+
+Der **mBot** wird mit Blöcken in mBlock programmiert und ist in etwa 15 Minuten montiert. Ein **Arduino-Autobausatz** wird in C/C++ programmiert, die Montage ist technischer, und das Kind sieht, was jede Leitung tut. Der Arduino-Weg passt eher ab 12 Jahren, wenn es um Elektronik geht.
+
+### Der Arduino-Roboter fährt nicht, was tun?
+
+Wenn das Hochladen geklappt hat, sind oft die Zellen leer oder verkehrt eingelegt, der Schalter ist aus oder ein Motor verpolt. Erscheint kein Port, ein anderes USB-Kabel versuchen, denn manche Kabel laden nur. USB allein treibt die Motoren oft nicht an.
