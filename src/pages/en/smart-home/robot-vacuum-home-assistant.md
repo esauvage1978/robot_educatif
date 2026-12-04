@@ -118,3 +118,25 @@ Replace `vacuum.living_room_robot` with your entity id.
 No server yet? [Install Home Assistant on Raspberry Pi 5](/en/smart-home/install-home-assistant-raspberry-pi-5/).
 
 [All smart-home guides](/en/smart-home/)
+
+## FAQ
+
+### What is the best robot vacuum for Home Assistant?
+
+According to the Home Assistant docs summarised in the table above, **Roborock** is our pick: official integration, local control, room selection, and consumable and error reporting. For a budget model, see the Roborock Q7 M5 in [robot vacuums under $200](/en/smart-home/robot-vacuum-under-200/). Before buying, search the exact model on the brand's Home Assistant integration page.
+
+### How do I add a robot vacuum to Home Assistant?
+
+First connect the robot to your Wi-Fi with the maker's app. Then, in Home Assistant, open *Settings → Devices & services → Add integration*, search for the brand (Roborock, Roomba, Ecovacs, SwitchBot, Shark…) and follow the prompts. The robot then appears as a `vacuum` entity that automations can start or stop.
+
+### Can I add a Philips robot vacuum to Home Assistant?
+
+Philips is not among the brands listed in the Home Assistant vacuum integrations used for our table. Check the exact model on the [Home Assistant integrations page](https://www.home-assistant.io/integrations/#vacuum): without an official integration, only a community add-on from HACS may exist, as is the case for Dreame.
+
+### Does a robot vacuum work with Home Assistant without internet?
+
+Yes, if the integration is **local**: Roborock (after account setup), Roomba and Braava (local push) and older Xiaomi models via Xiaomi Miio. Ecovacs, SwitchBot and Shark go through the maker's cloud, so an outage or an API shutdown can break the integration.
+
+### Can Home Assistant clean only one room?
+
+Yes, if the integration supports room cleaning and the robot maps the home, which is easiest with [LiDAR navigation](/en/smart-home/robot-vacuum-navigation-lidar-camera-gyro/). You can then trigger a kitchen clean after meals from an automation.

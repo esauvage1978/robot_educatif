@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/ItPost.astro
-title: "Robot programmabile a 4 anni"
-description: "A 4 anni serve un robot robusto, senza schermo, con tasti grandi o carte illustrate. Niente kit da montare. Cosa controllare prima di ordinare."
+title: "Robot per bambini di 4 anni: quale scegliere (senza schermo)"
+description: "Robot per bambini di 4 anni: robot a tasti o a carte, senza schermo e senza kit da montare. Cosa controllare prima di ordinare e gli errori da evitare."
 updated: "29 ottobre 2026"
 ---
 
@@ -45,8 +45,7 @@ Comprare un kit con viti piccole. Il primo successo è un robot che si muove.
 
 La [guida per i 5 anni](/it/robot-programmabile-5-anni/) è il passo successivo. La [panoramica per età](/it/miglior-robot-programmabile-per-bambini/) mostra i robot più grandi.
 
-## Domande
-
+## FAQ
 ### Serve un tablet a 4 anni?
 
 No. Bastano tasti o carte.
@@ -54,3 +53,11 @@ No. Bastano tasti o carte.
 ### Quanto dura?
 
 Finché i percorsi si allungano. Molti bambini cambiano verso i 6 anni. Non è un acquisto sbagliato se i primi mesi sono stati brevi e giocosi.
+
+### Quale robot per bambini di 4 anni scegliere?
+
+Un **robot a tasti** come il Code & Go Robot Mouse, indicato dal produttore circa dai 4 anni, oppure un **robot a carte** come il Tale-Bot di Matatalab. Entrambi funzionano senza schermo e senza viti. Botley 2.0 è spesso indicato dai 5 anni.
+
+### Serve un robot programmabile con app a 4 anni?
+
+Meglio di no. A 4 anni l'app diventa l'attività principale e il bambino aspetta mentre si sistema il Bluetooth. Tasti grandi o carte spesse danno un risultato subito visibile.
