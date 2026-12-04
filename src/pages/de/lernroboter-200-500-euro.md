@@ -77,3 +77,21 @@ Codey Rocky wird auf manchen Übersichtsseiten neben dem Ranger genannt. In der 
 Mit 8 bis 10 Jahren ist der Ranger zu 189,99 € der ernsthafte fahrende Bausatz, dessen Preis am nächsten an dieser Seite liegt, auch wenn er knapp darunter bleibt. Mit 10 bis 14 Jahren kommt der Ultimate nur infrage, wenn die Anzeige des Tages zwischen 200 und 500 € liegt. Wer löten und stecken lernen will, nimmt den ELEGOO-Wagen zu 79,99 € in einem niedrigeren Budget. Ein Kurs oder ein Verein schaut auf fischertechnik, nachdem der Preis gelesen ist. Der Ohbot beantwortet eine Frage zu Stimme und Gesicht, nicht zu einem Rennen.
 
 Zwischen 200 und 500 € nennt der Stand vom 6. November 2026 keinen Gewinner. Die datierten Amazon.de-Preise liegen darunter. Ultimate, fischertechnik und Ohbot bleiben Kandidaten nur mit dem Preis des Tages.
+
+## FAQ
+
+### Welcher Lernroboter zwischen 200 und 500 € lohnt sich?
+
+Der Amazon.de-Stand vom 6. November 2026 nennt keinen eindeutigen Gewinner: mBot Ranger (189,99 €), mBot2 (158,90 €) und ELEGOO-Wagen (79,99 €) lagen darunter. mBot Ultimate, fischertechnik STEM Coding Robo Mission und Ohbot v2.1 bleiben Kandidaten, wenn ihr Tagespreis in der Spanne liegt.
+
+### Warum stehen mBot Ranger, mBot2 und ELEGOO auf dieser Seite, obwohl sie unter 200 € kosten?
+
+Zur Einordnung: Sie sind die nächsten datierten Preise unterhalb der Spanne. Wer weniger ausgeben möchte, findet dort eine passende Alternative, statt auf einen Preis zwischen 200 und 500 € zu warten.
+
+### Welcher Lernroboter passt zu welchem Alter?
+
+Mit 8 bis 10 Jahren kurze Missionen in Blöcken, etwa mit dem mBot Ranger. Mit 10 bis 14 Jahren längere Projekte mit Bedingungen und mehreren Sensoren, etwa mBot Ultimate oder fischertechnik. Ab 14 passen Arduino und Bausätze mit Wagen und Modulen.
+
+### Lohnt sich der Ohbot als Lernroboter?
+
+Der Ohbot ist ein Kopf mit Mimik und Stimme, er fährt nicht. Er passt zu Kindern von etwa 9 bis 15 Jahren, die sich für Gespräch und Interaktion interessieren, nicht für einen Parcours.

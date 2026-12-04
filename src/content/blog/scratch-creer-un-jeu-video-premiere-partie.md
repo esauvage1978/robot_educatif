@@ -1,6 +1,6 @@
 ---
-title: "Scratch : faire défiler un décor avec les flèches"
-description: "Partie 1 : dessiner un sol plus large que la scène, puis le déplacer de 5 pixels avec les flèches, des variables et une borne."
+title: "Créer un jeu sur Scratch : faire défiler un décor"
+description: "Créer un jeu sur Scratch, partie 1 : dessiner un sol plus large que la scène et le faire défiler de 5 pixels avec les flèches, des variables et une borne."
 pubDate: "2020-04-12"
 heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
 updatedDate: "2026-11-12"
@@ -63,3 +63,21 @@ Contrôle : drapeau vert, le sol est à gauche. La flèche droite le décale, pu
 ## 4. Continuer
 
 Ouvrez des exemples sur [Scratch](https://scratch.mit.edu/). Sur ce site : [le carré](/activite-scratch-le-carre/), [installer mBlock 5](/installer-mblock-5-sous-windows-10/), [premier programme mBot](/mon-premier-programme-mbot/).
+
+## FAQ
+
+### Comment créer un jeu sur Scratch avec un décor qui défile ?
+
+Commencez par le sol : dessinez un **lutin** plus large que la scène, au moins 7 000 pixels de large dans cette activité. Calculez ses positions de début et de fin avec des variables, puis déplacez-le de 5 pixels avec les flèches gauche et droite. Le personnage, les plateformes et le saut viennent ensuite.
+
+### Pourquoi le sol est-il un lutin et non un arrière-plan ?
+
+L’arrière-plan n’a pas la catégorie **Mouvement** : il ne peut pas changer de x. Un lutin, lui, se déplace vers la gauche quand on appuie sur la flèche droite, ce qui donne l’impression que le personnage avance.
+
+### Comment empêcher le décor de sortir de la scène ?
+
+Avec deux bornes calculées à partir de la largeur du sol : `decor_debut` pour le départ et `decor_fin` pour la fin. Le bloc **et** n’autorise le mouvement que si la flèche est pressée **et** que le sol n’a pas atteint la borne.
+
+### Scratch ou mBlock pour cette activité ?
+
+Les deux conviennent : mBlock reprend les blocs de Scratch, et l’activité utilise les mêmes catégories (Mouvement, Variables, Contrôle, Capteurs). Vous pouvez suivre les étapes dans [mBlock 5](/installer-mblock-5-sous-windows-10/) ou sur [Scratch](https://scratch.mit.edu/).
