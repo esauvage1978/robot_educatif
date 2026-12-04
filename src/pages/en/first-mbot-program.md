@@ -1,9 +1,9 @@
 ---
 layout: ../../layouts/EnPost.astro
 title: "Your first mBot program in mBlock 5 (step by step)"
-description: "Build, test and upload a first mBot program in mBlock 5: start-up event, wait until the on-board button is pressed, play a note, then connect by USB or Bluetooth and upload. Includes the project file."
-updated: "17 November 2026"
-schemaUpdated: "2026-11-17"
+description: "A first mBot program in mBlock 5: start-up event, wait until the on-board button is pressed, play a note, then upload over USB. Includes the project file."
+updated: "4 December 2026"
+schemaUpdated: "2026-12-04"
 faqSchema:
   - question: "What blocks do I need for a first mBot program?"
     answer: "Use the mBot start-up event, a wait-until block with the on-board button sensing block, then a play-note block. That is enough to prove connect, test and upload in mBlock 5."
@@ -13,6 +13,8 @@ faqSchema:
     answer: "Confirm you added the mBot (mCore) device in mBlock, update firmware over USB, then follow our Bluetooth troubleshooting guide if you switch to wireless."
   - question: "Where is the project file for this tutorial?"
     answer: "Download premier_programme.mblock from this page — the same block stack described in the step-by-step section."
+  - question: "Do I need an mBlock account?"
+    answer: "No. You can write and upload this first program offline. An account is only useful later for cloud saving and sharing."
 ---
 
 <script type="application/ld+json">
@@ -20,14 +22,14 @@ faqSchema:
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "headline": "Your first mBot program in mBlock 5 (step by step)",
-  "dateModified": "2026-11-17",
+  "dateModified": "2026-12-04",
   "inLanguage": "en"
 }
 </script>
 
 Some links on this page are affiliate links. Check today’s price on the shop page before you order.
 
-<p><em>Last updated 17 November 2026.</em></p>
+<p><em>Last updated 4 December 2026.</em></p>
 
 <div class="article-toc" role="navigation" aria-label="Table of contents">
 <p class="article-toc-title">Contents</p>
@@ -143,10 +145,14 @@ Start-up event, **wait until** + **on-board button pressed**, then **play note**
 
 **USB** for the first session and any firmware update. Add Bluetooth only after upload works.
 
-### mBlock does not see the robot
+### mBlock does not see the robot?
 
 Add **mBot (mCore)** in Devices, use a data USB cable, and read [mBlock Bluetooth troubleshooting](/en/mblock-bluetooth-troubleshooting/).
 
 ### Where is the sample file?
 
 **[premier_programme.mblock](/programmes/premier_programme.mblock)** on this page — open it in mBlock 5 to compare with your stack.
+
+### Do I need an mBlock account?
+
+No. You can write and upload this first program offline. An account is only useful later for cloud saving and sharing.

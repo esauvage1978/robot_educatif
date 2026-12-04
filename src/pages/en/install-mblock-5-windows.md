@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/EnPost.astro
 title: "How to install mBlock 5 on Windows 10 and 11 (step by step)"
-description: "Download and install mBlock 5, Makeblock's free block-coding app, on Windows 10 or 11: official download, SmartScreen and UAC prompts, and quick fixes."
+description: "Download and install mBlock 5, Makeblock’s free block-coding app, on Windows 10 or 11: official download, SmartScreen and UAC prompts, and quick fixes."
 updated: "3 December 2026"
 ---
 
