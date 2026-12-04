@@ -1,35 +1,112 @@
 {
   "generated": "2026-12-04",
-  "source": "Verification navigateur amazon.com (code postal 10001) et amazon.ca (M5V 3L9), lot 1. resultats_lot1_maj.csv prioritaire sur resultats_lot1.csv. Equivalents retenus uniquement apres comparaison du nom du produit source, sans mention a confirmer.",
+  "source": "Verification navigateur amazon.com (CP 10001) et amazon.ca (M5V 3L9), lots 1 et 2. resultats_lot1_maj.csv prioritaire sur lot 1. Equivalents retenus uniquement apres comparaison du nom du produit source, sans mention a confirmer, hors offres tiers a prix aberrant.",
   "meme_asin_dispo": {
-    "B083T58PKM": ["us", "ca"],
-    "B01A5YMCH4": ["us", "ca"],
-    "B083T5G5ZK": ["us"],
-    "B0919F9CKS": ["us", "ca"],
-    "B07CGH8NZ7": ["us", "ca", "de"],
-    "B0CK3L9WD3": ["us"],
-    "B0BBZY9L59": ["us", "ca"],
-    "B0B6P22YJC": ["us"],
-    "B0CXVKSG19": ["us"],
-    "B0FLJBVL5B": ["us"]
+    "B083T58PKM": [
+      "us",
+      "ca"
+    ],
+    "B01A5YMCH4": [
+      "us",
+      "ca"
+    ],
+    "B083T5G5ZK": [
+      "us",
+      "ca"
+    ],
+    "B0919F9CKS": [
+      "us",
+      "ca"
+    ],
+    "B07CGH8NZ7": [
+      "us",
+      "ca",
+      "de"
+    ],
+    "B0CK3L9WD3": [
+      "us"
+    ],
+    "B0BBZY9L59": [
+      "us",
+      "ca"
+    ],
+    "B0B6P22YJC": [
+      "us",
+      "ca"
+    ],
+    "B0CXVKSG19": [
+      "us",
+      "ca"
+    ],
+    "B0FLJBVL5B": [
+      "us"
+    ],
+    "B0GQMN8VLS": [
+      "us"
+    ],
+    "B0BYZP8NK2": [
+      "us"
+    ],
+    "B0D6Z4L6BW": [
+      "us"
+    ],
+    "B0CK2FCG1K": [
+      "ca"
+    ],
+    "B009UKZV0A": [
+      "us",
+      "ca"
+    ]
   },
   "equivalents": {
-    "B07XR98YYQ": { "us": "B0CCYLQZMB", "ca": "B00SK5RUQY" },
-    "B0CT4P893Q": { "us": "B0CSWB3V4Y" },
-    "B07KG4JHBH": { "us": "B01DY3OTHO" },
-    "B0H4ZSKDLR": { "us": "B0HMZLKG6P" },
-    "B0CR44FK54": { "us": "B0GYWJMNWK" },
-    "B01CD5VC92": { "us": "B01N13X8V1" }
+    "B07XR98YYQ": {
+      "us": "B0CCYLQZMB",
+      "ca": "B00SK5RUQY"
+    },
+    "B0CT4P893Q": {
+      "us": "B0CSWB3V4Y"
+    },
+    "B07KG4JHBH": {
+      "us": "B01DY3OTHO"
+    },
+    "B0H4ZSKDLR": {
+      "us": "B0HMZLKG6P"
+    },
+    "B0CR44FK54": {
+      "us": "B0GYWJMNWK"
+    },
+    "B01CD5VC92": {
+      "us": "B01N13X8V1"
+    },
+    "B0CM46P7MC": {
+      "us": "B0D3MFLNC1"
+    },
+    "B0G1ZKHX1W": {
+      "ca": "B0F2TFKP1K"
+    },
+    "B0BSXCLR8R": {
+      "us": "B0BXWZMQJ3"
+    }
   },
   "notes": {
     "ignores_a_confirmer": [
       "B09LYTM5BC US/CA (TaleBot / lots)",
-      "B078Y9RYM2 et B07474MMB5 US/CA (Elegoo V4 avec camera)"
+      "B078Y9RYM2 et B07474MMB5 US/CA (Elegoo V4 avec camera)",
+      "B01CD5VC92 CA, B01CO1HZJ6 CA, B0CT4P893Q CA, B00CMRR3AO US/CA, B0FJP15VML US"
     ],
-    "titre_different_non_retargetes": {
-      "B0CM46P7MC": "Attendu: alim officielle Raspberry Pi 5 27 W. Sur amazon.com: casque BabbleCom. Sur FR/DE/NL/IT/ES le releve prix-central confirme le bon produit (18,81 EUR FR le 2026-12-04). Pas d autre ASIN US/CA dans le releve. FR inchange.",
-      "B08W2JHFDB": "Attendu: LEGO Education SPIKE Essential. Lien probablement faux (US: cadeau Saint-Valentin). ASIN du bon produit dans le releve: B09LMS9YXX, indisponible FR et US. Non corrige.",
-      "B0DNMBPL5L": "Attendu: Beatbot AquaSense 2 Pro (piscinebot, y compris FR). Le releve FR confirme ce titre mais sans prix. Sur amazon.com: Beatbot Sora 70. Pas d autre ASIN US dans le releve. FR inchange."
+    "ignores_prix_aberrant_tiers": [
+      "B07QN7ZJF9 CA 2115 USD (Spike Prime, vendeur tiers)",
+      "B09LMS9YXX CA 694 CAD et US 693 USD (Spike Essential, offre tiers / pas d offre principale)",
+      "B002FY0GS0 CA 280 CAD (Camylle Eucalyptus)"
+    ],
+    "equivalent_ecarte": [
+      "B0CDCLMC6W US -> B0DKG52WQ4 : Tapo P110M mais en pack de 4, pas une prise seule"
+    ],
+    "titre_different": {
+      "B0CM46P7MC": "Alim officielle Pi 5 27 W. FR/DE/NL/IT/ES OK au releve. Sur /en/ remplace par B0D3MFLNC1 (23,95 USD, lot 2 extra). FR inchange.",
+      "B08W2JHFDB": "Attendu SPIKE Essential, lien probablement faux. B09LMS9YXX est le bon produit mais offres tiers a ~690 USD/CAD : non retargete.",
+      "B0DNMBPL5L": "AquaSense 2 Pro confirme FR sans prix. US introuvable au lot 2 extra. FR inchange.",
+      "B01CO1HZJ6": "US : autre produit (chargeur iPhone Guidit). Laisse tel quel, y compris equivalent a confirmer."
     }
   }
 }
