@@ -165,3 +165,20 @@ Para una placa más reciente (USB-C), consulta la [comparativa Pi 3 vs 4 vs 5](/
 **En resumen**: **Raspberry Pi Imager** + **Raspberry Pi OS**, **opciones avanzadas** para SSH/Wi‑Fi, **actualizaciones** `apt`, luego **SSH** y **VNC** según tus necesidades — tienes una base sana para todo lo que viene después en una **Raspberry Pi 3 Model B**.
 
 *Autor: Emmanuel Sauvage.*
+## FAQ
+
+### ¿Cómo configurar una Raspberry Pi 3 por primera vez?
+
+Prepara la tarjeta microSD con **Raspberry Pi Imager** (elige Raspberry Pi OS de 32 bits y, en las opciones avanzadas, Wi‑Fi, SSH y usuario), insértala, conecta la alimentación **micro-USB** y sigue el asistente del primer arranque. Después actualiza el sistema.
+
+### ¿Qué incluye un kit Raspberry Pi 3?
+
+Depende del vendedor. Lo imprescindible es la placa, una fuente **5 V / 2,5 A micro-USB** y una tarjeta microSD con el sistema. Muchos kits añaden carcasa y disipadores. Comprueba en la ficha el conector de alimentación (micro-USB en la Pi 3, no USB-C) antes de comprar.
+
+### ¿Qué sistema operativo elegir para una Raspberry Pi 3?
+
+**Raspberry Pi OS de 32 bits**: la Pi 3 Model B tiene 1 GB de RAM y el modo de 32 bits es el habitual en esta placa.
+
+### ¿Qué hacer con una Raspberry Pi 3?
+
+Aprender a programar (Python), proyectos **GPIO** (LED, botón, sensor), domótica ligera o un pequeño servidor web, NAS o VPN doméstica. Para multimedia 4K o un escritorio muy fluido, una Pi 4 o Pi 5 es más cómoda.
