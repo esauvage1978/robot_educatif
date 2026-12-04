@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/EsPost.astro
 title: "mBot vs mBot2: diferencias, precios y cuál elegir"
-description: "Comparativa mBot vs mBot2 2026: precios octubre, CyberPi, Python, RJ25 y mBuild. Qué robot Makeblock elegir por edad, presupuesto y accesorios."
+description: "Comparativa mBot vs mBot2 2026: precios de octubre, CyberPi, Python, RJ25 y mBuild. Qué robot Makeblock elegir por edad, presupuesto y accesorios reales."
 updated: "31 de octubre de 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
@@ -162,6 +162,10 @@ Si solo usas bloques básicos, la diferencia parece pequeña al principio. Compe
 ### ¿Otras marcas?
 
 [Mejor robot programable](/es/mejor-robot-programable-para-ninos/), [mBot vs LEGO](/es/mbot-vs-lego-robot/) o [mBot vs Codey Rocky](/en/mbot-vs-codey-rocky/).
+
+### ¿Se pueden mezclar accesorios de las dos generaciones?
+
+En general no. El mBot usa RJ25; el mBot2 usa mBuild. Sin un adaptador previsto por Makeblock, cada robot se queda con su propia familia de módulos.
 
 ---
 

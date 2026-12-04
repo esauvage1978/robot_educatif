@@ -303,3 +303,9 @@ Next: [Lesson 2: types, variables and constants](/en/arduino-c-types-variables/)
 
 **Same code on mBot mCore?**  
 Logic is identical; mBlock may wrap Makeblock libraries—see [mBot vs mBot2](/en/mbot-vs-mbot2/).
+
+**What is a sketch?**  
+A sketch is the Arduino program: `setup()` runs once at start, then `loop()` repeats. Your logic lives between those two functions.
+
+**Why is `loop()` empty in some exercises?**  
+Because lesson 1 first shows `setup()` and Serial. Anything that should repeat — blink, measure, wait — belongs in `loop()` after that.

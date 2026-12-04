@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/EsPost.astro
 title: "Test Homey Pro mini: unboxing e instalación (parte 1)"
-description: "Homey Pro mini en casa: contenido de la caja, conectividad, Ethernet e instalación paso a paso en la app. Listo en unos 15 minutos."
+description: "Homey Pro mini en casa: contenido de la caja, conectividad, Ethernet e instalación paso a paso en la app Homey. Listo en unos quince minutos, sin dongle extra."
 updated: "17 de noviembre de 2026"
 ---
 
@@ -77,7 +77,7 @@ Capturas del asistente (mismas imágenes que la versión francesa): bienvenida, 
 
 Ficha oficial: [Homey Pro mini](https://homey.app/es-es/homey-pro-mini/).
 
-## Preguntas frecuentes {#faq}
+## FAQ {#faq}
 
 ### ¿Adaptador Ethernet para el mini?
 
@@ -90,6 +90,14 @@ Unos 15 minutos en nuestra prueba (4 min de actualización de firmware).
 ### ¿Qué protocolo para empezar?
 
 Depende de tus dispositivos: [Zigbee, Wi-Fi, Thread o Matter](/es/domotica/protocolos-domotica-zigbee-wifi-thread-matter/). La [matriz de compatibilidad](/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/) ayuda a cruzar dispositivos antes de comprar.
+
+### ¿Hace falta una suscripción para el Homey Pro mini?
+
+La instalación y las automatizaciones locales funcionan sin plan de pago. La app y algunas funciones en la nube pueden pedir una cuenta; el aparato sigue siendo usable en la red de casa.
+
+### ¿Homey Pro o Homey Pro mini para empezar?
+
+El mini ya trae Ethernet y un cable plano. El modelo grande es más potente, pero el adaptador de red se compra aparte. Para una primera prueba, el mini suele bastar.
 
 Búsqueda orientativa: <a href="/go/az-es-27c47b19db/" rel="sponsored nofollow noopener">Homey Pro mini en Amazon.es</a> (precio del día en la ficha vendedor).
 

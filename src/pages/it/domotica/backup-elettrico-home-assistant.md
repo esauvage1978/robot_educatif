@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/ItPost.astro
-title: "Backup elettrico per Home Assistant: UPS o power station, autonomia e spegnimento sicuro"
-description: "Tenere HA (Pi 5 o Green), router e Zigbee accesi durante black-out: calcolo consumi e autonomia, UPS vs stazione portatile, NUT, alert e shutdown."
+title: "Backup elettrico per Home Assistant: UPS o power station"
+description: "Tenere Home Assistant, router e Zigbee accesi in black-out: calcolo dell’autonomia, UPS o power station, NUT, alert e spegnimento sicuro del sistema."
 updated: "24 ottobre 2026"
 ---
 
@@ -121,5 +121,27 @@ Dopo shutdown pulito, Pi/Green ripartono solo se **alimentazione viene tolta e r
 Dimensionare su etichetta alimentatore; dimenticare router; passthrough = UPS; carichi pesanti sulla presa di backup; integrazioni cloud batteria inutile se router morto.
 
 Vedi [installare HA](/it/domotica/installare-home-assistant-raspberry-pi-5/), [CO2 Pi](/it/domotica/raspberry-pi-co2-scd41-home-assistant/), [telecamera solare](/it/domotica/telecamera-esterna-solare-iegeek/).
+
+## FAQ
+
+### UPS o power station per Home Assistant?
+
+Un UPS è pensato per il black-out breve e lo spegnimento pulito. Una power station ha più autonomia, utile se volete tenere accesi anche router e qualche carico, ma va dimensionata e non usata come passante pericoloso.
+
+### Cosa deve restare acceso?
+
+Al minimo: la macchina HA (Pi 5 o Green), il router e il dongle Zigbee. Se cade la rete, le notifiche e molte integrazioni cloud non servono più.
+
+### A cosa serve NUT?
+
+A far parlare l’UPS con Home Assistant: autonomia stimata, allarmi e uno shutdown ordinato prima che la batteria finisca. Senza questa parte, un UPS è solo una spina temporanea.
+
+### Posso collegare carichi pesanti alla presa di backup?
+
+No. Motori, stufe o il PC di famiglia scaricano l’autonomia in pochi minuti e possono superare la potenza dell’UPS. Lasciate sulla batteria solo l’infrastruttura della casa connessa.
+
+### Il backup cloud sostituisce l’UPS?
+
+No. Se il router è spento, il cloud non aiuta la centrale locale. L’UPS protegge l’hardware e lo spegnimento; i backup software restano comunque necessari.
 
 [Tutte le guide](/it/domotica/)

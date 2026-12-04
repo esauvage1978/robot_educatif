@@ -1,13 +1,19 @@
 ---
 layout: ../../layouts/EnPost.astro
 title: "mBot ultrasonic sensor (1/4): measure a distance"
-description: "mBot ultrasonic sensor, part 1: how the echo measures distance, a Live-mode reading in centimeters, and a reliable variable for the later projects."
+description: "mBot ultrasonic sensor, part 1: how the echo measures distance, a Live-mode reading in centimeters, and a reliable variable for the later activity projects."
 updated: "2 November 2026"
 faqSchema:
   - question: "Why USB rather than Bluetooth at the start?"
     answer: "USB (a cable) avoids radio problems while you learn to read the sensor. Use the mBlock Bluetooth troubleshooting guide after that."
   - question: "Which unit does mBlock use?"
     answer: "Usually centimeters (cm) on the mBot ultrasonic block."
+  - question: "The reading jumps: what should I do?"
+    answer: "Test a flat obstacle, keep hands away from the sensor, and increase the wait in the loop."
+  - question: "Does this also work on the mBot2?"
+    answer: "The idea is the same (echo, centimetres, a variable), but you add the mBot2 / CyberPi device in mBlock, with its own ultrasonic blocks."
+  - question: "Can I measure in the dark?"
+    answer: "Yes. The ultrasonic sensor uses sound, not light, so a dark room does not change the reading. Soft or angled surfaces still give unstable values."
 ---
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/categorie/mbot/">mBot activities</a> · Ultrasonic sensor series (1/4)</nav>
@@ -140,5 +146,11 @@ Usually **centimeters (cm)** on the mBot ultrasonic block.
 
 **The reading jumps: what should I do?**  
 Test a **flat** obstacle, keep hands away from the sensor, and increase the `wait` in the loop.
+
+**Does this also work on the mBot2?**  
+The idea is the same (echo, centimetres, a variable), but you add the mBot2 / CyberPi device in mBlock, with its own ultrasonic blocks.
+
+**Can I measure in the dark?**  
+Yes. The ultrasonic sensor uses sound, not light, so a dark room does not change the reading. Soft or angled surfaces still give unstable values.
 
 ![mBot2 view with sensors](/images/products/mbot2.webp)

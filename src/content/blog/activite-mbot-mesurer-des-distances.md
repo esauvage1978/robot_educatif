@@ -1,5 +1,5 @@
 ---
-title: "Activité mBot : mesurer des distances"
+title: "Activité mBot : mesurer des distances au capteur ultrason"
 description: "Activité mBot : mesurer une distance avec le capteur ultrason et l’afficher. D’abord en blocs mBlock, puis le lien avec les types en Arduino C, en classe."
 pubDate: "2020-04-21"
 heroImage: "../../assets/mbot/mbot-hero.png"
@@ -117,7 +117,7 @@ Pour prolonger avec le **mBot**, la **robotique** et l’**algorithmique**, pour
 
 **Pour la classe** : nos [10 projets mBot gratuits](/10-projets-mbot-gratuits-classe-faciles/) proposent une progression complète en 10 séances, avec fiches élèves et corrigés en PDF.
 
-## Questions fréquentes
+## FAQ
 
 ### Quelle est la portée du capteur à ultrasons du mBot ?
 
@@ -134,3 +134,7 @@ L'affichage sur la matrice LED attend du texte, alors que le capteur renvoie un 
 ### Cette activité convient-elle au collège ?
 
 Oui. Elle illustre une mesure physique, une variable et une conversion de type, et se prête à une séance de technologie ou de mathématiques.
+
+### Faut-il connaître Arduino avant cette activité ?
+
+Non. On commence en blocs mBlock, avec une lecture en centimètres et un affichage. Le lien avec les types en C n’arrive qu’ensuite, pour ceux qui veulent aller plus loin.

@@ -335,3 +335,25 @@ void loop() {
 </div>
 </details>
 
+## FAQ
+
+### À quoi sert une fonction en Arduino C ?
+
+À nommer un morceau de code réutilisable : lire un capteur, bouger un moteur ou attendre, sans recopier les mêmes lignes dans `loop()`.
+
+### Où déclarer les fonctions dans le sketch ?
+
+Au-dessus de `setup()` et `loop()`, ou avec un prototype en haut et le corps plus bas. Ainsi le compilateur connaît la fonction avant l’appel.
+
+### Peut-on garder beaucoup de variables globales ?
+
+Le moins possible. Passez les données en arguments et renvoyez un résultat : le code se lit mieux et les effets de bord se débusquent plus vite.
+
+### Qu’est-ce que le principe DRY ?
+
+« Don’t Repeat Yourself » : si un bloc est copié trois fois, transformez-le en fonction. Un seul changement suffit alors pour les trois appels.
+
+### Combien d’exercices y a-t-il dans cette leçon ?
+
+Vingt exercices corrigés, pour créer, appeler et limiter la portée des fonctions, jusqu’à un petit sketch de robot plus lisible.
+
