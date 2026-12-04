@@ -102,3 +102,20 @@ El primer flasheo se hace por cable USB: sigue [flashear un ESP32 con ESPHome](/
 Siguiente: elige un [proyecto ESP32](/es/domotica/proyectos-esp32-domotica/) y repasa las [bases del cableado GPIO](/es/domotica/bases-cableado-esp32-gpio/).
 
 <small>Actualizado el 30 de octubre de 2026. Fuentes: [documentación de ESPHome](https://esphome.io/) y [documentación de Home Assistant](https://www.home-assistant.io/). Comprueba los nombres de menús en tu versión.</small>
+## FAQ
+
+### ¿Dónde instalo ESPHome si no tengo Home Assistant OS?
+
+En Container o Core, instala ESPHome por separado (pip o Docker) y abre el panel en el puerto 6052 (método B de esta guía).
+
+### ¿Por qué es obligatorio secrets.yaml?
+
+Guarda el Wi‑Fi, la OTA y la clave API cifrada fuera de los archivos de dispositivos que compartes o versionas.
+
+### ¿Qué placa elegir para un primer proyecto ESPHome?
+
+ESP32-C6 DevKitC-1: Wi‑Fi 2,4 GHz, USB-C, bien documentada en ESPHome.
+
+### ¿El primer flasheo debe hacerse por USB?
+
+Sí. El primer programa se instala por cable USB. Cuando el dispositivo ya está adoptado en Home Assistant, las actualizaciones siguientes pueden hacerse por OTA, sin cable.

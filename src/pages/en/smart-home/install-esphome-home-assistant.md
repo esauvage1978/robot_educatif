@@ -106,3 +106,20 @@ The first flash goes over a USB cable: follow [flash an ESP32 with ESPHome](/en/
 Next: pick an [ESP32 project](/en/smart-home/esp32-smart-home-project-ideas/) and review [GPIO wiring basics](/en/smart-home/esp32-wiring-gpio-basics/).
 
 <small>Updated on 30 October 2026. Sources: [ESPHome documentation](https://esphome.io/) and [Home Assistant documentation](https://www.home-assistant.io/). Check menu names on your version.</small>
+## FAQ
+
+### Where do I install ESPHome if I don't have Home Assistant OS?
+
+On Container or Core, install ESPHome separately (pip or Docker), then open the dashboard on port 6052 (method B in this guide).
+
+### Why is secrets.yaml required?
+
+It keeps your Wi-Fi credentials, OTA password and encrypted API key out of the device files you share or version.
+
+### Which board for a first ESPHome project?
+
+ESP32-C6 DevKitC-1: 2.4 GHz Wi-Fi, USB-C, well documented on ESPHome.
+
+### Does the first flash have to be over USB?
+
+Yes. The first program is installed over a USB cable. Once the device is adopted in Home Assistant, later updates can be done over the air (OTA), without a cable.
