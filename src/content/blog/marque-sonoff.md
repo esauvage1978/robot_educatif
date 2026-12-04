@@ -1,6 +1,6 @@
 ---
-title: "SONOFF : notre avis sur la marque (Zigbee pour Home Assistant)"
-description: "SONOFF (ITEAD) : ZBDongle-E, SNZB-02D, prises Zigbee. Points forts, limites, garantie FR et liens d’achat pour Home Assistant."
+title: "SONOFF : notre avis Zigbee pour Home Assistant"
+description: "SONOFF (ITEAD) pour Home Assistant : dongle Zigbee, capteurs et prises, points forts, limites, garantie en France et conseils d’achat, testés sur nos projets."
 pubDate: "2026-10-23"
 updatedDate: "2026-11-04"
 categories:
@@ -73,6 +73,31 @@ relatedLinks:
 <p><strong>ZHA ou Zigbee2MQTT avec SONOFF ?</strong> Les deux fonctionnent avec le ZBDongle-E — voir notre <a href="/domotique/home-assistant-zigbee2mqtt-ou-zha/">comparatif ZHA / Z2M</a>. Une seule pile par clé USB.</p>
 <p><strong>Faut-il un Raspberry Pi ?</strong> Non obligatoire : Home Assistant Green ou mini PC conviennent ; voir <a href="/domotique/home-assistant-green-vs-raspberry-pi-5/">Green vs Raspberry Pi 5</a>.</p>
 <p><strong>SONOFF et robots éducatifs ?</strong> Ce sont des univers différents : ici domotique ; pour Makeblock mBot, voir <a href="/marque-makeblock/">notre fiche Makeblock</a>.</p>
+
+
+
+## FAQ
+
+### SONOFF est-il fiable avec Home Assistant ?
+
+Oui pour une grande partie de la gamme Zigbee (dongle, capteurs, prises), testée avec ZHA ou Zigbee2MQTT. Évitez de mélanger sans besoin les appareils qui dépendent encore du cloud eWeLink et ceux que vous voulez garder en local.
+
+### Faut-il le dongle SONOFF pour commencer ?
+
+Le ZBDongle-E (ou un équivalent sur puce Silicon Labs EFR32) est un bon point de départ pour un réseau Zigbee unique. Une clé USB sur une petite rallonge, loin du boîtier, réduit les interférences Wi-Fi.
+
+### Quelle garantie en France ?
+
+La garantie légale de conformité s" + AP + "ajoute à celle du vendeur. Conservez la facture. Les délais exacts figurent chez le marchand, pas dans une durée inventée ici.
+
+### SONOFF ou un autre écosystème fermé ?
+
+Si vous voulez rester dans Home Assistant, privilégiez le Zigbee local. Un écosystème uniquement cloud rend la maison dépendante des serveurs du fabricant.
+
+### Faut-il un Raspberry Pi pour utiliser du SONOFF ?
+
+Non : Home Assistant Green ou un mini-PC conviennent aussi. Voir notre comparatif Green vs Raspberry Pi 5, et la fiche marque Makeblock si vous cherchez un robot éducatif plutôt que de la domotique.
+
 
 <h2 id="a-lire-aussi">À lire aussi</h2>
 <ul>

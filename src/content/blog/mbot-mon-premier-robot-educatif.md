@@ -1,5 +1,5 @@
 ---
-title: "mBot, mon premier robot éducatif"
+title: "mBot, mon premier robot éducatif : avis et prise en main"
 description: "mBot Makeblock, premier robot éducatif : comment il se déplace, comment le programmer dans mBlock, et comment l’installer sur l’ordinateur, dès le premier jour."
 pubDate: "2023-04-06"
 heroImage: "../../assets/mbot/mbot-hero.png"
@@ -78,7 +78,7 @@ La première étape consiste à [installer l’environnement de développement, 
 
 La seconde consiste à prendre en main [l’application mBlock](/premier-pas-avec-mblock-5/).
 
-## Questions fréquentes
+## FAQ
 
 ### Comment fonctionne le robot mBot ?
 
@@ -88,7 +88,7 @@ Le **mBot** est une **petite plateforme mobile** : une **carte électronique** (
 
 Oui. Les **robots éducatifs** (ou **robots pédagogiques**) sont pensés pour **apprendre** la programmation et la robotique en manipulant un objet réel. Le **mBot** en est un exemple très répandu en **milieu scolaire** et en famille.
 
-### mBot : programmation et « programme mBot »
+### Comment programmer le mBot et qu’est-ce qu’un programme mBot ?
 
 La **programmation** se fait en **blocs** avec **mBlock** (voir [installation](/installer-mblock-5-sous-windows-10/) et [prise en main](/premier-pas-avec-mblock-5/)). Un **programme mBot** est une suite de blocs qui décrit ce que doit faire le robot ; pour un premier exemple pas à pas : [Mon premier programme mBot](/mon-premier-programme-mbot/).
 
@@ -96,6 +96,6 @@ La **programmation** se fait en **blocs** avec **mBlock** (voir [installation](/
 
 Vérifiez que le **bon appareil** est sélectionné dans mBlock, que le robot est **connecté** (USB souvent le plus simple pour tester), puis **téléversez** à nouveau après chaque modification. Pour des soucis de **connexion sans fil**, voir [dépannage Bluetooth mBlock](/mblock-bluetooth-erreurs-frequentes-depannage/). Pour comparer avec une version plus récente du robot : [mBot vs mBot 2](/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/).
 
-### mBot et « m bots » (recherche approximative)
+### mBot et « m bots », est-ce le même produit ?
 
 Il s’agit en général du même produit : le **mBot** de **Makeblock** (« m » pour la gamme, **Bot** pour robot). Méfiez-vous des **imitations** sans doc ni communauté : préférez les fiches **Makeblock** officielles ou revendeurs reconnus.
