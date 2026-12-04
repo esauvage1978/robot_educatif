@@ -1,0 +1,132 @@
+---
+import BaseHead from '../BaseHead.astro';
+import Footer from '../Footer.astro';
+import Header from '../Header.astro';
+import PageColumns from '../PageColumns.astro';
+import ShareBarVisuel from '../ShareBarVisuel.astro';
+import { ANNONCER_COPY, annoncerPathsFor } from '../../data/annoncer-i18n.mjs';
+import { withBase } from '../../lib/siteUrl';
+
+interface Props {
+	lang: keyof typeof ANNONCER_COPY;
+}
+
+const { lang } = Astro.props;
+const T = ANNONCER_COPY[lang];
+const paths = annoncerPathsFor(lang);
+const pageUrl = new URL(Astro.url.pathname, Astro.site ?? 'https://robot-educatif.info').href;
+---
+
+<!doctype html>
+<html lang={T.htmlLang}>
+	<head>
+		<BaseHead title={T.title} description={T.description} />
+	</head>
+	<body>
+		<Header />
+		<main>
+			<PageColumns sommaire={false}>
+				<nav class="ann-fil" aria-label={T.breadcrumbHome}>
+					<a href={withBase(T.home)}>{T.breadcrumbHome}</a>
+					<span aria-hidden="true"> › </span>
+					<span>{T.h1}</span>
+				</nav>
+				<article class="legal-doc ann-page">
+					<h1>{T.h1}</h1>
+					<p class="legal-meta"><time>{T.updated}</time></p>
+					<p set:html={T.intro} />
+
+					<section aria-labelledby="ann-offre">
+						<h2 id="ann-offre">{T.offerTitle}</h2>
+						<p set:html={T.offerBody} />
+					</section>
+
+					<section aria-labelledby="ann-themes">
+						<h2 id="ann-themes">{T.topicsTitle}</h2>
+						<ul>
+							{T.topics.map((item) => (
+								<li>{item}</li>
+							))}
+						</ul>
+					</section>
+
+					<section aria-labelledby="ann-contact">
+						<h2 id="ann-contact">{T.contactTitle}</h2>
+						<p set:html={T.contactBody} />
+					</section>
+
+					<section aria-labelledby="ann-facturation">
+						<h2 id="ann-facturation">{T.billingTitle}</h2>
+						<p set:html={T.billingBody} />
+					</section>
+
+					<section aria-labelledby="ann-charte">
+						<h2 id="ann-charte">{T.charterTitle}</h2>
+						<ul class="ann-charte">
+							{T.charterItems.map((item) => (
+								<li set:html={item} />
+							))}
+						</ul>
+					</section>
+
+					<section aria-labelledby="ann-liens">
+						<h2 id="ann-liens">{T.linksTitle}</h2>
+						<ul>
+							<li>
+								<a href={withBase(paths.legal)}>{T.legalLabel}</a>
+							</li>
+							<li>
+								<a href={withBase(paths.partnership)}>{T.partnershipLabel}</a>
+							</li>
+						</ul>
+					</section>
+
+					<ShareBarVisuel
+						url={pageUrl}
+						title={T.title}
+						description={T.description}
+						lang={lang === 'fr' || lang === 'en' ? lang : 'en'}
+					/>
+				</article>
+			</PageColumns>
+		</main>
+		<Footer />
+	</body>
+</html>
+
+<style>
+	.ann-fil {
+		padding: 1rem 0 0;
+		font-size: 0.95rem;
+		max-width: 74rem;
+		margin-inline: auto;
+	}
+	.ann-page {
+		max-width: 74rem;
+		margin-inline: auto;
+		padding: 1rem 0 3rem;
+	}
+	.legal-doc .legal-meta {
+		font-size: 0.92rem;
+		color: rgb(var(--gray));
+		margin-bottom: 2rem;
+	}
+	.legal-doc section {
+		margin-top: 2rem;
+	}
+	.legal-doc h2 {
+		font-size: 1.28rem;
+		margin-bottom: 0.65rem;
+		color: color-mix(in oklab, var(--accent) 82%, var(--accent-warm) 18%);
+	}
+	.legal-doc ul {
+		margin: 0 0 1em 1.25rem;
+		padding: 0;
+	}
+	.legal-doc li {
+		margin-bottom: 0.35em;
+	}
+	.ann-charte code {
+		font-size: 0.9em;
+	}
+</style>

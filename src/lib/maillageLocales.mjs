@@ -27,6 +27,7 @@ export const MAILLAGE_EXCLUDE_PATHS = new Set([
 	'/es/buscar/',
 	'/nl/zoeken/',
 	'/mentions-legales/',
+	'/annoncer/',
 	'/politique-de-confidentialite/',
 	'/contact/',
 ]);

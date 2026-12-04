@@ -39,6 +39,39 @@ const partenairesHref = isNl
 				? withBase('/en/partners/')
 				: withBase('/partenaires/');
 const partenairesLabel = isNl ? 'Partners' : isEs ? 'Socios' : isAnglo ? 'Partners' : isDe || isIt ? 'Partner' : 'Partenaires';
+const advertiseHref = isNl
+	? withBase('/nl/adverteren/')
+	: isDe
+		? withBase('/de/werben/')
+		: isIt
+			? withBase('/it/pubblicita/')
+			: isEs
+				? withBase('/es/anunciar/')
+				: isAnglo
+					? withBase('/en/advertise/')
+					: withBase('/annoncer/');
+const advertiseLabel = isNl
+	? 'Adverteren'
+	: isDe
+		? 'Werbung'
+		: isIt
+			? 'Pubblicità'
+			: isEs
+				? 'Anunciar'
+				: isAnglo
+					? 'Advertise'
+					: 'Annoncer';
+const partnershipHref = isNl
+	? withBase('/nl/partnership/')
+	: isDe
+		? withBase('/de/partnerschaft/')
+		: isIt
+			? withBase('/it/partnership/')
+			: isEs
+				? withBase('/es/colaboracion/')
+				: isAnglo
+					? withBase('/en/partnership/')
+					: withBase('/partenariat/');
 const bfHref = isNl
 	? '/en/black-friday/'
 	: isDe
@@ -112,6 +145,8 @@ const bfHref = isNl
 				<h3>Informatie</h3>
 				<ul>
 					<li><a href={withBase('/contact/')} hreflang="fr">Contact (FR)</a></li>
+					<li><a href={partnershipHref}>Partnership</a></li>
+					<li><a href={advertiseHref}>{advertiseLabel}</a></li>
 					<li><a href={withBase('/mentions-legales/')} hreflang="fr">Juridische kennisgeving (FR)</a></li>
 					<li><a href={withBase('/politique-de-confidentialite/')} hreflang="fr">Privacy (FR)</a></li>
 					<li><a href={withBase('/')} hreflang="fr" lang="fr">Franstalige versie</a></li>
@@ -139,9 +174,10 @@ const bfHref = isNl
 			<div class="footer-col">
 				<h3>Informazioni</h3>
 				<ul>
+					<li data-nav="produit-en-test"><a href={partnershipHref}>Proporre un prodotto da testare</a></li>
+					<li><a href={advertiseHref}>{advertiseLabel}</a></li>
 					<li><a href={withBase('/it/note-legali/')}>Note legali</a></li>
 					<li><a href={withBase('/contact/')} hreflang="fr">Contatto (FR)</a></li>
-					<li data-nav="produit-en-test"><a href={withBase('/it/partnership/')}>Proporre un prodotto da testare</a></li>
 					<li><a href={withBase('/politique-de-confidentialite/')} hreflang="fr">Privacy (FR)</a></li>
 					<li><a href={withBase('/')} hreflang="fr" lang="fr">Version française</a></li>
 				</ul>
@@ -182,9 +218,10 @@ const bfHref = isNl
 			<div class="footer-col">
 				<h3>Información</h3>
 				<ul>
+					<li data-nav="produit-en-test"><a href={partnershipHref}>Proponer un producto para probarlo</a></li>
+					<li><a href={advertiseHref}>{advertiseLabel}</a></li>
 					<li><a href={withBase('/es/aviso-legal/')}>Aviso legal</a></li>
 					<li><a href={withBase('/contact/')} hreflang="fr">Contacto (FR)</a></li>
-					<li data-nav="produit-en-test"><a href={withBase('/es/colaboracion/')}>Proponer un producto para probarlo</a></li>
 					<li><a href={withBase('/politique-de-confidentialite/')} hreflang="fr">Privacidad (FR)</a></li>
 					<li><a href={withBase('/')} hreflang="fr" lang="fr">Version française</a></li>
 				</ul>
@@ -216,9 +253,10 @@ const bfHref = isNl
 			<div class="footer-col">
 				<h3>Über uns</h3>
 				<ul>
+					<li data-nav="produit-en-test"><a href={partnershipHref}>Ein Produkt zum Testen anbieten</a></li>
+					<li><a href={advertiseHref}>{advertiseLabel}</a></li>
 					<li><a href={withBase('/de/impressum/')}>Impressum</a></li>
 					<li><a href={withBase('/contact/')} hreflang="fr">Kontakt (FR)</a></li>
-					<li data-nav="produit-en-test"><a href={withBase('/de/partnerschaft/')}>Ein Produkt zum Testen anbieten</a></li>
 					<li><a href={withBase('/politique-de-confidentialite/')} hreflang="fr">Datenschutz (FR)</a></li>
 					<li><a href={withBase('/')} hreflang="fr" lang="fr">Version française</a></li>
 				</ul>
@@ -252,7 +290,8 @@ const bfHref = isNl
 				<ul>
 					<li><a href={withBase('/contact/')} hreflang="fr">Contact</a></li>
 					<li data-nav="partenaires-en"><a href={partenairesHref}>{partenairesLabel}</a></li>
-					<li data-nav="produit-en-test"><a href={withBase(isNl ? '/nl/partnership/' : isDe ? '/de/partnerschaft/' : isIt ? '/it/partnership/' : isEs ? '/es/colaboracion/' : isAnglo ? '/en/partnership/' : '/partenariat/')}>{isNl ? 'Een product aanbieden om te testen' : isDe ? 'Ein Produkt zum Testen anbieten' : isIt ? 'Proporre un prodotto da testare' : isEs ? 'Proponer un producto para probarlo' : isAnglo ? 'Offer a product for testing' : 'Proposer un produit à tester'}</a></li>
+					<li data-nav="produit-en-test"><a href={partnershipHref}>{isNl ? 'Een product aanbieden om te testen' : isDe ? 'Ein Produkt zum Testen anbieten' : isIt ? 'Proporre un prodotto da testare' : isEs ? 'Proponer un producto para probarlo' : isAnglo ? 'Offer a product for testing' : 'Proposer un produit à tester'}</a></li>
+					<li><a href={advertiseHref}>{advertiseLabel}</a></li>
 					<li><a href={withBase('/mentions-legales/')} hreflang="fr">Legal notice (FR)</a></li>
 					<li><a href={withBase('/politique-de-confidentialite/')} hreflang="fr">Privacy (FR)</a></li>
 					<li><a href={withBase('/')} hreflang="fr" lang="fr">Version française</a></li>
@@ -300,8 +339,9 @@ const bfHref = isNl
 				<h3>Le site</h3>
 				<ul>
 					<li><a href={withBase('/about/')}>À propos</a></li>
-					<li><a href={withBase('/partenariat/')}>Proposer un produit à tester</a></li>
+					<li><a href={partnershipHref}>Proposer un produit à tester</a></li>
 					<li data-nav="partenaires"><a href={partenairesHref}>{partenairesLabel}</a></li>
+					<li><a href={advertiseHref}>{advertiseLabel}</a></li>
 					<li><a href={withBase('/codes-promo/')}>Codes promo et bons plans</a></li>
 					<li><a href={withBase('/contact/')}>Contact</a></li>
 					<li><a href={withBase('/mentions-legales/')}>Mentions légales</a></li>

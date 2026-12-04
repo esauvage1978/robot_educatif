@@ -18,6 +18,7 @@ const DOMOTIQUE_LANG_PAIRS = Object.entries(DOMOTIQUE_SLUGS).map(([frSlug]) => (
 // Paires FR/EN pour hreflang et sélecteur de langue (chemins sans base).
 const STATIC_LANG_PAIRS = [
 	{ fr: '/partenariat/', en: '/en/partnership/', uk: '/uk/partnership/', ca: '/ca/partnership/', de: '/de/partnerschaft/', it: '/it/partnership/', es: '/es/colaboracion/', nl: '/nl/partnership/' },
+	{ fr: '/annoncer/', en: '/en/advertise/', uk: '/uk/advertise/', ca: '/ca/advertise/', de: '/de/werben/', it: '/it/pubblicita/', es: '/es/anunciar/', nl: '/nl/adverteren/' },
 	{ fr: '/', en: '/en/', uk: '/uk/', ca: '/ca/', de: '/de/', it: '/it/', es: '/es/', nl: '/nl/' },
 	{ fr: '/belgique/' },
 	{ fr: '/suisse/' },
@@ -238,7 +239,7 @@ const STATIC_LANG_PAIRS = [
 	{ fr: '/marque-raspberry-pi/', en: '/en/raspberry-pi-brand/', de: '/de/marke-raspberry-pi/', it: '/it/marchio-raspberry-pi/', es: '/es/marca-raspberry-pi/' },
 	{ fr: '/marque-sonoff/', en: '/en/sonoff-brand/', de: '/de/marke-sonoff/' },
 	{ it: '/it/shelly-gen4-quale-modulo-scegliere/', es: '/es/shelly-gen4-que-modulo-elegir/' },
-	{ fr: '/mentions-legales/', it: '/it/note-legali/', es: '/es/aviso-legal/' },
+	{ fr: '/mentions-legales/', de: '/de/impressum/', it: '/it/note-legali/', es: '/es/aviso-legal/' },
 	{ fr: '/marques/', en: '/en/brands/', de: '/de/marken/', it: '/it/marchi/', es: '/es/marcas/' },
 	{ fr: '/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/', en: '/en/mbot-vs-mbot2/', de: '/de/mbot-vs-mbot2/', it: '/it/mbot-vs-mbot2/', es: '/es/mbot-vs-mbot2/' },
 	{
