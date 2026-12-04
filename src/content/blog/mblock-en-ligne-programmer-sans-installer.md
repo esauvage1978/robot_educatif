@@ -1,9 +1,9 @@
 ---
-title: "mBlock en ligne (ide.mblock.cc) : programmer mBot sans rien installer [Guide 2026]"
+title: "mBlock en ligne : programmer mBot sans installer"
 headline: "mBlock en ligne (ide.mblock.cc) : programmer mBot sans rien installer"
-description: "Utiliser mBlock en ligne gratuitement sur ide.mblock.cc (en français) : guide pas à pas sur Chrome et Edge, connexion USB/Bluetooth mBot avec mLink, blocs Scratch et Python sans installation."
+description: "mBlock en ligne gratuit sur ide.mblock.cc, en français : Chrome ou Edge, USB ou Bluetooth du mBot avec mLink, blocs Scratch et Python, sans rien installer."
 pubDate: "2026-04-18"
-updatedDate: "2026-11-05"
+updatedDate: "2026-12-04"
 heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
 amazonPreset: mbot
 articleJsonLd: true
@@ -32,6 +32,8 @@ faqSchema:
     answer: "Cliquez sur Fichier → Enregistrer sur votre ordinateur. Votre navigateur télécharge immédiatement un fichier .mblock que vous pourrez rouvrir plus tard via Fichier → Ouvrir depuis votre ordinateur."
   - question: "Quand faut-il préférer mBlock 5 installé sur PC plutôt que mBlock en ligne ?"
     answer: "Si votre connexion Internet est coupée en classe, ou si vous téléversez fréquemment des programmes hors ligne et mettez à jour le firmware USB du mBot, l'application complète mBlock 5 sur PC/Mac reste plus confortable."
+  - question: "Firefox ou Safari suffisent-ils pour un mBot ?"
+    answer: "Non pour toutes les fonctions matérielles Makeblock. Copiez https://ide.mblock.cc/ dans Google Chrome ou Microsoft Edge, seuls navigateurs pleinement compatibles."
 ---
 
 <div class="callout-quick" style="border:2px solid #2563eb;border-radius:12px;padding:1rem 1.25rem;margin:0.75rem 0 1.5rem;background:#eff6ff;color:#1e293b;">
@@ -186,3 +188,8 @@ Utilisez le menu **Fichier → Enregistrer sur votre ordinateur** pour récupér
 
 ### Quand préférer la version PC/Mac à télécharger ?
 Dès que vous travaillez hors connexion ou que vous devez mettre à jour le firmware USB du mBot : suivez alors notre guide [Télécharger mBlock 5 Gratuit (PC Windows 10/11, Mac)](/telecharger-mblock-5-gratuit-guide-2026/).
+
+### Firefox ou Safari suffisent-ils pour un mBot ?
+
+Non pour toutes les fonctions matérielles Makeblock. Copiez `https://ide.mblock.cc/` dans **Google Chrome** ou **Microsoft Edge**, seuls navigateurs pleinement compatibles.
+
