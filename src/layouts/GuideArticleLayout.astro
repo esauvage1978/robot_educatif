@@ -31,6 +31,8 @@ import ChooseRobotBox from '../components/ChooseRobotBox.astro';
 import { CHOOSE_ROBOT_SLUGS } from '../lib/chooseRobotLinks';
 import { gscIntentForSlug } from '../lib/gscIntentPages.mjs';
 import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
+import CulturaBannerArticle from '../components/CulturaBannerArticle.astro';
+import { isFrCulturaBannerSlug } from '../lib/culturaBannerPaths.mjs';
 import { categoryToSlug } from '../lib/categories';
 import { withBase } from '../lib/siteUrl';
 import type { GuideTemplate } from '../data/guideTemplates/types';
@@ -89,6 +91,7 @@ const UI = {
 	nl: { home: 'Home', crumbAria: 'Kruimelpad', updated: 'Bijgewerkt op', minRead: 'min lezen', cats: 'Categorieën', related: 'Over hetzelfde onderwerp', engage: 'Delen, beoordelen en een vraag stellen', toc: 'Inhoud', dateLocale: 'nl-NL' },
 }[lang];
 const isFr = lang === 'fr';
+const showCulturaBanners = isFr && isFrCulturaBannerSlug(articleSlug);
 
 /* Mêmes blocs que BlogPost (aucune régression) : prix du jour + partenaires (GscIntentCta),
    « À lire aussi » éditorial, liens de l'ancienne colonne, partage, suivre, notation, question, vues. */
@@ -312,6 +315,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 				)}
 
 				<div class:list={['gt-prose prose', `prose--slug-${articleSlug}`]}>
+					{showCulturaBanners && <CulturaBannerArticle />}
 					<slot />
 					{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
 					{chooseRobotAges && <ChooseRobotBox ages={chooseRobotAges} />}

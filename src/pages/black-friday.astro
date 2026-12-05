@@ -6,6 +6,7 @@ import Header from '../components/Header.astro';
 import { withBase } from '../lib/siteUrl';
 import promos from '../data/promos.json';
 import PageColumns from '../components/PageColumns.astro';
+import CulturaBannerArticle from '../components/CulturaBannerArticle.astro';
 
 // Les offres expirées disparaissent au build (fin incluse, heure de Paris).
 const today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Paris' });
@@ -120,6 +121,7 @@ const noelStarProducts = [
 			<h1>Black Friday 2026 : robots éducatifs et domotique</h1>
 			<p class="promo-intro"><strong>En bref</strong> — Le <strong>Black Friday</strong> (fin novembre 2026) concentre les meilleures remises sur robots Makeblock, kits Arduino et prises Zigbee ; les promos <strong>Noël</strong> suivent jusqu’au 31 décembre. Cette page recense les codes vérifiés et nos guides pour acheter au bon âge. <strong>Dernière vérification globale : {pageUpdated}</strong> (Europe/Paris). Guides liés : <a href="/robot-educatif-cadeau-noel-2026/">cadeaux Noël 2026</a>, <a href="/meilleur-robot-programmable-enfant-2026/">meilleur robot programmable</a>, <a href="/domotique/">domotique débutant</a>, <a href="/codes-promo/">page codes promo permanente</a>.</p>
 			<p class="promo-note">Liens affiliés : si vous achetez via ces liens, ROBOT Éducatif peut toucher une commission, sans surcoût pour vous. Les conditions (montant minimum, produits exclus, cumul) sont fixées par chaque marchand : relisez-les sur sa boutique avant de payer.</p>
+			<CulturaBannerArticle />
 			<SelectionFetes2026 compact />
 			<section class="noel26-selection" aria-label="Sélection cadeaux Noël 2026 multi-marchands">
 				<h2 class="noel26-title">🎄 Sélection cadeaux Noël 2026 : comparer les offres Amazon</h2>

@@ -11,6 +11,7 @@ import { buildCategoryMetaDescription } from '../../lib/metaDescription';
 import { withBase } from '../../lib/siteUrl';
 import { resolvePageOgImageFromPath } from '../../lib/pageOgImageFromPath.mjs';
 import PageColumns from '../../components/PageColumns.astro';
+import CulturaBannerArticle from '../../components/CulturaBannerArticle.astro';
 
 export async function getStaticPaths() {
 	const posts = await getCollection('blog');
@@ -22,6 +23,7 @@ export async function getStaticPaths() {
 }
 
 const { entry } = Astro.props;
+const showCulturaBanners = entry.slug === 'cadeaux';
 const countLabel = entry.posts.length === 1 ? '1 article' : `${entry.posts.length} articles`;
 const pageTitle =
 	entry.slug === 'guide'
@@ -242,6 +244,7 @@ const POST_BLURBS: Record<string, string> = {
 				</div>
 			</section>
 			<div class="list-wrap">
+				{showCulturaBanners && <CulturaBannerArticle />}
 				<a class="back" href={withBase('/categorie/')}>← Toutes les catégories</a>
 				{
 					entry.slug === 'guide' && (
