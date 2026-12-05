@@ -1,0 +1,160 @@
+---
+import CulturaBanner from './CulturaBanner.astro';
+import {
+	CULTURA_LUDO_BANNERS,
+	CULTURA_NOEL_BANNERS,
+	culturaDefaultSeason,
+} from '../lib/culturaAffiliateBanners.mjs';
+
+const defaultSeason = culturaDefaultSeason();
+const showNoel = defaultSeason === 'noel';
+const showLudo = defaultSeason === 'ludo';
+const noel = CULTURA_NOEL_BANNERS;
+const ludo = CULTURA_LUDO_BANNERS;
+---
+
+<div class="cultura-article-ads" data-cultura-article-ads>
+	<div class="cultura-article-ads__leader">
+		<div class="cultura-season cultura-season--noel" hidden={!showNoel}>
+			<CulturaBanner
+				class="cultura-banner--leader-desktop"
+				href={noel.leaderboard.href}
+				src={noel.leaderboard.src}
+				width={noel.leaderboard.width}
+				height={noel.leaderboard.height}
+			/>
+			<CulturaBanner
+				class="cultura-banner--leader-mobile"
+				href={noel.rectangle.href}
+				src={noel.rectangle.src}
+				width={noel.rectangle.width}
+				height={noel.rectangle.height}
+			/>
+		</div>
+		<div class="cultura-season cultura-season--ludo" hidden={!showLudo}>
+			<CulturaBanner
+				class="cultura-banner--leader-mobile cultura-banner--ludo-strip"
+				href={ludo.mobileLeader.href}
+				src={ludo.mobileLeader.src}
+				width={ludo.mobileLeader.width}
+				height={ludo.mobileLeader.height}
+			/>
+		</div>
+	</div>
+
+	<aside class="cultura-article-ads__rail" aria-label="Cultura">
+		<div class="cultura-season cultura-season--noel" hidden={!showNoel}>
+			<CulturaBanner
+				class="cultura-banner--rail-rect"
+				href={noel.rectangle.href}
+				src={noel.rectangle.src}
+				width={noel.rectangle.width}
+				height={noel.rectangle.height}
+			/>
+			<CulturaBanner
+				class="cultura-banner--skyscraper"
+				href={noel.skyscraper.href}
+				src={noel.skyscraper.src}
+				width={noel.skyscraper.width}
+				height={noel.skyscraper.height}
+			/>
+		</div>
+		<div class="cultura-season cultura-season--ludo" hidden={!showLudo}>
+			<CulturaBanner
+				class="cultura-banner--rail-square"
+				href={ludo.square.href}
+				src={ludo.square.src}
+				width={ludo.square.width}
+				height={ludo.square.height}
+			/>
+		</div>
+	</aside>
+</div>
+
+<script is:inline>
+	(function () {
+		function culturaSeason() {
+			var n = new Date();
+			var y = n.getFullYear();
+			var m = n.getMonth();
+			var d = n.getDate();
+			if (y < 2026) return 'noel';
+			if (y > 2026) return 'ludo';
+			if (m < 11) return 'noel';
+			if (m > 11) return 'ludo';
+			return d < 25 ? 'noel' : 'ludo';
+		}
+		var active = culturaSeason();
+		document.querySelectorAll('[data-cultura-article-ads]').forEach(function (root) {
+			root.querySelectorAll('.cultura-season--noel').forEach(function (el) {
+				el.hidden = active !== 'noel';
+			});
+			root.querySelectorAll('.cultura-season--ludo').forEach(function (el) {
+				el.hidden = active !== 'ludo';
+			});
+		});
+	})();
+</script>
+
+<style>
+	.cultura-article-ads {
+		margin: 0 0 1.35rem;
+		min-height: 0;
+	}
+	.cultura-article-ads__leader {
+		margin: 0 0 1rem;
+		clear: both;
+	}
+	.cultura-article-ads__rail {
+		float: right;
+		width: min(300px, 42vw);
+		margin: 0.15rem 0 1rem 1.25rem;
+	}
+	.cultura-article-ads :global(.cultura-banner--leader-mobile),
+	.cultura-article-ads :global(.cultura-banner--ludo-strip) {
+		display: none;
+	}
+	.cultura-article-ads :global(.cultura-banner--skyscraper) {
+		display: none;
+		margin-top: 1rem;
+	}
+	@media (max-width: 1023px) {
+		.cultura-article-ads__rail {
+			float: none;
+			width: 100%;
+			max-width: 300px;
+			margin: 0 auto 1rem;
+		}
+		.cultura-article-ads :global(.cultura-banner--rail-rect) {
+			display: none;
+		}
+		.cultura-article-ads :global(.cultura-banner--skyscraper) {
+			display: none !important;
+		}
+	}
+	@media (max-width: 727px) {
+		.cultura-article-ads :global(.cultura-banner--leader-desktop) {
+			display: none;
+		}
+		.cultura-article-ads :global(.cultura-banner--leader-mobile),
+		.cultura-article-ads :global(.cultura-banner--ludo-strip) {
+			display: block;
+		}
+	}
+	@media (min-width: 728px) {
+		.cultura-article-ads :global(.cultura-banner--leader-desktop) {
+			display: block;
+		}
+		.cultura-article-ads :global(.cultura-banner--leader-mobile) {
+			display: none;
+		}
+		.cultura-article-ads :global(.cultura-banner--ludo-strip) {
+			display: none;
+		}
+	}
+	@media (min-width: 1024px) {
+		.cultura-article-ads :global(.cultura-banner--skyscraper) {
+			display: block;
+		}
+	}
+</style>
