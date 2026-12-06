@@ -293,6 +293,18 @@ const searchHref = searchCfg.path;
 const searchNavLabel = searchCfg.navLabel;
 const searchOpenLabel = searchCfg.openLabel;
 
+const moreNavLabel = isNl
+	? 'Meer'
+	: isAnglo
+		? 'More'
+		: isDe
+			? 'Mehr'
+			: isIt
+				? 'Altro'
+				: isEs
+					? 'Más'
+					: 'Plus';
+
 const menuCloseLabel = isNl
 	? 'Menu sluiten'
 	: isIt
@@ -323,7 +335,7 @@ const menuCloseLabel = isNl
 			<span class="visually-hidden">{SITE_TITLE}</span>
 		</a>
 
-		<div class="internal-links desktop-only">
+		<div class="internal-links desktop-only" data-nav-main>
 			<HeaderLink class="nav-bf" href={bfHref}>Black Friday</HeaderLink>
 			<HeaderLink href={baissesHref}>{baissesLib}</HeaderLink>
 			<HeaderLink href={accHref}>{accLib}</HeaderLink>
@@ -350,6 +362,21 @@ const menuCloseLabel = isNl
 						<a href={withBase(href)} role="menuitem">{label}</a>
 					))}
 				</div>
+			</div>
+			<div class="header-dropdown nav-more" data-header-dropdown data-nav-more hidden>
+				<button
+					type="button"
+					id="nav-more-trigger"
+					class="nav-dropdown__trigger"
+					data-dropdown-trigger
+					aria-expanded="false"
+					aria-controls="nav-more-panel"
+					aria-haspopup="true"
+				>
+					{moreNavLabel}
+					<span class="nav-dropdown__caret" aria-hidden="true">▾</span>
+				</button>
+				<div id="nav-more-panel" class="nav-more__panel" data-dropdown-panel hidden role="menu" />
 			</div>
 		</div>
 
@@ -433,6 +460,46 @@ const menuCloseLabel = isNl
 		))}
 	</div>
 </header>
+<script is:inline>
+	(function () {
+		var navMain = document.querySelector('[data-nav-main]');
+		var navMore = document.querySelector('[data-nav-more]');
+		var navMorePanel = navMore && navMore.querySelector('[data-dropdown-panel]');
+		if (!navMain || !navMore || !navMorePanel) return;
+		function restoreNav() {
+			while (navMorePanel.firstChild) {
+				navMain.insertBefore(navMorePanel.firstChild, navMore);
+			}
+			navMore.hidden = true;
+		}
+		function balanceNav() {
+			restoreNav();
+			if (window.innerWidth < 1024 || !navMain.clientWidth) return;
+			navMain.style.overflow = 'visible';
+			var guard = 0;
+			while (navMain.scrollWidth > navMain.clientWidth + 2 && guard < 24) {
+				guard += 1;
+				var movable = Array.prototype.filter.call(navMain.children, function (el) {
+					return el !== navMore;
+				});
+				var last = movable[movable.length - 1];
+				if (!last) break;
+				navMorePanel.insertBefore(last, navMorePanel.firstChild);
+				navMore.hidden = false;
+			}
+			navMain.style.overflow = 'hidden';
+			navMore.hidden = navMorePanel.childElementCount === 0;
+		}
+		function schedule() {
+			balanceNav();
+			requestAnimationFrame(balanceNav);
+		}
+		schedule();
+		document.addEventListener('DOMContentLoaded', schedule);
+		window.addEventListener('load', schedule);
+		window.addEventListener('resize', schedule);
+	})();
+</script>
 <SiteSearchDialog />
 <ChristmasBanner />
 
@@ -451,6 +518,7 @@ const menuCloseLabel = isNl
 	.header-bar {
 		display: flex;
 		align-items: center;
+		flex-wrap: nowrap;
 		gap: 0.65rem;
 		max-width: var(--re-wrap, 1240px);
 		margin: 0 auto;
@@ -518,14 +586,16 @@ const menuCloseLabel = isNl
 	.internal-links {
 		display: flex;
 		align-items: center;
-		gap: 0.15rem;
+		gap: 0.1rem;
 		min-width: 0;
 		flex: 1 1 auto;
 		margin-left: 0.35rem;
+		flex-wrap: nowrap;
+		overflow: hidden;
 	}
 
 	.internal-links :global(a),
-	.nav-dropdown__trigger {
+	.internal-links :global(.nav-dropdown__trigger) {
 		color: #e8eef5;
 		text-decoration: none;
 		font-weight: 600;
@@ -533,6 +603,7 @@ const menuCloseLabel = isNl
 		padding: 0.35rem 0.55rem;
 		border-radius: 8px;
 		white-space: nowrap;
+		flex-shrink: 0;
 	}
 
 	.internal-links :global(a:hover),
@@ -675,6 +746,57 @@ const menuCloseLabel = isNl
 	.nav-outils__panel a:focus-visible {
 		outline: 2px solid var(--primary);
 		outline-offset: 1px;
+	}
+
+	.nav-more__panel[hidden] {
+		display: none !important;
+	}
+	.nav-more__panel {
+		position: absolute;
+		right: 0;
+		top: calc(100% + 0.35rem);
+		min-width: 200px;
+		max-width: min(280px, 92vw);
+		background: var(--surface);
+		border: 1px solid var(--surface-border);
+		border-radius: 10px;
+		box-shadow: 0 8px 24px rgba(11, 31, 42, 0.12);
+		padding: 0.35rem;
+		z-index: 125;
+	}
+	.nav-more__panel > :global(a) {
+		display: block;
+		width: 100%;
+		box-sizing: border-box;
+		text-align: left;
+		padding: 0.45rem 0.65rem;
+		border-radius: 6px;
+		color: var(--ink);
+		text-decoration: none;
+		font-weight: 600;
+		font-size: 0.875rem;
+		white-space: normal;
+	}
+	.nav-more__panel > :global(a:hover) {
+		background: color-mix(in oklab, var(--primary) 8%, transparent);
+		color: var(--primary);
+	}
+	.nav-more__panel > :global([data-header-dropdown]) {
+		display: block;
+		width: 100%;
+	}
+	.nav-more__panel > :global([data-header-dropdown] .nav-dropdown__trigger) {
+		width: 100%;
+		justify-content: space-between;
+		color: var(--ink);
+	}
+	.nav-more__panel > :global([data-header-dropdown] .nav-guides__panel),
+	.nav-more__panel > :global([data-header-dropdown] .nav-outils__panel) {
+		position: static;
+		box-shadow: none;
+		border: none;
+		padding: 0.15rem 0 0.35rem;
+		min-width: 0;
 	}
 
 	.lang-dropdown {
@@ -839,8 +961,35 @@ const menuCloseLabel = isNl
 		color: rgb(var(--gray-dark));
 	}
 
-	/* Menu compact jusqu'à 1100 px : la barre complète ne tient pas entre 769 et 1100 px (refonte 2026-11). */
-	@media (max-width: 1100px) {
+	@media (min-width: 1024px) and (max-width: 1440px) {
+		.brand-tagline {
+			display: none;
+		}
+		.brand {
+			margin-right: 0.1rem;
+		}
+		.brand-name {
+			font-size: 1.05rem;
+		}
+		.internal-links :global(a),
+		.nav-dropdown__trigger {
+			font-size: 0.84rem;
+			padding: 0.32rem 0.42rem;
+		}
+		.internal-links :global(a.nav-bf) {
+			margin-right: 0.15rem;
+		}
+		.header-cta {
+			font-size: 0.75rem;
+			padding: 0.45rem 0.7rem;
+		}
+		.header-bar {
+			gap: 0.45rem;
+		}
+	}
+
+	/* Menu compact en dessous de 1024 px (refonte 2026-12). */
+	@media (max-width: 1023px) {
 		.desktop-only {
 			display: none !important;
 		}
@@ -865,7 +1014,7 @@ const menuCloseLabel = isNl
 	}
 
 	/* Libellés plus longs (IT/ES/DE) : la navigation ne doit pas dépasser de l'écran (refonte 2026-11). */
-	@media (min-width: 1101px) and (max-width: 1520px) {
+	@media (min-width: 1024px) and (max-width: 1520px) {
 		:global(html[lang='it']) .internal-links :global(a),
 		:global(html[lang='it']) .nav-dropdown__trigger,
 		:global(html[lang='es']) .internal-links :global(a),
@@ -880,7 +1029,7 @@ const menuCloseLabel = isNl
 		}
 	}
 
-	@media (min-width: 1101px) and (max-width: 1320px) {
+	@media (min-width: 1024px) and (max-width: 1320px) {
 		:global(html[lang='de']) .internal-links :global(a),
 		:global(html[lang='de']) .nav-dropdown__trigger {
 			font-size: 0.82rem;
@@ -1011,5 +1160,6 @@ const menuCloseLabel = isNl
 				});
 			});
 		}
+
 	})();
 </script>

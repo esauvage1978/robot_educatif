@@ -19,11 +19,12 @@ if (!offer) return null;
 const image = offer.image?.startsWith('/') ? withBase(offer.image) : offer.image;
 ---
 <section class="re-art re-tested" aria-labelledby="re-tested-title">
-	<h2 id="re-tested-title" class="re-art__title">{L.testedProduct}</h2>
-	<div class="re-tested__media">
-		<img src={image} alt={offer.name} width="280" height="210" loading="lazy" decoding="async" />
-	</div>
-	<div class="re-tested__body">
+	<h2 id="re-tested-title" class="re-art__title re-tested__heading">{L.testedProduct}</h2>
+	<div class="re-tested__card">
+		<div class="re-tested__media">
+			<img src={image} alt={offer.name} width="220" height="165" loading="lazy" decoding="async" />
+		</div>
+		<div class="re-tested__body">
 		<p class="re-art__kicker">{offer.name}</p>
 		{subtitle && <p>{subtitle}</p>}
 		<div class="re-tested__badges">
@@ -47,5 +48,6 @@ const image = offer.image?.startsWith('/') ? withBase(offer.image) : offer.image
 		</div>
 		{transparency && <p class="re-tested__note" set:html={transparency} />}
 		<slot />
+		</div>
 	</div>
 </section>

@@ -61,65 +61,71 @@ const UNIVERS_MASCOT: Record<string, 'shopping' | 'maker' | 'code' | 'smart-home
 ---
 <section class="rh" aria-labelledby="rh-title">
 	<div class="rh__in">
-		<div class="rh__text">
-			<p class="rh__kicker">{v2.heroKicker}</p>
-			<div class="rh__title-row">
-				<h1 id="rh-title">{h1}{h1Em && <> <em>{h1Em}</em></>}{h1After && <> {h1After}</>}</h1>
-				<Mascot variant="accueil" size="hero" alt="" class="rh__mascot" />
-			</div>
-			<p class="rh__lead">{t.hero.lead}</p>
-			{quickToc.length > 0 && (
-				<nav class="article-toc home-quick-toc" aria-label="Sommaire de la page d'accueil">
-					<p class="article-toc-title">Sur cette page</p>
-					<ul>
-						{quickToc.map((item) => (
-							<li><a href={href(item.href)}>{item.label}</a></li>
-						))}
-					</ul>
-				</nav>
-			)}
-			<div class="rh__duo" role="list">
-				<article class="rh__pillar rh__pillar--robot" role="listitem">
-					<EdImg base="/images/editorial/re-hero-projet" ratio="16/9" alt={t.hero.imgAlt} label={t.ill} sizes="(min-width: 600px) 50vw, 92vw" class="rh__pillar-img" />
-					<div class="rh__pillar-body">
-						<p class="rh__pillar-kicker">{v2.pillarRobotKicker}</p>
-						<h2 class="rh__pillar-title">{v2.pillarRobotTitle}</h2>
-						<p>{v2.pillarRobotText}</p>
-						<a class="re-btn" href={withBase(t.hero.cta1Href)}>{t.hero.cta1} <span aria-hidden="true">→</span></a>
-					</div>
-				</article>
-				<article class="rh__pillar rh__pillar--domo" role="listitem">
-					<EdImg base="/images/editorial/re-domotique" ratio="16/9" alt={t.domo?.imgAlt || v2.pillarDomoText} label={t.ill} sizes="(min-width: 600px) 50vw, 92vw" class="rh__pillar-img" />
-					<div class="rh__pillar-body">
-						<p class="rh__pillar-kicker">{v2.pillarDomoKicker}</p>
-						<h2 class="rh__pillar-title">{v2.pillarDomoTitle}</h2>
-						<p>{v2.pillarDomoText}</p>
-						<a class="re-btn re-btn--teal" href={withBase(v2.pillarDomoHref)}>{v2.pillarDomoCta} <span aria-hidden="true">→</span></a>
-					</div>
-				</article>
-			</div>
-			<div class="rh__ctas">
-				<a class="re-btn" href={withBase(t.hero.cta1Href)}>{t.hero.cta1}</a>
-				<a class="re-btn re-btn--ghost" href={href(t.hero.cta2Href || '#par-age')}>{t.hero.cta2}</a>
-			</div>
-			<p class="rh__meta">
-				{guideCount ? <span><strong>{guideCount}</strong> {t.hero.guidesLabel}</span> : null}
-				{t.hero.methodLabel && <a class="re-link" href={withBase(t.hero.methodHref)}>{t.hero.methodLabel}</a>}
-			</p>
-		</div>
-		<div class="rh__visual">
-			<EdImg base="/images/editorial/re-hero-projet" ratio="4/3" alt={t.hero.imgAlt} eager label={t.ill} sizes="(min-width: 960px) 520px, 92vw" class="rh__ill" />
-			{hero && (
-				<div class="rh__product">
-					<img src={withBase(hero.image)} alt={hero.name} width="120" height="120" loading="eager" decoding="async" />
-					<div>
-						<span class="rh__plabel">{t.hero.productCaption}</span>
-						<strong>{hero.name}</strong>
-						{hero.ages && <span class="rh__page">{hero.ages}</span>}
-						{hero.href && <a class="re-link" href={href(hero.href)} rel="sponsored nofollow noopener" target={hero.href.startsWith("/") ? undefined : "_blank"}>{hero.buyLabel}</a>}
-					</div>
+		<div class="rh__head">
+			<div class="rh__text">
+				<p class="rh__kicker">{v2.heroKicker}</p>
+				<div class="rh__title-row">
+					<h1 id="rh-title">{h1}{h1Em && <> <em>{h1Em}</em></>}{h1After && <> {h1After}</>}</h1>
+					<Mascot variant="accueil" size="hero" alt="" class="rh__mascot" />
 				</div>
-			)}
+				<p class="rh__lead">{t.hero.lead}</p>
+				{quickToc.length > 0 && (
+					<nav class="article-toc home-quick-toc" aria-label="Sommaire de la page d'accueil">
+						<p class="article-toc-title">Sur cette page</p>
+						<ul>
+							{quickToc.map((item) => (
+								<li><a href={href(item.href)}>{item.label}</a></li>
+							))}
+						</ul>
+					</nav>
+				)}
+				<div class="rh__ctas">
+					<a class="re-btn" href={withBase(t.hero.cta1Href)}>{t.hero.cta1}</a>
+					<a class="re-btn re-btn--ghost" href={href(t.hero.cta2Href || '#par-age')}>{t.hero.cta2}</a>
+				</div>
+				<p class="rh__meta">
+					{guideCount ? <span><strong>{guideCount}</strong> {t.hero.guidesLabel}</span> : null}
+					{t.hero.methodLabel && <a class="re-link" href={withBase(t.hero.methodHref)}>{t.hero.methodLabel}</a>}
+				</p>
+			</div>
+			<div class="rh__visual">
+				<EdImg base="/images/editorial/re-hero-projet" ratio="4/3" alt={t.hero.imgAlt} eager label={t.ill} sizes="(min-width: 960px) 520px, 92vw" class="rh__ill" />
+				{hero && (
+					<div class="rh__product">
+						<img src={withBase(hero.image)} alt={hero.name} width="120" height="120" loading="eager" decoding="async" />
+						<div>
+							<span class="rh__plabel">{t.hero.productCaption}</span>
+							<strong>{hero.name}</strong>
+							{hero.ages && <span class="rh__page">{hero.ages}</span>}
+							{hero.href && <a class="re-link" href={href(hero.href)} rel="sponsored nofollow noopener" target={hero.href.startsWith("/") ? undefined : "_blank"}>{hero.buyLabel}</a>}
+						</div>
+					</div>
+				)}
+			</div>
+		</div>
+		<div class="rh__duo" role="list">
+			<article class="rh__pillar rh__pillar--robot" role="listitem">
+				<div class="rh__pillar-media">
+					<EdImg base="/images/editorial/re-hero-projet" ratio="16/9" alt={t.hero.imgAlt} label={t.ill} sizes="(min-width: 900px) 42vw, 92vw" class="rh__pillar-img" />
+				</div>
+				<div class="rh__pillar-body">
+					<p class="rh__pillar-kicker">{v2.pillarRobotKicker}</p>
+					<h2 class="rh__pillar-title">{v2.pillarRobotTitle}</h2>
+					<p>{v2.pillarRobotText}</p>
+					<a class="re-link rh__pillar-link" href={withBase(t.hero.cta1Href)}>{t.hero.cta1} <span aria-hidden="true">→</span></a>
+				</div>
+			</article>
+			<article class="rh__pillar rh__pillar--domo" role="listitem">
+				<div class="rh__pillar-media">
+					<EdImg base="/images/editorial/re-domotique" ratio="16/9" alt={t.domo?.imgAlt || v2.pillarDomoText} label={t.ill} sizes="(min-width: 900px) 42vw, 92vw" class="rh__pillar-img" />
+				</div>
+				<div class="rh__pillar-body">
+					<p class="rh__pillar-kicker">{v2.pillarDomoKicker}</p>
+					<h2 class="rh__pillar-title">{v2.pillarDomoTitle}</h2>
+					<p>{v2.pillarDomoText}</p>
+					<a class="re-btn re-btn--teal re-btn--sm" href={withBase(v2.pillarDomoHref)}>{v2.pillarDomoCta} <span aria-hidden="true">→</span></a>
+				</div>
+			</article>
 		</div>
 	</div>
 </section>
@@ -565,15 +571,20 @@ const UNIVERS_MASCOT: Record<string, 'shopping' | 'maker' | 'code' | 'smart-home
 		padding: clamp(2rem, 5vw, 4.4rem) clamp(1rem, 4vw, 2rem) clamp(1.75rem, 4vw, 3rem);
 		overflow: hidden;
 	}
-	.rh__in { max-width: var(--re-wrap); margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3rem); align-items: center; }
+	.rh__in { max-width: var(--re-wrap); margin: 0 auto; display: flex; flex-direction: column; gap: clamp(1.35rem, 3vw, 2rem); }
+	.rh__head { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3rem); align-items: center; }
 	.rh__title-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 0.75rem 1rem; }
 	.rh__mascot { flex: none; margin-left: auto; }
-	.rh__duo { list-style: none; margin: 1.1rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.85rem; }
-	.rh__pillar { position: relative; border-radius: var(--re-radius-md); overflow: hidden; min-height: 260px; display: flex; align-items: flex-end; background: #234b63; }
-	.rh__pillar--domo { background: #145b55; }
-	.rh__pillar :global(.rh__pillar-img.ed-img) { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; margin: 0; aspect-ratio: auto !important; min-height: 100%; }
-	.rh__pillar-body { position: relative; z-index: 1; width: 100%; padding: 1.1rem 1.15rem 1.2rem; color: #fff; background: linear-gradient(0deg, rgb(16 28 50 / 0.96) 0%, rgb(16 28 50 / 0.55) 55%, transparent 100%); }
-	.rh__pillar--domo .rh__pillar-body { background: linear-gradient(0deg, rgb(8 45 43 / 0.96) 0%, rgb(8 45 43 / 0.5) 55%, transparent 100%); }
+	.rh__duo { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; width: 100%; }
+	.rh__pillar { border-radius: var(--re-radius-md); overflow: hidden; display: flex; flex-direction: column; background: rgb(16 28 50); border: 1px solid rgba(255, 255, 255, 0.12); box-shadow: var(--re-shadow); }
+	.rh__pillar--domo { background: rgb(8 45 43); }
+	.rh__pillar-media { flex: none; overflow: hidden; max-height: 200px; background: #1a3350; }
+	.rh__pillar--domo .rh__pillar-media { background: #0c3d3a; }
+	.rh__pillar :global(.rh__pillar-img.ed-img) { margin: 0; width: 100%; aspect-ratio: 16 / 9 !important; max-height: 200px; }
+	.rh__pillar :global(.rh__pillar-img.ed-img img) { height: 100%; object-fit: cover; }
+	.rh__pillar-body { flex: 1; padding: 1.05rem 1.15rem 1.15rem; color: #fff; background: rgb(16 28 50); }
+	.rh__pillar--domo .rh__pillar-body { background: rgb(8 45 43); }
+	.rh__pillar-link { font-weight: 800; color: var(--re-yellow) !important; text-decoration-color: rgba(255, 211, 90, 0.45); }
 	.rh__pillar-kicker { margin: 0 0 0.35rem; font-family: var(--font-mono); font-size: 11px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--re-yellow); }
 	.rh__pillar--domo .rh__pillar-kicker { color: var(--re-mint); }
 	.rh__pillar-title { font-family: var(--font-heading); font-size: clamp(1.15rem, 2.2vw, 1.45rem); margin: 0 0 0.35rem; line-height: 1.15; color: #fff; }
@@ -591,14 +602,14 @@ const UNIVERS_MASCOT: Record<string, 'shopping' | 'maker' | 'code' | 'smart-home
 	.rh__lead { margin: 0 0 1.25rem; font-size: 1.12rem; line-height: 1.55; color: #c3d0df; max-width: 52ch; }
 	.rh :global(.home-quick-toc) { border-color: rgba(255,255,255,0.15); background: rgba(16,28,50,0.65); }
 	.rh :global(.home-quick-toc a) { color: var(--re-mint); }
-	.rh__meta { color: var(--re-muted-dark); }
+	.rh__meta { color: #d8e4ed; }
 	.rh__meta strong { color: #fff; }
 	.rh .re-link { color: var(--re-mint); text-decoration-color: rgba(72,229,203,0.45); }
 	.rh .re-btn--ghost { background: transparent; color: #fff !important; border-color: #7990a9; }
 	.rh .re-btn--ghost:hover { background: rgba(255, 255, 255, 0.06); border-color: var(--re-mint); color: var(--re-mint) !important; }
 	.rh__ctas { display: flex; flex-wrap: wrap; gap: 0.75rem; }
-	.rh__meta { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; margin: 1rem 0 0; font-size: var(--re-fs-sm); color: var(--re-muted); }
-	.rh__meta strong { color: var(--re-ink); }
+	.rh__meta { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; margin: 1rem 0 0; font-size: 1rem; color: #d8e4ed; }
+	.rh__meta strong { color: #fff; }
 	.rh__visual { position: relative; }
 	.rh__visual :global(.rh__ill) { border-radius: 20px; box-shadow: var(--re-shadow); }
 	.rh__product { position: absolute; right: clamp(0.5rem, 2vw, 1rem); bottom: clamp(-1rem, -1vw, -0.5rem); display: flex; gap: 0.75rem; align-items: center; max-width: min(320px, 78%); background: #fff; border: 1px solid var(--re-line); border-radius: var(--re-radius); padding: 0.6rem 0.85rem 0.6rem 0.6rem; box-shadow: var(--re-shadow); }
@@ -778,7 +789,7 @@ const UNIVERS_MASCOT: Record<string, 'shopping' | 'maker' | 'code' | 'smart-home
 		.rp, .rj, .rl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 	}
 	@media (max-width: 960px) {
-		.rh__in, .rt, .ram, .hpv2-split, .hpv2-lab, .hpv2-further { grid-template-columns: 1fr; }
+		.rh__head, .rt, .ram, .hpv2-split, .hpv2-lab, .hpv2-further { grid-template-columns: 1fr; }
 		.rh__duo { grid-template-columns: 1fr; }
 		.rtools__row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 		.ru__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
