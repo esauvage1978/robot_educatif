@@ -378,9 +378,9 @@ const bfHref = isNl
 </footer>
 <style>
 	footer {
-		background: color-mix(in oklab, var(--primary) 5%, var(--page-bg));
-		border-top: 3px solid var(--primary);
-		color: rgb(var(--gray));
+		background: var(--re-ink, #101c32);
+		border-top: 1px solid rgba(255, 255, 255, 0.08);
+		color: #c3d0df;
 	}
 
 	.footer-inner {
@@ -407,7 +407,7 @@ const bfHref = isNl
 	}
 
 	.footer-tagline {
-		color: rgb(var(--gray-dark));
+		color: #c3d0df;
 		font-size: 0.92rem;
 		line-height: 1.45;
 		margin: 0;
@@ -460,10 +460,10 @@ const bfHref = isNl
 		font-family: var(--font-heading);
 		font-size: 0.95rem;
 		font-weight: 800;
-		color: rgb(var(--black));
+		color: #fff;
 		margin: 0 0 0.75rem;
 		padding-bottom: 0.4rem;
-		border-bottom: 2px solid color-mix(in oklab, var(--primary) 70%, white);
+		border-bottom: 2px solid rgba(72, 229, 203, 0.45);
 		line-height: 1.2;
 	}
 
@@ -490,7 +490,7 @@ const bfHref = isNl
 	}
 
 	.footer-col a {
-		color: rgb(var(--gray-dark));
+		color: #fff;
 		text-decoration: none;
 		font-size: 0.9rem;
 		line-height: 1.35;
@@ -498,12 +498,12 @@ const bfHref = isNl
 	}
 
 	.footer-col a:hover {
-		color: var(--primary);
+		color: var(--re-mint, #48e5cb);
 	}
 
 	.footer-bottom {
-		background: var(--surface);
-		border-top: 1px solid var(--surface-border);
+		background: #0c1628;
+		border-top: 1px solid rgba(255, 255, 255, 0.08);
 		padding: 1.1rem clamp(1rem, 4vw, 2rem) 1.35rem;
 	}
 

@@ -15,7 +15,7 @@ export const HOME_RE = {
 		ill: 'Illustration',
 		photo: 'Photo du fabricant',
 		hero: {
-			kicker: 'Robotique éducative pour les 4 à 15 ans',
+			kicker: 'LE LAB DES INVENTEURS',
 			lead: 'Des guides par âge, des comparatifs et des tutoriels pour choisir un robot programmable adapté au niveau de l’enfant, à la maison comme en classe.',
 			cta1: 'Trouver le bon robot',
 			cta1Href: '/outil-quel-robot-enfant/',
@@ -35,8 +35,9 @@ export const HOME_RE = {
 			],
 		},
 		ages: {
-			title: 'Choisir selon l’âge et l’accompagnement',
+			title: 'Quel âge a votre futur inventeur ?',
 			lead: 'Repères indicatifs : le niveau de l’enfant et l’aide disponible comptent autant que l’âge.',
+			levelLabel: 'NIVEAU',
 			activity: 'Activité',
 			help: 'Accompagnement',
 			cta: 'Lire le guide',
@@ -121,7 +122,7 @@ const EN_BASE = {
 	ill: 'Illustration',
 	photo: 'Manufacturer photo',
 	hero: {
-		kicker: 'Educational robotics for ages 4 to 15',
+		kicker: 'THE INVENTORS’ LAB',
 		lead: 'Age-based guides, comparisons and tutorials to choose a coding robot that fits the child’s level, at home or in the classroom.',
 		cta1: 'Find the right robot',
 		cta1Href: '/en/which-educational-robot-by-age/',
@@ -140,8 +141,9 @@ const EN_BASE = {
 		],
 	},
 	ages: {
-		title: 'Choose by age and support',
+		title: 'How old is your future inventor?',
 		lead: 'Indicative milestones: the child’s level and the help available matter as much as age.',
+		levelLabel: 'LEVEL',
 		activity: 'Activity',
 		help: 'Support',
 		cta: 'Read the guide',
@@ -222,7 +224,7 @@ HOME_RE.de = {
 	ill: 'Illustration',
 	photo: 'Herstellerfoto',
 	hero: {
-		kicker: 'Lernroboter für 4- bis 15-Jährige',
+		kicker: 'DAS LABOR DER ERFINDER',
 		lead: 'Ratgeber nach Alter, Vergleiche und Anleitungen, um einen Programmierroboter passend zum Niveau des Kindes zu wählen, zu Hause oder in der Schule.',
 		cta1: 'Den passenden Roboter finden',
 		cta1Href: '/de/bester-programmierbarer-roboter-fuer-kinder/',
@@ -241,8 +243,9 @@ HOME_RE.de = {
 		],
 	},
 	ages: {
-		title: 'Nach Alter und Begleitung wählen',
+		title: 'Wie alt ist Ihr zukünftiger Erfinder?',
 		lead: 'Richtwerte: Niveau des Kindes und verfügbare Hilfe zählen so viel wie das Alter.',
+		levelLabel: 'LEVEL',
 		activity: 'Aktivität',
 		help: 'Begleitung',
 		cta: 'Zum Ratgeber',
@@ -311,7 +314,7 @@ HOME_RE.it = {
 	ill: 'Illustrazione',
 	photo: 'Foto del produttore',
 	hero: {
-		kicker: 'Robotica educativa dai 4 ai 15 anni',
+		kicker: 'IL LAB DEGLI INVENTORI',
 		lead: 'Guide per età, confronti e tutorial per scegliere un robot programmabile adatto al livello del bambino, a casa o in classe.',
 		cta1: 'Trova il robot giusto',
 		cta1Href: '/it/miglior-robot-programmabile-per-bambini/',
@@ -330,8 +333,9 @@ HOME_RE.it = {
 		],
 	},
 	ages: {
-		title: 'Scegliere per età e accompagnamento',
+		title: 'Che età ha il vostro futuro inventore?',
 		lead: 'Riferimenti indicativi: il livello del bambino e l’aiuto disponibile contano quanto l’età.',
+		levelLabel: 'LIVELLO',
 		activity: 'Attività',
 		help: 'Accompagnamento',
 		cta: 'Leggi la guida',
@@ -399,7 +403,7 @@ HOME_RE.es = {
 	ill: 'Ilustración',
 	photo: 'Foto del fabricante',
 	hero: {
-		kicker: 'Robótica educativa de 4 a 15 años',
+		kicker: 'EL LAB DE INVENTORES',
 		lead: 'Guías por edad, comparativas y tutoriales para elegir un robot programable adaptado al nivel del niño, en casa o en clase.',
 		cta1: 'Encontrar el robot adecuado',
 		cta1Href: '/es/mejor-robot-programable-para-ninos/',
@@ -418,8 +422,9 @@ HOME_RE.es = {
 		],
 	},
 	ages: {
-		title: 'Elegir según la edad y el acompañamiento',
+		title: '¿Qué edad tiene su futuro inventor?',
 		lead: 'Referencias orientativas: el nivel del niño y la ayuda disponible cuentan tanto como la edad.',
+		levelLabel: 'NIVEL',
 		activity: 'Actividad',
 		help: 'Acompañamiento',
 		cta: 'Leer la guía',
@@ -487,7 +492,7 @@ HOME_RE.nl = {
 	ill: 'Illustratie',
 	photo: 'Foto van de fabrikant',
 	hero: {
-		kicker: 'Educatieve robots voor kinderen van 5 tot 14 jaar',
+		kicker: 'HET LAB VAN DE UITVINDERS',
 		lead: 'Gidsen, vergelijkingen en praktijkverhalen om een programmeerbare robot te kiezen die bij het niveau van het kind past, thuis of in de klas.',
 		cta1: 'De juiste robot vinden',
 		cta1Href: '/nl/beste-programmeerbare-robot-voor-kinderen/',
@@ -507,8 +512,9 @@ HOME_RE.nl = {
 		],
 	},
 	ages: {
-		title: 'Kiezen op leeftijd en begeleiding',
+		title: 'Hoe oud is uw toekomstige uitvinder?',
 		lead: 'Richtwaarden: het niveau van het kind en de beschikbare hulp tellen even zwaar als de leeftijd.',
+		levelLabel: 'NIVEAU',
 		activity: 'Activiteit',
 		help: 'Begeleiding',
 		cta: 'Naar de gids',

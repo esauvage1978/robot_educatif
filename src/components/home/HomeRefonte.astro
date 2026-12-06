@@ -6,6 +6,7 @@
  */
 import { withBase } from '../../lib/siteUrl';
 import { HOME_RE, AGE_IMG, PROJECT_IMG } from '../../data/homeRefonteI18n.mjs';
+import { HOME_UNIVERS } from '../../data/homeUniversI18n.mjs';
 import { activeSeason } from '../../data/seasonal.mjs';
 import EdImg from './EdImg.astro';
 import ProductCardRe from '../ProductCardRe.astro';
@@ -34,6 +35,7 @@ interface Props {
 }
 const { lang, h1, h1Em, h1After, guideCount, hero, products = [], latest = [], quickToc = [] } = Astro.props;
 const t = HOME_RE[lang] || HOME_RE.en;
+const univers = HOME_UNIVERS[lang] || HOME_UNIVERS.en;
 const smartLang = (['fr', 'de', 'it', 'es', 'nl'].includes(lang) ? lang : 'en') as 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
 const season = activeSeason();
 const feat = season?.id === 'noel-2026' ? t.season.noel : t.season.off;
@@ -80,19 +82,50 @@ const href = (h: string) => (isHash(h) ? h : withBase(h));
 			)}
 		</div>
 	</div>
-	<ul class="ri">
-		{t.intents.items.map((it, i) => (
-			<li>
-				<a class="ri__card" href={href(it.href)}>
-					<span class="ri__num" aria-hidden="true">{i + 1}</span>
-					<strong>{it.title}</strong>
-					<span>{it.text}</span>
-					<em>{it.cta} <span aria-hidden="true">→</span></em>
-				</a>
-			</li>
-		))}
-	</ul>
 </section>
+
+<section class="ru" aria-labelledby="ru-title">
+	<div class="ru__in">
+		<header class="rs__head">
+			<h2 id="ru-title">{univers.title}</h2>
+			<p>{univers.lead}</p>
+		</header>
+		<ul class="ru__grid">
+			{univers.items.map((u) => (
+				<li>
+					<a class={`ru__card ru__card--${u.theme}`} href={href(u.href)}>
+						<span class="ru__kicker">{u.kicker}</span>
+						<strong>{u.title}</strong>
+						<span>{u.text}</span>
+						<em><span aria-hidden="true">→</span></em>
+					</a>
+				</li>
+			))}
+		</ul>
+	</div>
+</section>
+
+{t.intents && (
+<section class="rs rs--intents" aria-labelledby="ri-title">
+	<div class="rs__in">
+		<header class="rs__head">
+			<h2 id="ri-title">{t.intents.title}</h2>
+		</header>
+		<ul class="ri">
+			{t.intents.items.map((it, i) => (
+				<li>
+					<a class="ri__card" href={href(it.href)}>
+						<span class="ri__num" aria-hidden="true">{i + 1}</span>
+						<strong>{it.title}</strong>
+						<span>{it.text}</span>
+						<em>{it.cta} <span aria-hidden="true">→</span></em>
+					</a>
+				</li>
+			))}
+		</ul>
+	</div>
+</section>
+)}
 
 {season?.id === 'noel-2026' && feat.img && (
 	<section class="rnoel" aria-labelledby="rnoel-title">
@@ -134,6 +167,7 @@ const href = (h: string) => (isHash(h) ? h : withBase(h));
 					<a class="ra__card" href={withBase(a.href)}>
 						<EdImg base={a.img ? `/images/editorial/re-${a.img}` : AGE_IMG[i]} alt="" label={t.ill} />
 						<div class="ra__body">
+							{t.ages.levelLabel && <span class="ra__level">{t.ages.levelLabel} {String(i + 1).padStart(2, '0')}</span>}
 							<span class="ra__age">{a.age}</span>
 							<h3>{a.title}</h3>
 							<dl>
@@ -238,7 +272,7 @@ const href = (h: string) => (isHash(h) ? h : withBase(h));
 	</div>
 </section>}
 
-{t.teachers && <section class="rs rs--alt" id="enseignants" aria-labelledby="re-title">
+{t.teachers && <section class="rs rs--alt rs--teachers" id="enseignants" aria-labelledby="re-title">
 	<div class="rs__in">
 		<div class="rt">
 			<div class="rt__intro">
@@ -327,24 +361,52 @@ const href = (h: string) => (isHash(h) ? h : withBase(h));
 </section>
 
 <style>
-	.rh { background: linear-gradient(180deg, var(--re-teal-50) 0%, var(--re-bg) 100%); padding: clamp(1.5rem, 4vw, 3rem) clamp(1rem, 4vw, 2rem) clamp(1.5rem, 3vw, 2.25rem); }
-	.rh__in { max-width: var(--re-wrap); margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: clamp(1.5rem, 4vw, 3rem); align-items: center; }
-	.rh__kicker { margin: 0 0 0.5rem; font-size: var(--re-fs-sm); font-weight: 700; color: var(--re-teal-700); }
-	.rh h1 { font-family: var(--font-heading); font-weight: 800; font-size: clamp(1.9rem, 3.6vw, 2.9rem); line-height: 1.1; margin: 0 0 0.9rem; color: var(--re-ink); max-width: 18ch; text-wrap: balance; }
-	.rh h1 em { font-style: normal; color: var(--re-teal); }
-	.rh__lead { margin: 0 0 1.25rem; font-size: 1.08rem; line-height: 1.55; color: var(--re-text); max-width: 52ch; }
+	.rh {
+		background-color: var(--re-ink);
+		background-image: radial-gradient(#41536a 1px, transparent 1px);
+		background-size: 24px 24px;
+		color: #fff;
+		padding: clamp(2rem, 5vw, 4.4rem) clamp(1rem, 4vw, 2rem) clamp(1.75rem, 4vw, 3rem);
+		overflow: hidden;
+	}
+	.rh__in { max-width: var(--re-wrap); margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3rem); align-items: center; }
+	.rh__kicker { margin: 0 0 0.65rem; color: var(--re-mint); }
+	.rh h1 { font-family: var(--font-heading); font-weight: 800; font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.08; margin: 0 0 0.9rem; color: #fff; max-width: 20ch; text-wrap: balance; letter-spacing: -0.035em; }
+	.rh h1 em { font-style: normal; color: var(--re-mint); }
+	.rh__lead { margin: 0 0 1.25rem; font-size: 1.12rem; line-height: 1.55; color: #c3d0df; max-width: 52ch; }
+	.rh :global(.home-quick-toc) { border-color: rgba(255,255,255,0.15); background: rgba(16,28,50,0.65); }
+	.rh :global(.home-quick-toc a) { color: var(--re-mint); }
+	.rh__meta { color: var(--re-muted-dark); }
+	.rh__meta strong { color: #fff; }
+	.rh .re-link { color: var(--re-mint); text-decoration-color: rgba(72,229,203,0.45); }
+	.rh .re-btn--ghost { background: transparent; color: #fff !important; border-color: #7990a9; }
+	.rh .re-btn--ghost:hover { background: rgba(255, 255, 255, 0.06); border-color: var(--re-mint); color: var(--re-mint) !important; }
 	.rh__ctas { display: flex; flex-wrap: wrap; gap: 0.75rem; }
 	.rh__meta { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; margin: 1rem 0 0; font-size: var(--re-fs-sm); color: var(--re-muted); }
 	.rh__meta strong { color: var(--re-ink); }
 	.rh__visual { position: relative; }
-	.rh__visual :global(.rh__ill) { border-radius: var(--re-radius-lg); box-shadow: var(--re-shadow); }
+	.rh__visual :global(.rh__ill) { border-radius: 20px; box-shadow: var(--re-shadow); }
 	.rh__product { position: absolute; right: clamp(0.5rem, 2vw, 1rem); bottom: clamp(-1rem, -1vw, -0.5rem); display: flex; gap: 0.75rem; align-items: center; max-width: min(320px, 78%); background: #fff; border: 1px solid var(--re-line); border-radius: var(--re-radius); padding: 0.6rem 0.85rem 0.6rem 0.6rem; box-shadow: var(--re-shadow); }
 	.rh__product img { width: 88px; height: 88px; object-fit: contain; flex: none; }
 	.rh__product div { display: flex; flex-direction: column; gap: 0.1rem; font-size: var(--re-fs-sm); line-height: 1.35; }
 	.rh__product strong { color: var(--re-ink); font-size: 1rem; }
 	.rh__plabel { font-size: var(--re-fs-xs); color: var(--re-muted); }
 	.rh__page { color: var(--re-text); }
-	.ri { list-style: none; max-width: var(--re-wrap); margin: clamp(2rem, 4vw, 2.75rem) auto 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+	.ru { padding: var(--re-section-y) clamp(1rem, 4vw, 2rem); }
+	.ru__in { max-width: var(--re-wrap); margin: 0 auto; }
+	.ru__grid { list-style: none; margin: 1.25rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+	.ru__card { display: flex; flex-direction: column; gap: 0.35rem; height: 100%; box-sizing: border-box; padding: 1.1rem 1.15rem; background: #fff; border: 1px solid var(--re-line); border-radius: var(--re-radius-lg); text-decoration: none; color: inherit; box-shadow: var(--re-shadow-sm); border-top: 4px solid var(--re-mint); transition: border-color 0.15s, box-shadow 0.15s; }
+	.ru__card--coral { border-top-color: var(--re-coral); }
+	.ru__card--mint { border-top-color: var(--re-mint); }
+	.ru__card--violet { border-top-color: var(--re-violet); }
+	.ru__card--maker { border-top-color: #2a8f93; background: linear-gradient(180deg, #fff 0%, #f4fbfc 100%); }
+	.ru__card:hover { border-color: var(--re-mint-strong); box-shadow: var(--re-shadow); }
+	.ru__kicker { color: var(--re-mint-strong); margin: 0; }
+	.ru__card strong { font-family: var(--font-heading); font-size: 1.05rem; color: var(--re-ink); line-height: 1.3; }
+	.ru__card span:not(.ru__kicker) { font-size: var(--re-fs-sm); line-height: 1.45; color: var(--re-text); }
+	.ru__card em { font-style: normal; font-weight: 800; color: var(--re-mint-strong); margin-top: auto; }
+	.rs--intents { padding-top: 0; }
+	.ri { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 	.ri li { margin: 0; }
 	.ri__card { position: relative; display: flex; flex-direction: column; gap: 0.3rem; height: 100%; box-sizing: border-box; padding: 1rem 1.1rem 1rem 3.4rem; background: #fff; border: 1px solid var(--re-line); border-radius: var(--re-radius); text-decoration: none; color: inherit; box-shadow: var(--re-shadow-sm); transition: border-color 0.15s, box-shadow 0.15s; }
 	.ri__card:hover { border-color: var(--re-teal); box-shadow: var(--re-shadow); }
@@ -355,6 +417,8 @@ const href = (h: string) => (isHash(h) ? h : withBase(h));
 
 	.rs { padding: var(--re-section-y) clamp(1rem, 4vw, 2rem); }
 	.rs--alt { background: #fff; border-top: 1px solid var(--re-line); border-bottom: 1px solid var(--re-line); }
+	.rs--teachers .rt__list a { border-left-color: var(--re-yellow); }
+	.rs--teachers .rs__in { background: var(--re-mint-soft); border-radius: var(--re-radius-md); padding: clamp(1rem, 3vw, 1.75rem); }
 	.rs + .rs--alt, .rs--alt + .rs { border-top: 0; }
 	.rs__in { max-width: var(--re-wrap); margin: 0 auto; }
 	.rs__head { margin: 0 0 1.25rem; max-width: 60ch; }
@@ -368,7 +432,8 @@ const href = (h: string) => (isHash(h) ? h : withBase(h));
 	.ra__card { display: flex; flex-direction: column; height: 100%; background: #fff; border: 1px solid var(--re-line); border-radius: var(--re-radius); overflow: hidden; text-decoration: none; color: inherit; box-shadow: var(--re-shadow-sm); transition: border-color 0.15s, box-shadow 0.15s; }
 	.ra__card:hover { border-color: var(--re-teal); box-shadow: var(--re-shadow); }
 	.ra__body { display: flex; flex-direction: column; gap: 0.35rem; padding: 0.85rem 1rem 1rem; flex: 1; }
-	.ra__age { align-self: flex-start; font-size: var(--re-fs-xs); font-weight: 800; color: #fff; background: var(--re-teal); border-radius: 999px; padding: 0.1rem 0.6rem; }
+	.ra__level { font-family: var(--font-mono); font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--re-mint-strong); }
+	.ra__age { align-self: flex-start; font-size: 2.9rem; font-weight: 900; line-height: 1; color: var(--re-ink); background: none; border-radius: 0; padding: 0; }
 	.ra__body h3 { font-size: 1.12rem; margin: 0; color: var(--re-ink); }
 	.ra__body dl { margin: 0; display: grid; gap: 0.2rem; font-size: var(--re-fs-sm); line-height: 1.4; }
 	.ra__body dl div { display: flex; gap: 0.35rem; flex-wrap: wrap; }
@@ -458,6 +523,7 @@ const href = (h: string) => (isHash(h) ? h : withBase(h));
 	}
 	@media (max-width: 960px) {
 		.rh__in, .rt, .ram { grid-template-columns: 1fr; }
+		.ru__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 		.rh__visual { max-width: 560px; }
 		.ri { grid-template-columns: 1fr; }
 		.ra { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -471,6 +537,7 @@ const href = (h: string) => (isHash(h) ? h : withBase(h));
 		.rnoel__ctas .re-btn { flex: 1 1 auto; }
 	}
 	@media (max-width: 600px) {
+		.ru__grid { grid-template-columns: 1fr; }
 		.ra, .rp, .rj, .rl, .rt__list { grid-template-columns: 1fr; }
 		.rh__product { position: static; margin-top: 0.75rem; max-width: none; }
 		.rsea { grid-template-columns: 1fr; }

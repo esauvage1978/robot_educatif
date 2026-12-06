@@ -96,9 +96,9 @@ const xDefault = langPair ? (langPair.fr || langPair.en || langPair.it) : null;
 <meta name="generator" content={Astro.generator} />
 {noIndex && <meta name="robots" content="noindex, nofollow" />}
 
-<!-- Font preloads (Nunito + Nunito Sans auto-hébergés) -->
-<link rel="preload" href={withBase('/fonts/nunito-800-0.woff2')} as="font" type="font/woff2" crossorigin />
-<link rel="preload" href={withBase('/fonts/nunito-sans-400-0.woff2')} as="font" type="font/woff2" crossorigin />
+<!-- Polices RRI-17 : Inter (texte) + Space Grotesk (titres) -->
+<link rel="preload" href={withBase('/fonts/inter-latin-wght-normal.woff2')} as="font" type="font/woff2" crossorigin />
+<link rel="preload" href={withBase('/fonts/space-grotesk-latin-wght-normal.woff2')} as="font" type="font/woff2" crossorigin />
 
 <!-- Canonical URL -->
 <link rel="canonical" href={canonicalURL} />
