@@ -32,6 +32,7 @@ import { CHOOSE_ROBOT_SLUGS } from '../lib/chooseRobotLinks';
 import { gscIntentForSlug } from '../lib/gscIntentPages.mjs';
 import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
 import CulturaBannerArticle from '../components/CulturaBannerArticle.astro';
+import PartenaireNoelEncarts from '../components/PartenaireNoelEncarts.astro';
 import { isFrCulturaBannerSlug } from '../lib/culturaBannerPaths.mjs';
 import { categoryToSlug } from '../lib/categories';
 import { withBase } from '../lib/siteUrl';
@@ -316,6 +317,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 
 				<div class:list={['gt-prose prose', `prose--slug-${articleSlug}`]}>
 					{showCulturaBanners && <CulturaBannerArticle />}
+					<PartenaireNoelEncarts />
 					<slot />
 					{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
 					{chooseRobotAges && <ChooseRobotBox ages={chooseRobotAges} />}

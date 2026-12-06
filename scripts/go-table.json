@@ -1,7 +1,7 @@
 {
  "site": "robot-educatif.info",
- "updated": "2026-11-29T16:11:05.644Z",
- "count": 2093,
+ "updated": "2026-12-06T09:32:01.259Z",
+ "count": 2100,
  "links": {
   "aw-100407-4c2e3e8a07": {
    "url": "https://www.awin1.com/awclick.php?mid=100407&id=3126073",
@@ -13707,6 +13707,62 @@
    "country": "",
    "mid": "82873",
    "dest": "it.narwal.com",
+   "affid": "3126073"
+  },
+  "aw-131716-2057991771": {
+   "url": "https://www.awin1.com/cread.php?awinmid=131716&awinaffid=3126073&ued=https%3A%2F%2Fwww.ecovacs.com%2Ffr%2Fshop%2Fpromotion",
+   "merchant": "awin",
+   "country": "FR",
+   "mid": "131716",
+   "dest": "www.ecovacs.com",
+   "affid": "3126073"
+  },
+  "aw-61127-062a870c89": {
+   "url": "https://www.awin1.com/cread.php?awinmid=61127&awinaffid=3126073&ued=https%3A%2F%2Ffr.elegoo.com%2Fpages%2Felegoo-christmas-sales",
+   "merchant": "awin",
+   "country": "FR",
+   "mid": "61127",
+   "dest": "fr.elegoo.com",
+   "affid": "3126073"
+  },
+  "aw-61127-1e8516ac27": {
+   "url": "https://www.awin1.com/cread.php?awinmid=61127&awinaffid=3126073&ued=https%3A%2F%2Fus.elegoo.com%2Fpages%2Felegoo-christmas-sales",
+   "merchant": "awin",
+   "country": "US",
+   "mid": "61127",
+   "dest": "us.elegoo.com",
+   "affid": "3126073"
+  },
+  "aw-61127-6e71f4c33a": {
+   "url": "https://www.awin1.com/cread.php?awinmid=61127&awinaffid=3126073&ued=https%3A%2F%2Fca.elegoo.com%2Fpages%2Felegoo-christmas-sales",
+   "merchant": "awin",
+   "country": "CA",
+   "mid": "61127",
+   "dest": "ca.elegoo.com",
+   "affid": "3126073"
+  },
+  "aw-61127-a7eeaab8af": {
+   "url": "https://www.awin1.com/cread.php?awinmid=61127&awinaffid=3126073&ued=https%3A%2F%2Fde.elegoo.com%2Fpages%2Felegoo-christmas-sales",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "61127",
+   "dest": "de.elegoo.com",
+   "affid": "3126073"
+  },
+  "aw-61127-a8cb91a6ef": {
+   "url": "https://www.awin1.com/cread.php?awinmid=61127&awinaffid=3126073&ued=https%3A%2F%2Fuk.elegoo.com%2Fpages%2Felegoo-christmas-sales",
+   "merchant": "awin",
+   "country": "GB",
+   "mid": "61127",
+   "dest": "uk.elegoo.com",
+   "affid": "3126073"
+  },
+  "aw-61127-d52f44b4d5": {
+   "url": "https://www.awin1.com/cread.php?awinmid=61127&awinaffid=3126073&ued=https%3A%2F%2Feu.elegoo.com%2Fpages%2Felegoo-christmas-sales",
+   "merchant": "awin",
+   "country": "",
+   "mid": "61127",
+   "dest": "eu.elegoo.com",
    "affid": "3126073"
   }
  }

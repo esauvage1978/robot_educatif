@@ -6,6 +6,7 @@ import Header from '../components/Header.astro';
 import { withBase } from '../lib/siteUrl';
 import promos from '../data/promos.json';
 import PageColumns from '../components/PageColumns.astro';
+import HubPartenaireNoelLinks from '../components/HubPartenaireNoelLinks.astro';
 
 // Les offres expirées disparaissent au build (fin incluse, heure de Paris).
 const today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Paris' });
@@ -115,6 +116,7 @@ const noelStarProducts = [
 			<h1>Codes promo et bons plans Noël 2026</h1>
 			<p class="promo-intro">Robots éducatifs, Amazon, imprimantes 3D Creality, stations EcoFlow et domotique Shelly : sélection Noël 2026 et réductions vérifiées. <strong>Dernière vérification globale : {pageUpdated}</strong> (fuseau Europe/Paris).</p>
 			<p class="promo-note">Liens affiliés : si vous achetez via ces liens, ROBOT Éducatif peut toucher une commission, sans surcoût pour vous. Les conditions (montant minimum, produits exclus, cumul) sont fixées par chaque marchand : relisez-les sur sa boutique avant de payer.</p>
+			<HubPartenaireNoelLinks />
 			<SelectionFetes2026 compact />
 			<section class="noel26-selection" aria-label="Sélection cadeaux Noël 2026 multi-marchands">
 				<h2 class="noel26-title">🎄 Sélection cadeaux Noël 2026 : comparer les offres Amazon</h2>
