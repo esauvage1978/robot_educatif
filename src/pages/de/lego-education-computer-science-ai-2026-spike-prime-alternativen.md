@@ -124,6 +124,6 @@ Für **Algorithmen, Sensoren, Python** ja — viele Schulen nutzen mBlock statt 
 
 **LEGO**, wenn Steine und fertige Lernmodule Priorität haben. **mBot2**, wenn Budget und offene Software (mBlock, Python) zählen.
 
-[SPIKE-Vergleich (FR)](/alternatives-lego-spike-comparatif-2026/) · [mBot vs LEGO](/de/mbot-vs-lego-robot/) · [mBot vs mBot2](/de/mbot-vs-mbot2/).
+[SPIKE-Vergleich (FR)](/alternatives-lego-spike-comparatif-2026/) · [mBot vs LEGO](/de/mbot-vs-lego-roboter/) · [mBot vs mBot2](/de/mbot-vs-mbot2/).
 
 *Emmanuel Sauvage — Aktualisiert am 17. November 2026.*

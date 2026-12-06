@@ -27,6 +27,12 @@ export const FICHE_COPY = {
 		faqMultiQ: 'Plusieurs fiches pour un même groupe',
 		goOutin: 'Visiter Outin Germany',
 		goWirkaufens: 'Visiter WIRKAUFENS DE',
+		journeyFigCaption: 'Parcours : page du site, lien partenaire sponsorisé, boutique du partenaire.',
+		journeyFigAria:
+			'Schéma : site Robot Éducatif, lien vers le partenaire marqué sponsorisé, boutique du partenaire. Aucun prix ni produit.',
+		journeySite: 'Robot Éducatif',
+		journeySponsored: 'Lien sponsorisé',
+		journeyShop: 'Boutique partenaire',
 	},
 	en: {
 		roleTitle: 'What this page is for',
@@ -54,6 +60,12 @@ export const FICHE_COPY = {
 		faqMultiQ: 'Several pages for one group',
 		goOutin: 'Visit Outin Germany',
 		goWirkaufens: 'Visit WIRKAUFENS DE',
+		journeyFigCaption: 'Path: site page, sponsored partner link, partner shop.',
+		journeyFigAria:
+			'Diagram: Robot Éducatif site, partner link marked sponsored, partner shop. No prices or products.',
+		journeySite: 'Robot Éducatif',
+		journeySponsored: 'Sponsored link',
+		journeyShop: 'Partner shop',
 	},
 	de: {
 		roleTitle: 'Wozu dient diese Seite?',
@@ -81,6 +93,12 @@ export const FICHE_COPY = {
 		faqMultiQ: 'Mehrere Seiten pro Gruppe',
 		goOutin: 'Outin Germany besuchen',
 		goWirkaufens: 'WIRKAUFENS DE besuchen',
+		journeyFigCaption: 'Ablauf: Seite der Website, gesponserter Partnerlink, Shop des Partners.',
+		journeyFigAria:
+			'Diagramm: Robot-Éducatif-Website, als Werbung gekennzeichneter Partnerlink, Partner-Shop. Keine Preise oder Produkte.',
+		journeySite: 'Robot Éducatif',
+		journeySponsored: 'Werbelink',
+		journeyShop: 'Partner-Shop',
 	},
 	it: {
 		roleTitle: 'A cosa serve questa scheda',
@@ -106,6 +124,12 @@ export const FICHE_COPY = {
 		faqMultiQ: 'Più schede per gruppo',
 		goOutin: 'Visita Outin Germany',
 		goWirkaufens: 'Visita WIRKAUFENS DE',
+		journeyFigCaption: 'Percorso: pagina del sito, link partner sponsorizzato, negozio del partner.',
+		journeyFigAria:
+			'Schema: sito Robot Éducatif, link al partner contrassegnato come sponsorizzato, negozio del partner. Nessun prezzo né prodotto.',
+		journeySite: 'Robot Éducatif',
+		journeySponsored: 'Link sponsorizzato',
+		journeyShop: 'Negozio partner',
 	},
 	es: {
 		roleTitle: 'Para qué sirve esta ficha',
@@ -131,6 +155,12 @@ export const FICHE_COPY = {
 		faqMultiQ: 'Varias fichas por grupo',
 		goOutin: 'Visitar Outin Germany',
 		goWirkaufens: 'Visitar WIRKAUFENS DE',
+		journeyFigCaption: 'Recorrido: página del sitio, enlace de socio patrocinado, tienda del socio.',
+		journeyFigAria:
+			'Esquema: sitio Robot Éducatif, enlace al socio marcado como patrocinado, tienda del socio. Sin precios ni productos.',
+		journeySite: 'Robot Éducatif',
+		journeySponsored: 'Enlace patrocinado',
+		journeyShop: 'Tienda del socio',
 	},
 	nl: {
 		roleTitle: 'Waar is deze pagina voor',
@@ -156,6 +186,12 @@ export const FICHE_COPY = {
 		faqMultiQ: 'Meerdere pagina’s per groep',
 		goOutin: 'Outin Germany bezoeken',
 		goWirkaufens: 'WIRKAUFENS DE bezoeken',
+		journeyFigCaption: 'Verloop: sitepagina, gesponsorde partnerlink, webshop van de partner.',
+		journeyFigAria:
+			'Diagram: Robot Éducatif-site, partnerlink gemarkeerd als gesponsord, partnerwebshop. Geen prijzen of producten.',
+		journeySite: 'Robot Éducatif',
+		journeySponsored: 'Gesponsorde link',
+		journeyShop: 'Partnerwebshop',
 	},
 };
 
