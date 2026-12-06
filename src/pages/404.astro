@@ -5,6 +5,7 @@ import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import PageNotFoundTracker from '../components/PageNotFoundTracker.astro';
 import SiteQuickAccess from '../components/SiteQuickAccess.astro';
+import Mascot from '../components/Mascot.astro';
 import { withBase } from '../lib/siteUrl';
 import PageColumns from '../components/PageColumns.astro';
 import {
@@ -50,6 +51,7 @@ const guideLinks = [
 		<main class="not-found">
 <PageColumns>
 			<article class="not-found__article">
+				<Mascot variant="oups" size="lg" alt="B0T — page introuvable" class="not-found__mascot" />
 				<p class="not-found__code" aria-hidden="true">404</p>
 				<h1>Page introuvable</h1>
 				<p class="not-found__lead">
@@ -149,6 +151,9 @@ const guideLinks = [
 			.not-found__article {
 				text-align: center;
 				margin-bottom: 0.5rem;
+			}
+			.not-found__mascot {
+				margin: 0 auto 0.75rem;
 			}
 			.not-found__code {
 				margin: 0 0 0.5rem;

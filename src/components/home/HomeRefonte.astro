@@ -7,12 +7,14 @@
 import { withBase } from '../../lib/siteUrl';
 import { HOME_RE, AGE_IMG, PROJECT_IMG } from '../../data/homeRefonteI18n.mjs';
 import { HOME_UNIVERS } from '../../data/homeUniversI18n.mjs';
+import { homeAccueilV2, HOME_V2_LEARN_INDEX } from '../../data/homeAccueilV2I18n.mjs';
 import { activeSeason } from '../../data/seasonal.mjs';
 import EdImg from './EdImg.astro';
 import ProductCardRe from '../ProductCardRe.astro';
 import HomeSmartHome from '../HomeSmartHome.astro';
 import SiteQuickAccess from '../SiteQuickAccess.astro';
 import FormattedDate from '../FormattedDate.astro';
+import Mascot from '../Mascot.astro';
 
 export interface LatestItem {
 	href: string;
@@ -35,18 +37,30 @@ interface Props {
 }
 const { lang, h1, h1Em, h1After, guideCount, hero, products = [], latest = [], quickToc = [] } = Astro.props;
 const t = HOME_RE[lang] || HOME_RE.en;
+const v2 = homeAccueilV2(lang, { quizHref: t.hero.cta1Href, compareHref: t.products?.allHref });
 const univers = HOME_UNIVERS[lang] || HOME_UNIVERS.en;
 const smartLang = (['fr', 'de', 'it', 'es', 'nl'].includes(lang) ? lang : 'en') as 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
 const season = activeSeason();
 const feat = season?.id === 'noel-2026' ? t.season.noel : t.season.off;
 const isHash = (h: string) => h.startsWith('#');
 const href = (h: string) => (isHash(h) ? h : withBase(h));
+const useProductFilter = products.length > 0 && v2.domoPicks.length > 0;
+const learnCompact = t.ages
+	? (t.ages.items.length > 6
+			? HOME_V2_LEARN_INDEX.map((i) => t.ages.items[i])
+			: t.ages.items.slice(0, 4)
+		).filter(Boolean)
+	: [];
+const productGuides = t.products?.guides || {};
 ---
 <section class="rh" aria-labelledby="rh-title">
 	<div class="rh__in">
 		<div class="rh__text">
-			<p class="rh__kicker">{t.hero.kicker}</p>
-			<h1 id="rh-title">{h1}{h1Em && <> <em>{h1Em}</em></>}{h1After && <> {h1After}</>}</h1>
+			<p class="rh__kicker">{v2.heroKicker}</p>
+			<div class="rh__title-row">
+				<h1 id="rh-title">{h1}{h1Em && <> <em>{h1Em}</em></>}{h1After && <> {h1After}</>}</h1>
+				<Mascot variant="original" size="hero" alt={v2.mascotAlt} eager class="rh__mascot" />
+			</div>
 			<p class="rh__lead">{t.hero.lead}</p>
 			{quickToc.length > 0 && (
 				<nav class="article-toc home-quick-toc" aria-label="Sommaire de la page d'accueil">
@@ -58,6 +72,26 @@ const href = (h: string) => (isHash(h) ? h : withBase(h));
 					</ul>
 				</nav>
 			)}
+			<div class="rh__duo" role="list">
+				<article class="rh__pillar rh__pillar--robot" role="listitem">
+					<EdImg base="/images/editorial/re-hero-projet" ratio="16/9" alt={t.hero.imgAlt} label={t.ill} sizes="(min-width: 600px) 50vw, 92vw" class="rh__pillar-img" />
+					<div class="rh__pillar-body">
+						<p class="rh__pillar-kicker">{v2.pillarRobotKicker}</p>
+						<h2 class="rh__pillar-title">{v2.pillarRobotTitle}</h2>
+						<p>{v2.pillarRobotText}</p>
+						<a class="re-btn" href={withBase(t.hero.cta1Href)}>{t.hero.cta1} <span aria-hidden="true">→</span></a>
+					</div>
+				</article>
+				<article class="rh__pillar rh__pillar--domo" role="listitem">
+					<EdImg base="/images/editorial/re-domotique" ratio="16/9" alt={t.domo?.imgAlt || v2.pillarDomoText} label={t.ill} sizes="(min-width: 600px) 50vw, 92vw" class="rh__pillar-img" />
+					<div class="rh__pillar-body">
+						<p class="rh__pillar-kicker">{v2.pillarDomoKicker}</p>
+						<h2 class="rh__pillar-title">{v2.pillarDomoTitle}</h2>
+						<p>{v2.pillarDomoText}</p>
+						<a class="re-btn re-btn--teal" href={withBase(v2.pillarDomoHref)}>{v2.pillarDomoCta} <span aria-hidden="true">→</span></a>
+					</div>
+				</article>
+			</div>
 			<div class="rh__ctas">
 				<a class="re-btn" href={withBase(t.hero.cta1Href)}>{t.hero.cta1}</a>
 				<a class="re-btn re-btn--ghost" href={href(t.hero.cta2Href || '#par-age')}>{t.hero.cta2}</a>
@@ -83,6 +117,21 @@ const href = (h: string) => (isHash(h) ? h : withBase(h));
 		</div>
 	</div>
 </section>
+
+<nav class="rtools" aria-label={v2.shortcuts[0]?.title}>
+	<div class="rtools__in">
+		<ul class="rtools__row">
+			{v2.shortcuts.map((sc) => (
+				<li>
+					<a href={withBase(sc.href)} class="rtools__link">
+						<strong>{sc.title}</strong>
+						<span>{sc.hint} <span aria-hidden="true">→</span></span>
+					</a>
+				</li>
+			))}
+		</ul>
+	</div>
+</nav>
 
 <section class="ru" aria-labelledby="ru-title">
 	<div class="ru__in">
@@ -154,6 +203,45 @@ const href = (h: string) => (isHash(h) ? h : withBase(h));
 	</section>
 )}
 
+{learnCompact.length > 0 && (
+<section class="rs rs--panels" aria-labelledby="hpv2-learn-title">
+	<div class="rs__in">
+		<div class="hpv2-split">
+			<article class="hpv2-panel" id="apprendre">
+				<header class="hpv2-panel__head">
+					<p class="hpv2-panel__kicker">{v2.learnKicker}</p>
+					<h2 id="hpv2-learn-title">{v2.learnTitle}</h2>
+					<p>{v2.learnLead}</p>
+				</header>
+				<div class="hpv2-panel__grid">
+					{learnCompact.map((a) => (
+						<a href={withBase(a.href)}>
+							<strong>{a.age}</strong>
+							<span>{a.title}</span>
+						</a>
+					))}
+				</div>
+			</article>
+			<article class="hpv2-panel hpv2-panel--smart" id="connecter">
+				<header class="hpv2-panel__head">
+					<p class="hpv2-panel__kicker">{v2.connectKicker}</p>
+					<h2>{v2.connectTitle}</h2>
+					<p>{v2.connectLead}</p>
+				</header>
+				<div class="hpv2-panel__grid">
+					{v2.connectItems.map((c) => (
+						<a href={withBase(c.href)}>
+							<strong>{c.title}</strong>
+							<span>{c.hint}</span>
+						</a>
+					))}
+				</div>
+			</article>
+		</div>
+	</div>
+</section>
+)}
+
 {t.ages && (
 <section class="rs" id="par-age" aria-labelledby="ra-title">
 	<div class="rs__in">
@@ -210,41 +298,105 @@ const href = (h: string) => (isHash(h) ? h : withBase(h));
 	</section>
 )}
 
-{products.length > 0 && (
-	<section class="rs rs--alt" aria-labelledby="rp-title">
+{products.length > 0 && t.products && (
+	<section class="rs rs--alt" aria-labelledby="rp-title" data-home-products>
 		<div class="rs__in">
-			<header class="rs__head">
-				<h2 id="rp-title">{t.products.title}</h2>
-				<p>{t.products.lead}</p>
+			<header class="rs__head rs__head--row">
+				<div>
+					<p class="rs__kicker">{v2.productsKicker}</p>
+					<h2 id="rp-title">{v2.productsTitle}</h2>
+					<p>{v2.productsLead}</p>
+				</div>
+				<a class="re-link" href={withBase(v2.priceDropsHref)}>{v2.productsPriceDrops} →</a>
 			</header>
 			<p class="rp__disc">{t.products.disclosure}</p>
-			<ul class="rp product-grid">
-				{products.map((p) => (
-					<li>
-						<ProductCardRe
-							name={p.name}
-							image={p.image}
-							ages={p.ages}
-							agesLabel={t.products.ages}
-							summary={p.summary}
-							facts={p.facts}
-							codeLabel={t.products.code}
-							langs={p.langs}
-							tags={(p.tags || []).map((k: string) => t.products.tags[k]).filter(Boolean)}
-							guideHref={t.products.guides[p.key]}
-							guideLabel={t.products.guide}
-							buyHref={p.href}
-							buyLabel={t.products.buy}
-							buyRel={p.rel}
-							price={p.price}
-							priceDate={p.priceDate}
-							priceOnLabel={t.products.priceOn}
-						/>
-					</li>
-				))}
-			</ul>
+			{useProductFilter && (
+				<div class="rp__filters" role="group" aria-label={v2.filterAll}>
+					<button type="button" class="rp__filter is-active" data-filter="all" aria-pressed="true">{v2.filterAll}</button>
+					<button type="button" class="rp__filter" data-filter="robot" aria-pressed="false">{v2.filterRobot}</button>
+					<button type="button" class="rp__filter" data-filter="home" aria-pressed="false">{v2.filterHome}</button>
+				</div>
+			)}
+			<div class="rp__panel" data-product-panel="robot">
+				<ul class="rp product-grid">
+					{products.map((p) => (
+						<li>
+							<span class="rp__flag">{v2.flagRobot}</span>
+							<ProductCardRe
+								name={p.name}
+								image={p.image}
+								ages={p.ages}
+								agesLabel={t.products.ages}
+								summary={p.summary}
+								facts={p.facts}
+								codeLabel={t.products.code}
+								langs={p.langs}
+								tags={(p.tags || []).map((k: string) => t.products.tags[k]).filter(Boolean)}
+								guideHref={productGuides[p.key]}
+								guideLabel={t.products.guide}
+								buyHref={p.href}
+								buyLabel={t.products.buy}
+								buyRel={p.rel}
+								price={p.price}
+								priceDate={p.priceDate}
+								priceOnLabel={t.products.priceOn}
+							/>
+						</li>
+					))}
+				</ul>
+			</div>
+			{v2.domoPicks.length > 0 && (
+				<div class="rp__panel" data-product-panel="home" hidden>
+					<ul class="rp rp--domo product-grid">
+						{v2.domoPicks.map((d) => (
+							<li>
+								<span class="rp__flag">{v2.flagHome}</span>
+								<a class="rp__domo" href={withBase(d.href)}>
+									<div class="rp__domo-media">
+										<img src={withBase(d.image)} alt="" width="300" height="300" loading="lazy" decoding="async" />
+									</div>
+									<div class="rp__domo-body">
+										<h3>{d.title}</h3>
+										<p>{d.summary}</p>
+										<em>{v2.domoPickGuideCta} <span aria-hidden="true">→</span></em>
+									</div>
+								</a>
+							</li>
+						))}
+					</ul>
+				</div>
+			)}
 			<p class="rs__more"><a class="re-btn re-btn--ghost" href={withBase(t.products.allHref)}>{t.products.all}</a></p>
 		</div>
+		<script is:inline>
+			(function () {
+				var root = document.querySelector('[data-home-products]');
+				if (!root) return;
+				var buttons = root.querySelectorAll('[data-filter]');
+				var panels = root.querySelectorAll('[data-product-panel]');
+				if (!buttons.length || panels.length < 2) return;
+				function show(filter) {
+					panels.forEach(function (panel) {
+						var id = panel.getAttribute('data-product-panel') || '';
+						panel.hidden = filter !== 'all' && filter !== id;
+					});
+					if (filter === 'all') {
+						panels.forEach(function (panel) { panel.hidden = false; });
+					}
+				}
+				buttons.forEach(function (btn) {
+					btn.addEventListener('click', function () {
+						var f = btn.getAttribute('data-filter') || 'all';
+						buttons.forEach(function (b) {
+							var on = b === btn;
+							b.classList.toggle('is-active', on);
+							b.setAttribute('aria-pressed', on ? 'true' : 'false');
+						});
+						show(f);
+					});
+				});
+			})();
+		</script>
 	</section>
 )}
 
@@ -307,7 +459,42 @@ const href = (h: string) => (isHash(h) ? h : withBase(h));
 	</div>
 </section>}
 
+<section class="rs rs--lab" aria-labelledby="hpv2-lab-title">
+	<div class="rs__in">
+		<article class="hpv2-lab">
+			<div class="hpv2-lab__body">
+				<p class="hpv2-lab__kicker">{v2.labKicker}</p>
+				<h2 id="hpv2-lab-title">{v2.labTitle}</h2>
+				<p>{v2.labText}</p>
+				<a class="re-btn re-btn--teal" href={withBase(v2.labHref)}>{v2.labCta} <span aria-hidden="true">→</span></a>
+			</div>
+			<EdImg base="/images/editorial/re-domotique" ratio="16/9" alt={v2.labImgAlt} label={t.ill} sizes="(min-width: 900px) 520px, 92vw" class="hpv2-lab__img" />
+		</article>
+	</div>
+</section>
+
 <HomeSmartHome lang={smartLang} illustration="/images/editorial/re-domotique" illustrationAlt={t.domo.imgAlt} illustrationLabel={t.ill} />
+
+<section class="rs" aria-labelledby="hpv2-further-title">
+	<div class="rs__in">
+		<header class="rs__head">
+			<p class="rs__kicker">{v2.furtherKicker}</p>
+			<h2 id="hpv2-further-title">{v2.furtherTitle}</h2>
+		</header>
+		<div class="hpv2-further">
+			<article class="hpv2-further__card hpv2-further__card--smart">
+				<h3>{v2.furtherMakerTitle}</h3>
+				<p>{v2.furtherMakerText}</p>
+				<a class="re-btn re-btn--teal re-btn--sm" href={withBase(v2.furtherMakerHref)}>{v2.furtherMakerCta} →</a>
+			</article>
+			<article class="hpv2-further__card">
+				<h3>{v2.furtherRoboTitle}</h3>
+				<p>{v2.furtherRoboText}</p>
+				<a class="re-btn re-btn--sm" href={withBase(v2.furtherRoboHref)}>{v2.furtherRoboCta} →</a>
+			</article>
+		</div>
+	</div>
+</section>
 
 {t.latest && latest.length > 0 && (
 	<section class="rs" id={t.latest.id} aria-labelledby="rl-title">
@@ -370,6 +557,25 @@ const href = (h: string) => (isHash(h) ? h : withBase(h));
 		overflow: hidden;
 	}
 	.rh__in { max-width: var(--re-wrap); margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3rem); align-items: center; }
+	.rh__title-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 0.75rem 1rem; }
+	.rh__mascot { flex: none; margin-left: auto; }
+	.rh__duo { list-style: none; margin: 1.1rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.85rem; }
+	.rh__pillar { position: relative; border-radius: var(--re-radius-md); overflow: hidden; min-height: 260px; display: flex; align-items: flex-end; background: #234b63; }
+	.rh__pillar--domo { background: #145b55; }
+	.rh__pillar :global(.rh__pillar-img.ed-img) { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; margin: 0; aspect-ratio: auto !important; min-height: 100%; }
+	.rh__pillar-body { position: relative; z-index: 1; width: 100%; padding: 1.1rem 1.15rem 1.2rem; color: #fff; background: linear-gradient(0deg, rgb(16 28 50 / 0.96) 0%, rgb(16 28 50 / 0.55) 55%, transparent 100%); }
+	.rh__pillar--domo .rh__pillar-body { background: linear-gradient(0deg, rgb(8 45 43 / 0.96) 0%, rgb(8 45 43 / 0.5) 55%, transparent 100%); }
+	.rh__pillar-kicker { margin: 0 0 0.35rem; font-family: var(--font-mono); font-size: 11px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--re-yellow); }
+	.rh__pillar--domo .rh__pillar-kicker { color: var(--re-mint); }
+	.rh__pillar-title { font-family: var(--font-heading); font-size: clamp(1.15rem, 2.2vw, 1.45rem); margin: 0 0 0.35rem; line-height: 1.15; color: #fff; }
+	.rh__pillar-body p { margin: 0 0 0.75rem; font-size: var(--re-fs-sm); line-height: 1.45; color: #d8e4ed; }
+	.rtools { background: #fff; border-bottom: 1px solid var(--re-line); }
+	.rtools__in { max-width: var(--re-wrap); margin: 0 auto; padding: 0 clamp(1rem, 4vw, 2rem); }
+	.rtools__row { list-style: none; margin: 0; padding: 0.85rem 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.65rem 1rem; }
+	.rtools__link { display: flex; flex-direction: column; gap: 0.15rem; padding: 0.45rem 0 0.45rem 0.75rem; border-left: 3px solid var(--re-mint); text-decoration: none; color: inherit; font-size: var(--re-fs-sm); }
+	.rtools__link strong { color: var(--re-ink); font-size: 0.95rem; }
+	.rtools__link span { color: var(--re-muted); font-weight: 500; }
+	.rtools__link:hover strong { color: var(--re-mint-strong); }
 	.rh__kicker { margin: 0 0 0.65rem; color: var(--re-mint); }
 	.rh h1 { font-family: var(--font-heading); font-weight: 800; font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.08; margin: 0 0 0.9rem; color: #fff; max-width: 20ch; text-wrap: balance; letter-spacing: -0.035em; }
 	.rh h1 em { font-style: normal; color: var(--re-mint); }
@@ -469,9 +675,49 @@ const href = (h: string) => (isHash(h) ? h : withBase(h));
 	.rsea__body strong { font-family: var(--font-heading); font-size: 1.12rem; color: var(--re-ink); }
 	.rsea__body p { margin: 0; font-size: var(--re-fs-sm); color: var(--re-text); line-height: 1.45; }
 
+	.rs__kicker { margin: 0 0 0.35rem; font-family: var(--font-mono); font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--re-mint-strong); }
+	.rs--panels { background: #e8eef4; border-top: 1px solid var(--re-line); border-bottom: 1px solid var(--re-line); }
+	.hpv2-split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; }
+	.hpv2-panel { background: #fff; border: 1px solid var(--re-line); border-radius: var(--re-radius-md); overflow: hidden; }
+	.hpv2-panel__head { background: var(--re-ink); color: #fff; padding: 1.15rem 1.2rem 1.25rem; }
+	.hpv2-panel--smart .hpv2-panel__head { background: #082d2b; }
+	.hpv2-panel__kicker { margin: 0 0 0.35rem; font-family: var(--font-mono); font-size: 11px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--re-yellow); }
+	.hpv2-panel--smart .hpv2-panel__kicker { color: var(--re-mint); }
+	.hpv2-panel__head h2 { font-family: var(--font-heading); font-size: var(--re-fs-lg); margin: 0 0 0.35rem; color: #fff; }
+	.hpv2-panel__head p { margin: 0; font-size: var(--re-fs-sm); line-height: 1.45; color: #d8e4ed; }
+	.hpv2-panel__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.65rem; padding: 1rem; }
+	.hpv2-panel__grid a { display: flex; flex-direction: column; gap: 0.2rem; padding: 0.75rem 0.85rem; border: 1px solid var(--re-line); border-radius: var(--re-radius-sm); text-decoration: none; color: inherit; font-size: var(--re-fs-sm); }
+	.hpv2-panel__grid a:hover { border-color: var(--re-mint-strong); }
+	.hpv2-panel__grid strong { color: var(--re-ink); font-size: 1rem; }
+	.hpv2-panel__grid span { color: var(--re-muted); line-height: 1.35; }
+	.hpv2-lab { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0; border-radius: var(--re-radius-md); overflow: hidden; background: #082d2b; color: #fff; }
+	.hpv2-lab__body { padding: clamp(1.25rem, 3vw, 2rem); display: flex; flex-direction: column; gap: 0.5rem; justify-content: center; }
+	.hpv2-lab__kicker { margin: 0; font-family: var(--font-mono); font-size: 11px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--re-mint); }
+	.hpv2-lab__body h2 { font-family: var(--font-heading); font-size: var(--re-fs-xl); margin: 0; line-height: 1.12; }
+	.hpv2-lab__body p { margin: 0 0 0.5rem; color: #c6e5df; line-height: 1.55; max-width: 48ch; }
+	.hpv2-lab :global(.hpv2-lab__img) { min-height: 220px; }
+	.hpv2-lab :global(.hpv2-lab__img img) { height: 100%; object-fit: cover; }
+	.hpv2-further { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+	.hpv2-further__card { background: #fff; border: 1px solid var(--re-line); border-radius: var(--re-radius-md); padding: 1.25rem 1.2rem 1.35rem; display: flex; flex-direction: column; gap: 0.45rem; }
+	.hpv2-further__card--smart { background: var(--re-ink); border-color: var(--re-ink); color: #fff; }
+	.hpv2-further__card h3 { font-family: var(--font-heading); margin: 0; font-size: 1.15rem; }
+	.hpv2-further__card p { margin: 0 0 0.35rem; flex: 1; font-size: var(--re-fs-sm); line-height: 1.45; color: var(--re-text); }
+	.hpv2-further__card--smart p { color: #c3d0df; }
 	.rp__disc { margin: -0.5rem 0 1rem; font-size: var(--re-fs-xs); color: var(--re-muted); max-width: 80ch; }
+	.rp__filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 1rem; }
+	.rp__filter { border: 1px solid var(--re-line); background: #fff; color: var(--re-ink); padding: 0.45rem 0.9rem; border-radius: 999px; font-weight: 600; font-size: var(--re-fs-sm); cursor: pointer; font-family: inherit; }
+	.rp__filter.is-active, .rp__filter[aria-pressed='true'] { background: var(--re-ink); color: #fff; border-color: var(--re-ink); }
 	.rp { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
-	.rp li { margin: 0; }
+	.rp li { margin: 0; position: relative; }
+	.rp__flag { position: absolute; z-index: 2; top: 0.55rem; left: 0.55rem; font-family: var(--font-mono); font-size: 10px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; background: var(--re-mint-soft); color: var(--re-mint-strong); padding: 0.2rem 0.45rem; border-radius: 4px; }
+	.rp__domo { display: flex; flex-direction: column; height: 100%; text-decoration: none; color: inherit; background: #fff; border: 1px solid var(--re-line); border-radius: var(--re-radius-lg); overflow: hidden; box-shadow: var(--re-shadow-sm); transition: border-color 0.15s, box-shadow 0.15s; }
+	.rp__domo:hover { border-color: var(--re-mint-strong); box-shadow: var(--re-shadow); }
+	.rp__domo-media { aspect-ratio: 1; display: grid; place-items: center; padding: 1rem; background: var(--re-paper); }
+	.rp__domo-media img { max-width: 90%; max-height: 150px; object-fit: contain; }
+	.rp__domo-body { padding: 1rem 1.1rem 1.15rem; display: flex; flex-direction: column; gap: 0.35rem; flex: 1; }
+	.rp__domo-body h3 { margin: 0; font-family: var(--font-heading); font-size: 1.05rem; color: var(--re-ink); }
+	.rp__domo-body p { margin: 0; font-size: var(--re-fs-sm); line-height: 1.45; color: var(--re-text); flex: 1; }
+	.rp__domo-body em { font-style: normal; font-weight: 700; color: var(--re-mint-strong); font-size: var(--re-fs-sm); }
 
 	.rj { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
 	.rj li { margin: 0; }
@@ -522,7 +768,9 @@ const href = (h: string) => (isHash(h) ? h : withBase(h));
 		.rp, .rj, .rl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 	}
 	@media (max-width: 960px) {
-		.rh__in, .rt, .ram { grid-template-columns: 1fr; }
+		.rh__in, .rt, .ram, .hpv2-split, .hpv2-lab, .hpv2-further { grid-template-columns: 1fr; }
+		.rh__duo { grid-template-columns: 1fr; }
+		.rtools__row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 		.ru__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 		.rh__visual { max-width: 560px; }
 		.ri { grid-template-columns: 1fr; }
@@ -537,6 +785,8 @@ const href = (h: string) => (isHash(h) ? h : withBase(h));
 		.rnoel__ctas .re-btn { flex: 1 1 auto; }
 	}
 	@media (max-width: 600px) {
+		.rtools__row { grid-template-columns: 1fr; }
+		.hpv2-panel__grid { grid-template-columns: 1fr; }
 		.ru__grid { grid-template-columns: 1fr; }
 		.ra, .rp, .rj, .rl, .rt__list { grid-template-columns: 1fr; }
 		.rh__product { position: static; margin-top: 0.75rem; max-width: none; }

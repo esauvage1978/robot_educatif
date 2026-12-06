@@ -1,0 +1,75 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { withBase } from '../lib/siteUrl';
+
+const VARIANTS = [
+	'original',
+	'smart-home',
+	'maker',
+	'code',
+	'expert',
+	'shopping',
+	'professeur',
+	'oups',
+	'idee',
+] as const;
+
+type Variant = (typeof VARIANTS)[number];
+
+const SIZES = {
+	sm: { w: 72, h: 72 },
+	md: { w: 112, h: 112 },
+	lg: { w: 148, h: 148 },
+	hero: { w: 176, h: 176 },
+} as const;
+
+interface Props {
+	variant?: Variant;
+	size?: keyof typeof SIZES;
+	alt?: string;
+	class?: string;
+	/** Chargement prioritaire (héros d’accueil). */
+	eager?: boolean;
+}
+
+const {
+	variant = 'original',
+	size = 'md',
+	alt = '',
+	class: className = '',
+	eager = false,
+} = Astro.props;
+
+const safeVariant = VARIANTS.includes(variant as Variant) ? variant : 'original';
+const dims = SIZES[size] || SIZES.md;
+const publicRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../public');
+const rel = `/images/mascotte/b0t-${safeVariant}.webp`;
+const abs = path.join(publicRoot, ...rel.split('/').filter(Boolean));
+
+if (!fs.existsSync(abs)) {
+	return null;
+}
+
+const src = withBase(rel);
+---
+
+<img
+	src={src}
+	alt={alt}
+	width={dims.w}
+	height={dims.h}
+	loading={eager ? 'eager' : 'lazy'}
+	decoding="async"
+	class:list={['re-mascot', className]}
+/>
+
+<style>
+	.re-mascot {
+		display: block;
+		max-width: 100%;
+		height: auto;
+		object-fit: contain;
+	}
+</style>
