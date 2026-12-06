@@ -1,0 +1,86 @@
+---
+import { URL_PAGE_ELEGOO } from '../lib/elegoo-noel.mjs';
+import { URL_PAGE_ECOVACS } from '../lib/ecovacs-noel.mjs';
+import { langOf } from '../lib/i18n.mjs';
+import { withBase } from '../lib/siteUrl';
+
+const routeLang = langOf(Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, ''));
+const pageLang =
+	routeLang === 'uk' || routeLang === 'ca'
+		? 'en'
+		: ['fr', 'en', 'de', 'es', 'it', 'nl'].includes(routeLang)
+			? routeLang
+			: 'fr';
+
+const hrefElegoo = withBase(URL_PAGE_ELEGOO[pageLang] || URL_PAGE_ELEGOO.fr);
+const hrefEcovacs = withBase(URL_PAGE_ECOVACS[pageLang] || URL_PAGE_ECOVACS.fr);
+
+const TX = {
+	fr: {
+		h: 'Partenaires Noël 2026 (pages détaillées)',
+		e: 'Soldes ELEGOO : imprimantes 3D (atelier STEM)',
+		c: 'Promotion ECOVACS France : robots aspirateurs',
+	},
+	en: {
+		h: 'Christmas 2026 partner deals (full pages)',
+		e: 'ELEGOO Christmas sale: 3D printers for STEM',
+		c: 'ECOVACS France promotion: robot vacuums',
+	},
+	de: {
+		h: 'Weihnachts-Partnerangebote 2026 (Detailseiten)',
+		e: 'ELEGOO Weihnachts-Sale: 3D-Drucker für STEM',
+		c: 'ECOVACS Frankreich: Saugroboter-Aktion',
+	},
+	es: {
+		h: 'Ofertas de socios Navidad 2026',
+		e: 'Rebajas ELEGOO: impresoras 3D para STEM',
+		c: 'Promoción ECOVACS Francia: robots aspiradores',
+	},
+	it: {
+		h: 'Offerte partner Natale 2026',
+		e: 'Saldi ELEGOO: stampanti 3D per STEM',
+		c: 'Promozione ECOVACS Francia: robot aspirapolvere',
+	},
+	nl: {
+		h: 'Kerstpartnerdeals 2026',
+		e: 'ELEGOO kerstsale: 3D-printers voor STEM',
+		c: 'ECOVACS Frankrijk: robotstofzuigers',
+	},
+}[pageLang];
+---
+
+<section class="pn-hub" aria-labelledby="pn-hub-h">
+	<h2 id="pn-hub-h">{TX.h}</h2>
+	<ul class="pn-hub-list">
+		<li>
+			<a href={hrefElegoo}>{TX.e} →</a>
+		</li>
+		<li>
+			<a href={hrefEcovacs}>{TX.c} →</a>
+		</li>
+	</ul>
+</section>
+
+<style>
+	.pn-hub {
+		margin: 1.25rem 0 1.75rem;
+		padding: 1rem 1.1rem;
+		border: 1px solid #e3e6ea;
+		border-radius: 10px;
+		background: #f8fafc;
+	}
+	.pn-hub h2 {
+		font-size: 1.15rem;
+		margin: 0 0 0.6rem;
+	}
+	.pn-hub-list {
+		margin: 0;
+		padding-left: 1.2rem;
+		display: grid;
+		gap: 0.35rem;
+	}
+	.pn-hub-list a {
+		font-weight: 700;
+		color: #0f766e;
+	}
+</style>

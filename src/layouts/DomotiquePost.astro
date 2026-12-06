@@ -18,6 +18,7 @@ import ShareBarVisuel from '../components/ShareBarVisuel.astro';
 import GscIntentCta from '../components/GscIntentCta.astro';
 import { gscIntentForPath } from '../lib/gscIntentPages.mjs';
 import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
+import PartenaireNoelEncarts from '../components/PartenaireNoelEncarts.astro';
 import StructuredDataFaq from '../components/StructuredDataFaq.astro';
 import ArticleByline from '../components/ArticleByline.astro';
 import { withBase } from '../lib/siteUrl';
@@ -237,6 +238,7 @@ const noelHref = NOEL_PATHS.fr;
 			)}
 			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
 			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
+			<PartenaireNoelEncarts />
 			<slot />
 			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
 			<Fragment slot="readalso">

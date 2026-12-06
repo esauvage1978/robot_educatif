@@ -1,0 +1,411 @@
+---
+import BaseHead from './BaseHead.astro';
+import Footer from './Footer.astro';
+import Header from './Header.astro';
+import PageColumns from './PageColumns.astro';
+import { ARTICLE_AUTHOR } from '../consts';
+import { ecovacsTexts, ECOVACS_GUIDES_LIES } from '../data/ecovacs-noel-i18n.mjs';
+import {
+	ECOVACS_FIN,
+	ECOVACS_MAJ_ISO,
+	GO_ECOVACS,
+	PRODUITS_ECOVACS,
+	URL_PAGE_ECOVACS,
+	ecovacsEtatOffre,
+	ecovacsLangContenu,
+} from '../lib/ecovacs-noel.mjs';
+import { partenaireNoelGuideHref } from '../lib/partenaireNoelGuides.mjs';
+import { withBase } from '../lib/siteUrl';
+
+interface Props {
+	lang: 'fr' | 'en' | 'de' | 'es' | 'it' | 'nl';
+}
+
+const { lang } = Astro.props;
+const pageLang = ecovacsLangContenu(lang);
+const T = ecovacsTexts(pageLang);
+const etat = ecovacsEtatOffre();
+const actif = etat === 'active';
+const upcoming = etat === 'upcoming';
+const pagePath = URL_PAGE_ECOVACS[lang] || URL_PAGE_ECOVACS.fr;
+const pageUrl = new URL(withBase(pagePath), Astro.site ?? 'https://robot-educatif.info').href;
+const home = pageLang === 'fr' ? '/' : `/${pageLang}/`;
+const logo = '/images/partenaires/ecovacs-noel/logo.webp';
+
+const guides = ECOVACS_GUIDES_LIES.map((item) => {
+	const href =
+		item.kind === 'hubCodes'
+			? withBase(T.hubCodesPath)
+			: withBase(partenaireNoelGuideHref(pageLang, item, ecovacsLangContenu) ?? '/');
+	const label = T[item.key];
+	return label && href ? { href, label } : null;
+}).filter(Boolean);
+
+const schemaWeb = {
+	'@context': 'https://schema.org',
+	'@type': 'WebPage',
+	name: T.h1,
+	description: T.description,
+	inLanguage: T.htmlLang,
+	dateModified: `${ECOVACS_MAJ_ISO}T12:00:00+01:00`,
+	url: pageUrl,
+	author: { '@type': 'Person', name: ARTICLE_AUTHOR },
+};
+
+const schemaOffer =
+	actif
+		? {
+				'@context': 'https://schema.org',
+				'@type': 'Offer',
+				name: T.h1,
+				url: pageUrl,
+				availability: 'https://schema.org/InStock',
+				validFrom: '2026-12-07T00:00:00+01:00',
+				validThrough: ECOVACS_FIN,
+				seller: { '@type': 'Organization', name: 'ECOVACS' },
+			}
+		: null;
+---
+
+<!doctype html>
+<html lang={T.htmlLang}>
+	<head>
+		<BaseHead title={T.title} description={T.description} />
+		<script type="application/ld+json" set:html={JSON.stringify(schemaWeb)} />
+		{schemaOffer && <script type="application/ld+json" set:html={JSON.stringify(schemaOffer)} />}
+	</head>
+	<body>
+		<Header />
+		<main class="promo-wrap">
+			<PageColumns>
+				<nav class="pn-fil" aria-label="Fil d'Ariane">
+					<a href={withBase(home)}>{T.breadcrumbHome}</a>
+					<span aria-hidden="true"> › </span>
+					<a href={withBase(T.hubCodesPath)}>{T.breadcrumbHub}</a>
+					<span aria-hidden="true"> › </span>
+					<span>{T.h1}</span>
+				</nav>
+				<p class="pn-etiquette">{T.etiquette}</p>
+				<h1>{T.h1}</h1>
+				<p class="promo-intro">{T.chapo}</p>
+				<p class="pn-maj"><time datetime={ECOVACS_MAJ_ISO}>{T.updated}</time> · {ARTICLE_AUTHOR}</p>
+
+				<p>{T.introSource}</p>
+				<p class="pn-france" set:html={T.franceOnly} />
+				<p class="pn-aff">{T.affDisclaimer}</p>
+
+				<section id="pn-offre" aria-labelledby="pn-h-offre" data-ecovacs-bloc data-ecovacs-fin={ECOVACS_FIN}>
+					<h2 id="pn-h-offre">{T.hOffre}</h2>
+					{
+						actif ? (
+							<>
+								<div class="pn-table-wrap">
+									<table class="pn-table">
+										<thead>
+											<tr>
+												<th>{T.thRemise}</th>
+												<th>{T.thPortee}</th>
+												<th>{T.thPeriode}</th>
+											</tr>
+										</thead>
+										<tbody>
+											<tr>
+												<td>{T.remiseCell}</td>
+												<td>{T.porteeCell}</td>
+												<td>{T.periodeCell}</td>
+											</tr>
+										</tbody>
+									</table>
+								</div>
+								<p class="pn-cta">
+									<a
+										class="promo-cta"
+										href={withBase(GO_ECOVACS)}
+										rel="sponsored nofollow noopener"
+										target="_blank"
+									>
+										{T.btnActif}
+									</a>
+									<span class="pn-aff-inline"> · {T.lienAffilie}</span>
+								</p>
+							</>
+						) : upcoming ? (
+							<div class="promo-note">
+								<p set:html={T.upcoming} />
+								<p class="pn-cta">
+									<a
+										class="promo-cta promo-cta--muted"
+										href={withBase(GO_ECOVACS)}
+										rel="sponsored nofollow noopener"
+										target="_blank"
+									>
+										{T.btnUpcoming}
+									</a>
+									<span class="pn-aff-inline"> · {T.lienAffilie}</span>
+								</p>
+							</div>
+						) : (
+							<div class="promo-note">
+								<p>{T.fini}</p>
+								<p class="pn-cta">
+									<a
+										class="promo-cta promo-cta--muted"
+										href={withBase(GO_ECOVACS)}
+										rel="sponsored nofollow noopener"
+										target="_blank"
+									>
+										{T.btnFin}
+									</a>
+									<span class="pn-aff-inline"> · {T.lienAffilie}</span>
+								</p>
+							</div>
+						)
+					}
+				</section>
+
+				<div id="ecovacs-fini" class="promo-note" hidden>
+					<p>{T.fini}</p>
+					<p class="pn-cta">
+						<a class="promo-cta promo-cta--muted" href={withBase(GO_ECOVACS)} rel="sponsored nofollow noopener" target="_blank">
+							{T.btnFin}
+						</a>
+						<span class="pn-aff-inline"> · {T.lienAffilie}</span>
+					</p>
+				</div>
+
+				{
+					(actif || upcoming) && (
+						<section id="pn-etapes" aria-labelledby="pn-h-etapes" data-ecovacs-actif>
+							<h2 id="pn-h-etapes">{T.hSteps}</h2>
+							<ol>
+								{T.steps.map((s) => (
+									<li>{s}</li>
+								))}
+							</ol>
+						</section>
+					)
+				}
+
+				<section id="pn-produits" aria-labelledby="pn-h-produits">
+					<h2 id="pn-h-produits">{T.hProduits}</h2>
+					<p>{T.pProduits}</p>
+					<ul class="pn-cartes">
+						{
+							PRODUITS_ECOVACS.map((p) => {
+								const copy = T.produits[p.id];
+								return (
+									<li class="pn-carte">
+										<img src={withBase(p.image)} alt={p.nom} width={p.w} height={p.h} loading="lazy" />
+										<h3>
+											{p.nom}
+											{p.detail ? ` ${p.detail}` : ''}
+										</h3>
+										{copy && <p>{copy.info}</p>}
+										{copy && (
+											<p>
+												<strong>{T.pourQui} :</strong> {copy.pour}
+											</p>
+										)}
+										{actif && (
+											<p class="pn-cta">
+												<a
+													class="promo-cta promo-cta--sm"
+													href={withBase(GO_ECOVACS)}
+													rel="sponsored nofollow noopener"
+													target="_blank"
+												>
+													{T.btnProduit}
+												</a>
+												<span class="pn-aff-inline"> · {T.lienAffilie}</span>
+											</p>
+										)}
+									</li>
+								);
+							})
+						}
+					</ul>
+				</section>
+
+				<section id="pn-avant" aria-labelledby="pn-h-avant">
+					<h2 id="pn-h-avant">{T.hAvant}</h2>
+					<ul>
+						{T.avant.map((a) => (
+							<li>{a}</li>
+						))}
+					</ul>
+				</section>
+
+				<section id="pn-guides" aria-labelledby="pn-h-guides">
+					<h2 id="pn-h-guides">{T.hGuides}</h2>
+					<ul>
+						{guides.map((g) => (
+							<li>
+								<a href={g.href}>{g.label}</a>
+							</li>
+						))}
+					</ul>
+				</section>
+
+				<p class="pn-logo-wrap">
+					<img
+						class="pn-logo"
+						src={withBase(logo)}
+						alt="ECOVACS"
+						width="200"
+						height="48"
+						loading="lazy"
+					/>
+				</p>
+			</PageColumns>
+		</main>
+		<Footer />
+		<script is:inline>
+			(function () {
+				var b = document.querySelector('[data-ecovacs-bloc]');
+				if (!b) return;
+				var fin = Date.parse(b.getAttribute('data-ecovacs-fin'));
+				if (Date.now() >= fin) {
+					b.hidden = true;
+					var f = document.getElementById('ecovacs-fini');
+					if (f) f.hidden = false;
+					document.querySelectorAll('[data-ecovacs-actif]').forEach(function (e) {
+						e.hidden = true;
+					});
+				}
+			})();
+		</script>
+	</body>
+</html>
+
+<style>
+	.promo-wrap {
+		max-width: 960px;
+		margin: 0 auto;
+		padding: 2rem clamp(1rem, 4vw, 2rem) 3rem;
+	}
+	.promo-wrap h1 {
+		font-family: var(--font-heading);
+		font-size: clamp(1.7rem, 4vw, 2.4rem);
+		margin: 0 0 0.75rem;
+	}
+	.promo-intro {
+		color: var(--text-muted, #555);
+		margin: 0 0 0.75rem;
+		font-size: 1.05rem;
+		line-height: 1.5;
+	}
+	.promo-note {
+		background: #fff8e6;
+		border-left: 4px solid #f5a623;
+		padding: 0.75rem 1rem;
+		border-radius: 6px;
+		font-size: 0.95rem;
+		margin: 1rem 0;
+	}
+	.pn-fil {
+		font-size: 0.95rem;
+		margin-bottom: 0.5rem;
+	}
+	.pn-etiquette {
+		font-size: 0.85rem;
+		font-weight: 700;
+		color: var(--primary, #1f5fbf);
+		margin: 0 0 0.35rem;
+	}
+	.pn-maj {
+		font-size: 0.9rem;
+		color: #5b6470;
+		margin: 0 0 1.25rem;
+	}
+	.pn-france {
+		background: #eef4ff;
+		border-left: 4px solid #4a7bd0;
+		padding: 0.65rem 0.9rem;
+		border-radius: 6px;
+		font-size: 0.94rem;
+	}
+	.pn-aff,
+	.pn-aff-inline {
+		font-size: 0.88rem;
+		color: #5b6470;
+	}
+	.pn-table-wrap {
+		overflow-x: auto;
+		margin: 0.75rem 0 1rem;
+	}
+	.pn-table {
+		width: 100%;
+		border-collapse: collapse;
+		font-size: 0.95rem;
+	}
+	.pn-table th,
+	.pn-table td {
+		border: 1px solid #e3e6ea;
+		padding: 0.55rem 0.65rem;
+		vertical-align: top;
+		text-align: left;
+	}
+	.pn-table th {
+		background: #f4f6f9;
+	}
+	.promo-cta {
+		display: inline-block;
+		background: var(--primary, #1f5fbf);
+		color: #fff !important;
+		text-decoration: none;
+		font-weight: 700;
+		padding: 0.55rem 1rem;
+		border-radius: 8px;
+	}
+	.promo-cta--muted {
+		background: #4a5568;
+	}
+	.promo-cta--sm {
+		font-size: 0.92rem;
+		padding: 0.45rem 0.85rem;
+	}
+	.pn-cta {
+		margin: 0.75rem 0 0;
+	}
+	.pn-cartes {
+		list-style: none;
+		margin: 1rem 0 0;
+		padding: 0;
+		display: grid;
+		gap: 1rem;
+		grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+	}
+	.pn-carte {
+		border: 1px solid #e3e6ea;
+		border-radius: 10px;
+		padding: 0.85rem;
+		background: #fff;
+		display: flex;
+		flex-direction: column;
+		gap: 0.35rem;
+	}
+	.pn-carte img {
+		width: 100%;
+		height: auto;
+		object-fit: contain;
+		border-radius: 6px;
+		background: #fafafa;
+	}
+	.pn-carte h3 {
+		margin: 0.25rem 0 0;
+		font-size: 1.02rem;
+		line-height: 1.3;
+	}
+	.pn-logo-wrap {
+		margin-top: 2rem;
+		text-align: center;
+	}
+	.pn-logo {
+		max-width: 200px;
+		height: auto;
+		opacity: 0.85;
+	}
+	[hidden] {
+		display: none !important;
+	}
+</style>

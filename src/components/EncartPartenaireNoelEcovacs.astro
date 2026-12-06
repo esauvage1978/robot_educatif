@@ -1,0 +1,64 @@
+---
+import { ecovacsTexts } from '../data/ecovacs-noel-i18n.mjs';
+import { ECOVACS_FIN, URL_PAGE_ECOVACS, ecovacsEtatOffre, ecovacsLangContenu } from '../lib/ecovacs-noel.mjs';
+import { encartPartenaireNoelPour } from '../lib/partenaireNoelEncart.mjs';
+import { langOf } from '../lib/i18n.mjs';
+import { withBase } from '../lib/siteUrl';
+
+interface Props {
+	pathname?: string;
+}
+
+const pathname = Astro.props.pathname ?? Astro.url.pathname;
+const routeLang = langOf(pathname);
+const contentLang = ecovacsLangContenu(routeLang);
+const T = ecovacsTexts(contentLang);
+const pageLang = ['fr', 'en', 'de', 'es', 'it', 'nl'].includes(routeLang) ? routeLang : contentLang;
+const href = withBase(URL_PAGE_ECOVACS[pageLang] || URL_PAGE_ECOVACS.fr);
+const etat = ecovacsEtatOffre();
+const show =
+	(Astro.props.pathname ? true : encartPartenaireNoelPour(pathname) === 'ecovacs') && etat !== 'ended';
+---
+
+{
+	show && (
+		<aside class="pn-encart" data-ecovacs-encart data-ecovacs-fin={ECOVACS_FIN} aria-label={T.encartTitle}>
+			<p class="pn-encart-t">{T.encartTitle}</p>
+			<p class="pn-encart-p">
+				{T.encartTeaser}{' '}
+				<a href={href}>{T.encartLink} →</a>
+			</p>
+			<script is:inline>
+				(function () {
+					var e = document.querySelector('[data-ecovacs-encart]');
+					if (e && Date.now() >= Date.parse(e.getAttribute('data-ecovacs-fin'))) e.hidden = true;
+				})();
+			</script>
+		</aside>
+	)
+}
+
+<style>
+	.pn-encart {
+		margin: 1.25rem 0;
+		background: #fff;
+		border: 1px solid #e3e6ea;
+		border-left: 4px solid #1f5fbf;
+		border-radius: 0 8px 8px 0;
+		padding: 0.75rem 1rem;
+		box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+	}
+	.pn-encart-t {
+		margin: 0 0 0.25rem;
+		font-weight: 700;
+		font-size: 0.92rem;
+	}
+	.pn-encart-p {
+		margin: 0;
+		font-size: 0.92rem;
+		line-height: 1.45;
+	}
+	[hidden] {
+		display: none !important;
+	}
+</style>

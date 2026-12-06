@@ -1,6 +1,7 @@
 ---
 import BaseHead from './BaseHead.astro';
 import PageColumns from './PageColumns.astro';
+import HubPartenaireNoelLinks from './HubPartenaireNoelLinks.astro';
 import Footer from './Footer.astro';
 import Header from './Header.astro';
 import { withBase } from '../lib/siteUrl';
@@ -503,6 +504,7 @@ const webPageJson = {
 			<h1>{c.h1}</h1>
 			<p class="bf-lead">{c.lead}</p>
 			<p class="bf-note">{c.note}</p>
+			<HubPartenaireNoelLinks />
 			<p>{priceNote}</p>
 			<p><strong>{c.pageUpdatedLabel}</strong> {pageUpdated} {c.timezoneLabel}.</p>
 

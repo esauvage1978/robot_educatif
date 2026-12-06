@@ -32,6 +32,7 @@ import { findPair } from '../lib/i18n.mjs';
 import EditorialReadAlso from '../components/EditorialReadAlso.astro';
 import GscIntentCta from '../components/GscIntentCta.astro';
 import CulturaBannerArticle from '../components/CulturaBannerArticle.astro';
+import PartenaireNoelEncarts from '../components/PartenaireNoelEncarts.astro';
 import { gscIntentForPath, gscIntentForSlug } from '../lib/gscIntentPages.mjs';
 import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
 import { isFrCulturaBannerSlug } from '../lib/culturaBannerPaths.mjs';
@@ -292,6 +293,7 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
 			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
 			{showCulturaBanners && <CulturaBannerArticle />}
+			<PartenaireNoelEncarts />
 			<slot />
 			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
 			{chooseRobotAges && <ChooseRobotBox ages={chooseRobotAges} />}
