@@ -6104,7 +6104,7 @@
         "title": "Matatalab: nuestra opinión sobre la marca (Tale-Bot Pro probado)"
       },
       {
-        "href": "/es/mblock-que-software/",
+        "href": "/es/software-mblock-cual-elegir/",
         "title": "mBlock 5, app o Python: ¿qué software para el mBot?"
       },
       {
@@ -6196,7 +6196,7 @@
         "title": "Unboxing del kit ElectroHobby.es: 2 ESP32 DevKit, ESP32-C3 Super Mini y sensores (producto cedido)"
       },
       {
-        "href": "/es/mblock-que-software/",
+        "href": "/es/software-mblock-cual-elegir/",
         "title": "mBlock 5, app o Python: ¿qué software para el mBot?"
       },
       {
@@ -6822,7 +6822,7 @@
     ],
     "/es/domotica/proyectos/": [
       {
-        "href": "/es/mblock-que-software/",
+        "href": "/es/software-mblock-cual-elegir/",
         "title": "mBlock 5, app o Python: ¿qué software para el mBot?"
       },
       {
@@ -6836,7 +6836,7 @@
     ],
     "/es/domotica/proyectos-esp32-domotica/": [
       {
-        "href": "/es/mblock-que-software/",
+        "href": "/es/software-mblock-cual-elegir/",
         "title": "mBlock 5, app o Python: ¿qué software para el mBot?"
       },
       {
@@ -7436,7 +7436,7 @@
         "title": "Robot mBot Makeblock: mi primer robot educativo"
       }
     ],
-    "/es/mblock-que-software/": [
+    "/es/software-mblock-cual-elegir/": [
       {
         "href": "/es/domotica/proyectos/",
         "title": "Proyectos"
@@ -7488,7 +7488,7 @@
         "title": "Cámara de vigilancia exterior solar: cómo elegir (ieGeek S7, ZY-C2, ZS-GX4S, ZY-G4)"
       },
       {
-        "href": "/es/mblock-que-software/",
+        "href": "/es/software-mblock-cual-elegir/",
         "title": "mBlock 5, app o Python: ¿qué software para el mBot?"
       }
     ],
@@ -7844,7 +7844,7 @@
     ],
     "/es/robot-programable-12-anos/": [
       {
-        "href": "/es/mblock-que-software/",
+        "href": "/es/software-mblock-cual-elegir/",
         "title": "mBlock 5, app o Python: ¿qué software para el mBot?"
       },
       {
@@ -7918,7 +7918,7 @@
         "title": "Home Assistant 2026.10 (7 oct 2026): Matter, Reolink, Tuya local y baterías"
       },
       {
-        "href": "/es/mblock-que-software/",
+        "href": "/es/software-mblock-cual-elegir/",
         "title": "mBlock 5, app o Python: ¿qué software para el mBot?"
       },
       {
@@ -9350,7 +9350,7 @@
     ],
     "/it/marchio-makeblock/": [
       {
-        "href": "/it/mblock-quale-software/",
+        "href": "/it/software-mblock-quale-scegliere/",
         "title": "mBlock 5, app o Python: quale software per l’mBot?"
       },
       {
@@ -9406,7 +9406,7 @@
     ],
     "/it/mblock-bluetooth-problemi/": [
       {
-        "href": "/it/mblock-quale-software/",
+        "href": "/it/software-mblock-quale-scegliere/",
         "title": "mBlock 5, app o Python: quale software per l’mBot?"
       },
       {
@@ -9432,7 +9432,7 @@
         "title": "Robot mBot Makeblock: il mio primo robot educativo"
       }
     ],
-    "/it/mblock-quale-software/": [
+    "/it/software-mblock-quale-scegliere/": [
       {
         "href": "/it/marchio-makeblock/",
         "title": "Makeblock: il nostro parere sul marchio (mBot, mBot2)"
@@ -10044,7 +10044,7 @@
         "title": "Aggiornamenti OTA ESPHome senza cavo"
       },
       {
-        "href": "/it/mblock-quale-software/",
+        "href": "/it/software-mblock-quale-scegliere/",
         "title": "mBlock 5, app o Python: quale software per l’mBot?"
       }
     ],
