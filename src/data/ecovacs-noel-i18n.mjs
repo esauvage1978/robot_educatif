@@ -64,7 +64,9 @@ const COPY = {
 		],
 		hProduits: 'Produits phares',
 		pProduits:
-			'Modèles mis en avant par ECOVACS dans sa communication partenaire du 7 au 20 décembre 2026. Aucun prix n’est affiché ici : seul le site marchand fait foi.',
+			'Caractéristiques issues des fiches officielles ECOVACS, recoupées le 06/12/2026. Aucun prix n’est affiché ici : seul le site marchand fait foi.',
+		produitsAussi:
+			'Également mis en avant par ECOVACS : Pack DEEBOT T90S PRO OMNI (blanc).',
 		pourQui: 'À savoir',
 		btnProduit: 'Voir sur ECOVACS France',
 		hAvant: 'Avant de commander',
@@ -86,24 +88,20 @@ const COPY = {
 		encartLink: 'Voir les conditions',
 		produits: {
 			'deebot-t90': {
-				info: 'Flagship DEEBOT avec station OMNI, versions noir/blanc et packs.',
-				pour: 'Grands logements, aspiration et lavage exigeants si la station trouve sa place.',
+				info: 'Aspiration BLAST 40 000 Pa, serpillière OZMO ROLLER 3.0, démêlage ZeroTangle 4.0, lavage de serpillière à 100 °C, station OMNI tout-en-un.',
+				pour: 'Prévoir la place et l’accès pour la station ; vidange et consommables à planifier.',
 			},
 			'deebot-x12s': {
-				info: 'Pack X12S OmniCyclone : station haut de gamme.',
-				pour: 'Foyer qui veut le top du nettoyage automatique et accepte le budget station.',
+				info: 'Pack d’entretien OmniCyclone : OZMO ROLLER 3.0, aspiration BLAST 53 AW, couvercle intelligent et levage du rouleau.',
+				pour: 'Vérifier sur la fiche ECOVACS la compatibilité du pack avec votre modèle DEEBOT.',
 			},
 			'deebot-t50': {
-				info: 'DEEBOT T50 PRO OMNI Gen3 (noir).',
-				pour: 'Alternative légèrement inférieure au T90 selon les promos du moment.',
-			},
-			'deebot-t90s-pack': {
-				info: 'Pack DEEBOT T90S PRO OMNI (blanc).',
-				pour: 'Même logique que le T90 avec finition blanche / pack spécifique promo.',
+				info: '25 000 Pa, ZeroTangle 3.0, TruEdge 2.0, AIVI 3D 3.0, épaisseur 81 mm.',
+				pour: 'Mesurer l’emplacement de la station OMNI ; profil fin utile sous les meubles bas (selon fiche constructeur).',
 			},
 			'winbot-w3': {
-				info: 'WINBOT W3 OMNI — robot lave-vitres avec station.',
-				pour: 'Vitres difficiles d’accès, à compléter (pas remplacer) un aspirateur classique.',
+				info: 'Robot lave-vitres : lavage Vortex Wash, TruEdge, navigation WIN-SLAM 5.0, protection en 12 étapes.',
+				pour: 'Vitres difficiles d’accès ; complète un aspirateur, ne le remplace pas.',
 			},
 		},
 	},
@@ -153,7 +151,9 @@ const COPY = {
 		],
 		hProduits: 'Featured products',
 		pProduits:
-			'Models highlighted by ECOVACS for 7–20 December 2026. No prices here — the merchant site is the only reference.',
+			'Specs from official ECOVACS product pages, checked on 6 December 2026. No prices here — the merchant site is the only reference.',
+		produitsAussi:
+			'Also highlighted by ECOVACS: DEEBOT T90S PRO OMNI bundle (white).',
 		pourQui: 'Good to know',
 		btnProduit: 'See on ECOVACS France',
 		hAvant: 'Before you order',
@@ -175,24 +175,20 @@ const COPY = {
 		encartLink: 'See conditions',
 		produits: {
 			'deebot-t90': {
-				info: 'Flagship DEEBOT with OMNI dock, black/white and bundles.',
-				pour: 'Large homes if the dock fits and you want full mop/vac automation.',
+				info: 'BLAST 40,000 Pa suction, OZMO ROLLER 3.0 mop, ZeroTangle 4.0, 100 °C mop washing, all-in-one OMNI dock.',
+				pour: 'Allow floor space and access for the dock; plan emptying and consumables.',
 			},
 			'deebot-x12s': {
-				info: 'X12S OmniCyclone bundle — premium dock line.',
-				pour: 'Households chasing top-tier cleaning and accepting dock cost/size.',
+				info: 'OmniCyclone maintenance kit: OZMO ROLLER 3.0, BLAST 53 AW suction, smart cover and roller lift.',
+				pour: 'Confirm on the ECOVACS page that the kit fits your DEEBOT model.',
 			},
 			'deebot-t50': {
-				info: 'DEEBOT T50 PRO OMNI Gen3 (black).',
-				pour: 'Step below T90 depending on live promo pricing.',
-			},
-			'deebot-t90s-pack': {
-				info: 'DEEBOT T90S PRO OMNI bundle (white).',
-				pour: 'T90-class performance with white finish / promo pack.',
+				info: '25,000 Pa, ZeroTangle 3.0, TruEdge 2.0, AIVI 3D 3.0, 81 mm tall.',
+				pour: 'Measure the OMNI dock footprint; slim profile for low furniture (per manufacturer specs).',
 			},
 			'winbot-w3': {
-				info: 'WINBOT W3 OMNI window-cleaning robot with dock.',
-				pour: 'Hard-to-reach windows — complements, not replaces, a vacuum robot.',
+				info: 'Window-cleaning robot: Vortex Wash, TruEdge, WIN-SLAM 5.0 navigation, 12-step protection.',
+				pour: 'Hard-to-reach windows; complements, does not replace, a vacuum robot.',
 			},
 		},
 	},
@@ -241,7 +237,10 @@ const COPY = {
 			'Vor dem Kauf Platzbedarf der Station, Lautstärke, Pflege und Smart-Home-Kompatibilität auf der Herstellerseite prüfen.',
 		],
 		hProduits: 'Highlights',
-		pProduits: 'Von ECOVACS genannte Modelle (7.–20.12.2026). Keine Preise hier.',
+		pProduits:
+			'Merkmale laut offiziellen ECOVACS-Produktseiten, abgeglichen am 06.12.2026. Keine Preise hier.',
+		produitsAussi:
+			'Ebenfalls von ECOVACS hervorgehoben: Pack DEEBOT T90S PRO OMNI (weiß).',
 		pourQui: 'Hinweis',
 		btnProduit: 'Bei ECOVACS Frankreich ansehen',
 		hAvant: 'Vor der Bestellung',
@@ -262,11 +261,22 @@ const COPY = {
 		encartTeaser: 'Bis 58 % auf DEEBOT & WINBOT, 7.–20.12.2026 (Shop Frankreich).',
 		encartLink: 'Bedingungen ansehen',
 		produits: {
-			'deebot-t90': { info: 'DEEBOT-Flaggschiff mit OMNI-Station.', pour: 'Große Wohnungen mit Platz für die Station.' },
-			'deebot-x12s': { info: 'X12S OmniCyclone-Bundle.', pour: 'Premium-Segment mit großer Station.' },
-			'deebot-t50': { info: 'T50 PRO OMNI Gen3 (schwarz).', pour: 'Etwas unterhalb T90 je nach Aktion.' },
-			'deebot-t90s-pack': { info: 'T90S PRO OMNI-Pack (weiß).', pour: 'T90-Klasse, weiße Variante.' },
-			'winbot-w3': { info: 'WINBOT W3 OMNI Fensterroboter.', pour: 'Schwer erreichbare Fenster.' },
+			'deebot-t90': {
+				info: 'BLAST-Saugleistung 40 000 Pa, OZMO ROLLER 3.0, ZeroTangle 4.0, Moppwäsche bei 100 °C, OMNI-All-in-one-Station.',
+				pour: 'Platz und Zugang für die Station einplanen; Entleerung und Verbrauchsmaterial.',
+			},
+			'deebot-x12s': {
+				info: 'OmniCyclone-Wartungspack: OZMO ROLLER 3.0, BLAST 53 AW, intelligente Abdeckung und Rollenhub.',
+				pour: 'Kompatibilität des Packs mit Ihrem DEEBOT auf der ECOVACS-Seite prüfen.',
+			},
+			'deebot-t50': {
+				info: '25 000 Pa, ZeroTangle 3.0, TruEdge 2.0, AIVI 3D 3.0, Bauhöhe 81 mm.',
+				pour: 'Stellfläche der OMNI-Station ausmessen; flaches Profil für niedrige Möbel (laut Hersteller).',
+			},
+			'winbot-w3': {
+				info: 'Fensterroboter: Vortex Wash, TruEdge, WIN-SLAM 5.0, Schutz in 12 Schritten.',
+				pour: 'Schwer erreichbare Fenster; ergänzt einen Saugroboter, ersetzt ihn nicht.',
+			},
 		},
 	},
 	es: {
@@ -314,7 +324,10 @@ const COPY = {
 			'Antes de pagar, revisa tamaño de estación, ruido, mantenimiento y domótica en la ficha oficial.',
 		],
 		hProduits: 'Productos destacados',
-		pProduits: 'Modelos destacados por ECOVACS (7–20/12/2026). Sin precios aquí.',
+		pProduits:
+			'Datos de las fichas oficiales ECOVACS, comprobados el 06/12/2026. Sin precios aquí.',
+		produitsAussi:
+			'También destacado por ECOVACS: Pack DEEBOT T90S PRO OMNI (blanco).',
 		pourQui: 'A tener en cuenta',
 		btnProduit: 'Ver en ECOVACS Francia',
 		hAvant: 'Antes de pedir',
@@ -335,11 +348,22 @@ const COPY = {
 		encartTeaser: 'Hasta −58 % en DEEBOT y WINBOT, 7–20/12/2026 (tienda Francia).',
 		encartLink: 'Ver condiciones',
 		produits: {
-			'deebot-t90': { info: 'DEEBOT flagship con estación OMNI.', pour: 'Hogares amplios con espacio para la base.' },
-			'deebot-x12s': { info: 'Pack X12S OmniCyclone.', pour: 'Gama alta con estación grande.' },
-			'deebot-t50': { info: 'T50 PRO OMNI Gen3 (negro).', pour: 'Paso por debajo del T90 según promo.' },
-			'deebot-t90s-pack': { info: 'Pack T90S PRO OMNI (blanco).', pour: 'Clase T90, acabado blanco.' },
-			'winbot-w3': { info: 'WINBOT W3 OMNI limpiacristales.', pour: 'Ventanas de difícil acceso.' },
+			'deebot-t90': {
+				info: 'Aspiración BLAST 40 000 Pa, OZMO ROLLER 3.0, ZeroTangle 4.0, lavado de mopa a 100 °C, estación OMNI todo en uno.',
+				pour: 'Espacio y acceso para la estación; planifica vaciado y consumibles.',
+			},
+			'deebot-x12s': {
+				info: 'Pack de mantenimiento OmniCyclone: OZMO ROLLER 3.0, aspiración BLAST 53 AW, tapa inteligente y elevación del rodillo.',
+				pour: 'Comprueba en ECOVACS la compatibilidad del pack con tu modelo DEEBOT.',
+			},
+			'deebot-t50': {
+				info: '25 000 Pa, ZeroTangle 3.0, TruEdge 2.0, AIVI 3D 3.0, grosor 81 mm.',
+				pour: 'Mide el hueco de la estación OMNI; perfil bajo para muebles bajos (según ficha del fabricante).',
+			},
+			'winbot-w3': {
+				info: 'Robot limpiacristales: Vortex Wash, TruEdge, WIN-SLAM 5.0, protección en 12 pasos.',
+				pour: 'Ventanas de difícil acceso; complementa un aspirador, no lo sustituye.',
+			},
 		},
 	},
 	it: {
@@ -387,7 +411,10 @@ const COPY = {
 			'Prima dell’ordine, controlla ingombro stazione, rumore, manutenzione e domotica sulla scheda ufficiale.',
 		],
 		hProduits: 'Prodotti in evidenza',
-		pProduits: 'Modelli evidenziati da ECOVACS (7–20/12/2026). Nessun prezzo qui.',
+		pProduits:
+			'Dati dalle schede ufficiali ECOVACS, verificati il 06/12/2026. Nessun prezzo qui.',
+		produitsAussi:
+			'Segnalato anche da ECOVACS: Pack DEEBOT T90S PRO OMNI (bianco).',
 		pourQui: 'Da sapere',
 		btnProduit: 'Vedi su ECOVACS Francia',
 		hAvant: 'Prima di ordinare',
@@ -408,11 +435,22 @@ const COPY = {
 		encartTeaser: 'Fino al −58 % su DEEBOT e WINBOT, 7–20/12/2026 (store Francia).',
 		encartLink: 'Vedi condizioni',
 		produits: {
-			'deebot-t90': { info: 'DEEBOT di punta con stazione OMNI.', pour: 'Case grandi con spazio per la base.' },
-			'deebot-x12s': { info: 'Bundle X12S OmniCyclone.', pour: 'Fascia alta con stazione imponente.' },
-			'deebot-t50': { info: 'T50 PRO OMNI Gen3 (nero).', pour: 'Sotto il T90 a seconda della promo.' },
-			'deebot-t90s-pack': { info: 'Pack T90S PRO OMNI (bianco).', pour: 'Classe T90, finitura bianca.' },
-			'winbot-w3': { info: 'WINBOT W3 OMNI per vetri.', pour: 'Finestre difficili da raggiungere.' },
+			'deebot-t90': {
+				info: 'Aspirazione BLAST 40 000 Pa, OZMO ROLLER 3.0, ZeroTangle 4.0, lavaggio panno a 100 °C, stazione OMNI tutto-in-uno.',
+				pour: 'Spazio e accesso per la stazione; svuotamento e consumabili da pianificare.',
+			},
+			'deebot-x12s': {
+				info: 'Pack manutenzione OmniCyclone: OZMO ROLLER 3.0, aspirazione BLAST 53 AW, coperchio intelligente e sollevamento rullo.',
+				pour: 'Verifica sulla scheda ECOVACS la compatibilità del pack con il tuo DEEBOT.',
+			},
+			'deebot-t50': {
+				info: '25 000 Pa, ZeroTangle 3.0, TruEdge 2.0, AIVI 3D 3.0, spessore 81 mm.',
+				pour: 'Misura lo spazio per la stazione OMNI; profilo basso sotto i mobili (secondo scheda produttore).',
+			},
+			'winbot-w3': {
+				info: 'Robot lavavetri: Vortex Wash, TruEdge, WIN-SLAM 5.0, protezione in 12 passaggi.',
+				pour: 'Finestre difficili da raggiungere; integra un aspirapolvere, non lo sostituisce.',
+			},
 		},
 	},
 	nl: {
@@ -460,7 +498,10 @@ const COPY = {
 			'Controleer vóór afrekenen stationruimte, geluid, onderhoud en smart-home-compatibiliteit op de officiële productpagina.',
 		],
 		hProduits: 'Uitgelichte producten',
-		pProduits: 'Door ECOVACS uitgelichte modellen (7–20-12-2026). Geen prijzen hier.',
+		pProduits:
+			'Kenmerken volgens officiële ECOVACS-productpagina’s, gecontroleerd op 06-12-2026. Geen prijzen hier.',
+		produitsAussi:
+			'Ook uitgelicht door ECOVACS: Pack DEEBOT T90S PRO OMNI (wit).',
 		pourQui: 'Let op',
 		btnProduit: 'Bekijk bij ECOVACS Frankrijk',
 		hAvant: 'Vóór je bestelt',
@@ -481,11 +522,22 @@ const COPY = {
 		encartTeaser: 'Tot 58% op DEEBOT & WINBOT, 7–20-12-2026 (Frankrijk-shop).',
 		encartLink: 'Bekijk voorwaarden',
 		produits: {
-			'deebot-t90': { info: 'TOP DEEBOT met OMNI-station.', pour: 'Grote woningen met plaats voor het station.' },
-			'deebot-x12s': { info: 'X12S OmniCyclone-bundle.', pour: 'Premium met groot station.' },
-			'deebot-t50': { info: 'T50 PRO OMNI Gen3 (zwart).', pour: 'Iets onder T90 afhankelijk van actie.' },
-			'deebot-t90s-pack': { info: 'T90S PRO OMNI-pack (wit).', pour: 'T90-klasse, witte uitvoering.' },
-			'winbot-w3': { info: 'WINBOT W3 OMNI ramenrobot.', pour: 'Moeilijk bereikbare ramen.' },
+			'deebot-t90': {
+				info: 'BLAST-zuigkracht 40 000 Pa, OZMO ROLLER 3.0, ZeroTangle 4.0, dweilwassen op 100 °C, OMNI-alles-in-één-station.',
+				pour: 'Ruimte en toegang voor het station; legen en verbruiksartikelen plannen.',
+			},
+			'deebot-x12s': {
+				info: 'OmniCyclone-onderhoudspack: OZMO ROLLER 3.0, BLAST 53 AW, slim deksel en rolheffing.',
+				pour: 'Controleer op de ECOVACS-pagina of het pack bij jouw DEEBOT-model past.',
+			},
+			'deebot-t50': {
+				info: '25 000 Pa, ZeroTangle 3.0, TruEdge 2.0, AIVI 3D 3.0, hoogte 81 mm.',
+				pour: 'Meet de plek voor het OMNI-station; laag profiel onder lage meubels (volgens fabrikant).',
+			},
+			'winbot-w3': {
+				info: 'Ramenrobot: Vortex Wash, TruEdge, WIN-SLAM 5.0, bescherming in 12 stappen.',
+				pour: 'Moeilijk bereikbare ramen; vult een stofzuigerrobot aan, vervangt die niet.',
+			},
 		},
 	},
 };

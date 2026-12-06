@@ -56,14 +56,6 @@ export const PRODUITS_ECOVACS = [
 		h: 920,
 	},
 	{
-		id: 'deebot-t90s-pack',
-		nom: 'Pack DEEBOT T90S PRO OMNI',
-		detail: '(blanc)',
-		image: '/images/partenaires/ecovacs-noel/deebot-t90-max-pro-omni.webp',
-		w: 920,
-		h: 920,
-	},
-	{
 		id: 'winbot-w3',
 		nom: 'Pack WINBOT W3 OMNI',
 		detail: '(lave-vitres)',

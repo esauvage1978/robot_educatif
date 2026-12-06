@@ -94,24 +94,24 @@ const COPY = {
 		encartLink: 'Voir l’offre',
 		produits: {
 			'centauri-carbon-2': {
-				info: 'Imprimante FDM fermée, combo multi-filaments : atelier maker exigeant ou fablab compact.',
-				pour: 'Ados accompagnés, parents makers, premier « vrai » parc à haut débit.',
+				info: 'Imprimante 3D multicolore en combo : jusqu’à 500 mm/s, calibration automatique, buse durcie jusqu’à 350 °C, système multi-filaments.',
+				pour: 'Atelier ventilé ; le combo multi-filaments demande de la place et une surveillance lors des changements de bobine.',
 			},
 			'centauri-2': {
-				info: 'FDM fermée plus accessible que la Carbon 2, toujours en combo.',
-				pour: 'Familles et collèges qui veulent de la vitesse sans montage kitsch.',
+				info: 'Impression jusqu’à 4 couleurs, structure CoreXY haute vitesse, installation simple, calibration automatique.',
+				pour: 'Vérifier l’encombrement du combo ; imprimante fermée à installer sur une surface stable et dégagée.',
 			},
 			'neptune-3-pro': {
-				info: 'Banc ouverte FDM classique, bon rapport surface / budget.',
-				pour: 'Débuter l’impression 3D FDM à petit prix (atelier ou chambre ventilée).',
+				info: 'FDM : plateau 225 × 225 × 280 mm, nivellement automatique, extrudeur direct à double engrenage, double vis mère, écran tactile amovible.',
+				pour: 'Format à structure ouverte : bruit et poussières de filament possibles ; le FDM reste en général plus simple qu’une résine pour débuter à la maison.',
 			},
 			'saturn-4-ultra-16k': {
-				info: 'Résine LCD 16K : détails fins pour figurines, bijoux ou pièces techniques petites.',
-				pour: 'Utilisateurs prêts à gérer résine, IPA et station de lavage.',
+				info: 'Imprimante résine 16K : jusqu’à 150 mm/h, chauffage intelligent du réservoir, haute précision (selon ELEGOO).',
+				pour: 'Gants, ventilation et post-traitement (lavage, polymérisation) indispensables ; espace dédié recommandé.',
 			},
 			'mars-5-ultra': {
-				info: 'Résine compacte, bon compromis empreinte / qualité.',
-				pour: 'Première résine sur bureau ventilé, miniatures et prototypage.',
+				info: 'Imprimante résine LCD monochrome 9K, écran tactile de 7 pouces.',
+				pour: 'Petit volume sur bureau ventilé ; gants, ventilation et lavage des pièces après impression.',
 			},
 		},
 	},
@@ -189,24 +189,24 @@ const COPY = {
 		encartLink: 'See the offer',
 		produits: {
 			'centauri-carbon-2': {
-				info: 'Enclosed FDM, multi-filament combo: serious maker bench or small fab lab.',
-				pour: 'Supervised teens, maker parents, first high-speed enclosed printer.',
+				info: 'Multicolour 3D printer combo: up to 500 mm/s, automatic calibration, hardened nozzle up to 350 °C, multi-filament system.',
+				pour: 'Ventilated workspace; the multi-filament combo needs floor space and attention when swapping spools.',
 			},
 			'centauri-2': {
-				info: 'More accessible enclosed FDM combo than the Carbon 2.',
-				pour: 'Families and schools wanting speed without a toy-grade kit.',
+				info: 'Up to 4-colour printing, high-speed CoreXY layout, straightforward setup, automatic calibration.',
+				pour: 'Check the combo’s footprint; enclosed printer on a stable, clear bench or table.',
 			},
 			'neptune-3-pro': {
-				info: 'Classic open FDM, strong value for build volume.',
-				pour: 'Starting FDM 3D printing on a budget (ventilated room).',
+				info: 'FDM: 225 × 225 × 280 mm build volume, automatic bed levelling, direct-drive dual-gear extruder, dual lead screws, removable touch screen.',
+				pour: 'Open-frame design: some noise and filament dust; FDM is usually easier than resin for a first printer at home.',
 			},
 			'saturn-4-ultra-16k': {
-				info: '16K resin LCD: fine detail for miniatures, jewellery or small technical parts.',
-				pour: 'Users ready for resin workflow, IPA and wash station.',
+				info: '16K resin printer: up to 150 mm/h, smart resin heating, high precision (per ELEGOO).',
+				pour: 'Gloves, ventilation and post-processing (wash, cure) are essential; plan a dedicated space.',
 			},
 			'mars-5-ultra': {
-				info: 'Compact resin, good footprint vs. quality trade-off.',
-				pour: 'First resin printer on a ventilated desk, miniatures and prototyping.',
+				info: '9K monochrome LCD resin printer, 7-inch touch screen.',
+				pour: 'Compact desk setup; gloves, ventilation and part washing after printing.',
 			},
 		},
 	},
@@ -284,24 +284,24 @@ const COPY = {
 		encartLink: 'Angebot ansehen',
 		produits: {
 			'centauri-carbon-2': {
-				info: 'Geschlossener FDM-Combo für ambitionierte Maker.',
-				pour: 'Begleitete Jugendliche, Maker-Familien, schneller geschlossener Drucker.',
+				info: 'Mehrfarb-3D-Drucker im Combo: bis 500 mm/s, automatische Kalibrierung, gehärtete Düse bis 350 °C, Multi-Filament-System.',
+				pour: 'Belüfteter Arbeitsplatz; das Multi-Filament-Combo braucht Platz und Aufmerksamkeit beim Spulenwechsel.',
 			},
 			'centauri-2': {
-				info: 'Zugänglicherer geschlossener FDM-Combo.',
-				pour: 'Schulen und Familien mit Fokus auf Tempo.',
+				info: 'Druck bis zu 4 Farben, CoreXY-Hochgeschwindigkeitsaufbau, einfache Inbetriebnahme, automatische Kalibrierung.',
+				pour: 'Stellfläche des Combos prüfen; geschlossener Drucker auf festem, freiem Untergrund.',
 			},
 			'neptune-3-pro': {
-				info: 'Offener FDM-Klassiker mit gutem Preis-Leistungs-Verhältnis.',
-				pour: 'FDM-Einstieg mit kleinem Budget.',
+				info: 'FDM: Bauvolumen 225 × 225 × 280 mm, automatisches Nivellieren, Direct-Drive-Dual-Gearextruder, zwei Gewindespindeln, abnehmbares Touchdisplay.',
+				pour: 'Offener Aufbau: Lärm und Feinstaub möglich; FDM ist meist einfacher als Harz für den ersten Drucker zu Hause.',
 			},
 			'saturn-4-ultra-16k': {
-				info: '16K-Harz-LCD für feine Details.',
-				pour: 'Nutzer mit Harz-Workflow und Waschstation.',
+				info: '16K-Harzdrucker: bis 150 mm/h, intelligentes Harzheizen, hohe Präzision (laut ELEGOO).',
+				pour: 'Handschuhe, Lüftung und Nachbearbeitung (Waschen, Aushärten) nötig; eigener Bereich empfohlen.',
 			},
 			'mars-5-ultra': {
-				info: 'Kompaktes Harzgerät.',
-				pour: 'Erster Harzdrucker am belüfteten Arbeitsplatz.',
+				info: '9K-Monochrom-LCD-Harzdrucker, 7-Zoll-Touchscreen.',
+				pour: 'Kompakter Arbeitsplatz; Handschuhe, Lüftung und Teilwäsche nach dem Druck.',
 			},
 		},
 	},
@@ -379,24 +379,24 @@ const COPY = {
 		encartLink: 'Ver la oferta',
 		produits: {
 			'centauri-carbon-2': {
-				info: 'FDM cerrada combo multifilamento.',
-				pour: 'Adolescentes acompañados y makers exigentes.',
+				info: 'Impresora 3D multicolor en combo: hasta 500 mm/s, calibración automática, boquilla endurecida hasta 350 °C, sistema multifilamento.',
+				pour: 'Taller ventilado; el combo multifilamento necesita espacio y atención al cambiar bobinas.',
 			},
 			'centauri-2': {
-				info: 'FDM cerrada más accesible.',
-				pour: 'Familias y centros educativos.',
+				info: 'Impresión hasta 4 colores, estructura CoreXY de alta velocidad, instalación sencilla, calibración automática.',
+				pour: 'Comprueba el espacio del combo; impresora cerrada sobre superficie estable y despejada.',
 			},
 			'neptune-3-pro': {
-				info: 'FDM abierta clásica, buen precio.',
-				pour: 'Primer FDM con presupuesto ajustado.',
+				info: 'FDM: volumen 225 × 225 × 280 mm, nivelación automática, extrusor directo de doble engranaje, dos husillos, pantalla táctil extraíble.',
+				pour: 'Estructura abierta: ruido y polvo de filamento; el FDM suele ser más sencillo que la resina para empezar en casa.',
 			},
 			'saturn-4-ultra-16k': {
-				info: 'Resina LCD 16K, gran detalle.',
-				pour: 'Quien acepta el flujo de resina y lavado.',
+				info: 'Impresora de resina 16K: hasta 150 mm/h, calentamiento inteligente del depósito, alta precisión (según ELEGOO).',
+				pour: 'Guantes, ventilación y postprocesado (lavado, curado) imprescindibles; espacio dedicado recomendable.',
 			},
 			'mars-5-ultra': {
-				info: 'Resina compacta.',
-				pour: 'Primera resina en escritorio ventilado.',
+				info: 'Impresora de resina LCD monocroma 9K, pantalla táctil de 7 pulgadas.',
+				pour: 'Mesa ventilada; guantes, ventilación y lavado de piezas tras imprimir.',
 			},
 		},
 	},
@@ -474,24 +474,24 @@ const COPY = {
 		encartLink: 'Vedi l’offerta',
 		produits: {
 			'centauri-carbon-2': {
-				info: 'FDM chiusa combo multifilamento.',
-				pour: 'Ragazzi accompagnati e maker esigenti.',
+				info: 'Stampante 3D multicolore in combo: fino a 500 mm/s, calibrazione automatica, ugello indurito fino a 350 °C, sistema multi-filamento.',
+				pour: 'Laboratorio ventilato; il combo multi-filamento richiede spazio e attenzione al cambio bobina.',
 			},
 			'centauri-2': {
-				info: 'FDM chiusa più accessibile.',
-				pour: 'Famiglie e scuole.',
+				info: 'Stampa fino a 4 colori, struttura CoreXY ad alta velocità, installazione semplice, calibrazione automatica.',
+				pour: 'Verifica l’ingombro del combo; stampante chiusa su superficie stabile e libera.',
 			},
 			'neptune-3-pro': {
-				info: 'FDM aperta classica, buon prezzo.',
-				pour: 'Primo FDM con budget contenuto.',
+				info: 'FDM: volume 225 × 225 × 280 mm, livellamento automatico, estrusore diretto a doppio ingranaggio, doppia vite, touchscreen removibile.',
+				pour: 'Telaio aperto: rumore e polvere di filamento; l’FDM è di solito più semplice della resina per iniziare a casa.',
 			},
 			'saturn-4-ultra-16k': {
-				info: 'Resina LCD 16K, dettagli fini.',
-				pour: 'Chi gestisce flusso resina e lavaggio.',
+				info: 'Stampante resina 16K: fino a 150 mm/h, riscaldamento intelligente del serbatoio, alta precisione (secondo ELEGOO).',
+				pour: 'Guanti, ventilazione e post-trattamento (lavaggio, polimerizzazione) necessari; spazio dedicato consigliato.',
 			},
 			'mars-5-ultra': {
-				info: 'Resina compatta.',
-				pour: 'Prima resina su scrivania ventilata.',
+				info: 'Stampante resina LCD monocroma 9K, touchscreen da 7 pollici.',
+				pour: 'Scrivania ventilata; guanti, ventilazione e lavaggio pezzi dopo la stampa.',
 			},
 		},
 	},
@@ -569,24 +569,24 @@ const COPY = {
 		encartLink: 'Bekijk de aanbieding',
 		produits: {
 			'centauri-carbon-2': {
-				info: 'Afgesloten FDM-combo.',
-				pour: 'Begeleide tieners en serieuze makers.',
+				info: 'Meerkleurige 3D-printer in combo: tot 500 mm/s, automatische kalibratie, geharde nozzle tot 350 °C, multi-filamentsysteem.',
+				pour: 'Geventileerde werkplek; de multi-filament-combo vraagt ruimte en aandacht bij spoelwissel.',
 			},
 			'centauri-2': {
-				info: 'Toegankelijkere afgesloten FDM-combo.',
-				pour: 'Gezinnen en scholen.',
+				info: 'Printen tot 4 kleuren, CoreXY-hoogsnelheidsopstelling, eenvoudige installatie, automatische kalibratie.',
+				pour: 'Controleer de voetafdruk van de combo; gesloten printer op een stabiele, vrije tafel.',
 			},
 			'neptune-3-pro': {
-				info: 'Open FDM-klassieker.',
-				pour: 'Starters met beperkt budget.',
+				info: 'FDM: bouwvolume 225 × 225 × 280 mm, automatisch nivellement, direct-drive dual-gear-extruder, dubbele spil, verwijderbaar touchscherm.',
+				pour: 'Open frame: geluid en fijne filamentstof mogelijk; FDM is meestal eenvoudiger dan hars voor een eerste printer thuis.',
 			},
 			'saturn-4-ultra-16k': {
-				info: '16K-hars-LCD voor fijne details.',
-				pour: 'Gebruikers met harsworkflow.',
+				info: '16K-harsprinter: tot 150 mm/u, slimme harsverwarming, hoge precisie (volgens ELEGOO).',
+				pour: 'Handschoenen, ventilatie en nabewerking (wassen, uitharden) nodig; eigen plek aan te raden.',
 			},
 			'mars-5-ultra': {
-				info: 'Compacte harsprinter.',
-				pour: 'Eerste hars op geventileerd bureau.',
+				info: '9K-monochroom LCD-harsprinter, 7-inch touchscherm.',
+				pour: 'Compact bureau; handschoenen, ventilatie en onderdelen wassen na het printen.',
 			},
 		},
 	},

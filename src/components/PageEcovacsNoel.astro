@@ -189,6 +189,7 @@ const schemaOffer =
 				<section id="pn-produits" aria-labelledby="pn-h-produits">
 					<h2 id="pn-h-produits">{T.hProduits}</h2>
 					<p>{T.pProduits}</p>
+					{T.produitsAussi && <p>{T.produitsAussi}</p>}
 					<ul class="pn-cartes">
 						{
 							PRODUITS_ECOVACS.map((p) => {
