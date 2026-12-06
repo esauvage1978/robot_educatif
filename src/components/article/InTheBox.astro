@@ -1,0 +1,29 @@
+---
+import { articleUi } from '../../data/articleRefonteI18n.mjs';
+import Mascot from '../Mascot.astro';
+
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	title?: string;
+	items: string[];
+}
+const { lang = 'fr', title, items } = Astro.props;
+const L = articleUi(lang);
+---
+<section class="re-art re-inbox" aria-labelledby="re-inbox-title">
+	<h2 id="re-inbox-title" class="re-art__title">{title ?? L.inTheBox}</h2>
+	<div class="re-inbox__grid" role="list">
+		{items.map((item) => (
+			<div class="re-inbox__item" role="listitem">{item}</div>
+		))}
+	</div>
+	<slot name="alert" />
+	{Astro.slots.has('default') && (
+		<div class="re-art-alert re-art-alert--mascot" role="note">
+			<Mascot variant="alerte" size="sm" alt="" />
+			<div class="re-art-alert__text">
+				<slot />
+			</div>
+		</div>
+	)}
+</section>

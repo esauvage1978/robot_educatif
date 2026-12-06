@@ -1,0 +1,18 @@
+---
+import { withBase } from '../../lib/siteUrl';
+import { articleUi } from '../../data/articleRefonteI18n.mjs';
+
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	title?: string;
+	heading: string;
+	href: string;
+}
+const { lang = 'fr', title, heading, href } = Astro.props;
+const L = articleUi(lang);
+---
+<section class="re-art re-next" aria-labelledby="re-next-title">
+	<h2 id="re-next-title" class="re-art__title">{title ?? L.nextPart}</h2>
+	<p><strong>{heading}</strong></p>
+	<p><a href={withBase(href)}><slot /></a></p>
+</section>

@@ -1,0 +1,32 @@
+---
+import Mascot from '../Mascot.astro';
+import { articleUi } from '../../data/articleRefonteI18n.mjs';
+
+interface Props {
+	variant?:
+		| 'smart-home'
+		| 'idee'
+		| 'original'
+		| 'accueil'
+		| 'maker'
+		| 'code'
+		| 'expert'
+		| 'shopping'
+		| 'alerte'
+		| 'newsletter'
+		| 'professeur'
+		| 'oups';
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	label?: string;
+	size?: 'sm' | 'md' | 'lg' | 'hero';
+}
+const { variant = 'idee', lang = 'fr', label, size = 'md' } = Astro.props;
+const L = articleUi(lang);
+---
+<aside class="re-art re-mascot-tip" aria-label={label ?? L.tip}>
+	<Mascot variant={variant} size={size} alt="" />
+	<div class="re-mascot-tip__body">
+		<p class="re-art__kicker">{label ?? L.tip}</p>
+		<slot />
+	</div>
+</aside>

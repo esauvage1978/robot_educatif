@@ -1,5 +1,6 @@
 ---
 layout: ../../layouts/DePost.astro
+articleTheme: refonte
 title: "Lernroboter ab 5 Jahren ohne Bildschirm: Botley, Bee-Bot oder Code & Go"
 description: "Lernroboter ab 5 Jahren ohne Bildschirm: Botley 2.0, Bee-Bot und Code & Go. Preise Amazon.de vom 9. November 2026, Kriterien und typische Fehler."
 updated: "9. November 2026"

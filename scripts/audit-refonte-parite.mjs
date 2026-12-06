@@ -7,6 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { ARTICLE_REFONTE_WITNESS_PATHS } from '../src/lib/articleRefonte.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -36,6 +37,21 @@ export const WITNESS_PATHS = [
 	'/logiciel-mblock-makeblock-mbot-quel-choisir/index.html',
 	'/domotique/rubrique/esp32/index.html',
 	'/outil-quel-robot-enfant/index.html',
+	...ARTICLE_REFONTE_WITNESS_PATHS,
+];
+
+/** Autres gabarits (non pilotes) — échantillon lisibilité après thème global. */
+export const SAMPLE_OTHER_TEMPLATE_PATHS = [
+	'/mbot-avis-faut-il-acheter-pour-un-enfant/index.html',
+	'/en/mbot-review-worth-buying/index.html',
+	'/meilleur-robot-programmable-enfant-2026/index.html',
+	'/domotique/meilleur-dongle-zigbee-home-assistant/index.html',
+	'/en/smart-home/best-zigbee-dongle-home-assistant/index.html',
+	'/quel-robot-acheter-enfant-8-ans-guide-achat/index.html',
+	'/en/best-robot-for-an-8-year-old/index.html',
+	'/domotique/test-homey-pro-mini-deballage-installation/index.html',
+	'/programmation/index.html',
+	'/en/learn-to-code/index.html',
 ];
 
 const INTERNAL_SKIP = /^(#|mailto:|tel:|javascript:)/i;
@@ -160,7 +176,32 @@ export function auditParity(distRoot) {
 	console.log('\nParité OK sur toutes les pages témoins.');
 }
 
+export function auditSamplePages(distRoot) {
+	let missing = 0;
+	for (const rel of SAMPLE_OTHER_TEMPLATE_PATHS) {
+		const html = readHtml(distRoot, rel);
+		if (!html) {
+			missing++;
+			console.error(`✗ échantillon manquant : ${rel}`);
+			continue;
+		}
+		const h1 = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1] ?? '';
+		if (!h1.trim()) {
+			missing++;
+			console.error(`✗ H1 absent : ${rel}`);
+		} else {
+			console.log(`✓ échantillon OK ${rel}`);
+		}
+	}
+	if (missing) {
+		console.error(`\n${missing} page(s) échantillon en échec.`);
+		process.exit(1);
+	}
+	console.log('\nÉchantillon autres gabarits OK.');
+}
+
 if (process.argv[1]?.endsWith('audit-refonte-parite.mjs')) {
 	const dist = path.resolve(ROOT, process.argv[2] || 'dist');
 	auditParity(dist);
+	if (process.argv.includes('--sample')) auditSamplePages(dist);
 }

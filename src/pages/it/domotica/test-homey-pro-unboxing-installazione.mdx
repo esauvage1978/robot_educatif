@@ -3,9 +3,14 @@ layout: ../../../layouts/ItPost.astro
 title: "Prova Homey Pro: unboxing e installazione (parte 1)"
 description: "Homey Pro provato a casa: cosa c’è nella scatola, l’adattatore Ethernet da comprare a parte, un intoppo Wi-Fi sul router e la casa modellata nell’app."
 updated: "7 novembre 2026"
+articleTheme: refonte
 ---
 
 import ProductBox from '../../../components/ProductBox.astro';
+import QuickAnswer from '../../../components/article/QuickAnswer.astro';
+import TestedProductCard from '../../../components/article/TestedProductCard.astro';
+import InTheBox from '../../../components/article/InTheBox.astro';
+import ProtocolBadges from '../../../components/article/ProtocolBadges.astro';
 
 export const Photo = ({src, alt, caption, portrait}) => (
   <figure style={{margin: '1.5rem auto', maxWidth: portrait ? '420px' : '760px'}}>
@@ -22,6 +27,19 @@ export const Photo = ({src, alt, caption, portrait}) => (
 </div>
 
 *Prova iniziata il 3 novembre 2026.*
+
+<QuickAnswer lang="it">
+<p>Mi chiamo Emmanuel. Uso già Home Assistant su Raspberry Pi. Questa è la <strong>parte 1</strong> (unboxing e installazione) dell'<strong>Homey Pro</strong>. Porta del garage: <a href="/it/domotica/porta-garage-rele-nodon-homey/">pagina dedicata con relè NodOn</a>.</p>
+<p>A differenza del <a href="/it/domotica/test-homey-pro-mini-unboxing-installazione/">mini</a>, il modello grande non ha presa di rete: adattatore Ethernet a parte.</p>
+</QuickAnswer>
+
+<TestedProductCard lang="it" transparency="Athom mi ha mandato questo Homey Pro senza farmelo pagare, perché lo provassi a casa. Scrivo quello che trovo. Non è una pubblicità." />
+
+<InTheBox lang="it" items={['Hub Homey Pro', 'Guida rapida (QR setup.homey.app)', 'Alimentatore e cavo']}>
+  <strong>L'adattatore Ethernet non è nella scatola.</strong> Per il cavo di rete serve l'USB-C ufficiale. Il Wi-Fi basta per iniziare.
+</InTheBox>
+
+<ProtocolBadges lang="it" protocols={['Zigbee', 'Matter', 'Thread', 'Z-Wave', 'Wi-Fi', 'Bluetooth', '433 MHz', 'IR']} />
 
 Mi chiamo Emmanuel. Ho una formazione in elettronica e informatica, e sviluppo software da più di vent'anni. A casa uso già Home Assistant su un Raspberry Pi per parecchie cose. Voglio vedere se l'**Homey Pro** mi aiuta su lavori concreti, a partire dal **comando della porta del garage**, senza rifare tutto da zero.
 

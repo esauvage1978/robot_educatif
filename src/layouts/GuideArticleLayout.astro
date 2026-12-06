@@ -9,6 +9,7 @@
 import '../styles/global.css';
 import '../styles/dark-mobile-surfaces-fix.css';
 import '../styles/guide-template.css';
+import '../styles/article-refonte.css';
 import BaseHead from '../components/BaseHead.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
@@ -37,6 +38,10 @@ import { isFrCulturaBannerSlug } from '../lib/culturaBannerPaths.mjs';
 import { categoryToSlug } from '../lib/categories';
 import { withBase } from '../lib/siteUrl';
 import type { GuideTemplate } from '../data/guideTemplates/types';
+import { isArticleRefonte } from '../lib/articleRefonte.mjs';
+import QuickPicks from '../components/article/QuickPicks.astro';
+import WarningBand from '../components/article/WarningBand.astro';
+import ArticleMascotTip from '../components/article/ArticleMascotTip.astro';
 
 interface Props {
 	guide: GuideTemplate;
@@ -97,6 +102,7 @@ const showCulturaBanners = isFr && isFrCulturaBannerSlug(articleSlug);
 /* Mêmes blocs que BlogPost (aucune régression) : prix du jour + partenaires (GscIntentCta),
    « À lire aussi » éditorial, liens de l'ancienne colonne, partage, suivre, notation, question, vues. */
 const articlePath = Astro.props.articlePath ?? `/${articleSlug}/`;
+const articleRefonte = isArticleRefonte({ slug: articleSlug, pathname: articlePath });
 const gscIntent = isFr ? gscIntentForSlug(articleSlug) : null;
 const noelHref = NOEL_PATHS.fr;
 const chooseRobotAges = isFr ? CHOOSE_ROBOT_SLUGS[articleSlug] : undefined;
@@ -166,9 +172,13 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 		)}
 	</head>
 
-	<body class="guide-tpl-body">
+	<body class:list={['guide-tpl-body', articleRefonte && 'article-refonte--on']}>
 		<Header />
-		<main class="guide-tpl" data-guide-template="v1" data-pagefind-ignore={preview ? 'all' : undefined}>
+		<main
+			class:list={['guide-tpl', articleRefonte && 'guide-tpl--refonte']}
+			data-guide-template={articleRefonte ? 'refonte-v1' : 'v1'}
+			data-pagefind-ignore={preview ? 'all' : undefined}
+		>
 			<div class="gt-wrap">
 				<nav class="gt-breadcrumb" aria-label={UI.crumbAria}>
 					<ol>
@@ -267,6 +277,12 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 					</div>
 				</section>
 
+				{articleRefonte && guide.pointsIntro && (
+					<ArticleMascotTip variant="idee" lang={lang}>
+						<p>{guide.pointsIntro}</p>
+					</ArticleMascotTip>
+				)}
+
 				<section class="gt-points" aria-labelledby="gt-points-title">
 					<h2 id="gt-points-title" class="gt-h2">{guide.pointsTitle}</h2>
 					{guide.pointsIntro && <p class="gt-section-intro">{guide.pointsIntro}</p>}
@@ -302,6 +318,10 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 					</div>
 				</section>
 
+				{articleRefonte && guide.quickPicks?.length ? (
+					<QuickPicks lang={lang} picks={guide.quickPicks} showMascot />
+				) : null}
+
 				{gscIntent && (
 					<section class="gt-compare" aria-labelledby="gt-compare-title">
 						<h2 id="gt-compare-title" class="gt-h2">Comparer les prix du jour et les boutiques</h2>
@@ -322,6 +342,8 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 					{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
 					{chooseRobotAges && <ChooseRobotBox ages={chooseRobotAges} />}
 				</div>
+
+				{articleRefonte && guide.warningBandHtml && <WarningBand html={guide.warningBandHtml} />}
 
 				<section class="gt-faq" aria-labelledby="gt-faq-title">
 					<h2 id="gt-faq-title" class="gt-h2">{guide.faqTitle}</h2>

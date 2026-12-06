@@ -120,6 +120,22 @@ export const guideRobotEnfant5Ans: GuideTemplate = {
 				"Les mêmes principes s'appliquent avec des séances encore plus courtes, autour de 5 à 10 minutes, et un adulte à côté. Code &amp; Go est souvent le plus simple pour commencer. Le guide <a href=\"/robot-enfant-4-ans/\">robot enfant 4 ans</a> détaille cette tranche d'âge.",
 		},
 	],
+	quickPicks: [
+		{
+			kind: 'best',
+			text: '<strong>Botley 2.0</strong> — défis et obstacles dès 5 ans, programmation sans écran à la télécommande.',
+		},
+		{
+			kind: 'budget',
+			text: '<strong>Code &amp; Go</strong> — souris et labyrinthe modulable, entrée douce dès 4 ans.',
+		},
+		{
+			kind: 'further',
+			text: 'Le <a href="/le-robot-tale-bot-de-chez-matatalab-un-outil-educatif-pour-enfants/">Tale-Bot Pro</a> pour des histoires scénarisées ; <a href="/quel-robot-acheter-enfant-6-ans-guide-achat/">guide 6 ans</a> quand l’enfant lit un peu.',
+		},
+	],
+	warningBandHtml:
+		'À 5 ans, visez la simplicité, la réussite rapide et un écran absent ou très encadré. Les prix bougent souvent, surtout avant Noël : ouvrez la fiche le jour de l’achat et vérifiez toujours l’âge indiqué par le fabricant.',
 	readAlsoTitle: 'À lire aussi',
 	// Décision du 29/11/2026 : Cultura, Eurekakids et Makerfire ne vendent pas ces modèles (liens vers une recherche ou une page d'accueil), liens retirés.
 	hidePartnerShopsInPriceBlocks: true,

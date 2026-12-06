@@ -1,5 +1,6 @@
 ---
 layout: ../../layouts/ItPost.astro
+articleTheme: refonte
 title: "Robot a 5 anni senza schermo: Botley, Bee-Bot o Code & Go"
 description: "Robot a 5 anni senza schermo: Botley 2.0, Bee-Bot e Code & Go. Prezzi Amazon.it del 9 novembre 2026, criteri e problemi frequenti."
 updated: "9 novembre 2026"

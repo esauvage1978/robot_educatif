@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import '../styles/article-refonte.css';
 import ArticleQuestionForm from '../components/ArticleQuestionForm.astro';
 import PageRatingWidget from '../components/PageRatingWidget.astro';
 import type { CollectionEntry } from 'astro:content';
@@ -25,6 +26,7 @@ import { withBase } from '../lib/siteUrl';
 import { withImageVersion } from '../lib/imageVersion';
 import { getIllustration } from '../lib/illustration';
 import { resolveArticleOgImage } from '../lib/articleOgImage.mjs';
+import { isArticleRefonte } from '../lib/articleRefonte.mjs';
 
 type Props = CollectionEntry<'domotique'>['data'] & {
 	articleSlug: string;
@@ -32,6 +34,7 @@ type Props = CollectionEntry<'domotique'>['data'] & {
 	minutes?: number;
 	/** Rubriques hub : ne pas afficher la vignette IA/générique au-dessus du texte. */
 	hubContentIllustration?: boolean;
+	articleTheme?: 'refonte';
 };
 
 const DOMOTIQUE_READ_ALSO = [
@@ -52,7 +55,9 @@ const {
 	faqSchema = [],
 	minutes,
 	hubContentIllustration = true,
+	articleTheme,
 } = Astro.props;
+const articleRefonte = isArticleRefonte({ slug: articleSlug, pathname: Astro.url.pathname, frontmatter: { articleTheme } });
 const _pp = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
 const _m = /^\/(en|uk|ca|de|it|es|nl)(\/|$)/.exec(_pp);
 const pageLang = (_m ? (_m[1] === 'uk' || _m[1] === 'ca' ? 'en' : _m[1]) : 'fr') as 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
@@ -193,7 +198,7 @@ const noelHref = NOEL_PATHS.fr;
 			}
 		</style>
 	</head>
-	<body class="guide-tpl-body">
+	<body class:list={['guide-tpl-body', articleRefonte && 'article-refonte--on']}>
 		<Header />
 		<DomotiqueSubNav currentCategory={subnavCategory} />
 		
@@ -203,7 +208,8 @@ const noelHref = NOEL_PATHS.fr;
 			description={description}
 			relatedLinks={guideRelated}
 			extraProseClass="article-content"
-			variant="domotique"
+			variant={articleRefonte ? 'domotique-refonte' : 'domotique'}
+			proseClass={articleRefonte ? 'guide-tpl--refonte' : undefined}
 		>
 			<Fragment slot="breadcrumb">
 				<div class="gt-breadcrumb">
@@ -231,7 +237,7 @@ const noelHref = NOEL_PATHS.fr;
 					</figure>
 				</Fragment>
 			)}
-			{reviewOffer && (
+			{reviewOffer && !articleRefonte && (
 				<Fragment slot="before">
 					<GuideOfferRail offer={reviewOffer} />
 				</Fragment>

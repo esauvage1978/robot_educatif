@@ -1,6 +1,9 @@
 /**
  * Régénère favicon.png, favicon.ico (même rendu 32×32 que le PNG) et apple-touch-icon.png
- * à partir de public/favicon.svg (après modification du SVG : npm run generate:favicon)
+ * à partir de public/favicon.svg (après modification du SVG : npm run generate:favicon).
+ *
+ * Les favicons officiels B0T (favicon-b0t.ico, favicon-b0t-32.png, …) sont livrés à part :
+ * ne pas les écraser ici ; BaseHead.astro pointe sur favicon-b0t.*.
  */
 import sharp from 'sharp';
 import pngToIco from 'png-to-ico';

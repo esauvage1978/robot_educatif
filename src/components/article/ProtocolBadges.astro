@@ -1,0 +1,19 @@
+---
+import { articleUi } from '../../data/articleRefonteI18n.mjs';
+
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	title?: string;
+	protocols: string[];
+}
+const { lang = 'fr', title, protocols } = Astro.props;
+const L = articleUi(lang);
+---
+<section class="re-art" aria-labelledby="re-protocols-title">
+	<h2 id="re-protocols-title" class="re-art__title">{title ?? L.protocols}</h2>
+	<div class="re-protocols" role="list">
+		{protocols.map((p) => (
+			<span class="re-protocols__tag" role="listitem">{p}</span>
+		))}
+	</div>
+</section>

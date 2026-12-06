@@ -52,6 +52,12 @@ const learnCompact = t.ages
 		).filter(Boolean)
 	: [];
 const productGuides = t.products?.guides || {};
+const UNIVERS_MASCOT: Record<string, 'shopping' | 'maker' | 'code' | 'smart-home'> = {
+	coral: 'shopping',
+	mint: 'maker',
+	violet: 'code',
+	maker: 'smart-home',
+};
 ---
 <section class="rh" aria-labelledby="rh-title">
 	<div class="rh__in">
@@ -59,7 +65,7 @@ const productGuides = t.products?.guides || {};
 			<p class="rh__kicker">{v2.heroKicker}</p>
 			<div class="rh__title-row">
 				<h1 id="rh-title">{h1}{h1Em && <> <em>{h1Em}</em></>}{h1After && <> {h1After}</>}</h1>
-				<Mascot variant="original" size="hero" alt={v2.mascotAlt} eager class="rh__mascot" />
+				<Mascot variant="accueil" size="hero" alt="" class="rh__mascot" />
 			</div>
 			<p class="rh__lead">{t.hero.lead}</p>
 			{quickToc.length > 0 && (
@@ -143,6 +149,9 @@ const productGuides = t.products?.guides || {};
 			{univers.items.map((u) => (
 				<li>
 					<a class={`ru__card ru__card--${u.theme}`} href={href(u.href)}>
+						{UNIVERS_MASCOT[u.theme] && (
+							<Mascot variant={UNIVERS_MASCOT[u.theme]} size="sm" alt="" class="ru__mascot" />
+						)}
 						<span class="ru__kicker">{u.kicker}</span>
 						<strong>{u.title}</strong>
 						<span>{u.text}</span>
@@ -601,6 +610,7 @@ const productGuides = t.products?.guides || {};
 	.ru { padding: var(--re-section-y) clamp(1rem, 4vw, 2rem); }
 	.ru__in { max-width: var(--re-wrap); margin: 0 auto; }
 	.ru__grid { list-style: none; margin: 1.25rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+	.ru__mascot { align-self: flex-end; margin: -0.25rem -0.15rem 0.15rem; }
 	.ru__card { display: flex; flex-direction: column; gap: 0.35rem; height: 100%; box-sizing: border-box; padding: 1.1rem 1.15rem; background: #fff; border: 1px solid var(--re-line); border-radius: var(--re-radius-lg); text-decoration: none; color: inherit; box-shadow: var(--re-shadow-sm); border-top: 4px solid var(--re-mint); transition: border-color 0.15s, box-shadow 0.15s; }
 	.ru__card--coral { border-top-color: var(--re-coral); }
 	.ru__card--mint { border-top-color: var(--re-mint); }

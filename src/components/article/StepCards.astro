@@ -1,0 +1,28 @@
+---
+import { articleUi } from '../../data/articleRefonteI18n.mjs';
+
+export interface StepItem {
+	title?: string;
+	text: string;
+}
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	title?: string;
+	steps: StepItem[];
+}
+const { lang = 'fr', title, steps } = Astro.props;
+const L = articleUi(lang);
+---
+<section class="re-art" aria-labelledby="re-steps-title">
+	<h2 id="re-steps-title" class="re-art__title">{title ?? L.steps}</h2>
+	<div class="re-steps">
+		{steps.map((s) => (
+			<div class="re-step">
+				<div>
+					{s.title && <strong>{s.title}</strong>}
+					<p set:html={s.text} />
+				</div>
+			</div>
+		))}
+	</div>
+</section>

@@ -2,6 +2,7 @@
 import HubEssentials from '../components/HubEssentials.astro';
 import '../styles/global.css';
 import '../styles/dark-mobile-surfaces-fix.css';
+import '../styles/article-refonte.css';
 import ArticleQuestionForm from '../components/ArticleQuestionForm.astro';
 import ShareButtons from '../components/ShareButtons.astro';
 import PageRatingWidget from '../components/PageRatingWidget.astro';
@@ -26,6 +27,7 @@ import ShareBarVisuel from '../components/ShareBarVisuel.astro';
 import GscIntentCta from '../components/GscIntentCta.astro';
 import { gscIntentForPath } from '../lib/gscIntentPages.mjs';
 import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
+import { isArticleRefonte } from '../lib/articleRefonte.mjs';
 const fm = Astro.props.frontmatter ?? Astro.props;
 const { title, description, updated, shareTitle, shareDescription, lang: htmlLang = 'en' } = fm;
 const pageLang = htmlLang === 'nl' ? 'nl' : 'en';
@@ -52,6 +54,7 @@ const isReviewLayout = Boolean(reviewPage?.review);
 const reviewOffer = reviewPage?.offer ?? null;
 const gscIntent = gscIntentForPath(Astro.url.pathname);
 const homeUrl = isNlPage ? '/nl/' : _n.startsWith('/uk/') ? '/uk/' : _n.startsWith('/ca/') ? '/ca/' : '/en/';
+const articleRefonte = isArticleRefonte({ slug: articleSlug, pathname: _n, frontmatter: fm });
 const noelHref =
 	NOEL_PATHS[
 		Astro.url.pathname.includes('/uk/')
@@ -284,7 +287,7 @@ const noelHref =
 		}
 		</style>
 	</head>
-	<body class="guide-tpl-body">
+	<body class:list={['guide-tpl-body', articleRefonte && 'article-refonte--on']}>
 		<Header />
 		<ArticleTemplateShell
 			lang={pageLang}
@@ -304,7 +307,7 @@ const noelHref =
 					)}
 				</Fragment>
 			)}
-			{reviewOffer && (
+			{reviewOffer && !articleRefonte && (
 				<Fragment slot="before">
 					<GuideOfferRail offer={reviewOffer} />
 				</Fragment>
