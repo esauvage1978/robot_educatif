@@ -28,3 +28,5 @@ pnpm-debug.log*
 
 # Installateur mBlock (binaire > limite GitHub 100 Mo — déploiement manuel / hébergement externe)
 public/capture/installer-mblock-5-sous-windows-10/*.exe
+scripts/massxf/__pycache__/
+scripts/massxf/assets/

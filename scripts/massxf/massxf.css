@@ -1,0 +1,139 @@
+/* ===== massxf : ajustements génériques (toutes pages transformées) ===== */
+/* titres de section h2.st hors carte */
+.catalog-pilot .gt-body__main > .rxm-h{margin:2.6rem 0 1rem}
+.catalog-pilot .gt-body__main > .rxm-h:first-child{margin-top:0}
+.catalog-pilot .gt-body__main > .rxm-h > .st{margin:0}
+/* cartes de prose : espacement */
+.catalog-pilot .guide-tpl .gt-body__main > .rxm-card + .rxm-card{margin-top:18px}
+.catalog-pilot .guide-tpl .gt-body__main > .rxm-card{margin-top:0}
+.catalog-pilot .guide-tpl .gt-body__main > .rxm-card > :first-child{margin-top:0}
+.catalog-pilot .guide-tpl .gt-body__main > .rxm-card > :last-child{margin-bottom:0}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose h3{font-family:"Baloo 2","Fredoka","Nunito",system-ui,sans-serif!important;color:#101c32;font-weight:800;line-height:1.2;max-width:760px}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose pre{max-width:760px;overflow-x:auto;border-radius:14px}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose table{max-width:100%}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose .tableau,.catalog-pilot .guide-tpl .gt-body__main .gt-prose > table{max-width:none;overflow-x:auto}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose img{max-width:100%;height:auto}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose blockquote{max-width:760px;border-left:4px solid #48e5cb;background:#f2fbf9;border-radius:0 14px 14px 0;margin:1.2rem 0;padding:12px 18px}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose blockquote p{margin:.3em 0}
+/* méta (catégories + Pinterest) sous le poster */
+.catalog-pilot .rxm-meta{margin:-8px 0 18px}
+.catalog-pilot .rxm-meta .gt-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0}
+.catalog-pilot .rxm-meta .gt-cats{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.catalog-pilot .rxm-meta .gt-cats a{display:inline-block;font:800 .78rem "Nunito",system-ui,sans-serif;background:#e1faf5;color:#087c73;border-radius:999px;padding:5px 12px;text-decoration:none;border:0}
+.catalog-pilot .rxm-meta .pinterest-share{transform:scale(.86);transform-origin:left center}
+/* image de tête quand l'intro n'est pas une simple prose */
+.catalog-pilot .rxm-hero-fig{margin:0 0 18px;border-radius:22px;overflow:hidden;box-shadow:0 8px 24px rgba(16,28,50,.09),0 2px 6px rgba(16,28,50,.05);background:#fff;position:relative}
+.catalog-pilot .rxm-hero-fig{display:flex;justify-content:center;background:linear-gradient(135deg,#e1faf5,#efe9ff)}
+.catalog-pilot .rxm-hero-fig img{display:block;width:auto;max-width:100%;height:auto;max-height:440px;object-fit:contain;border-radius:0!important;box-shadow:none!important;border:0!important}
+.rxm .rxm-cap{position:absolute;right:10px;bottom:8px;z-index:3;font:700 .72rem "Nunito",system-ui,sans-serif;color:#fff;background:rgba(16,28,50,.55);border-radius:999px;padding:3px 10px}
+/* intro = carte A10 sans titre */
+#rxm-intro{margin:0 0 4px}
+.rx .rxm-intro .ans-t{padding:26px 28px 24px}
+.rx .rxm-intro-txt > :first-child{margin-top:0}
+.rx .rxm-intro-txt > :last-child{margin-bottom:0}
+.rx .rxm-intro-txt p,.rx .rxm-intro-txt li{font:400 1.0625rem/1.7 "Nunito",system-ui,sans-serif;color:#2b3a52}
+.rx .rxm-intro-txt a{color:#087c73;font-weight:700}
+.rx .rxm-intro-txt blockquote{border-left:4px solid #48e5cb;background:#f2fbf9;border-radius:0 14px 14px 0;margin:.8rem 0;padding:10px 16px}
+.rx .rxm-intro .ans-i{min-height:300px}
+/* produits (A12) */
+.catalog-pilot .gt-body__main > .rxm-prods{margin:18px 0}
+.rx .rxm-prods .rxm-n1{grid-template-columns:minmax(0,600px)}
+.rx .rxm-prod .pname{font:800 1.35rem/1.15 var(--f-head);margin:4px 0 8px;color:var(--ink)}
+.rx .rxm-prod .rx-pick-img img{height:150px}
+.rx .rxm-prod .cmp-foot{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.rx .rxm-prod .cmp-foot .cta{margin-left:auto;text-decoration:none}
+.rx .rxm-prod .checks li{font-size:.88rem}
+@container (max-width:700px){.rx .rxm-prods .cmp{grid-template-columns:1fr}}
+.rx.rxm-prods{container-type:inline-size}
+/* C5 sans vignette */
+.rx .rxm-nocover{display:grid;place-items:center;background:linear-gradient(135deg,#e1faf5,#efe9ff);aspect-ratio:1200/630}
+.rx .rxm-nocover svg{width:56px;height:56px;opacity:.55}
+.rx .ac-cover{aspect-ratio:1200/630;overflow:hidden}
+.rx .ac-cover img{width:100%;height:100%;object-fit:cover}
+/* FAQ A17 */
+.catalog-pilot .gt-body__main > .rxm-faq{margin-top:2.6rem}
+.catalog-pilot .gt-body__main > .rxm-faq > .st{margin:0 0 1rem}
+/* pas de sommaire : une seule colonne */
+.catalog-pilot .atoc-demo.rxm-notoc{display:block!important}
+/* engage / readalso dans le corps */
+.catalog-pilot .gt-body__main > .gt-readalso.rx,.catalog-pilot .gt-body__main > .gt-engage.rx{margin-top:2.6rem}
+.catalog-pilot .gt-body__main > .gt-readalso.rx > .st{margin-top:0}
+.catalog-pilot .gt-body__main > .gt-engage.rx .rx-share > .st{margin-top:0}
+/* pubs partenaires conservées */
+.catalog-pilot .gt-body__main > .cultura-article-ads{margin:18px 0}
+/* bloc affiliation */
+.catalog-pilot .gt-body__main > .affiliate-disclosure{margin:18px 0}
+/* pages hors gabarit guide : largeurs G1 + blocs */
+.rxm-layout main,.rxm-accueil main{--container:1280px}
+@media (min-width:1920px){.rxm-layout main,.rxm-accueil main{--container:1520px}}
+.rxm .rxm-engage{margin:2rem 0}
+.catalog-pilot .gt-body__main > .rxm-faq > .rxm-h{margin:0 0 1rem}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose .rxm-prods{margin:1.2rem 0;max-width:none}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose .rxm-prod .pname{background:none!important;padding:0!important;display:block!important;font:800 1.3rem/1.15 "Baloo 2","Fredoka","Nunito",system-ui,sans-serif!important;margin:4px 0 8px!important;color:#101c32!important}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose .rxm-prod p,.catalog-pilot .guide-tpl .gt-body__main .gt-prose .rxm-prod li{font-size:.9rem;line-height:1.4}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose .rxm-prod ul.checks{margin:6px 0 4px;padding:0}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose .rxm-prod a.cta{color:#fff;font-weight:800;text-decoration:none}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose .rxm-prod a.cta.y{color:#101c32}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose .rxm-prod .rx-pick-img img{height:150px!important;width:auto!important;margin:6px auto!important;border:0!important;box-shadow:none!important;max-height:none}
+/* ---------- pages hors gabarit guide (hubs, catégories, partenaires, outils) ---------- */
+.rxm-layout{--container:1280px;--pad:clamp(16px,4vw,40px);--prose:760px}
+@media (min-width:1920px){.rxm-layout{--container:1520px}}
+.rxm-layout main{max-width:none!important;width:100%!important;padding-inline:0!important}
+.rxm-layout main > .page-layout{max-width:var(--container)!important;width:100%!important;margin:0 auto!important;padding:16px var(--pad) 0!important;box-sizing:border-box;gap:32px!important}
+@media (min-width:1280px){.rxm-layout main > .page-layout.page-layout--with-sidebar{display:grid!important;grid-template-columns:260px minmax(0,1fr)!important;align-items:start}.rxm-layout main > .page-layout.page-layout--with-sidebar > aside{order:-1;position:sticky;top:120px;width:auto!important;max-width:none!important}}
+.rxm-layout main > .page-layout > article{max-width:none!important;width:100%!important;min-width:0}
+.rxm-layout main > .page-layout .prose{max-width:none!important}
+.rxm-layout main .prose p,.rxm-layout main .prose li{font-family:"Nunito",system-ui,sans-serif}
+.rxm-layout main .prose > p,.rxm-layout main .prose section > p,.rxm-layout main .pp p{max-width:760px}
+.rxm-layout main .rxm-h{margin:2.4rem 0 1rem;max-width:none}
+.rxm-layout main .rxm-h > .st{margin:0}
+.rxm-layout main .ph-head.rxm-ph{margin:0 0 1.25rem}
+.rxm-layout main .ph-head.rxm-ph h1{border:0!important;background:none!important;padding:0!important;max-width:none!important}
+.rxm-layout main .ph-head.rxm-ph h1::before,.rxm-layout main .ph-head.rxm-ph h1::after{display:none!important}
+.rxm-layout main .ph-head.rxm-ph .sub{max-width:none!important;margin-bottom:0}
+.rxm-layout main .ph-head.rxm-ph .by a{color:#48e5cb}
+.rxm-layout main section.editorial-read-also,.rxm-layout main .gt-readalso.rx{margin-top:2.4rem}
+.rxm-layout main .gt-readalso.rx > .st{margin-top:0}
+.rxm-layout main img{max-width:100%;height:auto}
+.rxm-layout main .rxm-engage .vote,.rxm-layout main .rxm-engage #pr-widget{background:#fff8e6;border:1.5px solid #ffd35a;border-radius:20px;padding:16px 18px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+/* accueil : seuls le pied de page A22 et les largeurs sont appliqués */
+.rxm-accueil .rh__robotique-panel{max-width:100%;box-sizing:border-box}
+/* garde-fous anti-débordement (360 px) */
+.rxm-layout main ul.all-guides{grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr))!important}
+.rxm-layout main ul.all-guides > li{min-width:0}
+.rxm-layout main .prose img,.rxm-layout main .shpp-shell img{max-width:100%!important;height:auto}
+.rxm-layout main .shpp-section,.rxm-layout main .shpp-main{min-width:0;max-width:100%}
+@media (max-width:700px){.rxm-layout main .tableau:not(.empile),.rxm-layout main .shpp-section table:not(.empile){display:block;overflow-x:auto;max-width:100%}}
+/* guide v1 : sections */
+.catalog-pilot .gt-body__main > section.rxm-points,.catalog-pilot .gt-body__main > section.rxm-products,.catalog-pilot .gt-body__main > section.rxm-compare{margin-top:2.6rem;padding:0!important;background:none!important;border:0!important;box-shadow:none!important}
+.catalog-pilot .gt-body__main > section > .rxm-h:first-child{margin:0 0 1rem}
+.catalog-pilot .gt-body__main > section > .gt-section-intro,.catalog-pilot .gt-body__main > section > p{font:400 1.0625rem/1.7 "Nunito",system-ui,sans-serif;color:#2b3a52;max-width:760px}
+.rx .rxm-pts .gt-points__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.rx .rxm-pts .gt-point{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh-sm);padding:16px 18px}
+.rx .rxm-pts .gt-point__icon{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--mint-soft);color:var(--mint-strong)}
+.rx .rxm-pts .gt-point__icon svg{width:22px;height:22px}
+.rx .rxm-pts .gt-point__title{font:800 1.1rem/1.2 var(--f-head);color:var(--ink);margin:10px 0 6px}
+.rx .rxm-pts .gt-point__text{font-size:.95rem;line-height:1.55;color:var(--text);margin:0}
+.rx .rxm-pts .gt-points__list{margin-top:16px;display:grid;gap:10px}
+@media (max-width:700px){.rx .rxm-pts .gt-points__grid{grid-template-columns:1fr}}
+.rx .rxm-noimg{grid-template-columns:1fr!important}
+.catalog-pilot .gt-body__main .rxm-h3{font:800 1.35rem/1.15 "Baloo 2","Fredoka","Nunito",system-ui,sans-serif;color:#101c32;margin:24px 0 12px}
+.catalog-pilot .gt-body__main .rxm-tablecard{margin-top:18px}
+.rx .rxm-aff{margin:8px 0 0;text-align:right}
+/* A10 : bouton pleine largeur jaune (comme la page 4 ans) */
+.catalog-pilot #cat-answer .gt-answer__ctas{display:flex;flex-wrap:wrap;gap:.75rem;margin:1rem 0 0!important}
+.catalog-pilot #cat-answer .gt-answer__cta{width:100%;justify-content:center;background:#ffd35a!important;color:#101c32!important;border-color:#ffd35a!important;box-shadow:none}
+.catalog-pilot .gt-body__main > #cat-answer{margin-bottom:0}
+@media (max-width:700px){.rxm main table.tableau.empile td img{max-width:min(100%,140px)!important;height:auto!important}.rxm main table.tableau.empile td{min-width:0;overflow-wrap:anywhere}}
+/* A12 : points de vigilance (cons) repris tels quels */
+.rxm .rxm-cons{margin:.2rem 0 .6rem;padding:.55rem .75rem;border-radius:12px;background:#fff7ed;border:1px solid #fed7aa;font-size:.88rem}
+.rxm .rxm-cons-t{display:block;font-family:'Fredoka','Nunito',sans-serif;font-weight:600;color:#9a3412;margin-bottom:.2rem}
+.rxm .rxm-cons-l{margin:0;padding-left:1.1rem}
+.rxm .rxm-cons-l li{margin:.1rem 0}
+.rxm .cmp-foot .rxm-noprice{font-size:.8rem;color:#475569;font-style:italic}
+.rxm .rxm-ra-sub{margin:-.2rem 0 .8rem;font-weight:700;color:#334155}
+.rxm .rxm-cat{display:inline-flex;align-items:center;margin:0 .4rem .3rem 0;padding:.25rem .7rem;border-radius:999px;background:#eefbf8;border:1px solid #8ddbcf;font:600 .78rem 'Nunito',sans-serif;color:#0f5e55}
+.rxm .rxm-partners-l{font-weight:700}
+/* tableaux empilés (mobile) : l'en-tête masqué visuellement ne doit pas élargir la page */
+@media (width<=720px){.rxm .tableau.empile thead tr{display:block;width:1px;height:1px;overflow:hidden;position:absolute;clip:rect(0 0 0 0)}}
+@media (width<=720px){.rxm .tableau.empile td,.rxm .tableau.empile .td-val,.rxm .tableau.empile td strong{white-space:normal!important;overflow-wrap:anywhere!important;min-width:0}}
