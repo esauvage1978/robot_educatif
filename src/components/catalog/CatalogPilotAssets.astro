@@ -36,11 +36,17 @@ import { withBase } from '../../lib/siteUrl';
 			--container: 1520px;
 		}
 	}
+	.catalog-pilot main {
+		width: 100% !important;
+		max-width: none !important;
+		margin: 0 !important;
+		padding: 0 !important;
+	}
 	.catalog-pilot .site-header {
 		padding-inline: var(--pad);
 	}
 	.catalog-pilot .header-bar {
-		max-width: var(--container);
+		max-width: var(--container) !important;
 		width: 100%;
 	}
 	.catalog-pilot .christmas-banner-inner {
@@ -53,10 +59,17 @@ import { withBase } from '../../lib/siteUrl';
 		padding-top: 16px;
 	}
 	.catalog-pilot .guide-tpl .gt-wrap {
-		width: 100% !important;
+		width: min(100%, var(--container)) !important;
 		max-width: var(--container) !important;
 		margin-inline: auto;
 		padding-inline: var(--pad);
+		box-sizing: border-box;
+	}
+	.catalog-pilot .ph-head,
+	.catalog-pilot .atoc-box,
+	.catalog-pilot .catalog-engage {
+		width: 100%;
+		max-width: 100%;
 		box-sizing: border-box;
 	}
 	.catalog-pilot .gt-breadcrumb ol {
@@ -187,6 +200,18 @@ import { withBase } from '../../lib/siteUrl';
 	.catalog-pilot .article-content img,
 	.catalog-pilot .blk-gallery__item img {
 		cursor: zoom-in;
+	}
+	.catalog-pilot h1,
+	.catalog-pilot h2,
+	.catalog-pilot h3,
+	.catalog-pilot h4,
+	.catalog-pilot .st,
+	.catalog-pilot .pname,
+	.catalog-pilot .cmp-c .pname,
+	.catalog-pilot .editorial-read-also h2,
+	.catalog-pilot .gt-h2,
+	.catalog-pilot .gt-readalso__title {
+		font-family: var(--f-head), 'Baloo 2', 'Nunito', system-ui, sans-serif !important;
 	}
 	.catalog-pilot .chip {
 		display: inline-flex;

@@ -50,6 +50,25 @@
 	}
 	markZoomable();
 
+	document.querySelectorAll('[data-copy-link]').forEach((btn) => {
+		btn.addEventListener('click', async () => {
+			const url = btn.getAttribute('data-copy-link') || '';
+			if (!url) return;
+			try {
+				await navigator.clipboard.writeText(url);
+				btn.classList.add('copied');
+				const prev = btn.textContent;
+				btn.textContent = btn.getAttribute('data-copied') || 'Copié';
+				setTimeout(() => {
+					btn.classList.remove('copied');
+					btn.textContent = prev;
+				}, 2000);
+			} catch (_e) {
+				/* ignore */
+			}
+		});
+	});
+
 	if (window.RELightbox && window.RELightbox.enhance) {
 		window.RELightbox.enhance();
 		const mo = new MutationObserver(() => {

@@ -43,6 +43,7 @@ import { isArticleRefonte, isCatalogPilot } from '../lib/articleRefonte.mjs';
 import CatalogPilotAssets from '../components/catalog/CatalogPilotAssets.astro';
 import ArticlePosterGuide from '../components/catalog/ArticlePosterGuide.astro';
 import CatalogBodyWrap from '../components/catalog/CatalogBodyWrap.astro';
+import CatalogProductCompare from '../components/catalog/CatalogProductCompare.astro';
 import ReSectionTitle from '../components/catalog/ReSectionTitle.astro';
 import QuickPicks from '../components/article/QuickPicks.astro';
 import WarningBand from '../components/article/WarningBand.astro';
@@ -412,13 +413,22 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 						{guide.products.some((p) => p.asin) && <AffiliateDisclosure variant="compact" locale={lang} />}
 						<div id="modeles">
 						{catalogPilot && <ReSectionTitle variant="v" icon="ti-robot" title={guide.productsTitle} />}
-						<ProductCompare
-							lang={lang}
-							market={market}
-							products={guide.products}
-							title={catalogPilot ? undefined : guide.productsTitle}
-							intro={guide.productsIntro}
-						/>
+						{catalogPilot ? (
+							<CatalogProductCompare
+								lang={lang}
+								market={market}
+								products={guide.products}
+								intro={guide.productsIntro}
+							/>
+						) : (
+							<ProductCompare
+								lang={lang}
+								market={market}
+								products={guide.products}
+								title={guide.productsTitle}
+								intro={guide.productsIntro}
+							/>
+						)}
 						</div>
 					</>
 				) : (
@@ -518,16 +528,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 					)}
 				</section>
 
-				{catalogPilot ? (
-					<CatalogEngage
-						lang={lang}
-						articlePath={withBase(articlePath)}
-						title={title}
-						description={description}
-						shareTitle={shareTitle}
-						shareDescription={shareDescription}
-					/>
-				) : (
+				{!catalogPilot && (
 					<section class="gt-engage" aria-label={UI.engage}>
 						<div class="gt-engage__row">
 							<ShareBarVisuel
@@ -543,6 +544,16 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 					</section>
 				)}
 					</CatalogBodyWrap>
+				{catalogPilot && (
+					<CatalogEngage
+						lang={lang}
+						articlePath={withBase(articlePath)}
+						title={title}
+						description={description}
+						shareTitle={shareTitle}
+						shareDescription={shareDescription}
+					/>
+				)}
 				</div>
 			</div>
 		</main>

@@ -46,11 +46,11 @@ const rel = o.sponsored ? 'sponsored nofollow noopener' : 'noopener';
 		</div>
 	</article>
 ) : (
-	<article class="prod-card catalog-prod-offer">
+	<article class:list={['prod-card', 'catalog-prod-offer', 'prod-card--conclusion']}>
 		<div class="prod-top">
 			<div class="pi">
 				<a href={o.amazonHref} target="_blank" rel={rel} data-go="amazon">
-					<img src={o.imageSrc} alt={o.imageAlt} width="220" height="220" loading="lazy" decoding="async" />
+					<img src={o.imageSrc} alt={o.imageAlt} loading="lazy" decoding="async" />
 				</a>
 			</div>
 			<div>

@@ -45,6 +45,7 @@ async function capture(page, width, tag) {
 const browser = await chromium.launch();
 const page = await browser.newPage();
 await capture(page, 1440, '1440');
+await capture(page, 1920, '1920');
 await page.close();
 const ctx = await browser.newContext({ ...devices['iPhone 13'] });
 const pageM = await ctx.newPage();

@@ -1,6 +1,6 @@
 ---
-import ShareBarVisuel from '../ShareBarVisuel.astro';
-import FollowBlock from '../FollowBlock.astro';
+import CatalogFollowBlock from './CatalogFollowBlock.astro';
+import CatalogShareBar from './CatalogShareBar.astro';
 import GuidePageRating from '../guide-template/GuidePageRating.astro';
 import PageRatingWidget from '../PageRatingWidget.astro';
 import ArticleQuestionForm from '../ArticleQuestionForm.astro';
@@ -18,18 +18,16 @@ const isFr = lang === 'fr';
 ---
 
 <section class="catalog-engage" aria-label="Partager, suivre, noter et poser une question">
-	<aside class="catalog-follow">
-		<FollowBlock lang={lang} />
-	</aside>
+	<CatalogFollowBlock lang={lang} />
 
-	<ShareBarVisuel
+	<CatalogShareBar
 		url={articlePath}
 		title={shareTitle ?? title}
 		description={shareDescription ?? description ?? ''}
 		lang={lang}
 	/>
 
-	<div class="catalog-vote-wrap">
+	<div class="catalog-vote-wrap vote" data-vote>
 		{isFr ? <GuidePageRating /> : <PageRatingWidget lang={lang} />}
 	</div>
 

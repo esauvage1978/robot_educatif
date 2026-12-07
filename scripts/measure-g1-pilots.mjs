@@ -37,6 +37,7 @@ for (const vp of viewports) {
 				phBanner: px(document.querySelector('.ph-head, .ph2-stack')),
 				atocDemo: px(document.querySelector('.atoc-demo')),
 				atocContent: px(document.querySelector('.atoc-content')),
+				catalogEngage: px(document.querySelector('.catalog-engage')),
 			};
 		});
 		results.push({ viewport: vp, page: p.name, ...m });
