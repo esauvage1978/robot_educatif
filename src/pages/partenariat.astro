@@ -13,6 +13,8 @@ const mailtoHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
 	'Partenariat marque — robot éducatif (test / collaboration)'
 )}`;
 const mailtoSchools = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('Partenariat — structure éducative')}`;
+const siteOrigin = 'https://robot-educatif.info';
+const pageUrl = new URL(withBase('/partenariat/'), siteOrigin).href;
 ---
 
 <!doctype html>
@@ -28,8 +30,8 @@ const mailtoSchools = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('Par
 			name: 'Partenariat robot éducatif : tests, avis et collaboration',
 			description:
 				'Collaboration avec les marques de robotique éducative : essais produits, contenus SEO, comparatifs et guides pédagogiques sur ROBOT éducatif.',
-			url: new URL('/partenariat/', Astro.site).href,
-			isPartOf: { '@type': 'WebSite', name: 'ROBOT éducatif', url: Astro.site?.href ?? undefined },
+			url: pageUrl,
+			isPartOf: { '@type': 'WebSite', name: 'ROBOT éducatif', url: siteOrigin },
 			about: {
 				'@type': 'Thing',
 				name: 'Robotique éducative et partenariats média',
