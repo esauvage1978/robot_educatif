@@ -20,6 +20,25 @@ Le site couvre deux **piliers éditoriaux** :
 
 La refonte est **progressive** : thème global (header, footer, accueil, tokens) puis **opt-in** par article via `articleTheme: refonte` et/ou la liste dans `src/lib/articleRefonte.mjs`.
 
+### 1.1bis Identité marquée, sans infographie sur mesure
+
+**Principe (validé 07/12/2026)** : l’identité doit être **forte et reconnaissable**, mais **pas** une composition unique par URL (poster Homey, grille calée sur un seul guide, etc.). Tout nouvel article doit composer des **briques génériques** — classes CSS dans `src/styles/re-ui.css` + composants `src/components/article/` — déjà utilisées par les pilotes Homey et guide 5 ans.
+
+| Élément | Fichier / classe | Quand l’utiliser |
+|---------|------------------|------------------|
+| Bandes héros encre | `.re-hero-bands` ou `HeroBands.astro` | En-tête refonte (domotique via `ArticleTemplateShell`, guide FR via `GuideArticleLayout`) |
+| Kicker mono | `.re-kicker` / `.re-art__kicker` | Sous-titre de section, nom produit dans une fiche |
+| Titre H2 souligné | `.re-h2-mark` (optionnel ; sinon style auto sur `.gt-prose h2` en refonte) | Titres de section dans le corps |
+| Pastille prix jaune | `.re-price-pill` ou `PricePill.astro` | Montant Amazon / partenaire + relevé, au-dessus du CTA affilié |
+| Produit détouré | `.re-product-cutout` ou `ProductCutout.astro` | Images `public/images/products/cutouts/*.webp`, fond transparent, ombre portée — pas de pavé blanc |
+| Encadré coloré | `.re-panel` + `--mint` \| `--coral` \| `--yellow` \| `--brief` ou `RePanel.astro` | « En 30 s », alertes, notices |
+| Mascotte | `Mascot.astro` / `ArticleMascotTip.astro` | Une mascotte par bloc, variant documenté §4 |
+| Tuiles / étapes | `StepCards.astro`, `.re-steps--cards`, `CheckpointGrid.astro` | Procédures et listes à puces visuelles — **mêmes composants** sur toutes les langues |
+
+**Cutouts produits** : placer les WebP transparents dans `public/images/products/cutouts/` et référencer le chemin dans le template guide ou `ProductCutout` / classe sur le conteneur image.
+
+**À ne pas faire** : CSS scoped « uniquement pour le slug X », maquettes Figma recodées page par page, texte interne (`refonte`, `RRI-17`, nom de branche) dans le HTML servi.
+
 ### 1.2 Références pilotes (à reproduire avant généralisation)
 
 Comparer le rendu local (`npm run dev`) ou `dist/` aux URLs de production après build.
@@ -201,7 +220,20 @@ flowchart TD
 
 **Règle pratique :** ne pas migrer un guide d’âge FR vers de simples composants MDX sans passer par `GuideArticleLayout` + entrée dans `guideTemplates/` — c’est le modèle validé pour le **5 ans**.
 
-### 3.3 Composants `src/components/article/`
+### 3.3 Primitives CSS (`src/styles/re-ui.css`)
+
+Importées via `article-refonte.css`. Utilisables en MDX (classes sur un `div`) ou implicites dans les composants ci-dessous.
+
+| Classe | Rôle | Exemple |
+|--------|------|---------|
+| `.re-hero-bands` | Héros fond encre + dégradé | `<header class="gt-hero gt-hero--refonte re-hero-bands">` |
+| `.re-price-pill` | Pastille jaune prix + relevé | `<p class="re-price-pill"><strong>129 €</strong> sur Amazon.fr</p>` |
+| `.re-product-cutout` | Conteneur image détourée | `<div class="gp-card__media re-product-cutout"><img … /></div>` |
+| `.re-panel` / `--mint` / `--coral` / `--yellow` / `--brief` | Encadrés | `<div class="re-panel re-panel--mint">…</div>` |
+| `.re-kicker` | Label mono (voir aussi `global.css`) | `<p class="re-art__kicker re-kicker">Zigbee</p>` |
+| `.re-h2-mark` | Soulignement menthe sur H2 | `<h2 class="re-h2-mark">Installation</h2>` |
+
+### 3.4 Composants `src/components/article/`
 
 Tous consomment `articleUi(lang)` depuis `articleRefonteI18n.mjs` pour les titres de section (sauf contenu éditorial passé en props). Langues supportées : `fr | en | de | it | es | nl`.
 
@@ -221,14 +253,18 @@ Tous consomment `articleUi(lang)` depuis `articleRefonteI18n.mjs` pour les titre
 | **QuickPicks** | `lang?`, `title?`, `picks[{kind, text}]` | — | `kind`: `best` \| `budget` \| `further` |
 | **WarningBand** | `html` | — | Réutilise le HTML d’une bande d’avertissement **existante** sans réécrire le texte |
 | **ArticleMascotTip** | `variant?`, `lang?`, `label?`, `size?` | **default** | Astuce + mascotte si fichier présent |
+| **PricePill** | `class?` | **default** (HTML prix) | Wrapper pastille jaune affiliée |
+| **ProductCutout** | `src`, `alt`, `width?`, `height?` | — | Image cutout seule |
+| **RePanel** | `variant?`, `class?` | **default** | Encadré générique |
+| **HeroBands** | `class?` | **default** | Wrapper héros (rare : préférer classes sur `gt-hero`) |
 
 Importer les composants dans le MDX comme dans le pilote Homey FR.
 
-### 3.4 `Mascot.astro` (hors dossier `article/`)
+### 3.5 `Mascot.astro` (hors dossier `article/`)
 
 Voir section 4.
 
-### 3.5 Header / Footer
+### 3.6 Header / Footer
 
 - **`src/components/Header.astro`** — navigation, recherche, drapeaux i18n (`findPair`), outils (quiz, configurateur domotique), bannière Noël si active ; styles site-header fond `--re-ink`.
 - **`src/components/Footer.astro`** — liens légaux, partenaires localisés, trackers affiliés (`AffiliateClickTracker`), consentement cookies ; **ne pas retirer** les commentaires HTML de repère (ex. `<!-- francophone-limitrophe-hubs -->`).
@@ -400,6 +436,7 @@ Commits = code source, contenu éditorial ciblé, éventuellement nouvelles entr
 | Template guide 5 ans | `src/data/guideTemplates/quel-robot-enfant-5-ans.ts` |
 | Registre guides | `src/data/guideTemplates/index.ts` |
 | Styles article refonte | `src/styles/article-refonte.css` |
+| Primitives d’identité réutilisables | `src/styles/re-ui.css` |
 | Audit parité | `scripts/audit-refonte-parite.mjs`, `scripts/extract-refonte-ref.mjs` |
 | Schéma frontmatter | `src/content.config.ts` (`articleTheme: z.enum(['refonte'])`) |
 | Rapport lots 1–2 | `RRI17_RAPPORT.md` (racine, interne) |
@@ -419,4 +456,4 @@ Commits = code source, contenu éditorial ciblé, éventuellement nouvelles entr
 
 ---
 
-*Dernière mise à jour document : 6 décembre 2026 — aligné sur le dépôt `robot_educatif` (passe 3 pilotes Homey + guide 5 ans).*
+*Dernière mise à jour document : 7 décembre 2026 — correctif 10b : primitives `re-ui.css`, pas d'infographie sur mesure par page ; pilotes Homey + guide 5 ans.*

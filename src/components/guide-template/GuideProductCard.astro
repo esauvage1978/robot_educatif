@@ -10,6 +10,7 @@
  */
 import type { GuideProduct } from '../../data/guideTemplates/types';
 import GuideIcon from './GuideIcon.astro';
+import PricePill from '../article/PricePill.astro';
 import { withBase } from '../../lib/siteUrl';
 import { amazonOffer } from '../../lib/amazonPriceStore.mjs';
 import { fmtMarketPrice, MARKET_CONFIG } from '../../lib/amazonMarket.mjs';
@@ -66,7 +67,7 @@ const partnerDates = [...new Set(pricedPartners.map((p) => p.date).filter(Boolea
 ---
 
 <article class="gp-card" id={product.id} aria-labelledby={`${product.id}-title`}>
-	<div class="gp-card__media">
+	<div class="gp-card__media re-product-cutout">
 		<img
 			src={withBase(product.image)}
 			alt={product.imageAlt}
@@ -96,10 +97,10 @@ const partnerDates = [...new Set(pricedPartners.map((p) => p.date).filter(Boolea
 	</div>
 	<div class="gp-card__cta">
 		{offer && (
-			<p class="gp-card__amazon-price">
+			<PricePill class="gp-card__amazon-price">
 				<strong>{offer.label}</strong> {L.on} {amazonLabel}
 				{amazonDate && <span class="gp-card__date">{L.releve} {amazonDate}</span>}
-			</p>
+			</PricePill>
 		)}
 		{href && (
 			<a class="gp-btn gp-btn--primary" href={href} target="_blank" rel="sponsored nofollow noopener">
@@ -110,10 +111,10 @@ const partnerDates = [...new Set(pricedPartners.map((p) => p.date).filter(Boolea
 		{product.shop && (
 			<>
 				{product.shop.price && (
-					<p class="gp-card__amazon-price">
+					<PricePill class="gp-card__amazon-price">
 						<strong>{product.shop.price}</strong> {L.on} {product.shop.label}
 						{product.shop.date && <span class="gp-card__date">{L.shopPrice} {product.shop.date}</span>}
-					</p>
+					</PricePill>
 				)}
 				<a class:list={['gp-btn', href ? 'gp-btn--ghost' : 'gp-btn--primary']} href={product.shop.url} target="_blank" rel="nofollow noopener">
 					{L.seeShop} {product.shop.label} <GuideIcon name="arrow" size={18} />

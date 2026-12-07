@@ -1,4 +1,5 @@
 /* Composants d'article RRI-17 (pilotes opt-in) — tokens --re-* */
+@import './re-ui.css';
 .guide-tpl--refonte,
 .article-refonte--on .gt-prose,
 .article-refonte--on .gt-wrap {
@@ -25,7 +26,8 @@
 	letter-spacing: -0.02em;
 }
 
-.re-art__kicker {
+.re-art__kicker,
+.re-art .re-kicker {
 	font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
 	font-size: 0.72rem;
 	font-weight: 700;
@@ -39,6 +41,12 @@
 .re-quick-answer {
 	display: grid;
 	gap: 0.85rem;
+}
+.re-quick-answer.re-panel--mint {
+	padding: 1.15rem 1.25rem;
+	border-radius: var(--art-radius-sm);
+}
+.re-quick-answer:not(.re-quick-answer--split):not(.re-panel--mint) {
 	padding: 1.15rem 1.25rem;
 	background: var(--art-mint-bg);
 	border-left: 5px solid var(--re-mint, #48e5cb);
@@ -612,20 +620,13 @@
 	line-height: 1.65;
 }
 
-/* —— Guide poster (pilote très visuel) —— */
+/* —— Héros guide (compose .re-hero-bands + gabarit guide) —— */
+.guide-tpl--refonte .gt-hero--refonte.re-hero-bands,
 .guide-tpl--refonte .gt-hero--refonte {
 	display: block;
 	margin: 0 -0.5rem 1.75rem;
-	padding: clamp(1.75rem, 4vw, 2.75rem) clamp(1.25rem, 4vw, 2rem) 1.5rem;
-	border-radius: 0 0 24px 24px;
-	background: linear-gradient(135deg, #101c32 0%, #1a2f52 55%, #101c32 100%);
-	color: #fff;
-	position: relative;
-	overflow: hidden;
 }
 .guide-tpl--refonte .gt-hero--refonte .gt-title {
-	color: #fff !important;
-	text-align: center;
 	font-size: clamp(1.75rem, 4vw, 2.65rem);
 	max-width: 22ch;
 	margin-inline: auto;
@@ -644,20 +645,8 @@
 	max-width: 36rem;
 	line-height: 1.45;
 }
-.guide-tpl--refonte .gt-hero--refonte .gt-hero__text {
-	text-align: center;
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-}
 .guide-tpl--refonte .gt-hero--refonte .gt-author {
-	justify-content: center;
 	color: #d8e4ed;
-}
-.guide-tpl--refonte .gt-hero--refonte .gt-author__name a,
-.guide-tpl--refonte .gt-hero--refonte .gt-author__role,
-.guide-tpl--refonte .gt-hero--refonte .gt-author__meta {
-	color: #c3d0df;
 }
 .guide-tpl--refonte .gt-hero__deco {
 	position: absolute;
@@ -804,7 +793,7 @@
 	border-radius: 999px;
 	margin-bottom: 0.35rem;
 }
-.guide-tpl--refonte .gp-card__amazon-price {
+.guide-tpl--refonte .gp-card__amazon-price:not(.re-price-pill) {
 	background: #fff6d6;
 	border: 1px solid #ffd35a;
 	border-radius: 14px;
@@ -817,25 +806,16 @@
 .guide-tpl--refonte .gp-card:last-child {
 	border-color: #6b4fd4;
 }
+.guide-tpl--refonte .gp-card__media.re-product-cutout,
 .guide-tpl--refonte .gp-card__media {
 	max-width: none;
 	aspect-ratio: auto;
 	min-height: 220px;
-	padding: 0.75rem 1rem 0.25rem;
-	background: transparent;
-	border: none;
-	display: flex;
-	align-items: flex-end;
-	justify-content: center;
 }
 .guide-tpl--refonte .gp-card__media img {
 	max-height: 250px;
 	width: auto;
-	max-width: 100%;
 	margin: 0 auto;
-	object-fit: contain;
-	background: transparent;
-	filter: drop-shadow(0 10px 22px rgba(16, 28, 50, 0.14));
 }
 .guide-tpl--refonte .gp-card__body {
 	padding: 1rem 1.15rem 1.25rem;
@@ -843,11 +823,11 @@
 .guide-tpl--refonte .gp-card__cta {
 	padding: 0 1.15rem 1.25rem;
 }
-.guide-tpl--refonte .gp-card__amazon-price strong {
+.guide-tpl--refonte .gp-card__amazon-price:not(.re-price-pill) strong {
 	font-size: 1.85rem;
 	color: var(--art-ink);
 }
-.guide-tpl--refonte .gp-card__amazon-price {
+.guide-tpl--refonte .gp-card__amazon-price:not(.re-price-pill) {
 	box-shadow: 0 6px 18px rgba(255, 211, 90, 0.35);
 }
 .guide-tpl--refonte .gp-btn--primary {
@@ -904,17 +884,12 @@
 	}
 }
 
+.article-refonte--on .article-header--refonte.re-hero-bands,
 .article-refonte--on .article-header--refonte,
 .guide-tpl--refonte + .article-header--refonte {
-	background: var(--art-ink);
-	color: #fff;
-	padding: clamp(1.5rem, 3vw, 2.5rem) clamp(1rem, 4vw, 2rem);
-	border-radius: 0 0 22px 22px;
 	margin-bottom: 1.5rem;
 }
-.article-refonte--on .domo-refonte-hero .article-header h1 {
-	color: #fff;
-	text-align: center;
+.article-refonte--on .re-hero-bands .article-header h1 {
 	font-size: clamp(1.65rem, 3.5vw, 2.5rem);
 }
 .re-tested__card {
@@ -1101,9 +1076,12 @@
 	object-fit: cover;
 	max-height: 260px;
 }
-.article-refonte--on .gt-prose :where(h2) {
-	display: inline-block;
+.article-refonte--on .gt-prose :where(h2),
+.article-refonte--on .gt-prose :where(h2).re-h2-mark {
 	font-family: var(--font-heading, 'Space Grotesk', system-ui, sans-serif);
+}
+.article-refonte--on .gt-prose :where(h2):not(.re-h2-mark) {
+	display: inline-block;
 	background: linear-gradient(180deg, transparent 58%, #e1faf5 58%);
 	padding: 0 0.2rem;
 	border-radius: 2px;
@@ -1153,8 +1131,8 @@
 	}
 }
 @media (max-width: 560px) {
+	.guide-tpl--refonte .gt-hero--refonte.re-hero-bands,
 	.guide-tpl--refonte .gt-hero--refonte {
 		margin-inline: 0;
-		border-radius: 0 0 18px 18px;
 	}
 }

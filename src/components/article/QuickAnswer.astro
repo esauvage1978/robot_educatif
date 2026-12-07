@@ -17,7 +17,7 @@ const img = imageSrc ? (imageSrc.startsWith('http') ? imageSrc : withBase(imageS
 const heading = title ?? L.quickAnswer;
 ---
 <section
-	class:list={['re-art', 're-quick-answer', split && 're-quick-answer--split']}
+	class:list={['re-art', 're-quick-answer', !split && 're-panel', !split && 're-panel--mint', split && 're-quick-answer--split']}
 	aria-labelledby={Astro.props['aria-labelledby'] ?? 're-quick-answer-title'}
 >
 	{split ? (

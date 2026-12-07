@@ -1,0 +1,10 @@
+---
+/** Bandeau héros fond encre + dégradé (domotique, guides). */
+interface Props {
+	class?: string;
+}
+const { class: className } = Astro.props;
+---
+<header class:list={['re-hero-bands', className]}>
+	<slot />
+</header>

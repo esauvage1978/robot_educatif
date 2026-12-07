@@ -93,7 +93,7 @@ const heroMedia = hasMedia && !refonteShell;
 			)
 		)}
 
-		<header class:list={['gt-hero', !heroMedia && 'gt-hero--text', refonteShell && 'gt-hero--refonte']}>
+		<header class:list={['gt-hero', !heroMedia && 'gt-hero--text', refonteShell && 'gt-hero--refonte', refonteShell && 're-hero-bands']}>
 			<div class="gt-hero__text">
 				<slot name="kicker" />
 				<h1 class="gt-title">{title}</h1>

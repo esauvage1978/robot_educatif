@@ -21,11 +21,11 @@ const image = offer.image?.startsWith('/') ? withBase(offer.image) : offer.image
 <section class="re-art re-tested" aria-labelledby="re-tested-title">
 	<h2 id="re-tested-title" class="re-art__title re-tested__heading">{L.testedProduct}</h2>
 	<div class="re-tested__card">
-		<div class="re-tested__media">
+		<div class="re-tested__media re-product-cutout">
 			<img src={image} alt={offer.name} width="220" height="165" loading="lazy" decoding="async" />
 		</div>
 		<div class="re-tested__body">
-		<p class="re-art__kicker">{offer.name}</p>
+		<p class="re-art__kicker re-kicker">{offer.name}</p>
 		{subtitle && <p>{subtitle}</p>}
 		<div class="re-tested__badges">
 			{offer.trust?.map((line) => (

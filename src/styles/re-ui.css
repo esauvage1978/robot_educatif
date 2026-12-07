@@ -1,0 +1,133 @@
+/* RRI-17 — primitives d'identité réutilisables (articles, guides, domotique) */
+
+.re-hero-bands {
+	background: linear-gradient(135deg, #101c32 0%, #1a2f52 55%, #101c32 100%);
+	color: #fff;
+	position: relative;
+	overflow: hidden;
+	border-radius: 0 0 24px 24px;
+	padding: clamp(1.5rem, 3vw, 2.75rem) clamp(1rem, 4vw, 2rem) 1.35rem;
+}
+
+.re-hero-bands :where(h1, .gt-title) {
+	color: #fff;
+	text-align: center;
+}
+
+.re-hero-bands :where(.gt-author, .gt-author__name a, .gt-author__role, .gt-author__meta, .article-byline, time) {
+	color: #c3d0df;
+}
+
+.re-hero-bands .gt-hero__text {
+	text-align: center;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.re-hero-bands .gt-author {
+	justify-content: center;
+}
+
+.re-price-pill {
+	display: block;
+	margin: 0 0 0.15rem;
+	background: #fff6d6;
+	border: 1px solid var(--re-yellow, #ffd35a);
+	border-radius: 14px;
+	padding: 0.65rem 0.85rem;
+	text-align: center;
+	line-height: 1.35;
+	font-size: 0.95rem;
+	color: var(--re-ink, #101c32);
+	box-shadow: 0 6px 18px rgba(255, 211, 90, 0.35);
+}
+
+.re-price-pill strong {
+	font-size: 1.85rem;
+	color: var(--re-ink, #101c32);
+	margin-right: 0.15rem;
+}
+
+.re-price-pill .gp-card__date,
+.re-price-pill__date {
+	display: block;
+	font-size: 0.82rem;
+	color: var(--re-muted, #53647a);
+	margin-top: 0.2rem;
+}
+
+.re-product-cutout {
+	background: transparent !important;
+	border: none !important;
+	display: flex;
+	align-items: flex-end;
+	justify-content: center;
+	padding: 0.5rem 1rem 0.25rem;
+}
+
+.re-product-cutout img,
+img.re-product-cutout {
+	display: block;
+	max-width: 100%;
+	height: auto;
+	object-fit: contain;
+	background: transparent;
+	filter: drop-shadow(0 10px 22px rgba(16, 28, 50, 0.14));
+}
+
+.re-panel {
+	border-radius: var(--re-radius-md, 16px);
+	padding: 1rem 1.15rem;
+	border: 1px solid var(--re-line, #dfe6ed);
+	background: var(--re-surface, #fff);
+	color: var(--re-ink, #101c32);
+	min-width: 0;
+}
+
+.re-panel--mint {
+	background: var(--re-mint-soft, #e1faf5);
+	border-left: 5px solid var(--re-mint, #48e5cb);
+}
+
+.re-panel--coral {
+	background: #fff0ee;
+	border-left: 5px solid var(--re-coral, #ff7868);
+}
+
+.re-panel--yellow {
+	background: #fff8e6;
+	border-left: 5px solid var(--re-yellow, #ffd35a);
+}
+
+.re-panel--brief {
+	background: #fff;
+	border: 1px solid var(--re-line, #dfe6ed);
+	border-left: 5px solid var(--re-mint, #48e5cb);
+	box-shadow: 0 6px 22px rgba(16, 28, 50, 0.06);
+}
+
+.re-kicker--section {
+	display: inline-block;
+	font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+	font-size: 0.72rem;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.12em;
+	color: var(--re-mint-strong, #087c73);
+	margin: 0 0 0.35rem;
+}
+
+.re-h2-mark {
+	display: inline-block;
+	font-family: var(--font-heading, 'Space Grotesk', system-ui, sans-serif);
+	background: linear-gradient(180deg, transparent 58%, #e1faf5 58%);
+	padding: 0 0.15rem;
+	border-radius: 2px;
+}
+
+@media (max-width: 560px) {
+	.re-hero-bands {
+		border-radius: 0 0 18px 18px;
+	}
+}
