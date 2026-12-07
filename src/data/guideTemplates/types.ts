@@ -92,7 +92,7 @@ export interface GuideTemplate {
 	/** Retire les liens Cultura / partenaire des encarts prix du jour quand ces boutiques ne vendent pas les modèles de l'article. */
 	hidePartnerShopsInPriceBlocks?: boolean;
 	/** Passe 3 RRI-17 — choix rapide (3 puces, texte de l'article). */
-	quickPicks?: { kind: 'best' | 'budget' | 'further'; text: string }[];
+	quickPicks?: { kind: 'best' | 'budget' | 'further'; text: string; image?: string; imageAlt?: string }[];
 	/** Bande d'avertissement (HTML existant). */
 	warningBandHtml?: string;
 }

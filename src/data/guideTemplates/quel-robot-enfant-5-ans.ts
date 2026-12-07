@@ -123,14 +123,20 @@ export const guideRobotEnfant5Ans: GuideTemplate = {
 	quickPicks: [
 		{
 			kind: 'best',
+			image: '/images/products/botley-2.webp',
+			imageAlt: 'Robot Botley 2.0 de Learning Resources',
 			text: '<strong>Botley 2.0</strong> — défis et obstacles dès 5 ans, programmation sans écran à la télécommande.',
 		},
 		{
 			kind: 'budget',
+			image: '/images/products/code-and-go-souris.webp',
+			imageAlt: 'Souris robot Code & Go de Learning Resources',
 			text: '<strong>Code &amp; Go</strong> — souris et labyrinthe modulable, entrée douce dès 4 ans.',
 		},
 		{
 			kind: 'further',
+			image: '/images/products/tale-bot-pro-kit.webp',
+			imageAlt: 'Tale-Bot Pro Matatalab',
 			text: 'Le <a href="/le-robot-tale-bot-de-chez-matatalab-un-outil-educatif-pour-enfants/">Tale-Bot Pro</a> pour des histoires scénarisées ; <a href="/quel-robot-acheter-enfant-6-ans-guide-achat/">guide 6 ans</a> quand l’enfant lit un peu.',
 		},
 	],

@@ -1,4 +1,5 @@
 ---
+import { withBase } from '../../lib/siteUrl';
 import { articleUi } from '../../data/articleRefonteI18n.mjs';
 import Mascot from '../Mascot.astro';
 
@@ -7,6 +8,8 @@ export type QuickPickKind = 'best' | 'budget' | 'further';
 interface Pick {
 	kind: QuickPickKind;
 	text: string;
+	image?: string;
+	imageAlt?: string;
 }
 interface Props {
 	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
@@ -27,9 +30,22 @@ const label = (k: QuickPickKind) =>
 	</div>
 	<ul class="re-quick-picks">
 		{picks.map((p) => (
-			<li>
-				<span class="re-quick-picks__label">{label(p.kind)}</span>
-				<span set:html={p.text} />
+			<li class:list={[p.image && 're-quick-picks__item--visual']}>
+				{p.image && (
+					<img
+						class="re-quick-picks__thumb"
+						src={withBase(p.image)}
+						alt={p.imageAlt || ''}
+						width="120"
+						height="120"
+						loading="lazy"
+						decoding="async"
+					/>
+				)}
+				<div class="re-quick-picks__copy">
+					<span class="re-quick-picks__label">{label(p.kind)}</span>
+					<span set:html={p.text} />
+				</div>
 			</li>
 		))}
 	</ul>

@@ -101,6 +101,7 @@ const latestAllLabel = t.latest?.all;
 				<div class="rh__robotique-panel" aria-hidden="true">
 					<span class="rh__mini-icon"><ReIcon name="robot" size={22} /></span>
 					<strong>{univers.items[0]?.title || v2.pillarRobotTitle}</strong>
+					<p>{univers.items[0]?.text}</p>
 				</div>
 				<div class="rh__halo" aria-hidden="true" />
 				<Mascot variant="accueil" size="xl" alt="" class="rh__mascot-xl" eager />
@@ -661,7 +662,7 @@ const latestAllLabel = t.latest?.all;
 		flex-direction: column;
 		align-items: center;
 		justify-content: flex-end;
-		min-height: 280px;
+		min-height: clamp(300px, 36vw, 400px);
 	}
 	.rh__halo {
 		position: absolute;
@@ -677,17 +678,17 @@ const latestAllLabel = t.latest?.all;
 	.rh__mascot-xl {
 		position: relative;
 		z-index: 2;
-		width: min(100%, 340px) !important;
+		width: min(100%, 380px) !important;
 		height: auto !important;
 		max-height: none;
 		filter: drop-shadow(0 16px 40px rgba(0, 0, 0, 0.35));
 	}
 	.rh__robot-link {
 		position: relative;
-		z-index: 1;
+		z-index: 3;
 		display: block;
-		margin-top: -1.5rem;
-		max-width: min(280px, 100%);
+		margin-top: -2.75rem;
+		max-width: min(300px, 92%);
 	}
 	.rh__robot-photo {
 		width: 100%;
@@ -700,23 +701,25 @@ const latestAllLabel = t.latest?.all;
 	}
 	.rh__robotique-panel {
 		position: absolute;
-		z-index: 3;
-		left: -12%;
-		top: 18%;
-		transform: rotate(-12deg);
+		z-index: 4;
+		left: -18%;
+		top: 8%;
+		transform: rotate(-14deg);
 		display: flex;
-		align-items: center;
-		gap: 0.5rem;
-		padding: 0.55rem 0.85rem;
-		border-radius: 14px;
-		background: rgba(66, 48, 150, 0.92);
-		border: 1px solid rgba(255, 255, 255, 0.15);
-		box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
-		font-size: 0.82rem;
-		line-height: 1.25;
-		max-width: 11rem;
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 0.35rem;
+		padding: 0.85rem 1rem 1rem;
+		border-radius: 18px;
+		background: linear-gradient(135deg, rgba(66, 48, 150, 0.96) 0%, rgba(42, 31, 110, 0.98) 100%);
+		border: 1px solid rgba(255, 255, 255, 0.18);
+		box-shadow: 0 16px 40px rgba(0, 0, 0, 0.32);
+		font-size: 0.88rem;
+		line-height: 1.3;
+		max-width: 13.5rem;
 	}
-	.rh__robotique-panel strong { display: block; font-family: var(--font-heading); color: #fff; }
+	.rh__robotique-panel strong { display: block; font-family: var(--font-heading); color: #fff; font-size: 1rem; }
+	.rh__robotique-panel p { margin: 0; font-size: 0.78rem; line-height: 1.35; color: rgba(255, 255, 255, 0.88); }
 	.rh__toc-bar {
 		background: #fff;
 		border-bottom: 1px solid var(--re-line);
@@ -862,7 +865,7 @@ const latestAllLabel = t.latest?.all;
 	.rh__kicker { margin: 0 0 0.65rem; color: var(--re-mint); }
 	.rh--visual h1 { font-family: var(--font-heading); font-weight: 800; font-size: clamp(1.85rem, 3.9vw, 3.5rem); line-height: 1.06; margin: 0 0 0.75rem; color: #fff; max-width: 20ch; text-wrap: balance; letter-spacing: -0.035em; }
 	@media (min-width: 1100px) {
-		.rh--visual h1 { max-width: 15ch; font-size: clamp(2.5rem, 3.2vw, 3.5rem); }
+		.rh--visual h1 { max-width: 16ch; font-size: clamp(2.35rem, 2.85vw, 3.15rem); }
 	}
 	.rh h1 em { font-style: normal; color: var(--re-mint); }
 	.rh__lead { margin: 0 0 1.25rem; font-size: 1.12rem; line-height: 1.55; color: #c3d0df; max-width: 52ch; }

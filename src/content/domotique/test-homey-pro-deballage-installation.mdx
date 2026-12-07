@@ -22,6 +22,7 @@ import ArticleMascotTip from '../../components/article/ArticleMascotTip.astro';
 import FaqExpress from '../../components/article/FaqExpress.astro';
 import KeyTakeaways from '../../components/article/KeyTakeaways.astro';
 import NextPartTeaser from '../../components/article/NextPartTeaser.astro';
+import Mascot from '../../components/Mascot.astro';
 
 export const Photo = ({src, alt, caption, portrait}) => (
   <figure style={{margin: '1.5rem auto', maxWidth: portrait ? '420px' : '760px'}}>
@@ -56,26 +57,9 @@ export const Photo = ({src, alt, caption, portrait}) => (
     { label: 'Le guide de démarrage rapide (QR code vers setup.homey.app)', image: '/images/domotique/homey/homey-pro-guide-demarrage.webp', imageAlt: 'Guide de démarrage Homey Pro' },
     { label: "L'alimentation secteur et son câble", image: '/images/domotique/homey/homey-pro-alimentation-boite.webp', imageAlt: 'Alimentation et câble dans le carton' },
   ]}
->
-  <strong>L'adaptateur Ethernet n'est pas dans ce carton.</strong> Le grand modèle n'a pas de prise RJ45 : pour une liaison filaire, il faut le Homey Pro Ethernet Adapter, vendu à part. Le Wi-Fi suffit pour démarrer.
-</InTheBox>
-
-## Le déballage
-
-<div class="re-unbox-gallery">
-
-<Photo portrait src="/images/domotique/homey/homey-pro-boite.webp" alt="Boîte noire du Homey Pro avec le nom du produit et une photo du boîtier rond" caption="La boîte du Homey Pro, sobre et carrée." />
-
-<Photo portrait src="/images/domotique/homey/homey-pro-guide-demarrage.webp" alt="Guide de démarrage Homey Pro avec la mention Welcome home et Quick Start Guide" caption="Le guide de démarrage, en haut de la boîte." />
-
-<Photo portrait src="/images/domotique/homey/homey-pro-appareil-dans-boite.webp" alt="Homey Pro noir brillant posé dans son emplacement en mousse dans la boîte" caption="Le boîtier dans son emplacement." />
-
-<Photo portrait src="/images/domotique/homey/homey-pro-alimentation-boite.webp" alt="Compartiment du carton avec le chargeur secteur et le câble d'alimentation enroulé" caption="Alimentation et câble, sous le boîtier." />
-
-</div>
+/>
 
 <BuySeparately lang="fr">
-<p>Le boîtier est un disque noir, assez lourd, avec le logo Homey sur le dessus et l'anneau LED en façade. Sur la photo ci-dessous, il est déjà relié à l'adaptateur Ethernet, à côté de l'alimentation et de la notice. Cet adaptateur, je l'ai commandé en plus : référence <strong>HOMEY-ETH-01</strong>, un boîtier USB-C vers prise RJ45. Le 7 novembre 2026, le neuf était à <strong>29,00 €</strong> sur la <a href="https://homey.app/fr-fr/homey-pro-ethernet-adapter/">boutique française d'Athom</a> et sur Amazon.fr, vendu par Homey Official Store. Athom précise sur la fiche du Homey Pro que les adaptateurs USB-C Ethernet d'autres marques ne sont pas officiellement pris en charge.</p>
 <ProductBox
   productId="homey-pro-ethernet-adapter"
   name="Homey Pro Ethernet Adapter"
@@ -89,6 +73,29 @@ export const Photo = ({src, alt, caption, portrait}) => (
   officialUrl="https://homey.app/fr-fr/homey-pro-ethernet-adapter/"
 />
 </BuySeparately>
+
+</div>
+
+<div class="re-review-alert" role="note">
+  <Mascot variant="alerte" size="md" alt="" />
+  <div class="re-art-alert__text">
+    <p><strong>L'adaptateur Ethernet n'est pas dans ce carton.</strong> Le grand modèle n'a pas de prise RJ45 : pour une liaison filaire, il faut le Homey Pro Ethernet Adapter, vendu à part. Le Wi-Fi suffit pour démarrer.</p>
+  </div>
+</div>
+
+<p>Le boîtier est un disque noir, assez lourd, avec le logo Homey sur le dessus et l'anneau LED en façade. Sur la photo ci-dessous, il est déjà relié à l'adaptateur Ethernet, à côté de l'alimentation et de la notice. Cet adaptateur, je l'ai commandé en plus : référence <strong>HOMEY-ETH-01</strong>, un boîtier USB-C vers prise RJ45. Le 7 novembre 2026, le neuf était à <strong>29,00 €</strong> sur la <a href="https://homey.app/fr-fr/homey-pro-ethernet-adapter/">boutique française d'Athom</a> et sur Amazon.fr, vendu par Homey Official Store. Athom précise sur la fiche du Homey Pro que les adaptateurs USB-C Ethernet d'autres marques ne sont pas officiellement pris en charge.</p>
+
+## Le déballage
+
+<div class="re-unbox-gallery">
+
+<Photo portrait src="/images/domotique/homey/homey-pro-boite.webp" alt="Boîte noire du Homey Pro avec le nom du produit et une photo du boîtier rond" caption="La boîte du Homey Pro, sobre et carrée." />
+
+<Photo portrait src="/images/domotique/homey/homey-pro-guide-demarrage.webp" alt="Guide de démarrage Homey Pro avec la mention Welcome home et Quick Start Guide" caption="Le guide de démarrage, en haut de la boîte." />
+
+<Photo portrait src="/images/domotique/homey/homey-pro-appareil-dans-boite.webp" alt="Homey Pro noir brillant posé dans son emplacement en mousse dans la boîte" caption="Le boîtier dans son emplacement." />
+
+<Photo portrait src="/images/domotique/homey/homey-pro-alimentation-boite.webp" alt="Compartiment du carton avec le chargeur secteur et le câble d'alimentation enroulé" caption="Alimentation et câble, sous le boîtier." />
 
 </div>
 
