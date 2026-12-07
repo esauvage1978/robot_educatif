@@ -42,6 +42,7 @@ import { isArticleRefonte } from '../lib/articleRefonte.mjs';
 import QuickPicks from '../components/article/QuickPicks.astro';
 import WarningBand from '../components/article/WarningBand.astro';
 import ArticleMascotTip from '../components/article/ArticleMascotTip.astro';
+import HeroBands from '../components/article/HeroBands.astro';
 
 interface Props {
 	guide: GuideTemplate;
@@ -194,16 +195,14 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 					</ol>
 				</nav>
 
-				<header class:list={['gt-hero', articleRefonte && 'gt-hero--refonte', articleRefonte && 're-hero-bands']}>
-					{articleRefonte && (
-						<div class="gt-hero__deco" aria-hidden="true">
-							<span class="gt-hero__spark">✦</span>
-						</div>
-					)}
+				{articleRefonte ? (
+				<HeroBands class="gt-hero gt-hero--refonte" mascot="code">
+					<div class="gt-hero__deco" aria-hidden="true">
+						<span class="gt-hero__spark">✦</span>
+					</div>
 					<div class="gt-hero__text">
 						<h1 class="gt-title">{guide.h1}</h1>
-						{articleRefonte && guide.lede && <p class="gt-lede-pill">{guide.lede}</p>}
-						{!articleRefonte && <p class="gt-lede">{guide.lede}</p>}
+						{guide.lede && <p class="gt-lede-pill">{guide.lede}</p>}
 						<div class="gt-author">
 							<img
 								class="gt-author__photo"
@@ -245,25 +244,72 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 							</div>
 						)}
 					</div>
-					{!articleRefonte && (
-						<figure class="gt-hero__media">
+				</HeroBands>
+				) : (
+				<header class="gt-hero">
+					<div class="gt-hero__text">
+						<h1 class="gt-title">{guide.h1}</h1>
+						<p class="gt-lede">{guide.lede}</p>
+						<div class="gt-author">
 							<img
-								src={withBase(guide.illustration.src)}
-								srcset={`${withBase(guide.illustration.srcSmall)} 720w, ${withBase(guide.illustration.src)} 1200w`}
-								sizes="(max-width: 900px) 100vw, 560px"
-								width={guide.illustration.width}
-								height={guide.illustration.height}
-								alt={guide.illustration.alt}
-								fetchpriority="high"
-								decoding="async"
+								class="gt-author__photo"
+								src={withBase('/images/authors/emmanuel-sauvage.webp')}
+								alt=""
+								width="56"
+								height="56"
 							/>
-						</figure>
-					)}
+							<div>
+								<p class="gt-author__name">
+									<a href={withBase('/about/')}>Emmanuel Sauvage</a>
+								</p>
+								<p class="gt-author__role">{guide.authorRole}</p>
+								<p class="gt-author__meta">
+									{UI.updated} <time datetime={shownDate.toISOString()}>{dateLabel}</time>
+									{minutes ? <span> · {minutes} {UI.minRead}</span> : null}
+								</p>
+							</div>
+						</div>
+						{(categories.length > 0 || pinterestMediaUrl || showArticleEngagement) && (
+							<div class="gt-meta">
+								{categories.length > 0 && (
+									<ul class="gt-cats" aria-label={UI.cats}>
+										{categories.map((cat) => (
+											<li><a href={withBase(`/categorie/${categoryToSlug(cat)}/`)}>{cat}</a></li>
+										))}
+									</ul>
+								)}
+								{showArticleEngagement && <ArticleEngagement articleSlug={articleSlug} variant="hero" />}
+								{pinterestMediaUrl && (
+									<PinterestShare
+										url={pageUrl}
+										description={`${title} - ${shareDescription ?? description}`}
+										media={pinterestMediaUrl}
+										variant="button"
+										class="pinterest-hero-button"
+									/>
+								)}
+							</div>
+						)}
+					</div>
+					<figure class="gt-hero__media">
+						<img
+							src={withBase(guide.illustration.src)}
+							srcset={`${withBase(guide.illustration.srcSmall)} 720w, ${withBase(guide.illustration.src)} 1200w`}
+							sizes="(max-width: 900px) 100vw, 560px"
+							width={guide.illustration.width}
+							height={guide.illustration.height}
+							alt={guide.illustration.alt}
+							fetchpriority="high"
+							decoding="async"
+						/>
+					</figure>
 				</header>
+				)}
 
 				<div class="gt-body">
 					<div class="gt-body__main">
 				<section class:list={['gt-answer', articleRefonte && 'gt-answer--refonte']} aria-labelledby="gt-answer-title">
+					<div class="gt-answer__copy">
 					{articleRefonte ? (
 						<div class="gt-answer__head">
 							<div class="gt-answer__icon"><GuideIcon name="clock" size={26} /></div>
@@ -275,6 +321,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 					<div class="gt-answer__body">
 						{!articleRefonte && <h2 id="gt-answer-title" class="gt-answer__title">{guide.answer.title}</h2>}
 						<p set:html={guide.answer.html} />
+					</div>
 					</div>
 					{articleRefonte && (
 						<figure class="gt-answer__media">

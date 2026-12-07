@@ -1,10 +1,40 @@
 ---
-/** Bandeau héros fond encre + dégradé (domotique, guides). */
+/**
+ * Bandeau héros réutilisable : bandes diagonales colorées (même langage visuel
+ * que le héros d’accueil) + mascotte optionnelle (Mascot.astro).
+ */
+import Mascot from '../Mascot.astro';
+
+type MascotVariant =
+	| 'original'
+	| 'accueil'
+	| 'code'
+	| 'maker'
+	| 'smart-home'
+	| 'expert'
+	| 'shopping'
+	| 'idee'
+	| 'alerte'
+	| 'newsletter';
+
 interface Props {
 	class?: string;
+	/** Variante B0T (ex. « code » = apprentissage, « smart-home » = domotique). */
+	mascot?: MascotVariant;
 }
-const { class: className } = Astro.props;
+
+const { class: className, mascot } = Astro.props;
 ---
+
 <header class:list={['re-hero-bands', className]}>
-	<slot />
+	<div class="re-hero-bands__row">
+		<div class="re-hero-bands__main">
+			<slot />
+		</div>
+		{mascot && (
+			<div class="re-hero-bands__bot">
+				<Mascot variant={mascot} size="hero" alt="" class="re-hero-bands__mascot" />
+			</div>
+		)}
+	</div>
 </header>

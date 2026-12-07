@@ -1135,7 +1135,20 @@ const latestAllLabel = t.latest?.all;
 	}
 	@media (max-width: 960px) {
 		.rh__banner-in { grid-template-columns: 1fr; align-items: stretch; }
-		.rh__col--bot { order: -1; min-height: 240px; }
+		.rh__banner { max-height: none; overflow: visible; }
+		.rh__col--bot { order: -1; min-height: 240px; display: flex; flex-direction: column; align-items: center; }
+		.rh__bot-stage { order: 1; padding-top: 0.5rem; }
+		.rh__robotique-panel {
+			position: static;
+			transform: none;
+			order: 2;
+			left: auto;
+			top: auto;
+			max-width: 22rem;
+			width: 100%;
+			margin: 0.65rem auto 0;
+			z-index: 1;
+		}
 		.rh__mascot-xl { width: min(72vw, 300px) !important; }
 		.rh__col--domo { order: 3; }
 		.rh__univers-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }

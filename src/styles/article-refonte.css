@@ -683,8 +683,13 @@
 	border-radius: 22px;
 	box-shadow: 0 10px 32px rgba(16, 28, 50, 0.07);
 }
-.guide-tpl--refonte .gt-answer__head {
+.guide-tpl .gt-answer__copy { display: contents; }
+.guide-tpl--refonte .gt-answer--refonte .gt-answer__copy {
+	display: block;
 	grid-column: 1;
+	min-width: 0;
+}
+.guide-tpl--refonte .gt-answer__head {
 	display: flex;
 	flex-wrap: wrap;
 	align-items: center;
@@ -708,13 +713,12 @@
 	flex: none;
 }
 .guide-tpl--refonte .gt-answer__body {
-	grid-column: 1;
 	min-width: 0;
 }
 .guide-tpl--refonte .gt-answer__media {
 	margin: 0;
 	grid-column: 2;
-	grid-row: 1 / span 2;
+	grid-row: 1;
 	align-self: center;
 }
 .guide-tpl--refonte .gt-answer__media img {

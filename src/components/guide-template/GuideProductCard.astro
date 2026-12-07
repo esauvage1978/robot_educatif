@@ -111,7 +111,7 @@ const partnerDates = [...new Set(pricedPartners.map((p) => p.date).filter(Boolea
 	<div class="gp-card__cta">
 		{amazonPill && (
 			<PricePill class="gp-card__amazon-price">
-				<strong>{amazonPill.label}</strong> {L.on} {amazonLabel}
+				<strong>{amazonPill.label}</strong>{' '}{`${L.on} ${amazonLabel}`}
 				{amazonPill.date && <span class="gp-card__date">{L.releve} {amazonPill.date}</span>}
 			</PricePill>
 		)}
@@ -125,7 +125,7 @@ const partnerDates = [...new Set(pricedPartners.map((p) => p.date).filter(Boolea
 			<>
 				{product.shop.price && (
 					<PricePill class="gp-card__amazon-price">
-						<strong>{product.shop.price}</strong> {L.on} {product.shop.label}
+						<strong>{product.shop.price}</strong>{' '}{`${L.on} ${product.shop.label}`}
 						{product.shop.date && <span class="gp-card__date">{L.shopPrice} {product.shop.date}</span>}
 					</PricePill>
 				)}
