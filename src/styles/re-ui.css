@@ -9,12 +9,19 @@
 	padding: clamp(1.5rem, 3vw, 2.75rem) clamp(1rem, 4vw, 2rem) 1.35rem;
 }
 
-.re-hero-bands :where(h1, .gt-title) {
+.re-hero-bands h1,
+.re-hero-bands .gt-title {
 	color: #fff;
 	text-align: center;
 }
 
-.re-hero-bands :where(.gt-author, .gt-author__name a, .gt-author__role, .gt-author__meta, .article-byline, time) {
+.re-hero-bands .gt-author,
+.re-hero-bands .gt-author__name,
+.re-hero-bands .gt-author__name a,
+.re-hero-bands .gt-author__role,
+.re-hero-bands .gt-author__meta,
+.re-hero-bands .article-byline,
+.re-hero-bands time {
 	color: #c3d0df;
 }
 

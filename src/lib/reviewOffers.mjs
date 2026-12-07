@@ -314,8 +314,8 @@ export function reviewPageForPath(pathname) {
 	const currencyOk = row && row.devise && row.devise === (MARKET_CONFIG[market] || MARKET_CONFIG.fr).currency;
 	const manual = MANUAL[market]?.[productKey] || null;
 	const useFeed = Boolean(currencyOk && row.prix != null && row.dispo !== false && releveFrais(feed?.releve));
-	const manualFrais = Boolean(manual && releveFrais(manual.releve));
-	const price = useFeed ? fmtMarketPrice(row.prix, market) : manualFrais ? fmtMarketPrice(manual.prix, market) : '';
+	/* Relevé manuel (ex. Homey Pro) : on affiche le montant indicatif avec sa date, même après 24 h. */
+	const price = useFeed ? fmtMarketPrice(row.prix, market) : manual ? fmtMarketPrice(manual.prix, market) : '';
 	const date = formatDate(useFeed ? feed?.releve : manual?.releve || feed?.releve, locale);
 	const shop = shopLabel(market);
 	const image = spec.image || (row?.image ? String(row.image).replace('_SL160_', '_SL500_') : '');

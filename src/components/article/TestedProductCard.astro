@@ -2,6 +2,7 @@
 import { withBase } from '../../lib/siteUrl';
 import { reviewPageForPath } from '../../lib/reviewOffers.mjs';
 import { articleUi } from '../../data/articleRefonteI18n.mjs';
+import PricePill from './PricePill.astro';
 
 interface Props {
 	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
@@ -37,9 +38,10 @@ const image = offer.image?.startsWith('/') ? withBase(offer.image) : offer.image
 			))}
 		</div>
 		{offer.price && (
-			<p class="re-tested__price">
-				{offer.priceLabel}: <strong>{offer.price}</strong>
-			</p>
+			<PricePill class="re-tested__price">
+				<strong>{offer.price}</strong>
+				{offer.priceLabel && <span class="re-price-pill__date">{offer.priceLabel}</span>}
+			</PricePill>
 		)}
 		<div class="re-tested__actions">
 			<a class="btn affiliate-link" href={offer.href} target="_blank" rel={offer.sponsored ? 'sponsored nofollow noopener' : 'noopener'}>

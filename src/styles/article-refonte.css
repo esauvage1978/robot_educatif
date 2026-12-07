@@ -602,6 +602,21 @@
 	color: var(--re-ink, #101c32);
 	letter-spacing: -0.02em;
 }
+/* Ces règles (spec 0,2,0 / 0,3,0) écrasaient .re-hero-bands :where(h1) — :where() = 0. */
+.article-refonte--on .guide-tpl .re-hero-bands .gt-title,
+.guide-tpl.guide-tpl--refonte .re-hero-bands .gt-title,
+.guide-tpl--refonte .re-hero-bands .gt-title,
+.article-refonte--on .re-hero-bands h1 {
+	color: #fff;
+}
+.guide-tpl--refonte .re-hero-bands .gt-author,
+.guide-tpl--refonte .re-hero-bands .gt-author__name,
+.guide-tpl--refonte .re-hero-bands .gt-author__name a,
+.guide-tpl--refonte .re-hero-bands .gt-author__role,
+.guide-tpl--refonte .re-hero-bands .gt-author__meta,
+.guide-tpl--refonte .re-hero-bands time {
+	color: #c3d0df;
+}
 .article-refonte--on .guide-tpl .gt-answer__title,
 .guide-tpl.guide-tpl--refonte .gt-answer__title {
 	font-family: var(--font-heading, 'Space Grotesk', system-ui, sans-serif);
