@@ -1,0 +1,72 @@
+---
+import { withBase } from '../../lib/siteUrl';
+import EdImg from '../home/EdImg.astro';
+import ReIcon from '../icons/ReIcon.astro';
+import Newsletter from './Newsletter.astro';
+
+export interface ExploreCard {
+	kicker: string;
+	title: string;
+	text: string;
+	href: string;
+	img: string;
+	icon?: string;
+	edRatio?: string;
+	productImg?: boolean;
+}
+
+interface Props {
+	title: string;
+	lead?: string;
+	cards: ExploreCard[];
+	newsletter?: {
+		title: string;
+		lead?: string;
+		ctaLabel?: string;
+		bullets?: string[];
+	};
+	illLabel?: string;
+}
+const { title, lead, cards, newsletter, illLabel = 'Illustration' } = Astro.props;
+---
+<section class="blk-explore">
+	<header class="blk-explore__head">
+		<span class="blk-explore__spark" aria-hidden="true">✦</span>
+		<h2>{title}</h2>
+		{lead && <p>{lead}</p>}
+	</header>
+	<div class="blk-explore__layout">
+		<ul class="blk-explore__grid">
+			{cards.map((card) => (
+				<li>
+					<a class="blk-explore__card" href={card.href.startsWith('#') ? card.href : withBase(card.href)}>
+						<div class="blk-explore__media">
+							{card.productImg ? (
+								<img src={withBase(card.img)} alt="" width="320" height="200" loading="lazy" decoding="async" />
+							) : (
+								<EdImg base={`/images/editorial/re-${card.img}`} ratio={card.edRatio || '16/10'} alt="" label={illLabel} sizes="290px" />
+							)}
+						</div>
+						<div class="blk-explore__ribbon">
+							<ReIcon name={card.icon === 'chip' ? 'chip' : card.icon === 'home' ? 'home' : card.icon === 'code' ? 'code' : 'robot'} size={22} />
+							<div>
+								<span class="blk-explore__kicker">{card.kicker}</span>
+								<strong>{card.title}</strong>
+								<span>{card.text}</span>
+							</div>
+							<ReIcon name="chevron" size={22} />
+						</div>
+					</a>
+				</li>
+			))}
+		</ul>
+		{newsletter && (
+			<Newsletter
+				title={newsletter.title}
+				lead={newsletter.lead}
+				ctaLabel={newsletter.ctaLabel}
+				bullets={newsletter.bullets}
+			/>
+		)}
+	</div>
+</section>

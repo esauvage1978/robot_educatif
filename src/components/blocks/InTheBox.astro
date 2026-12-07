@@ -1,0 +1,49 @@
+---
+import { blocksUi } from '../../lib/blocksUi.mjs';
+import { withBase } from '../../lib/siteUrl';
+import Mascot from '../Mascot.astro';
+
+export type InBoxItem = string | { label: string; image?: string; imageAlt?: string };
+
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	title?: string;
+	items: InBoxItem[];
+}
+const { lang = 'fr', title, items } = Astro.props;
+const L = blocksUi(lang);
+const rows = items.map((item) =>
+	typeof item === 'string'
+		? { label: item, image: '', imageAlt: '' }
+		: { label: item.label, image: item.image || '', imageAlt: item.imageAlt || '' },
+);
+---
+<section class="re-art re-inbox blk-inbox" aria-labelledby="blk-inbox-title">
+	<h2 id="blk-inbox-title" class="re-art__title">{title ?? L.inTheBox}</h2>
+	<div class="re-inbox__grid" role="list">
+		{rows.map((row) => (
+			<div class="re-inbox__item" role="listitem">
+				{row.image && (
+					<img
+						class="re-inbox__thumb"
+						src={withBase(row.image)}
+						alt={row.imageAlt || ''}
+						width="110"
+						height="110"
+						loading="lazy"
+						decoding="async"
+					/>
+				)}
+				<span>{row.label}</span>
+			</div>
+		))}
+	</div>
+	{Astro.slots.has('default') && (
+		<div class="re-art-alert re-art-alert--mascot blk-alert" role="note">
+			<Mascot variant="alerte" size="sm" alt="" />
+			<div class="re-art-alert__text">
+				<slot />
+			</div>
+		</div>
+	)}
+</section>

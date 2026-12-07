@@ -1,0 +1,20 @@
+---
+import Mascot from '../Mascot.astro';
+import { blocksUi } from '../../lib/blocksUi.mjs';
+
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	variant?: 'alerte' | 'idee' | 'newsletter';
+	label?: string;
+	tone?: 'warning' | 'tip' | 'info';
+}
+const { lang = 'fr', variant = 'idee', label, tone = 'tip' } = Astro.props;
+const L = blocksUi(lang);
+---
+<aside class:list={['re-mascot-tip', 'blk-mascot-callout', tone === 'warning' && 'blk-mascot-callout--warn']} role="note">
+	<Mascot variant={variant} size="sm" alt="" />
+	<div class="re-mascot-tip__body">
+		<p class="re-art__kicker re-kicker">{label ?? (tone === 'warning' ? L.alert : L.tip)}</p>
+		<slot />
+	</div>
+</aside>

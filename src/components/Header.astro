@@ -15,6 +15,7 @@ import {
 } from '../lib/siteToolUrls.mjs';
 import ChristmasBanner from './ChristmasBanner.astro';
 import SiteSearchDialog from './SiteSearchDialog.astro';
+import BrandLogo from './blocks/BrandLogo.astro';
 import { getSearchConfig, searchLocaleFromPath } from '../lib/siteSearch.mjs';
 
 const _p = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
@@ -320,18 +321,9 @@ const menuCloseLabel = isNl
 
 <header class="site-header" data-pagefind-ignore="all">
 	<nav class="header-bar" aria-label={isNl ? 'Hoofdnavigatie' : isAnglo ? 'Main' : isDe ? 'Hauptnavigation' : isIt ? 'Principale' : isEs ? 'Principal' : 'Principale'}>
-		<a class="brand" href={withBase(homeHref)}>
-			<svg class="brand-mark" width="40" height="40" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
-				<rect x="4" y="8" width="32" height="26" rx="6" fill="none" stroke="currentColor" stroke-width="2" />
-				<circle cx="14" cy="21" r="3" fill="currentColor" />
-				<circle cx="26" cy="21" r="3" fill="currentColor" />
-				<path d="M20 8V3M14 3h12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-				<path d="M8 30h24" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.55" />
-			</svg>
-			<span class="brand-text">
-				<span class="brand-name"><strong>ROBOT</strong> éducatif.</span>
-				<small class="brand-tagline">{brandTagline}</small>
-			</span>
+		<a class="brand brand--logo-official" href={withBase(homeHref)}>
+			<BrandLogo variant="onDark" width={190} class="brand__logo-img" />
+			<small class="brand-tagline brand-tagline--below">{brandTagline}</small>
 			<span class="visually-hidden">{SITE_TITLE}</span>
 		</a>
 
@@ -536,6 +528,14 @@ const menuCloseLabel = isNl
 		color: #fff;
 		padding: 0.15rem 0;
 		margin-right: 0.25rem;
+	}
+	.brand--logo-official {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 0.15rem;
+	}
+	.brand--logo-official .brand-tagline--below {
+		margin-top: 0;
 	}
 
 	.brand-mark {

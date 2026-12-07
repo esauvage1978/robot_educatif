@@ -1,0 +1,23 @@
+---
+import type { GuideProduct } from '../../data/guideTemplates/types';
+import GuideProductCard from '../guide-template/GuideProductCard.astro';
+
+interface Props {
+	products: GuideProduct[];
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	market?: 'fr' | 'us' | 'uk' | 'ca' | 'de' | 'it' | 'es' | 'nl';
+	title?: string;
+	intro?: string;
+	columns?: 2 | 3;
+}
+const { products, lang = 'fr', market = 'fr', title, intro, columns = 2 } = Astro.props;
+---
+<section class="blk-compare" aria-labelledby={title ? 'blk-compare-title' : undefined}>
+	{title && <h2 id="blk-compare-title" class="re-art__title">{title}</h2>}
+	{intro && <p class="blk-compare__intro">{intro}</p>}
+	<div class:list={['blk-compare__grid', columns === 3 && 'blk-compare__grid--3']}>
+		{products.map((product) => (
+			<GuideProductCard product={product} lang={lang} market={market} />
+		))}
+	</div>
+</section>

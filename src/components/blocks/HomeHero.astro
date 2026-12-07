@@ -1,0 +1,101 @@
+---
+import { withBase } from '../../lib/siteUrl';
+import { HOME_HERO_VIDEO_URL } from '../../data/siteEngagementConfig.mjs';
+import EdImg from '../home/EdImg.astro';
+import HomeVisualDecor from '../home/HomeVisualDecor.astro';
+import Mascot from '../Mascot.astro';
+import ReIcon from '../icons/ReIcon.astro';
+
+interface PillarPanel {
+	title: string;
+	text: string;
+	href?: string;
+	cta?: string;
+}
+
+interface Props {
+	h1: string;
+	h1Em?: string;
+	h1After?: string;
+	lead: string;
+	ctaPrimary: { label: string; href: string };
+	ctaSecondary?: { label: string; href: string };
+	robotPanel?: PillarPanel;
+	domoPanel?: PillarPanel;
+	domoImageBase?: string;
+	illLabel?: string;
+}
+const {
+	h1,
+	h1Em,
+	h1After,
+	lead,
+	ctaPrimary,
+	ctaSecondary,
+	robotPanel,
+	domoPanel,
+	domoImageBase = '/images/editorial/re-domotique',
+	illLabel = 'Illustration',
+} = Astro.props;
+const videoUrl = HOME_HERO_VIDEO_URL?.trim();
+const showVideo = Boolean(videoUrl);
+---
+<section class="blk-home-hero" aria-labelledby="blk-home-hero-title">
+	<div class="blk-home-hero__banner">
+		<HomeVisualDecor />
+		<div class="blk-home-hero__in">
+			<div class="blk-home-hero__text">
+				<h1 id="blk-home-hero-title">
+					{h1}
+					{h1Em && <> <em>{h1Em}</em></>}
+					{h1After && <> {h1After}</>}
+				</h1>
+				<p class="blk-home-hero__lead">{lead}</p>
+				<div class="blk-home-hero__ctas">
+					<a class="re-btn" href={withBase(ctaPrimary.href)}>
+						<ReIcon name="rocket" size={20} />
+						{ctaPrimary.label}
+					</a>
+					{showVideo ? (
+						<a class="re-btn re-btn--ghost blk-home-hero__video" href={videoUrl}>
+							<ReIcon name="play" size={18} />
+							{ctaSecondary?.label || 'Voir la vidéo'}
+						</a>
+					) : ctaSecondary ? (
+						<a class="re-btn re-btn--ghost" href={ctaSecondary.href.startsWith('#') ? ctaSecondary.href : withBase(ctaSecondary.href)}>
+							<ReIcon name="play" size={18} />
+							{ctaSecondary.label}
+						</a>
+					) : null}
+				</div>
+			</div>
+			<div class="blk-home-hero__center">
+				{robotPanel && (
+					<div class="blk-home-hero__float blk-home-hero__float--robot" aria-hidden="true">
+						<ReIcon name="robot" size={22} />
+						<strong>{robotPanel.title}</strong>
+						<p>{robotPanel.text}</p>
+					</div>
+				)}
+				<div class="blk-home-hero__mascot-wrap">
+					<div class="blk-home-hero__halo" aria-hidden="true" />
+					<Mascot variant="accueil" size="hero" alt="" class="blk-home-hero__mascot" eager />
+				</div>
+			</div>
+			{domoPanel && (
+				<article class="blk-home-hero__domo">
+					<EdImg base={domoImageBase} ratio="4/3" alt="" label={illLabel} sizes="380px" class="blk-home-hero__domo-img" />
+					<div class="blk-home-hero__domo-copy">
+						<ReIcon name="home" size={20} />
+						<strong>{domoPanel.title}</strong>
+						<p>{domoPanel.text}</p>
+						{domoPanel.href && domoPanel.cta && (
+							<a class="re-btn re-btn--teal re-btn--sm" href={withBase(domoPanel.href)}>{domoPanel.cta}</a>
+						)}
+					</div>
+				</article>
+			)}
+		</div>
+	</div>
+	<slot />
+</section>

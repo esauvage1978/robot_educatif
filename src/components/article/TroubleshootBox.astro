@@ -1,20 +1,25 @@
 ---
-import { articleUi } from '../../data/articleRefonteI18n.mjs';
-
+import TroubleshootPanel from '../blocks/TroubleshootPanel.astro';
 interface Props {
 	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
 	title?: string;
 }
-const { lang = 'fr', title } = Astro.props;
-const L = articleUi(lang);
+const props = Astro.props;
 ---
-<section class="re-art re-trouble" aria-labelledby="re-trouble-title">
-	<h2 id="re-trouble-title" class="re-art__title">{title ?? L.troubleshoot}</h2>
-	<div class="re-trouble__problem">
-		<slot name="problem" />
-	</div>
-	<div class="re-trouble__fix">
-		<slot name="fix" />
-	</div>
-	{Astro.slots.has('note') && <div class="re-trouble__fix"><slot name="note" /></div>}
-</section>
+<TroubleshootPanel {...props}>
+	{Astro.slots.has('problem') && (
+		<div slot="problem">
+			<slot name="problem" />
+		</div>
+	)}
+	{Astro.slots.has('fix') && (
+		<div slot="fix">
+			<slot name="fix" />
+		</div>
+	)}
+	{Astro.slots.has('note') && (
+		<div slot="note">
+			<slot name="note" />
+		</div>
+	)}
+</TroubleshootPanel>

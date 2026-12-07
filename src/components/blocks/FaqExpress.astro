@@ -1,0 +1,33 @@
+---
+import { blocksUi } from '../../lib/blocksUi.mjs';
+
+interface FaqItem {
+	question: string;
+	answer: string;
+}
+
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	title?: string;
+	items: FaqItem[];
+}
+const { lang = 'fr', title, items } = Astro.props;
+const L = blocksUi(lang);
+---
+<section class="re-art re-faq blk-faq" aria-labelledby="blk-faq-title">
+	<h2 id="blk-faq-title" class="re-art__title">{title ?? L.faqExpress}</h2>
+	<div class="blk-faq__grid">
+		{items.map((item) => (
+			<div class="blk-faq__pair">
+				<div class="blk-faq__q">
+					<span class="blk-faq__badge blk-faq__badge--q">Q</span>
+					<p>{item.question}</p>
+				</div>
+				<div class="blk-faq__a">
+					<span class="blk-faq__badge blk-faq__badge--a">R</span>
+					<div set:html={item.answer} />
+				</div>
+			</div>
+		))}
+	</div>
+</section>

@@ -1,0 +1,14 @@
+---
+import { blocksUi } from '../../lib/blocksUi.mjs';
+
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	title?: string;
+}
+const { lang = 'fr', title } = Astro.props;
+const L = blocksUi(lang);
+---
+<section class="re-art re-buy-separate blk-buy-separate" aria-labelledby="blk-buy-title">
+	<h2 id="blk-buy-title" class="re-art__title">{title ?? L.buySeparately}</h2>
+	<slot />
+</section>

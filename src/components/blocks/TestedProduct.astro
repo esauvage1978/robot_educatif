@@ -1,0 +1,84 @@
+---
+import { withBase } from '../../lib/siteUrl';
+import { reviewPageForPath } from '../../lib/reviewOffers.mjs';
+import { blocksUi } from '../../lib/blocksUi.mjs';
+import PricePill from '../article/PricePill.astro';
+
+export interface TestedOffer {
+	name: string;
+	image: string;
+	href: string;
+	price?: string;
+	priceLabel?: string;
+	cta?: string;
+	sponsored?: boolean;
+	trust?: string[];
+}
+
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	subtitle?: string;
+	transparency?: string;
+	/** Catalogue styleguide : passer l’offre explicitement. */
+	offer?: TestedOffer;
+}
+const { lang = 'fr', subtitle, transparency, offer: offerProp } = Astro.props;
+const L = blocksUi(lang);
+const pathname = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
+const review = offerProp ? null : reviewPageForPath(pathname);
+const offer: TestedOffer | null =
+	offerProp ||
+	(review?.offer
+		? {
+				name: review.offer.name,
+				image: review.offer.image || '',
+				href: review.offer.href,
+				price: review.offer.price,
+				priceLabel: review.offer.priceLabel,
+				cta: review.offer.cta,
+				sponsored: review.offer.sponsored,
+				trust: review.offer.trust,
+			}
+		: null);
+if (!offer) return null;
+const image = offer.image?.startsWith('/') ? withBase(offer.image) : offer.image;
+---
+<section class="re-art re-tested blk-tested" aria-labelledby="blk-tested-title">
+	<h2 id="blk-tested-title" class="re-art__title re-tested__heading">{L.testedProduct}</h2>
+	<div class="re-tested__card">
+		<div class="re-tested__media re-product-cutout">
+			<img src={image} alt={offer.name} width="220" height="165" loading="lazy" decoding="async" />
+		</div>
+		<div class="re-tested__body">
+			<p class="re-art__kicker re-kicker">{offer.name}</p>
+			{subtitle && <p>{subtitle}</p>}
+			{offer.trust?.length ? (
+				<div class="re-tested__badges">
+					{offer.trust.map((line) => (
+						<span class:list={['re-tested__badge', (line.includes('affili') || line.toLowerCase().includes('affiliate')) && 're-tested__badge--cta']}>
+							{line}
+						</span>
+					))}
+				</div>
+			) : null}
+			{offer.price && (
+				<PricePill class="re-tested__price">
+					<strong>{offer.price}</strong>
+					{offer.priceLabel && <span class="re-price-pill__date">{offer.priceLabel}</span>}
+				</PricePill>
+			)}
+			<div class="re-tested__actions">
+				<a
+					class="btn affiliate-link blk-btn-amazon"
+					href={offer.href.startsWith('/') ? withBase(offer.href) : offer.href}
+					target="_blank"
+					rel={offer.sponsored !== false ? 'sponsored nofollow noopener' : 'noopener'}
+				>
+					{offer.cta || L.affiliate}
+				</a>
+			</div>
+			{transparency && <p class="re-tested__note" set:html={transparency} />}
+			<slot />
+		</div>
+	</div>
+</section>

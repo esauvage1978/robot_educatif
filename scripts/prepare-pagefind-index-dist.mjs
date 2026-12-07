@@ -14,6 +14,7 @@ const SKIP_PATH_PARTS = [
 	'/gestion-des-cookies',
 	'/go/',
 	'/apercu/',
+	'/styleguide/',
 	'/404',
 ];
 

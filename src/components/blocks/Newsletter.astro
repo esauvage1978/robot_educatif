@@ -1,0 +1,46 @@
+---
+import { withBase } from '../../lib/siteUrl';
+import { NEWSLETTER_ACTION_URL, NEWSLETTER_FALLBACK_HREF } from '../../data/siteEngagementConfig.mjs';
+import Mascot from '../Mascot.astro';
+import ReIcon from '../icons/ReIcon.astro';
+
+interface Props {
+	title: string;
+	lead?: string;
+	emailPlaceholder?: string;
+	submitLabel?: string;
+	ctaLabel?: string;
+	bullets?: string[];
+}
+const {
+	title,
+	lead,
+	emailPlaceholder = 'Votre email',
+	submitLabel = "Je m'abonne",
+	ctaLabel = 'Me prévenir des nouveautés',
+	bullets = [],
+} = Astro.props;
+const hasForm = Boolean(NEWSLETTER_ACTION_URL?.trim());
+const fallbackHref = withBase(NEWSLETTER_FALLBACK_HREF || '/contact/');
+---
+<aside class="blk-newsletter">
+	<Mascot variant="newsletter" size="md" alt="" class="blk-newsletter__bot" />
+	<h3 class="blk-newsletter__title">{title}</h3>
+	{lead && <p class="blk-newsletter__lead">{lead}</p>}
+	{bullets.length > 0 && (
+		<ul class="blk-newsletter__list">
+			{bullets.map((b) => (
+				<li><ReIcon name="check" size={18} /> {b}</li>
+			))}
+		</ul>
+	)}
+	{hasForm ? (
+		<form class="blk-newsletter__form" action={NEWSLETTER_ACTION_URL} method="post">
+			<label class="visually-hidden" for="blk-newsletter-email">Email</label>
+			<input id="blk-newsletter-email" type="email" name="email" placeholder={emailPlaceholder} required autocomplete="email" />
+			<button type="submit" class="re-btn">{submitLabel}</button>
+		</form>
+	) : (
+		<a class="re-btn blk-newsletter__link" href={fallbackHref}>{ctaLabel}</a>
+	)}
+</aside>

@@ -1,19 +1,4 @@
 ---
-import { articleUi } from '../../data/articleRefonteI18n.mjs';
-
-interface Props {
-	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
-	title?: string;
-	items: string[];
-}
-const { lang = 'fr', title, items } = Astro.props;
-const L = articleUi(lang);
+import KeyTakeawaysBlock from '../blocks/KeyTakeaways.astro';
 ---
-<section class="re-art" aria-labelledby="re-takeaways-title">
-	<h2 id="re-takeaways-title" class="re-art__title">{title ?? L.keyTakeaways}</h2>
-	<div class="re-takeaways">
-		{items.map((text) => (
-			<div class="re-takeaway">{text}</div>
-		))}
-	</div>
-</section>
+<KeyTakeawaysBlock {...Astro.props} />

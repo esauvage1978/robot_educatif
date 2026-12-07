@@ -1,0 +1,59 @@
+---
+import { withBase } from '../../lib/siteUrl';
+import { blocksUi } from '../../lib/blocksUi.mjs';
+import ReIcon from '../icons/ReIcon.astro';
+
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	title?: string;
+	imageSrc?: string;
+	imageAlt?: string;
+	/** sans image : encadré jaune pleine largeur */
+	tone?: 'mint' | 'yellow';
+}
+const { lang = 'fr', title, imageSrc, imageAlt = '', tone = 'yellow' } = Astro.props;
+const L = blocksUi(lang);
+const split = Boolean(imageSrc);
+const img = imageSrc ? (imageSrc.startsWith('http') ? imageSrc : withBase(imageSrc)) : '';
+const heading = title ?? L.quickAnswer;
+---
+<section
+	class:list={[
+		're-art',
+		're-quick-answer',
+		'blk-answer',
+		split && 're-quick-answer--split',
+		!split && tone === 'mint' && 're-panel re-panel--mint',
+		!split && tone === 'yellow' && 'blk-answer--yellow',
+	]}
+	aria-labelledby="blk-answer-title"
+>
+	{split ? (
+		<>
+			<div class="re-quick-answer__col">
+				<div class="re-quick-answer__headline blk-answer__head">
+					<span class="re-quick-answer__icon blk-answer__clock" aria-hidden="true"><ReIcon name="clock" size={26} /></span>
+					<h2 id="blk-answer-title" class="re-quick-answer__title blk-answer__title">{heading}</h2>
+				</div>
+				<div class="re-quick-answer__body">
+					<slot />
+				</div>
+			</div>
+			{img && (
+				<figure class="re-quick-answer__media blk-answer__media">
+					<img src={img} alt={imageAlt} width="600" height="450" loading="lazy" decoding="async" />
+				</figure>
+			)}
+		</>
+	) : (
+		<>
+			<div class="blk-answer__head">
+				<span class="blk-answer__clock" aria-hidden="true"><ReIcon name="clock" size={26} /></span>
+				<h2 id="blk-answer-title" class="blk-answer__title">{heading}</h2>
+			</div>
+			<div class="re-quick-answer__body">
+				<slot />
+			</div>
+		</>
+	)}
+</section>

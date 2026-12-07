@@ -1,0 +1,570 @@
+---
+import StyleguideLayout from '../../layouts/StyleguideLayout.astro';
+import { BLOCK_REGISTRY, BLOCK_REGISTRY_RESERVED } from '../../data/styleguide/blockRegistry.mjs';
+import {
+	SAMPLE_AUTHOR,
+	SAMPLE_OFFER_HOMEY,
+	SAMPLE_CHECKPOINTS,
+	SAMPLE_QUICK_PICKS,
+	SAMPLE_PROTOCOLS,
+	SAMPLE_STEPS,
+	SAMPLE_CAROUSEL,
+	SAMPLE_CATEGORY_TILES,
+	SAMPLE_EXPLORE,
+	SAMPLE_TRUST,
+} from '../../data/styleguide/samples.mjs';
+import { guideRobotEnfant5Ans } from '../../data/guideTemplates/quel-robot-enfant-5-ans.ts';
+import BrandLogo from '../../components/blocks/BrandLogo.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import HomeHero from '../../components/blocks/HomeHero.astro';
+import CategoryTiles from '../../components/blocks/CategoryTiles.astro';
+import ProductCarousel from '../../components/blocks/ProductCarousel.astro';
+import ExploreCardGrid from '../../components/blocks/ExploreCardGrid.astro';
+import TrustBar from '../../components/blocks/TrustBar.astro';
+import PosterHeader from '../../components/blocks/PosterHeader.astro';
+import Answer30s from '../../components/blocks/Answer30s.astro';
+import TestedProduct from '../../components/blocks/TestedProduct.astro';
+import SupplyGrid from '../../components/blocks/SupplyGrid.astro';
+import InTheBox from '../../components/blocks/InTheBox.astro';
+import BuySeparately from '../../components/blocks/BuySeparately.astro';
+import IconRow from '../../components/blocks/IconRow.astro';
+import NumberedSteps from '../../components/blocks/NumberedSteps.astro';
+import TroubleshootPanel from '../../components/blocks/TroubleshootPanel.astro';
+import ProductCompare from '../../components/blocks/ProductCompare.astro';
+import QuickPicks from '../../components/blocks/QuickPicks.astro';
+import MascotCallout from '../../components/blocks/MascotCallout.astro';
+import FaqExpress from '../../components/blocks/FaqExpress.astro';
+import KeyTakeaways from '../../components/blocks/KeyTakeaways.astro';
+import SeriesNext from '../../components/blocks/SeriesNext.astro';
+import AffiliateBanner from '../../components/blocks/AffiliateBanner.astro';
+import ProductBox from '../../components/ProductBox.astro';
+
+const guideProducts = guideRobotEnfant5Ans.products;
+---
+
+<StyleguideLayout>
+	<div class="sg-wrap">
+		<header class="sg-header">
+			<h1>Catalogue des blocs réutilisables</h1>
+			<p>
+				Validation visuelle avant déploiement sur ~3 300 pages (8 langues). Chaque section montre le composant
+				<code>src/components/blocks/</code> avec données d’exemple. Maquettes pilotes : accueil, Homey Pro, guide 5 ans.
+			</p>
+			<ul class="sg-toc">
+				{BLOCK_REGISTRY.map((b) => (
+					<li><a href={`#blk-${b.id}`}>{b.name}</a></li>
+				))}
+			</ul>
+		</header>
+
+		<section class="sg-section" id="blk-brand-logo">
+			<div class="sg-section__head">
+				<h2>BrandLogo</h2>
+				<p class="sg-section__meta">Maquette accueil · Point unique : <code>src/data/brandAssets.mjs</code></p>
+			</div>
+			<div class="sg-variants">
+				<div class="sg-variant">
+					<p class="sg-variant__label">Variante onDark (header/footer navy)</p>
+					<div class="sg-variant__preview sg-variant__preview--dark">
+						<BrandLogo variant="onDark" width={220} />
+					</div>
+				</div>
+				<div class="sg-variant">
+					<p class="sg-variant__label">Variante onLight (fond papier)</p>
+					<div class="sg-variant__preview">
+						<BrandLogo variant="onLight" width={200} />
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="sg-section" id="blk-site-chrome">
+			<div class="sg-section__head">
+				<h2>SiteHeader / SiteFooter</h2>
+				<p class="sg-section__meta">Maquette accueil · Header/Footer production (logo officiel à brancher)</p>
+			</div>
+			<div class="sg-variants">
+				<div class="sg-variant">
+					<p class="sg-variant__label">Header (desktop — scroll horizontal si étroit)</p>
+					<div class="sg-variant__preview sg-chrome">
+						<Header />
+					</div>
+				</div>
+				<div class="sg-variant">
+					<p class="sg-variant__label">Mobile 390px</p>
+					<div class="sg-variant__preview sg-variant__preview--mobile sg-chrome">
+						<Header />
+					</div>
+				</div>
+				<div class="sg-variant">
+					<p class="sg-variant__label">Footer</p>
+					<div class="sg-variant__preview">
+						<Footer />
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="sg-section" id="blk-home-hero">
+			<div class="sg-section__head">
+				<h2>HomeHero</h2>
+				<p class="sg-section__meta">Maquette accueil · Vidéo masquée tant que <code>HOME_HERO_VIDEO_URL</code> est vide</p>
+			</div>
+			<div class="sg-variants">
+				<div class="sg-variant">
+					<p class="sg-variant__label">Desktop — texte maquette FR</p>
+					<div class="sg-variant__preview sg-variant__preview--dark" style="padding:0">
+						<HomeHero
+							h1="Apprendre à programmer. Créer sans limites."
+							h1Em="Connecter son quotidien."
+							lead="Le site de référence pour la robotique éducative, la programmation, la domotique et les projets Maker."
+							ctaPrimary={{ label: 'Découvrir les guides', href: '/blog/' }}
+							ctaSecondary={{ label: 'Voir la vidéo (1 min)', href: '#video' }}
+							robotPanel={{ title: 'Robotique éducative', text: 'Des robots pour apprendre, dès 4 ans.' }}
+							domoPanel={{ title: 'Domotique & maison connectée', text: 'Automatisez, mesurez et pilotez votre maison.', href: '/domotique/', cta: 'Explorer' }}
+						/>
+					</div>
+				</div>
+				<div class="sg-variant">
+					<p class="sg-variant__label">Mobile 390px</p>
+					<div class="sg-variant__preview sg-variant__preview--mobile sg-variant__preview--dark" style="padding:0">
+						<HomeHero
+							h1="Apprendre à programmer."
+							h1Em="Créer sans limites."
+							lead="Robotique, programmation, domotique et Maker."
+							ctaPrimary={{ label: 'Découvrir les guides', href: '/blog/' }}
+							robotPanel={{ title: 'Robotique', text: 'Dès 4 ans.' }}
+							domoPanel={{ title: 'Domotique', text: 'Maison connectée.', href: '/domotique/', cta: 'Explorer' }}
+						/>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="sg-section" id="blk-category-tiles">
+			<div class="sg-section__head">
+				<h2>CategoryTiles</h2>
+				<p class="sg-section__meta">Maquette accueil · 4 couleurs (yellow, violet, mint, orange)</p>
+			</div>
+			<div class="sg-variants">
+				<div class="sg-variant">
+					<p class="sg-variant__label">Desktop</p>
+					<div class="sg-variant__preview">
+						<CategoryTiles tiles={SAMPLE_CATEGORY_TILES} />
+					</div>
+				</div>
+				<div class="sg-variant">
+					<p class="sg-variant__label">Mobile 390px</p>
+					<div class="sg-variant__preview sg-variant__preview--mobile">
+						<CategoryTiles tiles={SAMPLE_CATEGORY_TILES} />
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="sg-section" id="blk-product-carousel">
+			<div class="sg-section__head">
+				<h2>ProductCarousel</h2>
+				<p class="sg-section__meta">Maquette accueil · Badges, étoiles, prix indicatifs, CTA jaune</p>
+			</div>
+			<div class="sg-variants">
+				<div class="sg-variant">
+					<p class="sg-variant__label">4 produits + flèches</p>
+					<div class="sg-variant__preview">
+						<ProductCarousel
+							kicker="Sélection robotique & domotique"
+							title="Nos coups de cœur du moment"
+							lead="Modèles cités dans nos guides (exemples catalogue)."
+							products={SAMPLE_CAROUSEL}
+							disclosure="Liens affiliés Amazon : prix à vérifier chez le marchand."
+							priceDropsHref="/baisses-de-prix/"
+							priceDropsLabel="Voir les baisses de prix"
+						/>
+					</div>
+				</div>
+				<div class="sg-variant">
+					<p class="sg-variant__label">Mobile 390px</p>
+					<div class="sg-variant__preview sg-variant__preview--mobile">
+						<ProductCarousel title="Nos coups de cœur" products={SAMPLE_CAROUSEL.slice(0, 2)} />
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="sg-section" id="blk-explore-grid">
+			<div class="sg-section__head">
+				<h2>ExploreCardGrid + Newsletter</h2>
+				<p class="sg-section__meta">Maquette accueil · Formulaire remplacé par lien si <code>NEWSLETTER_ACTION_URL</code> vide</p>
+			</div>
+			<div class="sg-variants">
+				<div class="sg-variant">
+					<p class="sg-variant__label">Grille 4 cartes + encart</p>
+					<div class="sg-variant__preview">
+						<ExploreCardGrid
+							title="Explorez selon votre projet"
+							lead="Guides, comparatifs et tutoriels."
+							cards={SAMPLE_EXPLORE}
+							newsletter={{
+								title: 'Restez informé !',
+								lead: 'Nouveaux guides et bons plans.',
+								bullets: ['Nouveaux guides', 'Sélections produits', 'Bons plans'],
+							}}
+						/>
+					</div>
+				</div>
+				<div class="sg-variant">
+					<p class="sg-variant__label">Mobile 390px</p>
+					<div class="sg-variant__preview sg-variant__preview--mobile">
+						<ExploreCardGrid title="Explorez" cards={SAMPLE_EXPLORE.slice(0, 2)} newsletter={{ title: 'Restez informé !' }} />
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="sg-section" id="blk-trust-bar">
+			<div class="sg-section__head">
+				<h2>TrustBar</h2>
+				<p class="sg-section__meta">Maquette accueil · 4 piliers</p>
+			</div>
+			<div class="sg-variant">
+				<p class="sg-variant__label">Desktop / mobile</p>
+				<div class="sg-variant__preview">
+					<TrustBar items={SAMPLE_TRUST} />
+				</div>
+			</div>
+		</section>
+
+		<section class="sg-section" id="blk-poster-header">
+			<div class="sg-section__head">
+				<h2>PosterHeader</h2>
+				<p class="sg-section__meta">Maquettes Homey + guide 5 ans</p>
+			</div>
+			<div class="sg-variants">
+				<div class="sg-variant">
+					<p class="sg-variant__label">Domotique — avec sous-titre pilule</p>
+					<div class="sg-variant__preview sg-variant__preview--narrow">
+						<PosterHeader
+							h1="Test Homey Pro : déballage et installation"
+							subtitle="Partie 1 — contenu de la boîte, Wi-Fi Freebox, adaptateur Ethernet"
+							decoIcon="home"
+							author={{
+								...SAMPLE_AUTHOR,
+								metaHtml: SAMPLE_AUTHOR.updatedLabel,
+							}}
+						/>
+					</div>
+				</div>
+				<div class="sg-variant">
+					<p class="sg-variant__label">Guide achat</p>
+					<div class="sg-variant__preview sg-variant__preview--mobile">
+						<PosterHeader
+							h1="Quel robot choisir pour un enfant de 5 ans ?"
+							subtitle="Guide d’achat rapide — sans écran, simple et rassurant"
+							decoIcon="robot"
+							author={{ ...SAMPLE_AUTHOR, metaHtml: 'Mis à jour le 29 novembre 2026' }}
+						/>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="sg-section" id="blk-answer-30s">
+			<div class="sg-section__head">
+				<h2>Answer30s</h2>
+				<p class="sg-section__meta">Avec / sans image · tons mint et yellow</p>
+			</div>
+			<div class="sg-variants">
+				<div class="sg-variant">
+					<p class="sg-variant__label">Split + photo (Homey)</p>
+					<div class="sg-variant__preview guide-tpl--refonte">
+						<Answer30s
+							imageSrc="/images/domotique/homey/homey-pro-contenu-adaptateur-ethernet.webp"
+							imageAlt="Homey Pro et adaptateur Ethernet"
+						>
+							<p>Hub multi-protocoles, mais <strong>pas de RJ45</strong> dans la boîte ; l’adaptateur Ethernet se achète à part.</p>
+						</Answer30s>
+					</div>
+				</div>
+				<div class="sg-variant">
+					<p class="sg-variant__label">Sans image — fond jaune (guide)</p>
+					<div class="sg-variant__preview guide-tpl--refonte">
+						<Answer30s tone="yellow">
+							<p>Privilégiez un robot <strong>sans écran</strong> : <strong>Botley 2.0</strong> ou <strong>Code &amp; Go</strong> selon le budget.</p>
+						</Answer30s>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="sg-section" id="blk-tested-product">
+			<div class="sg-section__head">
+				<h2>TestedProduct</h2>
+				<p class="sg-section__meta">Prix et CTA depuis données review / prop <code>offer</code></p>
+			</div>
+			<div class="sg-variant">
+				<p class="sg-variant__label">Fiche produit testé</p>
+				<div class="sg-variant__preview guide-tpl--refonte">
+					<TestedProduct
+						offer={SAMPLE_OFFER_HOMEY}
+						subtitle="Centrale de la maison — comparaison HA / Jeedom / Homey"
+						transparency="Produit prêté par Athom pour ce test ; avis libre."
+					/>
+				</div>
+			</div>
+		</section>
+
+		<section class="sg-section" id="blk-supply-grid">
+			<div class="sg-section__head">
+				<h2>SupplyGrid</h2>
+				<p class="sg-section__meta">Testé + Dans la boîte + À acheter à part</p>
+			</div>
+			<div class="sg-variants">
+				<div class="sg-variant">
+					<p class="sg-variant__label">Desktop 3 colonnes</p>
+					<div class="sg-variant__preview guide-tpl--refonte">
+						<SupplyGrid>
+							<TestedProduct offer={SAMPLE_OFFER_HOMEY} />
+							<InTheBox
+								items={[
+									{ label: 'Homey Pro', image: '/images/domotique/homey/homey-pro-appareil-dans-boite.webp', imageAlt: '' },
+									{ label: 'Guide démarrage', image: '/images/domotique/homey/homey-pro-guide-demarrage.webp', imageAlt: '' },
+									{ label: 'Alimentation', image: '/images/domotique/homey/homey-pro-alimentation-boite.webp', imageAlt: '' },
+								]}
+							/>
+							<BuySeparately>
+								<ProductBox
+									productId="homey-pro-ethernet-adapter"
+									name="Homey Pro Ethernet Adapter"
+									asin="B0CDY2962D"
+									image="/images/domotique/homey/homey-pro-mini-adaptateur.webp"
+									description="Adaptateur USB-C → RJ45 officiel."
+									badge="À acheter à part"
+									priceRange="29,00 €"
+								/>
+							</BuySeparately>
+						</SupplyGrid>
+					</div>
+				</div>
+				<div class="sg-variant">
+					<p class="sg-variant__label">Mobile 390px</p>
+					<div class="sg-variant__preview sg-variant__preview--mobile guide-tpl--refonte">
+						<SupplyGrid>
+							<TestedProduct offer={SAMPLE_OFFER_HOMEY} />
+							<InTheBox items={['Boîtier', 'Notice', 'Alimentation']} />
+						</SupplyGrid>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="sg-section" id="blk-icon-row">
+			<div class="sg-section__head">
+				<h2>IconRow</h2>
+				<p class="sg-section__meta">Variantes protocols · checkpoints · trust (TrustBar)</p>
+			</div>
+			<div class="sg-variants">
+				<div class="sg-variant">
+					<p class="sg-variant__label">Protocoles (8 pastilles)</p>
+					<div class="sg-variant__preview guide-tpl--refonte">
+						<IconRow variant="protocols" protocols={SAMPLE_PROTOCOLS} />
+					</div>
+				</div>
+				<div class="sg-variant">
+					<p class="sg-variant__label">4 points à vérifier</p>
+					<div class="sg-variant__preview guide-tpl--refonte">
+						<IconRow variant="checkpoints" intro="Avant d’acheter à 5 ans." checkpoints={SAMPLE_CHECKPOINTS} />
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="sg-section" id="blk-numbered-steps">
+			<div class="sg-section__head">
+				<h2>NumberedSteps</h2>
+				<p class="sg-section__meta">Installation en 4 étapes — avec/sans visuel</p>
+			</div>
+			<div class="sg-variant">
+				<p class="sg-variant__label">4 cartes numérotées</p>
+				<div class="sg-variant__preview guide-tpl--refonte">
+					<NumberedSteps title="Installation en 4 étapes" steps={SAMPLE_STEPS} />
+				</div>
+			</div>
+		</section>
+
+		<section class="sg-section" id="blk-troubleshoot">
+			<div class="sg-section__head">
+				<h2>TroubleshootPanel</h2>
+				<p class="sg-section__meta">Galère Wi-Fi Freebox — problème / solution</p>
+			</div>
+			<div class="sg-variant">
+				<p class="sg-variant__label">Deux colonnes</p>
+				<div class="sg-variant__preview guide-tpl--refonte">
+					<TroubleshootPanel title="Galère Wi-Fi Freebox">
+						<div slot="problem">
+							<p>L’appli Homey refuse le mot de passe Freebox (« Est-ce vraiment le bon mot de passe ? »).</p>
+						</div>
+						<div slot="fix">
+							<ul>
+								<li>Redémarrer la Freebox</li>
+								<li>Forcer WPA2/WPA3</li>
+								<li>Tester en Ethernet avec l’adaptateur</li>
+							</ul>
+						</div>
+					</TroubleshootPanel>
+				</div>
+			</div>
+		</section>
+
+		<section class="sg-section" id="blk-product-compare">
+			<div class="sg-section__head">
+				<h2>ProductCompare</h2>
+				<p class="sg-section__meta">2 ou 3 fiches <code>GuideProductCard</code> — prix Amazon réels du template 5 ans</p>
+			</div>
+			<div class="sg-variants">
+				<div class="sg-variant">
+					<p class="sg-variant__label">2 produits (Botley vs Code &amp; Go)</p>
+					<div class="sg-variant__preview guide-tpl--refonte">
+						<ProductCompare
+							title="Deux robots, deux façons d’apprendre"
+							intro="Learning Resources — programmation sans écran."
+							products={guideProducts}
+							columns={2}
+						/>
+					</div>
+				</div>
+				<div class="sg-variant">
+					<p class="sg-variant__label">Mobile 390px — 1 colonne</p>
+					<div class="sg-variant__preview sg-variant__preview--mobile guide-tpl--refonte">
+						<ProductCompare products={[guideProducts[0]]} />
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="sg-section" id="blk-quick-picks">
+			<div class="sg-section__head">
+				<h2>QuickPicks</h2>
+				<p class="sg-section__meta">Notre choix rapide — layout row / list</p>
+			</div>
+			<div class="sg-variants">
+				<div class="sg-variant">
+					<p class="sg-variant__label">Rangée 3 cartes</p>
+					<div class="sg-variant__preview guide-tpl--refonte">
+						<QuickPicks picks={SAMPLE_QUICK_PICKS} layout="row" />
+					</div>
+				</div>
+				<div class="sg-variant">
+					<p class="sg-variant__label">Liste verticale</p>
+					<div class="sg-variant__preview guide-tpl--refonte">
+						<QuickPicks picks={SAMPLE_QUICK_PICKS} layout="list" showMascot={false} />
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="sg-section" id="blk-mascot-callout">
+			<div class="sg-section__head">
+				<h2>MascotCallout</h2>
+				<p class="sg-section__meta">Alerte, astuce, info</p>
+			</div>
+			<div class="sg-variants">
+				<div class="sg-variant">
+					<p class="sg-variant__label">Warning + mascotte alerte</p>
+					<div class="sg-variant__preview">
+						<MascotCallout variant="alerte" tone="warning">
+							<p><strong>L’adaptateur Ethernet n’est pas dans le carton.</strong></p>
+						</MascotCallout>
+					</div>
+				</div>
+				<div class="sg-variant">
+					<p class="sg-variant__label">Astuce</p>
+					<div class="sg-variant__preview">
+						<MascotCallout variant="idee" tone="tip">
+							<p>Commencez par deux petits défis réussis plutôt qu’un long parcours.</p>
+						</MascotCallout>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="sg-section" id="blk-faq-express">
+			<div class="sg-section__head">
+				<h2>FaqExpress</h2>
+				<p class="sg-section__meta">Q / R en grille</p>
+			</div>
+			<div class="sg-variant">
+				<p class="sg-variant__label">2 paires</p>
+				<div class="sg-variant__preview guide-tpl--refonte">
+					<FaqExpress
+						items={[
+							{ question: 'Faut-il un écran ?', answer: '<p>Non : Botley et Code &amp; Go se programment au sol.</p>' },
+							{ question: 'Quel âge ?', answer: '<p>5 à 7 ans pour Botley ; Code &amp; Go dès 4 ans.</p>' },
+						]}
+					/>
+				</div>
+			</div>
+		</section>
+
+		<section class="sg-section" id="blk-key-takeaways">
+			<div class="sg-section__head">
+				<h2>KeyTakeaways</h2>
+				<p class="sg-section__meta">À retenir — 3 cartes</p>
+			</div>
+			<div class="sg-variant">
+				<p class="sg-variant__label">Homey</p>
+				<div class="sg-variant__preview guide-tpl--refonte">
+					<KeyTakeaways
+						items={[
+							{ icon: 'spark', title: 'Hub très polyvalent', text: 'Zigbee, Matter, Z-Wave…' },
+							{ icon: 'shield', title: 'Installation simple', text: 'Assistant clair dans l’appli.' },
+							{ icon: 'bulb', title: 'Ethernet à part', text: 'Prévoir l’adaptateur officiel.' },
+						]}
+					/>
+				</div>
+			</div>
+		</section>
+
+		<section class="sg-section" id="blk-series-next">
+			<div class="sg-section__head">
+				<h2>SeriesNext</h2>
+				<p class="sg-section__meta">La suite du test</p>
+			</div>
+			<div class="sg-variant">
+				<p class="sg-variant__label">Lien interne + vignette</p>
+				<div class="sg-variant__preview guide-tpl--refonte">
+					<SeriesNext
+						heading="Porte de garage connectée : relais NodOn et Homey Pro"
+						href="/domotique/porte-garage-connectee-nodon-homey/"
+						thumbnailSrc="/images/blog-thumbnails/porte-garage-connectee-nodon-homey.webp"
+					>
+						Partie 2 du test Homey
+					</SeriesNext>
+				</div>
+			</div>
+		</section>
+
+		<section class="sg-section" id="blk-affiliate-banner">
+			<div class="sg-section__head">
+				<h2>AffiliateBanner</h2>
+				<p class="sg-section__meta">Pied d’article</p>
+			</div>
+			<div class="sg-variant">
+				<p class="sg-variant__label">Pleine largeur</p>
+				<div class="sg-variant__preview" style="padding:0">
+					<AffiliateBanner />
+				</div>
+			</div>
+		</section>
+
+		<aside class="sg-reserved">
+			<h2>Blocs réservés (prochain lot)</h2>
+			<ul>
+				{BLOCK_REGISTRY_RESERVED.map((r) => (
+					<li><strong>{r.name}</strong> — {r.note}</li>
+				))}
+			</ul>
+			<p>Nommage : un fichier <code>src/components/blocks/&lt;Nom&gt;.astro</code>, entrée dans <code>blockRegistry.mjs</code>, section sur cette page.</p>
+		</aside>
+	</div>
+</StyleguideLayout>

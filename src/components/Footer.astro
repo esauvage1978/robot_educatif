@@ -1,13 +1,12 @@
 ---
-import { Image } from 'astro:assets';
 import CookieConsentBanner from './CookieConsentBanner.astro';
+import BrandLogo from './blocks/BrandLogo.astro';
 import GoogleAnalytics from './GoogleAnalytics.astro';
 import AffiliateClickTracker from './AffiliateClickTracker.astro';
 import ManusoOutboundClickTracker from './ManusoOutboundClickTracker.astro';
 import ManusoAmazonChoice from './ManusoAmazonChoice.astro';
 import PagePathViewTracker from './PagePathViewTracker.astro';
 import { withBase } from '../lib/siteUrl';
-import logoA from '../assets/logo-a.svg';
 
 interface Props {
 	/** Pages article : true pour ne pas doubler les vues (déjà comptées par ArticleEngagement). */
@@ -92,14 +91,7 @@ const bfHref = isNl
 <footer data-pagefind-ignore="all">
 	<div class="footer-inner">
 		<div class="footer-brand">
-			<Image
-				src={logoA}
-				alt="ROBOT éducatif"
-				width={230}
-				height={45}
-				loading="lazy"
-				decoding="async"
-			/>
+			<BrandLogo variant="onDark" width={230} />
 			<p class="footer-tagline">{isNl ? "Kiezen en leren met de juiste educatieve robots" : isIt ? "Scegliere e imparare con i robot educativi giusti" : isEs ? "Elegir y aprender con los robots educativos adecuados" : isDe ? "Mit den richtigen Lernrobotern auswählen und lernen" : isAnglo ? "Choosing and learning with the right educational robots" : "Choisir et apprendre avec les bons robots éducatifs"}</p>
 			<div class="social-links">
 				<a href="https://youtube.com/@roboteducatif6268" target="_blank" rel="noopener noreferrer" aria-label="YouTube">

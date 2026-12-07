@@ -1,0 +1,29 @@
+---
+import { blocksUi } from '../../lib/blocksUi.mjs';
+
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	title?: string;
+	tone?: 'coral' | 'yellow';
+}
+const { lang = 'fr', title, tone = 'coral' } = Astro.props;
+const L = blocksUi(lang);
+---
+<section class:list={['re-art', 're-troubleshoot', 'blk-troubleshoot', tone === 'yellow' && 'blk-troubleshoot--yellow']} aria-labelledby="blk-trouble-title">
+	<h2 id="blk-trouble-title" class="re-art__title">{title ?? L.troubleshoot}</h2>
+	<div class="blk-troubleshoot__grid">
+		<div class="blk-troubleshoot__col blk-troubleshoot__col--problem">
+			<h3 class="blk-troubleshoot__label">Problème</h3>
+			<slot name="problem" />
+		</div>
+		<div class="blk-troubleshoot__col blk-troubleshoot__col--fix">
+			<h3 class="blk-troubleshoot__label">Solution</h3>
+			<slot name="fix" />
+		</div>
+	</div>
+	{Astro.slots.has('note') && (
+		<div class="blk-troubleshoot__note">
+			<slot name="note" />
+		</div>
+	)}
+</section>

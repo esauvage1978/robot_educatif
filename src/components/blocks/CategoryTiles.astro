@@ -1,0 +1,50 @@
+---
+import { withBase } from '../../lib/siteUrl';
+import ReIcon from '../icons/ReIcon.astro';
+
+export interface CategoryTile {
+	title: string;
+	text: string;
+	href: string;
+	theme: 'yellow' | 'violet' | 'mint' | 'orange';
+	icon: 'robot' | 'code' | 'home' | 'chip';
+}
+
+interface Props {
+	tiles: CategoryTile[];
+	ariaLabel?: string;
+}
+const { tiles, ariaLabel = 'Rubriques' } = Astro.props;
+
+const themeMap: Record<string, { bg: string; border: string }> = {
+	yellow: { bg: '#fff6d6', border: '#ffd35a' },
+	violet: { bg: '#eee9ff', border: '#c4b5ff' },
+	mint: { bg: '#e1faf5', border: '#48e5cb' },
+	orange: { bg: '#ffece6', border: '#ffb4a8' },
+};
+---
+<nav class="blk-cat-tiles" aria-label={ariaLabel}>
+	<ul class="blk-cat-tiles__row">
+		{tiles.map((tile) => {
+			const th = themeMap[tile.theme] || themeMap.violet;
+			return (
+				<li>
+					<a
+						class="blk-cat-tiles__tile"
+						href={tile.href.startsWith('#') ? tile.href : withBase(tile.href)}
+						style={`--tile-bg:${th.bg};--tile-border:${th.border}`}
+					>
+						<span class="blk-cat-tiles__icon" aria-hidden="true">
+							<ReIcon name={tile.icon === 'chip' ? 'chip' : tile.icon === 'home' ? 'home' : tile.icon === 'code' ? 'code' : 'robot'} size={28} />
+						</span>
+						<span class="blk-cat-tiles__text">
+							<strong>{tile.title}</strong>
+							<span>{tile.text}</span>
+						</span>
+						<ReIcon name="chevron" size={22} class="blk-cat-tiles__chev" />
+					</a>
+				</li>
+			);
+		})}
+	</ul>
+</nav>
