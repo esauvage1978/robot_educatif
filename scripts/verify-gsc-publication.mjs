@@ -18,7 +18,7 @@ const dist = distOnlySrc
 	? null
 	: path.resolve(ROOT, mode && mode !== 'src-only' ? mode : 'dist');
 
-const HREFLANG_HEAD = { fr: 'fr', en: 'en', uk: 'en-GB', ca: 'en-CA', de: 'de', it: 'it', es: 'es', nl: 'nl', us: 'en-US' };
+const HREFLANG_HEAD = { fr: 'fr', en: 'en', uk: 'en-GB', ca: 'en-CA', frCa: 'fr-CA', de: 'de', it: 'it', es: 'es', nl: 'nl', us: 'en-US' };
 const HREFLANG_EXPECTED = new Set(Object.values(HREFLANG_HEAD));
 
 /**
