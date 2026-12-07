@@ -21,9 +21,9 @@ const { title, items, columns = 3 } = Astro.props;
 			return (
 				<li>
 					<figure class="blk-gallery__item">
-						<a href={src} target="_blank" rel="noopener">
+						<button type="button" class="zoom-btn" data-zoom data-zoom-group="unbox-gallery" data-caption={item.caption || item.alt}>
 							<img src={src} alt={item.alt} width="400" height="300" loading="lazy" decoding="async" />
-						</a>
+						</button>
 						{item.caption && <figcaption>{item.caption}</figcaption>}
 					</figure>
 				</li>

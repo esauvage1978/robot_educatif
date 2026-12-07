@@ -1,0 +1,23 @@
+---
+import CatalogArticleToc from './CatalogArticleToc.astro';
+import type { TocItem } from './CatalogArticleToc.astro';
+
+interface Props {
+	catalog?: boolean;
+	items?: TocItem[];
+}
+const { catalog = false, items = [] } = Astro.props;
+---
+{
+	catalog ? (
+		<CatalogArticleToc items={items}>
+			<div class="gt-body__main wide">
+				<slot />
+			</div>
+		</CatalogArticleToc>
+	) : (
+		<div class="gt-body__main">
+			<slot />
+		</div>
+	)
+}

@@ -1,0 +1,15 @@
+---
+interface Props {
+	h1: string;
+	subtitle?: string;
+	byline: string;
+}
+const { h1, subtitle, byline } = Astro.props;
+---
+<div class="ph-head" role="banner">
+	<div class="ttl">
+		<h1>{h1}</h1>
+		{subtitle && <span class="sub">{subtitle}</span>}
+		<div class="by" set:html={byline} />
+	</div>
+</div>

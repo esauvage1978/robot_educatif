@@ -1,26 +1,20 @@
 /**
- * Gabarit d'article RRI-17 (opt-in) — seuls les pilotes listés utilisent les composants src/components/article/.
+ * Pilotes catalogue validés (blocs-robot-educatif.html) — uniquement ces pages FR.
  */
 import { DOMOTIQUE_SLUGS } from './domotiqueI18n.mjs';
 
-/** Slugs FR canoniques des articles pilotes passe 3. */
-export const ARTICLE_REFONTE_FR_SLUGS = new Set([
+/** Articles live avec gabarit catalogue (45 blocs). */
+export const CATALOG_PILOT_FR_SLUGS = new Set([
+	'robot-enfant-4-ans',
 	'test-homey-pro-deballage-installation',
-	'quel-robot-acheter-enfant-5-ans-guide-achat',
 ]);
 
-/** Chemins dist/HTML témoins (toutes langues connues). */
+/** @deprecated — alias pilotes catalogue */
+export const ARTICLE_REFONTE_FR_SLUGS = CATALOG_PILOT_FR_SLUGS;
+
 export const ARTICLE_REFONTE_WITNESS_PATHS = [
+	'/robot-enfant-4-ans/index.html',
 	'/domotique/test-homey-pro-deballage-installation/index.html',
-	'/en/smart-home/homey-pro-unboxing-setup/index.html',
-	'/de/smart-home/homey-pro-auspacken-einrichtung/index.html',
-	'/it/domotica/test-homey-pro-unboxing-installazione/index.html',
-	'/es/domotica/test-homey-pro-unboxing-instalacion/index.html',
-	'/quel-robot-acheter-enfant-5-ans-guide-achat/index.html',
-	'/en/best-robot-for-a-5-year-old/index.html',
-	'/de/lernroboter-5-jahre/index.html',
-	'/it/robot-programmabile-5-anni/index.html',
-	'/es/robot-programable-5-anos/index.html',
 ];
 
 const HOMEY_I18N_SLUGS = new Set([
@@ -28,13 +22,6 @@ const HOMEY_I18N_SLUGS = new Set([
 	'homey-pro-auspacken-einrichtung',
 	'test-homey-pro-unboxing-installazione',
 	'test-homey-pro-unboxing-instalacion',
-]);
-
-const GUIDE_5_I18N_SLUGS = new Set([
-	'best-robot-for-a-5-year-old',
-	'lernroboter-5-jahre',
-	'robot-programmabile-5-anni',
-	'robot-programable-5-anos',
 ]);
 
 function normalizePath(pathname) {
@@ -54,35 +41,31 @@ export function frSlugFromPagePath(pathname) {
 	const p = normalizePath(pathname);
 	if (p.startsWith('/domotique/')) {
 		const s = slugFromPagePath(p);
-		return ARTICLE_REFONTE_FR_SLUGS.has(s) ? s : null;
-	}
-	for (const [frSlug, locales] of Object.entries(DOMOTIQUE_SLUGS)) {
-		if (!ARTICLE_REFONTE_FR_SLUGS.has(frSlug)) continue;
-		for (const loc of Object.values(locales)) {
-			if (p.endsWith(`/${loc}`)) return frSlug;
-		}
+		return CATALOG_PILOT_FR_SLUGS.has(s) ? s : null;
 	}
 	const tail = slugFromPagePath(p);
-	if (tail === 'quel-robot-acheter-enfant-5-ans-guide-achat') return tail;
-	if (GUIDE_5_I18N_SLUGS.has(tail)) return 'quel-robot-acheter-enfant-5-ans-guide-achat';
+	if (tail === 'robot-enfant-4-ans') return tail;
 	if (HOMEY_I18N_SLUGS.has(tail)) return 'test-homey-pro-deballage-installation';
 	return null;
 }
 
-/** @param {{ articleTheme?: string }} [frontmatter] */
-export function isArticleRefonte({ slug, pathname, frontmatter } = {}) {
-	if (frontmatter?.articleTheme === 'refonte') return true;
-	if (slug && ARTICLE_REFONTE_FR_SLUGS.has(slug)) return true;
+export function isCatalogPilot({ slug, pathname, frontmatter } = {}) {
+	if (slug && CATALOG_PILOT_FR_SLUGS.has(slug)) return true;
 	const tail = slug || slugFromPagePath(pathname || '');
-	if (HOMEY_I18N_SLUGS.has(tail) || GUIDE_5_I18N_SLUGS.has(tail)) return true;
+	if (tail === 'robot-enfant-4-ans') return true;
+	if (tail === 'test-homey-pro-deballage-installation') return true;
 	const fr = frSlugFromPagePath(pathname || '');
-	return Boolean(fr && ARTICLE_REFONTE_FR_SLUGS.has(fr));
+	return Boolean(fr && CATALOG_PILOT_FR_SLUGS.has(fr));
 }
 
-export function articleRefonteFrSlug({ slug, pathname, frontmatter } = {}) {
-	if (slug && ARTICLE_REFONTE_FR_SLUGS.has(slug)) return slug;
+/** Pilotes catalogue uniquement — ne pas activer sur les autres pages refonte legacy. */
+export function isArticleRefonte(opts = {}) {
+	return isCatalogPilot(opts);
+}
+
+export function articleRefonteFrSlug({ slug, pathname } = {}) {
+	if (slug && CATALOG_PILOT_FR_SLUGS.has(slug)) return slug;
 	const fr = frSlugFromPagePath(pathname || '');
-	if (fr && ARTICLE_REFONTE_FR_SLUGS.has(fr)) return fr;
-	if (frontmatter?.articleTheme === 'refonte' && slug) return slug;
+	if (fr && CATALOG_PILOT_FR_SLUGS.has(fr)) return fr;
 	return null;
 }

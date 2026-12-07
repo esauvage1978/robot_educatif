@@ -69,10 +69,11 @@ const hasMeta = Astro.slots.has('meta');
 const hasBefore = Astro.slots.has('before');
 const hasEngageRow = Astro.slots.has('engage-row');
 const refonteShell = variant === 'domotique-refonte';
-const heroMedia = hasMedia && !refonteShell;
+const catalogShell = variant === 'domotique-catalog';
+const heroMedia = hasMedia && !refonteShell && !catalogShell;
 ---
 
-<main class:list={['guide-tpl', 'guide-tpl--article', refonteShell && 'guide-tpl--refonte']} data-guide-template={`${variant}-v1`}>
+<main class:list={['guide-tpl', 'guide-tpl--article', (refonteShell || catalogShell) && 'guide-tpl--refonte']} data-guide-template={`${variant}-v1`}>
 	<div class="gt-wrap">
 		{Astro.slots.has('breadcrumb') ? (
 			<slot name="breadcrumb" />
@@ -93,6 +94,8 @@ const heroMedia = hasMedia && !refonteShell;
 				</nav>
 			)
 		)}
+
+		{catalogShell && Astro.slots.has('poster') && <slot name="poster" />}
 
 		{refonteShell ? (
 			<HeroBands class="gt-hero gt-hero--text gt-hero--refonte" mascot="smart-home">

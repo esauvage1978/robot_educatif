@@ -38,7 +38,12 @@ import { isFrCulturaBannerSlug } from '../lib/culturaBannerPaths.mjs';
 import { categoryToSlug } from '../lib/categories';
 import { withBase } from '../lib/siteUrl';
 import type { GuideTemplate } from '../data/guideTemplates/types';
-import { isArticleRefonte } from '../lib/articleRefonte.mjs';
+import { isArticleRefonte, isCatalogPilot } from '../lib/articleRefonte.mjs';
+import CatalogPilotAssets from '../components/catalog/CatalogPilotAssets.astro';
+import ArticlePosterGuide from '../components/catalog/ArticlePosterGuide.astro';
+import CatalogBodyWrap from '../components/catalog/CatalogBodyWrap.astro';
+import CatalogEditorialRating from '../components/catalog/CatalogEditorialRating.astro';
+import ReSectionTitle from '../components/catalog/ReSectionTitle.astro';
 import QuickPicks from '../components/article/QuickPicks.astro';
 import WarningBand from '../components/article/WarningBand.astro';
 import ArticleMascotTip from '../components/article/ArticleMascotTip.astro';
@@ -108,7 +113,15 @@ const showCulturaBanners = isFr && isFrCulturaBannerSlug(articleSlug);
    « À lire aussi » éditorial, liens de l'ancienne colonne, partage, suivre, notation, question, vues. */
 const articlePath = Astro.props.articlePath ?? `/${articleSlug}/`;
 const articleRefonte = isArticleRefonte({ slug: articleSlug, pathname: articlePath });
+const catalogPilot = isCatalogPilot({ slug: articleSlug, pathname: articlePath });
 const gscIntent = isFr ? gscIntentForSlug(articleSlug) : null;
+const catalogToc = [
+	{ href: '#cat-answer', label: guide.answer.title },
+	{ href: '#cat-points', label: guide.pointsTitle },
+	{ href: '#modeles', label: guide.productsTitle },
+	...(gscIntent ? [{ href: '#cat-prices', label: 'Comparer les prix du jour' }] : []),
+	{ href: '#cat-faq', label: guide.faqTitle },
+];
 const noelHref = NOEL_PATHS.fr;
 const chooseRobotAges = isFr ? CHOOSE_ROBOT_SLUGS[articleSlug] : undefined;
 const supabaseUrl = import.meta.env.PUBLIC_SUPABASE_URL?.replace(/\/$/, '') ?? '';
@@ -136,6 +149,7 @@ const stripHtml = (s: string) =>
 const faqSchema = guide.faq.map((f) => ({ question: f.question, answer: stripHtml(f.answerHtml) }));
 const shownDate = updatedDate ?? pubDate;
 const dateLabel = shownDate.toLocaleDateString(UI.dateLocale, { day: 'numeric', month: 'long', year: 'numeric' });
+const posterByline = `Par <a href="${withBase('/about/')}">Emmanuel Sauvage</a> · ${UI.updated} <time datetime="${shownDate.toISOString()}">${dateLabel}</time>${minutes ? ` · ${minutes} ${UI.minRead}` : ''}`;
 const ogImage = guide.illustration.src;
 const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 ---
@@ -175,9 +189,10 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 				<StructuredDataFaq items={faqSchema} />
 			</>
 		)}
+		{catalogPilot && <CatalogPilotAssets />}
 	</head>
 
-	<body class:list={['guide-tpl-body', articleRefonte && 'article-refonte--on']}>
+	<body class:list={['guide-tpl-body', articleRefonte && 'article-refonte--on', catalogPilot && 'catalog-pilot']}>
 		<Header />
 		<main
 			class:list={['guide-tpl', articleRefonte && 'guide-tpl--refonte']}
@@ -199,7 +214,9 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 					</ol>
 				</nav>
 
-				{articleRefonte ? (
+				{catalogPilot ? (
+					<ArticlePosterGuide h1={guide.h1} subtitle={guide.lede} byline={posterByline} />
+				) : articleRefonte ? (
 				<PosterHeader
 					class="gt-hero gt-hero--refonte"
 					h1={guide.h1}
@@ -296,12 +313,14 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 				)}
 
 				<div class="gt-body">
-					<div class="gt-body__main">
+					<CatalogBodyWrap catalog={catalogPilot} items={catalogToc}>
 				{articleRefonte ? (
 					<>
+						<section id="cat-answer">
+						{catalogPilot && <ReSectionTitle variant="y" icon="ti-watch" title={guide.answer.title} />}
 						<Answer30s
 							lang={lang}
-							title={guide.answer.title}
+							title={catalogPilot ? undefined : guide.answer.title}
 							imageSrc={guide.illustration.src}
 							imageAlt={guide.illustration.alt}
 						>
@@ -321,6 +340,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 								{guide.answer.ctaLabel} <GuideIcon name="arrow" size={18} />
 							</a>
 						</div>
+						</section>
 					</>
 				) : (
 					<section class="gt-answer" aria-labelledby="gt-answer-title">
@@ -349,13 +369,16 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 				)}
 
 				{articleRefonte ? (
+					<section id="cat-points">
+					{catalogPilot && <ReSectionTitle variant="v" icon="ti-target" title={guide.pointsTitle} />}
 					<IconRow
 						lang={lang}
 						variant="checkpoints"
-						title={guide.pointsTitle}
+						title={catalogPilot ? undefined : guide.pointsTitle}
 						intro={guide.pointsIntro}
 						checkpoints={guide.points.map((p) => ({ icon: p.icon, title: p.title, text: p.text }))}
 					/>
+					</section>
 				) : (
 					<section class="gt-points" aria-labelledby="gt-points-title">
 						<h2 id="gt-points-title" class="gt-h2">{guide.pointsTitle}</h2>
@@ -387,13 +410,31 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 				{articleRefonte ? (
 					<>
 						{guide.products.some((p) => p.asin) && <AffiliateDisclosure variant="compact" locale={lang} />}
+						<div id="modeles">
+						{catalogPilot && <ReSectionTitle variant="v" icon="ti-robot" title={guide.productsTitle} />}
 						<ProductCompare
 							lang={lang}
 							market={market}
 							products={guide.products}
-							title={guide.productsTitle}
+							title={catalogPilot ? undefined : guide.productsTitle}
 							intro={guide.productsIntro}
 						/>
+						</div>
+						{catalogPilot && articleSlug === 'robot-enfant-4-ans' && (
+							<CatalogEditorialRating
+								chipLabel="Jeu de critères · robot éducatif"
+								productLabel="Guide 4 ans (exemple Code & Go)"
+								score={4.3}
+								verdict="Robots sans écran adaptés aux tout-petits, avec adulte à côté."
+								criteria={[
+									{ label: 'Pédagogie', score: 4.6 },
+									{ label: 'Autonomie', score: 4.0 },
+									{ label: 'Solidité', score: 4.5 },
+									{ label: 'Simplicité', score: 4.4 },
+									{ label: 'Rapport qualité / prix', score: 4.1 },
+								]}
+							/>
+						)}
 					</>
 				) : (
 					<section class="gt-products" id="modeles" aria-labelledby="gt-products-title">
@@ -411,6 +452,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 				) : null}
 
 				{gscIntent && (articleRefonte ? (
+					<div id="cat-prices">
 					<PriceTodayModule
 						title="Comparer les prix du jour et les boutiques"
 						intro="Les prix bougent souvent avant Noël. Ce comparatif reprend les modèles du guide avec le dernier prix relevé sur Amazon.fr et les autres boutiques partenaires où les trouver."
@@ -420,6 +462,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 							{!gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
 						</div>
 					</PriceTodayModule>
+					</div>
 				) : (
 					<section class="gt-compare" aria-labelledby="gt-compare-title">
 						<h2 id="gt-compare-title" class="gt-h2">Comparer les prix du jour et les boutiques</h2>
@@ -443,8 +486,12 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 
 				{articleRefonte && guide.warningBandHtml && <WarningBand html={guide.warningBandHtml} />}
 
-				<section class="gt-faq" aria-labelledby="gt-faq-title">
-					<h2 id="gt-faq-title" class="gt-h2">{guide.faqTitle}</h2>
+				<section class="gt-faq" id="cat-faq" aria-labelledby="gt-faq-title">
+					{catalogPilot ? (
+						<ReSectionTitle variant="fq" icon="ti-faq" title={guide.faqTitle} />
+					) : (
+						<h2 id="gt-faq-title" class="gt-h2">{guide.faqTitle}</h2>
+					)}
 					<div class="gt-faq__list">
 						{guide.faq.map((f) => (
 							<details class="gt-fold gt-fold--faq">
@@ -499,7 +546,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 					{isFr ? <GuidePageRating /> : <PageRatingWidget lang={lang} />}
 					<ArticleQuestionForm lang={lang} pageTitle={title} />
 				</section>
-					</div>
+					</CatalogBodyWrap>
 				</div>
 			</div>
 		</main>
