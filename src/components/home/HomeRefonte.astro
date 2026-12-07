@@ -17,6 +17,10 @@ import FormattedDate from '../FormattedDate.astro';
 import Mascot from '../Mascot.astro';
 import ReIcon from '../icons/ReIcon.astro';
 import HomeVisualDecor from './HomeVisualDecor.astro';
+import HomeHero from '../blocks/HomeHero.astro';
+import CategoryTiles from '../blocks/CategoryTiles.astro';
+import type { CategoryTile } from '../blocks/CategoryTiles.astro';
+import { homeMockupHero } from '../../data/homeMockupHeroI18n.mjs';
 
 export interface LatestItem {
 	href: string;
@@ -73,118 +77,52 @@ const exploreItems = (v2.exploreItems || []).map((item) => ({
 const trustBlocks = v2.trust || [];
 const latestAllHref = t.latest?.allHref;
 const latestAllLabel = t.latest?.all;
+const mockupHero = homeMockupHero(lang);
+const themeToTile: Record<string, CategoryTile['theme']> = {
+	coral: 'yellow',
+	mint: 'violet',
+	violet: 'mint',
+	maker: 'orange',
+};
+const iconToTile: Record<string, CategoryTile['icon']> = {
+	coral: 'robot',
+	mint: 'robot',
+	violet: 'code',
+	maker: 'chip',
+};
+const categoryTiles: CategoryTile[] = univers.items.map((u) => ({
+	title: u.title,
+	text: u.text,
+	href: href(u.href),
+	theme: themeToTile[u.theme] || 'violet',
+	icon: iconToTile[u.theme] || 'robot',
+}));
+const authorMeta = [
+	guideCount ? `<strong>${guideCount}</strong> ${t.hero.guidesLabel}` : '',
+	t.hero.methodLabel ? `<a href="${withBase(t.hero.methodHref)}">${t.hero.methodLabel}</a>` : '',
+].filter(Boolean).join(' · ');
 ---
-<section class="rh rh--visual" aria-labelledby="rh-title">
-	<div class="rh__banner">
-		<HomeVisualDecor />
-		<div class="rh__banner-in">
-			<div class="rh__col rh__col--text">
-				<p class="rh__kicker">{v2.heroKicker}</p>
-				<h1 id="rh-title">{h1}{h1Em && <> <em>{h1Em}</em></>}{h1After && <> {h1After}</>}</h1>
-				<p class="rh__lead">{t.hero.lead}</p>
-				<div class="rh__ctas">
-					<a class="re-btn rh__cta-main" href={withBase(t.hero.cta1Href)}>
-						<ReIcon name="rocket" size={20} />
-						{t.hero.cta1}
-					</a>
-					<a class="re-btn re-btn--ghost" href={href(t.hero.cta2Href || '#par-age')}>
-						<ReIcon name="play" size={18} />
-						{t.hero.cta2}
-					</a>
-				</div>
-				<p class="rh__meta">
-					{guideCount ? <span><strong>{guideCount}</strong> {t.hero.guidesLabel}</span> : null}
-					{t.hero.methodLabel && <a class="re-link" href={withBase(t.hero.methodHref)}>{t.hero.methodLabel}</a>}
-				</p>
-			</div>
-			<div class="rh__col rh__col--bot">
-				<div class="rh__robotique-panel" aria-hidden="true">
-					<span class="rh__mini-icon"><ReIcon name="robot" size={22} /></span>
-					<strong>{univers.items[0]?.title || v2.pillarRobotTitle}</strong>
-					<p>{univers.items[0]?.text}</p>
-				</div>
-				<div class="rh__bot-stage">
-					{hero && (
-						hero.href ? (
-							<a class="rh__robot-link" href={href(hero.href)} rel="sponsored nofollow noopener" target={hero.href.startsWith('/') ? undefined : '_blank'}>
-								<img
-									class="rh__robot-photo"
-									src={withBase(hero.image)}
-									alt={hero.name}
-									width="280"
-									height="200"
-									loading="eager"
-									decoding="async"
-								/>
-							</a>
-						) : (
-							<img
-								class="rh__robot-photo"
-								src={withBase(hero.image)}
-								alt={hero.name}
-								width="280"
-								height="200"
-								loading="eager"
-								decoding="async"
-							/>
-						)
-					)}
-					<div class="rh__bot-mascot">
-						<div class="rh__halo" aria-hidden="true" />
-						<Mascot variant="accueil" size="xl" alt="" class="rh__mascot-xl" eager />
-					</div>
-				</div>
-			</div>
-			<div class="rh__col rh__col--domo">
-				<article class="rh__domo-panel">
-					<EdImg
-						base="/images/editorial/re-domotique"
-						ratio="4/3"
-						alt=""
-						label={t.ill}
-						sizes="(min-width: 1100px) 380px, 45vw"
-						class="rh__domo-img"
-					/>
-					<div class="rh__domo-overlay">
-						<span class="rh__float rh__float--1"><ReIcon name="thermo" size={18} /></span>
-						<span class="rh__float rh__float--2"><ReIcon name="bulb" size={18} /></span>
-						<span class="rh__float rh__float--3"><ReIcon name="wifi" size={18} /></span>
-						<div class="rh__domo-copy">
-							<span class="rh__mini-icon rh__mini-icon--light"><ReIcon name="home" size={20} /></span>
-							<strong>{v2.pillarDomoTitle}</strong>
-							<p>{v2.pillarDomoText}</p>
-							<a class="re-btn re-btn--teal re-btn--sm" href={withBase(v2.pillarDomoHref)}>{v2.pillarDomoCta}</a>
-						</div>
-					</div>
-				</article>
-			</div>
-		</div>
-	</div>
-	<nav class="rh__univers" aria-label={univers.title}>
-		<ul class="rh__univers-row">
-			{univers.items.map((u, i) => {
-				const theme = universTileTheme[u.theme] || universTileTheme.violet;
-				const icon = UNIVERS_ICON[u.theme] || (i % 2 === 0 ? 'robot' : 'code');
-				return (
-					<li>
-						<a
-							class="rh__utile"
-							href={href(u.href)}
-							style={`--tile-bg:${theme.bg};--tile-border:${theme.border}`}
-						>
-							<span class="rh__utile-icon"><ReIcon name={icon === 'chip' ? 'chip' : icon === 'code' ? 'code' : u.theme === 'maker' ? 'chip' : 'robot'} size={28} /></span>
-							<span class="rh__utile-text">
-								<strong>{u.title}</strong>
-								<span>{u.text}</span>
-							</span>
-							<ReIcon name="chevron" size={22} class="rh__utile-chev" />
-						</a>
-					</li>
-				);
-			})}
-		</ul>
-	</nav>
-</section>
+<HomeHero
+	h1={mockupHero.h1}
+	h1Em={mockupHero.h1Em}
+	lead={mockupHero.lead}
+	ctaPrimary={{ label: t.hero.cta1, href: t.hero.cta1Href }}
+	ctaSecondary={{ label: mockupHero.ctaSecondary, href: t.hero.cta2Href || '#par-age' }}
+	robotPanel={{
+		title: univers.items[0]?.title || v2.pillarRobotTitle,
+		text: univers.items[0]?.text || v2.pillarRobotText,
+	}}
+	domoPanel={{
+		title: v2.pillarDomoTitle,
+		text: v2.pillarDomoText,
+		href: v2.pillarDomoHref,
+		cta: v2.pillarDomoCta,
+	}}
+	illLabel={t.ill}
+>
+	<CategoryTiles tiles={categoryTiles} ariaLabel={univers.title} />
+	{authorMeta ? <p class="blk-home-hero__meta" set:html={authorMeta} /> : null}
+</HomeHero>
 
 {quickToc.length > 0 && (
 	<nav class="rh__toc-bar" aria-label="Sommaire de la page d'accueil">

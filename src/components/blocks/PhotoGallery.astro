@@ -1,0 +1,33 @@
+---
+import { withBase } from '../../lib/siteUrl';
+
+export interface GalleryItem {
+	src: string;
+	alt: string;
+	caption?: string;
+}
+interface Props {
+	title?: string;
+	items: GalleryItem[];
+	columns?: 2 | 3;
+}
+const { title, items, columns = 3 } = Astro.props;
+---
+<section class="blk-gallery re-art" aria-labelledby={title ? 'blk-gallery-title' : undefined}>
+	{title && <h2 id="blk-gallery-title" class="re-art__title">{title}</h2>}
+	<ul class:list={['blk-gallery__grid', columns === 2 && 'blk-gallery__grid--2']}>
+		{items.map((item) => {
+			const src = item.src.startsWith('http') ? item.src : withBase(item.src);
+			return (
+				<li>
+					<figure class="blk-gallery__item">
+						<a href={src} target="_blank" rel="noopener">
+							<img src={src} alt={item.alt} width="400" height="300" loading="lazy" decoding="async" />
+						</a>
+						{item.caption && <figcaption>{item.caption}</figcaption>}
+					</figure>
+				</li>
+			);
+		})}
+	</ul>
+</section>

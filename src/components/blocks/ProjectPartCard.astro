@@ -1,0 +1,21 @@
+---
+import { withBase } from '../../lib/siteUrl';
+
+interface Props {
+	name: string;
+	href?: string;
+	image?: string;
+	qty?: string;
+	role?: string;
+}
+const { name, href, image, qty, role } = Astro.props;
+const img = image ? (image.startsWith('http') ? image : withBase(image)) : null;
+---
+<article class="blk-part-card">
+	{img && <img src={img} alt="" width="80" height="80" loading="lazy" class="blk-part-card__img" />}
+	<div>
+		<h4>{href ? <a href={withBase(href)}>{name}</a> : name}</h4>
+		{role && <p class="blk-part-card__role">{role}</p>}
+		{qty && <span class="blk-part-card__qty">Qté {qty}</span>}
+	</div>
+</article>

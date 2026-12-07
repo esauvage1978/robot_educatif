@@ -25,6 +25,25 @@ export const BLOCK_REGISTRY = [
 	{ id: 'key-takeaways', name: 'KeyTakeaways', mockup: 'Homey', status: 'stable' },
 	{ id: 'series-next', name: 'SeriesNext', mockup: 'Homey', status: 'stable' },
 	{ id: 'affiliate-banner', name: 'AffiliateBanner', mockup: 'Tous articles', status: 'stable' },
+	{ id: 'compare-table', name: 'CompareTable', mockup: 'Variante comparatif', status: 'stable' },
+	{ id: 'price-today', name: 'PriceTodayModule', mockup: 'Guide 5 ans', status: 'stable' },
+	{ id: 'photo-gallery', name: 'PhotoGallery', mockup: 'Homey', status: 'stable' },
+	{ id: 'product-card-compact', name: 'ProductCardCompact', mockup: 'Variante listing', status: 'stable' },
+	{ id: 'project-part-card', name: 'ProjectPartCard', mockup: 'Variante fiche projet', status: 'stable' },
+	{ id: 'numbered-steps-enriched', name: 'NumberedStepsEnriched', mockup: 'Variante tutoriel', status: 'stable' },
+	{ id: 'series-nav', name: 'SeriesNav', mockup: 'Variante cours', status: 'stable' },
+	{ id: 'hub-article-list', name: 'HubArticleList', mockup: 'Variante hub', status: 'stable' },
+	{ id: 'search-results-demo', name: 'SearchResultsDemo', mockup: 'Audit indispensables', status: 'catalog-only' },
+	{ id: 'project-sheet', name: 'ProjectSheet', mockup: 'Audit indispensables', status: 'catalog-only' },
+	{ id: 'wiring-diagram', name: 'WiringDiagram', mockup: 'Audit indispensables', status: 'catalog-only' },
+	{ id: 'code-block', name: 'CodeBlock', mockup: 'Audit indispensables', status: 'catalog-only' },
+	{ id: 'exercise-card', name: 'ExerciseCard', mockup: 'Audit indispensables', status: 'catalog-only' },
+	{ id: 'error-code-sheet', name: 'ErrorCodeSheet', mockup: 'Audit indispensables', status: 'catalog-only' },
+	{ id: 'error-code-filter', name: 'ErrorCodeFilterDemo', mockup: 'Audit indispensables', status: 'catalog-only' },
+	{ id: 'symptom-table', name: 'SymptomTable', mockup: 'Audit indispensables', status: 'catalog-only' },
+	{ id: 'price-drop-card', name: 'PriceDropCard', mockup: 'Audit indispensables', status: 'catalog-only' },
+	{ id: 'promo-card', name: 'PromoCodeCard', mockup: 'Audit indispensables', status: 'catalog-only' },
+	{ id: 'safety-callout', name: 'SafetyCallout', mockup: 'Homey / B0T variante', status: 'stable' },
 ];
 
 /** Espace réservé — blocs à ajouter (hub, outils, listings…) */
@@ -32,5 +51,4 @@ export const BLOCK_REGISTRY_RESERVED = [
 	{ id: 'breadcrumb', name: 'Breadcrumb', note: 'Fil d’Ariane standard' },
 	{ id: 'toc-sticky', name: 'TocSticky', note: 'Sommaire article' },
 	{ id: 'read-also', name: 'ReadAlso', note: 'À lire aussi éditorial' },
-	{ id: 'price-table', name: 'PriceTable', note: 'Comparatif multi-boutiques' },
 ];

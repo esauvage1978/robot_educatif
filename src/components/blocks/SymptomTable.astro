@@ -1,0 +1,35 @@
+---
+interface Row {
+	symptom: string;
+	cause: string;
+	solution: string;
+}
+interface Props {
+	title?: string;
+	rows: Row[];
+}
+const { title = 'Symptôme · cause · solution', rows } = Astro.props;
+---
+<section class="blk-symptom re-art" aria-labelledby="blk-symptom-title">
+	<h2 id="blk-symptom-title" class="re-art__title">{title}</h2>
+	<div class="blk-symptom__wrap">
+		<table>
+			<thead>
+				<tr>
+					<th scope="col">Symptôme</th>
+					<th scope="col">Cause probable</th>
+					<th scope="col">Solution</th>
+				</tr>
+			</thead>
+			<tbody>
+				{rows.map((r) => (
+					<tr>
+						<td>{r.symptom}</td>
+						<td>{r.cause}</td>
+						<td>{r.solution}</td>
+					</tr>
+				))}
+			</tbody>
+		</table>
+	</div>
+</section>

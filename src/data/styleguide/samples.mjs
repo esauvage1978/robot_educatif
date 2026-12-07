@@ -113,3 +113,42 @@ export const SAMPLE_TRUST = [
 	{ icon: 'cart', title: 'Pratique', text: 'Liens vers les produits cités.' },
 	{ icon: 'users', title: 'Pour tous', text: 'Enfants, parents, enseignants.' },
 ];
+
+export const SAMPLE_COMPARE_TABLE = {
+	columns: [
+		{ key: 'a', label: 'Botley 2.0' },
+		{ key: 'b', label: 'Code & Go' },
+		{ key: 'c', label: 'mBot2' },
+	],
+	rows: [
+		{ label: 'Âge', cells: { a: '5–7 ans', b: '4–6 ans', c: '8+ ans' } },
+		{ label: 'Écran', cells: { a: 'Non', b: 'Non', c: 'Oui (app)' } },
+		{ label: 'Prix indicatif', cells: { a: '<strong>≈ 103 €</strong>', b: '≈ 45 €', c: '≈ 150 €' }, highlight: 'a' },
+	],
+};
+
+export const SAMPLE_GALLERY_HOMEY = [
+	{ src: '/images/domotique/homey/homey-pro-boite.webp', alt: 'Boîte Homey Pro', caption: 'Carton produit.' },
+	{ src: '/images/domotique/homey/homey-pro-guide-demarrage.webp', alt: 'Guide démarrage', caption: 'Quick start.' },
+	{ src: '/images/domotique/homey/homey-pro-appareil-dans-boite.webp', alt: 'Boîtier dans la boîte', caption: 'Mousse de calage.' },
+];
+
+export const SAMPLE_SEARCH_DEMO = {
+	query: 'robot enfant 5 ans',
+	filters: [
+		{ id: 'all', label: 'Tout', active: true },
+		{ id: 'guide', label: 'Guides' },
+		{ id: 'domo', label: 'Domotique' },
+		{ id: 'maker', label: 'Maker' },
+	],
+	results: [
+		{ kicker: 'Guide d’achat', title: 'Quel robot à 5 ans ?', href: '/quel-robot-acheter-enfant-5-ans-guide-achat/', snippet: 'Botley, Code & Go, critères pédagogiques…', featured: true },
+		{ kicker: 'Comparatif', title: 'Meilleurs robots 2026', href: '/meilleur-robot-programmable-enfant-2026/', snippet: 'Tableau multi-âges.' },
+	],
+};
+
+export const SAMPLE_ERROR_CODES = [
+	{ code: 'E201', title: 'Communication Zigbee interrompue', brand: 'Tuya' },
+	{ code: 'RED_RING', title: 'Anneau rouge Homey', brand: 'Athom' },
+	{ code: 'F28', title: 'Perte de flamme chaudière', brand: 'Vaillant' },
+];

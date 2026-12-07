@@ -1,0 +1,23 @@
+---
+interface Props {
+	code: string;
+	title: string;
+	meaning: string;
+	solutions: string[];
+	severity?: 'info' | 'warn' | 'danger';
+}
+const { code, title, meaning, solutions, severity = 'warn' } = Astro.props;
+---
+<article class:list={['blk-error-sheet', `blk-error-sheet--${severity}`]}>
+	<header class="blk-error-sheet__head">
+		<span class="blk-error-sheet__code">{code}</span>
+		<h2>{title}</h2>
+	</header>
+	<p class="blk-error-sheet__meaning">{meaning}</p>
+	<h3 class="blk-error-sheet__sub">À faire</h3>
+	<ol>
+		{solutions.map((s) => (
+			<li>{s}</li>
+		))}
+	</ol>
+</article>

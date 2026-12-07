@@ -1,0 +1,17 @@
+---
+/** Module « prix du jour et boutiques » — contenu injecté (ex. GscIntentCta) ou HTML d’exemple. */
+interface Props {
+	title?: string;
+	intro?: string;
+	releveDate?: string;
+}
+const { title = 'Comparer les prix du jour', intro, releveDate } = Astro.props;
+---
+<section class="blk-price-today re-art" aria-labelledby="blk-price-today-title">
+	<h2 id="blk-price-today-title" class="re-art__title">{title}</h2>
+	{intro && <p class="blk-price-today__intro">{intro}</p>}
+	{releveDate && <p class="blk-price-today__date">Prix relevés le {releveDate}</p>}
+	<div class="blk-price-today__body">
+		<slot />
+	</div>
+</section>

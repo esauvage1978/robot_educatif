@@ -1,0 +1,42 @@
+---
+interface CodeEntry {
+	code: string;
+	title: string;
+	brand?: string;
+}
+interface Props {
+	codes: CodeEntry[];
+}
+const { codes } = Astro.props;
+---
+<section class="blk-error-filter re-art" aria-labelledby="blk-err-filter-title">
+	<h2 id="blk-err-filter-title" class="re-art__title">Base de codes d’erreur (filtre démo)</h2>
+	<label class="blk-error-filter__search">
+		<span class="visually-hidden">Filtrer</span>
+		<input type="search" placeholder="Code, marque ou mot-clé…" data-demo-filter />
+	</label>
+	<ul class="blk-error-filter__list" data-demo-list>
+		{codes.map((c) => (
+			<li data-filter={`${c.code} ${c.title} ${c.brand || ''}`.toLowerCase()}>
+				<code>{c.code}</code>
+				<span>{c.title}</span>
+				{c.brand && <em>{c.brand}</em>}
+			</li>
+		))}
+	</ul>
+	<script is:inline>
+		(() => {
+			const root = document.currentScript?.closest('.blk-error-filter');
+			if (!root) return;
+			const input = root.querySelector('[data-demo-filter]');
+			const items = root.querySelectorAll('[data-demo-list] li');
+			input?.addEventListener('input', () => {
+				const q = (input.value || '').toLowerCase().trim();
+				items.forEach((li) => {
+					const hay = li.getAttribute('data-filter') || '';
+					li.hidden = q.length > 0 && !hay.includes(q);
+				});
+			});
+		})();
+	</script>
+</section>

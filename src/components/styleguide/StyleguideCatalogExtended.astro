@@ -1,0 +1,215 @@
+---
+import CompareTable from '../blocks/CompareTable.astro';
+import PriceTodayModule from '../blocks/PriceTodayModule.astro';
+import SearchResultsDemo from '../blocks/SearchResultsDemo.astro';
+import ProjectSheet from '../blocks/ProjectSheet.astro';
+import WiringDiagram from '../blocks/WiringDiagram.astro';
+import CodeBlock from '../blocks/CodeBlock.astro';
+import ExerciseCard from '../blocks/ExerciseCard.astro';
+import ErrorCodeSheet from '../blocks/ErrorCodeSheet.astro';
+import ErrorCodeFilterDemo from '../blocks/ErrorCodeFilterDemo.astro';
+import SymptomTable from '../blocks/SymptomTable.astro';
+import PhotoGallery from '../blocks/PhotoGallery.astro';
+import PriceDropCard from '../blocks/PriceDropCard.astro';
+import PromoCodeCard from '../blocks/PromoCodeCard.astro';
+import SafetyCallout from '../blocks/SafetyCallout.astro';
+import ProductCardCompact from '../blocks/ProductCardCompact.astro';
+import ProjectPartCard from '../blocks/ProjectPartCard.astro';
+import NumberedStepsEnriched from '../blocks/NumberedStepsEnriched.astro';
+import SeriesNav from '../blocks/SeriesNav.astro';
+import HubArticleList from '../blocks/HubArticleList.astro';
+import ProductBox from '../ProductBox.astro';
+import {
+	SAMPLE_COMPARE_TABLE,
+	SAMPLE_GALLERY_HOMEY,
+	SAMPLE_SEARCH_DEMO,
+	SAMPLE_ERROR_CODES,
+	SAMPLE_STEPS,
+} from '../../data/styleguide/samples.mjs';
+---
+
+<section class="sg-section" id="blk-compare-table">
+	<div class="sg-section__head">
+		<h2>CompareTable</h2>
+		<p class="sg-section__meta">Tableau comparatif n×n (variante fiches produits)</p>
+	</div>
+	<div class="sg-variant__preview guide-tpl--refonte">
+		<CompareTable title="Vue tableau — robots 5 ans" columns={SAMPLE_COMPARE_TABLE.columns} rows={SAMPLE_COMPARE_TABLE.rows} />
+	</div>
+</section>
+
+<section class="sg-section" id="blk-price-today">
+	<div class="sg-section__head">
+		<h2>PriceTodayModule</h2>
+		<p class="sg-section__meta">Bandeau prix du jour + slot GscIntent</p>
+	</div>
+	<div class="sg-variant__preview guide-tpl--refonte">
+		<PriceTodayModule title="Comparer les prix du jour" releveDate="6 décembre 2026">
+			<ProductBox productId="botley-2" name="Botley 2.0" asin="B08XYZ" image="/images/products/cutouts/botley-2.webp" description="Exemple d’injection prix." badge="Exemple catalogue" />
+		</PriceTodayModule>
+	</div>
+</section>
+
+<section class="sg-section" id="blk-photo-gallery">
+	<div class="sg-section__head">
+		<h2>PhotoGallery</h2>
+		<p class="sg-section__meta">Unboxing / galerie photo</p>
+	</div>
+	<div class="sg-variant__preview guide-tpl--refonte">
+		<PhotoGallery title="Déballage (démo)" items={SAMPLE_GALLERY_HOMEY} columns={3} />
+	</div>
+</section>
+
+<section class="sg-section" id="blk-safety-callout">
+	<div class="sg-section__head">
+		<h2>SafetyCallout</h2>
+		<p class="sg-section__meta">Sécurité électrique — variante alerte B0T</p>
+	</div>
+	<div class="sg-variant__preview guide-tpl--refonte">
+		<SafetyCallout body="<strong>230 V — coupez le disjoncteur</strong> avant toute intervention sur un circuit alimenté." />
+	</div>
+</section>
+
+<section class="sg-section" id="blk-product-card-compact">
+	<div class="sg-section__head"><h2>ProductCardCompact</h2></div>
+	<div class="sg-variant__preview">
+		<ProductCardCompact title="Botley 2.0" href="/go/botley-2/" image="/images/products/cutouts/botley-2.webp" price="≈ 103 €" age="5–7 ans" tag="Coup de cœur" />
+	</div>
+</section>
+
+<section class="sg-section" id="blk-project-part-card">
+	<div class="sg-section__head"><h2>ProjectPartCard</h2></div>
+	<div class="sg-variant__preview">
+		<ProjectPartCard name="ESP32-C3 Super Mini" href="/domotique/rubrique/esp32/" image="/images/products/esp32-c6-devkitc.webp" qty="2" role="Contrôleur Wi-Fi" />
+	</div>
+</section>
+
+<section class="sg-section" id="blk-numbered-steps-enriched">
+	<div class="sg-section__head"><h2>NumberedStepsEnriched</h2></div>
+	<div class="sg-variant__preview guide-tpl--refonte">
+		<NumberedStepsEnriched title="Étapes enrichies" steps={SAMPLE_STEPS.map((s) => ({ title: s.title, body: s.text, image: s.image, time: '5 min' }))} />
+	</div>
+</section>
+
+<section class="sg-section" id="blk-series-nav">
+	<div class="sg-section__head"><h2>SeriesNav</h2></div>
+	<div class="sg-variant__preview">
+		<SeriesNav
+			seriesTitle="Test Homey Pro"
+			episodes={[
+				{ href: '/domotique/test-homey-pro-deballage-installation/', title: 'Partie 1 — déballage', duration: '12 min', current: true },
+				{ href: '/domotique/porte-garage-connectee-nodon-homey/', title: 'Partie 2 — porte garage', duration: '8 min' },
+			]}
+		/>
+	</div>
+</section>
+
+<section class="sg-section" id="blk-hub-article-list">
+	<div class="sg-section__head"><h2>HubArticleList</h2></div>
+	<div class="sg-variant__preview">
+		<HubArticleList
+			title="Sur la rubrique Débuter"
+			items={[
+				{ kicker: 'Guide', title: 'Choisir son hub domotique', href: '/domotique/choisir-hub-domotique/', readingTime: '9 min' },
+				{ kicker: 'Tuto', title: 'Premiers capteurs Zigbee', href: '/domotique/premiers-capteurs-zigbee/', readingTime: '6 min' },
+			]}
+		/>
+	</div>
+</section>
+
+<h2 class="sg-phase2-title">Indispensables audit (catalogue seul)</h2>
+
+<section class="sg-section" id="blk-search-results-demo">
+	<div class="sg-section__head"><h2>SearchResultsDemo</h2></div>
+	<div class="sg-variant__preview">
+		<SearchResultsDemo query={SAMPLE_SEARCH_DEMO.query} filters={SAMPLE_SEARCH_DEMO.filters} results={SAMPLE_SEARCH_DEMO.results} />
+	</div>
+</section>
+
+<section class="sg-section" id="blk-project-sheet">
+	<div class="sg-section__head"><h2>ProjectSheet</h2></div>
+	<div class="sg-variant__preview guide-tpl--refonte">
+		<ProjectSheet
+			title="Station météo ESP32"
+			parts={[
+				{ name: 'ESP32-C3', qty: '1', price: '≈ 8 €' },
+				{ name: 'BME280', qty: '1', note: 'I2C' },
+				{ name: 'Boîtier IP54', qty: '1' },
+			]}
+			budgets={[
+				{ label: 'Minimal', total: '25 €' },
+				{ label: 'Confort', total: '45 €', highlight: true },
+				{ label: 'Premium', total: '70 €' },
+			]}
+			diagramSrc="/images/editorial/re-hero-projet-800.webp"
+		/>
+	</div>
+</section>
+
+<section class="sg-section" id="blk-wiring-diagram">
+	<div class="sg-section__head"><h2>WiringDiagram</h2></div>
+	<div class="sg-variant__preview">
+		<WiringDiagram
+			pins={[
+				{ gpio: 'GPIO4', label: 'D2', role: 'SDA BME280' },
+				{ gpio: 'GPIO5', label: 'D1', role: 'SCL BME280' },
+				{ gpio: '3V3', label: '3V3', role: 'Alimentation capteur' },
+			]}
+		/>
+	</div>
+</section>
+
+<section class="sg-section" id="blk-code-block">
+	<div class="sg-section__head"><h2>CodeBlock</h2></div>
+	<div class="sg-variant__preview">
+		<CodeBlock lang="yaml" filename="esphome.yaml" code={`esphome:
+  name: meteo-balcon
+  platform: ESP32
+`} />
+		<CodeBlock lang="python" filename="main.py" code={`for i in range(3):
+    print("Hello inventor", i)
+`} />
+	</div>
+</section>
+
+<section class="sg-section" id="blk-exercise-card">
+	<div class="sg-section__head"><h2>ExerciseCard</h2></div>
+	<div class="sg-variant__preview">
+		<ExerciseCard title="Défi Scratch" prompt="Fais avancer le lutin de 100 pas puis tourne à droite." hint="Bloc « avancer de »" solution="<p>Utilise deux blocs Mouvement en séquence.</p>" />
+	</div>
+</section>
+
+<section class="sg-section" id="blk-error-code-sheet">
+	<div class="sg-section__head"><h2>ErrorCodeSheet</h2></div>
+	<div class="sg-variant__preview">
+		<ErrorCodeSheet code="RED_RING" title="Anneau rouge sur Homey Pro" meaning="Le hub a perdu la connexion réseau ou redémarre en boucle." solutions={['Vérifier câble Ethernet ou Wi-Fi', 'Redémarrer le routeur', 'Consulter status.athom.com']} />
+	</div>
+</section>
+
+<section class="sg-section" id="blk-error-code-filter">
+	<div class="sg-section__head"><h2>ErrorCodeFilterDemo</h2></div>
+	<div class="sg-variant__preview">
+		<ErrorCodeFilterDemo codes={SAMPLE_ERROR_CODES} />
+	</div>
+</section>
+
+<section class="sg-section" id="blk-symptom-table">
+	<div class="sg-section__head"><h2>SymptomTable</h2></div>
+	<div class="sg-variant__preview">
+		<SymptomTable rows={[{ symptom: 'Capteur offline', cause: 'Pile faible', solution: 'Remplacer CR2032' }, { symptom: 'Latence Zigbee', cause: 'Relais manquant', solution: 'Ajouter une prise routeur' }]} />
+	</div>
+</section>
+
+<section class="sg-section" id="blk-price-drop-card">
+	<div class="sg-section__head"><h2>PriceDropCard</h2></div>
+	<div class="sg-variant__preview">
+		<PriceDropCard productName="Botley 2.0" oldPrice="119 €" newPrice="103 €" percent="13 %" store="Amazon.fr" href="/go/botley-2/" />
+	</div>
+</section>
+
+<section class="sg-section" id="blk-promo-card">
+	<div class="sg-section__head"><h2>PromoCodeCard</h2></div>
+	<div class="sg-variant__preview">
+		<PromoCodeCard title="Code partenaire matériel" code="ROBOT10" expires="31/12/2026" terms="Hors promos en cours — exemple catalogue." />
+	</div>
+</section>

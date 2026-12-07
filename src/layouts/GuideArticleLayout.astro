@@ -42,7 +42,11 @@ import { isArticleRefonte } from '../lib/articleRefonte.mjs';
 import QuickPicks from '../components/article/QuickPicks.astro';
 import WarningBand from '../components/article/WarningBand.astro';
 import ArticleMascotTip from '../components/article/ArticleMascotTip.astro';
-import HeroBands from '../components/article/HeroBands.astro';
+import PosterHeader from '../components/blocks/PosterHeader.astro';
+import Answer30s from '../components/blocks/Answer30s.astro';
+import IconRow from '../components/blocks/IconRow.astro';
+import ProductCompare from '../components/blocks/ProductCompare.astro';
+import PriceTodayModule from '../components/blocks/PriceTodayModule.astro';
 
 interface Props {
 	guide: GuideTemplate;
@@ -196,55 +200,40 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 				</nav>
 
 				{articleRefonte ? (
-				<HeroBands class="gt-hero gt-hero--refonte" mascot="code">
-					<div class="gt-hero__deco" aria-hidden="true">
-						<span class="gt-hero__spark">✦</span>
-					</div>
-					<div class="gt-hero__text">
-						<h1 class="gt-title">{guide.h1}</h1>
-						{guide.lede && <p class="gt-lede-pill">{guide.lede}</p>}
-						<div class="gt-author">
-							<img
-								class="gt-author__photo"
-								src={withBase('/images/authors/emmanuel-sauvage.webp')}
-								alt=""
-								width="56"
-								height="56"
-							/>
-							<div>
-								<p class="gt-author__name">
-									<a href={withBase('/about/')}>Emmanuel Sauvage</a>
-								</p>
-								<p class="gt-author__role">{guide.authorRole}</p>
-								<p class="gt-author__meta">
-									{UI.updated} <time datetime={shownDate.toISOString()}>{dateLabel}</time>
-									{minutes ? <span> · {minutes} {UI.minRead}</span> : null}
-								</p>
-							</div>
+				<PosterHeader
+					class="gt-hero gt-hero--refonte"
+					h1={guide.h1}
+					subtitle={guide.lede}
+					decoIcon="code"
+					author={{
+						name: 'Emmanuel Sauvage',
+						href: '/about/',
+						photo: '/images/authors/emmanuel-sauvage.webp',
+						metaHtml: `${guide.authorRole} · ${UI.updated} <time datetime="${shownDate.toISOString()}">${dateLabel}</time>${minutes ? ` · ${minutes} ${UI.minRead}` : ''}`,
+					}}
+				>
+					{(categories.length > 0 || pinterestMediaUrl || showArticleEngagement) && (
+						<div class="gt-meta">
+							{categories.length > 0 && (
+								<ul class="gt-cats" aria-label={UI.cats}>
+									{categories.map((cat) => (
+										<li><a href={withBase(`/categorie/${categoryToSlug(cat)}/`)}>{cat}</a></li>
+									))}
+								</ul>
+							)}
+							{showArticleEngagement && <ArticleEngagement articleSlug={articleSlug} variant="hero" />}
+							{pinterestMediaUrl && (
+								<PinterestShare
+									url={pageUrl}
+									description={`${title} - ${shareDescription ?? description}`}
+									media={pinterestMediaUrl}
+									variant="button"
+									class="pinterest-hero-button"
+								/>
+							)}
 						</div>
-						{(categories.length > 0 || pinterestMediaUrl || showArticleEngagement) && (
-							<div class="gt-meta">
-								{categories.length > 0 && (
-									<ul class="gt-cats" aria-label={UI.cats}>
-										{categories.map((cat) => (
-											<li><a href={withBase(`/categorie/${categoryToSlug(cat)}/`)}>{cat}</a></li>
-										))}
-									</ul>
-								)}
-								{showArticleEngagement && <ArticleEngagement articleSlug={articleSlug} variant="hero" />}
-								{pinterestMediaUrl && (
-									<PinterestShare
-										url={pageUrl}
-										description={`${title} - ${shareDescription ?? description}`}
-										media={pinterestMediaUrl}
-										variant="button"
-										class="pinterest-hero-button"
-									/>
-								)}
-							</div>
-						)}
-					</div>
-				</HeroBands>
+					)}
+				</PosterHeader>
 				) : (
 				<header class="gt-hero">
 					<div class="gt-hero__text">
@@ -308,97 +297,130 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 
 				<div class="gt-body">
 					<div class="gt-body__main">
-				<section class:list={['gt-answer', articleRefonte && 'gt-answer--refonte']} aria-labelledby="gt-answer-title">
-					<div class="gt-answer__copy">
-					{articleRefonte ? (
-						<div class="gt-answer__head">
-							<div class="gt-answer__icon"><GuideIcon name="clock" size={26} /></div>
-							<h2 id="gt-answer-title" class="gt-answer__title">{guide.answer.title}</h2>
-						</div>
-					) : (
-						<div class="gt-answer__icon"><GuideIcon name="bolt" size={26} /></div>
-					)}
-					<div class="gt-answer__body">
-						{!articleRefonte && <h2 id="gt-answer-title" class="gt-answer__title">{guide.answer.title}</h2>}
-						<p set:html={guide.answer.html} />
-					</div>
-					</div>
-					{articleRefonte && (
-						<figure class="gt-answer__media">
-							<img
-								src={withBase(guide.illustration.src)}
-								srcset={`${withBase(guide.illustration.srcSmall)} 720w, ${withBase(guide.illustration.src)} 1200w`}
-								sizes="(max-width: 900px) 92vw, 360px"
-								width={guide.illustration.width}
-								height={guide.illustration.height}
-								alt={guide.illustration.alt}
-								loading="lazy"
-								decoding="async"
-							/>
-						</figure>
-					)}
-					<div class="gt-answer__ctas">
-						{guide.answer.ctaProductHref && (
-							<a
-								class="gp-btn gp-btn--primary gt-answer__cta"
-								href={withBase(guide.answer.ctaProductHref)}
-								rel="sponsored nofollow noopener"
-							>
-								{guide.answer.ctaProductLabel} <GuideIcon name="arrow" size={18} />
+				{articleRefonte ? (
+					<>
+						<Answer30s
+							lang={lang}
+							title={guide.answer.title}
+							imageSrc={guide.illustration.src}
+							imageAlt={guide.illustration.alt}
+						>
+							<p set:html={guide.answer.html} />
+						</Answer30s>
+						<div class="gt-answer__ctas">
+							{guide.answer.ctaProductHref && (
+								<a
+									class="gp-btn gp-btn--primary gt-answer__cta"
+									href={withBase(guide.answer.ctaProductHref)}
+									rel="sponsored nofollow noopener"
+								>
+									{guide.answer.ctaProductLabel} <GuideIcon name="arrow" size={18} />
+								</a>
+							)}
+							<a class="gp-btn gp-btn--primary gt-answer__cta" href={guide.answer.ctaHref.startsWith('#') ? guide.answer.ctaHref : withBase(guide.answer.ctaHref)}>
+								{guide.answer.ctaLabel} <GuideIcon name="arrow" size={18} />
 							</a>
-						)}
-						<a class="gp-btn gp-btn--primary gt-answer__cta" href={guide.answer.ctaHref.startsWith('#') ? guide.answer.ctaHref : withBase(guide.answer.ctaHref)}>
-							{guide.answer.ctaLabel} <GuideIcon name="arrow" size={18} />
-						</a>
-					</div>
-				</section>
-
-				{articleRefonte && guide.pointsIntro && (
-					<ArticleMascotTip variant="idee" lang={lang}>
-						<p>{guide.pointsIntro}</p>
-					</ArticleMascotTip>
+						</div>
+					</>
+				) : (
+					<section class="gt-answer" aria-labelledby="gt-answer-title">
+						<div class="gt-answer__copy">
+							<div class="gt-answer__icon"><GuideIcon name="bolt" size={26} /></div>
+							<div class="gt-answer__body">
+								<h2 id="gt-answer-title" class="gt-answer__title">{guide.answer.title}</h2>
+								<p set:html={guide.answer.html} />
+							</div>
+						</div>
+						<div class="gt-answer__ctas">
+							{guide.answer.ctaProductHref && (
+								<a
+									class="gp-btn gp-btn--primary gt-answer__cta"
+									href={withBase(guide.answer.ctaProductHref)}
+									rel="sponsored nofollow noopener"
+								>
+									{guide.answer.ctaProductLabel} <GuideIcon name="arrow" size={18} />
+								</a>
+							)}
+							<a class="gp-btn gp-btn--primary gt-answer__cta" href={guide.answer.ctaHref.startsWith('#') ? guide.answer.ctaHref : withBase(guide.answer.ctaHref)}>
+								{guide.answer.ctaLabel} <GuideIcon name="arrow" size={18} />
+							</a>
+						</div>
+					</section>
 				)}
 
-				<section class="gt-points" aria-labelledby="gt-points-title">
-					<h2 id="gt-points-title" class="gt-h2">{guide.pointsTitle}</h2>
-					{guide.pointsIntro && !articleRefonte && <p class="gt-section-intro">{guide.pointsIntro}</p>}
-					<div class="gt-points__grid">
-						{guide.points.map((p) => (
-							<div class="gt-point">
-								<span class="gt-point__icon"><GuideIcon name={p.icon} size={26} /></span>
-								<h3 class="gt-point__title">{p.title}</h3>
-								<p class="gt-point__text">{p.text}</p>
-							</div>
-						))}
-					</div>
-					<div class="gt-points__list">
-						{guide.points.map((p) => (
-							<details class="gt-fold">
-								<summary>
-									<span class="gt-point__icon"><GuideIcon name={p.icon} size={22} /></span>
-									<span class="gt-fold__label">{p.title}</span>
-									<span class="gt-fold__chev"><GuideIcon name="chevron" size={20} /></span>
-								</summary>
-								<p>{p.text}</p>
-							</details>
-						))}
-					</div>
-				</section>
+				{articleRefonte ? (
+					<IconRow
+						lang={lang}
+						variant="checkpoints"
+						title={guide.pointsTitle}
+						intro={guide.pointsIntro}
+						checkpoints={guide.points.map((p) => ({ icon: p.icon, title: p.title, text: p.text }))}
+					/>
+				) : (
+					<section class="gt-points" aria-labelledby="gt-points-title">
+						<h2 id="gt-points-title" class="gt-h2">{guide.pointsTitle}</h2>
+						{guide.pointsIntro && <p class="gt-section-intro">{guide.pointsIntro}</p>}
+						<div class="gt-points__grid">
+							{guide.points.map((p) => (
+								<div class="gt-point">
+									<span class="gt-point__icon"><GuideIcon name={p.icon} size={26} /></span>
+									<h3 class="gt-point__title">{p.title}</h3>
+									<p class="gt-point__text">{p.text}</p>
+								</div>
+							))}
+						</div>
+						<div class="gt-points__list">
+							{guide.points.map((p) => (
+								<details class="gt-fold">
+									<summary>
+										<span class="gt-point__icon"><GuideIcon name={p.icon} size={22} /></span>
+										<span class="gt-fold__label">{p.title}</span>
+										<span class="gt-fold__chev"><GuideIcon name="chevron" size={20} /></span>
+									</summary>
+									<p>{p.text}</p>
+								</details>
+							))}
+						</div>
+					</section>
+				)}
 
-				<section class="gt-products" id="modeles" aria-labelledby="gt-products-title">
-					<h2 id="gt-products-title" class="gt-h2">{guide.productsTitle}</h2>
-					<p class="gt-section-intro">{guide.productsIntro}</p>
-					{guide.products.some((p) => p.asin) && <AffiliateDisclosure variant="compact" locale={lang} />}
-					<div class="gt-products__list">
-						{guide.products.map((product) => <GuideProductCard product={product} market={market} lang={lang} />)}
-					</div>
-				</section>
+				{articleRefonte ? (
+					<>
+						{guide.products.some((p) => p.asin) && <AffiliateDisclosure variant="compact" locale={lang} />}
+						<ProductCompare
+							lang={lang}
+							market={market}
+							products={guide.products}
+							title={guide.productsTitle}
+							intro={guide.productsIntro}
+						/>
+					</>
+				) : (
+					<section class="gt-products" id="modeles" aria-labelledby="gt-products-title">
+						<h2 id="gt-products-title" class="gt-h2">{guide.productsTitle}</h2>
+						<p class="gt-section-intro">{guide.productsIntro}</p>
+						{guide.products.some((p) => p.asin) && <AffiliateDisclosure variant="compact" locale={lang} />}
+						<div class="gt-products__list">
+							{guide.products.map((product) => <GuideProductCard product={product} market={market} lang={lang} />)}
+						</div>
+					</section>
+				)}
 
 				{articleRefonte && guide.quickPicks?.length ? (
 					<QuickPicks lang={lang} picks={guide.quickPicks} showMascot />
 				) : null}
 
-				{gscIntent && (
+				{gscIntent && (articleRefonte ? (
+					<PriceTodayModule
+						title="Comparer les prix du jour et les boutiques"
+						intro="Les prix bougent souvent avant Noël. Ce comparatif reprend les modèles du guide avec le dernier prix relevé sur Amazon.fr et les autres boutiques partenaires où les trouver."
+					>
+						<div class="gt-compare__inner prose">
+							{!gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
+							{!gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
+						</div>
+					</PriceTodayModule>
+				) : (
 					<section class="gt-compare" aria-labelledby="gt-compare-title">
 						<h2 id="gt-compare-title" class="gt-h2">Comparer les prix du jour et les boutiques</h2>
 						<p class="gt-section-intro">
@@ -409,7 +431,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 							{!gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
 						</div>
 					</section>
-				)}
+				))}
 
 				<div class:list={['gt-prose prose', `prose--slug-${articleSlug}`]}>
 					{showCulturaBanners && <CulturaBannerArticle />}
