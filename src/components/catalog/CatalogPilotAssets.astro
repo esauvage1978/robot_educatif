@@ -4,8 +4,23 @@ import catalogExtra from '../../styles/catalog-extra.css?inline';
 import '../../styles/relightbox.css';
 import CatalogIconSprite from './CatalogIconSprite.astro';
 import { withBase } from '../../lib/siteUrl';
+import { ownerBundleForSlug, slugFromPathname } from '../../lib/catalogOwnerPilot.mjs';
+import { loadOwnerHotfixCss, loadOwnerSprite } from '../../lib/catalogOwnerHtml.mjs';
+import catalogHotfixG1 from '../../styles/catalog-hotfix-g1.css?inline';
+
+const _p = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
+const ownerBundle = ownerBundleForSlug(slugFromPathname(_p));
+const ownerCss = ownerBundle ? loadOwnerHotfixCss(ownerBundle) : '';
+const ownerSprite = ownerBundle ? loadOwnerSprite() : '';
 ---
-<CatalogIconSprite />
+{ownerBundle ? (
+	<>
+		<Fragment set:html={ownerSprite} />
+		<CatalogIconSprite />
+	</>
+) : (
+	<CatalogIconSprite />
+)}
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link
@@ -14,7 +29,14 @@ import { withBase } from '../../lib/siteUrl';
 />
 <script src={withBase('/relightbox.js')} defer></script>
 <script src={withBase('/catalog-article.js')} defer></script>
-<style is:global set:html={catalogExtra} />
+{ownerBundle ? (
+	<>
+		<style is:global id="hotfix-g1" set:html={catalogHotfixG1} />
+		<style is:global id="hotfix-full" set:html={ownerCss} />
+	</>
+) : (
+	<style is:global set:html={catalogExtra} />
+)}
 <script is:inline id="hotfix-stfit">
 	(function () {
 		function fit() {
@@ -55,6 +77,7 @@ import { withBase } from '../../lib/siteUrl';
 		fit();
 	})();
 </script>
+{!ownerBundle && (
 <style is:global>
 	.catalog-pilot {
 		--container: 1280px;
@@ -73,196 +96,5 @@ import { withBase } from '../../lib/siteUrl';
 		--r-lg: 22px;
 		--sh-sm: 0 1px 2px rgba(16, 28, 50, 0.06), 0 2px 6px rgba(16, 28, 50, 0.06);
 	}
-	@media (min-width: 1920px) {
-		.catalog-pilot {
-			--container: 1520px;
-		}
-	}
-	.catalog-pilot main {
-		width: 100% !important;
-		max-width: none !important;
-		margin: 0 !important;
-		padding: 0 !important;
-	}
-	.catalog-pilot .site-header {
-		padding-inline: var(--pad);
-	}
-	.catalog-pilot .header-bar {
-		max-width: var(--container) !important;
-		width: 100%;
-	}
-	.catalog-pilot .christmas-banner-inner {
-		max-width: var(--container);
-		width: 100%;
-		padding-inline: var(--pad);
-		box-sizing: border-box;
-	}
-	.catalog-pilot .guide-tpl {
-		padding-top: 16px;
-	}
-	.catalog-pilot .guide-tpl .gt-wrap {
-		width: min(100%, var(--container)) !important;
-		max-width: var(--container) !important;
-		margin-inline: auto;
-		padding-inline: var(--pad);
-		box-sizing: border-box;
-	}
-	.catalog-pilot .ph-head,
-	.catalog-pilot .atoc-box,
-	.catalog-pilot .catalog-engage {
-		width: 100%;
-		max-width: 100%;
-		box-sizing: border-box;
-	}
-	.catalog-pilot .gt-breadcrumb ol {
-		display: flex;
-		flex-wrap: wrap;
-		align-items: center;
-		gap: 0.25rem;
-		list-style: none;
-		margin: 0 0 10px;
-		padding: 0;
-		font-size: 13px;
-		line-height: 1.35;
-		color: #5b6b7f;
-	}
-	.catalog-pilot .gt-breadcrumb li + li::before {
-		content: '›';
-		margin-right: 0.35rem;
-		color: #5b6b7f;
-		font-weight: 400;
-	}
-	.catalog-pilot .gt-breadcrumb a {
-		color: #5b6b7f;
-		text-decoration: none;
-		font-weight: 600;
-	}
-	.catalog-pilot .gt-breadcrumb a:hover {
-		color: var(--ink);
-		text-decoration: underline;
-	}
-	.catalog-pilot .gt-breadcrumb [aria-current='page'] {
-		color: var(--ink);
-		font-weight: 800;
-	}
-	.catalog-pilot .ph2 {
-		margin-top: 0;
-	}
-	.catalog-pilot .catalog-chapo {
-		max-width: var(--prose);
-		margin: 12px 0 16px;
-		font: 500 1.05rem/1.55 var(--f-body);
-		color: var(--text);
-	}
-	.catalog-pilot .catalog-test-meta {
-		max-width: var(--prose);
-		margin: 0 0 1rem;
-		font: 600 0.88rem/1.4 var(--f-body);
-		color: var(--muted);
-	}
-	.catalog-pilot .guide-tpl .gt-prose h2.st {
-		font-family: var(--f-head);
-		font-size: clamp(1.85rem, 3.4vw, 2.45rem);
-		font-weight: 800;
-		letter-spacing: -0.035em;
-		line-height: 1;
-		color: #101c32;
-		display: flex;
-		flex-wrap: nowrap;
-		align-items: center;
-		margin: 0 0 0.95em;
-	}
-	.catalog-pilot .guide-tpl .gt-prose h2.st .st-band {
-		font-family: inherit;
-	}
-	.catalog-pilot .gt-body,
-	.catalog-pilot .atoc-box,
-	.catalog-pilot .atoc-content,
-	.catalog-pilot .gt-body__main,
-	.catalog-pilot .gt-body__main.wide {
-		width: 100%;
-		max-width: none;
-		min-width: 0;
-	}
-	.catalog-pilot .gt-body__main > .gt-prose,
-	.catalog-pilot .article-content > p,
-	.catalog-pilot .article-content > ul,
-	.catalog-pilot .article-content > ol,
-	.catalog-pilot .catalog-chapo,
-	.catalog-pilot .catalog-test-meta {
-		max-width: var(--prose);
-	}
-	.catalog-pilot .ph-head {
-		background: radial-gradient(600px 260px at 50% 0, #22386b, transparent 70%), var(--ink);
-		border-radius: var(--r-lg);
-		color: #fff;
-		display: grid;
-		grid-template-columns: 1fr;
-		gap: 0;
-		align-items: center;
-		padding: 22px 30px;
-		position: relative;
-		overflow: hidden;
-		margin-bottom: 1.25rem;
-	}
-	.catalog-pilot .ph-head .ttl {
-		text-align: center;
-	}
-	.catalog-pilot .ph-head h1 {
-		color: #fff;
-		font-family: 'Montserrat', var(--f-head);
-		font-size: clamp(1.55rem, 3.4vw, 2.35rem);
-		font-weight: 900;
-		line-height: 1.08;
-		margin: 0;
-	}
-	.catalog-pilot .ph-head .sub {
-		display: inline-block;
-		margin-top: 10px;
-		background: var(--mint, #48e5cb);
-		color: var(--ink);
-		font: 800 0.95rem var(--f-body);
-		padding: 5px 16px;
-		border-radius: 999px;
-	}
-	.catalog-pilot .ph-head .by,
-	.catalog-pilot .ph2 .by {
-		font-size: 0.85rem;
-		color: #cfd8e3;
-		margin-top: 8px;
-	}
-	.catalog-pilot .ph-head .by a,
-	.catalog-pilot .ph2 .by a {
-		color: #fddc62;
-		font-weight: 700;
-		text-decoration: underline;
-	}
-	.catalog-pilot .prose img,
-	.catalog-pilot .gt-prose img,
-	.catalog-pilot .article-content img,
-	.catalog-pilot .blk-gallery__item img {
-		cursor: zoom-in;
-	}
-	.catalog-pilot h1,
-	.catalog-pilot h2,
-	.catalog-pilot h3,
-	.catalog-pilot h4,
-	.catalog-pilot .st,
-	.catalog-pilot .pname,
-	.catalog-pilot .cmp-c .pname,
-	.catalog-pilot .editorial-read-also h2,
-	.catalog-pilot .gt-h2,
-	.catalog-pilot .gt-readalso__title {
-		font-family: var(--f-head), 'Baloo 2', 'Nunito', system-ui, sans-serif !important;
-	}
-	.catalog-pilot .chip {
-		display: inline-flex;
-		align-items: center;
-		gap: 6px;
-		font: 800 0.78rem var(--f-body);
-		padding: 4px 10px;
-		border-radius: 999px;
-		background: var(--mint-soft);
-		color: var(--mint-strong);
-	}
 </style>
+)}

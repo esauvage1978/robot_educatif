@@ -41,6 +41,10 @@ import { categoryToSlug } from '../lib/categories';
 import { withBase } from '../lib/siteUrl';
 import type { GuideTemplate } from '../data/guideTemplates/types';
 import { isArticleRefonte, isCatalogPilot } from '../lib/articleRefonte.mjs';
+import { ownerBundleForSlug } from '../lib/catalogOwnerPilot.mjs';
+import { parseOwnerTocItems } from '../lib/catalogOwnerHtml.mjs';
+import CatalogOwnerHtml from '../components/catalog/CatalogOwnerHtml.astro';
+import CatalogOwnerPilotBody from '../components/catalog/CatalogOwnerPilotBody.astro';
 import ArticlePosterGuide from '../components/catalog/ArticlePosterGuide.astro';
 import CatalogBodyWrap from '../components/catalog/CatalogBodyWrap.astro';
 import CatalogProductCompare from '../components/catalog/CatalogProductCompare.astro';
@@ -116,7 +120,8 @@ const showCulturaBanners = isFr && isFrCulturaBannerSlug(articleSlug);
 const articlePath = Astro.props.articlePath ?? `/${articleSlug}/`;
 const articleRefonte = isArticleRefonte({ slug: articleSlug, pathname: articlePath });
 const catalogPilot = isCatalogPilot({ slug: articleSlug, pathname: articlePath });
-const gscIntent = isFr ? gscIntentForSlug(articleSlug) : null;
+const ownerBundle = ownerBundleForSlug(articleSlug);
+const gscIntent = isFr && !ownerBundle ? gscIntentForSlug(articleSlug) : null;
 const catalogToc = [
 	{ href: '#cat-answer', label: guide.answer.title },
 	{ href: '#cat-points', label: guide.pointsTitle },
@@ -124,6 +129,7 @@ const catalogToc = [
 	...(gscIntent ? [{ href: '#cat-prices', label: 'Comparer les prix du jour' }] : []),
 	{ href: '#cat-faq', label: guide.faqTitle },
 ];
+const ownerToc = ownerBundle ? parseOwnerTocItems(ownerBundle) : catalogToc;
 const noelHref = NOEL_PATHS.fr;
 const chooseRobotAges = isFr ? CHOOSE_ROBOT_SLUGS[articleSlug] : undefined;
 const supabaseUrl = import.meta.env.PUBLIC_SUPABASE_URL?.replace(/\/$/, '') ?? '';
@@ -156,7 +162,7 @@ const ogImage = guide.illustration.src;
 const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 ---
 
-<html lang={htmlLang ?? lang}>
+<html lang={htmlLang ?? lang} class:list={[catalogPilot && 'catalog-pilot']}>
 	<head>
 		<BaseHead
 			title={title}
@@ -193,7 +199,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 		)}
 	</head>
 
-	<body class:list={['guide-tpl-body', articleRefonte && !catalogPilot && 'article-refonte--on', catalogPilot && 'catalog-pilot']}>
+	<body class:list={['guide-tpl-body', (articleRefonte || ownerBundle) && 'article-refonte--on', catalogPilot && 'catalog-pilot']}>
 		<Header />
 		<main
 			class:list={['guide-tpl', articleRefonte && 'guide-tpl--refonte']}
@@ -201,6 +207,9 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 			data-pagefind-ignore={preview ? 'all' : undefined}
 		>
 			<div class="gt-wrap">
+				{ownerBundle ? (
+					<CatalogOwnerHtml bundle={ownerBundle} part="breadcrumb" />
+				) : (
 				<nav class="gt-breadcrumb" aria-label={UI.crumbAria}>
 					<ol>
 						{guide.breadcrumb.map((c, i) => (
@@ -214,8 +223,11 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 						))}
 					</ol>
 				</nav>
+				)}
 
-				{catalogPilot ? (
+				{ownerBundle ? (
+					<CatalogOwnerHtml bundle={ownerBundle} part="poster" />
+				) : catalogPilot ? (
 					<ArticlePosterGuide h1={guide.h1} subtitle={guide.lede} byline={posterByline} />
 				) : articleRefonte ? (
 				<PosterHeader
@@ -314,6 +326,9 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 				)}
 
 				<div class="gt-body">
+					{ownerBundle ? (
+						<CatalogOwnerPilotBody bundle={ownerBundle} toc={ownerToc} />
+					) : (
 					<CatalogBodyWrap catalog={catalogPilot} items={catalogToc}>
 				{articleRefonte ? (
 					<>
@@ -593,6 +608,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 					</section>
 				)}
 					</CatalogBodyWrap>
+					)}
 				</div>
 			</div>
 		</main>

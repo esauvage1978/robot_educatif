@@ -16,6 +16,10 @@ import CatalogBodyWrap from '../catalog/CatalogBodyWrap.astro';
 import CatalogEngage from '../catalog/CatalogEngage.astro';
 import type { TocItem } from '../catalog/CatalogArticleToc.astro';
 import { isCatalogActive } from '../../lib/catalogSite.mjs';
+import { ownerBundleForSlug } from '../../lib/catalogOwnerPilot.mjs';
+import CatalogOwnerPilotBody from '../catalog/CatalogOwnerPilotBody.astro';
+import CatalogOwnerHtml from '../catalog/CatalogOwnerHtml.astro';
+import { parseOwnerTocItems } from '../../lib/catalogOwnerHtml.mjs';
 
 type Lang = 'fr' | 'en' | 'de' | 'es' | 'it' | 'nl';
 interface Crumb {
@@ -79,6 +83,9 @@ const hasBefore = Astro.slots.has('before');
 const hasEngageRow = Astro.slots.has('engage-row');
 const refonteShell = variant === 'domotique-refonte';
 const catalogShell = variant === 'domotique-catalog' || catalogSite;
+const pageSlug = articlePath.replace(/^\//, '').replace(/\/$/, '').split('/').filter(Boolean).pop() || '';
+const ownerBundle = ownerBundleForSlug(pageSlug);
+const ownerTocItems = ownerBundle ? parseOwnerTocItems(ownerBundle) : catalogToc;
 const heroMedia = hasMedia && !refonteShell && !catalogShell;
 ---
 
@@ -149,6 +156,9 @@ const heroMedia = hasMedia && !refonteShell && !catalogShell;
 
 		{catalogShell ? (
 			<div class="gt-body">
+				{ownerBundle ? (
+					<CatalogOwnerPilotBody bundle={ownerBundle} toc={ownerTocItems} />
+				) : (
 				<CatalogBodyWrap catalog items={catalogToc}>
 					<div class:list={['gt-prose prose', proseClass, extraProseClass]}>
 						<slot />
@@ -171,6 +181,7 @@ const heroMedia = hasMedia && !refonteShell && !catalogShell;
 						/>
 					) : null}
 				</CatalogBodyWrap>
+				)}
 			</div>
 		) : (
 			<>

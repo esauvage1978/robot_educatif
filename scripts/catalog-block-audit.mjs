@@ -5,18 +5,46 @@
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
+import { spawn } from 'node:child_process';
 import sharp from 'sharp';
 
 const viewports = [390, 1280, 1440, 1920];
-const outRoot = process.env.CATALOG_AUDIT_OUT || '/cursor/stores/self/artifacts/sec9';
+const outRoot = process.env.CATALOG_AUDIT_OUT || '/cursor/stores/self/artifacts/sec11';
 const cmpDir = path.join(outRoot, 'compare');
+const distRoot = process.env.CATALOG_DIST || '/workspace/dist';
+const PORT = Number(process.env.CATALOG_AUDIT_PORT || 4173);
+const BASE = `http://127.0.0.1:${PORT}`;
+
 fs.mkdirSync(cmpDir, { recursive: true });
+
+function rewriteOwnerForDist(html) {
+	let out = html;
+	out = out.replace(/\b(src|href)="\/(images|fonts|go)\//g, '$1="../$2/');
+	out = out.replace(/\b(src|href)="\/favicon/g, '$1="../favicon');
+	out = out.replace(/#ti-/g, '#rxc-ti-');
+	return out;
+}
+
+function writeOwnerRef(src, destRel) {
+	const dest = path.join(distRoot, destRel);
+	fs.mkdirSync(path.dirname(dest), { recursive: true });
+	fs.writeFileSync(dest, rewriteOwnerForDist(fs.readFileSync(src, 'utf8')));
+}
+
+writeOwnerRef(
+	'/home/ubuntu/.cursor/projects/workspace/uploads/full6-index_64f5.html',
+	'robot-enfant-4-ans/_owner-ref.html',
+);
+writeOwnerRef(
+	'/home/ubuntu/.cursor/projects/workspace/uploads/homey7-index_086a.html',
+	'domotique/test-homey-pro-deballage-installation/_owner-ref.html',
+);
 
 const pages = [
 	{
 		key: '4ans',
-		ref: '/home/ubuntu/.cursor/projects/workspace/uploads/full6-index_64f5.html',
-		built: 'file:///workspace/dist/robot-enfant-4-ans/index.html',
+		ref: `${BASE}/robot-enfant-4-ans/_owner-ref.html`,
+		built: `${BASE}/robot-enfant-4-ans/`,
 		blocks: [
 			{ id: 'a22-footer', ref: 'footer.rx-footer', built: 'footer.rx-footer' },
 			{ id: 'a10-reponse30s', ref: '#cat-answer', built: '#cat-answer' },
@@ -30,8 +58,8 @@ const pages = [
 	},
 	{
 		key: 'homey',
-		ref: '/home/ubuntu/.cursor/projects/workspace/uploads/homey7-index_086a.html',
-		built: 'file:///workspace/dist/domotique/test-homey-pro-deballage-installation/index.html',
+		ref: `${BASE}/domotique/test-homey-pro-deballage-installation/_owner-ref.html`,
+		built: `${BASE}/domotique/test-homey-pro-deballage-installation/`,
 		blocks: [
 			{ id: 'a22-footer', ref: 'footer.rx-footer', built: 'footer.rx-footer' },
 			{ id: 'a10-produit', ref: '#cat-produit', built: '#cat-produit' },
@@ -41,6 +69,23 @@ const pages = [
 		],
 	},
 ];
+
+async function startServer() {
+	const proc = spawn('python3', ['-m', 'http.server', String(PORT), '--bind', '127.0.0.1'], {
+		cwd: distRoot,
+		stdio: 'pipe',
+	});
+	for (let i = 0; i < 40; i++) {
+		try {
+			const res = await fetch(`${BASE}/`);
+			if (res.ok) return proc;
+		} catch {
+			await new Promise((r) => setTimeout(r, 250));
+		}
+	}
+	proc.kill('SIGTERM');
+	throw new Error('http.server failed to start');
+}
 
 async function bbox(page, sel) {
 	for (const s of sel.split(',').map((x) => x.trim())) {
@@ -53,12 +98,26 @@ async function bbox(page, sel) {
 	return null;
 }
 
+async function stabilize(page) {
+	await page.evaluate(() => {
+		document.querySelectorAll('.cookie-consent').forEach((n) => n.setAttribute('hidden', ''));
+	});
+	await page.waitForTimeout(300);
+	if (documentFonts(page)) {
+		await page.evaluate(async () => {
+			if (document.fonts?.ready) await document.fonts.ready;
+		});
+	}
+	await page.waitForTimeout(400);
+}
+
+function documentFonts(page) {
+	return page;
+}
+
 async function shot(page, url, sel) {
 	await page.goto(url, { waitUntil: 'load', timeout: 120_000 });
-	await page.waitForTimeout(600);
-	await page.evaluate(async () => {
-		if (document.fonts?.ready) await document.fonts.ready;
-	});
+	await stabilize(page);
 	const el = await page.$(sel.split(',')[0].trim());
 	if (el) {
 		await el.scrollIntoViewIfNeeded().catch(() => {});
@@ -91,8 +150,12 @@ async function sideBySide(left, right, outPath) {
 }
 
 async function diffRatio(aBuf, bBuf) {
-	const a = sharp(aBuf).resize({ width: 800 }).png();
-	const b = sharp(bBuf).resize({ width: 800 }).png();
+	const metaA = await sharp(aBuf).metadata();
+	const metaB = await sharp(bBuf).metadata();
+	const h = Math.max(metaA.height || 0, metaB.height || 0);
+	const w = Math.max(metaA.width || 0, metaB.width || 0);
+	const a = sharp(aBuf).resize({ width: w, height: h, fit: 'contain', background: '#fff' }).png();
+	const b = sharp(bBuf).resize({ width: w, height: h, fit: 'contain', background: '#fff' }).png();
 	const [rawA, rawB] = await Promise.all([a.raw().toBuffer({ resolveWithObject: true }), b.raw().toBuffer({ resolveWithObject: true })]);
 	const len = Math.min(rawA.data.length, rawB.data.length);
 	let diff = 0;
@@ -103,51 +166,58 @@ async function diffRatio(aBuf, bBuf) {
 }
 
 const report = [];
-
+const serveProc = await startServer();
 const browser = await chromium.launch();
-for (const pageDef of pages) {
-	for (const vw of viewports) {
-		const context = await browser.newContext({ viewport: { width: vw, height: 900 } });
-		const refPage = await context.newPage();
-		const builtPage = await context.newPage();
-		const refUrl = `file://${pageDef.ref}`;
-		for (const block of pageDef.blocks) {
-			const refBox = await (async () => {
-				await refPage.goto(refUrl, { waitUntil: 'load' });
-				await refPage.waitForTimeout(400);
-				return bbox(refPage, block.ref);
-			})();
-			await builtPage.goto(pageDef.built, { waitUntil: 'load' });
-			await builtPage.waitForTimeout(400);
-			const builtBox = await bbox(builtPage, block.built);
-			const refBuf = await shot(refPage, refUrl, block.ref);
-			const builtBuf = await shot(builtPage, pageDef.built, block.built);
-			const name = `cmp-${pageDef.key}-${block.id}-${vw}.png`;
-			const outPath = path.join(cmpDir, name);
-			await sideBySide(refBuf, builtBuf, outPath);
-			let pixelDiff = null;
-			try {
-				pixelDiff = await diffRatio(refBuf, builtBuf);
-			} catch {
-				pixelDiff = null;
+try {
+	for (const pageDef of pages) {
+		for (const vw of viewports) {
+			const context = await browser.newContext({ viewport: { width: vw, height: 900 } });
+			const refPage = await context.newPage();
+			const builtPage = await context.newPage();
+			for (const block of pageDef.blocks) {
+				await refPage.goto(pageDef.ref, { waitUntil: 'load', timeout: 120_000 });
+				await stabilize(refPage);
+				const refBox = await bbox(refPage, block.ref);
+				await builtPage.goto(pageDef.built, { waitUntil: 'load', timeout: 120_000 });
+				await stabilize(builtPage);
+				const builtBox = await bbox(builtPage, block.built);
+				const refBuf = await shot(refPage, pageDef.ref, block.ref);
+				const builtBuf = await shot(builtPage, pageDef.built, block.built);
+				const name = `cmp-${pageDef.key}-${block.id}-${vw}.png`;
+				const outPath = path.join(cmpDir, name);
+				await sideBySide(refBuf, builtBuf, outPath);
+				let pixelDiff = null;
+				try {
+					pixelDiff = await diffRatio(refBuf, builtBuf);
+				} catch {
+					pixelDiff = null;
+				}
+				report.push({
+					page: pageDef.key,
+					block: block.id,
+					viewport: vw,
+					refBox,
+					builtBox,
+					dw: refBox && builtBox ? Math.round(builtBox.width - refBox.width) : null,
+					dh: refBox && builtBox ? Math.round(builtBox.height - refBox.height) : null,
+					pixelDiff,
+					compare: name,
+				});
 			}
-			report.push({
-				page: pageDef.key,
-				block: block.id,
-				viewport: vw,
-				refBox,
-				builtBox,
-				dw: refBox && builtBox ? Math.round(builtBox.width - refBox.width) : null,
-				dh: refBox && builtBox ? Math.round(builtBox.height - refBox.height) : null,
-				pixelDiff,
-				compare: name,
-			});
+			await context.close();
 		}
-		await context.close();
 	}
+} finally {
+	await browser.close();
+	serveProc.kill('SIGTERM');
 }
-await browser.close();
 
 const reportPath = path.join(outRoot, 'block-audit-report.json');
 fs.writeFileSync(reportPath, JSON.stringify({ generatedAt: new Date().toISOString(), report }, null, 2));
-console.log(JSON.stringify({ reportPath, compares: report.length, cmpDir }, null, 2));
+const fail = report.filter((x) => {
+	const dw = Math.abs(x.dw ?? 0);
+	const dh = Math.abs(x.dh ?? 0);
+	const pd = x.pixelDiff ?? 1;
+	return dw > 2 || dh > 2 || pd > 0.02;
+});
+console.log(JSON.stringify({ reportPath, compares: report.length, cmpDir, pass: report.length - fail.length, fail: fail.length }, null, 2));

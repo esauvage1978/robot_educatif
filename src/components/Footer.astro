@@ -8,6 +8,8 @@ import ManusoAmazonChoice from './ManusoAmazonChoice.astro';
 import PagePathViewTracker from './PagePathViewTracker.astro';
 import { withBase } from '../lib/siteUrl';
 import { isCatalogActive } from '../lib/catalogSite.mjs';
+import { ownerBundleForSlug, slugFromPathname } from '../lib/catalogOwnerPilot.mjs';
+import CatalogOwnerHtml from './catalog/CatalogOwnerHtml.astro';
 import FooterColTitle from './FooterColTitle.astro';
 
 interface Props {
@@ -74,6 +76,7 @@ const partnershipHref = isNl
 					? withBase('/en/partnership/')
 					: withBase('/partenariat/');
 const catalogFooter = isCatalogActive(_p);
+const ownerFooterBundle = ownerBundleForSlug(slugFromPathname(_p));
 const bfHref = isNl
 	? '/en/black-friday/'
 	: isDe
@@ -91,6 +94,9 @@ const bfHref = isNl
 						: '/black-friday/';
 ---
 
+{ownerFooterBundle ? (
+	<CatalogOwnerHtml bundle={ownerFooterBundle} part="footer" />
+) : (
 <footer class:list={[catalogFooter && 'rx rx-footer']} data-pagefind-ignore="all">
 	<div class:list={['footer-inner', catalogFooter && 'ft']}>
 		<div class:list={['ft-grid', !catalogFooter && 'ft-grid--pass']}>
@@ -384,6 +390,7 @@ const bfHref = isNl
 		</div>
 	</div>
 </footer>
+)}
 <style>
 	footer {
 		background: var(--re-ink, #101c32);

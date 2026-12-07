@@ -27,6 +27,9 @@ import { withImageVersion } from '../lib/imageVersion';
 import { getIllustration } from '../lib/illustration';
 import { resolveArticleOgImage } from '../lib/articleOgImage.mjs';
 import { isArticleRefonte, isCatalogPilot } from '../lib/articleRefonte.mjs';
+import { ownerBundleForSlug } from '../lib/catalogOwnerPilot.mjs';
+import CatalogOwnerHtml from '../components/catalog/CatalogOwnerHtml.astro';
+import { parseOwnerTocItems } from '../lib/catalogOwnerHtml.mjs';
 import ArticlePosterPh2 from '../components/catalog/ArticlePosterPh2.astro';
 
 type Props = CollectionEntry<'domotique'>['data'] & {
@@ -60,6 +63,7 @@ const {
 } = Astro.props;
 const articleRefonte = isArticleRefonte({ slug: articleSlug, pathname: Astro.url.pathname, frontmatter: { articleTheme } });
 const catalogPilot = isCatalogPilot({ slug: articleSlug, pathname: Astro.url.pathname, frontmatter: { articleTheme } });
+const ownerBundle = ownerBundleForSlug(articleSlug);
 const posterH1Html = (() => {
 	const full = title.trim();
 	const parte = full.match(/\s*(\(partie\s*\d+\))\s*$/i);
@@ -85,6 +89,7 @@ const catalogToc = catalogPilot
 			{ href: '#cat-retenir', label: 'À retenir' },
 		]
 	: [];
+const ownerToc = ownerBundle ? parseOwnerTocItems(ownerBundle) : catalogToc;
 const posterByline = (() => {
 	const d = (updatedDate ?? pubDate).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
 	return `Par <a href="${withBase('/about/')}">Emmanuel Sauvage</a> <i>•</i> Mis à jour le ${d}`;
@@ -113,11 +118,11 @@ const breadcrumbLabel = title.includes(':') ? title.split(':')[0].trim() : title
 const reviewPage = reviewPageForPath(`/domotique/${articleSlug}/`);
 const isReviewLayout = Boolean(reviewPage?.review);
 const reviewOffer = reviewPage?.offer ?? null;
-const gscIntent = gscIntentForPath(Astro.url.pathname);
+const gscIntent = ownerBundle ? null : gscIntentForPath(Astro.url.pathname);
 const noelHref = NOEL_PATHS.fr;
 ---
 
-<html lang={pageLang}>
+<html lang={pageLang} class:list={[catalogPilot && 'catalog-pilot']}>
 	<head>
 		<BaseHead 
 			title={title} 
@@ -233,7 +238,7 @@ const noelHref = NOEL_PATHS.fr;
 			}
 		</style>
 	</head>
-	<body class:list={['guide-tpl-body', articleRefonte && !catalogPilot && 'article-refonte--on', catalogPilot && 'catalog-pilot']}>
+	<body class:list={['guide-tpl-body', (articleRefonte || ownerBundle) && 'article-refonte--on', catalogPilot && 'catalog-pilot']}>
 		<Header />
 		{!catalogPilot && <DomotiqueSubNav currentCategory={subnavCategory} />}
 		
@@ -245,9 +250,14 @@ const noelHref = NOEL_PATHS.fr;
 			extraProseClass="article-content"
 			variant={catalogPilot ? 'domotique-catalog' : articleRefonte ? 'domotique-refonte' : 'domotique'}
 			proseClass={articleRefonte && !catalogPilot ? 'guide-tpl--refonte' : undefined}
-			catalogToc={catalogToc}
+			catalogToc={ownerToc}
 		>
-			{catalogPilot && (
+			{ownerBundle && catalogPilot && (
+				<Fragment slot="poster">
+					<CatalogOwnerHtml bundle={ownerBundle} part="poster" />
+				</Fragment>
+			)}
+			{!ownerBundle && catalogPilot && (
 				<Fragment slot="poster">
 					<ArticlePosterPh2
 						h1Html={posterH1Html}
@@ -260,7 +270,9 @@ const noelHref = NOEL_PATHS.fr;
 				</Fragment>
 			)}
 			<Fragment slot="breadcrumb">
-				{catalogPilot ? (
+				{ownerBundle && catalogPilot ? (
+					<CatalogOwnerHtml bundle={ownerBundle} part="breadcrumb" />
+				) : catalogPilot ? (
 					<nav class="gt-breadcrumb" aria-label="Fil d'Ariane">
 						<ol>
 							<li><a href={withBase('/')}>Accueil</a></li>
@@ -304,21 +316,27 @@ const noelHref = NOEL_PATHS.fr;
 					<GuideOfferRail offer={reviewOffer} />
 				</Fragment>
 			)}
-			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
-			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
-			<PartenaireNoelEncarts />
-			<slot />
-			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
+			{!ownerBundle && gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
+			{!ownerBundle && gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
+			{!ownerBundle && <PartenaireNoelEncarts />}
+			{!ownerBundle && <slot />}
+			{!ownerBundle && gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
+			{!ownerBundle && (
 			<Fragment slot="readalso">
 				<EditorialReadAlso />
 			</Fragment>
+			)}
+			{!ownerBundle && (
 			<Fragment slot="engage-row">
 				<ShareBarVisuel url={withBase(selfPath)} title={title} description={description} lang={pageLang} />
 			</Fragment>
+			)}
+			{!ownerBundle && (
 			<Fragment slot="engage">
 				<PageRatingWidget lang={pageLang} />
 				<ArticleQuestionForm lang={pageLang} pageTitle={title} />
 			</Fragment>
+			)}
 		</ArticleTemplateShell>
 		
 		<Footer />
