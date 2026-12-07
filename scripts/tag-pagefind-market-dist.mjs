@@ -10,6 +10,7 @@ const dist = process.argv[2] || 'dist';
 const PREFIXES = [
 	{ prefix: 'uk', market: 'uk' },
 	{ prefix: 'ca', market: 'ca' },
+	{ prefix: 'fr-ca', market: 'fr-ca' },
 	{ prefix: 'en', market: 'en' },
 ];
 

@@ -5,7 +5,7 @@ import HeaderLink from './HeaderLink.astro';
 import NavGuides from './NavGuides.astro';
 import Drapeau from './Drapeau.astro';
 import { BRAND_TAGLINE, brandLangFromPath } from '../data/brandI18n.mjs';
-import { findPair, OMIT_US_HREFLANG } from '../lib/i18n.mjs';
+import { findPair, frPathToFrCa, OMIT_US_HREFLANG } from '../lib/i18n.mjs';
 import { SMART_HOME_TOOL_PATHS } from '../lib/smartHomeToolPaths.mjs';
 import {
 	URL_CODES_ERREURS_DOMOTIQUE,
@@ -41,7 +41,9 @@ const isEs = _p === '/es' || _p.startsWith('/es/');
 const itHref = pair && pair.it ? pair.it : '/it/';
 const esHref = pair && pair.es ? pair.es : '/es/';
 const isNl = _p === '/nl/' || _p.startsWith('/nl/');
-const isFr = !isAnglo && !isDe && !isIt && !isEs && !isNl;
+const isFrCa = _p === '/fr-ca' || _p.startsWith('/fr-ca/');
+const frCaHref = pair && pair.frCa ? pair.frCa : frPathToFrCa(frHref) || '/fr-ca/';
+const isFr = !isAnglo && !isDe && !isIt && !isEs && !isNl && !isFrCa;
 const brandTagline = BRAND_TAGLINE[brandLangFromPath(_p)] || BRAND_TAGLINE.fr;
 
 const homeHref = isNl
@@ -266,6 +268,7 @@ type LangOption = {
 };
 const langOptions: LangOption[] = [
 	{ code: 'FR', href: frHref, hreflang: 'fr', lang: 'fr', label: 'Français', current: isFr },
+	{ code: 'CA', href: frCaHref, hreflang: 'fr-CA', lang: 'fr-CA', label: 'Français (Canada)', current: isFrCa },
 	{ code: 'EN', href: enHref, hreflang: 'en', lang: 'en', label: 'English', current: isEn },
 	{ code: 'US', href: usHref, hreflang: 'en-us', lang: 'en-US', label: 'English (US)', current: isUs },
 	{ code: 'UK', href: ukHref, hreflang: 'en-gb', lang: 'en-GB', label: 'English (UK)', current: isUk },

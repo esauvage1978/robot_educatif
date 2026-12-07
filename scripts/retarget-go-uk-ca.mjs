@@ -169,13 +169,14 @@ function patchFile(file, loc) {
 
 let total = 0;
 let tableDirty = false;
-for (const loc of ['uk', 'ca']) {
+for (const loc of ['uk', 'ca', 'fr-ca']) {
 	const root = path.join(dist, loc);
+	const goLoc = loc === 'fr-ca' ? 'ca' : loc;
 	const files = walkHtml(root);
 	let n = 0;
 	for (const f of files) {
 		total++;
-		if (patchFile(f, loc)) n++;
+		if (patchFile(f, goLoc)) n++;
 	}
 	console.log(`[retarget-go-uk-ca] ${loc}: ${files.length} html, ${n} patched`);
 }
