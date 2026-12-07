@@ -1,0 +1,74 @@
+---
+export type ArticlePosterVariant = 'house' | 'robot' | 'chip' | 'none';
+
+interface Props {
+  /** Titre H1 sur deux lignes (HTML autorisé, ex. br + span.u). */
+  h1Html: string;
+  subtitle: string;
+  /** Ligne auteur · date (texte ou HTML léger). */
+  byline: string;
+  variant?: ArticlePosterVariant;
+  class?: string;
+}
+
+const { h1Html, subtitle, byline, variant = 'house', class: className } = Astro.props;
+---
+
+<div class:list={['ph2', className]} role="banner">
+  <div class="ph2-in">
+    <svg class="ph2-rays" viewBox="0 0 30 26" aria-hidden="true">
+      <g stroke="#ffd23a" stroke-width="3" stroke-linecap="round" fill="none">
+        <path d="M5 3.5 7.5 11"></path>
+        <path d="M13.5 12.5 22 7.5"></path>
+        <path d="M14 20h12"></path>
+      </g>
+    </svg>
+    <h1 set:html={h1Html}></h1>
+    <p class="sub">{subtitle}</p>
+    <p class="by" set:html={byline}></p>
+    {
+      variant === 'house' && (
+        <svg class="ph2-house" viewBox="0 0 90 92" aria-hidden="true">
+          <g fill="none" stroke="#69efd2" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 40 40 5l36 35"></path>
+            <path d="M12 33v47h56V33"></path>
+            <rect x="62" y="62" width="25" height="19" rx="5.5" stroke-width="3.6"></rect>
+            <path d="M12 72H6V82h14" stroke-width="3.4"></path>
+          </g>
+          <g fill="none" stroke="#fff" stroke-width="3.8" stroke-linecap="round">
+            <path d="M21 39a27 27 0 0 1 38 0"></path>
+            <path d="M27.5 46.5a18 18 0 0 1 25 0"></path>
+            <path d="M34 54a9 9 0 0 1 12 0"></path>
+          </g>
+          <circle cx="40" cy="62.5" r="3.4" fill="#fff"></circle>
+        </svg>
+      )
+    }
+    {
+      variant === 'robot' && (
+        <svg class="ph2-robot" viewBox="0 0 90 92" aria-hidden="true">
+          <g fill="none" stroke="#69efd2" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="45" cy="14" r="5" fill="#69efd2" stroke="none"></circle>
+            <path d="M45 19v12"></path>
+            <rect x="22" y="31" width="46" height="38" rx="10" fill="rgba(255,255,255,.12)"></rect>
+            <path d="M12 42v22M78 42v22" stroke-width="4"></path>
+          </g>
+          <ellipse cx="33" cy="48" rx="4" ry="5.5" fill="#fff"></ellipse>
+          <ellipse cx="57" cy="48" rx="4" ry="5.5" fill="#fff"></ellipse>
+          <path d="M36 58q9 7 18 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"></path>
+        </svg>
+      )
+    }
+    {
+      variant === 'chip' && (
+        <svg class="ph2-chip" viewBox="0 0 90 92" aria-hidden="true">
+          <g fill="none" stroke="#69efd2" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="24" y="24" width="42" height="42" rx="6"></rect>
+            <rect x="33" y="33" width="24" height="24" rx="4" stroke="#fff" stroke-width="2.8"></rect>
+            <path d="M12 36h12M12 46h12M12 56h12M66 36h12M66 46h12M66 56h12M36 12v12M46 12v12M56 12v12M36 68v12M46 68v12M56 68v12"></path>
+          </g>
+        </svg>
+      )
+    }
+  </div>
+</div>
