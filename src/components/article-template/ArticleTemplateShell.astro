@@ -12,6 +12,8 @@ import { getCollection } from 'astro:content';
 import { resolveRelatedThumbs } from '../../lib/sidebarRelatedThumb';
 import { withBase } from '../../lib/siteUrl';
 import HeroBands from '../article/HeroBands.astro';
+import CatalogBodyWrap from '../catalog/CatalogBodyWrap.astro';
+import type { TocItem } from '../catalog/CatalogArticleToc.astro';
 
 type Lang = 'fr' | 'en' | 'de' | 'es' | 'it' | 'nl';
 interface Crumb {
@@ -31,6 +33,8 @@ interface Props {
 	/** Classe du conteneur de texte d'origine (ex. article-content) */
 	extraProseClass?: string;
 	variant?: string;
+	/** Sommaire C3 (pilotes catalogue domotique). */
+	catalogToc?: TocItem[];
 }
 
 const {
@@ -42,6 +46,7 @@ const {
 	proseClass,
 	extraProseClass,
 	variant = 'article',
+	catalogToc = [],
 } = Astro.props;
 
 const L = {
@@ -138,9 +143,19 @@ const heroMedia = hasMedia && !refonteShell && !catalogShell;
 			</div>
 		)}
 
-		<div class:list={['gt-prose prose', proseClass, extraProseClass]}>
-			<slot />
-		</div>
+		{catalogShell ? (
+			<div class="gt-body">
+				<CatalogBodyWrap catalog items={catalogToc}>
+					<div class:list={['gt-prose prose', proseClass, extraProseClass]}>
+						<slot />
+					</div>
+				</CatalogBodyWrap>
+			</div>
+		) : (
+			<div class:list={['gt-prose prose', proseClass, extraProseClass]}>
+				<slot />
+			</div>
+		)}
 
 		<section class="gt-readalso gt-readalso--generic">
 			<slot name="readalso" />

@@ -70,6 +70,16 @@ const posterH1Html = (() => {
 })();
 const homeyPosterSubtitle =
 	'Partie 1 — contenu de la boîte, Wi-Fi Freebox, adaptateur Ethernet et configuration de la maison';
+const catalogToc = catalogPilot
+	? [
+			{ href: '#blk-answer-title', label: 'La réponse en 30 secondes' },
+			{ href: '#blk-steps-title', label: 'Installation en 4 étapes' },
+			{ href: '#brancher-le-boîtier', label: 'Brancher le boîtier' },
+			{ href: '#wi-fi-refusé-puis-connexion-ok', label: 'Wi-Fi refusé, puis connexion OK' },
+			{ href: '#configurer-la-maison-dans-lappli', label: 'Configurer la maison dans l’appli' },
+			{ href: '#blk-faq-title', label: 'FAQ express' },
+		]
+	: [];
 const posterByline = (() => {
 	const d = (updatedDate ?? pubDate).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
 	return `Par Emmanuel Sauvage <i>•</i> Mis à jour le ${d}`;
@@ -231,6 +241,7 @@ const noelHref = NOEL_PATHS.fr;
 			extraProseClass="article-content"
 			variant={catalogPilot ? 'domotique-catalog' : articleRefonte ? 'domotique-refonte' : 'domotique'}
 			proseClass={articleRefonte ? 'guide-tpl--refonte' : undefined}
+			catalogToc={catalogToc}
 		>
 			{catalogPilot && (
 				<Fragment slot="poster">
