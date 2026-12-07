@@ -264,9 +264,16 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 				<div class="gt-body">
 					<div class="gt-body__main">
 				<section class:list={['gt-answer', articleRefonte && 'gt-answer--refonte']} aria-labelledby="gt-answer-title">
-					<div class="gt-answer__icon"><GuideIcon name="bolt" size={26} /></div>
+					{articleRefonte ? (
+						<div class="gt-answer__head">
+							<div class="gt-answer__icon"><GuideIcon name="bolt" size={26} /></div>
+							<h2 id="gt-answer-title" class="gt-answer__title">{guide.answer.title}</h2>
+						</div>
+					) : (
+						<div class="gt-answer__icon"><GuideIcon name="bolt" size={26} /></div>
+					)}
 					<div class="gt-answer__body">
-						<h2 id="gt-answer-title" class="gt-answer__title">{guide.answer.title}</h2>
+						{!articleRefonte && <h2 id="gt-answer-title" class="gt-answer__title">{guide.answer.title}</h2>}
 						<p set:html={guide.answer.html} />
 					</div>
 					{articleRefonte && (

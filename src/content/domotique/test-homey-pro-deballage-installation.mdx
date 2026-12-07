@@ -32,10 +32,16 @@ export const Photo = ({src, alt, caption, portrait}) => (
 
 *Test commencé le 3 novembre 2026.*
 
-<QuickAnswer lang="fr">
+<QuickAnswer
+  lang="fr"
+  imageSrc="/images/domotique/homey/homey-pro-contenu-adaptateur-ethernet.webp"
+  imageAlt="Homey Pro posé à côté de l'adaptateur Ethernet, de l'alimentation et de la notice"
+>
 <p>Je m'appelle Emmanuel. J'utilise déjà Home Assistant sur un Raspberry Pi. Cette <strong>partie 1</strong> documente le déballage et l'installation du <strong>Homey Pro</strong> d'Athom : hub qui centralise Zigbee, Matter, Thread, Z-Wave, Wi-Fi, Bluetooth, 433 MHz et infrarouge. La motorisation de la porte de garage a sa propre page : <a href="/domotique/porte-garage-connectee-nodon-homey/">porte de garage connectée avec NodOn et Homey</a>. Rubrique : <a href="/domotique/rubrique/debuter/">Débuter en domotique</a> · <a href="/domotique/">hub domotique</a>.</p>
 <p>Contrairement au <a href="/domotique/test-homey-pro-mini-deballage-installation/">Homey Pro mini</a>, le grand modèle n'a pas de prise réseau : l'adaptateur Ethernet s'achète à part.</p>
 </QuickAnswer>
+
+<div class="re-review-grid">
 
 <TestedProductCard
   lang="fr"
@@ -46,15 +52,17 @@ export const Photo = ({src, alt, caption, portrait}) => (
 <InTheBox
   lang="fr"
   items={[
-    'Le boîtier Homey Pro',
-    'Le guide de démarrage rapide (QR code vers setup.homey.app)',
-    "L'alimentation secteur et son câble",
+    { label: 'Le boîtier Homey Pro', image: '/images/domotique/homey/homey-pro-appareil-dans-boite.webp', imageAlt: 'Homey Pro dans sa boîte' },
+    { label: 'Le guide de démarrage rapide (QR code vers setup.homey.app)', image: '/images/domotique/homey/homey-pro-guide-demarrage.webp', imageAlt: 'Guide de démarrage Homey Pro' },
+    { label: "L'alimentation secteur et son câble", image: '/images/domotique/homey/homey-pro-alimentation-boite.webp', imageAlt: 'Alimentation et câble dans le carton' },
   ]}
 >
   <strong>L'adaptateur Ethernet n'est pas dans ce carton.</strong> Le grand modèle n'a pas de prise RJ45 : pour une liaison filaire, il faut le Homey Pro Ethernet Adapter, vendu à part. Le Wi-Fi suffit pour démarrer.
 </InTheBox>
 
 ## Le déballage
+
+<div class="re-unbox-gallery">
 
 <Photo portrait src="/images/domotique/homey/homey-pro-boite.webp" alt="Boîte noire du Homey Pro avec le nom du produit et une photo du boîtier rond" caption="La boîte du Homey Pro, sobre et carrée." />
 
@@ -63,6 +71,8 @@ export const Photo = ({src, alt, caption, portrait}) => (
 <Photo portrait src="/images/domotique/homey/homey-pro-appareil-dans-boite.webp" alt="Homey Pro noir brillant posé dans son emplacement en mousse dans la boîte" caption="Le boîtier dans son emplacement." />
 
 <Photo portrait src="/images/domotique/homey/homey-pro-alimentation-boite.webp" alt="Compartiment du carton avec le chargeur secteur et le câble d'alimentation enroulé" caption="Alimentation et câble, sous le boîtier." />
+
+</div>
 
 <BuySeparately lang="fr">
 <p>Le boîtier est un disque noir, assez lourd, avec le logo Homey sur le dessus et l'anneau LED en façade. Sur la photo ci-dessous, il est déjà relié à l'adaptateur Ethernet, à côté de l'alimentation et de la notice. Cet adaptateur, je l'ai commandé en plus : référence <strong>HOMEY-ETH-01</strong>, un boîtier USB-C vers prise RJ45. Le 7 novembre 2026, le neuf était à <strong>29,00 €</strong> sur la <a href="https://homey.app/fr-fr/homey-pro-ethernet-adapter/">boutique française d'Athom</a> et sur Amazon.fr, vendu par Homey Official Store. Athom précise sur la fiche du Homey Pro que les adaptateurs USB-C Ethernet d'autres marques ne sont pas officiellement pris en charge.</p>
@@ -79,6 +89,8 @@ export const Photo = ({src, alt, caption, portrait}) => (
   officialUrl="https://homey.app/fr-fr/homey-pro-ethernet-adapter/"
 />
 </BuySeparately>
+
+</div>
 
 <Photo src="/images/domotique/homey/homey-pro-contenu-adaptateur-ethernet.webp" alt="Homey Pro branché sur l'adaptateur Ethernet, à côté de la boîte, du guide et de l'alimentation" caption="Boîtier relié à l'adaptateur Ethernet, avec l'alimentation et la notice." />
 

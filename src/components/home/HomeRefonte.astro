@@ -46,7 +46,6 @@ const season = activeSeason();
 const feat = season?.id === 'noel-2026' ? t.season.noel : t.season.off;
 const isHash = (h: string) => h.startsWith('#');
 const href = (h: string) => (isHash(h) ? h : withBase(h));
-const useProductFilter = products.length > 0 && v2.domoPicks.length > 0;
 const learnCompact = t.ages
 	? (t.ages.items.length > 6
 			? HOME_V2_LEARN_INDEX.map((i) => t.ages.items[i])
@@ -66,12 +65,12 @@ const universTileTheme: Record<string, { bg: string; border: string }> = {
 	violet: { bg: '#e1faf5', border: '#48e5cb' },
 	maker: { bg: '#ffece6', border: '#ffb4a8' },
 };
-const trustBlocks = [
-	t.ages && { icon: 'book' as const, title: t.ages.title, text: t.ages.lead },
-	t.products && { icon: 'cart' as const, title: t.products.title, text: t.products.lead },
-	t.teachers && { icon: 'users' as const, title: t.teachers.title, text: t.teachers.lead },
-	t.author && { icon: 'shield' as const, title: t.author.title, text: t.author.text },
-].filter(Boolean);
+const heartProducts = products.slice(0, 4);
+const exploreItems = (v2.exploreItems || []).map((item) => ({
+	...item,
+	href: item.href.startsWith('#') ? item.href : withBase(item.href),
+}));
+const trustBlocks = v2.trust || [];
 const latestAllHref = t.latest?.allHref;
 const latestAllLabel = t.latest?.all;
 ---
@@ -83,16 +82,6 @@ const latestAllLabel = t.latest?.all;
 				<p class="rh__kicker">{v2.heroKicker}</p>
 				<h1 id="rh-title">{h1}{h1Em && <> <em>{h1Em}</em></>}{h1After && <> {h1After}</>}</h1>
 				<p class="rh__lead">{t.hero.lead}</p>
-				{quickToc.length > 0 && (
-					<nav class="article-toc home-quick-toc" aria-label="Sommaire de la page d'accueil">
-						<p class="article-toc-title">Sur cette page</p>
-						<ul>
-							{quickToc.map((item) => (
-								<li><a href={href(item.href)}>{item.label}</a></li>
-							))}
-						</ul>
-					</nav>
-				)}
 				<div class="rh__ctas">
 					<a class="re-btn rh__cta-main" href={withBase(t.hero.cta1Href)}>
 						<ReIcon name="rocket" size={20} />
@@ -107,15 +96,12 @@ const latestAllLabel = t.latest?.all;
 					{guideCount ? <span><strong>{guideCount}</strong> {t.hero.guidesLabel}</span> : null}
 					{t.hero.methodLabel && <a class="re-link" href={withBase(t.hero.methodHref)}>{t.hero.methodLabel}</a>}
 				</p>
-				<article class="rh__mini rh__mini--robot">
-					<span class="rh__mini-icon"><ReIcon name="robot" size={22} /></span>
-					<div>
-						<strong>{v2.pillarRobotTitle}</strong>
-						<p>{v2.pillarRobotText}</p>
-					</div>
-				</article>
 			</div>
 			<div class="rh__col rh__col--bot">
+				<div class="rh__robotique-panel" aria-hidden="true">
+					<span class="rh__mini-icon"><ReIcon name="robot" size={22} /></span>
+					<strong>{univers.items[0]?.title || v2.pillarRobotTitle}</strong>
+				</div>
 				<div class="rh__halo" aria-hidden="true" />
 				<Mascot variant="accueil" size="xl" alt="" class="rh__mascot-xl" eager />
 				{hero && (
@@ -195,6 +181,133 @@ const latestAllLabel = t.latest?.all;
 	</nav>
 </section>
 
+{quickToc.length > 0 && (
+	<nav class="rh__toc-bar" aria-label="Sommaire de la page d'accueil">
+		<div class="rh__toc-in">
+			<span class="rh__toc-label">Sur cette page</span>
+			<ul>
+				{quickToc.map((item) => (
+					<li><a href={href(item.href)}>{item.label}</a></li>
+				))}
+			</ul>
+		</div>
+	</nav>
+)}
+
+{heartProducts.length > 0 && (
+	<section class="rs rs--alt rs--picks rs--hearts" aria-labelledby="rp-hearts-title" data-home-products>
+		<div class="rs__in">
+			<header class="rs__head rs__head--visual">
+				<span class="rs__icon-badge rs__icon-badge--heart" aria-hidden="true"><ReIcon name="heart" size={26} /></span>
+				<div class="rs__head-copy">
+					<span class="rs__spark" aria-hidden="true">✦</span>
+					<p class="rs__kicker">{v2.heartsKicker}</p>
+					<h2 id="rp-hearts-title"><span class="rs__hl rs__hl--mint">{v2.heartsTitle}</span></h2>
+					<p>{v2.heartsLead}</p>
+				</div>
+				<a class="re-link rs__head-link" href={withBase(v2.priceDropsHref)}>{v2.productsPriceDrops} →</a>
+			</header>
+			<p class="rp__disc">{t.products?.disclosure}</p>
+			<div class="rp__carousel" tabindex="0">
+				<ul class="rp rp--visual rp--carousel product-grid">
+					{heartProducts.map((p, i) => (
+						<li>
+							<span class="rp__flag">{p.tags?.length ? (t.products?.tags[p.tags[0]] || v2.flagRobot) : v2.flagRobot}</span>
+							<ProductCardRe
+								visual
+								name={p.name}
+								image={p.image}
+								ages={p.ages}
+								agesLabel={t.products?.ages || ''}
+								summary={p.summary}
+								facts={p.facts}
+								codeLabel={t.products?.code}
+								langs={p.langs}
+								tags={(p.tags || []).map((k: string) => t.products?.tags[k]).filter(Boolean)}
+								guideHref={productGuides[p.key]}
+								guideLabel={t.products?.guide}
+								buyHref={p.href}
+								buyLabel={t.products?.buy}
+								buyRel={p.rel}
+								price={p.price}
+								priceDate={p.priceDate}
+								priceOnLabel={t.products?.priceOn}
+							/>
+						</li>
+					))}
+				</ul>
+			</div>
+		</div>
+	</section>
+)}
+
+{exploreItems.length > 0 && (
+	<section class="rs rs--explore" id="projets" aria-labelledby="rj-explore-title">
+		<div class="rs__in rs__in--explore">
+			<div class="rexplore__main">
+				<header class="rs__head rs__head--visual">
+					<span class="rs__icon-badge" aria-hidden="true"><ReIcon name="spark" size={24} /></span>
+					<div class="rs__head-copy">
+						<span class="rs__spark" aria-hidden="true">✦</span>
+						<h2 id="rj-explore-title"><span class="rs__hl rs__hl--circuit">{v2.exploreTitle}</span></h2>
+						<p>{v2.exploreLead}</p>
+					</div>
+				</header>
+				<ul class="rj rj--visual">
+					{exploreItems.map((p) => (
+						<li>
+							<a class="rj__card rj__card--visual" href={p.href}>
+								<div class="rj__media">
+									{p.productImg ? (
+										<img src={withBase(p.img)} alt="" width="320" height="200" loading="lazy" decoding="async" />
+									) : (
+										<EdImg base={`/images/editorial/re-${p.img}`} ratio={p.edRatio || '16/10'} alt="" label={t.ill} sizes="(min-width: 1100px) 290px, (min-width: 700px) 45vw, 92vw" />
+									)}
+								</div>
+								<div class="rj__ribbon" style={`--ribbon-bg:${p.kicker === 'ESP32' || p.icon === 'chip' ? '#ffece6' : p.icon === 'home' ? '#e1faf5' : '#eee9ff'}`}>
+									<ReIcon name={p.icon === 'chip' ? 'chip' : p.icon === 'home' ? 'home' : p.icon === 'code' ? 'code' : 'robot'} size={22} />
+									<div>
+										<span class="rj__kicker">{p.kicker}</span>
+										<h3>{p.title}</h3>
+										<p>{p.text}</p>
+									</div>
+									<ReIcon name="chevron" size={22} class="rj__chev" />
+								</div>
+							</a>
+						</li>
+					))}
+				</ul>
+			</div>
+			{t.latest && (
+				<aside class="rnews">
+					<Mascot variant="newsletter" size="md" alt="" class="rnews__bot" />
+					<h3 class="rnews__title">{t.latest.title}</h3>
+					<p class="rnews__text">{t.hero.lead}</p>
+					{latestAllHref && latestAllLabel && (
+						<a class="re-btn re-btn--sm rnews__cta" href={withBase(latestAllHref)}>{latestAllLabel}</a>
+					)}
+				</aside>
+			)}
+		</div>
+	</section>
+)}
+
+{trustBlocks.length > 0 && (
+	<section class="rs rs--trust" aria-label={v2.heartsTitle}>
+		<div class="rs__in">
+			<ul class="rtrust">
+				{trustBlocks.map((tb) => (
+					<li class="rtrust__item">
+						<span class="rtrust__icon"><ReIcon name={tb.icon} size={28} /></span>
+						<strong>{tb.title}</strong>
+						<span>{tb.text}</span>
+					</li>
+				))}
+			</ul>
+		</div>
+	</section>
+)}
+
 <nav class="rtools" aria-label={v2.shortcuts[0]?.title}>
 	<div class="rtools__in">
 		<ul class="rtools__row">
@@ -211,7 +324,7 @@ const latestAllLabel = t.latest?.all;
 </nav>
 
 {t.intents && (
-<section class="rs rs--intents" aria-labelledby="ri-title">
+<section class="rs rs--intents rs--compact" aria-labelledby="ri-title">
 	<div class="rs__in">
 		<header class="rs__head">
 			<h2 id="ri-title">{t.intents.title}</h2>
@@ -260,7 +373,7 @@ const latestAllLabel = t.latest?.all;
 )}
 
 {learnCompact.length > 0 && (
-<section class="rs rs--panels" aria-labelledby="hpv2-learn-title">
+<section class="rs rs--panels rs--compact" aria-labelledby="hpv2-learn-title">
 	<div class="rs__in">
 		<div class="hpv2-split">
 			<article class="hpv2-panel" id="apprendre">
@@ -299,7 +412,7 @@ const latestAllLabel = t.latest?.all;
 )}
 
 {t.ages && (
-<section class="rs" id="par-age" aria-labelledby="ra-title">
+<section class="rs rs--compact" id="par-age" aria-labelledby="ra-title">
 	<div class="rs__in">
 		<header class="rs__head">
 			<h2 id="ra-title">{t.ages.title}</h2>
@@ -355,152 +468,36 @@ const latestAllLabel = t.latest?.all;
 )}
 
 {products.length > 0 && t.products && (
-	<section class="rs rs--alt rs--picks" aria-labelledby="rp-title" data-home-products>
-		<div class="rs__in">
-			<header class="rs__head rs__head--visual">
-				<span class="rs__icon-badge rs__icon-badge--heart" aria-hidden="true"><ReIcon name="heart" size={26} /></span>
-				<div class="rs__head-copy">
-					<span class="rs__spark" aria-hidden="true">✦</span>
-					<p class="rs__kicker">{v2.productsKicker}</p>
-					<h2 id="rp-title"><span class="rs__hl rs__hl--mint">{v2.productsTitle}</span></h2>
-					<p>{v2.productsLead}</p>
-				</div>
-				<a class="re-link rs__head-link" href={withBase(v2.priceDropsHref)}>{v2.productsPriceDrops} →</a>
-			</header>
-			<p class="rp__disc">{t.products.disclosure}</p>
-			{useProductFilter && (
-				<div class="rp__filters" role="group" aria-label={v2.filterAll}>
-					<button type="button" class="rp__filter is-active" data-filter="all" aria-pressed="true">{v2.filterAll}</button>
-					<button type="button" class="rp__filter" data-filter="robot" aria-pressed="false">{v2.filterRobot}</button>
-					<button type="button" class="rp__filter" data-filter="home" aria-pressed="false">{v2.filterHome}</button>
-				</div>
-			)}
-			<div class="rp__panel" data-product-panel="robot">
-				<ul class="rp rp--visual product-grid">
-					{products.map((p) => (
-						<li>
-							<span class="rp__flag">{v2.flagRobot}</span>
-							<ProductCardRe
-								visual
-								name={p.name}
-								image={p.image}
-								ages={p.ages}
-								agesLabel={t.products.ages}
-								summary={p.summary}
-								facts={p.facts}
-								codeLabel={t.products.code}
-								langs={p.langs}
-								tags={(p.tags || []).map((k: string) => t.products.tags[k]).filter(Boolean)}
-								guideHref={productGuides[p.key]}
-								guideLabel={t.products.guide}
-								buyHref={p.href}
-								buyLabel={t.products.buy}
-								buyRel={p.rel}
-								price={p.price}
-								priceDate={p.priceDate}
-								priceOnLabel={t.products.priceOn}
-							/>
-						</li>
-					))}
-				</ul>
+	<section class="rs rs--compact rs--alt" aria-labelledby="rp-title">
+		<div class="rs__in rs__in--catalog">
+			<h2 id="rp-title" class="rs__compact-title">{v2.productsTitle}</h2>
+			<p>{v2.productsLead}</p>
+			<div class="rs__compact-actions">
+				<a class="re-btn re-btn--ghost re-btn--sm" href={withBase(t.products.allHref)}>{t.products.all}</a>
+				<a class="re-link" href={withBase(v2.priceDropsHref)}>{v2.productsPriceDrops} →</a>
 			</div>
-			{v2.domoPicks.length > 0 && (
-				<div class="rp__panel" data-product-panel="home" hidden>
-					<ul class="rp rp--domo product-grid">
-						{v2.domoPicks.map((d) => (
-							<li>
-								<span class="rp__flag">{v2.flagHome}</span>
-								<a class="rp__domo" href={withBase(d.href)}>
-									<div class="rp__domo-media">
-										<img src={withBase(d.image)} alt="" width="300" height="300" loading="lazy" decoding="async" />
-									</div>
-									<div class="rp__domo-body">
-										<h3>{d.title}</h3>
-										<p>{d.summary}</p>
-										<em>{v2.domoPickGuideCta} <span aria-hidden="true">→</span></em>
-									</div>
-								</a>
-							</li>
-						))}
-					</ul>
-				</div>
-			)}
-			<p class="rs__more"><a class="re-btn re-btn--ghost" href={withBase(t.products.allHref)}>{t.products.all}</a></p>
 		</div>
-		<script is:inline>
-			(function () {
-				var root = document.querySelector('[data-home-products]');
-				if (!root) return;
-				var buttons = root.querySelectorAll('[data-filter]');
-				var panels = root.querySelectorAll('[data-product-panel]');
-				if (!buttons.length || panels.length < 2) return;
-				function show(filter) {
-					panels.forEach(function (panel) {
-						var id = panel.getAttribute('data-product-panel') || '';
-						panel.hidden = filter !== 'all' && filter !== id;
-					});
-					if (filter === 'all') {
-						panels.forEach(function (panel) { panel.hidden = false; });
-					}
-				}
-				buttons.forEach(function (btn) {
-					btn.addEventListener('click', function () {
-						var f = btn.getAttribute('data-filter') || 'all';
-						buttons.forEach(function (b) {
-							var on = b === btn;
-							b.classList.toggle('is-active', on);
-							b.setAttribute('aria-pressed', on ? 'true' : 'false');
-						});
-						show(f);
-					});
-				});
-			})();
-		</script>
 	</section>
 )}
 
-{trustBlocks.length > 0 && (
-	<section class="rs rs--trust" aria-label={t.author?.title}>
+{t.projects && (
+	<section class="rs rs--compact" aria-labelledby="rj-title">
 		<div class="rs__in">
-			<ul class="rtrust">
-				{trustBlocks.map((tb) => (
-					<li class="rtrust__item">
-						<span class="rtrust__icon"><ReIcon name={tb.icon} size={28} /></span>
-						<strong>{tb.title}</strong>
-						<span>{tb.text}</span>
-					</li>
-				))}
-			</ul>
-		</div>
-	</section>
-)}
-
-{t.projects && <section class="rs rs--explore" id="projets" aria-labelledby="rj-title">
-	<div class="rs__in rs__in--explore">
-		<div class="rexplore__main">
-			<header class="rs__head rs__head--visual">
-				<span class="rs__icon-badge" aria-hidden="true"><ReIcon name="spark" size={24} /></span>
-				<div class="rs__head-copy">
-					<span class="rs__spark" aria-hidden="true">✦</span>
-					<h2 id="rj-title"><span class="rs__hl rs__hl--circuit">{t.projects.title}</span></h2>
-					<p>{t.projects.lead}</p>
-				</div>
+			<header class="rs__head">
+				<h2 id="rj-title">{t.projects.title}</h2>
+				<p>{t.projects.lead}</p>
 			</header>
 			<ul class="rj rj--visual">
 				{t.projects.items.map((p, i) => (
 					<li>
 						<a class="rj__card rj__card--visual" href={withBase(p.href)}>
 							<div class="rj__media">
-								<EdImg base={PROJECT_IMG[i]} alt="" label={t.ill} sizes="(min-width: 1100px) 290px, (min-width: 700px) 45vw, 92vw" />
+								<EdImg base={PROJECT_IMG[i]} alt="" label={t.ill} sizes="(min-width: 1100px) 220px, 45vw" />
 							</div>
-							<div class="rj__ribbon">
-								<ReIcon name={i === 0 ? 'robot' : i === 1 ? 'code' : i === 2 ? 'home' : 'chip'} size={22} />
-								<div>
-									<span class="rj__kicker">{p.kicker}</span>
-									<h3>{p.title}</h3>
-									<p>{p.text}</p>
-								</div>
-								<ReIcon name="chevron" size={22} class="rj__chev" />
+							<div class="rj__body">
+								<span class="rj__kicker">{p.kicker}</span>
+								<h3>{p.title}</h3>
+								<p>{p.text}</p>
 							</div>
 						</a>
 					</li>
@@ -508,20 +505,10 @@ const latestAllLabel = t.latest?.all;
 			</ul>
 			{t.projects.more && <p class="rs__more"><a class="re-link" href={withBase(t.projects.moreHref)}>{t.projects.more} →</a></p>}
 		</div>
-		{t.latest && (
-			<aside class="rnews">
-				<Mascot variant="newsletter" size="md" alt="" class="rnews__bot" />
-				<h3 class="rnews__title">{t.latest.title}</h3>
-				<p class="rnews__text">{t.hero.lead}</p>
-				{latestAllHref && latestAllLabel && (
-					<a class="re-btn re-btn--sm rnews__cta" href={withBase(latestAllHref)}>{latestAllLabel}</a>
-				)}
-			</aside>
-		)}
-	</div>
-</section>}
+	</section>
+)}
 
-{t.teachers && <section class="rs rs--alt rs--teachers" id="enseignants" aria-labelledby="re-title">
+{t.teachers && <section class="rs rs--alt rs--teachers rs--compact" id="enseignants" aria-labelledby="re-title">
 	<div class="rs__in">
 		<div class="rt">
 			<div class="rt__intro">
@@ -652,8 +639,9 @@ const latestAllLabel = t.latest?.all;
 	}
 	.rh__banner {
 		position: relative;
-		min-height: clamp(380px, 48vw, 460px);
-		padding: clamp(1.5rem, 3.5vw, 2.75rem) clamp(1rem, 4vw, 2rem) 1.25rem;
+		max-height: 560px;
+		min-height: clamp(340px, 42vw, 520px);
+		padding: clamp(1.25rem, 3vw, 2rem) clamp(1rem, 4vw, 2rem) 1rem;
 		overflow: hidden;
 	}
 	.rh__banner-in {
@@ -705,8 +693,60 @@ const latestAllLabel = t.latest?.all;
 		width: 100%;
 		height: auto;
 		object-fit: contain;
-		filter: drop-shadow(0 10px 24px rgba(0, 0, 0, 0.25));
+		background: transparent;
+		border: none;
+		box-shadow: none;
+		filter: drop-shadow(0 14px 28px rgba(0, 0, 0, 0.35));
 	}
+	.rh__robotique-panel {
+		position: absolute;
+		z-index: 3;
+		left: -12%;
+		top: 18%;
+		transform: rotate(-12deg);
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+		padding: 0.55rem 0.85rem;
+		border-radius: 14px;
+		background: rgba(66, 48, 150, 0.92);
+		border: 1px solid rgba(255, 255, 255, 0.15);
+		box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+		font-size: 0.82rem;
+		line-height: 1.25;
+		max-width: 11rem;
+	}
+	.rh__robotique-panel strong { display: block; font-family: var(--font-heading); color: #fff; }
+	.rh__toc-bar {
+		background: #fff;
+		border-bottom: 1px solid var(--re-line);
+		padding: 0.45rem clamp(1rem, 4vw, 2rem);
+	}
+	.rh__toc-in {
+		max-width: var(--re-wrap);
+		margin: 0 auto;
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.5rem 1rem;
+		font-size: var(--re-fs-sm);
+	}
+	.rh__toc-label { font-weight: 700; color: var(--re-ink); }
+	.rh__toc-in ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.45rem 0.85rem; }
+	.rh__toc-in a { color: var(--re-mint-strong); text-decoration: none; font-weight: 600; }
+	.rh__toc-in a:hover { text-decoration: underline; }
+	.rp--carousel { flex-wrap: nowrap; }
+	.rp__carousel { overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; padding-bottom: 0.35rem; }
+	.rp__carousel .rp--carousel li { flex: 0 0 min(280px, 88vw); scroll-snap-align: start; }
+	.rp__carousel .rp--carousel { display: flex; gap: 1rem; }
+	.rs--compact { padding: clamp(1.25rem, 2.5vw, 2rem) clamp(1rem, 4vw, 2rem); }
+	.rs--picks.rs--compact .rp { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.rs--picks.rs--compact .pc--visual .pc__media img { max-height: 120px; }
+	.rs__in--catalog { display: flex; flex-wrap: wrap; align-items: center; gap: 0.65rem 1.25rem; }
+	.rs__compact-title { font-family: var(--font-heading); margin: 0; font-size: 1.2rem; color: var(--re-ink); }
+	.rs__compact-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.65rem 1rem; margin-left: auto; }
+	.rj__ribbon { background: var(--ribbon-bg, var(--re-surface)); }
+	.rj__media :global(img) { width: 100%; height: 170px; object-fit: cover; display: block; }
 	.rh__mini {
 		display: none;
 		margin-top: 1rem;
@@ -820,7 +860,10 @@ const latestAllLabel = t.latest?.all;
 	.rtools__link span { color: var(--re-muted); font-weight: 500; }
 	.rtools__link:hover strong { color: var(--re-mint-strong); }
 	.rh__kicker { margin: 0 0 0.65rem; color: var(--re-mint); }
-	.rh--visual h1 { font-family: var(--font-heading); font-weight: 800; font-size: clamp(1.85rem, 4.2vw, 3.15rem); line-height: 1.08; margin: 0 0 0.9rem; color: #fff; max-width: 16ch; text-wrap: balance; letter-spacing: -0.035em; }
+	.rh--visual h1 { font-family: var(--font-heading); font-weight: 800; font-size: clamp(1.85rem, 3.9vw, 3.5rem); line-height: 1.06; margin: 0 0 0.75rem; color: #fff; max-width: 20ch; text-wrap: balance; letter-spacing: -0.035em; }
+	@media (min-width: 1100px) {
+		.rh--visual h1 { max-width: 15ch; font-size: clamp(2.5rem, 3.2vw, 3.5rem); }
+	}
 	.rh h1 em { font-style: normal; color: var(--re-mint); }
 	.rh__lead { margin: 0 0 1.25rem; font-size: 1.12rem; line-height: 1.55; color: #c3d0df; max-width: 52ch; }
 	.rh :global(.home-quick-toc) { border-color: rgba(255,255,255,0.15); background: rgba(16,28,50,0.65); }

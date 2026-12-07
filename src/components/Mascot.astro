@@ -1,7 +1,6 @@
 ---
 import fs from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
 import { withBase } from '../lib/siteUrl';
 
 const VARIANTS = [
@@ -49,7 +48,7 @@ const {
 
 const safeVariant = VARIANTS.includes(variant as Variant) ? variant : 'original';
 const dims = SIZES[size] || SIZES.md;
-const publicRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../public');
+const publicRoot = path.join(process.cwd(), 'public');
 const rel = `/images/mascotte/b0t-${safeVariant}.webp`;
 const abs = path.join(publicRoot, ...rel.split('/').filter(Boolean));
 

@@ -1,16 +1,30 @@
 ---
+import { withBase } from '../../lib/siteUrl';
 import { articleUi } from '../../data/articleRefonteI18n.mjs';
 
 interface Props {
 	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
 	title?: string;
+	/** Grande photo à droite (articles domotique pilotes). */
+	imageSrc?: string;
+	imageAlt?: string;
 }
-const { lang = 'fr', title } = Astro.props;
+const { lang = 'fr', title, imageSrc, imageAlt = '' } = Astro.props;
 const L = articleUi(lang);
+const split = Boolean(imageSrc);
+const img = imageSrc ? (imageSrc.startsWith('http') ? imageSrc : withBase(imageSrc)) : '';
 ---
-<section class="re-art re-quick-answer" aria-labelledby={Astro.props['aria-labelledby'] ?? 're-quick-answer'}>
+<section
+	class:list={['re-art', 're-quick-answer', split && 're-quick-answer--split']}
+	aria-labelledby={Astro.props['aria-labelledby'] ?? 're-quick-answer'}
+>
 	<p class="re-art__kicker">{title ?? L.quickAnswer}</p>
 	<div class="re-quick-answer__body" id="re-quick-answer">
 		<slot />
 	</div>
+	{split && img && (
+		<figure class="re-quick-answer__media">
+			<img src={img} alt={imageAlt} width="600" height="450" loading="lazy" decoding="async" />
+		</figure>
+	)}
 </section>

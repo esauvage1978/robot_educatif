@@ -88,6 +88,23 @@ const TEXT = {
 			{ title: 'Sécurité & confort', hint: 'Caméras, volets, éclairage' },
 			{ title: 'Robots aspirateurs', hint: 'Choisir selon ses besoins' },
 		],
+		heartsKicker: 'Sélection robotique & domotique',
+		heartsTitle: 'Nos coups de cœur du moment',
+		heartsLead: 'Modèles cités dans nos guides, avec prix et date de relevé quand disponibles.',
+		exploreTitle: 'Explorez selon votre projet',
+		exploreLead: 'Guides, comparatifs et tutoriels pour avancer pas à pas.',
+		exploreItems: [
+			{ kicker: 'Âge', title: 'Guides par âge', text: 'Le bon robot selon l’âge de l’enfant.', href: '#par-age', img: 'age-5-7', icon: 'robot' },
+			{ kicker: 'Comparer', title: 'Comparatifs robots', text: 'Choisir avant d’acheter.', href: '/meilleur-robot-programmable-enfant-2026/', img: 'projet-mbot', icon: 'code' },
+			{ kicker: 'Maison', title: 'Projets domotique', text: 'Home Assistant, capteurs, automatisations.', href: '/domotique/configurateur-projet-domotique/', img: 'domotique', icon: 'home', edRatio: '4/3' },
+			{ kicker: 'ESP32', title: 'Tutoriels ESP32', text: 'ESP32, ESPHome et DIY pour la maison.', href: '/domotique/rubrique/esp32/', img: '/images/products/esp32-c6-devkitc.webp', icon: 'chip', productImg: true },
+		],
+		trust: [
+			{ icon: 'book', title: 'Pédagogique', text: 'Des contenus clairs, pensés pour apprendre en pratique.' },
+			{ icon: 'shield', title: 'Fiable', text: 'Sélections indépendantes, sans promesse marketing.' },
+			{ icon: 'cart', title: 'Pratique', text: 'Liens directs vers les produits cités dans les guides.' },
+			{ icon: 'users', title: 'Pour tous', text: 'Enfants, parents, enseignants et makers.' },
+		],
 		productsKicker: 'Le matériel à découvrir',
 		productsTitle: 'Bien s’équiper, sans acheter au hasard',
 		productsLead: 'Une sélection pour apprendre à coder ou démarrer une maison connectée.',
@@ -155,6 +172,23 @@ const TEXT = {
 			{ title: 'Heating & energy', hint: 'Measure and automate' },
 			{ title: 'Security & comfort', hint: 'Cameras, blinds, lighting' },
 			{ title: 'Robot vacuums', hint: 'Choose for your needs' },
+		],
+		heartsKicker: 'Robotics & smart home picks',
+		heartsTitle: 'Our current favourites',
+		heartsLead: 'Models from our guides, with Amazon price and date when available.',
+		exploreTitle: 'Explore by project',
+		exploreLead: 'Guides, comparisons and tutorials step by step.',
+		exploreItems: [
+			{ kicker: 'Age', title: 'Guides by age', text: 'The right robot for your child’s age.', href: '#par-age', img: 'age-5-7', icon: 'robot' },
+			{ kicker: 'Compare', title: 'Robot comparisons', text: 'Choose before you buy.', href: '/en/best-programmable-robot-child-2026/', img: 'projet-mbot', icon: 'code' },
+			{ kicker: 'Home', title: 'Smart home projects', text: 'Home Assistant, sensors, automations.', href: '/domotique/configurateur-projet-domotique/', img: 'domotique', icon: 'home', edRatio: '4/3' },
+			{ kicker: 'ESP32', title: 'ESP32 tutorials', text: 'ESP32, ESPHome and DIY.', href: '/en/smart-home/esp32-smart-home-project-ideas/', img: '/images/products/esp32-c6-devkitc.webp', icon: 'chip', productImg: true },
+		],
+		trust: [
+			{ icon: 'book', title: 'Educational', text: 'Clear content built for hands-on learning.' },
+			{ icon: 'shield', title: 'Trustworthy', text: 'Independent picks, no hype.' },
+			{ icon: 'cart', title: 'Practical', text: 'Direct links to products mentioned in guides.' },
+			{ icon: 'users', title: 'For everyone', text: 'Kids, parents, teachers and makers.' },
 		],
 		productsKicker: 'Gear to discover',
 		productsTitle: 'Equip yourself without guessing',
@@ -434,8 +468,10 @@ function domoGuideHref(lang, frSlug) {
 /** Indices dans `ages.items` pour le panneau « Apprendre » compact (4 cartes). */
 export const HOME_V2_LEARN_INDEX = [1, 3, 5, 7];
 
+const FALLBACK_V2 = TEXT.en;
+
 export function homeAccueilV2(lang, opts = {}) {
-	const L = TEXT[lang] || TEXT.en;
+	const L = { ...FALLBACK_V2, ...(TEXT[lang] || TEXT.en) };
 	const quizHref = opts.quizHref || '/outil-quel-robot-enfant/';
 	const compareHref = opts.compareHref || '/meilleur-robot-programmable-enfant-2026/';
 	const connectHrefs = [
