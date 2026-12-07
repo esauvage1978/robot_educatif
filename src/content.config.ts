@@ -54,6 +54,7 @@ const blog = defineCollection({
 			tags: z.array(z.string()).optional(),
 			/** Quatre catégories par article — liens vers /categorie/[slug]/ */
 			categories: z.array(z.string()).length(4),
+			articleTheme: z.enum(['refonte']).optional(),
 		}),
 });
 
@@ -70,6 +71,7 @@ const domotique = defineCollection({
 		category: z.enum(['debuter', 'home-assistant', 'esp32', 'guides-achat', 'robots-aspirateurs']),
 		products: z.array(z.string()).optional(),
 		priority: z.number().optional(),
+		articleTheme: z.enum(['refonte']).optional(),
 	}),
 });
 

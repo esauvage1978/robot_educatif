@@ -3,9 +3,15 @@ layout: ../../../layouts/EnPost.astro
 title: "Homey Pro review: unboxing and first setup (part 1)"
 description: "Homey Pro tried at home: what is in the box, the Ethernet adapter sold separately, a router Wi-Fi snag, and how the house is laid out in the Homey app."
 updated: "7 November 2026"
+articleTheme: refonte
 ---
 
 import ProductBox from '../../../components/ProductBox.astro';
+import QuickAnswer from '../../../components/article/QuickAnswer.astro';
+import TestedProductCard from '../../../components/article/TestedProductCard.astro';
+import InTheBox from '../../../components/article/InTheBox.astro';
+import ProtocolBadges from '../../../components/article/ProtocolBadges.astro';
+import ArticleMascotTip from '../../../components/article/ArticleMascotTip.astro';
 
 export const Photo = ({src, alt, caption, portrait}) => (
   <figure style={{margin: '1.5rem auto', maxWidth: portrait ? '420px' : '760px'}}>
@@ -22,6 +28,19 @@ export const Photo = ({src, alt, caption, portrait}) => (
 </div>
 
 *Review started on 3 November 2026.*
+
+<QuickAnswer lang="en">
+<p>My name is Emmanuel. I already run Home Assistant on a Raspberry Pi. This page is <strong>part 1</strong> (unboxing and setup) for the <strong>Homey Pro</strong> hub (Zigbee, Matter, Thread, Z-Wave, Wi-Fi, Bluetooth, 433 MHz, infrared). The garage-door project is on its own page: <a href="/en/smart-home/garage-door-nodon-relay-homey/">connected garage door with NodOn and Homey</a>.</p>
+<p>Unlike the <a href="/en/smart-home/homey-pro-mini-unboxing-setup/">Homey Pro mini</a>, the full-size model has no network socket: the Ethernet adapter is sold separately.</p>
+</QuickAnswer>
+
+<TestedProductCard lang="en" transparency="Athom sent me this Homey Pro at no charge so I could try it at home. I write what I find; this is not an advert." />
+
+<InTheBox lang="en" items={['The Homey Pro hub', 'The quick start guide (QR code to setup.homey.app)', 'The mains power supply and cable']}>
+  <strong>The Ethernet adapter is not in this box.</strong> The full-size hub has no RJ45 port; buy the official USB-C adapter if you want wired networking. Wi-Fi is enough to start.
+</InTheBox>
+
+<ProtocolBadges lang="en" protocols={['Zigbee', 'Matter', 'Thread', 'Z-Wave', 'Wi-Fi', 'Bluetooth', '433 MHz', 'IR']} />
 
 My name is Emmanuel. I have degrees in electronics and computer science, and I have been developing software for more than twenty years. I already run Home Assistant on a Raspberry Pi for a lot of the house. I want to see whether the **Homey Pro** can help with concrete jobs, starting with **opening my garage door** without rebuilding everything.
 

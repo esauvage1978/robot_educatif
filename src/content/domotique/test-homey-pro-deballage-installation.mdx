@@ -7,9 +7,22 @@ category: "debuter"
 heroImage: "/images/domotique/homey/homey-pro-boite.webp"
 products: ["homey-pro-2026", "homey-pro-ethernet-adapter"]
 priority: 2
+articleTheme: refonte
 ---
 
 import ProductBox from '../../components/ProductBox.astro';
+import QuickAnswer from '../../components/article/QuickAnswer.astro';
+import TestedProductCard from '../../components/article/TestedProductCard.astro';
+import InTheBox from '../../components/article/InTheBox.astro';
+import BuySeparately from '../../components/article/BuySeparately.astro';
+import ProtocolBadges from '../../components/article/ProtocolBadges.astro';
+import StepCards from '../../components/article/StepCards.astro';
+import TroubleshootBox from '../../components/article/TroubleshootBox.astro';
+import ArticleMascotTip from '../../components/article/ArticleMascotTip.astro';
+import FaqExpress from '../../components/article/FaqExpress.astro';
+import KeyTakeaways from '../../components/article/KeyTakeaways.astro';
+import NextPartTeaser from '../../components/article/NextPartTeaser.astro';
+import Mascot from '../../components/Mascot.astro';
 
 export const Photo = ({src, alt, caption, portrait}) => (
   <figure style={{margin: '1.5rem auto', maxWidth: portrait ? '420px' : '760px'}}>
@@ -18,39 +31,35 @@ export const Photo = ({src, alt, caption, portrait}) => (
   </figure>
 );
 
-<div class="shelly-encart" style="margin-bottom:1.25rem;">
-<p><strong>Produit reçu gratuitement pour ce test</strong></p>
-<p>Athom m'a envoyé ce Homey Pro gratuitement pour que je le teste chez moi. Je reste libre dans ce que j'écris ; ce n'est pas une pub.</p>
-</div>
-
 *Test commencé le 3 novembre 2026.*
 
-Je m'appelle Emmanuel. J'ai un double diplôme électronique et informatique, et je développe depuis plus de vingt ans. J'utilise déjà Home Assistant sur un Raspberry Pi pour pas mal de choses à la maison. Là, je veux voir si le **Homey Pro** peut m'aider sur des projets concrets, en commençant par **piloter ma porte de garage** sans repartir de zéro.
+<QuickAnswer
+  lang="fr"
+  imageSrc="/images/domotique/homey/homey-pro-contenu-adaptateur-ethernet.webp"
+  imageAlt="Homey Pro posé à côté de l'adaptateur Ethernet, de l'alimentation et de la notice"
+>
+<p>Je m'appelle Emmanuel. J'utilise déjà Home Assistant sur un Raspberry Pi. Cette <strong>partie 1</strong> documente le déballage et l'installation du <strong>Homey Pro</strong> d'Athom : hub qui centralise Zigbee, Matter, Thread, Z-Wave, Wi-Fi, Bluetooth, 433 MHz et infrarouge. La motorisation de la porte de garage a sa propre page : <a href="/domotique/porte-garage-connectee-nodon-homey/">porte de garage connectée avec NodOn et Homey</a>. Rubrique : <a href="/domotique/rubrique/debuter/">Débuter en domotique</a> · <a href="/domotique/">hub domotique</a>.</p>
+<p>Contrairement au <a href="/domotique/test-homey-pro-mini-deballage-installation/">Homey Pro mini</a>, le grand modèle n'a pas de prise réseau : l'adaptateur Ethernet s'achète à part.</p>
+</QuickAnswer>
 
-Cette URL documente la **partie 1** (déballage et installation). La motorisation de la porte de garage, elle, a désormais sa propre page : [porte de garage connectée avec un relais NodOn et Homey](/domotique/porte-garage-connectee-nodon-homey/). Pour retrouver les autres guides du même fil, voir la rubrique [Débuter en domotique](/domotique/rubrique/debuter/) et le [hub domotique](/domotique/).
+<div class="re-review-grid">
 
-Le Homey Pro d'Athom est un boîtier qui centralise plusieurs radios domestiques (Zigbee, Matter, Thread, Z-Wave, Wi-Fi, Bluetooth, 433 MHz, infrarouge). Si ces sigles ne vous disent rien, le guide [Zigbee, Wi-Fi, Thread ou Matter](/domotique/protocoles-domotique-zigbee-wifi-thread-matter/) résume l'essentiel. Pour comparer ce hub à Home Assistant ou Jeedom : [Home Assistant, Jeedom, Homey](/domotique/home-assistant-jeedom-homey-quel-systeme-choisir/). J'avais déjà parcouru le [test du Homey Pro mini](/domotique/test-homey-pro-mini-deballage-installation/) ; ici je parle du **grand modèle**. Contrairement au mini, il n'a pas de prise réseau : l'adaptateur Ethernet s'achète à part.
+<TestedProductCard
+  lang="fr"
+  subtitle="Centrale de la maison — comparaison Home Assistant / Jeedom : voir Home Assistant, Jeedom, Homey."
+  transparency="Athom m'a envoyé ce Homey Pro gratuitement pour ce test. Je reste libre dans ce que j'écris ; ce n'est pas une pub."
+/>
 
-## Le déballage
+<InTheBox
+  lang="fr"
+  items={[
+    { label: 'Le boîtier Homey Pro', image: '/images/domotique/homey/homey-pro-appareil-dans-boite.webp', imageAlt: 'Homey Pro dans sa boîte' },
+    { label: 'Le guide de démarrage rapide (QR code vers setup.homey.app)', image: '/images/domotique/homey/homey-pro-guide-demarrage.webp', imageAlt: 'Guide de démarrage Homey Pro' },
+    { label: "L'alimentation secteur et son câble", image: '/images/domotique/homey/homey-pro-alimentation-boite.webp', imageAlt: 'Alimentation et câble dans le carton' },
+  ]}
+/>
 
-<Photo portrait src="/images/domotique/homey/homey-pro-boite.webp" alt="Boîte noire du Homey Pro avec le nom du produit et une photo du boîtier rond" caption="La boîte du Homey Pro, sobre et carrée." />
-
-À l'intérieur, le calage est propre. On trouve :
-
-1. le boîtier Homey Pro ;
-2. le **guide de démarrage rapide** (notice papier avec QR code vers setup.homey.app) ;
-3. l'alimentation secteur et son câble.
-
-L'adaptateur Ethernet n'est pas dans ce carton. Le grand modèle n'a pas de prise **RJ45** (fiche réseau filaire) : pour le relier par câble, il faut le Homey Pro Ethernet Adapter, vendu à part. Le Wi-Fi suffit pour démarrer.
-
-<Photo portrait src="/images/domotique/homey/homey-pro-guide-demarrage.webp" alt="Guide de démarrage Homey Pro avec la mention Welcome home et Quick Start Guide" caption="Le guide de démarrage, en haut de la boîte." />
-
-<Photo portrait src="/images/domotique/homey/homey-pro-appareil-dans-boite.webp" alt="Homey Pro noir brillant posé dans son emplacement en mousse dans la boîte" caption="Le boîtier dans son emplacement." />
-
-<Photo portrait src="/images/domotique/homey/homey-pro-alimentation-boite.webp" alt="Compartiment du carton avec le chargeur secteur et le câble d'alimentation enroulé" caption="Alimentation et câble, sous le boîtier." />
-
-Le boîtier est un disque noir, assez lourd, avec le logo Homey sur le dessus et l'anneau LED en façade. Sur la photo, il est déjà relié à l'adaptateur Ethernet, à côté de l'alimentation et de la notice. Cet adaptateur, je l'ai commandé en plus : référence **HOMEY-ETH-01**, un boîtier USB-C vers prise RJ45. Le 7 novembre 2026, le neuf était à **29,00 €** sur la [boutique française d'Athom](https://homey.app/fr-fr/homey-pro-ethernet-adapter/) et sur Amazon.fr, vendu par Homey Official Store. Athom précise sur la fiche du Homey Pro que les adaptateurs USB-C Ethernet d'autres marques ne sont pas officiellement pris en charge. Sur le [Homey Pro mini](/domotique/test-homey-pro-mini-deballage-installation/), la prise RJ45 est déjà dans le boîtier : cet accessoire n'y sert à rien.
-
+<BuySeparately lang="fr">
 <ProductBox
   productId="homey-pro-ethernet-adapter"
   name="Homey Pro Ethernet Adapter"
@@ -63,12 +72,72 @@ Le boîtier est un disque noir, assez lourd, avec le logo Homey sur le dessus et
   priceRange="29,00 €"
   officialUrl="https://homey.app/fr-fr/homey-pro-ethernet-adapter/"
 />
+</BuySeparately>
+
+</div>
+
+<div class="re-review-alert" role="note">
+  <Mascot variant="alerte" size="tip" alt="" />
+  <div class="re-art-alert__text">
+    <p><strong>L'adaptateur Ethernet n'est pas dans ce carton.</strong> Le grand modèle n'a pas de prise RJ45 : pour une liaison filaire, il faut le Homey Pro Ethernet Adapter, vendu à part. Le Wi-Fi suffit pour démarrer.</p>
+  </div>
+</div>
+
+<p>Le boîtier est un disque noir, assez lourd, avec le logo Homey sur le dessus et l'anneau LED en façade. Sur la photo ci-dessous, il est déjà relié à l'adaptateur Ethernet, à côté de l'alimentation et de la notice. Cet adaptateur, je l'ai commandé en plus : référence <strong>HOMEY-ETH-01</strong>, un boîtier USB-C vers prise RJ45. Le 7 novembre 2026, le neuf était à <strong>29,00 €</strong> sur la <a href="https://homey.app/fr-fr/homey-pro-ethernet-adapter/">boutique française d'Athom</a> et sur Amazon.fr, vendu par Homey Official Store. Athom précise sur la fiche du Homey Pro que les adaptateurs USB-C Ethernet d'autres marques ne sont pas officiellement pris en charge.</p>
+
+## Le déballage
+
+<div class="re-unbox-gallery">
+
+<Photo portrait src="/images/domotique/homey/homey-pro-boite.webp" alt="Boîte noire du Homey Pro avec le nom du produit et une photo du boîtier rond" caption="La boîte du Homey Pro, sobre et carrée." />
+
+<Photo portrait src="/images/domotique/homey/homey-pro-guide-demarrage.webp" alt="Guide de démarrage Homey Pro avec la mention Welcome home et Quick Start Guide" caption="Le guide de démarrage, en haut de la boîte." />
+
+<Photo portrait src="/images/domotique/homey/homey-pro-appareil-dans-boite.webp" alt="Homey Pro noir brillant posé dans son emplacement en mousse dans la boîte" caption="Le boîtier dans son emplacement." />
+
+<Photo portrait src="/images/domotique/homey/homey-pro-alimentation-boite.webp" alt="Compartiment du carton avec le chargeur secteur et le câble d'alimentation enroulé" caption="Alimentation et câble, sous le boîtier." />
+
+</div>
 
 <Photo src="/images/domotique/homey/homey-pro-contenu-adaptateur-ethernet.webp" alt="Homey Pro branché sur l'adaptateur Ethernet, à côté de la boîte, du guide et de l'alimentation" caption="Boîtier relié à l'adaptateur Ethernet, avec l'alimentation et la notice." />
 
-## Brancher le boîtier
+<ProtocolBadges
+  lang="fr"
+  protocols={['Zigbee', 'Matter', 'Thread', 'Z-Wave', 'Wi-Fi', 'Bluetooth', '433 MHz', 'IR']}
+/>
 
-J'ai branché l'adaptateur Ethernet acheté à part sur le Homey Pro, puis le câble réseau vers mon **switch Netgear GS108**, et enfin l'alimentation. Le boîtier se retrouve au même endroit que le reste de mon petit réseau filaire.
+<StepCards
+  lang="fr"
+  title="Installation en 4 étapes"
+  steps={[
+    {
+      title: 'Brancher le boîtier',
+      image: '/images/domotique/homey/homey-pro-contenu-adaptateur-ethernet.webp',
+      imageAlt: 'Homey Pro branché sur l’adaptateur Ethernet et l’alimentation',
+      text: "Brancher l'adaptateur Ethernet acheté à part sur le Homey Pro, puis le câble réseau vers mon <strong>switch Netgear GS108</strong>, et enfin l'alimentation.",
+    },
+    {
+      title: "Lancer l'appli Homey",
+      image: '/images/domotique/homey/homey-pro-guide-demarrage.webp',
+      imageAlt: 'Guide de démarrage Homey Pro avec QR code',
+      text: "Ouvrir l'appli Homey, choisir le Wi-Fi de la box si le filaire n'est pas reconnu tout de suite.",
+    },
+    {
+      title: 'Connecter le réseau',
+      image: '/images/domotique/homey/homey-pro-installation-switch-netgear.webp',
+      imageAlt: 'Homey Pro à côté du switch Netgear avec câbles Ethernet',
+      text: "Au début, j'ai eu l'impression que la prise <strong>RJ45</strong> n'était <strong>pas reconnue</strong> : l'appli insistait pour le Wi-Fi. J'ai fini par passer par le Wi-Fi de la Freebox.",
+    },
+    {
+      title: 'Configurer la maison',
+      image: '/images/domotique/homey/homey-pro-boite.webp',
+      imageAlt: 'Boîte du Homey Pro',
+      text: 'Configurer la maison : nombre de niveaux, pièces et icônes (rez-de-chaussée et étage chez moi). Vérifier la connexion du hub avant d’ajouter des appareils — voir le guide <a href="/domotique/protocoles-domotique-zigbee-wifi-thread-matter/">Zigbee, Wi-Fi, Thread ou Matter</a>.',
+    },
+  ]}
+/>
+
+## Brancher le boîtier
 
 <Photo src="/images/domotique/homey/homey-pro-installation-switch-netgear.webp" alt="Homey Pro posé à côté d'un switch Netgear GS108 avec câbles Ethernet et alimentation branchés" caption="Chez moi, le Homey Pro est à côté du switch Netgear GS108." />
 
@@ -76,24 +145,28 @@ Au début, j'ai eu l'impression que la prise **RJ45** (réseau filaire) n'était
 
 ## Wi-Fi refusé, puis connexion OK
 
-L'appli m'a demandé le réseau Wi-Fi de la box. J'ai saisi le mot de passe plusieurs fois. À chaque fois, le même message :
+<TroubleshootBox lang="fr">
+  <Fragment slot="problem">
+    <p>L'appli m'a demandé le réseau Wi-Fi de la box. J'ai saisi le mot de passe plusieurs fois. À chaque fois :</p>
+    <Photo portrait src="/images/domotique/homey/homey-pro-echec-wifi-freebox.webp" alt="Capture d'écran de l'appli Homey : échec de connexion au Wi-Fi avec le message demandant si le mot de passe est correct" caption="Le message d'erreur que j'ai eu côté appli (nom du réseau flouté sur la capture)." />
+    <p><em>Est-ce vraiment le bon mot de passe ?</em> — alors que le mot de passe était le bon.</p>
+  </Fragment>
+  <Fragment slot="fix">
+    <p>Ce qui a débloqué la situation chez moi :</p>
+    <ol>
+      <li><strong>redémarrer la Freebox</strong> ;</li>
+      <li>passer la sécurité Wi-Fi de la box en <strong>WPA2/WPA3</strong> au lieu du réglage qui posait problème chez moi ;</li>
+      <li>relancer la connexion dans l'appli Homey.</li>
+    </ol>
+  </Fragment>
+  <Fragment slot="note">
+    <p>Après ça, le Homey Pro s'est connecté et l'installation a continué normalement.</p>
+  </Fragment>
+</TroubleshootBox>
 
-<Photo portrait src="/images/domotique/homey/homey-pro-echec-wifi-freebox.webp" alt="Capture d'écran de l'appli Homey : échec de connexion au Wi-Fi avec le message demandant si le mot de passe est correct" caption="Le message d'erreur que j'ai eu côté appli (nom du réseau flouté sur la capture)." />
-
-*Est-ce vraiment le bon mot de passe ?* — alors que le mot de passe était le bon.
-
-Ce qui a débloqué la situation chez moi :
-
-1. **redémarrer la Freebox** ;
-2. passer la sécurité Wi-Fi de la box en **WPA2/WPA3** (modes de chiffrement Wi-Fi courants sur les box Free) au lieu du réglage qui posait problème chez moi ;
-3. relancer la connexion dans l'appli Homey.
-
-<div class="shelly-encart">
-<p><strong>Astuce Freebox</strong></p>
-<p>Si votre Homey refuse le mot de passe Wi-Fi de la Freebox avec ce message, essayez un redémarrage de la box puis le mode <strong>WPA2/WPA3</strong> (sécurité Wi-Fi) dans les réglages. C'est ce qui m'a servi ; votre box peut se comporter autrement.</p>
-</div>
-
-Après ça, le Homey Pro s'est connecté et l'installation a continué normalement.
+<ArticleMascotTip variant="smart-home" lang="fr">
+  <p><strong>Astuce Freebox</strong> — Si votre Homey refuse le mot de passe Wi-Fi de la Freebox avec ce message, essayez un redémarrage de la box puis le mode <strong>WPA2/WPA3</strong> dans les réglages. C'est ce qui m'a servi ; votre box peut se comporter autrement.</p>
+</ArticleMascotTip>
 
 ## Configurer la maison dans l'appli
 
@@ -109,11 +182,18 @@ Puis je nomme les **pièces** de chaque niveau et je choisis une **icône** pour
 
 <Photo portrait src="/images/domotique/homey/homey-pro-app-config-icone-piece.webp" alt="Écran Homey : choix d'une icône pour une pièce, avec une grille d'icônes maison" caption="Icônes et noms de pièces." />
 
-Ce n'est pas qu'une étape décorative : plus tard, les **scénarios automatisés** de l'appli Homey (enchaînements du type « si le capteur bouge, alors allumer la lumière ») s'appuient sur cette arborescence. Mieux vaut la remplir sérieusement dès le début.
-
-Pour le choix des protocoles une fois le hub prêt, notre guide [Zigbee, Wi-Fi, Thread ou Matter](/domotique/protocoles-domotique-zigbee-wifi-thread-matter/) reste une bonne base.
+Ce n'est pas qu'une étape décorative : plus tard, les **scénarios automatisés** de l'appli Homey s'appuient sur cette arborescence. Mieux vaut la remplir sérieusement dès le début.
 
 Fiche fabricant (prix du jour chez Athom) : [Homey Pro sur homey.app](https://homey.app/fr-fr/homey-pro/).
+
+<FaqExpress
+  lang="fr"
+  items={[
+    { question: 'Adaptateur Ethernet obligatoire ?', answer: 'Seulement pour une liaison filaire sur le grand Homey Pro : prise RJ45 absente, adaptateur HOMEY-ETH-01 à part. Le mini intègre déjà l\'Ethernet.' },
+    { question: 'Ethernet ou Wi-Fi ?', answer: 'Les deux. J\'ai fini en Wi-Fi après la galère Freebox ; le boîtier reste prêt à repasser en filaire.' },
+    { question: 'Abonnement ?', answer: 'Installation et flows locaux sans abonnement ; certaines fonctions cloud peuvent demander un compte.' },
+  ]}
+/>
 
 ## FAQ
 
@@ -132,12 +212,22 @@ L’installation et les flows locaux marchent sans abonnement. L’application e
 **Homey Pro ou Homey Pro mini pour commencer ?**
 Le mini embarque déjà l’Ethernet. Le grand modèle est plus puissant, mais l’adaptateur réseau s’achète à part. Pour un premier test, le mini suffit souvent.
 
-## La suite du test
+<KeyTakeaways
+  lang="fr"
+  items={[
+    "Le carton contient le hub, la notice et l'alimentation — pas l'adaptateur RJ45 du grand modèle.",
+    'Chez moi, le Wi-Fi Freebox a refusé le bon mot de passe jusqu\'au passage en WPA2/WPA3 et un redémarrage de box.',
+    "La structure pièces / étages dans l'appli sert directement aux scénarios : à remplir sérieusement dès l'installation.",
+  ]}
+/>
 
-<div class="shelly-encart">
-<p><strong>La porte de garage est en place</strong></p>
-<p>Le Homey Pro est installé et la maison est modélisée dans l'appli. La suite concrète — relais NodOn, capteur Aqara et flow d'alerte — est dans l'article <a href="/domotique/porte-garage-connectee-nodon-homey/">Porte de garage connectée : relais NodOn et Homey Pro</a>. Un flow plus avancé sera décrit plus tard, sur une page dédiée.</p>
-</div>
+<NextPartTeaser
+  lang="fr"
+  heading="La porte de garage est en place"
+  href="/domotique/porte-garage-connectee-nodon-homey/"
+>
+  Relais NodOn, capteur Aqara et flow d'alerte — suite concrète du test Homey Pro.
+</NextPartTeaser>
 
 **À lire aussi**
 

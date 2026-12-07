@@ -1,0 +1,10 @@
+---
+/** Pastille prix jaune (montant + relevé) — réutilisable sur guides et tests. */
+interface Props {
+	class?: string;
+}
+const { class: className } = Astro.props;
+---
+<p class:list={['re-price-pill', className]}>
+	<slot />
+</p>

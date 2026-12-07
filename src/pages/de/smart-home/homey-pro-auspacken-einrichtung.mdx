@@ -3,9 +3,14 @@ layout: ../../../layouts/DePost.astro
 title: "Homey Pro im Test: Auspacken und Einrichtung (Teil 1)"
 description: "Homey Pro bei mir zu Hause: Inhalt der Schachtel, Ethernet-Adapter, WLAN an der Freebox und das Haus in der App. Teil 1, vor dem Garagentor-Projekt."
 updated: "7. November 2026"
+articleTheme: refonte
 ---
 
 import ProductBox from '../../../components/ProductBox.astro';
+import QuickAnswer from '../../../components/article/QuickAnswer.astro';
+import TestedProductCard from '../../../components/article/TestedProductCard.astro';
+import InTheBox from '../../../components/article/InTheBox.astro';
+import ProtocolBadges from '../../../components/article/ProtocolBadges.astro';
 
 export const Photo = ({src, alt, caption, portrait}) => (
   <figure style={{margin: '1.5rem auto', maxWidth: portrait ? '420px' : '760px'}}>
@@ -22,6 +27,19 @@ export const Photo = ({src, alt, caption, portrait}) => (
 </div>
 
 *Test begonnen am 3. November 2026.*
+
+<QuickAnswer lang="de">
+<p>Ich heiße Emmanuel. Zu Hause läuft Home Assistant auf einem Raspberry Pi. Diese Seite ist <strong>Teil 1</strong> (Auspacken und Einrichtung) des <strong>Homey Pro</strong>. Das Garagentor-Projekt: <a href="/de/smart-home/garagentor-nodon-relais-homey/">vernetztes Garagentor mit NodOn und Homey</a>.</p>
+<p>Anders als der <a href="/de/smart-home/homey-pro-mini-auspacken-einrichtung/">Homey Pro mini</a> hat das große Modell keine Netzwerkbuchse — Ethernet-Adapter separat kaufen.</p>
+</QuickAnswer>
+
+<TestedProductCard lang="de" transparency="Athom hat mir diesen Homey Pro kostenlos geschickt, damit ich ihn zu Hause ausprobiere. Ich schreibe, was ich feststelle. Das ist keine Anzeige." />
+
+<InTheBox lang="de" items={['Homey Pro Zentrale', 'Kurzanleitung (QR-Code setup.homey.app)', 'Netzteil und Kabel']}>
+  <strong>Der Ethernet-Adapter liegt nicht in der Schachtel.</strong> Für Kabelnetz den offiziellen USB-C-Adapter extra kaufen. WLAN reicht zum Start.
+</InTheBox>
+
+<ProtocolBadges lang="de" protocols={['Zigbee', 'Matter', 'Thread', 'Z-Wave', 'Wi-Fi', 'Bluetooth', '433 MHz', 'IR']} />
 
 Ich heiße Emmanuel. Ich habe Elektronik und Informatik studiert und entwickle seit über zwanzig Jahren Software. Zu Hause läuft schon Home Assistant auf einem Raspberry Pi. Ich will sehen, ob der **Homey Pro** bei konkreten Aufgaben hilft, zuerst beim **Öffnen meines Garagentors**, ohne alles neu aufzubauen.
 

@@ -43,7 +43,7 @@ import { amazonDpUrl as reDpUrl } from '../../lib/amazonMarket.mjs';
 const reMarket = 'de';
 const reProducts = await buildHomeProductCards(reMarket, 'de');
 const reHero = heroMbot2 && heroMbot2.asin
-	? { name: heroMbot2.shortName || heroMbot2.name, ages: reProducts.find((x) => x.key === 'mbot2')?.ages || '', image: '/images/products/mbot2.webp', href: heroMbot2.amazonIndispo ? undefined : reDpUrl(heroMbot2.asin, reMarket), buyLabel: 'Bei Amazon ansehen' }
+	? { name: heroMbot2.shortName || heroMbot2.name, ages: reProducts.find((x) => x.key === 'mbot2')?.ages || '', image: '/images/products/cutouts/mbot2.webp', href: heroMbot2.amazonIndispo ? undefined : reDpUrl(heroMbot2.asin, reMarket), buyLabel: 'Bei Amazon ansehen' }
 	: null;
 const reLatest = [...comparisons.slice(1), ...tutorials].filter(Boolean).map((x) => ({ href: x.href, title: x.title, img: x.img, alt: x.alt }));
 const rePreload = ['480', '800', '1200'].map((w) => `${withBase(`/images/editorial/re-hero-projet-${w}.webp`)} ${w}w`).join(', ');

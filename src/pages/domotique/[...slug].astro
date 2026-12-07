@@ -43,7 +43,7 @@ const guideTemplate = domotiqueGuideFor(articleSlug, 'fr');
 		<Content />
 	</GuideArticleLayout>
 ) : (
-<DomotiquePost {...entry.data} articleSlug={articleSlug} faqSchema={remarkPluginFrontmatter?.faqSchema} minutes={Number.isFinite(minutesRead) ? minutesRead : undefined}>
+<DomotiquePost {...entry.data} articleSlug={articleSlug} articleTheme={entry.data.articleTheme} faqSchema={remarkPluginFrontmatter?.faqSchema} minutes={Number.isFinite(minutesRead) ? minutesRead : undefined}>
 		<Content />
 	</DomotiquePost>
 )}

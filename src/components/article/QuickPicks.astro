@@ -1,0 +1,52 @@
+---
+import { withBase } from '../../lib/siteUrl';
+import { articleUi } from '../../data/articleRefonteI18n.mjs';
+import Mascot from '../Mascot.astro';
+
+export type QuickPickKind = 'best' | 'budget' | 'further';
+
+interface Pick {
+	kind: QuickPickKind;
+	text: string;
+	image?: string;
+	imageAlt?: string;
+}
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	title?: string;
+	picks: Pick[];
+	/** Mascotte « expert » à côté du titre (pilotes guide d’achat). */
+	showMascot?: boolean;
+}
+const { lang = 'fr', title, picks, showMascot = false } = Astro.props;
+const L = articleUi(lang);
+const label = (k: QuickPickKind) =>
+	k === 'best' ? L.pickBest : k === 'budget' ? L.pickBudget : L.pickFurther;
+---
+<section class="re-art re-quick-picks-wrap" aria-labelledby="re-picks-title">
+	<div class="re-quick-picks__head">
+		<h2 id="re-picks-title" class="re-art__title">{title ?? L.quickPicks}</h2>
+		{showMascot && <Mascot variant="expert" size="sm" alt="" />}
+	</div>
+	<ul class="re-quick-picks">
+		{picks.map((p) => (
+			<li class:list={[p.image && 're-quick-picks__item--visual']}>
+				{p.image && (
+					<img
+						class="re-quick-picks__thumb"
+						src={withBase(p.image)}
+						alt={p.imageAlt || ''}
+						width="120"
+						height="120"
+						loading="lazy"
+						decoding="async"
+					/>
+				)}
+				<div class="re-quick-picks__copy">
+					<span class="re-quick-picks__label">{label(p.kind)}</span>
+					<span set:html={p.text} />
+				</div>
+			</li>
+		))}
+	</ul>
+</section>

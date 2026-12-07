@@ -63,7 +63,7 @@ export const guideRobotEnfant5Ans: GuideTemplate = {
 			kicker: 'Learning Resources · robot de sol programmable',
 			asin: 'B083T58PKM',
 			ean: '0765023029383',
-			image: '/images/products/botley-2.webp',
+			image: '/images/products/cutouts/botley-2.webp',
 			imageAlt: 'Robot Botley 2.0 de Learning Resources avec sa télécommande à flèches',
 			imageWidth: 600,
 			imageHeight: 600,
@@ -80,7 +80,7 @@ export const guideRobotEnfant5Ans: GuideTemplate = {
 			kicker: 'Learning Resources · kit souris et labyrinthe',
 			asin: 'B01A5YMCH4',
 			ean: '0765023028317',
-			image: '/images/products/code-and-go-souris.webp',
+			image: '/images/products/cutouts/code-and-go-souris.webp',
 			imageAlt: 'Souris robot Code & Go de Learning Resources avec son labyrinthe modulable',
 			imageWidth: 600,
 			imageHeight: 600,
@@ -120,6 +120,28 @@ export const guideRobotEnfant5Ans: GuideTemplate = {
 				"Les mêmes principes s'appliquent avec des séances encore plus courtes, autour de 5 à 10 minutes, et un adulte à côté. Code &amp; Go est souvent le plus simple pour commencer. Le guide <a href=\"/robot-enfant-4-ans/\">robot enfant 4 ans</a> détaille cette tranche d'âge.",
 		},
 	],
+	quickPicks: [
+		{
+			kind: 'best',
+			image: '/images/products/cutouts/botley-2.webp',
+			imageAlt: 'Robot Botley 2.0 de Learning Resources',
+			text: '<strong>Botley 2.0</strong> — défis et obstacles dès 5 ans, programmation sans écran à la télécommande.',
+		},
+		{
+			kind: 'budget',
+			image: '/images/products/cutouts/code-and-go-souris.webp',
+			imageAlt: 'Souris robot Code & Go de Learning Resources',
+			text: '<strong>Code &amp; Go</strong> — souris et labyrinthe modulable, entrée douce dès 4 ans.',
+		},
+		{
+			kind: 'further',
+			image: '/images/products/tale-bot-pro-kit.webp',
+			imageAlt: 'Tale-Bot Pro Matatalab',
+			text: 'Le <a href="/le-robot-tale-bot-de-chez-matatalab-un-outil-educatif-pour-enfants/">Tale-Bot Pro</a> pour des histoires scénarisées ; <a href="/quel-robot-acheter-enfant-6-ans-guide-achat/">guide 6 ans</a> quand l’enfant lit un peu.',
+		},
+	],
+	warningBandHtml:
+		'À 5 ans, visez la simplicité, la réussite rapide et un écran absent ou très encadré. Les prix bougent souvent, surtout avant Noël : ouvrez la fiche le jour de l’achat et vérifiez toujours l’âge indiqué par le fabricant.',
 	readAlsoTitle: 'À lire aussi',
 	// Décision du 29/11/2026 : Cultura, Eurekakids et Makerfire ne vendent pas ces modèles (liens vers une recherche ou une page d'accueil), liens retirés.
 	hidePartnerShopsInPriceBlocks: true,

@@ -3,9 +3,14 @@ layout: ../../../layouts/EsPost.astro
 title: "Prueba del Homey Pro: unboxing e instalación (parte 1)"
 description: "Homey Pro en casa: contenido de la caja, dongle Ethernet aparte, un tropiezo Wi-Fi con la Freebox francesa y la casa en la app. Parte 1 de la prueba."
 updated: "7 de noviembre de 2026"
+articleTheme: refonte
 ---
 
 import ProductBox from '../../../components/ProductBox.astro';
+import QuickAnswer from '../../../components/article/QuickAnswer.astro';
+import TestedProductCard from '../../../components/article/TestedProductCard.astro';
+import InTheBox from '../../../components/article/InTheBox.astro';
+import ProtocolBadges from '../../../components/article/ProtocolBadges.astro';
 
 export const Photo = ({src, alt, caption, portrait}) => (
   <figure style={{margin: '1.5rem auto', maxWidth: portrait ? '420px' : '760px'}}>
@@ -22,6 +27,19 @@ export const Photo = ({src, alt, caption, portrait}) => (
 </div>
 
 *Prueba empezada el 3 de noviembre de 2026.*
+
+<QuickAnswer lang="es">
+<p>Me llamo Emmanuel. Ya uso Home Assistant en una Raspberry Pi. Esta es la <strong>parte 1</strong> (unboxing e instalación) del <strong>Homey Pro</strong>. La puerta del garaje: <a href="/es/domotica/puerta-garaje-rele-nodon-homey/">página dedicada con relé NodOn</a>.</p>
+<p>A diferencia del <a href="/es/domotica/test-homey-pro-mini-unboxing-instalacion/">mini</a>, el modelo grande no tiene toma de red: adaptador Ethernet aparte.</p>
+</QuickAnswer>
+
+<TestedProductCard lang="es" transparency="Athom me envió este Homey Pro sin cobrármelo para que lo probara en casa. Escribo lo que encuentro. No es un anuncio." />
+
+<InTheBox lang="es" items={['Hub Homey Pro', 'Guía rápida (QR setup.homey.app)', 'Fuente y cable']}>
+  <strong>El adaptador Ethernet no viene en la caja.</strong> Para red por cable hace falta el USB-C oficial. El Wi-Fi basta para empezar.
+</InTheBox>
+
+<ProtocolBadges lang="es" protocols={['Zigbee', 'Matter', 'Thread', 'Z-Wave', 'Wi-Fi', 'Bluetooth', '433 MHz', 'IR']} />
 
 Me llamo Emmanuel. Tengo formación en electrónica e informática, y desarrollo software desde hace más de veinte años. En casa ya uso Home Assistant en una Raspberry Pi para bastantes cosas. Quiero ver si el **Homey Pro** me ayuda en tareas concretas, empezando por **abrir la puerta del garaje** sin rehacerlo todo.
 

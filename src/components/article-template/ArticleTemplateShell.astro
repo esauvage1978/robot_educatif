@@ -11,6 +11,7 @@ import '../../styles/guide-template.css';
 import { getCollection } from 'astro:content';
 import { resolveRelatedThumbs } from '../../lib/sidebarRelatedThumb';
 import { withBase } from '../../lib/siteUrl';
+import HeroBands from '../article/HeroBands.astro';
 
 type Lang = 'fr' | 'en' | 'de' | 'es' | 'it' | 'nl';
 interface Crumb {
@@ -67,9 +68,11 @@ const hasMedia = Astro.slots.has('media');
 const hasMeta = Astro.slots.has('meta');
 const hasBefore = Astro.slots.has('before');
 const hasEngageRow = Astro.slots.has('engage-row');
+const refonteShell = variant === 'domotique-refonte';
+const heroMedia = hasMedia && !refonteShell;
 ---
 
-<main class:list={['guide-tpl', 'guide-tpl--article']} data-guide-template={`${variant}-v1`}>
+<main class:list={['guide-tpl', 'guide-tpl--article', refonteShell && 'guide-tpl--refonte']} data-guide-template={`${variant}-v1`}>
 	<div class="gt-wrap">
 		{Astro.slots.has('breadcrumb') ? (
 			<slot name="breadcrumb" />
@@ -91,24 +94,40 @@ const hasEngageRow = Astro.slots.has('engage-row');
 			)
 		)}
 
-		<header class:list={['gt-hero', !hasMedia && 'gt-hero--text']}>
-			<div class="gt-hero__text">
-				<slot name="kicker" />
-				<h1 class="gt-title">{title}</h1>
-				{description && <p class="gt-lede">{description}</p>}
-				<div class="gt-author gt-author--byline"><slot name="byline" /></div>
-				{hasMeta && (
-					<div class="gt-meta">
-						<slot name="meta" />
+		{refonteShell ? (
+			<HeroBands class="gt-hero gt-hero--text gt-hero--refonte" mascot="smart-home">
+				<div class="gt-hero__text">
+					<slot name="kicker" />
+					<h1 class="gt-title">{title}</h1>
+					{description ? <p class="gt-lede-pill">{description}</p> : null}
+					<div class="gt-author gt-author--byline"><slot name="byline" /></div>
+					{hasMeta && (
+						<div class="gt-meta">
+							<slot name="meta" />
+						</div>
+					)}
+				</div>
+			</HeroBands>
+		) : (
+			<header class:list={['gt-hero', !heroMedia && 'gt-hero--text']}>
+				<div class="gt-hero__text">
+					<slot name="kicker" />
+					<h1 class="gt-title">{title}</h1>
+					{description ? <p class="gt-lede">{description}</p> : null}
+					<div class="gt-author gt-author--byline"><slot name="byline" /></div>
+					{hasMeta && (
+						<div class="gt-meta">
+							<slot name="meta" />
+						</div>
+					)}
+				</div>
+				{heroMedia && (
+					<div class="gt-hero__media">
+						<slot name="media" />
 					</div>
 				)}
-			</div>
-			{hasMedia && (
-				<div class="gt-hero__media">
-					<slot name="media" />
-				</div>
-			)}
-		</header>
+			</header>
+		)}
 
 		{hasBefore && (
 			<div class="gt-before">

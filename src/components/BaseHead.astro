@@ -82,9 +82,12 @@ const xDefault = langPair ? (langPair.fr || langPair.en || langPair.it) : null;
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <Fragment set:html={'<meta name="impact-site-verification" value="1bbd0e27-ab81-4a4b-a16f-2c50b20e0d87" />'} />
 <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+<link rel="icon" href={withBase('/favicon-b0t.ico')} sizes="32x32" />
+<link rel="icon" type="image/png" href={withBase('/favicon-b0t-32.png')} sizes="32x32" />
+<link rel="icon" type="image/png" href={withBase('/favicon-b0t-512.png')} sizes="512x512" />
+<link rel="apple-touch-icon" href={withBase('/favicon-b0t-192.png')} />
 <link rel="icon" type="image/svg+xml" href={withBase('/favicon-a.svg')} sizes="any" />
 <link rel="icon" type="image/png" href={withBase('/favicon-a-512.png')} sizes="512x512" />
-<link rel="apple-touch-icon" href={withBase('/apple-touch-icon.png')} />
 <link rel="manifest" href={withBase('/site.webmanifest')} />
 <link rel="sitemap" href={withBase('/sitemap-index.xml')} />
 <link
@@ -96,9 +99,9 @@ const xDefault = langPair ? (langPair.fr || langPair.en || langPair.it) : null;
 <meta name="generator" content={Astro.generator} />
 {noIndex && <meta name="robots" content="noindex, nofollow" />}
 
-<!-- Font preloads (Nunito + Nunito Sans auto-hébergés) -->
-<link rel="preload" href={withBase('/fonts/nunito-800-0.woff2')} as="font" type="font/woff2" crossorigin />
-<link rel="preload" href={withBase('/fonts/nunito-sans-400-0.woff2')} as="font" type="font/woff2" crossorigin />
+<!-- Polices RRI-17 : Inter (texte) + Space Grotesk (titres) -->
+<link rel="preload" href={withBase('/fonts/inter-latin-wght-normal.woff2')} as="font" type="font/woff2" crossorigin />
+<link rel="preload" href={withBase('/fonts/space-grotesk-latin-wght-normal.woff2')} as="font" type="font/woff2" crossorigin />
 
 <!-- Canonical URL -->
 <link rel="canonical" href={canonicalURL} />

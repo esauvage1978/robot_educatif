@@ -4,7 +4,52 @@
   License MIT: https://github.com/HermanMartinus/bearblog/blob/master/LICENSE.md
  */
 
-/* Piste A — Bot ami : Nouvelle identité visuelle 2026 */
+/* RRI-17 — Laboratoire des inventeurs (design system 2026-12) */
+
+@font-face {
+	font-family: "Space Grotesk";
+	src: url("/fonts/space-grotesk-latin-wght-normal.woff2") format("woff2");
+	font-weight: 300 700;
+	font-style: normal;
+	font-display: swap;
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+	font-family: "Space Grotesk";
+	src: url("/fonts/space-grotesk-latin-ext-wght-normal.woff2") format("woff2");
+	font-weight: 300 700;
+	font-style: normal;
+	font-display: swap;
+	unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+	font-family: "Inter";
+	src: url("/fonts/inter-latin-wght-normal.woff2") format("woff2");
+	font-weight: 100 900;
+	font-style: normal;
+	font-display: swap;
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+	font-family: "Inter";
+	src: url("/fonts/inter-latin-ext-wght-normal.woff2") format("woff2");
+	font-weight: 100 900;
+	font-style: normal;
+	font-display: swap;
+	unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+	font-family: "JetBrains Mono";
+	src: url("/fonts/jetbrains-mono-latin-wght-normal.woff2") format("woff2");
+	font-weight: 100 800;
+	font-style: normal;
+	font-display: swap;
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 
 @font-face {
 	font-family: "Nunito";
@@ -25,37 +70,36 @@
 }
 
 :root {
-	/* Piste A — Palette Bot ami */
-	--primary: #0F766E;
-	--primary-light: #14B8A6;
-	--accent: #0F766E;
-	--accent-dark: #0F766E;
-	--accent-soft: #14B8A6;
-	--accent-warm: #F97316;
-	--accent-warm-soft: #FB923C;
-	/* Liens dans le corps des articles : teal du site, soulignement plus clair. */
-	--prose-link: #0F766E;
-	--prose-link-line: #5EEAD4;
-	--prose-link-hover: #115E59;
-	--ink: #0B1F2A;
-	--brand-gradient: linear-gradient(135deg, #0F766E 0%, #14B8A6 50%, #F97316 100%);
-	
-	/* Thème clair par défaut */
-	--page-bg: #F8FAFC;
+	/* Palette RRI-17 (tokens --re-* détaillés en fin de fichier) */
+	--primary: #087C73;
+	--primary-light: #48E5CB;
+	--accent: #087C73;
+	--accent-dark: #065F58;
+	--accent-soft: #48E5CB;
+	--accent-warm: #FFD35A;
+	--accent-warm-soft: #FFF3C4;
+	--prose-link: #087C73;
+	--prose-link-line: #48E5CB;
+	--prose-link-hover: #065F58;
+	--ink: #101C32;
+	--brand-gradient: linear-gradient(135deg, #101C32 0%, #087C73 45%, #48E5CB 100%);
+
+	--page-bg: #F4F7FA;
 	--page-bg-elevated: #ffffff;
-	--black: 11, 31, 42;
-	--gray: 71, 85, 105;
-	--gray-light: 241, 245, 249;
+	--black: 16, 28, 50;
+	--gray: 83, 100, 122;
+	--gray-light: 244, 247, 250;
 	--gray-dark: 51, 65, 85;
-	--gray-gradient: #F8FAFC, #ffffff;
+	--gray-gradient: #F4F7FA, #ffffff;
 	--surface: #ffffff;
-	--surface-2: #F0FDFA;
-	--surface-border: #E2E8F0;
+	--surface-2: #E1FAF5;
+	--surface-border: #DFE6ED;
 	--card: #ffffff;
-	--card-2: #F8FAFC;
-	--box-shadow: 0 1px 3px rgba(11, 31, 42, 0.08), 0 1px 2px rgba(11, 31, 42, 0.06);
-	--font-heading: 'Nunito', system-ui, -apple-system, sans-serif;
-	--font-body: 'Nunito Sans', system-ui, -apple-system, sans-serif;
+	--card-2: #F4F7FA;
+	--box-shadow: 0 1px 3px rgba(16, 28, 50, 0.08), 0 1px 2px rgba(16, 28, 50, 0.06);
+	--font-heading: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+	--font-body: 'Inter', system-ui, -apple-system, sans-serif;
+	--font-mono: 'JetBrains Mono', ui-monospace, monospace;
 	--prose-width: 100%;
 }
 
@@ -81,8 +125,8 @@ body {
 	word-wrap: break-word;
 	overflow-wrap: break-word;
 	color: rgb(var(--gray-dark));
-	font-size: 17px;
-	line-height: 1.72;
+	font-size: 16px;
+	line-height: 1.6;
 }
 
 main {
@@ -109,13 +153,13 @@ h6 {
 	margin: 0 0 0.5rem 0;
 	font-family: var(--font-heading);
 	color: rgb(var(--black));
-	line-height: 1.22;
-	font-weight: 600;
-	letter-spacing: -0.015em;
+	line-height: 1.12;
+	font-weight: 700;
+	letter-spacing: -0.035em;
 }
 
 h1 {
-	font-size: 2.15em;
+	font-size: clamp(2rem, 5vw, 3.5rem);
 	font-weight: 700;
 }
 
@@ -1312,24 +1356,25 @@ html[data-theme='light'] .tutorial-product-price {
   color: #e2e8f0 !important;
 }
 
-/* Boutons affiliés / Amazon — contraste AA */
+/* Boutons affiliés / Amazon — jaune énergie, texte bleu nuit (AA) */
 .btn-action,
 .btn-amazon,
 .aff-btn,
 a.btn.btn-action,
 .tutorial-product-btn,
 a.tutorial-product-btn {
-  background: #ff9900 !important;
+  background: var(--re-yellow, #ffd35a) !important;
   background-image: none !important;
-  color: #0f172a !important;
-  font-weight: 700 !important;
+  color: var(--re-ink, #101c32) !important;
+  font-weight: 800 !important;
+  border-color: var(--re-yellow, #ffd35a) !important;
 }
 .btn-action:hover,
 .btn-amazon:hover,
 .aff-btn:hover,
 .tutorial-product-btn:hover {
-  background: #f59e0b !important;
-  color: #0f172a !important;
+  background: #f5c84a !important;
+  color: #101c32 !important;
 }
 
 /* Vignettes tutoriel / produits — pas de chevauchement image / titre */
@@ -1672,20 +1717,31 @@ main:has(> .page-layout) {
 	}
 }
 
-/* ===== Refonte visuelle 2026-11 : variables communes et composants partagés ===== */
+/* ===== RRI-17 — variables communes et composants partagés ===== */
 :root {
-	--re-teal: #0F766E;
-	--re-teal-700: #115E59;
-	--re-teal-50: #F0FDFA;
-	--re-teal-100: #CCFBF1;
-	--re-orange: #C2410C; /* fond des boutons d'action : contraste AA avec le blanc */
-	--re-orange-hover: #9A3412;
-	--re-orange-soft: #FFEDD5;
-	--re-ink: #0B1F2A;
+	--re-ink: #101C32;
+	--re-mint: #48E5CB;
+	--re-mint-strong: #087C73;
+	--re-mint-soft: #E1FAF5;
+	--re-mint-pale: #D9FAF2;
+	--re-yellow: #FFD35A;
+	--re-yellow-hover: #F5C84A;
+	--re-violet: #7957E8;
+	--re-coral: #FF7868;
+	--re-maker: #102D35;
+	--re-paper: #F4F7FA;
+	--re-line: #DFE6ED;
+	--re-muted: #53647A;
+	--re-muted-dark: #B4C6D6;
+	--re-teal: var(--re-mint-strong);
+	--re-teal-700: #065F58;
+	--re-teal-50: var(--re-mint-soft);
+	--re-teal-100: var(--re-mint-pale);
+	--re-orange: var(--re-yellow);
+	--re-orange-hover: var(--re-yellow-hover);
+	--re-orange-soft: var(--re-mint-soft);
 	--re-text: #334155;
-	--re-muted: #526072;
-	--re-line: #E2E8F0;
-	--re-bg: #F8FAFC;
+	--re-bg: var(--re-paper);
 	--re-surface: #FFFFFF;
 	--re-space-1: 0.25rem;
 	--re-space-2: 0.5rem;
@@ -1694,23 +1750,36 @@ main:has(> .page-layout) {
 	--re-space-5: 1.5rem;
 	--re-space-6: 2rem;
 	--re-space-7: 3rem;
-	--re-section-y: clamp(2rem, 4vw, 3.25rem);
+	--re-section-y: clamp(2rem, 4vw, 3.45rem);
 	--re-radius-sm: 8px;
 	--re-radius: 12px;
-	--re-radius-lg: 18px;
-	--re-shadow-sm: 0 1px 2px rgba(11, 31, 42, 0.06), 0 1px 3px rgba(11, 31, 42, 0.08);
-	--re-shadow: 0 6px 20px rgba(11, 31, 42, 0.08);
-	--re-fs-xs: 0.8125rem;
+	--re-radius-md: 16px;
+	--re-radius-lg: 17px;
+	--re-shadow-sm: 0 1px 2px rgba(16, 28, 50, 0.06), 0 1px 3px rgba(16, 28, 50, 0.08);
+	--re-shadow: 0 6px 20px rgba(16, 28, 50, 0.08);
+	--re-fs-xs: 0.75rem;
 	--re-fs-sm: 0.9375rem;
-	--re-fs-base: 1.0625rem;
+	--re-fs-base: 1rem;
 	--re-fs-lg: 1.25rem;
-	--re-fs-xl: clamp(1.45rem, 2.4vw, 1.85rem);
+	--re-fs-xl: clamp(1.69rem, 3vw, 2.625rem);
 	--re-wrap: 1240px;
-	--re-focus: 0 0 0 3px #fff, 0 0 0 5px #0F766E;
+	--re-focus: 0 0 0 3px #fff, 0 0 0 6px var(--re-violet);
 }
 
-/* Boutons harmonisés : .re-btn (principal orange), .re-btn--ghost (secondaire), .re-btn--teal */
-.re-btn {
+.re-kicker,
+.rh__kicker,
+.tag {
+	font-family: var(--font-mono);
+	font-weight: 700;
+	font-size: 12px;
+	line-height: 1.5;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+}
+
+/* Boutons : .re-btn (CTA jaune), .re-btn--ghost, .re-btn--alt (menthe) */
+.re-btn,
+.btn {
 	display: inline-flex;
 	align-items: center;
 	justify-content: center;
@@ -1718,26 +1787,57 @@ main:has(> .page-layout) {
 	min-height: 44px;
 	padding: 0.65rem 1.25rem;
 	border-radius: var(--re-radius-sm);
-	border: 2px solid var(--re-orange);
-	background: var(--re-orange);
-	color: #fff !important;
+	border: 2px solid var(--re-yellow);
+	background: var(--re-yellow);
+	color: var(--re-ink) !important;
 	font-family: var(--font-heading);
 	font-weight: 800;
 	font-size: 1rem;
 	line-height: 1.2;
 	text-decoration: none !important;
+	cursor: pointer;
 	transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
-.re-btn:hover { background: var(--re-orange-hover); border-color: var(--re-orange-hover); }
-.re-btn--ghost { background: #fff; color: var(--re-teal) !important; border-color: var(--re-teal); }
-.re-btn--ghost:hover { background: var(--re-teal-50); color: var(--re-teal-700) !important; border-color: var(--re-teal-700); }
-.re-btn--teal { background: var(--re-teal); border-color: var(--re-teal); }
+.re-btn:hover,
+.btn:hover { background: var(--re-yellow-hover); border-color: var(--re-yellow-hover); }
+.re-btn--ghost,
+.btn.ghost {
+	background: transparent;
+	color: var(--re-mint-strong) !important;
+	border-color: var(--re-mint-strong);
+}
+.re-btn--ghost:hover,
+.btn.ghost:hover { background: var(--re-mint-soft); border-color: var(--re-teal-700); color: var(--re-teal-700) !important; }
+.re-btn--alt,
+.btn.alt { background: var(--re-mint); border-color: var(--re-mint); color: var(--re-ink) !important; }
+.re-btn--alt:hover,
+.btn.alt:hover { background: #3dd4ba; border-color: #3dd4ba; }
+.re-btn--teal { background: var(--re-mint-strong); border-color: var(--re-mint-strong); color: #fff !important; }
 .re-btn--teal:hover { background: var(--re-teal-700); border-color: var(--re-teal-700); }
 .re-btn--sm { min-height: 40px; padding: 0.45rem 0.9rem; font-size: 0.9375rem; }
-.re-link { color: var(--re-teal); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--prose-link-line); }
+.re-link { color: var(--re-mint-strong); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--re-mint); }
 .re-link:hover { color: var(--re-teal-700); text-decoration-color: currentColor; }
 
-/* Focus clavier visible partout */
+.re-notice {
+	border-left: 5px solid var(--re-mint);
+	background: var(--re-mint-soft);
+	padding: 1.1rem 1.25rem;
+	margin: 1.1rem 0;
+}
+
+.re-table-scroll,
+.tablewrap {
+	overflow-x: auto;
+	-webkit-overflow-scrolling: touch;
+	max-width: 100%;
+}
+
+.comparison-table th,
+table th {
+	background: var(--re-mint-soft);
+}
+
+/* Focus clavier visible (violet créatif) */
 a:focus-visible,
 button:focus-visible,
 summary:focus-visible,
@@ -1745,14 +1845,18 @@ input:focus-visible,
 select:focus-visible,
 textarea:focus-visible,
 [tabindex]:focus-visible {
-	outline: 3px solid var(--re-teal);
-	outline-offset: 2px;
+	outline: 3px solid var(--re-violet);
+	outline-offset: 3px;
 	border-radius: 4px;
 }
-.re-btn:focus-visible { outline: none; box-shadow: var(--re-focus); }
+.re-btn:focus-visible,
+.btn:focus-visible { outline: none; box-shadow: var(--re-focus); }
 
-/* Grands tableaux : défilement limité à leur conteneur */
-.re-table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+.re-dot-grid {
+	background-color: var(--re-ink);
+	background-image: radial-gradient(#41536a 1px, transparent 1px);
+	background-size: 24px 24px;
+}
 
 /* Réduction des animations */
 @media (prefers-reduced-motion: reduce) {

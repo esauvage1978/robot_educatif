@@ -1,0 +1,48 @@
+---
+import { withBase } from '../../lib/siteUrl';
+import { articleUi } from '../../data/articleRefonteI18n.mjs';
+import ReIcon from '../icons/ReIcon.astro';
+
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	title?: string;
+	/** Grande photo à droite (articles domotique pilotes). */
+	imageSrc?: string;
+	imageAlt?: string;
+}
+const { lang = 'fr', title, imageSrc, imageAlt = '' } = Astro.props;
+const L = articleUi(lang);
+const split = Boolean(imageSrc);
+const img = imageSrc ? (imageSrc.startsWith('http') ? imageSrc : withBase(imageSrc)) : '';
+const heading = title ?? L.quickAnswer;
+---
+<section
+	class:list={['re-art', 're-quick-answer', !split && 're-panel', !split && 're-panel--mint', split && 're-quick-answer--split']}
+	aria-labelledby={Astro.props['aria-labelledby'] ?? 're-quick-answer-title'}
+>
+	{split ? (
+		<>
+			<div class="re-quick-answer__col">
+				<div class="re-quick-answer__headline">
+					<span class="re-quick-answer__icon" aria-hidden="true"><ReIcon name="clock" size={24} /></span>
+					<h2 id="re-quick-answer-title" class="re-quick-answer__title">{heading}</h2>
+				</div>
+				<div class="re-quick-answer__body" id="re-quick-answer">
+					<slot />
+				</div>
+			</div>
+			{img && (
+				<figure class="re-quick-answer__media">
+					<img src={img} alt={imageAlt} width="600" height="450" loading="lazy" decoding="async" />
+				</figure>
+			)}
+		</>
+	) : (
+		<>
+			<p class="re-art__kicker">{heading}</p>
+			<div class="re-quick-answer__body" id="re-quick-answer">
+				<slot />
+			</div>
+		</>
+	)}
+</section>

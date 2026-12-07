@@ -1,0 +1,55 @@
+---
+import { withBase } from '../../lib/siteUrl';
+import { reviewPageForPath } from '../../lib/reviewOffers.mjs';
+import { articleUi } from '../../data/articleRefonteI18n.mjs';
+import PricePill from './PricePill.astro';
+
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	/** Rôle / sous-titre éditorial (texte de l'article). */
+	subtitle?: string;
+	/** Mention transparence HTML simple */
+	transparency?: string;
+}
+const { lang = 'fr', subtitle, transparency } = Astro.props;
+const L = articleUi(lang);
+const pathname = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
+const review = reviewPageForPath(pathname);
+const offer = review?.offer;
+if (!offer) return null;
+const image = offer.image?.startsWith('/') ? withBase(offer.image) : offer.image;
+---
+<section class="re-art re-tested" aria-labelledby="re-tested-title">
+	<h2 id="re-tested-title" class="re-art__title re-tested__heading">{L.testedProduct}</h2>
+	<div class="re-tested__card">
+		<div class="re-tested__media re-product-cutout">
+			<img src={image} alt={offer.name} width="220" height="165" loading="lazy" decoding="async" />
+		</div>
+		<div class="re-tested__body">
+		<p class="re-art__kicker re-kicker">{offer.name}</p>
+		{subtitle && <p>{subtitle}</p>}
+		<div class="re-tested__badges">
+			{offer.trust?.map((line) => (
+				line.includes('affili') || line.toLowerCase().includes('affiliate') ? (
+					<span class="re-tested__badge re-tested__badge--cta">{line}</span>
+				) : (
+					<span class="re-tested__badge">{line}</span>
+				)
+			))}
+		</div>
+		{offer.price && (
+			<PricePill class="re-tested__price">
+				<strong>{offer.price}</strong>
+				{offer.priceLabel && <span class="re-price-pill__date">{offer.priceLabel}</span>}
+			</PricePill>
+		)}
+		<div class="re-tested__actions">
+			<a class="btn affiliate-link" href={offer.href} target="_blank" rel={offer.sponsored ? 'sponsored nofollow noopener' : 'noopener'}>
+				{offer.cta}
+			</a>
+		</div>
+		{transparency && <p class="re-tested__note" set:html={transparency} />}
+		<slot />
+		</div>
+	</div>
+</section>

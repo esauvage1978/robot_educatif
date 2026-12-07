@@ -1,0 +1,41 @@
+---
+import { articleUi } from '../../data/articleRefonteI18n.mjs';
+import ReIcon from '../icons/ReIcon.astro';
+
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	title?: string;
+	protocols: string[];
+}
+const { lang = 'fr', title, protocols } = Astro.props;
+const L = articleUi(lang);
+
+const TILE: Record<string, { icon: string; bg: string; border: string }> = {
+	Zigbee: { icon: 'wifi', bg: '#e1faf5', border: '#48e5cb' },
+	Matter: { icon: 'chip', bg: '#eee9ff', border: '#c4b5ff' },
+	Thread: { icon: 'wifi', bg: '#fff6d6', border: '#ffd35a' },
+	'Z-Wave': { icon: 'wifi', bg: '#ffece6', border: '#ffb4a8' },
+	'Wi-Fi': { icon: 'wifi', bg: '#e8f2fc', border: '#7eb8e8' },
+	Bluetooth: { icon: 'wifi', bg: '#f0ecff', border: '#a78bfa' },
+	'433 MHz': { icon: 'spark', bg: '#fff0ee', border: '#ff7868' },
+	IR: { icon: 'bulb', bg: '#f4f7fa', border: '#b8c5d6' },
+};
+---
+<section class="re-art re-protocols-block" aria-labelledby="re-protocols-title">
+	<h2 id="re-protocols-title" class="re-art__title">{title ?? L.protocols}</h2>
+	<div class="re-protocols re-protocols--tiles" role="list">
+		{protocols.map((p) => {
+			const t = TILE[p] || { icon: 'spark', bg: '#f4f7fa', border: '#dfe6ed' };
+			return (
+				<div
+					class="re-protocols__tile"
+					role="listitem"
+					style={`--proto-bg:${t.bg};--proto-border:${t.border}`}
+				>
+					<span class="re-protocols__ico" aria-hidden="true"><ReIcon name={t.icon} size={26} /></span>
+					<span class="re-protocols__name">{p}</span>
+				</div>
+			);
+		})}
+	</div>
+</section>

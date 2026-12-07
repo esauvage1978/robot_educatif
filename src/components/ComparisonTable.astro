@@ -9,6 +9,7 @@ import {
 import { catalogForMarket } from '../lib/marketProducts.mjs';
 import { withBase } from '../lib/siteUrl';
 import { productAffiliateHref } from '../lib/productGoUrl.mjs';
+import { productCutoutRel } from '../lib/productCutout.mjs';
 import ProductBox from './ProductBox.astro';
 
 interface ProductItem {
@@ -87,6 +88,8 @@ const getModelHref = (p: any, amzUrl: string) => {
 };
 
 const productImg = (p: any) => {
+	const cut = productCutoutRel(p.id);
+	if (cut) return withBase(cut);
 	if (p.imageAmazon && !p.amazonIndispo) return p.imageAmazon;
 	return withBase(p.image || p.imageUrl || '/images/products/mbot2.webp');
 };
@@ -181,7 +184,7 @@ const showPartner = market === 'fr';
 									class="model-link"
 									data-go="amazon"
 								>
-									<img src={imgSrc} alt={name} width="108" height="108" class="table-img" loading="lazy" decoding="async" />
+									<img src={imgSrc} alt={name} width="160" height="160" class:list={['table-img', productCutoutRel(product.id) && 're-product-cutout']} loading="lazy" decoding="async" />
 									<div class="model-text">
 										<strong class="model-name">{name}</strong>
 										{product.displayBadge && (
@@ -373,16 +376,17 @@ const showPartner = market === 'fr';
 		line-height: 1.25;
 	}
 	.table-img {
-		width: 108px;
-		height: 108px;
+		width: 160px;
+		height: 160px;
 		max-width: 100%;
 		object-fit: contain;
-		background: #fff;
-		border-radius: 6px;
-		padding: 4px;
-		border: 1px solid rgb(var(--gray-light));
+		background: transparent;
+		border-radius: 0;
+		padding: 0;
+		border: none;
 		flex-shrink: 0;
 		box-sizing: border-box;
+		filter: drop-shadow(0 8px 16px rgba(16, 28, 50, 0.16));
 	}
 	.age-pill {
 		background: #e3f2fd;

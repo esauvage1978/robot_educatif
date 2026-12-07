@@ -2,18 +2,18 @@
 /**
  * Fiche produit du gabarit « guide d'achat ».
  * Lien Amazon.fr /dp/ vérifié (réécrit en /go/ au build par scripts/go-links.mjs), sans note ni avis.
- * Prix : uniquement ceux des relevés automatiques, lus au build.
- *  - Amazon : src/data/amazon-latest.json (tâche planifiée AffiliePrixAmazon / AffiliationMajPrixAmazon),
- *    via amazonOffer(), comme les encarts « prix du jour ». Pas de prix si le relevé a plus de 24 h.
- *  - Partenaires Awin : src/data/promos/prix-suivis.json (tâche « Releve baisses de prix Awin »), produit
- *    rattaché par EAN, boutique par son identifiant Awin (mid). Sans offre relevée : lien sans prix.
+ * Prix : relevé Amazon frais (< 24 h) via amazonOffer(), sinon le tarif déjà
+ * affiché ailleurs sur la page (products.json, mêmes fiches ProductBox).
+ * Partenaires Awin : src/data/promos/prix-suivis.json, rattaché par EAN / mid.
  */
 import type { GuideProduct } from '../../data/guideTemplates/types';
 import GuideIcon from './GuideIcon.astro';
+import PricePill from '../article/PricePill.astro';
 import { withBase } from '../../lib/siteUrl';
 import { amazonOffer } from '../../lib/amazonPriceStore.mjs';
 import { fmtMarketPrice, MARKET_CONFIG } from '../../lib/amazonMarket.mjs';
 import prixSuivis from '../../data/promos/prix-suivis.json';
+import productsCatalog from '../../data/products.json';
 
 type CardLang = 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
 interface Props {
@@ -33,6 +33,20 @@ const href = product.asin ? `https://${cfg.host}/dp/${product.asin}?tag=${amazon
 const offer = product.asin ? amazonOffer(market, product.asin) : null;
 const releveJour = (s: string) => String(s || '').split(/\s+/)[0];
 const amazonDate = offer ? releveJour(offer.releve) : '';
+const placeholderPrice = (value: string) =>
+	!value || /vérifier|voir prix|see today|to check|tagespreis|precio del día|prezzo del giorno|consultar el precio|consulter le prix/i.test(value);
+const catalogRow = product.asin
+	? Object.values(productsCatalog as Record<string, any>).find(
+			(row) => String(row?.asin || '').toUpperCase() === String(product.asin).toUpperCase(),
+		)
+	: null;
+const catalogPrice =
+	!offer && market === 'fr' && catalogRow && !placeholderPrice(String(catalogRow.priceRange || ''))
+		? { label: String(catalogRow.priceRange), date: releveJour(String(catalogRow.prixReleveLe || '')) }
+		: null;
+const amazonPill = offer
+	? { label: offer.label, date: amazonDate }
+	: catalogPrice;
 
 const T: Record<CardLang, Record<string, string>> = {
 	fr: { forWho: 'Pour qui ?', strengths: 'Les points forts', toKnow: 'À savoir', on: 'sur', releve: 'Relevé le', seeOffer: 'Voir l’offre sur Amazon', seePrice: 'Voir le prix sur Amazon', affiliate: 'Lien affilié', alsoAt: 'Aussi chez :', shopPrice: 'Prix public relevé le', noAffiliate: 'Lien non affilié', seeShop: 'Voir sur' },
@@ -66,7 +80,7 @@ const partnerDates = [...new Set(pricedPartners.map((p) => p.date).filter(Boolea
 ---
 
 <article class="gp-card" id={product.id} aria-labelledby={`${product.id}-title`}>
-	<div class="gp-card__media">
+	<div class="gp-card__media re-product-cutout">
 		<img
 			src={withBase(product.image)}
 			alt={product.imageAlt}
@@ -95,25 +109,25 @@ const partnerDates = [...new Set(pricedPartners.map((p) => p.date).filter(Boolea
 		</dl>
 	</div>
 	<div class="gp-card__cta">
-		{offer && (
-			<p class="gp-card__amazon-price">
-				<strong>{offer.label}</strong> {L.on} {amazonLabel}
-				{amazonDate && <span class="gp-card__date">{L.releve} {amazonDate}</span>}
-			</p>
+		{amazonPill && (
+			<PricePill class="gp-card__amazon-price">
+				<strong>{amazonPill.label}</strong>{' '}{`${L.on} ${amazonLabel}`}
+				{amazonPill.date && <span class="gp-card__date">{L.releve} {amazonPill.date}</span>}
+			</PricePill>
 		)}
 		{href && (
 			<a class="gp-btn gp-btn--primary" href={href} target="_blank" rel="sponsored nofollow noopener">
-				{offer ? L.seeOffer : L.seePrice} <GuideIcon name="arrow" size={18} />
+				{amazonPill ? L.seeOffer : L.seePrice} <GuideIcon name="arrow" size={18} />
 			</a>
 		)}
 		{href && <p class="gp-card__affiliate">{L.affiliate}</p>}
 		{product.shop && (
 			<>
 				{product.shop.price && (
-					<p class="gp-card__amazon-price">
-						<strong>{product.shop.price}</strong> {L.on} {product.shop.label}
+					<PricePill class="gp-card__amazon-price">
+						<strong>{product.shop.price}</strong>{' '}{`${L.on} ${product.shop.label}`}
 						{product.shop.date && <span class="gp-card__date">{L.shopPrice} {product.shop.date}</span>}
-					</p>
+					</PricePill>
 				)}
 				<a class:list={['gp-btn', href ? 'gp-btn--ghost' : 'gp-btn--primary']} href={product.shop.url} target="_blank" rel="nofollow noopener">
 					{L.seeShop} {product.shop.label} <GuideIcon name="arrow" size={18} />

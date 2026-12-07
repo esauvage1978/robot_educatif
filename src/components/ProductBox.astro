@@ -4,6 +4,7 @@ import { MARKET_CONFIG, amazonListingUrl, marketFromPathname } from '../lib/amaz
 import { amazonOffer, amazonSnapshot, priceMarket } from '../lib/amazonPriceStore.mjs';
 import { withBase } from '../lib/siteUrl';
 import { productAffiliateHref } from '../lib/productGoUrl.mjs';
+import { productCutoutRel } from '../lib/productCutout.mjs';
 import Button from './Button.astro';
 
 interface Props {
@@ -267,7 +268,9 @@ if (priceMode === 'amount' && !checkedOn) {
 }
 
 const localImg = image || product.image || product.imageUrl || '';
+const cutoutRel = productCutoutRel(product.id || lookupId || productId);
 const imageSrc = (() => {
+	if (cutoutRel) return withBase(cutoutRel);
 	if (preferLocalImage && localImg && !localImg.endsWith('.svg')) {
 		return withBase(localImg);
 	}
@@ -317,7 +320,7 @@ if (officialUrl && primary?.href !== officialUrl) extras.push({ href: officialUr
 ---
 
 <article class:list={['product-box', layout === 'stack' && 'is-stack']}>
-	<div class="product-stage">
+	<div class:list={['product-stage', (cutoutRel || layout === 'stack') && 're-product-cutout']}>
 		{primary ? (
 			<a href={primary.href} target="_blank" rel={primary.sponsored ? sponsoredRel : plainRel} aria-label={primary.label}>
 				<img src={imageSrc} alt={displayName} width="176" height="176" loading="lazy" decoding="async" />
@@ -568,12 +571,20 @@ if (officialUrl && primary?.href !== officialUrl) extras.push({ href: officialUr
 		align-items: stretch;
 		margin: 0;
 	}
-	.product-box.is-stack .product-stage {
+	.product-box.is-stack .product-stage,
+	.product-box .product-stage.re-product-cutout {
 		flex: none;
 		width: 100%;
+		background: transparent;
+		border: none;
+		border-radius: 0;
+		padding: 0.5rem 0.75rem 0.15rem;
 	}
-	.product-box.is-stack .product-stage img {
-		height: 168px;
+	.product-box.is-stack .product-stage img,
+	.product-box .product-stage.re-product-cutout img {
+		height: 240px;
+		max-height: 260px;
+		filter: drop-shadow(0 12px 24px rgba(16, 28, 50, 0.18));
 	}
 	.product-box.is-stack .product-body {
 		flex: 1;
@@ -647,6 +658,11 @@ if (officialUrl && primary?.href !== officialUrl) extras.push({ href: officialUr
 			max-width: 100%;
 			height: auto;
 			max-height: 180px;
+		}
+		.product-box.is-stack .product-stage img,
+		.product-box .product-stage.re-product-cutout img {
+			max-height: 240px;
+			width: 100%;
 		}
 		.product-top {
 			flex-direction: column;
