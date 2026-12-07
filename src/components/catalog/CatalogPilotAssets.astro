@@ -1,0 +1,95 @@
+---
+import '../../styles/catalog-blocks.css';
+import catalogExtra from '../../styles/catalog-extra.css?inline';
+import '../../styles/relightbox.css';
+import CatalogIconSprite from './CatalogIconSprite.astro';
+import { withBase } from '../../lib/siteUrl';
+import { ownerBundleForSlug, slugFromPathname } from '../../lib/catalogOwnerPilot.mjs';
+import { loadOwnerHotfixCss, loadOwnerSprite } from '../../lib/catalogOwnerHtml.mjs';
+import catalogHotfixG1 from '../../styles/catalog-hotfix-g1.css?inline';
+
+const _p = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
+const ownerBundle = ownerBundleForSlug(slugFromPathname(_p));
+const ownerCss = ownerBundle ? loadOwnerHotfixCss(ownerBundle) : '';
+const rxcSprite = loadOwnerSprite();
+---
+<Fragment set:html={rxcSprite} />
+<CatalogIconSprite />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+	href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&family=Montserrat:wght@800;900&display=swap"
+	rel="stylesheet"
+/>
+<script src={withBase('/relightbox.js')} defer></script>
+<script src={withBase('/catalog-article.js')} defer></script>
+{ownerBundle ? (
+	<>
+		<style is:global id="hotfix-g1" set:html={catalogHotfixG1} />
+		<style is:global id="hotfix-full" set:html={ownerCss} />
+	</>
+) : (
+	<style is:global set:html={catalogExtra} />
+)}
+<script is:inline id="hotfix-stfit">
+	(function () {
+		if (/\bcatalogAudit=1\b/.test(location.search || '')) return;
+		function fit() {
+			var hs = [].slice.call(document.querySelectorAll('h2.st'));
+			if (!hs.length) return;
+			var min = 20,
+				sizes = [];
+			hs.forEach(function (h) {
+				var b = h.querySelector('.st-band');
+				h.style.fontSize = '';
+				if (b) b.style.whiteSpace = 'nowrap';
+				var host = h.closest('.ans') || h.parentElement,
+					box = host.getBoundingClientRect().width - (host === h.parentElement ? 26 : 52),
+					fs = parseFloat(getComputedStyle(h).fontSize);
+				while (h.scrollWidth > box && fs > min) {
+					fs -= 0.5;
+					h.style.fontSize = fs + 'px';
+				}
+				sizes.push(h.scrollWidth > box ? null : fs);
+			});
+			var ok = sizes.filter(function (s) {
+				return s !== null;
+			});
+			var g = ok.length ? Math.min.apply(null, ok) : min;
+			hs.forEach(function (h, k) {
+				var b = h.querySelector('.st-band');
+				h.style.fontSize = g + 'px';
+				if (sizes[k] === null && b) b.style.whiteSpace = '';
+			});
+		}
+		if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+		window.addEventListener('load', fit);
+		var t;
+		window.addEventListener('resize', function () {
+			clearTimeout(t);
+			t = setTimeout(fit, 120);
+		});
+		fit();
+	})();
+</script>
+{!ownerBundle && (
+<style is:global>
+	.catalog-pilot {
+		--container: 1280px;
+		--pad: clamp(16px, 4vw, 40px);
+		--prose: 760px;
+		--f-head: 'Baloo 2', var(--font-heading, system-ui), sans-serif;
+		--f-body: 'Nunito', var(--font-sans, system-ui), sans-serif;
+		--ink: #101c32;
+		--text: #2b3a52;
+		--muted: #5a6b82;
+		--line: #e3e9f0;
+		--mint-pale: #c9f5ec;
+		--mint-soft: #e1faf5;
+		--mint-strong: #087c73;
+		--yellow-2: #ffc531;
+		--r-lg: 22px;
+		--sh-sm: 0 1px 2px rgba(16, 28, 50, 0.06), 0 2px 6px rgba(16, 28, 50, 0.06);
+	}
+</style>
+)}

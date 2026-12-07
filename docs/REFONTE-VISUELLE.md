@@ -456,4 +456,60 @@ Commits = code source, contenu éditorial ciblé, éventuellement nouvelles entr
 
 ---
 
-*Dernière mise à jour document : 7 décembre 2026 — correctif 10b : primitives `re-ui.css`, pas d'infographie sur mesure par page ; pilotes Homey + guide 5 ans.*
+## 10. Bibliothèque de blocs (`src/components/blocks/`)
+
+**Catalogue de validation :** https://robot-educatif.info/styleguide/blocs/ (noindex, hors Pagefind et sitemap).
+
+Chaque page pilote ou future compose des **blocs génériques** pilotés par props et données (pas de texte éditorial en dur dans les `.astro`). Registre extensible : `src/data/styleguide/blockRegistry.mjs` + section « réservés » pour les prochains gabarits.
+
+| Bloc | Rôle | Props principales | Maquette pilote |
+|------|------|-------------------|-----------------|
+| **BrandLogo** | Logo officiel (point unique `brandAssets.mjs`) | `variant`: onDark \| onLight | Accueil |
+| **HomeHero** | Héros accueil navy + mascotte + panneaux | `h1`, `lead`, `ctaPrimary`, `robotPanel`, `domoPanel` | Accueil |
+| **CategoryTiles** | 4 tuiles colorées rubriques | `tiles[]` | Accueil |
+| **ProductCarousel** | Coups de cœur, flèches, étoiles, CTA jaune | `products[]`, `title`, `disclosure` | Accueil |
+| **ExploreCardGrid** | Grille éditoriale + **Newsletter** | `cards[]`, `newsletter?` | Accueil |
+| **Newsletter** | Encart Restez informé | `title`, `bullets`; form si `NEWSLETTER_ACTION_URL` | Accueil |
+| **TrustBar** | 4 piliers confiance | `items[]` (alias IconRow trust) | Accueil |
+| **PosterHeader** | En-tête poster article | `h1`, `subtitle`, `author`, `decoIcon` | Homey, guide 5 ans |
+| **Answer30s** | La réponse en 30 secondes | `imageSrc?`, `tone` mint \| yellow, slot HTML | Homey, guide 5 ans |
+| **TestedProduct** | Produit testé + prix + CTA | `offer?` ou review auto, `subtitle` | Homey |
+| **SupplyGrid** + **InTheBox** + **BuySeparately** | Grille 3 colonnes déballage | `items[]`, slot ProductBox | Homey |
+| **IconRow** | Protocoles / points à vérifier / confiance | `variant`, listes selon variante | Homey, guide 5 ans |
+| **NumberedSteps** | Étapes numérotées | `steps[]` | Homey |
+| **TroubleshootPanel** | Problème / solution | slots `problem`, `fix`, `note?` | Homey |
+| **ProductCompare** | 2–3 fiches guide | `products[]` (GuideProduct), `columns` | Guide 5 ans |
+| **QuickPicks** | Notre choix rapide | `picks[]`, `layout` row \| list | Guide 5 ans |
+| **MascotCallout** | Encart B0T alerte / astuce | `variant`, `tone`, slot | Guides, Homey |
+| **FaqExpress** | FAQ courte Q/R | `items[]` | Homey |
+| **KeyTakeaways** | À retenir | `items[]` | Homey |
+| **SeriesNext** | Suite de série | `heading`, `href`, `thumbnailSrc?` | Homey |
+| **AffiliateBanner** | Mention affiliation pied | `lang`, `html?` | Articles |
+
+**Styles :** `src/styles/blocks.css` (importé via `global.css`). Les composants historiques `src/components/article/*` sont des enveloppes minces vers `blocks/`.
+
+### Exemple — ajouter un bloc à une page MDX
+
+```mdx
+import Answer30s from '../../components/blocks/Answer30s.astro';
+
+<Answer30s lang="fr" imageSrc="/images/…webp" imageAlt="…">
+  <p>Résumé éditorial…</p>
+</Answer30s>
+```
+
+Pour un guide FR enregistré : préférer les données dans `src/data/guideTemplates/` et `GuideArticleLayout` (comme le guide 5 ans).
+
+### Config engagement
+
+- `src/data/siteEngagementConfig.mjs` — `HOME_HERO_VIDEO_URL`, `NEWSLETTER_ACTION_URL`, `NEWSLETTER_FALLBACK_HREF`.
+
+### Navigation principale (maquette accueil)
+
+- `src/data/headerPrimaryNavI18n.mjs` — libellés et hrefs **8 locales** (`fr`, `en`, `uk`, `ca`, `de`, `it`, `es`, `nl`) : Accueil (pastille menthe si actif), menus `NavGuides` / domotique, Programmation, Maker/ESP32, Enseignants.
+- Liens secondaires (Black Friday, baisses, accessoires, raccourcis `navMain`, Outils) conservés avec `data-nav-overflow` → menu « Plus » si manque de place.
+- Sélecteur de langue : entrée **NL** ajoutée (`findPair` → `/nl/`).
+
+---
+
+*Dernière mise à jour document : 7 décembre 2026 — bibliothèque `src/components/blocks/` + catalogue `/styleguide/blocs/`.*

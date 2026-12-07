@@ -1,0 +1,58 @@
+---
+import ReSectionTitle from './ReSectionTitle.astro';
+import { withBase } from '../../lib/siteUrl';
+
+export interface ReadAlsoCard {
+	href: string;
+	title: string;
+	text?: string;
+	imgSrc?: string;
+}
+
+interface Props {
+	heading: string;
+	titleId?: string;
+	cards: ReadAlsoCard[];
+	related?: { href: string; title: string }[];
+	relatedLabel?: string;
+}
+
+const {
+	heading,
+	titleId = 'gt-readalso-title',
+	cards,
+	related = [],
+	relatedLabel = 'Sur le même sujet',
+} = Astro.props;
+---
+
+{
+	cards.length > 0 && (
+		<section class="gt-readalso rx" data-pagefind-ignore="all" aria-labelledby={titleId}>
+			<ReSectionTitle id={titleId} icon="ti-robot" title={heading} />
+			<div class="ac-grid">
+				{cards.map((card) => (
+					<a class="ac" href={withBase(card.href)}>
+						<div class="ac-cover">
+							{card.imgSrc ? (
+								<img src={withBase(card.imgSrc)} alt="" width="1200" height="630" loading="lazy" decoding="async" />
+							) : null}
+						</div>
+						<div class="ac-body">
+							<h3>{card.title}</h3>
+							{card.text ? <p>{card.text}</p> : null}
+						</div>
+					</a>
+				))}
+			</div>
+			{related.length > 0 && (
+				<div class="rx-related">
+					<span class="k">{relatedLabel}</span>
+					{related.map((link) => (
+						<a href={withBase(link.href)}>{link.title}</a>
+					))}
+				</div>
+			)}
+		</section>
+	)
+}

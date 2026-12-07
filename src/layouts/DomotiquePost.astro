@@ -27,6 +27,11 @@ import { withImageVersion } from '../lib/imageVersion';
 import { getIllustration } from '../lib/illustration';
 import { resolveArticleOgImage } from '../lib/articleOgImage.mjs';
 import { isArticleRefonte } from '../lib/articleRefonte.mjs';
+import { isCatalogActive } from '../lib/catalogSite.mjs';
+import { ownerBundleForSlug } from '../lib/catalogOwnerPilot.mjs';
+import CatalogOwnerHtml from '../components/catalog/CatalogOwnerHtml.astro';
+import { parseOwnerTocItems } from '../lib/catalogOwnerHtml.mjs';
+import ArticlePosterPh2 from '../components/catalog/ArticlePosterPh2.astro';
 
 type Props = CollectionEntry<'domotique'>['data'] & {
 	articleSlug: string;
@@ -58,6 +63,38 @@ const {
 	articleTheme,
 } = Astro.props;
 const articleRefonte = isArticleRefonte({ slug: articleSlug, pathname: Astro.url.pathname, frontmatter: { articleTheme } });
+const catalogPilot = isCatalogActive(Astro.url.pathname);
+const ownerBundle = ownerBundleForSlug(articleSlug);
+const posterH1Html = (() => {
+	const full = title.trim();
+	const parte = full.match(/\s*(\(partie\s*\d+\))\s*$/i);
+	const t = full.replace(/\s*\(partie\s*\d+\)\s*$/i, '').trim();
+	const hidden = parte ? `<span class="visually-hidden"> ${parte[1]}</span>` : '';
+	const idx = t.indexOf(':');
+	if (idx === -1) return t + hidden;
+	return `${t.slice(0, idx + 1)}<br><span class="u">${t.slice(idx + 1).trim()}</span>${hidden}`;
+})();
+const homeyPosterSubtitle =
+	'Partie 1 — contenu de la boîte, Wi-Fi Freebox, adaptateur Ethernet et configuration de la maison';
+const catalogToc = catalogPilot
+	? [
+			{ href: '#blk-answer-title', label: 'La réponse en 30 secondes' },
+			{ href: '#cat-produit', label: 'Le produit testé' },
+			{ href: '#cat-boite', label: 'Dans la boîte' },
+			{ href: '#le-deballage', label: 'Le déballage' },
+			{ href: '#cat-installation', label: 'Installation en 4 étapes' },
+			{ href: '#brancher-le-boîtier', label: 'Brancher le boîtier' },
+			{ href: '#wi-fi-refusé-puis-connexion-ok', label: 'Wi-Fi refusé, puis connexion OK' },
+			{ href: '#configurer-la-maison-dans-lappli', label: 'Configurer la maison' },
+			{ href: '#cat-faq', label: 'FAQ, questions fréquentes' },
+			{ href: '#cat-retenir', label: 'À retenir' },
+		]
+	: [];
+const ownerToc = ownerBundle ? parseOwnerTocItems(ownerBundle) : catalogToc;
+const posterByline = (() => {
+	const d = (updatedDate ?? pubDate).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+	return `Par <a href="${withBase('/about/')}">Emmanuel Sauvage</a> <i>•</i> Mis à jour le ${d}`;
+})();
 const _pp = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
 const _m = /^\/(en|uk|ca|de|it|es|nl)(\/|$)/.exec(_pp);
 const pageLang = (_m ? (_m[1] === 'uk' || _m[1] === 'ca' ? 'en' : _m[1]) : 'fr') as 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
@@ -82,11 +119,11 @@ const breadcrumbLabel = title.includes(':') ? title.split(':')[0].trim() : title
 const reviewPage = reviewPageForPath(`/domotique/${articleSlug}/`);
 const isReviewLayout = Boolean(reviewPage?.review);
 const reviewOffer = reviewPage?.offer ?? null;
-const gscIntent = gscIntentForPath(Astro.url.pathname);
+const gscIntent = ownerBundle ? null : gscIntentForPath(Astro.url.pathname);
 const noelHref = NOEL_PATHS.fr;
 ---
 
-<html lang={pageLang}>
+<html lang={pageLang} class:list={[catalogPilot && 'catalog-pilot']}>
 	<head>
 		<BaseHead 
 			title={title} 
@@ -202,9 +239,9 @@ const noelHref = NOEL_PATHS.fr;
 			}
 		</style>
 	</head>
-	<body class:list={['guide-tpl-body', articleRefonte && 'article-refonte--on']}>
+	<body class:list={['guide-tpl-body', (articleRefonte || ownerBundle) && 'article-refonte--on', catalogPilot && 'catalog-pilot']}>
 		<Header />
-		<DomotiqueSubNav currentCategory={subnavCategory} />
+		{!catalogPilot && <DomotiqueSubNav currentCategory={subnavCategory} />}
 		
 		<ArticleTemplateShell
 			lang={pageLang}
@@ -212,26 +249,60 @@ const noelHref = NOEL_PATHS.fr;
 			description={description}
 			relatedLinks={guideRelated}
 			extraProseClass="article-content"
-			variant={articleRefonte ? 'domotique-refonte' : 'domotique'}
-			proseClass={articleRefonte ? 'guide-tpl--refonte' : undefined}
+			variant={catalogPilot ? 'domotique-catalog' : articleRefonte ? 'domotique-refonte' : 'domotique'}
+			proseClass={articleRefonte && !catalogPilot ? 'guide-tpl--refonte' : undefined}
+			catalogToc={ownerToc}
 		>
+			{ownerBundle && catalogPilot && (
+				<Fragment slot="poster">
+					<CatalogOwnerHtml bundle={ownerBundle} part="poster" />
+				</Fragment>
+			)}
+			{!ownerBundle && catalogPilot && (
+				<Fragment slot="poster">
+					<ArticlePosterPh2
+						h1Html={posterH1Html}
+						kicker={(badgeTx[category] ?? badgeTx._)[pageLang]}
+						subtitle={homeyPosterSubtitle}
+						byline={posterByline}
+						variant="house"
+					/>
+					{description ? <p class="catalog-chapo">{description}</p> : null}
+				</Fragment>
+			)}
 			<Fragment slot="breadcrumb">
-				<div class="gt-breadcrumb">
-					<DomotiqueBreadcrumbNav currentLabel={breadcrumbLabel} />
-				</div>
+				{ownerBundle && catalogPilot ? (
+					<CatalogOwnerHtml bundle={ownerBundle} part="breadcrumb" />
+				) : catalogPilot ? (
+					<nav class="gt-breadcrumb" aria-label="Fil d'Ariane">
+						<ol>
+							<li><a href={withBase('/')}>Accueil</a></li>
+							<li><a href={withBase('/domotique/')}>Domotique</a></li>
+							<li><span aria-current="page">{breadcrumbLabel}</span></li>
+						</ol>
+					</nav>
+				) : (
+					<div class="gt-breadcrumb">
+						<DomotiqueBreadcrumbNav currentLabel={breadcrumbLabel} />
+					</div>
+				)}
 			</Fragment>
-			<Fragment slot="kicker">
-				<span class="category-badge">{category === 'home-assistant' ? 'Home Assistant' : category === 'esp32' ? 'ESP32' : (badgeTx[category] ?? badgeTx._)[pageLang]}</span>
-			</Fragment>
-			<Fragment slot="byline">
-				<ArticleByline
-					lang={pageLang}
-					date={updatedDate ?? pubDate}
-					updated={Boolean(updatedDate)}
-					minutes={minutes}
-				/>
-			</Fragment>
-			{(realHero || illustration) && (realHero || hubContentIllustration) && (
+			{!catalogPilot && (
+				<Fragment slot="kicker">
+					<span class="category-badge">{category === 'home-assistant' ? 'Home Assistant' : category === 'esp32' ? 'ESP32' : (badgeTx[category] ?? badgeTx._)[pageLang]}</span>
+				</Fragment>
+			)}
+			{!catalogPilot && (
+				<Fragment slot="byline">
+					<ArticleByline
+						lang={pageLang}
+						date={updatedDate ?? pubDate}
+						updated={Boolean(updatedDate)}
+						minutes={minutes}
+					/>
+				</Fragment>
+			)}
+			{(realHero || illustration) && (realHero || hubContentIllustration) && !catalogPilot && (
 				<Fragment slot="media">
 					<figure class="domotique-illustration">
 						<img src={thumbnailImage} alt={realHero ? title : illustration.alt} width="960" height="540" fetchpriority="high" decoding="async" />
@@ -246,21 +317,27 @@ const noelHref = NOEL_PATHS.fr;
 					<GuideOfferRail offer={reviewOffer} />
 				</Fragment>
 			)}
-			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
-			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
-			<PartenaireNoelEncarts />
-			<slot />
-			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
+			{!ownerBundle && gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
+			{!ownerBundle && gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
+			{!ownerBundle && <PartenaireNoelEncarts />}
+			{!ownerBundle && <slot />}
+			{!ownerBundle && gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
+			{!ownerBundle && (
 			<Fragment slot="readalso">
 				<EditorialReadAlso />
 			</Fragment>
+			)}
+			{!ownerBundle && (
 			<Fragment slot="engage-row">
 				<ShareBarVisuel url={withBase(selfPath)} title={title} description={description} lang={pageLang} />
 			</Fragment>
+			)}
+			{!ownerBundle && (
 			<Fragment slot="engage">
 				<PageRatingWidget lang={pageLang} />
 				<ArticleQuestionForm lang={pageLang} pageTitle={title} />
 			</Fragment>
+			)}
 		</ArticleTemplateShell>
 		
 		<Footer />

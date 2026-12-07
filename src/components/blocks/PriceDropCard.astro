@@ -1,0 +1,22 @@
+---
+import { withBase } from '../../lib/siteUrl';
+
+interface Props {
+	productName: string;
+	oldPrice: string;
+	newPrice: string;
+	store?: string;
+	href: string;
+	percent?: string;
+}
+const { productName, oldPrice, newPrice, store, href, percent } = Astro.props;
+---
+<article class="blk-price-drop">
+	<span class="blk-price-drop__badge">{percent ? `−${percent}` : 'Baisse'}</span>
+	<h3><a href={withBase(href)}>{productName}</a></h3>
+	<p class="blk-price-drop__prices">
+		<s>{oldPrice}</s>
+		<strong>{newPrice}</strong>
+		{store && <span class="blk-price-drop__store">chez {store}</span>}
+	</p>
+</article>

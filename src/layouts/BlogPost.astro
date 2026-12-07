@@ -36,6 +36,7 @@ import PartenaireNoelEncarts from '../components/PartenaireNoelEncarts.astro';
 import { gscIntentForPath, gscIntentForSlug } from '../lib/gscIntentPages.mjs';
 import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
 import { isFrCulturaBannerSlug } from '../lib/culturaBannerPaths.mjs';
+import { isCatalogActive } from '../lib/catalogSite.mjs';
 
 type Props = CollectionEntry<'blog'>['data'] & {
 	/** Obligatoire pour les articles ; sur les pages type « À propos », laisser vide pour des suggestions générales */
@@ -97,6 +98,7 @@ const allPosts = await getCollection('blog');
 const supabaseUrl = import.meta.env.PUBLIC_SUPABASE_URL?.replace(/\/$/, '') ?? '';
 const supabaseKey = import.meta.env.PUBLIC_SUPABASE_ANON_KEY ?? '';
 const showArticleEngagement = Boolean(supabaseUrl && supabaseKey && articleSlug);
+const catalogSite = isCatalogActive(Astro.url.pathname);
 
 // URL de la page pour Pinterest
 const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
@@ -302,12 +304,14 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 					productIds={tutorialProducts}
 					guideUrl={tutorialGuide?.url}
 					guideTitle={tutorialGuide?.title}
+					catalog={catalogSite}
+					lang="fr"
 				/>
 			)}
 			<Fragment slot="readalso">
 				<EditorialReadAlso pathname={Astro.url.pathname} />
 			</Fragment>
-			{articleSlug && (
+			{articleSlug && !catalogSite && (
 				<Fragment slot="engage-row">
 					<ShareBarVisuel
 						url={withBase(`/${articleSlug}/`)}
@@ -318,6 +322,7 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 					<FollowBlock />
 				</Fragment>
 			)}
+			{!catalogSite && (
 			<Fragment slot="engage">
 <!-- page-rating-v1 -->
 <section id="pr-widget" class="pr-widget" aria-labelledby="pr-title">
@@ -339,6 +344,7 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 <!-- /page-rating-v1 -->
 <ArticleQuestionForm lang="fr" pageTitle={title} />
 			</Fragment>
+			)}
 		</ArticleTemplateShell>
 		<Footer suppressPagePathTracking={Boolean(articleSlug)} />
 		

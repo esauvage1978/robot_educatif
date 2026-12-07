@@ -1,0 +1,78 @@
+---
+import ReSectionTitle from './ReSectionTitle.astro';
+
+export interface RatingCriterion {
+	label: string;
+	score: number;
+}
+
+/** Scores fournis manuellement par la rédaction — pas de valeurs par défaut. */
+export interface EditorialScores {
+	productLabel: string;
+	chipLabel: string;
+	score: number;
+	verdict: string;
+	criteria: RatingCriterion[];
+}
+
+interface Props {
+	/** Si absent ou incomplet, rien n’est rendu (C2 réservé aux tests produit validés). */
+	scores?: EditorialScores;
+}
+
+const { scores } = Astro.props;
+
+const valid =
+	scores &&
+	Number.isFinite(scores.score) &&
+	typeof scores.verdict === 'string' &&
+	scores.verdict.trim() !== '' &&
+	typeof scores.productLabel === 'string' &&
+	scores.productLabel.trim() !== '' &&
+	Array.isArray(scores.criteria) &&
+	scores.criteria.length > 0 &&
+	scores.criteria.every((c) => c.label && Number.isFinite(c.score));
+
+if (!valid) {
+	return null;
+}
+
+const { productLabel, chipLabel, score, verdict, criteria } = scores;
+const stars = Math.round(score);
+const pct = (n: number) => Math.min(100, Math.max(0, (n / 5) * 100));
+---
+<section class="catalog-rate-block" aria-labelledby="catalog-rate-title">
+	<ReSectionTitle title="La note de la rédaction" icon="ti-star" variant="" />
+	<div class="rate-kind">
+		<span class="chip">{chipLabel}</span>
+		<b>{productLabel}</b>
+	</div>
+	<div class="rate">
+		<div class="rate-score">
+			<div class="rate-num">{score.toFixed(1).replace('.', ',')}<small>/5</small></div>
+			<div class="rate-stars" aria-hidden="true">
+				{[1, 2, 3, 4, 5].map((i) => (
+					<svg viewBox="0 0 24 24" style={i > stars ? 'opacity:.55' : undefined}>
+						<path fill="currentColor" d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01z" />
+					</svg>
+				))}
+			</div>
+			<div class="rate-verdict">{verdict}</div>
+			<p class="rate-note">Moyenne de {criteria.length} critères</p>
+		</div>
+		<div class="rate-bars">
+			{criteria.map((c) => (
+				<div class="rbar">
+					<span>{c.label}</span>
+					<em>
+						{c.score.toFixed(1).replace('.', ',')}
+						<small>/5</small>
+					</em>
+					<i>
+						<b style={`width:${pct(c.score)}%`} />
+					</i>
+				</div>
+			))}
+		</div>
+	</div>
+</section>

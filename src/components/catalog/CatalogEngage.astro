@@ -1,0 +1,53 @@
+---
+import CatalogFollowBlock from './CatalogFollowBlock.astro';
+import CatalogShareBar from './CatalogShareBar.astro';
+import ReSectionTitle from './ReSectionTitle.astro';
+import GuidePageRating from '../guide-template/GuidePageRating.astro';
+import PageRatingWidget from '../PageRatingWidget.astro';
+import CatalogArticleQuestion from './CatalogArticleQuestion.astro';
+
+interface Props {
+	lang: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	articlePath: string;
+	title: string;
+	description?: string;
+	shareTitle?: string;
+	shareDescription?: string;
+}
+
+const { lang, articlePath, title, description, shareTitle, shareDescription } = Astro.props;
+const isFr = lang === 'fr';
+
+const SHARE_TITLE: Record<string, string> = {
+	fr: 'Partager cet article',
+	en: 'Share this article',
+	de: 'Diesen Artikel teilen',
+	it: 'Condividi questo articolo',
+	es: 'Compartir este artículo',
+	nl: 'Deel dit artikel',
+};
+const shareHeading = SHARE_TITLE[lang] || SHARE_TITLE.fr;
+const ariaEngage: Record<string, string> = {
+	fr: 'Partager, noter et poser une question',
+	en: 'Share, rate and ask a question',
+	de: 'Teilen, bewerten und eine Frage stellen',
+	it: 'Condividi, valuta e fai una domanda',
+	es: 'Compartir, valorar y hacer una pregunta',
+	nl: 'Delen, beoordelen en een vraag stellen',
+};
+---
+
+<section class="gt-engage rx" aria-label={ariaEngage[lang] || ariaEngage.fr}>
+	<div class="rx-share">
+		<ReSectionTitle variant="p" icon="ti-chat" title={shareHeading} sparks={false} />
+		<CatalogShareBar
+			url={articlePath}
+			title={shareTitle ?? title}
+			description={shareDescription ?? description ?? ''}
+			lang={lang}
+		/>
+		<CatalogFollowBlock lang={lang} variant="rx" />
+	</div>
+	{isFr ? <GuidePageRating /> : <PageRatingWidget lang={lang} />}
+	<CatalogArticleQuestion lang={lang} pageTitle={title} />
+</section>

@@ -5,6 +5,7 @@
  */
 
 /* RRI-17 — Laboratoire des inventeurs (design system 2026-12) */
+@import './blocks.css';
 
 @font-face {
 	font-family: "Space Grotesk";

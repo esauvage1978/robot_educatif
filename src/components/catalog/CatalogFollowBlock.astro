@@ -1,0 +1,81 @@
+---
+type FollowLang = 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+interface Props {
+	lang?: FollowLang;
+	/** Pilote catalogue : `aside.rx-follow` dans le bloc engage. */
+	variant?: 'strip' | 'rx';
+}
+const { lang = 'fr', variant = 'strip' } = Astro.props;
+const COPY: Record<FollowLang, { title: string; text: string; aria: string }> = {
+	fr: {
+		title: 'Suivez Robot Éducatif',
+		text: "Rejoignez notre communauté pour découvrir nos derniers tutoriels, projets et guides d'achat robots éducatifs&nbsp;!",
+		aria: 'Suivez-nous sur',
+	},
+	en: {
+		title: 'Follow Robot Éducatif',
+		text: 'Join our community for our latest tutorials, projects and buying guides.',
+		aria: 'Follow us on',
+	},
+	de: {
+		title: 'Folgen Sie Robot Éducatif',
+		text: 'Werden Sie Teil unserer Community: neue Anleitungen, Projekte und Kaufberatungen.',
+		aria: 'Folgen Sie uns auf',
+	},
+	it: {
+		title: 'Segui Robot Éducatif',
+		text: 'Unisciti alla nostra community per i nuovi tutorial, progetti e guide all’acquisto.',
+		aria: 'Seguici su',
+	},
+	es: {
+		title: 'Sigue a Robot Éducatif',
+		text: 'Únete a nuestra comunidad para descubrir nuestros últimos tutoriales, proyectos y guías de compra.',
+		aria: 'Síguenos en',
+	},
+	nl: {
+		title: 'Volg Robot Éducatif',
+		text: 'Word lid van onze community voor nieuwe handleidingen, projecten en koopgidsen.',
+		aria: 'Volg ons op',
+	},
+};
+const C = COPY[lang] || COPY.fr;
+---
+<aside
+	class:list={[variant === 'rx' ? 'rx-follow' : 'catalog-follow-strip']}
+	aria-labelledby="catalog-follow-title"
+>
+	<h3 id="catalog-follow-title">{C.title}</h3>
+	<p set:html={C.text} />
+	<div class="share-bar" role="list">
+		<a
+			class="share-btn yt"
+			href="https://youtube.com/@roboteducatif6268"
+			target="_blank"
+			rel="noopener noreferrer"
+			aria-label={`${C.aria} YouTube`}
+		>
+			<svg aria-hidden="true"><use href="#i-yt" /></svg>
+			YouTube
+		</a>
+		<a
+			class="share-btn pi"
+			href="https://www.pinterest.fr/roboteducatif/"
+			target="_blank"
+			rel="noopener noreferrer"
+			aria-label={`${C.aria} Pinterest`}
+		>
+			<svg aria-hidden="true"><use href="#i-pi" /></svg>
+			Pinterest
+		</a>
+		<a
+			class="share-btn fb"
+			href="https://www.facebook.com/roboteducatif.info"
+			target="_blank"
+			rel="noopener noreferrer"
+			aria-label={`${C.aria} Facebook`}
+		>
+			<svg aria-hidden="true"><use href="#i-fb" /></svg>
+			Facebook
+		</a>
+	</div>
+</aside>

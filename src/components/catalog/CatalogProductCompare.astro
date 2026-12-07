@@ -1,0 +1,141 @@
+---
+import type { GuideProduct } from '../../data/guideTemplates/types';
+import { withBase } from '../../lib/siteUrl';
+import { resolveProductOffer } from '../../lib/resolveProductOffer.mjs';
+import { MARKET_CONFIG } from '../../lib/amazonMarket.mjs';
+
+interface Props {
+	products: GuideProduct[];
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	market?: 'fr' | 'us' | 'uk' | 'ca' | 'de' | 'it' | 'es' | 'nl';
+	intro?: string;
+}
+const { products, lang = 'fr', market = 'fr', intro } = Astro.props;
+const cfg = (MARKET_CONFIG as any)[market] || MARKET_CONFIG.fr;
+const amazonLabel = market === 'fr' ? 'Amazon.fr' : cfg.host.replace(/^www\./, '');
+
+const T: Record<string, { forWho: string; strengths: string; toKnow: string; seeOffer: string }> = {
+	fr: { forWho: 'Pour qui ?', strengths: 'Points forts', toKnow: 'À savoir', seeOffer: "Voir l'offre<br>sur Amazon" },
+	en: { forWho: 'Who is it for?', strengths: 'Strengths', toKnow: 'Good to know', seeOffer: 'See the offer<br>on Amazon' },
+	de: { forWho: 'Für wen?', strengths: 'Stärken', toKnow: 'Gut zu wissen', seeOffer: 'Angebot bei<br>Amazon' },
+	it: { forWho: 'Per chi?', strengths: 'Punti di forza', toKnow: 'Da sapere', seeOffer: "Vedi l'offerta<br>su Amazon" },
+	es: { forWho: '¿Para quién?', strengths: 'Puntos fuertes', toKnow: 'A tener en cuenta', seeOffer: 'Ver la oferta<br>en Amazon' },
+	nl: { forWho: 'Voor wie?', strengths: 'Sterke punten', toKnow: 'Goed om te weten', seeOffer: 'Bekijk het aanbod<br>op Amazon' },
+};
+const L = T[lang] || T.fr;
+
+function kickerHtml(kicker: string) {
+	const parts = kicker.split('·').map((s) => s.trim());
+	if (parts.length < 2) return kicker;
+	return `<b>${parts[0]}</b> · ${parts.slice(1).join(' · ')}`;
+}
+
+function guideListedPrice(strengths: string) {
+	const m = strengths.match(/Prix relevé\s*:\s*([\d,\.]+\s*€)\s+le\s+(\d+\s+\w+\s+\d{4})/i);
+	if (!m) return null;
+	return { amount: m[1].trim(), whenHtml: `prix indicatif<br>relevé le ${m[2].trim()}` };
+}
+
+function whenFoot(checkedOn: string) {
+	if (!checkedOn) return 'prix indicatif';
+	const m = checkedOn.match(/(Relevé|Checked|Stand|Rilevato|Consultado|Gecontroleerd)\s+le?\s*(.+)/i);
+	const date = m ? m[2].trim() : checkedOn.replace(/^[^:]+:\s*/, '');
+	return `prix indicatif<br>relevé le ${date}`;
+}
+
+const cards = products.map((product, index) => {
+	const o = resolveProductOffer({
+		pathname: Astro.url.pathname,
+		lang,
+		id: product.id,
+		productId: product.id,
+		name: product.name,
+		asin: product.asin,
+		image: product.image,
+		preferLocalImage: true,
+	});
+	const rel = o.sponsored ? 'sponsored nofollow noopener' : 'noopener';
+	const variant = index % 3 === 1 ? 'v' : index % 3 === 2 ? 'y' : '';
+	const listed = guideListedPrice(product.strengths);
+	return { product, o, rel, variant, listed };
+});
+---
+<section class="blk-compare">
+	{intro && <p class="blk-compare__intro">{intro}</p>}
+	<div class="rx rx-cq">
+		<div class="cmp rx-cmp5" role="list">
+	{cards.map(({ product, o, rel, variant, listed }) => (
+		<article class:list={['cmp-c', variant]} id={product.id} role="listitem">
+			<div class="brand" set:html={kickerHtml(product.kicker)} />
+			<div>
+				<span class="pname">{product.name}</span>
+			</div>
+			<div class="cmp-body">
+				<img
+					src={withBase(product.image)}
+					alt={product.imageAlt}
+					width={product.imageWidth}
+					height={product.imageHeight}
+					loading="lazy"
+					decoding="async"
+				/>
+				<div class="feat">
+					<div>
+						<h5>
+							<svg aria-hidden="true">
+								<use href="#i-kid" />
+							</svg>
+							<span>{L.forWho}</span>
+						</h5>
+						<p>{product.forWho}</p>
+					</div>
+					<div>
+						<h5>
+							<svg aria-hidden="true">
+								<use href="#i-star" />
+							</svg>
+							<span>{L.strengths}</span>
+						</h5>
+						<p>{product.strengths}</p>
+					</div>
+					<div>
+						<h5>
+							<svg aria-hidden="true">
+								<use href="#i-info" />
+							</svg>
+							<span>{L.toKnow}</span>
+						</h5>
+						<p>{product.toKnow}</p>
+					</div>
+				</div>
+			</div>
+			<div class="cmp-foot">
+				{(listed || (o.priceMode === 'amount' && o.priceValue)) ? (
+					<span class="price">
+						<svg aria-hidden="true">
+							<use href="#i-tag" />
+						</svg>
+						<span>
+							<b>{listed?.amount ?? o.priceValue}</b>
+							<small>sur {amazonLabel}</small>
+						</span>
+					</span>
+				) : null}
+				<span class="when" set:html={listed?.whenHtml ?? whenFoot(o.checkedOn)} />
+				{o.amazonHref && (
+					<a class="cta v sm" href={o.amazonHref} target="_blank" rel={rel} data-go="amazon">
+						<svg aria-hidden="true">
+							<use href="#i-cart" />
+						</svg>
+						<span set:html={L.seeOffer} />
+						<svg aria-hidden="true">
+							<use href="#i-cr" />
+						</svg>
+					</a>
+				)}
+			</div>
+		</article>
+	))}
+		</div>
+	</div>
+</section>

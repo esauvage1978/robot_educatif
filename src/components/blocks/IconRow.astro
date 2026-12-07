@@ -1,0 +1,106 @@
+---
+import GuideIcon from '../guide-template/GuideIcon.astro';
+import ReIcon from '../icons/ReIcon.astro';
+import { blocksUi } from '../../lib/blocksUi.mjs';
+import type { GuideIcon as GuideIconName } from '../../data/guideTemplates/types';
+import CatalogBlockTitle from '../catalog/CatalogBlockTitle.astro';
+import { catalogEmitBlockPill, catalogHideBlockInnerTitle } from '../../lib/catalogPill.mjs';
+
+export type IconRowVariant = 'protocols' | 'checkpoints' | 'trust';
+
+interface ProtocolItem {
+	label: string;
+}
+
+interface CheckpointItem {
+	icon?: GuideIconName;
+	title: string;
+	text: string;
+}
+
+interface TrustItem {
+	icon: string;
+	title: string;
+	text: string;
+}
+
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	variant: IconRowVariant;
+	title?: string;
+	intro?: string;
+	protocols?: string[];
+	checkpoints?: CheckpointItem[];
+	trust?: TrustItem[];
+}
+const { lang = 'fr', variant, title, intro, protocols = [], checkpoints = [], trust = [] } = Astro.props;
+const L = blocksUi(lang);
+
+const TILE: Record<string, { icon: string; bg: string; border: string }> = {
+	Zigbee: { icon: 'wifi', bg: '#e1faf5', border: '#48e5cb' },
+	Matter: { icon: 'chip', bg: '#eee9ff', border: '#c4b5ff' },
+	Thread: { icon: 'wifi', bg: '#fff6d6', border: '#ffd35a' },
+	'Z-Wave': { icon: 'wifi', bg: '#ffece6', border: '#ffb4a8' },
+	'Wi-Fi': { icon: 'wifi', bg: '#e8f2fc', border: '#7eb8e8' },
+	Bluetooth: { icon: 'wifi', bg: '#f0ecff', border: '#a78bfa' },
+	'433 MHz': { icon: 'spark', bg: '#fff0ee', border: '#ff7868' },
+	IR: { icon: 'bulb', bg: '#f4f7fa', border: '#b8c5d6' },
+};
+
+const heading =
+	title ??
+	(variant === 'protocols' ? L.protocols : variant === 'checkpoints' ? L.checkpoints : '');
+const hideInner = catalogHideBlockInnerTitle(Astro.url.pathname);
+const emitPill = catalogEmitBlockPill(Astro.url.pathname) && Boolean(heading);
+---
+
+{variant === 'trust' ? (
+	<ul class="blk-trust-bar" role="list">
+		{trust.map((t) => (
+			<li class="blk-trust-bar__item">
+				<span class="blk-trust-bar__icon" aria-hidden="true"><ReIcon name={t.icon} size={28} /></span>
+				<strong>{t.title}</strong>
+				<span>{t.text}</span>
+			</li>
+		))}
+	</ul>
+) : (
+	<>
+		{emitPill && heading && <CatalogBlockTitle title={heading} id="blk-icon-row-title" variant="v" icon="ti-target" />}
+	<section
+		class="re-art blk-icon-row"
+		aria-labelledby={heading && (!hideInner || emitPill) ? 'blk-icon-row-title' : undefined}
+	>
+		{heading && !hideInner && <h2 id="blk-icon-row-title" class="re-art__title">{heading}</h2>}
+		{intro && <p>{intro}</p>}
+		{variant === 'protocols' && (
+			<div class="re-protocols re-protocols--tiles" role="list">
+				{protocols.map((p) => {
+					const t = TILE[p] || { icon: 'spark', bg: '#f4f7fa', border: '#dfe6ed' };
+					return (
+						<div class="re-protocols__tile" role="listitem" style={`--proto-bg:${t.bg};--proto-border:${t.border}`}>
+							<span class="re-protocols__ico" aria-hidden="true"><ReIcon name={t.icon} size={26} /></span>
+							<span class="re-protocols__name">{p}</span>
+						</div>
+					);
+				})}
+			</div>
+		)}
+		{variant === 'checkpoints' && (
+			<div class="re-checkpoints blk-checkpoints">
+				{checkpoints.map((p) => (
+					<div class="re-checkpoint blk-checkpoint">
+						{p.icon && (
+							<span class="gt-point__icon blk-checkpoint__icon">
+								<GuideIcon name={p.icon} size={28} />
+							</span>
+						)}
+						<h3 class="blk-checkpoint__title">{p.title}</h3>
+						<p>{p.text}</p>
+					</div>
+				))}
+			</div>
+		)}
+	</section>
+	</>
+)}

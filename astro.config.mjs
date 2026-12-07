@@ -119,7 +119,7 @@ export default defineConfig({
 				
 				// Exclude internal pages, 404, and search
 				// Pages d'aperçu (noindex) : jamais dans le sitemap
-				if (path.startsWith('/apercu/')) {
+				if (path.startsWith('/apercu/') || path.startsWith('/styleguide/')) {
 					return false;
 				}
 

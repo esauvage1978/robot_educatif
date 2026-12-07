@@ -1,0 +1,34 @@
+---
+import { withBase } from '../../lib/siteUrl';
+import FormattedDate from '../FormattedDate.astro';
+
+interface Item {
+	href: string;
+	title: string;
+	kicker?: string;
+	date?: Date;
+	readingTime?: string;
+}
+interface Props {
+	title?: string;
+	items: Item[];
+}
+const { title, items } = Astro.props;
+---
+<section class="blk-hub-list re-art" aria-labelledby={title ? 'blk-hub-list-title' : undefined}>
+	{title && <h2 id="blk-hub-list-title" class="re-art__title">{title}</h2>}
+	<ul class="blk-hub-list__items">
+		{items.map((item) => (
+			<li>
+				<a href={withBase(item.href)}>
+					{item.kicker && <span class="blk-hub-list__kicker">{item.kicker}</span>}
+					<strong>{item.title}</strong>
+					<span class="blk-hub-list__meta">
+						{item.date && <FormattedDate date={item.date} />}
+						{item.readingTime && <span>{item.readingTime}</span>}
+					</span>
+				</a>
+			</li>
+		))}
+	</ul>
+</section>

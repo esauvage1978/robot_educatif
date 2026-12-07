@@ -100,9 +100,6 @@ A few leads if it does not work: a turn in the wrong direction (↺ instead of �
 
 Take your time to try. When you have finished, or if you are stuck, open the solution below.
 
-<details class="exercise-solution">
-<summary class="exercise-solution__summary">See a solution (after trying)</summary>
-
 ### The coordinates of the four corners
 
 The square is 200 steps on each side and the starting point is (−100, 100). Clockwise, the four corners are therefore:
@@ -116,6 +113,9 @@ The square is 200 steps on each side and the starting point is (−100, 100). Cl
 | Back | Top left | (−100, 100) |
 
 To go from one corner to the next, only one of the two coordinates changes, and it changes by 200: exactly the length of the side.
+
+<details class="exercise-solution">
+<summary class="exercise-solution__summary">See a solution (after trying)</summary>
 
 ### Solution with coordinates
 

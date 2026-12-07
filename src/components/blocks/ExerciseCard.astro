@@ -1,0 +1,19 @@
+---
+interface Props {
+	title: string;
+	prompt: string;
+	solution: string;
+	hint?: string;
+}
+const { title, prompt, solution, hint } = Astro.props;
+const id = `ex-${Math.random().toString(36).slice(2, 9)}`;
+---
+<section class="blk-exercise re-art" aria-labelledby={`${id}-title`}>
+	<h3 id={`${id}-title`} class="blk-exercise__title">{title}</h3>
+	<p class="blk-exercise__prompt">{prompt}</p>
+	{hint && <p class="blk-exercise__hint">Indice : {hint}</p>}
+	<details class="blk-exercise__solution">
+		<summary>Voir la solution</summary>
+		<div class="blk-exercise__body" set:html={solution} />
+	</details>
+</section>

@@ -1,6 +1,8 @@
 ---
 import ComparisonTable from './ComparisonTable.astro';
 import ProductBox from './ProductBox.astro';
+import CatalogProductOffer from './catalog/CatalogProductOffer.astro';
+import ReSectionTitle from './catalog/ReSectionTitle.astro';
 import { withBase } from '../lib/siteUrl';
 
 interface ProductRef {
@@ -26,48 +28,67 @@ interface Props {
 	noelHref?: string;
 	/** Masque les liens Cultura et partenaire des fiches (opt-in, false par défaut : rendu inchangé ailleurs). */
 	withoutPartnerShops?: boolean;
+	/** Cartes catalogue A11 / B2 (pilotes) — pas de ProductBox legacy. */
+	catalog?: boolean;
 }
 
-const { config, phase, noelHref = '', withoutPartnerShops = false } = Astro.props;
+const { config, phase, noelHref = '', withoutPartnerShops = false, catalog = false } = Astro.props;
 const shopOverride = withoutPartnerShops ? { culturaUrl: '', partnerUrl: '' } : {};
 const { locale, market, ui, pick, table, conclusion, skipInjectTable } = config;
 ---
 
 {phase === 'pick' && pick?.length > 0 && (
-	<section class="gsc-intent-pick" aria-label={ui.title}>
-		<h2 class="gsc-intent-heading">{ui.title}</h2>
-		<div class="gsc-intent-pick-grid">
-			{pick.map((item) => (
-				<ProductBox
-					id={item.id}
-					productId={item.id}
-					layout="stack"
-					badge={item.badge || ''}
-					lang={locale}
-					preferLocalImage={true}
-					{...shopOverride}
-				/>
-			))}
+	<section class:list={['gsc-intent-pick', catalog && 'gsc-intent-pick--catalog']} aria-label={ui.title}>
+		{catalog ? <h3 class="rx-h3">{ui.title}</h3> : <h2 class="gsc-intent-heading">{ui.title}</h2>}
+		<div class:list={['gsc-intent-pick-grid', catalog && 'cmp rx-picks']}>
+			{pick.map((item) =>
+				catalog ? (
+					<CatalogProductOffer productId={item.id} badge={item.badge || ''} lang={locale} market={market} variant="pick" />
+				) : (
+					<ProductBox
+						id={item.id}
+						productId={item.id}
+						layout="stack"
+						badge={item.badge || ''}
+						lang={locale}
+						preferLocalImage={true}
+						{...shopOverride}
+					/>
+				),
+			)}
 		</div>
 	</section>
 )}
 
 {phase === 'table' && !skipInjectTable && table?.length > 0 && (
-	<section class="gsc-intent-table" aria-label={ui.tableTitle}>
+	<section class:list={['gsc-intent-table', catalog && 'gsc-intent-table--catalog']} aria-label={ui.tableTitle}>
+		{catalog ? <h3 class="rx-h3">{ui.tableTitle}</h3> : null}
 		<ComparisonTable
 			market={market}
 			locale={locale}
-			title={ui.tableTitle}
+			title={catalog ? undefined : ui.tableTitle}
 			products={table}
 			withoutPartnerShops={withoutPartnerShops}
+			catalogTable={catalog}
 		/>
 	</section>
 )}
 
 {phase === 'conclusion' && conclusion?.id && (
-	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-		<h2 id="gsc-intent-conclusion-title">{ui.conclusionTitle}</h2>
-		<ProductBox id={conclusion.id} productId={conclusion.id} badge={conclusion.badge || ''} lang={locale} preferLocalImage={true} {...shopOverride} />
+	<section class:list={['gsc-intent-conclusion', catalog && 'gsc-intent-conclusion--catalog']} aria-labelledby="gsc-intent-conclusion-title">
+		{catalog ? (
+			<div class="rx">
+				<ReSectionTitle title={ui.conclusionTitle} icon="ti-target" variant="v" id="gsc-intent-conclusion-title" />
+				<div class="cmp rx-one">
+					<CatalogProductOffer productId={conclusion.id} badge={conclusion.badge || ''} lang={locale} variant="conclusion" />
+				</div>
+			</div>
+		) : (
+			<h2 id="gsc-intent-conclusion-title">{ui.conclusionTitle}</h2>
+		)}
+		{!catalog ? (
+			<ProductBox id={conclusion.id} productId={conclusion.id} badge={conclusion.badge || ''} lang={locale} preferLocalImage={true} {...shopOverride} />
+		) : null}
 		{noelHref && (
 			<p class="gsc-intent-noel">
 				<a href={withBase(noelHref)} class="article-cta">

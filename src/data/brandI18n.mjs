@@ -1,6 +1,6 @@
 /** Signature éditoriale et sous-ligne du logotype (8 langues). */
 export const BRAND_TAGLINE = {
-	fr: 'APPRENDRE · PROGRAMMER · INVENTER',
+	fr: 'Apprendre. Programmer. Inventer.',
 	en: 'LEARN · CODE · INVENT',
 	uk: 'LEARN · CODE · INVENT',
 	ca: 'LEARN · CODE · INVENT',

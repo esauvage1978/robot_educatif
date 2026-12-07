@@ -1,0 +1,26 @@
+---
+import { withBase } from '../../lib/siteUrl';
+import BrandLogo from './BrandLogo.astro';
+
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	html?: string;
+	/** Bandeau pleine largeur type maquette article */
+	fullBleed?: boolean;
+}
+const { lang = 'fr', html, fullBleed = true } = Astro.props;
+
+const bodies: Record<string, string> = {
+	fr: 'Les liens Amazon de cette page sont affiliés. Les prix et disponibilités peuvent changer : vérifiez la fiche marchand le jour de l’achat. Les commissions nous aident à maintenir le site, sans surcoût pour vous.',
+	en: 'Amazon links on this page are affiliate links. Prices and availability may change—check the retailer on the day you buy. Commissions support the site at no extra cost to you.',
+};
+const inner = html || bodies[lang] || bodies.fr;
+---
+<div class:list={['blk-aff-banner', fullBleed && 'blk-aff-banner--bleed']} data-pagefind-ignore="all">
+	<div class="blk-aff-banner__in">
+		<p set:html={inner} />
+		<span class="blk-aff-banner__site">
+			<BrandLogo variant="onDark" width={140} />
+		</span>
+	</div>
+</div>

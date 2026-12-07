@@ -1,0 +1,16 @@
+---
+interface Props {
+	lang?: string;
+	filename?: string;
+	code: string;
+}
+const { lang = 'text', filename, code } = Astro.props;
+const displayLang = lang === 'yaml' ? 'YAML' : lang === 'python' ? 'Python' : lang.toUpperCase();
+---
+<figure class="blk-code" data-lang={lang}>
+	<figcaption class="blk-code__cap">
+		{filename && <span class="blk-code__file">{filename}</span>}
+		<span class="blk-code__lang">{displayLang}</span>
+	</figcaption>
+	<pre class:list={['blk-code__pre', `language-${lang}`]}><code>{code}</code></pre>
+</figure>

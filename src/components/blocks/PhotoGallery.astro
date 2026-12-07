@@ -1,0 +1,45 @@
+---
+import { withBase } from '../../lib/siteUrl';
+import CatalogBlockTitle from '../catalog/CatalogBlockTitle.astro';
+import { catalogBlockAnchor, catalogEmitBlockPill, catalogHideBlockInnerTitle } from '../../lib/catalogPill.mjs';
+
+export interface GalleryItem {
+	src: string;
+	alt: string;
+	caption?: string;
+}
+interface Props {
+	title?: string;
+	items: GalleryItem[];
+	columns?: 2 | 3;
+}
+const { title, items, columns = 3 } = Astro.props;
+const hideInner = catalogHideBlockInnerTitle(Astro.url.pathname);
+const emitPill = catalogEmitBlockPill(Astro.url.pathname) && Boolean(title);
+---
+{emitPill && title && (
+	<CatalogBlockTitle
+		title={title}
+		id={(title === 'Le déballage' && catalogBlockAnchor('gallery')) || 'blk-gallery-title'}
+		variant="bx"
+		icon="ti-box"
+	/>
+)}
+<section class="blk-gallery re-art" aria-labelledby={title && (!hideInner || emitPill) ? 'blk-gallery-title' : undefined}>
+	{title && !hideInner && <h2 id="blk-gallery-title" class="re-art__title">{title}</h2>}
+	<ul class:list={['blk-gallery__grid', columns === 2 && 'blk-gallery__grid--2']}>
+		{items.map((item) => {
+			const src = item.src.startsWith('http') ? item.src : withBase(item.src);
+			return (
+				<li>
+					<figure class="blk-gallery__item">
+						<button type="button" class="zoom-btn" data-zoom data-zoom-group="unbox-gallery" data-caption={item.caption || item.alt}>
+							<img src={src} alt={item.alt} width="400" height="300" loading="lazy" decoding="async" />
+						</button>
+						{item.caption && <figcaption>{item.caption}</figcaption>}
+					</figure>
+				</li>
+			);
+		})}
+	</ul>
+</section>

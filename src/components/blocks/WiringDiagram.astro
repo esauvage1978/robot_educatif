@@ -1,0 +1,49 @@
+---
+import { withBase } from '../../lib/siteUrl';
+
+interface Pin {
+	gpio: string;
+	label: string;
+	role: string;
+}
+interface Props {
+	title?: string;
+	imageSrc?: string;
+	imageAlt?: string;
+	pins?: Pin[];
+	caption?: string;
+}
+const { title = 'Câblage / brochage', imageSrc, imageAlt, pins = [], caption } = Astro.props;
+const img = imageSrc ? (imageSrc.startsWith('http') ? imageSrc : withBase(imageSrc)) : null;
+---
+<section class="blk-wiring re-art" aria-labelledby="blk-wiring-title">
+	<h2 id="blk-wiring-title" class="re-art__title">{title}</h2>
+	<div class="blk-wiring__layout">
+		{img && (
+			<figure class="blk-wiring__fig">
+				<img src={img} alt={imageAlt || title} loading="lazy" width="640" height="400" decoding="async" />
+			</figure>
+		)}
+		{pins.length > 0 && (
+			<table class="blk-wiring__table">
+				<thead>
+					<tr>
+						<th>GPIO</th>
+						<th>Broche</th>
+						<th>Rôle</th>
+					</tr>
+				</thead>
+				<tbody>
+					{pins.map((p) => (
+						<tr>
+							<td><code>{p.gpio}</code></td>
+							<td>{p.label}</td>
+							<td>{p.role}</td>
+						</tr>
+					))}
+				</tbody>
+			</table>
+		)}
+	</div>
+	{caption && <p class="blk-wiring__cap">{caption}</p>}
+</section>

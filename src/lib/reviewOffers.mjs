@@ -87,7 +87,7 @@ const AMAZON = {
  * et la fiche UK affichaient 449 dans leur devise.
  */
 const MANUAL = {
-	fr: { 'homey-pro': { prix: 449, releve: '2026-11-07T10:45:00Z' } },
+	fr: { 'homey-pro': { prix: 410.28, releve: '2026-12-07T10:00:00Z' } },
 	de: { 'homey-pro': { prix: 418.31, releve: '2026-11-07T10:45:00Z' } },
 	it: { 'homey-pro': { prix: 449, releve: '2026-11-07T10:45:00Z' } },
 	es: { 'homey-pro': { prix: 449, releve: '2026-11-07T10:45:00Z' } },

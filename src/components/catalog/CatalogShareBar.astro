@@ -1,0 +1,58 @@
+---
+import { withBase } from '../../lib/siteUrl';
+
+interface Props {
+	url: string;
+	title: string;
+	description?: string;
+	lang?: string;
+	media?: string;
+}
+const { url, title, description = '', lang = 'fr', media = '' } = Astro.props;
+const base = (lang || 'fr').toLowerCase().slice(0, 2);
+const LABELS: Record<string, { share: string; fb: string; tw: string; li: string; pin: string; wa: string; em: string; copy: string }> = {
+	fr: { share: 'Partager', fb: 'Facebook', tw: 'X', li: 'LinkedIn', pin: 'Pinterest', wa: 'WhatsApp', em: 'E-mail', copy: 'Copier le lien' },
+	en: { share: 'Share', fb: 'Facebook', tw: 'X', li: 'LinkedIn', pin: 'Pinterest', wa: 'WhatsApp', em: 'Email', copy: 'Copy link' },
+	de: { share: 'Teilen', fb: 'Facebook', tw: 'X', li: 'LinkedIn', pin: 'Pinterest', wa: 'WhatsApp', em: 'E-Mail', copy: 'Link kopieren' },
+	it: { share: 'Condividi', fb: 'Facebook', tw: 'X', li: 'LinkedIn', pin: 'Pinterest', wa: 'WhatsApp', em: 'E-mail', copy: 'Copia il link' },
+	es: { share: 'Compartir', fb: 'Facebook', tw: 'X', li: 'LinkedIn', pin: 'Pinterest', wa: 'WhatsApp', em: 'Correo', copy: 'Copiar el enlace' },
+	nl: { share: 'Delen', fb: 'Facebook', tw: 'X', li: 'LinkedIn', pin: 'Pinterest', wa: 'WhatsApp', em: 'E-mail', copy: 'Link kopiëren' },
+};
+const L = LABELS[base] || LABELS.fr;
+const absUrl = url.startsWith('http') ? url : withBase(url);
+const u = encodeURIComponent(absUrl);
+const t = encodeURIComponent(title);
+const d = encodeURIComponent(description || title);
+const m = media ? `&media=${encodeURIComponent(media)}` : '';
+---
+<div class="share-bar catalog-share-bar" data-share={absUrl}>
+	<span class="k">{L.share}</span>
+	<a class="share-btn fb" href={`https://www.facebook.com/sharer/sharer.php?u=${u}`} target="_blank" rel="noopener noreferrer">
+		<svg aria-hidden="true"><use href="#i-fb" /></svg>
+		{L.fb}
+	</a>
+	<a class="share-btn pi" href={`https://pinterest.com/pin/create/button/?url=${u}&description=${d}${m}`} target="_blank" rel="noopener noreferrer">
+		<svg aria-hidden="true"><use href="#i-pi" /></svg>
+		{L.pin}
+	</a>
+	<a class="share-btn x" href={`https://twitter.com/intent/tweet?url=${u}&text=${t}`} target="_blank" rel="noopener noreferrer">
+		<svg aria-hidden="true"><use href="#i-x" /></svg>
+		{L.tw}
+	</a>
+	<a class="share-btn wa" href={`https://wa.me/?text=${t}%20${u}`} target="_blank" rel="noopener noreferrer">
+		<svg aria-hidden="true"><use href="#i-wa" /></svg>
+		{L.wa}
+	</a>
+	<a class="share-btn li" href={`https://www.linkedin.com/sharing/share-offsite/?url=${u}`} target="_blank" rel="noopener noreferrer">
+		<svg aria-hidden="true"><use href="#i-in" /></svg>
+		{L.li}
+	</a>
+	<a class="share-btn em" href={`mailto:?subject=${t}&body=${u}`}>
+		<svg aria-hidden="true"><use href="#i-mail" /></svg>
+		{L.em}
+	</a>
+	<button class="share-btn cp" type="button" data-copy-link={absUrl}>
+		<svg aria-hidden="true"><use href="#i-link" /></svg>
+		{L.copy}
+	</button>
+</div>

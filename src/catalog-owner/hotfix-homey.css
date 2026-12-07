@@ -1,0 +1,80 @@
+id="hotfix-homey">/* ===== hotfix-homey : ajustements propres à la page Homey Pro (partie 1) ===== */
+.catalog-pilot .gt-body__main > .rx-a20,.catalog-pilot .gt-body__main > .gt-prose.rx-prose{margin-top:22px}
+.catalog-pilot .gt-body__main > section{margin-top:0}
+.catalog-pilot .gt-body__main > section > .rx > .irow-intro{margin-top:2.6rem}
+.catalog-pilot .gt-body__main > section > .rx > .ps > .st,.catalog-pilot .gt-body__main > section > .rx > .boxes .st,.catalog-pilot .gt-body__main > section > .rx > .prod-card > .st{margin-top:0}
+.catalog-pilot .gt-body__main > #cat-produit,.catalog-pilot .gt-body__main > #cat-boite,.catalog-pilot .gt-body__main > section[id^="wi-fi"]{margin-top:22px}
+.catalog-pilot .rx-started{margin:0 0 12px;font:600 1rem "Nunito",system-ui,sans-serif;color:#5b6b82}
+/* A9 poster */
+.catalog-pilot .rx-a9{margin:0 0 24px}
+.catalog-pilot .rx-a9 .ph2 h1{margin:0!important;padding:0!important;border:0!important;background:none!important;max-width:none!important}
+.catalog-pilot .rx-a9 .ph2 h1::before,.catalog-pilot .rx-a9 .ph2 h1::after{display:none!important}
+.catalog-pilot .rx-a9 .ph2 h1,.catalog-pilot .rx-a9 .ph2 h1 .u{font-family:'Montserrat','Poppins','Nunito',sans-serif!important;font-weight:900!important;color:#fff!important}
+.catalog-pilot .rx-a9 .ph2 .by a{color:inherit;text-decoration:none;font-weight:inherit}
+.catalog-pilot .rx-a9 .ph2 .sub,.catalog-pilot .rx-a9 .ph2 .by{max-width:none!important}
+@media (max-width:700px){
+ .catalog-pilot .rx-a9 .ph2{aspect-ratio:auto;padding:20px 16px 18px;box-sizing:border-box}
+ .catalog-pilot .rx-a9 .ph2-in{position:relative;inset:auto}
+ .catalog-pilot .rx-a9 .ph2-in>*{position:relative;left:auto!important;top:auto!important;width:auto!important}
+ .catalog-pilot .rx-a9 .ph2 h1{font-size:clamp(1.45rem,6.6vw,1.9rem)!important;line-height:1.14!important;transform:none;text-align:left;padding-right:64px!important;letter-spacing:0}
+ .catalog-pilot .rx-a9 .ph2 .sub{height:auto;white-space:normal;justify-content:flex-start;text-align:left;font-size:.9rem;line-height:1.3;padding:8px 14px;border-radius:16px;margin-top:12px!important}
+ .catalog-pilot .rx-a9 .ph2 .by{text-align:left;font-size:.85rem;margin-top:10px!important}
+ .catalog-pilot .rx-a9 .ph2 .by i{margin:0 6px}
+ .catalog-pilot .rx-a9 .ph2-rays{display:none}
+ .catalog-pilot .rx-a9 .ph2-house{position:absolute!important;right:0;top:0!important;left:auto!important;width:56px!important;height:58px}
+}
+/* A10 : deux paragraphes */
+.rx .rx-ans .ans-t p + p{margin-top:.6em}
+/* A11 */
+.rx .rx-prod .pi{min-height:230px}
+.rx .rx-prod .pi img{width:100%!important;max-width:300px!important;height:auto!important;max-height:230px!important;object-fit:contain}
+.rx .rx-prod .rx-cta{margin-top:14px;display:flex;width:fit-content}
+/* A13 */
+.rx .rx-buyimg{display:block}
+.rx .rx-buyfoot{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:4px}
+.rx .rx-buyfoot .rx-cta{margin-top:10px}
+.rx .rx-off{display:inline-flex;align-items:center;gap:6px;font:800 .9rem var(--f-body);color:#087c73;margin-top:10px}
+.rx .rx-off svg{width:18px;height:18px;flex:none}
+/* A15 */
+.rx .steps{grid-template-columns:repeat(4,minmax(0,1fr))}
+.rx .step img{height:130px!important;width:100%!important;max-width:none!important;object-fit:cover;border-radius:12px!important;margin:0 0 10px!important;box-shadow:none!important}
+.rx .step .checks li > span,.rx .ps .checks li > span{display:block;min-width:0}
+.rx .step .checks{margin:0;padding:0}
+@media (max-width:1100px){.rx .steps{grid-template-columns:repeat(2,minmax(0,1fr))}.rx .step:not(:last-child)::after{display:none}}
+@media (max-width:560px){.rx .steps{grid-template-columns:1fr}}
+/* A16 */
+.rx .ps .rx-ps-intro,.rx .ps .rx-ps-k{margin:0 0 10px;font-size:.98rem;line-height:1.5;color:var(--text)}
+.rx .ps .rx-ps-k{font-weight:800;color:var(--ink)}
+.rx .ps .rx-ps-cap{margin:10px 0 0}
+.rx .ps-shot img{max-width:none!important;border-radius:0!important}
+/* prose : figures et captures */
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rx-prose figure{margin:1.2rem 0!important;max-width:760px!important}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rx-prose figure img{display:block;width:100%!important;height:auto!important;max-height:440px;object-fit:contain;border-radius:16px!important;background:#f3f6fa}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rx-prose figcaption{font-size:.88rem!important;color:#5b6b82!important;opacity:1!important;text-align:center;margin-top:.45rem!important}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rx-prose .rx-shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:760px;margin:1.2rem 0}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rx-prose .rx-shots figure{margin:0!important}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rx-prose .rx-shots figure img{aspect-ratio:3/4;max-height:none;object-fit:cover;object-position:top}
+@media (max-width:560px){.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rx-prose .rx-shots{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rx-prose .rx-shots figcaption{font-size:.72rem!important;line-height:1.25}}
+/* A18 / A19 */
+.catalog-pilot .gt-body__main #cat-retenir .keep div{font-family:var(--f-head)}
+.rx .next h4{margin:4px 0 4px!important;font:800 1.2rem/1.2 var(--f-head)!important;color:var(--ink)}
+.rx .next p{margin:0!important;font-size:.92rem;color:var(--text)}
+
+.rx .next img{max-width:none!important;border-radius:0!important}
+/* C5 : 5 cartes (2 + 3) */
+.rx.rx-ra5 .ac-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+.rx.rx-ra5 .ac{grid-column:span 2}
+.rx.rx-ra5 .ac:nth-child(-n+2){grid-column:span 3}
+@media (max-width:700px){.rx.rx-ra5 .ac-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.rx.rx-ra5 .ac,.rx.rx-ra5 .ac:nth-child(-n+2){grid-column:span 1}.rx.rx-ra5 .ac:first-child{grid-column:1/-1}.rx.rx-ra5 .ac:not(:first-child) h3{font-size:.95rem}.rx.rx-ra5 .ac:not(:first-child) .ac-body{padding:10px 12px 12px}}
+/* titres de section : même taille de base que la page 4 ans (stfit égalise ensuite) */
+.catalog-pilot .rx .boxes .st,.catalog-pilot .rx .prod-card .st{font-size:clamp(1.85rem,3.4vw,2.45rem)}
+@media (max-width:560px){.catalog-pilot .rx .boxes .st,.catalog-pilot .rx .prod-card .st{font-size:clamp(1.45rem,8vw,1.85rem)}}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rx-prose figure > .zoom-btn,.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rx-prose figure > img{margin-inline:auto!important}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rx-prose figure > .zoom-btn{display:block!important;width:fit-content!important;max-width:100%}
+/* B11 : pastille loupe visible comme au catalogue */
+.rx .rx-gal .zoom-hint{display:grid!important}
+/* C5 : vignettes au format 1200x630, image entière */
+.rx.rx-ra5 .ac-cover{aspect-ratio:1200/630}
+/* A17 */
+.rx .faq-split .ans-row > span:last-child{display:block;min-width:0}
+.rx .faq-split .ans-row a{color:#087c73;font-weight:700}

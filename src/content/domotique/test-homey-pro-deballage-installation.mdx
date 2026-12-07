@@ -22,7 +22,9 @@ import ArticleMascotTip from '../../components/article/ArticleMascotTip.astro';
 import FaqExpress from '../../components/article/FaqExpress.astro';
 import KeyTakeaways from '../../components/article/KeyTakeaways.astro';
 import NextPartTeaser from '../../components/article/NextPartTeaser.astro';
-import Mascot from '../../components/Mascot.astro';
+import PhotoGallery from '../../components/article/PhotoGallery.astro';
+import SafetyCallout from '../../components/article/SafetyCallout.astro';
+import CatalogMdHeading from '../../components/catalog/CatalogMdHeading.astro';
 
 export const Photo = ({src, alt, caption, portrait}) => (
   <figure style={{margin: '1.5rem auto', maxWidth: portrait ? '420px' : '760px'}}>
@@ -31,7 +33,7 @@ export const Photo = ({src, alt, caption, portrait}) => (
   </figure>
 );
 
-*Test commencé le 3 novembre 2026.*
+<p class="catalog-test-meta">Test commencé le 3 novembre 2026.</p>
 
 <QuickAnswer
   lang="fr"
@@ -76,28 +78,20 @@ export const Photo = ({src, alt, caption, portrait}) => (
 
 </div>
 
-<div class="re-review-alert" role="note">
-  <Mascot variant="alerte" size="tip" alt="" />
-  <div class="re-art-alert__text">
-    <p><strong>L'adaptateur Ethernet n'est pas dans ce carton.</strong> Le grand modèle n'a pas de prise RJ45 : pour une liaison filaire, il faut le Homey Pro Ethernet Adapter, vendu à part. Le Wi-Fi suffit pour démarrer.</p>
-  </div>
-</div>
+<SafetyCallout body="<strong>L'adaptateur Ethernet n'est pas dans ce carton.</strong> Le grand modèle n'a pas de prise RJ45 : pour une liaison filaire, il faut le Homey Pro Ethernet Adapter, vendu à part. Le Wi-Fi suffit pour démarrer." />
 
 <p>Le boîtier est un disque noir, assez lourd, avec le logo Homey sur le dessus et l'anneau LED en façade. Sur la photo ci-dessous, il est déjà relié à l'adaptateur Ethernet, à côté de l'alimentation et de la notice. Cet adaptateur, je l'ai commandé en plus : référence <strong>HOMEY-ETH-01</strong>, un boîtier USB-C vers prise RJ45. Le 7 novembre 2026, le neuf était à <strong>29,00 €</strong> sur la <a href="https://homey.app/fr-fr/homey-pro-ethernet-adapter/">boutique française d'Athom</a> et sur Amazon.fr, vendu par Homey Official Store. Athom précise sur la fiche du Homey Pro que les adaptateurs USB-C Ethernet d'autres marques ne sont pas officiellement pris en charge.</p>
 
-## Le déballage
-
-<div class="re-unbox-gallery">
-
-<Photo portrait src="/images/domotique/homey/homey-pro-boite.webp" alt="Boîte noire du Homey Pro avec le nom du produit et une photo du boîtier rond" caption="La boîte du Homey Pro, sobre et carrée." />
-
-<Photo portrait src="/images/domotique/homey/homey-pro-guide-demarrage.webp" alt="Guide de démarrage Homey Pro avec la mention Welcome home et Quick Start Guide" caption="Le guide de démarrage, en haut de la boîte." />
-
-<Photo portrait src="/images/domotique/homey/homey-pro-appareil-dans-boite.webp" alt="Homey Pro noir brillant posé dans son emplacement en mousse dans la boîte" caption="Le boîtier dans son emplacement." />
-
-<Photo portrait src="/images/domotique/homey/homey-pro-alimentation-boite.webp" alt="Compartiment du carton avec le chargeur secteur et le câble d'alimentation enroulé" caption="Alimentation et câble, sous le boîtier." />
-
-</div>
+<PhotoGallery
+  title="Le déballage"
+  columns={2}
+  items={[
+    { src: '/images/domotique/homey/homey-pro-boite.webp', alt: 'Boîte noire du Homey Pro avec le nom du produit et une photo du boîtier rond', caption: 'La boîte du Homey Pro, sobre et carrée.' },
+    { src: '/images/domotique/homey/homey-pro-guide-demarrage.webp', alt: 'Guide de démarrage Homey Pro avec la mention Welcome home et Quick Start Guide', caption: 'Le guide de démarrage, en haut de la boîte.' },
+    { src: '/images/domotique/homey/homey-pro-appareil-dans-boite.webp', alt: 'Homey Pro noir brillant posé dans son emplacement en mousse dans la boîte', caption: 'Le boîtier dans son emplacement.' },
+    { src: '/images/domotique/homey/homey-pro-alimentation-boite.webp', alt: 'Compartiment du carton avec le chargeur secteur et le câble d\'alimentation enroulé', caption: 'Alimentation et câble, sous le boîtier.' },
+  ]}
+/>
 
 <Photo src="/images/domotique/homey/homey-pro-contenu-adaptateur-ethernet.webp" alt="Homey Pro branché sur l'adaptateur Ethernet, à côté de la boîte, du guide et de l'alimentation" caption="Boîtier relié à l'adaptateur Ethernet, avec l'alimentation et la notice." />
 
@@ -137,13 +131,13 @@ export const Photo = ({src, alt, caption, portrait}) => (
   ]}
 />
 
-## Brancher le boîtier
+<CatalogMdHeading title="Brancher le boîtier" id="brancher-le-boîtier" />
 
 <Photo src="/images/domotique/homey/homey-pro-installation-switch-netgear.webp" alt="Homey Pro posé à côté d'un switch Netgear GS108 avec câbles Ethernet et alimentation branchés" caption="Chez moi, le Homey Pro est à côté du switch Netgear GS108." />
 
 Au début, j'ai eu l'impression que la prise **RJ45** (réseau filaire) n'était **pas reconnue** : l'appli insistait pour le Wi-Fi. Je n'ai pas pu confirmer si c'était un mauvais contact ou un bug d'affichage. J'ai fini par passer par le Wi-Fi de la Freebox, avec les soucis décrits juste en dessous.
 
-## Wi-Fi refusé, puis connexion OK
+<CatalogMdHeading title="Wi-Fi refusé, puis connexion OK" id="wi-fi-refusé-puis-connexion-ok" />
 
 <TroubleshootBox lang="fr">
   <Fragment slot="problem">
@@ -168,7 +162,7 @@ Au début, j'ai eu l'impression que la prise **RJ45** (réseau filaire) n'était
   <p><strong>Astuce Freebox</strong> — Si votre Homey refuse le mot de passe Wi-Fi de la Freebox avec ce message, essayez un redémarrage de la box puis le mode <strong>WPA2/WPA3</strong> dans les réglages. C'est ce qui m'a servi ; votre box peut se comporter autrement.</p>
 </ArticleMascotTip>
 
-## Configurer la maison dans l'appli
+<CatalogMdHeading title="Configurer la maison dans l'appli" id="configurer-la-maison-dans-lappli" />
 
 Comme lors du test du Homey Pro mini publié sur ce site, l'appli guide la **structure de la maison** dès le départ. Chez moi, la maison est sur **deux niveaux** : rez-de-chaussée et étage.
 
@@ -195,7 +189,7 @@ Fiche fabricant (prix du jour chez Athom) : [Homey Pro sur homey.app](https://ho
   ]}
 />
 
-## FAQ
+<CatalogMdHeading title="FAQ" id="faq" variant="fq" icon="ti-faq" />
 
 **Pourquoi le Homey Pro refuse-t-il le mot de passe Wi-Fi de ma Freebox ?**
 Chez moi, le message « Est-ce vraiment le bon mot de passe ? » est apparu alors que le mot de passe était correct. Un redémarrage de la box et le mode WPA2/WPA3 ont réglé le problème (voir l'encadré plus haut).

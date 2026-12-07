@@ -1,25 +1,4 @@
 ---
-import { articleUi } from '../../data/articleRefonteI18n.mjs';
-
-interface Item {
-	question: string;
-	answer: string;
-}
-interface Props {
-	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
-	title?: string;
-	items: Item[];
-}
-const { lang = 'fr', title, items } = Astro.props;
-const L = articleUi(lang);
+import FaqExpressBlock from '../blocks/FaqExpress.astro';
 ---
-<section class="re-art" aria-labelledby="re-faq-express-title">
-	<h2 id="re-faq-express-title" class="re-art__title">{title ?? L.faqExpress}</h2>
-	<ul class="re-faq-express">
-		{items.map((item) => (
-			<li>
-				<strong>{item.question}</strong> — <span set:html={item.answer} />
-			</li>
-		))}
-	</ul>
-</section>
+<FaqExpressBlock {...Astro.props} />

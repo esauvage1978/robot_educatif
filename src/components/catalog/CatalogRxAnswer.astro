@@ -1,0 +1,35 @@
+---
+import ReSectionTitle from './ReSectionTitle.astro';
+import { withBase } from '../../lib/siteUrl';
+
+interface Props {
+	title: string;
+	imageSrc: string;
+	imageAlt: string;
+	imageWidth?: number;
+	imageHeight?: number;
+}
+
+const { title, imageSrc, imageAlt, imageWidth = 600, imageHeight = 450 } = Astro.props;
+const img = imageSrc.startsWith('http') ? imageSrc : withBase(imageSrc);
+---
+
+<div class="rx">
+	<div class="ans rx-ans">
+		<div class="ans-t">
+			<ReSectionTitle variant="y" icon="ti-watch" title={title} id="blk-answer-title" />
+			<slot />
+		</div>
+		<div class="ans-i">
+			<img
+				src={img}
+				alt={imageAlt}
+				width={imageWidth}
+				height={imageHeight}
+				loading="eager"
+				decoding="async"
+				fetchpriority="high"
+			/>
+		</div>
+	</div>
+</div>

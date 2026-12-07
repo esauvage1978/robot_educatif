@@ -1,0 +1,15 @@
+---
+import { ownerHtmlPart } from '../../lib/catalogOwnerHtml.mjs';
+
+interface Props {
+	bundle: 'full6' | 'homey7';
+	part: 'main' | 'engage' | 'poster' | 'breadcrumb' | 'footer';
+	tag?: keyof HTMLElementTagNameMap;
+	class?: string;
+}
+
+const { bundle, part, tag: Tag = 'div', class: className } = Astro.props;
+const html = ownerHtmlPart(bundle, part, Astro.url.pathname);
+---
+
+{html ? <Tag class={className} set:html={html} /> : null}

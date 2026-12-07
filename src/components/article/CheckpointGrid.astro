@@ -1,10 +1,7 @@
 ---
-import GuideIcon from '../guide-template/GuideIcon.astro';
-import { articleUi } from '../../data/articleRefonteI18n.mjs';
-import type { GuideIcon as IconName } from '../../data/guideTemplates/types';
-
+import IconRow from '../blocks/IconRow.astro';
 interface Point {
-	icon?: IconName;
+	icon?: import('../../data/guideTemplates/types').GuideIcon;
 	title: string;
 	text: string;
 }
@@ -14,23 +11,6 @@ interface Props {
 	intro?: string;
 	points: Point[];
 }
-const { lang = 'fr', title, intro, points } = Astro.props;
-const L = articleUi(lang);
+const { points, title, intro, lang } = Astro.props;
 ---
-<section class="re-art" aria-labelledby="re-checkpoints-title">
-	<h2 id="re-checkpoints-title" class="re-art__title">{title ?? L.checkpoints}</h2>
-	{intro && <p>{intro}</p>}
-	<div class="re-checkpoints">
-		{points.map((p) => (
-			<div class="re-checkpoint">
-				{p.icon && (
-					<span class="gt-point__icon">
-						<GuideIcon name={p.icon} size={24} />
-					</span>
-				)}
-				<h3 class="re-art__title" style="font-size:1.05rem">{p.title}</h3>
-				<p>{p.text}</p>
-			</div>
-		))}
-	</div>
-</section>
+<IconRow variant="checkpoints" checkpoints={points} title={title} intro={intro} lang={lang} />

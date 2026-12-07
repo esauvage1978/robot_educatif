@@ -1,0 +1,29 @@
+---
+import { withBase } from '../../lib/siteUrl';
+
+interface Episode {
+	href: string;
+	title: string;
+	duration?: string;
+	current?: boolean;
+}
+interface Props {
+	seriesTitle: string;
+	episodes: Episode[];
+}
+const { seriesTitle, episodes } = Astro.props;
+---
+<nav class="blk-series-nav" aria-label={seriesTitle}>
+	<p class="blk-series-nav__kicker">Série / cours</p>
+	<p class="blk-series-nav__title">{seriesTitle}</p>
+	<ol>
+		{episodes.map((ep) => (
+			<li class:list={[ep.current && 'is-current']}>
+				<a href={withBase(ep.href)} aria-current={ep.current ? 'page' : undefined}>
+					{ep.title}
+					{ep.duration && <span class="blk-series-nav__dur">{ep.duration}</span>}
+				</a>
+			</li>
+		))}
+	</ol>
+</nav>

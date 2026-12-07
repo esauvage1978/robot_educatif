@@ -1,13 +1,16 @@
 ---
-import { Image } from 'astro:assets';
 import CookieConsentBanner from './CookieConsentBanner.astro';
+import BrandLogo from './blocks/BrandLogo.astro';
 import GoogleAnalytics from './GoogleAnalytics.astro';
 import AffiliateClickTracker from './AffiliateClickTracker.astro';
 import ManusoOutboundClickTracker from './ManusoOutboundClickTracker.astro';
 import ManusoAmazonChoice from './ManusoAmazonChoice.astro';
 import PagePathViewTracker from './PagePathViewTracker.astro';
 import { withBase } from '../lib/siteUrl';
-import logoA from '../assets/logo-a.svg';
+import { isCatalogActive } from '../lib/catalogSite.mjs';
+import { ownerBundleForSlug, slugFromPathname } from '../lib/catalogOwnerPilot.mjs';
+import CatalogOwnerHtml from './catalog/CatalogOwnerHtml.astro';
+import FooterColTitle from './FooterColTitle.astro';
 
 interface Props {
 	/** Pages article : true pour ne pas doubler les vues (déjà comptées par ArticleEngagement). */
@@ -72,6 +75,8 @@ const partnershipHref = isNl
 				: isAnglo
 					? withBase('/en/partnership/')
 					: withBase('/partenariat/');
+const catalogFooter = isCatalogActive(_p);
+const ownerFooterBundle = ownerBundleForSlug(slugFromPathname(_p));
 const bfHref = isNl
 	? '/en/black-friday/'
 	: isDe
@@ -89,19 +94,26 @@ const bfHref = isNl
 						: '/black-friday/';
 ---
 
-<footer data-pagefind-ignore="all">
-	<div class="footer-inner">
-		<div class="footer-brand">
-			<Image
-				src={logoA}
-				alt="ROBOT éducatif"
-				width={230}
-				height={45}
-				loading="lazy"
-				decoding="async"
-			/>
-			<p class="footer-tagline">{isNl ? "Kiezen en leren met de juiste educatieve robots" : isIt ? "Scegliere e imparare con i robot educativi giusti" : isEs ? "Elegir y aprender con los robots educativos adecuados" : isDe ? "Mit den richtigen Lernrobotern auswählen und lernen" : isAnglo ? "Choosing and learning with the right educational robots" : "Choisir et apprendre avec les bons robots éducatifs"}</p>
-			<div class="social-links">
+{ownerFooterBundle ? (
+	<CatalogOwnerHtml bundle={ownerFooterBundle} part="footer" />
+) : (
+<footer class:list={[catalogFooter && 'rx rx-footer']} data-pagefind-ignore="all">
+	<div class:list={['footer-inner', catalogFooter && 'ft']}>
+		<div class:list={['ft-grid', !catalogFooter && 'ft-grid--pass']}>
+		<div class:list={['footer-brand', catalogFooter && 'ft-brand']}>
+			<a class:list={[catalogFooter && 'logo']} href={withBase('/')} aria-label="ROBOT éducatif">
+				<BrandLogo variant="onDark" width={230} />
+			</a>
+			<p class:list={[catalogFooter ? 'about' : 'footer-tagline']}>{isNl ? "Kiezen en leren met de juiste educatieve robots" : isIt ? "Scegliere e imparare con i robot educativi giusti" : isEs ? "Elegir y aprender con los robots educativos adecuados" : isDe ? "Mit den richtigen Lernrobotern auswählen und lernen" : isAnglo ? "Choosing and learning with the right educational robots" : "Choisir et apprendre avec les bons robots éducatifs"}</p>
+			<div class:list={[catalogFooter ? 'ft-langs' : 'social-links']} aria-label="Réseaux sociaux">
+				{catalogFooter ? (
+					<>
+						<a href="https://youtube.com/@roboteducatif6268" target="_blank" rel="noopener noreferrer">YouTube</a>
+						<a href="https://www.pinterest.fr/roboteducatif/" target="_blank" rel="noopener noreferrer">Pinterest</a>
+						<a href="https://www.facebook.com/roboteducatif.info" target="_blank" rel="noopener noreferrer">Facebook</a>
+					</>
+				) : null}
+				{!catalogFooter && (
 				<a href="https://youtube.com/@roboteducatif6268" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
 					<svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24" aria-hidden="true">
 						<path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
@@ -117,13 +129,14 @@ const bfHref = isNl
 						<path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
 					</svg>
 				</a>
+				)}
 			</div>
 		</div>
 		
-		<div class="footer-columns">
+		<div class:list={['footer-columns', catalogFooter && 'ft-cols']}>
 {isNl ? (<>
 			<div class="footer-col">
-				<h3>Koopgidsen</h3>
+				<FooterColTitle catalog={catalogFooter}>Koopgidsen</FooterColTitle>
 				<ul>
 					<li><a href={withBase(bfHref)}>Black Friday 2026</a></li>
 					<li><a href={withBase('/nl/lego-education-merk/')}>LEGO Education merkgids</a></li>
@@ -132,7 +145,7 @@ const bfHref = isNl
 				</ul>
 			</div>
 			<div class="footer-col">
-				<h3>Prijs &amp; partners</h3>
+				<FooterColTitle catalog={catalogFooter}>Prijs &amp; partners</FooterColTitle>
 				<ul>
 					<li><a href={withBase('/nl/prijsdalingen/')}>Prijsdalingen</a></li>
 					<li data-nav="partenaires"><a href={partenairesHref}>{partenairesLabel}</a></li>
@@ -142,7 +155,7 @@ const bfHref = isNl
 				</ul>
 			</div>
 			<div class="footer-col">
-				<h3>Informatie</h3>
+				<FooterColTitle catalog={catalogFooter}>Informatie</FooterColTitle>
 				<ul>
 					<li><a href={withBase('/contact/')} hreflang="fr">Contact (FR)</a></li>
 					<li><a href={partnershipHref}>Partnership</a></li>
@@ -154,7 +167,7 @@ const bfHref = isNl
 			</div>
 </>) : isIt ? (<>
 			<div class="footer-col">
-				<h3>Guide all'acquisto</h3>
+				<FooterColTitle catalog={catalogFooter}>Guide all'acquisto</FooterColTitle>
 				<ul>
 					<li><a href={withBase(bfHref)}>Black Friday 2026</a></li>
 					<li><a href={withBase('/it/miglior-robot-programmabile-per-bambini/')}>Robot programmabili per età</a></li>
@@ -163,7 +176,7 @@ const bfHref = isNl
 				</ul>
 			</div>
 			<div class="footer-col">
-				<h3>Confronti</h3>
+				<FooterColTitle catalog={catalogFooter}>Confronti</FooterColTitle>
 				<ul>
 					<li><a href={withBase('/it/raspberry-pi-3-vs-4-vs-5/')}>Raspberry Pi 3 vs 4 vs 5</a></li>
 					<li><a href={withBase('/it/domotica/')}>Guide alla domotica</a></li>
@@ -172,7 +185,7 @@ const bfHref = isNl
 				</ul>
 			</div>
 			<div class="footer-col">
-				<h3>Informazioni</h3>
+				<FooterColTitle catalog={catalogFooter}>Informazioni</FooterColTitle>
 				<ul>
 					<li data-nav="produit-en-test"><a href={partnershipHref}>Proporre un prodotto da testare</a></li>
 					<li><a href={advertiseHref}>{advertiseLabel}</a></li>
@@ -184,7 +197,7 @@ const bfHref = isNl
 			</div>
 </>) : isEs ? (<>
 			<div class="footer-col">
-				<h3>Guías de compra</h3>
+				<FooterColTitle catalog={catalogFooter}>Guías de compra</FooterColTitle>
 				<ul>
 					<li><a href={withBase(bfHref)}>Black Friday 2026</a></li>
 					<li class="footer-guide-label">Por edad</li>
@@ -207,7 +220,7 @@ const bfHref = isNl
 				</ul>
 			</div>
 			<div class="footer-col">
-				<h3>Comparativas</h3>
+				<FooterColTitle catalog={catalogFooter}>Comparativas</FooterColTitle>
 				<ul>
 					<li><a href={withBase('/es/raspberry-pi-3-vs-4-vs-5/')}>Raspberry Pi 3 vs 4 vs 5</a></li>
 					<li><a href={withBase('/es/domotica/')}>Guías de domótica</a></li>
@@ -216,7 +229,7 @@ const bfHref = isNl
 				</ul>
 			</div>
 			<div class="footer-col">
-				<h3>Información</h3>
+				<FooterColTitle catalog={catalogFooter}>Información</FooterColTitle>
 				<ul>
 					<li data-nav="produit-en-test"><a href={partnershipHref}>Proponer un producto para probarlo</a></li>
 					<li><a href={advertiseHref}>{advertiseLabel}</a></li>
@@ -228,7 +241,7 @@ const bfHref = isNl
 			</div>
 </>) : isDe ? (<>
 			<div class="footer-col">
-				<h3>Kaufberater</h3>
+				<FooterColTitle catalog={catalogFooter}>Kaufberater</FooterColTitle>
 				<ul>
 					<li><a href={withBase(bfHref)}>Black Friday 2026</a></li>
 					<li><a href={withBase('/de/bester-programmierbarer-roboter-fuer-kinder/')}>Programmierbare Roboter nach Alter</a></li>
@@ -237,21 +250,21 @@ const bfHref = isNl
 				</ul>
 			</div>
 			<div class="footer-col">
-				<h3>Vergleiche</h3>
+				<FooterColTitle catalog={catalogFooter}>Vergleiche</FooterColTitle>
 				<ul>
 					<li><a href={withBase('/de/raspberry-pi-3-vs-4-vs-5/')}>Raspberry Pi 3 vs 4 vs 5</a></li>
 					<li><a href={withBase('/de/raspberry-pi-5-welcher-ram/')}>Raspberry Pi 5: RAM</a></li>
 				</ul>
 			</div>
 			<div class="footer-col">
-				<h3>Anleitungen</h3>
+				<FooterColTitle catalog={catalogFooter}>Anleitungen</FooterColTitle>
 				<ul>
 					<li><a href={withBase('/de/mblock-5-installieren-windows/')}>mBlock 5 installieren</a></li>
 					<li><a href={withBase('/de/smart-home/')}>Smart Home</a></li>
 				</ul>
 			</div>
 			<div class="footer-col">
-				<h3>Über uns</h3>
+				<FooterColTitle catalog={catalogFooter}>Über uns</FooterColTitle>
 				<ul>
 					<li data-nav="produit-en-test"><a href={partnershipHref}>Ein Produkt zum Testen anbieten</a></li>
 					<li><a href={advertiseHref}>{advertiseLabel}</a></li>
@@ -263,7 +276,7 @@ const bfHref = isNl
 			</div>
 </>) : isAnglo ? (<>
 			<div class="footer-col">
-				<h3>Buying guides</h3>
+				<FooterColTitle catalog={catalogFooter}>Buying guides</FooterColTitle>
 				<ul>
 					<li><a href={withBase(bfHref)}>Black Friday 2026</a></li>
 					<li><a href={withBase('/en/best-programmable-robot-for-kids/')}>Programmable robots by age</a></li>
@@ -272,21 +285,21 @@ const bfHref = isNl
 				</ul>
 			</div>
 			<div class="footer-col">
-				<h3>Comparisons</h3>
+				<FooterColTitle catalog={catalogFooter}>Comparisons</FooterColTitle>
 				<ul>
 					<li><a href={withBase('/en/raspberry-pi-3-vs-4-vs-5/')}>Raspberry Pi 3 vs 4 vs 5</a></li>
 					<li><a href={withBase('/en/raspberry-pi-5-which-ram/')}>Raspberry Pi 5 RAM</a></li>
 				</ul>
 			</div>
 			<div class="footer-col">
-				<h3>Tutorials</h3>
+				<FooterColTitle catalog={catalogFooter}>Tutorials</FooterColTitle>
 				<ul>
 					<li><a href={withBase('/en/install-mblock-5-windows/')}>Install mBlock 5</a></li>
 					<li><a href={withBase('/en/smart-home/')}>Smart home</a></li>
 				</ul>
 			</div>
 			<div class="footer-col">
-				<h3>About</h3>
+				<FooterColTitle catalog={catalogFooter}>About</FooterColTitle>
 				<ul>
 					<li><a href={withBase('/contact/')} hreflang="fr">Contact</a></li>
 					<li data-nav="partenaires-en"><a href={partenairesHref}>{partenairesLabel}</a></li>
@@ -299,7 +312,7 @@ const bfHref = isNl
 			</div>
 </>) : (<>
 			<div class="footer-col">
-				<h3>Guides d'achat</h3>
+				<FooterColTitle catalog={catalogFooter}>Guides d'achat</FooterColTitle>
 				<ul>
 					<li><a href={withBase('/meilleur-robot-programmable-enfant-2026/')}>Par âge</a></li>
 					<li><a href={withBase('/robot-enfant-4-ans/')}>4-5 ans</a></li>
@@ -312,7 +325,7 @@ const bfHref = isNl
 			</div>
 
 			<div class="footer-col">
-				<h3>Pour la classe</h3>
+				<FooterColTitle catalog={catalogFooter}>Pour la classe</FooterColTitle>
 				<ul>
 					<li><a href={withBase('/calculateur-budget-robot-classe/')}>Budget classe</a></li>
 					<li><a href={withBase('/configurateur-kit-robotique-classe/')}>Configurateur kit classe</a></li>
@@ -323,7 +336,7 @@ const bfHref = isNl
 			</div>
 
 			<div class="footer-col">
-				<h3>Programmation</h3>
+				<FooterColTitle catalog={catalogFooter}>Programmation</FooterColTitle>
 				<ul>
 					<li><a href={withBase('/10-projets-mbot-gratuits-classe-faciles/')}>Projets mBot</a></li>
 					<li><a href={withBase('/parcours-scratch-python-6-semaines/')}>Scratch → Python (6 sem.)</a></li>
@@ -336,7 +349,7 @@ const bfHref = isNl
 			</div>
 
 			<div class="footer-col">
-				<h3>Le site</h3>
+				<FooterColTitle catalog={catalogFooter}>Le site</FooterColTitle>
 				<ul>
 					<li><a href={withBase('/about/')}>À propos</a></li>
 					<li><a href={partnershipHref}>Proposer un produit à tester</a></li>
@@ -351,10 +364,11 @@ const bfHref = isNl
 			</div>
 </>)}
 		</div>
+		</div>
 	</div>
 	
-	<div class="footer-bottom">
-		<div class="footer-bottom-inner">
+	<div class:list={['footer-bottom', catalogFooter && 'ft-bot']}>
+		<div class:list={['footer-bottom-inner', catalogFooter && 'ft-bot-in']}>
 			<p class="affiliate-notice">
 				{isNl ? "Sommige links zijn affiliate-links: bij een aankoop kunnen we commissie ontvangen, zonder extra kosten voor u. Specificaties komen van de officiële fabrikantpagina’s; we claimen alleen hands-on tests waar dat expliciet staat. Als Amazon Associate verdien ik aan in aanmerking komende aankopen." : isIt ? "Alcuni link sono link di affiliazione: in caso di acquisto potremmo ricevere una commissione, senza costi aggiuntivi per voi. I dati tecnici provengono dalle pagine ufficiali dei produttori; dichiariamo una prova solo dove è indicata espressamente. In qualità di Affiliato Amazon, ricevo un guadagno dagli acquisti idonei." : isEs ? "Algunos enlaces son de afiliación: si compras, podemos recibir una comisión sin coste adicional para ti. Los datos técnicos proceden de las páginas oficiales de los fabricantes; solo afirmamos haber probado un producto cuando se indica expresamente. Como Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables." : isDe ? "Einige Links sind Affiliate-Links: Bei einem Kauf erhalten wir eventuell eine Provision, ohne Mehrkosten für Sie. Technische Daten stammen von den offiziellen Herstellerseiten; einen eigenen Test behaupten wir nur, wo er ausdrücklich genannt ist. Als Amazon-Partner verdiene ich an qualifizierten Verkäufen." : isAnglo ? "Some links are affiliate links: we may earn a commission at no extra cost to you. Specifications come from manufacturers' official pages; we only claim hands-on testing where stated. As an Amazon Associate I earn from qualifying purchases." : "En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises."}
 			</p>
@@ -376,6 +390,7 @@ const bfHref = isNl
 		</div>
 	</div>
 </footer>
+)}
 <style>
 	footer {
 		background: var(--re-ink, #101c32);
@@ -391,6 +406,13 @@ const bfHref = isNl
 		grid-template-columns: minmax(180px, 220px) minmax(0, 1fr);
 		gap: 2.5rem 3rem;
 		align-items: start;
+	}
+
+	.footer-inner.ft {
+		display: block;
+		max-width: var(--container, 1280px);
+		padding: 40px clamp(16px, 4vw, 40px) 24px;
+		box-sizing: border-box;
 	}
 
 	.footer-brand {

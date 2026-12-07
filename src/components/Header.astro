@@ -5,6 +5,7 @@ import HeaderLink from './HeaderLink.astro';
 import NavGuides from './NavGuides.astro';
 import Drapeau from './Drapeau.astro';
 import { BRAND_TAGLINE, brandLangFromPath } from '../data/brandI18n.mjs';
+import { headerLangFromPath, headerPrimaryNav } from '../data/headerPrimaryNavI18n.mjs';
 import { findPair, OMIT_US_HREFLANG } from '../lib/i18n.mjs';
 import { SMART_HOME_TOOL_PATHS } from '../lib/smartHomeToolPaths.mjs';
 import {
@@ -15,6 +16,7 @@ import {
 } from '../lib/siteToolUrls.mjs';
 import ChristmasBanner from './ChristmasBanner.astro';
 import SiteSearchDialog from './SiteSearchDialog.astro';
+import BrandLogo from './blocks/BrandLogo.astro';
 import { getSearchConfig, searchLocaleFromPath } from '../lib/siteSearch.mjs';
 
 const _p = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
@@ -43,6 +45,9 @@ const esHref = pair && pair.es ? pair.es : '/es/';
 const isNl = _p === '/nl/' || _p.startsWith('/nl/');
 const isFr = !isAnglo && !isDe && !isIt && !isEs && !isNl;
 const brandTagline = BRAND_TAGLINE[brandLangFromPath(_p)] || BRAND_TAGLINE.fr;
+const headerLang = headerLangFromPath(_p);
+const primaryNavItems = headerPrimaryNav(headerLang);
+const nlHref = pair && pair.nl ? pair.nl : '/nl/';
 
 const homeHref = isNl
 	? '/nl/'
@@ -273,6 +278,7 @@ const langOptions: LangOption[] = [
 	{ code: 'DE', href: deHref, hreflang: 'de', lang: 'de', label: 'Deutsch', current: isDe },
 	{ code: 'IT', href: itHref, hreflang: 'it', lang: 'it', label: 'Italiano', current: isIt },
 	{ code: 'ES', href: esHref, hreflang: 'es', lang: 'es', label: 'Español', current: isEs },
+	{ code: 'NL', href: nlHref, hreflang: 'nl', lang: 'nl', label: 'Nederlands', current: isNl },
 ];
 const activeLang = langOptions.find((l) => l.current) ?? langOptions[0];
 
@@ -320,31 +326,31 @@ const menuCloseLabel = isNl
 
 <header class="site-header" data-pagefind-ignore="all">
 	<nav class="header-bar" aria-label={isNl ? 'Hoofdnavigatie' : isAnglo ? 'Main' : isDe ? 'Hauptnavigation' : isIt ? 'Principale' : isEs ? 'Principal' : 'Principale'}>
-		<a class="brand" href={withBase(homeHref)}>
-			<svg class="brand-mark" width="40" height="40" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
-				<rect x="4" y="8" width="32" height="26" rx="6" fill="none" stroke="currentColor" stroke-width="2" />
-				<circle cx="14" cy="21" r="3" fill="currentColor" />
-				<circle cx="26" cy="21" r="3" fill="currentColor" />
-				<path d="M20 8V3M14 3h12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-				<path d="M8 30h24" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.55" />
-			</svg>
-			<span class="brand-text">
-				<span class="brand-name"><strong>ROBOT</strong> éducatif.</span>
-				<small class="brand-tagline">{brandTagline}</small>
-			</span>
+		<a class="brand brand--logo-official" href={withBase(homeHref)}>
+			<BrandLogo variant="onDark" headerMark class="brand__logo-img" />
 			<span class="visually-hidden">{SITE_TITLE}</span>
 		</a>
+		<span class="hd-tag" aria-hidden="true">{brandTagline}</span>
 
 		<div class="internal-links desktop-only" data-nav-main>
-			<HeaderLink class="nav-bf" href={bfHref}>Black Friday</HeaderLink>
-			<HeaderLink href={baissesHref}>{baissesLib}</HeaderLink>
-			<HeaderLink href={accHref}>{accLib}</HeaderLink>
-			<NavGuides variant="desktop" />
-			<NavGuides variant="desktop" menu="domotique" />
+			{primaryNavItems.map((item) =>
+				item.type === 'dropdown' ? (
+					<NavGuides variant="desktop" menu={item.menu === 'domotique' ? 'domotique' : 'guides'} />
+				) : (
+					<HeaderLink href={item.href} class:list={['nav-primary', item.home && 'nav-primary--home']}>
+						{item.label}
+					</HeaderLink>
+				),
+			)}
+			<HeaderLink class="nav-bf" href={bfHref} data-nav-overflow>Black Friday</HeaderLink>
+			<HeaderLink href={baissesHref} data-nav-overflow>{baissesLib}</HeaderLink>
+			<HeaderLink href={accHref} data-nav-overflow>{accLib}</HeaderLink>
 			{navMain.map(([href, label]) => (
-				<HeaderLink href={href}>{label}</HeaderLink>
+				<HeaderLink href={href} data-nav-overflow>
+					{label}
+				</HeaderLink>
 			))}
-			<div class="header-dropdown nav-outils" data-header-dropdown>
+			<div class="header-dropdown nav-outils" data-header-dropdown data-nav-overflow>
 				<button
 					type="button"
 					id="nav-outils-trigger"
@@ -439,6 +445,14 @@ const menuCloseLabel = isNl
 	</nav>
 
 	<div class="mobile-menu" id="mobile-menu" hidden>
+		{primaryNavItems.map(
+			(item) =>
+				item.type === 'link' && (
+					<a href={withBase(item.href)} class:list={item.home && 'mobile-nav-home'}>
+						{item.label}
+					</a>
+				),
+		)}
 		<a href={withBase(searchHref)}>{searchNavLabel}</a>
 		<a class="nav-bf" href={withBase(bfHref)}>Black Friday</a>
 		<a href={withBase(baissesHref)}>{baissesLib}</a>
@@ -480,7 +494,7 @@ const menuCloseLabel = isNl
 			while (navMain.scrollWidth > navMain.clientWidth + 2 && guard < 24) {
 				guard += 1;
 				var movable = Array.prototype.filter.call(navMain.children, function (el) {
-					return el !== navMore;
+					return el !== navMore && el.hasAttribute('data-nav-overflow');
 				});
 				var last = movable[movable.length - 1];
 				if (!last) break;
@@ -536,6 +550,18 @@ const menuCloseLabel = isNl
 		color: #fff;
 		padding: 0.15rem 0;
 		margin-right: 0.25rem;
+	}
+	.hd-tag {
+		color: #dfe8f5;
+		font-weight: 700;
+		font-size: 0.9rem;
+		padding-left: 14px;
+		border-left: 2px solid #ffffff2e;
+		white-space: nowrap;
+		flex-shrink: 0;
+		font-family: var(--font-sans);
+		letter-spacing: normal;
+		text-transform: none;
 	}
 
 	.brand-mark {
@@ -618,6 +644,17 @@ const menuCloseLabel = isNl
 		color: var(--primary);
 	}
 
+	.internal-links :global(a.nav-primary--home.active) {
+		background: var(--re-mint, #48e5cb);
+		color: var(--re-ink, #101c32);
+		border-radius: 999px;
+		font-weight: 700;
+	}
+
+	.internal-links :global(a.nav-primary:hover) {
+		color: var(--re-mint, #48e5cb);
+	}
+
 	.internal-links :global(a.nav-bf) {
 		background: #111827;
 		color: #ffb020 !important;
@@ -667,6 +704,20 @@ const menuCloseLabel = isNl
 
 	.header-search-btn svg {
 		display: block;
+		color: #fff;
+		stroke: currentColor;
+	}
+
+	.brand__logo-img.logo-svg,
+	.brand :global(.logo-svg) {
+		display: block;
+		height: 58px;
+		width: auto;
+		border-radius: 9px;
+	}
+
+	.site-header .logo-svg--header > rect:first-child {
+		fill: transparent;
 	}
 
 	.header-icon-btn {
@@ -863,10 +914,23 @@ const menuCloseLabel = isNl
 		outline-offset: 1px;
 	}
 
-	@media (max-width: 780px) {
-		.brand-tagline {
+	@media (min-width: 1440px) and (max-width: 1680px) {
+		.header-bar {
+			gap: 10px;
+		}
+		.hd-tag {
+			font-size: 0.82rem;
+			padding-left: 10px;
+		}
+	}
+
+	@media (max-width: 1599px) {
+		.hd-tag {
 			display: none;
 		}
+	}
+
+	@media (max-width: 780px) {
 		.brand-name {
 			font-size: 1.05rem;
 		}
@@ -962,9 +1026,6 @@ const menuCloseLabel = isNl
 	}
 
 	@media (min-width: 1024px) and (max-width: 1440px) {
-		.brand-tagline {
-			display: none;
-		}
 		.brand {
 			margin-right: 0.1rem;
 		}
@@ -998,9 +1059,15 @@ const menuCloseLabel = isNl
 			display: inline-flex;
 		}
 
-		.brand :global(img) {
-			height: 24px;
-			max-width: min(130px, 34vw);
+		.brand__logo-img.logo-svg,
+		.brand :global(.logo-svg) {
+			height: 46px;
+			max-width: none;
+		}
+
+		.brand :global(img.blk-logo) {
+			height: 46px;
+			max-width: min(200px, 55vw);
 		}
 
 		.header-bar {

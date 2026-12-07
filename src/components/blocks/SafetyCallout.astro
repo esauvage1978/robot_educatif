@@ -1,0 +1,14 @@
+---
+/**
+ * Encadré sécurité électrique (variante ton alerte B0T).
+ */
+interface Props {
+	title?: string;
+	body: string;
+}
+const { title = 'Sécurité électrique', body } = Astro.props;
+---
+<aside class="blk-safety" role="alert">
+	<strong class="blk-safety__title">{title}</strong>
+	<p set:html={body} />
+</aside>

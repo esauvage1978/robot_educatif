@@ -1,0 +1,15 @@
+---
+interface Props {
+	title: string;
+	code: string;
+	expires?: string;
+	terms?: string;
+}
+const { title, code, expires, terms } = Astro.props;
+---
+<aside class="blk-promo" aria-labelledby="blk-promo-title">
+	<h3 id="blk-promo-title">{title}</h3>
+	<p class="blk-promo__code" tabindex="0">{code}</p>
+	{expires && <p class="blk-promo__exp">Valable jusqu’au {expires}</p>}
+	{terms && <p class="blk-promo__terms">{terms}</p>}
+</aside>

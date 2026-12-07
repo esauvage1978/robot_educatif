@@ -1,0 +1,36 @@
+---
+import { withBase } from '../../lib/siteUrl';
+
+export interface EnrichedStep {
+	title: string;
+	body?: string;
+	image?: string;
+	tip?: string;
+	time?: string;
+}
+interface Props {
+	title?: string;
+	steps: EnrichedStep[];
+}
+const { title, steps } = Astro.props;
+---
+<section class="blk-steps-rich re-art" aria-labelledby={title ? 'blk-steps-rich-title' : undefined}>
+	{title && <h2 id="blk-steps-rich-title" class="re-art__title">{title}</h2>}
+	<ol class="blk-steps-rich__list">
+		{steps.map((s, i) => {
+			const img = s.image ? (s.image.startsWith('http') ? s.image : withBase(s.image)) : null;
+			return (
+				<li>
+					<span class="blk-steps-rich__n" aria-hidden="true">{i + 1}</span>
+					<div class="blk-steps-rich__body">
+						<h3>{s.title}</h3>
+						{s.time && <span class="blk-steps-rich__time">{s.time}</span>}
+						{s.body && <p>{s.body}</p>}
+						{s.tip && <p class="blk-steps-rich__tip"><strong>Astuce :</strong> {s.tip}</p>}
+						{img && <img src={img} alt="" loading="lazy" width="480" height="270" class="blk-steps-rich__img" />}
+					</div>
+				</li>
+			);
+		})}
+	</ol>
+</section>

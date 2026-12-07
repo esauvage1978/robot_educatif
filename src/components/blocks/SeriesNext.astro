@@ -1,0 +1,38 @@
+---
+import { withBase } from '../../lib/siteUrl';
+import { blocksUi } from '../../lib/blocksUi.mjs';
+import ReIcon from '../icons/ReIcon.astro';
+import CatalogBlockTitle from '../catalog/CatalogBlockTitle.astro';
+import { catalogEmitBlockPill, catalogHideBlockInnerTitle } from '../../lib/catalogPill.mjs';
+
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	title?: string;
+	heading: string;
+	href: string;
+	thumbnailSrc?: string;
+	thumbnailAlt?: string;
+}
+const { lang = 'fr', title, heading, href, thumbnailSrc, thumbnailAlt = '' } = Astro.props;
+const L = blocksUi(lang);
+const thumb = thumbnailSrc ? (thumbnailSrc.startsWith('http') ? thumbnailSrc : withBase(thumbnailSrc)) : '';
+const sectionTitle = title ?? L.nextPart;
+const hideInner = catalogHideBlockInnerTitle(Astro.url.pathname);
+const emitPill = catalogEmitBlockPill(Astro.url.pathname);
+---
+{emitPill && <CatalogBlockTitle title={sectionTitle} id="blk-next-title" variant="v" icon="ti-robot" />}
+<section
+	class="re-art re-next blk-series-next"
+	aria-labelledby={hideInner && !emitPill ? undefined : 'blk-next-title'}
+	aria-label={hideInner && !emitPill ? sectionTitle : undefined}
+>
+	{!hideInner && <h2 id="blk-next-title" class="re-art__title">{sectionTitle}</h2>}
+	<a class="blk-series-next__card" href={href.startsWith('/') ? withBase(href) : href}>
+		{thumb && <img src={thumb} alt={thumbnailAlt} width="160" height="100" loading="lazy" class="blk-series-next__thumb" />}
+		<div class="blk-series-next__copy">
+			<span class="blk-series-next__play" aria-hidden="true"><ReIcon name="play" size={22} /></span>
+			<strong>{heading}</strong>
+			<span class="blk-series-next__slot"><slot /></span>
+		</div>
+	</a>
+</section>

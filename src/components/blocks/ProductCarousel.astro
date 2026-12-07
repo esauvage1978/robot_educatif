@@ -1,0 +1,105 @@
+---
+import { withBase } from '../../lib/siteUrl';
+import ReIcon from '../icons/ReIcon.astro';
+
+export interface CarouselProduct {
+	name: string;
+	badge?: string;
+	image?: string;
+	summary?: string;
+	price?: string;
+	priceDate?: string;
+	href: string;
+	rating?: number;
+	buyLabel?: string;
+}
+
+interface Props {
+	title: string;
+	lead?: string;
+	kicker?: string;
+	products: CarouselProduct[];
+	disclosure?: string;
+	priceDropsHref?: string;
+	priceDropsLabel?: string;
+}
+const {
+	title,
+	lead,
+	kicker,
+	products,
+	disclosure,
+	priceDropsHref,
+	priceDropsLabel,
+} = Astro.props;
+
+const stars = (n = 5) => Array.from({ length: 5 }, (_, i) => i < (n ?? 5));
+---
+<section class="blk-carousel" aria-labelledby="blk-carousel-title">
+	<header class="blk-carousel__head">
+		<span class="blk-carousel__heart" aria-hidden="true"><ReIcon name="heart" size={26} /></span>
+		<div>
+			{kicker && <p class="blk-carousel__kicker">{kicker}</p>}
+			<h2 id="blk-carousel-title">{title}</h2>
+			{lead && <p class="blk-carousel__lead">{lead}</p>}
+		</div>
+		{priceDropsHref && priceDropsLabel && (
+			<a class="re-link blk-carousel__more" href={withBase(priceDropsHref)}>{priceDropsLabel} →</a>
+		)}
+	</header>
+	{disclosure && <p class="blk-carousel__disc">{disclosure}</p>}
+	<div class="blk-carousel__wrap">
+		<button type="button" class="blk-carousel__nav blk-carousel__nav--prev" data-carousel-prev aria-label="Précédent">‹</button>
+		<ul class="blk-carousel__track" data-carousel-track>
+			{products.map((p) => {
+				const img = p.image ? (p.image.startsWith('http') ? p.image : withBase(p.image)) : '';
+				return (
+					<li class="blk-carousel__slide">
+						<article class="blk-carousel__card">
+							{p.badge && <span class="blk-carousel__badge">{p.badge}</span>}
+							<div class="blk-carousel__media">
+								{img ? (
+									<img src={img} alt="" width="200" height="160" loading="lazy" decoding="async" />
+								) : (
+									<span class="blk-carousel__nophoto">Photo</span>
+								)}
+							</div>
+							<h3>{p.name}</h3>
+							{p.summary && <p class="blk-carousel__sum">{p.summary}</p>}
+							{p.rating && (
+								<p class="blk-carousel__stars" aria-label={`${p.rating} sur 5`}>
+									{stars(p.rating).map((on) => (
+										<span class:list={['blk-star', on && 'blk-star--on']}>★</span>
+									))}
+								</p>
+							)}
+							{p.price && (
+								<p class="blk-carousel__price">
+									<strong>{p.price}</strong>
+									{p.priceDate && <span> · {p.priceDate}</span>}
+								</p>
+							)}
+							<a class="re-btn blk-carousel__buy" href={p.href.startsWith('/') ? withBase(p.href) : p.href} rel="sponsored nofollow noopener" target="_blank">
+								{p.buyLabel || 'Voir sur Amazon'}
+							</a>
+						</article>
+					</li>
+				);
+			})}
+		</ul>
+		<button type="button" class="blk-carousel__nav blk-carousel__nav--next" data-carousel-next aria-label="Suivant">›</button>
+	</div>
+</section>
+
+<script>
+	function initCarousel(root: HTMLElement) {
+		const track = root.querySelector<HTMLElement>('[data-carousel-track]');
+		if (!track) return;
+		const prev = root.querySelector<HTMLButtonElement>('[data-carousel-prev]');
+		const next = root.querySelector<HTMLButtonElement>('[data-carousel-next]');
+		const step = () => track.clientWidth * 0.85;
+		prev?.addEventListener('click', () => track.scrollBy({ left: -step(), behavior: 'smooth' }));
+		next?.addEventListener('click', () => track.scrollBy({ left: step(), behavior: 'smooth' }));
+	}
+	document.querySelectorAll('.blk-carousel').forEach((el) => initCarousel(el as HTMLElement));
+</script>

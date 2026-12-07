@@ -1,0 +1,50 @@
+---
+/** Tableau comparatif riche (n produits × n critères). */
+interface Column {
+	key: string;
+	label: string;
+}
+interface Row {
+	label: string;
+	cells: Record<string, string>;
+	highlight?: string;
+}
+interface Props {
+	title?: string;
+	columns: Column[];
+	rows: Row[];
+	stackOnMobile?: boolean;
+}
+const { title, columns, rows, stackOnMobile = true } = Astro.props;
+---
+<section class="blk-compare-table re-art" aria-labelledby={title ? 'blk-cmp-table-title' : undefined}>
+	{title && <h2 id="blk-cmp-table-title" class="re-art__title">{title}</h2>}
+	<div class:list={['blk-compare-table__wrap', stackOnMobile && 'blk-compare-table__wrap--stack']}>
+		<table class="blk-compare-table__table">
+			<thead>
+				<tr>
+					<th scope="col" class="blk-compare-table__corner" />
+					{columns.map((c) => (
+						<th scope="col">{c.label}</th>
+					))}
+				</tr>
+			</thead>
+			<tbody>
+				{rows.map((row) => (
+					<tr>
+						<th scope="row">{row.label}</th>
+						{columns.map((c) => {
+							const raw = row.cells[c.key] || '';
+							const isPrice = /€|EUR|prix|price/i.test(raw);
+							return (
+								<td class:list={[row.highlight === c.key && 'blk-compare-table__win', isPrice && 'blk-compare-table__price']}>
+									<span set:html={raw} />
+								</td>
+							);
+						})}
+					</tr>
+				))}
+			</tbody>
+		</table>
+	</div>
+</section>

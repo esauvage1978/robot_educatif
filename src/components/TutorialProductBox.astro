@@ -2,12 +2,17 @@
 import { amazonProductUrl } from '../lib/amazon';
 import { getProductImage } from '../lib/amazonImage';
 import productsData from '../data/products.json';
+import CatalogProductOffer from './catalog/CatalogProductOffer.astro';
+import ReSectionTitle from './catalog/ReSectionTitle.astro';
 
 interface Props {
 	productIds: string[];
 	guideUrl?: string;
 	guideTitle?: string;
 	title?: string;
+	/** Catalogue site-wide : encarts A12 prod-compact */
+	catalog?: boolean;
+	lang?: string;
 }
 
 const {
@@ -15,6 +20,8 @@ const {
 	guideUrl = null,
 	guideTitle = null,
 	title = 'Quel robot pour suivre ce tutoriel ?',
+	catalog = false,
+	lang = 'fr',
 } = Astro.props;
 
 const products = productIds
@@ -33,7 +40,21 @@ const products = productIds
 	.filter(Boolean);
 ---
 
-{products.length > 0 && (
+{products.length > 0 && catalog ? (
+	<section class="blk-products rx rx-products">
+		<ReSectionTitle variant="v" icon="ti-robot" title={title} />
+		<div class="prod-compact-grid">
+			{productIds.map((id) => (
+				<CatalogProductOffer productId={id} lang={lang} variant="compact" />
+			))}
+		</div>
+		{guideUrl && guideTitle && (
+			<p class="rx-tutorial-guide">
+				<a href={guideUrl}>📚 {guideTitle}</a>
+			</p>
+		)}
+	</section>
+) : products.length > 0 && (
 	<aside class="tutorial-product-box">
 		<h3 class="tutorial-box-title">{title}</h3>
 		<div class="tutorial-products">

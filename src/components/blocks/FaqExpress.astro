@@ -1,0 +1,50 @@
+---
+import { blocksUi } from '../../lib/blocksUi.mjs';
+import CatalogBlockTitle from '../catalog/CatalogBlockTitle.astro';
+import { catalogBlockAnchor, catalogEmitBlockPill, catalogHideBlockInnerTitle } from '../../lib/catalogPill.mjs';
+
+interface FaqItem {
+	question: string;
+	answer: string;
+}
+
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	title?: string;
+	items: FaqItem[];
+}
+const { lang = 'fr', title, items } = Astro.props;
+const L = blocksUi(lang);
+const heading = title ?? L.faqExpress;
+const hideInner = catalogHideBlockInnerTitle(Astro.url.pathname);
+const emitPill = catalogEmitBlockPill(Astro.url.pathname);
+---
+{emitPill && (
+	<CatalogBlockTitle
+		title={heading}
+		id={catalogBlockAnchor('faq') || 'blk-faq-title'}
+		variant="fq"
+		icon="ti-faq"
+	/>
+)}
+<section
+	class="re-art re-faq blk-faq"
+	aria-labelledby={hideInner && !emitPill ? undefined : 'blk-faq-title'}
+	aria-label={hideInner && !emitPill ? heading : undefined}
+>
+	{!hideInner && <h2 id="blk-faq-title" class="re-art__title">{heading}</h2>}
+	<div class="blk-faq__grid">
+		{items.map((item) => (
+			<div class="blk-faq__pair">
+				<div class="blk-faq__q">
+					<span class="blk-faq__badge blk-faq__badge--q">Q</span>
+					<p>{item.question}</p>
+				</div>
+				<div class="blk-faq__a">
+					<span class="blk-faq__badge blk-faq__badge--a">R</span>
+					<div set:html={item.answer} />
+				</div>
+			</div>
+		))}
+	</div>
+</section>

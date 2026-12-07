@@ -31,6 +31,8 @@ interface Props {
 	withoutPartnerShops?: boolean;
 	/** Ancre HTML pour lien « Voir le comparatif » depuis le haut de page. */
 	anchorId?: string;
+	/** Tableau catalogue B1 (.tbl-wrap / .rtable.rx-t2). */
+	catalogTable?: boolean;
 }
 
 const pathname = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
@@ -53,6 +55,7 @@ const {
 	variant = 'table',
 	withoutPartnerShops = false,
 	anchorId = '',
+	catalogTable = false,
 } = Astro.props;
 
 const catalogMap = catalog || {};
@@ -109,9 +112,13 @@ const showPartner = market === 'fr';
 
 <div
 	id={anchorId || undefined}
-	class:list={['comparison-container', variant === 'cards' && 'comparison-container--cards']}
+	class:list={[
+		'comparison-container',
+		variant === 'cards' && 'comparison-container--cards',
+		catalogTable && 'comparison-container--catalog',
+	]}
 >
-	{title && <h3 class="comparison-title">{title}</h3>}
+	{title && !catalogTable && <h3 class="comparison-title">{title}</h3>}
 
 	<div class="comparison-cards" aria-label={title || 'Comparatif produits'}>
 		{products.map((product) => {
@@ -142,8 +149,8 @@ const showPartner = market === 'fr';
 	</div>
 
 	{variant !== 'cards' && (
-	<div class="table-responsive">
-		<table class="comparison-table">
+	<div class:list={['table-responsive', catalogTable && 'tbl-wrap']}>
+		<table class:list={['comparison-table', catalogTable && 'rtable rx-t2']}>
 			<colgroup>
 				<col class="col-model" />
 				<col class="col-age" />

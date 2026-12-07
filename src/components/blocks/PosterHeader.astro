@@ -1,0 +1,71 @@
+---
+import { withBase } from '../../lib/siteUrl';
+import ReIcon from '../icons/ReIcon.astro';
+
+export interface PosterAuthor {
+	name: string;
+	role?: string;
+	href?: string;
+	photo?: string;
+	metaHtml?: string;
+}
+
+interface Props {
+	h1: string;
+	/** Sous-titre ou chapeau (pilule menthe sur fond poster). */
+	subtitle?: string;
+	author?: PosterAuthor;
+	/** Icône décorative (domotique, robot…). */
+	decoIcon?: 'home' | 'robot' | 'chip' | 'code';
+	illustrationSrc?: string;
+	illustrationAlt?: string;
+	illustrationWidth?: number;
+	illustrationHeight?: number;
+	class?: string;
+}
+const {
+	h1,
+	subtitle,
+	author,
+	decoIcon = 'robot',
+	illustrationSrc,
+	illustrationAlt = '',
+	illustrationWidth = 120,
+	illustrationHeight = 120,
+	class: className,
+} = Astro.props;
+const ill = illustrationSrc ? (illustrationSrc.startsWith('http') ? illustrationSrc : withBase(illustrationSrc)) : '';
+---
+<header class:list={['blk-poster', className]}>
+	<div class="blk-poster__frame">
+		{decoIcon && (
+			<span class="blk-poster__deco" aria-hidden="true">
+				<ReIcon name={decoIcon === 'home' ? 'home' : decoIcon === 'chip' ? 'chip' : decoIcon === 'code' ? 'code' : 'robot'} size={48} />
+			</span>
+		)}
+		<h1 class="blk-poster__title">{h1}</h1>
+		{subtitle && <p class="blk-poster__pill">{subtitle}</p>}
+		{author && (
+			<p class="blk-poster__byline">
+				{author.photo && (
+					<img class="blk-poster__avatar" src={withBase(author.photo)} alt="" width="36" height="36" loading="lazy" />
+				)}
+				<span>
+					Par{' '}
+					{author.href ? (
+						<a href={withBase(author.href)}>{author.name}</a>
+					) : (
+						<strong>{author.name}</strong>
+					)}
+					{author.metaHtml && <> · <span set:html={author.metaHtml} /></>}
+				</span>
+			</p>
+		)}
+	</div>
+	{ill && (
+		<figure class="blk-poster__illus">
+			<img src={ill} alt={illustrationAlt} width={illustrationWidth} height={illustrationHeight} loading="lazy" decoding="async" />
+		</figure>
+	)}
+	<slot />
+</header>

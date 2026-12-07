@@ -60,6 +60,16 @@ const otherPosts = domotiquePosts.slice(6).sort((a, b) => a.data.title.localeCom
 			justify-content: center;
 			flex-wrap: wrap;
 			margin-top: 2rem;
+			max-width: 100%;
+			padding-inline: 0.5rem;
+			box-sizing: border-box;
+		}
+		.hero-domotique {
+			overflow-x: clip;
+		}
+		main.domotique-hub {
+			overflow-x: clip;
+			max-width: 100%;
 		}
 		.btn {
 			display: inline-flex;
@@ -177,7 +187,7 @@ const otherPosts = domotiquePosts.slice(6).sort((a, b) => a.data.title.localeCom
 <body>
 	<Header />
 	<DomotiqueSubNav />
-	<main>
+	<main class="domotique-hub guide-tpl">
 <PageColumns>
 		<section class="section" style="margin-top: 1.25rem; margin-bottom: 0;">
 			<DomotiqueBreadcrumbNav currentLabel="Domotique" hubIndex={true} />

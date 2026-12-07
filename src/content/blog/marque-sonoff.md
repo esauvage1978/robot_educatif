@@ -70,13 +70,6 @@ relatedLinks:
 <p><a href="https://www.amazon.fr/dp/B0B6P22YJC?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank">ZBDongle-E sur Amazon</a> · <a href="https://www.amazon.fr/dp/B0BYZP8NK2?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank">SNZB-02D sur Amazon</a></p>
 
 <h2 id="faq">FAQ</h2>
-<p><strong>ZHA ou Zigbee2MQTT avec SONOFF ?</strong> Les deux fonctionnent avec le ZBDongle-E — voir notre <a href="/domotique/home-assistant-zigbee2mqtt-ou-zha/">comparatif ZHA / Z2M</a>. Une seule pile par clé USB.</p>
-<p><strong>Faut-il un Raspberry Pi ?</strong> Non obligatoire : Home Assistant Green ou mini PC conviennent ; voir <a href="/domotique/home-assistant-green-vs-raspberry-pi-5/">Green vs Raspberry Pi 5</a>.</p>
-<p><strong>SONOFF et robots éducatifs ?</strong> Ce sont des univers différents : ici domotique ; pour Makeblock mBot, voir <a href="/marque-makeblock/">notre fiche Makeblock</a>.</p>
-
-
-
-## FAQ
 
 ### SONOFF est-il fiable avec Home Assistant ?
 

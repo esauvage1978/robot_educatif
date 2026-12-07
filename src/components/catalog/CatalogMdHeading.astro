@@ -1,0 +1,32 @@
+---
+import CatalogBlockTitle from './CatalogBlockTitle.astro';
+import { catalogEmitBlockPill } from '../../lib/catalogPill.mjs';
+import type { ReSectionIconId, ReSectionVariant } from './ReSectionTitle.astro';
+
+interface Props {
+	title: string;
+	id?: string;
+	variant?: ReSectionVariant;
+	icon?: ReSectionIconId;
+}
+
+const { title, id, variant = 'v', icon = 'ti-target' } = Astro.props;
+const slugId =
+	id ||
+	title
+		.toLowerCase()
+		.normalize('NFD')
+		.replace(/\p{M}/gu, '')
+		.replace(/['']/g, '')
+		.replace(/[^a-z0-9]+/g, '-')
+		.replace(/^-|-$/g, '');
+const emit = catalogEmitBlockPill(Astro.url.pathname);
+---
+
+{
+	emit ? (
+		<CatalogBlockTitle title={title} id={slugId} variant={variant} icon={icon} pill />
+	) : (
+		<h2 id={slugId}>{title}</h2>
+	)
+}

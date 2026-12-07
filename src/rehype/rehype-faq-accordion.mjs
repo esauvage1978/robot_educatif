@@ -42,6 +42,23 @@ function addClass(node, cls) {
 	node.properties.className = list;
 }
 
+function isTableNode(n) {
+	if (isEl(n, 'table')) return true;
+	if (isEl(n, 'div') && (n.children || []).some((c) => isEl(c, 'table'))) return true;
+	return false;
+}
+
+/** Tables stay visible outside accordions (catalog B1 / mobile overflow). */
+function splitTables(answer) {
+	const tables = [];
+	const rest = [];
+	for (const n of answer) {
+		if (isTableNode(n)) tables.push(n);
+		else rest.push(n);
+	}
+	return { tables, rest };
+}
+
 function makeDetails(summaryNode, answer) {
 	return {
 		type: 'element',
@@ -82,7 +99,9 @@ export function rehypeFaqAccordion() {
 			let count = 0;
 			const flush = () => {
 				if (cur) {
-					section.push(makeDetails(cur.summary, cur.answer));
+					const { tables, rest } = splitTables(cur.answer);
+					if (tables.length) section.push(...tables);
+					section.push(makeDetails(cur.summary, rest.length ? rest : cur.answer));
 					count++;
 				}
 				cur = null;

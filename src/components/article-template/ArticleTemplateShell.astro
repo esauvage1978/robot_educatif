@@ -12,6 +12,14 @@ import { getCollection } from 'astro:content';
 import { resolveRelatedThumbs } from '../../lib/sidebarRelatedThumb';
 import { withBase } from '../../lib/siteUrl';
 import HeroBands from '../article/HeroBands.astro';
+import CatalogBodyWrap from '../catalog/CatalogBodyWrap.astro';
+import CatalogEngage from '../catalog/CatalogEngage.astro';
+import type { TocItem } from '../catalog/CatalogArticleToc.astro';
+import { isCatalogActive } from '../../lib/catalogSite.mjs';
+import { ownerBundleForSlug } from '../../lib/catalogOwnerPilot.mjs';
+import CatalogOwnerPilotBody from '../catalog/CatalogOwnerPilotBody.astro';
+import CatalogOwnerHtml from '../catalog/CatalogOwnerHtml.astro';
+import { parseOwnerTocItems } from '../../lib/catalogOwnerHtml.mjs';
 
 type Lang = 'fr' | 'en' | 'de' | 'es' | 'it' | 'nl';
 interface Crumb {
@@ -31,6 +39,8 @@ interface Props {
 	/** Classe du conteneur de texte d'origine (ex. article-content) */
 	extraProseClass?: string;
 	variant?: string;
+	/** Sommaire C3 (pilotes catalogue domotique). */
+	catalogToc?: TocItem[];
 }
 
 const {
@@ -42,6 +52,7 @@ const {
 	proseClass,
 	extraProseClass,
 	variant = 'article',
+	catalogToc = [],
 } = Astro.props;
 
 const L = {
@@ -58,6 +69,8 @@ const L = {
 };
 
 const pathname = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
+const catalogSite = isCatalogActive(pathname);
+const articlePath = pathname.endsWith('/') ? pathname : `${pathname}/`;
 let related: { href: string; title: string; imgSrc: string; imgAlt: string }[] = [];
 if (relatedLinks?.length) {
 	const allPosts = await getCollection('blog');
@@ -69,10 +82,14 @@ const hasMeta = Astro.slots.has('meta');
 const hasBefore = Astro.slots.has('before');
 const hasEngageRow = Astro.slots.has('engage-row');
 const refonteShell = variant === 'domotique-refonte';
-const heroMedia = hasMedia && !refonteShell;
+const catalogShell = variant === 'domotique-catalog' || catalogSite;
+const pageSlug = articlePath.replace(/^\//, '').replace(/\/$/, '').split('/').filter(Boolean).pop() || '';
+const ownerBundle = ownerBundleForSlug(pageSlug);
+const ownerTocItems = ownerBundle ? parseOwnerTocItems(ownerBundle) : catalogToc;
+const heroMedia = hasMedia && !refonteShell && !catalogShell;
 ---
 
-<main class:list={['guide-tpl', 'guide-tpl--article', refonteShell && 'guide-tpl--refonte']} data-guide-template={`${variant}-v1`}>
+<main class:list={['guide-tpl', 'guide-tpl--article', (refonteShell || catalogShell) && 'guide-tpl--refonte']} data-guide-template={`${variant}-v1`}>
 	<div class="gt-wrap">
 		{Astro.slots.has('breadcrumb') ? (
 			<slot name="breadcrumb" />
@@ -94,7 +111,9 @@ const heroMedia = hasMedia && !refonteShell;
 			)
 		)}
 
-		{refonteShell ? (
+		{catalogShell && Astro.slots.has('poster') && <slot name="poster" />}
+
+		{!catalogShell && refonteShell ? (
 			<HeroBands class="gt-hero gt-hero--text gt-hero--refonte" mascot="smart-home">
 				<div class="gt-hero__text">
 					<slot name="kicker" />
@@ -108,7 +127,7 @@ const heroMedia = hasMedia && !refonteShell;
 					)}
 				</div>
 			</HeroBands>
-		) : (
+		) : !catalogShell ? (
 			<header class:list={['gt-hero', !heroMedia && 'gt-hero--text']}>
 				<div class="gt-hero__text">
 					<slot name="kicker" />
@@ -127,7 +146,7 @@ const heroMedia = hasMedia && !refonteShell;
 					</div>
 				)}
 			</header>
-		)}
+		) : null}
 
 		{hasBefore && (
 			<div class="gt-before">
@@ -135,45 +154,76 @@ const heroMedia = hasMedia && !refonteShell;
 			</div>
 		)}
 
-		<div class:list={['gt-prose prose', proseClass, extraProseClass]}>
-			<slot />
-		</div>
-
-		<section class="gt-readalso gt-readalso--generic">
-			<slot name="readalso" />
-			{related.length > 0 && (
-				<div class="gt-related" data-pagefind-ignore="all">
-					<h2 class="gt-related__title gt-h2">{L.same}</h2>
-					<ul>
-						{related.map((item) => (
-							<li>
-								<a href={withBase(item.href)}>
-									{item.imgSrc && (
-										<img
-											src={withBase(item.imgSrc)}
-											alt=""
-											width="112"
-											height="84"
-											loading="lazy"
-											decoding="async"
-										/>
-									)}
-									<span>{item.title}</span>
-								</a>
-							</li>
-						))}
-					</ul>
+		{catalogShell ? (
+			<div class="gt-body">
+				{ownerBundle ? (
+					<CatalogOwnerPilotBody bundle={ownerBundle} toc={ownerTocItems} />
+				) : (
+				<CatalogBodyWrap catalog items={catalogToc}>
+					<div class:list={['gt-prose prose', proseClass, extraProseClass]}>
+						<slot />
+					</div>
+					<slot name="readalso" />
+					{related.length > 0 && (
+						<div class="rx-related" data-pagefind-ignore="all">
+							<span class="k">{L.same}</span>
+							{related.map((item) => (
+								<a href={withBase(item.href)}>{item.title}</a>
+							))}
+						</div>
+					)}
+					{catalogSite ? (
+						<CatalogEngage
+							lang={lang}
+							articlePath={withBase(articlePath)}
+							title={title}
+							description={description}
+						/>
+					) : null}
+				</CatalogBodyWrap>
+				)}
+			</div>
+		) : (
+			<>
+				<div class:list={['gt-prose prose', proseClass, extraProseClass]}>
+					<slot />
 				</div>
-			)}
-		</section>
-
-		<section class="gt-engage" aria-label={L.engage}>
-			{hasEngageRow && (
-				<div class="gt-engage__row">
-					<slot name="engage-row" />
-				</div>
-			)}
-			<slot name="engage" />
-		</section>
+				<section class="gt-readalso gt-readalso--generic">
+					<slot name="readalso" />
+					{related.length > 0 && (
+						<div class="gt-related" data-pagefind-ignore="all">
+							<h2 class="gt-related__title gt-h2">{L.same}</h2>
+							<ul>
+								{related.map((item) => (
+									<li>
+										<a href={withBase(item.href)}>
+											{item.imgSrc && (
+												<img
+													src={withBase(item.imgSrc)}
+													alt=""
+													width="112"
+													height="84"
+													loading="lazy"
+													decoding="async"
+												/>
+											)}
+											<span>{item.title}</span>
+										</a>
+									</li>
+								))}
+							</ul>
+						</div>
+					)}
+				</section>
+				<section class="gt-engage" aria-label={L.engage}>
+					{hasEngageRow && (
+						<div class="gt-engage__row">
+							<slot name="engage-row" />
+						</div>
+					)}
+					<slot name="engage" />
+				</section>
+			</>
+		)}
 	</div>
 </main>

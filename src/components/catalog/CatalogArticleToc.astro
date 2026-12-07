@@ -1,0 +1,43 @@
+---
+export interface TocItem {
+	href: string;
+	label: string;
+}
+interface Props {
+	items: TocItem[];
+	label?: string;
+	toggleLabel?: string;
+}
+const { items, label = 'Sommaire', toggleLabel = 'Sommaire de l’article' } = Astro.props;
+---
+<div class="atoc-box">
+	<div class="atoc-demo">
+		<div class="atoc-wrap">
+			<button class="atoc-tog" type="button" aria-expanded="false">{toggleLabel}</button>
+			<nav class="atoc" aria-label={toggleLabel}>
+				<p>{label}</p>
+				{items.map((item, i) => (
+					<a href={item.href} class={i === 0 ? 'active' : undefined}>
+						{item.label}
+					</a>
+				))}
+			</nav>
+		</div>
+		<div class="atoc-content">
+			<slot />
+		</div>
+	</div>
+</div>
+<style>
+	.atoc-content {
+		min-width: 0;
+	}
+	@media (min-width: 1280px) {
+		.atoc-demo {
+			display: grid;
+			grid-template-columns: 260px minmax(0, 1fr);
+			gap: 32px;
+			align-items: start;
+		}
+	}
+</style>

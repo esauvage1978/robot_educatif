@@ -1,0 +1,31 @@
+---
+import { blocksUi } from '../../lib/blocksUi.mjs';
+import CatalogBlockTitle from '../catalog/CatalogBlockTitle.astro';
+import { catalogBlockAnchor, catalogEmitBlockPill, catalogHideBlockInnerTitle } from '../../lib/catalogPill.mjs';
+
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	title?: string;
+}
+const { lang = 'fr', title } = Astro.props;
+const L = blocksUi(lang);
+const heading = title ?? L.buySeparately;
+const hideInner = catalogHideBlockInnerTitle(Astro.url.pathname);
+const emitPill = catalogEmitBlockPill(Astro.url.pathname);
+---
+{emitPill && (
+	<CatalogBlockTitle
+		title={heading}
+		id={catalogBlockAnchor('buy') || 'blk-buy-title'}
+		variant="v"
+		icon="ti-box"
+	/>
+)}
+<section
+	class="re-art re-buy-separate blk-buy-separate"
+	aria-labelledby={hideInner && !emitPill ? undefined : 'blk-buy-title'}
+	aria-label={hideInner && !emitPill ? heading : undefined}
+>
+	{!hideInner && <h2 id="blk-buy-title" class="re-art__title">{heading}</h2>}
+	<slot />
+</section>

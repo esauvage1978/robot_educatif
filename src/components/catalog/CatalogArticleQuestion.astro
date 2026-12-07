@@ -1,0 +1,55 @@
+---
+import ReSectionTitle from './ReSectionTitle.astro';
+import ArticleQuestionForm from '../ArticleQuestionForm.astro';
+import { withBase } from '../../lib/siteUrl';
+
+interface Props {
+	lang: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	pageTitle: string;
+}
+
+const { lang, pageTitle } = Astro.props;
+
+const HEADING: Record<string, string> = {
+	fr: 'Une question, un conseil ?',
+	en: 'A question or tip?',
+	de: 'Eine Frage oder ein Tipp?',
+	it: 'Una domanda o un consiglio?',
+	es: '¿Una pregunta o un consejo?',
+	nl: 'Een vraag of tip?',
+};
+const MASCOT: Record<string, { title: string; body: string }> = {
+	fr: {
+		title: 'Une question sur cet article ou besoin d’un conseil ? Posez-la ici',
+		body: 'Vous hésitez entre deux modèles ou vous avez besoin d’aide sur un montage ? Écrivez-nous, nous vous répondons rapidement par e-mail.',
+	},
+	en: {
+		title: 'A question about this article? Ask here',
+		body: 'Stuck between two kits or need help with a build? E-mail us — we reply quickly.',
+	},
+};
+const title = HEADING[lang] || HEADING.fr;
+const mascot = MASCOT[lang] || MASCOT.fr;
+---
+
+<section class="aqf rx" aria-labelledby="aqf-cat-title">
+	<ReSectionTitle variant="p" icon="ti-chat" title={title} id="aqf-cat-title" />
+	<div class="cf">
+		<div class="cf-mascot">
+			<img
+				src={withBase('/images/mascotte/b0t-idee.webp')}
+				alt=""
+				width="160"
+				height="160"
+				loading="lazy"
+				decoding="async"
+			/>
+			<p>
+				<b>{mascot.title}</b>
+				<br />
+				{mascot.body}
+			</p>
+		</div>
+		<ArticleQuestionForm lang={lang} pageTitle={pageTitle} catalog />
+	</div>
+</section>

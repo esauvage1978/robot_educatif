@@ -1,0 +1,15 @@
+---
+import IconRow from './IconRow.astro';
+
+export interface TrustItem {
+	icon: string;
+	title: string;
+	text: string;
+}
+
+interface Props {
+	items: TrustItem[];
+}
+const { items } = Astro.props;
+---
+<IconRow variant="trust" trust={items} />

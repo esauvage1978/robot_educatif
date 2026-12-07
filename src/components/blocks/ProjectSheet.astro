@@ -1,0 +1,59 @@
+---
+import { withBase } from '../../lib/siteUrl';
+
+interface Part {
+	name: string;
+	qty?: string;
+	note?: string;
+	href?: string;
+	price?: string;
+}
+interface Budget {
+	label: string;
+	total: string;
+	highlight?: boolean;
+}
+interface Props {
+	title: string;
+	parts: Part[];
+	budgets: Budget[];
+	diagramSrc?: string;
+	diagramAlt?: string;
+}
+const { title, parts, budgets, diagramSrc, diagramAlt } = Astro.props;
+const diag = diagramSrc ? (diagramSrc.startsWith('http') ? diagramSrc : withBase(diagramSrc)) : null;
+---
+<section class="blk-project-sheet re-art" aria-labelledby="blk-project-title">
+	<h2 id="blk-project-title" class="re-art__title">{title}</h2>
+	<div class="blk-project-sheet__grid">
+		<div>
+			<h3 class="blk-project-sheet__sub">Liste de matériel</h3>
+			<ul class="blk-project-sheet__parts">
+				{parts.map((p) => (
+					<li>
+						{p.href ? <a href={withBase(p.href)}>{p.name}</a> : p.name}
+						{p.qty && <span class="blk-project-sheet__qty">×{p.qty}</span>}
+						{p.price && <span class="blk-project-sheet__price">{p.price}</span>}
+						{p.note && <span class="blk-project-sheet__note">{p.note}</span>}
+					</li>
+				))}
+			</ul>
+		</div>
+		<div>
+			<h3 class="blk-project-sheet__sub">Budgets (3 niveaux)</h3>
+			<ul class="blk-project-sheet__budgets">
+				{budgets.map((b) => (
+					<li class:list={[b.highlight && 'is-highlight']}>
+						<span>{b.label}</span>
+						<strong>{b.total}</strong>
+					</li>
+				))}
+			</ul>
+		</div>
+	</div>
+	{diag && (
+		<figure class="blk-project-sheet__diagram">
+			<img src={diag} alt={diagramAlt || 'Schéma du montage'} loading="lazy" decoding="async" width="720" height="480" />
+		</figure>
+	)}
+</section>

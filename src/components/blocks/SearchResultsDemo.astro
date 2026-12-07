@@ -1,0 +1,49 @@
+---
+import { withBase } from '../../lib/siteUrl';
+import ReIcon from '../icons/ReIcon.astro';
+
+interface Filter {
+	id: string;
+	label: string;
+	active?: boolean;
+}
+interface Result {
+	kicker: string;
+	title: string;
+	href: string;
+	snippet: string;
+	featured?: boolean;
+}
+interface Props {
+	query?: string;
+	filters: Filter[];
+	results: Result[];
+}
+const { query = '', filters, results } = Astro.props;
+---
+<section class="blk-search-demo" aria-labelledby="blk-search-demo-title">
+	<h2 id="blk-search-demo-title" class="visually-hidden">Résultats de recherche (démo)</h2>
+	<div class="blk-search-demo__bar">
+		<ReIcon name="spark" size={22} />
+		<input type="search" value={query} readonly aria-label="Recherche" class="blk-search-demo__input" />
+	</div>
+	<div class="blk-search-demo__filters" role="list">
+		{filters.map((f) => (
+			<button type="button" class:list={['blk-search-demo__chip', f.active && 'is-on']} role="listitem">
+				{f.label}
+			</button>
+		))}
+	</div>
+	<ul class="blk-search-demo__results">
+		{results.map((r) => (
+			<li class:list={[r.featured && 'blk-search-demo__featured']}>
+				<a href={withBase(r.href)}>
+					<span class="blk-search-demo__kicker">{r.kicker}</span>
+					<strong>{r.title}</strong>
+					<p>{r.snippet}</p>
+				</a>
+			</li>
+		))}
+	</ul>
+	<p class="blk-search-demo__note">Démo visuelle — la logique Pagefind / facettes reste à brancher.</p>
+</section>

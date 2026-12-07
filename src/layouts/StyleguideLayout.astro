@@ -1,0 +1,22 @@
+---
+import '../styles/global.css';
+import '../styles/blocks.css';
+import '../styles/article-refonte.css';
+import '../styles/guide-template.css';
+import '../styles/styleguide.css';
+import BaseHead from '../components/BaseHead.astro';
+---
+<!doctype html>
+<html lang="fr">
+	<head>
+		<BaseHead
+			title="Catalogue de blocs — ROBOT éducatif (interne)"
+			description="Prévisualisation des composants réutilisables de la refonte visuelle."
+			noIndex={true}
+		/>
+		<meta name="robots" content="noindex, nofollow" />
+	</head>
+	<body class="sg-page article-refonte--on" data-pagefind-ignore="all">
+		<slot />
+	</body>
+</html>

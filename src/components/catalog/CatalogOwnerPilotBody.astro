@@ -1,0 +1,19 @@
+---
+import CatalogBodyWrap from './CatalogBodyWrap.astro';
+import CatalogOwnerHtml from './CatalogOwnerHtml.astro';
+import { parseOwnerTocItems } from '../../lib/catalogOwnerHtml.mjs';
+import type { TocItem } from './CatalogArticleToc.astro';
+
+interface Props {
+	bundle: 'full6' | 'homey7';
+	toc?: TocItem[];
+}
+
+const { bundle, toc } = Astro.props;
+const items = toc?.length ? toc : parseOwnerTocItems(bundle);
+---
+
+<CatalogBodyWrap catalog items={items}>
+	<CatalogOwnerHtml bundle={bundle} part="main" />
+	<CatalogOwnerHtml bundle={bundle} part="engage" />
+</CatalogBodyWrap>
