@@ -508,9 +508,9 @@
 	border-radius: var(--re-radius-lg, 17px);
 }
 
-@media (max-width: 560px) {
+@media (max-width: 780px) {
 	.re-tested__card {
-		grid-template-columns: 1fr;
+		grid-template-columns: 1fr !important;
 	}
 	.re-tested__media {
 		max-width: none;
@@ -518,6 +518,64 @@
 	.re-tested__media img {
 		max-height: 200px;
 		margin: 0 auto;
+	}
+	.re-tested__body,
+	.re-tested__card :where(p, li, span, a, strong, div) {
+		min-width: 0;
+		overflow-wrap: anywhere;
+		word-break: normal;
+	}
+	.re-review-grid .re-buy-separate .product-box {
+		flex-direction: column;
+		align-items: stretch;
+	}
+	.re-review-grid .re-buy-separate .product-stage {
+		flex: none;
+		width: 100%;
+		max-width: none;
+	}
+	.re-review-grid .re-buy-separate .product-body,
+	.re-review-grid .re-buy-separate .product-copy,
+	.re-review-grid .re-buy-separate .product-top {
+		min-width: 0;
+		overflow-wrap: anywhere;
+		word-break: normal;
+	}
+	.re-steps--cards {
+		grid-template-columns: 1fr !important;
+	}
+	.article-refonte--on .re-unbox-gallery {
+		grid-template-columns: 1fr !important;
+	}
+	.article-refonte--on .re-quick-answer--split {
+		grid-template-columns: 1fr !important;
+	}
+	.article-refonte--on .re-quick-answer--split .re-quick-answer__media {
+		grid-column: 1;
+		grid-row: auto;
+	}
+	.re-inbox__grid {
+		grid-template-columns: 1fr !important;
+	}
+	.re-takeaways {
+		grid-template-columns: 1fr !important;
+	}
+	.re-art :where(p, li, span, a, dd, dt) {
+		min-width: 0;
+		overflow-wrap: anywhere;
+		word-break: normal;
+	}
+	.re-review-alert {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+	.re-review-alert :global(img) {
+		width: 88px;
+		max-width: 88px;
+	}
+	.re-review-alert .re-art-alert__text {
+		flex: none;
+		width: 100%;
 	}
 }
 
@@ -762,15 +820,22 @@
 .guide-tpl--refonte .gp-card__media {
 	max-width: none;
 	aspect-ratio: auto;
-	min-height: 200px;
-	padding: 1.25rem;
-	background: linear-gradient(180deg, #f4f7fa 0%, #fff 100%);
+	min-height: 220px;
+	padding: 0.75rem 1rem 0.25rem;
+	background: transparent;
+	border: none;
+	display: flex;
+	align-items: flex-end;
+	justify-content: center;
 }
 .guide-tpl--refonte .gp-card__media img {
-	max-height: 200px;
+	max-height: 250px;
 	width: auto;
+	max-width: 100%;
 	margin: 0 auto;
 	object-fit: contain;
+	background: transparent;
+	filter: drop-shadow(0 10px 22px rgba(16, 28, 50, 0.14));
 }
 .guide-tpl--refonte .gp-card__body {
 	padding: 1rem 1.15rem 1.25rem;
@@ -811,13 +876,14 @@
 	gap: 0.75rem;
 }
 .guide-tpl--refonte .re-quick-picks__thumb {
-	width: 88px;
-	height: 88px;
+	width: 92px;
+	height: 92px;
 	object-fit: contain;
-	border-radius: 12px;
-	background: linear-gradient(180deg, #f4f7fa 0%, #fff 100%);
-	padding: 0.35rem;
+	border-radius: 0;
+	background: transparent;
+	padding: 0;
 	flex: none;
+	filter: drop-shadow(0 6px 14px rgba(16, 28, 50, 0.12));
 }
 .guide-tpl--refonte .re-quick-picks__copy {
 	min-width: 0;
@@ -942,11 +1008,13 @@
 }
 .re-review-alert :global(img) {
 	width: 96px;
+	max-width: 96px;
 	height: auto;
 	flex: none;
+	object-fit: contain;
 }
 .re-review-alert .re-art-alert__text {
-	flex: 1;
+	flex: 1 1 auto;
 	min-width: 0;
 	overflow-wrap: anywhere;
 	word-break: normal;
@@ -1043,7 +1111,18 @@
 
 @media (max-width: 1023px) {
 	.article-refonte--on .re-quick-answer--split {
-		grid-template-columns: 1fr;
+		grid-template-columns: minmax(0, 1fr) !important;
+	}
+	.article-refonte--on .re-quick-answer--split .re-quick-answer__col {
+		grid-column: 1;
+		min-width: 0;
+		width: 100%;
+	}
+	.article-refonte--on .re-quick-answer--split .re-quick-answer__media {
+		grid-column: 1;
+		grid-row: auto;
+		width: 100%;
+		max-width: 100%;
 	}
 	.article-refonte--on .re-unbox-gallery {
 		grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1063,6 +1142,14 @@
 	}
 	.guide-tpl--refonte .gt-products__list {
 		grid-template-columns: 1fr;
+	}
+}
+@media (max-width: 780px) {
+	.guide-tpl--refonte .re-quick-picks {
+		grid-template-columns: 1fr !important;
+	}
+	.guide-tpl--refonte .gt-products__list {
+		grid-template-columns: 1fr !important;
 	}
 }
 @media (max-width: 560px) {

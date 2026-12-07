@@ -63,7 +63,7 @@ export const guideRobotEnfant5Ans: GuideTemplate = {
 			kicker: 'Learning Resources · robot de sol programmable',
 			asin: 'B083T58PKM',
 			ean: '0765023029383',
-			image: '/images/products/botley-2.webp',
+			image: '/images/products/cutouts/botley-2.webp',
 			imageAlt: 'Robot Botley 2.0 de Learning Resources avec sa télécommande à flèches',
 			imageWidth: 600,
 			imageHeight: 600,
@@ -80,7 +80,7 @@ export const guideRobotEnfant5Ans: GuideTemplate = {
 			kicker: 'Learning Resources · kit souris et labyrinthe',
 			asin: 'B01A5YMCH4',
 			ean: '0765023028317',
-			image: '/images/products/code-and-go-souris.webp',
+			image: '/images/products/cutouts/code-and-go-souris.webp',
 			imageAlt: 'Souris robot Code & Go de Learning Resources avec son labyrinthe modulable',
 			imageWidth: 600,
 			imageHeight: 600,
@@ -123,13 +123,13 @@ export const guideRobotEnfant5Ans: GuideTemplate = {
 	quickPicks: [
 		{
 			kind: 'best',
-			image: '/images/products/botley-2.webp',
+			image: '/images/products/cutouts/botley-2.webp',
 			imageAlt: 'Robot Botley 2.0 de Learning Resources',
 			text: '<strong>Botley 2.0</strong> — défis et obstacles dès 5 ans, programmation sans écran à la télécommande.',
 		},
 		{
 			kind: 'budget',
-			image: '/images/products/code-and-go-souris.webp',
+			image: '/images/products/cutouts/code-and-go-souris.webp',
 			imageAlt: 'Souris robot Code & Go de Learning Resources',
 			text: '<strong>Code &amp; Go</strong> — souris et labyrinthe modulable, entrée douce dès 4 ans.',
 		},
