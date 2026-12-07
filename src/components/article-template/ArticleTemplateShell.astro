@@ -67,9 +67,11 @@ const hasMedia = Astro.slots.has('media');
 const hasMeta = Astro.slots.has('meta');
 const hasBefore = Astro.slots.has('before');
 const hasEngageRow = Astro.slots.has('engage-row');
+const refonteShell = variant === 'domotique-refonte';
+const heroMedia = hasMedia && !refonteShell;
 ---
 
-<main class:list={['guide-tpl', 'guide-tpl--article']} data-guide-template={`${variant}-v1`}>
+<main class:list={['guide-tpl', 'guide-tpl--article', refonteShell && 'guide-tpl--refonte']} data-guide-template={`${variant}-v1`}>
 	<div class="gt-wrap">
 		{Astro.slots.has('breadcrumb') ? (
 			<slot name="breadcrumb" />
@@ -91,11 +93,11 @@ const hasEngageRow = Astro.slots.has('engage-row');
 			)
 		)}
 
-		<header class:list={['gt-hero', !hasMedia && 'gt-hero--text']}>
+		<header class:list={['gt-hero', !heroMedia && 'gt-hero--text', refonteShell && 'gt-hero--refonte']}>
 			<div class="gt-hero__text">
 				<slot name="kicker" />
 				<h1 class="gt-title">{title}</h1>
-				{description && <p class="gt-lede">{description}</p>}
+				{description && refonteShell ? <p class="gt-lede-pill">{description}</p> : description ? <p class="gt-lede">{description}</p> : null}
 				<div class="gt-author gt-author--byline"><slot name="byline" /></div>
 				{hasMeta && (
 					<div class="gt-meta">
@@ -103,7 +105,7 @@ const hasEngageRow = Astro.slots.has('engage-row');
 					</div>
 				)}
 			</div>
-			{hasMedia && (
+			{heroMedia && (
 				<div class="gt-hero__media">
 					<slot name="media" />
 				</div>

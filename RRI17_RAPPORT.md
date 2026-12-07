@@ -204,3 +204,43 @@ Captures après corrections dans `C:\grokbot\affiliate-work\rri17-20261206\verif
 | Accueil FR 390 : CTA + compteur lisibles, portes sous le hero | OK (capture) |
 | Homey FR : titre sans serif beige, fiche produit testé horizontale | OK (capture + HTML `re-tested__card`) |
 | Guide 5 ans FR : H1 Space Grotesk, fond minéral | OK (capture) |
+
+---
+
+## Passe 6 — Très visuel (maquettes pack-v2)
+
+Date : 7 décembre 2026.
+
+### Résumé passe 6
+
+Alignement des **3 pages pilotes** sur les maquettes `pack-v2` (héros plein bandeau, B0T XL, tuiles pastel, cartes produit grandes, en-têtes bleu nuit articles, panneaux colorés) sans intégrer les PNG de maquette ni toucher aux autres pages.
+
+| Zone | Changements |
+|------|-------------|
+| **Accueil** | Héros diagonal 3 colonnes (texte + B0T ≈ 360 px + mBot2 cliquable + panneau domotique avec icônes flottantes), bande 4 univers pastel, sélection produits `pc--visual`, bande réassurance (textes existants des sections âges/produits/enseignants/auteur), projets « très image » + encart navy B0T `newsletter` vers les derniers guides. |
+| **Guide 5 ans** | En-tête poster navy + pastille chapeau, réponse 30 s avec illustration à droite, cartes points pastel, fiches produit 2 colonnes bord menthe/violet, titres surlignés. |
+| **Homey Pro** | Shell domotique `guide-tpl--refonte`, en-tête navy + pastille description, styles renforcés sur composants MDX existants (protocoles, étapes, FAQ, à retenir). |
+| **Commun** | `ReIcon.astro`, `HomeVisualDecor.astro`, taille mascotte `xl`, styles `article-refonte.css` étendus. |
+
+### Fichiers (passe 6)
+
+`src/components/home/HomeRefonte.astro`, `HomeVisualDecor.astro`, `src/components/icons/ReIcon.astro`, `Mascot.astro`, `ProductCardRe.astro`, `GuideArticleLayout.astro`, `ArticleTemplateShell.astro`, `DomotiquePost.astro`, `article-refonte.css`.
+
+### Preuves visuelles
+
+Captures : `C:\grokbot\affiliate-work\rri17-20261206\verif6\` (`apres-accueil-fr-ordinateur-page.png`, `apres-guide-age-5-ans-ordinateur-page.png`, `apres-article-homey-pro-ordinateur-page.png`, + mobile). Débordement horizontal **0** sur les 7 URLs témoins × 2 viewports.
+
+| Contrôle | Résultat |
+|----------|----------|
+| `npm run build` | OK |
+| `audit-refonte-parite.mjs dist` — accueils, guide 5 ans, Homey (FR/EN/DE/IT/ES) | OK |
+| Échecs audit | 2 pages promo ECOVACS Noël (écarts `/go/` vs `ref-avant` déjà présents hors lot pilote ; non modifiées en passe 6) |
+
+### Écarts assumés (maquette vs rendu)
+
+- H1 accueil et textes éditoriaux **inchangés** (pas le wording marketing des maquettes Canva).
+- Pas de carrousel avec flèches sur la sélection produits (grille 4 colonnes conservée pour parité).
+- Mention « Lien affilié » sous chaque carte accueil non ajoutée (parité compteur mentions vs `ref-avant`).
+- Formulaire newsletter : lien vers la liste des guides (aucun formulaire existant sur l’accueil).
+- Sections bas de page accueil (âges détaillés, enseignants, etc.) restent présentes mais moins « poster » que le haut de page.
+- Homey : maquettes téléphone/appli des encarts Wi-Fi déjà partiellement couvertes par les composants MDX ; affinage pixel-perfect reporté.

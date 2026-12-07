@@ -25,11 +25,15 @@ interface Props {
 	priceDate?: string;
 	priceOnLabel?: string;
 	noPhotoLabel?: string;
+	/** Accueil très visuel : grande photo, CTA jaune pleine largeur */
+	visual?: boolean;
+	affiliateShort?: string;
 }
 const p = Astro.props;
+const visual = Boolean(p.visual);
 const img = p.image ? (p.image.startsWith('http') ? p.image : withBase(p.image)) : '';
 ---
-<article class="pc product-card">
+<article class:list={['pc', 'product-card', visual && 'pc--visual']}>
 	<div class="pc__media">
 		{img ? (
 			<img src={img} alt={p.imageAlt || p.name} width="300" height="300" loading="lazy" decoding="async" />
@@ -52,8 +56,14 @@ const img = p.image ? (p.image.startsWith('http') ? p.image : withBase(p.image))
 			<p class="pc__price"><strong>{p.price}</strong>{p.priceDate && <span> · {p.priceOnLabel} {p.priceDate}</span>}</p>
 		)}
 		<div class="pc__actions">
-			{p.buyHref && <a class="re-btn re-btn--sm" href={p.buyHref} rel={p.buyRel || 'sponsored nofollow noopener'} target="_blank">{p.buyLabel}</a>}
+			{p.buyHref && (
+				<a class:list={['re-btn', visual ? '' : 're-btn--sm', visual && 'pc__buy']} href={p.buyHref} rel={p.buyRel || 'sponsored nofollow noopener'} target="_blank">
+					{p.buyLabel}
+					{visual && <span aria-hidden="true"> ↗</span>}
+				</a>
+			)}
 			{p.guideHref && <a class="re-link pc__guide" href={withBase(p.guideHref)}>{p.guideLabel}</a>}
+			{visual && p.buyHref && p.affiliateShort && <span class="pc__aff">{p.affiliateShort}</span>}
 		</div>
 	</div>
 </article>
@@ -76,4 +86,41 @@ const img = p.image ? (p.image.startsWith('http') ? p.image : withBase(p.image))
 	.pc__price strong { color: var(--re-ink); font-size: 1rem; }
 	.pc__actions { margin-top: auto; padding-top: 0.5rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; }
 	.pc__guide { font-size: var(--re-fs-sm); }
+	.pc--visual {
+		border-radius: var(--re-radius-lg, 20px);
+		box-shadow: 0 12px 36px rgba(16, 28, 50, 0.1);
+	}
+	.pc--visual .pc__media {
+		aspect-ratio: auto;
+		min-height: 150px;
+		padding: 1.1rem;
+		background: linear-gradient(180deg, #f4f7fa 0%, #fff 100%);
+	}
+	.pc--visual .pc__media img {
+		max-height: 140px;
+		width: auto;
+		max-width: 100%;
+		margin: 0 auto;
+		object-fit: contain;
+	}
+	.pc--visual .pc__name {
+		font-family: var(--font-heading);
+		font-size: 1.08rem;
+	}
+	.pc--visual .pc__price strong {
+		font-size: 1.45rem;
+	}
+	.pc--visual .pc__actions {
+		flex-direction: column;
+		align-items: stretch;
+	}
+	.pc--visual .pc__buy {
+		justify-content: center;
+		width: 100%;
+	}
+	.pc--visual .pc__aff {
+		text-align: center;
+		font-size: var(--re-fs-xs);
+		color: var(--re-muted);
+	}
 </style>

@@ -404,3 +404,247 @@
 	font-size: 1rem;
 	line-height: 1.65;
 }
+
+/* —— Guide poster (pilote très visuel) —— */
+.guide-tpl--refonte .gt-hero--refonte {
+	display: block;
+	margin: 0 -0.5rem 1.75rem;
+	padding: clamp(1.75rem, 4vw, 2.75rem) clamp(1.25rem, 4vw, 2rem) 1.5rem;
+	border-radius: 0 0 24px 24px;
+	background: linear-gradient(135deg, #101c32 0%, #1a2f52 55%, #101c32 100%);
+	color: #fff;
+	position: relative;
+	overflow: hidden;
+}
+.guide-tpl--refonte .gt-hero--refonte .gt-title {
+	color: #fff !important;
+	text-align: center;
+	font-size: clamp(1.75rem, 4vw, 2.65rem);
+	max-width: 22ch;
+	margin-inline: auto;
+	text-wrap: balance;
+}
+.guide-tpl--refonte .gt-hero--refonte .gt-lede-pill {
+	display: inline-block;
+	margin: 0.85rem auto 1rem;
+	padding: 0.45rem 1rem;
+	border-radius: 999px;
+	background: var(--re-mint, #48e5cb);
+	color: var(--art-ink);
+	font-weight: 700;
+	font-size: 0.92rem;
+	text-align: center;
+	max-width: 36rem;
+	line-height: 1.45;
+}
+.guide-tpl--refonte .gt-hero--refonte .gt-hero__text {
+	text-align: center;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.guide-tpl--refonte .gt-hero--refonte .gt-author {
+	justify-content: center;
+	color: #d8e4ed;
+}
+.guide-tpl--refonte .gt-hero--refonte .gt-author__name a,
+.guide-tpl--refonte .gt-hero--refonte .gt-author__role,
+.guide-tpl--refonte .gt-hero--refonte .gt-author__meta {
+	color: #c3d0df;
+}
+.guide-tpl--refonte .gt-hero__deco {
+	position: absolute;
+	top: 1rem;
+	right: 1.25rem;
+	color: var(--re-yellow, #ffd35a);
+	font-size: 1.25rem;
+	opacity: 0.85;
+}
+.guide-tpl--refonte .gt-answer.gt-answer--refonte {
+	display: grid;
+	grid-template-columns: auto minmax(0, 1fr) minmax(200px, 380px);
+	gap: 1.25rem;
+	align-items: center;
+	padding: 1.35rem 1.4rem;
+	background: #fff;
+	border: 1px solid var(--art-line);
+	border-left: none;
+	border-radius: 22px;
+	box-shadow: 0 10px 32px rgba(16, 28, 50, 0.07);
+}
+.guide-tpl--refonte .gt-answer__title {
+	display: inline;
+	background: linear-gradient(180deg, transparent 55%, #fff6d6 55%);
+	padding: 0 0.2rem;
+	font-size: 1.35rem !important;
+}
+.guide-tpl--refonte .gt-answer__icon {
+	width: 52px;
+	height: 52px;
+	border-radius: 50%;
+	background: var(--re-yellow, #ffd35a);
+	display: grid;
+	place-items: center;
+}
+.guide-tpl--refonte .gt-answer__media {
+	margin: 0;
+}
+.guide-tpl--refonte .gt-answer__media img {
+	width: 100%;
+	height: auto;
+	border-radius: 18px;
+	object-fit: cover;
+	max-height: 280px;
+}
+.guide-tpl--refonte .gt-answer__ctas {
+	grid-column: 1 / -1;
+}
+.guide-tpl--refonte .gt-answer__body :where(mark, strong) {
+	background: var(--art-mint-bg);
+	padding: 0 0.2rem;
+	border-radius: 4px;
+}
+.guide-tpl--refonte .gt-points__grid .gt-point {
+	border-radius: 20px;
+	padding: 1.1rem 1.15rem 1.2rem;
+	border-width: 1px;
+	min-height: 9rem;
+}
+.guide-tpl--refonte .gt-points__grid .gt-point:nth-child(1) {
+	background: #ffece6;
+	border-color: #ffb4a8;
+}
+.guide-tpl--refonte .gt-points__grid .gt-point:nth-child(2) {
+	background: #eee9ff;
+	border-color: #c4b5ff;
+}
+.guide-tpl--refonte .gt-points__grid .gt-point:nth-child(3) {
+	background: #fff6d6;
+	border-color: #ffd35a;
+}
+.guide-tpl--refonte .gt-points__grid .gt-point:nth-child(4) {
+	background: #e1faf5;
+	border-color: #48e5cb;
+}
+.guide-tpl--refonte .gt-point__icon {
+	width: 56px;
+	height: 56px;
+	border-radius: 16px;
+	background: #fff;
+	box-shadow: 0 4px 12px rgba(16, 28, 50, 0.08);
+}
+.guide-tpl--refonte .gt-h2 {
+	font-family: var(--font-heading, 'Space Grotesk', system-ui, sans-serif);
+	font-size: clamp(1.35rem, 2.8vw, 1.75rem);
+	background: linear-gradient(180deg, transparent 58%, #e1faf5 58%);
+	display: inline;
+	padding: 0 0.15rem;
+}
+.guide-tpl--refonte .gt-products__list {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1.25rem;
+}
+.guide-tpl--refonte .gp-card {
+	grid-template-columns: 1fr;
+	border-radius: 22px;
+	overflow: hidden;
+	padding: 0;
+	border-width: 3px;
+	box-shadow: 0 14px 40px rgba(16, 28, 50, 0.1);
+}
+.guide-tpl--refonte .gp-card:first-child {
+	border-color: var(--re-mint-strong, #087c73);
+}
+.guide-tpl--refonte .gp-card:last-child {
+	border-color: #6b4fd4;
+}
+.guide-tpl--refonte .gp-card__media {
+	max-width: none;
+	aspect-ratio: auto;
+	min-height: 200px;
+	padding: 1.25rem;
+	background: linear-gradient(180deg, #f4f7fa 0%, #fff 100%);
+}
+.guide-tpl--refonte .gp-card__media img {
+	max-height: 200px;
+	width: auto;
+	margin: 0 auto;
+	object-fit: contain;
+}
+.guide-tpl--refonte .gp-card__body {
+	padding: 1rem 1.15rem 1.25rem;
+}
+.guide-tpl--refonte .gp-card__cta {
+	padding: 0 1.15rem 1.25rem;
+}
+.guide-tpl--refonte .gp-card__amazon-price strong {
+	font-size: 1.75rem;
+	color: var(--art-ink);
+}
+.guide-tpl--refonte .gp-btn--primary {
+	border-radius: 14px !important;
+	font-size: 1rem !important;
+	padding: 0.75rem 1.25rem !important;
+}
+
+.article-refonte--on .article-header--refonte,
+.guide-tpl--refonte + .article-header--refonte {
+	background: var(--art-ink);
+	color: #fff;
+	padding: clamp(1.5rem, 3vw, 2.5rem) clamp(1rem, 4vw, 2rem);
+	border-radius: 0 0 22px 22px;
+	margin-bottom: 1.5rem;
+}
+.article-refonte--on .domo-refonte-hero .article-header h1 {
+	color: #fff;
+	text-align: center;
+	font-size: clamp(1.65rem, 3.5vw, 2.5rem);
+}
+.re-tested__card {
+	border-radius: 20px;
+}
+.re-protocols__tag {
+	border-radius: 12px;
+	padding: 0.45rem 0.7rem;
+	font-size: 0.72rem;
+}
+.re-step {
+	border-radius: 16px;
+}
+.re-step::before {
+	background: #087c73;
+	color: #fff;
+	width: 2.5rem;
+	height: 2.5rem;
+}
+.re-faq-express li {
+	padding: 0.65rem 0.85rem;
+	border-radius: 12px;
+	background: #fff;
+	border: 1px solid var(--art-line);
+	margin: 0.5rem 0;
+}
+.re-takeaway {
+	border-radius: 18px;
+	background: var(--art-mint-bg);
+}
+.re-trouble__fix {
+	border-radius: 14px;
+	background: #e8f8f0;
+}
+
+@media (max-width: 900px) {
+	.guide-tpl--refonte .gt-answer {
+		grid-template-columns: 1fr;
+	}
+	.guide-tpl--refonte .gt-products__list {
+		grid-template-columns: 1fr;
+	}
+}
+@media (max-width: 560px) {
+	.guide-tpl--refonte .gt-hero--refonte {
+		margin-inline: 0;
+		border-radius: 0 0 18px 18px;
+	}
+}
