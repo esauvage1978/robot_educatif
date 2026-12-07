@@ -103,11 +103,21 @@ const latestAllLabel = t.latest?.all;
 					<strong>{univers.items[0]?.title || v2.pillarRobotTitle}</strong>
 					<p>{univers.items[0]?.text}</p>
 				</div>
-				<div class="rh__halo" aria-hidden="true" />
-				<Mascot variant="accueil" size="xl" alt="" class="rh__mascot-xl" eager />
-				{hero && (
-					hero.href ? (
-						<a class="rh__robot-link" href={href(hero.href)} rel="sponsored nofollow noopener" target={hero.href.startsWith('/') ? undefined : '_blank'}>
+				<div class="rh__bot-stage">
+					{hero && (
+						hero.href ? (
+							<a class="rh__robot-link" href={href(hero.href)} rel="sponsored nofollow noopener" target={hero.href.startsWith('/') ? undefined : '_blank'}>
+								<img
+									class="rh__robot-photo"
+									src={withBase(hero.image)}
+									alt={hero.name}
+									width="280"
+									height="200"
+									loading="eager"
+									decoding="async"
+								/>
+							</a>
+						) : (
 							<img
 								class="rh__robot-photo"
 								src={withBase(hero.image)}
@@ -117,19 +127,13 @@ const latestAllLabel = t.latest?.all;
 								loading="eager"
 								decoding="async"
 							/>
-						</a>
-					) : (
-						<img
-							class="rh__robot-photo"
-							src={withBase(hero.image)}
-							alt={hero.name}
-							width="280"
-							height="200"
-							loading="eager"
-							decoding="async"
-						/>
-					)
-				)}
+						)
+					)}
+					<div class="rh__bot-mascot">
+						<div class="rh__halo" aria-hidden="true" />
+						<Mascot variant="accueil" size="xl" alt="" class="rh__mascot-xl" eager />
+					</div>
+				</div>
 			</div>
 			<div class="rh__col rh__col--domo">
 				<article class="rh__domo-panel">
@@ -221,7 +225,7 @@ const latestAllLabel = t.latest?.all;
 								ages={p.ages}
 								agesLabel={t.products?.ages || ''}
 								summary={p.summary}
-								facts={p.facts}
+								facts={(p.facts || []).slice(0, 1)}
 								codeLabel={t.products?.code}
 								langs={p.langs}
 								tags={(p.tags || []).map((k: string) => t.products?.tags[k]).filter(Boolean)}
@@ -655,7 +659,13 @@ const latestAllLabel = t.latest?.all;
 		gap: clamp(0.75rem, 2.5vw, 1.5rem);
 		align-items: end;
 	}
-	.rh__col--text { align-self: center; padding-bottom: 0.5rem; }
+	.rh__col--text {
+		align-self: center;
+		padding-bottom: 0.5rem;
+		position: relative;
+		z-index: 4;
+		min-width: 0;
+	}
 	.rh__col--bot {
 		position: relative;
 		display: flex;
@@ -663,17 +673,41 @@ const latestAllLabel = t.latest?.all;
 		align-items: center;
 		justify-content: flex-end;
 		min-height: clamp(300px, 36vw, 400px);
+		z-index: 2;
+		min-width: 0;
+		overflow: visible;
+	}
+	.rh__bot-stage {
+		position: relative;
+		z-index: 2;
+		display: flex;
+		align-items: flex-end;
+		justify-content: center;
+		gap: 0.15rem;
+		width: 100%;
+		max-width: 420px;
+		margin: 0 auto;
+		padding-top: 2.5rem;
+	}
+	.rh__bot-mascot {
+		position: relative;
+		flex: 1 1 auto;
+		min-width: 0;
+		display: flex;
+		justify-content: center;
+		align-items: flex-end;
 	}
 	.rh__halo {
 		position: absolute;
-		width: min(90%, 320px);
+		width: min(88%, 300px);
 		aspect-ratio: 1;
 		border-radius: 50%;
-		background: radial-gradient(circle, rgba(72, 229, 203, 0.35) 0%, transparent 68%);
-		top: 5%;
+		background: radial-gradient(circle, rgba(72, 229, 203, 0.38) 0%, transparent 68%);
+		top: 0;
 		left: 50%;
 		transform: translateX(-50%);
 		filter: blur(2px);
+		pointer-events: none;
 	}
 	.rh__mascot-xl {
 		position: relative;
@@ -687,24 +721,28 @@ const latestAllLabel = t.latest?.all;
 		position: relative;
 		z-index: 3;
 		display: block;
-		margin-top: -2.75rem;
-		max-width: min(300px, 92%);
+		flex: 0 1 38%;
+		max-width: 150px;
+		margin: 0 0 0.35rem;
+		align-self: flex-end;
 	}
 	.rh__robot-photo {
 		width: 100%;
 		height: auto;
 		object-fit: contain;
-		background: transparent;
+		background: transparent !important;
 		border: none;
 		box-shadow: none;
+		border-radius: 0;
 		filter: drop-shadow(0 14px 28px rgba(0, 0, 0, 0.35));
 	}
 	.rh__robotique-panel {
 		position: absolute;
-		z-index: 4;
-		left: -18%;
-		top: 8%;
-		transform: rotate(-14deg);
+		z-index: 5;
+		left: 12%;
+		right: auto;
+		top: 6%;
+		transform: rotate(-11deg);
 		display: flex;
 		flex-direction: column;
 		align-items: flex-start;
@@ -744,7 +782,9 @@ const latestAllLabel = t.latest?.all;
 	.rp__carousel .rp--carousel { display: flex; gap: 1rem; }
 	.rs--compact { padding: clamp(1.25rem, 2.5vw, 2rem) clamp(1rem, 4vw, 2rem); }
 	.rs--picks.rs--compact .rp { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-	.rs--picks.rs--compact .pc--visual .pc__media img { max-height: 120px; }
+	.rs--picks.rs--compact .pc--visual .pc__media img { max-height: 156px; }
+	.rs--picks.rs--compact .pc--visual .pc__facts { display: none; }
+	.rs--picks.rs--compact .pc--visual .pc__tags { display: none; }
 	.rs__in--catalog { display: flex; flex-wrap: wrap; align-items: center; gap: 0.65rem 1.25rem; }
 	.rs__compact-title { font-family: var(--font-heading); margin: 0; font-size: 1.2rem; color: var(--re-ink); }
 	.rs__compact-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.65rem 1rem; margin-left: auto; }

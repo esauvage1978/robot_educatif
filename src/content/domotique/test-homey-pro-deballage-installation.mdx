@@ -77,7 +77,7 @@ export const Photo = ({src, alt, caption, portrait}) => (
 </div>
 
 <div class="re-review-alert" role="note">
-  <Mascot variant="alerte" size="md" alt="" />
+  <Mascot variant="alerte" size="tip" alt="" />
   <div class="re-art-alert__text">
     <p><strong>L'adaptateur Ethernet n'est pas dans ce carton.</strong> Le grand modèle n'a pas de prise RJ45 : pour une liaison filaire, il faut le Homey Pro Ethernet Adapter, vendu à part. Le Wi-Fi suffit pour démarrer.</p>
   </div>
@@ -108,12 +108,32 @@ export const Photo = ({src, alt, caption, portrait}) => (
 
 <StepCards
   lang="fr"
-  title="Brancher et installer en 4 étapes"
+  title="Installation en 4 étapes"
   steps={[
-    { text: "Brancher l'adaptateur Ethernet acheté à part sur le Homey Pro, puis le câble réseau vers mon <strong>switch Netgear GS108</strong>, et enfin l'alimentation." },
-    { text: "Ouvrir l'appli Homey, choisir le Wi-Fi de la box si le filaire n'est pas reconnu tout de suite." },
-    { text: 'Configurer la maison : nombre de niveaux, pièces et icônes (rez-de-chaussée et étage chez moi).' },
-    { text: "Vérifier la connexion du hub avant d'ajouter des appareils — voir le guide <a href=\"/domotique/protocoles-domotique-zigbee-wifi-thread-matter/\">Zigbee, Wi-Fi, Thread ou Matter</a>." },
+    {
+      title: 'Brancher le boîtier',
+      image: '/images/domotique/homey/homey-pro-contenu-adaptateur-ethernet.webp',
+      imageAlt: 'Homey Pro branché sur l’adaptateur Ethernet et l’alimentation',
+      text: "Brancher l'adaptateur Ethernet acheté à part sur le Homey Pro, puis le câble réseau vers mon <strong>switch Netgear GS108</strong>, et enfin l'alimentation.",
+    },
+    {
+      title: "Lancer l'appli Homey",
+      image: '/images/domotique/homey/homey-pro-guide-demarrage.webp',
+      imageAlt: 'Guide de démarrage Homey Pro avec QR code',
+      text: "Ouvrir l'appli Homey, choisir le Wi-Fi de la box si le filaire n'est pas reconnu tout de suite.",
+    },
+    {
+      title: 'Connecter le réseau',
+      image: '/images/domotique/homey/homey-pro-installation-switch-netgear.webp',
+      imageAlt: 'Homey Pro à côté du switch Netgear avec câbles Ethernet',
+      text: "Au début, j'ai eu l'impression que la prise <strong>RJ45</strong> n'était <strong>pas reconnue</strong> : l'appli insistait pour le Wi-Fi. J'ai fini par passer par le Wi-Fi de la Freebox.",
+    },
+    {
+      title: 'Configurer la maison',
+      image: '/images/domotique/homey/homey-pro-boite.webp',
+      imageAlt: 'Boîte du Homey Pro',
+      text: 'Configurer la maison : nombre de niveaux, pièces et icônes (rez-de-chaussée et étage chez moi). Vérifier la connexion du hub avant d’ajouter des appareils — voir le guide <a href="/domotique/protocoles-domotique-zigbee-wifi-thread-matter/">Zigbee, Wi-Fi, Thread ou Matter</a>.',
+    },
   ]}
 />
 

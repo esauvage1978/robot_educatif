@@ -5,7 +5,7 @@ const UI = {
 		testedProduct: 'Le produit testé',
 		inTheBox: 'Dans la boîte',
 		buySeparately: 'À acheter à part',
-		protocols: 'Protocoles pris en charge',
+		protocols: 'Les protocoles pris en charge',
 		steps: 'Installation en étapes',
 		troubleshoot: 'Ce qui a bloqué, ce qui a marché',
 		faqExpress: 'FAQ express',

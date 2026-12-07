@@ -18,9 +18,9 @@ interface Props {
 		| 'oups';
 	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
 	label?: string;
-	size?: 'sm' | 'md' | 'lg' | 'hero';
+	size?: 'sm' | 'tip' | 'md' | 'lg' | 'hero';
 }
-const { variant = 'idee', lang = 'fr', label, size = 'md' } = Astro.props;
+const { variant = 'idee', lang = 'fr', label, size = 'tip' } = Astro.props;
 const L = articleUi(lang);
 ---
 <aside class="re-art re-mascot-tip" aria-label={label ?? L.tip}>

@@ -314,7 +314,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 
 				<section class="gt-points" aria-labelledby="gt-points-title">
 					<h2 id="gt-points-title" class="gt-h2">{guide.pointsTitle}</h2>
-					{guide.pointsIntro && <p class="gt-section-intro">{guide.pointsIntro}</p>}
+					{guide.pointsIntro && !articleRefonte && <p class="gt-section-intro">{guide.pointsIntro}</p>}
 					<div class="gt-points__grid">
 						{guide.points.map((p) => (
 							<div class="gt-point">
