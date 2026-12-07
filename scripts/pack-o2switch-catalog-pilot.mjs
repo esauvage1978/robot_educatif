@@ -83,4 +83,11 @@ const manifestPath = path.join(outDir, 'o2switch-catalog-pilots-manifest.txt');
 fs.writeFileSync(manifestPath, manifest.sort().join('\n') + '\n');
 
 const stat = (p) => ({ path: p, bytes: fs.statSync(p).size });
-console.log(JSON.stringify({ delta: stat(deltaZip), full: stat(fullTar), manifest: manifestPath, files: manifest.length }, null, 2));
+const fullParts = fs
+	.readdirSync(outDir)
+	.filter((f) => f.startsWith('o2switch-dist-full.tar.gz.part-'))
+	.sort()
+	.map((f) => stat(path.join(outDir, f)));
+console.log(
+	JSON.stringify({ delta: stat(deltaZip), fullParts, manifest: manifestPath, files: manifest.length }, null, 2),
+);
