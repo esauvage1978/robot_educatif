@@ -1,9 +1,9 @@
 /**
- * Pilotes catalogue validés (blocs-robot-educatif.html) — uniquement ces pages FR.
+ * Catalogue validé (blocs-robot-educatif.html) — déployé sur tout le site.
  */
-import { DOMOTIQUE_SLUGS } from './domotiqueI18n.mjs';
+import { isCatalogActive, normalizeSitePath } from './catalogSite.mjs';
 
-/** Articles live avec gabarit catalogue (45 blocs). */
+/** Pages pilotes historiques (témoins visuels / scripts). */
 export const CATALOG_PILOT_FR_SLUGS = new Set([
 	'robot-enfant-4-ans',
 	'test-homey-pro-deballage-installation',
@@ -25,10 +25,7 @@ const HOMEY_I18N_SLUGS = new Set([
 ]);
 
 function normalizePath(pathname) {
-	return (pathname || '')
-		.replace(/^\/site_vitrine\/robot_educatif/, '')
-		.replace(/\/$/, '')
-		|| '/';
+	return normalizeSitePath(pathname);
 }
 
 export function slugFromPagePath(pathname) {
@@ -50,13 +47,12 @@ export function frSlugFromPagePath(pathname) {
 }
 
 export function isCatalogPilot({ slug, pathname, frontmatter } = {}) {
-	if (slug && CATALOG_PILOT_FR_SLUGS.has(slug)) return true;
-	const tail = slug || slugFromPagePath(pathname || '');
-	if (tail === 'robot-enfant-4-ans') return true;
-	if (tail === 'test-homey-pro-deballage-installation') return true;
-	const fr = frSlugFromPagePath(pathname || '');
-	return Boolean(fr && CATALOG_PILOT_FR_SLUGS.has(fr));
+	void slug;
+	void frontmatter;
+	return isCatalogActive(pathname || '');
 }
+
+export { isCatalogActive } from './catalogSite.mjs';
 
 /** Pilotes catalogue uniquement — ne pas activer sur les autres pages refonte legacy. */
 export function isArticleRefonte(opts = {}) {

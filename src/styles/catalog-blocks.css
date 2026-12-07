@@ -1120,15 +1120,18 @@
   font-family: var(--f-head, 'Baloo 2', 'Nunito', system-ui), sans-serif !important;
 }
 
+html.catalog-pilot main,
 body.catalog-pilot main {
   width: 100% !important;
   max-width: none !important;
   margin: 0 !important;
   padding: 0 !important;
 }
+html.catalog-pilot .site-header .header-bar,
 body.catalog-pilot .site-header .header-bar {
   max-width: var(--container) !important;
 }
+html.catalog-pilot .guide-tpl .gt-wrap,
 body.catalog-pilot .guide-tpl .gt-wrap {
   width: min(100%, var(--container)) !important;
   max-width: var(--container) !important;

@@ -40,7 +40,6 @@ import { categoryToSlug } from '../lib/categories';
 import { withBase } from '../lib/siteUrl';
 import type { GuideTemplate } from '../data/guideTemplates/types';
 import { isArticleRefonte, isCatalogPilot } from '../lib/articleRefonte.mjs';
-import CatalogPilotAssets from '../components/catalog/CatalogPilotAssets.astro';
 import ArticlePosterGuide from '../components/catalog/ArticlePosterGuide.astro';
 import CatalogBodyWrap from '../components/catalog/CatalogBodyWrap.astro';
 import CatalogProductCompare from '../components/catalog/CatalogProductCompare.astro';
@@ -190,7 +189,6 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 				<StructuredDataFaq items={faqSchema} />
 			</>
 		)}
-		{catalogPilot && <CatalogPilotAssets />}
 	</head>
 
 	<body class:list={['guide-tpl-body', articleRefonte && !catalogPilot && 'article-refonte--on', catalogPilot && 'catalog-pilot']}>

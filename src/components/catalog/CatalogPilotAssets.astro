@@ -1,5 +1,6 @@
 ---
 import '../../styles/catalog-blocks.css';
+import catalogExtra from '../../styles/catalog-extra.css?inline';
 import '../../styles/relightbox.css';
 import CatalogIconSprite from './CatalogIconSprite.astro';
 import { withBase } from '../../lib/siteUrl';
@@ -13,6 +14,47 @@ import { withBase } from '../../lib/siteUrl';
 />
 <script src={withBase('/relightbox.js')} defer></script>
 <script src={withBase('/catalog-article.js')} defer></script>
+<style is:global set:html={catalogExtra} />
+<script is:inline id="hotfix-stfit">
+	(function () {
+		function fit() {
+			var hs = [].slice.call(document.querySelectorAll('h2.st'));
+			if (!hs.length) return;
+			var min = 20,
+				sizes = [];
+			hs.forEach(function (h) {
+				var b = h.querySelector('.st-band');
+				h.style.fontSize = '';
+				if (b) b.style.whiteSpace = 'nowrap';
+				var host = h.closest('.ans') || h.parentElement,
+					box = host.getBoundingClientRect().width - (host === h.parentElement ? 26 : 52),
+					fs = parseFloat(getComputedStyle(h).fontSize);
+				while (h.scrollWidth > box && fs > min) {
+					fs -= 0.5;
+					h.style.fontSize = fs + 'px';
+				}
+				sizes.push(h.scrollWidth > box ? null : fs);
+			});
+			var ok = sizes.filter(function (s) {
+				return s !== null;
+			});
+			var g = ok.length ? Math.min.apply(null, ok) : min;
+			hs.forEach(function (h, k) {
+				var b = h.querySelector('.st-band');
+				h.style.fontSize = g + 'px';
+				if (sizes[k] === null && b) b.style.whiteSpace = '';
+			});
+		}
+		if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+		window.addEventListener('load', fit);
+		var t;
+		window.addEventListener('resize', function () {
+			clearTimeout(t);
+			t = setTimeout(fit, 120);
+		});
+		fit();
+	})();
+</script>
 <style is:global>
 	.catalog-pilot {
 		--container: 1280px;

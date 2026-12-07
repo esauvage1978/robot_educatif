@@ -7,6 +7,7 @@ import ManusoOutboundClickTracker from './ManusoOutboundClickTracker.astro';
 import ManusoAmazonChoice from './ManusoAmazonChoice.astro';
 import PagePathViewTracker from './PagePathViewTracker.astro';
 import { withBase } from '../lib/siteUrl';
+import { isCatalogActive } from '../lib/catalogSite.mjs';
 
 interface Props {
 	/** Pages article : true pour ne pas doubler les vues (déjà comptées par ArticleEngagement). */
@@ -71,6 +72,7 @@ const partnershipHref = isNl
 				: isAnglo
 					? withBase('/en/partnership/')
 					: withBase('/partenariat/');
+const catalogFooter = isCatalogActive(_p);
 const bfHref = isNl
 	? '/en/black-friday/'
 	: isDe
@@ -88,8 +90,8 @@ const bfHref = isNl
 						: '/black-friday/';
 ---
 
-<footer data-pagefind-ignore="all">
-	<div class="footer-inner">
+<footer class:list={[catalogFooter && 'rx-footer']} data-pagefind-ignore="all">
+	<div class:list={['footer-inner', catalogFooter && 'ft']}>
 		<div class="footer-brand">
 			<BrandLogo variant="onDark" width={230} />
 			<p class="footer-tagline">{isNl ? "Kiezen en leren met de juiste educatieve robots" : isIt ? "Scegliere e imparare con i robot educativi giusti" : isEs ? "Elegir y aprender con los robots educativos adecuados" : isDe ? "Mit den richtigen Lernrobotern auswählen und lernen" : isAnglo ? "Choosing and learning with the right educational robots" : "Choisir et apprendre avec les bons robots éducatifs"}</p>

@@ -27,7 +27,6 @@ import { withImageVersion } from '../lib/imageVersion';
 import { getIllustration } from '../lib/illustration';
 import { resolveArticleOgImage } from '../lib/articleOgImage.mjs';
 import { isArticleRefonte, isCatalogPilot } from '../lib/articleRefonte.mjs';
-import CatalogPilotAssets from '../components/catalog/CatalogPilotAssets.astro';
 import ArticlePosterPh2 from '../components/catalog/ArticlePosterPh2.astro';
 
 type Props = CollectionEntry<'domotique'>['data'] & {
@@ -140,7 +139,6 @@ const noelHref = NOEL_PATHS.fr;
 			]}
 		/>
 		<StructuredDataFaq items={faqSchema} />
-		{catalogPilot && <CatalogPilotAssets />}
 		<style>
 			main {
 				width: 100%;

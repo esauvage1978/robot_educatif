@@ -13,7 +13,9 @@ import { resolveRelatedThumbs } from '../../lib/sidebarRelatedThumb';
 import { withBase } from '../../lib/siteUrl';
 import HeroBands from '../article/HeroBands.astro';
 import CatalogBodyWrap from '../catalog/CatalogBodyWrap.astro';
+import CatalogEngage from '../catalog/CatalogEngage.astro';
 import type { TocItem } from '../catalog/CatalogArticleToc.astro';
+import { isCatalogActive } from '../../lib/catalogSite.mjs';
 
 type Lang = 'fr' | 'en' | 'de' | 'es' | 'it' | 'nl';
 interface Crumb {
@@ -63,6 +65,8 @@ const L = {
 };
 
 const pathname = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
+const catalogSite = isCatalogActive(pathname);
+const articlePath = pathname.endsWith('/') ? pathname : `${pathname}/`;
 let related: { href: string; title: string; imgSrc: string; imgAlt: string }[] = [];
 if (relatedLinks?.length) {
 	const allPosts = await getCollection('blog');
@@ -74,7 +78,7 @@ const hasMeta = Astro.slots.has('meta');
 const hasBefore = Astro.slots.has('before');
 const hasEngageRow = Astro.slots.has('engage-row');
 const refonteShell = variant === 'domotique-refonte';
-const catalogShell = variant === 'domotique-catalog';
+const catalogShell = variant === 'domotique-catalog' || catalogSite;
 const heroMedia = hasMedia && !refonteShell && !catalogShell;
 ---
 
@@ -185,13 +189,24 @@ const heroMedia = hasMedia && !refonteShell && !catalogShell;
 			)}
 		</section>
 
-		<section class="gt-engage" aria-label={L.engage}>
-			{hasEngageRow && (
-				<div class="gt-engage__row">
-					<slot name="engage-row" />
-				</div>
-			)}
-			<slot name="engage" />
-		</section>
+		{catalogSite ? (
+			<div class="gt-engage rx">
+				<CatalogEngage
+					lang={lang}
+					articlePath={withBase(articlePath)}
+					title={title}
+					description={description}
+				/>
+			</div>
+		) : (
+			<section class="gt-engage" aria-label={L.engage}>
+				{hasEngageRow && (
+					<div class="gt-engage__row">
+						<slot name="engage-row" />
+					</div>
+				)}
+				<slot name="engage" />
+			</section>
+		)}
 	</div>
 </main>
