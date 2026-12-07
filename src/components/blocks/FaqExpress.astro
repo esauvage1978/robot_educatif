@@ -1,5 +1,7 @@
 ---
 import { blocksUi } from '../../lib/blocksUi.mjs';
+import CatalogBlockTitle from '../catalog/CatalogBlockTitle.astro';
+import { catalogEmitBlockPill, catalogHideBlockInnerTitle } from '../../lib/catalogPill.mjs';
 
 interface FaqItem {
 	question: string;
@@ -13,9 +15,17 @@ interface Props {
 }
 const { lang = 'fr', title, items } = Astro.props;
 const L = blocksUi(lang);
+const heading = title ?? L.faqExpress;
+const hideInner = catalogHideBlockInnerTitle(Astro.url.pathname);
+const emitPill = catalogEmitBlockPill(Astro.url.pathname);
 ---
-<section class="re-art re-faq blk-faq" aria-labelledby="blk-faq-title">
-	<h2 id="blk-faq-title" class="re-art__title">{title ?? L.faqExpress}</h2>
+{emitPill && <CatalogBlockTitle title={heading} id="blk-faq-title" variant="fq" icon="ti-faq" />}
+<section
+	class="re-art re-faq blk-faq"
+	aria-labelledby={hideInner && !emitPill ? undefined : 'blk-faq-title'}
+	aria-label={hideInner && !emitPill ? heading : undefined}
+>
+	{!hideInner && <h2 id="blk-faq-title" class="re-art__title">{heading}</h2>}
 	<div class="blk-faq__grid">
 		{items.map((item) => (
 			<div class="blk-faq__pair">

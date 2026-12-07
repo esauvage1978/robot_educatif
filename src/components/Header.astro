@@ -327,7 +327,7 @@ const menuCloseLabel = isNl
 <header class="site-header" data-pagefind-ignore="all">
 	<nav class="header-bar" aria-label={isNl ? 'Hoofdnavigatie' : isAnglo ? 'Main' : isDe ? 'Hauptnavigation' : isIt ? 'Principale' : isEs ? 'Principal' : 'Principale'}>
 		<a class="brand brand--logo-official" href={withBase(homeHref)}>
-			<BrandLogo variant="onDark" width={190} class="brand__logo-img" />
+			<BrandLogo variant="onDark" headerMark class="brand__logo-img" />
 			<small class="brand-tagline brand-tagline--below">{brandTagline}</small>
 			<span class="visually-hidden">{SITE_TITLE}</span>
 		</a>
@@ -700,6 +700,20 @@ const menuCloseLabel = isNl
 
 	.header-search-btn svg {
 		display: block;
+		color: #fff;
+		stroke: currentColor;
+	}
+
+	.brand__logo-img.logo-svg,
+	.brand :global(.logo-svg) {
+		display: block;
+		height: 58px;
+		width: auto;
+		border-radius: 9px;
+	}
+
+	.site-header .logo-svg--header > rect:first-child {
+		fill: transparent;
 	}
 
 	.header-icon-btn {
@@ -1031,9 +1045,15 @@ const menuCloseLabel = isNl
 			display: inline-flex;
 		}
 
-		.brand :global(img) {
-			height: 24px;
-			max-width: min(130px, 34vw);
+		.brand__logo-img.logo-svg,
+		.brand :global(.logo-svg) {
+			height: 46px;
+			max-width: none;
+		}
+
+		.brand :global(img.blk-logo) {
+			height: 46px;
+			max-width: min(200px, 55vw);
 		}
 
 		.header-bar {

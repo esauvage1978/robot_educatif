@@ -38,6 +38,8 @@ for (const p of pages) {
 	// Header crop — top ~520px
 	const headerBuf = await pageD.screenshot({ clip: { x: 0, y: 0, width: 1440, height: 520 } });
 	fs.writeFileSync(path.join(outDir, `${p.name}-header-desktop.png`), headerBuf);
+	const headerA2 = await pageD.screenshot({ clip: { x: 0, y: 0, width: 520, height: 88 } });
+	fs.writeFileSync(path.join(outDir, `${p.name}-header-a2-desktop.png`), headerA2);
 	await contextDesktop.close();
 
 	const iphone = devices['iPhone 13'];
@@ -48,6 +50,8 @@ for (const p of pages) {
 	await pageM.screenshot({ path: path.join(outDir, `${p.name}-mobile-390.png`), fullPage: false });
 	const headerM = await pageM.screenshot({ clip: { x: 0, y: 0, width: 390, height: 640 } });
 	fs.writeFileSync(path.join(outDir, `${p.name}-header-mobile.png`), headerM);
+	const headerA2m = await pageM.screenshot({ clip: { x: 0, y: 0, width: 390, height: 72 } });
+	fs.writeFileSync(path.join(outDir, `${p.name}-header-a2-mobile.png`), headerA2m);
 	await contextMobile.close();
 
 	if (fs.existsSync(p.catalogCrop)) {

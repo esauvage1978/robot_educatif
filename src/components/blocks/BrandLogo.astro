@@ -1,23 +1,32 @@
 ---
 import { withBase } from '../../lib/siteUrl';
 import { BRAND_LOGO } from '../../data/brandAssets.mjs';
+import BrandLogoSvg from './BrandLogoSvg.astro';
 
 interface Props {
 	/** onDark : header/footer navy ; onLight : fond papier */
 	variant?: 'onDark' | 'onLight';
 	class?: string;
-	/** Largeur affichée (hauteur auto) */
+	/** @deprecated hauteur pilotée par CSS catalogue A2 (58px / 46px mobile) */
 	width?: number;
+	/** En-tête site : fond transparent derrière le SVG (bloc A2). */
+	headerMark?: boolean;
 }
-const { variant = 'onDark', class: className, width = 200 } = Astro.props;
+const { variant = 'onDark', class: className, headerMark = false } = Astro.props;
 const src = variant === 'onDark' ? BRAND_LOGO.onDark : BRAND_LOGO.onLight;
 ---
-<img
-	class:list={['blk-logo', `blk-logo--${variant}`, className]}
-	src={withBase(src)}
-	alt="ROBOT éducatif"
-	width={width}
-	height={Math.round(width * 0.22)}
-	loading="eager"
-	decoding="async"
-/>
+{
+	variant === 'onDark' ? (
+		<BrandLogoSvg class:list={['blk-logo', 'blk-logo--onDark', 'logo-svg', headerMark && 'logo-svg--header', className]} />
+	) : (
+		<img
+			class:list={['blk-logo', `blk-logo--${variant}`, className]}
+			src={withBase(src)}
+			alt="ROBOT éducatif"
+			width={200}
+			height={44}
+			loading="eager"
+			decoding="async"
+		/>
+	)
+}

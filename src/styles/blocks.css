@@ -6,8 +6,22 @@
 	height: auto;
 	object-fit: contain;
 }
-.blk-logo--onDark {
+.blk-logo--onDark.logo-svg {
+	display: block;
+	height: 58px;
+	width: auto;
+	border-radius: 9px;
+}
+.blk-logo--onDark:not(.logo-svg) {
 	max-height: 52px;
+}
+.site-header .logo-svg--header > rect:first-child {
+	fill: transparent;
+}
+@media (max-width: 1023px) {
+	.site-header .blk-logo--onDark.logo-svg {
+		height: 46px;
+	}
 }
 .blk-logo--onLight {
 	max-height: 48px;

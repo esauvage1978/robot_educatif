@@ -3,6 +3,8 @@ import { withBase } from '../../lib/siteUrl';
 import { reviewPageForPath } from '../../lib/reviewOffers.mjs';
 import { blocksUi } from '../../lib/blocksUi.mjs';
 import PricePill from '../article/PricePill.astro';
+import CatalogBlockTitle from '../catalog/CatalogBlockTitle.astro';
+import { catalogEmitBlockPill, catalogHideBlockInnerTitle } from '../../lib/catalogPill.mjs';
 
 export interface TestedOffer {
 	name: string;
@@ -42,9 +44,17 @@ const offer: TestedOffer | null =
 		: null);
 if (!offer) return null;
 const image = offer.image?.startsWith('/') ? withBase(offer.image) : offer.image;
+const heading = L.testedProduct;
+const hideInner = catalogHideBlockInnerTitle(Astro.url.pathname);
+const emitPill = catalogEmitBlockPill(Astro.url.pathname);
 ---
-<section class="re-art re-tested blk-tested" aria-labelledby="blk-tested-title">
-	<h2 id="blk-tested-title" class="re-art__title re-tested__heading">{L.testedProduct}</h2>
+{emitPill && <CatalogBlockTitle title={heading} id="blk-tested-title" variant="v" icon="ti-target" />}
+<section
+	class="re-art re-tested blk-tested"
+	aria-labelledby={hideInner && !emitPill ? undefined : 'blk-tested-title'}
+	aria-label={hideInner && !emitPill ? heading : undefined}
+>
+	{!hideInner && <h2 id="blk-tested-title" class="re-art__title re-tested__heading">{heading}</h2>}
 	<div class="re-tested__card">
 		<div class="re-tested__media re-product-cutout">
 			<img src={image} alt={offer.name} width="220" height="165" loading="lazy" decoding="async" />

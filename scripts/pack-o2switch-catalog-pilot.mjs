@@ -43,51 +43,72 @@ function addDirToZip(zipPath, dirRel) {
 	execSync(`cd "${dist}" && zip -qr "${zipPath}" "${dirRel}"`, { stdio: 'inherit' });
 }
 
-const deltaZip = path.join(outDir, 'o2switch-catalog-pilots-delta.zip');
-const fullTar = path.join(outDir, 'o2switch-dist-full.tar.gz');
-if (fs.existsSync(deltaZip)) fs.unlinkSync(deltaZip);
+const deltaTmp = '/tmp/o2switch-catalog-pilots-delta.zip';
+for (const f of fs.readdirSync(outDir)) {
+	if (f.startsWith('o2switch-catalog-pilots-delta.zip')) fs.unlinkSync(path.join(outDir, f));
+}
+if (fs.existsSync(deltaTmp)) fs.unlinkSync(deltaTmp);
 
 for (const p of include) {
 	const abs = path.join(dist, p);
 	if (!fs.existsSync(abs)) continue;
-	if (fs.statSync(abs).isDirectory()) addDirToZip(deltaZip, p);
-	else execSync(`cd "${dist}" && zip -q "${deltaZip}" "${p}"`, { stdio: 'inherit' });
+	if (fs.statSync(abs).isDirectory()) addDirToZip(deltaTmp, p);
+	else execSync(`cd "${dist}" && zip -q "${deltaTmp}" "${p}"`, { stdio: 'inherit' });
 }
 
-// _astro : hashes nouveaux — inclure tout _astro si présent
 if (fs.existsSync(path.join(dist, '_astro'))) {
-	addDirToZip(deltaZip, '_astro');
+	addDirToZip(deltaTmp, '_astro');
 }
 
 for (const opt of ['pagefind', 'sitemap-index.xml', 'sitemap-0.xml']) {
 	const abs = path.join(dist, opt);
 	if (fs.existsSync(abs)) {
-		if (fs.statSync(abs).isDirectory()) addDirToZip(deltaZip, opt);
-		else execSync(`cd "${dist}" && zip -q "${deltaZip}" "${opt}"`, { stdio: 'inherit' });
+		if (fs.statSync(abs).isDirectory()) addDirToZip(deltaTmp, opt);
+		else execSync(`cd "${dist}" && zip -q "${deltaTmp}" "${opt}"`, { stdio: 'inherit' });
 	}
 }
 
-const tmpFull = '/tmp/o2switch-dist-full.tar.gz';
-if (fs.existsSync(tmpFull)) fs.unlinkSync(tmpFull);
-execSync(`tar -czf "${tmpFull}" --exclude=pagefind -C "${dist}" .`, { stdio: 'inherit' });
-// Artifact store : fichiers > ~50 Mo échouent — découpage en parts 40 Mo
-for (const f of fs.readdirSync(outDir)) {
-	if (f.startsWith('o2switch-dist-full.tar.gz.part-')) fs.unlinkSync(path.join(outDir, f));
+const deltaBytes = fs.statSync(deltaTmp).size;
+const DELTA_SPLIT = 38 * 1024 * 1024;
+let deltaArtifacts = [];
+if (deltaBytes > DELTA_SPLIT) {
+	const prefix = path.join(outDir, 'o2switch-catalog-pilots-delta.zip.part-');
+	execSync(`split -b 38m "${deltaTmp}" "${prefix}"`, { stdio: 'inherit' });
+	deltaArtifacts = fs
+		.readdirSync(outDir)
+		.filter((f) => f.startsWith('o2switch-catalog-pilots-delta.zip.part-'))
+		.sort();
+} else {
+	const single = path.join(outDir, 'o2switch-catalog-pilots-delta.zip');
+	fs.copyFileSync(deltaTmp, single);
+	deltaArtifacts = ['o2switch-catalog-pilots-delta.zip'];
 }
-execSync(`split -b 40m "${tmpFull}" "${path.join(outDir, 'o2switch-dist-full.tar.gz.part-')}"`, {
-	stdio: 'inherit',
-});
 
 const manifest = [...include, '_astro', 'pagefind', 'sitemap-index.xml'].filter((p) => fs.existsSync(path.join(dist, p)));
 const manifestPath = path.join(outDir, 'o2switch-catalog-pilots-manifest.txt');
 fs.writeFileSync(manifestPath, manifest.sort().join('\n') + '\n');
 
-const stat = (p) => ({ path: p, bytes: fs.statSync(p).size });
-const fullParts = fs
-	.readdirSync(outDir)
-	.filter((f) => f.startsWith('o2switch-dist-full.tar.gz.part-'))
-	.sort()
-	.map((f) => stat(path.join(outDir, f)));
-console.log(
-	JSON.stringify({ delta: stat(deltaZip), fullParts, manifest: manifestPath, files: manifest.length }, null, 2),
-);
+const stat = (p) => ({ path: p, name: path.basename(p), bytes: fs.statSync(p).size });
+const deltaParts = deltaArtifacts.map((f) => stat(path.join(outDir, f)));
+const downloadMd = path.join(outDir, 'o2switch-delta-DOWNLOAD.md');
+const lines = [
+	'# Delta o2switch — téléchargement',
+	'',
+	'Extraire à la **racine web** (`unzip -o … -d /chemin/site`).',
+	'',
+	...(deltaParts.length > 1
+		? [
+				'```bash',
+				`cat ${deltaArtifacts.join(' ')} > o2switch-catalog-pilots-delta.zip`,
+				'unzip -o o2switch-catalog-pilots-delta.zip -d /racine/web',
+				'```',
+				'',
+			]
+		: ['```bash', 'unzip -o o2switch-catalog-pilots-delta.zip -d /racine/web', '```', '']),
+	'## Fichiers (artefacts Cursor)',
+	'',
+	...deltaParts.map((p) => `- **${p.name}** — ${(p.bytes / 1e6).toFixed(2)} Mo — \`${p.path}\``),
+	'',
+];
+fs.writeFileSync(downloadMd, lines.join('\n'));
+console.log(JSON.stringify({ deltaParts, manifest: manifestPath, downloadMd, files: manifest.length }, null, 2));

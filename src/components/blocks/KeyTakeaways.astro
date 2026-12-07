@@ -1,6 +1,8 @@
 ---
 import { blocksUi } from '../../lib/blocksUi.mjs';
 import ReIcon from '../icons/ReIcon.astro';
+import CatalogBlockTitle from '../catalog/CatalogBlockTitle.astro';
+import { catalogEmitBlockPill, catalogHideBlockInnerTitle } from '../../lib/catalogPill.mjs';
 
 interface Takeaway {
 	title: string;
@@ -15,9 +17,17 @@ interface Props {
 }
 const { lang = 'fr', title, items } = Astro.props;
 const L = blocksUi(lang);
+const heading = title ?? L.keyTakeaways;
+const hideInner = catalogHideBlockInnerTitle(Astro.url.pathname);
+const emitPill = catalogEmitBlockPill(Astro.url.pathname);
 ---
-<section class="re-art blk-takeaways" aria-labelledby="blk-takeaways-title">
-	<h2 id="blk-takeaways-title" class="re-art__title">{title ?? L.keyTakeaways}</h2>
+{emitPill && <CatalogBlockTitle title={heading} id="blk-takeaways-title" variant="y" icon="ti-watch" />}
+<section
+	class="re-art blk-takeaways"
+	aria-labelledby={hideInner && !emitPill ? undefined : 'blk-takeaways-title'}
+	aria-label={hideInner && !emitPill ? heading : undefined}
+>
+	{!hideInner && <h2 id="blk-takeaways-title" class="re-art__title">{heading}</h2>}
 	<div class="re-takeaways blk-takeaways__grid">
 		{items.map((item) => (
 			<div class="re-takeaway blk-takeaway">

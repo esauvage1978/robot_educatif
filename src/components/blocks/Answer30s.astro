@@ -2,6 +2,8 @@
 import { withBase } from '../../lib/siteUrl';
 import { blocksUi } from '../../lib/blocksUi.mjs';
 import ReIcon from '../icons/ReIcon.astro';
+import CatalogBlockTitle from '../catalog/CatalogBlockTitle.astro';
+import { catalogEmitBlockPill, catalogHideBlockInnerTitle } from '../../lib/catalogPill.mjs';
 
 interface Props {
 	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
@@ -16,7 +18,10 @@ const L = blocksUi(lang);
 const split = Boolean(imageSrc);
 const img = imageSrc ? (imageSrc.startsWith('http') ? imageSrc : withBase(imageSrc)) : '';
 const heading = title ?? L.quickAnswer;
+const hideInner = catalogHideBlockInnerTitle(Astro.url.pathname);
+const emitPill = catalogEmitBlockPill(Astro.url.pathname);
 ---
+{emitPill && <CatalogBlockTitle title={heading} id="blk-answer-title" variant="y" icon="ti-watch" />}
 <section
 	class:list={[
 		're-art',
@@ -26,15 +31,18 @@ const heading = title ?? L.quickAnswer;
 		!split && tone === 'mint' && 're-panel re-panel--mint',
 		!split && tone === 'yellow' && 'blk-answer--yellow',
 	]}
-	aria-labelledby="blk-answer-title"
+	aria-labelledby={hideInner && !emitPill ? undefined : 'blk-answer-title'}
+	aria-label={hideInner && !emitPill ? heading : undefined}
 >
 	{split ? (
 		<>
 			<div class="re-quick-answer__col">
-				<div class="re-quick-answer__headline blk-answer__head">
-					<span class="re-quick-answer__icon blk-answer__clock" aria-hidden="true"><ReIcon name="clock" size={26} /></span>
-					<h2 id="blk-answer-title" class="re-quick-answer__title blk-answer__title">{heading}</h2>
-				</div>
+				{!hideInner && (
+					<div class="re-quick-answer__headline blk-answer__head">
+						<span class="re-quick-answer__icon blk-answer__clock" aria-hidden="true"><ReIcon name="clock" size={26} /></span>
+						<h2 id="blk-answer-title" class="re-quick-answer__title blk-answer__title">{heading}</h2>
+					</div>
+				)}
 				<div class="re-quick-answer__body">
 					<slot />
 				</div>
@@ -47,10 +55,12 @@ const heading = title ?? L.quickAnswer;
 		</>
 	) : (
 		<>
-			<div class="blk-answer__head">
-				<span class="blk-answer__clock" aria-hidden="true"><ReIcon name="clock" size={26} /></span>
-				<h2 id="blk-answer-title" class="blk-answer__title">{heading}</h2>
-			</div>
+			{!hideInner && (
+				<div class="blk-answer__head">
+					<span class="blk-answer__clock" aria-hidden="true"><ReIcon name="clock" size={26} /></span>
+					<h2 id="blk-answer-title" class="blk-answer__title">{heading}</h2>
+				</div>
+			)}
 			<div class="re-quick-answer__body">
 				<slot />
 			</div>

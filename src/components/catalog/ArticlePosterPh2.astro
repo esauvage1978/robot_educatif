@@ -7,15 +7,20 @@ interface Props {
   subtitle: string;
   /** Ligne auteur · date (texte ou HTML léger). */
   byline: string;
+  /** Chapô SEO (sous le bandeau, hors H1). */
+  lede?: string;
+  /** Pastille rubrique (ex. DÉBUTER), au-dessus du H1. */
+  kicker?: string;
   variant?: ArticlePosterVariant;
   class?: string;
 }
 
-const { h1Html, subtitle, byline, variant = 'house', class: className } = Astro.props;
+const { h1Html, subtitle, byline, lede, kicker, variant = 'house', class: className } = Astro.props;
 ---
 
-<div class:list={['ph2', className]} role="banner">
+<div class:list={['ph2', kicker && 'ph2--kicker', className]} role="banner">
   <div class="ph2-in">
+    {kicker ? <p class="ph2-kicker">{kicker}</p> : null}
     <svg class="ph2-rays" viewBox="0 0 30 26" aria-hidden="true">
       <g stroke="#ffd23a" stroke-width="3" stroke-linecap="round" fill="none">
         <path d="M5 3.5 7.5 11"></path>
@@ -26,6 +31,7 @@ const { h1Html, subtitle, byline, variant = 'house', class: className } = Astro.
     <h1 set:html={h1Html}></h1>
     <p class="sub">{subtitle}</p>
     <p class="by" set:html={byline}></p>
+    {lede ? <p class="ph2-lede">{lede}</p> : null}
     {
       variant === 'house' && (
         <svg class="ph2-house" viewBox="0 0 90 92" aria-hidden="true">

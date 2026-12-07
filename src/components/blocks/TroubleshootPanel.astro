@@ -1,5 +1,7 @@
 ---
 import { blocksUi } from '../../lib/blocksUi.mjs';
+import CatalogBlockTitle from '../catalog/CatalogBlockTitle.astro';
+import { catalogEmitBlockPill, catalogHideBlockInnerTitle } from '../../lib/catalogPill.mjs';
 
 interface Props {
 	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
@@ -8,9 +10,17 @@ interface Props {
 }
 const { lang = 'fr', title, tone = 'coral' } = Astro.props;
 const L = blocksUi(lang);
+const heading = title ?? L.troubleshoot;
+const hideInner = catalogHideBlockInnerTitle(Astro.url.pathname);
+const emitPill = catalogEmitBlockPill(Astro.url.pathname);
 ---
-<section class:list={['re-art', 're-troubleshoot', 'blk-troubleshoot', tone === 'yellow' && 'blk-troubleshoot--yellow']} aria-labelledby="blk-trouble-title">
-	<h2 id="blk-trouble-title" class="re-art__title">{title ?? L.troubleshoot}</h2>
+{emitPill && <CatalogBlockTitle title={heading} id="blk-trouble-title" variant="v" icon="ti-chat" />}
+<section
+	class:list={['re-art', 're-troubleshoot', 'blk-troubleshoot', tone === 'yellow' && 'blk-troubleshoot--yellow']}
+	aria-labelledby={hideInner && !emitPill ? undefined : 'blk-trouble-title'}
+	aria-label={hideInner && !emitPill ? heading : undefined}
+>
+	{!hideInner && <h2 id="blk-trouble-title" class="re-art__title">{heading}</h2>}
 	<div class="blk-troubleshoot__grid">
 		<div class="blk-troubleshoot__col blk-troubleshoot__col--problem">
 			<h3 class="blk-troubleshoot__label">Problème</h3>

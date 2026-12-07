@@ -24,6 +24,7 @@ import KeyTakeaways from '../../components/article/KeyTakeaways.astro';
 import NextPartTeaser from '../../components/article/NextPartTeaser.astro';
 import PhotoGallery from '../../components/article/PhotoGallery.astro';
 import SafetyCallout from '../../components/article/SafetyCallout.astro';
+import CatalogMdHeading from '../../components/catalog/CatalogMdHeading.astro';
 
 export const Photo = ({src, alt, caption, portrait}) => (
   <figure style={{margin: '1.5rem auto', maxWidth: portrait ? '420px' : '760px'}}>
@@ -130,13 +131,13 @@ export const Photo = ({src, alt, caption, portrait}) => (
   ]}
 />
 
-## Brancher le boîtier
+<CatalogMdHeading title="Brancher le boîtier" id="brancher-le-boîtier" />
 
 <Photo src="/images/domotique/homey/homey-pro-installation-switch-netgear.webp" alt="Homey Pro posé à côté d'un switch Netgear GS108 avec câbles Ethernet et alimentation branchés" caption="Chez moi, le Homey Pro est à côté du switch Netgear GS108." />
 
 Au début, j'ai eu l'impression que la prise **RJ45** (réseau filaire) n'était **pas reconnue** : l'appli insistait pour le Wi-Fi. Je n'ai pas pu confirmer si c'était un mauvais contact ou un bug d'affichage. J'ai fini par passer par le Wi-Fi de la Freebox, avec les soucis décrits juste en dessous.
 
-## Wi-Fi refusé, puis connexion OK
+<CatalogMdHeading title="Wi-Fi refusé, puis connexion OK" id="wi-fi-refusé-puis-connexion-ok" />
 
 <TroubleshootBox lang="fr">
   <Fragment slot="problem">
@@ -161,7 +162,7 @@ Au début, j'ai eu l'impression que la prise **RJ45** (réseau filaire) n'était
   <p><strong>Astuce Freebox</strong> — Si votre Homey refuse le mot de passe Wi-Fi de la Freebox avec ce message, essayez un redémarrage de la box puis le mode <strong>WPA2/WPA3</strong> dans les réglages. C'est ce qui m'a servi ; votre box peut se comporter autrement.</p>
 </ArticleMascotTip>
 
-## Configurer la maison dans l'appli
+<CatalogMdHeading title="Configurer la maison dans l'appli" id="configurer-la-maison-dans-lappli" />
 
 Comme lors du test du Homey Pro mini publié sur ce site, l'appli guide la **structure de la maison** dès le départ. Chez moi, la maison est sur **deux niveaux** : rez-de-chaussée et étage.
 
@@ -188,7 +189,7 @@ Fiche fabricant (prix du jour chez Athom) : [Homey Pro sur homey.app](https://ho
   ]}
 />
 
-## FAQ
+<CatalogMdHeading title="FAQ" id="faq" variant="fq" icon="ti-faq" />
 
 **Pourquoi le Homey Pro refuse-t-il le mot de passe Wi-Fi de ma Freebox ?**
 Chez moi, le message « Est-ce vraiment le bon mot de passe ? » est apparu alors que le mot de passe était correct. Un redémarrage de la box et le mode WPA2/WPA3 ont réglé le problème (voir l'encadré plus haut).

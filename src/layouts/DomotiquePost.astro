@@ -63,7 +63,7 @@ const {
 const articleRefonte = isArticleRefonte({ slug: articleSlug, pathname: Astro.url.pathname, frontmatter: { articleTheme } });
 const catalogPilot = isCatalogPilot({ slug: articleSlug, pathname: Astro.url.pathname, frontmatter: { articleTheme } });
 const posterH1Html = (() => {
-	const t = title.replace(/\s*\(partie\s*\d+\)\s*$/i, '').trim();
+	const t = title.trim();
 	const idx = t.indexOf(':');
 	if (idx === -1) return t;
 	return `${t.slice(0, idx + 1)}<br><span class="u">${t.slice(idx + 1).trim()}</span>`;
@@ -231,7 +231,7 @@ const noelHref = NOEL_PATHS.fr;
 	</head>
 	<body class:list={['guide-tpl-body', articleRefonte && 'article-refonte--on', catalogPilot && 'catalog-pilot']}>
 		<Header />
-		<DomotiqueSubNav currentCategory={subnavCategory} />
+		{!catalogPilot && <DomotiqueSubNav currentCategory={subnavCategory} />}
 		
 		<ArticleTemplateShell
 			lang={pageLang}
@@ -247,29 +247,45 @@ const noelHref = NOEL_PATHS.fr;
 				<Fragment slot="poster">
 					<ArticlePosterPh2
 						h1Html={posterH1Html}
+						kicker={(badgeTx[category] ?? badgeTx._)[pageLang]}
 						subtitle={homeyPosterSubtitle}
 						byline={posterByline}
+						lede={description}
 						variant="house"
 					/>
 				</Fragment>
 			)}
 			<Fragment slot="breadcrumb">
-				<div class="gt-breadcrumb">
-					<DomotiqueBreadcrumbNav currentLabel={breadcrumbLabel} />
-				</div>
+				{catalogPilot ? (
+					<nav class="gt-breadcrumb" aria-label="Fil d'Ariane">
+						<ol>
+							<li><a href={withBase('/')}>Accueil</a></li>
+							<li><a href={withBase('/domotique/')}>Domotique</a></li>
+							<li><span aria-current="page">{breadcrumbLabel}</span></li>
+						</ol>
+					</nav>
+				) : (
+					<div class="gt-breadcrumb">
+						<DomotiqueBreadcrumbNav currentLabel={breadcrumbLabel} />
+					</div>
+				)}
 			</Fragment>
-			<Fragment slot="kicker">
-				<span class="category-badge">{category === 'home-assistant' ? 'Home Assistant' : category === 'esp32' ? 'ESP32' : (badgeTx[category] ?? badgeTx._)[pageLang]}</span>
-			</Fragment>
-			<Fragment slot="byline">
-				<ArticleByline
-					lang={pageLang}
-					date={updatedDate ?? pubDate}
-					updated={Boolean(updatedDate)}
-					minutes={minutes}
-				/>
-			</Fragment>
-			{(realHero || illustration) && (realHero || hubContentIllustration) && (
+			{!catalogPilot && (
+				<Fragment slot="kicker">
+					<span class="category-badge">{category === 'home-assistant' ? 'Home Assistant' : category === 'esp32' ? 'ESP32' : (badgeTx[category] ?? badgeTx._)[pageLang]}</span>
+				</Fragment>
+			)}
+			{!catalogPilot && (
+				<Fragment slot="byline">
+					<ArticleByline
+						lang={pageLang}
+						date={updatedDate ?? pubDate}
+						updated={Boolean(updatedDate)}
+						minutes={minutes}
+					/>
+				</Fragment>
+			)}
+			{(realHero || illustration) && (realHero || hubContentIllustration) && !catalogPilot && (
 				<Fragment slot="media">
 					<figure class="domotique-illustration">
 						<img src={thumbnailImage} alt={realHero ? title : illustration.alt} width="960" height="540" fetchpriority="high" decoding="async" />

@@ -17,14 +17,16 @@ interface Props {
   icon?: ReSectionIconId;
   /** Affiche les trois traits jaunes (#ti-sparks). Défaut : true. */
   sparks?: boolean;
+  /** Ancre sommaire (C3). */
+  id?: string;
   class?: string;
 }
 
-const { title, variant = '', icon = 'ti-target', sparks = true, class: className } = Astro.props;
+const { title, variant = '', icon = 'ti-target', sparks = true, id, class: className } = Astro.props;
 const variantClass = variant ? variant : undefined;
 ---
 
-<h2 class:list={['st', variantClass, className]}>
+<h2 id={id} class:list={['st', variantClass, className]}>
   <span class="st-bubble">
     <svg viewBox="0 0 24 24" overflow="visible" aria-hidden="true">
       <use width="24" height="24" href={`#${icon}`}></use>

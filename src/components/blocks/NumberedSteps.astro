@@ -1,6 +1,8 @@
 ---
 import { withBase } from '../../lib/siteUrl';
 import { blocksUi } from '../../lib/blocksUi.mjs';
+import CatalogBlockTitle from '../catalog/CatalogBlockTitle.astro';
+import { catalogEmitBlockPill, catalogHideBlockInnerTitle } from '../../lib/catalogPill.mjs';
 
 export interface StepItem {
 	title?: string;
@@ -17,9 +19,17 @@ interface Props {
 }
 const { lang = 'fr', title, steps } = Astro.props;
 const L = blocksUi(lang);
+const heading = title ?? L.steps;
+const hideInner = catalogHideBlockInnerTitle(Astro.url.pathname);
+const emitPill = catalogEmitBlockPill(Astro.url.pathname);
 ---
-<section class="re-art re-steps-block blk-steps" aria-labelledby="blk-steps-title">
-	<h2 id="blk-steps-title" class="re-art__title">{title ?? L.steps}</h2>
+{emitPill && <CatalogBlockTitle title={heading} id="blk-steps-title" variant="v" icon="ti-target" />}
+<section
+	class="re-art re-steps-block blk-steps"
+	aria-labelledby={hideInner && !emitPill ? undefined : 'blk-steps-title'}
+	aria-label={hideInner && !emitPill ? heading : undefined}
+>
+	{!hideInner && <h2 id="blk-steps-title" class="re-art__title">{heading}</h2>}
 	<div class="re-steps re-steps--cards">
 		{steps.map((s, i) => {
 			const img = s.image ? (s.image.startsWith('http') ? s.image : withBase(s.image)) : '';

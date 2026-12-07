@@ -3,6 +3,8 @@ import GuideIcon from '../guide-template/GuideIcon.astro';
 import ReIcon from '../icons/ReIcon.astro';
 import { blocksUi } from '../../lib/blocksUi.mjs';
 import type { GuideIcon as GuideIconName } from '../../data/guideTemplates/types';
+import CatalogBlockTitle from '../catalog/CatalogBlockTitle.astro';
+import { catalogEmitBlockPill, catalogHideBlockInnerTitle } from '../../lib/catalogPill.mjs';
 
 export type IconRowVariant = 'protocols' | 'checkpoints' | 'trust';
 
@@ -48,6 +50,8 @@ const TILE: Record<string, { icon: string; bg: string; border: string }> = {
 const heading =
 	title ??
 	(variant === 'protocols' ? L.protocols : variant === 'checkpoints' ? L.checkpoints : '');
+const hideInner = catalogHideBlockInnerTitle(Astro.url.pathname);
+const emitPill = catalogEmitBlockPill(Astro.url.pathname) && Boolean(heading);
 ---
 
 {variant === 'trust' ? (
@@ -61,8 +65,13 @@ const heading =
 		))}
 	</ul>
 ) : (
-	<section class="re-art blk-icon-row" aria-labelledby="blk-icon-row-title">
-		{heading && <h2 id="blk-icon-row-title" class="re-art__title">{heading}</h2>}
+	<>
+		{emitPill && heading && <CatalogBlockTitle title={heading} id="blk-icon-row-title" variant="v" icon="ti-target" />}
+	<section
+		class="re-art blk-icon-row"
+		aria-labelledby={heading && (!hideInner || emitPill) ? 'blk-icon-row-title' : undefined}
+	>
+		{heading && !hideInner && <h2 id="blk-icon-row-title" class="re-art__title">{heading}</h2>}
 		{intro && <p>{intro}</p>}
 		{variant === 'protocols' && (
 			<div class="re-protocols re-protocols--tiles" role="list">
@@ -93,4 +102,5 @@ const heading =
 			</div>
 		)}
 	</section>
+	</>
 )}
