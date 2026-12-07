@@ -504,6 +504,12 @@ Pour un guide FR enregistré : préférer les données dans `src/data/guideTempl
 
 - `src/data/siteEngagementConfig.mjs` — `HOME_HERO_VIDEO_URL`, `NEWSLETTER_ACTION_URL`, `NEWSLETTER_FALLBACK_HREF`.
 
+### Navigation principale (maquette accueil)
+
+- `src/data/headerPrimaryNavI18n.mjs` — libellés et hrefs **8 locales** (`fr`, `en`, `uk`, `ca`, `de`, `it`, `es`, `nl`) : Accueil (pastille menthe si actif), menus `NavGuides` / domotique, Programmation, Maker/ESP32, Enseignants.
+- Liens secondaires (Black Friday, baisses, accessoires, raccourcis `navMain`, Outils) conservés avec `data-nav-overflow` → menu « Plus » si manque de place.
+- Sélecteur de langue : entrée **NL** ajoutée (`findPair` → `/nl/`).
+
 ---
 
 *Dernière mise à jour document : 7 décembre 2026 — bibliothèque `src/components/blocks/` + catalogue `/styleguide/blocs/`.*

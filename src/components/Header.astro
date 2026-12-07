@@ -5,6 +5,7 @@ import HeaderLink from './HeaderLink.astro';
 import NavGuides from './NavGuides.astro';
 import Drapeau from './Drapeau.astro';
 import { BRAND_TAGLINE, brandLangFromPath } from '../data/brandI18n.mjs';
+import { headerLangFromPath, headerPrimaryNav } from '../data/headerPrimaryNavI18n.mjs';
 import { findPair, OMIT_US_HREFLANG } from '../lib/i18n.mjs';
 import { SMART_HOME_TOOL_PATHS } from '../lib/smartHomeToolPaths.mjs';
 import {
@@ -44,6 +45,9 @@ const esHref = pair && pair.es ? pair.es : '/es/';
 const isNl = _p === '/nl/' || _p.startsWith('/nl/');
 const isFr = !isAnglo && !isDe && !isIt && !isEs && !isNl;
 const brandTagline = BRAND_TAGLINE[brandLangFromPath(_p)] || BRAND_TAGLINE.fr;
+const headerLang = headerLangFromPath(_p);
+const primaryNavItems = headerPrimaryNav(headerLang);
+const nlHref = pair && pair.nl ? pair.nl : '/nl/';
 
 const homeHref = isNl
 	? '/nl/'
@@ -274,6 +278,7 @@ const langOptions: LangOption[] = [
 	{ code: 'DE', href: deHref, hreflang: 'de', lang: 'de', label: 'Deutsch', current: isDe },
 	{ code: 'IT', href: itHref, hreflang: 'it', lang: 'it', label: 'Italiano', current: isIt },
 	{ code: 'ES', href: esHref, hreflang: 'es', lang: 'es', label: 'Español', current: isEs },
+	{ code: 'NL', href: nlHref, hreflang: 'nl', lang: 'nl', label: 'Nederlands', current: isNl },
 ];
 const activeLang = langOptions.find((l) => l.current) ?? langOptions[0];
 
@@ -328,15 +333,24 @@ const menuCloseLabel = isNl
 		</a>
 
 		<div class="internal-links desktop-only" data-nav-main>
-			<HeaderLink class="nav-bf" href={bfHref}>Black Friday</HeaderLink>
-			<HeaderLink href={baissesHref}>{baissesLib}</HeaderLink>
-			<HeaderLink href={accHref}>{accLib}</HeaderLink>
-			<NavGuides variant="desktop" />
-			<NavGuides variant="desktop" menu="domotique" />
+			{primaryNavItems.map((item) =>
+				item.type === 'dropdown' ? (
+					<NavGuides variant="desktop" menu={item.menu === 'domotique' ? 'domotique' : 'guides'} />
+				) : (
+					<HeaderLink href={item.href} class:list={['nav-primary', item.home && 'nav-primary--home']}>
+						{item.label}
+					</HeaderLink>
+				),
+			)}
+			<HeaderLink class="nav-bf" href={bfHref} data-nav-overflow>Black Friday</HeaderLink>
+			<HeaderLink href={baissesHref} data-nav-overflow>{baissesLib}</HeaderLink>
+			<HeaderLink href={accHref} data-nav-overflow>{accLib}</HeaderLink>
 			{navMain.map(([href, label]) => (
-				<HeaderLink href={href}>{label}</HeaderLink>
+				<HeaderLink href={href} data-nav-overflow>
+					{label}
+				</HeaderLink>
 			))}
-			<div class="header-dropdown nav-outils" data-header-dropdown>
+			<div class="header-dropdown nav-outils" data-header-dropdown data-nav-overflow>
 				<button
 					type="button"
 					id="nav-outils-trigger"
@@ -431,6 +445,14 @@ const menuCloseLabel = isNl
 	</nav>
 
 	<div class="mobile-menu" id="mobile-menu" hidden>
+		{primaryNavItems.map(
+			(item) =>
+				item.type === 'link' && (
+					<a href={withBase(item.href)} class:list={item.home && 'mobile-nav-home'}>
+						{item.label}
+					</a>
+				),
+		)}
 		<a href={withBase(searchHref)}>{searchNavLabel}</a>
 		<a class="nav-bf" href={withBase(bfHref)}>Black Friday</a>
 		<a href={withBase(baissesHref)}>{baissesLib}</a>
@@ -472,7 +494,7 @@ const menuCloseLabel = isNl
 			while (navMain.scrollWidth > navMain.clientWidth + 2 && guard < 24) {
 				guard += 1;
 				var movable = Array.prototype.filter.call(navMain.children, function (el) {
-					return el !== navMore;
+					return el !== navMore && el.hasAttribute('data-nav-overflow');
 				});
 				var last = movable[movable.length - 1];
 				if (!last) break;
@@ -616,6 +638,17 @@ const menuCloseLabel = isNl
 	.internal-links :global(a.active) {
 		background: color-mix(in oklab, var(--primary) 10%, transparent);
 		color: var(--primary);
+	}
+
+	.internal-links :global(a.nav-primary--home.active) {
+		background: var(--re-mint, #48e5cb);
+		color: var(--re-ink, #101c32);
+		border-radius: 999px;
+		font-weight: 700;
+	}
+
+	.internal-links :global(a.nav-primary:hover) {
+		color: var(--re-mint, #48e5cb);
 	}
 
 	.internal-links :global(a.nav-bf) {
