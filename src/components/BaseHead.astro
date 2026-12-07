@@ -8,22 +8,10 @@ import FallbackImage from '../assets/blog-placeholder-1.jpg';
 import { SITE_TITLE, PINTEREST_ENABLED, PINTEREST_DOMAIN_VERIFY, ARTICLE_AUTHOR } from '../consts';
 import { withBase } from '../lib/siteUrl';
 import GoogleConsentDefault from './GoogleConsentDefault.astro';
-import { expandLangPair, findPair, OMIT_US_HREFLANG } from '../lib/i18n.mjs';
+import { alternateLinksForPath } from '../lib/hreflangAlternates.mjs';
 import { ensureMetaDescription } from '../lib/metaDescription';
 import { fitPageTitle } from '../lib/pageTitle';
 import { resolvePageOgImageFromPath } from '../lib/pageOgImageFromPath.mjs';
-
-const HREFLANG_CODES = {
-	fr: 'fr',
-	en: 'en',
-	us: 'en-US',
-	uk: 'en-GB',
-	ca: 'en-CA',
-	de: 'de',
-	it: 'it',
-	es: 'es',
-	nl: 'nl',
-};
 
 interface Props {
 	title: string;
@@ -59,7 +47,8 @@ const ogImageUrl = new URL(imagePath, Astro.site).toString();
 const isIllustration = imagePath.includes('/images/illustrations/');
 const ogW = isIllustration ? '960' : '1200';
 const ogH = isIllustration ? '540' : '630';
-const langPair = expandLangPair(findPair(_p));
+const hreflangAlternates = alternateLinksForPath(_p, { site: Astro.site?.toString() });
+const isFrCa = _p === '/fr-ca' || _p.startsWith('/fr-ca/');
 const isUk = _p === '/uk' || _p.startsWith('/uk/');
 const isCa = _p === '/ca' || _p.startsWith('/ca/');
 const isUs = _p === '/us' || _p.startsWith('/us/');
@@ -68,7 +57,6 @@ const isDe = _p === '/de' || _p.startsWith('/de/');
 const isIt = _p === '/it/' || _p.startsWith('/it/');
 const isEs = _p === '/es/' || _p.startsWith('/es/');
 const isNl = _p === '/nl/' || _p.startsWith('/nl/');
-const xDefault = langPair ? (langPair.fr || langPair.en || langPair.it) : null;
 ---
 
 <!-- Global Metadata -->
@@ -105,16 +93,9 @@ const xDefault = langPair ? (langPair.fr || langPair.en || langPair.it) : null;
 
 <!-- Canonical URL -->
 <link rel="canonical" href={canonicalURL} />
-{langPair && (
-	<>
-		{Object.entries(HREFLANG_CODES).map(([loc, code]) =>
-			langPair[loc] && !(OMIT_US_HREFLANG && loc === 'us') ? (
-				<link rel="alternate" hreflang={code} href={new URL(langPair[loc], Astro.site).toString()} />
-			) : null,
-		)}
-		<link rel="alternate" hreflang="x-default" href={new URL(xDefault, Astro.site).toString()} />
-	</>
-)}
+{hreflangAlternates?.map((alt) => (
+	<link rel="alternate" hreflang={alt.hreflang} href={alt.href} />
+))}
 
 <!-- Primary Meta Tags -->
 <title>{title}</title>
@@ -124,7 +105,7 @@ const xDefault = langPair ? (langPair.fr || langPair.en || langPair.it) : null;
 <!-- Open Graph / Facebook -->
 <meta property="og:type" content={ogType} />
 <meta property="og:site_name" content={SITE_TITLE} />
-<meta property="og:locale" content={isUk ? "en_GB" : isCa ? "en_CA" : isEn || isUs ? "en_US" : isDe ? "de_DE" : isIt ? "it_IT" : isEs ? "es_ES" : isNl ? "nl_NL" : "fr_FR"} />
+<meta property="og:locale" content={isFrCa ? "fr_CA" : isUk ? "en_GB" : isCa ? "en_CA" : isEn || isUs ? "en_US" : isDe ? "de_DE" : isIt ? "it_IT" : isEs ? "es_ES" : isNl ? "nl_NL" : "fr_FR"} />
 <meta property="og:url" content={canonicalURL} />
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
