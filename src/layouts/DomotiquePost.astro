@@ -29,7 +29,6 @@ import { resolveArticleOgImage } from '../lib/articleOgImage.mjs';
 import { isArticleRefonte, isCatalogPilot } from '../lib/articleRefonte.mjs';
 import CatalogPilotAssets from '../components/catalog/CatalogPilotAssets.astro';
 import ArticlePosterPh2 from '../components/catalog/ArticlePosterPh2.astro';
-import CatalogEditorialRating from '../components/catalog/CatalogEditorialRating.astro';
 
 type Props = CollectionEntry<'domotique'>['data'] & {
 	articleSlug: string;
@@ -63,10 +62,13 @@ const {
 const articleRefonte = isArticleRefonte({ slug: articleSlug, pathname: Astro.url.pathname, frontmatter: { articleTheme } });
 const catalogPilot = isCatalogPilot({ slug: articleSlug, pathname: Astro.url.pathname, frontmatter: { articleTheme } });
 const posterH1Html = (() => {
-	const t = title.trim();
+	const full = title.trim();
+	const parte = full.match(/\s*(\(partie\s*\d+\))\s*$/i);
+	const t = full.replace(/\s*\(partie\s*\d+\)\s*$/i, '').trim();
+	const hidden = parte ? `<span class="visually-hidden"> ${parte[1]}</span>` : '';
 	const idx = t.indexOf(':');
-	if (idx === -1) return t;
-	return `${t.slice(0, idx + 1)}<br><span class="u">${t.slice(idx + 1).trim()}</span>`;
+	if (idx === -1) return t + hidden;
+	return `${t.slice(0, idx + 1)}<br><span class="u">${t.slice(idx + 1).trim()}</span>${hidden}`;
 })();
 const homeyPosterSubtitle =
 	'Partie 1 — contenu de la boîte, Wi-Fi Freebox, adaptateur Ethernet et configuration de la maison';
@@ -82,7 +84,7 @@ const catalogToc = catalogPilot
 	: [];
 const posterByline = (() => {
 	const d = (updatedDate ?? pubDate).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
-	return `Par Emmanuel Sauvage <i>•</i> Mis à jour le ${d}`;
+	return `Par <a href="${withBase('/about/')}">Emmanuel Sauvage</a> <i>•</i> Mis à jour le ${d}`;
 })();
 const _pp = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
 const _m = /^\/(en|uk|ca|de|it|es|nl)(\/|$)/.exec(_pp);
@@ -229,7 +231,7 @@ const noelHref = NOEL_PATHS.fr;
 			}
 		</style>
 	</head>
-	<body class:list={['guide-tpl-body', articleRefonte && 'article-refonte--on', catalogPilot && 'catalog-pilot']}>
+	<body class:list={['guide-tpl-body', articleRefonte && !catalogPilot && 'article-refonte--on', catalogPilot && 'catalog-pilot']}>
 		<Header />
 		{!catalogPilot && <DomotiqueSubNav currentCategory={subnavCategory} />}
 		
@@ -240,7 +242,7 @@ const noelHref = NOEL_PATHS.fr;
 			relatedLinks={guideRelated}
 			extraProseClass="article-content"
 			variant={catalogPilot ? 'domotique-catalog' : articleRefonte ? 'domotique-refonte' : 'domotique'}
-			proseClass={articleRefonte ? 'guide-tpl--refonte' : undefined}
+			proseClass={articleRefonte && !catalogPilot ? 'guide-tpl--refonte' : undefined}
 			catalogToc={catalogToc}
 		>
 			{catalogPilot && (
@@ -250,9 +252,9 @@ const noelHref = NOEL_PATHS.fr;
 						kicker={(badgeTx[category] ?? badgeTx._)[pageLang]}
 						subtitle={homeyPosterSubtitle}
 						byline={posterByline}
-						lede={description}
 						variant="house"
 					/>
+					{description ? <p class="catalog-chapo">{description}</p> : null}
 				</Fragment>
 			)}
 			<Fragment slot="breadcrumb">
@@ -312,21 +314,6 @@ const noelHref = NOEL_PATHS.fr;
 				<ShareBarVisuel url={withBase(selfPath)} title={title} description={description} lang={pageLang} />
 			</Fragment>
 			<Fragment slot="engage">
-				{catalogPilot && (
-					<CatalogEditorialRating
-						chipLabel="Jeu de critères · maison connectée"
-						productLabel="Homey Pro (test)"
-						score={4.2}
-						verdict="Hub très compatible, mais cher et à prévoir l’adaptateur Ethernet."
-						criteria={[
-							{ label: 'Installation', score: 3.9 },
-							{ label: 'Compatibilité', score: 4.8 },
-							{ label: 'Fiabilité', score: 4.4 },
-							{ label: 'Application', score: 4.1 },
-							{ label: 'Rapport qualité / prix', score: 3.6 },
-						]}
-					/>
-				)}
 				<PageRatingWidget lang={pageLang} />
 				<ArticleQuestionForm lang={pageLang} pageTitle={title} />
 			</Fragment>

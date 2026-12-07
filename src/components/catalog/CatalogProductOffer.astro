@@ -1,0 +1,84 @@
+---
+import { resolveProductOffer } from '../../lib/resolveProductOffer.mjs';
+
+interface Props {
+	productId: string;
+	badge?: string;
+	lang?: string;
+	/** conclusion = A11 prod-card · compact = B-series prod-compact */
+	variant?: 'conclusion' | 'compact';
+	showPros?: boolean;
+}
+
+const { productId, badge, lang, variant = 'conclusion', showPros = true } = Astro.props;
+const o = resolveProductOffer({
+	pathname: Astro.url.pathname,
+	lang,
+	id: productId,
+	productId,
+	badge,
+	preferLocalImage: true,
+});
+const rel = o.sponsored ? 'sponsored nofollow noopener' : 'noopener';
+---
+
+{variant === 'compact' ? (
+	<article class="prod-compact catalog-prod-offer">
+		<a href={o.amazonHref} target="_blank" rel={rel} class="prod-compact__media" data-go="amazon">
+			<img src={o.imageSrc} alt={o.imageAlt} width="96" height="72" loading="lazy" decoding="async" />
+		</a>
+		<div>
+			{o.badge && <span class="chip">{o.badge}</span>}
+			<h4>{o.displayName}</h4>
+			{o.ageText && <div class="meta">{o.ageText}</div>}
+			{o.description && <p class="meta">{o.description}</p>}
+		</div>
+		<div class="r">
+			{o.priceMode === 'amount' && o.priceValue && (
+				<span class="price sm">
+					<b>{o.priceValue}</b>
+				</span>
+			)}
+			<a class="cta v sm" href={o.amazonHref} target="_blank" rel={rel} data-go="amazon">
+				{o.ctaLabel}
+			</a>
+			{o.checkedOn && <span class="when">{o.checkedOn}</span>}
+		</div>
+	</article>
+) : (
+	<article class="prod-card catalog-prod-offer">
+		<div class="prod-top">
+			<div class="pi">
+				<a href={o.amazonHref} target="_blank" rel={rel} data-go="amazon">
+					<img src={o.imageSrc} alt={o.imageAlt} width="220" height="220" loading="lazy" decoding="async" />
+				</a>
+			</div>
+			<div>
+				{o.badge && <span class="chip">{o.badge}</span>}
+				<span class="pname">{o.displayName}</span>
+				{o.description && <p class="catalog-prod-offer__desc">{o.description}</p>}
+				{o.priceMode === 'amount' && o.priceValue ? (
+					<span class="price">
+						<span>
+							<small>{o.ui.indicative}</small>
+							<b>{o.priceValue}</b>
+						</span>
+					</span>
+				) : (
+					<p class="catalog-prod-offer__phrase">{o.priceValue}</p>
+				)}
+				{o.checkedOn && <div class="when">{o.checkedOn}</div>}
+			</div>
+		</div>
+		{showPros && o.pros.length > 0 && (
+			<ul class="checks" aria-label={o.ui.pros}>
+				{o.pros.map((pro) => (
+					<li>{pro}</li>
+				))}
+			</ul>
+		)}
+		<a class="cta y" href={o.amazonHref} target="_blank" rel={rel} data-go="amazon">
+			{o.ctaLabel}
+		</a>
+	</article>
+)}

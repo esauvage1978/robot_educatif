@@ -1,0 +1,39 @@
+---
+import ShareBarVisuel from '../ShareBarVisuel.astro';
+import FollowBlock from '../FollowBlock.astro';
+import GuidePageRating from '../guide-template/GuidePageRating.astro';
+import PageRatingWidget from '../PageRatingWidget.astro';
+import ArticleQuestionForm from '../ArticleQuestionForm.astro';
+interface Props {
+	lang: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	articlePath: string;
+	title: string;
+	description?: string;
+	shareTitle?: string;
+	shareDescription?: string;
+}
+
+const { lang, articlePath, title, description, shareTitle, shareDescription } = Astro.props;
+const isFr = lang === 'fr';
+---
+
+<section class="catalog-engage" aria-label="Partager, suivre, noter et poser une question">
+	<aside class="catalog-follow">
+		<FollowBlock lang={lang} />
+	</aside>
+
+	<ShareBarVisuel
+		url={articlePath}
+		title={shareTitle ?? title}
+		description={shareDescription ?? description ?? ''}
+		lang={lang}
+	/>
+
+	<div class="catalog-vote-wrap">
+		{isFr ? <GuidePageRating /> : <PageRatingWidget lang={lang} />}
+	</div>
+
+	<div class="catalog-cf-wrap">
+		<ArticleQuestionForm lang={lang} pageTitle={title} />
+	</div>
+</section>

@@ -24,6 +24,7 @@ import PageRatingWidget from '../components/PageRatingWidget.astro';
 import ArticleQuestionForm from '../components/ArticleQuestionForm.astro';
 import ArticleEngagement from '../components/ArticleEngagement.astro';
 import ShareBarVisuel from '../components/ShareBarVisuel.astro';
+import CatalogEngage from '../components/catalog/CatalogEngage.astro';
 import FollowBlock from '../components/FollowBlock.astro';
 import PinterestShare from '../components/PinterestShare.astro';
 import EditorialReadAlso from '../components/EditorialReadAlso.astro';
@@ -42,7 +43,6 @@ import { isArticleRefonte, isCatalogPilot } from '../lib/articleRefonte.mjs';
 import CatalogPilotAssets from '../components/catalog/CatalogPilotAssets.astro';
 import ArticlePosterGuide from '../components/catalog/ArticlePosterGuide.astro';
 import CatalogBodyWrap from '../components/catalog/CatalogBodyWrap.astro';
-import CatalogEditorialRating from '../components/catalog/CatalogEditorialRating.astro';
 import ReSectionTitle from '../components/catalog/ReSectionTitle.astro';
 import QuickPicks from '../components/article/QuickPicks.astro';
 import WarningBand from '../components/article/WarningBand.astro';
@@ -192,7 +192,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 		{catalogPilot && <CatalogPilotAssets />}
 	</head>
 
-	<body class:list={['guide-tpl-body', articleRefonte && 'article-refonte--on', catalogPilot && 'catalog-pilot']}>
+	<body class:list={['guide-tpl-body', articleRefonte && !catalogPilot && 'article-refonte--on', catalogPilot && 'catalog-pilot']}>
 		<Header />
 		<main
 			class:list={['guide-tpl', articleRefonte && 'guide-tpl--refonte']}
@@ -420,21 +420,6 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 							intro={guide.productsIntro}
 						/>
 						</div>
-						{catalogPilot && articleSlug === 'robot-enfant-4-ans' && (
-							<CatalogEditorialRating
-								chipLabel="Jeu de critères · robot éducatif"
-								productLabel="Guide 4 ans (exemple Code & Go)"
-								score={4.3}
-								verdict="Robots sans écran adaptés aux tout-petits, avec adulte à côté."
-								criteria={[
-									{ label: 'Pédagogie', score: 4.6 },
-									{ label: 'Autonomie', score: 4.0 },
-									{ label: 'Solidité', score: 4.5 },
-									{ label: 'Simplicité', score: 4.4 },
-									{ label: 'Rapport qualité / prix', score: 4.1 },
-								]}
-							/>
-						)}
 					</>
 				) : (
 					<section class="gt-products" id="modeles" aria-labelledby="gt-products-title">
@@ -458,8 +443,8 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 						intro="Les prix bougent souvent avant Noël. Ce comparatif reprend les modèles du guide avec le dernier prix relevé sur Amazon.fr et les autres boutiques partenaires où les trouver."
 					>
 						<div class="gt-compare__inner prose">
-							{!gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
-							{!gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
+							{!gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" catalog={catalogPilot} withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
+							{!gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" catalog={catalogPilot} withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
 						</div>
 					</PriceTodayModule>
 					</div>
@@ -470,8 +455,8 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 							Les prix bougent souvent avant Noël. Ce comparatif reprend les modèles du guide avec le dernier prix relevé sur Amazon.fr et les autres boutiques partenaires où les trouver.
 						</p>
 						<div class="gt-compare__inner prose">
-							{!gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
-							{!gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
+							{!gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" catalog={catalogPilot} withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
+							{!gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" catalog={catalogPilot} withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
 						</div>
 					</section>
 				))}
@@ -480,7 +465,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 					{showCulturaBanners && <CulturaBannerArticle />}
 					<PartenaireNoelEncarts />
 					<slot />
-					{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
+					{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" catalog={catalogPilot} noelHref={noelHref} withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
 					{chooseRobotAges && <ChooseRobotBox ages={chooseRobotAges} />}
 				</div>
 
@@ -533,19 +518,30 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 					)}
 				</section>
 
-				<section class="gt-engage" aria-label={UI.engage}>
-					<div class="gt-engage__row">
-						<ShareBarVisuel
-							url={withBase(articlePath)}
-							title={shareTitle ?? title}
-							description={shareDescription ?? description}
-							lang={lang}
-						/>
-						<FollowBlock lang={lang} />
-					</div>
-					{isFr ? <GuidePageRating /> : <PageRatingWidget lang={lang} />}
-					<ArticleQuestionForm lang={lang} pageTitle={title} />
-				</section>
+				{catalogPilot ? (
+					<CatalogEngage
+						lang={lang}
+						articlePath={withBase(articlePath)}
+						title={title}
+						description={description}
+						shareTitle={shareTitle}
+						shareDescription={shareDescription}
+					/>
+				) : (
+					<section class="gt-engage" aria-label={UI.engage}>
+						<div class="gt-engage__row">
+							<ShareBarVisuel
+								url={withBase(articlePath)}
+								title={shareTitle ?? title}
+								description={shareDescription ?? description}
+								lang={lang}
+							/>
+							<FollowBlock lang={lang} />
+						</div>
+						{isFr ? <GuidePageRating /> : <PageRatingWidget lang={lang} />}
+						<ArticleQuestionForm lang={lang} pageTitle={title} />
+					</section>
+				)}
 					</CatalogBodyWrap>
 				</div>
 			</div>
