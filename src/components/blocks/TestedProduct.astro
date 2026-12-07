@@ -4,7 +4,7 @@ import { reviewPageForPath } from '../../lib/reviewOffers.mjs';
 import { blocksUi } from '../../lib/blocksUi.mjs';
 import PricePill from '../article/PricePill.astro';
 import CatalogBlockTitle from '../catalog/CatalogBlockTitle.astro';
-import { catalogEmitBlockPill, catalogHideBlockInnerTitle } from '../../lib/catalogPill.mjs';
+import { catalogBlockAnchor, catalogEmitBlockPill, catalogHideBlockInnerTitle } from '../../lib/catalogPill.mjs';
 
 export interface TestedOffer {
 	name: string;
@@ -48,7 +48,14 @@ const heading = L.testedProduct;
 const hideInner = catalogHideBlockInnerTitle(Astro.url.pathname);
 const emitPill = catalogEmitBlockPill(Astro.url.pathname);
 ---
-{emitPill && <CatalogBlockTitle title={heading} id="blk-tested-title" variant="v" icon="ti-target" />}
+{emitPill && (
+	<CatalogBlockTitle
+		title={heading}
+		id={catalogBlockAnchor('tested') || 'blk-tested-title'}
+		variant="v"
+		icon="ti-target"
+	/>
+)}
 <section
 	class="re-art re-tested blk-tested"
 	aria-labelledby={hideInner && !emitPill ? undefined : 'blk-tested-title'}

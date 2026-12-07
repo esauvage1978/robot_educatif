@@ -15,6 +15,22 @@ export function catalogEmitBlockPill(pathname = '') {
 }
 
 /** Défauts catalogue pour les titres de blocs article (pilotes FR). */
+/** Ancres validées owner (homey7 / full6). */
+export function catalogBlockAnchor(kind) {
+	const map = {
+		answer: 'blk-answer-title',
+		tested: 'cat-produit',
+		inbox: 'cat-boite',
+		buy: 'cat-acheter-a-part',
+		gallery: 'le-deballage',
+		steps: 'cat-installation',
+		faq: 'cat-faq',
+		takeaways: 'cat-retenir',
+		next: 'cat-suite',
+	};
+	return map[kind] || undefined;
+}
+
 export const CATALOG_PILL_DEFAULTS = {
 	answer: { variant: 'y', icon: 'ti-watch' },
 	tested: { variant: 'v', icon: 'ti-target' },

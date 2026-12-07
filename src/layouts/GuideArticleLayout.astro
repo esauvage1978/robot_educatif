@@ -53,6 +53,7 @@ import Answer30s from '../components/blocks/Answer30s.astro';
 import IconRow from '../components/blocks/IconRow.astro';
 import ProductCompare from '../components/blocks/ProductCompare.astro';
 import PriceTodayModule from '../components/blocks/PriceTodayModule.astro';
+import CatalogPriceToday from '../components/catalog/CatalogPriceToday.astro';
 
 interface Props {
 	guide: GuideTemplate;
@@ -455,6 +456,21 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 				) : null}
 
 				{gscIntent && (articleRefonte ? (
+					catalogPilot ? (
+						<div id="cat-prices">
+							<CatalogPriceToday
+								title="Comparer les prix du jour et les boutiques"
+								intro="Les prix bougent souvent avant Noël. Ce comparatif reprend les modèles du guide avec le dernier prix relevé sur Amazon.fr et les autres boutiques partenaires où les trouver."
+							>
+								{!gscIntent.skipInjectPick && (
+									<GscIntentCta config={gscIntent} phase="pick" catalog={catalogPilot} withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />
+								)}
+								{!gscIntent.skipInjectTable && (
+									<GscIntentCta config={gscIntent} phase="table" catalog={catalogPilot} withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />
+								)}
+							</CatalogPriceToday>
+						</div>
+					) : (
 					<div id="cat-prices">
 					<PriceTodayModule
 						title="Comparer les prix du jour et les boutiques"
@@ -466,6 +482,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 						</div>
 					</PriceTodayModule>
 					</div>
+					)
 				) : (
 					<section class="gt-compare" aria-labelledby="gt-compare-title">
 						<h2 id="gt-compare-title" class="gt-h2">Comparer les prix du jour et les boutiques</h2>

@@ -1,0 +1,16 @@
+---
+import ReSectionTitle from './ReSectionTitle.astro';
+
+interface Props {
+	title: string;
+	intro?: string;
+}
+
+const { title, intro } = Astro.props;
+---
+
+<section class="blk-price-today rx" aria-labelledby="blk-price-today-title">
+	<ReSectionTitle variant="y" icon="ti-cart" title={title} id="blk-price-today-title" />
+	{intro ? <p class="rx-lead">{intro}</p> : null}
+	<slot />
+</section>

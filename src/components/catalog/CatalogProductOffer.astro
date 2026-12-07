@@ -5,24 +5,75 @@ interface Props {
 	productId: string;
 	badge?: string;
 	lang?: string;
-	/** conclusion = A11 prod-card · compact = B-series prod-compact */
-	variant?: 'conclusion' | 'compact';
+	/** conclusion = A11 · pick = B1 rx-pick · compact = prod-compact */
+	variant?: 'conclusion' | 'compact' | 'pick';
 	showPros?: boolean;
+	market?: string;
 }
 
-const { productId, badge, lang, variant = 'conclusion', showPros = true } = Astro.props;
+const { productId, badge, lang, market, variant = 'conclusion', showPros = true } = Astro.props;
 const o = resolveProductOffer({
 	pathname: Astro.url.pathname,
 	lang,
+	market,
 	id: productId,
 	productId,
 	badge,
 	preferLocalImage: true,
 });
 const rel = o.sponsored ? 'sponsored nofollow noopener' : 'noopener';
+const whenPick = o.checkedOn
+	? `tarif indicatif<br>${String(o.checkedOn).toLowerCase().replace(/^relevé le\s*/i, 'relevé le ')}`
+	: 'tarif indicatif';
+const pickCta =
+	lang === 'fr'
+		? 'Voir le prix du jour<br>sur Amazon'
+		: o.ctaLabel;
 ---
 
-{variant === 'compact' ? (
+{variant === 'pick' ? (
+	<article class="cmp-c rx-pick">
+		<div
+			class="brand"
+			set:html={(() => {
+				const short = o.displayName.split(',')[0].trim();
+				return badge ? `<b>${short}</b> · ${badge}` : `<b>${short}</b>`;
+			})()}
+		/>
+		<div>
+			<h4 class="pname">{o.displayName}</h4>
+		</div>
+		<a class="rx-pick-img" href={o.amazonHref} target="_blank" rel={rel} data-go="amazon">
+			<img src={o.imageSrc} alt={o.imageAlt} width="176" height="176" loading="lazy" decoding="async" />
+		</a>
+		{o.description && <p class="rx-desc">{o.description}</p>}
+		{o.ageText && <p class="when rx-meta">{o.ageText}</p>}
+		{showPros && o.pros.length > 0 && (
+			<ul class="checks">
+				{o.pros.slice(0, 3).map((pro) => (
+					<li>{pro}</li>
+				))}
+			</ul>
+		)}
+		<div class="cmp-foot">
+			{o.priceMode === 'amount' && o.priceValue && (
+				<span class="price sm">
+					<svg aria-hidden="true">
+						<use href="#i-tag" />
+					</svg>
+					<b>{o.priceValue}</b>
+				</span>
+			)}
+			<span class="when" set:html={whenPick} />
+			<a class="cta v sm" href={o.amazonHref} target="_blank" rel={rel} data-go="amazon">
+				<span set:html={pickCta} />
+				<svg aria-hidden="true">
+					<use href="#i-cr" />
+				</svg>
+			</a>
+		</div>
+	</article>
+) : variant === 'compact' ? (
 	<article class="prod-compact catalog-prod-offer">
 		<a href={o.amazonHref} target="_blank" rel={rel} class="prod-compact__media" data-go="amazon">
 			<img src={o.imageSrc} alt={o.imageAlt} width="96" height="72" loading="lazy" decoding="async" />

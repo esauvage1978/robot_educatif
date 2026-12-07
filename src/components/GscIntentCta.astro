@@ -38,16 +38,12 @@ const { locale, market, ui, pick, table, conclusion, skipInjectTable } = config;
 ---
 
 {phase === 'pick' && pick?.length > 0 && (
-	<section class="gsc-intent-pick" aria-label={ui.title}>
-		{catalog ? (
-			<ReSectionTitle title={ui.title} icon="ti-target" variant="v" />
-		) : (
-			<h2 class="gsc-intent-heading">{ui.title}</h2>
-		)}
-		<div class:list={['gsc-intent-pick-grid', catalog && 'catalog-pick-grid']}>
+	<section class:list={['gsc-intent-pick', catalog && 'gsc-intent-pick--catalog']} aria-label={ui.title}>
+		{catalog ? <h3 class="rx-h3">{ui.title}</h3> : <h2 class="gsc-intent-heading">{ui.title}</h2>}
+		<div class:list={['gsc-intent-pick-grid', catalog && 'cmp rx-picks']}>
 			{pick.map((item) =>
 				catalog ? (
-					<CatalogProductOffer productId={item.id} badge={item.badge || ''} lang={locale} variant="compact" />
+					<CatalogProductOffer productId={item.id} badge={item.badge || ''} lang={locale} market={market} variant="pick" />
 				) : (
 					<ProductBox
 						id={item.id}
@@ -65,13 +61,15 @@ const { locale, market, ui, pick, table, conclusion, skipInjectTable } = config;
 )}
 
 {phase === 'table' && !skipInjectTable && table?.length > 0 && (
-	<section class="gsc-intent-table" aria-label={ui.tableTitle}>
+	<section class:list={['gsc-intent-table', catalog && 'gsc-intent-table--catalog']} aria-label={ui.tableTitle}>
+		{catalog ? <h3 class="rx-h3">{ui.tableTitle}</h3> : null}
 		<ComparisonTable
 			market={market}
 			locale={locale}
-			title={ui.tableTitle}
+			title={catalog ? undefined : ui.tableTitle}
 			products={table}
 			withoutPartnerShops={withoutPartnerShops}
+			catalogTable={catalog}
 		/>
 	</section>
 )}

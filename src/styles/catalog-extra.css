@@ -148,3 +148,52 @@ footer.rx-footer .ft-grid{display:grid;grid-template-columns:minmax(200px,240px)
 .rx.rx-footer .ft-langs{display:flex;flex-wrap:wrap;gap:.65rem 1rem;margin-top:.75rem}
 .rx.rx-footer .ft-langs a{font-weight:700;color:#7bf0d4;text-decoration:none}
 .rx.rx-footer .ft-langs a:hover{text-decoration:underline}
+
+/* Base carte A10 (manquant hors hotfix-full inline owner) */
+.rx .ans{background:#fff;border-radius:var(--r-lg);box-shadow:var(--sh);display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+.rx .ans-i{position:relative;min-height:260px}
+.rx .ans-i img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.rx .ans-i::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#fff 0,rgba(255,255,255,0) 22%)}
+
+/* C5 — grille « À lire aussi » */
+.rx .ac-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rx .ac{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--sh-sm);overflow:hidden;text-decoration:none;color:inherit;min-height:100%;transition:transform .15s,box-shadow .15s;min-width:0}
+.rx .ac:hover{transform:translateY(-3px);box-shadow:var(--sh)}
+.rx .ac-cover{position:relative;aspect-ratio:16/10;background:#e8edf5;overflow:hidden}
+.rx .ac-cover img{width:100%;height:100%;object-fit:cover;display:block}
+.rx .ac-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.rx .ac-body h3{font:800 1.2rem/1.2 var(--f-head);margin:0;color:var(--ink)}
+.rx .ac-body p{margin:0;font-size:.88rem;color:var(--text);line-height:1.4;flex:1}
+@media (max-width:1024px){.rx .ac-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:700px){.rx .ac-grid{grid-template-columns:1fr}}
+
+/* Pied de page A22 — grille owner */
+footer.rx-footer .footer-inner.ft{display:block}
+footer.rx-footer .ft-grid{grid-template-columns:minmax(240px,1.4fr) repeat(4,minmax(0,1fr));gap:24px;width:100%}
+footer.rx-footer .footer-col{min-width:0}
+footer.rx-footer .ft-bot{flex-wrap:nowrap;align-items:center}
+@media (max-width:1024px){footer.rx-footer .ft-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){footer.rx-footer .ft-grid{grid-template-columns:1fr}footer.rx-footer .ft-bot{flex-wrap:wrap}}
+
+/* B1 tableau catalogue */
+.catalog-pilot .comparison-container--catalog{margin:0;background:none;border:0;box-shadow:none;overflow:visible;padding:0}
+.catalog-pilot .comparison-container--catalog .comparison-cards{display:none}
+.catalog-pilot .comparison-container--catalog .amazon-price-mention{margin-top:10px;font-size:.8rem;color:var(--muted)}
+
+/* A12 — pas de débordement */
+.rx .rx-cmp5,.rx .rx-cmp5 .cmp-c{min-width:0;max-width:100%;box-sizing:border-box}
+.rx .rx-cmp5 .cmp-foot .cta.v{max-width:100%;font-size:.82rem;padding:7px 12px;margin-top:0}
+.rx .rx-cmp5 .cmp-foot .cta svg{width:16px;height:16px;flex:none}
+
+/* C1 */
+.rx .cf{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:12px}
+@media (min-width:720px){.rx .cf{grid-template-columns:220px minmax(0,1fr);align-items:start}.rx .cf-mascot{flex-direction:column}}
+.rx .cf-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.rx .cf-field label{display:block;font:700 .85rem var(--f-body);margin-bottom:4px;color:var(--ink)}
+@media (max-width:560px){.rx .cf-row{grid-template-columns:1fr}}
+
+/* Overflow 360 */
+.catalog-pilot h2.st{max-width:100%;min-width:0}
+.catalog-pilot .gt-readalso .ac-grid,.catalog-pilot .gt-body__main{overflow-x:clip}
+.catalog-pilot .gt-prose pre,.catalog-pilot .gt-prose code{max-width:100%;overflow-x:auto}
+.catalog-pilot .cmp-c img{max-width:100%;height:auto}

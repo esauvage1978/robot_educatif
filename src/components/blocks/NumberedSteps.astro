@@ -2,7 +2,7 @@
 import { withBase } from '../../lib/siteUrl';
 import { blocksUi } from '../../lib/blocksUi.mjs';
 import CatalogBlockTitle from '../catalog/CatalogBlockTitle.astro';
-import { catalogEmitBlockPill, catalogHideBlockInnerTitle } from '../../lib/catalogPill.mjs';
+import { catalogBlockAnchor, catalogEmitBlockPill, catalogHideBlockInnerTitle } from '../../lib/catalogPill.mjs';
 
 export interface StepItem {
 	title?: string;
@@ -23,7 +23,14 @@ const heading = title ?? L.steps;
 const hideInner = catalogHideBlockInnerTitle(Astro.url.pathname);
 const emitPill = catalogEmitBlockPill(Astro.url.pathname);
 ---
-{emitPill && <CatalogBlockTitle title={heading} id="blk-steps-title" variant="v" icon="ti-target" />}
+{emitPill && (
+	<CatalogBlockTitle
+		title={heading}
+		id={catalogBlockAnchor('steps') || 'blk-steps-title'}
+		variant="v"
+		icon="ti-target"
+	/>
+)}
 <section
 	class="re-art re-steps-block blk-steps"
 	aria-labelledby={hideInner && !emitPill ? undefined : 'blk-steps-title'}

@@ -4,7 +4,7 @@ import CatalogShareBar from './CatalogShareBar.astro';
 import ReSectionTitle from './ReSectionTitle.astro';
 import GuidePageRating from '../guide-template/GuidePageRating.astro';
 import PageRatingWidget from '../PageRatingWidget.astro';
-import ArticleQuestionForm from '../ArticleQuestionForm.astro';
+import CatalogArticleQuestion from './CatalogArticleQuestion.astro';
 
 interface Props {
 	lang: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
@@ -49,5 +49,5 @@ const ariaEngage: Record<string, string> = {
 		<CatalogFollowBlock lang={lang} variant="rx" />
 	</div>
 	{isFr ? <GuidePageRating /> : <PageRatingWidget lang={lang} />}
-	<ArticleQuestionForm lang={lang} pageTitle={title} />
+	<CatalogArticleQuestion lang={lang} pageTitle={title} />
 </section>

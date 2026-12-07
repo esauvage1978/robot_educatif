@@ -3,7 +3,7 @@ import { blocksUi } from '../../lib/blocksUi.mjs';
 import { withBase } from '../../lib/siteUrl';
 import Mascot from '../Mascot.astro';
 import CatalogBlockTitle from '../catalog/CatalogBlockTitle.astro';
-import { catalogEmitBlockPill, catalogHideBlockInnerTitle } from '../../lib/catalogPill.mjs';
+import { catalogBlockAnchor, catalogEmitBlockPill, catalogHideBlockInnerTitle } from '../../lib/catalogPill.mjs';
 
 export type InBoxItem = string | { label: string; image?: string; imageAlt?: string };
 
@@ -23,7 +23,14 @@ const rows = items.map((item) =>
 		: { label: item.label, image: item.image || '', imageAlt: item.imageAlt || '' },
 );
 ---
-{emitPill && <CatalogBlockTitle title={heading} id="blk-inbox-title" variant="bx" icon="ti-box" />}
+{emitPill && (
+	<CatalogBlockTitle
+		title={heading}
+		id={catalogBlockAnchor('inbox') || 'blk-inbox-title'}
+		variant="bx"
+		icon="ti-box"
+	/>
+)}
 <section
 	class="re-art re-inbox blk-inbox"
 	aria-labelledby={hideInner && !emitPill ? undefined : 'blk-inbox-title'}

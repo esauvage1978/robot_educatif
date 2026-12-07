@@ -8,8 +8,10 @@ interface Props {
 	intro?: string;
 	/** Variante resserrée (pages d'entrée de rubrique). */
 	compact?: boolean;
+	/** Catalogue C1 : formulaire seul (.cf-form), sans section ni h2 (déjà dans CatalogArticleQuestion). */
+	catalog?: boolean;
 }
-const { lang = 'fr', pageTitle = '', heading, intro, compact = false } = Astro.props;
+const { lang = 'fr', pageTitle = '', heading, intro, compact = false, catalog = false } = Astro.props;
 const T = {
 	fr: { h: "Une question sur cet article ou besoin d'un conseil ? Posez-la ici", p: "Vous hésitez entre deux modèles ou vous avez besoin d'aide sur un montage ? Écrivez-nous, nous vous répondons rapidement par e-mail.", name: 'Nom', email: 'E-mail', msg: 'Votre question', rgpd: "J'accepte d'être recontacté(e) par e-mail au sujet de ma demande.", send: 'Envoyer ma question', sending: 'Envoi en cours…', ok: 'Merci ! Votre question est bien envoyée, nous vous répondons par e-mail.', err: "L'envoi n'a pas abouti. Réessayez dans un instant ou écrivez-nous à ", req: 'Merci de remplir tous les champs et de cocher la case.', objet: "Question depuis l'article : " },
 	en: { h: 'Have a question about this guide or need advice? Ask us here', p: 'Torn between two models or stuck on a build? Drop us a line and we will get back to you by email.', name: 'Name', email: 'Email', msg: 'Your question', rgpd: 'I agree to be contacted by email about my request.', send: 'Send my question', sending: 'Sending…', ok: 'Thank you! Your question has been sent, we will reply by email.', err: 'Sending failed. Please try again shortly or email us at ', req: 'Please fill in all fields and tick the box.', objet: 'Question from the article: ' },
@@ -19,24 +21,81 @@ const T = {
 	nl: { h: 'Vraag over dit artikel of advies nodig? Stel hem hier', p: 'Twijfel tussen twee modellen of hulp bij een opbouw? Mail ons, we reageren snel per e-mail.', name: 'Naam', email: 'E-mail', msg: 'Uw vraag', rgpd: 'Ik ga akkoord met e-mailcontact over mijn verzoek.', send: 'Vraag versturen', sending: 'Bezig met versturen…', ok: 'Bedankt! Uw vraag is verstuurd, we antwoorden per e-mail.', err: 'Versturen mislukt. Probeer het zo opnieuw of mail ', req: 'Vul alle velden in en vink het vakje aan.', objet: 'Vraag vanuit artikel: ' },
 }[lang];
 ---
-<section class:list={['aqf', compact && 'aqf--compact']} aria-labelledby="aqf-t" data-webhook={CONTACT_FORM_WEBHOOK_URL} data-email={CONTACT_EMAIL} data-objet={T.objet} data-title={pageTitle} data-ok={T.ok} data-err={T.err} data-req={T.req} data-sending={T.sending} data-send={T.send}>
-	<h2 id="aqf-t">{heading || T.h}</h2>
-	<p class="aqf-sub">{intro || T.p}</p>
-	<form class="aqf-form" novalidate>
-		<div class="aqf-row">
-			<label>{T.name}<input name="name" type="text" required autocomplete="name" maxlength="120" /></label>
-			<label>{T.email}<input name="email" type="email" required autocomplete="email" maxlength="200" /></label>
-		</div>
-		<label>{T.msg}<textarea name="message" rows="4" required maxlength="4000"></textarea></label>
-		<div class="aqf-hp" aria-hidden="true"><label>Website<input name="website" type="text" tabindex="-1" autocomplete="off" /></label></div>
-		<label class="aqf-check"><input name="rgpd" type="checkbox" required /> <span>{T.rgpd}</span></label>
-		<button type="submit" class="aqf-btn">{T.send}</button>
-		<p class="aqf-status" role="status" aria-live="polite"></p>
-	</form>
-</section>
+{
+	catalog ? (
+		<form
+			class="aqf-form cf-form"
+			novalidate
+			data-webhook={CONTACT_FORM_WEBHOOK_URL}
+			data-email={CONTACT_EMAIL}
+			data-objet={T.objet}
+			data-title={pageTitle}
+			data-ok={T.ok}
+			data-err={T.err}
+			data-req={T.req}
+			data-sending={T.sending}
+			data-send={T.send}
+		>
+			<div class="cf-row">
+				<div class="cf-field">
+					<label for="aqf-name-cat">{T.name}</label>
+					<input id="aqf-name-cat" name="name" type="text" required autocomplete="name" maxlength="120" />
+				</div>
+				<div class="cf-field">
+					<label for="aqf-email-cat">{T.email}</label>
+					<input id="aqf-email-cat" name="email" type="email" required autocomplete="email" maxlength="200" />
+				</div>
+			</div>
+			<div class="cf-field">
+				<label for="aqf-msg-cat">{T.msg}</label>
+				<textarea id="aqf-msg-cat" name="message" rows="4" required maxlength="4000" />
+			</div>
+			<div class="aqf-hp" aria-hidden="true">
+				<label>Website<input name="website" type="text" tabindex="-1" autocomplete="off" /></label>
+			</div>
+			<label class="aqf-check">
+				<input name="rgpd" type="checkbox" required /> <span>{T.rgpd}</span>
+			</label>
+			<button type="submit" class="aqf-btn cta y">{T.send}</button>
+			<p class="aqf-status" role="status" aria-live="polite" />
+		</form>
+	) : (
+		<section
+			class:list={['aqf', compact && 'aqf--compact']}
+			aria-labelledby="aqf-t"
+			data-webhook={CONTACT_FORM_WEBHOOK_URL}
+			data-email={CONTACT_EMAIL}
+			data-objet={T.objet}
+			data-title={pageTitle}
+			data-ok={T.ok}
+			data-err={T.err}
+			data-req={T.req}
+			data-sending={T.sending}
+			data-send={T.send}
+		>
+			<h2 id="aqf-t">{heading || T.h}</h2>
+			<p class="aqf-sub">{intro || T.p}</p>
+			<form class="aqf-form" novalidate>
+				<div class="aqf-row">
+					<label>{T.name}<input name="name" type="text" required autocomplete="name" maxlength="120" /></label>
+					<label>{T.email}<input name="email" type="email" required autocomplete="email" maxlength="200" /></label>
+				</div>
+				<label>{T.msg}<textarea name="message" rows="4" required maxlength="4000" /></label>
+				<div class="aqf-hp" aria-hidden="true">
+					<label>Website<input name="website" type="text" tabindex="-1" autocomplete="off" /></label>
+				</div>
+				<label class="aqf-check">
+					<input name="rgpd" type="checkbox" required /> <span>{T.rgpd}</span>
+				</label>
+				<button type="submit" class="aqf-btn">{T.send}</button>
+				<p class="aqf-status" role="status" aria-live="polite" />
+			</form>
+		</section>
+	)
+}
 <script>
-	document.querySelectorAll<HTMLElement>('.aqf').forEach((box) => {
-		const form = box.querySelector('form') as HTMLFormElement;
+	document.querySelectorAll<HTMLElement>('.aqf, form.cf-form').forEach((box) => {
+		const form = (box.tagName === 'FORM' ? box : box.querySelector('form')) as HTMLFormElement;
 		const st = box.querySelector('.aqf-status') as HTMLElement;
 		const btn = box.querySelector('.aqf-btn') as HTMLButtonElement;
 		const d = box.dataset;
