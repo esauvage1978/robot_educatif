@@ -108,6 +108,20 @@ footer.rx-footer .rx-fr a{color:#48e5cb;font-weight:800}
 footer.rx-footer .ft-bot > span:last-child{max-width:520px;text-align:right}
 @media (max-width:900px){footer.rx-footer .ft-bot > span:last-child{text-align:left}}
 footer.rx-footer .logo svg{height:58px;width:auto;border-radius:9px;display:block}
+footer.rx-footer .ft-grid{display:grid;grid-template-columns:minmax(200px,240px) repeat(4,minmax(0,1fr));gap:1.75rem 1.5rem;align-items:start}
+footer:not(.rx-footer) .ft-grid--pass{display:contents}
+footer.rx-footer .ft-cols{display:contents}
+footer.rx-footer .footer-bottom.ft-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding:1.1rem var(--pad) 1.35rem;max-width:var(--container);margin:0 auto}
+footer.rx-footer .ft-bot .affiliate-notice,footer.rx-footer .ft-bot .footer-meta{max-width:none}
+footer.rx-footer .ft-bot .copyright{margin:0}
+footer.rx-footer .footer-francophonie .etiquette{display:none}
+footer.rx-footer .footer-francophonie ul{display:inline;list-style:none;padding:0;margin:0}
+footer.rx-footer .footer-francophonie li{display:inline}
+footer.rx-footer .footer-francophonie a{color:#48e5cb;font-weight:800}
+footer.rx-footer .ft-grid .footer-col h3{font-family:var(--f-head);font-size:.95rem;font-weight:800;color:#fff;margin:0 0 .75rem;padding-bottom:.4rem;border-bottom:2px solid rgba(72,229,203,.45)}
+footer.rx-footer .ft-grid{display:grid;grid-template-columns:minmax(200px,240px) repeat(4,minmax(0,1fr));gap:1.75rem 1.5rem;align-items:start}
+@media (max-width:1024px){footer.rx-footer .ft-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){footer.rx-footer .ft-grid{grid-template-columns:1fr}}
 .catalog-pilot .guide-tpl .gt-prose .rx h2.st{font-size:clamp(1.85rem,3.4vw,2.45rem);line-height:1;margin:0 0 .95em;color:#101c32;font-family:var(--f-head);letter-spacing:-.035em;font-weight:800;background:none;padding:0;display:flex;border:0}
 .catalog-pilot .guide-tpl .gt-prose .rx h2.st::before,.catalog-pilot .guide-tpl .gt-prose .rx h2.st::after{display:none}
 @media (max-width:560px){.catalog-pilot .guide-tpl .gt-prose .rx h2.st{font-size:clamp(1.45rem,8vw,1.85rem)}}
@@ -129,3 +143,8 @@ footer.rx-footer .logo svg{height:58px;width:auto;border-radius:9px;display:bloc
  .rx .rx-cmp5 .cmp-body{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:18px}
 }
 @container (max-width:560px){.rx .rx-cmp5 .cmp-body{grid-template-columns:1fr}.rx .rx-cmp5 .cmp-body img{max-height:170px;margin:0 auto}}
+.rx .prod-compact-grid{display:flex;flex-direction:column;gap:12px;margin:0 0 1rem}
+.rx.rx-products .rx-tutorial-guide{margin:.5rem 0 0;font-size:.92rem}
+.rx.rx-footer .ft-langs{display:flex;flex-wrap:wrap;gap:.65rem 1rem;margin-top:.75rem}
+.rx.rx-footer .ft-langs a{font-weight:700;color:#7bf0d4;text-decoration:none}
+.rx.rx-footer .ft-langs a:hover{text-decoration:underline}

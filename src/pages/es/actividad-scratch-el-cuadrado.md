@@ -100,9 +100,6 @@ Algunas pistas si no funciona: un giro en el sentido equivocado (↺ en lugar de
 
 Tómate el tiempo de probar. Cuando hayas terminado, o si te atascas, abre la solución de abajo.
 
-<details class="exercise-solution">
-<summary class="exercise-solution__summary">Ver una solución (después de intentarlo)</summary>
-
 ### Las coordenadas de las cuatro esquinas
 
 El cuadrado mide 200 pasos de lado y el punto de partida es (−100, 100). En sentido horario, las cuatro esquinas son, por tanto:
@@ -116,6 +113,9 @@ El cuadrado mide 200 pasos de lado y el punto de partida es (−100, 100). En se
 | Regreso | Arriba a la izquierda | (−100, 100) |
 
 Para pasar de una esquina a otra, solo cambia una de las dos coordenadas, y cambia en 200: justo la longitud del lado.
+
+<details class="exercise-solution">
+<summary class="exercise-solution__summary">Ver una solución (después de intentarlo)</summary>
 
 ### Solución con coordenadas
 

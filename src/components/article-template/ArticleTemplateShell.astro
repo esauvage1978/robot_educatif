@@ -153,60 +153,66 @@ const heroMedia = hasMedia && !refonteShell && !catalogShell;
 					<div class:list={['gt-prose prose', proseClass, extraProseClass]}>
 						<slot />
 					</div>
+					<slot name="readalso" />
+					{related.length > 0 && (
+						<div class="rx-related" data-pagefind-ignore="all">
+							<span class="k">{L.same}</span>
+							{related.map((item) => (
+								<a href={withBase(item.href)}>{item.title}</a>
+							))}
+						</div>
+					)}
+					{catalogSite ? (
+						<CatalogEngage
+							lang={lang}
+							articlePath={withBase(articlePath)}
+							title={title}
+							description={description}
+						/>
+					) : null}
 				</CatalogBodyWrap>
 			</div>
 		) : (
-			<div class:list={['gt-prose prose', proseClass, extraProseClass]}>
-				<slot />
-			</div>
-		)}
-
-		<section class="gt-readalso gt-readalso--generic">
-			<slot name="readalso" />
-			{related.length > 0 && (
-				<div class="gt-related" data-pagefind-ignore="all">
-					<h2 class="gt-related__title gt-h2">{L.same}</h2>
-					<ul>
-						{related.map((item) => (
-							<li>
-								<a href={withBase(item.href)}>
-									{item.imgSrc && (
-										<img
-											src={withBase(item.imgSrc)}
-											alt=""
-											width="112"
-											height="84"
-											loading="lazy"
-											decoding="async"
-										/>
-									)}
-									<span>{item.title}</span>
-								</a>
-							</li>
-						))}
-					</ul>
+			<>
+				<div class:list={['gt-prose prose', proseClass, extraProseClass]}>
+					<slot />
 				</div>
-			)}
-		</section>
-
-		{catalogSite ? (
-			<div class="gt-engage rx">
-				<CatalogEngage
-					lang={lang}
-					articlePath={withBase(articlePath)}
-					title={title}
-					description={description}
-				/>
-			</div>
-		) : (
-			<section class="gt-engage" aria-label={L.engage}>
-				{hasEngageRow && (
-					<div class="gt-engage__row">
-						<slot name="engage-row" />
-					</div>
-				)}
-				<slot name="engage" />
-			</section>
+				<section class="gt-readalso gt-readalso--generic">
+					<slot name="readalso" />
+					{related.length > 0 && (
+						<div class="gt-related" data-pagefind-ignore="all">
+							<h2 class="gt-related__title gt-h2">{L.same}</h2>
+							<ul>
+								{related.map((item) => (
+									<li>
+										<a href={withBase(item.href)}>
+											{item.imgSrc && (
+												<img
+													src={withBase(item.imgSrc)}
+													alt=""
+													width="112"
+													height="84"
+													loading="lazy"
+													decoding="async"
+												/>
+											)}
+											<span>{item.title}</span>
+										</a>
+									</li>
+								))}
+							</ul>
+						</div>
+					)}
+				</section>
+				<section class="gt-engage" aria-label={L.engage}>
+					{hasEngageRow && (
+						<div class="gt-engage__row">
+							<slot name="engage-row" />
+						</div>
+					)}
+					<slot name="engage" />
+				</section>
+			</>
 		)}
 	</div>
 </main>

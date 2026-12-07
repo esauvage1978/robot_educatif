@@ -2,8 +2,10 @@
 type FollowLang = 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
 interface Props {
 	lang?: FollowLang;
+	/** Pilote catalogue : `aside.rx-follow` dans le bloc engage. */
+	variant?: 'strip' | 'rx';
 }
-const { lang = 'fr' } = Astro.props;
+const { lang = 'fr', variant = 'strip' } = Astro.props;
 const COPY: Record<FollowLang, { title: string; text: string; aria: string }> = {
 	fr: {
 		title: 'Suivez Robot Éducatif',
@@ -38,7 +40,10 @@ const COPY: Record<FollowLang, { title: string; text: string; aria: string }> = 
 };
 const C = COPY[lang] || COPY.fr;
 ---
-<aside class="catalog-follow-strip" aria-labelledby="catalog-follow-title">
+<aside
+	class:list={[variant === 'rx' ? 'rx-follow' : 'catalog-follow-strip']}
+	aria-labelledby="catalog-follow-title"
+>
 	<h3 id="catalog-follow-title">{C.title}</h3>
 	<p set:html={C.text} />
 	<div class="share-bar" role="list">

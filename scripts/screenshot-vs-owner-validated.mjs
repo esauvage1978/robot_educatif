@@ -34,7 +34,7 @@ const pairs = [
 ];
 
 const viewports = [390, 1440];
-const outRoot = '/tmp/catalog-validated-compare';
+const outRoot = '/cursor/stores/self/artifacts/validated-compare';
 fs.mkdirSync(outRoot, { recursive: true });
 
 async function pick(page, url, sel) {

@@ -53,8 +53,10 @@ const cards = products.map((product, index) => {
 	return { product, o, rel, variant };
 });
 ---
-{intro && <p class="catalog-cmp-intro">{intro}</p>}
-<div class="cmp catalog-cmp" role="list">
+<section class="blk-compare">
+	{intro && <p class="blk-compare__intro">{intro}</p>}
+	<div class="rx rx-cq">
+		<div class="cmp rx-cmp5" role="list">
 	{cards.map(({ product, o, rel, variant }) => (
 		<article class:list={['cmp-c', variant]} id={product.id} role="listitem">
 			<div class="brand" set:html={kickerHtml(product.kicker)} />
@@ -127,4 +129,6 @@ const cards = products.map((product, index) => {
 			</div>
 		</article>
 	))}
-</div>
+		</div>
+	</div>
+</section>

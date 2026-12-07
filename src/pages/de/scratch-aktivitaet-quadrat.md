@@ -100,9 +100,6 @@ Ein paar Hinweise, falls es nicht klappt: Eine Drehung in die falsche Richtung (
 
 Nehmen Sie sich Zeit zum Ausprobieren. Wenn Sie fertig sind oder nicht weiterkommen, öffnen Sie die Lösung unten.
 
-<details class="exercise-solution">
-<summary class="exercise-solution__summary">Eine Lösung ansehen (nach dem Ausprobieren)</summary>
-
 ### Die Koordinaten der vier Ecken
 
 Das Quadrat hat 200 Schritte Seitenlänge, und der Startpunkt ist (−100, 100). Im Uhrzeigersinn sind die vier Ecken also:
@@ -116,6 +113,9 @@ Das Quadrat hat 200 Schritte Seitenlänge, und der Startpunkt ist (−100, 100).
 | Zurück | Oben links | (−100, 100) |
 
 Um von einer Ecke zur nächsten zu kommen, ändert sich nur eine der beiden Koordinaten, und zwar um 200: genau die Seitenlänge.
+
+<details class="exercise-solution">
+<summary class="exercise-solution__summary">Eine Lösung ansehen (nach dem Ausprobieren)</summary>
 
 ### Lösung mit Koordinaten
 

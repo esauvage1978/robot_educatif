@@ -25,6 +25,7 @@ import ArticleQuestionForm from '../components/ArticleQuestionForm.astro';
 import ArticleEngagement from '../components/ArticleEngagement.astro';
 import ShareBarVisuel from '../components/ShareBarVisuel.astro';
 import CatalogEngage from '../components/catalog/CatalogEngage.astro';
+import CatalogRxAnswer from '../components/catalog/CatalogRxAnswer.astro';
 import FollowBlock from '../components/FollowBlock.astro';
 import PinterestShare from '../components/PinterestShare.astro';
 import EditorialReadAlso from '../components/EditorialReadAlso.astro';
@@ -316,15 +317,24 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 				{articleRefonte ? (
 					<>
 						<section id="cat-answer">
-						{catalogPilot && <ReSectionTitle variant="y" icon="ti-watch" title={guide.answer.title} />}
-						<Answer30s
-							lang={lang}
-							title={catalogPilot ? undefined : guide.answer.title}
-							imageSrc={guide.illustration.src}
-							imageAlt={guide.illustration.alt}
-						>
-							<p set:html={guide.answer.html} />
-						</Answer30s>
+						{catalogPilot ? (
+							<CatalogRxAnswer
+								title={guide.answer.title}
+								imageSrc={guide.illustration.src}
+								imageAlt={guide.illustration.alt}
+								imageWidth={guide.illustration.width}
+								imageHeight={guide.illustration.height}
+							>
+								<p set:html={guide.answer.html} />
+							</CatalogRxAnswer>
+						) : (
+							<>
+								<ReSectionTitle variant="y" icon="ti-watch" title={guide.answer.title} />
+								<Answer30s lang={lang} imageSrc={guide.illustration.src} imageAlt={guide.illustration.alt}>
+									<p set:html={guide.answer.html} />
+								</Answer30s>
+							</>
+						)}
 						<div class="gt-answer__ctas">
 							{guide.answer.ctaProductHref && (
 								<a
@@ -498,35 +508,59 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 					</div>
 				</section>
 
-				<section class="gt-readalso" aria-labelledby="gt-readalso-title">
-					<h2 id="gt-readalso-title" class="gt-h2">{guide.readAlsoTitle}</h2>
-					<ul class="gt-readalso__grid">
-						{guide.readAlso.map((r) => (
-							<li>
-								<a class="gt-readalso__card" href={withBase(r.href)}>
-									{r.image && (
-										<img src={withBase(r.image)} alt="" width="1200" height="630" loading="lazy" decoding="async" />
-									)}
-									<span class="gt-readalso__title">{r.title}</span>
-									<span class="gt-readalso__text">{r.text}</span>
-								</a>
-							</li>
-						))}
-					</ul>
-					<EditorialReadAlso pathname={articlePath} />
-					{relatedLinks.length > 0 && (
-						<div class="gt-related">
-							<h3 class="gt-related__title">{UI.related}</h3>
-							<ul>
-								{relatedLinks.map((l) => (
-									<li><a href={withBase(l.href)}>{l.title}</a></li>
-								))}
-							</ul>
-						</div>
-					)}
-				</section>
+				{catalogPilot ? (
+					<EditorialReadAlso
+						pathname={articlePath}
+						heading={guide.readAlsoTitle}
+						extraCards={guide.readAlso.map((r) => ({
+							href: r.href,
+							title: r.title,
+							text: r.text,
+							imgSrc: r.image,
+						}))}
+						related={relatedLinks}
+						relatedLabel={UI.related}
+					/>
+				) : (
+					<section class="gt-readalso" aria-labelledby="gt-readalso-title">
+						<h2 id="gt-readalso-title" class="gt-h2">{guide.readAlsoTitle}</h2>
+						<ul class="gt-readalso__grid">
+							{guide.readAlso.map((r) => (
+								<li>
+									<a class="gt-readalso__card" href={withBase(r.href)}>
+										{r.image && (
+											<img src={withBase(r.image)} alt="" width="1200" height="630" loading="lazy" decoding="async" />
+										)}
+										<span class="gt-readalso__title">{r.title}</span>
+										<span class="gt-readalso__text">{r.text}</span>
+									</a>
+								</li>
+							))}
+						</ul>
+						<EditorialReadAlso pathname={articlePath} />
+						{relatedLinks.length > 0 && (
+							<div class="gt-related">
+								<h3 class="gt-related__title">{UI.related}</h3>
+								<ul>
+									{relatedLinks.map((l) => (
+										<li><a href={withBase(l.href)}>{l.title}</a></li>
+									))}
+								</ul>
+							</div>
+						)}
+					</section>
+				)}
 
-				{!catalogPilot && (
+				{catalogPilot ? (
+					<CatalogEngage
+						lang={lang}
+						articlePath={withBase(articlePath)}
+						title={title}
+						description={description}
+						shareTitle={shareTitle}
+						shareDescription={shareDescription}
+					/>
+				) : (
 					<section class="gt-engage" aria-label={UI.engage}>
 						<div class="gt-engage__row">
 							<ShareBarVisuel
@@ -542,16 +576,6 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 					</section>
 				)}
 					</CatalogBodyWrap>
-				{catalogPilot && (
-					<CatalogEngage
-						lang={lang}
-						articlePath={withBase(articlePath)}
-						title={title}
-						description={description}
-						shareTitle={shareTitle}
-						shareDescription={shareDescription}
-					/>
-				)}
 				</div>
 			</div>
 		</main>

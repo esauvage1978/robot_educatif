@@ -22,7 +22,7 @@ const HUB = {
 	de: '/de/smart-home/',
 	it: '/it/domotica/',
 	es: '/es/domotica/',
-	nl: '/nl/smart-home/topics/',
+	nl: '/nl/smart-home/',
 };
 
 const CONFIG = {

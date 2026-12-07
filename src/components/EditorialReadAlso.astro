@@ -1,22 +1,34 @@
 ---
 import { getCollection } from 'astro:content';
-import { withBase } from '../lib/siteUrl';
 import { READ_ALSO_HEADING, detectContentLang, MAILLAGE_EXCLUDE_PATHS } from '../lib/maillageLocales.mjs';
 import { isInvalidAnchorTitle, humanizeUrlPath, normalizeMaillageHref } from '../lib/maillagePageTitles.mjs';
 import { resolveRelatedThumbs } from '../lib/sidebarRelatedThumb';
 import planData from '../data/maillage-plan.json';
+import CatalogReadAlsoSection, { type ReadAlsoCard } from './catalog/CatalogReadAlsoSection.astro';
 
 type Props = {
 	pathname?: string;
+	heading?: string;
+	titleId?: string;
+	extraCards?: ReadAlsoCard[];
+	related?: { href: string; title: string }[];
+	relatedLabel?: string;
 };
 
-const { pathname = Astro.url.pathname } = Astro.props;
+const {
+	pathname = Astro.url.pathname,
+	heading: headingProp,
+	titleId = 'gt-readalso-title',
+	extraCards = [],
+	related = [],
+	relatedLabel,
+} = Astro.props;
 const base = import.meta.env.BASE_URL || '/';
 let path = pathname;
 if (base !== '/' && path.startsWith(base)) path = path.slice(base.length - 1) || '/';
 path = path.endsWith('/') ? path : `${path}/`;
 
-if (MAILLAGE_EXCLUDE_PATHS.has(path)) {
+if (MAILLAGE_EXCLUDE_PATHS.has(path) && !extraCards.length) {
 	return null;
 }
 
@@ -29,45 +41,28 @@ const links = rawLinks
 		if (isInvalidAnchorTitle(title)) title = humanizeUrlPath(href);
 		return { href, title };
 	});
-if (!links.length) {
-	return null;
-}
 
 const lang = detectContentLang(path);
-const heading = READ_ALSO_HEADING[lang] ?? READ_ALSO_HEADING.en;
+const heading = headingProp ?? READ_ALSO_HEADING[lang] ?? READ_ALSO_HEADING.en;
 const allPosts = await getCollection('blog');
 const domotiquePosts = await getCollection('domotique');
-const cards = resolveRelatedThumbs(links, path, allPosts, domotiquePosts);
+const editorialCards: ReadAlsoCard[] =
+	links.length > 0
+		? resolveRelatedThumbs(links, path, allPosts, domotiquePosts).map((link) => ({
+				href: link.href,
+				title: link.title,
+				imgSrc: link.imgSrc,
+			}))
+		: [];
+
+const cards = [...extraCards, ...editorialCards.filter((c) => !extraCards.some((e) => e.href === c.href))];
+if (!cards.length) return null;
 ---
 
-<section class="editorial-read-also" data-pagefind-ignore="all" aria-labelledby="editorial-read-also-title">
-	<h2 id="editorial-read-also-title">{heading}</h2>
-	<ul class="gt-readalso__grid">
-		{cards.map((link) => (
-			<li>
-				<a class="gt-readalso__card" href={withBase(link.href)}>
-					{link.imgSrc && (
-						<img src={withBase(link.imgSrc)} alt="" width="1200" height="630" loading="lazy" decoding="async" />
-					)}
-					<span class="gt-readalso__title">{link.title}</span>
-				</a>
-			</li>
-		))}
-	</ul>
-</section>
-
-<style>
-	.editorial-read-also {
-		margin-top: 2rem;
-		padding-top: 1.25rem;
-		border-top: 1px solid var(--surface-border, rgba(15, 23, 42, 0.12));
-	}
-	.editorial-read-also h2 {
-		font-size: 1.15rem;
-		margin: 0 0 0.75rem;
-	}
-	:global(html.catalog-pilot) .editorial-read-also h2,
-	:global(body.catalog-pilot) .editorial-read-also h2 {
-		font-family: 'Baloo 2', 'Nunito', system-ui, sans-serif !important;
-	}
-</style>
+<CatalogReadAlsoSection
+	heading={heading}
+	titleId={titleId}
+	cards={cards}
+	related={related}
+	relatedLabel={relatedLabel}
+/>

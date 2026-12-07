@@ -1,9 +1,11 @@
 ---
 import CatalogFollowBlock from './CatalogFollowBlock.astro';
 import CatalogShareBar from './CatalogShareBar.astro';
+import ReSectionTitle from './ReSectionTitle.astro';
 import GuidePageRating from '../guide-template/GuidePageRating.astro';
 import PageRatingWidget from '../PageRatingWidget.astro';
 import ArticleQuestionForm from '../ArticleQuestionForm.astro';
+
 interface Props {
 	lang: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
 	articlePath: string;
@@ -15,23 +17,37 @@ interface Props {
 
 const { lang, articlePath, title, description, shareTitle, shareDescription } = Astro.props;
 const isFr = lang === 'fr';
+
+const SHARE_TITLE: Record<string, string> = {
+	fr: 'Partager cet article',
+	en: 'Share this article',
+	de: 'Diesen Artikel teilen',
+	it: 'Condividi questo articolo',
+	es: 'Compartir este artículo',
+	nl: 'Deel dit artikel',
+};
+const shareHeading = SHARE_TITLE[lang] || SHARE_TITLE.fr;
+const ariaEngage: Record<string, string> = {
+	fr: 'Partager, noter et poser une question',
+	en: 'Share, rate and ask a question',
+	de: 'Teilen, bewerten und eine Frage stellen',
+	it: 'Condividi, valuta e fai una domanda',
+	es: 'Compartir, valorar y hacer una pregunta',
+	nl: 'Delen, beoordelen en een vraag stellen',
+};
 ---
 
-<section class="catalog-engage" aria-label="Partager, suivre, noter et poser une question">
-	<CatalogFollowBlock lang={lang} />
-
-	<CatalogShareBar
-		url={articlePath}
-		title={shareTitle ?? title}
-		description={shareDescription ?? description ?? ''}
-		lang={lang}
-	/>
-
-	<div class="catalog-vote-wrap vote" data-vote>
-		{isFr ? <GuidePageRating /> : <PageRatingWidget lang={lang} />}
+<section class="gt-engage rx" aria-label={ariaEngage[lang] || ariaEngage.fr}>
+	<div class="rx-share">
+		<ReSectionTitle variant="p" icon="ti-chat" title={shareHeading} sparks={false} />
+		<CatalogShareBar
+			url={articlePath}
+			title={shareTitle ?? title}
+			description={shareDescription ?? description ?? ''}
+			lang={lang}
+		/>
+		<CatalogFollowBlock lang={lang} variant="rx" />
 	</div>
-
-	<div class="catalog-cf-wrap">
-		<ArticleQuestionForm lang={lang} pageTitle={title} />
-	</div>
+	{isFr ? <GuidePageRating /> : <PageRatingWidget lang={lang} />}
+	<ArticleQuestionForm lang={lang} pageTitle={title} />
 </section>

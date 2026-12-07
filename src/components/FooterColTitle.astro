@@ -1,0 +1,7 @@
+---
+interface Props {
+	catalog?: boolean;
+}
+const { catalog = false } = Astro.props;
+---
+{catalog ? <h5><slot /></h5> : <h3><slot /></h3>}

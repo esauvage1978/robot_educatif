@@ -100,9 +100,6 @@ Qualche indizio se non funziona: una rotazione nel verso sbagliato (↺ invece d
 
 Prenditi il tempo di provare. Quando hai finito, o se sei bloccato, apri la soluzione qui sotto.
 
-<details class="exercise-solution">
-<summary class="exercise-solution__summary">Vedi una soluzione (dopo aver provato)</summary>
-
 ### Le coordinate dei quattro angoli
 
 Il quadrato misura 200 passi per lato e il punto di partenza è (−100, 100). In senso orario, i quattro angoli sono quindi:
@@ -116,6 +113,9 @@ Il quadrato misura 200 passi per lato e il punto di partenza è (−100, 100). I
 | Ritorno | In alto a sinistra | (−100, 100) |
 
 Per passare da un angolo all’altro cambia una sola delle due coordinate, e cambia di 200: proprio la lunghezza del lato.
+
+<details class="exercise-solution">
+<summary class="exercise-solution__summary">Vedi una soluzione (dopo aver provato)</summary>
 
 ### Soluzione con le coordinate
 

@@ -128,7 +128,7 @@ Home Assistant ist flexibel und lokal; Homey mini vereint viele Funkprotokolle o
 
 ### Welche ESP32-Karte für erste Sensoren?
 
-Klassisches DevKitC für ESPHome — siehe [Welche ESP32-Platine](/de/smart-home/welche-esp32-platine-smart-home/) und [ESP32-Projekte](/de/smart-home/esp32-projekte/).
+Klassisches DevKitC für ESPHome — siehe [Welche ESP32-Platine](/de/smart-home/welche-esp32-platine-smart-home/) und [ESP32-Projekte](/de/smart-home/esp32-smart-home-projektideen/).
 
 ### Reicht WLAN für den Einstieg?
 
