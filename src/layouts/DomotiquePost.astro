@@ -26,7 +26,8 @@ import { withBase } from '../lib/siteUrl';
 import { withImageVersion } from '../lib/imageVersion';
 import { getIllustration } from '../lib/illustration';
 import { resolveArticleOgImage } from '../lib/articleOgImage.mjs';
-import { isArticleRefonte, isCatalogPilot } from '../lib/articleRefonte.mjs';
+import { isArticleRefonte } from '../lib/articleRefonte.mjs';
+import { isCatalogActive } from '../lib/catalogSite.mjs';
 import { ownerBundleForSlug } from '../lib/catalogOwnerPilot.mjs';
 import CatalogOwnerHtml from '../components/catalog/CatalogOwnerHtml.astro';
 import { parseOwnerTocItems } from '../lib/catalogOwnerHtml.mjs';
@@ -62,7 +63,7 @@ const {
 	articleTheme,
 } = Astro.props;
 const articleRefonte = isArticleRefonte({ slug: articleSlug, pathname: Astro.url.pathname, frontmatter: { articleTheme } });
-const catalogPilot = isCatalogPilot({ slug: articleSlug, pathname: Astro.url.pathname, frontmatter: { articleTheme } });
+const catalogPilot = isCatalogActive(Astro.url.pathname);
 const ownerBundle = ownerBundleForSlug(articleSlug);
 const posterH1Html = (() => {
 	const full = title.trim();

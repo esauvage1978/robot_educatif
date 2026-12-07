@@ -60,8 +60,22 @@ export function gscIntentForPath(pathname) {
 	}
 	if (
 		key === 'hub-best-robot' &&
-		(path.includes('/best-programmable-robot-for-kids') || path.includes('/miglior-robot-programmabile-per-bambini'))
+		(path.includes('/best-programmable-robot-for-kids') ||
+			path.includes('/miglior-robot-programmabile-per-bambini') ||
+			path.includes('/bester-programmierbarer-roboter') ||
+			path.includes('/mejor-robot-programable-para-ninos') ||
+			path.includes('/beste-programmeerbare-robot'))
 	) {
+		intent.skipInjectTable = true;
+	}
+	/** Corps anglophone : GscNotreChoixCompact + ComparisonTable — pas de second « Our pick » via EnPost. */
+	if (
+		key === 'hub-best-robot' &&
+		(path.includes('/best-programmable-robot-for-kids') ||
+			path.includes('/uk/best-programmable-robot-for-kids') ||
+			path.includes('/ca/best-programmable-robot-for-kids'))
+	) {
+		intent.skipInjectPick = true;
 		intent.skipInjectTable = true;
 	}
 	return intent;

@@ -40,7 +40,8 @@ import { isFrCulturaBannerSlug } from '../lib/culturaBannerPaths.mjs';
 import { categoryToSlug } from '../lib/categories';
 import { withBase } from '../lib/siteUrl';
 import type { GuideTemplate } from '../data/guideTemplates/types';
-import { isArticleRefonte, isCatalogPilot } from '../lib/articleRefonte.mjs';
+import { isArticleRefonte } from '../lib/articleRefonte.mjs';
+import { isCatalogActive } from '../lib/catalogSite.mjs';
 import { ownerBundleForSlug } from '../lib/catalogOwnerPilot.mjs';
 import { parseOwnerTocItems } from '../lib/catalogOwnerHtml.mjs';
 import CatalogOwnerHtml from '../components/catalog/CatalogOwnerHtml.astro';
@@ -119,7 +120,7 @@ const showCulturaBanners = isFr && isFrCulturaBannerSlug(articleSlug);
    « À lire aussi » éditorial, liens de l'ancienne colonne, partage, suivre, notation, question, vues. */
 const articlePath = Astro.props.articlePath ?? `/${articleSlug}/`;
 const articleRefonte = isArticleRefonte({ slug: articleSlug, pathname: articlePath });
-const catalogPilot = isCatalogPilot({ slug: articleSlug, pathname: articlePath });
+const catalogPilot = isCatalogActive(articlePath);
 const ownerBundle = ownerBundleForSlug(articleSlug);
 const gscIntent = isFr && !ownerBundle ? gscIntentForSlug(articleSlug) : null;
 const catalogToc = [

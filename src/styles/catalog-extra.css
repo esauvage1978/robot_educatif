@@ -197,3 +197,11 @@ footer.rx-footer .ft-bot{flex-wrap:nowrap;align-items:center}
 .catalog-pilot .gt-readalso .ac-grid,.catalog-pilot .gt-body__main{overflow-x:clip}
 .catalog-pilot .gt-prose pre,.catalog-pilot .gt-prose code{max-width:100%;overflow-x:auto}
 .catalog-pilot .cmp-c img{max-width:100%;height:auto}
+.home-catalog.rx,.home-catalog .rs__in{max-width:100%;min-width:0;box-sizing:border-box}
+.home-catalog .rp__carousel,.home-catalog .rp--carousel,.home-catalog .rh__toc-in{overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}
+.home-catalog .product-grid,.home-catalog .rj--visual{min-width:0}
+@media (max-width:390px){
+	.catalog-pilot .home-catalog .rp__carousel{margin:0 calc(-1 * var(--pad,16px));padding:0 var(--pad,16px)}
+	.catalog-pilot .gt-engage .share-row,.catalog-pilot .gt-engage .vote-row{flex-wrap:wrap}
+	.catalog-pilot table,.catalog-pilot .comparison-table-wrap{display:block;max-width:100%;overflow-x:auto}
+}

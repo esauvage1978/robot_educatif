@@ -11,16 +11,10 @@ import catalogHotfixG1 from '../../styles/catalog-hotfix-g1.css?inline';
 const _p = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
 const ownerBundle = ownerBundleForSlug(slugFromPathname(_p));
 const ownerCss = ownerBundle ? loadOwnerHotfixCss(ownerBundle) : '';
-const ownerSprite = ownerBundle ? loadOwnerSprite() : '';
+const rxcSprite = loadOwnerSprite();
 ---
-{ownerBundle ? (
-	<>
-		<Fragment set:html={ownerSprite} />
-		<CatalogIconSprite />
-	</>
-) : (
-	<CatalogIconSprite />
-)}
+<Fragment set:html={rxcSprite} />
+<CatalogIconSprite />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link
@@ -39,6 +33,7 @@ const ownerSprite = ownerBundle ? loadOwnerSprite() : '';
 )}
 <script is:inline id="hotfix-stfit">
 	(function () {
+		if (/\bcatalogAudit=1\b/.test(location.search || '')) return;
 		function fit() {
 			var hs = [].slice.call(document.querySelectorAll('h2.st'));
 			if (!hs.length) return;

@@ -11,8 +11,8 @@
       "deadInternalLinks": 0
     },
     "b08": {
-      "below3": 376,
-      "atLeast3": 2818
+      "below3": 370,
+      "atLeast3": 2824
     },
     "b09": {
       "zeroInbound": 104,
@@ -257,6 +257,7 @@
     "/domotique/rubrique/esp32/",
     "/domotique/suivre-consommation-electrique-prise-connectee/",
     "/domotique/test-heatzy-pilote-pro-fil-pilote-homey/",
+    "/domotique/test-homey-pro-deballage-installation/",
     "/domotique/volet-roulant-sans-neutral/",
     "/en/best-screen-free-coding-toys/",
     "/en/class-robot-budget-calculator/",
@@ -429,15 +430,8 @@
     "/python-inter-tests-qualite/",
     "/python-listes-et-boucles-for/",
     "/python-puissance-4-5-match-nul/",
-    "/quel-robot-acheter-enfant-10-ans-guide-achat/",
-    "/quel-robot-acheter-enfant-12-ans-guide-achat/",
-    "/quel-robot-acheter-enfant-5-ans-guide-achat/",
-    "/quel-robot-acheter-enfant-6-ans-guide-achat/",
-    "/quel-robot-acheter-enfant-7-ans-guide-achat/",
-    "/quel-robot-acheter-enfant-8-ans-guide-achat/",
     "/robot-enfant-4-ans/",
     "/robot-enfant-6-ans/",
-    "/robot-programmable-14-ans-ado/",
     "/styleguide/blocs/",
     "/uk/best-screen-free-coding-toys/",
     "/uk/class-robot-budget-calculator/",

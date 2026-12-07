@@ -24,19 +24,20 @@ interface Props {
 
 const { title, variant = '', icon = 'ti-target', sparks = true, id, class: className } = Astro.props;
 const variantClass = variant ? variant : undefined;
+const sym = icon.startsWith('rxc-') ? icon : icon.replace(/^ti-/, 'rxc-ti-');
 ---
 
 <h2 id={id} class:list={['st', variantClass, className]}>
   <span class="st-bubble">
     <svg viewBox="0 0 24 24" overflow="visible" aria-hidden="true">
-      <use width="24" height="24" href={`#${icon}`}></use>
+      <use width="24" height="24" href={`#${sym}`}></use>
     </svg>
   </span>
   <span class="st-band">{title}</span>
   {
     sparks && (
       <svg class="sparks" viewBox="0 0 20 28" aria-hidden="true">
-        <use href="#ti-sparks"></use>
+        <use href="#rxc-ti-sparks"></use>
       </svg>
     )
   }
