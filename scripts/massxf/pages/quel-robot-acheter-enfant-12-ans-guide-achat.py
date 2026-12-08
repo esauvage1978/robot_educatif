@@ -136,12 +136,14 @@ def apply(html_path: str) -> None:
     assert len(dets) == 3
     s = s.replace(m.group(0), fh)
 
-    # ---- 4. Doublon A14 replié
+    # ---- 4. Doublon A14 replié (uniquement si le texte des <details> existe ailleurs sur la page)
     m = re.search(r'<div class="gt-points__list">.*?</details></div>', s, re.S)
     if m:
         dup = BeautifulSoup(m.group(0), 'html.parser')
-        assert all(M.txt(d.select_one('.gt-fold__label')) in s.replace(m.group(0), '') for d in dup.select('details'))
-        s = s.replace(m.group(0), '')
+        rem = s.replace(m.group(0), '')
+        dets = dup.select('details')
+        if dets and all(M.txt(d) in rem for d in dets):
+            s = rem
 
     # ---- 5. Blog card image
     m = re.search(r'<a class="ac" href="/blog/"><div class="ac-cover rxm-nocover"[^>]*>.*?</svg></div>', s, re.S)
