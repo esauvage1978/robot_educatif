@@ -1,0 +1,48 @@
+/* NB : sélecteurs répétés (.pagefind-ui ×4) pour passer devant les classes svelte doublées de pagefind-ui.css.
+   rx-search v1 — recherche du site (overlay du header + page /recherche/) aux couleurs du bloc B3 du catalogue.
+   Chargé par pagefind/pagefind-ui.js (injection au premier usage). Valeurs reprises du catalogue (blocs-robot-educatif.html, B3) :
+   boîte de recherche .search-box, compteur .res-count, carte résultat .ri (120×76 px, 84×64 px sous 560 px). */
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui{--pagefind-ui-scale:1;--pagefind-ui-primary:#087c73;--pagefind-ui-text:#2b3a52;--pagefind-ui-background:#fff;--pagefind-ui-border:#e3e9f0;--pagefind-ui-border-width:1px;--pagefind-ui-border-radius:14px;--pagefind-ui-image-border-radius:10px;--pagefind-ui-font:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:#2b3a52;text-align:left}
+/* champ de recherche (.search-box) */
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__form:before{width:22px;height:22px;top:14px;left:20px;opacity:1;background-color:#5a6b82;-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0'/%3E%3Cpath d='M21 21l-6 -6'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0'/%3E%3Cpath d='M21 21l-6 -6'/%3E%3C/svg%3E");-webkit-mask-size:contain;mask-size:contain;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__search-input{height:50px;padding:0 84px 0 50px!important;background:#fff;border:2px solid #48e5cb;border-radius:16px;box-shadow:0 8px 24px rgba(16,28,50,.09),0 2px 6px rgba(16,28,50,.05);font:700 16.8px/1.55 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:#101c32;min-width:0;margin:0}
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__search-input::placeholder{color:#5a6b82;opacity:.7;font-weight:700}
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__search-input:focus{outline:none;box-shadow:0 0 0 3px #fff,0 0 0 6px #7957e8}
+/* bouton « Effacer » = pastille .chip.d du catalogue */
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__search-clear{top:11px;right:12px;height:28px;padding:0 10px;display:inline-flex;align-items:center;border:0;border-radius:999px;background:#101c32;color:#fff;font:800 12.48px/1 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;cursor:pointer}
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__search-clear:hover{background:#16264a}
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__search-clear:focus-visible,html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__button:focus-visible,html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__result-link:focus-visible{outline:none;box-shadow:0 0 0 3px #fff,0 0 0 6px #7957e8;border-radius:8px}
+/* compteur (.res-count) */
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__drawer{display:block;gap:0}
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__results-area{margin-top:14px;min-width:0}
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__message{box-sizing:border-box;height:auto;padding:0;margin:0 0 8px;font:700 13.6px/1.55 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:#5a6b82}
+/* liste + cartes (.res / .ri) */
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__results{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__result{list-style:none;position:relative;display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:center;padding:10px;background:#fff;border:1px solid #e3e9f0;border-radius:14px;box-shadow:0 1px 2px rgba(16,28,50,.06),0 2px 6px rgba(16,28,50,.06);color:#101c32}
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__result:last-of-type{border:1px solid #e3e9f0}
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__result:not(:has(.pagefind-ui__result-thumb img[src]:not([src=""]))){grid-template-columns:minmax(0,1fr)}
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__result:hover{border-color:#48e5cb}
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__result-thumb:not(:has(img[src]:not([src=""]))){display:none}
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__result-thumb{position:static;width:120px;height:76px;max-width:none;margin:0;aspect-ratio:auto;overflow:hidden;border-radius:10px;background:#fff}
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__result-image{position:static;transform:none;display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;border-radius:10px}
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__result-inner{margin:0;min-width:0;align-items:stretch}
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__result-title{display:block;margin:0;font:700 16.96px/1.12 "Baloo 2",Fredoka,Nunito,system-ui,sans-serif;color:#101c32}
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__result-title .pagefind-ui__result-link{color:#101c32;text-decoration:none}
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__result-title .pagefind-ui__result-link:hover{text-decoration:none}
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__result-title .pagefind-ui__result-link:after{content:"";position:absolute;inset:0;border-radius:14px}
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__result-excerpt{min-width:0;margin:2px 0 0;font:400 13.44px/1.55 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:#2b3a52;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden}
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui mark{background:#fff5d1;color:inherit;padding:0 .08em}
+/* « Charger plus de résultats » = puce .fchip du catalogue */
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__button{width:auto;height:auto;margin:14px 0 0;padding:7px 14px;display:inline-flex;align-items:center;gap:6px;border:1.5px solid #e3e9f0;border-radius:999px;background:#fff;color:#101c32;font:800 13.6px/1.55 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;cursor:pointer}
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__button:hover{background:#101c32;color:#fff;border-color:#101c32}
+@media (max-width:560px){
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__result{grid-template-columns:84px minmax(0,1fr)}
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__result:not(:has(.pagefind-ui__result-thumb img[src]:not([src=""]))){grid-template-columns:minmax(0,1fr)}
+html .pagefind-ui.pagefind-ui.pagefind-ui.pagefind-ui .pagefind-ui__result-thumb{width:84px;height:64px}
+}
+/* fenêtre de recherche du header : mêmes codes (fond « paper », bouton fermer rond) */
+html .search-dialog .search-dialog__panel{background:#f3f6fa;border-color:#e3e9f0}
+html .search-dialog .search-dialog__head h2{font:700 1.15rem/1.12 "Baloo 2",Fredoka,Nunito,system-ui,sans-serif;color:#101c32}
+html .search-dialog .search-dialog__full{font:800 13px/1.2 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:#087c73}
+html .search-dialog .search-dialog__close{display:inline-grid;place-items:center;width:36px;height:36px;padding:0;border:0;border-radius:50%;background:#fff;color:#101c32;font:700 22px/1 Nunito,system-ui,sans-serif;cursor:pointer;box-shadow:0 1px 2px rgba(16,28,50,.06),0 2px 6px rgba(16,28,50,.06)}
+html .search-dialog .search-dialog__close:hover{background:#101c32;color:#fff}

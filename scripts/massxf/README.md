@@ -25,3 +25,6 @@ node scripts/massxf/compare-prod.mjs --list urls.txt --out rapport-comparaison-p
 ```
 
 Les seules différences de texte tolérées en validation manuelle sont les **prix du jour** régénérés par le build Astro.
+## Recherche du site (`search_postbuild.py`, dernier maillon du postbuild)
+
+Pagefind est lancé avant massxf : l'index garde donc, pour ~380 pages, la photo de l'auteur ou le logo comme vignette, et la fenêtre de recherche du header n'a jamais chargé `pagefind-ui.css`. `search_postbuild.py` n'écrit aucun HTML : il ajoute `search/rx-search.js` + `search/rx-search.css` (maquette B3 du catalogue) à `dist/pagefind/pagefind-ui.js` et écrit `dist/pagefind/rx-search-images.json` (image mise en avant de chaque page indexable, lue dans le HTML final). Contrôle bloquant : « recherche: correctif pagefind-ui.js + images ». Ne pas modifier `rxm/rxm-v1.js`.
