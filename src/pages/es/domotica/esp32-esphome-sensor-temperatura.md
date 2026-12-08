@@ -9,7 +9,7 @@ Montar tu **sensor de temperatura ESP32 + ESPHome** cuesta poco y se integra sol
 
 ## Material
 
-**ESP32-C6 DevKitC** (recomendado): Wi-Fi 6, Thread/Zigbee nativos, USB-C ([Amazon.es](https://www.amazon.es/dp/B0CHKTWN7F?tag=roboteducat07-21)).
+**ESP32-C6 DevKitC** (recomendado): Wi-Fi 6, Thread/Zigbee nativos, USB-C (<a href="/go/az-es-1bf9950098/" rel="sponsored nofollow noopener">Amazon.es</a>).
 
 **Sensor**:
 - **DHT22**: ±0,5 °C, sencillo, 1 cable datos  

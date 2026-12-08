@@ -44,3 +44,5 @@ prive/
 uk-ca-geo-report.json
 go-links-report.json
 audit/maillage-dist-report.json
+scripts/massxf/__pycache__/
+scripts/massxf/assets/

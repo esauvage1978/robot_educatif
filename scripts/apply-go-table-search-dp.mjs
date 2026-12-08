@@ -14,6 +14,8 @@ import {
 } from './lib/amazon-search-resolve.mjs';
 
 const LEGACY_IDS = legacyIdSet();
+/** Recherche Amazon volontaire (pas de /dp/ générique type B0B3Z7Z24M pour DevKitC-1). */
+export const KEEP_SEARCH_IDS = new Set(['az-de-a088cd7919', 'az-es-1bf9950098']);
 const TABLE_FILE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), 'go-table.json');
 const TAGS = {
 	'www.amazon.fr': 'manuso06-21',
@@ -42,6 +44,10 @@ for (const [id, entry] of Object.entries({ ...links })) {
 	const isLegacy = LEGACY_IDS.has(id);
 	const url = entry?.url || '';
 	if (!/\/s\?k=/i.test(url)) continue;
+	if (KEEP_SEARCH_IDS.has(id)) {
+		stats.keptSearch++;
+		continue;
+	}
 	const k = decodeURIComponent((url.match(/[?&]k=([^&#]+)/i) || [])[1] || '');
 	const asin = resolveSearchQuery(k, index);
 	let host;
@@ -72,12 +78,13 @@ if (!data.links) data.links = links;
 fs.writeFileSync(TABLE_FILE, JSON.stringify(data, null, 1) + '\n');
 
 let searchLeft = 0;
-for (const e of Object.values(links)) {
-	if (/\/s\?k=/i.test(e?.url || '')) searchLeft++;
+for (const [id, e] of Object.entries(links)) {
+	if (/\/s\?k=/i.test(e?.url || '') && !KEEP_SEARCH_IDS.has(id)) searchLeft++;
 }
-stats.keptSearch = searchLeft;
-console.log(JSON.stringify(stats, null, 2));
+const keptWhitelist = [...KEEP_SEARCH_IDS].filter((id) => /\/s\?k=/i.test(links[id]?.url || '')).length;
+stats.keptSearch = keptWhitelist;
+console.log(JSON.stringify({ ...stats, unexpectedSearchLeft: searchLeft }, null, 2));
 if (searchLeft > 0) {
-	console.error('[apply-go-table-search-dp] URL recherche restantes:', searchLeft);
+	console.error('[apply-go-table-search-dp] URL recherche non autorisées:', searchLeft);
 	process.exit(1);
 }

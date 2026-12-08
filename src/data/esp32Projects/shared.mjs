@@ -30,6 +30,7 @@ export const SITE_ORIGIN = 'https://robot-educatif.info';
 export const PRODUCTS = {
 	'esp32-c6-devkitc': {
 		name: 'ESP32-C6-DevKitC-1',
+		asin: 'B0F18J6G4C',
 		image: '/images/products/esp32-c6-devkitc.webp',
 	},
 	'xiao-esp32c6': {

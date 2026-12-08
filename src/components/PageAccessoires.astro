@@ -168,7 +168,9 @@ const produits = [...new Set(cartes.map((c) => c.produit))];
             const date = dateDe(c.marche?.releve);
             const montant = prixDuJour(c.marche);
             const ficheLien = Boolean(c.marche?.url);
-            const href = c.marche?.url || (c.asin ? ficheDp(c.asin) : `https://${hote}/?tag=${encodeURIComponent(tg)}`);
+            const href =
+              c.marche?.url ||
+              (c.asin ? ficheDp(c.asin) : `https://${hote}/gp/browse.html?node=340861031&tag=${encodeURIComponent(tg)}`);
             return (
               <li data-cat={c.cat} data-produit={c.produit}>
                 <article class="acc-carte">

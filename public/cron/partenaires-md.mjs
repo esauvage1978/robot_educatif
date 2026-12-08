@@ -274,7 +274,7 @@ function urlsDe(ligne, marche) {
     const tag = (texte.match(/\b((?:manuso|roboteducat)[a-z0-9-]*-\d+)\b/i) || texte.match(/[?&]tag=([A-Za-z0-9-]+)/) || [])[1];
     const domaine = DOMAINES_AMAZON[marche];
     if (amazon && !/amazon\.com\.be/i.test(amazon)) bouton = amazon;
-    else if (tag && domaine) bouton = `https://${domaine}/?tag=${tag}`;
+    else if (tag && domaine) bouton = `https://${domaine}/gp/browse.html?node=340861031&tag=${tag}`;
     else bouton = '';
   }
   return { bouton, officiel };
