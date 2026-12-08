@@ -4,7 +4,7 @@
   "marketplace": "www.amazon.it",
   "market": "IT",
   "partnerTag": "roboteducat0f-21",
-  "nbAsin": 35,
+  "nbAsin": 26,
   "items": {
     "B009UKZV0A": {
       "titre": "Official Arduino Starter Kit [K000007] (English project book) - Kit completo per l'apprendimento dell'elettronica e della programmazione, ideale per i principianti.",
@@ -42,17 +42,17 @@
       "image": "https://m.media-amazon.com/images/I/51XTA1UIvWL._SL500_.jpg"
     },
     "B07474MMB5": {
-      "titre": "ELEGOO Robot Bambini Car Kit V4.0 Robot Giocattolo Programmabile Compatibile con Arduino, Robotica Educativa per Bambini di Età Compresa tra 8 9 10 11 12 Anni+, Macchina Telecomandata con APP WIFI",
-      "prix": null,
-      "devise": "EUR",
-      "dispo": false,
+      "titre": "ELEGOO Smart Robot Toy Car Kits Educational Robotic Toys for Kids Adults 8+ | Line Tracking, Ultrasonic Sensor, IR Module, Compatible with Arduino IDE with UNO R3 Board",
+      "prix": 70.99,
+      "devise": "GBP",
+      "dispo": true,
       "image": "https://m.media-amazon.com/images/I/51HWb2FqOwL._SL500_.jpg"
     },
     "B078Y9RYM2": {
       "titre": "ELEGOO UNO R3 Kit Robot Intelligente Auto V4 Compatibile con Arduino 8+ | Tracciamento Lineare, Sensore ad Ultrasuoni, Telecomando IR, FPV, Kit di Costruzione e Programmazione STEM Bambini e Adulti",
-      "prix": 75.99,
+      "prix": null,
       "devise": "EUR",
-      "dispo": true,
+      "dispo": false,
       "image": "https://m.media-amazon.com/images/I/51HWb2FqOwL._SL500_.jpg"
     },
     "B07CGH8NZ7": {
@@ -126,11 +126,11 @@
       "image": "https://m.media-amazon.com/images/I/41EMt+aj4bL._SL500_.jpg"
     },
     "B0919F9CKS": {
-      "titre": "Makeblock mBot2 Robot Programmabile Bambini, Coding Robot Giocattolo Compatibile con Programmazione Scratch e Python, Emo Robot Intelligente per Bambini Supporto WiFi, IoT",
-      "prix": 125.96,
-      "devise": "EUR",
+      "titre": "Makeblock mBot2 Coding Robot, Programmable Robot for Kids | Compatible with Scratch and Python, Support Wi-Fi, IoT, Robotics, Electronics, STEM Toys for Kids Ages 8-12",
+      "prix": 114.93,
+      "devise": "GBP",
       "dispo": true,
-      "image": "https://m.media-amazon.com/images/I/518nKZVN9sL._SL500_.jpg"
+      "image": "https://m.media-amazon.com/images/I/514L2emP3-L._SL500_.jpg"
     },
     "B09LYTM5BC": {
       "titre": "Matatalab Tale-Bot Pro Robot Programmabile per Bambini (3-5 Anni) e Set Activity per Kit Robot Programmabile, Giocattoli Educativi STEM Interattivi",
@@ -189,9 +189,9 @@
       "image": "https://m.media-amazon.com/images/I/41UfoxQnTDL._SL500_.jpg"
     },
     "B0CK3L9WD3": {
-      "titre": "Raspberry Pi 5 Model B - Einplatinenrechner - Broadcom Bcm2712 / 2,4 Ghz - Ram 4gb - 802,11a/b/g/n/ac, Bluetooth 5,0 (sc1111)",
-      "prix": 143.36,
-      "devise": "EUR",
+      "titre": "Raspberry Pi 5 4GB",
+      "prix": 79.99,
+      "devise": "GBP",
       "dispo": true,
       "image": "https://m.media-amazon.com/images/I/41WpP-0tXnL._SL500_.jpg"
     },

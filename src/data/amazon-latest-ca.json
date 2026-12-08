@@ -4,6 +4,28 @@
   "marketplace": "www.amazon.ca",
   "market": "CA",
   "partnerTag": "roboteducat03-20",
-  "nbAsin": 0,
-  "items": {}
+  "nbAsin": 3,
+  "items": {
+    "B07474MMB5": {
+      "titre": "ELEGOO Smart Robot Toy Car Kits Educational Robotic Toys for Kids Adults 8+ | Line Tracking, Ultrasonic Sensor, IR Module, Compatible with Arduino IDE with UNO R3 Board",
+      "prix": 70.99,
+      "devise": "GBP",
+      "dispo": true,
+      "image": "https://m.media-amazon.com/images/I/51HWb2FqOwL._SL500_.jpg"
+    },
+    "B0919F9CKS": {
+      "titre": "Makeblock mBot2 Coding Robot, Programmable Robot for Kids | Compatible with Scratch and Python, Support Wi-Fi, IoT, Robotics, Electronics, STEM Toys for Kids Ages 8-12",
+      "prix": 114.93,
+      "devise": "GBP",
+      "dispo": true,
+      "image": "https://m.media-amazon.com/images/I/514L2emP3-L._SL500_.jpg"
+    },
+    "B0CK3L9WD3": {
+      "titre": "Raspberry Pi 5 4GB",
+      "prix": 79.99,
+      "devise": "GBP",
+      "dispo": true,
+      "image": "https://m.media-amazon.com/images/I/41WpP-0tXnL._SL500_.jpg"
+    }
+  }
 }

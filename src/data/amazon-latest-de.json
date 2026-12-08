@@ -4,7 +4,7 @@
   "marketplace": "www.amazon.de",
   "market": "DE",
   "partnerTag": "roboteducat00-21",
-  "nbAsin": 34,
+  "nbAsin": 25,
   "items": {
     "B009UKZV0A": {
       "titre": "Official Arduino Starter Kit [K000007] (English Project Book) - Komplettset zum Erlernen von Elektronik und Programmierung, ideal f�r Anf�nger.",
@@ -183,9 +183,9 @@
     },
     "B0CK2FCG1K": {
       "titre": "Raspberry Pi 5 8 GB | Modell SC1112, 64-Bit Quad-Core Arm Cortex A76 Prozessor, 2,4 GHz, 800 MHz VideoCore VII GPU, Dual 4Kp60 HDMI-Display-Ausgang",
-      "prix": null,
+      "prix": 125.43,
       "devise": "EUR",
-      "dispo": false,
+      "dispo": true,
       "image": "https://m.media-amazon.com/images/I/41UfoxQnTDL._SL500_.jpg"
     },
     "B0CK3L9WD3": {

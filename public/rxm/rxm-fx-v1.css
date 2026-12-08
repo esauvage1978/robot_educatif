@@ -1,0 +1,144 @@
+/* Hero2 accueil FR (Version 2) */
+.rx .hero2,
+.hero2 {
+	container-type: inline-size;
+	position: relative;
+	width: 100%;
+	aspect-ratio: 1536 / 280;
+	border-radius: var(--r-lg, 18px);
+	overflow: hidden;
+	background: linear-gradient(180deg, #071830 0%, #0a1b31 55%, #142745 100%);
+	color: #fff;
+	font-family: "Poppins", "Nunito", system-ui, sans-serif;
+	margin: 0 0 1.75rem;
+}
+
+.hero2__layer {
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+}
+
+.hero2__house,
+.hero2__car,
+.hero2__mascot {
+	position: absolute;
+	height: auto;
+	object-fit: contain;
+	filter: drop-shadow(0 12px 28px rgba(0, 0, 0, 0.35));
+}
+
+.hero2__house {
+	width: min(42cqi, 520px);
+	right: 8%;
+	bottom: -4%;
+	opacity: 0.95;
+}
+
+.hero2__car {
+	width: min(22cqi, 280px);
+	left: 52%;
+	bottom: 8%;
+}
+
+.hero2__mascot {
+	width: min(20cqi, 240px);
+	left: 4%;
+	bottom: 6%;
+}
+
+.hero2__inner {
+	position: relative;
+	z-index: 2;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	min-height: 100%;
+	padding: clamp(1.25rem, 4cqi, 2.5rem) clamp(1rem, 5cqi, 3rem);
+	max-width: min(58cqi, 640px);
+}
+
+.hero2__kicker {
+	margin: 0 0 0.35rem;
+	font-size: 0.78rem;
+	font-weight: 700;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: #48e5cb;
+}
+
+.hero2 h1 {
+	margin: 0 0 0.65rem;
+	font-weight: 800;
+	font-size: clamp(1.65rem, 4.2cqi, 2.65rem);
+	line-height: 1.08;
+	text-wrap: balance;
+}
+
+.hero2__lead {
+	margin: 0 0 1.1rem;
+	font-size: clamp(0.95rem, 2.2cqi, 1.12rem);
+	line-height: 1.55;
+	color: rgba(255, 255, 255, 0.92);
+	max-width: 46ch;
+}
+
+.hero2__cta {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	align-self: flex-start;
+	padding: 0.72rem 1.35rem;
+	border-radius: 999px;
+	background: #f9e85e;
+	color: #0a1b31;
+	font-weight: 700;
+	text-decoration: none;
+	box-shadow: 0 8px 24px rgba(249, 232, 94, 0.25);
+}
+
+.hero2__cta:hover {
+	filter: brightness(1.05);
+}
+
+@media (max-width: 720px) {
+	.hero2 {
+		aspect-ratio: auto;
+		min-height: 280px;
+	}
+	.hero2__car {
+		left: auto;
+		right: 2%;
+		width: 34%;
+		opacity: 0.85;
+	}
+	.hero2__house {
+		width: 55%;
+		right: -8%;
+		opacity: 0.5;
+	}
+}
+
+/* Conclusion 5 ans : product-box sans écrasement */
+#hero2-fix-concl5 .gsc-intent-conclusion article.product-box {
+	display: grid;
+	grid-template-columns: minmax(120px, 176px) minmax(0, 1fr);
+	gap: 1rem;
+	align-items: start;
+}
+#hero2-fix-concl5 .gsc-intent-conclusion .product-stage {
+	max-width: 176px;
+}
+#hero2-fix-concl5 .gsc-intent-conclusion .product-stage img {
+	width: 100%;
+	height: auto;
+	max-width: 176px;
+}
+
+/* Points clés : grille seule (pas de liste doublon) */
+#hero2-fix-pts .gt-points__list {
+	display: none !important;
+}
+#hero2-fix-pts .gt-points__grid {
+	display: grid !important;
+}

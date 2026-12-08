@@ -70,7 +70,8 @@ run("hook 12 ans (assertions dist)", () => {
 	if (h.includes("/go/az-fr-10aa727b99/")) throw new Error("CyberPi slug");
 	const n = (h.match(/\/go\/az-fr-1aa86e758c\//g) || []).length;
 	if (n < 3) throw new Error(`mBot2 count ${n} < 3`);
-	if (!h.includes("/go/az-fr-7dc730fd5d/")) throw new Error("Pi comparatif 7dc730fd5d");
+	if ((h.match(/\/go\/az-fr-4b367caf26\//g) || []).length < 2)
+		throw new Error("Pi 5 8 Go 4b367caf26 count < 2");
 	if (h.includes('<div class="gt-points__list">'))
 		throw new Error("gt-points__list present");
 	return `mBot2 links=${n}, hook OK`;

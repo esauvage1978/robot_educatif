@@ -73,13 +73,17 @@ def apply(html_path: str) -> None:
             count=1,
         )
         s = s[: m_ans.start()] + block + s[m_ans.end() :]
-    soup_pts = BeautifulSoup(s, 'html.parser')
-    list_nodes = soup_pts.select('div.gt-points__list')
-    list_html = ''.join(str(el) for el in list_nodes)
+    list_html = ''
+    frm = 0
+    while True:
+        i = s.find('<div class="gt-points__list"', frm)
+        if i < 0:
+            break
+        a, b = M.span(s, i)
+        list_html += s[a:b]
+        s = s[:a] + s[b:]
+        frm = a
     list_only_words = M.words(list_html)
-    for el in list_nodes:
-        el.decompose()
-    s = str(soup_pts)
     assert '<div class="gt-points__list">' not in s
     assert '<h2 class="gt-answer__title"' not in s
     assert 'La réponse en 30 secondes' not in list_html
@@ -212,7 +216,7 @@ def apply(html_path: str) -> None:
             )
 
         blk2, nc = re.subn(
-            r'<a class="cta v sm" href="([^"]+)" target="_blank" rel="nofollow sponsored noopener" data-go=amazon>([^<]*)</a>',
+            r'<a class="cta v sm" href="([^"]+)" target="_blank" rel="nofollow sponsored noopener" data-go=(?:"amazon"|amazon)>([^<]*)</a>',
             _cta_pick,
             blk,
         )
@@ -286,8 +290,16 @@ def apply(html_path: str) -> None:
     assert s.count('/go/az-fr-501904de2c/') >= 1, 'ELEGOO V4.0 profil Arduino'
     assert s.count('/go/az-fr-4b367caf26/') >= 1, 'Raspberry Pi 5 8 Go profil avancé'
     assert '/go/az-fr-10aa727b99/' not in s, 'CyberPi (10aa727b99) interdit sur la page 12 ans'
-    assert s.count('/go/az-fr-7dc730fd5d/') >= 1, 'Raspberry Pi 5 fiche comparatif (PR #149)'
+    assert s.count('/go/az-fr-4b367caf26/') >= 2, 'Raspberry Pi 5 8 Go (fiche + comparatif)'
     assert 'Comparatif mBot2, ELEGOO V4.0 et Raspberry Pi 5' in s or 'Comparatif mBot2' in s
+
+    # BeautifulSoup-free : garder href avant data-astro pour header_cultura_postbuild
+    s = re.sub(
+        r'<a class="brand" data-astro-cid([^>]*)href="([^"]*)"',
+        r'<a class="brand" href="\2" data-astro-cid\1',
+        s,
+        count=1,
+    )
 
     _assert_values_words(before, s, allow_lost_words=list_only_words)
     open(html_path, 'w', encoding='utf-8').write(s)
