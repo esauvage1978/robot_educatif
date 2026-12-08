@@ -21,19 +21,67 @@ Un sistema aperto batte un giocattolo chiuso: tutorial, ricambi, un linguaggio c
 
 Non abbiamo ritestato ogni inserzione per questa pagina. Gli elenchi di sensori seguono le schede dei produttori già usate nel confronto (controllo del 21 ottobre 2026).
 
-## Tre acquisti
+## Confronto mBot2, ELEGOO V4.0 e Raspberry Pi 5 (8 GB)
 
-| Kit | Cosa comprate davvero | Linguaggio | Per chi |
-|---|---|---|---|
-| mBot2 | Un robot da coding già pronto | Blocchi e Python | Un robot questa settimana, con margine |
-| ELEGOO V4.0 | Un'auto Arduino UNO | C/C++ nell'IDE Arduino | Elettronica, con un adulto |
-| Raspberry Pi 5 | Un piccolo computer Linux | Python, più ciò che aggiungete | Il computer, non solo un robot |
+<div class="tableau empile">
+<table>
+<thead><tr>
+<th scope="col">Criterio</th>
+<th scope="col">Makeblock mBot2</th>
+<th scope="col">ELEGOO Smart Robot Car V4.0</th>
+<th scope="col">Raspberry Pi 5 (8 GB)</th>
+</tr></thead><tbody>
+<tr>
+<td data-label="Criterio"><span class="td-val"><strong>Linguaggio principale</strong></span></td>
+<td data-label="mBot2"><span class="td-val">Blocchi, poi Python (mBlock / CyberPi)</span></td>
+<td data-label="ELEGOO"><span class="td-val">C / C++ (IDE Arduino)</span></td>
+<td data-label="Raspberry Pi 5"><span class="td-val">Python su Linux (più estensioni)</span></td>
+</tr>
+<tr>
+<td data-label="Criterio"><span class="td-val"><strong>Livello di partenza</strong></span></td>
+<td data-label="mBot2"><span class="td-val">Prima media, principiante; blocchi ok</span></td>
+<td data-label="ELEGOO"><span class="td-val">Curiosità per l'elettronica; 12 anni con guida</span></td>
+<td data-label="Raspberry Pi 5"><span class="td-val">A suo agio al PC; obiettivo « vero computer »</span></td>
+</tr>
+<tr>
+<td data-label="Criterio"><span class="td-val"><strong>Montaggio e adulto</strong></span></td>
+<td data-label="mBot2"><span class="td-val">Montaggio breve; aiuto su driver e primo programma</span></td>
+<td data-label="ELEGOO"><span class="td-val">Cablaggio sorvegliato all'inizio (ELEGOO: 13+)</span></td>
+<td data-label="Raspberry Pi 5"><span class="td-val">Scheda nuda; OS e alimentazione con un adulto</span></td>
+</tr>
+<tr>
+<td data-label="Criterio"><span class="td-val"><strong>Da aggiungere</strong></span></td>
+<td data-label="mBot2"><span class="td-val">Pochi extra: robot quasi pronto</span></td>
+<td data-label="ELEGOO"><span class="td-val">Kit completo; tempo per assemblare</span></td>
+<td data-label="Raspberry Pi 5"><span class="td-val">Alimentatore 27 W, microSD, custodia; telaio per motori</span></td>
+</tr>
+<tr>
+<td data-label="Criterio"><span class="td-val"><strong>Profilo</strong></span></td>
+<td data-label="mBot2"><span class="td-val">Robot questa settimana, poi IoT e Python</span></td>
+<td data-label="ELEGOO"><span class="td-val">Maker Arduino, auto autonoma, sensori cablati</span></td>
+<td data-label="Raspberry Pi 5"><span class="td-val">Visione, server, progetti lunghi; non un robot tutto-in-uno</span></td>
+</tr>
+<tr>
+<td data-label="Criterio"><span class="td-val"><strong>Scheda negozio</strong></span></td>
+<td data-label="mBot2"><span class="td-val"><a href="/go/az-it-9c79b7f2c0/" class="btn btn-action btn-sm" rel="nofollow sponsored noopener">Vedi mBot2 →</a></span></td>
+<td data-label="ELEGOO"><span class="td-val"><a href="/go/az-it-85761b67ea/" class="btn btn-action btn-sm" rel="nofollow sponsored noopener">Vedi ELEGOO V4.0 →</a></span></td>
+<td data-label="Raspberry Pi 5"><span class="td-val"><a href="/go/az-it-387223dbae/" class="btn btn-action btn-sm" rel="nofollow sponsored noopener">Vedi Raspberry Pi 5 →</a></span></td>
+</tr>
+</tbody>
+</table>
+</div>
 
-**mBot2** con CyberPi: blocchi, Python, Wi-Fi, schermo a colori, batteria che Makeblock descrive intorno alle cinque ore. [mBot2](https://www.makeblock.com/pages/mbot2-coding-robot). Pagina prodotto già usata su questo sito: [Amazon.it](https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21). Il CyberPi deve essere nella scatola.
+**mBot2** con CyberPi: blocchi, Python, Wi-Fi, schermo a colori, batteria che Makeblock descrive intorno alle cinque ore. [mBot2](https://www.makeblock.com/pages/mbot2-coding-robot). Il CyberPi deve essere nella scatola.
 
-**ELEGOO Smart Robot Car Kit V4.0**: UNO R3, camera, linea, ostacolo, montaggio di serie senza saldature. ELEGOO: 13+. A 12 anni il cablaggio si sorveglia. [ELEGOO V4.0](https://www.elegoo.com/products/elegoo-smart-robot-car-kit-v-4-0). [Come scegliere un kit Arduino](/it/kit-robot-arduino-per-bambini/). [Cerca su Amazon.it](https://www.amazon.it/dp/B07474MMB5?tag=roboteducat0f-21).
+<p><a href="/go/az-it-9c79b7f2c0/" class="btn btn-action" rel="nofollow sponsored noopener">Vedi mBot2 →</a></p>
 
-**Raspberry Pi 5** è il computer. La scheda da sola non muove motori. Il confronto tra generazioni: [Pi 3, 4 o 5](/it/raspberry-pi-3-vs-4-vs-5/). La RAM va scelta per l'uso, non per la parola robot: una scheda da sola che fa solo desktop non ha bisogno della versione più grande, un progetto con camera sì. [Cerca su Amazon.it](https://www.amazon.it/dp/B0CK3L9WD3?tag=roboteducat0f-21). I risultati mescolano schede ufficiali, kit e altre inserzioni. Leggete il venditore.
+**ELEGOO Smart Robot Car Kit V4.0**: UNO R3, camera, linea, ostacolo, montaggio di serie senza saldature. ELEGOO: 13+. A 12 anni il cablaggio si sorveglia. [ELEGOO V4.0](https://www.elegoo.com/products/elegoo-smart-robot-car-kit-v-4-0). [Come scegliere un kit Arduino](/it/kit-robot-arduino-per-bambini/).
+
+<p><a href="/go/az-it-85761b67ea/" class="btn btn-action" rel="nofollow sponsored noopener">Vedi ELEGOO V4.0 →</a></p>
+
+**Raspberry Pi 5** è il computer. La scheda da sola non muove motori. Il confronto tra generazioni: [Pi 3, 4 o 5](/it/raspberry-pi-3-vs-4-vs-5/). La RAM va scelta per l'uso, non per la parola robot. I risultati mescolano schede ufficiali, kit e altre inserzioni. Leggete il venditore.
+
+<p><a href="/go/az-it-387223dbae/" class="btn btn-action" rel="nofollow sponsored noopener">Vedi Raspberry Pi 5 (8 GB) →</a></p>
 
 Se sta bene sui blocchi e non vuole montare, restano validi la [guida dei 10 anni](/it/robot-programmabile-10-anni/) e Codey Rocky.
 

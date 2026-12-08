@@ -72,7 +72,7 @@ Wenn Bluetooth nie verbindet, ist das ein Einrichtungsproblem, kein Zeichen, das
 
 ## Danach
 
-Die Ratgeber für [6](/de/lernroboter-6-jahre/) und [7 Jahre](/de/lernroboter-7-jahre/) sind der Schritt zurück, falls Blöcke doch zu früh kommen. Wenn das Kind Textcode, Daten oder eine Kamera will, behandelt der [Ratgeber für 10 Jahre](/de/lernroboter-10-jahre/) den mBot2. Die [Übersicht der programmierbaren Roboter für Kinder](/de/bester-programmierbarer-roboter-fuer-kinder/) stellt alle Altersstufen nebeneinander, und [Scratch in Schule und Zuhause](/de/scratch-schule-zuhause-einstieg/) hilft, wenn die Klasse Scratch schon benutzt.
+Die Ratgeber für [6](/de/lernroboter-6-jahre/) und [7 Jahre](/de/lernroboter-7-jahre/) sind der Schritt zurück, falls Blöcke doch zu früh kommen. Wenn das Kind Textcode, Daten oder eine Kamera will, behandelt der [Ratgeber für 10 Jahre](/de/lernroboter-10-jahre/) den mBot2, danach der [Ratgeber für 12 Jahre](/de/lernroboter-12-jahre/) für Arduino und Raspberry Pi. Die [Übersicht der programmierbaren Roboter für Kinder](/de/bester-programmierbarer-roboter-fuer-kinder/) stellt alle Altersstufen nebeneinander, und [Scratch in Schule und Zuhause](/de/scratch-schule-zuhause-einstieg/) hilft, wenn die Klasse Scratch schon benutzt.
 
 ## Fragen von Eltern
 
