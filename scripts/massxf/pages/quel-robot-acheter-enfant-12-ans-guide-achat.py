@@ -27,7 +27,7 @@ PAGE_CSS = """<style id="p12-fix">
 </style>"""
 
 
-def _assert_values_words(before: str, after: str):
+def _assert_values_words(before: str, after: str, *, allow_lost_words=None):
     vb, va = M.values(before), M.values(after)
     if vb != va:
         raise AssertionError(
@@ -36,11 +36,15 @@ def _assert_values_words(before: str, after: str):
         )
     wb, wa = M.words(before), M.words(after)
     lost = wb - wa
+    if allow_lost_words:
+        lost -= allow_lost_words
     if lost:
         raise AssertionError('mots perdus: ' + ' '.join(sorted(lost.elements())[:25]))
 
 
 def apply(html_path: str) -> None:
+    from bs4 import BeautifulSoup
+
     s = open(html_path, encoding='utf-8').read()
     before = s
     if 'name="rxm"' not in s and 'id="hotfix-full"' not in s:
@@ -58,6 +62,35 @@ def apply(html_path: str) -> None:
     else:
         assert CREALITY_AMZ in s or 'B09WR8L93B' in s, 'Creality : ni /go/ ni ASIN attendu'
 
+    # ---- 1b. Prod : pas de gt-points__list (4 cartes repliées) ; pas de 2e h2 dans #cat-answer
+    m_ans = re.search(r'<section id="cat-answer">.*?</section>', s, re.S)
+    if m_ans:
+        block = m_ans.group(0)
+        block = re.sub(
+            r'<h2 class="gt-answer__title" id="gt-answer-title">La réponse en 30 secondes</h2>\s*',
+            '',
+            block,
+            count=1,
+        )
+        s = s[: m_ans.start()] + block + s[m_ans.end() :]
+    soup_pts = BeautifulSoup(s, 'html.parser')
+    list_nodes = soup_pts.select('div.gt-points__list')
+    list_html = ''.join(str(el) for el in list_nodes)
+    list_only_words = M.words(list_html)
+    for el in list_nodes:
+        el.decompose()
+    s = str(soup_pts)
+    assert '<div class="gt-points__list">' not in s
+    assert '<h2 class="gt-answer__title"' not in s
+    assert 'La réponse en 30 secondes' not in list_html
+    assert 'gt-fold__label">Un langage qui servira au collège' not in s
+    rest = s
+    for _ in range(2):
+        i = rest.find('La réponse en 30 secondes')
+        assert i >= 0
+        rest = rest[:i] + rest[i + len('La réponse en 30 secondes') :]
+    assert 'La réponse en 30 secondes' not in rest
+
     # ---- 2. Conclusion → carte catalogue + titre st
     m = re.search(
         r'<section aria-labelledby="gsc-intent-conclusion-title" class="gsc-intent-conclusion"[^>]*>.*?</section>',
@@ -65,8 +98,6 @@ def apply(html_path: str) -> None:
         re.S,
     )
     assert m, 'section conclusion'
-    from bs4 import BeautifulSoup
-
     sec = BeautifulSoup(m.group(0), 'html.parser')
     pb = sec.select_one('article.product-box')
     assert pb, 'product-box conclusion'
@@ -135,15 +166,6 @@ def apply(html_path: str) -> None:
     )
     assert len(dets) == 3
     s = s.replace(m.group(0), fh)
-
-    # ---- 4. Doublon A14 replié (uniquement si le texte des <details> existe ailleurs sur la page)
-    m = re.search(r'<div class="gt-points__list">.*?</details></div>', s, re.S)
-    if m:
-        dup = BeautifulSoup(m.group(0), 'html.parser')
-        rem = s.replace(m.group(0), '')
-        dets = dup.select('details')
-        if dets and all(M.txt(d) in rem for d in dets):
-            s = rem
 
     # ---- 5. Blog card image
     m = re.search(r'<a class="ac" href="/blog/"><div class="ac-cover rxm-nocover"[^>]*>.*?</svg></div>', s, re.S)
@@ -265,6 +287,6 @@ def apply(html_path: str) -> None:
     assert s.count('/go/az-fr-4b367caf26/') >= 1, 'Raspberry Pi 5 8 Go profil avancé'
     assert '/go/az-fr-10aa727b99/' not in s, 'ancien lien CyberPi (mBot2)'
 
-    _assert_values_words(before, s)
+    _assert_values_words(before, s, allow_lost_words=list_only_words)
     open(html_path, 'w', encoding='utf-8').write(s)
     print('page 12 ans OK', html_path)
