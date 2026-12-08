@@ -179,6 +179,15 @@ run("content: pas de slug en .md et .mdx", () => {
 	return "0";
 });
 
+run("resolveSearchQuery: snapshot 43b247b (hors DE/IT water)", () => {
+	const r = spawnSync(process.execPath, ["scripts/massxf/verify-amazon-search-resolve-snapshot.mjs"], {
+		cwd: root,
+		encoding: "utf-8",
+	});
+	if (r.status !== 0) throw new Error((r.stderr || r.stdout).trim().slice(0, 500));
+	return (r.stdout || "").trim();
+});
+
 run("dist: projets fuite eau IT/DE sans go erroné (ES inchangé)", () => {
 	const checks = [
 		[

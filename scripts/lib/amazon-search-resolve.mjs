@@ -8,8 +8,6 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 export function normSearchQuery(s) {
 	return decodeURIComponent(String(s))
 		.replace(/\+/g, ' ')
-		.normalize('NFD')
-		.replace(/\p{M}+/gu, '')
 		.toLowerCase()
 		.replace(/[^a-z0-9\s]/g, ' ')
 		.replace(/\s+/g, ' ')
