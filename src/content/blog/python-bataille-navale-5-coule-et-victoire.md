@@ -302,4 +302,4 @@ if __name__ == "__main__":
 - [Hub programmation](/programmation/)
 - [Robots programmables Python](/robot-programmable-python/) (guide achat, hors série console)
 
-<p class="affiliate-footer">Liens partenaires (sidebar série) : <a href="/go/az-fr-10aa727b99/">mBot2</a> · <a href="/go/az-fr-7228657cbb/">Raspberry Pi 5</a> · <a href="/go/az-fr-7dc730fd5d/">CyberPi</a></p>
+<p class="affiliate-footer">Liens partenaires (sidebar série) : <a href="/go/az-fr-1aa86e758c/">mBot2</a> · <a href="/go/az-fr-7228657cbb/">Raspberry Pi 5</a> · <a href="/go/az-fr-10aa727b99/">CyberPi</a></p>

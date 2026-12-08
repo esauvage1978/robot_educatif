@@ -281,11 +281,11 @@ def apply(html_path: str) -> None:
     missing = sorted(set(re.findall(r'href="#(rxc-[^"]+)"', s)) - set(re.findall(r'<symbol id="(rxc-[^"]+)"', s)))
     assert not missing, missing
 
-    # ---- Profils « Nos recommandations » (PR #148) + comparatif MDX (PR #149)
-    assert s.count('/go/az-fr-1aa86e758c/') >= 1, 'mBot2 profil Python (B0919F9CKS)'
+    # ---- Profils + comparatif : mBot2 = B0919F9CKS (1aa86e758c), pas CyberPi (10aa727b99)
+    assert s.count('/go/az-fr-1aa86e758c/') >= 3, 'mBot2 (B0919F9CKS) partout où « Voir le mBot2 »'
     assert s.count('/go/az-fr-501904de2c/') >= 1, 'ELEGOO V4.0 profil Arduino'
     assert s.count('/go/az-fr-4b367caf26/') >= 1, 'Raspberry Pi 5 8 Go profil avancé'
-    assert s.count('/go/az-fr-10aa727b99/') >= 1, 'mBot2 fiche comparatif (PR #149)'
+    assert '/go/az-fr-10aa727b99/' not in s, 'CyberPi (10aa727b99) interdit sur la page 12 ans'
     assert s.count('/go/az-fr-7dc730fd5d/') >= 1, 'Raspberry Pi 5 fiche comparatif (PR #149)'
     assert 'Comparatif mBot2, ELEGOO V4.0 et Raspberry Pi 5' in s or 'Comparatif mBot2' in s
 

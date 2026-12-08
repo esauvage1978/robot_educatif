@@ -17,7 +17,7 @@ categories:
   - "Bataille navale"
   - "Projet"
 ---
-Ce projet s’étale sur **six articles**. Tu vas coder une **bataille navale** jouable au **terminal**, en réutilisant ce que tu as vu dans le [parcours Python](/programmation/python/) : listes, boucles, `input`, fonctions, conditions. Quand le jeu tourne, tu peux le porter sur un [mBot2 Makeblock](/go/az-fr-10aa727b99/) ou un [Raspberry Pi 5](/go/az-fr-7dc730fd5d/) pour afficher la grille sur un écran ou piloter des LEDs.
+Ce projet s’étale sur **six articles**. Tu vas coder une **bataille navale** jouable au **terminal**, en réutilisant ce que tu as vu dans le [parcours Python](/programmation/python/) : listes, boucles, `input`, fonctions, conditions. Quand le jeu tourne, tu peux le porter sur un [mBot2 Makeblock](/go/az-fr-1aa86e758c/) ou un [Raspberry Pi 5](/go/az-fr-7dc730fd5d/) pour afficher la grille sur un écran ou piloter des LEDs.
 
 **Niveau conseillé** : à l’aise jusqu’aux articles sur les [listes](/python-listes-et-chaines/) et idéalement les [fichiers](/python-fichiers-texte/) (optionnel pour sauvegarder une partie plus tard).
 
