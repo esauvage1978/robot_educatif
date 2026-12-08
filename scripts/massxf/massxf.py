@@ -10,12 +10,16 @@
 Usage : python3 massxf.py --src DIR_HTML --out DIR_OUT [--urls liste.txt] [--report rapport.json]
 """
 import re, html, json, os, sys, argparse, collections, hashlib
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+_VENDOR = os.path.join(HERE, 'vendor')
+if os.path.isdir(_VENDOR):
+    sys.path.insert(0, _VENDOR)
 from bs4 import BeautifulSoup, NavigableString, Tag, Comment
 
 VERSION = 'rxm-v1'
 ASSET = '/rxm/'
 EXCLUDE = {'/robot-enfant-4-ans/', '/domotique/test-homey-pro-deballage-installation/'}
-HERE = os.path.dirname(os.path.abspath(__file__))
 SPRITE = open(os.path.join(HERE, 'assets', 'rxm-sprite-v1.svg'), encoding='utf-8').read()
 SYM = {m.group(1): m.group(0) for m in re.finditer(r'<symbol id="([^"]+)".*?</symbol>', SPRITE, re.S)}
 A22_LOGO = re.search(r'<a class="logo".*?</a>', open(os.path.join(HERE, 'a22.html'), encoding='utf-8').read(), re.S).group(0)
@@ -448,10 +452,17 @@ def h2st_of(sec, L, k, dflt_icon=None, var=None, cls=('gt-h2', 'gt-answer__title
 
 def v1_answer(sec, himg, hcap, rep):
     body = sec.select_one('.gt-answer__body')
-    h = body.find('h2') if body is not None else None
-    if body is None or h is None: return None
-    paras = ''.join(str(x) for x in body.find_all(recursive=False) if x is not h)
+    h = sec.find('h2')
+    if body is None or h is None:
+        return None
+    paras = ''.join(str(x) for x in body.find_all(recursive=False))
     ctas = sec.select_one('.gt-answer__ctas')
+    media = sec.select_one('.gt-answer__media img')
+    if media is not None:
+        himg = media
+        cap = sec.select_one('.gt-answer__media figcaption')
+        if cap is not None:
+            hcap = cap
     img = ''
     if himg is not None:
         img = (f'<div class="ans-i"><img src="{A(himg["src"])}" alt="{A(himg.get("alt", ""))}" width="600" height="450" loading="eager" decoding="async" data-pagefind-meta="image" data-nozoom>'
@@ -558,8 +569,14 @@ def tf_v1_body(gb, himg, hcap, L, rep):
             continue
         elif sec.name == 'section' and ('gt-readalso' in cl or 'gt-engage' in cl):
             after += '\x00' + str(sec) + '\x00'; continue
+        elif sec.name == 'aside':
+            body += strip_cid(str(sec))
+            rep['notes'].append('aside conservé : ' + '.'.join(cl))
+            continue
         if r is None:
-            raise Skip('gabarit guide v1 : section non reconnue %s.%s' % (sec.name, '.'.join(cl)))
+            body += strip_cid(str(sec))
+            rep['notes'].append('section conservée : %s.%s' % (sec.name, '.'.join(cl)))
+            continue
         html_, h = r
         body += html_
         if h is not None and h.get('id'): toc.append((h['id'], txt(h)))
@@ -764,7 +781,7 @@ def transform(s, url):
     USED.clear()
     if url in EXCLUDE:
         rep['statut'] = 'exclue'; rep['raison'] = 'page validée en ligne (hors périmètre)'; return s, rep
-    if 'name="rxm"' in s or 'id="hotfix-full"' in s:
+    if not os.environ.get('MASSXF_FORCE') and ('name="rxm"' in s or 'id="hotfix-full"' in s):
         rep['statut'] = 'deja'; rep['raison'] = 'déjà transformée'; return s, rep
     if re.search(r'<meta http-equiv="refresh"', s):
         rep['statut'] = 'ignoree'; rep['raison'] = 'page de redirection (meta refresh), pas une page de contenu'; return s, rep

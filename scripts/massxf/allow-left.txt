@@ -1,2 +1,3 @@
 # URLs laissées en l'état par massxf (--strict n'échoue pas pour ces chemins)
 # Une URL par ligne, ex. /some/path/
+/quel-robot-acheter-enfant-5-ans-guide-achat/

@@ -10,7 +10,7 @@ Le hook est chaîné dans `npm run build` via `scripts/massxf/postbuild.mjs` :
 2. `build_assets.py` → `scripts/massxf/assets/` puis copie dans `dist/rxm/`
 3. `massxf.py --src dist --out dist --strict` (parallèle `--jobs`, allowlist `allow-left.txt`)
 
-Dépendance Python : `pip install -r scripts/massxf/requirements.txt`
+BeautifulSoup4 est **vendorisé** (`scripts/massxf/vendor/`). Sur la machine Windows de publication : Python 3.12 en `python`, sans pip.
 
 ## Sources owner
 
