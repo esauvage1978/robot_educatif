@@ -259,6 +259,12 @@ def apply(html_path: str) -> None:
     missing = sorted(set(re.findall(r'href="#(rxc-[^"]+)"', s)) - set(re.findall(r'<symbol id="(rxc-[^"]+)"', s)))
     assert not missing, missing
 
+    # ---- Profils « Nos recommandations » (liens /go/ produits concrets)
+    assert s.count('/go/az-fr-1aa86e758c/') >= 1, 'mBot2 profil Python'
+    assert s.count('/go/az-fr-501904de2c/') >= 1, 'ELEGOO V4.0 profil Arduino'
+    assert s.count('/go/az-fr-4b367caf26/') >= 1, 'Raspberry Pi 5 8 Go profil avancé'
+    assert '/go/az-fr-10aa727b99/' not in s, 'ancien lien CyberPi (mBot2)'
+
     _assert_values_words(before, s)
     open(html_path, 'w', encoding='utf-8').write(s)
     print('page 12 ans OK', html_path)

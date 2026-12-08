@@ -40,7 +40,7 @@ run(py, "build_assets.py", [], massxfDir);
 const assets = path.join(massxfDir, "assets");
 const distRxm = path.join(dist, "rxm");
 fs.mkdirSync(distRxm, { recursive: true });
-for (const f of ["rxm-v1.css", "rxm-v1.js", "rxm-sprite-v1.svg"]) {
+for (const f of ["rxm-v1.css", "rxm-v1.js", "rxm-sprite-v1.svg", "rxm-hd-v1.css"]) {
 	fs.copyFileSync(path.join(assets, f), path.join(distRxm, f));
 }
 
@@ -60,3 +60,4 @@ run(py, "massxf.py", [
 ]);
 
 run(py, "run_page_overrides.py", [dist], massxfDir);
+run(py, "header_cultura_postbuild.py", [dist], massxfDir);

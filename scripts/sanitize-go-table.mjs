@@ -11,6 +11,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { legacyIdSet } from './go-legacy-lib.mjs';
+import { KEEP_SEARCH_IDS } from './apply-go-table-search-dp.mjs';
 
 const LEGACY_IDS = legacyIdSet();
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -122,12 +123,18 @@ if (idCountAfter < MIN_IDS) {
 }
 
 let searchLeft = 0;
-for (const e of Object.values(after.links || after)) {
-	if (/\/s\?k=/i.test(e?.url || '')) searchLeft++;
+for (const [id, e] of Object.entries(after.links || after)) {
+	if (/\/s\?k=/i.test(e?.url || '') && !KEEP_SEARCH_IDS.has(id)) searchLeft++;
 }
+const keptWhitelist = [...KEEP_SEARCH_IDS].filter((id) => {
+	const e = (after.links || after)[id];
+	return e && /\/s\?k=/i.test(e.url || '');
+}).length;
 if (searchLeft) {
-	console.error(`[sanitize-go-table] ERREUR : ${searchLeft} URL recherche restantes`);
+	console.error(`[sanitize-go-table] ERREUR : ${searchLeft} URL recherche non autorisées`);
 	process.exit(1);
 }
 
-console.log(`[sanitize-go-table] ${fixed} entrées corrigées, ${idCountAfter} ids, recherche restante 0`);
+console.log(
+	`[sanitize-go-table] ${fixed} entrées corrigées, ${idCountAfter} ids, recherche whitelist ${keptWhitelist}`,
+);

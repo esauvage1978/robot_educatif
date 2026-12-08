@@ -1,6 +1,6 @@
 {
  "site": "robot-educatif.info",
- "updated": "2026-12-08T07:42:31.350Z",
+ "updated": "2026-12-08T08:09:33.978Z",
  "count": 2129,
  "links": {
   "aw-100407-4c2e3e8a07": {
@@ -7085,7 +7085,7 @@
    "tag": "roboteducat00-21"
   },
   "az-de-a088cd7919": {
-   "url": "https://www.amazon.de/dp/B0B3Z7Z24M?tag=roboteducat00-21",
+   "url": "https://www.amazon.de/s?k=ESP32-C6-DevKitC-1&tag=roboteducat00-21",
    "merchant": "amazon",
    "country": "DE",
    "tag": "roboteducat00-21"
@@ -7481,7 +7481,7 @@
    "tag": "roboteducat07-21"
   },
   "az-es-1bf9950098": {
-   "url": "https://www.amazon.es/dp/B0B3Z7Z24M?tag=roboteducat07-21",
+   "url": "https://www.amazon.es/s?k=ESP32-C6-DevKitC-1&tag=roboteducat07-21",
    "merchant": "amazon",
    "country": "ES",
    "tag": "roboteducat07-21"
