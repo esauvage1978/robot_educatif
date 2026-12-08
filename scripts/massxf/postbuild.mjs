@@ -58,3 +58,5 @@ run(py, "massxf.py", [
 	"--report",
 	path.join(root, "massxf-rapport.json"),
 ]);
+
+run(py, "run_page_overrides.py", [dist], massxfDir);

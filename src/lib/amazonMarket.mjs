@@ -142,11 +142,15 @@ export function amazonDpUrl(asin, market) {
 }
 
 /** Lien affilié produit : recherche obligatoire sur US/CA (pas de /dp/ non vérifié). */
-export function amazonListingUrl({ asin, query, market }) {
+/** Page vitrine affiliée (évite l’id /go/ partagé avec d’anciens liens produit sans ASIN). */
+export function amazonStorefrontUrl(market) {
 	const cfg = MARKET_CONFIG[market] || MARKET_CONFIG.fr;
-	const q = (query || '').trim();
+	return `https://${cfg.host}/gp/browse.html?node=340861031&tag=${encodeURIComponent(cfg.tag)}`;
+}
+
+export function amazonListingUrl({ asin, query, market }) {
 	if (asin) return amazonDpUrl(asin, market);
-	return `https://${cfg.host}/?tag=${encodeURIComponent(cfg.tag)}`;
+	return amazonStorefrontUrl(market);
 }
 
 export function comparisonLabels(locale) {

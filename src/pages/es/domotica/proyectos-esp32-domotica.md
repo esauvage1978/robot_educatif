@@ -104,7 +104,7 @@ Los precios del material cambian a menudo: los presupuestos son **estimaciones q
 
 ## La base: una placa ESP32-C6
 
-Todos los proyectos usan la misma placa de control. La elección se explica en [qué placa ESP32 para domótica](/es/domotica/que-placa-esp32-domotica/). [Ver la ESP32-C6 DevKit en Amazon.es](https://www.amazon.es/dp/B0CHKTWN7F?tag=roboteducat07-21) (enlace de afiliado).
+Todos los proyectos usan la misma placa de control. La elección se explica en [qué placa ESP32 para domótica](/es/domotica/que-placa-esp32-domotica/). <a href="/go/az-es-1bf9950098/" rel="sponsored nofollow noopener">ESP32-C6-DevKitC-1 en Amazon.es</a> (precio del día).
 
 ### Qué ESP32 elegir para cada proyecto
 

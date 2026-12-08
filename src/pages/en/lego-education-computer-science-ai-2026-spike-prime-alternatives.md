@@ -68,7 +68,7 @@ LEGO’s **SPIKE update 2026** page confirms direct catalogue end for SPIKE sets
 <tr>
 <td data-label="Product"><span class="td-val"><strong>LEGO SPIKE Essential</strong> (reseller)</span></td>
 <td data-label="Indicative price"><span class="td-val">Last catalogue ~$320</span></td>
-<td data-label="Buy"><span class="td-val"><a href="/go/az-us-5e9cc5eef8/" rel="sponsored nofollow noopener">Amazon.com</a> · <a href="https://www.amazon.com/dp/B08W2JHFDB?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Amazon.com</a></span></td>
+<td data-label="Buy"><span class="td-val"><a href="/go/az-us-5e9cc5eef8/" rel="sponsored nofollow noopener">Amazon.com</a></span></td>
 </tr>
 <tr>
 <td data-label="Product"><span class="td-val"><strong>LEGO SPIKE Prime</strong> (reseller)</span></td>
@@ -145,10 +145,10 @@ Also read [best programmable robot by age](/en/best-programmable-robot-for-kids/
 
 **LEGO (reseller listings — confirm set number)**
 
-- <a href="/go/az-us-5e9cc5eef8/" rel="sponsored nofollow noopener">SPIKE Essential</a> · <a href="https://www.amazon.com/dp/B08W2JHFDB?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">UK</a>
+- <a href="/go/az-us-5e9cc5eef8/" rel="sponsored nofollow noopener">SPIKE Essential</a>
 - <a href="/go/az-us-c3cad4d0f0/" rel="sponsored nofollow noopener">SPIKE Prime</a> · <a href="https://www.amazon.com/dp/B07QN7ZJF9?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">UK</a>
 
-- <a href="https://www.amazon.com/dp/B09LYTM5BC?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Programmable educational robots — UK search</a>
+- Programmable educational robots — UK search
 
 *Amazon partner — commission possible on eligible purchases.*
 

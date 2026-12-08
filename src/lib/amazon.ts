@@ -23,7 +23,7 @@ export function amazonProductUrl(asin: string | null, searchQuery?: string): str
 	if (searchQuery) {
 		return amazonSearchUrl(searchQuery);
 	}
-	return `https://www.amazon.fr/?tag=${AMAZON_AFFILIATE_TAG}`;
+	return `https://www.amazon.fr/gp/browse.html?node=340861031&tag=${AMAZON_AFFILIATE_TAG}`;
 }
 
 const hasAffiliateTag = (url: string) =>

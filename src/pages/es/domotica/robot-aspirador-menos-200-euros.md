@@ -30,7 +30,7 @@ En 2026 es posible un **robot aspirador competente por menos de 200 €**, con 
 
 **Para quién**: piso 60–100 m², mascotas, primer robot.
 
-En Amazon.es: [Roborock Q7 M5](https://www.amazon.es/dp/B0DT4FJJXM?tag=roboteducat07-21) (comprueba stock y precio del día).
+En Amazon.es: <a href="/go/az-es-580f2f2514/" rel="sponsored nofollow noopener">Roborock Q7 M5</a> (comprueba stock y precio del día).
 
 ## Top 3 por debajo de 200 €
 
