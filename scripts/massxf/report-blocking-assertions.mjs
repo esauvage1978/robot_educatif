@@ -155,6 +155,49 @@ run("dist: pages rxm chargent /rxm/rxm-v1.js", () => {
 	return `rxm pages=${missing.length === 0 ? "ok" : 0} script tag`;
 });
 
+run("content: pas de slug en .md et .mdx", () => {
+	const contentRoot = path.join(root, "src", "content");
+	const slugs = new Map();
+	function walk(dir) {
+		for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+			const p = path.join(dir, ent.name);
+			if (ent.isDirectory()) walk(p);
+			else if (/\.(md|mdx)$/i.test(ent.name)) {
+				const base = ent.name.replace(/\.(md|mdx)$/i, "");
+				const rel = path.relative(contentRoot, p).replace(/\\/g, "/");
+				const dirRel = path.dirname(rel);
+				const key = `${dirRel}/${base}`;
+				const ext = path.extname(ent.name).toLowerCase();
+				if (!slugs.has(key)) slugs.set(key, new Set());
+				slugs.get(key).add(ext);
+			}
+		}
+	}
+	walk(contentRoot);
+	const dups = [...slugs.entries()].filter(([, exts]) => exts.has(".md") && exts.has(".mdx"));
+	if (dups.length) throw new Error(dups.map(([k]) => k).join(", "));
+	return "0";
+});
+
+run("dist: aucun tag Amazon manuso06-21", () => {
+	const hits = [];
+	function walk(dir) {
+		for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+			const p = path.join(dir, ent.name);
+			if (ent.isDirectory()) {
+				if (ent.name === "pagefind") continue;
+				walk(p);
+			} else if (/\.(html|php|json|xml|txt|js|mjs|css)$/i.test(ent.name)) {
+				const t = fs.readFileSync(p, "utf-8");
+				if (t.includes("manuso06-21")) hits.push(path.relative(dist, p));
+			}
+		}
+	}
+	walk(dist);
+	if (hits.length) throw new Error(`${hits.length} fichiers: ${hits.slice(0, 8).join(", ")}`);
+	return "0";
+});
+
 run("dist: 0 doublon gt-answer__title dans #cat-answer", () => {
 	const bad = [];
 	const secRe = /<section id="cat-answer">([\s\S]*?)<\/section>/;

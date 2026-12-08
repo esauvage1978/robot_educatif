@@ -16,8 +16,11 @@ export { USE_CASES };
 const IEGEEK_AWIN =
 	'https://www.awin1.com/cread.php?awinmid=128847&awinaffid=3126073&ued=';
 
+/** Tag FR site robot_educatif (réécrit aussi par apply-amazon-tags-site sur le dist). */
+const AMAZON_FR_TAG = 'robotedu-21';
+
 function amazonDp(asin) {
-	return `https://www.amazon.fr/dp/${asin}?tag=manuso06-21`;
+	return `https://www.amazon.fr/dp/${asin}?tag=${AMAZON_FR_TAG}`;
 }
 
 function iegeekUrl(path) {
