@@ -281,11 +281,13 @@ def apply(html_path: str) -> None:
     missing = sorted(set(re.findall(r'href="#(rxc-[^"]+)"', s)) - set(re.findall(r'<symbol id="(rxc-[^"]+)"', s)))
     assert not missing, missing
 
-    # ---- Profils « Nos recommandations » (liens /go/ produits concrets)
-    assert s.count('/go/az-fr-1aa86e758c/') >= 1, 'mBot2 profil Python'
+    # ---- Profils « Nos recommandations » (PR #148) + comparatif MDX (PR #149)
+    assert s.count('/go/az-fr-1aa86e758c/') >= 1, 'mBot2 profil Python (B0919F9CKS)'
     assert s.count('/go/az-fr-501904de2c/') >= 1, 'ELEGOO V4.0 profil Arduino'
     assert s.count('/go/az-fr-4b367caf26/') >= 1, 'Raspberry Pi 5 8 Go profil avancé'
-    assert '/go/az-fr-10aa727b99/' not in s, 'ancien lien CyberPi (mBot2)'
+    assert s.count('/go/az-fr-10aa727b99/') >= 1, 'mBot2 fiche comparatif (PR #149)'
+    assert s.count('/go/az-fr-7dc730fd5d/') >= 1, 'Raspberry Pi 5 fiche comparatif (PR #149)'
+    assert 'Comparatif mBot2, ELEGOO V4.0 et Raspberry Pi 5' in s or 'Comparatif mBot2' in s
 
     _assert_values_words(before, s, allow_lost_words=list_only_words)
     open(html_path, 'w', encoding='utf-8').write(s)
