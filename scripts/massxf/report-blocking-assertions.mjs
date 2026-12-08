@@ -6,6 +6,7 @@ import { spawnSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { CULTURA_BANNER_PATHS } from "../../src/lib/culturaBannerPaths.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 const dist = path.join(root, "dist");
@@ -92,6 +93,60 @@ run("verify-gsc-publication (dist)", () => {
 	});
 	if (r.status !== 0) throw new Error((r.stderr || r.stdout).slice(0, 500));
 	return "exit 0";
+});
+
+run("cultura 0 sur 17 pages", () => {
+	let bad = 0;
+	for (const p of CULTURA_BANNER_PATHS) {
+		const rel = p === "/" ? "index.html" : `${p.replace(/^\//, "").replace(/\/$/, "")}/index.html`;
+		const h = fs.readFileSync(path.join(dist, rel), "utf-8");
+		if (
+			h.includes("data-cultura-article-ads") ||
+			h.includes('<div class="cultura-article-ads') ||
+			h.includes("cultura-season cultura-season")
+		)
+			bad++;
+	}
+	if (bad) throw new Error(`${bad} pages Cultura`);
+	return `ok ${CULTURA_BANNER_PATHS.size}`;
+});
+
+run("pas de gt-points__list doublon (grid)", () => {
+	const bad = [];
+	function walk(dir, base = "") {
+		for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+			const rel = base ? `${base}/${ent.name}` : ent.name;
+			const p = path.join(dir, ent.name);
+			if (ent.isDirectory()) {
+				if (["rxm", "_astro", "pagefind"].includes(ent.name)) continue;
+				walk(p, rel);
+			} else if (ent.name === "index.html") {
+				const h = fs.readFileSync(p, "utf-8");
+				if (h.includes("gt-points__grid") && h.includes('<div class="gt-points__list">'))
+					bad.push(rel);
+			}
+		}
+	}
+	walk(dist);
+	if (bad.length) throw new Error(bad.slice(0, 8).join(", "));
+	return "0";
+});
+
+run("hero2 present sur /", () => {
+	const h = fs.readFileSync(path.join(dist, "index.html"), "utf-8");
+	if (!h.includes('class="hero2')) throw new Error("hero2 absent");
+	if (h.includes("rh rh--visual")) throw new Error("rh--visual encore la");
+	if (!h.includes("/rxm/rxm-fx-v1.css")) throw new Error("rxm-fx css");
+	return "ok";
+});
+
+run("B1 rx-t2 page 8 ans", () => {
+	const h = fs.readFileSync(
+		path.join(dist, "quel-robot-acheter-enfant-8-ans-guide-achat/index.html"),
+		"utf-8",
+	);
+	if (!h.includes("rtable rx-t2")) throw new Error("rx-t2 absent");
+	return "ok";
 });
 
 run("cultura rapport (exit 0)", () => {

@@ -91,61 +91,64 @@ def apply(html_path: str) -> None:
         rest = rest[:i] + rest[i + len('La réponse en 30 secondes') :]
     assert 'La réponse en 30 secondes' not in rest
 
-    # ---- 2. Conclusion → carte catalogue + titre st
-    m = re.search(
-        r'<section aria-labelledby="gsc-intent-conclusion-title" class="gsc-intent-conclusion"[^>]*>.*?</section>',
-        s,
-        re.S,
-    )
-    assert m, 'section conclusion'
-    sec = BeautifulSoup(m.group(0), 'html.parser')
-    pb = sec.select_one('article.product-box')
-    assert pb, 'product-box conclusion'
-    _E, _inner, _T = M.E, M.inner, M.txt
-    _badge = _T(pb.select_one('.product-badge'))
-    _name = _T(pb.select_one('.product-title'))
-    _im = pb.select_one('.product-stage img')
-    _href = pb.select_one('.product-stage a')['href']
-    _desc = _T(pb.select_one('.product-desc'))
-    _meta = _T(pb.select_one('.product-meta'))
-    _pros = ' · '.join(_T(li) for li in pb.select('ul.pros li'))
-    _amount = _T(pb.select_one('.product-price-value'))
-    _kick = _T(pb.select_one('.product-price-kicker'))
-    _date = _T(pb.select_one('.product-price-date'))
-    _cta = pb.select_one('.product-foot a')
-    _lab = M.WS.sub(' ', _cta.get_text()).strip().rstrip('→').strip()
-    card = (
-        '<article class="cmp-c v rxm-concl-card"><div class="brand"><b>%s</b></div><div><h3 class="pname">%s</h3></div>'
-        % (_E(_badge), _E(_name))
-        + '<div class="cmp-body"><a href="%s" target="_blank" rel="nofollow sponsored noopener"><img src="%s" alt="%s" width="600" height="600" loading="lazy" decoding="async" data-nozoom></a>'
-        % (M.A(_href), M.A(_im['src']), M.A(_im.get('alt', '')))
-        + '<div class="feat"><div><p><strong>%s</strong></p><p>%s</p></div>'
-        % (_E(_desc), _E(_meta))
-        + '<div><h5>%s<span>Points forts</span></h5><p>%s</p></div></div></div>'
-        % (M.ic('i-star'), _E(_pros))
-        + '<div class="cmp-foot"><span class="price">%s<span><b>%s</b><small>%s</small></span></span><span class="when">%s</span>'
-        % (M.ic('i-tag'), _amount, _E(_kick), _E(_date))
-        + '<a class="cta v" data-go="amazon" href="%s" target="_blank" rel="sponsored nofollow noopener">%s<span>%s</span>%s</a></div></article>'
-        % (M.A(_href), M.ic('i-cart'), _E(_lab), M.ic('i-cr'))
-    )
-    h = sec.find('h2')
-    noel = sec.select_one('p.gsc-intent-noel')
-    new_concl = (
-        '<section class="gsc-intent-conclusion rxm-concl" aria-labelledby="gsc-intent-conclusion-title"><div class="rx rxm-h">'
-        + M.st(M.E(M.txt(h)), 'ti-trophy', '', 'gsc-intent-conclusion-title')
-        + '</div><div class="rx"><div class="cmp rx-one">'
-        + card
-        + '</div></div>'
-        + (str(noel) if noel is not None else '')
-        + '</section>'
-    )
-    s = s.replace(m.group(0), '')
-    s = s.replace(
-        '</div><div class="gt-prose prose rx-prose rxm-card"><section aria-labelledby="gt-faq-title"',
-        '</div>' + new_concl + '<div class="gt-prose prose rx-prose rxm-card"><section aria-labelledby="gt-faq-title"',
-        1,
-    )
-    assert 'rxm-concl' in s
+    # ---- 2. Conclusion → carte catalogue + titre st (déjà faite par hero2_fix)
+    if 'rxm-concl-card' in s:
+        assert 'rxm-concl' in s
+    else:
+        m = re.search(
+            r'<section aria-labelledby="gsc-intent-conclusion-title" class="gsc-intent-conclusion"[^>]*>.*?</section>',
+            s,
+            re.S,
+        )
+        assert m, 'section conclusion'
+        sec = BeautifulSoup(m.group(0), 'html.parser')
+        pb = sec.select_one('article.product-box')
+        assert pb, 'product-box conclusion'
+        _E, _inner, _T = M.E, M.inner, M.txt
+        _badge = _T(pb.select_one('.product-badge'))
+        _name = _T(pb.select_one('.product-title'))
+        _im = pb.select_one('.product-stage img')
+        _href = pb.select_one('.product-stage a')['href']
+        _desc = _T(pb.select_one('.product-desc'))
+        _meta = _T(pb.select_one('.product-meta'))
+        _pros = ' · '.join(_T(li) for li in pb.select('ul.pros li'))
+        _amount = _T(pb.select_one('.product-price-value'))
+        _kick = _T(pb.select_one('.product-price-kicker'))
+        _date = _T(pb.select_one('.product-price-date'))
+        _cta = pb.select_one('.product-foot a')
+        _lab = M.WS.sub(' ', _cta.get_text()).strip().rstrip('→').strip()
+        card = (
+            '<article class="cmp-c v rxm-concl-card"><div class="brand"><b>%s</b></div><div><h3 class="pname">%s</h3></div>'
+            % (_E(_badge), _E(_name))
+            + '<div class="cmp-body"><a href="%s" target="_blank" rel="nofollow sponsored noopener"><img src="%s" alt="%s" width="600" height="600" loading="lazy" decoding="async" data-nozoom></a>'
+            % (M.A(_href), M.A(_im['src']), M.A(_im.get('alt', '')))
+            + '<div class="feat"><div><p><strong>%s</strong></p><p>%s</p></div>'
+            % (_E(_desc), _E(_meta))
+            + '<div><h5>%s<span>Points forts</span></h5><p>%s</p></div></div></div>'
+            % (M.ic('i-star'), _E(_pros))
+            + '<div class="cmp-foot"><span class="price">%s<span><b>%s</b><small>%s</small></span></span><span class="when">%s</span>'
+            % (M.ic('i-tag'), _amount, _E(_kick), _E(_date))
+            + '<a class="cta v" data-go="amazon" href="%s" target="_blank" rel="sponsored nofollow noopener">%s<span>%s</span>%s</a></div></article>'
+            % (M.A(_href), M.ic('i-cart'), _E(_lab), M.ic('i-cr'))
+        )
+        h = sec.find('h2')
+        noel = sec.select_one('p.gsc-intent-noel')
+        new_concl = (
+            '<section class="gsc-intent-conclusion rxm-concl" aria-labelledby="gsc-intent-conclusion-title"><div class="rx rxm-h">'
+            + M.st(M.E(M.txt(h)), 'ti-trophy', '', 'gsc-intent-conclusion-title')
+            + '</div><div class="rx"><div class="cmp rx-one">'
+            + card
+            + '</div></div>'
+            + (str(noel) if noel is not None else '')
+            + '</section>'
+        )
+        s = s.replace(m.group(0), '')
+        s = s.replace(
+            '</div><div class="gt-prose prose rx-prose rxm-card"><section aria-labelledby="gt-faq-title"',
+            '</div>' + new_concl + '<div class="gt-prose prose rx-prose rxm-card"><section aria-labelledby="gt-faq-title"',
+            1,
+        )
+        assert 'rxm-concl' in s
 
     # ---- 3. FAQ A17
     m = re.search(
