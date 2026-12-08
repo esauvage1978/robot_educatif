@@ -455,7 +455,7 @@ def v1_answer(sec, himg, hcap, rep):
     h = sec.find('h2')
     if body is None or h is None:
         return None
-    paras = ''.join(str(x) for x in body.find_all(recursive=False))
+    paras = ''.join(str(x) for x in body.find_all(recursive=False) if x is not h)
     ctas = sec.select_one('.gt-answer__ctas')
     media = sec.select_one('.gt-answer__media img')
     if media is not None:

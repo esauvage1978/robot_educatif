@@ -204,6 +204,30 @@ def fx_table(s, rep):
 WRONG_GO = {'az-fr-10aa727b99': (re.compile(r'mbot ?2', re.I), 'az-fr-1aa86e758c')}
 # Parité zip hero2-fix-20261208 (ASIN /go/ régénérés depuis snapshots plus récents)
 ZIP_GO_SWAP = {'az-gb-e0f8ec9b83': 'az-gb-9c43754e8c', 'az-us-8039f5d6b9': 'az-us-63c3e43a77'}
+def fx_dup_answer_h2(s, rep):
+    """Une seule titule answer : h2.st ; retirer h2.gt-answer__title laissé dans le corps (massxf legacy)."""
+    n = 0
+    while True:
+        m = re.search(r'<section id="cat-answer">([\s\S]*?)</section>', s)
+        if not m:
+            break
+        block, inner = m.group(0), m.group(1)
+        if 'gt-answer__title' not in inner or 'class="st ' not in inner:
+            break
+        inner2 = re.sub(
+            r'<h2 class="gt-answer__title"[^>]*id="gt-answer-title"[^>]*>[\s\S]*?</h2>\s*',
+            '',
+            inner,
+            count=1,
+        )
+        if inner2 == inner:
+            break
+        s = s[: m.start()] + block.replace(inner, inner2, 1) + s[m.end() :]
+        n += 1
+    if n:
+        rep['dup_answer_h2'] = n
+    return s
+
 def fx_links(s, rep):
     n = 0
     for bad, (lab_rx, good) in WRONG_GO.items():
@@ -250,7 +274,7 @@ def process(p, rep_all):
     s0 = open(p, encoding='utf-8', newline='').read()
     rxm = 'name="rxm"' in s0
     rep = {}; s = s0
-    s = fx_cultura(s, rep); s = fx_points(s, rep); s = fx_links(s, rep)
+    s = fx_cultura(s, rep); s = fx_dup_answer_h2(s, rep); s = fx_points(s, rep); s = fx_links(s, rep)
     if rxm:   # blocs catalogue : seulement sur les pages au format rxm (la page pilote 5 ans a son propre gabarit)
         s = fx_concl(s, rep); s = fx_table(s, rep)
     elif 'class="gsc-intent-conclusion"' in s and 'id="fx-concl-pilot"' not in s:
