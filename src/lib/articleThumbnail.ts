@@ -16,6 +16,7 @@ const availablePinterestPins = [
 	'quel-robot-acheter-enfant-5-ans-guide-achat',
 	'quel-robot-acheter-enfant-8-ans-guide-achat',
 	'quel-robot-acheter-enfant-10-ans-guide-achat',
+	'quel-robot-acheter-enfant-11-ans-guide-achat',
 	'quel-robot-acheter-enfant-12-ans-guide-achat',
 	'robot-educatif-cadeau-noel-2026',
 	'cadeau-robot-enfant-8-ans',

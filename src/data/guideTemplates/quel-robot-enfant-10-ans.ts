@@ -82,6 +82,7 @@ export const guideRobotEnfant10Ans: GuideTemplate = {
 	readAlsoTitle: 'À lire aussi',
 	readAlso: [
 		{ title: 'Quel robot pour un enfant de 8 ans ?', href: '/quel-robot-acheter-enfant-8-ans-guide-achat/', text: 'mBot, Codey Rocky et premier Scratch, juste avant 10 ans.', image: '/images/blog-thumbnails/quel-robot-acheter-enfant-8-ans-guide-achat.webp' },
+		{ title: 'Quel robot pour un enfant de 11 ans ?', href: '/quel-robot-acheter-enfant-11-ans-guide-achat/', text: 'CM2 et entrée en 6e : mBot2, ELEGOO ou Codey Rocky.', image: '/images/blog-thumbnails/quel-robot-acheter-enfant-11-ans-guide-achat.webp' },
 		{ title: 'Quel robot pour un enfant de 12 ans ?', href: '/quel-robot-acheter-enfant-12-ans-guide-achat/', text: 'Python, Arduino et premiers projets Linux.', image: '/images/blog-thumbnails/quel-robot-acheter-enfant-12-ans-guide-achat.webp' },
 		{ title: 'Cadeau robot enfant 10 ans', href: '/cadeau-robot-enfant-10-ans/', text: 'Une sélection cadeau dans le même âge.', image: '/images/blog-thumbnails/cadeau-robot-enfant-10-ans.webp' },
 	],

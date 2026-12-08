@@ -54,7 +54,7 @@ Presupuesto amplio y robot para años: **mBot2**. Quedarse en bloques: **mBot**.
 
 ## Después
 
-A los [12 años](/es/robot-programable-12-anos/) la Raspberry Pi y montajes más largos pasan a ser el tema. Primer programa: [primer programa mBot](/es/primer-programa-mbot/).
+A los [11 años](/es/robot-programable-11-anos/) encuadra el paso hacia la ESO. A los [12 años](/es/robot-programable-12-anos/) la Raspberry Pi y montajes más largos pasan a ser el tema. Primer programa: [primer programa mBot](/es/primer-programa-mbot/).
 
 ## Preguntas frecuentes
 

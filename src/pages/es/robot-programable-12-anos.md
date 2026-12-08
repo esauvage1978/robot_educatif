@@ -7,7 +7,7 @@ updated: "9 de noviembre de 2026"
 
 Algunos enlaces son de afiliación. Si compras a través de ellos, podemos recibir una comisión sin coste adicional para ti. No mostramos un precio. Comprueba el precio de hoy en Amazon.es.
 
-**A los 12 años elige primero el tipo de proyecto y después el kit.** A menudo es 1.º de ESO. Tres caminos honestos:
+**A los 12 años elige primero el tipo de proyecto y después el kit.** A menudo es 1.º de ESO. ¿**11 años** o recién salido de primaria? Primero la [guía de 11 años](/es/robot-programable-11-anos/). Tres caminos honestos:
 
 - Un robot que se mueve, ahora en bloques y luego en Python: **mBot2**.
 - Cablear una placa y escribir C de Arduino: **ELEGOO Smart Robot Car V4.0**, los pasos finos contigo. El fabricante indica 13+.

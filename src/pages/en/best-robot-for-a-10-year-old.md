@@ -42,7 +42,7 @@ Budget allows and they will keep the robot for years: mBot2. Stay on blocks: mBo
 
 ## What comes next
 
-The [12-year guide](/en/best-robot-for-a-12-year-old/) is where a Raspberry Pi and a longer Arduino build become the main subject. A first program, if you chose mBot: [first mBot program](/en/first-mbot-program/). LEGO families: [LEGO Education brand](/en/lego-education-brand/) and [SPIKE alternatives 2026](/en/lego-education-computer-science-ai-2026-spike-prime-alternatives/).
+The [11-year guide](/en/best-robot-for-an-11-year-old/) frames upper primary and the first months of secondary. The [12-year guide](/en/best-robot-for-a-12-year-old/) is where a Raspberry Pi and a longer Arduino build become the main subject. A first program, if you chose mBot: [first mBot program](/en/first-mbot-program/). LEGO families: [LEGO Education brand](/en/lego-education-brand/) and [SPIKE alternatives 2026](/en/lego-education-computer-science-ai-2026-spike-prime-alternatives/).
 
 ## Questions parents ask
 
