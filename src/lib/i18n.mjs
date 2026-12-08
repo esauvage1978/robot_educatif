@@ -544,6 +544,7 @@ const EN_RATTACHEES = [
 	{ fr: '/cadeau-robot-enfant-8-ans/', en: '/en/robot-gift-for-an-8-year-old/' },
 	{ fr: '/robots-technologie-college-guide/', en: '/en/robots-for-middle-school-technology/' },
 	{ fr: '/cadeau-robot-enfant-10-ans/', en: '/en/robot-gift-for-a-10-year-old/' },
+	{ fr: '/cadeau-robot-enfant-12-ans/', en: '/en/robot-gift-for-a-12-year-old/', de: '/de/roboter-geschenk-12-jahre/', it: '/it/regalo-robot-12-anni/', es: '/es/regalo-robot-12-anos/', nl: '/nl/robot-cadeau-12-jaar/' },
 	{ fr: '/cadeau-geek-ado-programmation/', en: '/en/programming-gifts-for-teens/' },
 	{ fr: '/programmation/', en: '/en/learn-to-code/' },
 	{ fr: '/programmation/python/', en: '/en/python-course/' },

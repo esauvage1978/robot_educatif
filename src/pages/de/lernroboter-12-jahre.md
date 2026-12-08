@@ -110,3 +110,5 @@ Eines von beiden. Zwei Plattformen bedeuten zwei Einrichtungen und einen Roboter
 
 ### Braucht man schon Programmierkenntnisse?
 Nein. Blöcke reichen zum Start. Planen Sie Hilfe bei der ersten Software-Installation.
+
+Fürs Einpacken eines dieser Kits: [Robotergeschenk für 12-Jährige](/de/roboter-geschenk-12-jahre/).

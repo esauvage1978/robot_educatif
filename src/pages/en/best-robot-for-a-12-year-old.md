@@ -115,4 +115,4 @@ No. Blocks are fine at the start. Plan adult help for the first software install
 Usually not the best buy at this age. Screen-free kits fit younger children better — see our [5-year-old guide](/en/best-robot-for-a-5-year-old/).
 
 ### Related ages
-Also see [10-year-old](/en/best-robot-for-a-10-year-old/) and [14-year-old](/en/best-robot-for-a-14-year-old/) guides.
+Also see [10-year-old](/en/best-robot-for-a-10-year-old/) and [14-year-old](/en/best-robot-for-a-14-year-old/) guides. For wrapping one of these kits, the [robot gift for a 12-year-old](/en/robot-gift-for-a-12-year-old/) lists what to set up on day one.

@@ -82,6 +82,7 @@ export const guideRobotEnfant12Ans: GuideTemplate = {
 	],
 	readAlsoTitle: 'À lire aussi',
 	readAlso: [
+		{ title: 'Cadeau robot enfant 12 ans', href: '/cadeau-robot-enfant-12-ans/', text: 'mBot2, ELEGOO ou Raspberry Pi 5 : préparer le paquet cadeau.', image: '/images/blog-thumbnails/cadeau-robot-enfant-12-ans.webp' },
 		{ title: 'Quel robot pour un enfant de 10 ans ?', href: '/quel-robot-acheter-enfant-10-ans-guide-achat/', text: 'mBot2, ELEGOO et Codey Rocky, juste avant le collège.', image: '/images/blog-thumbnails/quel-robot-acheter-enfant-10-ans-guide-achat.webp' },
 		{ title: 'Robot programmable dès 14 ans', href: '/robot-programmable-14-ans-ado/', text: 'Plateformes ouvertes pour un ado déjà autonome.', image: '/images/blog-thumbnails/robot-programmable-14-ans-ado.webp' },
 		{ title: 'Raspberry Pi 3 vs 4 vs 5', href: '/raspberry-pi-3-vs-4-vs-5-comparatif-2026/', text: 'Quelle carte choisir pour un projet Linux.', image: '/images/blog-thumbnails/raspberry-pi-3-vs-4-vs-5-comparatif-2026.webp' },
