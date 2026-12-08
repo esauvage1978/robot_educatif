@@ -84,6 +84,6 @@ updated: "23. Oktober 2026"
 - **mBot**: solider erster Roboter, riesige Auswahl an Aktivitäten, kleineres Budget, Workshops zu Linie, Hindernis und LEDs.
 - **mBot2**: mehrjährige Nutzung, Ton- und Lichtprojekte, präzise Bewegungen, später ernsthaft Python.
 
-Sie vergleichen noch Marken? Siehe unseren [Kaufberater für programmierbare Roboter](/de/bester-programmierbarer-roboter-fuer-kinder/) und [mBot vs Codey Rocky](/de/mbot-vs-codey-rocky/). Alle Vergleiche finden Sie unter [Vergleiche](/de/vergleiche/).
+Sie vergleichen noch Marken? Siehe unseren [Kaufberater für programmierbare Roboter](/de/bester-programmierbarer-roboter-fuer-kinder/) und [mBot vs Codey Rocky](/de/mbot-vs-codey-rocky/). Alle Vergleiche finden Sie unter [Vergleiche](/de/vergleiche/). In der Sekundarstufe, wenn Textcode und Arduino zählen, zeigt der [Ratgeber für 12 Jahre](/de/lernroboter-12-jahre/) mBot2, ELEGOO und Raspberry Pi 5 nach Profil.
 
 Am 9. November 2026 zeigte Amazon.de **89,99 €** für den [mBot](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21) und **158,90 €** für den [mBot2](https://www.amazon.de/dp/B0919F9CKS?tag=roboteducat00-21). Die Beträge ändern sich: den Preis am Kauftag prüfen.

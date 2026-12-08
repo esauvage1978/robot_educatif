@@ -97,4 +97,4 @@ Non : la CyberPi est une **carte Makeblock** avec écosystème mBlock — proche
 
 **En résumé** : **Raspberry Pi** = **plateforme** large ; **robot éducatif** = **produit** focalisé sur la mécanique et les défis mobiles. Les deux peuvent cohabiter plus tard si le projet dure.
 
-**À lire aussi** : [projet station météo](/domotique/raspberry-pi-station-meteo-bme280-historique/)
+**À lire aussi** : [projet station météo](/domotique/raspberry-pi-station-meteo-bme280-historique/) · [guide robot programmable 12-14 ans](/quel-robot-acheter-enfant-12-ans-guide-achat/) (mBot2, kit ELEGOO et Raspberry Pi 5 côte à côte)

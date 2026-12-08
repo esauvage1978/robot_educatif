@@ -226,4 +226,4 @@ No, lo complementa. mBlock produce código Arduino C que se puede exportar y lue
 
 De los 6 a los 10 años, para un primer contacto, empieza por Scratch. De los 8 a los 14, con un robot o un proyecto de robótica, usa mBlock, también entre los 10 y los 14 si el paso siguiente es Arduino. Una clase sin hardware se queda en Scratch. Un club de robótica pasa a mBlock.
 
-Scratch y mBlock se complementan. Scratch enseña a pensar un programa. mBlock aplica ese pensamiento a objetos reales. Según el objetivo sea creativo o técnico, uno llega más lejos que el otro. Se puede empezar por Scratch y pasar a mBlock cuando la robótica se convierte en el tema.
+Scratch y mBlock se complementan. Scratch enseña a pensar un programa. mBlock aplica ese pensamiento a objetos reales. Según el objetivo sea creativo o técnico, uno llega más lejos que el otro. Se puede empezar por Scratch y pasar a mBlock cuando la robótica se convierte en el tema. Con mBlock listo, la [guía robot 12 años](/es/robot-programable-12-anos/) compara mBot2, ELEGOO y Raspberry Pi 5 por perfil.

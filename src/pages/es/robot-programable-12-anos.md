@@ -21,19 +21,67 @@ Un sistema abierto gana a un juguete cerrado: tutoriales, recambios, un lenguaje
 
 No hemos vuelto a probar cada anuncio para esta página. Las listas de sensores siguen las fichas de los fabricantes ya usadas en la comparativa (revisión del 21 de octubre de 2026). En Amazon.es el mBot2 se abre como búsqueda por nombre, no como ficha de producto dada por buena.
 
-## Tres compras
+## Comparativa mBot2, ELEGOO V4.0 y Raspberry Pi 5 (8 GB)
 
-| Kit | Lo que compras de verdad | Lenguaje | Para quién |
-|---|---|---|---|
-| mBot2 | Un robot de programación listo | Bloques y Python | Un robot esta semana, con margen |
-| ELEGOO V4.0 | Un coche Arduino UNO | C/C++ en el IDE de Arduino | Electrónica, con un adulto |
-| Raspberry Pi 5 | Un ordenador Linux pequeño | Python, más lo que añadas | El ordenador, no solo un robot |
+<div class="tableau empile">
+<table>
+<thead><tr>
+<th scope="col">Criterio</th>
+<th scope="col">Makeblock mBot2</th>
+<th scope="col">ELEGOO Smart Robot Car V4.0</th>
+<th scope="col">Raspberry Pi 5 (8 GB)</th>
+</tr></thead><tbody>
+<tr>
+<td data-label="Criterio"><span class="td-val"><strong>Lenguaje principal</strong></span></td>
+<td data-label="mBot2"><span class="td-val">Bloques y luego Python (mBlock / CyberPi)</span></td>
+<td data-label="ELEGOO"><span class="td-val">C / C++ (IDE Arduino)</span></td>
+<td data-label="Raspberry Pi 5"><span class="td-val">Python en Linux (más lo que añadas)</span></td>
+</tr>
+<tr>
+<td data-label="Criterio"><span class="td-val"><strong>Nivel de partida</strong></span></td>
+<td data-label="mBot2"><span class="td-val">ESO, principiante; bloques vale</span></td>
+<td data-label="ELEGOO"><span class="td-val">Ganas de electrónica; a los 12 con supervisión</span></td>
+<td data-label="Raspberry Pi 5"><span class="td-val">Cómodo con el PC; objetivo « ordenador de verdad »</span></td>
+</tr>
+<tr>
+<td data-label="Criterio"><span class="td-val"><strong>Montaje y adulto</strong></span></td>
+<td data-label="mBot2"><span class="td-val">Montaje corto; ayuda en drivers y primer programa</span></td>
+<td data-label="ELEGOO"><span class="td-val">Cableado vigilado al principio (ELEGOO: 13+)</span></td>
+<td data-label="Raspberry Pi 5"><span class="td-val">Placa suelta; sistema y alimentación con un adulto</span></td>
+</tr>
+<tr>
+<td data-label="Criterio"><span class="td-val"><strong>Qué añadir a la compra</strong></span></td>
+<td data-label="mBot2"><span class="td-val">Pocos extras: robot casi listo</span></td>
+<td data-label="ELEGOO"><span class="td-val">Kit completo; tiempo de montaje</span></td>
+<td data-label="Raspberry Pi 5"><span class="td-val">Fuente 27 W, microSD, caja; chasis para motores</span></td>
+</tr>
+<tr>
+<td data-label="Criterio"><span class="td-val"><strong>Perfil</strong></span></td>
+<td data-label="mBot2"><span class="td-val">Robot esta semana, luego IoT y Python</span></td>
+<td data-label="ELEGOO"><span class="td-val">Maker Arduino, coche autónomo, sensores cableados</span></td>
+<td data-label="Raspberry Pi 5"><span class="td-val">Visión, servidor, proyectos largos; no robot todo en uno</span></td>
+</tr>
+<tr>
+<td data-label="Criterio"><span class="td-val"><strong>Ficha tienda</strong></span></td>
+<td data-label="mBot2"><span class="td-val"><a href="/go/az-es-995228ebcb/" class="btn btn-action btn-sm" rel="nofollow sponsored noopener">Ver mBot2 →</a></span></td>
+<td data-label="ELEGOO"><span class="td-val"><a href="/go/az-es-a9cfd739c1/" class="btn btn-action btn-sm" rel="nofollow sponsored noopener">Ver ELEGOO V4.0 →</a></span></td>
+<td data-label="Raspberry Pi 5"><span class="td-val"><a href="/go/az-es-f050c6af88/" class="btn btn-action btn-sm" rel="nofollow sponsored noopener">Ver Raspberry Pi 5 →</a></span></td>
+</tr>
+</tbody>
+</table>
+</div>
 
-**mBot2** con CyberPi: bloques, Python, Wi-Fi, pantalla a color, batería que Makeblock describe en torno a cinco horas. [mBot2](https://www.makeblock.com/pages/mbot2-coding-robot). [Buscar en Amazon.es](https://www.amazon.es/dp/B0919F9CKS?tag=roboteducat07-21). El CyberPi tiene que estar en la caja.
+**mBot2** con CyberPi: bloques, Python, Wi-Fi, pantalla a color, batería que Makeblock describe en torno a cinco horas. [mBot2](https://www.makeblock.com/pages/mbot2-coding-robot). El CyberPi tiene que estar en la caja.
 
-**ELEGOO Smart Robot Car Kit V4.0**: UNO R3, cámara, línea, obstáculo, montaje de serie sin soldar. ELEGOO: 13+. A los 12 el cableado se supervisa. [ELEGOO V4.0](https://www.elegoo.com/products/elegoo-smart-robot-car-kit-v-4-0). [Cómo elegir un kit Arduino](/es/kit-robot-arduino-para-ninos/). [Buscar en Amazon.es](https://www.amazon.es/dp/B07474MMB5?tag=roboteducat07-21).
+<p><a href="/go/az-es-995228ebcb/" class="btn btn-action" rel="nofollow sponsored noopener">Ver mBot2 →</a></p>
 
-**Raspberry Pi 5** es el ordenador. La placa sola no mueve motores. Compara generaciones en [Pi 3, 4 o 5](/es/raspberry-pi-3-vs-4-vs-5/). La RAM se elige por el uso, no por la palabra robot. [Buscar en Amazon.es](https://www.amazon.es/dp/B0CK3L9WD3?tag=roboteducat07-21). Los resultados mezclan placas oficiales, kits y otros anuncios. Lee al vendedor.
+**ELEGOO Smart Robot Car Kit V4.0**: UNO R3, cámara, línea, obstáculo, montaje de serie sin soldar. ELEGOO: 13+. A los 12 el cableado se supervisa. [ELEGOO V4.0](https://www.elegoo.com/products/elegoo-smart-robot-car-kit-v-4-0). [Cómo elegir un kit Arduino](/es/kit-robot-arduino-para-ninos/).
+
+<p><a href="/go/az-es-a9cfd739c1/" class="btn btn-action" rel="nofollow sponsored noopener">Ver ELEGOO V4.0 →</a></p>
+
+**Raspberry Pi 5** es el ordenador. La placa sola no mueve motores. Compara generaciones en [Pi 3, 4 o 5](/es/raspberry-pi-3-vs-4-vs-5/). La RAM se elige por el uso, no por la palabra robot. Lee al vendedor antes de pagar.
+
+<p><a href="/go/az-es-f050c6af88/" class="btn btn-action" rel="nofollow sponsored noopener">Ver Raspberry Pi 5 (8 GB) →</a></p>
 
 Si sigue a gusto con los bloques y no quiere montar, siguen valiendo la [guía de 10 años](/es/robot-programable-10-anos/) y Codey Rocky.
 

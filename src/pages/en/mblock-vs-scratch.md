@@ -222,4 +222,4 @@ No. It complements it. mBlock produces Arduino C that you can export and then ed
 
 From 6 to 10, for a first contact, start with Scratch. From 8 to 14, with a robot or a robotics project, use mBlock, including from 10 to 14 if the next step is Arduino. A class without hardware stays on Scratch. A robotics club moves to mBlock.
 
-Scratch and mBlock complement each other. Scratch teaches you to think a program through. mBlock applies that thinking to real objects. Depending on whether the goal is creative or technical, one will go further than the other. Start with Scratch, then move to mBlock when robotics becomes the subject.
+Scratch and mBlock complement each other. Scratch teaches you to think a program through. mBlock applies that thinking to real objects. Depending on whether the goal is creative or technical, one will go further than the other. Start with Scratch, then move to mBlock when robotics becomes the subject. Once mBlock is installed, the [best robot for a 12-year-old](/en/best-robot-for-a-12-year-old/) compares mBot2, ELEGOO and Raspberry Pi 5 without picking hardware at random.
