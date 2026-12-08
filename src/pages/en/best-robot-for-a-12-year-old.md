@@ -21,19 +21,67 @@ An open ecosystem beats a closed toy at this age: tutorials, spare parts, a lang
 
 We have not retested every listing for this page. Sensor lists below follow the manufacturer pages already used in our comparison (checked 21 October 2026).
 
-## Three kits
+## mBot2, ELEGOO V4.0 and Raspberry Pi 5 compared
 
-| Kit | You are actually buying | Language | Who it suits |
-|---|---|---|---|
-| mBot2 | A finished coding robot | Blocks and Python | Wants a robot this week, and room to grow |
-| ELEGOO Smart Robot Car V4.0 | An Arduino UNO car | C/C++ in the Arduino IDE | Wants electronics, with an adult |
-| Raspberry Pi 5 | A small Linux computer | Python, and whatever you add | Wants computing, not only a robot |
+<div class="tableau empile">
+<table>
+<thead><tr>
+<th scope="col">Criterion</th>
+<th scope="col">Makeblock mBot2</th>
+<th scope="col">ELEGOO Smart Robot Car V4.0</th>
+<th scope="col">Raspberry Pi 5 (8 GB)</th>
+</tr></thead><tbody>
+<tr>
+<td data-label="Criterion"><span class="td-val"><strong>Main language</strong></span></td>
+<td data-label="mBot2"><span class="td-val">Blocks, then Python (mBlock / CyberPi)</span></td>
+<td data-label="ELEGOO"><span class="td-val">C / C++ (Arduino IDE)</span></td>
+<td data-label="Raspberry Pi 5"><span class="td-val">Python on Linux (plus what you add)</span></td>
+</tr>
+<tr>
+<td data-label="Criterion"><span class="td-val"><strong>Starting level</strong></span></td>
+<td data-label="mBot2"><span class="td-val">Secondary-school beginner; blocks are fine</span></td>
+<td data-label="ELEGOO"><span class="td-val">Curious about wiring; 12 with guidance</span></td>
+<td data-label="Raspberry Pi 5"><span class="td-val">Comfortable on a PC; goal is a real computer</span></td>
+</tr>
+<tr>
+<td data-label="Criterion"><span class="td-val"><strong>Build and adult help</strong></span></td>
+<td data-label="mBot2"><span class="td-val">Short build; help on drivers and first program</span></td>
+<td data-label="ELEGOO"><span class="td-val">Supervised wiring at first (ELEGOO says 13+)</span></td>
+<td data-label="Raspberry Pi 5"><span class="td-val">Bare board; OS setup and power with an adult</span></td>
+</tr>
+<tr>
+<td data-label="Criterion"><span class="td-val"><strong>Extras to buy</strong></span></td>
+<td data-label="mBot2"><span class="td-val">Few: rolling robot out of the box</span></td>
+<td data-label="ELEGOO"><span class="td-val">Full kit; allow time to assemble</span></td>
+<td data-label="Raspberry Pi 5"><span class="td-val">27 W PSU, microSD, case; chassis to drive motors</span></td>
+</tr>
+<tr>
+<td data-label="Criterion"><span class="td-val"><strong>Best for</strong></span></td>
+<td data-label="mBot2"><span class="td-val">Robot this week, then IoT and Python</span></td>
+<td data-label="ELEGOO"><span class="td-val">Arduino maker, autonomous car, wired sensors</span></td>
+<td data-label="Raspberry Pi 5"><span class="td-val">Vision, server, long projects; not an all-in-one robot</span></td>
+</tr>
+<tr>
+<td data-label="Criterion"><span class="td-val"><strong>Shop listing</strong></span></td>
+<td data-label="mBot2"><span class="td-val"><a href="/go/az-us-aa0fb23b7b/" class="btn btn-action btn-sm" rel="nofollow sponsored noopener">See mBot2 →</a></span></td>
+<td data-label="ELEGOO"><span class="td-val"><a href="/go/az-us-cc2c150156/" class="btn btn-action btn-sm" rel="nofollow sponsored noopener">See ELEGOO V4.0 →</a></span></td>
+<td data-label="Raspberry Pi 5"><span class="td-val"><a href="/go/az-us-19d260b107/" class="btn btn-action btn-sm" rel="nofollow sponsored noopener">See Raspberry Pi 5 →</a></span></td>
+</tr>
+</tbody>
+</table>
+</div>
 
-**mBot2** uses the CyberPi board: blocks, Python, Wi-Fi, a colour screen, a rechargeable battery Makeblock describes at about five hours. Official page: [mBot2](https://www.makeblock.com/pages/mbot2-coding-robot). Comparison: [mBot vs mBot2](/en/mbot-vs-mbot2/). Product page already used on this site: [Amazon.com](https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20). Confirm CyberPi is in the box.
+**mBot2** uses the CyberPi board: blocks, Python, Wi-Fi, a colour screen, a rechargeable battery Makeblock describes at about five hours. Official page: [mBot2](https://www.makeblock.com/pages/mbot2-coding-robot). Comparison: [mBot vs mBot2](/en/mbot-vs-mbot2/). Confirm CyberPi is in the box.
 
-**ELEGOO Smart Robot Car Kit V4.0** is the Arduino path: UNO R3, camera, line following, obstacle sensing, no soldering on the stock build. ELEGOO says 13+. At 12, treat the wiring as a supervised session. Official page: [ELEGOO V4.0](https://www.elegoo.com/products/elegoo-smart-robot-car-kit-v-4-0). How to choose an Arduino kit: [Arduino robot kit for kids](/en/arduino-robot-kit-for-kids/). [Amazon.com](https://www.amazon.com/dp/B07474MMB5?tag=roboteducatif-20) · [Amazon.com](https://www.amazon.com/dp/B07474MMB5?tag=roboteducatif-20) · [Amazon.ca](https://www.amazon.ca/dp/B07474MMB5?tag=roboteducat03-20).
+<p><a href="/go/az-us-aa0fb23b7b/" class="btn btn-action" rel="nofollow sponsored noopener">See mBot2 →</a></p>
 
-**Raspberry Pi 5** is the computer path. The board alone does not drive motors. Choose the RAM for the work they will do, not for the word "robot": [Raspberry Pi 5, which RAM](/en/raspberry-pi-5-which-ram/) and [Pi 3 vs 4 vs 5](/en/raspberry-pi-3-vs-4-vs-5/). [Amazon.com](https://www.amazon.com/dp/B0CK3L9WD3?tag=roboteducatif-20) · [Amazon.com](https://www.amazon.com/dp/B0CK3L9WD3?tag=roboteducatif-20) · [Amazon.ca](https://www.amazon.ca/dp/B0CK3L9WD3?tag=roboteducat03-20). Official boards are often sold by approved resellers; a search result can be a kit, a bare board or an unofficial listing. Read the seller before you pay.
+**ELEGOO Smart Robot Car Kit V4.0** is the Arduino path: UNO R3, camera, line following, obstacle sensing, no soldering on the stock build. ELEGOO says 13+. At 12, treat the wiring as a supervised session. Official page: [ELEGOO V4.0](https://www.elegoo.com/products/elegoo-smart-robot-car-kit-v-4-0). How to choose an Arduino kit: [Arduino robot kit for kids](/en/arduino-robot-kit-for-kids/).
+
+<p><a href="/go/az-us-cc2c150156/" class="btn btn-action" rel="nofollow sponsored noopener">See ELEGOO V4.0 →</a></p>
+
+**Raspberry Pi 5** is the computer path. The board alone does not drive motors. Choose the RAM for the work they will do, not for the word "robot": [Raspberry Pi 5, which RAM](/en/raspberry-pi-5-which-ram/) and [Pi 3 vs 4 vs 5](/en/raspberry-pi-3-vs-4-vs-5/). Official boards are often sold by approved resellers; read the seller before you pay.
+
+<p><a href="/go/az-us-19d260b107/" class="btn btn-action" rel="nofollow sponsored noopener">See Raspberry Pi 5 (8 GB) →</a></p>
 
 If they are still happy in blocks and do not want a build, the [10-year guide](/en/best-robot-for-a-10-year-old/) and Codey Rocky remain valid. Do not force a Pi because it sounds older.
 

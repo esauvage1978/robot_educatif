@@ -90,6 +90,7 @@ export const guideRobotEnfant8Ans: GuideTemplate = {
 	readAlso: [
 		{ title: 'Cadeau robot enfant 8 ans', href: '/cadeau-robot-enfant-8-ans/', text: 'Une sélection cadeau, dans le même âge.', image: '/images/blog-thumbnails/cadeau-robot-enfant-8-ans.webp' },
 		{ title: 'Quel robot pour un enfant de 10 ans ?', href: '/quel-robot-acheter-enfant-10-ans-guide-achat/', text: 'Quand les blocs mènent vers Python et l’IoT.', image: '/images/blog-thumbnails/quel-robot-acheter-enfant-10-ans-guide-achat.webp' },
+		{ title: 'Quel robot pour un enfant de 12 ans ?', href: '/quel-robot-acheter-enfant-12-ans-guide-achat/', text: 'Collège : Python, kit ELEGOO et Raspberry Pi 5.', image: '/images/blog-thumbnails/quel-robot-acheter-enfant-12-ans-guide-achat.webp' },
 		{ title: 'mBot, premier robot éducatif', href: '/mbot-mon-premier-robot-educatif/', text: 'Le détail du robot le plus souvent vu en classe.', image: '/images/blog-thumbnails/mbot-mon-premier-robot-educatif.webp' },
 	],
 };

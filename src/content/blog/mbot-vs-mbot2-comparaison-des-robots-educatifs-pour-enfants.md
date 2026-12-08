@@ -144,7 +144,7 @@ Installez aussi les **blocs du robot** dans mBlock si besoin : [Installer les bl
 - **Choisissez le mBot** si vous voulez un **premier robot** solide, une communauté immense, un **budget** plus serré, et des ateliers type **ligne / obstacle / LED** sans viser tout de suite la robotique « lycée ».
 - **Choisissez le mBot2** si le budget le permet et si vous visez **plusieurs années** d’usage, des **projets audio / lumière**, une **précision** de déplacement utile, et une montée vers **Python** sérieuse sans racheter un autre robot tout de suite.
 
-En conclusion, le choix entre le **mBot** et le **mBot2** dépend du **budget**, de l’**âge**, de la **durée** de projet envisagée et de l’envie d’explorer **Python** tôt ou tard. Les deux restent d’excellents outils pour apprendre en s’amusant ; la différence est surtout **où vous placez le plafond** de votre parcours.
+En conclusion, le choix entre le **mBot** et le **mBot2** dépend du **budget**, de l’**âge**, de la **durée** de projet envisagée et de l’envie d’explorer **Python** tôt ou tard. Les deux restent d’excellents outils pour apprendre en s’amusant ; la différence est surtout **où vous placez le plafond** de votre parcours. Au collège, quand le texte et Arduino entrent en jeu, le [guide robot programmable pour un enfant de 12 ans](/quel-robot-acheter-enfant-12-ans-guide-achat/) prolonge cette comparaison avec le kit ELEGOO et le Raspberry Pi 5.
 
 ## Acheter sur Amazon
 

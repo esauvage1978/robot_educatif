@@ -159,7 +159,7 @@ Bluetooth issues? [mBlock Bluetooth troubleshooting](/en/mblock-bluetooth-troubl
 - **Choose the mBot** for a solid first robot, a huge library of activities, a tighter budget, and line/obstacle/LED workshops.
 - **Choose the mBot2** for multi-year use, sound and light projects, precise movement, and serious Python later on.
 
-Still comparing brands? See our [programmable robot guide](/en/best-programmable-robot-for-kids/) and [mBot vs Codey Rocky](/en/mbot-vs-codey-rocky/). All our comparisons are in the [Comparisons](/en/comparisons/) section.
+Still comparing brands? See our [programmable robot guide](/en/best-programmable-robot-for-kids/) and [mBot vs Codey Rocky](/en/mbot-vs-codey-rocky/). All our comparisons are in the [Comparisons](/en/comparisons/) section. At secondary school, when text code and Arduino matter, the [best robot for a 12-year-old](/en/best-robot-for-a-12-year-old/) lines up mBot2, ELEGOO and Raspberry Pi 5 by profile.
 
 <h2 id="buy">5. Where to buy</h2>
 

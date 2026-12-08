@@ -72,7 +72,7 @@ If Bluetooth never connects, that is a setup problem, not a sign the child "isn'
 
 ## What comes next
 
-The [6-year](/en/best-robot-for-a-6-year-old/) and [7-year](/en/best-robot-for-a-7-year-old/) guides are the step back if blocks turn out to be early. When the child wants text code, data or a camera, the [10-year guide](/en/best-robot-for-a-10-year-old/) covers mBot2. The [overview of programmable robots for kids](/en/best-programmable-robot-for-kids/) puts every age side by side, and [Scratch at school and at home](/en/scratch-school-home-getting-started/) helps if the class already uses Scratch.
+The [6-year](/en/best-robot-for-a-6-year-old/) and [7-year](/en/best-robot-for-a-7-year-old/) guides are the step back if blocks turn out to be early. When the child wants text code, data or a camera, the [10-year guide](/en/best-robot-for-a-10-year-old/) covers mBot2, then the [12-year guide](/en/best-robot-for-a-12-year-old/) for Arduino and Raspberry Pi paths. The [overview of programmable robots for kids](/en/best-programmable-robot-for-kids/) puts every age side by side, and [Scratch at school and at home](/en/scratch-school-home-getting-started/) helps if the class already uses Scratch.
 
 ## Questions parents ask
 

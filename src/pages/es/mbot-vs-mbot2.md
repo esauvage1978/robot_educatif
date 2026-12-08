@@ -131,6 +131,8 @@ Ambos se pilotan con **mBlock** en el ordenador. En el mBot2 puedes **encadenar*
 - **mBot**: primer robot sólido, comunidad enorme, **presupuesto** ajustado, talleres línea/obstáculo/LED.
 - **mBot2**: varios años de uso, proyectos audio/luz, **precisión**, **Python** sin recomprar de inmediato.
 
+En la ESO, cuando importan el texto y Arduino, la [guía robot programable 12 años](/es/robot-programable-12-anos/) alinea mBot2, ELEGOO y Raspberry Pi 5 por perfil.
+
 ## Comprar en Amazon.es (afiliados)
 
 - [mBot Makeblock en Amazon.es](https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21)

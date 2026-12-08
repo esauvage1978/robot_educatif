@@ -72,7 +72,7 @@ Se il Bluetooth non si collega mai, è un problema di configurazione, non un seg
 
 ## Dopo
 
-Le guide dei [6](/it/robot-programmabile-6-anni/) e dei [7 anni](/it/robot-programmabile-7-anni/) sono il passo indietro se i blocchi si rivelano prematuri. Quando il bambino vuole codice testuale, dati o una telecamera, la [guida dei 10 anni](/it/robot-programmabile-10-anni/) tratta l'mBot2. La [panoramica dei robot programmabili per bambini](/it/miglior-robot-programmabile-per-bambini/) mette tutte le età una accanto all'altra, e [Scratch a scuola e a casa](/it/scratch-scuola-casa-inizio/) aiuta se la classe usa già Scratch.
+Le guide dei [6](/it/robot-programmabile-6-anni/) e dei [7 anni](/it/robot-programmabile-7-anni/) sono il passo indietro se i blocchi si rivelano prematuri. Quando il bambino vuole codice testuale, dati o una telecamera, la [guida dei 10 anni](/it/robot-programmabile-10-anni/) tratta l'mBot2, poi la [guida dei 12 anni](/it/robot-programmabile-12-anni/) per Arduino e Raspberry Pi. La [panoramica dei robot programmabili per bambini](/it/miglior-robot-programmabile-per-bambini/) mette tutte le età una accanto all'altra, e [Scratch a scuola e a casa](/it/scratch-scuola-casa-inizio/) aiuta se la classe usa già Scratch.
 
 ## FAQ
 

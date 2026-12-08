@@ -61,6 +61,14 @@ import { COOKIE_CONSENT_STORAGE_KEY } from '../lib/cookieConsent';
 			} catch (e) {}
 			if (window.__ga4ScriptLoaded && typeof window.gtag === 'function') {
 				window.gtag('consent', 'update', { analytics_storage: 'granted' });
+				if (!window.__ga4PageViewAfterConsent) {
+					window.__ga4PageViewAfterConsent = true;
+					window.gtag('event', 'page_view', {
+						page_location: location.href,
+						page_title: document.title,
+						page_referrer: document.referrer,
+					});
+				}
 				return;
 			}
 			inject();
