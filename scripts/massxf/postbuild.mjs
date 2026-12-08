@@ -82,3 +82,6 @@ for (const f of fs.readdirSync(path.join(assets, "hero2"))) {
 	fs.copyFileSync(path.join(assets, "hero2", f), path.join(distHero2, f));
 }
 run(py, "home_hero2_postbuild.py", [dist], massxfDir);
+// Recherche du site (overlay du header + /recherche/) : correctif d'affichage dans dist/pagefind/pagefind-ui.js + rx-search-images.json.
+// À lancer en tout dernier : lit le HTML final (après massxf) pour les images mises en avant. N'écrit aucun HTML.
+run(py, "search_postbuild.py", [dist], massxfDir);

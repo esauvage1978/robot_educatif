@@ -277,6 +277,24 @@ run("GA4 page_view apres consent (home)", () => {
 	return "ok";
 });
 
+const PAGEFIND_UI_JS_SHA256 =
+	"db4cfae237d80f52c7442f0a12f2c6d5aa9556f1368950078e66b63fe2eb0c23";
+
+run("recherche: correctif pagefind-ui.js + images", () => {
+	const uiPath = path.join(dist, "pagefind", "pagefind-ui.js");
+	const uiJs = fs.readFileSync(uiPath, "utf-8");
+	const uiSha = crypto.createHash("sha256").update(fs.readFileSync(uiPath)).digest("hex");
+	if (uiSha !== PAGEFIND_UI_JS_SHA256) throw new Error(`pagefind-ui.js sha ${uiSha}`);
+	if (uiJs.split("/*rx-search-v1*/").length !== 2) throw new Error("correctif rx-search absent ou en double");
+	if (!uiJs.includes("window.PagefindUI=")) throw new Error("pagefind-ui.js inattendu");
+	const map = JSON.parse(fs.readFileSync(path.join(dist, "pagefind", "rx-search-images.json"), "utf-8"));
+	const keys = Object.keys(map);
+	if (keys.length < 300) throw new Error(`rx-search-images.json trop court (${keys.length})`);
+	const bad = keys.filter((k) => /authors\/emmanuel|blog-placeholder|logo-a\.|favicon|pin-logo|\.svg(\?|$)/i.test(map[k]));
+	if (bad.length) throw new Error(`image auteur/logo dans la carte : ${bad[0]}`);
+	return `${keys.length} pages`;
+});
+
 const out = path.join(root, "rapport-blocking-assertions.json");
 fs.writeFileSync(out, JSON.stringify({ checks }, null, 2));
 for (const c of checks) console.log(c.ok ? "PASS" : "FAIL", c.name, c.detail);
