@@ -96,5 +96,8 @@
   "makeblock mbot bluetooth": "B07XR98YYQ",
   "makeblock mbot2": "B0919F9CKS",
   "elegoo smart robot car kit v4 0": "B07474MMB5",
-  "modulo sensor nivel de agua analogico arduino": "B07474MMB5"
+  "modulo sensor nivel de agua analogico arduino": {
+    "asin": "B07474MMB5",
+    "exactOnly": true
+  }
 }

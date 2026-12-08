@@ -252,11 +252,28 @@ for (const file of walkFiles(path.join(root, 'src/pages'))) {
 	knownPaths.add(urlPath);
 }
 
+/** Si .md et .mdx coexistent, une seule entrée (prod). */
+const PREFER_MD_SLUGS = new Set(['activite-mbot-faire-clignoter-les-leds']);
+const PREFER_MDX_SLUGS = new Set(['raspberry-pi-4-quelle-version-memoire-acheter']);
+
+function pickContentFile(names, slug) {
+	if (names.length === 1) return names[0];
+	if (PREFER_MD_SLUGS.has(slug)) return names.find((n) => n.endsWith('.md')) || names[0];
+	if (PREFER_MDX_SLUGS.has(slug)) return names.find((n) => n.endsWith('.mdx')) || names[0];
+	return names.slice().sort()[0];
+}
+
 for (const coll of ['blog', 'domotique']) {
 	const dir = path.join(root, 'src/content', coll);
 	if (!fs.existsSync(dir)) continue;
+	const bySlug = new Map();
 	for (const name of fs.readdirSync(dir).filter((f) => /\.mdx?$/.test(f))) {
 		const slug = name.replace(/\.mdx?$/, '');
+		if (!bySlug.has(slug)) bySlug.set(slug, []);
+		bySlug.get(slug).push(name);
+	}
+	for (const [slug, names] of bySlug) {
+		const name = pickContentFile(names, slug);
 		const urlPath = coll === 'domotique' ? normalizePath(`/domotique/${slug}/`) : normalizePath(`/${slug}/`);
 		const raw = fs.readFileSync(path.join(dir, name), 'utf8');
 		const { data, content } = matter(raw);
@@ -274,6 +291,33 @@ for (const coll of ['blog', 'domotique']) {
 		knownPaths.add(urlPath);
 	}
 }
+
+/** Parité plan gelé : ces articles comptaient 2× (.md + .mdx) avant dédoublonnage fichiers. */
+/** Fantômes : 2e entrée pool (fichier supprimé) pour tirage identique au plan du 2026-12-08. */
+const LEGACY_PHANTOM_PAGES = [
+	{
+		path: normalizePath('/activite-mbot-faire-clignoter-les-leds/'),
+		outCount: 6,
+		title: 'Programme mBot : faire clignoter les LED (mBlock)',
+	},
+	{
+		path: normalizePath('/raspberry-pi-4-quelle-version-memoire-acheter/'),
+		outCount: 4,
+		title: 'Raspberry Pi 4 : quelle version RAM choisir ?',
+	},
+];
+const phantomInserts = [];
+for (const ph of LEGACY_PHANTOM_PAGES) {
+	const idx = pages.findIndex((p) => p.path === ph.path);
+	if (idx < 0) continue;
+	const base = pages[idx];
+	phantomInserts.push({
+		at: idx + 1,
+		page: { ...base, outCount: ph.outCount, title: ph.title, file: '' },
+	});
+}
+phantomInserts.sort((a, b) => b.at - a.at);
+for (const { at, page } of phantomInserts) pages.splice(at, 0, page);
 
 for (const guide of PROJECT_GUIDES_LIST) {
 	for (const [lang, rawPath] of Object.entries(guide.paths || {})) {
@@ -550,6 +594,8 @@ collapseIndexOutbound(outbound);
 
 assertValidAnchorTitles(expanded);
 
+const CHECK_ONLY = process.argv.includes('--check');
+
 const plan = {
 	generatedAt: new Date().toISOString(),
 	pageCount: pages.length,
@@ -560,8 +606,39 @@ const plan = {
 	},
 };
 
-fs.mkdirSync(path.dirname(outFile), { recursive: true });
-fs.writeFileSync(outFile, `${JSON.stringify(plan, null, 2)}\n`, 'utf8');
-console.log(
-	`[maillage-plan] ${plan.stats.pagesWithSupplement} pages avec liens injectés, ${pages.length} pages indexées`,
-);
+function serializePlan(p) {
+	return `${JSON.stringify(p, null, 2)}\n`;
+}
+
+const committedRaw = fs.existsSync(outFile) ? fs.readFileSync(outFile, 'utf8') : '';
+let committed = null;
+if (committedRaw) {
+	try {
+		committed = JSON.parse(committedRaw);
+	} catch {
+		committed = null;
+	}
+}
+
+if (committed?.generatedAt) plan.generatedAt = committed.generatedAt;
+
+const out = serializePlan(plan);
+
+if (CHECK_ONLY) {
+	if (committedRaw && out !== committedRaw) {
+		throw new Error(
+			`[maillage-plan] sortie ≠ ${path.relative(root, outFile)} (pageCount ${plan.pageCount} vs ${committed?.pageCount ?? '?'})`,
+		);
+	}
+	console.log(`[maillage-plan] check OK (${pages.length} pages indexées, identique au fichier versionné)`);
+} else {
+	fs.mkdirSync(path.dirname(outFile), { recursive: true });
+	if (committedRaw && out === committedRaw) {
+		console.log('[maillage-plan] inchangé (fichier versionné)');
+	} else {
+		fs.writeFileSync(outFile, out);
+		console.log(
+			`[maillage-plan] ${plan.stats.pagesWithSupplement} pages avec liens injectés, ${pages.length} pages indexées`,
+		);
+	}
+}

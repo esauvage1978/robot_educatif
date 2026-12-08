@@ -8,6 +8,8 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 export function normSearchQuery(s) {
 	return decodeURIComponent(String(s))
 		.replace(/\+/g, ' ')
+		.normalize('NFD')
+		.replace(/\p{M}+/gu, '')
 		.toLowerCase()
 		.replace(/[^a-z0-9\s]/g, ' ')
 		.replace(/\s+/g, ' ')
@@ -18,13 +20,17 @@ function loadJson(rel) {
 	return JSON.parse(fs.readFileSync(path.join(ROOT, rel), 'utf8'));
 }
 
-/** @returns {Map<string,string>} normalized query → ASIN */
-export function buildSearchAsinIndex() {
+/** @returns {{ index: Map<string,string>, exactOnly: Set<string> }} */
+export function buildSearchAsinIndexWithMeta() {
 	const q2a = new Map();
-	const add = (q, a) => {
+	const exactOnly = new Set();
+	const add = (q, a, exact = false) => {
 		if (!q || !a) return;
 		const n = normSearchQuery(q);
-		if (n) q2a.set(n, String(a).toUpperCase());
+		if (n) {
+			q2a.set(n, String(a).toUpperCase());
+			if (exact) exactOnly.add(n);
+		}
 	};
 
 	for (const [asin, q] of Object.entries(ASIN_SEARCH)) add(q, asin);
@@ -42,7 +48,10 @@ export function buildSearchAsinIndex() {
 
 	const extraPath = path.join(ROOT, 'src/data/amazon-search-asin.json');
 	if (fs.existsSync(extraPath)) {
-		for (const [q, a] of Object.entries(loadJson('src/data/amazon-search-asin.json'))) add(q, a);
+		for (const [q, val] of Object.entries(loadJson('src/data/amazon-search-asin.json'))) {
+			if (val && typeof val === 'object' && val.asin) add(q, val.asin, Boolean(val.exactOnly));
+			else add(q, val);
+		}
 	}
 
 	const dataDir = path.join(ROOT, 'src/data');
@@ -54,11 +63,20 @@ export function buildSearchAsinIndex() {
 		}
 	}
 
-	return q2a;
+	return { index: q2a, exactOnly };
+}
+
+let cachedMeta;
+
+/** @returns {Map<string,string>} */
+export function buildSearchAsinIndex() {
+	if (!cachedMeta) cachedMeta = buildSearchAsinIndexWithMeta();
+	return cachedMeta.index;
 }
 
 /** @param {Map<string,string>} index */
-export function resolveSearchQuery(k, index) {
+export function resolveSearchQuery(k, index = buildSearchAsinIndex(), exactOnly = cachedMeta?.exactOnly) {
+	const ex = exactOnly ?? new Set();
 	const nk = normSearchQuery(k);
 	if (index.get(nk)) return index.get(nk);
 	const words = nk.split(' ').filter((w) => w.length > 2);
@@ -66,6 +84,7 @@ export function resolveSearchQuery(k, index) {
 	let best = null;
 	let bestScore = 0;
 	for (const [q, asin] of index) {
+		if (ex.has(q)) continue;
 		const hits = words.filter((w) => q.includes(w)).length;
 		const need = Math.min(3, Math.max(2, Math.ceil(words.length * 0.55)));
 		if (hits >= need && hits > bestScore) {

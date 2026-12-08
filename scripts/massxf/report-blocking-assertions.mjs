@@ -179,6 +179,45 @@ run("content: pas de slug en .md et .mdx", () => {
 	return "0";
 });
 
+run("dist: projets fuite eau IT/DE sans go erroné (ES inchangé)", () => {
+	const checks = [
+		[
+			"it/domotica/progetti/sensore-perdita-acqua/index.html",
+			"az-it-040f0257e0",
+			false,
+		],
+		[
+			"de/smart-home/projekte/wasserleckagesensor/index.html",
+			"az-de-0c9497fd55",
+			false,
+		],
+		[
+			"es/domotica/proyectos/detector-fuga-agua/index.html",
+			"az-es-057f2cb2c6",
+			true,
+		],
+	];
+	for (const [rel, slug, want] of checks) {
+		const p = path.join(dist, rel);
+		if (!fs.existsSync(p)) throw new Error(`absent ${rel}`);
+		const h = fs.readFileSync(p, "utf-8");
+		const has = h.includes(`/go/${slug}/`);
+		if (want && !has) throw new Error(`${slug} manquant sur ${rel}`);
+		if (!want && has) throw new Error(`${slug} encore sur ${rel}`);
+	}
+	return "3 pages OK";
+});
+
+run("maillage-plan: prebuild identique au fichier versionné", () => {
+	const r = spawnSync(
+		process.execPath,
+		["scripts/generate-maillage-plan.mjs", "--check"],
+		{ cwd: root, encoding: "utf-8" },
+	);
+	if (r.status !== 0) throw new Error((r.stderr || r.stdout).slice(0, 400));
+	return "check OK";
+});
+
 run("dist: aucun tag Amazon manuso06-21", () => {
 	const hits = [];
 	function walk(dir) {
