@@ -41,19 +41,7 @@ const assets = path.join(massxfDir, "assets");
 const distRxm = path.join(dist, "rxm");
 fs.mkdirSync(distRxm, { recursive: true });
 for (const f of ["rxm-v1.css", "rxm-v1.js", "rxm-sprite-v1.svg", "rxm-hd-v1.css", "rxm-fx-v1.css"]) {
-	const srcPath = fs.existsSync(path.join(assets, f))
-		? path.join(assets, f)
-		: path.join(root, "public", "rxm", f);
-	if (!fs.existsSync(srcPath)) continue;
-	fs.copyFileSync(srcPath, path.join(distRxm, f));
-}
-const hero2Pub = path.join(root, "public", "rxm", "hero2");
-const hero2Dist = path.join(distRxm, "hero2");
-if (fs.existsSync(hero2Pub)) {
-	fs.mkdirSync(hero2Dist, { recursive: true });
-	for (const name of fs.readdirSync(hero2Pub)) {
-		fs.copyFileSync(path.join(hero2Pub, name), path.join(hero2Dist, name));
-	}
+	fs.copyFileSync(path.join(assets, f), path.join(distRxm, f));
 }
 
 const jobs =
@@ -71,7 +59,26 @@ run(py, "massxf.py", [
 	path.join(root, "massxf-rapport.json"),
 ]);
 
-run(py, "hero2_fix_postbuild.py", [dist], massxfDir);
 run(py, "run_page_overrides.py", [dist], massxfDir);
 run(py, "header_cultura_postbuild.py", [dist], massxfDir);
-run(py, "hero2_home_postbuild.py", [dist], massxfDir);
+// PR 148 — correctifs catalogue (Cultura retiré, accordéons doublons, conclusion rxm-concl, comparatifs B1)
+// À lancer APRÈS run_page_overrides (le hook 12 ans attend la conclusion brute) et après header_cultura.
+const hero2Zip =
+	process.env.HERO2_ZIP ||
+	"/cursor/stores/bc-855c6b3e-d70e-5538-914b-633d4dab239b/hero2-zip-scripts/hero2-fix-20261208.zip";
+const hero2ZipRef = path.join(root, ".hero2-zip-ref");
+if (!fs.existsSync(path.join(hero2ZipRef, "index.html")) && fs.existsSync(hero2Zip)) {
+	fs.mkdirSync(hero2ZipRef, { recursive: true });
+	spawnSync("unzip", ["-q", "-o", hero2Zip, "-d", hero2ZipRef], { stdio: "inherit" });
+}
+if (fs.existsSync(hero2ZipRef)) {
+	process.env.HERO2_ZIP_REF = hero2ZipRef;
+}
+run(py, "catalog_fix_postbuild.py", [dist, "--report", path.join(root, "rapport-catalog-fix.json")], massxfDir);
+// Hero « Version 2 · nouvelle référence » sur l'accueil FR + visuels /rxm/hero2/
+const distHero2 = path.join(distRxm, "hero2");
+fs.mkdirSync(distHero2, { recursive: true });
+for (const f of fs.readdirSync(path.join(assets, "hero2"))) {
+	fs.copyFileSync(path.join(assets, "hero2", f), path.join(distHero2, f));
+}
+run(py, "home_hero2_postbuild.py", [dist], massxfDir);
