@@ -26,6 +26,14 @@ for (const s of Object.values(cfg.sites)) for (const t of Object.values(s.tags))
 const URL_RE = /((?:https?:)?(?:\\?\/){2}(?:www\.)?(amazon\.(?:fr|de|it|es|nl|co\.uk|com|ca))(?![.\w-])[^"'\s<>]*?)([?&](?:amp;)?tag=)([A-Za-z0-9_.-]+)/gi;
 const stats = { files: 0, changed: 0, replaced: 0, already: 0, unknown: 0 };
 const unknownTags = {};
+const LEGACY_FR_TAG = OLD.fr; // manuso06-21 — citations en clair + partnerTag dans bundles _astro
+
+function stripLegacyFrTagId(text) {
+  const want = NEW.fr;
+  if (!want || !LEGACY_FR_TAG || LEGACY_FR_TAG === want) return text;
+  return text.includes(LEGACY_FR_TAG) ? text.replaceAll(LEGACY_FR_TAG, want) : text;
+}
+
 function fix(text) {
   return text.replace(URL_RE, (m, pre, host, sep, tag) => {
     const pays = HOST2PAYS[host.toLowerCase()];
@@ -40,8 +48,8 @@ function fix(text) {
 function walk(dir, out) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     const p = path.join(dir, e.name);
-    if (e.isDirectory()) { if (['_astro', 'pagefind', 'images'].includes(e.name)) continue; walk(p, out); }
-    else if (/\.(html|php|json|xml|txt)$/i.test(e.name)) out.push(p);
+    if (e.isDirectory()) { if (['pagefind', 'images'].includes(e.name)) continue; walk(p, out); }
+    else if (/\.(html|php|json|xml|txt|js|mjs|css)$/i.test(e.name)) out.push(p);
   }
   return out;
 }
@@ -49,7 +57,8 @@ for (const f of walk(path.resolve(dist), [])) {
   const t = fs.readFileSync(f, 'utf8');
   if (!/amazon\./i.test(t)) continue;
   stats.files++;
-  const o = fix(t);
+  let o = fix(t);
+  o = stripLegacyFrTagId(o);
   if (o !== t) { stats.changed++; if (!CHECK) fs.writeFileSync(f, o); }
 }
 // champ 'tag' => '...' des go-table.php / "tag": "..." des go-table.json : aligné sur l'URL de la même entrée

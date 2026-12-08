@@ -3,9 +3,13 @@
  * Vérifs bloquantes post-build (résumé pass/fail).
  */
 import { spawnSync } from "node:child_process";
+import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+
+const RXM_V1_JS_SHA256 =
+	"d62db2b8a08c30b403a81d201a27532d19365c4de16796c0706ace510968a2b6";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 const dist = path.join(root, "dist");
@@ -111,6 +115,159 @@ run("check-rxm-dist", () => {
 	});
 	if (r.status !== 0) throw new Error(r.stdout);
 	return r.stdout.trim();
+});
+
+run("dist/rxm/rxm-v1.js sha256 (lightbox épinglé)", () => {
+	const p = path.join(dist, "rxm", "rxm-v1.js");
+	if (!fs.existsSync(p)) throw new Error("fichier absent");
+	const sha = crypto.createHash("sha256").update(fs.readFileSync(p)).digest("hex");
+	if (sha !== RXM_V1_JS_SHA256) throw new Error(`got ${sha}`);
+	return `${fs.statSync(p).size} bytes`;
+});
+
+run("dist: pages rxm chargent /rxm/rxm-v1.js", () => {
+	const missing = [];
+	const noScriptOk = new Set([
+		"/robot-enfant-4-ans/",
+		"/domotique/test-homey-pro-deballage-installation/",
+		"/quel-robot-acheter-enfant-5-ans-guide-achat/",
+	]);
+	function walk(dir) {
+		for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+			const p = path.join(dir, ent.name);
+			if (ent.isDirectory()) {
+				if (ent.name === "rxm" || ent.name === "_astro" || ent.name === "pagefind") continue;
+				walk(p);
+			} else if (ent.name === "index.html") {
+				const rel = path.relative(dist, dir).replace(/\\/g, "/");
+				const url = rel ? `/${rel}/` : "/";
+				const h = fs.readFileSync(p, "utf-8");
+				if (noScriptOk.has(url)) continue;
+				if (h.includes('<meta http-equiv="refresh"')) continue;
+				if (!h.includes('name="rxm"')) continue;
+				if (!h.includes('src="/rxm/rxm-v1.js"'))
+					missing.push(url);
+			}
+		}
+	}
+	walk(dist);
+	if (missing.length) throw new Error(missing.slice(0, 12).join(", "));
+	return `rxm pages=${missing.length === 0 ? "ok" : 0} script tag`;
+});
+
+run("content: pas de slug en .md et .mdx", () => {
+	const contentRoot = path.join(root, "src", "content");
+	const slugs = new Map();
+	function walk(dir) {
+		for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+			const p = path.join(dir, ent.name);
+			if (ent.isDirectory()) walk(p);
+			else if (/\.(md|mdx)$/i.test(ent.name)) {
+				const base = ent.name.replace(/\.(md|mdx)$/i, "");
+				const rel = path.relative(contentRoot, p).replace(/\\/g, "/");
+				const dirRel = path.dirname(rel);
+				const key = `${dirRel}/${base}`;
+				const ext = path.extname(ent.name).toLowerCase();
+				if (!slugs.has(key)) slugs.set(key, new Set());
+				slugs.get(key).add(ext);
+			}
+		}
+	}
+	walk(contentRoot);
+	const dups = [...slugs.entries()].filter(([, exts]) => exts.has(".md") && exts.has(".mdx"));
+	if (dups.length) throw new Error(dups.map(([k]) => k).join(", "));
+	return "0";
+});
+
+run("resolveSearchQuery: snapshot 43b247b (hors DE/IT water)", () => {
+	const r = spawnSync(process.execPath, ["scripts/massxf/verify-amazon-search-resolve-snapshot.mjs"], {
+		cwd: root,
+		encoding: "utf-8",
+	});
+	if (r.status !== 0) throw new Error((r.stderr || r.stdout).trim().slice(0, 500));
+	return (r.stdout || "").trim();
+});
+
+run("dist: projets fuite eau IT/DE sans go erroné (ES inchangé)", () => {
+	const checks = [
+		[
+			"it/domotica/progetti/sensore-perdita-acqua/index.html",
+			"az-it-040f0257e0",
+			false,
+		],
+		[
+			"de/smart-home/projekte/wasserleckagesensor/index.html",
+			"az-de-0c9497fd55",
+			false,
+		],
+		[
+			"es/domotica/proyectos/detector-fuga-agua/index.html",
+			"az-es-057f2cb2c6",
+			true,
+		],
+	];
+	for (const [rel, slug, want] of checks) {
+		const p = path.join(dist, rel);
+		if (!fs.existsSync(p)) throw new Error(`absent ${rel}`);
+		const h = fs.readFileSync(p, "utf-8");
+		const has = h.includes(`/go/${slug}/`);
+		if (want && !has) throw new Error(`${slug} manquant sur ${rel}`);
+		if (!want && has) throw new Error(`${slug} encore sur ${rel}`);
+	}
+	return "3 pages OK";
+});
+
+run("maillage-plan: prebuild identique au fichier versionné", () => {
+	const r = spawnSync(
+		process.execPath,
+		["scripts/generate-maillage-plan.mjs", "--check"],
+		{ cwd: root, encoding: "utf-8" },
+	);
+	if (r.status !== 0) throw new Error((r.stderr || r.stdout).slice(0, 400));
+	return "check OK";
+});
+
+run("dist: aucun tag Amazon manuso06-21", () => {
+	const hits = [];
+	function walk(dir) {
+		for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+			const p = path.join(dir, ent.name);
+			if (ent.isDirectory()) {
+				if (ent.name === "pagefind") continue;
+				walk(p);
+			} else if (/\.(html|php|json|xml|txt|js|mjs|css)$/i.test(ent.name)) {
+				const t = fs.readFileSync(p, "utf-8");
+				if (t.includes("manuso06-21")) hits.push(path.relative(dist, p));
+			}
+		}
+	}
+	walk(dist);
+	if (hits.length) throw new Error(`${hits.length} fichiers: ${hits.slice(0, 8).join(", ")}`);
+	return "0";
+});
+
+run("dist: 0 doublon gt-answer__title dans #cat-answer", () => {
+	const bad = [];
+	const secRe = /<section id="cat-answer">([\s\S]*?)<\/section>/;
+	function walk(dir) {
+		for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+			const p = path.join(dir, ent.name);
+			if (ent.isDirectory()) {
+				if (ent.name === "rxm" || ent.name === "_astro" || ent.name === "pagefind") continue;
+				walk(p);
+			} else if (ent.name === "index.html") {
+				const h = fs.readFileSync(p, "utf-8");
+				const m = h.match(secRe);
+				if (!m) continue;
+				const inner = m[1];
+				if (inner.includes("gt-answer__title") && inner.includes('class="st '))
+					bad.push(path.relative(dist, p));
+			}
+		}
+	}
+	walk(dist);
+	if (bad.length) throw new Error(`${bad.length}: ${bad.slice(0, 10).join("; ")}`);
+	return "0";
 });
 
 run("GA4 page_view apres consent (home)", () => {

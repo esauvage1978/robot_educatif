@@ -31,14 +31,20 @@ const LATEST_FILES = [
 ];
 
 let cachedIndex;
+let cachedExactOnly;
 
-export function buildSearchAsinIndex() {
-	if (cachedIndex) return cachedIndex;
+/** @returns {{ index: Map<string,string>, exactOnly: Set<string> }} */
+export function buildSearchAsinIndexWithMeta() {
+	if (cachedIndex) return { index: cachedIndex, exactOnly: cachedExactOnly };
 	const q2a = new Map();
-	const add = (q, a) => {
+	const exactOnly = new Set();
+	const add = (q, a, exact = false) => {
 		if (!q || !a) return;
 		const n = normSearchQuery(q);
-		if (n) q2a.set(n, String(a).toUpperCase());
+		if (n) {
+			q2a.set(n, String(a).toUpperCase());
+			if (exact) exactOnly.add(n);
+		}
 	};
 
 	for (const [asin, q] of Object.entries(ASIN_SEARCH)) add(q, asin);
@@ -49,24 +55,34 @@ export function buildSearchAsinIndex() {
 		add(p.name, p.asin);
 		if (p.amazonSearchQuery) add(p.amazonSearchQuery, p.asin);
 	}
-	for (const [q, a] of Object.entries(amazonSearchAsin)) add(q, a);
+	for (const [q, val] of Object.entries(amazonSearchAsin)) {
+		if (val && typeof val === 'object' && val.asin) add(q, val.asin, Boolean(val.exactOnly));
+		else add(q, val);
+	}
 	for (const meta of LATEST_FILES) {
 		for (const [asin, item] of Object.entries(meta.items || {})) {
 			add(item.titre, asin);
 		}
 	}
 	cachedIndex = q2a;
-	return q2a;
+	cachedExactOnly = exactOnly;
+	return { index: q2a, exactOnly };
 }
 
-export function resolveSearchQuery(k, index = buildSearchAsinIndex()) {
+export function buildSearchAsinIndex() {
+	return buildSearchAsinIndexWithMeta().index;
+}
+
+export function resolveSearchQuery(k, index = buildSearchAsinIndex(), exactOnly = cachedExactOnly) {
 	const nk = normSearchQuery(k);
 	if (index.get(nk)) return index.get(nk);
 	const words = nk.split(' ').filter((w) => w.length > 2);
 	if (!words.length) return null;
 	let best = null;
 	let bestScore = 0;
+	const exact = exactOnly ?? cachedExactOnly ?? new Set();
 	for (const [q, asin] of index) {
+		if (exact.has(q)) continue;
 		const hits = words.filter((w) => q.includes(w)).length;
 		const need = Math.min(3, Math.max(2, Math.ceil(words.length * 0.55)));
 		if (hits >= need && hits > bestScore) {

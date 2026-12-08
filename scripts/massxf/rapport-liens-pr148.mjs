@@ -13,7 +13,7 @@ const SLUGS = [
 	{ slug: "az-fr-306a2a4e4e", label: "mBot2 FR (mblock)", expect: /B0919F9CKS/ },
 	{ slug: "az-us-5000ef32fc", label: "LEGO SPIKE Essential US", expect: /B09LMS9YXX/ },
 	{ slug: "az-fr-c7ef6092fb", label: "ESP32-C6 FR", expect: /B0F18J6G4C/ },
-	{ slug: "az-gb-9c43754e8c", label: "ELEGOO UK", expect: /B07474MMB5/ },
+	{ slug: "az-gb-9c43754e8c", label: "ELEGOO UK V4", expect: /B078Y9RYM2/ },
 	{ slug: "az-de-a088cd7919", label: "ESP32-C6 DE (Amazon.de)", expect: /^https:\/\/www\.amazon\.de\// },
 	{ slug: "az-es-1bf9950098", label: "ESP32-C6 ES (Amazon.es)", expect: /^https:\/\/www\.amazon\.es\// },
 	{ slug: "az-es-580f2f2514", label: "Roborock Q7 M5 ES (Amazon.es)", expect: /^https:\/\/www\.amazon\.es\// },

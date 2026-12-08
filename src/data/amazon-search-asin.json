@@ -95,5 +95,9 @@
   "arduino uno r4 wifi": "B0C77D437L",
   "makeblock mbot bluetooth": "B07XR98YYQ",
   "makeblock mbot2": "B0919F9CKS",
-  "elegoo smart robot car kit v4 0": "B07474MMB5"
+  "elegoo smart robot car kit v4 0": "B07474MMB5",
+  "m dulo sensor nivel de agua anal gico arduino": {
+    "asin": "B07474MMB5",
+    "exactOnly": true
+  }
 }

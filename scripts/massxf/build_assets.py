@@ -2,9 +2,10 @@
 """Construit les 3 fichiers communs injectés par massxf.py (CSS, JS, sprite).
 Sources : CSS validé des pages full6 (4 ans) et homey7 (Homey), règles .catalog-pilot du bundle
 du gabarit refonte, + massxf.css (ajustements génériques)."""
+import hashlib
+import os
 import re
 import sys
-import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(HERE))
@@ -64,7 +65,24 @@ svg = (
 )
 open(OUT + "/rxm-sprite-v1.svg", "w", encoding="utf-8").write(svg)
 
-stfit = re.search(r'<script id="hotfix-stfit">(.*?)</script>', f6, re.S).group(1)
-js = open(os.path.join(HERE, "massxf.js"), encoding="utf-8").read()
-open(OUT + "/rxm-v1.js", "w", encoding="utf-8").write(stfit + "\n" + js)
-print("css", len(css), "sprite", len(svg), "js", len(stfit) + len(js), "rules bundle", len(keep))
+PINNED_RXM_JS_SHA256 = "d62db2b8a08c30b403a81d201a27532d19365c4de16796c0706ace510968a2b6"
+pinned_js = os.path.join(OUT, "rxm-v1.js")
+js_len = 0
+if os.path.isfile(pinned_js):
+    js_len = len(open(pinned_js, "rb").read())
+    pinned_sha = hashlib.sha256(open(pinned_js, "rb").read()).hexdigest()
+    if pinned_sha == PINNED_RXM_JS_SHA256:
+        print("css", len(css), "sprite", len(svg), "js pinned", js_len, "rules bundle", len(keep))
+    else:
+        print("warn: rxm-v1.js present but sha256 != pinned lightbox build", file=sys.stderr)
+        stfit = re.search(r'<script id="hotfix-stfit">(.*?)</script>', f6, re.S).group(1)
+        js = open(os.path.join(HERE, "massxf.js"), encoding="utf-8").read()
+        js_len = len(stfit) + len(js) + 1
+        open(pinned_js, "w", encoding="utf-8").write(stfit + "\n" + js)
+        print("css", len(css), "sprite", len(svg), "js regen", js_len, "rules bundle", len(keep))
+else:
+    stfit = re.search(r'<script id="hotfix-stfit">(.*?)</script>', f6, re.S).group(1)
+    js = open(os.path.join(HERE, "massxf.js"), encoding="utf-8").read()
+    js_len = len(stfit) + len(js) + 1
+    open(pinned_js, "w", encoding="utf-8").write(stfit + "\n" + js)
+    print("css", len(css), "sprite", len(svg), "js regen", js_len, "rules bundle", len(keep))
