@@ -40,7 +40,7 @@ run(py, "build_assets.py", [], massxfDir);
 const assets = path.join(massxfDir, "assets");
 const distRxm = path.join(dist, "rxm");
 fs.mkdirSync(distRxm, { recursive: true });
-for (const f of ["rxm-v1.css", "rxm-v1.js", "rxm-sprite-v1.svg", "rxm-hd-v1.css", "rxm-fx-v1.css"]) {
+for (const f of ["rxm-v1.css", "rxm-v1.js", "rxm-sprite-v1.svg", "rxm-hd-v1.css", "rxm-fx-v1.css", "rxm-zoom-v1.css", "rxm-zoom-v1.js"]) {
 	fs.copyFileSync(path.join(assets, f), path.join(distRxm, f));
 }
 
@@ -82,6 +82,8 @@ for (const f of fs.readdirSync(path.join(assets, "hero2"))) {
 	fs.copyFileSync(path.join(assets, "hero2", f), path.join(distHero2, f));
 }
 run(py, "home_hero2_postbuild.py", [dist], massxfDir);
+// RELightbox : pages sans rxm-v1.js (gabarit natif, ex. 5 ans) -> chargeur en ligne si photos éligibles (aucune aujourd'hui). Avant search_postbuild (qui reste en dernier).
+run(py, "zoom_postbuild.py", [dist], massxfDir);
 // Recherche du site (overlay du header + /recherche/) : correctif d'affichage dans dist/pagefind/pagefind-ui.js + rx-search-images.json.
 // À lancer en tout dernier : lit le HTML final (après massxf) pour les images mises en avant. N'écrit aucun HTML.
 run(py, "search_postbuild.py", [dist], massxfDir);

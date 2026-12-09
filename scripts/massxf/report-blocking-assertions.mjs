@@ -9,7 +9,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const RXM_V1_JS_SHA256 =
-	"d62db2b8a08c30b403a81d201a27532d19365c4de16796c0706ace510968a2b6";
+	"9a65e0c949e7767703438365b0c10eda1fd507277122e90dc16afcb4c5a34d56";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 const dist = path.join(root, "dist");
@@ -117,7 +117,7 @@ run("check-rxm-dist", () => {
 	return r.stdout.trim();
 });
 
-run("dist/rxm/rxm-v1.js sha256 (lightbox épinglé)", () => {
+run("dist/rxm/rxm-v1.js sha256 (RELightbox V2 : loupe + chargeur, épinglé)", () => {
 	const p = path.join(dist, "rxm", "rxm-v1.js");
 	if (!fs.existsSync(p)) throw new Error("fichier absent");
 	const sha = crypto.createHash("sha256").update(fs.readFileSync(p)).digest("hex");
@@ -268,6 +268,24 @@ run("dist: 0 doublon gt-answer__title dans #cat-answer", () => {
 	walk(dist);
 	if (bad.length) throw new Error(`${bad.length}: ${bad.slice(0, 10).join("; ")}`);
 	return "0";
+});
+
+run("zoom: rxm-zoom-v1.css/js sha256 (RELightbox V2 épinglés)", () => {
+	const pins = {
+		"rxm-zoom-v1.css": "0f0aa189b63d897ae3afc0bc110240eecc7f3dee95783e76708dc15cf62ce550",
+		"rxm-zoom-v1.js": "01823be8e870326e9d5463270bb4a2d319dbd0047abc8e7c51e69fbba12f0d2f",
+	};
+	const out = [];
+	for (const [f, want] of Object.entries(pins)) {
+		const p = path.join(dist, "rxm", f);
+		if (!fs.existsSync(p)) throw new Error(f + " absent de dist/rxm");
+		const sha = crypto.createHash("sha256").update(fs.readFileSync(p)).digest("hex");
+		if (sha !== want) throw new Error(`${f} got ${sha}`);
+		out.push(`${f} ${fs.statSync(p).size}`);
+	}
+	const js = fs.readFileSync(path.join(dist, "rxm", "rxm-v1.js"), "utf-8");
+	if (!js.includes("/rxm/rxm-zoom-v1.css") || !js.includes("/rxm/rxm-zoom-v1.js")) throw new Error("chargeur absent de rxm-v1.js");
+	return out.join(", ");
 });
 
 run("GA4 page_view apres consent (home)", () => {
