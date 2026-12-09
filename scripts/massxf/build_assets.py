@@ -5,6 +5,7 @@ du gabarit refonte, + massxf.css (ajustements génériques)."""
 import hashlib
 import os
 import re
+import shutil
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -65,7 +66,12 @@ svg = (
 )
 open(OUT + "/rxm-sprite-v1.svg", "w", encoding="utf-8").write(svg)
 
-PINNED_RXM_JS_SHA256 = "d62db2b8a08c30b403a81d201a27532d19365c4de16796c0706ace510968a2b6"
+# RELightbox (composant catalogue C6/B11) : sources suivies dans scripts/massxf/zoom/ (assets/ est ignoré par git).
+zoom_loader = open(os.path.join(HERE, "zoom", "zoom-loader.js"), encoding="utf-8").read()
+for _f in ("rxm-zoom-v1.css", "rxm-zoom-v1.js"):
+    shutil.copyfile(os.path.join(HERE, "zoom", _f), os.path.join(OUT, _f))
+
+PINNED_RXM_JS_SHA256 = "9a65e0c949e7767703438365b0c10eda1fd507277122e90dc16afcb4c5a34d56"  # rxm-v1.js = stfit + massxf.js + zoom/zoom-loader.js (RELightbox V2)
 pinned_js = os.path.join(OUT, "rxm-v1.js")
 js_len = 0
 if os.path.isfile(pinned_js):
@@ -77,12 +83,12 @@ if os.path.isfile(pinned_js):
         print("warn: rxm-v1.js present but sha256 != pinned lightbox build", file=sys.stderr)
         stfit = re.search(r'<script id="hotfix-stfit">(.*?)</script>', f6, re.S).group(1)
         js = open(os.path.join(HERE, "massxf.js"), encoding="utf-8").read()
-        js_len = len(stfit) + len(js) + 1
-        open(pinned_js, "w", encoding="utf-8").write(stfit + "\n" + js)
+        js_len = len(stfit) + len(js) + 1 + len(zoom_loader)
+        open(pinned_js, "w", encoding="utf-8", newline="\n").write(stfit + "\n" + js + zoom_loader)
         print("css", len(css), "sprite", len(svg), "js regen", js_len, "rules bundle", len(keep))
 else:
     stfit = re.search(r'<script id="hotfix-stfit">(.*?)</script>', f6, re.S).group(1)
     js = open(os.path.join(HERE, "massxf.js"), encoding="utf-8").read()
-    js_len = len(stfit) + len(js) + 1
-    open(pinned_js, "w", encoding="utf-8").write(stfit + "\n" + js)
+    js_len = len(stfit) + len(js) + 1 + len(zoom_loader)
+    open(pinned_js, "w", encoding="utf-8", newline="\n").write(stfit + "\n" + js + zoom_loader)
     print("css", len(css), "sprite", len(svg), "js regen", js_len, "rules bundle", len(keep))

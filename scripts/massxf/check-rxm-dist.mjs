@@ -42,7 +42,7 @@ for (const { url, file } of pages) {
 	if (!h.includes('name="rxm"')) missing.push({ url, why: "pas de meta rxm" });
 }
 
-const rxmOk = ["rxm-v1.css", "rxm-v1.js", "rxm-sprite-v1.svg"].every((f) =>
+const rxmOk = ["rxm-v1.css", "rxm-v1.js", "rxm-sprite-v1.svg", "rxm-zoom-v1.css", "rxm-zoom-v1.js"].every((f) =>
 	fs.existsSync(path.join(dist, "rxm", f)),
 );
 
