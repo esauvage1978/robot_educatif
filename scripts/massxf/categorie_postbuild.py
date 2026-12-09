@@ -166,6 +166,87 @@ def prods(ul):
     return f'<div class="rx rx-cq rx-prods"><div class="cmp">{cards}</div></div>'
 
 
+
+# --- Vignettes dont le titre est incrusté (09/12/2026, proposition validée) -------------------------------------
+# Les vignettes /images/blog-thumbnails/<article>.webp portent le titre de l'article écrit dans l'image : il apparaît deux fois
+# sur la carte C5. On les remplace par une image déjà présente sur le site et sans texte :
+#   1. /images/illustrations/<article>.webp si elle existe (29 articles) ;
+#   2. sinon l'image retenue au cas par cas (COVER_PICK, 14 articles) ;
+#   3. sinon la vignette actuelle est conservée (4 articles, aucune image adaptée).
+# Aucun texte, lien, prix ni date n'est modifié. Idempotent.
+COVER_PICK = {
+    'atelier-stem-imprimante-3d-neuheiten-2026-2027': '/images/editorial/re-classe-1200.webp',
+    'lego-education-computer-science-ai-2026-alternatives-spike-prime': '/images/illustrations/alternatives-lego-spike-comparatif-2026.webp',
+    'marque-elegoo': '/images/products/elegoo-robot-car.webp',
+    'marque-lego': '/images/products/lego-spike-essential.webp',
+    'marque-makeblock': '/images/products/mbot.webp',
+    'marque-matatalab': '/images/products/tale-bot-pro-kit.webp',
+    'marque-raspberry-pi': '/images/products/raspberry-pi-5-8gb.webp',
+    'marque-sonoff': '/images/products/sonoff-zbdongle-e.webp',
+    'marques': '/images/editorial/re-guide-comparer-1200.webp',
+    'mblock-depannage-codes-erreurs-mbot-arduino': '/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp',
+    'mblock-en-ligne-programmer-sans-installer': '/images/illustrations/logiciel-mblock-illustration-1200.webp',
+    'quel-robot-acheter-enfant-7-ans-guide-achat': '/images/editorial/re-age-7-1200.webp',
+    'robot-programmable-scratch-lequel-choisir': '/images/editorial/re-projet-scratch-1200.webp',
+    'robots-educatifs-2026-2027-nouveautes-calendrier-comparatif': '/images/editorial/re-guide-comparer-1200.webp',
+}
+CARD_RE = re.compile(r'(<a class="ac" href="(/[^"]+)">\s*<div class="ac-cover[^"]*">\s*<img\b[^>]*?\bsrc=")([^"]+)(")')
+
+
+PUBLIC = os.path.join(os.path.dirname(os.path.dirname(HERE)), 'public')
+
+
+def _exists(dist, rel):
+    rel = rel.lstrip('/')
+    return os.path.isfile(os.path.join(dist, rel)) or os.path.isfile(os.path.join(PUBLIC, rel))
+
+
+def cover_for(dist, article):
+    ill = '/images/illustrations/%s.webp' % article
+    if _exists(dist, ill):
+        return ill
+    pick = COVER_PICK.get(article)
+    if pick and _exists(dist, pick):
+        return pick
+    return None
+
+
+PROD_COVER_RE = re.compile(r'(<a class="ac" href="/(?:' + '|'.join(re.escape(k) for k in COVER_PICK) + r')/">\s*<div class="ac-cover)("[^>]*>\s*<img\b[^>]*?\bsrc="/images/products/)')
+CONTAIN_CSS = (".rxm .rx-cat .ac-cover.rx-cover-contain{background:#fff}"
+              ".rxm .rx-cat .ac-cover.rx-cover-contain img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;object-fit:contain!important;object-position:center!important;background:#fff}")
+
+
+def swap_covers(path, dist):
+    s = open(path, encoding='utf-8').read()
+    n = 0
+
+    def rep(m):
+        nonlocal n
+        src = m.group(3)
+        if '/images/blog-thumbnails/' not in src:
+            return m.group(0)
+        article = m.group(2).strip('/')
+        new = cover_for(dist, article)
+        if not new:
+            return m.group(0)
+        n += 1
+        return m.group(1) + new + m.group(4)
+
+    out = CARD_RE.sub(rep, s)
+    # photos produit (carrées, 600x600) dans une couverture 1200/630 : object-fit cover rogne le haut et le bas du produit.
+    # Elles passent en object-fit: contain sur fond blanc (style des fiches produit du catalogue).
+    out2 = PROD_COVER_RE.sub(lambda m: m.group(1) + ' rx-cover-contain' + m.group(2), out)
+    if out2 != out:
+        out = out2
+        n = n or 1
+    if 'rx-cover-contain' in out and 'rxm-cover-contain' not in out:
+        out = out.replace('</head>', '<style id="rxm-cover-contain">' + CONTAIN_CSS + '</style></head>', 1)
+    if out != s:
+        open(path, 'w', encoding='utf-8', newline='\n').write(out)
+        os.chmod(path, 0o644)
+    return n
+
+
 def transform(path, dist):
     s = open(path, encoding='utf-8').read()
     if 'id="rxm-lists"' in s:
@@ -218,11 +299,14 @@ def transform(path, dist):
 def main():
     dist = sys.argv[1] if len(sys.argv) > 1 else 'dist'
     res = {}
+    swapped = 0
     for f in sorted(glob.glob(os.path.join(dist, 'categorie', '*', 'index.html'))):
         r = transform(f, dist)
         res[r] = res.get(r, 0) + 1
+        swapped += swap_covers(f, dist)
         if r.startswith('laissee'):
             print('categorie_postbuild:', f, r)
+    res['vignettes_remplacees'] = swapped
     print('categorie_postbuild:', json.dumps(res))
     if any(k.startswith('laissee') for k in res):
         sys.exit(1)
