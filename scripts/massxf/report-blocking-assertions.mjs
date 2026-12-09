@@ -420,6 +420,36 @@ run("dist: aucune phrase interne (déjà présent dans l'article, reprennent la 
 	return "0";
 });
 
+// 09/12/2026 : tableaux Markdown nus (« tableaux bancals ») : enveloppés dans .rx-tscroll, feuille #rxm-tables présente,
+// et la page « langues radio » (Zigbee, Matter, Wi-Fi) doit être corrigée.
+run("tableaux : .rx-tscroll + feuille rxm-tables", () => {
+	let pages = 0;
+	let tables = 0;
+	const bad = [];
+	function walk(dir) {
+		for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+			const p = path.join(dir, ent.name);
+			if (ent.isDirectory()) {
+				if (ent.name === "pagefind" || ent.name === "_astro" || ent.name === "rxm") continue;
+				walk(p);
+			} else if (ent.name.endsWith(".html")) {
+				const h = fs.readFileSync(p, "utf-8");
+				if (!h.includes('class="rx-tscroll')) continue;
+				const open = (h.match(/<div class="rx-tscroll[^"]*" tabindex="0">/g) || []).length;
+				const wrapped = (h.match(/<div class="rx-tscroll[^"]*" tabindex="0"><table/g) || []).length;
+				pages++;
+				tables += open;
+				if (open !== wrapped || !h.includes('<style id="rxm-tables">')) bad.push(path.relative(dist, p));
+			}
+		}
+	}
+	walk(dist);
+	const radio = path.join(dist, "domotique", "debuter-domotique-par-ou-commencer", "index.html");
+	if (!fs.existsSync(radio) || (fs.readFileSync(radio, "utf-8").match(/class="rx-tscroll/g) || []).length < 2) bad.push("domotique/debuter-domotique-par-ou-commencer (langues radio)");
+	if (bad.length) throw new Error(`${bad.length} page(s) : ${bad.slice(0, 8).join(" ; ")}`);
+	return `${tables} tableaux sur ${pages} pages`;
+});
+
 const out = path.join(root, "rapport-blocking-assertions.json");
 fs.writeFileSync(out, JSON.stringify({ checks }, null, 2));
 for (const c of checks) console.log(c.ok ? "PASS" : "FAIL", c.name, c.detail);

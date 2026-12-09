@@ -88,6 +88,8 @@ run(py, "home_hero2_postbuild.py", [dist], massxfDir);
 // Accueil (coups de cœur A12, titres sur fond sombre) + pages /categorie/ au format catalogue : après home_hero2, avant zoom/search.
 run(py, "home_blocks_postbuild.py", [dist], massxfDir);
 run(py, "categorie_postbuild.py", [dist], massxfDir);
+// Tableaux Markdown nus (« tableaux bancals ») : pleine largeur, mots entiers, défilement horizontal. Avant zoom/search.
+run(py, "tables_postbuild.py", [dist], massxfDir);
 // RELightbox : pages sans rxm-v1.js (gabarit natif, ex. 5 ans) -> chargeur en ligne si photos éligibles (aucune aujourd'hui). Avant search_postbuild (qui reste en dernier).
 run(py, "zoom_postbuild.py", [dist], massxfDir);
 // Recherche du site (overlay du header + /recherche/) : correctif d'affichage dans dist/pagefind/pagefind-ui.js + rx-search-images.json.
