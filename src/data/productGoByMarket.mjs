@@ -86,7 +86,7 @@ export const PRODUCT_GO_BY_MARKET = {
     "uk": "/go/az-gb-c1b8f8eba6/",
     "it": "/go/az-it-387223dbae/",
     "ca": "/go/az-ca-1ddce59165/",
-    "us": "/go/az-us-19d260b107/"
+    "us": "/go/az-us-38fbd0ce47/"
   },
   "gmktec-m6-ultra": {
     "fr": "/go/az-fr-3aab64cc3a/",

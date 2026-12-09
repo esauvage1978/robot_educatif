@@ -31,7 +31,7 @@ Auf der Angebotsseite: Batterien dabei oder nicht, Tablet nötig oder nicht, Alt
 
 **Botley 2.0**, wenn noch nie programmiert wurde und das Tablet ausbleiben soll. Pfeile eingeben, Start, zusehen. Aktuelle Sets ergänzen Hindernis und Linienfolge. Der Lieferumfang wechselt je nach Packung. Batterien fehlen oft. <a href="/go/az-de-d483e8fc08/" rel="sponsored nofollow noopener">Botley 2.0 bei Amazon.de</a>.
 
-**Codey Rocky** ist startklar. mBlock-Blöcke liegen nah an Scratch, später ist Python möglich, deshalb trägt er auch mit 10 oder 12 noch. Tablet oder Computer, und die erste Kopplung macht ein Erwachsener. [Makeblock](/de/marke-makeblock/) · [mBot oder Codey Rocky](/de/mbot-vs-codey-rocky/) · <a href="/go/az-de-6daeb0d4ac/" rel="sponsored nofollow noopener">Codey Rocky suchen — Amazon.de</a> (Preis am Vortag prüfen).
+**Codey Rocky** ist startklar. mBlock-Blöcke liegen nah an Scratch, später ist Python möglich, deshalb trägt er auch mit 10 oder 12 noch. Tablet oder Computer, und die erste Kopplung macht ein Erwachsener. [Makeblock](/de/marke-makeblock/) · [mBot oder Codey Rocky](/de/mbot-vs-codey-rocky/) · <a href="/go/az-de-555286575e/" rel="sponsored nofollow noopener">Codey Rocky suchen — Amazon.de</a> (Preis am Vortag prüfen).
 
 **Code & Go Robot Mouse**: Tasten auf dem Rücken, Labyrinthplatten, vom Hersteller etwa ab 4 Jahren. Die Aufgaben sind schneller ausgereizt als bei Botley. Ein gutes Spiel für mehrere Kinder, kein Roboter für das 10. Lebensjahr. <a href="/go/az-de-98343f096a/" rel="sponsored nofollow noopener">Lernroboter für Kinder — Amazon.de</a>.
 

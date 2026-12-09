@@ -75,6 +75,9 @@ if (fs.existsSync(hero2ZipRef)) {
 	process.env.HERO2_ZIP_REF = hero2ZipRef;
 }
 run(py, "catalog_fix_postbuild.py", [dist, "--report", path.join(root, "rapport-catalog-fix.json")], massxfDir);
+// Pages à fort trafic (top 30 GSC) : finitions catalogue page par page (scripts/massxf/top/<slug>.py), après catalog_fix.
+// Contrôle bloquant : prix/dates/notes identiques, aucun mot perdu hors doublons retirés. Jamais la page 12 ans.
+run(py, "toptraffic_postbuild.py", [dist, "--report", path.join(root, "rapport-toptraffic.json")], massxfDir);
 // Hero « Version 2 · nouvelle référence » sur l'accueil FR + visuels /rxm/hero2/
 const distHero2 = path.join(distRxm, "hero2");
 fs.mkdirSync(distHero2, { recursive: true });
