@@ -313,6 +313,41 @@ run("recherche: correctif pagefind-ui.js + images", () => {
 	return `${keys.length} pages`;
 });
 
+run("dist: aucune phrase interne (déjà présent dans l'article, reprennent la sélection, lien /go/, TODO, ancien lien…)", () => {
+	// Règle Emmanuel 09/12/2026 : aucune phrase écrite pour l'équipe sur le site.
+	const patterns = [
+		/reprennent la sélection|reprend la sélection|sélection déjà publiée/i,
+		/déjà (présent|présente|présents|présentes|liée?s?|cité?e?s?|publiée?s?|indiquée?s?)s? (dans|sur) (l['’]|cet |cette )?(article|page|texte)/i,
+		/renvoie déjà|renvoient déjà/i,
+		/lien \/go\/ déjà/i,
+		/ASINs? (déjà vérifiés|already verified)|bereits geprüft sind|ya verificados|già verificati|al voor Amazon\.nl op deze site zijn gecontroleerd/i,
+		/ancien (lien|bouton)|bouton Amazon anciennement|old button on this page|no longer offered here/i,
+		/\bTODO\b|\bFIXME\b|note interne|internal note|usage interne/,
+		/déjà (été )?(publiée?s?|écrite?s?|mentionnée?s?|citée?s?) (dans|sur|en tête d[eu']e? ?) ?(l['’]|cet |cette )?(article|page|texte)|ceux déjà écrits|la page (les |l'|l’)?avait déjà/i,
+	];
+	const hits = [];
+	function walk(dir) {
+		for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+			const p = path.join(dir, ent.name);
+			if (ent.isDirectory()) {
+				if (ent.name === "pagefind" || ent.name === "_astro" || ent.name === "rxm") continue;
+				walk(p);
+			} else if (ent.name.endsWith(".html")) {
+				let h = fs.readFileSync(p, "utf-8");
+				h = h.replace(/<(script|style|noscript|template)\b[\s\S]*?<\/\1>/gi, " ");
+				const txt = h.replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ");
+				for (const re of patterns) {
+					const m = txt.match(re);
+					if (m) hits.push(`${path.relative(dist, p)}: « ${txt.slice(Math.max(0, m.index - 40), m.index + m[0].length + 40)} »`);
+				}
+			}
+		}
+	}
+	walk(dist);
+	if (hits.length) throw new Error(`${hits.length} occurrence(s): ${hits.slice(0, 12).join(" ; ")}`);
+	return "0";
+});
+
 const out = path.join(root, "rapport-blocking-assertions.json");
 fs.writeFileSync(out, JSON.stringify({ checks }, null, 2));
 for (const c of checks) console.log(c.ok ? "PASS" : "FAIL", c.name, c.detail);

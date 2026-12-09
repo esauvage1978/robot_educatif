@@ -26,7 +26,7 @@ relatedLinks:
 
 > **Note** : ce guide couvre **7 et 8 ans** dans la continuité de notre catégorie **« À partir de 8 ans »** sur le site — les repères pédagogiques se chevauchent : adaptez selon l’expérience de votre enfant (déjà baigné dans les jeux de logique ou vraiment novice).
 
-Les prix déjà publiés en tête de cette page, relevés sur Amazon.fr le 9 novembre 2026, étaient de **89,99 €** pour le [Makeblock mBot v1.1 (Bluetooth)](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21), **149,99 €** pour le [Codey Rocky](https://www.amazon.fr/dp/B07CGH8NZ7?tag=manuso06-21) et **39,99 €** pour l’[ELEGOO Penguin Bot V2.0](https://www.amazon.fr/dp/B07GVD6GQH?tag=manuso06-21). La [souris Code & Go](https://www.amazon.fr/dp/B01A5YMCH4?tag=manuso06-21), en kit, était à **68,06 €** le même jour. Le prix du jour sur la fiche fait foi.
+Les prix en tête de cette page, relevés sur Amazon.fr le 9 novembre 2026, étaient de **89,99 €** pour le [Makeblock mBot v1.1 (Bluetooth)](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21), **149,99 €** pour le [Codey Rocky](https://www.amazon.fr/dp/B07CGH8NZ7?tag=manuso06-21) et **39,99 €** pour l’[ELEGOO Penguin Bot V2.0](https://www.amazon.fr/dp/B07GVD6GQH?tag=manuso06-21). La [souris Code & Go](https://www.amazon.fr/dp/B01A5YMCH4?tag=manuso06-21), en kit, était à **68,06 €** le même jour. Le prix du jour sur la fiche fait foi.
 
 ## Repères par rapport à 5–6 ans
 

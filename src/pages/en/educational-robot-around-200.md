@@ -62,7 +62,7 @@ It is not a large chassis to rebuild like the Ranger. The mechanical share is sm
 
 The mBot Ultimate is a large Makeblock crate, often presented as a 10-in-1: many mechanical and electronic parts, several models, blocks then Arduino. It speaks to a teen of 10 to 16 who likes building, usually after a first robot, not as the only gift at 7. Assembly takes time.
 
-It is not in the Amazon.com snapshot. Check the price. An old button on this page opened the mBot listing, at around $95, which is a different robot: that link is no longer offered here. As long as today's Ultimate listing is not close to $200, it leaves the main shortlist. The guides [$200 to $500](/en/educational-robot-200-500-guide/) and [$500 to $1,000](/en/educational-robot-500-1000/) take up this crate with the same caution.
+It is not in the Amazon.com snapshot. Check the price. As long as today's Ultimate listing is not close to $200, it leaves the main shortlist. The guides [$200 to $500](/en/educational-robot-200-500-guide/) and [$500 to $1,000](/en/educational-robot-500-1000/) take up this crate with the same caution.
 
 ### Ohbot v2.1
 

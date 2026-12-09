@@ -54,7 +54,7 @@ export const logicielMblockDe: GuideTemplate = {
 	],
 	productsTitle: 'Drei Makeblock-Plattformen für mBlock',
 	productsIntro:
-		'Die Karten nutzen ASINs, die auf den regionalen Amazon-Shops dieser Website bereits geprüft sind. Tagespreis mit Datum des letzten automatischen Abrufs.',
+		'Tagespreis mit Datum des letzten automatischen Abrufs.',
 	products: [
 		{
 			id: 'mbot2',

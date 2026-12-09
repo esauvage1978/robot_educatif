@@ -55,7 +55,7 @@ export const logicielMblockFr: GuideTemplate = {
 	],
 	productsTitle: 'Trois supports Makeblock pour mBlock',
 	productsIntro:
-		"Les fiches ci-dessous renvoient vers des ASIN déjà vérifiés sur chaque marché Amazon du site. Le prix du jour est affiché avec la date du dernier relevé automatique.",
+		"Le prix du jour est affiché avec la date du dernier relevé automatique.",
 	products: [
 		{
 			id: 'mbot2',

@@ -34,7 +34,6 @@ export const guideRobotEnfant12Ans: GuideTemplate = {
 		{ icon: 'family', title: 'L’accompagnement change', text: "L'adulte aide à débloquer, de moins en moins à tenir la main sur chaque bloc." },
 	],
 	productsTitle: 'Trois voies, selon le profil',
-	productsIntro: "Les fiches reprennent la sélection déjà publiée. Les liens vers la boutique Creality et les fiches Amazon déjà présents dans l'article sont conservés dans le texte.",
 	products: [
 		{
 			id: 'mbot2', name: 'Makeblock mBot2', kicker: 'Makeblock · référence collège',
@@ -43,7 +42,6 @@ export const guideRobotEnfant12Ans: GuideTemplate = {
 			imageWidth: 600, imageHeight: 600,
 			forWho: "Pour débuter avec Python tout en gardant Scratch, avec des projets IoT et un support visuel.",
 			strengths: "Carte CyberPi avec écran couleur, Python et Scratch, Wi-Fi et IoT, extensions mBuild.",
-			toKnow: "Retrouvez aussi le mBot2 sur Amazon via le lien /go/ déjà présent dans l'article.",
 		},
 		{
 			id: 'elegoo-robot-car', name: 'ELEGOO Kit Voiture Robot Intelligent V4.0', kicker: 'ELEGOO · meilleur Arduino',
@@ -77,7 +75,7 @@ export const guideRobotEnfant12Ans: GuideTemplate = {
 		},
 		{
 			question: "Peut-on compléter l'atelier avec une imprimante 3D ?",
-			answerHtml: "Oui, pour imprimer des pièces. L'article renvoie déjà vers un <a href=\"/go/az-fr-342eb0b054/\">kit Creality Ender 3 V3 SE</a> et la <a href=\"/go/aw-97013-2927968af3/\">boutique Creality</a>.",
+			answerHtml: "Oui, pour imprimer des pièces.",
 		},
 	],
 	readAlsoTitle: 'À lire aussi',

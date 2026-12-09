@@ -27,7 +27,7 @@ export interface GuideProduct {
 	imageHeight: number;
 	forWho: string;
 	strengths: string;
-	toKnow: string;
+	toKnow?: string;
 	/** Autres boutiques partenaires (liens affiliés Awin, réécrits en /go/ au build) */
 	partners?: {
 		label: string;
@@ -83,7 +83,7 @@ export interface GuideTemplate {
 	pointsIntro?: string;
 	points: GuidePoint[];
 	productsTitle: string;
-	productsIntro: string;
+	productsIntro?: string;
 	products: GuideProduct[];
 	faqTitle: string;
 	faq: GuideFaqItem[];

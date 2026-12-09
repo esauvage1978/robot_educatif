@@ -34,7 +34,7 @@ export const guideRobotEnfant10Ans: GuideTemplate = {
 		{ icon: 'family', title: 'Un adulte pour les premiers projets', text: "L'installation, les pilotes et les premiers sketches Arduino restent souvent un travail à deux." },
 	],
 	productsTitle: 'Trois robots pour durer jusqu’au collège',
-	productsIntro: "Les fiches reprennent la sélection déjà publiée sur cette page. Le prix du jour s'affiche lorsqu'un relevé de moins de 24 h est disponible.",
+	productsIntro: "Le prix du jour s'affiche lorsqu'un relevé de moins de 24 h est disponible.",
 	products: [
 		{
 			id: 'mbot2', name: 'Makeblock mBot2', kicker: 'Makeblock · meilleur choix 10 ans',
@@ -43,7 +43,7 @@ export const guideRobotEnfant10Ans: GuideTemplate = {
 			imageWidth: 600, imageHeight: 600,
 			forWho: "Les 10–14 ans qui veulent une transition Scratch puis Python, avec Wi-Fi et projets IoT.",
 			strengths: "Carte CyberPi avec écran couleur, compatible Python et Scratch, Wi-Fi et IoT intégrés, très évolutif avec les extensions mBuild.",
-			toKnow: "C'est notre choix n°1 à cet âge. Comparez aussi le stock et le prix sur la fiche Amazon déjà liée dans l'article.",
+			toKnow: "C'est notre choix n°1 à cet âge.",
 		},
 		{
 			id: 'elegoo-robot-car', name: 'ELEGOO Kit Voiture Robot V4.0', kicker: 'ELEGOO · montage Arduino',

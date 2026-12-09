@@ -77,7 +77,7 @@ Il n’est pas dans le relevé Amazon.fr. Consulter le prix sur [fischertechnik 
 
 ![Makeblock mBot Ultimate](/images/blog/robots-educatif-200-euros-2026/makeblock-mbot-ultimate.jpg)
 
-Le mBot Ultimate est un grand coffret de pièces, souvent présenté en 10-en-1, blocs et Arduino, pour un ado de 12 à 18 ans qui aime la mécanique. La courbe est longue. Pas de prix dans le relevé. Consulter le prix. L’ancien bouton ouvrait le mBot à 89,99 € : ce n’est pas l’Ultimate, le lien est retiré. Sans prix daté, il ne fait pas partie de la sélection principale de cette tranche.
+Le mBot Ultimate est un grand coffret de pièces, souvent présenté en 10-en-1, blocs et Arduino, pour un ado de 12 à 18 ans qui aime la mécanique. La courbe est longue. Pas de prix dans le relevé. Consulter le prix. Sans prix daté, il ne fait pas partie de la sélection principale de cette tranche.
 
 ### Unitree, famille Go
 

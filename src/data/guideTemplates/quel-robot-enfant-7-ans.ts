@@ -33,7 +33,7 @@ export const guideRobotEnfant7Ans: GuideTemplate = {
 		{ icon: 'learn', title: 'Quel matériel autour ?', text: "Pour le mBot, prévoyez des piles AA ou une batterie, et un ordinateur ou une tablette pour mBlock." },
 	],
 	productsTitle: 'Quatre robots, selon le profil de l’enfant',
-	productsIntro: "Les fiches reprennent la sélection déjà publiée sur cette page. Le prix du jour s'affiche lorsqu'un relevé de moins de 24 h est disponible.",
+	productsIntro: "Le prix du jour s'affiche lorsqu'un relevé de moins de 24 h est disponible.",
 	products: [
 		{
 			id: 'botley-2', name: 'Botley 2.0', kicker: 'Learning Resources · meilleur sans écran à 7 ans',

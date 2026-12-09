@@ -61,7 +61,7 @@ export const guideRobotEnfant6Ans: GuideTemplate = {
 	],
 	productsTitle: 'Trois robots, trois façons de commencer',
 	productsIntro:
-		"Nous avons retenu un robot de sol sans écran, un robot déjà assemblé qui mène jusqu'à Scratch, et un kit à petit budget. Les prix datés déjà publiés sur cette page restent dans le texte ; le prix du jour s'affiche sur la fiche lorsqu'un relevé de moins de 24 h est disponible.",
+		"Nous avons retenu un robot de sol sans écran, un robot déjà assemblé qui mène jusqu'à Scratch, et un kit à petit budget. Le prix du jour s'affiche sur la fiche lorsqu'un relevé de moins de 24 h est disponible.",
 	products: [
 		{
 			id: 'botley-2',
@@ -95,7 +95,7 @@ export const guideRobotEnfant6Ans: GuideTemplate = {
 			strengths:
 				"Aucun montage, écran LED, capteurs de couleur, de son et de lumière, programmation mBlock (blocs) puis Python, batterie rechargeable par USB.",
 			toKnow:
-				"À 6 ans, il demande un adulte pour les premières séances. Tarif indicatif déjà indiqué sur cette page : environ 139–159 €, à vérifier sur la fiche le jour de l'achat.",
+				"À 6 ans, il demande un adulte pour les premières séances. Tarif indicatif : environ 139–159 €, à vérifier sur la fiche le jour de l'achat.",
 		},
 		{
 			id: 'code-and-go',
@@ -112,7 +112,7 @@ export const guideRobotEnfant6Ans: GuideTemplate = {
 			strengths:
 				"Sans écran et sans appli, plateau modulable, cartes de défis classées par difficulté, se joue très bien à deux ou trois enfants.",
 			toKnow:
-				"Annoncé dès 4 ans (piles AAA non fournies). Tarif indicatif déjà indiqué sur cette page : environ 55–69 €, à vérifier le jour de l'achat.",
+				"Annoncé dès 4 ans (piles AAA non fournies). Tarif indicatif : environ 55–69 €, à vérifier le jour de l'achat.",
 			partners: [
 				{
 					label: 'Cultura',

@@ -32,7 +32,6 @@ export const guideRobotProgrammable14Ans: GuideTemplate = {
 		{ icon: 'family', title: 'Le budget réel', text: "Pour le Pi 5, l'alimentation, la carte mémoire et les capteurs en plus ne sont pas additionnés au prix de la carte seule." },
 	],
 	productsTitle: 'Trois entrées',
-	productsIntro: "Les fiches reprennent la sélection déjà publiée. Les prix de carte ou de kit déjà cités dans l'article (relevé Amazon.fr du 6 novembre 2026, et montants du 10 novembre pour l'ELEGOO et le Pi 5) restent dans le texte.",
 	products: [
 		{
 			id: 'elegoo-robot-car', name: 'ELEGOO Kit Voiture Robot Intelligent V4.0', kicker: 'ELEGOO · meilleur choix Arduino',
@@ -71,7 +70,7 @@ export const guideRobotProgrammable14Ans: GuideTemplate = {
 		},
 		{
 			question: 'Que faut-il ajouter autour du Raspberry Pi 5 ?',
-			answerHtml: "L'alimentation, la carte mémoire et les capteurs en plus ne sont pas additionnés : leur prix se consulte le jour de la commande, comme déjà indiqué dans l'article (relevé du 6 novembre 2026, 11 h 23).",
+			answerHtml: "L'alimentation, la carte mémoire et les capteurs en plus ne sont pas additionnés : leur prix se consulte le jour de la commande (relevé du 6 novembre 2026, 11 h 23).",
 		},
 		{
 			question: 'Et après 14 ans ?',

@@ -53,7 +53,8 @@ def apply(html_path: str) -> None:
     # ---- 1. Creality : /go/ cassé → Amazon (tolérant si déjà corrigé)
     if CREALITY_GO in s:
         n = s.count(f'href="{CREALITY_GO}"')
-        assert n == 2, n
+        # 09/12/2026 : la 2e occurrence (réponse FAQ « L'article renvoie déjà vers un … ») est supprimée, règle « aucune phrase interne ».
+        assert n in (1, 2), n
         s = s.replace(
             f'<a href="{CREALITY_GO}">',
             f'<a href="{CREALITY_AMZ}" target="_blank" rel="sponsored nofollow noopener" data-go="amazon">',
