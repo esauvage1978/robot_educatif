@@ -31,7 +31,7 @@ En la ficha: pilas incluidas o no, tablet obligatoria o no, edad que declara el 
 
 **Botley 2.0** si nunca ha programado y la tablet se queda apartada. Flechas, marcha, y se mira. Los sets actuales añaden obstáculo y línea. El contenido cambia según la caja. Las pilas a menudo no vienen. <a href="/go/az-es-f675115d55/" rel="sponsored nofollow noopener">Botley 2.0 en Amazon.es</a>.
 
-**Codey Rocky** está listo. Los bloques de mBlock se parecen a Scratch y más adelante hay Python, por eso sigue teniendo sentido a los 10 o a los 12. Hace falta tablet u ordenador, y el primer emparejamiento lo haces tú. [Makeblock](/es/marca-makeblock/) · <a href="/go/az-es-0f514360b9/" rel="sponsored nofollow noopener">Codey Rocky en Amazon.es</a>.
+**Codey Rocky** está listo. Los bloques de mBlock se parecen a Scratch y más adelante hay Python, por eso sigue teniendo sentido a los 10 o a los 12. Hace falta tablet u ordenador, y el primer emparejamiento lo haces tú. [Makeblock](/es/marca-makeblock/) · <a href="/go/az-es-2d1866e64e/" rel="sponsored nofollow noopener">Codey Rocky en Amazon.es</a>.
 
 **Code & Go Robot Mouse**: botones en el lomo, placas, indicado por el fabricante hacia los 4 años. Los retos se acaban antes que con Botley. Vale para compartir, no es el robot de los 10 años. <a href="/go/az-es-64aedd504e/" rel="sponsored nofollow noopener">robots programables para niños — Amazon.es</a>.
 

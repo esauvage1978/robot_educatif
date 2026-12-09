@@ -274,5 +274,4 @@ if __name__ == "__main__":
 ## Amazon (partenaire)
 
 - [Python 3 — exercices corrigés](/go/az-fr-10aa727b99/)
-- [Livres programmation Python enfant](/go/az-fr-7dc730fd5d/)
 - [Python 3 — exercices corrigés (recherche Amazon)](/go/az-fr-373b67c1cf/)

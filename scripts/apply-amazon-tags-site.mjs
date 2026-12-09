@@ -53,11 +53,28 @@ function walk(dir, out) {
   }
   return out;
 }
+// Mentions en clair d'un ancien tag dans le TEXTE d'une page (« liens Amazon.es avec le tag roboteducat07-21 ») :
+// remplacées par le tag du site pour le marché de la page (/de/ -> de, /uk/ -> uk, /en/ -> us…). Seuls les nœuds texte
+// sont touchés (jamais un attribut ni une URL, déjà traités par fix()).
+const OLD_TAGS = Object.values(OLD).filter(Boolean);
+const OLD_TEXT_RE = new RegExp('\\b(' + OLD_TAGS.map((t) => t.replace(/[.-]/g, '\\$&')).join('|') + ')\\b', 'g');
+const SEG2PAYS = { de: 'de', it: 'it', es: 'es', nl: 'nl', uk: 'uk', ca: 'ca', en: 'us' };
+stats.texte = 0;
+function fixTextTags(text, file) {
+  const rel = path.relative(path.resolve(dist), file).split(path.sep);
+  const want = NEW[SEG2PAYS[rel[0]] || 'fr'];
+  if (!want) return text;
+  const swap = (h) => h.replace(/(^|>)([^<]+)/g, (m, a, body) => a + body.replace(OLD_TEXT_RE, () => { stats.texte++; return want; }));
+  // les <script>/<style> sont laissés tels quels, sauf les données structurées (application/ld+json, texte affiché par Google)
+  return text.split(/(<script\b[^>]*>[\s\S]*?<\/script>|<style\b[^>]*>[\s\S]*?<\/style>)/i).map((part, i) =>
+    i % 2 === 0 ? swap(part) : (/^<script[^>]*application\/ld\+json/i.test(part) ? part.replace(OLD_TEXT_RE, () => { stats.texte++; return want; }) : part)).join('');
+}
 for (const f of walk(path.resolve(dist), [])) {
   const t = fs.readFileSync(f, 'utf8');
   if (!/amazon\./i.test(t)) continue;
   stats.files++;
   let o = fix(t);
+  if (/\.html$/i.test(f)) o = fixTextTags(o, f);
   o = stripLegacyFrTagId(o);
   if (o !== t) { stats.changed++; if (!CHECK) fs.writeFileSync(f, o); }
 }

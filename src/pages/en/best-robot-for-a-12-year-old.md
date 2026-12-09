@@ -65,7 +65,7 @@ We have not retested every listing for this page. Sensor lists below follow the 
 <td data-label="Criterion"><span class="td-val"><strong>Shop listing</strong></span></td>
 <td data-label="mBot2"><span class="td-val"><a href="/go/az-us-aa0fb23b7b/" class="btn btn-action btn-sm" rel="nofollow sponsored noopener">See mBot2 →</a></span></td>
 <td data-label="ELEGOO"><span class="td-val"><a href="/go/az-us-cc2c150156/" class="btn btn-action btn-sm" rel="nofollow sponsored noopener">See ELEGOO V4.0 →</a></span></td>
-<td data-label="Raspberry Pi 5"><span class="td-val"><a href="/go/az-us-19d260b107/" class="btn btn-action btn-sm" rel="nofollow sponsored noopener">See Raspberry Pi 5 →</a></span></td>
+<td data-label="Raspberry Pi 5"><span class="td-val"><a href="/go/az-us-38fbd0ce47/" class="btn btn-action btn-sm" rel="nofollow sponsored noopener">See Raspberry Pi 5 →</a></span></td>
 </tr>
 </tbody>
 </table>
@@ -81,7 +81,7 @@ We have not retested every listing for this page. Sensor lists below follow the 
 
 **Raspberry Pi 5** is the computer path. The board alone does not drive motors. Choose the RAM for the work they will do, not for the word "robot": [Raspberry Pi 5, which RAM](/en/raspberry-pi-5-which-ram/) and [Pi 3 vs 4 vs 5](/en/raspberry-pi-3-vs-4-vs-5/). Official boards are often sold by approved resellers; read the seller before you pay.
 
-<p><a href="/go/az-us-19d260b107/" class="btn btn-action" rel="nofollow sponsored noopener">See Raspberry Pi 5 (8 GB) →</a></p>
+<p><a href="/go/az-us-38fbd0ce47/" class="btn btn-action" rel="nofollow sponsored noopener">See Raspberry Pi 5 (8 GB) →</a></p>
 
 If they are still happy in blocks and do not want a build, the [10-year guide](/en/best-robot-for-a-10-year-old/) and Codey Rocky remain valid. Do not force a Pi because it sounds older.
 
