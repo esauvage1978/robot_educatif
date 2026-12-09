@@ -181,6 +181,14 @@ def unlink_go(s, cx, slugs=()):
     return s
 
 
+def reword(s, cx, old, new):
+    """Remplace une phrase exacte de la page par une formulation destinée au lecteur (aucun mot ajouté hors de `new`)."""
+    assert s.count(old) == 1, 'phrase introuvable ou répétée : ' + old[:60]
+    cx.removed += wcount(old)
+    cx.log.append('texte reformulé : %r -> %r' % (old, new))
+    return s.replace(old, new)
+
+
 def table_b1(s, cx, h2_id, list_mode=False, at=None):
     """Le 1er tableau de la carte prose qui suit le titre #h2_id devient un tableau B1 (rtable rx-t2) :
     mêmes cellules (HTML d'origine), 1re colonne en en-têtes de ligne. Le texte autour reste dans la carte prose."""
@@ -281,7 +289,7 @@ def sprite_fix(s):
     return s
 
 
-STEP_FN = dict(unlink_go=unlink_go, tables_all=tables_all, readalso=readalso, faq=faq, table_b1=table_b1, picks_b1=picks_b1, cta_pick=cta_pick, toc_add=toc_add)
+STEP_FN = dict(reword=reword, unlink_go=unlink_go, tables_all=tables_all, readalso=readalso, faq=faq, table_b1=table_b1, picks_b1=picks_b1, cta_pick=cta_pick, toc_add=toc_add)
 
 
 def run_page(dist, slug, steps, report):
