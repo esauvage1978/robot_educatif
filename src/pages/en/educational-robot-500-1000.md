@@ -5,14 +5,14 @@ description: "On 6 November 2026 the mBot2 at around $185 is outside the 500–1
 updated: "6 November 2026"
 faqSchema:
   - question: "What did the mBot2 and the CyberPi learning kit cost on Amazon.com?"
-    answer: "In the Amazon.com snapshot(ASIN B0919F9CKS) was around $185 and the CyberPi learning kit (ASIN B0BBZY9L59) was around $65. Those figures are not converted into dollars. The around $65 figure is the learning kit, not an accessory to add to the mBot2."
+    answer: "In the Amazon.com reading of 6 November 2026, 11:23, the mBot2 (ASIN B0919F9CKS) was around $185 and the CyberPi learning kit (ASIN B0BBZY9L59) was around $65. Those figures are not converted into dollars. The around $65 figure is the learning kit, not an accessory to add to the mBot2."
   - question: "Why is there no winning robot in the 500 to 1,000 euro band?"
     answer: "That Amazon.com reading places none of these sets inside the band. The mBot2 and the CyberPi are too low to be the core of the band. fischertechnik TXT 4.0, mBot Ultimate, a DFRobot chassis with HuskyLens, and the Unitree Go family have no price in the reading. Count one here only when that day’s listing is between 500 and 1,000 euros."
 ---
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
-Between 500 and 1,000 euros, you leave the living-room robot for longer kits: mechanics, sensors, sometimes vision. The Amazon.com snapshot. The mBot2 alone was **around $185**. The CyberPi board as a learning kit was **around $65**. Adding accessories that were not in the reading in order to “reach” 500 euros would invent a total: this guide does not do that. The fischertechnik TXT 4.0, the mBot Ultimate, a DFRobot chassis with HuskyLens, and the Unitree Go family have no price in this reading. Check the price, and count them here only if that day’s listing is between 500 and 1,000 euros.
+Between 500 and 1,000 euros, you leave the living-room robot for longer kits: mechanics, sensors, sometimes vision. The Amazon.com reading of 6 November 2026, 11:23, places none of these sets in the band. The mBot2 alone was **around $185**. The CyberPi board as a learning kit was **around $65**. Adding accessories that were not in the reading in order to “reach” 500 euros would invent a total: this guide does not do that. The fischertechnik TXT 4.0, the mBot Ultimate, a DFRobot chassis with HuskyLens, and the Unitree Go family have no price in this reading. Check the price, and count them here only if that day’s listing is between 500 and 1,000 euros.
 
 <a href="https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a> (Makeblock mBot2, ASIN B0919F9CKS)
 

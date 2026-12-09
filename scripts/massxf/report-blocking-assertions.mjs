@@ -324,6 +324,10 @@ run("dist: aucune phrase interne (déjà présent dans l'article, reprennent la 
 		/ancien (lien|bouton)|bouton Amazon anciennement|old button on this page|no longer offered here/i,
 		/\bTODO\b|\bFIXME\b|note interne|internal note|usage interne/,
 		/déjà (été )?(publiée?s?|écrite?s?|mentionnée?s?|citée?s?) (dans|sur|en tête d[eu']e? ?) ?(l['’]|cet |cette )?(article|page|texte)|ceux déjà écrits|la page (les |l'|l’)?avait déjà/i,
+		// 09/12/2026 (Manu « corrige ») : traductions EN cassées + TBD visible dans les calendriers.
+		/snapshot-year|snapshot\.m\.|\bTBD\b/,
+		// 09/12/2026 : casse « snapshot(ASIN » (FAQ JSON-LD en/uk/ca educational-robot-500-1000).
+		/snapshot\(/,
 	];
 	const hits = [];
 	function walk(dir) {
@@ -334,11 +338,16 @@ run("dist: aucune phrase interne (déjà présent dans l'article, reprennent la 
 				walk(p);
 			} else if (ent.name.endsWith(".html")) {
 				let h = fs.readFileSync(p, "utf-8");
+				// JSON-LD conservé : certaines casses n'existent que dans le balisage FAQPage.
+				const ld = [...h.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)].map((x) => x[1]).join(" ");
 				h = h.replace(/<(script|style|noscript|template)\b[\s\S]*?<\/\1>/gi, " ");
 				const txt = h.replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ");
+				const ldTxt = ld.replace(/<[^>]+>/g, " ").replace(/\\u003c/g, "<").replace(/\s+/g, " ");
 				for (const re of patterns) {
-					const m = txt.match(re);
-					if (m) hits.push(`${path.relative(dist, p)}: « ${txt.slice(Math.max(0, m.index - 40), m.index + m[0].length + 40)} »`);
+					for (const [where, txt2] of [["", txt], [" [JSON-LD]", ldTxt]]) {
+						const m = txt2.match(re);
+						if (m) hits.push(`${path.relative(dist, p)}${where}: « ${txt2.slice(Math.max(0, m.index - 40), m.index + m[0].length + 40)} »`);
+					}
 				}
 			}
 		}
