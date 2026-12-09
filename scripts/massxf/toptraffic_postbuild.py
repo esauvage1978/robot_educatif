@@ -153,12 +153,51 @@ def faq(s, cx):
 
 
 # ---------------------------------------------------------------- B1 depuis un tableau « tableau empile » existant
-def table_b1(s, cx, h2_id, list_mode=False):
+def tables_all(s, cx, skip=()):
+    """Tous les tableaux « tableau empile » des cartes prose deviennent des B1 (rtable rx-t2), sauf ceux des titres listés dans skip."""
+    frm = 0
+    while True:
+        k = s.find('<div class="tableau empile">', frm)
+        if k < 0: return s
+        hs = [m for m in re.finditer(r'<h2 class="st[^"]*" id="([^"]+)"', s[:k])]
+        if not hs or hs[-1].group(1) in skip:
+            frm = k + 10; continue
+        hid = hs[-1].group(1)
+        pa = s.rfind('<div class="gt-prose', 0, k)
+        if pa < hs[-1].start() or M.span(s, pa)[1] < k:
+            frm = k + 10; continue
+        n0 = len(s)
+        s = table_b1(s, cx, hid, at=k)
+        frm = 0
+
+
+def unlink_go(s, cx, slugs=()):
+    """Retire le lien /go/<slug>/ (cible partagée, non modifiée) et garde le texte du lien."""
+    n = 0
+    for sl in slugs:
+        pat = re.compile(r'<a\b[^>]*\bhref="/go/' + re.escape(sl) + r'/?"[^>]*>(.*?)</a>', re.S)
+        s, k = pat.subn(lambda m: m.group(1), s); n += k
+    assert n, 'aucun lien /go/ à retirer : ' + ','.join(slugs)
+    return s
+
+
+def reword(s, cx, old, new):
+    """Remplace une phrase exacte de la page par une formulation destinée au lecteur (aucun mot ajouté hors de `new`)."""
+    assert s.count(old) == 1, 'phrase introuvable ou répétée : ' + old[:60]
+    cx.removed += wcount(old)
+    cx.log.append('texte reformulé : %r -> %r' % (old, new))
+    return s.replace(old, new)
+
+
+def table_b1(s, cx, h2_id, list_mode=False, at=None):
     """Le 1er tableau de la carte prose qui suit le titre #h2_id devient un tableau B1 (rtable rx-t2) :
     mêmes cellules (HTML d'origine), 1re colonne en en-têtes de ligne. Le texte autour reste dans la carte prose."""
     i = s.find('id="%s"' % h2_id); assert i > 0, h2_id
-    j = s.find('<div class="gt-prose', i); pa, pb = M.span(s, j)
-    k = s.find('<div class="tableau empile">', pa); assert pa < k < pb, 'tableau absent sous #' + h2_id
+    if at is None:
+        j = s.find('<div class="gt-prose', i); pa, pb = M.span(s, j)
+        k = s.find('<div class="tableau empile">', pa); assert pa < k < pb, 'tableau absent sous #' + h2_id
+    else:
+        k = at; pa = s.rfind('<div class="gt-prose', 0, k); pa, pb = M.span(s, pa)
     ta, tb = M.span(s, k)
     t = BeautifulSoup(s[ta:tb], 'html.parser').table
     heads = [M.inner(th) for th in t.select('thead th')]
@@ -166,17 +205,19 @@ def table_b1(s, cx, h2_id, list_mode=False):
     def cell(td):
         v = td.select_one('span.td-val')
         return M.strip_cid(M.inner(v if v is not None else td))
-    body = ''.join('<tr><th scope="row">%s</th>%s</tr>' % (cell(tds[0]), ''.join('<td>%s</td>' % cell(td) for td in tds[1:]))
+    def dl(td):   # libellé mobile d'origine conservé (data-label)
+        v = td.get('data-label'); return (' data-label="%s"' % M.A(v)) if v else ''
+    body = ''.join('<tr><th scope="row"%s>%s</th>%s</tr>' % (dl(tds[0]), cell(tds[0]), ''.join('<td%s>%s</td>' % (dl(td), cell(td)) for td in tds[1:]))
                    for tr in rows for tds in [tr.find_all('td', recursive=False)])
     cap = M.txt(BeautifulSoup(s[i:s.find('</h2>', i)], 'html.parser').select_one('.st-band') or BeautifulSoup('', 'html.parser'))
-    tbl = ('<div class="rx rxm-b1%s"><div class="tbl-wrap"><table class="rtable rx-t2"><caption class="sr">%s</caption><thead><tr>'
+    tbl = ('<div class="rx rxm-b1%s"><div class="tbl-wrap"><table class="rtable rx-t2" aria-labelledby="%s"><thead><tr>'
            '<th scope="col" style="text-align:left;vertical-align:bottom"><span style="font:800 1rem var(--f-head);color:var(--ink)">%s</span></th>%s</tr></thead>'
            '<tbody>%s</tbody></table></div></div>'
-           % (' rxm-b1-list' if list_mode else '', M.E(cap), heads[0], ''.join('<th scope="col"><b>%s</b></th>' % h for h in heads[1:]), body))
+           % (' rxm-b1-list' if list_mode else '', M.A(h2_id), heads[0], ''.join('<th scope="col"><b>%s</b></th>' % h for h in heads[1:]), body))
     before, after = s[pa:ta], s[tb:pb]
     op = s[pa:s.find('>', pa) + 1]
     pre = before[len(op):]; post = after[:-len('</div>')]
-    new = ((op + pre + '</div>') if M.txt(BeautifulSoup(pre, 'html.parser')).strip() else '') + tbl + ((op + post + '</div>') if M.txt(BeautifulSoup(post, 'html.parser')).strip() else '')
+    new = ((op + pre + '</div>') if pre.strip() else '') + tbl + ((op + post + '</div>') if post.strip() else '')
     cx.log.append('B1 tableau #%s (%d lignes × %d colonnes)' % (h2_id, len(rows), len(heads)))
     return s[:pa] + new + s[pb:]
 
@@ -220,6 +261,59 @@ def cta_pick(s, cx):
     return s
 
 
+# ---------------------------------------------------------------- gabarit natif « refonte » (page 5 ans) -> catalogue
+def unrefonte(s, cx):
+    """Retire les classes du thème natif « refonte » (cartes pastel, habillage mascotte) : le reste de la page suit le catalogue."""
+    for old, new in (('<body class="rxm catalog-pilot rxm-gt guide-tpl-body article-refonte--on">', '<body class="rxm catalog-pilot rxm-gt guide-tpl-body">'),
+                     ('<main class="guide-tpl guide-tpl--refonte"', '<main class="guide-tpl"')):
+        assert s.count(old) == 1, 'classe refonte introuvable : ' + old[:40]
+        s = s.replace(old, new)
+    cx.log.append('thème natif refonte retiré (cartes A14 blanches comme les autres guides)')
+    return s
+
+
+def tip_to_intro(s, cx):
+    """Encadré « Astuce » (mascotte) -> chapeau de section A14 (p.gt-section-intro), comme les autres guides par âge."""
+    m = re.search(r'<aside aria-label="Astuce" class="re-art re-mascot-tip">.*?</aside>', s, re.S); assert m, 'encadré Astuce'
+    ps = re.findall(r'<p>(.*?)</p>', m.group(0), re.S); assert len(ps) == 1, ps
+    s = s.replace(m.group(0), '', 1)
+    k = s.find('<section class="gt-points rxm-points">'); assert k > 0
+    j = s.find('</div>', k) + len('</div>')       # fin du bloc de titre .rxm-h
+    s = s[:j] + '<p class="gt-section-intro">%s</p>' % ps[0] + s[j:]
+    cx.removed += wcount('Astuce'); cx.log.append('encadré Astuce -> chapeau de section A14')
+    return s
+
+
+QUICK_CSS = ('<style id="tt-quick">.rxm .rxm-quick .gt-point .gt-point__icon{background:none!important;box-shadow:none!important;width:auto!important;height:auto!important;display:block!important;border-radius:0}'
+             '.rxm .rxm-quick .gt-point .gt-point__icon img{width:88px;height:88px;object-fit:contain;display:block}'
+             '@media (width>=900px){.rxm .rxm-quick .gt-points__grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}</style>')
+
+
+def quick_picks(s, cx):
+    """« Notre choix rapide » (liste mascotte) -> A1 + cartes A14 avec la vignette du produit ; textes et liens conservés."""
+    m = re.search(r'<section aria-labelledby="re-picks-title" class="re-art re-quick-picks-wrap">.*?</section>', s, re.S); assert m, 'notre choix rapide'
+    sec = BeautifulSoup(m.group(0), 'html.parser')
+    title = M.txt(sec.select_one('#re-picks-title'))
+    cards = ''
+    for li in sec.select('li.re-quick-picks__item--visual'):
+        im = li.select_one('img.re-quick-picks__thumb'); lab = li.select_one('.re-quick-picks__label'); txt = lab.find_next_sibling('span')
+        cards += ('<div class="gt-point"><span class="gt-point__icon"><img src="%s" alt="%s" width="120" height="120" loading="lazy" decoding="async" data-nozoom></span>'
+                  '<h3 class="gt-point__title">%s</h3><p class="gt-point__text">%s</p></div>' % (M.A(im['src']), M.A(im.get('alt', '')), M.E(M.txt(lab)), M.inner(txt)))
+    assert cards, 'aucun élément'
+    new = ('<section class="gt-points rxm-points rxm-quick" aria-labelledby="re-picks-title"><div class="rx rxm-h">' + M.st(M.E(title), 'ti-star', 'v', 're-picks-title')
+           + '</div><div class="rx"><div class="rxm-pts"><div class="gt-points__grid">' + cards + '</div></div></div></section>')
+    s = s.replace(m.group(0), new, 1).replace('</head>', QUICK_CSS + '</head>', 1)
+    cx.log.append('Notre choix rapide -> A1 + cartes A14 (%d)' % cards.count('class="gt-point"'))
+    return s
+
+
+def warning_to_prose(s, cx):
+    """Bandeau mascotte « À 5 ans, visez la simplicité… » -> carte de texte du catalogue (même texte)."""
+    m = re.search(r'<div class="re-warning-band re-warning-band--mascot" role="note">.*?<div class="re-warning-band__text">(.*?)</div></div>', s, re.S); assert m, 'bandeau'
+    s = s.replace(m.group(0), '<div class="gt-prose prose rx-prose rxm-card"><p>%s</p></div>' % m.group(1), 1)
+    cx.log.append('bandeau mascotte -> carte de texte'); return s
+
+
 def toc_add(s, cx, after_label, items):
     """Ajoute au sommaire des ancres vers des titres déjà présents dans la page."""
     i = s.find('<nav class="atoc"'); j = s.find('</nav>', i)
@@ -248,7 +342,7 @@ def sprite_fix(s):
     return s
 
 
-STEP_FN = dict(readalso=readalso, faq=faq, table_b1=table_b1, picks_b1=picks_b1, cta_pick=cta_pick, toc_add=toc_add)
+STEP_FN = dict(unrefonte=unrefonte, tip_to_intro=tip_to_intro, quick_picks=quick_picks, warning_to_prose=warning_to_prose, reword=reword, unlink_go=unlink_go, tables_all=tables_all, readalso=readalso, faq=faq, table_b1=table_b1, picks_b1=picks_b1, cta_pick=cta_pick, toc_add=toc_add)
 
 
 def run_page(dist, slug, steps, report):
