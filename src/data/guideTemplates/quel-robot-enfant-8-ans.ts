@@ -32,7 +32,7 @@ export const guideRobotEnfant8Ans: GuideTemplate = {
 		{ icon: 'clock', title: 'Budget total', text: "Prévoyez parfois piles rechargeables, tapis de jeu ou extensions. Mieux vaut un robot un peu plus simple avec budget accessoires qu'un kit maximaliste laissé incomplet." },
 	],
 	productsTitle: 'Quatre robots pour 7–8 ans',
-	productsIntro: "Les prix ci-dessous sont ceux déjà publiés, relevés sur Amazon.fr le 9 novembre 2026. Le prix du jour sur la fiche fait foi.",
+	productsIntro: "Les prix ci-dessous sont ceux relevés sur Amazon.fr le 9 novembre 2026. Le prix du jour sur la fiche fait foi.",
 	products: [
 		{
 			id: 'mbot', name: 'Makeblock mBot v1.1 (Bluetooth)', kicker: 'Makeblock · référence 8–12 ans',

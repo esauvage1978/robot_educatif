@@ -55,7 +55,7 @@ export const logicielMblockEn: GuideTemplate = {
 	],
 	productsTitle: 'Three Makeblock platforms for mBlock',
 	productsIntro:
-		"Cards below use ASINs already verified for each regional Amazon store on this site. Today's price shows with the date of the latest automatic fetch.",
+		"Today's price shows with the date of the latest automatic fetch.",
 	products: [
 		{
 			id: 'mbot2',

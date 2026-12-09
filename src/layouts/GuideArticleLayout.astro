@@ -387,7 +387,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 
 				<section class="gt-products" id="modeles" aria-labelledby="gt-products-title">
 					<h2 id="gt-products-title" class="gt-h2">{guide.productsTitle}</h2>
-					<p class="gt-section-intro">{guide.productsIntro}</p>
+					{guide.productsIntro && <p class="gt-section-intro">{guide.productsIntro}</p>}
 					{guide.products.some((p) => p.asin) && <AffiliateDisclosure variant="compact" locale={lang} />}
 					<div class="gt-products__list">
 						{guide.products.map((product) => <GuideProductCard product={product} market={market} lang={lang} />)}

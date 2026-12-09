@@ -33,7 +33,7 @@ export const logicielMblockEs: GuideTemplate = {
 		{ icon: 'learn', title: 'Nivel Python', text: 'El modo texto exige bucles, variables y sensores claros en bloques. Con mBot2/CyberPi suele llegar hacia los 10–12 años.' },
 	],
 	productsTitle: 'Tres plataformas Makeblock para mBlock',
-	productsIntro: 'ASIN ya verificados para Amazon.es en este sitio. Precio del día con fecha del último relevamiento automático.',
+	productsIntro: 'Precio del día con fecha del último relevamiento automático.',
 	products: [
 		{ id: 'mbot2', name: 'Makeblock mBot2', kicker: 'Makeblock · bloques y Python, Wi-Fi', asin: 'B0919F9CKS', image: '/images/products/mbot2.webp', imageAlt: 'Robot mBot2 Makeblock con CyberPi', imageWidth: 600, imageHeight: 600, forWho: 'Niños de unos 10 años que encadenan bloques y primeras líneas Python en el mismo robot.', strengths: 'CyberPi con pantalla, sensores, extensiones mBuild, Scratch y Python en mBlock 5.', toKnow: 'Presupuesto mayor que mBot v1; Python tiene sentido tras dominar bloques.' },
 		{ id: 'mbot', name: 'Makeblock mBot (v1.1)', kicker: 'Makeblock · referencia 8–12 años', asin: 'B07XR98YYQ', image: '/images/products/mbot.webp', imageAlt: 'Robot Makeblock mBot', imageWidth: 600, imageHeight: 600, forWho: 'Primer robot para montar y programar con bloques.', strengths: 'Montaje corto, línea y ultrasonidos, muchos tutoriales mBlock aquí.', toKnow: 'Sin pantalla en el robot; USB o Bluetooth según el kit.' },

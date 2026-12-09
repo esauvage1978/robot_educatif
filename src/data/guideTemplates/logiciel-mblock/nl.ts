@@ -32,7 +32,7 @@ export const logicielMblockNl: GuideTemplate = {
 		{ icon: 'learn', title: 'Python-niveau', text: 'Tekstmodus veronderstelt lussen, variabelen en sensoren in blokken. Met mBot2/CyberPi komt die stap vaak rond 10–12 jaar.' },
 	],
 	productsTitle: 'Drie Makeblock-platforms voor mBlock',
-	productsIntro: 'ASINs die al voor Amazon.nl op deze site zijn gecontroleerd. Dagprijs met datum van de laatste automatische ophaalronde.',
+	productsIntro: 'Dagprijs met datum van de laatste automatische ophaalronde.',
 	products: [
 		{ id: 'mbot2', name: 'Makeblock mBot2', kicker: 'Makeblock · blokken dan Python, Wi-Fi', asin: 'B0919F9CKS', image: '/images/products/mbot2.webp', imageAlt: 'Makeblock mBot2 met CyberPi', imageWidth: 600, imageHeight: 600, forWho: 'Kinderen vanaf circa 10 jaar die blokken en eerste Python op dezelfde robot willen.', strengths: 'CyberPi met scherm, sensoren, mBuild-uitbreidingen, Scratch en Python in mBlock 5.', toKnow: 'Duurder dan mBot v1; Python loont pas na blokken.' },
 		{ id: 'mbot', name: 'Makeblock mBot (v1.1)', kicker: 'Makeblock · referentie 8–12 jaar', asin: 'B07XR98YYQ', image: '/images/products/mbot.webp', imageAlt: 'Makeblock mBot', imageWidth: 600, imageHeight: 600, forWho: 'Eerste robot om te bouwen en te programmeren met blokken.', strengths: 'Korte bouw, lijn- en ultrasone sensor, veel mBlock-tutorials op deze site.', toKnow: 'Geen scherm op de robot; USB of Bluetooth afhankelijk van de kit.' },

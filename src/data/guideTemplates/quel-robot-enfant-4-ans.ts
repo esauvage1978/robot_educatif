@@ -9,7 +9,7 @@ export const guideRobotEnfant4Ans: GuideTemplate = {
 	],
 	h1: 'Quel robot choisir pour un enfant de 4 ans ?',
 	lede:
-		"À 4 ans, le robot qui sert est celui que l'enfant lance avec deux ou trois consignes, sans écran et sans tournevis. Il découvre qu'une action en suit une autre, qu'un geste peut se répéter, et qu'il existe un avant et un après. Voici ce qu'il peut vraiment faire et les cinq modèles dont les prix ont déjà été publiés sur cette page.",
+		"À 4 ans, le robot qui sert est celui que l'enfant lance avec deux ou trois consignes, sans écran et sans tournevis. Il découvre qu'une action en suit une autre, qu'un geste peut se répéter, et qu'il existe un avant et un après. Voici ce qu'il peut vraiment faire et les cinq modèles.",
 	authorRole: 'Rédacteur spécialisé en éducation et numérique pour les enfants',
 	illustration: {
 		src: '/images/illustrations/robot-enfant-4-ans.webp',
@@ -35,7 +35,7 @@ export const guideRobotEnfant4Ans: GuideTemplate = {
 	],
 	productsTitle: 'Cinq modèles, prix du 10 novembre 2026',
 	productsIntro:
-		"Les montants viennent du relevé amazon.fr du 10 novembre 2026, 06:14, déjà publié dans cet article. Ils sont identiques à ceux du 6 novembre. Blue-Bot et Cubetto ne figurent pas dans ce relevé. Vérifiez si les piles sont dans la boîte. Le prix du jour sur la fiche fait foi.",
+		"Les montants viennent du relevé amazon.fr du 10 novembre 2026, 06:14. Ils sont identiques à ceux du 6 novembre. Blue-Bot et Cubetto ne figurent pas dans ce relevé. Vérifiez si les piles sont dans la boîte. Le prix du jour sur la fiche fait foi.",
 	products: [
 		{
 			id: 'code-and-go',

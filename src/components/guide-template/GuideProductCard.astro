@@ -102,10 +102,12 @@ const partnerDates = [...new Set(pricedPartners.map((p) => p.date).filter(Boolea
 				<dt><GuideIcon name="star" size={18} /> {L.strengths}</dt>
 				<dd>{product.strengths}</dd>
 			</div>
+			{product.toKnow && (
 			<div class="gp-card__fact">
 				<dt><GuideIcon name="info" size={18} /> {L.toKnow}</dt>
 				<dd>{product.toKnow}</dd>
 			</div>
+			)}
 		</dl>
 	</div>
 	<div class="gp-card__cta">
