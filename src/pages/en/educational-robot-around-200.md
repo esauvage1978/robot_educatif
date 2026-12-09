@@ -20,7 +20,7 @@ Some links on this page are affiliate links. The button opens Amazon so you can 
 
 Catalog of 10 November 2026. These three amounts are the Amazon.com reading at 6:14 a.m. that day.
 
-A programmable robot turns screen time around a little: the child decides on an instruction, runs it, and corrects it until the robot does what was planned. Around $220 the Amazon.com snapshot.m., no longer places any of these three robots in the middle of the band: the mBot Ranger is **around $150**, the mBot2 is **around $140** and Codey Rocky is **$125**. They are still good robots, but they leave the main shortlist for this band. The Ozobot Evo, the mBot Ultimate and the Ohbot are not in that reading: check today's price, and count them here only if that amount really is close to $200.
+A programmable robot turns screen time around a little: the child decides on an instruction, runs it, and corrects it until the robot does what was planned. Around $220, the Amazon.com reading of 10 November 2026, 6:14 a.m., no longer places any of these three robots in the middle of the band: the mBot Ranger is **around $150**, the mBot2 is **around $140** and Codey Rocky is **$125**. They are still good robots, but they leave the main shortlist for this band. The Ozobot Evo, the mBot Ultimate and the Ohbot are not in that reading: check today's price, and count them here only if that amount really is close to $200.
 
 Age context is in [when to start coding](/en/when-to-start-coding-with-kids/). The wider map is in [which educational robot to choose in 2026](/en/best-educational-robot-2026/).
 

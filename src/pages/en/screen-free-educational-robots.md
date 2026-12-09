@@ -27,7 +27,7 @@ These models share the same idea: the child sets a sequence of actions, the robo
 | Bee-Bot (TTS), ASIN B08BTJFYT3. [Check today's price on Amazon.](https://www.amazon.com/dp/B08BTJFYT3?tag=roboteducatif-20) | Arrows on its back, a grid on the floor | Not stated in the title | around $95 |
 | Botley 2.0, ASIN B083T58PKM. [Check today's price on Amazon.](https://www.amazon.com/dp/B083T5G5ZK?tag=roboteducatif-20) | An arrow remote, no screen | 5 years and up | around $110 |
 
-Amazon.com snapshot.m. Another Tale-Bot Pro listing (ASIN B09LYTM5BC) had neither price nor stock that morning: the links on this page open the available listing, B0CZ6R182M.
+Amazon.com reading of 9 November 2026, 6:14 a.m. Another Tale-Bot Pro listing (ASIN B09LYTM5BC) had neither price nor stock that morning: the links on this page open the available listing, B0CZ6R182M.
 
 <section class="noel26-selection" aria-label="Screen-free robots available on Amazon.com">
   <h2 class="noel26-title">The listings to open</h2>

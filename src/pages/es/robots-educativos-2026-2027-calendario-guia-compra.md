@@ -74,7 +74,7 @@ updated: "28 de octubre de 2026"
 <tr>
 <td data-label="Periodo"><span class="td-val">Otoño 2026</span></td>
 <td data-label="Producto"><span class="td-val">Sphero Blueprint</span></td>
-<td data-label="Precio"><span class="td-val">premium TBD</span></td>
+<td data-label="Precio"><span class="td-val">Precio por confirmar en el anuncio</span></td>
 </tr>
 <tr>
 <td data-label="Periodo"><span class="td-val">Continuo</span></td>

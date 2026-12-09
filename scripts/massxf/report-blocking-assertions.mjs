@@ -324,6 +324,8 @@ run("dist: aucune phrase interne (déjà présent dans l'article, reprennent la 
 		/ancien (lien|bouton)|bouton Amazon anciennement|old button on this page|no longer offered here/i,
 		/\bTODO\b|\bFIXME\b|note interne|internal note|usage interne/,
 		/déjà (été )?(publiée?s?|écrite?s?|mentionnée?s?|citée?s?) (dans|sur|en tête d[eu']e? ?) ?(l['’]|cet |cette )?(article|page|texte)|ceux déjà écrits|la page (les |l'|l’)?avait déjà/i,
+		// 09/12/2026 (Manu « corrige ») : traductions EN cassées + TBD visible dans les calendriers.
+		/snapshot-year|snapshot\.m\.|\bTBD\b/,
 	];
 	const hits = [];
 	function walk(dir) {
