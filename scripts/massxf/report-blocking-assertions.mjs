@@ -313,6 +313,69 @@ run("recherche: correctif pagefind-ui.js + images", () => {
 	return `${keys.length} pages`;
 });
 
+
+const HOME_FILES = ["index.html", ...["en", "de", "es", "it", "nl", "uk", "ca"].map((l) => `${l}/index.html`)];
+
+run("accueil 8 langues: titres sur fond sombre en blanc (labo domotique, derniers guides, Maker Lab)", () => {
+	const out = [];
+	for (const f of HOME_FILES) {
+		const h = fs.readFileSync(path.join(dist, f), "utf-8");
+		const m = h.match(/<style id="rxm-lab-fix">([^<]*)<\/style>/);
+		if (!m) throw new Error(`${f}: style rxm-lab-fix absent`);
+		for (const sel of [".hpv2-lab .hpv2-lab__body h2", ".rnews .rnews__title", ".hpv2-further__card--smart h3"]) {
+			if (!m[1].includes(sel)) throw new Error(`${f}: sélecteur ${sel} absent`);
+		}
+		if (!/\{color:#fff\}/.test(m[1])) throw new Error(`${f}: couleur #fff absente`);
+		if (!h.includes("hpv2-lab__body")) throw new Error(`${f}: bandeau labo absent`);
+		out.push(f.split("/")[0].replace("index.html", "fr"));
+	}
+	return out.join(",");
+});
+
+run("accueil 8 langues: coups de coeur = fiches A12 (mêmes liens /go/)", () => {
+	const out = [];
+	for (const f of HOME_FILES) {
+		const h = fs.readFileSync(path.join(dist, f), "utf-8");
+		const i = h.indexOf('id="rp-hearts-title"');
+		if (i < 0) throw new Error(`${f}: section absente`);
+		const a = h.lastIndexOf("<section", i);
+		const sec = h.slice(a, h.indexOf("</section>", i));
+		if (!sec.includes("rx-hearts")) throw new Error(`${f}: fiches A12 absentes`);
+		if (/pc--visual|pc__buy|rp__flag/.test(sec)) throw new Error(`${f}: ancienne carte produit encore présente`);
+		const cards = (sec.match(/<article class="cmp-c/g) || []).length;
+		const go = (sec.match(/class="cta v" href="\/go\/az-[a-z]{2}-[0-9a-f]{10}\/"/g) || []).length;
+		const aff = (sec.match(/class="when rx-affl"/g) || []).length;
+		if (cards < 3 || cards !== go || cards !== aff) throw new Error(`${f}: ${cards} fiches, ${go} boutons /go/, ${aff} mentions affilié`);
+		if (/tag=manuso06-21/.test(sec)) throw new Error(`${f}: ancien tag`);
+		out.push(`${f.split("/")[0].replace("index.html", "fr")}:${cards}`);
+	}
+	return out.join(",");
+});
+
+run("categorie: pages au format catalogue (cartes C5 avec vraie image, sans colonne sommaire)", () => {
+	const dir = path.join(dist, "categorie");
+	let n = 0;
+	const bad = /authors\/emmanuel|blog-placeholder|logo-a\.|favicon|pin-logo|\.svg(\?|$)/i;
+	for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+		if (!ent.isDirectory()) continue;
+		const h = fs.readFileSync(path.join(dir, ent.name, "index.html"), "utf-8");
+		if (!h.includes('id="rxm-lists"') || !h.includes("rx-cat")) throw new Error(`${ent.name}: gabarit catalogue absent`);
+		if (/<[a-z0-9]+\s[^>]*class="[^"]*\b(post-list|guide-sidebar)\b/.test(h)) throw new Error(`${ent.name}: ancienne liste ou colonne sommaire`);
+		const cards = h.match(/<a class="ac" href="[^"]+"><div class="ac-cover[^"]*">(?:<img src="[^"]*"|<svg)/g) || [];
+		const total = (h.match(/<a class="ac" href=/g) || []).length;
+		const want = Number((h.match(/(\d+) articles? dans cette/) || [])[1]);
+		if (!total || total !== want) throw new Error(`${ent.name}: ${total} cartes pour ${want} articles`);
+		for (const c of cards) {
+			const src = (c.match(/<img src="([^"]*)"/) || [])[1];
+			if (src && bad.test(src)) throw new Error(`${ent.name}: image auteur/logo ${src}`);
+		}
+		if (/tag=manuso06-21/.test(h)) throw new Error(`${ent.name}: ancien tag`);
+		n++;
+	}
+	if (n < 60) throw new Error(`seulement ${n} pages catégorie`);
+	return `${n} pages`;
+});
+
 run("dist: aucune phrase interne (déjà présent dans l'article, reprennent la sélection, lien /go/, TODO, ancien lien…)", () => {
 	// Règle Emmanuel 09/12/2026 : aucune phrase écrite pour l'équipe sur le site.
 	const patterns = [

@@ -85,6 +85,9 @@ for (const f of fs.readdirSync(path.join(assets, "hero2"))) {
 	fs.copyFileSync(path.join(assets, "hero2", f), path.join(distHero2, f));
 }
 run(py, "home_hero2_postbuild.py", [dist], massxfDir);
+// Accueil (coups de cœur A12, titres sur fond sombre) + pages /categorie/ au format catalogue : après home_hero2, avant zoom/search.
+run(py, "home_blocks_postbuild.py", [dist], massxfDir);
+run(py, "categorie_postbuild.py", [dist], massxfDir);
 // RELightbox : pages sans rxm-v1.js (gabarit natif, ex. 5 ans) -> chargeur en ligne si photos éligibles (aucune aujourd'hui). Avant search_postbuild (qui reste en dernier).
 run(py, "zoom_postbuild.py", [dist], massxfDir);
 // Recherche du site (overlay du header + /recherche/) : correctif d'affichage dans dist/pagefind/pagefind-ui.js + rx-search-images.json.
