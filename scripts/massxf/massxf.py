@@ -609,7 +609,7 @@ def tf_gt(s, url, L, rep):
         rep['notes'].append('éléments conservés tels quels : ' + ', '.join(names))
     # A9
     h1 = hero.select_one('h1')
-    lede = hero.select_one('.gt-lede')
+    lede = hero.select_one('.gt-lede, .gt-lede-pill')   # gabarit « refonte » (hero à bandes) : chapeau en pilule
     by = byline_html(hero)
     head = (f'<div class="ph-head" role="banner"><div class="ttl"><h1>{inner(h1)}</h1>' + (f'<span class="sub">{inner(lede)}</span>' if lede is not None and txt(lede) else '') +
             (f'<div class="by">{by}</div>' if by else '') + '</div></div>')

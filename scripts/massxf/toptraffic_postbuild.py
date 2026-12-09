@@ -261,6 +261,59 @@ def cta_pick(s, cx):
     return s
 
 
+# ---------------------------------------------------------------- gabarit natif « refonte » (page 5 ans) -> catalogue
+def unrefonte(s, cx):
+    """Retire les classes du thème natif « refonte » (cartes pastel, habillage mascotte) : le reste de la page suit le catalogue."""
+    for old, new in (('<body class="rxm catalog-pilot rxm-gt guide-tpl-body article-refonte--on">', '<body class="rxm catalog-pilot rxm-gt guide-tpl-body">'),
+                     ('<main class="guide-tpl guide-tpl--refonte"', '<main class="guide-tpl"')):
+        assert s.count(old) == 1, 'classe refonte introuvable : ' + old[:40]
+        s = s.replace(old, new)
+    cx.log.append('thème natif refonte retiré (cartes A14 blanches comme les autres guides)')
+    return s
+
+
+def tip_to_intro(s, cx):
+    """Encadré « Astuce » (mascotte) -> chapeau de section A14 (p.gt-section-intro), comme les autres guides par âge."""
+    m = re.search(r'<aside aria-label="Astuce" class="re-art re-mascot-tip">.*?</aside>', s, re.S); assert m, 'encadré Astuce'
+    ps = re.findall(r'<p>(.*?)</p>', m.group(0), re.S); assert len(ps) == 1, ps
+    s = s.replace(m.group(0), '', 1)
+    k = s.find('<section class="gt-points rxm-points">'); assert k > 0
+    j = s.find('</div>', k) + len('</div>')       # fin du bloc de titre .rxm-h
+    s = s[:j] + '<p class="gt-section-intro">%s</p>' % ps[0] + s[j:]
+    cx.removed += wcount('Astuce'); cx.log.append('encadré Astuce -> chapeau de section A14')
+    return s
+
+
+QUICK_CSS = ('<style id="tt-quick">.rxm .rxm-quick .gt-point .gt-point__icon{background:none!important;box-shadow:none!important;width:auto!important;height:auto!important;display:block!important;border-radius:0}'
+             '.rxm .rxm-quick .gt-point .gt-point__icon img{width:88px;height:88px;object-fit:contain;display:block}'
+             '@media (width>=900px){.rxm .rxm-quick .gt-points__grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}</style>')
+
+
+def quick_picks(s, cx):
+    """« Notre choix rapide » (liste mascotte) -> A1 + cartes A14 avec la vignette du produit ; textes et liens conservés."""
+    m = re.search(r'<section aria-labelledby="re-picks-title" class="re-art re-quick-picks-wrap">.*?</section>', s, re.S); assert m, 'notre choix rapide'
+    sec = BeautifulSoup(m.group(0), 'html.parser')
+    title = M.txt(sec.select_one('#re-picks-title'))
+    cards = ''
+    for li in sec.select('li.re-quick-picks__item--visual'):
+        im = li.select_one('img.re-quick-picks__thumb'); lab = li.select_one('.re-quick-picks__label'); txt = lab.find_next_sibling('span')
+        cards += ('<div class="gt-point"><span class="gt-point__icon"><img src="%s" alt="%s" width="120" height="120" loading="lazy" decoding="async" data-nozoom></span>'
+                  '<h3 class="gt-point__title">%s</h3><p class="gt-point__text">%s</p></div>' % (M.A(im['src']), M.A(im.get('alt', '')), M.E(M.txt(lab)), M.inner(txt)))
+    assert cards, 'aucun élément'
+    new = ('<section class="gt-points rxm-points rxm-quick" aria-labelledby="re-picks-title"><div class="rx rxm-h">' + M.st(M.E(title), 'ti-star', 'v', 're-picks-title')
+           + '</div><div class="rx"><div class="rxm-pts"><div class="gt-points__grid">' + cards + '</div></div></div></section>')
+    s = s.replace(m.group(0), new, 1).replace('</head>', QUICK_CSS + '</head>', 1)
+    cx.log.append('Notre choix rapide -> A1 + cartes A14 (%d)' % cards.count('class="gt-point"'))
+    return s
+
+
+def warning_to_prose(s, cx):
+    """Bandeau mascotte « À 5 ans, visez la simplicité… » -> carte de texte du catalogue (même texte)."""
+    m = re.search(r'<div class="re-warning-band re-warning-band--mascot" role="note">.*?<div class="re-warning-band__text">(.*?)</div></div>', s, re.S); assert m, 'bandeau'
+    s = s.replace(m.group(0), '<div class="gt-prose prose rx-prose rxm-card"><p>%s</p></div>' % m.group(1), 1)
+    cx.log.append('bandeau mascotte -> carte de texte'); return s
+
+
 def toc_add(s, cx, after_label, items):
     """Ajoute au sommaire des ancres vers des titres déjà présents dans la page."""
     i = s.find('<nav class="atoc"'); j = s.find('</nav>', i)
@@ -289,7 +342,7 @@ def sprite_fix(s):
     return s
 
 
-STEP_FN = dict(reword=reword, unlink_go=unlink_go, tables_all=tables_all, readalso=readalso, faq=faq, table_b1=table_b1, picks_b1=picks_b1, cta_pick=cta_pick, toc_add=toc_add)
+STEP_FN = dict(unrefonte=unrefonte, tip_to_intro=tip_to_intro, quick_picks=quick_picks, warning_to_prose=warning_to_prose, reword=reword, unlink_go=unlink_go, tables_all=tables_all, readalso=readalso, faq=faq, table_b1=table_b1, picks_b1=picks_b1, cta_pick=cta_pick, toc_add=toc_add)
 
 
 def run_page(dist, slug, steps, report):
