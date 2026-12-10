@@ -90,6 +90,10 @@ function inferFromSlug(slug) {
 		const cand = accept('/images/blog/osoyoo-sport-car-v1-unboxing/boite-osoyoo-sport-car-v1.webp');
 		if (cand) return cand;
 	}
+	if (s.includes('joy-pi-note')) {
+		const cand = accept('/images/blog/joy-pi-note-2-unboxing/boite-joy-pi-note-2.webp');
+		if (cand) return cand;
+	}
 	if (s.includes('codey')) return accept(PRESET_IMAGES.codeyRocky);
 	if (s.includes('cyberpi')) return accept(PRESET_IMAGES.cyberpi);
 	if (s.includes('raspberry')) return accept(PRESET_IMAGES.raspberry);
