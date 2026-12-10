@@ -180,7 +180,8 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 ) {
 	tutorialProducts = ['elegoo-robot-car', 'elegoo-penguin'];
 	tutorialGuide = { url: '/meilleur-robot-educatif-arduino-kit-choisir/', title: 'Guide : kits robot Arduino pour enfants' };
-} else if (categoryLower.some(c => c.includes('raspberry'))) {
+} else if (categoryLower.some(c => c.includes('raspberry')) && articleSlug !== 'unboxing-joy-pi-note-2-raspberry-pi-5') {
+	// Joy-Pi Note II : les deux Raspberry Pi 5 sont affichés dans l'article en cartes produit (ProductBox → A12).
 	tutorialProducts = ['raspberry-pi-5-8gb', 'raspberry-pi-5-4gb'];
 	tutorialGuide = { url: '/kit-raspberry-pi-5-complet/', title: 'Guide : kit Raspberry Pi 5 complet' };
 }

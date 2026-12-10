@@ -396,6 +396,12 @@ def prose_sections(prose, L, rep, toc_from_prose):
             continue
         if prods and node.name not in ('script',):
             card.append('<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n%d">' % len(prods) + ''.join(prods) + '</div></div>'); prods.clear()
+        if node.name == 'section' and 'gt-answer' in cl:
+            r = v1_answer(node, None, None, rep)  # A10 « La réponse en 30 secondes » dans un article de blog
+            if r:
+                flush_prods(); flush(); out.append(r[0])
+                if r[1].get('id'): toc.append((r[1]['id'], txt(r[1])))
+                continue
         if node.name == 'section' and 'gt-faq' in cl:
             f = faq_html(node, L, k)
             if f:
