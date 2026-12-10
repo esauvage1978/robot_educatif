@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-08T09:42:17.658Z",
-  "pageCount": 1106,
+  "pageCount": 1113,
   "outbound": {
     "/about/": [
       {
@@ -110,6 +110,10 @@
     ],
     "/ca/accessories/": [
       {
+        "href": "/ca/joy-pi-note-2-raspberry-pi-5-unboxing/",
+        "title": "Joy-Pi Note II unboxing: Joy-IT's Raspberry Pi 5 8 GB laptop workshop, very complete and very well made"
+      },
+      {
         "href": "/ca/price-drops/",
         "title": "Price Drops"
       },
@@ -124,10 +128,6 @@
       {
         "href": "/ca/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
         "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
-      },
-      {
-        "href": "/ca/price-drops/how-we-measure/",
-        "title": "HOW WE Measure"
       }
     ],
     "/ca/best-programmable-robot-for-kids/": [
@@ -150,12 +150,12 @@
         "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
       },
       {
-        "href": "/ca/price-drops/how-we-measure/",
-        "title": "HOW WE Measure"
+        "href": "/ca/joy-pi-note-2-raspberry-pi-5-unboxing/",
+        "title": "Joy-Pi Note II unboxing: Joy-IT's Raspberry Pi 5 8 GB laptop workshop, very complete and very well made"
       },
       {
-        "href": "/ca/price-drops/",
-        "title": "Price Drops"
+        "href": "/ca/price-drops/how-we-measure/",
+        "title": "HOW WE Measure"
       }
     ],
     "/ca/educational-robot-christmas-gifts-2026/": [
@@ -174,16 +174,30 @@
     ],
     "/ca/": [
       {
-        "href": "/ca/accessories/",
-        "title": "Accessories for the boards and robots already covered"
-      },
-      {
         "href": "/ca/smart-home/esp32-smart-home-project-ideas/",
         "title": "Esp32 Smart Home Project Ideas"
       },
       {
         "href": "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/",
         "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
+      },
+      {
+        "href": "/ca/black-friday/",
+        "title": "Black Friday 2026 — educational robots and smart home"
+      }
+    ],
+    "/ca/joy-pi-note-2-raspberry-pi-5-unboxing/": [
+      {
+        "href": "/ca/black-friday/",
+        "title": "Black Friday 2026 — educational robots and smart home"
+      },
+      {
+        "href": "/ca/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
+        "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
+      },
+      {
+        "href": "/ca/accessories/",
+        "title": "Accessories for the boards and robots already covered"
       }
     ],
     "/ca/price-drops/how-we-measure/": [
@@ -202,16 +216,16 @@
     ],
     "/ca/price-drops/": [
       {
-        "href": "/ca/black-friday/",
-        "title": "Black Friday 2026 — educational robots and smart home"
+        "href": "/ca/accessories/",
+        "title": "Accessories for the boards and robots already covered"
       },
       {
         "href": "/ca/best-programmable-robot-for-kids/",
         "title": "Best Programmable Robot FOR Kids"
       },
       {
-        "href": "/ca/accessories/",
-        "title": "Accessories for the boards and robots already covered"
+        "href": "/ca/joy-pi-note-2-raspberry-pi-5-unboxing/",
+        "title": "Joy-Pi Note II unboxing: Joy-IT's Raspberry Pi 5 8 GB laptop workshop, very complete and very well made"
       }
     ],
     "/ca/smart-home/esp32-smart-home-project-ideas/": [
@@ -230,16 +244,16 @@
     ],
     "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/": [
       {
+        "href": "/ca/smart-home/esp32-smart-home-project-ideas/",
+        "title": "Esp32 Smart Home Project Ideas"
+      },
+      {
+        "href": "/ca/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
+        "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
+      },
+      {
         "href": "/ca/educational-robot-christmas-gifts-2026/",
         "title": "Educational Robot Christmas Gifts 2026"
-      },
-      {
-        "href": "/ca/black-friday/",
-        "title": "Black Friday 2026 — educational robots and smart home"
-      },
-      {
-        "href": "/ca/best-programmable-robot-for-kids/",
-        "title": "Best Programmable Robot FOR Kids"
       }
     ],
     "/ca/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/": [
@@ -370,16 +384,16 @@
     ],
     "/de/ab-welchem-alter-programmieren-kinder/": [
       {
-        "href": "/de/smart-home/esp32-verkabelung-gpio-grundlagen/",
-        "title": "ESP32-Verkabelung: GPIO, 3,3 V, Pull-up"
-      },
-      {
         "href": "/de/smart-home/welche-smart-home-zentrale-fuer-einsteiger/",
         "title": "Welche Smart-Home-Zentrale für Einsteiger?"
       },
       {
         "href": "/de/robotik-geschenkideen-nach-alter/",
         "title": "Robotik-Geschenke nach Alter: Weihnachten, Geburtstag, Schulstart"
+      },
+      {
+        "href": "/de/lernroboter-7-jahre/",
+        "title": "Lernroboter mit 7 Jahren: Pfeile oder Blöcke"
       }
     ],
     "/de/angebote/ecovacs-weihnachtsaktion-2026/": [
@@ -402,12 +416,12 @@
         "title": "mBot-Aktivität: Entfernungen messen (Ultraschallsensor)"
       },
       {
-        "href": "/de/scratch-spiel-hintergrund-verschieben/",
-        "title": "Scratch: einen Hintergrund mit den Pfeiltasten verschieben"
+        "href": "/de/joy-pi-note-2-raspberry-pi-5-auspacken/",
+        "title": "Joy-Pi Note II ausgepackt: der Raspberry-Pi-5-Werkstattkoffer (8 GB) von Joy-IT, sehr vollständig und hervorragend verarbeitet"
       },
       {
-        "href": "/de/mblock-konto-erstellen/",
-        "title": "Ein mBlock-5-Konto anlegen"
+        "href": "/de/scratch-spiel-hintergrund-verschieben/",
+        "title": "Scratch: einen Hintergrund mit den Pfeiltasten verschieben"
       }
     ],
     "/de/anleitungen/": [
@@ -524,16 +538,16 @@
     ],
     "/de/bester-lernroboter-2026/": [
       {
+        "href": "/de/smart-home/esp32-verkabelung-gpio-grundlagen/",
+        "title": "ESP32-Verkabelung: GPIO, 3,3 V, Pull-up"
+      },
+      {
         "href": "/de/smart-home/garagentor-vernetzt/",
         "title": "Garagentor Vernetzt"
       },
       {
         "href": "/de/mbot-vs-lego-roboter/",
         "title": "mBot vs LEGO-Roboter: welcher ist besser?"
-      },
-      {
-        "href": "/de/smart-home/smart-home-einstieg-kompletter-leitfaden/",
-        "title": "Smart Home Einstieg: kompletter Leitfaden"
       }
     ],
     "/de/bester-programmierbarer-roboter-fuer-kinder/": [
@@ -648,6 +662,20 @@
         "title": "Lernroboter mit 6 Jahren: zur Einschulung"
       }
     ],
+    "/de/joy-pi-note-2-raspberry-pi-5-auspacken/": [
+      {
+        "href": "/de/smart-home/raspberry-pi-wetterstation-bme280/",
+        "title": "Wetterstation mit BME280 am Raspberry Pi und SQLite-Historie"
+      },
+      {
+        "href": "/de/smart-home/zigbee2mqtt-oder-zha-home-assistant/",
+        "title": "Zigbee2MQTT oder ZHA in Home Assistant: welche Lösung?"
+      },
+      {
+        "href": "/de/mblock-bluetooth-probleme/",
+        "title": "mBlock: mBot verbindet sich nicht per Bluetooth? So gehen Sie vor"
+      }
+    ],
     "/de/kaufberater/": [
       {
         "href": "/de/smart-home/raspberry-pi-tuersensor-benachrichtigung/",
@@ -658,8 +686,8 @@
         "title": "Arduino C Lektion 2: Datentypen, Variablen und Konstanten"
       },
       {
-        "href": "/de/smart-home/esp32-verkabelung-gpio-grundlagen/",
-        "title": "ESP32-Verkabelung: GPIO, 3,3 V, Pull-up"
+        "href": "/de/mblock-software-welche-waehlen/",
+        "title": "mBlock 5, App oder Python: welche Software für den mBot?"
       }
     ],
     "/de/lego-education-computer-science-ai-2026-spike-prime-alternativen/": [
@@ -2816,16 +2844,16 @@
     ],
     "/en/arduino-c-loops-and-timing/": [
       {
+        "href": "/en/joy-pi-note-2-raspberry-pi-5-unboxing/",
+        "title": "Joy-Pi Note II unboxing: Joy-IT's Raspberry Pi 5 8 GB laptop workshop, very complete and very well made"
+      },
+      {
         "href": "/en/arduino/",
         "title": "Arduino: kits and a C programming course"
       },
       {
         "href": "/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/",
         "title": "Compatibility Matrix Home Assistant Homey Zigbee Matter"
-      },
-      {
-        "href": "/en/mblock-bluetooth-troubleshooting/",
-        "title": "mBlock Bluetooth not connecting? A step-by-step fix for mBot"
       }
     ],
     "/en/arduino-c-sketch-structure-serial/": [
@@ -2936,8 +2964,8 @@
         "title": "Robotics kit for adult beginners: what to choose in 2026"
       },
       {
-        "href": "/en/partnership/",
-        "title": "Partnership"
+        "href": "/en/python-intermediate-course/",
+        "title": "Intermediate Python: six lessons"
       }
     ],
     "/en/best-robot-for-a-10-year-old/": [
@@ -3292,16 +3320,16 @@
     ],
     "/en/educational-robot-200-500-guide/": [
       {
+        "href": "/en/joy-pi-note-2-raspberry-pi-5-unboxing/",
+        "title": "Joy-Pi Note II unboxing: Joy-IT's Raspberry Pi 5 8 GB laptop workshop, very complete and very well made"
+      },
+      {
         "href": "/en/cheap-educational-robot-tradeoffs/",
         "title": "A cheap educational robot: what to accept, and what to avoid"
       },
       {
         "href": "/en/smart-home/error/homey-pro-red-ring-recovery/",
         "title": "Homey Pro : recovery eMMC (anneau rouge)"
-      },
-      {
-        "href": "/en/smart-home/zigbee2mqtt-vs-zha-home-assistant/",
-        "title": "Zigbee2MQTT or ZHA for Home Assistant: which to choose"
       }
     ],
     "/en/educational-robot-500-1000/": [
@@ -3404,16 +3432,16 @@
     ],
     "/en/educational-robots-2026-2027-calendar-buying-guide/": [
       {
+        "href": "/en/best-robot-for-an-8-year-old/",
+        "title": "Best coding robot for an 8-year-old"
+      },
+      {
         "href": "/en/matatalab-brand/",
         "title": "Matatalab: our take on the brand (Tale-Bot Pro tested)"
       },
       {
         "href": "/en/smart-home/error/homey-pro-red-ring-recovery/",
         "title": "Homey Pro : recovery eMMC (anneau rouge)"
-      },
-      {
-        "href": "/en/smart-home/zigbee2mqtt-vs-zha-home-assistant/",
-        "title": "Zigbee2MQTT or ZHA for Home Assistant: which to choose"
       }
     ],
     "/en/eilik-desktop-companion/": [
@@ -3526,6 +3554,20 @@
       {
         "href": "/en/osoyoo-sport-car-v1-assembly-wiring/",
         "title": "OSOYOO Sport Car V1.0: assembly and wiring (lesson 1, build notes)"
+      }
+    ],
+    "/en/joy-pi-note-2-raspberry-pi-5-unboxing/": [
+      {
+        "href": "/en/arduino-c-loops-and-timing/",
+        "title": "Arduino C: loops and timing (delay vs millis)"
+      },
+      {
+        "href": "/en/scratch-activity-square/",
+        "title": "How to draw a square in Scratch (easy activity)"
+      },
+      {
+        "href": "/en/python-intermediate-course/",
+        "title": "Intermediate Python: six lessons"
       }
     ],
     "/en/learn-to-code/": [
@@ -3698,16 +3740,16 @@
     ],
     "/en/mblock-bluetooth-troubleshooting/": [
       {
-        "href": "/en/arduino-c-loops-and-timing/",
-        "title": "Arduino C: loops and timing (delay vs millis)"
-      },
-      {
         "href": "/en/best-robot-for-an-8-year-old/",
         "title": "Best coding robot for an 8-year-old"
       },
       {
         "href": "/en/python-course/",
         "title": "Python for beginners: 10 lessons"
+      },
+      {
+        "href": "/en/deals/elegoo-christmas-sale-2026/",
+        "title": "Elegoo Christmas Sale 2026"
       }
     ],
     "/en/mblock-online-no-install/": [
@@ -4318,12 +4360,12 @@
         "title": "Best coding robot for a 14-year-old"
       },
       {
-        "href": "/en/lego-education-computer-science-ai-2026-spike-prime-alternatives/",
-        "title": "LEGO Education Computer Science & AI (2026): price and Spike alternatives"
+        "href": "/en/joy-pi-note-2-raspberry-pi-5-unboxing/",
+        "title": "Joy-Pi Note II unboxing: Joy-IT's Raspberry Pi 5 8 GB laptop workshop, very complete and very well made"
       },
       {
-        "href": "/en/smart-home/error/shelly-offline/",
-        "title": "Shelly — « Device offline » / injoignable"
+        "href": "/en/lego-education-computer-science-ai-2026-spike-prime-alternatives/",
+        "title": "LEGO Education Computer Science & AI (2026): price and Spike alternatives"
       }
     ],
     "/en/python-conditions-if-else/": [
@@ -4686,8 +4728,8 @@
         "title": "Sonoff ZBMini-L2 — clignotement LED (sans neutre / charge < 3 W)"
       },
       {
-        "href": "/en/learn-to-code/",
-        "title": "Learn to code: Python, Arduino and robots"
+        "href": "/en/partners/",
+        "title": "Partners"
       }
     ],
     "/en/python-lists-and-strings/": [
@@ -6206,8 +6248,8 @@
         "title": "Python Battleship (4/6): shots and grid marks"
       },
       {
-        "href": "/en/partners/",
-        "title": "Partners"
+        "href": "/en/smart-home/error/aqara-interview-sleep/",
+        "title": "Aqara — interview failed (capteur endormi)"
       }
     ],
     "/en/which-educational-robot-by-age/": [
@@ -6244,12 +6286,12 @@
         "title": "Matatalab: nuestra opinión sobre la marca (Tale-Bot Pro probado)"
       },
       {
-        "href": "/es/robot-programable-14-anos/",
-        "title": "Robot programable para 14 años"
+        "href": "/es/unboxing-joy-pi-note-2-raspberry-pi-5/",
+        "title": "Unboxing Joy-Pi Note II: el maletín-taller Raspberry Pi 5 de 8 GB de Joy-IT, muy completo y de muy buena factura"
       },
       {
-        "href": "/es/conecta-4-python-3-turnos/",
-        "title": "Conecta 4 en Python, capítulo 3: columnas y turnos"
+        "href": "/es/robot-programable-14-anos/",
+        "title": "Robot programable para 14 años"
       }
     ],
     "/es/accesorios-mbot-por-donde-empezar/": [
@@ -6294,12 +6336,12 @@
         "title": "Domótica para principiantes: ¿por dónde empezar en 2026?"
       },
       {
-        "href": "/es/python-condiciones-if-else/",
-        "title": "Condiciones Python: if, elif, else — lección 4 (20 ejercicios)"
+        "href": "/es/unboxing-joy-pi-note-2-raspberry-pi-5/",
+        "title": "Unboxing Joy-Pi Note II: el maletín-taller Raspberry Pi 5 de 8 GB de Joy-IT, muy completo y de muy buena factura"
       },
       {
-        "href": "/es/domotica/proyectos/porton-electrico-desde-el-telefono/",
-        "title": "Abrir un portón eléctrico desde el teléfono"
+        "href": "/es/python-condiciones-if-else/",
+        "title": "Condiciones Python: if, elif, else — lección 4 (20 ejercicios)"
       }
     ],
     "/es/actividad-mbot-detector-intrusion/": [
@@ -8248,6 +8290,20 @@
         "title": "Robot programable para niños de 10 años: mejores opciones (2026)"
       }
     ],
+    "/es/unboxing-joy-pi-note-2-raspberry-pi-5/": [
+      {
+        "href": "/es/robot-programable-8-anos/",
+        "title": "Robot programable para 8 años: bloques y sensores"
+      },
+      {
+        "href": "/es/domotica/codigos-error-solucion-zigbee-home-assistant-shelly/",
+        "title": "Codigos Error Solucion Zigbee Home Assistant Shelly"
+      },
+      {
+        "href": "/es/robot-programable-10-anos/",
+        "title": "Robot programable para niños de 10 años: mejores opciones (2026)"
+      }
+    ],
     "/es/unboxing-osoyoo-sport-car-v1/": [
       {
         "href": "/es/mbot3-fecha-lanzamiento-rumores-mbot2-rover-alternativas/",
@@ -8944,16 +9000,16 @@
     ],
     "/it/domotica/progetti/": [
       {
-        "href": "/it/python-packaging-pyproject/",
-        "title": "pyproject.toml: packaging Python moderno (guida)"
-      },
-      {
         "href": "/it/domotica/aggiornamenti-ota-esphome/",
         "title": "Aggiornamenti OTA ESPHome senza cavo"
       },
       {
         "href": "/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/",
         "title": "Prova del Heatzy Pilote Pro: installazione su filo pilota e controllo con Homey Pro"
+      },
+      {
+        "href": "/it/domotica/esp32-esphome-sensore-temperatura/",
+        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant"
       }
     ],
     "/it/domotica/progetti-esp32-domotica/": [
@@ -9946,8 +10002,8 @@
         "title": "Prova del Heatzy Pilote Pro: installazione su filo pilota e controllo con Homey Pro"
       },
       {
-        "href": "/it/domotica/progetti/",
-        "title": "Progetti"
+        "href": "/it/unboxing-joy-pi-note-2-raspberry-pi-5/",
+        "title": "Unboxing Joy-Pi Note II: la valigetta-laboratorio Raspberry Pi 5 da 8 GB di Joy-IT, molto completa e di ottima fattura"
       }
     ],
     "/it/python-pathlib/": [
@@ -10030,8 +10086,8 @@
         "title": "Attività mBot: far scorrere un testo sulla matrice LED"
       },
       {
-        "href": "/it/utilizzo-osoyoo-sport-car-v1/",
-        "title": "OSOYOO Sport Car V1.0: presa in mano, primo programma Arduino e test dello sterzo"
+        "href": "/it/unboxing-joy-pi-note-2-raspberry-pi-5/",
+        "title": "Unboxing Joy-Pi Note II: la valigetta-laboratorio Raspberry Pi 5 da 8 GB di Joy-IT, molto completa e di ottima fattura"
       }
     ],
     "/it/regalo-natale-robot-educativo-2026/": [
@@ -10328,6 +10384,20 @@
         "title": "Raspberry Pi: il nostro parere sul marchio"
       }
     ],
+    "/it/unboxing-joy-pi-note-2-raspberry-pi-5/": [
+      {
+        "href": "/it/python-packaging-pyproject/",
+        "title": "pyproject.toml: packaging Python moderno (guida)"
+      },
+      {
+        "href": "/it/robot-programmabile-7-anni/",
+        "title": "Robot programmabile a 7 anni: frecce o blocchi"
+      },
+      {
+        "href": "/it/mbot-recensione-vale-la-pena/",
+        "title": "Recensione mBot 2026: conviene comprarlo per un bambino?"
+      }
+    ],
     "/it/unboxing-osoyoo-sport-car-v1/": [
       {
         "href": "/it/mbot3-data-uscita-voci-mbot2-rover-alternative/",
@@ -10416,8 +10486,8 @@
         "title": "Error"
       },
       {
-        "href": "/nl/mblock-software-welke-kiezen/",
-        "title": "mBlock 5, app of Python: welke software voor de mBot?"
+        "href": "/nl/unboxing-joy-pi-note-2-raspberry-pi-5/",
+        "title": "Unboxing Joy-Pi Note II: de Raspberry Pi 5-werkplaatskoffer (8 GB) van Joy-IT, zeer compleet en uitstekend afgewerkt"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -10478,6 +10548,10 @@
         "title": "Slimme garagedeur: NodOn-relais en Homey Pro"
       },
       {
+        "href": "/nl/unboxing-joy-pi-note-2-raspberry-pi-5/",
+        "title": "Unboxing Joy-Pi Note II: de Raspberry Pi 5-werkplaatskoffer (8 GB) van Joy-IT, zeer compleet en uitstekend afgewerkt"
+      },
+      {
         "href": "/nl/smart-home/esp32-projects/",
         "title": "Esp32 Projects"
       },
@@ -10488,10 +10562,6 @@
       {
         "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
         "title": "Elegoo Kerst Sale 2026"
-      },
-      {
-        "href": "/nl/adverteren/",
-        "title": "Adverteren"
       }
     ],
     "/nl/garage-deur-nodon-homey/": [
@@ -10724,8 +10794,8 @@
         "title": "mBot vs LEGO-robot: welke is beter?"
       },
       {
-        "href": "/nl/",
-        "title": "Educatieve robots — gidsen, robots en programmeren"
+        "href": "/nl/unboxing-joy-pi-note-2-raspberry-pi-5/",
+        "title": "Unboxing Joy-Pi Note II: de Raspberry Pi 5-werkplaatskoffer (8 GB) van Joy-IT, zeer compleet en uitstekend afgewerkt"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -10760,16 +10830,16 @@
     ],
     "/nl/prijsdalingen/": [
       {
+        "href": "/nl/unboxing-joy-pi-note-2-raspberry-pi-5/",
+        "title": "Unboxing Joy-Pi Note II: de Raspberry Pi 5-werkplaatskoffer (8 GB) van Joy-IT, zeer compleet en uitstekend afgewerkt"
+      },
+      {
         "href": "/nl/mblock-software-welke-kiezen/",
         "title": "mBlock 5, app of Python: welke software voor de mBot?"
       },
       {
         "href": "/nl/smart-home/error/",
         "title": "Error"
-      },
-      {
-        "href": "/nl/smart-home/topics/",
-        "title": "Topics"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -10782,16 +10852,16 @@
     ],
     "/nl/smart-home/error/": [
       {
+        "href": "/nl/unboxing-joy-pi-note-2-raspberry-pi-5/",
+        "title": "Unboxing Joy-Pi Note II: de Raspberry Pi 5-werkplaatskoffer (8 GB) van Joy-IT, zeer compleet en uitstekend afgewerkt"
+      },
+      {
         "href": "/nl/smart-home/topics/",
         "title": "Topics"
       },
       {
         "href": "/nl/partners/aosu-da/",
         "title": "Aosu DA"
-      },
-      {
-        "href": "/nl/heatzy-pilote-pro-test-stuurdraad-homey/",
-        "title": "Heatzy Pilote Pro getest: installatie op de stuurdraad en bediening met Homey Pro"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -10830,12 +10900,34 @@
         "title": "Heatzy Pilote Pro getest: installatie op de stuurdraad en bediening met Homey Pro"
       },
       {
+        "href": "/nl/unboxing-joy-pi-note-2-raspberry-pi-5/",
+        "title": "Unboxing Joy-Pi Note II: de Raspberry Pi 5-werkplaatskoffer (8 GB) van Joy-IT, zeer compleet en uitstekend afgewerkt"
+      },
+      {
         "href": "/nl/mbot-vs-lego-robot/",
         "title": "mBot vs LEGO-robot: welke is beter?"
       },
       {
-        "href": "/nl/mblock-software-welke-kiezen/",
-        "title": "mBlock 5, app of Python: welke software voor de mBot?"
+        "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
+        "title": "Ecovacs Kerstactie 2026"
+      },
+      {
+        "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
+        "title": "Elegoo Kerst Sale 2026"
+      }
+    ],
+    "/nl/unboxing-joy-pi-note-2-raspberry-pi-5/": [
+      {
+        "href": "/nl/kerstcadeau-leerrobot-2026/",
+        "title": "Kerstcadeau Leerrobot 2026"
+      },
+      {
+        "href": "/nl/mbot-vs-lego-robot/",
+        "title": "mBot vs LEGO-robot: welke is beter?"
+      },
+      {
+        "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
+        "title": "Beste Programmeerbare Robot Voor Kinderen"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -11172,16 +11264,16 @@
     ],
     "/uk/black-friday/": [
       {
+        "href": "/uk/smart-home/esp32-smart-home-project-ideas/",
+        "title": "Esp32 Smart Home Project Ideas"
+      },
+      {
+        "href": "/uk/joy-pi-note-2-raspberry-pi-5-unboxing/",
+        "title": "Joy-Pi Note II unboxing: Joy-IT's Raspberry Pi 5 8 GB laptop workshop, very complete and very well made"
+      },
+      {
         "href": "/uk/best-programmable-robot-for-kids/",
         "title": "Best Programmable Robot FOR Kids"
-      },
-      {
-        "href": "/uk/educational-robot-christmas-gifts-2026/",
-        "title": "Educational Robot Christmas Gifts 2026"
-      },
-      {
-        "href": "/uk/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
-        "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
       }
     ],
     "/uk/educational-robot-christmas-gifts-2026/": [
@@ -11196,10 +11288,6 @@
       {
         "href": "/uk/accessories/",
         "title": "Accessories for the boards and robots already covered"
-      },
-      {
-        "href": "/uk/smart-home/esp32-smart-home-project-ideas/",
-        "title": "Esp32 Smart Home Project Ideas"
       }
     ],
     "/uk/": [
@@ -11214,6 +11302,20 @@
       {
         "href": "/uk/price-drops/",
         "title": "Price Drops"
+      }
+    ],
+    "/uk/joy-pi-note-2-raspberry-pi-5-unboxing/": [
+      {
+        "href": "/uk/black-friday/",
+        "title": "Black Friday 2026 — educational robots and smart home"
+      },
+      {
+        "href": "/uk/price-drops/how-we-measure/",
+        "title": "HOW WE Measure"
+      },
+      {
+        "href": "/uk/smart-home/esp32-smart-home-project-ideas/",
+        "title": "Esp32 Smart Home Project Ideas"
       }
     ],
     "/uk/price-drops/how-we-measure/": [
@@ -11254,36 +11356,36 @@
         "title": "HOW WE Measure"
       },
       {
-        "href": "/uk/price-drops/",
-        "title": "Price Drops"
+        "href": "/uk/joy-pi-note-2-raspberry-pi-5-unboxing/",
+        "title": "Joy-Pi Note II unboxing: Joy-IT's Raspberry Pi 5 8 GB laptop workshop, very complete and very well made"
       }
     ],
     "/uk/smart-home/gmktec-m6-ultra-home-assistant-server/": [
       {
-        "href": "/uk/smart-home/esp32-smart-home-project-ideas/",
-        "title": "Esp32 Smart Home Project Ideas"
+        "href": "/uk/black-friday/",
+        "title": "Black Friday 2026 — educational robots and smart home"
+      },
+      {
+        "href": "/uk/price-drops/",
+        "title": "Price Drops"
       },
       {
         "href": "/uk/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
         "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
-      },
-      {
-        "href": "/uk/black-friday/",
-        "title": "Black Friday 2026 — educational robots and smart home"
       }
     ],
     "/uk/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/": [
       {
-        "href": "/uk/black-friday/",
-        "title": "Black Friday 2026 — educational robots and smart home"
+        "href": "/uk/joy-pi-note-2-raspberry-pi-5-unboxing/",
+        "title": "Joy-Pi Note II unboxing: Joy-IT's Raspberry Pi 5 8 GB laptop workshop, very complete and very well made"
       },
       {
-        "href": "/uk/smart-home/esp32-smart-home-project-ideas/",
-        "title": "Esp32 Smart Home Project Ideas"
+        "href": "/uk/price-drops/how-we-measure/",
+        "title": "HOW WE Measure"
       },
       {
-        "href": "/uk/smart-home/gmktec-m6-ultra-home-assistant-server/",
-        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
+        "href": "/uk/price-drops/",
+        "title": "Price Drops"
       }
     ],
     "/10-projets-mbot-gratuits-classe-faciles/": [
@@ -16520,19 +16622,23 @@
     ],
     "/uk/arduino-c-loops-and-timing/": [
       {
+        "href": "/uk/joy-pi-note-2-raspberry-pi-5-unboxing/",
+        "title": "Joy-Pi Note II unboxing: Joy-IT's Raspberry Pi 5 8 GB laptop workshop, very complete and very well made"
+      },
+      {
         "href": "/uk/arduino/",
         "title": "Arduino"
       },
       {
         "href": "/uk/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/",
         "title": "Compatibility Matrix Home Assistant Homey Zigbee Matter"
-      },
-      {
-        "href": "/uk/mblock-bluetooth-troubleshooting/",
-        "title": "Mblock Bluetooth Troubleshooting"
       }
     ],
     "/ca/arduino-c-loops-and-timing/": [
+      {
+        "href": "/ca/joy-pi-note-2-raspberry-pi-5-unboxing/",
+        "title": "Joy-Pi Note II unboxing: Joy-IT's Raspberry Pi 5 8 GB laptop workshop, very complete and very well made"
+      },
       {
         "href": "/ca/arduino/",
         "title": "Arduino"
@@ -16540,10 +16646,6 @@
       {
         "href": "/ca/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/",
         "title": "Compatibility Matrix Home Assistant Homey Zigbee Matter"
-      },
-      {
-        "href": "/ca/mblock-bluetooth-troubleshooting/",
-        "title": "Mblock Bluetooth Troubleshooting"
       }
     ],
     "/uk/arduino-c-sketch-structure-serial/": [
@@ -16724,8 +16826,8 @@
         "title": "Robotics KIT FOR Adult Beginners"
       },
       {
-        "href": "/uk/partnership/",
-        "title": "Partnership"
+        "href": "/uk/python-intermediate-course/",
+        "title": "Python Intermediate Course"
       }
     ],
     "/ca/best-python-programmable-robot/": [
@@ -16738,8 +16840,8 @@
         "title": "Robotics KIT FOR Adult Beginners"
       },
       {
-        "href": "/ca/partnership/",
-        "title": "Partnership"
+        "href": "/ca/python-intermediate-course/",
+        "title": "Python Intermediate Course"
       }
     ],
     "/uk/best-robot-for-a-10-year-old/": [
@@ -17408,19 +17510,23 @@
     ],
     "/uk/educational-robot-200-500-guide/": [
       {
+        "href": "/uk/joy-pi-note-2-raspberry-pi-5-unboxing/",
+        "title": "Joy-Pi Note II unboxing: Joy-IT's Raspberry Pi 5 8 GB laptop workshop, very complete and very well made"
+      },
+      {
         "href": "/uk/cheap-educational-robot-tradeoffs/",
         "title": "Cheap Educational Robot Tradeoffs"
       },
       {
         "href": "/uk/smart-home/error/homey-pro-red-ring-recovery/",
         "title": "Homey PRO RED Ring Recovery"
-      },
-      {
-        "href": "/uk/smart-home/zigbee2mqtt-vs-zha-home-assistant/",
-        "title": "Zigbee2mqtt VS ZHA Home Assistant"
       }
     ],
     "/ca/educational-robot-200-500-guide/": [
+      {
+        "href": "/ca/joy-pi-note-2-raspberry-pi-5-unboxing/",
+        "title": "Joy-Pi Note II unboxing: Joy-IT's Raspberry Pi 5 8 GB laptop workshop, very complete and very well made"
+      },
       {
         "href": "/ca/cheap-educational-robot-tradeoffs/",
         "title": "Cheap Educational Robot Tradeoffs"
@@ -17428,10 +17534,6 @@
       {
         "href": "/ca/smart-home/error/homey-pro-red-ring-recovery/",
         "title": "Homey PRO RED Ring Recovery"
-      },
-      {
-        "href": "/ca/smart-home/zigbee2mqtt-vs-zha-home-assistant/",
-        "title": "Zigbee2mqtt VS ZHA Home Assistant"
       }
     ],
     "/uk/educational-robot-500-1000/": [
@@ -17604,19 +17706,23 @@
     ],
     "/uk/educational-robots-2026-2027-calendar-buying-guide/": [
       {
+        "href": "/uk/best-robot-for-an-8-year-old/",
+        "title": "Best Robot FOR AN 8 Year OLD"
+      },
+      {
         "href": "/uk/matatalab-brand/",
         "title": "Matatalab Brand"
       },
       {
         "href": "/uk/smart-home/error/homey-pro-red-ring-recovery/",
         "title": "Homey PRO RED Ring Recovery"
-      },
-      {
-        "href": "/uk/smart-home/zigbee2mqtt-vs-zha-home-assistant/",
-        "title": "Zigbee2mqtt VS ZHA Home Assistant"
       }
     ],
     "/ca/educational-robots-2026-2027-calendar-buying-guide/": [
+      {
+        "href": "/ca/best-robot-for-an-8-year-old/",
+        "title": "Best Robot FOR AN 8 Year OLD"
+      },
       {
         "href": "/ca/matatalab-brand/",
         "title": "Matatalab Brand"
@@ -17624,10 +17730,6 @@
       {
         "href": "/ca/smart-home/error/homey-pro-red-ring-recovery/",
         "title": "Homey PRO RED Ring Recovery"
-      },
-      {
-        "href": "/ca/smart-home/zigbee2mqtt-vs-zha-home-assistant/",
-        "title": "Zigbee2mqtt VS ZHA Home Assistant"
       }
     ],
     "/uk/eilik-desktop-companion/": [
@@ -18164,10 +18266,6 @@
     ],
     "/uk/mblock-bluetooth-troubleshooting/": [
       {
-        "href": "/uk/arduino-c-loops-and-timing/",
-        "title": "Arduino C Loops AND Timing"
-      },
-      {
         "href": "/uk/best-robot-for-an-8-year-old/",
         "title": "Best Robot FOR AN 8 Year OLD"
       },
@@ -18177,10 +18275,6 @@
       }
     ],
     "/ca/mblock-bluetooth-troubleshooting/": [
-      {
-        "href": "/ca/arduino-c-loops-and-timing/",
-        "title": "Arduino C Loops AND Timing"
-      },
       {
         "href": "/ca/best-robot-for-an-8-year-old/",
         "title": "Best Robot FOR AN 8 Year OLD"
@@ -19336,8 +19430,8 @@
         "title": "Best Robot FOR A 14 Year OLD"
       },
       {
-        "href": "/uk/lego-education-computer-science-ai-2026-spike-prime-alternatives/",
-        "title": "Lego Education Computer Science AI 2026 Spike Prime Alternatives"
+        "href": "/uk/joy-pi-note-2-raspberry-pi-5-unboxing/",
+        "title": "Joy-Pi Note II unboxing: Joy-IT's Raspberry Pi 5 8 GB laptop workshop, very complete and very well made"
       }
     ],
     "/ca/python-battleship-course/": [
@@ -19346,8 +19440,8 @@
         "title": "Best Robot FOR A 14 Year OLD"
       },
       {
-        "href": "/ca/lego-education-computer-science-ai-2026-spike-prime-alternatives/",
-        "title": "Lego Education Computer Science AI 2026 Spike Prime Alternatives"
+        "href": "/ca/joy-pi-note-2-raspberry-pi-5-unboxing/",
+        "title": "Joy-Pi Note II unboxing: Joy-IT's Raspberry Pi 5 8 GB laptop workshop, very complete and very well made"
       }
     ],
     "/uk/python-conditions-if-else/": [
@@ -20060,8 +20154,8 @@
         "title": "Sonoff Zbmini L2 LED Blink"
       },
       {
-        "href": "/uk/learn-to-code/",
-        "title": "Learn TO Code"
+        "href": "/uk/partners/",
+        "title": "Partners"
       }
     ],
     "/ca/python-journal-course/": [
@@ -20074,8 +20168,8 @@
         "title": "Sonoff Zbmini L2 LED Blink"
       },
       {
-        "href": "/ca/learn-to-code/",
-        "title": "Learn TO Code"
+        "href": "/ca/partners/",
+        "title": "Partners"
       }
     ],
     "/uk/python-lists-and-strings/": [
@@ -23008,8 +23102,8 @@
         "title": "Python Battleship 4 Shots"
       },
       {
-        "href": "/uk/partners/",
-        "title": "Partners"
+        "href": "/uk/smart-home/error/aqara-interview-sleep/",
+        "title": "Aqara Interview Sleep"
       }
     ],
     "/ca/when-to-start-coding-with-kids/": [
@@ -23022,8 +23116,8 @@
         "title": "Python Battleship 4 Shots"
       },
       {
-        "href": "/ca/partners/",
-        "title": "Partners"
+        "href": "/ca/smart-home/error/aqara-interview-sleep/",
+        "title": "Aqara Interview Sleep"
       }
     ],
     "/uk/which-educational-robot-by-age/": [
@@ -25212,7 +25306,7 @@
     ]
   },
   "stats": {
-    "pagesWithSupplement": 1670,
+    "pagesWithSupplement": 1677,
     "b09InKnown": 61
   }
 }
