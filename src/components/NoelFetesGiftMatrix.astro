@@ -6,6 +6,8 @@ import { catalogForMarket } from '../lib/marketProducts.mjs';
 interface Props {
 	market?: string;
 	locale?: string;
+	/** Dans le corps d'un article : titres et fiches produit directement dans le contenu (sans encadré), pour le rendu catalogue en grille pleine largeur. */
+	flat?: boolean;
 }
 
 const pathname = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
@@ -132,7 +134,30 @@ const COPY = {
 };
 
 const c = COPY[locale] || COPY.fr;
+const flat = Astro.props.flat === true;
+const budgetHeading = locale === 'fr' ? 'Par budget' : locale === 'de' ? 'Nach Budget' : locale === 'it' ? 'Per budget' : locale === 'es' ? 'Por presupuesto' : locale === 'nl' ? 'Per budget' : 'By budget';
 ---
+
+{flat ? (
+<Fragment>
+	<h2 id="noel-matrix-title">{c.h2}</h2>
+	<p class="noel-matrix-lead">{c.lead}</p>
+	{priceMention && <p class="amazon-price-mention">{priceMention}</p>}
+	{c.ages.map((block) => (
+		<Fragment>
+			<h3 id={`noel-age-${block.id}`}>{block.title}</h3>
+			<ComparisonTable variant="cards" flat market={market} locale={locale} title="" products={block.products} />
+		</Fragment>
+	))}
+	<h3>{budgetHeading}</h3>
+	{c.budgets.map((block) => (
+		<Fragment>
+			<h4>{block.title}</h4>
+			<ComparisonTable variant="cards" flat market={market} locale={locale} title="" products={block.products} />
+		</Fragment>
+	))}
+</Fragment>
+) : (
 
 <section class="noel-matrix" aria-labelledby="noel-matrix-title">
 	<h2 id="noel-matrix-title">{c.h2}</h2>
@@ -154,6 +179,7 @@ const c = COPY[locale] || COPY.fr;
 		</div>
 	))}
 </section>
+)}
 
 <style>
 	.noel-matrix {

@@ -31,6 +31,8 @@ interface Props {
 	withoutPartnerShops?: boolean;
 	/** Ancre HTML pour lien « Voir le comparatif » depuis le haut de page. */
 	anchorId?: string;
+	/** Avec `variant="cards"` : n'émet que les fiches produit (sans conteneur, titre ni mention de prix), pour qu'elles soient enfants directs du contenu de l'article. */
+	flat?: boolean;
 }
 
 const pathname = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
@@ -53,6 +55,7 @@ const {
 	variant = 'table',
 	withoutPartnerShops = false,
 	anchorId = '',
+	flat = false,
 } = Astro.props;
 
 const catalogMap = catalog || {};
@@ -107,7 +110,35 @@ const showCultura = cfg.showCultura;
 const showPartner = market === 'fr';
 ---
 
-<div
+{flat && variant === 'cards' ? (
+<Fragment>
+		{products.map((product) => {
+		const langs = Array.isArray(product.languages)
+			? product.languages
+			: Array.isArray(product.programming)
+				? product.programming
+				: [];
+		const pros = Array.isArray(product.pros) ? product.pros : [];
+		const cons = Array.isArray(product.cons) && product.cons.length > 0 ? product.cons : undefined;
+		const description = locale === 'fr' ? product.description || '' : '';
+		return (
+			<ProductBox
+				id={product.id}
+				name={displayName(product)}
+				badge={product.displayBadge || ''}
+				description={description}
+				pros={pros}
+				cons={cons}
+				ages={product.ages || product.ageRange || ''}
+				languages={langs}
+				layout="stack"
+				partnerUrl={showPartner ? product.partnerUrl || '' : ''}
+				culturaUrl={showCultura ? product.culturaUrl || '' : ''}
+			/>
+		);
+	})}
+</Fragment>
+) : (<div
 	id={anchorId || undefined}
 	class:list={['comparison-container', variant === 'cards' && 'comparison-container--cards']}
 >
@@ -242,6 +273,7 @@ const showPartner = market === 'fr';
 	)}
 	{priceMentionText && <p class="amazon-price-mention">{priceMentionText}</p>}
 </div>
+)}
 
 <style>
 	.comparison-container {
