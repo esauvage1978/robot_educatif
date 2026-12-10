@@ -28,9 +28,8 @@ relatedLinks:
     href: "/raspberry-pi-ou-kit-robot-ado-guide/"
 ---
 
-import '../../styles/article-refonte.css';
 import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
-import QuickAnswer from '../../components/article/QuickAnswer.astro';
+import ProductBox from '../../components/ProductBox.astro';
 
 export const DIMS = {"moteur-courant-continu-helice-joy-pi-note-2": [1200, 900], "joy-pi-note-2-sous-housse-dans-coffret": [1200, 900], "moteur-pas-a-pas-joy-pi-note-2": [1200, 900], "souris-sans-fil-joy-pi-note-2": [1200, 1600], "telecommande-infrarouge-joy-pi-note-2": [1200, 1600], "raspberry-pi-5-8-go-carte-nue": [1200, 900], "resistances-joy-pi-note-2": [1200, 900], "boite-raspberry-pi-5-8-go": [1200, 900], "carte-microsd-pny-32-go": [1200, 900], "leds-joy-pi-note-2": [1200, 900], "coffret-mousse-ouvert-joy-pi-note-2": [1200, 900], "planche-autocollants-clavier-joy-pi-note-2": [1200, 900], "composants-discrets-joy-pi-note-2": [1200, 900], "joy-pi-note-2-ouvert-clavier-qwertz": [1200, 1600], "platine-capteurs-joy-pi-note-2": [1200, 900], "alimentation-5v-5a-joy-pi-note-2": [1200, 900], "logement-tiroir-lateral-joy-pi-note-2": [1200, 900], "tranche-clavier-voyants-micro-usb-joy-pi-note-2": [1200, 900], "livrets-guide-joy-it-joy-pi-note-2": [1200, 900], "compartiment-arriere-vide-joy-pi-note-2": [1200, 900], "tiroir-lateral-retire-joy-pi-note-2": [1200, 900], "boite-joy-pi-note-2": [1200, 900], "cables-dupont-barrettes-joy-pi-note-2": [1200, 900], "badge-rfid-tournevis-lecteur-sd-joy-pi-note-2": [1200, 900], "raspberry-pi-5-monte-joy-pi-note-2": [1200, 900], "notice-montage-raspberry-pi-joy-pi-note-2": [1200, 900], "servomoteur-accessoires-joy-pi-note-2": [1200, 900]};
 export const IMG = '/images/blog/joy-pi-note-2-unboxing/';
@@ -48,18 +47,13 @@ export const Fig = ({ n, alt, cap }) => (
 
 Le **Joy-Pi Note II** de Joy-IT est un ordinateur portable tout-en-un pour apprendre l'électronique et la programmation avec un **Raspberry Pi**. Voici le tour complet du déballage, du contenu de la boîte et de l'installation du Raspberry Pi 5 dans son logement. Je n'ai pas encore allumé le matériel : la mise en route et les premiers tests feront l'objet d'un prochain article.
 
-<div class="article-refonte--on"><div class="gt-prose">
-<QuickAnswer lang="fr">
-<ul>
-<li><strong>Un coffret très complet :</strong> Raspberry Pi 5 de 8 Go, carte microSD PNY Elite de 32 Go, alimentation 5 V / 5 A, souris, télécommande infrarouge, moteurs, composants.</li>
-<li><strong>Une très bonne facture :</strong> châssis gris métallisé, mousse découpée sur mesure, qualité allemande au rendez-vous.</li>
-<li><strong>Un clavier détachable sans jeu,</strong> livré en QWERTZ avec une planche d'autocollants AZERTY français.</li>
-<li><strong>Des livrets de très belle qualité,</strong> en allemand et en anglais, mais pas en français.</li>
-<li><strong>Un montage du Raspberry Pi 5 en quatre étapes,</strong> simple et bien illustré.</li>
-<li><strong>Un bémol :</strong> le caoutchouc du tiroir de rangement latéral ne tient pas bien en place.</li>
-</ul>
-</QuickAnswer>
-</div></div>
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-reponse-en-30-secondes">La réponse en 30 secondes</h2>
+<p>Le Joy-Pi Note II est un coffret très complet et de très bonne facture : Raspberry Pi 5 de 8 Go, carte microSD PNY Elite de 32 Go, alimentation 5 V / 5 A, souris, télécommande infrarouge, moteurs et composants sont fournis, dans un châssis gris métallisé calé dans une mousse sur mesure. Le clavier détachable, sans jeu, est livré en QWERTZ avec des autocollants AZERTY français, les livrets sont en allemand et en anglais, et le Raspberry Pi 5 s'installe en quatre étapes. Seul bémol : le caoutchouc du tiroir de rangement latéral ne tient pas bien en place.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/joy-pi-note-2-unboxing/coffret-mousse-ouvert-joy-pi-note-2.webp" alt="Le Joy-Pi Note II dans son coffret en mousse découpée" width="1200" height="900" /></figure>
+</section>
 
 ## Un emballage soigné et une vraie sensation de qualité
 
@@ -187,6 +181,14 @@ Un seul détail laisse une question au déballage : **à quoi sert le câble ter
 Je suis **très agréablement surpris par la qualité de l'ensemble**. Le matériel est complet, bien fini et solide, et visiblement pensé pour enchaîner les projets sans avoir à racheter les composants de base. Seul bémol relevé à ce stade : le caoutchouc du tiroir de rangement latéral, qui ne tient pas bien. La qualité allemande est au rendez-vous.
 
 Prochaine étape : la **mise en route du Raspberry Pi 5**, la découverte de l'interface et les premiers tests des capteurs.
+
+## Quel Raspberry Pi 5 choisir ?
+
+<ProductBox productId="raspberry-pi-5-8gb" />
+
+<ProductBox productId="raspberry-pi-5-4gb" />
+
+<div class="rx" style={{ textAlign: "center", margin: "1.25rem 0" }}><a class="cta v" href="/kit-raspberry-pi-5-complet/">Guide : kit Raspberry Pi 5 complet</a></div>
 
 ## Pour aller plus loin
 
