@@ -112,6 +112,7 @@ const showPartner = market === 'fr';
 
 {flat && variant === 'cards' ? (
 <Fragment>
+		{title && <h4>{title}</h4>}
 		{products.map((product) => {
 		const langs = Array.isArray(product.languages)
 			? product.languages
@@ -137,6 +138,7 @@ const showPartner = market === 'fr';
 			/>
 		);
 	})}
+	{title && priceMentionText && <p class="amazon-price-mention">{priceMentionText}</p>}
 </Fragment>
 ) : (<div
 	id={anchorId || undefined}
