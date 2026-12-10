@@ -1,7 +1,7 @@
 {
  "site": "robot-educatif.info",
- "updated": "2026-12-08T13:04:25.569Z",
- "count": 2129,
+ "updated": "2026-12-10T15:52:37.085Z",
+ "count": 2130,
  "links": {
   "aw-100407-4c2e3e8a07": {
    "url": "https://www.awin1.com/awclick.php?mid=100407&id=3126073",
@@ -12624,6 +12624,12 @@
   },
   "az-nl-42b694a71c": {
    "url": "https://www.amazon.nl/dp/B09S2PNYTY?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
+  },
+  "az-nl-455fc0e82a": {
+   "url": "https://www.amazon.nl/dp/B0CK3L9WD3?tag=manuso0607-21",
    "merchant": "amazon",
    "country": "NL",
    "tag": "manuso0607-21"
