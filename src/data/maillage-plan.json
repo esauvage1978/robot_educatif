@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-08T09:42:17.658Z",
-  "pageCount": 1105,
+  "pageCount": 1106,
   "outbound": {
     "/about/": [
       {
@@ -11796,12 +11796,12 @@
         "title": "Homey Mini — ERR_THREAD_BR_UNAVAILABLE (Thread / Matter indisponible)"
       },
       {
-        "href": "/domotique/rubrique/esp32/",
-        "title": "Esp32"
+        "href": "/unboxing-joy-pi-note-2-raspberry-pi-5/",
+        "title": "Unboxing Joy-Pi Note II : la valise-atelier Raspberry Pi 5 8 Go de Joy-IT, très complète et de très bonne facture"
       },
       {
-        "href": "/domotique/protocoles-domotique-zigbee-wifi-thread-matter/",
-        "title": "Zigbee, Wi-Fi, Z-Wave, Thread ou Matter : quel protocole domotique choisir ?"
+        "href": "/domotique/rubrique/esp32/",
+        "title": "Esp32"
       }
     ],
     "/marque-sonoff/": [
@@ -13468,6 +13468,20 @@
       {
         "href": "/domotique/code-erreur/homey-matter-mdns-ipv6/",
         "title": "Homey — Matter pairing failed (0x000005 / mDNS IPv6)"
+      }
+    ],
+    "/unboxing-joy-pi-note-2-raspberry-pi-5/": [
+      {
+        "href": "/domotique/code-erreur/shelly-mdns-coiot-lost/",
+        "title": "Shelly — Device offline (mDNS CoIoT & RPC WebSocket)"
+      },
+      {
+        "href": "/domotique/code-erreur/homey-mini-thread-br-unavailable/",
+        "title": "Homey Mini — ERR_THREAD_BR_UNAVAILABLE (Thread / Matter indisponible)"
+      },
+      {
+        "href": "/serie-capteur-ultrason-mbot-1-mesurer-distance/",
+        "title": "Capteur ultrason mBot (1/4) : mesurer une distance"
       }
     ],
     "/unboxing-osoyoo-sport-car-v1-arduino/": [
@@ -25198,7 +25212,7 @@
     ]
   },
   "stats": {
-    "pagesWithSupplement": 1669,
+    "pagesWithSupplement": 1670,
     "b09InKnown": 61
   }
 }
