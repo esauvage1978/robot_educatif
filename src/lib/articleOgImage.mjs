@@ -151,6 +151,10 @@ export function resolveArticleOgImage(opts) {
 	const hero = typeof opts.heroImage === 'string' ? opts.heroImage.trim() : '';
 	const fromHero = accept(hero);
 	if (fromHero) return fromHero;
+	if (/joy-pi-note/.test(opts.articleSlug ?? '')) {
+		const joyPi = accept('/images/blog/joy-pi-note-2-unboxing/boite-joy-pi-note-2.webp');
+		if (joyPi) return joyPi;
+	}
 	if (opts.amazonPreset && PRESET_IMAGES[opts.amazonPreset]) {
 		const fromPreset = accept(PRESET_IMAGES[opts.amazonPreset]);
 		if (fromPreset) return fromPreset;

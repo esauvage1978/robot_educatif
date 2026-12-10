@@ -269,5 +269,27 @@ const products = productIds
 			justify-content: center;
 		}
 	}
+
+	/* Pleine largeur du conteneur et bouton guide lisible (les règles de gabarit du catalogue plafonnent les blocs
+	   de .gt-prose à 760 px et colorent les liens de l'article en vert foncé, illisible sur ce fond vert). */
+	.tutorial-product-box {
+		width: 100% !important;
+		max-width: 100% !important;
+		box-sizing: border-box;
+	}
+
+	.tutorial-product-box .tutorial-guide-link a.guide-link-btn,
+	.tutorial-product-box .tutorial-guide-link a.guide-link-btn:visited {
+		background: #065f58 !important;
+		color: #ffffff !important;
+		-webkit-text-fill-color: #ffffff;
+		text-decoration: none !important;
+	}
+
+	.tutorial-product-box .tutorial-guide-link a.guide-link-btn:hover,
+	.tutorial-product-box .tutorial-guide-link a.guide-link-btn:focus-visible {
+		background: #0d7a70 !important;
+		color: #ffffff !important;
+	}
 </style>
 
