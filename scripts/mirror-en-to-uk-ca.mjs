@@ -29,6 +29,9 @@ const KEEP_IF_PRESENT = new Set([
 	'smart-home/gmktec-m6-ultra-home-assistant-server/index.html',
 	'smart-home/heatzy-pilote-pro-review-pilot-wire-homey/index.html',
 	'joy-pi-note-2-raspberry-pi-5-unboxing/index.html',
+	'monkmakes-plant-monitor-unboxing/index.html',
+	'monkmakes-plant-monitor-soil-moisture-sensor/index.html',
+	'esp32-esphome-homey-pro-getting-started/index.html',
 ]);
 
 const dist = process.argv[2] || 'dist';

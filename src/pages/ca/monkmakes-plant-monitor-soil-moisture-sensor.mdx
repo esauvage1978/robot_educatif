@@ -1,0 +1,94 @@
+---
+layout: ../../layouts/EnPost.astro
+lang: en-CA
+title: "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
+description: "The MonkMakes Plant Monitor measures soil moisture, air humidity and temperature and answers over UART. My readings on a dragon tree: 21% before watering, 100% right after."
+updated: "11 December 2026"
+shareTitle: "MonkMakes Plant Monitor: soil moisture goes from 21% to 100% when watered"
+shareDescription: "How the Plant Monitor talks over serial, and what it really measures in a dragon tree's pot."
+heroImage: "/images/blog/plant-monitor-esp32/sonde-plant-monitor-dans-le-pot.webp"
+---
+
+import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
+
+export const DIMS = {"dragonnier-bureau": [1200, 1600], "homey-avant-arrosage": [418, 906], "homey-apres-arrosage": [413, 885], "sonde-plant-monitor-dans-le-pot": [1200, 900]};
+export const IMG = '/images/blog/plant-monitor-esp32/';
+export const Grid = ({ children, min = '280px', single = false }) => (
+  <div style={{ display: 'grid', gridTemplateColumns: single ? 'minmax(0, 760px)' : `repeat(auto-fit, minmax(min(100%, ${min}), 1fr))`, justifyContent: 'center', gap: '1rem', margin: '1.5rem 0', alignItems: 'start', maxWidth: '100%', width: '100%' }}>{children}</div>
+);
+export const Fig = ({ n, alt, cap }) => (
+  <figure style={{ margin: 0 }}>
+    <img src={`${IMG}${n}.webp`} alt={alt} width={DIMS[n][0]} height={DIMS[n][1]} loading="lazy" decoding="async" style={{ width: '100%', height: 'auto', maxWidth: '100%', margin: 0 }} />
+    <figcaption style={{ fontSize: '0.9rem', opacity: 0.85, textAlign: 'center', marginTop: '0.4rem' }}>{cap}</figcaption>
+  </figure>
+);
+
+<AffiliateDisclosure variant="compact" locale="en" />
+
+*Also available in [French](/capteur-humidite-sol-monkmakes-plant-monitor/).*
+
+After [unboxing the MonkMakes modules](/ca/monkmakes-plant-monitor-unboxing/), time for the test: I pushed the **Plant Monitor** into the pot of my office dragon tree to know when to water it. Here is how it communicates and what it measured on 11 December 2026.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>The Plant Monitor measures three values: soil moisture (0 to 100%), air humidity and temperature. It answers one-letter commands sent over a 9600 baud serial link; the j command returns all three readings as JSON. In my dragon tree, soil moisture went from 21-22% before watering to 100% right after: the probe reacts clearly. Temperature and air humidity are measured right above the pot.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/plant-monitor-esp32/sonde-plant-monitor-dans-le-pot.webp" alt="Plant Monitor probe in the dragon tree's pot" width="1200" height="900" /></figure>
+</section>
+
+## Where to put the probe
+
+<Grid min="320px">
+<Fig n="dragonnier-bureau" alt="Dragon tree in a black pot on a desk, next to a pen pot and a keyboard" cap="My office dragon tree, before installing the sensor." />
+<Fig n="sonde-plant-monitor-dans-le-pot" alt="Plant Monitor probe pushed into the dragon tree's soil, electronics above the soil" cap="The probe in place, electronics above the soil." />
+</Grid>
+
+I pushed the probe into the soil, leaving all the electronics in the open air, then pressed the soil around it a little so it makes good contact. The temperature and air humidity sensor sits on the board, so **right above the pot**: its values describe the air around the plant, not necessarily the whole room.
+
+## A very simple serial dialogue
+
+The Plant Monitor is controlled over a **serial (UART) link at 9600 baud, 8N1**. According to the MonkMakes datasheet, each command is a single letter, with no line ending:
+
+- `w` returns soil moisture, from 0 to 100%;
+- `t` returns the temperature in °C;
+- `h` returns relative air humidity;
+- `j` returns all three readings as JSON;
+- `L` turns on the LED that shows soil moisture (red = dry, green = wet), `l` turns it off;
+- `v` returns the firmware version.
+
+Here is a real answer from my module to the `j` command:
+
+```json
+{"wetness":0, "humidity":49.25, "temp":23.33}
+```
+
+Here the probe was not in the soil yet, so soil moisture reads 0. The datasheet also states that a soil moisture reading takes from 20 ms (dry) to about 1 s (wet).
+
+## My readings before and after watering
+
+<Grid min="220px">
+<Fig n="homey-avant-arrosage" alt="Dragonnier bureau card in the Homey app: air humidity 65.2%, soil moisture 21%, temperature 24.1 °C" cap="Before watering: 21% soil moisture." />
+<Fig n="homey-apres-arrosage" alt="Dragonnier bureau card in the Homey app after watering: air humidity 71.4%, soil moisture 100%, temperature 22.1 °C" cap="Right after watering: 100%." />
+</Grid>
+
+Once the probe was in place, the Plant Monitor showed **21 to 22% soil moisture**, with **24.3 °C** and **63.6% air humidity** right above the pot. After watering, soil moisture rose to **100%** within seconds. The probe reacts clearly: what remains is to watch, day after day, how fast the value drops in order to pick the right alert threshold.
+
+Air humidity rose too after watering: that makes sense, since the sensor sits just above the wet soil. To control heating with the temperature, it is best to compare it for a few days with a thermometer placed in the room.
+
+## Connecting the sensor to your smart home
+
+To receive these readings on my **Homey Pro**, I connected the Plant Monitor to an ESP32 running ESPHome, which polls it every 10 seconds. Everything is detailed in [my first steps with the ESP32 and ESPHome](/ca/esp32-esphome-homey-pro-getting-started/), up to the Homey Flow that sends me a notification when soil moisture drops below 15%.
+
+## Going further
+
+- [Unboxing the three MonkMakes modules](/ca/monkmakes-plant-monitor-unboxing/), including the Plant Monitor.
+- [First steps with an ESP32 on ESPHome, connected to the Homey Pro](/ca/esp32-esphome-homey-pro-getting-started/), with the full configuration.
+- [Heatzy Pilote Pro review](/ca/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/), later controlled with the sensor's temperature.
+
+<p style={{ fontSize: "0.9rem", opacity: 0.85 }}>Sources: <a href="https://monkmakes.com/pmon">Plant Monitor product page</a> and <a href="https://monkmakes.com/downloads/datasheet_plant_monitor.pdf">datasheet</a> (MonkMakes).</p>
+
+<div class="callout-quick" style="border:2px solid #0f766e;border-radius:12px;padding:1rem 1.25rem;margin:0.75rem 0 1.5rem;background:#f0fdfa;color:#134e4a;">
+<p style="margin:0 0 0.5rem;font-weight:700;font-size:1.05rem;">Thank you, Linda Monk</p>
+<p style="margin:0">The Plant Monitor and the other two modules shown here were sent to us by <strong>Linda Monk</strong>, who co-founded <a href="https://monkmakes.com/" rel="noopener">MonkMakes</a> with Simon Monk. Thank you! MonkMakes sells its products through retailers, listed on its <a href="https://monkmakes.com/retailers" rel="noopener">Retailers</a> page.</p>
+</div>
