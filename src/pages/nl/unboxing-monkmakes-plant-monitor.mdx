@@ -1,0 +1,99 @@
+---
+layout: ../../layouts/EnPost.astro
+lang: nl
+title: "Unboxing MonkMakes Plant Monitor: de plantsensor en twee MonkMakes-luidsprekers in foto's"
+description: "Unboxing van drie MonkMakes-modules: de Plant Monitor (bodemvocht, luchtvochtigheid, temperatuur), de Speaker for micro:bit en de Amplified Speaker 2, met hun officiële specificaties."
+updated: "11 december 2026"
+shareTitle: "Unboxing MonkMakes: Plant Monitor, Speaker for micro:bit en Amplified Speaker 2"
+shareDescription: "Drie MonkMakes-modules uitgepakt in foto's, waaronder de Plant Monitor die het water geven van een plant bewaakt."
+heroImage: "/images/blog/plant-monitor-esp32/sachets-monkmakes-plant-monitor-speaker-amplified-speaker.webp"
+---
+
+import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
+
+export const DIMS = {"monkmakes-amplified-speaker-2": [1200, 1600], "monkmakes-plant-monitor-broches": [1200, 900], "monkmakes-plant-monitor-face-avant": [1200, 900], "sachets-monkmakes-plant-monitor-speaker-amplified-speaker": [1200, 1600], "monkmakes-speaker-for-microbit": [1200, 1600], "monkmakes-speaker-for-microbit-dos": [1200, 1600], "monkmakes-amplified-speaker-2-dos": [1200, 1600]};
+export const IMG = '/images/blog/plant-monitor-esp32/';
+export const Grid = ({ children, min = '280px', single = false }) => (
+  <div style={{ display: 'grid', gridTemplateColumns: single ? 'minmax(0, 760px)' : `repeat(auto-fit, minmax(min(100%, ${min}), 1fr))`, justifyContent: 'center', gap: '1rem', margin: '1.5rem 0', alignItems: 'start', maxWidth: '100%', width: '100%' }}>{children}</div>
+);
+export const Fig = ({ n, alt, cap }) => (
+  <figure style={{ margin: 0 }}>
+    <img src={`${IMG}${n}.webp`} alt={alt} width={DIMS[n][0]} height={DIMS[n][1]} loading="lazy" decoding="async" style={{ width: '100%', height: 'auto', maxWidth: '100%', margin: 0 }} />
+    <figcaption style={{ fontSize: '0.9rem', opacity: 0.85, textAlign: 'center', marginTop: '0.4rem' }}>{cap}</figcaption>
+  </figure>
+);
+
+<AffiliateDisclosure variant="compact" locale="nl" />
+
+*Ook beschikbaar in het [Frans](/unboxing-monkmakes-plant-monitor/) en het [Engels](/en/monkmakes-plant-monitor-unboxing/).*
+
+Ik kreeg drie modules van **MonkMakes**, een Brits merk dat kleine elektronicaprintjes ontwerpt om te leren met de micro:bit, de Raspberry Pi of een microcontroller. De ster van het pakket is de **Plant Monitor**, een sensor die ik daarna in de pot van mijn drakenboom op kantoor heb gestoken. Hier de unboxing, print voor print.
+
+
+<div class="callout-quick" style="border:2px solid #0f766e;border-radius:12px;padding:1rem 1.25rem;margin:0.75rem 0 1.5rem;background:#f0fdfa;color:#134e4a;">
+<p style="margin:0 0 0.5rem;font-weight:700;font-size:1.05rem;">Dank aan Linda Monk</p>
+<p style="margin:0">De Plant Monitor en de twee andere modules die hier worden getoond, zijn ons toegestuurd door <strong>Linda Monk</strong>, die <a href="https://monkmakes.com/" rel="noopener">MonkMakes</a> samen met Simon Monk heeft opgericht. Dank je wel! MonkMakes verkoopt zijn producten via wederverkopers, die je vindt op de pagina <a href="https://monkmakes.com/retailers" rel="noopener">Retailers</a>.</p>
+</div>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="het-antwoord-in-30-seconden">Het antwoord in 30 seconden</h2>
+<p>Het pakket bevat drie MonkMakes-printjes, elk in een eigen antistatisch zakje: de Plant Monitor, die bodemvocht, luchtvochtigheid en temperatuur meet en via een seriële verbinding (UART) doorgeeft; de Speaker for micro:bit, een kleine actieve luidspreker die je met krokodillenklemmen aansluit; en de Amplified Speaker 2, een actieve luidspreker met 3,5 mm-jack, gevoed met 3,3 tot 6 V. Een QR-code op elk zakje leidt naar de online handleiding.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/plant-monitor-esp32/sachets-monkmakes-plant-monitor-speaker-amplified-speaker.webp" alt="De drie MonkMakes-modules in hun antistatische zakjes" width="1200" height="1600" /></figure>
+</section>
+
+## Drie antistatische zakjes en online handleidingen
+
+<Grid single>
+<Fig n="sachets-monkmakes-plant-monitor-speaker-amplified-speaker" alt="Antistatische zakjes van de MonkMakes Plant Monitor, Speaker for micro:bit en Amplified Speaker 2, met etiketten en QR-codes" cap="De drie MonkMakes-printjes, elk in een antistatisch noppenzakje." />
+</Grid>
+
+Elk printje zit in een **antistatisch noppenzakje**, zoals MonkMakes op de productpagina vermeldt. Er is geen papieren handleiding: het etiket bevat een QR-code en het adres van de MonkMakes-pagina met datasheet en instructies.
+
+## De Plant Monitor: een sensor voor bodem, lucht en temperatuur
+
+<Grid min="320px">
+<Fig n="monkmakes-plant-monitor-face-avant" alt="MonkMakes Plant Monitor van voren, met de zwarte sonde om in de grond te steken en de elektronica bovenaan" cap="De Plant Monitor: de sonde en de elektronica erboven." />
+<Fig n="monkmakes-plant-monitor-broches" alt="Close-up van de pinnen van de Plant Monitor: ANALOG, TX_OUT, RX_IN, 3V en GND" cap="De vijf pinnen: ANALOG, TX_OUT, RX_IN, 3V en GND." />
+</Grid>
+
+De Plant Monitor is een zwarte sonde die je in de grond steekt, met een kleine elektronica erboven. Volgens de datasheet van MonkMakes combineert hij:
+
+- een **capacitieve bodemvochtsensor**, van 0 tot 100%;
+- een sensor voor **temperatuur** (-10 tot 60 °C) en **relatieve luchtvochtigheid** (AHT10);
+- een leesbare **seriële UART-interface** op 9600 baud, plus een **analoge uitgang** alleen voor bodemvocht;
+- een **RGB-led** die het bodemvocht kan tonen, van rood (droog) tot groen (nat);
+- **voorgesoldeerde pinheaders** en ringen voor krokodillenklemmen.
+
+Hij werkt op **2,4 tot 3,6 V**: daarom heb ik hem op de 3V3-pin van de ESP32 aangesloten, nooit op 5 V. MonkMakes geeft instructies voor de micro:bit, Raspberry Pi, Pico en ESP32.
+
+## De Speaker for micro:bit
+
+<Grid min="280px">
+<Fig n="monkmakes-speaker-for-microbit" alt="MonkMakes Speaker for micro:bit met ronde luidspreker en de aansluitingen 3V en GND" cap="De Speaker for micro:bit, met ringen voor krokodillenklemmen." />
+<Fig n="monkmakes-speaker-for-microbit-dos" alt="Achterkant van de Speaker for micro:bit met het adres monkmakes.com/mb_speaker en een QR-code" cap="Op de achterkant: het adres van de handleiding en een QR-code." />
+</Grid>
+
+Volgens MonkMakes is de **Speaker for micro:bit** een kleine actieve luidspreker die je met **krokodillenklemmen** op de micro:bit aansluit en die ondanks zijn formaat flink luid is. De achterkant verwijst naar de handleiding.
+
+## De Amplified Speaker 2
+
+<Grid min="280px">
+<Fig n="monkmakes-amplified-speaker-2" alt="MonkMakes Amplified Speaker v2 met luidspreker, jackaansluiting en pinnen" cap="De Amplified Speaker 2: luidspreker, jackaansluiting en pinnen." />
+<Fig n="monkmakes-amplified-speaker-2-dos" alt="Achterkant van de Amplified Speaker 2 met het blokschema: ingangen PWM en LINE, laagdoorlaatfilter en 1 W-versterker" cap="Op de achterkant het schema: PWM-ingang met laagdoorlaatfilter, LINE-ingang en versterker." />
+</Grid>
+
+De **Amplified Speaker 2** is een actieve luidspreker op een printplaat. Volgens MonkMakes heeft hij **3,3 tot 6 V** nodig, wat een Raspberry Pi of Arduino kan leveren. Het geluid komt normaal binnen via de **3,5 mm-stereojack**, gemengd naar mono, en een aparte ingang met **laagdoorlaatfilter** accepteert PWM-audio. Het schema op de achterkant vat alles samen.
+
+## Wat volgt: de Plant Monitor aan het werk
+
+De Plant Monitor is al in gebruik: de sonde zit in de pot van mijn drakenboom en stuurt de metingen via een ESP32 naar mijn Homey Pro. De eerste metingen beschrijf ik in [de test van de bodemvochtsensor](/nl/monkmakes-plant-monitor-bodemvochtsensor/), de bedrading, de ESPHome-configuratie en de Homey Flows in [mijn eerste stappen met de ESP32](/nl/eerste-stappen-esp32-esphome-homey-pro/).
+
+## Verder lezen
+
+- [De Plant Monitor-bodemvochtsensor getest](/nl/monkmakes-plant-monitor-bodemvochtsensor/), met metingen voor en na het water geven.
+- [Eerste stappen met een ESP32 op ESPHome, gekoppeld aan de Homey Pro](/nl/eerste-stappen-esp32-esphome-homey-pro/), inclusief bedrading en valkuilen.
+- [Heatzy Pilote Pro getest](/nl/heatzy-pilote-pro-test-stuurdraad-homey/), de stuurdraadmodule die dezelfde kamer verwarmt.
+
+<p style={{ fontSize: "0.9rem", opacity: 0.85 }}>Bronnen: productpagina <a href="https://monkmakes.com/pmon">Plant Monitor</a> en <a href="https://monkmakes.com/downloads/datasheet_plant_monitor.pdf">datasheet</a>, <a href="https://monkmakes.com/mb_speaker">Speaker for micro:bit</a>, <a href="https://monkmakes.com/amp_spkr_2">Amplified Speaker 2</a> (MonkMakes).</p>

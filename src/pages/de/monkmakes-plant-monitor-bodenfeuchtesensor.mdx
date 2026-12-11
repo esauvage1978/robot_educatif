@@ -1,0 +1,93 @@
+---
+layout: ../../layouts/DePost.astro
+title: "Bodenfeuchtesensor MonkMakes Plant Monitor: echte Messwerte vor und nach dem Gießen"
+description: "Der MonkMakes Plant Monitor misst Bodenfeuchte, Luftfeuchte und Temperatur und antwortet über UART. Meine Messwerte an einem Drachenbaum: 21 % vor dem Gießen, 100 % direkt danach."
+updated: "11. Dezember 2026"
+shareTitle: "MonkMakes Plant Monitor: Bodenfeuchte steigt beim Gießen von 21 % auf 100 %"
+shareDescription: "Wie der Plant Monitor seriell kommuniziert und was er im Topf eines Drachenbaums wirklich misst."
+heroImage: "/images/blog/plant-monitor-esp32/sonde-plant-monitor-dans-le-pot.webp"
+---
+
+import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
+
+export const DIMS = {"dragonnier-bureau": [1200, 1600], "homey-avant-arrosage": [418, 906], "homey-apres-arrosage": [413, 885], "sonde-plant-monitor-dans-le-pot": [1200, 900]};
+export const IMG = '/images/blog/plant-monitor-esp32/';
+export const Grid = ({ children, min = '280px', single = false }) => (
+  <div style={{ display: 'grid', gridTemplateColumns: single ? 'minmax(0, 760px)' : `repeat(auto-fit, minmax(min(100%, ${min}), 1fr))`, justifyContent: 'center', gap: '1rem', margin: '1.5rem 0', alignItems: 'start', maxWidth: '100%', width: '100%' }}>{children}</div>
+);
+export const Fig = ({ n, alt, cap }) => (
+  <figure style={{ margin: 0 }}>
+    <img src={`${IMG}${n}.webp`} alt={alt} width={DIMS[n][0]} height={DIMS[n][1]} loading="lazy" decoding="async" style={{ width: '100%', height: 'auto', maxWidth: '100%', margin: 0 }} />
+    <figcaption style={{ fontSize: '0.9rem', opacity: 0.85, textAlign: 'center', marginTop: '0.4rem' }}>{cap}</figcaption>
+  </figure>
+);
+
+<AffiliateDisclosure variant="compact" locale="de" />
+
+*Auch auf [Französisch](/capteur-humidite-sol-monkmakes-plant-monitor/) und [Englisch](/en/monkmakes-plant-monitor-soil-moisture-sensor/) verfügbar.*
+
+Nach dem [Auspacken der MonkMakes-Module](/de/monkmakes-plant-monitor-auspacken/) folgt der Test: Ich habe den **Plant Monitor** in den Topf meines Drachenbaums im Büro gesteckt, um zu wissen, wann er Wasser braucht. So kommuniziert er, und das hat er am 11. Dezember 2026 gemessen.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="die-antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p>Der Plant Monitor misst drei Werte: Bodenfeuchte (0 bis 100 %), Luftfeuchte und Temperatur. Er antwortet auf Ein-Buchstaben-Befehle über eine serielle Verbindung mit 9600 Baud; der Befehl j liefert alle drei Werte als JSON. In meinem Drachenbaum stieg die Bodenfeuchte von 21-22 % vor dem Gießen auf 100 % direkt danach: Die Sonde reagiert deutlich. Temperatur und Luftfeuchte werden direkt über dem Topf gemessen.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/plant-monitor-esp32/sonde-plant-monitor-dans-le-pot.webp" alt="Sonde des Plant Monitor im Topf des Drachenbaums" width="1200" height="900" /></figure>
+</section>
+
+## Wo die Sonde hingehört
+
+<Grid min="320px">
+<Fig n="dragonnier-bureau" alt="Drachenbaum in schwarzem Topf auf einem Schreibtisch, neben Stiftebecher und Tastatur" cap="Mein Drachenbaum im Büro, vor dem Einbau des Sensors." />
+<Fig n="sonde-plant-monitor-dans-le-pot" alt="Sonde des Plant Monitor in der Erde des Drachenbaums, Elektronik über der Erde" cap="Die Sonde steckt, die Elektronik bleibt über der Erde." />
+</Grid>
+
+Ich habe die Sonde in die Erde gesteckt, die gesamte Elektronik an der Luft gelassen und die Erde rundherum leicht angedrückt, damit sie guten Kontakt hat. Der Sensor für Temperatur und Luftfeuchte sitzt auf der Platine, also **direkt über dem Topf**: Seine Werte beschreiben die Luft rund um die Pflanze, nicht unbedingt den ganzen Raum.
+
+## Ein sehr einfacher serieller Dialog
+
+Der Plant Monitor wird über eine **serielle Verbindung (UART) mit 9600 Baud, 8N1** gesteuert. Laut Datenblatt von MonkMakes besteht jeder Befehl aus einem einzigen Buchstaben, ohne Zeilenende:
+
+- `w` liefert die Bodenfeuchte von 0 bis 100 %;
+- `t` liefert die Temperatur in °C;
+- `h` liefert die relative Luftfeuchte;
+- `j` liefert alle drei Werte als JSON;
+- `L` schaltet die LED ein, die die Bodenfeuchte anzeigt (Rot = trocken, Grün = feucht), `l` schaltet sie aus;
+- `v` liefert die Firmware-Version.
+
+Hier eine echte Antwort meines Moduls auf den Befehl `j`:
+
+```json
+{"wetness":0, "humidity":49.25, "temp":23.33}
+```
+
+Die Sonde steckte hier noch nicht in der Erde, daher steht die Bodenfeuchte auf 0. Laut Datenblatt dauert eine Bodenfeuchtemessung 20 ms (trocken) bis etwa 1 s (feucht).
+
+## Meine Messwerte vor und nach dem Gießen
+
+<Grid min="220px">
+<Fig n="homey-avant-arrosage" alt="Karte Dragonnier bureau in der Homey-App: Luftfeuchte 65,2 %, Bodenfeuchte 21 %, Temperatur 24,1 °C" cap="Vor dem Gießen: 21 % Bodenfeuchte." />
+<Fig n="homey-apres-arrosage" alt="Karte Dragonnier bureau in der Homey-App nach dem Gießen: Luftfeuchte 71,4 %, Bodenfeuchte 100 %, Temperatur 22,1 °C" cap="Direkt nach dem Gießen: 100 %." />
+</Grid>
+
+Mit eingesteckter Sonde zeigte der Plant Monitor **21 bis 22 % Bodenfeuchte**, bei **24,3 °C** und **63,6 % Luftfeuchte** direkt über dem Topf. Nach dem Gießen stieg die Bodenfeuchte innerhalb von Sekunden auf **100 %**. Die Sonde reagiert also deutlich: Jetzt gilt es, Tag für Tag zu beobachten, wie schnell der Wert sinkt, um die richtige Alarmschwelle zu wählen.
+
+Auch die Luftfeuchte stieg nach dem Gießen: logisch, denn der Sensor sitzt direkt über der nassen Erde. Wer mit der Temperatur eine Heizung steuern will, vergleicht sie am besten ein paar Tage mit einem Thermometer im Raum.
+
+## Den Sensor ins Smart Home einbinden
+
+Um die Messwerte auf meinem **Homey Pro** zu erhalten, habe ich den Plant Monitor an einen ESP32 mit ESPHome angeschlossen, der ihn alle 10 Sekunden abfragt. Alles steht in [meinen ersten Schritten mit dem ESP32 und ESPHome](/de/esp32-esphome-homey-pro-erste-schritte/), bis hin zum Homey-Flow, der mich benachrichtigt, wenn die Bodenfeuchte unter 15 % fällt.
+
+## Weiterführend
+
+- [Das Auspacken der drei MonkMakes-Module](/de/monkmakes-plant-monitor-auspacken/), darunter der Plant Monitor.
+- [Erste Schritte mit einem ESP32 unter ESPHome, verbunden mit dem Homey Pro](/de/esp32-esphome-homey-pro-erste-schritte/), mit der vollständigen Konfiguration.
+- [Heatzy Pilote Pro im Test](/de/smart-home/heatzy-pilote-pro-test-steuerdraht-homey/), später mit der Temperatur des Sensors gesteuert.
+
+<p style={{ fontSize: "0.9rem", opacity: 0.85 }}>Quellen: <a href="https://monkmakes.com/pmon">Produktseite Plant Monitor</a> und <a href="https://monkmakes.com/downloads/datasheet_plant_monitor.pdf">Datenblatt</a> (MonkMakes).</p>
+
+<div class="callout-quick" style="border:2px solid #0f766e;border-radius:12px;padding:1rem 1.25rem;margin:0.75rem 0 1.5rem;background:#f0fdfa;color:#134e4a;">
+<p style="margin:0 0 0.5rem;font-weight:700;font-size:1.05rem;">Danke an Linda Monk</p>
+<p style="margin:0">Der Plant Monitor und die beiden anderen hier vorgestellten Module wurden uns von <strong>Linda Monk</strong> zugeschickt, die <a href="https://monkmakes.com/" rel="noopener">MonkMakes</a> zusammen mit Simon Monk gegründet hat. Vielen Dank! MonkMakes verkauft seine Produkte über Händler, die auf der Seite <a href="https://monkmakes.com/retailers" rel="noopener">Retailers</a> aufgeführt sind.</p>
+</div>

@@ -1,0 +1,94 @@
+---
+layout: ../../layouts/EnPost.astro
+lang: nl
+title: "Bodemvochtsensor MonkMakes Plant Monitor: echte metingen voor en na het water geven"
+description: "De MonkMakes Plant Monitor meet bodemvocht, luchtvochtigheid en temperatuur en antwoordt via UART. Mijn metingen bij een drakenboom: 21% voor het water geven, 100% direct erna."
+updated: "11 december 2026"
+shareTitle: "MonkMakes Plant Monitor: bodemvocht stijgt van 21% naar 100% bij water geven"
+shareDescription: "Hoe de Plant Monitor serieel communiceert en wat hij echt meet in de pot van een drakenboom."
+heroImage: "/images/blog/plant-monitor-esp32/sonde-plant-monitor-dans-le-pot.webp"
+---
+
+import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
+
+export const DIMS = {"dragonnier-bureau": [1200, 1600], "homey-avant-arrosage": [418, 906], "homey-apres-arrosage": [413, 885], "sonde-plant-monitor-dans-le-pot": [1200, 900]};
+export const IMG = '/images/blog/plant-monitor-esp32/';
+export const Grid = ({ children, min = '280px', single = false }) => (
+  <div style={{ display: 'grid', gridTemplateColumns: single ? 'minmax(0, 760px)' : `repeat(auto-fit, minmax(min(100%, ${min}), 1fr))`, justifyContent: 'center', gap: '1rem', margin: '1.5rem 0', alignItems: 'start', maxWidth: '100%', width: '100%' }}>{children}</div>
+);
+export const Fig = ({ n, alt, cap }) => (
+  <figure style={{ margin: 0 }}>
+    <img src={`${IMG}${n}.webp`} alt={alt} width={DIMS[n][0]} height={DIMS[n][1]} loading="lazy" decoding="async" style={{ width: '100%', height: 'auto', maxWidth: '100%', margin: 0 }} />
+    <figcaption style={{ fontSize: '0.9rem', opacity: 0.85, textAlign: 'center', marginTop: '0.4rem' }}>{cap}</figcaption>
+  </figure>
+);
+
+<AffiliateDisclosure variant="compact" locale="nl" />
+
+*Ook beschikbaar in het [Frans](/capteur-humidite-sol-monkmakes-plant-monitor/) en het [Engels](/en/monkmakes-plant-monitor-soil-moisture-sensor/).*
+
+Na [de unboxing van de MonkMakes-modules](/nl/unboxing-monkmakes-plant-monitor/) volgt de test: ik heb de **Plant Monitor** in de pot van mijn drakenboom op kantoor gestoken om te weten wanneer hij water nodig heeft. Zo communiceert hij, en dit mat hij op 11 december 2026.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="het-antwoord-in-30-seconden">Het antwoord in 30 seconden</h2>
+<p>De Plant Monitor meet drie waarden: bodemvocht (0 tot 100%), luchtvochtigheid en temperatuur. Hij reageert op commando's van één letter via een seriële verbinding op 9600 baud; het commando j geeft alle drie de metingen als JSON. In mijn drakenboom steeg het bodemvocht van 21-22% voor het water geven naar 100% direct erna: de sonde reageert duidelijk. Temperatuur en luchtvochtigheid worden vlak boven de pot gemeten.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/plant-monitor-esp32/sonde-plant-monitor-dans-le-pot.webp" alt="Sonde van de Plant Monitor in de pot van de drakenboom" width="1200" height="900" /></figure>
+</section>
+
+## Waar je de sonde plaatst
+
+<Grid min="320px">
+<Fig n="dragonnier-bureau" alt="Drakenboom in een zwarte pot op een bureau, naast een pennenbak en een toetsenbord" cap="Mijn drakenboom op kantoor, voor het plaatsen van de sensor." />
+<Fig n="sonde-plant-monitor-dans-le-pot" alt="Sonde van de Plant Monitor in de grond van de drakenboom, elektronica boven de grond" cap="De sonde geplaatst, de elektronica boven de grond." />
+</Grid>
+
+Ik heb de sonde in de grond gestoken, de elektronica volledig vrij gelaten en de grond eromheen licht aangedrukt voor goed contact. De sensor voor temperatuur en luchtvochtigheid zit op de print, dus **vlak boven de pot**: de waarden beschrijven de lucht rond de plant, niet per se die van de hele kamer.
+
+## Een heel eenvoudige seriële dialoog
+
+De Plant Monitor wordt aangestuurd via een **seriële verbinding (UART) op 9600 baud, 8N1**. Volgens de datasheet van MonkMakes bestaat elk commando uit één letter, zonder regeleinde:
+
+- `w` geeft het bodemvocht, van 0 tot 100%;
+- `t` geeft de temperatuur in °C;
+- `h` geeft de relatieve luchtvochtigheid;
+- `j` geeft alle drie de metingen als JSON;
+- `L` zet de led aan die het bodemvocht toont (rood = droog, groen = nat), `l` zet hem uit;
+- `v` geeft de firmwareversie.
+
+Een echt antwoord van mijn module op het commando `j`:
+
+```json
+{"wetness":0, "humidity":49.25, "temp":23.33}
+```
+
+Hier zat de sonde nog niet in de grond, daarom staat het bodemvocht op 0. Volgens de datasheet duurt een bodemvochtmeting 20 ms (droog) tot ongeveer 1 s (nat).
+
+## Mijn metingen voor en na het water geven
+
+<Grid min="220px">
+<Fig n="homey-avant-arrosage" alt="Kaart Dragonnier bureau in de Homey-app: luchtvochtigheid 65,2%, bodemvocht 21%, temperatuur 24,1 °C" cap="Voor het water geven: 21% bodemvocht." />
+<Fig n="homey-apres-arrosage" alt="Kaart Dragonnier bureau in de Homey-app na het water geven: luchtvochtigheid 71,4%, bodemvocht 100%, temperatuur 22,1 °C" cap="Direct na het water geven: 100%." />
+</Grid>
+
+Met de sonde op zijn plaats toonde de Plant Monitor **21 tot 22% bodemvocht**, bij **24,3 °C** en **63,6% luchtvochtigheid** vlak boven de pot. Na het water geven steeg het bodemvocht binnen enkele seconden naar **100%**. De sonde reageert dus duidelijk: nu is het zaak dag na dag te volgen hoe snel de waarde daalt, om de juiste alarmdrempel te kiezen.
+
+Ook de luchtvochtigheid steeg na het water geven: logisch, want de sensor zit vlak boven de natte grond. Wil je met de temperatuur een verwarming aansturen, vergelijk die dan een paar dagen met een thermometer in de kamer.
+
+## De sensor koppelen aan je smart home
+
+Om deze metingen op mijn **Homey Pro** te krijgen, heb ik de Plant Monitor aangesloten op een ESP32 met ESPHome, die hem elke 10 seconden uitleest. Alles staat in [mijn eerste stappen met de ESP32 en ESPHome](/nl/eerste-stappen-esp32-esphome-homey-pro/), tot en met de Homey Flow die me een melding stuurt als het bodemvocht onder 15% zakt.
+
+## Verder lezen
+
+- [De unboxing van de drie MonkMakes-modules](/nl/unboxing-monkmakes-plant-monitor/), waaronder de Plant Monitor.
+- [Eerste stappen met een ESP32 op ESPHome, gekoppeld aan de Homey Pro](/nl/eerste-stappen-esp32-esphome-homey-pro/), met de volledige configuratie.
+- [Heatzy Pilote Pro getest](/nl/heatzy-pilote-pro-test-stuurdraad-homey/), later aangestuurd met de temperatuur van de sensor.
+
+<p style={{ fontSize: "0.9rem", opacity: 0.85 }}>Bronnen: <a href="https://monkmakes.com/pmon">productpagina Plant Monitor</a> en <a href="https://monkmakes.com/downloads/datasheet_plant_monitor.pdf">datasheet</a> (MonkMakes).</p>
+
+<div class="callout-quick" style="border:2px solid #0f766e;border-radius:12px;padding:1rem 1.25rem;margin:0.75rem 0 1.5rem;background:#f0fdfa;color:#134e4a;">
+<p style="margin:0 0 0.5rem;font-weight:700;font-size:1.05rem;">Dank aan Linda Monk</p>
+<p style="margin:0">De Plant Monitor en de twee andere modules die hier worden getoond, zijn ons toegestuurd door <strong>Linda Monk</strong>, die <a href="https://monkmakes.com/" rel="noopener">MonkMakes</a> samen met Simon Monk heeft opgericht. Dank je wel! MonkMakes verkoopt zijn producten via wederverkopers, die je vindt op de pagina <a href="https://monkmakes.com/retailers" rel="noopener">Retailers</a>.</p>
+</div>
