@@ -9,6 +9,7 @@ import PagePathViewTracker from './PagePathViewTracker.astro';
 import { withBase } from '../lib/siteUrl';
 import logoA from '../assets/logo-a.svg';
 import { BRAND_TAGLINE, brandLangFromPath } from '../data/brandI18n.mjs';
+import { christmasGiftHref, christmasNavLabelFr } from '../lib/navSeason.mjs';
 
 interface Props {
 	/** Pages article : true pour ne pas doubler les vues (déjà comptées par ArticleEngagement). */
@@ -74,21 +75,8 @@ const partnershipHref = isNl
 				: isAnglo
 					? withBase('/en/partnership/')
 					: withBase('/partenariat/');
-const bfHref = isNl
-	? '/en/black-friday/'
-	: isDe
-	? '/de/black-friday/'
-	: isIt
-		? '/it/black-friday/'
-		: isEs
-			? '/es/black-friday/'
-			: isCa
-				? '/ca/black-friday/'
-				: isUk
-					? '/uk/black-friday/'
-					: isAnglo
-						? '/en/black-friday/'
-						: '/black-friday/';
+const seasonHref = christmasGiftHref(_p);
+const seasonLabel = christmasNavLabelFr(_p);
 ---
 
 <footer data-pagefind-ignore="all">
@@ -127,7 +115,7 @@ const bfHref = isNl
 			<div class="footer-col">
 				<h3>Koopgidsen</h3>
 				<ul>
-					<li><a href={withBase(bfHref)}>Black Friday 2026</a></li>
+					<li><a href={withBase(seasonHref)}>{seasonLabel}</a></li>
 					<li><a href={withBase('/nl/lego-education-merk/')}>LEGO Education merkgids</a></li>
 					<li><a href={withBase('/en/best-programmable-robot-for-kids/')}>Programmeerbare robots per leeftijd</a></li>
 					<li><a href={withBase('/nl/')}>Alle Nederlandstalige pagina’s</a></li>
@@ -158,7 +146,7 @@ const bfHref = isNl
 			<div class="footer-col">
 				<h3>Guide all'acquisto</h3>
 				<ul>
-					<li><a href={withBase(bfHref)}>Black Friday 2026</a></li>
+					<li><a href={withBase(seasonHref)}>{seasonLabel}</a></li>
 					<li><a href={withBase('/it/miglior-robot-programmabile-per-bambini/')}>Robot programmabili per età</a></li>
 					<li><a href={withBase('/it/kit-robot-arduino-per-bambini/')}>Kit robot Arduino</a></li>
 					<li><a href={withBase('/it/')}>Tutte le guide in italiano</a></li>
@@ -188,7 +176,7 @@ const bfHref = isNl
 			<div class="footer-col">
 				<h3>Guías de compra</h3>
 				<ul>
-					<li><a href={withBase(bfHref)}>Black Friday 2026</a></li>
+					<li><a href={withBase(seasonHref)}>{seasonLabel}</a></li>
 					<li class="footer-guide-label">Por edad</li>
 					<li><a href={withBase('/es/robot-programable-4-anos/')}>4 años — Sin pantalla</a></li>
 					<li><a href={withBase('/es/robot-programable-5-anos/')}>5 años — Primeros robots</a></li>
@@ -232,7 +220,7 @@ const bfHref = isNl
 			<div class="footer-col">
 				<h3>Kaufberater</h3>
 				<ul>
-					<li><a href={withBase(bfHref)}>Black Friday 2026</a></li>
+					<li><a href={withBase(seasonHref)}>{seasonLabel}</a></li>
 					<li><a href={withBase('/de/bester-programmierbarer-roboter-fuer-kinder/')}>Programmierbare Roboter nach Alter</a></li>
 					<li><a href={withBase('/de/arduino-roboter-bausatz-fuer-kinder/')}>Arduino-Roboterbausätze</a></li>
 					<li><a href={withBase('/de/')}>Alle deutschen Ratgeber</a></li>
@@ -267,7 +255,7 @@ const bfHref = isNl
 			<div class="footer-col">
 				<h3>Buying guides</h3>
 				<ul>
-					<li><a href={withBase(bfHref)}>Black Friday 2026</a></li>
+					<li><a href={withBase(seasonHref)}>{seasonLabel}</a></li>
 					<li><a href={withBase('/en/best-programmable-robot-for-kids/')}>Programmable robots by age</a></li>
 					<li><a href={withBase('/en/arduino-robot-kit-for-kids/')}>Arduino robot kits</a></li>
 					<li><a href={withBase('/en/')}>All English guides</a></li>
@@ -308,7 +296,6 @@ const bfHref = isNl
 					<li><a href={withBase('/quel-robot-acheter-enfant-10-ans-guide-achat/')}>10-12 ans</a></li>
 					<li><a href={withBase('/outil-quel-robot-enfant/')}>Quiz robot enfant</a></li>
 					<li><a href={withBase('/robot-educatif-cadeau-noel-2026/')}>Guide Noël 2026</a></li>
-					<li><a href={withBase(bfHref)}>Black Friday 2026</a></li>
 					<li><a href={withBase('/blog/')}>Tous les articles</a></li>
 				</ul>
 			</div>
