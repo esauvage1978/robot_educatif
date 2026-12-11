@@ -4,7 +4,7 @@ import { withBase } from '../lib/siteUrl';
 import HeaderLink from './HeaderLink.astro';
 import NavGuides from './NavGuides.astro';
 import Drapeau from './Drapeau.astro';
-import { BRAND_TAGLINE, brandLangFromPath } from '../data/brandI18n.mjs';
+import { christmasGiftHref, christmasNavLabelFr } from '../lib/navSeason.mjs';
 import { findPair, OMIT_US_HREFLANG } from '../lib/i18n.mjs';
 import { SMART_HOME_TOOL_PATHS } from '../lib/smartHomeToolPaths.mjs';
 import {
@@ -42,8 +42,6 @@ const itHref = pair && pair.it ? pair.it : '/it/';
 const esHref = pair && pair.es ? pair.es : '/es/';
 const isNl = _p === '/nl/' || _p.startsWith('/nl/');
 const isFr = !isAnglo && !isDe && !isIt && !isEs && !isNl;
-const brandTagline = BRAND_TAGLINE[brandLangFromPath(_p)] || BRAND_TAGLINE.fr;
-
 const homeHref = isNl
 	? '/nl/'
 	: isAnglo
@@ -63,17 +61,14 @@ const homeHref = isNl
 					: '/';
 
 const navMainFr: [string, string][] = [
-	['/10-projets-mbot-gratuits-classe-faciles/', 'mBot'],
 	['/programmation/', 'Python'],
 	['/blog/', 'Blog'],
 ];
 const navMainEn: [string, string][] = [
-	['/en/tutorials/', 'mBot'],
 	['/en/arduino/', 'Python'],
 	['/blog/', 'Blog'],
 ];
 const navMainDe: [string, string][] = [
-	['/de/anleitungen/', 'mBot'],
 	['/de/arduino/', 'Python'],
 	['/blog/', 'Blog'],
 ];
@@ -145,21 +140,8 @@ const accHref = isNl
 							? '/en/accessories/'
 							: '/accessoires/';
 const accLib = isNl ? 'Toebehoren' : isDe ? 'Zubehör' : isIt ? 'Accessori' : isEs ? 'Accesorios' : isAnglo ? 'Accessories' : 'Accessoires';
-const bfHref = isNl
-	? '/en/black-friday/'
-	: isDe
-	? '/de/black-friday/'
-	: isIt
-		? '/it/black-friday/'
-		: isEs
-			? '/es/black-friday/'
-			: isCa
-				? '/ca/black-friday/'
-				: isUk
-					? '/uk/black-friday/'
-					: isAnglo
-						? '/en/black-friday/'
-						: '/black-friday/';
+const seasonHref = christmasGiftHref(_p);
+const seasonLabel = christmasNavLabelFr(_p);
 const mobileExtra = isAnglo || isDe || isIt || isEs || isNl ? [] : [['/partenariat/', 'Partenariat'], ['/contact/', 'Contact']];
 
 const outilsTrigger = isNl
@@ -330,13 +312,12 @@ const menuCloseLabel = isNl
 			</svg>
 			<span class="brand-text">
 				<span class="brand-name"><strong>ROBOT</strong> éducatif.</span>
-				<small class="brand-tagline">{brandTagline}</small>
 			</span>
 			<span class="visually-hidden">{SITE_TITLE}</span>
 		</a>
 
 		<div class="internal-links desktop-only" data-nav-main>
-			<HeaderLink class="nav-bf" href={bfHref}>Black Friday</HeaderLink>
+			<HeaderLink class="nav-bf" href={seasonHref}>{seasonLabel}</HeaderLink>
 			<HeaderLink href={baissesHref}>{baissesLib}</HeaderLink>
 			<HeaderLink href={accHref}>{accLib}</HeaderLink>
 			<NavGuides variant="desktop" />
@@ -440,7 +421,7 @@ const menuCloseLabel = isNl
 
 	<div class="mobile-menu" id="mobile-menu" hidden>
 		<a href={withBase(searchHref)}>{searchNavLabel}</a>
-		<a class="nav-bf" href={withBase(bfHref)}>Black Friday</a>
+		<a class="nav-bf" href={withBase(seasonHref)}>{seasonLabel}</a>
 		<a href={withBase(baissesHref)}>{baissesLib}</a>
 		<a href={withBase(accHref)}>{accLib}</a>
 		<a class="mobile-menu-cta" href={withBase(ctaConfigHref)}>{ctaConfigLabel}</a>

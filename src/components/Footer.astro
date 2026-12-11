@@ -8,6 +8,7 @@ import ManusoAmazonChoice from './ManusoAmazonChoice.astro';
 import PagePathViewTracker from './PagePathViewTracker.astro';
 import { withBase } from '../lib/siteUrl';
 import logoA from '../assets/logo-a.svg';
+import { BRAND_TAGLINE, brandLangFromPath } from '../data/brandI18n.mjs';
 
 interface Props {
 	/** Pages article : true pour ne pas doubler les vues (déjà comptées par ArticleEngagement). */
@@ -27,6 +28,7 @@ const isIt = _p === '/it' || _p.startsWith('/it/');
 const isEs = _p === '/es' || _p.startsWith('/es/');
 const isNl = _p === '/nl/' || _p.startsWith('/nl/');
 const isFr = !isAnglo && !isDe && !isIt && !isEs && !isNl;
+const footerBrandLine = BRAND_TAGLINE[brandLangFromPath(_p)] || BRAND_TAGLINE.fr;
 const partenairesHref = isNl
 	? withBase('/nl/partners/')
 	: isDe
@@ -100,7 +102,7 @@ const bfHref = isNl
 				loading="lazy"
 				decoding="async"
 			/>
-			<p class="footer-tagline">{isNl ? "Kiezen en leren met de juiste educatieve robots" : isIt ? "Scegliere e imparare con i robot educativi giusti" : isEs ? "Elegir y aprender con los robots educativos adecuados" : isDe ? "Mit den richtigen Lernrobotern auswählen und lernen" : isAnglo ? "Choosing and learning with the right educational robots" : "Choisir et apprendre avec les bons robots éducatifs"}</p>
+			<p class="footer-tagline">{footerBrandLine}</p>
 			<div class="social-links">
 				<a href="https://youtube.com/@roboteducatif6268" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
 					<svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24" aria-hidden="true">
