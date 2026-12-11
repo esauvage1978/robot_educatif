@@ -41,6 +41,7 @@ const isEs = _p === '/es' || _p.startsWith('/es/');
 const itHref = pair && pair.it ? pair.it : '/it/';
 const esHref = pair && pair.es ? pair.es : '/es/';
 const isNl = _p === '/nl/' || _p.startsWith('/nl/');
+const nlHref = pair && pair.nl ? pair.nl : '/nl/';
 const isFr = !isAnglo && !isDe && !isIt && !isEs && !isNl;
 const homeHref = isNl
 	? '/nl/'
@@ -255,6 +256,7 @@ const langOptions: LangOption[] = [
 	{ code: 'DE', href: deHref, hreflang: 'de', lang: 'de', label: 'Deutsch', current: isDe },
 	{ code: 'IT', href: itHref, hreflang: 'it', lang: 'it', label: 'Italiano', current: isIt },
 	{ code: 'ES', href: esHref, hreflang: 'es', lang: 'es', label: 'Español', current: isEs },
+	{ code: 'NL', href: nlHref, hreflang: 'nl', lang: 'nl', label: 'Nederlands', current: isNl },
 ];
 const activeLang = langOptions.find((l) => l.current) ?? langOptions[0];
 
