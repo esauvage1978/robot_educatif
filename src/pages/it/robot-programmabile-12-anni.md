@@ -7,7 +7,7 @@ updated: "9 novembre 2026"
 
 Alcuni link sono di affiliazione. Se acquistate tramite questi link, possiamo ricevere una commissione senza costi aggiuntivi per voi. Non indichiamo un prezzo. Controllate il prezzo del giorno su Amazon.it.
 
-**A 12 anni scegliete prima il tipo di progetto, poi il kit.** Spesso è la prima media. Tre strade oneste:
+**A 12 anni scegliete prima il tipo di progetto, poi il kit.** Spesso è la prima media. Avete **11 anni** o venite dalla quinta elementare? Leggete prima la [guida degli 11 anni](/it/robot-programmabile-11-anni/). Tre strade oneste:
 
 - Un robot che si muove, ora a blocchi e poi in Python: **mBot2**.
 - Cablare una scheda e scrivere C Arduino: **ELEGOO Smart Robot Car V4.0**, i passaggi fini con voi. Il produttore indica 13+.

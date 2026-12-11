@@ -5,6 +5,7 @@ import { guideRobotEnfant6Ans } from './quel-robot-enfant-6-ans';
 import { guideRobotEnfant7Ans } from './quel-robot-enfant-7-ans';
 import { guideRobotEnfant8Ans } from './quel-robot-enfant-8-ans';
 import { guideRobotEnfant10Ans } from './quel-robot-enfant-10-ans';
+import { guideRobotEnfant11Ans } from './quel-robot-enfant-11-ans';
 import { guideRobotEnfant12Ans } from './quel-robot-enfant-12-ans';
 import { guideRobotProgrammable14Ans } from './quel-robot-programmable-14-ans';
 import { guideKitRobotiqueAdulte } from './kit-robotique-adulte-debutant';
@@ -21,6 +22,7 @@ export const GUIDE_TEMPLATES: Record<string, GuideTemplate> = {
 	'quel-robot-acheter-enfant-7-ans-guide-achat': guideRobotEnfant7Ans,
 	'quel-robot-acheter-enfant-8-ans-guide-achat': guideRobotEnfant8Ans,
 	'quel-robot-acheter-enfant-10-ans-guide-achat': guideRobotEnfant10Ans,
+	'quel-robot-acheter-enfant-11-ans-guide-achat': guideRobotEnfant11Ans,
 	'quel-robot-acheter-enfant-12-ans-guide-achat': guideRobotEnfant12Ans,
 	'robot-programmable-14-ans-ado': guideRobotProgrammable14Ans,
 	'kit-robotique-adulte-debutant': guideKitRobotiqueAdulte,

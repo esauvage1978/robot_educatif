@@ -53,6 +53,7 @@ export function gscIntentForPath(pathname) {
 	if (
 		[
 			'quel-robot-acheter-enfant-10-ans-guide-achat',
+			'quel-robot-acheter-enfant-11-ans-guide-achat',
 			'quel-robot-acheter-enfant-12-ans-guide-achat',
 		].some((s) => path.includes(s))
 	) {

@@ -42,7 +42,7 @@ Budget da, der Roboter soll Jahre bleiben: mBot2. Bei Blöcken bleiben: mBot. Me
 
 ## Danach
 
-Mit [12 Jahren](/de/lernroboter-12-jahre/) werden Raspberry Pi und ein längerer Arduino-Aufbau zum Thema. Erstes Programm beim mBot: [erstes mBot-Programm](/de/erstes-mbot-programm/).
+Mit [11 Jahren](/de/lernroboter-11-jahre/) ordnen Sie den Übergang zur Sekundarstufe ein. Mit [12 Jahren](/de/lernroboter-12-jahre/) werden Raspberry Pi und ein längerer Arduino-Aufbau zum Thema. Erstes Programm beim mBot: [erstes mBot-Programm](/de/erstes-mbot-programm/).
 
 ## FAQ
 
