@@ -12,6 +12,7 @@ CSS_LINK = '<link rel="stylesheet" href="/rxm/rxm-hd-v1.css">'
 RXM_LINK = '<link rel="stylesheet" href="/rxm/rxm-v1.css">'
 BRAND = re.compile(r'<a class="brand" href="([^"]*)"([^>]*)>(.*?)</a>', re.S)
 TAG = re.compile(r'<small class="brand-tagline"([^>]*)>(.*?)</small>', re.S)
+HEADER_TAGLINE = re.compile(r'<small class="brand-tagline[^"]*"[^>]*>.*?</small>', re.S)
 NOEL = re.compile(r'<div class="cultura-season cultura-season--noel"[^>]*>.*?</div>', re.S)
 SCRIPT = re.compile(r'<script>\s*\(function \(\) \{\s*function culturaSeason\(\).*?\}\)\(\);\s*</script>', re.S)
 n_h = n_c = 0
@@ -33,21 +34,28 @@ for root, _, files in os.walk(dist):
         # --- En-tête : remplace l'ancien a.brand (pages pilotes déjà au nouveau format : ignorées)
         j = s.find('<header class="site-header"')
         if j >= 0:
+            h_end = s.find('</header>', j)
+            if h_end > j:
+                head_chunk = s[j:h_end]
+                stripped = HEADER_TAGLINE.sub('', head_chunk)
+                if stripped != head_chunk:
+                    s = s[:j] + stripped + s[h_end:]
             m = BRAND.search(s, j)
             if m and m.start() < s.find('</header>', j):
                 href, attrs, inner = m.groups()
-                t = TAG.search(inner)
-                assert t, 'tagline absente : ' + p
-                mc = re.search(r' data-astro-cid-[a-z0-9]+=""', attrs)
-                cid = mc.group(0) if mc else ''
-                new = ('<a class="brand brand--logo-official" href="%s"%s>%s<small class="brand-tagline brand-tagline--below"%s>%s</small>'
-                       '<span class="visually-hidden"%s>ROBOT éducatif</span></a>') % (href, cid, SVG, cid, t.group(2), cid)
-                s = s[:m.start()] + new + s[m.end():]
-                if RXM_LINK in s:
-                    s = s.replace(RXM_LINK, RXM_LINK + CSS_LINK, 1)
+                if 'brand--logo-official' in inner:
+                    pass
                 else:
-                    k = s.find('</head>'); s = s[:k] + CSS_LINK + s[k:]
-                n_h += 1
+                    mc = re.search(r' data-astro-cid-[a-z0-9]+=""', attrs)
+                    cid = mc.group(0) if mc else ''
+                    new = ('<a class="brand brand--logo-official" href="%s"%s>%s'
+                           '<span class="visually-hidden"%s>ROBOT éducatif</span></a>') % (href, cid, SVG, cid)
+                    s = s[:m.start()] + new + s[m.end():]
+                    if RXM_LINK in s:
+                        s = s.replace(RXM_LINK, RXM_LINK + CSS_LINK, 1)
+                    else:
+                        k = s.find('</head>'); s = s[:k] + CSS_LINK + s[k:]
+                    n_h += 1
         if s != s0:
             open(p, 'w', encoding='utf-8', newline='').write(s)
 print('header_cultura_postbuild : en-tête %d pages, Cultura %d pages' % (n_h, n_c))

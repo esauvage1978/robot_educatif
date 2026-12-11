@@ -59,11 +59,11 @@ const UNIVERS_ICON: Record<string, string> = {
 	violet: 'code',
 	maker: 'chip',
 };
-const universTileTheme: Record<string, { bg: string; border: string }> = {
-	coral: { bg: '#fff6d6', border: '#ffd35a' },
-	mint: { bg: '#eee9ff', border: '#c4b5ff' },
-	violet: { bg: '#e1faf5', border: '#48e5cb' },
-	maker: { bg: '#ffece6', border: '#ffb4a8' },
+const universTileTheme: Record<string, { bg: string; border: string; icon: string }> = {
+	coral: { bg: '#fff6d6', border: '#ffd35a', icon: '#b45309' },
+	mint: { bg: '#eee9ff', border: '#c4b5ff', icon: '#5b21b6' },
+	violet: { bg: '#e1faf5', border: '#48e5cb', icon: '#0f766e' },
+	maker: { bg: '#ffece6', border: '#ffb4a8', icon: '#c2410c' },
 };
 const heartProducts = products.slice(0, 4);
 const exploreItems = (v2.exploreItems || []).map((item) => ({
@@ -170,7 +170,7 @@ const latestAllLabel = t.latest?.all;
 						<a
 							class="rh__utile"
 							href={href(u.href)}
-							style={`--tile-bg:${theme.bg};--tile-border:${theme.border}`}
+							style={`--tile-bg:${theme.bg};--tile-border:${theme.border};--tile-icon:${theme.icon}`}
 						>
 							<span class="rh__utile-icon"><ReIcon name={icon === 'chip' ? 'chip' : icon === 'code' ? 'code' : u.theme === 'maker' ? 'chip' : 'robot'} size={28} /></span>
 							<span class="rh__utile-text">
@@ -886,10 +886,10 @@ const latestAllLabel = t.latest?.all;
 		place-items: center;
 		width: 44px;
 		height: 44px;
-		border-radius: 14px;
-		background: #fff;
-		border: 1px solid var(--tile-border);
-		color: var(--re-mint-strong);
+		border-radius: 0;
+		background: transparent;
+		border: none;
+		color: var(--tile-icon, var(--re-mint-strong));
 	}
 	.rh__utile-text { display: flex; flex-direction: column; gap: 0.15rem; min-width: 0; flex: 1; }
 	.rh__utile-text strong { font-family: var(--font-heading); font-size: 0.92rem; line-height: 1.25; }

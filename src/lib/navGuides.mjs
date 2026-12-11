@@ -1,5 +1,7 @@
 /** Menus « Guides d'achat » (header desktop + mobile) — alignés sur la prod robot-educatif.info. */
 
+import { christmasPromo, mbotGuidesLink } from './navSeason.mjs';
+
 export const NAV_GUIDES_FR = {
 	trigger: "Guides d'achat",
 	cols: 3,
@@ -320,17 +322,31 @@ export function blackFridayPromo(pathname) {
 	};
 }
 
+function guidesWithMbot(cfg, pathname) {
+	const mbot = mbotGuidesLink(pathname);
+	const [first, ...rest] = cfg.groups;
+	if (!first) return cfg.groups;
+	return [
+		{
+			...first,
+			links: [{ href: mbot.href, label: mbot.label, hint: mbot.hint }, ...first.links],
+		},
+		...rest,
+	];
+}
+
 export function navGuidesForPath(pathname) {
 	const p = pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
 	const isEn = p === '/en' || p.startsWith('/en/');
 	const isUk = p === '/uk' || p.startsWith('/uk/');
 	const isCa = p === '/ca' || p.startsWith('/ca/');
 	const isUs = p === '/us' || p.startsWith('/us/');
-	const promo = blackFridayPromo(pathname);
-	if (isEn || isUk || isCa || isUs) return { ...NAV_GUIDES_EN, promo };
-	if (p === '/de' || p.startsWith('/de/')) return { ...NAV_GUIDES_DE, promo };
-	if (p === '/it' || p.startsWith('/it/')) return { ...NAV_GUIDES_IT, promo };
-	if (p === '/es' || p.startsWith('/es/')) return { ...NAV_GUIDES_ES, promo };
-	if (p === '/nl' || p.startsWith('/nl/')) return { ...NAV_GUIDES_NL, promo };
-	return { ...NAV_GUIDES_FR, promo };
+	const promo = christmasPromo(pathname);
+	const patch = (base) => ({ ...base, promo, groups: guidesWithMbot(base, pathname) });
+	if (isEn || isUk || isCa || isUs) return patch(NAV_GUIDES_EN);
+	if (p === '/de' || p.startsWith('/de/')) return patch(NAV_GUIDES_DE);
+	if (p === '/it' || p.startsWith('/it/')) return patch(NAV_GUIDES_IT);
+	if (p === '/es' || p.startsWith('/es/')) return patch(NAV_GUIDES_ES);
+	if (p === '/nl' || p.startsWith('/nl/')) return patch(NAV_GUIDES_NL);
+	return patch(NAV_GUIDES_FR);
 }
