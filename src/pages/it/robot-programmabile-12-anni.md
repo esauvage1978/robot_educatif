@@ -114,3 +114,5 @@ No. Si può iniziare a blocchi su mBot2 e passare a Python quando il progetto lo
 ### Dove controllo il prezzo?
 
 Sulla scheda del venditore, il giorno dell'acquisto. Non indichiamo un prezzo fisso: le offerte Amazon.it cambiano spesso.
+
+Per il pacco regalo: [regalo robot per 12 anni](/it/regalo-robot-12-anni/).

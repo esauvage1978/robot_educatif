@@ -107,3 +107,5 @@ Uno de los dos. Dos plataformas son dos configuraciones y un robot que no se ter
 
 ### ¿Qué robot programable a los 12 años primero?
 **mBot2** para bloques y luego Python. **ELEGOO** para Arduino con un adulto. **Raspberry Pi 5** si quieren Linux y proyectos largos.
+
+Para preparar el regalo: [regalo robot para 12 años](/es/regalo-robot-12-anos/).
