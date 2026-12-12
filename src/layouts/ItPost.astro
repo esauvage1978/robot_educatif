@@ -315,13 +315,30 @@ const rxmVisual = useLotL01RxmVisual({ pathname: _n, slug: articleSlug, frontmat
 				</Fragment>
 			)}
 			<HubEssentials />
-			{gscIntent && !gscIntent.skipInjectPick && (
+			{gscIntent && (!gscIntent.skipInjectPick || !gscIntent.skipInjectTable) && (
 				<Fragment slot="afterPoints">
-					<GscIntentCta config={gscIntent} phase="pick" rxmVisual={rxmVisual} />
+					{rxmVisual ? (
+						<section class="gt-compare" aria-label={gscIntent.ui.tableTitle}>
+							<div class="gt-compare__inner">
+								{!gscIntent.skipInjectPick && (
+									<GscIntentCta config={gscIntent} phase="pick" rxmVisual={rxmVisual} />
+								)}
+								{!gscIntent.skipInjectTable && (
+									<GscIntentCta config={gscIntent} phase="table" rxmVisual={rxmVisual} />
+								)}
+							</div>
+						</section>
+					) : (
+						<>
+							{!gscIntent.skipInjectPick && (
+								<GscIntentCta config={gscIntent} phase="pick" rxmVisual={rxmVisual} />
+							)}
+							{!gscIntent.skipInjectTable && (
+								<GscIntentCta config={gscIntent} phase="table" rxmVisual={rxmVisual} />
+							)}
+						</>
+					)}
 				</Fragment>
-			)}
-			{gscIntent && !gscIntent.skipInjectTable && (
-				<GscIntentCta config={gscIntent} phase="table" rxmVisual={rxmVisual} />
 			)}
 			<slot />
 			{gscIntent && !gscIntent.skipInjectConclusion && (

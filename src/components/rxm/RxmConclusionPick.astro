@@ -8,7 +8,7 @@ import { productAffiliateHref } from '../../lib/productGoUrl.mjs';
 import { productCutoutRel } from '../../lib/productCutout.mjs';
 import RxmIcon from './RxmIcon.astro';
 import { rxmDisplayPrice } from '../../lib/rxmDisplayPrice.mjs';
-import { RXM_CARD_UI, rxmLocaleFromPath } from '../../lib/rxmCardUi.mjs';
+import { rxmCardLabels, rxmLocaleFromLang } from '../../lib/amazonMarket.mjs';
 
 interface Props {
 	productId: string;
@@ -19,8 +19,8 @@ interface Props {
 
 const { productId, badge = '', lang, market: marketProp } = Astro.props;
 const pathname = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
-const locale = rxmLocaleFromPath(pathname, lang);
-const ui = RXM_CARD_UI[locale] || RXM_CARD_UI.fr;
+const locale = rxmLocaleFromLang(lang, pathname);
+const ui = rxmCardLabels(locale);
 const affiliateMarket = marketProp || marketFromPathname(pathname);
 const { catalog } = await catalogForMarket(affiliateMarket, locale);
 const catalogMap = catalog || {};

@@ -6,6 +6,7 @@ import amazonLatestIt from '../data/amazon-latest-it.json';
 import amazonLatestEs from '../data/amazon-latest-es.json';
 import amazonLatestCa from '../data/amazon-latest-ca.json';
 import { NOEL_PRODUCT_COPY } from '../data/noelGuideI18n.mjs';
+import { PRODUCT_CATALOG_I18N } from '../data/productCatalogI18n.mjs';
 import { fmtMarketPrice, MARKET_CONFIG } from './amazonMarket.mjs';
 
 const AMAZON_BY_FILE = {
@@ -35,7 +36,7 @@ export async function catalogForMarket(market, locale) {
 	const items = meta.items || {};
 	const cfg = MARKET_CONFIG[market] || MARKET_CONFIG.fr;
 	const loc = locale || (market === 'de' ? 'de' : market === 'it' ? 'it' : market === 'es' ? 'es' : market === 'fr' ? 'fr' : 'en');
-	const copyLayer = NOEL_PRODUCT_COPY[loc] || {};
+	const copyLayer = { ...(NOEL_PRODUCT_COPY[loc] || {}), ...(PRODUCT_CATALOG_I18N[loc] || {}) };
 	const base = productsData;
 	const out = {};
 

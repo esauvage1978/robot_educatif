@@ -327,8 +327,27 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 			)}
 			{gscIntent && (!gscIntent.skipInjectPick || !gscIntent.skipInjectTable) && (
 				<Fragment slot="afterPoints">
-					{!gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" rxmVisual={rxmVisual} />}
-					{!gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" rxmVisual={rxmVisual} />}
+					{rxmVisual ? (
+						<section class="gt-compare" aria-label={gscIntent.ui.tableTitle}>
+							<div class="gt-compare__inner">
+								{!gscIntent.skipInjectPick && (
+									<GscIntentCta config={gscIntent} phase="pick" rxmVisual={rxmVisual} />
+								)}
+								{!gscIntent.skipInjectTable && (
+									<GscIntentCta config={gscIntent} phase="table" rxmVisual={rxmVisual} />
+								)}
+							</div>
+						</section>
+					) : (
+						<>
+							{!gscIntent.skipInjectPick && (
+								<GscIntentCta config={gscIntent} phase="pick" rxmVisual={rxmVisual} />
+							)}
+							{!gscIntent.skipInjectTable && (
+								<GscIntentCta config={gscIntent} phase="table" rxmVisual={rxmVisual} />
+							)}
+						</>
+					)}
 				</Fragment>
 			)}
 			{showCulturaBanners && <CulturaBannerArticle />}
@@ -342,7 +361,7 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 						<GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} rxmVisual={rxmVisual} />
 					)}
 					{chooseRobotAges && <ChooseRobotBox ages={chooseRobotAges} />}
-					{tutorialProducts && tutorialProducts.length > 0 && (
+					{tutorialProducts && tutorialProducts.length > 0 && !rxmVisual && (
 						<TutorialProductBox
 							productIds={tutorialProducts}
 							guideUrl={tutorialGuide?.url}

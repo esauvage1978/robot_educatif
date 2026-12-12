@@ -53,6 +53,16 @@ for (const rel of paths) {
 
 	const main = html.split('<main')[1]?.split('</main>')[0] || html;
 
+	const frLeak =
+		/(Carte programmable|Écran LED intégré|formes prédéfinies|Tout-terrain avec|Relevé le|Tarif indicatif|Points forts|Voir le prix|Lien affilié|Notre choix|Produit du test|\d+\s*ans\b)/i;
+	if (loc !== 'fr' && frLeak.test(main)) {
+		const rxBlock = main.match(/rx-t2[\s\S]{0,8000}/)?.[0] || main;
+		if (frLeak.test(rxBlock)) {
+			const m = rxBlock.match(frLeak);
+			issues.push({ path: rel, check: 'i18n', msg: `texte FR probable dans comparatif: ${m?.[0]}` });
+		}
+	}
+
 	if (loc === 'fr') {
 		for (const en of EN_UI) {
 			if (main.includes(en)) issues.push({ path: rel, check: 'i18n', msg: `anglais sur page FR: ${en}` });
@@ -81,12 +91,33 @@ for (const rel of paths) {
 		}
 	}
 
-	const hasRxm = main.includes('rxm-pick-block') || main.includes('rxm-b1');
-	const multiProduct =
-		(main.match(/rxm-prod/g) || []).length >= 2 ||
-		(main.match(/class="cmp-c/g) || []).length >= 2;
-	if (hasRxm && multiProduct && !main.includes('rx-t2') && !main.includes('rtable rx-t2')) {
-		issues.push({ path: rel, check: 'table', msg: 'comparatif rxm absent (multi-produits)' });
+	const rxTables = (main.match(/class="rtable rx-t2"/g) || []).length;
+	const hasRxmPick = main.includes('rxm-pick-block');
+	const gscTables = (main.match(/gsc-intent-table/g) || []).length;
+	if (hasRxmPick && gscTables > 1) {
+		issues.push({ path: rel, check: 'table', msg: 'plusieurs blocs gsc-intent-table' });
+	}
+	if (hasRxmPick && rxTables > 1) {
+		issues.push({ path: rel, check: 'table', msg: 'plusieurs tableaux rx-t2' });
+	}
+	if (hasRxmPick && rxTables === 0 && main.includes('rxm-prod')) {
+		issues.push({ path: rel, check: 'table', msg: 'tableau rxm attendu après cartes' });
+	}
+	if (main.includes('suivre ce tutoriel') || main.includes('Quel robot pour suivre')) {
+		issues.push({ path: rel, check: 'legacy', msg: 'bloc tutoriel hérité après FAQ' });
+	}
+	if (loc !== 'fr') {
+		const priceBlocks = [
+			...(main.matchAll(/class="price sm"[\s\S]*?<\/span>/g) || []),
+			...(main.matchAll(/class="price"[\s\S]*?<\/span>/g) || []),
+			...(main.matchAll(/rx-t2[\s\S]*?<\/tr>/g) || []),
+		].map((m) => m[0]);
+		for (const blk of priceBlocks) {
+			if (/\d[\d\s,.]*\s*€/.test(blk)) {
+				issues.push({ path: rel, check: 'prix', msg: 'badge/tableau rxm avec € sur page non-FR' });
+				break;
+			}
+		}
 	}
 
 	if (main.includes('hero-desc') && /\u2026|\.{3}/.test(main.match(/hero-desc[^>]*>[\s\S]*?<\/p>/)?.[0] || '')) {

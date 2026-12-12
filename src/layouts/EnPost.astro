@@ -341,17 +341,34 @@ const isSmartHome2027 = _n.includes('smart-home-2027-home-assistant-homey-jeedom
 				</Fragment>
 			)}
 			<HubEssentials />
-			{(gscIntent && !gscIntent.skipInjectPick) || isSmartHome2027 ? (
+			{(gscIntent && (!gscIntent.skipInjectPick || !gscIntent.skipInjectTable)) || isSmartHome2027 ? (
 				<Fragment slot="afterPoints">
 					{isSmartHome2027 && rxmVisual && <SmartHome2027RxmCards />}
-					{gscIntent && !gscIntent.skipInjectPick && (
-						<GscIntentCta config={gscIntent} phase="pick" rxmVisual={rxmVisual} />
+					{gscIntent && (!gscIntent.skipInjectPick || !gscIntent.skipInjectTable) && (
+						rxmVisual ? (
+							<section class="gt-compare" aria-label={gscIntent.ui.tableTitle}>
+								<div class="gt-compare__inner">
+									{!gscIntent.skipInjectPick && (
+										<GscIntentCta config={gscIntent} phase="pick" rxmVisual={rxmVisual} />
+									)}
+									{!gscIntent.skipInjectTable && (
+										<GscIntentCta config={gscIntent} phase="table" rxmVisual={rxmVisual} />
+									)}
+								</div>
+							</section>
+						) : (
+							<>
+								{!gscIntent.skipInjectPick && (
+									<GscIntentCta config={gscIntent} phase="pick" rxmVisual={rxmVisual} />
+								)}
+								{!gscIntent.skipInjectTable && (
+									<GscIntentCta config={gscIntent} phase="table" rxmVisual={rxmVisual} />
+								)}
+							</>
+						)
 					)}
 				</Fragment>
 			) : null}
-			{gscIntent && !gscIntent.skipInjectTable && (
-				<GscIntentCta config={gscIntent} phase="table" rxmVisual={rxmVisual} />
-			)}
 			<slot />
 			{gscIntent && !gscIntent.skipInjectConclusion && (
 				<GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} rxmVisual={rxmVisual} />

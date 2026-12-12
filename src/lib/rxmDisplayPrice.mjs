@@ -34,7 +34,15 @@ export function rxmDisplayPrice({ market = 'fr', productId = '', asin = '' } = {
 			(p) => p && String(p.asin || '').toUpperCase() === String(asin).toUpperCase(),
 		);
 	}
-	if (row && !placeholderPrice(String(row.priceRange || ''))) {
+	const pmNorm = String(pm || market || 'fr').toLowerCase();
+	const frFallback = pmNorm === 'fr';
+	if (
+		frFallback &&
+		row &&
+		!placeholderPrice(String(row.priceRange || '')) &&
+		!String(row.priceRange || '').includes('£') &&
+		!String(row.priceRange || '').includes('$')
+	) {
 		return {
 			label: String(row.priceRange).trim(),
 			date: releveJour(String(row.prixReleveLe || '')),
