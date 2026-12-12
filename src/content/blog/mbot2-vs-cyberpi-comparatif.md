@@ -57,9 +57,22 @@ faq:
     answer: >-
       Oui. <strong>mBlock</strong> gère les deux appareils en programmation par blocs, puis en Python sur la CyberPi ou
       le mBot2. Un seul logiciel à installer pour la maison ou la classe.
+  - question: Le mBot2 ou la CyberPi en premier achat ?
+    answer: >-
+      Le <strong>mBot2</strong> si l’objectif est la robotique mobile et les défis de déplacement. La
+      <strong>CyberPi</strong> si l’objectif est de construire des objets connectés ou des interfaces. Les deux peuvent
+      se succéder dans une même année scolaire.
+  - question: Faut-il acheter les deux en même temps ?
+    answer: >-
+      Pas pour commencer. Choisissez d’abord le mBot2 pour la robotique mobile, ou la CyberPi seule pour des projets de
+      carte programmable. Vous pourrez compléter plus tard si le besoin apparaît en classe.
 ---
 
 **mBot2** est avant tout un **robot mobile** : on pense **parcours**, **capteurs au sol**, **démo** en quelques minutes. **CyberPi** est une **carte de développement** : on pense **console**, **objets connectés**, **projet sans roues** si on le souhaite. Les deux sont [Makeblock](/marque-makeblock/) et **mBlock**, mais le **geste pédagogique** n’est pas le même.
+
+Le **mBot2** est un robot roulant complet, prêt à se déplacer et à relever des défis sur le terrain. La **CyberPi** est une carte programmable avec écran et Wi-Fi, pensée pour des projets ouverts (objets, interfaces, capteurs) plutôt que pour rouler immédiatement.
+
+<p class="rx-affiliate-note">Liens affiliés Amazon. En tant que partenaire, ce site peut percevoir une commission sur des achats éligibles, sans surcoût pour vous.</p>
 
 ## Prix relevés le 08/12/2026 (Amazon.fr)
 

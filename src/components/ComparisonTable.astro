@@ -41,7 +41,17 @@ const pathname = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '
 const market = Astro.props.market || marketFromPathname(pathname);
 const locale =
 	Astro.props.locale ||
-	(market === 'de' ? 'de' : market === 'it' ? 'it' : market === 'es' ? 'es' : market === 'fr' ? 'fr' : 'en');
+	(market === 'de'
+		? 'de'
+		: market === 'it'
+			? 'it'
+			: market === 'es'
+				? 'es'
+				: market === 'nl'
+					? 'nl'
+					: market === 'fr'
+						? 'fr'
+						: 'en');
 const cfg = MARKET_CONFIG[market] || MARKET_CONFIG.fr;
 const labels = comparisonLabels(locale);
 

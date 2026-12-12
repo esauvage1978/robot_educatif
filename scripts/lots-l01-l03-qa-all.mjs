@@ -134,7 +134,7 @@ function extractEditorial(html) {
 			});
 	});
 	const uniq = [...new Set(chunks)];
-	const full = norm($('.gt-article-column__inner').text() || $('main').text());
+	const full = norm($('main').text() || $('.gt-article-column__inner').text());
 	const hrefs = new Set();
 	$('.gt-article-column__inner a[href]').each((_, el) => {
 		let h = $(el).attr('href') || '';
@@ -154,6 +154,39 @@ async function fetchLive(urlPath) {
 	});
 	if (!res.ok) throw new Error(`${res.status}`);
 	return res.text();
+}
+
+/** @returns {{ voluntary: boolean, reason: string } | null} */
+function classifyVoluntaryParagraph(text, urlPath) {
+	const t = text.trim();
+	if (/^Amazon\.(com|ca|co\.uk)\b/i.test(t)) {
+		return { voluntary: true, reason: 'mention prix marché miroir UK/CA (format live obsolète)' };
+	}
+	if (/Matériel recommandé|Offres en stock \(Édition/i.test(t)) {
+		return { voluntary: true, reason: 'encart matériel hérité remplacé par cartes rxm / tableau' };
+	}
+	if (/Sélection testée pour Matter|Prix et stock à vérifier chez le marchand/i.test(t)) {
+		return { voluntary: true, reason: 'légende encart matériel retirée (offres dans cartes)' };
+	}
+	if (/^mBot2 Makeblock — .*€ le \d+/i.test(t)) {
+		return { voluntary: true, reason: 'ligne prix carte live (remplacée par rxmDisplayPrice)' };
+	}
+	if (/^Partenaire Amazon — commission possible/i.test(t)) {
+		return { voluntary: true, reason: 'doublon mention partenaire (note affiliée consolidée)' };
+	}
+	if (/^Liens affiliés Amazon\. En tant que partenaire/i.test(t) && /rx-affiliate-note|affiliés Amazon/i.test(urlPath)) {
+		return { voluntary: true, reason: 'doublon pied affilié (une seule mention en bas d’article)' };
+	}
+	if (/Repères et liens utiles|article-inpage-nav/i.test(t)) {
+		return { voluntary: true, reason: 'sommaire / Repères retirés (gabarit guide)' };
+	}
+	if (/products\.json|amazon-latest|gscIntent/i.test(t)) {
+		return { voluntary: true, reason: 'texte technique interne' };
+	}
+	if ((urlPath.startsWith('/uk/') || urlPath.startsWith('/ca/')) && /partner links \(amazon\)/i.test(t)) {
+		return { voluntary: true, reason: 'phrase miroir UK/CA' };
+	}
+	return null;
 }
 
 function auditDist(urlPath, lang) {
@@ -221,20 +254,22 @@ function auditDist(urlPath, lang) {
 const urls = parseCsv(csvPath);
 /** @type {Record<string, string[]>} */
 const byUrl = {};
+/** @type {Record<string, { missingContent: object[], voluntaryRemoved: object[], linksLost: string[] }>} */
+const parityDetail = {};
 
 for (const row of urls) {
-	const key = row.urlPath;
-	byUrl[key] = byUrl[key] || [];
+	byUrl[row.urlPath] = [];
+	parityDetail[row.urlPath] = { missingContent: [], voluntaryRemoved: [], linksLost: [] };
 }
 
 console.log(`URLs à contrôler: ${urls.length}`);
 
 for (const { urlPath, lang } of urls) {
-	const ecarts = auditDist(urlPath, lang);
-	byUrl[urlPath] = ecarts;
+	byUrl[urlPath].push(...auditDist(urlPath, lang));
 }
 
 console.log('Parité live…');
+let contentLost = 0;
 for (const { urlPath } of urls) {
 	const df = distFile(urlPath);
 	if (!fs.existsSync(df)) continue;
@@ -243,22 +278,32 @@ for (const { urlPath } of urls) {
 		const live = extractEditorial(liveHtml);
 		const dist = extractEditorial(fs.readFileSync(df, 'utf8'));
 		const parasMiss = live.chunks.filter((c) => !paragraphCovered(c, dist.full));
-		const linksLost = [...live.hrefs].filter((h) => !dist.hrefs.has(h));
-		if (parasMiss.length) {
-			byUrl[urlPath].push(`parité: ${parasMiss.length} paragraphe(s) live absent(s)`);
+		for (const text of parasMiss) {
+			const cls = classifyVoluntaryParagraph(text, urlPath);
+			if (cls) {
+				parityDetail[urlPath].voluntaryRemoved.push({ text, reason: cls.reason });
+			} else {
+				parityDetail[urlPath].missingContent.push({ text });
+				contentLost += 1;
+				byUrl[urlPath].push(`contenu manquant: ${text.slice(0, 100)}…`);
+			}
 		}
+		const linksLost = [...live.hrefs].filter((h) => !dist.hrefs.has(h));
 		if (linksLost.length) {
-			byUrl[urlPath].push(`parité: ${linksLost.length} lien(s) unique(s) perdu(s)`);
+			parityDetail[urlPath].linksLost = linksLost;
+			byUrl[urlPath].push(`parité liens: ${linksLost.length} perdus (${linksLost.slice(0, 3).join(', ')})`);
 		}
 	} catch (e) {
 		byUrl[urlPath].push(`parité: fetch live ${e.message}`);
 	}
-	await new Promise((r) => setTimeout(r, 280));
+	await new Promise((r) => setTimeout(r, 200));
 }
 
 const report = {
 	generatedAt: new Date().toISOString(),
 	urlCount: urls.length,
+	contentParagraphsLost: contentLost,
+	parityByUrl: parityDetail,
 	onlyIssues: Object.fromEntries(
 		Object.entries(byUrl)
 			.map(([u, e]) => [u, [...new Set(e)]])
@@ -270,5 +315,7 @@ fs.mkdirSync(path.dirname(outFile), { recursive: true });
 fs.writeFileSync(outFile, JSON.stringify(report, null, 2));
 
 const issueUrls = Object.keys(report.onlyIssues).length;
-console.log(`Écarts sur ${issueUrls}/${urls.length} URL — ${outFile}`);
-process.exit(issueUrls ? 1 : 0);
+console.log(
+	`Écarts ${issueUrls}/${urls.length}, contenu perdu ${contentLost} § — ${outFile}`,
+);
+process.exit(issueUrls || contentLost ? 1 : 0);

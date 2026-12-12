@@ -215,6 +215,18 @@ export function comparisonLabels(locale) {
 			amazonBtn: '🛒 Amazon →',
 			culturaBtn: '🎨 Cultura →',
 		},
+		nl: {
+			age: 'Leeftijd',
+			langs: 'Talen',
+			model: 'Model',
+			price: 'Richtprijs',
+			pros: 'Sterke punten',
+			offers: 'Verkopers',
+			unavailable: 'Niet beschikbaar',
+			checkPrice: 'Bekijk dagprijs',
+			amazonBtn: '🛒 Amazon →',
+			culturaBtn: '🎨 Cultura →',
+		},
 	};
 	return L[locale] || L.fr;
 }
