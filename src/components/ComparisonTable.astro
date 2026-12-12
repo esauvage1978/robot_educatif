@@ -135,7 +135,13 @@ const checkedLabel =
 						return (
 							<th scope="col">
 								<a href={modelHref} target="_blank" rel="nofollow sponsored noopener" data-go="amazon">
-									<img alt="" data-nozoom loading="lazy" src={imgSrc} />
+									<img
+										alt=""
+										data-nozoom
+										loading="lazy"
+										src={imgSrc}
+										style="height:80px;width:auto;max-width:100%;object-fit:contain;display:block;margin:0 auto 6px"
+									/>
 									<b>{name}</b>
 								</a>
 								{product.displayBadge && <span class="when">{product.displayBadge}</span>}

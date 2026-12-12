@@ -58,6 +58,9 @@ export function gscIntentForPath(pathname) {
 		...(patch?.pick ? { pick: patch.pick } : {}),
 		...(patch?.table ? { table: patch.table } : {}),
 		...(patch?.conclusion ? { conclusion: patch.conclusion } : {}),
+		...(patch?.skipConclusionHeading !== undefined
+			? { skipConclusionHeading: patch.skipConclusionHeading }
+			: {}),
 	};
 	if (
 		[

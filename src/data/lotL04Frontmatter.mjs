@@ -137,9 +137,9 @@ export const LOT_L04_PATHS = {
 		legacyStrip: 'calendar',
 		heroImage: '../../assets/blog-heroes/hero-mbot-vs.webp',
 		answer30:
-			'Entre <strong>octobre 2026</strong> et la <strong>rentrée 2027</strong>, Thymio 3, LEGO CS &amp; AI et Sphero Blueprint arrivent — sans <strong>mBot3</strong> annoncé, le <strong>mBot2</strong> reste le choix le plus sûr pour Scratch→Python dès maintenant.',
+			'Entre <strong>octobre 2026</strong> et la <strong>rentrée 2027</strong>, Thymio 3, LEGO CS et AI et Sphero Blueprint arrivent — sans <strong>mBot3</strong> annoncé, le <strong>mBot2</strong> reste le choix le plus sûr pour Scratch→Python dès maintenant.',
 		points: [
-			{ icon: 'bolt', title: 'Calendrier annoncé', text: 'Thymio 3 (sept. 2026), LEGO CS &amp; AI (avr. 2026), Blueprint en automne — prix repères dans le tableau du bas.' },
+			{ icon: 'bolt', title: 'Calendrier annoncé', text: 'Thymio 3 (sept. 2026), LEGO CS et AI (avr. 2026), Blueprint en automne — prix repères dans le tableau du bas.' },
 			{ icon: 'child', title: 'Âge × langage', text: 'La matrice relie VPL, Scratch, MicroPython et Arduino C++ : ne montez pas d’un cran sans adulte disponible.' },
 			{ icon: 'wifi', title: 'mBot2 déjà prêt', text: 'CyberPi, Wi-Fi et mBlock couvrent la classe sans attendre une rumeur mBot3.' },
 			{
@@ -149,7 +149,7 @@ export const LOT_L04_PATHS = {
 			},
 		],
 		conclusion:
-			'Sans annonce Makeblock, reporter l’achat pour un mBot3 hypothétique prive souvent les élèves d’un trimestre de pratique. Pour <strong>8–11 ans</strong> et un budget réaliste, commandez un <strong>mBot2</strong> (ou le Rover si vous voulez du terrain) ; gardez Thymio 3 ou LEGO CS &amp; AI pour les projets capteurs sans écran ou modulaires déjà budgétés.',
+			'Sans annonce Makeblock, reporter l’achat pour un mBot3 hypothétique prive souvent les élèves d’un trimestre de pratique. Pour <strong>8–11 ans</strong> et un budget réaliste, commandez un <strong>mBot2</strong> (ou le Rover si vous voulez du terrain) ; gardez Thymio 3 ou LEGO CS et AI pour les projets capteurs sans écran ou modulaires déjà budgétés.',
 		faq: [
 			{
 				question: 'Acheter mBot2 ou attendre Thymio 3 ?',
@@ -157,7 +157,7 @@ export const LOT_L04_PATHS = {
 					'<strong>mBot2</strong> si vous voulez rouler cette semaine ; <strong>Thymio 3</strong> si le programme privilégie capteurs et VPL sans écran. Comparatif : <a href="/thymio-3-nouveautes-prix-avis-comparatif-mbot2/">Thymio 3 vs mBot2</a>.',
 			},
 			{
-				question: 'LEGO CS &amp; AI vaut-il le prix ?',
+				question: 'LEGO CS et AI vaut-il le prix ?',
 				answer:
 					'Oui si la classe est déjà LEGO ; sinon le hub <a href="/meilleur-robot-programmable-enfant-2026/">meilleur robot programmable</a> propose des alternatives moins chères.',
 			},
@@ -171,16 +171,17 @@ export const LOT_L04_PATHS = {
 	'/en/educational-robots-2026-2027-calendar-buying-guide/': {
 		file: 'src/pages/en/educational-robots-2026-2027-calendar-buying-guide.md',
 		legacyStrip: 'calendar',
+		heroImage: '/images/blog-thumbnails/educational-robots-2026-2027-calendar-en.webp',
 		answer30:
-			'From <strong>October 2026</strong> through <strong>2027 back-to-school</strong>, Thymio 3, LEGO CS &amp; AI, and Sphero Blueprint land on the calendar—with no dated <strong>mBot3</strong>, <strong>mBot2</strong> is still the safest Scratch→Python buy today.',
+			'From <strong>October 2026</strong> through <strong>2027 back-to-school</strong>, Thymio 3, LEGO CS and AI, and Sphero Blueprint land on the calendar—with no dated <strong>mBot3</strong>, <strong>mBot2</strong> is still the safest Scratch→Python buy today.',
 		points: [
-			{ icon: 'bolt', title: 'Announced windows', text: 'Thymio 3 (Sept 2026), LEGO CS &amp; AI (April 2026), Blueprint in fall—anchors in the calendar table below.' },
+			{ icon: 'bolt', title: 'Announced windows', text: 'Thymio 3 (Sept 2026), LEGO CS and AI (April 2026), Blueprint in fall—anchors in the calendar table below.' },
 			{ icon: 'child', title: 'Age × language', text: 'Match VPL, Scratch, MicroPython, and Arduino C++ to real patience and adult setup time.' },
 			{ icon: 'wifi', title: 'mBot2 ready now', text: 'CyberPi, Wi-Fi, and mBlock already cover classrooms without waiting on mBot3 rumours.' },
 			{ icon: 'cart', title: 'Today’s price', text: 'mBot2, Ranger, and micro:bit listings move—check today’s price on the product page before you buy.' },
 		],
 		conclusion:
-			'Delaying for a hypothetical mBot3 often costs a full term of practice. For <strong>ages 8–11</strong> on a realistic budget, buy <strong>mBot2</strong> (or Rover for terrain); reserve Thymio 3 or LEGO CS &amp; AI for sensor-heavy or modular programs you already funded.',
+			'Delaying for a hypothetical mBot3 often costs a full term of practice. For <strong>ages 8–11</strong> on a realistic budget, buy <strong>mBot2</strong> (or Rover for terrain); reserve Thymio 3 or LEGO CS and AI for sensor-heavy or modular programs you already funded.',
 		faq: [
 			{
 				question: 'mBot2 now or wait for Thymio 3?',
@@ -188,7 +189,7 @@ export const LOT_L04_PATHS = {
 					'<strong>mBot2</strong> if you need wheels this week; <strong>Thymio 3</strong> for screen-free sensors and VPL. See <a href="/en/thymio-3-features-price-review-vs-mbot2/">Thymio 3 vs mBot2</a>.',
 			},
 			{
-				question: 'Is LEGO CS &amp; AI worth it?',
+				question: 'Is LEGO CS and AI worth it?',
 				answer:
 					'If the class is already LEGO-heavy, yes. Otherwise start at <a href="/en/best-programmable-robot-for-kids/">best programmable robot for kids</a>.',
 			},
@@ -202,15 +203,15 @@ export const LOT_L04_PATHS = {
 		file: 'src/pages/it/robot-educativi-2026-2027-calendario-guida-acquisto.md',
 		legacyStrip: 'calendar',
 		answer30:
-			'Da <strong>ottobre 2026</strong> alla <strong>rentrée 2027</strong>: Thymio 3, LEGO CS &amp; AI e Sphero Blueprint in calendario; senza <strong>mBot3</strong> ufficiale, l’<strong>mBot2</strong> resta l’acquisto Scratch→Python più sicuro oggi.',
+			'Da <strong>ottobre 2026</strong> alla <strong>rentrée 2027</strong>: Thymio 3, LEGO CS and AI e Sphero Blueprint in calendario; senza <strong>mBot3</strong> ufficiale, l’<strong>mBot2</strong> resta l’acquisto Scratch→Python più sicuro oggi.',
 		points: [
-			{ icon: 'bolt', title: 'Date annunciate', text: 'Thymio 3 (set. 2026), LEGO CS &amp; AI (apr. 2026), Blueprint in autunno — prezzi nel calendario sotto.' },
+			{ icon: 'bolt', title: 'Date annunciate', text: 'Thymio 3 (set. 2026), LEGO CS and AI (apr. 2026), Blueprint in autunno — prezzi nel calendario sotto.' },
 			{ icon: 'child', title: 'Età × linguaggio', text: 'Allinea VPL, Scratch, MicroPython e Arduino C++ a pazienza reale e tempo adulto.' },
 			{ icon: 'wifi', title: 'mBot2 subito', text: 'CyberPi, Wi-Fi e mBlock coprono la classe senza attendere voci su mBot3.' },
 			{ icon: 'cart', title: 'Prezzo del giorno', text: 'mBot2, Ranger e micro:bit cambiano spesso — verifica il prezzo del giorno prima dell’ordine.' },
 		],
 		conclusion:
-			'Aspettare un mBot3 ipotetico costa spesso un trimestre di pratica. Per <strong>8–11 anni</strong> e budget realistico, acquista <strong>mBot2</strong> (o Rover per il fuoristrada); tieni Thymio 3 o LEGO CS &amp; AI per progetti sensori o modulari già finanziati.',
+			'Aspettare un mBot3 ipotetico costa spesso un trimestre di pratica. Per <strong>8–11 anni</strong> e budget realistico, acquista <strong>mBot2</strong> (o Rover per il fuoristrada); tieni Thymio 3 o LEGO CS and AI per progetti sensori o modulari già finanziati.',
 		faq: [
 			{
 				question: 'mBot2 ora o Thymio 3?',
@@ -218,7 +219,7 @@ export const LOT_L04_PATHS = {
 					'<strong>mBot2</strong> se serve un robot che si muove subito; <strong>Thymio 3</strong> per sensori senza schermo. Vedi <a href="/it/thymio-3-novita-prezzo-recensione-vs-mbot2/">Thymio 3 vs mBot2</a>.',
 			},
 			{
-				question: 'LEGO CS &amp; AI conviene?',
+				question: 'LEGO CS and AI conviene?',
 				answer:
 					'Sì se la classe è già LEGO; altrimenti l’hub <a href="/it/miglior-robot-programmabile-per-bambini/">miglior robot programmabile</a>.',
 			},

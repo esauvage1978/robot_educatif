@@ -37,7 +37,16 @@ export function localizedMaillageTitle(href, pagePath, fallback) {
 	return fallback;
 }
 
+function slugThumb(href) {
+	const slug = href.replace(/^\/|\/$/g, '').split('/').pop() || '';
+	if (!slug) return '';
+	const thumb = `/images/blog-thumbnails/${slug}.webp`;
+	return publicExists(thumb) ? thumb : '';
+}
+
 function categoryThumbFallback(href) {
+	const slugThumbPath = slugThumb(href);
+	if (slugThumbPath) return slugThumbPath;
 	if (href.startsWith('/en/smart-home/') || href.startsWith('/domotique/') || href.startsWith('/uk/smart-home/')) {
 		return '/images/products/home-assistant-green.webp';
 	}
@@ -74,6 +83,7 @@ export function pickIllustratedReadAlsoCards(rawLinks, pagePath, posts, domPosts
 
 	const resolved = resolveRelatedThumbs(candidates, pagePath, posts, domPosts);
 	const out = [];
+	const usedImgs = new Set();
 	for (const card of resolved) {
 		let imgSrc = card.imgSrc;
 		if (!imgSrc || !publicExists(imgSrc)) {
@@ -81,6 +91,12 @@ export function pickIllustratedReadAlsoCards(rawLinks, pagePath, posts, domPosts
 			imgSrc = fb && publicExists(fb) ? fb : '';
 		}
 		if (!imgSrc) continue;
+		if (usedImgs.has(imgSrc)) {
+			const alt = slugThumb(card.href);
+			if (alt && !usedImgs.has(alt)) imgSrc = alt;
+		}
+		if (usedImgs.has(imgSrc)) continue;
+		usedImgs.add(imgSrc);
 		out.push({ ...card, imgSrc });
 		if (out.length >= max) break;
 	}

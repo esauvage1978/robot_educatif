@@ -100,15 +100,6 @@ const breadcrumbLabel = title.includes(':') ? title.split(':')[0].trim() : title
 const reviewPage = reviewPageForPath(`/domotique/${articleSlug}/`);
 const isReviewLayout = Boolean(reviewPage?.review);
 const reviewOffer = reviewPage?.offer ?? null;
-const gscIntentRaw = gscIntentForPath(Astro.url.pathname);
-const hasEditorialConclusion = Boolean(articleStructure?.conclusion);
-const gscIntent = gscIntentRaw
-	? {
-			...gscIntentRaw,
-			skipInjectConclusion: hasEditorialConclusion || Boolean(gscIntentRaw.skipInjectConclusion),
-		}
-	: null;
-const noelHref = NOEL_PATHS.fr;
 const _pathNorm = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
 const _pathSlash = _pathNorm.endsWith('/') ? _pathNorm : `${_pathNorm}/`;
 const rxmVisual = useLotL01RxmVisual({
@@ -116,6 +107,17 @@ const rxmVisual = useLotL01RxmVisual({
 	slug: articleSlug,
 	frontmatter: { articleTheme },
 });
+const gscIntentRaw = gscIntentForPath(Astro.url.pathname);
+const hasEditorialConclusion = Boolean(articleStructure?.conclusion);
+const gscIntent = gscIntentRaw
+	? {
+			...gscIntentRaw,
+			skipInjectConclusion: rxmVisual
+				? Boolean(gscIntentRaw.skipInjectConclusion)
+				: hasEditorialConclusion || Boolean(gscIntentRaw.skipInjectConclusion),
+		}
+	: null;
+const noelHref = NOEL_PATHS.fr;
 ---
 
 <html lang={pageLang}>

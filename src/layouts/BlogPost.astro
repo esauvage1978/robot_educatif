@@ -147,18 +147,18 @@ const gscIntentRaw = articleSlug ? gscIntentForSlug(articleSlug) : gscIntentForP
 /** Pages déjà structurées avec comparatif en tête : conclusion layout seulement. */
 const GSC_LAYOUT_CONCLUSION_ONLY = new Set(['meilleur-robot-programmable-enfant-2026']);
 const conclusionOnly = Boolean(articleSlug && gscIntentRaw && GSC_LAYOUT_CONCLUSION_ONLY.has(articleSlug));
+const rxmVisual = useLotL01RxmVisual({ pathname: _pathForOg, slug: articleSlug });
 const hasEditorialConclusion = Boolean(articleStructure?.conclusion);
 const gscIntent = gscIntentRaw
 	? {
 			...gscIntentRaw,
 			skipInjectTable: conclusionOnly || gscIntentRaw.skipInjectTable,
 			skipInjectPick: conclusionOnly,
-			skipInjectConclusion:
-				hasEditorialConclusion ||
-				Boolean(gscIntentRaw.skipInjectConclusion),
+			skipInjectConclusion: rxmVisual
+				? Boolean(gscIntentRaw.skipInjectConclusion)
+				: hasEditorialConclusion || Boolean(gscIntentRaw.skipInjectConclusion),
 		}
 	: null;
-const rxmVisual = useLotL01RxmVisual({ pathname: _pathForOg, slug: articleSlug });
 /** Comparatifs L02 : pas d’encarts tutoriel / choix robot après la FAQ. */
 const suppressLegacyTutorialEncarts = Boolean(rxmVisual && gscIntent);
 const showCulturaBanners = isFrCulturaBannerSlug(articleSlug);

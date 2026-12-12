@@ -2724,16 +2724,16 @@
     ],
     "/domotique/pieces-detachees-capteurs-compatibles-moins-cher/": [
       {
-        "href": "/domotique/configurateur-projet-domotique/",
-        "title": "Configurateur Projet Domotique"
+        "href": "/domotique/meilleur-dongle-zigbee-home-assistant/",
+        "title": "Meilleur dongle Zigbee pour Home Assistant"
       },
       {
-        "href": "/domotique/",
-        "title": "Domotique — guides et projets"
+        "href": "/domotique/codes-erreurs-depannage-zigbee-home-assistant-shelly/",
+        "title": "Codes erreur Zigbee et dépannage Shelly"
       },
       {
-        "href": "/domotique/code-erreur/aqara-p2-matter-pase-timeout/",
-        "title": "Aqara P2 — échec Matter (timeout PASE / Thread)"
+        "href": "/domotique/debuter-domotique-par-ou-commencer/",
+        "title": "Débuter en domotique : par où commencer"
       }
     ],
     "/domotique/projets-esp32/": [
@@ -3520,12 +3520,12 @@
         "title": "Best coding robot for an 8-year-old"
       },
       {
-        "href": "/en/matatalab-brand/",
-        "title": "Matatalab: our take on the brand (Tale-Bot Pro tested)"
+        "href": "/en/thymio-3-features-price-review-vs-mbot2/",
+        "title": "Thymio 3: features, price, and vs mBot2"
       },
       {
-        "href": "/en/smart-home/error/homey-pro-red-ring-recovery/",
-        "title": "Homey Pro : recovery eMMC (anneau rouge)"
+        "href": "/en/mbot-vs-mbot2/",
+        "title": "mBot vs mBot2: full comparison for kids"
       }
     ],
     "/en/eilik-desktop-companion/": [

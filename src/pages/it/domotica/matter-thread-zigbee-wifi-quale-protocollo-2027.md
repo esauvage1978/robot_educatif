@@ -1,9 +1,9 @@
 ---
-layout: ../../../layouts/EnPost.astro
+layout: ../../../layouts/ItPost.astro
 title: 'Matter, Thread, Zigbee o Wi-Fi nel 2027: differenze e quale protocollo scegliere'
 description: >-
   Matter, Thread, Zigbee e Wi-Fi nel 2027: schema, casi d’uso, border router e coordinatore. Quale protocollo con Home
-  Assistant in base a casa e dispositivi…
+  Assistant in base a casa e dispositivi.
 updated: 28 ottobre 2026
 answer30: >-
   Nel 2027 tieni il <strong>Wi-Fi</strong> per telecamere e prese, lo <strong>Zigbee</strong> per sensori a batteria e
@@ -17,7 +17,7 @@ points:
     title: Primo setup HA
     text: Sensori Zigbee e prese Wi-Fi locali; Matter quando cambi lampadine o speaker.
   - icon: cart
-    title: Prezzo aggiornato
+    title: Prezzo del giorno
     text: 'Dongle, border router e Pi: controlla il prezzo del giorno sulla scheda prima dell’acquisto.'
   - icon: child
     title: Affitto o casa
@@ -38,16 +38,26 @@ faq:
   - question: Quale hub per iniziare?
     answer: >-
       <strong>Home Assistant</strong> su Pi 5 o Green più dongle Zigbee; rimanda i gadget solo cloud finché le
-      automazioni locali non sono stabili.
-heroImage: /images/domotique/homey/homey-app-reseau-thread.webp
+      automazioni locali non sono stabili. Vedi <a href="/it/domotica/iniziare-domotica-guida-completa/">guida
+      completa</a>.
+heroImage: /images/seo/architecture-matter-thread-zigbee-wifi-2027.svg
 ---
 
-*Disponibile anche in [Francese](/domotique/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027/).*
+**Matter**, **Thread**, **Zigbee** e **Wi-Fi** non svolgono lo stesso ruolo nel 2027. Matter è uno strato applicativo; Thread e Zigbee sono reti mesh; il Wi-Fi resta ideale per il throughput (telecamere, prese).
 
-**Matter**, **Thread**, **Zigbee**, **Wi-Fi** spiegati per il 2027.
+![Architettura Matter, Thread, Zigbee e Wi-Fi 2027](/images/seo/architecture-matter-thread-zigbee-wifi-2027.svg)
 
-![App Homey — rete Thread](/images/domotique/homey/homey-app-reseau-thread.webp)
+## In una frase
 
-[100 progetti](/domotique/configurateur-projet-domotique/) · [casa locale](/domotique/debuter-en-domotique-guide-complet/) · [Matter 1.6](/it/domotica/matter-1-6-novita-nfc-smart-home/)
+- **Wi-Fi** : semplice, più consumo, perfetto per prese e telecamere a spina.
+- **Zigbee** : sensori a batteria, mesh economica — vedi [miglior dongle Zigbee](/it/domotica/miglior-chiavetta-zigbee-home-assistant/).
+- **Thread** : Zigbee «moderno» IPv6, base di Matter over Thread.
+- **Matter** : stesso dispositivo visibile in HA, Apple e Google — se certificato.
 
-[Guide](/it/domotica/)
+## Quale protocollo scegliere nel 2027?
+
+1. **Principiante HA** : sensori Zigbee + prese Wi-Fi locali; aggiungi Matter quando cambi lampadine.
+2. **Apple + Google** : Matter over Thread + border router.
+3. **Affitto** : prese Wi-Fi o Matter senza lavori.
+
+Per approfondire : [Matter 1.6](/it/domotica/matter-1-6-novita-nfc-smart-home/) e [guida completa domotica](/it/domotica/iniziare-domotica-guida-completa/).

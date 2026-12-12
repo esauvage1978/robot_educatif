@@ -2,17 +2,18 @@
 layout: ../../layouts/EnPost.astro
 title: 'Educational robots 2026–2027: release calendar and buying guide'
 description: >-
-  Thymio 3, Sphero Blueprint, LEGO CS & AI, mBot2 Rover: Oct 2026–2027 calendar, price anchors, and buy order for school
+  Thymio 3, Sphero Blueprint, LEGO CS and AI, mBot2 Rover: Oct 2026–2027 calendar, price anchors, and buy order for school
   and home. Visual comparison included.
 updated: 28 October 2026
+heroImage: /images/blog-thumbnails/educational-robots-2026-2027-calendar-en.webp
 answer30: >-
-  From <strong>October 2026</strong> through <strong>2027 back-to-school</strong>, Thymio 3, LEGO CS &amp; AI, and
+  From <strong>October 2026</strong> through <strong>2027 back-to-school</strong>, Thymio 3, LEGO CS and AI, and
   Sphero Blueprint land on the calendar—with no dated <strong>mBot3</strong>, <strong>mBot2</strong> is still the safest
   Scratch→Python buy today.
 points:
   - icon: bolt
     title: Announced windows
-    text: 'Thymio 3 (Sept 2026), LEGO CS &amp; AI (April 2026), Blueprint in fall—anchors in the calendar table below.'
+    text: 'Thymio 3 (Sept 2026), LEGO CS and AI (April 2026), Blueprint in fall—anchors in the calendar table below.'
   - icon: child
     title: Age × language
     text: 'Match VPL, Scratch, MicroPython, and Arduino C++ to real patience and adult setup time.'
@@ -24,14 +25,14 @@ points:
     text: 'mBot2, Ranger, and micro:bit listings move—check today’s price on the product page before you buy.'
 conclusion: >-
   Delaying for a hypothetical mBot3 often costs a full term of practice. For <strong>ages 8–11</strong> on a realistic
-  budget, buy <strong>mBot2</strong> (or Rover for terrain); reserve Thymio 3 or LEGO CS &amp; AI for sensor-heavy or
+  budget, buy <strong>mBot2</strong> (or Rover for terrain); reserve Thymio 3 or LEGO CS and AI for sensor-heavy or
   modular programs you already funded.
 faq:
   - question: mBot2 now or wait for Thymio 3?
     answer: >-
       <strong>mBot2</strong> if you need wheels this week; <strong>Thymio 3</strong> for screen-free sensors and VPL.
       See <a href="/en/thymio-3-features-price-review-vs-mbot2/">Thymio 3 vs mBot2</a>.
-  - question: Is LEGO CS &amp; AI worth it?
+  - question: Is LEGO CS and AI worth it?
     answer: >-
       If the class is already LEGO-heavy, yes. Otherwise start at <a href="/en/best-programmable-robot-for-kids/">best
       programmable robot for kids</a>.
@@ -45,9 +46,6 @@ faq:
 
 This page tracks **educational robot launches** from **October 2026** through **2027 back-to-school**: price anchors, audience, and a sane buy order for families or labs.
 
-![Panorama robots éducatifs 2026–2027 — vignette article](/images/blog-thumbnails/robots-educatifs-2026-2027-nouveautes-calendrier-comparatif.webp)
-
-
 ## Calendar (announced dates)
 
 <div class="tableau empile">
@@ -59,7 +57,7 @@ This page tracks **educational robot launches** from **October 2026** through **
 </tr></thead><tbody>
 <tr>
 <td data-label="Window"><span class="td-val">April 2026</span></td>
-<td data-label="Product"><span class="td-val">LEGO Education CS &amp; AI</span></td>
+<td data-label="Product"><span class="td-val">LEGO Education CS and AI</span></td>
 <td data-label="Price anchor"><span class="td-val">around $340</span></td>
 </tr>
 <tr>

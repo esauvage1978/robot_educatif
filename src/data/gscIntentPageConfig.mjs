@@ -300,30 +300,24 @@ export const GSC_INTENT_KEYS = {
 	'spare-parts-fr': {
 		locale: 'fr',
 		market: 'fr',
-		pick: [
-			{ id: 'raspberry-pi-5-4gb', badge: 'Cœur Home Assistant' },
-			{ id: 'raspberry-pi-5-8gb', badge: 'Marge RAM confortable' },
-		],
-		table: [
-			{ id: 'raspberry-pi-5-4gb', badge: '4 Go' },
-			{ id: 'raspberry-pi-5-8gb', badge: '8 Go' },
-		],
+		pick: [],
+		table: [],
 		conclusion: { id: 'raspberry-pi-5-4gb', badge: 'Socle à sécuriser' },
-		skipInjectConclusion: true,
+		skipInjectPick: true,
+		skipInjectTable: true,
+		skipInjectConclusion: false,
+		skipConclusionHeading: true,
 	},
 	'spare-parts-i18n': {
 		locale: 'en',
 		market: 'us',
-		pick: [
-			{ id: 'raspberry-pi-5-4gb', badge: 'HA backbone' },
-			{ id: 'raspberry-pi-5-8gb', badge: 'Headroom for add-ons' },
-		],
-		table: [
-			{ id: 'raspberry-pi-5-4gb', badge: '4 GB' },
-			{ id: 'raspberry-pi-5-8gb', badge: '8 GB' },
-		],
+		pick: [],
+		table: [],
 		conclusion: { id: 'raspberry-pi-5-4gb', badge: 'Protect the Pi first' },
-		skipInjectConclusion: true,
+		skipInjectPick: true,
+		skipInjectTable: true,
+		skipInjectConclusion: false,
+		skipConclusionHeading: true,
 	},
 	'matter-2027-fr': {
 		locale: 'fr',
@@ -337,7 +331,8 @@ export const GSC_INTENT_KEYS = {
 			{ id: 'gmktec-m6-ultra', badge: 'x86 silencieux' },
 		],
 		conclusion: { id: 'raspberry-pi-5-4gb', badge: 'Démarrage prudent' },
-		skipInjectConclusion: true,
+		skipInjectConclusion: false,
+		skipConclusionHeading: true,
 	},
 	'matter-2027-i18n': {
 		locale: 'en',
@@ -351,7 +346,8 @@ export const GSC_INTENT_KEYS = {
 			{ id: 'gmktec-m6-ultra', badge: 'Quiet x86' },
 		],
 		conclusion: { id: 'raspberry-pi-5-4gb', badge: 'Practical start' },
-		skipInjectConclusion: true,
+		skipInjectConclusion: false,
+		skipConclusionHeading: true,
 	},
 	'robot-vacuum-hub-fr': {
 		locale: 'fr',
@@ -360,7 +356,8 @@ export const GSC_INTENT_KEYS = {
 		table: [{ id: 'roborock-q7-m5', badge: 'Rubrique aspirateurs' }],
 		conclusion: { id: 'roborock-q7-m5', badge: 'Bon premier robot' },
 		skipInjectTable: true,
-		skipInjectConclusion: true,
+		skipInjectConclusion: false,
+		skipConclusionHeading: true,
 	},
 	'robot-vacuum-hub-i18n': {
 		locale: 'en',
@@ -369,7 +366,8 @@ export const GSC_INTENT_KEYS = {
 		table: [{ id: 'roborock-q7-m5', badge: 'Vacuum hub pick' }],
 		conclusion: { id: 'roborock-q7-m5', badge: 'Solid first robot' },
 		skipInjectTable: true,
-		skipInjectConclusion: true,
+		skipInjectConclusion: false,
+		skipConclusionHeading: true,
 	},
 	'robots-calendar-fr': {
 		locale: 'fr',
@@ -384,7 +382,8 @@ export const GSC_INTENT_KEYS = {
 			{ id: 'cyberpi', badge: 'Carte Wi-Fi' },
 		],
 		conclusion: { id: 'mbot2', badge: 'Sans attendre 2027' },
-		skipInjectConclusion: true,
+		skipInjectConclusion: false,
+		skipConclusionHeading: true,
 	},
 	'robots-calendar-i18n': {
 		locale: 'en',
@@ -399,7 +398,8 @@ export const GSC_INTENT_KEYS = {
 			{ id: 'cyberpi', badge: 'Wi-Fi board' },
 		],
 		conclusion: { id: 'mbot2', badge: 'Buy before hype' },
-		skipInjectConclusion: true,
+		skipInjectConclusion: false,
+		skipConclusionHeading: true,
 	},
 	'ha-backup-i18n': {
 		locale: 'en',
@@ -413,7 +413,8 @@ export const GSC_INTENT_KEYS = {
 			{ id: 'gmktec-m6-ultra', badge: 'Mini PC' },
 		],
 		conclusion: { id: 'raspberry-pi-5-4gb', badge: 'Start measurable' },
-		skipInjectConclusion: true,
+		skipInjectConclusion: false,
+		skipConclusionHeading: true,
 	},
 	'robotics-kit-adult-i18n': {
 		locale: 'en',
@@ -429,7 +430,8 @@ export const GSC_INTENT_KEYS = {
 			{ id: 'sunfounder-picar-x', badge: 'Pi camera car' },
 		],
 		conclusion: { id: 'elegoo-robot-car', badge: 'First soldering-free kit' },
-		skipInjectConclusion: true,
+		skipInjectConclusion: false,
+		skipConclusionHeading: true,
 	},
 };
 

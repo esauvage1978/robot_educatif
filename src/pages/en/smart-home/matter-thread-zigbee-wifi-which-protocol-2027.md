@@ -3,7 +3,7 @@ layout: ../../../layouts/EnPost.astro
 title: 'Matter, Thread, Zigbee or Wi-Fi in 2027: differences and which to choose'
 description: >-
   Matter, Thread, Zigbee and Wi-Fi for 2027: architecture diagram, use cases, border router and coordinator. Which
-  protocol fits Home Assistant, your home…
+  protocol fits Home Assistant, your home and devices.
 updated: 28 October 2026
 answer30: >-
   In 2027, keep <strong>Wi-Fi</strong> for bandwidth (cameras, plugs), <strong>Zigbee</strong> for battery sensors, and
@@ -38,23 +38,27 @@ faq:
   - question: Which hub first?
     answer: >-
       <strong>Home Assistant</strong> on Pi 5 or Green plus a Zigbee stick; delay cloud Wi-Fi gadgets until local
-      automations are stable. <a href="/domotique/debuter-en-domotique-guide-complet/">Getting started guide (FR)</a>
-      applies to the stack.
-heroImage: /images/domotique/homey/homey-app-reseau-thread.webp
+      automations are stable. See <a href="/en/smart-home/begin-smart-home-complete-guide/">begin smart home guide</a>.
+heroImage: /images/seo/architecture-matter-thread-zigbee-wifi-2027.svg
 ---
 
-*Also available in [French](/domotique/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027/).*
+**Matter**, **Thread**, **Zigbee**, and **Wi-Fi** play different roles in 2027. Matter is an application layer; Thread and Zigbee are mesh radios; Wi-Fi still leads on throughput for cameras and plugs.
 
-**Matter** is an application layer; **Thread** and **Zigbee** are mesh radios; **Wi-Fi** still wins on bandwidth for cameras and plugs.
+![Matter, Thread, Zigbee and Wi-Fi architecture 2027](/images/seo/architecture-matter-thread-zigbee-wifi-2027.svg)
 
-![Homey app — Thread network setup](/images/domotique/homey/homey-app-reseau-thread.webp)
+## One-line recap
 
-## Pick per scenario
+- **Wi-Fi** : simple, higher power draw, great for mains-powered plugs and cameras.
+- **Zigbee** : battery sensors, economical mesh — see [best Zigbee dongle](/en/smart-home/best-zigbee-dongle-home-assistant/).
+- **Thread** : modern IPv6 mesh, foundation for Matter over Thread.
+- **Matter** : one certified device visible in HA, Apple Home, and Google Home.
+
+## Which protocol to pick in 2027?
 
 1. **HA beginner:** Zigbee sensors + local Wi-Fi plugs; add Matter when replacing bulbs.
-2. **Apple + Google:** Matter over Thread + border router.
-3. **Renters:** Wi-Fi or Matter plugs — no drilling.
+2. **Apple + Google:** Matter over Thread + a border router.
+3. **Renters:** Wi-Fi or Matter plugs with no wiring.
 
-Deep dives: [100 projects](/domotique/configurateur-projet-domotique/), [local-only home](/domotique/debuter-en-domotique-guide-complet/), [Matter 1.6](/en/smart-home/matter-1-6-new-features-nfc-setup/).
+Further reading: [Matter 1.6 features](/en/smart-home/matter-1-6-new-features-nfc-setup/) and [complete beginner guide](/en/smart-home/begin-smart-home-complete-guide/).
 
 [All smart-home guides](/en/smart-home/)

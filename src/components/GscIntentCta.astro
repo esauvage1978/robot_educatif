@@ -21,6 +21,7 @@ interface IntentConfig {
 	skipInjectTable?: boolean;
 	skipInjectPick?: boolean;
 	skipInjectConclusion?: boolean;
+	skipConclusionHeading?: boolean;
 }
 
 interface Props {
@@ -36,7 +37,17 @@ interface Props {
 
 const { config, phase, noelHref = '', withoutPartnerShops = false, rxmVisual = false } = Astro.props;
 const shopOverride = withoutPartnerShops ? { culturaUrl: '', partnerUrl: '' } : {};
-const { locale, market, ui, pick, table, conclusion, skipInjectTable, skipInjectConclusion } = config;
+const {
+	locale,
+	market,
+	ui,
+	pick,
+	table,
+	conclusion,
+	skipInjectTable,
+	skipInjectConclusion,
+	skipConclusionHeading = false,
+} = config;
 ---
 
 {phase === 'pick' && pick?.length > 0 && (
@@ -94,13 +105,15 @@ const { locale, market, ui, pick, table, conclusion, skipInjectTable, skipInject
 	<section class:list={['gsc-intent-conclusion', rxmVisual && 'rxm-concl']} aria-labelledby="gsc-intent-conclusion-title">
 		{rxmVisual ? (
 			<>
-				<div class="rx rxm-h">
-					<RxmSectionHeading
-						id="gsc-intent-conclusion-title"
-						title={ui.conclusionTitle}
-						icon="ti-trophy"
-					/>
-				</div>
+				{!skipConclusionHeading && (
+					<div class="rx rxm-h">
+						<RxmSectionHeading
+							id="gsc-intent-conclusion-title"
+							title={ui.conclusionTitle}
+							icon="ti-trophy"
+						/>
+					</div>
+				)}
 				<div class="rx">
 					<div class="cmp rx-one">
 						<RxmConclusionPick

@@ -6,13 +6,13 @@ description: >-
   famiglia (ott. 2026).
 updated: 28 ottobre 2026
 answer30: >-
-  Da <strong>ottobre 2026</strong> alla <strong>rentrée 2027</strong>: Thymio 3, LEGO CS &amp; AI e Sphero Blueprint in
+  Da <strong>ottobre 2026</strong> alla <strong>rentrée 2027</strong>: Thymio 3, LEGO CS and AI e Sphero Blueprint in
   calendario; senza <strong>mBot3</strong> ufficiale, l’<strong>mBot2</strong> resta l’acquisto Scratch→Python più
   sicuro oggi.
 points:
   - icon: bolt
     title: Date annunciate
-    text: 'Thymio 3 (set. 2026), LEGO CS &amp; AI (apr. 2026), Blueprint in autunno — prezzi nel calendario sotto.'
+    text: 'Thymio 3 (set. 2026), LEGO CS and AI (apr. 2026), Blueprint in autunno — prezzi nel calendario sotto.'
   - icon: child
     title: Età × linguaggio
     text: 'Allinea VPL, Scratch, MicroPython e Arduino C++ a pazienza reale e tempo adulto.'
@@ -24,14 +24,14 @@ points:
     text: 'mBot2, Ranger e micro:bit cambiano spesso — verifica il prezzo del giorno prima dell’ordine.'
 conclusion: >-
   Aspettare un mBot3 ipotetico costa spesso un trimestre di pratica. Per <strong>8–11 anni</strong> e budget realistico,
-  acquista <strong>mBot2</strong> (o Rover per il fuoristrada); tieni Thymio 3 o LEGO CS &amp; AI per progetti sensori o
+  acquista <strong>mBot2</strong> (o Rover per il fuoristrada); tieni Thymio 3 o LEGO CS and AI per progetti sensori o
   modulari già finanziati.
 faq:
   - question: mBot2 ora o Thymio 3?
     answer: >-
       <strong>mBot2</strong> se serve un robot che si muove subito; <strong>Thymio 3</strong> per sensori senza schermo.
       Vedi <a href="/it/thymio-3-novita-prezzo-recensione-vs-mbot2/">Thymio 3 vs mBot2</a>.
-  - question: LEGO CS &amp; AI conviene?
+  - question: LEGO CS and AI conviene?
     answer: >-
       Sì se la classe è già LEGO; altrimenti l’hub <a href="/it/miglior-robot-programmabile-per-bambini/">miglior robot
       programmabile</a>.
@@ -59,7 +59,7 @@ faq:
 </tr></thead><tbody>
 <tr>
 <td data-label="Periodo"><span class="td-val">Aprile 2026</span></td>
-<td data-label="Prodotto"><span class="td-val">LEGO CS &amp; AI</span></td>
+<td data-label="Prodotto"><span class="td-val">LEGO CS and AI</span></td>
 <td data-label="Prezzo"><span class="td-val">339,95 $</span></td>
 </tr>
 <tr>

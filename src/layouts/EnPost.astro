@@ -63,13 +63,16 @@ const sharePath = _n;
 const reviewPage = reviewPageForPath(_n);
 const isReviewLayout = Boolean(reviewPage?.review);
 const reviewOffer = reviewPage?.offer ?? null;
+const rxmVisual = useLotL01RxmVisual({ pathname: _n, slug: articleSlug, frontmatter: fm });
 const gscIntentRaw = gscIntentForPath(Astro.url.pathname);
 const articleStructure = structureFromFrontmatter(fm);
 const hasEditorialConclusion = Boolean(articleStructure?.conclusion);
 const gscIntent = gscIntentRaw
 	? {
 			...gscIntentRaw,
-			skipInjectConclusion: hasEditorialConclusion || Boolean(gscIntentRaw.skipInjectConclusion),
+			skipInjectConclusion: rxmVisual
+				? Boolean(gscIntentRaw.skipInjectConclusion)
+				: hasEditorialConclusion || Boolean(gscIntentRaw.skipInjectConclusion),
 		}
 	: null;
 const homeUrl = isNlPage ? '/nl/' : _n.startsWith('/uk/') ? '/uk/' : _n.startsWith('/ca/') ? '/ca/' : '/en/';
@@ -83,7 +86,6 @@ const noelHref =
 				: 'en'
 	] || NOEL_PATHS.en;
 const faqSchemaMerged = mergeFaqSchema(fm.faq, fm.faqSchema);
-const rxmVisual = useLotL01RxmVisual({ pathname: _n, slug: articleSlug, frontmatter: fm });
 const isSmartHome2027 = _n.includes('smart-home-2027-home-assistant-homey-jeedom-alexa');
 ---
 <html lang={pageLang === 'nl' ? 'nl' : htmlLang}>

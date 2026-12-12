@@ -47,18 +47,20 @@ const reviewPage = reviewPageForPath(_n);
 const isReviewLayout = Boolean(reviewPage?.review);
 const reviewOffer = reviewPage?.offer ?? null;
 const articleRefonte = isArticleRefonte({ slug: articleSlug, pathname: _n, frontmatter: fm });
+const rxmVisual = useLotL01RxmVisual({ pathname: _n, slug: articleSlug, frontmatter: fm });
 const articleStructure = structureFromFrontmatter(fm);
 const hasEditorialConclusion = Boolean(articleStructure?.conclusion);
 const gscIntentRaw = gscIntentForPath(Astro.url.pathname);
 const gscIntent = gscIntentRaw
 	? {
 			...gscIntentRaw,
-			skipInjectConclusion: hasEditorialConclusion || Boolean(gscIntentRaw.skipInjectConclusion),
+			skipInjectConclusion: rxmVisual
+				? Boolean(gscIntentRaw.skipInjectConclusion)
+				: hasEditorialConclusion || Boolean(gscIntentRaw.skipInjectConclusion),
 		}
 	: null;
 const noelHref = NOEL_PATHS.it;
 const faqSchemaMerged = mergeFaqSchema(fm.faq, fm.faqSchema);
-const rxmVisual = useLotL01RxmVisual({ pathname: _n, slug: articleSlug, frontmatter: fm });
 ---
 <html lang="it">
 	<head>

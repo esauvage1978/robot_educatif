@@ -1,0 +1,21 @@
+---
+import RxmSectionHeading from '../rxm/RxmSectionHeading.astro';
+import { pickRxmProseIcon } from '../../lib/rxmProseIcons.mjs';
+
+interface Props {
+	title: string;
+	id?: string;
+	index?: number;
+}
+
+const { title, id, index = 0 } = Astro.props;
+const [icon, variant] = pickRxmProseIcon(title, index);
+const headingId = id || `sp-rxm-${String(title).toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 40)}`;
+---
+
+<div class="rx rxm-h rxm-prose-split">
+	<RxmSectionHeading id={headingId} title={title} icon={icon} variant={variant} />
+</div>
+<div class="gt-prose prose rx-prose rxm-card">
+	<slot />
+</div>
