@@ -1,8 +1,10 @@
 /**
- * QA L01-style sur le lot L03 (dist/) : i18n rxm, prix, tableau, chapeau.
+ * QA L01-style sur le lot L03 (dist/) : i18n rxm, prix, tableau, chapeau, texte interne.
  */
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
+import matter from 'gray-matter';
+import { LOT_L03_PATHS } from '../src/data/lotL03Frontmatter.mjs';
 
 const ROOT = new URL('../', import.meta.url).pathname;
 const DIST = join(ROOT, 'dist');
@@ -37,7 +39,51 @@ function localeFromPath(rel) {
 	return 'fr';
 }
 
+const INTERNAL_PATTERNS = [
+	{ id: 'products.json', re: /products\.json/i },
+	{ id: 'amazon-latest', re: /amazon-latest/i },
+	{ id: 'gscIntent', re: /gscIntent/i },
+	{ id: 'rxmVisual', re: /rxmVisual|rehypeRxm|lotL03/i },
+	{ id: 'TODO', re: /\bTODO\b/ },
+	{ id: 'l03-debug', re: /l03-preserved-link|l03-mirror-go-links/i },
+	{ id: 'raw-go-anchor', re: /<a\b[^>]*href="\/go\/[^"]*"[^>]*>\s*\/go\//i },
+];
+
+/** HTML corps article sans scripts/styles et blocs [hidden]. */
+function visibleMainHtml(main) {
+	let html = main.replace(/<script[\s\S]*?<\/script>/gi, '').replace(/<style[\s\S]*?<\/style>/gi, '');
+	html = html.replace(/<[^>]*\bhidden\b[^>]*>[\s\S]*?<\/[^>]+>/gi, '');
+	html = html.replace(/<div class="l03-mirror-go-links"[\s\S]*?<\/div>/gi, '');
+	return html;
+}
+
+const SOURCE_INTERNAL = [
+	/products\.json/i,
+	/amazon-latest/i,
+	/gscIntent/i,
+	/rxmVisual|rehypeRxm|lotL03/i,
+	/\bTODO\b/,
+	/l03-preserved|l03-mirror/i,
+	/viennent d['']Amazon[^<\n]{0,80}products/i,
+];
+
 const issues = [];
+
+for (const [, cfg] of Object.entries(LOT_L03_PATHS)) {
+	const srcPath = join(ROOT, cfg.file);
+	if (!existsSync(srcPath)) continue;
+	const raw = readFileSync(srcPath, 'utf8');
+	const { data, content } = matter(raw);
+	const blob = JSON.stringify(data.points || []) + '\n' + content;
+	for (const re of SOURCE_INTERNAL) {
+		const m = blob.match(re);
+		if (m) {
+			issues.push({ path: cfg.file, check: 'internal-source', msg: m[0].slice(0, 100) });
+			break;
+		}
+	}
+}
+
 let ok = 0;
 
 for (const rel of paths) {
@@ -52,6 +98,15 @@ for (const rel of paths) {
 	}
 
 	const main = html.split('<main')[1]?.split('</main>')[0] || html;
+	const visible = visibleMainHtml(main);
+	const plain = visible.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+
+	for (const { id, re } of INTERNAL_PATTERNS) {
+		if (re.test(visible) || (id !== 'raw-go-anchor' && re.test(plain))) {
+			const m = visible.match(re) || plain.match(re);
+			issues.push({ path: rel, check: 'internal-text', msg: `${id}: ${m?.[0]?.slice(0, 80) || 'match'}` });
+		}
+	}
 
 	const frLeak =
 		/(Carte programmable|Écran LED intégré|formes prédéfinies|Tout-terrain avec|Relevé le|Tarif indicatif|Points forts|Voir le prix|Lien affilié|Notre choix|Produit du test|\d+\s*ans\b)/i;

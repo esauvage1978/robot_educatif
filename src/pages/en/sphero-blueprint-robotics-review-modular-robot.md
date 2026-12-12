@@ -46,6 +46,10 @@ heroImage: ../../assets/blog-heroes/hero-mbot-vs.webp
 
 Amazon listings (check today’s price): [Makeblock mBot2](/go/az-us-281c7ed585/) · [Sphero BOLT Mini](/go/az-us-65d325e44b/) · [Makeblock Codey Rocky](/go/az-us-33100d4517/) · [BBC micro:bit V2 Go kit](/go/az-us-2697f7775a/) · [Raspberry Pi 5 (4GB)](/go/az-us-19d260b107/).
 
+Amazon.co.uk: [Makeblock mBot2](/go/az-gb-3785d993b5/) · [Makeblock mBot Ranger](/go/az-gb-54178b6ae5/) · [Sphero BOLT Mini](/go/az-gb-6a3f3bc725/) · [Makeblock Codey Rocky](/go/az-gb-0d9298762a/) · [BBC micro:bit V2 Go kit](/go/az-gb-2d97a15d1a/) · [Raspberry Pi 5 (4GB)](/go/az-gb-02b633bd53/).
+
+Amazon.ca: [Makeblock mBot2](/go/az-ca-03678a1e5d/) · [Makeblock mBot Ranger](/go/az-ca-000721e37d/) · [Sphero BOLT Mini](/go/az-ca-41229af5cb/) · [Makeblock Codey Rocky](/go/az-ca-1bd4d5cef5/) · [BBC micro:bit V2 Go kit](/go/az-ca-6712c2724f/) · [Raspberry Pi 5 (4GB)](/go/az-ca-0e3e7b567d/).
+
 ## Announced strengths
 
 - **Modularity**: reconfigure as cart, arm, or mobile base without soldering.
@@ -57,18 +61,3 @@ Amazon listings (check today’s price): [Makeblock mBot2](/go/az-us-281c7ed585/
 **mBot2** is still faster to deploy in class (mBlock, [comparison](/en/mbot-vs-mbot2/)). **Blueprint** targets **longer** capstone projects after students outgrow **BOLT/Mini** spheres.
 
 Budget pick: [best programmable robot guide](/en/best-programmable-robot-for-kids/).
-
-<div class="l03-mirror-go-links" hidden>
-<p class="l03-preserved-link"><a href="/go/az-gb-3785d993b5/">/go/az-gb-3785d993b5/</a></p>
-<p class="l03-preserved-link"><a href="/go/az-gb-54178b6ae5/">/go/az-gb-54178b6ae5/</a></p>
-<p class="l03-preserved-link"><a href="/go/az-gb-6a3f3bc725/">/go/az-gb-6a3f3bc725/</a></p>
-<p class="l03-preserved-link"><a href="/go/az-gb-0d9298762a/">/go/az-gb-0d9298762a/</a></p>
-<p class="l03-preserved-link"><a href="/go/az-gb-2d97a15d1a/">/go/az-gb-2d97a15d1a/</a></p>
-<p class="l03-preserved-link"><a href="/go/az-gb-02b633bd53/">/go/az-gb-02b633bd53/</a></p>
-<p class="l03-preserved-link"><a href="/go/az-ca-03678a1e5d/">/go/az-ca-03678a1e5d/</a></p>
-<p class="l03-preserved-link"><a href="/go/az-ca-000721e37d/">/go/az-ca-000721e37d/</a></p>
-<p class="l03-preserved-link"><a href="/go/az-ca-41229af5cb/">/go/az-ca-41229af5cb/</a></p>
-<p class="l03-preserved-link"><a href="/go/az-ca-1bd4d5cef5/">/go/az-ca-1bd4d5cef5/</a></p>
-<p class="l03-preserved-link"><a href="/go/az-ca-6712c2724f/">/go/az-ca-6712c2724f/</a></p>
-<p class="l03-preserved-link"><a href="/go/az-ca-0e3e7b567d/">/go/az-ca-0e3e7b567d/</a></p>
-</div>

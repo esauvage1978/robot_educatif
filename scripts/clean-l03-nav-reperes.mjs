@@ -20,6 +20,7 @@ function cleanBody(body) {
 		'',
 	);
 	out = out.replace(/<div class="l03-preserved-links" hidden>[\s\S]*?<\/div>\s*\n*/gi, '');
+	out = out.replace(/<div class="l03-mirror-go-links" hidden>[\s\S]*?<\/div>\s*\n*/gi, '');
 	out = out.replace(/\n{3,}/g, '\n\n');
 	return out.trimStart();
 }

@@ -166,7 +166,7 @@ More ideas are listed in our [10 ESP32 smart-home projects](/en/smart-home/esp32
 
 The parcel was **gifted by** <a href="https://www.electrohobby.es/" rel="sponsored noopener" target="_blank">ElectroHobby.es</a> <small>(direct, non-affiliate link)</small>. The shop, based in Murcia, sells components and kits for educational electronics.
 
-If you want a similar board from a marketplace, an affiliate search already exists on this site, with no price quoted here: <a href="/go/az-us-687e1d0e5e/" rel="sponsored nofollow noopener">ESP32 DevKit on Amazon</a> <small>(affiliate link)</small>. Always check the seller listing (pin count, USB-C or micro-USB, flash size) before you order.
+If you want a similar board from a marketplace, an affiliate search already exists on this site, with no price quoted here: <a href="/go/az-us-687e1d0e5e/" rel="sponsored nofollow noopener">ESP32 DevKit on Amazon</a> <small>(affiliate link)</small>. The same search on <a href="/go/az-gb-5ae0ed011c/" rel="sponsored nofollow noopener">Amazon.co.uk</a> and <a href="/go/az-ca-cf1ad1c421/" rel="sponsored nofollow noopener">Amazon.ca</a> covers readers outside the United States. Always check the seller listing (pin count, USB-C or micro-USB, flash size) before you order.
 
 ## FAQ
 
@@ -203,8 +203,3 @@ No. The **ESP32** boards in this kit (both DevKit WROOM-32 boards and the ESP32-
 Yes. On a typical **ESP32 DevKit**, the **VIN** pin (often also labelled **5 V**) is the board's power input: you can feed it a regulated **5 V** supply (for example from a USB power supply or a regulator), with the ground connected to **GND**. This is the same pin you use, once the board is already powered over USB, to provide 5 V to the relay module.
 
 Do **not** put 5 V on the **3.3 V** pin (that pin is a regulated output, not a 5 V input). Also avoid carelessly combining USB power with another 5 V source on VIN. We have not tried this hook-up on our kit yet: it will be confirmed during later builds.
-
-<div class="l03-mirror-go-links" hidden>
-<p class="l03-preserved-link"><a href="/go/az-gb-5ae0ed011c/">/go/az-gb-5ae0ed011c/</a></p>
-<p class="l03-preserved-link"><a href="/go/az-ca-cf1ad1c421/">/go/az-ca-cf1ad1c421/</a></p>
-</div>
