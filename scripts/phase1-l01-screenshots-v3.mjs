@@ -121,6 +121,39 @@ for (const { path: p, file } of PAGES) {
 	console.log('  ->', dest);
 }
 
+const LIVE =
+	process.env.LIVE_URL || 'https://robot-educatif.info/quel-robot-acheter-enfant-5-ans-guide-achat/';
+const LOCAL = `${BASE}/quel-robot-acheter-enfant-5-ans-guide-achat/`;
+for (const [label, url] of [
+	['live', LIVE],
+	['local', LOCAL],
+]) {
+	await page.goto(url, { waitUntil: 'networkidle', timeout: 180_000 });
+	await page.evaluate(() => {
+		document.querySelectorAll('img').forEach((img) => {
+			img.loading = 'eager';
+		});
+	});
+	await scrollToBottom(page);
+	await page.locator('#botley-2, article#botley-2').first().scrollIntoViewIfNeeded();
+	await page.waitForTimeout(800);
+	const cardShot = path.join(OUT, `product-card-${label}.png`);
+	await page.locator('#botley-2, article#botley-2').first().screenshot({ path: cardShot });
+	console.log('  card', label, '->', cardShot);
+}
+
+const liveCard = path.join(OUT, 'product-card-live.png');
+const localCard = path.join(OUT, 'product-card-local.png');
+const comboPage = await context.newPage();
+await comboPage.setViewportSize({ width: 1320, height: 1200 });
+await comboPage.setContent(`<!doctype html><html><body style="margin:0;background:#f0f4f8;font-family:system-ui,sans-serif">
+<p style="margin:8px 12px;font-size:14px">Live (robot-educatif.info) vs build local — carte Botley 2.0</p>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:0 10px 10px">
+<img src="file://${liveCard}" alt="live" style="width:640px;height:auto;border:1px solid #ccc;border-radius:12px" />
+<img src="file://${localCard}" alt="local" style="width:640px;height:auto;border:1px solid #ccc;border-radius:12px" />
+</div></body></html>`);
+await comboPage.screenshot({ path: path.join(OUT, 'product-card-live-vs-local.png'), fullPage: true });
+
 await browser.close();
 if (imgReport.length) {
 	console.warn('image checks:', imgReport);

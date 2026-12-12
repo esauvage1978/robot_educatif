@@ -1,0 +1,127 @@
+---
+import AffiliateDisclosure from '../AffiliateDisclosure.astro';
+import RxmIcon from './RxmIcon.astro';
+import { withBase } from '../../lib/siteUrl';
+import { amazonOffer } from '../../lib/amazonPriceStore.mjs';
+import { amazonListingUrl } from '../../lib/amazonMarket.mjs';
+
+const market = 'us';
+const items = [
+	{
+		id: 'ha-green',
+		brand: '<b>Nabu Casa</b> · local hub',
+		name: 'Home Assistant Green',
+		image: '/images/products/home-assistant-green.webp',
+		alt: 'Home Assistant Green hub',
+		asin: 'B0CXVKSG19',
+		forWho: 'Households that want Home Assistant without assembling a Raspberry Pi.',
+		strengths: 'Plug-and-play box with local automations; good first hub for YAML-curious beginners.',
+		toKnow: 'Confirm the exact listing title on Amazon before checkout.',
+	},
+	{
+		id: 'sonoff-dongle',
+		brand: '<b>SONOFF</b> · Zigbee coordinator',
+		name: 'SONOFF ZBDongle-E',
+		image: '/images/products/sonoff-zbdongle-e.webp',
+		alt: 'SONOFF ZBDongle-E',
+		asin: 'B0B6P22YJC',
+		forWho: 'Home Assistant users adding Zigbee devices to an existing server or Pi.',
+		strengths: 'Popular USB stick for ZHA or Zigbee2MQTT with broad device support.',
+		toKnow: 'Pick ZHA vs Zigbee2MQTT once — migrating later takes time.',
+	},
+	{
+		id: 'aqara-fp2',
+		brand: '<b>Aqara</b> · presence',
+		name: 'Aqara FP2 / mmWave',
+		image: '/images/products/aqara-presence-fp2.webp',
+		alt: 'Aqara FP2 presence sensor',
+		asin: 'B0BSXCLR8R',
+		forWho: 'Rooms where PIR sensors miss still people (desks, sofas, open kitchens).',
+		strengths: 'mmWave presence for finer occupancy than classic motion sensors.',
+		toKnow: 'Mounting height and furniture layout affect reliability — plan a test spot.',
+	},
+	{
+		id: 'tapo-p110m',
+		brand: '<b>Tapo</b> · Matter plug',
+		name: 'Tapo P110M Matter',
+		image: '/images/products/tapo-p110.webp',
+		alt: 'Tapo P110M smart plug',
+		asin: 'B0CDCLMC6W',
+		forWho: 'First Matter accessories or energy monitoring on lamps and small appliances.',
+		strengths: 'Matter pairing across ecosystems plus on-plug power metering.',
+		toKnow: 'Wi-Fi reach matters; check router placement before buying several plugs.',
+	},
+];
+
+function amazonHref(asin: string) {
+	const raw = amazonListingUrl({ asin, query: '', market });
+	return raw;
+}
+---
+
+<section class="gt-products en-smart-home-gear" id="recommended-gear" aria-labelledby="en-gear-rxm-title">
+	<div class="rx rxm-h">
+		<h2 class="st v" id="en-gear-rxm-title">
+			<span class="st-bubble"><RxmIcon name="ti-cart" /></span>
+			<span class="st-band">Recommended gear (partner links)</span>
+			<svg class="sparks" viewBox="0 0 20 28" aria-hidden="true"><use href="#rxc-ti-sparks" /></svg>
+		</h2>
+	</div>
+	<AffiliateDisclosure variant="compact" locale="en" />
+	<div class="rx rx-cq">
+		<div class="cmp rx-cmp5">
+			{items.map((item, index) => {
+				const offer = amazonOffer(market, item.asin);
+				const hasPrice = offer?.label && /\d/.test(offer.label);
+				const date = offer ? String(offer.releve || '').split(/\s+/)[0] : '';
+				const href = amazonHref(item.asin);
+				const cardVar = index % 2 === 1 ? 'v' : '';
+				return (
+					<article class:list={['cmp-c', cardVar, 'rx-hcard']} id={item.id}>
+						<div class="brand" set:html={item.brand} />
+						<div>
+							<h3 class="pname">{item.name}</h3>
+						</div>
+						<div class="cmp-body">
+							<img src={withBase(item.image)} alt={item.alt} width="600" height="600" loading="lazy" decoding="async" data-nozoom />
+							<div class="feat">
+								<div>
+									<h5><RxmIcon name="i-kid" /><span>Who is it for?</span></h5>
+									<p>{item.forWho}</p>
+								</div>
+								<div>
+									<h5><RxmIcon name="i-star" /><span>Strengths</span></h5>
+									<p>{item.strengths}</p>
+								</div>
+								<div>
+									<h5><RxmIcon name="i-info" /><span>Good to know</span></h5>
+									<p>{item.toKnow}</p>
+								</div>
+							</div>
+						</div>
+						<div class="cmp-foot">
+							{hasPrice && (
+								<>
+									<span class="price">
+										<RxmIcon name="i-tag" />
+										<span>
+											<b>{offer!.label}</b>
+											<small>on Amazon.com</small>
+										</span>
+									</span>
+									{date && <span class="when">Checked on {date}</span>}
+								</>
+							)}
+							<a class="cta v" href={href} target="_blank" rel="sponsored nofollow noopener" data-go="amazon">
+								<RxmIcon name="i-cart" />
+								<span>{hasPrice ? 'See the offer on Amazon' : 'See price on Amazon'}</span>
+								<RxmIcon name="i-cr" />
+							</a>
+						</div>
+						<p class="when rxm-aff">Affiliate link</p>
+					</article>
+				);
+			})}
+		</div>
+	</div>
+</section>

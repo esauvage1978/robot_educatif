@@ -1,5 +1,6 @@
 ---
 layout: ../../../layouts/EnPost.astro
+heroImage: /images/illustrations/home-assistant-green-vs-raspberry-pi-5.webp
 title: 'Smart home 2027: Home Assistant vs Homey vs Jeedom vs Alexa'
 description: >-
   2027 platform comparison: Home Assistant, Homey Pro, Jeedom and Alexa/Google. Cost, data locality, protocols and ease

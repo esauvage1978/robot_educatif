@@ -1,0 +1,14 @@
+---
+import { withBase } from '../../lib/siteUrl';
+---
+
+<link rel="stylesheet" href={withBase('/rxm/rxm-hd-v1.css')} />
+<link rel="stylesheet" href={withBase('/rxm/rxm-fx-v1.css')} />
+<link rel="stylesheet" href={withBase('/rxm/rxm-v1.css')} />
+<style is:global>
+	/* Lot pilote : pas de sommaire sticky injecté en postbuild sur ces gabarits sources */
+	.catalog-pilot .atoc-box,
+	.catalog-pilot .atoc-wrap {
+		display: none !important;
+	}
+</style>

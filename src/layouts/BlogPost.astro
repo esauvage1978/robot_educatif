@@ -32,6 +32,9 @@ import PartenaireNoelEncarts from '../components/PartenaireNoelEncarts.astro';
 import { gscIntentForPath, gscIntentForSlug } from '../lib/gscIntentPages.mjs';
 import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
 import { isFrCulturaBannerSlug } from '../lib/culturaBannerPaths.mjs';
+import { useLotL01RxmVisual } from '../lib/lotL01RxmVisual.mjs';
+import RxmStyles from '../components/rxm/RxmStyles.astro';
+import RxmSprite from '../components/rxm/RxmSprite.astro';
 
 type Props = CollectionEntry<'blog'>['data'] & {
 	/** Obligatoire pour les articles ; sur les pages type « À propos », laisser vide pour des suggestions générales */
@@ -155,6 +158,7 @@ const gscIntent = gscIntentRaw
 				Boolean(gscIntentRaw.skipInjectConclusion),
 		}
 	: null;
+const rxmVisual = useLotL01RxmVisual({ pathname: _pathForOg, slug: articleSlug });
 const showCulturaBanners = isFrCulturaBannerSlug(articleSlug);
 const noelHref =
 	NOEL_PATHS[
@@ -240,9 +244,10 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 				<StructuredDataFaq items={faqSchema} />
 			</>
 		)}
+		{rxmVisual && <RxmStyles />}
 	</head>
 
-	<body class="guide-tpl-body">
+	<body class:list={['guide-tpl-body', rxmVisual && 'catalog-pilot']}>
 		<Header />
 		<ArticleTemplateShell
 			lang="fr"
@@ -256,6 +261,7 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 			engageTitle={shareTitle ?? title}
 			engageDescription={shareDescription ?? description}
 			engageMedia={pinterestMediaUrl || undefined}
+			rxmVisual={rxmVisual}
 		>
 			<Fragment slot="byline">
 				<ArticleByline
@@ -321,8 +327,8 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 			)}
 			{gscIntent && (!gscIntent.skipInjectPick || !gscIntent.skipInjectTable) && (
 				<Fragment slot="afterPoints">
-					{!gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
-					{!gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
+					{!gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" rxmVisual={rxmVisual} />}
+					{!gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" rxmVisual={rxmVisual} />}
 				</Fragment>
 			)}
 			{showCulturaBanners && <CulturaBannerArticle />}
@@ -333,7 +339,7 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 				(gscIntent && !gscIntent.skipInjectConclusion)) && (
 				<Fragment slot="afterOutro">
 					{gscIntent && !gscIntent.skipInjectConclusion && (
-						<GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />
+						<GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} rxmVisual={rxmVisual} />
 					)}
 					{chooseRobotAges && <ChooseRobotBox ages={chooseRobotAges} />}
 					{tutorialProducts && tutorialProducts.length > 0 && (
@@ -346,6 +352,7 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 				</Fragment>
 			)}
 		</ArticleTemplateShell>
+		{rxmVisual && <RxmSprite />}
 		<Footer suppressPagePathTracking={Boolean(articleSlug)} />
 		
 		{articleSlug && (

@@ -41,6 +41,7 @@ interface Props {
 	engageTitle?: string;
 	engageDescription?: string;
 	engageMedia?: string;
+	rxmVisual?: boolean;
 }
 
 const {
@@ -57,6 +58,7 @@ const {
 	engageTitle,
 	engageDescription,
 	engageMedia,
+	rxmVisual = false,
 } = Astro.props;
 
 const L = {
@@ -94,7 +96,7 @@ const shareDesc = engageDescription ?? description;
 ---
 
 <main class:list={['guide-tpl', 'guide-tpl--article', refonteShell && 'guide-tpl--refonte']} data-guide-template={`${variant}-v1`}>
-	<div class="gt-wrap">
+	<div class:list={['gt-wrap', rxmVisual && 'rxm catalog-pilot']}>
 		{Astro.slots.has('breadcrumb') ? (
 			<slot name="breadcrumb" />
 		) : (
@@ -166,6 +168,7 @@ const shareDesc = engageDescription ?? description;
 				conclusion={structure.conclusion}
 				faq={structure.faq}
 				skip={structure.structureSkip}
+				rxmVisual={rxmVisual}
 			/>
 		)}
 
@@ -189,6 +192,7 @@ const shareDesc = engageDescription ?? description;
 				conclusion={structure.conclusion}
 				faq={structure.faq}
 				skip={structure.structureSkip}
+				rxmVisual={rxmVisual}
 			/>
 		)}
 

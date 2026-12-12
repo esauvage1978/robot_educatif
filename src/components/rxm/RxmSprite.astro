@@ -1,0 +1,14 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+
+let sprite = '';
+try {
+	const raw = fs.readFileSync(path.join(process.cwd(), 'public', 'rxm', 'rxm-sprite-v1.svg'), 'utf8');
+	sprite = raw.includes('id="rxc-sprite"') ? raw : raw.replace('<svg ', '<svg id="rxc-sprite" width="0" height="0" style="position:absolute" aria-hidden="true" ');
+} catch {
+	/* build sans sprite : icônes rxm masquées */
+}
+---
+
+{sprite ? <Fragment set:html={sprite} /> : null}
