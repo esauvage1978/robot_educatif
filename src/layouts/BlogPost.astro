@@ -144,11 +144,15 @@ const gscIntentRaw = articleSlug ? gscIntentForSlug(articleSlug) : gscIntentForP
 /** Pages déjà structurées avec comparatif en tête : conclusion layout seulement. */
 const GSC_LAYOUT_CONCLUSION_ONLY = new Set(['meilleur-robot-programmable-enfant-2026']);
 const conclusionOnly = Boolean(articleSlug && gscIntentRaw && GSC_LAYOUT_CONCLUSION_ONLY.has(articleSlug));
+const hasEditorialConclusion = Boolean(articleStructure?.conclusion);
 const gscIntent = gscIntentRaw
 	? {
 			...gscIntentRaw,
 			skipInjectTable: conclusionOnly || gscIntentRaw.skipInjectTable,
 			skipInjectPick: conclusionOnly,
+			skipInjectConclusion:
+				hasEditorialConclusion ||
+				Boolean(gscIntentRaw.skipInjectConclusion),
 		}
 	: null;
 const showCulturaBanners = isFrCulturaBannerSlug(articleSlug);
@@ -315,12 +319,18 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 					<GuideOfferRail offer={reviewOffer} />
 				</Fragment>
 			)}
-			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
+			{gscIntent && !gscIntent.skipInjectPick && (
+				<Fragment slot="afterPoints">
+					<GscIntentCta config={gscIntent} phase="pick" />
+				</Fragment>
+			)}
 			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
 			{showCulturaBanners && <CulturaBannerArticle />}
 			<PartenaireNoelEncarts />
 			<slot />
-			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
+			{gscIntent && !gscIntent.skipInjectConclusion && (
+				<GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />
+			)}
 			{chooseRobotAges && <ChooseRobotBox ages={chooseRobotAges} />}
 			{tutorialProducts && tutorialProducts.length > 0 && (
 				<TutorialProductBox

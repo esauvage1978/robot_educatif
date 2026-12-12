@@ -44,9 +44,16 @@ const reviewPage = reviewPageForPath(_n);
 const isReviewLayout = Boolean(reviewPage?.review);
 const reviewOffer = reviewPage?.offer ?? null;
 const articleRefonte = isArticleRefonte({ slug: articleSlug, pathname: _n, frontmatter: fm });
-const gscIntent = gscIntentForPath(Astro.url.pathname);
-const noelHref = NOEL_PATHS.it;
 const articleStructure = structureFromFrontmatter(fm);
+const hasEditorialConclusion = Boolean(articleStructure?.conclusion);
+const gscIntentRaw = gscIntentForPath(Astro.url.pathname);
+const gscIntent = gscIntentRaw
+	? {
+			...gscIntentRaw,
+			skipInjectConclusion: hasEditorialConclusion || Boolean(gscIntentRaw.skipInjectConclusion),
+		}
+	: null;
+const noelHref = NOEL_PATHS.it;
 const faqSchemaMerged = mergeFaqSchema(fm.faq, fm.faqSchema);
 ---
 <html lang="it">
@@ -302,10 +309,16 @@ const faqSchemaMerged = mergeFaqSchema(fm.faq, fm.faqSchema);
 				</Fragment>
 			)}
 			<HubEssentials />
-			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
+			{gscIntent && !gscIntent.skipInjectPick && (
+				<Fragment slot="afterPoints">
+					<GscIntentCta config={gscIntent} phase="pick" />
+				</Fragment>
+			)}
 			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
 			<slot />
-			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
+			{gscIntent && !gscIntent.skipInjectConclusion && (
+				<GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />
+			)}
 		</ArticleTemplateShell>
 		<Footer />
 	</body>

@@ -69,12 +69,7 @@ Certaines structures enchaînent : **CyberPi** sur table pour la logique et les 
 
 Si l’ado veut surtout **Linux**, **serveur**, **Python hors robot**, lisez [Raspberry Pi ou kit robot](/raspberry-pi-ou-kit-robot-ado-guide/) : la CyberPi et le **Pi** ne jouent pas le même rôle, même si les mots « carte » et « Python » se croisent.
 
-## Liens Amazon (affiliation)
-
-- [mBot2 Makeblock — 127,48 € le 10 novembre 2026](https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21)
-- [Kit CyberPi — 45,58 € le 10 novembre 2026](https://www.amazon.fr/dp/B0BBZY9L59?tag=manuso06-21)
-
-*Partenaire Amazon — commission possible sur achats éligibles.*
+*Partenaire Amazon — les fiches produit ci-dessus reprennent les liens /go/ et prix datés ; commission possible sur achats éligibles.*
 
 ---
 

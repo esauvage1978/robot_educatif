@@ -183,11 +183,23 @@ export const LOT_L01_PATHS = {
 			{ icon: 'tools', title: 'DIY level', text: 'ESP32 and YAML are not the same effort as a polished consumer app.' },
 		],
 		conclusion:
-			'Write down <strong>three automations you need this year</strong> and your cloud tolerance — use the table to drop one platform, not to buy everything.',
+			'If you like YAML, MQTT and owning your data, <strong>Home Assistant</strong> (often on a Green or Pi) is still the long-term hub. Choose <strong>Homey Pro</strong> when everyone at home needs a polished app and multi-radio pairing without reading forums. <strong>Jeedom</strong> fits if you already think in plugins and French community docs. Stay on <strong>Alexa or Google</strong> only when voice shortcuts matter more than local control — then add one local hub later for Zigbee devices that refuse the cloud.',
 		faq: [
-			{ question: 'Migrate off Alexa?', answer: 'Often device by device — see <a href="/en/smart-home/home-assistant-jeedom-homey-which-hub/">HA vs Homey vs Jeedom</a>.' },
-			{ question: 'Homey subscription?', answer: 'Homey Pro avoids Homey Cloud subscription; paid apps may still apply.' },
-			{ question: 'Matter in 2027?', answer: 'Matter helps new gear but does not replace every legacy Zigbee coordinator.' },
+			{
+				question: 'Migrate off Alexa?',
+				answer:
+					'Plan <strong>one room or protocol at a time</strong> (plugs first, then lights). Keep Alexa as a voice front-end while Home Assistant or Homey becomes the source of truth. Our <a href="/en/smart-home/home-assistant-jeedom-homey-which-hub/">hub comparison</a> lists realistic order and downtime.',
+			},
+			{
+				question: 'Homey subscription?',
+				answer:
+					'<strong>Homey Pro</strong> runs automations locally without a mandatory Homey Cloud fee. Some third-party apps are paid once or yearly — check the app page before you rely on it for heating or security.',
+			},
+			{
+				question: 'Matter in 2027?',
+				answer:
+					'Matter makes <strong>new</strong> accessories easier to pair across ecosystems, but it does not replace coordinators for existing Zigbee or Z-Wave mesh. Treat Matter as a plus when you buy hardware, not as a reason to rip out a working Zigbee stick.',
+			},
 		],
 	},
 	'/c-arduino-boucles-timing/': {

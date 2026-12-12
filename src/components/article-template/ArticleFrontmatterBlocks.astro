@@ -16,6 +16,8 @@ interface Props {
 	conclusion?: string | { html: string; title?: string };
 	faq?: FaqItem[];
 	skip?: ('answer' | 'points' | 'conclusion' | 'faq')[];
+	/** intro = avant le corps ; outro = après le corps (conclusion + FAQ). */
+	phase?: 'intro' | 'outro' | 'all';
 }
 
 const {
@@ -26,14 +28,17 @@ const {
 	conclusion,
 	faq = [],
 	skip = [],
+	phase = 'all',
 } = Astro.props;
 
 const L = articleUi(lang);
 const skipSet = new Set(skip);
-const answer = !skipSet.has('answer') ? normalizeRichBlock(answer30) : null;
-const concl = !skipSet.has('conclusion') ? normalizeRichBlock(conclusion) : null;
-const showPoints = !skipSet.has('points') && points.length > 0;
-const showFaq = !skipSet.has('faq') && faq.length >= 3;
+const showIntro = phase === 'all' || phase === 'intro';
+const showOutro = phase === 'all' || phase === 'outro';
+const answer = showIntro && !skipSet.has('answer') ? normalizeRichBlock(answer30) : null;
+const concl = showOutro && !skipSet.has('conclusion') ? normalizeRichBlock(conclusion) : null;
+const showPoints = showIntro && !skipSet.has('points') && points.length > 0;
+const showFaq = showOutro && !skipSet.has('faq') && faq.length >= 3;
 
 const CONCLUSION_TITLE: Record<Lang, string> = {
 	fr: 'Notre conclusion',

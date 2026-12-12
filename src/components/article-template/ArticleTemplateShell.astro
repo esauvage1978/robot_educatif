@@ -159,6 +159,7 @@ const shareDesc = engageDescription ?? description;
 		{structure && (
 			<ArticleFrontmatterBlocks
 				lang={lang}
+				phase="intro"
 				answer30={structure.answer30}
 				pointsIntro={structure.pointsIntro}
 				points={structure.points}
@@ -168,9 +169,28 @@ const shareDesc = engageDescription ?? description;
 			/>
 		)}
 
+		{Astro.slots.has('afterPoints') && (
+			<div class="gt-after-points">
+				<slot name="afterPoints" />
+			</div>
+		)}
+
 		<div class:list={['gt-prose prose', proseClass, extraProseClass]}>
 			<slot />
 		</div>
+
+		{structure && (
+			<ArticleFrontmatterBlocks
+				lang={lang}
+				phase="outro"
+				answer30={structure.answer30}
+				pointsIntro={structure.pointsIntro}
+				points={structure.points}
+				conclusion={structure.conclusion}
+				faq={structure.faq}
+				skip={structure.structureSkip}
+			/>
+		)}
 
 		<section class="gt-readalso gt-readalso--generic">
 			{hasReadAlsoSlot ? <slot name="readalso" /> : <EditorialReadAlso pathname={pathname} />}
@@ -180,8 +200,11 @@ const shareDesc = engageDescription ?? description;
 					<ul>
 						{related.map((item) => (
 							<li>
-								<a href={withBase(item.href)}>
-									{item.imgSrc && (
+								<a
+									class:list={[!item.imgSrc && 'gt-related__link--no-thumb']}
+									href={withBase(item.href)}
+								>
+									{item.imgSrc ? (
 										<img
 											src={withBase(item.imgSrc)}
 											alt=""
@@ -190,7 +213,7 @@ const shareDesc = engageDescription ?? description;
 											loading="lazy"
 											decoding="async"
 										/>
-									)}
+									) : null}
 									<span>{item.title}</span>
 								</a>
 							</li>

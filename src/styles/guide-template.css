@@ -338,6 +338,7 @@
 .guide-tpl .gt-readalso--generic .gt-related { margin-top: 0; }
 .guide-tpl .gt-related__title.gt-h2 { font-size: clamp(1.35rem, 1.15rem + 0.8vw, 1.75rem); color: var(--gt-green); margin: 0 0 0.8rem; }
 .guide-tpl .gt-related li a { display: flex; align-items: center; gap: 0.8rem; }
+.guide-tpl .gt-related li a.gt-related__link--no-thumb { gap: 0; }
 .guide-tpl .gt-related li a img { width: 72px; height: 54px; object-fit: cover; border-radius: 8px; flex-shrink: 0; }
 
 /* Les blocs d'engagement des anciens gabarits (partage, suivre, notation, formulaire) */

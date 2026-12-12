@@ -97,7 +97,14 @@ const breadcrumbLabel = title.includes(':') ? title.split(':')[0].trim() : title
 const reviewPage = reviewPageForPath(`/domotique/${articleSlug}/`);
 const isReviewLayout = Boolean(reviewPage?.review);
 const reviewOffer = reviewPage?.offer ?? null;
-const gscIntent = gscIntentForPath(Astro.url.pathname);
+const gscIntentRaw = gscIntentForPath(Astro.url.pathname);
+const hasEditorialConclusion = Boolean(articleStructure?.conclusion);
+const gscIntent = gscIntentRaw
+	? {
+			...gscIntentRaw,
+			skipInjectConclusion: hasEditorialConclusion || Boolean(gscIntentRaw.skipInjectConclusion),
+		}
+	: null;
 const noelHref = NOEL_PATHS.fr;
 ---
 
@@ -265,11 +272,17 @@ const noelHref = NOEL_PATHS.fr;
 					<GuideOfferRail offer={reviewOffer} />
 				</Fragment>
 			)}
-			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
+			{gscIntent && !gscIntent.skipInjectPick && (
+				<Fragment slot="afterPoints">
+					<GscIntentCta config={gscIntent} phase="pick" />
+				</Fragment>
+			)}
 			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
 			<PartenaireNoelEncarts />
 			<slot />
-			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
+			{gscIntent && !gscIntent.skipInjectConclusion && (
+				<GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />
+			)}
 		</ArticleTemplateShell>
 		
 		<Footer />

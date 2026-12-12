@@ -14,6 +14,7 @@ import { reviewPageForPath } from '../lib/reviewOffers.mjs';
 import { findPair, slugOf } from '../lib/i18n.mjs';
 import { EN_ASIDE_HUB_LINKS } from '../lib/enAsideHubLinks.mjs';
 import { getIllustration } from '../lib/illustration';
+import { heroFromFrenchSlug } from '../lib/frEquivalentHero.mjs';
 import { resolveArticleOgImage } from '../lib/articleOgImage.mjs';
 import { withBase } from '../lib/siteUrl';
 import ArticleByline from '../components/ArticleByline.astro';
@@ -38,8 +39,17 @@ const pair = findPair(_p);
 const frSlug = pair && pair.fr ? slugOf(pair.fr) : '';
 const _n = _p.endsWith('/') ? _p : _p + '/';
 const realHero = typeof fm.heroImage === 'string' && fm.heroImage.trim() ? fm.heroImage.trim() : '';
-const ill = realHero ? { src: realHero, alt: title, real: true } : (frSlug ? getIllustration(frSlug) : null);
-const ogImage = resolveArticleOgImage({ heroImage: realHero, articleSlug, pathname: _n }) ?? undefined;
+const ill = realHero
+	? { src: realHero, alt: title, real: true }
+	: frSlug
+		? getIllustration(frSlug) ?? heroFromFrenchSlug(frSlug, title)
+		: null;
+const ogImage =
+	resolveArticleOgImage({
+		heroImage: realHero || ill?.src,
+		articleSlug,
+		pathname: _n,
+	}) ?? undefined;
 const isSmart = _n.startsWith('/en/smart-home/');
 const others = isNlPage
 	? []
@@ -49,7 +59,15 @@ const sharePath = _n;
 const reviewPage = reviewPageForPath(_n);
 const isReviewLayout = Boolean(reviewPage?.review);
 const reviewOffer = reviewPage?.offer ?? null;
-const gscIntent = gscIntentForPath(Astro.url.pathname);
+const gscIntentRaw = gscIntentForPath(Astro.url.pathname);
+const articleStructure = structureFromFrontmatter(fm);
+const hasEditorialConclusion = Boolean(articleStructure?.conclusion);
+const gscIntent = gscIntentRaw
+	? {
+			...gscIntentRaw,
+			skipInjectConclusion: hasEditorialConclusion || Boolean(gscIntentRaw.skipInjectConclusion),
+		}
+	: null;
 const homeUrl = isNlPage ? '/nl/' : _n.startsWith('/uk/') ? '/uk/' : _n.startsWith('/ca/') ? '/ca/' : '/en/';
 const articleRefonte = isArticleRefonte({ slug: articleSlug, pathname: _n, frontmatter: fm });
 const noelHref =
@@ -60,7 +78,6 @@ const noelHref =
 				? 'ca'
 				: 'en'
 	] || NOEL_PATHS.en;
-const articleStructure = structureFromFrontmatter(fm);
 const faqSchemaMerged = mergeFaqSchema(fm.faq, fm.faqSchema);
 ---
 <html lang={pageLang === 'nl' ? 'nl' : htmlLang}>
@@ -316,10 +333,16 @@ const faqSchemaMerged = mergeFaqSchema(fm.faq, fm.faqSchema);
 				</Fragment>
 			)}
 			<HubEssentials />
-			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
+			{gscIntent && !gscIntent.skipInjectPick && (
+				<Fragment slot="afterPoints">
+					<GscIntentCta config={gscIntent} phase="pick" />
+				</Fragment>
+			)}
 			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
 			<slot />
-			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
+			{gscIntent && !gscIntent.skipInjectConclusion && (
+				<GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />
+			)}
 		</ArticleTemplateShell>
 		<Footer />
 	</body>
