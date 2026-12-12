@@ -61,9 +61,9 @@ faq:
 
 **mBot2** est avant tout un **robot mobile** : on pense **parcours**, **capteurs au sol**, **démo** en quelques minutes. **CyberPi** est une **carte de développement** : on pense **console**, **objets connectés**, **projet sans roues** si on le souhaite. Les deux sont [Makeblock](/marque-makeblock/) et **mBlock**, mais le **geste pédagogique** n’est pas le même.
 
-## Prix du 10 novembre 2026 (Amazon.fr)
+## Prix relevés le 08/12/2026 (Amazon.fr)
 
-Relevé du 10 novembre 2026, 06:14. Le [mBot2](https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21) est à **127,48 €** (ASIN B0919F9CKS, fiche « 10 ans et plus »). Le [kit CyberPi](https://www.amazon.fr/dp/B0BBZY9L59?tag=manuso06-21) de ce même relevé est à **45,58 €** (ASIN B0BBZY9L59) : le titre de la fiche est un kit d'apprentissage, pas une carte nue isolée. Un autre pack peut afficher un autre montant.
+Relevé du **08/12/2026** (même date que les cartes « Notre choix » de cette page). Le [mBot2](https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21) est à **167,95 €** (ASIN B0919F9CKS). Le [kit CyberPi](https://www.amazon.fr/dp/B0BBZY9L59?tag=manuso06-21) est à **60 €** (ASIN B0BBZY9L59) : le titre de la fiche est un kit d'apprentissage, pas une carte nue isolée. Vérifiez le montant sur la fiche le jour de l'achat.
 
 ## 1. Ce que le mBot2 fait particulièrement bien
 

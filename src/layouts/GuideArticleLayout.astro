@@ -39,7 +39,6 @@ import { categoryToSlug } from '../lib/categories';
 import { withBase } from '../lib/siteUrl';
 import type { GuideTemplate } from '../data/guideTemplates/types';
 import { isArticleRefonte } from '../lib/articleRefonte.mjs';
-import WarningBand from '../components/article/WarningBand.astro';
 import HeroBands from '../components/article/HeroBands.astro';
 import RxmStyles from '../components/rxm/RxmStyles.astro';
 import RxmSprite from '../components/rxm/RxmSprite.astro';
@@ -478,26 +477,46 @@ const refonteUi = articleUi(lang);
 					</section>
 				)}
 
-				<div class:list={['gt-prose prose', `prose--slug-${articleSlug}`]}>
+				<div
+					class:list={[
+						'gt-prose',
+						'prose',
+						`prose--slug-${articleSlug}`,
+						articleRefonte && 'gt-prose--rxm-host',
+					]}
+				>
 					{showCulturaBanners && <CulturaBannerArticle />}
 					<PartenaireNoelEncarts />
 					<slot />
-					{gscIntent && (
-						<GscIntentCta
-							config={gscIntent}
-							phase="conclusion"
-							noelHref={noelHref}
-							withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks}
-							rxmVisual={articleRefonte}
-						/>
-					)}
 					{chooseRobotAges && <ChooseRobotBox ages={chooseRobotAges} />}
 				</div>
 
-				{articleRefonte && guide.warningBandHtml && <WarningBand html={guide.warningBandHtml} />}
+				{articleRefonte && gscIntent && (
+					<GscIntentCta
+						config={gscIntent}
+						phase="conclusion"
+						noelHref={noelHref}
+						withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks}
+						rxmVisual={articleRefonte}
+					/>
+				)}
 
-				<section class="gt-faq" aria-labelledby="gt-faq-title">
-					<h2 id="gt-faq-title" class="gt-h2">{guide.faqTitle}</h2>
+				{articleRefonte && guide.warningBandHtml && (
+					<div class="rxm-outro">
+						<div class="gt-prose prose rx-prose rxm-card">
+							<p set:html={guide.warningBandHtml} />
+						</div>
+					</div>
+				)}
+
+				<section class:list={['gt-faq', articleRefonte && 'rxm-faq']} aria-labelledby="gt-faq-title">
+					{articleRefonte ? (
+						<div class="rx rxm-h">
+							<RxmSectionHeading id="gt-faq-title" title={guide.faqTitle} icon="ti-chat" variant="fq" />
+						</div>
+					) : (
+						<h2 id="gt-faq-title" class="gt-h2">{guide.faqTitle}</h2>
+					)}
 					<div class="gt-faq__list">
 						{guide.faq.map((f) => (
 							<details class="gt-fold gt-fold--faq">
@@ -511,8 +530,17 @@ const refonteUi = articleUi(lang);
 					</div>
 				</section>
 
-				<section class="gt-readalso" aria-labelledby="gt-readalso-title">
-					<h2 id="gt-readalso-title" class="gt-h2">{guide.readAlsoTitle}</h2>
+				<section
+					class:list={['gt-readalso', articleRefonte && 'rxm-readalso']}
+					aria-labelledby="gt-readalso-title"
+				>
+					{articleRefonte ? (
+						<div class="rx rxm-h">
+							<RxmSectionHeading id="gt-readalso-title" title={guide.readAlsoTitle} icon="ti-robot" />
+						</div>
+					) : (
+						<h2 id="gt-readalso-title" class="gt-h2">{guide.readAlsoTitle}</h2>
+					)}
 					<ul class="gt-readalso__grid">
 						{guide.readAlso.map((r) => (
 							<li>

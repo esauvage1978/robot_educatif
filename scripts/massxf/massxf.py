@@ -360,6 +360,10 @@ def faq_html(sec, L, k):
 # ------------------------------------------------------------------ prose -> sections h2.st + cartes
 CARD_OPEN = None
 def prose_sections(prose, L, rep, toc_from_prose):
+    if prose.select_one('.rxm-prose-split') is not None:
+        rep['notes'].append('prose rxm-prose-split déjà découpé (source Astro)')
+        body = ''.join(strip_cid(str(c)) for c in prose.children)
+        return [body], [], {'i': None, 'body': '', 'seen_h2': True}
     classes = ' '.join(prose.get('class', []))
     out = []; card = []; k = 0; toc = []; intro = {'i': None, 'body': '', 'seen_h2': False}
     def flush():

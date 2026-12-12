@@ -130,8 +130,19 @@ const FAQ_TITLE: Record<Lang, string> = {
 )}
 
 {showFaq && (
-	<section class="gt-faq" aria-labelledby="gt-faq-title">
-		<h2 id="gt-faq-title" class="gt-h2">{FAQ_TITLE[lang] ?? FAQ_TITLE.fr}</h2>
+	<section class:list={['gt-faq', rxmVisual && 'rxm-faq']} aria-labelledby="gt-faq-title">
+		{rxmVisual ? (
+			<div class="rx rxm-h">
+				<RxmSectionHeading
+					id="gt-faq-title"
+					title={FAQ_TITLE[lang] ?? FAQ_TITLE.fr}
+					icon="ti-chat"
+					variant="fq"
+				/>
+			</div>
+		) : (
+			<h2 id="gt-faq-title" class="gt-h2">{FAQ_TITLE[lang] ?? FAQ_TITLE.fr}</h2>
+		)}
 		<div class="gt-faq__list">
 			{faq.map((f) => (
 				<details class="gt-fold gt-fold--faq">

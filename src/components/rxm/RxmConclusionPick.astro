@@ -1,0 +1,127 @@
+---
+/** Carte conclusion horizontale (parité live / rxm-concl-card). */
+import productsData from '../../data/products.json';
+import { MARKET_CONFIG, amazonListingUrl, marketFromPathname } from '../../lib/amazonMarket.mjs';
+import { amazonSnapshot, priceMarket } from '../../lib/amazonPriceStore.mjs';
+import { withBase } from '../../lib/siteUrl';
+import { productAffiliateHref } from '../../lib/productGoUrl.mjs';
+import { productCutoutRel } from '../../lib/productCutout.mjs';
+import RxmIcon from './RxmIcon.astro';
+import { rxmDisplayPrice } from '../../lib/rxmDisplayPrice.mjs';
+
+interface Props {
+	productId: string;
+	badge?: string;
+	lang?: string;
+	market?: string;
+}
+
+const { productId, badge = '', lang, market: marketProp } = Astro.props;
+const catalogMap = (productsData as Record<string, any>) || {};
+const product =
+	catalogMap[productId] || Object.values(catalogMap).find((p: any) => p && p.id === productId);
+if (!product) throw new Error(`RxmConclusionPick: produit "${productId}" introuvable`);
+
+const UI: Record<string, Record<string, string>> = {
+	fr: {
+		indicative: 'Tarif indicatif',
+		amazon: 'Voir le prix du jour<br>sur Amazon',
+		seePrice: 'Voir le prix sur Amazon',
+		checked: 'Relevé le',
+		pros: 'Points forts',
+	},
+	en: {
+		indicative: 'Indicative price',
+		amazon: "See today's price<br>on Amazon",
+		seePrice: 'See price on Amazon',
+		checked: 'Checked on',
+		pros: 'Strengths',
+	},
+};
+const pathname = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
+const locale =
+	lang ||
+	(pathname.startsWith('/de/')
+		? 'de'
+		: pathname.startsWith('/en/') || pathname.startsWith('/uk/') || pathname.startsWith('/ca/')
+			? 'en'
+			: 'fr');
+const ui = UI[locale] || UI.fr;
+const affiliateMarket = marketProp || marketFromPathname(pathname);
+const finalAsin = String(product.asin || '').trim();
+const snap = finalAsin ? amazonSnapshot(priceMarket(affiliateMarket) || affiliateMarket) : null;
+const listing = snap?.items?.[finalAsin.toUpperCase()] || null;
+const unavailable = !!(listing && listing.dispo === false);
+const amazonUrlRaw = amazonListingUrl({
+	asin: finalAsin,
+	query: product.amazonSearchQuery || product.shortName || product.name || '',
+	market: affiliateMarket,
+});
+const amazonUrl = productAffiliateHref({
+	productId: product.id,
+	market: affiliateMarket,
+	fallbackHref: amazonUrlRaw,
+});
+const href = amazonUrl.startsWith('/') ? withBase(amazonUrl) : amazonUrl;
+const imgSrc = productCutoutRel(product.id)
+	? withBase(productCutoutRel(product.id)!)
+	: withBase(product.image || product.imageUrl || '/images/products/mbot2.webp');
+const name = product.shortName || product.name;
+const pros = Array.isArray(product.pros) ? product.pros : [];
+const description = product.description || '';
+const disp = rxmDisplayPrice({ market: affiliateMarket, productId: product.id, asin: finalAsin });
+const hasPrice = Boolean(disp?.label && /\d/.test(disp.label) && !unavailable);
+const priceDate = disp?.date || '';
+const priceLabel = disp?.label || '';
+const ctaLabel = hasPrice ? ui.amazon : ui.seePrice;
+const prosLine = pros.join(' · ');
+const amazonLabel = MARKET_CONFIG[affiliateMarket]?.amazonLabel || 'Amazon.fr';
+---
+
+<article class="cmp-c v rxm-concl-card">
+	{badge && (
+		<div class="brand">
+			<b>{badge}</b>
+		</div>
+	)}
+	<div>
+		<h3 class="pname">{name}</h3>
+	</div>
+	<div class="cmp-body">
+		<a href={href} target="_blank" rel="nofollow sponsored noopener">
+			<img src={imgSrc} alt={name} width="600" height="600" loading="lazy" decoding="async" data-nozoom />
+		</a>
+		<div class="feat">
+			<div>
+				{description && <p><strong>{description}</strong></p>}
+			</div>
+			{prosLine && (
+				<div>
+					<h5><RxmIcon name="i-star" /> <span>{ui.pros}</span></h5>
+					<p>{prosLine}</p>
+				</div>
+			)}
+		</div>
+	</div>
+	<div class="cmp-foot">
+		{hasPrice && (
+			<>
+				<span class="price">
+					<RxmIcon name="i-tag" />
+					<span>
+						<b>{priceLabel}</b>
+						<small>{ui.indicative} {amazonLabel}</small>
+					</span>
+				</span>
+				<span class="when">
+					{ui.checked} {priceDate}
+				</span>
+			</>
+		)}
+		<a class="cta v" href={href} target="_blank" rel="nofollow sponsored noopener" data-go="amazon">
+			<RxmIcon name="i-cart" />
+			<span set:html={ctaLabel} />
+			<RxmIcon name="i-cr" />
+		</a>
+	</div>
+</article>

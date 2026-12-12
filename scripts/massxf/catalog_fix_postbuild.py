@@ -115,12 +115,18 @@ def concl_card(pb):
 
 def fx_concl(s, rep):
     n = 0
+    frm = 0
     while True:
-        m = re.search(r'<section(?=[^>]*\bclass="gsc-intent-conclusion")(?![^>]*\bgt-editorial-conclusion)[^>]*>', s)
+        m = re.search(r'<section(?=[^>]*\bclass="gsc-intent-conclusion")(?![^>]*\bgt-editorial-conclusion)[^>]*>', s, frm)
         if not m: break
         a, b = M.span(s, m.start())
         sec = BeautifulSoup(s[a:b], 'html.parser').section
         pbs = sec.select('article.product-box')
+        rxm_cards = sec.select('article.rxm-concl-card')
+        if rxm_cards and not pbs:
+            rep['conclusion_rxm_ok'] = rep.get('conclusion_rxm_ok', 0) + 1
+            frm = b
+            continue
         h = sec.find(['h2', 'h3']); noel = sec.select_one('p.gsc-intent-noel')
         cards = ''.join(concl_card(pb) for pb in pbs)
         new = ('<section class="gsc-intent-conclusion rxm-concl" aria-labelledby="%s"><div class="rx rxm-h">' % A(h.get('id', 'gsc-intent-conclusion-title'))

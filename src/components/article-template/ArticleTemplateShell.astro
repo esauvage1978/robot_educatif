@@ -15,6 +15,7 @@ import HeroBands from '../article/HeroBands.astro';
 import ArticleFrontmatterBlocks from './ArticleFrontmatterBlocks.astro';
 import EditorialReadAlso from '../EditorialReadAlso.astro';
 import ArticleTemplateEngage from './ArticleTemplateEngage.astro';
+import RxmSectionHeading from '../rxm/RxmSectionHeading.astro';
 
 type Lang = 'fr' | 'en' | 'de' | 'es' | 'it' | 'nl';
 interface Crumb {
@@ -62,15 +63,16 @@ const {
 } = Astro.props;
 
 const L = {
-	fr: { crumbs: "Fil d'Ariane", same: 'Sur le même sujet', engage: 'Partager, noter et poser une question' },
-	en: { crumbs: 'Breadcrumb', same: 'On the same topic', engage: 'Share, rate and ask a question' },
-	de: { crumbs: 'Brotkrumen-Navigation', same: 'Zum selben Thema', engage: 'Teilen, bewerten und eine Frage stellen' },
-	es: { crumbs: 'Ruta de navegación', same: 'Sobre el mismo tema', engage: 'Compartir, valorar y hacer una pregunta' },
-	it: { crumbs: 'Percorso di navigazione', same: 'Sullo stesso argomento', engage: 'Condividi, valuta e fai una domanda' },
-	nl: { crumbs: 'Kruimelpad', same: 'Over hetzelfde onderwerp', engage: 'Delen, beoordelen en een vraag stellen' },
+	fr: { crumbs: "Fil d'Ariane", same: 'Sur le même sujet', readAlso: 'À lire aussi', engage: 'Partager, noter et poser une question' },
+	en: { crumbs: 'Breadcrumb', same: 'On the same topic', readAlso: 'Read also', engage: 'Share, rate and ask a question' },
+	de: { crumbs: 'Brotkrumen-Navigation', same: 'Zum selben Thema', readAlso: 'Weiterlesen', engage: 'Teilen, bewerten und eine Frage stellen' },
+	es: { crumbs: 'Ruta de navegación', same: 'Sobre el mismo tema', readAlso: 'También te puede interesar', engage: 'Compartir, valorar y hacer una pregunta' },
+	it: { crumbs: 'Percorso di navigazione', same: 'Sullo stesso argomento', readAlso: 'Da leggere anche', engage: 'Condividi, valuta e fai una domanda' },
+	nl: { crumbs: 'Kruimelpad', same: 'Over hetzelfde onderwerp', readAlso: 'Lees ook', engage: 'Delen, beoordelen en een vraag stellen' },
 }[lang] ?? {
 	crumbs: "Fil d'Ariane",
 	same: 'Sur le même sujet',
+	readAlso: 'À lire aussi',
 	engage: 'Partager, noter et poser une question',
 };
 
@@ -178,7 +180,15 @@ const shareDesc = engageDescription ?? description;
 			</div>
 		)}
 
-		<div class:list={['gt-prose prose', proseClass, extraProseClass]}>
+		<div
+			class:list={[
+				'gt-prose',
+				'prose',
+				proseClass,
+				extraProseClass,
+				rxmVisual && 'gt-prose--rxm-host',
+			]}
+		>
 			<slot />
 		</div>
 
@@ -202,7 +212,12 @@ const shareDesc = engageDescription ?? description;
 			</div>
 		)}
 
-		<section class="gt-readalso gt-readalso--generic">
+		<section class:list={['gt-readalso', 'gt-readalso--generic', rxmVisual && 'rxm-readalso']}>
+			{rxmVisual && (
+				<div class="rx rxm-h">
+					<RxmSectionHeading id="gt-readalso-title" title={L.readAlso} icon="ti-robot" />
+				</div>
+			)}
 			{hasReadAlsoSlot ? <slot name="readalso" /> : <EditorialReadAlso pathname={pathname} />}
 			{related.length > 0 && (
 				<div class="gt-related" data-pagefind-ignore="all">
