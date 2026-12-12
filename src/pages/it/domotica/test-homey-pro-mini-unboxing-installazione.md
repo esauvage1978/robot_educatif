@@ -7,6 +7,9 @@ updated: "24 ottobre 2026"
 
 *Test iniziato il 23 ottobre 2026.*
 
+<p><strong>Dove acquistare :</strong> <a href="/go/az-it-66f15db8e8/" rel="sponsored nofollow noopener">Homey Pro mini su Amazon</a>.</p>
+
+
 Il **Homey Pro mini** di Athom è la versione compatta del Homey Pro: « cervello » con Zigbee, Matter, Thread, Z-Wave, 433 MHz e infrarossi senza chiavette aggiuntive. Prima di associare prese e sensori, ecco unboxing e installazione fino alla schermata « Tutto pronto! ».
 
 ![Contenuto scatola Homey Pro mini](/images/domotique/homey/homey-pro-mini-boite-v2.webp)

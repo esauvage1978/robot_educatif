@@ -8,6 +8,7 @@ updated: "12 November 2026"
 Christmas night, the first week of term and a birthday do not ask for the same present. A box that takes too long to open on the 24th ends in frustration. At the start of term the robot is used only if it is already set up and within reach. For a birthday the age is precise: a taste (a vehicle, building, with or without a screen) beats a shop label that says “8–12”.
 
 The figures below are an Amazon.com reading on 6 November 2026 at 11:23, in US dollars. They are not a UK or US price, and this English page does not link those listings as if the ASIN were the same product abroad. An accessory that was not on that reading is not given a number.
+<p><strong>Partner links (Amazon):</strong> <a href="/go/az-us-bc91ba396f/" rel="sponsored nofollow noopener">Makeblock mBot</a> · <a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener">mBot2</a> · <a href="/go/az-us-38fbd0ce47/" rel="sponsored nofollow noopener">Raspberry Pi 5 (8 GB)</a>.</p>
 
 ## What makes the gift get used
 

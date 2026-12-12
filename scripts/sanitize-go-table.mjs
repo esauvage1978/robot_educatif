@@ -11,7 +11,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { legacyIdSet } from './go-legacy-lib.mjs';
-import { KEEP_SEARCH_IDS } from './apply-go-table-search-dp.mjs';
+import { KEEP_SEARCH_IDS } from './go-table-keep-search-ids.mjs';
 
 const LEGACY_IDS = legacyIdSet();
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');

@@ -5,6 +5,8 @@ description: "Home Assistant Green oder Raspberry Pi 5 als Smart-Home-Zentrale? 
 updated: "22. Oktober 2026"
 ---
 
+<p><strong>Wo kaufen (Partnerlinks):</strong> <a href="/go/az-de-3341464c7e/" rel="sponsored nofollow noopener">Home Assistant Green bei Amazon</a> · <a href="/go/az-de-524be900b3/" rel="sponsored nofollow noopener">Raspberry Pi 5 4 GB bei Amazon</a>.</p>
+
 Beide laufen mit **Home Assistant OS** und beide sind eine ausgezeichnete lokale Smart-Home-Zentrale. Der Unterschied: **Einrichtungsaufwand gegen Flexibilität**. Die Daten stammen von den offiziellen Seiten: [Home Assistant Green](https://www.home-assistant.io/green/) und [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) (geprüft am 21. Oktober 2026). Wir haben keine eigenen Benchmarks durchgeführt. Den aktuellen Preis liest man auf diesen Seiten oder im Laden, für das genaue Modell.
 
 ## 1. Daten im Vergleich

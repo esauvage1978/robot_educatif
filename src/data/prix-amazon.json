@@ -146,6 +146,13 @@
           "releve": "2026-11-11",
           "releveIso": "2026-11-11T14:24:13.882Z",
           "prix": "19,99 €"
+        },
+        "us": {
+          "url": "https://www.amazon.com/dp/B07N38NFZC?tag=roboteduus-20",
+          "titre": "Makeblock Bluetooth dongle for mBot / Codey Rocky",
+          "releve": "2026-11-11",
+          "releveIso": "2026-11-11T14:24:13.882Z",
+          "prix": "$19.99"
         }
       }
     }
