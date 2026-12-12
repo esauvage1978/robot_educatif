@@ -22,7 +22,7 @@ export const LOT_L01_PATHS = {
 			},
 			{
 				question: 'Sind die Preise live?',
-				answer: 'Robot-Seiten nutzen /go/-Links und Suchlinks — den Endpreis auf Amazon.de vor der Bestellung kontrollieren.',
+				answer: 'Die angezeigten Preise sind Tagesstände — den Endpreis auf Amazon.de vor der Bestellung kontrollieren.',
 			},
 			{
 				question: 'Decken die Vergleiche LEGO SPIKE ab?',
@@ -64,7 +64,7 @@ export const LOT_L01_PATHS = {
 			'Open a comparison when two products look alike on paper but differ on <strong>price, software, or age</strong>. For a first classroom robot, start with <a href="/en/mbot-vs-mbot2/">mBot vs mBot2</a>.',
 		points: [
 			{ icon: 'bolt', title: 'One clear winner', text: 'Each article states which option fits a named scenario (home, class, smart home).' },
-			{ icon: 'cart', title: 'Prices move', text: 'Affiliate /go/ links — confirm price and kit name on your Amazon store before paying.' },
+			{ icon: 'cart', title: 'Prices move', text: 'Confirm price and exact kit name on your Amazon store before paying.' },
 			{ icon: 'wifi', title: 'Software path', text: 'CyberPi, mCore, Scratch, Python: the comparison spells out what installs on day one.' },
 			{ icon: 'home', title: 'Not only robots', text: 'Pi generations and Home Assistant Green appear here when the hub is the decision.' },
 		],
@@ -77,7 +77,7 @@ export const LOT_L01_PATHS = {
 			},
 			{
 				question: 'Are prices in the comparisons live?',
-				answer: 'Robot pages use affiliate /go/ links; confirm price and kit name on Amazon before checkout.',
+				answer: 'Prices are checked on publication day — confirm price and kit name on Amazon before checkout.',
 			},
 			{
 				question: 'LEGO classroom kits?',
@@ -232,6 +232,125 @@ export const LOT_L01_PATHS = {
 		conclusion:
 			'Quand <code>millis()</code> est stable, passez aux <a href="/c-arduino-fonctions-modularite-bonnes-pratiques/">fonctions et modularité</a> pour éviter de dupliquer le même code dans loop().',
 	},
+	'/de/smart-home/smart-home-2027-home-assistant-homey-jeedom-alexa/': {
+		file: 'src/pages/de/smart-home/smart-home-2027-home-assistant-homey-jeedom-alexa.md',
+		answer30:
+			'<strong>Home Assistant</strong> für offene Local-first-Steuerung; <strong>Homey</strong> für einfachere Multi-Funk-Alltagspflege; <strong>Jeedom</strong> für Plugin-Zentren; <strong>Alexa/Google</strong>, wenn Sprache wichtiger als Datenschutz ist.',
+		points: [
+			{ icon: 'home', title: 'Daten zuhause', text: 'Prüfen Sie, was ohne Pflicht-Cloud läuft und was ein US-Konto braucht.' },
+			{ icon: 'cart', title: 'Gesamtkosten', text: 'Box, Dongles, optionale Abos und Einrichtungszeit zählen mit.' },
+			{ icon: 'wifi', title: 'Protokolle', text: 'Zigbee, Thread, Matter und Z-Wave zu vorhandenen Geräten passend wählen.' },
+			{ icon: 'tools', title: 'DIY-Niveau', text: 'ESP32 und YAML sind nicht dasselbe wie eine fertige Homey-App.' },
+		],
+		conclusion:
+			'Wer YAML, MQTT und eigene Daten mag, bleibt bei <strong>Home Assistant</strong> (oft auf Green oder Pi). <strong>Homey Pro</strong> passt, wenn alle zu Hause eine App ohne Forum wollen. <strong>Jeedom</strong> lohnt sich mit Plugin-Denke. <strong>Alexa oder Google</strong> nur, wenn Sprachshortcuts wichtiger sind als lokale Kontrolle — einen lokalen Hub später für hartnäckige Zigbee-Geräte nachrüsten.',
+		faq: [
+			{
+				question: 'Von Alexa zu Home Assistant?',
+				answer:
+					'<strong>Raum für Raum</strong> oder Protokoll für Protokoll migrieren. Alexa kann Sprachfrontend bleiben, während Home Assistant oder Homey die Automatisierung steuert. Siehe <a href="/de/smart-home/home-assistant-jeedom-homey-welches-system/">Hub-Vergleich</a> für eine realistische Reihenfolge.',
+			},
+			{
+				question: 'Homey-Abo?',
+				answer:
+					'<strong>Homey Pro</strong> läuft ohne Pflicht-Homey-Cloud-Abo. Einzelne Apps können kostenpflichtig sein — vor Heizungs- oder Sicherheitsautomatisierung prüfen.',
+			},
+			{
+				question: 'Matter 2027?',
+				answer:
+					'Matter erleichtert neue Geräte über Ökosysteme hinweg, ersetzt aber keine Zigbee- oder Z-Wave-Koordinatoren für bestehende Netze.',
+			},
+		],
+	},
+	'/es/domotica/hogar-inteligente-2027-home-assistant-homey-jeedom-alexa/': {
+		file: 'src/pages/es/domotica/hogar-inteligente-2027-home-assistant-homey-jeedom-alexa.md',
+		answer30:
+			'<strong>Home Assistant</strong> para control local abierto; <strong>Homey</strong> para el día a día multi-protocolo; <strong>Jeedom</strong> si vives en plugins; <strong>Alexa/Google</strong> cuando la voz importa más que la privacidad.',
+		points: [
+			{ icon: 'home', title: 'Datos en casa', text: 'Compare qué funciona sin nube obligatoria y qué exige cuenta en EE. UU.' },
+			{ icon: 'cart', title: 'Coste total', text: 'Cuentan la caja, dongles, suscripciones y el tiempo de instalación.' },
+			{ icon: 'wifi', title: 'Protocolos', text: 'Zigbee, Thread, Matter y Z-Wave según los dispositivos que ya tiene.' },
+			{ icon: 'tools', title: 'Nivel DIY', text: 'ESP32 y YAML no suponen el mismo esfuerzo que una app tipo Homey.' },
+		],
+		conclusion:
+			'Si le gustan YAML, MQTT y sus datos en local, <strong>Home Assistant</strong> (Green o Pi) sigue siendo el hub a largo plazo. <strong>Homey Pro</strong> cuando toda la familia necesita una app pulida. <strong>Jeedom</strong> si ya piensa en plugins. <strong>Alexa o Google</strong> solo si los atajos de voz pesan más que el control local.',
+		faq: [
+			{
+				question: '¿Migrar desde Alexa?',
+				answer:
+					'Planifique <strong>una habitación o protocolo cada vez</strong>. Alexa puede quedarse como voz frontal mientras Home Assistant o Homey gobiernan. Vea la <a href="/es/domotica/home-assistant-jeedom-homey-cual-hub/">comparativa de hubs</a>.',
+			},
+			{
+				question: '¿Suscripción Homey?',
+				answer:
+					'<strong>Homey Pro</strong> automatiza en local sin cuota cloud obligatoria. Algunas apps de terceros son de pago — compruebe antes de calefacción o seguridad.',
+			},
+			{
+				question: '¿Matter en 2027?',
+				answer:
+					'Matter facilita accesorios nuevos, pero no sustituye coordinadores Zigbee o Z-Wave ya desplegados.',
+			},
+		],
+	},
+	'/it/domotica/casa-intelligente-2027-home-assistant-homey-jeedom-alexa/': {
+		file: 'src/pages/it/domotica/casa-intelligente-2027-home-assistant-homey-jeedom-alexa.md',
+		answer30:
+			'<strong>Home Assistant</strong> per controllo locale aperto; <strong>Homey</strong> per l’uso quotidiano multi-protocollo; <strong>Jeedom</strong> per chi vive di plugin; <strong>Alexa/Google</strong> quando la voce batte la privacy.',
+		points: [
+			{ icon: 'home', title: 'Dati in casa', text: 'Confrontate ciò che gira senza cloud obbligatorio e ciò che chiede un account USA.' },
+			{ icon: 'cart', title: 'Costo totale', text: 'Box, dongle, abbonamenti e tempo di installazione contano tutti.' },
+			{ icon: 'wifi', title: 'Protocolli', text: 'Zigbee, Thread, Matter e Z-Wave allineati ai dispositivi già in uso.' },
+			{ icon: 'tools', title: 'Livello DIY', text: 'ESP32 e YAML non sono lo stesso impegno di un’app Homey pronta.' },
+		],
+		conclusion:
+			'Se vi piacciono YAML, MQTT e i dati in casa, <strong>Home Assistant</strong> (Green o Pi) resta l’hub di lungo periodo. <strong>Homey Pro</strong> quando serve un’app curata a tutta la famiglia. <strong>Jeedom</strong> se pensate già a plugin. <strong>Alexa o Google</strong> solo se i comandi vocali contano più del controllo locale.',
+		faq: [
+			{
+				question: 'Migrare da Alexa?',
+				answer:
+					'Una <strong>stanza o protocollo alla volta</strong>. Alexa può restare interfaccia vocale mentre Home Assistant o Homey governano. Vedi il <a href="/it/domotica/home-assistant-jeedom-homey-quale-hub/">confronto hub</a>.',
+			},
+			{
+				question: 'Abbonamento Homey?',
+				answer:
+					'<strong>Homey Pro</strong> funziona in locale senza canone cloud obbligatorio. Alcune app terze sono a pagamento — verificate prima di riscaldamento o sicurezza.',
+			},
+			{
+				question: 'Matter nel 2027?',
+				answer:
+					'Matter semplifica i nuovi accessori, ma non sostituisce coordinatori Zigbee o Z-Wave già in servizio.',
+			},
+		],
+	},
+	'/de/arduino-c-funktionen-best-practices/': {
+		file: 'src/pages/de/arduino-c-funktionen-best-practices.md',
+		structureSkip: ['faq'],
+		answer30:
+			'Bündeln Sie wiederholten Code in <strong>Funktionen mit Parametern</strong> statt Copy-Paste in <code>loop()</code> — so bleibt mBot oder Roboterwagen lesbar, wenn Sensoren dazukommen.',
+		points: [
+			{ icon: 'tools', title: 'Eine Aufgabe pro Funktion', text: 'Sensor lesen, entscheiden, handeln — drei kurze Funktionen schlagen eine lange Schleife.' },
+			{ icon: 'bolt', title: 'Parameter', text: 'Abstände oder Pins übergeben; Globals am Anfang möglichst vermeiden.' },
+			{ icon: 'check', title: 'DRY', text: 'Zweimal derselbe Block gehört in eine Hilfsfunktion.' },
+			{ icon: 'child', title: 'Roboter-Kontext', text: 'Ultraschall-Stopp und Linienfolger teilen Muster — in mehreren Lektionen wiederverwenden.' },
+		],
+		conclusion:
+			'Schließen Sie zuerst Lektion 4 (<a href="/de/arduino-c-schleifen-timing/">Schleifen und Timing</a>) ab, wenn <code>millis()</code> noch neu wirkt — Funktionen bauen darauf auf.',
+	},
+	'/en/arduino-c-loops-and-timing/': {
+		file: 'src/pages/en/arduino-c-loops-and-timing.md',
+		stripSelectors: ['nav.breadcrumb', 'blockquote.direct-answer'],
+		structureSkip: ['faq'],
+		answer30:
+			'On a robot, a <code>while</code> loop rereads sensors continuously; <code>delay()</code> blocks the whole sketch; <code>millis()</code> cadences blinks or beeps <strong>without</strong> freezing buttons.',
+		points: [
+			{ icon: 'bolt', title: 'delay() is blocking', text: 'Five seconds of delay means five seconds without obstacle detection.' },
+			{ icon: 'tools', title: 'millis() for cadence', text: 'Compare now to last action without stopping loop().' },
+			{ icon: 'check', title: 'Counters', text: 'for and while to repeat measurements or cap retries.' },
+			{ icon: 'child', title: 'mBot lessons', text: 'Exercises reuse ultrasonic and buttons from classroom robots.' },
+		],
+		conclusion:
+			'When <code>millis()</code> feels stable, move to <a href="/en/arduino-c-functions-best-practices/">functions and modularity</a> so loop() does not duplicate the same blocks.',
+	},
 	'/nl/unboxing-kit-electrohobby-esp32/': {
 		file: 'src/pages/nl/unboxing-kit-electrohobby-esp32.md',
 		structureSkip: ['faq'],
@@ -241,7 +360,7 @@ export const LOT_L01_PATHS = {
 			{ icon: 'tools', title: 'Inhoud controleren', text: 'Vergelijk de onderdelenlijst met de foto’s vóór u soldeert of flash.' },
 			{ icon: 'wifi', title: 'ESPHome-pad', text: 'Flashen, OTA-updates en koppelen aan Homey of Home Assistant vragen tijd.' },
 			{ icon: 'home', title: 'Niet alleen voor kinderen', text: 'Geschikt voor makers; jongere kinderen hebben eerst een kant-en-klaar robot.' },
-			{ icon: 'cart', title: 'Prijs op de dag', text: 'Geen prijs verzinnen — controleer de actuele aanbieding op amazon.nl via /go/.' },
+			{ icon: 'cart', title: 'Prijs op de dag', text: 'Geen prijs verzinnen — controleer de actuele aanbieding op Amazon.nl vóór aankoop.' },
 		],
 		conclusion:
 			'Zonder smart-home-hub is dit doosje pas zinvol na <a href="/nl/eerste-stappen-esp32-esphome-homey-pro/">ESPHome en Homey</a>; met hub wordt het een goed tweede project na een Plant Monitor of temperatuursensor.',

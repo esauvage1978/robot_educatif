@@ -23,6 +23,8 @@ for (const [urlPath, cfg] of Object.entries(LOT_L01_PATHS)) {
 		for (const sel of cfg.stripSelectors) {
 			if (sel === 'nav.breadcrumb') raw = raw.replace(/<nav class="breadcrumb"[\s\S]*?<\/nav>\s*/i, '');
 			if (sel === 'div.article-toc') raw = raw.replace(/<div class="article-toc"[\s\S]*?<\/div>\s*/i, '');
+			if (sel === 'blockquote.direct-answer')
+				raw = raw.replace(/^> \*\*Direct answer[\s\S]*?\n\n/m, '');
 		}
 	}
 	const parsed = matter(raw);

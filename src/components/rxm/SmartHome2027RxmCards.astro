@@ -5,7 +5,68 @@ import { withBase } from '../../lib/siteUrl';
 import { rxmDisplayPrice } from '../../lib/rxmDisplayPrice.mjs';
 import { amazonListingUrl } from '../../lib/amazonMarket.mjs';
 
-const market = 'us';
+interface Props {
+	market?: string;
+	locale?: string;
+}
+
+const { market = 'us', locale = 'en' } = Astro.props;
+
+const UI = {
+	en: {
+		title: 'Recommended gear (partner links)',
+		forWho: 'Who is it for?',
+		strengths: 'Strengths',
+		toKnow: 'Good to know',
+		cta: (hasPrice: boolean) => (hasPrice ? 'See the offer on Amazon' : 'See price on Amazon'),
+		checked: 'Checked on',
+		store: 'on Amazon.com',
+	},
+	fr: {
+		title: 'Matériel recommandé (liens partenaires)',
+		forWho: 'Pour qui ?',
+		strengths: 'Points forts',
+		toKnow: 'À savoir',
+		cta: (hasPrice: boolean) => (hasPrice ? "Voir l'offre sur Amazon" : 'Voir le prix sur Amazon'),
+		checked: 'Relevé le',
+		store: 'sur Amazon.fr',
+	},
+	de: {
+		title: 'Empfohlenes Material (Partnerlinks)',
+		forWho: 'Für wen?',
+		strengths: 'Stärken',
+		toKnow: 'Gut zu wissen',
+		cta: (hasPrice: boolean) => (hasPrice ? 'Angebot auf Amazon' : 'Preis auf Amazon'),
+		checked: 'Stand',
+		store: 'auf Amazon.de',
+	},
+	es: {
+		title: 'Material recomendado (enlaces de afiliado)',
+		forWho: '¿Para quién?',
+		strengths: 'Ventajas',
+		toKnow: 'A tener en cuenta',
+		cta: (hasPrice: boolean) => (hasPrice ? 'Ver oferta en Amazon' : 'Ver precio en Amazon'),
+		checked: 'Consultado el',
+		store: 'en Amazon.es',
+	},
+	it: {
+		title: 'Materiale consigliato (link affiliati)',
+		forWho: 'Per chi?',
+		strengths: 'Punti di forza',
+		toKnow: 'Da sapere',
+		cta: (hasPrice: boolean) => (hasPrice ? "Vedi l'offerta su Amazon" : 'Vedi prezzo su Amazon'),
+		checked: 'Rilevato il',
+		store: 'su Amazon.it',
+	},
+}[locale] || {
+	title: 'Recommended gear (partner links)',
+	forWho: 'Who is it for?',
+	strengths: 'Strengths',
+	toKnow: 'Good to know',
+	cta: (hasPrice: boolean) => (hasPrice ? 'See the offer on Amazon' : 'See price on Amazon'),
+	checked: 'Checked on',
+	store: 'on Amazon',
+};
 const items = [
 	{
 		id: 'ha-green',
@@ -63,11 +124,11 @@ function amazonHref(asin: string) {
 	<div class="rx rxm-h">
 		<h2 class="st v" id="en-gear-rxm-title">
 			<span class="st-bubble"><RxmIcon name="ti-cart" /></span>
-			<span class="st-band">Recommended gear (partner links)</span>
+			<span class="st-band">{UI.title}</span>
 			<svg class="sparks" viewBox="0 0 20 28" aria-hidden="true"><use href="#rxc-ti-sparks" /></svg>
 		</h2>
 	</div>
-	<AffiliateDisclosure variant="compact" locale="en" />
+	<AffiliateDisclosure variant="compact" locale={locale === 'fr' ? 'fr' : locale === 'de' ? 'de' : locale === 'es' ? 'es' : locale === 'it' ? 'it' : 'en'} />
 	<div class="rx rx-cq">
 		<div class="cmp rx-cmp5">
 			{items.map((item, index) => {
@@ -87,15 +148,15 @@ function amazonHref(asin: string) {
 							<img src={withBase(item.image)} alt={item.alt} width="600" height="600" loading="lazy" decoding="async" data-nozoom />
 							<div class="feat">
 								<div>
-									<h5><RxmIcon name="i-kid" /><span>Who is it for?</span></h5>
+									<h5><RxmIcon name="i-kid" /><span>{UI.forWho}</span></h5>
 									<p>{item.forWho}</p>
 								</div>
 								<div>
-									<h5><RxmIcon name="i-star" /><span>Strengths</span></h5>
+									<h5><RxmIcon name="i-star" /><span>{UI.strengths}</span></h5>
 									<p>{item.strengths}</p>
 								</div>
 								<div>
-									<h5><RxmIcon name="i-info" /><span>Good to know</span></h5>
+									<h5><RxmIcon name="i-info" /><span>{UI.toKnow}</span></h5>
 									<p>{item.toKnow}</p>
 								</div>
 							</div>
@@ -107,15 +168,15 @@ function amazonHref(asin: string) {
 										<RxmIcon name="i-tag" />
 										<span>
 											<b>{priceLabel}</b>
-											<small>on Amazon.com</small>
+											<small>{UI.store}</small>
 										</span>
 									</span>
-									{date && <span class="when">Checked on {date}</span>}
+									{date && <span class="when">{UI.checked} {date}</span>}
 								</>
 							)}
 							<a class="cta v" href={href} target="_blank" rel="sponsored nofollow noopener" data-go="amazon">
 								<RxmIcon name="i-cart" />
-								<span>{hasPrice ? 'See the offer on Amazon' : 'See price on Amazon'}</span>
+								<span>{UI.cta(hasPrice)}</span>
 								<RxmIcon name="i-cr" />
 							</a>
 						</div>

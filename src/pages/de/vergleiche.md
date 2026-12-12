@@ -31,7 +31,7 @@ faq:
       Beim ersten Lernroboter: <a href="/de/mbot-vs-mbot2/">mBot vs mBot2</a>. Für einen Heimserver: <a
       href="/de/raspberry-pi-3-vs-4-vs-5/">Raspberry Pi 3 vs 4 vs 5</a>.
   - question: Sind die Preise live?
-    answer: Robot-Seiten nutzen /go/-Links und Suchlinks — den Endpreis auf Amazon.de vor der Bestellung kontrollieren.
+    answer: Die angezeigten Preise sind Tagesstände — den Endpreis auf Amazon.de vor der Bestellung kontrollieren.
   - question: Decken die Vergleiche LEGO SPIKE ab?
     answer: >-
       Ja, unter anderem <a href="/de/lego-education-computer-science-ai-2026-spike-prime-alternativen/">Alternativen zu

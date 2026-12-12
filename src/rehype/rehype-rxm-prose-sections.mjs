@@ -3,12 +3,14 @@
  */
 import { visit } from 'unist-util-visit';
 import { pickRxmProseIcon } from '../lib/rxmProseIcons.mjs';
+import { isLotL01RxmSourceFile } from '../data/lotL01ComparatifReprisePaths.mjs';
 
 const RXM_PROSE_PATH_RE =
-	/(quel-robot-acheter-enfant-5-ans-guide-achat|mbot2-vs-cyberpi|c-arduino-boucles-timing|smart-home-2027-home-assistant-homey-jeedom-alexa)/i;
+	/(quel-robot-acheter-enfant-5-ans-guide-achat|mbot2-vs-cyberpi|c-arduino-boucles-timing|smart-home-2027-home-assistant-homey-jeedom-alexa|maison-connectee-2027-comparatif)/i;
 
 function shouldTransform(file) {
 	const p = file?.path || file?.history?.[0] || '';
+	if (isLotL01RxmSourceFile(p)) return true;
 	return RXM_PROSE_PATH_RE.test(p);
 }
 

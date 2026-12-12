@@ -24,6 +24,11 @@ import { withImageVersion } from '../lib/imageVersion';
 import { getIllustration } from '../lib/illustration';
 import { resolveArticleOgImage } from '../lib/articleOgImage.mjs';
 import { isArticleRefonte } from '../lib/articleRefonte.mjs';
+import { useLotL01RxmVisual } from '../lib/lotL01RxmVisual.mjs';
+import { smartHome2027Context } from '../lib/smartHome2027Page.mjs';
+import RxmStyles from '../components/rxm/RxmStyles.astro';
+import RxmSprite from '../components/rxm/RxmSprite.astro';
+import SmartHome2027RxmCards from '../components/rxm/SmartHome2027RxmCards.astro';
 
 type Props = CollectionEntry<'domotique'>['data'] & {
 	articleSlug: string;
@@ -74,6 +79,9 @@ const articleStructure = structureFromFrontmatter({
 const faqSchemaMerged = mergeFaqSchema(faqFrontmatter, faqSchema);
 const articleRefonte = isArticleRefonte({ slug: articleSlug, pathname: Astro.url.pathname, frontmatter: { articleTheme } });
 const _pp = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
+const _np = _pp.endsWith('/') ? _pp : `${_pp}/`;
+const rxmVisual = useLotL01RxmVisual({ pathname: _np, slug: articleSlug, frontmatter: { articleTheme } });
+const smartHome2027 = smartHome2027Context(_np);
 const _m = /^\/(en|uk|ca|de|it|es|nl)(\/|$)/.exec(_pp);
 const pageLang = (_m ? (_m[1] === 'uk' || _m[1] === 'ca' ? 'en' : _m[1]) : 'fr') as 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
 const badgeTx: Record<string, Record<string, string>> = {
@@ -134,6 +142,7 @@ const noelHref = NOEL_PATHS.fr;
 			]}
 		/>
 		<StructuredDataFaq items={faqSchemaMerged} />
+		{rxmVisual && <RxmStyles />}
 		<style>
 			main {
 				width: 100%;
@@ -224,7 +233,7 @@ const noelHref = NOEL_PATHS.fr;
 			}
 		</style>
 	</head>
-	<body class:list={['guide-tpl-body', articleRefonte && 'article-refonte--on']}>
+	<body class:list={['guide-tpl-body', articleRefonte && 'article-refonte--on', rxmVisual && 'catalog-pilot']}>
 		<Header />
 		<DomotiqueSubNav currentCategory={subnavCategory} />
 		
@@ -240,6 +249,7 @@ const noelHref = NOEL_PATHS.fr;
 			engageUrl={withBase(selfPath)}
 			engageTitle={shareTitle ?? title}
 			engageDescription={shareDescription ?? description}
+			rxmVisual={rxmVisual}
 		>
 			<Fragment slot="breadcrumb">
 				<div class="gt-breadcrumb">
@@ -272,19 +282,26 @@ const noelHref = NOEL_PATHS.fr;
 					<GuideOfferRail offer={reviewOffer} />
 				</Fragment>
 			)}
-			{gscIntent && !gscIntent.skipInjectPick && (
+			{(smartHome2027 && rxmVisual) || (gscIntent && !gscIntent.skipInjectPick) ? (
 				<Fragment slot="afterPoints">
-					<GscIntentCta config={gscIntent} phase="pick" />
+					{smartHome2027 && rxmVisual && (
+						<SmartHome2027RxmCards market={smartHome2027.market} locale={smartHome2027.locale} />
+					)}
+					{gscIntent && !gscIntent.skipInjectPick && (
+						<GscIntentCta config={gscIntent} phase="pick" rxmVisual={rxmVisual} />
+					)}
 				</Fragment>
+			) : null}
+			{gscIntent && !gscIntent.skipInjectTable && (
+				<GscIntentCta config={gscIntent} phase="table" rxmVisual={rxmVisual} />
 			)}
-			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
 			<PartenaireNoelEncarts />
 			<slot />
 			{gscIntent && !gscIntent.skipInjectConclusion && (
-				<GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />
+				<GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} rxmVisual={rxmVisual} />
 			)}
 		</ArticleTemplateShell>
-		
+		{rxmVisual && <RxmSprite />}
 		<Footer />
 	</body>
 </html>

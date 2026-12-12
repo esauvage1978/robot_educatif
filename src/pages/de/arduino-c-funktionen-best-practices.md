@@ -1,8 +1,29 @@
 ---
 layout: ../../layouts/DePost.astro
-title: "Arduino C Lektion 5: Funktionen, Modularität und gute Praktiken"
-description: "Funktionen Arduino: Scope, DRY, lesbarer Code, Globale vermeiden. 20 Übungen mit Lösungen."
-updated: "31. Oktober 2026"
+title: 'Arduino C Lektion 5: Funktionen, Modularität und gute Praktiken'
+description: 'Funktionen Arduino: Scope, DRY, lesbarer Code, Globale vermeiden. 20 Übungen mit Lösungen.'
+updated: 31. Oktober 2026
+answer30: >-
+  Bündeln Sie wiederholten Code in <strong>Funktionen mit Parametern</strong> statt Copy-Paste in <code>loop()</code> —
+  so bleibt mBot oder Roboterwagen lesbar, wenn Sensoren dazukommen.
+points:
+  - icon: tools
+    title: Eine Aufgabe pro Funktion
+    text: 'Sensor lesen, entscheiden, handeln — drei kurze Funktionen schlagen eine lange Schleife.'
+  - icon: bolt
+    title: Parameter
+    text: Abstände oder Pins übergeben; Globals am Anfang möglichst vermeiden.
+  - icon: check
+    title: DRY
+    text: Zweimal derselbe Block gehört in eine Hilfsfunktion.
+  - icon: child
+    title: Roboter-Kontext
+    text: Ultraschall-Stopp und Linienfolger teilen Muster — in mehreren Lektionen wiederverwenden.
+conclusion: >-
+  Schließen Sie zuerst Lektion 4 (<a href="/de/arduino-c-schleifen-timing/">Schleifen und Timing</a>) ab, wenn
+  <code>millis()</code> noch neu wirkt — Funktionen bauen darauf auf.
+structureSkip:
+  - faq
 ---
 
 ![Arduino-Uno-Platine schräg fotografiert — die Platine, auf der diese Funktionsübungen laufen](/images/lot2/arduino-uno-perspective.webp)

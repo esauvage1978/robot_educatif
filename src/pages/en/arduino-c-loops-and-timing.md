@@ -1,18 +1,41 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "Arduino C: loops and timing (delay vs millis)"
-description: "Arduino for and while loops, counters, and timing: delay blocks the robot, millis does not. Twenty corrected exercises on beeps, sensors and cadence."
-updated: "2 November 2026"
+title: 'Arduino C: loops and timing (delay vs millis)'
+description: >-
+  Arduino for and while loops, counters, and timing: delay blocks the robot, millis does not. Twenty corrected exercises
+  on beeps, sensors and cadence.
+updated: 2 November 2026
 faqSchema:
-  - question: "Why is delay() a problem on a robot?"
-    answer: "delay() is simple, but it blocks the whole program. A robot that runs delay(5000) cannot read its sensors for five seconds, so it cannot react to an obstacle. A while loop inside loop() can keep rereading sensors."
-  - question: "How does millis() time an action without blocking?"
-    answer: "Store last, the previous instant, and act when now - last is at least the period. loop() keeps running between ticks, so a blink or a beep can happen while buttons are still read."
+  - question: Why is delay() a problem on a robot?
+    answer: >-
+      delay() is simple, but it blocks the whole program. A robot that runs delay(5000) cannot read its sensors for five
+      seconds, so it cannot react to an obstacle. A while loop inside loop() can keep rereading sensors.
+  - question: How does millis() time an action without blocking?
+    answer: >-
+      Store last, the previous instant, and act when now - last is at least the period. loop() keeps running between
+      ticks, so a blink or a beep can happen while buttons are still read.
+answer30: >-
+  On a robot, a <code>while</code> loop rereads sensors continuously; <code>delay()</code> blocks the whole sketch;
+  <code>millis()</code> cadences blinks or beeps <strong>without</strong> freezing buttons.
+points:
+  - icon: bolt
+    title: delay() is blocking
+    text: Five seconds of delay means five seconds without obstacle detection.
+  - icon: tools
+    title: millis() for cadence
+    text: Compare now to last action without stopping loop().
+  - icon: check
+    title: Counters
+    text: for and while to repeat measurements or cap retries.
+  - icon: child
+    title: mBot lessons
+    text: Exercises reuse ultrasonic and buttons from classroom robots.
+conclusion: >-
+  When <code>millis()</code> feels stable, move to <a href="/en/arduino-c-functions-best-practices/">functions and
+  modularity</a> so loop() does not duplicate the same blocks.
+structureSkip:
+  - faq
 ---
-
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/arduino-c/">Arduino C</a> · Lesson 4 — loops and timing</nav>
-
-> **Direct answer (November 2026)** — In robotics, a **`while`** loop inside **`loop()`** rereads the sensors continuously; **`delay()`** is simple but **blocks** the whole program; **`millis()`** lets a blink or a beep happen **without** freezing the reading of the buttons.
 
 ![mBot / Arduino setup for timing exercises](/images/products/mbot.webp)
 

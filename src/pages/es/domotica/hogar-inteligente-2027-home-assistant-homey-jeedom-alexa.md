@@ -1,45 +1,45 @@
 ---
-layout: ../../../layouts/EnPost.astro
-title: "Hogar inteligente 2027: comparativa Home Assistant, Homey, Jeedom y Alexa"
-description: "Comparativa 2027: Home Assistant, Homey Pro, Jeedom y Alexa/Google. Coste, datos en local, protocolos y facilidad para elegir el hub adecuado antes de…"
-updated: "28 de octubre de 2026"
+layout: ../../../layouts/EsPost.astro
+heroImage: /images/illustrations/home-assistant-green-vs-raspberry-pi-5.webp
+title: 'Hogar inteligente 2027: comparativa Home Assistant, Homey, Jeedom y Alexa'
+description: >-
+  Comparativa 2027: Home Assistant, Homey Pro, Jeedom y Alexa/Google. Coste, datos en local, protocolos y facilidad para
+  elegir el hub adecuado antes de…
+updated: 28 de octubre de 2026
+answer30: >-
+  <strong>Home Assistant</strong> para control local abierto; <strong>Homey</strong> para el día a día multi-protocolo;
+  <strong>Jeedom</strong> si vives en plugins; <strong>Alexa/Google</strong> cuando la voz importa más que la
+  privacidad.
+points:
+  - icon: home
+    title: Datos en casa
+    text: Compare qué funciona sin nube obligatoria y qué exige cuenta en EE. UU.
+  - icon: cart
+    title: Coste total
+    text: 'Cuentan la caja, dongles, suscripciones y el tiempo de instalación.'
+  - icon: wifi
+    title: Protocolos
+    text: 'Zigbee, Thread, Matter y Z-Wave según los dispositivos que ya tiene.'
+  - icon: tools
+    title: Nivel DIY
+    text: ESP32 y YAML no suponen el mismo esfuerzo que una app tipo Homey.
+conclusion: >-
+  Si le gustan YAML, MQTT y sus datos en local, <strong>Home Assistant</strong> (Green o Pi) sigue siendo el hub a largo
+  plazo. <strong>Homey Pro</strong> cuando toda la familia necesita una app pulida. <strong>Jeedom</strong> si ya piensa
+  en plugins. <strong>Alexa o Google</strong> solo si los atajos de voz pesan más que el control local.
+faq:
+  - question: ¿Migrar desde Alexa?
+    answer: >-
+      Planifique <strong>una habitación o protocolo cada vez</strong>. Alexa puede quedarse como voz frontal mientras
+      Home Assistant o Homey gobiernan. Vea la <a href="/es/domotica/home-assistant-jeedom-homey-cual-hub/">comparativa
+      de hubs</a>.
+  - question: ¿Suscripción Homey?
+    answer: >-
+      <strong>Homey Pro</strong> automatiza en local sin cuota cloud obligatoria. Algunas apps de terceros son de pago —
+      compruebe antes de calefacción o seguridad.
+  - question: ¿Matter en 2027?
+    answer: 'Matter facilita accesorios nuevos, pero no sustituye coordinadores Zigbee o Z-Wave ya desplegados.'
 ---
-
-<section class="re-dom-gear-2027">
-<h2>⚡ Material recomendado y ofertas (edición 2026–2027)</h2>
-<p class="re-dom-gear-lead">Matter 1.6, Home Assistant, Zigbee — enlaces Amazon afiliados (edición 2026–2027).</p>
-<div class="tableau empile">
-<table>
-<thead><tr>
-<th>Producto</th><th>Uso</th><th>Precio orientativo</th><th></th>
-</tr></thead><tbody>
-<tr>
-<td data-label="Producto"><span class="td-val">Home Assistant Green</span></td>
-<td data-label="Uso">Hub HA local</td>
-<td data-label="Precio orientativo"><span class="td-val" data-amazon-price="1">Ver el precio del día</span></td>
-<td data-label=""><a href="https://www.amazon.es/dp/B0CXVKSG19?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank">Ver oferta →</a></td>
-</tr>
-<tr>
-<td data-label="Producto"><span class="td-val">SONOFF ZBDongle-E</span></td>
-<td data-label="Uso">Coordinador Zigbee</td>
-<td data-label="Precio orientativo"><span class="td-val" data-amazon-price="1">21,99 €</span></td>
-<td data-label=""><a class="btn btn-action btn-sm" href="https://www.amazon.es/dp/B0B6P22YJC?tag=roboteducat07-21" data-amazon-query="SONOFF ZBDongle-E" data-amazon-query="SONOFF ZBDongle-E" target="_blank" rel="sponsored nofollow noopener">Ver oferta →</a></td>
-</tr>
-<tr>
-<td data-label="Producto"><span class="td-val">Aqara FP2 / mmWave</span></td>
-<td data-label="Uso">Presencia mmWave</td>
-<td data-label="Precio orientativo"><span class="td-val">Presence sensor ≈ 45–90 €</span></td>
-<td data-label=""><a href="https://www.amazon.es/dp/B0BSXCLR8R?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank">Ver oferta →</a></td>
-</tr>
-<tr>
-<td data-label="Producto"><span class="td-val">Tapo P110M Matter</span></td>
-<td data-label="Uso">Enchufe Matter</td>
-<td data-label="Precio orientativo"><span class="td-val">Matter plug ≈ 18–35 €</span></td>
-<td data-label=""><a href="https://www.amazon.es/dp/B0CDCLMC6W?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank">Ver oferta →</a></td>
-</tr>
-</tbody></table></div>
-<p class="re-dom-gear-note">Verify price and stock · affiliate links.</p>
-</section>
 
 *También en [Francés](/domotique/maison-connectee-2027-comparatif-home-assistant-homey-jeedom-alexa/).*
 

@@ -27,6 +27,7 @@ import { gscIntentForPath } from '../lib/gscIntentPages.mjs';
 import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
 import { isArticleRefonte } from '../lib/articleRefonte.mjs';
 import { useLotL01RxmVisual } from '../lib/lotL01RxmVisual.mjs';
+import { smartHome2027Context } from '../lib/smartHome2027Page.mjs';
 import RxmStyles from '../components/rxm/RxmStyles.astro';
 import RxmSprite from '../components/rxm/RxmSprite.astro';
 import SmartHome2027RxmCards from '../components/rxm/SmartHome2027RxmCards.astro';
@@ -84,7 +85,8 @@ const noelHref =
 	] || NOEL_PATHS.en;
 const faqSchemaMerged = mergeFaqSchema(fm.faq, fm.faqSchema);
 const rxmVisual = useLotL01RxmVisual({ pathname: _n, slug: articleSlug, frontmatter: fm });
-const isSmartHome2027 = _n.includes('smart-home-2027-home-assistant-homey-jeedom-alexa');
+const smartHome2027 = smartHome2027Context(_n);
+const isSmartHome2027 = Boolean(smartHome2027);
 ---
 <html lang={pageLang === 'nl' ? 'nl' : htmlLang}>
 	<head>
@@ -343,7 +345,9 @@ const isSmartHome2027 = _n.includes('smart-home-2027-home-assistant-homey-jeedom
 			<HubEssentials />
 			{(gscIntent && !gscIntent.skipInjectPick) || isSmartHome2027 ? (
 				<Fragment slot="afterPoints">
-					{isSmartHome2027 && rxmVisual && <SmartHome2027RxmCards />}
+					{isSmartHome2027 && rxmVisual && smartHome2027 && (
+						<SmartHome2027RxmCards market={smartHome2027.market} locale={smartHome2027.locale} />
+					)}
 					{gscIntent && !gscIntent.skipInjectPick && (
 						<GscIntentCta config={gscIntent} phase="pick" rxmVisual={rxmVisual} />
 					)}

@@ -21,7 +21,7 @@ points:
     text: Geschikt voor makers; jongere kinderen hebben eerst een kant-en-klaar robot.
   - icon: cart
     title: Prijs op de dag
-    text: Geen prijs verzinnen — controleer de actuele aanbieding op amazon.nl via /go/.
+    text: Geen prijs verzinnen — controleer de actuele aanbieding op Amazon.nl vóór aankoop.
 conclusion: >-
   Zonder smart-home-hub is dit doosje pas zinvol na <a href="/nl/eerste-stappen-esp32-esphome-homey-pro/">ESPHome en
   Homey</a>; met hub wordt het een goed tweede project na een Plant Monitor of temperatuursensor.

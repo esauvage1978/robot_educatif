@@ -200,9 +200,12 @@ export const GSC_INTENT_KEYS = {
 			{ id: 'mbot2', badge: 'Rolling robot' },
 			{ id: 'cyberpi', badge: 'Wi-Fi board' },
 		],
-		table: [],
+		table: [
+			{ id: 'mbot2', badge: 'Rolling robot' },
+			{ id: 'cyberpi', badge: 'Wi-Fi board' },
+		],
 		conclusion: { id: 'mbot2', badge: 'Demo pick' },
-		skipInjectTable: true,
+		skipInjectTable: false,
 		skipInjectConclusion: true,
 	},
 };
@@ -259,4 +262,6 @@ export const GSC_INTENT_PATHS = {
 	'/en/smart-home/robot-vacuum-navigation-lidar-camera-gyro/': 'vacuum-nav',
 	'/mbot2-vs-cyberpi-comparatif/': 'mbot2-vs-cyberpi',
 	'/en/mbot2-vs-cyberpi/': 'mbot2-vs-cyberpi-en',
+	'/ca/mbot2-vs-cyberpi/': 'mbot2-vs-cyberpi-en',
+	'/uk/mbot2-vs-cyberpi/': 'mbot2-vs-cyberpi-en',
 };

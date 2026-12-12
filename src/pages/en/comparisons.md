@@ -24,7 +24,7 @@ points:
     text: 'Each article states which option fits a named scenario (home, class, smart home).'
   - icon: cart
     title: Prices move
-    text: Affiliate /go/ links — confirm price and kit name on your Amazon store before paying.
+    text: Confirm price and exact kit name on your Amazon store before paying.
   - icon: wifi
     title: Software path
     text: 'CyberPi, mCore, Scratch, Python: the comparison spells out what installs on day one.'
@@ -41,7 +41,7 @@ faq:
       href="/en/raspberry-pi-3-vs-4-vs-5/">Raspberry Pi 3 vs 4 vs 5</a>, then <a
       href="/en/smart-home/home-assistant-green-vs-raspberry-pi-5/">Green vs Pi 5</a>.
   - question: Are prices in the comparisons live?
-    answer: Robot pages use affiliate /go/ links; confirm price and kit name on Amazon before checkout.
+    answer: Prices are checked on publication day — confirm price and kit name on Amazon before checkout.
   - question: LEGO classroom kits?
     answer: >-
       See <a href="/en/lego-education-computer-science-ai-2026-spike-prime-alternatives/">SPIKE Prime alternatives</a>
