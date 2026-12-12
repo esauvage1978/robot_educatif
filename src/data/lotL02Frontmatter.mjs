@@ -314,6 +314,7 @@ export const LOT_L02_PATHS = {
 	},
 	'/en/mbot-vs-lego-robot/': {
 		file: 'src/pages/en/mbot-vs-lego-robot.md',
+		heroImage: '/images/illustrations/mbot-vs-lego-robot-lequel-est-le-meilleur.webp',
 		legacyStrip: 'mbot-lego',
 		answer30:
 			'Pick <strong>LEGO SPIKE</strong> when the child lives for bricks and FLL-style builds; pick <strong>mBot / mBot2</strong> for a compact rolling robot, a documented mBlock path, and often a lower entry price.',
@@ -342,6 +343,7 @@ export const LOT_L02_PATHS = {
 	},
 	'/de/mbot-vs-lego-roboter/': {
 		file: 'src/pages/de/mbot-vs-lego-roboter.md',
+		heroImage: '/images/illustrations/mbot-vs-lego-robot-lequel-est-le-meilleur.webp',
 		legacyStrip: 'mbot-lego',
 		answer30:
 			'<strong>LEGO SPIKE</strong>, wenn das Kind für Steine und FLL lebt; <strong>mBot / mBot2</strong> für einen kompakten Rollroboter, dokumentiertes mBlock und oft niedrigeren Einstiegspreis.',
@@ -361,6 +363,7 @@ export const LOT_L02_PATHS = {
 	},
 	'/es/mbot-vs-lego-robot/': {
 		file: 'src/pages/es/mbot-vs-lego-robot.md',
+		heroImage: '/images/illustrations/mbot-vs-lego-robot-lequel-est-le-meilleur.webp',
 		legacyStrip: 'mbot-lego',
 		answer30:
 			'<strong>LEGO SPIKE</strong> si el niño vive para las piezas y el estilo FLL; <strong>mBot / mBot2</strong> para un robot rodante compacto, mBlock documentado y a menudo un precio de entrada más bajo.',
@@ -380,6 +383,7 @@ export const LOT_L02_PATHS = {
 	},
 	'/it/mbot-vs-lego-robot/': {
 		file: 'src/pages/it/mbot-vs-lego-robot.md',
+		heroImage: '/images/illustrations/mbot-vs-lego-robot-lequel-est-le-meilleur.webp',
 		legacyStrip: 'mbot-lego',
 		answer30:
 			'<strong>LEGO SPIKE</strong> se il bambino vive per i mattoncini e lo stile FLL; <strong>mBot / mBot2</strong> per un robot compatto che rotola, mBlock documentato e spesso prezzo d’ingresso più basso.',
@@ -399,6 +403,7 @@ export const LOT_L02_PATHS = {
 	},
 	'/nl/mbot-vs-lego-robot/': {
 		file: 'src/pages/nl/mbot-vs-lego-robot.md',
+		heroImage: '/images/illustrations/mbot-vs-lego-robot-lequel-est-le-meilleur.webp',
 		legacyStrip: 'mbot-lego',
 		answer30:
 			'Kies <strong>LEGO SPIKE</strong> als uw kind vooral wil bouwen; kies <strong>mBot / mBot2</strong> voor een compacte rijdrobot, mBlock en vaak een lagere instapprijs.',

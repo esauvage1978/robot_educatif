@@ -32,6 +32,7 @@ faq:
     answer: Nur gebraucht; bei Neuanschaffung eher mBot2.
   - question: FLL?
     answer: <a href="/alternatives-lego-spike-comparatif-2026/">SPIKE-Alternativen (FR)</a>.
+heroImage: /images/illustrations/mbot-vs-lego-robot-lequel-est-le-meilleur.webp
 ---
 
 Einige Links auf dieser Seite sind Affiliate-Links. Beim Kauf darüber kann eine Provision anfallen — ohne Mehrkosten für Sie. Genannte Preise sind **Richtwerte DE/EU** — beim Händler prüfen; Packungsinhalt und Verfügbarkeit können abweichen.

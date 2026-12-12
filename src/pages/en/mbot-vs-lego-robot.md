@@ -34,6 +34,7 @@ faq:
     answer: >-
       SPIKE Prime left direct sale—see <a href="/en/lego-spike-alternatives-2026/">SPIKE alternatives</a> and reseller
       budgets.
+heroImage: /images/illustrations/mbot-vs-lego-robot-lequel-est-le-meilleur.webp
 ---
 
 Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. Prices mentioned below are indicative catalogue history; always **check seller / currency in your country** and pack contents on the shop page.

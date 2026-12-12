@@ -29,6 +29,7 @@ faq:
     answer: Solo de segunda mano; hoy mejor mBot2 nuevo.
   - question: ¿FLL?
     answer: <a href="/alternatives-lego-spike-comparatif-2026/">Alternativas SPIKE (FR)</a>.
+heroImage: /images/illustrations/mbot-vs-lego-robot-lequel-est-le-meilleur.webp
 ---
 
 Algunos enlaces de esta página son de afiliados. Si compras a través de ellos, podemos recibir una comisión sin coste extra para ti. Los precios citados son orientativos para **España / UE** (2026); comprueba siempre el precio actual y el contenido del pack en Amazon.es u otra tienda.
