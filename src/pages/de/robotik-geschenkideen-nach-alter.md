@@ -1,8 +1,41 @@
 ---
 layout: ../../layouts/DePost.astro
-title: "Robotik-Geschenke nach Alter: Weihnachten, Geburtstag, Schulstart"
-description: "Was sich zwischen Weihnachten, Geburtstag und Schulstart ändert. Die Euro-Preise sind eine Amazon.fr-Lesung vom 6. November 2026, kein deutscher Ladenpreis."
-updated: "12. November 2026"
+title: 'Robotik-Geschenke nach Alter: Weihnachten, Geburtstag, Schulstart'
+description: >-
+  Was sich zwischen Weihnachten, Geburtstag und Schulstart ändert. Die Euro-Preise sind eine Amazon.fr-Lesung vom 6.
+  November 2026, kein deutscher Ladenpreis.
+updated: 12. November 2026
+answer30: >-
+  Passen Sie das Geschenk an <strong>Alter</strong> und <strong>Erwachsenenzeit am ersten Tag</strong> an:
+  bildschirmfrei für 5–7, <strong>mBot</strong> ab 8 mit PC — kein großes Kit, das in der Ecke bleibt.
+points:
+  - icon: child
+    title: Alter statt Etikett
+    text: 'Lesen, Ausdauer und Platz am Boden zählen mehr als „8–12 Jahre“.'
+  - icon: home
+    title: Raum & Ritual
+    text: Parcours oder Tisch plus eine gemeinsame Stunde verhindern Frust.
+  - icon: screen
+    title: Bildschirm
+    text: 'Heiligabend: ohne Bildschirm; Schulstart: Scratch, wenn mBlock schon installiert ist.'
+  - icon: cart
+    title: Preise
+    text: Karten zeigen bekannte Amazon.de-Angebote — Packung vor dem Kauf prüfen.
+conclusion: >-
+  Auf die Karte: <strong>PC/Tablet</strong>, Akku/USB und wer beim Setup hilft. Zehn Nutzungen schlagen ein „Teen-Kit“,
+  das einmal aufgeht. Hub: <a href="/de/bester-programmierbarer-roboter-fuer-kinder/">bester programmierbarer
+  Roboter</a>.
+faq:
+  - question: Weihnachten oder Geburtstag?
+    answer: >-
+      Heiligabend: keine langen Montage-Kits. Geburtstag: <strong>sofort spielbare</strong> Roboter (Botley, Codey
+      Rocky).
+  - question: mBot mit 7?
+    answer: >-
+      Eher ab 8 mit Erwachsenen für mBlock — sonst <a href="/de/lernroboter-5-jahre/">5 Jahre</a> oder <a
+      href="/de/lernroboter-6-jahre/">6 Jahre</a>.
+  - question: Kleines Budget?
+    answer: <a href="/robot-educatif-pas-cher-compromis/">Günstige Kompromisse (FR)</a> und Code & Go in den Altersguides.
 ---
 
 Heiligabend, die erste Schulwoche und ein Geburtstag verlangen nicht dasselbe Geschenk. Ein Karton, der am 24. zu lange zum Öffnen braucht, endet als Frust. Zum Schulstart wird der Roboter nur benutzt, wenn er schon aufgebaut und griffbereit ist. Zum Geburtstag zählt das genaue Alter: ein Geschmack (Fahrzeug, Bauen, mit oder ohne Bildschirm) schlägt ein Schild „8–12“.
@@ -11,12 +44,6 @@ Die Beträge unten sind eine Amazon.fr-Lesung vom 6. November 2026, 11:23 Uhr, i
 
 ## Wann das Geschenk wirklich benutzt wird
 
-| Faktor | Frage |
-| --- | --- |
-| Zeit eines Erwachsenen | Wer hilft am ersten Tag? |
-| Platz | Boden, Tisch oder eine Ecke des Schreibtischs? |
-| Dauer | Batterien, Teile, eine Gemeinschaft |
-| Ritual | Eine Stunde zusammen schlägt ein Gadget, das allein geöffnet wird |
 
 Die übliche Blockade ist veraltete Software oder das falsche Kabel. Die Schritte stehen in [den ersten Schritten mit mBlock](/de/erste-schritte-mblock-5/) und bei der [Installation unter Windows](/de/mblock-5-installieren-windows/). Alter: [programmierbarer Roboter](/de/bester-programmierbarer-roboter-fuer-kinder/), [ab 5](/de/lernroboter-5-jahre/), [ab 8](/de/lernroboter-8-jahre/), [ab 10](/de/lernroboter-10-jahre/).
 

@@ -1,8 +1,34 @@
 ---
 layout: ../../layouts/ItPost.astro
-title: "mBot vs robot LEGO: quale è meglio?"
-description: "mBot vs LEGO SPIKE/Mindstorms: budget, età, costruzione, software, FIRST LEGO League (FLL). Link Amazon.it."
-updated: "30 ottobre 2026"
+title: 'mBot vs robot LEGO: quale è meglio?'
+description: 'mBot vs LEGO SPIKE/Mindstorms: budget, età, costruzione, software, FIRST LEGO League (FLL). Link Amazon.it.'
+updated: 30 ottobre 2026
+answer30: >-
+  <strong>LEGO SPIKE</strong> se il bambino vive per i mattoncini e lo stile FLL; <strong>mBot / mBot2</strong> per un
+  robot compatto che rotola, mBlock documentato e spesso prezzo d’ingresso più basso.
+points:
+  - icon: tools
+    title: Costruzione vs telaio
+    text: 'SPIKE = Technic; mBot = kit piccolo, demo veloce a terra.'
+  - icon: cart
+    title: SPIKE dal 2026
+    text: LEGO non vende più SPIKE diretto — solo rivenditori.
+  - icon: child
+    title: Età
+    text: mBot dall’8 con adulto; SPIKE Essential 6–8 se disponibile.
+  - icon: wifi
+    title: Software
+    text: mBlock vs Word Blocks / Python su SPIKE.
+conclusion: >-
+  Nessun vincitore assoluto: fan di Technic → cercare SPIKE; obiettivo <strong>robot che si muove questa
+  settimana</strong> → <strong>mBot2</strong>. Costruire o <strong>programmare un percorso</strong>?
+faq:
+  - question: SPIKE o mBot a 8 anni?
+    answer: <strong>mBot</strong> per muoversi in fretta — <a href="/it/mbot-recensione-vale-la-pena/">recensione mBot</a>.
+  - question: Mindstorms 51515?
+    answer: Solo usato; oggi meglio mBot2 nuovo.
+  - question: FLL?
+    answer: <a href="/alternatives-lego-spike-comparatif-2026/">Alternative SPIKE (FR)</a>.
 ---
 
 Alcuni link di questa pagina sono di affiliazione. Se acquisti tramite questi link possiamo ricevere una commissione senza costi aggiuntivi per te. I prezzi sono **indicativi su Amazon.it / UE (ottobre 2026)**; verifica sempre prezzo e contenuto del pacco.

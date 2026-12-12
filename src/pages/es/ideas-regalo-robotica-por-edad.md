@@ -1,8 +1,38 @@
 ---
 layout: ../../layouts/EsPost.astro
-title: "Ideas de regalo de robótica por edad: Navidad, cumpleaños, vuelta al cole"
-description: "Qué cambia entre Navidad, un cumpleaños y la vuelta al cole. Los precios en euros son una lectura de Amazon.fr del 6 de noviembre de 2026, no un precio español."
-updated: "12 de noviembre de 2026"
+title: 'Ideas de regalo de robótica por edad: Navidad, cumpleaños, vuelta al cole'
+description: >-
+  Qué cambia entre Navidad, un cumpleaños y la vuelta al cole. Los precios en euros son una lectura de Amazon.fr del 6
+  de noviembre de 2026, no un precio español.
+updated: 12 de noviembre de 2026
+answer30: >-
+  Elige según <strong>edad real</strong> y <strong>tiempo adulto el primer día</strong>: sin pantalla de 5 a 7 años,
+  <strong>mBot</strong> desde los 8 con PC — no un kit grande sin abrir.
+points:
+  - icon: child
+    title: 'Edad, no caja'
+    text: 'Lectura, paciencia y espacio en el suelo importan más que «8–12 años».'
+  - icon: home
+    title: Espacio y ritual
+    text: Recorrido o mesa más una hora juntos evitan frustración.
+  - icon: screen
+    title: Pantalla
+    text: 'Nochebuena: sin pantalla; vuelta al cole: Scratch si la app ya está instalada.'
+  - icon: cart
+    title: Precios
+    text: Tarjetas con precios Amazon.es conocidos — revisa el pack.
+conclusion: >-
+  En la tarjeta: <strong>PC/tablet compatible</strong>, pilas/USB y quién ayuda. Diez sesiones valen más que un kit
+  «ado» abierto una vez. Ver <a href="/es/mejor-robot-programable-para-ninos/">mejor robot programable</a>.
+faq:
+  - question: ¿Navidad o cumpleaños?
+    answer: 'En Nochebuena, evita montajes largos. Cumpleaños: robots <strong>listos</strong> (Botley, Codey Rocky).'
+  - question: ¿mBot a los 7?
+    answer: >-
+      Mejor desde 8 con adulto para mBlock — guías <a href="/es/robot-programable-5-anos/">5 años</a> o <a
+      href="/es/robot-programable-6-anos/">6 años</a>.
+  - question: ¿Presupuesto bajo?
+    answer: Guías por edad y souris Code & Go en el hub FR <a href="/robot-educatif-pas-cher-compromis/">pas cher</a>.
 ---
 
 La noche de Navidad, la primera semana de clase y un cumpleaños no piden el mismo regalo. Una caja que el 24 tarda demasiado acaba en frustración. En el cole el robot se usa solo si ya está montado y al alcance. En un cumpleaños la edad es precisa: un gusto (un vehículo, construir, con o sin pantalla) vale más que una etiqueta « 8-12 ».
@@ -11,12 +41,6 @@ Las cifras de abajo son una lectura de Amazon.fr del 6 de noviembre de 2026 a la
 
 ## Cuándo el regalo se usa de verdad
 
-| Factor | Pregunta |
-| --- | --- |
-| Tiempo de un adulto | ¿Quién ayuda el primer día? |
-| Espacio | ¿Suelo, mesa o un rincón del escritorio? |
-| Duración | Pilas, piezas, una comunidad |
-| Ritual | Una hora juntos vale más que un gadget abierto a solas |
 
 El bloqueo habitual es un programa desactualizado, o el cable equivocado. Los pasos están en los [primeros pasos con mBlock](/es/primeros-pasos-mblock-5/) y en la [instalación en Windows](/es/instalar-mblock-5-windows/). Edad: [5 años](/es/robot-programable-5-anos/), [8 años](/es/robot-programable-8-anos/), [10 años](/es/robot-programable-10-anos/).
 

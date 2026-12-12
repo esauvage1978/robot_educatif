@@ -1,28 +1,62 @@
 ---
-title: "mBot vs Lego robot : lequel est le meilleur ?"
-description: "mBot vs LEGO SPIKE/Mindstorms : budget, âge, construction, logiciel, FLL. Liens Amazon."
-pubDate: "2026-04-02"
-updatedDate: "2026-04-02"
-heroImage: "../../assets/blog-heroes/hero-mbot-vs.webp"
+title: 'mBot vs Lego robot : lequel est le meilleur ?'
+description: 'mBot vs LEGO SPIKE/Mindstorms : budget, âge, construction, logiciel, FLL. Liens Amazon.'
+pubDate: '2026-04-02'
+updatedDate: '2026-04-02'
+heroImage: ../../assets/blog-heroes/hero-mbot-vs.webp
 amazonPreset: lego
 categories:
-  - "Comparatif"
-  - "mBot"
-  - "Robot éducatif"
-  - "Programmation"
+  - Comparatif
+  - mBot
+  - Robot éducatif
+  - Programmation
 relatedLinks:
-  - title: "mBot vs mBot2"
-    href: "/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/"
-  - title: "Avis : faut-il acheter le mBot ?"
-    href: "/mbot-avis-faut-il-acheter-pour-un-enfant/"
-  - title: "Quel robot éducatif choisir en 2026 ?"
-    href: "/quel-robot-educatif-choisir-2026/"
-  - title: "Programmation enfant : à quel âge ?"
-    href: "/programmation-enfant-a-quel-age-commencer/"
+  - title: mBot vs mBot2
+    href: /mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/
+  - title: 'Avis : faut-il acheter le mBot ?'
+    href: /mbot-avis-faut-il-acheter-pour-un-enfant/
+  - title: Quel robot éducatif choisir en 2026 ?
+    href: /quel-robot-educatif-choisir-2026/
+  - title: 'Programmation enfant : à quel âge ?'
+    href: /programmation-enfant-a-quel-age-commencer/
 tags:
-  - "LEGO"
-  - "SPIKE"
-  - "Makeblock"
+  - LEGO
+  - SPIKE
+  - Makeblock
+answer30: >-
+  Choisissez <strong>LEGO SPIKE</strong> si l’enfant vit pour les briques et le FLL ; choisissez <strong>mBot /
+  mBot2</strong> pour un robot roulant compact, mBlock documenté en français et souvent un prix d’entrée plus bas.
+points:
+  - icon: tools
+    title: Construction vs châssis
+    text: 'SPIKE = rebuild Technic ; mBot = petit robot vissé, démo rapide au sol.'
+  - icon: cart
+    title: SPIKE hors catalogue
+    text: 'Depuis juin 2026, LEGO ne vend plus SPIKE en direct — stocks revendeurs variables.'
+  - icon: child
+    title: Âge réel
+    text: mBot dès 8 ans avec adulte ; SPIKE Essential plutôt 6–8 si encore trouvable.
+  - icon: wifi
+    title: Logiciel
+    text: mBlock (Scratch-like) vs app SPIKE Word Blocks puis Python — deux courbes distinctes.
+conclusion: >-
+  Il n’y a pas de vainqueur universel : si l’enfant montre déjà des maquettes LEGO Technic toute la journée, cherchez
+  encore du SPIKE chez un revendeur. Si l’objectif est un <strong>robot qui roule cette semaine</strong>, le
+  <strong>mBot2</strong> (ou le mBot pour budget) est le pari le plus sûr en 2026. Posez une question : veut-il surtout
+  <strong>construire</strong> ou <strong>programmer un parcours</strong> ?
+faq:
+  - question: SPIKE Essential ou mBot pour 8 ans ?
+    answer: >-
+      SPIKE si vous trouvez du stock et aimez les briques ; <strong>mBot</strong> si vous voulez un robot roulant
+      rapidement — voir <a href="/mbot-avis-faut-il-acheter-pour-un-enfant/">avis mBot</a>.
+  - question: Mindstorms 51515 encore pertinent ?
+    answer: >-
+      Occasion seulement : applis et pièces incertaines sur le long terme ; préférez du neuf mBot2 si vous achetez
+      aujourd’hui.
+  - question: Et pour un club FLL ?
+    answer: >-
+      SPIKE Prime manquait au catalogue direct — voir <a href="/alternatives-lego-spike-comparatif-2026/">alternatives
+      SPIKE</a> et budgets revendeurs.
 ---
 
 

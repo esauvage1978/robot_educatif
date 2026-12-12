@@ -1,24 +1,59 @@
 ---
-title: "Idées cadeaux robotique : Noël, anniversaire (par âge)"
-description: "Idées de cadeaux robotique par âge, pour Noël, la rentrée ou un anniversaire. Prix Amazon.fr relevés le 6 novembre 2026. Des pistes concrètes, sans gadget."
-pubDate: "2026-03-30"
-updatedDate: "2026-11-06"
-heroImage: "../../assets/mbot2/mbot2-hero.jpg"
+title: 'Idées cadeaux robotique : Noël, anniversaire (par âge)'
+description: >-
+  Idées de cadeaux robotique par âge, pour Noël, la rentrée ou un anniversaire. Prix Amazon.fr relevés le 6 novembre
+  2026. Des pistes concrètes, sans gadget.
+pubDate: '2026-03-30'
+updatedDate: '2026-11-06'
+heroImage: ../../assets/mbot2/mbot2-hero.jpg
 amazonPreset: general
 categories:
-  - "Guide"
-  - "Robot éducatif"
-  - "Cadeaux"
-  - "À partir de 8 ans"
+  - Guide
+  - Robot éducatif
+  - Cadeaux
+  - À partir de 8 ans
 relatedLinks:
-  - title: "Programmation enfant : à quel âge ?"
-    href: "/programmation-enfant-a-quel-age-commencer/"
-  - title: "Meilleur robot programmable (2026)"
-    href: "/meilleur-robot-programmable-enfant-2026/"
-  - title: "Robot pas cher : compromis"
-    href: "/robot-educatif-pas-cher-compromis/"
-  - title: "Quel robot pour 10 ans ?"
-    href: "/quel-robot-acheter-enfant-10-ans-guide-achat/"
+  - title: 'Programmation enfant : à quel âge ?'
+    href: /programmation-enfant-a-quel-age-commencer/
+  - title: Meilleur robot programmable (2026)
+    href: /meilleur-robot-programmable-enfant-2026/
+  - title: 'Robot pas cher : compromis'
+    href: /robot-educatif-pas-cher-compromis/
+  - title: Quel robot pour 10 ans ?
+    href: /quel-robot-acheter-enfant-10-ans-guide-achat/
+answer30: >-
+  Alignez le cadeau sur <strong>l’âge réel</strong> et le <strong>temps adulte</strong> du premier jour : un robot sans
+  écran pour 5–7 ans, un <strong>mBot</strong> dès 8 ans avec PC, pas un gros kit jamais déballé.
+points:
+  - icon: child
+    title: 'Âge, pas étiquette'
+    text: 'Lecture, patience et place au sol comptent plus que « 8–12 ans » sur la boîte.'
+  - icon: home
+    title: Espace et rituel
+    text: 'Prévoir un parcours ou une table, et une heure ensemble le jour J évite la frustration.'
+  - icon: screen
+    title: Écran oui/non
+    text: 'Noël le soir : privilégier sans écran ; rentrée : Scratch possible si l’appli est déjà installée.'
+  - icon: cart
+    title: Prix relevés
+    text: Les badges des cartes reprennent des tarifs Amazon.fr connus — vérifiez avant commande.
+conclusion: >-
+  Notez sur la carte : <strong>PC ou tablette compatible</strong>, piles ou USB, et qui aide au montage. Un robot
+  utilisé dix fois vaut mieux qu’un « kit 14 ans » ouvert une fois. Le hub <a
+  href="/meilleur-robot-programmable-enfant-2026/">meilleur robot programmable</a> complète selon le budget.
+faq:
+  - question: 'Noël ou anniversaire : même robot ?'
+    answer: >-
+      À Noël, évitez les kits longs à monter le soir du 24. À l’anniversaire, un modèle <strong>prêt à l’emploi</strong>
+      (Botley, Codey Rocky) marche mieux.
+  - question: Offrir un mBot à 7 ans ?
+    answer: >-
+      Plutôt vers 8 ans avec un adulte pour mBlock — sinon <a href="/quel-robot-acheter-enfant-5-ans-guide-achat/">guide
+      5 ans</a> ou <a href="/quel-robot-acheter-enfant-6-ans-guide-achat/">guide 6 ans</a>.
+  - question: Budget serré ?
+    answer: >-
+      <a href="/robot-educatif-pas-cher-compromis/">Robot pas cher : compromis</a> et souris Code & Go dans les guides
+      par âge.
 ---
 
 Noël, la rentrée ou un anniversaire n’imposent pas le même cadeau. Le soir du 24, un carton trop long à ouvrir finit en frustration. À la rentrée, le robot ne sert que s’il est déjà installé et rangé à portée de main. Pour un anniversaire, l’âge est précis : un goût (véhicule, construction, avec ou sans écran) vaut mieux que l’étiquette large « 8-12 ans » du magasin. Les prix cités viennent du relevé Amazon.fr du 6 novembre 2026, 11 h 23. Un accessoire qui n’y figure pas n’est pas chiffré.

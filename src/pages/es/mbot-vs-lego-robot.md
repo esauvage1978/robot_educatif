@@ -1,8 +1,34 @@
 ---
 layout: ../../layouts/EsPost.astro
-title: "mBot vs robot LEGO: ¿cuál es mejor?"
-description: "mBot vs LEGO SPIKE/Mindstorms: presupuesto, edad, construcción, software, FIRST LEGO League (FLL). Enlaces Amazon.es."
-updated: "30 de octubre de 2026"
+title: 'mBot vs robot LEGO: ¿cuál es mejor?'
+description: 'mBot vs LEGO SPIKE/Mindstorms: presupuesto, edad, construcción, software, FIRST LEGO League (FLL). Enlaces Amazon.es.'
+updated: 30 de octubre de 2026
+answer30: >-
+  <strong>LEGO SPIKE</strong> si el niño vive para las piezas y el estilo FLL; <strong>mBot / mBot2</strong> para un
+  robot rodante compacto, mBlock documentado y a menudo un precio de entrada más bajo.
+points:
+  - icon: tools
+    title: Construcción vs chasis
+    text: 'SPIKE = Technic; mBot = kit pequeño, demo rápida en el suelo.'
+  - icon: cart
+    title: SPIKE tras junio 2026
+    text: LEGO ya no vende SPIKE directo — stock de revendedores.
+  - icon: child
+    title: Edad
+    text: mBot desde 8 con adulto; SPIKE Essential 6–8 si hay stock.
+  - icon: wifi
+    title: Software
+    text: mBlock frente a Word Blocks y Python en SPIKE.
+conclusion: >-
+  Sin ganador universal: amantes de Technic → buscar SPIKE; objetivo <strong>robot que ruede esta semana</strong> →
+  <strong>mBot2</strong> o mBot. ¿Prefiere <strong>construir</strong> o <strong>programar un recorrido</strong>?
+faq:
+  - question: ¿SPIKE o mBot a los 8?
+    answer: <strong>mBot</strong> para rodar rápido — <a href="/es/mbot-opinion-vale-la-pena/">opinión mBot</a>.
+  - question: ¿Mindstorms 51515?
+    answer: Solo de segunda mano; hoy mejor mBot2 nuevo.
+  - question: ¿FLL?
+    answer: <a href="/alternatives-lego-spike-comparatif-2026/">Alternativas SPIKE (FR)</a>.
 ---
 
 Algunos enlaces de esta página son de afiliados. Si compras a través de ellos, podemos recibir una comisión sin coste extra para ti. Los precios citados son orientativos para **España / UE** (2026); comprueba siempre el precio actual y el contenido del pack en Amazon.es u otra tienda.
