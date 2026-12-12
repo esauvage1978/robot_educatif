@@ -139,17 +139,21 @@ const FAQ_TITLE: Record<Lang, string> = {
 			</div>
 			<div class="gt-prose prose rx-prose rxm-card">
 				<div set:html={concl.html} />
-				{conclusionPick && (
-					<div class="rxm-concl-pick-wrap">
-						<RxmConclusionPick
-							productId={conclusionPick.productId}
-							badge={conclusionPick.badge || ''}
-							lang={conclusionPick.lang}
-							market={conclusionPick.market}
-						/>
-					</div>
-				)}
 			</div>
+			{conclusionPick && (
+				<div class="rxm-concl-pick-wrap">
+					<div class="rx">
+						<div class="cmp rx-one">
+							<RxmConclusionPick
+								productId={conclusionPick.productId}
+								badge={conclusionPick.badge || ''}
+								lang={conclusionPick.lang}
+								market={conclusionPick.market}
+							/>
+						</div>
+					</div>
+				</div>
+			)}
 		</section>
 	) : (
 		<section class="gt-editorial-conclusion gsc-intent-conclusion" aria-labelledby="article-editorial-conclusion-title">

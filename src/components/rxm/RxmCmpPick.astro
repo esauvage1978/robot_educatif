@@ -1,5 +1,5 @@
 ---
-import productsData from '../../data/products.json';
+import { catalogForMarket } from '../../lib/marketProducts.mjs';
 import { MARKET_CONFIG, amazonListingUrl, marketFromPathname } from '../../lib/amazonMarket.mjs';
 import { amazonOffer, amazonSnapshot, priceMarket } from '../../lib/amazonPriceStore.mjs';
 import { withBase } from '../../lib/siteUrl';
@@ -18,7 +18,10 @@ interface Props {
 }
 
 const { productId, badge = '', index = 0, lang, market: marketProp } = Astro.props;
-const catalogMap = (productsData as Record<string, any>) || {};
+const pathnameForMarket = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
+const localeEarly = lang || pageLocaleFromPath(pathnameForMarket);
+const affiliateMarketEarly = marketProp || marketFromPathname(pathnameForMarket);
+const { catalog: catalogMap } = await catalogForMarket(affiliateMarketEarly, localeEarly);
 const product =
 	catalogMap[productId] || Object.values(catalogMap).find((p: any) => p && p.id === productId);
 if (!product) {

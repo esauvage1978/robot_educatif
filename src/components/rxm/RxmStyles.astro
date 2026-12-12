@@ -64,35 +64,65 @@ import { withBase } from '../../lib/siteUrl';
 		margin-top: 2rem;
 		border-top: 0;
 	}
-	.catalog-pilot .rxm-concl-card {
-		border: 3px solid #6b4fd4 !important;
-		border-radius: 22px;
+	/* H1 lot L04 : serif vert gt-title (PR #174), pas Space Grotesk refonte */
+	.catalog-pilot.article-refonte--on .guide-tpl .gt-title,
+	.catalog-pilot.article-refonte--on .guide-tpl .re-hero-bands .gt-title {
+		font-family: Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif !important;
+		font-weight: 700 !important;
+		color: var(--gt-green, #1f4d3a) !important;
+		letter-spacing: -0.01em !important;
+	}
+	.catalog-pilot.article-refonte--on .guide-tpl .re-hero-bands .gt-title {
+		color: #fff !important;
 	}
 	.catalog-pilot .rxm-concl-card .cmp-body {
 		display: grid;
-		grid-template-columns: minmax(0, 240px) minmax(0, 1fr);
+		grid-template-columns: minmax(0, 140px) minmax(0, 1fr);
 		gap: 1.25rem;
 		align-items: start;
-	}
-	.guide-tpl .catalog-pilot .gt-title,
-	.guide-tpl.catalog-pilot .gt-title {
-		font-family: 'Montserrat', var(--f-head, system-ui), sans-serif;
-		font-weight: 800;
-		color: #0b2545;
-		letter-spacing: -0.02em;
 	}
 	.catalog-pilot .rxm-editorial-concl .rxm-concl-pick-wrap {
 		margin-top: 1.35rem;
 		width: 100%;
 		max-width: none;
 	}
+	.catalog-pilot .rxm-editorial-concl .rxm-concl-pick-wrap .rx {
+		width: 100%;
+		max-width: none;
+	}
+	.catalog-pilot .rxm-editorial-concl .rxm-concl-pick-wrap .cmp.rx-one {
+		grid-template-columns: minmax(0, 1fr);
+		max-width: none;
+		width: 100%;
+	}
 	.catalog-pilot .rxm-editorial-concl .rxm-concl-pick-wrap .rxm-concl-card {
 		width: 100%;
 		max-width: none;
 	}
-	.catalog-pilot .rxm-editorial-concl .rxm-concl-pick-wrap .cmp-c.v {
-		display: flex;
-		flex-direction: column;
+	.catalog-pilot .rxm-editorial-concl .rxm-concl-pick-wrap .cmp-body img,
+	.catalog-pilot .gsc-intent-conclusion .cmp-body img {
+		max-width: 120px !important;
+		max-height: 120px !important;
+		width: auto !important;
+		height: auto !important;
+		margin: 0 !important;
+		object-fit: contain;
+		border: 0 !important;
+		box-shadow: none !important;
+	}
+	.catalog-pilot .rxm-editorial-concl .rxm-concl-pick-wrap svg,
+	.catalog-pilot .gsc-intent-conclusion .rxm-concl-card svg {
+		width: 20px !important;
+		height: 20px !important;
+		max-width: 20px !important;
+		max-height: 20px !important;
+		flex: none;
+	}
+	.catalog-pilot .rxm-editorial-concl .rxm-concl-pick-wrap .price svg {
+		width: 26px !important;
+		height: 26px !important;
+		max-width: 26px !important;
+		max-height: 26px !important;
 	}
 	.catalog-pilot .rxm-outro {
 		margin: 1.25rem 0 2rem;
