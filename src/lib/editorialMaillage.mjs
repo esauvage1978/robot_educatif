@@ -1,7 +1,18 @@
 import { EN_PAGES, DE_PAGES, findPair } from './i18n.mjs';
 import { detectContentLang, isSameContentLang } from './maillageLocales.mjs';
 import { humanizeUrlPath, isInvalidAnchorTitle, normalizeMaillageHref } from './maillagePageTitles.mjs';
+import fs from 'node:fs';
+import path from 'node:path';
 import { resolveRelatedThumbs } from './sidebarRelatedThumb';
+
+function publicExists(urlPath) {
+	const clean = urlPath.split('?')[0].replace(/^\//, '');
+	try {
+		return fs.existsSync(path.join(process.cwd(), 'public', clean));
+	} catch {
+		return false;
+	}
+}
 
 const LOCALE_PAGES = { en: EN_PAGES, uk: EN_PAGES, ca: EN_PAGES, de: DE_PAGES };
 
@@ -64,7 +75,11 @@ export function pickIllustratedReadAlsoCards(rawLinks, pagePath, posts, domPosts
 	const resolved = resolveRelatedThumbs(candidates, pagePath, posts, domPosts);
 	const out = [];
 	for (const card of resolved) {
-		const imgSrc = card.imgSrc || categoryThumbFallback(card.href);
+		let imgSrc = card.imgSrc;
+		if (!imgSrc || !publicExists(imgSrc)) {
+			const fb = categoryThumbFallback(card.href);
+			imgSrc = fb && publicExists(fb) ? fb : '';
+		}
 		if (!imgSrc) continue;
 		out.push({ ...card, imgSrc });
 		if (out.length >= max) break;

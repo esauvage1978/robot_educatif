@@ -97,9 +97,9 @@ const FAQ_TITLE: Record<Lang, string> = {
 )}
 
 {concl && (
-	<section class="gsc-intent-conclusion" aria-labelledby="article-editorial-conclusion-title">
+	<section class="gt-editorial-conclusion gsc-intent-conclusion" aria-labelledby="article-editorial-conclusion-title">
 		<h2 id="article-editorial-conclusion-title">{concl.title ?? CONCLUSION_TITLE[lang] ?? CONCLUSION_TITLE.fr}</h2>
-		<div set:html={concl.html} />
+		<div class="gt-editorial-conclusion__body" set:html={concl.html} />
 	</section>
 )}
 

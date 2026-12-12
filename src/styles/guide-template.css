@@ -316,6 +316,49 @@
 .guide-tpl .gt-prose > * { max-width: 100%; }
 .guide-tpl .gt-prose table { max-width: 100%; }
 
+/* Conclusion GSC dans .gt-prose : flex product-box sans postbuild massxf (aligné live / fx-concl-pilot) */
+.guide-tpl .gt-prose .gsc-intent-conclusion {
+	clear: both;
+	max-width: none;
+	width: 100%;
+}
+.guide-tpl .gsc-intent-conclusion article.product-box {
+	display: grid !important;
+	grid-template-columns: minmax(0, 240px) minmax(0, 1fr);
+	gap: 1.25rem;
+	align-items: start;
+}
+.guide-tpl .gsc-intent-conclusion article.product-box > .product-stage,
+.guide-tpl .gsc-intent-conclusion article.product-box > .product-body {
+	width: auto !important;
+	min-width: 0;
+	max-width: none;
+}
+.guide-tpl .gsc-intent-conclusion article.product-box .product-top {
+	flex-wrap: wrap;
+	align-items: flex-start;
+}
+.guide-tpl .gsc-intent-conclusion article.product-box .product-copy {
+	flex: 1 1 14rem;
+	min-width: 0;
+}
+.guide-tpl .gsc-intent-conclusion article.product-box .product-price {
+	flex: 0 0 auto;
+	min-width: 7.5rem;
+}
+.guide-tpl .gsc-intent-conclusion article.product-box .product-top {
+	display: block !important;
+}
+.guide-tpl .gsc-intent-conclusion article.product-box .product-price {
+	text-align: left !important;
+	margin-top: 0.65rem;
+}
+@media (max-width: 640px) {
+	.guide-tpl .gsc-intent-conclusion article.product-box {
+		grid-template-columns: 1fr;
+	}
+}
+
 /* FAQ de l'article en accordéon (rehype-faq-accordion) */
 .guide-tpl .gt-prose .gt-faq--inline { margin: 2.25rem 0 1rem; max-width: none; width: 100%; }
 .guide-tpl .gt-prose .gt-faq--inline > h2 { margin-top: 0; }
@@ -337,8 +380,9 @@
 }
 .guide-tpl .gt-readalso--generic .gt-related { margin-top: 0; }
 .guide-tpl .gt-related__title.gt-h2 { font-size: clamp(1.35rem, 1.15rem + 0.8vw, 1.75rem); color: var(--gt-green); margin: 0 0 0.8rem; }
-.guide-tpl .gt-related li a { display: flex; align-items: center; gap: 0.8rem; }
-.guide-tpl .gt-related li a.gt-related__link--no-thumb { gap: 0; }
+.guide-tpl .gt-related li a { display: block; padding: 0.7rem 0.9rem; background: var(--gt-card); border: 1px solid var(--gt-border); border-radius: 12px; font-weight: 600; line-height: 1.35; text-decoration: none; }
+.guide-tpl .gt-related li a:hover { border-color: var(--gt-sage-strong); background: var(--gt-sage); }
+.guide-tpl .gt-related li a:has(img) { display: flex; align-items: center; gap: 0.8rem; padding: 0.55rem 0.75rem; }
 .guide-tpl .gt-related li a img { width: 72px; height: 54px; object-fit: cover; border-radius: 8px; flex-shrink: 0; }
 
 /* Les blocs d'engagement des anciens gabarits (partage, suivre, notation, formulaire) */

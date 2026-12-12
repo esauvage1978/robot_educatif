@@ -87,7 +87,6 @@ export const LOT_L01_PATHS = {
 	},
 	'/mbot2-vs-cyberpi-comparatif/': {
 		file: 'src/content/blog/mbot2-vs-cyberpi-comparatif.md',
-		structureSkip: ['faq'],
 		answer30:
 			'Choisissez le <strong>mBot2</strong> pour un robot qui roule et se montre en démo ; la <strong>CyberPi</strong> seule si l’objectif est une carte avec écran, capteurs et Wi-Fi sans châssis.',
 		points: [
@@ -97,7 +96,24 @@ export const LOT_L01_PATHS = {
 			{ icon: 'wifi', title: 'mBlock commun', text: 'Les deux se programment en blocs puis en Python — un seul logiciel à installer.' },
 		],
 		conclusion:
-			'Demandez à l’enfant ce qu’il veut montrer en premier : une <strong>vidéo de robot</strong> ou un <strong>objet sur l’écran</strong>. Une seule réponse suffit pour trancher sans acheter les deux tout de suite.',
+			'Pour un premier achat Makeblock, le <strong>mBot2</strong> reste le choix le plus parlant si l’enfant veut un robot qui roule, filme une démo et enchaîne parcours et capteurs au sol. La <strong>CyberPi seule</strong> convient quand le projet tient sur une table : interface, mini-jeux, Wi-Fi et capteurs sans châssis. Les deux passent par <strong>mBlock</strong> (blocs puis Python) ; inutile d’acheter les deux le même jour. Posez une question simple à l’élève : veut-il montrer une <strong>vidéo de robot qui avance</strong> ou un <strong>objet qu’il a codé sur l’écran</strong> ? La réponse tranche sans doubler le budget.',
+		faq: [
+			{
+				question: 'Quelle différence entre le mBot2 et la CyberPi ?',
+				answer:
+					'Le mBot2 est un <strong>robot roulant complet</strong> : capteurs de ligne, obstacles et démos visibles en quelques minutes. La CyberPi est une <strong>carte avec écran et Wi-Fi</strong>, pensée pour des projets sur table (objets connectés, interfaces) plutôt que pour rouler.',
+			},
+			{
+				question: 'La CyberPi est-elle incluse dans le mBot2 ?',
+				answer:
+					'La CyberPi sert de carte de commande dans le mBot2. Achetée seule, elle alimente d’autres montages Makeblock. Vérifiez toujours le <strong>contenu du kit</strong> sur la fiche Amazon du jour avant de commander.',
+			},
+			{
+				question: 'Peut-on programmer les deux avec mBlock ?',
+				answer:
+					'Oui. <strong>mBlock</strong> gère les deux appareils en programmation par blocs, puis en Python sur la CyberPi ou le mBot2. Un seul logiciel à installer pour la maison ou la classe.',
+			},
+		],
 	},
 	'/domotique/maison-connectee-2027-comparatif-home-assistant-homey-jeedom-alexa/': {
 		file: 'src/content/domotique/maison-connectee-2027-comparatif-home-assistant-homey-jeedom-alexa.mdx',

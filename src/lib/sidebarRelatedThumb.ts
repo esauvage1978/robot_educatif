@@ -125,7 +125,7 @@ export function resolveRelatedThumbs(
 			return { href, title: item.title, imgSrc: withImageVersion(found), imgAlt: item.title };
 		}
 		const cat = categoryThumbForHref(href);
-		if (cat) {
+		if (cat && publicExists(cat)) {
 			return { href, title: item.title, imgSrc: withImageVersion(cat), imgAlt: item.title };
 		}
 		return { href, title: item.title, imgSrc: '', imgAlt: item.title };

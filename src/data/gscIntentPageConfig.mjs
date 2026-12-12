@@ -185,9 +185,12 @@ export const GSC_INTENT_KEYS = {
 			{ id: 'mbot2', badge: 'Robot mobile' },
 			{ id: 'cyberpi', badge: 'Carte Wi-Fi' },
 		],
-		table: [],
+		table: [
+			{ id: 'mbot2', badge: 'Robot mobile' },
+			{ id: 'cyberpi', badge: 'Carte Wi-Fi' },
+		],
 		conclusion: { id: 'mbot2', badge: 'Notre choix démo' },
-		skipInjectTable: true,
+		skipInjectTable: false,
 		skipInjectConclusion: true,
 	},
 	'mbot2-vs-cyberpi-en': {

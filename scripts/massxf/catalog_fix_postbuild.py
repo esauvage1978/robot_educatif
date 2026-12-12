@@ -15,9 +15,17 @@ from bs4 import BeautifulSoup  # noqa: E402
 
 FX_LINK = '<link rel="stylesheet" href="/rxm/rxm-fx-v1.css">'
 E, A, T = M.E, M.A, M.txt
-CONCL_PILOT_CSS = ('<style id="fx-concl-pilot">.gsc-intent-conclusion article.product-box{display:grid!important;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:1.25rem;align-items:start}'
-                   '.gsc-intent-conclusion article.product-box>.product-stage,.gsc-intent-conclusion article.product-box>.product-body{width:auto!important;min-width:0;max-width:none}'
-                   '@media (width<=640px){.gsc-intent-conclusion article.product-box{grid-template-columns:1fr}}</style>')
+CONCL_PILOT_CSS = (
+	'<style id="fx-concl-pilot">'
+	'.gsc-intent-conclusion article.product-box{display:grid!important;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:1.25rem;align-items:start}'
+	'.gsc-intent-conclusion article.product-box>.product-stage,.gsc-intent-conclusion article.product-box>.product-body{width:auto!important;min-width:0;max-width:none}'
+	'.gsc-intent-conclusion article.product-box .product-top{flex-wrap:wrap;align-items:flex-start}'
+	'.gsc-intent-conclusion article.product-box .product-copy{flex:1 1 14rem;min-width:0}'
+	'.gsc-intent-conclusion article.product-box .product-price{flex:0 0 auto;min-width:7.5rem}'
+	'.gsc-intent-conclusion article.product-box .product-top{display:block!important}'
+	'.gsc-intent-conclusion article.product-box .product-price{text-align:left!important;margin-top:.65rem}'
+	'@media (width<=640px){.gsc-intent-conclusion article.product-box{grid-template-columns:1fr}}</style>'
+)
 
 def enclosing_prose(s, a):
     """(d0, d1, opentag) de la div.gt-prose qui contient la position a, sinon None."""
@@ -108,7 +116,7 @@ def concl_card(pb):
 def fx_concl(s, rep):
     n = 0
     while True:
-        m = re.search(r'<section(?=[^>]*\bclass="gsc-intent-conclusion")[^>]*>', s)
+        m = re.search(r'<section(?=[^>]*\bclass="gsc-intent-conclusion")(?![^>]*\bgt-editorial-conclusion)[^>]*>', s)
         if not m: break
         a, b = M.span(s, m.start())
         sec = BeautifulSoup(s[a:b], 'html.parser').section
@@ -277,9 +285,16 @@ def process(p, rep_all):
     s = fx_cultura(s, rep); s = fx_dup_answer_h2(s, rep); s = fx_points(s, rep); s = fx_links(s, rep)
     if rxm:   # blocs catalogue : seulement sur les pages au format rxm (la page pilote 5 ans a son propre gabarit)
         s = fx_concl(s, rep); s = fx_table(s, rep)
-    elif 'class="gsc-intent-conclusion"' in s and 'id="fx-concl-pilot"' not in s:
-        # page pilote hors rxm (5 ans) : la carte conclusion Astro s'écrase (image 100 %, texte 0 px) => grille 2 colonnes
-        s = s.replace('</head>', CONCL_PILOT_CSS + '</head>', 1); rep['conclusion_pilote_css'] = 1
+    elif 'class="gsc-intent-conclusion"' in s:
+        # page pilote / guide hors rxm : carte conclusion Astro => grille 2 colonnes (mise à jour idempotente)
+        s_new = s
+        if 'id="fx-concl-pilot"' in s:
+            s_new = re.sub(r'<style id="fx-concl-pilot">.*?</style>', CONCL_PILOT_CSS, s, count=1, flags=re.S)
+        else:
+            s_new = s.replace('</head>', CONCL_PILOT_CSS + '</head>', 1)
+        if s_new != s:
+            s = s_new
+            rep['conclusion_pilote_css'] = 1
     if s == s0: return False
     if rxm: s = link_css(s)
     # sprite : symboles manquants (i-star, i-tag, i-cart, i-cr, ti-trophy)

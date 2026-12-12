@@ -192,6 +192,12 @@ const shareDesc = engageDescription ?? description;
 			/>
 		)}
 
+		{Astro.slots.has('afterOutro') && (
+			<div class="gt-after-outro">
+				<slot name="afterOutro" />
+			</div>
+		)}
+
 		<section class="gt-readalso gt-readalso--generic">
 			{hasReadAlsoSlot ? <slot name="readalso" /> : <EditorialReadAlso pathname={pathname} />}
 			{related.length > 0 && (
