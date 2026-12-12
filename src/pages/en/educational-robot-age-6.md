@@ -32,7 +32,7 @@ faq:
     answer: 'Not always—treat it as making, not passive video. Cap sessions at ~20 minutes and mix with screen-free play.'
   - question: Does a 6-year-old need assembly?
     answer: No—screw-driver kits matter from ~8 with an adult. At 6 the win is programming often.
-heroImage: /images/illustrations/quel-robot-acheter-enfant-6-ans-guide-achat.webp
+heroImage: /images/illustrations/robot-enfant-6-ans.webp
 ---
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.

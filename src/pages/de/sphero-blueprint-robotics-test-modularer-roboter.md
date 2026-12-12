@@ -39,7 +39,7 @@ faq:
     answer: >-
       Ja, aber mit unterschiedlichen IDEs. Einheitlich <strong>mBlock</strong> oder Sphero wählen, nicht beides im
       selben Halbjahr.
-heroImage: ../../assets/blog-heroes/hero-mbot-vs.webp
+heroImage: /images/blog-thumbnails/sphero-blueprint-robotics-presentation-avis-robot-modulaire.webp
 ---
 **Sphero** stellte **Blueprint Robotics** **September–Oktober 2026** vor: **modulare** Plattform für **Oberstufe** und Clubs mit **Python**.
 

@@ -12,6 +12,7 @@ import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { legacyIdSet } from './go-legacy-lib.mjs';
 import { KEEP_SEARCH_IDS } from './apply-go-table-search-dp.mjs';
+import { ROBOT_EDUCATIF_SITE_TAGS, normalizeRobotEducatifAmazonUrl } from './lib/amazon-affiliate-tags.mjs';
 
 const LEGACY_IDS = legacyIdSet();
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -83,10 +84,20 @@ for (const [id, entry] of Object.entries(links)) {
 		}
 		fixed++;
 	}
+	const normalized = normalizeRobotEducatifAmazonUrl(entry.url);
+	if (normalized !== entry.url) {
+		entry.url = normalized;
+		try {
+			entry.tag = new URL(normalized).searchParams.get('tag') || entry.tag;
+		} catch {
+			/* ignore */
+		}
+		fixed++;
+	}
 	if (/k=product%20B0/i.test(entry.url)) {
 		const asin = decodeURIComponent(entry.url.match(/k=product%20([^&]+)/i)?.[1] || '');
 		const host = /amazon\.ca/i.test(entry.url) ? 'www.amazon.ca' : 'www.amazon.com';
-		const tag = /amazon\.ca/i.test(entry.url) ? 'roboteducat03-20' : 'roboteducatif-20';
+		const tag = /amazon\.ca/i.test(entry.url) ? ROBOT_EDUCATIF_SITE_TAGS.ca : ROBOT_EDUCATIF_SITE_TAGS.us;
 		const next = `https://${host}/dp/${encodeURIComponent(asin)}?tag=${encodeURIComponent(tag)}`;
 		if (next !== entry.url) {
 			entry.url = next;

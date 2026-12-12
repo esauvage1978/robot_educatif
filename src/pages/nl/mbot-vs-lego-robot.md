@@ -32,6 +32,7 @@ faq:
     answer: Alleen tweedehands; nieuw liever mBot2.
   - question: FLL?
     answer: <a hreflang="fr" href="/alternatives-lego-spike-comparatif-2026/">SPIKE-alternatieven (FR)</a>.
+heroImage: ../../assets/blog-heroes/hero-mbot-vs.webp
 ---
 
 Sommige links op deze pagina zijn affiliate-links. Bij een aankoop via deze links kunnen wij een commissie ontvangen, zonder extra kosten voor u. Vermelde prijzen zijn richtprijzen — controleer altijd verkoper, valuta en inhoud van de doos.

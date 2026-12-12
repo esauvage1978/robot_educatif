@@ -11,6 +11,7 @@ import {
 	isGenericPythonBookQuery,
 	resolveSearchQuery,
 } from './lib/amazon-search-resolve.mjs';
+import { ANY_SITE_AFFILIATE_TAG_RE, ROBOT_EDUCATIF_SITE_TAGS } from './lib/amazon-affiliate-tags.mjs';
 
 const SEARCH_INDEX = buildSearchAsinIndex();
 
@@ -66,14 +67,13 @@ function copyEn(src, dest) {
 }
 
 const MARKET_AMAZON = {
-	uk: { lang: 'en-GB', host: 'www.amazon.co.uk', tag: 'roboteducatif-21' },
-	ca: { lang: 'en-CA', host: 'www.amazon.ca', tag: 'roboteducat03-20' },
+	uk: { lang: 'en-GB', host: 'www.amazon.co.uk', tag: ROBOT_EDUCATIF_SITE_TAGS.uk },
+	ca: { lang: 'en-CA', host: 'www.amazon.ca', tag: ROBOT_EDUCATIF_SITE_TAGS.ca },
 };
 
 const EU_AMAZON_HOST =
 	/(?<!media-)(?:www\.)?amazon\.(?:co\.uk|ca|com|fr|de|it|es|nl)(?![.\w-])/gi; // (?<!media-) : ne pas toucher m.media-amazon.com (CDN d'images)
-const AFFILIATE_TAGS =
-	/\b(?:roboteducatif-2[01]|roboteducat03-20|manuso06-21|manuso0607-21|roboteducat00-21|roboteducat0f-21|roboteducat07-21)\b/g;
+const AFFILIATE_TAGS = ANY_SITE_AFFILIATE_TAG_RE;
 
 /** Liens Amazon du miroir : boutique et tag du marché, y compris dans les attributs data-*. */
 function retargetAmazonAttrs(html, market) {
@@ -132,7 +132,7 @@ function mirror(market) {
 				if (!q || isGenericPythonBookQuery(q[1])) return full;
 				const asin = resolveSearchQuery(q[1], SEARCH_INDEX);
 				if (!asin) return full;
-				const href = `https://www.amazon.ca/dp/${encodeURIComponent(asin)}?tag=roboteducat03-20`;
+				const href = `https://www.amazon.ca/dp/${encodeURIComponent(asin)}?tag=${encodeURIComponent(ROBOT_EDUCATIF_SITE_TAGS.ca)}`;
 				return `<a${attrs.replace(/href="[^"]*"/, `href="${href}"`)}>`;
 			});
 		}

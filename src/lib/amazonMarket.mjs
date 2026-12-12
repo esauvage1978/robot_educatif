@@ -3,7 +3,7 @@
 export const MARKET_CONFIG = {
 	fr: {
 		host: 'www.amazon.fr',
-		tag: 'manuso06-21',
+		tag: 'robotedu-21',
 		currency: 'EUR',
 		symbol: '€',
 		dataFile: 'amazon-latest.json',
@@ -12,7 +12,7 @@ export const MARKET_CONFIG = {
 	},
 	uk: {
 		host: 'www.amazon.co.uk',
-		tag: 'roboteducatif-21',
+		tag: 'roboteduuk-21',
 		currency: 'GBP',
 		symbol: '£',
 		dataFile: 'amazon-latest-uk.json',
@@ -21,7 +21,7 @@ export const MARKET_CONFIG = {
 	},
 	de: {
 		host: 'www.amazon.de',
-		tag: 'roboteducat00-21',
+		tag: 'robotedude-21',
 		currency: 'EUR',
 		symbol: '€',
 		dataFile: 'amazon-latest-de.json',
@@ -30,7 +30,7 @@ export const MARKET_CONFIG = {
 	},
 	it: {
 		host: 'www.amazon.it',
-		tag: 'roboteducat0f-21',
+		tag: 'roboteduit-21',
 		currency: 'EUR',
 		symbol: '€',
 		dataFile: 'amazon-latest-it.json',
@@ -39,7 +39,7 @@ export const MARKET_CONFIG = {
 	},
 	es: {
 		host: 'www.amazon.es',
-		tag: 'roboteducat07-21',
+		tag: 'robotedues-21',
 		currency: 'EUR',
 		symbol: '€',
 		dataFile: 'amazon-latest-es.json',
@@ -48,7 +48,7 @@ export const MARKET_CONFIG = {
 	},
 	us: {
 		host: 'www.amazon.com',
-		tag: 'roboteducatif-20',
+		tag: 'roboteduus-20',
 		currency: 'USD',
 		symbol: '$',
 		dataFile: null,
@@ -57,7 +57,7 @@ export const MARKET_CONFIG = {
 	},
 	ca: {
 		host: 'www.amazon.ca',
-		tag: 'roboteducat03-20',
+		tag: 'roboteduca-20',
 		currency: 'CAD',
 		symbol: '$',
 		dataFile: 'amazon-latest-ca.json',
@@ -66,7 +66,7 @@ export const MARKET_CONFIG = {
 	},
 	nl: {
 		host: 'www.amazon.nl',
-		tag: 'manuso0607-21',
+		tag: 'robotedunl-21',
 		currency: 'EUR',
 		symbol: '€',
 		dataFile: null,

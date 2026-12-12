@@ -77,6 +77,27 @@ function distFile(urlPath) {
 	return path.join(distRoot, rel, 'index.html');
 }
 
+const imgSrcRe = /<img\b[^>]*\ssrc=["']([^"']+)["']/gi;
+
+function localAssetPath(src) {
+	if (!src || src.startsWith('data:')) return null;
+	if (src.startsWith('http://') || src.startsWith('https://')) return null;
+	const cleaned = src.replace(/^\/+/, '').replace(/^(?:\.\.\/)+/g, '');
+	const abs = path.normalize(path.join(distRoot, cleaned));
+	if (!abs.startsWith(path.normalize(distRoot))) return null;
+	return abs;
+}
+
+async function remoteImageOk(src) {
+	try {
+		const url = src.startsWith('http') ? src : `${SITE}${src.startsWith('/') ? src : `/${src}`}`;
+		const res = await fetch(url, { method: 'HEAD', headers: { 'user-agent': 'lots-l01-l03-qa/1.0' } });
+		return res.ok;
+	} catch {
+		return false;
+	}
+}
+
 function stripForVisible(html) {
 	return html
 		.replace(/<script[\s\S]*?<\/script>/gi, '')
@@ -286,6 +307,22 @@ function auditDist(urlPath, lang) {
 		ecarts.push('rxm: corps sans cartes (rehype)');
 	}
 
+	const imgSrcs = new Set();
+	let im;
+	imgSrcRe.lastIndex = 0;
+	while ((im = imgSrcRe.exec(main))) imgSrcs.add(im[1]);
+	for (const src of imgSrcs) {
+		const local = localAssetPath(src);
+		if (local) {
+			if (!fs.existsSync(local)) ecarts.push(`img absente (dist): ${src}`);
+		} else if (src.startsWith('http')) {
+			// vérifié en lot après la boucle dist
+		} else if (src.includes('..') || src.startsWith('/')) {
+			const alt = path.join(distRoot, src.replace(/^\//, ''));
+			if (!fs.existsSync(alt)) ecarts.push(`img absente (dist): ${src}`);
+		}
+	}
+
 	return ecarts;
 }
 
@@ -302,8 +339,37 @@ for (const row of urls) {
 
 console.log(`URLs à contrôler: ${urls.length}`);
 
+/** @type {Map<string, Set<string>>} */
+const remoteImgByUrl = new Map();
+
 for (const { urlPath, lang } of urls) {
-	byUrl[urlPath].push(...auditDist(urlPath, lang));
+	const ec = auditDist(urlPath, lang);
+	byUrl[urlPath].push(...ec.filter((e) => !e.startsWith('img remote:')));
+	const df = distFile(urlPath);
+	if (!fs.existsSync(df)) continue;
+	const main = fs.readFileSync(df, 'utf8').split('<main')[1]?.split('</main>')[0] || '';
+	const remotes = new Set();
+	let im;
+	imgSrcRe.lastIndex = 0;
+	while ((im = imgSrcRe.exec(main))) {
+		const src = im[1];
+		if (src.startsWith('http://') || src.startsWith('https://')) remotes.add(src);
+		else if (!localAssetPath(src) && src.startsWith('/')) {
+			const alt = path.join(distRoot, src.replace(/^\//, ''));
+			if (!fs.existsSync(alt)) remotes.add(src);
+		}
+	}
+	if (remotes.size) remoteImgByUrl.set(urlPath, remotes);
+}
+
+console.log('Images (dist + live)…');
+for (const [urlPath, srcs] of remoteImgByUrl) {
+	for (const src of srcs) {
+		const local = localAssetPath(src);
+		if (local && fs.existsSync(local)) continue;
+		const ok = await remoteImageOk(src);
+		if (!ok) byUrl[urlPath].push(`img absente: ${src}`);
+	}
 }
 
 console.log('Parité live…');

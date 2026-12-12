@@ -19,6 +19,11 @@ import {
 	isGenericPythonBookQuery,
 	resolveSearchQuery,
 } from './lib/amazon-search-resolve.mjs';
+import {
+	assertAmazonUrlsTagged,
+	migrateAmazonUrlsInTable,
+	normalizeRobotEducatifAmazonUrl,
+} from './lib/amazon-affiliate-tags.mjs';
 
 const SEARCH_ASIN_INDEX = buildSearchAsinIndex();
 
@@ -52,19 +57,8 @@ function decodeEntities(s) {
 }
 const escAttr = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 
-// Amazon (12/11/2026) : tag partenaire obligatoire et tag propre à la boutique.
-// amazon.ca utilise roboteducat03-20 (et non le tag US) ; un lien sans tag reçoit celui de sa boutique.
-const AMAZON_TAGS = { fr: 'manuso06-21', 'co.uk': 'roboteducatif-21', com: 'roboteducatif-20', ca: 'roboteducat03-20', de: 'roboteducat00-21', it: 'roboteducat0f-21', es: 'roboteducat07-21', nl: 'manuso0607-21' };
 function normalizeAmazon(url) {
-  let u;
-  try { u = new URL(url); } catch { return url; }
-  const m = u.hostname.toLowerCase().match(/(^|\.)amazon\.(fr|co\.uk|com|ca|de|it|es|nl)$/);
-  if (!m) return url;
-  const want = AMAZON_TAGS[m[2]];
-  const cur = u.searchParams.get('tag');
-  if (cur === want) return url;
-  if (cur) return url.replace(/([?&]tag=)[^&#]*/, '$1' + want);
-  return url.replace(/^([^#]*?)(#.*)?$/, (_, a, h) => a + (a.includes('?') ? '&' : '?') + 'tag=' + want + (h || ''));
+	return normalizeRobotEducatifAmazonUrl(url);
 }
 
 function classify(url) {
@@ -108,6 +102,8 @@ if (fs.existsSync(TABLE_FILE)) {
 } else console.warn('[go-links] ATTENTION : table précédente absente (' + TABLE_FILE + '), elle sera créée');
 const legacyCount = applyLegacyToTable(table, urlToId);
 if (legacyCount) console.log(`[go-links] ${legacyCount} alias legacy chargés`);
+const migratedTags = migrateAmazonUrlsInTable(table, urlToId);
+if (migratedTags) console.log(`[go-links] ${migratedTags} URL Amazon retaguées dans la table`);
 const usedIds = new Set();
 const stats = { files: 0, filesChanged: 0, amazon: 0, awin: 0, repaired: 0, relFixed: 0, collisions: 0, invalid: 0 };
 const A_TAG = /<a\b[^>]*>/gi;
@@ -276,3 +272,4 @@ if (!CHECK_ONLY) for (const file of walk(dist)) {
 console.log(`[go-links] ${SITE} : ${stats.files} pages, ${stats.filesChanged} modifiées, ${stats.amazon} liens Amazon + ${stats.awin} liens Awin réécrits, ${table.size} ids uniques, ${stats.repaired} URL réparées (double encodage), ${stats.relFixed} rel complétés, collisions=${stats.collisions}, restants=${left}, table=${table.size} (avant ${prevCount}, nouveaux ${table.size - prevCount}, utilisés ${usedIds.size})`);
 if (table.size < prevCount) { console.error('[go-links] ERREUR : la table a perdu des ids'); process.exit(3); }
 if (stats.collisions || left) process.exit(2);
+assertAmazonUrlsTagged(table);

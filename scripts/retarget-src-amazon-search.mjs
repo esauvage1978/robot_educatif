@@ -10,19 +10,20 @@ import {
 	resolveSearchQuery,
 	isGenericPythonBookQuery,
 } from './lib/amazon-search-resolve.mjs';
+import { ROBOT_EDUCATIF_SITE_TAGS } from './lib/amazon-affiliate-tags.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SRC = path.join(ROOT, 'src');
 const INDEX = buildSearchAsinIndex();
 const TAGS = {
-	'amazon.fr': 'manuso06-21',
-	'amazon.co.uk': 'roboteducatif-21',
-	'amazon.com': 'roboteducatif-20',
-	'amazon.ca': 'roboteducat03-20',
-	'amazon.de': 'roboteducat00-21',
-	'amazon.it': 'roboteducat0f-21',
-	'amazon.es': 'roboteducat07-21',
-	'amazon.nl': 'manuso0607-21',
+	'amazon.fr': ROBOT_EDUCATIF_SITE_TAGS.fr,
+	'amazon.co.uk': ROBOT_EDUCATIF_SITE_TAGS.uk,
+	'amazon.com': ROBOT_EDUCATIF_SITE_TAGS.us,
+	'amazon.ca': ROBOT_EDUCATIF_SITE_TAGS.ca,
+	'amazon.de': ROBOT_EDUCATIF_SITE_TAGS.de,
+	'amazon.it': ROBOT_EDUCATIF_SITE_TAGS.it,
+	'amazon.es': ROBOT_EDUCATIF_SITE_TAGS.es,
+	'amazon.nl': ROBOT_EDUCATIF_SITE_TAGS.nl,
 };
 
 const SEARCH_LINK =

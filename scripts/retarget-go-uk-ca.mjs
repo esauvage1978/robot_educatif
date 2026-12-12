@@ -13,14 +13,15 @@ import {
 	isGenericPythonBookQuery,
 	resolveSearchQuery,
 } from './lib/amazon-search-resolve.mjs';
+import { ROBOT_EDUCATIF_SITE_TAGS } from './lib/amazon-affiliate-tags.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.resolve(process.argv[2] || 'dist');
 const TABLE_FILE = path.join(ROOT, 'scripts/go-table.json');
 
 const LOCS = {
-	uk: { cc: 'gb', host: 'www.amazon.co.uk', tag: 'roboteducatif-21', prefix: 'az-gb' },
-	ca: { cc: 'ca', host: 'www.amazon.ca', tag: 'roboteducat03-20', prefix: 'az-ca' },
+	uk: { cc: 'gb', host: 'www.amazon.co.uk', tag: ROBOT_EDUCATIF_SITE_TAGS.uk, prefix: 'az-gb' },
+	ca: { cc: 'ca', host: 'www.amazon.ca', tag: ROBOT_EDUCATIF_SITE_TAGS.ca, prefix: 'az-ca' },
 };
 
 const SEARCH_INDEX = buildSearchAsinIndex();

@@ -40,7 +40,7 @@ faq:
     answer: >-
       Yes, with different tools: Sphero’s IDE on Blueprint, <strong>mBlock</strong> on mBot2. Standardise on one
       environment per cohort to save setup time.
-heroImage: ../../assets/blog-heroes/hero-mbot-vs.webp
+heroImage: /images/blog-thumbnails/sphero-blueprint-robotics-presentation-avis-robot-modulaire.webp
 ---
 **Sphero** unveiled **Blueprint Robotics** at trade shows in **September–October 2026**: a **modular** rail/motor/sensor platform for **high school** and club teams, with **Python** and NGSS-aligned lessons.
 
