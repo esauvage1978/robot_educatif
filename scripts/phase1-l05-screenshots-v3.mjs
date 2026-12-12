@@ -13,6 +13,7 @@ const PAGES = [
 	{ path: '/domotique/projets-esp32/', file: 'fr-index-esp32.png' },
 	{ path: '/parcours-scratch-python-6-semaines/', file: 'fr-parcours-scratch.png' },
 	{ path: '/de/smart-home/projekte/', file: 'de-index-esp32.png' },
+	{ path: '/es/domotica/proyectos/', file: 'es-index-esp32.png' },
 ];
 
 mkdirSync(OUT, { recursive: true });

@@ -3,9 +3,20 @@
  * Rubrique ESP32 : page d'entrée vers les guides ESP32, ESPHome et Home Assistant.
  * Remplace l'ancien esp32.md (même URL, même titre, même description).
  */
-import DomotiqueRubriqueHub from '../../../layouts/DomotiqueRubriqueHub.astro';
-import StructuredDataFaq from '../../../components/StructuredDataFaq.astro';
+import ToolArticleRxmLayout from '../../../layouts/ToolArticleRxmLayout.astro';
+import ShppRxmSection from '../../../components/shpp/ShppRxmSection.astro';
+import { LOT_L05_SECTION_STRUCTURE } from '../../../data/lotL05SectionStructure.mjs';
 import { withBase } from '../../../lib/siteUrl';
+
+const structure = LOT_L05_SECTION_STRUCTURE['/domotique/rubrique/esp32/'];
+const articlePath = '/domotique/rubrique/esp32/';
+const pubDate = new Date('2026-10-23');
+const updatedDate = new Date('2026-11-28T12:00:00+01:00');
+const rubriqueRelated = [
+	{ title: 'Index projets ESP32', href: '/domotique/projets-esp32/' },
+	{ title: 'Installer ESPHome', href: '/domotique/installer-esphome-home-assistant/' },
+	{ title: 'Débuter en domotique', href: '/domotique/debuter-domotique-par-ou-commencer/' },
+];
 
 const title = 'Projets ESP32 avec ESPHome : cartes, capteurs, idées';
 const description =
@@ -120,27 +131,34 @@ const next = [
 ];
 ---
 
-<DomotiqueRubriqueHub
+<ToolArticleRxmLayout
 	title={title}
 	description={description}
-	pubDate={new Date('2026-10-23')}
-	updatedDate={new Date('2026-11-28T12:00:00+01:00')}
-	category="esp32"
-	breadcrumbLabel="Projets ESP32"
-	kicker="ESP32 · ESPHome · Home Assistant"
-	formHeading="Une question sur votre projet ESP32 ?"
-	formIntro="Un doute sur une carte, un branchement ou un fichier YAML ? Écrivez-nous, nous répondons par e-mail."
+	pubDate={pubDate}
+	updatedDate={updatedDate}
+	articlePath={articlePath}
+	subNavCategory="esp32"
+	crumbs={[
+		{ label: 'Accueil', href: '/' },
+		{ label: 'Domotique', href: '/domotique/' },
+		{ label: 'Projets ESP32' },
+	]}
+	structure={structure}
+	faqSchema={faqSchema}
+	heroImage={withBase('/images/domotique/esp32-rubrique/hero-esp32-devkit-720.webp')}
+	relatedLinks={rubriqueRelated}
 >
-	<StructuredDataFaq items={faqSchema} />
-	<Fragment slot="intro">
+	<div class="esp32-rubrique-rxm">
+	<ShppRxmSection id="section-accroche" title="ESP32 · ESPHome · Home Assistant" rxmVisual={true} sectionIndex={0}>
 		<p class="rh-lead"><strong>Découvrez les cartes</strong> ESP32, <strong>créez un capteur</strong> et <strong>connectez un équipement</strong> de la maison, puis pilotez-le depuis Home Assistant grâce à ESPHome. <span class="e32-lead-more">Nos guides vont du choix de la carte au montage complet.</span></p>
 		<div class="rh-actions">
 			<a class="re-btn" href={withBase(L.capteur)}>Réaliser mon premier capteur</a>
 			<a class="re-btn re-btn--ghost" href={withBase(L.carte)}>Choisir ma carte ESP32</a>
 		</div>
-	</Fragment>
+	</ShppRxmSection>
 
-	<figure slot="media" class="e32-hero-fig">
+	<ShppRxmSection id="section-hero-detail" title="À l’atelier en images" rxmVisual={true} sectionIndex={1}>
+	<figure class="e32-hero-fig">
 		<div class="e32-hero-pair">
 			<a href={withBase(L.carte)} class="e32-hero-img">
 				<img
@@ -170,11 +188,10 @@ const next = [
 		</div>
 		<figcaption>À gauche, un ESP32 DevKit du kit reçu. À droite, la motorisation commandée dans le <a href={withBase(L.garage)}>tutoriel porte de garage</a> (photo : <a href="https://commons.wikimedia.org/wiki/File:LiftMaster_Security%2B_2.0_P3_Garage_Door_Motor_Opener.jpg">Tony Webster</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>).</figcaption>
 	</figure>
+	</ShppRxmSection>
 
-	<!-- B. Par où commencer -->
-	<section class="rh-section e32-start" aria-labelledby="e32-start-t">
+	<ShppRxmSection id="section-start" title="Par où commencer ?" rxmVisual={true} sectionIndex={2}>
 		<div class="rh-wrap">
-			<h2 id="e32-start-t">Par où commencer ?</h2>
 			<ol class="e32-steps">
 				<li>
 					<span class="e32-step-n" aria-hidden="true">1</span>
@@ -202,12 +219,10 @@ const next = [
 				</li>
 			</ol>
 		</div>
-	</section>
+	</ShppRxmSection>
 
-	<!-- C. Guides et projets -->
-	<section class="rh-section" aria-labelledby="e32-guides-t">
+	<ShppRxmSection id="section-guides" title="Guides et projets" rxmVisual={true} sectionIndex={3}>
 		<div class="rh-wrap">
-			<h2 id="e32-guides-t">Guides et projets</h2>
 			<p class="rh-sub">Cinq ressources, du choix de la carte au montage complet. Les niveaux sont ceux indiqués dans chaque guide.</p>
 			<ul class="e32-grid" role="list">
 				{cards.map((c) => {
@@ -234,12 +249,10 @@ const next = [
 				})}
 			</ul>
 		</div>
-	</section>
+	</ShppRxmSection>
 
-	<!-- D. Rôle de chaque brique -->
-	<section class="rh-section" id="comprendre" aria-labelledby="e32-role-t">
+	<ShppRxmSection id="comprendre" title="ESP32, ESPHome, Home Assistant : qui fait quoi ?" rxmVisual={true} sectionIndex={4}>
 		<div class="rh-wrap">
-			<h2 id="e32-role-t">ESP32, ESPHome, Home Assistant : qui fait quoi ?</h2>
 			<ol class="e32-chain" role="list">
 				<li class="e32-chain__item">
 					<span class="e32-chain__k">ESP32</span>
@@ -261,13 +274,11 @@ const next = [
 			</ol>
 			<p class="e32-chain__note">Chaque projet demande un peu de configuration : choisir les broches, adapter le YAML, puis flasher la carte. Les tutoriels détaillent ces étapes.</p>
 		</div>
-	</section>
+	</ShppRxmSection>
 
-	<!-- E. Quelle carte pour commencer -->
-	<section class="rh-section" aria-labelledby="e32-board-t">
+	<ShppRxmSection id="section-board" title="Quelle carte pour commencer ?" rxmVisual={true} sectionIndex={5}>
 		<div class="rh-wrap e32-board">
 			<div>
-				<h2 id="e32-board-t">Quelle carte pour commencer ?</h2>
 				<p><strong>Une carte ESP32 classique au format DevKit (ESP32-WROOM-32)</strong>, la plus documentée dans ESPHome. C’est aussi le format des deux cartes du kit reçu.</p>
 				<ul class="e32-board__list">
 					<li>Projet caméra : regardez plutôt l’ESP32-S3.</li>
@@ -277,10 +288,9 @@ const next = [
 			</div>
 			<a class="re-btn re-btn--teal" href={withBase(L.carte)}>Comparer les 5 familles de cartes</a>
 		</div>
-	</section>
+	</ShppRxmSection>
 
-	<!-- F. Le kit reçu -->
-	<section class="rh-section" aria-labelledby="e32-kit-t">
+	<ShppRxmSection id="section-kit" title="Découverte du kit ESP32" rxmVisual={true} sectionIndex={6}>
 		<div class="rh-wrap">
 			<div class="e32-kit">
 				<a class="e32-kit__photo" href={withBase(L.kit)}>
@@ -294,45 +304,17 @@ const next = [
 					/>
 				</a>
 				<div class="e32-kit__text">
-					<h2 id="e32-kit-t"><span class="e32-kit__k">Dans l’atelier :</span> découverte du kit ESP32</h2>
+					<p class="e32-kit__k">Dans l’atelier</p>
 					<p class="e32-kit__gift"><strong>Produit offert</strong> par ElectroHobby.es, reçu le 19 novembre 2026. Aucun essai n’a encore été réalisé : la page présente le contenu, pas un test.</p>
 					<p>Deux ESP32 DevKit, un ESP32-C3 Super Mini, un module relais et plusieurs capteurs. Ils serviront aux prochains montages : station météo, suivi de niveau d’eau, détection d’ouverture.</p>
 					<a class="re-link" href={withBase(L.kit)}>Lire l’unboxing complet</a>
 				</div>
 			</div>
 		</div>
-	</section>
+	</ShppRxmSection>
 
-	<!-- G. FAQ -->
-	<section class="rh-section e32-faq" aria-labelledby="e32-faq-t">
+	<ShppRxmSection id="section-next" title="Pour continuer" rxmVisual={true} sectionIndex={7}>
 		<div class="rh-wrap">
-			<h2 id="e32-faq-t">FAQ</h2>
-			{faqSchema.map((item) => (
-				<div class="e32-faq__item">
-					<h3>{item.question}</h3>
-					{item.question === 'Par quelle carte ESP32 commencer ?' && (
-						<p>
-							Une DevKit clairement identifiée (ESP32 classique ou ESP32-C6) est plus simple qu’une carte minuscule aux boutons cachés. Notre{' '}
-							<a href={withBase(L.carte)}>guide des cartes</a> détaille les différences.
-						</p>
-					)}
-					{item.question === 'Le premier flash se fait-il en USB ?' && (
-						<p>
-							Oui. Le{' '}
-							<a href={withBase('/domotique/flasher-code-esp32-esphome/')}>premier flash se fait en USB</a>. Ensuite, une fois l’appareil adopté, les{' '}
-							<a href={withBase('/domotique/mises-a-jour-ota-esphome/')}>mises à jour peuvent passer en OTA</a>, sans câble.
-						</p>
-					)}
-					{item.question !== 'Par quelle carte ESP32 commencer ?' && item.question !== 'Le premier flash se fait-il en USB ?' && <p>{item.answer}</p>}
-				</div>
-			))}
-		</div>
-	</section>
-
-	<!-- H. Pour continuer -->
-	<section class="rh-section" aria-labelledby="e32-next-t">
-		<div class="rh-wrap">
-			<h2 id="e32-next-t">Pour continuer</h2>
 			<ul class="e32-next" role="list">
 				{next.map((n) => (
 					<li><a href={withBase(n.href)}><strong>{n.label}</strong><span>{n.hint}</span></a></li>
@@ -344,8 +326,9 @@ const next = [
 				<a href={withBase('/domotique/rubrique/robots-aspirateurs/')}>robots aspirateurs et Home Assistant</a>.
 			</p>
 		</div>
-	</section>
-</DomotiqueRubriqueHub>
+	</ShppRxmSection>
+	</div>
+</ToolArticleRxmLayout>
 
 <style>
 	/* Visuel du premier écran : deux photos de taille raisonnable, jamais une grande photo verticale. */

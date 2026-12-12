@@ -1,6 +1,7 @@
 ---
 import ToolArticleRxmLayout from '../layouts/ToolArticleRxmLayout.astro';
 import ScratchPythonChecklist from '../components/ScratchPythonChecklist.astro';
+import ShppRxmSection from '../components/shpp/ShppRxmSection.astro';
 import { PARCOURS_PAGE, PARCOURS_STRUCTURE } from '../data/scratchPython6Weeks.mjs';
 import { withBase } from '../lib/siteUrl';
 
@@ -28,25 +29,24 @@ const hero = withBase('/images/models/makeblock-mbot-mcore.webp');
 		{ title: '10 projets mBot gratuits', href: '/10-projets-mbot-gratuits-classe-faciles/' },
 	]}
 >
-	<p>{PARCOURS_PAGE.intro}</p>
-	<figure>
-		<img
-			src={hero}
-			alt="mBot Makeblock à carte mCore, robot des séances mBlock de ce parcours avant le passage à Python"
-			width="800"
-			height="600"
-		/>
-	</figure>
-	<p>
-		Kit robot pour les séances matériel :
-		<a href={withBase('/go/az-fr-1d10774f85/')} rel="sponsored nofollow noopener" target="_blank">mBot sur Amazon.fr</a>
-		·
-		<a href={withBase('/go/az-fr-1aa86e758c/')} rel="sponsored nofollow noopener" target="_blank">mBot2</a>
-		· <a href={withBase('/calculateur-budget-robot-classe/')}>calculateur budget classe</a>.
-	</p>
-	<ScratchPythonChecklist />
-	<p>
-		Installer l’environnement : <a href={withBase('/installer-mblock-5-sous-windows-10/')}>mBlock 5</a> ·{' '}
-		<a href={withBase('/programmation/python/')}>parcours Python du site</a>.
-	</p>
+	<ShppRxmSection id="section-presentation" title="Présentation du parcours" rxmVisual={true} sectionIndex={0}>
+		<p>{PARCOURS_PAGE.intro}</p>
+	</ShppRxmSection>
+	<ShppRxmSection id="section-materiel" title="Kit robot pour les séances" rxmVisual={true} sectionIndex={1}>
+		<p>
+			<a href={withBase('/go/az-fr-1d10774f85/')} rel="sponsored nofollow noopener" target="_blank">mBot sur Amazon.fr</a>
+			·
+			<a href={withBase('/go/az-fr-1aa86e758c/')} rel="sponsored nofollow noopener" target="_blank">mBot2</a>
+			· <a href={withBase('/calculateur-budget-robot-classe/')}>calculateur budget classe</a>.
+		</p>
+	</ShppRxmSection>
+	<ShppRxmSection id="section-checklist" title="Checklist des six semaines" rxmVisual={true} sectionIndex={2}>
+		<ScratchPythonChecklist />
+	</ShppRxmSection>
+	<ShppRxmSection id="section-env" title="Installer l’environnement" rxmVisual={true} sectionIndex={3}>
+		<p>
+			<a href={withBase('/installer-mblock-5-sous-windows-10/')}>mBlock 5</a> ·{' '}
+			<a href={withBase('/programmation/python/')}>parcours Python du site</a>.
+		</p>
+	</ShppRxmSection>
 </ToolArticleRxmLayout>

@@ -121,6 +121,68 @@ export const LOT_L05_SECTION_STRUCTURE = {
 	},
 };
 
+/** Visuels héros des index ESP32 (une image par locale). */
+export const LOT_L05_INDEX_HERO = {
+	'/domotique/projets-esp32/': '/images/domotique/esp32-rubrique/hero-esp32-devkit-720.webp',
+	'/nl/smart-home/esp32-projects/': '/images/domotique/esp32-rubrique/hero-esp32-devkit-720.webp',
+	'/es/domotica/proyectos/': '/images/domotique/esp32-rubrique/hero-garage-motorisation-720.webp',
+	'/it/domotica/progetti/': '/images/products/esp32-c6-devkitc.webp',
+	'/de/smart-home/projekte/': '/images/domotique/esp32-rubrique/hero-esp32-devkit-720.webp',
+};
+
+/** « À lire aussi » avec vignettes distinctes (index multilingues). */
+export const LOT_L05_INDEX_RELATED = {
+	'/domotique/projets-esp32/': [
+		{ title: 'Quelle carte ESP32 choisir ?', href: '/domotique/quelle-carte-esp32-choisir-domotique/' },
+		{ title: 'Installer ESPHome dans Home Assistant', href: '/domotique/installer-esphome-home-assistant/' },
+		{ title: 'Rubrique ESP32 (guides)', href: '/domotique/rubrique/esp32/' },
+	],
+	'/de/smart-home/projekte/': [
+		{ title: 'ESP32-Platine für Smart Home', href: '/de/smart-home/welche-esp32-platine-smart-home/' },
+		{ title: 'Zigbee-Temperatursensor', href: '/de/smart-home/zigbee-temperatursensor/' },
+		{ title: 'Smart-Home-Protokolle', href: '/de/smart-home/smart-home-protokolle-zigbee-wifi-thread-matter/' },
+	],
+	'/es/domotica/proyectos/': [
+		{ title: 'Sensor de temperatura ESPHome', href: '/es/domotica/esp32-esphome-sensor-temperatura/' },
+		{ title: 'Proyectos ESP32 (hub)', href: '/es/domotica/proyectos-esp32/' },
+		{ title: 'Green vs Raspberry Pi 5', href: '/es/domotica/home-assistant-green-vs-raspberry-pi-5/' },
+	],
+	'/it/domotica/progetti/': [
+		{ title: 'Sensore temperatura ESPHome', href: '/it/domotica/esp32-esphome-sensore-temperatura/' },
+		{ title: 'Progetti ESP32', href: '/it/domotica/progetti-esp32/' },
+		{ title: 'Protocolli smart home', href: '/it/domotica/protocolli-smart-home-zigbee-wifi-thread-matter/' },
+	],
+	'/nl/smart-home/esp32-projects/': [
+		{ title: 'ESP32-board kiezen', href: '/nl/smart-home/welke-esp32-platine-smart-home/' },
+		{ title: 'ESPHome-temperatuursensor', href: '/nl/smart-home/esp32-esphome-temperatuursensor/' },
+		{ title: 'Home Assistant Green vs Pi 5', href: '/nl/smart-home/home-assistant-green-vs-raspberry-pi-5/' },
+	],
+};
+
+const INDEX_LIST_TITLE = {
+	fr: 'Fiches projets publiées',
+	de: 'Veröffentlichte Projektseiten',
+	es: 'Fichas de proyecto publicadas',
+	it: 'Schede progetto pubblicate',
+	nl: 'Gepubliceerde projectpagina’s',
+};
+
+const INDEX_INTRO_TITLE = {
+	fr: 'Présentation de l’index',
+	de: 'Über diesen Index',
+	es: 'Presentación del índice',
+	it: 'Presentazione dell’indice',
+	nl: 'Over dit overzicht',
+};
+
+export function lotL05IndexListTitle(lang) {
+	return INDEX_LIST_TITLE[lang] ?? INDEX_LIST_TITLE.fr;
+}
+
+export function lotL05IndexIntroTitle(lang) {
+	return INDEX_INTRO_TITLE[lang] ?? INDEX_INTRO_TITLE.fr;
+}
+
 /** Liens présents sur les index en production — conservés sous le sommaire. */
 export const LOT_L05_INDEX_EXTRA_LINKS = {
 	'/domotique/projets-esp32/': [

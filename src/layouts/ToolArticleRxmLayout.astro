@@ -1,5 +1,8 @@
 ---
 import '../styles/global.css';
+import '../styles/article-refonte.css';
+import '../styles/lot-l05-shpp-rxm.css';
+import DomotiqueSubNav from '../components/DomotiqueSubNav.astro';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
@@ -31,6 +34,8 @@ interface Props {
 	faqSchema?: { question: string; answer: string }[];
 	heroImage?: string;
 	relatedLinks?: { title: string; href: string }[];
+	/** Affiche la sous-navigation domotique (ex. rubrique ESP32). */
+	subNavCategory?: string;
 }
 
 const {
@@ -45,6 +50,7 @@ const {
 	faqSchema = [],
 	heroImage,
 	relatedLinks,
+	subNavCategory,
 } = Astro.props;
 
 const rxmVisual = true;
@@ -71,8 +77,9 @@ const breadcrumbJsonLd = crumbs.map((c, i) => ({
 		<StructuredDataFaq items={faqMerged} />
 		{rxmVisual && <RxmStyles />}
 	</head>
-	<body class:list={['guide-tpl-body', 'catalog-pilot']}>
+	<body class:list={['guide-tpl-body', 'article-refonte--on', 'catalog-pilot']}>
 		<Header />
+		{subNavCategory && <DomotiqueSubNav currentCategory={subNavCategory} />}
 		<ArticleTemplateShell
 			lang={lang}
 			title={title}

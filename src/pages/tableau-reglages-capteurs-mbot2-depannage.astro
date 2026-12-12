@@ -1,5 +1,6 @@
 ---
 import ToolArticleRxmLayout from '../layouts/ToolArticleRxmLayout.astro';
+import ShppRxmSection from '../components/shpp/ShppRxmSection.astro';
 import MbotSensorCalibrationTable from '../components/MbotSensorCalibrationTable.astro';
 import { SENSOR_CALIB_PAGE, SENSOR_CALIB_STRUCTURE } from '../data/mbotSensorCalibration.mjs';
 import { withBase } from '../lib/siteUrl';
@@ -27,26 +28,20 @@ const hero = withBase('/images/schemas/mbot2-capteurs.svg');
 		{ title: 'Compatibilité Makeblock', href: '/compatibilite-makeblock/' },
 	]}
 >
-	<p>{SENSOR_CALIB_PAGE.intro}</p>
-	<figure>
-		<img
-			src={hero}
-			alt="Quatre capteurs du tableau : suiveur de ligne Quad RGB, ultrason, gyroscope CyberPi, capteur de lumière"
-			width="780"
-			height="440"
-		/>
-		<figcaption>
-			Les quatre familles du tableau : ligne, distance, orientation et lumière. Les seuils se règlent dans mBlock, puis se
-			vérifient sur tapis propre.
-		</figcaption>
-	</figure>
-	<MbotSensorCalibrationTable />
-	<p>
-		Codes erreurs fréquents :{' '}
-		<a href={withBase('/domotique/code-erreur/mbot-ultrasonic-stuck/')}>ultrason bloqué</a>
-		· <a href={withBase('/mblock-depannage-codes-erreurs-mbot-arduino/')}>dépannage mBlock mBot</a>
-		· <a href={withBase('/compatibilite-makeblock/')}>compatibilité accessoires</a>
-		. Matériel : <a href={withBase('/go/az-fr-1d10774f85/')} rel="sponsored nofollow noopener">mBot Makeblock sur Amazon</a>{' '}
-		(partenaire).
-	</p>
+	<ShppRxmSection id="section-intro" title="Comment utiliser ce tableau" rxmVisual={true} sectionIndex={0}>
+		<p>{SENSOR_CALIB_PAGE.intro}</p>
+	</ShppRxmSection>
+	<ShppRxmSection id="section-tableau" title="Réglages par capteur" rxmVisual={true} sectionIndex={1}>
+		<MbotSensorCalibrationTable />
+	</ShppRxmSection>
+	<ShppRxmSection id="section-liens" title="Dépannage et achat" rxmVisual={true} sectionIndex={2}>
+		<p>
+			Codes erreurs fréquents :{' '}
+			<a href={withBase('/domotique/code-erreur/mbot-ultrasonic-stuck/')}>ultrason bloqué</a>
+			· <a href={withBase('/mblock-depannage-codes-erreurs-mbot-arduino/')}>dépannage mBlock mBot</a>
+			· <a href={withBase('/compatibilite-makeblock/')}>compatibilité accessoires</a>
+			. Matériel : <a href={withBase('/go/az-fr-1d10774f85/')} rel="sponsored nofollow noopener">mBot Makeblock sur Amazon</a>{' '}
+			(partenaire).
+		</p>
+	</ShppRxmSection>
 </ToolArticleRxmLayout>

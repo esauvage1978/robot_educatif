@@ -36,7 +36,32 @@ export function structureForSmartHomeProject({ content, useCase }) {
 					text,
 				}));
 
-	const points = pointsFromPrereq.length >= 2 ? pointsFromPrereq : pointsFromOutcomes;
+	let points = (pointsFromPrereq.length >= 2 ? pointsFromPrereq : pointsFromOutcomes).slice(0, 4);
+	const fillPool = [
+		...(content.prePurchaseChecks || []).map((text, i) => ({
+			icon: POINT_ICONS[(points.length + i) % POINT_ICONS.length],
+			title: 'Avant de commencer',
+			text,
+		})),
+		...(content.limits || []).map((text, i) => ({
+			icon: POINT_ICONS[(points.length + i + 1) % POINT_ICONS.length],
+			title: 'À anticiper',
+			text,
+		})),
+	];
+	for (const f of fillPool) {
+		if (points.length >= 4) break;
+		if (!points.some((p) => p.text === f.text)) points.push(f);
+	}
+	while (points.length < 4) {
+		const n = points.length + 1;
+		points.push({
+			icon: POINT_ICONS[n % POINT_ICONS.length],
+			title: `Point ${n}`,
+			text: content.expectedOutcomes?.[n - 1] ?? content.geoAnswer?.slice(0, 140) ?? '',
+		});
+	}
+	points = points.slice(0, 4);
 
 	const scenario = content.scenarios?.[0];
 	const conclusion = scenario

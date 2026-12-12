@@ -1,7 +1,15 @@
 ---
 import DomotiqueToolLayout from '../layouts/DomotiqueToolLayout.astro';
 import ToolArticleRxmLayout from '../layouts/ToolArticleRxmLayout.astro';
-import { LOT_L05_INDEX_EXTRA_LINKS, LOT_L05_SECTION_STRUCTURE } from '../data/lotL05SectionStructure.mjs';
+import ShppRxmSection from './shpp/ShppRxmSection.astro';
+import {
+	LOT_L05_INDEX_EXTRA_LINKS,
+	LOT_L05_INDEX_HERO,
+	LOT_L05_INDEX_RELATED,
+	LOT_L05_SECTION_STRUCTURE,
+	lotL05IndexIntroTitle,
+	lotL05IndexListTitle,
+} from '../data/lotL05SectionStructure.mjs';
 import {
 	articlePathForSection,
 	buildSectionIndexItems,
@@ -57,6 +65,8 @@ const pageLang = (lang === 'fr' ? 'fr' : lang === 'de' ? 'de' : lang === 'it' ? 
 const normalizedPath = articlePath.endsWith('/') ? articlePath : `${articlePath}/`;
 const rxmStructure = section === 'esp32-projects' ? LOT_L05_SECTION_STRUCTURE[normalizedPath] : undefined;
 const indexExtras = LOT_L05_INDEX_EXTRA_LINKS[normalizedPath] ?? [];
+const indexHero = LOT_L05_INDEX_HERO[normalizedPath];
+const indexRelated = LOT_L05_INDEX_RELATED[normalizedPath];
 const crumbs = [
 	{ label: lang === 'fr' ? 'Accueil' : 'Home', href: home },
 	{ label: hubLabel, href: hubPath },
@@ -73,30 +83,46 @@ const crumbs = [
 		lang={pageLang}
 		crumbs={crumbs}
 		structure={rxmStructure}
+		heroImage={indexHero ? withBase(indexHero) : undefined}
+		relatedLinks={indexRelated}
 	>
-		<p>{copy.lead}</p>
-		<p>
-			<a href={withBase(hubPath)}>{copy.hubLabel}</a>
-		</p>
-		<p class="affiliate-disclosure">{affiliate}</p>
-		<ol class="section-index-list">
-			{items.map((item) => (
-				<li>
-					<a href={withBase(item.href)}>{item.title}</a>
-					{item.meta ? <span class="section-index-meta"> — {item.meta}</span> : null}
-				</li>
-			))}
-		</ol>
-		{indexExtras.length > 0 && (
-			<p class="section-index-extras">
-				{indexExtras.map((lk, i) => (
-					<>
-						{i > 0 ? ' · ' : ''}
-						<a href={withBase(lk.href)}>{lk.label}</a>
-					</>
-				))}
+		<ShppRxmSection
+			id="section-index-intro"
+			title={lotL05IndexIntroTitle(pageLang)}
+			rxmVisual={true}
+			sectionIndex={0}
+		>
+			<p>{copy.lead}</p>
+			<p>
+				<a href={withBase(hubPath)}>{copy.hubLabel}</a>
 			</p>
-		)}
+			<p class="affiliate-disclosure">{affiliate}</p>
+		</ShppRxmSection>
+		<ShppRxmSection
+			id="section-index-list"
+			title={lotL05IndexListTitle(pageLang)}
+			rxmVisual={true}
+			sectionIndex={1}
+		>
+			<ol class="section-index-list">
+				{items.map((item) => (
+					<li>
+						<a href={withBase(item.href)}>{item.title}</a>
+						{item.meta ? <span class="section-index-meta"> — {item.meta}</span> : null}
+					</li>
+				))}
+			</ol>
+			{indexExtras.length > 0 && (
+				<p class="section-index-extras">
+					{indexExtras.map((lk, i) => (
+						<>
+							{i > 0 ? ' · ' : ''}
+							<a href={withBase(lk.href)}>{lk.label}</a>
+						</>
+					))}
+				</p>
+			)}
+		</ShppRxmSection>
 	</ToolArticleRxmLayout>
 ) : (
 <DomotiqueToolLayout

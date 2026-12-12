@@ -192,7 +192,7 @@ const techArticleJson = {
 		</>
 	)}
 
-	{intro && (
+	{!rxmVisual && intro && (
 		<div class="shpp-intro-block">
 			<h2 class="shpp-intro-h2">Comprendre le projet avant de commencer</h2>
 			<ul class="shpp-intro-qa">
@@ -211,23 +211,68 @@ const techArticleJson = {
 		</div>
 	)}
 
-	<div class="shpp-summary-panel" data-shpp-summary-panel aria-live="polite">
-		<h2 class="shpp-summary-title">Résumé de votre configuration</h2>
-		<ul class="shpp-badges">
-			<li><strong>Difficulté</strong> {useCase.meta.difficulty}/5</li>
-			<li><strong>Temps</strong> {useCase.meta.time}</li>
-			<li><strong>Compétences</strong> {useCase.meta.tools}</li>
-			<li data-shpp-dynamic-budget>
-				<strong>Budget estimé</strong> {recommandBill?.meta.budgetText ?? '—'} (profil Recommandé)
-			</li>
-			<li data-shpp-dynamic-eco><strong>Écosystème</strong> Wi-Fi sans box (ajustez ci-dessous)</li>
-			<li data-shpp-dynamic-tech><strong>Variante technique</strong> {useCase.techOptions?.[0]?.label ?? 'Standard'}</li>
-			<li data-shpp-dynamic-box><strong>Box domotique</strong> Facultative</li>
-			<li><strong>Fonctionnement</strong> Local Wi-Fi / Zigbee selon profil</li>
-			<li><strong>Vérification</strong> Octobre 2026</li>
-		</ul>
-	</div>
+	{!rxmVisual && (
+		<div class="shpp-summary-panel" data-shpp-summary-panel aria-live="polite">
+			<h2 class="shpp-summary-title">Résumé de votre configuration</h2>
+			<ul class="shpp-badges">
+				<li><strong>Difficulté</strong> {useCase.meta.difficulty}/5</li>
+				<li><strong>Temps</strong> {useCase.meta.time}</li>
+				<li><strong>Compétences</strong> {useCase.meta.tools}</li>
+				<li data-shpp-dynamic-budget>
+					<strong>Budget estimé</strong> {recommandBill?.meta.budgetText ?? '—'} (profil Recommandé)
+				</li>
+				<li data-shpp-dynamic-eco><strong>Écosystème</strong> Wi-Fi sans box (ajustez ci-dessous)</li>
+				<li data-shpp-dynamic-tech><strong>Variante technique</strong> {useCase.techOptions?.[0]?.label ?? 'Standard'}</li>
+				<li data-shpp-dynamic-box><strong>Box domotique</strong> Facultative</li>
+				<li><strong>Fonctionnement</strong> Local Wi-Fi / Zigbee selon profil</li>
+				<li><strong>Vérification</strong> Octobre 2026</li>
+			</ul>
+		</div>
+	)}
 </div>
+
+{intro && rxmVisual ? (
+	<ShppRxmSection
+		id="section-comprendre"
+		title="Comprendre le projet avant de commencer"
+		rxmVisual={rxmVisual}
+		sectionIndex={0}
+	>
+		<ul class="shpp-intro-qa">
+			<li><strong>Pourquoi ?</strong> {intro.why}</li>
+			<li><strong>Smartphone ?</strong> {intro.smartphone}</li>
+			<li><strong>Commandes d’origine ?</strong> {intro.manualControls}</li>
+			<li><strong>Abonnement / cloud ?</strong> {intro.subscription}</li>
+			<li><strong>Home Assistant obligatoire ?</strong> {intro.homeAssistant}</li>
+			<li><strong>État réel ?</strong> {intro.stateFeedback}</li>
+			<li><strong>Sécurité ?</strong> {intro.safety}</li>
+		</ul>
+		<aside class="shpp-daily-case">
+			<strong>Cas concret du quotidien</strong>
+			<p>{intro.dailyCase}</p>
+		</aside>
+	</ShppRxmSection>
+) : null}
+
+{rxmVisual ? (
+	<ShppRxmSection id="section-resume-config" title="Résumé de votre configuration" rxmVisual={rxmVisual} sectionIndex={1}>
+		<div class="shpp-summary-panel" data-shpp-summary-panel aria-live="polite">
+			<ul class="shpp-badges">
+				<li><strong>Difficulté</strong> {useCase.meta.difficulty}/5</li>
+				<li><strong>Temps</strong> {useCase.meta.time}</li>
+				<li><strong>Compétences</strong> {useCase.meta.tools}</li>
+				<li data-shpp-dynamic-budget>
+					<strong>Budget estimé</strong> {recommandBill?.meta.budgetText ?? '—'} (profil Recommandé)
+				</li>
+				<li data-shpp-dynamic-eco><strong>Écosystème</strong> Wi-Fi sans box (ajustez ci-dessous)</li>
+				<li data-shpp-dynamic-tech><strong>Variante technique</strong> {useCase.techOptions?.[0]?.label ?? 'Standard'}</li>
+				<li data-shpp-dynamic-box><strong>Box domotique</strong> Facultative</li>
+				<li><strong>Fonctionnement</strong> Local Wi-Fi / Zigbee selon profil</li>
+				<li><strong>Vérification</strong> Octobre 2026</li>
+			</ul>
+		</div>
+	</ShppRxmSection>
+) : null}
 
 {rxmVisual && topMaterielLines.length > 0 && (
 	<>
@@ -277,7 +322,7 @@ const techArticleJson = {
 	</section>
 )}
 
-<ShppRxmSection id="section-resultat" title="Résultat attendu" rxmVisual={rxmVisual} sectionIndex={0}>
+<ShppRxmSection id="section-resultat" title="Résultat attendu" rxmVisual={rxmVisual} sectionIndex={3}>
 	<ul>
 		{content.expectedOutcomes.map((o) => (
 			<li>{o}</li>
@@ -298,7 +343,7 @@ const techArticleJson = {
 	))}
 </ShppRxmSection>
 
-<ShppRxmSection id="section-prerequis" title="Prérequis et compatibilité" rxmVisual={rxmVisual} sectionIndex={1}>
+<ShppRxmSection id="section-prerequis" title="Prérequis et compatibilité" rxmVisual={rxmVisual} sectionIndex={4}>
 	<table class="tableau empile">
 		<tbody>
 			{content.prerequisites.map((p) => (
@@ -312,7 +357,13 @@ const techArticleJson = {
 	<ul>{content.prePurchaseChecks.map((c) => <li>{c}</li>)}</ul>
 </ShppRxmSection>
 
-<SmartHomeProjectInlineConfigurator useCaseId={useCase.id} useCaseJson={useCaseJson} />
+{rxmVisual ? (
+	<ShppRxmSection id="section-configurateur" title="Configurateur interactif du projet" rxmVisual={rxmVisual} sectionIndex={2}>
+		<SmartHomeProjectInlineConfigurator useCaseId={useCase.id} useCaseJson={useCaseJson} omitHeading />
+	</ShppRxmSection>
+) : (
+	<SmartHomeProjectInlineConfigurator useCaseId={useCase.id} useCaseJson={useCaseJson} />
+)}
 
 <p class="shpp-editorial-bridge">
 	{content.bridgeAfterConfig
@@ -322,7 +373,7 @@ const techArticleJson = {
 		: 'Maintenant que vous avez identifié les composants adaptés à votre installation, voyons comment la commande circule depuis votre smartphone jusqu’à l’équipement, puis comment raccorder chaque borne en sécurité.'}
 </p>
 
-<ShppRxmSection id="section-fonctionnement" title="Comment fonctionne ce système ?" rxmVisual={rxmVisual} sectionIndex={2}>
+<ShppRxmSection id="section-fonctionnement" title="Comment fonctionne ce système ?" rxmVisual={rxmVisual} sectionIndex={5}>
 	<ol class="shpp-func-points" data-shpp-func-points>
 		{guide.functionalPoints.map((pt) => (
 			<li>{pt}</li>
@@ -338,7 +389,7 @@ const techArticleJson = {
 
 <script type="application/json" id="shpp-guides-json" set:html={guidesJson} />
 
-<ShppRxmSection id="materiel" title="Matériel nécessaire — 3 profils budget" rxmVisual={rxmVisual} sectionIndex={3}>
+<ShppRxmSection id="materiel" title="Matériel nécessaire — 3 profils budget" rxmVisual={rxmVisual} sectionIndex={6}>
 	{tierBills.map(({ tier, bill }) => (
 		<div class="shpp-tier-block">
 			<h3>{tier.label}</h3>
@@ -386,7 +437,7 @@ const techArticleJson = {
 	)}
 </ShppRxmSection>
 
-<ShppRxmSection id="section-budget" title="Budget du projet" rxmVisual={rxmVisual} sectionIndex={4}>
+<ShppRxmSection id="section-budget" title="Budget du projet" rxmVisual={rxmVisual} sectionIndex={7}>
 	<p>Récapitulatif pour le profil <strong>Recommandé</strong> (1 unité) :</p>
 	<ul class="shpp-budget-lines" data-shpp-budget-static>
 		{tierBills.find((t) => t.tier.id === 'recommande')?.bill && (
@@ -407,7 +458,7 @@ const techArticleJson = {
 	id="section-schema"
 	title={content.schemaHeading ?? 'Schéma électrique & tableau bornier'}
 	rxmVisual={rxmVisual}
-	sectionIndex={5}
+	sectionIndex={8}
 >
 	<p>{content.safetyNote}</p>
 	<p class="shpp-schema-lead">
@@ -438,12 +489,47 @@ const techArticleJson = {
 	</table>
 </ShppRxmSection>
 
-<ShppRxmSection id="section-tutoriel" title="Tutoriel étape par étape (8 étapes)" rxmVisual={rxmVisual} sectionIndex={6}>
+<ShppRxmSection id="section-tutoriel" title="Tutoriel étape par étape (8 étapes)" rxmVisual={rxmVisual} sectionIndex={9}>
 	<p class="shpp-editorial-bridge">
 		{content.tutorialBridge ??
 			'Vous avez visualisé les schémas : enchaînons avec la mise en œuvre concrète, étape par étape, avec contrôles et points de vigilance à chaque fois.'}
 	</p>
-	{content.tutorialSteps.map((s, idx) => (
+	{rxmVisual ? (
+		<ol class="shpp-steps-compact">
+			{content.tutorialSteps.map((s, idx) => {
+				const objective = s.intro ?? s.objective ?? '';
+				const verify = s.verify ?? s.expectedResult;
+				const actions = Array.isArray(s.actions) ? s.actions : s.actions ? [s.actions] : [];
+				return (
+					<li class="shpp-step-compact">
+						<span class="shpp-step-compact__head">
+							Étape {idx + 1} — {s.title}
+						</span>
+						{objective && <p>{objective}</p>}
+						{(s.outcome ?? s.expectedResult) && (
+							<p class="shpp-step-compact__meta">
+								<strong>Objectif :</strong> {s.outcome ?? s.expectedResult}
+								{verify && (
+									<>
+										{' '}
+										· <strong>Vérification :</strong> {verify}
+									</>
+								)}
+							</p>
+						)}
+						{actions.length > 0 && (
+							<ol>
+								{actions.map((a) => (
+									<li>{a}</li>
+								))}
+							</ol>
+						)}
+					</li>
+				);
+			})}
+		</ol>
+	) : (
+		content.tutorialSteps.map((s, idx) => (
 		<article class="shpp-tutorial-step">
 			<header class="shpp-step-header">
 				<span class="shpp-step-badge">Étape {idx + 1}</span>
@@ -491,10 +577,11 @@ const techArticleJson = {
 				</aside>
 			)}
 		</article>
-	))}
+	))
+	)}
 </ShppRxmSection>
 
-<ShppRxmSection id="section-logiciel" title="Configuration smartphone &amp; logiciel" rxmVisual={rxmVisual} sectionIndex={7}>
+<ShppRxmSection id="section-logiciel" title="Configuration smartphone &amp; logiciel" rxmVisual={rxmVisual} sectionIndex={10}>
 	{content.softwarePaths ? (
 		<div class="shpp-sw-paths">
 			{content.softwarePaths.map((path) => (
@@ -558,7 +645,7 @@ const techArticleJson = {
 	)}
 </ShppRxmSection>
 
-<ShppRxmSection id="section-home-assistant" title="YAML sécurisé (Home Assistant)" rxmVisual={rxmVisual} sectionIndex={8}>
+<ShppRxmSection id="section-home-assistant" title="YAML sécurisé (Home Assistant)" rxmVisual={rxmVisual} sectionIndex={11}>
 	<h3>Intégrations</h3>
 	<ul>{content.haIntegrations.map((i) => <li>{i}</li>)}</ul>
 	<h3>Exemple d’automatisation commentée</h3>
@@ -568,7 +655,7 @@ const techArticleJson = {
 	<ul>{content.yamlNotes.map((n) => <li>{n}</li>)}</ul>
 </ShppRxmSection>
 
-<ShppRxmSection id="section-automatisations" title="Automatisations utiles" rxmVisual={rxmVisual} sectionIndex={9}>
+<ShppRxmSection id="section-automatisations" title="Automatisations utiles" rxmVisual={rxmVisual} sectionIndex={12}>
 	{content.automations.map((a) => (
 		<article class="shpp-auto">
 			<h3>{a.title}</h3>
@@ -579,7 +666,7 @@ const techArticleJson = {
 	))}
 </ShppRxmSection>
 
-<ShppRxmSection id="section-depannage" title="Problèmes fréquents" rxmVisual={rxmVisual} sectionIndex={10}>
+<ShppRxmSection id="section-depannage" title="Problèmes fréquents" rxmVisual={rxmVisual} sectionIndex={13}>
 	<table class="tableau empile">
 		<thead><tr><th>Symptôme</th><th>Causes</th><th>Vérifications</th><th>Solution</th></tr></thead>
 		<tbody>
@@ -625,7 +712,7 @@ const techArticleJson = {
 	</section>
 )}
 
-<ShppRxmSection id="section-glossaire" title="Glossaire du projet" rxmVisual={rxmVisual} sectionIndex={11}>
+<ShppRxmSection id="section-glossaire" title="Glossaire du projet" rxmVisual={rxmVisual} sectionIndex={14}>
 	<dl class="shpp-glossary">
 		{content.glossary ? (
 			content.glossary.map((g) => (
@@ -648,7 +735,7 @@ const techArticleJson = {
 	</dl>
 </ShppRxmSection>
 
-<ShppRxmSection id="section-maillage" title="Projets complémentaires" rxmVisual={rxmVisual} sectionIndex={12}>
+<ShppRxmSection id="section-maillage" title="Projets complémentaires" rxmVisual={rxmVisual} sectionIndex={15}>
 	{preservedLinks.length > 0 && (
 		<p class="shpp-preserved-links">
 			Guides associés (historique éditorial) :{' '}

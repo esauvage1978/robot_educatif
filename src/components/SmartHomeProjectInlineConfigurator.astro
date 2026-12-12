@@ -10,9 +10,11 @@ import { withBase } from '../lib/siteUrl';
 interface Props {
 	useCaseId: string;
 	useCaseJson: string;
+	/** Titre déjà fourni par ShppRxmSection (gabarit rxm). */
+	omitHeading?: boolean;
 }
 
-const { useCaseId, useCaseJson } = Astro.props;
+const { useCaseId, useCaseJson, omitHeading = false } = Astro.props;
 const ecosystemsJson = JSON.stringify(ECOSYSTEMS);
 const qtyJson = JSON.stringify(QTY_OPTIONS);
 const tiersJson = JSON.stringify(BUDGET_TIERS);
@@ -29,7 +31,7 @@ const siteBase = withBase('');
 	data-tiers={tiersJson}
 	data-base={siteBase}
 >
-	<h2 id="section-configurateur">Configurateur interactif du projet</h2>
+	{!omitHeading && <h2 id="section-configurateur">Configurateur interactif du projet</h2>}
 	<p class="shpp-config-lead">
 		Personnalisez l'écosystème, la variante technique, la quantité et le profil budget : la liste matériel et le budget se
 		mettent à jour instantanément.
