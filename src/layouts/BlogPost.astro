@@ -159,6 +159,8 @@ const gscIntent = gscIntentRaw
 		}
 	: null;
 const rxmVisual = useLotL01RxmVisual({ pathname: _pathForOg, slug: articleSlug });
+/** Comparatifs L02 : pas d’encarts tutoriel / choix robot après la FAQ. */
+const suppressLegacyTutorialEncarts = Boolean(rxmVisual && gscIntent);
 const showCulturaBanners = isFrCulturaBannerSlug(articleSlug);
 const noelHref =
 	NOEL_PATHS[
@@ -341,8 +343,10 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 					{gscIntent && !gscIntent.skipInjectConclusion && (
 						<GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} rxmVisual={rxmVisual} />
 					)}
-					{chooseRobotAges && <ChooseRobotBox ages={chooseRobotAges} />}
-					{tutorialProducts && tutorialProducts.length > 0 && (
+					{chooseRobotAges && !suppressLegacyTutorialEncarts && (
+						<ChooseRobotBox ages={chooseRobotAges} />
+					)}
+					{tutorialProducts && tutorialProducts.length > 0 && !suppressLegacyTutorialEncarts && (
 						<TutorialProductBox
 							productIds={tutorialProducts}
 							guideUrl={tutorialGuide?.url}
