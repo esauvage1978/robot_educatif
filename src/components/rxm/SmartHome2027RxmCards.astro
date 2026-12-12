@@ -4,119 +4,37 @@ import RxmIcon from './RxmIcon.astro';
 import { withBase } from '../../lib/siteUrl';
 import { rxmDisplayPrice } from '../../lib/rxmDisplayPrice.mjs';
 import { amazonListingUrl } from '../../lib/amazonMarket.mjs';
+import { priceMarket } from '../../lib/amazonPriceStore.mjs';
+import {
+	smartHome2027RxmCards,
+	smartHome2027RxmUi,
+} from '../../data/smartHome2027RxmContent.mjs';
 
 interface Props {
 	market?: string;
 	locale?: string;
 }
 
-const { market = 'us', locale = 'en' } = Astro.props;
+const { market = 'fr', locale = 'fr' } = Astro.props;
+const items = smartHome2027RxmCards(locale);
+const ui = smartHome2027RxmUi(locale);
+const priceMkt = priceMarket(market);
 
-const UI = {
-	en: {
-		title: 'Recommended gear (partner links)',
-		forWho: 'Who is it for?',
-		strengths: 'Strengths',
-		toKnow: 'Good to know',
-		cta: (hasPrice: boolean) => (hasPrice ? 'See the offer on Amazon' : 'See price on Amazon'),
-		checked: 'Checked on',
-		store: 'on Amazon.com',
-	},
-	fr: {
-		title: 'Matériel recommandé (liens partenaires)',
-		forWho: 'Pour qui ?',
-		strengths: 'Points forts',
-		toKnow: 'À savoir',
-		cta: (hasPrice: boolean) => (hasPrice ? "Voir l'offre sur Amazon" : 'Voir le prix sur Amazon'),
-		checked: 'Relevé le',
-		store: 'sur Amazon.fr',
-	},
-	de: {
-		title: 'Empfohlenes Material (Partnerlinks)',
-		forWho: 'Für wen?',
-		strengths: 'Stärken',
-		toKnow: 'Gut zu wissen',
-		cta: (hasPrice: boolean) => (hasPrice ? 'Angebot auf Amazon' : 'Preis auf Amazon'),
-		checked: 'Stand',
-		store: 'auf Amazon.de',
-	},
-	es: {
-		title: 'Material recomendado (enlaces de afiliado)',
-		forWho: '¿Para quién?',
-		strengths: 'Ventajas',
-		toKnow: 'A tener en cuenta',
-		cta: (hasPrice: boolean) => (hasPrice ? 'Ver oferta en Amazon' : 'Ver precio en Amazon'),
-		checked: 'Consultado el',
-		store: 'en Amazon.es',
-	},
-	it: {
-		title: 'Materiale consigliato (link affiliati)',
-		forWho: 'Per chi?',
-		strengths: 'Punti di forza',
-		toKnow: 'Da sapere',
-		cta: (hasPrice: boolean) => (hasPrice ? "Vedi l'offerta su Amazon" : 'Vedi prezzo su Amazon'),
-		checked: 'Rilevato il',
-		store: 'su Amazon.it',
-	},
-}[locale] || {
-	title: 'Recommended gear (partner links)',
-	forWho: 'Who is it for?',
-	strengths: 'Strengths',
-	toKnow: 'Good to know',
-	cta: (hasPrice: boolean) => (hasPrice ? 'See the offer on Amazon' : 'See price on Amazon'),
-	checked: 'Checked on',
-	store: 'on Amazon',
-};
-const items = [
-	{
-		id: 'ha-green',
-		brand: '<b>Nabu Casa</b> · local hub',
-		name: 'Home Assistant Green',
-		image: '/images/products/home-assistant-green.webp',
-		alt: 'Home Assistant Green hub',
-		asin: 'B0CXVKSG19',
-		forWho: 'Households that want Home Assistant without assembling a Raspberry Pi.',
-		strengths: 'Plug-and-play box with local automations; good first hub for YAML-curious beginners.',
-		toKnow: 'Confirm the exact listing title on Amazon before checkout.',
-	},
-	{
-		id: 'sonoff-dongle',
-		brand: '<b>SONOFF</b> · Zigbee coordinator',
-		name: 'SONOFF ZBDongle-E',
-		image: '/images/products/sonoff-zbdongle-e.webp',
-		alt: 'SONOFF ZBDongle-E',
-		asin: 'B0B6P22YJC',
-		forWho: 'Home Assistant users adding Zigbee devices to an existing server or Pi.',
-		strengths: 'Popular USB stick for ZHA or Zigbee2MQTT with broad device support.',
-		toKnow: 'Pick ZHA vs Zigbee2MQTT once — migrating later takes time.',
-	},
-	{
-		id: 'aqara-fp2',
-		brand: '<b>Aqara</b> · presence',
-		name: 'Aqara FP2 / mmWave',
-		image: '/images/products/aqara-presence-fp2.webp',
-		alt: 'Aqara FP2 presence sensor',
-		asin: 'B0BSXCLR8R',
-		forWho: 'Rooms where PIR sensors miss still people (desks, sofas, open kitchens).',
-		strengths: 'mmWave presence for finer occupancy than classic motion sensors.',
-		toKnow: 'Mounting height and furniture layout affect reliability — plan a test spot.',
-	},
-	{
-		id: 'tapo-p110m',
-		brand: '<b>Tapo</b> · Matter plug',
-		name: 'Tapo P110M Matter',
-		image: '/images/products/tapo-p110.webp',
-		alt: 'Tapo P110M smart plug',
-		asin: 'B0CDCLMC6W',
-		forWho: 'First Matter accessories or energy monitoring on lamps and small appliances.',
-		strengths: 'Matter pairing across ecosystems plus on-plug power metering.',
-		toKnow: 'Wi-Fi reach matters; check router placement before buying several plugs.',
-	},
-];
+const disclosureLocale =
+	locale === 'fr'
+		? 'fr'
+		: locale === 'de'
+			? 'de'
+			: locale === 'es'
+				? 'es'
+				: locale === 'it'
+					? 'it'
+					: locale === 'nl'
+						? 'nl'
+						: 'en';
 
 function amazonHref(asin: string) {
-	const raw = amazonListingUrl({ asin, query: '', market });
-	return raw;
+	return amazonListingUrl({ asin, query: '', market });
 }
 ---
 
@@ -124,15 +42,17 @@ function amazonHref(asin: string) {
 	<div class="rx rxm-h">
 		<h2 class="st v" id="en-gear-rxm-title">
 			<span class="st-bubble"><RxmIcon name="ti-cart" /></span>
-			<span class="st-band">{UI.title}</span>
+			<span class="st-band">{ui.title}</span>
 			<svg class="sparks" viewBox="0 0 20 28" aria-hidden="true"><use href="#rxc-ti-sparks" /></svg>
 		</h2>
 	</div>
-	<AffiliateDisclosure variant="compact" locale={locale === 'fr' ? 'fr' : locale === 'de' ? 'de' : locale === 'es' ? 'es' : locale === 'it' ? 'it' : 'en'} />
+	<AffiliateDisclosure variant="compact" locale={disclosureLocale} />
 	<div class="rx rx-cq">
 		<div class="cmp rx-cmp5">
 			{items.map((item, index) => {
-				const disp = rxmDisplayPrice({ market, asin: item.asin });
+				const disp = priceMkt
+					? rxmDisplayPrice({ market: priceMkt, asin: item.asin })
+					: null;
 				const hasPrice = disp?.label && /\d/.test(disp.label);
 				const date = disp?.date || '';
 				const priceLabel = disp?.label || '';
@@ -148,15 +68,15 @@ function amazonHref(asin: string) {
 							<img src={withBase(item.image)} alt={item.alt} width="600" height="600" loading="lazy" decoding="async" data-nozoom />
 							<div class="feat">
 								<div>
-									<h5><RxmIcon name="i-kid" /><span>{UI.forWho}</span></h5>
+									<h5><RxmIcon name="i-kid" /><span>{ui.forWho}</span></h5>
 									<p>{item.forWho}</p>
 								</div>
 								<div>
-									<h5><RxmIcon name="i-star" /><span>{UI.strengths}</span></h5>
+									<h5><RxmIcon name="i-star" /><span>{ui.strengths}</span></h5>
 									<p>{item.strengths}</p>
 								</div>
 								<div>
-									<h5><RxmIcon name="i-info" /><span>{UI.toKnow}</span></h5>
+									<h5><RxmIcon name="i-info" /><span>{ui.toKnow}</span></h5>
 									<p>{item.toKnow}</p>
 								</div>
 							</div>
@@ -168,19 +88,19 @@ function amazonHref(asin: string) {
 										<RxmIcon name="i-tag" />
 										<span>
 											<b>{priceLabel}</b>
-											<small>{UI.store}</small>
+											<small>{ui.store}</small>
 										</span>
 									</span>
-									{date && <span class="when">{UI.checked} {date}</span>}
+									{date && <span class="when">{ui.checked} {date}</span>}
 								</>
 							)}
 							<a class="cta v" href={href} target="_blank" rel="sponsored nofollow noopener" data-go="amazon">
 								<RxmIcon name="i-cart" />
-								<span>{UI.cta(hasPrice)}</span>
+								<span>{ui.cta(hasPrice)}</span>
 								<RxmIcon name="i-cr" />
 							</a>
 						</div>
-						<p class="when rxm-aff">Affiliate link</p>
+						<p class="when rxm-aff">{ui.affiliate}</p>
 					</article>
 				);
 			})}

@@ -3,7 +3,8 @@
  * Les montants/dates du live sont portés dans products.json et amazon-latest.json.
  */
 import productsCatalog from '../data/products.json';
-import { amazonOffer, priceMarket } from './amazonPriceStore.mjs';
+import { amazonOffer, amazonSnapshot, priceMarket } from './amazonPriceStore.mjs';
+import { fmtMarketPrice } from './amazonMarket.mjs';
 
 const placeholderPrice = (value) =>
 	!value ||
@@ -17,10 +18,20 @@ const releveJour = (s) => String(s || '').split(/\s+/)[0];
  * @param {{ market?: string; productId?: string; asin?: string }} opts
  * @returns {{ label: string; date: string } | null}
  */
-export function rxmDisplayPrice({ market = 'fr', productId = '', asin = '' } = {}) {
+export function rxmDisplayPrice({ market = 'fr', productId = '', asin = '', allowStaleAmazon = false } = {}) {
 	const pm = priceMarket(market) || market;
 	if (asin && pm) {
-		const offer = amazonOffer(pm, asin);
+		let offer = amazonOffer(pm, asin);
+		if (!offer && allowStaleAmazon) {
+			const snap = amazonSnapshot(pm);
+			const row = snap?.items?.[String(asin).toUpperCase()];
+			if (row && row.dispo !== false && row.prix != null && !Number.isNaN(Number(row.prix))) {
+				offer = {
+					label: fmtMarketPrice(row.prix, pm),
+					releve: snap.releveAffichage || snap.releve || '',
+				};
+			}
+		}
 		if (offer?.label && /\d/.test(offer.label)) {
 			return { label: offer.label, date: releveJour(offer.releve) };
 		}
