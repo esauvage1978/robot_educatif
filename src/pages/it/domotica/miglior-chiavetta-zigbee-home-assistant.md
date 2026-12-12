@@ -7,6 +7,8 @@ updated: "24 ottobre 2026"
 
 Per comandare dispositivi Zigbee da **Home Assistant** serve un **coordinatore Zigbee**: una chiavetta USB con un chip radio. Lo Zigbee trasmette **a 2,4 GHz in tutto il mondo**, quindi le stesse chiavette funzionano anche in Italia; cambiano solo i rivenditori e le scorte. La tabella riporta chip e funzioni secondo le pagine dei produttori; non abbiamo misurato la portata, per questo non indichiamo valori di copertura.
 
+<p><strong>Link affiliati (Amazon.it):</strong> <a href="/go/az-it-93c0ac1f3b/" rel="sponsored nofollow noopener">SONOFF ZBDongle-E</a> · <a href="/go/az-it-7bcbd19e64/" rel="sponsored nofollow noopener">Home Assistant Connect ZBT-2</a> · <a href="/go/az-it-2207682efa/" rel="sponsored nofollow noopener">SONOFF Dongle Lite MG21</a>.</p>
+
 ## 1. Tabella di confronto
 
 <div class="tableau empile">

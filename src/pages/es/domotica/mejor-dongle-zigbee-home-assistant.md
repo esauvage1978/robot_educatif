@@ -7,6 +7,8 @@ updated: "24 de octubre de 2026"
 
 Para controlar aparatos Zigbee desde **Home Assistant** necesitas un **coordinador Zigbee**: un dongle USB con un chip de radio. Zigbee emite **a 2,4 GHz en todo el mundo**, así que los mismos dongles funcionan en España; solo cambian las tiendas y el stock. La tabla recoge chips y funciones según las páginas de los fabricantes; no hemos medido el alcance, por eso no damos cifras de cobertura.
 
+<p><strong>Enlaces de afiliación (Amazon.es):</strong> <a href="/go/az-es-a772e10f6e/" rel="sponsored nofollow noopener">SONOFF ZBDongle-E</a> · <a href="/go/az-es-1d08f94de0/" rel="sponsored nofollow noopener">Home Assistant Connect ZBT-2</a> · <a href="/go/az-es-4ba086bf6e/" rel="sponsored nofollow noopener">SONOFF Dongle Lite MG21</a>.</p>
+
 ## 1. Tabla comparativa
 
 <div class="tableau empile">

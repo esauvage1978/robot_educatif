@@ -191,7 +191,7 @@ const copy = {
 const c = copy[locale] || copy.fr;
 const shellyLocale = locale === 'de' || locale === 'it' || locale === 'es' || locale === 'en' || locale === 'fr' ? locale : 'fr';
 const shellyShop = `https://www.shelly.com/${shellyLocale}/products/shelly-plus-1pm`;
-const shellyAff = locale === 'fr' ? '2818852' : '3126073';
+const shellyAff = '3126073';
 const shellyMid = locale === 'fr' ? '121790' : (locale === 'es' ? '128973' : '114660');
 const shellyUrl = `https://www.awin1.com/cread.php?awinmid=${shellyMid}&awinaffid=${shellyAff}&ued=${encodeURIComponent(shellyShop)}`;
 

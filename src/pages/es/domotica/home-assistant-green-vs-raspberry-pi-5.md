@@ -5,6 +5,8 @@ description: "¿Home Assistant Green o Raspberry Pi 5 como central domótica? Da
 updated: "24 de octubre de 2026"
 ---
 
+<p><strong>Dónde comprar (enlaces de afiliación):</strong> <a href="/go/az-es-1d841ba8de/" rel="sponsored nofollow noopener">Home Assistant Green en Amazon</a> · <a href="/go/az-es-18bd34bb34/" rel="sponsored nofollow noopener">Raspberry Pi 5 4 GB en Amazon</a>.</p>
+
 Los dos ejecutan **Home Assistant OS** y los dos son una central domótica local excelente. La diferencia está en **sencillez frente a flexibilidad**. Los datos proceden de las páginas oficiales: [Home Assistant Green](https://www.home-assistant.io/green/) y [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) (consultadas el 21 de octubre de 2026). No hemos hecho pruebas de rendimiento propias.
 
 ## 1. Los datos cara a cara

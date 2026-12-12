@@ -10,7 +10,7 @@ const p = Astro.url.pathname;
 const lang = p.startsWith('/uk/') ? 'uk' : p.startsWith('/ca/') ? 'ca' : p.startsWith('/de/') ? 'de' : p.startsWith('/it/') ? 'it' : p.startsWith('/es/') ? 'es' : p.startsWith('/en/') ? 'en' : 'fr';
 const ui = lang === 'uk' || lang === 'ca' ? 'en' : lang;
 const htmlLang = lang === 'uk' ? 'en-GB' : lang === 'ca' ? 'en-CA' : lang === 'en' ? 'en' : lang === 'de' ? 'de' : lang === 'it' ? 'it' : lang === 'es' ? 'es' : 'fr';
-const marcheId = lang === 'ca' ? '' : lang === 'en' || lang === 'uk' ? 'uk' : lang;
+const marcheId = lang === 'ca' ? 'ca' : lang === 'en' ? 'us' : lang === 'uk' ? 'uk' : lang;
 
 const CAT = {
   alimentation: { fr: 'Alimentation', en: 'Power', de: 'Stromversorgung', it: 'Alimentazione', es: 'Alimentación' },
@@ -119,8 +119,8 @@ function prixDuJour(entree?: { prix?: string; releve?: string; releveIso?: strin
   if (!Number.isFinite(age) || age < 0 || age > PRIX_JOUR_MS) return '';
   return entree.prix;
 }
-const hote = lang === 'de' ? 'www.amazon.de' : lang === 'it' ? 'www.amazon.it' : lang === 'es' ? 'www.amazon.es' : lang === 'ca' ? 'www.amazon.ca' : lang === 'fr' ? 'www.amazon.fr' : 'www.amazon.co.uk';
-const tg = lang === 'de' ? 'roboteducat00-21' : lang === 'it' ? 'roboteducat0f-21' : lang === 'es' ? 'roboteducat07-21' : lang === 'ca' ? 'roboteducat03-20' : lang === 'fr' ? 'manuso06-21' : 'roboteducatif-21';
+const hote = lang === 'de' ? 'www.amazon.de' : lang === 'it' ? 'www.amazon.it' : lang === 'es' ? 'www.amazon.es' : lang === 'ca' ? 'www.amazon.ca' : lang === 'en' ? 'www.amazon.com' : lang === 'fr' ? 'www.amazon.fr' : 'www.amazon.co.uk';
+const tg = lang === 'de' ? 'robotedude-21' : lang === 'it' ? 'roboteduit-21' : lang === 'es' ? 'robotedues-21' : lang === 'ca' ? 'roboteduca-20' : lang === 'en' ? 'roboteduus-20' : lang === 'fr' ? 'robotedu-21' : lang === 'uk' ? 'roboteduuk-21' : 'roboteduuk-21';
 const ficheDp = (asin: string) =>
 	`https://${hote}/dp/${encodeURIComponent(asin)}?tag=${encodeURIComponent(tg)}`;
 const cartes = catalogue.items.flatMap((a) => {

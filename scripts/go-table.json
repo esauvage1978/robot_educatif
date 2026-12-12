@@ -1,7 +1,7 @@
 {
  "site": "robot-educatif.info",
- "updated": "2026-12-10T15:52:37.085Z",
- "count": 2130,
+ "updated": "2026-12-12T07:44:15.818Z",
+ "count": 2162,
  "links": {
   "aw-100407-4c2e3e8a07": {
    "url": "https://www.awin1.com/awclick.php?mid=100407&id=3126073",
@@ -1604,12 +1604,12 @@
    "affid": "3126073"
   },
   "aw-121790-1fb885b97c": {
-   "url": "https://www.awin1.com/cread.php?awinmid=121790&awinaffid=2818852&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-plus-1pm",
+   "url": "https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-plus-1pm",
    "merchant": "awin",
    "country": "",
    "mid": "121790",
    "dest": "www.shelly.com",
-   "affid": "2818852"
+   "affid": "3126073"
   },
   "aw-121790-351b687be5": {
    "url": "https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-1-gen4",
@@ -5818,6 +5818,12 @@
    "country": "CA",
    "tag": "roboteducat03-20"
   },
+  "az-ca-90067954a3": {
+   "url": "https://www.amazon.ca/s?k=Heatzy+Pilote+Pro&tag=roboteduca-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteduca-20"
+  },
   "az-ca-901bc431f2": {
    "url": "https://www.amazon.ca/dp/B01JD2Z5XW?tag=roboteducat03-20",
    "merchant": "amazon",
@@ -6544,6 +6550,12 @@
    "country": "DE",
    "tag": "roboteducat00-21"
   },
+  "az-de-06cde53fe7": {
+   "url": "https://www.amazon.de/s?k=python+projekte+spiele+buch&tag=robotedude-21",
+   "merchant": "amazon",
+   "country": "DE",
+   "tag": "robotedude-21"
+  },
   "az-de-08fc950eef": {
    "url": "https://www.amazon.de/dp/B07GVD6GQH?tag=roboteducat00-21",
    "merchant": "amazon",
@@ -6555,6 +6567,12 @@
    "merchant": "amazon",
    "country": "DE",
    "tag": "roboteducat00-21"
+  },
+  "az-de-0ae612aaec": {
+   "url": "https://www.amazon.de/s?k=Heatzy+Pilote+Pro&tag=robotedude-21",
+   "merchant": "amazon",
+   "country": "DE",
+   "tag": "robotedude-21"
   },
   "az-de-0c6d6b4cb1": {
    "url": "https://www.amazon.de/dp/B08586NDKT?tag=roboteducat00-21",
@@ -7096,6 +7114,12 @@
    "country": "DE",
    "tag": "roboteducat00-21"
   },
+  "az-de-a693911536": {
+   "url": "https://www.amazon.de/s?k=python+packaging+buch&tag=robotedude-21",
+   "merchant": "amazon",
+   "country": "DE",
+   "tag": "robotedude-21"
+  },
   "az-de-a7028b59b1": {
    "url": "https://www.amazon.de/dp/B0CM46P7MC?tag=roboteducat00-21",
    "merchant": "amazon",
@@ -7152,6 +7176,12 @@
   },
   "az-de-b8f13561ef": {
    "url": "https://www.amazon.de/dp/B0DT4FJJXM?tag=roboteducat00-21",
+   "merchant": "amazon",
+   "country": "DE",
+   "tag": "roboteducat00-21"
+  },
+  "az-de-b92ca76c9b": {
+   "url": "https://www.amazon.de/dp/B074RGW2VQ?tag=roboteducat00-21",
    "merchant": "amazon",
    "country": "DE",
    "tag": "roboteducat00-21"
@@ -7486,6 +7516,12 @@
    "country": "ES",
    "tag": "roboteducat07-21"
   },
+  "az-es-1d08f94de0": {
+   "url": "https://www.amazon.es/dp/B0G34ZTW51?tag=robotedues-21",
+   "merchant": "amazon",
+   "country": "ES",
+   "tag": "robotedues-21"
+  },
   "az-es-1d841ba8de": {
    "url": "https://www.amazon.es/dp/B0CXVKSG19?tag=roboteducat07-21",
    "merchant": "amazon",
@@ -7575,6 +7611,12 @@
    "merchant": "amazon",
    "country": "ES",
    "tag": "roboteducat07-21"
+  },
+  "az-es-337221a3e8": {
+   "url": "https://www.amazon.es/s?k=libro+Scratch+programacion+ninos&tag=robotedues-21",
+   "merchant": "amazon",
+   "country": "ES",
+   "tag": "robotedues-21"
   },
   "az-es-33734ea282": {
    "url": "https://www.amazon.es/dp/B0919F9CKS?tag=roboteducat07-21",
@@ -7696,6 +7738,12 @@
    "country": "ES",
    "tag": "roboteducat07-21"
   },
+  "az-es-4684743b04": {
+   "url": "https://www.amazon.es/s?k=python+proyectos+juegos+libro&tag=robotedues-21",
+   "merchant": "amazon",
+   "country": "ES",
+   "tag": "robotedues-21"
+  },
   "az-es-489831fb68": {
    "url": "https://www.amazon.es/dp/B0CK3L9WD3?tag=roboteducat07-21",
    "merchant": "amazon",
@@ -7713,6 +7761,12 @@
    "merchant": "amazon",
    "country": "ES",
    "tag": "roboteducat07-21"
+  },
+  "az-es-4ba086bf6e": {
+   "url": "https://www.amazon.es/dp/B0B6P22YJC?tag=robotedues-21",
+   "merchant": "amazon",
+   "country": "ES",
+   "tag": "robotedues-21"
   },
   "az-es-4dc76ffcab": {
    "url": "https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21",
@@ -7791,6 +7845,12 @@
    "merchant": "amazon",
    "country": "ES",
    "tag": "roboteducat07-21"
+  },
+  "az-es-65e610f516": {
+   "url": "https://www.amazon.es/s?k=Raspberry+Pi+4+caja+ventilador&tag=robotedues-21",
+   "merchant": "amazon",
+   "country": "ES",
+   "tag": "robotedues-21"
   },
   "az-es-677cbc1f0b": {
    "url": "https://www.amazon.es/dp/B01CD5VC92?tag=roboteducat07-21",
@@ -7942,6 +8002,12 @@
    "country": "ES",
    "tag": "roboteducat07-21"
   },
+  "az-es-9d5471b875": {
+   "url": "https://www.amazon.es/s?k=python+packaging+libro&tag=robotedues-21",
+   "merchant": "amazon",
+   "country": "ES",
+   "tag": "robotedues-21"
+  },
   "az-es-a584ad6e54": {
    "url": "https://www.amazon.es/dp/B0BB949JCP?tag=roboteducat07-21",
    "merchant": "amazon",
@@ -8061,6 +8127,12 @@
    "merchant": "amazon",
    "country": "ES",
    "tag": "roboteducat07-21"
+  },
+  "az-es-bbfa63a052": {
+   "url": "https://www.amazon.es/s?k=Heatzy+Pilote+Pro&tag=robotedues-21",
+   "merchant": "amazon",
+   "country": "ES",
+   "tag": "robotedues-21"
   },
   "az-es-c32590bed5": {
    "url": "https://www.amazon.es/dp/B01CD5VC92?tag=roboteducat07-21",
@@ -8416,6 +8488,12 @@
    "country": "FR",
    "tag": "manuso06-21"
   },
+  "az-fr-15efa3f318": {
+   "url": "https://www.amazon.fr/s?k=capteur+magn%C3%A9tique+porte+reed+filaire&tag=robotedu-21",
+   "merchant": "amazon",
+   "country": "FR",
+   "tag": "robotedu-21"
+  },
   "az-fr-16fead80c0": {
    "url": "https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21",
    "merchant": "amazon",
@@ -8493,6 +8571,12 @@
    "merchant": "amazon",
    "country": "FR",
    "tag": "manuso06-21"
+  },
+  "az-fr-204b5d4af8": {
+   "url": "https://www.amazon.fr/s?k=onduleur+USB+HID&tag=robotedu-21",
+   "merchant": "amazon",
+   "country": "FR",
+   "tag": "robotedu-21"
   },
   "az-fr-2065540808": {
    "url": "https://www.amazon.fr/dp/B0CK3L9WD3?tag=manuso06-21",
@@ -8602,6 +8686,12 @@
    "country": "FR",
    "tag": "manuso06-21"
   },
+  "az-fr-3564f16787": {
+   "url": "https://www.amazon.fr/s?k=Aqara+Door+Window+Sensor+P2&tag=robotedu-21",
+   "merchant": "amazon",
+   "country": "FR",
+   "tag": "robotedu-21"
+  },
   "az-fr-35b5bf2089": {
    "url": "https://www.amazon.fr/dp/B0G1ZJHG9Y?tag=manuso06-21",
    "merchant": "amazon",
@@ -8613,6 +8703,12 @@
    "merchant": "amazon",
    "country": "FR",
    "tag": "manuso06-21"
+  },
+  "az-fr-373b67c1cf": {
+   "url": "https://www.amazon.fr/s?k=python+3+exercices+corrig%C3%A9s&tag=robotedu-21",
+   "merchant": "amazon",
+   "country": "FR",
+   "tag": "robotedu-21"
   },
   "az-fr-384136e87a": {
    "url": "https://www.amazon.fr/dp/B07N38NFZC?tag=manuso06-21",
@@ -8685,6 +8781,12 @@
    "merchant": "amazon",
    "country": "FR",
    "tag": "manuso06-21"
+  },
+  "az-fr-4439507705": {
+   "url": "https://www.amazon.fr/s?k=Creality+K1C&tag=robotedu-21",
+   "merchant": "amazon",
+   "country": "FR",
+   "tag": "robotedu-21"
   },
   "az-fr-44c2fd8c76": {
    "url": "https://www.amazon.fr/dp/B0CK3L9WD3?tag=manuso06-21",
@@ -8848,6 +8950,12 @@
    "country": "FR",
    "tag": "manuso06-21"
   },
+  "az-fr-5ce2e26cc1": {
+   "url": "https://www.amazon.fr/s?k=Heatzy+Pilote+Pro&tag=robotedu-21",
+   "merchant": "amazon",
+   "country": "FR",
+   "tag": "robotedu-21"
+  },
   "az-fr-5dbabd2356": {
    "url": "https://www.amazon.fr/dp/B07474MMB5?tag=manuso06-21",
    "merchant": "amazon",
@@ -8913,6 +9021,12 @@
    "merchant": "amazon",
    "country": "FR",
    "tag": "manuso06-21"
+  },
+  "az-fr-649f8f9ae5": {
+   "url": "https://www.amazon.fr/s?k=python+projet+cli+livre&tag=robotedu-21",
+   "merchant": "amazon",
+   "country": "FR",
+   "tag": "robotedu-21"
   },
   "az-fr-6552eab293": {
    "url": "https://www.amazon.fr/dp/B009UKZV0A?tag=manuso06-21",
@@ -8992,6 +9106,12 @@
    "country": "FR",
    "tag": "manuso06-21"
   },
+  "az-fr-7228657cbb": {
+   "url": "https://www.amazon.fr/s?k=structures+de+donn%C3%A9es+python&tag=robotedu-21",
+   "merchant": "amazon",
+   "country": "FR",
+   "tag": "robotedu-21"
+  },
   "az-fr-7272967ff1": {
    "url": "https://www.amazon.fr/dp/B0B6P22YJC?tag=manuso06-21",
    "merchant": "amazon",
@@ -9052,6 +9172,12 @@
    "country": "FR",
    "tag": "manuso06-21"
   },
+  "az-fr-7a18567645": {
+   "url": "https://www.amazon.fr/dp/B074RGW2VQ?tag=manuso06-21",
+   "merchant": "amazon",
+   "country": "FR",
+   "tag": "manuso06-21"
+  },
   "az-fr-7b431a3d08": {
    "url": "https://www.amazon.fr/dp/B082WD5YV9?tag=manuso06-21",
    "merchant": "amazon",
@@ -9081,6 +9207,12 @@
    "merchant": "amazon",
    "country": "FR",
    "tag": "manuso06-21"
+  },
+  "az-fr-7fea9543ad": {
+   "url": "https://www.amazon.fr/s?k=HC-SR501+PIR&tag=robotedu-21",
+   "merchant": "amazon",
+   "country": "FR",
+   "tag": "robotedu-21"
   },
   "az-fr-80e7a7d82d": {
    "url": "https://www.amazon.fr/dp/B08BTJFYT3?tag=manuso06-21",
@@ -9880,6 +10012,12 @@
    "country": "FR",
    "tag": "manuso06-21"
   },
+  "az-fr-fae94acf84": {
+   "url": "https://www.amazon.fr/s?k=Anycubic+Kobra+3&tag=robotedu-21",
+   "merchant": "amazon",
+   "country": "FR",
+   "tag": "robotedu-21"
+  },
   "az-fr-fce9c07516": {
    "url": "https://www.amazon.fr/dp/B0BZCV658S?tag=manuso06-21",
    "merchant": "amazon",
@@ -10647,6 +10785,12 @@
    "merchant": "amazon",
    "country": "GB",
    "tag": "roboteducatif-21"
+  },
+  "az-gb-6fe3d1a426": {
+   "url": "https://www.amazon.co.uk/s?k=Heatzy+Pilote+Pro&tag=roboteduuk-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteduuk-21"
   },
   "az-gb-70927a7ff5": {
    "url": "https://www.amazon.co.uk/dp/B0BBZY9L59?tag=roboteducatif-21",
@@ -11836,6 +11980,12 @@
    "country": "IT",
    "tag": "roboteducat0f-21"
   },
+  "az-it-2207682efa": {
+   "url": "https://www.amazon.it/dp/B0B6P22YJC?tag=roboteduit-21",
+   "merchant": "amazon",
+   "country": "IT",
+   "tag": "roboteduit-21"
+  },
   "az-it-2277f68154": {
    "url": "https://www.amazon.it/dp/B07KG4JHBH?tag=roboteducat0f-21",
    "merchant": "amazon",
@@ -11932,6 +12082,12 @@
    "country": "IT",
    "tag": "roboteducat0f-21"
   },
+  "az-it-37cd0256df": {
+   "url": "https://www.amazon.it/s?k=Python+Packaging+User+Guide+libro&tag=roboteduit-21",
+   "merchant": "amazon",
+   "country": "IT",
+   "tag": "roboteduit-21"
+  },
   "az-it-37d9a9034a": {
    "url": "https://www.amazon.it/dp/B07KG4JHBH?tag=roboteducat0f-21",
    "merchant": "amazon",
@@ -12016,6 +12172,12 @@
    "country": "IT",
    "tag": "roboteducat0f-21"
   },
+  "az-it-544bd1b424": {
+   "url": "https://www.amazon.it/s?k=python+progetti+giochi+libro&tag=roboteduit-21",
+   "merchant": "amazon",
+   "country": "IT",
+   "tag": "roboteduit-21"
+  },
   "az-it-5d683990bf": {
    "url": "https://www.amazon.it/dp/B083T5G5ZK?tag=roboteducat0f-21",
    "merchant": "amazon",
@@ -12057,6 +12219,12 @@
    "merchant": "amazon",
    "country": "IT",
    "tag": "roboteducat0f-21"
+  },
+  "az-it-6c698728b6": {
+   "url": "https://www.amazon.it/s?k=Heatzy+Pilote+Pro&tag=roboteduit-21",
+   "merchant": "amazon",
+   "country": "IT",
+   "tag": "roboteduit-21"
   },
   "az-it-6d9b6e55b3": {
    "url": "https://www.amazon.it/dp/B0CT4P893Q?tag=roboteducat0f-21",
@@ -12117,6 +12285,12 @@
    "merchant": "amazon",
    "country": "IT",
    "tag": "roboteducat0f-21"
+  },
+  "az-it-7bcbd19e64": {
+   "url": "https://www.amazon.it/dp/B0G34ZTW51?tag=roboteduit-21",
+   "merchant": "amazon",
+   "country": "IT",
+   "tag": "roboteduit-21"
   },
   "az-it-7cdc0df025": {
    "url": "https://www.amazon.it/dp/B07YD2LT9D?tag=roboteducat0f-21",
@@ -12436,6 +12610,12 @@
    "country": "IT",
    "tag": "roboteducat0f-21"
   },
+  "az-it-d25a16c0d2": {
+   "url": "https://www.amazon.it/s?k=Raspberry+Pi+4+alimentatore+USB-C+15W&tag=roboteduit-21",
+   "merchant": "amazon",
+   "country": "IT",
+   "tag": "roboteduit-21"
+  },
   "az-it-d2a2808279": {
    "url": "https://www.amazon.it/dp/B01A5YMCH4?tag=roboteducat0f-21",
    "merchant": "amazon",
@@ -12681,6 +12861,12 @@
    "merchant": "amazon",
    "country": "NL",
    "tag": "manuso0607-21"
+  },
+  "az-nl-ca6792aace": {
+   "url": "https://www.amazon.nl/s?k=Heatzy+Pilote+Pro&tag=robotedunl-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "robotedunl-21"
   },
   "az-nl-d651e3b404": {
    "url": "https://www.amazon.nl/dp/B0CXVKSG19?tag=manuso0607-21",
@@ -13317,6 +13503,12 @@
    "merchant": "amazon",
    "country": "US",
    "tag": "roboteducatif-20"
+  },
+  "az-us-78edf23d5b": {
+   "url": "https://www.amazon.com/s?k=Heatzy+Pilote+Pro&tag=roboteduus-20",
+   "merchant": "amazon",
+   "country": "US",
+   "tag": "roboteduus-20"
   },
   "az-us-79bc39eca4": {
    "url": "https://www.amazon.com/dp/B07474MMB5?tag=roboteducatif-20",

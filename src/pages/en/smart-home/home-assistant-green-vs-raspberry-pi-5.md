@@ -14,6 +14,7 @@ faqSchema:
 ---
 
 <p><em>Last updated 17 November 2026.</em></p>
+<p><strong>Where to buy (partner links):</strong> <a href="/go/az-us-7004ee669b/" rel="sponsored nofollow noopener">Home Assistant Green on Amazon</a> · <a href="/go/az-us-19d260b107/" rel="sponsored nofollow noopener">Raspberry Pi 5 4 GB on Amazon</a>.</p>
 
 Both run **Home Assistant OS** and both make an excellent local smart home hub. The difference is **set-up time versus flexibility**. Specs below come from the official pages: [Home Assistant Green](https://www.home-assistant.io/green/) and [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) (checked 21 October 2026). We have not benchmarked them ourselves.
 

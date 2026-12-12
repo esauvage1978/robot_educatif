@@ -14,8 +14,9 @@ import {
 } from './lib/amazon-search-resolve.mjs';
 
 const LEGACY_IDS = legacyIdSet();
-/** Recherche Amazon volontaire (pas de /dp/ générique type B0B3Z7Z24M pour DevKitC-1). */
-export const KEEP_SEARCH_IDS = new Set(['az-de-a088cd7919', 'az-es-1bf9950098']);
+import { KEEP_SEARCH_IDS } from './go-table-keep-search-ids.mjs';
+
+export { KEEP_SEARCH_IDS };
 const TABLE_FILE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), 'go-table.json');
 const TAGS = {
 	'www.amazon.fr': 'manuso06-21',
