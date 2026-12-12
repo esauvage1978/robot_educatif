@@ -1,23 +1,46 @@
 ---
-title: "mBot2 vs CyberPi : robot ou carte programmable Makeblock ?"
-description: "mBot2 ou CyberPi : robot roulant complet ou carte Wi-Fi avec écran ? Prix, usages, programmation mBlock et schéma pour choisir en classe ou à la maison."
-pubDate: "2026-03-30"
-updatedDate: "2026-12-04"
-heroImage: "../../assets/blog-heroes/hero-mbot-vs.webp"
+title: 'mBot2 vs CyberPi : robot ou carte programmable Makeblock ?'
+description: >-
+  mBot2 ou CyberPi : robot roulant complet ou carte Wi-Fi avec écran ? Prix, usages, programmation mBlock et schéma pour
+  choisir en classe ou à la maison.
+pubDate: '2026-03-30'
+updatedDate: '2026-12-04'
+heroImage: ../../assets/blog-heroes/hero-mbot-vs.webp
 categories:
-  - "Comparatif"
-  - "mBot 2"
-  - "CyberPi"
-  - "Makeblock"
+  - Comparatif
+  - mBot 2
+  - CyberPi
+  - Makeblock
 relatedLinks:
-  - title: "CyberPi : présentation"
-    href: "/decouvrez-makeblock-cyberpi-une-carte-de-developpement-electronique-polyvalente/"
-  - title: "mBot2 : robot éducatif"
-    href: "/mbot2-de-makeblock-le-robot-educatif-pour-apprendre-la-robotique/"
-  - title: "Raspberry Pi ou kit robot ado"
-    href: "/raspberry-pi-ou-kit-robot-ado-guide/"
-  - title: "Quel logiciel mBlock pour vos appareils"
-    href: "/logiciel-mblock-makeblock-mbot-quel-choisir/"
+  - title: 'CyberPi : présentation'
+    href: /decouvrez-makeblock-cyberpi-une-carte-de-developpement-electronique-polyvalente/
+  - title: 'mBot2 : robot éducatif'
+    href: /mbot2-de-makeblock-le-robot-educatif-pour-apprendre-la-robotique/
+  - title: Raspberry Pi ou kit robot ado
+    href: /raspberry-pi-ou-kit-robot-ado-guide/
+  - title: Quel logiciel mBlock pour vos appareils
+    href: /logiciel-mblock-makeblock-mbot-quel-choisir/
+answer30: >-
+  Choisissez le <strong>mBot2</strong> pour un robot qui roule et se montre en démo ; la <strong>CyberPi</strong> seule
+  si l’objectif est une carte avec écran, capteurs et Wi-Fi sans châssis.
+points:
+  - icon: bolt
+    title: Mobile ou sur table
+    text: 'Parcours au sol et capteurs de ligne : mBot2. Console, mini-jeux, objets connectés : CyberPi.'
+  - icon: cart
+    title: Prix datés
+    text: Les montants du corps d’article viennent d’un relevé Amazon.fr — vérifiez la fiche du jour avant achat.
+  - icon: child
+    title: Âge réel
+    text: La fiche mBot2 indique souvent 10 ans et plus ; adaptez à la lecture et à la patience de l’enfant.
+  - icon: wifi
+    title: mBlock commun
+    text: Les deux se programment en blocs puis en Python — un seul logiciel à installer.
+conclusion: >-
+  Demandez à l’enfant ce qu’il veut montrer en premier : une <strong>vidéo de robot</strong> ou un <strong>objet sur
+  l’écran</strong>. Une seule réponse suffit pour trancher sans acheter les deux tout de suite.
+structureSkip:
+  - faq
 ---
 
 **mBot2** est avant tout un **robot mobile** : on pense **parcours**, **capteurs au sol**, **démo** en quelques minutes. **CyberPi** est une **carte de développement** : on pense **console**, **objets connectés**, **projet sans roues** si on le souhaite. Les deux sont [Makeblock](/marque-makeblock/) et **mBlock**, mais le **geste pédagogique** n’est pas le même.

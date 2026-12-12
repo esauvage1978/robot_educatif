@@ -12,6 +12,9 @@ import { getCollection } from 'astro:content';
 import { resolveRelatedThumbs } from '../../lib/sidebarRelatedThumb';
 import { withBase } from '../../lib/siteUrl';
 import HeroBands from '../article/HeroBands.astro';
+import ArticleFrontmatterBlocks from './ArticleFrontmatterBlocks.astro';
+import EditorialReadAlso from '../EditorialReadAlso.astro';
+import ArticleTemplateEngage from './ArticleTemplateEngage.astro';
 
 type Lang = 'fr' | 'en' | 'de' | 'es' | 'it' | 'nl';
 interface Crumb {
@@ -31,6 +34,13 @@ interface Props {
 	/** Classe du conteneur de texte d'origine (ex. article-content) */
 	extraProseClass?: string;
 	variant?: string;
+	/** Blocs issus du frontmatter (réponse 30 s, points, conclusion, FAQ). */
+	structure?: import('../../lib/articleFrontmatterBlocks.mjs').ArticleStructureFrontmatter;
+	/** Partage / notation : chemin public (avec base) de la page. */
+	engageUrl?: string;
+	engageTitle?: string;
+	engageDescription?: string;
+	engageMedia?: string;
 }
 
 const {
@@ -42,6 +52,11 @@ const {
 	proseClass,
 	extraProseClass,
 	variant = 'article',
+	structure,
+	engageUrl,
+	engageTitle,
+	engageDescription,
+	engageMedia,
 } = Astro.props;
 
 const L = {
@@ -68,8 +83,14 @@ const hasMedia = Astro.slots.has('media');
 const hasMeta = Astro.slots.has('meta');
 const hasBefore = Astro.slots.has('before');
 const hasEngageRow = Astro.slots.has('engage-row');
+const hasEngageSlot = Astro.slots.has('engage');
+const hasReadAlsoSlot = Astro.slots.has('readalso');
 const refonteShell = variant === 'domotique-refonte';
 const heroMedia = hasMedia && !refonteShell;
+const resolvedEngageUrl =
+	engageUrl ?? withBase(pathname.endsWith('/') ? pathname : `${pathname}/`);
+const shareTitle = engageTitle ?? title;
+const shareDesc = engageDescription ?? description;
 ---
 
 <main class:list={['guide-tpl', 'guide-tpl--article', refonteShell && 'guide-tpl--refonte']} data-guide-template={`${variant}-v1`}>
@@ -135,12 +156,24 @@ const heroMedia = hasMedia && !refonteShell;
 			</div>
 		)}
 
+		{structure && (
+			<ArticleFrontmatterBlocks
+				lang={lang}
+				answer30={structure.answer30}
+				pointsIntro={structure.pointsIntro}
+				points={structure.points}
+				conclusion={structure.conclusion}
+				faq={structure.faq}
+				skip={structure.structureSkip}
+			/>
+		)}
+
 		<div class:list={['gt-prose prose', proseClass, extraProseClass]}>
 			<slot />
 		</div>
 
 		<section class="gt-readalso gt-readalso--generic">
-			<slot name="readalso" />
+			{hasReadAlsoSlot ? <slot name="readalso" /> : <EditorialReadAlso pathname={pathname} />}
 			{related.length > 0 && (
 				<div class="gt-related" data-pagefind-ignore="all">
 					<h2 class="gt-related__title gt-h2">{L.same}</h2>
@@ -167,13 +200,23 @@ const heroMedia = hasMedia && !refonteShell;
 			)}
 		</section>
 
-		<section class="gt-engage" aria-label={L.engage}>
-			{hasEngageRow && (
-				<div class="gt-engage__row">
-					<slot name="engage-row" />
-				</div>
-			)}
-			<slot name="engage" />
-		</section>
+		{hasEngageSlot ? (
+			<section class="gt-engage" aria-label={L.engage}>
+				{hasEngageRow && (
+					<div class="gt-engage__row">
+						<slot name="engage-row" />
+					</div>
+				)}
+				<slot name="engage" />
+			</section>
+		) : (
+			<ArticleTemplateEngage
+				lang={lang}
+				url={resolvedEngageUrl}
+				title={shareTitle}
+				description={shareDesc}
+				media={engageMedia}
+			/>
+		)}
 	</div>
 </main>

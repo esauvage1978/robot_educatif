@@ -1,8 +1,29 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "Arduino functions: create and call functions in C"
-description: "Arduino functions: scope, DRY, readable code, avoid globals. 20 exercises with solutions."
-updated: "31 October 2026"
+title: 'Arduino functions: create and call functions in C'
+description: 'Arduino functions: scope, DRY, readable code, avoid globals. 20 exercises with solutions.'
+updated: 31 October 2026
+answer30: >-
+  Group repeated code into <strong>functions with parameters</strong> instead of copy-paste in <code>loop()</code> —
+  your mBot or robot car stays readable when sensors are added.
+points:
+  - icon: tools
+    title: One job per function
+    text: 'Read sensor, decide, act — three short functions beat one long loop.'
+  - icon: bolt
+    title: Parameters
+    text: Pass distances or pin numbers in; avoid global variables when starting out.
+  - icon: check
+    title: DRY
+    text: 'If you typed the same block twice, it belongs in a helper function.'
+  - icon: child
+    title: Robot context
+    text: Ultrasonic stop and line follow share patterns — reuse them across lessons.
+conclusion: >-
+  Finish lesson 4 (<a href="/en/arduino-c-loops-and-timing/">loops and timing</a>) first if <code>millis()</code> still
+  feels new — functions sit on top of that timing model.
+structureSkip:
+  - faq
 ---
 
 ![Arduino Uno board seen from an angle — the board on which these function exercises run](/images/lot2/arduino-uno-perspective.webp)

@@ -3,9 +3,7 @@ import HubEssentials from '../components/HubEssentials.astro';
 import '../styles/global.css';
 import '../styles/dark-mobile-surfaces-fix.css';
 import '../styles/article-refonte.css';
-import ArticleQuestionForm from '../components/ArticleQuestionForm.astro';
 import ShareButtons from '../components/ShareButtons.astro';
-import PageRatingWidget from '../components/PageRatingWidget.astro';
 import BaseHead from '../components/BaseHead.astro';
 import StructuredDataFaq from '../components/StructuredDataFaq.astro';
 import Header from '../components/Header.astro';
@@ -22,8 +20,7 @@ import ArticleByline from '../components/ArticleByline.astro';
 import StructuredDataArticle from '../components/StructuredDataArticle.astro';
 import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
 import { guideArticleDates } from '../lib/guideArticleDates.mjs';
-import EditorialReadAlso from '../components/EditorialReadAlso.astro';
-import ShareBarVisuel from '../components/ShareBarVisuel.astro';
+import { mergeFaqSchema, structureFromFrontmatter } from '../lib/articleFrontmatterBlocks.mjs';
 import GscIntentCta from '../components/GscIntentCta.astro';
 import { gscIntentForPath } from '../lib/gscIntentPages.mjs';
 import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
@@ -63,6 +60,8 @@ const noelHref =
 				? 'ca'
 				: 'en'
 	] || NOEL_PATHS.en;
+const articleStructure = structureFromFrontmatter(fm);
+const faqSchemaMerged = mergeFaqSchema(fm.faq, fm.faqSchema);
 ---
 <html lang={pageLang === 'nl' ? 'nl' : htmlLang}>
 	<head>
@@ -76,7 +75,7 @@ const noelHref =
 			articleSlug={articleSlug}
 		/>
 		<StructuredDataBreadcrumb items={[{ name: 'Home', url: homeUrl }, { name: title, url: _n }]} />
-		<StructuredDataFaq items={fm.faqSchema} />
+		<StructuredDataFaq items={faqSchemaMerged} />
 		<style>
 			main {
 				width: 100%;
@@ -295,6 +294,10 @@ const noelHref =
 			description={description}
 			crumbs={[{ label: 'Home', href: homeUrl }, { label: title }]}
 			relatedLinks={hubRelated}
+			structure={articleStructure}
+			engageUrl={withBase(sharePath)}
+			engageTitle={shareTitle ?? title}
+			engageDescription={shareDescription ?? description}
 		>
 			<Fragment slot="byline">
 				<ArticleByline lang={pageLang} dateText={updated} updated={Boolean(updated)} minutes={readingMinutes} />
@@ -317,16 +320,6 @@ const noelHref =
 			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
 			<slot />
 			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
-			<Fragment slot="readalso">
-				<EditorialReadAlso />
-			</Fragment>
-			<Fragment slot="engage-row">
-				<ShareBarVisuel url={withBase(sharePath)} title={shareTitle ?? title} description={shareDescription ?? description} lang={pageLang} />
-			</Fragment>
-			<Fragment slot="engage">
-				<PageRatingWidget lang={pageLang} />
-				<ArticleQuestionForm lang={pageLang} pageTitle={title} />
-			</Fragment>
 		</ArticleTemplateShell>
 		<Footer />
 	</body>

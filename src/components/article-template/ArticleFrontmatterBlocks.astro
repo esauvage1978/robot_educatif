@@ -1,0 +1,116 @@
+---
+import GuideIcon from '../guide-template/GuideIcon.astro';
+import { articleUi } from '../../data/articleRefonteI18n.mjs';
+import type { GuideIcon as IconName } from '../../data/guideTemplates/types';
+import { normalizeRichBlock } from '../../lib/articleFrontmatterBlocks.mjs';
+
+type Lang = 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+type Point = { icon?: IconName; title: string; text: string };
+type FaqItem = { question: string; answer: string };
+
+interface Props {
+	lang?: Lang;
+	answer30?: string | { html: string; title?: string };
+	pointsIntro?: string;
+	points?: Point[];
+	conclusion?: string | { html: string; title?: string };
+	faq?: FaqItem[];
+	skip?: ('answer' | 'points' | 'conclusion' | 'faq')[];
+}
+
+const {
+	lang = 'fr',
+	answer30,
+	pointsIntro,
+	points = [],
+	conclusion,
+	faq = [],
+	skip = [],
+} = Astro.props;
+
+const L = articleUi(lang);
+const skipSet = new Set(skip);
+const answer = !skipSet.has('answer') ? normalizeRichBlock(answer30) : null;
+const concl = !skipSet.has('conclusion') ? normalizeRichBlock(conclusion) : null;
+const showPoints = !skipSet.has('points') && points.length > 0;
+const showFaq = !skipSet.has('faq') && faq.length >= 3;
+
+const CONCLUSION_TITLE: Record<Lang, string> = {
+	fr: 'Notre conclusion',
+	en: 'Our conclusion',
+	de: 'Unser Fazit',
+	it: 'Conclusione',
+	es: 'Conclusión',
+	nl: 'Conclusie',
+};
+const FAQ_TITLE: Record<Lang, string> = {
+	fr: 'Questions fréquentes',
+	en: 'Frequently asked questions',
+	de: 'Häufige Fragen',
+	it: 'Domande frequenti',
+	es: 'Preguntas frecuentes',
+	nl: 'Veelgestelde vragen',
+};
+---
+
+{answer && (
+	<section id="cat-answer" class="gt-answer" aria-labelledby="gt-answer-title">
+		<div class="gt-answer__icon"><GuideIcon name="bolt" size={26} /></div>
+		<div class="gt-answer__body">
+			<h2 id="gt-answer-title" class="gt-answer__title">{answer.title ?? L.quickAnswer}</h2>
+			<p set:html={answer.html} />
+		</div>
+	</section>
+)}
+
+{showPoints && (
+	<section class="gt-points" aria-labelledby="gt-points-title">
+		<h2 id="gt-points-title" class="gt-h2">{L.checkpoints}</h2>
+		{pointsIntro && <p class="gt-section-intro">{pointsIntro}</p>}
+		<div class="gt-points__grid">
+			{points.map((p) => (
+				<div class="gt-point">
+					<span class="gt-point__icon"><GuideIcon name={p.icon ?? 'check'} size={26} /></span>
+					<h3 class="gt-point__title">{p.title}</h3>
+					<p class="gt-point__text">{p.text}</p>
+				</div>
+			))}
+		</div>
+		<div class="gt-points__list">
+			{points.map((p) => (
+				<details class="gt-fold">
+					<summary>
+						<span class="gt-point__icon"><GuideIcon name={p.icon ?? 'check'} size={22} /></span>
+						<span class="gt-fold__label">{p.title}</span>
+						<span class="gt-fold__chev"><GuideIcon name="chevron" size={20} /></span>
+					</summary>
+					<p>{p.text}</p>
+				</details>
+			))}
+		</div>
+	</section>
+)}
+
+{concl && (
+	<section class="gsc-intent-conclusion" aria-labelledby="article-editorial-conclusion-title">
+		<h2 id="article-editorial-conclusion-title">{concl.title ?? CONCLUSION_TITLE[lang] ?? CONCLUSION_TITLE.fr}</h2>
+		<div set:html={concl.html} />
+	</section>
+)}
+
+{showFaq && (
+	<section class="gt-faq" aria-labelledby="gt-faq-title">
+		<h2 id="gt-faq-title" class="gt-h2">{FAQ_TITLE[lang] ?? FAQ_TITLE.fr}</h2>
+		<div class="gt-faq__list">
+			{faq.map((f) => (
+				<details class="gt-fold gt-fold--faq">
+					<summary>
+						<span class="gt-fold__label">{f.question}</span>
+						<span class="gt-fold__chev"><GuideIcon name="chevron" size={20} /></span>
+					</summary>
+					<div class="gt-fold__answer"><p set:html={f.answer} /></div>
+				</details>
+			))}
+		</div>
+	</section>
+)}

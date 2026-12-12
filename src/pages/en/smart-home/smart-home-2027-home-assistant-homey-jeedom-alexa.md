@@ -1,8 +1,38 @@
 ---
 layout: ../../../layouts/EnPost.astro
-title: "Smart home 2027: Home Assistant vs Homey vs Jeedom vs Alexa"
-description: "2027 platform comparison: Home Assistant, Homey Pro, Jeedom and Alexa/Google. Cost, data locality, protocols and ease of use to pick the right hub before…"
-updated: "28 October 2026"
+title: 'Smart home 2027: Home Assistant vs Homey vs Jeedom vs Alexa'
+description: >-
+  2027 platform comparison: Home Assistant, Homey Pro, Jeedom and Alexa/Google. Cost, data locality, protocols and ease
+  of use to pick the right hub before…
+updated: 28 October 2026
+answer30: >-
+  <strong>Home Assistant</strong> for open local control; <strong>Homey</strong> for easier multi-radio daily use;
+  <strong>Jeedom</strong> for plugin-centric setups; <strong>Alexa/Google</strong> when voice beats privacy.
+points:
+  - icon: home
+    title: Local data
+    text: See what runs without mandatory cloud and what needs a US account.
+  - icon: cart
+    title: Total cost
+    text: 'Hub, dongles, optional subscriptions, and install time all count.'
+  - icon: wifi
+    title: Protocols
+    text: 'Match Zigbee, Thread, Matter, and Z-Wave to devices you already own.'
+  - icon: tools
+    title: DIY level
+    text: ESP32 and YAML are not the same effort as a polished consumer app.
+conclusion: >-
+  Write down <strong>three automations you need this year</strong> and your cloud tolerance — use the table to drop one
+  platform, not to buy everything.
+faq:
+  - question: Migrate off Alexa?
+    answer: >-
+      Often device by device — see <a href="/en/smart-home/home-assistant-jeedom-homey-which-hub/">HA vs Homey vs
+      Jeedom</a>.
+  - question: Homey subscription?
+    answer: Homey Pro avoids Homey Cloud subscription; paid apps may still apply.
+  - question: Matter in 2027?
+    answer: Matter helps new gear but does not replace every legacy Zigbee coordinator.
 ---
 
 <section class="re-dom-gear-2027">

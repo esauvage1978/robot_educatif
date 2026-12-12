@@ -1,30 +1,54 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "robot-educatif.info comparisons: robots, Pi and smart home"
-description: "Head-to-head guides on robot-educatif.info: alternatives to guessing — mBot vs mBot2, Raspberry Pi 3/4/5, Home Assistant Green vs Pi 5, LEGO SPIKE options. Tables + buy links."
-updated: "18 November 2026"
-schemaUpdated: "2026-11-18"
+title: 'robot-educatif.info comparisons: robots, Pi and smart home'
+description: >-
+  Head-to-head guides on robot-educatif.info: alternatives to guessing — mBot vs mBot2, Raspberry Pi 3/4/5, Home
+  Assistant Green vs Pi 5, LEGO SPIKE options. Tables + buy links.
+updated: 18 November 2026
+schemaUpdated: '2026-11-18'
 faqSchema:
-  - question: "Which comparison should I read first on robot-educatif.info?"
-    answer: "For a child's first robot, open mBot vs mBot2. For a home server or smart home hub, read Raspberry Pi 3 vs 4 vs 5, then Home Assistant Green vs Pi 5."
-  - question: "Are prices in the comparisons live?"
-    answer: "Robot pages use affiliate /go/ links; confirm price and kit name on Amazon before checkout."
-  - question: "Does robot-educatif.info cover LEGO classroom kits?"
-    answer: "Yes — see the SPIKE Prime alternatives article after LEGO direct sales ended."
+  - question: Which comparison should I read first on robot-educatif.info?
+    answer: >-
+      For a child's first robot, open mBot vs mBot2. For a home server or smart home hub, read Raspberry Pi 3 vs 4 vs 5,
+      then Home Assistant Green vs Pi 5.
+  - question: Are prices in the comparisons live?
+    answer: Robot pages use affiliate /go/ links; confirm price and kit name on Amazon before checkout.
+  - question: Does robot-educatif.info cover LEGO classroom kits?
+    answer: Yes — see the SPIKE Prime alternatives article after LEGO direct sales ended.
+answer30: >-
+  Open a comparison when two products look alike on paper but differ on <strong>price, software, or age</strong>. For a
+  first classroom robot, start with <a href="/en/mbot-vs-mbot2/">mBot vs mBot2</a>.
+points:
+  - icon: bolt
+    title: One clear winner
+    text: 'Each article states which option fits a named scenario (home, class, smart home).'
+  - icon: cart
+    title: Prices move
+    text: Affiliate /go/ links — confirm price and kit name on your Amazon store before paying.
+  - icon: wifi
+    title: Software path
+    text: 'CyberPi, mCore, Scratch, Python: the comparison spells out what installs on day one.'
+  - icon: home
+    title: Not only robots
+    text: Pi generations and Home Assistant Green appear here when the hub is the decision.
+conclusion: >-
+  Shortlist two names, read <strong>one</strong> comparison, then the buying guide for your child’s age to validate
+  budget and accessories.
+faq:
+  - question: Which comparison first on robot-educatif.info?
+    answer: >-
+      First robot: <a href="/en/mbot-vs-mbot2/">mBot vs mBot2</a>. Home server: <a
+      href="/en/raspberry-pi-3-vs-4-vs-5/">Raspberry Pi 3 vs 4 vs 5</a>, then <a
+      href="/en/smart-home/home-assistant-green-vs-raspberry-pi-5/">Green vs Pi 5</a>.
+  - question: Are prices in the comparisons live?
+    answer: Robot pages use affiliate /go/ links; confirm price and kit name on Amazon before checkout.
+  - question: LEGO classroom kits?
+    answer: >-
+      See <a href="/en/lego-education-computer-science-ai-2026-spike-prime-alternatives/">SPIKE Prime alternatives</a>
+      after LEGO direct sales ended.
 ---
 
 <p><em>Last updated 18 November 2026.</em></p>
-
-<div class="article-toc" role="navigation" aria-label="Table of contents">
-<p><strong>On this page</strong></p>
-<ol>
-<li><a href="#comparison-table">Comparison table</a></li>
-<li><a href="#pick-by-question">Pick by question</a></li>
-<li><a href="#kits-on-test">Kits we compare most</a></li>
-</ol>
-</div>
-
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/">Home</a> · Comparisons</nav>
 
 <p><strong>Short answer (November 2026)</strong> — On <strong>robot-educatif.info</strong>, use a comparison when two products look similar on paper but differ on price, software, or age range. Each article below picks a winner for a clear scenario (home, classroom, smart home).</p>
 
