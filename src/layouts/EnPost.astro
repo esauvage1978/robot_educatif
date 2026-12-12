@@ -24,6 +24,7 @@ import { guideArticleDates } from '../lib/guideArticleDates.mjs';
 import { mergeFaqSchema, structureFromFrontmatter } from '../lib/articleFrontmatterBlocks.mjs';
 import GscIntentCta from '../components/GscIntentCta.astro';
 import { gscIntentForPath } from '../lib/gscIntentPages.mjs';
+import { rxmEmbeddedConclusionPick, showGscIntentConclusionCta } from '../lib/rxmConclusionEmbed.mjs';
 import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
 import { isArticleRefonte } from '../lib/articleRefonte.mjs';
 import { useLotL01RxmVisual } from '../lib/lotL01RxmVisual.mjs';
@@ -86,6 +87,7 @@ const noelHref =
 				: 'en'
 	] || NOEL_PATHS.en;
 const faqSchemaMerged = mergeFaqSchema(fm.faq, fm.faqSchema);
+const conclusionPick = rxmEmbeddedConclusionPick({ rxmVisual, gscIntent, hasEditorialConclusion });
 const isSmartHome2027 = _n.includes('smart-home-2027-home-assistant-homey-jeedom-alexa');
 ---
 <html lang={pageLang === 'nl' ? 'nl' : htmlLang}>
@@ -325,6 +327,7 @@ const isSmartHome2027 = _n.includes('smart-home-2027-home-assistant-homey-jeedom
 			engageTitle={shareTitle ?? title}
 			engageDescription={shareDescription ?? description}
 			rxmVisual={rxmVisual}
+			conclusionPick={conclusionPick}
 		>
 			<Fragment slot="byline">
 				<ArticleByline lang={pageLang} dateText={updated} updated={Boolean(updated)} minutes={readingMinutes} />
@@ -355,7 +358,7 @@ const isSmartHome2027 = _n.includes('smart-home-2027-home-assistant-homey-jeedom
 				<GscIntentCta config={gscIntent} phase="table" rxmVisual={rxmVisual} />
 			)}
 			<slot />
-			{gscIntent && !gscIntent.skipInjectConclusion && (
+			{showGscIntentConclusionCta({ rxmVisual, gscIntent, hasEditorialConclusion }) && (
 				<GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} rxmVisual={rxmVisual} />
 			)}
 		</ArticleTemplateShell>

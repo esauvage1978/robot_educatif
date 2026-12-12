@@ -8,7 +8,7 @@ import {
 	SPARE_PARTS_UI,
 	SPARE_PARTS_MBLOCK_HREF,
 } from '../../data/smartHomeSpareParts.mjs';
-import { DISCLAIMER_LOW_VOLTAGE, SUPPORT_BLOCK_TITLE } from '../../data/repairCompliance.mjs';
+import { DISCLAIMER_LOW_VOLTAGE, SMART_HOME_MANUFACTURERS } from '../../data/repairCompliance.mjs';
 import { withBase } from '../../lib/siteUrl';
 
 interface Props {
@@ -49,6 +49,18 @@ const matrixPath = {
 }[lang];
 
 const mblockPath = SPARE_PARTS_MBLOCK_HREF[lang as keyof typeof SPARE_PARTS_MBLOCK_HREF];
+const supportBrands = SMART_HOME_MANUFACTURERS;
+const emailLabel =
+	lang === 'fr' ? 'E-mail' : lang === 'de' ? 'E-Mail' : lang === 'it' ? 'E-mail' : lang === 'es' ? 'Correo' : 'Email';
+const phoneLabel =
+	lang === 'fr' ? 'Téléphone' : lang === 'de' ? 'Telefon' : lang === 'it' ? 'Telefono' : lang === 'es' ? 'Teléfono' : 'Phone';
+const supportHeading = {
+	fr: 'Contacter l’assistance officielle & SAV constructeur',
+	en: 'Contact official manufacturer support',
+	de: 'Offizieller Hersteller-Support & SAV',
+	it: 'Assistenza ufficiale dei produttori',
+	es: 'Asistencia oficial de fabricantes',
+}[lang];
 
 const introHeading = {
 	fr: 'Pièces détachées et capteurs',
@@ -161,15 +173,31 @@ const disclaimerHeading = {
 				</p>
 			)}
 		</SparePartsRxmSection>
-		<SparePartsRxmSection title={SUPPORT_BLOCK_TITLE[lang]} id="sp-support" index={5}>
-			<RepairComplianceSections
-				lang={lang}
-				showDisclaimer={false}
-				showAssist={false}
-				showSav={false}
-				showSupport={true}
-				variant="smart-home"
-			/>
+		<SparePartsRxmSection title={supportHeading} id="sp-support" index={5}>
+			<div class="sp-support-grid" role="list">
+				{supportBrands.map((brand) => (
+					<div class="sp-support-brand" role="listitem">
+						<p class="sp-support-brand__name"><strong>{brand.name[lang]}</strong></p>
+						<ul class="sp-support-brand__links">
+							{brand.links.map((link) => (
+								<li>
+									<a href={link.url} rel="noopener noreferrer" target="_blank">{link.label[lang]}</a>
+								</li>
+							))}
+							{brand.email && (
+								<li>
+									{emailLabel}: <a href={`mailto:${brand.email}`}>{brand.email}</a>
+								</li>
+							)}
+							{brand.phone && (
+								<li>
+									{phoneLabel}: <a href={`tel:${brand.phone.replace(/\s/g, '')}`}>{brand.phone}</a>
+								</li>
+							)}
+						</ul>
+					</div>
+				))}
+			</div>
 		</SparePartsRxmSection>
 	</>
 ) : (
@@ -280,3 +308,29 @@ const disclaimerHeading = {
 		<RepairComplianceSections lang={lang} showAssist={false} showDisclaimer={false} showSav={false} variant="smart-home" />
 	</>
 )}
+
+<style>
+	.sp-support-grid {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 1.25rem 2rem;
+		width: 100%;
+	}
+	.sp-support-brand {
+		margin: 0;
+		min-width: 0;
+	}
+	.sp-support-brand__name {
+		margin: 0 0 0.35rem;
+	}
+	.sp-support-brand__links {
+		margin: 0;
+		padding-left: 1.1rem;
+		line-height: 1.45;
+	}
+	@media (max-width: 720px) {
+		.sp-support-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+</style>

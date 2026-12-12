@@ -601,6 +601,7 @@ export const GSC_INTENT_LOCALE_PATCH = {
 				{ id: 'raspberry-pi-5-4gb', badge: '4 GB' },
 				{ id: 'raspberry-pi-5-8gb', badge: '8 GB' },
 			],
+			conclusion: { id: 'raspberry-pi-5-4gb', badge: 'Pi zuerst absichern' },
 		},
 		es: {
 			pick: [
@@ -611,6 +612,7 @@ export const GSC_INTENT_LOCALE_PATCH = {
 				{ id: 'raspberry-pi-5-4gb', badge: '4 GB' },
 				{ id: 'raspberry-pi-5-8gb', badge: '8 GB' },
 			],
+			conclusion: { id: 'raspberry-pi-5-4gb', badge: 'Protege el Pi primero' },
 		},
 		it: {
 			pick: [
@@ -621,6 +623,10 @@ export const GSC_INTENT_LOCALE_PATCH = {
 				{ id: 'raspberry-pi-5-4gb', badge: '4 GB' },
 				{ id: 'raspberry-pi-5-8gb', badge: '8 GB' },
 			],
+			conclusion: { id: 'raspberry-pi-5-4gb', badge: 'Proteggi prima il Pi' },
+		},
+		de: {
+			conclusion: { id: 'raspberry-pi-5-4gb', badge: 'Pi zuerst absichern' },
 		},
 	},
 	'matter-2027-i18n': {
@@ -633,6 +639,7 @@ export const GSC_INTENT_LOCALE_PATCH = {
 				{ id: 'raspberry-pi-5-4gb', badge: 'Pi 5 + dongle' },
 				{ id: 'gmktec-m6-ultra', badge: 'x86 silencioso' },
 			],
+			conclusion: { id: 'raspberry-pi-5-4gb', badge: 'Arranque prudente' },
 		},
 		it: {
 			pick: [
@@ -643,6 +650,10 @@ export const GSC_INTENT_LOCALE_PATCH = {
 				{ id: 'raspberry-pi-5-4gb', badge: 'Pi 5 + chiavetta' },
 				{ id: 'gmktec-m6-ultra', badge: 'x86 silenzioso' },
 			],
+			conclusion: { id: 'raspberry-pi-5-4gb', badge: 'Partenza graduale' },
+		},
+		de: {
+			conclusion: { id: 'raspberry-pi-5-4gb', badge: 'Vorsichtiger Einstieg' },
 		},
 	},
 	'robots-calendar-i18n': {

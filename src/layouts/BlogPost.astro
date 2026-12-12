@@ -30,6 +30,7 @@ import GscIntentCta from '../components/GscIntentCta.astro';
 import CulturaBannerArticle from '../components/CulturaBannerArticle.astro';
 import PartenaireNoelEncarts from '../components/PartenaireNoelEncarts.astro';
 import { gscIntentForPath, gscIntentForSlug } from '../lib/gscIntentPages.mjs';
+import { rxmEmbeddedConclusionPick, showGscIntentConclusionCta } from '../lib/rxmConclusionEmbed.mjs';
 import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
 import { isFrCulturaBannerSlug } from '../lib/culturaBannerPaths.mjs';
 import { useLotL01RxmVisual } from '../lib/lotL01RxmVisual.mjs';
@@ -161,6 +162,8 @@ const gscIntent = gscIntentRaw
 	: null;
 /** Comparatifs L02 : pas d’encarts tutoriel / choix robot après la FAQ. */
 const suppressLegacyTutorialEncarts = Boolean(rxmVisual && gscIntent);
+const conclusionPick = rxmEmbeddedConclusionPick({ rxmVisual, gscIntent, hasEditorialConclusion });
+const showGscConclusion = showGscIntentConclusionCta({ rxmVisual, gscIntent, hasEditorialConclusion });
 const showCulturaBanners = isFrCulturaBannerSlug(articleSlug);
 const noelHref =
 	NOEL_PATHS[
@@ -264,6 +267,7 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 			engageDescription={shareDescription ?? description}
 			engageMedia={pinterestMediaUrl || undefined}
 			rxmVisual={rxmVisual}
+			conclusionPick={conclusionPick}
 		>
 			<Fragment slot="byline">
 				<ArticleByline
@@ -338,9 +342,9 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 			<slot />
 			{(chooseRobotAges ||
 				(tutorialProducts && tutorialProducts.length > 0) ||
-				(gscIntent && !gscIntent.skipInjectConclusion)) && (
+				showGscConclusion) && (
 				<Fragment slot="afterOutro">
-					{gscIntent && !gscIntent.skipInjectConclusion && (
+					{showGscConclusion && (
 						<GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} rxmVisual={rxmVisual} />
 					)}
 					{chooseRobotAges && !suppressLegacyTutorialEncarts && (

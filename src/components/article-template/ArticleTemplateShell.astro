@@ -43,6 +43,7 @@ interface Props {
 	engageDescription?: string;
 	engageMedia?: string;
 	rxmVisual?: boolean;
+	conclusionPick?: { productId: string; badge?: string; lang?: string; market?: string } | null;
 }
 
 const {
@@ -60,6 +61,7 @@ const {
 	engageDescription,
 	engageMedia,
 	rxmVisual = false,
+	conclusionPick = null,
 } = Astro.props;
 
 const L = {
@@ -206,6 +208,7 @@ const shareDesc = engageDescription ?? description;
 				faq={structure.faq}
 				skip={structure.structureSkip}
 				rxmVisual={rxmVisual}
+				conclusionPick={conclusionPick}
 			/>
 		)}
 

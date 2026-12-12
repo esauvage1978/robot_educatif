@@ -15,6 +15,7 @@ import DomotiqueBreadcrumbNav from '../components/DomotiqueBreadcrumbNav.astro';
 import { mergeFaqSchema, structureFromFrontmatter } from '../lib/articleFrontmatterBlocks.mjs';
 import GscIntentCta from '../components/GscIntentCta.astro';
 import { gscIntentForPath } from '../lib/gscIntentPages.mjs';
+import { rxmEmbeddedConclusionPick, showGscIntentConclusionCta } from '../lib/rxmConclusionEmbed.mjs';
 import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
 import PartenaireNoelEncarts from '../components/PartenaireNoelEncarts.astro';
 import StructuredDataFaq from '../components/StructuredDataFaq.astro';
@@ -118,6 +119,7 @@ const gscIntent = gscIntentRaw
 		}
 	: null;
 const noelHref = NOEL_PATHS.fr;
+const conclusionPick = rxmEmbeddedConclusionPick({ rxmVisual, gscIntent, hasEditorialConclusion });
 ---
 
 <html lang={pageLang}>
@@ -249,6 +251,7 @@ const noelHref = NOEL_PATHS.fr;
 			extraProseClass="article-content"
 			variant={rxmVisual ? 'rxm' : articleRefonte ? 'domotique-refonte' : 'domotique'}
 			rxmVisual={rxmVisual}
+			conclusionPick={conclusionPick}
 			proseClass={articleRefonte ? 'guide-tpl--refonte' : undefined}
 			structure={articleStructure}
 			engageUrl={withBase(selfPath)}
@@ -296,7 +299,7 @@ const noelHref = NOEL_PATHS.fr;
 			)}
 			<PartenaireNoelEncarts />
 			<slot />
-			{gscIntent && !gscIntent.skipInjectConclusion && (
+			{showGscIntentConclusionCta({ rxmVisual, gscIntent, hasEditorialConclusion }) && (
 				<GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} rxmVisual={rxmVisual} />
 			)}
 		</ArticleTemplateShell>

@@ -9,10 +9,8 @@ const OUT = process.env.OUT_DIR || '/cursor/stores/self/modele-5ans-l04';
 
 const PAGES = [
 	{ path: '/domotique/pieces-detachees-capteurs-compatibles-moins-cher/', file: 'spare-parts-fr.png' },
-	{ path: '/en/educational-robots-2026-2027-calendar-buying-guide/', file: 'calendar-en.png' },
-	{ path: '/de/smart-home/ersatzteile-sensoren-kompatible-guenstiger/', file: 'spare-parts-de.png' },
 	{ path: '/es/domotica/matter-thread-zigbee-wifi-que-protocolo-2027/', file: 'matter-es.png' },
-	{ path: '/nl/mbot-vs-lego-robot/', file: 'mbot-lego-nl.png' },
+	{ path: '/en/educational-robots-2026-2027-calendar-buying-guide/', file: 'calendar-en.png' },
 ];
 
 mkdirSync(OUT, { recursive: true });

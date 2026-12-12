@@ -22,6 +22,7 @@ import { guideArticleDates } from '../lib/guideArticleDates.mjs';
 import { mergeFaqSchema, structureFromFrontmatter } from '../lib/articleFrontmatterBlocks.mjs';
 import GscIntentCta from '../components/GscIntentCta.astro';
 import { gscIntentForPath } from '../lib/gscIntentPages.mjs';
+import { rxmEmbeddedConclusionPick, showGscIntentConclusionCta } from '../lib/rxmConclusionEmbed.mjs';
 import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
 import { isArticleRefonte } from '../lib/articleRefonte.mjs';
 import { useLotL01RxmVisual } from '../lib/lotL01RxmVisual.mjs';
@@ -64,6 +65,7 @@ const gscIntent = gscIntentRaw
 		}
 	: null;
 const noelHref = NOEL_PATHS.es;
+const conclusionPick = rxmEmbeddedConclusionPick({ rxmVisual, gscIntent, hasEditorialConclusion });
 const faqSchemaMerged = mergeFaqSchema(fm.faq, fm.faqSchema);
 ---
 <html lang="es">
@@ -303,13 +305,21 @@ const faqSchemaMerged = mergeFaqSchema(fm.faq, fm.faqSchema);
 			engageTitle={fm.shareTitle ?? title}
 			engageDescription={fm.shareDescription ?? description}
 			rxmVisual={rxmVisual}
+			conclusionPick={conclusionPick}
 		>
 			<Fragment slot="byline">
 				<ArticleByline lang="es" dateText={updated} updated={Boolean(updated)} minutes={readingMinutes} />
 			</Fragment>
 			{ill && (
 				<Fragment slot="media">
-					<img src={withBase(ill.src)} alt={`Ilustración: ${title}`} width="960" height="540" fetchpriority="high" decoding="async" />
+					<img
+						src={withBase(ill.src)}
+						alt={ill.real ? title : `Ilustración: ${title}`}
+						width="960"
+						height="540"
+						fetchpriority="high"
+						decoding="async"
+					/>
 					{!ill.real && (
 						<p class="ai-illustration-caption">Ilustración generada con IA</p>
 					)}
@@ -330,7 +340,7 @@ const faqSchemaMerged = mergeFaqSchema(fm.faq, fm.faqSchema);
 				<GscIntentCta config={gscIntent} phase="table" rxmVisual={rxmVisual} />
 			)}
 			<slot />
-			{gscIntent && !gscIntent.skipInjectConclusion && (
+			{showGscIntentConclusionCta({ rxmVisual, gscIntent, hasEditorialConclusion }) && (
 				<GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} rxmVisual={rxmVisual} />
 			)}
 		</ArticleTemplateShell>

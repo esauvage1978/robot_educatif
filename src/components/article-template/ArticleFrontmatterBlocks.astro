@@ -1,6 +1,7 @@
 ---
 import GuideIcon from '../guide-template/GuideIcon.astro';
 import RxmSectionHeading from '../rxm/RxmSectionHeading.astro';
+import RxmConclusionPick from '../rxm/RxmConclusionPick.astro';
 import { articleUi } from '../../data/articleRefonteI18n.mjs';
 import type { GuideIcon as IconName } from '../../data/guideTemplates/types';
 import { normalizeRichBlock } from '../../lib/articleFrontmatterBlocks.mjs';
@@ -20,6 +21,7 @@ interface Props {
 	/** intro = avant le corps ; outro = après le corps (conclusion + FAQ). */
 	phase?: 'intro' | 'outro' | 'all';
 	rxmVisual?: boolean;
+	conclusionPick?: { productId: string; badge?: string; lang?: string; market?: string } | null;
 }
 
 const {
@@ -32,6 +34,7 @@ const {
 	skip = [],
 	phase = 'all',
 	rxmVisual = false,
+	conclusionPick = null,
 } = Astro.props;
 
 const L = articleUi(lang);
@@ -136,6 +139,16 @@ const FAQ_TITLE: Record<Lang, string> = {
 			</div>
 			<div class="gt-prose prose rx-prose rxm-card">
 				<div set:html={concl.html} />
+				{conclusionPick && (
+					<div class="rxm-concl-pick-wrap">
+						<RxmConclusionPick
+							productId={conclusionPick.productId}
+							badge={conclusionPick.badge || ''}
+							lang={conclusionPick.lang}
+							market={conclusionPick.market}
+						/>
+					</div>
+				)}
 			</div>
 		</section>
 	) : (
