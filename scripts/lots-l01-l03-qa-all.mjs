@@ -1,0 +1,274 @@
+#!/usr/bin/env node
+/**
+ * QA unifié L01–L03 : dist locale + parité live. Lit lots.csv (3 lots validés).
+ * Usage: node scripts/lots-l01-l03-qa-all.mjs [--csv path] [--dist dist] [--out report.json]
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import * as cheerio from 'cheerio';
+
+const SITE = 'https://robot-educatif.info';
+const LOTS = new Set([
+	'L01-comparatif-reprise-CD',
+	'L02-comparatif-reprise-CD',
+	'L03-test-reprise-CD',
+]);
+
+const args = process.argv.slice(2);
+const csvPath =
+	args.includes('--csv') ? args[args.indexOf('--csv') + 1] : '/cursor/stores/bot/re-modele-5ans/lots.csv';
+const distRoot = args.includes('--dist') ? args[args.indexOf('--dist') + 1] : path.join(process.cwd(), 'dist');
+const outFile =
+	args.includes('--out')
+		? args[args.indexOf('--out') + 1]
+		: '/cursor/stores/self/modele-5ans-fusion/qa-ecarts.json';
+
+const FR_UI = [
+	'Tarif indicatif',
+	'Relevé le',
+	'Voir le prix',
+	'Lien affilié',
+	'Notre choix',
+	'Comparatif rapide',
+	'Produit du test',
+	'Points forts',
+];
+const EN_UI = ['Affiliate link', 'Our pick', 'Quick comparison', 'Indicative price', 'Checked on', 'See price', "See today's"];
+const INTERNAL_RE = [
+	/products\.json/i,
+	/amazon-latest/i,
+	/gscIntent/i,
+	/\brxmVisual\b/i,
+	/\bTODO\b/,
+	/<a\b[^>]*href="\/go\/[^"]*"[^>]*>\s*\/go\//i,
+];
+
+function parseCsv(file) {
+	const lines = fs.readFileSync(file, 'utf8').trim().split('\n');
+	const rows = [];
+	for (let i = 1; i < lines.length; i++) {
+		const parts = lines[i].split(',');
+		const lot = parts[0];
+		const url = parts[2];
+		const lang = parts[3];
+		if (!LOTS.has(lot) || !url?.startsWith('http')) continue;
+		const u = new URL(url);
+		const p = u.pathname.endsWith('/') ? u.pathname : `${u.pathname}/`;
+		rows.push({ lot, urlPath: p, lang });
+	}
+	return rows;
+}
+
+function localeFromPath(urlPath, langCol) {
+	if (langCol && langCol.length === 2) {
+		if (langCol === 'uk' || langCol === 'ca') return 'en';
+		return langCol;
+	}
+	if (urlPath.startsWith('/de/')) return 'de';
+	if (urlPath.startsWith('/es/')) return 'es';
+	if (urlPath.startsWith('/it/')) return 'it';
+	if (urlPath.startsWith('/nl/')) return 'nl';
+	if (urlPath.startsWith('/en/') || urlPath.startsWith('/uk/') || urlPath.startsWith('/ca/')) return 'en';
+	return 'fr';
+}
+
+function distFile(urlPath) {
+	const rel = urlPath.replace(/^\//, '').replace(/\/$/, '');
+	return path.join(distRoot, rel, 'index.html');
+}
+
+function stripForVisible(html) {
+	return html
+		.replace(/<script[\s\S]*?<\/script>/gi, '')
+		.replace(/<style[\s\S]*?<\/style>/gi, '')
+		.replace(/<[^>]*\bhidden\b[^>]*>[\s\S]*?<\/[^>]+>/gi, '');
+}
+
+function norm(s) {
+	return s
+		.replace(/\s+/g, ' ')
+		.trim()
+		.toLowerCase()
+		.normalize('NFD')
+		.replace(/\p{M}/gu, '')
+		.replace(/[«»"']/g, '');
+}
+
+function paragraphCovered(chunk, fullNorm) {
+	const n = norm(chunk).replace(/[£$€]/g, '¤');
+	const full = fullNorm.replace(/[£$€]/g, '¤');
+	if (n.length < 42) return true;
+	if (full.includes(n.slice(0, Math.min(90, n.length)))) return true;
+	const words = n.split(/\s+/).filter((w) => w.length > 4);
+	if (words.length < 6) return full.includes(n);
+	const hit = words.filter((w) => full.includes(w)).length;
+	return hit / words.length >= 0.58;
+}
+
+const goTablePath = path.join(process.cwd(), 'scripts/go-table.json');
+const goDestById = (() => {
+	if (!fs.existsSync(goTablePath)) return {};
+	const raw = JSON.parse(fs.readFileSync(goTablePath, 'utf8'));
+	const links = raw.links || raw;
+	return Object.fromEntries(
+		Object.entries(links).map(([id, row]) => [id, row.dest || row.url || row.asin || id]),
+	);
+})();
+
+function linkFingerprint(href) {
+	if (!href.startsWith('/go/')) return href;
+	const id = href.replace(/^\/go\//, '').replace(/\/$/, '');
+	return goDestById[id] ? `go:${goDestById[id]}` : `go-id:${id.split('-').slice(0, 2).join('-')}`;
+}
+
+function extractEditorial(html) {
+	const $ = cheerio.load(html);
+	$('script, style, noscript').remove();
+	const chunks = [];
+	$('.gt-prose, .gt-faq, .gt-editorial-conclusion, .gt-points, .gt-answer30').each((_, root) => {
+		$(root)
+			.find('h2, h3, p, li, blockquote, .gt-answer30')
+			.each((_, el) => {
+				const t = $(el).text().replace(/\s+/g, ' ').trim();
+				if (t.length >= 42 && !/cookie|newsletter|abonnement/i.test(t)) chunks.push(t);
+			});
+	});
+	const uniq = [...new Set(chunks)];
+	const full = norm($('.gt-article-column__inner').text() || $('main').text());
+	const hrefs = new Set();
+	$('.gt-article-column__inner a[href]').each((_, el) => {
+		let h = $(el).attr('href') || '';
+		if (!h || h.startsWith('#') || h.startsWith('mailto:') || h.includes('pinterest.com')) return;
+		if (h.startsWith(SITE)) h = h.slice(SITE.length);
+		if (h.startsWith('http')) return;
+		if (h === '/' || h === '/blog/' || h === '/about/' || h.startsWith('/categorie/')) return;
+		hrefs.add(linkFingerprint(h.split('#')[0]));
+	});
+	return { chunks: uniq, full, hrefs };
+}
+
+async function fetchLive(urlPath) {
+	const res = await fetch(`${SITE}${urlPath}`, {
+		headers: { 'user-agent': 'lots-l01-l03-qa/1.0' },
+		redirect: 'follow',
+	});
+	if (!res.ok) throw new Error(`${res.status}`);
+	return res.text();
+}
+
+function auditDist(urlPath, lang) {
+	const ecarts = [];
+	const df = distFile(urlPath);
+	if (!fs.existsSync(df)) {
+		ecarts.push('dist: fichier HTML absent');
+		return ecarts;
+	}
+	const html = fs.readFileSync(df, 'utf8');
+	const main = html.split('<main')[1]?.split('</main>')[0] || html;
+	const visible = stripForVisible(main);
+	const plain = visible.replace(/<[^>]+>/g, ' ');
+
+	for (const re of INTERNAL_RE) {
+		if (re.test(visible) || re.test(plain)) {
+			ecarts.push(`interne: ${re.source.slice(0, 40)}`);
+			break;
+		}
+	}
+
+	const loc = localeFromPath(urlPath, lang);
+	if (loc === 'fr') {
+		for (const en of EN_UI) {
+			if (plain.includes(en)) ecarts.push(`i18n: anglais « ${en} »`);
+		}
+	} else if (loc === 'en') {
+		for (const fr of FR_UI) {
+			if (plain.includes(fr)) ecarts.push(`i18n: français « ${fr} »`);
+		}
+	} else {
+		for (const fr of FR_UI) {
+			if (plain.includes(fr)) ecarts.push(`i18n: français « ${fr} »`);
+		}
+		for (const en of EN_UI) {
+			if (plain.includes(en)) ecarts.push(`i18n: anglais « ${en} »`);
+		}
+	}
+
+	const rxTables = (main.match(/class="rtable rx-t2"/g) || []).length;
+	const hasRxmPick = main.includes('rxm-pick-block') || main.includes('gt-compare');
+	if (hasRxmPick && rxTables > 1) ecarts.push('table: plusieurs rx-t2');
+	if (hasRxmPick && rxTables === 0 && main.includes('rxm-prod')) {
+		ecarts.push('table: rx-t2 attendu après cartes');
+	}
+
+	if (main.includes('suivre ce tutoriel') || main.includes('Quel robot pour suivre')) {
+		ecarts.push('legacy: bloc tutoriel');
+	}
+	if (main.includes('article-inpage-nav') || /Repères et liens utiles/i.test(main)) {
+		ecarts.push('nav: sommaire / Repères');
+	}
+
+	const hero = main.match(/hero-desc[^>]*>[\s\S]*?<\/p>/i)?.[0] || '';
+	if (hero && (/\u2026/.test(hero) || /\.{3}/.test(hero))) ecarts.push('chapeau: tronqué (…)');
+
+	const bodyProbe = main.replace(/gsc-intent|rxm-pick|gt-faq|gt-readalso/gi, '');
+	if (/<h2[^>]*id=/i.test(bodyProbe) && !main.includes('st-band') && !main.includes('rxm-card')) {
+		ecarts.push('rxm: corps sans cartes (rehype)');
+	}
+
+	return ecarts;
+}
+
+const urls = parseCsv(csvPath);
+/** @type {Record<string, string[]>} */
+const byUrl = {};
+
+for (const row of urls) {
+	const key = row.urlPath;
+	byUrl[key] = byUrl[key] || [];
+}
+
+console.log(`URLs à contrôler: ${urls.length}`);
+
+for (const { urlPath, lang } of urls) {
+	const ecarts = auditDist(urlPath, lang);
+	byUrl[urlPath] = ecarts;
+}
+
+console.log('Parité live…');
+for (const { urlPath } of urls) {
+	const df = distFile(urlPath);
+	if (!fs.existsSync(df)) continue;
+	try {
+		const liveHtml = await fetchLive(urlPath);
+		const live = extractEditorial(liveHtml);
+		const dist = extractEditorial(fs.readFileSync(df, 'utf8'));
+		const parasMiss = live.chunks.filter((c) => !paragraphCovered(c, dist.full));
+		const linksLost = [...live.hrefs].filter((h) => !dist.hrefs.has(h));
+		if (parasMiss.length) {
+			byUrl[urlPath].push(`parité: ${parasMiss.length} paragraphe(s) live absent(s)`);
+		}
+		if (linksLost.length) {
+			byUrl[urlPath].push(`parité: ${linksLost.length} lien(s) unique(s) perdu(s)`);
+		}
+	} catch (e) {
+		byUrl[urlPath].push(`parité: fetch live ${e.message}`);
+	}
+	await new Promise((r) => setTimeout(r, 280));
+}
+
+const report = {
+	generatedAt: new Date().toISOString(),
+	urlCount: urls.length,
+	onlyIssues: Object.fromEntries(
+		Object.entries(byUrl)
+			.map(([u, e]) => [u, [...new Set(e)]])
+			.filter(([, e]) => e.length > 0),
+	),
+};
+
+fs.mkdirSync(path.dirname(outFile), { recursive: true });
+fs.writeFileSync(outFile, JSON.stringify(report, null, 2));
+
+const issueUrls = Object.keys(report.onlyIssues).length;
+console.log(`Écarts sur ${issueUrls}/${urls.length} URL — ${outFile}`);
+process.exit(issueUrls ? 1 : 0);
