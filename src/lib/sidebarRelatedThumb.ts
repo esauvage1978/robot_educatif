@@ -8,6 +8,7 @@ import { resolveHeroImage } from './contentHeroImage';
 import { getIllustration } from './illustration';
 import { findPair, slugOf } from './i18n.mjs';
 import { withImageVersion } from './imageVersion';
+import { PRODUCTS, getAllCatalogEntries } from '../data/unifiedErrorCatalog.mjs';
 
 /** Hubs qui ne sont pas des articles : photo réelle déjà publiée. */
 const HUB_THUMB: Record<string, string> = {
@@ -15,7 +16,27 @@ const HUB_THUMB: Record<string, string> = {
 	arduino: '/images/products/arduino-starter-kit.webp',
 };
 
+function thumbForErrorCodeHref(href: string): string | null {
+	const slug =
+		href.match(/^\/domotique\/code-erreur\/([^/]+)\//)?.[1] ||
+		href.match(/^\/(?:en|uk|ca)\/smart-home\/error\/([^/]+)\//)?.[1];
+	if (!slug) return null;
+	const entry = getAllCatalogEntries().find((e: { slug: string }) => e.slug === slug);
+	if (!entry) return null;
+	const bySlug = Object.fromEntries(PRODUCTS.map((p: { slug: string }) => [p.slug, p]));
+	const productSlug = entry.product_slug as string | undefined;
+	const primary = productSlug ? bySlug[productSlug] : null;
+	const candidates = [
+		(primary as { image_url?: string })?.image_url,
+		productSlug ? `/images/models/${productSlug}.webp` : undefined,
+	];
+	return firstPublic(candidates);
+}
+
 function categoryThumbForHref(href: string): string | null {
+	if (href.includes('/code-erreur/') || href.includes('/smart-home/error/')) {
+		return thumbForErrorCodeHref(href);
+	}
 	if (href.startsWith('/en/smart-home/') || href.startsWith('/domotique/') || href.startsWith('/uk/smart-home/')) {
 		return firstPublic(['/images/products/home-assistant-green.webp']);
 	}
@@ -108,6 +129,11 @@ export function resolveRelatedThumbs(
 			if (found) {
 				return { href, title: item.title, imgSrc: withImageVersion(found), imgAlt: item.title };
 			}
+		}
+
+		const errThumb = thumbForErrorCodeHref(href);
+		if (errThumb) {
+			return { href, title: item.title, imgSrc: withImageVersion(errThumb), imgAlt: item.title };
 		}
 
 		const ill = getIllustration(slug);

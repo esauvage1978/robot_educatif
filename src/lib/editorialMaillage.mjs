@@ -38,6 +38,9 @@ export function localizedMaillageTitle(href, pagePath, fallback) {
 }
 
 function categoryThumbFallback(href) {
+	if (href.includes('/code-erreur/') || href.includes('/smart-home/error/')) {
+		return '';
+	}
 	if (href.startsWith('/en/smart-home/') || href.startsWith('/domotique/') || href.startsWith('/uk/smart-home/')) {
 		return '/images/products/home-assistant-green.webp';
 	}
@@ -77,6 +80,9 @@ export function pickIllustratedReadAlsoCards(rawLinks, pagePath, posts, domPosts
 	for (const card of resolved) {
 		let imgSrc = card.imgSrc;
 		if (!imgSrc || !publicExists(imgSrc)) {
+			if (card.href.includes('/code-erreur/') || card.href.includes('/smart-home/error/')) {
+				continue;
+			}
 			const fb = categoryThumbFallback(card.href);
 			imgSrc = fb && publicExists(fb) ? fb : '';
 		}

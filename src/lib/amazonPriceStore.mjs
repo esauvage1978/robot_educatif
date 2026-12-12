@@ -48,6 +48,28 @@ export function amazonSnapshot(market) {
  * Prix unitaire relevé par l’API Creators pour cet ASIN et ce marché.
  * Retourne null si le relevé n’a pas de prix dans la devise du marché.
  */
+/**
+ * Prix relevé stocké dans amazon-latest*.json (sans fenêtre 24 h).
+ * Pour badges rxm par marché uniquement.
+ */
+export function amazonRecordedOffer(market, asin) {
+	const key = priceMarket(market);
+	const snap = key ? BY_MARKET[key] : null;
+	if (!snap || !asin) return null;
+	const row = snap.items?.[String(asin).toUpperCase()];
+	if (!row || row.dispo === false || row.prix == null || Number.isNaN(Number(row.prix))) return null;
+	const cfg = MARKET_CONFIG[key];
+	if (row.devise && cfg && row.devise !== cfg.currency) return null;
+	return {
+		prix: Number(row.prix),
+		devise: row.devise || cfg.currency,
+		label: fmtMarketPrice(row.prix, key),
+		releve: snap.releveAffichage || snap.releve || '',
+		market: key,
+		titre: row.titre || '',
+	};
+}
+
 export function amazonOffer(market, asin) {
 	const key = priceMarket(market);
 	const snap = key ? BY_MARKET[key] : null;

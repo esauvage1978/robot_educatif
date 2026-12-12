@@ -3,7 +3,7 @@
  * Les montants/dates du live sont portés dans products.json et amazon-latest.json.
  */
 import productsCatalog from '../data/products.json';
-import { amazonOffer, amazonSnapshot, priceMarket } from './amazonPriceStore.mjs';
+import { amazonOffer, amazonRecordedOffer, amazonSnapshot, priceMarket } from './amazonPriceStore.mjs';
 import { fmtMarketPrice } from './amazonMarket.mjs';
 
 const placeholderPrice = (value) =>
@@ -27,7 +27,7 @@ export function rxmDisplayPrice({
 } = {}) {
 	const pm = priceMarket(market) || market;
 	if (asin && pm) {
-		let offer = amazonOffer(pm, asin);
+		let offer = amazonOnly ? amazonRecordedOffer(pm, asin) : amazonOffer(pm, asin);
 		if (!offer && allowStaleAmazon) {
 			const snap = amazonSnapshot(pm);
 			const row = snap?.items?.[String(asin).toUpperCase()];
