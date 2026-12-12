@@ -39,12 +39,12 @@ faq:
       <strong>Home Assistant</strong> en Pi 5 o Green más dongle Zigbee; pospone gadgets solo en la nube hasta tener
       automatizaciones locales estables. Guía: <a href="/es/domotica/empezar-domotica-guia-completa/">empezar en
       domótica</a>.
-heroImage: /images/seo/architecture-matter-thread-zigbee-wifi-2027.svg
+heroImage: /images/seo/architecture-matter-thread-zigbee-wifi-2027.webp
 ---
 
 **Matter**, **Thread**, **Zigbee** y **Wi-Fi** no cumplen el mismo papel en 2027. Matter es una capa de aplicación; Thread y Zigbee son radios en malla; el Wi-Fi sigue siendo el rey del débito (cámaras, enchufes). Esquema de referencia :
 
-![Arquitectura Matter, Thread, Zigbee y Wi-Fi en 2027](/images/seo/architecture-matter-thread-zigbee-wifi-2027.svg)
+![Arquitectura Matter, Thread, Zigbee y Wi-Fi en 2027](/images/seo/architecture-matter-thread-zigbee-wifi-2027.webp)
 
 ## En una frase
 
