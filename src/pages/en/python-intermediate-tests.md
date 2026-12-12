@@ -41,13 +41,6 @@ faq:
       By naming: files named test_*.py or a tests/ folder, functions named test_*. Run pytest -v at the project root to
       list what it finds.
 ---
-<!-- l03-preserved-outbound-links -->
-
-<nav class="article-inpage-nav" aria-label="On this page">
-<p class="article-inpage-nav-title">On this page</p>
-<ul><li><a href="#1-assert-a-quick-guard">1 assert a quick guard</a></li><li><a href="#2-unittest-a-test-class-style">2 unittest a test class style</a></li><li><a href="#3-pytest-plain-assertions-and-discovery">3 pytest plain assertions and discovery</a></li><li><a href="#4-static-quality-linters">4 static quality linters</a></li><li><a href="#external-resources">external resources</a></li><li><a href="#exercises-20">exercises 20</a></li></ul>
-</nav>
-
 Writing **automated tests** means capturing the **expected behavior** as code you can **run again** whenever you want (locally, or in **CI** before a merge). When you change a function, the tests report **regressions**: either the behavior changed by mistake, or you need to **update** the test so it matches a new business rule. Without that net, a “small fix” can **break another module** before you notice, sometimes only after release.
 
 People usually separate **unit tests** (one isolated unit, often a function or a class with stand-in dependencies), **integration tests** (several components together), and **end-to-end tests** (the real application). This lesson focuses on the **basics** of unit tests and on **static analysis** (linters). The two complement each other: a linter finds **suspicious** code without running it; tests check the **logic** with examples.

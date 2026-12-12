@@ -106,6 +106,13 @@ for (const rel of paths) {
 	if (main.includes('suivre ce tutoriel') || main.includes('Quel robot pour suivre')) {
 		issues.push({ path: rel, check: 'legacy', msg: 'bloc tutoriel hérité après FAQ' });
 	}
+	if (main.includes('article-inpage-nav') || /Repères et liens utiles/i.test(main)) {
+		issues.push({ path: rel, check: 'nav', msg: 'sommaire ou bloc Repères encore présent' });
+	}
+	const hasBodyH2 = /<h2[^>]*id=/i.test(main.replace(/gsc-intent|rxm-pick|gt-faq|gt-readalso/gi, ''));
+	if (hasBodyH2 && !main.includes('rxm-prose-split') && !main.includes('st-band')) {
+		issues.push({ path: rel, check: 'rxm-prose', msg: 'corps sans cartes rxm (rehype)' });
+	}
 	if (loc !== 'fr') {
 		const priceBlocks = [
 			...(main.matchAll(/class="price sm"[\s\S]*?<\/span>/g) || []),

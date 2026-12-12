@@ -3,13 +3,24 @@
  */
 import { visit } from 'unist-util-visit';
 import { pickRxmProseIcon } from '../lib/rxmProseIcons.mjs';
+import { LOT_L03_PATHS } from '../data/lotL03Frontmatter.mjs';
 
 const RXM_PROSE_PATH_RE =
 	/(quel-robot-acheter-enfant-5-ans-guide-achat|mbot2-vs-cyberpi|c-arduino-boucles-timing|smart-home-2027-home-assistant-homey-jeedom-alexa)/i;
 
+const L03_FILE_RE = new RegExp(
+	Object.values(LOT_L03_PATHS)
+		.map((c) =>
+			c.file
+				.replace(/^src\//, '')
+				.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'),
+		)
+		.join('|'),
+);
+
 function shouldTransform(file) {
-	const p = file?.path || file?.history?.[0] || '';
-	return RXM_PROSE_PATH_RE.test(p);
+	const p = (file?.path || file?.history?.[0] || '').replace(/\\/g, '/');
+	return RXM_PROSE_PATH_RE.test(p) || L03_FILE_RE.test(p);
 }
 
 function textOf(node) {

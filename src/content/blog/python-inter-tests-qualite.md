@@ -59,13 +59,6 @@ faq:
       Par convention : fichiers <code>test_*.py</code> ou dossier <code>tests/</code>, fonctions <code>test_*</code>.
       Lance <code>pytest -v</code> à la racine du projet pour voir la liste découverte.
 ---
-<!-- l03-preserved-outbound-links -->
-
-<nav class="article-inpage-nav" aria-label="Sur cette page">
-<p class="article-inpage-nav-title">Sur cette page</p>
-<ul><li><a href="#1-assert--garde-fou-rapide">1 assert  garde fou rapide</a></li><li><a href="#2-unittest--style--classe-de-tests-">2 unittest  style  classe de tests </a></li><li><a href="#3-pytest--assertions-libres-et-d%C3%A9couverte">3 pytest  assertions libres et découverte</a></li><li><a href="#4-qualit%C3%A9-statique-linters">4 qualité statique linters</a></li><li><a href="#ressources-externes">ressources externes</a></li><li><a href="#exercices-20">exercices 20</a></li></ul>
-</nav>
-
 Écrire des **tests automatisés**, c’est capturer **le comportement attendu** sous forme de code qui peut être **relancé** à volonté (localement, en **CI** avant fusion). Quand tu modifies une fonction, les tests signalent **régressions** : soit le comportement a changé par erreur, soit il faut **mettre à jour** le test pour refléter une nouvelle règle métier. Sans filet de tests, une « petite correction » peut **casser un autre module** sans que tu t’en rendes compte avant la mise en production.
 
 On distingue souvent les **tests unitaires** (une unité isolée, souvent une fonction ou une classe avec dépendances simulées), les **tests d’intégration** (plusieurs composants ensemble), et les **tests bout-en-bout** (application réelle). Ce cours se concentre sur les **bases** des tests unitaires et sur l’**analyse statique** (linters), complémentaire : le linter trouve du code **suspect** sans l’exécuter ; les tests vérifient la **logique** avec des exemples.
@@ -356,9 +349,3 @@ assert 0.1 + 0.2 == pytest.approx(0.3)</code></pre>
 
 - Tests logiciels Python
 
-<div class="l03-preserved-links" hidden>
-<span id="3-pytest--assertions-libres-et-découverte" hidden></span>
-<p class="l03-preserved-link"><a href="#3-pytest--assertions-libres-et-découverte">3-pytest--assertions-libres-et-découverte</a></p>
-<span id="4-qualité-statique-linters" hidden></span>
-<p class="l03-preserved-link"><a href="#4-qualité-statique-linters">4-qualité-statique-linters</a></p>
-</div>

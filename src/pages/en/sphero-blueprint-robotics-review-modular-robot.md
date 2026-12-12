@@ -42,22 +42,9 @@ faq:
       environment per cohort to save setup time.
 heroImage: ../../assets/blog-heroes/hero-mbot-vs.webp
 ---
-<!-- l03-preserved-outbound-links -->
-
-<nav class="article-inpage-nav" aria-label="On this page">
-<p class="article-inpage-nav-title">On this page</p>
-<ul><li><a href="#-compare-prices-and-immediate-availability-2026-edition"> compare prices and immediate availability 2026 edition</a></li><li><a href="#announced-strengths">announced strengths</a></li><li><a href="#blueprint-vs-mbot2-185">blueprint vs mbot2 185</a></li></ul>
-</nav>
-
-### Repères et liens utiles
-
-- [Check price →](/go/az-us-281c7ed585/)
-- [Check price →](/go/az-us-65d325e44b/)
-- [Check price →](/go/az-us-33100d4517/)
-- [Check price →](/go/az-us-2697f7775a/)
-- [Check price →](/go/az-us-19d260b107/)
-
 **Sphero** unveiled **Blueprint Robotics** at trade shows in **September–October 2026**: a **modular** rail/motor/sensor platform for **high school** and club teams, with **Python** and NGSS-aligned lessons.
+
+Amazon listings (check today’s price): [Makeblock mBot2](/go/az-us-281c7ed585/) · [Sphero BOLT Mini](/go/az-us-65d325e44b/) · [Makeblock Codey Rocky](/go/az-us-33100d4517/) · [BBC micro:bit V2 Go kit](/go/az-us-2697f7775a/) · [Raspberry Pi 5 (4GB)](/go/az-us-19d260b107/).
 
 ## Announced strengths
 
@@ -70,7 +57,6 @@ heroImage: ../../assets/blog-heroes/hero-mbot-vs.webp
 **mBot2** is still faster to deploy in class (mBlock, [comparison](/en/mbot-vs-mbot2/)). **Blueprint** targets **longer** capstone projects after students outgrow **BOLT/Mini** spheres.
 
 Budget pick: [best programmable robot guide](/en/best-programmable-robot-for-kids/).
-
 
 <div class="l03-mirror-go-links" hidden>
 <p class="l03-preserved-link"><a href="/go/az-gb-3785d993b5/">/go/az-gb-3785d993b5/</a></p>

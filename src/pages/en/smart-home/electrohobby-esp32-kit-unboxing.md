@@ -28,13 +28,6 @@ conclusion: >-
 structureSkip:
   - faq
 ---
-<!-- l03-preserved-outbound-links -->
-
-<nav class="article-inpage-nav" aria-label="On this page">
-<p class="article-inpage-nav-title">On this page</p>
-<ul><li><a href="#what-was-in-the-box">what was in the box</a></li><li><a href="#the-2-esp32-devkit-wroom-32-usb-c-boards">the 2 esp32 devkit wroom 32 usb c boards</a></li><li><a href="#esp32-c3-super-mini-and-its-expansion-board">esp32 c3 super mini and its expansion board</a></li><li><a href="#2-relay-5-v-module">2 relay 5 v module</a></li><li><a href="#sensors-and-microphone">sensors and microphone</a></li><li><a href="#reed-switches-and-dupont-wires">reed switches and dupont wires</a></li><li><a href="#projects-we-plan-to-publish">projects we plan to publish</a></li><li><a href="#where-to-find-these-boards-and-sensors">where to find these boards and sensors</a></li><li><a href="#faq">faq</a></li></ul>
-</nav>
-
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/smart-home/">Smart home guides</a> · ElectroHobby unboxing</nav>
 
 <figure>
@@ -210,7 +203,6 @@ No. The **ESP32** boards in this kit (both DevKit WROOM-32 boards and the ESP32-
 Yes. On a typical **ESP32 DevKit**, the **VIN** pin (often also labelled **5 V**) is the board's power input: you can feed it a regulated **5 V** supply (for example from a USB power supply or a regulator), with the ground connected to **GND**. This is the same pin you use, once the board is already powered over USB, to provide 5 V to the relay module.
 
 Do **not** put 5 V on the **3.3 V** pin (that pin is a regulated output, not a 5 V input). Also avoid carelessly combining USB power with another 5 V source on VIN. We have not tried this hook-up on our kit yet: it will be confirmed during later builds.
-
 
 <div class="l03-mirror-go-links" hidden>
 <p class="l03-preserved-link"><a href="/go/az-gb-5ae0ed011c/">/go/az-gb-5ae0ed011c/</a></p>
