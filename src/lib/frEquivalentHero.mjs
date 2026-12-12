@@ -19,9 +19,10 @@ export function heroFromFrenchSlug(frSlug, title) {
 	if (ill && publicExists(ill.src)) {
 		return { src: withImageVersion(ill.src), alt: ill.alt || title, real: !ill.alt };
 	}
-	const webp = `/images/blog-thumbnails/${frSlug}.webp`;
-	const png = `/images/blog-thumbnails/${frSlug}.png`;
-	const src = publicExists(webp) ? webp : publicExists(png) ? png : null;
-	if (!src) return null;
-	return { src: withImageVersion(src), alt: title, real: true };
+	const illustrationWebp = `/images/illustrations/${frSlug}.webp`;
+	if (publicExists(illustrationWebp)) {
+		return { src: withImageVersion(illustrationWebp), alt: title, real: true };
+	}
+	// Ne pas réutiliser les vignettes blog : titres FR incrustés (illisibles hors /fr/).
+	return null;
 }

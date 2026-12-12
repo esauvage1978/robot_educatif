@@ -3,6 +3,7 @@ layout: ../../layouts/ItPost.astro
 title: 'mBot vs robot LEGO: quale è meglio?'
 description: 'mBot vs LEGO SPIKE/Mindstorms: budget, età, costruzione, software, FIRST LEGO League (FLL). Link Amazon.it.'
 updated: 30 ottobre 2026
+heroImage: /images/illustrations/mbot-vs-lego-robot-lequel-est-le-meilleur.webp
 answer30: >-
   <strong>LEGO SPIKE</strong> se il bambino vive per i mattoncini e lo stile FLL; <strong>mBot / mBot2</strong> per un
   robot compatto che rotola, mBlock documentato e spesso prezzo d’ingresso più basso.
@@ -29,7 +30,6 @@ faq:
     answer: Solo usato; oggi meglio mBot2 nuovo.
   - question: FLL?
     answer: <a href="/alternatives-lego-spike-comparatif-2026/">Alternative SPIKE (FR)</a>.
-heroImage: /images/illustrations/mbot-vs-lego-robot-lequel-est-le-meilleur.webp
 ---
 
 Alcuni link di questa pagina sono di affiliazione. Se acquisti tramite questi link possiamo ricevere una commissione senza costi aggiuntivi per te. I prezzi sono **indicativi su Amazon.it / UE (ottobre 2026)**; verifica sempre prezzo e contenuto del pacco.
