@@ -5,6 +5,7 @@ import { visit } from 'unist-util-visit';
 import { pickRxmProseIcon } from '../lib/rxmProseIcons.mjs';
 import { isLotL01RxmSourceFile } from '../data/lotL01ComparatifReprisePaths.mjs';
 import { LOT_L02_RXM_PATHS } from '../data/lotL02RxmPaths.mjs';
+import { LOT_L03_PATHS } from '../data/lotL03Frontmatter.mjs';
 
 const RXM_PROSE_PATH_RE =
 	/(quel-robot-acheter-enfant-5-ans-guide-achat|mbot2-vs-cyberpi|c-arduino-boucles-timing|smart-home-2027-home-assistant-homey-jeedom-alexa|maison-connectee-2027-comparatif)/i;
@@ -16,10 +17,21 @@ const LOT_L02_SOURCE_SLUGS = new Set(
 	}).filter(Boolean),
 );
 
+const L03_FILE_RE = new RegExp(
+	Object.values(LOT_L03_PATHS)
+		.map((c) =>
+			c.file
+				.replace(/^src\//, '')
+				.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'),
+		)
+		.join('|'),
+);
+
 function shouldTransform(file) {
-	const p = file?.path || file?.history?.[0] || '';
+	const p = (file?.path || file?.history?.[0] || '').replace(/\\/g, '/');
 	if (isLotL01RxmSourceFile(p)) return true;
 	if (RXM_PROSE_PATH_RE.test(p)) return true;
+	if (L03_FILE_RE.test(p)) return true;
 	for (const slug of LOT_L02_SOURCE_SLUGS) {
 		if (p.includes(slug)) return true;
 	}

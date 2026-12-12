@@ -160,7 +160,7 @@ const gscIntent = gscIntentRaw
 	: null;
 const rxmVisual = useLotL01RxmVisual({ pathname: _pathForOg, slug: articleSlug });
 /** Comparatifs L02 : pas d’encarts tutoriel / choix robot après la FAQ. */
-const suppressLegacyTutorialEncarts = Boolean(rxmVisual && gscIntent);
+const suppressLegacyTutorialEncarts = Boolean(rxmVisual || gscIntent);
 const showCulturaBanners = isFrCulturaBannerSlug(articleSlug);
 const noelHref =
 	NOEL_PATHS[
@@ -323,15 +323,34 @@ if (!gscIntent && categoryLower.some(c => c.includes('mblock') || c.includes('mb
 					)}
 				</Fragment>
 			)}
-			{reviewOffer && (
+			{reviewOffer && !rxmVisual && (
 				<Fragment slot="before">
 					<GuideOfferRail offer={reviewOffer} />
 				</Fragment>
 			)}
 			{gscIntent && (!gscIntent.skipInjectPick || !gscIntent.skipInjectTable) && (
 				<Fragment slot="afterPoints">
-					{!gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" rxmVisual={rxmVisual} />}
-					{!gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" rxmVisual={rxmVisual} />}
+					{rxmVisual ? (
+						<section class="gt-compare" aria-label={gscIntent.ui.tableTitle}>
+							<div class="gt-compare__inner">
+								{!gscIntent.skipInjectPick && (
+									<GscIntentCta config={gscIntent} phase="pick" rxmVisual={rxmVisual} />
+								)}
+								{!gscIntent.skipInjectTable && (
+									<GscIntentCta config={gscIntent} phase="table" rxmVisual={rxmVisual} />
+								)}
+							</div>
+						</section>
+					) : (
+						<>
+							{!gscIntent.skipInjectPick && (
+								<GscIntentCta config={gscIntent} phase="pick" rxmVisual={rxmVisual} />
+							)}
+							{!gscIntent.skipInjectTable && (
+								<GscIntentCta config={gscIntent} phase="table" rxmVisual={rxmVisual} />
+							)}
+						</>
+					)}
 				</Fragment>
 			)}
 			{showCulturaBanners && <CulturaBannerArticle />}

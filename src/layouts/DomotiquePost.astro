@@ -115,6 +115,8 @@ const gscIntent = gscIntentRaw
 		}
 	: null;
 const noelHref = NOEL_PATHS.fr;
+const pathnameNorm = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
+const rxmVisual = useLotL01RxmVisual({ pathname: pathnameNorm, slug: articleSlug, frontmatter: { articleTheme } });
 ---
 
 <html lang={pageLang}>
@@ -233,6 +235,7 @@ const noelHref = NOEL_PATHS.fr;
 				}
 			}
 		</style>
+		{rxmVisual && <RxmStyles />}
 	</head>
 	<body class:list={['guide-tpl-body', articleRefonte && 'article-refonte--on', rxmVisual && 'catalog-pilot']}>
 		<Header />
@@ -278,12 +281,13 @@ const noelHref = NOEL_PATHS.fr;
 					</figure>
 				</Fragment>
 			)}
-			{reviewOffer && !articleRefonte && (
+			{reviewOffer && !articleRefonte && !rxmVisual && (
 				<Fragment slot="before">
 					<GuideOfferRail offer={reviewOffer} />
 				</Fragment>
 			)}
-			{(smartHome2027 && rxmVisual) || (gscIntent && !gscIntent.skipInjectPick) ? (
+			{(smartHome2027 && rxmVisual) || (gscIntent && (!gscIntent.skipInjectPick || !gscIntent.skipInjectTable))
+				? (
 				<Fragment slot="afterPoints">
 					{smartHome2027 && rxmVisual && (
 						<>
@@ -291,14 +295,31 @@ const noelHref = NOEL_PATHS.fr;
 							<SmartHome2027EightCriteriaTable locale={smartHome2027.locale} />
 						</>
 					)}
-					{gscIntent && !gscIntent.skipInjectPick && (
-						<GscIntentCta config={gscIntent} phase="pick" rxmVisual={rxmVisual} />
+					{gscIntent && (!gscIntent.skipInjectPick || !gscIntent.skipInjectTable) && (
+						rxmVisual ? (
+							<section class="gt-compare" aria-label={gscIntent.ui.tableTitle}>
+								<div class="gt-compare__inner">
+									{!gscIntent.skipInjectPick && (
+										<GscIntentCta config={gscIntent} phase="pick" rxmVisual={rxmVisual} />
+									)}
+									{!gscIntent.skipInjectTable && (
+										<GscIntentCta config={gscIntent} phase="table" rxmVisual={rxmVisual} />
+									)}
+								</div>
+							</section>
+						) : (
+							<>
+								{!gscIntent.skipInjectPick && (
+									<GscIntentCta config={gscIntent} phase="pick" rxmVisual={rxmVisual} />
+								)}
+								{!gscIntent.skipInjectTable && (
+									<GscIntentCta config={gscIntent} phase="table" rxmVisual={rxmVisual} />
+								)}
+							</>
+						)
 					)}
 				</Fragment>
 			) : null}
-			{gscIntent && !gscIntent.skipInjectTable && (
-				<GscIntentCta config={gscIntent} phase="table" rxmVisual={rxmVisual} />
-			)}
 			<PartenaireNoelEncarts />
 			<slot />
 			{gscIntent && !gscIntent.skipInjectConclusion && (

@@ -7,6 +7,7 @@ import {
 	normalizeLotL01Path,
 } from '../data/lotL01ComparatifReprisePaths.mjs';
 import { LOT_L02_RXM_PATHS } from '../data/lotL02RxmPaths.mjs';
+import { LOT_L03_RXM_PATHS } from '../data/lotL03RxmPaths.mjs';
 
 export function normalizePilotPath(pathname = '') {
 	return normalizeLotL01Path(pathname);
@@ -17,6 +18,7 @@ export function useLotL01RxmVisual(opts = {}) {
 	const p = normalizePilotPath(opts.pathname || '');
 	if (isLotL01ComparatifReprisePath(p)) return true;
 	if (LOT_L02_RXM_PATHS.has(p)) return true;
+	if (LOT_L03_RXM_PATHS.has(p)) return true;
 	if (isArticleRefonte(opts)) return true;
 	const tail = opts.slug || slugFromPagePath(p);
 	return tail === 'quel-robot-acheter-enfant-5-ans-guide-achat'

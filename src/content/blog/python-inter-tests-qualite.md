@@ -1,22 +1,63 @@
 ---
-title: "Python intermédiaire — tests automatisés et qualité de code"
-description: "Tests automatisés : assert, unittest, pytest, structure des tests ; analyse statique (ruff/flake8) ; pourquoi tester et ressources ; 20 exercices."
-pubDate: 2026-03-29
-updatedDate: 2026-03-29
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
+title: Python intermédiaire — tests automatisés et qualité de code
+description: >-
+  Tests automatisés : assert, unittest, pytest, structure des tests ; analyse statique (ruff/flake8) ; pourquoi tester
+  et ressources ; 20 exercices.
+pubDate: 2026-03-29T00:00:00.000Z
+updatedDate: 2026-03-29T00:00:00.000Z
+heroImage: ../../assets/blog-heroes/hero-scratch-mblock.webp
 series: Python intermédiaire
 seriesOrder: 5
-tags: ["Python", "Programmation", "Bonnes pratiques"]
+tags:
+  - Python
+  - Programmation
+  - Bonnes pratiques
 relatedLinks:
-  - title: "Leçon 4 — classes et POO"
-    href: "/python-inter-poo-classes/"
-  - title: "Leçon 6 — expressions régulières"
-    href: "/python-inter-regex-re/"
+  - title: Leçon 4 — classes et POO
+    href: /python-inter-poo-classes/
+  - title: Leçon 6 — expressions régulières
+    href: /python-inter-regex-re/
 categories:
-  - "Python"
-  - "Programmation"
-  - "Tutoriel"
-  - "Intermédiaire"
+  - Python
+  - Programmation
+  - Tutoriel
+  - Intermédiaire
+answer30: >-
+  Les <strong>tests automatisés</strong> figent le comportement attendu : commence par <code>assert</code> en local,
+  puis une <strong>suite unittest ou pytest</strong> relançable avant chaque modification — complétée par un linter
+  (<strong>ruff</strong> ou flake8).
+points:
+  - icon: check
+    title: assert rapide
+    text: 'Pratique en cours, mais supprimé avec `python -O` — pas pour la sécurité en production.'
+  - icon: tools
+    title: unittest
+    text: 'Classes TestCase et méthodes test_* : erreurs lisibles en classe.'
+  - icon: bolt
+    title: pytest
+    text: Fonctions test_* et assert simples ; découverte dans tests/ ou test_*.py.
+  - icon: screen
+    title: Linter
+    text: Ruff ou flake8 repèrent le style sans exécuter la logique métier.
+conclusion: >-
+  Après cette leçon, lance <strong>pytest -v</strong> sur un petit module de ta série Python intermédiaire, puis ajoute
+  <strong>ruff check</strong> en habitude. Les tests protègent la logique ; le linter nettoie la forme — les deux
+  ensemble évitent les « petites corrections » qui cassent ailleurs.
+faq:
+  - question: Pourquoi ne pas s’appuyer sur assert en production ?
+    answer: >-
+      <code>assert</code> lève <code>AssertionError</code> si la condition est fausse, mais Python
+      <strong>supprime</strong> les assert avec <code>python -O</code>. Réserve-les aux tests rapides et à pytest ;
+      utilise unittest ou des vérifications explicites en production.
+  - question: Test unitaire ou test d’intégration ?
+    answer: >-
+      Le <strong>test unitaire</strong> isole une fonction ou une classe (dépendances simulées). Le <strong>test
+      d’intégration</strong> enchaîne plusieurs composants ou fichiers réels. Cette leçon reste sur les bases unitaires
+      et les linters.
+  - question: Comment pytest trouve-t-il les tests ?
+    answer: >-
+      Par convention : fichiers <code>test_*.py</code> ou dossier <code>tests/</code>, fonctions <code>test_*</code>.
+      Lance <code>pytest -v</code> à la racine du projet pour voir la liste découverte.
 ---
 Écrire des **tests automatisés**, c’est capturer **le comportement attendu** sous forme de code qui peut être **relancé** à volonté (localement, en **CI** avant fusion). Quand tu modifies une fonction, les tests signalent **régressions** : soit le comportement a changé par erreur, soit il faut **mettre à jour** le test pour refléter une nouvelle règle métier. Sans filet de tests, une « petite correction » peut **casser un autre module** sans que tu t’en rendes compte avant la mise en production.
 
@@ -307,3 +348,4 @@ assert 0.1 + 0.2 == pytest.approx(0.3)</code></pre>
 ## Amazon (partenaire)
 
 - Tests logiciels Python
+

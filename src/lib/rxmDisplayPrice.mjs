@@ -53,10 +53,10 @@ export function rxmDisplayPrice({
 			(p) => p && String(p.asin || '').toUpperCase() === String(asin).toUpperCase(),
 		);
 	}
-	if (row && !placeholderPrice(String(row.priceRange || ''))) {
+	const pmNorm = String(pm || market || 'fr').toLowerCase();
+	if (row && !placeholderPrice(String(row.priceRange || '')) && pmNorm === 'fr') {
 		const pr = String(row.priceRange).trim();
-		/** products.json est surtout FR : ne pas afficher €/£ sur amazon.de, .es, etc. */
-		if (pm && pm !== 'fr' && (/€|£|CHF/i.test(pr) || /\d+\s*€/.test(pr))) {
+		if (String(row.priceRange || '').includes('£') || String(row.priceRange || '').includes('$')) {
 			return null;
 		}
 		return {

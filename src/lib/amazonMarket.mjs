@@ -218,3 +218,69 @@ export function comparisonLabels(locale) {
 	};
 	return L[locale] || L.fr;
 }
+
+/** Libellés cartes rxm (cmp-c / conclusion) — alignés sur comparisonLabels / GuideProductCard. */
+export function rxmCardLabels(locale) {
+	const L = {
+		fr: {
+			indicative: 'Tarif indicatif',
+			amazon: 'Voir le prix du jour<br>sur Amazon',
+			seePrice: 'Voir le prix sur Amazon',
+			checked: 'Relevé le',
+			pros: 'Points forts',
+			affiliate: 'Lien affilié',
+		},
+		en: {
+			indicative: 'Indicative price',
+			amazon: "See today's price<br>on Amazon",
+			seePrice: 'See price on Amazon',
+			checked: 'Checked on',
+			pros: 'Strengths',
+			affiliate: 'Affiliate link',
+		},
+		de: {
+			indicative: 'Richtpreis',
+			amazon: 'Tagespreis bei Amazon<br>ansehen',
+			seePrice: 'Preis bei Amazon',
+			checked: 'Stand',
+			pros: 'Stärken',
+			affiliate: 'Affiliate-Link',
+		},
+		it: {
+			indicative: 'Prezzo indicativo',
+			amazon: 'Vedi il prezzo del giorno<br>su Amazon',
+			seePrice: 'Prezzo su Amazon',
+			checked: 'Rilevato il',
+			pros: 'Punti di forza',
+			affiliate: 'Link affiliato',
+		},
+		es: {
+			indicative: 'Precio orientativo',
+			amazon: 'Ver precio del día<br>en Amazon',
+			seePrice: 'Precio en Amazon',
+			checked: 'Consultado el',
+			pros: 'Puntos fuertes',
+			affiliate: 'Enlace de afiliado',
+		},
+		nl: {
+			indicative: 'Richtprijs',
+			amazon: 'Bekijk de prijs van vandaag<br>op Amazon',
+			seePrice: 'Prijs op Amazon',
+			checked: 'Gecontroleerd op',
+			pros: 'Sterke punten',
+			affiliate: 'Affiliatelink',
+		},
+	};
+	return L[locale] || L.fr;
+}
+
+export function rxmLocaleFromLang(lang, pathname = '') {
+	if (lang && ['fr', 'en', 'de', 'it', 'es', 'nl'].includes(lang)) return lang;
+	const p = pathname || '';
+	if (p.startsWith('/de/')) return 'de';
+	if (p.startsWith('/it/')) return 'it';
+	if (p.startsWith('/es/')) return 'es';
+	if (p.startsWith('/nl/')) return 'nl';
+	if (p.startsWith('/en/') || p.startsWith('/uk/') || p.startsWith('/ca/')) return 'en';
+	return 'fr';
+}

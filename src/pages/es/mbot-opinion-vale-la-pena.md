@@ -1,10 +1,41 @@
 ---
 layout: ../../layouts/EsPost.astro
-title: "Opinión mBot 2026: ¿merece la pena comprarlo para un niño?"
-description: "Opinión completa mBot 2026: rangos de precio, pros y contras. ¿Conviene comprar el mBot para un niño? Nuestro veredicto."
-updated: "30 de octubre de 2026"
+title: 'Opinión mBot 2026: ¿merece la pena comprarlo para un niño?'
+description: >-
+  Opinión completa mBot 2026: rangos de precio, pros y contras. ¿Conviene comprar el mBot para un niño? Nuestro
+  veredicto.
+updated: 30 de octubre de 2026
+answer30: >-
+  El <strong>mBot</strong> merece la pena si el niño tiene unos <strong>8–12 años</strong>, un adulto para la primera
+  conexión y ganas de proyectos en <strong>mBlock</strong> ; si buscas <strong>Python pronto</strong>, valora el
+  <strong>mBot2</strong>.
+points:
+  - icon: child
+    title: Edad y paciencia
+    text: Montaje y Bluetooth la primera vez piden 30–90 minutos con un adulto.
+  - icon: tools
+    title: Kit completo
+    text: 'Ultrasonidos, línea, zumbador y luces — sin cambiar de marca al principio.'
+  - icon: cart
+    title: Presupuesto
+    text: El clásico suele costar menos que mBot2; confirma pack y precio en Amazon.es.
+  - icon: wifi
+    title: Evolución
+    text: mBlock tipo Scratch hoy; mBot2 mañana si el objetivo es Python en CyberPi.
+conclusion: >-
+  Compra el <strong>mBot clásico</strong> si el presupuesto es ajustado y el objetivo es el primer robot serio en
+  bloques. Elige <strong>mBot2</strong> si planeas varios años y texto en Python sin recomprar. En ambos casos, reserva
+  tiempo para la primera sesión Bluetooth sin prisas.
+faq:
+  - question: ¿Merece la pena el mBot en 2026?
+    answer: >-
+      Sí para familias y clubs que quieren un robot montable con sensores y muchos tutoriales. No si buscas solo juego
+      sin PC — entonces conviene un robot sin pantalla más joven.
+  - question: ¿mBot o mBot2?
+    answer: mBot para Scratch y presupuesto contenido. mBot2 si el alumno ya va hacia Python y matriz LED en la misma marca.
+  - question: ¿Qué edad mínima?
+    answer: Orientativamente desde 8 años con acompañamiento ; de 10 en adelante más autonomía en mBlock.
 ---
-
 El **mBot** suele ser el primer robot programable «de verdad» que se contempla tras un juguete de programación sin pantalla. La pregunta **«¿hay que comprarlo?»** no se responde con un sí/no: depende de la **edad**, del **tiempo adulto disponible**, del **equipo** (PC Windows; las tabletas a veces son limitadas) y del objetivo — **descubrimiento corto** o **proyecto de varios años**.
 
 Esta opinión se basa en un uso típico **familia / club**, los usos habituales de **mBlock** y la diferencia entre el **mBot clásico** y el **mBot2**. En precios damos **órdenes de magnitud indicativos**; comprueba siempre la **ficha del producto** y el **precio del día** antes de comprar.

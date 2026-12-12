@@ -1,17 +1,36 @@
 ---
-title: "Unboxing du kit ElectroHobby.es : 2 ESP32 DevKit, ESP32-C3 Super Mini et capteurs (produit offert)"
-description: "Déballage du colis offert par ElectroHobby.es : 2 ESP32 DevKit WROOM-32 USB-C, ESP32-C3 Super Mini, relais, capteurs et câbles, et les projets ESP32 prévus sur le site."
-pubDate: 2026-11-19T00:00:00Z
-updatedDate: 2026-11-20
-heroImage: "/images/domotique/electrohobby-unboxing/14-colis-ouvert-cartes-electrohobby.webp"
-category: "esp32"
+title: 'Unboxing du kit ElectroHobby.es : 2 ESP32 DevKit, ESP32-C3 Super Mini et capteurs (produit offert)'
+description: >-
+  Déballage du colis offert par ElectroHobby.es : 2 ESP32 DevKit WROOM-32 USB-C, ESP32-C3 Super Mini, relais, capteurs
+  et câbles, et les projets ESP32 prévus sur le site.
+pubDate: 2026-11-19T00:00:00.000Z
+updatedDate: 2026-11-20T00:00:00.000Z
+heroImage: /images/domotique/electrohobby-unboxing/14-colis-ouvert-cartes-electrohobby.webp
+category: esp32
 priority: 5
+answer30: >-
+  Le 19 novembre 2026, nous avons reçu un colis <strong>offert par ElectroHobby.es</strong> : deux ESP32 DevKit, une
+  ESP32-C3, capteurs et relais. Ce texte est un <strong>déballage</strong> du contenu — <strong>pas encore un
+  test</strong> ni un verdict qualité.
+points:
+  - icon: tools
+    title: Inventaire réel
+    text: Comparez la liste du colis aux photos avant de souder ou flasher.
+  - icon: wifi
+    title: Piste ESPHome
+    text: 'Les cartes serviront aux futurs tutoriels domotique du site, pas comme premier cadeau enfant.'
+  - icon: home
+    title: Hub recommandé
+    text: 'Sans Home Assistant ou Homey, le kit n’a de sens qu’après un guide d’entrée ESP32.'
+  - icon: cart
+    title: Pas de prix inventé
+    text: Consultez l’offre du jour sur la boutique ou Amazon si vous cherchez un équivalent.
+conclusion: >-
+  Conservez ce colis comme <strong>réserve de cartes et capteurs</strong> pour les prochains articles ESP32 du site.
+  Nous publierons les essais au fur et à mesure ; jusqu’ici, seule la <strong>liste du contenu</strong> fait foi.
+structureSkip:
+  - faq
 ---
-
-> **Réponse directe** — Le 19 novembre 2026, nous avons reçu un colis **offert par ElectroHobby.es**, boutique espagnole d'électronique éducative basée à Murcie. Ce texte est un **unboxing** : il présente le contenu réel du colis et les usages que nous prévoyons d'en faire sur robot-educatif.info. **Aucun essai n'a encore été réalisé** ; il n'y a donc ni mesure, ni verdict de test.
-
-Les liens vers Amazon sont des **liens affiliés** (`/go/`) : ils peuvent générer une commission sans surcoût. Le lien vers ElectroHobby.es est un **lien direct, non affilié**.
-
 <figure>
 <img src="/images/domotique/electrohobby-unboxing/15-colis-papier-bulle.webp" alt="Colis ElectroHobby.es ouvert, pièces protégées par du papier bulle" width="1600" height="1200" />
 <figcaption>Le colis à l'ouverture, encore dans son papier bulle.</figcaption>
@@ -185,3 +204,4 @@ Non. Les cartes **ESP32** de ce kit (les deux DevKit WROOM-32 et l'ESP32-C3 Supe
 Oui, sur un **ESP32 DevKit** typique, la broche **VIN** (souvent aussi marquée **5 V**) est l'entrée d'alimentation : on peut y apporter une tension régulée de **5 V** (par exemple depuis une alimentation USB ou un régulateur), la masse étant reliée à **GND**. C'est la même broche que l'on utilise, lorsque la carte est déjà alimentée en USB, pour fournir du 5 V au module relais.
 
 Il ne faut **pas** envoyer 5 V sur la broche **3,3 V** (cette broche est une sortie régulée, pas une entrée 5 V). Évitez aussi de cumuler sans précaution une alimentation USB et une autre source 5 V sur VIN. Ce branchement n'a pas encore été essayé sur notre kit : il sera confirmé lors des montages.
+

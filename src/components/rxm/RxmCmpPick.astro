@@ -1,13 +1,13 @@
 ---
-import productsData from '../../data/products.json';
-import { MARKET_CONFIG, amazonListingUrl, marketFromPathname } from '../../lib/amazonMarket.mjs';
-import { amazonOffer, amazonSnapshot, priceMarket } from '../../lib/amazonPriceStore.mjs';
+import { amazonListingUrl, marketFromPathname } from '../../lib/amazonMarket.mjs';
+import { amazonSnapshot, priceMarket } from '../../lib/amazonPriceStore.mjs';
+import { catalogForMarket } from '../../lib/marketProducts.mjs';
 import { withBase } from '../../lib/siteUrl';
 import { productAffiliateHref } from '../../lib/productGoUrl.mjs';
 import { productCutoutRel } from '../../lib/productCutout.mjs';
 import RxmIcon from './RxmIcon.astro';
 import { rxmDisplayPrice } from '../../lib/rxmDisplayPrice.mjs';
-import { pageLocaleFromPath } from '../../lib/pageLocaleFromPath.mjs';
+import { rxmCardLabels, rxmLocaleFromLang } from '../../lib/amazonMarket.mjs';
 
 interface Props {
 	productId: string;
@@ -18,63 +18,23 @@ interface Props {
 }
 
 const { productId, badge = '', index = 0, lang, market: marketProp } = Astro.props;
-const catalogMap = (productsData as Record<string, any>) || {};
+const pathname = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
+const locale = rxmLocaleFromLang(lang, pathname);
+const ui = rxmCardLabels(locale);
+const affiliateMarket = marketProp || marketFromPathname(pathname);
+const { catalog } = await catalogForMarket(affiliateMarket, locale);
+const catalogMap = catalog || {};
 const product =
 	catalogMap[productId] || Object.values(catalogMap).find((p: any) => p && p.id === productId);
 if (!product) {
 	throw new Error(`RxmCmpPick: produit "${productId}" introuvable`);
 }
-
-const UI: Record<string, Record<string, string>> = {
-	fr: {
-		indicative: 'Tarif indicatif',
-		amazon: 'Voir le prix du jour<br>sur Amazon',
-		seePrice: 'Voir le prix sur Amazon',
-		checked: 'Relevé le',
-	},
-	en: {
-		indicative: 'Indicative price',
-		amazon: "See today's price<br>on Amazon",
-		seePrice: 'See price on Amazon',
-		checked: 'Checked on',
-	},
-	de: {
-		indicative: 'Richtpreis',
-		amazon: 'Tagespreis bei Amazon<br>ansehen',
-		seePrice: 'Preis bei Amazon ansehen',
-		checked: 'Stand',
-	},
-	es: {
-		indicative: 'Precio orientativo',
-		amazon: 'Ver precio del día<br>en Amazon',
-		seePrice: 'Ver precio en Amazon',
-		checked: 'Consultado el',
-	},
-	it: {
-		indicative: 'Prezzo indicativo',
-		amazon: 'Vedi prezzo del giorno<br>su Amazon',
-		seePrice: 'Vedi prezzo su Amazon',
-		checked: 'Rilevato il',
-	},
-	nl: {
-		indicative: 'Richtprijs',
-		amazon: 'Bekijk dagprijs<br>op Amazon',
-		seePrice: 'Bekijk prijs op Amazon',
-		checked: 'Gecontroleerd op',
-	},
-};
-const pathname = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
-const locale = lang || pageLocaleFromPath(pathname);
-const ui = UI[locale] || UI.fr;
-const affiliateMarket = marketProp || marketFromPathname(pathname);
 const priceCatalogMarket = priceMarket(affiliateMarket) || affiliateMarket;
-const marketCfg = MARKET_CONFIG[affiliateMarket] || MARKET_CONFIG.fr;
 function toHref(href: string) {
 	return href.startsWith('/') ? withBase(href) : href;
 }
 
 const finalAsin = String(product.asin || '').trim();
-const offer = finalAsin ? amazonOffer(priceCatalogMarket, finalAsin) : null;
 const snap = finalAsin ? amazonSnapshot(priceCatalogMarket) : null;
 const listing = snap?.items?.[finalAsin.toUpperCase()] || null;
 const unavailable = !!(listing && listing.dispo === false);
@@ -103,7 +63,7 @@ const langs = Array.isArray(product.languages)
 		? product.programming
 		: [];
 const meta = [product.ages || product.ageRange || '', langs.join(', ')].filter(Boolean).join(' · ');
-const description = product.description || '';
+const description = locale === 'fr' ? String(product.description || '') : '';
 const displayPrice = rxmDisplayPrice({
 	market: affiliateMarket,
 	productId: product.id,

@@ -1,20 +1,46 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "Makeblock CyberPi: review and Python tutorial for beginners"
-description: "Review of the Makeblock CyberPi, a programmable board with a screen and sensors: strengths, limits, battery safety and a first Python program with mBlock."
-updated: "17 November 2026"
-schemaUpdated: "2026-11-17"
-faqSchema:
-  - question: "What is the Makeblock CyberPi?"
-    answer: "CyberPi is a compact ESP32 board with a 1.44-inch colour screen, joystick, microphone, speaker, light sensor and gyroscope. It powers the mBot2 robot and can be bought alone for desk projects in mBlock blocks or Python."
-  - question: "At what age is CyberPi appropriate?"
-    answer: "From about 8–9 with an adult for blocks; from about 10 for Python with support. It suits middle-school makers who already understand loops from Scratch or mBlock."
-  - question: "Can RJ25 mBot sensors plug into CyberPi?"
-    answer: "No. CyberPi uses the mBuild magnetic bus. Legacy mBot RJ25 modules need the classic mCore board, not CyberPi."
-  - question: "CyberPi alone or mBot2?"
-    answer: "CyberPi alone for screen, sound and desk coding. Choose mBot2 if you want a rolling robot with the same CyberPi brain, encoder motors and rechargeable battery."
+title: 'Makeblock CyberPi: review and Python tutorial for beginners'
+description: >-
+  Review of the Makeblock CyberPi, a programmable board with a screen and sensors: strengths, limits, battery safety and
+  a first Python program with mBlock.
+updated: 17 November 2026
+schemaUpdated: '2026-11-17'
+answer30: >-
+  The <strong>CyberPi</strong> is a board with a screen, sensors, and Wi-Fi for desk projects; <strong>mBot2</strong>
+  embeds the same brain in a <strong>rolling robot</strong> — buy the board alone for tabletop coding, the robot for
+  floor challenges.
+points:
+  - icon: bolt
+    title: Desk or rover
+    text: 'UI, sound, and Wi-Fi gadgets: CyberPi alone. Line follow and distance demos: mBot2.'
+  - icon: wifi
+    title: One mBlock install
+    text: Blocks then Python on both devices with Makeblock mBlock 5.
+  - icon: tools
+    title: mBuild bus
+    text: 'CyberPi extensions use mBuild, not legacy mBot RJ25 sensors.'
+  - icon: child
+    title: Age
+    text: Often 8–9 with adult for blocks; 10+ for Python with support — match reading level.
+conclusion: >-
+  Pick <strong>CyberPi alone</strong> when the project stays on the desk and the child wants the built-in screen. Pick
+  <strong>mBot2</strong> when the goal is a rolling demo and floor sensors. Install <strong>mBlock</strong> once — you
+  do not need both hardware boxes on day one.
+faq:
+  - question: What is the Makeblock CyberPi?
+    answer: >-
+      CyberPi is a compact ESP32 board with a colour screen, joystick, microphone, speaker, light sensor, and gyroscope.
+      It powers the mBot2 robot and can be bought alone for desk projects in mBlock blocks or Python.
+  - question: At what age is CyberPi appropriate?
+    answer: >-
+      From about 8–9 with an adult for blocks; from about 10 for Python with support. It suits middle-school makers who
+      already understand loops from Scratch or mBlock.
+  - question: CyberPi alone or mBot2?
+    answer: >-
+      CyberPi alone for screen, sound, and desk coding. Choose mBot2 if you want a rolling robot with the same CyberPi
+      brain, encoder motors, and rechargeable battery.
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -27,23 +53,7 @@ faqSchema:
 }
 </script>
 
-Some links on this page are affiliate links. **Amazon.com** is the default shop below; check today’s listing — we do not invent local prices.
-
 <p><em>Last updated 17 November 2026.</em></p>
-
-<div class="article-toc" role="navigation" aria-label="Table of contents">
-<p class="article-toc-title">Contents</p>
-<ul>
-<li><a href="#what-is">What is CyberPi?</a></li>
-<li><a href="#specs">Specifications</a></li>
-<li><a href="#connectivity">Wi-Fi and Bluetooth</a></li>
-<li><a href="#power">Power and safety</a></li>
-<li><a href="#connectors">mBuild vs RJ25</a></li>
-<li><a href="#opinion">Our opinion</a></li>
-<li><a href="#tutorial">Python tutorial</a></li>
-<li><a href="#buy">Where to buy</a></li>
-</ul>
-</div>
 
 You have heard about the **CyberPi** from [Makeblock](/en/makeblock-brand/), and you are wondering what you can really do with this small transparent board with a screen? It interests curious middle-schoolers, technology teachers and parents who want to go a little further than simple video games. In this article we tell you who it suits, what it does well, what it does not do, and then we guide you step by step to write your first program in **Python**, a very widely used programming language that you write as text, as opposed to the coloured blocks you assemble with a mouse.
 

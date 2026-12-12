@@ -1,17 +1,46 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "Python intermediate: automated tests and code quality"
-description: "Automated tests with assert, unittest, and pytest, plus ruff and flake8. Why you test, official docs, and 20 exercises with solutions."
-updated: "29 March 2026"
-faqSchema:
-  - question: "Why should production checks not rely on assert?"
-    answer: "assert raises AssertionError when the condition is false, but Python removes assert statements when you run with python -O. Use assert for quick local checks and for pytest. Use unittest or explicit checks when a failure must still happen in an optimized production run."
-  - question: "How is a unit test different from an integration test?"
-    answer: "A unit test exercises one isolated piece, often a function or a class with stand-in dependencies. An integration test runs several components together, sometimes with real files or other input and output. This lesson stays on unit-test basics and on linters."
+title: 'Python intermediate: automated tests and code quality'
+description: >-
+  Automated tests with assert, unittest, and pytest, plus ruff and flake8. Why you test, official docs, and 20 exercises
+  with solutions.
+updated: 29 March 2026
+answer30: >-
+  <strong>Automated tests</strong> capture expected behavior: start with <code>assert</code> locally, then a
+  <strong>unittest or pytest</strong> suite you re-run before every change — paired with a linter (<strong>ruff</strong>
+  or flake8).
+points:
+  - icon: check
+    title: Quick assert
+    text: 'Fine for lessons, but stripped by `python -O` — not for production safety checks.'
+  - icon: tools
+    title: unittest
+    text: TestCase classes and test_* methods give structured failure messages.
+  - icon: bolt
+    title: pytest
+    text: Plain test_* functions and asserts; discovery via tests/ or test_*.py.
+  - icon: screen
+    title: Linter
+    text: Ruff or flake8 flags style issues without running business logic.
+conclusion: >-
+  Run <strong>pytest -v</strong> on a tiny module after this lesson, then make <strong>ruff check</strong> a habit.
+  Tests guard behavior; the linter guards shape — together they catch regressions before merge.
+faq:
+  - question: Why should production checks not rely on assert?
+    answer: >-
+      assert raises AssertionError when the condition is false, but Python removes assert statements when you run with
+      python -O. Use assert for quick local checks and for pytest. Use unittest or explicit checks when a failure must
+      still happen in an optimized production run.
+  - question: How is a unit test different from an integration test?
+    answer: >-
+      A unit test exercises one isolated piece, often a function or a class with stand-in dependencies. An integration
+      test runs several components together, sometimes with real files or other input and output. This lesson stays on
+      unit-test basics and on linters.
+  - question: How does pytest discover tests?
+    answer: >-
+      By naming: files named test_*.py or a tests/ folder, functions named test_*. Run pytest -v at the project root to
+      list what it finds.
 ---
-
-Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
-
 Writing **automated tests** means capturing the **expected behavior** as code you can **run again** whenever you want (locally, or in **CI** before a merge). When you change a function, the tests report **regressions**: either the behavior changed by mistake, or you need to **update** the test so it matches a new business rule. Without that net, a “small fix” can **break another module** before you notice, sometimes only after release.
 
 People usually separate **unit tests** (one isolated unit, often a function or a class with stand-in dependencies), **integration tests** (several components together), and **end-to-end tests** (the real application). This lesson focuses on the **basics** of unit tests and on **static analysis** (linters). The two complement each other: a linter finds **suspicious** code without running it; tests check the **logic** with examples.

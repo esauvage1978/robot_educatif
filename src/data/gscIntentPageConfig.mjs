@@ -171,6 +171,58 @@ export const GSC_INTENT_KEYS = {
 		],
 		conclusion: { id: 'mbot', badge: 'Oui si 8–12 ans' },
 	},
+	'mbot-review-es': {
+		locale: 'es',
+		market: 'es',
+		pick: [
+			{ id: 'mbot', badge: 'Producto del análisis' },
+			{ id: 'mbot2', badge: 'Gama superior' },
+		],
+		table: [
+			{ id: 'mbot', badge: '8–12 años' },
+			{ id: 'mbot2', badge: '10–14 años' },
+		],
+		conclusion: { id: 'mbot', badge: 'Sí si 8–12 años' },
+	},
+	'mbot-review-it': {
+		locale: 'it',
+		market: 'it',
+		pick: [
+			{ id: 'mbot', badge: 'In prova' },
+			{ id: 'mbot2', badge: 'Versione superiore' },
+		],
+		table: [
+			{ id: 'mbot', badge: '8–12 anni' },
+			{ id: 'mbot2', badge: '10–14 anni' },
+		],
+		conclusion: { id: 'mbot', badge: 'Sì se 8–12 anni' },
+	},
+	'mbot-review-de': {
+		locale: 'de',
+		market: 'de',
+		pick: [
+			{ id: 'mbot', badge: 'Im Test' },
+			{ id: 'mbot2', badge: 'Upgrade' },
+		],
+		table: [
+			{ id: 'mbot', badge: '8–12 Jahre' },
+			{ id: 'mbot2', badge: '10–14 Jahre' },
+		],
+		conclusion: { id: 'mbot', badge: 'Ja bei 8–12 Jahren' },
+	},
+	'mbot-review-en': {
+		locale: 'en',
+		market: 'us',
+		pick: [
+			{ id: 'mbot', badge: 'Review subject' },
+			{ id: 'mbot2', badge: 'Step-up pick' },
+		],
+		table: [
+			{ id: 'mbot', badge: 'Ages 8–12' },
+			{ id: 'mbot2', badge: 'Ages 10–14' },
+		],
+		conclusion: { id: 'mbot', badge: 'Yes if ages 8–12' },
+	},
 	'vacuum-nav': {
 		locale: 'en',
 		market: 'uk',
@@ -298,6 +350,168 @@ export const GSC_INTENT_KEYS = {
 			{ id: 'mbot2', badge: 'Ages 10–14' },
 		],
 		conclusion: { id: 'mbot2', badge: 'When SPIKE is gone' },
+		skipInjectConclusion: true,
+	},
+
+	'sphero-blueprint': {
+		locale: 'fr',
+		market: 'fr',
+		pick: [
+			{ id: 'mbot2', badge: 'Notre choix classe' },
+			{ id: 'mbot-ranger', badge: 'Terrain & extensions' },
+		],
+		table: [
+			{ id: 'mbot2', badge: 'Robot mobile' },
+			{ id: 'cyberpi', badge: 'Carte Wi-Fi' },
+			{ id: 'mbot-ranger', badge: 'Tout-terrain' },
+		],
+		conclusion: { id: 'mbot2', badge: 'Premier robot' },
+		skipInjectConclusion: true,
+	},
+	'sphero-blueprint-en': {
+		locale: 'en',
+		market: 'us',
+		pick: [
+			{ id: 'mbot2', badge: 'Class pick' },
+			{ id: 'mbot-ranger', badge: 'Outdoor build' },
+		],
+		table: [
+			{ id: 'mbot2', badge: 'Rolling robot' },
+			{ id: 'cyberpi', badge: 'Wi-Fi board' },
+			{ id: 'mbot-ranger', badge: 'Ranger kit' },
+		],
+		conclusion: { id: 'mbot2', badge: 'First robot' },
+		skipInjectConclusion: true,
+	},
+	'sphero-blueprint-de': {
+		locale: 'de',
+		market: 'de',
+		pick: [
+			{ id: 'mbot2', badge: 'Klassenfavorit' },
+			{ id: 'mbot-ranger', badge: 'Outdoor' },
+		],
+		table: [
+			{ id: 'mbot2', badge: 'Lernroboter' },
+			{ id: 'cyberpi', badge: 'WLAN-Platine' },
+			{ id: 'mbot-ranger', badge: 'Gelände' },
+		],
+		conclusion: { id: 'mbot2', badge: 'Erstkauf' },
+		skipInjectConclusion: true,
+	},
+	'sphero-blueprint-it': {
+		locale: 'it',
+		market: 'it',
+		pick: [
+			{ id: 'mbot2', badge: 'Scelta scuola' },
+			{ id: 'mbot-ranger', badge: 'Fuoristrada' },
+		],
+		table: [
+			{ id: 'mbot2', badge: 'Robot mobile' },
+			{ id: 'cyberpi', badge: 'Scheda Wi-Fi' },
+			{ id: 'mbot-ranger', badge: 'Ranger' },
+		],
+		conclusion: { id: 'mbot2', badge: 'Primo robot' },
+		skipInjectConclusion: true,
+	},
+	'sphero-blueprint-es': {
+		locale: 'es',
+		market: 'es',
+		pick: [
+			{ id: 'mbot2', badge: 'Opción clase' },
+			{ id: 'mbot-ranger', badge: 'Todo terreno' },
+		],
+		table: [
+			{ id: 'mbot2', badge: 'Robot móvil' },
+			{ id: 'cyberpi', badge: 'Placa Wi-Fi' },
+			{ id: 'mbot-ranger', badge: 'Ranger' },
+		],
+		conclusion: { id: 'mbot2', badge: 'Primer robot' },
+		skipInjectConclusion: true,
+	},
+	'cyberpi-overview': {
+		locale: 'fr',
+		market: 'fr',
+		pick: [
+			{ id: 'mbot2', badge: 'Robot mobile' },
+			{ id: 'cyberpi', badge: 'Carte Wi-Fi' },
+		],
+		table: [
+			{ id: 'mbot2', badge: 'Robot mobile' },
+			{ id: 'cyberpi', badge: 'Carte Wi-Fi' },
+		],
+		conclusion: { id: 'mbot2', badge: 'Notre choix démo' },
+		skipInjectConclusion: true,
+	},
+	'cyberpi-overview-en': {
+		locale: 'en',
+		market: 'us',
+		pick: [
+			{ id: 'mbot2', badge: 'Rolling robot' },
+			{ id: 'cyberpi', badge: 'Wi-Fi board' },
+		],
+		table: [
+			{ id: 'mbot2', badge: 'Rolling robot' },
+			{ id: 'cyberpi', badge: 'Wi-Fi board' },
+		],
+		conclusion: { id: 'mbot2', badge: 'Demo pick' },
+		skipInjectConclusion: true,
+	},
+	'cyberpi-overview-de': {
+		locale: 'de',
+		market: 'de',
+		pick: [
+			{ id: 'mbot2', badge: 'Fahrender Robot' },
+			{ id: 'cyberpi', badge: 'WLAN-Platine' },
+		],
+		table: [
+			{ id: 'mbot2', badge: 'Fahrender Robot' },
+			{ id: 'cyberpi', badge: 'WLAN-Platine' },
+		],
+		conclusion: { id: 'mbot2', badge: 'Demo-Empfehlung' },
+		skipInjectConclusion: true,
+	},
+	'cyberpi-overview-it': {
+		locale: 'it',
+		market: 'it',
+		pick: [
+			{ id: 'mbot2', badge: 'Robot mobile' },
+			{ id: 'cyberpi', badge: 'Scheda Wi-Fi' },
+		],
+		table: [
+			{ id: 'mbot2', badge: 'Robot mobile' },
+			{ id: 'cyberpi', badge: 'Scheda Wi-Fi' },
+		],
+		conclusion: { id: 'mbot2', badge: 'Scelta demo' },
+		skipInjectConclusion: true,
+	},
+	'mbot-scroll-it': {
+		locale: 'it',
+		market: 'it',
+		pick: [
+			{ id: 'mbot', badge: 'Attività matrice' },
+			{ id: 'mbot2', badge: 'Python dopo' },
+		],
+		table: [
+			{ id: 'mbot', badge: '8–12 anni' },
+			{ id: 'mbot2', badge: '10–14 anni' },
+			{ id: 'cyberpi', badge: 'Solo scheda' },
+		],
+		conclusion: { id: 'mbot', badge: 'Per LED matrix' },
+		skipInjectConclusion: true,
+	},
+	'matatalab-tale-es': {
+		locale: 'es',
+		market: 'es',
+		pick: [
+			{ id: 'botley-2', badge: 'Sin pantalla' },
+			{ id: 'mbot', badge: 'Siguiente paso' },
+		],
+		table: [
+			{ id: 'botley-2', badge: '4–7 años' },
+			{ id: 'mbot', badge: '8–12 años' },
+			{ id: 'mbot2', badge: '10–14 años' },
+		],
+		conclusion: { id: 'botley-2', badge: '5–7 años sin pantalla' },
 		skipInjectConclusion: true,
 	},
 };
@@ -505,9 +719,11 @@ export const GSC_INTENT_PATHS = {
 	'/es/robot-programable-4-anos/': 'robot-4',
 	'/en/best-robot-for-a-4-year-old/': 'robot-4',
 	'/mbot-avis-faut-il-acheter-pour-un-enfant/': 'mbot-review',
-	'/de/mbot-test-kaufen/': 'mbot-review',
-	'/it/mbot-recensione-vale-la-pena/': 'mbot-review',
-	'/en/mbot-review-worth-buying/': 'mbot-review',
+	'/de/mbot-test-kaufen/': 'mbot-review-de',
+	'/it/mbot-recensione-vale-la-pena/': 'mbot-review-it',
+	'/en/mbot-review-worth-buying/': 'mbot-review-en',
+	'/uk/mbot-review-worth-buying/': 'mbot-review-en',
+	'/ca/mbot-review-worth-buying/': 'mbot-review-en',
 	'/domotique/robot-aspirateur-navigation-lidar-camera-gyroscope/': 'vacuum-nav',
 	'/en/smart-home/robot-vacuum-navigation-lidar-camera-gyro/': 'vacuum-nav',
 	'/mbot2-vs-cyberpi-comparatif/': 'mbot2-vs-cyberpi',
@@ -539,4 +755,20 @@ export const GSC_INTENT_PATHS = {
 	'/en/educational-robot-age-6/': 'guide-6',
 	'/uk/educational-robot-age-6/': 'guide-6',
 	'/ca/educational-robot-age-6/': 'guide-6',
+	'/sphero-blueprint-robotics-presentation-avis-robot-modulaire/': 'sphero-blueprint',
+	'/en/sphero-blueprint-robotics-review-modular-robot/': 'sphero-blueprint-en',
+	'/uk/sphero-blueprint-robotics-review-modular-robot/': 'sphero-blueprint-en',
+	'/ca/sphero-blueprint-robotics-review-modular-robot/': 'sphero-blueprint-en',
+	'/de/sphero-blueprint-robotics-test-modularer-roboter/': 'sphero-blueprint-de',
+	'/it/sphero-blueprint-robotics-recensione-robot-modulare/': 'sphero-blueprint-it',
+	'/es/sphero-blueprint-robotics-opinion-robot-modular/': 'sphero-blueprint-es',
+	'/decouvrez-makeblock-cyberpi-une-carte-de-developpement-electronique-polyvalente/': 'cyberpi-overview',
+	'/en/makeblock-cyberpi-overview/': 'cyberpi-overview-en',
+	'/uk/makeblock-cyberpi-overview/': 'cyberpi-overview-en',
+	'/ca/makeblock-cyberpi-overview/': 'cyberpi-overview-en',
+	'/de/makeblock-cyberpi-ueberblick/': 'cyberpi-overview-de',
+	'/it/makeblock-cyberpi-panoramica/': 'cyberpi-overview-it',
+	'/it/attivita-mbot-far-scorrere-testo/': 'mbot-scroll-it',
+	'/es/matatalab-tale-bot-robot-educativo/': 'matatalab-tale-es',
+	'/es/mbot-opinion-vale-la-pena/': 'mbot-review-es',
 };
