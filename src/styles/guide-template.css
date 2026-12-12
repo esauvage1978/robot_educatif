@@ -373,10 +373,21 @@
 .guide-tpl .gt-readalso--generic { margin: 0 0 1rem; }
 .guide-tpl .gt-readalso--generic:not(:has(*)) { display: none; }
 .guide-tpl .gt-readalso--generic .editorial-read-also { margin: 0 0 1.5rem; padding: 0; border: 0; }
-.guide-tpl .gt-readalso--generic .editorial-read-also h2 {
+body:not(.catalog-pilot) .guide-tpl .gt-readalso--generic .editorial-read-also h2 {
 	position: static; width: auto; height: auto; overflow: visible; clip: auto; white-space: normal;
 	font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif !important; color: var(--gt-green) !important;
 	font-size: clamp(1.35rem, 1.15rem + 0.8vw, 1.75rem) !important; margin: 0 0 0.8rem !important; line-height: 1.2;
+}
+body.catalog-pilot .guide-tpl .gt-readalso--generic .editorial-read-also h2 {
+	position: absolute !important;
+	width: 1px !important;
+	height: 1px !important;
+	overflow: hidden !important;
+	clip: rect(0, 0, 0, 0) !important;
+	white-space: nowrap !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	border: 0 !important;
 }
 .guide-tpl .gt-readalso--generic .gt-related { margin-top: 0; }
 .guide-tpl .gt-related__title.gt-h2 { font-size: clamp(1.35rem, 1.15rem + 0.8vw, 1.75rem); color: var(--gt-green); margin: 0 0 0.8rem; }

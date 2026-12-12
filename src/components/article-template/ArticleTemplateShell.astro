@@ -154,6 +154,9 @@ const shareDesc = engageDescription ?? description;
 			</header>
 		)}
 
+		<div class:list={['gt-article-column', rxmVisual && 'gt-body']}>
+			<div class:list={['gt-article-column__inner', rxmVisual && 'gt-body__main']}>
+
 		{hasBefore && (
 			<div class="gt-before">
 				<slot name="before" />
@@ -266,5 +269,8 @@ const shareDesc = engageDescription ?? description;
 				media={engageMedia}
 			/>
 		)}
+
+			</div>
+		</div>
 	</div>
 </main>
