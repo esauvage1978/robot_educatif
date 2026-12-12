@@ -1,15 +1,35 @@
 ---
 layout: ../../../layouts/ItPost.astro
-title: "Unboxing del kit ElectroHobby.es: 2 ESP32 DevKit, ESP32-C3 Super Mini e sensori (prodotto offerto)"
-description: "Unboxing del kit offerto da ElectroHobby.es: 2 ESP32 DevKit WROOM-32 USB-C, ESP32-C3 Super Mini, relè, sensori e cavi Dupont, con i progetti ESP32 previsti sul sito."
-updated: "20 novembre 2026"
+title: 'Unboxing del kit ElectroHobby.es: 2 ESP32 DevKit, ESP32-C3 Super Mini e sensori (prodotto offerto)'
+description: >-
+  Unboxing del kit offerto da ElectroHobby.es: 2 ESP32 DevKit WROOM-32 USB-C, ESP32-C3 Super Mini, relè, sensori e cavi
+  Dupont, con i progetti ESP32 previsti sul sito.
+updated: 20 novembre 2026
+answer30: >-
+  Il 19 novembre 2026 abbiamo ricevuto un pacco <strong>offerto da ElectroHobby.es</strong> con due ESP32 DevKit,
+  ESP32-C3, sensori e relè. Questa pagina è un <strong>unboxing</strong> — <strong>non ancora una prova</strong> sul
+  campo.
+points:
+  - icon: tools
+    title: Lista reale
+    text: Confronta l’inventario con le foto prima di saldare o flashare.
+  - icon: wifi
+    title: Percorso ESPHome
+    text: 'Per i futuri tutorial smart home del sito, non come primo regalo robot.'
+  - icon: home
+    title: Serve un hub
+    text: 'Senza Home Assistant, inizia da una guida introduttiva ESP32.'
+  - icon: cart
+    title: Niente prezzi inventati
+    text: Controlla l’offerta del giorno se cerchi un kit simile.
+conclusion: >-
+  Tratta il colis come <strong>scorta di componenti</strong> per i prossimi articoli ESP32. I test arriveranno a parte;
+  per ora vale solo l’<strong>elenco del contenuto</strong>.
+structureSkip:
+  - faq
 ---
 
 <nav class="breadcrumb" aria-label="Percorso di navigazione"><a href="/it/domotica/">Domotica</a> · Unboxing ElectroHobby</nav>
-
-> **Risposta diretta** — Il 19 novembre 2026 abbiamo ricevuto un pacco **offerto da ElectroHobby.es**, negozio spagnolo di elettronica educativa con sede a Murcia. Questo articolo è un **unboxing**: descrive il contenuto reale del collo e i progetti che prevediamo di pubblicare su robot-educatif.info. **Non è stato ancora eseguito alcun test**, quindi non troverete misure né un giudizio di prova.
-
-I link Amazon sono **link di affiliazione** (`/go/`): possono generare una commissione senza costi aggiuntivi. Il link a ElectroHobby.es è un **link diretto, non affiliato**.
 
 <figure>
 <img src="/images/domotique/electrohobby-unboxing/15-colis-papier-bulle.webp" alt="Pacco ElectroHobby.es aperto, componenti ancora nel pluriball" width="1600" height="1200" />

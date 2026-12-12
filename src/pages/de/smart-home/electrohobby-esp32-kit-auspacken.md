@@ -1,15 +1,34 @@
 ---
 layout: ../../../layouts/DePost.astro
-title: "ElectroHobby.es-Kit ausgepackt: 2 ESP32-DevKit, ESP32-C3 Super Mini und Sensoren (Geschenk der Marke)"
-description: "Unboxing des von ElectroHobby.es geschenkten Kits: 2 ESP32-DevKit WROOM-32 USB-C, ESP32-C3 Super Mini, Relais, Sensoren und Jumper-Kabel sowie die geplanten ESP32-Projekte."
-updated: "20. November 2026"
+title: 'ElectroHobby.es-Kit ausgepackt: 2 ESP32-DevKit, ESP32-C3 Super Mini und Sensoren (Geschenk der Marke)'
+description: >-
+  Unboxing des von ElectroHobby.es geschenkten Kits: 2 ESP32-DevKit WROOM-32 USB-C, ESP32-C3 Super Mini, Relais,
+  Sensoren und Jumper-Kabel sowie die geplanten ESP32-Projekte.
+updated: 20. November 2026
+answer30: >-
+  Am 19. November 2026 erhielten wir ein Paket <strong>geschenkt von ElectroHobby.es</strong> mit zwei ESP32-DevKit,
+  ESP32-C3, Sensoren und Relais. Dieser Text ist ein <strong>Unboxing</strong> — <strong>noch kein Praxistest</strong>.
+points:
+  - icon: tools
+    title: Inhalt prüfen
+    text: 'Teileliste mit Fotos abgleichen, bevor du flashst oder lötest.'
+  - icon: wifi
+    title: ESPHome später
+    text: 'Geplant für kommende Smart-Home-Tutorials, kein erstes Kinderroboter-Geschenk.'
+  - icon: home
+    title: Hub nötig
+    text: Ohne Home Assistant erst einen ESP32-Einstieg lesen.
+  - icon: cart
+    title: Keine erfundenen Preise
+    text: 'Aktuelles Angebot im Shop prüfen, wenn du Nachbau suchst.'
+conclusion: >-
+  Nutze das Kit als <strong>Materialreserve</strong> für kommende ESP32-Artikel. Messungen und Urteile folgen später;
+  hier zählt nur der <strong>Inventarstand</strong>.
+structureSkip:
+  - faq
 ---
 
 <nav class="breadcrumb" aria-label="Brotkrumen"><a href="/de/smart-home/">Smart Home</a> · ElectroHobby ausgepackt</nav>
-
-> **Kurzantwort** — Am 19. November 2026 haben wir ein Paket erhalten, das **von ElectroHobby.es geschenkt** wurde, einem Shop für Bildungselektronik in Murcia (Spanien). Dieser Text ist ein **Unboxing**: er beschreibt den tatsächlichen Inhalt und die Projekte, die wir auf robot-educatif.info dazu planen. **Es wurde noch nichts getestet**, deshalb gibt es hier keine Messwerte und kein Testurteil.
-
-Amazon-Links sind **Partnerlinks** (`/go/`): sie können eine Provision ohne Aufpreis auslösen. Der Link zu ElectroHobby.es ist ein **direkter, nicht affiliierter** Link.
 
 <figure>
 <img src="/images/domotique/electrohobby-unboxing/15-colis-papier-bulle.webp" alt="Geöffnetes Paket von ElectroHobby.es, Teile noch in Luftpolsterfolie" width="1600" height="1200" />

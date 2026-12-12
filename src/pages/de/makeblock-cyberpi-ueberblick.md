@@ -1,14 +1,42 @@
 ---
 layout: ../../layouts/DePost.astro
-title: "Makeblock CyberPi: Test und Python-Tutorial für Einsteiger"
-description: "Test der Makeblock CyberPi, einer programmierbaren Platine mit Display und Sensoren: Stärken, Grenzen, Akkusicherheit und ein erstes Python-Programm mit mBlock."
-updated: "17. November 2026"
-schemaUpdated: "2026-11-17"
-faqSchema:
-  - question: "Ab welchem Alter eignet sich die CyberPi?"
-    answer: "Makeblock richtet CyberPi und mBot2 an ältere Kinder und Jugendliche (ca. 10+) aus, wenn Lesen am Computer sitzt und ein Erwachsener bei der ersten Installation hilft."
-  - question: "Braucht die CyberPi einen mBot?"
-    answer: "Nein. Die Platine läuft allein am Tisch; der mBot2 nutzt dieselbe CyberPi als Herzstück für fahrende Projekte."
+title: 'Makeblock CyberPi: Test und Python-Tutorial für Einsteiger'
+description: >-
+  Test der Makeblock CyberPi, einer programmierbaren Platine mit Display und Sensoren: Stärken, Grenzen, Akkusicherheit
+  und ein erstes Python-Programm mit mBlock.
+updated: 17. November 2026
+schemaUpdated: '2026-11-17'
+answer30: >-
+  Die <strong>CyberPi</strong> ist eine Platine mit Display, Sensoren und WLAN für Projekte am Tisch; der
+  <strong>mBot2</strong> steckt dieselbe Karte in einen <strong>fahrenden Robot</strong> — Platine allein fürs
+  Schreibtischprojekt, Robot für Boden-Challenges.
+points:
+  - icon: bolt
+    title: Tisch oder Rover
+    text: 'Mini-Spiele und IoT am Tisch: CyberPi allein. Linien und Hindernisse: mBot2.'
+  - icon: wifi
+    title: mBlock
+    text: Blöcke und später Python — einmal installieren für beide Wege.
+  - icon: tools
+    title: mBuild
+    text: 'Erweiterungen über mBuild, nicht RJ25 vom klassischen mBot.'
+  - icon: child
+    title: Alter
+    text: Oft ab ca. 10 mit Lesen am PC und Erwachsenen bei der ersten Einrichtung.
+conclusion: >-
+  <strong>CyberPi allein</strong>, wenn das Projekt auf dem Tisch bleibt. <strong>mBot2</strong>, wenn Kinder einen
+  Robot zeigen wollen, der fährt. Beides nutzt <strong>mBlock</strong> — beide Kits am selben Tag sind selten nötig.
+faq:
+  - question: Ab welchem Alter eignet sich die CyberPi?
+    answer: >-
+      Makeblock richtet CyberPi und mBot2 an ältere Kinder und Jugendliche (ca. 10+) aus, wenn Lesen am Computer sitzt
+      und ein Erwachsener bei der ersten Installation hilft.
+  - question: Braucht die CyberPi einen mBot?
+    answer: Nein. Die Platine läuft allein am Tisch; der mBot2 nutzt dieselbe CyberPi als Herzstück für fahrende Projekte.
+  - question: CyberPi allein oder mBot2?
+    answer: >-
+      CyberPi allein für Display, Sound und Tischprojekte. mBot2, wenn ein fahrender Robot mit Encodermotoren und Akku
+      im Kit stehen soll.
 ---
 
 Du hast von der **CyberPi** von [Makeblock](/de/marke-makeblock/) gehört und fragst dich, was man mit dieser kleinen durchsichtigen Platine mit Display wirklich anfangen kann? Sie interessiert neugierige Schülerinnen und Schüler der weiterführenden Schule, Technik-Lehrkräfte und Eltern, die ein Stück weiter gehen wollen als beim bloßen Videospiel. In diesem Artikel sagen wir dir, für wen sie sich eignet, was sie gut kann und was nicht, und führen dich dann Schritt für Schritt durch dein erstes Programm in **Python** – einer sehr verbreiteten Programmiersprache, die man als Text schreibt, im Gegensatz zu den bunten Blöcken, die man mit der Maus zusammensetzt.
@@ -82,8 +110,6 @@ Der Preis ändert sich je nach Angeboten und Sets: Prüfe vor der Bestellung den
 [Die Makeblock CyberPi auf Amazon.de ansehen](https://www.amazon.de/dp/B0BBZY9L59?tag=roboteducat00-21)
 
 Lieber gleich einen fertigen Roboter? Die CyberPi ist auch das „Gehirn“ des mBot2: [mBot2 / CyberPi-Kit auf Amazon.de](https://www.amazon.de/dp/B0919F9CKS?tag=roboteducat00-21). Weitere Makeblock-Elektronikkits: Suche auf Amazon.de.
-
-*Affiliate-Links: Die Seite erhält eine kleine Provision, wenn du über diese Links kaufst, ohne Mehrkosten für dich. Prüfe vor der Bestellung, ob das Angebot die CyberPi-Platine allein ist oder ein Set, das bereits den mBot2-Roboter enthält.*
 
 ## Tutorial: eine Nachricht anzeigen und auf Taste A reagieren (Python)
 

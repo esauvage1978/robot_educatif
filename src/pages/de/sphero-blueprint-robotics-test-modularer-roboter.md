@@ -1,51 +1,46 @@
 ---
 layout: ../../layouts/DePost.astro
-title: "Sphero Blueprint Robotics (2026): Test des modularen Schulroboters"
-description: "Sphero Blueprint Robotics kommt Ende 2026: modularer Aufbau, Sensoren, Python. Vergleich mit mBot2, BOLT und STEM-Kits für Schulteams, Clubs und AGs."
-updated: "28. Oktober 2026"
+title: 'Sphero Blueprint Robotics (2026): Test des modularen Schulroboters'
+description: >-
+  Sphero Blueprint Robotics kommt Ende 2026: modularer Aufbau, Sensoren, Python. Vergleich mit mBot2, BOLT und STEM-Kits
+  für Schulteams, Clubs und AGs.
+updated: 28. Oktober 2026
+answer30: >-
+  <strong>Sphero Blueprint Robotics</strong> (Ende 2026) richtet sich an <strong>Oberstufe und AGs</strong> mit
+  modularem Aufbau und <strong>Python</strong>; als <strong>Erstroboter</strong> bleibt der <strong>mBot2</strong> mit
+  <strong>mBlock</strong> praktischer.
+points:
+  - icon: child
+    title: Alter & Ziel
+    text: Blueprint für längere Projekte; mBot2 ab ca. 10 Jahren mit schneller Roll-Demo.
+  - icon: tools
+    title: Mechanik
+    text: Blueprint = umbaubar; mBot2 = fertiger Lernroboter mit Sensoren.
+  - icon: wifi
+    title: Software
+    text: Sphero-IDE vs. mBlock — pro Kurs ein Ökosystem wählen.
+  - icon: cart
+    title: Angebot prüfen
+    text: Kit-Bezeichnung und Tagespreis auf Amazon.de vor dem Kauf kontrollieren.
+conclusion: >-
+  <strong>Blueprint</strong> lohnt sich für Teams, die modulare Mechanik und Python über Sphero fahren wollen.
+  <strong>mBot2</strong> bleibt die sichere Wahl für den schnellen Einstieg in der Klasse. Beides parallel einzuführen
+  kostet Installations- und Supportzeit — lieber ein klares Szenario wählen.
+faq:
+  - question: Blueprint oder mBot2 für die Sekundarstufe?
+    answer: >-
+      Für den <strong>schnellen Unterrichtseinstieg</strong>: <strong>mBot2</strong>. Blueprint passt, wenn Schülerinnen
+      und Schüler längere Mechanik-Projekte mit Sphero-Python stemmen.
+  - question: Auf Blueprint warten?
+    answer: >-
+      Nur wenn kein Roboters sofort nötig ist. <strong>mBot2</strong> und <strong>mBot Ranger</strong> decken mobile
+      Robotik heute schon ab.
+  - question: Python auf beiden?
+    answer: >-
+      Ja, aber mit unterschiedlichen IDEs. Einheitlich <strong>mBlock</strong> oder Sphero wählen, nicht beides im
+      selben Halbjahr.
+heroImage: ../../assets/blog-heroes/hero-mbot-vs.webp
 ---
-
-*Hinweis: Amazon-Links auf dieser Seite können uns eine Provision einbringen, ohne Mehrkosten für Sie. Preise ändern sich häufig—bitte vor dem Kauf prüfen.*
-
-> **Kurzantwort (Oktober 2026)** — **Sphero Blueprint Robotics** (Sept.–Okt. 2026) richtet sich an **Oberstufe/AGs** mit **Modularbau** und **Python**; als **Erstroboter ~170 €** bleibt **mBot2** mit **mBlock** praktischer.
-
-## ⚡ Preise und Verfügbarkeit sofort (Ausgabe 2026)
-
-<div class="tableau empile"><table>
-<thead><tr><th scope="col">Produkt</th><th scope="col">Richtpreis (Okt. 2026)</th><th scope="col">Amazon</th></tr></thead>
-<tbody>
-<tr>
-<td data-label="Produkt"><span class="td-val"><strong>Makeblock mBot2</strong></span></td>
-<td data-label="Richtpreis (Okt. 2026)"><span class="td-val" data-amazon-price="1">158,90 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.de/dp/B0919F9CKS?tag=roboteducat00-21" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Preis prüfen →</a></span></td>
-</tr><tr>
-<td data-label="Produkt"><span class="td-val"><strong>Makeblock mBot2 Rover</strong></span></td>
-<td data-label="Richtpreis (Okt. 2026)"><span class="td-val" data-amazon-price="1">Tagespreis ansehen</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.de/dp/B0919F9CKS?tag=roboteducat00-21" rel="sponsored nofollow noopener" target="_blank">Preis prüfen →</a></span></td>
-</tr><tr>
-<td data-label="Produkt"><span class="td-val"><strong>Makeblock mBot Ranger</strong></span></td>
-<td data-label="Richtpreis (Okt. 2026)"><span class="td-val">~159–189 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.de/dp/B07KG4JHBH?tag=roboteducat00-21" rel="sponsored nofollow noopener" target="_blank">Preis prüfen →</a></span></td>
-</tr><tr>
-<td data-label="Produkt"><span class="td-val"><strong>Sphero BOLT / Mini</strong></span></td>
-<td data-label="Richtpreis (Okt. 2026)"><span class="td-val">~49–149 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.de/dp/B08FJ7G1TG?tag=roboteducat00-21" rel="sponsored nofollow noopener" target="_blank">Preis prüfen →</a></span></td>
-</tr><tr>
-<td data-label="Produkt"><span class="td-val"><strong>LEGO Education STEM kit</strong></span></td>
-<td data-label="Richtpreis (Okt. 2026)"><span class="td-val">~200–350 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.de/dp/B07CGH8NZ7?tag=roboteducat00-21" rel="sponsored nofollow noopener" target="_blank">Preis prüfen →</a></span></td>
-</tr><tr>
-<td data-label="Produkt"><span class="td-val"><strong>BBC micro:bit V2 Go</strong></span></td>
-<td data-label="Richtpreis (Okt. 2026)"><span class="td-val">~25–35 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.de/dp/B0BB949JCP?tag=roboteducat00-21" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Preis prüfen →</a></span></td>
-</tr><tr>
-<td data-label="Produkt"><span class="td-val"><strong>Raspberry Pi 5 (4 GB)</strong></span></td>
-<td data-label="Richtpreis (Okt. 2026)"><span class="td-val" data-amazon-price="1">142,84 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.de/dp/B0CK3L9WD3?tag=roboteducat00-21" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Preis prüfen →</a></span></td>
-</tr>
-</tbody>
-</table></div>
-
 
 **Sphero** stellte **Blueprint Robotics** **September–Oktober 2026** vor: **modulare** Plattform für **Oberstufe** und Clubs mit **Python**.
 

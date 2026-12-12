@@ -1,21 +1,42 @@
 ---
 layout: ../../layouts/EsPost.astro
-title: "Tale-Bot Pro de Matatalab: opinión, prueba y edad (5-9 años)"
-description: "Opinión sobre el Tale-Bot Pro de Matatalab, un robot que enseña a programar sin pantalla. Contenido del kit, funcionamiento, edad ideal, límites y alternativas."
-updated: "4 de diciembre de 2026"
-faqSchema:
-  - question: "¿El Tale-Bot Pro necesita una tableta, un smartphone o una cuenta?"
-    answer: "No para jugar: bastan las teclas y las cartas. La aplicación de Matatalab sirve sobre todo para actualizar el software interno del robot."
-  - question: "¿Cómo se cambia el idioma del Tale-Bot Pro?"
-    answer: "Enciende el robot, colócalo sobre la bandera del idioma elegido en el tablero suministrado y espera a que diga su saludo en ese idioma. El tablero ofrece once idiomas y el ajuste se conserva al apagar el robot."
-  - question: "¿A qué edad se puede empezar?"
-    answer: "Nuestro hijo jugó solo con las historias y el recuento a los 4 años. Para programar de verdad una secuencia, aconsejamos más bien de 5 a 9 años. Un adulto ayuda en las primeras sesiones, sobre todo con los más pequeños."
-  - question: "¿Qué diferencia hay con un robot como el mBot?"
-    answer: "El Tale-Bot Pro se maneja con teclas y cartas, sin pantalla, y no se programa con un software. El mBot se programa con bloques en el ordenador y tiene sensores, lo que encaja mejor a partir de 8 o 10 años."
-  - question: "¿Es resistente el Tale-Bot Pro?"
-    answer: "El robot nos pareció bien diseñado para el uso de un niño de 4 años, pero los disfraces son frágiles. No tenemos perspectiva de varios meses. Conviene guardarlos después de cada sesión."
-  - question: "¿Cuánto cuesta el Tale-Bot Pro?"
-    answer: "El precio cambia según los vendedores y las épocas. Consúltalo en la ficha de Amazon o en la tienda oficial antes de pedir."
+title: 'Tale-Bot Pro de Matatalab: opinión, prueba y edad (5-9 años)'
+description: >-
+  Opinión sobre el Tale-Bot Pro de Matatalab, un robot que enseña a programar sin pantalla. Contenido del kit,
+  funcionamiento, edad ideal, límites y alternativas.
+updated: 4 de diciembre de 2026
+answer30: >-
+  El <strong>Tale-Bot Pro</strong> de Matatalab enseña secuencias <strong>sin pantalla</strong> con teclas y cartas —
+  ideal unos <strong>5–9 años</strong> ; a partir de ~8–10 años, un <strong>mBot</strong> con bloques en el PC suele ser
+  el siguiente paso.
+points:
+  - icon: child
+    title: Edad real
+    text: A los 4 años suele ser juego guiado; de 5 a 9 encaja mejor para secuencias propias.
+  - icon: screen
+    title: Sin tablet
+    text: 'Programación con dedos alrededor del tapete, no en una app Scratch.'
+  - icon: cart
+    title: Precio variable
+    text: Consulta la ficha del día — no fijamos importe aquí.
+  - icon: bolt
+    title: Después
+    text: Mayores de 9 años suelen pedir sensores o bloques — ahí entra Makeblock.
+conclusion: >-
+  Si buscas <strong>primer robot sin pantalla</strong> y cuentos en el tapete, el Tale-Bot Pro encaja en la franja 5–9
+  años con un adulto al principio. Si el niño ya lee consignas en el PC y quiere sensores, mira antes un
+  <strong>mBot</strong> o guías por edad en el sitio.
+faq:
+  - question: ¿Necesita tableta o cuenta?
+    answer: 'No para jugar: bastan teclas y cartas. La app sirve sobre todo para actualizar el firmware del robot.'
+  - question: ¿A qué edad empezar?
+    answer: >-
+      Para secuencias de verdad, mejor de 5 a 9 años con ayuda al inicio. A los 4 años suele ser sobre todo historias
+      guiadas.
+  - question: ¿Qué diferencia hay con un mBot?
+    answer: >-
+      Tale-Bot Pro es sin pantalla y con cartas. El <strong>mBot</strong> se programa con bloques en el ordenador y
+      encaja mejor a partir de 8–10 años.
 ---
 
 ¿Buscas un primer robot para tu hijo, pero no quieres ponerle una tableta en las manos? El **Tale-Bot Pro**, fabricado por [Matatalab](/es/marca-matatalab/), responde a ese deseo. Es un pequeño robot con ruedas que se maneja directamente con teclas y cartas, sin pantalla, y que acompaña historias ilustradas colocadas sobre la mesa o sobre una alfombra.

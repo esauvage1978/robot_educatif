@@ -1,11 +1,43 @@
 ---
 layout: ../../layouts/ItPost.astro
-title: "Attività mBot: far scorrere un testo sulla matrice LED"
-description: "Far scorrere un messaggio sulla matrice LED del mBot: posizione X, loop, regola lunghezza×5+15. Schemi del programma."
-updated: "31 ottobre 2026"
+title: 'Attività mBot: far scorrere un testo sulla matrice LED'
+description: 'Far scorrere un messaggio sulla matrice LED del mBot: posizione X, loop, regola lunghezza×5+15. Schemi del programma.'
+updated: 31 ottobre 2026
+answer30: >-
+  Sul <strong>mBot</strong>, un messaggio scorre sulla <strong>matrice LED</strong> spostando la posizione
+  <strong>X</strong> in un loop con ritardo — non ruotando i pixel a mano.
+points:
+  - icon: screen
+    title: Finestra mobile
+    text: Il testo è un nastro più largo della matrice 5×8; cambi X per farlo scorrere.
+  - icon: bolt
+    title: Variabile X
+    text: Incrementa X (o decrementa) ogni ciclo con una pausa breve.
+  - icon: tools
+    title: Regola lunghezza
+    text: Spesso lunghezza×5+15 per il tempo di scorrimento completo.
+  - icon: child
+    title: Prerequisiti
+    text: 'mBlock 5, blocchi mBot e primo programma già caricato sulla scheda.'
+conclusion: >-
+  Quando il banner funziona, riusa la stessa logica per messaggi più lunghi o per alternare testo e suoni sullo stesso
+  robot. Per passo dopo passo su mBlock, collega al <a href="/it/primo-programma-mbot/">primo programma mBot</a> e alla
+  <a href="/it/mbot-il-mio-primo-robot-educativo/">scheda mBot</a>.
+faq:
+  - question: Serve mBot2 o basta il mBot classico?
+    answer: >-
+      L’attività è pensata per il <strong>mBot</strong> con matrice LED 5×8. Su <strong>mBot2</strong> i blocchi display
+      possono avere nomi diversi — adatta X e ritardo, ma l’idea resta uguale.
+  - question: 'Il testo non scorre: cosa controllare?'
+    answer: >-
+      Verifica che X cambi nel loop, che il ritardo non sia zero e che il blocco «mostra» usi la variabile posizione,
+      non un valore fisso.
+  - question: Quale versione di mBlock?
+    answer: >-
+      mBlock 5 con pacchetto <strong>mBot</strong> installato ; i nomi dei blocchi possono variare con la lingua
+      dell’interfaccia.
+heroImage: ../../assets/blog-heroes/hero-mbot-vs.webp
 ---
-
-Alcuni link di questa pagina sono di affiliazione. Se acquisti tramite questi link possiamo ricevere una commissione senza costi aggiuntivi per te.
 
 Sul **mBot**, la **matrice LED** (spesso **5 colonne × 8 righe**) può mostrare lettere e simboli. Per creare l'illusione di un **banner scorrevole**, non «ruoti i pixel» a mano: **mostri lo stesso testo** più volte al secondo, ma ogni volta cambi la sua **posizione orizzontale** (spesso chiamata **`X`** in mBlock).
 

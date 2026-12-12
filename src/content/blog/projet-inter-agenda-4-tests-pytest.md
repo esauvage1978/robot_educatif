@@ -1,22 +1,56 @@
 ---
-title: "Projet Agenda CLI (4/6) — tests avec pytest"
-description: "Fixtures tmp_path, tests du service, mocks de stockage, couverture des erreurs ; 12 exercices."
-pubDate: 2026-03-29
-updatedDate: 2026-03-29
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
+title: Projet Agenda CLI (4/6) — tests avec pytest
+description: 'Fixtures tmp_path, tests du service, mocks de stockage, couverture des erreurs ; 12 exercices.'
+pubDate: 2026-03-29T00:00:00.000Z
+updatedDate: 2026-03-29T00:00:00.000Z
+heroImage: ../../assets/blog-heroes/hero-scratch-mblock.webp
 series: Projet Python intermédiaire — Agenda CLI
 seriesOrder: 4
-tags: ["Python", "Projet", "pytest"]
+tags:
+  - Python
+  - Projet
+  - pytest
 relatedLinks:
-  - title: "Partie 3 — modèle"
-    href: "/projet-inter-agenda-3-modele-poo/"
-  - title: "Partie 5 — CLI argparse"
-    href: "/projet-inter-agenda-5-cli-argparse/"
+  - title: Partie 3 — modèle
+    href: /projet-inter-agenda-3-modele-poo/
+  - title: Partie 5 — CLI argparse
+    href: /projet-inter-agenda-5-cli-argparse/
 categories:
-  - "Python"
-  - "Programmation"
-  - "Projet"
-  - "Intermédiaire"
+  - Python
+  - Programmation
+  - Projet
+  - Intermédiaire
+answer30: >-
+  Dans le projet <strong>Agenda CLI</strong>, <strong>pytest</strong> isole <code>AgendaService</code> avec
+  <strong>tmp_path</strong> (fichier temporaire par test) ou un stockage simulé — une assertion par comportement métier.
+points:
+  - icon: tools
+    title: Fixture tmp_path
+    text: Chaque test reçoit un répertoire vide ; le JSON d’agenda ne pollue pas le disque.
+  - icon: check
+    title: Service seul
+    text: 'Tester ajout, liste vide et ID inconnu sans passer par la CLI.'
+  - icon: bolt
+    title: Mocks
+    text: Injecter un faux storage en mémoire pour des cas d’erreur JSON.
+  - icon: screen
+    title: CLI plus tard
+    text: test_cli reste optionnel tant que argparse n’est pas factorisé.
+conclusion: >-
+  Structure un dossier <strong>tests/</strong> avec <code>test_service.py</code> avant d’attaquer la partie CLI : quand
+  le modèle change, pytest signale les régressions en quelques secondes. Passe à la <a
+  href="/projet-inter-agenda-5-cli-argparse/">partie 5 argparse</a> une fois les règles métier couvertes.
+faq:
+  - question: Pourquoi tmp_path plutôt qu’un fichier fixe ?
+    answer: >-
+      <strong>tmp_path</strong> crée un dossier temporaire par test : les tests restent parallélisables et ne laissent
+      pas <code>agenda.json</code> dans le repo.
+  - question: Que tester avant la CLI ?
+    answer: >-
+      Les règles de <code>AgendaService</code> : ajout valide, suppression d’un ID absent, lecture d’un JSON invalide.
+      La ligne de commande vient après.
+  - question: Quelle commande pour lancer la suite ?
+    answer: 'À la racine du projet : <code>pytest -v</code>. Ajoute <code>-k nom</code> pour filtrer un test pendant le debug.'
 ---
 Les tests **isolent** le **`AgendaService`** en utilisant un **fichier temporaire** par test (`tmp_path` fourni par pytest) ou un **faux** `storage` en mémoire. Vise **une assertion par comportement** : ajout réussi, liste vide, suppression d’un ID inconnu, JSON invalide.
 

@@ -2,6 +2,7 @@
  * Pages pilote L01 + guides refonte : cartes produits au format catalogue en ligne (rxm / cmp-c).
  */
 import { isArticleRefonte, slugFromPagePath } from './articleRefonte.mjs';
+import { LOT_L03_RXM_PATHS } from '../data/lotL03RxmPaths.mjs';
 
 const LOT_L01_RXM_PATHS = new Set([
 	'/mbot2-vs-cyberpi-comparatif/',
@@ -20,7 +21,7 @@ export function normalizePilotPath(pathname = '') {
 /** @param {{ pathname?: string; slug?: string; frontmatter?: { articleTheme?: string } }} opts */
 export function useLotL01RxmVisual(opts = {}) {
 	const p = normalizePilotPath(opts.pathname || '');
-	if (LOT_L01_RXM_PATHS.has(p)) return true;
+	if (LOT_L01_RXM_PATHS.has(p) || LOT_L03_RXM_PATHS.has(p)) return true;
 	if (isArticleRefonte(opts)) return true;
 	const tail = opts.slug || slugFromPagePath(p);
 	return tail === 'quel-robot-acheter-enfant-5-ans-guide-achat'

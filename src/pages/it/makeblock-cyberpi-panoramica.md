@@ -1,14 +1,42 @@
 ---
 layout: ../../layouts/ItPost.astro
-title: "CyberPi Makeblock: recensione e tutorial Python per iniziare"
-description: "Recensione della CyberPi di Makeblock, una scheda programmabile con schermo e sensori: punti di forza, limiti, sicurezza della batteria e primo programma Python con mBlock."
-updated: "17 novembre 2026"
-schemaUpdated: "2026-11-17"
-faqSchema:
-  - question: "Da che età ha senso la CyberPi?"
-    answer: "Makeblock la posiziona insieme a mBot2 verso i 10 anni e oltre, con lettura autonoma al PC e un adulto per la prima installazione."
-  - question: "Serve un robot mBot per usare la CyberPi?"
-    answer: "No: la scheda funziona da sola sul tavolo; mBot2 integra la stessa CyberPi come cervello del robot."
+title: 'CyberPi Makeblock: recensione e tutorial Python per iniziare'
+description: >-
+  Recensione della CyberPi di Makeblock, una scheda programmabile con schermo e sensori: punti di forza, limiti,
+  sicurezza della batteria e primo programma Python con mBlock.
+updated: 17 novembre 2026
+schemaUpdated: '2026-11-17'
+answer30: >-
+  La <strong>CyberPi</strong> è una scheda con schermo, sensori e Wi-Fi per progetti da tavolo; <strong>mBot2</strong>
+  integra lo stesso cervello in un <strong>robot che si muove</strong> — scheda da sola per il banco, robot per piste e
+  sensori a terra.
+points:
+  - icon: bolt
+    title: Tavolo o rover
+    text: 'Interfaccia e suono: CyberPi da sola. Seguire linee e ostacoli: mBot2.'
+  - icon: wifi
+    title: mBlock
+    text: Blocchi e poi Python con un’unica installazione mBlock 5.
+  - icon: tools
+    title: mBuild
+    text: 'Moduli magnetici mBuild, non RJ25 del vecchio mBot.'
+  - icon: child
+    title: Età
+    text: Spesso dai 10 anni con lettura autonoma e adulto per la prima configurazione.
+conclusion: >-
+  Scegli la <strong>CyberPi da sola</strong> per progetti sul tavolo. Scegli <strong>mBot2</strong> se l’obiettivo è un
+  robot che rotola. <strong>mBlock</strong> basta una volta — non servono entrambi i kit lo stesso giorno.
+faq:
+  - question: Da che età ha senso la CyberPi?
+    answer: >-
+      Makeblock la posiziona insieme a mBot2 verso i 10 anni e oltre, con lettura autonoma al PC e un adulto per la
+      prima installazione.
+  - question: Serve un robot mBot per usare la CyberPi?
+    answer: 'No: la scheda funziona da sola sul tavolo; mBot2 integra la stessa CyberPi come cervello del robot.'
+  - question: CyberPi da sola o mBot2?
+    answer: >-
+      CyberPi da sola per schermo e codice al banco. mBot2 se vuoi un robot mobile con motori encoder e batteria
+      ricaricabile.
 ---
 
 Hai sentito parlare della **CyberPi** di [Makeblock](/it/marchio-makeblock/) e ti chiedi cosa si possa davvero fare con questa piccola scheda trasparente dotata di schermo? Interessa ai ragazzi curiosi delle medie, agli insegnanti di tecnologia e ai genitori che vogliono andare un po’ oltre il semplice videogioco. In questo articolo ti diciamo a chi è adatta, cosa fa bene, cosa non fa, e poi ti guidiamo passo dopo passo a scrivere il tuo primo programma in **Python**, un linguaggio di programmazione molto diffuso che si scrive con il testo, a differenza dei blocchi colorati che si assemblano con il mouse.

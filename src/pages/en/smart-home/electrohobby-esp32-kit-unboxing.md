@@ -1,15 +1,35 @@
 ---
 layout: ../../../layouts/EnPost.astro
-title: "ElectroHobby.es kit unboxing: 2 ESP32 DevKit boards, ESP32-C3 Super Mini and sensors (gifted)"
-description: "Unboxing of the kit gifted by ElectroHobby.es: 2 ESP32 DevKit WROOM-32 USB-C boards, an ESP32-C3 Super Mini, relays, sensors and jumper wires, plus the ESP32 projects planned on this site."
-updated: "20 November 2026"
+title: 'ElectroHobby.es kit unboxing: 2 ESP32 DevKit boards, ESP32-C3 Super Mini and sensors (gifted)'
+description: >-
+  Unboxing of the kit gifted by ElectroHobby.es: 2 ESP32 DevKit WROOM-32 USB-C boards, an ESP32-C3 Super Mini, relays,
+  sensors and jumper wires, plus the ESP32 projects planned on this site.
+updated: 20 November 2026
+answer30: >-
+  On 19 November 2026 we received a parcel <strong>gifted by ElectroHobby.es</strong>: two ESP32 DevKit boards, an
+  ESP32-C3, sensors, and relays. This page is an <strong>unboxing</strong> of that shipment — <strong>not a hands-on
+  review</strong> yet.
+points:
+  - icon: tools
+    title: Check the list
+    text: Match parts to the photos before you flash or solder anything.
+  - icon: wifi
+    title: ESPHome path
+    text: 'Planned for upcoming smart-home tutorials, not a child’s first robot gift.'
+  - icon: home
+    title: Need a hub
+    text: 'Without Home Assistant or similar, start with an ESP32 starter guide first.'
+  - icon: cart
+    title: No made-up prices
+    text: Check today’s shop listing if you want an equivalent kit.
+conclusion: >-
+  Treat this shipment as <strong>hardware stock</strong> for future ESP32 walkthroughs on the site. Follow-up tests will
+  come article by article; for now only the <strong>parts list</strong> is confirmed.
+structureSkip:
+  - faq
 ---
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/smart-home/">Smart home guides</a> · ElectroHobby unboxing</nav>
-
-> **Short answer** — On 19 November 2026 we received a parcel **gifted by ElectroHobby.es**, an educational-electronics shop based in Murcia, Spain. This article is an **unboxing**: it describes what was actually in the box and the projects we plan to publish on robot-educatif.info. **Nothing has been tested yet**, so you will not find measurements or a review verdict here.
-
-Amazon links below are **affiliate links** (`/go/`): they may earn a commission at no extra cost. The ElectroHobby.es link is a **direct, non-affiliate** link.
 
 <figure>
 <img src="/images/domotique/electrohobby-unboxing/15-colis-papier-bulle.webp" alt="ElectroHobby.es parcel opened, parts still in bubble wrap" width="1600" height="1200" />
