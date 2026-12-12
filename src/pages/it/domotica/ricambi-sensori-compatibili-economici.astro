@@ -1,21 +1,9 @@
 ---
-import DomotiqueToolLayout from '../../../layouts/DomotiqueToolLayout.astro';
-import SparePartsContent from '../../../components/domotique-pages/SparePartsContent.astro';
-import { SPARE_PARTS_META } from '../../../data/smartHomeSpareParts.mjs';
-
-const lang = 'it';
-const meta = SPARE_PARTS_META[lang];
-const pubDate = new Date('2026-10-24T00:00:00Z');
+import SparePartsRxmPage from '../../../components/domotique-pages/SparePartsRxmPage.astro';
 ---
 
-<DomotiqueToolLayout
-	title={meta.title}
-	description={meta.description}
-	lang={lang}
-	pubDate={pubDate}
+<SparePartsRxmPage
+	lang="it"
 	articlePath="/it/domotica/ricambi-sensori-compatibili-economici/"
-	hubLabel="Domotica"
-	repairGuide={true}
->
-	<SparePartsContent lang={lang} />
-</DomotiqueToolLayout>
+	articleSlug="ricambi-sensori-compatibili-economici"
+/>

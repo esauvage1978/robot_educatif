@@ -297,6 +297,140 @@ export const GSC_INTENT_KEYS = {
 		conclusion: { id: 'mbot2', badge: 'When SPIKE is gone' },
 		skipInjectConclusion: true,
 	},
+	'spare-parts-fr': {
+		locale: 'fr',
+		market: 'fr',
+		pick: [
+			{ id: 'raspberry-pi-5-4gb', badge: 'Cœur Home Assistant' },
+			{ id: 'raspberry-pi-5-8gb', badge: 'Marge RAM confortable' },
+		],
+		table: [
+			{ id: 'raspberry-pi-5-4gb', badge: '4 Go' },
+			{ id: 'raspberry-pi-5-8gb', badge: '8 Go' },
+		],
+		conclusion: { id: 'raspberry-pi-5-4gb', badge: 'Socle à sécuriser' },
+		skipInjectConclusion: true,
+	},
+	'spare-parts-i18n': {
+		locale: 'en',
+		market: 'us',
+		pick: [
+			{ id: 'raspberry-pi-5-4gb', badge: 'HA backbone' },
+			{ id: 'raspberry-pi-5-8gb', badge: 'Headroom for add-ons' },
+		],
+		table: [
+			{ id: 'raspberry-pi-5-4gb', badge: '4 GB' },
+			{ id: 'raspberry-pi-5-8gb', badge: '8 GB' },
+		],
+		conclusion: { id: 'raspberry-pi-5-4gb', badge: 'Protect the Pi first' },
+		skipInjectConclusion: true,
+	},
+	'matter-2027-fr': {
+		locale: 'fr',
+		market: 'fr',
+		pick: [
+			{ id: 'raspberry-pi-5-4gb', badge: 'Passerelle locale' },
+			{ id: 'gmktec-m6-ultra', badge: 'Serveur HA dédié' },
+		],
+		table: [
+			{ id: 'raspberry-pi-5-4gb', badge: 'Pi 5 + dongle' },
+			{ id: 'gmktec-m6-ultra', badge: 'x86 silencieux' },
+		],
+		conclusion: { id: 'raspberry-pi-5-4gb', badge: 'Démarrage prudent' },
+		skipInjectConclusion: true,
+	},
+	'matter-2027-i18n': {
+		locale: 'en',
+		market: 'us',
+		pick: [
+			{ id: 'raspberry-pi-5-4gb', badge: 'Local gateway' },
+			{ id: 'gmktec-m6-ultra', badge: 'Dedicated HA box' },
+		],
+		table: [
+			{ id: 'raspberry-pi-5-4gb', badge: 'Pi 5 + stick' },
+			{ id: 'gmktec-m6-ultra', badge: 'Quiet x86' },
+		],
+		conclusion: { id: 'raspberry-pi-5-4gb', badge: 'Practical start' },
+		skipInjectConclusion: true,
+	},
+	'robot-vacuum-hub-fr': {
+		locale: 'fr',
+		market: 'fr',
+		pick: [{ id: 'roborock-q7-m5', badge: 'LiDAR & HA local' }],
+		table: [{ id: 'roborock-q7-m5', badge: 'Rubrique aspirateurs' }],
+		conclusion: { id: 'roborock-q7-m5', badge: 'Bon premier robot' },
+		skipInjectTable: true,
+		skipInjectConclusion: true,
+	},
+	'robot-vacuum-hub-i18n': {
+		locale: 'en',
+		market: 'us',
+		pick: [{ id: 'roborock-q7-m5', badge: 'LiDAR & local HA' }],
+		table: [{ id: 'roborock-q7-m5', badge: 'Vacuum hub pick' }],
+		conclusion: { id: 'roborock-q7-m5', badge: 'Solid first robot' },
+		skipInjectTable: true,
+		skipInjectConclusion: true,
+	},
+	'robots-calendar-fr': {
+		locale: 'fr',
+		market: 'fr',
+		pick: [
+			{ id: 'mbot2', badge: 'Disponible maintenant' },
+			{ id: 'mbot-ranger', badge: 'Tout-terrain' },
+		],
+		table: [
+			{ id: 'mbot2', badge: 'Scratch → Python' },
+			{ id: 'mbot-ranger', badge: '3 châssis' },
+			{ id: 'cyberpi', badge: 'Carte Wi-Fi' },
+		],
+		conclusion: { id: 'mbot2', badge: 'Sans attendre 2027' },
+		skipInjectConclusion: true,
+	},
+	'robots-calendar-i18n': {
+		locale: 'en',
+		market: 'us',
+		pick: [
+			{ id: 'mbot2', badge: 'In stock today' },
+			{ id: 'mbot-ranger', badge: 'All-terrain' },
+		],
+		table: [
+			{ id: 'mbot2', badge: 'Scratch → Python' },
+			{ id: 'mbot-ranger', badge: 'Three builds' },
+			{ id: 'cyberpi', badge: 'Wi-Fi board' },
+		],
+		conclusion: { id: 'mbot2', badge: 'Buy before hype' },
+		skipInjectConclusion: true,
+	},
+	'ha-backup-i18n': {
+		locale: 'en',
+		market: 'us',
+		pick: [
+			{ id: 'raspberry-pi-5-4gb', badge: 'Low idle draw' },
+			{ id: 'gmktec-m6-ultra', badge: 'x86 + UPS headroom' },
+		],
+		table: [
+			{ id: 'raspberry-pi-5-4gb', badge: 'Pi + SSD' },
+			{ id: 'gmktec-m6-ultra', badge: 'Mini PC' },
+		],
+		conclusion: { id: 'raspberry-pi-5-4gb', badge: 'Start measurable' },
+		skipInjectConclusion: true,
+	},
+	'robotics-kit-adult-i18n': {
+		locale: 'en',
+		market: 'us',
+		pick: [
+			{ id: 'elegoo-robot-car', badge: 'Arduino start' },
+			{ id: 'freenove-esp32-car', badge: 'Connected build' },
+		],
+		table: [
+			{ id: 'elegoo-robot-car', badge: 'UNO car' },
+			{ id: 'freenove-esp32-car', badge: 'ESP32 cam' },
+			{ id: 'freenove-4wd-rpi', badge: 'Pi chassis' },
+			{ id: 'sunfounder-picar-x', badge: 'Pi camera car' },
+		],
+		conclusion: { id: 'elegoo-robot-car', badge: 'First soldering-free kit' },
+		skipInjectConclusion: true,
+	},
 };
 
 /** Badges pick/table/conclusion localisés pour clés i18n partagées (lot L02). */
@@ -455,6 +589,73 @@ export const GSC_INTENT_LOCALE_PATCH = {
 			conclusion: { id: 'mbot2', badge: 'Als SPIKE weg is' },
 		},
 	},
+	'spare-parts-i18n': {
+		de: {
+			pick: [
+				{ id: 'raspberry-pi-5-4gb', badge: 'HA-Kern' },
+				{ id: 'raspberry-pi-5-8gb', badge: 'Mehr RAM' },
+			],
+			table: [
+				{ id: 'raspberry-pi-5-4gb', badge: '4 GB' },
+				{ id: 'raspberry-pi-5-8gb', badge: '8 GB' },
+			],
+		},
+		es: {
+			pick: [
+				{ id: 'raspberry-pi-5-4gb', badge: 'Núcleo HA' },
+				{ id: 'raspberry-pi-5-8gb', badge: 'Más RAM' },
+			],
+			table: [
+				{ id: 'raspberry-pi-5-4gb', badge: '4 GB' },
+				{ id: 'raspberry-pi-5-8gb', badge: '8 GB' },
+			],
+		},
+		it: {
+			pick: [
+				{ id: 'raspberry-pi-5-4gb', badge: 'Cuore HA' },
+				{ id: 'raspberry-pi-5-8gb', badge: 'Più RAM' },
+			],
+			table: [
+				{ id: 'raspberry-pi-5-4gb', badge: '4 GB' },
+				{ id: 'raspberry-pi-5-8gb', badge: '8 GB' },
+			],
+		},
+	},
+	'matter-2027-i18n': {
+		es: {
+			pick: [
+				{ id: 'raspberry-pi-5-4gb', badge: 'Pasarela local' },
+				{ id: 'gmktec-m6-ultra', badge: 'Servidor HA' },
+			],
+			table: [
+				{ id: 'raspberry-pi-5-4gb', badge: 'Pi 5 + dongle' },
+				{ id: 'gmktec-m6-ultra', badge: 'x86 silencioso' },
+			],
+		},
+		it: {
+			pick: [
+				{ id: 'raspberry-pi-5-4gb', badge: 'Gateway locale' },
+				{ id: 'gmktec-m6-ultra', badge: 'Server HA dedicato' },
+			],
+			table: [
+				{ id: 'raspberry-pi-5-4gb', badge: 'Pi 5 + chiavetta' },
+				{ id: 'gmktec-m6-ultra', badge: 'x86 silenzioso' },
+			],
+		},
+	},
+	'robots-calendar-i18n': {
+		it: {
+			pick: [
+				{ id: 'mbot2', badge: 'Disponibile ora' },
+				{ id: 'mbot-ranger', badge: 'Fuoristrada' },
+			],
+			table: [
+				{ id: 'mbot2', badge: 'Scratch → Python' },
+				{ id: 'mbot-ranger', badge: 'Tre telai' },
+				{ id: 'cyberpi', badge: 'Scheda Wi-Fi' },
+			],
+		},
+	},
 };
 
 /** Chemins (slash final) → clé logique. */
@@ -534,4 +735,32 @@ export const GSC_INTENT_PATHS = {
 	'/en/educational-robot-age-6/': 'guide-6',
 	'/uk/educational-robot-age-6/': 'guide-6',
 	'/ca/educational-robot-age-6/': 'guide-6',
+	'/domotique/pieces-detachees-capteurs-compatibles-moins-cher/': 'spare-parts-fr',
+	'/en/smart-home/spare-parts-sensors-compatible-budget/': 'spare-parts-i18n',
+	'/uk/smart-home/spare-parts-sensors-compatible-budget/': 'spare-parts-i18n',
+	'/ca/smart-home/spare-parts-sensors-compatible-budget/': 'spare-parts-i18n',
+	'/de/smart-home/ersatzteile-sensoren-kompatible-guenstiger/': 'spare-parts-i18n',
+	'/es/domotica/repuestos-sensores-compatibles-baratos/': 'spare-parts-i18n',
+	'/it/domotica/ricambi-sensori-compatibili-economici/': 'spare-parts-i18n',
+	'/domotique/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027/': 'matter-2027-fr',
+	'/en/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/': 'matter-2027-i18n',
+	'/uk/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/': 'matter-2027-i18n',
+	'/ca/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/': 'matter-2027-i18n',
+	'/es/domotica/matter-thread-zigbee-wifi-que-protocolo-2027/': 'matter-2027-i18n',
+	'/it/domotica/matter-thread-zigbee-wifi-quale-protocollo-2027/': 'matter-2027-i18n',
+	'/domotique/rubrique/robots-aspirateurs/': 'robot-vacuum-hub-fr',
+	'/en/smart-home/robot-vacuums/': 'robot-vacuum-hub-i18n',
+	'/uk/smart-home/robot-vacuums/': 'robot-vacuum-hub-i18n',
+	'/ca/smart-home/robot-vacuums/': 'robot-vacuum-hub-i18n',
+	'/robots-educatifs-2026-2027-nouveautes-calendrier-comparatif/': 'robots-calendar-fr',
+	'/en/educational-robots-2026-2027-calendar-buying-guide/': 'robots-calendar-i18n',
+	'/uk/educational-robots-2026-2027-calendar-buying-guide/': 'robots-calendar-i18n',
+	'/ca/educational-robots-2026-2027-calendar-buying-guide/': 'robots-calendar-i18n',
+	'/it/robot-educativi-2026-2027-calendario-guida-acquisto/': 'robots-calendar-i18n',
+	'/en/smart-home/home-assistant-backup-power-ups/': 'ha-backup-i18n',
+	'/uk/smart-home/home-assistant-backup-power-ups/': 'ha-backup-i18n',
+	'/ca/smart-home/home-assistant-backup-power-ups/': 'ha-backup-i18n',
+	'/en/robotics-kit-for-adult-beginners/': 'robotics-kit-adult-i18n',
+	'/uk/robotics-kit-for-adult-beginners/': 'robotics-kit-adult-i18n',
+	'/ca/robotics-kit-for-adult-beginners/': 'robotics-kit-adult-i18n',
 };

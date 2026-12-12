@@ -1,51 +1,47 @@
 ---
 layout: ../../layouts/ItPost.astro
-title: "Robot educativi 2026–2027: calendario novità e guida all'acquisto"
-description: "Robot 2026–2027: Thymio 3, Sphero Blueprint, LEGO CS & AI, mBot2 Rover. Calendario, prezzi e guida acquisto scuola e famiglia (ott. 2026)."
-updated: "28 ottobre 2026"
+title: 'Robot educativi 2026–2027: calendario novità e guida all''acquisto'
+description: >-
+  Robot 2026–2027: Thymio 3, Sphero Blueprint, LEGO CS & AI, mBot2 Rover. Calendario, prezzi e guida acquisto scuola e
+  famiglia (ott. 2026).
+updated: 28 ottobre 2026
+answer30: >-
+  Da <strong>ottobre 2026</strong> alla <strong>rentrée 2027</strong>: Thymio 3, LEGO CS &amp; AI e Sphero Blueprint in
+  calendario; senza <strong>mBot3</strong> ufficiale, l’<strong>mBot2</strong> resta l’acquisto Scratch→Python più
+  sicuro oggi.
+points:
+  - icon: bolt
+    title: Date annunciate
+    text: 'Thymio 3 (set. 2026), LEGO CS &amp; AI (apr. 2026), Blueprint in autunno — prezzi nel calendario sotto.'
+  - icon: child
+    title: Età × linguaggio
+    text: 'Allinea VPL, Scratch, MicroPython e Arduino C++ a pazienza reale e tempo adulto.'
+  - icon: wifi
+    title: mBot2 subito
+    text: 'CyberPi, Wi-Fi e mBlock coprono la classe senza attendere voci su mBot3.'
+  - icon: cart
+    title: Prezzo del giorno
+    text: 'mBot2, Ranger e micro:bit cambiano spesso — verifica il prezzo del giorno prima dell’ordine.'
+conclusion: >-
+  Aspettare un mBot3 ipotetico costa spesso un trimestre di pratica. Per <strong>8–11 anni</strong> e budget realistico,
+  acquista <strong>mBot2</strong> (o Rover per il fuoristrada); tieni Thymio 3 o LEGO CS &amp; AI per progetti sensori o
+  modulari già finanziati.
+faq:
+  - question: mBot2 ora o Thymio 3?
+    answer: >-
+      <strong>mBot2</strong> se serve un robot che si muove subito; <strong>Thymio 3</strong> per sensori senza schermo.
+      Vedi <a href="/it/thymio-3-novita-prezzo-recensione-vs-mbot2/">Thymio 3 vs mBot2</a>.
+  - question: LEGO CS &amp; AI conviene?
+    answer: >-
+      Sì se la classe è già LEGO; altrimenti l’hub <a href="/it/miglior-robot-programmabile-per-bambini/">miglior robot
+      programmabile</a>.
+  - question: Un solo robot a casa?
+    answer: >-
+      Evita due kit sovrapposti: un <strong>mBot2</strong> + micro:bit con budget stretto, o Sphero Blueprint dopo se il
+      liceo lo richiede.
 ---
 
 *Informativa: i link Amazon in questa pagina possono generare una commissione senza costi aggiuntivi. I prezzi cambiano spesso—verificate prima dell'acquisto.*
-
-> **Risposta diretta (ottobre 2026)** — Da **ott. 2026** alla **rentrée 2027**: **Thymio 3** (237 €), **LEGO CS & AI** (339,95 $), **Sphero Blueprint** (fine 2026); senza **mBot3** ufficiale, **mBot2** copre già Scratch→Python.
-
-## ⚡ Prezzi e disponibilità immediata (edizione 2026)
-
-<div class="tableau empile"><table>
-<thead><tr><th scope="col">Prodotto</th><th scope="col">Prezzo indicativo (ott. 2026)</th><th scope="col">Amazon</th></tr></thead>
-<tbody>
-<tr>
-<td data-label="Prodotto"><span class="td-val"><strong>Makeblock mBot2</strong></span></td>
-<td data-label="Prezzo indicativo (ott. 2026)"><span class="td-val" data-amazon-price="1">170 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Vedi prezzo →</a></span></td>
-</tr><tr>
-<td data-label="Prodotto"><span class="td-val"><strong>Makeblock mBot2 Rover</strong></span></td>
-<td data-label="Prezzo indicativo (ott. 2026)"><span class="td-val" data-amazon-price="1">Vedi il prezzo del giorno</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Vedi prezzo →</a></span></td>
-</tr><tr>
-<td data-label="Prodotto"><span class="td-val"><strong>Makeblock mBot Ranger</strong></span></td>
-<td data-label="Prezzo indicativo (ott. 2026)"><span class="td-val">~159–189 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.it/dp/B07KG4JHBH?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Vedi prezzo →</a></span></td>
-</tr><tr>
-<td data-label="Prodotto"><span class="td-val"><strong>Sphero BOLT / Mini</strong></span></td>
-<td data-label="Prezzo indicativo (ott. 2026)"><span class="td-val">~49–149 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.it/dp/B08FJ7G1TG?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Vedi prezzo →</a></span></td>
-</tr><tr>
-<td data-label="Prodotto"><span class="td-val"><strong>LEGO Education STEM kit</strong></span></td>
-<td data-label="Prezzo indicativo (ott. 2026)"><span class="td-val">~200–350 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.it/dp/B07CGH8NZ7?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Vedi prezzo →</a></span></td>
-</tr><tr>
-<td data-label="Prodotto"><span class="td-val"><strong>BBC micro:bit V2 Go</strong></span></td>
-<td data-label="Prezzo indicativo (ott. 2026)"><span class="td-val">~25–35 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.it/dp/B0BB949JCP?tag=roboteducat0f-21" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Vedi prezzo →</a></span></td>
-</tr><tr>
-<td data-label="Prodotto"><span class="td-val"><strong>Raspberry Pi 5 (4 GB)</strong></span></td>
-<td data-label="Prezzo indicativo (ott. 2026)"><span class="td-val" data-amazon-price="1">143,11 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.it/dp/B0CK3L9WD3?tag=roboteducat0f-21" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Vedi prezzo →</a></span></td>
-</tr>
-</tbody>
-</table></div>
-
 
 **Novità robot educativi** da **ottobre 2026** alla **rentrée 2027**: calendario e ordine d'acquisto.
 

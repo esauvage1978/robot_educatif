@@ -1,21 +1,9 @@
 ---
-import DomotiqueToolLayout from '../../layouts/DomotiqueToolLayout.astro';
-import SparePartsContent from '../../components/domotique-pages/SparePartsContent.astro';
-import { SPARE_PARTS_META } from '../../data/smartHomeSpareParts.mjs';
-
-const lang = 'fr';
-const meta = SPARE_PARTS_META[lang];
-const pubDate = new Date('2026-10-24T00:00:00Z');
+import SparePartsRxmPage from '../../components/domotique-pages/SparePartsRxmPage.astro';
 ---
 
-<DomotiqueToolLayout
-	title={meta.title}
-	description={meta.description}
-	lang={lang}
-	pubDate={pubDate}
+<SparePartsRxmPage
+	lang="fr"
 	articlePath="/domotique/pieces-detachees-capteurs-compatibles-moins-cher/"
-	hubLabel="Domotique"
-	repairGuide={true}
->
-	<SparePartsContent lang={lang} />
-</DomotiqueToolLayout>
+	articleSlug="pieces-detachees-capteurs-compatibles-moins-cher"
+/>

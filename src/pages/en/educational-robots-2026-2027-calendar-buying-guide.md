@@ -1,51 +1,47 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "Educational robots 2026–2027: release calendar and buying guide"
-description: "Thymio 3, Sphero Blueprint, LEGO CS & AI, mBot2 Rover: Oct 2026–2027 calendar, price anchors, and buy order for school and home. Visual comparison included."
-updated: "28 October 2026"
+title: 'Educational robots 2026–2027: release calendar and buying guide'
+description: >-
+  Thymio 3, Sphero Blueprint, LEGO CS & AI, mBot2 Rover: Oct 2026–2027 calendar, price anchors, and buy order for school
+  and home. Visual comparison included.
+updated: 28 October 2026
+answer30: >-
+  From <strong>October 2026</strong> through <strong>2027 back-to-school</strong>, Thymio 3, LEGO CS &amp; AI, and
+  Sphero Blueprint land on the calendar—with no dated <strong>mBot3</strong>, <strong>mBot2</strong> is still the safest
+  Scratch→Python buy today.
+points:
+  - icon: bolt
+    title: Announced windows
+    text: 'Thymio 3 (Sept 2026), LEGO CS &amp; AI (April 2026), Blueprint in fall—anchors in the calendar table below.'
+  - icon: child
+    title: Age × language
+    text: 'Match VPL, Scratch, MicroPython, and Arduino C++ to real patience and adult setup time.'
+  - icon: wifi
+    title: mBot2 ready now
+    text: 'CyberPi, Wi-Fi, and mBlock already cover classrooms without waiting on mBot3 rumours.'
+  - icon: cart
+    title: Today’s price
+    text: 'mBot2, Ranger, and micro:bit listings move—check today’s price on the product page before you buy.'
+conclusion: >-
+  Delaying for a hypothetical mBot3 often costs a full term of practice. For <strong>ages 8–11</strong> on a realistic
+  budget, buy <strong>mBot2</strong> (or Rover for terrain); reserve Thymio 3 or LEGO CS &amp; AI for sensor-heavy or
+  modular programs you already funded.
+faq:
+  - question: mBot2 now or wait for Thymio 3?
+    answer: >-
+      <strong>mBot2</strong> if you need wheels this week; <strong>Thymio 3</strong> for screen-free sensors and VPL.
+      See <a href="/en/thymio-3-features-price-review-vs-mbot2/">Thymio 3 vs mBot2</a>.
+  - question: Is LEGO CS &amp; AI worth it?
+    answer: >-
+      If the class is already LEGO-heavy, yes. Otherwise start at <a href="/en/best-programmable-robot-for-kids/">best
+      programmable robot for kids</a>.
+  - question: One robot for home?
+    answer: >-
+      Avoid two overlapping boxes: one <strong>mBot2</strong> plus micro:bit on a tight budget, or Sphero Blueprint
+      later if high school requires it.
 ---
 
 *Affiliate disclosure: Amazon links on this page may earn us a commission at no extra cost to you. Prices change often—check the retailer before buying.*
-
-> **Direct answer (October 2026)** — From **Oct 2026** through **2027 back-to-school**, key launches are **Thymio 3** (around $264), **LEGO CS & AI** (around $340), **Sphero Blueprint** (late 2026); with no confirmed **mBot3**, **mBot2** already covers Scratch→Python.
-
-## ⚡ Compare prices and immediate availability (2026 edition)
-
-<div class="tableau empile"><table>
-<thead><tr><th scope="col">Product</th><th scope="col">Indicative price (Oct 2026)</th><th scope="col">Amazon</th></tr></thead>
-<tbody>
-<tr>
-<td data-label="Product"><span class="td-val"><strong>Makeblock mBot2</strong></span></td>
-<td data-label="Indicative price (Oct 2026)"><span class="td-val" data-amazon-price="1">around £130</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check price →</a></span></td>
-</tr><tr>
-<td data-label="Product"><span class="td-val"><strong>Makeblock mBot2 Rover</strong></span></td>
-<td data-label="Indicative price (Oct 2026)"><span class="td-val" data-amazon-price="1">See today's price</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check price →</a></span></td>
-</tr><tr>
-<td data-label="Product"><span class="td-val"><strong>Makeblock mBot Ranger</strong></span></td>
-<td data-label="Indicative price (Oct 2026)"><span class="td-val">~$159–$189</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.com/dp/B07KG4JHBH?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check price →</a></span></td>
-</tr><tr>
-<td data-label="Product"><span class="td-val"><strong>Sphero BOLT / Mini</strong></span></td>
-<td data-label="Indicative price (Oct 2026)"><span class="td-val">~$49–$149</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.com/dp/B08FJ7G1TG?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check price →</a></span></td>
-</tr><tr>
-<td data-label="Product"><span class="td-val"><strong>LEGO Education STEM kit</strong></span></td>
-<td data-label="Indicative price (Oct 2026)"><span class="td-val">~$200–$350</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.com/dp/B07CGH8NZ7?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check price →</a></span></td>
-</tr><tr>
-<td data-label="Product"><span class="td-val"><strong>BBC micro:bit V2 Go</strong></span></td>
-<td data-label="Indicative price (Oct 2026)"><span class="td-val">~$25–$35</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.com/dp/B0BB949JCP?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check price →</a></span></td>
-</tr><tr>
-<td data-label="Product"><span class="td-val"><strong>Raspberry Pi 5 (4 GB)</strong></span></td>
-<td data-label="Indicative price (Oct 2026)"><span class="td-val" data-amazon-price="1">See today's price</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.com/dp/B0CK3L9WD3?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check price →</a></span></td>
-</tr>
-</tbody>
-</table></div>
-
 
 This page tracks **educational robot launches** from **October 2026** through **2027 back-to-school**: price anchors, audience, and a sane buy order for families or labs.
 

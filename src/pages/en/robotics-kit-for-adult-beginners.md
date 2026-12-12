@@ -1,20 +1,56 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "Robotics kit for adult beginners: what to choose in 2026"
-description: "A robotics kit for an adult or teen beginner: Arduino, ESP32, or Raspberry Pi, choosing criteria, a 2026 shortlist, and realistic first projects."
-updated: "19 October 2026"
+title: 'Robotics kit for adult beginners: what to choose in 2026'
+description: >-
+  A robotics kit for an adult or teen beginner: Arduino, ESP32, or Raspberry Pi, choosing criteria, a 2026 shortlist,
+  and realistic first projects.
+updated: 19 October 2026
 faqSchema:
-  - question: "Can you learn robotics as an adult with no background?"
-    answer: "Yes. The kits in this shortlist start from zero, with no soldering and no prior electronics knowledge. The only condition is regularity: a few hours a week are enough to have an autonomous robot in a month."
-  - question: "Arduino or Raspberry Pi to start?"
-    answer: "Arduino if you want to understand electronics and get a result quickly. Raspberry Pi if you want to program in Python and use a camera. Many makers start with Arduino, then add a Raspberry Pi for vision projects."
-  - question: "Do you need to know how to solder?"
-    answer: "Not for the kits presented here, which use connectors and screw terminals. Soldering becomes useful later, for custom builds."
+  - question: Can you learn robotics as an adult with no background?
+    answer: >-
+      Yes. The kits in this shortlist start from zero, with no soldering and no prior electronics knowledge. The only
+      condition is regularity: a few hours a week are enough to have an autonomous robot in a month.
+  - question: Arduino or Raspberry Pi to start?
+    answer: >-
+      Arduino if you want to understand electronics and get a result quickly. Raspberry Pi if you want to program in
+      Python and use a camera. Many makers start with Arduino, then add a Raspberry Pi for vision projects.
+  - question: Do you need to know how to solder?
+    answer: >-
+      Not for the kits presented here, which use connectors and screw terminals. Soldering becomes useful later, for
+      custom builds.
+answer30: >-
+  For a first self-built robot, a complete <strong>Arduino car kit with tutorials</strong> beats toy bots—our default
+  pick is the <strong>ELEGOO Smart Robot Car V4.0</strong>, then ESP32 or Raspberry Pi once you know whether you prefer
+  wiring or Python.
+points:
+  - icon: bolt
+    title: Tutorials first
+    text: PDF or GitHub lessons with wiring photos matter more than motor torque on day one.
+  - icon: tools
+    title: No soldering start
+    text: Screw terminals and Dupont connectors keep the first afternoon frustration-free.
+  - icon: cart
+    title: Budget the box
+    text: 'Batteries, charger, and Pi board are often extra—check today’s listing, not the headline price.'
+  - icon: wifi
+    title: Platform path
+    text: 'Arduino for wires, ESP32 for phone control, Pi for camera and Python—pick one lane for month one.'
+conclusion: >-
+  If you will not open a soldering iron this month, buy the <strong>ELEGOO Smart Robot Car V4.0</strong> and finish
+  obstacle avoidance and line follow before upgrading. Move to <strong>Freenove ESP32</strong> when Wi-Fi control
+  motivates you, or a <strong>Pi car</strong> when Python vision is the goal—not both on the same weekend.
+faq:
+  - question: Arduino or Raspberry Pi first?
+    answer: >-
+      <strong>Arduino</strong> for electronics intuition in a weekend; <strong>Pi</strong> when Python and a camera are
+      the point. Many makers do Arduino, then add Pi for vision.
+  - question: Are mBot kits for adults?
+    answer: >-
+      mBot targets classrooms and younger teens. This guide is for kits you assemble and program yourself—see <a
+      href="/en/best-programmable-robot-for-kids/">programmable robots for kids</a> for closed bots.
+  - question: Do I need solder?
+    answer: Not for the shortlist here—connectors only. Soldering helps later for custom chassis.
 ---
-
-Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
-
-This page does not state euro prices for the kits. Prices and availability were checked on amazon.com on 19 October 2026 and can change. Open the button to see today's price.
 
 **For an adult or a teen who is starting, the best robotics kit is a complete Arduino robot car with tutorials online: you build it in an afternoon and you really learn electronics and code.** Then, depending on what you enjoy most (wiring, Python, camera vision), you move on to the ESP32 or the Raspberry Pi. Toy robots such as the mBot suit children. Here we are talking about kits you assemble and program yourself. If the home is a rental and the kit has to fit in a cupboard, start from [robotics equipment for renters](/en/robotics-equipment-for-renters/): floor space and moving day decide before the spec sheet.
 

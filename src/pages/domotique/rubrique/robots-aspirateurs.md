@@ -1,23 +1,52 @@
 ---
 layout: ../../../layouts/DomotiqueHub.astro
-title: "Robots aspirateurs : bien choisir et les intégrer à Home Assistant"
-description: "Choisir un robot aspirateur : modèles à moins de 200 €, marques compatibles Home Assistant, navigation LiDAR ou caméra, serpillières et stations."
-pubDate: 2026-10-23
-updatedDate: 2026-11-18
+title: 'Robots aspirateurs : bien choisir et les intégrer à Home Assistant'
+description: >-
+  Choisir un robot aspirateur : modèles à moins de 200 €, marques compatibles Home Assistant, navigation LiDAR ou
+  caméra, serpillières et stations.
+pubDate: 2026-10-23T00:00:00.000Z
+updatedDate: 2026-11-18T00:00:00.000Z
 category: robots-aspirateurs
+answer30: >-
+  Un robot s’achète sur <strong>navigation</strong>, <strong>lavage</strong> et <strong>intégration Home
+  Assistant</strong> — notre rubrique privilégie le <strong>LiDAR</strong> et les marques officiellement intégrées ; à
+  petit budget, le <strong>Roborock Q7 M5</strong> reste le premier choix.
+points:
+  - icon: bolt
+    title: LiDAR d’abord
+    text: Cartographie et obstacles bas mieux gérés qu’avec un simple gyroscope — voir le guide navigation du tableau.
+  - icon: wifi
+    title: Pilotage HA
+    text: Roborock en intégration officielle limite le cloud si vous avez déjà du Zigbee.
+  - icon: cart
+    title: Prix du jour
+    text: Les modèles sous 200 € tournent vite — vérifiez l’offre du jour avant de vous fier à un ancien comparatif.
+  - icon: child
+    title: Location ou petit logement
+    text: Pas de perçage ; prévoyez la place pour la base et un sol dégagé les premières cartes.
+conclusion: >-
+  Choisissez un <strong>Roborock LiDAR</strong> intégré officiellement à Home Assistant si la domotique pilote déjà vos
+  capteurs — commencez par le <strong>Q7 M5</strong> si le budget est serré. Reportez serpillière et station auto-vide
+  après deux semaines de planning fiable.
+faq:
+  - question: Robot sans Home Assistant ?
+    answer: >-
+      Possible si tout passe par l’app constructeur. Dès que vous croisez capteurs Zigbee, une <strong>intégration HA
+      officielle</strong> évite un cloud de plus.
+  - question: LiDAR ou caméra dans un salon encombré ?
+    answer: >-
+      Le <strong>LiDAR</strong> gère mieux obstacles bas et tapis ; la caméra peut suffire à budget très serré —
+      comparatif navigation dans le tableau.
+  - question: Le lavage vaut-il le surcoût ?
+    answer: >-
+      Lavage léger pour entretien ; serpillières rotatives avec relevage pour sols mixtes. Lisez le guide stations avant
+      d’acheter une base difficile à vider.
+structureSkip:
+  - faq
+heroImage: /images/products/roborock-q7-m5.webp
 ---
 
 Un **robot aspirateur** s'achète sur trois critères : la **navigation**, le **système de lavage** et l'**intégration Home Assistant** (locale ou cloud). Nos guides passent ces trois points en revue, fiches constructeur et intégrations officielles à l'appui.
-
-<nav class="page-toc" aria-label="Sommaire">
-<p><strong>Sommaire</strong></p>
-<ol>
-<li><a href="#l-essentiel-en-un-tableau">Tableau des guides</a></li>
-<li><a href="#notre-meilleur-choix">Notre meilleur choix</a></li>
-<li><a href="#robots-aspirateurs-maillage">Guides connexes</a></li>
-<li><a href="#faq-robots-aspirateurs">FAQ</a></li>
-</ol>
-</nav>
 
 ## L'essentiel en un tableau
 

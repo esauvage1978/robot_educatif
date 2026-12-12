@@ -135,7 +135,7 @@ export const LOT_L04_PATHS = {
 	'/robots-educatifs-2026-2027-nouveautes-calendrier-comparatif/': {
 		file: 'src/content/blog/robots-educatifs-2026-2027-nouveautes-calendrier-comparatif.mdx',
 		legacyStrip: 'calendar',
-		heroImage: '/images/blog-thumbnails/robots-educatifs-2026-2027-nouveautes-calendrier-comparatif.webp',
+		heroImage: '../../assets/blog-heroes/hero-mbot-vs.webp',
 		answer30:
 			'Entre <strong>octobre 2026</strong> et la <strong>rentrée 2027</strong>, Thymio 3, LEGO CS &amp; AI et Sphero Blueprint arrivent — sans <strong>mBot3</strong> annoncé, le <strong>mBot2</strong> reste le choix le plus sûr pour Scratch→Python dès maintenant.',
 		points: [
@@ -171,7 +171,6 @@ export const LOT_L04_PATHS = {
 	'/en/educational-robots-2026-2027-calendar-buying-guide/': {
 		file: 'src/pages/en/educational-robots-2026-2027-calendar-buying-guide.md',
 		legacyStrip: 'calendar',
-		heroImage: '/images/blog-thumbnails/robots-educatifs-2026-2027-nouveautes-calendrier-comparatif.webp',
 		answer30:
 			'From <strong>October 2026</strong> through <strong>2027 back-to-school</strong>, Thymio 3, LEGO CS &amp; AI, and Sphero Blueprint land on the calendar—with no dated <strong>mBot3</strong>, <strong>mBot2</strong> is still the safest Scratch→Python buy today.',
 		points: [
@@ -202,7 +201,6 @@ export const LOT_L04_PATHS = {
 	'/it/robot-educativi-2026-2027-calendario-guida-acquisto/': {
 		file: 'src/pages/it/robot-educativi-2026-2027-calendario-guida-acquisto.md',
 		legacyStrip: 'calendar',
-		heroImage: '/images/blog-thumbnails/robots-educatifs-2026-2027-nouveautes-calendrier-comparatif.webp',
 		answer30:
 			'Da <strong>ottobre 2026</strong> alla <strong>rentrée 2027</strong>: Thymio 3, LEGO CS &amp; AI e Sphero Blueprint in calendario; senza <strong>mBot3</strong> ufficiale, l’<strong>mBot2</strong> resta l’acquisto Scratch→Python più sicuro oggi.',
 		points: [

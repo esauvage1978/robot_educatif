@@ -1,8 +1,46 @@
 ---
 layout: ../../../layouts/EnPost.astro
-title: "Backup power for Home Assistant: UPS vs power station, sizing and clean shutdown"
-description: "Keep your Pi, Green, router and Zigbee mesh alive through outages: measure loads, estimate runtime, NUT integration and automations."
-updated: "24 October 2026"
+title: 'Backup power for Home Assistant: UPS vs power station, sizing and clean shutdown'
+description: >-
+  Keep your Pi, Green, router and Zigbee mesh alive through outages: measure loads, estimate runtime, NUT integration
+  and automations.
+updated: 24 October 2026
+answer30: >-
+  Size backup for <strong>Home Assistant + router + switch</strong> in real watts, pick a <strong>UPS with NUT</strong>
+  for clean shutdown, and keep mains-powered Zigbee routers on the backed-up strip—a <strong>Raspberry Pi 5</strong>
+  host is easier to budget than guessing from PSU labels.
+points:
+  - icon: bolt
+    title: 'Measure, don’t guess'
+    text: Plug meter or energy entity in HA—router draw often beats the Pi.
+  - icon: wifi
+    title: Zigbee mesh
+    text: Battery sensors keep working; mains routers on plugs need power or distant nodes drop.
+  - icon: cart
+    title: Check runtime math
+    text: UPS class and Wh ratings vary—confirm price and VA/Wh on the listing before buying.
+  - icon: child
+    title: Automate shutdown
+    text: NUT + numeric_state below ~25% on battery avoids SD corruption on the HA host.
+conclusion: >-
+  List every device that must stay online during a short outage, measure total watts, then buy headroom—not the biggest
+  UPS on sale. A measured <strong>Raspberry Pi 5</strong> (or Green) plus router on a <strong>NUT-compatible
+  UPS</strong> beats a power station you cannot automate. Re-test unplugging the UPS from the wall after you add Zigbee
+  routers.
+faq:
+  - question: UPS or portable power station?
+    answer: >-
+      <strong>UPS</strong> for minutes to hours plus USB/NUT shutdown. Stations help longer runtime but rarely integrate
+      cleanly—confirm <strong>UPS/EPS transfer time</strong>, not pass-through charging alone.
+  - question: Is the Pi 5 PSU rating my load?
+    answer: >-
+      No—27 W is the supply limit; typical HA draw is far lower. Measure at the plug or use an smart plug with energy
+      reporting.
+  - question: What if NUT is not available?
+    answer: >-
+      Use a witness device on <strong>non-backed-up</strong> mains (e.g. ESPHome on wall power) to detect grid loss and
+      notify—see the ESP32 temperature sensor guide linked in the article.
+heroImage: /images/products/raspberry-pi-5-4gb.webp
 ---
 
 *Also available in [French](/domotique/secours-electrique-home-assistant-onduleur-station/).*

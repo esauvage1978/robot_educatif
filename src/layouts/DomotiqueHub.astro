@@ -1,12 +1,16 @@
 ---
 import DomotiquePost from './DomotiquePost.astro';
 import DomotiqueHubProductRail from '../components/DomotiqueHubProductRail.astro';
+import { useLotL01RxmVisual } from '../lib/lotL01RxmVisual.mjs';
 
 const fm = Astro.props.frontmatter ?? Astro.props;
 const { title, description, category, lang = 'fr', faqSchema = [] } = fm;
 const pubDate = new Date(fm.pubDate ?? '2026-10-23');
 const updatedDate = fm.updatedDate ? new Date(fm.updatedDate) : new Date('2026-11-18T12:00:00+01:00');
 const showAffiliate = category === 'guides-achat' || category === 'robots-aspirateurs';
+const _hubPath = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
+const _hubNorm = _hubPath.endsWith('/') ? _hubPath : `${_hubPath}/`;
+const rxmVisual = useLotL01RxmVisual({ pathname: _hubNorm });
 ---
 <DomotiquePost
 	title={title}
@@ -18,6 +22,6 @@ const showAffiliate = category === 'guides-achat' || category === 'robots-aspira
 	hubContentIllustration={false}
 	faqSchema={faqSchema}
 >
-	{showAffiliate && <DomotiqueHubProductRail category={category} lang={lang} />}
+	{showAffiliate && !rxmVisual && <DomotiqueHubProductRail category={category} lang={lang} />}
 	<slot />
 </DomotiquePost>

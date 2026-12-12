@@ -1,0 +1,91 @@
+---
+import DomotiquePost from '../../layouts/DomotiquePost.astro';
+import EnPost from '../../layouts/EnPost.astro';
+import DePost from '../../layouts/DePost.astro';
+import EsPost from '../../layouts/EsPost.astro';
+import ItPost from '../../layouts/ItPost.astro';
+import SparePartsContent from './SparePartsContent.astro';
+import { SPARE_PARTS_META } from '../../data/smartHomeSpareParts.mjs';
+import { LOT_L04_SPARE_PARTS_RXM } from '../../data/lotL04SparePartsRxm.mjs';
+
+interface Props {
+	lang: 'fr' | 'en' | 'de' | 'it' | 'es';
+	articlePath: string;
+	articleSlug: string;
+}
+
+const { lang, articlePath, articleSlug } = Astro.props;
+const meta = SPARE_PARTS_META[lang];
+const rxm = LOT_L04_SPARE_PARTS_RXM[articlePath];
+if (!rxm) throw new Error(`RXM spare-parts config missing for ${articlePath}`);
+
+const pubDate = new Date('2026-10-24T00:00:00Z');
+const updatedDate = new Date('2026-11-18T12:00:00+01:00');
+const structureFields = {
+	answer30: rxm.answer30,
+	points: rxm.points,
+	conclusion: rxm.conclusion,
+	faq: rxm.faq,
+	heroImage: rxm.heroImage,
+};
+---
+
+{lang === 'fr' ? (
+	<DomotiquePost
+		title={meta.title}
+		description={meta.description}
+		pubDate={pubDate}
+		updatedDate={updatedDate}
+		category="guides-achat"
+		articleSlug={articleSlug}
+		articleTheme="refonte"
+		hubContentIllustration={true}
+		{...structureFields}
+	>
+		<SparePartsContent lang={lang} rxmMode />
+	</DomotiquePost>
+) : lang === 'de' ? (
+	<DePost
+		frontmatter={{
+			title: meta.title,
+			description: meta.description,
+			updated: '24. Oktober 2026',
+			...structureFields,
+		}}
+	>
+		<SparePartsContent lang={lang} rxmMode />
+	</DePost>
+) : lang === 'es' ? (
+	<EsPost
+		frontmatter={{
+			title: meta.title,
+			description: meta.description,
+			updated: '24 de octubre de 2026',
+			...structureFields,
+		}}
+	>
+		<SparePartsContent lang={lang} rxmMode />
+	</EsPost>
+) : lang === 'it' ? (
+	<ItPost
+		frontmatter={{
+			title: meta.title,
+			description: meta.description,
+			updated: '24 ottobre 2026',
+			...structureFields,
+		}}
+	>
+		<SparePartsContent lang={lang} rxmMode />
+	</ItPost>
+) : (
+	<EnPost
+		frontmatter={{
+			title: meta.title,
+			description: meta.description,
+			updated: '24 October 2026',
+			...structureFields,
+		}}
+	>
+		<SparePartsContent lang={lang} rxmMode />
+	</EnPost>
+)}

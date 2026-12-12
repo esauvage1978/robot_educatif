@@ -1,45 +1,47 @@
 ---
 layout: ../../../layouts/EnPost.astro
-title: "Matter, Thread, Zigbee or Wi-Fi in 2027: differences and which to choose"
-description: "Matter, Thread, Zigbee and Wi-Fi for 2027: architecture diagram, use cases, border router and coordinator. Which protocol fits Home Assistant, your home…"
-updated: "28 October 2026"
+title: 'Matter, Thread, Zigbee or Wi-Fi in 2027: differences and which to choose'
+description: >-
+  Matter, Thread, Zigbee and Wi-Fi for 2027: architecture diagram, use cases, border router and coordinator. Which
+  protocol fits Home Assistant, your home…
+updated: 28 October 2026
+answer30: >-
+  In 2027, keep <strong>Wi-Fi</strong> for bandwidth (cameras, plugs), <strong>Zigbee</strong> for battery sensors, and
+  add <strong>Matter over Thread</strong> when Apple and Google must share gear—often driven by a local
+  <strong>Raspberry Pi 5</strong> or dedicated HA host.
+points:
+  - icon: wifi
+    title: Separate jobs
+    text: Matter is an app layer; Thread and Zigbee are mesh radios; Wi-Fi still wins on throughput.
+  - icon: bolt
+    title: HA beginner path
+    text: Zigbee sensors plus local Wi-Fi plugs; add Matter when you replace bulbs or speakers.
+  - icon: cart
+    title: Check listings
+    text: 'Sticks, border routers, and Pi boards move in price—confirm today’s offer before checkout.'
+  - icon: child
+    title: Renter vs owner
+    text: 'No drilling: Wi-Fi or Matter plugs; Zigbee mesh once you accept a USB coordinator.'
+conclusion: >-
+  There is no single winner protocol—start from what you already own. A <strong>Raspberry Pi 5</strong> with a Zigbee
+  USB stick and a few local plugs covers most homes in 2027; add a Thread border router only when you buy certified
+  Matter hardware. Name one use case (sensor, camera, bulb) before stacking three ecosystems.
+faq:
+  - question: Does Matter replace Zigbee?
+    answer: >-
+      Not for existing mesh: Matter often rides Thread, but Zigbee sensors stay valid with a coordinator. See <a
+      href="/en/smart-home/best-zigbee-dongle-home-assistant/">best Zigbee dongle</a>.
+  - question: Do I need a Thread border router?
+    answer: >-
+      Yes for <strong>Matter over Thread</strong> without another mesh—a speaker, display, or dedicated hub can fill the
+      role. Wi-Fi alone does not replace that layer.
+  - question: Which hub first?
+    answer: >-
+      <strong>Home Assistant</strong> on Pi 5 or Green plus a Zigbee stick; delay cloud Wi-Fi gadgets until local
+      automations are stable. <a href="/domotique/debuter-en-domotique-guide-complet/">Getting started guide (FR)</a>
+      applies to the stack.
+heroImage: /images/domotique/homey/homey-app-reseau-thread.webp
 ---
-
-<section class="re-dom-gear-2027">
-<h2>⚡ Recommended gear & in-stock deals (2026–2027 edition)</h2>
-<p class="re-dom-gear-lead">Matter 1.6, Home Assistant and Zigbee picks — partner Amazon links (2026–2027 edition).</p>
-<div class="tableau empile">
-<table>
-<thead><tr>
-<th>Product</th><th>Role</th><th>Indicative price</th><th></th>
-</tr></thead><tbody>
-<tr>
-<td data-label="Product"><span class="td-val">Home Assistant Green</span></td>
-<td data-label="Role">Local HA hub</td>
-<td data-label="Indicative price"><span class="td-val" data-amazon-price="1">See today's price</span></td>
-<td data-label=""><a href="https://www.amazon.com/dp/B0CXVKSG19?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check deal →</a></td>
-</tr>
-<tr>
-<td data-label="Product"><span class="td-val">SONOFF ZBDongle-E</span></td>
-<td data-label="Role">ZHA / Zigbee2MQTT</td>
-<td data-label="Indicative price"><span class="td-val" data-amazon-price="1">See today's price</span></td>
-<td data-label=""><a href="https://www.amazon.com/dp/B0B6P22YJC?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check deal →</a></td>
-</tr>
-<tr>
-<td data-label="Product"><span class="td-val">Aqara FP2 / mmWave</span></td>
-<td data-label="Role">mmWave presence</td>
-<td data-label="Indicative price"><span class="td-val">Presence sensor ≈ 45–90 $</span></td>
-<td data-label=""><a href="https://www.amazon.com/dp/B0BSXCLR8R?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check deal →</a></td>
-</tr>
-<tr>
-<td data-label="Product"><span class="td-val">Tapo P110M Matter</span></td>
-<td data-label="Role">Matter plug + metering</td>
-<td data-label="Indicative price"><span class="td-val">Matter plug ≈ 18–35 $</span></td>
-<td data-label=""><a href="https://www.amazon.com/dp/B0CDCLMC6W?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check deal →</a></td>
-</tr>
-</tbody></table></div>
-<p class="re-dom-gear-note">Verify price and stock · affiliate links.</p>
-</section>
 
 *Also available in [French](/domotique/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027/).*
 

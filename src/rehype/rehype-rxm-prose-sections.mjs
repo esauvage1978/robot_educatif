@@ -3,22 +3,15 @@
  */
 import { visit } from 'unist-util-visit';
 import { pickRxmProseIcon } from '../lib/rxmProseIcons.mjs';
-import { LOT_L02_RXM_PATHS } from '../data/lotL02RxmPaths.mjs';
+import { REFONTE_LOT_RXM_SLUGS } from '../data/refonteLotRxmPaths.mjs';
 
 const RXM_PROSE_PATH_RE =
 	/(quel-robot-acheter-enfant-5-ans-guide-achat|mbot2-vs-cyberpi|c-arduino-boucles-timing|smart-home-2027-home-assistant-homey-jeedom-alexa)/i;
 
-const LOT_L02_SOURCE_SLUGS = new Set(
-	[...LOT_L02_RXM_PATHS].map((urlPath) => {
-		const tail = urlPath.replace(/^\/|\/$/g, '').split('/').pop() || '';
-		return tail;
-	}).filter(Boolean),
-);
-
 function shouldTransform(file) {
 	const p = file?.path || file?.history?.[0] || '';
 	if (RXM_PROSE_PATH_RE.test(p)) return true;
-	for (const slug of LOT_L02_SOURCE_SLUGS) {
+	for (const slug of REFONTE_LOT_RXM_SLUGS) {
 		if (p.includes(slug)) return true;
 	}
 	return false;

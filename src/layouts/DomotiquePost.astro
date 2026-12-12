@@ -24,6 +24,9 @@ import { withImageVersion } from '../lib/imageVersion';
 import { getIllustration } from '../lib/illustration';
 import { resolveArticleOgImage } from '../lib/articleOgImage.mjs';
 import { isArticleRefonte } from '../lib/articleRefonte.mjs';
+import { useLotL01RxmVisual } from '../lib/lotL01RxmVisual.mjs';
+import RxmStyles from '../components/rxm/RxmStyles.astro';
+import RxmSprite from '../components/rxm/RxmSprite.astro';
 
 type Props = CollectionEntry<'domotique'>['data'] & {
 	articleSlug: string;
@@ -106,6 +109,13 @@ const gscIntent = gscIntentRaw
 		}
 	: null;
 const noelHref = NOEL_PATHS.fr;
+const _pathNorm = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
+const _pathSlash = _pathNorm.endsWith('/') ? _pathNorm : `${_pathNorm}/`;
+const rxmVisual = useLotL01RxmVisual({
+	pathname: _pathSlash,
+	slug: articleSlug,
+	frontmatter: { articleTheme },
+});
 ---
 
 <html lang={pageLang}>
@@ -134,6 +144,7 @@ const noelHref = NOEL_PATHS.fr;
 			]}
 		/>
 		<StructuredDataFaq items={faqSchemaMerged} />
+		{rxmVisual && <RxmStyles />}
 		<style>
 			main {
 				width: 100%;
@@ -224,7 +235,7 @@ const noelHref = NOEL_PATHS.fr;
 			}
 		</style>
 	</head>
-	<body class:list={['guide-tpl-body', articleRefonte && 'article-refonte--on']}>
+	<body class:list={['guide-tpl-body', articleRefonte && 'article-refonte--on', rxmVisual && 'catalog-pilot']}>
 		<Header />
 		<DomotiqueSubNav currentCategory={subnavCategory} />
 		
@@ -234,7 +245,8 @@ const noelHref = NOEL_PATHS.fr;
 			description={description}
 			relatedLinks={guideRelated}
 			extraProseClass="article-content"
-			variant={articleRefonte ? 'domotique-refonte' : 'domotique'}
+			variant={rxmVisual ? 'rxm' : articleRefonte ? 'domotique-refonte' : 'domotique'}
+			rxmVisual={rxmVisual}
 			proseClass={articleRefonte ? 'guide-tpl--refonte' : undefined}
 			structure={articleStructure}
 			engageUrl={withBase(selfPath)}
@@ -274,17 +286,19 @@ const noelHref = NOEL_PATHS.fr;
 			)}
 			{gscIntent && !gscIntent.skipInjectPick && (
 				<Fragment slot="afterPoints">
-					<GscIntentCta config={gscIntent} phase="pick" />
+					<GscIntentCta config={gscIntent} phase="pick" rxmVisual={rxmVisual} />
 				</Fragment>
 			)}
-			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
+			{gscIntent && !gscIntent.skipInjectTable && (
+				<GscIntentCta config={gscIntent} phase="table" rxmVisual={rxmVisual} />
+			)}
 			<PartenaireNoelEncarts />
 			<slot />
 			{gscIntent && !gscIntent.skipInjectConclusion && (
-				<GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />
+				<GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} rxmVisual={rxmVisual} />
 			)}
 		</ArticleTemplateShell>
-		
+		{rxmVisual && <RxmSprite />}
 		<Footer />
 	</body>
 </html>
