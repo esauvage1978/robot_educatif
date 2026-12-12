@@ -498,7 +498,9 @@ const techArticleJson = {
 		<ol class="shpp-steps-compact">
 			{content.tutorialSteps.map((s, idx) => {
 				const objective = s.intro ?? s.objective ?? '';
-				const verify = s.verify ?? s.expectedResult;
+				const goal = (s.outcome ?? s.expectedResult ?? '').trim();
+				const verify = (s.verify ?? s.expectedResult ?? '').trim();
+				const sameGoalVerify = goal && verify && goal === verify;
 				const actions = Array.isArray(s.actions) ? s.actions : s.actions ? [s.actions] : [];
 				return (
 					<li class="shpp-step-compact">
@@ -506,13 +508,22 @@ const techArticleJson = {
 							Étape {idx + 1} — {s.title}
 						</span>
 						{objective && <p>{objective}</p>}
-						{(s.outcome ?? s.expectedResult) && (
+						{verify && (
 							<p class="shpp-step-compact__meta">
-								<strong>Objectif :</strong> {s.outcome ?? s.expectedResult}
-								{verify && (
+								{sameGoalVerify ? (
 									<>
-										{' '}
-										· <strong>Vérification :</strong> {verify}
+										<strong>Vérification :</strong> {verify}
+									</>
+								) : (
+									<>
+										{goal && (
+											<>
+												<strong>Objectif :</strong> {goal}
+												{' '}
+												·{' '}
+											</>
+										)}
+										<strong>Vérification :</strong> {verify}
 									</>
 								)}
 							</p>
@@ -581,7 +592,7 @@ const techArticleJson = {
 	)}
 </ShppRxmSection>
 
-<ShppRxmSection id="section-logiciel" title="Configuration smartphone &amp; logiciel" rxmVisual={rxmVisual} sectionIndex={10}>
+<ShppRxmSection id="section-logiciel" title="Configuration smartphone & logiciel" rxmVisual={rxmVisual} sectionIndex={10}>
 	{content.softwarePaths ? (
 		<div class="shpp-sw-paths">
 			{content.softwarePaths.map((path) => (

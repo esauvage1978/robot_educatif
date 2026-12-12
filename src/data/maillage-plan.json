@@ -7158,16 +7158,16 @@
     ],
     "/es/domotica/proyectos/": [
       {
-        "href": "/es/python-conecta-4-1-cuadricula/",
-        "title": "Conecta 4 en Python (1/6) — cuadrícula 6×7 y modelo de datos"
+        "href": "/es/domotica/esp32-esphome-sensor-temperatura/",
+        "title": "ESP32 y ESPHome: primer sensor de temperatura en Home Assistant"
       },
       {
-        "href": "/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/",
-        "title": "Matriz Compatibilidad Home Assistant Homey Zigbee Matter"
+        "href": "/es/domotica/que-placa-esp32-domotica/",
+        "title": "Qué placa ESP32 elegir para domótica"
       },
       {
-        "href": "/es/domotica/robot-aspirador-menos-200-euros/",
-        "title": "Robot aspirador por menos de 200 €: selección 2026"
+        "href": "/es/domotica/actualizaciones-ota-esphome/",
+        "title": "Actualizaciones OTA ESPHome sin cable"
       }
     ],
     "/es/domotica/proyectos-esp32-domotica/": [
@@ -9168,16 +9168,16 @@
     ],
     "/it/domotica/progetti/": [
       {
-        "href": "/it/domotica/aggiornamenti-ota-esphome/",
-        "title": "Aggiornamenti OTA ESPHome senza cavo"
-      },
-      {
-        "href": "/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/",
-        "title": "Prova del Heatzy Pilote Pro: installazione su filo pilota e controllo con Homey Pro"
-      },
-      {
         "href": "/it/domotica/esp32-esphome-sensore-temperatura/",
         "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant"
+      },
+      {
+        "href": "/it/domotica/quale-scheda-esp32-domotica/",
+        "title": "Quale scheda ESP32 scegliere per la domotica"
+      },
+      {
+        "href": "/it/domotica/aggiornamenti-ota-esphome/",
+        "title": "Aggiornamenti OTA ESPHome senza cavo"
       }
     ],
     "/it/domotica/progetti-esp32-domotica/": [
@@ -11128,16 +11128,16 @@
     ],
     "/nl/smart-home/esp32-projects/": [
       {
-        "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
-        "title": "Elegoo Kerst Sale 2026"
+        "href": "/nl/eerste-stappen-esp32-esphome-homey-pro/",
+        "title": "Eerste stappen met ESP32 en ESPHome op de Homey Pro"
       },
       {
-        "href": "/nl/mblock-software-welke-kiezen/",
-        "title": "mBlock 5, app of Python: welke software voor de mBot?"
+        "href": "/nl/unboxing-kit-electrohobby-esp32/",
+        "title": "ElectroHobby ESP32-kit uitgepakt"
       },
       {
-        "href": "/nl/smart-home/topics/",
-        "title": "Topics"
+        "href": "/nl/monkmakes-plant-monitor-bodemvochtsensor/",
+        "title": "Bodemvocht met ESP32, ESPHome en Homey"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",

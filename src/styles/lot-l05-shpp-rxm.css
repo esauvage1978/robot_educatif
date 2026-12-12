@@ -11,12 +11,19 @@
 	margin: 0 auto;
 }
 
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose.gt-prose--rxm-host .shpp-rxm-body .shpp-steps-compact,
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose.gt-prose--rxm-host .shpp-rxm-body .shpp-step-compact {
+	max-width: none !important;
+}
+
 .catalog-pilot .shpp-rxm-body .shpp-steps-compact {
 	list-style: none;
 	margin: 0;
 	padding: 0;
 	display: grid;
 	gap: 1rem;
+	width: 100%;
+	max-width: none;
 }
 
 .catalog-pilot .shpp-rxm-body .shpp-step-compact {
@@ -24,6 +31,14 @@
 	border-radius: 12px;
 	padding: 0.85rem 1rem;
 	background: #fff;
+	width: 100%;
+	max-width: none;
+	box-sizing: border-box;
+}
+
+.catalog-pilot .shpp-rxm-wrap .shpp-rxm-body .shpp-steps-compact,
+.catalog-pilot .gt-prose--rxm-host .shpp-rxm-body .shpp-steps-compact {
+	grid-column: 1 / -1;
 }
 
 .catalog-pilot .shpp-rxm-body .shpp-step-compact__head {

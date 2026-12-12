@@ -144,8 +144,8 @@ export const LOT_L05_INDEX_RELATED = {
 	],
 	'/es/domotica/proyectos/': [
 		{ title: 'Sensor de temperatura ESPHome', href: '/es/domotica/esp32-esphome-sensor-temperatura/' },
-		{ title: 'Proyectos ESP32 (hub)', href: '/es/domotica/proyectos-esp32/' },
-		{ title: 'Green vs Raspberry Pi 5', href: '/es/domotica/home-assistant-green-vs-raspberry-pi-5/' },
+		{ title: 'Qué placa ESP32 elegir', href: '/es/domotica/que-placa-esp32-domotica/' },
+		{ title: 'Actualizaciones OTA ESPHome', href: '/es/domotica/actualizaciones-ota-esphome/' },
 	],
 	'/it/domotica/progetti/': [
 		{ title: 'Sensore temperatura ESPHome', href: '/it/domotica/esp32-esphome-sensore-temperatura/' },
@@ -153,9 +153,9 @@ export const LOT_L05_INDEX_RELATED = {
 		{ title: 'Protocolli smart home', href: '/it/domotica/protocolli-smart-home-zigbee-wifi-thread-matter/' },
 	],
 	'/nl/smart-home/esp32-projects/': [
-		{ title: 'ESP32-board kiezen', href: '/nl/smart-home/welke-esp32-platine-smart-home/' },
-		{ title: 'ESPHome-temperatuursensor', href: '/nl/smart-home/esp32-esphome-temperatuursensor/' },
-		{ title: 'Home Assistant Green vs Pi 5', href: '/nl/smart-home/home-assistant-green-vs-raspberry-pi-5/' },
+		{ title: 'Eerste stappen ESP32 + ESPHome', href: '/nl/eerste-stappen-esp32-esphome-homey-pro/' },
+		{ title: 'ElectroHobby ESP32-kit', href: '/nl/unboxing-kit-electrohobby-esp32/' },
+		{ title: 'Bodemvocht via ESP32', href: '/nl/monkmakes-plant-monitor-bodemvochtsensor/' },
 	],
 };
 
@@ -199,5 +199,9 @@ export const LOT_L05_INDEX_EXTRA_LINKS = {
 	'/it/domotica/progetti/': [
 		{ href: '/it/python-packaging-pyproject/', label: 'Python packaging pyproject' },
 		{ href: '/it/domotica/aggiornamenti-ota-esphome/', label: 'Aggiornamenti OTA ESPHome' },
+		{
+			href: '/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/',
+			label: 'Test Heatzy Pilote Pro (filo pilota)',
+		},
 	],
 };
