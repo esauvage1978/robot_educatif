@@ -1,11 +1,12 @@
 /**
- * Pages pilote L01 + guides refonte : cartes produits au format catalogue en ligne (rxm / cmp-c).
+ * Pages pilote L01–L03 + guides refonte : cartes produits au format catalogue en ligne (rxm / cmp-c).
  */
 import { isArticleRefonte, slugFromPagePath } from './articleRefonte.mjs';
 import {
 	isLotL01ComparatifReprisePath,
 	normalizeLotL01Path,
 } from '../data/lotL01ComparatifReprisePaths.mjs';
+import { LOT_L02_RXM_PATHS } from '../data/lotL02RxmPaths.mjs';
 
 export function normalizePilotPath(pathname = '') {
 	return normalizeLotL01Path(pathname);
@@ -15,6 +16,7 @@ export function normalizePilotPath(pathname = '') {
 export function useLotL01RxmVisual(opts = {}) {
 	const p = normalizePilotPath(opts.pathname || '');
 	if (isLotL01ComparatifReprisePath(p)) return true;
+	if (LOT_L02_RXM_PATHS.has(p)) return true;
 	if (isArticleRefonte(opts)) return true;
 	const tail = opts.slug || slugFromPagePath(p);
 	return tail === 'quel-robot-acheter-enfant-5-ans-guide-achat'

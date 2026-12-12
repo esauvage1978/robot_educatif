@@ -1,8 +1,41 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "Robotics gift ideas by age: Christmas, birthday, term start"
-description: "What changes between Christmas, a birthday and the start of term. Amazon.com prices read on 6 November 2026, in US dollars, are not a UK or US shop price."
-updated: "12 November 2026"
+title: 'Robotics gift ideas by age: Christmas, birthday, term start'
+description: >-
+  What changes between Christmas, a birthday and the start of term. Amazon.com prices read on 6 November 2026, in US
+  dollars, are not a UK or US shop price.
+updated: 12 November 2026
+answer30: >-
+  Match the gift to <strong>real age</strong> and <strong>adult time on day one</strong>: screen-free for 5–7, an
+  <strong>mBot</strong> from 8 with a PC—not a big kit that never gets opened.
+points:
+  - icon: child
+    title: 'Age, not box label'
+    text: 'Reading, patience, and floor space beat “ages 8–12” marketing.'
+  - icon: home
+    title: Space + ritual
+    text: A track or table plus one hour together on the big day prevents tears.
+  - icon: screen
+    title: Screen policy
+    text: 'Christmas evening: screen-free wins; back-to-school: Scratch is fine if the app is pre-installed.'
+  - icon: cart
+    title: Dated prices
+    text: Card badges use known Amazon listings—confirm seller and pack before checkout.
+conclusion: >-
+  Write on the card: <strong>compatible PC or tablet</strong>, batteries or USB, and who helps with setup. Ten sessions
+  beat a “teen kit” opened once. See <a href="/en/best-programmable-robot-for-kids/">best programmable robot for
+  kids</a> for the full map.
+faq:
+  - question: Christmas vs birthday?
+    answer: >-
+      On Christmas night, skip long screw-driver builds. Birthdays suit <strong>ready-to-run</strong> robots (Botley,
+      Codey Rocky).
+  - question: mBot at 7?
+    answer: >-
+      Better from 8 with an adult for mBlock—otherwise our <a href="/en/best-robot-for-a-5-year-old/">age-5</a> or <a
+      href="/en/educational-robot-age-6/">age-6</a> guides.
+  - question: Tight budget?
+    answer: <a href="/en/cheap-educational-robot-tradeoffs/">Cheap robot trade-offs</a> and Code & Go in the age guides.
 ---
 
 Christmas night, the first week of term and a birthday do not ask for the same present. A box that takes too long to open on the 24th ends in frustration. At the start of term the robot is used only if it is already set up and within reach. For a birthday the age is precise: a taste (a vehicle, building, with or without a screen) beats a shop label that says “8–12”.
@@ -11,12 +44,6 @@ The figures below are an Amazon.com reading on 6 November 2026 at 11:23, in US d
 
 ## What makes the gift get used
 
-| Factor | Question |
-| --- | --- |
-| Adult time | Who helps on the first day? |
-| Space | Floor, table, or a corner of a desk? |
-| How long it lasts | Batteries, parts, a community |
-| Ritual | An hour together beats a gadget opened alone |
 
 The usual block is software that is out of date, or the wrong cable. A note in the card (which computer or tablet, Wi-Fi if the model needs it, an mBlock account) avoids the next morning. The steps are [first steps in mBlock](/en/first-steps-mblock-5/) and [installing mBlock on Windows](/en/install-mblock-5-windows/). Age bands: [how to choose by age](/en/best-programmable-robot-for-kids/).
 

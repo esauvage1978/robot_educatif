@@ -1,9 +1,37 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "mBot vs LEGO-robot: welke is beter?"
-description: "mBot vs LEGO SPIKE/Mindstorms: budget, leeftijd, bouwen, software en FLL. Amazon.nl en internationale verwijzingen."
-updated: "30 oktober 2026"
+title: 'mBot vs LEGO-robot: welke is beter?'
+description: 'mBot vs LEGO SPIKE/Mindstorms: budget, leeftijd, bouwen, software en FLL. Amazon.nl en internationale verwijzingen.'
+updated: 30 oktober 2026
 lang: nl
+answer30: >-
+  Kies <strong>LEGO SPIKE</strong> als uw kind vooral wil bouwen; kies <strong>mBot / mBot2</strong> voor een compacte
+  rijdrobot, mBlock en vaak een lagere instapprijs.
+points:
+  - icon: tools
+    title: Bouwen vs chassis
+    text: 'SPIKE = Technic; mBot = kleine kit, snelle demorit op de vloer.'
+  - icon: cart
+    title: SPIKE sinds 2026
+    text: LEGO verkoopt SPIKE niet meer rechtstreeks — alleen wederverkopers.
+  - icon: child
+    title: Leeftijd
+    text: mBot vanaf 8 met begeleiding; SPIKE Essential 6–8 indien te vinden.
+  - icon: wifi
+    title: Software
+    text: mBlock versus SPIKE Word Blocks / Python.
+conclusion: >-
+  Geen algemene winnaar: Technic-fans → SPIKE zoeken; doel <strong>rijdende robot deze week</strong> →
+  <strong>mBot2</strong>. Bouwen of <strong>parcours programmeren</strong>?
+faq:
+  - question: SPIKE of mBot op 8 jaar?
+    answer: >-
+      <strong>mBot</strong> voor snel rijden — <a hreflang="en" href="/en/mbot-review-worth-buying/">mBot review
+      (EN)</a>.
+  - question: Mindstorms 51515?
+    answer: Alleen tweedehands; nieuw liever mBot2.
+  - question: FLL?
+    answer: <a hreflang="fr" href="/alternatives-lego-spike-comparatif-2026/">SPIKE-alternatieven (FR)</a>.
 ---
 
 Sommige links op deze pagina zijn affiliate-links. Bij een aankoop via deze links kunnen wij een commissie ontvangen, zonder extra kosten voor u. Vermelde prijzen zijn richtprijzen — controleer altijd verkoper, valuta en inhoud van de doos.

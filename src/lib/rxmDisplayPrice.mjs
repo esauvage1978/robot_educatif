@@ -54,8 +54,13 @@ export function rxmDisplayPrice({
 		);
 	}
 	if (row && !placeholderPrice(String(row.priceRange || ''))) {
+		const pr = String(row.priceRange).trim();
+		/** products.json est surtout FR : ne pas afficher €/£ sur amazon.de, .es, etc. */
+		if (pm && pm !== 'fr' && (/€|£|CHF/i.test(pr) || /\d+\s*€/.test(pr))) {
+			return null;
+		}
 		return {
-			label: String(row.priceRange).trim(),
+			label: pr,
 			date: releveJour(String(row.prixReleveLe || '')),
 		};
 	}

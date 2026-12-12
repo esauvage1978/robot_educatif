@@ -1,8 +1,39 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "mBot vs LEGO robot: which is better?"
-description: "mBot vs LEGO SPIKE/Mindstorms: budget, age, building, software, FIRST LEGO League (FLL). Amazon links for your market."
-updated: "30 October 2026"
+title: 'mBot vs LEGO robot: which is better?'
+description: 'mBot vs LEGO SPIKE/Mindstorms: budget, age, building, software, FIRST LEGO League (FLL). Amazon links for your market.'
+updated: 30 October 2026
+answer30: >-
+  Pick <strong>LEGO SPIKE</strong> when the child lives for bricks and FLL-style builds; pick <strong>mBot /
+  mBot2</strong> for a compact rolling robot, a documented mBlock path, and often a lower entry price.
+points:
+  - icon: tools
+    title: Build vs chassis
+    text: 'SPIKE = Technic rebuilds; mBot = small screwed kit, fast floor demos.'
+  - icon: cart
+    title: SPIKE after June 2026
+    text: 'LEGO no longer sells SPIKE direct—reseller stock only, prices vary.'
+  - icon: child
+    title: Real age
+    text: mBot from 8 with an adult; SPIKE Essential aimed at 6–8 if you still find stock.
+  - icon: wifi
+    title: Software
+    text: mBlock (Scratch-like) vs SPIKE Word Blocks then Python—different learning curves.
+conclusion: >-
+  No universal winner: if the child already builds Technic all day, hunt SPIKE with a reseller. If the goal is a
+  <strong>robot that drives this week</strong>, <strong>mBot2</strong> (or mBot on a budget) is the safer 2026 bet. Ask:
+  do they want to <strong>build</strong> or <strong>code a path</strong>?
+faq:
+  - question: SPIKE Essential or mBot at 8?
+    answer: >-
+      SPIKE when stock and bricks motivate; <strong>mBot</strong> for a rolling robot fast—see <a
+      href="/en/mbot-review-worth-buying/">mBot review</a>.
+  - question: Is Mindstorms 51515 still OK?
+    answer: Used only—apps and spares are uncertain; prefer new mBot2 if you buy today.
+  - question: FIRST LEGO League clubs?
+    answer: >-
+      SPIKE Prime left direct sale—see <a href="/en/lego-spike-alternatives-2026/">SPIKE alternatives</a> and reseller
+      budgets.
 ---
 
 Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. Prices mentioned below are indicative catalogue history; always **check seller / currency in your country** and pack contents on the shop page.

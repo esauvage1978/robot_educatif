@@ -1,8 +1,38 @@
 ---
 layout: ../../layouts/ItPost.astro
-title: "Idee regalo di robotica per età: Natale, compleanno, rientro"
-description: "Che cosa cambia tra Natale, un compleanno e l’inizio della scuola. I prezzi in euro sono una lettura Amazon.fr del 6 novembre 2026, non un prezzo italiano."
-updated: "12 novembre 2026"
+title: 'Idee regalo di robotica per età: Natale, compleanno, rientro'
+description: >-
+  Che cosa cambia tra Natale, un compleanno e l’inizio della scuola. I prezzi in euro sono una lettura Amazon.fr del 6
+  novembre 2026, non un prezzo italiano.
+updated: 12 novembre 2026
+answer30: >-
+  Abbina il regalo a <strong>età reale</strong> e <strong>tempo adulto il primo giorno</strong>: senza schermo 5–7 anni,
+  <strong>mBot</strong> dall’8 anni con PC — non un kit grande mai aperto.
+points:
+  - icon: child
+    title: 'Età, non scatola'
+    text: 'Lettura, pazienza e spazio sul pavimento contano più di «8–12 anni».'
+  - icon: home
+    title: Spazio e rito
+    text: Percorso o tavolo più un’ora insieme il giorno del regalo.
+  - icon: screen
+    title: Schermo
+    text: 'Vigilia: meglio senza schermo; rentrée: Scratch se mBlock è già installato.'
+  - icon: cart
+    title: Prezzi
+    text: Badge con prezzi Amazon.it noti — verifica il contenuto.
+conclusion: >-
+  Sulla cartolina: <strong>PC/tablet</strong>, batterie/USB e chi aiuta al setup. Dieci sessioni battono un kit «teen»
+  aperto una volta. Hub: <a href="/it/miglior-robot-programmabile-per-bambini/">miglior robot programmabile</a>.
+faq:
+  - question: Natale o compleanno?
+    answer: 'Vigilia: niente montaggi lunghi. Compleanno: robot <strong>pronti</strong> (Botley, Codey Rocky).'
+  - question: mBot a 7 anni?
+    answer: >-
+      Meglio dall’8 con adulto per mBlock — <a href="/it/robot-programmabile-5-anni/">5 anni</a> o <a
+      href="/it/robot-programmabile-6-anni/">6 anni</a>.
+  - question: Budget basso?
+    answer: <a href="/robot-educatif-pas-cher-compromis/">Compromessi budget (FR)</a> e Code & Go.
 ---
 
 La sera di Natale, la prima settimana di scuola e un compleanno non chiedono lo stesso regalo. Una scatola che il 24 richiede troppo tempo finisce in frustrazione. A scuola il robot si usa solo se è già montato e a portata di mano. Per un compleanno l’età è precisa: un gusto (un veicolo, la costruzione, con o senza schermo) batte un’etichetta « 8-12 ».

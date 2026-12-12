@@ -208,6 +208,256 @@ export const GSC_INTENT_KEYS = {
 		skipInjectTable: false,
 		skipInjectConclusion: true,
 	},
+	'mbot3-alts-fr': {
+		locale: 'fr',
+		market: 'fr',
+		pick: [
+			{ id: 'mbot2', badge: 'Disponible maintenant' },
+			{ id: 'mbot-ranger', badge: 'Tout-terrain' },
+		],
+		table: [
+			{ id: 'mbot2', badge: 'CyberPi, Python' },
+			{ id: 'mbot-ranger', badge: '3 morphologies' },
+			{ id: 'cyberpi', badge: 'Carte Wi-Fi' },
+		],
+		conclusion: { id: 'mbot2', badge: 'Notre choix sans attendre' },
+		skipInjectConclusion: true,
+	},
+	'mbot3-alts-i18n': {
+		locale: 'en',
+		market: 'us',
+		pick: [
+			{ id: 'mbot2', badge: 'Available now' },
+			{ id: 'mbot-ranger', badge: 'All-terrain kit' },
+		],
+		table: [
+			{ id: 'mbot2', badge: 'CyberPi, Python' },
+			{ id: 'mbot-ranger', badge: 'Three builds' },
+			{ id: 'cyberpi', badge: 'Wi-Fi board' },
+		],
+		conclusion: { id: 'mbot2', badge: 'Smart buy today' },
+		skipInjectConclusion: true,
+	},
+	'robotics-gifts-fr': {
+		locale: 'fr',
+		market: 'fr',
+		pick: [
+			{ id: 'botley-2', badge: '5–7 ans' },
+			{ id: 'mbot', badge: '8–10 ans' },
+			{ id: 'mbot2', badge: '10 ans et +' },
+		],
+		table: [
+			{ id: 'botley-2', badge: 'Sans écran' },
+			{ id: 'codey-rocky', badge: 'Scratch' },
+			{ id: 'mbot', badge: 'Premier robot' },
+			{ id: 'mbot2', badge: 'Python' },
+		],
+		conclusion: { id: 'mbot', badge: 'Cadeau polyvalent' },
+		skipInjectConclusion: true,
+	},
+	'robotics-gifts-i18n': {
+		locale: 'en',
+		market: 'us',
+		pick: [
+			{ id: 'botley-2', badge: 'Ages 5–7' },
+			{ id: 'mbot', badge: 'Ages 8–10' },
+			{ id: 'mbot2', badge: '10+ Scratch/Python' },
+		],
+		table: [
+			{ id: 'botley-2', badge: 'Screen-free' },
+			{ id: 'codey-rocky', badge: 'Scratch path' },
+			{ id: 'mbot', badge: 'First rolling robot' },
+			{ id: 'mbot2', badge: 'Stronger sensors' },
+		],
+		conclusion: { id: 'mbot', badge: 'Safe class gift' },
+		skipInjectConclusion: true,
+	},
+	'mbot-vs-lego-fr': {
+		locale: 'fr',
+		market: 'fr',
+		pick: [
+			{ id: 'mbot', badge: 'Budget rentrée' },
+			{ id: 'mbot2', badge: 'Python & capteurs' },
+		],
+		table: [
+			{ id: 'mbot', badge: '8–12 ans' },
+			{ id: 'mbot2', badge: '10–14 ans' },
+		],
+		conclusion: { id: 'mbot2', badge: 'Si SPIKE introuvable' },
+		skipInjectConclusion: true,
+	},
+	'mbot-vs-lego-i18n': {
+		locale: 'en',
+		market: 'us',
+		pick: [
+			{ id: 'mbot', badge: 'Lower entry price' },
+			{ id: 'mbot2', badge: 'Python & sensors' },
+		],
+		table: [
+			{ id: 'mbot', badge: 'Ages 8–12' },
+			{ id: 'mbot2', badge: 'Ages 10–14' },
+		],
+		conclusion: { id: 'mbot2', badge: 'When SPIKE is gone' },
+		skipInjectConclusion: true,
+	},
+};
+
+/** Badges pick/table/conclusion localisés pour clés i18n partagées (lot L02). */
+export const GSC_INTENT_LOCALE_PATCH = {
+	'mbot3-alts-i18n': {
+		de: {
+			pick: [
+				{ id: 'mbot2', badge: 'Jetzt erhältlich' },
+				{ id: 'mbot-ranger', badge: 'Gelände-Kit' },
+			],
+			table: [
+				{ id: 'mbot2', badge: 'CyberPi, Python' },
+				{ id: 'mbot-ranger', badge: 'Drei Bauformen' },
+				{ id: 'cyberpi', badge: 'Wi-Fi-Board' },
+			],
+			conclusion: { id: 'mbot2', badge: 'Sinnvoller Kauf heute' },
+		},
+		es: {
+			pick: [
+				{ id: 'mbot2', badge: 'Disponible ya' },
+				{ id: 'mbot-ranger', badge: 'Kit todo terreno' },
+			],
+			table: [
+				{ id: 'mbot2', badge: 'CyberPi, Python' },
+				{ id: 'mbot-ranger', badge: 'Tres montajes' },
+				{ id: 'cyberpi', badge: 'Placa Wi-Fi' },
+			],
+			conclusion: { id: 'mbot2', badge: 'Compra sensata hoy' },
+		},
+		it: {
+			pick: [
+				{ id: 'mbot2', badge: 'Disponibile ora' },
+				{ id: 'mbot-ranger', badge: 'Kit fuoristrada' },
+			],
+			table: [
+				{ id: 'mbot2', badge: 'CyberPi, Python' },
+				{ id: 'mbot-ranger', badge: 'Tre configurazioni' },
+				{ id: 'cyberpi', badge: 'Scheda Wi-Fi' },
+			],
+			conclusion: { id: 'mbot2', badge: 'Scelta intelligente oggi' },
+		},
+		nl: {
+			pick: [
+				{ id: 'mbot2', badge: 'Nu verkrijgbaar' },
+				{ id: 'mbot-ranger', badge: 'Terreinkit' },
+			],
+			table: [
+				{ id: 'mbot2', badge: 'CyberPi, Python' },
+				{ id: 'mbot-ranger', badge: 'Drie bouwvormen' },
+				{ id: 'cyberpi', badge: 'Wi-Fi-bord' },
+			],
+			conclusion: { id: 'mbot2', badge: 'Slimme koop vandaag' },
+		},
+	},
+	'robotics-gifts-i18n': {
+		de: {
+			pick: [
+				{ id: 'botley-2', badge: '5–7 Jahre' },
+				{ id: 'mbot', badge: '8–10 Jahre' },
+				{ id: 'mbot2', badge: '10+ Scratch/Python' },
+			],
+			table: [
+				{ id: 'botley-2', badge: 'Ohne Bildschirm' },
+				{ id: 'codey-rocky', badge: 'Scratch-Einstieg' },
+				{ id: 'mbot', badge: 'Erster Laufroboter' },
+				{ id: 'mbot2', badge: 'Stärkere Sensoren' },
+			],
+			conclusion: { id: 'mbot', badge: 'Sicheres Klassengeschenk' },
+		},
+		es: {
+			pick: [
+				{ id: 'botley-2', badge: '5–7 años' },
+				{ id: 'mbot', badge: '8–10 años' },
+				{ id: 'mbot2', badge: '10+ Scratch/Python' },
+			],
+			table: [
+				{ id: 'botley-2', badge: 'Sin pantalla' },
+				{ id: 'codey-rocky', badge: 'Ruta Scratch' },
+				{ id: 'mbot', badge: 'Primer robot móvil' },
+				{ id: 'mbot2', badge: 'Sensores avanzados' },
+			],
+			conclusion: { id: 'mbot', badge: 'Regalo seguro en clase' },
+		},
+		it: {
+			pick: [
+				{ id: 'botley-2', badge: '5–7 anni' },
+				{ id: 'mbot', badge: '8–10 anni' },
+				{ id: 'mbot2', badge: '10+ Scratch/Python' },
+			],
+			table: [
+				{ id: 'botley-2', badge: 'Senza schermo' },
+				{ id: 'codey-rocky', badge: 'Percorso Scratch' },
+				{ id: 'mbot', badge: 'Primo robot mobile' },
+				{ id: 'mbot2', badge: 'Sensori più ricchi' },
+			],
+			conclusion: { id: 'mbot', badge: 'Regalo sicuro in classe' },
+		},
+		nl: {
+			pick: [
+				{ id: 'botley-2', badge: '5–7 jaar' },
+				{ id: 'mbot', badge: '8–10 jaar' },
+				{ id: 'mbot2', badge: '10+ Scratch/Python' },
+			],
+			table: [
+				{ id: 'botley-2', badge: 'Schermloos' },
+				{ id: 'codey-rocky', badge: 'Scratch-pad' },
+				{ id: 'mbot', badge: 'Eerste rijrobot' },
+				{ id: 'mbot2', badge: 'Meer sensoren' },
+			],
+			conclusion: { id: 'mbot', badge: 'Veilig klasgeschenk' },
+		},
+	},
+	'mbot-vs-lego-i18n': {
+		de: {
+			pick: [
+				{ id: 'mbot', badge: 'Günstiger Einstieg' },
+				{ id: 'mbot2', badge: 'Python & Sensoren' },
+			],
+			table: [
+				{ id: 'mbot', badge: '8–12 Jahre' },
+				{ id: 'mbot2', badge: '10–14 Jahre' },
+			],
+			conclusion: { id: 'mbot2', badge: 'Wenn SPIKE fehlt' },
+		},
+		es: {
+			pick: [
+				{ id: 'mbot', badge: 'Precio de entrada' },
+				{ id: 'mbot2', badge: 'Python y sensores' },
+			],
+			table: [
+				{ id: 'mbot', badge: '8–12 años' },
+				{ id: 'mbot2', badge: '10–14 años' },
+			],
+			conclusion: { id: 'mbot2', badge: 'Si SPIKE no está' },
+		},
+		it: {
+			pick: [
+				{ id: 'mbot', badge: 'Prezzo d’ingresso' },
+				{ id: 'mbot2', badge: 'Python e sensori' },
+			],
+			table: [
+				{ id: 'mbot', badge: '8–12 anni' },
+				{ id: 'mbot2', badge: '10–14 anni' },
+			],
+			conclusion: { id: 'mbot2', badge: 'Se SPIKE manca' },
+		},
+		nl: {
+			pick: [
+				{ id: 'mbot', badge: 'Lagere instapprijs' },
+				{ id: 'mbot2', badge: 'Python & sensoren' },
+			],
+			table: [
+				{ id: 'mbot', badge: '8–12 jaar' },
+				{ id: 'mbot2', badge: '10–14 jaar' },
+			],
+			conclusion: { id: 'mbot2', badge: 'Als SPIKE weg is' },
+		},
+	},
 };
 
 /** Chemins (slash final) → clé logique. */
@@ -264,4 +514,29 @@ export const GSC_INTENT_PATHS = {
 	'/en/mbot2-vs-cyberpi/': 'mbot2-vs-cyberpi-en',
 	'/ca/mbot2-vs-cyberpi/': 'mbot2-vs-cyberpi-en',
 	'/uk/mbot2-vs-cyberpi/': 'mbot2-vs-cyberpi-en',
+	'/mbot3-date-sortie-rumeurs-mbot2-rover-alternatives/': 'mbot3-alts-fr',
+	'/en/mbot3-release-date-rumors-mbot2-rover-alternatives/': 'mbot3-alts-i18n',
+	'/uk/mbot3-release-date-rumors-mbot2-rover-alternatives/': 'mbot3-alts-i18n',
+	'/ca/mbot3-release-date-rumors-mbot2-rover-alternatives/': 'mbot3-alts-i18n',
+	'/de/mbot3-erscheinungstermin-geruechte-mbot2-rover-alternativen/': 'mbot3-alts-i18n',
+	'/es/mbot3-fecha-lanzamiento-rumores-mbot2-rover-alternativas/': 'mbot3-alts-i18n',
+	'/it/mbot3-data-uscita-voci-mbot2-rover-alternative/': 'mbot3-alts-i18n',
+	'/idees-cadeaux-robotique-noel-rentree-anniversaire/': 'robotics-gifts-fr',
+	'/en/robotics-gift-ideas-by-age/': 'robotics-gifts-i18n',
+	'/uk/robotics-gift-ideas-by-age/': 'robotics-gifts-i18n',
+	'/ca/robotics-gift-ideas-by-age/': 'robotics-gifts-i18n',
+	'/de/robotik-geschenkideen-nach-alter/': 'robotics-gifts-i18n',
+	'/es/ideas-regalo-robotica-por-edad/': 'robotics-gifts-i18n',
+	'/it/idee-regalo-robotica-per-eta/': 'robotics-gifts-i18n',
+	'/mbot-vs-lego-robot-lequel-est-le-meilleur/': 'mbot-vs-lego-fr',
+	'/en/mbot-vs-lego-robot/': 'mbot-vs-lego-i18n',
+	'/uk/mbot-vs-lego-robot/': 'mbot-vs-lego-i18n',
+	'/ca/mbot-vs-lego-robot/': 'mbot-vs-lego-i18n',
+	'/de/mbot-vs-lego-roboter/': 'mbot-vs-lego-i18n',
+	'/es/mbot-vs-lego-robot/': 'mbot-vs-lego-i18n',
+	'/it/mbot-vs-lego-robot/': 'mbot-vs-lego-i18n',
+	'/nl/mbot-vs-lego-robot/': 'mbot-vs-lego-i18n',
+	'/en/educational-robot-age-6/': 'guide-6',
+	'/uk/educational-robot-age-6/': 'guide-6',
+	'/ca/educational-robot-age-6/': 'guide-6',
 };

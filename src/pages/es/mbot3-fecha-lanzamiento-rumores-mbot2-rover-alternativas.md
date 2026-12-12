@@ -1,51 +1,42 @@
 ---
 layout: ../../layouts/EsPost.astro
-title: "mBot3: fecha de lanzamiento, rumores y alternativas (mBot2 Rover, 2026)"
-description: "¿mBot3 en 2026? Makeblock no da fecha oficial. Rumores, pack mBot2 Rover y robots que conviene comprar ya en casa o en clase: mBot2, Ranger y Thymio 3 hoy."
-updated: "28 de octubre de 2026"
+title: 'mBot3: fecha de lanzamiento, rumores y alternativas (mBot2 Rover, 2026)'
+description: >-
+  ¿mBot3 en 2026? Makeblock no da fecha oficial. Rumores, pack mBot2 Rover y robots que conviene comprar ya en casa o en
+  clase: mBot2, Ranger y Thymio 3 hoy.
+updated: 28 de octubre de 2026
+answer30: >-
+  <strong>A 28 de octubre de 2026</strong>, Makeblock no ha anunciado un <strong>mBot3</strong> con fecha — compra
+  <strong>mBot2</strong> o el kit <strong>mBot Ranger</strong> si necesitas robots ya en clase o en casa.
+points:
+  - icon: bolt
+    title: Rover sin esperar
+    text: El complemento Rover añade orugas y sensores sin cambiar de generación de software.
+  - icon: wifi
+    title: La misma CyberPi
+    text: Los rumores hablan del chasis; mBlock sigue apuntando a la CyberPi del mBot2.
+  - icon: cart
+    title: Precio del día
+    text: 'Los precios mostrados están fechados: compruebe el precio del día en la ficha antes de comprar.'
+  - icon: child
+    title: Presupuesto aula
+    text: 'Elige mBot2, Ranger o micro:bit según edad real y tiempo adulto.'
+conclusion: >-
+  Retrasar la compra por un <strong>mBot3</strong> hipotético suele costar un trimestre de práctica. El
+  <strong>mBot2</strong> ya cubre Scratch, Python y Wi-Fi; el <strong>Ranger</strong> ayuda en terreno. Un solo kit en
+  stock alineado con tu proyecto — no dos cajas Makeblock redundantes.
+faq:
+  - question: ¿Hay fecha oficial de mBot3?
+    answer: 'No en octubre de 2026: ni ficha de producto ni perfil mBlock dedicado.'
+  - question: ¿El Rover sustituye a un futuro mBot3?
+    answer: >-
+      Para muchas clases, sí: conserva la <strong>CyberPi</strong> y cambia el chasis. Ver <a
+      href="/es/mbot-vs-mbot2/">mBot vs mBot2</a>.
+  - question: ¿Alternativas más baratas?
+    answer: <a href="/es/mejor-robot-programable-para-ninos/">Mejor robot programable para niños</a> y guías por edad.
 ---
 
 *Aviso: los enlaces de Amazon pueden generar una comisión sin coste extra. Los precios cambian a menudo—compruebe antes de comprar.*
-
-> **Respuesta directa (octubre 2026)** — **A 28 de octubre de 2026**, Makeblock **no ha anunciado un mBot3** con fecha confirmada—compre **mBot2** o **mBot2 Rover** si ya usa CyberPi, o nuestra [guía](/es/mejor-robot-programable-para-ninos/).
-
-## ⚡ Precios y disponibilidad inmediata (edición 2026)
-
-<div class="tableau empile"><table>
-<thead><tr><th scope="col">Producto</th><th scope="col">Precio orientativo (oct. 2026)</th><th scope="col">Amazon</th></tr></thead>
-<tbody>
-<tr>
-<td data-label="Producto"><span class="td-val"><strong>Makeblock mBot2</strong></span></td>
-<td data-label="Precio orientativo (oct. 2026)"><span class="td-val" data-amazon-price="1">205,68 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.es/dp/B0919F9CKS?tag=roboteducat07-21" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Ver precio →</a></span></td>
-</tr><tr>
-<td data-label="Producto"><span class="td-val"><strong>Makeblock mBot2 Rover</strong></span></td>
-<td data-label="Precio orientativo (oct. 2026)"><span class="td-val" data-amazon-price="1">Ver el precio del día</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.es/dp/B0919F9CKS?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank">Ver precio →</a></span></td>
-</tr><tr>
-<td data-label="Producto"><span class="td-val"><strong>Makeblock mBot Ranger</strong></span></td>
-<td data-label="Precio orientativo (oct. 2026)"><span class="td-val">~159–189 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.es/dp/B07KG4JHBH?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank">Ver precio →</a></span></td>
-</tr><tr>
-<td data-label="Producto"><span class="td-val"><strong>Sphero BOLT / Mini</strong></span></td>
-<td data-label="Precio orientativo (oct. 2026)"><span class="td-val">~49–149 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.es/dp/B08FJ7G1TG?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank">Ver precio →</a></span></td>
-</tr><tr>
-<td data-label="Producto"><span class="td-val"><strong>LEGO Education STEM kit</strong></span></td>
-<td data-label="Precio orientativo (oct. 2026)"><span class="td-val">~200–350 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.es/dp/B07CGH8NZ7?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank">Ver precio →</a></span></td>
-</tr><tr>
-<td data-label="Producto"><span class="td-val"><strong>BBC micro:bit V2 Go</strong></span></td>
-<td data-label="Precio orientativo (oct. 2026)"><span class="td-val">~25–35 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.es/dp/B0BB949JCP?tag=roboteducat07-21" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Ver precio →</a></span></td>
-</tr><tr>
-<td data-label="Producto"><span class="td-val"><strong>Raspberry Pi 5 (4 GB)</strong></span></td>
-<td data-label="Precio orientativo (oct. 2026)"><span class="td-val" data-amazon-price="1">141,17 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.es/dp/B0CK3L9WD3?tag=roboteducat07-21" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Ver precio →</a></span></td>
-</tr>
-</tbody>
-</table></div>
-
 
 **A 28 de octubre de 2026, Makeblock no ha anunciado ningún mBot3 con fecha de lanzamiento confirmada.**
 
@@ -64,3 +55,11 @@ Foros y tiendas hablan de un « mBot3 » para **2027**, sin ficha Makeblock ni p
 3. **Thymio 3** (237 €) — VPL.
 
 [Guía robot programable](/es/mejor-robot-programable-para-ninos/) por edad.
+
+## Otras ofertas citadas
+
+- [Makeblock mBot2 en Amazon](/go/az-es-05d92338de/)
+- [Makeblock mBot Ranger en Amazon](/go/az-es-7155493f25/)
+- [Sphero BOLT / Mini en Amazon](/go/az-es-2d1866e64e/)
+- [Kit STEM LEGO Education en Amazon](/go/az-es-6265387a66/)
+- [BBC micro:bit V2 Go en Amazon](/go/az-es-18bd34bb34/)
