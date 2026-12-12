@@ -55,8 +55,7 @@ faq:
       Vérifiez toujours le <strong>contenu du kit</strong> sur la fiche Amazon du jour avant de commander.
   - question: Peut-on programmer les deux avec mBlock ?
     answer: >-
-      Oui. <strong>mBlock</strong> gère les deux appareils en programmation par blocs, puis en Python sur la CyberPi ou
-      le mBot2. Un seul logiciel à installer pour la maison ou la classe.
+      Oui. mBlock prend en charge le mBot2 et la CyberPi, en blocs puis en Python.
   - question: Le mBot2 ou la CyberPi en premier achat ?
     answer: >-
       Le <strong>mBot2</strong> si l’objectif est la robotique mobile et les défis de déplacement. La

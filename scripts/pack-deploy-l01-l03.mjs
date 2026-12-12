@@ -104,20 +104,20 @@ function replaceBlock(html, tag, replacement) {
 
 function mergeHeadTags(localHtml, extraTags) {
 	if (!extraTags.length) return localHtml;
-	const $ = cheerio.load(localHtml, { decodeEntities: false });
 	const existing = new Set();
-	$('head link[href], head script[src]').each((_, el) => {
-		const u = $(el).attr('href') || $(el).attr('src');
-		if (u) existing.add(u.replace(SITE, '').split('?')[0]);
-	});
+	for (const m of localHtml.matchAll(/<(?:link|script)[^>]+(?:href|src)=["']([^"']+)["']/gi)) {
+		existing.add(m[1].replace(SITE, '').split('?')[0]);
+	}
+	let inject = '';
 	for (const tag of extraTags) {
 		const m = tag.match(/(?:href|src)="([^"]+)"/);
 		const abs = m?.[1] || '';
 		const key = abs.replace(SITE, '').split('?')[0];
 		if (key && existing.has(key)) continue;
-		$('head').append(tag);
+		inject += `${tag}\n`;
 	}
-	return $.html();
+	if (!inject) return localHtml;
+	return localHtml.replace(/<\/head>/i, `${inject}</head>`);
 }
 
 async function applyLiveChrome(localHtml, urlPath) {
@@ -143,7 +143,7 @@ async function applyLiveChrome(localHtml, urlPath) {
 	out = replaceBlock(out, 'footer', footer);
 	const headTags = chromeHeadTags(liveHtml);
 	out = mergeHeadTags(out, headTags);
-	return { html: out, liveHtml };
+	return { html: out, header, footer };
 }
 
 function htmlPath(urlPath) {
@@ -184,7 +184,7 @@ for (const urlPath of urlPaths) {
 		continue;
 	}
 	let localHtml = fs.readFileSync(srcFile, 'utf8');
-	const { html, liveHtml } = await applyLiveChrome(localHtml, urlPath);
+	const { html, header, footer } = await applyLiveChrome(localHtml, urlPath);
 	localHtml = html;
 
 	const rel = path.relative(DIST, srcFile);
@@ -193,11 +193,9 @@ for (const urlPath of urlPaths) {
 	fs.writeFileSync(dest, localHtml, 'utf8');
 	staged.add(rel);
 
-	const liveH = extractBlock(liveHtml, 'header');
-	const liveF = extractBlock(liveHtml, 'footer');
 	const packH = extractBlock(localHtml, 'header');
 	const packF = extractBlock(localHtml, 'footer');
-	if (liveH === packH && liveF === packF) {
+	if (header === packH && footer === packF) {
 		chromeReport.ok.push(urlPath);
 	} else {
 		chromeReport.fail.push({ urlPath, reason: 'header/footer ≠ live' });

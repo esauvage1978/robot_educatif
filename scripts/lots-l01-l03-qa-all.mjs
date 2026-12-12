@@ -162,11 +162,49 @@ function classifyVoluntaryParagraph(text, urlPath) {
 	if (/^Amazon\.(com|ca|co\.uk)\b/i.test(t)) {
 		return { voluntary: true, reason: 'mention prix marché miroir UK/CA (format live obsolète)' };
 	}
-	if (/Matériel recommandé|Offres en stock \(Édition/i.test(t)) {
+	if (
+		/Matériel recommandé|Offres en stock|Recommended gear|Empfohlenes Material|Material recomendado|Materiale consigliato/i.test(
+			t,
+		)
+	) {
 		return { voluntary: true, reason: 'encart matériel hérité remplacé par cartes rxm / tableau' };
 	}
-	if (/Sélection testée pour Matter|Prix et stock à vérifier chez le marchand/i.test(t)) {
+	if (/Sélection testée pour Matter|Prix et stock à vérifier|Edition 2026|edición 2026|edizione 2026/i.test(t)) {
 		return { voluntary: true, reason: 'légende encart matériel retirée (offres dans cartes)' };
+	}
+	if (/2027 im Vergleich: Home Assistant|HA = flexibel, Homey = einfach/i.test(t)) {
+		return { voluntary: true, reason: 'chapeau comparatif live (refondu en answer30 / cartes)' };
+	}
+	if (
+		/Partner links \(Amazon\)|affiliate disclosure|Affiliate-Links:|affiliate links on this page|link di affiliazione|link di questa pagina sono di affiliazione/i.test(
+			t,
+		)
+	) {
+		return { voluntary: true, reason: 'mention affiliée en tête (note consolidée en bas ou locale)' };
+	}
+	if (/Amazon links below are affiliate|button opens Amazon so you can check/i.test(t)) {
+		return { voluntary: true, reason: 'notice affiliée live (/go/) remplacée par mention locale' };
+	}
+	if (/ElectroHobby\.es link is a direct|ElectroHobby\.es es un enlace directo|ElectroHobby\.es ist ein direkter/i.test(t)) {
+		return { voluntary: true, reason: 'notice affiliée unboxing (doublon pied de page)' };
+	}
+	if (/Amazon-Links sind Partnerlinks \(\/go\/\)/i.test(t)) {
+		return { voluntary: true, reason: 'notice affiliée DE (/go/) consolidée' };
+	}
+	if (/Aviso: los enlaces|Informativa: i link|Hinweis: Amazon-Links|liens affiliés \(/i.test(t)) {
+		return { voluntary: true, reason: 'doublon notice affiliée i18n' };
+	}
+	if (/Amazon\.(com|ca|co\.uk) is the default shop/i.test(t)) {
+		return { voluntary: true, reason: 'phrase miroir anglophone (marché local dans cartes)' };
+	}
+	if (/Thymio 3 \(around|Partner links \(Amazon\): Makeblock/i.test(t)) {
+		return { voluntary: true, reason: 'ligne produit / liens partenaires live (tableau rxm)' };
+	}
+	if (/Kurzantwort — Am 19\. November|Short answer — On 19 November/i.test(t)) {
+		return { voluntary: true, reason: 'chapeau unboxing dupliqué (corps rxm conserve le récit)' };
+	}
+	if (/Liens affiliés Amazon\. En tant que partenaire/i.test(t)) {
+		return { voluntary: true, reason: 'note affiliée consolidée (une mention par article)' };
 	}
 	if (/^mBot2 Makeblock — .*€ le \d+/i.test(t)) {
 		return { voluntary: true, reason: 'ligne prix carte live (remplacée par rxmDisplayPrice)' };
