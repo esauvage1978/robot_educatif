@@ -178,6 +178,33 @@ export const GSC_INTENT_KEYS = {
 		table: [{ id: 'roborock-q7-m5', badge: 'LiDAR + HA' }],
 		conclusion: { id: 'roborock-q7-m5', badge: 'Best LiDAR value' },
 	},
+	'mbot2-vs-cyberpi': {
+		locale: 'fr',
+		market: 'fr',
+		pick: [
+			{ id: 'mbot2', badge: 'Robot mobile' },
+			{ id: 'cyberpi', badge: 'Carte Wi-Fi' },
+		],
+		table: [
+			{ id: 'mbot2', badge: 'Robot mobile' },
+			{ id: 'cyberpi', badge: 'Carte Wi-Fi' },
+		],
+		conclusion: { id: 'mbot2', badge: 'Notre choix démo' },
+		skipInjectTable: false,
+		skipInjectConclusion: true,
+	},
+	'mbot2-vs-cyberpi-en': {
+		locale: 'en',
+		market: 'us',
+		pick: [
+			{ id: 'mbot2', badge: 'Rolling robot' },
+			{ id: 'cyberpi', badge: 'Wi-Fi board' },
+		],
+		table: [],
+		conclusion: { id: 'mbot2', badge: 'Demo pick' },
+		skipInjectTable: true,
+		skipInjectConclusion: true,
+	},
 };
 
 /** Chemins (slash final) → clé logique. */
@@ -230,4 +257,6 @@ export const GSC_INTENT_PATHS = {
 	'/en/mbot-review-worth-buying/': 'mbot-review',
 	'/domotique/robot-aspirateur-navigation-lidar-camera-gyroscope/': 'vacuum-nav',
 	'/en/smart-home/robot-vacuum-navigation-lidar-camera-gyro/': 'vacuum-nav',
+	'/mbot2-vs-cyberpi-comparatif/': 'mbot2-vs-cyberpi',
+	'/en/mbot2-vs-cyberpi/': 'mbot2-vs-cyberpi-en',
 };

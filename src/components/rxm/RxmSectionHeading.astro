@@ -1,0 +1,23 @@
+---
+import RxmIcon from './RxmIcon.astro';
+
+interface Props {
+	title: string;
+	icon: string;
+	variant?: string;
+	id?: string;
+	/** Titre déjà en HTML */
+	html?: boolean;
+}
+const { title, icon, variant = '', id, html = false } = Astro.props;
+---
+
+<h2 class:list={['st', variant]} id={id}>
+	<span class="st-bubble">
+		<RxmIcon name={icon} viewBox="0 0 24 24" />
+	</span>
+	<span class="st-band">{html ? <Fragment set:html={title} /> : title}</span>
+	<svg class="sparks" viewBox="0 0 20 28" aria-hidden="true">
+		<use href="#rxc-ti-sparks" />
+	</svg>
+</h2>

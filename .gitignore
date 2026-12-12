@@ -46,3 +46,4 @@ go-links-report.json
 audit/maillage-dist-report.json
 scripts/massxf/__pycache__/
 scripts/massxf/assets/
+massxf-rapport.json

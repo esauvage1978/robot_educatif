@@ -1,0 +1,39 @@
+---
+import ShareBarVisuel from '../ShareBarVisuel.astro';
+import FollowBlock from '../FollowBlock.astro';
+import PageRatingWidget from '../PageRatingWidget.astro';
+import GuidePageRating from '../guide-template/GuidePageRating.astro';
+import ArticleQuestionForm from '../ArticleQuestionForm.astro';
+
+type Lang = 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+
+interface Props {
+	lang?: Lang;
+	url: string;
+	title: string;
+	description?: string;
+	media?: string;
+	/** Pages sans colonne « suivi » (rare). */
+	hideFollow?: boolean;
+}
+
+const { lang = 'fr', url, title, description, media, hideFollow = false } = Astro.props;
+
+const ENGAGE: Record<Lang, string> = {
+	fr: 'Partager, noter et poser une question',
+	en: 'Share, rate and ask a question',
+	de: 'Teilen, bewerten und eine Frage stellen',
+	it: 'Condividi, valuta e fai una domanda',
+	es: 'Compartir, valorar y hacer una pregunta',
+	nl: 'Delen, beoordelen en een vraag stellen',
+};
+---
+
+<section class="gt-engage" aria-label={ENGAGE[lang] ?? ENGAGE.fr}>
+	<div class="gt-engage__row">
+		<ShareBarVisuel url={url} title={title} description={description} media={media} lang={lang} />
+		{!hideFollow && <FollowBlock lang={lang} />}
+	</div>
+	{lang === 'fr' ? <GuidePageRating /> : <PageRatingWidget lang={lang} />}
+	<ArticleQuestionForm lang={lang} pageTitle={title} />
+</section>

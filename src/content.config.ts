@@ -1,6 +1,7 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { articleStructureFrontmatterSchema } from './lib/articleFrontmatterBlocks.mjs';
 
 /** URL file: stable sous Windows / POSIX pour le loader glob. */
 const blogContentDir = new URL('./content/blog', import.meta.url);
@@ -55,6 +56,7 @@ const blog = defineCollection({
 			/** Quatre catégories par article — liens vers /categorie/[slug]/ */
 			categories: z.array(z.string()).length(4),
 			articleTheme: z.enum(['refonte']).optional(),
+			...articleStructureFrontmatterSchema.shape,
 		}),
 });
 
@@ -72,6 +74,7 @@ const domotique = defineCollection({
 		products: z.array(z.string()).optional(),
 		priority: z.number().optional(),
 		articleTheme: z.enum(['refonte']).optional(),
+		...articleStructureFrontmatterSchema.shape,
 	}),
 });
 

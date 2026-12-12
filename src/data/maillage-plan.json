@@ -6101,7 +6101,7 @@
     "/en/smart-home/smart-home-2027-home-assistant-homey-jeedom-alexa/": [
       {
         "href": "/en/smart-home/error/shelly-offline/",
-        "title": "Shelly — « Device offline » / injoignable"
+        "title": "Shelly — Device offline"
       },
       {
         "href": "/en/smart-home/gmktec-m6-ultra-home-assistant-server/",
@@ -6109,7 +6109,7 @@
       },
       {
         "href": "/en/smart-home/error/aqara-thermostat-calibration/",
-        "title": "Aqara T1 — écart de température / vanne qui claque"
+        "title": "Aqara T1 — temperature drift / valve chatter"
       }
     ],
     "/en/smart-home/smart-home-beginner-mistakes-faq/": [

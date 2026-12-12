@@ -1,0 +1,12 @@
+---
+interface Props {
+	name: string;
+	class?: string;
+	viewBox?: string;
+}
+const { name, class: className, viewBox } = Astro.props;
+---
+
+<svg class={className} viewBox={viewBox ?? '0 0 24 24'} overflow="visible" aria-hidden="true">
+	<use href={`#rxc-${name}`} />
+</svg>

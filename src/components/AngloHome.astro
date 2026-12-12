@@ -85,6 +85,7 @@ const popularProducts = popularBase.map((product) => ({
 	href: amazonListingUrl({ asin: product.asin, query: product.name, market: catalogMarket }),
 }));
 import HomeRefonte from '../components/home/HomeRefonte.astro';
+import HubGenericFooter from './article-template/HubGenericFooter.astro';
 import { buildHomeProductCards } from '../lib/homePopularProducts.mjs';
 import { amazonDpUrl as reDpUrl } from '../lib/amazonMarket.mjs';
 const reMarket = catalogMarket;
@@ -116,6 +117,12 @@ const rePreload = ['480', '800', '1200'].map((w) => `${withBase(`/images/editori
 				latest={reLatest}
 			/>
 		</main>
+		<HubGenericFooter
+			lang={market === 'ca' ? 'en' : market === 'uk' ? 'en' : 'en'}
+			title={TITLE}
+			description={DESCRIPTION}
+			pathname={isCa ? '/ca/' : isUk ? '/uk/' : '/en/'}
+		/>
 		<Footer />
 	</body>
 </html>

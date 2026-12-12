@@ -2,8 +2,7 @@
 import { getCollection } from 'astro:content';
 import { withBase } from '../lib/siteUrl';
 import { READ_ALSO_HEADING, detectContentLang, MAILLAGE_EXCLUDE_PATHS } from '../lib/maillageLocales.mjs';
-import { isInvalidAnchorTitle, humanizeUrlPath, normalizeMaillageHref } from '../lib/maillagePageTitles.mjs';
-import { resolveRelatedThumbs } from '../lib/sidebarRelatedThumb';
+import { pickIllustratedReadAlsoCards } from '../lib/editorialMaillage.mjs';
 import planData from '../data/maillage-plan.json';
 
 type Props = {
@@ -21,15 +20,7 @@ if (MAILLAGE_EXCLUDE_PATHS.has(path)) {
 }
 
 const rawLinks = (planData.outbound?.[path] ?? []) as { href: string; title: string }[];
-const links = rawLinks
-	.filter((link) => link.href?.startsWith('/'))
-	.map((link) => {
-		const href = normalizeMaillageHref(link.href);
-		let title = link.title;
-		if (isInvalidAnchorTitle(title)) title = humanizeUrlPath(href);
-		return { href, title };
-	});
-if (!links.length) {
+if (!rawLinks.length) {
 	return null;
 }
 
@@ -37,7 +28,10 @@ const lang = detectContentLang(path);
 const heading = READ_ALSO_HEADING[lang] ?? READ_ALSO_HEADING.en;
 const allPosts = await getCollection('blog');
 const domotiquePosts = await getCollection('domotique');
-const cards = resolveRelatedThumbs(links, path, allPosts, domotiquePosts);
+const cards = pickIllustratedReadAlsoCards(rawLinks, path, allPosts, domotiquePosts, 3);
+if (!cards.length) {
+	return null;
+}
 ---
 
 <section class="editorial-read-also" data-pagefind-ignore="all" aria-labelledby="editorial-read-also-title">
@@ -46,9 +40,7 @@ const cards = resolveRelatedThumbs(links, path, allPosts, domotiquePosts);
 		{cards.map((link) => (
 			<li>
 				<a class="gt-readalso__card" href={withBase(link.href)}>
-					{link.imgSrc && (
-						<img src={withBase(link.imgSrc)} alt="" width="1200" height="630" loading="lazy" decoding="async" />
-					)}
+					<img src={withBase(link.imgSrc)} alt="" width="1200" height="630" loading="lazy" decoding="async" />
 					<span class="gt-readalso__title">{link.title}</span>
 				</a>
 			</li>

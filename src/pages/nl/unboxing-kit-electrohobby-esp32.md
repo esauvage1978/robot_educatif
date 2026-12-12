@@ -1,9 +1,32 @@
 ---
 layout: ../../layouts/EnPost.astro
 lang: nl
-title: "Unboxing van de ElectroHobby.es-kit: 2 ESP32 DevKit, ESP32-C3 Super Mini en sensors (cadeau van het merk)"
-description: "Unboxing van de kit die ElectroHobby.es schonk: 2 ESP32 DevKit WROOM-32 USB-C, ESP32-C3 Super Mini, relais, sensors en jumperkabels, plus de geplande ESP32-projecten op deze site."
-updated: "20 november 2026"
+title: 'Unboxing van de ElectroHobby.es-kit: 2 ESP32 DevKit, ESP32-C3 Super Mini en sensors (cadeau van het merk)'
+description: >-
+  Unboxing van de kit die ElectroHobby.es schonk: 2 ESP32 DevKit WROOM-32 USB-C, ESP32-C3 Super Mini, relais, sensors en
+  jumperkabels, plus de geplande ESP32-projecten op deze site.
+updated: 20 november 2026
+answer30: >-
+  Dit <strong>ESP32-starterkit</strong> levert sensoren en relais voor <strong>ESPHome</strong> en Home Assistant —
+  ideaal als u al een hub hebt en lokaal wilt bouwen, niet als eerste cadeau zonder begeleiding.
+points:
+  - icon: tools
+    title: Inhoud controleren
+    text: Vergelijk de onderdelenlijst met de foto’s vóór u soldeert of flash.
+  - icon: wifi
+    title: ESPHome-pad
+    text: 'Flashen, OTA-updates en koppelen aan Homey of Home Assistant vragen tijd.'
+  - icon: home
+    title: Niet alleen voor kinderen
+    text: Geschikt voor makers; jongere kinderen hebben eerst een kant-en-klaar robot.
+  - icon: cart
+    title: Prijs op de dag
+    text: Geen prijs verzinnen — controleer de actuele aanbieding op amazon.nl via /go/.
+conclusion: >-
+  Zonder smart-home-hub is dit doosje pas zinvol na <a href="/nl/eerste-stappen-esp32-esphome-homey-pro/">ESPHome en
+  Homey</a>; met hub wordt het een goed tweede project na een Plant Monitor of temperatuursensor.
+structureSkip:
+  - faq
 ---
 
 <nav class="breadcrumb" aria-label="Broodkruimel"><a href="/nl/">Robot educatief</a> · ElectroHobby unboxing</nav>

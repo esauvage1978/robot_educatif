@@ -10,6 +10,7 @@ import { catalogForMarket } from '../lib/marketProducts.mjs';
 import { withBase } from '../lib/siteUrl';
 import { productAffiliateHref } from '../lib/productGoUrl.mjs';
 import { productCutoutRel } from '../lib/productCutout.mjs';
+import { amazonOffer, priceMarket } from '../lib/amazonPriceStore.mjs';
 import ProductBox from './ProductBox.astro';
 
 interface ProductItem {
@@ -26,7 +27,7 @@ interface Props {
 	market?: string;
 	locale?: string;
 	/** `cards` : grille de fiches avec lien affilié, sans tableau. */
-	variant?: 'table' | 'cards';
+	variant?: 'table' | 'cards' | 'rxm';
 	/** Masque les liens Cultura et partenaire (opt-in, false par défaut : rendu inchangé ailleurs). */
 	withoutPartnerShops?: boolean;
 	/** Ancre HTML pour lien « Voir le comparatif » depuis le haut de page. */
@@ -108,9 +109,111 @@ const displayName = (p: any) => p.shortName || p.name;
 
 const showCultura = cfg.showCultura;
 const showPartner = market === 'fr';
+const priceMkt = priceMarket(market) || market;
+const releveShort = (s: string) => String(s || '').split(/\s+/)[0];
+const checkedLabel =
+	locale === 'en' ? 'Checked on' : locale === 'de' ? 'Stand' : locale === 'es' ? 'Consultado el' : locale === 'it' ? 'Rilevato il' : 'Relevé le';
 ---
 
-{flat && variant === 'cards' ? (
+{variant === 'rxm' && products.length > 0 ? (
+<div class="rx rxm-b1" id={anchorId || undefined}>
+	<h3 class="rx-h3">{title}</h3>
+	<div class="tbl-wrap">
+		<table class="rtable rx-t2">
+			<caption class="sr">{title}</caption>
+			<thead>
+				<tr>
+					<th scope="col" style="text-align:left;vertical-align:bottom">
+						<span style="font:800 1rem var(--f-head);color:var(--ink)">{labels.model}</span>
+					</th>
+					{products.map((product) => {
+						const amzUrl = getAmazonUrl(product);
+						const modelHref = getModelHref(product, amzUrl);
+						const imgSrc = productImg(product);
+						const name = displayName(product);
+						return (
+							<th scope="col">
+								<a href={modelHref} target="_blank" rel="nofollow sponsored noopener" data-go="amazon">
+									<img alt="" data-nozoom loading="lazy" src={imgSrc} />
+									<b>{name}</b>
+								</a>
+								{product.displayBadge && <span class="when">{product.displayBadge}</span>}
+							</th>
+						);
+					})}
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<th scope="row">{labels.model}</th>
+					{products.map((p) => (
+						<td>{displayName(p)}</td>
+					))}
+				</tr>
+				<tr>
+					<th scope="row">{labels.age}</th>
+					{products.map((p) => (
+						<td>{p.ages || p.ageRange || '—'}</td>
+					))}
+				</tr>
+				<tr>
+					<th scope="row">{labels.langs}</th>
+					{products.map((p) => {
+						const langs = Array.isArray(p.languages)
+							? p.languages
+							: Array.isArray(p.programming)
+								? p.programming
+								: [];
+						return <td>{langs.join(', ') || '—'}</td>;
+					})}
+				</tr>
+				<tr>
+					<th scope="row">{labels.price}</th>
+					{products.map((p) => {
+						const amzUrl = getAmazonUrl(p);
+						const offer = p.asin ? amazonOffer(priceMkt, p.asin) : null;
+						const label = offer?.label && /\d/.test(offer.label) ? offer.label : priceLabel(p);
+						const date = offer ? releveShort(offer.releve) : '';
+						return (
+							<td>
+								<a class="rx-tlink" href={amzUrl} target="_blank" rel="nofollow sponsored noopener" data-go="amazon">
+									{label}
+								</a>
+								{date && (
+									<span class="when rx-tdate">
+										{checkedLabel} {date}
+									</span>
+								)}
+							</td>
+						);
+					})}
+				</tr>
+				<tr>
+					<th scope="row">{labels.pros}</th>
+					{products.map((p) => {
+						const pros = Array.isArray(p.pros) ? p.pros : [];
+						return <td>{pros.slice(0, 2).join(' • ')}</td>;
+					})}
+				</tr>
+				<tr>
+					<th scope="row">{labels.offers}</th>
+					{products.map((p) => {
+						const amzUrl = getAmazonUrl(p);
+						return (
+							<td>
+								<a class="cta y sm" href={amzUrl} target="_blank" rel="nofollow sponsored noopener" data-go="amazon">
+									<span class="amz">a</span>Amazon
+								</a>
+							</td>
+						);
+					})}
+				</tr>
+			</tbody>
+		</table>
+	</div>
+	{priceMentionText && <p class="when rxm-b1-note">{priceMentionText}</p>}
+</div>
+) : flat && variant === 'cards' ? (
 <Fragment>
 		{title && <h4>{title}</h4>}
 		{products.map((product) => {
