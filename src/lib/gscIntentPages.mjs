@@ -1,4 +1,9 @@
-import { GSC_INTENT_KEYS, GSC_INTENT_PATHS, PICK_UI } from '../data/gscIntentPageConfig.mjs';
+import {
+	GSC_INTENT_KEYS,
+	GSC_INTENT_PATHS,
+	GSC_INTENT_LOCALE_PATCH,
+	PICK_UI,
+} from '../data/gscIntentPageConfig.mjs';
 import { MARKET_CONFIG, marketFromPathname } from './amazonMarket.mjs';
 
 export function normalizePath(pathname) {
@@ -42,6 +47,7 @@ export function gscIntentForPath(pathname) {
 						: path.startsWith('/nl/')
 							? 'nl'
 							: 'en';
+	const patch = GSC_INTENT_LOCALE_PATCH[key]?.[locale];
 	const intent = {
 		key,
 		...base,
@@ -49,6 +55,9 @@ export function gscIntentForPath(pathname) {
 		locale,
 		ui: PICK_UI[locale] || PICK_UI.fr,
 		cfg: MARKET_CONFIG[market] || MARKET_CONFIG.fr,
+		...(patch?.pick ? { pick: patch.pick } : {}),
+		...(patch?.table ? { table: patch.table } : {}),
+		...(patch?.conclusion ? { conclusion: patch.conclusion } : {}),
 	};
 	if (
 		[

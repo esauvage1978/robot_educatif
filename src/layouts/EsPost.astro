@@ -24,6 +24,9 @@ import GscIntentCta from '../components/GscIntentCta.astro';
 import { gscIntentForPath } from '../lib/gscIntentPages.mjs';
 import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
 import { isArticleRefonte } from '../lib/articleRefonte.mjs';
+import { useLotL01RxmVisual } from '../lib/lotL01RxmVisual.mjs';
+import RxmStyles from '../components/rxm/RxmStyles.astro';
+import RxmSprite from '../components/rxm/RxmSprite.astro';
 const fm = Astro.props.frontmatter ?? Astro.props;
 const { title, description, updated } = fm;
 const minutesRead = Number(fm.minutesRead);
@@ -59,6 +62,7 @@ const gscIntent = gscIntentRaw
 	: null;
 const noelHref = NOEL_PATHS.es;
 const faqSchemaMerged = mergeFaqSchema(fm.faq, fm.faqSchema);
+const rxmVisual = useLotL01RxmVisual({ pathname: _n, slug: articleSlug, frontmatter: fm });
 ---
 <html lang="es">
 	<head>
@@ -282,8 +286,9 @@ const faqSchemaMerged = mergeFaqSchema(fm.faq, fm.faqSchema);
 			}
 		}
 		</style>
+		{rxmVisual && <RxmStyles />}
 	</head>
-	<body class:list={['guide-tpl-body', articleRefonte && 'article-refonte--on']}>
+	<body class:list={['guide-tpl-body', articleRefonte && 'article-refonte--on', rxmVisual && 'catalog-pilot']}>
 		<Header />
 		<ArticleTemplateShell
 			lang="es"
@@ -295,6 +300,7 @@ const faqSchemaMerged = mergeFaqSchema(fm.faq, fm.faqSchema);
 			engageUrl={withBase(_n)}
 			engageTitle={fm.shareTitle ?? title}
 			engageDescription={fm.shareDescription ?? description}
+			rxmVisual={rxmVisual}
 		>
 			<Fragment slot="byline">
 				<ArticleByline lang="es" dateText={updated} updated={Boolean(updated)} minutes={readingMinutes} />
@@ -315,15 +321,18 @@ const faqSchemaMerged = mergeFaqSchema(fm.faq, fm.faqSchema);
 			<HubEssentials />
 			{gscIntent && !gscIntent.skipInjectPick && (
 				<Fragment slot="afterPoints">
-					<GscIntentCta config={gscIntent} phase="pick" />
+					<GscIntentCta config={gscIntent} phase="pick" rxmVisual={rxmVisual} />
 				</Fragment>
 			)}
-			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
+			{gscIntent && !gscIntent.skipInjectTable && (
+				<GscIntentCta config={gscIntent} phase="table" rxmVisual={rxmVisual} />
+			)}
 			<slot />
 			{gscIntent && !gscIntent.skipInjectConclusion && (
-				<GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />
+				<GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} rxmVisual={rxmVisual} />
 			)}
 		</ArticleTemplateShell>
 		<Footer />
+		{rxmVisual && <RxmSprite />}
 	</body>
 </html>

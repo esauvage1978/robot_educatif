@@ -8,6 +8,7 @@ import { productAffiliateHref } from '../../lib/productGoUrl.mjs';
 import { productCutoutRel } from '../../lib/productCutout.mjs';
 import RxmIcon from './RxmIcon.astro';
 import { rxmDisplayPrice } from '../../lib/rxmDisplayPrice.mjs';
+import { pageLocaleFromPath } from '../../lib/pageLocaleFromPath.mjs';
 
 interface Props {
 	productId: string;
@@ -37,15 +38,37 @@ const UI: Record<string, Record<string, string>> = {
 		checked: 'Checked on',
 		pros: 'Strengths',
 	},
+	de: {
+		indicative: 'Richtpreis',
+		amazon: 'Tagespreis bei Amazon<br>ansehen',
+		seePrice: 'Preis bei Amazon ansehen',
+		checked: 'Stand',
+		pros: 'Stärken',
+	},
+	es: {
+		indicative: 'Precio orientativo',
+		amazon: 'Ver precio del día<br>en Amazon',
+		seePrice: 'Ver precio en Amazon',
+		checked: 'Consultado el',
+		pros: 'Puntos fuertes',
+	},
+	it: {
+		indicative: 'Prezzo indicativo',
+		amazon: 'Vedi prezzo del giorno<br>su Amazon',
+		seePrice: 'Vedi prezzo su Amazon',
+		checked: 'Rilevato il',
+		pros: 'Punti di forza',
+	},
+	nl: {
+		indicative: 'Richtprijs',
+		amazon: 'Bekijk dagprijs<br>op Amazon',
+		seePrice: 'Bekijk prijs op Amazon',
+		checked: 'Gecontroleerd op',
+		pros: 'Sterke punten',
+	},
 };
 const pathname = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
-const locale =
-	lang ||
-	(pathname.startsWith('/de/')
-		? 'de'
-		: pathname.startsWith('/en/') || pathname.startsWith('/uk/') || pathname.startsWith('/ca/')
-			? 'en'
-			: 'fr');
+const locale = lang || pageLocaleFromPath(pathname);
 const ui = UI[locale] || UI.fr;
 const affiliateMarket = marketProp || marketFromPathname(pathname);
 const finalAsin = String(product.asin || '').trim();
