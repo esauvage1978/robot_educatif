@@ -33,7 +33,9 @@ export function localizedMaillageTitle(href, pagePath, fallback) {
 		}
 	}
 	if (isInvalidAnchorTitle(fallback)) return humanizeUrlPath(normalized);
-	if (/[àâäéèêëïîôùûüç]/i.test(fallback)) return humanizeUrlPath(normalized);
+	if (/\b(Glossaire|domotique|Notre |Mini-ordinateur|Processeur|Voir le prix)\b/i.test(fallback)) {
+		return humanizeUrlPath(normalized);
+	}
 	return fallback;
 }
 

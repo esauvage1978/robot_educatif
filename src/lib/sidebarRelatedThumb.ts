@@ -7,6 +7,7 @@ import { resolveArticleThumbnail, getGeneratedThumbnailPath } from './articleThu
 import { resolveHeroImage } from './contentHeroImage';
 import { getIllustration } from './illustration';
 import { findPair, slugOf } from './i18n.mjs';
+import { detectContentLang } from './maillageLocales.mjs';
 import { withImageVersion } from './imageVersion';
 
 /** Hubs qui ne sont pas des articles : photo réelle déjà publiée. */
@@ -68,16 +69,34 @@ export function resolveRelatedThumbs(
 	const bySlug = new Map(posts.map((p) => [articleSlugFromId(p.id), p]));
 	const byDomSlug = new Map(domotiquePosts.map((p) => [articleSlugFromId(p.id), p]));
 
+	const pageLang = detectContentLang(pathname);
+
 	return related.slice(0, 5).map((item) => {
 		const href = item.href;
+		const hrefLang = detectContentLang(href);
 		let slug = slugFromHref(href);
+		const directThumb = thumbForSlug(slug);
+		if (directThumb && hrefLang === pageLang) {
+			return {
+				href,
+				title: item.title,
+				imgSrc: withImageVersion(directThumb),
+				imgAlt: item.title,
+			};
+		}
 		let post = bySlug.get(slug);
 		let domPost = byDomSlug.get(slug);
-		if (!post && !domPost) {
-			const pair = findPair(href);
-			if (pair?.fr) slug = slugOf(pair.fr);
+		const pair = !post && !domPost ? findPair(href) : undefined;
+		if (!post && !domPost && pair) {
+			const altHref =
+				pair[hrefLang] || (hrefLang === 'en' ? pair.en : undefined) || (pageLang === 'fr' ? pair.fr : undefined);
+			if (altHref) slug = slugOf(altHref);
 			post = bySlug.get(slug);
 			domPost = byDomSlug.get(slug);
+			if (hrefLang !== 'fr' && pageLang !== 'fr' && domPost && pair.fr && slug === slugOf(pair.fr)) {
+				domPost = undefined;
+				post = undefined;
+			}
 		}
 
 		if (domPost?.data.heroImage) {

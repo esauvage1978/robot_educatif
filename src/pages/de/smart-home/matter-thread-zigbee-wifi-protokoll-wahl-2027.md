@@ -1,8 +1,9 @@
 ---
-layout: ../../../layouts/EnPost.astro
+layout: ../../../layouts/DePost.astro
 title: "Matter, Thread, Zigbee oder Wi-Fi 2027: Unterschiede und Protokollwahl"
 description: "Matter, Thread, Zigbee und Wi-Fi 2027 erklärt: Architektur, Einsatzfälle, Border Router und Coordinator. Welches Protokoll zu Home Assistant, Wohnung und…"
 updated: "28. Oktober 2026"
+heroImage: /images/seo/architecture-matter-thread-zigbee-wifi-2027.png
 ---
 
 <section class="re-dom-gear-2027">
@@ -45,7 +46,7 @@ updated: "28. Oktober 2026"
 
 **Matter** = Anwendungsschicht; **Thread/Zigbee** = Mesh-Funk; **Wi-Fi** = Durchsatz für Kameras.
 
-![Homey app — Thread-Netzwerk](/images/domotique/homey/homey-app-reseau-thread.webp)
+![Architektur Matter, Thread, Zigbee und Wi‑Fi 2027](/images/seo/architecture-matter-thread-zigbee-wifi-2027.png)
 
 Szenarien und [100 Projekte](/domotique/configurateur-projet-domotique/), [lokales Zuhause](/domotique/debuter-en-domotique-guide-complet/).
 

@@ -39,12 +39,12 @@ faq:
     answer: >-
       <strong>Home Assistant</strong> on Pi 5 or Green plus a Zigbee stick; delay cloud Wi-Fi gadgets until local
       automations are stable. See <a href="/en/smart-home/begin-smart-home-complete-guide/">begin smart home guide</a>.
-heroImage: /images/seo/architecture-matter-thread-zigbee-wifi-2027.webp
+heroImage: /images/seo/architecture-matter-thread-zigbee-wifi-2027.png
 ---
 
 **Matter**, **Thread**, **Zigbee**, and **Wi-Fi** play different roles in 2027. Matter is an application layer; Thread and Zigbee are mesh radios; Wi-Fi still leads on throughput for cameras and plugs.
 
-![Matter, Thread, Zigbee and Wi-Fi architecture 2027](/images/seo/architecture-matter-thread-zigbee-wifi-2027.webp)
+![Matter, Thread, Zigbee and Wi-Fi architecture 2027](/images/seo/architecture-matter-thread-zigbee-wifi-2027.png)
 
 ## One-line recap
 

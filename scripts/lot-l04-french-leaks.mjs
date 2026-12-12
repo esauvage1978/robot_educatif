@@ -37,18 +37,33 @@ function strip(html) {
 		.replace(/<[^>]+>/g, ' ');
 }
 
+const THUMB_FR = 'blog-thumbnails/glossaire-domotique';
+
 let bad = 0;
 for (const p of LOT_L04_RXM_PATHS) {
 	const lang = langFromPath(p);
 	if (lang === 'fr') continue;
 	const f = path.join(DIST, p.replace(/^\//, '').replace(/\/$/, ''), 'index.html');
 	if (!fs.existsSync(f)) continue;
-	const text = strip(fs.readFileSync(f, 'utf8'));
+	const html = fs.readFileSync(f, 'utf8');
+	const text = strip(html);
 	for (const m of FR_MARKERS) {
 		if (text.includes(m)) {
 			console.log('FR_LEAK', p, m);
 			bad++;
 		}
+	}
+	if (html.includes(THUMB_FR)) {
+		console.log('FR_LEAK', p, `thumbnail:${THUMB_FR}`);
+		bad++;
+	}
+	if (/architecture-matter-thread-zigbee-wifi-2027\.svg/i.test(html)) {
+		console.log('FR_LEAK', p, 'architecture-svg-ref');
+		bad++;
+	}
+	if (/gt-readalso__title[^>]*>Glosario Domotica</i.test(html)) {
+		console.log('FR_LEAK', p, 'glosario-title-slug');
+		bad++;
 	}
 }
 if (!bad) console.log('lot-l04-french-leaks: ok (0 leak)');
