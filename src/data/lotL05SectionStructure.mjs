@@ -146,6 +146,7 @@ export const LOT_L05_INDEX_RELATED = {
 		{ title: 'Sensor de temperatura ESPHome', href: '/es/domotica/esp32-esphome-sensor-temperatura/' },
 		{ title: 'Qué placa ESP32 elegir', href: '/es/domotica/que-placa-esp32-domotica/' },
 		{ title: 'Actualizaciones OTA ESPHome', href: '/es/domotica/actualizaciones-ota-esphome/' },
+		{ title: 'Conecta 4 en Python (1/6)', href: '/es/python-conecta-4-1-cuadricula/' },
 	],
 	'/it/domotica/progetti/': [
 		{ title: 'Sensore temperatura ESPHome', href: '/it/domotica/esp32-esphome-sensore-temperatura/' },
@@ -195,7 +196,7 @@ export const LOT_L05_INDEX_EXTRA_LINKS = {
 		{ href: '/nl/aanbiedingen/elegoo-kerst-sale-2026/', label: 'ELEGOO kerst sale' },
 		{ href: '/nl/aanbiedingen/ecovacs-kerstactie-2026/', label: 'Ecovacs kerstactie' },
 	],
-	'/es/domotica/proyectos/': [{ href: '/es/python-conecta-4-1-cuadricula/', label: 'Python Conecta 4' }],
+	'/es/domotica/proyectos/': [],
 	'/it/domotica/progetti/': [
 		{ href: '/it/python-packaging-pyproject/', label: 'Python packaging pyproject' },
 		{ href: '/it/domotica/aggiornamenti-ota-esphome/', label: 'Aggiornamenti OTA ESPHome' },

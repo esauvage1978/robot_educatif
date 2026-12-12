@@ -33,7 +33,10 @@ export function localizedMaillageTitle(href, pagePath, fallback) {
 		}
 	}
 	if (isInvalidAnchorTitle(fallback)) return humanizeUrlPath(normalized);
-	if (/[àâäéèêëïîôùûüç]/i.test(fallback)) return humanizeUrlPath(normalized);
+	const linkLang = detectContentLang(normalized);
+	if (linkLang === lang && !isInvalidAnchorTitle(fallback)) return fallback;
+	// Titre manifestement dans une autre langue que la cible (ex. FR sur /en/)
+	if (linkLang !== lang && /[àâäéèêëïîôùûüç]/i.test(fallback)) return humanizeUrlPath(normalized);
 	return fallback;
 }
 

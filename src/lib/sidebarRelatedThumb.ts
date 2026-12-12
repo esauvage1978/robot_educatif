@@ -7,7 +7,21 @@ import { resolveArticleThumbnail, getGeneratedThumbnailPath } from './articleThu
 import { resolveHeroImage } from './contentHeroImage';
 import { getIllustration } from './illustration';
 import { findPair, slugOf } from './i18n.mjs';
+import { detectContentLang } from './maillageLocales.mjs';
 import { withImageVersion } from './imageVersion';
+
+/** Photos produit sans texte (évite les vignettes FR générées sur les miroirs ES/DE/IT). */
+const HREF_NEUTRAL_THUMB: Record<string, string> = {
+	'/domotique/quelle-carte-esp32-choisir-domotique/': '/images/products/esp32-c6-devkitc.webp',
+	'/en/smart-home/which-esp32-board-for-smart-home/': '/images/products/esp32-c6-devkitc.webp',
+	'/de/smart-home/welche-esp32-platine-smart-home/': '/images/products/esp32-c6-devkitc.webp',
+	'/es/domotica/que-placa-esp32-domotica/': '/images/products/esp32-c6-devkitc.webp',
+	'/it/domotica/quale-scheda-esp32-domotica/': '/images/products/esp32-c6-devkitc.webp',
+};
+
+function normalizeHref(href: string): string {
+	return href.endsWith('/') ? href : `${href}/`;
+}
 
 /** Hubs qui ne sont pas des articles : photo réelle déjà publiée. */
 const HUB_THUMB: Record<string, string> = {
@@ -70,14 +84,25 @@ export function resolveRelatedThumbs(
 
 	return related.slice(0, 5).map((item) => {
 		const href = item.href;
+		const normHref = normalizeHref(href);
+		const linkLang = detectContentLang(normHref);
+		const neutral = HREF_NEUTRAL_THUMB[normHref];
+		if (neutral && publicExists(neutral)) {
+			return { href, title: item.title, imgSrc: withImageVersion(neutral), imgAlt: item.title };
+		}
 		let slug = slugFromHref(href);
 		let post = bySlug.get(slug);
 		let domPost = byDomSlug.get(slug);
 		if (!post && !domPost) {
 			const pair = findPair(href);
-			if (pair?.fr) slug = slugOf(pair.fr);
-			post = bySlug.get(slug);
-			domPost = byDomSlug.get(slug);
+			if (pair) {
+				const altHref = pair[linkLang as keyof typeof pair] || (linkLang === 'fr' ? pair.fr : undefined);
+				if (altHref) {
+					slug = slugOf(altHref);
+					post = bySlug.get(slug);
+					domPost = byDomSlug.get(slug);
+				}
+			}
 		}
 
 		if (domPost?.data.heroImage) {
