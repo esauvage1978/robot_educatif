@@ -85,4 +85,3 @@ Certaines structures enchaînent : **CyberPi** sur table pour la logique et les 
 
 Si l’ado veut surtout **Linux**, **serveur**, **Python hors robot**, lisez [Raspberry Pi ou kit robot](/raspberry-pi-ou-kit-robot-ado-guide/) : la CyberPi et le **Pi** ne jouent pas le même rôle, même si les mots « carte » et « Python » se croisent.
 
-*Partenaire Amazon — les fiches produit ci-dessus reprennent les liens /go/ et prix datés ; commission possible sur achats éligibles.*

@@ -64,13 +64,11 @@ const FAQ_TITLE: Record<Lang, string> = {
 {answer && (
 	rxmVisual ? (
 		<section id="cat-answer" aria-labelledby="gt-answer-title">
-			<div class="rx">
-				<div class="ans rx-ans">
-					<div class="ans-t">
-						<RxmSectionHeading id="gt-answer-title" title={answer.title ?? L.quickAnswer} icon="ti-watch" variant="y" />
-						<p set:html={answer.html} />
-					</div>
-				</div>
+			<div class="rx rxm-h">
+				<RxmSectionHeading id="gt-answer-title" title={answer.title ?? L.quickAnswer} icon="ti-watch" variant="y" />
+			</div>
+			<div class="gt-prose prose rx-prose rxm-card">
+				<p set:html={answer.html} />
 			</div>
 		</section>
 	) : (
@@ -123,10 +121,29 @@ const FAQ_TITLE: Record<Lang, string> = {
 )}
 
 {concl && (
-	<section class="gt-editorial-conclusion gsc-intent-conclusion" aria-labelledby="article-editorial-conclusion-title">
-		<h2 id="article-editorial-conclusion-title">{concl.title ?? CONCLUSION_TITLE[lang] ?? CONCLUSION_TITLE.fr}</h2>
-		<div class="gt-editorial-conclusion__body" set:html={concl.html} />
-	</section>
+	rxmVisual ? (
+		<section
+			class="gt-editorial-conclusion gsc-intent-conclusion rxm-concl rxm-editorial-concl"
+			aria-labelledby="article-editorial-conclusion-title"
+		>
+			<div class="rx rxm-h">
+				<RxmSectionHeading
+					id="article-editorial-conclusion-title"
+					title={concl.title ?? CONCLUSION_TITLE[lang] ?? CONCLUSION_TITLE.fr}
+					icon="ti-trophy"
+					variant="bx"
+				/>
+			</div>
+			<div class="gt-prose prose rx-prose rxm-card">
+				<div set:html={concl.html} />
+			</div>
+		</section>
+	) : (
+		<section class="gt-editorial-conclusion gsc-intent-conclusion" aria-labelledby="article-editorial-conclusion-title">
+			<h2 id="article-editorial-conclusion-title">{concl.title ?? CONCLUSION_TITLE[lang] ?? CONCLUSION_TITLE.fr}</h2>
+			<div class="gt-editorial-conclusion__body" set:html={concl.html} />
+		</section>
+	)
 )}
 
 {showFaq && (

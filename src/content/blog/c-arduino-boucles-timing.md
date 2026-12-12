@@ -48,9 +48,6 @@ structureSkip:
 
 <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/programmation/arduino-c/">Arduino C</a> · Leçon 4 — boucles et timing</nav>
 
-> **Réponse directe (novembre 2026)** — En robotique, une boucle **`while`** dans **`loop()`** relit les capteurs en continu ; **`delay()`** est simple mais **bloque** tout le programme ; **`millis()`** permet un clignotement ou un bip **sans** figer la lecture des boutons.
-
-![Montage mBot / Arduino pour exercices de timing](/images/products/mbot.webp)
 
 ## Prérequis matériel et logiciel
 

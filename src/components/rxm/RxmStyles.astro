@@ -48,12 +48,14 @@ import { withBase } from '../../lib/siteUrl';
 		height: 120px;
 		object-fit: contain;
 	}
-	.catalog-pilot .gt-prose.gt-prose--rxm-host {
+	.catalog-pilot.catalog-pilot .guide-tpl .gt-body__main .gt-prose.gt-prose--rxm-host {
 		background: transparent !important;
 		box-shadow: none !important;
 		padding: 0 !important;
 		border: 0 !important;
+		border-radius: 0 !important;
 		max-width: none !important;
+		display: block;
 	}
 	.catalog-pilot .rxm-prose-split {
 		display: contents;
@@ -75,13 +77,28 @@ import { withBase } from '../../lib/siteUrl';
 	.catalog-pilot .rxm-outro {
 		margin: 1.25rem 0 2rem;
 	}
+	.catalog-pilot .gt-compare__inner,
+	.catalog-pilot .gt-compare__inner.prose {
+		background: transparent !important;
+		border: 0 !important;
+		box-shadow: none !important;
+		padding: 0 !important;
+	}
 	.catalog-pilot .gt-compare .rxm-b1,
 	.catalog-pilot .gt-compare .gsc-intent-table,
 	.catalog-pilot .gt-compare .gsc-intent-table .rxm-b1,
-	.catalog-pilot .rx .rxm-b1 {
+	.catalog-pilot .gt-compare .rx .rxm-b1,
+	.catalog-pilot .gt-compare .tbl-wrap,
+	.catalog-pilot .gt-compare .rx .tbl-wrap {
 		border: none !important;
 		border-left: none !important;
 		box-shadow: none !important;
+		background: transparent !important;
+	}
+	.catalog-pilot .gt-compare .tbl-wrap::before,
+	.catalog-pilot .gt-compare .rxm-b1::before {
+		display: none !important;
+		content: none !important;
 	}
 	.catalog-pilot .comparison-container {
 		border: none !important;
