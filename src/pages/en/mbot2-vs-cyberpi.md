@@ -1,13 +1,41 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "mBot2 vs CyberPi: a rolling robot or a programmable board?"
-description: "mBot2 or CyberPi from Makeblock: a rolling robot versus a programmable board. Amazon.com prices on 10 November 2026, and which one fits at home or in class."
-updated: "10 November 2026"
+title: 'mBot2 vs CyberPi: a rolling robot or a programmable board?'
+description: >-
+  mBot2 or CyberPi from Makeblock: a rolling robot versus a programmable board. Amazon.com prices on 10 November 2026,
+  and which one fits at home or in class.
+updated: 10 November 2026
 faqSchema:
-  - question: "What is the difference between the mBot2 and the CyberPi?"
-    answer: "The mBot2 is a mobile robot for paths, floor sensors and short demos. The CyberPi is a development board for a console, connected objects and projects that do not need wheels. Both are Makeblock and use mBlock."
-  - question: "What were the Amazon.com prices on 10 November 2026?"
-    answer: "At 06:14 the mBot2 was around $140 (ASIN B0919F9CKS, listing titled ages 10 and up) and the CyberPi learning kit was around $50 (ASIN B0BBZY9L59). Another pack can show a different amount. We do not invent a dollar or pound price."
+  - question: What is the difference between the mBot2 and the CyberPi?
+    answer: >-
+      The mBot2 is a mobile robot for paths, floor sensors and short demos. The CyberPi is a development board for a
+      console, connected objects and projects that do not need wheels. Both are Makeblock and use mBlock.
+  - question: What were the Amazon.com prices on 10 November 2026?
+    answer: >-
+      At 06:14 the mBot2 was around $140 (ASIN B0919F9CKS, listing titled ages 10 and up) and the CyberPi learning kit
+      was around $50 (ASIN B0BBZY9L59). Another pack can show a different amount. We do not invent a dollar or pound
+      price.
+answer30: >-
+  Buy <strong>mBot2</strong> for a rolling demo and floor challenges; buy <strong>CyberPi alone</strong> for tabletop
+  projects, screen UI, and Wi-Fi without a chassis.
+points:
+  - icon: bolt
+    title: Mobility
+    text: mBot2 is a complete rover; CyberPi is the control board — often inside mBot2.
+  - icon: cart
+    title: Check listings
+    text: Confirm pack contents on Amazon — kit vs bare board titles differ.
+  - icon: wifi
+    title: Same mBlock
+    text: Both use mBlock blocks then Python; install once for either device.
+  - icon: child
+    title: Age
+    text: Listing often says 8+ or 10+ — match reading level and patience.
+conclusion: >-
+  Ask what the child wants to show first: a <strong>video of a robot moving</strong> or a <strong>gadget on the
+  desk</strong> — that single answer picks the kit.
+structureSkip:
+  - faq
 ---
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.

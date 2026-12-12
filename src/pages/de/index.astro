@@ -11,6 +11,7 @@ import { withImageVersion } from '../../lib/imageVersion';
 import { amazonDpUrl } from '../../lib/amazonMarket.mjs';
 import { catalogForMarket } from '../../lib/marketProducts.mjs';
 import { DE_PAGES, slugOf } from '../../lib/i18n.mjs';
+import HubGenericFooter from '../../components/article-template/HubGenericFooter.astro';
 
 const TITLE = 'Robot Éducatif: Ratgeber zu Programmierrobotern, Arduino und Raspberry Pi für Kinder';
 const DESCRIPTION = 'Unabhängige Ratgeber für Eltern und Lehrkräfte in Deutschland, Österreich und de. mBot, Arduino-Roboterbausätze, Raspberry Pi: unabhängige Ratgeber für Eltern';
@@ -69,6 +70,7 @@ const rePreload = ['480', '800', '1200'].map((w) => `${withBase(`/images/editori
 				latest={reLatest}
 			/>
 		</main>
+		<HubGenericFooter lang="de" title={TITLE} description={DESCRIPTION} pathname="/de/" />
 		<Footer />
 	</body>
 </html>

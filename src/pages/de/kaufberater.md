@@ -1,8 +1,38 @@
 ---
 layout: ../../layouts/DePost.astro
-title: "Kaufberater: programmierbare Roboter, Raspberry Pi und Smart Home"
-description: "Alle Kaufberater auf einen Blick: Roboter nach Alter, Arduino-Bausätze, RAM des Raspberry Pi 5, Zigbee-Sticks und smarte Steckdosen."
-updated: "23. Oktober 2026"
+title: 'Kaufberater: programmierbare Roboter, Raspberry Pi und Smart Home'
+description: >-
+  Alle Kaufberater auf einen Blick: Roboter nach Alter, Arduino-Bausätze, RAM des Raspberry Pi 5, Zigbee-Sticks und
+  smarte Steckdosen.
+updated: 23. Oktober 2026
+answer30: >-
+  Wählen Sie <strong>einen Einstieg</strong>: Alter (4–14), Budget oder Smart-Home-Zubehör. Ohne Roboters erleichert der
+  <a href="/de/bester-programmierbarer-roboter-fuer-kinder/">Überblick programmierbare Roboter</a> die Orientierung.
+points:
+  - icon: child
+    title: Alter wirklich
+    text: Lesestufe und Ausdauer zählen mehr als die Altersangabe auf der Verpackung.
+  - icon: screen
+    title: Mit oder ohne Bildschirm
+    text: Pfeilroboter für jüngere Kinder; Blöcke und Python später.
+  - icon: cart
+    title: Angebot prüfen
+    text: Amazon-Titel wechseln — mBot und mBot2 vor dem Warenkorb vergleichen.
+  - icon: home
+    title: Raspberry & Zigbee
+    text: Pi-RAM und Zigbee-Stick haben eigene Ratgeber für Home Assistant.
+conclusion: >-
+  Nutzen Sie den Hub als <strong>Landkarte</strong>, dann genau einen Ratgeber — ein gut genutztes Kit schlägt drei halb
+  genutzte.
+faq:
+  - question: Erster Roboters?
+    answer: >-
+      <a href="/de/bester-programmierbarer-roboter-fuer-kinder/">Bester programmierbarer Roboter für Kinder</a> verlinkt
+      alle Altersratgeber.
+  - question: Arduino später?
+    answer: <a href="/de/arduino-roboter-bausatz-fuer-kinder/">Arduino-Roboterbausatz</a> ab etwa 12 Jahren mit Textcode.
+  - question: Weihnachten?
+    answer: <a href="/de/lernroboter-weihnachtsgeschenke-2026/">Lernroboter zu Weihnachten 2026</a> mit Amazon.de-Links.
 ---
 
 Erster Programmierroboter, Arduino-Bausatz, Raspberry Pi oder Smart-Home-Zubehör? Hier finden Sie für jede Kaufentscheidung den passenden Ratgeber.

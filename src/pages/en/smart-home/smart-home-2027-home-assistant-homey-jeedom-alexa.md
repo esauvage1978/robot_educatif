@@ -1,8 +1,48 @@
 ---
 layout: ../../../layouts/EnPost.astro
-title: "Smart home 2027: Home Assistant vs Homey vs Jeedom vs Alexa"
-description: "2027 platform comparison: Home Assistant, Homey Pro, Jeedom and Alexa/Google. Cost, data locality, protocols and ease of use to pick the right hub before…"
-updated: "28 October 2026"
+title: 'Smart home 2027: Home Assistant vs Homey vs Jeedom vs Alexa'
+description: >-
+  2027 platform comparison: Home Assistant, Homey Pro, Jeedom and Alexa/Google. Cost, data locality, protocols and ease
+  of use to pick the right hub before…
+updated: 28 October 2026
+answer30: >-
+  <strong>Home Assistant</strong> for open local control; <strong>Homey</strong> for easier multi-radio daily use;
+  <strong>Jeedom</strong> for plugin-centric setups; <strong>Alexa/Google</strong> when voice beats privacy.
+points:
+  - icon: home
+    title: Local data
+    text: See what runs without mandatory cloud and what needs a US account.
+  - icon: cart
+    title: Total cost
+    text: 'Hub, dongles, optional subscriptions, and install time all count.'
+  - icon: wifi
+    title: Protocols
+    text: 'Match Zigbee, Thread, Matter, and Z-Wave to devices you already own.'
+  - icon: tools
+    title: DIY level
+    text: ESP32 and YAML are not the same effort as a polished consumer app.
+conclusion: >-
+  If you like YAML, MQTT and owning your data, <strong>Home Assistant</strong> (often on a Green or Pi) is still the
+  long-term hub. Choose <strong>Homey Pro</strong> when everyone at home needs a polished app and multi-radio pairing
+  without reading forums. <strong>Jeedom</strong> fits if you already think in plugins and French community docs. Stay
+  on <strong>Alexa or Google</strong> only when voice shortcuts matter more than local control — then add one local hub
+  later for Zigbee devices that refuse the cloud.
+faq:
+  - question: Migrate off Alexa?
+    answer: >-
+      Plan <strong>one room or protocol at a time</strong> (plugs first, then lights). Keep Alexa as a voice front-end
+      while Home Assistant or Homey becomes the source of truth. Our <a
+      href="/en/smart-home/home-assistant-jeedom-homey-which-hub/">hub comparison</a> lists realistic order and
+      downtime.
+  - question: Homey subscription?
+    answer: >-
+      <strong>Homey Pro</strong> runs automations locally without a mandatory Homey Cloud fee. Some third-party apps are
+      paid once or yearly — check the app page before you rely on it for heating or security.
+  - question: Matter in 2027?
+    answer: >-
+      Matter makes <strong>new</strong> accessories easier to pair across ecosystems, but it does not replace
+      coordinators for existing Zigbee or Z-Wave mesh. Treat Matter as a plus when you buy hardware, not as a reason to
+      rip out a working Zigbee stick.
 ---
 
 <section class="re-dom-gear-2027">

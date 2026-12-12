@@ -3,8 +3,6 @@ import HubEssentials from '../components/HubEssentials.astro';
 import '../styles/global.css';
 import '../styles/dark-mobile-surfaces-fix.css';
 import '../styles/article-refonte.css';
-import ArticleQuestionForm from '../components/ArticleQuestionForm.astro';
-import PageRatingWidget from '../components/PageRatingWidget.astro';
 import BaseHead from '../components/BaseHead.astro';
 import StructuredDataFaq from '../components/StructuredDataFaq.astro';
 import Header from '../components/Header.astro';
@@ -21,8 +19,7 @@ import ArticleByline from '../components/ArticleByline.astro';
 import StructuredDataArticle from '../components/StructuredDataArticle.astro';
 import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
 import { guideArticleDates } from '../lib/guideArticleDates.mjs';
-import EditorialReadAlso from '../components/EditorialReadAlso.astro';
-import ShareBarVisuel from '../components/ShareBarVisuel.astro';
+import { mergeFaqSchema, structureFromFrontmatter } from '../lib/articleFrontmatterBlocks.mjs';
 import GscIntentCta from '../components/GscIntentCta.astro';
 import { gscIntentForPath } from '../lib/gscIntentPages.mjs';
 import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
@@ -51,8 +48,17 @@ const reviewPage = reviewPageForPath(_n);
 const isReviewLayout = Boolean(reviewPage?.review);
 const reviewOffer = reviewPage?.offer ?? null;
 const articleRefonte = isArticleRefonte({ slug: articleSlug, pathname: _n, frontmatter: fm });
-const gscIntent = gscIntentForPath(Astro.url.pathname);
+const articleStructure = structureFromFrontmatter(fm);
+const hasEditorialConclusion = Boolean(articleStructure?.conclusion);
+const gscIntentRaw = gscIntentForPath(Astro.url.pathname);
+const gscIntent = gscIntentRaw
+	? {
+			...gscIntentRaw,
+			skipInjectConclusion: hasEditorialConclusion || Boolean(gscIntentRaw.skipInjectConclusion),
+		}
+	: null;
 const noelHref = NOEL_PATHS.es;
+const faqSchemaMerged = mergeFaqSchema(fm.faq, fm.faqSchema);
 ---
 <html lang="es">
 	<head>
@@ -66,7 +72,7 @@ const noelHref = NOEL_PATHS.es;
 			articleSlug={articleSlug}
 		/>
 		<StructuredDataBreadcrumb items={[{ name: 'Inicio', url: '/es/' }, { name: title, url: Astro.url.pathname.endsWith('/') ? Astro.url.pathname : Astro.url.pathname + '/' }]} />
-		<StructuredDataFaq items={fm.faqSchema} />
+		<StructuredDataFaq items={faqSchemaMerged} />
 		<style>
 			main {
 				width: 100%;
@@ -285,6 +291,10 @@ const noelHref = NOEL_PATHS.es;
 			description={description}
 			crumbs={[{ label: 'Inicio', href: '/es/' }, { label: title }]}
 			relatedLinks={hubRelated}
+			structure={articleStructure}
+			engageUrl={withBase(_n)}
+			engageTitle={fm.shareTitle ?? title}
+			engageDescription={fm.shareDescription ?? description}
 		>
 			<Fragment slot="byline">
 				<ArticleByline lang="es" dateText={updated} updated={Boolean(updated)} minutes={readingMinutes} />
@@ -303,20 +313,16 @@ const noelHref = NOEL_PATHS.es;
 				</Fragment>
 			)}
 			<HubEssentials />
-			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
+			{gscIntent && !gscIntent.skipInjectPick && (
+				<Fragment slot="afterPoints">
+					<GscIntentCta config={gscIntent} phase="pick" />
+				</Fragment>
+			)}
 			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
 			<slot />
-			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
-			<Fragment slot="readalso">
-				<EditorialReadAlso />
-			</Fragment>
-			<Fragment slot="engage-row">
-				<ShareBarVisuel url={withBase(_n)} title={title} description={description} lang="es" />
-			</Fragment>
-			<Fragment slot="engage">
-				<PageRatingWidget lang="es" />
-				<ArticleQuestionForm lang="es" pageTitle={title} />
-			</Fragment>
+			{gscIntent && !gscIntent.skipInjectConclusion && (
+				<GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />
+			)}
 		</ArticleTemplateShell>
 		<Footer />
 	</body>

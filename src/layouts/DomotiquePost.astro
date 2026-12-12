@@ -1,8 +1,6 @@
 ---
 import '../styles/global.css';
 import '../styles/article-refonte.css';
-import ArticleQuestionForm from '../components/ArticleQuestionForm.astro';
-import PageRatingWidget from '../components/PageRatingWidget.astro';
 import type { CollectionEntry } from 'astro:content';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
@@ -14,8 +12,7 @@ import { reviewPageForPath } from '../lib/reviewOffers.mjs';
 import StructuredDataArticle from '../components/StructuredDataArticle.astro';
 import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
 import DomotiqueBreadcrumbNav from '../components/DomotiqueBreadcrumbNav.astro';
-import EditorialReadAlso from '../components/EditorialReadAlso.astro';
-import ShareBarVisuel from '../components/ShareBarVisuel.astro';
+import { mergeFaqSchema, structureFromFrontmatter } from '../lib/articleFrontmatterBlocks.mjs';
 import GscIntentCta from '../components/GscIntentCta.astro';
 import { gscIntentForPath } from '../lib/gscIntentPages.mjs';
 import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
@@ -56,7 +53,25 @@ const {
 	minutes,
 	hubContentIllustration = true,
 	articleTheme,
+	answer30,
+	pointsIntro,
+	points,
+	conclusion,
+	faq: faqFrontmatter,
+	structureSkip,
+	shareTitle,
+	shareDescription,
 } = Astro.props;
+
+const articleStructure = structureFromFrontmatter({
+	answer30,
+	pointsIntro,
+	points,
+	conclusion,
+	faq: faqFrontmatter,
+	structureSkip,
+});
+const faqSchemaMerged = mergeFaqSchema(faqFrontmatter, faqSchema);
 const articleRefonte = isArticleRefonte({ slug: articleSlug, pathname: Astro.url.pathname, frontmatter: { articleTheme } });
 const _pp = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
 const _m = /^\/(en|uk|ca|de|it|es|nl)(\/|$)/.exec(_pp);
@@ -82,7 +97,14 @@ const breadcrumbLabel = title.includes(':') ? title.split(':')[0].trim() : title
 const reviewPage = reviewPageForPath(`/domotique/${articleSlug}/`);
 const isReviewLayout = Boolean(reviewPage?.review);
 const reviewOffer = reviewPage?.offer ?? null;
-const gscIntent = gscIntentForPath(Astro.url.pathname);
+const gscIntentRaw = gscIntentForPath(Astro.url.pathname);
+const hasEditorialConclusion = Boolean(articleStructure?.conclusion);
+const gscIntent = gscIntentRaw
+	? {
+			...gscIntentRaw,
+			skipInjectConclusion: hasEditorialConclusion || Boolean(gscIntentRaw.skipInjectConclusion),
+		}
+	: null;
 const noelHref = NOEL_PATHS.fr;
 ---
 
@@ -111,7 +133,7 @@ const noelHref = NOEL_PATHS.fr;
 				{ name: title, url: withBase(`/domotique/${articleSlug}/`) },
 			]}
 		/>
-		<StructuredDataFaq items={faqSchema} />
+		<StructuredDataFaq items={faqSchemaMerged} />
 		<style>
 			main {
 				width: 100%;
@@ -214,6 +236,10 @@ const noelHref = NOEL_PATHS.fr;
 			extraProseClass="article-content"
 			variant={articleRefonte ? 'domotique-refonte' : 'domotique'}
 			proseClass={articleRefonte ? 'guide-tpl--refonte' : undefined}
+			structure={articleStructure}
+			engageUrl={withBase(selfPath)}
+			engageTitle={shareTitle ?? title}
+			engageDescription={shareDescription ?? description}
 		>
 			<Fragment slot="breadcrumb">
 				<div class="gt-breadcrumb">
@@ -246,21 +272,17 @@ const noelHref = NOEL_PATHS.fr;
 					<GuideOfferRail offer={reviewOffer} />
 				</Fragment>
 			)}
-			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
+			{gscIntent && !gscIntent.skipInjectPick && (
+				<Fragment slot="afterPoints">
+					<GscIntentCta config={gscIntent} phase="pick" />
+				</Fragment>
+			)}
 			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
 			<PartenaireNoelEncarts />
 			<slot />
-			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
-			<Fragment slot="readalso">
-				<EditorialReadAlso />
-			</Fragment>
-			<Fragment slot="engage-row">
-				<ShareBarVisuel url={withBase(selfPath)} title={title} description={description} lang={pageLang} />
-			</Fragment>
-			<Fragment slot="engage">
-				<PageRatingWidget lang={pageLang} />
-				<ArticleQuestionForm lang={pageLang} pageTitle={title} />
-			</Fragment>
+			{gscIntent && !gscIntent.skipInjectConclusion && (
+				<GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />
+			)}
 		</ArticleTemplateShell>
 		
 		<Footer />

@@ -1,0 +1,40 @@
+---
+/**
+ * Blocs génériques du modèle pour hubs et pages d'accueil langue (L01) :
+ * « À lire aussi », partage, suivi, notation, formulaire.
+ */
+import '../../styles/guide-template.css';
+import EditorialReadAlso from '../EditorialReadAlso.astro';
+import ArticleTemplateEngage from './ArticleTemplateEngage.astro';
+import { withBase } from '../../lib/siteUrl';
+
+type Lang = 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+
+interface Props {
+	lang?: Lang;
+	title: string;
+	description?: string;
+	/** Chemin public avec slash final. */
+	pathname: string;
+}
+
+const { lang = 'fr', title, description, pathname } = Astro.props;
+const path = pathname.endsWith('/') ? pathname : `${pathname}/`;
+---
+
+<section class="hub-generic-footer guide-tpl guide-tpl--article">
+	<div class="gt-wrap">
+		<section class="gt-readalso gt-readalso--generic">
+			<EditorialReadAlso pathname={path} />
+		</section>
+		<ArticleTemplateEngage lang={lang} url={withBase(path)} title={title} description={description} />
+	</div>
+</section>
+
+<style>
+	.hub-generic-footer {
+		width: 100%;
+		padding: 0 0 2rem;
+		background: var(--page-bg);
+	}
+</style>

@@ -15,6 +15,16 @@ const HUB_THUMB: Record<string, string> = {
 	arduino: '/images/products/arduino-starter-kit.webp',
 };
 
+function categoryThumbForHref(href: string): string | null {
+	if (href.startsWith('/en/smart-home/') || href.startsWith('/domotique/') || href.startsWith('/uk/smart-home/')) {
+		return firstPublic(['/images/products/home-assistant-green.webp']);
+	}
+	if (href.startsWith('/en/') || href.startsWith('/uk/') || href.startsWith('/ca/') || href.startsWith('/de/')) {
+		return firstPublic(['/images/blog-thumbnails/mbot2-vs-cyberpi-comparatif.webp']);
+	}
+	return firstPublic(['/images/blog-thumbnails/mbot-vs-mbot2-comparatif.webp']);
+}
+
 function publicExists(urlPath: string): boolean {
 	const clean = urlPath.split('?')[0].replace(/^\//, '');
 	try {
@@ -113,6 +123,10 @@ export function resolveRelatedThumbs(
 		const found = thumbForSlug(slug);
 		if (found) {
 			return { href, title: item.title, imgSrc: withImageVersion(found), imgAlt: item.title };
+		}
+		const cat = categoryThumbForHref(href);
+		if (cat && publicExists(cat)) {
+			return { href, title: item.title, imgSrc: withImageVersion(cat), imgAlt: item.title };
 		}
 		return { href, title: item.title, imgSrc: '', imgAlt: item.title };
 	});

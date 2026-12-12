@@ -1,21 +1,49 @@
 ---
-title: "Arduino C : boucles et timing (delay vs millis)"
-description: "Boucles for/while, compteurs, et timing en robotique : delay, millis, cadence de capteurs/son, éviter les blocages. 20 exercices corrigés."
-pubDate: 2026-04-02
-updatedDate: "2026-11-02"
-series: "Arduino C"
+title: 'Arduino C : boucles et timing (delay vs millis)'
+description: >-
+  Boucles for/while, compteurs, et timing en robotique : delay, millis, cadence de capteurs/son, éviter les blocages. 20
+  exercices corrigés.
+pubDate: 2026-04-02T00:00:00.000Z
+updatedDate: '2026-11-02'
+series: Arduino C
 seriesOrder: 4
-tags: ["C", "Arduino", "Robotique", "Programmation"]
+tags:
+  - C
+  - Arduino
+  - Robotique
+  - Programmation
 relatedLinks:
-  - title: "Leçon 3 — conditions"
-    href: "/c-arduino-conditions-capteurs-actionneurs/"
-  - title: "Parcours Arduino C"
-    href: "/programmation/arduino-c/"
+  - title: Leçon 3 — conditions
+    href: /c-arduino-conditions-capteurs-actionneurs/
+  - title: Parcours Arduino C
+    href: /programmation/arduino-c/
 categories:
-  - "C"
-  - "Arduino"
-  - "Programmation"
-  - "Débutant"
+  - C
+  - Arduino
+  - Programmation
+  - Débutant
+answer30: >-
+  Sur un robot, une boucle <code>while</code> relit les capteurs en continu ; <code>delay()</code> bloque tout le
+  programme ; <code>millis()</code> permet un clignotement ou un bip <strong>sans</strong> figer les boutons.
+points:
+  - icon: bolt
+    title: delay() simple mais bloquant
+    text: 'Cinq secondes de delay, cinq secondes sans obstacle détecté.'
+  - icon: tools
+    title: millis() pour cadencer
+    text: 'Comparer l’instant courant à la dernière action, sans arrêter loop().'
+  - icon: check
+    title: Compteurs
+    text: for et while pour répéter des mesures ou limiter les essais.
+  - icon: child
+    title: Cours mBot
+    text: Les exercices reprennent ultrason et boutons du robot en salle.
+conclusion: >-
+  Quand <code>millis()</code> est stable, passez aux <a
+  href="/c-arduino-fonctions-modularite-bonnes-pratiques/">fonctions et modularité</a> pour éviter de dupliquer le même
+  code dans loop().
+structureSkip:
+  - faq
 ---
 
 <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/programmation/arduino-c/">Arduino C</a> · Leçon 4 — boucles et timing</nav>
