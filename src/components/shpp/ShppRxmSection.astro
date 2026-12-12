@@ -1,0 +1,32 @@
+---
+import RxmSectionHeading from '../rxm/RxmSectionHeading.astro';
+import { pickRxmProseIcon } from '../../lib/rxmProseIcons.mjs';
+
+interface Props {
+	id?: string;
+	title: string;
+	headingId?: string;
+	rxmVisual?: boolean;
+	sectionIndex?: number;
+}
+
+const { id, title, headingId, rxmVisual = false, sectionIndex = 0 } = Astro.props;
+const [icon, variant] = pickRxmProseIcon(title, sectionIndex);
+const hid = headingId || (id ? id.replace(/^#/, '') : undefined);
+---
+
+{rxmVisual ? (
+	<>
+		<div class="rx rxm-h">
+			<RxmSectionHeading id={hid} title={title} icon={icon} variant={variant} />
+		</div>
+		<div class:list={['gt-prose', 'prose', 'rx-prose', 'rxm-card', 'shpp-rxm-body']} id={id}>
+			<slot />
+		</div>
+	</>
+) : (
+	<section class="shpp-section" id={id}>
+		<h2 id={hid}>{title}</h2>
+		<slot />
+	</section>
+)}

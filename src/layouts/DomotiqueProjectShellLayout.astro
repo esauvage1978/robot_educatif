@@ -1,0 +1,135 @@
+---
+import '../styles/global.css';
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import DomotiqueSubNav from '../components/DomotiqueSubNav.astro';
+import ArticleTemplateShell from '../components/article-template/ArticleTemplateShell.astro';
+import StructuredDataArticle from '../components/StructuredDataArticle.astro';
+import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
+import StructuredDataFaq from '../components/StructuredDataFaq.astro';
+import DomotiqueBreadcrumbNav from '../components/DomotiqueBreadcrumbNav.astro';
+import ArticleByline from '../components/ArticleByline.astro';
+import RxmStyles from '../components/rxm/RxmStyles.astro';
+import RxmSprite from '../components/rxm/RxmSprite.astro';
+import { mergeFaqSchema } from '../lib/articleFrontmatterBlocks.mjs';
+import { withBase } from '../lib/siteUrl';
+import { resolveDomotiqueToolOgImage } from '../lib/toolPageOgImage.mjs';
+import type { ArticleStructureFrontmatter } from '../lib/articleFrontmatterBlocks.mjs';
+
+const DOMOTIQUE_READ_ALSO = [
+	{ title: 'Débuter en domotique', href: '/domotique/debuter-domotique-par-ou-commencer/' },
+	{ title: 'Configurateur de projets', href: '/domotique/configurateur-projet-domotique/' },
+	{ title: 'Meilleur dongle Zigbee', href: '/domotique/meilleur-dongle-zigbee-home-assistant/' },
+	{ title: 'Home Assistant Green vs Pi 5', href: '/domotique/home-assistant-green-vs-raspberry-pi-5/' },
+];
+
+interface Props {
+	title: string;
+	description: string;
+	pubDate: Date;
+	updatedDate?: Date;
+	articlePath: string;
+	breadcrumbLabel: string;
+	structure?: ArticleStructureFrontmatter;
+	faqSchema?: { question: string; answer: string }[];
+	heroImage?: string;
+	shareTitle?: string;
+}
+
+const {
+	title,
+	description,
+	pubDate,
+	updatedDate = new Date('2026-11-17T11:00:00+01:00'),
+	articlePath,
+	breadcrumbLabel,
+	structure,
+	faqSchema = [],
+	heroImage: heroImageProp,
+	shareTitle: shareTitleProp,
+} = Astro.props;
+
+const rxmVisual = true;
+const toolOgImage = heroImageProp ?? resolveDomotiqueToolOgImage(articlePath);
+const articleSlug = articlePath.replace(/^\/(fr\/)?/, '').replace(/\/$/, '');
+const faqSchemaMerged = mergeFaqSchema(structure?.faq, faqSchema);
+const guideRelated = DOMOTIQUE_READ_ALSO.filter((l) => articlePath !== l.href).slice(0, 4);
+
+const breadcrumbJsonLd = [
+	{ name: 'Accueil', url: withBase('/') },
+	{ name: 'Domotique', url: withBase('/domotique/') },
+	{ name: 'Projets domotiques', url: withBase('/domotique/configurateur-projet-domotique/') },
+	{ name: breadcrumbLabel, url: withBase(articlePath) },
+];
+---
+
+<html lang="fr">
+	<head>
+		<BaseHead
+			title={title}
+			description={description}
+			image={toolOgImage}
+			ogType="article"
+			pubDate={pubDate}
+			updatedDate={updatedDate}
+		/>
+		<StructuredDataArticle
+			title={title}
+			description={description}
+			pubDate={pubDate}
+			updatedDate={updatedDate}
+			articleSlug={articleSlug}
+			heroImage={toolOgImage}
+		/>
+		<StructuredDataBreadcrumb items={breadcrumbJsonLd} />
+		<StructuredDataFaq items={faqSchemaMerged} />
+		{rxmVisual && <RxmStyles />}
+	</head>
+	<body class:list={['guide-tpl-body', 'catalog-pilot']}>
+		<Header />
+		<DomotiqueSubNav currentCategory="home-assistant" />
+		<ArticleTemplateShell
+			lang="fr"
+			title={title}
+			description={description}
+			relatedLinks={guideRelated}
+			extraProseClass="article-content shpp-rxm-wrap"
+			variant="domotique"
+			structure={structure}
+			engageUrl={withBase(articlePath)}
+			engageTitle={shareTitleProp ?? title}
+			engageDescription={description}
+			rxmVisual={rxmVisual}
+		>
+			<Fragment slot="breadcrumb">
+				<nav class="gt-breadcrumb" aria-label="Fil d'Ariane">
+					<ol>
+						<li><a href={withBase('/')}>Accueil</a></li>
+						<li><a href={withBase('/domotique/')}>Domotique</a></li>
+						<li>
+							<a href={withBase('/domotique/configurateur-projet-domotique/')}>Projets domotiques</a>
+						</li>
+						<li><a href={withBase(articlePath)} aria-current="page">{breadcrumbLabel}</a></li>
+					</ol>
+				</nav>
+			</Fragment>
+			<Fragment slot="kicker">
+				<span class="category-badge">Projet domotique</span>
+			</Fragment>
+			<Fragment slot="byline">
+				<ArticleByline lang="fr" date={updatedDate ?? pubDate} updated={Boolean(updatedDate)} />
+			</Fragment>
+			{toolOgImage && (
+				<Fragment slot="media">
+					<figure class="domotique-illustration rxm-hero-fig">
+						<img src={withBase(toolOgImage)} alt={title} width="960" height="540" fetchpriority="high" decoding="async" />
+					</figure>
+				</Fragment>
+			)}
+			<slot />
+		</ArticleTemplateShell>
+		{rxmVisual && <RxmSprite />}
+		<Footer />
+	</body>
+</html>

@@ -1,5 +1,6 @@
 ---
 import DomotiqueToolLayout from '../../../layouts/DomotiqueToolLayout.astro';
+import DomotiqueProjectShellLayout from '../../../layouts/DomotiqueProjectShellLayout.astro';
 import SmartHomeProjectDetail from '../../../components/SmartHomeProjectDetail.astro';
 import {
 	PROJECT_SLUGS,
@@ -11,6 +12,8 @@ import { USE_CASES } from '../../../data/smartHomeUseCaseConfigurator.mjs';
 import { withBase } from '../../../lib/siteUrl';
 import { buildSmartHomeProjectSeoTitle } from '../../../lib/pageTitle';
 import { projectMetaDescriptionForSlug } from '../../../lib/projectMetaDescription';
+import { isLotL05ProjectSlug } from '../../../data/lotL05SmartHomeProjectSlugs.mjs';
+import { structureForSmartHomeProject } from '../../../lib/smartHomeProjectArticleStructure.mjs';
 
 export function getStaticPaths() {
 	return PROJECT_SLUGS.map((slug) => ({ params: { slug } }));
@@ -37,24 +40,46 @@ const breadcrumbItems = [
 ];
 const seoTitle = buildSmartHomeProjectSeoTitle(useCase.title);
 const pageDescription = projectMetaDescriptionForSlug(slug, useCase.shortDesc, articlePath);
+const lotL05 = isLotL05ProjectSlug(slug);
+const articleStructure = lotL05 ? structureForSmartHomeProject({ content, useCase }) : undefined;
 ---
 
-<DomotiqueToolLayout
-	title={seoTitle}
-	description={pageDescription}
-	lang="fr"
-	pubDate={pubDate}
-	articlePath={articlePath}
-	hubLabel="Domotique"
-	repairGuide={true}
-	contentProvidesH1={true}
-	skipDefaultBreadcrumb={true}
-	breadcrumbItems={breadcrumbItems}
->
-	<SmartHomeProjectDetail
-		useCase={useCase}
-		content={content}
-		slug={slug}
-		articleUrl={articleUrl}
-	/>
-</DomotiqueToolLayout>
+{lotL05 ? (
+	<DomotiqueProjectShellLayout
+		title={content.h1}
+		description={pageDescription}
+		pubDate={pubDate}
+		articlePath={articlePath}
+		breadcrumbLabel={useCase.title}
+		structure={articleStructure}
+		shareTitle={seoTitle}
+	>
+		<SmartHomeProjectDetail
+			useCase={useCase}
+			content={content}
+			slug={slug}
+			articleUrl={articleUrl}
+			rxmVisual={true}
+		/>
+	</DomotiqueProjectShellLayout>
+) : (
+	<DomotiqueToolLayout
+		title={seoTitle}
+		description={pageDescription}
+		lang="fr"
+		pubDate={pubDate}
+		articlePath={articlePath}
+		hubLabel="Domotique"
+		repairGuide={true}
+		contentProvidesH1={true}
+		skipDefaultBreadcrumb={true}
+		breadcrumbItems={breadcrumbItems}
+	>
+		<SmartHomeProjectDetail
+			useCase={useCase}
+			content={content}
+			slug={slug}
+			articleUrl={articleUrl}
+		/>
+	</DomotiqueToolLayout>
+)}

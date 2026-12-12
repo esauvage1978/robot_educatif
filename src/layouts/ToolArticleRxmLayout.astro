@@ -1,0 +1,101 @@
+---
+import '../styles/global.css';
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import ArticleTemplateShell from '../components/article-template/ArticleTemplateShell.astro';
+import StructuredDataArticle from '../components/StructuredDataArticle.astro';
+import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
+import StructuredDataFaq from '../components/StructuredDataFaq.astro';
+import ArticleByline from '../components/ArticleByline.astro';
+import RxmStyles from '../components/rxm/RxmStyles.astro';
+import RxmSprite from '../components/rxm/RxmSprite.astro';
+import { mergeFaqSchema } from '../lib/articleFrontmatterBlocks.mjs';
+import { withBase } from '../lib/siteUrl';
+import type { ArticleStructureFrontmatter } from '../lib/articleFrontmatterBlocks.mjs';
+
+interface Crumb {
+	label: string;
+	href?: string;
+}
+
+interface Props {
+	title: string;
+	description: string;
+	pubDate: Date;
+	updatedDate?: Date;
+	articlePath: string;
+	lang?: 'fr' | 'en' | 'de' | 'es' | 'it' | 'nl';
+	crumbs: Crumb[];
+	structure?: ArticleStructureFrontmatter;
+	faqSchema?: { question: string; answer: string }[];
+	heroImage?: string;
+	relatedLinks?: { title: string; href: string }[];
+}
+
+const {
+	title,
+	description,
+	pubDate,
+	updatedDate,
+	articlePath,
+	lang = 'fr',
+	crumbs,
+	structure,
+	faqSchema = [],
+	heroImage,
+	relatedLinks,
+} = Astro.props;
+
+const rxmVisual = true;
+const articleSlug = articlePath.replace(/^\/(fr\/)?/, '').replace(/\/$/, '');
+const faqMerged = mergeFaqSchema(structure?.faq, faqSchema);
+const breadcrumbJsonLd = crumbs.map((c, i) => ({
+	name: c.label,
+	url: withBase(c.href ?? (i === crumbs.length - 1 ? articlePath : '/')),
+}));
+---
+
+<html lang={lang}>
+	<head>
+		<BaseHead title={title} description={description} image={heroImage} ogType="article" pubDate={pubDate} updatedDate={updatedDate} />
+		<StructuredDataArticle
+			title={title}
+			description={description}
+			pubDate={pubDate}
+			updatedDate={updatedDate}
+			heroImage={heroImage}
+			articleSlug={articleSlug}
+		/>
+		<StructuredDataBreadcrumb items={breadcrumbJsonLd} />
+		<StructuredDataFaq items={faqMerged} />
+		{rxmVisual && <RxmStyles />}
+	</head>
+	<body class:list={['guide-tpl-body', 'catalog-pilot']}>
+		<Header />
+		<ArticleTemplateShell
+			lang={lang}
+			title={title}
+			description={description}
+			crumbs={crumbs}
+			relatedLinks={relatedLinks}
+			structure={structure}
+			engageUrl={withBase(articlePath)}
+			engageTitle={title}
+			engageDescription={description}
+			rxmVisual={rxmVisual}
+		>
+			<Fragment slot="byline">
+				<ArticleByline lang={lang} date={updatedDate ?? pubDate} updated={Boolean(updatedDate)} />
+			</Fragment>
+			{heroImage && (
+				<Fragment slot="media">
+					<img src={heroImage} alt={title} width="960" height="540" fetchpriority="high" decoding="async" />
+				</Fragment>
+			)}
+			<slot />
+		</ArticleTemplateShell>
+		{rxmVisual && <RxmSprite />}
+		<Footer />
+	</body>
+</html>

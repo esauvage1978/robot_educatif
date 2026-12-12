@@ -1,6 +1,30 @@
 /** @typedef {'line'|'ultrasonic'|'gyro'|'light'} SensorKind */
 /** @typedef {'mbot'|'mbot2'|'both'} RobotTarget */
 
+export const SENSOR_CALIB_STRUCTURE = {
+	answer30:
+		'Filtrez par <strong>robot</strong> et par <strong>capteur</strong> : le tableau donne le symptôme, le réglage mBlock, des valeurs types et le matériel à prévoir. Testez sur tapis propre et batterie chargée.',
+	pointsIntro: 'Les quatre familles de capteurs couvertes ici :',
+	points: [
+		{ icon: 'tools', title: 'Suiveur de ligne', text: 'Quad RGB (mBot2) ou RJ25 (mBot) — seuils et calibrage fond/ligne.' },
+		{ icon: 'bolt', title: 'Ultrason', text: 'Distance bloquée ou incohérente : obstacle, câble, port dans mBlock.' },
+		{ icon: 'check', title: 'Gyro CyberPi', text: 'Dérive d’orientation : calibration et surface plane.' },
+		{ icon: 'child', title: 'Lumière', text: 'Seuils pour éviter faux positifs en salle trop sombre ou trop claire.' },
+	],
+	conclusion:
+		'Si le capteur réagit après calibrage, reprenez l’<a href="/serie-capteur-ultrason-mbot-1-mesurer-distance/">série ultrason</a> ou le <a href="/mblock-depannage-codes-erreurs-mbot-arduino/">dépannage mBlock</a>. Sinon, vérifiez câble RJ25 et firmware CyberPi.',
+	faq: [
+		{
+			question: 'Le tableau couvre-t-il mBot et mBot2 ?',
+			answer: 'Oui : filtrez par robot en tête de tableau. Les réglages RJ25 concernent surtout mBot ; le Quad RGB et le gyro CyberPi ciblent mBot2.',
+		},
+		{
+			question: 'Faut-il recalibrer à chaque cours ?',
+			answer: 'Un contrôle rapide sur tapis propre suffit. Recalibrez le suiveur de ligne si l’éclairage de la salle a changé ou après transport du robot.',
+		},
+	],
+};
+
 export const SENSOR_CALIB_PAGE = {
 	title: 'Capteur mBot / mBot2 ne marche pas : étalonnage et dépannage',
 	description:

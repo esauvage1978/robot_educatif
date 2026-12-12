@@ -1,0 +1,117 @@
+---
+import AffiliateDisclosure from '../AffiliateDisclosure.astro';
+import RxmIcon from './RxmIcon.astro';
+import { withBase } from '../../lib/siteUrl';
+import { rxmDisplayPrice } from '../../lib/rxmDisplayPrice.mjs';
+import { PRODUCTS } from '../../data/smartHomeUseCaseConfigurator.mjs';
+
+interface MaterielLine {
+	productId: string;
+	label: string;
+	note?: string;
+	buyUrl: string;
+	image?: string;
+}
+
+interface Props {
+	lines: MaterielLine[];
+	catLabel?: string;
+	market?: string;
+}
+
+const { lines, catLabel = 'domotique', market = 'fr' } = Astro.props;
+const items = lines
+	.map((line) => {
+		const p = PRODUCTS[line.productId];
+		if (!p) return null;
+		const asin = String(p.asin || '').trim();
+		const disp = rxmDisplayPrice({ market, productId: line.productId, asin });
+		const hasPrice = disp?.label && /\d/.test(disp.label);
+		const href = line.buyUrl.startsWith('/') ? withBase(line.buyUrl) : line.buyUrl;
+		return {
+			id: line.productId,
+			brand: p.brand ? `<b>${p.brand}</b>` : '<b>Matériel projet</b>',
+			name: line.label || p.label || p.name,
+			image: line.image || p.image || '/images/products/placeholder.webp',
+			alt: line.label || p.label,
+			forWho: line.note || `Composant du profil recommandé pour ${catLabel}.`,
+			strengths: 'Prix et lien vérifiés pour ce cas d’usage documenté sur le site.',
+			toKnow: 'Confirmez la référence exacte sur la fiche avant commande.',
+			href,
+			hasPrice,
+			priceLabel: disp?.label || '',
+			date: disp?.date || '',
+		};
+	})
+	.filter(Boolean);
+---
+
+{items.length > 0 && (
+	<section class="gt-products shpp-rxm-gear" aria-labelledby="shpp-rxm-gear-title">
+		<div class="rx rxm-h">
+			<h2 class="st v" id="shpp-rxm-gear-title">
+				<span class="st-bubble"><RxmIcon name="ti-cart" /></span>
+				<span class="st-band">Matériel clé pour réaliser ce projet</span>
+				<svg class="sparks" viewBox="0 0 20 28" aria-hidden="true"><use href="#rxc-ti-sparks" /></svg>
+			</h2>
+		</div>
+		<AffiliateDisclosure variant="compact" locale="fr" />
+		<div class:list={['rx', 'rx-cq', 'rxm-prods']}>
+			<div class:list={['cmp', 'rx-picks', `rxm-n${items.length}`]}>
+				{items.map((item, index) => {
+					const cardVar = index % 2 === 1 ? 'v' : '';
+					return (
+						<article class:list={['cmp-c', cardVar, 'rx-hcard']} id={item.id}>
+							<div class="brand" set:html={item.brand} />
+							<h3 class="pname">{item.name}</h3>
+							<div class="cmp-body">
+								<img
+									src={withBase(item.image)}
+									alt={item.alt}
+									width="600"
+									height="600"
+									loading="lazy"
+									decoding="async"
+									data-nozoom
+								/>
+								<div class="feat">
+									<div>
+										<h5><RxmIcon name="i-kid" /><span>À quoi ça sert ?</span></h5>
+										<p>{item.forWho}</p>
+									</div>
+									<div>
+										<h5><RxmIcon name="i-star" /><span>Atout</span></h5>
+										<p>{item.strengths}</p>
+									</div>
+									<div>
+										<h5><RxmIcon name="i-info" /><span>À savoir</span></h5>
+										<p>{item.toKnow}</p>
+									</div>
+								</div>
+							</div>
+							<div class="cmp-foot">
+								{item.hasPrice && (
+									<>
+										<span class="price">
+											<RxmIcon name="i-tag" />
+											<span>
+												<b>{item.priceLabel}</b>
+												<small>sur Amazon.fr</small>
+											</span>
+										</span>
+										{item.date && <span class="when">Relevé le {item.date}</span>}
+									</>
+								)}
+								<a class="cta v" href={item.href} target="_blank" rel="sponsored nofollow noopener" data-go="amazon">
+									<RxmIcon name="i-cart" />
+									<span>{item.hasPrice ? 'Voir l’offre sur Amazon' : 'Voir le prix sur Amazon'}</span>
+									<RxmIcon name="i-cr" />
+								</a>
+							</div>
+						</article>
+					);
+				})}
+			</div>
+		</div>
+	</section>
+)}

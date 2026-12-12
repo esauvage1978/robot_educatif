@@ -6,6 +6,27 @@ export const PARCOURS_PAGE = {
 		'Chaque case correspond à une séance d’environ 1 h (ajustez selon votre niveau). Cochez au fil de l’eau : la progression est enregistrée dans votre navigateur. Prévoyez un robot Makeblock par binôme à partir de la semaine 2 : le calculateur budget classe aide à estimer le coût matériel.',
 };
 
+export const PARCOURS_STRUCTURE = {
+	answer30:
+		'En <strong>six semaines</strong>, alternez Scratch sans robot (semaine 1), mBlock + mBot (2–3), puis Python dans mBlock et au terminal (4–6). Cochez les cases : la progression reste dans le navigateur.',
+	pointsIntro: 'Avant de lancer le parcours en classe ou en club :',
+	points: [
+		{ icon: 'child', title: 'Semaine 1 sans robot', text: 'Scratch seul pour poser boucles et variables avant le matériel.' },
+		{ icon: 'tools', title: 'mBlock installé', text: 'Vérifier mBlock 5 sur les PC ou tablettes utilisés en séance.' },
+		{ icon: 'cart', title: 'Robots en binôme', text: 'Prévoir un mBot ou mBot2 par binôme à partir de la semaine 2.' },
+		{ icon: 'check', title: 'Python en fin', text: 'Les semaines 5–6 basculent vers le terminal : adapter le rythme si besoin.' },
+	],
+	conclusion:
+		'À la fin des six semaines, les élèves ont vu Scratch, le robot Makeblock et les bases Python texte. Choisissez un <a href="/10-projets-mbot-gratuits-classe-faciles/">projet mBot</a> ou le <a href="/programmation/python/">parcours Python du site</a> pour la suite.',
+	faq: [
+		{
+			question: 'Faut-il un robot dès la semaine 1 ?',
+			answer:
+				'Non : la semaine 1 reste sur Scratch, sans robot. Les séances avec mBot commencent en semaine 2 ; le parcours suppose un accès à mBlock et, idéalement, un mBot ou mBot2 pour les activités capteurs des semaines 2 à 6.',
+		},
+	],
+};
+
 export const PARCOURS_FAQ = [
 	{
 		question: 'Faut-il un robot dès la semaine 1 ?',

@@ -30,5 +30,9 @@ export const LOT42_PRESERVED_LINKS = {
 	'capteur-vibration-bris-vitre-zigbee': [
 		{ href: '/domotique/projets/detecteur-fuite-eau-zigbee-alerte/', label: 'Détecteur de fuite d’eau Zigbee' },
 		{ href: '/go/az-fr-3564f16787/', label: 'Fiche produit partenaire (Amazon)' },
+		{ href: '/go/az-fr-7caa6fe4ac/', label: 'Fiche produit partenaire (Amazon)' },
+	],
+	'alerte-lave-linge': [
+		{ href: '/go/az-fr-0ebd9161a2/', label: 'Fiche produit partenaire (Amazon)' },
 	],
 };

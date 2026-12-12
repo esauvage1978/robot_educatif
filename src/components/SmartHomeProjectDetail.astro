@@ -16,15 +16,18 @@ import { withBase } from '../lib/siteUrl';
 import { amazonSearchUrl } from '../lib/amazonAffiliate.mjs';
 import { LOT42_PRESERVED_LINKS } from '../data/lot42PreservedLinks.mjs';
 import { LOT42_USE_CASE_IDS } from '../data/lot42SmartHomeContent.mjs';
+import ShppRxmSection from './shpp/ShppRxmSection.astro';
+import SmartHomeProjectRxmCards from './rxm/SmartHomeProjectRxmCards.astro';
 
 interface Props {
 	useCase: (typeof USE_CASES)[number];
 	content: NonNullable<ReturnType<typeof import('../data/smartHomeProjectContent.mjs').getProjectPageContent>>;
 	slug: string;
 	articleUrl: string;
+	rxmVisual?: boolean;
 }
 
-const { useCase, content, slug, articleUrl } = Astro.props;
+const { useCase, content, slug, articleUrl, rxmVisual = false } = Astro.props;
 const useCaseJson = JSON.stringify(useCase);
 
 const techDefault = useCase.techOptions?.[0]?.id ?? null;
@@ -69,7 +72,6 @@ const guidesByEco = Object.fromEntries(
 );
 const guidesJson = JSON.stringify(guidesByEco);
 
-const preservedLinks = LOT42_PRESERVED_LINKS[useCase.id] ?? [];
 const lot42Project = LOT42_USE_CASE_IDS.includes(useCase.id);
 const wiringSteps =
 	typeof useCase.wiring === 'function'
@@ -111,6 +113,17 @@ const amazonFallbackUrl = amazonSearchUrl('fr', useCase.keywords ?? useCase.titl
 const catLabel = USE_CASE_CATEGORIES.find((c) => c.id === useCase.category)?.label ?? useCase.category;
 
 const recommandTierBill = tierBills.find((t) => t.tier.id === 'recommande')?.bill ?? tierBills[0]?.bill;
+const preserveAffiliateHrefs = [...new Set(
+	tierBills.flatMap((t) => (t.bill?.lines ?? []).map((l) => l.buyUrl).filter((u) => u && u.includes('/go/'))),
+)];
+const preservedLinksBase = LOT42_PRESERVED_LINKS[useCase.id] ?? [];
+const preservedLinks = [
+	...preservedLinksBase,
+	...preserveAffiliateHrefs
+		.filter((href) => !preservedLinksBase.some((l) => l.href === href))
+		.map((href) => ({ href, label: 'Fiche produit partenaire (Amazon)' })),
+];
+
 const topMaterielLines = (() => {
 	if (!recommandTierBill) return [];
 	const mains = recommandTierBill.lines.filter((l) => l.role === 'main');
@@ -159,21 +172,25 @@ const techArticleJson = {
 <div class="shpp-shell">
 <div class="shpp-main">
 <div class="shpp-header" id="section-presentation">
-	<nav class="breadcrumb" aria-label="Fil d'Ariane">
-		<a href={withBase('/')}>Accueil</a>
-		<span aria-hidden="true"> · </span>
-		<a href={withBase('/domotique/')}>Domotique</a>
-		<span aria-hidden="true"> · </span>
-		<a href={withBase('/domotique/configurateur-projet-domotique/')}>Projets domotiques</a>
-		<span aria-hidden="true"> · </span>
-		<span>{useCase.title}</span>
-	</nav>
-	<h1>{content.h1}</h1>
-	<p class="shpp-geo">
-		{content.geoAnswer} Retrouvez d’autres scénarios dans le{' '}
-		<a href={withBase('/domotique/configurateur-projet-domotique/')}>configurateur de projets domotiques</a> et le hub{' '}
-		<a href={withBase('/domotique/')}>domotique</a>.
-	</p>
+	{!rxmVisual && (
+		<>
+			<nav class="breadcrumb" aria-label="Fil d'Ariane">
+				<a href={withBase('/')}>Accueil</a>
+				<span aria-hidden="true"> · </span>
+				<a href={withBase('/domotique/')}>Domotique</a>
+				<span aria-hidden="true"> · </span>
+				<a href={withBase('/domotique/configurateur-projet-domotique/')}>Projets domotiques</a>
+				<span aria-hidden="true"> · </span>
+				<span>{useCase.title}</span>
+			</nav>
+			<h1>{content.h1}</h1>
+			<p class="shpp-geo">
+				{content.geoAnswer} Retrouvez d’autres scénarios dans le{' '}
+				<a href={withBase('/domotique/configurateur-projet-domotique/')}>configurateur de projets domotiques</a> et le hub{' '}
+				<a href={withBase('/domotique/')}>domotique</a>.
+			</p>
+		</>
+	)}
 
 	{intro && (
 		<div class="shpp-intro-block">
@@ -212,7 +229,25 @@ const techArticleJson = {
 	</div>
 </div>
 
-{topMaterielLines.length > 0 && (
+{rxmVisual && topMaterielLines.length > 0 && (
+	<>
+		<SmartHomeProjectRxmCards
+			lines={topMaterielLines.map((line) => ({
+				productId: line.productId,
+				label: line.label,
+				note: line.note,
+				buyUrl: line.buyUrl,
+			}))}
+			catLabel={catLabel}
+			market="fr"
+		/>
+		<p class="shpp-top-materiel-anchor">
+			<a href="#materiel">{content.materielAnchor ?? '↓ Voir la liste complète du matériel et le câblage'}</a>
+		</p>
+	</>
+)}
+
+{!rxmVisual && topMaterielLines.length > 0 && (
 	<section class="shpp-top-materiel" id="re-top-aff-cta" aria-labelledby="shpp-top-materiel-title">
 		<h2 id="shpp-top-materiel-title">⚡ Matériel clé pour réaliser ce projet</h2>
 		<p class="shpp-top-materiel-lead">
@@ -242,8 +277,7 @@ const techArticleJson = {
 	</section>
 )}
 
-<section class="shpp-section" id="section-resultat">
-	<h2>Résultat attendu</h2>
+<ShppRxmSection id="section-resultat" title="Résultat attendu" rxmVisual={rxmVisual} sectionIndex={0}>
 	<ul>
 		{content.expectedOutcomes.map((o) => (
 			<li>{o}</li>
@@ -262,10 +296,9 @@ const techArticleJson = {
 			<p>{s.description}</p>
 		</article>
 	))}
-</section>
+</ShppRxmSection>
 
-<section class="shpp-section" id="section-prerequis">
-	<h2>Prérequis et compatibilité</h2>
+<ShppRxmSection id="section-prerequis" title="Prérequis et compatibilité" rxmVisual={rxmVisual} sectionIndex={1}>
 	<table class="tableau empile">
 		<tbody>
 			{content.prerequisites.map((p) => (
@@ -277,7 +310,7 @@ const techArticleJson = {
 	<ul>{content.incompatibilities.map((i) => <li>{i}</li>)}</ul>
 	<h3>{content.prePurchaseTitle ?? 'Avant achat (multimètre / visuel)'}</h3>
 	<ul>{content.prePurchaseChecks.map((c) => <li>{c}</li>)}</ul>
-</section>
+</ShppRxmSection>
 
 <SmartHomeProjectInlineConfigurator useCaseId={useCase.id} useCaseJson={useCaseJson} />
 
@@ -289,8 +322,7 @@ const techArticleJson = {
 		: 'Maintenant que vous avez identifié les composants adaptés à votre installation, voyons comment la commande circule depuis votre smartphone jusqu’à l’équipement, puis comment raccorder chaque borne en sécurité.'}
 </p>
 
-<section class="shpp-section" id="section-fonctionnement">
-	<h2>Comment fonctionne ce système ?</h2>
+<ShppRxmSection id="section-fonctionnement" title="Comment fonctionne ce système ?" rxmVisual={rxmVisual} sectionIndex={2}>
 	<ol class="shpp-func-points" data-shpp-func-points>
 		{guide.functionalPoints.map((pt) => (
 			<li>{pt}</li>
@@ -302,12 +334,11 @@ const techArticleJson = {
 		<div class="shpp-ref-svg-wrap" data-shpp-functional-svg set:html={guide.functionalSvg} />
 		<button type="button" class="shpp-btn" data-shpp-zoom-functional>Agrandir le schéma</button>
 	</div>
-</section>
+</ShppRxmSection>
 
 <script type="application/json" id="shpp-guides-json" set:html={guidesJson} />
 
-<section class="shpp-section" id="materiel">
-	<h2>Matériel nécessaire — 3 profils budget</h2>
+<ShppRxmSection id="materiel" title="Matériel nécessaire — 3 profils budget" rxmVisual={rxmVisual} sectionIndex={3}>
 	{tierBills.map(({ tier, bill }) => (
 		<div class="shpp-tier-block">
 			<h3>{tier.label}</h3>
@@ -332,30 +363,30 @@ const techArticleJson = {
 			<p class="shpp-tier-total">Total {tier.label} : {bill!.meta.budgetText}</p>
 		</div>
 	))}
-	<h3>Fiches produits clés</h3>
-	<p class="shpp-amazon-fallback">
-		<a href={amazonFallbackUrl} rel="sponsored nofollow noopener" target="_blank">
-			Vérifier les prix du jour sur Amazon (recherche « {useCase.title.slice(0, 40)}… »)
-		</a>
-	</p>
-	{tierBills[0]?.bill?.lines.slice(0, 3).map((line) => {
-		const p = PRODUCTS[line.productId];
-		return (
-			<article class="shpp-product-card">
-				<h4>{line.label}</h4>
-				<p>{line.note || useCase.mainRole}</p>
-				<p><strong>{line.priceExact ? 'Prix Amazon' : 'Estimation'} :</strong> {line.unitText} / u.</p>
-				<p>Compatibilité vérifiée pour ce cas d'usage ({catLabel}).</p>
-				<a class="shpp-buy" href={line.buyUrl} rel="sponsored nofollow noopener" target="_blank">
-					{line.buyUrl.includes('amazon') ? 'Vérifier le prix sur Amazon' : 'Voir ce produit'}
+	{!rxmVisual && (
+		<>
+			<h3>Fiches produits clés</h3>
+			<p class="shpp-amazon-fallback">
+				<a href={amazonFallbackUrl} rel="sponsored nofollow noopener" target="_blank">
+					Vérifier les prix du jour sur Amazon (recherche « {useCase.title.slice(0, 40)}… »)
 				</a>
-			</article>
-		);
-	})}
-</section>
+			</p>
+			{tierBills[0]?.bill?.lines.slice(0, 3).map((line) => (
+				<article class="shpp-product-card">
+					<h4>{line.label}</h4>
+					<p>{line.note || useCase.mainRole}</p>
+					<p><strong>{line.priceExact ? 'Prix Amazon' : 'Estimation'} :</strong> {line.unitText} / u.</p>
+					<p>Compatibilité vérifiée pour ce cas d'usage ({catLabel}).</p>
+					<a class="shpp-buy" href={line.buyUrl} rel="sponsored nofollow noopener" target="_blank">
+						{line.buyUrl.includes('amazon') ? 'Vérifier le prix sur Amazon' : 'Voir ce produit'}
+					</a>
+				</article>
+			))}
+		</>
+	)}
+</ShppRxmSection>
 
-<section class="shpp-section shpp-budget" id="section-budget">
-	<h2>Budget du projet</h2>
+<ShppRxmSection id="section-budget" title="Budget du projet" rxmVisual={rxmVisual} sectionIndex={4}>
 	<p>Récapitulatif pour le profil <strong>Recommandé</strong> (1 unité) :</p>
 	<ul class="shpp-budget-lines" data-shpp-budget-static>
 		{tierBills.find((t) => t.tier.id === 'recommande')?.bill && (
@@ -370,10 +401,14 @@ const techArticleJson = {
 		<button type="button" class="shpp-btn" data-shpp-copy-list>Copier ma liste de matériel</button>
 		<button type="button" class="shpp-btn shpp-btn--secondary" data-shpp-print>Imprimer / Export PDF</button>
 	</div>
-</section>
+</ShppRxmSection>
 
-<section class="shpp-section" id="section-schema">
-	<h2>{content.schemaHeading ?? 'Schéma électrique & tableau bornier'}</h2>
+<ShppRxmSection
+	id="section-schema"
+	title={content.schemaHeading ?? 'Schéma électrique & tableau bornier'}
+	rxmVisual={rxmVisual}
+	sectionIndex={5}
+>
 	<p>{content.safetyNote}</p>
 	<p class="shpp-schema-lead">
 		{content.schemaLead ??
@@ -401,10 +436,9 @@ const techArticleJson = {
 			))}
 		</tbody>
 	</table>
-</section>
+</ShppRxmSection>
 
-<section class="shpp-section" id="section-tutoriel">
-	<h2>Tutoriel étape par étape (8 étapes)</h2>
+<ShppRxmSection id="section-tutoriel" title="Tutoriel étape par étape (8 étapes)" rxmVisual={rxmVisual} sectionIndex={6}>
 	<p class="shpp-editorial-bridge">
 		{content.tutorialBridge ??
 			'Vous avez visualisé les schémas : enchaînons avec la mise en œuvre concrète, étape par étape, avec contrôles et points de vigilance à chaque fois.'}
@@ -458,10 +492,9 @@ const techArticleJson = {
 			)}
 		</article>
 	))}
-</section>
+</ShppRxmSection>
 
-<section class="shpp-section" id="section-logiciel">
-	<h2>Configuration smartphone &amp; logiciel</h2>
+<ShppRxmSection id="section-logiciel" title="Configuration smartphone &amp; logiciel" rxmVisual={rxmVisual} sectionIndex={7}>
 	{content.softwarePaths ? (
 		<div class="shpp-sw-paths">
 			{content.softwarePaths.map((path) => (
@@ -523,10 +556,9 @@ const techArticleJson = {
 	</div>
 		</>
 	)}
-</section>
+</ShppRxmSection>
 
-<section class="shpp-section" id="section-home-assistant">
-	<h2>YAML sécurisé (Home Assistant)</h2>
+<ShppRxmSection id="section-home-assistant" title="YAML sécurisé (Home Assistant)" rxmVisual={rxmVisual} sectionIndex={8}>
 	<h3>Intégrations</h3>
 	<ul>{content.haIntegrations.map((i) => <li>{i}</li>)}</ul>
 	<h3>Exemple d’automatisation commentée</h3>
@@ -534,10 +566,9 @@ const techArticleJson = {
 	<button type="button" class="shpp-btn" data-shpp-copy-yaml>Copier le YAML</button>
 	<h3>Paramètres expliqués</h3>
 	<ul>{content.yamlNotes.map((n) => <li>{n}</li>)}</ul>
-</section>
+</ShppRxmSection>
 
-<section class="shpp-section" id="section-automatisations">
-	<h2>Automatisations utiles</h2>
+<ShppRxmSection id="section-automatisations" title="Automatisations utiles" rxmVisual={rxmVisual} sectionIndex={9}>
 	{content.automations.map((a) => (
 		<article class="shpp-auto">
 			<h3>{a.title}</h3>
@@ -546,10 +577,9 @@ const techArticleJson = {
 			<p><strong>Capteurs / actionneurs :</strong> {a.devices}</p>
 		</article>
 	))}
-</section>
+</ShppRxmSection>
 
-<section class="shpp-section" id="section-depannage">
-	<h2>Problèmes fréquents</h2>
+<ShppRxmSection id="section-depannage" title="Problèmes fréquents" rxmVisual={rxmVisual} sectionIndex={10}>
 	<table class="tableau empile">
 		<thead><tr><th>Symptôme</th><th>Causes</th><th>Vérifications</th><th>Solution</th></tr></thead>
 		<tbody>
@@ -579,22 +609,23 @@ const techArticleJson = {
 			</>
 		)}
 	</p>
-</section>
+</ShppRxmSection>
 
-<section class="shpp-section" id="section-faq">
-	<h2>FAQ spécifique</h2>
-	<div class="shpp-faq-list">
-		{content.faq.map((item) => (
-			<div class="shpp-faq-item">
-				<h3>{item.question}</h3>
-				<p>{item.answer}</p>
-			</div>
-		))}
-	</div>
-</section>
+{!rxmVisual && (
+	<section class="shpp-section" id="section-faq">
+		<h2>FAQ spécifique</h2>
+		<div class="shpp-faq-list">
+			{content.faq.map((item) => (
+				<div class="shpp-faq-item">
+					<h3>{item.question}</h3>
+					<p>{item.answer}</p>
+				</div>
+			))}
+		</div>
+	</section>
+)}
 
-<section class="shpp-section" id="section-glossaire">
-	<h2>Glossaire du projet</h2>
+<ShppRxmSection id="section-glossaire" title="Glossaire du projet" rxmVisual={rxmVisual} sectionIndex={11}>
 	<dl class="shpp-glossary">
 		{content.glossary ? (
 			content.glossary.map((g) => (
@@ -615,10 +646,9 @@ const techArticleJson = {
 			</>
 		)}
 	</dl>
-</section>
+</ShppRxmSection>
 
-<section class="shpp-section" id="section-maillage">
-	<h2>Projets complémentaires</h2>
+<ShppRxmSection id="section-maillage" title="Projets complémentaires" rxmVisual={rxmVisual} sectionIndex={12}>
 	{preservedLinks.length > 0 && (
 		<p class="shpp-preserved-links">
 			Guides associés (historique éditorial) :{' '}
@@ -643,7 +673,7 @@ const techArticleJson = {
 		Tutoriel détaillé :{' '}
 		<a href={withBase(useCase.tutorialHref)}>{useCase.tutorialLabel}</a>
 	</p>
-</section>
+</ShppRxmSection>
 </div>
 </div>
 

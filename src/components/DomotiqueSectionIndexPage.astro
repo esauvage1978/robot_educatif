@@ -1,5 +1,7 @@
 ---
 import DomotiqueToolLayout from '../layouts/DomotiqueToolLayout.astro';
+import ToolArticleRxmLayout from '../layouts/ToolArticleRxmLayout.astro';
+import { LOT_L05_INDEX_EXTRA_LINKS, LOT_L05_SECTION_STRUCTURE } from '../data/lotL05SectionStructure.mjs';
 import {
 	articlePathForSection,
 	buildSectionIndexItems,
@@ -45,8 +47,58 @@ const affiliate =
 						: 'Some links are affiliate links (Amazon and partners). As an Amazon Associate I earn from qualifying purchases.';
 const home =
 	lang === 'fr' ? '/' : lang === 'nl' ? '/nl/' : `/${lang}/`;
+const pageLang = (lang === 'fr' ? 'fr' : lang === 'de' ? 'de' : lang === 'it' ? 'it' : lang === 'es' ? 'es' : lang === 'nl' ? 'nl' : 'en') as
+	| 'fr'
+	| 'en'
+	| 'de'
+	| 'es'
+	| 'it'
+	| 'nl';
+const normalizedPath = articlePath.endsWith('/') ? articlePath : `${articlePath}/`;
+const rxmStructure = section === 'esp32-projects' ? LOT_L05_SECTION_STRUCTURE[normalizedPath] : undefined;
+const indexExtras = LOT_L05_INDEX_EXTRA_LINKS[normalizedPath] ?? [];
+const crumbs = [
+	{ label: lang === 'fr' ? 'Accueil' : 'Home', href: home },
+	{ label: hubLabel, href: hubPath },
+	{ label: copy.title },
+];
 ---
 
+{rxmStructure ? (
+	<ToolArticleRxmLayout
+		title={copy.title}
+		description={copy.description}
+		pubDate={pubDate}
+		articlePath={normalizedPath}
+		lang={pageLang}
+		crumbs={crumbs}
+		structure={rxmStructure}
+	>
+		<p>{copy.lead}</p>
+		<p>
+			<a href={withBase(hubPath)}>{copy.hubLabel}</a>
+		</p>
+		<p class="affiliate-disclosure">{affiliate}</p>
+		<ol class="section-index-list">
+			{items.map((item) => (
+				<li>
+					<a href={withBase(item.href)}>{item.title}</a>
+					{item.meta ? <span class="section-index-meta"> — {item.meta}</span> : null}
+				</li>
+			))}
+		</ol>
+		{indexExtras.length > 0 && (
+			<p class="section-index-extras">
+				{indexExtras.map((lk, i) => (
+					<>
+						{i > 0 ? ' · ' : ''}
+						<a href={withBase(lk.href)}>{lk.label}</a>
+					</>
+				))}
+			</p>
+		)}
+	</ToolArticleRxmLayout>
+) : (
 <DomotiqueToolLayout
 	title={copy.title}
 	description={copy.description}
@@ -78,6 +130,7 @@ const home =
 		</ol>
 	</div>
 </DomotiqueToolLayout>
+)}
 
 <style>
 	.section-index-list {

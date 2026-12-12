@@ -1,7 +1,7 @@
 {
  "site": "robot-educatif.info",
- "updated": "2026-12-12T12:55:44.510Z",
- "count": 2132,
+ "updated": "2026-12-12T15:22:48.625Z",
+ "count": 2140,
  "links": {
   "aw-100407-4c2e3e8a07": {
    "url": "https://www.awin1.com/awclick.php?mid=100407&id=3126073",
@@ -8272,6 +8272,12 @@
    "country": "FR",
    "tag": "manuso06-21"
   },
+  "az-fr-030f5ab636": {
+   "url": "https://www.amazon.fr/s?k=Makeblock+mBuild+sensor+pack&tag=manuso06-21",
+   "merchant": "amazon",
+   "country": "FR",
+   "tag": "manuso06-21"
+  },
   "az-fr-03bbe7f3f8": {
    "url": "https://www.amazon.fr/dp/B0CK3L9WD3?tag=manuso06-21",
    "merchant": "amazon",
@@ -8424,6 +8430,12 @@
   },
   "az-fr-16fead80c0": {
    "url": "https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21",
+   "merchant": "amazon",
+   "country": "FR",
+   "tag": "manuso06-21"
+  },
+  "az-fr-18bfe832cb": {
+   "url": "https://www.amazon.fr/s?k=Makeblock+RJ25+cable&tag=manuso06-21",
    "merchant": "amazon",
    "country": "FR",
    "tag": "manuso06-21"
@@ -8658,6 +8670,12 @@
   },
   "az-fr-3ac2649949": {
    "url": "https://www.amazon.fr/dp/B0CQQ7RMQ8?tag=manuso06-21",
+   "merchant": "amazon",
+   "country": "FR",
+   "tag": "manuso06-21"
+  },
+  "az-fr-3c7a52e402": {
+   "url": "https://www.amazon.fr/s?k=Makeblock+mBot+replacement+wheel&tag=manuso06-21",
    "merchant": "amazon",
    "country": "FR",
    "tag": "manuso06-21"
@@ -9262,6 +9280,12 @@
    "country": "FR",
    "tag": "manuso06-21"
   },
+  "az-fr-9ae03c9c6f": {
+   "url": "https://www.amazon.fr/s?k=ruban+adh%C3%A9sif+piste+robot+noir+blanc&tag=manuso06-21",
+   "merchant": "amazon",
+   "country": "FR",
+   "tag": "manuso06-21"
+  },
   "az-fr-9b0c0e63e2": {
    "url": "https://www.amazon.fr/dp/B0BYZP8NK2?tag=manuso06-21",
    "merchant": "amazon",
@@ -9310,6 +9334,12 @@
    "country": "FR",
    "tag": "manuso06-21"
   },
+  "az-fr-a3263ea38a": {
+   "url": "https://www.amazon.fr/s?k=chargeur+piles+AA+USB+8+slots&tag=manuso06-21",
+   "merchant": "amazon",
+   "country": "FR",
+   "tag": "manuso06-21"
+  },
   "az-fr-a5451ba55c": {
    "url": "https://www.amazon.fr/dp/B0G34ZTW51?tag=manuso06-21",
    "merchant": "amazon",
@@ -9342,6 +9372,12 @@
   },
   "az-fr-a89fd81777": {
    "url": "https://www.amazon.fr/dp/B07KG4JHBH?tag=manuso06-21",
+   "merchant": "amazon",
+   "country": "FR",
+   "tag": "manuso06-21"
+  },
+  "az-fr-a911cf30d9": {
+   "url": "https://www.amazon.fr/s?k=mallette+rangement+robot+%C3%A9ducatif&tag=manuso06-21",
    "merchant": "amazon",
    "country": "FR",
    "tag": "manuso06-21"
@@ -9444,6 +9480,12 @@
   },
   "az-fr-b80cea4860": {
    "url": "https://www.amazon.fr/dp/B01JD2Z5XW?tag=manuso06-21",
+   "merchant": "amazon",
+   "country": "FR",
+   "tag": "manuso06-21"
+  },
+  "az-fr-b826bc7566": {
+   "url": "https://www.amazon.fr/s?k=Makeblock+rechargeable+battery+mBot2&tag=manuso06-21",
    "merchant": "amazon",
    "country": "FR",
    "tag": "manuso06-21"
@@ -9852,6 +9894,12 @@
   },
   "az-fr-f369e6e960": {
    "url": "https://www.amazon.fr/dp/B07HH4SLZN?tag=manuso06-21",
+   "merchant": "amazon",
+   "country": "FR",
+   "tag": "manuso06-21"
+  },
+  "az-fr-f65a12f6f9": {
+   "url": "https://www.amazon.fr/s?k=Makeblock+mBuild+hub&tag=manuso06-21",
    "merchant": "amazon",
    "country": "FR",
    "tag": "manuso06-21"

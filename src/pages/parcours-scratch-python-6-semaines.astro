@@ -1,28 +1,37 @@
 ---
-import RobotToolLayout from '../layouts/RobotToolLayout.astro';
+import ToolArticleRxmLayout from '../layouts/ToolArticleRxmLayout.astro';
 import ScratchPythonChecklist from '../components/ScratchPythonChecklist.astro';
-import { PARCOURS_PAGE, PARCOURS_FAQ } from '../data/scratchPython6Weeks.mjs';
+import { PARCOURS_PAGE, PARCOURS_STRUCTURE } from '../data/scratchPython6Weeks.mjs';
 import { withBase } from '../lib/siteUrl';
 
 const pubDate = new Date('2026-10-24T00:00:00Z');
 const updatedDate = new Date('2026-11-19T03:00:00+01:00');
+const hero = withBase('/images/models/makeblock-mbot-mcore.webp');
 ---
 
-<RobotToolLayout
+<ToolArticleRxmLayout
 	title={PARCOURS_PAGE.title}
 	description={PARCOURS_PAGE.description}
 	pubDate={pubDate}
 	updatedDate={updatedDate}
 	articlePath="/parcours-scratch-python-6-semaines/"
-	hubLabel="Programmation"
-	hubPath="/programmation/"
-	faqSchema={PARCOURS_FAQ}
-	heroImage={withBase('/images/models/makeblock-mbot-mcore.webp')}
+	crumbs={[
+		{ label: 'Accueil', href: '/' },
+		{ label: 'Programmation', href: '/programmation/' },
+		{ label: PARCOURS_PAGE.title },
+	]}
+	structure={PARCOURS_STRUCTURE}
+	heroImage={hero}
+	relatedLinks={[
+		{ title: 'mBlock vs Scratch', href: '/mblock-vs-scratch-lequel-choisir/' },
+		{ title: 'Parcours Python', href: '/programmation/python/' },
+		{ title: '10 projets mBot gratuits', href: '/10-projets-mbot-gratuits-classe-faciles/' },
+	]}
 >
 	<p>{PARCOURS_PAGE.intro}</p>
 	<figure>
 		<img
-			src={withBase('/images/models/makeblock-mbot-mcore.webp')}
+			src={hero}
 			alt="mBot Makeblock à carte mCore, robot des séances mBlock de ce parcours avant le passage à Python"
 			width="800"
 			height="600"
@@ -40,4 +49,4 @@ const updatedDate = new Date('2026-11-19T03:00:00+01:00');
 		Installer l’environnement : <a href={withBase('/installer-mblock-5-sous-windows-10/')}>mBlock 5</a> ·{' '}
 		<a href={withBase('/programmation/python/')}>parcours Python du site</a>.
 	</p>
-</RobotToolLayout>
+</ToolArticleRxmLayout>
