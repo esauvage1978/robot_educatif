@@ -12,18 +12,14 @@ const OUT =
 
 const PAGES = [
 	{
-		path: '/es/domotica/hogar-inteligente-2027-home-assistant-homey-jeedom-alexa/',
-		file: 'l01-v2-es-smart-home-2027.png',
-	},
-	{
 		path: '/de/smart-home/smart-home-2027-home-assistant-homey-jeedom-alexa/',
-		file: 'l01-v2-de-smart-home-2027.png',
+		file: 'l01-v3-de-smart-home-2027.png',
 	},
 	{
 		path: '/domotique/maison-connectee-2027-comparatif-home-assistant-homey-jeedom-alexa/',
-		file: 'l01-v2-fr-domotique-smart-home-2027.png',
+		file: 'l01-v3-fr-domotique-smart-home-2027.png',
 	},
-	{ path: '/mbot2-vs-cyberpi-comparatif/', file: 'l01-v2-fr-mbot2-vs-cyberpi.png' },
+	{ path: '/mbot2-vs-cyberpi-comparatif/', file: 'l01-v3-fr-mbot2-vs-cyberpi.png' },
 ];
 
 mkdirSync(OUT, { recursive: true });

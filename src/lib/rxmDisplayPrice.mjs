@@ -18,7 +18,13 @@ const releveJour = (s) => String(s || '').split(/\s+/)[0];
  * @param {{ market?: string; productId?: string; asin?: string }} opts
  * @returns {{ label: string; date: string } | null}
  */
-export function rxmDisplayPrice({ market = 'fr', productId = '', asin = '', allowStaleAmazon = false } = {}) {
+export function rxmDisplayPrice({
+	market = 'fr',
+	productId = '',
+	asin = '',
+	allowStaleAmazon = false,
+	amazonOnly = false,
+} = {}) {
 	const pm = priceMarket(market) || market;
 	if (asin && pm) {
 		let offer = amazonOffer(pm, asin);
@@ -29,13 +35,15 @@ export function rxmDisplayPrice({ market = 'fr', productId = '', asin = '', allo
 				offer = {
 					label: fmtMarketPrice(row.prix, pm),
 					releve: snap.releveAffichage || snap.releve || '',
+					market: pm,
 				};
 			}
 		}
-		if (offer?.label && /\d/.test(offer.label)) {
+		if (offer?.label && /\d/.test(offer.label) && (!offer.market || offer.market === pm)) {
 			return { label: offer.label, date: releveJour(offer.releve) };
 		}
 	}
+	if (amazonOnly) return null;
 	const catalogMap = productsCatalog;
 	let row =
 		(productId && catalogMap[productId]) ||

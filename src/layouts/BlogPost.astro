@@ -187,10 +187,10 @@ const isJournalCliSeries = Boolean(articleSlug?.startsWith('projet-av-journal-')
 const isAgendaCliSeries = Boolean(articleSlug?.startsWith('projet-inter-agenda-'));
 const isPythonInterLesson = Boolean(articleSlug?.startsWith('python-inter-'));
 
-if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
+if (!gscIntent && categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 	tutorialProducts = ['mbot2', 'mbot'];
 	tutorialGuide = { url: '/quel-robot-acheter-enfant-10-ans-guide-achat/', title: 'Guide complet : quel robot mBot choisir ?' };
-} else if (
+} else if (!gscIntent && (
 	categoryLower.some((c) => c.includes('python')) &&
 	!isBatailleNavaleSeries &&
 	!isPuissance4Series &&
@@ -198,16 +198,17 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 	!isJournalCliSeries &&
 	!isAgendaCliSeries &&
 	!isPythonInterLesson
-) {
+)) {
 	tutorialProducts = ['mbot2', 'raspberry-pi-5-8gb', 'cyberpi'];
 	tutorialGuide = { url: '/robot-programmable-python/', title: 'Guide : robots programmables Python' };
 } else if (
+	!gscIntent &&
 	categoryLower.some(c => c.includes('arduino')) &&
 	articleSlug !== 'meilleur-robot-educatif-arduino-kit-choisir'
 ) {
 	tutorialProducts = ['elegoo-robot-car', 'elegoo-penguin'];
 	tutorialGuide = { url: '/meilleur-robot-educatif-arduino-kit-choisir/', title: 'Guide : kits robot Arduino pour enfants' };
-} else if (categoryLower.some(c => c.includes('raspberry')) && articleSlug !== 'unboxing-joy-pi-note-2-raspberry-pi-5') {
+} else if (!gscIntent && categoryLower.some(c => c.includes('raspberry')) && articleSlug !== 'unboxing-joy-pi-note-2-raspberry-pi-5') {
 	// Joy-Pi Note II : les deux Raspberry Pi 5 sont affichés dans l'article en cartes produit (ProductBox → A12).
 	tutorialProducts = ['raspberry-pi-5-8gb', 'raspberry-pi-5-4gb'];
 	tutorialGuide = { url: '/kit-raspberry-pi-5-complet/', title: 'Guide : kit Raspberry Pi 5 complet' };

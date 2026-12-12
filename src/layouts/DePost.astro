@@ -28,7 +28,7 @@ import { smartHome2027Context } from '../lib/smartHome2027Page.mjs';
 import RxmStyles from '../components/rxm/RxmStyles.astro';
 import RxmSprite from '../components/rxm/RxmSprite.astro';
 import SmartHome2027RxmCards from '../components/rxm/SmartHome2027RxmCards.astro';
-import SmartHome2027PlatformTable from '../components/rxm/SmartHome2027PlatformTable.astro';
+import SmartHome2027EightCriteriaTable from '../components/rxm/SmartHome2027EightCriteriaTable.astro';
 const fm = Astro.props.frontmatter ?? Astro.props;
 const { title, description, updated } = fm;
 const minutesRead = Number(fm.minutesRead);
@@ -324,7 +324,7 @@ const isSmartHome2027 = Boolean(smartHome2027);
 					{isSmartHome2027 && rxmVisual && smartHome2027 && (
 						<>
 							<SmartHome2027RxmCards market={smartHome2027.market} locale={smartHome2027.locale} />
-							<SmartHome2027PlatformTable locale={smartHome2027.locale} />
+							<SmartHome2027EightCriteriaTable locale={smartHome2027.locale} />
 						</>
 					)}
 					{gscIntent && !gscIntent.skipInjectPick && (

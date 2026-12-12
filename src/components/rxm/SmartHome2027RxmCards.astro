@@ -51,7 +51,7 @@ function amazonHref(asin: string) {
 		<div class="cmp rx-cmp5">
 			{items.map((item, index) => {
 				const disp = priceMkt
-					? rxmDisplayPrice({ market: priceMkt, asin: item.asin })
+					? rxmDisplayPrice({ market: priceMkt, asin: item.asin, amazonOnly: true })
 					: null;
 				const hasPrice = disp?.label && /\d/.test(disp.label);
 				const date = disp?.date || '';

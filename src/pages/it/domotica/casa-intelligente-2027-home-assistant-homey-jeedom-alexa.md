@@ -3,8 +3,8 @@ layout: ../../../layouts/ItPost.astro
 heroImage: /images/illustrations/home-assistant-green-vs-raspberry-pi-5.webp
 title: 'Casa intelligente 2027: confronto Home Assistant, Homey, Jeedom e Alexa'
 description: >-
-  Confronto 2027: Home Assistant, Homey Pro, Jeedom e Alexa/Google. Costo, dati in locale, protocolli e facilità d’uso per
-  scegliere il hub giusto prima di scalare i progetti o una casa interamente locale.
+  Confronto 2027: Home Assistant, Homey Pro, Jeedom e Alexa/Google. Costo, dati in locale, protocolli e facilità d’uso
+  per scegliere il hub giusto prima di scalare i progetti o una casa interamente locale.
 updated: 28 ottobre 2026
 answer30: >-
   <strong>Home Assistant</strong> per controllo locale aperto; <strong>Homey</strong> per l’uso quotidiano
@@ -44,56 +44,6 @@ faq:
 Nel **2027** restano quattro famiglie: **Home Assistant**, **Homey Pro**, **Jeedom** e **Alexa/Google**. Confrontate costo totale, dati in locale e protocolli prima di scalare [100 progetti](/domotique/configurateur-projet-domotique/) o una casa [senza cloud](/domotique/debuter-en-domotique-guide-complet/).
 
 Per contatori o telecamere locali usiamo anche [Shelly](https://www.awin1.com/cread.php?awinmid=114660&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Fit%2Fproducts%2Fshelly-pro-3em-v2) e [IMOU](https://www.awin1.com/cread.php?awinmid=122428&awinaffid=3126073&ued=https%3A%2F%2Fstore.imou.com%2Fit-it) — altri partner: [Conrad](https://www.awin1.com/cread.php?awinmid=11447&awinaffid=3126073&ued=https%3A%2F%2Fwww.conrad.de%2F) · [ELV CH](https://www.awin1.com/cread.php?awinmid=12513&awinaffid=3126073&ued=https%3A%2F%2Fwww.elv.ch%2F) · [MediaMarkt CH](https://www.awin1.com/cread.php?awinmid=14040&awinaffid=3126073&ued=https%3A%2F%2Fwww.mediamarkt.ch%2F) · [Geekbuying](https://www.awin1.com/cread.php?awinmid=10951&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekbuying.com%2F).
-
-## Confronto 2027 su otto criteri
-
-<div class="tableau empile">
-<table>
-<thead><tr>
-<th scope="col">Criterio</th>
-<th scope="col">Home Assistant</th>
-<th scope="col">Homey Pro</th>
-<th scope="col">Jeedom</th>
-<th scope="col">Alexa / Google</th>
-</tr></thead><tbody>
-<tr>
-<td data-label="Criterio"><span class="td-val"><strong>100 % locale senza Internet</strong></span></td>
-<td data-label="Home Assistant"><span class="td-val">Eccellente</span></td>
-<td data-label="Homey Pro"><span class="td-val">Molto buono</span></td>
-<td data-label="Jeedom"><span class="td-val">Molto buono</span></td>
-<td data-label="Alexa / Google"><span class="td-val">Parziale (cloud)</span></td>
-</tr>
-<tr>
-<td data-label="Criterio"><span class="td-val"><strong>Nessun abbonamento obbligatorio</strong></span></td>
-<td data-label="Home Assistant"><span class="td-val">Sì (Nabu Casa opzionale)</span></td>
-<td data-label="Homey Pro"><span class="td-val">Sì</span></td>
-<td data-label="Jeedom"><span class="td-val">Plugin a volte a pagamento</span></td>
-<td data-label="Alexa / Google"><span class="td-val">Sì, ma dati cloud</span></td>
-</tr>
-<tr>
-<td data-label="Criterio"><span class="td-val"><strong>Matter / Thread / Zigbee / Z-Wave</strong></span></td>
-<td data-label="Home Assistant"><span class="td-val">Completo con dongle</span></td>
-<td data-label="Homey Pro"><span class="td-val">Integrato</span></td>
-<td data-label="Jeedom"><span class="td-val">Via plugin</span></td>
-<td data-label="Alexa / Google"><span class="td-val">Matter parziale</span></td>
-</tr>
-<tr>
-<td data-label="Criterio"><span class="td-val"><strong>Curva di apprendimento</strong></span></td>
-<td data-label="Home Assistant"><span class="td-val">Media</span></td>
-<td data-label="Homey Pro"><span class="td-val">Bassa</span></td>
-<td data-label="Jeedom"><span class="td-val">Media</span></td>
-<td data-label="Alexa / Google"><span class="td-val">Molto bassa</span></td>
-</tr>
-<tr>
-<td data-label="Criterio"><span class="td-val"><strong>Costo iniziale hardware</strong></span></td>
-<td data-label="Home Assistant"><span class="td-val">≈ 110–250 €</span></td>
-<td data-label="Homey Pro"><span class="td-val">≈ 400–500 €</span></td>
-<td data-label="Jeedom"><span class="td-val">≈ 150–350 €</span></td>
-<td data-label="Alexa / Google"><span class="td-val">≈ 0–80 €</span></td>
-</tr>
-</tbody>
-</table>
-</div>
 
 ## Home Assistant nel 2027
 

@@ -68,7 +68,7 @@ Relevé du **08/12/2026** (même date que les cartes « Notre choix » de cette 
 ## 1. Ce que le mBot2 fait particulièrement bien
 
 - **Visible tout de suite** : le robot se déplace, évite, suit — idéal pour **motiver** un groupe ou une famille.
-- **Scratch puis Python** dans une continuité souvent bien documentée pour la génération mBot2 — voir [l’article mBot2](/mbot2-de-makeblock-le-robot-educatif-pour-apprendre-la-robotique/).
+- **Scratch puis Python** dans une continuité souvent bien documentée pour la génération mBot2 — voir [l’article mBot2](/mbot2-de-makeblock-le-robot-educatif-pour-apprendre-la-robotique/). Pour l’ancienne génération encore disponible, le [mBot classique](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21) reste une entrée moins chère.
 - **Storytelling** : « notre robot a réussi le parcours » est un objectif **filmable** et **compris** par les non-initiés.
 
 ## 2. Ce que la CyberPi fait particulièrement bien
@@ -79,7 +79,7 @@ Relevé du **08/12/2026** (même date que les cartes « Notre choix » de cette 
 
 ## 3. Les deux dans la même année scolaire ?
 
-Certaines structures enchaînent : **CyberPi** sur table pour la logique et les capteurs « abstraits », **mBot2** pour la mise en scène **mobile**. À la maison, le budget décide souvent : commencez par le **besoin principal** — **rouler et défier** (mBot2) ou **expérimenter** sur carte (CyberPi).
+Certaines structures enchaînent : **CyberPi** sur table pour la logique et les capteurs « abstraits », **mBot2** pour la mise en scène **mobile**. À la maison, le budget décide souvent : commencez par le **besoin principal** — **rouler et défier** (mBot2) ou **expérimenter** sur carte (CyberPi). Pour comparer d’autres modèles mBot par âge, voir le [guide d’achat 10 ans](/quel-robot-acheter-enfant-10-ans-guide-achat/).
 
 ## 4. Lien avec Raspberry Pi
 

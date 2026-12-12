@@ -1,0 +1,43 @@
+---
+import { smartHome2027EightCriteria } from '../../data/smartHome2027EightCriteriaCompare.mjs';
+
+interface Props {
+	locale?: string;
+}
+
+const { locale = 'fr' } = Astro.props;
+const t = smartHome2027EightCriteria(locale);
+---
+
+<section class="gsc-intent-table" aria-label={t.title}>
+	<div class="rx rxm-b1">
+		<h3 class="rx-h3">{t.title}</h3>
+		<div class="tbl-wrap">
+			<table class="rtable rx-t2">
+				<caption class="sr">{t.title}</caption>
+				<thead>
+					<tr>
+						<th scope="col" style="text-align:left;vertical-align:bottom">
+							<span style="font:800 1rem var(--f-head);color:var(--ink)">{t.criterion}</span>
+						</th>
+						{t.cols.map((col) => (
+							<th scope="col">
+								<b>{col}</b>
+							</th>
+						))}
+					</tr>
+				</thead>
+				<tbody>
+					{t.rows.map((row) => (
+						<tr>
+							<th scope="row">{row.label}</th>
+							{row.cells.map((cell) => (
+								<td>{cell}</td>
+							))}
+						</tr>
+					))}
+				</tbody>
+			</table>
+		</div>
+	</div>
+</section>
