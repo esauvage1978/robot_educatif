@@ -17,7 +17,7 @@ points:
     text: Los rumores hablan del chasis; mBlock sigue apuntando a la CyberPi del mBot2.
   - icon: cart
     title: Precio del día
-    text: Importes de las tarjetas según Amazon.es o products.json — revisa el contenido del pack.
+    text: 'Los precios mostrados están fechados: compruebe el precio del día en la ficha antes de comprar.'
   - icon: child
     title: Presupuesto aula
     text: 'Elige mBot2, Ranger o micro:bit según edad real y tiempo adulto.'

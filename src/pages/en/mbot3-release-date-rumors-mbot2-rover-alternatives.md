@@ -17,7 +17,7 @@ points:
     text: Rumours mostly concern chassis; mBlock targets today’s CyberPi inside mBot2.
   - icon: cart
     title: Check listings
-    text: Card prices come from live Amazon or products.json—confirm pack contents on the shop page.
+    text: Displayed prices are dated—check today’s price on the product page before you buy.
   - icon: child
     title: Fleet planning
     text: 'Match mBot2, Ranger, or micro:bit to real age and adult setup time.'

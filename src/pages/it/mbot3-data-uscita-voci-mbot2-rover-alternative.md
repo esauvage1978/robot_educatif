@@ -17,7 +17,7 @@ points:
     text: Le voci riguardano soprattutto il telaio; mBlock resta sulla CyberPi dell’mBot2.
   - icon: cart
     title: Prezzo aggiornato
-    text: Importi delle schede da Amazon.it o products.json — verifica il contenuto sulla scheda.
+    text: 'I prezzi mostrati sono datati: controllate il prezzo del giorno sulla scheda prima di acquistare.'
   - icon: child
     title: Budget scuola
     text: 'Scegli mBot2, Ranger o micro:bit in base all’età e al tempo di setup.'

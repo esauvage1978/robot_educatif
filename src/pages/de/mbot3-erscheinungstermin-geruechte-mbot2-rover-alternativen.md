@@ -17,7 +17,7 @@ points:
     text: Gerüchte drehen sich um Chassis; mBlock zielt auf die heutige CyberPi im mBot2.
   - icon: cart
     title: Preis prüfen
-    text: Kartenpreise aus Amazon.de oder products.json — Packungsinhalt vor dem Kauf lesen.
+    text: Angezeigte Preise sind datiert — prüfen Sie den Tagespreis auf der Produktseite vor dem Kauf.
   - icon: child
     title: Klassenbudget
     text: 'mBot2, Ranger oder micro:bit nach realem Alter und Setup-Zeit wählen.'

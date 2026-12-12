@@ -12,7 +12,11 @@ export const LOT_L02_PATHS = {
 		points: [
 			{ icon: 'bolt', title: 'Rover plutôt qu’attendre', text: 'L’extension mBot2 Rover ajoute chenilles et capteurs sans changer de génération logicielle.' },
 			{ icon: 'wifi', title: 'CyberPi inchangée', text: 'Les rumeurs « mBot3 » parlent surtout de châssis : la carte reste l’écosystème mBlock actuel.' },
-			{ icon: 'cart', title: 'Prix du jour', text: 'Les montants des cartes viennent d’Amazon.fr ou products.json — vérifiez la fiche avant paiement.' },
+			{
+				icon: 'cart',
+				title: 'Prix du jour',
+				text: 'Les prix affichés sont datés : vérifiez le prix du jour sur la fiche avant d’acheter.',
+			},
 			{ icon: 'child', title: 'Budget classe', text: 'Comparez mBot2, Ranger et micro:bit selon l’âge réel et le temps adulte disponible.' },
 		],
 		conclusion:
@@ -43,7 +47,11 @@ export const LOT_L02_PATHS = {
 		points: [
 			{ icon: 'bolt', title: 'Rover beats waiting', text: 'The mBot2 Rover add-on adds treads and sensors without a new software generation.' },
 			{ icon: 'wifi', title: 'Same CyberPi story', text: 'Rumours mostly concern chassis; mBlock targets today’s CyberPi inside mBot2.' },
-			{ icon: 'cart', title: 'Check listings', text: 'Card prices come from live Amazon or products.json—confirm pack contents on the shop page.' },
+			{
+				icon: 'cart',
+				title: 'Check listings',
+				text: 'Displayed prices are dated—check today’s price on the product page before you buy.',
+			},
 			{ icon: 'child', title: 'Fleet planning', text: 'Match mBot2, Ranger, or micro:bit to real age and adult setup time.' },
 		],
 		conclusion:
@@ -73,7 +81,11 @@ export const LOT_L02_PATHS = {
 		points: [
 			{ icon: 'bolt', title: 'Rover statt Warten', text: 'Das Rover-Upgrade ergänzt Ketten und Sensoren ohne neue Software-Generation.' },
 			{ icon: 'wifi', title: 'CyberPi bleibt', text: 'Gerüchte drehen sich um Chassis; mBlock zielt auf die heutige CyberPi im mBot2.' },
-			{ icon: 'cart', title: 'Preis prüfen', text: 'Kartenpreise aus Amazon.de oder products.json — Packungsinhalt vor dem Kauf lesen.' },
+			{
+				icon: 'cart',
+				title: 'Preis prüfen',
+				text: 'Angezeigte Preise sind datiert — prüfen Sie den Tagespreis auf der Produktseite vor dem Kauf.',
+			},
 			{ icon: 'child', title: 'Klassenbudget', text: 'mBot2, Ranger oder micro:bit nach realem Alter und Setup-Zeit wählen.' },
 		],
 		conclusion:
@@ -101,7 +113,11 @@ export const LOT_L02_PATHS = {
 		points: [
 			{ icon: 'bolt', title: 'Rover sin esperar', text: 'El complemento Rover añade orugas y sensores sin cambiar de generación de software.' },
 			{ icon: 'wifi', title: 'La misma CyberPi', text: 'Los rumores hablan del chasis; mBlock sigue apuntando a la CyberPi del mBot2.' },
-			{ icon: 'cart', title: 'Precio del día', text: 'Importes de las tarjetas según Amazon.es o products.json — revisa el contenido del pack.' },
+			{
+				icon: 'cart',
+				title: 'Precio del día',
+				text: 'Los precios mostrados están fechados: compruebe el precio del día en la ficha antes de comprar.',
+			},
 			{ icon: 'child', title: 'Presupuesto aula', text: 'Elige mBot2, Ranger o micro:bit según edad real y tiempo adulto.' },
 		],
 		conclusion:
@@ -129,7 +145,11 @@ export const LOT_L02_PATHS = {
 		points: [
 			{ icon: 'bolt', title: 'Rover invece di aspettare', text: 'Il kit Rover aggiunge cingoli e sensori senza una nuova generazione software.' },
 			{ icon: 'wifi', title: 'CyberPi invariata', text: 'Le voci riguardano soprattutto il telaio; mBlock resta sulla CyberPi dell’mBot2.' },
-			{ icon: 'cart', title: 'Prezzo aggiornato', text: 'Importi delle schede da Amazon.it o products.json — verifica il contenuto sulla scheda.' },
+			{
+				icon: 'cart',
+				title: 'Prezzo aggiornato',
+				text: 'I prezzi mostrati sono datati: controllate il prezzo del giorno sulla scheda prima di acquistare.',
+			},
 			{ icon: 'child', title: 'Budget scuola', text: 'Scegli mBot2, Ranger o micro:bit in base all’età e al tempo di setup.' },
 		],
 		conclusion:
