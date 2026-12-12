@@ -40,7 +40,6 @@ import { withBase } from '../lib/siteUrl';
 import type { GuideTemplate } from '../data/guideTemplates/types';
 import { isArticleRefonte } from '../lib/articleRefonte.mjs';
 import WarningBand from '../components/article/WarningBand.astro';
-import ArticleMascotTip from '../components/article/ArticleMascotTip.astro';
 import HeroBands from '../components/article/HeroBands.astro';
 import RxmStyles from '../components/rxm/RxmStyles.astro';
 import RxmSprite from '../components/rxm/RxmSprite.astro';
@@ -201,10 +200,8 @@ const refonteUi = articleUi(lang);
 				</nav>
 
 				{articleRefonte ? (
-				<HeroBands class="gt-hero gt-hero--refonte" mascot="code">
-					<div class="gt-hero__deco" aria-hidden="true">
-						<span class="gt-hero__spark">✦</span>
-					</div>
+				<>
+				<HeroBands class="gt-hero gt-hero--refonte gt-hero--catalog">
 					<div class="gt-hero__text">
 						<h1 class="gt-title">{guide.h1}</h1>
 						{guide.lede && <p class="gt-lede-pill">{guide.lede}</p>}
@@ -227,29 +224,30 @@ const refonteUi = articleUi(lang);
 								</p>
 							</div>
 						</div>
-						{(categories.length > 0 || pinterestMediaUrl || showArticleEngagement) && (
-							<div class="gt-meta">
-								{categories.length > 0 && (
-									<ul class="gt-cats" aria-label={UI.cats}>
-										{categories.map((cat) => (
-											<li><a href={withBase(`/categorie/${categoryToSlug(cat)}/`)}>{cat}</a></li>
-										))}
-									</ul>
-								)}
-								{showArticleEngagement && <ArticleEngagement articleSlug={articleSlug} variant="hero" />}
-								{pinterestMediaUrl && (
-									<PinterestShare
-										url={pageUrl}
-										description={`${title} - ${shareDescription ?? description}`}
-										media={pinterestMediaUrl}
-										variant="button"
-										class="pinterest-hero-button"
-									/>
-								)}
-							</div>
-						)}
 					</div>
 				</HeroBands>
+				{(categories.length > 0 || pinterestMediaUrl || showArticleEngagement) && (
+					<div class="gt-meta gt-meta--below-hero">
+						{categories.length > 0 && (
+							<ul class="gt-cats" aria-label={UI.cats}>
+								{categories.map((cat) => (
+									<li><a href={withBase(`/categorie/${categoryToSlug(cat)}/`)}>{cat}</a></li>
+								))}
+							</ul>
+						)}
+						{showArticleEngagement && <ArticleEngagement articleSlug={articleSlug} variant="hero" />}
+						{pinterestMediaUrl && (
+							<PinterestShare
+								url={pageUrl}
+								description={`${title} - ${shareDescription ?? description}`}
+								media={pinterestMediaUrl}
+								variant="button"
+								class="pinterest-hero-button"
+							/>
+						)}
+					</div>
+				)}
+				</>
 				) : (
 				<header class="gt-hero">
 					<div class="gt-hero__text">
@@ -362,12 +360,6 @@ const refonteUi = articleUi(lang);
 						</a>
 					</div>
 				</section>
-				)}
-
-				{articleRefonte && guide.pointsIntro && (
-					<ArticleMascotTip variant="idee" lang={lang}>
-						<p>{guide.pointsIntro}</p>
-					</ArticleMascotTip>
 				)}
 
 				<section class:list={['gt-points', articleRefonte && 'rxm-points']} aria-labelledby="gt-points-title">

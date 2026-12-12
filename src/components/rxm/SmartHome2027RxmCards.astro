@@ -2,7 +2,7 @@
 import AffiliateDisclosure from '../AffiliateDisclosure.astro';
 import RxmIcon from './RxmIcon.astro';
 import { withBase } from '../../lib/siteUrl';
-import { amazonOffer } from '../../lib/amazonPriceStore.mjs';
+import { rxmDisplayPrice } from '../../lib/rxmDisplayPrice.mjs';
 import { amazonListingUrl } from '../../lib/amazonMarket.mjs';
 
 const market = 'us';
@@ -71,9 +71,10 @@ function amazonHref(asin: string) {
 	<div class="rx rx-cq">
 		<div class="cmp rx-cmp5">
 			{items.map((item, index) => {
-				const offer = amazonOffer(market, item.asin);
-				const hasPrice = offer?.label && /\d/.test(offer.label);
-				const date = offer ? String(offer.releve || '').split(/\s+/)[0] : '';
+				const disp = rxmDisplayPrice({ market, asin: item.asin });
+				const hasPrice = disp?.label && /\d/.test(disp.label);
+				const date = disp?.date || '';
+				const priceLabel = disp?.label || '';
 				const href = amazonHref(item.asin);
 				const cardVar = index % 2 === 1 ? 'v' : '';
 				return (
@@ -105,7 +106,7 @@ function amazonHref(asin: string) {
 									<span class="price">
 										<RxmIcon name="i-tag" />
 										<span>
-											<b>{offer!.label}</b>
+											<b>{priceLabel}</b>
 											<small>on Amazon.com</small>
 										</span>
 									</span>

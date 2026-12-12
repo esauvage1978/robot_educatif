@@ -15,6 +15,7 @@ import { fmtMarketPrice, MARKET_CONFIG } from '../../lib/amazonMarket.mjs';
 import prixSuivis from '../../data/promos/prix-suivis.json';
 import productsCatalog from '../../data/products.json';
 import { productAffiliateHref } from '../../lib/productGoUrl.mjs';
+import { rxmDisplayPrice } from '../../lib/rxmDisplayPrice.mjs';
 import RxmIcon from '../rxm/RxmIcon.astro';
 
 type CardLang = 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
@@ -87,6 +88,8 @@ const partners = (product.partners || []).map((pt) => {
 });
 const pricedPartners = partners.filter((p) => p.price);
 const partnerDates = [...new Set(pricedPartners.map((p) => p.date).filter(Boolean))];
+const rxmPrice = rxmVisual ? rxmDisplayPrice({ market, productId: product.id, asin: product.asin }) : null;
+const showAmazonPill = rxmVisual ? rxmPrice : amazonPill;
 ---
 
 {rxmVisual ? (
@@ -123,22 +126,22 @@ const partnerDates = [...new Set(pricedPartners.map((p) => p.date).filter(Boolea
 		</div>
 	</div>
 	<div class="cmp-foot">
-		{amazonPill && (
+		{showAmazonPill && (
 			<>
 				<span class="price">
 					<RxmIcon name="i-tag" />
 					<span>
-						<b>{amazonPill.label}</b>
+						<b>{showAmazonPill.label}</b>
 						<small>{`${L.on} ${amazonLabel}`}</small>
 					</span>
 				</span>
-				{amazonPill.date && <span class="when">{L.releve} {amazonPill.date}</span>}
+				{showAmazonPill.date && <span class="when">{L.releve} {showAmazonPill.date}</span>}
 			</>
 		)}
 		{href && (
 			<a class="cta v" href={href} target="_blank" rel="sponsored nofollow noopener" data-go="amazon">
 				<RxmIcon name="i-cart" />
-				<span>{amazonPill ? L.seeOffer : L.seePrice}</span>
+				<span>{showAmazonPill ? L.seeOffer : L.seePrice}</span>
 				<RxmIcon name="i-cr" />
 			</a>
 		)}

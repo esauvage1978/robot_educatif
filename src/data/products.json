@@ -40,7 +40,7 @@
     "description": "Version avancée avec support Python et fonctions IA",
     "badge": "Meilleur choix 10 ans",
     "priceRange": "167,95 €",
-    "prixReleveLe": "04/11/2026 14:02",
+    "prixReleveLe": "08/12/2026 06:25",
     "imageAmazon": "https://m.media-amazon.com/images/I/518nKZVN9sL._SL500_.jpg"
   },
   "cyberpi": {
@@ -62,7 +62,7 @@
     "description": "Carte de développement éducative pour projets avancés",
     "badge": "Choix polyvalent",
     "priceRange": "60 €",
-    "prixReleveLe": "04/11/2026 14:02",
+    "prixReleveLe": "08/12/2026 06:25",
     "imageAmazon": "https://m.media-amazon.com/images/I/41+xT8XzP0L._SL500_.jpg"
   },
   "elegoo-robot-car": {
@@ -198,9 +198,9 @@
     ],
     "description": "Robot éducatif ludique avec IA intégrée",
     "badge": "Plus ludique",
-    "priceRange": "150 €",
+    "priceRange": "115 €",
     "modelGo": "/go/az-fr-8eda7036cb/",
-    "prixReleveLe": "04/11/2026 14:02",
+    "prixReleveLe": "08/12/2026 06:25",
     "imageAmazon": "https://m.media-amazon.com/images/I/51Kv5QjKw8L._SL500_.jpg"
   },
   "botley-2": {
@@ -222,8 +222,8 @@
     ],
     "description": "Robot de codage sans écran pour débuter dès 5 ans",
     "amazonIndispo": false,
-    "priceRange": "103,20 €",
-    "prixReleveLe": "09/11/2026 06:14"
+    "priceRange": "103,20 €",
+    "prixReleveLe": "08/12/2026 06:25"
   },
   "code-and-go-souris": {
     "id": "code-and-go-souris",
@@ -243,9 +243,9 @@
       "Cartes de défis progressifs"
     ],
     "description": "Jeu de logique avec souris robot programmable",
-    "priceRange": "68,06 €",
+    "priceRange": "72,99 €",
     "culturaUrl": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fp-robot-souris-code-go-10951811.html",
-    "prixReleveLe": "04/11/2026 14:02",
+    "prixReleveLe": "08/12/2026 06:25",
     "imageAmazon": "https://m.media-amazon.com/images/I/41a8CIPkL0L._SL500_.jpg"
   },
   "elegoo-uno-super-starter": {

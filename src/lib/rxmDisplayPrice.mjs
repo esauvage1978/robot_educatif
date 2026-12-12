@@ -1,0 +1,44 @@
+/**
+ * Prix affichés sur les blocs rxm (pilote L01) : API fraîche puis fiche products.json.
+ * Les montants/dates du live sont portés dans products.json et amazon-latest.json.
+ */
+import productsCatalog from '../data/products.json';
+import { amazonOffer, priceMarket } from './amazonPriceStore.mjs';
+
+const placeholderPrice = (value) =>
+	!value ||
+	/vérifier|voir prix|see today|to check|tagespreis|precio del día|prezzo del giorno|consultar el precio|consulter le prix/i.test(
+		String(value),
+	);
+
+const releveJour = (s) => String(s || '').split(/\s+/)[0];
+
+/**
+ * @param {{ market?: string; productId?: string; asin?: string }} opts
+ * @returns {{ label: string; date: string } | null}
+ */
+export function rxmDisplayPrice({ market = 'fr', productId = '', asin = '' } = {}) {
+	const pm = priceMarket(market) || market;
+	if (asin && pm) {
+		const offer = amazonOffer(pm, asin);
+		if (offer?.label && /\d/.test(offer.label)) {
+			return { label: offer.label, date: releveJour(offer.releve) };
+		}
+	}
+	const catalogMap = productsCatalog;
+	let row =
+		(productId && catalogMap[productId]) ||
+		Object.values(catalogMap).find((p) => p && p.id === productId);
+	if (!row && asin) {
+		row = Object.values(catalogMap).find(
+			(p) => p && String(p.asin || '').toUpperCase() === String(asin).toUpperCase(),
+		);
+	}
+	if (row && !placeholderPrice(String(row.priceRange || ''))) {
+		return {
+			label: String(row.priceRange).trim(),
+			date: releveJour(String(row.prixReleveLe || '')),
+		};
+	}
+	return null;
+}

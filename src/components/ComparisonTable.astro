@@ -11,6 +11,7 @@ import { withBase } from '../lib/siteUrl';
 import { productAffiliateHref } from '../lib/productGoUrl.mjs';
 import { productCutoutRel } from '../lib/productCutout.mjs';
 import { amazonOffer, priceMarket } from '../lib/amazonPriceStore.mjs';
+import { rxmDisplayPrice } from '../lib/rxmDisplayPrice.mjs';
 import ProductBox from './ProductBox.astro';
 
 interface ProductItem {
@@ -145,12 +146,6 @@ const checkedLabel =
 			</thead>
 			<tbody>
 				<tr>
-					<th scope="row">{labels.model}</th>
-					{products.map((p) => (
-						<td>{displayName(p)}</td>
-					))}
-				</tr>
-				<tr>
 					<th scope="row">{labels.age}</th>
 					{products.map((p) => (
 						<td>{p.ages || p.ageRange || '—'}</td>
@@ -171,9 +166,9 @@ const checkedLabel =
 					<th scope="row">{labels.price}</th>
 					{products.map((p) => {
 						const amzUrl = getAmazonUrl(p);
-						const offer = p.asin ? amazonOffer(priceMkt, p.asin) : null;
-						const label = offer?.label && /\d/.test(offer.label) ? offer.label : priceLabel(p);
-						const date = offer ? releveShort(offer.releve) : '';
+						const disp = rxmDisplayPrice({ market, productId: p.id, asin: p.asin });
+						const label = disp?.label && /\d/.test(disp.label) ? disp.label : priceLabel(p);
+						const date = disp?.date || '';
 						return (
 							<td>
 								<a class="rx-tlink" href={amzUrl} target="_blank" rel="nofollow sponsored noopener" data-go="amazon">

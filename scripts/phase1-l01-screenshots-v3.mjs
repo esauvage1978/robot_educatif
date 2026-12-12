@@ -144,15 +144,36 @@ for (const [label, url] of [
 
 const liveCard = path.join(OUT, 'product-card-live.png');
 const localCard = path.join(OUT, 'product-card-local.png');
-const comboPage = await context.newPage();
-await comboPage.setViewportSize({ width: 1320, height: 1200 });
-await comboPage.setContent(`<!doctype html><html><body style="margin:0;background:#f0f4f8;font-family:system-ui,sans-serif">
-<p style="margin:8px 12px;font-size:14px">Live (robot-educatif.info) vs build local — carte Botley 2.0</p>
-<div style="display:flex;gap:10px;align-items:flex-start;padding:0 10px 10px">
-<img src="file://${liveCard}" alt="live" style="width:640px;height:auto;border:1px solid #ccc;border-radius:12px" />
-<img src="file://${localCard}" alt="local" style="width:640px;height:auto;border:1px solid #ccc;border-radius:12px" />
-</div></body></html>`);
-await comboPage.screenshot({ path: path.join(OUT, 'product-card-live-vs-local.png'), fullPage: true });
+const comboOut = path.join(OUT, 'product-card-live-vs-local.png');
+try {
+	const { spawnSync } = await import('node:child_process');
+	const py = `from PIL import Image, ImageDraw, ImageFont
+import sys
+live, local, out = sys.argv[1:4]
+a, b = Image.open(live).convert('RGB'), Image.open(local).convert('RGB')
+w = max(a.width, b.width)
+def scale(im):
+    if im.width == w: return im
+    h = int(im.height * w / im.width)
+    return im.resize((w, h), Image.Resampling.LANCZOS)
+a, b = scale(a), scale(b)
+pad, label_h = 12, 36
+canvas_h = label_h + a.height + pad * 2
+canvas = Image.new('RGB', (w * 2 + pad * 3, canvas_h), '#f0f4f8')
+draw = ImageDraw.Draw(canvas)
+draw.text((pad, 8), 'Live — robot-educatif.info', fill='#101c32')
+draw.text((w + pad * 2, 8), 'Build local (dist)', fill='#101c32')
+y = label_h + pad
+canvas.paste(a, (pad, y))
+canvas.paste(b, (w + pad * 2, y))
+canvas.save(out, 'PNG')
+`;
+	const r = spawnSync('python3', ['-c', py, liveCard, localCard, comboOut], { encoding: 'utf8' });
+	if (r.status !== 0) throw new Error(r.stderr || 'PIL composite failed');
+	console.log('  combo ->', comboOut);
+} catch (e) {
+	console.warn('PIL composite skipped:', e.message || e);
+}
 
 await browser.close();
 if (imgReport.length) {

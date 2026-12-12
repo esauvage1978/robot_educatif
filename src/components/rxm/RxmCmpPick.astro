@@ -6,6 +6,7 @@ import { withBase } from '../../lib/siteUrl';
 import { productAffiliateHref } from '../../lib/productGoUrl.mjs';
 import { productCutoutRel } from '../../lib/productCutout.mjs';
 import RxmIcon from './RxmIcon.astro';
+import { rxmDisplayPrice } from '../../lib/rxmDisplayPrice.mjs';
 
 interface Props {
 	productId: string;
@@ -84,9 +85,14 @@ const langs = Array.isArray(product.languages)
 		: [];
 const meta = [product.ages || product.ageRange || '', langs.join(', ')].filter(Boolean).join(' · ');
 const description = product.description || '';
-const hasPrice =
-	offer && offer.label && /\d/.test(offer.label) && !unavailable;
-const priceDate = offer ? String(offer.releve || '').split(/\s+/)[0] : '';
+const displayPrice = rxmDisplayPrice({
+	market: affiliateMarket,
+	productId: product.id,
+	asin: finalAsin,
+});
+const hasPrice = Boolean(displayPrice?.label && /\d/.test(displayPrice.label) && !unavailable);
+const priceDate = displayPrice?.date || '';
+const priceLabel = displayPrice?.label || '';
 const cardVar = index % 2 === 1 ? 'v' : '';
 const ctaLabel = hasPrice ? ui.amazon : ui.seePrice;
 ---
@@ -117,7 +123,7 @@ const ctaLabel = hasPrice ? ui.amazon : ui.seePrice;
 			<>
 				<span class="price sm">
 					<RxmIcon name="i-tag" />
-					<b>{offer!.label}</b>
+					<b>{priceLabel}</b>
 				</span>
 				<span class="when">
 					{ui.indicative}
