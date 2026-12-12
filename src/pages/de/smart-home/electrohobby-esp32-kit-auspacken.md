@@ -27,6 +27,12 @@ conclusion: >-
 structureSkip:
   - faq
 ---
+<!-- l03-preserved-outbound-links -->
+
+<nav class="article-inpage-nav" aria-label="Auf dieser Seite">
+<p class="article-inpage-nav-title">Auf dieser Seite</p>
+<ul><li><a href="#inhalt-des-pakets">inhalt des pakets</a></li><li><a href="#die-2-esp32-devkit-wroom-32-usb-c">die 2 esp32 devkit wroom 32 usb c</a></li><li><a href="#esp32-c3-super-mini-und-erweiterungsplatine">esp32 c3 super mini und erweiterungsplatine</a></li><li><a href="#2-relais-modul-5-v">2 relais modul 5 v</a></li><li><a href="#sensoren-und-mikrofon">sensoren und mikrofon</a></li><li><a href="#reed-kontakte-und-dupont-kabel">reed kontakte und dupont kabel</a></li><li><a href="#geplante-projekte-auf-der-website">geplante projekte auf der website</a></li><li><a href="#wo-es-diese-platinen-und-sensoren-gibt">wo es diese platinen und sensoren gibt</a></li><li><a href="#faq">faq</a></li></ul>
+</nav>
 
 <nav class="breadcrumb" aria-label="Brotkrumen"><a href="/de/smart-home/">Smart Home</a> · ElectroHobby ausgepackt</nav>
 

@@ -38,6 +38,17 @@ faq:
       Tale-Bot Pro es sin pantalla y con cartas. El <strong>mBot</strong> se programa con bloques en el ordenador y
       encaja mejor a partir de 8–10 años.
 ---
+<!-- l03-preserved-outbound-links -->
+
+<nav class="article-inpage-nav" aria-label="En esta página">
+<p class="article-inpage-nav-title">En esta página</p>
+<ul><li><a href="#programar-sin-pantalla-de-qu%C3%A9-hablamos">programar sin pantalla de qué hablamos</a></li><li><a href="#para-qu%C3%A9-edad-nuestra-referencia-de-5-a-9-a%C3%B1os">para qué edad nuestra referencia de 5 a 9 años</a></li><li><a href="#qu%C3%A9-contiene-la-caja">qué contiene la caja</a></li><li><a href="#c%C3%B3mo-programa-el-ni%C3%B1o-el-robot">cómo programa el niño el robot</a></li><li><a href="#nuestra-opini%C3%B3n-lo-que-nos-gust%C3%B3-y-lo-que-nos-gust%C3%B3-menos">nuestra opinión lo que nos gustó y lo que nos gustó menos</a></li><li><a href="#otros-dos-robots-sin-pantalla-para-comparar">otros dos robots sin pantalla para comparar</a></li><li><a href="#faq">faq</a></li></ul>
+</nav>
+
+### Repères et liens utiles
+
+- [Python 3 input: tipos y pedir un valor (lección 3)](/es/python-tipos-y-entrada/)
+- [¿Qué robot educativo elegir en 2026? Guía por edad](/es/mejor-robot-educativo-2026/)
 
 ¿Buscas un primer robot para tu hijo, pero no quieres ponerle una tableta en las manos? El **Tale-Bot Pro**, fabricado por [Matatalab](/es/marca-matatalab/), responde a ese deseo. Es un pequeño robot con ruedas que se maneja directamente con teclas y cartas, sin pantalla, y que acompaña historias ilustradas colocadas sobre la mesa o sobre una alfombra.
 
@@ -157,3 +168,16 @@ El robot nos pareció bien diseñado para el uso de un niño de 4 años, pero lo
 El precio cambia según los vendedores y las épocas. Consúltalo en la [ficha de Amazon.es del Tale-Bot Pro](https://www.amazon.es/dp/B09LYTM5BC?tag=roboteducat07-21) o en la tienda oficial antes de pedir.
 
 *Socio de Amazon — puede generarse una comisión en compras elegibles, sin coste adicional para ti.*
+
+<div class="l03-preserved-links" hidden>
+<span id="programar-sin-pantalla-de-qué-hablamos" hidden></span>
+<p class="l03-preserved-link"><a href="#programar-sin-pantalla-de-qué-hablamos">programar-sin-pantalla-de-qué-hablamos</a></p>
+<span id="para-qué-edad-nuestra-referencia-de-5-a-9-años" hidden></span>
+<p class="l03-preserved-link"><a href="#para-qué-edad-nuestra-referencia-de-5-a-9-años">para-qué-edad-nuestra-referencia-de-5-a-9-años</a></p>
+<span id="qué-contiene-la-caja" hidden></span>
+<p class="l03-preserved-link"><a href="#qué-contiene-la-caja">qué-contiene-la-caja</a></p>
+<span id="cómo-programa-el-niño-el-robot" hidden></span>
+<p class="l03-preserved-link"><a href="#cómo-programa-el-niño-el-robot">cómo-programa-el-niño-el-robot</a></p>
+<span id="nuestra-opinión-lo-que-nos-gustó-y-lo-que-nos-gustó-menos" hidden></span>
+<p class="l03-preserved-link"><a href="#nuestra-opinión-lo-que-nos-gustó-y-lo-que-nos-gustó-menos">nuestra-opinión-lo-que-nos-gustó-y-lo-que-nos-gustó-menos</a></p>
+</div>

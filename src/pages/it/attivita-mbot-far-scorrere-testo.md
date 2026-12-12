@@ -38,6 +38,16 @@ faq:
       dell’interfaccia.
 heroImage: ../../assets/blog-heroes/hero-mbot-vs.webp
 ---
+<!-- l03-preserved-outbound-links -->
+
+<nav class="article-inpage-nav" aria-label="In questa pagina">
+<p class="article-inpage-nav-title">In questa pagina</p>
+<ul><li><a href="#1-prerequisiti">1 prerequisiti</a></li><li><a href="#2-capire-la-matrice-prima-di-programmare">2 capire la matrice prima di programmare</a></li><li><a href="#3-prima-tappa-visualizzazione-fissa-testo-troncato">3 prima tappa visualizzazione fissa testo troncato</a></li><li><a href="#4-seconda-tappa-un-loop-che-muove-x">4 seconda tappa un loop che muove x</a></li><li><a href="#5-terza-tappa-pi%C3%B9-passate-doppio-loop">5 terza tappa più passate doppio loop</a></li><li><a href="#6-trappola-frequente-accenti-e-caratteri-speciali">6 trappola frequente accenti e caratteri speciali</a></li><li><a href="#7-riepilogo-catena-didattica">7 riepilogo catena didattica</a></li><li><a href="#8-per-andare-oltre">8 per andare oltre</a></li></ul>
+</nav>
+
+### Repères et liens utiles
+
+- [Scaricare mBlock 5 gratis: link ufficiale e IDE online](/it/scaricare-mblock-5-gratis/)
 
 Sul **mBot**, la **matrice LED** (spesso **5 colonne × 8 righe**) può mostrare lettere e simboli. Per creare l'illusione di un **banner scorrevole**, non «ruoti i pixel» a mano: **mostri lo stesso testo** più volte al secondo, ma ogni volta cambi la sua **posizione orizzontale** (spesso chiamata **`X`** in mBlock).
 
@@ -444,3 +454,8 @@ Ora puoi usare questo «motore di scorrimento» nei tuoi progetti (mostrare un p
 - Discutere in classe: **quante colonne** per carattere se si misura su uno screenshot? (legame con **pixel** e **tipografia**).
 
 [mBot — Amazon.it](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21)
+
+<div class="l03-preserved-links" hidden>
+<span id="5-terza-tappa-più-passate-doppio-loop" hidden></span>
+<p class="l03-preserved-link"><a href="#5-terza-tappa-più-passate-doppio-loop">5-terza-tappa-più-passate-doppio-loop</a></p>
+</div>

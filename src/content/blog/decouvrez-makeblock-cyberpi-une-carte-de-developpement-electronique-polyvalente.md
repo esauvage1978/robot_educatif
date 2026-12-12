@@ -46,6 +46,13 @@ faq:
   - question: Les capteurs mBot v1 sont-ils compatibles ?
     answer: 'Non : la CyberPi utilise le bus <strong>mBuild</strong>, pas le connecteur <strong>RJ25</strong> de l’ancien mBot.'
 ---
+<!-- l03-preserved-outbound-links -->
+
+<nav class="article-inpage-nav" aria-label="Sur cette page">
+<p class="article-inpage-nav-title">Sur cette page</p>
+<ul><li><a href="#branchements-alimentation-et-extensions-sans-secteur-230-v">branchements alimentation et extensions sans secteur 230 v</a></li><li><a href="#fiche">fiche</a></li></ul>
+</nav>
+
 [Makeblock](/marque-makeblock/) [CyberPi](https://www.amazon.fr/dp/B0BBZY9L59?tag=manuso06-21) est une carte de développement électronique conçue pour offrir une expérience interactive et éducative à tous les niveaux. Avec sa compatibilité multi-langage, ses fonctionnalités avancées et sa connectivité sans fil, elle est idéale pour les amateurs de technologie, les étudiants, les enseignants et les professionnels de l’électronique.
 
 Makeblock [CyberPi](https://www.amazon.fr/dp/B0BBZY9L59?tag=manuso06-21) est compatible avec plusieurs langages de programmation, y compris Scratch, Python et C++. Cela en fait un choix idéal pour les utilisateurs de tous niveaux de compétences. De plus, elle est compatible avec les composants Makeblock, qui permettent aux utilisateurs de construire des projets électroniques plus avancés, tels que des robots, des capteurs et des dispositifs de contrôle.

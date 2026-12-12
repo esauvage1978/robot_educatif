@@ -28,6 +28,17 @@ conclusion: >-
 structureSkip:
   - faq
 ---
+<!-- l03-preserved-outbound-links -->
+
+<nav class="article-inpage-nav" aria-label="En esta página">
+<p class="article-inpage-nav-title">En esta página</p>
+<ul><li><a href="#contenido-del-paquete">contenido del paquete</a></li><li><a href="#los-2-esp32-devkit-wroom-32-usb-c">los 2 esp32 devkit wroom 32 usb c</a></li><li><a href="#el-esp32-c3-super-mini-y-su-placa-de-expansi%C3%B3n">el esp32 c3 super mini y su placa de expansión</a></li><li><a href="#m%C3%B3dulo-de-2-rel%C3%A9s-5-v">módulo de 2 relés 5 v</a></li><li><a href="#sensores-y-micr%C3%B3fono">sensores y micrófono</a></li><li><a href="#interruptores-reed-y-cables-dupont">interruptores reed y cables dupont</a></li><li><a href="#los-proyectos-que-prevemos-en-el-sitio">los proyectos que prevemos en el sitio</a></li><li><a href="#d%C3%B3nde-encontrar-estas-placas-y-sensores">dónde encontrar estas placas y sensores</a></li><li><a href="#faq">faq</a></li></ul>
+</nav>
+
+### Repères et liens utiles
+
+- [Temas](/es/domotica/temas/)
+- [Abrir un portón eléctrico desde el teléfono](/es/domotica/proyectos/porton-electrico-desde-el-telefono/)
 
 <nav class="breadcrumb" aria-label="Miga de pan"><a href="/es/domotica/">Domótica</a> · Unboxing ElectroHobby</nav>
 
@@ -204,3 +215,14 @@ No. Las placas **ESP32** de este kit (las dos DevKit WROOM-32 y la ESP32-C3 Supe
 Sí. En un **ESP32 DevKit** típico, el pin **VIN** (a menudo marcado también como **5 V**) es la entrada de alimentación: se le puede aplicar una tensión regulada de **5 V** (por ejemplo desde una fuente USB o un regulador), con la masa unida a **GND**. Es el mismo pin que se usa, cuando la placa ya está alimentada por USB, para dar 5 V al módulo de relés.
 
 No hay que aplicar 5 V al pin de **3,3 V** (ese pin es una salida regulada, no una entrada de 5 V). Evite también combinar sin cuidado la alimentación USB y otra fuente de 5 V en VIN. Esta conexión aún no se ha probado en nuestro kit: se confirmará en los montajes posteriores.
+
+<div class="l03-preserved-links" hidden>
+<span id="el-esp32-c3-super-mini-y-su-placa-de-expansión" hidden></span>
+<p class="l03-preserved-link"><a href="#el-esp32-c3-super-mini-y-su-placa-de-expansión">el-esp32-c3-super-mini-y-su-placa-de-expansión</a></p>
+<span id="módulo-de-2-relés-5-v" hidden></span>
+<p class="l03-preserved-link"><a href="#módulo-de-2-relés-5-v">módulo-de-2-relés-5-v</a></p>
+<span id="sensores-y-micrófono" hidden></span>
+<p class="l03-preserved-link"><a href="#sensores-y-micrófono">sensores-y-micrófono</a></p>
+<span id="dónde-encontrar-estas-placas-y-sensores" hidden></span>
+<p class="l03-preserved-link"><a href="#dónde-encontrar-estas-placas-y-sensores">dónde-encontrar-estas-placas-y-sensores</a></p>
+</div>

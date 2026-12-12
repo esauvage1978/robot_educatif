@@ -320,7 +320,7 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 					)}
 				</Fragment>
 			)}
-			{reviewOffer && (
+			{reviewOffer && !rxmVisual && (
 				<Fragment slot="before">
 					<GuideOfferRail offer={reviewOffer} />
 				</Fragment>

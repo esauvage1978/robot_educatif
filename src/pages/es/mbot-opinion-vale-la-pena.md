@@ -36,6 +36,12 @@ faq:
   - question: ¿Qué edad mínima?
     answer: Orientativamente desde 8 años con acompañamiento ; de 10 en adelante más autonomía en mBlock.
 ---
+<!-- l03-preserved-outbound-links -->
+
+<nav class="article-inpage-nav" aria-label="En esta página">
+<p class="article-inpage-nav-title">En esta página</p>
+<ul><li><a href="#1-lo-que-el-mbot-aporta-de-verdad-y-lo-que-no-sustituye">1 lo que el mbot aporta de verdad y lo que no sustituye</a></li><li><a href="#2-mbot-cl%C3%A1sico-o-mbot2-el-error-a-evitar">2 mbot clásico o mbot2 el error a evitar</a></li><li><a href="#3-franja-de-edad-cu%C3%A1ndo-decir-s%C3%AD-cu%C3%A1ndo-esperar">3 franja de edad cuándo decir sí cuándo esperar</a></li><li><a href="#4-presupuesto-real-m%C3%A1s-all%C3%A1-del-precio-de-la-caja">4 presupuesto real más allá del precio de la caja</a></li><li><a href="#5-veredicto-hay-que-comprarlo">5 veredicto hay que comprarlo</a></li><li><a href="#enlaces-amazon-b%C3%BAsqueda-afiliada">enlaces amazon búsqueda afiliada</a></li><li><a href="#precio-y-d%C3%B3nde-comprar">precio y dónde comprar</a></li></ul>
+</nav>
 
 El **mBot** suele ser el primer robot programable «de verdad» que se contempla tras un juguete de programación sin pantalla. La pregunta **«¿hay que comprarlo?»** no se responde con un sí/no: depende de la **edad**, del **tiempo adulto disponible**, del **equipo** (PC Windows; las tabletas a veces son limitadas) y del objetivo — **descubrimiento corto** o **proyecto de varios años**.
 
@@ -139,3 +145,15 @@ El artículo [presentación del mBot](/es/mbot-mi-primer-robot-educativo/) compl
 
 **Ideal para**: proyecto de 2–3 años, Python, secundaria, programación textual.
 
+<div class="l03-preserved-links" hidden>
+<span id="2-mbot-clásico-o-mbot2-el-error-a-evitar" hidden></span>
+<p class="l03-preserved-link"><a href="#2-mbot-clásico-o-mbot2-el-error-a-evitar">2-mbot-clásico-o-mbot2-el-error-a-evitar</a></p>
+<span id="3-franja-de-edad-cuándo-decir-sí-cuándo-esperar" hidden></span>
+<p class="l03-preserved-link"><a href="#3-franja-de-edad-cuándo-decir-sí-cuándo-esperar">3-franja-de-edad-cuándo-decir-sí-cuándo-esperar</a></p>
+<span id="4-presupuesto-real-más-allá-del-precio-de-la-caja" hidden></span>
+<p class="l03-preserved-link"><a href="#4-presupuesto-real-más-allá-del-precio-de-la-caja">4-presupuesto-real-más-allá-del-precio-de-la-caja</a></p>
+<span id="enlaces-amazon-búsqueda-afiliada" hidden></span>
+<p class="l03-preserved-link"><a href="#enlaces-amazon-búsqueda-afiliada">enlaces-amazon-búsqueda-afiliada</a></p>
+<span id="precio-y-dónde-comprar" hidden></span>
+<p class="l03-preserved-link"><a href="#precio-y-dónde-comprar">precio-y-dónde-comprar</a></p>
+</div>

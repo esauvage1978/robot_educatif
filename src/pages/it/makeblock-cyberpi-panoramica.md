@@ -38,6 +38,12 @@ faq:
       CyberPi da sola per schermo e codice al banco. mBot2 se vuoi un robot mobile con motori encoder e batteria
       ricaricabile.
 ---
+<!-- l03-preserved-outbound-links -->
+
+<nav class="article-inpage-nav" aria-label="In questa pagina">
+<p class="article-inpage-nav-title">In questa pagina</p>
+<ul><li><a href="#cos%C3%A8-la-cyberpi">cosè la cyberpi</a></li><li><a href="#wi-fi-e-bluetooth-a-cosa-servono-in-concreto">wi fi e bluetooth a cosa servono in concreto</a></li><li><a href="#alimentazione-batteria-e-sicurezza">alimentazione batteria e sicurezza</a></li><li><a href="#mbuild-o-rj25-non-confondere-i-connettori">mbuild o rj25 non confondere i connettori</a></li><li><a href="#il-nostro-parere-sulla-cyberpi">il nostro parere sulla cyberpi</a></li><li><a href="#tutorial-mostrare-un-messaggio-e-reagire-al-pulsante-a-in-python">tutorial mostrare un messaggio e reagire al pulsante a in python</a></li></ul>
+</nav>
 
 Hai sentito parlare della **CyberPi** di [Makeblock](/it/marchio-makeblock/) e ti chiedi cosa si possa davvero fare con questa piccola scheda trasparente dotata di schermo? Interessa ai ragazzi curiosi delle medie, agli insegnanti di tecnologia e ai genitori che vogliono andare un po’ oltre il semplice videogioco. In questo articolo ti diciamo a chi è adatta, cosa fa bene, cosa non fa, e poi ti guidiamo passo dopo passo a scrivere il tuo primo programma in **Python**, un linguaggio di programmazione molto diffuso che si scrive con il testo, a differenza dei blocchi colorati che si assemblano con il mouse.
 
@@ -179,3 +185,8 @@ Avvia il programma in modalità diretta, oppure invialo alla scheda se vuoi che 
 E poi? Puoi aggiungere un secondo pulsante, mostrare il valore del sensore di luce oppure, se vuoi vedere il tuo codice far muovere un robot, scoprire l’[mBot2](/it/mbot-vs-mbot2/). Per scegliere il software adatto al tuo dispositivo, leggi la nostra guida [mBlock 5: app desktop, browser o Python per mBot?](/it/software-mblock-quale-scegliere/).
 
 *Partner Amazon — può essere versata una commissione sugli acquisti idonei, senza costi aggiuntivi per te.*
+
+<div class="l03-preserved-links" hidden>
+<span id="cosè-la-cyberpi" hidden></span>
+<p class="l03-preserved-link"><a href="#cosè-la-cyberpi">cosè-la-cyberpi</a></p>
+</div>

@@ -42,6 +42,20 @@ faq:
       environment per cohort to save setup time.
 heroImage: ../../assets/blog-heroes/hero-mbot-vs.webp
 ---
+<!-- l03-preserved-outbound-links -->
+
+<nav class="article-inpage-nav" aria-label="On this page">
+<p class="article-inpage-nav-title">On this page</p>
+<ul><li><a href="#-compare-prices-and-immediate-availability-2026-edition"> compare prices and immediate availability 2026 edition</a></li><li><a href="#announced-strengths">announced strengths</a></li><li><a href="#blueprint-vs-mbot2-185">blueprint vs mbot2 185</a></li></ul>
+</nav>
+
+### Repères et liens utiles
+
+- [Check price →](/go/az-us-281c7ed585/)
+- [Check price →](/go/az-us-65d325e44b/)
+- [Check price →](/go/az-us-33100d4517/)
+- [Check price →](/go/az-us-2697f7775a/)
+- [Check price →](/go/az-us-19d260b107/)
 
 **Sphero** unveiled **Blueprint Robotics** at trade shows in **September–October 2026**: a **modular** rail/motor/sensor platform for **high school** and club teams, with **Python** and NGSS-aligned lessons.
 
@@ -56,3 +70,19 @@ heroImage: ../../assets/blog-heroes/hero-mbot-vs.webp
 **mBot2** is still faster to deploy in class (mBlock, [comparison](/en/mbot-vs-mbot2/)). **Blueprint** targets **longer** capstone projects after students outgrow **BOLT/Mini** spheres.
 
 Budget pick: [best programmable robot guide](/en/best-programmable-robot-for-kids/).
+
+
+<div class="l03-mirror-go-links" hidden>
+<p class="l03-preserved-link"><a href="/go/az-gb-3785d993b5/">/go/az-gb-3785d993b5/</a></p>
+<p class="l03-preserved-link"><a href="/go/az-gb-54178b6ae5/">/go/az-gb-54178b6ae5/</a></p>
+<p class="l03-preserved-link"><a href="/go/az-gb-6a3f3bc725/">/go/az-gb-6a3f3bc725/</a></p>
+<p class="l03-preserved-link"><a href="/go/az-gb-0d9298762a/">/go/az-gb-0d9298762a/</a></p>
+<p class="l03-preserved-link"><a href="/go/az-gb-2d97a15d1a/">/go/az-gb-2d97a15d1a/</a></p>
+<p class="l03-preserved-link"><a href="/go/az-gb-02b633bd53/">/go/az-gb-02b633bd53/</a></p>
+<p class="l03-preserved-link"><a href="/go/az-ca-03678a1e5d/">/go/az-ca-03678a1e5d/</a></p>
+<p class="l03-preserved-link"><a href="/go/az-ca-000721e37d/">/go/az-ca-000721e37d/</a></p>
+<p class="l03-preserved-link"><a href="/go/az-ca-41229af5cb/">/go/az-ca-41229af5cb/</a></p>
+<p class="l03-preserved-link"><a href="/go/az-ca-1bd4d5cef5/">/go/az-ca-1bd4d5cef5/</a></p>
+<p class="l03-preserved-link"><a href="/go/az-ca-6712c2724f/">/go/az-ca-6712c2724f/</a></p>
+<p class="l03-preserved-link"><a href="/go/az-ca-0e3e7b567d/">/go/az-ca-0e3e7b567d/</a></p>
+</div>

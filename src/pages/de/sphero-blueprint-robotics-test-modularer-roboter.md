@@ -41,6 +41,19 @@ faq:
       selben Halbjahr.
 heroImage: ../../assets/blog-heroes/hero-mbot-vs.webp
 ---
+<!-- l03-preserved-outbound-links -->
+
+<nav class="article-inpage-nav" aria-label="Auf dieser Seite">
+<p class="article-inpage-nav-title">Auf dieser Seite</p>
+<ul><li><a href="#-preise-und-verf%C3%BCgbarkeit-sofort-ausgabe-2026"> preise und verfügbarkeit sofort ausgabe 2026</a></li><li><a href="#st%C3%A4rken">stärken</a></li><li><a href="#blueprint-vs-mbot2-168">blueprint vs mbot2 168</a></li></ul>
+</nav>
+
+### Repères et liens utiles
+
+- [Preis prüfen →](/go/az-de-57aa7a3263/)
+- [Preis prüfen →](/go/az-de-336996c573/)
+- [Preis prüfen →](/go/az-de-e0bf3fad7e/)
+- [Preis prüfen →](/go/az-de-524be900b3/)
 
 **Sphero** stellte **Blueprint Robotics** **September–Oktober 2026** vor: **modulare** Plattform für **Oberstufe** und Clubs mit **Python**.
 
@@ -55,3 +68,10 @@ heroImage: ../../assets/blog-heroes/hero-mbot-vs.webp
 **mBot2** startet schneller (mBlock, [Vergleich](/de/mbot-vs-mbot2/)). **Blueprint** für längere Projekte nach **BOLT/Mini**.
 
 [Kaufberater Roboter](/de/bester-programmierbarer-roboter-fuer-kinder/).
+
+<div class="l03-preserved-links" hidden>
+<span id="-preise-und-verfügbarkeit-sofort-ausgabe-2026" hidden></span>
+<p class="l03-preserved-link"><a href="#-preise-und-verfügbarkeit-sofort-ausgabe-2026">-preise-und-verfügbarkeit-sofort-ausgabe-2026</a></p>
+<span id="stärken" hidden></span>
+<p class="l03-preserved-link"><a href="#stärken">stärken</a></p>
+</div>

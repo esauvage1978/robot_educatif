@@ -28,6 +28,17 @@ conclusion: >-
 structureSkip:
   - faq
 ---
+<!-- l03-preserved-outbound-links -->
+
+<nav class="article-inpage-nav" aria-label="In questa pagina">
+<p class="article-inpage-nav-title">In questa pagina</p>
+<ul><li><a href="#contenuto-del-pacco">contenuto del pacco</a></li><li><a href="#i-2-esp32-devkit-wroom-32-usb-c">i 2 esp32 devkit wroom 32 usb c</a></li><li><a href="#lesp32-c3-super-mini-e-la-scheda-di-espansione">lesp32 c3 super mini e la scheda di espansione</a></li><li><a href="#modulo-2-rel%C3%A8-5-v">modulo 2 relè 5 v</a></li><li><a href="#sensori-e-microfono">sensori e microfono</a></li><li><a href="#interruttori-reed-e-cavi-dupont">interruttori reed e cavi dupont</a></li><li><a href="#i-progetti-che-prevediamo-sul-sito">i progetti che prevediamo sul sito</a></li><li><a href="#dove-trovare-queste-schede-e-questi-sensori">dove trovare queste schede e questi sensori</a></li><li><a href="#faq">faq</a></li></ul>
+</nav>
+
+### Repères et liens utiles
+
+- [Porta Garage Connessa](/it/domotica/porta-garage-connessa/)
+- [Aggiornamenti OTA ESPHome senza cavo](/it/domotica/aggiornamenti-ota-esphome/)
 
 <nav class="breadcrumb" aria-label="Percorso di navigazione"><a href="/it/domotica/">Domotica</a> · Unboxing ElectroHobby</nav>
 
@@ -204,3 +215,8 @@ No. Le schede **ESP32** di questo kit (i due DevKit WROOM-32 e l'ESP32-C3 Super 
 Sì. Su un **ESP32 DevKit** tipico, il pin **VIN** (spesso indicato anche come **5 V**) è l'ingresso di alimentazione: si può portare una tensione regolata di **5 V** (per esempio da un alimentatore USB o da un regolatore), con la massa collegata a **GND**. È lo stesso pin che si usa, quando la scheda è già alimentata via USB, per fornire 5 V al modulo relè.
 
 Non va inviata una tensione di 5 V sul pin **3,3 V** (quel pin è un'uscita regolata, non un ingresso a 5 V). Evitate anche di combinare senza cautela l'alimentazione USB e un'altra sorgente a 5 V su VIN. Questo collegamento non è ancora stato provato sul nostro kit: sarà confermato nei montaggi successivi.
+
+<div class="l03-preserved-links" hidden>
+<span id="modulo-2-relè-5-v" hidden></span>
+<p class="l03-preserved-link"><a href="#modulo-2-relè-5-v">modulo-2-relè-5-v</a></p>
+</div>

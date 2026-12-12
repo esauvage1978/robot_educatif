@@ -37,6 +37,20 @@ faq:
     answer: 'Sí, con herramientas distintas. Unifica <strong>mBlock</strong> o Sphero por curso escolar.'
 heroImage: ../../assets/blog-heroes/hero-mbot-vs.webp
 ---
+<!-- l03-preserved-outbound-links -->
+
+<nav class="article-inpage-nav" aria-label="En esta página">
+<p class="article-inpage-nav-title">En esta página</p>
+<ul><li><a href="#-precios-y-disponibilidad-inmediata-edici%C3%B3n-2026"> precios y disponibilidad inmediata edición 2026</a></li><li><a href="#fortalezas">fortalezas</a></li><li><a href="#blueprint-vs-mbot2-168">blueprint vs mbot2 168</a></li></ul>
+</nav>
+
+### Repères et liens utiles
+
+- [Ver precio →](/go/az-es-05d92338de/)
+- [Ver precio →](/go/az-es-7155493f25/)
+- [Ver precio →](/go/az-es-2d1866e64e/)
+- [Ver precio →](/go/az-es-6265387a66/)
+- [Ver precio →](/go/az-es-18bd34bb34/)
 
 **Sphero** presentó **Blueprint Robotics** en **septiembre–octubre de 2026**: plataforma **modular** para **instituto** y clubs, con **Python**.
 
@@ -51,3 +65,8 @@ heroImage: ../../assets/blog-heroes/hero-mbot-vs.webp
 **mBot2** arranca más rápido (mBlock, [comparativa](/en/mbot-vs-mbot2/)). **Blueprint** para proyectos largos tras **BOLT/Mini**.
 
 [Guía robot](/es/mejor-robot-programable-para-ninos/).
+
+<div class="l03-preserved-links" hidden>
+<span id="-precios-y-disponibilidad-inmediata-edición-2026" hidden></span>
+<p class="l03-preserved-link"><a href="#-precios-y-disponibilidad-inmediata-edición-2026">-precios-y-disponibilidad-inmediata-edición-2026</a></p>
+</div>

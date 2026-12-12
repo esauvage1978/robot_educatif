@@ -52,6 +52,13 @@ faq:
   - question: Quelle commande pour lancer la suite ?
     answer: 'À la racine du projet : <code>pytest -v</code>. Ajoute <code>-k nom</code> pour filtrer un test pendant le debug.'
 ---
+<!-- l03-preserved-outbound-links -->
+
+<nav class="article-inpage-nav" aria-label="Sur cette page">
+<p class="article-inpage-nav-title">Sur cette page</p>
+<ul><li><a href="#structure-tests">structure tests</a></li><li><a href="#exercices-12">exercices 12</a></li><li><a href="#suite">suite</a></li><li><a href="#amazon-partenaire">amazon partenaire</a></li></ul>
+</nav>
+
 Les tests **isolent** le **`AgendaService`** en utilisant un **fichier temporaire** par test (`tmp_path` fourni par pytest) ou un **faux** `storage` en mémoire. Vise **une assertion par comportement** : ajout réussi, liste vide, suppression d’un ID inconnu, JSON invalide.
 
 ## Structure `tests/`

@@ -38,6 +38,12 @@ faq:
       CyberPi allein für Display, Sound und Tischprojekte. mBot2, wenn ein fahrender Robot mit Encodermotoren und Akku
       im Kit stehen soll.
 ---
+<!-- l03-preserved-outbound-links -->
+
+<nav class="article-inpage-nav" aria-label="Auf dieser Seite">
+<p class="article-inpage-nav-title">Auf dieser Seite</p>
+<ul><li><a href="#was-ist-die-cyberpi">was ist die cyberpi</a></li><li><a href="#wlan-und-bluetooth-wozu-dienen-sie-konkret">wlan und bluetooth wozu dienen sie konkret</a></li><li><a href="#stromversorgung-akku-und-sicherheit">stromversorgung akku und sicherheit</a></li><li><a href="#mbuild-oder-rj25-die-anschl%C3%BCsse-nicht-verwechseln">mbuild oder rj25 die anschlüsse nicht verwechseln</a></li><li><a href="#unsere-einsch%C3%A4tzung-der-cyberpi">unsere einschätzung der cyberpi</a></li><li><a href="#tutorial-eine-nachricht-anzeigen-und-auf-taste-a-reagieren-python">tutorial eine nachricht anzeigen und auf taste a reagieren python</a></li></ul>
+</nav>
 
 Du hast von der **CyberPi** von [Makeblock](/de/marke-makeblock/) gehört und fragst dich, was man mit dieser kleinen durchsichtigen Platine mit Display wirklich anfangen kann? Sie interessiert neugierige Schülerinnen und Schüler der weiterführenden Schule, Technik-Lehrkräfte und Eltern, die ein Stück weiter gehen wollen als beim bloßen Videospiel. In diesem Artikel sagen wir dir, für wen sie sich eignet, was sie gut kann und was nicht, und führen dich dann Schritt für Schritt durch dein erstes Programm in **Python** – einer sehr verbreiteten Programmiersprache, die man als Text schreibt, im Gegensatz zu den bunten Blöcken, die man mit der Maus zusammensetzt.
 
@@ -177,3 +183,10 @@ Starte das Programm im Live-Modus oder sende es an die Platine, wenn es ohne Com
 Und danach? Du kannst eine zweite Taste hinzufügen, den Wert des Lichtsensors anzeigen oder – wenn du deinen Code einen Roboter fahren lassen willst – den [mBot2](/de/mbot-vs-mbot2/) kennenlernen. Welche Software zu deinem Gerät passt, erfährst du in unserem Ratgeber [mBlock 5: Desktop, Browser oder Python für mBot?](/de/mblock-software-welche-waehlen/).
 
 *Amazon-Partner — bei qualifizierten Käufen kann eine Provision anfallen, ohne Mehrkosten für dich.*
+
+<div class="l03-preserved-links" hidden>
+<span id="mbuild-oder-rj25-die-anschlüsse-nicht-verwechseln" hidden></span>
+<p class="l03-preserved-link"><a href="#mbuild-oder-rj25-die-anschlüsse-nicht-verwechseln">mbuild-oder-rj25-die-anschlüsse-nicht-verwechseln</a></p>
+<span id="unsere-einschätzung-der-cyberpi" hidden></span>
+<p class="l03-preserved-link"><a href="#unsere-einschätzung-der-cyberpi">unsere-einschätzung-der-cyberpi</a></p>
+</div>

@@ -41,6 +41,12 @@ faq:
       CyberPi alone for screen, sound, and desk coding. Choose mBot2 if you want a rolling robot with the same CyberPi
       brain, encoder motors, and rechargeable battery.
 ---
+<!-- l03-preserved-outbound-links -->
+
+<nav class="article-inpage-nav" aria-label="On this page">
+<p class="article-inpage-nav-title">On this page</p>
+<ul><li><a href="#what-is">what is</a></li><li><a href="#specs">specs</a></li><li><a href="#connectivity">connectivity</a></li><li><a href="#power">power</a></li><li><a href="#connectors">connectors</a></li><li><a href="#opinion">opinion</a></li><li><a href="#tutorial">tutorial</a></li><li><a href="#buy">buy</a></li></ul>
+</nav>
 
 <script type="application/ld+json">
 {
