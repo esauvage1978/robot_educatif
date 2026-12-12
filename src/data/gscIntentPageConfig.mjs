@@ -171,6 +171,58 @@ export const GSC_INTENT_KEYS = {
 		],
 		conclusion: { id: 'mbot', badge: 'Oui si 8–12 ans' },
 	},
+	'mbot-review-en': {
+		locale: 'en',
+		market: 'us',
+		pick: [
+			{ id: 'mbot', badge: 'Review subject' },
+			{ id: 'mbot2', badge: 'Step-up pick' },
+		],
+		table: [
+			{ id: 'mbot', badge: 'Ages 8–12' },
+			{ id: 'mbot2', badge: 'Ages 10–14' },
+		],
+		conclusion: { id: 'mbot', badge: 'Yes if ages 8–12' },
+	},
+	'mbot-review-de': {
+		locale: 'de',
+		market: 'de',
+		pick: [
+			{ id: 'mbot', badge: 'Im Test' },
+			{ id: 'mbot2', badge: 'Upgrade' },
+		],
+		table: [
+			{ id: 'mbot', badge: '8–12 Jahre' },
+			{ id: 'mbot2', badge: '10–14 Jahre' },
+		],
+		conclusion: { id: 'mbot', badge: 'Ja bei 8–12 Jahren' },
+	},
+	'mbot-review-it': {
+		locale: 'it',
+		market: 'it',
+		pick: [
+			{ id: 'mbot', badge: 'In prova' },
+			{ id: 'mbot2', badge: 'Versione superiore' },
+		],
+		table: [
+			{ id: 'mbot', badge: '8–12 anni' },
+			{ id: 'mbot2', badge: '10–14 anni' },
+		],
+		conclusion: { id: 'mbot', badge: 'Sì se 8–12 anni' },
+	},
+	'mbot-review-es': {
+		locale: 'es',
+		market: 'es',
+		pick: [
+			{ id: 'mbot', badge: 'Producto del análisis' },
+			{ id: 'mbot2', badge: 'Gama superior' },
+		],
+		table: [
+			{ id: 'mbot', badge: '8–12 años' },
+			{ id: 'mbot2', badge: '10–14 años' },
+		],
+		conclusion: { id: 'mbot', badge: 'Sí si 8–12 años' },
+	},
 	'vacuum-nav': {
 		locale: 'en',
 		market: 'uk',
@@ -413,9 +465,11 @@ export const GSC_INTENT_PATHS = {
 	'/es/robot-programable-4-anos/': 'robot-4',
 	'/en/best-robot-for-a-4-year-old/': 'robot-4',
 	'/mbot-avis-faut-il-acheter-pour-un-enfant/': 'mbot-review',
-	'/de/mbot-test-kaufen/': 'mbot-review',
-	'/it/mbot-recensione-vale-la-pena/': 'mbot-review',
-	'/en/mbot-review-worth-buying/': 'mbot-review',
+	'/de/mbot-test-kaufen/': 'mbot-review-de',
+	'/it/mbot-recensione-vale-la-pena/': 'mbot-review-it',
+	'/en/mbot-review-worth-buying/': 'mbot-review-en',
+	'/uk/mbot-review-worth-buying/': 'mbot-review-en',
+	'/ca/mbot-review-worth-buying/': 'mbot-review-en',
 	'/domotique/robot-aspirateur-navigation-lidar-camera-gyroscope/': 'vacuum-nav',
 	'/en/smart-home/robot-vacuum-navigation-lidar-camera-gyro/': 'vacuum-nav',
 	'/mbot2-vs-cyberpi-comparatif/': 'mbot2-vs-cyberpi',
@@ -435,5 +489,5 @@ export const GSC_INTENT_PATHS = {
 	'/it/makeblock-cyberpi-panoramica/': 'cyberpi-overview-it',
 	'/it/attivita-mbot-far-scorrere-testo/': 'mbot-scroll-it',
 	'/es/matatalab-tale-bot-robot-educativo/': 'matatalab-tale-es',
-	'/es/mbot-opinion-vale-la-pena/': 'mbot-review',
+	'/es/mbot-opinion-vale-la-pena/': 'mbot-review-es',
 };

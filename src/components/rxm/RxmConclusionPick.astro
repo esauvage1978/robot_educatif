@@ -1,13 +1,14 @@
 ---
 /** Carte conclusion horizontale (parité live / rxm-concl-card). */
-import productsData from '../../data/products.json';
 import { MARKET_CONFIG, amazonListingUrl, marketFromPathname } from '../../lib/amazonMarket.mjs';
 import { amazonSnapshot, priceMarket } from '../../lib/amazonPriceStore.mjs';
+import { catalogForMarket } from '../../lib/marketProducts.mjs';
 import { withBase } from '../../lib/siteUrl';
 import { productAffiliateHref } from '../../lib/productGoUrl.mjs';
 import { productCutoutRel } from '../../lib/productCutout.mjs';
 import RxmIcon from './RxmIcon.astro';
 import { rxmDisplayPrice } from '../../lib/rxmDisplayPrice.mjs';
+import { RXM_CARD_UI, rxmLocaleFromPath } from '../../lib/rxmCardUi.mjs';
 
 interface Props {
 	productId: string;
@@ -17,37 +18,15 @@ interface Props {
 }
 
 const { productId, badge = '', lang, market: marketProp } = Astro.props;
-const catalogMap = (productsData as Record<string, any>) || {};
+const pathname = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
+const locale = rxmLocaleFromPath(pathname, lang);
+const ui = RXM_CARD_UI[locale] || RXM_CARD_UI.fr;
+const affiliateMarket = marketProp || marketFromPathname(pathname);
+const { catalog } = await catalogForMarket(affiliateMarket, locale);
+const catalogMap = catalog || {};
 const product =
 	catalogMap[productId] || Object.values(catalogMap).find((p: any) => p && p.id === productId);
 if (!product) throw new Error(`RxmConclusionPick: produit "${productId}" introuvable`);
-
-const UI: Record<string, Record<string, string>> = {
-	fr: {
-		indicative: 'Tarif indicatif',
-		amazon: 'Voir le prix du jour<br>sur Amazon',
-		seePrice: 'Voir le prix sur Amazon',
-		checked: 'Relevé le',
-		pros: 'Points forts',
-	},
-	en: {
-		indicative: 'Indicative price',
-		amazon: "See today's price<br>on Amazon",
-		seePrice: 'See price on Amazon',
-		checked: 'Checked on',
-		pros: 'Strengths',
-	},
-};
-const pathname = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
-const locale =
-	lang ||
-	(pathname.startsWith('/de/')
-		? 'de'
-		: pathname.startsWith('/en/') || pathname.startsWith('/uk/') || pathname.startsWith('/ca/')
-			? 'en'
-			: 'fr');
-const ui = UI[locale] || UI.fr;
-const affiliateMarket = marketProp || marketFromPathname(pathname);
 const finalAsin = String(product.asin || '').trim();
 const snap = finalAsin ? amazonSnapshot(priceMarket(affiliateMarket) || affiliateMarket) : null;
 const listing = snap?.items?.[finalAsin.toUpperCase()] || null;
@@ -68,7 +47,7 @@ const imgSrc = productCutoutRel(product.id)
 	: withBase(product.image || product.imageUrl || '/images/products/mbot2.webp');
 const name = product.shortName || product.name;
 const pros = Array.isArray(product.pros) ? product.pros : [];
-const description = product.description || '';
+const description = locale === 'fr' ? String(product.description || '') : '';
 const disp = rxmDisplayPrice({ market: affiliateMarket, productId: product.id, asin: finalAsin });
 const hasPrice = Boolean(disp?.label && /\d/.test(disp.label) && !unavailable);
 const priceDate = disp?.date || '';
