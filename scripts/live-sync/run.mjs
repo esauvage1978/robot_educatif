@@ -64,37 +64,16 @@ py("seo-relink-domotique.py", [dist]);
 console.log("live-sync: seo-groupe…");
 py("apply_seo_groupe.py", [dist]);
 
-console.log("live-sync: pin go-table.php (liens-amazon-v3)…");
 {
-	const src = path.join(ref, "go-table.php.live");
 	const dest = path.join(dist, "go-table.php");
 	const expected = "2d2e614db295b411cf51f50b0453f61552a8128b5dc534f3be6d95246251efb7";
-	const got = sha256File(src);
-	if (got !== expected) {
-		console.error(`live-sync: go-table.php.live sha mismatch ${got}`);
-		process.exit(1);
-	}
-	fs.copyFileSync(src, dest);
-	console.log(`live-sync: pinned dist/go-table.php`);
-}
-
-const ukPatches = [
-	[
-		"uk/smart-home/error/shelly-overpower/index.html",
-		"uk-smart-home-error-shelly-overpower-index.html.live",
-	],
-	[
-		"uk/smart-home/error/shelly-overtemp/index.html",
-		"uk-smart-home-error-shelly-overtemp-index.html.live",
-	],
-];
-for (const [rel, refName] of ukPatches) {
-	const src = path.join(ref, refName);
-	if (fs.existsSync(src)) {
-		const dest = path.join(dist, rel);
-		fs.mkdirSync(path.dirname(dest), { recursive: true });
-		fs.copyFileSync(src, dest);
-		console.log(`live-sync: patched dist/${rel}`);
+	if (fs.existsSync(dest)) {
+		const got = sha256File(dest);
+		if (got !== expected) {
+			console.warn(`live-sync: dist/go-table.php sha ${got} != live ${expected.slice(0, 8)}… (check apply-go-table-live-reference.mjs)`);
+		} else {
+			console.log("live-sync: go-table.php matches live reference");
+		}
 	}
 }
 

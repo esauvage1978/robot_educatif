@@ -43,6 +43,7 @@ import QuickPicks from '../components/article/QuickPicks.astro';
 import WarningBand from '../components/article/WarningBand.astro';
 import ArticleMascotTip from '../components/article/ArticleMascotTip.astro';
 import HeroBands from '../components/article/HeroBands.astro';
+import DomotiqueSubNav from '../components/DomotiqueSubNav.astro';
 
 interface Props {
 	guide: GuideTemplate;
@@ -68,6 +69,10 @@ interface Props {
 	articlePath?: string;
 	/** Accueil de la langue pour le fil d'Ariane JSON-LD (/ par défaut). */
 	homeHref?: string;
+	/** Rubrique domotique active sous le header (ex. esp32). */
+	domotiqueSubnavCategory?: string;
+	/** Classe CSS additionnelle sur .guide-tpl (ex. esp32-rubrique-rxm). */
+	guideExtraClass?: string;
 }
 
 const {
@@ -87,6 +92,8 @@ const {
 	htmlLang,
 	market = 'fr',
 	homeHref = '/',
+	domotiqueSubnavCategory,
+	guideExtraClass,
 } = Astro.props;
 
 const UI = {
@@ -173,10 +180,11 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 		)}
 	</head>
 
-	<body class:list={['guide-tpl-body', articleRefonte && 'article-refonte--on']}>
+	<body class:list={['guide-tpl-body', articleRefonte && 'article-refonte--on', domotiqueSubnavCategory && 'catalog-pilot']}>
 		<Header />
+		{domotiqueSubnavCategory && <DomotiqueSubNav currentCategory={domotiqueSubnavCategory} />}
 		<main
-			class:list={['guide-tpl', articleRefonte && 'guide-tpl--refonte']}
+			class:list={['guide-tpl', articleRefonte && 'guide-tpl--refonte', guideExtraClass]}
 			data-guide-template={articleRefonte ? 'refonte-v1' : 'v1'}
 			data-pagefind-ignore={preview ? 'all' : undefined}
 		>
@@ -385,6 +393,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 					</div>
 				</section>
 
+				{guide.products.length > 0 && (
 				<section class="gt-products" id="modeles" aria-labelledby="gt-products-title">
 					<h2 id="gt-products-title" class="gt-h2">{guide.productsTitle}</h2>
 					{guide.productsIntro && <p class="gt-section-intro">{guide.productsIntro}</p>}
@@ -393,6 +402,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 						{guide.products.map((product) => <GuideProductCard product={product} market={market} lang={lang} />)}
 					</div>
 				</section>
+				)}
 
 				{articleRefonte && guide.quickPicks?.length ? (
 					<QuickPicks lang={lang} picks={guide.quickPicks} showMascot />
