@@ -70,8 +70,16 @@ export function frSlugFromPagePath(pathname) {
 }
 
 /** @param {{ articleTheme?: string }} [frontmatter] */
+const REFONTE_PATHS = new Set([
+	'/domotique/rubrique/esp32',
+	'/domotique/rubrique/robots-aspirateurs',
+	'/en/smart-home/robot-vacuums',
+]);
+
 export function isArticleRefonte({ slug, pathname, frontmatter } = {}) {
 	if (frontmatter?.articleTheme === 'refonte') return true;
+	const norm = normalizePath(pathname || '');
+	if (REFONTE_PATHS.has(norm)) return true;
 	if (slug && ARTICLE_REFONTE_FR_SLUGS.has(slug)) return true;
 	const tail = slug || slugFromPagePath(pathname || '');
 	if (HOMEY_I18N_SLUGS.has(tail) || GUIDE_5_I18N_SLUGS.has(tail)) return true;

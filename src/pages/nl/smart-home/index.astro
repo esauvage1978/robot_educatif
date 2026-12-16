@@ -1,0 +1,38 @@
+---
+import DomotiqueToolLayout from '../../../layouts/DomotiqueToolLayout.astro';
+import { withBase } from '../../../lib/siteUrl';
+
+const lang = 'nl';
+const title = 'Smart home: gidsen, tests en ESP32-projecten';
+const description =
+	'Onafhankelijke smart-home gidsen voor Nederland en België: starters, Home Assistant, Zigbee en ESP32-projecten.';
+const articlePath = '/nl/smart-home/';
+const pubDate = new Date('2026-10-24T00:00:00Z');
+---
+
+<DomotiqueToolLayout
+	{title}
+	{description}
+	{lang}
+	{pubDate}
+	{articlePath}
+	hubLabel="Smart home"
+	contentProvidesH1={true}
+	skipDefaultBreadcrumb={true}
+	breadcrumbItems={[
+		{ name: 'Home', url: withBase('/nl/') },
+		{ name: 'Smart home', url: withBase(articlePath) },
+	]}
+>
+	<h1>{title}</h1>
+	<p>
+		Hub voor <strong>slimme woning</strong> in het Nederlands. Prijzen wijzigen vaak — controleer het actuele aanbod bij
+		de verkoper.
+	</p>
+	<h2>Rubrieken</h2>
+	<ul>
+		<li><a href={withBase('/nl/smart-home/esp32-projects/')}>ESP32-projecten</a></li>
+		<li><a href={withBase('/nl/smart-home/error/')}>Foutcodes & troubleshooting</a></li>
+		<li><a href={withBase('/nl/smart-home/topics/')}>Thema’s & onderwerpen</a></li>
+	</ul>
+</DomotiqueToolLayout>

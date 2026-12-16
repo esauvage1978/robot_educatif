@@ -12,14 +12,17 @@ import { withBase } from '../../lib/siteUrl';
 import { resolvePageOgImageFromPath } from '../../lib/pageOgImageFromPath.mjs';
 import PageColumns from '../../components/PageColumns.astro';
 import CulturaBannerArticle from '../../components/CulturaBannerArticle.astro';
+import { UNPUBLISHED_CATEGORY_SLUGS } from '../../lib/unpublishedCategorySlugs.mjs';
 
 export async function getStaticPaths() {
 	const posts = await getCollection('blog');
 	const index = buildCategoryIndex(posts);
-	return [...index.values()].map((entry) => ({
-		params: { slug: entry.slug },
-		props: { entry },
-	}));
+	return [...index.values()]
+		.filter((entry) => !UNPUBLISHED_CATEGORY_SLUGS.has(entry.slug))
+		.map((entry) => ({
+			params: { slug: entry.slug },
+			props: { entry },
+		}));
 }
 
 const { entry } = Astro.props;
