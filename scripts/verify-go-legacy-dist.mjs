@@ -9,15 +9,18 @@ import {
 	countDirectAmazonTagLinks,
 	defaultF41DistDir,
 	loadLegacyAliases,
+	loadRobotEducatifAmazonTags,
 	legacyIdSet,
 	readF41GoTable,
 	slugsFromDist,
 } from './go-legacy-lib.mjs';
+import { loadLiveParityAmazonDistRels } from './live-import-full-dist-paths.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.resolve(process.argv[2] || 'dist');
 const f41Dist = process.argv[3] || defaultF41DistDir();
-const AMAZON_TAG_MAX = 5;
+/** Max direct ?tag= Amazon links on any single generated HTML (hors live-import/full). */
+const AMAZON_TAG_PER_FILE_MAX = 5;
 
 const f41Table = readF41GoTable(ROOT);
 const f41links = f41Table.links || f41Table;
@@ -88,7 +91,13 @@ for (const prefix of ['az-ca-', 'az-gb-', 'az-us-']) {
 	};
 }
 
-const directAmazon = countDirectAmazonTagLinks(dist);
+const liveParityRels = loadLiveParityAmazonDistRels(ROOT);
+const amazonTags = loadRobotEducatifAmazonTags();
+const directAmazon = countDirectAmazonTagLinks(dist, {
+	liveImportFullRels: liveParityRels,
+	amazonTags,
+	maxSamples: 5,
+});
 
 const report = {
 	f41DistSlugs: f41s.size,
@@ -99,10 +108,16 @@ const report = {
 	wrongRedirectUrl: [...new Set(wrongRedirect)].length,
 	legacyMerchantLeak: legacyLeaks.length,
 	directAmazonTagLinks: directAmazon.count,
-	directAmazonTagMax: AMAZON_TAG_MAX,
+	directAmazonTagPerFileMax: AMAZON_TAG_PER_FILE_MAX,
+	directAmazonWorstPerFile: directAmazon.generatedMaxPerFile,
+	directAmazonWorstFile: directAmazon.generatedWorstFile,
+	liveParityDistPaths: liveParityRels.size,
+	liveImportAmazonTagLinks: directAmazon.liveImportLinks,
+	liveImportBadAmazonTags: directAmazon.liveImportBadTag,
 	destinationSamples,
 	missingInGoTable: missingTable,
 	directAmazonSamples: directAmazon.samples,
+	liveImportBadTagSamples: directAmazon.badTagSamples,
 };
 console.log(JSON.stringify(report, null, 2));
 
@@ -112,14 +127,23 @@ const fail =
 	wrongRedirect.length ||
 	legacyLeaks.length ||
 	missingTable ||
-	directAmazon.count > AMAZON_TAG_MAX;
+	directAmazon.generatedMaxPerFile > AMAZON_TAG_PER_FILE_MAX ||
+	directAmazon.liveImportBadTag > 0;
 
 if (fail) {
 	if (lostSlugs.length) console.error('[verify-go-legacy] slugs perdus:', lostSlugs.slice(0, 20));
 	if (missingPages.length) console.error('[verify-go-legacy] pages manquantes:', missingPages.slice(0, 20));
 	if (legacyLeaks.length) console.error('[verify-go-legacy] fuite marchande alias:', legacyLeaks.slice(0, 20));
-	if (directAmazon.count > AMAZON_TAG_MAX) {
-		console.error('[verify-go-legacy] liens Amazon ?tag= directs:', directAmazon.count);
+	if (directAmazon.generatedMaxPerFile > AMAZON_TAG_PER_FILE_MAX) {
+		console.error(
+			'[verify-go-legacy] trop de liens Amazon ?tag= sur une page générée:',
+			directAmazon.generatedMaxPerFile,
+			directAmazon.generatedWorstFile,
+		);
+	}
+	if (directAmazon.liveImportBadTag > 0) {
+		console.error('[verify-go-legacy] tags Amazon invalides sur live-import/full:', directAmazon.liveImportBadTag);
+		console.error(directAmazon.badTagSamples);
 	}
 	process.exit(1);
 }

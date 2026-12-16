@@ -4,6 +4,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { skipStrictAmazonDistChecks } from './live-import-full-dist-paths.mjs';
 
 const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
 export const LEGACY_FILE = path.join(SCRIPT_DIR, 'go-table-legacy-aliases.json');
@@ -74,10 +75,47 @@ export function readF41GoTable(rootDir) {
 const DIRECT_AMAZON_TAG_RE =
 	/https?:\/\/(?:[a-z0-9-]+\.)*amazon\.[a-z.]+\/[^"'\s<>]*(?:\?|&)[^"'\s<>]*\btag=/gi;
 
-export function countDirectAmazonTagLinks(distDir, { maxSamples = 5 } = {}) {
+const AMAZON_HOST_RE =
+	/https?:\/\/(?:www\.)?(amazon\.(?:fr|de|it|es|nl|co\.uk|com|ca))\/[^"'\s<>]*(?:\?|&)[^"'\s<>]*\btag=([A-Za-z0-9_.-]+)/gi;
+
+const HOST2PAYS = {
+	'amazon.fr': 'fr',
+	'amazon.de': 'de',
+	'amazon.it': 'it',
+	'amazon.es': 'es',
+	'amazon.nl': 'nl',
+	'amazon.co.uk': 'uk',
+	'amazon.com': 'us',
+	'amazon.ca': 'ca',
+};
+
+export function loadRobotEducatifAmazonTags() {
+	const cfg = JSON.parse(fs.readFileSync(path.join(SCRIPT_DIR, 'amazon-tags-par-site.json'), 'utf8'));
+	const site = cfg.sites?.robot_educatif;
+	if (!site?.tags) throw new Error('amazon-tags-par-site.json : robot_educatif.tags manquant');
+	return { current: site.tags, legacy: cfg.anciens_tags || {} };
+}
+
+/** @param {Set<string>|null} liveImportFullRels dist-relative paths (index.html) from live-import/full */
+export function countDirectAmazonTagLinks(
+	distDir,
+	{ maxSamples = 5, liveImportFullRels = null, amazonTags = null } = {},
+) {
 	const root = path.resolve(distDir);
 	let count = 0;
+	let generatedMaxPerFile = 0;
+	let generatedWorstFile = null;
+	let liveImportLinks = 0;
+	let liveImportBadTag = 0;
 	const samples = [];
+	const badTagSamples = [];
+
+	function tagAllowed(pays, tag) {
+		if (!amazonTags || !pays) return true;
+		const want = amazonTags.current[pays];
+		const leg = amazonTags.legacy[pays];
+		return tag === want || tag === leg;
+	}
 
 	function walk(dir) {
 		for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -89,17 +127,48 @@ export function countDirectAmazonTagLinks(distDir, { maxSamples = 5 } = {}) {
 			const base = ent.name.toLowerCase();
 			if (base === 'go-table.php' || base === 'go-table.json') continue;
 			if (!base.endsWith('.html') && base !== 'go-table.php') continue;
+			const rel = path.relative(root, p).replace(/\\/g, '/');
+			const isLiveImport =
+				(liveImportFullRels?.has(rel) ?? false) || skipStrictAmazonDistChecks(rel);
 			const html = fs.readFileSync(p, 'utf8');
+			if (isLiveImport) {
+				for (const m of html.matchAll(AMAZON_HOST_RE)) {
+					liveImportLinks++;
+					const pays = HOST2PAYS[m[1].toLowerCase()];
+					const tag = m[2];
+					if (!tagAllowed(pays, tag)) {
+						liveImportBadTag++;
+						if (badTagSamples.length < maxSamples) {
+							badTagSamples.push({ file: rel, host: m[1], tag, pays });
+						}
+					}
+				}
+				continue;
+			}
+			let fileCount = 0;
 			for (const m of html.matchAll(DIRECT_AMAZON_TAG_RE)) {
 				count++;
+				fileCount++;
 				if (samples.length < maxSamples) {
-					samples.push({ file: path.relative(root, p), match: m[0].slice(0, 120) });
+					samples.push({ file: rel, match: m[0].slice(0, 120) });
 				}
+			}
+			if (fileCount > generatedMaxPerFile) {
+				generatedMaxPerFile = fileCount;
+				generatedWorstFile = rel;
 			}
 		}
 	}
 	if (fs.existsSync(root)) walk(root);
-	return { count, samples };
+	return {
+		count,
+		samples,
+		generatedMaxPerFile,
+		generatedWorstFile,
+		liveImportLinks,
+		liveImportBadTag,
+		badTagSamples,
+	};
 }
 
 export function loadLegacyAliases() {

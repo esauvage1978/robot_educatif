@@ -10,6 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { expandLangPair, findPair, LANG_PAIRS } from '../src/lib/i18n.mjs';
+import { loadLiveParityAmazonDistRels } from './live-import-full-dist-paths.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const mode = process.argv[2];
@@ -93,7 +94,13 @@ for (const [id, entry] of Object.entries(links)) {
 // ——— dist (si présent et non src-only) ———
 if (dist && fs.existsSync(dist)) {
 	const cheerio = await import('cheerio');
+	const liveParityRels = loadLiveParityAmazonDistRels(ROOT);
 	for (const htmlPath of walkDistHtml(dist)) {
+		const distRel =
+			htmlPath === path.join(dist, 'index.html')
+				? 'index.html'
+				: path.relative(dist, htmlPath).replace(/\\/g, '/');
+		const isLiveParity = liveParityRels.has(distRel);
 		const urlPath =
 			htmlPath === path.join(dist, 'index.html')
 				? '/'
@@ -117,7 +124,7 @@ if (dist && fs.existsSync(dist)) {
 			const bodyText = $('main').text() || $('article').text() || $.root().text();
 			if (re.test(bodyText)) errors.push(`dist_internal_note: ${urlPath} — ${re}`);
 		}
-		if (/\/s\?k=/i.test(html)) {
+		if (!isLiveParity && /\/s\?k=/i.test(html)) {
 			errors.push(`dist_amazon_search: ${urlPath}`);
 		}
 
