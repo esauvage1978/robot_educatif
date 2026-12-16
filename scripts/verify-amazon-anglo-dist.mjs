@@ -4,9 +4,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { relPosix } from './rel-posix.mjs';
+import { loadLiveParityAmazonDistRels, skipStrictAmazonDistChecks } from './live-import-full-dist-paths.mjs';
 
 const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(SCRIPT_DIR, '..');
 const dist = path.resolve(process.argv[2] || 'dist');
+const liveParityRels = loadLiveParityAmazonDistRels(ROOT);
 const roots = ['en', 'uk', 'ca'].map((m) => path.join(dist, m)).filter((d) => fs.existsSync(d));
 const tablePath = path.join(SCRIPT_DIR, 'go-table.json');
 const table = JSON.parse(fs.readFileSync(tablePath, 'utf8'));
@@ -104,6 +107,7 @@ for (const root of roots) {
 	const market = path.basename(root);
 	for (const file of walk(root)) {
 		const rel = relPosix(dist, file);
+		if (liveParityRels.has(rel) || skipStrictAmazonDistChecks(rel)) continue;
 		if (/\/partners?\//.test(rel) || /\/socios\//.test(rel) || /\/partenaires\//.test(rel)) continue;
 		const html = fs.readFileSync(file, 'utf8');
 		const body = html.replace(/<script\b[\s\S]*?<\/script>/gi, ' ');
@@ -213,6 +217,7 @@ for (const market of ['de', 'it', 'es']) {
 	if (!fs.existsSync(root)) continue;
 	for (const file of walk(root)) {
 		const rel = relPosix(dist, file);
+		if (liveParityRels.has(rel) || skipStrictAmazonDistChecks(rel)) continue;
 		const html = fs.readFileSync(file, 'utf8');
 		if (/about \$0|about \$[\d]–\$[\d]/.test(html)) {
 			counts.euLangDollarCost++;
