@@ -67,6 +67,13 @@ py("apply_seo_groupe.py", [dist]);
 console.log("live-sync: apply committed live-import HTML…");
 py("apply_imported_html_parity.py", [dist]);
 
+console.log("live-sync: inject US Amazon prices on /en/…");
+{
+	const inject = path.join(root, "scripts", "inject-us-amazon-prices-dist.mjs");
+	const r = spawnSync(process.execPath, [inject, dist], { cwd: root, stdio: "inherit" });
+	if (r.status !== 0) process.exit(r.status ?? 1);
+}
+
 console.log("live-sync: prune category hubs 404 on live…");
 {
 	const prune = path.join(liveSync, "prune-live-404-categories.mjs");

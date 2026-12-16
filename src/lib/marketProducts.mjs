@@ -5,6 +5,7 @@ import amazonLatestDe from '../data/amazon-latest-de.json';
 import amazonLatestIt from '../data/amazon-latest-it.json';
 import amazonLatestEs from '../data/amazon-latest-es.json';
 import amazonLatestCa from '../data/amazon-latest-ca.json';
+import amazonLatestUs from '../data/amazon-latest-us.json';
 import { NOEL_PRODUCT_COPY } from '../data/noelGuideI18n.mjs';
 import { fmtMarketPrice, MARKET_CONFIG } from './amazonMarket.mjs';
 
@@ -15,6 +16,7 @@ const AMAZON_BY_FILE = {
 	'amazon-latest-it.json': amazonLatestIt,
 	'amazon-latest-es.json': amazonLatestEs,
 	'amazon-latest-ca.json': amazonLatestCa,
+	'amazon-latest-us.json': amazonLatestUs,
 };
 
 const PRIX_JOUR_MS = 24 * 60 * 60 * 1000;
@@ -51,7 +53,7 @@ export async function catalogForMarket(market, locale) {
 			const currencyOk = !row.devise || row.devise === cfg.currency;
 			if (!releveFrais(meta.releve)) {
 				clone.priceRange = '';
-			} else if (cfg.showPrices && currencyOk) {
+			} else if (cfg.showPrices && market !== 'us' && currencyOk) {
 				if (!clone.amazonIndispo && row.prix != null) {
 					clone.priceRange = fmtMarketPrice(row.prix, market);
 					clone.prixReleveLe = meta.releveAffichage || clone.prixReleveLe;

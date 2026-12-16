@@ -51,9 +51,9 @@ export const MARKET_CONFIG = {
 		tag: 'roboteducatif-20',
 		currency: 'USD',
 		symbol: '$',
-		dataFile: null,
+		dataFile: 'amazon-latest-us.json',
 		showCultura: false,
-		showPrices: false,
+		showPrices: true,
 	},
 	ca: {
 		host: 'www.amazon.ca',
