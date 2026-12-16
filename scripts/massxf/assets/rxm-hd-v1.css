@@ -4,3 +4,22 @@
 .site-header .logo-svg--header>rect:first-child{fill:#0000}
 @media (max-width:1023px){.site-header .brand .logo-svg,.site-header .brand .brand__logo-img.logo-svg{height:46px}}
 @media (min-width:728px){.cultura-article-ads__leader{display:none}}
+
+/* hero-choix-auteur-v1 : bloc « Notre choix » du hero + contraste du lien auteur */
+.ph-head .mnz-choix{margin:14px auto 2px;max-width:560px;width:100%;box-sizing:border-box;text-align:center}
+.ph-head .mnz-choix .mnz-choix-t{margin:0 0 8px;color:#c8d4e5;font:800 .78rem/1.2 "Nunito",system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.ph-head .mnz-choix ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.ph-head .mnz-choix li{list-style:none;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 12px;margin:0;padding:8px 8px 8px 14px;background:#ffffff12;border:1px solid #ffffff26;border-radius:14px;text-align:left}
+.ph-head .mnz-choix li::marker{content:none}
+.ph-head .mnz-choix li>span{color:#fff;font:800 .98rem/1.3 "Nunito",system-ui,sans-serif}
+.ph-head .mnz-choix li>a{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;margin-left:auto;padding:6px 13px;border-radius:999px;background:#48e5cb;color:#101c32;font:800 .86rem/1.2 "Nunito",system-ui,sans-serif;text-decoration:none;border:0}
+.ph-head .mnz-choix li>a:hover,.ph-head .mnz-choix li>a:focus-visible{background:#7ff0d6;color:#101c32;text-decoration:none}
+.ph-head .mnz-choix .mnz-choix-n{margin:8px 0 0;color:#c8d4e5;font-size:.8rem;line-height:1.35}
+.ph-head .by a,.ph-head .by a:visited{color:#c8d4e5;text-decoration-color:#c8d4e5b3}
+.ph-head .by a:hover,.ph-head .by a:focus-visible{color:#fff}
+
+/* bf-cultura-gmk-v1 : listes des cartes de prose sur toute la largeur interieure de la carte */
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rxm-card > ul,
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rxm-card > ol,
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rxm-card > ul > li,
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rxm-card > ol > li{max-width:none}
