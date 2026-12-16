@@ -1,12 +1,20 @@
 # Live-sync (post-build)
 
-Deterministic patches so `npm run build` matches production HTML at https://robot-educatif.info after the Dec 2026 on-server edits.
+Deterministic patches so `npm run build` matches production HTML using **committed** snapshots in `src/content/live-import/` (no network during build).
 
 ## Pipeline
 
 1. `npm run build:site` — Astro + hreflang sitemap + `/go/` table generation
 2. `scripts/massxf/postbuild.mjs` — catalogue / RXM transforms (`rxm/*.css` copied from pinned live assets)
-3. `scripts/live-sync/run.mjs` — schema-maillage, SEO fusion relink, seo-groupe (meta/vitesse/hreflang), Amazon v3 pin
+3. `scripts/live-sync/run.mjs` — schema-maillage, SEO fusion relink, seo-groupe (meta/vitesse/hreflang), `apply_imported_html_parity.py`, category prune
+
+## Refresh snapshots (manual, network)
+
+```bash
+node scripts/live-sync/import-live-snapshots.mjs
+```
+
+Commit `src/content/live-import/`. Edit those files to change build output.
 
 ## Pinned server files (byte-identical)
 

@@ -64,11 +64,8 @@ py("seo-relink-domotique.py", [dist]);
 console.log("live-sync: seo-groupe…");
 py("apply_seo_groupe.py", [dist]);
 
-console.log("live-sync: guide-tpl main parity (live reference)…");
-py("apply_live_main_parity.py", [dist]);
-
-console.log("live-sync: head inline-style parity (live reference)…");
-py("apply_head_style_parity.py", [dist]);
+console.log("live-sync: apply committed live-import HTML…");
+py("apply_imported_html_parity.py", [dist]);
 
 console.log("live-sync: prune category hubs 404 on live…");
 {

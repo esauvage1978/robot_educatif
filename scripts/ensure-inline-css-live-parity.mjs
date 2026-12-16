@@ -13,7 +13,8 @@ import { stripHtmlBodyPageOverflow } from './strip-html-body-overflow.mjs';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, '..');
 const distDir = path.resolve(process.argv[2] ?? path.join(ROOT, 'dist'));
-const liveDir = path.resolve(process.argv[3] ?? process.env.LIVE_DIR ?? '');
+const defaultLiveDir = path.join(ROOT, 'src/content/live-import/css-parity');
+const liveDir = path.resolve(process.argv[3] ?? process.env.LIVE_DIR ?? defaultLiveDir);
 const relListPath = path.resolve(
 	process.argv[4] ?? process.env.REL_LIST ?? path.join(__dirname, '../../re-ab-20261104/rel.txt'),
 );
@@ -170,18 +171,14 @@ function liveSnapshotPath(relPath) {
 	return path.join(liveDir, `${rel.replace(/\//g, '_')}_index.html`);
 }
 
-async function fetchLive(pathname, relForLocal = '') {
-	if (liveDir && relForLocal) {
-		const snap = liveSnapshotPath(relForLocal.replace(/\/index\.html$/, '/'));
-		if (fs.existsSync(snap)) return fs.readFileSync(snap, 'utf8');
-	}
-	const url = `${SITE}${pathname.endsWith('/') ? pathname : `${pathname}/`}`;
-	const res = await fetch(url, {
-		redirect: 'follow',
-		headers: { 'User-Agent': 'ManusoCssParity/1.0' },
-	});
-	if (!res.ok) throw new Error(`${url} → HTTP ${res.status}`);
-	return res.text();
+function readLiveSnapshot(pathname, relForLocal = '') {
+	if (!liveDir || !relForLocal) return null;
+	const rel = relForLocal.replace(/\/index\.html$/, '/');
+	const snap = liveSnapshotPath(rel);
+	if (fs.existsSync(snap)) return fs.readFileSync(snap, 'utf8');
+	const flat = path.join(liveDir, rel.replace(/\//g, '_').replace(/\/$/, '') + '_index.html');
+	if (fs.existsSync(flat)) return fs.readFileSync(flat, 'utf8');
+	return null;
 }
 
 function loadRelListFiles() {
@@ -262,22 +259,16 @@ async function main() {
 		const pathname = `/${rel.replace(/index\.html$/, '')}`;
 		const distHtml = fs.readFileSync(file, 'utf8');
 		const distLen = inlineStyleCharLen(distHtml);
-		let liveHtml;
-		try {
-			liveHtml = await fetchLive(pathname, rel);
-		} catch {
+		let liveHtml = readLiveSnapshot(pathname, rel);
+		if (!liveHtml) {
 			const slugEarly = rel.replace(/\/index\.html$/, '');
 			if (NOEL_GUIDE_SLUGS.includes(slugEarly)) {
-				try {
-					liveHtml = await fetchLive(NOEL_CSS_LIVE_FALLBACK);
-				} catch {
-					skipped++;
-					continue;
-				}
-			} else {
-				skipped++;
-				continue;
+				liveHtml = readLiveSnapshot(NOEL_CSS_LIVE_FALLBACK, 'robot-educatif-cadeau-noel-2026/index.html');
 			}
+		}
+		if (!liveHtml) {
+			skipped++;
+			continue;
 		}
 		const liveLen = inlineStyleCharLen(liveHtml);
 		if (liveLen < 1000) {
