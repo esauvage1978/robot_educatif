@@ -64,6 +64,19 @@ py("seo-relink-domotique.py", [dist]);
 console.log("live-sync: seo-groupe…");
 py("apply_seo_groupe.py", [dist]);
 
+console.log("live-sync: guide-tpl main parity (live reference)…");
+py("apply_live_main_parity.py", [dist]);
+
+console.log("live-sync: head inline-style parity (live reference)…");
+py("apply_head_style_parity.py", [dist]);
+
+console.log("live-sync: prune category hubs 404 on live…");
+{
+	const prune = path.join(liveSync, "prune-live-404-categories.mjs");
+	const r = spawnSync(process.execPath, [prune], { cwd: root, stdio: "inherit" });
+	if (r.status !== 0) process.exit(r.status ?? 1);
+}
+
 {
 	const dest = path.join(dist, "go-table.php");
 	const src = path.join(ref, "go-table.php.live");

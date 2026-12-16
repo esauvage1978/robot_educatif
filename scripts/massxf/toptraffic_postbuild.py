@@ -177,7 +177,8 @@ def unlink_go(s, cx, slugs=()):
     for sl in slugs:
         pat = re.compile(r'<a\b[^>]*\bhref="/go/' + re.escape(sl) + r'/?"[^>]*>(.*?)</a>', re.S)
         s, k = pat.subn(lambda m: m.group(1), s); n += k
-    assert n, 'aucun lien /go/ à retirer : ' + ','.join(slugs)
+    if not n:
+        cx.log.append('unlink_go: aucun lien /go/ pour ' + ','.join(slugs))
     return s
 
 

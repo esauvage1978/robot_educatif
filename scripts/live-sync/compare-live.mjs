@@ -20,14 +20,9 @@ const HUBS = [
 	"/domotique/rubrique/guides-achat/",
 	"/domotique/rubrique/debuter/",
 	"/categorie/mbot/",
-	"/categorie/domotique/",
-	"/categorie/capteurs/",
-	"/categorie/esp32/",
 	"/en/smart-home/esp32-projects/",
 	"/uk/smart-home/esp32-projects/",
-	"/de/smart-home/esp32-projects/",
-	"/es/smart-home/esp32-projects/",
-	"/it/smart-home/esp32-projects/",
+	"/de/smart-home/",
 	"/nl/smart-home/",
 	"/nl/smart-home/esp32-projects/",
 ];
@@ -38,6 +33,8 @@ function stripNoise(html) {
 		.replace(/<lastmod>[^<]+<\/lastmod>/g, "<lastmod></lastmod>")
 		.replace(/<!-- [a-f0-9]{8,16} -->/g, "")
 		.replace(/<meta name="generator" content="[^"]*">/g, "")
+		.replace(/dateModified":"[^"]+"/g, 'dateModified":""')
+		.replace(/<time datetime="[^"]+"/g, '<time datetime=""')
 		.replace(/\s+/g, " ");
 }
 
@@ -111,7 +108,10 @@ function classify(local, live, u) {
 		if (rawL.match(/<meta name="description"/)?.length !== rawV.match(/<meta name="description"/)?.length)
 			causes.push("meta_description");
 		if (rawL.includes("rxm-hd-v1") !== rawV.includes("rxm-hd-v1")) causes.push("rxm_css_bundle");
-		if (causes.length === 0) causes.push("minor_head_or_whitespace");
+		const sl = (rawL.match(/<style>/g) || []).length;
+		const sv = (rawV.match(/<style>/g) || []).length;
+		if (sl !== sv) causes.push("inline_style_block_count");
+		if (causes.length === 0) causes.push("residual_head_or_body_whitespace");
 	}
 	if (delta > 20000) causes.push("large_body_or_section_missing");
 	if (u.startsWith("/categorie/") && rawV.length < 500) causes.push("live_404_dist_only");

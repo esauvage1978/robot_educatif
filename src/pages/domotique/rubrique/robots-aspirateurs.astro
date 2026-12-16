@@ -1,0 +1,130 @@
+---
+import GuideArticleLayout from '../../../layouts/GuideArticleLayout.astro';
+import { robotsAspirateursRubriqueFrGuide } from '../../../data/guideTemplates/robots-aspirateurs-rubrique-fr';
+import { withBase } from '../../../lib/siteUrl';
+
+const title = robotsAspirateursRubriqueFrGuide.h1;
+const description =
+	'Choisir un robot aspirateur : modèles à moins de 200 €, marques compatibles Home Assistant, navigation LiDAR ou caméra, serpillières et stations.';
+const articleSlug = 'domotique-rubrique-robots-aspirateurs';
+const articlePath = '/domotique/rubrique/robots-aspirateurs/';
+---
+
+<GuideArticleLayout
+	guide={robotsAspirateursRubriqueFrGuide}
+	{title}
+	{description}
+	pubDate={new Date('2026-10-23')}
+	updatedDate={new Date('2026-11-18')}
+	{articleSlug}
+	{articlePath}
+	domotiqueSubnavCategory="robots-aspirateurs"
+	rubriqueProseOnly={true}
+	proseExtraClass="gt-prose--rxm-host"
+>
+	<p>
+		Un <strong>robot aspirateur</strong> s'achète sur trois critères : la <strong>navigation</strong>, le{' '}
+		<strong>système de lavage</strong> et l'<strong>intégration Home Assistant</strong> (locale ou cloud). Nos guides
+		passent ces trois points en revue, fiches constructeur et intégrations officielles à l'appui.
+	</p>
+
+	<nav class="page-toc" aria-label="Sommaire">
+		<p><strong>Sommaire</strong></p>
+		<ol>
+			<li><a href="#lessentiel-en-un-tableau">Tableau des guides</a></li>
+			<li><a href="#notre-meilleur-choix">Notre meilleur choix</a></li>
+			<li><a href="#guides-connexes-robots-aspirateurs-robots-aspirateurs-maillage">Guides connexes</a></li>
+			<li><a href="#faq-robots-aspirateurs-faq-robots-aspirateurs">FAQ</a></li>
+		</ol>
+	</nav>
+
+	<h2 id="lessentiel-en-un-tableau">L'essentiel en un tableau</h2>
+	<div class="tableau empile">
+		<table>
+			<thead>
+				<tr>
+					<th scope="col">Guide</th>
+					<th scope="col">La question traitée</th>
+					<th scope="col">Notre réponse courte</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td data-label="Guide">
+						<span class="td-val"><a href={withBase('/domotique/robot-aspirateur-moins-de-200-euros/')}>Robot aspirateur à moins de 200 €</a></span>
+					</td>
+					<td data-label="La question traitée"><span class="td-val">quel modèle à petit budget</span></td>
+					<td data-label="Notre réponse courte"><span class="td-val">Roborock Q7 M5 (LiDAR, 4200 Pa selon le fabricant)</span></td>
+				</tr>
+				<tr>
+					<td data-label="Guide">
+						<span class="td-val"><a href={withBase('/domotique/robot-aspirateur-compatible-home-assistant/')}>Robots compatibles Home Assistant</a></span>
+					</td>
+					<td data-label="La question traitée"><span class="td-val">quelles marques s'intègrent, en local ou en cloud</span></td>
+					<td data-label="Notre réponse courte"><span class="td-val">Roborock (intégration officielle, pilotage local)</span></td>
+				</tr>
+				<tr>
+					<td data-label="Guide">
+						<span class="td-val"><a href={withBase('/domotique/robot-aspirateur-navigation-lidar-camera-gyroscope/')}>LiDAR, caméra ou gyroscope</a></span>
+					</td>
+					<td data-label="La question traitée"><span class="td-val">quelle navigation</span></td>
+					<td data-label="Notre réponse courte"><span class="td-val">le LiDAR</span></td>
+				</tr>
+				<tr>
+					<td data-label="Guide">
+						<span class="td-val"><a href={withBase('/domotique/robot-aspirateur-laveur-serpilliere-station/')}>Robot laveur : serpillières et stations</a></span>
+					</td>
+					<td data-label="La question traitée"><span class="td-val">quel système de lavage</span></td>
+					<td data-label="Notre réponse courte"><span class="td-val">serpillières rotatives avec relevage automatique</span></td>
+				</tr>
+			</tbody>
+		</table>
+	</div>
+
+	<h2 id="notre-meilleur-choix">Notre meilleur choix</h2>
+	<p>
+		<strong>Un robot à navigation LiDAR d'une marque intégrée officiellement à Home Assistant, comme Roborock.</strong> À petit
+		budget, c'est le <a href={withBase('/domotique/robot-aspirateur-moins-de-200-euros/')}>Roborock Q7 M5</a>. Pas encore de
+		serveur domotique ? Voir la rubrique <a href={withBase('/domotique/rubrique/debuter/')}>Débuter</a>.
+	</p>
+
+	<h2 id="guides-connexes-robots-aspirateurs-robots-aspirateurs-maillage">Guides connexes robots aspirateurs</h2>
+	<ul>
+		<li>
+			<strong>Budget</strong> : <a href={withBase('/domotique/robot-aspirateur-moins-de-200-euros/')}>robot aspirateur à moins de 200 €</a>{' '}
+			(LiDAR, aspiration, lavage simple).
+		</li>
+		<li>
+			<strong>Intégration</strong> :{' '}
+			<a href={withBase('/domotique/robot-aspirateur-compatible-home-assistant/')}>marques compatibles Home Assistant</a> (Roborock,
+			Dreame, etc.).
+		</li>
+		<li>
+			<strong>Navigation</strong> :{' '}
+			<a href={withBase('/domotique/robot-aspirateur-navigation-lidar-camera-gyroscope/')}>LiDAR, caméra ou gyroscope</a>.
+		</li>
+		<li>
+			<strong>Lavage</strong> : <a href={withBase('/domotique/robot-aspirateur-laveur-serpilliere-station/')}>serpillières et stations</a>.
+		</li>
+		<li>
+			<strong>Dépannage</strong> : <a href={withBase('/domotique/diagnostic-par-symptome/')}>diagnostic par symptôme</a> si le robot est «
+			unavailable » dans HA.
+		</li>
+	</ul>
+
+	<h2 id="faq-robots-aspirateurs-faq-robots-aspirateurs">FAQ robots aspirateurs</h2>
+	<details>
+		<summary>Un robot Wi-Fi sans Home Assistant est-il une erreur ?</summary>
+		<p>
+			Pas forcément pour une maison sans box domotique. Dès que vous voulez des automatisations avec capteurs Zigbee, un robot{' '}
+			<strong>intégré officiellement à HA</strong> évite un cloud propriétaire supplémentaire.
+		</p>
+	</details>
+	<details>
+		<summary>LiDAR ou caméra pour un salon encombré ?</summary>
+		<p>
+			Le <strong>LiDAR</strong> gère mieux les obstacles bas et les tapis ; la caméra peut suffire sur budget très serré. Voir le comparatif
+			navigation ci-dessus.
+		</p>
+	</details>
+</GuideArticleLayout>

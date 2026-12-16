@@ -132,6 +132,7 @@ const next = [
 	articleSlug={articleSlug}
 	articlePath={articlePath}
 	domotiqueSubnavCategory="esp32"
+	proseExtraClass="gt-prose--rxm-host"
 >
 	<div class="esp32-rubrique-rxm">
 	<figure class="e32-hero-fig">
@@ -294,32 +295,6 @@ const next = [
 					<a class="re-link" href={withBase(L.kit)}>Lire l’unboxing complet</a>
 				</div>
 			</div>
-		</div>
-	</section>
-
-	<!-- G. FAQ -->
-	<section class="rh-section e32-faq" aria-labelledby="e32-faq-t">
-		<div class="rh-wrap">
-			<h2 id="e32-faq-t">FAQ</h2>
-			{faqSchema.map((item) => (
-				<div class="e32-faq__item">
-					<h3>{item.question}</h3>
-					{item.question === 'Par quelle carte ESP32 commencer ?' && (
-						<p>
-							Une DevKit clairement identifiée (ESP32 classique ou ESP32-C6) est plus simple qu’une carte minuscule aux boutons cachés. Notre{' '}
-							<a href={withBase(L.carte)}>guide des cartes</a> détaille les différences.
-						</p>
-					)}
-					{item.question === 'Le premier flash se fait-il en USB ?' && (
-						<p>
-							Oui. Le{' '}
-							<a href={withBase('/domotique/flasher-code-esp32-esphome/')}>premier flash se fait en USB</a>. Ensuite, une fois l’appareil adopté, les{' '}
-							<a href={withBase('/domotique/mises-a-jour-ota-esphome/')}>mises à jour peuvent passer en OTA</a>, sans câble.
-						</p>
-					)}
-					{item.question !== 'Par quelle carte ESP32 commencer ?' && item.question !== 'Le premier flash se fait-il en USB ?' && <p>{item.answer}</p>}
-				</div>
-			))}
 		</div>
 	</section>
 
