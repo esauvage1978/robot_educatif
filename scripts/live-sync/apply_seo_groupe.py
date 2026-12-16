@@ -94,9 +94,24 @@ def main():
     s2 = os.path.join(work, "s2")
     os.makedirs(s2)
     open(os.path.join(work, "sm.xml"), "wb").write(sm)
-    for p in pages:
-        src = html_path(dist, p)
-        shutil.copyfile(src, os.path.join(s2, fn(p)))
+    hub_ref = os.path.join(HERE, "reference", "nl-smart-home-index.html.live")
+    hub_dest = html_path(dist, "/nl/smart-home/")
+    if not os.path.isfile(hub_dest) and os.path.isfile(hub_ref):
+        os.makedirs(os.path.dirname(hub_dest), exist_ok=True)
+        shutil.copyfile(hub_ref, hub_dest)
+        if "/nl/smart-home/" not in pages:
+            pages.append("/nl/smart-home/")
+
+    def walk_copy(dp):
+        for d2, _dn, files in os.walk(dp):
+            if "index.html" not in files:
+                continue
+            rel = os.path.relpath(d2, dist)
+            p = "/" if rel == "." else "/" + rel.replace(os.sep, "/") + "/"
+            src = os.path.join(d2, "index.html")
+            shutil.copyfile(src, os.path.join(s2, fn(p)))
+
+    walk_copy(dist)
     r = subprocess.run(
         [sys.executable, os.path.join(SG, "hreflang_v2.py"), work],
         capture_output=True,

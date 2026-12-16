@@ -79,8 +79,14 @@ console.log("live-sync: pin go-table.php (liens-amazon-v3)…");
 }
 
 const ukPatches = [
-	["uk/smart-home/error/shelly-overpower/index.html", "uk-smart-home-error-shelly-overpower.html.live"],
-	["uk/smart-home/error/shelly-overtemp/index.html", "uk-smart-home-error-shelly-overtemp.html.live"],
+	[
+		"uk/smart-home/error/shelly-overpower/index.html",
+		"uk-smart-home-error-shelly-overpower-index.html.live",
+	],
+	[
+		"uk/smart-home/error/shelly-overtemp/index.html",
+		"uk-smart-home-error-shelly-overtemp-index.html.live",
+	],
 ];
 for (const [rel, refName] of ukPatches) {
 	const src = path.join(ref, refName);

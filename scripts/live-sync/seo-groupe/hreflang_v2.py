@@ -30,7 +30,7 @@ SMS=SM.decode('utf-8')
 urls=sorted(set(re.findall(r'<loc>([^<]*)</loc>',SMS)))
 res=[(u[len(B):],200 if os.path.exists(fn(u[len(B):])) else 0) for u in urls]
 bad=[r for r in res if r[1]!=200]; print('pages',len(urls),'absentes',bad)
-HUB_EXISTS=('/nl/smart-home/' in dict(res)) and dict(res)['/nl/smart-home/']==200
+HUB_EXISTS=os.path.exists(fn('/nl/smart-home/')) and os.path.getsize(fn('/nl/smart-home/'))>1000
 RAW={}
 def raw(p):
     if p not in RAW: RAW[p]=open(fn(p),'rb').read()
