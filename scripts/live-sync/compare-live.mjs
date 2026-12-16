@@ -89,13 +89,15 @@ async function fetchLive(u) {
 }
 
 function classify(local, live, u) {
-	const ls = stripNoise(local);
-	const lv = stripNoise(live);
+	const loc = typeof local === "string" ? local : local.toString("utf8");
+	const liv = typeof live === "string" ? live : live.toString("utf8");
+	const ls = stripNoise(loc);
+	const lv = stripNoise(liv);
 	if (createHash("sha256").update(ls).digest("hex") === createHash("sha256").update(lv).digest("hex")) {
 		return { status: "ok", cause: null };
 	}
-	const rawL = local.toString("utf8");
-	const rawV = live.toString("utf8");
+	const rawL = loc;
+	const rawV = liv;
 	const delta = rawL.length - rawV.length;
 	const causes = [];
 	if (/rubrique-hub-page|main\.rh/.test(rawL) && /guide-tpl--refonte|gt-wrap/.test(rawV)) {

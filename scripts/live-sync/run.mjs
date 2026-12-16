@@ -66,11 +66,13 @@ py("apply_seo_groupe.py", [dist]);
 
 {
 	const dest = path.join(dist, "go-table.php");
+	const src = path.join(ref, "go-table.php.live");
 	const expected = "2d2e614db295b411cf51f50b0453f61552a8128b5dc534f3be6d95246251efb7";
-	if (fs.existsSync(dest)) {
+	if (fs.existsSync(dest) && fs.existsSync(src)) {
 		const got = sha256File(dest);
 		if (got !== expected) {
-			console.warn(`live-sync: dist/go-table.php sha ${got} != live ${expected.slice(0, 8)}… (check apply-go-table-live-reference.mjs)`);
+			console.log("live-sync: go-table.php drift after go-links — applying live reference (cumulative ids differ)");
+			fs.copyFileSync(src, dest);
 		} else {
 			console.log("live-sync: go-table.php matches live reference");
 		}
