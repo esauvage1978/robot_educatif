@@ -6,6 +6,7 @@ Committed snapshots imported **once** from production. The static build (`npm ru
 
 ```bash
 node scripts/live-sync/import-live-snapshots.mjs
+npm run import:live-sitemap   # sitemap-0.xml, sitemap-index.xml, robots.txt (minus live-404 PDFs)
 ```
 
 This refreshes:

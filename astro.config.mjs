@@ -104,12 +104,10 @@ export default defineConfig({
 	integrations: [
 		mdx(),
 		sitemap({
-			customPages: [
-				'https://robot-educatif.info/downloads/mbot/10-projets-mbot-classe.pdf',
-				'https://robot-educatif.info/downloads/mbot/corriges-diagrammes.pdf',
-			],
 			filter: (page) => {
 				const url = new URL(page);
+				// Live 404 — excluded from dist sitemap (see src/content/live-import/sitemap/).
+				if (url.pathname.match(/^\/downloads\/mbot\/.*\.pdf$/)) return false;
 				const path = url.pathname;
 				
 				// Exclude 301 redirected pages

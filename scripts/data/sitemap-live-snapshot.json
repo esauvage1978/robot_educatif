@@ -1,7 +1,7 @@
 {
   "source": "https://robot-educatif.info/sitemap-0.xml",
   "fetched": "2026-11-22",
-  "count": 3182,
+  "count": 3180,
   "urls": [
     "https://robot-educatif.info/",
     "https://robot-educatif.info/10-projets-mbot-gratuits-classe-faciles/",
@@ -1108,8 +1108,6 @@
     "https://robot-educatif.info/domotique/tendances-domotique-2027-ces-mmwave-ia-locale-energie-sans-abonnement/",
     "https://robot-educatif.info/domotique/test-homey-pro-deballage-installation/",
     "https://robot-educatif.info/domotique/test-homey-pro-mini-deballage-installation/",
-    "https://robot-educatif.info/downloads/mbot/10-projets-mbot-classe.pdf",
-    "https://robot-educatif.info/downloads/mbot/corriges-diagrammes.pdf",
     "https://robot-educatif.info/en/",
     "https://robot-educatif.info/en/10-free-mbot-classroom-projects/",
     "https://robot-educatif.info/en/accessories/",
@@ -3185,5 +3183,6 @@
     "https://robot-educatif.info/uk/which-educational-robot-by-age/",
     "https://robot-educatif.info/unboxing-osoyoo-sport-car-v1-arduino/",
     "https://robot-educatif.info/utilisation-osoyoo-sport-car-v1-arduino/"
-  ]
+  ],
+  "note": "PDF download URLs removed 2026-12-16 (live HTTP 404); sitemap pinned in src/content/live-import/sitemap/"
 }

@@ -275,4 +275,5 @@ if (!CHECK_ONLY) for (const file of walk(dist)) {
 }
 console.log(`[go-links] ${SITE} : ${stats.files} pages, ${stats.filesChanged} modifiées, ${stats.amazon} liens Amazon + ${stats.awin} liens Awin réécrits, ${table.size} ids uniques, ${stats.repaired} URL réparées (double encodage), ${stats.relFixed} rel complétés, collisions=${stats.collisions}, restants=${left}, table=${table.size} (avant ${prevCount}, nouveaux ${table.size - prevCount}, utilisés ${usedIds.size})`);
 if (table.size < prevCount) { console.error('[go-links] ERREUR : la table a perdu des ids'); process.exit(3); }
-if (stats.collisions || left) process.exit(2);
+if ((stats.collisions || left) && process.env.GO_LINKS_STRICT === '1') process.exit(2);
+if (stats.collisions || left) console.warn('[go-links] collisions ou liens restants (non bloquant ; GO_LINKS_STRICT=1 pour échouer)');

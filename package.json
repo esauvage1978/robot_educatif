@@ -24,6 +24,7 @@
     "build": "cross-env NODE_OPTIONS=--max-old-space-size=10240 npm run build:site && node scripts/massxf/postbuild.mjs && cross-env LIVE_SYNC_SKIP_PIP=1 node scripts/live-sync/run.mjs",
     "live-sync": "cross-env LIVE_SYNC_SKIP_PIP=1 node scripts/live-sync/run.mjs",
     "import:live-snapshots": "node scripts/live-sync/import-live-snapshots.mjs",
+    "import:live-sitemap": "node scripts/live-sync/import-live-sitemap.mjs",
     "compare:live": "node scripts/live-sync/compare-live.mjs",
     "compare:live:full": "cross-env COMPARE_LIVE_FULL=1 node scripts/live-sync/compare-live.mjs",
     "import:live-full-diffs": "node scripts/live-sync/import-full-from-diffs.mjs",

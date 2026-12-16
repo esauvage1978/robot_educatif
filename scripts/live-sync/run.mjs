@@ -105,4 +105,13 @@ for (const [rel, sha] of [
 	fs.copyFileSync(src, dest);
 }
 
+console.log("live-sync: committed sitemap + robots (live parity, minus PDF 404s)…");
+{
+	const r = spawnSync(process.execPath, [path.join(liveSync, "apply-committed-sitemap.mjs")], {
+		cwd: root,
+		stdio: "inherit",
+	});
+	if (r.status !== 0) process.exit(r.status ?? 1);
+}
+
 console.log("live-sync: done");
