@@ -1,22 +1,16 @@
 ---
-title: "Arduino C — boucles et timing (delay vs millis) (20 exercices)"
-headline: "Boucles et timing (delay vs millis) (20 exercices)"
+title: "Arduino C : boucles et timing (delay vs millis)"
 description: "Boucles for/while, compteurs, et timing en robotique : delay, millis, cadence de capteurs/son, éviter les blocages. 20 exercices corrigés."
 pubDate: 2026-04-02
-updatedDate: 2026-04-02
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.png"
+updatedDate: "2026-11-02"
 series: "Arduino C"
 seriesOrder: 4
 tags: ["C", "Arduino", "Robotique", "Programmation"]
 relatedLinks:
-  - title: "Guide complet — apprendre Arduino C/C++"
-    href: "/programmation/arduino-c/"
   - title: "Leçon 3 — conditions"
     href: "/c-arduino-conditions-capteurs-actionneurs/"
-  - title: "Leçon 5 — fonctions et modularité"
-    href: "/c-arduino-fonctions-modularite-bonnes-pratiques/"
-  - title: "Radar de recul mBot"
-    href: "/serie-capteur-ultrason-mbot-2-radar-recul-paliers/"
+  - title: "Parcours Arduino C"
+    href: "/programmation/arduino-c/"
 categories:
   - "C"
   - "Arduino"
@@ -24,17 +18,17 @@ categories:
   - "Débutant"
 ---
 
-En programmation Arduino, les boucles et le timing font la différence entre un montage qui exécute une animation et un robot capable de réagir. Un robot Arduino doit mesurer, décider, corriger, puis recommencer très vite. C’est le rôle de `loop()`, des boucles `for` / `while`, et surtout de `millis()` quand on veut éviter de bloquer le programme.
+<nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/programmation/arduino-c/">Arduino C</a> · Leçon 4 — boucles et timing</nav>
 
-<aside class="article-callout" role="note">
-<p><strong>Fiche rapide</strong></p>
-<ul>
-<li><strong>Niveau :</strong> intermédiaire débutant, après les conditions.</li>
-<li><strong>Durée :</strong> 60 à 75 minutes avec les exercices.</li>
-<li><strong>Matériel :</strong> Arduino Uno compatible. Un buzzer, une LED ou un capteur ultrason permet de rendre les tests visibles.</li>
-<li><strong>Objectif :</strong> répéter des actions et gérer le temps sans empêcher le robot de réagir.</li>
-</ul>
-</aside>
+> **Réponse directe (novembre 2026)** — En robotique, une boucle **`while`** dans **`loop()`** relit les capteurs en continu ; **`delay()`** est simple mais **bloque** tout le programme ; **`millis()`** permet un clignotement ou un bip **sans** figer la lecture des boutons.
+
+![Montage mBot / Arduino pour exercices de timing](/images/products/mbot.webp)
+
+## Prérequis matériel et logiciel
+
+- Carte **Arduino UNO** ou robot **mBot** (carte compatible Arduino).
+- Câble **USB**, **Arduino IDE 2.x** installée.
+- Leçons déjà vues : [structure du sketch](/c-arduino-environnement-structure-sketch/) et [conditions capteurs](/c-arduino-conditions-capteurs-actionneurs/) dans le [parcours Arduino C](/programmation/arduino-c/).
 
 En robotique, les boucles servent à :
 
@@ -44,7 +38,7 @@ En robotique, les boucles servent à :
 
 Mais attention : un robot qui fait `delay(5000)` ne peut plus réagir pendant 5 secondes. D’où l’intérêt de `millis()` pour faire du **timing non-bloquant**.
 
-Cette leçon prolonge les [conditions Arduino](/c-arduino-conditions-capteurs-actionneurs/) et prépare la leçon sur les [fonctions et la modularité](/c-arduino-fonctions-modularite-bonnes-pratiques/). Le parcours complet est disponible ici : [apprendre Arduino C/C++](/programmation/arduino-c/).
+Suite logique dans la série Arduino C : [leçon 5 — fonctions et modularité](/c-arduino-fonctions-modularite-bonnes-pratiques/).
 
 ## 1) `for` : quand tu connais le nombre de tours
 
@@ -445,12 +439,4 @@ void loop() {
 }</code></pre>
 </div>
 </details>
-
-## Amélioration possible
-
-Ajoute une deuxième cadence : une LED virtuelle toutes les 500 ms et une lecture de distance toutes les 100 ms. Tu obtiens le principe d’un robot qui peut surveiller un capteur tout en gardant un signal visuel régulier.
-
-## Suite du parcours Arduino
-
-Quand ton code commence à gérer plusieurs cadences, il faut l’organiser. Continue avec [les fonctions Arduino et la modularité](/c-arduino-fonctions-modularite-bonnes-pratiques/) pour séparer lecture capteur, décision et action moteur. Pour un exemple de projet proche, regarde aussi le [radar de recul mBot à paliers](/serie-capteur-ultrason-mbot-2-radar-recul-paliers/) et reviens au [guide Arduino C/C++](/programmation/arduino-c/) pour choisir le prochain projet.
 

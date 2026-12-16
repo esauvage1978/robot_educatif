@@ -1,0 +1,391 @@
+{
+  "mbot": {
+    "id": "mbot",
+    "name": "Makeblock mBot",
+    "asin": "B07XR98YYQ",
+    "ages": "8-12 ans",
+    "languages": [
+      "Scratch",
+      "Arduino"
+    ],
+    "image": "/images/products/mbot.webp",
+    "pros": [
+      "Facile à assembler en 15 minutes",
+      "Programmation par blocs intuitive",
+      "Compatible Scratch et Arduino",
+      "Nombreux capteurs inclus"
+    ],
+    "description": "Robot éducatif parfait pour débuter la programmation",
+    "badge": "Meilleur choix 8 ans",
+    "priceRange": "89,99 €",
+    "prixReleveLe": "04/11/2026 14:02",
+    "imageAmazon": "https://m.media-amazon.com/images/I/51efkM7oo8L._SL500_.jpg"
+  },
+  "mbot2": {
+    "id": "mbot2",
+    "name": "Makeblock mBot2",
+    "asin": "B0919F9CKS",
+    "ages": "10-14 ans",
+    "languages": [
+      "Scratch",
+      "Python"
+    ],
+    "image": "/images/products/mbot2.webp",
+    "pros": [
+      "Carte CyberPi avec écran couleur",
+      "Compatible Python et Scratch",
+      "Wi-Fi et IoT intégrés",
+      "Très évolutif avec extensions mBuild"
+    ],
+    "description": "Version avancée avec support Python et fonctions IA",
+    "badge": "Meilleur choix 10 ans",
+    "priceRange": "167,95 €",
+    "prixReleveLe": "04/11/2026 14:02",
+    "imageAmazon": "https://m.media-amazon.com/images/I/518nKZVN9sL._SL500_.jpg"
+  },
+  "cyberpi": {
+    "id": "cyberpi",
+    "name": "Makeblock CyberPi",
+    "asin": "B0BBZY9L59",
+    "ages": "10+ ans",
+    "languages": [
+      "Scratch",
+      "Python"
+    ],
+    "image": "/images/products/cyberpi.webp",
+    "pros": [
+      "Carte programmable polyvalente",
+      "Écran LED intégré",
+      "Wi-Fi et capteurs multiples",
+      "Idéale pour projets IoT"
+    ],
+    "description": "Carte de développement éducative pour projets avancés",
+    "badge": "Choix polyvalent",
+    "priceRange": "60 €",
+    "prixReleveLe": "04/11/2026 14:02",
+    "imageAmazon": "https://m.media-amazon.com/images/I/41+xT8XzP0L._SL500_.jpg"
+  },
+  "elegoo-robot-car": {
+    "id": "elegoo-robot-car",
+    "name": "ELEGOO Kit Voiture Robot Intelligent V4.0",
+    "asin": "B078Y9RYM2",
+    "ages": "13+ ans",
+    "languages": [
+      "Arduino C"
+    ],
+    "image": "/images/products/elegoo-robot-car.webp",
+    "pros": [
+      "Kit complet avec UNO R3",
+      "Tutoriels détaillés en français",
+      "Suivi de ligne, ultrason et télécommande infrarouge",
+      "Excellent rapport qualité-prix"
+    ],
+    "description": "Kit Arduino complet pour apprendre la robotique",
+    "badge": "Meilleur rapport qualité-prix",
+    "priceRange": "79,99 €",
+    "prixReleveLe": "16/11/2026 06:10",
+    "imageAmazon": "https://m.media-amazon.com/images/I/51HWb2FqOwL._SL500_.jpg"
+  },
+  "elegoo-penguin": {
+    "id": "elegoo-penguin",
+    "name": "ELEGOO Penguin Bot",
+    "asin": "B07GVD6GQH",
+    "ages": "8-14 ans",
+    "languages": [
+      "Arduino C"
+    ],
+    "image": "/images/products/elegoo-penguin.webp",
+    "pros": [
+      "Robot bipède original",
+      "Musique et danse programmables",
+      "Facile à personnaliser",
+      "Prix très accessible"
+    ],
+    "description": "Robot bipède ludique pour découvrir Arduino",
+    "badge": "Petit budget",
+    "priceRange": "37,99 €",
+    "prixReleveLe": "16/11/2026 06:10",
+    "imageAmazon": "https://m.media-amazon.com/images/I/41Xp5it2fmL._SL500_.jpg"
+  },
+  "raspberry-pi-5-4gb": {
+    "id": "raspberry-pi-5-4gb",
+    "name": "Raspberry Pi 5 (4GB)",
+    "asin": "B0CK3L9WD3",
+    "ages": "12+ ans",
+    "languages": [
+      "Python",
+      "C++",
+      "JavaScript"
+    ],
+    "image": "/images/products/raspberry-pi-5-8gb.webp",
+    "pros": [
+      "Processeur ARM Cortex-A76 2.4GHz",
+      "Performance 2-3× supérieure au Pi 4",
+      "Double sortie 4K",
+      "Idéal pour projets avancés"
+    ],
+    "description": "Nano-ordinateur puissant pour robotique avancée",
+    "badge": "Recommandé",
+    "priceRange": "139,23 €",
+    "partnerLabel": "Voir chez SparkFun",
+    "partnerUrl": "https://www.sparkfun.com/?aff=WRBz4h1uMN",
+    "prixReleveLe": "04/11/2026 14:02",
+    "imageAmazon": "https://m.media-amazon.com/images/I/41WpP-0tXnL._SL500_.jpg"
+  },
+  "raspberry-pi-5-8gb": {
+    "id": "raspberry-pi-5-8gb",
+    "name": "Raspberry Pi 5 (8GB)",
+    "asin": "B0CK2FCG1K",
+    "ages": "12+ ans",
+    "languages": [
+      "Python",
+      "C++",
+      "JavaScript"
+    ],
+    "image": "/images/products/raspberry-pi-5-8gb.webp",
+    "pros": [
+      "8GB de RAM pour multitâche",
+      "Parfait pour vision par ordinateur",
+      "Compatible avec nombreux HATs",
+      "Communauté immense"
+    ],
+    "description": "Version 8GB pour projets gourmands en mémoire",
+    "badge": "Version avancée",
+    "priceRange": "209,09 €",
+    "partnerLabel": "Voir chez SparkFun",
+    "partnerUrl": "https://www.sparkfun.com/?aff=WRBz4h1uMN",
+    "prixReleveLe": "04/11/2026 14:02",
+    "imageAmazon": "https://m.media-amazon.com/images/I/41UfoxQnTDL._SL500_.jpg"
+  },
+  "mbot-ranger": {
+    "id": "mbot-ranger",
+    "name": "Makeblock mBot Ranger",
+    "asin": "B07KG4JHBH",
+    "ages": "10-14 ans",
+    "languages": [
+      "Scratch",
+      "Arduino"
+    ],
+    "image": "/images/products/mbot-ranger.webp",
+    "pros": [
+      "3 formes prédéfinies possibles",
+      "Tout-terrain avec grandes roues",
+      "Robot auto-équilibré",
+      "Nombreux capteurs"
+    ],
+    "description": "Version tout-terrain du mBot avec 3 modes",
+    "badge": "Version avancée",
+    "priceRange": "189,99 €",
+    "prixReleveLe": "06/11/2026 11:23",
+    "amazonSearchQuery": "Makeblock mBot Ranger",
+    "modelGo": "/go/az-fr-56025dcab5/"
+  },
+  "codey-rocky": {
+    "id": "codey-rocky",
+    "name": "Makeblock Codey Rocky",
+    "asin": "B07CGH8NZ7",
+    "ages": "6-12 ans",
+    "languages": [
+      "Scratch",
+      "Python"
+    ],
+    "image": "/images/products/codey-rocky.webp",
+    "pros": [
+      "Design amusant et robuste",
+      "IA et reconnaissance vocale",
+      "Programmation sans écran possible",
+      "Parfait pour débutants"
+    ],
+    "description": "Robot éducatif ludique avec IA intégrée",
+    "badge": "Plus ludique",
+    "priceRange": "150 €",
+    "modelGo": "/go/az-fr-8eda7036cb/",
+    "prixReleveLe": "04/11/2026 14:02",
+    "imageAmazon": "https://m.media-amazon.com/images/I/51Kv5QjKw8L._SL500_.jpg"
+  },
+  "botley-2": {
+    "id": "botley-2",
+    "image": "/images/products/botley-2.webp",
+    "imageAlt": "Illustration d'un petit robot de codage sans écran pour enfant, à côté d'une télécommande à flèches et de cartes de codage colorées",
+    "imageCaption": "Botley 2.0, télécommande et cartes fléchées.",
+    "name": "Learning Resources Botley 2.0",
+    "asin": "B083T58PKM",
+    "ages": "5-9 ans",
+    "languages": [
+      "Télécommande à flèches",
+      "Cartes de codage"
+    ],
+    "pros": [
+      "Programmation sans écran",
+      "Prêt à jouer",
+      "Suivi de ligne et détection d'obstacle"
+    ],
+    "description": "Robot de codage sans écran pour débuter dès 5 ans",
+    "amazonIndispo": false,
+    "priceRange": "103,20 €",
+    "prixReleveLe": "09/11/2026 06:14"
+  },
+  "code-and-go-souris": {
+    "id": "code-and-go-souris",
+    "image": "/images/products/code-and-go-souris.webp",
+    "imageAlt": "Illustration d'une souris robot programmable avec des boutons fléchés sur le dos, posée sur un labyrinthe modulable menant à un morceau de fromage",
+    "imageCaption": "Illustration générée par IA",
+    "name": "Learning Resources Code & Go, kit souris robot",
+    "asin": "B01A5YMCH4",
+    "ages": "Dès 4 ans",
+    "languages": [
+      "Boutons sur le robot",
+      "Cartes de défis"
+    ],
+    "pros": [
+      "Sans écran",
+      "Labyrinthe modulable",
+      "Cartes de défis progressifs"
+    ],
+    "description": "Jeu de logique avec souris robot programmable",
+    "priceRange": "68,06 €",
+    "culturaUrl": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fp-robot-souris-code-go-10951811.html",
+    "prixReleveLe": "04/11/2026 14:02",
+    "imageAmazon": "https://m.media-amazon.com/images/I/41a8CIPkL0L._SL500_.jpg"
+  },
+  "elegoo-uno-super-starter": {
+    "id": "elegoo-uno-super-starter",
+    "name": "ELEGOO UNO R3 Super Starter Kit",
+    "asin": "B01JD2Z5XW",
+    "ages": "Ado et adulte",
+    "languages": [
+      "Arduino C/C++"
+    ],
+    "pros": [
+      "Tutoriel de plus de 22 leçons",
+      "Sans soudure",
+      "Composants réutilisables"
+    ],
+    "description": "Kit pour apprendre l'électronique Arduino",
+    "priceRange": "46 €",
+    "prixReleveLe": "04/11/2026 14:02",
+    "imageAmazon": "https://m.media-amazon.com/images/I/51XTA1UIvWL._SL500_.jpg"
+  },
+  "freenove-esp32-car": {
+    "id": "freenove-esp32-car",
+    "name": "Freenove 4WD Car Kit ESP32 (caméra)",
+    "asin": "B08X6PTQFM",
+    "ages": "Ado et adulte",
+    "languages": [
+      "Arduino C/C++"
+    ],
+    "pros": [
+      "ESP32 avec caméra inclus",
+      "Pilotage Wi-Fi par appli",
+      "Suivi de ligne et évitement"
+    ],
+    "description": "Voiture robot connectée à base d'ESP32",
+    "priceRange": "69,95 €",
+    "prixReleveLe": "04/11/2026 14:02",
+    "imageAmazon": "https://m.media-amazon.com/images/I/41EMt+aj4bL._SL500_.jpg"
+  },
+  "freenove-4wd-rpi": {
+    "id": "freenove-4wd-rpi",
+    "name": "Freenove 4WD Smart Car Kit Raspberry Pi",
+    "asin": "B07YD2LT9D",
+    "ages": "Ado et adulte",
+    "languages": [
+      "Python"
+    ],
+    "pros": [
+      "Python",
+      "Caméra et suivi de visage",
+      "Compatible Pi 5, 4, 3 B+, Zero 2 W"
+    ],
+    "description": "Voiture robot Python pour Raspberry Pi (carte non incluse)",
+    "priceRange": "69,95 €",
+    "partnerLabel": "Voir chez SunFounder",
+    "partnerUrl": "https://www.sunfounder.com/?ref=acxklqal",
+    "prixReleveLe": "04/11/2026 14:02",
+    "imageAmazon": "https://m.media-amazon.com/images/I/417x1duoSzL._SL500_.jpg"
+  },
+  "sunfounder-picar-x": {
+    "id": "sunfounder-picar-x",
+    "name": "SunFounder PiCar-X",
+    "asin": "B0CGLPF29H",
+    "ages": "Dès 10 ans",
+    "languages": [
+      "Python",
+      "Scratch"
+    ],
+    "pros": [
+      "Caméra orientable",
+      "Projets IA et LLM",
+      "Compatible Pi 5, 4, 3 B+, Zero 2 W"
+    ],
+    "description": "Robot voiture IA pour Raspberry Pi (carte non incluse)",
+    "priceRange": "89,99 €",
+    "partnerLabel": "Voir chez SunFounder",
+    "partnerUrl": "https://www.sunfounder.com/?ref=acxklqal",
+    "prixReleveLe": "04/11/2026 14:02",
+    "imageAmazon": "https://m.media-amazon.com/images/I/41ptc+fHxaL._SL500_.jpg"
+  },
+  "roborock-q7-m5": {
+    "id": "roborock-q7-m5",
+    "name": "Roborock Q7 M5",
+    "shortName": "Roborock Q7 M5",
+    "asin": "B0DT4FJJXM",
+    "ages": "Adulte",
+    "languages": [
+      "App mobile",
+      "Home Assistant"
+    ],
+    "image": "/images/products/roborock-q7-m5.webp",
+    "pros": [
+      "Navigation LiDAR",
+      "Nettoyage par pièce",
+      "Intégration Home Assistant documentée"
+    ],
+    "description": "Robot aspirateur LiDAR — bon rapport qualité-prix en 2026",
+    "badge": "Notre repère budget",
+    "priceRange": "",
+    "prixReleveLe": "04/11/2026 14:02"
+  },
+  "gmktec-m6-ultra": {
+    "id": "gmktec-m6-ultra",
+    "name": "GMKtec NucBox M6 Ultra (Ryzen 5 7640HS, 16 Go, 512 Go)",
+    "asin": "B0GR5DZRX9",
+    "image": "/images/domotique/gmktec/gmktec-m6-ultra-en-marche.webp",
+    "pros": [
+      "Home Assistant en VM prêt en 59 s",
+      "Assistant vocal local en ~1,2 s",
+      "Environ 10 W au repos (estimation)",
+      "2 ports Ethernet 2,5 G"
+    ],
+    "cons": [
+      "~9,8 Go visibles avec 6 Go réservés au GPU",
+      "Pas de radio Zigbee ou Thread intégrée"
+    ],
+    "description": "Mini-PC Windows 11 Pro, testé comme serveur domotique (Home Assistant en VM, assistant vocal local, lien avec un Homey Pro).",
+    "badge": "Testé chez moi"
+  },
+  "crucial-32go-ddr5-sodimm": {
+    "id": "crucial-32go-ddr5-sodimm",
+    "name": "Kit Crucial 32 Go (2 × 16 Go) DDR5-4800 SO-DIMM",
+    "asin": "B09S2PNYTY",
+    "pros": [
+      "Deux barrettes SO-DIMM, compatible avec les deux emplacements du M6 Ultra"
+    ],
+    "description": "Kit CT2K16G48C40S5, pour passer le M6 Ultra à 32 Go."
+  },
+  "samsung-990-evo-plus-1to": {
+    "id": "samsung-990-evo-plus-1to",
+    "name": "SSD Samsung 990 EVO Plus 1 To",
+    "asin": "B0DGH2FH7T",
+    "pros": [
+      "Format M.2 2280 NVMe, pour le second emplacement du M6 Ultra"
+    ],
+    "description": "SSD interne MZ-V9S1T0BW, 1 To."
+  },
+  "gmktec-evo-x2": {
+    "id": "gmktec-evo-x2",
+    "name": "GMKtec EVO-X2 (Ryzen AI Max+ 395, 64 Go)",
+    "asin": "B0FRMQKTG7",
+    "description": "Mini-PC plus puissant, pour des usages plus lourds que le M6 Ultra en 16 Go (gros modèles d'IA, plusieurs VM)."
+  }
+}

@@ -1,10 +1,9 @@
 ---
-title: "Raspberry Pi 3 vs 4 vs 5 : comparatif technique, prix et quel modèle choisir (2026)"
-headline: "Raspberry Pi 3 vs 4 vs 5 : quel modèle choisir ?"
-description: "Tableau comparatif Pi 3 / Pi 4 / Pi 5 : CPU, RAM, USB, réseau, vidéo, PCIe. Déclinaisons mémoire, fourchettes de prix en France (mars 2026), cas d’usage et liens vers les guides détaillés."
+title: "Raspberry Pi 3 vs 4 vs 5 : quel modèle acheter en 2026"
+description: "Raspberry Pi 3, 4 ou 5 : tableau comparatif (processeur, RAM jusqu'à 16 Go, USB 3, PCIe, alimentation), quel modèle pour quel projet et lequel acheter en 2026."
 pubDate: "2026-03-30"
-updatedDate: "2026-04-02"
-heroImage: "../../assets/blog-heroes/hero-raspberry.png"
+updatedDate: "2026-10-13"
+heroImage: "../../assets/blog-heroes/hero-raspberry.webp"
 amazonPreset: raspberry
 categories:
   - "Raspberry Pi"
@@ -12,75 +11,21 @@ categories:
   - "Guide"
   - "À partir de 12 ans"
 relatedLinks:
-  - title: "Raspberry Pi 4 : quelle mémoire acheter ?"
-    href: "/raspberry-pi-4-quelle-version-memoire-acheter/"
-  - title: "Raspberry Pi 5 : quelle mémoire acheter ?"
+  - title: "Raspberry Pi 5 : 4 Go ou 8 Go ?"
     href: "/raspberry-pi-5-quelle-version-memoire-acheter/"
+  - title: "Kit Raspberry Pi 5 complet"
+    href: "/kit-raspberry-pi-5-complet/"
   - title: "Mise en route Raspberry Pi 3"
     href: "/mise-en-route-raspberry-pi-3-modele-b/"
   - title: "Raspberry Pi ou kit robot pour ado"
     href: "/raspberry-pi-ou-kit-robot-ado-guide/"
-tags:
-  - "Raspberry Pi"
-  - "Comparatif"
-productItemListSchema:
-  - position: 1
-    name: "Raspberry Pi 3 Model B"
-    url: "https://www.amazon.fr/s?k=Raspberry+Pi+3+Model+B&tag=manuso06-21"
-    brand: "Raspberry Pi"
-    offerLowPrice: "35"
-    offerHighPrice: "70"
-  - position: 2
-    name: "Raspberry Pi 4 Model B"
-    url: "https://www.amazon.fr/s?k=Raspberry+Pi+4+Model+B&tag=manuso06-21"
-    brand: "Raspberry Pi"
-    offerLowPrice: "55"
-    offerHighPrice: "120"
-  - position: 3
-    name: "Raspberry Pi 5"
-    url: "https://www.amazon.fr/s?k=Raspberry+Pi+5&tag=manuso06-21"
-    brand: "Raspberry Pi"
-    offerLowPrice: "65"
-    offerHighPrice: "275"
-faqSchema:
-  - question: "Quel Raspberry Pi choisir entre le Pi 3, le Pi 4 et le Pi 5 en 2026 ?"
-    answer: "Pi 3 pour projet très léger ou réemploi à petit budget ; Pi 4 comme sweet spot USB 3 et Gigabit pour serveur ou bureau ; Pi 5 quand il faut plus de CPU, jusqu’à 16 Go de RAM ou le bus PCIe — en acceptant alimentation et refroidissement plus exigeants."
-  - question: "Le Raspberry Pi 3 vaut-il encore le coup ?"
-    answer: "Oui pour GPIO, scripts headless ou apprentissage avec matériel déjà là ; non comme poste bureau ou compilation confortable — 1 Go et USB 2 saturent vite."
-  - question: "Faut-il préférer le Pi 4 ou le Pi 5 en premier achat ?"
-    answer: "Pi 4 4 Go ou 8 Go si le budget et la simplicité thermique priment ; Pi 5 4 Go ou 8 Go si vous voulez la marge CPU, la RAM haute ou PCIe, avec dissipateur actif et bon chargeur."
-  - question: "Quelle RAM minimale pour un bureau Raspberry Pi OS agréable ?"
-    answer: "Viser au moins 4 Go sur Pi 4 ou Pi 5 ; 2 Go seulement pour usage serveur léger ou administration ponctuelle."
-  - question: "Que vérifier avant d’acheter (vendeur, accessoires) ?"
-    answer: "Révision de carte, alimentation adaptée, microSD ou NVMe selon projet, et pour le Pi 5 le coût du refroidissement actif — les prix TTC bougent souvent."
 ---
 
-<p><strong>Quel Raspberry Pi choisir entre le 3, le 4 et le 5 ?</strong><br>
-En 2026, <strong>Pi 3</strong> reste pertinent pour les <strong>projets légers</strong> et le <strong>prix</strong> ; le <strong>Pi 4</strong> est le <strong>compromis</strong> le plus courant (USB 3, Gigabit, jusqu’à 8 Go) ; le <strong>Pi 5</strong> pousse <strong>CPU, RAM jusqu’à 16 Go et PCIe</strong>, au prix d’une <strong>alim</strong> et d’un <strong>refroidissement</strong> plus sérieux.</p>
+Entre le **[Raspberry Pi](/marque-raspberry-pi/) 3 Modèle B**, le **Pi 4 Modèle B** et le **Pi 5**, l’écart n’est pas qu’une question de **prix** : **USB 3**, **Ethernet véritablement gigabit**, **double sortie vidéo**, puis sur le Pi 5 **PCIe** et des **barrettes jusqu’à 16 Go**, changent la faisabilité de beaucoup de projets. Ce comparatif résume les **fiches techniques**, donne des **fourchettes de prix** indicatives et aide à **trancher** selon votre scénario.
 
-<p><strong>Résumé :</strong> l’écart n’est pas seulement le prix — <strong>USB 3</strong>, <strong>Ethernet gigabit réel</strong>, <strong>double HDMI</strong>, puis <strong>PCIe</strong> et les <strong>barrettes 16 Go</strong> sur le Pi 5 changent ce qu’il est raisonnable de faire sur une carte.</p>
+**En bref :** le **Pi 5** est le meilleur choix pour un nouveau projet (bien plus rapide, PCIe, jusqu'à 16 Go de RAM), le **Pi 4** reste valable si vous le trouvez moins cher, et le **Pi 3** ne se justifie que pour des projets très légers ou si vous en avez déjà un. Voir les prix du moment : [Raspberry Pi 5](https://www.amazon.fr/dp/B0CK3L9WD3?tag=manuso06-21), Raspberry Pi 4, kits Raspberry Pi 5 (liens affiliés Amazon). Pour un premier projet d'enfant, un [kit robot Arduino](/meilleur-robot-educatif-arduino-kit-choisir/) est souvent plus simple ; voir aussi nos guides [robot pour 10 ans](/quel-robot-acheter-enfant-10-ans-guide-achat/) et [robot pour 12 ans](/quel-robot-acheter-enfant-12-ans-guide-achat/).
 
-<p>Données calées sur les <strong>fiches Raspberry Pi</strong>, la <strong>doc communautaire</strong> et des <strong>fourchettes prix</strong> relevées en France fin <strong>mars 2026</strong> (à recroiser à l’achat).</p>
-
-<div class="article-toc" role="navigation" aria-label="Sommaire de l’article">
-<p class="article-toc-title">Sommaire</p>
-<ul>
-<li><a href="#gamme">1. La gamme en un clin d’œil</a></li>
-<li><a href="#tableau">2. Tableau technique Pi 3 B vs Pi 4 B vs Pi 5</a></li>
-<li><a href="#memoire">3. Déclinaisons « mémoire » (résumé)</a></li>
-<li><a href="#prix">4. Prix indicatifs en France</a></li>
-<li><a href="#cas-usage">5. Quel Raspberry selon le cas d’usage</a></li>
-<li><a href="#choix-rapide">6. Choix rapide (besoin → modèle)</a></li>
-<li><a href="#profils">7. Recommandations par profil</a></li>
-<li><a href="#achat">8. Ce qu’il faut acheter avec la carte</a></li>
-<li><a href="#erreurs">9. Erreurs d’achat fréquentes</a></li>
-<li><a href="#prolongements">10. Prolongements</a></li>
-<li><a href="#notre-recommandation">11. Notre recommandation</a></li>
-<li><a href="#faq">12. FAQ</a></li>
-</ul>
-</div>
-
-<h2 id="gamme">1. La gamme en un clin d’œil</h2>
+## 1. La gamme en un clin d’œil
 
 Plusieurs familles de cartes coexistent chez Raspberry Pi (Zero, Pico, format clavier Pi 400, etc.). La photo ci-dessous illustre **l’écart de taille** entre plusieurs de ces plateformes — le **Pi 5** y figure à côté du **Pi 1**, du **Pi 400**, du **Zero 2 W** et du **Pico**.
 
@@ -88,23 +33,87 @@ Plusieurs familles de cartes coexistent chez Raspberry Pi (Zero, Pico, format cl
 
 *Photo : [SimonWaldherr](https://commons.wikimedia.org/wiki/File:Raspberry_Pi_1,_Pi_5,_Pi_400,_Zero_2_and_Pico.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.*
 
-<h2 id="tableau">2. Tableau technique Pi 3 B vs Pi 4 B vs Pi 5</h2>
+## 2. Tableau technique Pi 3 B vs Pi 4 B vs Pi 5
 
 Les valeurs ci-dessous correspondent aux **références courantes** publiées par Raspberry Pi et à la littérature technique consolidée (fiches produit, documentation communautaire). Les fréquences exactes peuvent évoluer avec les **révisions firmware**.
 
-| Critère | **Pi 3 Modèle B** | **Pi 4 Modèle B** | **Raspberry Pi 5** |
-|--------|-------------------|-------------------|---------------------|
-| **SoC** | Broadcom **BCM2837** | Broadcom **BCM2711** | Broadcom **BCM2712** |
-| **CPU** | Quad **Cortex-A53** ~**1,2 GHz** | Quad **Cortex-A72** ~**1,8 GHz** | Quad **Cortex-A76** ~**2,4 GHz** |
-| **GPU / vidéo** | VideoCore IV, HDMI **1080p** typique | VideoCore VI, **2 × micro HDMI** 4K (cadences selon usage) | **VideoCore VII**, **2 × micro HDMI** 4K60 (HDMI 2.1 selon doc.) |
-| **RAM disponible** | **1 Go** LPDDR2 | **1 / 2 / 4 / 8 Go** LPDDR4-3200 | **1 / 2 / 4 / 8 / 16 Go** LPDDR4X-4267 |
-| **Ethernet** | ~**100 Mbit/s** (via USB interne) | **Gigabit** (puce séparée) | **Gigabit** |
-| **Wi‑Fi / BT** | Wi‑Fi **n**, BT **4.1** | Wi‑Fi **ac**, BT **5.0** | Wi‑Fi **ac/n**, BT **5.0** |
-| **USB** | 4 × **USB 2.0** | **2 × USB 3.0** + **2 × USB 2.0** | **2 × USB 3.0** + **2 × USB 2.0** |
-| **Stockage** | microSD | microSD | microSD **+ contrôleur plus rapide** (modes SD étendus) |
-| **PCIe** | Non | Non | **PCIe 2.0 ×1** (extensions NVMe via cartes « HAT+ », etc.) |
-| **Alimentation** | **Micro-USB 5 V** (≈ 2,5 A recommandés) | **USB-C 5 V** (≈ **3 A** pour usage typique) | **USB-C**, chargeur **5 V / 5 A** recommandé pour charge pleine ; options PD |
-| **GPIO** | 40 broches | 40 broches | 40 broches |
+<div class="tableau empile">
+<table>
+<thead><tr>
+<th scope="col">Critère</th>
+<th scope="col"><strong>Pi 3 Modèle B</strong></th>
+<th scope="col"><strong>Pi 4 Modèle B</strong></th>
+<th scope="col"><strong>Raspberry Pi 5</strong></th>
+</tr></thead><tbody>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>SoC</strong></span></td>
+<td data-label="**Pi 3 Modèle B**"><span class="td-val">Broadcom <strong>BCM2837</strong></span></td>
+<td data-label="**Pi 4 Modèle B**"><span class="td-val">Broadcom <strong>BCM2711</strong></span></td>
+<td data-label="**Raspberry Pi 5**"><span class="td-val">Broadcom <strong>BCM2712</strong></span></td>
+</tr>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>CPU</strong></span></td>
+<td data-label="**Pi 3 Modèle B**"><span class="td-val">Quad <strong>Cortex-A53</strong> ~<strong>1,2 GHz</strong></span></td>
+<td data-label="**Pi 4 Modèle B**"><span class="td-val">Quad <strong>Cortex-A72</strong> ~<strong>1,8 GHz</strong></span></td>
+<td data-label="**Raspberry Pi 5**"><span class="td-val">Quad <strong>Cortex-A76</strong> ~<strong>2,4 GHz</strong></span></td>
+</tr>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>GPU / vidéo</strong></span></td>
+<td data-label="**Pi 3 Modèle B**"><span class="td-val">VideoCore IV, HDMI <strong>1080p</strong> typique</span></td>
+<td data-label="**Pi 4 Modèle B**"><span class="td-val">VideoCore VI, <strong>2 × micro HDMI</strong> 4K (cadences selon usage)</span></td>
+<td data-label="**Raspberry Pi 5**"><span class="td-val"><strong>VideoCore VII</strong>, <strong>2 × micro HDMI</strong> 4K60 (HDMI 2.1 selon doc.)</span></td>
+</tr>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>RAM disponible</strong></span></td>
+<td data-label="**Pi 3 Modèle B**"><span class="td-val"><strong>1 Go</strong> LPDDR2</span></td>
+<td data-label="**Pi 4 Modèle B**"><span class="td-val"><strong>1 / 2 / 4 / 8 Go</strong> LPDDR4-3200</span></td>
+<td data-label="**Raspberry Pi 5**"><span class="td-val"><strong>1 / 2 / 4 / 8 / 16 Go</strong> LPDDR4X-4267</span></td>
+</tr>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>Ethernet</strong></span></td>
+<td data-label="**Pi 3 Modèle B**"><span class="td-val">~<strong>100 Mbit/s</strong> (via USB interne)</span></td>
+<td data-label="**Pi 4 Modèle B**"><span class="td-val"><strong>Gigabit</strong> (puce séparée)</span></td>
+<td data-label="**Raspberry Pi 5**"><span class="td-val"><strong>Gigabit</strong></span></td>
+</tr>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>Wi‑Fi / BT</strong></span></td>
+<td data-label="**Pi 3 Modèle B**"><span class="td-val">Wi‑Fi <strong>n</strong>, BT <strong>4.1</strong></span></td>
+<td data-label="**Pi 4 Modèle B**"><span class="td-val">Wi‑Fi <strong>ac</strong>, BT <strong>5.0</strong></span></td>
+<td data-label="**Raspberry Pi 5**"><span class="td-val">Wi‑Fi <strong>ac/n</strong>, BT <strong>5.0</strong></span></td>
+</tr>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>USB</strong></span></td>
+<td data-label="**Pi 3 Modèle B**"><span class="td-val">4 × <strong>USB 2.0</strong></span></td>
+<td data-label="**Pi 4 Modèle B**"><span class="td-val"><strong>2 × USB 3.0</strong> + <strong>2 × USB 2.0</strong></span></td>
+<td data-label="**Raspberry Pi 5**"><span class="td-val"><strong>2 × USB 3.0</strong> + <strong>2 × USB 2.0</strong></span></td>
+</tr>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>Stockage</strong></span></td>
+<td data-label="**Pi 3 Modèle B**"><span class="td-val">microSD</span></td>
+<td data-label="**Pi 4 Modèle B**"><span class="td-val">microSD</span></td>
+<td data-label="**Raspberry Pi 5**"><span class="td-val">microSD <strong>+ contrôleur plus rapide</strong> (modes SD étendus)</span></td>
+</tr>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>PCIe</strong></span></td>
+<td data-label="**Pi 3 Modèle B**"><span class="td-val">Non</span></td>
+<td data-label="**Pi 4 Modèle B**"><span class="td-val">Non</span></td>
+<td data-label="**Raspberry Pi 5**"><span class="td-val"><strong>PCIe 2.0 ×1</strong> (extensions NVMe via cartes « HAT+ », etc.)</span></td>
+</tr>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>Alimentation</strong></span></td>
+<td data-label="**Pi 3 Modèle B**"><span class="td-val"><strong>Micro-USB 5 V</strong> (≈ 2,5 A recommandés)</span></td>
+<td data-label="**Pi 4 Modèle B**"><span class="td-val"><strong>USB-C 5 V</strong> (≈ <strong>3 A</strong> pour usage typique)</span></td>
+<td data-label="**Raspberry Pi 5**"><span class="td-val"><strong>USB-C</strong>, chargeur <strong>5 V / 5 A</strong> recommandé pour charge pleine ; options PD</span></td>
+</tr>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>GPIO</strong></span></td>
+<td data-label="**Pi 3 Modèle B**"><span class="td-val">40 broches</span></td>
+<td data-label="**Pi 4 Modèle B**"><span class="td-val">40 broches</span></td>
+<td data-label="**Raspberry Pi 5**"><span class="td-val">40 broches</span></td>
+</tr>
+</tbody>
+</table>
+</div>
 
 ![Schéma pédagogique : USB 3, génération CPU et RAM max](/images/blog/raspberry-pi-comparatif-2026/pi3-pi4-pi5-axes.svg)
 
@@ -114,29 +123,57 @@ Les valeurs ci-dessous correspondent aux **références courantes** publiées pa
 - **Pi 4** : **USB 3** + **vrai Gigabit** = NAS modeste, serveur, desktop correct dès **4 Go**.
 - **Pi 5** : **CPU plus récent**, **jusqu’à 16 Go** de RAM, **PCIe** pour accélérer le stockage ou des accélérateurs — mais **budget**, **dissipation thermique** et **alimentation** plus exigeants.
 
-<h2 id="memoire">3. Déclinaisons « mémoire » (résumé)</h2>
+## 3. Déclinaisons « mémoire » (résumé)
 
 - **Pi 3 B** : une seule déclinaison **1 Go** (hors Pi 3 A+, Pi 3 B+ variantes inchangées sur la RAM de ce tableau comparatif « grand public »).
 - **Pi 4 B** : **1, 2, 4 et 8 Go** — voir [Raspberry Pi 4 : quelle mémoire acheter ?](/raspberry-pi-4-quelle-version-memoire-acheter/).
 - **Pi 5** : **1, 2, 4, 8 et 16 Go** (le **16 Go** s’appuie sur des révisions SoC / DRAM plus récentes) — voir [Raspberry Pi 5 : quelle mémoire acheter ?](/raspberry-pi-5-quelle-version-memoire-acheter/).
 
-<h2 id="prix">4. Prix indicatifs en France (fin mars 2026)</h2>
+## 4. Prix : à vérifier chez le vendeur
 
-Les montants **bougent chaque semaine** (ruptures, marges revendeur, TVA, promotions). Pour établir une **fourchette**, nous nous appuyons sur des **agrégateurs et guides d’achat** consultés autour du **30 mars 2026** (ex. idealo.fr, Les Numériques, offres marketplaces).
+Les prix des Raspberry Pi **bougent souvent** (ruptures, marges revendeur, TVA, promotions) : comparez le prix chez le vendeur au moment de l'achat. Quelques repères pour comparer les offres :
 
-| Modèle | Fourchette indicative TTC (France, mars 2026) | Commentaire |
-|--------|-----------------------------------------------|------------|
-| **Pi 3 B** (neuf / stock résiduel) | environ **35–55 €** | Souvent **moins** en occasion ; attention aux arnaques « trop belles ». |
-| **Pi 4 B** (2 / 4 / 8 Go typiques) | **~55–100+ €** selon barrette | Le **1 Go** existe au catalogue historique mais **peut être introuvable** ou peu pertinent neuf. |
-| **Pi 5** **1 Go** | d’environ **65–75 €** | Entrée de gamme « officielle » quand disponible. |
-| **Pi 5** **2 Go** | **~75–92 €** | Bon compromis **serveur léger** / **petit desktop**. |
-| **Pi 5** **4 Go** | **~95–110 €** | Usage **bureau** / dev **standard**. |
-| **Pi 5** **8 Go** | **~145–155 €** | Multi-tâches, **VM légères**, compilation. |
-| **Pi 5** **16 Go** | **~205–275 €** | Modèles récents ; prix **très volatil** selon stock. |
+<div class="tableau empile">
+<table>
+<thead><tr>
+<th scope="col">Modèle</th>
+<th scope="col">Commentaire</th>
+</tr></thead><tbody>
+<tr>
+<td data-label="Modèle"><span class="td-val"><strong>Pi 3 B</strong> (neuf / stock résiduel)</span></td>
+<td data-label="Commentaire"><span class="td-val">Souvent <strong>moins cher</strong> d'occasion ; attention aux arnaques « trop belles ».</span></td>
+</tr>
+<tr>
+<td data-label="Modèle"><span class="td-val"><strong>Pi 4 B</strong> (2 / 4 / 8 Go typiques)</span></td>
+<td data-label="Commentaire"><span class="td-val">Prix selon la quantité de mémoire. Le <strong>1 Go</strong> existe au catalogue historique mais <strong>peut être introuvable</strong> ou peu pertinent neuf.</span></td>
+</tr>
+<tr>
+<td data-label="Modèle"><span class="td-val"><strong>Pi 5</strong> <strong>1 Go</strong></span></td>
+<td data-label="Commentaire"><span class="td-val">Entrée de gamme « officielle » quand disponible.</span></td>
+</tr>
+<tr>
+<td data-label="Modèle"><span class="td-val"><strong>Pi 5</strong> <strong>2 Go</strong></span></td>
+<td data-label="Commentaire"><span class="td-val">Bon compromis <strong>serveur léger</strong> / <strong>petit desktop</strong>.</span></td>
+</tr>
+<tr>
+<td data-label="Modèle"><span class="td-val"><strong>Pi 5</strong> <strong>4 Go</strong></span></td>
+<td data-label="Commentaire"><span class="td-val">Usage <strong>bureau</strong> / dev <strong>standard</strong>.</span></td>
+</tr>
+<tr>
+<td data-label="Modèle"><span class="td-val"><strong>Pi 5</strong> <strong>8 Go</strong></span></td>
+<td data-label="Commentaire"><span class="td-val">Multi-tâches, <strong>VM légères</strong>, compilation.</span></td>
+</tr>
+<tr>
+<td data-label="Modèle"><span class="td-val"><strong>Pi 5</strong> <strong>16 Go</strong></span></td>
+<td data-label="Commentaire"><span class="td-val">Modèles récents ; prix <strong>très volatil</strong> selon stock.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
 
 *Vérifiez toujours la **fiche vendeur**, la **révision** de la carte et les **accessoires** inclus (absence d’alimentation officielle, coût du dissipateur sur Pi 5, etc.).*
 
-<h2 id="cas-usage">5. Quel Raspberry choisir selon le cas d’usage ?</h2>
+## 5. Quel Raspberry choisir selon le cas d’usage ?
 
 **Rester sur un Pi 3** quand : vous **réutilisez du matériel**, vous ciblez un **projet très léger** (GPIO, sonde, petit script), ou vous acceptez un environnement qui **râle** dès que le navigateur ou les compilations grossissent — voir encore notre [mise en route Raspberry Pi 3](/mise-en-route-raspberry-pi-3-modele-b/).
 
@@ -144,112 +181,47 @@ Les montants **bougent chaque semaine** (ruptures, marges revendeur, TVA, promot
 
 **Monter au Pi 5** quand : vous avez besoin de **marge CPU**, de **8 Go ou plus** (idéalement **16 Go** pour certains workloads « edge »), ou du **bus PCIe** ; prévoir **refroidissement actif** et **bonne alimentation**.
 
+**Pour la domotique Home Assistant** : le **Pi 5 4 Go** est idéal avec un dongle Zigbee. Alternative clé en main : **Home Assistant Green**. Voir notre [guide complet domotique](/domotique/) et le [tuto installation Home Assistant sur Pi 5](/domotique/home-assistant-raspberry-pi-5-installation/).
+
 **Pour un ado hésitant entre « carte nue » et robot** : reprenez aussi [Raspberry Pi ou kit robot pour ado](/raspberry-pi-ou-kit-robot-ado-guide/) — la question est souvent **pédagogie** / **motivation**, pas seulement le brut MIPS.
 
-<h2 id="choix-rapide">6. Choix rapide (besoin → modèle)</h2>
-
-| Besoin | Modèle indicatif |
-|--------|------------------|
-| GPIO, sonde, script headless, budget mini | Pi 3 (souvent occasion) ou Pico / Zero selon projet |
-| Bureau, NAS modeste, USB 3, Gigabit | Pi 4 **4 Go** ou **8 Go** |
-| CPU fort, 8–16 Go, NVMe / PCIe | Pi 5 + refroidissement + alim 5 A |
-
-<div class="article-cta-row">
-<a class="article-cta article-cta--primary" href="/raspberry-pi-4-quelle-version-memoire-acheter/">Pi 4 : quelle RAM ?</a>
-<a class="article-cta article-cta--secondary" href="/raspberry-pi-5-quelle-version-memoire-acheter/">Pi 5 : quelle RAM ?</a>
-<a class="article-cta article-cta--secondary" href="/mise-en-route-raspberry-pi-3-modele-b/">Mise en route (Imager)</a>
-</div>
-
-<h2 id="profils">7. Recommandations par profil</h2>
-
-### Pour apprendre Linux et les bases du terminal
-
-Le **Raspberry Pi 4 en 4 Go** est souvent le choix le plus équilibré. Il permet d’ouvrir un environnement graphique, d’utiliser le terminal, de manipuler des fichiers, de lancer un petit serveur web et de brancher des périphériques USB sans trop lutter contre les limites matérielles. Le Pi 3 peut suffire pour un apprentissage très léger, mais il risque de donner une mauvaise première impression si l’élève ouvre trop d’onglets ou compile du code.
-
-### Pour un serveur maison ou un NAS modeste
-
-Le **Pi 4** reste très solide grâce à l’USB 3 et au Gigabit. Pour un partage de fichiers, un serveur domotique, un tableau de bord local ou quelques services Docker légers, il évite souvent le surcoût du Pi 5. Le **Pi 5** devient intéressant si vous voulez du stockage plus rapide via NVMe, plus de marge CPU ou une machine qui restera confortable plus longtemps.
-
-### Pour robotique, GPIO et capteurs
-
-Un **Pi 3** déjà disponible reste exploitable pour GPIO, capteurs, scripts Python et petits montages. En achat neuf, le Pi 4 est plus confortable, surtout si vous voulez aussi afficher un bureau, brancher une caméra ou faire tourner plusieurs services. Pour un ado qui hésite entre Raspberry Pi et robot mobile, consultez aussi [Raspberry Pi ou kit robot pour ado](/raspberry-pi-ou-kit-robot-ado-guide/) : l’enjeu principal est souvent la motivation, pas la puissance brute.
-
-### Pour un poste de bureau ou un mini-PC
-
-Visez au minimum un **Pi 4 4 Go**, idéalement un **Pi 5 4 Go ou 8 Go** si le budget suit. Le Pi 5 donne une sensation plus moderne, mais il impose un meilleur refroidissement et une alimentation adaptée. Si l’objectif est de remplacer un ordinateur principal, gardez des attentes raisonnables : un Raspberry Pi reste une carte pédagogique, pas toujours un PC familial universel.
-
-### Pour expérimenter l’IA, la compilation ou les projets avancés
-
-Le **Pi 5** prend l’avantage grâce au CPU, à la RAM disponible jusqu’à 16 Go et au PCIe. Il devient pertinent pour compiler plus souvent, tester des accélérateurs, manipuler des conteneurs ou prototyper des services plus lourds. Dans ce cas, le prix de la carte seule ne suffit plus : il faut compter boîtier ventilé, alimentation sérieuse, stockage rapide et parfois carte d’extension.
-
-<h2 id="achat">8. Ce qu’il faut acheter avec la carte</h2>
-
-Un achat Raspberry Pi ne se limite presque jamais à la carte. Pour éviter les mauvaises surprises, prévoyez :
-
-- une **alimentation adaptée** au modèle, surtout pour le Pi 5 ;
-- une **microSD fiable**, ou un stockage NVMe si votre projet Pi 5 le justifie ;
-- un **boîtier** avec circulation d’air ;
-- un **refroidissement actif** pour le Pi 5 ou pour un Pi 4 sollicité longtemps ;
-- les bons câbles HDMI ou micro-HDMI ;
-- éventuellement clavier, souris, adaptateurs réseau ou HAT selon le projet.
-
-C’est pour cela qu’un Pi 5 “pas beaucoup plus cher” peut devenir nettement plus coûteux une fois le panier complet ajouté. À l’inverse, un Pi 4 bien équipé peut être plus agréable qu’un Pi 5 acheté sans refroidissement correct.
-
-<h2 id="erreurs">9. Erreurs d’achat fréquentes</h2>
-
-La première erreur est d’acheter uniquement la carte la plus puissante. Un **Pi 5 sans bonne alimentation** ou sans refroidissement peut devenir instable, bruyant ou frustrant. Pour un usage bureau ou serveur, la stabilité vaut souvent plus que quelques euros économisés.
-
-La deuxième erreur est de sous-estimer la **mémoire**. Un Pi 3 peut encore rendre service, mais 1 Go devient vite très contraignant. Sur Pi 4 ou Pi 5, le modèle 4 Go est souvent le minimum confortable pour un bureau léger ; 8 Go devient intéressant si vous ouvrez plusieurs services, conteneurs ou outils de développement.
-
-La troisième erreur est de confondre **Raspberry Pi** et **microcontrôleur**. Pour piloter quelques capteurs très simples, un Pico ou une carte Arduino peut être plus adaptée, moins chère et plus directe. Un Raspberry Pi est un mini-ordinateur Linux : il brille quand vous avez besoin de réseau, fichiers, serveur, caméra, interface ou scripts plus complets.
-
-La quatrième erreur est de ne pas prévoir la sauvegarde. Une carte microSD peut s’user ou se corrompre, surtout si le Pi écrit beaucoup de logs. Pour un serveur maison, pensez à sauvegarder la configuration, à limiter les écritures inutiles et à choisir un stockage sérieux.
-
-<h2 id="prolongements">10. Prolongements</h2>
+## 6. Prolongements
 
 - Guide mémoire **Pi 4** : [/raspberry-pi-4-quelle-version-memoire-acheter/](/raspberry-pi-4-quelle-version-memoire-acheter/)
 - Guide mémoire **Pi 5** : [/raspberry-pi-5-quelle-version-memoire-acheter/](/raspberry-pi-5-quelle-version-memoire-acheter/)
 - Première installation (écrit autour du Pi 3 mais transposable) : [mise en route Imager / SSH](/mise-en-route-raspberry-pi-3-modele-b/)
 
-<h2 id="notre-recommandation">11. Notre recommandation</h2>
-
-<p><strong>Meilleur rapport usage polyvalent / budget :</strong> <strong>Raspberry Pi 4 en 4 Go</strong> (ou 8 Go si plusieurs services ou compilation régulière), avec boîtier ventilé et alim USB-C sérieuse.</p>
-
-<p><strong>Meilleure marge pour le futur :</strong> <strong>Pi 5 en 4 Go ou 8 Go</strong> si vous budgétisez dissipateur actif, chargeur adapté et stockage rapide (microSD qualitative ou NVMe).</p>
-
-<p><strong>Critères express :</strong> besoin USB 3 et Gigabit → Pi 4 minimum ; besoin PCIe ou 16 Go → Pi 5 ; projet minimaliste ou réemploi → Pi 3 peut suffire.</p>
-
-<div class="article-cta-row">
-<a class="article-cta article-cta--primary" href="https://www.amazon.fr/s?k=Raspberry+Pi+5&tag=manuso06-21" target="_blank" rel="noopener noreferrer sponsored">Voir les offres Raspberry Pi 5</a>
-<a class="article-cta article-cta--secondary" href="https://www.amazon.fr/s?k=Raspberry+Pi+4+Model+B&tag=manuso06-21" target="_blank" rel="noopener noreferrer sponsored">Voir les offres Raspberry Pi 4</a>
-</div>
-
-<h2 id="faq">12. FAQ</h2>
-
-<h3 id="faq-quel-pi">9.1. Quel Raspberry Pi choisir entre Pi 3, Pi 4 et Pi 5 ?</h3>
-
-<p>Selon charge logicielle et budget : Pi 3 pour le léger, Pi 4 pour le sweet spot grand public, Pi 5 pour performance et extensions PCIe.</p>
-
-<h3 id="faq-pi3">9.2. Le Pi 3 vaut-il encore le coup ?</h3>
-
-<p>Oui pour prototypage modeste ou réemploi ; limite vite pour bureau et gros transferts.</p>
-
-<h3 id="faq-pi4-pi5">9.3. Pi 4 ou Pi 5 en premier achat ?</h3>
-
-<p>Pi 4 si vous voulez moins de contraintes thermiques et économiques ; Pi 5 si la roadmap prévoit compilation lourde ou beaucoup de RAM.</p>
-
-<h3 id="faq-ram-bureau">9.4. Quelle RAM pour un bureau agréable ?</h3>
-
-<p>Comptez <strong>4 Go minimum</strong> sur Pi 4 ou Pi 5 pour Raspberry Pi OS desktop confortable.</p>
-
-<h3 id="faq-achat">9.5. Que vérifier chez le vendeur ?</h3>
-
-<p>Révision, alimentation officielle ou équivalent documenté, et pour Pi 5 le kit refroidissement — recroiser les prix au moment de l’achat.</p>
-
 ## Liens Amazon (affiliation)
 
-- [Raspberry Pi 5 Amazon recherche](https://www.amazon.fr/s?k=Raspberry+Pi+5&tag=manuso06-21)
-- [Raspberry Pi 4 Amazon recherche](https://www.amazon.fr/s?k=Raspberry+Pi+4+Model+B&tag=manuso06-21)
-- [Kit Raspberry Pi alimentation dissipateur](https://www.amazon.fr/s?k=Raspberry+Pi+5+dissipateur+alimentation&tag=manuso06-21)
+- [Raspberry Pi 5, 4 Go](https://www.amazon.fr/dp/B0CK3L9WD3?tag=manuso06-21), 140,82 € le 9 novembre 2026
+- [Raspberry Pi 5, 8 Go](https://www.amazon.fr/dp/B0CK2FCG1K?tag=manuso06-21), 209,09 € le même jour
+- [Raspberry Pi 4 Model B](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/), page officielle : aucune carte Pi 4 n'est dans le relevé Amazon.fr du 9 novembre 2026
+- [Alimentation officielle 27 W](https://www.raspberrypi.com/products/27w-power-supply/)
 
 *Partenaire Amazon — commission possible sur achats éligibles.*
+
+---
+
+**En bref** : **Pi 3** = **référence historique** utile mais **serrée** ; **Pi 4** = un bon compromis réseau et USB pour beaucoup de projets ; **Pi 5** = **plafond performance et RAM**, au prix de la **complexité thermique** et du **coût**.
+
+## FAQ
+
+### Faut-il encore acheter un Raspberry Pi 3 en 2026 ?
+
+Seulement si vous en avez déjà un, ou pour un usage très léger. Pour un achat neuf, le Pi 4 ou le Pi 5 restent plus raisonnables, surtout dès qu’il y a de l’USB 3 ou plusieurs programmes.
+
+### Pi 4 ou Pi 5 pour un premier projet ?
+
+Le Pi 4 reste un bon compromis réseau et USB. Le Pi 5 gagne en puissance et en RAM, mais demande l’alimentation 27 W, un peu plus d’attention à la chaleur, et un budget plus élevé.
+
+### Quelle alimentation pour le Pi 5 ?
+
+L’alimentation officielle 27 W, ou un chargeur USB-C de qualité qui fournit vraiment 5 V et 5 A. Une alim de Pi 4 peut démarrer la carte, puis montrer ses limites dès qu’un port USB tire du courant.
+
+### 4 Go ou 8 Go de RAM ?
+
+4 Go suffisent pour un premier robot ou un serveur léger. 8 Go (ou plus sur le Pi 5) deviennent utiles dès qu’une caméra ou plusieurs services tournent en même temps.
+
+### Le Pi 5 remplace-t-il un ordinateur ?
+
+Pour le web, le code et un peu de bureautique, oui, avec écran, clavier et une carte microSD correcte. Pour un jeu récent ou un montage vidéo lourd, non.

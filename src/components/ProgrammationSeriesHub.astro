@@ -2,6 +2,7 @@
 import BaseHead from './BaseHead.astro';
 import Footer from './Footer.astro';
 import Header from './Header.astro';
+import PageColumns from './PageColumns.astro';
 import { getCollection } from 'astro:content';
 import { articleSlugFromId } from '../lib/articleSlug';
 import { withBase } from '../lib/siteUrl';
@@ -21,11 +22,6 @@ export interface SeriesHubFallbackLesson {
 	desc: string;
 }
 
-interface FaqItem {
-	question: string;
-	answer: string;
-}
-
 interface Props {
 	metaTitle: string;
 	metaDescription: string;
@@ -35,27 +31,9 @@ interface Props {
 	pageTitle: string;
 	/** Si aucun article ne matche (après normalisation), afficher ces liens à la place */
 	fallbackLessons?: SeriesHubFallbackLesson[];
-	/** JSON-LD FAQPage (rich results) — optionnel */
-	faqSchema?: FaqItem[];
 }
 
-const { metaTitle, metaDescription, series, breadcrumbLast, pageTitle, fallbackLessons = [], faqSchema } = Astro.props;
-
-const faqJsonLd =
-	faqSchema && faqSchema.length > 0
-		? JSON.stringify({
-				'@context': 'https://schema.org',
-				'@type': 'FAQPage',
-				mainEntity: faqSchema.map((item) => ({
-					'@type': 'Question',
-					name: item.question,
-					acceptedAnswer: {
-						'@type': 'Answer',
-						text: item.answer,
-					},
-				})),
-			})
-		: null;
+const { metaTitle, metaDescription, series, breadcrumbLast, pageTitle, fallbackLessons = [] } = Astro.props;
 
 const all = await getCollection('blog');
 const posts = all
@@ -71,17 +49,13 @@ const slug = articleSlugFromId;
 <html lang="fr">
 	<head>
 		<BaseHead title={metaTitle} description={metaDescription} />
-		{
-			faqJsonLd && (
-				<script type="application/ld+json" set:html={faqJsonLd} />
-			)
-		}
 	</head>
 	<body>
 		<Header />
 		<main class="series-hub">
+			<PageColumns>
 			<nav class="breadcrumb" aria-label="Fil d’Ariane">
-				<a href={withBase('/programmation')}>Programmation</a>
+				<a href={withBase('/programmation/')}>Programmation</a>
 				<span aria-hidden="true"> / </span>
 				<span>{breadcrumbLast}</span>
 			</nav>
@@ -119,6 +93,7 @@ const slug = articleSlugFromId;
 			<p class="back">
 				<a href={withBase('/programmation')}>← Toutes les rubriques programmation</a>
 			</p>
+			</PageColumns>
 		</main>
 		<Footer />
 	</body>
@@ -159,44 +134,6 @@ const slug = articleSlugFromId;
 	.lead-block :global(a) {
 		color: var(--accent);
 		font-weight: 600;
-	}
-	.lead-block :global(h2) {
-		font-size: clamp(1.15rem, 2.2vw, 1.35rem);
-		margin: 1.75rem 0 0.65rem;
-		color: rgb(var(--gray-dark));
-		line-height: 1.25;
-	}
-	.lead-block :global(h2:first-child) {
-		margin-top: 0;
-	}
-	.lead-block :global(h3) {
-		font-size: 1.05rem;
-		margin: 1.25rem 0 0.5rem;
-		color: rgb(var(--gray-dark));
-	}
-	.lead-block :global(ul),
-	.lead-block :global(ol) {
-		margin: 0.5rem 0 0.75rem;
-		padding-left: 1.35rem;
-	}
-	.lead-block :global(li) {
-		margin-bottom: 0.35rem;
-	}
-	.lead-block :global(table) {
-		width: 100%;
-		border-collapse: collapse;
-		font-size: 0.92rem;
-		margin: 0.75rem 0 1rem;
-	}
-	.lead-block :global(th),
-	.lead-block :global(td) {
-		border: 1px solid var(--surface-border);
-		padding: 0.45rem 0.55rem;
-		text-align: left;
-		vertical-align: top;
-	}
-	.lead-block :global(thead th) {
-		background: color-mix(in oklab, var(--accent) 8%, var(--surface));
 	}
 	.lesson-list {
 		margin: 0;

@@ -1,0 +1,94 @@
+---
+import GuideArticleLayout from '../../../layouts/GuideArticleLayout.astro';
+import { withBase } from '../../../lib/siteUrl';
+
+const title = 'Robot vacuum cleaners: choose well and integrate them with Home Assistant';
+const description =
+	'Choose a robot vacuum cleaner: models under 200 , compatible brands Home Assistant, navigation LiDAR or camera, mop and stations.';
+const articleSlug = 'en-smart-home-robot-vacuums';
+const articlePath = '/en/smart-home/robot-vacuums/';
+
+const guide = {
+	breadcrumb: [
+		{ label: 'Home', href: '/en/' },
+		{ label: 'Smart home', href: '/en/smart-home/' },
+		{ label: 'Robot vacuums' },
+	],
+	h1: title,
+	lede: 'Choose on navigation, mopping system and Home Assistant integration (local or cloud).',
+	authorRole: 'ROBOT éducatif editor',
+	illustration: {
+		src: '/images/blog-thumbnails/domotique-hub.png',
+		srcSmall: '/images/blog-thumbnails/domotique-hub.png',
+		width: 960,
+		height: 540,
+		alt: 'Robot vacuum cleaners',
+	},
+	answer: { title: '', html: '', ctaLabel: '', ctaHref: '#' },
+	pointsTitle: '',
+	pointsIntro: '',
+	points: [],
+	productsTitle: '',
+	productsIntro: '',
+	products: [],
+	faqTitle: '',
+	faq: [],
+	readAlsoTitle: '',
+	readAlso: [],
+};
+---
+
+<GuideArticleLayout
+	{guide}
+	{title}
+	{description}
+	pubDate={new Date('2026-10-23')}
+	updatedDate={new Date('2026-11-18')}
+	{articleSlug}
+	{articlePath}
+	lang="en"
+	homeHref="/en/"
+	rubriqueProseOnly={true}
+	proseExtraClass="gt-prose--rxm-host"
+>
+	<p>
+		A robot vacuum cleaner can be purchased on three criteria: navigation, washing system and integration with your smart home.
+		Our guides review these three points, manufacturers' sheets and Home Assistant documentation to support.
+	</p>
+
+	<h2>The essentials in a picture</h2>
+	<table>
+		<thead>
+			<tr><th>Guide</th><th>The issue dealt with</th><th>Our short answer</th></tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td><a href={withBase('/en/smart-home/robot-vacuum-under-200/')}>Robot vacuum cleaner for less than 200</a></td>
+				<td>What a low budget model</td>
+				<td>Roborock Q7 M5 (LiDAR, 4200 Pa according to manufacturer)</td>
+			</tr>
+			<tr>
+				<td><a href={withBase('/en/smart-home/robot-vacuum-home-assistant/')}>Compatible Robots Home Assistant</a></td>
+				<td>which brands integrate, on-premises or in the cloud</td>
+				<td>Roborock (official integration, local piloting)</td>
+			</tr>
+			<tr>
+				<td><a href={withBase('/en/smart-home/robot-vacuum-navigation-lidar-camera-gyro/')}>LiDAR, camera or gyroscope</a></td>
+				<td>What Navigation</td>
+				<td>the LiDAR</td>
+			</tr>
+			<tr>
+				<td><a href={withBase('/en/smart-home/robot-vacuum-mop-self-cleaning-dock/')}>Robot Washer: Mops and Stations</a></td>
+				<td>What a washing system</td>
+				<td>Rotary mops with automatic lifting</td>
+			</tr>
+		</tbody>
+	</table>
+
+	<h2>Our best choice</h2>
+	<p>
+		<strong>A LiDAR navigation robot from a brand officially integrated into Home Assistant, such as Roborock.</strong> On a budget, it is
+		the <a href={withBase('/en/smart-home/robot-vacuum-under-200/')}>Roborock Q7 M5</a>. No smart home server yet? See the section{' '}
+		<a href={withBase('/en/smart-home/getting-started-guides/')}>Start</a>.
+	</p>
+</GuideArticleLayout>

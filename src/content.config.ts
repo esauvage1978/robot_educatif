@@ -11,11 +11,10 @@ const blog = defineCollection({
 	// Type-check frontmatter using a schema
 	schema: ({ image }) =>
 		z.object({
-			/** Titre document (<title>, SEO). Si absent du hero, utiliser `headline`. */
 			title: z.string(),
-			/** Titre affiché en H1 dans le hero (optionnel — sinon `title`). */
-			headline: z.string().optional(),
 			description: z.string(),
+			shareTitle: z.string().optional(),
+			shareDescription: z.string().optional(),
 			// Transform string to Date object
 			pubDate: z.coerce.date(),
 			updatedDate: z.coerce.date().optional(),
@@ -28,12 +27,14 @@ const blog = defineCollection({
 					'mbot2',
 					'mbotVs',
 					'matatalab',
+					'sansEcran',
 					'codeyRocky',
 					'cyberpi',
 					'raspberry',
 					'eilik',
 					'scratch',
 					'lego',
+					'pythonTests',
 				])
 				.optional(),
 			/** Maillage interne : articles mis en avant dans la colonne 1/3 */
@@ -53,32 +54,25 @@ const blog = defineCollection({
 			tags: z.array(z.string()).optional(),
 			/** Quatre catégories par article — liens vers /categorie/[slug]/ */
 			categories: z.array(z.string()).length(4),
-			/** Données FAQ structurées (JSON-LD FAQPage) — le Markdown ne conserve pas les &lt;script&gt; */
-			faqSchema: z
-				.array(
-					z.object({
-						question: z.string(),
-						answer: z.string(),
-					}),
-				)
-				.optional(),
-			/** ItemList JSON-LD (produits comparés — liens affiliation, ex. guide d’achat) */
-			productItemListSchema: z
-				.array(
-					z.object({
-						position: z.number().int().positive(),
-						name: z.string(),
-						url: z.string().url(),
-						brand: z.string().optional(),
-						/** Fourchette EUR pour AggregateOffer (prix indicatifs, comme dans le tableau de l’article) */
-						offerLowPrice: z.string().optional(),
-						offerHighPrice: z.string().optional(),
-					}),
-				)
-				.optional(),
-			/** JSON-LD Article (en plus de FAQPage) — URL canonique = page courante */
-			articleJsonLd: z.boolean().optional(),
+			articleTheme: z.enum(['refonte']).optional(),
 		}),
 });
 
-export const collections = { blog };
+const domotiqueContentDir = new URL('./content/domotique', import.meta.url);
+
+const domotique = defineCollection({
+	loader: glob({ base: domotiqueContentDir, pattern: '**/*.{md,mdx}' }),
+	schema: z.object({
+		title: z.string(),
+		description: z.string(),
+		pubDate: z.coerce.date(),
+		updatedDate: z.coerce.date().optional(),
+		heroImage: z.string().optional(),
+		category: z.enum(['debuter', 'home-assistant', 'esp32', 'guides-achat', 'robots-aspirateurs']),
+		products: z.array(z.string()).optional(),
+		priority: z.number().optional(),
+		articleTheme: z.enum(['refonte']).optional(),
+	}),
+});
+
+export const collections = { blog, domotique };

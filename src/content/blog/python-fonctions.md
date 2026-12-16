@@ -1,10 +1,9 @@
 ---
 title: "Python — fonctions (def, return, paramètres)"
-headline: "Fonctions (def, return, paramètres)"
-description: "def, arguments, return et None ; paramètres par défaut ; portée locale ; découper un script en petites fonctions claires ; 20 exercices avec solutions repliables."
+description: "Fonctions Python : def, return, paramètres et portée locale des variables. Vingt exercices corrigés pour écrire ses premiers sous-programmes utiles en cours."
 pubDate: 2026-03-28
 updatedDate: 2026-03-29
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.png"
+heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
 series: Python
 seriesOrder: 6
 tags: ["Python", "Programmation"]
@@ -332,4 +331,4 @@ Les [listes et chaînes](/python-listes-et-chaines/) donnent des structures de d
 
 ## Amazon (partenaire)
 
-- [Python programmation structurée](https://www.amazon.fr/s?k=python+programmation+structur%C3%A9e&tag=manuso06-21)
+- [Python programmation structurée](https://www.amazon.fr/dp/B0BBZY9L59?tag=manuso06-21)

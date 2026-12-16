@@ -1,0 +1,85 @@
+---
+import BaseHead from '../../components/BaseHead.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import SelectionFetes2026 from '../../components/SelectionFetes2026.astro';
+import HomeIntentPaths from '../../components/HomeIntentPaths.astro';
+import HomeSmartHome from '../../components/HomeSmartHome.astro';
+import { getIllustration } from '../../lib/illustration';
+import { withBase } from '../../lib/siteUrl';
+import { withImageVersion } from '../../lib/imageVersion';
+import { amazonDpUrl } from '../../lib/amazonMarket.mjs';
+import { catalogForMarket } from '../../lib/marketProducts.mjs';
+import { ES_PAGES, slugOf } from '../../lib/i18n.mjs';
+
+const TITLE = 'Robots programables para niños — guías en español';
+const DESCRIPTION = 'Guías para familias y docentes: mBot, kits Arduino, Raspberry Pi y domótica. Comparativos y tutoriales independientes.';
+const card = (href) => {
+	const p = ES_PAGES.find((x) => x.href === href);
+	const ill = p.fr ? getIllustration(slugOf(p.fr)) : null;
+	const fb = p.href.includes('shelly') ? '/images/illustrations/debuter-domotique-par-ou-commencer.webp' : /\/(marchi|marcas)\/$/.test(p.href) ? '/images/blog-thumbnails/marques.webp' : null;
+	const src = ill ? ill.src : fb;
+	return { ...p, img: src ? withImageVersion(withBase(src)) : null, alt: src ? `Ilustración: ${p.title}` : '' };
+};
+const { catalog } = await catalogForMarket('es', 'es');
+const heroMbot2 = catalog.mbot2;
+const heroMbot2Price = heroMbot2 && !heroMbot2.amazonIndispo ? heroMbot2.priceRange : '';
+const heroMbot2Href = heroMbot2?.asin && !heroMbot2.amazonIndispo ? amazonDpUrl(heroMbot2.asin, 'es') : '';
+const heroImage = withImageVersion(withBase('/mbot2-hero-v2.webp'));
+const comparisons = ['/es/regalo-navidad-robot-educativo-2026/', '/es/raspberry-pi-3-vs-4-vs-5/', '/es/shelly-gen4-que-modulo-elegir/'].map(card);
+const tutorials = ['/es/kit-robot-arduino-para-ninos/', '/es/marcas/'].map(card);
+const ages = [
+	{ badge: '6–8 años', title: 'Primer robot programable', text: 'Programación por bloques, robot casi montado, actividades sencillas con sensores', href: '/es/mejor-robot-programable-para-ninos/' },
+	{ badge: '9–12 años', title: 'De los bloques a Python', text: 'Primero bloques tipo Scratch, luego Python en el mBot2', href: '/es/mejor-robot-programable-para-ninos/' },
+	{ badge: 'Desde 13 años', title: 'Kits de robot Arduino', text: 'Cableado, C/C++ en el Arduino IDE, proyectos más largos', href: '/es/kit-robot-arduino-para-ninos/' },
+	{ badge: 'Desde 12 años', title: 'Raspberry Pi', text: 'Un ordenador Linux de verdad para Python, cámaras y proyectos en casa', href: '/es/raspberry-pi-3-vs-4-vs-5/' },
+];
+
+import { getProductImage } from '../../lib/amazonImage';
+import { buildHomePopularProducts } from '../../lib/homePopularProducts.mjs';
+
+const popularProducts = await buildHomePopularProducts('es', 'es');
+import HomeRefonte from '../../components/home/HomeRefonte.astro';
+import { buildHomeProductCards } from '../../lib/homePopularProducts.mjs';
+import { amazonDpUrl as reDpUrl } from '../../lib/amazonMarket.mjs';
+const reMarket = 'es';
+const reProducts = await buildHomeProductCards(reMarket, 'es');
+const reHero = heroMbot2 && heroMbot2.asin
+	? { name: heroMbot2.shortName || heroMbot2.name, ages: reProducts.find((x) => x.key === 'mbot2')?.ages || '', image: '/images/products/cutouts/mbot2.webp', href: heroMbot2.amazonIndispo ? undefined : reDpUrl(heroMbot2.asin, reMarket), buyLabel: 'Ver en Amazon' }
+	: null;
+const reLatest = [...comparisons.slice(1), ...tutorials].filter(Boolean).map((x) => ({ href: x.href, title: x.title, img: x.img, alt: x.alt }));
+const rePreload = ['480', '800', '1200'].map((w) => `${withBase(`/images/editorial/re-hero-projet-${w}.webp`)} ${w}w`).join(', ');
+---
+
+<!doctype html>
+<html lang="es">
+	<head>
+		<BaseHead title={TITLE} description={DESCRIPTION} image={heroImage} />
+		<script type="application/ld+json" set:html={JSON.stringify({
+			'@context': 'https://schema.org',
+			'@type': 'WebSite',
+			name: 'Robot Éducatif — guías en español',
+			url: 'https://robot-educatif.info/es/',
+			description: DESCRIPTION,
+			inLanguage: 'es',
+			publisher: { '@type': 'Organization', name: 'Robot Éducatif' },
+		})} />
+		<link rel="preload" as="image" href={withBase("/images/editorial/re-hero-projet-800.webp")} imagesrcset={rePreload} imagesizes="(min-width: 960px) 520px, 92vw" fetchpriority="high" />
+		<style>body { background: var(--re-bg); }</style>
+	</head>
+	<body>
+		<Header />
+		<main class="home">
+			<HomeRefonte
+				lang="es"
+				h1="El robot educativo adecuado,"
+				h1Em="elegido según la edad"
+				h1After="para tu hijo"
+				hero={reHero}
+				products={reProducts}
+				latest={reLatest}
+			/>
+		</main>
+		<Footer />
+	</body>
+</html>

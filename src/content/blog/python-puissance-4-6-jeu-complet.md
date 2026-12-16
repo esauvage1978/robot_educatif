@@ -1,36 +1,47 @@
 ---
-title: "Puissance 4 Python (6/6) : jeu complet, menu et IA aléatoire"
-headline: "Puissance 4 en Python — projet terminé : humain vs humain ou vs IA"
-description: "Projet python débutant bouclé : menu console, partie deux joueurs ou IA aléatoire, script final téléchargeable. Idéal pour apprendre Python avec un jeu jouable puis passer au minimax."
+title: "Puissance 4 en Python (6/6) — jeu complet et IA aléatoire"
+description: "Console, menu deux humains ou vs IA ; script final telechargeable ; pistes d'extension."
 pubDate: 2026-03-29
-updatedDate: 2026-04-18
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.png"
+updatedDate: "2026-11-02"
+heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
 series: Puissance 4
 seriesOrder: 6
-tags: ["Python", "Programmation", "Projet", "débutant", "jeu"]
+tags: ["Python", "Programmation", "Projet"]
 relatedLinks:
-  - title: "Sommaire — Puissance 4"
-    href: "/programmation/puissance-4/"
   - title: "Partie 5 — match nul"
     href: "/python-puissance-4-5-match-nul/"
+  - title: "Sommaire — Puissance 4"
+    href: "/programmation/puissance-4/"
 categories:
   - "Python"
   - "Programmation"
   - "Puissance 4"
   - "Projet"
-faqSchema:
-  - question: "Comment ajouter une IA au Puissance 4 en Python après ce tutoriel ?"
-    answer: "Remplacer choix_ia par une fonction qui évalue les coups : au minimum bloquer un alignement adverse de trois ; au maximum implémenter minimax avec profondeur limitée sur une copie de la grille."
-  - question: "Le jeu console est-il une base pour Pygame ou un robot ?"
-    answer: "Oui : la logique du plateau et des coups reste identique ; seule la couche affichage ou hardware change (fenêtre graphique, GPIO sur Raspberry Pi, communication série pour un robot)."
-  - question: "Où télécharger le script final du projet ?"
-    answer: "Sur cet article, lien puissance4_chapitre_06.py dans la section téléchargement ; il reprend les fonctions des chapitres précédents avec menu et IA aléatoire."
 ---
-Tu arrives au **fil rouge du projet** : ce dernier chapitre ajoute un **menu** (`1` = deux humains, `2` = toi contre une **IA** qui choisit une colonne jouable au **hasard**) et la possibilité de quitter avec **`q`** pendant ta partie. C’est la version que tu peux montrer comme **exemple python complet** — puis la faire évoluer vers une IA plus maligne.
+Ce dernier chapitre ajoute un **menu** (`1` = deux humains, `2` = toi contre une **IA** qui choisit une colonne jouable au **hasard**), et la possibilité de quitter avec **`q`** pendant ta partie.
 
-Une recherche large sur les [projets Python et jeux](https://www.amazon.fr/s?k=python+projets+jeux+livre&tag=manuso06-21) donne des idées pour la suite hors Puissance 4.
+> **Série Puissance 4 (6/6)** — [Sommaire](/programmation/puissance-4/) · [Partie 5 — match nul](/python-puissance-4-5-match-nul/) · [Partie 1 — grille](/python-puissance-4-1-cahier-grille/)
 
-![Console Python](../../assets/programmation/python-terminal.svg)
+<nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/programmation/puissance-4/">Série Puissance 4</a></nav>
+
+![Terminal après le chapitre 6 : menu 1 deux humains ou 2 contre l’IA, choix 2, colonne 4, l’IA joue aussi la colonne 4.](/images/lot10/puissance4-ch6-terminal-session.webp)
+
+*Sortie de `puissance4_chapitre_06.py` : le joueur pose un X en colonne 4, l’IA aléatoire répond par un O dans la même colonne.*
+
+## 0. Aperçu du rendu console
+
+Voici le type de sortie attendu en terminal (grille numérotée + symboles `.`, `X`, `O`) :
+
+```
+  1 2 3 4 5 6 7
+  . . . . . . .
+  . . . . . . .
+  . . . X . . .
+  . . O X . . .
+  . O O X . . .
+  O X X O . . .
+Joueur 1 (X), colonne (1-7 ou q) ?
+```
 
 ## 1. Rappel : boucle complète deux humains
 
@@ -224,10 +235,6 @@ if __name__ == "__main__":
     main()
 ```
 
-## Résultat attendu
-
-Un **exécutable unique** au sens pratique : tu lances le script, tu choisis le mode, tu joues jusqu’à victoire, match nul ou abandon. Tu as bouclé le **projet puissance 4 python** console — bravo. Reviens sur la [page pilier](/programmation/puissance-4/) pour partager ou réviser une étape.
-
 ## Extensions
 
 - IA qui **bloque** un alignement adverse de 3, ou complète ses 3 pions.
@@ -237,15 +244,3 @@ Un **exécutable unique** au sens pratique : tu lances le script, tu choisis le 
 ## Télécharger ce chapitre
 
 **[puissance4_chapitre_06.py](/downloads/puissance4/puissance4_chapitre_06.py)**
-
-## Et après ce tutoriel ?
-
-- **Révision :** [Sommaire Puissance 4](/programmation/puissance-4/)
-- **Autre projet guidé :** [Bataille navale en Python](/programmation/bataille-navale/)
-- **Suite ludique sur le site :** [Carnet Todo Python](/programmation/carnet-todo/)
-
-## Matériel recommandé (partenaire Amazon)
-
-- [Projets et jeux Python — livres](https://www.amazon.fr/s?k=python+projets+jeux+livre&tag=manuso06-21)
-- [Raspberry Pi 5 — kits](https://www.amazon.fr/s?k=raspberry+pi+5+kit+debutant&tag=manuso06-21)
-- [Robot programmable / STEM](https://www.amazon.fr/s?k=robot+programmable+python+enfant&tag=manuso06-21)

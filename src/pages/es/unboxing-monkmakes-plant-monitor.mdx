@@ -1,0 +1,98 @@
+---
+layout: ../../layouts/EsPost.astro
+title: "Unboxing MonkMakes Plant Monitor: el sensor para plantas y dos altavoces MonkMakes en fotos"
+description: "Unboxing de tres módulos MonkMakes: el Plant Monitor (humedad del suelo, humedad del aire, temperatura), el Speaker for micro:bit y el Amplified Speaker 2, con sus datos oficiales."
+updated: "11 de diciembre de 2026"
+shareTitle: "Unboxing MonkMakes: Plant Monitor, Speaker for micro:bit y Amplified Speaker 2"
+shareDescription: "Tres módulos MonkMakes desembalados en fotos, entre ellos el Plant Monitor, que vigila el riego de una planta."
+heroImage: "/images/blog/plant-monitor-esp32/sachets-monkmakes-plant-monitor-speaker-amplified-speaker.webp"
+---
+
+import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
+
+export const DIMS = {"monkmakes-amplified-speaker-2": [1200, 1600], "monkmakes-plant-monitor-broches": [1200, 900], "monkmakes-plant-monitor-face-avant": [1200, 900], "sachets-monkmakes-plant-monitor-speaker-amplified-speaker": [1200, 1600], "monkmakes-speaker-for-microbit": [1200, 1600], "monkmakes-speaker-for-microbit-dos": [1200, 1600], "monkmakes-amplified-speaker-2-dos": [1200, 1600]};
+export const IMG = '/images/blog/plant-monitor-esp32/';
+export const Grid = ({ children, min = '280px', single = false }) => (
+  <div style={{ display: 'grid', gridTemplateColumns: single ? 'minmax(0, 760px)' : `repeat(auto-fit, minmax(min(100%, ${min}), 1fr))`, justifyContent: 'center', gap: '1rem', margin: '1.5rem 0', alignItems: 'start', maxWidth: '100%', width: '100%' }}>{children}</div>
+);
+export const Fig = ({ n, alt, cap }) => (
+  <figure style={{ margin: 0 }}>
+    <img src={`${IMG}${n}.webp`} alt={alt} width={DIMS[n][0]} height={DIMS[n][1]} loading="lazy" decoding="async" style={{ width: '100%', height: 'auto', maxWidth: '100%', margin: 0 }} />
+    <figcaption style={{ fontSize: '0.9rem', opacity: 0.85, textAlign: 'center', marginTop: '0.4rem' }}>{cap}</figcaption>
+  </figure>
+);
+
+<AffiliateDisclosure variant="compact" locale="es" />
+
+*También disponible en [francés](/unboxing-monkmakes-plant-monitor/) y en [inglés](/en/monkmakes-plant-monitor-unboxing/).*
+
+He recibido tres módulos **MonkMakes**, una marca británica que diseña pequeñas placas electrónicas para aprender con la micro:bit, la Raspberry Pi o un microcontrolador. La estrella del paquete es el **Plant Monitor**, un sensor que luego clavé en la maceta del drago de mi despacho. Aquí va el unboxing, placa por placa.
+
+
+<div class="callout-quick" style="border:2px solid #0f766e;border-radius:12px;padding:1rem 1.25rem;margin:0.75rem 0 1.5rem;background:#f0fdfa;color:#134e4a;">
+<p style="margin:0 0 0.5rem;font-weight:700;font-size:1.05rem;">Gracias a Linda Monk</p>
+<p style="margin:0">El Plant Monitor y los otros dos módulos que presentamos aquí nos los envió <strong>Linda Monk</strong>, cofundadora de <a href="https://monkmakes.com/" rel="noopener">MonkMakes</a> junto con Simon Monk. ¡Gracias! MonkMakes vende sus productos a través de distribuidores, que figuran en su página <a href="https://monkmakes.com/retailers" rel="noopener">Retailers</a>.</p>
+</div>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-respuesta-en-30-segundos">La respuesta en 30 segundos</h2>
+<p>El paquete contiene tres placas MonkMakes, cada una en su bolsa antiestática: el Plant Monitor, que mide la humedad del suelo, la humedad del aire y la temperatura y las transmite por enlace serie (UART); el Speaker for micro:bit, un pequeño altavoz amplificado que se conecta con pinzas de cocodrilo; y el Amplified Speaker 2, un altavoz amplificado con toma jack de 3,5 mm alimentado entre 3,3 y 6 V. Un código QR en cada bolsa lleva a las instrucciones en línea.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/plant-monitor-esp32/sachets-monkmakes-plant-monitor-speaker-amplified-speaker.webp" alt="Los tres módulos MonkMakes en sus bolsas antiestáticas" width="1200" height="1600" /></figure>
+</section>
+
+## Tres bolsas antiestáticas e instrucciones en línea
+
+<Grid single>
+<Fig n="sachets-monkmakes-plant-monitor-speaker-amplified-speaker" alt="Bolsas antiestáticas del Plant Monitor, el Speaker for micro:bit y el Amplified Speaker 2 de MonkMakes, con sus etiquetas y códigos QR" cap="Las tres placas MonkMakes, cada una en su bolsa de burbujas antiestática." />
+</Grid>
+
+Cada placa llega en una **bolsa de burbujas antiestática**, como indica MonkMakes en su ficha de producto. No hay manual impreso: la etiqueta lleva un código QR y la dirección de la página de MonkMakes con la hoja de datos y las instrucciones.
+
+## El Plant Monitor: un sensor de suelo, aire y temperatura
+
+<Grid min="320px">
+<Fig n="monkmakes-plant-monitor-face-avant" alt="Placa MonkMakes Plant Monitor de frente, con su sonda negra para clavar y la electrónica arriba" cap="El Plant Monitor: la sonda y la electrónica encima." />
+<Fig n="monkmakes-plant-monitor-broches" alt="Primer plano de los pines del Plant Monitor: ANALOG, TX_OUT, RX_IN, 3V y GND" cap="Los cinco pines: ANALOG, TX_OUT, RX_IN, 3V y GND." />
+</Grid>
+
+El Plant Monitor es una sonda negra que se clava en la tierra, coronada por una pequeña electrónica. Según la hoja de datos de MonkMakes, reúne:
+
+- un **sensor capacitivo de humedad del suelo**, de 0 a 100 %;
+- un sensor de **temperatura** (de -10 a 60 °C) y de **humedad relativa del aire** (AHT10);
+- una **interfaz serie UART** legible por humanos, a 9600 baudios, y una **salida analógica** solo para la humedad del suelo;
+- un **LED RGB** que puede mostrar la humedad del suelo, del rojo (seco) al verde (húmedo);
+- **pines ya soldados** y anillos para pinzas de cocodrilo.
+
+Se alimenta entre **2,4 y 3,6 V**: por eso lo conecté al pin 3V3 del ESP32, nunca a 5 V. MonkMakes ofrece instrucciones para micro:bit, Raspberry Pi, Pico y ESP32.
+
+## El Speaker for micro:bit
+
+<Grid min="280px">
+<Fig n="monkmakes-speaker-for-microbit" alt="Placa MonkMakes Speaker for micro:bit con su altavoz redondo y sus bornes 3V y GND" cap="El Speaker for micro:bit, con sus anillos para pinzas de cocodrilo." />
+<Fig n="monkmakes-speaker-for-microbit-dos" alt="Reverso de la placa Speaker for micro:bit con la dirección monkmakes.com/mb_speaker y un código QR" cap="En el reverso, la dirección de las instrucciones y un código QR." />
+</Grid>
+
+Según MonkMakes, el **Speaker for micro:bit** es un pequeño altavoz amplificado que se conecta a la micro:bit con **pinzas de cocodrilo** y que suena fuerte pese a su tamaño. El reverso de la placa remite a sus instrucciones.
+
+## El Amplified Speaker 2
+
+<Grid min="280px">
+<Fig n="monkmakes-amplified-speaker-2" alt="Placa MonkMakes Amplified Speaker v2 con altavoz, toma jack y pines" cap="El Amplified Speaker 2: altavoz, toma jack y pines." />
+<Fig n="monkmakes-amplified-speaker-2-dos" alt="Reverso del Amplified Speaker 2 con el esquema de principio: entradas PWM y LINE, filtro paso bajo y amplificador de 1 W" cap="En el reverso, el esquema: entrada PWM con filtro paso bajo, entrada LINE y amplificador." />
+</Grid>
+
+El **Amplified Speaker 2** es un altavoz amplificado sobre circuito impreso. MonkMakes indica que necesita una alimentación de **3,3 a 6 V**, que puede dar una Raspberry Pi o un Arduino. El sonido entra normalmente por la **toma jack estéreo de 3,5 mm**, mezclado en mono, y una entrada aparte con **filtro paso bajo** acepta audio PWM. El esquema serigrafiado en el reverso lo resume todo.
+
+## Lo siguiente: el Plant Monitor en acción
+
+El Plant Monitor ya funciona: su sonda está en la maceta de mi drago y envía sus medidas a mi Homey Pro a través de un ESP32. Cuento sus primeras medidas en [la prueba del sensor de humedad del suelo](/es/sensor-humedad-suelo-monkmakes-plant-monitor/), y el cableado, la configuración de ESPHome y los Flows de Homey en [mis primeros pasos con el ESP32](/es/primeros-pasos-esp32-esphome-homey-pro/).
+
+## Para ir más lejos
+
+- [El sensor de humedad del suelo Plant Monitor a prueba](/es/sensor-humedad-suelo-monkmakes-plant-monitor/), con medidas antes y después del riego.
+- [Primeros pasos con un ESP32 en ESPHome, conectado al Homey Pro](/es/primeros-pasos-esp32-esphome-homey-pro/), con cableado y trampas incluidos.
+- [Prueba del Heatzy Pilote Pro](/es/domotica/prueba-heatzy-pilote-pro-hilo-piloto-homey/), el módulo de hilo piloto que calienta la misma habitación.
+
+<p style={{ fontSize: "0.9rem", opacity: 0.85 }}>Fuentes: ficha de producto <a href="https://monkmakes.com/pmon">Plant Monitor</a> y <a href="https://monkmakes.com/downloads/datasheet_plant_monitor.pdf">hoja de datos</a>, <a href="https://monkmakes.com/mb_speaker">Speaker for micro:bit</a>, <a href="https://monkmakes.com/amp_spkr_2">Amplified Speaker 2</a> (MonkMakes).</p>

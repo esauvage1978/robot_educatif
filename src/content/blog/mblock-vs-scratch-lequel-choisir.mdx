@@ -1,0 +1,340 @@
+---
+title: "mBlock vs Scratch : lequel choisir (mBlock 5 gratuit)"
+description: "mBlock ou Scratch ? Différences, robots compatibles et âge conseillé. mBlock 5 s’utilise en ligne sur ide.mblock.cc ou se télécharge gratuitement (2026)."
+pubDate: "2026-03-10"
+updatedDate: "2026-11-06"
+heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
+amazonPreset: "mbot"
+categories:
+  - "Guide"
+  - "Programmation"
+  - "mBlock"
+  - "Scratch"
+relatedLinks:
+  - title: "Installer mBlock 5 sous Windows"
+    href: "/installer-mblock-5-sous-windows-10/"
+  - title: "Premiers pas avec mBlock 5"
+    href: "/premier-pas-avec-mblock-5/"
+  - title: "Scratch à l'école et à la maison"
+    href: "/scratch-ecole-maison-par-ou-commencer/"
+  - title: "mBot : mon premier robot éducatif"
+    href: "/mbot-mon-premier-robot-educatif/"
+---
+
+import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
+import ProductBox from '../../components/ProductBox.astro';
+
+<AffiliateDisclosure variant="compact" />
+
+mBlock et Scratch sont deux environnements de programmation par blocs, pensés pour les enfants et les débutants. Scratch sert à inventer un jeu, une animation ou une histoire sur l’ordinateur. mBlock reprend la même logique de blocs et l’envoie à un robot ou à une carte électronique. Le choix dépend du contexte : école, maison ou robotique.
+
+## Résumé rapide : mBlock vs Scratch
+
+<div class="tableau empile">
+<table>
+<thead><tr>
+<th scope="col">Critère</th>
+<th scope="col">Scratch</th>
+<th scope="col">mBlock</th>
+</tr></thead><tbody>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>Usage principal</strong></span></td>
+<td data-label="Scratch"><span class="td-val">Jeux vidéo, animations, histoires</span></td>
+<td data-label="mBlock"><span class="td-val">Robotique, IoT, projets électroniques</span></td>
+</tr>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>Matériel</strong></span></td>
+<td data-label="Scratch"><span class="td-val">100 % logiciel (ordinateur seul)</span></td>
+<td data-label="mBlock"><span class="td-val">Compatible robots (mBot, Arduino, micro:bit…)</span></td>
+</tr>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>Âge cible</strong></span></td>
+<td data-label="Scratch"><span class="td-val">6-14 ans</span></td>
+<td data-label="mBlock"><span class="td-val">8-16 ans</span></td>
+</tr>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>Communauté</strong></span></td>
+<td data-label="Scratch"><span class="td-val">Très large (projets publics sur scratch.mit.edu)</span></td>
+<td data-label="mBlock"><span class="td-val">Moyenne, liée aux robots Makeblock</span></td>
+</tr>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>Gratuit</strong></span></td>
+<td data-label="Scratch"><span class="td-val">Oui, entièrement</span></td>
+<td data-label="mBlock"><span class="td-val">Oui, compte optionnel</span></td>
+</tr>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>En ligne</strong></span></td>
+<td data-label="Scratch"><span class="td-val">Oui, scratch.mit.edu</span></td>
+<td data-label="mBlock"><span class="td-val">Oui, ide.mblock.cc</span></td>
+</tr>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>Application</strong></span></td>
+<td data-label="Scratch"><span class="td-val">Oui : Windows, Mac, Linux, tablettes</span></td>
+<td data-label="mBlock"><span class="td-val">Oui : Windows, Mac, Linux, iOS, Android</span></td>
+</tr>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>Export code</strong></span></td>
+<td data-label="Scratch"><span class="td-val">Non, blocs uniquement</span></td>
+<td data-label="mBlock"><span class="td-val">Oui : Arduino C et Python</span></td>
+</tr>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>Langage suivant</strong></span></td>
+<td data-label="Scratch"><span class="td-val">Python, JavaScript</span></td>
+<td data-label="mBlock"><span class="td-val">Arduino C, Python</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+En une phrase : Scratch crée des jeux et des animations sur ordinateur, mBlock programme des robots et des objets connectés.
+
+## Qu'est-ce que Scratch ?
+
+![Logo Scratch](/images/logos/scratch-logo.svg)
+
+Scratch est un langage de programmation visuel créé par le MIT (Massachusetts Institute of Technology) en 2007. L’enfant empile des blocs de code colorés pour construire un jeu, une animation ou une histoire interactive.
+
+La prise en main est directe : rien d’autre qu’un navigateur, et le programme démarre tout de suite. La communauté est très large, les projets publics de scratch.mit.edu peuvent s’ouvrir et se modifier. Les tutoriels, les cours en ligne et les livres en français sont nombreux. Un ordinateur suffit, ce qui convient bien à l’école. Les projets habituels sont des jeux de plateforme, des quiz et des histoires animées.
+
+Les limites sont du même ordre. Le programme reste virtuel : Scratch ne se connecte pas, en standard, à un robot ou à un capteur physique. On reste dans les blocs, sans passage intégré vers du code texte, et un projet ne devient pas une application exportée. Les jeux complexes se heurtent aussi assez vite aux performances.
+
+Scratch convient aux enfants de 6 à 12 ans qui découvrent la programmation, et il reste utilisable jusqu’à environ 14 ans. C’est l’outil des écoles primaires, en cycles 2 et 3, quand le projet est une histoire, un jeu ou une animation, et qu’un ordinateur ou une tablette suffit. Le point de départ est dans [Scratch à l’école et à la maison](/scratch-ecole-maison-par-ou-commencer/).
+
+## Qu'est-ce que mBlock ?
+
+![Logo mBlock](/images/logos/mblock-logo.svg)
+
+mBlock est l’environnement de Makeblock, entreprise chinoise de robotique éducative. Il est basé sur Scratch, avec des blocs en plus pour piloter des robots physiques : mBot, Arduino, micro:bit, et d’autres cartes.
+
+Il parle aux robots Makeblock (mBot, mBot2), à Arduino, au micro:bit et au CyberPi. Les blocs peuvent s’exporter en Arduino C ou en Python, ce qui montre la traduction vers le texte. Les projets peuvent utiliser le Wi-Fi, le Bluetooth et des capteurs connectés. Le logiciel est gratuit, sur Windows, Mac, Linux, iOS et Android. Deux modes coexistent : le mode « en direct », pour tester pendant que le robot reste relié à l’ordinateur, et le mode « téléverser », qui copie le programme dans le robot pour qu’il tourne seul.
+
+La communauté est plus petite que celle de Scratch, et les projets partagés sont moins nombreux. La documentation est souvent en anglais, avec moins de ressources en français. Pour en utiliser toute l’étendue, il faut du matériel. L’installation peut coincer : pilotes, Bluetooth, câble USB.
+
+mBlock s’adresse aux 8-16 ans qui veulent programmer un objet qui bouge. Au collège, en technologie ou en club robotique, il sert aux robots, capteurs, LED et moteurs, et il prépare la programmation embarquée sur Arduino. Pour installer et démarrer : [Installer mBlock 5 sous Windows](/installer-mblock-5-sous-windows-10/), [Premiers pas avec mBlock 5](/premier-pas-avec-mblock-5/), [mBot : mon premier robot éducatif](/mbot-mon-premier-robot-educatif/) et [Robot programmable avec Scratch : lequel choisir ?](/robot-programmable-scratch-lequel-choisir/).
+
+## Comparaison détaillée
+
+### 1. Interface et prise en main
+
+Scratch est épuré, coloré, et l’écran se lit vite : la palette de blocs à gauche, la scène au centre, le programme à droite. Comptez environ cinq minutes pour lancer un premier script.
+
+mBlock reprend cette disposition volontairement. La palette reste là, avec en plus les extensions matériel : les lutins d’un côté, le robot de l’autre. La prise en main demande plutôt dix à quinze minutes, le temps de connecter le robot.
+
+Scratch est donc plus simple pour débuter. mBlock ajoute une phase d’installation.
+
+### 2. Projets possibles
+
+Avec Scratch, on fait des jeux (plateforme, labyrinthe, quiz), des animations et des dessins animés, des simulations comme un système solaire ou un écosystème, et des arts génératifs (fractales, spirographes).
+
+Avec mBlock, le programme sort de l’écran : robot suiveur de ligne, évitement d’obstacles, détecteur d’intrusion, matrice de LED, ou petit projet connecté (température, météo, domotique).
+
+Ce sont deux univers. On choisit selon l’objectif, virtuel ou physique.
+
+### 3. Apprentissage de la programmation
+
+Scratch couvre les concepts de base : boucles, conditions, variables, événements. La logique se voit sans la distraction du matériel, et l’enfant invente ses propres règles. Le passage ensuite vers Python ou JavaScript n’est pas préparé par l’outil : on reste dans les blocs.
+
+mBlock reprend ces concepts et y ajoute capteurs et actionneurs. L’export montre comment un bloc devient du C ou du Python. Le code pilote un objet réel, et la suite naturelle est Arduino C ou Python.
+
+mBlock prépare donc mieux une programmation plus technique.
+
+### 4. Matériel requis
+
+Scratch demande un ordinateur ou une tablette avec un navigateur, une connexion internet ou la version hors ligne, et rien d’autre.
+
+mBlock demande un ordinateur Windows, Mac ou Linux, un câble USB (parfois le Bluetooth) et des piles ou une alimentation. Le robot le plus direct est le Makeblock mBot : 89,99 € sur Amazon.fr au relevé du 6 novembre 2026. Une carte Arduino ou un micro:bit peuvent remplacer le robot complet. Consulter le prix : ce relevé ne donne pas de montant actuel pour ces cartes. Scratch ne coûte donc rien en matériel. mBlock suppose d’acheter un robot ou une carte.
+
+### 5. Ressources et communauté
+
+Scratch publie les projets sur scratch.mit.edu : on peut les consulter et les modifier. Les forums sont actifs, le support vient du MIT, et les livres, cours et MOOC en français sont nombreux.
+
+mBlock reste lié aux produits Makeblock. Les tutoriels officiels existent, avec une qualité inégale. Les forums sont moins actifs que ceux d’Arduino ou de Scratch. En français, on s’appuie surtout sur ce site et sur quelques chaînes YouTube.
+
+Sur la taille de la communauté, Scratch l’emporte nettement.
+
+### 6. Évolution et durée de vie
+
+Scratch accompagne à peu près de 6 à 14 ans. Ensuite, les suites habituelles sont Python avec pygame, ou JavaScript avec p5.js. Les projets restent accessibles en ligne.
+
+mBlock couvre plutôt 8 à 16 ans, puis Arduino C ou Python. Les projets sont enregistrés en local au format .mblock, ou dans le cloud.
+
+Grâce à l’export de code, mBlock se prolonge plus longtemps.
+
+## Cas d'usage : quand choisir quoi ?
+
+Scratch est le bon premier contact entre 6 et 8 ans, surtout s’il n’y a pas de budget matériel. Il convient à une école primaire qui a des ordinateurs mais pas de robots, quand la priorité est un jeu, une histoire ou des arts visuels, et qu’aucune suite robotique n’est prévue. Une classe de CM1 qui découvre les algorithmes est exactement ce cas.
+
+mBlock s’impose quand le robot est déjà là, ou qu’il va être acheté, en général à partir de 8 ans, quand l’enfant peut mener un projet physique. C’est l’outil du collège et du club de robotique, de la préparation à Arduino, et des capteurs connectés ou de la domotique. Une classe de 5e en technologie équipée de mBot en est l’exemple type.
+
+Les deux se succèdent très bien. On commence par Scratch vers 6-8 ans, le temps d’apprendre la logique pendant un à deux ans. Vers 8-10 ans, mBlock réutilise ces bases sur un robot, encore un à deux ans. À partir de 12 ans, Arduino C ou Python passent au code texte.
+
+## Différences techniques
+
+### Blocs disponibles
+
+Scratch propose le mouvement des lutins, l’apparence (costumes, bulles, effets), le son (notes et enregistrements), les événements (clics et touches), le contrôle (boucles et conditions), les capteurs de la souris, du micro et de l’horloge, les opérateurs mathématiques, logiques et textuels, puis les variables et les listes.
+
+mBlock garde tous ces blocs. Il ajoute les moteurs (avancer, reculer, régler la vitesse), les capteurs (ultrason, ligne, lumière, température), les actionneurs (LED RGB, buzzer, servomoteurs), la communication (Bluetooth, Wi-Fi, liaison série) et des extensions pour Arduino, micro:bit, CyberPi et l’IA.
+
+### Modes d'exécution
+
+Scratch s’exécute en ligne, en temps réel dans le navigateur. L’application hors ligne est l’exception.
+
+mBlock a trois modes. « En direct » teste tout de suite, robot branché à l’ordinateur. « Téléverser » copie le programme dans le robot, qui fonctionne ensuite sans PC. « Scratch » se comporte comme Scratch, sans robot.
+
+### Export de code
+
+Scratch n’exporte pas. Le projet ne se relit que dans Scratch.
+
+mBlock exporte en Arduino C : on voit le code généré et on peut le modifier dans l’IDE Arduino. L’export Python concerne les robots compatibles, notamment CyberPi et micro:bit. L’intérêt est de comprendre ce que le bloc fait réellement.
+
+Exemple :
+
+```cpp
+// Bloc mBlock : "Avancer à vitesse 100"
+// devient en Arduino C :
+mBot.motor.leftWheel.setSpeed(100);
+mBot.motor.rightWheel.setSpeed(100);
+```
+
+## Installation et prise en main
+
+Pour Scratch, ouvrez [scratch.mit.edu](https://scratch.mit.edu) et cliquez sur « Créer ». Le projet démarre dans le navigateur. L’application hors ligne existe aussi pour Windows, Mac et Linux.
+
+Pour mBlock, l’éditeur en ligne est sur [ide.mblock.cc](https://ide.mblock.cc). Pour la version installée, téléchargez mBlock 5 sur [mblock.cc](https://mblock.cc/), suivez l’assistant, connectez le robot en USB ou en Bluetooth, ajoutez son extension (par exemple « mBot ») et testez la connexion. Le détail sous Windows est dans [Installer mBlock 5 sous Windows](/installer-mblock-5-sous-windows-10/).
+
+## Projets d'exemple
+
+### Projet Scratch : jeu de Pong
+
+```
+Quand drapeau vert cliqué
+Répéter indéfiniment
+  Si touche « espace » pressée
+    Déplacer raquette de 10 pixels
+  Si balle touche bord
+    Rebondir
+```
+
+Un jeu complet tient en 20 à 30 blocs et se joue dans le navigateur.
+
+### Projet mBlock : robot suiveur de ligne
+
+```
+Quand programme démarre
+Répéter indéfiniment
+  Si capteur ligne gauche = noir ET capteur ligne droit = blanc
+    Tourner à gauche
+  Sinon si capteur ligne droit = noir ET capteur ligne gauche = blanc
+    Tourner à droite
+  Sinon
+    Avancer tout droit
+```
+
+Le robot autonome suit une ligne noire sur fond blanc.
+
+## Compatibilité matérielle
+
+Scratch n’a pas de robot compatible en natif. Des extensions non officielles existent, ScratchX et Snap!, mais elles sont peu fiables.
+
+mBlock reconnaît le mBot (robot roulant Makeblock), le mBot2 (version avancée avec CyberPi), Codey Rocky, les cartes Arduino UNO, Nano et Mega, le micro:bit de la BBC, le Raspberry Pi Pico, le CyberPi utilisé seul, et les capteurs Grove de Seeed Studio.
+
+<ProductBox
+  productId="mbot"
+  name="Makeblock mBot"
+  asin="B07XR98YYQ"
+  ages="8-12 ans"
+  languages={['Scratch', 'Arduino']}
+  pros={[
+    'Facile à assembler en 15 minutes',
+    'Programmation par blocs intuitive',
+    'Compatible Scratch et Arduino',
+    'Nombreux capteurs inclus'
+  ]}
+  badge="Meilleur choix mBlock"
+  position={1}
+/>
+
+Au relevé du 6 novembre 2026, ce mBot est à 89,99 € sur Amazon.fr. L’assemblage annoncé tient en une quinzaine de minutes, les blocs restent proches de Scratch, et le kit inclut déjà plusieurs capteurs. Il se poursuit ensuite en Arduino.
+
+## FAQ
+
+### mBlock est-il plus difficile que Scratch ?
+
+Pas vraiment. L’interface est presque la même. La difficulté en plus vient de la connexion du robot (USB, Bluetooth, pilotes) et de la lecture du matériel : capteurs et moteurs. Une fois le lien établi, programmer est du même ordre.
+
+### Peut-on passer de Scratch à mBlock facilement ?
+
+Oui. Quelqu’un qui maîtrise Scratch s’y retrouve en une trentaine de minutes. Les blocs sont les mêmes. Seule la partie matériel change.
+
+### Faut-il obligatoirement un robot pour utiliser mBlock ?
+
+Non. Le mode « Scratch » fonctionne sans robot, comme Scratch. L’intérêt principal de mBlock reste toutefois de programmer du matériel.
+
+### mBlock fonctionne-t-il avec des robots LEGO ?
+
+Non. Mindstorms et SPIKE ont leur propre logiciel. Pour LEGO, il faut LEGO Education, ou une alternative comme EV3 Classroom.
+
+### Scratch est-il vraiment gratuit ? Et mBlock ?
+
+Oui, les deux sont entièrement gratuits. Scratch est un projet du MIT, éducatif et sans publicité. mBlock est gratuit pour un usage personnel et éducatif : Makeblock se rémunère en vendant des robots, pas le logiciel.
+
+### Peut-on utiliser mBlock hors ligne ?
+
+Oui. Une fois l’application installée, elle fonctionne sans connexion. On peut programmer et téléverser vers le robot même sans Wi-Fi.
+
+### mBlock remplace-t-il Arduino IDE ?
+
+Non, il le complète. mBlock produit du code Arduino C que l’on peut exporter puis modifier dans l’IDE Arduino. C’est une passerelle, pas un remplacement.
+
+## Tableau récapitulatif final
+
+<div class="tableau empile">
+<table>
+<thead><tr>
+<th scope="col">Critère</th>
+<th scope="col">Scratch</th>
+<th scope="col">mBlock</th>
+</tr></thead><tbody>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>Facilité</strong></span></td>
+<td data-label="Scratch"><span class="td-val">Imbattable</span></td>
+<td data-label="mBlock"><span class="td-val">Facile avec un peu d’aide</span></td>
+</tr>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>Créativité</strong></span></td>
+<td data-label="Scratch"><span class="td-val">Jeux et animations</span></td>
+<td data-label="mBlock"><span class="td-val">Projets robotiques</span></td>
+</tr>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>Communauté</strong></span></td>
+<td data-label="Scratch"><span class="td-val">Très large, projets publics sur scratch.mit.edu</span></td>
+<td data-label="mBlock"><span class="td-val">Moyenne</span></td>
+</tr>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>Matériel</strong></span></td>
+<td data-label="Scratch"><span class="td-val">Rien à acheter</span></td>
+<td data-label="mBlock"><span class="td-val">mBot 89,99 € (Amazon.fr, 6 novembre 2026). Arduino et micro:bit : consulter le prix</span></td>
+</tr>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>Évolutivité</strong></span></td>
+<td data-label="Scratch"><span class="td-val">Blocs uniquement</span></td>
+<td data-label="mBlock"><span class="td-val">Export Arduino C et Python</span></td>
+</tr>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>Âge</strong></span></td>
+<td data-label="Scratch"><span class="td-val">6-14 ans</span></td>
+<td data-label="mBlock"><span class="td-val">8-16 ans</span></td>
+</tr>
+<tr>
+<td data-label="Critère"><span class="td-val"><strong>Contexte</strong></span></td>
+<td data-label="Scratch"><span class="td-val">École, maison, créativité</span></td>
+<td data-label="mBlock"><span class="td-val">Robotique, techno collège, IoT</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+De 6 à 10 ans, pour un premier contact, partez sur Scratch. De 8 à 14 ans, avec un robot ou un projet robotique, prenez mBlock, y compris entre 10 et 14 ans si la suite visée est Arduino. Une classe sans matériel reste sur Scratch. Un club de robotique passe à mBlock.
+
+Scratch et mBlock sont complémentaires. Scratch apprend à penser un programme. mBlock applique cette pensée à des objets réels. Selon que le but est créatif ou technique, l’un ira plus loin que l’autre. On peut commencer par Scratch, puis passer à mBlock quand la robotique devient le sujet. Pour choisir le matériel une fois mBlock installé, le [guide d'achat robot 12-14 ans](/quel-robot-acheter-enfant-12-ans-guide-achat/) compare mBot2, ELEGOO et Raspberry Pi 5 selon le profil.

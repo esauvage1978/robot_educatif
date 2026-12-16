@@ -1,0 +1,74 @@
+---
+import BaseHead from '../../components/BaseHead.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import SelectionFetes2026 from '../../components/SelectionFetes2026.astro';
+import HomeIntentPaths from '../../components/HomeIntentPaths.astro';
+import HomeSmartHome from '../../components/HomeSmartHome.astro';
+import { getIllustration } from '../../lib/illustration';
+import { withBase } from '../../lib/siteUrl';
+import { withImageVersion } from '../../lib/imageVersion';
+import { amazonDpUrl } from '../../lib/amazonMarket.mjs';
+import { catalogForMarket } from '../../lib/marketProducts.mjs';
+import { DE_PAGES, slugOf } from '../../lib/i18n.mjs';
+
+const TITLE = 'Robot Éducatif: Ratgeber zu Programmierrobotern, Arduino und Raspberry Pi für Kinder';
+const DESCRIPTION = 'Unabhängige Ratgeber für Eltern und Lehrkräfte in Deutschland, Österreich und de. mBot, Arduino-Roboterbausätze, Raspberry Pi: unabhängige Ratgeber für Eltern';
+const card = (href) => {
+	const p = DE_PAGES.find((x) => x.href === href);
+	const ill = getIllustration(slugOf(p.fr));
+	return { ...p, img: ill ? withImageVersion(withBase(ill.src)) : null, alt: ill ? `Illustration: ${p.title}` : '' };
+};
+const { catalog } = await catalogForMarket('de', 'de');
+const heroMbot2 = catalog.mbot2;
+const heroMbot2Price = heroMbot2 && !heroMbot2.amazonIndispo ? heroMbot2.priceRange : '';
+const heroMbot2Href = heroMbot2?.asin && !heroMbot2.amazonIndispo ? amazonDpUrl(heroMbot2.asin, 'de') : '';
+const heroImage = withImageVersion(withBase('/mbot2-hero-v2.webp'));
+const comparisons = ['/de/lernroboter-weihnachtsgeschenke-2026/', '/de/mbot-vs-mbot2/', '/de/raspberry-pi-3-vs-4-vs-5/', '/de/raspberry-pi-5-welcher-ram/'].map(card);
+const tutorials = ['/de/mblock-5-installieren-windows/', '/de/erstes-mbot-programm/', '/de/arduino-roboter-bausatz-fuer-kinder/'].map(card);
+const ages = [
+	{ badge: '6–8 Jahre', title: 'Erster Programmierroboter', text: 'Blockprogrammierung, fertig montierter Roboter, einfache Sensoraufgaben', href: '/de/bester-programmierbarer-roboter-fuer-kinder/' },
+	{ badge: '9–12 Jahre', title: 'Von Blöcken zu Python', text: 'Erst Blöcke im Scratch-Stil, dann getipptes Python auf dem mBot2', href: '/de/bester-programmierbarer-roboter-fuer-kinder/' },
+	{ badge: 'Ab 13 Jahren', title: 'Arduino-Roboterbausätze', text: 'Verkabelung, C/C++ in der Arduino IDE, längere Projekte', href: '/de/arduino-roboter-bausatz-fuer-kinder/' },
+	{ badge: 'Ab 12 Jahren', title: 'Raspberry Pi', text: 'Ein echter Linux-Computer für Python, Kameras und Projekte zu Hause', href: '/de/raspberry-pi-3-vs-4-vs-5/' },
+];
+
+import { getProductImage } from '../../lib/amazonImage';
+import { buildHomePopularProducts } from '../../lib/homePopularProducts.mjs';
+
+const popularProducts = await buildHomePopularProducts('de', 'de');
+import HomeRefonte from '../../components/home/HomeRefonte.astro';
+import { buildHomeProductCards } from '../../lib/homePopularProducts.mjs';
+import { amazonDpUrl as reDpUrl } from '../../lib/amazonMarket.mjs';
+const reMarket = 'de';
+const reProducts = await buildHomeProductCards(reMarket, 'de');
+const reHero = heroMbot2 && heroMbot2.asin
+	? { name: heroMbot2.shortName || heroMbot2.name, ages: reProducts.find((x) => x.key === 'mbot2')?.ages || '', image: '/images/products/cutouts/mbot2.webp', href: heroMbot2.amazonIndispo ? undefined : reDpUrl(heroMbot2.asin, reMarket), buyLabel: 'Bei Amazon ansehen' }
+	: null;
+const reLatest = [...comparisons.slice(1), ...tutorials].filter(Boolean).map((x) => ({ href: x.href, title: x.title, img: x.img, alt: x.alt }));
+const rePreload = ['480', '800', '1200'].map((w) => `${withBase(`/images/editorial/re-hero-projet-${w}.webp`)} ${w}w`).join(', ');
+---
+
+<!doctype html>
+<html lang="de">
+	<head>
+		<BaseHead title={TITLE} description={DESCRIPTION} image={heroImage} />
+		<link rel="preload" as="image" href={withBase("/images/editorial/re-hero-projet-800.webp")} imagesrcset={rePreload} imagesizes="(min-width: 960px) 520px, 92vw" fetchpriority="high" />
+		<style>body { background: var(--re-bg); }</style>
+	</head>
+	<body>
+		<Header />
+		<main class="home">
+			<HomeRefonte
+				lang="de"
+				h1="Der richtige Lernroboter,"
+				h1Em="nach Alter ausgewählt"
+				h1After="für Ihr Kind"
+				hero={reHero}
+				products={reProducts}
+				latest={reLatest}
+			/>
+		</main>
+		<Footer />
+	</body>
+</html>

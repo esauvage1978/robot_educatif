@@ -1,48 +1,317 @@
+# redirects-seo-v1.conf : a inserer EN TETE du .htaccess du site (avant toute autre regle), en ajout seulement.
+# Cibles en URL absolue https://robot-educatif.info : une seule redirection, meme depuis www.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# 1) Domotique debutant : " guide complet " fusionne dans " par ou commencer " (7 langues)
+RewriteRule ^domotique/debuter-en-domotique-guide-complet(?:/(?:index\.html)?)?$ https://robot-educatif.info/domotique/debuter-domotique-par-ou-commencer/ [R=301,L]
+RewriteRule ^en/smart-home/begin-smart-home-complete-guide(?:/(?:index\.html)?)?$ https://robot-educatif.info/en/smart-home/getting-started/ [R=301,L]
+RewriteRule ^uk/smart-home/begin-smart-home-complete-guide(?:/(?:index\.html)?)?$ https://robot-educatif.info/uk/smart-home/getting-started/ [R=301,L]
+RewriteRule ^ca/smart-home/begin-smart-home-complete-guide(?:/(?:index\.html)?)?$ https://robot-educatif.info/ca/smart-home/getting-started/ [R=301,L]
+RewriteRule ^de/smart-home/smart-home-einstieg-kompletter-leitfaden(?:/(?:index\.html)?)?$ https://robot-educatif.info/de/smart-home/einstieg/ [R=301,L]
+RewriteRule ^it/domotica/iniziare-domotica-guida-completa(?:/(?:index\.html)?)?$ https://robot-educatif.info/it/domotica/come-iniziare/ [R=301,L]
+RewriteRule ^es/domotica/empezar-domotica-guia-completa(?:/(?:index\.html)?)?$ https://robot-educatif.info/es/domotica/como-empezar/ [R=301,L]
+
+# 2) Anciennes URL /us/ : equivalent exact sous /en/, sans passer par une page intermediaire
+RewriteRule ^us/?$ https://robot-educatif.info/en/ [R=301,L]
+RewriteRule ^us/(.+)$ https://robot-educatif.info/en/$1 [R=301,L]
+</IfModule>
+
 # Apache — site statique Astro (build dans dist/, ce fichier est copié depuis public/)
 # Compatible Apache 2.4+ / WAMP
 
 <IfModule mod_rewrite.c>
 	RewriteEngine On
+	# publish: slashs-multiples
+	RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s/{2,}([^?\s]*)
+	RewriteRule ^ https://robot-educatif.info/%1 [R=301,L,QSA]
+	RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s/+((?:[^?\s]|/+)+?)/{2,}([^?\s]*)
+	RewriteRule ^ https://robot-educatif.info/%1/%2 [R=301,L,QSA]
 
 	# Production : https://robot-educatif.info (racine du vhost)
 	# Si le site est dans un sous-dossier, décommentez et adaptez :
 	# RewriteBase /site_vitrine/robot_educatif/
 
-	# Ancien segment anglais « category » (liens externes / Google) → « categorie »
-	RewriteRule ^category/?$ /categorie/ [R=301,L,NC]
-	RewriteRule ^category/(.*)$ /categorie/$1 [R=301,L,NC]
-
-	# Ancien slug sans « r » (mesure → mesurer)
-	RewriteRule ^activite-mbot-mesure-des-distances/?$ /activite-mbot-mesurer-des-distances/ [R=301,L,NC]
-
-	# Ancien slug installation mBlock (sans « -10 »)
-	RewriteRule ^installer-mblock-5-sous-windows/?$ /installer-mblock-5-sous-windows-10/ [R=301,L,NC]
-
-	# Archives WordPress / anciennes URL
-	RewriteRule ^author/redacteur/?$ /about/ [R=301,L,NC]
-	RewriteRule ^categorie/makeblock/mbot/?$ /categorie/mbot/ [R=301,L,NC]
-	RewriteRule ^categorie/makeblock/cyberpi/?$ /categorie/cyberpi/ [R=301,L,NC]
-	RewriteRule ^page/[12]/?$ /blog/ [R=301,L,NC]
-	RewriteRule ^politique-de-cookies-ue/?$ /gestion-des-cookies/ [R=301,L,NC]
-	RewriteRule ^2020/04/07/premier-pas-avec-mblock-5/?$ /premier-pas-avec-mblock-5/ [R=301,L,NC]
-	RewriteRule ^2020/04/12/activite-scratch-decor-qui-se-deplace/?$ /scratch-creer-un-jeu-video-premiere-partie/ [R=301,L,NC]
-	RewriteRule ^2020/04/06/mbot-mon-premier-robot-educatif/?$ /mbot-mon-premier-robot-educatif/ [R=301,L,NC]
-	RewriteRule ^privacy-policy/?$ /politique-de-confidentialite/ [R=301,L,NC]
-	RewriteRule ^programmes/jeu_video_partie_1_[24]\.mblock/?$ /scratch-creer-un-jeu-video-premiere-partie/ [R=301,L,NC]
-	RewriteRule ^recherche2/?$ /recherche/ [R=301,L,NC]
-	RewriteRule ^contact-us/?$ /contact/ [R=301,L,NC]
-
-	# Slash final : chaque page est dans <chemin>/index.html. Sans slash, certains serveurs
-	# Apache renvoient 404 au lieu de servir le dossier (selon DirectorySlash / hébergeur).
-	RewriteCond %{REQUEST_FILENAME} !-f
-	RewriteCond %{REQUEST_URI} !/$
-	RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI}/index.html -f
-	RewriteRule ^(.*)$ /$1/ [R=301,L]
+	# WWW vers non-WWW (https, évite chaînes de redirections)
+	RewriteCond %{HTTP_HOST} ^www\.robot-educatif\.info$ [NC]
+	RewriteRule ^ https://robot-educatif.info%{REQUEST_URI} [R=301,L]
 
 	# HTTPS uniquement pour le domaine public (localhost / autres hôtes non concernés)
 	RewriteCond %{HTTPS} !=on
 	RewriteCond %{HTTP_HOST} ^robot-educatif\.info$ [NC]
 	RewriteRule ^ https://robot-educatif.info%{REQUEST_URI} [R=301,L]
+	# --- go-links v1 : liens affilies comptes cote serveur ---
+	RewriteRule ^go/([a-z0-9-]{4,40})/?$ go.php?id=$1 [L,QSA,NC]
+	RewriteRule ^go-table\.php$ - [F,L]
+	RewriteRule ^go-data/ - [F,L]
+	# --- fin go-links ---
+
+
+	# ---------------------------------------------------------------------------
+	# Anciennes URL WordPress datées : /AAAA/MM/JJ/<slug>/ → /<slug>/
+	# (liens des anciens posts Facebook / backlinks 2020). Les slugs renommés
+	# depuis sont traités juste avant la règle générique (une seule redirection).
+	# ---------------------------------------------------------------------------
+	RewriteRule ^[0-9]{4}/[0-9]{2}/[0-9]{2}/activite-mbot-mesure-des-distances(/.*)?$ /activite-mbot-mesurer-des-distances/ [R=301,L,NC]
+	RewriteRule ^[0-9]{4}/[0-9]{2}/[0-9]{2}/activite-mbot-faire-colignoter-les-leds(/.*)?$ /activite-mbot-faire-clignoter-les-leds/ [R=301,L,NC]
+	# Générique : on garde le slug, on ignore un éventuel suffixe (/amp/, /feed/, /comment-page-1/…)
+	RewriteRule ^[0-9]{4}/[0-9]{2}/[0-9]{2}/([^/]+)(/.*)?$ /$1/ [R=301,L]
+	# Archives WordPress par date (/2020/, /2020/04/, /2020/04/18/) et pagination → blog
+	RewriteRule ^[0-9]{4}(/[0-9]{2}){0,2}/?$ /blog/ [R=301,L]
+	RewriteRule ^page/[0-9]+/?$ /blog/ [R=301,L]
+	# Pages WordPress auteur / contact
+	RewriteRule ^author/[^/]+/?$ /about/ [R=301,L,NC]
+	RewriteRule ^contact-us/?$ /contact/ [R=301,L,NC]
+
+	# ---------------------------------------------------------------------------
+	# Anciennes catégories WordPress /category/… : correspondances explicites
+	# AVANT la règle générique (sinon /category/x → /categorie/x qui n'existe pas)
+	# ---------------------------------------------------------------------------
+	# Lot 2 (23/10/2026) : tags en doublon fusionnes
+	RewriteRule ^categorie/cadeau/?$ /categorie/cadeaux/ [R=301,L,NC]
+	RewriteRule ^categorie/marque/?$ /categorie/marques/ [R=301,L,NC]
+	RewriteRule ^category/cadeau/?$ /categorie/cadeaux/ [R=301,L,NC]
+	RewriteRule ^category/marque/?$ /categorie/marques/ [R=301,L,NC]
+	RewriteRule ^category/matatalab/tale-bot/?$ /categorie/tale-bot/ [R=301,L,NC]
+	RewriteRule ^category/makeblock/mbot/?$ /categorie/mbot/ [R=301,L,NC]
+	RewriteRule ^category/makeblock/cyberpi/?$ /categorie/makeblock/ [R=301,L,NC]
+	RewriteRule ^category/test/?$ /categorie/comparatif/ [R=301,L,NC]
+	RewriteRule ^category/activity/?$ /categorie/activite/ [R=301,L,NC]
+	RewriteRule ^category/developpement/?$ /programmation/ [R=301,L,NC]
+	RewriteRule ^category/application/?$ /categorie/programmation/ [R=301,L,NC]
+	RewriteRule ^category/rasp?berry-pi/?$ /categorie/raspberry-pi/ [R=301,L,NC]
+	# Ancien segment anglais « category » (liens externes / Google) → « categorie »
+	RewriteRule ^category/?$ /categorie/ [R=301,L,NC]
+	RewriteRule ^category/(.*)$ /categorie/$1 [R=301,L,NC]
+
+	RewriteRule ^privacy-policy/?$ /politique-de-confidentialite/ [R=301,L,NC]
+
+	# Sitemap legacy
+	RewriteRule ^sitemap\.xml$ /sitemap-index.xml [R=301,L]
+
+	# PDF renommé (projets mBot : corrigés)
+	RewriteRule ^downloads/mbot/10-projets-mbot-corriges-diagrammes\.pdf$ /downloads/mbot/corriges-diagrammes.pdf [R=301,L,NC]
+
+	# Ancien slug sans « r » (mesure → mesurer)
+	RewriteRule ^activite-mbot-mesure-des-distances/?$ /activite-mbot-mesurer-des-distances/ [R=301,L,NC]
+
+	# Typo dans l'URL (enfants au pluriel au lieu de enfant)
+	RewriteRule ^meilleur-robot-programmable-enfants-2026/?$ /meilleur-robot-programmable-enfant-2026/ [R=301,L,NC]
+
+	# Guides mBlock : consolider vers page principale installation
+	RewriteRule ^installer-mblock-windows-11-guide-facile/?$ /installer-mblock-5-sous-windows-10/ [R=301,L,NC]
+	RewriteRule ^it/mblock-quale-software/$ /it/software-mblock-quale-scegliere/ [R=301,L,NC]
+	RewriteRule ^es/mblock-que-software/$ /es/software-mblock-cual-elegir/ [R=301,L,NC]
+
+	# Pages citées dans les articles mais jamais publiées, ou anciens slugs
+	RewriteRule ^domotique/100-projets-domotique-utiles-2026/?$ /domotique/configurateur-projet-domotique/ [R=301,L,NC]
+	RewriteRule ^domotique/maison-connectee-sans-cloud-100-pourcent-locale/?$ /domotique/debuter-domotique-par-ou-commencer/ [R=301,L,NC]
+	RewriteRule ^domotique/automatiser-porte-garage-homey/?$ /domotique/ouvrir-porte-garage-smartphone-esp32-esphome/ [R=301,L,NC]
+	RewriteRule ^domotique/suivre-consommation-electrique-prise-connectee/?$ /domotique/projets/suivi-consommation-electrique/ [R=301,L,NC]
+	RewriteRule ^domotique/volet-roulant-sans-neutral/?$ /domotique/projets/volet-roulant-connecte/ [R=301,L,NC]
+	RewriteRule ^python-listes-et-boucles-for/?$ /python-boucles-for-while/ [R=301,L,NC]
+	RewriteRule ^meilleur-robot-educatif-6-ans/?$ /quel-robot-acheter-enfant-6-ans-guide-achat/ [R=301,L,NC]
+	RewriteRule ^robot-enfant-6-ans/?$ /quel-robot-acheter-enfant-6-ans-guide-achat/ [R=301,L,NC]
+	RewriteRule ^en/robot-for-8-year-old/?$ /en/best-robot-for-an-8-year-old/ [R=301,L,NC]
+	RewriteRule ^en/robot-for-10-year-old/?$ /en/best-robot-for-a-10-year-old/ [R=301,L,NC]
+	RewriteRule ^en/robot-for-12-year-old/?$ /en/best-robot-for-a-12-year-old/ [R=301,L,NC]
+	RewriteRule ^en/best-screen-free-coding-toys/?$ /en/best-robot-for-a-6-year-old/ [R=301,L,NC]
+
+	# Gotodirect (Awin 115128) fermé le 18/11/2026 : fiches partenaires vers l’annuaire
+	RewriteRule ^partenaires/gotodirect/?$ /partenaires/ [R=301,L,NC]
+	RewriteRule ^en/partners/gotodirect/?$ /en/partners/ [R=301,L,NC]
+	RewriteRule ^uk/partners/gotodirect/?$ /uk/partners/ [R=301,L,NC]
+	RewriteRule ^ca/partners/gotodirect/?$ /ca/partners/ [R=301,L,NC]
+	RewriteRule ^de/partner/gotodirect/?$ /de/partner/ [R=301,L,NC]
+	RewriteRule ^it/partner/gotodirect/?$ /it/partner/ [R=301,L,NC]
+	RewriteRule ^es/socios/gotodirect/?$ /es/socios/ [R=301,L,NC]
+	RewriteRule ^nl/partners/gotodirect/?$ /nl/partners/ [R=301,L,NC]
+
+
+	# Projets mBot classe : rediriger vers la nouvelle page avec PDF (+ variantes tronquées vues dans GSC)
+	RewriteRule ^projets-mbot-classe/?$ /10-projets-mbot-gratuits-classe-faciles/ [R=301,L,NC]
+	RewriteRule ^10-projets-mbot-classe-faciles/?$ /10-projets-mbot-gratuits-classe-faciles/ [R=301,L,NC]
+	RewriteRule ^10-projets-(gratuits-)?classe-faciles/?$ /10-projets-mbot-gratuits-classe-faciles/ [R=301,L,NC]
+	RewriteRule ^10-mbot-(projects|classes-faciles)/?$ /10-projets-mbot-gratuits-classe-faciles/ [R=301,L,NC]
+
+	# Guides par âge consolidés
+	RewriteRule ^robot-par-age/?$ /meilleur-robot-programmable-enfant-2026/ [R=301,L,NC]
+
+	# Guide budget vers page existante
+	RewriteRule ^robots-budget/?$ /robot-moins-de-100-euros/ [R=301,L,NC]
+
+	# Typos : meilleur-robot-programmable sans "enfant", ou sans "robot"
+	RewriteRule ^meilleur-robot-programmable-2026/?$ /meilleur-robot-programmable-enfant-2026/ [R=301,L,NC]
+	RewriteRule ^meilleur-programmable-enfant-2026/?$ /meilleur-robot-programmable-enfant-2026/ [R=301,L,NC]
+
+	# Typos guides par âge : quel-acheter au lieu de quel-robot-acheter
+	RewriteRule ^quel-acheter-enfant-5-ans-guide-achat/?$ /quel-robot-acheter-enfant-5-ans-guide-achat/ [R=301,L,NC]
+	RewriteRule ^quel-acheter-enfant-10-ans-guide-achat/?$ /quel-robot-acheter-enfant-10-ans-guide-achat/ [R=301,L,NC]
+
+	# Typo : mbot2 avec "for-enfants" au lieu de "pour-enfants"
+	RewriteRule ^mbot-vs-mbot2-comparaison-des-robots-educatifs-for-enfants/?$ /mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/ [R=301,L,NC]
+
+	# Typo : activité clignoter
+	RewriteRule ^activite-mbot-faire-colignoter-les-leds/?$ /activite-mbot-faire-clignoter-les-leds/ [R=301,L,NC]
+
+	# Raspberry Pi : anciens slugs / variantes
+	RewriteRule ^raspberry-pi-3-v-pi-4-b-vs-pi-5-comparatif-2026/?$ /raspberry-pi-3-vs-4-vs-5-comparatif-2026/ [R=301,L,NC]
+	RewriteRule ^raspberry-pi-3-vrai-pc-[^/]*/?$ /mise-en-route-raspberry-pi-3-modele-b/ [R=301,L,NC]
+
+	# Arduino : rediriger ancienne page vers nouveau guide complet
+	RewriteRule ^kit-robot-arduino-enfant/?$ /meilleur-robot-educatif-arduino-kit-choisir/ [R=301,L,NC]
+
+	# URLs courtes outils / dépannage domotique
+	RewriteRule ^domotique/codes-erreurs-domotique/?$ /domotique/codes-erreurs-depannage-zigbee-home-assistant-shelly/ [R=301,L,NC]
+	RewriteRule ^domotique/pieces-detachees-sav-domotique/?$ /domotique/pieces-detachees-capteurs-compatibles-moins-cher/ [R=301,L,NC]
+	RewriteRule ^outils/quel-robot-educatif-choisir/?$ /outil-quel-robot-enfant/ [R=301,L,NC]
+
+	# BEGIN RE-301-20261111 (pages esp32 doublons + 141 pages orphelines du serveur, dont /us/)
+  RewriteRule ^en/smart-home/esp32-smart-home-projects/?$ https://robot-educatif.info/en/smart-home/esp32-smart-home-project-ideas/ [R=301,L,QSA]
+  RewriteRule ^(uk|ca|us)/smart-home/esp32-smart-home-projects/?$ https://robot-educatif.info/en/smart-home/esp32-smart-home-project-ideas/ [R=301,L,QSA]
+  RewriteRule ^us/?$ https://robot-educatif.info/en/ [R=301,L,QSA]
+  # Connect Four EN : doublons fusionnés (décision de Manu, 12/11/2026), la version la plus complète est gardée.
+  RewriteRule ^(en|uk|ca)/connect-four-python-1-grid/?$ https://robot-educatif.info/$1/python-connect-four-1-grid-setup/ [R=301,L,QSA]
+  RewriteRule ^(en|uk|ca)/python-connect-four-6-complete-game/?$ https://robot-educatif.info/$1/connect-four-python-6-full-game/ [R=301,L,QSA]
+  # /uk/ et /ca/ : miroirs de /en/ servis tels quels ; seules les anciennes URL renvoient vers la page du même marché.
+  RewriteRule ^ca/deals/?$ https://robot-educatif.info/ca/price-drops/ [R=301,L,QSA]
+  RewriteRule ^ca/domotique/?$ https://robot-educatif.info/ca/smart-home/ [R=301,L,QSA]
+  RewriteRule ^de/domotique/?$ https://robot-educatif.info/de/smart-home/ [R=301,L,QSA]
+  RewriteRule ^de/gutscheine/?$ https://robot-educatif.info/de/preissenkungen/ [R=301,L,QSA]
+  RewriteRule ^domotique/codes-erreurs-pannes-zigbee-home-assistant-shelly/?$ https://robot-educatif.info/domotique/codes-erreurs-depannage-zigbee-home-assistant-shelly/ [R=301,L,QSA]
+  RewriteRule ^en/deals/?$ https://robot-educatif.info/en/price-drops/ [R=301,L,QSA]
+  RewriteRule ^en/domotique/?$ https://robot-educatif.info/en/smart-home/ [R=301,L,QSA]
+  RewriteRule ^es/codigos-descuento/?$ https://robot-educatif.info/es/bajadas-de-precio/ [R=301,L,QSA]
+  RewriteRule ^es/domotique/?$ https://robot-educatif.info/es/domotica/ [R=301,L,QSA]
+  RewriteRule ^it/codici-sconto/?$ https://robot-educatif.info/it/ribassi-prezzo/ [R=301,L,QSA]
+  RewriteRule ^it/domotique/?$ https://robot-educatif.info/it/domotica/ [R=301,L,QSA]
+  RewriteRule ^uk/deals/?$ https://robot-educatif.info/uk/price-drops/ [R=301,L,QSA]
+  RewriteRule ^uk/domotique/?$ https://robot-educatif.info/uk/smart-home/ [R=301,L,QSA]
+  RewriteRule ^us/arduino/?$ https://robot-educatif.info/en/arduino/ [R=301,L,QSA]
+  RewriteRule ^us/arduino-c-conditions-sensors/?$ https://robot-educatif.info/en/arduino-c-conditions-sensors/ [R=301,L,QSA]
+  RewriteRule ^us/arduino-c-sketch-structure-serial/?$ https://robot-educatif.info/en/arduino-c-sketch-structure-serial/ [R=301,L,QSA]
+  RewriteRule ^us/arduino-c-types-variables/?$ https://robot-educatif.info/en/arduino-c-types-variables/ [R=301,L,QSA]
+  RewriteRule ^us/arduino-robot-kit-for-kids/?$ https://robot-educatif.info/en/arduino-robot-kit-for-kids/ [R=301,L,QSA]
+  RewriteRule ^us/best-programmable-robot-for-kids/?$ https://robot-educatif.info/en/best-programmable-robot-for-kids/ [R=301,L,QSA]
+  RewriteRule ^us/brands/?$ https://robot-educatif.info/en/brands/ [R=301,L,QSA]
+  RewriteRule ^us/buying-guides/?$ https://robot-educatif.info/en/buying-guides/ [R=301,L,QSA]
+  RewriteRule ^us/comparisons/?$ https://robot-educatif.info/en/comparisons/ [R=301,L,QSA]
+  RewriteRule ^us/educational-robot-christmas-gifts-2026/?$ https://robot-educatif.info/en/educational-robot-christmas-gifts-2026/ [R=301,L,QSA]
+  RewriteRule ^us/educational-robots-2026-2027-calendar-buying-guide/?$ https://robot-educatif.info/en/educational-robots-2026-2027-calendar-buying-guide/ [R=301,L,QSA]
+  RewriteRule ^us/elegoo-brand/?$ https://robot-educatif.info/en/elegoo-brand/ [R=301,L,QSA]
+  RewriteRule ^us/first-mbot-program/?$ https://robot-educatif.info/en/first-mbot-program/ [R=301,L,QSA]
+  RewriteRule ^us/install-mblock-5-windows/?$ https://robot-educatif.info/en/install-mblock-5-windows/ [R=301,L,QSA]
+  RewriteRule ^us/lego-education-brand/?$ https://robot-educatif.info/en/lego-education-brand/ [R=301,L,QSA]
+  RewriteRule ^us/lego-education-computer-science-ai-2026-spike-prime-alternatives/?$ https://robot-educatif.info/en/lego-education-computer-science-ai-2026-spike-prime-alternatives/ [R=301,L,QSA]
+  RewriteRule ^us/makeblock-brand/?$ https://robot-educatif.info/en/makeblock-brand/ [R=301,L,QSA]
+  RewriteRule ^us/matatalab-brand/?$ https://robot-educatif.info/en/matatalab-brand/ [R=301,L,QSA]
+  RewriteRule ^us/mblock-bluetooth-troubleshooting/?$ https://robot-educatif.info/en/mblock-bluetooth-troubleshooting/ [R=301,L,QSA]
+  RewriteRule ^us/mbot-vs-codey-rocky/?$ https://robot-educatif.info/en/mbot-vs-codey-rocky/ [R=301,L,QSA]
+  RewriteRule ^us/mbot-vs-mbot2/?$ https://robot-educatif.info/en/mbot-vs-mbot2/ [R=301,L,QSA]
+  RewriteRule ^us/mbot3-release-date-rumors-mbot2-rover-alternatives/?$ https://robot-educatif.info/en/mbot3-release-date-rumors-mbot2-rover-alternatives/ [R=301,L,QSA]
+  RewriteRule ^us/raspberry-pi-3-vs-4-vs-5/?$ https://robot-educatif.info/en/raspberry-pi-3-vs-4-vs-5/ [R=301,L,QSA]
+  RewriteRule ^us/raspberry-pi-5-which-ram/?$ https://robot-educatif.info/en/raspberry-pi-5-which-ram/ [R=301,L,QSA]
+  RewriteRule ^us/raspberry-pi-brand/?$ https://robot-educatif.info/en/raspberry-pi-brand/ [R=301,L,QSA]
+  RewriteRule ^us/scratch-school-home-getting-started/?$ https://robot-educatif.info/en/scratch-school-home-getting-started/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/?$ https://robot-educatif.info/en/smart-home/ [R=301,L,QSA]
+  RewriteRule ^us/sonoff-brand/?$ https://robot-educatif.info/en/sonoff-brand/ [R=301,L,QSA]
+  RewriteRule ^us/sphero-blueprint-robotics-review-modular-robot/?$ https://robot-educatif.info/en/sphero-blueprint-robotics-review-modular-robot/ [R=301,L,QSA]
+  RewriteRule ^us/thymio-3-review-price-vs-mbot2/?$ https://robot-educatif.info/en/thymio-3-review-price-vs-mbot2/ [R=301,L,QSA]
+  RewriteRule ^us/tutorials/?$ https://robot-educatif.info/en/tutorials/ [R=301,L,QSA]
+  RewriteRule ^ca/domotique/best-zigbee-dongle-home-assistant/?$ https://robot-educatif.info/ca/smart-home/best-zigbee-dongle-home-assistant/ [R=301,L,QSA]
+  RewriteRule ^ca/domotique/getting-started/?$ https://robot-educatif.info/ca/smart-home/getting-started/ [R=301,L,QSA]
+  RewriteRule ^ca/domotique/home-assistant-green-vs-raspberry-pi-5/?$ https://robot-educatif.info/ca/smart-home/home-assistant-green-vs-raspberry-pi-5/ [R=301,L,QSA]
+  RewriteRule ^ca/domotique/home-assistant-jeedom-homey-which-hub/?$ https://robot-educatif.info/ca/smart-home/home-assistant-jeedom-homey-which-hub/ [R=301,L,QSA]
+  RewriteRule ^ca/domotique/quelle-carte-esp32-choisir-index\.html/?$ https://robot-educatif.info/ca/smart-home/which-esp32-board-for-smart-home/ [R=301,L,QSA]
+  RewriteRule ^ca/domotique/smart-home-protocols-zigbee-wifi-thread-matter/?$ https://robot-educatif.info/ca/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/ [R=301,L,QSA]
+  RewriteRule ^ca/domotique/smart-home-renters-no-drilling/?$ https://robot-educatif.info/ca/smart-home/smart-home-renters-no-drilling/ [R=301,L,QSA]
+  RewriteRule ^ca/domotique/smart-plugs-uk-us/?$ https://robot-educatif.info/ca/smart-home/smart-plugs-uk-us/ [R=301,L,QSA]
+  RewriteRule ^ca/smart-home/automate-garage-door-homey/?$ https://robot-educatif.info/ca/smart-home/garage-door-smartphone-esp32-esphome/ [R=301,L,QSA]
+  RewriteRule ^de/domotique/bester-zigbee-stick-home-assistant/?$ https://robot-educatif.info/de/smart-home/bester-zigbee-stick-home-assistant/ [R=301,L,QSA]
+  RewriteRule ^de/domotique/einstieg/?$ https://robot-educatif.info/de/smart-home/einstieg/ [R=301,L,QSA]
+  RewriteRule ^de/domotique/home-assistant-green-vs-raspberry-pi-5/?$ https://robot-educatif.info/de/smart-home/home-assistant-green-vs-raspberry-pi-5/ [R=301,L,QSA]
+  RewriteRule ^de/domotique/home-assistant-jeedom-homey-welche-zentrale/?$ https://robot-educatif.info/de/smart-home/home-assistant-jeedom-homey-welche-zentrale/ [R=301,L,QSA]
+  RewriteRule ^de/domotique/smart-home-mietwohnung-ohne-bohren/?$ https://robot-educatif.info/de/smart-home/smart-home-mietwohnung-ohne-bohren/ [R=301,L,QSA]
+  RewriteRule ^de/domotique/smart-home-protokolle-zigbee-wifi-thread-matter/?$ https://robot-educatif.info/de/smart-home/smart-home-protokolle-zigbee-wifi-thread-matter/ [R=301,L,QSA]
+  RewriteRule ^de/domotique/smarte-steckdosen/?$ https://robot-educatif.info/de/smart-home/smarte-steckdosen/ [R=301,L,QSA]
+  RewriteRule ^en/domotique/best-zigbee-dongle-home-assistant/?$ https://robot-educatif.info/en/smart-home/best-zigbee-dongle-home-assistant/ [R=301,L,QSA]
+  RewriteRule ^en/domotique/getting-started/?$ https://robot-educatif.info/en/smart-home/getting-started/ [R=301,L,QSA]
+  RewriteRule ^en/domotique/home-assistant-green-vs-raspberry-pi-5/?$ https://robot-educatif.info/en/smart-home/home-assistant-green-vs-raspberry-pi-5/ [R=301,L,QSA]
+  RewriteRule ^en/domotique/home-assistant-jeedom-homey-which-hub/?$ https://robot-educatif.info/en/smart-home/home-assistant-jeedom-homey-which-hub/ [R=301,L,QSA]
+  RewriteRule ^en/domotique/quelle-carte-esp32-choisir-index\.html/?$ https://robot-educatif.info/en/smart-home/which-esp32-board-for-smart-home/ [R=301,L,QSA]
+  RewriteRule ^en/domotique/smart-home-protocols-zigbee-wifi-thread-matter/?$ https://robot-educatif.info/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/ [R=301,L,QSA]
+  RewriteRule ^en/domotique/smart-home-renters-no-drilling/?$ https://robot-educatif.info/en/smart-home/smart-home-renters-no-drilling/ [R=301,L,QSA]
+  RewriteRule ^en/domotique/smart-plugs-uk-us/?$ https://robot-educatif.info/en/smart-home/smart-plugs-uk-us/ [R=301,L,QSA]
+  RewriteRule ^en/smart-home/automate-garage-door-homey/?$ https://robot-educatif.info/en/smart-home/garage-door-smartphone-esp32-esphome/ [R=301,L,QSA]
+  RewriteRule ^es/domotique/como-empezar/?$ https://robot-educatif.info/es/domotica/como-empezar/ [R=301,L,QSA]
+  RewriteRule ^es/domotique/domotica-alquiler-sin-obras/?$ https://robot-educatif.info/es/domotica/domotica-alquiler-sin-obras/ [R=301,L,QSA]
+  RewriteRule ^es/domotique/enchufes-inteligentes/?$ https://robot-educatif.info/es/domotica/enchufes-inteligentes/ [R=301,L,QSA]
+  RewriteRule ^es/domotique/home-assistant-green-vs-raspberry-pi-5/?$ https://robot-educatif.info/es/domotica/home-assistant-green-vs-raspberry-pi-5/ [R=301,L,QSA]
+  RewriteRule ^es/domotique/home-assistant-jeedom-homey-que-sistema/?$ https://robot-educatif.info/es/domotica/home-assistant-jeedom-homey-que-sistema/ [R=301,L,QSA]
+  RewriteRule ^es/domotique/mejor-dongle-zigbee-home-assistant/?$ https://robot-educatif.info/es/domotica/mejor-dongle-zigbee-home-assistant/ [R=301,L,QSA]
+  RewriteRule ^es/domotique/protocolos-domotica-zigbee-wifi-thread-matter/?$ https://robot-educatif.info/es/domotica/protocolos-domotica-zigbee-wifi-thread-matter/ [R=301,L,QSA]
+  RewriteRule ^it/domotique/come-iniziare/?$ https://robot-educatif.info/it/domotica/come-iniziare/ [R=301,L,QSA]
+  RewriteRule ^it/domotique/domotica-in-affitto-senza-lavori/?$ https://robot-educatif.info/it/domotica/domotica-in-affitto-senza-lavori/ [R=301,L,QSA]
+  RewriteRule ^it/domotique/home-assistant-green-vs-raspberry-pi-5/?$ https://robot-educatif.info/it/domotica/home-assistant-green-vs-raspberry-pi-5/ [R=301,L,QSA]
+  RewriteRule ^it/domotique/home-assistant-jeedom-homey-quale-sistema/?$ https://robot-educatif.info/it/domotica/home-assistant-jeedom-homey-quale-sistema/ [R=301,L,QSA]
+  RewriteRule ^it/domotique/miglior-chiavetta-zigbee-home-assistant/?$ https://robot-educatif.info/it/domotica/miglior-chiavetta-zigbee-home-assistant/ [R=301,L,QSA]
+  RewriteRule ^it/domotique/prese-smart/?$ https://robot-educatif.info/it/domotica/prese-smart/ [R=301,L,QSA]
+  RewriteRule ^it/domotique/protocolli-domotica-zigbee-wifi-thread-matter/?$ https://robot-educatif.info/it/domotica/protocolli-domotica-zigbee-wifi-thread-matter/ [R=301,L,QSA]
+  RewriteRule ^uk/domotique/best-zigbee-dongle-home-assistant/?$ https://robot-educatif.info/uk/smart-home/best-zigbee-dongle-home-assistant/ [R=301,L,QSA]
+  RewriteRule ^uk/domotique/getting-started/?$ https://robot-educatif.info/uk/smart-home/getting-started/ [R=301,L,QSA]
+  RewriteRule ^uk/domotique/home-assistant-green-vs-raspberry-pi-5/?$ https://robot-educatif.info/uk/smart-home/home-assistant-green-vs-raspberry-pi-5/ [R=301,L,QSA]
+  RewriteRule ^uk/domotique/home-assistant-jeedom-homey-which-hub/?$ https://robot-educatif.info/uk/smart-home/home-assistant-jeedom-homey-which-hub/ [R=301,L,QSA]
+  RewriteRule ^uk/domotique/quelle-carte-esp32-choisir-index\.html/?$ https://robot-educatif.info/uk/smart-home/which-esp32-board-for-smart-home/ [R=301,L,QSA]
+  RewriteRule ^uk/domotique/smart-home-protocols-zigbee-wifi-thread-matter/?$ https://robot-educatif.info/uk/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/ [R=301,L,QSA]
+  RewriteRule ^uk/domotique/smart-home-renters-no-drilling/?$ https://robot-educatif.info/uk/smart-home/smart-home-renters-no-drilling/ [R=301,L,QSA]
+  RewriteRule ^uk/domotique/smart-plugs-uk-us/?$ https://robot-educatif.info/uk/smart-home/smart-plugs-uk-us/ [R=301,L,QSA]
+  RewriteRule ^uk/smart-home/automate-garage-door-homey/?$ https://robot-educatif.info/uk/smart-home/garage-door-smartphone-esp32-esphome/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/best-zigbee-dongle-home-assistant/?$ https://robot-educatif.info/en/smart-home/best-zigbee-dongle-home-assistant/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/?$ https://robot-educatif.info/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/?$ https://robot-educatif.info/en/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/esp32-esphome-temperature-sensor/?$ https://robot-educatif.info/en/smart-home/esp32-esphome-temperature-sensor/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/esp32-smart-home-project-ideas/?$ https://robot-educatif.info/en/smart-home/esp32-smart-home-project-ideas/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/esp32-smart-home-projects/?$ https://robot-educatif.info/en/smart-home/esp32-smart-home-project-ideas/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/garage-door-smartphone-esp32-esphome/?$ https://robot-educatif.info/en/smart-home/garage-door-smartphone-esp32-esphome/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/getting-started/?$ https://robot-educatif.info/en/smart-home/getting-started/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/?$ https://robot-educatif.info/en/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/home-assistant-backup-power-ups/?$ https://robot-educatif.info/en/smart-home/home-assistant-backup-power-ups/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/home-assistant-green-vs-raspberry-pi-5/?$ https://robot-educatif.info/en/smart-home/home-assistant-green-vs-raspberry-pi-5/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/home-assistant-jeedom-homey-which-hub/?$ https://robot-educatif.info/en/smart-home/home-assistant-jeedom-homey-which-hub/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/homey-pro-mini-unboxing-setup/?$ https://robot-educatif.info/en/smart-home/homey-pro-mini-unboxing-setup/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/install-home-assistant-raspberry-pi-5/?$ https://robot-educatif.info/en/smart-home/install-home-assistant-raspberry-pi-5/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/matter-1-6-new-features-nfc-setup/?$ https://robot-educatif.info/en/smart-home/matter-1-6-new-features-nfc-setup/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/?$ https://robot-educatif.info/en/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/raspberry-pi-co2-scd41-home-assistant/?$ https://robot-educatif.info/en/smart-home/raspberry-pi-co2-scd41-home-assistant/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/raspberry-pi-door-sensor-notification/?$ https://robot-educatif.info/en/smart-home/raspberry-pi-door-sensor-notification/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/raspberry-pi-pir-motion-lighting/?$ https://robot-educatif.info/en/smart-home/raspberry-pi-pir-motion-lighting/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/raspberry-pi-pir-motion-sensor-lighting/?$ https://robot-educatif.info/en/smart-home/raspberry-pi-pir-motion-sensor-lighting/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/raspberry-pi-weather-station-bme280/?$ https://robot-educatif.info/en/smart-home/raspberry-pi-weather-station-bme280/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/robot-vacuum-home-assistant/?$ https://robot-educatif.info/en/smart-home/robot-vacuum-home-assistant/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/robot-vacuum-mop-self-cleaning-dock/?$ https://robot-educatif.info/en/smart-home/robot-vacuum-mop-self-cleaning-dock/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/robot-vacuum-navigation-lidar-camera-gyro/?$ https://robot-educatif.info/en/smart-home/robot-vacuum-navigation-lidar-camera-gyro/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/robot-vacuum-under-200/?$ https://robot-educatif.info/en/smart-home/robot-vacuum-under-200/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/smart-home-2027-home-assistant-homey-jeedom-alexa/?$ https://robot-educatif.info/en/smart-home/smart-home-2027-home-assistant-homey-jeedom-alexa/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/?$ https://robot-educatif.info/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/smart-home-renters-no-drilling/?$ https://robot-educatif.info/en/smart-home/smart-home-renters-no-drilling/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/smart-home-trends-2027-ces-mmwave-local-ai-energy/?$ https://robot-educatif.info/en/smart-home/smart-home-trends-2027-ces-mmwave-local-ai-energy/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/smart-plugs-uk-us/?$ https://robot-educatif.info/en/smart-home/smart-plugs-uk-us/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/solar-outdoor-security-camera-iegeek/?$ https://robot-educatif.info/en/smart-home/solar-outdoor-security-camera-iegeek/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/spare-parts-sensors-compatible-budget/?$ https://robot-educatif.info/en/smart-home/spare-parts-sensors-compatible-budget/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/which-esp32-board-for-smart-home/?$ https://robot-educatif.info/en/smart-home/which-esp32-board-for-smart-home/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/zigbee-temperature-sensor/?$ https://robot-educatif.info/en/smart-home/zigbee-temperature-sensor/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/zigbee2mqtt-vs-zha-home-assistant/?$ https://robot-educatif.info/en/smart-home/zigbee2mqtt-vs-zha-home-assistant/ [R=301,L,QSA]
+  RewriteRule ^us/smart-home/esp32-projects/ws2812-led-lighting/?$ https://robot-educatif.info/en/smart-home/esp32-projects/ws2812-led-lighting/ [R=301,L,QSA]
+	# END RE-301-20261111
+	# Variantes UK/CA quasi identiques à /en/ : 301 vers /en/ (bloc recalculé par PUBLISH/lib/regional-cleanup.mjs)
+# BEGIN REGIONAL-MIRRORS
+# END REGIONAL-MIRRORS
+	# Marchés UK / CA / US sans fichier : 301 vers /en/ (plus de contenu EN servi en doublon)
+	RewriteCond %{REQUEST_FILENAME} !-f
+	RewriteCond %{REQUEST_FILENAME}/index.html !-f
+	RewriteRule ^(uk|ca|us)/(.+)$ https://robot-educatif.info/en/$2 [R=301,L,QSA]
+	RewriteCond %{REQUEST_FILENAME}/index.html !-f
+	RewriteRule ^(uk|ca|us)/?$ https://robot-educatif.info/en/ [R=301,L,QSA]
 </IfModule>
 
 # Page d’accueil des dossiers
@@ -71,19 +340,33 @@ AddDefaultCharset utf-8
 	AddOutputFilterByType DEFLATE text/html text/plain text/css application/javascript application/json image/svg+xml
 </IfModule>
 
-# Cache long pour les fichiers hashés Astro (/_astro/…)
+# BEGIN TRUITE cache-hsts (géré par TRUITE, à garder dans public/.htaccess)
 <IfModule mod_headers.c>
-	<FilesMatch "\.(css|js|mjs|woff2?|webp|avif|ico|png|jpg|jpeg|gif|svg)$">
-		Header set Cache-Control "public, max-age=31536000, immutable"
-	</FilesMatch>
+  # HSTS 1 an, sans includeSubDomains ni preload
+  Header always set Strict-Transport-Security "max-age=31536000"
+  Header unset ETag
 </IfModule>
-
-# HTML : revalidation modérée (contenu éditorial)
+FileETag None
+<IfModule mod_expires.c>
+  # On supprime les Expires pour éviter les contradictions avec Cache-Control
+  ExpiresActive Off
+</IfModule>
 <IfModule mod_headers.c>
-	<FilesMatch "\.html$">
-		Header set Cache-Control "public, max-age=0, must-revalidate"
-	</FilesMatch>
+  Header unset Expires
+  # HTML : toujours revalidé
+  <FilesMatch "\.(html?|xml|txt|json|webmanifest)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  # Images et polices non versionnées : 30 jours
+  <FilesMatch "\.(jpe?g|png|gif|webp|avif|svg|ico|woff2?|ttf|otf)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  # Fichiers versionnés (/_astro/ hashés) : 1 an immutable
+  <If "%{REQUEST_URI} =~ m#^/_astro/#">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </If>
 </IfModule>
+# END TRUITE cache-hsts
 
 # Types MIME utiles
 <IfModule mod_mime.c>

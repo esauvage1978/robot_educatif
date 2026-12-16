@@ -1,10 +1,9 @@
 ---
-title: "Mise en route Raspberry Pi 3 Modèle B : SD, Raspberry Pi OS, SSH, VNC"
-headline: "Mise en route Raspberry Pi 3 Modèle B : SD, Raspberry Pi OS, SSH, VNC"
-description: "Guide détaillé : matériel, Raspberry Pi Imager, options sans écran (Wi‑Fi, SSH), premier démarrage, mises à jour, accès distant et transfert de fichiers. Schémas et photo (Wikimedia)."
+title: "Mise en route Raspberry Pi 3 : installation complète"
+description: "Mise en route d’un Raspberry Pi 3 modèle B : carte, Imager, Wi-Fi, SSH, premier démarrage et accès à distance. Photos du montage, du carton au premier boot."
 pubDate: "2020-05-01"
-updatedDate: "2026-03-30"
-heroImage: "../../assets/blog-heroes/hero-raspberry.png"
+updatedDate: "2026-12-03"
+heroImage: "../../assets/blog-heroes/hero-raspberry.webp"
 amazonPreset: raspberry
 categories:
   - "Raspberry Pi"
@@ -28,21 +27,49 @@ Ce tutoriel vous guide **pas à pas** ; il met à jour l’ancienne dénominatio
 
 ## 1. Rappel : ce qu’est un Raspberry Pi 3 Modèle B
 
-| Élément | Détail utile |
-|--------|----------------|
-| **Processeur** | Broadcom BCM2837, quadricœur **~1,2 GHz** (ARMv8, mode 32 bits courant) |
-| **Mémoire** | **1 Go** de RAM LPDDR2 |
-| **Réseau** | Ethernet **100 Mbit/s**, Wi‑Fi **802.11n**, **Bluetooth 4.1** |
-| **USB** | 4 ports USB 2.0 |
-| **Vidéo** | HDMI **pleine taille** (pas de micro-HDMI comme sur Pi 4/5) |
-| **Stockage** | **Carte microSD** (système d’exploitation) |
-| **GPIO** | 40 broches (compatible nombre de châssis et « HAT ») |
+<div class="tableau empile">
+<table>
+<thead><tr>
+<th scope="col">Élément</th>
+<th scope="col">Détail utile</th>
+</tr></thead><tbody>
+<tr>
+<td data-label="Élément"><span class="td-val"><strong>Processeur</strong></span></td>
+<td data-label="Détail utile"><span class="td-val">Broadcom BCM2837, quadricœur <strong>~1,2 GHz</strong> (ARMv8, mode 32 bits courant)</span></td>
+</tr>
+<tr>
+<td data-label="Élément"><span class="td-val"><strong>Mémoire</strong></span></td>
+<td data-label="Détail utile"><span class="td-val"><strong>1 Go</strong> de RAM LPDDR2</span></td>
+</tr>
+<tr>
+<td data-label="Élément"><span class="td-val"><strong>Réseau</strong></span></td>
+<td data-label="Détail utile"><span class="td-val">Ethernet <strong>100 Mbit/s</strong>, Wi‑Fi <strong>802.11n</strong>, <strong>Bluetooth 4.1</strong></span></td>
+</tr>
+<tr>
+<td data-label="Élément"><span class="td-val"><strong>USB</strong></span></td>
+<td data-label="Détail utile"><span class="td-val">4 ports USB 2.0</span></td>
+</tr>
+<tr>
+<td data-label="Élément"><span class="td-val"><strong>Vidéo</strong></span></td>
+<td data-label="Détail utile"><span class="td-val">HDMI <strong>pleine taille</strong> (pas de micro-HDMI comme sur Pi 4/5)</span></td>
+</tr>
+<tr>
+<td data-label="Élément"><span class="td-val"><strong>Stockage</strong></span></td>
+<td data-label="Détail utile"><span class="td-val"><strong>Carte microSD</strong> (système d’exploitation)</span></td>
+</tr>
+<tr>
+<td data-label="Élément"><span class="td-val"><strong>GPIO</strong></span></td>
+<td data-label="Détail utile"><span class="td-val">40 broches (compatible nombre de châssis et « HAT »)</span></td>
+</tr>
+</tbody>
+</table>
+</div>
 
 *En pratique* : pour du **multimédia 4K**, du **desktop** très fluide ou du **USB 3**, un **Pi 4** ou **Pi 5** est plus confortable ; pour **apprendre**, **domotique légère**, **serveur** modeste ou **robotique** à petite échelle, un Pi 3 peut encore suffire — surtout si vous l’avez déjà sous la main.
 
 **Illustration (carte réelle)** — Raspberry Pi 3 Modèle B :
 
-![Raspberry Pi 3 Model B, vue de dessus — connecteurs USB, Ethernet, GPIO](/images/blog/raspberry-pi3-mise-en-route/raspberry-pi-3-model-b-sven-petersen-cc-by-sa-4.jpg)
+![Raspberry Pi 3 Model B, vue de dessus — connecteurs USB, Ethernet, GPIO](/images/blog/raspberry-pi3-mise-en-route/raspberry-pi-3-model-b-sven-petersen-cc-by-sa-4.webp)
 
 *Photo : [Sven.petersen](https://commons.wikimedia.org/wiki/File:9815_-_Raspberry_Pi_3.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.*
 
@@ -142,28 +169,67 @@ Avec **SSH** activé, vous avez déjà **SFTP** (SSH File Transfer Protocol) : m
 
 ## 9. Dépannage express
 
-| Symptôme | piste |
-|----------|--------|
-| **Éclair jaune** (éclair sur fond couleur) en coin d’écran | Souvent **sous-alimentation** ou câble micro-USB trop fin — tester une **alim 5 V / 2,5 A** de qualité. |
-| Écran noir au boot | Vérifier **HDMI**, parfois brancher **après** l’allumage ; essayer une autre résolution dans `raspi-config`. |
-| Pas d’IP / pas de Wi‑Fi | Câble Ethernet pour le test ; vérifier SSID / mot de passe saisis dans **Imager** ; routeur qui accepte le Pi. |
-| SSH « connection refused » | SSH non activé : brancher un écran une fois ou remonter la carte avec Imager (options avancées). |
+<div class="tableau empile">
+<table>
+<thead><tr>
+<th scope="col">Symptôme</th>
+<th scope="col">piste</th>
+</tr></thead><tbody>
+<tr>
+<td data-label="Symptôme"><span class="td-val"><strong>Éclair jaune</strong> (éclair sur fond couleur) en coin d’écran</span></td>
+<td data-label="piste"><span class="td-val">Souvent <strong>sous-alimentation</strong> ou câble micro-USB trop fin — tester une <strong>alim 5 V / 2,5 A</strong> de qualité.</span></td>
+</tr>
+<tr>
+<td data-label="Symptôme"><span class="td-val">Écran noir au boot</span></td>
+<td data-label="piste"><span class="td-val">Vérifier <strong>HDMI</strong>, parfois brancher <strong>après</strong> l’allumage ; essayer une autre résolution dans <code>raspi-config</code>.</span></td>
+</tr>
+<tr>
+<td data-label="Symptôme"><span class="td-val">Pas d’IP / pas de Wi‑Fi</span></td>
+<td data-label="piste"><span class="td-val">Câble Ethernet pour le test ; vérifier SSID / mot de passe saisis dans <strong>Imager</strong> ; routeur qui accepte le Pi.</span></td>
+</tr>
+<tr>
+<td data-label="Symptôme"><span class="td-val">SSH « connection refused »</span></td>
+<td data-label="piste"><span class="td-val">SSH non activé : brancher un écran une fois ou remonter la carte avec Imager (options avancées).</span></td>
+</tr>
+</tbody>
+</table>
+</div>
 
 ## 10. Pi 3 et suite du projet
 
 Une fois la **base système** stable, vous pouvez enchaîner vers des **projets code** (Python, GPIO), des **serveurs** (web, petit NAS, VPN maison), ou comparer avec un **robot éducatif tout-en-un** si l’objectif est surtout la **mécanique** et un parcours **guidé** — voir notre [comparatif Raspberry Pi ou kit robot pour ado](/raspberry-pi-ou-kit-robot-ado-guide/).
 
-## Liens Amazon (affiliation)
+## Si la carte n'est pas déjà sur le bureau
 
-Recherches indicatives (prix et vendeurs à vérifier sur la fiche) :
+Le tutoriel ci-dessus part d'un **Raspberry Pi 3 Modèle B** déjà en main. Deux fiches du relevé Amazon.fr du 9 novembre 2026, 6 h 14 :
 
-- [Raspberry Pi kit débutant](https://www.amazon.fr/s?k=Raspberry+Pi+kit+d%C3%A9butant&tag=manuso06-21)
-- [Carte micro SD Raspberry Pi 32 Go](https://www.amazon.fr/s?k=carte+micro+SD+Raspberry+Pi+32+Go&tag=manuso06-21)
-- [Alimentation 5V 2.5A micro USB Raspberry](https://www.amazon.fr/s?k=alimentation+5V+2.5A+micro+USB+Raspberry&tag=manuso06-21)
-- [Livre Raspberry Pi débutant français](https://www.amazon.fr/s?k=Raspberry+Pi+livre+d%C3%A9butant+fran%C3%A7ais&tag=manuso06-21)
+- [Raspberry Pi 5 4 Go](https://www.amazon.fr/dp/B0CK3L9WD3?tag=manuso06-21) — 140,82 €. C'est la carte actuelle si vous partez de zéro, pas un Pi 3 et pas une carte mémoire. Le choix 4 Go ou 8 Go est dans [quelle mémoire pour le Pi 5](/raspberry-pi-5-quelle-version-memoire-acheter/).
+- [Alimentation officielle 5 V 2,5 A micro-USB pour le Raspberry Pi 3](https://www.amazon.fr/dp/B01CO1HZJ6?tag=manuso06-21) — 20,99 €. Elle sert au Pi 3 de ce tutoriel. Le Pi 5 utilise une autre alimentation, 27 W en USB-C, décrite sur [la page Raspberry Pi](https://www.raspberrypi.com/products/27w-power-supply/).
 
-*Partenaire Amazon — commission possible sur achats éligibles.*
+Aucune carte microSD ni aucun livre n'a de fiche vérifiée ici. *Partenaire Amazon — commission possible sur un achat éligible.*
 
 ---
 
 **En résumé** : **Raspberry Pi Imager** + **Raspberry Pi OS**, **options avancées** pour SSH/Wi‑Fi, **mises à jour** `apt`, puis **SSH** et **VNC** selon vos besoins — vous avez une base saine pour tout ce qui vient après sur un **Raspberry Pi 3 Modèle B**.
+
+## FAQ
+
+### Quelle carte microSD pour un Raspberry Pi 3 ?
+
+Une carte microSD de bonne qualité, de classe 10 ou A1, d'au moins 16 Go suffit pour Raspberry Pi OS. Une carte de marque connue limite les erreurs d'écriture et les corruptions.
+
+### Faut-il un écran et un clavier pour démarrer un Raspberry Pi 3 ?
+
+Non, si vous préparez la carte avec Raspberry Pi Imager et renseignez le Wi-Fi et SSH dans les options avancées. Vous pouvez alors vous connecter à distance depuis un autre ordinateur. Un écran et un clavier restent utiles pour le premier dépannage.
+
+### Le Raspberry Pi 3 peut-il faire tourner Home Assistant ?
+
+Oui, Home Assistant s'installe sur un Raspberry Pi 3, mais les développeurs de Zigbee2MQTT conseillent au moins un Raspberry Pi 4. Pour un usage confortable et évolutif, un Pi 4 ou un Pi 5 est préférable.
+
+### Que faire si le Raspberry Pi 3 ne démarre pas ?
+
+Vérifiez l'alimentation (chargeur adapté au Pi 3), réécrivez la carte SD avec Imager et essayez une autre carte si le voyant d'activité ne clignote pas. Le détail est dans la section « Dépannage express » plus haut.
+
+### Le Raspberry Pi 3 suffit-il encore en 2026 ?
+
+Oui pour apprendre Linux, le GPIO et des petits serveurs. Pour Home Assistant chargé, un NAS ou de la vision, un Pi 4 ou un Pi 5 est nettement plus confortable. Le Pi 3 reste un excellent laboratoire.

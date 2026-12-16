@@ -1,0 +1,4371 @@
+{
+  "generated": "2026-12-04",
+  "regle": "Retarget uniquement si le meme ASIN est confirme disponible (prix releve) sur la boutique de la langue de la page. us/ca exclus (API bloquee, non verifie).",
+  "sites": {
+    "robot_educatif": {
+      "B0919F9CKS": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B07XR98YYQ": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B07CGH8NZ7": [
+        "fr",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B07GVD6GQH": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0CM46P7MC": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0CT4P893Q": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0F966SCT6": [
+        "fr",
+        "de",
+        "it"
+      ],
+      "B07N38NFZC": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B078Y9RYM2": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B07KG4JHBH": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B098T6527G": [
+        "fr",
+        "de",
+        "it",
+        "uk"
+      ],
+      "B083T5G5ZK": [
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B009UKZV0A": [
+        "fr",
+        "de",
+        "es",
+        "uk"
+      ],
+      "B07474MMB5": [
+        "de",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B09LMS9YXX": [
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B07QN7ZJF9": [
+        "de",
+        "es"
+      ],
+      "B083T58PKM": [
+        "fr",
+        "nl",
+        "uk"
+      ],
+      "B0CK3L9WD3": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0BBZY9L59": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B01A5YMCH4": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0B6P22YJC": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0BYZP8NK2": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0CK2FCG1K": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0BB949JCP": [
+        "uk"
+      ],
+      "B08586NDKT": [
+        "fr",
+        "uk"
+      ],
+      "B01CD5VC92": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B01CO1HZJ6": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B08X6PTQFM": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B07YD2LT9D": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B01JD2Z5XW": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0CGLPF29H": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B08BTJFYT3": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0CXVKSG19": [
+        "fr"
+      ],
+      "B0G1ZJHG9Y": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0CDY2962D": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B09S2PNYTY": [
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "B0DGH2FH7T": [
+        "uk"
+      ],
+      "B0G1ZKHX1W": [
+        "fr",
+        "it",
+        "es"
+      ],
+      "B0GR5DZRX9": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0FRMQKTG7": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0CZ6R182M": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0BZCV658S": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0CJC8WMXV": [
+        "fr"
+      ],
+      "B0G34ZTW51": [
+        "fr",
+        "de",
+        "es",
+        "nl"
+      ],
+      "B0FND44YYW": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B01B14XK00": [
+        "fr",
+        "de",
+        "it",
+        "nl",
+        "uk"
+      ],
+      "B0G8JZD2ZK": [
+        "fr",
+        "es",
+        "nl"
+      ]
+    },
+    "1piece1ampoule": {
+      "B01KHIM7OG": [
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0F62SG8Z9": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FJ8VXHRX": [
+        "fr",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0B3MHF5NV": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0C5371TQL": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0F4XTC2G4": [
+        "nl"
+      ],
+      "B09F9MZ4PH": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B073FT1QT2": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0CNCDF1TD": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FS651RKH": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B09V1N212P": [
+        "fr",
+        "de",
+        "it",
+        "nl"
+      ],
+      "B073QSXXCH": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B08SMN32HT": [
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FGD6H3NZ": [
+        "nl"
+      ],
+      "B07TSKP9JC": [
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "B0DDK55MF7": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0B7W9VRB7": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B07MRBVNWM": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B07ZNX36QV": [
+        "fr",
+        "de",
+        "it",
+        "nl",
+        "uk"
+      ],
+      "B0B87XVX16": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B07R48JG34": [
+        "fr"
+      ],
+      "B094YKGD5N": [
+        "fr",
+        "de",
+        "it",
+        "uk"
+      ],
+      "B08R8Y6Q8Y": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B08P8T8LN1": [
+        "fr",
+        "de",
+        "es",
+        "nl"
+      ],
+      "B0C4LCT7J7": [
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B08GDC99PX": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B08Z4KCJZY": [
+        "uk"
+      ],
+      "B091HPTZYH": [
+        "es",
+        "nl"
+      ],
+      "B09534N6WS": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B08R6V74XD": [
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B01ISAMUA6": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B019QJ612G": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0BN18B6F4": [
+        "fr",
+        "de",
+        "it"
+      ],
+      "B0BD3X5XGQ": [
+        "fr",
+        "de",
+        "it"
+      ],
+      "B09ZBJPNK4": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0DGPZCMG6": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B08HV4WG3Y": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B099NPGWCQ": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0BNDC7BPV": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B07665H9B7": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0919GN6FK": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B07665DHG6": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B084VTQWL5": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0F18462GT": [
+        "de",
+        "it",
+        "es"
+      ],
+      "B0D3VBP11G": [
+        "fr",
+        "it",
+        "es"
+      ],
+      "B0DYVCTSHH": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0CRL78J86": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B07H7HB6LG": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0CGRC4GQ9": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B01LZEWUT7": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B08NWLXPMC": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B09TQZVFY7": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0B9WSBMH4": [
+        "fr",
+        "de",
+        "it",
+        "nl",
+        "uk"
+      ],
+      "B0CRL387FM": [
+        "fr",
+        "de",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0DHRX4CJZ": [
+        "fr",
+        "de",
+        "es",
+        "nl"
+      ],
+      "B07B4CPRDQ": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0BBLYJCFF": [
+        "fr",
+        "es",
+        "nl"
+      ],
+      "B0BZ59BD65": [
+        "fr",
+        "de",
+        "it",
+        "nl",
+        "uk"
+      ],
+      "B07VNNFBHV": [
+        "fr",
+        "de",
+        "es",
+        "nl"
+      ],
+      "B0FP4ZKX9Z": [
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0F1CV6R3M": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0BPX1ZZXJ": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B09XMP2CPQ": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0B272H45X": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0972HH7C6": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0CZ9B4C2B": [
+        "it",
+        "es"
+      ],
+      "B0CGSLZVD6": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B08MFN1S45": [
+        "fr",
+        "de",
+        "es",
+        "nl"
+      ],
+      "B09QLY8QFZ": [
+        "fr"
+      ],
+      "B0785D93KD": [
+        "fr",
+        "de",
+        "it",
+        "uk"
+      ],
+      "B0DK59YKRS": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0B1J4ZP4T": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B09NS944X2": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B093C67CNV": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0CDC1ZV8B": [
+        "uk"
+      ],
+      "B0766441R8": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B09N8W4DMT": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B00MOIWOAK": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0B8TL1FGW": [
+        "de"
+      ],
+      "B0F8J78MVG": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B077N1C7F3": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FKGR2L1M": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B07SW396C3": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B08BHXPXNF": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0D83TX1B1": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B08M69ZLQ4": [
+        "es",
+        "uk"
+      ],
+      "B0FC2WZ5VT": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0CHB8GPHW": [
+        "de",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0D47DF8R7": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B08NWF8F99": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0F9X4GJN4": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0F1D35TMT": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0CB8TCRXH": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0GM6WGZFN": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FQV8PWGT": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B08VDCXDMP": [
+        "fr",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B07QKJH3K8": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ]
+    },
+    "happypetlab": {
+      "B0DY8DW16T": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FX49T3LR": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0GV4D3WVR": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B07KKHFRM2": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B09GDQZLD1": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0D6Z4L6BW": [
+        "fr",
+        "de",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0B7LK7M63": [
+        "uk"
+      ],
+      "B0DK1VTJRL": [
+        "fr",
+        "es"
+      ],
+      "B0DHY6B9GY": [
+        "fr",
+        "uk"
+      ],
+      "B0CPPJSL37": [
+        "uk"
+      ],
+      "B0DJ2XYXJM": [
+        "fr",
+        "es"
+      ]
+    },
+    "homebothub": {
+      "B08F4MCF5R": [
+        "es",
+        "nl"
+      ],
+      "B0HFQV6R8H": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0HJQNX7WP": [
+        "fr",
+        "it",
+        "es"
+      ],
+      "B0HBG3Y1QJ": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0DG9CL63P": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0H2W4TX1B": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B091BLK576": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0BBN5XR4B": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0CT5YF6JP": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0FP5GN8RY": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0H5R7PXC9": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0F5B3ZSSZ": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0DLBBR7NJ": [
+        "fr",
+        "de",
+        "it",
+        "nl"
+      ],
+      "B0DK5H1D7H": [
+        "fr",
+        "de",
+        "it",
+        "nl"
+      ],
+      "B0CJMPZ7KL": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0GT5FK3YX": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0GSPV176C": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FCFPCRDS": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0H3F79FF6": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0DRFWWP4Y": [
+        "fr",
+        "de",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0GR6BDL9K": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0DT3WKHX7": [
+        "fr",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0DYJMNRMF": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0G6G84YKP": [
+        "fr",
+        "de",
+        "it"
+      ],
+      "B0G6YX7YR5": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0FH66CTSL": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0C4TDLTZX": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FLPZ9QZV": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0GSWKNRM5": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0GY4NVXWJ": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0G8FLJZDP": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0F196RV9W": [
+        "fr",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FR4C5LCS": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0DZVV1XHD": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0F18SZG44": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0HDBC4NK6": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0GYXBP9DB": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0DR8FWC1J": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0C772NYMW": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0F8C28FMF": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0DRSKLZV5": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0DJBDLP53": [
+        "fr",
+        "de",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0F23BG52B": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0F5GGVRVX": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FYNSV1MC": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0DZ6H49TV": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FPX8CG1P": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0G2GKRNQV": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0GS25VPCS": [
+        "fr",
+        "de",
+        "it",
+        "nl",
+        "uk"
+      ],
+      "B0DNQ8Y9MT": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0DSBBD7PS": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0F43ZKZK1": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0GXXWLXXZ": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0DX27XM27": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0DX27WNY9": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0GYNBXCT7": [
+        "fr"
+      ],
+      "B0FMQW1ZTD": [
+        "fr",
+        "de",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FLNNJBTN": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0F24DJL3F": [
+        "fr"
+      ],
+      "B0D8J5P9GD": [
+        "fr",
+        "de",
+        "it",
+        "nl",
+        "uk"
+      ],
+      "B0H469T21J": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0G6KCQVSX": [
+        "fr",
+        "de",
+        "it"
+      ],
+      "B0GWZK9VCL": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0FDQQMK7H": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0F4WR1QDL": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0GR5YN7TL": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0D48D8PX8": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0F3HXW2HP": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FXWW9MB3": [
+        "fr",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0GYDPNBXN": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0DYF47JPG": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0H69XTS7X": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0G1C1FGR8": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B09R5S9JNY": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B082FMVSCM": [
+        "fr",
+        "it",
+        "es"
+      ],
+      "B0FFGVW41B": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0CZ4FSFY6": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0F7HVQQPD": [
+        "fr"
+      ],
+      "B0DH1T1S5W": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0H3KW3KXZ": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0F1MGZHFX": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0CZS62GBS": [
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "B0GZ3DZDGT": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0GS64L5WH": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0DCVYS9FQ": [
+        "fr",
+        "it",
+        "es"
+      ],
+      "B0FMKJ7GPN": [
+        "fr",
+        "de",
+        "es",
+        "nl"
+      ],
+      "B0DQ8H5BPK": [
+        "de",
+        "nl"
+      ],
+      "B07LF4HZ6C": [
+        "uk"
+      ],
+      "B09BNM9ZRN": [
+        "it",
+        "nl"
+      ],
+      "B0CF5NXFYS": [
+        "fr"
+      ],
+      "B0DQ8PCY2V": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ]
+    },
+    "iapourmonmetier": {
+      "B008S1IOCY": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B09MW98D5F": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0002HAHUY": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0HFC37B9J": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ]
+    },
+    "locaihome": {
+      "B0DC8VPSHV": [
+        "fr",
+        "de",
+        "it",
+        "uk"
+      ],
+      "B0DPGYFFZ1": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B091TV6LWN": [
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "B09S2PNYTY": [
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "B0GR5DZRX9": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0DGH2FH7T": [
+        "uk"
+      ],
+      "B0GSFMFP4G": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0FND44YYW": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0FRMQKTG7": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0G8JZD2ZK": [
+        "fr",
+        "es",
+        "nl"
+      ]
+    },
+    "piscinebot": {
+      "B0CR44FK54": [
+        "de",
+        "it",
+        "nl"
+      ],
+      "B0DNMBPL5L": [
+        "it",
+        "es"
+      ],
+      "B0D62KJWD1": [
+        "fr",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0DMTJJ4QG": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B003TQM9XS": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B09T31N7LB": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B085572KWV": [
+        "fr",
+        "de",
+        "it",
+        "uk"
+      ],
+      "B008AC78IM": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B003F04UFI": [
+        "de",
+        "es",
+        "uk"
+      ],
+      "B008RV6UY4": [
+        "de"
+      ],
+      "B003TGAXWW": [
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B07BL3LNRW": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B00I9LZ75K": [
+        "it",
+        "es",
+        "nl"
+      ],
+      "B005DUW6Z4": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B00178IMPO": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0051BJVQW": [
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0G4QZW5NM": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0F7HVQQPD": [
+        "fr"
+      ],
+      "B0DWFSS4R2": [
+        "de"
+      ],
+      "B0GVNQ7WDL": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0CSSSW3K2": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0CWL27JXP": [
+        "fr",
+        "de",
+        "nl",
+        "uk"
+      ],
+      "B0FLJBVL5B": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0H4ZSKDLR": [
+        "fr",
+        "de"
+      ],
+      "B0DP4X2HPB": [
+        "fr"
+      ],
+      "B0BZSRXWGB": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0CD3DCNRX": [
+        "fr",
+        "de",
+        "it",
+        "nl"
+      ],
+      "B0GDYQRV3Q": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0CTTWN7QG": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ]
+    },
+    "saunajardin": {
+      "B0GFG9CX31": [
+        "fr"
+      ],
+      "B01M6XZCE1": [
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "B00CMRR3AO": [
+        "fr",
+        "es"
+      ],
+      "B000TQ4JJS": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0B3L56GR2": [
+        "fr",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B08151W6FY": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0018I15V6": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0CSP2R6SK": [
+        "fr"
+      ],
+      "B01MQFF85X": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0C7R6QXHP": [
+        "fr",
+        "de",
+        "es",
+        "nl"
+      ],
+      "B07P6QN3YF": [
+        "fr",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B002FY0GS0": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B00E6RO5EA": [
+        "de",
+        "es",
+        "nl"
+      ],
+      "B07YB93NM8": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0BH4T9K62": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0BH56BP34": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B01DTJ0P30": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B01DMFA6WG": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B012VM032O": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0B1463T2M": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0CV855TM8": [
+        "es",
+        "nl"
+      ],
+      "B0BRN6MWCS": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B095HL2K14": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B08MV1F3GX": [
+        "fr",
+        "it"
+      ],
+      "B002O3W2MU": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B00XYGYH60": [
+        "fr",
+        "it"
+      ],
+      "B0FDWZLHKC": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0DJRD81G9": [
+        "fr"
+      ],
+      "B0FTS1MT1L": [
+        "fr",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0DRPFSX6Z": [
+        "fr",
+        "it",
+        "es"
+      ],
+      "B0B4NWRTWX": [
+        "it"
+      ],
+      "B0CQM9K2RT": [
+        "fr",
+        "it",
+        "es"
+      ],
+      "B0BPT6ZSZ3": [
+        "fr",
+        "it"
+      ],
+      "B0DMSMBQS4": [
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "B0DV487TG5": [
+        "de",
+        "uk"
+      ],
+      "B0FSDRMWX4": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0GFGGMFNB": [
+        "fr"
+      ],
+      "B0F2JQJFTD": [
+        "it"
+      ],
+      "B0GFG77XHV": [
+        "fr"
+      ],
+      "B0GFGCW239": [
+        "fr"
+      ]
+    },
+    "scan3dlab": {
+      "B0DMQKNPR8": [
+        "fr"
+      ],
+      "B0GY3DFBRH": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0D2R2ZB43": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0DRPB18NS": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0DPFYXH14": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0H5NH9H15": [
+        "it"
+      ],
+      "B0GZZMVBR4": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0FMKBM118": [
+        "fr",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0CRR3XFGS": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FHK4JM9Z": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0F5B7X2MB": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0GN2331WN": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0F6Y38GZK": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0C13VM8Y8": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FCFQVNC4": [
+        "fr",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FDQGWZCX": [
+        "fr",
+        "de",
+        "it",
+        "uk"
+      ],
+      "B0CKPGTYCZ": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0CNVMSZ2N": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B07B9QYND6": [
+        "fr",
+        "de",
+        "es",
+        "uk"
+      ],
+      "B0936V3R1P": [
+        "fr",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B08TZR7PV1": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B081TZH6W6": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0BYJPMV5Z": [
+        "fr",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0DT17WMZP": [
+        "fr"
+      ],
+      "B07WNMSZFR": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B00L2T70QU": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B09N93R4SY": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0DQTFNVKM": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0CQN55KH6": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B01M0Q1WJ6": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0833VR3ZJ": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B07422ZNGG": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B09XQ6BHZ4": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B01MYM26TS": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B081SZN4SW": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B08LG1JFHF": [
+        "uk"
+      ],
+      "B0FGJF59KK": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B07XDQVHRV": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0C33T12W4": [
+        "fr"
+      ],
+      "B0C84XXR8V": [
+        "fr",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B00SDCKFBG": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0D6R4V28H": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B09996C2FL": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B07CG818X7": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0CP4Z42DD": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0CZ6YKS3P": [
+        "fr",
+        "de",
+        "es",
+        "nl"
+      ],
+      "B08S72T1GN": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B06XBQV2H1": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0C4KYKYC4": [
+        "fr",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0HFZYW36K": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0C9LYCC5G": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0D25WB4Y7": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0CBBLY363": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0HJQMMBZ7": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0F5Q98QLS": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0HK7RMLW4": [
+        "uk"
+      ],
+      "B0HJQNRCTT": [
+        "uk"
+      ],
+      "B0HJQDFR78": [
+        "uk"
+      ],
+      "B0H4ZJZPYN": [
+        "uk"
+      ],
+      "B0HJQMB7JB": [
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "B0HC792QJK": [
+        "fr",
+        "it",
+        "es"
+      ],
+      "B0D2R7Z3M4": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0DCST26Y3": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0F5QG6PLL": [
+        "fr",
+        "it",
+        "es"
+      ],
+      "B0GSQZRK83": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0F8HDBWLZ": [
+        "fr",
+        "it",
+        "es"
+      ],
+      "B0HCYS2YVB": [
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0H24DSLQH": [
+        "fr",
+        "de"
+      ],
+      "B0GYHZWS1G": [
+        "fr",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0GXYG1R6P": [
+        "fr",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0GWCVCV7W": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0H144MYKT": [
+        "it",
+        "es"
+      ],
+      "B0G6JN34B3": [
+        "fr"
+      ],
+      "B0G6KL295B": [
+        "fr"
+      ],
+      "B0D14B6YVN": [
+        "fr",
+        "it",
+        "uk"
+      ],
+      "B0H49H8SYX": [
+        "fr",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0HNPBYMJD": [
+        "fr"
+      ],
+      "B0H1CW1P7C": [
+        "fr",
+        "it",
+        "es"
+      ],
+      "B0HJQJCKGK": [
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "B0F929HCKV": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0CK17RTP4": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0CJ2YVVFM": [
+        "fr",
+        "es",
+        "uk"
+      ],
+      "B09YY188WP": [
+        "fr",
+        "it",
+        "es"
+      ],
+      "B0FJLY34VG": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0DNNV2F7G": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0DNNW68R2": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0DNNWCRSS": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B00V8KREUK": [
+        "nl",
+        "uk"
+      ],
+      "B0DNNVCQZS": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0DNNW6RP2": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FY3PD3DN": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B01ESLT9NK": [
+        "nl"
+      ],
+      "B0HDJCFLMZ": [
+        "fr",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0HMX1VZ8B": [
+        "fr",
+        "de",
+        "it",
+        "nl"
+      ],
+      "B0FD3KSMTN": [
+        "fr",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FY3PP6QN": [
+        "fr",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0HDKH31NR": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0HDKH1LYT": [
+        "fr",
+        "de",
+        "it",
+        "nl",
+        "uk"
+      ],
+      "B0H8Y8K263": [
+        "fr",
+        "de",
+        "it",
+        "uk"
+      ],
+      "B0D9WF7N9C": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0HDK8FJL7": [
+        "fr",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0HFLP37NM": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0GSVVGZ4K": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0HDKT4N54": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B00ZD5FPQG": [
+        "fr",
+        "es",
+        "nl"
+      ],
+      "B0HJNNJPR1": [
+        "fr"
+      ],
+      "B0HDKNZ1FL": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FR4FG1FQ": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0F9THPBTH": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0BPJJ7W52": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0FF4JL3LZ": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B07CN326KT": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0H7C8KTHG": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B07PNL4D98": [
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "B0GYP2JB5W": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0GR5M77H4": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B07CMWQZ8W": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0H3NHQGFD": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0GK8M2JSM": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0FF4KW4GX": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0FF4LB58K": [
+        "fr",
+        "it",
+        "es"
+      ],
+      "B0HDMWLPSC": [
+        "fr"
+      ],
+      "B0F3CSHX9M": [
+        "fr",
+        "de",
+        "uk"
+      ],
+      "B0H4GGKFSW": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0FF4MCFSJ": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0H7C9QFPN": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0H7BWH1WD": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0HJMRH17M": [
+        "fr"
+      ],
+      "B0CDC5WN1V": [
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0DG92G8SZ": [
+        "fr",
+        "de",
+        "uk"
+      ],
+      "B0DG8ZYSMP": [
+        "fr",
+        "uk"
+      ],
+      "B0DPTF8J35": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0H2BWBHYC": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B07912G4QK": [
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "B0HCVVRDTD": [
+        "fr",
+        "it",
+        "uk"
+      ],
+      "B0HRCFMQNV": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0DZ1YD5DZ": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0HJCC3VJD": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0FSKVB4P5": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0FWQZ7Q1Q": [
+        "fr",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0DTYMLRGQ": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0CZKF2TXP": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0H5JWRDHX": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0D39GFR5V": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0DG934NNN": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0HQK4WR53": [
+        "fr"
+      ],
+      "B0HS8N2ZMR": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0BVLZSDM5": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0H5KWZNY2": [
+        "fr"
+      ],
+      "B0HQ2P47BY": [
+        "fr"
+      ],
+      "B0HR1HRPG7": [
+        "fr"
+      ],
+      "B0FWD37X59": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B09T6QTKJ2": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B08XXVWN11": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0DBQ6ZB73": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0DKMZPDKT": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FLDZ6CDQ": [
+        "fr",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0HDN6X8C5": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FKYXH6F8": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0BQ6X4DZS": [
+        "fr",
+        "it",
+        "uk"
+      ],
+      "B0HQRYMTXW": [
+        "fr"
+      ],
+      "B0FLF1KR24": [
+        "fr",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0DWMD813L": [
+        "fr",
+        "it",
+        "uk"
+      ],
+      "B0D54DSL8K": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0BFCSXVYZ": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0CQJPY4T1": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0FHQR6DQ8": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0HDSXPMD1": [
+        "fr",
+        "de",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0HQ189V9X": [
+        "fr"
+      ],
+      "B0DGQ4HFW9": [
+        "fr",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FJRH4MP3": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FN44CKSJ": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0G9DS7PHR": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0HJR7H7K6": [
+        "fr"
+      ],
+      "B0HJR6T7WB": [
+        "fr"
+      ],
+      "B0HJR52BYF": [
+        "fr"
+      ],
+      "B0HJR5WVV4": [
+        "fr"
+      ],
+      "B0HJR1XCB6": [
+        "fr"
+      ],
+      "B0DHRBCWKM": [
+        "de",
+        "it",
+        "es"
+      ],
+      "B0G8V53167": [
+        "fr",
+        "es"
+      ],
+      "B0G8WDHMRS": [
+        "fr",
+        "de",
+        "it"
+      ],
+      "B0G8VRWS9C": [
+        "fr",
+        "de",
+        "es"
+      ],
+      "B0G8V8P3Q1": [
+        "fr"
+      ],
+      "B0G8XS13BG": [
+        "fr",
+        "it"
+      ],
+      "B0C89F5LJM": [
+        "fr",
+        "it",
+        "es"
+      ],
+      "B0DTJHQZS1": [
+        "fr"
+      ],
+      "B0HFWLYZP1": [
+        "fr"
+      ],
+      "B0DX1WTJX3": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0HFWLBHPW": [
+        "fr"
+      ],
+      "B0D148BQNH": [
+        "fr",
+        "de"
+      ],
+      "B0G6KL5L8G": [
+        "fr"
+      ],
+      "B0D21XJ3SQ": [
+        "it"
+      ],
+      "B0CDVXXZ39": [
+        "fr"
+      ],
+      "B0GXKJ6MVL": [
+        "fr"
+      ],
+      "B0CD6WVN46": [
+        "fr"
+      ],
+      "B083ZFH24H": [
+        "fr",
+        "it",
+        "es"
+      ],
+      "B0HJR8JFBB": [
+        "fr"
+      ],
+      "B0GGHZ2N6C": [
+        "fr",
+        "it"
+      ],
+      "B0GCCZS5GF": [
+        "fr",
+        "es"
+      ],
+      "B0G8ZM8MCV": [
+        "fr",
+        "de",
+        "es"
+      ],
+      "B0GGHRD7TF": [
+        "fr",
+        "de",
+        "it"
+      ],
+      "B0G7ZTMV4B": [
+        "fr",
+        "de",
+        "it"
+      ],
+      "B0CKVYV7WF": [
+        "fr",
+        "uk"
+      ],
+      "B0FFGMZTNM": [
+        "uk"
+      ],
+      "B0HDLQS2YD": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B092T9QM3X": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FQGDTHV3": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0HDN8V377": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0CC1KFM2V": [
+        "fr"
+      ],
+      "B0HFWXRTC2": [
+        "fr"
+      ],
+      "B0HDLT2ZP9": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0D97YMFM4": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0D621CFY8": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0D62GRHHD": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0D1VC3LFR": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0D1TVHW5B": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0F3SWWTV8": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0CLM94WYM": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0HR2SQ2Q7": [
+        "fr"
+      ],
+      "B0H82PLTWQ": [
+        "fr",
+        "es"
+      ],
+      "B0HQLCVBC9": [
+        "fr"
+      ],
+      "B0H8CCHLMX": [
+        "fr",
+        "es"
+      ],
+      "B0H8CFGS4H": [
+        "fr",
+        "es"
+      ],
+      "B0H82QKZJ9": [
+        "fr"
+      ],
+      "B0D3TGSY9X": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0H3K1PF9C": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B077Y1Y29S": [
+        "fr",
+        "it",
+        "es"
+      ],
+      "B0DBMTVDSN": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0HQG9W1ZH": [
+        "fr"
+      ],
+      "B0HL231FNJ": [
+        "fr"
+      ],
+      "B0DDMCCX4L": [
+        "fr",
+        "it",
+        "es"
+      ],
+      "B0HLCM9KWT": [
+        "fr"
+      ],
+      "B0HQWCK3ZL": [
+        "fr"
+      ],
+      "B0HPTVK4HM": [
+        "fr"
+      ],
+      "B0CSRBDHJ4": [
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "B0HQPH5Q1N": [
+        "fr"
+      ],
+      "B0HQGNRT9W": [
+        "fr"
+      ],
+      "B0G2R14NGG": [
+        "fr"
+      ],
+      "B0HL79L3ZL": [
+        "fr"
+      ],
+      "B0HQF9QY2P": [
+        "fr"
+      ],
+      "B0HPM99NKF": [
+        "fr"
+      ],
+      "B0HPTMH25L": [
+        "fr"
+      ],
+      "B0GR1P71W8": [
+        "fr",
+        "it",
+        "es"
+      ],
+      "B0HQT4X7CJ": [
+        "fr"
+      ],
+      "B0GQ5JL8SZ": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0CP84WTY8": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FN7S2T69": [
+        "fr",
+        "de",
+        "es"
+      ],
+      "B0FN7RZ9NR": [
+        "fr",
+        "de",
+        "es"
+      ],
+      "B0HR15NBKJ": [
+        "fr"
+      ],
+      "B0HDJ8RXBX": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0H5NWGL11": [
+        "fr",
+        "de",
+        "es"
+      ],
+      "B0HQYY6RG8": [
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "B0HQYWYFWF": [
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "B0HRTHMZ12": [
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "B0H9YG2C9W": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0DD7JC9N7": [
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0GQMN8VLS": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0D4QXFY3T": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0FK4SZ4FS": [
+        "uk"
+      ],
+      "B0GCHX8CYJ": [
+        "uk"
+      ],
+      "B0CSFM38M9": [
+        "fr",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0DD7F2BH9": [
+        "de"
+      ],
+      "B0GJSK4DB2": [
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0FX2MBFFH": [
+        "fr",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0D4VL7M8Z": [
+        "fr",
+        "de",
+        "es",
+        "nl"
+      ],
+      "B0GJX6QPT4": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B095X86D23": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0DHRX7VP5": [
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0CP3NJWQ6": [
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0FJX8M5J3": [
+        "it",
+        "es"
+      ],
+      "B0DGTG97FV": [
+        "de"
+      ],
+      "B0DSL8XWNM": [
+        "fr",
+        "de",
+        "it",
+        "nl",
+        "uk"
+      ],
+      "B0FC29PQ12": [
+        "de",
+        "nl"
+      ],
+      "B0DT8V7CV8": [
+        "fr",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0D2R5T2SJ": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0FKB4W5WQ": [
+        "de",
+        "nl"
+      ],
+      "B0HCYJMW7T": [
+        "de"
+      ],
+      "B0CLTT1RWR": [
+        "es",
+        "nl"
+      ],
+      "B0GJXLW3Z8": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0F2YMC8W8": [
+        "fr",
+        "uk"
+      ],
+      "B0H5NNX28Y": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0G393RMTQ": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0FRS5JZ8Q": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0DHGL3B3H": [
+        "de"
+      ],
+      "B0DHS16PMW": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0DXT5BDXC": [
+        "de",
+        "it",
+        "nl"
+      ],
+      "B0H6N7J1T9": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B09MM197WL": [
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "B0CN94JFQ6": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0BZY67T87": [
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "B0F1MX1PQ3": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0GKFK9CDC": [
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0F62K6RJH": [
+        "fr",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0FX2LMG6N": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0H2V3PQK7": [
+        "de",
+        "it",
+        "es"
+      ],
+      "B0DMW9VM6Q": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FZHWM8YR": [
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0FWKGT8R6": [
+        "es"
+      ],
+      "B0DB7N38FT": [
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "B0FKH5PNJ9": [
+        "fr",
+        "it",
+        "es"
+      ],
+      "B0DCBDDT2W": [
+        "es"
+      ],
+      "B0F138YK55": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B00I00RB2W": [
+        "de",
+        "it",
+        "nl"
+      ],
+      "B0FP151VRS": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0DYP2KTQJ": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0GL8NX32Y": [
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "B0GC2Z16KK": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0CWTYDNR9": [
+        "it",
+        "nl"
+      ],
+      "B0FLZ9YW1R": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0H2VLNPDC": [
+        "uk"
+      ],
+      "B0FQHP1GQK": [
+        "it"
+      ],
+      "B0FN72DGXP": [
+        "it"
+      ],
+      "B0FHWJ9C5M": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0GTVPRRF1": [
+        "fr",
+        "de",
+        "es",
+        "nl"
+      ],
+      "B0FK4NN2NS": [
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0G6Z5BZ9S": [
+        "es",
+        "uk"
+      ],
+      "B0G3GHG6FS": [
+        "uk"
+      ],
+      "B095X6ZS6H": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0DCWDJ2GX": [
+        "fr",
+        "de",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0H1JQLW62": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0GL2MY2PV": [
+        "it",
+        "uk"
+      ]
+    },
+    "wattbalcon": {
+      "B0C9X9NMVJ": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0CQKYR2ZJ": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FR21FFMP": [
+        "fr",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B08L6JFLFZ": [
+        "fr",
+        "de",
+        "it",
+        "nl",
+        "uk"
+      ],
+      "B098XL2QM6": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B09J1497Y4": [
+        "fr"
+      ],
+      "B0C8M3WX4W": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0DGQLWCCN": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0BV2B1YB7": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0BK8YWY9Q": [
+        "de"
+      ],
+      "B0DQW43YGR": [
+        "fr",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0BR4YNPQK": [
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0C58NV46X": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0CNT22PW4": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0FMYHKYB4": [
+        "uk"
+      ],
+      "B07X2T4DSS": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B008EUNE8I": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0D5GQX52F": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B09Z23WKJ5": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B07ZKG396Y": [
+        "de",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B073ZJ3L13": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B07SJGLGY8": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B01M159467": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0BF636VBX": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0G6KCTQKR": [
+        "fr"
+      ],
+      "B0F5GXYZBY": [
+        "fr"
+      ],
+      "B0GHF9Z5HK": [
+        "fr"
+      ],
+      "B0F5B1T5LK": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0FDKBKX2C": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0DB1T34X5": [
+        "fr",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FN7QVFNG": [
+        "de",
+        "it",
+        "nl",
+        "uk"
+      ],
+      "B0FF9X6QCK": [
+        "fr"
+      ],
+      "B0DF2GV12G": [
+        "fr",
+        "de",
+        "nl"
+      ],
+      "B0D6CM4CCH": [
+        "fr"
+      ],
+      "B09TV23QH2": [
+        "de",
+        "nl"
+      ],
+      "B09TV5YZBH": [
+        "fr",
+        "de",
+        "es",
+        "nl"
+      ],
+      "B09X8LFSR4": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0FLWBXSKK": [
+        "es"
+      ],
+      "B0GS14KKC3": [
+        "it"
+      ],
+      "B0DFPW2Y2C": [
+        "fr",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B07RYNJWQ8": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0D6VY6SPX": [
+        "de",
+        "es"
+      ],
+      "B0DDWF4NVR": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0DX1XPLR2": [
+        "de",
+        "es"
+      ],
+      "B0GMCHYHQR": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0FVFGL38H": [
+        "fr",
+        "nl",
+        "uk"
+      ],
+      "B0FXDR9YC1": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0DRFZ8C31": [
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0CTTW7FTR": [
+        "fr"
+      ],
+      "B0GR6GLP5M": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0DH1YL5PP": [
+        "de",
+        "nl"
+      ],
+      "B0DSK8DN8N": [
+        "fr",
+        "es"
+      ]
+    },
+    "droneandrc": {
+      "B07Z672T94": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0CMJ4TCR8": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "uk"
+      ],
+      "B0CXJ9GM3G": [
+        "es"
+      ],
+      "B07FTPX71F": [
+        "fr",
+        "it",
+        "es",
+        "nl"
+      ],
+      "B0CJMWPG71": [
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B092W8Z96K": [
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0F3D5V2FS": [
+        "fr",
+        "it",
+        "es",
+        "nl",
+        "uk"
+      ],
+      "B0DPKHCSQ2": [
+        "fr",
+        "it",
+        "es",
+        "uk"
+      ]
+    }
+  }
+}

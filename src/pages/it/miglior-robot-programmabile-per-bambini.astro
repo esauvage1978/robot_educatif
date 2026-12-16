@@ -1,0 +1,141 @@
+---
+import ItPost from '../../layouts/ItPost.astro';
+import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
+import ComparisonTable from '../../components/ComparisonTable.astro';
+import GscNotreChoixCompact from '../../components/GscNotreChoixCompact.astro';
+
+const title = 'Miglior robot programmabile per bambini (2026): età 5–14 anni';
+const description =
+	'Confronto Botley 2.0, mBot, mBot2, Codey Rocky ed ELEGOO per bambini dai 5 ai 14 anni: età, software, budget e guide. Prezzi da verificare su Amazon.it.';
+const updated = '4 dicembre 2026';
+
+const faqSchema = [
+	{ question: "Quale robot programmabile per età?", answer: "A 5 anni, un robot senza schermo; verso 8 anni, mBot o un equivalente a blocchi; verso 10 anni, mBot2; a 12+, mBot2, un kit Arduino o un Raspberry Pi secondo il progetto." },
+	{ question: "Serve Python subito?", answer: "No. I blocchi Scratch o mBlock bastano all'inizio. Python diventa utile spesso tra 10 e 12 anni." },
+	{ question: "mBot o mBot2?", answer: "mBot per la prima robotica accessibile; mBot2 per Python, lo schermo e una longevità maggiore. La guida mBot vs mBot2 su questo sito aiuta a decidere." },
+	{ question: "Come verificare il prezzo?", answer: "Sulla scheda Amazon.it o del rivenditore, il giorno dell'acquisto. I prezzi indicativi cambiano e non li fissiamo qui." },
+	{ question: "Quale budget realistico per un regalo?", answer: "Contate il robot più accessori utili (batterie, contenitore). Verificate sempre il prezzo attuale sul rivenditore prima di ordinare." },
+];
+
+---
+
+<ItPost title={title} description={description} updated={updated} faqSchema={faqSchema}>
+	<AffiliateDisclosure locale="it" />
+
+	<nav class="breadcrumb" aria-label="Breadcrumb">
+		<a href="/it/">Home</a> · <a href="/it/marchio-makeblock/">Makeblock</a> · Robot programmabili
+	</nav>
+	<p>
+		<a href="/it/regalo-natale-robot-educativo-2026/">Regali Natale robot</a> ·{' '}
+		<a href="/it/mbot-vs-mbot2/">mBot vs mBot2</a> · <a href="/it/marchio-makeblock/">Marca Makeblock</a>
+	</p>
+
+	<p>
+		<strong>Aggiornato il 4 novembre 2026.</strong> Questa pagina aiuta a scegliere un <strong>robot programmabile</strong> per bambini
+		dai <strong>5 ai 14 anni</strong>. Prezzi e immagini provengono dal feed Amazon Creators (data sotto la tabella). Approfondimenti nella
+		sezione <a href="/it/marchio-makeblock/">Makeblock</a> e nelle guide collegate sotto.
+	</p>
+
+	<div class="article-toc" role="navigation" aria-label="Sommario">
+		<p class="article-toc-title">Sommario</p>
+		<ul>
+			<li><a href="#match-child">Obiettivo per età</a></li>
+			<li><a href="#three-criteria">Software e budget</a></li>
+			<li><a href="#age-guides">Guide collegate</a></li>
+		</ul>
+	</div>
+
+	<GscNotreChoixCompact pageKey="hub-best-robot" market="it" locale="it" />
+
+	<ComparisonTable
+		market="it"
+		locale="it"
+		title="Confronto rapido (5–14 anni)"
+		products={[
+			{ id: 'botley-2', badge: 'Top 5–7 anni' },
+			{ id: 'mbot', badge: 'Top 8–12 anni' },
+			{ id: 'mbot2', badge: 'Top 10–14 anni' },
+			{ id: 'codey-rocky', badge: 'Scratch + sensori' },
+			{ id: 'elegoo-robot-car', badge: 'Arduino teen' },
+		]}
+	/>
+
+	<figure>
+		<img
+			src="/images/products/mbot2.webp"
+			alt="Makeblock mBot2, telaio blu e sensori a ultrasuoni"
+			width="600"
+			height="600"
+			loading="lazy"
+			decoding="async"
+		/>
+	</figure>
+
+	<h2 id="match-child">1. Obiettivo prima del marchio</h2>
+	<ul>
+		<li><strong>5–7 anni</strong> — sessioni brevi, spesso <strong>senza schermo</strong>.</li>
+		<li><strong>8–10 anni</strong> — blocchi Scratch/mBlock, montaggio guidato.</li>
+		<li><strong>10–14 anni</strong> — Python e Wi‑Fi con mBot2.</li>
+		<li><strong>13+ con adulto</strong> — kit Arduino ELEGOO.</li>
+	</ul>
+
+	<h2 id="three-criteria">2. Software, sensori, budget totale</h2>
+	<p>
+		Verificate tutorial aggiornati e community attiva. Include pile ricaricabili e contenitore. Guida:{' '}
+		<a href="/it/installare-mblock-5-windows/">installare mBlock 5</a>.
+	</p>
+
+	<div class="tableau empile">
+		<table>
+			<thead>
+				<tr>
+					<th scope="col">Criterio</th>
+					<th scope="col">mBot</th>
+					<th scope="col">mBot2</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td data-label="Criterio">
+						<span class="td-val">Età indicata</span>
+					</td>
+					<td data-label="mBot">
+						<span class="td-val">6+ anni</span>
+					</td>
+					<td data-label="mBot2">
+						<span class="td-val">Primaria–secondaria</span>
+					</td>
+				</tr>
+				<tr>
+					<td data-label="Criterio">
+						<span class="td-val">Linguaggi</span>
+					</td>
+					<td data-label="mBot">
+						<span class="td-val">Blocchi (mBlock), Arduino</span>
+					</td>
+					<td data-label="mBot2">
+						<span class="td-val">Blocchi, Python, Arduino IDE</span>
+					</td>
+				</tr>
+			</tbody>
+		</table>
+	</div>
+
+	<h2 id="age-guides">3. Guide collegate</h2>
+	<p>
+		<a href="/it/robot-programmabile-8-anni/">Robot 8 anni</a> · <a href="/it/mbot-vs-mbot2/">mBot vs mBot2</a> ·{' '}
+		<a href="/it/regalo-natale-robot-educativo-2026/">Regali Natale robot</a>
+	</p>
+
+	<h2 id="faq">FAQ</h2>
+	<h3>Quale robot programmabile per età?</h3>
+	<p>A 5 anni, un robot senza schermo; verso 8 anni, mBot o un equivalente a blocchi; verso 10 anni, mBot2; a 12+, mBot2, un kit Arduino o un Raspberry Pi secondo il progetto.</p>
+	<h3>Serve Python subito?</h3>
+	<p>No. I blocchi Scratch o mBlock bastano all'inizio. Python diventa utile spesso tra 10 e 12 anni.</p>
+	<h3>mBot o mBot2?</h3>
+	<p>mBot per la prima robotica accessibile; mBot2 per Python, lo schermo e una longevità maggiore. La guida mBot vs mBot2 su questo sito aiuta a decidere.</p>
+	<h3>Come verificare il prezzo?</h3>
+	<p>Sulla scheda Amazon.it o del rivenditore, il giorno dell'acquisto. I prezzi indicativi cambiano e non li fissiamo qui.</p>
+	<h3>Quale budget realistico per un regalo?</h3>
+	<p>Contate il robot più accessori utili (batterie, contenitore). Verificate sempre il prezzo attuale sul rivenditore prima di ordinare.</p>
+</ItPost>

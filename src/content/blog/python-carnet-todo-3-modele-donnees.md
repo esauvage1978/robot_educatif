@@ -1,16 +1,12 @@
 ---
-title: "Carnet Todo Python (3/6) : modèle de données et opérations CRUD"
-headline: "Carnet Todo — fonctions Python pour ajouter, cocher et supprimer des tâches"
-description: "ajouter_tache, trouver par id, basculer fait, supprimer ; prochain_id cohérent. Projet python débutant orienté données, avant le menu CLI."
+title: "Carnet Todo Python (3/6) : modèle de données"
+description: "Carnet Todo en Python, partie 3 : ajouter une tâche, la retrouver par id, basculer fait et supprimer, en gardant prochain_id cohérent, dans un seul fichier."
 pubDate: 2026-03-29
-updatedDate: 2026-04-18
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.png"
+heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
 series: Carnet Todo
 seriesOrder: 3
-tags: ["Python", "Programmation", "Projet", "débutant", "JSON"]
+tags: ["Python", "Programmation", "Projet"]
 relatedLinks:
-  - title: "Sommaire — Carnet Todo"
-    href: "/programmation/carnet-todo/"
   - title: "Partie 2 — JSON"
     href: "/python-carnet-todo-2-lire-ecrire-json/"
   - title: "Partie 4 — menu CLI"
@@ -20,17 +16,8 @@ categories:
   - "Programmation"
   - "Carnet Todo"
   - "Projet"
-faqSchema:
-  - question: "Comment générer un id unique pour chaque nouvelle tâche ?"
-    answer: "Conserver un entier prochain_id dans le dictionnaire global, l’utiliser comme id de la nouvelle tâche puis l’incrémenter après ajout dans la liste taches."
-  - question: "Faut-il réordonner les id après une suppression ?"
-    answer: "Ce tutoriel garde des id croissants sans réutilisation pour simplifier ; réordonner est possible mais complique les références externes aux id."
-  - question: "Où brancher le menu utilisateur après ce chapitre ?"
-    answer: "Dans la partie 4 : boucle while avec options qui appellent ajouter_tache, basculer_fait et supprimer_tache sur le même dictionnaire chargé depuis le fichier JSON."
 ---
-Tu [charges et sauvegardes](/python-carnet-todo-2-lire-ecrire-json/) le dictionnaire global. Ce chapitre concentre la **logique métier** — le cœur d’un **projet données python** — sans encore polir le menu. Pour la qualité du code à long terme, des références type [**clean code Python**](https://www.amazon.fr/s?k=clean+code+python+livre&tag=manuso06-21) peuvent compléter ce tutoriel (partenaire).
-
-Liens utiles : [fonctions](/python-fonctions/), [listes et chaînes](/python-listes-et-chaines/), [sommaire Carnet Todo](/programmation/carnet-todo/).
+Tu [charges et sauvegardes](/python-carnet-todo-2-lire-ecrire-json/) le dictionnaire global. Ce chapitre concentre la **logique métier** sans encore polir le menu.
 
 ## 1. Ajouter une tâche
 
@@ -85,16 +72,10 @@ Les **id** des tâches restantes ne sont **pas** réutilisés (plus simple) ; `p
 2. Interdis les titres de plus de **200** caractères.
 3. Ajoute une fonction `reordonner_ids` (option avancée) : réattribue 1..n — réfléchis aux risques si un autre fichier référence les anciens id.
 
-## Résultat attendu
-
-Tu disposes de **fonctions testables** qui modifient le même `data` que tu chargeras depuis le JSON : prêt pour le [menu CLI](/python-carnet-todo-4-menu-cli/). Compare avec un jeu logique comme le [Puissance 4](/programmation/puissance-4/) : ici la complexité est dans les **structures** et la **cohérence des id**.
-
 ## Suite
 
-**Étape suivante :** [menu en ligne de commande (boucle while)](/python-carnet-todo-4-menu-cli/).  
-**Sommaire :** [Carnet Todo — page pilier](/programmation/carnet-todo/).
+[Partie 4 — Menu en ligne de commande (boucle while)](/python-carnet-todo-4-menu-cli/).
 
-## Matériel recommandé (partenaire Amazon)
+## Amazon (partenaire)
 
-- [Clean code / bonnes pratiques Python](https://www.amazon.fr/s?k=clean+code+python+livre&tag=manuso06-21)
-- [Python orienté objet — bases](https://www.amazon.fr/s?k=python+poo+livre+d%C3%A9butant&tag=manuso06-21)
+- Bonnes pratiques Python

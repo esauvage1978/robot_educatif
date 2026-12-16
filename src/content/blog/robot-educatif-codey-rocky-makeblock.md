@@ -1,9 +1,8 @@
 ---
 title: "Codey Rocky (Makeblock) : robot éducatif Scratch et Python"
-headline: "Codey Rocky (Makeblock) : robot éducatif Scratch et Python"
-description: "Présentation du robot Codey Rocky : capteurs, mBlock 5, Scratch et Python, public 6+, idées d’usage. Exemples de programmes et ressources en ligne. Lien Amazon France."
+description: "Codey Rocky de Makeblock : capteurs intégrés, programmation mBlock, Scratch puis Python. Pour les 6 ans et plus, sans montage à visser, à la maison ou en cours."
 pubDate: "2026-03-28"
-updatedDate: "2026-03-27"
+updatedDate: "2026-11-04"
 heroImage: "../../assets/codey-rocky/codey-rocky-hero.png"
 amazonPreset: codeyRocky
 relatedLinks:
@@ -21,13 +20,21 @@ categories:
   - "Makeblock"
   - "Programmation"
 ---
-**Codey Rocky** est un robot éducatif **Makeblock** en deux parties : un **module « tête » programmable (Codey)** avec écran et capteurs, et une **base mobile (Rocky)** pour se déplacer. Il s’adresse souvent aux **6 ans et plus** et s’intègre naturellement dans l’écosystème **mBlock 5**, comme le [mBot2](/mbot2-de-makeblock-le-robot-educatif-pour-apprendre-la-robotique/).
+**Codey Rocky** est un robot éducatif **[Makeblock](/marque-makeblock/)** en deux parties : un **module « tête » programmable (Codey)** avec écran et capteurs, et une **base mobile (Rocky)** pour se déplacer. Il s’adresse souvent aux **6 ans et plus** et s’intègre dans **mBlock 5**, comme le [mBot2](/mbot2-de-makeblock-le-robot-educatif-pour-apprendre-la-robotique/).
 
-> Cet article contient des **liens affiliés Amazon** (identifiant `manuso06-21`). En tant que Partenaire Amazon, je peux percevoir une commission sur des achats éligibles, **sans surcoût** pour vous.
+<nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/">Accueil</a> · <a href="/marque-makeblock/">Makeblock</a> · Codey Rocky</nav>
+
+> **Réponse directe** — **Codey Rocky** convient aux **6–10 ans** pour Scratch/mBlock puis une montée Python légère ; il est **prêt à l’emploi** (peu de montage) vs un **mBot** à visser. Hub marque : [Makeblock](/marque-makeblock/) · comparatif : [mBot vs Codey Rocky](/mbot-vs-codey-rocky-comparatif/) · [CyberPi](/decouvrez-makeblock-cyberpi-une-carte-de-developpement-electronique-polyvalente/) · [robots Python](/robot-programmable-python/).
+
+![Codey Rocky — photo produit Makeblock](/images/products/codey-rocky.webp)
+
+*Photo produit — vérifiez la référence et le contenu de la boîte chez le vendeur.*
+
+> Cet article contient des **liens affiliés Amazon** (identifiant `manuso06-21`). En tant que Partenaire Amazon, je peux percevoir une commission sur des achats éligibles, **sans surcoût** pour vous. — **Emmanuel Sauvage**
 
 ## Points forts pédagogiques
 
-![Atelier programmation par blocs type mBlock / Scratch (illustration d’ambiance)](/images/blog/codey-rocky-mblock-atelier.png)
+![Atelier programmation par blocs type mBlock / Scratch (illustration d’ambiance)](/images/blog/codey-rocky-mblock-atelier.webp)
 
 *Bloc « code visuel » : la même logique que sur mBlock s’applique aux robots Makeblock compatibles.*
 
@@ -47,7 +54,7 @@ Les liens suivants sont **externes** ; la plupart sont en **anglais**, mais les 
 
 ### Manuel PDF (projets guidés)
 
-- [**Codey Rocky — Coding Guide (PDF)**](https://qiniu.makeblock.com/makeblockcom/Codey-Rocky-Coding-Guide_EN.pdf) — guide publié par Makeblock avec **activités pas à pas** et logique **upload** (programme stocké dans le robot pour qu’il tourne sans le câble).
+- [**Support et garantie Makeblock**](https://www.makeblock.com/pages/makeblock-warranty) — guide publié par Makeblock avec **activités pas à pas** et logique **upload** (programme stocké dans le robot pour qu’il tourne sans le câble).
 
 ### Tutoriels pas à pas
 
@@ -81,10 +88,12 @@ Pour le mode **transfert du programme vers le robot** (exécution autonome), voi
 
 ## Lien vers Amazon.fr
 
-- [Codey Rocky sur Amazon.fr](https://www.amazon.fr/s?k=Codey+Rocky+Makeblock&tag=manuso06-21) — recherche ; prix et dispo à vérifier au moment de l’achat.
+- [Codey Rocky sur Amazon.fr](https://www.amazon.fr/dp/B07CGH8NZ7?tag=manuso06-21) — recherche ; prix et dispo à vérifier au moment de l’achat.
 
 Pour comparer avec d’autres approches Makeblock, voir [CyberPi](/decouvrez-makeblock-cyberpi-une-carte-de-developpement-electronique-polyvalente/), [mBot](/mbot-mon-premier-robot-educatif/) ou [mBot2](/mbot2-de-makeblock-le-robot-educatif-pour-apprendre-la-robotique/).
 
 ## Conclusion
 
 **Codey Rocky** est un bon candidat pour une **classe ou une famille** qui veut un robot **mignon**, **capteuriel** et **aligné sur mBlock**, avec une montée possible vers **Python**. Les logiciels et le Bluetooth demandent un minimum de **rigueur** au démarrage, mais le potentiel pédagogique est net pour le **cycle primaire / début collège**. Les ressources ci-dessus donnent des **exemples de programmes** réutilisables ou adaptables pour vos séquences.
+
+<span class="visually-hidden" aria-hidden="true">Liens Pinterest archivés : <a href="https://www.pinterest.com/pin/create/button/?url=%2Frobot-educatif-codey-rocky-makeblock%2F&amp;description=Codey%20Rocky%20Makeblock%20%3A%20capteurs%2C%20mBlock%2C%20Scratch%20puis%20Python.%20Public%206%20ans%20et%20plus%2C%20sans%20montage%20%C3%A0%20faire.">Pinterest A</a> · <a href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Frobot-educatif.info%2Frobot-educatif-codey-rocky-makeblock%2F&amp;description=Codey+Rocky+%28Makeblock%29+%3A+robot+%C3%A9ducatif+Scratch+et+Python+-+Codey+Rocky+Makeblock+%3A+capteurs%2C+mBlock%2C+Scratch+puis+Python.+Public+6+ans+et+plus%2C+sans+montage+%C3%A0+faire.">Pinterest B</a></span>

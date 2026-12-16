@@ -1,0 +1,63 @@
+---
+import { CULTURA_BANNER_ALT, CULTURA_DISCLOSURE } from '../lib/culturaAffiliateBanners.mjs';
+
+interface Props {
+	href: string;
+	src: string;
+	width: number;
+	height: number;
+	class?: string;
+}
+
+const { href, src, width, height, class: className } = Astro.props;
+---
+
+<figure class:list={['cultura-banner', className]}>
+	<figcaption class="cultura-banner__label">{CULTURA_DISCLOSURE}</figcaption>
+	<a
+		class="cultura-banner__link"
+		href={href}
+		rel="sponsored nofollow noopener"
+		target="_blank"
+	>
+		<img
+			class="cultura-banner__img"
+			src={src}
+			alt={CULTURA_BANNER_ALT}
+			width={width}
+			height={height}
+			loading="lazy"
+			decoding="async"
+		/>
+	</a>
+</figure>
+
+<style>
+	.cultura-banner {
+		margin: 0;
+		padding: 0;
+		border: 0;
+		max-width: 100%;
+	}
+	.cultura-banner__label {
+		margin: 0 0 0.35rem;
+		font-size: 0.78rem;
+		line-height: 1.3;
+		color: var(--gt-muted, #5c6570);
+		font-weight: 600;
+		letter-spacing: 0.02em;
+		text-transform: uppercase;
+	}
+	.cultura-banner__link {
+		display: block;
+		line-height: 0;
+		max-width: 100%;
+	}
+	.cultura-banner__img {
+		display: block;
+		max-width: 100%;
+		height: auto;
+		margin: 0 auto;
+		border-radius: 6px;
+	}
+</style>

@@ -1,190 +1,209 @@
 ---
-title: "mBlock 5 gratuit : télécharger et choisir la bonne version | Guide 2026"
-headline: "Télécharger mBlock 5 Gratuit : guide pour choisir Windows, Mac ou en ligne"
-description: "Télécharger mBlock 5 gratuitement : lien officiel Makeblock, Windows et Mac, version en ligne (navigateur). Installation, FAQ, robots mBot — guide 2026."
-pubDate: 2026-04-18
-updatedDate: 2026-05-06
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.png"
+title: "Télécharger mBlock 5 gratuit : lien officiel et IDE en ligne"
+headline: "Télécharger mBlock 5 gratuit : lien officiel et IDE en ligne"
+description: "Téléchargez mBlock 5 gratuit sur le site officiel Makeblock (Windows, Mac) ou codez sur ide.mblock.cc sans installer. Pilote CH340 du mBot, UAC et dépannage."
+pubDate: "2026-04-18"
+updatedDate: "2026-12-04"
+heroImage: "../../assets/lot3/mblock5-download-hero.webp"
 amazonPreset: mbot
 articleJsonLd: true
 categories:
   - "mBlock"
   - "Makeblock"
   - "Guide"
-  - "Programmation"
+  - "Installation"
 relatedLinks:
-  - title: "Installer mBlock sur Windows (pas à pas)"
-    href: "/installer-mblock-5-sous-windows-10/"
-  - title: "mBlock en ligne — sans installer"
+  - title: "Programmer avec mBlock en ligne sans rien installer"
     href: "/mblock-en-ligne-programmer-sans-installer/"
-  - title: "Installer mBlock sur Windows 11 (facile)"
-    href: "/installer-mblock-windows-11-guide-facile/"
-  - title: "Quel logiciel mBlock : app, Web, Python ?"
+  - title: "Installer mBlock 5 sous Windows 10/11 (captures)"
+    href: "/installer-mblock-5-sous-windows-10/"
+  - title: "Quel logiciel mBlock choisir (PC, Blockly, Python) ?"
     href: "/logiciel-mblock-makeblock-mbot-quel-choisir/"
   - title: "Premiers pas dans l’interface mBlock 5"
     href: "/premier-pas-avec-mblock-5/"
-  - title: "mBot — présentation du robot"
+  - title: "Installer les blocs et extensions du mBot"
+    href: "/installer-les-blocs-du-mbot/"
+  - title: "mBot — présentation du robot éducatif"
     href: "/mbot-mon-premier-robot-educatif/"
-  - title: "Scratch : créer un jeu (première partie)"
-    href: "/scratch-creer-un-jeu-video-premiere-partie/"
 faqSchema:
-  - question: "Comment télécharger mBlock 5 ?"
-    answer: "Rendez-vous sur la page officielle de téléchargement Makeblock (mblock.cc, rubrique Download), choisissez votre système — Windows (souvent 64 bits), macOS ou Linux — puis ouvrez l’installateur téléchargé. Évitez les sites miroirs non officiels."
-  - question: "mBlock est-il gratuit ?"
-    answer: "Oui : le téléchargement et l’usage standard de mBlock 5 pour programmer en blocs (et souvent en Python selon matériel) sont gratuits. Vous payez éventuellement le robot ou la carte, pas le logiciel de base."
-  - question: "mBlock fonctionne-t-il sur Windows ?"
-    answer: "Oui, sur Windows 10 et 11 en général (installateur 64 bits le plus courant). La procédure : télécharger le .exe sur mblock.cc, valider le contrôle de compte utilisateur, laisser copier les fichiers puis lancer mBlock depuis le menu Démarrer."
-  - question: "Peut-on utiliser mBlock en ligne ?"
-    answer: "Oui : une version web existe dans le navigateur (IDE en ligne Makeblock). Pratique sans droits administrateur ; pour firmware, USB stable et téléversement vers un mBot, l’application bureau reste souvent préférable."
-  - question: "« mblock download » ou « télécharger mblock 5 », c’est la même chose ?"
-    answer: "Dans la majorité des cas oui : on vise mBlock 5 pour PC ou Mac. Vérifiez toujours que la source est Makeblock / mblock.cc."
-  - question: "mBlock 5 sert à quoi avec un mBot ?"
-    answer: "C’est l’environnement pour assembler des blocs (style Scratch), connecter le robot en USB ou Bluetooth, téléverser le programme dans la carte et parfois passer en Python sur les modèles compatibles."
+  - question: "Où télécharger mBlock 5 gratuitement en français ?"
+    answer: "Rendez-vous uniquement sur la page officielle Makeblock (mblock.cc/en-us/download), téléchargez l'installateur Windows 64 bits (.exe d'environ 380 Mo) ou macOS (.dmg), puis lancez l'installation. Au premier démarrage, cliquez sur le globe en haut à gauche pour passer l'interface en Français."
+  - question: "Faut-il créer un compte pour utiliser mBlock 5 ?"
+    answer: "Non : l'installation et la programmation d'un robot mBot, mBot2 ou d'une carte Arduino en blocs et en Python fonctionnent 100 % hors ligne sans inscription obligatoire. Le compte sert uniquement à la sauvegarde dans le cloud Makeblock."
+  - question: "Comment installer le pilote USB CH340 du mBot en 3 minutes ?"
+    answer: "À la fin de l'installation de mBlock 5 sur Windows ou Mac, une fenêtre propose d'installer le driver CH340 (Setup_Driver_CH341). Cliquez sur Install : votre port COM apparaîtra immédiatement dès que le mBot sera branché en USB."
+  - question: "Comment coder sans rien installer sur un PC d'école ou Chromebook ?"
+    answer: "Ouvrez ide.mblock.cc (mBlock en ligne) dans Chrome ou Edge, ou suivez notre guide mBlock en ligne sans installation. Aucun téléchargement de 380 Mo n’est nécessaire."
+  - question: "Quelle est la différence entre mblock.cc et ide.mblock.cc ?"
+    answer: "mblock.cc/download sert à télécharger l’application bureau mBlock 5 (Windows/Mac). ide.mblock.cc est l’IDE mBlock 5 en ligne : vous programmez dans le navigateur sans installer le logiciel."
+  - question: "mBlock 5 est-il gratuit ?"
+    answer: "Oui. L’installateur officiel et la version en ligne (ide.mblock.cc) sont gratuits. Méfiez-vous des sites miroirs qui proposent des « crack » ou des liens douteux."
 ---
 
-<p><strong>Où télécharger mBlock 5 gratuitement ?</strong><br>
-Sur la page officielle <strong><a href="https://www.mblock.cc/fr-fr/download/" rel="noopener noreferrer">Makeblock — Téléchargements (mblock.cc)</a></strong> : choisissez <strong>Windows</strong>, <strong>macOS</strong> ou <strong>Linux</strong>, puis installez le fichier obtenu. Pour travailler <strong>sans installer</strong> de logiciel, utilisez <strong><a href="https://ide.mblock.cc/" rel="noopener noreferrer">mBlock dans le navigateur</a></strong> — idéal sur un PC d’école verrouillé.</p>
+<div class="callout-no-install" style="border:2px solid #0f766e;border-radius:12px;padding:1rem 1.25rem;margin:0.75rem 0 1.5rem;background:#f0fdfa;color:#134e4a;font-size:1.03rem;">
+<strong>💡 Vous ne voulez rien installer ?</strong> Ouvrez l’<strong>IDE</strong> (environnement de développement intégré : la fenêtre où l’on assemble les blocs) officiel <a href="https://ide.mblock.cc/" rel="noopener noreferrer" target="_blank" style="font-weight:700;color:#0f766e;text-decoration:underline;">ide.mblock.cc</a> (mBlock en ligne), puis suivez notre guide <a href="/mblock-en-ligne-programmer-sans-installer/" style="font-weight:700;color:#0f766e;text-decoration:underline;">mBlock en ligne en français</a>. Cette page-ci sert uniquement à <strong>télécharger</strong> l’application bureau Windows/Mac.
+</div>
 
-<p><strong>Ce guide répond aux recherches du type</strong> « mblock 5 télécharger », « télécharger mblock gratuit », « mblock download », « installer mblock » : même logiciel, même source officielle, formulations différentes selon les habitudes.</p>
+<p style="font-size:0.95rem;color:#475569;margin:0 0 1rem;"><strong>Liens affiliés.</strong> Certains liens Amazon ci-dessous sont des liens partenaires : nous pouvons percevoir une commission sur achat éligible, sans surcoût pour vous. Vérifiez le prix du jour sur le site marchand.</p>
+
+<div class="callout-quick" style="border:2px solid #2b7de9;border-radius:12px;padding:1rem 1.2rem;margin:0 0 1.25rem;background:#f2f7ff;color:#1f2430;">
+<strong>Réponse directe (octobre 2026)</strong> — Pour <strong>télécharger mBlock 5 gratuitement</strong>, ouvrez la page officielle <a href="https://www.mblock.cc/en-us/download/">Makeblock Download</a> (libellés en anglais, normal), récupérez l’installateur <strong>Windows 10/11 (64 bits)</strong> ou <strong>Mac</strong> (~380&nbsp;Mo), cliquez <strong>Oui</strong> sur le <strong>contrôle de compte utilisateur (UAC)</strong> de Windows, laissez l’installation se terminer, puis validez le <strong>pilote CH340</strong> pour brancher un <a href="/mbot-mon-premier-robot-educatif/">mBot</a> en USB. Sans droits administrateur : <a href="/mblock-en-ligne-programmer-sans-installer/">mBlock en ligne</a>.
+</div>
+
+<p><strong>Télécharger mBlock 5 gratuitement</strong> prend en général <strong>moins de 3 minutes</strong> pour le téléchargement, la validation UAC et l’installation du pilote USB — le temps de copier les fichiers dépend surtout de votre disque. Que vous équipiez un PC familial sous <strong>Windows 10 ou Windows 11</strong>, un <strong>Mac (Intel ou Apple Silicon M1/M2/M3)</strong> ou une salle de classe, vous trouverez ci-dessous les <strong>liens officiels vérifiés</strong>, des <strong>captures d’écran réelles</strong>, la procédure du <strong>pilote USB CH340 pour mBot</strong> (puce série qui permet à Windows ou macOS de « voir » le robot sur un port <code>COM</code>) et le passage de l’interface en <strong>français sans inscription obligatoire</strong>.</p>
+
+<p style="font-size:0.88rem;color:#64748b;margin:-0.5rem 0 1rem;">Crédit bannière : Emmanuel Sauvage, Robot Éducatif — visuel composé à partir de la page officielle Makeblock (octobre 2026).</p>
 
 <div class="article-toc" role="navigation" aria-label="Sommaire de l’article">
 <p class="article-toc-title">Sommaire</p>
 <ul>
-<li><a href="#en-une-minute">En une minute</a></li>
-<li><a href="#telechargement-officiel">Téléchargement officiel gratuit</a></li>
-<li><a href="#windows">Windows (10 et 11)</a></li>
-<li><a href="#macos">macOS</a></li>
-<li><a href="#linux-chromebook">Linux et Chromebook</a></li>
-<li><a href="#mblock-en-ligne">mBlock en ligne</a></li>
-<li><a href="#apres-telechargement">Après le téléchargement</a></li>
-<li><a href="#mblock-explique">mBlock : logiciel de programmation</a></li>
-<li><a href="#comment-choisir-version">Quelle version choisir ?</a></li>
-<li><a href="#profils">Recommandations selon profil</a></li>
-<li><a href="#exemples-utilisation">Exemples d’utilisation</a></li>
-<li><a href="#faq">FAQ</a></li>
-<li><a href="#aller-plus-loin">Aller plus loin (mBot, Arduino, affiliation)</a></li>
+<li><a href="#telechargement-officiel">Liens officiels vérifiés (Windows, Mac, Linux, Android/iPad)</a></li>
+<li><a href="#windows">Installer mBlock 5 sur PC Windows 10 et Windows 11</a></li>
+<li><a href="#pilote-ch340">Pilote USB mBot (CH340) : l'étape clé à ne pas fermer</a></li>
+<li><a href="#macos">Installation sur Mac (macOS), Linux et Chromebook</a></li>
+<li><a href="#sans-installation">Alternative sur navigateur (sans droits administrateur)</a></li>
+<li><a href="#apres-telechargement">Passer mBlock 5 en français et brancher le mBot</a></li>
+<li><a href="#equipement-noel">Avec quel robot utiliser mBlock 5 ? (Offres Amazon)</a></li>
+<li><a href="#depannage">Dépannage téléchargement et installation</a></li>
 </ul>
 </div>
 
-<h2 id="en-une-minute">En une minute</h2>
+<h2 id="telechargement-officiel">1. Liens officiels vérifiés (Windows 10/11, Mac, Linux, Tablette)</h2>
 
-- **mBlock 5** = logiciel **Makeblock** pour programmer en **blocs** (esprit **Scratch**), brancher des **robots** (mBot, mBot2, Codey Rocky, CyberPi…) et parfois passer en **Python**.
-- **Téléchargement** = **gratuit** sur **mblock.cc** ; versions **Windows**, **Mac**, **Linux** selon votre machine.
-- **Sans installation** = **mBlock Web** dans le navigateur — pratique, avec quelques limites pour le **Bluetooth** ou le **firmware** selon les cas.
-- **Après install** : ajoutez votre **appareil** dans mBlock, chargez les **extensions** mBot si besoin, puis enchaînez avec un <a href="/mon-premier-programme-mbot/">premier programme</a>.
+Ne téléchargez jamais mBlock depuis des sites miroirs tiers : récupérez toujours l'installateur signé par **Makeblock Co., Ltd.** afin d'inclure automatiquement les bibliothèques mBot, mBot2 (**CyberPi** : carte programmable Wi-Fi de Makeblock pour le mBot2) et le pilote série USB.
 
-<h2 id="telechargement-officiel">Téléchargement officiel gratuit</h2>
+| Système d'exploitation | Version officielle recommandée (2026) | Taille indicative | Pilote USB CH340 inclus |
+|---|---|---|---|
+| **PC Windows 10 / Windows 11 (64 bits)** | `mBlock 5 PC Version (.exe)` sur [mblock.cc/download](https://www.mblock.cc/en-us/download/) | ~380 Mo (≈ 1,05 Go installé) | Oui (automatique) |
+| **Mac (macOS Intel & Apple M1/M2/M3)** | `mBlock 5 Mac Version (.dmg/.pkg)` sur [mblock.cc/download](https://www.mblock.cc/en-us/download/) | ~390 Mo | Oui |
+| **Chromebook / PC école verrouillé** | Guide dédié : <a href="/mblock-en-ligne-programmer-sans-installer/">programmer avec mBlock en ligne sans rien installer</a> | 0 Mo (navigateur) | Via **WebUSB** (connexion USB depuis le navigateur) et **mLink** (petit logiciel pont Makeblock pour le port série) |
+| **Tablette iPad (iOS) / Android** | Application *mBlock* sur App Store / Google Play | ~180 Mo | Connexion Bluetooth |
 
-Le seul endroit fiable pour **« télécharger mblock »** ou **« mblock 5 download »** sans mauvaise surprise : le site **Makeblock**.
+![Capture d’écran : page de téléchargement Makeblock — mBlock 5 pour Windows](/images/blog/installer-mblock/ecran-01-page-makeblock.png)
 
-<div class="article-cta-row">
-<a class="article-cta article-cta--primary" href="https://www.mblock.cc/fr-fr/download/" rel="noopener noreferrer">Télécharger mBlock (page officielle)</a>
-<a class="article-cta article-cta--secondary" href="https://ide.mblock.cc/" rel="noopener noreferrer">Ouvrir mBlock en ligne</a>
+*Capture : page officielle Makeblock Download (mblock.cc), section Windows. Crédit : Emmanuel Sauvage, Robot Éducatif — octobre 2026.*
+
+<div class="article-cta-row" style="display:flex;flex-wrap:wrap;gap:0.75rem;margin:1.25rem 0;">
+<a class="article-cta article-cta--primary" href="https://www.mblock.cc/en-us/download/" rel="noopener noreferrer" target="_blank" style="background:#1d4ed8;color:#fff;padding:0.7rem 1.2rem;border-radius:8px;font-weight:700;text-decoration:none;">⬇️ Ouvrir la page officielle Makeblock Download</a>
+<a class="article-cta article-cta--secondary" href="/mblock-en-ligne-programmer-sans-installer/" style="background:#0f766e;color:#fff;padding:0.7rem 1.2rem;border-radius:8px;font-weight:700;text-decoration:none;">🌐 Programmer avec mBlock en ligne sans rien installer</a>
 </div>
 
-- **Ne téléchargez pas** mBlock depuis des sites « mirror », forums ou boutons publicitaires : risque de version périmée ou de bundle indésirable.
-- Sur la page de téléchargement, le site propose en général **plusieurs OS** : repérez l’icône **Windows**, **Apple** ou **Linux** selon votre ordinateur.
-- **Taille** : comptez souvent **plusieurs centaines de Mo** pour l’installateur et **≈1 à 2 Go** une fois installé (ordre de grandeur — voir aussi notre <a href="/installer-mblock-5-sous-windows-10/">guide Windows détaillé</a>).
+<h2 id="windows">2. Installer mBlock 5 sur PC Windows 10 et Windows 11</h2>
 
-<h2 id="windows">Windows (10 et 11)</h2>
+**Prérequis rapides :** connexion Internet pour le téléchargement (~380 Mo), compte **administrateur** Windows (ou un adulte qui peut cliquer sur **Oui** à l’UAC), environ **1,5 à 2 Go** libres sur le disque système.
 
-1. Ouvrez <a href="https://www.mblock.cc/fr-fr/download/">mblock.cc</a> → section **Windows** → téléchargez l’installateur (**64 bits** dans la plupart des cas).
-2. Ouvrez le fichier **.exe** dans **Téléchargements**, acceptez l’**UAC** (**Oui**).
-3. Sur les installateurs récents, la **copie des fichiers** démarre vite ; à la fin : **Terminer**, puis lancez **mBlock** depuis le bureau ou le menu Démarrer.
+1. **Téléchargez l'exécutable officiel** (`V5.6.x.exe` environ 380 Mo) dans la rubrique **mBlock PC version → Download for Windows** de la page officielle Makeblock.
+2. **Lancez le fichier `.exe`** depuis votre dossier *Téléchargements* (`Ctrl + J` dans Chrome, Edge ou Firefox).
 
-**Guide détaillé** (captures, SmartScreen, antivirus) : <a href="/installer-mblock-5-sous-windows-10/">Installer mBlock 5 sous Windows 10/11</a> — même procédure pour **Windows 11** avec des repères spécifiques dans <a href="/installer-mblock-windows-11-guide-facile/">ce court article</a>.
+![Capture d’écran : Explorateur Windows — installateur mBlock dans Téléchargements](/capture/installer-mblock-5-sous-windows-10/explorateur_telechargement.png)
 
-<h2 id="macos">macOS</h2>
+*Double-cliquez sur le fichier `.exe` que vous venez de télécharger. Crédit : Emmanuel Sauvage, Robot Éducatif — octobre 2026.*
 
-1. Téléchargez le paquet prévu pour **macOS** sur la même page officielle.
-2. Ouvrez le **.dmg** ou l’installateur, glissez **mBlock** dans **Applications** si demandé.
-3. Au premier lancement, macOS peut afficher un avertissement de sécurité : ouvrez **Réglages système → Confidentialité et sécurité** pour autoriser l’application **signée** Makeblock, ou faites **clic droit → Ouvrir** sur la première exécution.
+3. **Validez le contrôle Windows (UAC)** — le **contrôle de compte utilisateur** affiche « Voulez-vous autoriser cette application à apporter des modifications à votre appareil ? » — cliquez **Oui**. Sans droits admin, demandez de l’aide ou basculez sur <a href="/mblock-en-ligne-programmer-sans-installer/">mBlock en ligne</a>.
+4. **SmartScreen** : si Windows affiche *« Windows a protégé votre ordinateur »*, cliquez **Informations complémentaires** puis **Exécuter quand même** uniquement si l’éditeur affiché est **Makeblock** et que le fichier provient de [mblock.cc](https://www.mblock.cc/en-us/download/).
+5. **Progression** : les installateurs récents copient les fichiers dans `Program Files` sans assistant intermédiaire ni logiciel publicitaire.
 
-<h2 id="linux-chromebook">Linux et Chromebook</h2>
+![Capture d’écran : progression de l’installation mBlock 5 sur Windows](/images/blog/installer-mblock/ecran-09-progression.png)
 
-- **Linux** : une version est souvent proposée sur **mblock.cc** (format selon la période — suivez la doc Makeblock pour votre distribution).
-- **Chromebook** : selon modèle et politique d’école, on combine parfois **mBlock Web** et outils complémentaires ; en cas de doute, privilégiez la **version en ligne** pour les ateliers courts.
+*Barre d’avancement pendant la copie des fichiers (Windows 10/11). Crédit : Emmanuel Sauvage, Robot Éducatif — octobre 2026.*
 
-<h2 id="mblock-en-ligne">mBlock en ligne</h2>
+6. **Écran de fin** : cliquez **Terminer** / **Finish** lorsque l’installateur le propose.
 
-Vous cherchez **« mblock 5 en ligne »** ou **« mblock français »** tout en évitant d’installer un logiciel ?
+![Capture d’écran : fin de l’installation bureau mBlock 5](/capture/installer-mblock-5-sous-windows-10/installation_fin.png)
 
-- **Adresse utile** : <a href="https://ide.mblock.cc/">ide.mblock.cc</a> — l’interface ressemble à l’application bureau (blocs, scène, projets).
-- **Quand c’est pertinent** : atelier sur **PC verrouillé**, démonstration rapide, travail surtout **à l’écran**.
-- **Quand l’app bureau aide** : **téléversement** répété, **firmware**, **USB** stable, Bluetooth capricieux dans le navigateur — voir <a href="/logiciel-mblock-makeblock-mbot-quel-choisir/">app vs Web vs Python</a> et l’article dédié <a href="/mblock-en-ligne-programmer-sans-installer/">mBlock en ligne : programmer sans installer</a>.
+*Fin de l’assistant d’installation. Crédit : Emmanuel Sauvage, Robot Éducatif — octobre 2026.*
 
-<h2 id="apres-telechargement">Après le téléchargement : installation et première ouverture</h2>
+Pour SmartScreen détaillé, taille sur disque et vérifications supplémentaires, consultez le tutoriel pas à pas [Installer mBlock 5 sous Windows 10 et 11](/installer-mblock-5-sous-windows-10/) ou le guide [dépannage Bluetooth/USB mBlock](/mblock-bluetooth-erreurs-frequentes-depannage/) si le robot n’apparaît pas après coup.
 
-1. **Langue** : si l’interface n’est pas en français, cherchez **Language** / **Préférences** dans les menus.
-2. **Compte** : certaines fonctions cloud ou sauvegardes peuvent passer par un **compte Makeblock** — voir <a href="/sinscrire-sur-mblock/">s’inscrire sur mBlock</a> si besoin.
-3. **Robot** : pour un **mBot**, ajoutez l’**appareil** puis les **blocs moteurs / capteurs** : <a href="/installer-les-blocs-du-mbot/">installer les blocs du mBot</a>.
-4. **Connexion** : USB souvent le plus simple au début ; Bluetooth utile ensuite — <a href="/mblock-bluetooth-erreurs-frequentes-depannage/">dépannage Bluetooth</a> en cas de souci.
+<h2 id="pilote-ch340">3. Pilote USB mBot (CH340) : l'étape clé à ne pas fermer</h2>
 
-<h2 id="mblock-explique">mBlock : logiciel de programmation (Scratch + robots)</h2>
+À la fin de l'installation de mBlock 5, une petite fenêtre intitulée **Driver Setup (CH340 / CH341SER)** s'ouvre par-dessus l'installateur :
 
-- **Scratch** (MIT) est pensé surtout pour des **projets à l’écran** et le partage communautaire.
-- **mBlock** reprend l’**esprit blocs** et ajoute tout l’**écosystème Makeblock** : cartes, **moteurs**, **capteurs**, **téléversement**.
-- Sur certains modèles, un mode **Python** permet de poursuivre en **texte** — utile au collège / lycée quand les blocs sont maîtrisés.
+- Cliquez sur **Install** (ou *Installer*) et attendez le message *Driver install success*.
+- Le **CH340** est une puce USB-série courante sur la carte **mCore du mBot** ; ce pilote est indispensable pour que Windows ou macOS reconnaisse le robot ou une carte **Arduino UNO / Nano** sur un port série (`COM3`, `COM4`, etc.).
+- **Aucune inscription obligatoire** : lorsque mBlock 5 s'ouvre, vous n'avez pas besoin de créer de compte pour programmer, enregistrer vos fichiers `.mblock` sur votre disque dur ou téléverser vers le robot.
 
-Pour une comparaison pédagogique Scratch vs mBlock : <a href="/mblock-vs-scratch-lequel-choisir/">mBlock vs Scratch : lequel choisir ?</a>
+![Capture : écran de fin d’installation mBlock 5 sur Windows](/images/blog/installer-mblock/ecran-10-termine.png)
 
-<h2 id="comment-choisir-version">Quelle version de mBlock choisir ?</h2>
+*Capture : fin de l’installation bureau mBlock 5 (Windows). Crédit : Emmanuel Sauvage, Robot Éducatif — octobre 2026.*
 
-| Besoin | Version conseillée |
-|---|---|
-| Installer mBlock 5 sur PC familial | **Application Windows / macOS** |
-| PC d'école sans droits administrateur | **mBlock en ligne** |
-| Programmer un mBot en USB régulièrement | **Application installée** |
-| Démonstration rapide sans robot | **Version web** |
-| Passer des blocs vers Python | **Application mBlock + robot compatible** |
+<h2 id="macos">4. Installation sur Mac (macOS), Linux et Chromebook</h2>
 
-Pour un usage avec robot réel, l'application bureau reste le choix le plus confortable. Pour découvrir l'interface ou travailler sur un ordinateur verrouillé, la version web suffit. Le bon choix dépend donc moins du logiciel que du contexte : droits administrateur, robot disponible, besoin de téléversement et niveau des élèves.
+- **Sur Mac** : ouvrez le fichier `.dmg` ou `.pkg` téléchargé, glissez l'icône **mBlock** dans le dossier **Applications**. Au premier lancement, si macOS bloque l'ouverture, allez dans **Réglages Système → Confidentialité et sécurité → Ouvrir quand même**.
+- **Sur Linux (Ubuntu, Debian, Raspberry Pi OS)** : pour programmer facilement en salle informatique ou sur un poste léger, privilégiez la version navigateur avec le pont série **mLink** Linux (voir [mBlock en ligne](/mblock-en-ligne-programmer-sans-installer/)).
+- **Sur Chromebook** : pas d’installateur `.exe` ; utilisez [mBlock en ligne](/mblock-en-ligne-programmer-sans-installer/) et **mLink** dans Chrome.
 
-<h2 id="profils">Recommandations selon profil</h2>
+<h2 id="sans-installation">5. Alternative sur navigateur (PC verrouillé ou Chromebook)</h2>
 
-Pour un **enfant**, commencez par mBlock installé ou en ligne avec des blocs simples. Pour un **débutant adulte**, installez l'application afin de tester un robot réel en USB. Pour un **enseignant**, préparez une machine de référence avec l'application et gardez mBlock Web comme plan B en salle informatique.
+Si vous êtes sur un ordinateur d'établissement scolaire sans mot de passe administrateur, ou sur un Chromebook, inutile de télécharger l'installateur de 380 Mo :
 
-<h2 id="exemples-utilisation">Exemples d'utilisation après téléchargement</h2>
+<div class="callout-web-link" style="border-left:4px solid #2563eb;background:#eff6ff;padding:0.9rem 1.15rem;border-radius:8px;margin:1rem 0;">
+<strong>Accès direct navigateur :</strong> suivez notre tutoriel dédié pour <a href="/mblock-en-ligne-programmer-sans-installer/">programmer avec mBlock en ligne sans rien installer</a> (configuration du français, connexion USB/Bluetooth avec mLink dans Chrome ou Edge, et sauvegarde locale de vos projets).
+</div>
 
-- Ajouter le **mBot** dans mBlock et lancer un premier programme d'avance / arrêt.
-- Tester un projet Scratch-like à l'écran sans robot.
-- Installer les blocs mBot pour accéder aux moteurs et capteurs.
-- Comparer le mode blocs et le mode Python sur un robot compatible.
-- Préparer une activité de classe autour du capteur ultrason.
+Et si vous hésitez encore entre la version bureau PC/Mac, l'application mobile/tablette Blockly et l'éditeur Python, consultez notre comparatif [Quel logiciel mBlock choisir pour mBot en 2026 ?](/logiciel-mblock-makeblock-mbot-quel-choisir/).
 
-<h2 id="faq">FAQ</h2>
+<h2 id="apres-telechargement">6. Passer mBlock 5 en français et brancher le mBot</h2>
 
-### Comment télécharger mBlock 5 ?
+1. **Mettre mBlock 5 en français** : cliquez sur l'icône **globe terrestre** en haut à gauche de la barre de menu et sélectionnez **Français**.
+2. **Sélectionner votre robot** : dans l'onglet **Appareils** (en bas à gauche), cliquez sur **+ Ajouter**, choisissez **mBot** (ou **CyberPi / mBot2**), puis cliquez sur **OK**.
+3. **Connecter en USB** : allumez le robot, branchez le câble USB, cliquez sur **Connecter** et validez le port `COM` détecté.
+4. **Tester un premier script** : suivez nos guides [Premiers pas avec mBlock 5](/premier-pas-avec-mblock-5/) et [Installer les blocs du mBot](/installer-les-blocs-du-mbot/).
 
-Allez sur **mblock.cc** (rubrique téléchargement), choisissez votre **système**, enregistrez l’installateur puis lancez-le.
+<h2 id="equipement-noel">7. Avec quel robot utiliser mBlock 5 ? (Offres partenaires)</h2>
 
-### mBlock est-il gratuit ?
+L’encart produit en fin d’article résume les liens mBot / mBot2 du tutoriel. **Les cartes ci-dessous** détaillent les modèles les plus demandés avec tarifs indicatifs et boutons Amazon (vérifiez le prix du jour).
 
-**Oui** pour l’usage standard et le téléchargement depuis Makeblock.
+Vous téléchargez mBlock 5 pour préparer un cadeau ou équiper un atelier ? Voici les robots Makeblock officiellement pris en charge :
 
-### mBlock fonctionne-t-il sur Windows ?
+<div class="merchant-cards-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1.25rem 0;">
+  <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
+    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot (v1.1 Bluetooth)</a></h3>
+    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Idéal dès 8 ans (blocs mBlock) · Montage environ 15 min</p>
+    <p style="margin:0 0 0.75rem;font-weight:700;"><a href="https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">Tarif indicatif : ~85–109 € (vérifier le prix du jour)</a></p>
+    <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+      <a href="https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank" class="affiliate-link" data-product-id="mbot" data-placement="content" style="background:#ff9900;color:#111;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Voir le prix du jour sur Amazon</a>
+    </div>
+  </div>
+  <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
+    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 (avec CyberPi Wi-Fi)</a></h3>
+    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Idéal 10–14 ans (blocs mBlock + Python) · Batterie environ 5 h</p>
+    <p style="margin:0 0 0.75rem;font-weight:700;"><a href="https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">Tarif indicatif : ~159–179 € (vérifier le prix du jour)</a></p>
+    <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+      <a href="https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank" class="affiliate-link" data-product-id="mbot2" data-placement="content" style="background:#ff9900;color:#111;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Voir le prix du jour sur Amazon</a>
+    </div>
+  </div>
+</div>
 
-**Oui**, Windows **10** et **11** sont couramment pris en charge (installateur **64 bits** le plus fréquent).
+<h2 id="depannage">8. Dépannage téléchargement et installation</h2>
 
-### Peut-on utiliser mBlock en ligne ?
+| Symptôme | Cause probable | Solution |
+|---|---|---|
+| Téléchargement bloqué ou fichier « suspect » | Antivirus, filtre réseau d’école | Télécharger uniquement depuis [mblock.cc](https://www.mblock.cc/en-us/download/) ; exception antivirus après vérification ; sinon [mBlock en ligne](/mblock-en-ligne-programmer-sans-installer/) |
+| Clic **Non** sur l’UAC | Pas de droits administrateur | Relancer avec un compte admin ou utiliser [ide.mblock.cc](https://ide.mblock.cc/) |
+| SmartScreen refuse l’installateur | Fichier peu répandu pour Microsoft | **Informations complémentaires → Exécuter quand même** si éditeur **Makeblock** |
+| mBot branché, aucun port **COM** | Pilote CH340 ignoré | Relancer **Setup_Driver_CH341** ou lire [dépannage mBlock Bluetooth/USB](/mblock-bluetooth-erreurs-frequentes-depannage/) |
+| Interface restée en anglais | Langue par défaut de l’installateur | Icône **globe → Français** ; voir [premiers pas mBlock 5](/premier-pas-avec-mblock-5/) |
+| Blocs mBot absents de la palette | Extensions non chargées | [Installer les blocs du mBot](/installer-les-blocs-du-mbot/) |
 
-**Oui**, via **ide.mblock.cc** ; l’application installée reste souvent plus confortable pour **robot réel** et **mises à jour**.
+<h2 id="faq">9. FAQ Téléchargement mBlock 5</h2>
 
-### « Télécharger mblock gratuit » et « mblock 5 download », même logiciel ?
+### Où télécharger mBlock 5 gratuitement en français ?
+Rendez-vous sur la page officielle **mblock.cc/en-us/download**, choisissez **mBlock PC version** (Windows ou Mac) et lancez l'installateur. L'interface bascule en français via l'icône globe en haut à gauche.
 
-Oui : visez **mBlock 5** depuis la **source officielle** pour la même application.
+### Faut-il créer un compte pour utiliser mBlock 5 ?
+**Non.** L'utilisation hors ligne, l'enregistrement de projets sur l'ordinateur et le téléversement USB vers un mBot ou mBot2 fonctionnent sans compte ni inscription.
 
-<h2 id="aller-plus-loin">Aller plus loin (mBot, Arduino, kits)</h2>
+### Comment installer le pilote USB CH340 du mBot en 3 minutes ?
+Cochez ou validez la fenêtre **Setup_Driver_CH341** qui s'affiche automatiquement à la fin de l'installation de mBlock 5. Cliquez sur **Install** : votre robot sera reconnu sur un port COM dès le premier branchement USB.
 
-- **Robot** : le <a href="/mbot-mon-premier-robot-educatif/">mBot</a> se programme naturellement avec mBlock — idéal pour **débuter la robotique** à la maison ou en classe.
-- **Arduino** : mBlock peut servir de passerelle **blocs / C** selon matériel et réglages — voir la doc Makeblock pour votre carte.
-- **Achat** : si vous équipez un atelier, les recherches partenaires ci-dessous prolongent le logiciel par du **matériel** cohérent.
+### Comment faire si je ne peux rien installer sur l'ordinateur ?
+Ouvrez directement **[ide.mblock.cc](https://ide.mblock.cc/)** (mBlock 5 en ligne), ou suivez notre guide pour <a href="/mblock-en-ligne-programmer-sans-installer/">programmer avec mBlock en ligne sans rien installer</a> depuis Chrome ou Edge.
 
-## Liens Amazon (affiliation)
+### Quelle est la différence entre mblock.cc et ide.mblock.cc ?
+**mblock.cc/download** sert à **télécharger** l’application bureau mBlock 5 (Windows / Mac). **ide.mblock.cc** est l’**IDE** (environnement de développement intégré) **mBlock 5 en ligne** : vous programmez dans le navigateur, sans installer les ~380 Mo.
 
-- [Recherche mBot Makeblock](https://www.amazon.fr/s?k=mBot+Makeblock&tag=manuso06-21)
-- [Kits robotique STEM enfants](https://www.amazon.fr/s?k=kit+robotique+STEM+enfant&tag=manuso06-21)
-- [Arduino : cartes et kits](https://www.amazon.fr/s?k=arduino+kit+d%C3%A9butant&tag=manuso06-21)
-- [Livres Scratch et programmation](https://www.amazon.fr/s?k=livre+Scratch+programmation+enfant&tag=manuso06-21)
+### mBlock 5 est-il vraiment gratuit ?
+Oui. L’installateur officiel Makeblock et la version navigateur sont gratuits. Évitez les sites miroirs et les liens « crack » : utilisez uniquement [la page Download Makeblock](https://www.mblock.cc/en-us/download/) ou [ide.mblock.cc](https://ide.mblock.cc/).
 
-*Partenaire Amazon — commission possible sur achats éligibles.*
+<p style="margin-top:1.5rem;font-size:0.92rem;color:#64748b;">Guide mis à jour le 31 octobre 2026 — <strong>Emmanuel Sauvage</strong>, Robot Éducatif.</p>

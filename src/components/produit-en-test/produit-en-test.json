@@ -1,0 +1,284 @@
+{
+  "fr": {
+    "title": "Proposer un produit à tester",
+    "description": "Marques et fabricants : proposez-nous un produit en don pour un test réel et objectif. Neuf, retour client fonctionnel, reconditionné ou d’exposition accepté, sans retour.",
+    "kicker": "Marques et fabricants",
+    "h1": "Proposer un produit à tester",
+    "chapo": "Vous êtes une marque, un fabricant ou un revendeur ? Proposez-nous un produit en don pour un test réel, indépendant et objectif, publié dans les langues du site.",
+    "site_h": "Le site et pourquoi nous demandons des dons",
+    "site_p1": "{nom} publie des guides, des tests et des comparatifs {theme}. Nos contenus sont disponibles {langues}.",
+    "site_p2": "Pour juger un produit objectivement, il faut l’avoir en main : le déballer, l’installer et l’utiliser dans des conditions réelles. Un don nous permet de mener cet essai sans dépendre d’un prêt à rendre, puis de réutiliser le produit dans nos comparatifs suivants.",
+    "charte_h": "Notre charte d’objectivité",
+    "charte": [
+      "<strong>Un avis honnête.</strong> Nous écrivons ce que nous constatons, que ce soit favorable ou non.",
+      "<strong>Les points faibles sont publiés.</strong> Un défaut relevé pendant le test figure dans l’article.",
+      "<strong>Aucune relecture de la marque avant publication.</strong> Vous ne validez ni le texte ni ses conclusions.",
+      "<strong>Le don est mentionné clairement.</strong> La page de test indique que le produit nous a été offert."
+    ],
+    "charte_fin": "Un don ne garantit ni la publication d’un test, ni un avis favorable.",
+    "accept_h": "Ce que nous acceptons",
+    "accept_intro": "Nous acceptons :",
+    "accept": [
+      "un produit neuf ;",
+      "un retour client fonctionnel ;",
+      "un produit reconditionné ;",
+      "un produit d’exposition."
+    ],
+    "accept_fin": "Il s’agit d’un envoi unique, sans retour.",
+    "steps_h": "Le déroulé du test",
+    "steps": [
+      "Vous nous écrivez depuis la page de contact, en précisant la marque, le modèle et l’état du produit.",
+      "Nous vous confirmons si le produit correspond aux sujets du site.",
+      "Vous l’envoyez une seule fois. Il n’est pas retourné.",
+      "Nous le testons en conditions réelles et nous le photographions.",
+      "Nous publions le test, avec la mention du don, dans les langues du site."
+    ],
+    "get_h": "Ce que la marque obtient",
+    "get": [
+      "un test détaillé, publié en plusieurs langues ;",
+      "des photos réalisées par Emmanuel Sauvage ;",
+      "un lien vers votre boutique."
+    ],
+    "cta_h": "Proposer un produit",
+    "cta_p": "Indiquez votre marque, le modèle et l’état du produit (neuf, retour client, reconditionné ou d’exposition).",
+    "cta_btn": "Proposer un produit via le contact",
+    "secondaire": "L’affiliation et les contenus sponsorisés restent au second plan : lorsqu’ils existent, ils sont toujours signalés.",
+    "signature": "Emmanuel Sauvage",
+    "maj": "Mis à jour le 4 décembre 2026"
+  },
+  "en": {
+    "title": "Offer a product for testing",
+    "description": "Brands and manufacturers: donate a product for a real, objective test. New, working customer returns, refurbished or display units accepted, with no return shipment.",
+    "kicker": "Brands and manufacturers",
+    "h1": "Offer a product for testing",
+    "chapo": "Are you a brand, manufacturer or retailer? Offer us a product as a donation for a real, independent and objective test, published in the site’s languages.",
+    "site_h": "The site and why we ask for donations",
+    "site_p1": "{nom} publishes guides, tests and comparisons {theme}. Our content is available {langues}.",
+    "site_p2": "To judge a product objectively, we need to have it in our hands: unbox it, set it up and use it in real conditions. A donation lets us run this test without relying on a loan that has to be sent back, and reuse the product in later comparisons.",
+    "charte_h": "Our objectivity charter",
+    "charte": [
+      "<strong>An honest review.</strong> We write what we observe, whether it is favourable or not.",
+      "<strong>Weak points are published.</strong> Any flaw found during the test appears in the article.",
+      "<strong>No brand review before publication.</strong> You do not approve the text or its conclusions.",
+      "<strong>The donation is clearly disclosed.</strong> The test page states that the product was given to us."
+    ],
+    "charte_fin": "A donation guarantees neither that a test will be published nor a favourable review.",
+    "accept_h": "What we accept",
+    "accept_intro": "We accept:",
+    "accept": [
+      "a new product;",
+      "a working customer return;",
+      "a refurbished product;",
+      "a display unit."
+    ],
+    "accept_fin": "It is a single shipment, with no return.",
+    "steps_h": "How the test works",
+    "steps": [
+      "You write to us through the contact page, stating the brand, the model and the condition of the product.",
+      "We confirm whether the product fits the site’s topics.",
+      "You send it once. It is not returned.",
+      "We test it in real conditions and photograph it.",
+      "We publish the test, with the donation disclosed, in the site’s languages."
+    ],
+    "get_h": "What the brand gets",
+    "get": [
+      "a detailed test, published in several languages;",
+      "photos taken by Emmanuel Sauvage;",
+      "a link to your shop."
+    ],
+    "cta_h": "Offer a product",
+    "cta_p": "Tell us your brand, the model and the condition of the product (new, customer return, refurbished or display).",
+    "cta_btn": "Offer a product via the contact page",
+    "secondaire": "Affiliate links and sponsored content stay in the background: when they exist, they are always disclosed.",
+    "signature": "Emmanuel Sauvage",
+    "maj": "Updated on 4 December 2026"
+  },
+  "de": {
+    "title": "Ein Produkt zum Testen anbieten",
+    "description": "Marken und Hersteller: Schenken Sie uns ein Produkt für einen echten, objektiven Test. Neu, funktionstüchtige Kundenrücksendung, generalüberholt oder Ausstellungsstück, ohne Rücksendung.",
+    "kicker": "Marken und Hersteller",
+    "h1": "Ein Produkt zum Testen anbieten",
+    "chapo": "Sie sind eine Marke, ein Hersteller oder ein Händler? Bieten Sie uns ein Produkt als Geschenk für einen echten, unabhängigen und objektiven Test an, der in den Sprachen der Website veröffentlicht wird.",
+    "site_h": "Die Website und warum wir um Produktspenden bitten",
+    "site_p1": "{nom} veröffentlicht Ratgeber, Tests und Vergleiche {theme}. Unsere Inhalte sind {langues} verfügbar.",
+    "site_p2": "Um ein Produkt objektiv zu beurteilen, müssen wir es in der Hand haben: auspacken, einrichten und unter realen Bedingungen nutzen. Eine Schenkung erlaubt uns diesen Test, ohne auf ein Leihgerät angewiesen zu sein, das zurückgeschickt werden muss, und das Produkt später in weiteren Vergleichen wiederzuverwenden.",
+    "charte_h": "Unsere Objektivitäts-Charta",
+    "charte": [
+      "<strong>Ein ehrliches Urteil.</strong> Wir schreiben, was wir feststellen, ob es günstig ausfällt oder nicht.",
+      "<strong>Schwächen werden veröffentlicht.</strong> Ein im Test festgestellter Mangel steht im Artikel.",
+      "<strong>Keine Freigabe durch die Marke vor der Veröffentlichung.</strong> Sie prüfen weder den Text noch seine Schlussfolgerungen.",
+      "<strong>Die Schenkung wird klar genannt.</strong> Die Testseite gibt an, dass uns das Produkt geschenkt wurde."
+    ],
+    "charte_fin": "Eine Schenkung garantiert weder die Veröffentlichung eines Tests noch ein positives Urteil.",
+    "accept_h": "Was wir annehmen",
+    "accept_intro": "Wir nehmen an:",
+    "accept": [
+      "ein neues Produkt;",
+      "eine funktionstüchtige Kundenrücksendung;",
+      "ein generalüberholtes Produkt;",
+      "ein Ausstellungsstück."
+    ],
+    "accept_fin": "Es handelt sich um eine einmalige Sendung, ohne Rücksendung.",
+    "steps_h": "So läuft der Test ab",
+    "steps": [
+      "Sie schreiben uns über die Kontaktseite und nennen Marke, Modell und Zustand des Produkts.",
+      "Wir bestätigen Ihnen, ob das Produkt zu den Themen der Website passt.",
+      "Sie schicken es einmal. Es wird nicht zurückgeschickt.",
+      "Wir testen es unter realen Bedingungen und fotografieren es.",
+      "Wir veröffentlichen den Test mit dem Hinweis auf die Schenkung in den Sprachen der Website."
+    ],
+    "get_h": "Was die Marke erhält",
+    "get": [
+      "einen ausführlichen Test, veröffentlicht in mehreren Sprachen;",
+      "Fotos von Emmanuel Sauvage;",
+      "einen Link zu Ihrem Shop."
+    ],
+    "cta_h": "Ein Produkt anbieten",
+    "cta_p": "Nennen Sie Ihre Marke, das Modell und den Zustand des Produkts (neu, Kundenrücksendung, generalüberholt oder Ausstellungsstück).",
+    "cta_btn": "Produkt über die Kontaktseite anbieten",
+    "secondaire": "Affiliate-Links und gesponserte Inhalte bleiben zweitrangig: Wo es sie gibt, werden sie immer gekennzeichnet.",
+    "signature": "Emmanuel Sauvage",
+    "maj": "Aktualisiert am 4. Dezember 2026"
+  },
+  "it": {
+    "title": "Proporre un prodotto da testare",
+    "description": "Marchi e produttori: donateci un prodotto per un test reale e obiettivo. Nuovo, reso cliente funzionante, ricondizionato o da esposizione, senza restituzione.",
+    "kicker": "Marchi e produttori",
+    "h1": "Proporre un prodotto da testare",
+    "chapo": "Siete un marchio, un produttore o un rivenditore? Proponeteci un prodotto in dono per un test reale, indipendente e obiettivo, pubblicato nelle lingue del sito.",
+    "site_h": "Il sito e perché chiediamo donazioni di prodotti",
+    "site_p1": "{nom} pubblica guide, test e confronti {theme}. I nostri contenuti sono disponibili {langues}.",
+    "site_p2": "Per giudicare un prodotto in modo obiettivo bisogna averlo tra le mani: aprirlo, installarlo e usarlo in condizioni reali. Una donazione ci permette di svolgere questa prova senza dipendere da un prestito da restituire, e di riutilizzare il prodotto nei confronti successivi.",
+    "charte_h": "La nostra carta dell’obiettività",
+    "charte": [
+      "<strong>Un parere onesto.</strong> Scriviamo ciò che constatiamo, favorevole o no.",
+      "<strong>I punti deboli vengono pubblicati.</strong> Un difetto rilevato durante il test compare nell’articolo.",
+      "<strong>Nessuna rilettura del marchio prima della pubblicazione.</strong> Non approvate né il testo né le sue conclusioni.",
+      "<strong>La donazione è indicata chiaramente.</strong> La pagina del test indica che il prodotto ci è stato donato."
+    ],
+    "charte_fin": "Una donazione non garantisce né la pubblicazione di un test né un parere favorevole.",
+    "accept_h": "Cosa accettiamo",
+    "accept_intro": "Accettiamo:",
+    "accept": [
+      "un prodotto nuovo;",
+      "un reso cliente funzionante;",
+      "un prodotto ricondizionato;",
+      "un prodotto da esposizione."
+    ],
+    "accept_fin": "Si tratta di un invio unico, senza restituzione.",
+    "steps_h": "Come si svolge il test",
+    "steps": [
+      "Ci scrivete dalla pagina contatti, indicando marchio, modello e stato del prodotto.",
+      "Vi confermiamo se il prodotto corrisponde agli argomenti del sito.",
+      "Lo inviate una sola volta. Non viene restituito.",
+      "Lo testiamo in condizioni reali e lo fotografiamo.",
+      "Pubblichiamo il test, con l’indicazione della donazione, nelle lingue del sito."
+    ],
+    "get_h": "Cosa ottiene il marchio",
+    "get": [
+      "un test dettagliato, pubblicato in più lingue;",
+      "foto realizzate da Emmanuel Sauvage;",
+      "un link al vostro negozio."
+    ],
+    "cta_h": "Proporre un prodotto",
+    "cta_p": "Indicate il vostro marchio, il modello e lo stato del prodotto (nuovo, reso cliente, ricondizionato o da esposizione).",
+    "cta_btn": "Proporre un prodotto tramite i contatti",
+    "secondaire": "L’affiliazione e i contenuti sponsorizzati restano in secondo piano: quando ci sono, sono sempre segnalati.",
+    "signature": "Emmanuel Sauvage",
+    "maj": "Aggiornato il 4 dicembre 2026"
+  },
+  "es": {
+    "title": "Proponer un producto para probarlo",
+    "description": "Marcas y fabricantes: dónenos un producto para una prueba real y objetiva. Nuevo, devolución de cliente funcional, reacondicionado o de exposición, sin devolución.",
+    "kicker": "Marcas y fabricantes",
+    "h1": "Proponer un producto para probarlo",
+    "chapo": "¿Es usted una marca, un fabricante o un distribuidor? Propónganos un producto en donación para una prueba real, independiente y objetiva, publicada en los idiomas del sitio.",
+    "site_h": "El sitio y por qué pedimos donaciones de productos",
+    "site_p1": "{nom} publica guías, pruebas y comparativas {theme}. Nuestros contenidos están disponibles {langues}.",
+    "site_p2": "Para juzgar un producto de forma objetiva hay que tenerlo en las manos: abrirlo, instalarlo y usarlo en condiciones reales. Una donación nos permite hacer esa prueba sin depender de un préstamo que haya que devolver, y reutilizar el producto en comparativas posteriores.",
+    "charte_h": "Nuestra carta de objetividad",
+    "charte": [
+      "<strong>Una opinión honesta.</strong> Escribimos lo que constatamos, sea favorable o no.",
+      "<strong>Los puntos débiles se publican.</strong> Un defecto detectado durante la prueba aparece en el artículo.",
+      "<strong>La marca no revisa el texto antes de publicarlo.</strong> Usted no valida ni el texto ni sus conclusiones.",
+      "<strong>La donación se indica claramente.</strong> La página de la prueba indica que el producto nos fue donado."
+    ],
+    "charte_fin": "Una donación no garantiza ni la publicación de una prueba ni una opinión favorable.",
+    "accept_h": "Qué aceptamos",
+    "accept_intro": "Aceptamos:",
+    "accept": [
+      "un producto nuevo;",
+      "una devolución de cliente funcional;",
+      "un producto reacondicionado;",
+      "un producto de exposición."
+    ],
+    "accept_fin": "Se trata de un envío único, sin devolución.",
+    "steps_h": "Cómo se desarrolla la prueba",
+    "steps": [
+      "Nos escribe desde la página de contacto, indicando la marca, el modelo y el estado del producto.",
+      "Le confirmamos si el producto encaja con los temas del sitio.",
+      "Lo envía una sola vez. No se devuelve.",
+      "Lo probamos en condiciones reales y lo fotografiamos.",
+      "Publicamos la prueba, indicando la donación, en los idiomas del sitio."
+    ],
+    "get_h": "Qué obtiene la marca",
+    "get": [
+      "una prueba detallada, publicada en varios idiomas;",
+      "fotos realizadas por Emmanuel Sauvage;",
+      "un enlace a su tienda."
+    ],
+    "cta_h": "Proponer un producto",
+    "cta_p": "Indique su marca, el modelo y el estado del producto (nuevo, devolución de cliente, reacondicionado o de exposición).",
+    "cta_btn": "Proponer un producto desde la página de contacto",
+    "secondaire": "La afiliación y los contenidos patrocinados quedan en segundo plano: cuando existen, siempre se indican.",
+    "signature": "Emmanuel Sauvage",
+    "maj": "Actualizado el 4 de diciembre de 2026"
+  },
+  "nl": {
+    "title": "Een product aanbieden om te testen",
+    "description": "Merken en fabrikanten: schenk ons een product voor een echte, objectieve test. Nieuw, werkende klantretour, refurbished of showroommodel, zonder terugzending.",
+    "kicker": "Merken en fabrikanten",
+    "h1": "Een product aanbieden om te testen",
+    "chapo": "Bent u een merk, fabrikant of verkoper? Bied ons een product als schenking aan voor een echte, onafhankelijke en objectieve test, gepubliceerd in de talen van de site.",
+    "site_h": "De site en waarom we om productschenkingen vragen",
+    "site_p1": "{nom} publiceert gidsen, tests en vergelijkingen {theme}. Onze inhoud is beschikbaar {langues}.",
+    "site_p2": "Om een product objectief te beoordelen, moeten we het in handen hebben: uitpakken, installeren en in echte omstandigheden gebruiken. Een schenking laat ons die test uitvoeren zonder afhankelijk te zijn van een bruikleen die terug moet, en het product later opnieuw gebruiken in vergelijkingen.",
+    "charte_h": "Ons objectiviteitshandvest",
+    "charte": [
+      "<strong>Een eerlijk oordeel.</strong> We schrijven wat we vaststellen, gunstig of niet.",
+      "<strong>Zwakke punten worden gepubliceerd.</strong> Een gebrek dat tijdens de test wordt gevonden, staat in het artikel.",
+      "<strong>Geen nalezing door het merk vóór publicatie.</strong> U keurt de tekst of de conclusies niet goed.",
+      "<strong>De schenking wordt duidelijk vermeld.</strong> De testpagina vermeldt dat het product aan ons is geschonken."
+    ],
+    "charte_fin": "Een schenking garandeert geen publicatie van een test en geen gunstig oordeel.",
+    "accept_h": "Wat we aanvaarden",
+    "accept_intro": "We aanvaarden:",
+    "accept": [
+      "een nieuw product;",
+      "een werkende klantretour;",
+      "een refurbished product;",
+      "een showroommodel."
+    ],
+    "accept_fin": "Het gaat om één enkele zending, zonder terugzending.",
+    "steps_h": "Zo verloopt de test",
+    "steps": [
+      "U schrijft ons via de contactpagina en vermeldt het merk, het model en de staat van het product.",
+      "We bevestigen of het product bij de onderwerpen van de site past.",
+      "U stuurt het één keer op. Het wordt niet teruggestuurd.",
+      "We testen het in echte omstandigheden en fotograferen het.",
+      "We publiceren de test, met vermelding van de schenking, in de talen van de site."
+    ],
+    "get_h": "Wat het merk krijgt",
+    "get": [
+      "een uitgebreide test, gepubliceerd in meerdere talen;",
+      "foto’s gemaakt door Emmanuel Sauvage;",
+      "een link naar uw winkel."
+    ],
+    "cta_h": "Een product aanbieden",
+    "cta_p": "Vermeld uw merk, het model en de staat van het product (nieuw, klantretour, refurbished of showroommodel).",
+    "cta_btn": "Product aanbieden via de contactpagina",
+    "secondaire": "Affiliate en gesponsorde inhoud blijven op de achtergrond: waar ze bestaan, worden ze altijd vermeld.",
+    "signature": "Emmanuel Sauvage",
+    "maj": "Bijgewerkt op 4 december 2026"
+  }
+}

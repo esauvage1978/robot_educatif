@@ -1,0 +1,93 @@
+---
+layout: ../../layouts/EsPost.astro
+title: "Sensor de humedad del suelo MonkMakes Plant Monitor: medidas reales antes y después del riego"
+description: "El Plant Monitor de MonkMakes mide la humedad del suelo, la humedad del aire y la temperatura y responde por UART. Mis medidas en un drago: 21 % antes del riego, 100 % justo después."
+updated: "11 de diciembre de 2026"
+shareTitle: "Plant Monitor de MonkMakes: la humedad del suelo pasa del 21 % al 100 % al regar"
+shareDescription: "Cómo dialoga el Plant Monitor por puerto serie y qué mide realmente en la maceta de un drago."
+heroImage: "/images/blog/plant-monitor-esp32/sonde-plant-monitor-dans-le-pot.webp"
+---
+
+import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
+
+export const DIMS = {"dragonnier-bureau": [1200, 1600], "homey-avant-arrosage": [418, 906], "homey-apres-arrosage": [413, 885], "sonde-plant-monitor-dans-le-pot": [1200, 900]};
+export const IMG = '/images/blog/plant-monitor-esp32/';
+export const Grid = ({ children, min = '280px', single = false }) => (
+  <div style={{ display: 'grid', gridTemplateColumns: single ? 'minmax(0, 760px)' : `repeat(auto-fit, minmax(min(100%, ${min}), 1fr))`, justifyContent: 'center', gap: '1rem', margin: '1.5rem 0', alignItems: 'start', maxWidth: '100%', width: '100%' }}>{children}</div>
+);
+export const Fig = ({ n, alt, cap }) => (
+  <figure style={{ margin: 0 }}>
+    <img src={`${IMG}${n}.webp`} alt={alt} width={DIMS[n][0]} height={DIMS[n][1]} loading="lazy" decoding="async" style={{ width: '100%', height: 'auto', maxWidth: '100%', margin: 0 }} />
+    <figcaption style={{ fontSize: '0.9rem', opacity: 0.85, textAlign: 'center', marginTop: '0.4rem' }}>{cap}</figcaption>
+  </figure>
+);
+
+<AffiliateDisclosure variant="compact" locale="es" />
+
+*También disponible en [francés](/capteur-humidite-sol-monkmakes-plant-monitor/) y en [inglés](/en/monkmakes-plant-monitor-soil-moisture-sensor/).*
+
+Tras [el unboxing de los módulos MonkMakes](/es/unboxing-monkmakes-plant-monitor/), toca la prueba: clavé el **Plant Monitor** en la maceta del drago de mi despacho para saber cuándo regarlo. Así se comunica y esto es lo que midió el 11 de diciembre de 2026.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-respuesta-en-30-segundos">La respuesta en 30 segundos</h2>
+<p>El Plant Monitor mide tres valores: humedad del suelo (0 a 100 %), humedad del aire y temperatura. Responde a comandos de una letra enviados por enlace serie a 9600 baudios; el comando j devuelve las tres medidas en JSON. En mi drago, la humedad del suelo pasó del 21-22 % antes del riego al 100 % justo después: la sonda reacciona con claridad. La temperatura y la humedad del aire se miden a ras de la maceta.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/plant-monitor-esp32/sonde-plant-monitor-dans-le-pot.webp" alt="Sonda del Plant Monitor clavada en la maceta del drago" width="1200" height="900" /></figure>
+</section>
+
+## Dónde colocar la sonda
+
+<Grid min="320px">
+<Fig n="dragonnier-bureau" alt="Drago en maceta negra sobre un escritorio, junto a un portalápices y un teclado" cap="El drago de mi despacho, antes de instalar el sensor." />
+<Fig n="sonde-plant-monitor-dans-le-pot" alt="Sonda del Plant Monitor clavada en la tierra del drago, con la electrónica fuera de la tierra" cap="La sonda clavada, la electrónica por encima de la tierra." />
+</Grid>
+
+Clavé la sonda en la tierra dejando toda la electrónica al aire y apreté un poco la tierra alrededor para que hiciera buen contacto. El sensor de temperatura y humedad del aire está en la placa, es decir **a ras de la maceta**: sus valores describen el aire alrededor de la planta, no necesariamente el de toda la habitación.
+
+## Un diálogo serie muy sencillo
+
+El Plant Monitor se controla por **enlace serie (UART) a 9600 baudios, 8N1**. Según la hoja de datos de MonkMakes, cada comando es una sola letra, sin salto de línea:
+
+- `w` devuelve la humedad del suelo, de 0 a 100 %;
+- `t` devuelve la temperatura en °C;
+- `h` devuelve la humedad relativa del aire;
+- `j` devuelve las tres medidas en JSON;
+- `L` enciende el LED que muestra la humedad del suelo (rojo = seco, verde = húmedo), `l` lo apaga;
+- `v` devuelve la versión del firmware.
+
+Esta es una respuesta real de mi módulo al comando `j`:
+
+```json
+{"wetness":0, "humidity":49.25, "temp":23.33}
+```
+
+Aquí la sonda aún no estaba clavada, por eso la humedad del suelo marca 0. La hoja de datos precisa además que una medida de humedad del suelo tarda de 20 ms (seco) a 1 s aproximadamente (húmedo).
+
+## Mis medidas antes y después del riego
+
+<Grid min="220px">
+<Fig n="homey-avant-arrosage" alt="Ficha Dragonnier bureau en la app Homey: humedad del aire 65,2 %, humedad del suelo 21 %, temperatura 24,1 °C" cap="Antes del riego: 21 % de humedad del suelo." />
+<Fig n="homey-apres-arrosage" alt="Ficha Dragonnier bureau en la app Homey tras el riego: humedad del aire 71,4 %, humedad del suelo 100 %, temperatura 22,1 °C" cap="Justo después del riego: 100 %." />
+</Grid>
+
+Con la sonda colocada, el Plant Monitor mostró **del 21 al 22 % de humedad del suelo**, con **24,3 °C** y **63,6 % de humedad del aire** a ras de la maceta. Tras el riego, la humedad del suelo subió al **100 %** en pocos segundos. La sonda reacciona con claridad: queda observar, día a día, a qué velocidad baja el valor para elegir el umbral de alerta adecuado.
+
+La humedad del aire también subió tras el riego: es lógico, porque el sensor está justo encima de la tierra mojada. Para controlar una calefacción con la temperatura, conviene compararla unos días con un termómetro colocado en la habitación.
+
+## Conectar el sensor a la domótica
+
+Para recibir estas medidas en mi **Homey Pro**, conecté el Plant Monitor a un ESP32 con ESPHome, que lo consulta cada 10 segundos. Todo está detallado en [mis primeros pasos con el ESP32 y ESPHome](/es/primeros-pasos-esp32-esphome-homey-pro/), hasta el Flow de Homey que me avisa cuando la humedad del suelo baja del 15 %.
+
+## Para ir más lejos
+
+- [El unboxing de los tres módulos MonkMakes](/es/unboxing-monkmakes-plant-monitor/), entre ellos el Plant Monitor.
+- [Primeros pasos con un ESP32 en ESPHome, conectado al Homey Pro](/es/primeros-pasos-esp32-esphome-homey-pro/), con la configuración completa.
+- [Prueba del Heatzy Pilote Pro](/es/domotica/prueba-heatzy-pilote-pro-hilo-piloto-homey/), controlado después con la temperatura del sensor.
+
+<p style={{ fontSize: "0.9rem", opacity: 0.85 }}>Fuentes: <a href="https://monkmakes.com/pmon">ficha de producto Plant Monitor</a> y <a href="https://monkmakes.com/downloads/datasheet_plant_monitor.pdf">hoja de datos</a> (MonkMakes).</p>
+
+<div class="callout-quick" style="border:2px solid #0f766e;border-radius:12px;padding:1rem 1.25rem;margin:0.75rem 0 1.5rem;background:#f0fdfa;color:#134e4a;">
+<p style="margin:0 0 0.5rem;font-weight:700;font-size:1.05rem;">Gracias a Linda Monk</p>
+<p style="margin:0">El Plant Monitor y los otros dos módulos que presentamos aquí nos los envió <strong>Linda Monk</strong>, cofundadora de <a href="https://monkmakes.com/" rel="noopener">MonkMakes</a> junto con Simon Monk. ¡Gracias! MonkMakes vende sus productos a través de distribuidores, que figuran en su página <a href="https://monkmakes.com/retailers" rel="noopener">Retailers</a>.</p>
+</div>
