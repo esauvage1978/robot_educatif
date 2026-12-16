@@ -11,6 +11,7 @@ import amazonLatestDe from '../data/amazon-latest-de.json' with { type: 'json' }
 import amazonLatestIt from '../data/amazon-latest-it.json' with { type: 'json' };
 import amazonLatestEs from '../data/amazon-latest-es.json' with { type: 'json' };
 import amazonLatestCa from '../data/amazon-latest-ca.json' with { type: 'json' };
+import amazonLatestUs from '../data/amazon-latest-us.json' with { type: 'json' };
 
 export function normSearchQuery(s) {
 	return decodeURIComponent(String(s))
@@ -28,6 +29,7 @@ const LATEST_FILES = [
 	amazonLatestIt,
 	amazonLatestEs,
 	amazonLatestCa,
+	amazonLatestUs,
 ];
 
 let cachedIndex;

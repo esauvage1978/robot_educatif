@@ -4,6 +4,7 @@ import amazonLatestDe from '../data/amazon-latest-de.json';
 import amazonLatestIt from '../data/amazon-latest-it.json';
 import amazonLatestEs from '../data/amazon-latest-es.json';
 import amazonLatestCa from '../data/amazon-latest-ca.json';
+import amazonLatestUs from '../data/amazon-latest-us.json';
 import { fmtMarketPrice, MARKET_CONFIG } from './amazonMarket.mjs';
 
 export {
@@ -21,6 +22,7 @@ const BY_MARKET = {
 	it: amazonLatestIt,
 	es: amazonLatestEs,
 	ca: amazonLatestCa,
+	us: amazonLatestUs,
 };
 
 const PRIX_JOUR_MS = 24 * 60 * 60 * 1000;
@@ -31,8 +33,9 @@ function releveFrais(iso) {
 
 /** Marché dont le fichier de relevé porte la devise affichée. /en/ : pas de prix UK affichés. */
 export function priceMarket(market) {
-	if (market === 'en') return null;
-	if (market === 'uk' || market === 'de' || market === 'it' || market === 'es' || market === 'fr' || market === 'ca') return market;
+	if (market === 'us' || market === 'uk' || market === 'de' || market === 'it' || market === 'es' || market === 'fr' || market === 'ca') {
+		return market;
+	}
 	return null;
 }
 

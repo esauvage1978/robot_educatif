@@ -152,15 +152,19 @@ function uiLocale(pathname: string, explicit?: string) {
 	return 'fr';
 }
 
-function shortDate(releve: string, locale: string) {
+function shortDate(releve: string, locale: string, market?: string) {
 	const datePart = String(releve || '').split(/\s+/)[0];
 	const [d, m, y] = datePart.split('/');
 	const day = parseInt(d, 10);
 	const month = parseInt(m, 10);
 	if (!day || !month || !y) return datePart;
 	if (locale === 'en') {
-		const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-		return `${day} ${months[month - 1]} ${y}`;
+		const monthsLong = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+		const monthsShort = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+		if (market === 'us') {
+			return `${monthsShort[month - 1]} ${day}, ${y}`;
+		}
+		return `${day} ${monthsLong[month - 1]} ${y}`;
 	}
 	if (locale === 'de') return `${day}.${month}.${y}`;
 	return `${String(day).padStart(2, '0')}/${String(month).padStart(2, '0')}/${y}`;
@@ -201,7 +205,11 @@ const affiliateMarket = marketFromPathname(Astro.url.pathname);
 const priceCatalogMarket = priceMarket(affiliateMarket) || affiliateMarket;
 const marketCfg = MARKET_CONFIG[affiliateMarket] || MARKET_CONFIG.fr;
 const finalAsin = String(asin || product.asin || '').trim();
-const offer = finalAsin ? amazonOffer(priceCatalogMarket, finalAsin) : null;
+/** US card prices are injected on dist/en after live-import (massxf-safe). */
+const offer =
+	marketCfg.showPrices && affiliateMarket !== 'us' && finalAsin
+		? amazonOffer(priceCatalogMarket, finalAsin)
+		: null;
 const snap = finalAsin ? amazonSnapshot(priceCatalogMarket) : null;
 const listing = snap?.items?.[finalAsin.toUpperCase()] || null;
 const unavailable = !!(listing && listing.dispo === false);
@@ -256,11 +264,17 @@ if (offer) {
 	priceValue = ui.seePrice;
 }
 
+const dateForChecked = (raw: string) => shortDate(raw, locale, affiliateMarket);
 let checkedOn = (offer || unavailable) && snap?.releveAffichage
-	? ui.checked(shortDate(snap.releveAffichage, locale))
+	? affiliateMarket === 'us'
+		? `Price as of ${dateForChecked(snap.releveAffichage)}`
+		: ui.checked(dateForChecked(snap.releveAffichage))
 	: '';
 if (!checkedOn && priceMode === 'amount' && product.prixReleveLe) {
-	checkedOn = ui.checked(shortDate(product.prixReleveLe, locale));
+	checkedOn =
+		affiliateMarket === 'us'
+			? `Price as of ${dateForChecked(product.prixReleveLe)}`
+			: ui.checked(dateForChecked(product.prixReleveLe));
 }
 if (priceMode === 'amount' && !checkedOn) {
 	priceMode = 'phrase';
