@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-08T09:42:17.658Z",
-  "pageCount": 1137,
+  "pageCount": 1138,
   "outbound": {
     "/about/": [
       {
@@ -10890,12 +10890,12 @@
         "title": "Educatieve robots — gidsen, robots en programmeren"
       },
       {
-        "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
-        "title": "Beste Programmeerbare Robot Voor Kinderen"
+        "href": "/nl/smart-home/",
+        "title": "Smart Home"
       },
       {
-        "href": "/nl/adverteren/",
-        "title": "Adverteren"
+        "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
+        "title": "Beste Programmeerbare Robot Voor Kinderen"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -11106,16 +11106,16 @@
     ],
     "/nl/smart-home/error/": [
       {
+        "href": "/nl/smart-home/",
+        "title": "Smart Home"
+      },
+      {
         "href": "/nl/kerstcadeau-leerrobot-2026/",
         "title": "Kerstcadeau Leerrobot 2026"
       },
       {
         "href": "/nl/unboxing-joy-pi-note-2-raspberry-pi-5/",
         "title": "Unboxing Joy-Pi Note II: de Raspberry Pi 5-werkplaatskoffer (8 GB) van Joy-IT, zeer compleet en uitstekend afgewerkt"
-      },
-      {
-        "href": "/nl/smart-home/topics/",
-        "title": "Topics"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -11146,6 +11146,28 @@
       {
         "href": "/nl/adverteren/",
         "title": "Adverteren"
+      }
+    ],
+    "/nl/smart-home/": [
+      {
+        "href": "/nl/partnership/",
+        "title": "Partnership"
+      },
+      {
+        "href": "/nl/eerste-stappen-esp32-esphome-homey-pro/",
+        "title": "Eerste stappen met een ESP32 op ESPHome: de Plant Monitor aansluiten en toevoegen aan de Homey Pro"
+      },
+      {
+        "href": "/nl/mbot-vs-lego-robot/",
+        "title": "mBot vs LEGO-robot: welke is beter?"
+      },
+      {
+        "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
+        "title": "Ecovacs Kerstactie 2026"
+      },
+      {
+        "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
+        "title": "Elegoo Kerst Sale 2026"
       }
     ],
     "/nl/smart-home/topics/": [
@@ -11202,8 +11224,8 @@
         "title": "mBot vs LEGO-robot: welke is beter?"
       },
       {
-        "href": "/nl/partnership/",
-        "title": "Partnership"
+        "href": "/nl/smart-home/",
+        "title": "Smart Home"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -25666,7 +25688,7 @@
     ]
   },
   "stats": {
-    "pagesWithSupplement": 1701,
+    "pagesWithSupplement": 1702,
     "b09InKnown": 61
   }
 }
