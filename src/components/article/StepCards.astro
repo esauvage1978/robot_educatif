@@ -1,0 +1,49 @@
+---
+import { withBase } from '../../lib/siteUrl';
+import { articleUi } from '../../data/articleRefonteI18n.mjs';
+
+export interface StepItem {
+	title?: string;
+	text: string;
+	/** Visuel optionnel (photo ou illustration existante). */
+	image?: string;
+	imageAlt?: string;
+	checks?: string[];
+}
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	title?: string;
+	steps: StepItem[];
+}
+const { lang = 'fr', title, steps } = Astro.props;
+const L = articleUi(lang);
+---
+<section class="re-art re-steps-block" aria-labelledby="re-steps-title">
+	<h2 id="re-steps-title" class="re-art__title">{title ?? L.steps}</h2>
+	<div class="re-steps re-steps--cards">
+		{steps.map((s, i) => {
+			const img = s.image ? (s.image.startsWith('http') ? s.image : withBase(s.image)) : '';
+			return (
+				<article class="re-step-card">
+					<span class="re-step-card__num" aria-hidden="true">{i + 1}</span>
+					{img && (
+						<div class="re-step-card__visual">
+							<img src={img} alt={s.imageAlt || ''} width="240" height="160" loading="lazy" decoding="async" />
+						</div>
+					)}
+					<div class="re-step-card__body">
+						{s.title && <strong class="re-step-card__title">{s.title}</strong>}
+						<p set:html={s.text} />
+						{s.checks?.length ? (
+							<ul class="re-step-card__checks">
+								{s.checks.map((c) => (
+									<li>{c}</li>
+								))}
+							</ul>
+						) : null}
+					</div>
+				</article>
+			);
+		})}
+	</div>
+</section>

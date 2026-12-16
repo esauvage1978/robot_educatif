@@ -1,8 +1,5 @@
 -- À exécuter dans Supabase : SQL Editor (nouveau projet → Project Settings → API pour URL et clé anon).
 -- Table + fonctions sécurisées (RLS : lecture publique, écriture uniquement via RPC).
---
--- Déjà déployé sans la table article_rating_events ? Exécutez aussi :
---   scripts/supabase-article-rating-rate-limit.sql
 
 create table if not exists public.article_engagement (
 	slug text primary key,
@@ -15,23 +12,6 @@ alter table public.article_engagement enable row level security;
 
 drop policy if exists "article_engagement_select" on public.article_engagement;
 create policy "article_engagement_select" on public.article_engagement for select using (true);
-
--- Journal des votes (anti-abus : quotas + un vote par article et par empreinte navigateur)
-create table if not exists public.article_rating_events (
-	id bigserial primary key,
-	slug text not null,
-	client_fingerprint text not null,
-	stars int not null check (stars >= 1 and stars <= 5),
-	created_at timestamptz not null default now()
-);
-
-create unique index if not exists uq_article_rating_events_slug_fingerprint
-	on public.article_rating_events (slug, client_fingerprint);
-
-create index if not exists idx_article_rating_events_fp_created
-	on public.article_rating_events (client_fingerprint, created_at desc);
-
-alter table public.article_rating_events enable row level security;
 
 -- Incrémente une vue et renvoie les stats à jour (un appel au chargement de l’article).
 create or replace function public.visit_and_get_stats(p_slug text)
@@ -55,81 +35,16 @@ $$;
 
 grant execute on function public.visit_and_get_stats(text) to anon, authenticated;
 
-drop function if exists public.submit_article_rating(text, int);
-drop function if exists public.submit_article_rating(text, int, text);
-
--- Ajoute une note (1–5). Les vues ne sont pas modifiées. Sécurité : p_client_fingerprint (UUID).
-create or replace function public.submit_article_rating(
-	p_slug text,
-	p_stars int,
-	p_client_fingerprint text
-)
+-- Ajoute une note (1–5). Les vues ne sont pas modifiées.
+create or replace function public.submit_article_rating(p_slug text, p_stars int)
 returns void
 language plpgsql
 security definer
 set search_path = public
 as $$
-declare
-	n_last_min int;
-	n_last_hour int;
-	n_last_day int;
-	last_any timestamptz;
 begin
 	if p_stars < 1 or p_stars > 5 then
-		raise exception 'invalid_stars';
-	end if;
-
-	if p_slug is null or length(trim(p_slug)) < 1 or length(p_slug) > 512 then
-		raise exception 'invalid_slug';
-	end if;
-
-	if p_client_fingerprint is null
-		or length(p_client_fingerprint) <> 36
-		or p_client_fingerprint !~ '^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$' then
-		raise exception 'invalid_fingerprint';
-	end if;
-
-	if exists (
-		select 1
-		from public.article_rating_events e
-		where e.slug = p_slug and e.client_fingerprint = p_client_fingerprint
-	) then
-		raise exception 'already_voted';
-	end if;
-
-	select max(e.created_at) into last_any
-	from public.article_rating_events e
-	where e.client_fingerprint = p_client_fingerprint;
-
-	if last_any is not null and last_any > now() - interval '8 seconds' then
-		raise exception 'rate_limit_cooldown';
-	end if;
-
-	select count(*)::int into n_last_min
-	from public.article_rating_events e
-	where e.client_fingerprint = p_client_fingerprint
-		and e.created_at > now() - interval '1 minute';
-
-	if n_last_min >= 5 then
-		raise exception 'rate_limit_minute';
-	end if;
-
-	select count(*)::int into n_last_hour
-	from public.article_rating_events e
-	where e.client_fingerprint = p_client_fingerprint
-		and e.created_at > now() - interval '1 hour';
-
-	if n_last_hour >= 40 then
-		raise exception 'rate_limit_hour';
-	end if;
-
-	select count(*)::int into n_last_day
-	from public.article_rating_events e
-	where e.client_fingerprint = p_client_fingerprint
-		and e.created_at > now() - interval '24 hours';
-
-	if n_last_day >= 80 then
-		raise exception 'rate_limit_day';
+		raise exception 'invalid stars';
 	end if;
 
 	insert into public.article_engagement (slug, views, rating_sum, rating_count)
@@ -138,13 +53,10 @@ begin
 	set
 		rating_sum = public.article_engagement.rating_sum + p_stars,
 		rating_count = public.article_engagement.rating_count + 1;
-
-	insert into public.article_rating_events (slug, client_fingerprint, stars)
-	values (p_slug, p_client_fingerprint, p_stars);
 end;
 $$;
 
-grant execute on function public.submit_article_rating(text, int, text) to anon, authenticated;
+grant execute on function public.submit_article_rating(text, int) to anon, authenticated;
 
 -- Tableau de bord vues / notes (page Astro statique, noindex, hors sitemap) : /stats-articles-interne/
 -- Lecture : GET /rest/v1/article_engagement (policy select true — ne pas diffuser l’URL publiquement).

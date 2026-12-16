@@ -1,0 +1,96 @@
+{
+  "codesA": [
+    {
+      "code": "az-de-06cde53fe7",
+      "destination": "https://www.amazon.de/s?k=python+projekte+spiele+buch&tag=robotedude-21",
+      "source": "git show 389228da^:scripts/go-table.json"
+    },
+    {
+      "code": "az-de-a693911536",
+      "destination": "https://www.amazon.de/s?k=python+packaging+buch&tag=robotedude-21",
+      "source": "git show 389228da^:scripts/go-table.json"
+    },
+    {
+      "code": "az-es-337221a3e8",
+      "destination": "https://www.amazon.es/s?k=libro+Scratch+programacion+ninos&tag=robotedues-21",
+      "source": "git show 389228da^:scripts/go-table.json"
+    },
+    {
+      "code": "az-es-4684743b04",
+      "destination": "https://www.amazon.es/s?k=python+proyectos+juegos+libro&tag=robotedues-21",
+      "source": "git show 389228da^:scripts/go-table.json"
+    },
+    {
+      "code": "az-es-65e610f516",
+      "destination": "https://www.amazon.es/s?k=Raspberry+Pi+4+caja+ventilador&tag=robotedues-21",
+      "source": "git show 389228da^:scripts/go-table.json"
+    },
+    {
+      "code": "az-es-9d5471b875",
+      "destination": "https://www.amazon.es/s?k=python+packaging+libro&tag=robotedues-21",
+      "source": "git show 389228da^:scripts/go-table.json"
+    },
+    {
+      "code": "az-fr-15efa3f318",
+      "destination": "https://www.amazon.fr/s?k=capteur+magn%C3%A9tique+porte+reed+filaire&tag=robotedu-21",
+      "source": "git show 389228da^:scripts/go-table.json"
+    },
+    {
+      "code": "az-fr-204b5d4af8",
+      "destination": "https://www.amazon.fr/s?k=onduleur+USB+HID&tag=robotedu-21",
+      "source": "git show 389228da^:scripts/go-table.json"
+    },
+    {
+      "code": "az-fr-3564f16787",
+      "destination": "https://www.amazon.fr/s?k=Aqara+Door+Window+Sensor+P2&tag=robotedu-21",
+      "source": "git show 389228da^:scripts/go-table.json"
+    },
+    {
+      "code": "az-fr-373b67c1cf",
+      "destination": "https://www.amazon.fr/s?k=python+3+exercices+corrig%C3%A9s&tag=robotedu-21",
+      "source": "git show 389228da^:scripts/go-table.json"
+    },
+    {
+      "code": "az-fr-649f8f9ae5",
+      "destination": "https://www.amazon.fr/s?k=python+projet+cli+livre&tag=robotedu-21",
+      "source": "git show 389228da^:scripts/go-table.json"
+    },
+    {
+      "code": "az-fr-7228657cbb",
+      "destination": "https://www.amazon.fr/s?k=structures+de+donn%C3%A9es+python&tag=robotedu-21",
+      "source": "git show 389228da^:scripts/go-table.json"
+    },
+    {
+      "code": "az-fr-7fea9543ad",
+      "destination": "https://www.amazon.fr/s?k=HC-SR501+PIR&tag=robotedu-21",
+      "source": "git show 389228da^:scripts/go-table.json"
+    },
+    {
+      "code": "az-it-37cd0256df",
+      "destination": "https://www.amazon.it/s?k=Python+Packaging+User+Guide+libro&tag=roboteduit-21",
+      "source": "git show 389228da^:scripts/go-table.json"
+    },
+    {
+      "code": "az-it-544bd1b424",
+      "destination": "https://www.amazon.it/s?k=python+progetti+giochi+libro&tag=roboteduit-21",
+      "source": "git show 389228da^:scripts/go-table.json"
+    },
+    {
+      "code": "az-it-d25a16c0d2",
+      "destination": "https://www.amazon.it/s?k=Raspberry+Pi+4+alimentatore+USB-C+15W&tag=roboteduit-21",
+      "source": "git show 389228da^:scripts/go-table.json"
+    },
+    {
+      "code": "az-fr-4439507705",
+      "destination": "https://www.amazon.fr/s?k=Creality+K1C&tag=robotedu-21",
+      "source": "override manifest (libellé page)"
+    },
+    {
+      "code": "az-fr-fae94acf84",
+      "destination": "https://www.amazon.fr/s?k=Anycubic+Kobra+3&tag=robotedu-21",
+      "source": "override manifest (libellé page)"
+    }
+  ],
+  "pages": [],
+  "conflicts": []
+}

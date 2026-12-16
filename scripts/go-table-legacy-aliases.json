@@ -1,0 +1,1067 @@
+{
+ "site": "robot-educatif.info",
+ "description": "Aliases /go/ conservés depuis f41bd1e (slugs absents du HTML courant + aw-14133)",
+ "count": 151,
+ "links": {
+  "aw-14133-8e0f4a2bc1": {
+   "url": "https://www.awin1.com/awclick.php?mid=14133&id=3126073",
+   "merchant": "awin",
+   "country": "DE",
+   "mid": "14133",
+   "dest": "",
+   "affid": "",
+   "legacyAlias": true
+  },
+  "az-ca-000721e37d": {
+   "url": "https://www.amazon.ca/dp/B07KG4JHBH?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-0184012e58": {
+   "url": "https://www.amazon.ca/dp/B084H9R8QZ?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-03d1498aee": {
+   "url": "https://www.amazon.ca/dp/B07KG4JHBH?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-0618f68062": {
+   "url": "https://www.amazon.ca/dp/B01M8KJ3VY?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-0744e04143": {
+   "url": "https://www.amazon.ca/dp/B0C1VWYB2J?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-092cc2e82e": {
+   "url": "https://www.amazon.ca/dp/B08X6PTQFM?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-0dca73b174": {
+   "url": "https://www.amazon.ca/dp/B0BSXCLR8R?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-0ef5cbda06": {
+   "url": "https://www.amazon.ca/dp/B07RWXCN3V?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-1568b715a4": {
+   "url": "https://www.amazon.ca/dp/B0919F9CKS?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-158c309bbd": {
+   "url": "https://www.amazon.ca/dp/B009UKZV0A?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-17b1f99157": {
+   "url": "https://www.amazon.ca/dp/B0BYZP8NK2?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-2221fbab2f": {
+   "url": "https://www.amazon.ca/dp/B0D9Y5Y9YQ?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-290aec42f7": {
+   "url": "https://www.amazon.ca/dp/B0G1ZKHX1W?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-29335e4a2a": {
+   "url": "https://www.amazon.ca/dp/B0919F9CKS?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-297e105371": {
+   "url": "https://www.amazon.ca/dp/B08586NDKT?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-2d80450750": {
+   "url": "https://www.amazon.ca/dp/B0919F9CKS?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-2ebd092a09": {
+   "url": "https://www.amazon.ca/dp/B0CQXKX64J?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-3166d9e728": {
+   "url": "https://www.amazon.ca/dp/B07YVL8SF9?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-3895494da2": {
+   "url": "https://www.amazon.ca/dp/B083T58PKM?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-3b5fd1fb54": {
+   "url": "https://www.amazon.ca/dp/B08BTJFYT3?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-3b7875f19f": {
+   "url": "https://www.amazon.ca/dp/B07VGSDRT5?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-3e2a81d67a": {
+   "url": "https://www.amazon.ca/dp/B0BBZY9L59?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-40f4db158f": {
+   "url": "https://www.amazon.ca/dp/B07YD2LT9D?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-41229af5cb": {
+   "url": "https://www.amazon.ca/dp/B08FJ7G1TG?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-468f6c1acc": {
+   "url": "https://www.amazon.ca/dp/B009UKZV0A?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-48dfba72c1": {
+   "url": "https://www.amazon.ca/dp/B0CXVKSG19?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-49fb9ef2a9": {
+   "url": "https://www.amazon.ca/dp/B07HH4SLZN?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-4a26add3e0": {
+   "url": "https://www.amazon.ca/dp/B07R7L98K1?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-4bf1723b87": {
+   "url": "https://www.amazon.ca/dp/B07XR98YYQ?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-4cc8603cdf": {
+   "url": "https://www.amazon.ca/dp/B0BPCLKMWV?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-57507523f5": {
+   "url": "https://www.amazon.ca/dp/B07KG4JHBH?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-5c030ced33": {
+   "url": "https://www.amazon.ca/dp/B08W2JHFDB?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-621cf79d54": {
+   "url": "https://www.amazon.ca/dp/B0CDY2962D?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-638931d826": {
+   "url": "https://www.amazon.ca/dp/B0CZ6R182M?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-684acee5dd": {
+   "url": "https://www.amazon.ca/dp/B0BZCV658S?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-6f922d64c6": {
+   "url": "https://www.amazon.ca/dp/B0B6P22YJC?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-70659259c8": {
+   "url": "https://www.amazon.ca/dp/B07474MMB5?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-75b96df0e5": {
+   "url": "https://www.amazon.ca/dp/B0BB949JCP?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-7c2589c9f6": {
+   "url": "https://www.amazon.ca/dp/B0CDCLMC6W?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-7ed234dccb": {
+   "url": "https://www.amazon.ca/dp/B0919F9CKS?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-82bef6eda4": {
+   "url": "https://www.amazon.ca/dp/B09P2P58BS?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-8dd57cd417": {
+   "url": "https://www.amazon.ca/dp/B0C9JKYQ7L?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-8e0d39aaa9": {
+   "url": "https://www.amazon.ca/dp/B083T5G5ZK?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-8ec99c355b": {
+   "url": "https://www.amazon.ca/dp/B07TKF36YV?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-901bc431f2": {
+   "url": "https://www.amazon.ca/dp/B01JD2Z5XW?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-95a8b8c10d": {
+   "url": "https://www.amazon.ca/dp/B01CD5VC92?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-989b8d0eeb": {
+   "url": "https://www.amazon.ca/dp/B09LYTM5BC?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-a26799b6e0": {
+   "url": "https://www.amazon.ca/dp/B0CK2FCG1K?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-a439f6987f": {
+   "url": "https://www.amazon.ca/dp/B07XR98YYQ?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-a5fe0725c3": {
+   "url": "https://www.amazon.ca/dp/B07YVL8SF9?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-aaf247c52c": {
+   "url": "https://www.amazon.ca/dp/B01B14XK00?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-ad78430839": {
+   "url": "https://www.amazon.ca/dp/B0CDCLMC6W?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-c08c70efd3": {
+   "url": "https://www.amazon.ca/dp/B0CK3L9WD3?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-c3d3c0c91a": {
+   "url": "https://www.amazon.ca/dp/B09LYTM5BC?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-cbc391a1b8": {
+   "url": "https://www.amazon.ca/dp/B0CGLPF29H?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-cd1273fe8d": {
+   "url": "https://www.amazon.ca/dp/B073K14H8V?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-d44aaecb54": {
+   "url": "https://www.amazon.ca/dp/B01CO1HZJ6?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-d82d8c8350": {
+   "url": "https://www.amazon.ca/dp/B078Y9RYM2?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-e594142d35": {
+   "url": "https://www.amazon.ca/dp/B084H1L8TW?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-e713a1f814": {
+   "url": "https://www.amazon.ca/dp/B0064DIN70?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-eea2bb8127": {
+   "url": "https://www.amazon.ca/dp/B09LYTM5BC?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-f0ec71a479": {
+   "url": "https://www.amazon.ca/dp/B0B8VQZQ1K?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-f7e35f8c57": {
+   "url": "https://www.amazon.ca/dp/B0CK3L9WD3?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-fdd8f58049": {
+   "url": "https://www.amazon.ca/dp/B098T6527G?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-ca-fdfae3b97f": {
+   "url": "https://www.amazon.ca/dp/B07CGH8NZ7?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20",
+   "legacyAlias": true
+  },
+  "az-fr-e927c73868": {
+   "url": "https://www.amazon.fr/dp/B073K14H8V?tag=manuso06-21",
+   "merchant": "amazon",
+   "country": "FR",
+   "tag": "manuso06-21",
+   "legacyAlias": true
+  },
+  "az-gb-04b8f81f81": {
+   "url": "https://www.amazon.co.uk/dp/B08FBPLGGG?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-0973b65fd8": {
+   "url": "https://www.amazon.co.uk/dp/B0BYZP8NK2?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-0b88598127": {
+   "url": "https://www.amazon.co.uk/dp/B01CD5VC92?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-116b0881d8": {
+   "url": "https://www.amazon.co.uk/dp/B07YVL8SF9?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-11ffa780eb": {
+   "url": "https://www.amazon.co.uk/dp/B07R7L98K1?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-1cd8d7a21c": {
+   "url": "https://www.amazon.co.uk/dp/B01CO1HZJ6?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-22db9c51c0": {
+   "url": "https://www.amazon.co.uk/dp/B0B8VQZQ1K?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-2339d6cf42": {
+   "url": "https://www.amazon.co.uk/dp/B0CDCLMC6W?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-2665bdeef3": {
+   "url": "https://www.amazon.co.uk/dp/B0CK3L9WD3?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-323fc06769": {
+   "url": "https://www.amazon.co.uk/dp/B07474MMB5?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-3785d993b5": {
+   "url": "https://www.amazon.co.uk/dp/B0919F9CKS?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-378b4919c1": {
+   "url": "https://www.amazon.co.uk/dp/B08X6PTQFM?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-3c43aaa1d4": {
+   "url": "https://www.amazon.co.uk/dp/B084H1L8TW?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-3c70b8b431": {
+   "url": "https://www.amazon.co.uk/dp/B08BTJFYT3?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-3cb0b96a5a": {
+   "url": "https://www.amazon.co.uk/dp/B0C1VWYB2J?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-3dd2e8d75e": {
+   "url": "https://www.amazon.co.uk/dp/B07HH4SLZN?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-3e5805c3b4": {
+   "url": "https://www.amazon.co.uk/dp/B0CK2FCG1K?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-4568ff49f9": {
+   "url": "https://www.amazon.co.uk/dp/B098T6527G?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-478e21e86e": {
+   "url": "https://www.amazon.co.uk/dp/B0CK3L9WD3?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-4a08506569": {
+   "url": "https://www.amazon.co.uk/dp/B01M8KJ3VY?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-4b2d9375ef": {
+   "url": "https://www.amazon.co.uk/dp/B0CDCLMC6W?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-4c2b166f1b": {
+   "url": "https://www.amazon.co.uk/dp/B07YD2LT9D?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-4e5b056fde": {
+   "url": "https://www.amazon.co.uk/dp/B073K14H8V?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-577a67bb9d": {
+   "url": "https://www.amazon.co.uk/dp/B01A5YMCH4?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-57c3a0468e": {
+   "url": "https://www.amazon.co.uk/dp/B0CXVKSG19?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-622edc58b9": {
+   "url": "https://www.amazon.co.uk/dp/B0BZCV658S?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-66b1d9565a": {
+   "url": "https://www.amazon.co.uk/dp/B08586NDKT?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-6a3f3bc725": {
+   "url": "https://www.amazon.co.uk/dp/B08FJ7G1TG?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-6cfad61bf8": {
+   "url": "https://www.amazon.co.uk/dp/B07474MMB5?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-74dfdbab26": {
+   "url": "https://www.amazon.co.uk/dp/B009UKZV0A?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-84871f3c47": {
+   "url": "https://www.amazon.co.uk/dp/B0919F9CKS?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-85c133fff5": {
+   "url": "https://www.amazon.co.uk/dp/B09LYTM5BC?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-860c7adb27": {
+   "url": "https://www.amazon.co.uk/dp/B08W2JHFDB?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-862fc1001c": {
+   "url": "https://www.amazon.co.uk/dp/B0BB949JCP?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-8785ee893a": {
+   "url": "https://www.amazon.co.uk/dp/B0CT4P893Q?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-8919d5eaba": {
+   "url": "https://www.amazon.co.uk/dp/B09LYTM5BC?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-89ebf3748c": {
+   "url": "https://www.amazon.co.uk/dp/B01B14XK00?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-8d09af5539": {
+   "url": "https://www.amazon.co.uk/dp/B0BB949JCP?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-8fad0ac8bf": {
+   "url": "https://www.amazon.co.uk/dp/B07KG4JHBH?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-91c573bc40": {
+   "url": "https://www.amazon.co.uk/dp/B09P2P58BS?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-a6b3d8673d": {
+   "url": "https://www.amazon.co.uk/dp/B07XR98YYQ?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-aa4be7ec9c": {
+   "url": "https://www.amazon.co.uk/dp/B0BPCLKMWV?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-aaaca72fa5": {
+   "url": "https://www.amazon.co.uk/dp/B07YVL8SF9?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-b031ba78ec": {
+   "url": "https://www.amazon.co.uk/dp/B0CZ6R182M?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-b521fc65a9": {
+   "url": "https://www.amazon.co.uk/dp/B09LYTM5BC?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-be79fa432d": {
+   "url": "https://www.amazon.co.uk/dp/B07TKF36YV?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-be85c419d6": {
+   "url": "https://www.amazon.co.uk/dp/B0G1ZKHX1W?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-bfdc8ca423": {
+   "url": "https://www.amazon.co.uk/dp/B0D9Y5Y9YQ?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-c1b8f8eba6": {
+   "url": "https://www.amazon.co.uk/dp/B0CK2FCG1K?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-c219feb805": {
+   "url": "https://www.amazon.co.uk/dp/B07RWXCN3V?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-ca8afef822": {
+   "url": "https://www.amazon.co.uk/dp/B0BSXCLR8R?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-cb793b1e71": {
+   "url": "https://www.amazon.co.uk/dp/B07KG4JHBH?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-cbb4e30c48": {
+   "url": "https://www.amazon.co.uk/dp/B0919F9CKS?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-d6a1e9e0ea": {
+   "url": "https://www.amazon.co.uk/dp/B0CDY2962D?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-d7be586caf": {
+   "url": "https://www.amazon.co.uk/dp/B084H9R8QZ?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-db1434fa46": {
+   "url": "https://www.amazon.co.uk/dp/B0B6P22YJC?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-db2e84c2d3": {
+   "url": "https://www.amazon.co.uk/dp/B0G599J4YH?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-e5f8dcd5f1": {
+   "url": "https://www.amazon.co.uk/dp/B009UKZV0A?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-e9592d0766": {
+   "url": "https://www.amazon.co.uk/dp/B07VGSDRT5?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-ebb2affa4d": {
+   "url": "https://www.amazon.co.uk/dp/B07CGH8NZ7?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-ecbc81909e": {
+   "url": "https://www.amazon.co.uk/dp/B01JD2Z5XW?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-ed1e800eaa": {
+   "url": "https://www.amazon.co.uk/dp/B07KG4JHBH?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-eed5efe679": {
+   "url": "https://www.amazon.co.uk/dp/B0C9JKYQ7L?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-f2ef4d7470": {
+   "url": "https://www.amazon.co.uk/dp/B0CQXKX64J?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-f8270c18b2": {
+   "url": "https://www.amazon.co.uk/dp/B0CGLPF29H?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-gb-fe52085111": {
+   "url": "https://www.amazon.co.uk/dp/B0064DIN70?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21",
+   "legacyAlias": true
+  },
+  "az-it-b2ff59a57e": {
+   "url": "https://www.amazon.it/dp/B0B3Z7Z24M?tag=roboteducat00-21",
+   "merchant": "amazon",
+   "country": "IT",
+   "tag": "roboteducat00-21",
+   "legacyAlias": true
+  },
+  "az-us-30dd80f461": {
+   "url": "https://www.amazon.com/dp/B0CK3L9WD3?tag=roboteducatif-20",
+   "merchant": "amazon",
+   "country": "US",
+   "tag": "roboteducatif-20",
+   "legacyAlias": true
+  },
+  "az-us-4236525763": {
+   "url": "https://www.amazon.com/dp/B01A5YMCH4?tag=roboteducatif-20",
+   "merchant": "amazon",
+   "country": "US",
+   "tag": "roboteducatif-20",
+   "legacyAlias": true
+  },
+  "az-us-4d50cae494": {
+   "url": "https://www.amazon.com/dp/B0BB949JCP?tag=roboteducatif-20",
+   "merchant": "amazon",
+   "country": "US",
+   "tag": "roboteducatif-20",
+   "legacyAlias": true
+  },
+  "az-us-56c130208f": {
+   "url": "https://www.amazon.com/dp/B07HH4SLZN?tag=roboteducatif-20",
+   "merchant": "amazon",
+   "country": "US",
+   "tag": "roboteducatif-20",
+   "legacyAlias": true
+  },
+  "az-us-69d2b177fc": {
+   "url": "https://www.amazon.com/dp/B08BTJFYT3?tag=roboteducatif-20",
+   "merchant": "amazon",
+   "country": "US",
+   "tag": "roboteducatif-20",
+   "legacyAlias": true
+  },
+  "az-us-6e29e4e95b": {
+   "url": "https://www.amazon.com/dp/B08X6PTQFM?tag=roboteducatif-20",
+   "merchant": "amazon",
+   "country": "US",
+   "tag": "roboteducatif-20",
+   "legacyAlias": true
+  },
+  "az-us-7c0162746a": {
+   "url": "https://www.amazon.com/dp/B0DT4FJJXM?tag=roboteducatif-20",
+   "merchant": "amazon",
+   "country": "US",
+   "tag": "roboteducatif-20",
+   "legacyAlias": true
+  },
+  "az-us-86253039c9": {
+   "url": "https://www.amazon.com/dp/B09LYTM5BC?tag=roboteducatif-20",
+   "merchant": "amazon",
+   "country": "US",
+   "tag": "roboteducatif-20",
+   "legacyAlias": true
+  },
+  "az-us-b32cd108c5": {
+   "url": "https://www.amazon.com/dp/B01CO1HZJ6?tag=roboteducatif-20",
+   "merchant": "amazon",
+   "country": "US",
+   "tag": "roboteducatif-20",
+   "legacyAlias": true
+  },
+  "az-us-b5314845bf": {
+   "url": "https://www.amazon.com/dp/B0BBZY9L59?tag=roboteducatif-20",
+   "merchant": "amazon",
+   "country": "US",
+   "tag": "roboteducatif-20",
+   "legacyAlias": true
+  },
+  "az-us-bddab87f10": {
+   "url": "https://www.amazon.com/dp/B01B14XK00?tag=roboteducatif-20",
+   "merchant": "amazon",
+   "country": "US",
+   "tag": "roboteducatif-20",
+   "legacyAlias": true
+  },
+  "az-us-c900a610b9": {
+   "url": "https://www.amazon.com/dp/B0CGLPF29H?tag=roboteducatif-20",
+   "merchant": "amazon",
+   "country": "US",
+   "tag": "roboteducatif-20",
+   "legacyAlias": true
+  },
+  "az-us-d406fa03eb": {
+   "url": "https://www.amazon.com/dp/B07KG4JHBH?tag=roboteducatif-20",
+   "merchant": "amazon",
+   "country": "US",
+   "tag": "roboteducatif-20",
+   "legacyAlias": true
+  },
+  "az-us-dd9445a9ea": {
+   "url": "https://www.amazon.com/dp/B0CZ6R182M?tag=roboteducatif-20",
+   "merchant": "amazon",
+   "country": "US",
+   "tag": "roboteducatif-20",
+   "legacyAlias": true
+  },
+  "az-us-ed51a26a8e": {
+   "url": "https://www.amazon.com/dp/B07YD2LT9D?tag=roboteducatif-20",
+   "merchant": "amazon",
+   "country": "US",
+   "tag": "roboteducatif-20",
+   "legacyAlias": true
+  },
+  "az-us-f030be64cd": {
+   "url": "https://www.amazon.com/dp/B078Y9RYM2?tag=roboteducatif-20",
+   "merchant": "amazon",
+   "country": "US",
+   "tag": "roboteducatif-20",
+   "legacyAlias": true
+  },
+  "az-us-fdb3bb50c3": {
+   "url": "https://www.amazon.com/dp/B09LYTM5BC?tag=roboteducatif-20",
+   "merchant": "amazon",
+   "country": "US",
+   "tag": "roboteducatif-20",
+   "legacyAlias": true
+  }
+ },
+ "updated": "2026-12-08T09:45:38.785Z"
+}

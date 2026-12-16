@@ -1,61 +1,15 @@
 ---
 title: "Activité mBot : Détecteur d’intrusion"
-headline: "MBot : détecteur d’intrusion avec capteur ultrason"
-description: "Créer un détecteur d’intrusion avec le mBot : le capteur à ultrason surveille une zone, le robot alerte (LED + visage + son) et compte le nombre d’intrusions. Activité pas à pas, accessible aux plus jeunes."
+description: "Activité mBot détecteur d’intrusion : le capteur ultrason du mBot surveille une distance seuil, LED rouges et buzzer alertent. Programme pas à pas et variables."
 pubDate: "2020-04-28"
 heroImage: "../../assets/mbot/mbot-hero.png"
-updatedDate: "2026-04-02"
-amazonPreset: mbot
+updatedDate: "2026-03-31"
 categories:
   - "Activité"
   - "mBot"
   - "Makeblock"
   - "À partir de 8 ans"
-relatedLinks:
-  - title: "Mesurer des distances (mBot)"
-    href: "/activite-mbot-mesurer-des-distances/"
-  - title: "Série capteur ultrason mBot"
-    href: "/serie-capteur-ultrason-mbot-1-mesurer-distance/"
-  - title: "Premiers pas avec mBlock 5"
-    href: "/premier-pas-avec-mblock-5/"
-  - title: "Mon premier programme mBot"
-    href: "/mon-premier-programme-mbot/"
-  - title: "Installer les blocs du mBot"
-    href: "/installer-les-blocs-du-mbot/"
-faqSchema:
-  - question: "Comment faire un détecteur d’intrusion avec le mBot ?"
-    answer: "Mesurer une distance de référence avec le capteur ultrason après une courte attente, puis comparer en boucle la distance courante à cette référence ; si l’écart dépasse un seuil (environ 3 cm), déclencher LED, visage et son. Option : compter les intrusions avec une variable et afficher sur la matrice."
-  - question: "Comment fonctionne le capteur ultrason du mBot ?"
-    answer: "Il émet une impulsion ultrasonore et mesure le temps de l’écho après réflexion sur un obstacle pour estimer une distance en centimètres dans une plage usuelle d’environ 3 cm à 400 cm selon conditions."
-  - question: "Pourquoi utiliser un seuil d’environ 3 cm pour déclencher l’alarme ?"
-    answer: "La mesure varie légèrement sans obstacle nouveau ; un seuil évite les fausses alertes liées au bruit de lecture."
-  - question: "Comment éviter de compter plusieurs fois la même intrusion ?"
-    answer: "Après l’alerte, insérer un court attendre (par ex. 1 seconde) avant de recompter, ou n’incrémenter que lors d’un nouveau franchissement du seuil."
 ---
-
-<p><strong>Détecteur d’intrusion mBot :</strong><br>
-Mémoriser une <strong>distance de référence</strong> avec le <strong>capteur ultrason</strong>, puis en <strong>boucle</strong> comparer la mesure actuelle : si l’écart dépasse un <strong>seuil</strong> (souvent ~3 cm), passer en <strong>alerte</strong> (LED, visage sur la matrice, bip). Option : <strong>compter</strong> les passages et afficher le compteur.</p>
-
-<p>Activité utilisée avec des groupes à partir de ~8 ans ; mBlock 5 et mBot classique. Les captures illustrent des versions possibles de l’interface.</p>
-
-<div class="article-toc" role="navigation" aria-label="Sommaire de l’article">
-<p class="article-toc-title">Sommaire</p>
-<ul>
-<li><a href="#prerequis">1. Prérequis</a></li>
-<li><a href="#capteur-ultrason">2. Capteur à ultrason</a></li>
-<li><a href="#programme-detection">3. Programme de détection</a></li>
-<li><a href="#aller-plus-loin-dev">4. Aller plus loin</a></li>
-<li><a href="#faq">5. FAQ</a></li>
-</ul>
-</div>
-
-<p>En prolongement : <a href="/activite-mbot-mesurer-des-distances/">mesure de distance</a>, <a href="/activite-mbot-faire-defiler-un-texte/">affichage matrice</a>.</p>
-
-<div class="article-cta-row">
-<a class="article-cta article-cta--primary" href="/activite-mbot-mesurer-des-distances/">Mesurer des distances</a>
-<a class="article-cta article-cta--secondary" href="/mon-premier-programme-mbot/">Premier programme</a>
-</div>
-
 Tu vas transformer ton **mBot** en petit “gardien” :
 
 - Il **surveille** ce qu’il y a devant lui (avec le **capteur à ultrason**).
@@ -65,7 +19,7 @@ Tu vas transformer ton **mBot** en petit “gardien” :
   - un **bip**
 - Et dans la version améliorée, il **compte** le nombre d’intrusions.
 
-<h2 id="prerequis">1. Prérequis</h2>
+## 1\. pré requis
 
 Avant de commencer, assure-toi d’avoir :
 
@@ -76,7 +30,7 @@ Avant de commencer, assure-toi d’avoir :
 
 **Conseil** : pour éviter les soucis de connexion, commence si possible en **USB** (le Bluetooth marche, mais peut être plus capricieux).
 
-<h2 id="capteur-ultrason">2. Capteur à ultrason</h2>
+## 2\. Capteur à ultrason
 
 Le **capteur à ultrason** sert à mesurer une **distance**.
 
@@ -119,7 +73,7 @@ Le **÷2** vient du fait que `t` compte le **trajet aller + retour** : l’onde 
 
 Dans cette activité, on ne cherche pas une mesure parfaite au millimètre : on veut surtout détecter un **changement** (quelque chose est apparu / a bougé).
 
-<h2 id="programme-detection">3. Programme de détection d’intrusion</h2>
+## 3\. Programme de détection d’intrusion
 
 ### 3.1 Programme de base
 
@@ -137,11 +91,11 @@ Si ça change beaucoup, il crie “intrusion !”.
 
 ### Illustrations (captures)
 
-![mBot Makeblock : détecteur d’intrusion, robot en attente de mesure ultrason](/capture/activite-mbot-detecteur-dintrusion/Image%20repr%C3%A9sentant%20le%20robot%20mBot%20en%20attente%20de%20d%C3%A9tection.png)
+![Image représentant le robot mBot en attente de détection](/capture/activite-mbot-detecteur-dintrusion/robot-mbot-attente-detection.png)
 
-![mBot : alerte intrusion LED et matrice après franchissement du seuil](/capture/activite-mbot-detecteur-dintrusion/Image%20repr%C3%A9sentant%20le%20robot%20mBot%20d%C3%A9tectant%20une%20intrusion.png)
+![Image représentant le robot mBot détectant une intrusion](/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png)
 
-![mBlock 5 : script blocs détecteur d’intrusion mBot (version basique)](/capture/activite-mbot-detecteur-dintrusion/Image%20repr%C3%A9sentant%20le%20programme%20de%20d%C3%A9tection%20basique.png)
+![Image représentant le programme de détection basique](/capture/activite-mbot-detecteur-dintrusion/programme-detection-basique.png)
 
 #### Pourquoi on attend 3 secondes au début ?
 
@@ -160,11 +114,27 @@ Pour te laisser le temps de :
 
 **À créer dans Variables** :
 
-| Variable | À quoi elle sert |
-|---|---|
-| `reference` | Distance de départ (cm) |
-| `mesure` | Distance actuelle (cm) |
-| `intrusions` | Compteur (pour la version 3.2) |
+<div class="tableau empile">
+<table>
+<thead><tr>
+<th scope="col">Variable</th>
+<th scope="col">À quoi elle sert</th>
+</tr></thead><tbody>
+<tr>
+<td data-label="Variable"><span class="td-val"><code>reference</code></span></td>
+<td data-label="À quoi elle sert"><span class="td-val">Distance de départ (cm)</span></td>
+</tr>
+<tr>
+<td data-label="Variable"><span class="td-val"><code>mesure</code></span></td>
+<td data-label="À quoi elle sert"><span class="td-val">Distance actuelle (cm)</span></td>
+</tr>
+<tr>
+<td data-label="Variable"><span class="td-val"><code>intrusions</code></span></td>
+<td data-label="À quoi elle sert"><span class="td-val">Compteur (pour la version 3.2)</span></td>
+</tr>
+</tbody>
+</table>
+</div>
 
 **Programme de base (détection simple)** :
 
@@ -206,7 +176,7 @@ On va donc :
 - l’incrémenter à chaque intrusion,
 - afficher le nombre sur la matrice LED (ou le faire défiler).
 
-![mBlock : détection intrusion avec variable compteur sur mBot](/capture/activite-mbot-detecteur-dintrusion/Image%20repr%C3%A9sentant%20le%20programme%20de%20d%C3%A9tection%20avec%20compteur%20intrusion.png)
+![Image représentant le programme de détection avec compteur intrusion](/capture/activite-mbot-detecteur-dintrusion/programme-detection-compteur-intrusion.png)
 
 #### À ajouter dans les blocs (version simple)
 
@@ -225,7 +195,7 @@ On va donc ranger les actions dans des “petites fonctions” (dans mBlock : **
 
 **But** : que le programme principal reste court et clair.
 
-![mBlock : refactorisation détecteur intrusion avec blocs personnalisés](/capture/activite-mbot-detecteur-dintrusion/Image%20repr%C3%A9sentant%20le%20programme%20de%20d%C3%A9tection%20avec%20compteur%20intrusion%20sous%20programme.png)
+![Image représentant le programme de détection avec compteur intrusion sous-programme](/capture/activite-mbot-detecteur-dintrusion/programme-detection-compteur-intrusion-sous-programme.png)
 
 #### Idée de découpage (très simple)
 
@@ -267,7 +237,7 @@ Donc, pour **État veille**, on *pourrait* tout à fait utiliser directement `in
 
 Quand mBlock **génère** le programme en **C** (Arduino), on voit souvent ça sous forme de **fonctions** avec des **paramètres**. La capture ci-dessous illustre cette idée de portée et la façon dont le bloc personnalisé reçoit `nbr_intrusion` :
 
-![Extrait de code C : portée de la variable intrusions et paramètre nbr_intrusion du bloc État veille](/capture/activite-mbot-detecteur-dintrusion/code_c_port%C3%A9e_variable.png)
+![Extrait de code C : portée de la variable intrusions et paramètre nbr_intrusion du bloc État veille](/capture/activite-mbot-detecteur-dintrusion/code-c-portee-variable.png)
 
 ## 3.4 Optimisation d’affichage
 
@@ -306,7 +276,7 @@ Si tu préfères le reconstruire à la main, tu peux aussi suivre :
 
 Voir aussi : [Programmes mBlock](/programmes/).
 
-<h2 id="aller-plus-loin-dev">4. Apprendre le développement</h2>
+## 4\. Apprendre le développement
 
 Si tu veux progresser, voici une progression “facile” :
 
@@ -316,20 +286,21 @@ Si tu veux progresser, voici une progression “facile” :
 
 Et si tu veux aller plus loin en programmation, Scratch/mBlock sont une très bonne porte d’entrée : le plus important, c’est de comprendre **variables + conditions + boucles**.
 
-<h2 id="faq">5. FAQ</h2>
+**Pour la classe** : nos [10 projets mBot gratuits](/10-projets-mbot-gratuits-classe-faciles/) proposent une progression complète en 10 séances, avec fiches élèves et corrigés en PDF.
+## FAQ
 
-<h3 id="faq-detecteur">5.1. Comment faire un détecteur d’intrusion avec le mBot ?</h3>
+### Comment fonctionne le détecteur d'intrusion avec le mBot ?
 
-<p>Distance de <strong>référence</strong> après une courte attente, puis <strong>boucle</strong> : si <strong>|mesure − référence|</strong> dépasse un <strong>seuil</strong>, alerte (LED, visage, son). Ajouter une variable pour <strong>compter</strong> si besoin.</p>
+Le **capteur à ultrasons** mesure la distance devant le robot. Quand un objet ou une personne entre dans la zone et passe sous le seuil choisi, le mBot déclenche une alerte : LED rouges, visage mécontent sur la matrice LED et un bip.
 
-<h3 id="faq-ultrason">5.2. Comment fonctionne le capteur ultrason du mBot ?</h3>
+### Quel capteur du mBot utiliser pour détecter une intrusion ?
 
-<p>Mesure du <strong>temps de vol</strong> d’un écho pour estimer une <strong>distance</strong> ; plage courante de l’ordre de <strong>3 cm à 4 m</strong> selon conditions.</p>
+Le capteur à ultrasons, déjà fourni avec le mBot. Pour des mesures stables, place le robot face à la zone à surveiller et évite les surfaces molles ou inclinées qui renvoient mal le son.
 
-<h3 id="faq-seuil">5.3. Pourquoi utiliser un seuil d’environ 3 cm pour déclencher l’alarme ?</h3>
+### Comment régler la distance de détection ?
 
-<p>La lecture <strong>fluctue</strong> légèrement ; le seuil limite les <strong>fausses alertes</strong>.</p>
+En changeant la valeur du seuil dans la condition du programme. Pour progresser, refais l'activité en changeant un seul paramètre, par exemple un seuil de 3 cm puis de 5 cm.
 
-<h3 id="faq-compter">5.4. Comment éviter de compter plusieurs fois la même intrusion ?</h3>
+### Peut-on compter les intrusions ?
 
-<p>Ajouter un <strong>attendre</strong> court après l’alerte, ou ne réincrémenter qu’après retour sous le seuil.</p>
+Oui. Dans la version améliorée, une **variable** compte le nombre d'intrusions et l'affiche. C'est un bon exercice sur les variables, les conditions et les boucles.

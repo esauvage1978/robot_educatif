@@ -1,0 +1,382 @@
+{
+ "scan3dlab": {
+  "nom": "Scan3D Lab",
+  "theme": {
+   "fr": "sur l’impression 3D, les scanners 3D, les filaments, les résines et la gravure laser",
+   "en": "on 3D printing, 3D scanners, filaments, resins and laser engraving",
+   "de": "zu 3D-Druck, 3D-Scannern, Filamenten, Harzen und Lasergravur",
+   "it": "sulla stampa 3D, gli scanner 3D, i filamenti, le resine e l’incisione laser",
+   "es": "sobre impresión 3D, escáneres 3D, filamentos, resinas y grabado láser",
+   "nl": "over 3D-printen, 3D-scanners, filamenten, harsen en lasergraveren"
+  },
+  "langues": {
+   "fr": "en français, anglais, allemand, italien, espagnol et néerlandais, avec des éditions pour le Royaume-Uni et le Canada",
+   "en": "in French, English, German, Italian, Spanish and Dutch, with editions for the United Kingdom and Canada",
+   "de": "auf Französisch, Englisch, Deutsch, Italienisch, Spanisch und Niederländisch, mit Ausgaben für das Vereinigte Königreich und Kanada",
+   "it": "in francese, inglese, tedesco, italiano, spagnolo e olandese, con edizioni per il Regno Unito e il Canada",
+   "es": "en francés, inglés, alemán, italiano, español y neerlandés, con ediciones para el Reino Unido y Canadá",
+   "nl": "in het Frans, Engels, Duits, Italiaans, Spaans en Nederlands, met edities voor het Verenigd Koninkrijk en Canada"
+  },
+  "pages": {
+   "fr": "/partenariat/",
+   "en": "/en/partnership/",
+   "de": "/de/partnerschaft/",
+   "it": "/it/partnership/",
+   "es": "/es/colaboracion/",
+   "nl": "/nl/partnership/"
+  },
+  "contact": {
+   "fr": "/contact/",
+   "en": "/en/contact/",
+   "de": "/de/kontakt/",
+   "it": "/it/contatti/",
+   "es": "/es/contacto/",
+   "nl": "/nl/contact/"
+  }
+ },
+ "homebothub": {
+  "nom": "HomeBotHub",
+  "theme": {
+   "fr": "sur les robots domestiques : aspirateurs, laveurs de sols, robots lave-vitres, tondeuses et robots de piscine",
+   "en": "on home robots: robot vacuums, floor washers, window-cleaning robots, robotic mowers and pool robots",
+   "de": "zu Haushaltsrobotern: Saugroboter, Wischroboter, Fensterputzroboter, Mähroboter und Poolroboter",
+   "it": "sui robot domestici: robot aspirapolvere, lavapavimenti, robot lavavetri, robot tagliaerba e robot per piscina",
+   "es": "sobre robots domésticos: robots aspiradores, friegasuelos, robots limpiacristales, robots cortacésped y robots de piscina",
+   "nl": "over huishoudrobots: robotstofzuigers, dweilrobots, raamrobots, robotmaaiers en zwembadrobots"
+  },
+  "langues": {
+   "fr": "en français, anglais, allemand, italien, espagnol et néerlandais, avec des éditions pour le Royaume-Uni, le Canada et les États-Unis",
+   "en": "in French, English, German, Italian, Spanish and Dutch, with editions for the United Kingdom, Canada and the United States",
+   "de": "auf Französisch, Englisch, Deutsch, Italienisch, Spanisch und Niederländisch, mit Ausgaben für das Vereinigte Königreich, Kanada und die USA",
+   "it": "in francese, inglese, tedesco, italiano, spagnolo e olandese, con edizioni per il Regno Unito, il Canada e gli Stati Uniti",
+   "es": "en francés, inglés, alemán, italiano, español y neerlandés, con ediciones para el Reino Unido, Canadá y Estados Unidos",
+   "nl": "in het Frans, Engels, Duits, Italiaans, Spaans en Nederlands, met edities voor het Verenigd Koninkrijk, Canada en de Verenigde Staten"
+  },
+  "pages": {
+   "fr": "/partenariat/",
+   "en": "/en/partnership/",
+   "de": "/de/partnerschaft/",
+   "it": "/it/partnership/",
+   "es": "/es/colaboracion/",
+   "nl": "/nl/partnership/"
+  },
+  "contact": {
+   "fr": "/contact/",
+   "en": "/en/contact/",
+   "de": "/de/kontakt/",
+   "it": "/it/contatti/",
+   "es": "/es/contacto/",
+   "nl": "/nl/contact/"
+  }
+ },
+ "droneandrc": {
+  "nom": "Drone & RC",
+  "theme": {
+   "fr": "sur les drones et les véhicules radiocommandés : voitures, avions, hélicoptères et bateaux RC",
+   "en": "on drones and radio-controlled vehicles: RC cars, planes, helicopters and boats",
+   "de": "zu Drohnen und ferngesteuerten Fahrzeugen: RC-Autos, Flugmodelle, Hubschrauber und Boote",
+   "it": "sui droni e sui veicoli radiocomandati: auto, aeromodelli, elicotteri e barche RC",
+   "es": "sobre drones y vehículos radiocontrolados: coches, aviones, helicópteros y barcos RC",
+   "nl": "over drones en radiografisch bestuurbare voertuigen: RC-auto’s, vliegtuigen, helikopters en boten"
+  },
+  "langues": {
+   "fr": "en français, anglais, allemand, italien, espagnol et néerlandais, avec des éditions pour le Royaume-Uni et le Canada",
+   "en": "in French, English, German, Italian, Spanish and Dutch, with editions for the United Kingdom and Canada",
+   "de": "auf Französisch, Englisch, Deutsch, Italienisch, Spanisch und Niederländisch, mit Ausgaben für das Vereinigte Königreich und Kanada",
+   "it": "in francese, inglese, tedesco, italiano, spagnolo e olandese, con edizioni per il Regno Unito e il Canada",
+   "es": "en francés, inglés, alemán, italiano, español y neerlandés, con ediciones para el Reino Unido y Canadá",
+   "nl": "in het Frans, Engels, Duits, Italiaans, Spaans en Nederlands, met edities voor het Verenigd Koninkrijk en Canada"
+  },
+  "pages": {
+   "fr": "/partenariat/",
+   "en": "/en/partnership/",
+   "de": "/de/partnerschaft/",
+   "it": "/it/partnership/",
+   "es": "/es/colaboracion/",
+   "nl": "/nl/partnership/"
+  },
+  "contact": {
+   "fr": "/contact/",
+   "en": "/en/contact/",
+   "de": "/de/kontakt/",
+   "it": "/it/contatti/",
+   "es": "/es/contacto/",
+   "nl": "/nl/contact/"
+  }
+ },
+ "locaihome": {
+  "nom": "LocAIhome",
+  "theme": {
+   "fr": "sur l’intelligence artificielle locale à la maison : matériel, logiciels et usages",
+   "en": "on running AI locally at home: hardware, software and use cases",
+   "de": "zu lokaler künstlicher Intelligenz zu Hause: Hardware, Software und Anwendungen",
+   "it": "sull’intelligenza artificiale locale in casa: hardware, software e utilizzi",
+   "es": "sobre la inteligencia artificial local en casa: hardware, software y usos",
+   "nl": "over lokale kunstmatige intelligentie thuis: hardware, software en toepassingen"
+  },
+  "langues": {
+   "fr": "en français, anglais, allemand, italien, espagnol et néerlandais, avec des éditions pour le Royaume-Uni et le Canada",
+   "en": "in French, English, German, Italian, Spanish and Dutch, with editions for the United Kingdom and Canada",
+   "de": "auf Französisch, Englisch, Deutsch, Italienisch, Spanisch und Niederländisch, mit Ausgaben für das Vereinigte Königreich und Kanada",
+   "it": "in francese, inglese, tedesco, italiano, spagnolo e olandese, con edizioni per il Regno Unito e il Canada",
+   "es": "en francés, inglés, alemán, italiano, español y neerlandés, con ediciones para el Reino Unido y Canadá",
+   "nl": "in het Frans, Engels, Duits, Italiaans, Spaans en Nederlands, met edities voor het Verenigd Koninkrijk en Canada"
+  },
+  "pages": {
+   "fr": "/partenariat/",
+   "en": "/en/partnership/",
+   "de": "/de/partnerschaft/",
+   "it": "/it/partnership/",
+   "es": "/es/colaboracion/",
+   "nl": "/nl/partnership/"
+  },
+  "contact": {
+   "fr": "/contact/",
+   "en": "/en/contact/",
+   "de": "/de/kontakt/",
+   "it": "/it/contatto/",
+   "es": "/es/contacto/",
+   "nl": "/nl/contact/"
+  }
+ },
+ "1piece1ampoule": {
+  "nom": "1 pièce 1 ampoule",
+  "theme": {
+   "fr": "sur l’éclairage : ampoules, luminaires et éclairage connecté",
+   "en": "on lighting: bulbs, light fixtures and smart lighting",
+   "de": "zu Beleuchtung: Leuchtmittel, Leuchten und smarte Beleuchtung",
+   "it": "sull’illuminazione: lampadine, lampade e illuminazione smart",
+   "es": "sobre iluminación: bombillas, luminarias e iluminación inteligente",
+   "nl": "over verlichting: lampen, armaturen en slimme verlichting"
+  },
+  "langues": {
+   "fr": "en français, anglais, allemand, italien, espagnol et néerlandais, avec des éditions pour le Royaume-Uni et le Canada",
+   "en": "in French, English, German, Italian, Spanish and Dutch, with editions for the United Kingdom and Canada",
+   "de": "auf Französisch, Englisch, Deutsch, Italienisch, Spanisch und Niederländisch, mit Ausgaben für das Vereinigte Königreich und Kanada",
+   "it": "in francese, inglese, tedesco, italiano, spagnolo e olandese, con edizioni per il Regno Unito e il Canada",
+   "es": "en francés, inglés, alemán, italiano, español y neerlandés, con ediciones para el Reino Unido y Canadá",
+   "nl": "in het Frans, Engels, Duits, Italiaans, Spaans en Nederlands, met edities voor het Verenigd Koninkrijk en Canada"
+  },
+  "pages": {
+   "fr": "/partenariat/",
+   "en": "/en/partnership/",
+   "de": "/de/partnerschaft/",
+   "it": "/it/partnership/",
+   "es": "/es/colaboracion/",
+   "nl": "/nl/partnership/"
+  },
+  "contact": {
+   "fr": "/contact/",
+   "en": "/en/contact/",
+   "de": "/de/kontakt/",
+   "it": "/it/contatti/",
+   "es": "/es/contacto/",
+   "nl": "/nl/contact/"
+  }
+ },
+ "iapourmonmetier": {
+  "nom": "IA pour mon métier",
+  "theme": {
+   "fr": "sur l’intelligence artificielle appliquée aux métiers et aux petites entreprises",
+   "en": "on artificial intelligence applied to trades and small businesses",
+   "de": "zu künstlicher Intelligenz für Berufe und kleine Unternehmen",
+   "it": "sull’intelligenza artificiale applicata ai mestieri e alle piccole imprese",
+   "es": "sobre la inteligencia artificial aplicada a los oficios y a las pequeñas empresas",
+   "nl": "over kunstmatige intelligentie voor beroepen en kleine ondernemingen"
+  },
+  "langues": {
+   "fr": "en français, anglais, allemand, italien, espagnol et néerlandais, avec des éditions pour le Royaume-Uni et le Canada",
+   "en": "in French, English, German, Italian, Spanish and Dutch, with editions for the United Kingdom and Canada",
+   "de": "auf Französisch, Englisch, Deutsch, Italienisch, Spanisch und Niederländisch, mit Ausgaben für das Vereinigte Königreich und Kanada",
+   "it": "in francese, inglese, tedesco, italiano, spagnolo e olandese, con edizioni per il Regno Unito e il Canada",
+   "es": "en francés, inglés, alemán, italiano, español y neerlandés, con ediciones para el Reino Unido y Canadá",
+   "nl": "in het Frans, Engels, Duits, Italiaans, Spaans en Nederlands, met edities voor het Verenigd Koninkrijk en Canada"
+  },
+  "pages": {
+   "fr": "/partenariat/",
+   "en": "/en/partnership/",
+   "de": "/de/partnerschaft/",
+   "it": "/it/partnership/",
+   "es": "/es/colaboracion/",
+   "nl": "/nl/partnership/"
+  },
+  "contact": {
+   "fr": "/contact/",
+   "en": "/en/contact/",
+   "de": "/de/contact/",
+   "it": "/it/contatti/",
+   "es": "/es/contacto/",
+   "nl": "/nl/contact/"
+  }
+ },
+ "happypetlab": {
+  "nom": "Happy Pet Lab",
+  "theme": {
+   "fr": "sur les produits pour animaux de compagnie : alimentation, caméras, litières autonettoyantes et traceurs GPS",
+   "en": "on pet products: food, cameras, self-cleaning litter boxes and GPS trackers",
+   "de": "zu Produkten für Haustiere: Futter, Kameras, selbstreinigende Katzentoiletten und GPS-Tracker",
+   "it": "sui prodotti per animali domestici: alimentazione, telecamere, lettiere autopulenti e localizzatori GPS",
+   "es": "sobre productos para mascotas: alimentación, cámaras, areneros autolimpiables y localizadores GPS",
+   "nl": "over producten voor huisdieren: voeding, camera’s, zelfreinigende kattenbakken en gps-trackers"
+  },
+  "langues": {
+   "fr": "en français, anglais, allemand, italien, espagnol et néerlandais, avec des éditions pour le Royaume-Uni et le Canada",
+   "en": "in French, English, German, Italian, Spanish and Dutch, with editions for the United Kingdom and Canada",
+   "de": "auf Französisch, Englisch, Deutsch, Italienisch, Spanisch und Niederländisch, mit Ausgaben für das Vereinigte Königreich und Kanada",
+   "it": "in francese, inglese, tedesco, italiano, spagnolo e olandese, con edizioni per il Regno Unito e il Canada",
+   "es": "en francés, inglés, alemán, italiano, español y neerlandés, con ediciones para el Reino Unido y Canadá",
+   "nl": "in het Frans, Engels, Duits, Italiaans, Spaans en Nederlands, met edities voor het Verenigd Koninkrijk en Canada"
+  },
+  "pages": {
+   "fr": "/partenariat/",
+   "en": "/en/partnerships/",
+   "de": "/de/partnerschaft/",
+   "it": "/it/partnership/",
+   "es": "/es/colaboraciones/",
+   "nl": "/nl/partnership/"
+  },
+  "contact": {
+   "fr": "/contact/",
+   "en": "/en/contact/",
+   "de": "/de/kontakt/",
+   "it": "/it/contatti/",
+   "es": "/es/contacto/",
+   "nl": "/nl/contact/"
+  }
+ },
+ "piscinebot": {
+  "nom": "PiscineBot",
+  "theme": {
+   "fr": "sur les robots de piscine et les robots tondeuses",
+   "en": "on pool robots and robotic lawn mowers",
+   "de": "zu Poolrobotern und Mährobotern",
+   "it": "sui robot per piscina e sui robot tagliaerba",
+   "es": "sobre robots de piscina y robots cortacésped",
+   "nl": "over zwembadrobots en robotmaaiers"
+  },
+  "langues": {
+   "fr": "en français, anglais, allemand, italien, espagnol et néerlandais, avec des éditions pour le Royaume-Uni et le Canada",
+   "en": "in French, English, German, Italian, Spanish and Dutch, with editions for the United Kingdom and Canada",
+   "de": "auf Französisch, Englisch, Deutsch, Italienisch, Spanisch und Niederländisch, mit Ausgaben für das Vereinigte Königreich und Kanada",
+   "it": "in francese, inglese, tedesco, italiano, spagnolo e olandese, con edizioni per il Regno Unito e il Canada",
+   "es": "en francés, inglés, alemán, italiano, español y neerlandés, con ediciones para el Reino Unido y Canadá",
+   "nl": "in het Frans, Engels, Duits, Italiaans, Spaans en Nederlands, met edities voor het Verenigd Koninkrijk en Canada"
+  },
+  "pages": {
+   "fr": "/partenariat/",
+   "en": "/en/partnerships/",
+   "de": "/de/partnerschaften/",
+   "it": "/it/collaborazioni/",
+   "es": "/es/colaboraciones/",
+   "nl": "/nl/samenwerking/"
+  },
+  "contact": {
+   "fr": "/contact/",
+   "en": "/en/contact/",
+   "de": "/de/kontakt/",
+   "it": "/it/contatti/",
+   "es": "/es/contacto/",
+   "nl": "/nl/contact/"
+  }
+ },
+ "robot_educatif": {
+  "nom": "Robot éducatif",
+  "theme": {
+   "fr": "sur la robotique éducative, la programmation pour enfants et la domotique",
+   "en": "on educational robotics, programming for children and smart home",
+   "de": "zu Lernrobotik, Programmieren für Kinder und Smart Home",
+   "it": "sulla robotica educativa, la programmazione per bambini e la domotica",
+   "es": "sobre robótica educativa, programación para niños y domótica",
+   "nl": "over educatieve robotica, programmeren voor kinderen en domotica"
+  },
+  "langues": {
+   "fr": "en français, anglais, allemand, italien, espagnol et néerlandais, avec des éditions pour le Royaume-Uni et le Canada",
+   "en": "in French, English, German, Italian, Spanish and Dutch, with editions for the United Kingdom and Canada",
+   "de": "auf Französisch, Englisch, Deutsch, Italienisch, Spanisch und Niederländisch, mit Ausgaben für das Vereinigte Königreich und Kanada",
+   "it": "in francese, inglese, tedesco, italiano, spagnolo e olandese, con edizioni per il Regno Unito e il Canada",
+   "es": "en francés, inglés, alemán, italiano, español y neerlandés, con ediciones para el Reino Unido y Canadá",
+   "nl": "in het Frans, Engels, Duits, Italiaans, Spaans en Nederlands, met edities voor het Verenigd Koninkrijk en Canada"
+  },
+  "pages": {
+   "fr": "/partenariat/",
+   "en": "/en/partnership/",
+   "de": "/de/partnerschaft/",
+   "it": "/it/partnership/",
+   "es": "/es/colaboracion/",
+   "nl": "/nl/partnership/"
+  },
+  "contact": {
+   "fr": "/contact/"
+  }
+ },
+ "saunajardin": {
+  "nom": "SaunaJardin",
+  "theme": {
+   "fr": "sur le sauna de jardin : choisir, installer et chauffer",
+   "en": "on garden saunas: choosing, installing and heating",
+   "de": "zu Gartensaunen: Auswahl, Aufbau und Heizen",
+   "it": "sulle saune da giardino: scelta, installazione e riscaldamento",
+   "es": "sobre saunas de jardín: elección, instalación y calefacción",
+   "nl": "over tuinsauna’s: kiezen, installeren en verwarmen"
+  },
+  "langues": {
+   "fr": "en français, anglais, allemand, italien, espagnol et néerlandais, avec des éditions pour le Royaume-Uni et le Canada",
+   "en": "in French, English, German, Italian, Spanish and Dutch, with editions for the United Kingdom and Canada",
+   "de": "auf Französisch, Englisch, Deutsch, Italienisch, Spanisch und Niederländisch, mit Ausgaben für das Vereinigte Königreich und Kanada",
+   "it": "in francese, inglese, tedesco, italiano, spagnolo e olandese, con edizioni per il Regno Unito e il Canada",
+   "es": "en francés, inglés, alemán, italiano, español y neerlandés, con ediciones para el Reino Unido y Canadá",
+   "nl": "in het Frans, Engels, Duits, Italiaans, Spaans en Nederlands, met edities voor het Verenigd Koninkrijk en Canada"
+  },
+  "pages": {
+   "fr": "/partenariat/",
+   "en": "/en/partnership/",
+   "de": "/de/partnerschaft/",
+   "it": "/it/partnership/",
+   "es": "/es/colaboracion/",
+   "nl": "/nl/partnership/"
+  },
+  "contact": {
+   "fr": "/contact/",
+   "en": "/en/contact/",
+   "de": "/de/kontakt/",
+   "it": "/it/contatti/",
+   "es": "/es/contacto/",
+   "nl": "/nl/contact/"
+  }
+ },
+ "wattbalcon": {
+  "nom": "WattBalcon",
+  "theme": {
+   "fr": "sur l’énergie solaire et le stockage à la maison : kits solaires de balcon, batteries et stations électriques",
+   "en": "on solar energy and home storage: balcony solar kits, batteries and power stations",
+   "de": "zu Solarenergie und Speichern zu Hause: Balkonkraftwerke, Batterien und Powerstations",
+   "it": "sull’energia solare e l’accumulo domestico: kit solari da balcone, batterie e power station",
+   "es": "sobre energía solar y almacenamiento en casa: kits solares de balcón, baterías y estaciones de energía",
+   "nl": "over zonne-energie en opslag thuis: balkoncentrales, batterijen en powerstations"
+  },
+  "langues": {
+   "fr": "en français, anglais, allemand, italien, espagnol et néerlandais, avec des éditions pour le Royaume-Uni et le Canada",
+   "en": "in French, English, German, Italian, Spanish and Dutch, with editions for the United Kingdom and Canada",
+   "de": "auf Französisch, Englisch, Deutsch, Italienisch, Spanisch und Niederländisch, mit Ausgaben für das Vereinigte Königreich und Kanada",
+   "it": "in francese, inglese, tedesco, italiano, spagnolo e olandese, con edizioni per il Regno Unito e il Canada",
+   "es": "en francés, inglés, alemán, italiano, español y neerlandés, con ediciones para el Reino Unido y Canadá",
+   "nl": "in het Frans, Engels, Duits, Italiaans, Spaans en Nederlands, met edities voor het Verenigd Koninkrijk en Canada"
+  },
+  "pages": {
+   "fr": "/partenariat/",
+   "en": "/en/partnerships/",
+   "de": "/de/partnerschaften/",
+   "it": "/it/partenariato/",
+   "es": "/es/colaboracion/",
+   "nl": "/nl/samenwerking/"
+  },
+  "contact": {
+   "fr": "/contact/",
+   "en": "/en/contact/",
+   "de": "/de/kontakt/",
+   "it": "/it/contatto/",
+   "es": "/es/contacto/",
+   "nl": "/nl/contact/"
+  }
+ }
+}

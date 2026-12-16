@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "date": "2026-12-04",
+  "note": "Tags Amazon par site et par pays (créés et vérifiés par Manu le 04/12/2026). Les anciens tags restent valides et ne sont pas supprimés des comptes. Pays sans compte (AU, JP, SE, PL, BR, BE) : aucun lien.",
+  "anciens_tags": {
+    "fr": "manuso06-21",
+    "de": "roboteducat00-21",
+    "it": "roboteducat0f-21",
+    "es": "roboteducat07-21",
+    "uk": "roboteducatif-21",
+    "us": "roboteducatif-20",
+    "ca": "roboteducat03-20",
+    "nl": "manuso0607-21"
+  },
+  "hotes": {
+    "fr": "www.amazon.fr",
+    "de": "www.amazon.de",
+    "it": "www.amazon.it",
+    "es": "www.amazon.es",
+    "uk": "www.amazon.co.uk",
+    "us": "www.amazon.com",
+    "ca": "www.amazon.ca",
+    "nl": "www.amazon.nl"
+  },
+  "langue_page_vers_pays": {
+    "fr": "fr",
+    "de": "de",
+    "it": "it",
+    "es": "es",
+    "nl": "nl",
+    "uk": "uk",
+    "ca": "ca",
+    "en": "us"
+  },
+  "sites": {
+    "robot_educatif": {
+      "slug": "robotedu",
+      "tags": {
+        "fr": "robotedu-21",
+        "de": "robotedude-21",
+        "it": "roboteduit-21",
+        "es": "robotedues-21",
+        "uk": "roboteduuk-21",
+        "nl": "robotedunl-21",
+        "us": "roboteduus-20",
+        "ca": "roboteduca-20"
+      }
+    },
+    "scan3dlab": {
+      "slug": "scan3dlab",
+      "tags": {
+        "fr": "scan3dlab-21",
+        "de": "scan3dlabde-21",
+        "it": "scan3dlabit-21",
+        "es": "scan3dlabes-21",
+        "uk": "scan3dlabuk-21",
+        "nl": "scan3dlabnl-21",
+        "us": "scan3dlabus-20",
+        "ca": "scan3dlabca-20"
+      }
+    },
+    "homebothub": {
+      "slug": "homebothub",
+      "tags": {
+        "fr": "homebothub-21",
+        "de": "homebothubde-21",
+        "it": "homebothubit-21",
+        "es": "homebothubes-21",
+        "uk": "homebothubuk-21",
+        "nl": "homebothubnl-21",
+        "us": "homebothubus-20",
+        "ca": "homebothubca-20"
+      }
+    },
+    "droneandrc": {
+      "slug": "droneandrc",
+      "tags": {
+        "fr": "droneandrc-21",
+        "de": "droneandrcde-21",
+        "it": "droneandrcit-21",
+        "es": "droneandrces-21",
+        "uk": "droneandrcuk-21",
+        "nl": "droneandrcnl-21",
+        "us": "droneandrcus-20",
+        "ca": "droneandrcca-20"
+      }
+    },
+    "locaihome": {
+      "slug": "locaihome",
+      "tags": {
+        "fr": "locaihome-21",
+        "de": "locaihomede-21",
+        "it": "locaihomeit-21",
+        "es": "locaihomees-21",
+        "uk": "locaihomeuk-21",
+        "nl": "locaihomenl-21",
+        "us": "locaihomeus-20",
+        "ca": "locaihomeca-20"
+      }
+    },
+    "1piece1ampoule": {
+      "slug": "1piece1ampoule",
+      "tags": {
+        "fr": "1piece1ampoule-21",
+        "de": "1piece1ampoulede-21",
+        "it": "1piece1ampouleit-21",
+        "es": "1piece1ampoulees-21",
+        "uk": "1piece1ampouleuk-21",
+        "nl": "1piece1ampoulenl-21",
+        "us": "1piece1ampouleus-20",
+        "ca": "1piece1ampouleca-20"
+      }
+    },
+    "iapourmonmetier": {
+      "slug": "iapourmonmetier",
+      "tags": {
+        "fr": "iapourmonmetier-21",
+        "de": "iapourmonmetierde-21",
+        "it": "iapourmonmetierit-21",
+        "es": "iapourmonmetieres-21",
+        "uk": "iapourmonmetieruk-21",
+        "nl": "iapourmonmetiernl-21",
+        "us": "iapourmonmetierus-20",
+        "ca": "iapourmonmetierca-20"
+      }
+    },
+    "happypetlab": {
+      "slug": "happypetlab",
+      "tags": {
+        "fr": "happypetlab-21",
+        "de": "happypetlabde-21",
+        "it": "happypetlabit-21",
+        "es": "happypetlabes-21",
+        "uk": "happypetlabuk-21",
+        "nl": "happypetlabnl-21",
+        "us": "happypetlabus-20",
+        "ca": "happypetlabca-20"
+      }
+    },
+    "piscinebot": {
+      "slug": "piscinebot",
+      "tags": {
+        "fr": "piscinebot-21",
+        "de": "piscinebotde-21",
+        "it": "piscinebotit-21",
+        "es": "piscinebotes-21",
+        "uk": "piscinebotuk-21",
+        "nl": "piscinebotnl-21",
+        "us": "piscinebotus-20",
+        "ca": "piscinebotca-20"
+      }
+    },
+    "saunajardin": {
+      "slug": "saunajardin",
+      "tags": {
+        "fr": "saunajardin-21",
+        "de": "saunajardinde-21",
+        "it": "saunajardinit-21",
+        "es": "saunajardines-21",
+        "uk": "saunajardinuk-21",
+        "nl": "saunajardinnl-21",
+        "us": "saunajardinus-20",
+        "ca": "saunajardinca-20"
+      }
+    },
+    "wattbalcon": {
+      "slug": "wattbalcon",
+      "tags": {
+        "fr": "wattbalcon-21",
+        "de": "wattbalconde-21",
+        "it": "wattbalconit-21",
+        "es": "wattbalcones-21",
+        "uk": "wattbalconuk-21",
+        "nl": "wattbalconnl-21",
+        "us": "wattbalconus-20",
+        "ca": "wattbalconca-20"
+      }
+    }
+  }
+}

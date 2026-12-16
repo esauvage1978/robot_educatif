@@ -1,10 +1,8 @@
 ---
 title: "Python avancé — itérateurs, générateurs et itertools"
-headline: "Python avancé — itérateurs, générateurs et itertools"
 description: "Protocole iterator, yield, générateurs, itertools.chain et islice ; flux paresseux et mémoire ; ressources ; 20 exercices avec solutions repliables."
 pubDate: 2026-03-29
 updatedDate: 2026-03-29
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.png"
 series: Python avancé
 seriesOrder: 1
 tags: ["Python", "Programmation", "Avancé"]
@@ -339,4 +337,4 @@ list(chain.from_iterable([[1], [2], [3]]))</code></pre>
 
 ## Amazon (partenaire)
 
-- [Python avancé programmation](https://www.amazon.fr/s?k=python+avanc%C3%A9+livre&tag=manuso06-21)
+- Python avancé programmation

@@ -1,0 +1,333 @@
+---
+import HubEssentials from '../components/HubEssentials.astro';
+import '../styles/global.css';
+import '../styles/dark-mobile-surfaces-fix.css';
+import '../styles/article-refonte.css';
+import ArticleQuestionForm from '../components/ArticleQuestionForm.astro';
+import ShareButtons from '../components/ShareButtons.astro';
+import PageRatingWidget from '../components/PageRatingWidget.astro';
+import BaseHead from '../components/BaseHead.astro';
+import StructuredDataFaq from '../components/StructuredDataFaq.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import ArticleTemplateShell from '../components/article-template/ArticleTemplateShell.astro';
+import GuideOfferRail from '../components/GuideOfferRail.astro';
+import { reviewPageForPath } from '../lib/reviewOffers.mjs';
+import { findPair, slugOf } from '../lib/i18n.mjs';
+import { EN_ASIDE_HUB_LINKS } from '../lib/enAsideHubLinks.mjs';
+import { getIllustration } from '../lib/illustration';
+import { resolveArticleOgImage } from '../lib/articleOgImage.mjs';
+import { withBase } from '../lib/siteUrl';
+import ArticleByline from '../components/ArticleByline.astro';
+import StructuredDataArticle from '../components/StructuredDataArticle.astro';
+import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
+import { guideArticleDates } from '../lib/guideArticleDates.mjs';
+import EditorialReadAlso from '../components/EditorialReadAlso.astro';
+import ShareBarVisuel from '../components/ShareBarVisuel.astro';
+import GscIntentCta from '../components/GscIntentCta.astro';
+import { gscIntentForPath } from '../lib/gscIntentPages.mjs';
+import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
+import { isArticleRefonte } from '../lib/articleRefonte.mjs';
+const fm = Astro.props.frontmatter ?? Astro.props;
+const { title, description, updated, shareTitle, shareDescription, lang: htmlLang = 'en' } = fm;
+const pageLang = htmlLang === 'nl' ? 'nl' : 'en';
+const isNlPage = pageLang === 'nl';
+const minutesRead = Number(fm.minutesRead);
+const readingMinutes = Number.isFinite(minutesRead) && minutesRead > 0 ? minutesRead : undefined;
+const _p = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
+const { pubDate, updatedDate } = guideArticleDates(fm);
+const articleSlug = _p.replace(/^\/(en|uk|ca|us)\//, '').replace(/\/$/, '') || 'page';
+const pair = findPair(_p);
+const frSlug = pair && pair.fr ? slugOf(pair.fr) : '';
+const _n = _p.endsWith('/') ? _p : _p + '/';
+const realHero = typeof fm.heroImage === 'string' && fm.heroImage.trim() ? fm.heroImage.trim() : '';
+const ill = realHero ? { src: realHero, alt: title, real: true } : (frSlug ? getIllustration(frSlug) : null);
+const ogImage = resolveArticleOgImage({ heroImage: realHero, articleSlug, pathname: _n }) ?? undefined;
+const isSmart = _n.startsWith('/en/smart-home/');
+const others = isNlPage
+	? []
+	: EN_ASIDE_HUB_LINKS.filter((x) => x.href !== _n && x.href.startsWith('/en/smart-home/') === isSmart);
+const hubRelated = others.slice(0, 5).map((o) => ({ title: o.title, href: o.href }));
+const sharePath = _n;
+const reviewPage = reviewPageForPath(_n);
+const isReviewLayout = Boolean(reviewPage?.review);
+const reviewOffer = reviewPage?.offer ?? null;
+const gscIntent = gscIntentForPath(Astro.url.pathname);
+const homeUrl = isNlPage ? '/nl/' : _n.startsWith('/uk/') ? '/uk/' : _n.startsWith('/ca/') ? '/ca/' : '/en/';
+const articleRefonte = isArticleRefonte({ slug: articleSlug, pathname: _n, frontmatter: fm });
+const noelHref =
+	NOEL_PATHS[
+		Astro.url.pathname.includes('/uk/')
+			? 'uk'
+			: Astro.url.pathname.includes('/ca/')
+				? 'ca'
+				: 'en'
+	] || NOEL_PATHS.en;
+---
+<html lang={pageLang === 'nl' ? 'nl' : htmlLang}>
+	<head>
+		<BaseHead title={title} description={description} image={ogImage} ogType="article" pubDate={pubDate} updatedDate={updatedDate} />
+		<StructuredDataArticle
+			title={title}
+			description={description}
+			pubDate={pubDate}
+			updatedDate={updatedDate}
+			heroImage={ogImage}
+			articleSlug={articleSlug}
+		/>
+		<StructuredDataBreadcrumb items={[{ name: 'Home', url: homeUrl }, { name: title, url: _n }]} />
+		<StructuredDataFaq items={fm.faqSchema} />
+		<style>
+			main {
+				width: 100%;
+				padding-top: 0;
+			}
+			.hero-article {
+				width: 100%;
+				max-width: 100%;
+				position: relative;
+				margin-left: 0;
+				margin-right: 0;
+				margin-bottom: 2rem;
+				border-radius: 0;
+				overflow: hidden;
+				border: none;
+				border-bottom: 1px solid var(--surface-border);
+				background: var(--page-bg);
+				box-shadow: none;
+			}
+			.hero-article-media {
+				max-width: 1023px;
+				margin: 0 auto;
+				padding: 0.35rem 1.25rem 1.75rem;
+				box-sizing: border-box;
+				background: transparent;
+			}
+			.hero-article-media img {
+				display: block;
+				width: 100%;
+				height: auto;
+				aspect-ratio: 16 / 9;
+				object-fit: contain;
+				border-radius: 1.35rem;
+				box-shadow: 0 10px 28px rgba(11, 31, 42, 0.08);
+			}
+			
+			@media (max-width: 768px) {
+				.hero-article-media {
+					max-width: 100%;
+				}
+			}
+			.hero-article-content {
+				width: min(1140px, calc(100% - 2.5rem));
+				margin: 0 auto;
+				padding: 1.75rem 0 2rem 0;
+				background: transparent;
+			}
+			.hero-article:not(:has(.hero-article-media)) .hero-article-content {
+				padding-top: 2.5rem;
+			}
+			.hero-article-content h1 {
+				margin: 0 0 0.6rem 0;
+				font-size: clamp(1.65rem, 3.2vw, 2.65rem);
+				max-width: 100%;
+				line-height: 1.14;
+			}
+			.hero-article-content .hero-desc {
+				margin: 0;
+				color: rgb(var(--gray));
+				font-size: 1.125rem;
+				line-height: 1.55;
+				max-width: 100%;
+				font-family: var(--font-body, system-ui);
+			}
+			.hero-meta {
+				display: inline-flex;
+				flex-wrap: wrap;
+				gap: 0.65rem 1rem;
+				align-items: center;
+				margin-bottom: 0.75rem;
+				color: rgb(var(--gray));
+				font-size: 0.88rem;
+				font-family: var(--font-body, system-ui);
+				font-weight: 600;
+				letter-spacing: 0.02em;
+			}
+			.hero-article-toolbar {
+				display: flex;
+				flex-wrap: wrap;
+				align-items: flex-start;
+				justify-content: flex-start;
+				gap: 0.65rem 1rem;
+				margin: 0 0 0.85rem 0;
+			}
+			.hero-article-toolbar .hero-categories {
+				flex: 1 1 auto;
+				min-width: 0;
+				margin: 0;
+			}
+			.hero-article-toolbar .article-engagement--hero {
+				margin-left: auto;
+			}
+			.hero-article-toolbar .article-engagement--hero:only-child {
+				margin-left: 0;
+				max-width: 100%;
+			}
+			.hero-article-toolbar .pinterest-hero-button {
+				flex-shrink: 0;
+			}
+			.hero-categories {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 0.45rem 0.5rem;
+				align-items: center;
+				margin: 0 0 0.85rem 0;
+				padding: 0;
+				list-style: none;
+			}
+			.hero-categories li {
+				margin: 0;
+			}
+		.hero-categories a {
+			display: inline-block;
+			padding: 0.28rem 0.65rem;
+			font-size: 0.82rem;
+			font-weight: 600;
+			font-family: var(--font-body, system-ui);
+			text-decoration: none;
+			color: var(--accent-dark);
+			background: color-mix(in oklab, var(--accent-dark) 12%, transparent);
+			border: 1px solid color-mix(in oklab, var(--accent-dark) 28%, var(--surface-border));
+			border-radius: 999px;
+			transition: background 0.12s ease, color 0.12s ease;
+		}
+		
+		.hero-categories a:hover {
+			background: color-mix(in oklab, var(--accent-dark) 22%, transparent);
+		}
+		
+			.page-layout {
+				width: min(1200px, calc(100% - 2em));
+				margin: 0 auto;
+				display: grid;
+				grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr);
+				gap: 2rem;
+				align-items: start;
+				min-width: 0;
+			}
+			.page-layout > article {
+				min-width: 0;
+			}
+			@media (max-width: 1023px) {
+				.page-layout--with-sidebar {
+					grid-template-columns: 1fr;
+				}
+				.page-layout--with-sidebar > :global(.guide-rail),
+				.page-layout--with-sidebar > :global(.guide-sidebar) {
+					order: -1;
+				}
+			}
+			/* Typo et images du corps d’article : src/styles/global.css (.prose) */
+			.last-updated-on {
+				font-style: italic;
+			}
+			.hero-author {
+				font-weight: 600;
+				color: rgb(var(--gray-dark));
+			}
+		@media (max-width: 720px) {
+			.hero-article {
+				width: 100%;
+				max-width: 100%;
+				margin-left: 0;
+				margin-right: 0;
+				margin-bottom: 1rem !important;
+			}
+			.hero-article-media {
+				max-width: 100% !important;
+			}
+				.hero-article-media img {
+				object-fit: contain !important;
+				border-radius: 1.1rem !important;
+			}
+			.hero-article-content {
+				padding: 0 0.9rem 0.9rem !important;
+				width: 100%;
+				box-sizing: border-box;
+			}
+			.hero-meta {
+				margin-bottom: 0.15rem !important;
+				font-size: 0.76rem !important;
+				gap: 0.2rem 0.45rem !important;
+			}
+			.hero-article-toolbar {
+				margin-bottom: 0.3rem !important;
+				gap: 0.25rem 0.5rem !important;
+			}
+			.hero-categories {
+				margin-bottom: 0.4rem !important;
+				gap: 0.3rem !important;
+			}
+			.hero-categories a {
+				padding: 0.2rem 0.5rem !important;
+				font-size: 0.78rem !important;
+			}
+			.hero-article-content h1 {
+				margin-top: 0 !important;
+				margin-bottom: 0.3rem !important;
+				font-size: clamp(1.35rem, 4vw, 1.75rem) !important;
+			}
+			.hero-article-content .hero-desc {
+				font-size: 0.95rem !important;
+				line-height: 1.4 !important;
+			}
+			.page-layout {
+				grid-template-columns: 1fr;
+			}
+		}
+		</style>
+	</head>
+	<body class:list={['guide-tpl-body', articleRefonte && 'article-refonte--on']}>
+		<Header />
+		<ArticleTemplateShell
+			lang={pageLang}
+			title={title}
+			description={description}
+			crumbs={[{ label: 'Home', href: homeUrl }, { label: title }]}
+			relatedLinks={hubRelated}
+		>
+			<Fragment slot="byline">
+				<ArticleByline lang={pageLang} dateText={updated} updated={Boolean(updated)} minutes={readingMinutes} />
+			</Fragment>
+			{ill && (
+				<Fragment slot="media">
+					<img src={withBase(ill.src)} alt={ill.alt || title} width="960" height="540" fetchpriority="high" decoding="async" />
+					{!ill.real && (
+						<p class="ai-illustration-caption">AI-generated illustration</p>
+					)}
+				</Fragment>
+			)}
+			{reviewOffer && !articleRefonte && (
+				<Fragment slot="before">
+					<GuideOfferRail offer={reviewOffer} />
+				</Fragment>
+			)}
+			<HubEssentials />
+			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
+			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
+			<slot />
+			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
+			<Fragment slot="readalso">
+				<EditorialReadAlso />
+			</Fragment>
+			<Fragment slot="engage-row">
+				<ShareBarVisuel url={withBase(sharePath)} title={shareTitle ?? title} description={shareDescription ?? description} lang={pageLang} />
+			</Fragment>
+			<Fragment slot="engage">
+				<PageRatingWidget lang={pageLang} />
+				<ArticleQuestionForm lang={pageLang} pageTitle={title} />
+			</Fragment>
+		</ArticleTemplateShell>
+		<Footer />
+	</body>
+</html>

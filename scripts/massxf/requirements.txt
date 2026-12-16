@@ -1,0 +1,4 @@
+# Référence pour regénérer le vendor (pas d'install pip sur la machine Windows de publication) :
+#   pip install beautifulsoup4 -t scripts/massxf/vendor
+# Runtime : scripts/massxf/vendor/ (committé dans le dépôt).
+beautifulsoup4>=4.12

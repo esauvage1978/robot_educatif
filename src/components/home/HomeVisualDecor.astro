@@ -1,0 +1,46 @@
+---
+/** SVG décoratifs (aria-hidden) pour le héros accueil pilote. */
+---
+<div class="hvd" aria-hidden="true">
+	<svg class="hvd__diagonal" viewBox="0 0 1200 480" preserveAspectRatio="none">
+		<defs>
+			<linearGradient id="hvd-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+				<stop offset="0%" stop-color="#101c32" />
+				<stop offset="45%" stop-color="#2a1f6e" />
+				<stop offset="72%" stop-color="#087c73" />
+				<stop offset="100%" stop-color="#101c32" />
+			</linearGradient>
+		</defs>
+		<rect width="1200" height="480" fill="url(#hvd-grad)" />
+		<path d="M0 320 L420 0 L520 0 L80 480 L0 480 Z" fill="rgba(72,229,203,0.08)" />
+		<path d="M680 480 L920 120 L1200 200 L1200 480 Z" fill="rgba(255,211,90,0.06)" />
+	</svg>
+	<svg class="hvd__grid" viewBox="0 0 200 200">
+		<pattern id="hvd-dots" width="16" height="16" patternUnits="userSpaceOnUse">
+			<circle cx="2" cy="2" r="1.2" fill="rgba(255,255,255,0.12)" />
+		</pattern>
+		<rect width="200" height="200" fill="url(#hvd-dots)" />
+	</svg>
+</div>
+<style>
+	.hvd {
+		position: absolute;
+		inset: 0;
+		overflow: hidden;
+		pointer-events: none;
+	}
+	.hvd__diagonal {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+	}
+	.hvd__grid {
+		position: absolute;
+		right: -2rem;
+		top: 10%;
+		width: min(40%, 280px);
+		height: auto;
+		opacity: 0.5;
+	}
+</style>

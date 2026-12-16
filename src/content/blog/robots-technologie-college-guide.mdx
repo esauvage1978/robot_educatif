@@ -1,0 +1,249 @@
+---
+title: "Robots pour la technologie au collège : guide complet 2026"
+description: "Robots pour la technologie au collège, de la 6e à la 3e : mBot, mBot2, ELEGOO, séances Scratch ou Python, et prix unitaires relevés le 6 novembre 2026."
+pubDate: "2026-10-13"
+updatedDate: "2026-12-03"
+heroImage: "../../assets/blog-heroes/hero-mbot-vs.webp"
+amazonPreset: mbot2
+categories:
+  - "Guide"
+  - "Technologie"
+  - "Collège"
+  - "6e à 3e"
+relatedLinks:
+  - title: "Équiper une classe en robots : budget"
+    href: "/equiper-classe-robots-budget-packs-2026/"
+  - title: "Prix mBot, mBot2, Ranger : comparatif"
+    href: "/prix-mbot-mbot2-ranger-comparatif-2026/"
+  - title: "Programmation enfant : à quel âge ?"
+    href: "/programmation-enfant-a-quel-age-commencer/"
+  - title: "Premier programme mBot"
+    href: "/mon-premier-programme-mbot/"
+---
+
+import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
+import ComparisonTable from '../../components/ComparisonTable.astro';
+import ProductBox from '../../components/ProductBox.astro';
+
+<AffiliateDisclosure variant="compact" />
+
+<ComparisonTable
+  products={[
+    { id: 'mbot', badge: '6e-5e Scratch' },
+    { id: 'mbot2', badge: '4e-3e Python' },
+    { id: 'elegoo-robot-car', badge: 'Option Arduino' },
+  ]}
+  title="Robots par cycle collège"
+/>
+
+En technologie, de la 6e à la 3e, les élèves doivent écrire un programme, le tester, et le corriger quand le robot ne fait pas le parcours. Ce guide propose des machines et des séances pour tenir cet attendu. Il ne remplace pas les repères d'Éduscol, et il ne transforme pas un choix pédagogique en obligation du bulletin officiel.
+
+Trois prix unitaires ont été relevés sur Amazon.fr le 6 novembre 2026. Le [mBot](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21) est à 89,99 €, le [mBot2](https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21) à 167,95 €, la [voiture ELEGOO V4.0](https://www.amazon.fr/dp/B078Y9RYM2?tag=manuso06-21) à 79,99 €. Huit mBot font donc 719,92 €, six mBot2 font 1 007,70 €. Ce sont des multiplications du prix unitaire, pas des lots vendus tels quels, et ils ne comprennent ni les piles, ni les tapis, ni l'armoire. Le chiffrage par pack est dans [équiper une classe](/equiper-classe-robots-budget-packs-2026/).
+
+## Ce que les programmes demandent vraiment
+
+Au cycle 3, donc en 6e pour la technologie, l'élève programme des déplacements, utilise un capteur simple, et distingue une séquence d'une boucle. Il doit pouvoir dire si son programme a réussi. Les blocs, dans Scratch ou dans mBlock, suffisent. Le texte officiel ne fixe pas un nombre de séances. Une progression tenable en tient six à huit dans l'année, à l'intérieur des heures de technologie, pas à la place de tout le programme.
+
+Au cycle 4, on attend un programme structuré, avec des conditions et des variables, puis un projet où capteurs et actionneurs interagissent. En 5e, les blocs restent le support le plus lisible. En 4e et en 3e, Python devient un bon outil de transition vers le lycée. Ce n'est pas écrit comme l'unique langage autorisé : une classe qui reste en blocs peut encore évaluer les compétences, à condition que l'algorithme soit visible. Comptez plutôt huit à douze séances si un projet de 3e occupe la fin d'année. Ce volume est celui de ce guide, pas un horaire national.
+
+## Quel robot à quel niveau
+
+### 6e et 5e : le mBot
+
+<ProductBox
+  productId="mbot"
+  name="Makeblock mBot"
+  asin="B07XR98YYQ"
+  ages="11-13 ans (6e-5e)"
+  languages={['Scratch', 'Arduino']}
+  pros={[
+    'Blocs pour les déplacements du cycle 3',
+    'Montage 15 min (séance découverte)',
+    'mBlock, blocs proches de Scratch',
+    'Capteurs variés (ultrason, ligne, lumière)',
+    'Réparation simple'
+  ]}
+  badge="Référence 6e-5e"
+  position={1}
+/>
+
+mBlock reprend les idées de Scratch, séquence, boucle et condition. Ce n'est pas l'éditeur publié par la fondation Scratch. En classe, l'important est que le robot parte dans la séance. Ultrason, suivi de ligne et lumière sont déjà sur le châssis. Les vis restent accessibles, ce qui permet de remplacer une roue sans renvoyer tout le robot.
+
+En 6e, quatre activités suffisent. Un parcours imposé (avancer, tourner, attendre) fait comprendre la séquence. Éviter un obstacle ajoute une condition sur la distance. Suivre une ligne noire ajoute une boucle. Jouer une mélodie sur le buzzer réutilise la séquence sans les moteurs. Le premier programme pas à pas est dans [mon premier programme mBot](/mon-premier-programme-mbot/).
+
+En 5e, on reprend les mêmes capteurs avec des variables. Un radar de recul change le son selon des paliers de distance. Un compteur d'intrusions incrémente une variable. Un labyrinthe imbrique une boucle et des conditions. Huit mBot pour une classe, en groupes de trois, représentent 8 × 89,99 €, soit 719,92 € de robots seuls au tarif du 6 novembre 2026. Le mBot classique a besoin de piles AA, dont le prix se consulte à part.
+
+### 4e et 3e : le mBot2
+
+<ProductBox
+  productId="mbot2"
+  name="Makeblock mBot2"
+  asin="B0919F9CKS"
+  ages="13-15 ans (4e-3e)"
+  languages={['Scratch', 'Python']}
+  pros={[
+    'Python dans mBlock, blocs conservés',
+    'CyberPi = ordinateur embarqué',
+    'Wi-Fi pour projets IoT',
+    'Progression naturelle Scratch → Python',
+    'Écran couleur (affichage graphique)'
+  ]}
+  badge="Recommandé 4e-3e"
+  position={2}
+/>
+
+La carte CyberPi du mBot2 a un écran couleur, le Wi-Fi, et elle exécute du Python dans mBlock tout en gardant les blocs. Ce Python sert à écrire un programme, il n'est pas imposé par un texte officiel comme seul langage possible. En 4e, on reprend un défi déjà réussi en blocs et on le réécrit en texte, puis on affiche une température, on envoie une notification si le réseau de l'établissement l'autorise, et on lit l'accéléromètre. En 3e, le projet long peut être une station qui affiche une mesure, un compteur de places, un petit échange entre deux robots, ou un messager. Chacun de ces sujets tient en un cahier des charges, pas en un mode d'emploi unique.
+
+Six mBot2 font 6 × 167,95 €, soit 1 007,70 € de robots seuls au relevé du 6 novembre 2026. La batterie est dans le robot. Les capteurs mBuild en plus ne sont pas chiffrés ici.
+
+### Quand la voiture ELEGOO a du sens
+
+<ProductBox
+  productId="elegoo-robot-car"
+  name="ELEGOO Kit Voiture Robot V4.0"
+  asin="B078Y9RYM2"
+  ages="14+ ans (3e)"
+  languages={['Arduino C']}
+  pros={[
+    'Arduino C/C++ (proche industrie)',
+    'Caméra FPV intégrée',
+    'Tutoriels détaillés',
+    'Excellent rapport qualité-prix',
+    'Écosystème Arduino immense'
+  ]}
+  badge="Option lycée/STI2D"
+  position={3}
+/>
+
+La voiture ELEGOO, à 79,99 € le 6 novembre 2026, parle l'Arduino en C. Elle a un suivi de ligne, un évitement d'obstacle et une caméra. Elle convient en 3e si les mBot occupent déjà la 6e et la 5e, si le projet regarde une image, ou si l'équipe prépare une orientation vers la STI2D. L'écart avec le mBot2 se lit sur les fiches : 79,99 € d'un côté, 167,95 € de l'autre. Ce n'est pas le même langage ni le même temps de prise en main.
+
+Le C se lit moins vite que les blocs. Il n'y a pas d'écran sur le robot : les messages passent par la liaison série de l'ordinateur. Les capteurs se branchent, ils ne sont pas tous prémontés comme sur un mBot. Prévoyez des séances plus longues, ou réservez ce kit au groupe qui a déjà programmé.
+
+## Une progression sur quatre ans
+
+Les durées sont des heures de cours, à recaler sur l'emploi du temps réel. L'évaluation proposée juge le programme et la démonstration, pas la marque du robot.
+
+En 6e, huit heures suffisent pour un premier contact. La première heure est le montage : vis, moteurs, câbles, et un robot qui roule tout droit avec le programme d'exemple. L'heure suivante fixe avancer, tourner et s'arrêter. Deux heures passent sur l'ultrason : lire une distance, choisir un seuil, déclencher une alerte. Deux heures suivent la ligne noire, avec une boucle qui corrige la trajectoire. Les deux dernières laissent un défi à un binôme, à partir de ce qui a déjà marché. On évalue en observant la séance et avec une courte autoévaluation : le robot fait-il le parcours annoncé ?
+
+En 5e, dix heures structurent l'algorithme. Une heure retrouve les réflexes de 6e. Deux heures introduisent une variable : un compteur, un score, un temps. Deux heures imbriquent des conditions, y compris un « et » et un « ou ». Deux heures sortent un morceau de programme réutilisable, l'équivalent d'une fonction. Les trois dernières construisent un labyrinthe que le robot traverse sans qu'on le pilote à la main. La note porte sur le programme et sur une démonstration, pas sur un oral.
+
+En 4e, dix heures font passer au texte. Deux heures montrent la syntaxe Python et l'indentation, dans mBlock, à côté du bloc équivalent. Trois heures retraduisent un défi déjà réussi en 5e. Deux heures branchent un capteur qui n'avait pas été utilisé, température ou lumière. Une heure affiche la mesure sur l'écran de la CyberPi. Les deux dernières envoient une information plus loin, seulement si le réseau du collège l'autorise. On peut évaluer par un court questionnaire sur la syntaxe et par un programme commenté.
+
+En 3e, douze heures tiennent un projet. La première écrit le besoin et les contraintes. Deux heures posent l'algorithme, sur papier ou en logigramme, avant le code. Six heures réalisent, testent et corrigent. Une heure rédige une notice qu'un autre groupe peut suivre. Deux heures servent à montrer le robot et à en parler cinq minutes. Cet oral entraîne une prise de parole. Il peut nourrir l'oral du brevet si l'équipe pédagogique retient le projet. Ce n'est pas, à lui seul, l'épreuve.
+
+## Quatre activités prêtes à lancer
+
+### En 6e, un feu bicolore
+
+Le robot allume une LED rouge, attend, puis une LED verte, et recommence. En blocs, la structure est : au drapeau, répéter sans fin, allumer le rouge, attendre trois secondes, éteindre le rouge, allumer le vert, attendre deux secondes, éteindre le vert. On évalue la séquence, la boucle et la temporisation. Comptez une heure, dont la moitié pour écrire et la moitié pour constater que les temps ne sont pas ceux qu'on croyait. Les noms de blocs dans mBlock suivent l'extension mBot installée. S'ils diffèrent de ce paragraphe, le [guide mBlock 5](/premier-pas-avec-mblock-5/) montre où charger cette extension.
+
+### En 5e, un radar de recul
+
+L'ultrason mesure la distance. Au-delà de 50 cm, une LED verte reste allumée et le buzzer se tait. Entre 20 et 50 cm, une LED orange s'allume et le bip est lent. En dessous de 20 cm, la LED rouge s'allume et le bip s'accélère. Les seuils sont ceux de l'activité, pas une norme de voiture. On évalue les conditions multiples et l'usage d'une variable pour la distance. Prévoyez deux heures, le temps de découvrir le capteur avant de régler les paliers. Ce qu'on doit voir : le comportement change quand on approche la main, et il ne change pas si le capteur regarde le plafond.
+
+### En 4e, la température sur l'écran
+
+Le programme affiche la température lue par la CyberPi, puis attend une seconde. L'exemple ci-dessous reprend l'API souvent montrée dans les exemples Makeblock. Il n'a pas été rejoué sur un mBot2 pour cette mise à jour. Si `get_temperature` ou `show_label` est refusé, ouvrez l'aide Python de mBlock pour la version installée en salle : les noms de fonctions bougent d'une version à l'autre.
+
+```python
+import cyberpi
+import time
+
+while True:
+    temp = cyberpi.get_temperature()
+    cyberpi.display.show_label(str(temp) + "°C", 16)
+    time.sleep(1)
+```
+
+On évalue l'import d'une bibliothèque, la boucle et l'affichage. Comptez deux heures, surtout si c'est le premier fichier Python du groupe. Ce qu'on doit observer : un nombre qui change quand on réchauffe le capteur avec la main, pas un texte figé.
+
+### En 3e, un parking qui compte
+
+Deux ultrasons, un à l'entrée et un à la sortie, incrémentent ou décrémentent une variable `places_occupees`, sans dépasser `places_totales` ni descendre sous zéro. L'écran affiche les places restantes. Une LED verte ou rouge reprend la même information pour qui ne lit pas l'écran. C'est un programme à états, pas un exercice d'une heure. Prévoyez environ six heures : cahier des charges, essais avec un seul capteur, puis les deux, puis l'affichage. La réussite se voit quand une personne qui n'a pas écrit le code entre et sort, et que le compteur suit.
+
+## Organiser vingt-quatre élèves et huit robots
+
+Des îlots de trois fonctionnent : un élève écrit, un autre dicte ou vérifie, le troisième pose le robot sur le parcours. On tourne les rôles toutes les quinze minutes, sinon le même élève garde le clavier. Un repère de couleur sur le robot et sur la fiche du groupe évite la dispute du « premier arrivé ». Un chrono visible vaut mieux qu'une négociation. La fiche de suivi note qui a fait le parcours, pas une sanction. En fin d'heure, une fiche plastifiée (câble, télécommande, vis) et deux élèves responsables du matériel pour la semaine suffisent. Oublier le rangement peut coûter cinq minutes de remise en ordre au début de la séance suivante, annoncées à l'avance.
+
+## Autour des robots
+
+Le mBot a besoin de piles AA rechargeables, en assez de jeux pour qu'un lot charge pendant que l'autre est sur les robots. Le prix du chargeur et des piles n'est pas dans le relevé : consultez-le. Ne le remplacez pas par une recherche « piles » qui ne nomme pas un produit. Un tapis de ligne noire évite de scotcher le sol de la salle. Son prix se consulte aussi. Des obstacles en carton ou en livres ne coûtent rien.
+
+Les extensions mBuild, pour le [mBot](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21) ou le [mBot2](https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21), n'ont d'intérêt que si la séance les nomme déjà. Un poste pour deux élèves suffit quand la salle informatique n'est pas libre, et un vidéoprojecteur sert à montrer un bloc avant que tout le monde clique. Une arène, une rampe ou un décor de mission sont du confort. Ils ne débloquent pas la compétence.
+
+## Se former avant la première séance
+
+Trois heures permettent de ne pas découvrir le robot avec les élèves. Une demi-heure pour le monter, une demi-heure dans mBlock, une heure et demie sur cinq défis (avancer, ultrason, ligne, et deux variantes), une demi-heure pour le Bluetooth qui ne voit pas le robot et pour une mise à jour de firmware. Le dépannage se vérifie en retrouvant le robot dans la liste des appareils, puis en voyant le programme d'exemple partir.
+
+Une formation de deux jours, souvent proposée au plan académique, couvre d'abord la 6e et la 5e, puis Python en 4e-3e. L'inscription se fait en général entre juin et septembre. Que le stage soit sans frais pour l'enseignant dépend de l'académie : vérifiez-le, ne l'inscrivez pas d'office à zéro dans le budget. En ligne, enchaînez [mBlock 5](/premier-pas-avec-mblock-5/) et [le premier programme mBot](/mon-premier-programme-mbot/). Les tutoriels Makeblock et les forums de technologie complètent, à condition de croiser avec le programme, pas de copier une séance trop longue pour l'heure de cours.
+
+## Ce que coûte une salle, robots seuls
+
+L'exemple ci-dessous équipe une salle partagée : huit mBot pour la 6e et la 5e, quatre mBot2 pour la 4e et la 3e. Les montants datent du prix unitaire du 6 novembre 2026.
+
+<div class="tableau empile">
+<table>
+<thead><tr>
+<th scope="col">Poste</th>
+<th scope="col">Détail</th>
+<th scope="col">Montant</th>
+</tr></thead><tbody>
+<tr>
+<td data-label="Poste"><span class="td-val">8 mBot</span></td>
+<td data-label="Détail"><span class="td-val">8 × 89,99 €, 6e et 5e</span></td>
+<td data-label="Montant"><span class="td-val">719,92 €</span></td>
+</tr>
+<tr>
+<td data-label="Poste"><span class="td-val">4 mBot2</span></td>
+<td data-label="Détail"><span class="td-val">4 × 167,95 €, 4e et 3e</span></td>
+<td data-label="Montant"><span class="td-val">671,80 €</span></td>
+</tr>
+<tr>
+<td data-label="Poste"><span class="td-val">Robots seuls</span></td>
+<td data-label="Détail"><span class="td-val">719,92 € + 671,80 €, pas un lot</span></td>
+<td data-label="Montant"><span class="td-val">1 391,72 €</span></td>
+</tr>
+<tr>
+<td data-label="Poste"><span class="td-val">Piles, tapis, armoire</span></td>
+<td data-label="Détail"><span class="td-val">Absents du relevé</span></td>
+<td data-label="Montant"><span class="td-val">Consulter le prix</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+Si ces 1 391,72 € sont partagés par quatre classes pendant cinq ans, la part des robots est 1 391,72 ÷ 5 ÷ 4, soit 69,59 € par classe et par an. Pour vingt-quatre élèves, cela fait 69,59 ÷ 24, soit environ 2,90 € par élève et par an. Ce calcul ne paie ni les piles, ni un tapis, ni une roue cassée. Ces postes se chiffrent à part, sur devis.
+
+Le renouvellement des piles et des pièces se budgète au fil de l'eau, sur devis. La garantie fabricant se lit sur la fiche. Un parc soigné dure plus longtemps que cette garantie, sans qu'on puisse l'annoncer comme une durée contractuelle.
+
+## Aides, achats, séances
+
+Les régions, la CARDIE et des fondations comme CGénial ouvrent des appels, souvent à l'automne pour une réponse en hiver. Les montants et les calendriers sont ceux de l'appel de l'année, pas une fourchette fixe. Un concours de robotique peut offrir du matériel. Le lot dépend du règlement, il ne se devine pas.
+
+Pour commander les trois robots de ce guide : [mBot](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21), [mBot2](https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21), [ELEGOO V4.0](https://www.amazon.fr/dp/B078Y9RYM2?tag=manuso06-21). Les liens vers Amazon sont affiliés. Ils soutiennent le site sans surcoût annoncé sur la fiche. Les piles se choisissent sur une fiche de produit précise. Une recherche générale ne dit pas quelles piles arrivent dans le carton.
+
+Les séances à réutiliser sont les [dix projets mBot](/10-projets-mbot-gratuits-classe-faciles/) et les [activités d'une heure](/idees-projets-mbot-rapides-une-heure/), plus les ressources en français de Makeblock Education. Les académies publient aussi des séquences de technologie : croisez-les avec l'horaire réel de l'établissement.
+
+En 6e et en 5e, huit mBot à 719,92 € couvrent les blocs. En 4e et en 3e, six mBot2 à 1 007,70 € ouvrent le Python, ou quatre mBot2 à 671,80 € si la salle est partagée avec les mBot. La voiture ELEGOO à 79,99 € pièce attend un groupe déjà à l'aise, prêt à lire du C. Tous ces montants partent du relevé du 6 novembre 2026 et laissent les accessoires hors du total.
+
+## FAQ
+
+### Quel robot choisir pour la technologie en 6e et en 5e ?
+
+Le mBot. Il se programme par blocs dans mBlock, proche de Scratch, et embarque déjà les capteurs utiles (ultrason, suivi de ligne, lumière). Au tarif relevé le 6 novembre 2026, huit mBot font 719,92 € de robots seuls.
+
+### Le mBot2 est-il adapté à la 4e et à la 3e ?
+
+Oui. Il ouvre le passage vers Python, avec des conditions, des variables et des projets où capteurs et actionneurs interagissent. Six mBot2 font 1 007,70 € au même relevé, ou quatre si la salle est partagée avec les mBot.
+
+### Faut-il obligatoirement passer à Python au collège ?
+
+Non. Le texte officiel n'impose pas un langage unique. Une classe qui reste en blocs peut évaluer les compétences, à condition que l'algorithme soit visible. Python devient surtout utile en 4e et en 3e comme transition vers le lycée.
+
+### Combien coûte un robot par élève et par an ?
+
+Si 1 391,72 € de robots sont partagés par quatre classes pendant cinq ans, cela fait environ 69,59 € par classe et par an, soit environ 2,90 € par élève pour vingt-quatre élèves. Les piles, les tapis et les pièces cassées se budgètent à part.
+
+### Par combien d’élèves peut-on partager un robot ?
+
+Deux ou trois élèves par machine, c’est confortable en séance. Un robot pour quatre devient juste dès qu’il faut tester un capteur ou un parcours. Mieux vaut quelques machines qui tournent que toute une armoire trop rarement ouverte.

@@ -1,0 +1,96 @@
+---
+title: "Aspirateur robot navigation intelligente : LiDAR ou caméra ?"
+description: "Aspirateur robot à navigation intelligente : LiDAR, caméra (vSLAM) ou gyroscope et évitement d’obstacles. Comparatif, effet sur la carte et nettoyage par pièce."
+pubDate: 2026-10-23T00:00:00Z
+category: "robots-aspirateurs"
+priority: 12
+---
+
+Sur une fiche produit, la puissance d'aspiration attire l'œil. Pourtant c'est la **navigation** qui décide si le robot nettoie toute la pièce, ou s'il repasse trois fois au même endroit en oubliant le couloir. Voici les quatre technologies que vous rencontrerez, et ce qu'elles permettent concrètement.
+
+## L'essentiel en un tableau
+
+<div class="tableau empile">
+<table>
+<thead><tr>
+<th scope="col">Navigation</th>
+<th scope="col">Principe</th>
+<th scope="col">Carte de la maison</th>
+<th scope="col">Nettoyage par pièce</th>
+<th scope="col">Fonctionne dans le noir</th>
+<th scope="col">Gamme</th>
+</tr></thead><tbody>
+<tr>
+<td data-label="Navigation"><span class="td-val"><strong>Aléatoire</strong></span></td>
+<td data-label="Principe"><span class="td-val">rebondit sur les obstacles</span></td>
+<td data-label="Carte de la maison"><span class="td-val">non</span></td>
+<td data-label="Nettoyage par pièce"><span class="td-val">non</span></td>
+<td data-label="Fonctionne dans le noir"><span class="td-val">oui</span></td>
+<td data-label="Gamme"><span class="td-val">premier prix</span></td>
+</tr>
+<tr>
+<td data-label="Navigation"><span class="td-val"><strong>Gyroscope</strong></span></td>
+<td data-label="Principe"><span class="td-val">trajectoires en lignes grâce à des capteurs de mouvement</span></td>
+<td data-label="Carte de la maison"><span class="td-val">approximative ou aucune</span></td>
+<td data-label="Nettoyage par pièce"><span class="td-val">rarement</span></td>
+<td data-label="Fonctionne dans le noir"><span class="td-val">oui</span></td>
+<td data-label="Gamme"><span class="td-val">entrée de gamme</span></td>
+</tr>
+<tr>
+<td data-label="Navigation"><span class="td-val"><strong>Caméra (vSLAM)</strong></span></td>
+<td data-label="Principe"><span class="td-val">reconnaît des repères visuels (plafond, meubles)</span></td>
+<td data-label="Carte de la maison"><span class="td-val">oui</span></td>
+<td data-label="Nettoyage par pièce"><span class="td-val">oui</span></td>
+<td data-label="Fonctionne dans le noir"><span class="td-val">dépend de l'éclairage</span></td>
+<td data-label="Gamme"><span class="td-val">moyen et haut de gamme</span></td>
+</tr>
+<tr>
+<td data-label="Navigation"><span class="td-val"><strong>LiDAR (laser)</strong></span></td>
+<td data-label="Principe"><span class="td-val">un laser rotatif mesure les distances à 360°</span></td>
+<td data-label="Carte de la maison"><span class="td-val">oui, précise</span></td>
+<td data-label="Nettoyage par pièce"><span class="td-val">oui</span></td>
+<td data-label="Fonctionne dans le noir"><span class="td-val">oui</span></td>
+<td data-label="Gamme"><span class="td-val">dès l'entrée de gamme récente</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+**Notre meilleur choix : le LiDAR.** Il produit une carte précise dès le premier passage, fonctionne dans le noir et permet le nettoyage pièce par pièce, également depuis Home Assistant. On le trouve désormais sur des modèles abordables : voir notre sélection [à moins de 200 €](/domotique/robot-aspirateur-moins-de-200-euros/).
+
+## Aléatoire et gyroscope : à éviter si possible
+
+Un robot à navigation **aléatoire** avance jusqu'à toucher un obstacle, puis repart dans une autre direction. Il finit par couvrir une petite pièce, mais lentement et de façon inégale. Le **gyroscope** améliore les choses : le robot avance en lignes parallèles et sait à peu près où il est, mais il perd ses repères dans un logement à plusieurs pièces et ne garde en général pas de carte exploitable.
+
+## Caméra (vSLAM)
+
+Le robot filme le plafond ou son environnement et reconnaît des points de repère pour se localiser. La carte est bonne et permet le nettoyage par pièce. Deux limites : les performances baissent dans une pièce sombre, et une caméra dans la maison pose la question de la confidentialité. Lisez la politique du fabricant sur le traitement des images.
+
+## LiDAR
+
+La tourelle sur le dessus du robot contient un laser qui tourne et mesure la distance des murs et des meubles. Le robot dessine une carte précise, se relocalise vite s'il est déplacé et fonctionne dans l'obscurité. Inconvénient : la tourelle ajoute de la hauteur, ce qui peut empêcher le robot de passer sous certains meubles bas. Mesurez la hauteur sous votre canapé et comparez-la à la fiche technique.
+
+## L'évitement d'obstacles, un autre sujet
+
+La navigation sert à se repérer ; l'**évitement d'obstacles** sert à ne pas avaler un câble ou une chaussette. Selon les modèles, il repose sur des capteurs infrarouges, de la lumière structurée ou une caméra frontale avec reconnaissance d'objets. Sur les modèles d'entrée de gamme, l'évitement est souvent limité : rangez câbles et petits objets avant le passage.
+
+## Navigation et domotique
+
+Une carte précise, c'est ce qui permet à Home Assistant de dire « nettoie la cuisine » plutôt que « nettoie tout ». La disponibilité du nettoyage par pièce dépend de l'intégration de la marque : voir notre tableau [robots aspirateurs compatibles Home Assistant](/domotique/robot-aspirateur-compatible-home-assistant/). Pour la serpillière et les stations, voir [robot aspirateur laveur](/domotique/robot-aspirateur-laveur-serpilliere-station/).
+## FAQ
+
+### Qu'est-ce que la navigation LiDAR sur un robot aspirateur ?
+
+Un laser rotatif, logé dans une tourelle sur le dessus du robot, mesure les distances à 360°. Le robot dessine une carte précise de la maison, se relocalise vite s'il est déplacé et fonctionne dans l'obscurité. La tourelle ajoute de la hauteur : vérifiez qu'il passe sous vos meubles bas.
+
+### Un robot aspirateur avec caméra se repère-t-il aussi bien ?
+
+La caméra (vSLAM) reconnaît des repères visuels comme le plafond ou les meubles et permet aussi une carte et le nettoyage par pièce. En revanche, son fonctionnement dépend de l'éclairage, alors que le LiDAR fonctionne dans le noir.
+
+### Quelle navigation pour un robot aspirateur « intelligent » ?
+
+Le LiDAR, ou la caméra vSLAM si la pièce est éclairée. Les robots à navigation aléatoire ou à gyroscope ne gardent pas de carte précise et passent plusieurs fois au même endroit ou oublient des zones.
+
+### La navigation change-t-elle l'intégration à la domotique ?
+
+Oui. Une carte précise permet à Home Assistant de lancer le nettoyage d'une seule pièce. La disponibilité du nettoyage par pièce dépend de l'intégration de la marque : voir [robots aspirateurs compatibles Home Assistant](/domotique/robot-aspirateur-compatible-home-assistant/).

@@ -1,0 +1,206 @@
+---
+layout: ../../layouts/ItPost.astro
+title: "Unboxing Joy-Pi Note II: la valigetta-laboratorio Raspberry Pi 5 da 8 GB di Joy-IT, molto completa e di ottima fattura"
+description: "Unboxing del Joy-Pi Note II di Joy-IT: valigetta in spugna, tastiera QWERTZ rimovibile con adesivi multilingue, scheda sensori, Raspberry Pi 5 da 8 GB, microSD da 32 GB, accessori e un neo sul cassetto laterale, prima della messa in funzione."
+updated: "10 dicembre 2026"
+shareTitle: "Unboxing Joy-Pi Note II: Raspberry Pi 5 da 8 GB, sensori e accessori"
+shareDescription: "Cosa contiene il Joy-Pi Note II di Joy-IT, la tastiera rimovibile, la scheda sensori e il montaggio del Raspberry Pi 5: il mio unboxing in foto."
+heroImage: "/images/blog/joy-pi-note-2-unboxing/boite-joy-pi-note-2.webp"
+---
+
+import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
+import ProductBox from '../../components/ProductBox.astro';
+
+export const DIMS = {"moteur-courant-continu-helice-joy-pi-note-2": [1200, 900], "joy-pi-note-2-sous-housse-dans-coffret": [1200, 900], "moteur-pas-a-pas-joy-pi-note-2": [1200, 900], "souris-sans-fil-joy-pi-note-2": [1200, 1600], "telecommande-infrarouge-joy-pi-note-2": [1200, 1600], "raspberry-pi-5-8-go-carte-nue": [1200, 900], "resistances-joy-pi-note-2": [1200, 900], "boite-raspberry-pi-5-8-go": [1200, 900], "carte-microsd-pny-32-go": [1200, 900], "leds-joy-pi-note-2": [1200, 900], "coffret-mousse-ouvert-joy-pi-note-2": [1200, 900], "planche-autocollants-clavier-joy-pi-note-2": [1200, 900], "composants-discrets-joy-pi-note-2": [1200, 900], "joy-pi-note-2-ouvert-clavier-qwertz": [1200, 1600], "platine-capteurs-joy-pi-note-2": [1200, 900], "alimentation-5v-5a-joy-pi-note-2": [1200, 900], "logement-tiroir-lateral-joy-pi-note-2": [1200, 900], "tranche-clavier-voyants-micro-usb-joy-pi-note-2": [1200, 900], "livrets-guide-joy-it-joy-pi-note-2": [1200, 900], "compartiment-arriere-vide-joy-pi-note-2": [1200, 900], "tiroir-lateral-retire-joy-pi-note-2": [1200, 900], "boite-joy-pi-note-2": [1200, 900], "cables-dupont-barrettes-joy-pi-note-2": [1200, 900], "badge-rfid-tournevis-lecteur-sd-joy-pi-note-2": [1200, 900], "raspberry-pi-5-monte-joy-pi-note-2": [1200, 900], "notice-montage-raspberry-pi-joy-pi-note-2": [1200, 900], "servomoteur-accessoires-joy-pi-note-2": [1200, 900]};
+export const IMG = '/images/blog/joy-pi-note-2-unboxing/';
+export const Grid = ({ children, min = '280px', single = false }) => (
+  <div style={{ display: 'grid', gridTemplateColumns: single ? 'minmax(0, 760px)' : `repeat(auto-fit, minmax(min(100%, ${min}), 1fr))`, justifyContent: 'center', gap: '1rem', margin: '1.5rem 0', alignItems: 'start', maxWidth: '100%', width: '100%' }}>{children}</div>
+);
+export const Fig = ({ n, alt, cap }) => (
+  <figure style={{ margin: 0 }}>
+    <img src={`${IMG}${n}.webp`} alt={alt} width={DIMS[n][0]} height={DIMS[n][1]} loading="lazy" decoding="async" style={{ width: '100%', height: 'auto', maxWidth: '100%', margin: 0 }} />
+    <figcaption style={{ fontSize: '0.9rem', opacity: 0.85, textAlign: 'center', marginTop: '0.4rem' }}>{cap}</figcaption>
+  </figure>
+);
+
+<AffiliateDisclosure variant="compact" locale="it" />
+
+*Disponibile anche in [francese](/unboxing-joy-pi-note-2-raspberry-pi-5/) e in [inglese](/en/joy-pi-note-2-raspberry-pi-5-unboxing/).*
+
+Il **Joy-Pi Note II** di Joy-IT è un portatile tutto in uno per imparare l'elettronica e la programmazione con un **Raspberry Pi**. Ecco il giro completo dell'unboxing: il contenuto della scatola e l'installazione del Raspberry Pi 5 nel suo alloggiamento. Non ho ancora acceso il dispositivo: la messa in funzione e i primi test saranno l'oggetto di un prossimo articolo.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-risposta-in-30-secondi">La risposta in 30 secondi</h2>
+<p>Il Joy-Pi Note II è un kit molto completo e di ottima fattura: Raspberry Pi 5 da 8 GB, scheda microSD PNY Elite da 32 GB, alimentatore 5 V / 5 A, mouse, telecomando a infrarossi, motori e componenti sono inclusi, in uno chassis grigio metallizzato alloggiato in una spugna sagomata su misura. La tastiera rimovibile, che si incastra senza alcun gioco, è fornita con layout tedesco QWERTZ e un foglio di adesivi multilingue (con l'italiano e l'AZERTY francese, tra gli altri), i libretti sono in tedesco e in inglese, e il Raspberry Pi 5 si installa in quattro passaggi. Unico neo: la gomma del cassetto portaoggetti laterale non resta ben ferma.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/joy-pi-note-2-unboxing/coffret-mousse-ouvert-joy-pi-note-2.webp" alt="Il Joy-Pi Note II nella sua valigetta in spugna sagomata" width="1200" height="900" /></figure>
+</section>
+
+## Un imballaggio curato e una vera sensazione di qualità
+
+<Grid min="320px">
+<Fig n="boite-joy-pi-note-2" alt="Scatola aperta del Joy-Pi Note II di Joy-IT, con l'immagine del portatile sul coperchio e carta kraft di protezione" cap="La scatola del Joy-Pi Note II." />
+<Fig n="coffret-mousse-ouvert-joy-pi-note-2" alt="Valigetta in spugna del Joy-Pi Note II aperta: il computer nella sua custodia grigia da un lato, gli accessori nei loro scomparti dall'altro" cap="La spugna sagomata su misura: il computer da un lato, gli accessori dall'altro." />
+</Grid>
+
+Appena aperta la valigetta, l'impressione è eccellente: la spugna tiene perfettamente il Joy-Pi Note II nella sua custodia di plastica da un lato, e ogni gruppo di accessori nel proprio scomparto dall'altro.
+
+<Grid single>
+<Fig n="joy-pi-note-2-sous-housse-dans-coffret" alt="Joy-Pi Note II chiuso, grigio metallizzato, nella sua custodia di plastica dentro la valigetta in spugna" cap="Il Joy-Pi Note II chiuso, nella custodia di plastica, ben fermo nella spugna." />
+</Grid>
+
+In mano, la finitura **grigio metallizzato** e la qualità di assemblaggio sorprendono molto piacevolmente. Lo chassis è pulito e rigido. La **qualità tedesca** si sente.
+
+## Il cassetto portaoggetti laterale: un piccolo neo
+
+Un piccolo **cassetto scorrevole** sul lato permette di tenere a portata di mano qualche componente. È una buona idea, ma **la gomma di cui è dotato non resta ben ferma**. Finora è l'unico difetto che ho notato su tutto il materiale.
+
+<Grid min="320px">
+<Fig n="logement-tiroir-lateral-joy-pi-note-2" alt="Joy-Pi Note II aperto, visto di lato, con l'alloggiamento del cassetto portaoggetti sul bordo anteriore" cap="L'alloggiamento del cassetto, sul bordo anteriore." />
+<Fig n="tiroir-lateral-retire-joy-pi-note-2" alt="Cassetto portaoggetti laterale del Joy-Pi Note II estratto e appoggiato sulla spugna della valigetta" cap="Il cassetto estratto, appoggiato sulla spugna della valigetta." />
+</Grid>
+
+## Tastiera rimovibile, adesivi e documentazione
+
+<Grid min="320px">
+<Fig n="joy-pi-note-2-ouvert-clavier-qwertz" alt="Joy-Pi Note II aperto, appoggiato sulla spugna, con la tastiera QWERTZ e il touchpad" cap="Il Joy-Pi Note II aperto, con la sua tastiera QWERTZ." />
+<Fig n="tranche-clavier-voyants-micro-usb-joy-pi-note-2" alt="Bordo della tastiera wireless del Joy-Pi Note II con le spie e la porta micro-USB" cap="Il bordo della tastiera: spie e porta micro-USB." />
+</Grid>
+
+La tastiera wireless, con touchpad integrato, **si toglie e si rimette molto facilmente**. La lavorazione è precisa: si incastra **senza alcun gioco**, quindi non c'è rischio che scivoli o cada durante l'uso.
+
+Da sapere per gli utenti italiani: la tastiera è fornita con layout **tedesco QWERTZ**. Joy-IT ha però previsto un **foglio di adesivi multilingue** per i tasti che comprende l'**italiano**, oltre al **francese (AZERTY)**, all'inglese, allo spagnolo, al portoghese e all'olandese.
+
+<Grid min="320px">
+<Fig n="planche-autocollants-clavier-joy-pi-note-2" alt="Foglio di adesivi per i tasti della tastiera con i layout francese, inglese, italiano, portoghese e spagnolo" cap="Il foglio di adesivi multilingue, con l'italiano e l'AZERTY francese." />
+<Fig n="livrets-guide-joy-it-joy-pi-note-2" alt="Libretti Joy-IT forniti con il Joy-Pi Note II, tra cui una guida illustrata su carta spessa" cap="I libretti, molto curati: grafica e consistenza della carta." />
+</Grid>
+
+Quanto alla documentazione, i **libretti sono di ottima qualità**, sia per la grafica sia per la consistenza della carta. Sono forniti **in tedesco** (il paese d'origine del marchio, quindi è logico) **e in inglese**, ma non in italiano. Sarebbe utile proporli in altre lingue. Per ora non ho cercato se esiste una documentazione online. Le istruzioni in inglese bastano ampiamente per il montaggio.
+
+## Sotto la tastiera: una scheda elettronica chiara e leggibile
+
+<Grid single>
+<Fig n="platine-capteurs-joy-pi-note-2" alt="Scheda bianca JOY-PI NOTE II V1.0 scoperta sotto la tastiera: breadboard, display LCD, matrice di LED, sensori e componenti serigrafati" cap="La scheda Joy-Pi Note II V1.0, sotto la tastiera." />
+</Grid>
+
+Tolta la tastiera, si scopre la grande scheda bianca **Joy-Pi Note II V1.0**. La serigrafia è **pulita e leggibile**: si distinguono senza fatica i vari componenti, ancora prima della prima accensione. Tra l'altro si trovano:
+
+- una breadboard per montare i propri circuiti;
+- un display LCD a 2 righe, un display a 7 segmenti a 4 cifre e una matrice di LED RGB 8×8;
+- una matrice di 16 pulsanti, un joystick, un sensore tattile e un lettore RFID (RC522);
+- sensori a ultrasuoni, di movimento (PIR), di temperatura e umidità (DHT20), di luce, di suono e di inclinazione;
+- un buzzer, un vibratore, un relè, una ventola e un connettore Pi HAT con LED di stato GPIO, più un interruttore per collegare o scollegare i sensori.
+
+Aspetterò la messa in funzione e i primi utilizzi per descrivere il ruolo di ciascuno.
+
+## Contenuto completo della scatola
+
+La dotazione è molto generosa. Oltre al Joy-Pi Note II, il pacchetto comprende:
+
+- **Il cuore del sistema:** un **Raspberry Pi 5 (8 GB di RAM)** nella sua scatola ufficiale e una **scheda microSD PNY Elite da 32 GB**.
+- **Alimentazione e periferiche:** un alimentatore Joy-IT **5 V / 5 A** (spina europea), un mouse wireless compatto, un telecomando a infrarossi a 21 tasti, un lettore di schede microSD USB e due piccoli cacciaviti.
+- **Motori e RFID:** un servomotore con le sue squadrette, un motore passo-passo, un piccolo motore in corrente continua con elica a tre pale, oltre a una tessera e un portachiavi RFID.
+- **Componenti e cablaggio:** un fascio di cavi Dupont, due strip di pin maschio, cinque set di resistenze etichettate (100 Ω, 220 Ω, 330 Ω, 1 kΩ e 10 kΩ), nove LED (verdi, gialli e rossi), un potenziometro, un pulsante, due condensatori ceramici, due diodi, due transistor S8050 e un ricevitore a infrarossi.
+
+### Il Raspberry Pi 5, la scheda microSD e l'alimentatore
+
+<Grid min="190px">
+<Fig n="boite-raspberry-pi-5-8-go" alt="Scatola del Raspberry Pi 5 da 8 GB di RAM fornito con il Joy-Pi Note II" cap="Il Raspberry Pi 5 da 8 GB nella sua scatola ufficiale." />
+<Fig n="raspberry-pi-5-8-go-carte-nue" alt="Scheda Raspberry Pi 5 fuori dalla scatola, vista dall'alto con le porte USB, Ethernet e micro-HDMI" cap="La scheda Raspberry Pi 5, fuori dalla scatola." />
+<Fig n="carte-microsd-pny-32-go" alt="Scheda microSD PNY da 32 GB fornita con il Joy-Pi Note II" cap="La scheda microSD PNY da 32 GB." />
+<Fig n="alimentation-5v-5a-joy-pi-note-2" alt="Alimentatore Joy-IT 5 V 5 A con spina europea" cap="L'alimentatore 5 V / 5 A." />
+</Grid>
+
+### Mouse, telecomando, portachiavi RFID e cacciaviti
+
+<Grid min="220px">
+<Fig n="souris-sans-fil-joy-pi-note-2" alt="Mouse wireless compatto bianco e nero fornito con il Joy-Pi Note II" cap="Il mouse wireless." />
+<Fig n="telecommande-infrarouge-joy-pi-note-2" alt="Telecomando a infrarossi con tasti colorati fornito con il Joy-Pi Note II" cap="Il telecomando a infrarossi." />
+<Fig n="badge-rfid-tournevis-lecteur-sd-joy-pi-note-2" alt="Tessera RFID, portachiavi blu, due piccoli cacciaviti e lettore di schede microSD USB" cap="Tessera e portachiavi RFID, cacciaviti, lettore di schede." />
+</Grid>
+
+### Motori
+
+<Grid min="220px">
+<Fig n="servomoteur-accessoires-joy-pi-note-2" alt="Servomotore, squadrette e piccolo connettore nella loro bustina" cap="Il servomotore e le sue squadrette." />
+<Fig n="moteur-pas-a-pas-joy-pi-note-2" alt="Motore passo-passo con il suo cavo a fili colorati" cap="Il motore passo-passo." />
+<Fig n="moteur-courant-continu-helice-joy-pi-note-2" alt="Piccolo motore in corrente continua con elica arancione a tre pale" cap="Il motore in corrente continua e la sua elica." />
+</Grid>
+
+### Cablaggio e componenti
+
+<Grid min="280px">
+<Fig n="cables-dupont-barrettes-joy-pi-note-2" alt="Fascio di cavi Dupont colorati e due strip di pin maschio" cap="Cavi Dupont e strip di pin." />
+<Fig n="resistances-joy-pi-note-2" alt="Set di resistenze etichettate da 100 ohm a 10 kiloohm" cap="Le resistenze, in set etichettati." />
+<Fig n="leds-joy-pi-note-2" alt="Nove LED verdi, gialli e rossi allineati" cap="I LED verdi, gialli e rossi." />
+<Fig n="composants-discrets-joy-pi-note-2" alt="Potenziometro, condensatori, diodi e transistor appoggiati su una bustina" cap="Componenti discreti: diodi, condensatori, transistor." />
+</Grid>
+
+## Installazione del Raspberry Pi 5 nel vano posteriore
+
+L'installazione del Raspberry Pi 5 avviene **molto bene**, seguendo i quattro passaggi illustrati nelle istruzioni:
+
+1. inserire la **scheda microSD** da 32 GB nel lettore del Raspberry Pi 5;
+2. far scorrere lo **sportello** sul retro del Joy-Pi Note II per aprire il vano, che integra già una ventola e un connettore GPIO;
+3. posizionare il **Raspberry Pi 5** nel suo alloggiamento;
+4. collegare il **blocco dei tre connettori** nella parte alta.
+
+<Grid single>
+<Fig n="notice-montage-raspberry-pi-joy-pi-note-2" alt="Pagine delle istruzioni del Joy-Pi Note II che illustrano i quattro passaggi di installazione del Raspberry Pi" cap="I quattro passaggi di installazione, nelle istruzioni." />
+</Grid>
+
+<Grid min="320px">
+<Fig n="compartiment-arriere-vide-joy-pi-note-2" alt="Vano posteriore vuoto del Joy-Pi Note II: ventola, connettore GPIO e blocco dei connettori USB-C e micro-HDMI" cap="Il vano posteriore prima del montaggio." />
+<Fig n="raspberry-pi-5-monte-joy-pi-note-2" alt="Raspberry Pi 5 installato nel vano posteriore del Joy-Pi Note II, collegato al blocco dei connettori" cap="Il Raspberry Pi 5 al suo posto." />
+</Grid>
+
+Solo un dettaglio lascia un dubbio all'unboxing: **a cosa serve il cavo con spina USB che esce nel vano?** Va lasciato dentro o collegato al Raspberry Pi 5? Lo scoprirò alla prima accensione.
+
+## Primo bilancio prima della messa in funzione
+
+Sono **molto piacevolmente sorpreso dalla qualità dell'insieme**. Il materiale è completo, ben rifinito e solido, e chiaramente pensato per passare da un progetto all'altro senza dover ricomprare i componenti di base. Unico neo rilevato finora: la gomma del cassetto portaoggetti laterale, che non tiene bene. La qualità tedesca c'è tutta.
+
+Prossimo passo: la **messa in funzione del Raspberry Pi 5**, la scoperta dell'interfaccia e i primi test dei sensori.
+
+## Quale Raspberry Pi 5 scegliere?
+
+<ProductBox
+  productId="raspberry-pi-5-8gb"
+  name="Raspberry Pi 5 (8 GB)"
+  ages="dai 12 anni"
+  badge="Versione avanzata"
+  description="Versione da 8 GB per progetti che richiedono molta memoria"
+  lang="it"
+  pros={[
+    '8 GB di RAM per il multitasking',
+    'Perfetto per la visione artificiale',
+    'Compatibile con molti HAT',
+    'Community enorme'
+  ]}
+/>
+
+<ProductBox
+  productId="raspberry-pi-5-4gb"
+  name="Raspberry Pi 5 (4 GB)"
+  ages="dai 12 anni"
+  badge="Consigliato"
+  description="Mini-computer potente per la robotica avanzata"
+  lang="it"
+  pros={[
+    'Processore ARM Cortex-A76 a 2,4 GHz',
+    'Da 2 a 3 volte più veloce del Pi 4',
+    'Doppia uscita 4K',
+    'Ideale per progetti avanzati'
+  ]}
+/>
+
+<div class="rx" style={{ textAlign: "center", margin: "1.25rem 0" }}><a class="cta v" href="/it/raspberry-pi-5-quale-ram/">Guida: Raspberry Pi 5, quale RAM?</a></div>
+
+## Per approfondire
+
+- [Raspberry Pi 5: quale RAM scegliere?](/it/raspberry-pi-5-quale-ram/) per scegliere bene la memoria della scheda.
+- [Raspberry Pi 3, 4 o 5: il confronto](/it/raspberry-pi-3-vs-4-vs-5/) per collocare questo modello.
+- [Raspberry Pi 3: primi passi](/it/raspberry-pi-3-primi-passi/), se è la prima volta con il sistema.
+- [Il marchio Raspberry Pi](/it/marchio-raspberry-pi/), per vedere tutta la gamma.

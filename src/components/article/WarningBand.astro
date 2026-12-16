@@ -1,0 +1,13 @@
+---
+import Mascot from '../Mascot.astro';
+
+interface Props {
+	/** Contenu HTML de l'article (bande d'avertissement existante). */
+	html: string;
+}
+const { html } = Astro.props;
+---
+<div class="re-warning-band re-warning-band--mascot" role="note">
+	<Mascot variant="alerte" size="sm" alt="" />
+	<div class="re-warning-band__text" set:html={html} />
+</div>

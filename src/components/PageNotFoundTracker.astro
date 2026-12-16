@@ -31,33 +31,29 @@ const enabled = Boolean(supabaseUrl && supabaseKey);
 
 				var path = normalizePath(window.location.pathname, baseUrl);
 
-				var STATS_RPC_DEFER_MS = 4500;
-				function send404Stat() {
-					fetch(supabaseUrl + '/rest/v1/rpc/increment_page_not_found', {
-						method: 'POST',
-						headers: {
-							apikey: supabaseKey,
-							Authorization: 'Bearer ' + supabaseKey,
-							'Content-Type': 'application/json',
-						},
-						body: JSON.stringify({ p_requested_path: path }),
-					})
-						.then(function (res) {
-							return res.text().then(function (txt) {
-								if (!res.ok) {
-									console.warn('[404 stats] RPC HTTP ' + res.status, txt || '');
-									return;
-								}
-								if (typeof console !== 'undefined' && console.debug) {
-									console.debug('[404 stats] OK', path, txt || '(vide)');
-								}
-							});
-						})
-						.catch(function (err) {
-							console.warn('[404 stats] réseau', err);
+				fetch(supabaseUrl + '/rest/v1/rpc/increment_page_not_found', {
+					method: 'POST',
+					headers: {
+						apikey: supabaseKey,
+						Authorization: 'Bearer ' + supabaseKey,
+						'Content-Type': 'application/json',
+					},
+					body: JSON.stringify({ p_requested_path: path }),
+				})
+					.then(function (res) {
+						return res.text().then(function (txt) {
+							if (!res.ok) {
+								console.warn('[404 stats] RPC HTTP ' + res.status, txt || '');
+								return;
+							}
+							if (typeof console !== 'undefined' && console.debug) {
+								console.debug('[404 stats] OK', path, txt || '(vide)');
+							}
 						});
-				}
-				window.setTimeout(send404Stat, STATS_RPC_DEFER_MS);
+					})
+					.catch(function (err) {
+						console.warn('[404 stats] réseau', err);
+					});
 			})();
 		</script>
 	)

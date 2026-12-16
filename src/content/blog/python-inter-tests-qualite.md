@@ -1,10 +1,9 @@
 ---
 title: "Python intermédiaire — tests automatisés et qualité de code"
-headline: "Python intermédiaire — tests automatisés et qualité de code"
 description: "Tests automatisés : assert, unittest, pytest, structure des tests ; analyse statique (ruff/flake8) ; pourquoi tester et ressources ; 20 exercices."
 pubDate: 2026-03-29
 updatedDate: 2026-03-29
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.png"
+heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
 series: Python intermédiaire
 seriesOrder: 5
 tags: ["Python", "Programmation", "Bonnes pratiques"]
@@ -307,4 +306,4 @@ assert 0.1 + 0.2 == pytest.approx(0.3)</code></pre>
 
 ## Amazon (partenaire)
 
-- [Tests logiciels Python](https://www.amazon.fr/s?k=tests+logiciels+python+livre&tag=manuso06-21)
+- Tests logiciels Python

@@ -1,0 +1,166 @@
+---
+title: "Idées de projets mBot rapides (environ une heure)"
+description: "Défis mBot d’environ une heure : LED, ultrason, suivi de ligne et compteur. Chaque idée renvoie vers le tutoriel détaillé, prêt pour la séance en classe."
+pubDate: "2026-03-30"
+updatedDate: "2026-11-09"
+heroImage: "../../assets/mbot/mbot-hero.png"
+amazonPreset: mbot
+categories:
+  - "mBot"
+  - "Activité"
+  - "Scratch"
+  - "À partir de 8 ans"
+relatedLinks:
+  - title: "Faire clignoter les LED"
+    href: "/activite-mbot-faire-clignoter-les-leds/"
+  - title: "Mesurer des distances"
+    href: "/activite-mbot-mesurer-des-distances/"
+  - title: "Détecteur d’intrusion"
+    href: "/activite-mbot-detecteur-dintrusion/"
+  - title: "Premier programme mBot"
+    href: "/mon-premier-programme-mbot/"
+---
+
+
+import ProductBox from '../../components/ProductBox.astro';
+
+<ProductBox
+  productId="mbot"
+  name="Makeblock mBot"
+  asin="B07XR98YYQ"
+  ages="8-12 ans"
+  languages={['Scratch', 'Arduino']}
+  pros={[
+    'Châssis, carte et capteurs dans le même carton',
+    'Programmation par blocs intuitive',
+    'Compatible Scratch et Arduino',
+    'Nombreux capteurs inclus'
+  ]}
+  badge="Meilleur choix 8 ans"
+  position={1}
+/>
+
+<ProductBox
+  productId="elegoo-penguin"
+  name="ELEGOO Penguin Bot"
+  asin="B07GVD6GQH"
+  ages="8-14 ans"
+  languages={['Arduino C']}
+  pros={[
+    'Robot bipède original',
+    'Musique et danse programmables',
+    'Facile à personnaliser',
+    'Prix très accessible'
+  ]}
+  badge="Petit budget"
+  position={2}
+/>
+
+
+Voici une **liste de défis** compatibles avec une **séance d’environ une heure** — en supposant **mBlock** installé, robot **chargé** ou piles OK, et [premiers pas mBlock](/premier-pas-avec-mblock-5/) déjà faits. Chaque idée renvoie à un article **pas à pas** quand il existe sur le site.
+
+![En une heure : objectif → code → test → mini-démo](/images/blog/guides-2026/mbot-defis-1h.svg)
+
+## 1. Découper l’heure (méthode qui marche)
+
+<div class="tableau empile">
+<table>
+<thead><tr>
+<th scope="col">Minutes</th>
+<th scope="col">Activité</th>
+</tr></thead><tbody>
+<tr>
+<td data-label="Minutes"><span class="td-val">0–5</span></td>
+<td data-label="Activité"><span class="td-val">Rappel objectif + <strong>critère de réussite</strong> (« on arrête quand… »).</span></td>
+</tr>
+<tr>
+<td data-label="Minutes"><span class="td-val">5–35</span></td>
+<td data-label="Activité"><span class="td-val">Code et <strong>tests courts</strong> (pas de monstre de 80 blocs).</span></td>
+</tr>
+<tr>
+<td data-label="Minutes"><span class="td-val">35–50</span></td>
+<td data-label="Activité"><span class="td-val"><strong>Robustesse</strong> : que se passe-t-il si on déplace le robot ou l’obstacle ?</span></td>
+</tr>
+<tr>
+<td data-label="Minutes"><span class="td-val">50–60</span></td>
+<td data-label="Activité"><span class="td-val"><strong>Démo</strong> 2 minutes + une phrase « ce qu’on ferait la prochaine fois ».</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+## 2. Idées de défis
+
+### Feu tricolore express
+
+Alterner **rouge / vert** (puis orange si dispo) sur les LED avec temporisations — base de [clignotement LED](/activite-mbot-faire-clignoter-les-leds/). C'est réussi quand la LED passe du rouge au vert toute seule, puis revient au rouge après la temporisation, sans appui sur le robot.
+
+### Radar « stop »
+
+**Alerte** (LED ou matrice) lorsque la distance mesurée passe sous un seuil — prolonge [mesure de distances](/activite-mbot-mesurer-des-distances/).
+
+### Compteur d’intrusions
+
+Combiner **ultrason + compteur + affichage** — voir [détecteur d’intrusion](/activite-mbot-detecteur-dintrusion/).
+
+### Défi « une minute de silence »
+
+Le robot reste immobile tant qu’aucun **son** n’est détecté au-delà d’un seuil — à adapter selon les capteurs **réellement** disponibles sur votre modèle.
+
+### Mini scénario narratif
+
+**Personnage** : le robot « livre » un message sur la matrice ou les LED entre deux déplacements — excellent pour une **restitution orale** en classe.
+
+### Parcours imposé (sans piste noire)
+
+Programmer **avance / tourne / recule** avec des durées fixes pour sortir d’un labyrinthe au sol dessiné à la craie — pas besoin de suiveur de ligne au début.
+
+## 3. Matériel et prolongements
+
+- Présentation du robot : [mBot, premier robot](/mbot-mon-premier-robot-educatif/).
+- Accessoires pour la suite : [par où commencer](/accessoires-mbot-par-ou-commencer/).
+
+## 4. Pièges à éviter en 1 h
+
+- Objectif **trop large** (« qu’on fasse tout ») — préférez **une** fonctionnalité bien finie.
+- Oublier la **démo finale** : c’est elle qui ancre l’apprentissage.
+
+## Le robot de ces défis
+
+Le mBot (fiche B07XR98YYQ) affichait **89,99 €** sur Amazon.fr le 9 novembre 2026. Le carton contient déjà les LED, l'ultrason et le suiveur de ligne utilisés ci-dessus.
+
+![mBot Makeblock](/images/products/mbot.webp)
+
+- [mBot Makeblock sur Amazon.fr](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21)
+
+*Lien affilié. Le prix change : ouvrez la fiche le jour de l'achat. Des piles AA rechargeables, au format indiqué par Makeblock pour votre révision, évitent de racheter des piles jetables ; aucune fiche de piles n'est proposée ici.*
+
+---
+
+**Astuce** : terminez toujours par une **démo** de 2 minutes devant quelqu’un : ça fixe l’objectif et évite de sur-complexifier le programme.
+
+**À lire aussi** : [choisir un robot pédagogique pour l’école](/robot-pedagogique-ecole/)
+
+**Pour la classe** : nos [10 projets mBot gratuits](/10-projets-mbot-gratuits-classe-faciles/) proposent une progression complète en 10 séances, avec fiches élèves et corrigés en PDF.
+
+## FAQ
+
+### Quels projets mBot peut-on réaliser en une heure ?
+
+Les défis de cette page : le **feu tricolore express** avec les LED, le **radar « stop »** avec l'ultrason, le **compteur d'intrusions**, le défi **« une minute de silence »**, un **mini scénario narratif** et un **parcours imposé** dans un labyrinthe dessiné à la craie. Chacun vise une seule fonctionnalité, terminée et présentée en démo.
+
+### Quel programme mBot choisir pour une première séance d'une heure ?
+
+Le **feu tricolore express** : il n'utilise que les LED et des blocs d'attente, sans capteur à régler. Il est réussi quand la LED passe du rouge au vert toute seule, puis revient au rouge. Le pas à pas est dans [faire clignoter les LED](/activite-mbot-faire-clignoter-les-leds/).
+
+### Comment programmer un labyrinthe avec le mBot ?
+
+Avec le **parcours imposé**, sans suiveur de ligne : enchaînez des blocs **avance / tourne / recule** avec des durées fixes, testez sur le labyrinthe dessiné au sol, puis ajustez une seule durée à la fois jusqu'à la sortie.
+
+### Comment répartir une heure de projet mBot ?
+
+5 minutes pour l'objectif et le critère de réussite, 30 minutes de code et de tests courts, 15 minutes pour vérifier la robustesse (robot ou obstacle déplacé), puis 10 minutes de démo et de bilan, comme dans le tableau « Découper l'heure ».
+
+### Faut-il acheter un capteur en plus pour ces projets ?
+
+Non. Le mBot contient déjà les LED, le capteur à ultrasons et le suiveur de ligne utilisés dans ces défis. Pour aller plus loin, voir [accessoires mBot : par où commencer](/accessoires-mbot-par-ou-commencer/).

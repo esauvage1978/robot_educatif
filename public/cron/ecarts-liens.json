@@ -1,0 +1,28 @@
+{
+  "genereLe": "2026-11-13",
+  "programmes": 143,
+  "aIntegrer": [],
+  "aVerifier": [],
+  "liensHorsRegistre": [
+    {
+      "mid": "114660",
+      "fichier": "src/components/BlackFridayHub.astro"
+    },
+    {
+      "mid": "114660",
+      "fichier": "src/components/DomotiqueEssentials2026.astro"
+    },
+    {
+      "mid": "67904",
+      "fichier": "src/pages/belgique/index.astro"
+    },
+    {
+      "mid": "12648",
+      "fichier": "src/pages/belgique/index.astro"
+    },
+    {
+      "mid": "86417",
+      "fichier": "src/pages/belgique/index.astro"
+    }
+  ]
+}

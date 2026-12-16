@@ -1,10 +1,9 @@
 ---
 title: "Le pendu en Python (5/6) — victoire, défaite et finitions"
-headline: "Le pendu en Python (5/6) — victoire, défaite et finitions"
 description: "Messages clairs, afficher le mot si perdu ; statistiques simples ; option thèmes de mots (plusieurs fichiers)."
 pubDate: 2026-03-29
 updatedDate: 2026-03-28
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.png"
+heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
 series: Le pendu
 seriesOrder: 5
 tags: ["Python", "Programmation", "Projet"]
@@ -21,7 +20,7 @@ categories:
 ---
 La [boucle](/python-pendu-4-boucle-partie/) fonctionne : tu peux **polir** l’expérience joueur et ajouter de petites **statistiques** pour rendre le jeu plus satisfaisant.
 
-![Console Python](../../assets/programmation/python-terminal.svg)
+![Exemple de sortie dans un terminal Python](/images/blog/lot15/pendu-console-exemple.png)
 
 ## 1. Messages de fin
 
@@ -171,4 +170,4 @@ if __name__ == "__main__":
 
 ## Amazon (partenaire)
 
-- [Python — bonnes pratiques](https://www.amazon.fr/s?k=clean+code+python+livre&tag=manuso06-21)
+- Python — bonnes pratiques

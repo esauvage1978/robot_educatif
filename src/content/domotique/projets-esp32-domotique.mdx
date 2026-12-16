@@ -1,0 +1,137 @@
+---
+title: Projets ESP32 pour la domotique avec ESPHome (2026)
+description: "Projets ESP32 + ESPHome pour Home Assistant : température, garage, présence, compteur, fuite, météo, arrosage, sonnette, ouvertures, LED, niveau de sel adoucisseur."
+pubDate: 2026-10-18T00:00:00Z
+updatedDate: 2026-12-04T00:00:00Z
+category: "esp32"
+products: ["esp32-c6-devkitc", "xiao-esp32c6"]
+priority: 9
+---
+
+import ProductBox from '../../components/ProductBox.astro';
+import Esp32ProjectsHubGrid from '../../components/Esp32ProjectsHubGrid.astro';
+
+Un **ESP32 flashé avec ESPHome** est une petite carte électronique équipée du Wi-Fi (l'ESP32) à laquelle ESPHome, un logiciel qui prépare son programme à partir d'un simple fichier de configuration, donne un rôle précis. Selon ce que vous lui branchez, elle devient un capteur, un relais, un détecteur ou une lumière visible dans Home Assistant, le logiciel libre qui réunit vos appareils connectés. Chacun des projets ci-dessous a sa propre page : matériel avec quantités, schéma de câblage, fichier YAML complet, étapes avec vérification, intégration Home Assistant et dépannage. Si vous débutez, commencez par un projet de niveau Débutant et lisez d'abord les quatre guides de base, qui expliquent les mots et les gestes communs à tous les montages.
+
+Les prix du matériel changent souvent : les budgets indiqués sont des **estimations à vérifier chez le vendeur**, jamais des prix constatés.
+
+## Quel projet pour quel besoin ?
+
+| Vous voulez… | Projet | Niveau |
+|---|---|---|
+| Mesurer la température et l'humidité d'une pièce | [Capteur de température et d'humidité](/domotique/projets-esp32/capteur-temperature-humidite/) | Débutant |
+| Être prévenu quand quelqu'un sonne | [Sonnette connectée](/domotique/projets-esp32/sonnette-connectee/) | Débutant |
+| Savoir si une porte ou une fenêtre est ouverte | [Capteur d'ouverture de porte et fenêtre](/domotique/projets-esp32/capteur-ouverture-porte-fenetre/) | Débutant |
+| Piloter une porte de garage depuis le téléphone | [Porte de garage](/domotique/projets-esp32/porte-garage/) | Intermédiaire |
+| Détecter une présence même sans mouvement | [Détecteur de présence mmWave LD2410](/domotique/projets-esp32/detecteur-presence-mmwave-ld2410/) | Intermédiaire |
+| Surveiller une fuite sous un appareil | [Détecteur de fuite d'eau](/domotique/projets-esp32/detecteur-fuite-eau/) | Intermédiaire |
+| Mesurer météo, pression et luminosité | [Station météo BME280 + BH1750](/domotique/projets-esp32/station-meteo-bme280-bh1750/) | Intermédiaire |
+| Allumer une bande LED colorée | [Éclairage LED WS2812](/domotique/projets-esp32/eclairage-led-ws2812/) | Intermédiaire |
+| Suivre sa consommation électrique | [Compteur Linky](/domotique/projets-esp32/compteur-linky-tic/) | Avancé |
+| Arroser un jardin selon l'humidité du sol | [Arrosage automatique](/domotique/projets-esp32/arrosage-automatique/) | Avancé |
+| Savoir quand recharger le sel de l'adoucisseur | [Niveau de sel de l'adoucisseur](/domotique/projets-esp32/niveau-sel-adoucisseur-capteur-connecte/) | Intermédiaire |
+
+## Le matériel de base : une carte ESP32-C6
+
+Tous les projets utilisent la même carte de commande. Le choix de la carte est détaillé dans [quelle carte ESP32 choisir pour la domotique](/domotique/quelle-carte-esp32-choisir-domotique/).
+
+<ProductBox
+  productId="esp32-c6-devkitc"
+  asin="B0F18J6G4C"
+  name="ESP32-C6 DevKitC"
+  searchQuery="ESP32-C6 DevKitC-1"
+  image="/images/products/esp32-c6-devkitc.webp"
+  priceRange="à vérifier chez le vendeur"
+  pros={[
+    'Wi-Fi 6 (2,4 GHz) + Bluetooth LE',
+    'Compatible ESPHome (framework ESP-IDF)',
+    'USB-C direct',
+    'Une seule carte pour tous les projets'
+  ]}
+  badge="Recommandé"
+  position={1}
+/>
+
+<Esp32ProjectsHubGrid lang="fr" />
+
+## Quelle carte ESP32 pour quel projet ?
+
+| Carte | Connectivité | Idéale pour |
+|---|---|---|
+| ESP32 classique (DevKit) | Wi-Fi 4, Bluetooth classique et BLE, double cœur | capteurs, relais, proxy Bluetooth pour Home Assistant |
+| ESP32-C3 | Wi-Fi 4 et BLE 5, un cœur RISC-V, très compacte | petits capteurs peu coûteux |
+| ESP32-C6 | Wi-Fi 6, BLE 5 et radio 802.15.4 (Thread, Zigbee) | nouveaux projets, prêts pour Matter et Thread |
+| ESP32-S3 | Wi-Fi 4 et BLE 5, double cœur, USB natif | caméra, assistant vocal local, écran |
+
+## Par où commencer : un parcours en 3 projets
+
+1. **Capteur de température et d'humidité** : premier flashage, premier fichier YAML, première entité dans Home Assistant.
+2. **Capteur d'ouverture de porte ou de fenêtre** : une entrée GPIO avec résistance de rappel (pull-up) et une première automatisation.
+3. **Détecteur de présence mmWave (LD2410)** : un capteur en liaison série (UART), réglable depuis Home Assistant.
+
+Ces trois montages couvrent les bases communes au reste du tableau (LED, arrosage, compteur d'énergie).
+
+## Avant de commencer : ESP32 ou Zigbee ?
+
+Le choix dépend de ce que vous cherchez. Un capteur ESP32 se personnalise à l'infini (n'importe quel capteur I²C, SPI ou GPIO) et se connecte directement au Wi-Fi sans coordinateur. Un capteur Zigbee fonctionne sur pile et se pose n'importe où, à condition de posséder un coordinateur. Pour un capteur sur pile à coller sur une vitre, le Zigbee est souvent plus pratique ; pour un projet sur mesure alimenté en USB, l'ESP32 est plus souple. La comparaison de prix dépend du vendeur : vérifiez-la au moment de l'achat.
+
+## Sécurité : le secteur 230 V n'est pas un projet de bricolage
+
+Aucun des projets ci-dessus ne demande de toucher au 230 V : les capteurs fonctionnent en 3,3 V, les vannes et les LED sont alimentées par des blocs certifiés CE en basse tension. Une prise, un tableau ou un circuit d'éclairage relèvent d'un électricien. Si vous préférez un module prêt à l'emploi pour piloter un circuit, un relais certifié est une option plus sûre qu'un montage maison.
+
+<div class="shelly-encart">
+<p><strong>Module prêt à l'emploi</strong> — Si vous préférez un relais déjà assemblé plutôt qu'un montage maison : <a href="https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-1-gen4" rel="sponsored nofollow" target="_blank" data-merchant="Shelly" data-product="Shelly 1 Gen4" data-placement="encart_esp32_relais">Shelly 1 Gen4, relais Wi-Fi prêt à intégrer dans Home Assistant</a>.</p>
+<p class="shelly-encart-note">Lien affilié : si vous achetez via ce lien, le site peut percevoir une commission, sans surcoût pour vous.</p>
+</div>
+
+## Autres idées à explorer
+
+Ces projets n'ont pas encore leur page détaillée :
+
+- **Écran e-paper météo** : affiche météo et température sans écran allumé en permanence (composants `waveshare_epaper` d'ESPHome).
+- **Capteur de CO₂** : un MH-Z19B lit le CO₂ ; au-delà d'environ 1 000 ppm, une aération s'impose.
+- **Assistant vocal local** : M5Stack Atom Echo ou Home Assistant Voice Preview Edition, avec traitement local de la voix.
+- **Qualité de l'air complète** : BME680 pour les composés organiques volatils et capteur de particules PMS5003.
+
+## Ressources
+
+- [Documentation ESPHome](https://esphome.io/)
+- [Communauté Home Assistant](https://community.home-assistant.io/)
+
+<div class="shelly-encart">
+<p><strong>Mesure au tableau électrique</strong> — Pour suivre la consommation directement sur le tableau, sans montage : <a href="https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-pro-3em-v2" rel="sponsored nofollow" target="_blank" data-merchant="Shelly" data-product="Shelly Pro 3EM" data-placement="encart_esp32_mesure">Shelly Pro 3EM, suivi de consommation sur le tableau électrique</a>. Pour piloter un volet ou deux circuits d'éclairage : <a href="https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-2pm-gen4" rel="sponsored nofollow" target="_blank" data-merchant="Shelly" data-product="Shelly 2PM Gen4" data-placement="encart_esp32_mesure">Shelly 2PM Gen4</a>.</p>
+<p class="shelly-encart-note">Lien affilié : si vous achetez via ce lien, le site peut percevoir une commission, sans surcoût pour vous.</p>
+</div>
+
+## FAQ : questions fréquentes sur l'ESP32 et ESPHome
+
+### Faut-il savoir programmer pour utiliser ESPHome ?
+
+Non. ESPHome se configure avec un court fichier YAML qui déclare la carte, le Wi-Fi et les capteurs ; le programme est généré automatiquement. Il suffit de reprendre et d'adapter les exemples de chaque projet.
+
+### ESPHome est-il gratuit ?
+
+Oui. ESPHome est un logiciel libre, intégré à Home Assistant sous forme de module complémentaire (Device Builder), sans abonnement.
+
+### Un capteur ESP32 fonctionne-t-il sans internet ?
+
+Oui. L'ESP32 communique avec Home Assistant sur le réseau local (API native d'ESPHome) ; internet ne sert qu'à installer ESPHome et ses mises à jour.
+
+### ESP32 ou ESP8266 pour un nouveau projet ?
+
+L'ESP8266 fonctionne toujours, mais pour un nouveau montage l'ESP32 est préférable : plus de broches GPIO, le Bluetooth, plus de mémoire, et des modèles récents comme le C6 compatibles Thread.
+
+### Comment alimenter un ESP32 ?
+
+Avec un chargeur USB 5 V de qualité (1 A suffit généralement pour un capteur) ou une alimentation basse tension certifiée CE. Pour un capteur sur pile pendant des mois, le Zigbee reste plus adapté qu'un ESP32 en Wi-Fi.
+
+## Pour aller plus loin
+
+- [Tuto complet : capteur de température ESP32 + ESPHome](/domotique/esp32-esphome-capteur-temperature/)
+- [Ouvrir sa porte de garage depuis son smartphone (ESP32 + ESPHome)](/domotique/ouvrir-porte-garage-smartphone-esp32-esphome/)
+- [Installer Home Assistant](/domotique/home-assistant-raspberry-pi-5-installation/)
+- [Débuter en domotique](/domotique/debuter-domotique-par-ou-commencer/)
+
+Les liens Amazon et Shelly de cette page sont des liens affiliés : le site peut percevoir une commission sans surcoût pour vous.
+
+<small>Mis à jour le 3 décembre 2026.</small>

@@ -1,0 +1,14 @@
+---
+import { articleUi } from '../../data/articleRefonteI18n.mjs';
+
+interface Props {
+	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
+	title?: string;
+}
+const { lang = 'fr', title } = Astro.props;
+const L = articleUi(lang);
+---
+<section class="re-art re-buy-separate" aria-labelledby="re-buy-separate-title">
+	<h2 id="re-buy-separate-title" class="re-art__title">{title ?? L.buySeparately}</h2>
+	<slot />
+</section>

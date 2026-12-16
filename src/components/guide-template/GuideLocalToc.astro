@@ -1,0 +1,105 @@
+---
+/**
+ * Sommaire sticky local du gabarit guide d'achat.
+ * Reprend la logique de Sidebar (h2 de l'article, libellé « Sommaire »).
+ * Aucun changement du contenu éditorial : le script lit les titres déjà rendus.
+ */
+interface Props {
+	title?: string;
+}
+const { title = 'Sommaire' } = Astro.props;
+---
+
+<nav class="gt-toc" aria-label={title} data-guide-local-toc>
+	<details class="gt-toc__mobile">
+		<summary class="gt-toc__summary">
+			<span class="gt-toc__title">{title}</span>
+			<span class="gt-toc__chev" aria-hidden="true">▾</span>
+		</summary>
+		<ol class="gt-toc__list" data-guide-toc-list-mobile></ol>
+	</details>
+	<div class="gt-toc__desktop">
+		<p class="gt-toc__title" id="gt-toc-title">{title}</p>
+		<ol class="gt-toc__list" data-guide-toc-list-desktop></ol>
+	</div>
+</nav>
+
+<script>
+	function slugify(label: string) {
+		return label
+			.toLowerCase()
+			.normalize('NFD')
+			.replace(/[\u0300-\u036f]/g, '')
+			.replace(/[^a-z0-9]+/g, '-')
+			.replace(/(^-|-$)/g, '')
+			.slice(0, 80);
+	}
+
+	function collectHeadings(root: ParentNode) {
+		const skipTitle = /^(sommaire|contents|inhalt|inhaltsverzeichnis|indice|índice|sommario)$/i;
+		const headings = Array.from(root.querySelectorAll<HTMLElement>('h2')).filter((h) => {
+			if (h.closest('[data-guide-local-toc]')) return false;
+			const label = (h.textContent || '').replace(/\s+/g, ' ').trim();
+			if (!label || skipTitle.test(label)) return false;
+			return true;
+		});
+		const used = new Set<string>();
+		for (const h of headings) {
+			if (!h.id) {
+				let id = slugify(h.textContent || 'section') || 'section';
+				let n = 2;
+				while (used.has(id) || document.getElementById(id)) {
+					id = `${id.replace(/-\d+$/, '')}-${n++}`;
+				}
+				h.id = id;
+			}
+			used.add(h.id);
+		}
+		return headings;
+	}
+
+	function fillList(list: HTMLOListElement, headings: HTMLElement[]) {
+		list.replaceChildren();
+		for (const h of headings) {
+			const li = document.createElement('li');
+			const a = document.createElement('a');
+			a.href = `#${h.id}`;
+			a.textContent = (h.textContent || '').replace(/\s+/g, ' ').trim();
+			li.appendChild(a);
+			list.appendChild(li);
+		}
+	}
+
+	function markActive(headings: HTMLElement[], lists: HTMLOListElement[]) {
+		let current = headings[0];
+		const y = 120;
+		for (const h of headings) {
+			if (h.getBoundingClientRect().top <= y) current = h;
+		}
+		for (const list of lists) {
+			for (const a of list.querySelectorAll('a')) {
+				const on = current && a.getAttribute('href') === `#${current.id}`;
+				a.classList.toggle('is-active', Boolean(on));
+				if (on) a.setAttribute('aria-current', 'true');
+				else a.removeAttribute('aria-current');
+			}
+		}
+	}
+
+	const nav = document.querySelector<HTMLElement>('[data-guide-local-toc]');
+	const article = document.querySelector<HTMLElement>('main.guide-tpl');
+	if (nav && article) {
+		const mobile = nav.querySelector<HTMLOListElement>('[data-guide-toc-list-mobile]');
+		const desktop = nav.querySelector<HTMLOListElement>('[data-guide-toc-list-desktop]');
+		const headings = collectHeadings(article);
+		if (headings.length && mobile && desktop) {
+			fillList(mobile, headings);
+			fillList(desktop, headings);
+			const lists = [mobile, desktop];
+			markActive(headings, lists);
+			window.addEventListener('scroll', () => markActive(headings, lists), { passive: true });
+		} else {
+			nav.hidden = true;
+		}
+	}
+</script>

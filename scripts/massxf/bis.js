@@ -1,0 +1,10 @@
+const {chromium}=require('playwright-core');const fs=require('fs');
+const path=require('path');
+const HERE=path.dirname(__filename);
+(async()=>{const [U,F,W]=process.argv.slice(2);const b=await chromium.launch({headless:true,args:['--no-sandbox']});
+const p=await b.newPage({viewport:{width:+W,height:900}});
+await p.route('**/*',r=>{const u=r.request().url();if(r.request().resourceType()==='document'&&u===U)return r.fulfill({body:fs.readFileSync(F,'utf8'),contentType:'text/html'});const m=u.match(/\/rxm\/([\w.-]+)$/);if(m)return r.fulfill({body:fs.readFileSync(path.join(HERE,'assets',m[1]),'utf8'),contentType:m[1].endsWith('css')?'text/css':'application/javascript'});r.continue()});
+await p.goto(U,{waitUntil:'load'}).catch(()=>{});await p.waitForTimeout(800);
+const o=await p.evaluate(()=>{const r=[];document.querySelectorAll('.tableau.empile *').forEach(e=>{const b=e.getBoundingClientRect();if(e.scrollWidth>e.clientWidth+1&&e.clientWidth>0)r.push(e.tagName+'.'+[...e.classList].join('.')+' sw='+e.scrollWidth+' cw='+e.clientWidth+' '+Math.round(b.left)+'-'+Math.round(b.right)+' ov='+getComputedStyle(e).overflowX+' pos='+getComputedStyle(e).position)});const base=document.documentElement.scrollWidth;r.push('base '+base);
+for(const sel of ['nav.domotique-subnav','thead','.tableau.empile','header','footer','main']){const els=[...document.querySelectorAll(sel)];const old=els.map(e=>e.style.display);els.forEach(e=>e.style.display='none');r.push(sel+' -> '+document.documentElement.scrollWidth);els.forEach((e,i)=>e.style.display=old[i])}return r},0);
+console.log(o.join('\n'));await b.close()})();

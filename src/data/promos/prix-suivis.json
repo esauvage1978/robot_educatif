@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "genereLe": "2026-11-29",
+  "source": "Flux produits Awin (relevé quotidien « Releve baisses de prix Awin »)",
+  "produits": [
+    {
+      "ean": "0765023029383",
+      "nom": "Botley 2.0 (Learning Resources LER2938)",
+      "asin": "B083T58PKM",
+      "offres": []
+    },
+    {
+      "ean": "0765023028317",
+      "nom": "Code & Go, souris robot (Learning Resources LER2831)",
+      "asin": "B01A5YMCH4",
+      "offres": []
+    },
+    {
+      "ean": "6928819507647",
+      "nom": "Codey Rocky (Makeblock P1030024)",
+      "asin": "B07CGH8NZ7",
+      "offres": []
+    }
+  ]
+}

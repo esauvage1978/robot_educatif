@@ -1,0 +1,66 @@
+{
+  "only_in_reference_lines": [
+    "· 3 min de lecture"
+  ],
+  "only_in_dist_lines": [
+    "· 4 min de lecture",
+    "Comparatif mBot2, ELEGOO V4.0 et Raspberry Pi 5 (8 Go)",
+    "Comparatif mBot2, ELEGOO V4.0 et Raspberry Pi 5 (8 Go)",
+    "Critère",
+    "ELEGOO Smart Robot Car V4.0",
+    "Langage principal",
+    "Scratch, puis Python (mBlock / CyberPi)",
+    "C / C++ (IDE Arduino)",
+    "Python, Linux (et extensions selon le projet)",
+    "Niveau de départ",
+    "Débutant au collège ; blocs acceptés",
+    "Déjà curieux d’électronique ; 12 ans avec repères",
+    "À l’aise avec un ordinateur ; objectif « vrai PC »",
+    "Montage et adulte",
+    "Montage court ; aide sur pilotes et premier programme",
+    "Câblage et vérifs à deux au début (ELEGOO indique 13+)",
+    "Carte nue ; installation OS et alimentation avec un adulte",
+    "À ajouter à l’achat",
+    "Peu d’extras : robot prêt, piles ou recharge selon la notice",
+    "Kit complet ; prévoir temps de montage",
+    "Alimentation 27 W, microSD, boîtier ; châssis moteurs pour rouler",
+    "Pour quel profil",
+    "Robot qui roule cette semaine, puis IoT et Python",
+    "Maker Arduino, voiture autonome, capteurs filaires",
+    "Vision, serveur, projets longs ; pas un robot tout-en-un",
+    "Fiche boutique",
+    "Voir le mBot2 →",
+    "Voir l’ELEGOO V4.0 →",
+    "Voir le Raspberry Pi 5 →",
+    "Voir le mBot2 →",
+    "Voir l’ELEGOO V4.0 →",
+    "Voir le Raspberry Pi 5 8 Go →"
+  ],
+  "only_reference_count": 1,
+  "only_dist_count": 32,
+  "go_only_reference": [],
+  "go_only_dist": [
+    "/go/az-fr-10aa727b99/",
+    "/go/az-fr-7dc730fd5d/"
+  ],
+  "go_reference": [
+    "/go/aw-97013-2927968af3/",
+    "/go/aw-x-5ac4f3ab81/",
+    "/go/aw-x-d47712d98c/",
+    "/go/az-be-07d440958e/",
+    "/go/az-fr-1aa86e758c/",
+    "/go/az-fr-4b367caf26/",
+    "/go/az-fr-501904de2c/"
+  ],
+  "go_dist": [
+    "/go/aw-97013-2927968af3/",
+    "/go/aw-x-5ac4f3ab81/",
+    "/go/aw-x-d47712d98c/",
+    "/go/az-be-07d440958e/",
+    "/go/az-fr-10aa727b99/",
+    "/go/az-fr-1aa86e758c/",
+    "/go/az-fr-4b367caf26/",
+    "/go/az-fr-501904de2c/",
+    "/go/az-fr-7dc730fd5d/"
+  ]
+}

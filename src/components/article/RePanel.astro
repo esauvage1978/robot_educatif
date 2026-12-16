@@ -1,0 +1,13 @@
+---
+/** Encadré coloré générique (notice, alerte, en bref). */
+interface Props {
+	variant?: 'mint' | 'coral' | 'yellow' | 'brief' | 'plain';
+	class?: string;
+}
+const { variant = 'plain', class: className } = Astro.props;
+const variantClass =
+	variant === 'plain' ? '' : `re-panel--${variant}`;
+---
+<div class:list={['re-panel', variantClass, className]}>
+	<slot />
+</div>

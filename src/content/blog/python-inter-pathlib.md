@@ -1,10 +1,9 @@
 ---
 title: "Python intermédiaire — pathlib : chemins et fichiers"
-headline: "Python intermédiaire — pathlib : chemins et fichiers"
 description: "pathlib : Path, chemins portables, lecture/écriture UTF-8, existence, glob ; pourquoi abandonner os.path pour le code neuf ; ressources ; 20 exercices."
 pubDate: 2026-03-29
 updatedDate: 2026-03-29
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.png"
+heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
 series: Python intermédiaire
 seriesOrder: 3
 tags: ["Python", "Programmation", "Bonnes pratiques"]
@@ -302,6 +301,4 @@ def copier_texte(src, dst):
 
 [Classes et POO](/python-inter-poo-classes/) : structurer les données et le comportement avec des classes.
 
-## Amazon (partenaire)
-
-- [Python systèmes fichiers](https://www.amazon.fr/s?k=python+syst%C3%A8me+fichiers&tag=manuso06-21)
+Aucun livre n’est recommandé ici : la recherche Amazon « python système fichiers » ne désigne pas un titre précis. La suite du cours est [les environnements virtuels](/python-inter-venv-pip/) et [les classes](/python-inter-poo-classes/).

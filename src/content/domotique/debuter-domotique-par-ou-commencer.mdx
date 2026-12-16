@@ -1,0 +1,257 @@
+---
+title: "Débuter en domotique : par où commencer en 2026 ?"
+description: "Votre premier équipement domotique expliqué simplement : budget, choix des appareils, première box et premiers capteurs, pour démarrer sans acheter au hasard."
+pubDate: 2026-10-18T00:00:00Z
+updatedDate: 2026-10-30T00:00:00Z
+category: "debuter"
+products: ["tapo-p110", "sonoff-snzb-02d", "home-assistant-green", "sonoff-zbdongle-e"]
+priority: 2
+---
+
+import ProductBox from '../../components/ProductBox.astro';
+import DomotiquePagesConnexes from '../../components/DomotiquePagesConnexes.astro';
+import ParcoursDebutantNav from '../../components/ParcoursDebutantNav.astro';
+
+Vous avez envie de rendre votre maison plus intelligente, mais le vocabulaire vous freine : capteurs, box, applications, robots connectés… Par quoi commencer, sans dépenser pour rien ?
+
+Cette page vous donne le chemin le plus court. En quelques minutes de lecture, vous saurez fixer votre budget, choisir un premier équipement adapté à votre logement, et passer d'une simple prise connectée à des automatisations qui se déclenchent toutes seules. Chaque mot technique est expliqué quand il apparaît. Si vous voulez ensuite tout approfondir, le [guide complet pour débuter](/domotique/debuter-en-domotique-guide-complet/) reprend chaque étape en détail.
+
+<DomotiquePagesConnexes
+  title="Pour aller plus loin"
+  links={[
+    { href: '/domotique/quelle-box-domotique-choisir-debutant/', label: 'Quelle box choisir' },
+    { href: '/domotique/protocoles-domotique-zigbee-wifi-thread-matter/', label: 'Comment vos appareils se parlent (protocoles)' },
+    { href: '/domotique/premiers-appareils-domotique-acheter/', label: 'Les premiers appareils à acheter' },
+    { href: '/domotique/premieres-automatisations-domotique/', label: 'Vos premières automatisations' },
+    { href: '/domotique/erreurs-debutant-domotique-faq/', label: 'Les erreurs de débutant' },
+  ]}
+/>
+
+## Notre recommandation pour commencer
+
+Si vous cherchez un point de départ solide, sans vous poser trop de questions, voici ce que nous conseillons : un boîtier prêt à brancher, qui servira de cerveau à la maison, et une petite clé radio qui lui permet de parler aux capteurs sans fil.
+
+<ProductBox
+  productId="home-assistant-green"
+  name="Home Assistant Green"
+  asin="B0CXVKSG19"
+  image="/images/products/home-assistant-green.webp"
+  priceRange="à vérifier chez le vendeur"
+  pros={[
+    'Plug & play (0 configuration)',
+    'Compatible tous protocoles',
+    'Local et privé',
+    'Évolutif à l\'infini'
+  ]}
+  badge="Meilleur pour débuter"
+  position={1}
+/>
+
+<ProductBox
+  productId="sonoff-zbdongle-e"
+  name="SONOFF ZBDongle-E"
+  asin="B0B6P22YJC"
+  image="/images/products/sonoff-zbdongle-e.webp"
+  priceRange="à vérifier chez le vendeur"
+  pros={[
+    'Clé Zigbee universelle',
+    'Compatible tous capteurs',
+    'Antenne externe',
+    'Firmware modifiable'
+  ]}
+  badge="Dongle Zigbee"
+  position={2}
+/>
+
+Le Home Assistant Green est un boîtier qui fait tourner Home Assistant, un logiciel gratuit qui réunit tous vos appareils dans une seule application. Le SONOFF ZBDongle-E est une clé USB, aussi appelée dongle, qui lui apprend le Zigbee : une radio économe en énergie, parfaite pour les capteurs qui fonctionnent des mois sur pile.
+
+## Qu'est-ce que la domotique, concrètement ?
+
+La domotique consiste à piloter et à automatiser sa maison avec des objets connectés. Concrètement, vous pouvez :
+
+- piloter : allumer une lampe depuis votre téléphone, baisser le chauffage quand vous êtes en déplacement ;
+- automatiser : éteindre toutes les lumières à 23 h, ou être prévenu si une fenêtre reste ouverte pendant que le chauffage fonctionne ;
+- surveiller : suivre la température de chaque pièce, votre consommation électrique, ou regarder une caméra quand vous êtes absent.
+
+Aujourd'hui, des appareils de marques différentes peuvent travailler ensemble, et beaucoup fonctionnent sans passer par Internet. Cela repose sur des langues radio communes comme Zigbee, et sur Matter, un langage commun que comprennent de plus en plus de marques. Home Assistant réunit tout cela sur un petit ordinateur, par exemple un Raspberry Pi (de la taille d'une carte bancaire), ou sur le boîtier présenté plus haut.
+
+## Trois questions à vous poser avant d'acheter
+
+### 1. Quel budget pouvez-vous consacrer au départ ?
+
+- **Petit budget :** du Wi-Fi uniquement, avec deux prises Tapo P110 et une ampoule L530E. Vous les commandez depuis une application, sans boîtier central.
+- **Budget intermédiaire :** un Raspberry Pi 5 de 4 Go, une clé Zigbee et deux ou trois capteurs SONOFF. Vos automatisations restent chez vous.
+- **Budget plus large :** un Home Assistant Green (boîtier clé en main), la clé Zigbee Home Assistant Connect ZBT-2 et des capteurs, sans rien installer vous-même.
+
+Les prix changent d'une boutique à l'autre : vérifiez-les chez le vendeur avant d'acheter.
+
+Notre conseil : commencez petit, avec une ou deux prises Wi-Fi, puis ajoutez un boîtier Zigbee si l'expérience vous plaît.
+
+### 2. Où allez-vous utiliser la domotique ?
+
+- **En appartement, si vous êtes locataire :** privilégiez le Wi-Fi ou Zigbee, qui ne demandent aucun perçage. Évitez les modules encastrés dans les murs.
+- **Dans une maison dont vous êtes propriétaire :** vous pouvez ajouter des modules encastrés pour les volets roulants ou le chauffage.
+- **Avec des enfants :** pensez à une veilleuse qui s'allume à l'heure du coucher, à un suivi de la température de la chambre, ou à une alerte quand une fenêtre reste ouverte.
+
+### 3. Aimez-vous bricoler, ou préférez-vous du clé en main ?
+
+- **Clé en main :** un Home Assistant Green avec des capteurs Zigbee de marques éprouvées (SONOFF, Aqara). Tout fonctionne dès le branchement.
+- **Bricolage :** un Raspberry Pi 5 avec ESPHome et des capteurs que vous fabriquez (cartes ESP32, capteurs DHT22). ESP32 est une petite carte électronique programmable, ESPHome l'outil qui sert à la programmer. C'est le maximum de liberté, mais plus technique.
+
+## Les langues radio : Zigbee, Matter, Wi-Fi
+
+On appelle protocole la langue radio que parlent vos appareils. Voici les quatre que vous croiserez le plus souvent.
+
+| Langue radio | Ses atouts | Ses limites | Pour qui ? |
+|---|---|---|---|
+| **Zigbee 3.0** | Économe en énergie, en maillage (les appareils sur secteur relaient le signal des autres), fonctionne chez vous, bien établi | Demande une clé USB branchée sur votre box | Capteurs, prises, têtes thermostatiques |
+| **Matter** | Compris par de nombreuses marques, certifié, prometteur | Encore jeune (2024 à 2026), peu d'appareils disponibles | Ceux qui veulent patienter jusqu'en 2027, ou acheter des appareils compatibles à la fois Matter et Zigbee |
+| **Wi-Fi 2,4 GHz** | Aucune clé à acheter, application simple | Consomme beaucoup, dépend souvent des serveurs du fabricant | Ceux qui veulent débuter sans investir dans un boîtier |
+| **Thread** | En maillage, très économe en énergie, utilisé avec Matter | Très peu d'appareils en 2026, et un appareil appelé routeur de bordure pour le relier à votre réseau | Plus tard, ce n'est pas urgent |
+
+En 2026, Zigbee reste le meilleur rapport entre prix et choix d'appareils. Matter arrive, mais Zigbee fonctionne déjà avec des milliers de produits. Pour mieux comprendre, lisez notre page sur les [protocoles expliqués simplement](/domotique/protocoles-domotique-zigbee-wifi-thread-matter/).
+
+## Le parcours recommandé, étape par étape
+
+Voici quatre étapes pour avancer à votre rythme. À chaque étape, vous gagnez une capacité de plus, et vous pouvez vous arrêter quand vous en avez assez.
+
+### Étape 1 : commencer en Wi-Fi, sans box
+
+Ici, vous apprenez à commander vos premiers appareils depuis votre téléphone et à les programmer à heure fixe.
+
+**Ce qu'il vous faut :**
+- Deux prises connectées **Tapo P110**, qui mesurent aussi la consommation d'électricité et se programment selon l'heure.
+- Une ampoule **Tapo L530E**, qui change de couleur et se pilote avec l'application Tapo.
+
+**Ce que vous pouvez faire :**
+- Programmer la cafetière le matin.
+- Éteindre les appareils en veille la nuit.
+- Allumer une veilleuse depuis le canapé.
+
+**La limite :** vos appareils ne peuvent pas encore agir ensemble, par exemple allumer un radiateur quand la température descend sous 18 °C. Chaque marque a sa propre application.
+
+*Liens Amazon (identifiant du site : manuso06-21). Une petite commission, d'environ 3 % en catégorie Maison, peut être versée sans surcoût pour vous : [Tapo P110 en lot de quatre](https://www.amazon.fr/dp/B0CJC8WMXV?tag=manuso06-21), Tapo L530E.*
+
+### Étape 2 : ajouter un boîtier central pour automatiser
+
+Si l'expérience vous plaît, vous passez à Home Assistant. Vous apprenez ici à créer des règles qui font réagir plusieurs appareils entre eux. Deux chemins sont possibles.
+
+**Option A : un Raspberry Pi 5 avec une clé Zigbee.**
+- Un Raspberry Pi 5 de 4 Go, une alimentation de 27 watts et une carte microSD de 32 Go (la carte mémoire de l'ordinateur).
+- La clé Zigbee **SONOFF ZBDongle-E**.
+- Le [guide d'installation](/domotique/home-assistant-raspberry-pi-5-installation/) vous accompagne pas à pas.
+
+**Option B : le Home Assistant Green**, seul ou avec une clé Zigbee et des capteurs.
+- Un boîtier tout-en-un, avec Home Assistant OS (le système de Home Assistant) déjà installé.
+- Notre [comparatif Green contre Pi 5](/domotique/home-assistant-green-vs-raspberry-pi-5/) vous aide à trancher.
+
+*Liens Amazon : [Raspberry Pi 5 de 4 Go](https://www.amazon.fr/dp/B0CK3L9WD3?tag=manuso06-21), [SONOFF ZBDongle-E](https://www.amazon.fr/dp/B0B6P22YJC?tag=manuso06-21), [Home Assistant Green](https://www.amazon.fr/dp/B0CXVKSG19?tag=manuso06-21).*
+
+### Étape 3 : brancher vos premiers capteurs Zigbee
+
+Vous apprenez à mesurer ce qui se passe chez vous et à en tirer des automatisations simples. Avec Home Assistant et la clé Zigbee, vous pouvez ajouter :
+
+- le **SONOFF SNZB-02D**, un capteur de température et d'humidité avec petit écran : voir notre [guide des capteurs de température](/domotique/capteur-temperature-zigbee/) ;
+- le **SONOFF SNZB-04P**, un capteur qui détecte l'ouverture d'une porte ou d'une fenêtre ;
+- la **NOUS A1Z**, une prise Zigbee qui mesure la consommation : voir notre [guide des prises Zigbee](/domotique/prise-connectee-zigbee-home-assistant/).
+
+*Lien Amazon : [SONOFF SNZB-02D](https://www.amazon.fr/dp/B0BYZP8NK2?tag=manuso06-21).*
+
+**Un exemple de règle :** allumer le radiateur si la température passe sous 18 °C, entre 6 h et 22 h. Ce petit texte est écrit en YAML, un format qui permet de décrire une règle à la main. Vous pouvez aussi la construire avec l'éditeur visuel, sans écrire de code.
+
+```yaml
+# Allumer le radiateur si température < 18 °C entre 6h et 22h
+automation:
+  - alias: "Chauffage salon"
+    trigger:
+      - platform: numeric_state
+        entity_id: sensor.snzb_02d_salon_temperature
+        below: 18
+    condition:
+      - condition: time
+        after: "06:00"
+        before: "22:00"
+    action:
+      - service: switch.turn_on
+        target:
+          entity_id: switch.nous_a1z_radiateur
+```
+
+### Étape 4 : élargir selon vos besoins
+
+Une fois la base posée, vous apprenez à compléter votre installation pièce par pièce. Voici des idées :
+
+- **Des têtes thermostatiques Zigbee** (SONOFF TRVZB, tado X) : de petites vannes qui se vissent sur le radiateur, pour chauffer pièce par pièce et économiser.
+- **Un détecteur de présence** (SNZB-03P à infrarouge, Aqara FP2 à ondes radio) : pour allumer la lumière automatiquement quand quelqu'un arrive.
+- **Un robot aspirateur compatible avec Home Assistant** (Roborock, Dreame) : pour le lancer quand personne n'est à la maison. Voir nos [robots à moins de 200 euros](/domotique/robot-aspirateur-moins-de-200-euros/).
+- **D'autres robots autonomes** : la logique est la même pour la tondeuse robot ou les [robots de piscine](https://piscinebot.fr/meilleur-robot-piscine/), que l'on programme sur des créneaux où personne n'est dans le jardin ou dans l'eau.
+- **Des capteurs fabriqués vous-même** avec une carte ESP32 et ESPHome : température, CO₂, relais sur mesure. Voir nos [projets ESP32](/domotique/projets-esp32-domotique/).
+
+## Les erreurs classiques à éviter
+
+Avant de commencer, listez les pièces de la maison que vous voulez équiper et les automatisations qui vous intéressent : acheter sans plan est l'erreur la plus courante.
+
+Évitez aussi de mélanger trop de marques Wi-Fi, car vous vous retrouverez avec cinq applications différentes. Choisissez une seule gamme, ou passez à Zigbee.
+
+Pensez aux relais Zigbee : les prises Zigbee relaient le signal des autres appareils, et il est utile d'en placer une tous les dix mètres environ pour un réseau stable.
+
+Enfin, ne négligez pas la sécurité : mots de passe solides, et surtout pas de Home Assistant exposé sur Internet sans réseau privé virtuel (VPN, une connexion chiffrée vers votre maison).
+
+## Récapitulatif par niveau
+
+| Votre niveau | Le matériel | Ce que vous pouvez faire |
+|---|---|---|
+| **Débutant en Wi-Fi** | Deux prises Tapo P110 et une ampoule L530E | Commander depuis l'application et programmer des horaires |
+| **Zigbee avec Raspberry Pi 5** | Un Raspberry Pi 5 de 4 Go, une clé ZBDongle-E et trois capteurs SONOFF | Des automatisations qui restent chez vous : température, présence |
+| **Clé en main** | Un Home Assistant Green, une clé ZBT-2 et trois capteurs | Les mêmes automatisations, sans installer de système |
+| **Avancé** | Un Raspberry Pi 5, du Zigbee, une dizaine de capteurs, un robot aspirateur et des cartes ESP32 | Une maison complète, avec une part de bricolage |
+
+Les prix évoluent selon les boutiques : à vérifier chez le vendeur.
+
+<div class="shelly-encart">
+<p><strong>Module Shelly (Wi-Fi)</strong> — Pour un relais prêt à intégrer dans Home Assistant : <a href="https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-1-gen4" rel="sponsored nofollow" target="_blank" data-merchant="Shelly" data-product="Shelly 1 Gen4" data-placement="encart_debuter">module relais Shelly 1 Gen4 (Wi-Fi, compatible Home Assistant)</a>. Pour suivre aussi la puissance consommée par l'appareil piloté : <a href="https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-1pm-gen4" rel="sponsored nofollow" target="_blank" data-merchant="Shelly" data-product="Shelly 1PM Gen4" data-placement="encart_debuter">Shelly 1PM Gen4 avec mesure de puissance</a>.</p>
+<p class="shelly-encart-note">Lien affilié : si vous achetez via ce lien, le site peut percevoir une commission, sans surcoût pour vous.</p>
+</div>
+
+## Pour continuer votre lecture
+
+- Le [guide complet pour débuter en domotique](/domotique/debuter-en-domotique-guide-complet/), pour reprendre chaque étape en détail.
+- [Quelle box choisir](/domotique/quelle-box-domotique-choisir-debutant/), le [glossaire](/domotique/glossaire-domotique/) et les [premières automatisations](/domotique/premieres-automatisations-domotique/).
+- [Installer Home Assistant sur Raspberry Pi 5](/domotique/home-assistant-raspberry-pi-5-installation/).
+- [Choisir la meilleure clé Zigbee pour Home Assistant](/domotique/meilleur-dongle-zigbee-home-assistant/).
+- [Les projets ESP32 pour la domotique](/domotique/projets-esp32-domotique/).
+- Le [configurateur de projet](/domotique/configurateur-projet-domotique/) et le [tableau de compatibilité des appareils](/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/).
+- Les [robots aspirateurs à moins de 200 euros](/domotique/robot-aspirateur-moins-de-200-euros/).
+
+**À lire aussi** : la [caméra extérieure solaire ieGeek](/domotique/camera-surveillance-exterieure-solaire-iegeek/).
+
+<ParcoursDebutantNav lang="fr" frSlug="debuter-domotique-par-ou-commencer" position="bottom" />
+
+## FAQ
+
+**Combien de temps faut-il pour installer Home Assistant ?**
+Environ une heure avec un Raspberry Pi : on prépare la carte mémoire avec le logiciel gratuit Raspberry Pi Imager, on l'insère dans le Pi, on branche la clé Zigbee, puis on suit l'assistant. Avec un Home Assistant Green, comptez quelques minutes : on le branche, puis on ouvre l'adresse homeassistant.local:8123 dans un navigateur.
+
+**Mes objets connectés actuels sont-ils compatibles ?**
+S'ils fonctionnent en Wi-Fi et dépendent des serveurs de leur fabricant, ils ne seront probablement pas reconnus directement par Home Assistant. Cherchez le nom de la marque suivi de « home assistant » pour voir si une intégration existe. Sinon, gardez-les dans leur application et choisissez du Zigbee pour les nouveaux appareils.
+
+**Puis-je tout faire depuis mon téléphone ?**
+Oui. Home Assistant propose une application pour iPhone et pour Android, et vous pouvez aussi utiliser son interface dans le navigateur de n'importe quel ordinateur.
+
+**Par quel appareil commencer si mon budget est serré ?**
+Un capteur d’ouverture de porte ou un capteur de température Zigbee, plus une clé USB, suffisent pour un premier automatisme utile. Résistez au pack de dix gadgets Wi-Fi d'un écosystème fermé.
+
+**Faut-il une box propriétaire en plus de Home Assistant ?**
+Non pour démarrer. Home Assistant et une clé Zigbee remplacent souvent une box de marque. Gardez une box existante seulement si vous avez déjà de nombreux appareils liés à elle.
+
+---
+
+*Affiliation : cette page contient des liens affiliés Amazon (identifiant manuso06-21). Si vous achetez par ces liens, nous touchons une petite commission, d'environ 3 % en catégorie Maison, sans surcoût pour vous. Les prix et disponibilités changent : vérifiez-les chez le vendeur. Auteur : Emmanuel Sauvage.*
+
+## Projets pour se lancer en bricolant
+
+- [Capteur de CO₂ sur Raspberry Pi](/domotique/raspberry-pi-capteur-co2-scd41-home-assistant/)
+- [Capteur d'ouverture de porte avec notification](/domotique/raspberry-pi-capteur-ouverture-porte-notification/)
+- [Ouvrir sa porte de garage depuis son smartphone](/domotique/ouvrir-porte-garage-smartphone-esp32-esphome/)
+
+Pour garder la domotique en marche pendant une coupure de courant : [secours électrique pour Home Assistant](/domotique/secours-electrique-home-assistant-onduleur-station/).

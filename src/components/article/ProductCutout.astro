@@ -1,0 +1,25 @@
+---
+/** Image produit détourée (cutouts/, fond transparent). */
+import { withBase } from '../../lib/siteUrl';
+
+interface Props {
+	src: string;
+	alt: string;
+	width?: number;
+	height?: number;
+	class?: string;
+	loading?: 'lazy' | 'eager';
+}
+const {
+	src,
+	alt,
+	width = 400,
+	height = 300,
+	class: className,
+	loading = 'lazy',
+} = Astro.props;
+const imgSrc = src.startsWith('/') ? withBase(src) : src;
+---
+<div class:list={['re-product-cutout', className]}>
+	<img src={imgSrc} alt={alt} width={width} height={height} loading={loading} decoding="async" />
+</div>

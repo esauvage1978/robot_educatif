@@ -4,7 +4,7 @@
  * `tone="inverse"` : texte sur fond sombre (ex. hero accueil).
  */
 interface Props {
-	variant?: 'primary' | 'secondary' | 'ghost';
+	variant?: 'primary' | 'secondary' | 'ghost' | 'amazon';
 	tone?: 'default' | 'inverse';
 	size?: 'md' | 'sm';
 	href?: string;
@@ -53,6 +53,7 @@ const classes = [
 		justify-content: center;
 		gap: 0.25rem;
 		box-sizing: border-box;
+		min-height: 2.75rem;
 		font-family: var(--font-body, system-ui);
 		font-weight: 700;
 		font-size: 1rem;
@@ -127,7 +128,7 @@ const classes = [
 			0 3px 10px rgba(15, 25, 45, 0.1);
 	}
 	.ui-btn--ghost:not(.ui-btn--inverse) {
-		color: var(--accent-dark) !important;
+		color: #5EEAD4 !important;
 		background: color-mix(in oklab, var(--accent) 22%, var(--surface-2));
 		border-color: color-mix(in oklab, var(--accent) 38%, var(--surface-border));
 	}
@@ -135,17 +136,26 @@ const classes = [
 		background: color-mix(in oklab, var(--accent) 32%, var(--surface-2));
 		text-decoration: none !important;
 	}
+	.ui-btn--amazon:not(.ui-btn--inverse) {
+		color: #0f172a !important;
+		background: #f59e0b !important;
+		border-color: #d97706 !important;
+		box-shadow: 0 2px 0 rgba(0, 0, 0, 0.1) !important;
+	}
+	.ui-btn--amazon:not(.ui-btn--inverse):hover {
+		background: #d97706 !important;
+		color: #0f172a !important;
+		filter: none;
+	}
 	html[data-theme='light'] .ui-btn--ghost:not(.ui-btn--inverse) {
 		background: color-mix(in oklab, var(--accent) 14%, #fff);
-		color: var(--accent-dark) !important;
+		color: #115E59 !important;
 	}
 	html[data-theme='light'] .ui-btn--ghost:not(.ui-btn--inverse):hover {
 		background: color-mix(in oklab, var(--accent) 22%, #eef6f9);
-		color: #0c3a50 !important;
+		color: #115E59 !important;
 	}
-	html:not([data-theme='light']) .ui-btn--ghost:not(.ui-btn--inverse):hover {
-		color: var(--accent) !important;
-	}
+	
 
 	/* --- inverse (sur fond sombre) --- */
 	.ui-btn--inverse.ui-btn--primary {
