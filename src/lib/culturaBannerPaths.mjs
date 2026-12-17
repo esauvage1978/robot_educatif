@@ -6,6 +6,7 @@ export const CULTURA_BANNER_PATHS = new Set([
 	'/idees-cadeaux-robotique-noel-rentree-anniversaire/',
 	'/cadeau-robot-enfant-8-ans/',
 	'/cadeau-robot-enfant-10-ans/',
+	'/cadeau-robot-enfant-12-ans/',
 	'/cadeau-geek-ado-programmation/',
 	'/quel-robot-acheter-enfant-5-ans-guide-achat/',
 	'/quel-robot-acheter-enfant-6-ans-guide-achat/',

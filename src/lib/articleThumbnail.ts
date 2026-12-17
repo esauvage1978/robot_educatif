@@ -20,6 +20,7 @@ const availablePinterestPins = [
 	'robot-educatif-cadeau-noel-2026',
 	'cadeau-robot-enfant-8-ans',
 	'cadeau-robot-enfant-10-ans',
+	'cadeau-robot-enfant-12-ans',
 	'robot-moins-de-50-euros',
 	'robot-moins-de-100-euros',
 	'robot-enfant-4-ans',
