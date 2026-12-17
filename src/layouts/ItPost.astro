@@ -21,6 +21,7 @@ import StructuredDataArticle from '../components/StructuredDataArticle.astro';
 import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
 import { guideArticleDates } from '../lib/guideArticleDates.mjs';
 import EditorialReadAlso from '../components/EditorialReadAlso.astro';
+import { isHubRelatedSidebarExcluded } from '../lib/maillageLocales.mjs';
 import ShareBarVisuel from '../components/ShareBarVisuel.astro';
 import GscIntentCta from '../components/GscIntentCta.astro';
 import { gscIntentForPath } from '../lib/gscIntentPages.mjs';
@@ -41,7 +42,9 @@ const ill = realHero ? { src: realHero, alt: title, real: true } : (frSlug ? get
 const ogImage = resolveArticleOgImage({ heroImage: realHero, articleSlug, pathname: _n }) ?? undefined;
 const smartOf = (h) => h.startsWith('/it/domotica/') || h.includes('/shelly-gen4-');
 const isSmart = smartOf(_n);
-const others = IT_PAGES.filter((x) => x.href !== _n && smartOf(x.href) === isSmart);
+const others = IT_PAGES.filter(
+	(x) => x.href !== _n && smartOf(x.href) === isSmart && !isHubRelatedSidebarExcluded(x.href),
+);
 const hubRelated = others.slice(0, 5).map((o) => ({ title: o.title, href: o.href }));
 const reviewPage = reviewPageForPath(_n);
 const isReviewLayout = Boolean(reviewPage?.review);

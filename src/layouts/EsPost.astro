@@ -22,6 +22,7 @@ import StructuredDataArticle from '../components/StructuredDataArticle.astro';
 import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
 import { guideArticleDates } from '../lib/guideArticleDates.mjs';
 import EditorialReadAlso from '../components/EditorialReadAlso.astro';
+import { isHubRelatedSidebarExcluded } from '../lib/maillageLocales.mjs';
 import ShareBarVisuel from '../components/ShareBarVisuel.astro';
 import GscIntentCta from '../components/GscIntentCta.astro';
 import { gscIntentForPath } from '../lib/gscIntentPages.mjs';
@@ -44,7 +45,8 @@ const others = ES_PAGES.filter(
 	(x) =>
 		x.href !== _n &&
 		!x.href.startsWith('/es/domotica/') &&
-		!x.href.includes('shelly-gen4'),
+		!x.href.includes('shelly-gen4') &&
+		!isHubRelatedSidebarExcluded(x.href),
 ).slice(0, 14);
 const hubRelated = others.slice(0, 5).map((o) => ({ title: o.title, href: o.href }));
 const reviewPage = reviewPageForPath(_n);

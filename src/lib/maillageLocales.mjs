@@ -43,3 +43,8 @@ export function isSameContentLang(linkPath, pagePath) {
 	const linkLang = detectContentLang(linkPath);
 	return pageLang === linkLang;
 }
+
+/** Hubs promo : exclus des pilules « sur le même sujet » (gt-related → rx-related). */
+export function isHubRelatedSidebarExcluded(href) {
+	return /\/black-friday\//.test(href);
+}
