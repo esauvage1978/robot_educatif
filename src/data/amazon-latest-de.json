@@ -1,10 +1,10 @@
 {
-  "releve": "2026-12-16T05:26:08.316Z",
-  "releveAffichage": "16/12/2026 06:26",
+  "releve": "2026-12-17T05:25:48.176Z",
+  "releveAffichage": "17/12/2026 06:25",
   "marketplace": "www.amazon.de",
   "market": "DE",
   "partnerTag": "robotedude-21",
-  "nbAsin": 45,
+  "nbAsin": 46,
   "items": {
     "B009UKZV0A": {
       "titre": "Official Arduino Starter Kit [K000007] (English Project Book) - Komplettset zum Erlernen von Elektronik und Programmierung, ideal f�r Anf�nger.",
@@ -43,10 +43,17 @@
     },
     "B07474MMB5": {
       "titre": "ELEGOO Smart Robot Car Kit V4.0 Kompatibel mit Arduino IDE | Elektronik Baukasten mit Kamera, UNO R3, Line Tracking Modul, IR-Fernbedienung, APP-Steuerung, Auto Lernroboter für Kinder",
-      "prix": null,
+      "prix": 79.99,
       "devise": "EUR",
-      "dispo": false,
+      "dispo": true,
       "image": "https://m.media-amazon.com/images/I/51HWb2FqOwL._SL500_.jpg"
+    },
+    "B074RGW2VQ": {
+      "titre": "AZDelivery 3 x ESP32 NodeMCU Module WLAN WiFi Dev Kit C Development Board mit CP2102 (Nachfolgermodell zum ESP8266) kompatibel mit Arduino und inklusive E-Book!…",
+      "prix": 24.99,
+      "devise": "EUR",
+      "dispo": true,
+      "image": "https://m.media-amazon.com/images/I/51uohd1xbSL._SL500_.jpg"
     },
     "B078Y9RYM2": {
       "titre": "ELEGOO Roboter für Kinder, intelligenter Roboter, kompatibel mit Arduino | Roboter Spielzeug für Jungen, Mädchen, Erwachsene ab 8 Jahren, programmierbarer Roboter, unterstützt WiFi-App, FPV-Modus",
@@ -92,7 +99,7 @@
     },
     "B07QN7ZJF9": {
       "titre": "LEGO Education Spike Prime Set, 528 Stk.",
-      "prix": 579.99,
+      "prix": 599.99,
       "devise": "EUR",
       "dispo": true,
       "image": "https://m.media-amazon.com/images/I/31ebFT7B1RL._SL500_.jpg"
@@ -113,9 +120,9 @@
     },
     "B083T58PKM": {
       "titre": "Learning Resources Botley 2.0 - der programmierbare Roboter Aktivitätsset, Roboter programmierbar, programmieren für Kinder, Robots, Geschenke für Kinder ab 6 7 8 9 Jahren, Jungen und Mädchen",
-      "prix": 107.94,
+      "prix": null,
       "devise": "EUR",
-      "dispo": true,
+      "dispo": false,
       "image": "https://m.media-amazon.com/images/I/41VTU2qbudL._SL500_.jpg"
     },
     "B083T5G5ZK": {
@@ -162,9 +169,9 @@
     },
     "B09LMS9YXX": {
       "titre": "LEGO® Education Spike™ Essential-Set (45345)",
-      "prix": null,
+      "prix": 379,
       "devise": "EUR",
-      "dispo": false,
+      "dispo": true,
       "image": "https://m.media-amazon.com/images/I/41Juc4aLK0L._SL500_.jpg"
     },
     "B09LYTM5BC": {
@@ -239,7 +246,7 @@
     },
     "B0CM46P7MC": {
       "titre": "offizieller Raspberry Pi 5 USB-C Netzteil 27W, USB-C Power Supply, weiß",
-      "prix": 16.38,
+      "prix": 12.59,
       "devise": "EUR",
       "dispo": true,
       "image": "https://m.media-amazon.com/images/I/41QVqmEiExL._SL500_.jpg"
@@ -253,7 +260,7 @@
     },
     "B0CXVKSG19": {
       "titre": "Nabu Casa Home Assistant Green",
-      "prix": 299.9,
+      "prix": 309.53,
       "devise": "EUR",
       "dispo": true,
       "image": "https://m.media-amazon.com/images/I/41RSSYTqdVL._SL500_.jpg"
@@ -273,7 +280,7 @@
       "image": "https://m.media-amazon.com/images/I/31JmBHVPl5L._SL500_.jpg"
     },
     "B0DT4FJJXM": {
-      "titre": "roborock Q7 M5 Saugroboter mit Wischfunktion, 10.000 Pa starker Saugkraft | Dual Anti-Tangle-System, 150Min Laufzeit, LiDAR Navigation, Staubsauger Roboter für Teppich, Tierhaare, APP Steuerung,Schwarz",
+      "titre": "roborock Q7 M5 Saugroboter mit Wischfunktion, 10.000Pa Starker Saugkraft, Dual Anti-Tangle-System, 150Min Laufzeit, LiDAR Navigation, Staubsauger Roboter für Teppich, Tierhaare, APP Steuerung(Schwarz)",
       "prix": null,
       "devise": "EUR",
       "dispo": false,
@@ -295,7 +302,7 @@
     },
     "B0G1ZJHG9Y": {
       "titre": "Homey Pro (2026) | Smart Home Hub für Hausautomation – Unterstützt Z-Wave Plus, Zigbee, Wi-Fi, BLE, 433 MHz, Infrarot, Matter & Thread. Kompatibel mit Siri, Alexa & Google Home.",
-      "prix": 408.87,
+      "prix": 409,
       "devise": "EUR",
       "dispo": true,
       "image": "https://m.media-amazon.com/images/I/31S--LOnzBL._SL500_.jpg"
@@ -309,7 +316,7 @@
     },
     "B0G34ZTW51": {
       "titre": "Home Assistant Connect ZBT-2 | Verbinden Sie Zigbee-, Thread- oder Matter-Geräte mit Home Assistant | Offizielle Hardware",
-      "prix": 96.04,
+      "prix": 98.24,
       "devise": "EUR",
       "dispo": true,
       "image": "https://m.media-amazon.com/images/I/2160WoKFhdL._SL500_.jpg"

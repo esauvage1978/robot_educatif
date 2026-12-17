@@ -1,10 +1,10 @@
 {
-  "releve": "2026-12-16T05:26:08.316Z",
-  "releveAffichage": "16/12/2026 06:26",
+  "releve": "2026-12-17T05:25:48.176Z",
+  "releveAffichage": "17/12/2026 06:25",
   "marketplace": "www.amazon.es",
   "market": "ES",
   "partnerTag": "robotedues-21",
-  "nbAsin": 45,
+  "nbAsin": 46,
   "items": {
     "B009UKZV0A": {
       "titre": "Arduino Official Starter Kit for Beginners [K000007] (Manual en Inglés) - Kit Completo para Aprender electrónica y programación, Ideal para Principiantes.",
@@ -47,6 +47,13 @@
       "devise": "EUR",
       "dispo": true,
       "image": "https://m.media-amazon.com/images/I/51HWb2FqOwL._SL500_.jpg"
+    },
+    "B074RGW2VQ": {
+      "titre": "AZDelivery 3 x ESP32 ESP-WROOM-32 NodeMCU Modulo Wifi + Bluetooth Dev Kit C Placa de Desarrollo 2.4 GHz Dual Core con Chip CP2102 (sucesor del ESP8266) compatible con Arduino con E-Book incluido!",
+      "prix": 33.82,
+      "devise": "EUR",
+      "dispo": true,
+      "image": "https://m.media-amazon.com/images/I/51uohd1xbSL._SL500_.jpg"
     },
     "B078Y9RYM2": {
       "titre": "ELEGOO Kit robótico de Coche Inteligente automático 4.0 con UNO R3, módulo | Módulo de Seguimiento Lineal, Sensor ultrasónico, Control Remoto por Infrarrojos, Juguete Educativo para Estudiantes",
@@ -120,7 +127,7 @@
     },
     "B083T5G5ZK": {
       "titre": "Learning Resources Botley 2.0 Robot Programable, Retos sin Pantallas, 5+ | Programa secuencias de hasta 150 pasos con Botley 2.0 y combina música, luces y movimiento para superar retos sin pantallas",
-      "prix": 63.37,
+      "prix": 69.08,
       "devise": "EUR",
       "dispo": true,
       "image": "https://m.media-amazon.com/images/I/51mTyG0jpHL._SL500_.jpg"
@@ -260,7 +267,7 @@
     },
     "B0CXVKSG19": {
       "titre": "Nabu Casa Home Assistant, Verde",
-      "prix": 309.85,
+      "prix": 307.52,
       "devise": "EUR",
       "dispo": true,
       "image": "https://m.media-amazon.com/images/I/41RSSYTqdVL._SL500_.jpg"
@@ -302,14 +309,14 @@
     },
     "B0G1ZKHX1W": {
       "titre": "Homey Pro mini | Centro domótico inteligente para el hogar: cuenta con Zigbee, Ethernet, Matter y Thread. Compatible con Apple Siri, Amazon Alexa y Google Home.",
-      "prix": null,
+      "prix": 279,
       "devise": "EUR",
-      "dispo": false,
+      "dispo": true,
       "image": "https://m.media-amazon.com/images/I/21W5x5wkcnL._SL500_.jpg"
     },
     "B0G34ZTW51": {
       "titre": "Asistente de hogar Connect ZBT-2 | Conecta dispositivos Zigbee, Thread o Matter a Asistente de hogar | Hardware oficial",
-      "prix": 87,
+      "prix": 89.9,
       "devise": "EUR",
       "dispo": true,
       "image": "https://m.media-amazon.com/images/I/2160WoKFhdL._SL500_.jpg"

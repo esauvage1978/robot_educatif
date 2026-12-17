@@ -1,14 +1,14 @@
 {
-  "releve": "2026-12-16T05:26:08.316Z",
-  "releveAffichage": "16/12/2026 06:26",
+  "releve": "2026-12-17T05:25:48.176Z",
+  "releveAffichage": "17/12/2026 06:25",
   "marketplace": "www.amazon.it",
   "market": "IT",
   "partnerTag": "roboteduit-21",
-  "nbAsin": 45,
+  "nbAsin": 46,
   "items": {
     "B009UKZV0A": {
       "titre": "Official Arduino Starter Kit [K000007] (English project book) - Kit completo per l'apprendimento dell'elettronica e della programmazione, ideale per i principianti.",
-      "prix": 100.74,
+      "prix": 96,
       "devise": "EUR",
       "dispo": true,
       "image": "https://m.media-amazon.com/images/I/51fPv6DsjQL._SL500_.jpg"
@@ -29,7 +29,7 @@
     },
     "B01CD5VC92": {
       "titre": "Raspberry PI 3 Model B Scheda Madre CPU 1.2 GHz Quad Core, 1 GB RAM, 802.11n Wireless LAN, Verde/Argento",
-      "prix": 56.66,
+      "prix": 56.64,
       "devise": "EUR",
       "dispo": true,
       "image": "https://m.media-amazon.com/images/I/417wzuMUBCL._SL500_.jpg"
@@ -54,6 +54,13 @@
       "devise": "EUR",
       "dispo": false,
       "image": "https://m.media-amazon.com/images/I/51HWb2FqOwL._SL500_.jpg"
+    },
+    "B074RGW2VQ": {
+      "titre": "AZDelivery 3x Scheda Di Sviluppo ESP32 NodeMCU WiFi CP2102 - Compatibile Con Arduino - ESP32 WROOM - WiFi Dual-Mode A 2,4 GHz E Bluetooth - eBook Incluso",
+      "prix": 32.94,
+      "devise": "EUR",
+      "dispo": true,
+      "image": "https://m.media-amazon.com/images/I/51uohd1xbSL._SL500_.jpg"
     },
     "B078Y9RYM2": {
       "titre": "ELEGOO UNO R3 Kit Robot Intelligente Auto V4 Compatibile con Arduino 8+ | Tracciamento Lineare, Sensore ad Ultrasuoni, Telecomando IR, FPV, Kit di Costruzione e Programmazione STEM Bambini e Adulti",
