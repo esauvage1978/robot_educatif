@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-08T09:42:17.658Z",
-  "pageCount": 1144,
+  "pageCount": 1150,
   "outbound": {
     "/about/": [
       {
@@ -34,8 +34,8 @@
         "title": "Capteur CO2 SCD41 sur Raspberry Pi + Home Assistant : tuto complet avec code"
       },
       {
-        "href": "/mbot-vs-codey-rocky-comparatif/",
-        "title": "mBot vs Codey Rocky : quel robot Makeblock choisir ?"
+        "href": "/domotique/meilleur-dongle-zigbee-home-assistant/",
+        "title": "Meilleure clé Zigbee pour Home Assistant 2026 : comparatif"
       }
     ],
     "/baisses-de-prix/comment-nous-mesurons/": [
@@ -86,12 +86,12 @@
         "title": "Python intermédiaire — expressions régulières (module re)"
       },
       {
-        "href": "/mbot-vs-codey-rocky-comparatif/",
-        "title": "mBot vs Codey Rocky : quel robot Makeblock choisir ?"
-      },
-      {
         "href": "/domotique/code-erreur/aqara-interview-sleep/",
         "title": "Aqara — interview failed (capteur endormi)"
+      },
+      {
+        "href": "/robot-enfant-4-ans/",
+        "title": "Meilleur robot pour enfant de 4 ans : guide complet 2026"
       }
     ],
     "/blog/": [
@@ -468,16 +468,30 @@
     ],
     "/de/anleitungen/": [
       {
-        "href": "/de/mblock-konto-erstellen/",
-        "title": "Ein mBlock-5-Konto anlegen"
-      },
-      {
         "href": "/de/smart-home/matter-thread-zigbee-wifi-protokoll-wahl-2027/",
         "title": "Matter, Thread, Zigbee oder Wi-Fi 2027: Unterschiede und Protokollwahl"
       },
       {
         "href": "/de/python-vier-gewinnt-1-gitter/",
         "title": "Vier gewinnt in Python (1/6) — Gitter 6×7 und Datenmodell"
+      },
+      {
+        "href": "/de/marke-raspberry-pi/",
+        "title": "Raspberry Pi: unsere Einschätzung der Marke (Pi 3, 4, 5)"
+      }
+    ],
+    "/de/arduino-alvik-auspacken-einrichtung/": [
+      {
+        "href": "/de/arduino-c/",
+        "title": "Arduino C lernen — Einsteigerkurs Robotik"
+      },
+      {
+        "href": "/de/smart-home/welche-esp32-platine-smart-home/",
+        "title": "ESP32-Platine fürs Smart Home: ESP32, S3, C3, C6, H2"
+      },
+      {
+        "href": "/de/mblock-bluetooth-probleme/",
+        "title": "mBlock: mBot verbindet sich nicht per Bluetooth? So gehen Sie vor"
       }
     ],
     "/de/arduino-c-bedingungen-sensoren/": [
@@ -566,16 +580,16 @@
     ],
     "/de/arduino/": [
       {
+        "href": "/de/smart-home/erste-smart-home-automatisierungen/",
+        "title": "Heimautomatisierung: erste Smart-Home-Automatisierungen"
+      },
+      {
         "href": "/de/smart-home/raspberry-pi-bewegungsmelder-beleuchtung/",
         "title": "PIR-Bewegungsmelder am Raspberry Pi: Licht über Home Assistant"
       },
       {
         "href": "/de/black-friday/",
         "title": "Black Friday 2026 — Lernroboter und Smart Home"
-      },
-      {
-        "href": "/de/python-pathlib/",
-        "title": "Python pathlib: Pfade und Dateien (Path, UTF-8, glob)"
       }
     ],
     "/de/bester-lernroboter-2026/": [
@@ -700,8 +714,8 @@
         "title": "Scratch: einen Hintergrund mit den Pfeiltasten verschieben"
       },
       {
-        "href": "/de/arduino-c/",
-        "title": "Arduino C lernen — Einsteigerkurs Robotik"
+        "href": "/de/smart-home/homey-pro-mini-auspacken-einrichtung/",
+        "title": "Homey Pro mini: Auspacken und Einrichtung (Teil 1)"
       }
     ],
     "/de/": [
@@ -756,8 +770,8 @@
         "title": "Raspberry Pi: unsere Einschätzung der Marke (Pi 3, 4, 5)"
       },
       {
-        "href": "/de/arduino-c/",
-        "title": "Arduino C lernen — Einsteigerkurs Robotik"
+        "href": "/de/smart-home/home-assistant-raspberry-pi-5-installation/",
+        "title": "Home Assistant auf Raspberry Pi 5: Installation 2026"
       }
     ],
     "/de/lernroboter-10-jahre/": [
@@ -780,12 +794,12 @@
         "title": "LEGO Education Computer Science & AI (2026): Preis und Spike-Alternativen"
       },
       {
-        "href": "/de/mblock-online-ohne-installation/",
-        "title": "mBlock online (ide.mblock.cc): programmieren ohne Installation"
+        "href": "/de/arduino-alvik-auspacken-einrichtung/",
+        "title": "Arduino Alvik ausgepackt (Teil 1): Verpackung, Hardware-Rundgang und erste Schritte ohne Bildschirm"
       },
       {
-        "href": "/de/smart-home/zigbee-temperatursensor/",
-        "title": "Zigbee-Temperatursensor für Home Assistant: SNZB-02D, Aqara & Co."
+        "href": "/de/mblock-online-ohne-installation/",
+        "title": "mBlock online (ide.mblock.cc): programmieren ohne Installation"
       }
     ],
     "/de/lernroboter-14-jahre/": [
@@ -822,12 +836,12 @@
         "title": "Garagentor per Smartphone: ESP32, ESPHome und Home Assistant"
       },
       {
-        "href": "/de/smart-home/home-assistant-green-vs-raspberry-pi-5/",
-        "title": "Home Assistant Green vs Raspberry Pi 5: was wählen (2026)?"
+        "href": "/de/arduino-alvik-auspacken-einrichtung/",
+        "title": "Arduino Alvik ausgepackt (Teil 1): Verpackung, Hardware-Rundgang und erste Schritte ohne Bildschirm"
       },
       {
-        "href": "/de/preissenkungen/wie-wir-messen/",
-        "title": "WIE WIR Messen"
+        "href": "/de/smart-home/home-assistant-green-vs-raspberry-pi-5/",
+        "title": "Home Assistant Green vs Raspberry Pi 5: was wählen (2026)?"
       }
     ],
     "/de/lernroboter-5-jahre/": [
@@ -938,8 +952,8 @@
         "title": "Black Friday 2026 — Lernroboter und Smart Home"
       },
       {
-        "href": "/de/smart-home/erste-smart-home-automatisierungen/",
-        "title": "Heimautomatisierung: erste Smart-Home-Automatisierungen"
+        "href": "/de/werben/",
+        "title": "Werben"
       }
     ],
     "/de/marke-lego-education/": [
@@ -980,8 +994,8 @@
         "title": "10 ESP32-Projekte fürs Smart Home mit ESPHome"
       },
       {
-        "href": "/de/kaufberater/",
-        "title": "Kaufberater: programmierbare Roboter, Raspberry Pi und Smart Home"
+        "href": "/de/arduino-c/",
+        "title": "Arduino C lernen — Einsteigerkurs Robotik"
       }
     ],
     "/de/marke-raspberry-pi/": [
@@ -1084,16 +1098,16 @@
     ],
     "/de/mblock-konto-erstellen/": [
       {
+        "href": "/de/smart-home/erste-smart-home-automatisierungen/",
+        "title": "Heimautomatisierung: erste Smart-Home-Automatisierungen"
+      },
+      {
         "href": "/de/mbot-aktivitaet-einbruchmelder/",
         "title": "mBot-Aktivität: Einbruchmelder"
       },
       {
         "href": "/de/smart-home/smart-home-protokolle-zigbee-wifi-thread-matter/",
         "title": "Smart-Home-Protokolle: Zigbee, WLAN, Z-Wave, Thread und Matter erklärt"
-      },
-      {
-        "href": "/de/anleitungen/",
-        "title": "Anleitungen: mBlock, mBot und Smart Home Schritt für Schritt"
       }
     ],
     "/de/mblock-online-ohne-installation/": [
@@ -1130,12 +1144,12 @@
         "title": "Lernroboter unter 100 €: beste Kits 2026"
       },
       {
-        "href": "/de/arduino-c/",
-        "title": "Arduino C lernen — Einsteigerkurs Robotik"
-      },
-      {
         "href": "/de/lernroboter-10-jahre/",
         "title": "Lernroboter 10 Jahre: die 6 besten (2026)"
+      },
+      {
+        "href": "/de/mblock-bluetooth-probleme/",
+        "title": "mBlock: mBot verbindet sich nicht per Bluetooth? So gehen Sie vor"
       }
     ],
     "/de/mbot-aktivitaet-einbruchmelder/": [
@@ -1704,12 +1718,12 @@
         "title": "Eilik: ein Tischroboter, kein Programmierkasten"
       },
       {
-        "href": "/de/smart-home/matter-1-6-neue-funktionen-nfc-einrichtung/",
-        "title": "Matter 1.6 (17. Juni 2026): NFC, Multi-Admin und Auswirkungen auf Smart Home"
-      },
-      {
         "href": "/de/smart-home/erste-smart-home-geraete-kaufen/",
         "title": "Erste Smart-Home-Geräte kaufen"
+      },
+      {
+        "href": "/de/smart-home/matter-1-6-neue-funktionen-nfc-einrichtung/",
+        "title": "Matter 1.6 (17. Juni 2026): NFC, Multi-Admin und Auswirkungen auf Smart Home"
       }
     ],
     "/de/smart-home/bester-zigbee-stick-home-assistant/": [
@@ -1784,16 +1798,16 @@
     ],
     "/de/smart-home/erste-smart-home-automatisierungen/": [
       {
+        "href": "/de/mblock-konto-erstellen/",
+        "title": "Ein mBlock-5-Konto anlegen"
+      },
+      {
         "href": "/de/smart-home/smart-home-2027-home-assistant-homey-jeedom-alexa/",
         "title": "Smart Home 2027: Home Assistant, Homey, Jeedom oder Alexa im Vergleich"
       },
       {
         "href": "/de/smart-home/home-assistant-raspberry-pi-5-installation/",
         "title": "Home Assistant auf Raspberry Pi 5: Installation 2026"
-      },
-      {
-        "href": "/de/smart-home/gmktec-m6-ultra-home-assistant-server/",
-        "title": "GMKtec M6 Ultra als Smart-Home-Server: Home Assistant, Homey und lokaler Sprachassistent"
       }
     ],
     "/de/smart-home/erste-smart-home-geraete-kaufen/": [
@@ -2540,16 +2554,16 @@
     ],
     "/de/vier-gewinnt-python-3-zuege/": [
       {
+        "href": "/de/smart-home/ersatzteile-sensoren-kompatible-guenstiger/",
+        "title": "Ersatzteile Sensoren Kompatible Guenstiger"
+      },
+      {
         "href": "/de/python-pathlib/",
         "title": "Python pathlib: Pfade und Dateien (Path, UTF-8, glob)"
       },
       {
         "href": "/de/smart-home/zigbee-temperatursensor/",
         "title": "Zigbee-Temperatursensor für Home Assistant: SNZB-02D, Aqara & Co."
-      },
-      {
-        "href": "/de/lernroboter-unter-100-euro/",
-        "title": "Lernroboter unter 100 €: beste Kits 2026"
       }
     ],
     "/de/vier-gewinnt-python-4-vier-in-einer-reihe/": [
@@ -2868,12 +2882,12 @@
         "title": "Learn Arduino C — beginner robotics course hub"
       },
       {
-        "href": "/en/arduino/",
-        "title": "Arduino: kits and a C programming course"
-      },
-      {
         "href": "/en/smart-home/garage-door-nodon-relay-homey/",
         "title": "Connected garage door: NodOn relay and Homey Pro"
+      },
+      {
+        "href": "/en/python-battleship-2-grid-display/",
+        "title": "Python Battleship (2/6): grid and display"
       }
     ],
     "/en/accessories/": [
@@ -2912,6 +2926,20 @@
         "title": "ESP32 + ESPHome: room temperature sensor for Home Assistant"
       }
     ],
+    "/en/arduino-alvik-unboxing-setup/": [
+      {
+        "href": "/en/python-planner-cli-3-model/",
+        "title": "CLI planner project (3/6): domain model and classes"
+      },
+      {
+        "href": "/en/partners/",
+        "title": "Partners"
+      },
+      {
+        "href": "/en/smart-home/error/aqara-interview-sleep/",
+        "title": "Aqara — interview failed (capteur endormi)"
+      }
+    ],
     "/en/arduino-c-conditions-sensors/": [
       {
         "href": "/en/black-friday/",
@@ -2946,12 +2974,12 @@
         "title": "Joy-Pi Note II unboxing: Joy-IT's Raspberry Pi 5 8 GB laptop workshop, very complete and very well made"
       },
       {
-        "href": "/en/arduino/",
-        "title": "Arduino: kits and a C programming course"
-      },
-      {
         "href": "/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/",
         "title": "Compatibility Matrix Home Assistant Homey Zigbee Matter"
+      },
+      {
+        "href": "/en/mblock-bluetooth-troubleshooting/",
+        "title": "mBlock Bluetooth not connecting? A step-by-step fix for mBot"
       }
     ],
     "/en/arduino-c-sketch-structure-serial/": [
@@ -3012,16 +3040,16 @@
     ],
     "/en/arduino/": [
       {
-        "href": "/en/arduino-c-loops-and-timing/",
-        "title": "Arduino C: loops and timing (delay vs millis)"
-      },
-      {
         "href": "/en/smart-home/raspberry-pi-weather-station-bme280/",
         "title": "Raspberry Pi weather station with BME280 and SQLite history (step-by-step)"
       },
       {
         "href": "/en/matatalab-tale-bot-faq/",
         "title": "Matatalab Tale-Bot: questions and answers (FAQ)"
+      },
+      {
+        "href": "/en/black-friday/",
+        "title": "Black Friday 2026 — educational robots and smart home"
       }
     ],
     "/en/best-educational-robot-2026/": [
@@ -3530,16 +3558,16 @@
     ],
     "/en/educational-robots-2026-2027-calendar-buying-guide/": [
       {
-        "href": "/en/best-robot-for-an-8-year-old/",
-        "title": "Best coding robot for an 8-year-old"
-      },
-      {
         "href": "/en/matatalab-brand/",
         "title": "Matatalab: our take on the brand (Tale-Bot Pro tested)"
       },
       {
         "href": "/en/smart-home/error/homey-pro-red-ring-recovery/",
         "title": "Homey Pro : recovery eMMC (anneau rouge)"
+      },
+      {
+        "href": "/en/smart-home/zigbee2mqtt-vs-zha-home-assistant/",
+        "title": "Zigbee2MQTT or ZHA for Home Assistant: which to choose"
       }
     ],
     "/en/eilik-desktop-companion/": [
@@ -3852,16 +3880,16 @@
     ],
     "/en/mblock-bluetooth-troubleshooting/": [
       {
+        "href": "/en/arduino-c-loops-and-timing/",
+        "title": "Arduino C: loops and timing (delay vs millis)"
+      },
+      {
         "href": "/en/best-robot-for-an-8-year-old/",
         "title": "Best coding robot for an 8-year-old"
       },
       {
         "href": "/en/python-course/",
         "title": "Python for beginners: 10 lessons"
-      },
-      {
-        "href": "/en/deals/elegoo-christmas-sale-2026/",
-        "title": "Elegoo Christmas Sale 2026"
       }
     ],
     "/en/mblock-online-no-install/": [
@@ -4570,12 +4598,12 @@
         "title": "CLI journal project (2/6): parsing with generators"
       },
       {
-        "href": "/en/osoyoo-sport-car-v1-assembly-wiring/",
-        "title": "OSOYOO Sport Car V1.0: assembly and wiring (lesson 1, build notes)"
-      },
-      {
         "href": "/en/smart-home/error/aqara-interview-sleep/",
         "title": "Aqara — interview failed (capteur endormi)"
+      },
+      {
+        "href": "/en/smart-home/error/ha-supervisor-emmc-recorder/",
+        "title": "Home Assistant — eMMC faible durée de vie / Recorder SQLite verrouillée"
       }
     ],
     "/en/python-functions/": [
@@ -4616,8 +4644,8 @@
         "title": "Door reed sensor on Raspberry Pi with phone notifications"
       },
       {
-        "href": "/en/arduino-robot-kit-for-kids/",
-        "title": "Arduino robot kit for kids: how to choose (2026)"
+        "href": "/en/deals/elegoo-christmas-sale-2026/",
+        "title": "Elegoo Christmas Sale 2026"
       }
     ],
     "/en/python-hangman-3-display/": [
@@ -4692,12 +4720,12 @@
     ],
     "/en/python-intermediate-classes/": [
       {
-        "href": "/en/arduino-robot-kit-for-kids/",
-        "title": "Arduino robot kit for kids: how to choose (2026)"
-      },
-      {
         "href": "/en/brands/",
         "title": "Brand pages: Makeblock, Matatalab, LEGO, Raspberry Pi, SONOFF"
+      },
+      {
+        "href": "/en/arduino-robot-kit-for-kids/",
+        "title": "Arduino robot kit for kids: how to choose (2026)"
       },
       {
         "href": "/en/smart-home/getting-started/",
@@ -4714,8 +4742,8 @@
         "title": "Aqara Hub M3 — erreur migration Matter / perte capteurs Zigbee"
       },
       {
-        "href": "/en/educational-robot-200-500-guide/",
-        "title": "Educational robots $200–500: which are worth it?"
+        "href": "/en/osoyoo-sport-car-v1-assembly-wiring/",
+        "title": "OSOYOO Sport Car V1.0: assembly and wiring (lesson 1, build notes)"
       }
     ],
     "/en/python-intermediate-modules/": [
@@ -4812,8 +4840,8 @@
         "title": "Advanced Python: decorators, functools, and closures"
       },
       {
-        "href": "/en/osoyoo-sport-car-v1-assembly-wiring/",
-        "title": "OSOYOO Sport Car V1.0: assembly and wiring (lesson 1, build notes)"
+        "href": "/en/python-advanced-generators/",
+        "title": "Advanced Python: iterators, generators, and itertools"
       }
     ],
     "/en/python-journal-cli-4-asyncio/": [
@@ -4934,15 +4962,19 @@
         "title": "Open your garage door from your phone with ESP32, ESPHome and Home Assistant"
       },
       {
-        "href": "/en/osoyoo-sport-car-v1-assembly-wiring/",
-        "title": "OSOYOO Sport Car V1.0: assembly and wiring (lesson 1, build notes)"
-      },
-      {
         "href": "/en/smart-home/home-assistant-backup-power-ups/",
         "title": "Backup power for Home Assistant: UPS vs power station, sizing and clean shutdown"
+      },
+      {
+        "href": "/en/black-friday/",
+        "title": "Black Friday 2026 — educational robots and smart home"
       }
     ],
     "/en/python-planner-cli-1-brief/": [
+      {
+        "href": "/en/osoyoo-sport-car-v1-assembly-wiring/",
+        "title": "OSOYOO Sport Car V1.0: assembly and wiring (lesson 1, build notes)"
+      },
       {
         "href": "/en/raspberry-pi-5-complete-kit/",
         "title": "Raspberry Pi 5 complete kit: which kit should you buy in 2026?"
@@ -4950,10 +4982,6 @@
       {
         "href": "/en/comparisons/",
         "title": "robot-educatif.info comparisons: robots, Pi and smart home"
-      },
-      {
-        "href": "/en/smart-home/error/hue-motion-red-led-zigbee/",
-        "title": "Hue Motion — LED rouge au passage (Zigbee / pile)"
       }
     ],
     "/en/python-planner-cli-2-pathlib/": [
@@ -4990,19 +5018,15 @@
         "title": "Python Battleship (2/6): grid and display"
       },
       {
-        "href": "/en/arduino-robot-kit-for-kids/",
-        "title": "Arduino robot kit for kids: how to choose (2026)"
-      },
-      {
         "href": "/en/python-planner-cli-6-shipping/",
         "title": "CLI planner project (6/6): shipping, quality, and extensions"
+      },
+      {
+        "href": "/en/python-planner-cli-5-argparse/",
+        "title": "CLI planner project (5/6): argparse and the command line"
       }
     ],
     "/en/python-planner-cli-5-argparse/": [
-      {
-        "href": "/en/arduino-robot-kit-for-kids/",
-        "title": "Arduino robot kit for kids: how to choose (2026)"
-      },
       {
         "href": "/en/python-hangman-6-complete/",
         "title": "Hangman in Python (6/6): complete project and extensions"
@@ -5010,6 +5034,10 @@
       {
         "href": "/en/best-robot-for-a-7-year-old/",
         "title": "Best coding robot for a 7-year-old"
+      },
+      {
+        "href": "/en/create-mblock-account/",
+        "title": "Create an mBlock 5 account"
       }
     ],
     "/en/python-planner-cli-6-shipping/": [
@@ -5204,8 +5232,8 @@
         "title": "Educational robot under $55: 2026 shortlist"
       },
       {
-        "href": "/en/arduino-robot-kit-for-kids/",
-        "title": "Arduino robot kit for kids: how to choose (2026)"
+        "href": "/en/connect-four-python-4-four-in-a-row/",
+        "title": "Connect Four in Python, chapter 4: four in a row"
       }
     ],
     "/en/raspberry-pi-4-which-ram/": [
@@ -5260,8 +5288,8 @@
         "title": "mBot vs mBot2: differences and which one to choose"
       },
       {
-        "href": "/en/smart-home/home-assistant-backup-power-ups/",
-        "title": "Backup power for Home Assistant: UPS vs power station, sizing and clean shutdown"
+        "href": "/en/arduino-robot-kit-for-kids/",
+        "title": "Arduino robot kit for kids: how to choose (2026)"
       }
     ],
     "/en/raspberry-pi-or-robot-kit-for-teens/": [
@@ -8184,12 +8212,12 @@
         "title": "Puerta de garaje conectada: relé NodOn y Homey Pro"
       },
       {
-        "href": "/es/domotica/repuestos-sensores-compatibles-baratos/",
-        "title": "Repuestos Sensores Compatibles Baratos"
+        "href": "/es/unboxing-arduino-alvik-puesta-en-marcha/",
+        "title": "Unboxing Arduino Alvik (parte 1): caja, recorrido del hardware y primeros pasos sin pantalla"
       },
       {
-        "href": "/es/domotica/proyectos-esp32-domotica/",
-        "title": "10 proyectos ESP32 para domótica con ESPHome y Home Assistant"
+        "href": "/es/domotica/repuestos-sensores-compatibles-baratos/",
+        "title": "Repuestos Sensores Compatibles Baratos"
       }
     ],
     "/es/robot-educativo-200-500-euros/": [
@@ -8484,6 +8512,20 @@
       {
         "href": "/es/robot-programable-10-anos/",
         "title": "Robot programable para niños de 10 años: mejores opciones (2026)"
+      }
+    ],
+    "/es/unboxing-arduino-alvik-puesta-en-marcha/": [
+      {
+        "href": "/es/domotica/sensor-temperatura-zigbee/",
+        "title": "Sensor temperatura Zigbee Home Assistant: comparativa 2026"
+      },
+      {
+        "href": "/es/domotica/temas/",
+        "title": "Temas"
+      },
+      {
+        "href": "/es/domotica/enchufes-inteligentes/",
+        "title": "Enchufes inteligentes para Home Assistant en España: guía 2026"
       }
     ],
     "/es/unboxing-joy-pi-note-2-raspberry-pi-5/": [
@@ -10222,12 +10264,12 @@
         "title": "Forza Quattro in Python: sei capitoli nel terminale"
       },
       {
-        "href": "/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/",
-        "title": "Prova del Heatzy Pilote Pro: installazione su filo pilota e controllo con Homey Pro"
+        "href": "/it/unboxing-arduino-alvik-messa-in-servizio/",
+        "title": "Unboxing Arduino Alvik (parte 1): confezione, tour dell'hardware e primi passi senza schermo"
       },
       {
-        "href": "/it/unboxing-joy-pi-note-2-raspberry-pi-5/",
-        "title": "Unboxing Joy-Pi Note II: la valigetta-laboratorio Raspberry Pi 5 da 8 GB di Joy-IT, molto completa e di ottima fattura"
+        "href": "/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/",
+        "title": "Prova del Heatzy Pilote Pro: installazione su filo pilota e controllo con Homey Pro"
       }
     ],
     "/it/python-pathlib/": [
@@ -10352,8 +10394,8 @@
         "title": "Unboxing OSOYOO Sport Car V1.0: tutto nella confezione, batteria ricaricabile inclusa, 6 lezioni gratuite (Wi-Fi, ostacoli, seguito linea)"
       },
       {
-        "href": "/it/marchio-raspberry-pi/",
-        "title": "Raspberry Pi: il nostro parere sul marchio"
+        "href": "/it/unboxing-arduino-alvik-messa-in-servizio/",
+        "title": "Unboxing Arduino Alvik (parte 1): confezione, tour dell'hardware e primi passi senza schermo"
       }
     ],
     "/it/robot-educativi-2026-2027-calendario-guida-acquisto/": [
@@ -10636,11 +10678,21 @@
         "title": "Robot educativo sotto 100 €: guida 2026"
       }
     ],
-    "/it/unboxing-joy-pi-note-2-raspberry-pi-5/": [
+    "/it/unboxing-arduino-alvik-messa-in-servizio/": [
       {
         "href": "/it/python-packaging-pyproject/",
         "title": "pyproject.toml: packaging Python moderno (guida)"
       },
+      {
+        "href": "/it/partner/",
+        "title": "Partner"
+      },
+      {
+        "href": "/it/thymio-3-recensione-prezzo-vs-mbot2/",
+        "title": "Thymio 3 (2026): novità, prezzo 237 € e confronto con mBot2"
+      }
+    ],
+    "/it/unboxing-joy-pi-note-2-raspberry-pi-5/": [
       {
         "href": "/it/robot-programmabile-7-anni/",
         "title": "Robot programmabile a 7 anni: frecce o blocchi"
@@ -10648,6 +10700,10 @@
       {
         "href": "/it/mbot-recensione-vale-la-pena/",
         "title": "Recensione mBot 2026: conviene comprarlo per un bambino?"
+      },
+      {
+        "href": "/it/robot-educativi-2026-2027-calendario-guida-acquisto/",
+        "title": "Robot educativi 2026–2027: calendario novità e guida all'acquisto"
       }
     ],
     "/it/unboxing-monkmakes-plant-monitor/": [
@@ -10796,8 +10852,30 @@
         "title": "Partners — samenwerkingen per markt"
       },
       {
+        "href": "/nl/arduino-alvik-uitpakken-opstarten/",
+        "title": "Arduino Alvik uitpakken (deel 1): doos, hardware-rondleiding en eerste stappen zonder scherm"
+      },
+      {
+        "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
+        "title": "Ecovacs Kerstactie 2026"
+      },
+      {
+        "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
+        "title": "Elegoo Kerst Sale 2026"
+      }
+    ],
+    "/nl/arduino-alvik-uitpakken-opstarten/": [
+      {
         "href": "/nl/kerstcadeau-leerrobot-2026/",
         "title": "Kerstcadeau Leerrobot 2026"
+      },
+      {
+        "href": "/nl/partners/",
+        "title": "Partners — samenwerkingen per markt"
+      },
+      {
+        "href": "/nl/mbot-vs-lego-robot/",
+        "title": "mBot vs LEGO-robot: welke is beter?"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -10920,16 +10998,16 @@
     ],
     "/nl/": [
       {
+        "href": "/nl/lego-education-merk/",
+        "title": "LEGO Education: merkgids SPIKE, WeDo en BricQ"
+      },
+      {
         "href": "/nl/partners/aosu-da/",
         "title": "Aosu DA"
       },
       {
         "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
         "title": "Elegoo Kerst Sale 2026"
-      },
-      {
-        "href": "/nl/smart-home/topics/",
-        "title": "Topics"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -10942,16 +11020,16 @@
     ],
     "/nl/kerstcadeau-leerrobot-2026/": [
       {
-        "href": "/nl/",
-        "title": "Educatieve robots — gidsen, robots en programmeren"
-      },
-      {
         "href": "/nl/smart-home/",
         "title": "Smart Home"
       },
       {
         "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
         "title": "Beste Programmeerbare Robot Voor Kinderen"
+      },
+      {
+        "href": "/nl/adverteren/",
+        "title": "Adverteren"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -10964,16 +11042,16 @@
     ],
     "/nl/lego-education-merk/": [
       {
+        "href": "/nl/",
+        "title": "Educatieve robots — gidsen, robots en programmeren"
+      },
+      {
         "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
         "title": "Elegoo Kerst Sale 2026"
       },
       {
         "href": "/nl/mblock-software-welke-kiezen/",
         "title": "mBlock 5, app of Python: welke software voor de mBot?"
-      },
-      {
-        "href": "/nl/prijsdalingen/hoe-we-meten/",
-        "title": "Hoe prijsdalingen worden gemeten"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -11060,8 +11138,8 @@
         "title": "Error"
       },
       {
-        "href": "/nl/prijsdalingen/",
-        "title": "Prijsdalingen bij partners"
+        "href": "/nl/arduino-alvik-uitpakken-opstarten/",
+        "title": "Arduino Alvik uitpakken (deel 1): doos, hardware-rondleiding en eerste stappen zonder scherm"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -11096,16 +11174,16 @@
     ],
     "/nl/partnership/": [
       {
+        "href": "/nl/arduino-alvik-uitpakken-opstarten/",
+        "title": "Arduino Alvik uitpakken (deel 1): doos, hardware-rondleiding en eerste stappen zonder scherm"
+      },
+      {
         "href": "/nl/ai-agent-homey-api-sleutel-advanced-flow/",
         "title": "Een AI-agent maakt mijn Homey Advanced Flows met een API-sleutel"
       },
       {
         "href": "/nl/mbot-vs-lego-robot/",
         "title": "mBot vs LEGO-robot: welke is beter?"
-      },
-      {
-        "href": "/nl/unboxing-joy-pi-note-2-raspberry-pi-5/",
-        "title": "Unboxing Joy-Pi Note II: de Raspberry Pi 5-werkplaatskoffer (8 GB) van Joy-IT, zeer compleet en uitstekend afgewerkt"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -11118,12 +11196,12 @@
     ],
     "/nl/prijsdalingen/hoe-we-meten/": [
       {
-        "href": "/nl/lego-education-merk/",
-        "title": "LEGO Education: merkgids SPIKE, WeDo en BricQ"
-      },
-      {
         "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
         "title": "Beste Programmeerbare Robot Voor Kinderen"
+      },
+      {
+        "href": "/nl/arduino-alvik-uitpakken-opstarten/",
+        "title": "Arduino Alvik uitpakken (deel 1): doos, hardware-rondleiding en eerste stappen zonder scherm"
       },
       {
         "href": "/nl/unboxing-kit-electrohobby-esp32/",
@@ -11148,8 +11226,8 @@
         "title": "mBlock 5, app of Python: welke software voor de mBot?"
       },
       {
-        "href": "/nl/smart-home/error/",
-        "title": "Error"
+        "href": "/nl/",
+        "title": "Educatieve robots — gidsen, robots en programmeren"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -11206,16 +11284,16 @@
     ],
     "/nl/smart-home/esp32-projects/": [
       {
+        "href": "/nl/arduino-alvik-uitpakken-opstarten/",
+        "title": "Arduino Alvik uitpakken (deel 1): doos, hardware-rondleiding en eerste stappen zonder scherm"
+      },
+      {
         "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
         "title": "Elegoo Kerst Sale 2026"
       },
       {
         "href": "/nl/mblock-software-welke-kiezen/",
         "title": "mBlock 5, app of Python: welke software voor de mBot?"
-      },
-      {
-        "href": "/nl/smart-home/topics/",
-        "title": "Topics"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -11228,16 +11306,16 @@
     ],
     "/nl/smart-home/": [
       {
+        "href": "/nl/",
+        "title": "Educatieve robots — gidsen, robots en programmeren"
+      },
+      {
         "href": "/nl/partnership/",
         "title": "Partnership"
       },
       {
         "href": "/nl/eerste-stappen-esp32-esphome-homey-pro/",
         "title": "Eerste stappen met een ESP32 op ESPHome: de Plant Monitor aansluiten en toevoegen aan de Homey Pro"
-      },
-      {
-        "href": "/nl/mbot-vs-lego-robot/",
-        "title": "mBot vs LEGO-robot: welke is beter?"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -11280,8 +11358,8 @@
         "title": "mBot vs LEGO-robot: welke is beter?"
       },
       {
-        "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
-        "title": "Beste Programmeerbare Robot Voor Kinderen"
+        "href": "/nl/",
+        "title": "Educatieve robots — gidsen, robots en programmeren"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12070,6 +12148,20 @@
       {
         "href": "/domotique/code-erreur/ha-yellow-poe-cm4/",
         "title": "Home Assistant Yellow — PoE / CM4 ne démarre pas (LED jaune)"
+      }
+    ],
+    "/deballage-arduino-alvik-mise-en-route/": [
+      {
+        "href": "/quel-robot-educatif-entre-200-et-500-euros-guide-2026/",
+        "title": "Robot éducatif 200-500 € : lesquels valent le prix ?"
+      },
+      {
+        "href": "/domotique/test-gmktec-m6-ultra-serveur-domotique-home-assistant/",
+        "title": "Test GMKtec M6 Ultra en serveur domotique : Home Assistant, Homey et assistant vocal local"
+      },
+      {
+        "href": "/domotique/code-erreur/hue-bridge-rules-full/",
+        "title": "Hue Bridge — mémoire saturée (RulesFull / 50 lampes)"
       }
     ],
     "/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab/": [
@@ -13352,12 +13444,12 @@
         "title": "Unboxing du kit ElectroHobby.es : 2 ESP32 DevKit, ESP32-C3 Super Mini et capteurs (produit offert)"
       },
       {
-        "href": "/marque-sonoff/",
-        "title": "SONOFF : notre avis Zigbee pour Home Assistant"
+        "href": "/deballage-arduino-alvik-mise-en-route/",
+        "title": "Déballage Arduino Alvik (partie 1) : boîte, tour du propriétaire et premiers pas sans écran"
       },
       {
-        "href": "/domotique/code-erreur/homey-matter-failed/",
-        "title": "Homey — « Matter pairing failed »"
+        "href": "/marque-sonoff/",
+        "title": "SONOFF : notre avis Zigbee pour Home Assistant"
       }
     ],
     "/python-puissance-4-1-cahier-grille/": [
@@ -13968,12 +14060,12 @@
         "title": "Codey Rocky (Makeblock) : robot éducatif Scratch et Python"
       },
       {
-        "href": "/mbot-mon-premier-robot-educatif/",
-        "title": "mBot, mon premier robot éducatif : avis et prise en main"
-      },
-      {
         "href": "/domotique/code-erreur/aqara-hub-m3-matter-migration/",
         "title": "Aqara Hub M3 — erreur migration Matter / perte capteurs Zigbee"
+      },
+      {
+        "href": "/robot-educatif-sans-ecran-guide/",
+        "title": "Robot éducatif sans écran : lesquels choisir par âge ?"
       }
     ],
     "/sphero-blueprint-robotics-presentation-avis-robot-modulaire/": [
@@ -16988,12 +17080,12 @@
         "title": "Arduino C"
       },
       {
-        "href": "/uk/arduino/",
-        "title": "Arduino"
-      },
-      {
         "href": "/uk/smart-home/garage-door-nodon-relay-homey/",
         "title": "Garage Door Nodon Relay Homey"
+      },
+      {
+        "href": "/uk/python-battleship-2-grid-display/",
+        "title": "Python Battleship 2 Grid Display"
       }
     ],
     "/ca/10-free-mbot-classroom-projects/": [
@@ -17002,12 +17094,12 @@
         "title": "Arduino C"
       },
       {
-        "href": "/ca/arduino/",
-        "title": "Arduino"
-      },
-      {
         "href": "/ca/smart-home/garage-door-nodon-relay-homey/",
         "title": "Garage Door Nodon Relay Homey"
+      },
+      {
+        "href": "/ca/python-battleship-2-grid-display/",
+        "title": "Python Battleship 2 Grid Display"
       }
     ],
     "/uk/advertise/": [
@@ -17036,6 +17128,34 @@
       {
         "href": "/ca/smart-home/esp32-esphome-temperature-sensor/",
         "title": "Esp32 Esphome Temperature Sensor"
+      }
+    ],
+    "/uk/arduino-alvik-unboxing-setup/": [
+      {
+        "href": "/uk/python-planner-cli-3-model/",
+        "title": "Python Planner CLI 3 Model"
+      },
+      {
+        "href": "/uk/partners/",
+        "title": "Partners"
+      },
+      {
+        "href": "/uk/smart-home/error/aqara-interview-sleep/",
+        "title": "Aqara Interview Sleep"
+      }
+    ],
+    "/ca/arduino-alvik-unboxing-setup/": [
+      {
+        "href": "/ca/python-planner-cli-3-model/",
+        "title": "Python Planner CLI 3 Model"
+      },
+      {
+        "href": "/ca/partners/",
+        "title": "Partners"
+      },
+      {
+        "href": "/ca/smart-home/error/aqara-interview-sleep/",
+        "title": "Aqara Interview Sleep"
       }
     ],
     "/uk/arduino-c-conditions-sensors/": [
@@ -17100,12 +17220,12 @@
         "title": "Joy-Pi Note II unboxing: Joy-IT's Raspberry Pi 5 8 GB laptop workshop, very complete and very well made"
       },
       {
-        "href": "/uk/arduino/",
-        "title": "Arduino"
-      },
-      {
         "href": "/uk/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/",
         "title": "Compatibility Matrix Home Assistant Homey Zigbee Matter"
+      },
+      {
+        "href": "/uk/mblock-bluetooth-troubleshooting/",
+        "title": "Mblock Bluetooth Troubleshooting"
       }
     ],
     "/ca/arduino-c-loops-and-timing/": [
@@ -17114,12 +17234,12 @@
         "title": "Joy-Pi Note II unboxing: Joy-IT's Raspberry Pi 5 8 GB laptop workshop, very complete and very well made"
       },
       {
-        "href": "/ca/arduino/",
-        "title": "Arduino"
-      },
-      {
         "href": "/ca/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/",
         "title": "Compatibility Matrix Home Assistant Homey Zigbee Matter"
+      },
+      {
+        "href": "/ca/mblock-bluetooth-troubleshooting/",
+        "title": "Mblock Bluetooth Troubleshooting"
       }
     ],
     "/uk/arduino-c-sketch-structure-serial/": [
@@ -17236,23 +17356,19 @@
     ],
     "/uk/arduino/": [
       {
-        "href": "/uk/arduino-c-loops-and-timing/",
-        "title": "Arduino C Loops AND Timing"
-      },
-      {
         "href": "/uk/smart-home/raspberry-pi-weather-station-bme280/",
         "title": "Raspberry PI Weather Station Bme280"
       },
       {
         "href": "/uk/matatalab-tale-bot-faq/",
         "title": "Matatalab Tale BOT FAQ"
+      },
+      {
+        "href": "/uk/black-friday/",
+        "title": "Black Friday 2026 — educational robots and smart home"
       }
     ],
     "/ca/arduino/": [
-      {
-        "href": "/ca/arduino-c-loops-and-timing/",
-        "title": "Arduino C Loops AND Timing"
-      },
       {
         "href": "/ca/smart-home/raspberry-pi-weather-station-bme280/",
         "title": "Raspberry PI Weather Station Bme280"
@@ -17260,6 +17376,10 @@
       {
         "href": "/ca/matatalab-tale-bot-faq/",
         "title": "Matatalab Tale BOT FAQ"
+      },
+      {
+        "href": "/ca/black-friday/",
+        "title": "Black Friday 2026 — educational robots and smart home"
       }
     ],
     "/uk/best-educational-robot-2026/": [
@@ -18180,23 +18300,19 @@
     ],
     "/uk/educational-robots-2026-2027-calendar-buying-guide/": [
       {
-        "href": "/uk/best-robot-for-an-8-year-old/",
-        "title": "Best Robot FOR AN 8 Year OLD"
-      },
-      {
         "href": "/uk/matatalab-brand/",
         "title": "Matatalab Brand"
       },
       {
         "href": "/uk/smart-home/error/homey-pro-red-ring-recovery/",
         "title": "Homey PRO RED Ring Recovery"
+      },
+      {
+        "href": "/uk/smart-home/zigbee2mqtt-vs-zha-home-assistant/",
+        "title": "Zigbee2mqtt VS ZHA Home Assistant"
       }
     ],
     "/ca/educational-robots-2026-2027-calendar-buying-guide/": [
-      {
-        "href": "/ca/best-robot-for-an-8-year-old/",
-        "title": "Best Robot FOR AN 8 Year OLD"
-      },
       {
         "href": "/ca/matatalab-brand/",
         "title": "Matatalab Brand"
@@ -18204,6 +18320,10 @@
       {
         "href": "/ca/smart-home/error/homey-pro-red-ring-recovery/",
         "title": "Homey PRO RED Ring Recovery"
+      },
+      {
+        "href": "/ca/smart-home/zigbee2mqtt-vs-zha-home-assistant/",
+        "title": "Zigbee2mqtt VS ZHA Home Assistant"
       }
     ],
     "/uk/eilik-desktop-companion/": [
@@ -18740,6 +18860,10 @@
     ],
     "/uk/mblock-bluetooth-troubleshooting/": [
       {
+        "href": "/uk/arduino-c-loops-and-timing/",
+        "title": "Arduino C Loops AND Timing"
+      },
+      {
         "href": "/uk/best-robot-for-an-8-year-old/",
         "title": "Best Robot FOR AN 8 Year OLD"
       },
@@ -18749,6 +18873,10 @@
       }
     ],
     "/ca/mblock-bluetooth-troubleshooting/": [
+      {
+        "href": "/ca/arduino-c-loops-and-timing/",
+        "title": "Arduino C Loops AND Timing"
+      },
       {
         "href": "/ca/best-robot-for-an-8-year-old/",
         "title": "Best Robot FOR AN 8 Year OLD"
@@ -20036,12 +20164,12 @@
         "title": "Python Journal CLI 2 Generators"
       },
       {
-        "href": "/uk/osoyoo-sport-car-v1-assembly-wiring/",
-        "title": "Osoyoo Sport CAR V1 Assembly Wiring"
-      },
-      {
         "href": "/uk/smart-home/error/aqara-interview-sleep/",
         "title": "Aqara Interview Sleep"
+      },
+      {
+        "href": "/uk/smart-home/error/ha-supervisor-emmc-recorder/",
+        "title": "HA Supervisor Emmc Recorder"
       }
     ],
     "/ca/python-errors-and-debugging/": [
@@ -20050,12 +20178,12 @@
         "title": "Python Journal CLI 2 Generators"
       },
       {
-        "href": "/ca/osoyoo-sport-car-v1-assembly-wiring/",
-        "title": "Osoyoo Sport CAR V1 Assembly Wiring"
-      },
-      {
         "href": "/ca/smart-home/error/aqara-interview-sleep/",
         "title": "Aqara Interview Sleep"
+      },
+      {
+        "href": "/ca/smart-home/error/ha-supervisor-emmc-recorder/",
+        "title": "HA Supervisor Emmc Recorder"
       }
     ],
     "/uk/python-functions/": [
@@ -20124,8 +20252,8 @@
         "title": "Raspberry PI Door Sensor Notification"
       },
       {
-        "href": "/uk/arduino-robot-kit-for-kids/",
-        "title": "Arduino Robot KIT FOR Kids"
+        "href": "/uk/deals/elegoo-christmas-sale-2026/",
+        "title": "Elegoo Christmas Sale 2026"
       }
     ],
     "/ca/python-hangman-2-word-list/": [
@@ -20138,8 +20266,8 @@
         "title": "Raspberry PI Door Sensor Notification"
       },
       {
-        "href": "/ca/arduino-robot-kit-for-kids/",
-        "title": "Arduino Robot KIT FOR Kids"
+        "href": "/ca/deals/elegoo-christmas-sale-2026/",
+        "title": "Elegoo Christmas Sale 2026"
       }
     ],
     "/uk/python-hangman-3-display/": [
@@ -20284,12 +20412,12 @@
     ],
     "/uk/python-intermediate-classes/": [
       {
-        "href": "/uk/arduino-robot-kit-for-kids/",
-        "title": "Arduino Robot KIT FOR Kids"
-      },
-      {
         "href": "/uk/brands/",
         "title": "Brands"
+      },
+      {
+        "href": "/uk/arduino-robot-kit-for-kids/",
+        "title": "Arduino Robot KIT FOR Kids"
       },
       {
         "href": "/uk/smart-home/getting-started/",
@@ -20298,12 +20426,12 @@
     ],
     "/ca/python-intermediate-classes/": [
       {
-        "href": "/ca/arduino-robot-kit-for-kids/",
-        "title": "Arduino Robot KIT FOR Kids"
-      },
-      {
         "href": "/ca/brands/",
         "title": "Brands"
+      },
+      {
+        "href": "/ca/arduino-robot-kit-for-kids/",
+        "title": "Arduino Robot KIT FOR Kids"
       },
       {
         "href": "/ca/smart-home/getting-started/",
@@ -20320,8 +20448,8 @@
         "title": "Aqara HUB M3 Matter Migration"
       },
       {
-        "href": "/uk/educational-robot-200-500-guide/",
-        "title": "Educational Robot 200 500 Guide"
+        "href": "/uk/osoyoo-sport-car-v1-assembly-wiring/",
+        "title": "Osoyoo Sport CAR V1 Assembly Wiring"
       }
     ],
     "/ca/python-intermediate-course/": [
@@ -20334,8 +20462,8 @@
         "title": "Aqara HUB M3 Matter Migration"
       },
       {
-        "href": "/ca/educational-robot-200-500-guide/",
-        "title": "Educational Robot 200 500 Guide"
+        "href": "/ca/osoyoo-sport-car-v1-assembly-wiring/",
+        "title": "Osoyoo Sport CAR V1 Assembly Wiring"
       }
     ],
     "/uk/python-intermediate-modules/": [
@@ -20516,8 +20644,8 @@
         "title": "Python Advanced Decorators"
       },
       {
-        "href": "/uk/osoyoo-sport-car-v1-assembly-wiring/",
-        "title": "Osoyoo Sport CAR V1 Assembly Wiring"
+        "href": "/uk/python-advanced-generators/",
+        "title": "Python Advanced Generators"
       }
     ],
     "/ca/python-journal-cli-3-decorators/": [
@@ -20530,8 +20658,8 @@
         "title": "Python Advanced Decorators"
       },
       {
-        "href": "/ca/osoyoo-sport-car-v1-assembly-wiring/",
-        "title": "Osoyoo Sport CAR V1 Assembly Wiring"
+        "href": "/ca/python-advanced-generators/",
+        "title": "Python Advanced Generators"
       }
     ],
     "/uk/python-journal-cli-4-asyncio/": [
@@ -20764,12 +20892,12 @@
         "title": "Garage Door Smartphone Esp32 Esphome"
       },
       {
-        "href": "/uk/osoyoo-sport-car-v1-assembly-wiring/",
-        "title": "Osoyoo Sport CAR V1 Assembly Wiring"
-      },
-      {
         "href": "/uk/smart-home/home-assistant-backup-power-ups/",
         "title": "Home Assistant Backup Power UPS"
+      },
+      {
+        "href": "/uk/black-friday/",
+        "title": "Black Friday 2026 — educational robots and smart home"
       }
     ],
     "/ca/python-pathlib/": [
@@ -20778,15 +20906,19 @@
         "title": "Garage Door Smartphone Esp32 Esphome"
       },
       {
-        "href": "/ca/osoyoo-sport-car-v1-assembly-wiring/",
-        "title": "Osoyoo Sport CAR V1 Assembly Wiring"
-      },
-      {
         "href": "/ca/smart-home/home-assistant-backup-power-ups/",
         "title": "Home Assistant Backup Power UPS"
+      },
+      {
+        "href": "/ca/black-friday/",
+        "title": "Black Friday 2026 — educational robots and smart home"
       }
     ],
     "/uk/python-planner-cli-1-brief/": [
+      {
+        "href": "/uk/osoyoo-sport-car-v1-assembly-wiring/",
+        "title": "Osoyoo Sport CAR V1 Assembly Wiring"
+      },
       {
         "href": "/uk/raspberry-pi-5-complete-kit/",
         "title": "Raspberry PI 5 Complete KIT"
@@ -20794,13 +20926,13 @@
       {
         "href": "/uk/comparisons/",
         "title": "Comparisons"
-      },
-      {
-        "href": "/uk/smart-home/error/hue-motion-red-led-zigbee/",
-        "title": "HUE Motion RED LED Zigbee"
       }
     ],
     "/ca/python-planner-cli-1-brief/": [
+      {
+        "href": "/ca/osoyoo-sport-car-v1-assembly-wiring/",
+        "title": "Osoyoo Sport CAR V1 Assembly Wiring"
+      },
       {
         "href": "/ca/raspberry-pi-5-complete-kit/",
         "title": "Raspberry PI 5 Complete KIT"
@@ -20808,10 +20940,6 @@
       {
         "href": "/ca/comparisons/",
         "title": "Comparisons"
-      },
-      {
-        "href": "/ca/smart-home/error/hue-motion-red-led-zigbee/",
-        "title": "HUE Motion RED LED Zigbee"
       }
     ],
     "/uk/python-planner-cli-2-pathlib/": [
@@ -20876,12 +21004,12 @@
         "title": "Python Battleship 2 Grid Display"
       },
       {
-        "href": "/uk/arduino-robot-kit-for-kids/",
-        "title": "Arduino Robot KIT FOR Kids"
-      },
-      {
         "href": "/uk/python-planner-cli-6-shipping/",
         "title": "Python Planner CLI 6 Shipping"
+      },
+      {
+        "href": "/uk/python-planner-cli-5-argparse/",
+        "title": "Python Planner CLI 5 Argparse"
       }
     ],
     "/ca/python-planner-cli-4-pytest/": [
@@ -20890,19 +21018,15 @@
         "title": "Python Battleship 2 Grid Display"
       },
       {
-        "href": "/ca/arduino-robot-kit-for-kids/",
-        "title": "Arduino Robot KIT FOR Kids"
-      },
-      {
         "href": "/ca/python-planner-cli-6-shipping/",
         "title": "Python Planner CLI 6 Shipping"
+      },
+      {
+        "href": "/ca/python-planner-cli-5-argparse/",
+        "title": "Python Planner CLI 5 Argparse"
       }
     ],
     "/uk/python-planner-cli-5-argparse/": [
-      {
-        "href": "/uk/arduino-robot-kit-for-kids/",
-        "title": "Arduino Robot KIT FOR Kids"
-      },
       {
         "href": "/uk/python-hangman-6-complete/",
         "title": "Python Hangman 6 Complete"
@@ -20910,13 +21034,13 @@
       {
         "href": "/uk/best-robot-for-a-7-year-old/",
         "title": "Best Robot FOR A 7 Year OLD"
+      },
+      {
+        "href": "/uk/create-mblock-account/",
+        "title": "Create Mblock Account"
       }
     ],
     "/ca/python-planner-cli-5-argparse/": [
-      {
-        "href": "/ca/arduino-robot-kit-for-kids/",
-        "title": "Arduino Robot KIT FOR Kids"
-      },
       {
         "href": "/ca/python-hangman-6-complete/",
         "title": "Python Hangman 6 Complete"
@@ -20924,6 +21048,10 @@
       {
         "href": "/ca/best-robot-for-a-7-year-old/",
         "title": "Best Robot FOR A 7 Year OLD"
+      },
+      {
+        "href": "/ca/create-mblock-account/",
+        "title": "Create Mblock Account"
       }
     ],
     "/uk/python-planner-cli-6-shipping/": [
@@ -21300,8 +21428,8 @@
         "title": "Educational Robot Under 50"
       },
       {
-        "href": "/uk/arduino-robot-kit-for-kids/",
-        "title": "Arduino Robot KIT FOR Kids"
+        "href": "/uk/connect-four-python-4-four-in-a-row/",
+        "title": "Connect Four Python 4 Four IN A ROW"
       }
     ],
     "/ca/raspberry-pi-3-vs-4-vs-5/": [
@@ -21314,8 +21442,8 @@
         "title": "Educational Robot Under 50"
       },
       {
-        "href": "/ca/arduino-robot-kit-for-kids/",
-        "title": "Arduino Robot KIT FOR Kids"
+        "href": "/ca/connect-four-python-4-four-in-a-row/",
+        "title": "Connect Four Python 4 Four IN A ROW"
       }
     ],
     "/uk/raspberry-pi-4-which-ram/": [
@@ -21412,8 +21540,8 @@
         "title": "Mbot VS Mbot2"
       },
       {
-        "href": "/uk/smart-home/home-assistant-backup-power-ups/",
-        "title": "Home Assistant Backup Power UPS"
+        "href": "/uk/arduino-robot-kit-for-kids/",
+        "title": "Arduino Robot KIT FOR Kids"
       }
     ],
     "/ca/raspberry-pi-brand/": [
@@ -21426,8 +21554,8 @@
         "title": "Mbot VS Mbot2"
       },
       {
-        "href": "/ca/smart-home/home-assistant-backup-power-ups/",
-        "title": "Home Assistant Backup Power UPS"
+        "href": "/ca/arduino-robot-kit-for-kids/",
+        "title": "Arduino Robot KIT FOR Kids"
       }
     ],
     "/uk/raspberry-pi-or-robot-kit-for-teens/": [
@@ -25808,7 +25936,7 @@
     ]
   },
   "stats": {
-    "pagesWithSupplement": 1710,
+    "pagesWithSupplement": 1718,
     "b09InKnown": 61
   }
 }
