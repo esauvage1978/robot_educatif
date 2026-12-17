@@ -1,0 +1,152 @@
+---
+layout: ../../layouts/EsPost.astro
+title: "Unboxing Arduino Alvik (parte 1): caja, recorrido del hardware y primeros pasos sin pantalla"
+description: "Apertura del Arduino Alvik: empaque cuidado, Nano ESP32, batería 18650 recargable, panel táctil capacitivo probado en secuencia, sensor ToF y conectores — antes de programar en profundidad."
+updated: "17 de diciembre de 2026"
+shareTitle: "Arduino Alvik: unboxing, tour del chasis y puesta en marcha"
+shareDescription: "Apertura de caja, botones capacitivos (pitidos y LEDs), batería integrada y puertos Qwiic/Grove: nuestra parte 1 en fotos reales."
+heroImage: "/images/blog/arduino-alvik/arduino-alvik-dessus-usb-c-tactile.webp"
+---
+
+import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
+import ProductBox from '../../components/ProductBox.astro';
+
+export const DIMS = {
+  "arduino-alvik-dessus-usb-c-tactile": [1200, 900],
+  "arduino-alvik-boite-ouverture": [1200, 900],
+  "arduino-alvik-calage-nano-esp32": [1200, 900],
+  "arduino-alvik-vue-ensemble": [900, 1200],
+  "arduino-alvik-connectique-arriere": [1200, 900],
+  "arduino-alvik-face-avant-capteur-tof": [1200, 900],
+  "arduino-alvik-dessous-batterie": [1200, 900],
+  "arduino-alvik-roue-fixations-lego-m3": [1200, 900],
+  "arduino-alvik-eclairage-capteur-sol": [900, 1200],
+};
+export const IMG = '/images/blog/arduino-alvik/';
+export const Grid = ({ children, min = '280px', single = false }) => (
+  <div style={{ display: 'grid', gridTemplateColumns: single ? 'minmax(0, 760px)' : `repeat(auto-fit, minmax(min(100%, ${min}), 1fr))`, justifyContent: 'center', gap: '1rem', margin: '1.5rem 0', alignItems: 'start', maxWidth: '100%', width: '100%' }}>{children}</div>
+);
+export const Fig = ({ n, alt, cap }) => (
+  <figure style={{ margin: 0 }}>
+    <img src={`${IMG}${n}.webp`} alt={alt} width={DIMS[n][0]} height={DIMS[n][1]} loading="lazy" decoding="async" style={{ width: '100%', height: 'auto', maxWidth: '100%', margin: 0 }} />
+    {cap ? <figcaption style={{ fontSize: '0.9rem', opacity: 0.85, textAlign: 'center', marginTop: '0.4rem' }}>{cap}</figcaption> : null}
+  </figure>
+);
+
+<AffiliateDisclosure variant="compact" locale="es" />
+
+*También disponible en [francés](/deballage-arduino-alvik-mise-en-route/), [inglés](/en/arduino-alvik-unboxing-setup/), [alemán](/de/arduino-alvik-auspacken-einrichtung/), [italiano](/it/unboxing-arduino-alvik-messa-in-servizio/) y [neerlandés](/nl/arduino-alvik-uitpakken-opstarten/).*
+
+> **Respuesta directa** — El **Arduino Alvik** (ref. **AKX00066**) es un robot educativo listo para moverse, basado en **Arduino Nano ESP32** (módulo **u-blox NORA-W106**). Nada más abrir la caja, el acabado es cuidado; lleva una **batería 18650 recargable** integrada; y los **botones táctiles capacitivos** de arriba permiten una primera prueba **sin pantalla** (pitidos, LEDs rojos y luego una secuencia de movimiento guardada). Este artículo es la **parte 1** (unboxing, recorrido del propietario, puesta en marcha). Un **segundo artículo** cubrirá MicroPython, el Arduino IDE, sensores avanzados e ideas de proyectos.
+
+El **Arduino Alvik** es el robot programable oficial de Arduino para la enseñanza (secundaria, fablab). La tarjeta naranja de bienvenida apunta a [arduino.cc/alvik](https://www.arduino.cc/alvik) para documentación y tutoriales — conviene guardar ese enlace.
+
+<ProductBox
+  lang="es"
+  name="Arduino Alvik"
+  asin="B0D3Q9HX48"
+  image="/images/blog/arduino-alvik/arduino-alvik-dessus-usb-c-tactile.webp"
+  ages="Secundaria y mayores"
+  languages={['MicroPython', 'Arduino C']}
+  priceRange="159 €"
+  officialUrl="https://store.arduino.cc/products/alvik"
+  description="Robot educativo con Nano ESP32, sensor de distancia ToF, seguimiento de línea, batería 18650 y compatibilidad LEGO Technic."
+  pros={[
+    'Listo para usar: sin montaje mecánico básico',
+    'Batería recargable integrada y panel táctil para empezar sin PC',
+    'Sensores variados y expansiones Qwiic, Grove, servos y LEGO Technic',
+  ]}
+/>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-respuesta-en-30-segundos">La respuesta en 30 segundos</h2>
+<p>Al abrir, el cartón transmite orden; la tarjeta naranja « START WITH THE LINK — arduino.cc/alvik » lleva directo a la documentación oficial. El calado interior destaca la Nano ESP32. La **18650** se alcanza por una **trapa atornillada** bajo el chasis (**lengüeta negra**): **cárguela primero** o permanezca en **USB-C** para las primeras pruebas. Arriba, el panel (cruz direccional, botón central, check y cruz) basta para grabar una secuencia: cada flecha emite un pitido y parpadea un LED rojo; el botón central ejecuta la rutina (adelante ×2, giro a la derecha, giro a la izquierda, marcha atrás).</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/arduino-alvik/arduino-alvik-dessus-usb-c-tactile.webp" alt="Arduino Alvik conectado por USB-C, LEDs de la Nano ESP32 y panel táctil capacitivo en la parte superior" width="1200" height="900" /></figure>
+</section>
+
+## Apertura de caja: calidad visual a la primera
+
+<Grid min="320px">
+<Fig n="arduino-alvik-boite-ouverture" alt="Caja Arduino Alvik abierta con tarjeta naranja START WITH THE LINK y la URL arduino.cc/alvik" cap="Tarjeta naranja y enlace arduino.cc/alvik." />
+<Fig n="arduino-alvik-calage-nano-esp32" alt="Calado interior del Arduino Alvik que muestra la placa Nano ESP32" cap="El calado deja ver bien la Nano ESP32." />
+</Grid>
+
+El embalaje es cuidado: sin aspecto de juguete barato. El calado mantiene el chasis y escenifica la **Nano ESP32** en el centro del nivel superior. Coherente con el enfoque educativo: se ve al instante que el cerebro es una placa Arduino moderna (Wi-Fi, Bluetooth LE, MicroPython).
+
+<Grid single>
+<Fig n="arduino-alvik-vue-ensemble" alt="Vista en tres cuartos del Arduino Alvik desembalado sobre superficie clara" cap="Vista general del robot desembalado." />
+</Grid>
+
+## Alimentación: batería 18650 y USB-C
+
+Bajo el chasis, una **trapa atornillada** con **lengüeta negra** da acceso al **18650** recargable incluido. Buen hábito en la primera sesión: **cargar la batería** o dejar el robot **conectado por USB-C** durante las pruebas, sobre todo si un LED rojo indica carga baja.
+
+<Grid min="320px">
+<Fig n="arduino-alvik-dessous-batterie" alt="Parte inferior del Arduino Alvik: trapa de batería atornillada, lengüeta negra y rueda loca metálica" cap="Trapa de batería y rueda loca metálica." />
+<Fig n="arduino-alvik-eclairage-capteur-sol" alt="Arduino Alvik encendido: iluminación LED blanco-azul del sensor de color y línea bajo el chasis" cap="Iluminación del sensor de suelo." />
+</Grid>
+
+En la parte trasera del chasis, un interruptor **OFF/ON** corta la alimentación para guardar o transportar.
+
+## Recorrido del propietario: placa, sensores y expansiones
+
+### Arriba: Nano ESP32 y panel táctil
+
+La **Arduino Nano ESP32** (módulo **u-blox NORA-W106**) está visible arriba, con **puerto USB-C** para alimentación y programación. El **panel capacitivo** agrupa:
+
+- una **cruz direccional** (arriba, abajo, izquierda, derecha);
+- un **botón central** circular;
+- un **check** y una **cruz** de cancelación.
+
+### Frente: sensor de distancia ToF
+
+<Grid single>
+<Fig n="arduino-alvik-face-avant-capteur-tof" alt="Parte frontal del Arduino Alvik y sensor de distancia Time-of-Flight" cap="Sensor Time-of-Flight delantero." />
+</Grid>
+
+El sensor **Time-of-Flight (ToF)** mide distancias para evitar obstáculos o acercamientos graduales — un sensor de robot móvil de verdad, no un simple parachoques.
+
+### Parte trasera: Qwiic, Grove, servos
+
+<Grid single>
+<Fig n="arduino-alvik-connectique-arriere" alt="Conectores traseros Arduino Alvik: dos puertos Qwiic, dos I2C Grove, salidas Servo A y B, interruptor OFF ON" cap="Dos Qwiic, dos Grove I2C, Servo A/B e interruptor." />
+</Grid>
+
+En la parte trasera hay **2 puertos Qwiic**, **2 puertos I2C Grove**, **2 salidas Servo Motor (A/B)** y el interruptor **OFF/ON**. Base sólida para añadir sensores, brazos o mecanismos sin soldadura complicada en la placa principal.
+
+### Lados y parte inferior: ruedas, LEGO Technic, RESET/BOOT
+
+<Grid min="320px">
+<Fig n="arduino-alvik-roue-fixations-lego-m3" alt="Lateral del Arduino Alvik: rueda dentada, insertos roscados de latón M3 y orificios compatibles LEGO Technic" cap="Rueda dentada, insertos M3 y orificios LEGO Technic." />
+</Grid>
+
+Las **ruedas dentadas** negras y la **rueda loca metálica** dan un comportamiento estable en interior. **Insertos de latón M3** y **orificios LEGO Technic** invitan a personalizar el chasis. Bajo el chasis, una ventana permite alcanzar **RESET** y **BOOT** de la Nano ESP32 al flashear.
+
+## Primeros pasos sin pantalla: prueba del panel
+
+Sin abrir el IDE, grabé una secuencia con las flechas y la ejecuté con el botón central. Comportamiento observado:
+
+1. **Cada pulsación de flecha**: un **pitido** y parpadeo del **LED rojo** asociado.
+2. **Secuencia introducida**: Arriba, Arriba, Derecha, Izquierda, Abajo.
+3. **Botón central**: el LED rojo de estado se apaga; el robot ejecuta con fluidez — **avanza dos veces**, **gira sobre sí hacia la derecha**, **gira sobre sí hacia la izquierda**, **marcha atrás** — luego se detiene y **vuelve a encender el LED rojo** para la siguiente grabación.
+
+Excelente demostración en taller o en familia de la **programación secuencial** antes de escribir código.
+
+## ¿Para quién es — y frente a un kit para montar?
+
+El Alvik va dirigido a **alumnos de secundaria y adultos principiantes** que quieren un robot **ya montado**, con sensores reales y el ecosistema **Arduino** (MicroPython, Arduino IDE). Para comparar robot llave en mano y kit de montaje, consulta nuestra guía [kit robot Arduino para niños](/es/kit-robot-arduino-para-ninos/) y la serie [OSOYOO Sport Car](/es/unboxing-osoyoo-sport-car-v1/).
+
+## Parte 2: la continuación en ROBOT éducatif
+
+En un **próximo artículo** profundizaremos **MicroPython**, el **Arduino IDE**, lectura de sensores (ToF, línea, color), primeros programas e ideas de proyecto (laberinto, evitación de obstáculos, IoT Wi-Fi). La parte 1 deja un robot **ya móvil y probado**; la parte 2 abordará **código y sensores avanzados**.
+
+## Para seguir leyendo
+
+- [Kit robot Arduino para niños](/es/kit-robot-arduino-para-ninos/) — comparativa y criterios de compra.
+- [Arduino C](/es/arduino-c/) — bases antes de conectar el Alvik al IDE.
+- [Unboxing OSOYOO Sport Car V1.0](/es/unboxing-osoyoo-sport-car-v1/) — otra entrada Arduino, orientada al montaje.
+- [Mejor robot programable para niños](/es/mejor-robot-programable-para-ninos/) — elegir según la edad.
+
+<p style={{ fontSize: "0.9rem", opacity: 0.85 }}>Prueba y fotos: 17 de diciembre de 2026. Documentación oficial: <a href="https://www.arduino.cc/alvik">arduino.cc/alvik</a> · Ficha de producto: <a href="https://store.arduino.cc/products/alvik">store.arduino.cc/products/alvik</a>.</p>
