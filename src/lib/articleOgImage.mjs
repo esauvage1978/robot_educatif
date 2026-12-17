@@ -86,6 +86,7 @@ function inferFromSlug(slug) {
 	}
 	if (s.includes('homey-pro-mini') || s.includes('homey-mini')) return accept(EXTRA_SLUG_IMAGES['homey-mini']);
 	if (s.includes('homey')) return accept(EXTRA_SLUG_IMAGES['homey-pro']);
+	if (s.includes('sajuworlds')) return accept('/images/blog/sajuworlds/sajuworlds-course-3d.webp');
 	if (s.includes('osoyoo')) {
 		const cand = accept('/images/blog/osoyoo-sport-car-v1-unboxing/boite-osoyoo-sport-car-v1.webp');
 		if (cand) return cand;

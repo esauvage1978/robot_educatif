@@ -21,6 +21,7 @@ import StructuredDataArticle from '../components/StructuredDataArticle.astro';
 import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
 import { guideArticleDates } from '../lib/guideArticleDates.mjs';
 import EditorialReadAlso from '../components/EditorialReadAlso.astro';
+import { isHubRelatedSidebarExcluded } from '../lib/maillageLocales.mjs';
 import ShareBarVisuel from '../components/ShareBarVisuel.astro';
 import GscIntentCta from '../components/GscIntentCta.astro';
 import { gscIntentForPath } from '../lib/gscIntentPages.mjs';
@@ -40,7 +41,9 @@ const realHero = typeof fm.heroImage === 'string' && fm.heroImage.trim() ? fm.he
 const ill = realHero ? { src: realHero, alt: title, real: true } : (frSlug ? getIllustration(frSlug) : null);
 const ogImage = resolveArticleOgImage({ heroImage: realHero, articleSlug, pathname: _n }) ?? undefined;
 const isSmart = _n.startsWith('/de/smart-home/');
-const others = DE_PAGES.filter((x) => x.href !== _n && x.href.startsWith('/de/smart-home/') === isSmart);
+const others = DE_PAGES.filter(
+	(x) => x.href !== _n && x.href.startsWith('/de/smart-home/') === isSmart && !isHubRelatedSidebarExcluded(x.href),
+);
 const hubRelated = others.slice(0, 5).map((o) => ({ title: o.title, href: o.href }));
 const reviewPage = reviewPageForPath(_n);
 const isReviewLayout = Boolean(reviewPage?.review);
