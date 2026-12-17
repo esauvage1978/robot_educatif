@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-08T09:42:17.658Z",
-  "pageCount": 1138,
+  "pageCount": 1144,
   "outbound": {
     "/about/": [
       {
@@ -850,12 +850,12 @@
         "title": "Unsere Markenseiten: Makeblock, Matatalab, ELEGOO, LEGO Education, Raspberry Pi, SONOFF"
       },
       {
-        "href": "/de/scratch-aktivitaet-quadrat/",
-        "title": "Quadrat in Scratch zeichnen (einfache Aktivität)"
+        "href": "/de/smart-home/erste-smart-home-geraete-kaufen/",
+        "title": "Erste Smart-Home-Geräte kaufen"
       },
       {
-        "href": "/de/smart-home/garagentor-smartphone-esp32-esphome/",
-        "title": "Garagentor per Smartphone: ESP32, ESPHome und Home Assistant"
+        "href": "/de/scratch-aktivitaet-quadrat/",
+        "title": "Quadrat in Scratch zeichnen (einfache Aktivität)"
       }
     ],
     "/de/lernroboter-7-jahre/": [
@@ -868,8 +868,8 @@
         "title": "Lernroboter Weihnachtsgeschenke 2026"
       },
       {
-        "href": "/de/smart-home/esp32-esphome-temperatursensor/",
-        "title": "ESP32-Temperatursensor mit ESPHome für Home Assistant"
+        "href": "/de/smart-home/erste-smart-home-geraete-kaufen/",
+        "title": "Erste Smart-Home-Geräte kaufen"
       }
     ],
     "/de/lernroboter-8-jahre/": [
@@ -1018,12 +1018,12 @@
         "title": "Saugroboter und Wischroboter unter 200 Euro mit LiDAR (2026)"
       },
       {
-        "href": "/de/smart-home/erste-smart-home-geraete-kaufen/",
-        "title": "Erste Smart-Home-Geräte kaufen"
-      },
-      {
         "href": "/de/python-packaging-pyproject/",
         "title": "pyproject.toml: modernes Python-Packaging (Leitfaden)"
+      },
+      {
+        "href": "/de/osoyoo-sport-car-v1-auspacken/",
+        "title": "OSOYOO Sport Car V1.0 ausgepackt: alles in der Box, Akku inklusive, 6 kostenlose Lektionen (WLAN, Hindernisse, Linienfolge)"
       }
     ],
     "/de/matatalab-tale-bot-lernroboter/": [
@@ -1148,8 +1148,8 @@
         "title": "Homey Pro mini: Auspacken und Einrichtung (Teil 1)"
       },
       {
-        "href": "/de/lernroboter-unter-100-euro/",
-        "title": "Lernroboter unter 100 €: beste Kits 2026"
+        "href": "/de/sajuworlds-test-ki-spielemacher-kinder/",
+        "title": "SajuWorlds Test (2026): KI-Spielemacher für Kinder im Praxistest"
       }
     ],
     "/de/mbot-aktivitaet-entfernung-messen/": [
@@ -1442,8 +1442,8 @@
         "title": "Garagentor Vernetzt"
       },
       {
-        "href": "/de/marke-raspberry-pi/",
-        "title": "Raspberry Pi: unsere Einschätzung der Marke (Pi 3, 4, 5)"
+        "href": "/de/sajuworlds-test-ki-spielemacher-kinder/",
+        "title": "SajuWorlds Test (2026): KI-Spielemacher für Kinder im Praxistest"
       }
     ],
     "/de/preissenkungen/": [
@@ -1568,8 +1568,8 @@
         "title": "Homey Pro mini: Auspacken und Einrichtung (Teil 1)"
       },
       {
-        "href": "/de/smart-home/garagentor-vernetzt/",
-        "title": "Garagentor Vernetzt"
+        "href": "/de/sajuworlds-test-ki-spielemacher-kinder/",
+        "title": "SajuWorlds Test (2026): KI-Spielemacher für Kinder im Praxistest"
       }
     ],
     "/de/raspberry-pi-3-erste-schritte/": [
@@ -1656,6 +1656,20 @@
         "title": "mBlock online (ide.mblock.cc): programmieren ohne Installation"
       }
     ],
+    "/de/sajuworlds-test-ki-spielemacher-kinder/": [
+      {
+        "href": "/de/erste-schritte-mblock-5/",
+        "title": "Erste Schritte mit mBlock 5: die Umgebung verstehen"
+      },
+      {
+        "href": "/de/vier-gewinnt-python-4-vier-in-einer-reihe/",
+        "title": "Vier gewinnt in Python, Kapitel 4: vier in einer Reihe"
+      },
+      {
+        "href": "/de/smart-home/heatzy-pilote-pro-test-steuerdraht-homey/",
+        "title": "Heatzy Pilote Pro im Test: Montage am Steuerdraht und Steuerung mit Homey Pro"
+      }
+    ],
     "/de/scratch-aktivitaet-quadrat/": [
       {
         "href": "/de/partner/aosu-da/",
@@ -1694,8 +1708,8 @@
         "title": "Matter 1.6 (17. Juni 2026): NFC, Multi-Admin und Auswirkungen auf Smart Home"
       },
       {
-        "href": "/de/mblock-konto-erstellen/",
-        "title": "Ein mBlock-5-Konto anlegen"
+        "href": "/de/smart-home/erste-smart-home-geraete-kaufen/",
+        "title": "Erste Smart-Home-Geräte kaufen"
       }
     ],
     "/de/smart-home/bester-zigbee-stick-home-assistant/": [
@@ -3222,16 +3236,16 @@
     ],
     "/en/class-robot-budget-calculator/": [
       {
+        "href": "/en/sajuworlds-review-ai-game-maker-kids/",
+        "title": "SajuWorlds review (2026): hands-on test of the AI 3D game maker for kids"
+      },
+      {
         "href": "/en/smart-home/error/hue-bridge-rules-full/",
         "title": "Hue Bridge — mémoire saturée (RulesFull / 50 lampes)"
       },
       {
         "href": "/en/smart-home/error/hue-motion-red-led-zigbee/",
         "title": "Hue Motion — LED rouge au passage (Zigbee / pile)"
-      },
-      {
-        "href": "/en/python-journal-cli-2-generators/",
-        "title": "CLI journal project (2/6): parsing with generators"
       }
     ],
     "/en/codey-rocky-makeblock/": [
@@ -3614,16 +3628,16 @@
     ],
     "/en/": [
       {
+        "href": "/en/sajuworlds-review-ai-game-maker-kids/",
+        "title": "SajuWorlds review (2026): hands-on test of the AI 3D game maker for kids"
+      },
+      {
         "href": "/en/mbot-activity-blink-leds/",
         "title": "mBot program: blink the RGB LEDs (mBlock)"
       },
       {
         "href": "/en/tutorials/",
         "title": "Tutorials: mBlock, mBot and smart home step by step"
-      },
-      {
-        "href": "/en/python-intermediate-classes/",
-        "title": "Intermediate Python: classes and OOP"
       }
     ],
     "/en/install-mblock-5-windows/": [
@@ -5126,16 +5140,16 @@
     ],
     "/en/python-todo-notebook-6-complete/": [
       {
+        "href": "/en/sajuworlds-review-ai-game-maker-kids/",
+        "title": "SajuWorlds review (2026): hands-on test of the AI 3D game maker for kids"
+      },
+      {
         "href": "/en/smart-home/error/z2m-205/",
         "title": "Zigbee2MQTT — Error 205 (AREQ / ZDO response after 10000ms)"
       },
       {
         "href": "/en/python-intermediate-tests/",
         "title": "Python intermediate: automated tests and code quality"
-      },
-      {
-        "href": "/en/smart-home/error/tapo-p110-offline/",
-        "title": "Tapo P110 — prise injoignable dans Home Assistant"
       }
     ],
     "/en/python-types-and-input/": [
@@ -5360,6 +5374,20 @@
       {
         "href": "/en/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/",
         "title": "Home Assistant 2026.10 (7 Oct 2026): Matter, Reolink, Tuya local and batteries"
+      }
+    ],
+    "/en/sajuworlds-review-ai-game-maker-kids/": [
+      {
+        "href": "/en/smart-home/error/shelly-dimmer-calibration-failed/",
+        "title": "Shelly Dimmer 2 — calibration failed (flicker / charge < 10 W)"
+      },
+      {
+        "href": "/en/smart-home/error/zha-probe-failed/",
+        "title": "ZHA — « Failed to probe » / appairage impossible"
+      },
+      {
+        "href": "/en/lego-education-brand/",
+        "title": "LEGO Education brand guide: SPIKE, WeDo and BricQ"
       }
     ],
     "/en/scratch-activity-square/": [
@@ -7956,16 +7984,16 @@
     ],
     "/es/primeros-pasos-esp32-esphome-homey-pro/": [
       {
+        "href": "/es/sajuworlds-prueba-creador-juegos-ia-ninos/",
+        "title": "Prueba y opinión SajuWorlds (2026): creador de juegos 3D con IA para niños"
+      },
+      {
         "href": "/es/regalo-navidad-robot-educativo-2026/",
         "title": "Regalo Navidad Robot Educativo 2026"
       },
       {
         "href": "/es/robot-educativo-200-500-euros/",
         "title": "Robots educativos 200–500 €: ¿cuáles merecen la pena?"
-      },
-      {
-        "href": "/es/domotica/camara-vigilancia-exterior-solar-iegeek/",
-        "title": "Cámara de vigilancia exterior solar: cómo elegir (ieGeek S7, ZY-C2, ZS-GX4S, ZY-G4)"
       }
     ],
     "/es/primeros-pasos-mblock-5/": [
@@ -8316,6 +8344,20 @@
       {
         "href": "/es/descargar-mblock-5-gratis/",
         "title": "Descargar mBlock 5 gratis: enlace oficial e IDE en línea"
+      }
+    ],
+    "/es/sajuworlds-prueba-creador-juegos-ia-ninos/": [
+      {
+        "href": "/es/robot-programable-7-anos/",
+        "title": "Robot programable para 7 años: flechas o bloques"
+      },
+      {
+        "href": "/es/conecta-4-python-2-gravedad/",
+        "title": "Conecta 4 en Python, capítulo 2: pantalla y gravedad"
+      },
+      {
+        "href": "/es/mblock-online-sin-instalar/",
+        "title": "mBlock online (ide.mblock.cc): programar sin instalar"
       }
     ],
     "/es/scratch-escuela-casa-empezar/": [
@@ -8706,16 +8748,16 @@
     ],
     "/it/attrezzatura-robotica-per-inquilini/": [
       {
-        "href": "/it/mbot3-data-uscita-voci-mbot2-rover-alternative/",
-        "title": "mBot3: data di uscita, voci e alternative (mBot2 Rover, 2026)"
-      },
-      {
         "href": "/it/domotica/porta-garage-connessa/",
         "title": "Porta Garage Connessa"
       },
       {
         "href": "/it/installare-blocchi-mbot/",
         "title": "Installare i blocchi mBot in mBlock 5 (screenshot reali)"
+      },
+      {
+        "href": "/it/domotica/ricambi-sensori-compatibili-economici/",
+        "title": "Ricambi Sensori Compatibili Economici"
       }
     ],
     "/it/black-friday/": [
@@ -9378,16 +9420,16 @@
     ],
     "/it/domotica/telecamera-esterna-solare-iegeek/": [
       {
+        "href": "/it/domotica/porta-garage-connessa/",
+        "title": "Porta Garage Connessa"
+      },
+      {
         "href": "/it/domotica/esp32-esphome-sensore-temperatura/",
         "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant"
       },
       {
         "href": "/it/domotica/installare-esphome-home-assistant/",
         "title": "Installare ESPHome in Home Assistant"
-      },
-      {
-        "href": "/it/domotica/quale-scheda-esp32-domotica/",
-        "title": "Quale scheda ESP32 per la domotica? Confronto chip 2026"
       }
     ],
     "/it/domotica/temi/": [
@@ -9924,16 +9966,16 @@
     ],
     "/it/mbot3-data-uscita-voci-mbot2-rover-alternative/": [
       {
+        "href": "/it/sajuworlds-recensione-creatore-giochi-ia-bambini/",
+        "title": "Recensione SajuWorlds (2026): test del creatore di giochi 3D con IA per bambini"
+      },
+      {
         "href": "/it/scaricare-mblock-5-gratis/",
         "title": "Scaricare mBlock 5 gratis: link ufficiale e IDE online"
       },
       {
         "href": "/it/marchio-matatalab/",
         "title": "Matatalab: il nostro parere sul marchio (Tale-Bot Pro testato)"
-      },
-      {
-        "href": "/it/attrezzatura-robotica-per-inquilini/",
-        "title": "Attrezzatura robotica per inquilini, senza laboratorio"
       }
     ],
     "/it/miglior-robot-educativo-2026/": [
@@ -10316,16 +10358,16 @@
     ],
     "/it/robot-educativi-2026-2027-calendario-guida-acquisto/": [
       {
+        "href": "/it/sajuworlds-recensione-creatore-giochi-ia-bambini/",
+        "title": "Recensione SajuWorlds (2026): test del creatore di giochi 3D con IA per bambini"
+      },
+      {
         "href": "/it/scratch-scuola-casa-inizio/",
         "title": "Scratch a scuola o a casa: da dove iniziare (2026)"
       },
       {
         "href": "/it/robot-programmabile-6-anni/",
         "title": "Robot programmabile a 6 anni, in prima elementare"
-      },
-      {
-        "href": "/it/domotica/raspberry-pi-sensore-movimento-luci/",
-        "title": "Sensore PIR su Raspberry Pi per accendere le luci con Home Assistant"
       }
     ],
     "/it/robot-educativo-200-500-euro/": [
@@ -10366,8 +10408,8 @@
         "title": "Quale robot educativo scegliere nel 2026?"
       },
       {
-        "href": "/it/progetti-mbot-un-ora/",
-        "title": "Programmare mBot in 1 ora: idee di sfide e metodo"
+        "href": "/it/sajuworlds-recensione-creatore-giochi-ia-bambini/",
+        "title": "Recensione SajuWorlds (2026): test del creatore di giochi 3D con IA per bambini"
       }
     ],
     "/it/robot-programmabile-12-anni/": [
@@ -10466,6 +10508,20 @@
       {
         "href": "/it/domotica/basi-cablaggio-esp32-gpio/",
         "title": "Cablaggio ESP32: GPIO, 3,3 V, pull-up"
+      }
+    ],
+    "/it/sajuworlds-recensione-creatore-giochi-ia-bambini/": [
+      {
+        "href": "/it/mbot3-data-uscita-voci-mbot2-rover-alternative/",
+        "title": "mBot3: data di uscita, voci e alternative (mBot2 Rover, 2026)"
+      },
+      {
+        "href": "/it/python-condizioni-if-else/",
+        "title": "Condizioni Python: if, elif, else — lezione 4 (20 esercizi)"
+      },
+      {
+        "href": "/it/robot-programmabile-4-anni/",
+        "title": "Robot per bambini di 4 anni: quale scegliere (senza schermo)"
       }
     ],
     "/it/scaricare-mblock-5-gratis/": [
@@ -10674,8 +10730,8 @@
         "title": "Educatieve robots — gidsen, robots en programmeren"
       },
       {
-        "href": "/nl/kerstcadeau-leerrobot-2026/",
-        "title": "Kerstcadeau Leerrobot 2026"
+        "href": "/nl/sajuworlds-test-ai-spelmaker-kinderen/",
+        "title": "SajuWorlds test (2026): AI-spelmaker voor kinderen uitgeprobeerd"
       },
       {
         "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
@@ -10732,16 +10788,16 @@
     ],
     "/nl/ai-agent-homey-api-sleutel-advanced-flow/": [
       {
+        "href": "/nl/sajuworlds-test-ai-spelmaker-kinderen/",
+        "title": "SajuWorlds test (2026): AI-spelmaker voor kinderen uitgeprobeerd"
+      },
+      {
         "href": "/nl/partners/",
         "title": "Partners — samenwerkingen per markt"
       },
       {
         "href": "/nl/kerstcadeau-leerrobot-2026/",
         "title": "Kerstcadeau Leerrobot 2026"
-      },
-      {
-        "href": "/nl/",
-        "title": "Educatieve robots — gidsen, robots en programmeren"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -10798,16 +10854,16 @@
     ],
     "/nl/garage-deur-nodon-homey/": [
       {
+        "href": "/nl/sajuworlds-test-ai-spelmaker-kinderen/",
+        "title": "SajuWorlds test (2026): AI-spelmaker voor kinderen uitgeprobeerd"
+      },
+      {
         "href": "/nl/mbot-vs-lego-robot/",
         "title": "mBot vs LEGO-robot: welke is beter?"
       },
       {
         "href": "/nl/mblock-software-welke-kiezen/",
         "title": "mBlock 5, app of Python: welke software voor de mBot?"
-      },
-      {
-        "href": "/nl/unboxing-monkmakes-plant-monitor/",
-        "title": "Unboxing MonkMakes Plant Monitor: de plantsensor en twee MonkMakes-luidsprekers in foto's"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -10846,12 +10902,12 @@
         "title": "Slimme garagedeur: NodOn-relais en Homey Pro"
       },
       {
-        "href": "/nl/adverteren/",
-        "title": "Adverteren"
+        "href": "/nl/sajuworlds-test-ai-spelmaker-kinderen/",
+        "title": "SajuWorlds test (2026): AI-spelmaker voor kinderen uitgeprobeerd"
       },
       {
-        "href": "/nl/prijsdalingen/",
-        "title": "Prijsdalingen bij partners"
+        "href": "/nl/adverteren/",
+        "title": "Adverteren"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -11094,6 +11150,28 @@
       {
         "href": "/nl/smart-home/error/",
         "title": "Error"
+      },
+      {
+        "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
+        "title": "Ecovacs Kerstactie 2026"
+      },
+      {
+        "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
+        "title": "Elegoo Kerst Sale 2026"
+      }
+    ],
+    "/nl/sajuworlds-test-ai-spelmaker-kinderen/": [
+      {
+        "href": "/nl/mblock-software-welke-kiezen/",
+        "title": "mBlock 5, app of Python: welke software voor de mBot?"
+      },
+      {
+        "href": "/nl/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra als domoticaserver: Home Assistant, Homey en lokale spraakassistent"
+      },
+      {
+        "href": "/nl/eerste-stappen-esp32-esphome-homey-pro/",
+        "title": "Eerste stappen met een ESP32 op ESPHome: de Plant Monitor aansluiten en toevoegen aan de Homey Pro"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -13180,8 +13258,8 @@
         "title": "Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)"
       },
       {
-        "href": "/thymio-3-nouveautes-prix-avis-comparatif-mbot2/",
-        "title": "Thymio 3 : nouveautés, prix, avis et comparaison avec mBot2 (2026)"
+        "href": "/test-avis-sajuworlds-createur-jeux-ia-enfants/",
+        "title": "Test et avis SajuWorlds (2026) : créateur de jeux 3D par IA pour enfants"
       }
     ],
     "/python-mini-jeu-terminal/": [
@@ -13924,6 +14002,20 @@
       {
         "href": "/domotique/code-erreur/homey-matter-mdns-ipv6/",
         "title": "Homey — Matter pairing failed (0x000005 / mDNS IPv6)"
+      }
+    ],
+    "/test-avis-sajuworlds-createur-jeux-ia-enfants/": [
+      {
+        "href": "/python-puissance-4-6-jeu-complet/",
+        "title": "Puissance 4 en Python (6/6) — jeu complet et IA aléatoire"
+      },
+      {
+        "href": "/python-inter-venv-pip/",
+        "title": "Python intermédiaire — environnements virtuels et pip"
+      },
+      {
+        "href": "/mbot-vs-codey-rocky-comparatif/",
+        "title": "mBot vs Codey Rocky : quel robot Makeblock choisir ?"
       }
     ],
     "/thymio-3-nouveautes-prix-avis-comparatif-mbot2/": [
@@ -17528,19 +17620,23 @@
     ],
     "/uk/class-robot-budget-calculator/": [
       {
+        "href": "/uk/sajuworlds-review-ai-game-maker-kids/",
+        "title": "Sajuworlds Review AI Game Maker Kids"
+      },
+      {
         "href": "/uk/smart-home/error/hue-bridge-rules-full/",
         "title": "HUE Bridge Rules Full"
       },
       {
         "href": "/uk/smart-home/error/hue-motion-red-led-zigbee/",
         "title": "HUE Motion RED LED Zigbee"
-      },
-      {
-        "href": "/uk/python-journal-cli-2-generators/",
-        "title": "Python Journal CLI 2 Generators"
       }
     ],
     "/ca/class-robot-budget-calculator/": [
+      {
+        "href": "/ca/sajuworlds-review-ai-game-maker-kids/",
+        "title": "Sajuworlds Review AI Game Maker Kids"
+      },
       {
         "href": "/ca/smart-home/error/hue-bridge-rules-full/",
         "title": "HUE Bridge Rules Full"
@@ -17548,10 +17644,6 @@
       {
         "href": "/ca/smart-home/error/hue-motion-red-led-zigbee/",
         "title": "HUE Motion RED LED Zigbee"
-      },
-      {
-        "href": "/ca/python-journal-cli-2-generators/",
-        "title": "Python Journal CLI 2 Generators"
       }
     ],
     "/uk/codey-rocky-makeblock/": [
@@ -21088,19 +21180,23 @@
     ],
     "/uk/python-todo-notebook-6-complete/": [
       {
+        "href": "/uk/sajuworlds-review-ai-game-maker-kids/",
+        "title": "Sajuworlds Review AI Game Maker Kids"
+      },
+      {
         "href": "/uk/smart-home/error/z2m-205/",
         "title": "Z2M 205"
       },
       {
         "href": "/uk/python-intermediate-tests/",
         "title": "Python Intermediate Tests"
-      },
-      {
-        "href": "/uk/smart-home/error/tapo-p110-offline/",
-        "title": "Tapo P110 Offline"
       }
     ],
     "/ca/python-todo-notebook-6-complete/": [
+      {
+        "href": "/ca/sajuworlds-review-ai-game-maker-kids/",
+        "title": "Sajuworlds Review AI Game Maker Kids"
+      },
       {
         "href": "/ca/smart-home/error/z2m-205/",
         "title": "Z2M 205"
@@ -21108,10 +21204,6 @@
       {
         "href": "/ca/python-intermediate-tests/",
         "title": "Python Intermediate Tests"
-      },
-      {
-        "href": "/ca/smart-home/error/tapo-p110-offline/",
-        "title": "Tapo P110 Offline"
       }
     ],
     "/uk/python-types-and-input/": [
@@ -21560,6 +21652,34 @@
       {
         "href": "/ca/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/",
         "title": "Home Assistant 2026 10 Matter Reolink Tuya Batteries"
+      }
+    ],
+    "/uk/sajuworlds-review-ai-game-maker-kids/": [
+      {
+        "href": "/uk/smart-home/error/shelly-dimmer-calibration-failed/",
+        "title": "Shelly Dimmer Calibration Failed"
+      },
+      {
+        "href": "/uk/smart-home/error/zha-probe-failed/",
+        "title": "ZHA Probe Failed"
+      },
+      {
+        "href": "/uk/lego-education-brand/",
+        "title": "Lego Education Brand"
+      }
+    ],
+    "/ca/sajuworlds-review-ai-game-maker-kids/": [
+      {
+        "href": "/ca/smart-home/error/shelly-dimmer-calibration-failed/",
+        "title": "Shelly Dimmer Calibration Failed"
+      },
+      {
+        "href": "/ca/smart-home/error/zha-probe-failed/",
+        "title": "ZHA Probe Failed"
+      },
+      {
+        "href": "/ca/lego-education-brand/",
+        "title": "Lego Education Brand"
       }
     ],
     "/uk/scratch-activity-square/": [
@@ -25688,7 +25808,7 @@
     ]
   },
   "stats": {
-    "pagesWithSupplement": 1702,
+    "pagesWithSupplement": 1710,
     "b09InKnown": 61
   }
 }
