@@ -43,6 +43,20 @@ export const GSC_INTENT_KEYS = {
 		],
 		conclusion: { id: 'botley-2', badge: 'Cadeau 5 ans' },
 	},
+	'guide-11': {
+		locale: 'fr',
+		market: 'fr',
+		pick: [
+			{ id: 'mbot2', badge: 'CM2 → 6e' },
+			{ id: 'elegoo-robot-car', badge: 'Montage Arduino' },
+		],
+		table: [
+			{ id: 'mbot2', badge: '10–14 ans' },
+			{ id: 'elegoo-robot-car', badge: '13+ avec adulte' },
+			{ id: 'codey-rocky', badge: 'Blocs ludiques' },
+		],
+		conclusion: { id: 'mbot2', badge: 'Passerelle collège' },
+	},
 	'guide-12': {
 		locale: 'fr',
 		market: 'fr',
@@ -183,10 +197,16 @@ export const GSC_INTENT_KEYS = {
 /** Chemins (slash final) → clé logique. */
 export const GSC_INTENT_PATHS = {
 	'/quel-robot-acheter-enfant-10-ans-guide-achat/': 'guide-10',
+	'/quel-robot-acheter-enfant-11-ans-guide-achat/': 'guide-11',
 	'/de/lernroboter-10-jahre/': 'guide-10',
 	'/it/robot-programmabile-10-anni/': 'guide-10',
 	'/es/robot-programable-10-anos/': 'guide-10',
 	'/en/best-robot-for-a-10-year-old/': 'guide-10',
+	'/de/lernroboter-11-jahre/': 'guide-11',
+	'/it/robot-programmabile-11-anni/': 'guide-11',
+	'/es/robot-programable-11-anos/': 'guide-11',
+	'/en/best-robot-for-an-11-year-old/': 'guide-11',
+	'/nl/leerrobot-11-jaar/': 'guide-11',
 	'/quel-robot-acheter-enfant-5-ans-guide-achat/': 'guide-5',
 	'/de/lernroboter-5-jahre/': 'guide-5',
 	'/it/robot-programmabile-5-anni/': 'guide-5',

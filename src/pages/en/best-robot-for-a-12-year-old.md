@@ -7,7 +7,7 @@ updated: "9 November 2026"
 
 Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. No price is shown: offers change, and a figure copied from a French shop would not be a checked price in the UK, the US or Canada. Open the link for your shop, then confirm today's price, the exact kit name and delivery.
 
-**At 12, choose the kind of project, then the kit.** In England this is often Year 7, the start of secondary school; in the US, 7th grade. Three honest paths:
+**At 12, choose the kind of project, then the kit.** In England this is often Year 7, the start of secondary school; in the US, 7th grade. Still **11** or fresh from primary? Read the [11-year guide](/en/best-robot-for-an-11-year-old/) first. Three honest paths:
 
 - They want a robot that moves, in blocks now and Python next: **mBot2**.
 - They want to wire a board and write Arduino C: **ELEGOO Smart Robot Car V4.0**, with you for the fiddly steps. The maker rates it 13+.

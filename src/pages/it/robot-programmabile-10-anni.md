@@ -40,7 +40,7 @@ Budget ampio e il robot deve durare anni: mBot2. Restate sui blocchi: mBot. Cont
 
 ## Dopo
 
-A [12 anni](/it/robot-programmabile-12-anni/) Raspberry Pi e un montaggio Arduino più lungo diventano il tema.
+A [11 anni](/it/robot-programmabile-11-anni/) si inquadra il passaggio alla scuola media. A [12 anni](/it/robot-programmabile-12-anni/) Raspberry Pi e un montaggio Arduino più lungo diventano il tema.
 
 ## Domande
 

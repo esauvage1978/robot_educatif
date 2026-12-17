@@ -7,7 +7,7 @@ updated: "9. November 2026"
 
 Einige Links sind Partnerlinks. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision, ohne Mehrkosten für Sie. Ein Preis steht hier bewusst nicht. Prüfen Sie den Tagespreis bei Amazon.de.
 
-**Mit 12 Jahren wählen Sie zuerst die Art des Projekts, dann den Bausatz.** Oft ist das die 6. Klasse. Drei ehrliche Wege:
+**Mit 12 Jahren wählen Sie zuerst die Art des Projekts, dann den Bausatz.** Oft ist das die 6. Klasse. Noch **11** oder frisch aus der Grundschule? Zuerst der [Ratgeber für 11 Jahre](/de/lernroboter-11-jahre/). Drei ehrliche Wege:
 
 - Ein Roboter, der fährt, jetzt in Blöcken und als Nächstes in Python: **mBot2**.
 - Eine Platine verdrahten und Arduino-C schreiben: **ELEGOO Smart Robot Car V4.0**, die fummeligen Schritte mit Ihnen. Der Hersteller nennt 13+.
