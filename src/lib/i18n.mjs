@@ -283,6 +283,16 @@ const STATIC_LANG_PAIRS = [
 		es: '/es/primeros-pasos-esp32-esphome-homey-pro/',
 		nl: '/nl/eerste-stappen-esp32-esphome-homey-pro/',
 	},
+	{
+		fr: '/test-avis-sajuworlds-createur-jeux-ia-enfants/',
+		en: '/en/sajuworlds-review-ai-game-maker-kids/',
+		uk: '/uk/sajuworlds-review-ai-game-maker-kids/',
+		ca: '/ca/sajuworlds-review-ai-game-maker-kids/',
+		de: '/de/sajuworlds-test-ki-spielemacher-kinder/',
+		it: '/it/sajuworlds-recensione-creatore-giochi-ia-bambini/',
+		es: '/es/sajuworlds-prueba-creador-juegos-ia-ninos/',
+		nl: '/nl/sajuworlds-test-ai-spelmaker-kinderen/',
+	},
 	{ fr: '/equipement-robotique-locataire/', en: '/en/robotics-equipment-for-renters/', de: '/de/robotik-ausruestung-fuer-mieter/', it: '/it/attrezzatura-robotica-per-inquilini/', es: '/es/equipo-robotica-para-inquilinos/' },
 	{ fr: '/domotique/', en: '/en/smart-home/', de: '/de/smart-home/', it: '/it/domotica/', es: '/es/domotica/' },
 	{ fr: '/marque-makeblock/', en: '/en/makeblock-brand/', de: '/de/marke-makeblock/', it: '/it/marchio-makeblock/', es: '/es/marca-makeblock/' },
@@ -693,6 +703,7 @@ export const EN_PAGES = [
 
 	{ href: '/en/smart-home/gmktec-m6-ultra-home-assistant-server/', fr: '/domotique/test-gmktec-m6-ultra-serveur-domotique-home-assistant/', title: 'GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant' },
 	{ href: '/en/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/', fr: '/domotique/test-heatzy-pilote-pro-fil-pilote-homey/', title: 'Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro' },
+	{ href: '/en/sajuworlds-review-ai-game-maker-kids/', fr: '/test-avis-sajuworlds-createur-jeux-ia-enfants/', title: 'SajuWorlds review: AI game maker for kids (hands-on test)' },
 
 ];
 // Pages /de/ publiées (cartes accueil, menu latéral).
@@ -744,6 +755,7 @@ export const DE_PAGES = [
 	{ href: '/de/bildungsroboter-2026-2027-kalender-kaufberater/', fr: '/robots-educatifs-2026-2027-nouveautes-calendrier-comparatif/', title: 'Bildungsroboter 2026–2027' },
 	{ href: '/de/lego-education-computer-science-ai-2026-spike-prime-alternativen/', fr: '/lego-education-computer-science-ai-2026-alternatives-spike-prime/', title: 'LEGO SPIKE Alternativen' },
 	{ href: '/de/sphero-blueprint-robotics-test-modularer-roboter/', fr: '/sphero-blueprint-robotics-presentation-avis-robot-modulaire/', title: 'Sphero Blueprint Test' },
+	{ href: '/de/sajuworlds-test-ki-spielemacher-kinder/', fr: '/test-avis-sajuworlds-createur-jeux-ia-enfants/', title: 'SajuWorlds Test: KI-Spielemacher für Kinder' },
 	{ href: '/de/thymio-3-test-preis-vs-mbot2/', fr: '/thymio-3-avis-prix-vs-mbot2/', title: 'Thymio 3 vs mBot2' },
 	{ href: '/de/mbot3-erscheinungstermin-geruechte-mbot2-rover-alternativen/', fr: '/mbot3-date-sortie-rumeurs-mbot2-rover-alternatives/', title: 'mBot3 Gerüchte' },
 
@@ -828,6 +840,7 @@ export const IT_PAGES = [
 	{ href: '/it/robot-programmabile-14-anni/', fr: '/robot-programmable-14-ans-ado/', title: 'Robot programmabile 14 anni' },
 	{ href: '/it/lego-education-computer-science-ai-2026-alternative-spike-prime/', fr: '/lego-education-computer-science-ai-2026-alternatives-spike-prime/', title: 'LEGO SPIKE alternative' },
 	{ href: '/it/sphero-blueprint-robotics-recensione-robot-modulare/', fr: '/sphero-blueprint-robotics-presentation-avis-robot-modulaire/', title: 'Sphero Blueprint recensione' },
+	{ href: '/it/sajuworlds-recensione-creatore-giochi-ia-bambini/', fr: '/test-avis-sajuworlds-createur-jeux-ia-enfants/', title: 'Recensione SajuWorlds: creatore di giochi IA' },
 	{ href: '/it/thymio-3-recensione-prezzo-vs-mbot2/', fr: '/thymio-3-avis-prix-vs-mbot2/', title: 'Thymio 3 vs mBot2' },
 	{ href: '/it/mbot3-data-uscita-voci-mbot2-rover-alternative/', fr: '/mbot3-date-sortie-rumeurs-mbot2-rover-alternatives/', title: 'mBot3: voci e alternative' },
 	{ href: '/it/robot-educativi-2026-2027-calendario-guida-acquisto/', fr: '/robots-educatifs-2026-2027-nouveautes-calendrier-comparatif/', title: 'Robot educativi 2026–2027' },
@@ -906,6 +919,7 @@ export const ES_PAGES = [
 	{ href: '/es/lego-education-computer-science-ai-2026-alternativas-spike-prime/', fr: '/lego-education-computer-science-ai-2026-alternatives-spike-prime/', title: 'LEGO Education CS & AI 2026: alternativas a SPIKE Prime' },
 	{ href: '/es/robots-educativos-2026-2027-calendario-guia-compra/', fr: '/robots-educatifs-2026-2027-nouveautes-calendrier-comparatif/', title: 'Robots educativos 2026–2027: calendario y guía de compra' },
 	{ href: '/es/sphero-blueprint-robotics-opinion-robot-modular/', fr: '/sphero-blueprint-robotics-presentation-avis-robot-modulaire/', title: 'Sphero Blueprint Robotics: opinión' },
+	{ href: '/es/sajuworlds-prueba-creador-juegos-ia-ninos/', fr: '/test-avis-sajuworlds-createur-jeux-ia-enfants/', title: 'SajuWorlds: prueba del creador de juegos con IA' },
 	{ href: '/es/thymio-3-opinion-precio-vs-mbot2/', fr: '/thymio-3-avis-prix-vs-mbot2/', title: 'Thymio 3: opinión y precio vs mBot2' },
 	{ href: '/es/mbot3-fecha-lanzamiento-rumores-mbot2-rover-alternativas/', fr: '/mbot3-date-sortie-rumeurs-mbot2-rover-alternatives/', title: 'mBot3: rumores de lanzamiento y alternativas' },
 	{ href: '/es/domotica/empezar-domotica-guia-completa/', fr: '/domotique/debuter-en-domotique-guide-complet/', title: 'Empezar en domótica: guía completa' },
