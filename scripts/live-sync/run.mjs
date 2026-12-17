@@ -84,7 +84,7 @@ console.log("live-sync: prune category hubs 404 on live…");
 {
 	const dest = path.join(dist, "go-table.php");
 	const src = path.join(ref, "go-table.php.live");
-	const expected = "2d2e614db295b411cf51f50b0453f61552a8128b5dc534f3be6d95246251efb7";
+	const expected = "797a0902ebf447fadbfdaab3e3533472893f7211ce05a4d08db497de5deb52e2";
 	if (fs.existsSync(dest) && fs.existsSync(src)) {
 		const got = sha256File(dest);
 		if (got !== expected) {

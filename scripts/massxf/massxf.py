@@ -331,7 +331,7 @@ def product_card(pb, k, L):
         else:
             foot += f'<span class="when rxm-noprice">{inner(pr)}</span>'
     ctas = ''
-    for a in pb.select('.product-foot a, .product-cta-group a'):
+    for a in pb.select('.product-cta-group a'):
         cl = ' '.join(a.get('class', []))
         lab = WS.sub(' ', a.get_text()).strip()
         ctas += f'<a class="cta {"v" if "amazon" in cl or "amazon" in a.get("data-go", "") else "y"} sm" href="{A(a["href"])}" target="_blank" rel="{A(" ".join(a.get("rel", [])) or "nofollow sponsored noopener")}"{(" data-go=%s" % A(a["data-go"])) if a.get("data-go") else ""}>{E(lab)}</a>'
