@@ -6,7 +6,7 @@ Deterministic patches so `npm run build` matches production HTML using **committ
 
 1. `npm run build:site` — Astro + hreflang sitemap + `/go/` table generation
 2. `scripts/massxf/postbuild.mjs` — catalogue / RXM transforms (`rxm/*.css` copied from pinned live assets)
-3. `scripts/live-sync/run.mjs` — schema-maillage, SEO fusion relink, seo-groupe (meta/vitesse/hreflang), `apply_imported_html_parity.py`, category prune
+3. `scripts/live-sync/run.mjs` — SEO fusion relink, seo-groupe (meta/vitesse/hreflang), `apply_imported_html_parity.py`, US price inject, prune, puis **schema-maillage** (JSON-LD + liens) avant `check-product-jsonld.mjs`
 
 ## Refresh snapshots (manual, network)
 
