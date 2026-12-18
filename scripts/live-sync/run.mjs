@@ -55,9 +55,6 @@ if (!fs.existsSync(dist)) {
 	process.exit(1);
 }
 
-console.log("live-sync: schema-maillage…");
-py("schema_on_dist.py", [dist]);
-
 console.log("live-sync: seo fusion relink…");
 py("seo-relink-domotique.py", [dist]);
 
@@ -120,6 +117,9 @@ console.log("live-sync: committed sitemap + robots (live parity, minus PDF 404s)
 	});
 	if (r.status !== 0) process.exit(r.status ?? 1);
 }
+
+console.log("live-sync: schema-maillage…");
+py("schema_on_dist.py", [dist]);
 
 console.log("live-sync: check Product JSON-LD…");
 {
