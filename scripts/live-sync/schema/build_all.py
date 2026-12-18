@@ -27,6 +27,161 @@ def script(j): return '<script type="application/ld+json">'+dump(j)+'</'+'script
 ART=('BlogPosting','TechArticle','Article')
 ORG={"@type":"Organization","name":"ROBOT éducatif","url":BASE+"/","logo":{"@type":"ImageObject","url":BASE+"/favicon.png"}}
 CUR={'€':'EUR','£':'GBP','$':'USD'}
+_SCHEMA_DIR=os.path.dirname(os.path.abspath(__file__))
+_REPO=os.path.normpath(os.path.join(_SCHEMA_DIR,'..','..','..'))
+_DATA=os.path.join(_REPO,'src','data')
+_GO_TABLE=os.path.join(_REPO,'scripts','go-table.json')
+_LANG_MARKET={'fr':'fr','de':'de','es':'es','it':'it','uk':'uk','ca':'ca','en':'us','nl':'fr'}
+_AMAZON_FILE={'fr':'amazon-latest.json','de':'amazon-latest-de.json','es':'amazon-latest-es.json','it':'amazon-latest-it.json','uk':'amazon-latest-uk.json','ca':'amazon-latest-ca.json','us':'amazon-latest-us.json'}
+ASIN_RE=re.compile(r'/dp/([A-Z0-9]{10})',re.I)
+GO_ID_RE=re.compile(r'/go/([^/"\'#?\s]+)/?')
+_AUX=None
+def _aux():
+    global _AUX
+    if _AUX is not None: return _AUX
+    go={}
+    if os.path.isfile(_GO_TABLE):
+        try: go=json.load(open(_GO_TABLE,encoding='utf-8')).get('links') or {}
+        except: go={}
+    amazon={}
+    for mk,f in _AMAZON_FILE.items():
+        p=os.path.join(_DATA,f)
+        if os.path.isfile(p):
+            try: amazon[mk]=json.load(open(p,encoding='utf-8')).get('items') or {}
+            except: amazon[mk]={}
+    catalog={}
+    cp=os.path.join(_DATA,'products.json')
+    if os.path.isfile(cp):
+        try:
+            raw=json.load(open(cp,encoding='utf-8'))
+            for pid,p in raw.items():
+                if isinstance(p,dict) and p.get('name'):
+                    catalog[norm(p['name'])]=p
+        except: pass
+    _AUX={'go':go,'amazon':amazon,'catalog':catalog}
+    return _AUX
+BRAND_RULES=[
+    (re.compile(r'\blego\b',re.I),'LEGO'),
+    (re.compile(r'makeblock|mbot\s*neo|\bmbot2\b|\bmbot\b|codey\s*rocky|cyberpi|mbuild|ranger\b',re.I),'Makeblock'),
+    (re.compile(r'learning\s*resources|botley|code\s*&\s*go|robotermaus|rat[oó]n\s*programador|topolino|coding\s*critters|code\s+and\s+go',re.I),'Learning Resources'),
+    (re.compile(r'\belegoo\b',re.I),'ELEGOO'),
+    (re.compile(r'raspberry\s*pi|joy-?pi',re.I),'Raspberry Pi'),
+    (re.compile(r'\barduino\b|\balvik\b',re.I),'Arduino'),
+    (re.compile(r'\bsphero\b',re.I),'Sphero'),
+    (re.compile(r'\bthymio\b',re.I),'Thymio'),
+    (re.compile(r'clementoni',re.I),'Clementoni'),
+    (re.compile(r'lexibook|powerman',re.I),'Lexibook'),
+    (re.compile(r'\bvtech\b',re.I),'VTech'),
+    (re.compile(r'\bozobot\b',re.I),'Ozobot'),
+    (re.compile(r'sunfounder|picar',re.I),'SunFounder'),
+    (re.compile(r'\bfreenove\b',re.I),'Freenove'),
+    (re.compile(r'\byahboom\b',re.I),'Yahboom'),
+    (re.compile(r'wonder\s*workshop|\bdash\b|\bcue\b',re.I),'Wonder Workshop'),
+    (re.compile(r'\bkosmos\b',re.I),'Kosmos'),
+    (re.compile(r'fischertechnik',re.I),'Fischertechnik'),
+    (re.compile(r'\bbuki\b',re.I),'Buki'),
+    (re.compile(r'silverlit',re.I),'Silverlit'),
+    (re.compile(r'xtrem\s*bots',re.I),'Xtrem Bots'),
+    (re.compile(r'matatalab|tale\s*bot',re.I),'Matatalab'),
+    (re.compile(r'\bosoyoo\b',re.I),'OSOYOO'),
+    (re.compile(r'keyestudio',re.I),'KEYESTUDIO'),
+    (re.compile(r'monk\s*makes|monkmakes',re.I),'Monk Makes'),
+    (re.compile(r'\broborock\b',re.I),'Roborock'),
+    (re.compile(r'\becovacs\b',re.I),'Ecovacs'),
+    (re.compile(r'\bhomey\b',re.I),'Athom Homey'),
+    (re.compile(r'\bshelly\b',re.I),'Shelly'),
+    (re.compile(r'\bgmktec\b',re.I),'GMKtec'),
+    (re.compile(r'\bheatzy\b',re.I),'Heatzy'),
+    (re.compile(r'tobb?ie',re.I),'Silverlit'),
+    (re.compile(r'robosapien|wowwee',re.I),'WowWee'),
+    (re.compile(r'anki\s*vector|vector\s*robot',re.I),'Anki'),
+    (re.compile(r'\bjirobot\b',re.I),'JIMU'),
+    (re.compile(r'ubtech|jim[uú]\s*robot',re.I),'UBTECH'),
+    (re.compile(r'petoi|bittle',re.I),'Petoi'),
+    (re.compile(r'kano',re.I),'Kano'),
+    (re.compile(r'\bsonoff\b',re.I),'SONOFF'),
+    (re.compile(r'home\s*assistant',re.I),'Home Assistant'),
+    (re.compile(r'hc-sr04',re.I),'KEYESTUDIO'),
+    (re.compile(r'micro-hdmi|hdmi.*raspberry',re.I),'Raspberry Pi'),
+    (re.compile(r'electrohobby',re.I),'ElectroHobby'),
+    (re.compile(r'sandisk',re.I),'SanDisk'),
+]
+def brand_for(title):
+    for rx,name in BRAND_RULES:
+        if rx.search(title or ''): return name
+    # premier token « marque » si le titre commence par un nom propre de marque connue
+    m=re.match(r'^([A-Z][A-Za-z0-9&\.\-]+(?:\s+[A-Z][a-z]+)?)',title or '')
+    if m:
+        lead=m.group(1).strip()
+        if len(lead)>2 and lead.lower() not in ('le','la','les','lot','câble','cable','carte','the','der','die','das','el','los','las','kit','pack','set'):
+            return lead
+    return 'ROBOT éducatif'
+def _truncate_desc(s,lo=180,hi=240):
+    s=ws(s)
+    if len(s)<=hi: return s
+    cut=s[:hi]
+    sp=cut.rfind(' ')
+    if sp>=lo: cut=cut[:sp]
+    return cut.rstrip('.,;:-')+'…'
+def desc_from_card(b,lang,title):
+    for xp in ('.//*[contains(@class,"product-desc")]','.//*[contains(@class,"rx-desc")]'):
+        t=ws(b.xpath('string(%s)'%xp))
+        if t: return _truncate_desc(t)
+    parts=[]
+    badge=ws(b.xpath('string(.//*[contains(@class,"product-badge")])'))
+    meta=ws(b.xpath('string(.//*[contains(@class,"product-meta")])')) or ws(b.xpath('string(.//*[contains(@class,"rx-meta")])'))
+    if meta: parts.append(meta)
+    elif badge and not re.search(r'meilleur|best|top|choix|premium|cadeau',badge,re.I):
+        parts.append(badge)
+    pros=[ws(x.text_content()) for x in b.xpath('.//*[contains(@class,"pros")]//li|.//ul[contains(@class,"checks")]//li') if ws(x.text_content())]
+    if pros: parts.append('; '.join(pros[:2]))
+    if parts:
+        body=' — '.join(parts)
+        if title and norm(title) not in norm(body):
+            body=title+' — '+body
+        return _truncate_desc(body)
+    if lang=='fr':
+        cat=_aux()['catalog'].get(norm(title))
+        if cat and cat.get('description'):
+            return _truncate_desc(cat['description'])
+    if title:
+        return _truncate_desc(title)
+    return ''
+def asin_from_card(b):
+    aux=_aux()['go']
+    for a in b.xpath('.//a[@href]'):
+        hr=a.get('href') or ''
+        gm=GO_ID_RE.search(hr)
+        if gm:
+            url=(aux.get(gm.group(1)) or {}).get('url') or ''
+            am=ASIN_RE.search(url)
+            if am: return am.group(1).upper()
+        am=ASIN_RE.search(hr)
+        if am: return am.group(1).upper()
+    return None
+def availability_for(asin,lang,has_price):
+    if not has_price: return None
+    mk=_LANG_MARKET.get(lang,'fr')
+    items=_aux()['amazon'].get(mk) or {}
+    if asin and asin in items:
+        d=items[asin].get('dispo')
+        return 'https://schema.org/InStock' if d is not False else 'https://schema.org/OutOfStock'
+    return 'https://schema.org/InStock'
+def _product_itemlist(j):
+    if j.get('@type')!='ItemList': return False
+    els=j.get('itemListElement') or []
+    if not els: return False
+    for e in els:
+        if not isinstance(e,dict): return False
+        it=e.get('item') or e
+        if not isinstance(it,dict) or it.get('@type')!='Product': return False
+    return True
+def strip_product_ld(html,blocks):
+    new=html
+    for m,j in blocks:
+        if j.get('@type')=='Product' or _product_itemlist(j):
+            new=new.replace(m.group(0),'',1)
+    return new
 
 _inv_file=_INV or (ROOT+'/inv.json')
 inv=json.load(open(_inv_file,encoding='utf-8')); byp={d['path']:d for d in inv}; paths=set(byp)
@@ -159,20 +314,34 @@ def price_of(s):
     try: float(n)
     except: return None
     return n,CUR[cur]
-def products(doc,lang):
-    out=[]
-    for b in doc.xpath('//main//article[contains(@class,"product-box")]'):
-        pv=b.xpath('string(.//*[contains(@class,"product-price-value")])'); pd=ws(b.xpath('string(.//*[contains(@class,"product-price-date")])'))
+def _card_price_date(b,kind):
+    if kind=='box':
+        pv=ws(b.xpath('string(.//*[contains(@class,"product-price-value")])'))
+        pd=ws(b.xpath('string(.//*[contains(@class,"product-price-date")])'))
         title=ws(b.xpath('string(.//*[contains(@class,"product-title")])'))
+    else:
+        title=ws(b.xpath('string(.//h3[contains(@class,"pname")])'))
+        pv=ws(b.xpath('string(.//*[contains(@class,"cmp-foot")]//*[contains(@class,"price")]//b|.//*[contains(@class,"price")]//b[1])'))
+        pd=ws(b.xpath('string(.//*[contains(@class,"cmp-foot")]//*[contains(@class,"when")])'))
+    return title,pv,pd
+def products(doc,lang):
+    out=[]; seen=set()
+    for b in doc.xpath('//main//article[contains(@class,"product-box") or contains(@class,"rxm-prod") or contains(@class,"rx-pick")]'):
+        if id(b) in seen: continue
+        seen.add(id(b))
+        kind='rx' if 'product-box' not in (b.get('class') or '') else 'box'
+        title,pv,pd=_card_price_date(b,kind)
         if not pv.strip() or not pd or not re.search(r'\d',pd) or not title: continue
         pr=price_of(pv)
         if not pr: continue
-        img=b.xpath('string(.//img[1]/@src)'); 
+        img=b.xpath('string(.//img[1]/@src)')
         if img: img=re.sub(r'^(\.\./)+','/',img)
-        item={"@type":"Product","name":title}
+        desc=desc_from_card(b,lang,title)
+        asin=asin_from_card(b)
+        avail=availability_for(asin,lang,True)
+        item={"@type":"Product","name":title,"brand":{"@type":"Brand","name":brand_for(title)},"description":desc,"offers":{"@type":"Offer","price":pr[0],"priceCurrency":pr[1],"availability":avail}}
         if img.startswith('/'): item["image"]=BASE+img.split('?')[0]
         elif img.startswith('http'): item["image"]=img
-        item["offers"]={"@type":"Offer","price":pr[0],"priceCurrency":pr[1]}
         out.append(item)
     return out
 
@@ -218,13 +387,19 @@ def jsonld_pass(p,h):
                 mark(p,'FAQPage retiré (pas de FAQ visible)')
     elif len(pairs)>=2 and not bfp and 'BlogPosting' in types+[''] and not any('FAQPage' in m.group(1) for m,j in blocks):
         adds.append(mk(pairs)); mark(p,'FAQPage ajouté')
-    # --- Product / Offer
-    if 'Product' not in types:
-        pr=products(doc,lang)
-        if len(pr)==1: adds.append({"@context":"https://schema.org",**pr[0]}); mark(p,'Product+Offer ajouté')
-        elif len(pr)>1:
-            adds.append({"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"item":x} for i,x in enumerate(pr)]}); mark(p,'ItemList Product+Offer ajouté')
-            cnt['Product (dans ItemList)']+=len(pr)
+    # --- Product / Offer (régénère depuis cartes visibles ; retire l’ancien JSON-LD Product incomplet)
+    pr=products(doc,lang)
+    had_product=any(j.get('@type')=='Product' or _product_itemlist(j) for _,j in blocks)
+    if pr or had_product:
+        new=strip_product_ld(new,blocks)
+        if pr:
+            mark(p,'Product JSON-LD régénéré')
+            if len(pr)==1: adds.append({"@context":"https://schema.org",**pr[0]}); mark(p,'Product+Offer ajouté')
+            else:
+                adds.append({"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"item":x} for i,x in enumerate(pr)]}); mark(p,'ItemList Product+Offer ajouté')
+                cnt['Product (dans ItemList)']+=len(pr)
+        elif had_product:
+            mark(p,'Product JSON-LD retiré (cartes sans prix daté)')
     if adds:
         last=list(LDRE.finditer(new))
         if last:
