@@ -1,6 +1,6 @@
 {
-  "releve": "2026-12-17T05:25:48.176Z",
-  "releveAffichage": "17/12/2026 06:25",
+  "releve": "2026-12-18T05:25:49.086Z",
+  "releveAffichage": "18/12/2026 06:25",
   "marketplace": "www.amazon.it",
   "market": "IT",
   "partnerTag": "roboteduit-21",
@@ -8,7 +8,7 @@
   "items": {
     "B009UKZV0A": {
       "titre": "Official Arduino Starter Kit [K000007] (English project book) - Kit completo per l'apprendimento dell'elettronica e della programmazione, ideale per i principianti.",
-      "prix": 96,
+      "prix": 97.91,
       "devise": "EUR",
       "dispo": true,
       "image": "https://m.media-amazon.com/images/I/51fPv6DsjQL._SL500_.jpg"
@@ -29,7 +29,7 @@
     },
     "B01CD5VC92": {
       "titre": "Raspberry PI 3 Model B Scheda Madre CPU 1.2 GHz Quad Core, 1 GB RAM, 802.11n Wireless LAN, Verde/Argento",
-      "prix": 56.64,
+      "prix": 55.48,
       "devise": "EUR",
       "dispo": true,
       "image": "https://m.media-amazon.com/images/I/417wzuMUBCL._SL500_.jpg"
@@ -113,9 +113,9 @@
     },
     "B07XR98YYQ": {
       "titre": "Makeblock mBot Robot Programmabile, STEM Giocattolo Compatibile con Programmazione Scratch / Arduino, Regali per Bambini Fonction Rileva Ostacoli, Segui linea, Robot di Codifica Robotico Kit - Blu",
-      "prix": 68,
+      "prix": null,
       "devise": "EUR",
-      "dispo": true,
+      "dispo": false,
       "image": "https://m.media-amazon.com/images/I/51efkM7oo8L._SL500_.jpg"
     },
     "B07YD2LT9D": {
@@ -134,7 +134,7 @@
     },
     "B083T5G5ZK": {
       "titre": "Learning Resources Botley 2.0 Robot Programmabile STEM per Bambini 5+ | Sviluppa coding, sequenze e logica con un kit STEM da 46 pezzi che include robot programmabile, schede e ostacoli inclusi",
-      "prix": 83.94,
+      "prix": 103.21,
       "devise": "EUR",
       "dispo": true,
       "image": "https://m.media-amazon.com/images/I/51mTyG0jpHL._SL500_.jpg"
@@ -239,14 +239,14 @@
     },
     "B0CK3L9WD3": {
       "titre": "Raspberry Pi 5 4Gb",
-      "prix": 144.99,
+      "prix": 142.1,
       "devise": "EUR",
       "dispo": true,
       "image": "https://m.media-amazon.com/images/I/41WpP-0tXnL._SL500_.jpg"
     },
     "B0CM46P7MC": {
       "titre": "27W USB-C Power Supply",
-      "prix": 17.97,
+      "prix": 18.65,
       "devise": "EUR",
       "dispo": true,
       "image": "https://m.media-amazon.com/images/I/41QVqmEiExL._SL500_.jpg"
@@ -323,7 +323,7 @@
     },
     "B0GR5DZRX9": {
       "titre": "GMKtec M6 Ultra Mini-PC per Giochi con Ryzen 7640HS (Sostituzione per 6600H/6800U), 16 GB DDR5 RAM, 512 GB SSD, Dual NIC LAN 2,5 GbE, 4K Triple Display, WiFi 6, USB4, BT 5.2, DP, HDMI 2.0",
-      "prix": 662.96,
+      "prix": 668.96,
       "devise": "EUR",
       "dispo": true,
       "image": "https://m.media-amazon.com/images/I/41oKtl-5h5L._SL500_.jpg"
