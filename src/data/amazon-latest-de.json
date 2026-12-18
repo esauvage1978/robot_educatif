@@ -4,7 +4,7 @@
   "marketplace": "www.amazon.de",
   "market": "DE",
   "partnerTag": "robotedude-21",
-  "nbAsin": 46,
+  "nbAsin": 47,
   "items": {
     "B009UKZV0A": {
       "titre": "Official Arduino Starter Kit [K000007] (English Project Book) - Komplettset zum Erlernen von Elektronik und Programmierung, ideal f�r Anf�nger.",
@@ -271,6 +271,13 @@
       "devise": "EUR",
       "dispo": true,
       "image": "https://m.media-amazon.com/images/I/414q+6JdfvL._SL500_.jpg"
+    },
+    "B0D3Q9HX48": {
+      "titre": "Arduino Alvik [AKX00066]",
+      "prix": 123.75,
+      "devise": "EUR",
+      "dispo": true,
+      "image": "/images/blog/arduino-alvik/arduino-alvik-dessus-usb-c-tactile.webp"
     },
     "B0DGH2FH7T": {
       "titre": "Samsung 990 EVO Plus NVMe M.2 SSD, 1 TB, MZ-V9S1T0BW | PCIe 4.0 x4 / PCIe 5.0 x2, 7.150 MB/s Lesen, 6.300 MB/s Schreiben, Interne Festplatte für Gaming, Grafikbearbeitung",

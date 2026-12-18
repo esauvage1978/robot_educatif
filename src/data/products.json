@@ -346,6 +346,26 @@
     "priceRange": "",
     "prixReleveLe": "04/11/2026 14:02"
   },
+  "arduino-alvik": {
+    "id": "arduino-alvik",
+    "name": "Arduino Alvik",
+    "asin": "B0D3Q9HX48",
+    "ages": "Collège, lycée et plus",
+    "languages": [
+      "MicroPython",
+      "Arduino C"
+    ],
+    "image": "/images/blog/arduino-alvik/arduino-alvik-dessus-usb-c-tactile.webp",
+    "priceRange": "126,88 €",
+    "prixReleveLe": "2026-12-18",
+    "officialUrl": "https://store.arduino.cc/products/alvik",
+    "description": "Robot éducatif avec Nano ESP32, capteur de distance ToF, suivi de ligne, batterie 18650 et compatibilité LEGO Technic.",
+    "pros": [
+      "Prêt à l'emploi : pas de montage mécanique de base",
+      "Batterie rechargeable intégrée et boutons tactiles pour débuter sans PC",
+      "Capteurs variés et extensions Qwiic, Grove, servos, LEGO Technic"
+    ]
+  },
   "gmktec-m6-ultra": {
     "id": "gmktec-m6-ultra",
     "name": "GMKtec NucBox M6 Ultra (Ryzen 5 7640HS, 16 Go, 512 Go)",

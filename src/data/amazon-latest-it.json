@@ -4,7 +4,7 @@
   "marketplace": "www.amazon.it",
   "market": "IT",
   "partnerTag": "roboteduit-21",
-  "nbAsin": 46,
+  "nbAsin": 47,
   "items": {
     "B009UKZV0A": {
       "titre": "Official Arduino Starter Kit [K000007] (English project book) - Kit completo per l'apprendimento dell'elettronica e della programmazione, ideale per i principianti.",
@@ -271,6 +271,13 @@
       "devise": "EUR",
       "dispo": true,
       "image": "https://m.media-amazon.com/images/I/419RV+F0buL._SL500_.jpg"
+    },
+    "B0D3Q9HX48": {
+      "titre": "Arduino Alvik [AKX00066]",
+      "prix": 126.88,
+      "devise": "EUR",
+      "dispo": true,
+      "image": "/images/blog/arduino-alvik/arduino-alvik-dessus-usb-c-tactile.webp"
     },
     "B0DGH2FH7T": {
       "titre": "Samsung Memorie MZ-V9S1T0BW 990 EVO Plus SSD Interno da 1TB PCIe Gen 4.0 x4 / 5.0 x2 NVMe 2.0, memoria progettata per professionisti e giocatori occasionali, compatibile con PC",
