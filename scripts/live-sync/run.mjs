@@ -121,4 +121,13 @@ console.log("live-sync: committed sitemap + robots (live parity, minus PDF 404s)
 	if (r.status !== 0) process.exit(r.status ?? 1);
 }
 
+console.log("live-sync: check Product JSON-LD…");
+{
+	const r = spawnSync(process.execPath, [path.join(root, "scripts", "check-product-jsonld.mjs"), dist], {
+		cwd: root,
+		stdio: "inherit",
+	});
+	if (r.status !== 0) process.exit(r.status ?? 1);
+}
+
 console.log("live-sync: done");

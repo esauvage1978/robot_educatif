@@ -6,6 +6,8 @@
  * ex. `node scripts/check-product-jsonld.mjs dist23`) et échoue (exit 1) si :
  *  - un nœud JSON-LD `"@type": "Product"` (même imbriqué : ItemList, @graph…) n'a pas
  *    de `offers` contenant au moins une Offer avec un `price` numérique ;
+ *  - un Product sans `brand.name`, sans `description` non vide, ou sans `offers.availability` ;
+ *  - un Product avec `shippingDetails` ou `hasMerchantReturnPolicy` (site affilié, pas marchand).
  *  - un bloc JSON-LD est invalide (JSON non parsable) ;
  *  - une page utilise un balisage microdata `itemtype=".../Product"` (non vérifiable ici).
  *
@@ -78,7 +80,28 @@ for await (const file of walk(root)) {
 		collectProducts(data, products);
 		for (const p of products) {
 			productCount++;
-			if (!offerOk(p.offers)) errors.push(`${rel} : Product « ${p.name ?? '?'} » sans offers.price numérique`);
+			const label = p.name ?? '?';
+			if (!offerOk(p.offers)) errors.push(`${rel} : Product « ${label} » sans offers.price numérique`);
+			const offers = Array.isArray(p.offers) ? p.offers[0] : p.offers;
+			if (offers && typeof offers === 'object') {
+				const av = offers.availability;
+				if (typeof av !== 'string' || !/^https:\/\/schema\.org\/(InStock|OutOfStock)$/.test(av)) {
+					errors.push(`${rel} : Product « ${label} » sans offers.availability valide`);
+				}
+				if (offers.shippingDetails !== undefined) {
+					errors.push(`${rel} : Product « ${label} » ne doit pas avoir shippingDetails`);
+				}
+				if (offers.hasMerchantReturnPolicy !== undefined) {
+					errors.push(`${rel} : Product « ${label} » ne doit pas avoir hasMerchantReturnPolicy`);
+				}
+			}
+			const brandName = p.brand?.name ?? (typeof p.brand === 'string' ? p.brand : '');
+			if (typeof brandName !== 'string' || !brandName.trim()) {
+				errors.push(`${rel} : Product « ${label} » sans brand.name`);
+			}
+			if (typeof p.description !== 'string' || !p.description.trim()) {
+				errors.push(`${rel} : Product « ${label} » sans description`);
+			}
 		}
 	}
 }
@@ -88,4 +111,6 @@ if (errors.length) {
 	for (const e of errors) console.error('  - ' + e);
 	process.exit(1);
 }
-console.log(`[check-product-jsonld] OK : ${files} pages HTML, ${productCount} Product JSON-LD, tous avec offers.price numérique.`);
+console.log(
+	`[check-product-jsonld] OK : ${files} pages HTML, ${productCount} Product JSON-LD — price, brand, description et availability valides.`,
+);
