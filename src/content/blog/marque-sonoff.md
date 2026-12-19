@@ -159,12 +159,3 @@ Les deux piles fonctionnent avec le ZBDongle-E. Choisissez-en une seule pour ce 
 <li><a href="/marque-raspberry-pi/">Raspberry Pi : notre avis</a></li>
 <li><a href="/domotique/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027/">Matter, Thread, Zigbee ou Wi-Fi en 2027</a></li>
 </ul>
-<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
-<h2 id="gt-readalso-boost" class="visually-hidden">À lire aussi</h2>
-<div class="ac-grid">
-<a href="/domotique/meilleur-dongle-zigbee-home-assistant/"><img src="/images/products/sonoff-zbdongle-e.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Meilleur dongle Zigbee</h3></a>
-<a href="/domotique/capteur-temperature-zigbee/"><img src="/images/products/sonoff-snzb-02d.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Capteur température</h3></a>
-<a href="/marque-raspberry-pi/"><img src="/images/blog-thumbnails/raspberry-pi-3-vs-4-vs-5-comparatif-2026.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Raspberry Pi</h3></a>
-</div>
-</section>
-<aside class="rx-follow"><h3>Restez sur le sujet</h3><p>Domotique locale, Zigbee et Home Assistant sur Robot Éducatif.</p></aside>

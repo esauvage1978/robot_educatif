@@ -168,12 +168,3 @@ Notre page [dépannage Bluetooth mBlock](/mblock-bluetooth-erreurs-frequentes-de
 <li><a href="/robot-pedagogique-ecole/">Choisir un robot pédagogique pour l'école</a></li>
 <li><a href="/mblock-vs-scratch-lequel-choisir/">mBlock ou Scratch ?</a></li>
 </ul>
-<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
-<h2 id="gt-readalso-boost" class="visually-hidden">À lire aussi</h2>
-<div class="ac-grid">
-<a href="/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/"><img src="/images/products/mbot2.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>mBot vs mBot2</h3></a>
-<a href="/meilleur-robot-programmable-enfant-2026/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Meilleur robot programmable</h3></a>
-<a href="/marque-lego/"><img src="/images/products/lego-spike-essential.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>LEGO Education</h3></a>
-</div>
-</section>
-<aside class="rx-follow"><h3>Restez sur le sujet</h3><p>Guides Makeblock, mBlock et activités mBot sur Robot Éducatif.</p></aside>
