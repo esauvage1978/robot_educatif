@@ -2,13 +2,14 @@
 title: "Open your garage door from your smartphone with an ESP32, ESPHome and Home Assistant"
 description: "Complete and secure tutorial: dry contact relay on the push button input of the engine, reed sensor open/closed, Home Assistant cover on mobile, YAML ESPHome complete."
 pubDate: 2026-10-19T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "esp32"
 priority: 6
 lang: "en"
 frSlug: "ouvrir-porte-garage-smartphone-esp32-esphome"
 ---
 
-Open the garage from the phone, in addition to the remote control, and especially **Find out if he's been open.** : it is one of the most useful smart home projects. The principle is simple and does not modify the motorization: a **Relay** Trendy **parallel to the wall push button** gives a short pulse, just like pressing this button. A **Reed Sensor** indicates if the door is closed, and Home Assistant displays a garage door in its mobile app.
+Control the garage from Home Assistant and know **open vs closed**: a **3.3 V relay module** wired in **parallel** to the operator’s **dry-contact / push-button** inputs (short pulse only — check the motor manual). A **reed switch** on **GPIO** reports state; ESPHome exposes a `cover` entity. No change to safety photocells or obstacle detection.
 
 ## Safety: to read first
 

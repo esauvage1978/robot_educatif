@@ -2,6 +2,7 @@
 title: Flash an ESP32 with ESPHome (USB, boot)
 description: "First ESP32-C6 flash with ESPHome: USB cable, CP210x/CH340 drivers, ESPHome Web, boot mode and fixes. Parts list, GPIO wiring, ESPHome YAML and Home Assist"
 pubDate: 2026-10-30T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "esp32"
 products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 7
@@ -9,9 +10,9 @@ lang: "en"
 frSlug: "flasher-code-esp32-esphome"
 ---
 
-**Flashing** an ESP32 board means writing its program into its memory for the first time. This first write must go through a USB cable, because a brand-new board knows neither your Wi-Fi network nor ESPHome, the software that prepares that program from a configuration file called YAML (a plain text that describes what the board must do). After that, every update goes over the network without a cable, which is called an [OTA update](/en/smart-home/esphome-ota-updates/). This tutorial walks you step by step through that first flash with an ESP32-C6 DevKitC-1, a small electronic board with Wi-Fi, from a Windows, macOS or Linux computer.
+**First flash** writes ESPHome firmware over **USB** (UART port, data-capable cable). The board has no Wi‑Fi/API until your **YAML** (2.4 GHz `wifi:`, `api:`, `ota:`) is compiled and installed. Later updates use [OTA](/en/smart-home/esphome-ota-updates/) on the LAN.
 
-**Expected result:** the board boots with your configuration, joins your 2.4 GHz Wi-Fi and shows up in Home Assistant. **Time:** 15 to 30 minutes. **Difficulty:** beginner.
+**Outcome:** ESP32-C6 DevKitC-1 online in Home Assistant. **15–30 min**, beginner. Framework on C6: **`esp-idf`** in ESPHome (not Arduino).
 
 ## What you need first
 
@@ -60,4 +61,4 @@ In ESPHome Web, open **Logs** after installing: the startup lines should show th
 
 Put it into practice with a [step-by-step ESP32 project](/en/smart-home/esp32-smart-home-project-ideas/) or the complete [temperature sensor guide](/en/smart-home/esp32-esphome-temperature-sensor/). Official documentation: [ESPHome Web](https://web.esphome.io/) and the [ESPHome getting-started guide](https://esphome.io/guides/getting_started_hassio/).
 
-<small>Updated on 30 October 2026. ESPHome and Home Assistant menu names change: check them on your version.</small>
+<small>Updated 19 December 2026. ESPHome and Home Assistant menu names change: check them on your version.</small>
