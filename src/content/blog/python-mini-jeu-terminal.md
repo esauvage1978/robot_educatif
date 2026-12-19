@@ -3,7 +3,14 @@ title: "Python — mini-projet : jeu « plus ou moins » au terminal"
 description: "Mini-projet Python au terminal : jeu plus ou moins avec random, boucle while, conditions et try/except. Variantes : limite d’essais, niveaux, record en fichier."
 pubDate: 2026-03-28
 updatedDate: 2026-03-27
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
+heroImage: "../../assets/blog-heroes/python-boucles-for-while.webp"
+faqSchema:
+  - question: "De quoi a-t-on besoin pour ce mini-jeu ?"
+    answer: "Python 3 et un terminal : random, while, int(input) et try/except suffisent, sans robot ni bibliothèque graphique."
+  - question: "Pourquoi try/except autour de int() ?"
+    answer: "Une lettre ou une ligne vide lèverait ValueError ; on redemande un entier sans faire planter la partie."
+  - question: "Comment limiter le nombre d’essais ?"
+    answer: "Incrémentez un compteur et break ou affichez « perdu » avec le secret quand la limite est atteinte."
 series: Python
 seriesOrder: 10
 tags: ["Python", "Programmation"]
@@ -19,6 +26,15 @@ categories:
   - "Terminal"
 ---
 Ce mini-projet **recapitule** le parcours : saisie avec **`input`**, conversion **`int`**, boucle **`while`**, comparaisons **`if` / `elif` / `else`**, module **`random`**, et gestion d’une saisie incorrecte avec **`try` / `except`** ([leçon 9](/python-erreurs-debogage/)). Tu peux le coder dans le même dossier que tes autres scripts et le lancer avec `python plus_ou_moins.py`.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Le <strong>plus ou moins</strong> tire un secret avec <code>random</code>, boucle <code>while</code>, compare les propositions et compte les essais ; <code>try/except</code> protège la saisie.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-mini-jeu-terminal.webp" alt="Jeu plus ou moins au terminal Python" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="gt-points-title">Les points à vérifier</h2><ul><li>abc ne doit pas crasher</li><li>Compteur d’essais à la victoire</li><li>Variante limite ou record fichier</li></ul></section>
+
 
 ![Exemple de sortie dans un terminal Python](/images/blog/lot15/pendu-console-exemple.png)
 
@@ -80,25 +96,5 @@ Tu peux ajouter un test : si la proposition est **hors** de 1–100, afficher un
 
 Tu disposes d’une **base solide** pour des projets perso (petits outils, jeux texte, automatisation légère). N’hésite pas à revenir sur [/programmation/python](/programmation/python) pour enchaîner les leçons ou les réviser dans l’ordre.
 
-## FAQ
-
-### Que travaille-t-on dans ce mini-projet ?
-
-Le tirage au hasard, une boucle `while`, les comparaisons et la conversion d’une saisie avec `int` et `try/except`. C’est un vrai petit programme, pas un exercice isolé.
-
-### Pourquoi `try/except` autour de `int` ?
-
-Parce qu’une lettre ou une ligne vide ferait planter le programme. On attrape l’erreur, on redemande un nombre, et la partie continue.
-
-### Comment limiter le nombre d’essais ?
-
-Un compteur dans la boucle, puis un `break` ou un message « perdu » quand le plafond est atteint. C’est l’une des variantes proposées plus haut.
-
-### Peut-on enregistrer le meilleur score ?
-
-Oui, dans un fichier texte (`record.txt`), en lisant le record actuel puis en le réécrivant s’il est battu. La [leçon sur les fichiers](/python-fichiers-texte/) détaille la lecture et l’écriture.
-
-### Faut-il un robot ou une bibliothèque spéciale ?
-
-Non. Un interpréteur Python et un terminal suffisent. Ensuite, on peut enchaîner les autres leçons du [parcours Python](/programmation/python/).
-
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Jouez une partie complète en classe (saisie invalide incluse) avant d’ajouter limite d’essais ou <code>record.txt</code>.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Matériel ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Python 3 + terminal.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">try/except ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Éviter le crash sur lettres.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Limite d’essais ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Compteur + break.</p></div></details></div></section>

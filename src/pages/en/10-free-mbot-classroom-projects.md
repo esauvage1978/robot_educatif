@@ -3,6 +3,14 @@ layout: ../../layouts/EnPost.astro
 title: "10 free mBot classroom projects (PDF worksheets + solutions)"
 description: "10 progressive mBot activities for upper primary and lower secondary: duration, skills and challenge for each session, free PDF pupil sheets and mBlock solutions."
 updated: "30 October 2026"
+heroImage: "/images/illustrations/robot-pedagogique-ecole.webp"
+faqSchema:
+  - question: "How long for all 10 mBot classroom projects?"
+    answer: "Plan 4 to 6 sessions of 45 minutes; allow at least two sessions for projects 1–3 (install and first blocks)."
+  - question: "One mBot per pupil?"
+    answer: "No: 1 robot for 2–3 pupils works well; about 8 mBots for a class of 24."
+  - question: "Are the PDF worksheets free?"
+    answer: "Yes — download and print for classroom use without registration."
 ---
 
 Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. Check today’s price on Amazon.com or Amazon.com before you buy.
@@ -23,6 +31,14 @@ Some links on this page are affiliate links. If you buy through them, we may ear
 | 8. Line follower | Line sensor | 35–45 min |
 | 9. Scrolling message | Display (LED matrix) | 20–25 min |
 | 10. Intrusion detector | Several sensors | 45–60 min |
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p><strong>10 progressive mBot activities</strong> with duration, skills, challenge, and free <strong>PDF pupil sheets</strong> plus mBlock solution diagrams.</p>
+</div><div class="ans-i"><img src="/images/illustrations/robot-pedagogique-ecole.webp" alt="10 free mBot classroom projects" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="gt-points-title">Things to check</h2><ul><li>Install mBlock before session 1</li><li>1 robot per 2–3 pupils</li><li>Keep USB handy if Bluetooth fails</li></ul></section>
 
 Before the first session, install mBlock on the computers ([mBlock 5 install guide](/en/install-mblock-5-windows/)) and keep our [Bluetooth troubleshooting](/en/mblock-bluetooth-troubleshooting/) handy: that is often where the first session is won or lost.
 
@@ -322,3 +338,6 @@ Yes, all projects are **compatible with mBot and mBot2**. mBot2 even offers extr
 **In short**: these **10 free mBot projects** form a complete sequence to discover classroom robotics, from simple movement to sensors. Each activity prepares the next and opens the door to more ambitious projects.
 
 **Download the PDFs** and start at the next session!
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Download the PDF pack, run projects 1→3 before sensor challenges, and keep <a href="/en/mblock-bluetooth-troubleshooting/">Bluetooth troubleshooting</a> ready.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Total time?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>4–6 sessions of 45 min.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">One robot each?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>2–3 pupils per mBot.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">PDF cost?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Free to download.</p></div></details></div></section>

@@ -3,6 +3,7 @@ layout: ../../layouts/EnPost.astro
 title: "Advanced Python: iterators, generators, and itertools"
 description: "The iterator protocol, yield, generators, itertools.chain and islice, plus lazy streams and memory. Twenty corrected exercises with fold-out solutions."
 updated: "29 March 2026"
+heroImage: "/images/illustrations/robot-programmable-python.webp"
 faqSchema:
   - question: "What is the difference between an iterable and an iterator?"
     answer: "An iterable exposes __iter__ and can start a new walk. An iterator exposes __next__ and raises StopIteration when it is empty. Once consumed, it does not rewind by itself."
@@ -13,6 +14,14 @@ faqSchema:
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
 In Python, a **`for` loop** does not magically walk a list: it asks an **iterator** — an object that knows how to produce items **one by one** according to the **iterator protocol**. Once you understand that mechanism, you can write **lazy** code that does not load everything into memory, **compose** data pipelines, and use **generators** (`yield`), which sit at the base of many modern APIs.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>A <code>for</code> loop walks an <strong>iterator</strong>; <strong>yield</strong> builds lazy generators and <strong>itertools</strong> chains streams without huge lists.</p>
+</div><div class="ans-i"><img src="/images/illustrations/robot-programmable-python.webp" alt="Python iterators and generators" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="gt-points-title">Things to check</h2><ul><li>StopIteration at end of stream</li><li>Generators are single-use</li><li>Sort before itertools.groupby</li></ul></section>
 
 ## 1. Iterables, iterators, and the `__iter__` method
 
@@ -329,6 +338,5 @@ list(chain.from_iterable([[1], [2], [3]]))</code></pre>
 
 [Decorators, wrappers, and functools](/en/python-advanced-decorators/): add behavior without duplicating code.
 
-## Amazon
-
-Check today's price on Amazon
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Try a generator on a text file before moving on to <a href="/en/python-advanced-decorators-functools/">decorators</a>.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Iterable vs iterator?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>__iter__ vs consumed __next__.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">When yield?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Large or unknown data size.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">itertools?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>chain and islice without copies.</p></div></details></div></section>

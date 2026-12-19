@@ -3,6 +3,14 @@ layout: ../../../layouts/EnPost.astro
 title: Install ESPHome in Home Assistant
 description: "Install ESPHome Device Builder: add-on, secrets.yaml, encryption key, first ESP32-C6 and adoption in Home Assistant."
 updated: "30 October 2026"
+heroImage: "/images/products/esp32-c6-devkitc.webp"
+faqSchema:
+  - question: "Where do I install ESPHome without Home Assistant OS?"
+    answer: "On Container or Core, run ESPHome separately (pip or Docker) on port 6052."
+  - question: "Why is secrets.yaml required?"
+    answer: "It keeps Wi-Fi, OTA and API encryption keys out of device YAML you might share."
+  - question: "Which board for a first ESPHome project?"
+    answer: "ESP32-C6 DevKitC-1: 2.4 GHz Wi-Fi, USB-C, well documented in ESPHome."
 ---
 **ESPHome** is software that turns an ESP32 board, a small electronic board with Wi-Fi, into a smart home device: you describe what the board must do in a simple configuration file called YAML, and ESPHome turns it into the board’s program, without you writing any code. In Home Assistant, the free software that gathers your connected devices, the **ESPHome Device Builder** add-on provides the editor, the compiler (the tool that builds the program) and the update tool. Once installed, it serves all your ESP32 projects.
 
@@ -12,6 +20,13 @@ updated: "30 October 2026"
 
 The first device this add-on is meant to flash is an **ESP32-C6-DevKitC-1**. The **UART** port is the one used for that first USB install.
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Add the <strong>ESPHome Device Builder</strong> integration in Home Assistant, create <code>secrets.yaml</code>, then a first ESP32 device ready for USB flash.</p>
+</div><div class="ans-i"><img src="/images/products/esp32-c6-devkitc.webp" alt="Install ESPHome in Home Assistant" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="gt-points-title">Things to check</h2><ul><li>Match HA install type (OS vs Container)</li><li>api_encryption_key for adoption</li><li>First flash over USB</li></ul></section>
 
 ## Which installation method?
 
@@ -106,20 +121,6 @@ The first flash goes over a USB cable: follow [flash an ESP32 with ESPHome](/en/
 Next: pick an [ESP32 project](/en/smart-home/esp32-smart-home-project-ideas/) and review [GPIO wiring basics](/en/smart-home/esp32-wiring-gpio-basics/).
 
 <small>Updated on 30 October 2026. Sources: [ESPHome documentation](https://esphome.io/) and [Home Assistant documentation](https://www.home-assistant.io/). Check menu names on your version.</small>
-## FAQ
 
-### Where do I install ESPHome if I don't have Home Assistant OS?
-
-On Container or Core, install ESPHome separately (pip or Docker), then open the dashboard on port 6052 (method B in this guide).
-
-### Why is secrets.yaml required?
-
-It keeps your Wi-Fi credentials, OTA password and encrypted API key out of the device files you share or version.
-
-### Which board for a first ESPHome project?
-
-ESP32-C6 DevKitC-1: 2.4 GHz Wi-Fi, USB-C, well documented on ESPHome.
-
-### Does the first flash have to be over USB?
-
-Yes. The first program is installed over a USB cable. Once the device is adopted in Home Assistant, later updates can be done over the air (OTA), without a cable.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Open the ESPHome dashboard and validate one YAML before the <a href="/en/smart-home/flash-esp32-esphome/">first USB flash</a>.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Without HA OS?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESPHome on pip/Docker port 6052.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">secrets.yaml?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Wi-Fi and keys outside Git.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Which board?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESP32-C6 DevKitC-1.</p></div></details></div></section>

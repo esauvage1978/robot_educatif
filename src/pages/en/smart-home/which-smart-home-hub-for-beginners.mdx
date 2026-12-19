@@ -3,15 +3,14 @@ layout: ../../../layouts/EnPost.astro
 title: "Which smart home hub for beginners?"
 description: "Home Assistant, Homey, Jeedom or no hub at all: find the option that fits your goal, your home and your budget, and avoid hidden subscriptions."
 updated: "6 November 2026"
+heroImage: "/images/debutant/smart-home-control.webp"
 faqSchema:
   - question: "Is Home Assistant free?"
-    answer: "The Home Assistant software is free. The hardware (a Green box or a Raspberry Pi, a Zigbee stick) is paid separately. An optional subscription called Nabu Casa makes remote access easier, but nothing forces you to take it for a setup that stays entirely at home."
+    answer: "The software is free; hardware (Green, Raspberry Pi, Zigbee dongle) is not. Nabu Casa is optional for remote access."
   - question: "Does Homey replace Home Assistant?"
-    answer: "For many everyday uses at home, yes. Home Assistant stays more open for DIY, ESPHome and rare integrations. The safest approach is to compare your list of devices with the Homey app catalogue and with the list of Home Assistant integrations."
+    answer: "For daily use often yes; Home Assistant stays more open for ESPHome and rare integrations."
   - question: "Can I change hub later?"
-    answer: "Yes, especially if you chose devices that speak open languages such as Zigbee or Matter. Devices that depend entirely on their brand's servers are harder to migrate. The compatibility table helps you check this before buying."
-  - question: "Is SmartThings suitable in the UK and Europe?"
-    answer: "Hubs and devices are sold country by country, and Matter improves compatibility. Check availability where you live, the plug type and voltage, and what keeps working without internet."
+    answer: "Yes with Zigbee or Matter; cloud-only devices are harder to migrate."
 ---
 
 import ProductBox from '../../../components/ProductBox.astro';
@@ -21,6 +20,14 @@ You want to automate your home, but you wonder whether you need a central box, a
 Two names come up all the time: Home Assistant, free software that gathers all your devices in one place, and Homey, a ready-made box you buy off the shelf. You will also run into Zigbee, a low-power radio used by battery sensors, and Matter, a common language that more and more brands understand.
 
 By the end of this page you will know which option matches your project, how much to plan for a start, and which traps to avoid. There is no "best" hub for everyone: there is the one that suits your goal, your home and your taste for tinkering.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Pick a <strong>smart home hub</strong> by goal: <strong>Home Assistant</strong> (local, DIY), <strong>Homey</strong> (ready to use), <strong>Jeedom</strong>, or <strong>no hub</strong> Wi-Fi starters.</p>
+</div><div class="ans-i"><img src="/images/debutant/smart-home-control.webp" alt="Which smart home hub for beginners" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="gt-points-title">Things to check</h2><ul><li>Heating vs lighting goals</li><li>Hardware budget and protocols</li><li>Check compatibility before buying</li></ul></section>
 
 ![A hand touches a tablet fixed to a kitchen wall, showing a temperature of 21.5 degrees](/images/debutant/smart-home-control.webp)
 
@@ -199,3 +206,6 @@ Hubs and devices are sold country by country, and Matter improves compatibility.
 ---
 
 *Affiliate disclosure: Amazon.com links carry the site's tag (roboteducatif-20). If you buy through them, a commission may be paid at no extra cost to you. Check prices with the seller. Author: Emmanuel Sauvage.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Cross your device list with the <a href="/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/">compatibility matrix</a> before buying a hub.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">HA free?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Software yes, hardware separate.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Homey vs HA?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Simplicity vs openness.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Migration?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Zigbee and Matter help.</p></div></details></div></section>

@@ -3,7 +3,14 @@ title: "Python intermédiaire — pathlib : chemins et fichiers"
 description: "pathlib : Path, chemins portables, lecture/écriture UTF-8, existence, glob ; pourquoi abandonner os.path pour le code neuf ; ressources ; 20 exercices."
 pubDate: 2026-03-29
 updatedDate: 2026-03-29
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
+heroImage: "../../assets/blog-heroes/python-boucles-for-while.webp"
+faqSchema:
+  - question: "Pourquoi préférer pathlib à os.path.join ?"
+    answer: "Path et l’opérateur / composent des chemins portables et lisibles ; read_text/write_text forcent UTF-8 explicitement."
+  - question: "Quand utiliser read_text plutôt qu’open() ?"
+    answer: "Pour des fichiers petits ou moyens (config, exports) ; pour de très gros fichiers, ouvrez un flux avec Path.open()."
+  - question: "Dois-je toujours passer encoding=utf-8 ?"
+    answer: "Oui pour le texte : cela évite les UnicodeDecodeError entre Windows et Linux au déploiement."
 series: Python intermédiaire
 seriesOrder: 3
 tags: ["Python", "Programmation", "Bonnes pratiques"]
@@ -21,6 +28,15 @@ categories:
 Manipuler les chemins comme de **simples chaînes de caractères** (`"dossier" + "\\" + "fichier.txt"`) mène vite aux bugs : séparateurs **Windows** (`\`) vs **POSIX** (`/`), doubles barres, chemins **relatifs** ambigus selon le répertoire courant, et oublis d’**encodage** à la lecture. Le module **`pathlib`** (bibliothèque standard, stable depuis Python 3.4+) propose des objets **`Path`** qui **représentent** un chemin de façon **abstraite**, puis le **rendent** correctement pour le système au moment voulu.
 
 Une **`Path`** sait se **composer** avec l’opérateur **`/`** (surchargé), lister un répertoire, tester **fichier** vs **dossier**, lire ou écrire du **texte** en une ligne. C’est devenu l’approche **recommandée** pour le **code neuf** ; l’ancien module **`os.path`** reste lisible dans du code legacy, mais **`pathlib`** unifie l’API et améliore la **lisibilité**.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p><strong>pathlib.Path</strong> compose les chemins avec <code>/</code>, teste fichier ou dossier, lit et écrit en <strong>UTF-8</strong> — approche recommandée pour le code Python neuf.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-inter-pathlib.webp" alt="pathlib Path et fichiers en Python" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="gt-points-title">Les points à vérifier</h2><ul><li>encoding=utf-8 sur read_text/write_text</li><li>exists / is_file avant lecture</li><li>Préférer / à la concaténation</li></ul></section>
+
 
 ## 1. Créer et composer un chemin
 
@@ -301,4 +317,5 @@ def copier_texte(src, dst):
 
 [Classes et POO](/python-inter-poo-classes/) : structurer les données et le comportement avec des classes.
 
-Aucun livre n’est recommandé ici : la recherche Amazon « python système fichiers » ne désigne pas un titre précis. La suite du cours est [les environnements virtuels](/python-inter-venv-pip/) et [les classes](/python-inter-poo-classes/).
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Gardez <code>encoding="utf-8"</code> et <code>Path / "dossier" / "fichier"</code> en réflexe avant la leçon <a href="/python-inter-poo-classes/">POO</a>.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">pathlib vs os.path ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Path et / pour la portabilité.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">read_text quand ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Petits fichiers ; flux pour le gros.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">UTF-8 ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Toujours pour le texte.</p></div></details></div></section>

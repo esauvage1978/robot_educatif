@@ -11,6 +11,14 @@ relatedLinks:
     href: "/programmation/python-avance/"
   - title: "Leçon 2 — décorateurs et functools"
     href: "/python-av-decorateurs-functools/"
+heroImage: "../../assets/blog-heroes/hero-python-regex.webp"
+faqSchema:
+  - question: "Quelle différence entre itérable et itérateur ?"
+    answer: "L’itérable expose __iter__ et peut relancer un parcours ; l’itérateur expose __next__ et une fois épuisé ne se rembobine pas."
+  - question: "Quand utiliser yield plutôt qu’une liste ?"
+    answer: "Données grandes ou taille inconnue : un élément à la fois en mémoire (fichiers, pipelines)."
+  - question: "Pourquoi itertools.chain ou islice ?"
+    answer: "Composer des flux sans listes intermédiaires géantes ; islice découpe sans tout charger."
 categories:
   - "Python"
   - "Programmation"
@@ -19,6 +27,15 @@ categories:
 ---
 
 En Python, une **boucle `for`** ne parcourt pas magiquement une liste : elle interroge un **itérateur** — un objet qui sait produire les éléments **un par un** selon le **protocole itérateur**. Comprendre ce mécanisme te permet d’écrire du code **paresseux** (lazy) qui ne charge pas tout en mémoire, de **composer** des pipelines de données, et de maîtriser les **générateurs** (`yield`), pierre angulaire de nombreuses API modernes.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Une boucle <code>for</code> consomme un <strong>itérateur</strong> ; <strong>yield</strong> fabrique des générateurs paresseux et <strong>itertools</strong> enchaîne les flux sans grosses listes.</p>
+</div><div class="ans-i"><img src="/images/illustrations/robot-programmable-python.webp" alt="Générateurs et itérateurs Python" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="gt-points-title">Les points à vérifier</h2><ul><li>StopIteration en fin de flux</li><li>Générateur à usage unique</li><li>itertools après tri pour groupby</li></ul></section>
+
 
 ## 1. Itérables, itérateurs et la méthode `__iter__`
 
@@ -335,6 +352,5 @@ list(chain.from_iterable([[1], [2], [3]]))</code></pre>
 
 [Décorateurs, wrappers et functools](/python-av-decorateurs-functools/) : composer des comportements sans dupliquer le code.
 
-## Amazon (partenaire)
-
-- Python avancé programmation
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Testez un générateur sur un fichier texte avant d’enchaîner sur les <a href="/python-av-decorateurs-functools/">décorateurs</a>.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Itérable vs itérateur ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>__iter__ vs __next__ consommé.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">yield ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Mémoire et gros flux.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">itertools ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>chain, islice sans copies.</p></div></details></div></section>

@@ -3,6 +3,7 @@ layout: ../../layouts/EnPost.astro
 title: "Python terminal game: higher or lower (mini-project)"
 description: "Build a Python “higher or lower” terminal game: random, while, input, try/except. Full code, manual tests and variants."
 updated: "31 October 2026"
+heroImage: "/images/illustrations/python-mini-jeu-terminal.webp"
 faqSchema:
   - question: "How do I make a beginner Python game?"
     answer: "A terminal higher-or-lower game is enough: random.randint for the secret, input for guesses, while to loop, try/except for invalid input."
@@ -23,6 +24,14 @@ python higher_lower.py
 *Example terminal session: the program asks for a number, answers too low or too high, rejects `abc`, then announces the win in 3 attempts.*
 
 **Course path.** This is **lesson 10** of the Python series. Refresh [types and input](/en/python-types-and-input/) or [pathlib](/en/python-pathlib/) if needed. Full outline: [Python course](/programmation/python/).
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Higher-or-lower uses <code>random</code>, a <code>while</code> loop, <code>int(input)</code> with <code>try/except</code>, and an attempt counter until the secret is found.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-mini-jeu-terminal.webp" alt="Python higher-or-lower terminal game" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="gt-points-title">Things to check</h2><ul><li>abc must not crash</li><li>Count attempts on win</li><li>Optional max-tries variant</li></ul></section>
 
 Some book links below are affiliate links. Check today’s price on the store page.
 
@@ -101,3 +110,15 @@ Practice books (affiliate links — UK first, then US):
 - Learn Python 3 with exercises — Amazon.com · Amazon.com
 
 *Author: Emmanuel Sauvage · updated 31 October 2026.*
+
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Play one full game including bad input before adding a max-attempt limit or <code>record.txt</code>.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Hardware?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Python 3 and a terminal only.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">try/except?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Catch letters, keep looping.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Limit tries?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Counter and break.</p></div></details></div></section>
+
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Play one full game including bad input before adding a max-attempt limit or <code>record.txt</code>.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Hardware?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Python 3 and a terminal only.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">try/except?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Catch letters, keep looping.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Limit tries?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Counter and break.</p></div></details></div></section>
+
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Play one full game including bad input before adding a max-attempt limit or a <code>record.txt</code>.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Hardware?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Python 3 and a terminal only.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">try/except?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Catch letters and keep looping.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Limit tries?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Use a counter and break.</p></div></details></div></section>

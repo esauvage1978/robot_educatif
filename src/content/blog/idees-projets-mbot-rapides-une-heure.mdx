@@ -4,6 +4,13 @@ description: "Défis mBot d’environ une heure : LED, ultrason, suivi de ligne 
 pubDate: "2026-03-30"
 updatedDate: "2026-11-09"
 heroImage: "../../assets/mbot/mbot-hero.png"
+faqSchema:
+  - question: "Quel défi mBot pour une première séance d’une heure ?"
+    answer: "Le feu tricolore LED : pas de capteur à régler, critère clair quand la couleur change seule."
+  - question: "Comment découper l’heure ?"
+    answer: "5 min objectif, 30 min code/test, 15 min robustesse, 10 min démo — tableau en début d’article."
+  - question: "Faut-il un capteur en plus ?"
+    answer: "Non : LED, ultrason et suiveur de ligne du kit suffisent pour les défis listés."
 amazonPreset: mbot
 categories:
   - "mBot"
@@ -58,6 +65,14 @@ import ProductBox from '../../components/ProductBox.astro';
 
 
 Voici une **liste de défis** compatibles avec une **séance d’environ une heure** — en supposant **mBlock** installé, robot **chargé** ou piles OK, et [premiers pas mBlock](/premier-pas-avec-mblock-5/) déjà faits. Chaque idée renvoie à un article **pas à pas** quand il existe sur le site.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Défis mBot d’<strong>environ une heure</strong> : LED, ultrason, intrusion, parcours — chaque idée renvoie au <strong>tutoriel pas à pas</strong> du site.</p>
+</div><div class="ans-i"><img src="/images/illustrations/mbot-mon-premier-robot-educatif.webp" alt="Idées projets mBot rapides" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="gt-points-title">Les points à vérifier</h2><ul><li>Critère de réussite annoncé en 5 min</li><li>Scripts courts, tests fréquents</li><li>Démo finale 2 minutes</li></ul></section>
 
 ![En une heure : objectif → code → test → mini-démo](/images/blog/guides-2026/mbot-defis-1h.svg)
 
@@ -143,24 +158,5 @@ Le mBot (fiche B07XR98YYQ) affichait **89,99 €** sur Amazon.fr le 9 novembre 2
 
 **Pour la classe** : nos [10 projets mBot gratuits](/10-projets-mbot-gratuits-classe-faciles/) proposent une progression complète en 10 séances, avec fiches élèves et corrigés en PDF.
 
-## FAQ
-
-### Quels projets mBot peut-on réaliser en une heure ?
-
-Les défis de cette page : le **feu tricolore express** avec les LED, le **radar « stop »** avec l'ultrason, le **compteur d'intrusions**, le défi **« une minute de silence »**, un **mini scénario narratif** et un **parcours imposé** dans un labyrinthe dessiné à la craie. Chacun vise une seule fonctionnalité, terminée et présentée en démo.
-
-### Quel programme mBot choisir pour une première séance d'une heure ?
-
-Le **feu tricolore express** : il n'utilise que les LED et des blocs d'attente, sans capteur à régler. Il est réussi quand la LED passe du rouge au vert toute seule, puis revient au rouge. Le pas à pas est dans [faire clignoter les LED](/activite-mbot-faire-clignoter-les-leds/).
-
-### Comment programmer un labyrinthe avec le mBot ?
-
-Avec le **parcours imposé**, sans suiveur de ligne : enchaînez des blocs **avance / tourne / recule** avec des durées fixes, testez sur le labyrinthe dessiné au sol, puis ajustez une seule durée à la fois jusqu'à la sortie.
-
-### Comment répartir une heure de projet mBot ?
-
-5 minutes pour l'objectif et le critère de réussite, 30 minutes de code et de tests courts, 15 minutes pour vérifier la robustesse (robot ou obstacle déplacé), puis 10 minutes de démo et de bilan, comme dans le tableau « Découper l'heure ».
-
-### Faut-il acheter un capteur en plus pour ces projets ?
-
-Non. Le mBot contient déjà les LED, le capteur à ultrasons et le suiveur de ligne utilisés dans ces défis. Pour aller plus loin, voir [accessoires mBot : par où commencer](/accessoires-mbot-par-ou-commencer/).
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Choisissez un seul défi, annoncez le critère de réussite, et terminez par une démo devant la classe — voir aussi les <a href="/10-projets-mbot-gratuits-classe-faciles/">10 projets PDF</a>.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Premier défi ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Feu tricolore LED.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Découpage ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>5+30+15+10 minutes.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Capteur acheté ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Kit mBot suffit.</p></div></details></div></section>
