@@ -1,0 +1,265 @@
+---
+/**
+ * Gabarit audit P1-03 pour fiches projet ESP32 (#cat-answer, ph-head span.sub, FAQ accordéon, etc.).
+ * Fichier dans le périmètre lot P1-03 — importé par les pages FR et EN.
+ */
+import '../../../styles/global.css';
+import '../../../styles/dark-mobile-surfaces-fix.css';
+import '../../../styles/guide-template.css';
+import '../../../styles/article-refonte.css';
+import BaseHead from '../../../components/BaseHead.astro';
+import Header from '../../../components/Header.astro';
+import Footer from '../../../components/Footer.astro';
+import DomotiqueSubNav from '../../../components/DomotiqueSubNav.astro';
+import StructuredDataArticle from '../../../components/StructuredDataArticle.astro';
+import StructuredDataBreadcrumb from '../../../components/StructuredDataBreadcrumb.astro';
+import StructuredDataFaq from '../../../components/StructuredDataFaq.astro';
+import GuideIcon from '../../../components/guide-template/GuideIcon.astro';
+import PageRatingWidget from '../../../components/PageRatingWidget.astro';
+import ArticleQuestionForm from '../../../components/ArticleQuestionForm.astro';
+import ShareBarVisuel from '../../../components/ShareBarVisuel.astro';
+import FollowBlock from '../../../components/FollowBlock.astro';
+import { withBase } from '../../../lib/siteUrl';
+import { PROJECTS_DATE } from '../../../data/esp32Projects/shared.mjs';
+
+interface Props {
+	guide: import('../../../data/guideTemplates/types').GuideTemplate & {
+		chapeau?: string;
+		answer30Html?: string;
+		conclusionHtml?: string;
+		conclusionTitle?: string;
+	};
+	title: string;
+	description: string;
+	pubDate: Date;
+	articlePath: string;
+	articleSlug: string;
+	lang: 'fr' | 'en';
+	articleUrl: string;
+}
+
+const { guide, title, description, pubDate, articlePath, articleSlug, lang, articleUrl } = Astro.props;
+const updatedDate = new Date(`${PROJECTS_DATE}T00:00:00Z`);
+const ogImage = guide.illustration.src;
+const dateLocale = lang === 'fr' ? 'fr-FR' : 'en-GB';
+const shownDate = updatedDate;
+const dateLabel = shownDate.toLocaleDateString(dateLocale, { day: 'numeric', month: 'long', year: 'numeric' });
+const chapeau = guide.chapeau ?? guide.lede;
+const faqSchema = guide.faq.map((f) => ({
+	question: f.question,
+	answer: f.answerHtml.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(),
+}));
+const breadcrumbJson = [
+	...guide.breadcrumb
+		.filter((c) => c.href)
+		.map((c) => ({ name: c.label, url: withBase(c.href!) })),
+	{ name: guide.breadcrumb[guide.breadcrumb.length - 1].label, url: withBase(articlePath) },
+];
+const UI = {
+	fr: { crumbAria: "Fil d'Ariane", updated: 'Mis à jour le', engage: 'Partager, noter et poser une question' },
+	en: { crumbAria: 'Breadcrumb', updated: 'Updated', engage: 'Share, rate and ask a question' },
+}[lang];
+---
+
+<html lang={lang}>
+	<head>
+		<BaseHead title={title} description={description} image={ogImage} ogType="article" pubDate={pubDate} updatedDate={updatedDate} />
+		<StructuredDataArticle
+			title={title}
+			description={description}
+			pubDate={pubDate}
+			updatedDate={updatedDate}
+			heroImage={ogImage}
+			articleSlug={articleSlug}
+		/>
+		<StructuredDataBreadcrumb items={breadcrumbJson} />
+		<StructuredDataFaq items={faqSchema} />
+	</head>
+	<body class="guide-tpl-body catalog-pilot rxm rxm-layout">
+		<Header />
+		{lang === 'fr' && <DomotiqueSubNav currentCategory="home-assistant" />}
+		<main class="guide-tpl esp32-project-guide" data-guide-template="v1">
+			<div class="gt-wrap">
+				<nav class="gt-breadcrumb" aria-label={UI.crumbAria}>
+					<ol>
+						{guide.breadcrumb.map((c, i) => (
+							<li>
+								{c.href && i < guide.breadcrumb.length - 1 ? (
+									<a href={withBase(c.href)}>{c.label}</a>
+								) : (
+									<span aria-current="page">{c.label}</span>
+								)}
+							</li>
+						))}
+					</ol>
+				</nav>
+
+				<header class="ph-head">
+					<div class="ttl">
+						<h1>{guide.h1}</h1>
+						<span class="sub">{chapeau}</span>
+						<p class="by">
+							{UI.updated}{' '}
+							<time datetime={shownDate.toISOString()}>{dateLabel}</time>
+							{' · Emmanuel Sauvage'}
+						</p>
+					</div>
+				</header>
+
+				<figure class="gt-hero__media rxm-hero-fig">
+					<img
+						src={withBase(guide.illustration.src)}
+						srcset={`${withBase(guide.illustration.srcSmall)} 480w, ${withBase(guide.illustration.src)} 1200w`}
+						sizes="(max-width: 900px) 100vw, 720px"
+						width={guide.illustration.width}
+						height={guide.illustration.height}
+						alt={guide.illustration.alt}
+						fetchpriority="high"
+						decoding="async"
+					/>
+				</figure>
+
+				<div class="gt-body">
+					<div class="gt-body__main">
+						<section id="cat-answer" aria-labelledby="cat-answer-title">
+							<div class="rx">
+								<div class="ans rx-ans">
+									<h2 id="cat-answer-title" class="gt-answer__title">{guide.answer.title}</h2>
+									<div set:html={guide.answer30Html ?? guide.answer.html} />
+									<p class="gt-answer__ctas">
+										<a class="gp-btn gp-btn--primary gt-answer__cta" href="#materiel">{guide.answer.ctaLabel}</a>
+										{guide.answer.ctaProductHref && (
+											<a class="gp-btn gp-btn--primary gt-answer__cta" href={withBase(guide.answer.ctaProductHref)}>
+												{guide.answer.ctaProductLabel}
+											</a>
+										)}
+									</p>
+								</div>
+							</div>
+						</section>
+
+						<div class="gt-prose prose esp32-project-prose">
+							<slot />
+						</div>
+
+						<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+							<h2 id="gsc-intent-conclusion-title">{guide.conclusionTitle}</h2>
+							<div set:html={guide.conclusionHtml} />
+						</section>
+
+						{guide.faq.length > 0 && (
+							<section class="gt-faq" aria-labelledby="gt-faq-title">
+								<h2 id="gt-faq-title" class="gt-h2">{guide.faqTitle}</h2>
+								<div class="gt-faq__list">
+									{guide.faq.map((f) => (
+										<details class="gt-fold gt-fold--faq">
+											<summary>
+												<span class="gt-fold__label">{f.question}</span>
+												<span class="gt-fold__chev"><GuideIcon name="chevron" size={20} /></span>
+											</summary>
+											<div class="gt-fold__answer"><p set:html={f.answerHtml} /></div>
+										</details>
+									))}
+								</div>
+							</section>
+						)}
+
+						<section class="gt-readalso" aria-labelledby="gt-readalso-title">
+							<h2 id="gt-readalso-title" class="gt-h2">{guide.readAlsoTitle}</h2>
+							<ul class="gt-readalso__grid">
+								{guide.readAlso.map((r) => (
+									<li>
+										<a class="gt-readalso__card" href={withBase(r.href)}>
+											{r.image && (
+												<img src={withBase(r.image)} alt="" width="800" height="450" loading="lazy" decoding="async" />
+											)}
+											<h3 class="gt-readalso__title">{r.title}</h3>
+											<span class="gt-readalso__text">{r.text}</span>
+										</a>
+									</li>
+								))}
+							</ul>
+						</section>
+
+						<section class="gt-engage" aria-label={UI.engage}>
+							<div class="rx-share">
+								<ShareBarVisuel url={withBase(articlePath)} title={title} description={description} lang={lang} />
+							</div>
+							<aside class="rx-follow">
+								<FollowBlock lang={lang} />
+							</aside>
+							<PageRatingWidget lang={lang} />
+							<ArticleQuestionForm lang={lang} pageTitle={title} />
+						</section>
+					</div>
+				</div>
+			</div>
+		</main>
+		<Footer />
+	</body>
+</html>
+
+<style>
+	.esp32-project-guide .ph-head {
+		margin: 0 0 1.25rem;
+		padding: 1.25rem 1.5rem;
+		border-radius: 18px;
+		background: linear-gradient(135deg, #101c32 0%, #1f4d3a 100%);
+		color: #fff;
+	}
+	.esp32-project-guide .ph-head h1 {
+		margin: 0;
+		font-size: clamp(1.65rem, 3.5vw, 2.35rem);
+		line-height: 1.15;
+		color: #fff;
+	}
+	.esp32-project-guide .ph-head .sub {
+		display: inline-block;
+		margin-top: 0.65rem;
+		padding: 0.35rem 1rem;
+		border-radius: 999px;
+		background: #7fede0;
+		color: #101c32;
+		font-weight: 800;
+		font-size: 0.95rem;
+		line-height: 1.4;
+		max-width: 100%;
+	}
+	.esp32-project-guide .ph-head .by {
+		margin: 0.65rem 0 0;
+		font-size: 0.88rem;
+		color: #c8d4e5;
+	}
+	.esp32-project-guide .rxm-hero-fig {
+		margin: 0 0 1.5rem;
+	}
+	.esp32-project-guide .rxm-hero-fig img {
+		display: block;
+		width: 100%;
+		max-width: 720px;
+		height: auto;
+		border-radius: 14px;
+		border: 1px solid var(--gt-border, #e3e6dc);
+	}
+	.esp32-project-guide #cat-answer {
+		margin-bottom: 1.5rem;
+	}
+	.esp32-project-guide .gsc-intent-conclusion {
+		margin: 2rem 0 1.5rem;
+		padding-top: 1rem;
+		border-top: 1px solid var(--gt-border, #e3e6dc);
+	}
+	.esp32-project-guide .gsc-intent-conclusion h2 {
+		font-size: 1.25rem;
+		margin: 0 0 0.75rem;
+	}
+	.esp32-project-guide .rx-share {
+		margin: 0 0 1rem;
+	}
+	.esp32-project-guide .rx-follow {
+		margin: 0 0 1.25rem;
+	}
+	.esp32-project-prose :global(.esp-project) {
+		max-width: none;
+	}
+</style>

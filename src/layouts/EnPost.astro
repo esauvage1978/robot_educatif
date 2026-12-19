@@ -30,7 +30,8 @@ import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
 import { isArticleRefonte } from '../lib/articleRefonte.mjs';
 const fm = Astro.props.frontmatter ?? Astro.props;
 const { title, description, updated, shareTitle, shareDescription, lang: htmlLang = 'en' } = fm;
-const pageLang = htmlLang === 'nl' ? 'nl' : 'en';
+const pageLang =
+	htmlLang === 'nl' ? 'nl' : htmlLang === 'uk' ? 'uk' : htmlLang === 'ca' ? 'ca' : 'en';
 const isNlPage = pageLang === 'nl';
 const minutesRead = Number(fm.minutesRead);
 const readingMinutes = Number.isFinite(minutesRead) && minutesRead > 0 ? minutesRead : undefined;
@@ -318,7 +319,7 @@ const noelHref =
 			<slot />
 			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
 			<Fragment slot="readalso">
-				<EditorialReadAlso />
+				<EditorialReadAlso supplementalLinks={hubRelated} />
 			</Fragment>
 			<Fragment slot="engage-row">
 				<ShareBarVisuel url={withBase(sharePath)} title={shareTitle ?? title} description={shareDescription ?? description} lang={pageLang} />

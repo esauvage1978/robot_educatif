@@ -1,9 +1,9 @@
 ---
-import DomotiqueToolLayout from '../../../../layouts/DomotiqueToolLayout.astro';
-import Esp32ProjectDetail from '../../../../components/Esp32ProjectDetail.astro';
-import { ESP32_HUB_PATHS, getProjectBySlug, projectSlugs } from '../../../../data/esp32Projects/index.mjs';
+import Esp32ProjectGuideLayout from '../../../domotique/projets-esp32/_Esp32ProjectGuideLayout.astro';
+import Esp32ProjectDetail from '../../../domotique/projets-esp32/_Esp32ProjectDetail.astro';
+import { getProjectBySlug, projectSlugs } from '../../../../data/esp32Projects/index.mjs';
+import { buildEsp32Guide } from '../../../../data/esp32Projects/guide.mjs';
 import { PROJECTS_DATE, SITE_ORIGIN } from '../../../../data/esp32Projects/shared.mjs';
-import { UI } from '../../../../data/esp32Projects/ui.mjs';
 import { withBase } from '../../../../lib/siteUrl';
 
 const lang = 'en';
@@ -17,28 +17,23 @@ const project = getProjectBySlug(lang, slug);
 if (!project) {
 	return Astro.redirect(withBase('/404'));
 }
-const ui = UI[lang];
 const loc = project.locales[lang];
 const articlePath = project.paths[lang];
 const articleUrl = `${SITE_ORIGIN}${articlePath}`;
 const pubDate = new Date(`${PROJECTS_DATE}T00:00:00Z`);
+const guide = buildEsp32Guide(lang, project);
+const articleSlug = articlePath.replace(/^\/(fr\/)?/, '').replace(/\/$/, '');
 ---
 
-<DomotiqueToolLayout
+<Esp32ProjectGuideLayout
 	title={loc.title}
 	description={loc.description}
-	heading={loc.h1}
-	lang={lang}
 	pubDate={pubDate}
 	articlePath={articlePath}
-	hubLabel={ui.section}
-	repairGuide={false}
-	breadcrumbItems={[
-		{ name: ui.home, url: withBase(lang === 'fr' ? '/' : `/${lang}/`) },
-		{ name: ui.section, url: withBase('/en/smart-home/') },
-		{ name: ui.hubName, url: withBase(ESP32_HUB_PATHS[lang]) },
-		{ name: loc.h1, url: withBase(articlePath) },
-	]}
+	articleSlug={articleSlug}
+	lang={lang}
+	articleUrl={articleUrl}
+	guide={guide}
 >
 	<Esp32ProjectDetail project={project} lang={lang} articleUrl={articleUrl} />
-</DomotiqueToolLayout>
+</Esp32ProjectGuideLayout>

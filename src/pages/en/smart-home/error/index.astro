@@ -1,4 +1,126 @@
 ---
-import DomotiqueSectionIndexPage from '../../../../components/DomotiqueSectionIndexPage.astro';
+import EnPost from '../../../../layouts/EnPost.astro';
+import {
+	buildCodeErrorIndexItems,
+	sectionCopy,
+	hubPathForSection,
+} from '../../../../data/domotiqueSectionIndexes.mjs';
+import { SMART_HOME_TOOL_PATHS } from '../../../../lib/smartHomeToolPaths.mjs';
+import { withBase } from '../../../../lib/siteUrl';
+
+const lang = 'en';
+const copy = sectionCopy(lang, 'code-error');
+const items = buildCodeErrorIndexItems(lang);
+const hubPath = hubPathForSection(lang, 'code-error');
+const catalogPath = SMART_HOME_TOOL_PATHS.troubleshooting.en;
+
+const faqSchema = [
+	{
+		question: 'What is this error index for?',
+		answer: 'It lists every published smart-home error-code and troubleshooting article on the site, with links to full diagnosis steps.',
+	},
+	{
+		question: 'Are Zigbee and Home Assistant errors included?',
+		answer: 'Yes, along with Shelly, robot vacuum, educational robot and other device families in our catalog.',
+	},
+	{
+		question: 'How do I use the interactive catalog?',
+		answer: 'Open the troubleshooting catalog page to filter by brand, device type or error code when you know the exact code.',
+	},
+	{
+		question: 'Do fixes require cloud accounts?',
+		answer: 'Each article states whether the fix works locally; many Home Assistant steps stay on your LAN.',
+	},
+];
 ---
-<DomotiqueSectionIndexPage section="code-error" lang="en" />
+
+<EnPost
+	title={copy.title}
+	description={copy.description}
+	updated="19 December 2026"
+	lang="en"
+	faqSchema={faqSchema}
+	heroImage="/images/illustrations/home-assistant-zigbee2mqtt-ou-zha.webp"
+>
+	<section class="gt-answer">
+		<div class="gt-answer__body">
+			<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+			<p>
+				This page is the <strong>alphabetical index of error-code articles</strong> for smart home and educational
+				devices: each link opens a full write-up with symptoms, likely causes and documented fixes. Use the{' '}
+				<a href={withBase(catalogPath)}>interactive troubleshooting catalog</a> when you need filters by brand or code.
+			</p>
+		</div>
+		<figure class="gt-answer__media">
+			<img
+				src="/images/illustrations/home-assistant-zigbee2mqtt-ou-zha.webp"
+				alt="Home Assistant and Zigbee troubleshooting context"
+				width="960"
+				height="540"
+			/>
+		</figure>
+	</section>
+
+	<p>
+		<em>Last updated 19 December 2026.</em> Back to{' '}
+		<a href={withBase(hubPath)}>{copy.hubLabel}</a> or <a href={withBase('/en/smart-home/')}>smart home home</a>.
+	</p>
+
+	<p>{copy.lead}</p>
+
+	<h2>How to search efficiently</h2>
+	<p>
+		Start from the <strong>exact error string</strong> on the device app, the Home Assistant log or a Zigbee coordinator
+		trace. Open the matching article below and follow checks in order—most guides assume Home Assistant or the vendor app
+		still reachable on your network. If you only have a symptom (flashing LED, offline sensor), use the catalog filters
+		instead of scrolling the whole list.
+	</p>
+
+	<h2>What each article contains</h2>
+	<p>
+		Fiches include context (firmware, integration), safe reboot or re-pair steps, and when to stop before damaging
+		hardware. Educational robot codes cover mBot, Makeblock and classroom setups; vacuum and socket brands have separate
+		entries so you do not confuse a Shelly over-temperature with a Zigbee route failure.
+	</p>
+
+	<h2>Full index ({items.length} articles)</h2>
+	<ol class="section-index-list">
+		{items.map((item) => (
+			<li>
+				<a href={withBase(item.href)}>{item.title}</a>
+				{item.meta ? <span class="section-index-meta"> — {item.meta}</span> : null}
+			</li>
+		))}
+	</ol>
+
+	<p>
+		Missing a code? The catalog page may list draft entries:{' '}
+		<a href={withBase(catalogPath)}>{copy.hubLabel}</a>. Related hubs:{' '}
+		<a href={withBase('/en/smart-home/home-assistant/')}>Home Assistant guides</a>,{' '}
+		<a href={withBase('/en/smart-home/getting-started/')}>getting started</a>.
+	</p>
+
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+		<p>
+			<strong>Bookmark this index or the catalog</strong> before an integration fails at night. One correct article
+			beats random forum threads because each fiche is tied to a device family and tested wording.
+		</p>
+	</section>
+
+	<h2>Frequently asked questions</h2>
+
+	<h3>What is this error index for?</h3>
+	<p>It lists every published troubleshooting article with stable URLs for search and classroom support.</p>
+
+	<h3>Are Zigbee and Home Assistant errors included?</h3>
+	<p>Yes, alongside Shelly, vacuums and robots when documented on the site.</p>
+
+	<h3>How do I use the interactive catalog?</h3>
+	<p>
+		Open <a href={withBase(catalogPath)}>{copy.hubLabel}</a> and filter; return here for a plain alphabetical list.
+	</p>
+
+	<h3>Do fixes require cloud accounts?</h3>
+	<p>Each article says; many HA procedures stay local once the integration is installed.</p>
+</EnPost>

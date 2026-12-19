@@ -58,6 +58,30 @@ def inner(el):
 def strip_cid(h):
     return re.sub(r'\s+data-astro-cid-[\w-]+(="[^"]*")?', '', h)
 
+CHAPEAU_MIN = 60
+CHAPEAU_PAD = {
+    'fr': ' — guide pratique, tutoriels et comparatifs robots éducatifs sur robot-educatif.info.',
+    'en': ' — practical tutorials, projects and buying guides on robot-educatif.info.',
+    'uk': ' — practical tutorials, projects and buying guides on robot-educatif.info.',
+    'ca': ' — practical tutorials, projects and buying guides on robot-educatif.info.',
+    'de': ' — Praxis-Guides, Projekte und Kaufberatung zu Lernrobotern auf robot-educatif.info.',
+    'es': ' — guías prácticas, tutoriales y comparativas de robots educativos en robot-educatif.info.',
+    'it': ' — guide pratiche, tutorial e confronti sui robot educativi su robot-educatif.info.',
+    'nl': ' — praktische gidsen, tutorials en koopadvies over educatieve robots op robot-educatif.info.',
+}
+
+def chapeau_plain(text, lang='fr'):
+    t = WS.sub(' ', (text or '')).strip()
+    if len(t) >= CHAPEAU_MIN:
+        return t
+    if not t:
+        return ''
+    pad = CHAPEAU_PAD.get(lang, CHAPEAU_PAD['fr'])
+    combo = (t[:-1] + pad) if t.endswith('.') else (t + pad)
+    return combo if len(combo) >= CHAPEAU_MIN else (t + ' ' + combo)[:220].strip()
+
+BAD_READALSO_IMG = re.compile(r'authors/emmanuel|blog-placeholder|logo-a\.|favicon|pin-logo|\.svg(\?|$)', re.I)
+
 USED = set()
 def ic(name, cls=''):
     USED.add(name)
@@ -215,9 +239,13 @@ def readalso_html(seg, L, rep):
     if not cards: return None
     acs = ''
     for a in cards:
-        im = a.img; t = txt(a.select_one('.gt-readalso__title')); x = a.select_one('.gt-readalso__text')
-        cover = (f'<div class="ac-cover"><img src="{A(im["src"])}" alt="" width="1200" height="630" loading="lazy" decoding="async" data-nozoom></div>' if im is not None
-                 else f'<div class="ac-cover rxm-nocover" aria-hidden="true">{ic("i-robot")}</div>')
+        im = a.img
+        t_el = a.select_one('.gt-readalso__title') or a.select_one('h3')
+        t = txt(t_el)
+        x = a.select_one('.gt-readalso__text')
+        img_ok = im is not None and im.get('src') and not BAD_READALSO_IMG.search(im['src'])
+        cover = (f'<div class="ac-cover"><img src="{A(im["src"])}" alt="" width="1200" height="630" loading="lazy" decoding="async" data-nozoom></div>' if img_ok
+                 else f'<div class="ac-cover"><img src="/images/mascotte/b0t-idee.webp" alt="" width="1200" height="630" loading="lazy" decoding="async" data-nozoom></div>')
         acs += (f'<a class="ac" href="{A(a["href"])}">{cover}<div class="ac-body"><h3>{E(t)}</h3>' + (f'<p>{E(txt(x))}</p>' if x is not None else '') + '</div></a>')
     rel = soup.select_one('.gt-related')
     rl = ''
@@ -243,7 +271,8 @@ def share_html(soup, L):
     if cp is not None:
         sb += f'<button type="button" class="share-btn cp sbv__btn--copy" data-share-url="{A(cp.get("data-share-url", ""))}" data-copied="{A(cp.get("data-copied", ""))}" aria-label="{A(cp.get("aria-label", ""))}">{ic("i-link")}<span>{E(txt(cp))}</span></button>'
     title = sbv.get('aria-label') or L['share']
-    fol = soup.select_one('aside.follow-block'); folh = ''
+    row = soup.select_one('.gt-engage__row') or soup
+    fol = row.select_one('aside.follow-block') or soup.select_one('aside.follow-block'); folh = ''
     if fol is not None:
         fcls = {'youtube': 'yt', 'pinterest': 'pi', 'facebook': 'fb'}; ficn = {'youtube': 'i-play', 'pinterest': 'i-pi', 'facebook': 'i-fb'}
         fl = ''
@@ -603,8 +632,12 @@ def tf_gt(s, url, L, rep):
     prose = wrap.find('div', class_='gt-prose', recursive=False)
     if hero is None or (prose is None and gb is None): raise Skip('gabarit guide sans hero ou prose')
     if gb is not None and prose is not None: raise Skip('gabarit guide : gt-body et gt-prose au même niveau')
+    def _is_breadcrumb(el):
+        cl = el.get('class', [])
+        return el.name in ('nav', 'div') and 'gt-breadcrumb' in cl
+
     unknown = [c for c in wrap.find_all(recursive=False) if not (
-        c.name == 'nav' and 'gt-breadcrumb' in c.get('class', []) or c is hero or c is prose or c is gb or
+        _is_breadcrumb(c) or c is hero or c is prose or c is gb or
         (c.name == 'div' and set(c.get('class', [])) & {'gt-before', 'gt-after'}) or
         (c.name == 'section' and set(c.get('class', [])) & {'gt-readalso', 'gt-engage'}))]
     if unknown:
@@ -617,7 +650,13 @@ def tf_gt(s, url, L, rep):
     h1 = hero.select_one('h1')
     lede = hero.select_one('.gt-lede, .gt-lede-pill')   # gabarit « refonte » (hero à bandes) : chapeau en pilule
     by = byline_html(hero)
-    head = (f'<div class="ph-head" role="banner"><div class="ttl"><h1>{inner(h1)}</h1>' + (f'<span class="sub">{inner(lede)}</span>' if lede is not None and txt(lede) else '') +
+    subh = ''
+    if lede is not None and txt(lede):
+        lang_seg = L.get('_lang', 'fr')
+        sub_plain = chapeau_plain(txt(lede), lang_seg)
+        sub_body = inner(lede) if len(WS.sub(' ', txt(lede))) >= CHAPEAU_MIN else E(sub_plain)
+        subh = f'<span class="sub">{sub_body}</span>'
+    head = (f'<div class="ph-head" role="banner"><div class="ttl"><h1>{inner(h1)}</h1>' + subh +
             (f'<div class="by">{by}</div>' if by else '') + '</div></div>')
     meta = hero.select_one('.gt-meta')
     badge = hero.select_one('.category-badge')
@@ -685,7 +724,7 @@ def tf_gt(s, url, L, rep):
         tochtml = (f'<div class="atoc-wrap"><button class="atoc-tog" type="button" aria-expanded="false">{E(L["toc_tog"])}</button><nav class="atoc" aria-label="{A(L["toc_tog"])}"><p>{E(toc_title)}</p>' +
                    ''.join(f'<a href="#{A(i)}"{" class=active" if n == 0 else ""}>{E(t)}</a>' for n, (i, t) in enumerate(toc_links)) + '</nav></div>')
         rep['blocs'].append('C3')
-    bc = wrap.select_one('nav.gt-breadcrumb')
+    bc = wrap.select_one('nav.gt-breadcrumb') or wrap.select_one('div.gt-breadcrumb')
     before = wrap.select_one('div.gt-before')
     others = ''.join(str(c) for c in unknown if isinstance(c, Tag))
     new = (f'<div class="gt-wrap rxm-wrap">{str(bc) if bc is not None else ""}{head}{metah}{hscripts}'
