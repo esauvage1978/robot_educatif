@@ -37,6 +37,10 @@ const HUB_SEGMENT_IMAGES = [
 	{ test: /tableau-raspberry-hat|raspberry-hat/i, image: '/images/products/raspberry-pi-5-4gb.webp' },
 	{ test: /porte-garage|garage-door|garagentor|puerta-garaje|porta-garage/i, image: '/images/domotique/porte-garage-nodon-homey/nodon-sin-4-1-20-produit.webp' },
 	{ test: /projets-esp32-domotique|esp32-smart-home-project|esp32-smart-home-projekt|progetti-esp32|proyectos-esp32/i, image: '/images/products/esp32-c6-devkitc.webp' },
+	{
+		test: /generateur-projet-esp32-bom|esp32-project-bom-generator|esp32-projekt-stueckliste|generador-proyecto-esp32-bom|generatore-progetto-esp32-bom/i,
+		image: '/images/products/esp32-c6-devkitc.webp',
+	},
 ];
 
 const ROBOT_TOOL_IMAGES = {

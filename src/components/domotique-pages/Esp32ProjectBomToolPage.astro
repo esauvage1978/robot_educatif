@@ -1,0 +1,30 @@
+---
+import DomotiqueToolLayout from '../../layouts/DomotiqueToolLayout.astro';
+import Esp32ProjectBomGeneratorContent from './Esp32ProjectBomGeneratorContent.astro';
+import { ESP32_BOM_PATHS, ESP32_BOM_PAGE } from '../../data/esp32ProjectGenerator.mjs';
+
+interface Props {
+	lang: 'fr' | 'en' | 'uk' | 'ca' | 'de' | 'it' | 'es' | 'nl';
+	hubLabel: string;
+}
+
+const { lang, hubLabel } = Astro.props;
+const articlePath = ESP32_BOM_PATHS[lang];
+const meta = ESP32_BOM_PAGE[lang] ?? ESP32_BOM_PAGE.fr;
+const pubDate = new Date('2026-12-19T00:00:00Z');
+const updatedDate = new Date('2026-12-19T12:00:00+01:00');
+---
+
+<DomotiqueToolLayout
+	title={meta.title}
+	description={meta.description}
+	{lang}
+	{pubDate}
+	{updatedDate}
+	{articlePath}
+	{hubLabel}
+	guideTemplateStyle={true}
+	image="/images/products/esp32-c6-devkitc.webp"
+>
+	<Esp32ProjectBomGeneratorContent {lang} />
+</DomotiqueToolLayout>

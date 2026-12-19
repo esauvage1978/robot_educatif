@@ -98,7 +98,7 @@ def apply(html_path: str) -> None:
 
     # ---- 2. Conclusion → carte catalogue + titre st
     m = re.search(
-        r'<section aria-labelledby="gsc-intent-conclusion-title" class="gsc-intent-conclusion"[^>]*>.*?</section>',
+        r'<section aria-labelledby="gsc-intent-conclusion-title" class="[^"]*gsc-intent-conclusion[^"]*"[^>]*>.*?</section>',
         s,
         re.S,
     )
