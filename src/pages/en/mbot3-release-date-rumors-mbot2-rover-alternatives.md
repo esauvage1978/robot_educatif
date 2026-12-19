@@ -17,8 +17,6 @@ faqSchema:
 
 *Affiliate disclosure: Amazon links on this page may earn us a commission at no extra cost to you. Prices change often—check the retailer before buying.*
 
-> **Direct answer (October 2026)** — **As of 28 October 2026**, Makeblock **has not announced any mBot3** with a confirmed release date—invest in **mBot2** or **mBot2 Rover** if you already use CyberPi, or use our [robot guide](/en/best-programmable-robot-for-kids/).
-
 <section class="gt-answer">
 <div class="gt-answer__body"><h2 id="cat-answer">The answer in 30 seconds</h2><p>**No confirmed mBot3** from Makeblock as of 19 December 2026. Buy **mBot2** or add **Rover** on CyberPi instead of waiting on rumors.</p></div>
 <figure class="gt-answer__media"><img src="/images/products/mbot2.webp" alt="mBot2" width="1200" height="800" loading="eager" decoding="async" /></figure>
@@ -52,9 +50,7 @@ faqSchema:
 <tr><td>mBot classic</td><td>≈ $95</td><td><a href="/go/az-us-d15f4ee758/">→</a></td></tr>
 </tbody></table></div>
 
-**As of 28 October 2026, Makeblock has not announced any mBot3 with a confirmed release date.**
-
-Teacher forums and a few resellers mention an « mBot3 » for **2027**, with no Makeblock product sheet or dedicated mBlock device profile. Makeblock's public roadmap instead pushes **mBot2** and the **mBot2 Rover** add-on (off-road chassis for an existing CyberPi).
+Teacher forums and a few resellers mention an « mBot3 » for **2027**, with no Makeblock product sheet or dedicated mBlock device profile. Makeblock's public roadmap instead pushes **mBot2** (CyberPi, Python, mBuild bus) and the **mBot2 Rover** add-on — off-road tracks that reuse the same brain, not a new generation.
 
 ## Why Rover fills the mBot3 gap
 
@@ -70,7 +66,7 @@ Teacher forums and a few resellers mention an « mBot3 » for **2027**, with no 
 
 Use our [programmable robot guide](/en/best-programmable-robot-for-kids/) by age.
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><p>Do not delay class or Christmas on mBot3 rumors — **mBot2** is the documented platform; add **Rover** for terrain projects.</p></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><p>Buy **mBot2** (ASIN B0919F9CKS) for the documented **mBlock + Python** line; add **Rover** for outdoor traction without replacing CyberPi. **mBot Ranger** remains a separate **RJ25 / 3-in-1** line — not mBot2 accessories. Use our [programmable robot guide](/en/best-programmable-robot-for-kids/) if the child is under 10.</p></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Is there an mBot3 release date?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No official date from Makeblock as of December 2026.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Does Rover replace mBot3?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>It extends mBot2 off-road without a new brain.</p></div></details>

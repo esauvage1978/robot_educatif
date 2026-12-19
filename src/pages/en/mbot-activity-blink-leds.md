@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "mBot program: blink the RGB LEDs (mBlock)"
 description: "Three mBlock activities on mBot RGB LEDs: alternate red blink, RGB cycle, and fade with variables. Upload mode, checks, and troubleshooting."
-updated: "31 October 2026"
+updated: "19 December 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
   - question: "How do I make the mBot LEDs blink in mBlock?"
@@ -23,8 +23,6 @@ faqSchema:
 </section>
 
 Some links on this page are affiliate links (Amazon.com for this English edition). If you buy through them, we may earn a commission at no extra cost to you.
-
-> **Direct answer (October 2026)** — In **mBlock 5** (Makeblock’s block software, close to **Scratch**), stack a **start** event, a **loop**, **RGB LED** blocks and **wait** to alternate colours on the **classic mBot**; **upload** in **Upload** mode if the robot must blink **without the USB cable**.
 
 The [Makeblock mBot educational robot](/en/mbot-my-first-educational-robot/) has **two RGB LEDs** on the **mCore** board — the **main control board** of the robot (microcontroller, power and motor/sensor connectors). Each LED is a **light-emitting diode (LED)** that mixes **red, green and blue** (**RGB**: *Red, Green, Blue*). This session offers **three short programs**: alternate red blink, red / green / blue cycle, then a **progressive fade** with a **variable** (a value stored in your script). A good follow-up to [your first mBot program](/en/first-mbot-program/) or our [one-hour project ideas](/en/mbot-one-hour-project-ideas/).
 
@@ -166,8 +164,6 @@ Then similar loops with `(0, intensity, 0)` and `(0, 0, intensity)`. Export as `
 
 Avoid copying the same logic three times: create a **custom block** with step size, wait time, and colour index (**0** = red, **1** = green, **2** = blue). Easier to maintain in larger projects such as our [10 free mBot classroom projects](/en/10-free-mbot-classroom-projects/).
 
-To conclude: you **practised** RGB LEDs and used **loops**, **variables**, and optional **custom blocks** in mBlock.
-
 ## 5. Checks and troubleshooting
 
 | Issue | Common cause | Fix |
@@ -208,4 +204,4 @@ Send **0, 0, 0** explicitly; the robot does not clear the previous colour by its
 - [Intrusion detector](/en/mbot-activity-intrusion-detector/)
 - [Which mBlock software to choose?](/en/mblock-software-which-to-choose/)
 
-*Emmanuel Sauvage — updated 31 October 2026.*
+*Emmanuel Sauvage — updated 19 December 2026.* Classic **mBot** only (mCore RGB LEDs); mBot2 uses CyberPi lighting blocks with different names in mBlock.

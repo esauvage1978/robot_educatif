@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "mBot ultrasonic sensor (2/4): parking radar in bands"
 description: "mBot parking radar, part 2: three ultrasonic zones, silence past 70 cm, then a beep every 1 second and every 0.25 seconds in a guided mBlock activity."
-updated: "2 November 2026"
+updated: "19 December 2026"
 faqSchema:
   - question: "The sensor always shows 0 cm. What should I check?"
     answer: "Check the RJ25 plug, move anything stuck against the sensor horns, test in mBlock Live mode, then upload again."
@@ -19,17 +19,11 @@ faqSchema:
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/categorie/mbot/">mBot activities</a> · Ultrasonic sensor series (2/4)</nav>
 
-> **Direct answer (November 2026)** — With the **ultrasonic sensor** plugged into the mBot **RJ25** port, program **three zones**: beyond **70 cm**, silence; between **35 and 70 cm**, one beep every **1 s**; below **35 cm**, one beep every **0.25 s**. You reuse the `distance_cm` variable from [part 1](/en/mbot-ultrasonic-1-measure-distance/) and add **`wait`** blocks so the rhythm holds.
-
-This lesson is part of the [mBot activities](/categorie/mbot/) hub and the [ultrasonic sensor series](/en/mbot-ultrasonic-1-measure-distance/) (episode 2 of 4). If you are new to mBlock, see [My first mBot robot](/en/mbot-my-first-educational-robot/) and the [mBot vs mBot2 comparison](/en/mbot-vs-mbot2/).
+Episode **2/4** — needs `distance_cm` from [part 1](/en/mbot-ultrasonic-1-measure-distance/). Thresholds **70 cm** and **35 cm** match a arm’s-length “parking” demo; each beep branch must include its own **`wait`** (1 s / 0.25 s) or the loop spams notes. **mBot2** uses the same logic but **mBuild** ultrasonic blocks once you select the mBot2 device in mBlock.
 
 ![Makeblock mBot with the ultrasonic sensor on the front port](/images/products/mbot.webp)
 
-*Product photo: the ultrasonic sensor plugs into the ultrasonic connector on the mBot chassis (cable included in the kit).*
-
-![mBlock interface — ultrasonic sensor blocks and conditions](/images/products/mbot2.webp)
-
-*In mBlock 5, find the blocks “ultrasonic sensor distance in cm,” “if … then,” and “play note” in the mBot category.*
+*Ultrasonic on the mBot RJ25 ultrasonic port (cable in the kit).*
 
 <aside class="article-callout" role="note">
 <p><strong>Learning goal</strong></p>
@@ -151,7 +145,7 @@ In activity 3, you keep the radar idea, but instead of 2 fixed rates (1 s / 0.25
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
-<p>Keep the key steps from this guide and check today’s price on the retailer page before you buy.</p>
+<p>When beeps switch at 70 cm and 35 cm with a book on wheels, open <a href="/en/mbot-ultrasonic-3-parking-sensor/">episode 3</a> for a continuous beep rate tied to distance.</p>
 </section>
 
 ## Quick FAQ

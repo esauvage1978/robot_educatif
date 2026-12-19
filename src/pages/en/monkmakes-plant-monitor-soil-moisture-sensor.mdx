@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
 description: "The MonkMakes Plant Monitor measures soil moisture, air humidity and temperature and answers over UART. My readings on a dragon tree: 21% before watering, 100% right after."
-updated: "11 December 2026"
+updated: "19 December 2026"
 shareTitle: "MonkMakes Plant Monitor: soil moisture goes from 21% to 100% when watered"
 shareDescription: "How the Plant Monitor talks over serial, and what it really measures in a dragon tree's pot."
 heroImage: "/images/blog/plant-monitor-esp32/sonde-plant-monitor-dans-le-pot.webp"
@@ -33,7 +33,7 @@ export const Fig = ({ n, alt, cap }) => (
 
 *Also available in [French](/capteur-humidite-sol-monkmakes-plant-monitor/).*
 
-After [unboxing the MonkMakes modules](/en/monkmakes-plant-monitor-unboxing/), time for the test: I pushed the **Plant Monitor** into the pot of my office dragon tree to know when to water it. Here is how it communicates and what it measured on 11 December 2026.
+After [unboxing the MonkMakes modules](/en/monkmakes-plant-monitor-unboxing/), I pushed the **Plant Monitor** capacitive probe into my office dragon tree. It needs a **host** (ESP32, micro:bit, etc.) — readings are **UART 9600 8N1**, not I²C. Here is the command set and what it measured on 11 December 2026 (re-checked 19 December 2026).
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
@@ -93,7 +93,7 @@ To receive these readings on my **Homey Pro**, I connected the Plant Monitor to 
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
-<div class="rx"><article class="cmp-c v"><div class="feat"><p>The Plant Monitor delivers clear UART readings and reacts sharply to watering — value comes once wired to ESPHome or Homey with a tuned threshold.</p></div></article></div>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Worth it for <strong>smart-home tinkerers</strong> who already run ESP32 + ESPHome or Homey: poll <code>j</code> every 10 s and alert when soil moisture stays under <strong>15%</strong> for a day — not as a stand-alone toy for kids (no onboard display without your host code).</p></div></article></div>
 </section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">FAQ</h2>

@@ -133,7 +133,7 @@ For coding age: [At what age to start programming (French guide)](/programmation
 - The **best** kit is the one that **leaves the box** regularly.
 - If your child refuses “build before code”, a heavy **LEGO** set can frustrate; conversely, a **brick fan** may find the **mBot** visually “too fixed”.
 
-For a wider panorama: [which educational robot in 2026](/en/best-educational-robot-2026/).
+**LEGO SPIKE Prime** left the official LEGO shop **30 June 2026** — new buyers hunt reseller stock or switch to **mBot2** for a similar block-to-Python path. **mBot** undercuts both on entry price but does not rebuild like Technic. Wider panorama: [best educational robot 2026](/en/best-educational-robot-2026/).
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Our conclusion</h2>

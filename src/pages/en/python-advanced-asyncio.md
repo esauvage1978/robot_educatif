@@ -332,7 +332,3 @@ asyncio.run(main())</code></pre>
 <details class="gt-fold gt-fold--faq"><summary>When is gather the right tool?</summary><p>When several coroutines can wait together and you need every result (or explicit exception handling).</p></details>
 <details class="gt-fold gt-fold--faq"><summary>Where do I start a program?</summary><p>One synchronous <code>main</code> that calls <code>asyncio.run(async_main())</code>—do not nest multiple runs.</p></details>
 </section>
-
-## Amazon
-
-Check today's price on Amazon (Python asyncio)
