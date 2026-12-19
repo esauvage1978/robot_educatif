@@ -1,9 +1,18 @@
 ---
 title: "Puissance 4 en Python (1/6) — cahier des charges et grille"
-description: "Console, constantes 6×7, nouvelle_grille et grille_pleine ; script .py telechargeable identique au code du chapitre."
+description: "Puissance 4 en Python (1/6) : grille 6×7, constantes, nouvelle_grille et grille_pleine — script console téléchargeable, identique au chapitre."
 pubDate: 2026-03-29
 updatedDate: "2026-11-02"
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
+heroImage: "../../assets/lot10/puissance4-ch1-terminal-output.webp"
+faqSchema:
+  - question: "Quelles dimensions pour la grille Puissance 4 en console ?"
+    answer: "6 lignes et 7 colonnes : le standard du jeu ; les jetons tombent par gravité dans chaque colonne."
+  - question: "Que doit contenir nouvelle_grille() au chapitre 1 ?"
+    answer: "Une liste de 6 lignes, chaque ligne 7 cases vides avant tout coup joué."
+  - question: "À quoi sert grille_pleine() dès le premier script ?"
+    answer: "Elle retourne True quand aucune case vide ne reste — base du match nul au chapitre 5."
+  - question: "Faut-il déjà détecter quatre alignés dans le chapitre 1 ?"
+    answer: "Non : ce chapitre pose constantes et structure ; la victoire arrive au chapitre 4."
 series: Puissance 4
 seriesOrder: 1
 tags: ["Python", "Programmation", "Projet"]
@@ -18,6 +27,26 @@ categories:
   - "Puissance 4"
   - "Projet"
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p>On initialise le <strong>Puissance 4</strong> console : grille <strong>6×7</strong>, <strong>nouvelle_grille()</strong> et <strong>grille_pleine()</strong> — le script du chapitre 1 pose les fondations sans jouer encore.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/python-puissance-4-1-cahier-grille.webp" alt="Puissance 4 Python — grille 6×7" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant de coder</h2>
+<p class="gt-section-intro">Série Puissance 4 (1/6) : quatre constantes à figer.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Prérequis</h3><p class="gt-point__text">Listes 2D et boucles for du parcours Python.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Index</h3><p class="gt-point__text">Convention ligne 0 haut ou bas : gardez-la sur six chapitres.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Symboles</h3><p class="gt-point__text">Deux jetons X/O et une case vide lisible.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Téléchargement</h3><p class="gt-point__text">Comparez au puissance4_chapitre_01.py officiel.</p></div>
+</div>
+</section>
+
 Le **Puissance 4** se joue sur une grille **6 lignes × 7 colonnes** : les jetons tombent dans une colonne jusqu’à la case libre la plus basse. Le premier qui aligne **quatre** pions (horizontal, vertical, diagonal) gagne.
 
 > **Série Puissance 4 (1/6)** — [Sommaire](/programmation/puissance-4/) · suite : [Partie 2 — affichage](/python-puissance-4-2-affichage-gravite/)
@@ -136,3 +165,30 @@ if __name__ == "__main__":
 ## Suite
 
 [Partie 2 — Afficher la grille et faire tomber un jeton](/python-puissance-4-2-affichage-gravite/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Le chapitre 1 ancre dimensions et structure sans se précipiter sur la victoire. Validez LIGNES et COLONNES, puis enchaînez l’affichage en partie 2.</p>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Quelles dimensions pour la grille Puissance 4 en console ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>6 lignes × 7 colonnes avec gravité par colonne.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Que doit contenir nouvelle_grille() au chapitre 1 ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Six lignes de sept cases vides.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">À quoi sert grille_pleine() dès le premier script ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Base du match nul au chapitre 5.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Faut-il déjà détecter quatre alignés dans le chapitre 1 ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Non : victoire au chapitre 4.</p></div>
+</details>
+</div>
+</section>

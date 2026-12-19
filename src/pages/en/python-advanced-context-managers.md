@@ -2,15 +2,40 @@
 layout: ../../layouts/EnPost.astro
 title: "Advanced Python: context managers and contextlib"
 description: "Use with, __enter__, __exit__, contextmanager, suppress, and ExitStack in Python, with references and 20 exercises that include collapsible solutions."
-updated: "29 March 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/illustrations/python-av-context-managers.webp"
 faqSchema:
   - question: "What does the with statement guarantee?"
     answer: "The resource is released even when the block raises an exception. That is the context-manager protocol."
   - question: "What happens if __exit__ returns True?"
     answer: "The exception is swallowed. That is rare, and you should document it when you do it."
+  - question: "When should I use contextlib.contextmanager?"
+    answer: "For short functional managers: setup before yield, cleanup after—less boilerplate than a full class with __enter__ and __exit__."
+  - question: "What is ExitStack for?"
+    answer: "It manages a dynamic list of context managers—useful when the number of files or locks is not known until runtime."
 ---
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p><code>with</code> calls <code>__enter__</code> and <code>__exit__</code> so files, locks, and connections close even on errors. Implement managers as a <strong>class</strong> or with <code>@contextmanager</code> and <code>yield</code>; use <code>suppress</code>, <code>closing</code>, and <code>ExitStack</code> from <strong>contextlib</strong> for common patterns.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/python-av-context-managers.webp" alt="Python with statement and context manager protocol" width="960" height="540" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Context manager checklist</h2>
+<ul>
+<li><strong>Files:</strong> always <code>with open(..., encoding="utf-8")</code>—never rely on GC to close handles.</li>
+<li><strong>Classes:</strong> <code>__enter__</code> returns the resource; <code>__exit__</code> cleans up and may return <code>True</code> to swallow exceptions (document if you do).</li>
+<li><strong>Generators:</strong> <code>@contextmanager</code> — code before <code>yield</code> is enter, after is exit.</li>
+<li><strong>Many resources:</strong> <code>ExitStack</code> when the count is dynamic.</li>
+<li><strong>Next topic:</strong> <a href="/en/python-advanced-asyncio/">asyncio</a> for non-blocking I/O after these exercises.</li>
+</ul>
+</section>
 
 The **`with`** statement guarantees that a **resource** (a file, a lock, a connection) is **released** cleanly, even if a **block** raises an exception. That is the **context manager protocol**. You can implement it as a **class** (`__enter__` / `__exit__`) or in a **functional** style with **`contextlib.contextmanager`** and **`yield`**.
 
@@ -321,6 +346,19 @@ def atomic_write(path: Path):
 ## Next in the track
 
 [asyncio: structured concurrency](/en/python-advanced-asyncio/): `async` / `await` and the event loop.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Write one class-based manager and one <code>@contextmanager</code> manager by hand—after that, default to <code>with</code> for every file and lock in later projects so teardown stays automatic when learners add exceptions.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">Questions readers ask</h2>
+<details class="gt-fold gt-fold--faq"><summary>What does with guarantee?</summary><p><code>__exit__</code> still runs if the block raises—resources should close reliably.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>When does __exit__ returning True matter?</summary><p>It suppresses the exception—use sparingly and comment why.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Class or @contextmanager?</summary><p>Classes for reusable types with state; <code>contextmanager</code> for quick setup/teardown functions.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Why ExitStack?</summary><p>When you open a variable number of files or locks in one function and must pop them all in reverse order.</p></details>
+</section>
 
 ## Amazon
 

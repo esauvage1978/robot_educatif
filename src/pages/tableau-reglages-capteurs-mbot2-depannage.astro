@@ -1,11 +1,30 @@
 ---
 import RobotToolLayout from '../layouts/RobotToolLayout.astro';
 import MbotSensorCalibrationTable from '../components/MbotSensorCalibrationTable.astro';
+import FollowBlock from '../components/FollowBlock.astro';
 import { SENSOR_CALIB_PAGE } from '../data/mbotSensorCalibration.mjs';
 import { withBase } from '../lib/siteUrl';
 
 const pubDate = new Date('2026-10-24T00:00:00Z');
 const updatedDate = new Date('2026-11-17T00:00:00Z');
+const hero = withBase('/images/products/mbot2.webp');
+const faqSchema = [
+	{
+		question: 'Par quel capteur commencer le réglage ?',
+		answer:
+			'Commencez par le symptôme visible (ligne qui dérape, ultrason bloqué, gyro qui dérive) et filtrez le tableau ; le suiveur Quad RGB et l’ultrason sont les plus fréquents en classe.',
+	},
+	{
+		question: 'Faut-il recalibrer après chaque cours ?',
+		answer:
+			'Non, si le tapis est propre et la batterie chargée. Recalibrez après changement de sol, poussière sur les optiques ou mise à jour firmware mBlock.',
+	},
+	{
+		question: 'mBot et mBot2 utilisent-ils les mêmes réglages ?',
+		answer:
+			'Non : le gyro et le Quad RGB concernent surtout mBot2/CyberPi ; l’ultrason RJ25 reste proche du mBot classique. Filtrez la colonne robot avant d’appliquer les seuils.',
+	},
+];
 ---
 
 <RobotToolLayout
@@ -16,7 +35,51 @@ const updatedDate = new Date('2026-11-17T00:00:00Z');
 	articlePath="/tableau-reglages-capteurs-mbot2-depannage/"
 	hubLabel="mBot & capteurs"
 	hubPath="/accessoires-mbot-par-ou-commencer/"
+	heroImage={hero}
+	faqSchema={faqSchema}
 >
+	<figure class="ans-i" style="margin:0 0 1.25rem;">
+		<img
+			src={hero}
+			alt="mBot2 Makeblock — capteurs à régler dans mBlock"
+			width="1200"
+			height="900"
+			loading="eager"
+			decoding="async"
+			style="max-width:100%;height:auto;border-radius:12px;"
+		/>
+	</figure>
+	<section class="gt-answer">
+		<div class="gt-answer__body">
+			<h2 id="cat-answer">La réponse en 30 secondes</h2>
+			<p>
+				Ce <strong>tableau interactif</strong> liste réglages et dépannage pour ligne Quad RGB, ultrason, gyro CyberPi et lumière sur <strong>mBot</strong> et <strong>mBot2</strong>. Filtrez par capteur, lisez seuils mBlock et vérifiez batterie et tapis avant de changer le matériel.
+			</p>
+		</div>
+		<figure class="gt-answer__media">
+			<img src={hero} alt="mBot2 Makeblock — capteurs réglables dans mBlock" width="960" height="720" loading="eager" decoding="async" />
+		</figure>
+	</section>
+	<section class="gt-points" aria-labelledby="gt-points-title">
+		<h2 id="gt-points-title" class="gt-h2">À vérifier avant d’étalonner</h2>
+		<div class="gt-points__grid">
+			<div class="gt-point">
+				<span class="gt-point__icon" aria-hidden="true">✓</span>
+				<h3 class="gt-point__title">Batterie</h3>
+				<p class="gt-point__text">AA ou pack chargé : un robot lent fausse les lectures ultrason et gyro.</p>
+			</div>
+			<div class="gt-point">
+				<span class="gt-point__icon" aria-hidden="true">⚠</span>
+				<h3 class="gt-point__title">Surface</h3>
+				<p class="gt-point__text">Tapis propre, ligne contrastée ; poussière sur le Quad RGB fausse le suiveur.</p>
+			</div>
+			<div class="gt-point">
+				<span class="gt-point__icon" aria-hidden="true">ℹ</span>
+				<h3 class="gt-point__title">Profil mBlock</h3>
+				<p class="gt-point__text">Choisissez mBot ou mBot2/CyberPi dans Périphériques avant d’ouvrir les blocs capteurs.</p>
+			</div>
+		</div>
+	</section>
 	<p>{SENSOR_CALIB_PAGE.intro}</p>
 	<p><small>Mis à jour le <time datetime="2026-11-17">17 novembre 2026</time>.</small></p>
 	<figure>
@@ -31,4 +94,45 @@ const updatedDate = new Date('2026-11-17T00:00:00Z');
 		· <a href={withBase('/compatibilite-makeblock/')}>compatibilité accessoires</a>
 		. Matériel : <a href={withBase('/go/az-fr-1d10774f85/')} rel="sponsored nofollow noopener">mBot Makeblock sur Amazon</a> (partenaire).
 	</p>
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+		<p>
+			Un capteur « mort » est souvent un <strong>seuil</strong> ou un <strong>profil robot</strong> incorrect. Utilisez le filtre, appliquez la ligne du tableau sur tapis propre, puis ne remplacez le module qu’après un test USB et firmware à jour.
+		</p>
+	</section>
+	<section class="gt-faq" aria-labelledby="gt-faq-title">
+		<h2 id="gt-faq-title">Questions fréquentes</h2>
+		{faqSchema.map((item) => (
+			<details class="gt-fold gt-fold--faq">
+				<summary><span class="gt-fold__label">{item.question}</span></summary>
+				<div class="gt-fold__answer"><p>{item.answer}</p></div>
+			</details>
+		))}
+	</section>
+	<section class="gt-readalso" aria-labelledby="gt-readalso-title">
+		<h2 id="gt-readalso-title">À lire aussi</h2>
+		<ul class="gt-readalso__grid">
+			<li>
+				<a class="gt-readalso__card" href={withBase('/mblock-depannage-codes-erreurs-mbot-arduino/')}>
+					<img src={withBase('/images/products/mbot2.webp')} alt="" width="640" height="360" loading="lazy" decoding="async" />
+					<h3>Dépannage mBlock mBot</h3>
+				</a>
+			</li>
+			<li>
+				<a class="gt-readalso__card" href={withBase('/serie-capteur-ultrason-mbot-1-brancher-test-mesure/')}>
+					<img src={withBase('/images/products/mbot2.webp')} alt="" width="640" height="360" loading="lazy" decoding="async" />
+					<h3>Série capteur ultrason mBot</h3>
+				</a>
+			</li>
+			<li>
+				<a class="gt-readalso__card" href={withBase('/accessoires-mbot-par-ou-commencer/')}>
+					<img src={withBase('/images/schemas/mbot2-capteurs.svg')} alt="" width="640" height="360" loading="lazy" decoding="async" />
+					<h3>Accessoires mBot</h3>
+				</a>
+			</li>
+		</ul>
+	</section>
+	<aside class="rx-follow">
+		<FollowBlock lang="fr" />
+	</aside>
 </RobotToolLayout>

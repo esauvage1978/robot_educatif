@@ -16,7 +16,36 @@ categories:
   - "Programmation"
   - "Tutoriel"
   - "Avancé"
+heroImage: "../../assets/lot2/python-input-console.webp"
+faqSchema:
+  - question: "Pourquoi préférer with open() à open() puis close() ?"
+    answer: "with appelle close() même si une exception survient dans le bloc. Sans with, un crash peut laisser un fichier ouvert ou un verrou actif."
+  - question: "Que doit retourner __enter__ et que faire dans __exit__ ?"
+    answer: "__enter__ fournit la ressource utilisée dans le bloc ; __exit__ libère et peut absorber ou relayer l’exception selon le type d’erreur."
+  - question: "À quoi sert contextlib.contextmanager ?"
+    answer: "Il transforme une fonction avec un yield en gestionnaire de contexte sans écrire une classe complète — pratique pour timers ou verrous légers."
+  - question: "ExitStack ou plusieurs with imbriqués ?"
+    answer: "ExitStack regroupe plusieurs ressources dynamiques ; les with imbriqués restent lisibles pour deux ou trois fichiers fixes."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p>Le mot-clé <strong>with</strong> ouvre une ressource et la libère toujours via <strong>__enter__</strong> / <strong>__exit__</strong> ou <strong>contextmanager</strong>. Fichiers et verrous deviennent sûrs même en cas d’exception.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/python-av-context-managers.webp" alt="Python avancé — gestionnaires de contexte with" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant de coder</h2>
+<p class="gt-section-intro">Context managers : quatre habitudes avant les exercices.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Prérequis</h3><p class="gt-point__text">Fichiers, exceptions et décorateurs de la leçon précédente.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Exceptions</h3><p class="gt-point__text">Testez un raise dans le bloc pour voir le nettoyage dans __exit__.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">yield unique</h3><p class="gt-point__text">Avec @contextmanager, un seul yield sépare setup et teardown.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">stdlib</h3><p class="gt-point__text">Réutilisez contextlib.suppress avant un with maison.</p></div>
+</div>
+</section>
 
 L’instruction **`with`** garantit qu’une **ressource** (fichier, verrou, connexion) est **libérée** proprement, même si un **bloc** lève une exception : c’est le **protocole des gestionnaires de contexte**. Tu peux l’implémenter en **classe** (`__enter__` / `__exit__`) ou de façon **fonctionnelle** avec **`contextlib.contextmanager`** et **`yield`**.
 
@@ -327,6 +356,33 @@ def atomic_write(path: Path):
 ## Suite du parcours
 
 [asyncio : concurrence structurée](/python-av-asyncio/) : `async` / `await` et boucle d’événements.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Les context managers garantissent la libération des ressources : maîtrisez with et contextmanager avant asyncio et le projet Journal CLI.</p>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Pourquoi préférer with open() à open() puis close() ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>with appelle close() même si une exception survient dans le bloc.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Que doit retourner __enter__ et que faire dans __exit__ ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>__enter__ fournit la ressource ; __exit__ libère et gère l’exception.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">À quoi sert contextlib.contextmanager ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Transforme une fonction avec yield en gestionnaire sans classe.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">ExitStack ou plusieurs with imbriqués ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>ExitStack pour ressources dynamiques ; with imbriqués pour peu de fichiers.</p></div>
+</details>
+</div>
+</section>
 
 ## Amazon (partenaire)
 

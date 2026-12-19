@@ -1,8 +1,18 @@
 ---
 title: "Bataille navale Python (1/6) : cahier charges données"
-description: "Règles simplifiées, taille de grille, tailles des navires, et choix des structures : grille 2D, listes de cases."
+description: "Bataille navale Python (1/6) : règles simplifiées, grille 10×10, tailles des navires et structures de données — cahier des charges avant le code."
 pubDate: 2026-03-29
 updatedDate: "2026-10-13"
+heroImage: "../../assets/lot2/python-input-console.webp"
+faqSchema:
+  - question: "Quelle taille de grille pour cette bataille navale console ?"
+    answer: "10×10 cases, colonnes A–J et lignes 1–10 : assez grande pour cinq navires sans rallonger chaque partie à l’infini."
+  - question: "Combien de navires et quelles longueurs ?"
+    answer: "Cinq bateaux : longueurs 5, 4, 3, 3 et 2 cases — à placer sans chevauchement en partie 3."
+  - question: "Liste de listes ou autre structure pour la mer ?"
+    answer: "Une grille 2D de caractères (~ eau, X bateau) reste lisible à l’affichage console."
+  - question: "Faut-il deux grilles par joueur ?"
+    answer: "Oui : une grille défense et une grille radar pour les tirs — détaillé en chapitre 2."
 series: Bataille navale
 seriesOrder: 1
 tags: ["Python", "Programmation", "Projet"]
@@ -17,6 +27,26 @@ categories:
   - "Bataille navale"
   - "Projet"
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p>On fixe le <strong>cahier des charges</strong> de la bataille navale console : grille <strong>10×10</strong>, cinq navires, deux grilles par joueur et symboles d’affichage — avant le code Python.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/python-bataille-navale-1-cahier-des-charges.webp" alt="Bataille navale Python — cahier des charges" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant de coder</h2>
+<p class="gt-section-intro">Chapitre 1 : quatre décisions avant le script téléchargeable.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Prérequis</h3><p class="gt-point__text">Listes, boucles et input du parcours Python.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Règles</h3><p class="gt-point__text">Écrivez touche, coulé et victoire avant de coder les tirs.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Symboles</h3><p class="gt-point__text">Même alphabet ~ . X # sur tout le projet.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Script</h3><p class="gt-point__text">Le chapitre 1 valide constantes et nouvelle_grille().</p></div>
+</div>
+</section>
+
 Ce projet s’étale sur **six articles**. Tu vas coder une **bataille navale** jouable au **terminal**, en réutilisant ce que tu as vu dans le [parcours Python](/programmation/python/) : listes, boucles, `input`, fonctions, conditions. Quand le jeu tourne, tu peux le porter sur un [mBot2 Makeblock](/go/az-fr-1aa86e758c/) ou un [Raspberry Pi 5](/go/az-fr-7dc730fd5d/) pour afficher la grille sur un écran ou piloter des LEDs.
 
 **Niveau conseillé** : à l’aise jusqu’aux articles sur les [listes](/python-listes-et-chaines/) et idéalement les [fichiers](/python-fichiers-texte/) (optionnel pour sauvegarder une partie plus tard).
@@ -188,6 +218,33 @@ if __name__ == "__main__":
 ## Télécharger ce chapitre
 
 **[bataille_chapitre_01.py](/downloads/bataille-navale/bataille_chapitre_01.py)** — même contenu que le bloc ci-dessus.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Ce chapitre fige grille, flotte et symboles avant l’affichage et les tirs. Téléchargez bataille_chapitre_01.py puis passez à la partie 2 pour dessiner la mer dans le terminal.</p>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Quelle taille de grille pour cette bataille navale console ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>10×10, colonnes A–J : cinq navires sans partie interminable.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Combien de navires et quelles longueurs ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Cinq bateaux : 5, 4, 3, 3 et 2 cases.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Liste de listes ou autre structure pour la mer ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Grille 2D de caractères lisible à l’affichage.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Faut-il deux grilles par joueur ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Oui : défense et radar — chapitre 2.</p></div>
+</details>
+</div>
+</section>
 
 ## Amazon (partenaire)
 

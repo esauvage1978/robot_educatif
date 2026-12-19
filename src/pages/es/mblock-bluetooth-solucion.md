@@ -3,7 +3,16 @@ layout: ../../layouts/EsPost.astro
 title: "mBlock Bluetooth: el mBot no se conecta (solución)"
 description: "¿El mBot, el mBot2 o el Codey Rocky no se conectan en mBlock? Revisa USB, firmware, Bluetooth del PC, emparejamiento, distancia e interferencias, en ese orden. Primero el cable USB."
 updated: "11 de noviembre de 2026"
+faqSchema:
+  - question: "¿USB o Bluetooth primero?"
+    answer: "Valide siempre por USB antes de depurar Bluetooth."
+  - question: "¿Perfil de dispositivo incorrecto?"
+    answer: "Elija mBot2 o CyberPi si corresponde, no solo mBot mCore."
+  - question: "¿Pilas débiles en mBot clásico?"
+    answer: "Sustituya las AA y pruebe a un metro del PC."
 ---
+
+<section class="gt-answer"><div class="gt-answer__body"><h2 id="respuesta-en-30-segundos">La respuesta en 30 segundos</h2><p>Si <strong>mBlock</strong> no conecta por <strong>Bluetooth</strong>: <strong>USB</strong> primero, actualice mBlock y <strong>firmware</strong>, compruebe la radio del PC, empareje de nuevo y pruebe cerca del ordenador. Perfil equivocado y pilas gastadas son las causas habituales.</p></div><figure class="gt-answer__media"><img src="/images/models/makeblock-mbot-mcore.webp" alt="mBot mCore" width="960" height="540" loading="eager" decoding="async" /></figure></section>
 
 El **Bluetooth** entre **mBlock** y un robot (**mBot**, **mBot2**, **Codey Rocky**) suele ser el primer tropiezo: con el cable USB funciona, sin cable no. Las causas caben en pocos grupos: **software**, **radio del PC**, **emparejamiento** y **entorno**. El orden de abajo evita mezclarlo todo.
 
@@ -91,3 +100,7 @@ Prueba **cerca del ordenador** (alrededor de 1 m), sin un muro metálico de por 
 </div>
 
 Primero el **USB**, para ver si el robot responde. Después el **Bluetooth**, con mBlock al día y un emparejamiento limpio. El paso siguiente es el [primer programa mBot](/es/primer-programa-mbot/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><p><strong>USB primero</strong>, luego Bluetooth con mBlock actualizado. Cuando funcione a un metro, abra el <a href="/es/primer-programa-mbot/">primer programa</a>; un dongle solo si falla la radio integrada tras los seis pasos.</p></section>
+<section class="gt-faq"><h2 id="gt-faq-title">Preguntas frecuentes</h2><details class="gt-fold gt-fold--faq"><summary>¿USB o Bluetooth?</summary><p>USB para firmware y primera carga.</p></details><details class="gt-fold gt-fold--faq"><summary>Robot equivocado en mBlock</summary><p>mBot2/CyberPi vs mCore según hardware.</p></details><details class="gt-fold gt-fold--faq"><summary>Cortes Bluetooth</summary><p>Pilas AA nuevas y <a href="/es/instalar-mblock-5-windows/">mBlock 5</a> al día.</p></details></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-title"><h2 id="gt-readalso-title">También leer</h2><ul class="gt-readalso__grid"><li><a class="gt-readalso__card" href="/es/primer-programa-mbot/"><img src="/images/products/mbot2.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Primer programa</h3></a></li><li><a class="gt-readalso__card" href="/es/instalar-mblock-5-windows/"><img src="/images/illustrations/installer-mblock-5-sous-windows-10.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Instalar mBlock 5</h3></a></li><li><a class="gt-readalso__card" href="/es/mbot-vs-mbot2/"><img src="/images/models/makeblock-mbot2.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>mBot vs mBot2</h3></a></li></ul></section>

@@ -2,15 +2,40 @@
 layout: ../../layouts/EnPost.astro
 title: "CLI planner project (1/6): brief and folder layout"
 description: "Lock the scope of a planner CLI before you code: functional goals, the src/ layout, the JSON event format, and success criteria. Twelve exercises."
-updated: "29 March 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/illustrations/projet-inter-agenda-1-cahier-des-charges.webp"
 faqSchema:
   - question: "What is the minimum JSON shape for an event?"
     answer: "The file root is an object with an events list. Each event has id, title, start as an ISO string, duration_minutes as an integer or null, and note, which may be empty."
   - question: "Should id be a UUID or an auto-incrementing integer?"
     answer: "A UUID stays unique without a central coordinator if you later merge files. Integers are easier to read on a small local project. Pick one and write down why."
+  - question: "Where should the agenda JSON file live?"
+    answer: "Document either ~/.agenda/agenda.json or ./data/agenda.json in the README—tests can override with a temporary directory."
+  - question: "What commands must part 1 define?"
+    answer: "At minimum: add an event, list by date range, delete by id, with clear errors for missing or corrupt files."
 ---
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>Part 1 is the <strong>planner CLI brief</strong>: events with ISO timestamps in one JSON file, commands to add/list/delete, and an <code>src/</code> folder layout before any argparse code. Lock ids (UUID or int), default path, and error messages here—later chapters only implement what you wrote down.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/projet-inter-agenda-1-cahier-des-charges.webp" alt="Planner CLI project brief and folder layout" width="960" height="540" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Brief must-haves</h2>
+<ul>
+<li><strong>Data:</strong> <code>events</code> list with <code>id</code>, <code>title</code>, <code>start</code>, optional <code>duration_minutes</code>, <code>note</code>.</li>
+<li><strong>Commands:</strong> add, list between two dates, delete by id.</li>
+<li><strong>Errors:</strong> missing file, bad JSON, invalid date—all user-visible strings.</li>
+<li><strong>Tree:</strong> model / storage / service / cli modules (exercise 11).</li>
+<li><strong>Hub:</strong> <a href="/programmation/projet-python-intermediaire-agenda/">planner course</a> part 2 loads JSON with pathlib.</li>
+</ul>
+</section>
 
 Before you write code, you **fix the scope**: what to build, for whom, with which **data** and which **files**. This first article is the **brief** for the **planner CLI**: manage **events** (title, start date and time, optional duration, note), store them in a **single JSON file** per user (default path `~/.agenda/agenda.json` or `./data/agenda.json`, whichever you document), and support **commands**: add, list by date range, delete by identifier.
 
@@ -174,6 +199,19 @@ agenda add … / python -m agenda_cli …
 ## Next
 
 [Data, pathlib, and loading JSON](/en/python-planner-cli-2-pathlib/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Do not open part 2 until a hand-written sample <code>agenda.json</code> validates and your README lists the four CLI verbs—changing the JSON schema after code exists costs more than an extra thirty minutes on the brief.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">Questions readers ask</h2>
+<details class="gt-fold gt-fold--faq"><summary>Minimum JSON shape?</summary><p>Root object with <code>events</code>; each event needs id, title, ISO <code>start</code>, duration or null, and note.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>UUID or integer ids?</summary><p>UUIDs survive merges; integers are easier locally—pick one and document why.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Default file path?</summary><p>Choose <code>~/.agenda/agenda.json</code> or <code>./data/agenda.json</code> and state it in the README.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Definition of done for part 1?</summary><p>Folder tree created, sample JSON checked, README lists planned commands (exercise 12).</p></details>
+</section>
 
 ## Amazon
 

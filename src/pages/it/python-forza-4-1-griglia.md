@@ -13,6 +13,8 @@ faqSchema:
     answer: "Esegui python puissance4_chapitre_01.py: messaggio Grille 6 x 7 creee, ultima riga con un 1 all’indice 3 (tre gettoni nella stessa colonna), Grille pleine ? False, OK verso il capitolo 2."
 ---
 
+<section class="gt-answer"><div class="gt-answer__body"><h2 id="risposta-in-30-secondi">La risposta in 30 secondi</h2><p><strong>Capitolo 1/6</strong>: tabellone <strong>6×7</strong>, costanti <code>VIDE</code>/<code>J1</code>/<code>J2</code>, <code>nouvelle_grille()</code> e <code>grille_pleine()</code> — scaricate <code>puissance4_chapitre_01.py</code>.</p></div><figure class="gt-answer__media"><img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="Output cap. 1" width="920" height="520" loading="eager" decoding="async" /></figure></section>
+
 Alcuni link sono affiliati. **Amazon.it** è il negozio predefinito. Controlla il prezzo del giorno — non inventiamo importi.
 
 **In sintesi (ottobre 2026)** — Poni le **basi** del **Forza 4** in **Python 3**: **griglia 6×7** come **lista di liste**, **costanti** (`VIDE`, `J1`, `J2`) e **`grille_pleine`** per un futuro **pareggio**. Nessuna grafica ancora: lavori nel **terminale** (finestra testo con `python file.py`). Scarica **`puissance4_chapitre_01.py`**; poi [capitolo 2 — visualizzazione e gravità](/python-puissance-4-2-affichage-gravite/).
@@ -131,6 +133,10 @@ Altre serie: [impiccato](/programmation/pendu/), [battaglia navale](/programmati
 ## Prossimo passo
 
 [Capitolo 2 — visualizzazione e gravità](/python-puissance-4-2-affichage-gravite/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><p>Non passate al cap. 2 finché griglia e <code>grille_pleine</code> sono chiari.</p></section>
+<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2><details class="gt-fold gt-fold--faq"><summary>Griglia 6×7?</summary><p>Standard Forza 4.</p></details><details class="gt-fold gt-fold--faq"><summary>VIDE/J1/J2?</summary><p>Costanti per celle e giocatori.</p></details><details class="gt-fold gt-fold--faq"><summary>Verifica?</summary><p><code>python puissance4_chapitre_01.py</code></p></details></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-title"><h2 id="gt-readalso-title">Da leggere anche</h2><ul class="gt-readalso__grid"><li><a class="gt-readalso__card" href="/python-puissance-4-2-affichage-gravite/"><img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Cap. 2</h3></a></li><li><a class="gt-readalso__card" href="/it/python-forza-4-6-gioco-completo/"><img src="/images/lot10/puissance4-ch6-terminal-session.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Cap. 6</h3></a></li><li><a class="gt-readalso__card" href="/it/python-condizioni-if-else/"><img src="/images/lot2/python-plus-ou-moins-terminal.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>if/else</h3></a></li></ul></section>
 
 ## Amazon (partner)
 

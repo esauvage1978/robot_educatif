@@ -1,9 +1,18 @@
 ---
 title: "Projet Journal CLI (5/6) — typage et vérification mypy"
-description: "Protocol, TypedDict, Literal pour niveaux de log ; mypy strict progressif ; 12 exercices."
+description: "Projet Journal CLI (5/6) : TypedDict, Protocol, Literal pour les lignes de log ; montée en mypy strict — douze exercices corrigés pas à pas."
 pubDate: 2026-03-29
 updatedDate: 2026-03-29
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
+heroImage: "../../assets/lot2/python-input-console.webp"
+faqSchema:
+  - question: "Quand utiliser TypedDict plutôt qu’un dataclass pour le rapport JSON ?"
+    answer: "TypedDict décrit un dict déjà sérialisable en JSON ; dataclass convient aux objets mémoire avec méthodes — choisissez selon votre sortie CLI."
+  - question: "Protocol sert à quoi dans le parseur de logs ?"
+    answer: "Il définit SupportsReadLines : toute source (Path, StringIO, mock) qui expose readlines est acceptable sans héritage rigide."
+  - question: "Comment monter en mypy strict sans tout casser ?"
+    answer: "Activez disallow_untyped_defs fichier par fichier, commencez par parser.py, gardez des ignore localisés avec un commentaire TODO daté."
+  - question: "Literal pour les niveaux INFO, WARN, ERROR : pourquoi ?"
+    answer: "Literal restreint les chaînes autorisées ; mypy détecte une faute de frappe dans un niveau avant l’exécution."
 series: Projet Python avancé — Journal CLI
 seriesOrder: 5
 tags: ["Python", "Projet", "typing"]
@@ -18,6 +27,26 @@ categories:
   - "Projet"
   - "Avancé"
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p>Vous figez le contrat du <strong>Journal CLI</strong> avec <strong>TypedDict</strong>, <strong>Protocol</strong> et <strong>Literal</strong>, puis vous faites valider le tout par <strong>mypy</strong> en mode strict progressif — moins de bugs sur les niveaux de log et le rapport JSON final.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/projet-av-journal-5-typing-mypy.webp" alt="Projet Journal CLI — typage statique et mypy" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant de coder</h2>
+<p class="gt-section-intro">Épisode 5 — typage : quatre réflexes avant les douze exercices mypy.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Prérequis</h3><p class="gt-point__text">Batch asyncio fonctionnel ; structure src/ du projet Journal déjà en place.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Any</h3><p class="gt-point__text">Remplacez les Any par str | int ou TypedDict dès que la forme du JSON est connue.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Imports</h3><p class="gt-point__text">from __future__ import annotations simplifie les références avant dans les annotations.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">CI locale</h3><p class="gt-point__text">Ajoutez une commande mypy dans le README avant de packager l’outil en partie 6.</p></div>
+</div>
+</section>
+
 Définis un **`TypedDict`** pour le **rapport JSON** final : **`{"total": int, "by_level": dict[str, int], ...}`**. Utilise **`Literal["INFO", "ERROR", "WARN"]`** pour le niveau dans **`LogLine`**. Un **`Protocol`** **`SupportsReadLines`** peut décrire les sources **testables** sans dépendre de **`Path`** uniquement.
 
 **`mypy`** sur le dossier **`src/`** : commence avec **`disallow_untyped_defs = False`** puis resserre. Intègre **`mypy`** dans **CI** (GitHub Actions ou équivalent) pour **bloquer** les régressions de types.
@@ -150,6 +179,33 @@ NAME: Final = "journal-stats"</code></pre>
 ## Suite
 
 [Package et pyproject](/projet-av-journal-6-package-pyproject/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Le typage transforme le Journal CLI d’un script fragile en outil maintenable : niveaux Literal, sources Protocol, rapport TypedDict, mypy en garde-fou. Une fois vert, passez au packaging pyproject pour livrer journal-stats comme commande installable.</p>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Quand utiliser TypedDict plutôt qu’un dataclass pour le rapport JSON ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>TypedDict pour un dict déjà JSON ; dataclass pour des objets avec comportement en mémoire.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Protocol sert à quoi dans le parseur de logs ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Décrit toute source qui expose readlines — Path, mock ou buffer — sans héritage imposé.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Comment monter en mypy strict sans tout casser ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Module par module, disallow_untyped_defs sur parser.py d’abord ; ignore localisés en dernier recours.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Literal pour les niveaux INFO, WARN, ERROR : pourquoi ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>mypy signale une typo de niveau avant l’exécution du CLI.</p></div>
+</details>
+</div>
+</section>
 
 ## Amazon (partenaire)
 

@@ -13,6 +13,8 @@ faqSchema:
     answer: "Sì per capire il codice. Il capitolo 6 riunisce tutte le funzioni; i capitoli 1–5 costruiscono griglia, gravità, vittoria e pareggio."
 ---
 
+<section class="gt-answer"><div class="gt-answer__body"><h2 id="risposta-in-30-secondi">La risposta in 30 secondi</h2><p><strong>Capitolo 6/6</strong>: Forza 4 completo in terminale, menu due umani o vs <strong>IA</strong> (colonna casuale legale) — <code>puissance4_chapitre_06.py</code> dopo i capitoli 1–5.</p></div><figure class="gt-answer__media"><img src="/images/lot10/puissance4-ch6-terminal-session.webp" alt="Sessione completa" width="920" height="696" loading="eager" decoding="async" /></figure></section>
+
 Alcuni link sono affiliati (**Amazon.it**). Verifica prezzo e disponibilità il giorno dell’acquisto.
 
 **In sintesi (ottobre 2026)** — Ottieni **Forza 4** (quattro in fila su griglia **6×7**) nel **terminale** (finestra testo per `python …`): un **menu** propone **due umani** o **tu (X) vs IA (O)** con colonna **casuale ma legale**. Scarica **`puissance4_chapitre_06.py`**. Parti dal [capitolo 1 — griglia](/python-puissance-4-1-cahier-grille/). **Prerequisito:** [capitolo 5 — pareggio](/python-puissance-4-5-match-nul/).
@@ -79,6 +81,10 @@ Prova modi **1** e **2**, **`q`** per uscire. Basi: [liste](/python-listes-et-ch
 - [Serie Todo](/programmation/carnet-todo/).
 
 [Hub serie](/programmation/puissance-4/) · [mini-gioco terminale](/it/python-mini-gioco-terminale/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><p>Giocate una partita intera, poi migliorate l’IA o collegate le funzioni ad altri progetti Python.</p></section>
+<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2><details class="gt-fold gt-fold--faq"><summary>Avvio?</summary><p><code>python puissance4_chapitre_06.py</code></p></details><details class="gt-fold gt-fold--faq"><summary>IA forte?</summary><p>No, colonna legale casuale.</p></details><details class="gt-fold gt-fold--faq"><summary>Capitoli 1–5?</summary><p>Consigliati per capire il codice.</p></details></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-title"><h2 id="gt-readalso-title">Da leggere anche</h2><ul class="gt-readalso__grid"><li><a class="gt-readalso__card" href="/it/python-forza-4-1-griglia/"><img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Cap. 1</h3></a></li><li><a class="gt-readalso__card" href="/programmation/puissance-4/"><img src="/images/lot10/puissance4-ch6-terminal-session.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Hub</h3></a></li><li><a class="gt-readalso__card" href="/it/python-mini-gioco-terminale/"><img src="/images/lot2/python-plus-ou-moins-terminal.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Mini-gioco</h3></a></li></ul></section>
 
 ## Amazon (partner)
 

@@ -16,7 +16,36 @@ categories:
   - "Programmation"
   - "Tutoriel"
   - "Avancé"
+heroImage: "../../assets/lot2/python-input-console.webp"
+faqSchema:
+  - question: "asyncio accélère-t-il un calcul CPU intensif en Python ?"
+    answer: "Non : le GIL reste. asyncio coordonne surtout l’attente I/O ; pour du calcul parallèle CPU, utilisez multiprocessing ou ProcessPoolExecutor."
+  - question: "Quelle différence entre await asyncio.sleep et time.sleep ?"
+    answer: "asyncio.sleep cède le contrôle à la boucle et laisse d’autres coroutines tourner ; time.sleep bloque tout le thread courant."
+  - question: "Quand utiliser gather plutôt que créer des Task à la main ?"
+    answer: "gather regroupe plusieurs coroutines et attend qu’elles finissent ; pratique pour lancer plusieurs lectures réseau ou fichiers en parallèle coopératif."
+  - question: "Où placer asyncio.run dans un script ?"
+    answer: "Une fois au point d’entrée (main) ; à l’intérieur des coroutines, utilisez await et get_running_loop plutôt que run imbriqué."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p><strong>asyncio</strong> exécute des coroutines <strong>async def</strong> sur une boucle d’événements : les <strong>await</strong> libèrent le fil pendant l’I/O. Idéal pour beaucoup de connexions ou fichiers ; pas pour saturer le CPU.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/python-av-asyncio.webp" alt="Python avancé — asyncio et concurrence I/O" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant de coder</h2>
+<p class="gt-section-intro">Leçon asyncio : quatre précautions avant les vingt exercices.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Prérequis</h3><p class="gt-point__text">Context managers et notion de fonction async ; Python 3.10+ conseillé.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">I/O vs CPU</h3><p class="gt-point__text">asyncio ne parallélise pas un calcul CPU lourd — le GIL reste.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">await obligatoire</h3><p class="gt-point__text">Sans await sur une coroutine, rien ne s’exécute — RuntimeWarning fréquent.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Point d’entrée</h3><p class="gt-point__text">asyncio.run(main()) une seule fois au lancement du script.</p></div>
+</div>
+</section>
 
 Le module **`asyncio`** fournit une **boucle d’événements** (event loop) pour exécuter des **coroutines** — fonctions déclarées avec **`async def`** et invoquées avec **`await`**. Contrairement aux **threads** du système d’exploitation, les coroutines sont **coopératives** : elles cèdent le contrôle aux points **`await`**, ce qui convient surtout à l’**I/O** (réseau, disque avec libs async) et à la **concurrence** de nombreuses connexions **sans** créer des milliers de threads.
 
@@ -300,6 +329,33 @@ asyncio.run(main())</code></pre>
 ## Suite du parcours
 
 [Typage statique avancé](/python-av-typing-avance/) : Protocol, generics, Literal.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>asyncio structure la concurrence coopérative autour de l’I/O : une boucle, des await explicites, gather pour paralléliser les attentes. Gardez multiprocessing pour le CPU ; cette leçon prépare le batch du projet Journal CLI.</p>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">asyncio accélère-t-il un calcul CPU intensif en Python ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Non : le GIL reste. asyncio coordonne surtout l’attente I/O.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Quelle différence entre await asyncio.sleep et time.sleep ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>asyncio.sleep cède le contrôle ; time.sleep bloque le thread.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Quand utiliser gather plutôt que créer des Task à la main ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>gather regroupe plusieurs coroutines et attend qu’elles finissent.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Où placer asyncio.run dans un script ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Une fois au point d’entrée ; utilisez await dans les coroutines.</p></div>
+</details>
+</div>
+</section>
 
 ## Amazon (partenaire)
 

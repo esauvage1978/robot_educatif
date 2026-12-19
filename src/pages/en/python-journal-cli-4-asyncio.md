@@ -2,15 +2,40 @@
 layout: ../../layouts/EnPost.astro
 title: "CLI journal project (4/6): asyncio and batch reads"
 description: "Use gather, a semaphore, and run_in_executor so disk reads of several logs do not block the event loop. Twelve exercises, plus a sync fallback."
-updated: "29 March 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/illustrations/projet-av-journal-4-asyncio-batch.webp"
 faqSchema:
   - question: "Why run_in_executor around open()?"
     answer: "A synchronous open and read blocks the event loop. Running that work in a thread lets the loop keep scheduling other tasks."
   - question: "When does the async version win nothing?"
     answer: "On a slow disk, or with tiny files, scheduling overhead can cancel any gain over a plain synchronous loop."
+  - question: "What is the semaphore for in batch log reads?"
+    answer: "It caps how many executor jobs run at once so you do not open dozens of huge files simultaneously and exhaust RAM or file handles."
+  - question: "Should the CLI always use async?"
+    answer: "Offer --no-async for debugging and restricted environments; document both paths as exercise 12 suggests."
 ---
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>Chapter 4 parses <strong>many log files</strong> without freezing the event loop: <code>asyncio.gather</code>, a <code>Semaphore</code> to limit parallelism, and <code>run_in_executor</code> (or <code>to_thread</code>) around blocking <code>open</code> reads. Keep a synchronous <code>--no-async</code> fallback for classrooms where asyncio is overkill.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/projet-av-journal-4-asyncio-batch.webp" alt="Journal CLI asyncio batch read architecture" width="960" height="540" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Batch asyncio sketch</h2>
+<ul>
+<li><strong>Limit:</strong> <code>Semaphore(4)</code> (tune to disk and RAM).</li>
+<li><strong>Per file:</strong> <code>await loop.run_in_executor(None, parse_sync, path)</code>.</li>
+<li><strong>Merge:</strong> <code>gather</code> partial reports, then combine Counters.</li>
+<li><strong>CLI flag:</strong> <code>--no-async</code> sequential path for simpler debugging.</li>
+<li><strong>Prior chapter:</strong> <a href="/en/python-journal-cli-3-decorators/">decorators and metrics</a>.</li>
+</ul>
+</section>
 
 When you analyze **several large files**, you can **run the work in parallel**: **`asyncio.gather`** starts tasks that **wait** on I/O. **Careful**: reading a file with synchronous **`open()`** **blocks** the loop. A common pattern is **`await loop.run_in_executor(None, parse_file_sync, path)`**, where **`parse_file_sync`** reads and aggregates in a **thread** (disk I/O often releases the GIL).
 
@@ -154,6 +179,19 @@ a.update(Counter({"INFO": 2, "ERROR": 1}))</code></pre>
 ## Next
 
 [Typing and mypy](/en/python-journal-cli-5-typing-mypy/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Implement <code>gather</code> plus a semaphore before micro-optimising—if synchronous <code>--no-async</code> and async paths return the same counts on three sample logs, you are ready for <a href="/en/python-journal-cli-5-typing-mypy/">mypy</a> on the report types.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">Questions readers ask</h2>
+<details class="gt-fold gt-fold--faq"><summary>Why run_in_executor for file reads?</summary><p>Blocking <code>open</code>/<code>read</code> would stall every other task on the loop.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>When does async not help?</summary><p>Tiny files or slow disks where scheduling overhead dominates—keep a sync fallback.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Why a Semaphore?</summary><p>It prevents too many simultaneous reads from exhausting memory or handles.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>One asyncio.run entry?</summary><p>Yes—synchronous <code>main</code> calls <code>asyncio.run</code> once (exercise 11).</p></details>
+</section>
 
 ## Amazon
 

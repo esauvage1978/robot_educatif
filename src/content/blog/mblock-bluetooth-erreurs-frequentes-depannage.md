@@ -3,8 +3,17 @@ title: "mBlock Bluetooth : mBot ne se connecte pas ? Solutions"
 description: "mBlock ne voit pas le mBot en Bluetooth : USB, pilotes, appairage, portée et version du logiciel, dans l’ordre. Schéma de dépannage inclus pour la classe."
 pubDate: "2026-03-30"
 updatedDate: "2026-03-31"
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
+heroImage: "../../assets/lot3/mblock5-download-hero.webp"
 amazonPreset: mbot
+faqSchema:
+  - question: "Faut-il réussir en USB avant le Bluetooth mBlock ?"
+    answer: "Oui : un téléversement USB prouve robot, câble et logiciel. Sans cette base, le Bluetooth masque souvent un autre problème."
+  - question: "Le mBot est appairé Windows mais absent dans mBlock : que faire ?"
+    answer: "Fermez les autres instances mBlock, supprimez l’appareil dans Paramètres Bluetooth, réappairez à un mètre du PC puis rouvrez mBlock."
+  - question: "Pourquoi le Bluetooth échoue en classe de 30 élèves ?"
+    answer: "Trop de liaisons simultanées et des interférences Wi-Fi ; gardez l’USB pour téléverser et limitez le sans-fil aux tests courts."
+  - question: "mBlock navigateur ou application de bureau pour le Bluetooth ?"
+    answer: "L’application bureau gère en général mieux la radio ; le navigateur peut bloquer l’accès Bluetooth selon la version."
 categories:
   - "mBlock"
   - "Windows"
@@ -20,6 +29,25 @@ relatedLinks:
   - title: "Premier programme mBot"
     href: "/mon-premier-programme-mbot/"
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p>Validez d’abord le <strong>USB</strong> (téléversement OK), mettez <strong>mBlock</strong> et le <strong>firmware</strong> à jour, puis vérifiez le Bluetooth du PC et un <strong>appairage propre</strong>. En atelier, gardez l’USB pour flasher et réservez le sans-fil aux tests de proximité.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp" alt="Dépannage Bluetooth mBlock et mBot" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant de coder</h2>
+<p class="gt-section-intro">Connexion sans-fil mBot : quatre étapes dans l’ordre pour ne pas perdre une heure de cours.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">USB d’abord</h3><p class="gt-point__text">Un sketch qui téléverse en filaire écarte un robot défectueux ou un mauvais port COM.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Une seule appli</h3><p class="gt-point__text">Fermez télécommandes et secondes fenêtres mBlock qui monopolisent la liaison radio.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Réappairage</h3><p class="gt-point__text">Supprimez l’ancien périphérique Bluetooth Windows avant de recréer l’appairage.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Environnement</h3><p class="gt-point__text">Proximité d’un mètre, piles chargées, moins de trente robots en BT simultané si possible.</p></div>
+</div>
+</section>
 
 Le **Bluetooth** entre **mBlock** et un robot (**mBot**, **mBot2**, **Codey Rocky**…) est souvent la première source de frustration : la connexion **USB** marche, mais le **sans-fil** refuse. Les causes se regroupent en quelques familles : **logiciel**, **radio PC**, **appairage**, **environnement**. Voici un **ordre de vérification** qui évite de tout mélanger.
 
@@ -91,3 +119,30 @@ La version **navigateur** de mBlock peut se heurter à des **limitations Bluetoo
 ---
 
 **En pratique** : **USB d’abord** pour prouver que le robot répond ; **Bluetooth ensuite** avec mBlock à jour et appairage propre — voir aussi [installation mBlock](/installer-mblock-5-sous-windows-10/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Le Bluetooth mBlock devient fiable quand l’USB a déjà prouvé le couple robot–ordinateur, que le logiciel et le firmware sont à jour, et que l’appairage Windows est refait proprement. En classe, téléversez en filaire et gardez le sans-fil pour des tests courts à proximité du poste.</p>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Faut-il réussir en USB avant le Bluetooth mBlock ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Oui : un téléversement USB prouve robot, câble et logiciel. Sans cette base, le Bluetooth masque souvent un autre problème.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Le mBot est appairé Windows mais absent dans mBlock : que faire ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Fermez les autres instances mBlock, supprimez l’appareil dans Paramètres Bluetooth, réappairez près du PC puis rouvrez mBlock.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Pourquoi le Bluetooth échoue en classe de 30 élèves ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Trop de liaisons simultanées ; gardez l’USB pour téléverser et limitez le sans-fil aux tests courts.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">mBlock navigateur ou application de bureau pour le Bluetooth ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>L’application bureau gère en général mieux la radio ; le navigateur peut bloquer l’accès Bluetooth selon la version.</p></div>
+</details>
+</div>
+</section>

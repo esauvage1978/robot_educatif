@@ -12,7 +12,7 @@ faqSchema:
     answer: "input() restituisce testo (str). Per confrontare numeri, converti con int() o float() come nella lezione 3; altrimenti 10 < \"2\" può sorprendere."
 ---
 
-**Risposta diretta (ottobre 2026)** — In **Python 3**, una **condizione** (`if`, `elif`, `else`) **sceglie** quali istruzioni eseguire a seconda che un test sia **vero** o **falso**. Confronti valori con `==`, `!=`, `<`, `>`, … e combini test con **`and`**, **`or`**, **`not`**. Nessun robot: basta un **terminale** (finestra in cui lanci `python`).
+<section class="gt-answer"><div class="gt-answer__body"><h2 id="risposta-in-30-secondi">La risposta in 30 secondi</h2><p>In <strong>Python 3</strong>, <code>if</code>/<code>elif</code>/<code>else</code> scelgono il codice da eseguire; usate <strong>and</strong>/<strong>or</strong>/<strong>not</strong> e 4 spazi di indentazione; <code>int(input())</code> per i numeri.</p></div><figure class="gt-answer__media"><img src="/images/lot2/python-plus-ou-moins-terminal.webp" alt="Terminale Python" width="920" height="520" loading="eager" decoding="async" /></figure></section>
 
 **Lezione 4** del [corso Python](/programmation/python/). Si parte da [lezione 3 — tipi e input](/it/python-tipi-e-input/) (`int(input(...))`, ecc.). Poi: [lezione 5 — cicli](/python-boucles-for-while/) e il [mini-gioco « più o meno »](/it/python-mini-gioco-terminale/) che unisce condizioni e cicli.
 
@@ -438,6 +438,10 @@ else:
 ## Prossimi passi — lezione 5 e mini-progetto
 
 Padroneggi i **rami**; la [lezione 5 — cicli for e while](/python-boucles-for-while/) **ripete** il codice (più tentativi al « più o meno », scorrere una lista). Prosegui con il [mini-gioco terminale](/it/python-mini-gioco-terminale/) che unisce `if`, `while` e `random`. Per la serie: [hub Python](/programmation/python/), [liste e stringhe](/python-listes-et-chaines/) (lezione 7), [impiccato](/programmation/pendu/) e [battaglia navale](/programmation/bataille-navale/). Ripassa l’input: [lezione 3](/it/python-tipi-e-input/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><p>Fate almeno cinque esercizi facili in terminale prima di aggiungere <code>while</code> nel mini-gioco.</p></section>
+<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2><details class="gt-fold gt-fold--faq"><summary>A cosa serve if?</summary><p>Esegue un blocco se la condizione è vera.</p></details><details class="gt-fold gt-fold--faq"><summary>if vs elif</summary><p>Una catena elif sceglie un solo ramo.</p></details><details class="gt-fold gt-fold--faq"><summary>input() testuale</summary><p>Convertite con <code>int()</code> — lezione 3.</p></details></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-title"><h2 id="gt-readalso-title">Da leggere anche</h2><ul class="gt-readalso__grid"><li><a class="gt-readalso__card" href="/it/python-tipi-e-input/"><img src="/images/lot2/python-plus-ou-moins-terminal.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Tipi e input</h3></a></li><li><a class="gt-readalso__card" href="/it/python-mini-gioco-terminale/"><img src="/images/lot2/python-plus-ou-moins-terminal.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Mini-gioco</h3></a></li><li><a class="gt-readalso__card" href="/python-boucles-for-while/"><img src="/images/lot2/python-plus-ou-moins-terminal.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Lezione 5</h3></a></li></ul></section>
 
 ## Amazon (partner)
 

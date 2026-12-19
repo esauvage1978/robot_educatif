@@ -2,15 +2,40 @@
 layout: ../../layouts/EnPost.astro
 title: "CLI journal project (5/6): typing and mypy"
 description: "Protocol, TypedDict, and Literal for log levels, then tighten mypy from a loose config toward strict checks in CI. Twelve exercises for the journal CLI."
-updated: "29 March 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/illustrations/projet-av-journal-5-typing-mypy.webp"
 faqSchema:
   - question: "When is a type: ignore comment acceptable?"
     answer: "When a library is poorly typed. Leave a comment with a ticket or a link so the ignore is not silent."
   - question: "What is the py.typed marker for?"
     answer: "PEP 561 uses that empty file to tell type checkers the wheel ships stubs or inline annotations."
+  - question: "Should mypy start in strict mode on day one?"
+    answer: "No. Begin with disallow_untyped_defs false, tighten once tests pass, and add mypy to CI so regressions fail the build."
+  - question: "When is Protocol better than a concrete class?"
+    answer: "When tests need a fake reader—Protocol describes readlines without tying code to Path alone."
 ---
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>Chapter 5 adds <strong>types</strong> to the journal CLI: <code>TypedDict</code> for JSON reports, <code>Literal</code> for log levels, <code>Protocol</code> for test doubles, then run <strong>mypy</strong> on <code>src/</code> and wire it into CI—tighten settings gradually instead of flipping strict overnight.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/projet-av-journal-5-typing-mypy.webp" alt="mypy and TypedDict for a Python journal CLI" width="960" height="540" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Typing milestones</h2>
+<ul>
+<li><strong>Report JSON:</strong> <code>TypedDict</code> with <code>total</code> and <code>by_level</code>.</li>
+<li><strong>Levels:</strong> <code>Literal["INFO", "WARN", "ERROR"]</code> on parsed lines.</li>
+<li><strong>Tests:</strong> <code>Protocol</code> for anything that exposes <code>readlines()</code>.</li>
+<li><strong>mypy:</strong> loose config first, then stricter <code>disallow_untyped_defs</code>.</li>
+<li><strong>CI:</strong> fail the build when mypy reports new errors.</li>
+</ul>
+</section>
 
 Define a **`TypedDict`** for the final **JSON report**: **`{"total": int, "by_level": dict[str, int], ...}`**. Use **`Literal["INFO", "ERROR", "WARN"]`** for the level on **`LogLine`**. A **`Protocol`** named **`SupportsReadLines`** can describe **testable** sources without depending on **`Path`** alone.
 
@@ -146,6 +171,19 @@ NAME: Final = "journal-stats"</code></pre>
 ## Next
 
 [Package and pyproject](/en/python-journal-cli-6-package/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Land <code>mypy src/</code> clean with your chosen config before packaging—typed report dicts pay off when chapter 6 exposes a <code>--json</code> flag consumers will parse automatically.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">Questions readers ask</h2>
+<details class="gt-fold gt-fold--faq"><summary>When is type: ignore OK?</summary><p>Poorly typed third-party libs only—leave a comment with a ticket or link.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>What is py.typed?</summary><p>PEP 561 marker telling checkers your package ships annotations.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Start strict?</summary><p>No—tighten mypy flags after tests pass; use CI to block regressions.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Why Protocol?</summary><p>Decouple parsing from <code>Path</code> so fakes and StringIO work in tests.</p></details>
+</section>
 
 ## Amazon
 

@@ -2,8 +2,9 @@
 layout: ../../layouts/EnPost.astro
 title: "Connect Four in Python (1/6) — grid spec and 6×7 data structure"
 description: "Build the 6×7 list-of-lists grid, VIDE/J1/J2 constants, grille_pleine — downloadable puissance4_chapitre_01.py, Connect Four series, October 2026."
-updated: "31 October 2026"
-schemaUpdated: "2026-10-31"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/lot10/puissance4-ch1-terminal-output.webp"
 faqSchema:
   - question: "Why a 6×7 grid in Connect Four?"
     answer: "It matches the classic game: tokens drop in a column to the lowest free cell. Six rows give enough depth; seven columns allow varied strategies."
@@ -15,7 +16,24 @@ faqSchema:
 
 Some links below are affiliate links. **Amazon.com** is the default shop; an **Amazon.com** link is included for US readers. Check today’s price — we do not invent local amounts.
 
-**Direct answer (October 2026)** — You lay the **foundation** of **Connect Four** in **Python 3**: a **6×7 grid** as a **list of lists**, **constants** (`VIDE`, `J1`, `J2`) and **`grille_pleine`** to detect a future **draw**. No pretty display yet: you work in a **terminal** (text window where you run `python filename.py`). Download **`puissance4_chapitre_01.py`** below; next step is [chapter 2 — display and gravity](/python-puissance-4-2-affichage-gravite/).
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>Connect Four chapter 1 builds a <strong>6×7 list-of-lists</strong> with <code>VIDE</code>, <code>J1</code>, <code>J2</code> constants and <code>grille_pleine()</code> for future draws. Row 0 is the top; tokens stack from the bottom in later chapters. Run <code>puissance4_chapitre_01.py</code>—then open chapter 2 for display and gravity.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="Terminal output after Connect Four chapter 1 script" width="920" height="520" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Grid rules for chapter 1</h2>
+<ul>
+<li><strong>Shape:</strong> six rows × seven columns as nested lists of integers.</li>
+<li><strong>States:</strong> <code>0</code> empty, <code>1</code> player one, <code>2</code> player two—logic before ASCII art.</li>
+<li><strong>Orientation:</strong> index <code>0</code> is top; <code>5</code> is bottom—gravity searches upward from row 5.</li>
+<li><strong>Draw test:</strong> full when top row has no <code>VIDE</code>.</li>
+<li><strong>Series:</strong> <a href="/en/connect-four-python/">six-part hub</a> → chapter 2 display.</li>
+</ul>
+</section>
 
 **Connect Four series (6 parts)** — [Hub](/en/connect-four-python/) · **1 — grid (this page)** · [2 — display](/en/connect-four-python-2-display/) · [3 — turns](/en/connect-four-python-3-turns/) · [4 — four in a row](/en/connect-four-python-4-four-in-a-row/) · [5 — draw](/en/connect-four-python-5-draw/) · [6 — complete game](/en/connect-four-python-6-full-game/)
 
@@ -160,10 +178,23 @@ Other text games: [Hangman hub](/programmation/pendu/), [Battleship hub](/progra
 
 [Chapter 2 — display and gravity](/python-puissance-4-2-affichage-gravite/) shows the board in **ASCII** in the terminal.
 
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Do not chase pretty printing until <code>nouvelle_grille()</code> and <code>grille_pleine()</code> behave on a blank board—chapter 2 only adds display and column drops; a wrong row order in chapter 1 breaks every later win check.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">Questions readers ask</h2>
+<details class="gt-fold gt-fold--faq"><summary>Why 6×7?</summary><p>Classic Connect Four size—six rows of falling tokens, seven columns for tactics.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>What do VIDE, J1, J2 mean?</summary><p>Integer cell states: empty, player 1, player 2—easier to test than "X"/"O" strings inside the grid.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>How do I know chapter 1 works?</summary><p>Run the download script: grid created, demo column stacked, <code>grille_pleine</code> false on a fresh board.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Which row is the bottom?</summary><p>Row index <code>5</code> (last list entry)—column input in chapter 2 maps human 1–7 to indices 0–6.</p></details>
+</section>
+
 ## Amazon (partner)
 
 Books on **Python game projects** may inspire follow-ups — verify edition and level before buying.
 
 - Python game project books on Amazon.com
 
-*Emmanuel Sauvage — updated 31 October 2026.*
+*Emmanuel Sauvage — updated 19 December 2026.*

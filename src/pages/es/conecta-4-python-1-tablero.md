@@ -3,7 +3,16 @@ layout: ../../layouts/EsPost.astro
 title: "Conecta 4 en Python, capítulo 1: el tablero 6×7"
 description: "Capítulo 1: una lista de seis listas de siete números. 0 es vacío, 1 y 2 son los jugadores."
 updated: "11 November 2026"
+faqSchema:
+  - question: "¿Por qué una cuadrícula 6×7 en Conecta 4?"
+    answer: "Es el tablero clásico: seis filas y siete columnas antes de la gravedad y las victorias en capítulos posteriores."
+  - question: "¿Qué significan 0, 1 y 2 en las celdas?"
+    answer: "Constantes para vacío, jugador 1 y jugador 2; los números simplifican la lógica en listas."
+  - question: "¿Cómo comprobar el capítulo 1?"
+    answer: "Ejecute python puissance4_chapitre_01.py y verifique Grille pleine ? False y un 1 en la última fila."
 ---
+
+<section class="gt-answer"><div class="gt-answer__body"><h2 id="respuesta-en-30-segundos">La respuesta en 30 segundos</h2><p>En el <strong>capítulo 1</strong> de Conecta 4 en <strong>Python 3</strong> solo construye el <strong>tablero 6×7</strong> (listas de listas, <code>0</code>/<code>1</code>/<code>2</code>) con <code>nouvelle_grille()</code> y <code>grille_pleine()</code>; la gravedad es el capítulo 2.</p></div><figure class="gt-answer__media"><img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="Salida terminal capítulo 1 Conecta 4" width="920" height="520" loading="eager" decoding="async" /></figure></section>
 
 El archivo descargable es el mismo que en la página francesa, así que los mensajes siguen en francés.
 
@@ -88,4 +97,8 @@ if __name__ == "__main__":
 ## Siguiente
 
 [Capítulo 2 — mostrar el tablero y dejar caer una ficha](/es/conecta-4-python-2-gravedad/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><p>Valide la grilla vacía y <code>grille_pleine</code> en terminal antes del capítulo 2; imprima todas las filas como en el ejercicio 1.</p></section>
+<section class="gt-faq"><h2 id="gt-faq-title">Preguntas frecuentes</h2><details class="gt-fold gt-fold--faq"><summary>¿Por qué 6×7?</summary><p>Tablero estándar de Conecta 4.</p></details><details class="gt-fold gt-fold--faq"><summary>¿Fila 0 arriba?</summary><p>Sí en el código; la gravedad busca desde abajo en el capítulo 2.</p></details><details class="gt-fold gt-fold--faq"><summary>¿Mensajes en francés?</summary><p>El .py publicado conserva los literales de la serie FR.</p></details></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-title"><h2 id="gt-readalso-title">También leer</h2><ul class="gt-readalso__grid"><li><a class="gt-readalso__card" href="/es/conecta-4-python-2-gravedad/"><img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Capítulo 2</h3></a></li><li><a class="gt-readalso__card" href="/es/python-condiciones-if-else/"><img src="/images/lot2/python-plus-ou-moins-terminal.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Condiciones Python</h3></a></li><li><a class="gt-readalso__card" href="/programmation/python/"><img src="/images/lot2/python-plus-ou-moins-terminal.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Curso Python</h3></a></li></ul></section>
 

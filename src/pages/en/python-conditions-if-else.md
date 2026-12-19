@@ -2,7 +2,9 @@
 layout: ../../layouts/EnPost.astro
 title: "Python conditions: if, elif, else — lesson 4 (20 exercises)"
 description: "Learn if, elif and else in Python 3: comparisons, and, or, not, menus and grades. Twenty corrected exercises, plus the next steps in the terminal, for class."
-updated: "31 October 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/lot2/python-plus-ou-moins-terminal.webp"
 faqSchema:
   - question: "What is if used for in Python?"
     answer: "if runs a block only when the tested condition is true. elif chains further tests; else covers the remaining case. Indentation (4 spaces) marks the block."
@@ -10,11 +12,30 @@ faqSchema:
     answer: "With if / elif / else, only one block is chosen. Several separate if statements can all run if their conditions are true."
   - question: "Why does nothing happen after my if following input()?"
     answer: "input() returns text (str). To compare numbers, convert with int() or float() as in lesson 3; otherwise 10 < \"2\" can behave unexpectedly."
+  - question: "When should I use elif instead of a second if?"
+    answer: "Use elif when only one branch should run (grade bands, menus). Separate if statements can all execute if each condition is true."
 ---
 
 Some links below are affiliate links. **Amazon.com** is the default shop; an **Amazon.com** link is included for US readers. Check today’s price — we do not invent local amounts.
 
-**Direct answer (October 2026)** — In **Python 3**, a **condition** (`if`, `elif`, `else`) **chooses** which statements run depending on whether a test is **true** or **false**. You compare values with `==`, `!=`, `<`, `>`, … and combine tests with **`and`**, **`or`**, **`not`**. No robot needed: a **terminal** (the window where you run `python`) is enough.
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>In <strong>Python 3</strong>, <code>if</code>, <code>elif</code>, and <code>else</code> pick which lines run from a true/false test. Compare with <code>==</code>, <code>!=</code>, <code>&lt;</code>, combine with <code>and</code>/<code>or</code>/<code>not</code>, and convert <code>input()</code> with <code>int()</code> before numeric tests. Twenty exercises below—no robot, only a terminal.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/lot2/python-plus-ou-moins-terminal.webp" alt="Terminal higher-or-lower game illustrating Python if conditions" width="960" height="540" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Condition habits that stick</h2>
+<ul>
+<li><strong>Indentation:</strong> four spaces after every <code>if:</code> / <code>elif:</code> / <code>else:</code>—colons are mandatory.</li>
+<li><strong>Numbers from input:</strong> <code>n = int(input(...))</code> before comparing (lesson 3).</li>
+<li><strong>One winner:</strong> chain <code>elif</code> for menus and grade bands; avoid stacked unrelated <code>if</code> when you need exclusivity.</li>
+<li><strong>Chaining ranges:</strong> <code>0 &lt;= age &lt;= 18</code> is idiomatic in Python.</li>
+<li><strong>Next:</strong> <a href="/python-boucles-for-while/">lesson 5 loops</a> and the <a href="/en/python-mini-terminal-game/">higher-or-lower mini-game</a>.</li>
+</ul>
+</section>
 
 **Lesson 4** of the [Python course](/programmation/python/). Build on [lesson 3 — types and input](/en/python-types-and-input/) (`int(input(...))`, etc.). Next up: [lesson 5 — loops](/python-boucles-for-while/), then the [terminal “higher or lower” mini-game](/en/python-mini-terminal-game/) which mixes conditions and loops.
 
@@ -440,6 +461,19 @@ else:
 ## Next in the track — lesson 5 and mini-project
 
 You now control **branches**; [lesson 5 — for and while loops](/python-boucles-for-while/) **repeats** code (several guesses in higher-or-lower, walking a list). Continue with the [terminal “higher or lower” mini-game](/en/python-mini-terminal-game/) combining `if`, `while`, and `random`. To revisit the series: [Python programming hub](/programmation/python/), [lists and strings](/python-listes-et-chaines/) (lesson 7), [Hangman](/programmation/pendu/) and [Battleship](/programmation/bataille-navale/) if you enjoy text games. Refresh input with [lesson 3 — types and input](/en/python-types-and-input/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Complete at least five exercises from each difficulty band, then wire the same comparisons into the <a href="/en/python-mini-terminal-game/">higher-or-lower</a> project—if menus and grade chains work, you are ready for <strong>loops</strong> without re-learning comparisons.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">Questions readers ask</h2>
+<details class="gt-fold gt-fold--faq"><summary>What is if used for in Python?</summary><p><code>if</code> runs an indented block only when the test is true; <code>elif</code> and <code>else</code> cover the rest of the chain.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>if versus elif — which should I use?</summary><p><code>elif</code> when exactly one branch should win; separate <code>if</code> statements when several independent tests may all run.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Why does my numeric if never trigger?</summary><p><code>input()</code> returns text—wrap with <code>int()</code> or <code>float()</code> before comparing numbers.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Why do I get IndentationError?</summary><p>Every line in the block needs the same extra indent (usually four spaces) directly under the line that ends with <code>:</code>.</p></details>
+</section>
 
 ## Amazon (affiliate)
 
