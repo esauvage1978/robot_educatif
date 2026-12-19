@@ -2,8 +2,9 @@
 layout: ../../layouts/EsPost.astro
 title: "¿Qué robot educativo elegir en 2026? Guía por edad"
 description: "Guía de compra 2026: familias de robots educativos, tabla edad y presupuesto, Scratch o Python. Criterios, Amazon.es y resolución de problemas habituales."
-updated: "31 de octubre de 2026"
-schemaUpdated: "2026-10-31"
+updated: "19 de diciembre de 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/illustrations/robot-enfant-6-ans.webp"
 faqSchema:
   - question: "¿Qué robot para un niño que nunca ha programado?"
     answer: "5–7 años: guía robot programable 5 años (a menudo sin pantalla). Desde unos 8 años con PC Windows, el Makeblock mBot clásico es la entrada más documentada en este sitio."
@@ -17,7 +18,52 @@ faqSchema:
     answer: "STEM = Science, Technology, Engineering, Mathematics (ciencias, tecnología, ingeniería y matemáticas). En las fichas suele ser marketing: revisa sensores, edad y opiniones recientes."
 ---
 
-> **Respuesta directa (octubre 2026)** — En 2026, decide por **edad**, **lenguaje** (bloques vs Python) y **presupuesto**: hub [mejor robot programable](/es/mejor-robot-programable-para-ninos/) + guías de [5 años](/es/robot-programable-5-anos/) a [12 años](/es/robot-programable-12-anos/).
+Algunos enlaces son de afiliado. Podemos percibir comisión sin coste extra para ti. Los precios son relevés datados — confirma ficha y envío en Amazon.es.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">La respuesta en 30 segundos</h2>
+<p><strong>Primer robot con PC:</strong> suele ser <strong>mBot</strong> (~8+). <strong>Ya apuntas a Python:</strong> <strong>mBot2</strong>. <strong>5–7 años sin pantalla:</strong> guía <a href="/es/robot-programable-5-anos/">5 años</a> antes de abrir esta tabla.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/robot-enfant-6-ans.webp" alt="Robot educativo en el salón" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Tres realidades antes de comprar</h2>
+<ul>
+<li><strong>Edad y lectura:</strong> bloques vs Python textual.</li>
+<li><strong>Tiempo adulto:</strong> Bluetooth, pilas y actualizaciones.</li>
+<li><strong>Presupuesto total:</strong> tablet, pilas y accesorios.</li>
+<li><strong>Enlaces:</strong> <code>/go/az-es-</code> en las fichas — relevé 19/12/2026.</li>
+<li><strong>Comparativa:</strong> <a href="/es/mbot-vs-mbot2/">mBot vs mBot2</a> si dudas entre generaciones.</li>
+</ul>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Dos familias Makeblock frecuentes</h2>
+<div class="rx"><div class="cmp">
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b></div>
+<div><h3 class="pname">mBot</h3></div>
+<div class="cmp-body">
+<a href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Entrada Scratch/mBlock documentada</li><li>Montaje rápido</li></ul><p><strong>−</strong></p><ul><li>Sin Wi-Fi/Python de mBot2</li></ul></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>~90 €</b></span><span class="when">Relevé 19/12/2026</span><a class="cta v" href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener" target="_blank">Amazon.es</a></div>
+</article>
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b></div>
+<div><h3 class="pname">mBot2</h3></div>
+<div class="cmp-body">
+<a href="/go/az-es-995228ebcb/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot2.webp" alt="mBot2" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>CyberPi, Python</li><li>Currículo largo</li></ul><p><strong>−</strong></p><ul><li>Precio superior</li></ul></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>~205 €</b></span><span class="when">Relevé 19/12/2026</span><a class="cta v" href="/go/az-es-995228ebcb/" rel="sponsored nofollow noopener" target="_blank">Amazon.es</a></div>
+</article>
+</div></div>
+</section>
+
+> **Contexto (octubre 2026)** — En 2026, decide por **edad**, **lenguaje** (bloques vs Python) y **presupuesto**: hub [mejor robot programable](/es/mejor-robot-programable-para-ninos/) + guías de [5 años](/es/robot-programable-5-anos/) a [12 años](/es/robot-programable-12-anos/).
 
 Elegir un **robot educativo en 2026** no es una cuestión de «la mejor marca sobre el papel», sino de **alinear tres realidades**: la **edad real** del niño (motivación incluida), el **tiempo** que puedes dedicar a arranques y actualizaciones, y un **presupuesto total** que incluya accesorios y pilas. **Scratch** es aquí un **lenguaje de programación por bloques** (encajas instrucciones visuales sin escribir código) — la puerta de entrada habitual entre unos 7 y 12 años. **Python** es un **lenguaje textual**: se escribe código con teclado; suele requerir **lectura fluida** y algo de **mecanografía**, adecuado a partir de **10–11 años** con apoyo.
 
@@ -27,12 +73,17 @@ Esta guía está deliberadamente **estructurada por familias de productos**: ide
 
 ## Guías por edad (fotos y criterios)
 
-| Edad | Guía |
-|------|------|
-| 5 años | [Robot programable 5 años](/es/robot-programable-5-anos/) |
-| 8 años | [Robot programable 8 años](/es/robot-programable-8-anos/) |
-| 10 años | [Robot programable 10 años](/es/robot-programable-10-anos/) |
-| 12 años | [Robot programable 12 años](/es/robot-programable-12-anos/) |
+<div class="tableau empile">
+<table>
+<thead><tr><th scope="col">Edad</th><th scope="col">Guía</th></tr></thead>
+<tbody>
+<tr><td data-label="Edad"><span class="td-val">5 años</span></td><td data-label="Guía"><span class="td-val"><a href="/es/robot-programable-5-anos/">Robot programable 5 años</a></span></td></tr>
+<tr><td data-label="Edad"><span class="td-val">8 años</span></td><td data-label="Guía"><span class="td-val"><a href="/es/robot-programable-8-anos/">Robot programable 8 años</a></span></td></tr>
+<tr><td data-label="Edad"><span class="td-val">10 años</span></td><td data-label="Guía"><span class="td-val"><a href="/es/robot-programable-10-anos/">Robot programable 10 años</a></span></td></tr>
+<tr><td data-label="Edad"><span class="td-val">12 años</span></td><td data-label="Guía"><span class="td-val"><a href="/es/robot-programable-12-anos/">Robot programable 12 años</a></span></td></tr>
+</tbody>
+</table>
+</div>
 
 ![Makeblock mBot — chasis y placa mCore](/images/models/makeblock-mbot-mcore.webp)
 
@@ -153,9 +204,9 @@ Cruza la sección 1 y la tabla: un **niño de 8 años** con adulto disponible pa
 - Referencias generales (sin ranking artificial): [mejor robot programable 2026](/es/mejor-robot-programable-para-ninos/)
 - Guías por edad: [5 años](/es/robot-programable-5-anos/), [8 años](/es/robot-programable-8-anos/), [10 años](/es/robot-programable-10-anos/), [12 años](/es/robot-programable-12-anos/)
 - Opinión enfocada: [¿merece la pena el mBot?](/es/mbot-opinion-vale-la-pena/)
-- Profundizaciones de presupuesto: [200–500 €](/es/robot-educativo-200-500-euros/), [500–1000 €](/quel-robot-educatif-entre-500-et-1000-euros-guide-2026/) (guía detallada solo en francés), [más de 1000 €](/quel-robot-educatif-plus-de-1000-euros-guide-expert-2026/) (francés), [alrededor de 200 €](/quel-robot-educatif-autour-de-200-euros-guide-2026/) (francés)
+- Presupuesto: [200–500 €](/es/robot-educativo-200-500-euros/)
 
-## FAQ
+## Notas FAQ (en la página)
 
 ### ¿Qué robot para principiantes?
 
@@ -177,19 +228,14 @@ Cruza la sección 1 y la tabla: un **niño de 8 años** con adulto disponible pa
 
 Empieza por el perfil de edad y el uso real, no por el precio más alto. Un mBot o un robot de botones usado a menudo vale más que un kit caro que se queda en la caja.
 
-## Enlaces Amazon (búsqueda afiliada)
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+<p>En 2026, el robot adecuado es el que <strong>se enchufa a menudo</strong>. Cruza edad, software y presupuesto real; usa <code>/go/</code> para validar precio el día de la compra.</p>
+</section>
 
-- [Robot educativo programable niños](https://www.amazon.es/dp/B07KG4JHBH?tag=roboteducat07-21)
-- [mBot Makeblock](https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21)
-- [mBot2 Makeblock](https://www.amazon.es/dp/B0919F9CKS?tag=roboteducat07-21)
-- [LEGO SPIKE Prime](https://www.amazon.es/dp/B07QN7ZJF9?tag=roboteducat07-21)
-- [LEGO SPIKE Essential](https://www.amazon.es/dp/B09LMS9YXX?tag=roboteducat07-21)
-- [Kit robótica STEM adolescentes](https://www.amazon.es/dp/B0BBZY9L59?tag=roboteducat07-21) — **STEM**: ciencias, tecnología, ingeniería, matemáticas
-
-*Enlaces de afiliados Amazon.es — comisión posible en compras elegibles.*
-
----
-
-**En síntesis**: en **2026**, el robot adecuado es el que **se enchufa a menudo**. Empieza por el **perfil familiar** (sección 1), cruza con la **tabla de decisión**, y usa las comparativas del sitio y los enlaces Amazon para **validar precio, packs y opiniones** en el momento exacto de la compra.
-
-*Emmanuel Sauvage*
+<section class="gt-faq">
+<h2 id="gt-faq-title">Preguntas frecuentes</h2>
+<details class="gt-fold gt-fold--faq"><summary>¿Qué robot para un niño que nunca ha programado?</summary><p>5–7 años: guía 5 años. Desde ~8 con PC: mBot documentado en este sitio.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>¿mBot o mBot2 con ~150 €?</summary><p>mBot para primeros bloques; mBot2 si apuntas a Python — <a href="/es/mbot-vs-mbot2/">comparativa</a>.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>¿Enlaces de compra?</summary><p><a href="/go/az-es-3d4cce7de1/">mBot</a> y <a href="/go/az-es-995228ebcb/">mBot2</a> — relevé 19/12/2026.</p></details>
+</section>

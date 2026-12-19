@@ -2,8 +2,55 @@
 layout: ../../../layouts/DePost.astro
 title: "Zigbee2MQTT oder ZHA in Home Assistant: welche Lösung?"
 description: "Home Assistant: ZHA oder Zigbee2MQTT? Unterschiede bei Einrichtung, MQTT-Broker, Geräteunterstützung und Wechsel, USB-Stick und typische Fehler im Überblick."
-updated: "3. November 2026"
+updated: "19. Dezember 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/illustrations/home-assistant-zigbee2mqtt-ou-zha.webp"
+faqSchema:
+  - question: "ZHA oder Zigbee2MQTT für Einsteiger?"
+    answer: "Meist ZHA — in Home Assistant integriert, kein MQTT-Broker nötig."
+  - question: "ZHA und Zigbee2MQTT auf einem Stick?"
+    answer: "Nein. Ein Koordinator, ein Stack."
+  - question: "Welcher SONOFF-Dongle auf Amazon.de?"
+    answer: "ZBDongle-E — /go/ Link, ember vs zstack zum Modell passen."
 ---
+
+
+
+Einige Links sind Partnerlinks. Wir können eine Provision erhalten, ohne Mehrkosten für Sie.
+
+<nav class="breadcrumb" aria-label="Brotkrumen"><a href="/de/smart-home/">Smart Home</a> · Zigbee2MQTT vs ZHA</nav>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">Die Antwort in 30 Sekunden</h2>
+<p><strong>Standard:</strong> <strong>ZHA</strong> in Home Assistant. <strong>MQTT-Tüftler:</strong> <strong>Zigbee2MQTT</strong> mit Mosquitto. <strong>Nie</strong> beides auf demselben USB-Koordinator.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/home-assistant-zigbee2mqtt-ou-zha.webp" alt="Zigbee und Home Assistant" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Vor der Stack-Wahl</h2>
+<ul>
+<li><strong>Ein Stick, ein Stack:</strong> ZHA <em>oder</em> Zigbee2MQTT.</li>
+<li><strong>MQTT:</strong> Zigbee2MQTT nur mit Broker-Lust.</li>
+<li><strong>Geräte:</strong> Kompatibilität vor dem Kauf prüfen.</li>
+<li><strong>USB:</strong> kurzes Verlängerungskabel weg vom WLAN.</li>
+<li><strong>Dongle:</strong> <a href="/go/az-de-cb0f773ca9/">SONOFF ZBDongle-E</a> — Stand 19/12/2026.</li>
+</ul>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Koordinator auf einen Blick</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>SONOFF</b></div>
+<div><h3 class="pname">ZBDongle-E</h3></div>
+<div class="cmp-body">
+<a href="/go/az-de-cb0f773ca9/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/sonoff-zbdongle-e.webp" alt="ZBDongle-E" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>ZHA und Zigbee2MQTT</li><li>Externe Antenne</li></ul><p><strong>−</strong></p><ul><li>Treiber ember vs zstack beachten</li></ul><p><strong>Hauptnachteil:</strong> Falsche Firmware frustriert Einsteiger.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>Tagespreis</b></span><span class="when">Stand 19/12/2026</span><a class="cta v" href="/go/az-de-cb0f773ca9/" rel="sponsored nofollow noopener" target="_blank">Amazon.de</a></div>
+</article></div></div>
+</section>
 
 Sie haben einen **Zigbee-Stick** am Raspberry Pi oder Home Assistant Green — Home Assistant bietet **ZHA** und **Zigbee2MQTT**. Beide verbinden Sensoren und Schuko-Steckdosen mit HA, auf unterschiedliche Weise. Basierend auf [ZHA-Doku](https://www.home-assistant.io/integrations/zha/) und [Zigbee2MQTT](https://www.zigbee2mqtt.io/guide/getting-started/) (Oktober 2026).
 
@@ -13,7 +60,7 @@ Sie haben einen **Zigbee-Stick** am Raspberry Pi oder Home Assistant Green — H
 
 <p><em>SONOFF ZBDongle-E — funktioniert mit ZHA und Zigbee2MQTT; Stick per <strong>USB-Verlängerung</strong> vom Pi entfernen (2,4-GHz-Störungen).</em></p>
 
-## Kurzantwort
+## Architektur-Kurzüberblick
 
 - **Schnell starten:** **ZHA** — integriert, kein MQTT-Broker nötig.
 - **Tüfteln, exotische Geräte, MQTT auch außerhalb HA:** **Zigbee2MQTT** — eigene Weboberfläche, Gerätekatalog online.
@@ -112,20 +159,15 @@ Migration **ohne Neukopplung** ist offiziell nur **innerhalb ZHA** (Stick tausch
 Weiter: [Home Assistant Pi 5](/de/smart-home/home-assistant-raspberry-pi-5-installation/), [Temperatursensor](/de/smart-home/zigbee-temperatursensor/), [Steckdosen](/de/smart-home/smarte-steckdosen/).
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)
-## FAQ
 
-### ZHA oder Zigbee2MQTT: was ist besser für Einsteiger?
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Start mit <strong>ZHA</strong>, solange MQTT kein Hobby ist. Zu <strong>Zigbee2MQTT</strong> wechseln, wenn Topics oder Geräteunterstützung es verlangen — nach der Kompatibilitätsliste, nicht blind.</p>
+</section>
 
-**ZHA**: Es ist in Home Assistant integriert und braucht keinen MQTT-Broker. Für 5 bis 20 Standardgeräte ist ZHA die einfachste Wahl.
-
-### Wann lohnt sich Zigbee2MQTT?
-
-Wenn Sie tüfteln, exotische Geräte nutzen oder MQTT auch außerhalb von Home Assistant verwenden möchten. Zigbee2MQTT hat eine eigene Weboberfläche und einen Online-Gerätekatalog.
-
-### Kann man von ZHA zu Zigbee2MQTT wechseln, ohne neu zu koppeln?
-
-Praktisch nein: Ein Wechsel zwischen ZHA und Zigbee2MQTT bedeutet **Neu-Pairing**. Eine Migration ohne Neukopplung ist offiziell nur innerhalb von ZHA möglich (Stick tauschen mit Backup). Legen Sie vorher ein vollständiges HA-Backup an.
-
-### Warum fallen Zigbee-Geräte immer wieder raus?
-
-Oft wegen Störungen durch WLAN oder eines schwachen Mesh. Fixieren Sie den WLAN-Kanal und ergänzen Sie **netzbetriebene Zigbee-Repeater** wie Schuko-Steckdosen. Eine Lampe, die am Wandschalter ausgeschaltet wird, schwächt das Mesh ebenfalls.
+<section class="gt-faq">
+<h2 id="gt-faq-title">Häufige Fragen</h2>
+<details class="gt-fold gt-fold--faq"><summary>ZHA oder Zigbee2MQTT für Einsteiger?</summary><p><strong>ZHA</strong> — eingebaut, kein Broker.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Beides auf einem Stick?</summary><p><strong>Nein.</strong> Ein Koordinator, ein Stack.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>SONOFF-Dongle Amazon.de?</summary><p><a href="/go/az-de-cb0f773ca9/">ZBDongle-E</a> — <code>ember</code> vs <code>zstack</code>.</p></details>
+</section>
