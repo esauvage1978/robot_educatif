@@ -19,10 +19,11 @@ def get(u):
     return 0,b''
 def fn(p): return LIVE+'/'+(p.strip('/').replace('/','__') or 'home')+'.html'
 def fpath(p): return (p.strip('/')+'/index.html') if p!='/' else 'index.html'
-LAB={'fr':'fr','en':'en','uk':'en-GB','ca':'en-CA','de':'de','it':'it','es':'es','nl':'nl'}
-ORDER=['fr','en','en-US','en-GB','en-CA','de','it','es','nl']
+LAB={'fr':'fr','en':'en','uk':'en-GB','ca':'en-CA','fr-ca':'fr-CA','de':'de','it':'it','es':'es','nl':'nl'}
+ORDER=['fr','en','en-US','en-GB','en-CA','fr-CA','de','it','es','nl']
 def lang_of(p):
     pre=p.split('/')[1] if p.count('/')>=2 else ''
+    if pre=='fr-ca': return 'fr-ca'
     return pre if pre in ('en','uk','ca','de','es','it','nl') else 'fr'
 # ---- 1. fetch
 SM=open(W+'/sm.xml','rb').read()
@@ -162,7 +163,7 @@ for p,d in IDX.items():
 print('pages hreflang modifiees',len(CHG),'groupes ignores',len(skipped))
 # ---- 6. reecriture
 BLK=re.compile(r'(?:<link rel="alternate" hreflang="[^"]*" href="[^"]*">)+')
-SW=re.compile(r'<a href="([^"]*)" hreflang="(fr|en|en-us|en-gb|en-ca|de|it|es|nl)"')
+SW=re.compile(r'<a href="([^"]*)" hreflang="(fr|fr-ca|en|en-us|en-gb|en-ca|de|it|es|nl)"')
 OUTF={}
 for p,hl in CHG.items():
     s=src(p); i=s.find('</head>')
