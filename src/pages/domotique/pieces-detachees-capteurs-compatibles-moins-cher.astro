@@ -6,6 +6,22 @@ import { SPARE_PARTS_META } from '../../data/smartHomeSpareParts.mjs';
 const lang = 'fr';
 const meta = SPARE_PARTS_META[lang];
 const pubDate = new Date('2026-10-24T00:00:00Z');
+const updatedDate = new Date('2026-12-19T00:00:00Z');
+
+const faqSchema = [
+	{
+		question: 'Un dongle Zigbee tiers remplace-t-il le Connect ZBT-2 ?',
+		answer: 'Souvent oui avec ZHA ou Zigbee2MQTT — vérifiez le firmware Ember ou zStack et un seul coordinateur par maison.',
+	},
+	{
+		question: 'Quelle alimentation pour un Raspberry Pi 5 en Home Assistant ?',
+		answer: 'Bloc USB-C 27 W (5 V / 5 A) certifié — pas un chargeur téléphone 18 W qui provoque des reboots.',
+	},
+	{
+		question: 'Capteur BME280 ou DS18B20 pour débuter ?',
+		answer: 'BME280 pour température/humidité/pression sur I2C ; DS18B20 étanche pour une sonde 1-Wire simple.',
+	},
+];
 ---
 
 <DomotiqueToolLayout
@@ -13,9 +29,71 @@ const pubDate = new Date('2026-10-24T00:00:00Z');
 	description={meta.description}
 	lang={lang}
 	pubDate={pubDate}
+	updatedDate={updatedDate}
 	articlePath="/domotique/pieces-detachees-capteurs-compatibles-moins-cher/"
 	hubLabel="Domotique"
 	repairGuide={true}
+	faqSchema={faqSchema}
+	image="/images/products/sonoff-zbdongle-e.webp"
+	guideTemplateStyle={true}
 >
+	<section id="cat-answer">
+		<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+		<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+		<p>Pour une <strong>maison connectée économique</strong>, privilégiez pièces <strong>compatibles</strong> (dongle SONOFF, alim Pi 27 W, capteurs I2C/1-Wire) plutôt que références « officielles » surfacturées. Croisez chaque modèle avec la <a href="/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/">matrice de compatibilité</a> avant achat.</p>
+		</div><div class="ans-i"><img src="/images/products/sonoff-zbdongle-e.webp" alt="SONOFF ZBDongle-E" width="900" height="600" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+	</section>
+
+	<section class="gt-points" aria-labelledby="gt-points-title">
+		<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant d’acheter</h2>
+		<p class="gt-section-intro">Pièces détachées domotique : trois risques fréquents à éviter.</p>
+		<div class="gt-points__grid">
+			<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Voltage / ampérage</h3><p class="gt-point__text">Pi 5 = 27 W ; dongle USB loin du Wi-Fi 2,4 GHz.</p></div>
+			<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Firmware radio</h3><p class="gt-point__text">Un dongle = un stack (ZHA ou Zigbee2MQTT).</p></div>
+			<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Matrice</h3><p class="gt-point__text"><a href="/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/">Compatibilité HA / Homey</a>.</p></div>
+		</div>
+	</section>
+
+	<section class="gt-products" aria-labelledby="gt-products-title">
+		<h2 id="gt-products-title" class="gt-h2">Trois achats types compatibles</h2>
+		<div class="rx"><div class="cmp">
+		<article class="cmp-c v"><div class="brand"><b>SONOFF</b></div><div><h3 class="pname">ZBDongle-E</h3></div>
+		<div class="cmp-body"><a href="/go/az-fr-55600c9426/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/sonoff-zbdongle-e.webp" alt="ZBDongle-E" width="600" height="600" loading="lazy" decoding="async" /></a>
+		<div class="feat"><p><strong>+</strong></p><ul><li>Zigbee 3.0 économique</li></ul><p><strong>−</strong></p><ul><li>Câble USB conseillé</li></ul><p><strong>Principal défaut :</strong> Pas deux coordinateurs en parallèle.</p></div></div>
+		<div class="cmp-foot"><span class="price"><b>17,90 €</b></span><span class="when">Relevé le 19 décembre 2026</span><a class="cta v" href="/go/az-fr-55600c9426/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div></article>
+		<article class="cmp-c v"><div class="brand"><b>Raspberry Pi</b></div><div><h3 class="pname">Alimentation 27 W USB-C</h3></div>
+		<div class="cmp-body"><a href="/go/az-fr-386f09eb4c/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/raspberry-pi-5-4gb.webp" alt="Alimentation Pi 5" width="600" height="600" loading="lazy" decoding="async" /></a>
+		<div class="feat"><p><strong>+</strong></p><ul><li>Évite les reboots HA</li></ul><p><strong>−</strong></p><ul><li>Vérifier 5 V / 5 A</li></ul><p><strong>Principal défaut :</strong> Chargeurs téléphone insuffisants.</p></div></div>
+		<div class="cmp-foot"><span class="price"><b>≈ 12–15 €</b></span><span class="when">Relevé le 19 décembre 2026</span><a class="cta v" href="/go/az-fr-386f09eb4c/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div></article>
+		<article class="cmp-c v"><div class="brand"><b>Bosch</b></div><div><h3 class="pname">Module BME280</h3></div>
+		<div class="cmp-body"><a href="/go/az-fr-0ebd9161a2/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/xiao-esp32c6.webp" alt="Capteur BME280" width="600" height="600" loading="lazy" decoding="async" /></a>
+		<div class="feat"><p><strong>+</strong></p><ul><li>Température / humidité I2C</li></ul><p><strong>−</strong></p><ul><li>Câblage Dupont</li></ul><p><strong>Principal défaut :</strong> Adresse I2C à configurer dans ESPHome/HA.</p></div></div>
+		<div class="cmp-foot"><span class="price"><b>≈ 6–10 €</b></span><span class="when">Relevé le 19 décembre 2026</span><a class="cta v" href="/go/az-fr-0ebd9161a2/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div></article>
+		</div></div>
+	</section>
+
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+		<p>Les pièces **compatibles** tiennent une installation Home Assistant si vous respectez l’alimentation, un seul dongle Zigbee et la <a href="/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/">matrice de compatibilité</a>. Le tableau détaillé ci-dessous reprend catégories officielles vs alternatives.</p>
+	</section>
+
+	<section class="gt-readalso" aria-labelledby="gt-readalso-title">
+		<h2 id="gt-readalso-title">À lire aussi</h2>
+		<ul class="gt-readalso__grid">
+			<li><a class="gt-readalso__card" href="/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/"><img src="/images/products/sonoff-zbdongle-e.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Matrice compatibilité</h3></a></li>
+			<li><a class="gt-readalso__card" href="/domotique/meilleur-dongle-zigbee-home-assistant/"><img src="/images/products/home-assistant-green.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Meilleur dongle Zigbee</h3></a></li>
+			<li><a class="gt-readalso__card" href="/domotique/codes-erreurs-depannage-zigbee-home-assistant-shelly/"><img src="/images/products/tapo-p110.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Codes erreurs HA</h3></a></li>
+		</ul>
+	</section>
+
+	<section class="gt-faq" aria-labelledby="gt-faq-title">
+		<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+		<div class="gt-faq__list">
+			<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Un dongle tiers remplace le ZBT-2 ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Oui dans la plupart des cas avec ZHA ou Zigbee2MQTT et le bon firmware.</p></div></details>
+			<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Quelle alim pour Raspberry Pi 5 ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>USB-C 27 W certifié — indispensable pour HA stable.</p></div></details>
+			<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">BME280 ou DS18B20 ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>BME280 pour humidité/pression ; DS18B20 pour une sonde étanche simple.</p></div></details>
+		</div>
+	</section>
+
 	<SparePartsContent lang={lang} />
 </DomotiqueToolLayout>

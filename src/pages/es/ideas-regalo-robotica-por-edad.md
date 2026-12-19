@@ -2,8 +2,25 @@
 layout: ../../layouts/EsPost.astro
 title: "Ideas de regalo de robótica por edad: Navidad, cumpleaños, vuelta al cole"
 description: "Qué cambia entre Navidad, un cumpleaños y la vuelta al cole. Los precios en euros son una lectura de Amazon.fr del 6 de noviembre de 2026, no un precio español."
-updated: "12 de noviembre de 2026"
+heroImage: "/images/products/mbot.webp"
+schemaUpdated: "2026-12-19"
+updated: "19 de diciembre de 2026"
+faqSchema:
+  - question: "Regalo a los 8 años?"
+    answer: "A menudo mBot con adulto."
+  - question: "Navidad vs cumpleaños?"
+    answer: "Navidad = victorias rápidas."
+  - question: "¿Accesorios?"
+    answer: "Pilas y cable aparte."
 ---
+
+<section class="gt-answer"><div class="gt-answer__body"><h2 id="cat-answer">La respuesta en 30 segundos</h2><p>**5–7:** juego corto. **8–10:** <a href="/go/az-es-3d4cce7de1/">mBot</a>. **10–12:** <a href="/go/az-es-d55cbf23a7/">mBot2</a>. **19/12/2026**.</p></div><figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="Geschenk" width="1200" height="800" loading="eager" decoding="async" /></figure></section>
+<section class="gt-points"><h2 id="points">Checkliste</h2><p class="gt-section-intro">Anlass, Alter, Erwachsenen-Zeit.</p><div class="gt-points__grid"><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Setup</h3><p class="gt-point__text">mBlock vor dem Auspacken.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Batterien</h3><p class="gt-point__text">Vor dem Festtag planen.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Preis</h3><p class="gt-point__text">Nur /go/ mit Datum.</p></div></div></section>
+<section class="gt-products" aria-labelledby="gt-products-title"><h2 id="gt-products-title" class="gt-h2">Drei Ideen</h2><div class="rx"><div class="cmp">
+<article class="cmp-c v"><div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot</h3></div><div class="cmp-body"><a href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a><div class="feat"><p><strong>+</strong></p><ul><li>Scratch</li></ul><p><strong>−</strong></p><ul><li>Erwachsener</li></ul><p><strong>Main drawback:</strong> Kein Python-Fokus.</p></div></div><div class="cmp-foot"><span class="price"><b>≈ 95 €</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-es-3d4cce7de1/">Amazon.es</a></div></article>
+<article class="cmp-c v"><div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot2</h3></div><div class="cmp-body"><a href="/go/az-es-d55cbf23a7/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot2.webp" alt="mBot2" width="600" height="600" loading="lazy" decoding="async" /></a><div class="feat"><p><strong>+</strong></p><ul><li>Python</li></ul><p><strong>−</strong></p><ul><li>Teurer</li></ul><p><strong>Main drawback:</strong> Setup.</p></div></div><div class="cmp-foot"><span class="price"><b>≈ 175 €</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-es-d55cbf23a7/">Amazon.es</a></div></article>
+<article class="cmp-c v"><div class="brand"><b>Learning Resources</b></div><div><h3 class="pname">Botley 2.0</h3></div><div class="cmp-body"><a href="/go/az-es-eadf95779f/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/botley-2.webp" alt="Botley" width="600" height="600" loading="lazy" decoding="async" /></a><div class="feat"><p><strong>+</strong></p><ul><li>5–7</li></ul><p><strong>−</strong></p><ul><li>Wenig Code</li></ul><p><strong>Main drawback:</strong> Kurze Spanne.</p></div></div><div class="cmp-foot"><span class="price"><b>≈ 80 €</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-es-eadf95779f/">Amazon.es</a></div></article>
+</div></div></section>
 
 La noche de Navidad, la primera semana de clase y un cumpleaños no piden el mismo regalo. Una caja que el 24 tarda demasiado acaba en frustración. En el cole el robot se usa solo si ya está montado y al alcance. En un cumpleaños la edad es precisa: un gusto (un vehículo, construir, con o sin pantalla) vale más que una etiqueta « 8-12 ».
 
@@ -45,3 +62,6 @@ La Raspberry Pi 5 de 4 GB estaba a **145,22 euros**, solo la placa. Alimentació
 El kit se para si las pilas están vacías o si un tornillo ha rodado bajo el sofá. Prevé el formato escrito en la nota (AA, AAA o un pack propio), una caja para tornillos y sensores, y un cable de repuesto con el conector correcto (micro-USB o USB-C, según la generación). Ninguno tiene precio en esta página. Lee cada precio, y no lo sumes al robot para imprimir un « presupuesto regalo » que nunca se leyó como total.
 
 Una tarjeta en el paquete que propone una hora de montaje juntos saca al robot del armario.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Conclusión</h2><p>Passen Sie das Geschenk an Anlass und Erwachsenen-Zeit an — nicht nur an die Altersangabe auf der Schachtel.</p></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Regalo a los 8 años?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>A menudo mBot con adulto.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Navidad vs cumpleaños?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Navidad = victorias rápidas.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Accesorios?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Pilas y cable aparte.</p></div></details></div></section>

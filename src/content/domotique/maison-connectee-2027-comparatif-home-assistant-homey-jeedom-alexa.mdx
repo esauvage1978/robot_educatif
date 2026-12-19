@@ -2,13 +2,74 @@
 title: "Maison connectée 2027 : Home Assistant, Homey, Jeedom ou Alexa"
 description: "Comparatif 2027 : Home Assistant, Homey Pro, Jeedom et Alexa/Google — coût, données locales, protocoles et facilité pour choisir le cerveau de la maison."
 pubDate: 2026-10-28T00:00:00Z
+updatedDate: "2026-12-19"
 category: "debuter"
 priority: 2
+heroImage: "/images/products/home-assistant-green.webp"
+faqSchema:
+  - question: "Home Assistant est-il vraiment gratuit ?"
+    answer: "Le logiciel l’est. Vous payez le matériel (Pi, Green, clé Zigbee) et, en option, Nabu Casa."
+  - question: "Homey remplace-t-il Home Assistant ?"
+    answer: "Pour beaucoup d’usages quotidiens, oui. HA reste plus ouvert pour ESPHome et intégrations rares."
+  - question: "Faut-il déjà passer à Matter en 2027 ?"
+    answer: "Matter aide les appareils récents ; Zigbee et Wi-Fi restent très présents avec un bon hub."
 ---
 
-import DomotiqueGearOffers202627 from '../../components/DomotiqueGearOffers202627.astro';
+import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
 
-<DomotiqueGearOffers202627 lang="fr" />
+<AffiliateDisclosure variant="compact" />
+
+<nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/domotique/">Domotique</a> · Comparatif plateformes 2027</nav>
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>**Home Assistant** pour tout contrôler localement. **Homey Pro** pour des Flows sans YAML. **Jeedom** pour le Market FR. **Alexa/Google** uniquement en complément vocal — pas comme seul cerveau. Vérifiez chaque appareil dans la [matrice de compatibilité](/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/).</p>
+</div><div class="ans-i"><img src="/images/products/home-assistant-green.webp" alt="Home Assistant Green" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant de choisir</h2>
+<p class="gt-section-intro">Quatre questions qui évitent un mauvais investissement plateforme en 2027.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Local</h3><p class="gt-point__text">Lumière et chauffage doivent tenir sans Internet.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Radios</h3><p class="gt-point__text">Zigbee, Matter et Wi-Fi ne demandent pas la même box.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Compatibilité</h3><p class="gt-point__text"><a href="/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/">Matrice HA / Homey / Zigbee / Matter</a>.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Trois achats types pour démarrer</h2>
+<div class="rx"><div class="cmp">
+<article class="cmp-c v">
+<div class="brand"><b>Nabu Casa</b></div>
+<div><h3 class="pname">Home Assistant Green</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-c30d633af6/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/home-assistant-green.webp" alt="Home Assistant Green" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>HA OS clé en main</li><li>Automations locales</li></ul><p><strong>−</strong></p><ul><li>Dongle Zigbee en plus</li></ul><p><strong>Principal défaut :</strong> Courbe d’apprentissage vs box plug-and-play.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>Voir fiche</b></span><span class="when">Relevé le 19 décembre 2026</span><a class="cta v" href="/go/az-fr-c30d633af6/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div>
+</article>
+<article class="cmp-c v">
+<div class="brand"><b>SONOFF</b></div>
+<div><h3 class="pname">ZBDongle-E</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-55600c9426/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/sonoff-zbdongle-e.webp" alt="SONOFF ZBDongle-E" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>ZHA et Zigbee2MQTT</li></ul><p><strong>−</strong></p><ul><li>Un coordinateur par maison</li></ul><p><strong>Principal défaut :</strong> Câble USB rallongé recommandé.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>17,90 €</b></span><span class="when">Relevé le 19 décembre 2026</span><a class="cta v" href="/go/az-fr-55600c9426/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div>
+</article>
+<article class="cmp-c v">
+<div class="brand"><b>Athom</b></div>
+<div><h3 class="pname">Homey Pro</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-35b5bf2089/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/domotique/homey/homey-pro-mini-boite-v2.webp" alt="Homey Pro" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Radios intégrées</li><li>Flows visuels</li></ul><p><strong>−</strong></p><ul><li>Prix d’entrée élevé</li></ul><p><strong>Principal défaut :</strong> Moins hackable qu’Home Assistant.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>≈ 399–449 €</b></span><span class="when">Relevé le 19 décembre 2026</span><a class="cta v" href="/go/az-fr-35b5bf2089/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div>
+</article>
+</div></div>
+</section>
 
 En **2027**, quatre familles dominent encore les salons français : **Home Assistant** (libre), **Homey**, **Jeedom** et les **assistants Alexa/Google**. Voici un comparatif orienté **coût total**, **localité des données** et **facilité**, pour choisir avant d’investir dans [100 projets](/domotique/configurateur-projet-domotique/) ou une [maison sans cloud](/domotique/debuter-en-domotique-guide-complet/).
 
@@ -149,7 +210,7 @@ Excellent pour la voix, limité pour l’**énergie** et les scénarios offline.
 <td data-label="Usage">HA OS clé en main</td>
 <td data-label="Prix indicatif"><span class="td-val" data-amazon-price="1">Voir le prix du jour</span></td>
 <td data-label="">
-<a href="https://www.amazon.fr/dp/B0CXVKSG19?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank">Voir l’offre →</a>
+<a href="/go/az-fr-c30d633af6/" rel="sponsored nofollow noopener" target="_blank">Voir l’offre →</a>
 </td>
 </tr>
 <tr>
@@ -157,7 +218,7 @@ Excellent pour la voix, limité pour l’**énergie** et les scénarios offline.
 <td data-label="Usage">Flows visuels, radios intégrées</td>
 <td data-label="Prix indicatif"><span class="td-val">≈ 399–449 €</span></td>
 <td data-label="">
-<a href="https://www.amazon.fr/dp/B0CDY2962D?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank">Voir l’offre →</a>
+<a href="/go/az-fr-35b5bf2089/" rel="sponsored nofollow noopener" target="_blank">Voir l’offre →</a>
 </td>
 </tr>
 <tr>
@@ -176,24 +237,29 @@ Voir l’offre →
 - [Débuter en domotique](/domotique/debuter-domotique-par-ou-commencer/)
 - [Protocoles 2027](/domotique/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027/)
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>En 2027, le bon cerveau dépend de votre **temps de bricolage** : Home Assistant pour la profondeur, Homey pour la rapidité, Jeedom si vous vivez déjà dans son Market, Alexa/Google seulement comme micro. Démarrez avec une **Green** ou un **dongle Zigbee**, et croisez chaque achat avec la <a href="/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/">matrice de compatibilité</a>.</p>
+</section>
 
-### Home Assistant est-il vraiment gratuit ?
-
-Le logiciel l’est. Vous payez le matériel (Pi, box Green, clé Zigbee) et, en option, Nabu Casa pour l’accès à distance. Rien n’oblige cet abonnement si tout reste chez vous.
-
-### Homey remplace-t-il Home Assistant ?
-
-Pour beaucoup d’usages quotidiens, oui. Home Assistant reste plus ouvert pour ESPHome et les intégrations rares. Comparez votre liste d’appareils aux deux catalogues avant d’acheter.
-
-### Faut-il déjà passer à Matter en 2027 ?
-
-Matter aide les appareils récents à parler plusieurs écosystèmes, mais Zigbee et Wi-Fi restent très présents. Un hub qui gère les deux évite de tout remplacer d’un coup.
-
-### Alexa ou Google suffisent-ils comme cerveau ?
-
-Ils sont simples pour la voix et les routines basiques, mais dépendent davantage du cloud. Pour le local et le bricolage, Home Assistant, Homey ou Jeedom restent plus solides.
-
-### Peut-on changer de système plus tard ?
-
-Oui si vous avez privilégié Zigbee ou Matter. Les appareils uniquement liés au cloud d’une marque sont plus difficiles à migrer.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Home Assistant est-il vraiment gratuit ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Le logiciel l’est. Vous payez le matériel et, en option, Nabu Casa pour l’accès distant.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Homey remplace-t-il Home Assistant ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Pour beaucoup d’usages quotidiens, oui. HA reste plus ouvert pour ESPHome et les intégrations rares.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Faut-il déjà passer à Matter ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Matter aide les appareils récents ; Zigbee et Wi-Fi restent massifs — remplacez au fil de l’eau.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Alexa ou Google suffisent-ils comme cerveau ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Simples pour la voix, faibles hors ligne et pour l’énergie — couplez-les à HA si besoin.</p></div>
+</details>
+</div>
+</section>
