@@ -5,8 +5,13 @@ import { PROFESSIONAL_ASSISTANCE, PROFESSIONAL_ASSISTANCE_ROBOT } from '../data/
 import { TROUBLE_UI } from '../data/smartHomeTroubleshooting.mjs';
 import { PRODUCTS, buildRenderEntries } from '../data/unifiedErrorCatalog.mjs';
 
+function fieldForLang(val: string | Record<string, string>, lang: string) {
+	if (typeof val === 'string') return val;
+	return val[lang] ?? val.en ?? val.fr ?? '';
+}
+
 interface Props {
-	lang: 'fr' | 'en' | 'de' | 'it' | 'es';
+	lang: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
 	/** Pré-sélection catégorie (ex. robots-educatifs sur la page mBot) */
 	defaultCategorySlug?: string;
 }
@@ -37,6 +42,7 @@ const filterUi = {
 		query: 'Recherche libre',
 		reset: 'Réinitialiser',
 		all: '— Tous —',
+		protocol: 'Protocole / stack',
 		proposeTitle: "Votre produit ou code erreur n'est pas encore dans la liste ? Proposez-le à notre équipe",
 		proposeCategory: 'Catégorie',
 		proposeBrand: 'Marque',
@@ -58,6 +64,7 @@ const filterUi = {
 		query: 'Free search',
 		reset: 'Reset',
 		all: '— All —',
+		protocol: 'Protocol / stack',
 		proposeTitle: 'Missing a product or error code? Suggest it to our team',
 		proposeCategory: 'Category',
 		proposeBrand: 'Brand',
@@ -79,6 +86,7 @@ const filterUi = {
 		query: 'Freitextsuche',
 		reset: 'Zurücksetzen',
 		all: '— Alle —',
+		protocol: 'Protokoll / Stack',
 		proposeTitle: 'Produkt oder Fehlercode fehlt? Schlagen Sie es unserem Team vor',
 		proposeCategory: 'Kategorie',
 		proposeBrand: 'Marke',
@@ -100,6 +108,7 @@ const filterUi = {
 		query: 'Ricerca libera',
 		reset: 'Reimposta',
 		all: '— Tutti —',
+		protocol: 'Protocollo / stack',
 		proposeTitle: 'Prodotto o codice errore mancante? Proponetelo al nostro team',
 		proposeCategory: 'Categoria',
 		proposeBrand: 'Marca',
@@ -121,6 +130,7 @@ const filterUi = {
 		query: 'Búsqueda libre',
 		reset: 'Restablecer',
 		all: '— Todos —',
+		protocol: 'Protocolo / stack',
 		proposeTitle: '¿Falta un producto o código de error? Propóngalo a nuestro equipo',
 		proposeCategory: 'Categoría',
 		proposeBrand: 'Marca',
@@ -133,6 +143,28 @@ const filterUi = {
 		proposeErr: 'Error al enviar. Inténtelo de nuevo.',
 		proposeSending: 'Enviando…',
 		modelBarTitle: 'Modelos — clic para filtrar',
+	},
+	nl: {
+		category: 'Apparaatcategorie',
+		brand: 'Merk',
+		product: 'Product / model',
+		code: 'Foutcode / symptoom',
+		query: 'Vrije zoekopdracht',
+		reset: 'Reset',
+		all: '— Alles —',
+		protocol: 'Protocol / stack',
+		proposeTitle: 'Product of foutcode ontbreekt? Stuur een suggestie',
+		proposeCategory: 'Categorie',
+		proposeBrand: 'Merk',
+		proposeProduct: 'Model',
+		proposeCode: 'Foutcode',
+		proposeDesc: 'Beschrijving / vraag',
+		proposeEmail: 'E-mail (optioneel)',
+		proposeSend: 'Versturen',
+		proposeOk: 'Bedankt! Uw suggestie is verzonden.',
+		proposeErr: 'Verzenden mislukt. Probeer opnieuw.',
+		proposeSending: 'Bezig…',
+		modelBarTitle: 'Modellen — klik om te filteren',
 	},
 }[lang];
 ---
@@ -169,6 +201,12 @@ const filterUi = {
 			<label>
 				<span>{filterUi.code}</span>
 				<select data-filter-code>
+					<option value="">{filterUi.all}</option>
+				</select>
+			</label>
+			<label>
+				<span>{filterUi.protocol}</span>
+				<select data-filter-ecosystem>
 					<option value="">{filterUi.all}</option>
 				</select>
 			</label>
@@ -275,7 +313,7 @@ const filterUi = {
 				data-products={(entry.applicable_products || []).join(' ')}
 				data-code={entry.error_code_key ?? entry.error_code}
 				data-ecosystems={entry.ecosystem.join(' ')}
-				data-search={`${entry.title[lang]} ${entry.symptoms[lang]} ${entry.fix[lang]} ${entry.error_code}`.toLowerCase()}
+				data-search={`${fieldForLang(entry.title, lang)} ${fieldForLang(entry.symptoms, lang)} ${fieldForLang(entry.fix, lang)} ${entry.error_code}`.toLowerCase()}
 			>
 				<header class="tsc-card__head">
 					{thumbSrc && (
@@ -295,10 +333,28 @@ const filterUi = {
 						<h2 class="tsc-card__title">
 							{lang === 'fr' ? (
 								<a class="tsc-card__title-link" href={`/domotique/code-erreur/${entry.slug}/`}>
-									{entry.title[lang]}
+									{fieldForLang(entry.title, lang)}
+								</a>
+							) : lang === 'de' ? (
+								<a class="tsc-card__title-link" href={`/de/smart-home/error/${entry.slug}/`}>
+									{fieldForLang(entry.title, lang)}
+								</a>
+							) : lang === 'it' ? (
+								<a class="tsc-card__title-link" href={`/it/domotica/error/${entry.slug}/`}>
+									{fieldForLang(entry.title, lang)}
+								</a>
+							) : lang === 'es' ? (
+								<a class="tsc-card__title-link" href={`/es/domotica/error/${entry.slug}/`}>
+									{fieldForLang(entry.title, lang)}
+								</a>
+							) : lang === 'nl' ? (
+								<a class="tsc-card__title-link" href={`/nl/smart-home/error/${entry.slug}/`}>
+									{fieldForLang(entry.title, lang)}
 								</a>
 							) : (
-								entry.title[lang]
+								<a class="tsc-card__title-link" href={`/en/smart-home/error/${entry.slug}/`}>
+									{fieldForLang(entry.title, lang)}
+								</a>
 							)}
 						</h2>
 						<p class="tsc-card__meta">
@@ -313,8 +369,8 @@ const filterUi = {
 					cost={entry.cost}
 					tools={entry.tools}
 				/>
-				<p><strong>{ui.symptoms}</strong> — {entry.symptoms[lang]}</p>
-				<p><strong>{ui.fix}</strong> — {entry.fix[lang]}</p>
+				<p><strong>{ui.symptoms}</strong> — {fieldForLang(entry.symptoms, lang)}</p>
+				<p><strong>{ui.fix}</strong> — {fieldForLang(entry.fix, lang)}</p>
 				{entry.caution?.[lang] && <RepairCaution lang={lang} text={entry.caution[lang]} />}
 				{entry.savNote?.[lang] && (
 					<p class="tsc-sav-note"><strong>{ui.savNote}</strong> — {entry.savNote[lang]}</p>
@@ -593,6 +649,7 @@ const filterUi = {
 		const selBrand = root.querySelector('[data-filter-brand]');
 		const selProduct = root.querySelector('[data-filter-product]');
 		const selCode = root.querySelector('[data-filter-code]');
+		const selEcosystem = root.querySelector('[data-filter-ecosystem]');
 		const inputQuery = root.querySelector('[data-filter-query]');
 		const btnReset = root.querySelector('[data-filter-reset]');
 		const cards = [...root.querySelectorAll('[data-tsc-card]')];
@@ -637,6 +694,16 @@ const filterUi = {
 			const primary = card.getAttribute('data-product') || '';
 			const extra = (card.getAttribute('data-products') || '').split(/\s+/).filter(Boolean);
 			return primary === product || extra.includes(product);
+		}
+
+		function syncEcosystemOptions() {
+			if (!selEcosystem) return;
+			const stacks = new Set();
+			cards.forEach((card) => {
+				(card.getAttribute('data-ecosystems') || '').split(/\s+/).filter(Boolean).forEach((s) => stacks.add(s));
+			});
+			const items = [...stacks].sort().map((slug) => ({ slug, name: slug }));
+			fillSelect(selEcosystem, items, 'slug', 'name', true);
 		}
 
 		function syncCategoryOptions() {
@@ -756,16 +823,19 @@ const filterUi = {
 			const brand = selBrand?.value || '';
 			const product = selProduct?.value || '';
 			const code = selCode?.value || '';
+			const eco = selEcosystem?.value || '';
 			const q = (inputQuery?.value || '').trim().toLowerCase();
 			let visible = 0;
 			cards.forEach((card) => {
 				const hay = card.getAttribute('data-search') || '';
 				const slug = card.getAttribute('data-slug') || '';
+				const ecosystems = card.getAttribute('data-ecosystems') || '';
 				const ok =
 					(!cat || card.getAttribute('data-category') === cat) &&
 					(!brand || card.getAttribute('data-brand') === brand) &&
 					(!product || cardMatchesProduct(card, product)) &&
 					(!code || slug === code || card.getAttribute('data-code') === code) &&
+					(!eco || ecosystems.split(/\s+/).includes(eco)) &&
 					(!q || hay.includes(q));
 				card.hidden = !ok;
 				if (ok) visible++;
@@ -849,6 +919,7 @@ const filterUi = {
 			});
 		});
 		selCode?.addEventListener('change', applyFilters);
+		selEcosystem?.addEventListener('change', applyFilters);
 		inputQuery?.addEventListener('input', applyFilters);
 		btnReset?.addEventListener('click', () => {
 			if (selCategory) selCategory.value = defaultCategory || '';
@@ -905,6 +976,7 @@ const filterUi = {
 			}
 		});
 
+		syncEcosystemOptions();
 		loadCatalog();
 	}
 	document.querySelectorAll('[data-tsc]').forEach(initTsc);

@@ -1,0 +1,46 @@
+---
+import DomotiqueToolLayout from '../../../layouts/DomotiqueToolLayout.astro';
+import TroubleshootingHubContent from '../../../components/domotique-pages/TroubleshootingHubContent.astro';
+import { TROUBLE_PAGE_META } from '../../../data/smartHomeTroubleshooting.mjs';
+
+const lang = 'en';
+const meta = TROUBLE_PAGE_META[lang];
+const pubDate = new Date('2026-10-24T00:00:00Z');
+---
+
+<DomotiqueToolLayout
+	title={meta.title}
+	description={meta.description}
+	lang="en"
+	pubDate={pubDate}
+	articlePath="/uk/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/"
+	hubLabel="Smart home"
+	repairGuide={true}
+	image="/images/products/sonoff-zbdongle-e.webp"
+>
+	<section id="cat-answer">
+		<div class="rx">
+			<div class="ans rx-ans">
+				<div class="ans-t">
+					<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+					<p>
+						<strong>Error 205</strong>, no Zigbee route, interview failed or Shelly offline: filter by stack
+						(Zigbee2MQTT, ZHA, Shelly, Homey) — every entry lists time, tools and the fix before you dig into logs.
+					</p>
+				</div>
+				<div class="ans-i">
+					<img
+						src="/images/products/sonoff-zbdongle-e.webp"
+						alt="Zigbee dongle for smart home troubleshooting"
+						width="1200"
+						height="900"
+						loading="eager"
+						decoding="async"
+						data-pagefind-meta="image"
+					/>
+				</div>
+			</div>
+		</div>
+	</section>
+	<TroubleshootingHubContent lang={lang} />
+</DomotiqueToolLayout>

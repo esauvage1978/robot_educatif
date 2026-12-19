@@ -3,9 +3,12 @@ export const SMART_HOME_TOOL_PATHS = {
 	troubleshooting: {
 		fr: '/domotique/codes-erreurs-depannage-zigbee-home-assistant-shelly/',
 		en: '/en/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/',
+		uk: '/uk/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/',
+		ca: '/ca/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/',
 		de: '/de/smart-home/fehlercodes-stoerungen-zigbee-home-assistant-shelly/',
 		it: '/it/domotica/codici-errore-risoluzione-zigbee-home-assistant-shelly/',
 		es: '/es/domotica/codigos-error-solucion-zigbee-home-assistant-shelly/',
+		nl: '/nl/smart-home/foutcodes-zigbee-home-assistant-shelly/',
 	},
 	spareParts: {
 		fr: '/domotique/pieces-detachees-capteurs-compatibles-moins-cher/',

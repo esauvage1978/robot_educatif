@@ -5,7 +5,7 @@ import { TROUBLE_PAGE_META } from '../../data/smartHomeTroubleshooting.mjs';
 import { withBase } from '../../lib/siteUrl';
 
 interface Props {
-	lang: 'fr' | 'en' | 'de' | 'it' | 'es';
+	lang: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
 }
 
 const { lang } = Astro.props;
@@ -35,11 +35,17 @@ const links =
 							{ href: '/it/domotica/miglior-chiavetta-zigbee-home-assistant/', t: 'Chiavetta Zigbee' },
 							{ href: '/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/', t: 'Matrice compatibilità' },
 						]
-					: [
-							{ href: '/es/domotica/zigbee2mqtt-o-zha-home-assistant/', t: 'Zigbee2MQTT o ZHA' },
-							{ href: '/es/domotica/mejor-dongle-zigbee-home-assistant/', t: 'Dongle Zigbee' },
-							{ href: '/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/', t: 'Matriz compatibilidad' },
-						];
+					: lang === 'nl'
+						? [
+								{ href: '/nl/smart-home/zigbee2mqtt-vs-zha-home-assistant/', t: 'Zigbee2MQTT vs ZHA' },
+								{ href: '/nl/smart-home/beste-zigbee-dongle-home-assistant/', t: 'Beste Zigbee-dongle' },
+								{ href: '/nl/smart-home/kompatibiliteit-matrix-home-assistant-homey-zigbee-matter/', t: 'Compatibiliteitsmatrix' },
+							]
+						: [
+								{ href: '/es/domotica/zigbee2mqtt-o-zha-home-assistant/', t: 'Zigbee2MQTT o ZHA' },
+								{ href: '/es/domotica/mejor-dongle-zigbee-home-assistant/', t: 'Dongle Zigbee' },
+								{ href: '/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/', t: 'Matriz compatibilidad' },
+							];
 ---
 
 <p>{meta.intro}</p>
@@ -48,14 +54,6 @@ const links =
 	<nav class="breadcrumb" aria-label="Breadcrumb" style="margin-bottom:1rem;">
 		<a href={withBase('/en/')}>Educational robots</a> · <a href={withBase('/en/smart-home/')}>Smart home</a> · Error codes hub
 	</nav>
-)}
-
-{lang === 'en' && (
-	<p>
-		Browse the rest of the journey in our{' '}
-		<a href={withBase('/en/smart-home/')}>smart home hub</a> (Zigbee dongles, Green vs Pi 5, beginner path).
-		On <strong>/uk/</strong>, <strong>/ca/</strong> and <strong>/us/</strong> URLs, affiliate buttons use Amazon.co.uk, Amazon.ca or Amazon.com; troubleshooting steps and filter labels stay in English.
-	</p>
 )}
 
 {lang === 'en' && (
@@ -93,7 +91,7 @@ const links =
 	showSav={false}
 />
 
-<h2>{lang === 'fr' ? 'Guides liés' : lang === 'de' ? 'Verwandte Ratgeber' : lang === 'it' ? 'Guide collegati' : lang === 'es' ? 'Guías relacionadas' : 'Related guides'}</h2>
+<h2>{lang === 'fr' ? 'Guides liés' : lang === 'de' ? 'Verwandte Ratgeber' : lang === 'it' ? 'Guide collegati' : lang === 'es' ? 'Guías relacionadas' : lang === 'nl' ? 'Gerelateerde gidsen' : 'Related guides'}</h2>
 <ul>
 	{links.map((l) => (
 		<li><a href={withBase(l.href)}>{l.t}</a></li>
