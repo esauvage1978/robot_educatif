@@ -11,6 +11,21 @@ const useCase = USE_CASES.find((u) => u.id === 'garage-porte-smartphone');
 const articlePath = GARAGE_DOOR_PATHS.de;
 const pubDate = new Date('2026-10-29T00:00:00Z');
 const articleUrl = `https://robot-educatif.info${articlePath}`;
+const heroImg = '/images/domotique/porte-garage-nodon-homey/nodon-sin-4-1-20-produit.webp';
+const faqSchema = [
+	{
+		question: 'Brauche ich einen neuen Garagentorantrieb?',
+		answer: 'Meist nein — ein Trockenkontakt-Modul parallel zum Wandtaster reicht bei vielen Anlagen, sofern die VDE-Vorgaben eingehalten werden.',
+	},
+	{
+		question: 'ESP32 oder Zigbee-Relais?',
+		answer: 'ESP32 + ESPHome für WLAN und eigene Logik; Zigbee oder Shelly, wenn Sie bereits einen Mesh-Koordinator oder ein zertifiziertes Relais nutzen.',
+	},
+	{
+		question: 'Ist Fernöffnen sicher?',
+		answer: 'Türzustand zurückmelden, Benachrichtigungen einrichten und nur authentifizierten Home-Assistant-Zugang nutzen — keine offenen Webhooks.',
+	},
+];
 ---
 
 <DomotiqueToolLayout
@@ -21,11 +36,98 @@ const articleUrl = `https://robot-educatif.info${articlePath}`;
 	articlePath={articlePath}
 	hubLabel="Smart Home"
 	repairGuide={false}
+	faqSchema={faqSchema}
+	image={heroImg}
+	guideTemplateStyle={true}
 	breadcrumbItems={[
 		{ name: 'Startseite', url: withBase('/de/') },
 		{ name: 'Smart Home', url: withBase('/de/smart-home/') },
 		{ name: guide.title, url: withBase(articlePath) },
 	]}
 >
+	<section id="cat-answer">
+		<div class="rx">
+			<div class="ans rx-ans">
+				<div class="ans-t">
+					<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+					<p>
+						<strong>ESP32 + ESPHome oder Shelly/Zigbee</strong> pulst den Antrieb wie ein Wandtaster: Trockenkontakt,
+						Status in Home Assistant, Automationen — VDE-Regeln bei 230-V-Anschlüssen beachten.
+					</p>
+				</div>
+				<div class="ans-i">
+					<img
+						src={heroImg}
+						alt="Vernetztes Garagentor mit Home Assistant"
+						width="1200"
+						height="900"
+						loading="eager"
+						decoding="async"
+						data-pagefind-meta="image"
+					/>
+				</div>
+			</div>
+		</div>
+	</section>
 	<GarageDoorLocalizedPage guide={guide} articleUrl={articleUrl} useCase={useCase} lang="de" />
+	<section class="gt-points" aria-labelledby="gt-points-title">
+		<h2 id="gt-points-title" class="gt-h2">Das Wichtigste</h2>
+		<p class="gt-section-intro">Drei Punkte vor dem Anschluss am Antrieb.</p>
+		<div class="gt-points__grid">
+			<div class="gt-point">
+				<span class="gt-point__icon" aria-hidden="true">✓</span>
+				<h3 class="gt-point__title">Trockenkontakt</h3>
+				<p class="gt-point__text">Viele Antriebe lassen sich parallel zum Taster schalten — Handbuch lesen.</p>
+			</div>
+			<div class="gt-point">
+				<span class="gt-point__icon" aria-hidden="true">⚠</span>
+				<h3 class="gt-point__title">Rückmeldung</h3>
+				<p class="gt-point__text">Türkontakt oder kompatibler Controller für offen/geschlossen in HA.</p>
+			</div>
+			<div class="gt-point">
+				<span class="gt-point__icon" aria-hidden="true">ℹ</span>
+				<h3 class="gt-point__title">Sicherer Zugriff</h3>
+				<p class="gt-point__text">Nur authentifizierten Fernzugriff auf Home Assistant — keine offenen URLs.</p>
+			</div>
+		</div>
+	</section>
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+		<div class="rx">
+			<article class="cmp-c v">
+				<div class="feat">
+					<p>
+						<strong>Erst Trockenkontakt testen</strong>, Zustand in Home Assistant prüfen, dann montieren — Fernöffnen lohnt
+						sich nur mit verlässlicher Rückmeldung.
+					</p>
+				</div>
+			</article>
+		</div>
+	</section>
+	<section class="gt-faq" aria-labelledby="gt-faq-title">
+		<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+		<div class="gt-faq__list">
+			<details class="gt-fold gt-fold--faq">
+				<summary><span class="gt-fold__label">Neuer Antrieb?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+				<div class="gt-fold__answer"><p>Meist nicht — Modul parallel zum Taster reicht oft.</p></div>
+			</details>
+			<details class="gt-fold gt-fold--faq">
+				<summary><span class="gt-fold__label">ESP32 oder Zigbee?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+				<div class="gt-fold__answer"><p>ESP32 für WLAN-Logik; Zigbee/Shelly für zertifiziertes Relais am Mesh.</p></div>
+			</details>
+			<details class="gt-fold gt-fold--faq">
+				<summary><span class="gt-fold__label">Fernöffnen sicher?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+				<div class="gt-fold__answer"><p>Authentifizierter HA-Zugang und Benachrichtigungen — keine offenen Webhooks.</p></div>
+			</details>
+		</div>
+	</section>
+	<section class="gt-readalso" aria-labelledby="gt-readalso-title">
+		<h2 id="gt-readalso-title">Weiterlesen</h2>
+		<h3><a href="/de/smart-home/esp32-smart-home-projektideen/">ESP32-Projektideen</a></h3>
+		<img src="/images/illustrations/projets-esp32-domotique.webp" alt="" width="1200" height="675" loading="lazy" />
+		<h3><a href="/de/smart-home/esp32-verkabelung-gpio-grundlagen/">ESP32 GPIO-Verkabelung</a></h3>
+		<img src="/images/domotique/electrohobby-unboxing/14-colis-ouvert-cartes-electrohobby.webp" alt="" width="1200" height="900" loading="lazy" />
+		<h3><a href="/de/smart-home/einstieg/">Smart-Home-Einstieg</a></h3>
+		<img src="/images/domotique/porte-garage-nodon-homey/nodon-sin-4-1-20-produit.webp" alt="" width="1200" height="900" loading="lazy" />
+	</section>
 </DomotiqueToolLayout>

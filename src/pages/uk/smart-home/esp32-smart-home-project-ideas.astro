@@ -4,6 +4,8 @@ import Esp32SmartHomeProjectIdeasBody from '../../../components/Esp32SmartHomePr
 import { ESP32_HUB_FAQ, ESP32_SMART_HOME_HUB_ANGLO } from '../../../data/esp32SmartHomeHubAnglo.mjs';
 
 const c = ESP32_SMART_HOME_HUB_ANGLO.uk;
+const heroImg = '/images/domotique/electrohobby-unboxing/14-colis-ouvert-cartes-electrohobby.webp';
+const faqPick = ESP32_HUB_FAQ.slice(0, 3);
 ---
 
 <EnPost
@@ -11,7 +13,84 @@ const c = ESP32_SMART_HOME_HUB_ANGLO.uk;
 	description={c.description}
 	updated={c.updated}
 	lang={c.htmlLang}
+	heroImage={heroImg}
 	faqSchema={ESP32_HUB_FAQ}
 >
+	<section id="cat-answer">
+		<div class="rx">
+			<div class="ans rx-ans">
+				<div class="ans-t">
+					<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+					<p>
+						<strong>Ten ESPHome builds for UK homes</strong>: flash one ESP32, start with a DHT22 or BME280 room sensor,
+						check entities in Home Assistant, then add mmWave presence or a relay — order parts on Amazon.co.uk.
+					</p>
+				</div>
+				<div class="ans-i">
+					<img
+						src={heroImg}
+						alt="ESP32 boards for UK smart home projects"
+						width="1200"
+						height="900"
+						loading="eager"
+						decoding="async"
+						data-pagefind-meta="image"
+					/>
+				</div>
+			</div>
+		</div>
+	</section>
 	<Esp32SmartHomeProjectIdeasBody marketKey="uk" />
+	<section class="gt-points" aria-labelledby="gt-points-title">
+		<h2 id="gt-points-title" class="gt-h2">Key takeaways</h2>
+		<p class="gt-section-intro">Three checks before you wire anything to the mains.</p>
+		<div class="gt-points__grid">
+			<div class="gt-point">
+				<span class="gt-point__icon" aria-hidden="true">✓</span>
+				<h3 class="gt-point__title">5 V USB bench power</h3>
+				<p class="gt-point__text">Prototype on USB first — 230 V loads need a rated relay and Part P where required.</p>
+			</div>
+			<div class="gt-point">
+				<span class="gt-point__icon" aria-hidden="true">✓</span>
+				<h3 class="gt-point__title">ESPHome YAML</h3>
+				<p class="gt-point__text">Configure sensors in YAML; you rarely need custom firmware on beginner projects.</p>
+			</div>
+			<div class="gt-point">
+				<span class="gt-point__icon" aria-hidden="true">✓</span>
+				<h3 class="gt-point__title">One node first</h3>
+				<p class="gt-point__text">Confirm the first entity in Home Assistant before filling the 2.4 GHz band.</p>
+			</div>
+		</div>
+	</section>
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+		<div class="rx">
+			<article class="cmp-c v">
+				<div class="feat">
+					<p>
+						<strong>Pick the temperature project first</strong>, flash ESPHome once, then scale to relays only when readings
+						look stable for 24 hours in Home Assistant.
+					</p>
+				</div>
+			</article>
+		</div>
+	</section>
+	<section class="gt-faq" aria-labelledby="gt-faq-title">
+		<h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
+		<div class="gt-faq__list">
+			{
+				faqPick.map((item) => (
+					<details class="gt-fold gt-fold--faq">
+						<summary>
+							<span class="gt-fold__label">{item.question}</span>
+							<span class="gt-fold__chev" aria-hidden="true" />
+						</summary>
+						<div class="gt-fold__answer">
+							<p>{item.answer}</p>
+						</div>
+					</details>
+				))
+			}
+		</div>
+	</section>
 </EnPost>

@@ -16,10 +16,17 @@ categories:
   - "Programmation"
   - "Tutoriel"
   - "Avancé"
+heroImage: ../../assets/blog-heroes/hero-python-regex.webp
 ---
 
 Python reste **dynamiquement typé** à l’exécution, mais les **annotations** (`def f(x: int) -> str`) permettent des **vérifications statiques** avec **mypy**, **pyright**, **PyCharm**, etc. Au-delà de **`int`** et **`str`**, le module **`typing`** (et depuis 3.9+ souvent les **builtins** en minuscules pour les collections) offre **`Protocol`** (structural subtyping), **génériques** (`TypeVar`), **`TypedDict`** pour JSON structuré, **`Literal`** pour constantes, etc.
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Optional, Union, generics, Protocol, TypedDict, Literal ; mypy en bref ; ressources ; 20 exercices avec solutions repliables.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-av-typing-avance.webp" alt="Python avancé — typage statique avancé (typing, Protocol)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 ## 1. Union et Optional
 
 **`Optional[X]`** équivaut à **`X | None`** (Python 3.10+). **`Union[A, B]`** = **`A | B`**.
@@ -291,6 +298,20 @@ def is_str_list(x: list[object]) -> TypeGuard[list[str]]:
 ## Suite du parcours
 
 [Packaging et pyproject.toml](/python-av-packaging-pyproject/) : rendre un projet installable.
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Points clés</h2>
+<p class="gt-section-intro">Trois repères avant de passer à la suite.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Objectif du chapitre</h3><p class="gt-point__text">Lisez le script complet en fin d’article avant de modifier votre copie.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Tester tôt</h3><p class="gt-point__text">Exécutez le fichier après chaque section pour voir la sortie console.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Série</h3><p class="gt-point__text">Gardez les noms de variables identiques au chapitre suivant.</p></div>
+</div>
+</section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Python avancé </strong> — validez le script du chapitre, puis enchaînez avec la partie suivante du parcours.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Prérequis ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Python 3.10+ et les leçons du parcours indiquées en tête d’article.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Combien de temps ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Comptez 30 à 45 minutes pour lire, coder et tester le script du chapitre.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Et la suite ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Suivez le lien « Suite » ou « Next » en fin d’article — chaque chapitre s’appuie sur le précédent.</p></div></details></div></section>
+
+
 
 ## Amazon (partenaire)
 

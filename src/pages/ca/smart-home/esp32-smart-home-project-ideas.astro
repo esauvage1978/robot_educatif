@@ -4,6 +4,8 @@ import Esp32SmartHomeProjectIdeasBody from '../../../components/Esp32SmartHomePr
 import { ESP32_HUB_FAQ, ESP32_SMART_HOME_HUB_ANGLO } from '../../../data/esp32SmartHomeHubAnglo.mjs';
 
 const c = ESP32_SMART_HOME_HUB_ANGLO.ca;
+const heroImg = '/images/domotique/electrohobby-unboxing/14-colis-ouvert-cartes-electrohobby.webp';
+const faqPick = ESP32_HUB_FAQ.slice(0, 3);
 ---
 
 <EnPost
@@ -11,7 +13,84 @@ const c = ESP32_SMART_HOME_HUB_ANGLO.ca;
 	description={c.description}
 	updated={c.updated}
 	lang={c.htmlLang}
+	heroImage={heroImg}
 	faqSchema={ESP32_HUB_FAQ}
 >
+	<section id="cat-answer">
+		<div class="rx">
+			<div class="ans rx-ans">
+				<div class="ans-t">
+					<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+					<p>
+						<strong>ESPHome on ESP32 for Canadian homes</strong>: USB-powered bench builds first, temperature sensor as
+						project 1, entities in Home Assistant, then relays — source boards on Amazon.ca and follow the CEC for mains.
+					</p>
+				</div>
+				<div class="ans-i">
+					<img
+						src={heroImg}
+						alt="ESP32 kit for Canadian smart home makers"
+						width="1200"
+						height="900"
+						loading="eager"
+						decoding="async"
+						data-pagefind-meta="image"
+					/>
+				</div>
+			</div>
+		</div>
+	</section>
 	<Esp32SmartHomeProjectIdeasBody marketKey="ca" />
+	<section class="gt-points" aria-labelledby="gt-points-title">
+		<h2 id="gt-points-title" class="gt-h2">Key takeaways</h2>
+		<p class="gt-section-intro">Three habits before you move from bench to wall box.</p>
+		<div class="gt-points__grid">
+			<div class="gt-point">
+				<span class="gt-point__icon" aria-hidden="true">✓</span>
+				<h3 class="gt-point__title">USB prototypes</h3>
+				<p class="gt-point__text">Run sensors on 5 V USB — 120 V branch circuits need certified relays and the CEC.</p>
+			</div>
+			<div class="gt-point">
+				<span class="gt-point__icon" aria-hidden="true">✓</span>
+				<h3 class="gt-point__title">ESPHome YAML</h3>
+				<p class="gt-point__text">Flash ESPHome once; beginner projects stay in configuration, not C firmware.</p>
+			</div>
+			<div class="gt-point">
+				<span class="gt-point__icon" aria-hidden="true">✓</span>
+				<h3 class="gt-point__title">Stable first node</h3>
+				<p class="gt-point__text">One reliable entity in Home Assistant beats ten half-flashed boards.</p>
+			</div>
+		</div>
+	</section>
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+		<div class="rx">
+			<article class="cmp-c v">
+				<div class="feat">
+					<p>
+						<strong>Start with the temperature walkthrough</strong>, enable OTA updates, and add garage or relay projects only
+						after graphs look sane in Home Assistant.
+					</p>
+				</div>
+			</article>
+		</div>
+	</section>
+	<section class="gt-faq" aria-labelledby="gt-faq-title">
+		<h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
+		<div class="gt-faq__list">
+			{
+				faqPick.map((item) => (
+					<details class="gt-fold gt-fold--faq">
+						<summary>
+							<span class="gt-fold__label">{item.question}</span>
+							<span class="gt-fold__chev" aria-hidden="true" />
+						</summary>
+						<div class="gt-fold__answer">
+							<p>{item.answer}</p>
+						</div>
+					</details>
+				))
+			}
+		</div>
+	</section>
 </EnPost>

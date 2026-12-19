@@ -20,6 +20,12 @@ categories:
 ---
 Un **bug** est un comportement non voulu ; une **exception** est le mécanisme par lequel Python **arrête** une ligne qui échoue et affiche un **traceback**. Savoir **lire** ce message et **entourer** les zones fragiles avec `try` / `except` rend les programmes plus **robustes** — comme pour les [fichiers](/python-fichiers-texte/) manquants ou les **`int(input())`** qui reçoivent du texte invalide.
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Erreurs Python : lire un traceback, isoler le cas avec try et except, puis déboguer sans masquer la cause. Vingt exercices corrigés sur des cas concrets.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-erreurs-debogage.webp" alt="Python — erreurs, exceptions et débogage" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 ## 1. Erreurs fréquentes au début
 
 <div class="tableau empile">
@@ -405,6 +411,20 @@ except ZeroDivisionError:
 ## Suite du parcours
 
 Le [mini-jeu « plus ou moins »](/python-mini-jeu-terminal/) assemble boucles, `input`, `random` et un `try` / `except` propre sur la saisie.
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Points clés</h2>
+<p class="gt-section-intro">Trois repères avant de passer à la suite.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Objectif du chapitre</h3><p class="gt-point__text">Lisez le script complet en fin d’article avant de modifier votre copie.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Tester tôt</h3><p class="gt-point__text">Exécutez le fichier après chaque section pour voir la sortie console.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Série</h3><p class="gt-point__text">Gardez les noms de variables identiques au chapitre suivant.</p></div>
+</div>
+</section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Python </strong> — validez le script du chapitre, puis enchaînez avec la partie suivante du parcours.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Prérequis ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Python 3.10+ et les leçons du parcours indiquées en tête d’article.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Combien de temps ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Comptez 30 à 45 minutes pour lire, coder et tester le script du chapitre.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Et la suite ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Suivez le lien « Suite » ou « Next » en fin d’article — chaque chapitre s’appuie sur le précédent.</p></div></details></div></section>
+
+
 
 ## Amazon (partenaire)
 

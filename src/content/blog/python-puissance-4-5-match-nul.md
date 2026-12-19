@@ -1,6 +1,6 @@
 ---
 title: "Puissance 4 en Python (5/6) — match nul et messages"
-description: "Console, grille_pleine apres chaque coup ; partie complete deux humains ; .py telechargeable."
+description: "Puissance 4 en Python (5/6) : tester la victoire avant le match nul, grille pleine à 42 pions, messages console et script puissance4_chapitre_05.py."
 pubDate: 2026-03-29
 updatedDate: 2026-03-28
 heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
@@ -20,6 +20,12 @@ categories:
 ---
 Après chaque coup réussi : d’abord **`victoire`**, sinon **`grille_pleine`** → **match nul** (42 coups maximum sans 4 alignés). L’ordre est important : on teste la victoire **avant** de changer de joueur.
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p><strong>Victoire avant nul.</strong> Après chaque coup : si quatre alignés, fin ; sinon si grille pleine, match nul ; sinon changez de joueur.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-puissance-4-5-match-nul.webp" alt="Puissance 4 en Python (5/6) — match nul et messages" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 ## 1. Grille pleine
 
 ```python
@@ -160,6 +166,20 @@ if __name__ == "__main__":
 1. Compte les coups joués et affiche-les en fin de partie.
 2. Ajoute `effacer_ecran()` avec `os.system("cls")` / `clear` entre les tours (deux humains sur la même machine).
 3. Propose **rejouer** après une partie (`input("Encore ? o/n")`).
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Points clés</h2>
+<p class="gt-section-intro">Trois repères avant de passer à la suite.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Ordre des tests</h3><p class="gt-point__text">victoire puis grille_pleine — le 42e pion peut gagner.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">42 cases</h3><p class="gt-point__text">Un plateau plein sans quatre alignés = nul.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Messages FR</h3><p class="gt-point__text">Le fichier téléchargeable garde les textes français ; la logique reste la même.</p></div>
+</div>
+</section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Puissance 4 en Python (5/6) </strong> — validez le script du chapitre, puis enchaînez avec la partie suivante du parcours.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Victoire avant nul ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Le 42e pion peut compléter une ligne — testez toujours la victoire avant la grille pleine.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Combien de cases ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>6×7 = 42 cases. Plateau plein sans quatre alignés = match nul.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Messages du fichier ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Le .py téléchargeable garde les textes français ; la logique est identique sur toutes les langues du site.</p></div></details></div></section>
+
+
 
 ## Télécharger ce chapitre
 

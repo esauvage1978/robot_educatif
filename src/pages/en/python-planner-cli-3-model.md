@@ -8,10 +8,17 @@ faqSchema:
     answer: "storage does raw persistence. service holds the business rules and the orchestration. Keep that split so each module has one job."
   - question: "What if duration_minutes is negative?"
     answer: "Reject it. If duration is not None and duration is less than 0, raise ValueError with a clear message such as invalid duration."
+heroImage: "/images/illustrations/projet-inter-agenda-3-modele-poo.webp"
 ---
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>An Event class, date checks with datetime, and AgendaService, kept apart from storage. Twelve exercises on ids, filters, and validation.</p>
+</div><div class="ans-i"><img src="/images/illustrations/projet-inter-agenda-3-modele-poo.webp" alt="CLI planner project (3/6): domain model and classes" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 The **`model`** describes the **shape** of events and the **dict ↔ object** conversions. The **`service`** applies the **rules**: add an event with a new **`id`**, filter by dates, delete. Keep **`storage`** unaware of the domain classes (it only handles JSON **dict** values), or provide **methods** `Event.to_dict()` / `Event.from_dict()`. Both approaches are valid if you stay **consistent**.
 
 Previous chapter: [data and pathlib](/en/python-planner-cli-2-pathlib/).
@@ -163,6 +170,20 @@ e.id = str(uuid.uuid4())</code></pre>
 ## Next
 
 [Tests with pytest](/en/python-planner-cli-4-pytest/)
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Key takeaways</h2>
+<p class="gt-section-intro">Three checkpoints for this lesson.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Chapter goal</h3><p class="gt-point__text">Run the downloadable script at the bottom before refactoring your copy.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Test early</h3><p class="gt-point__text">Execute after each section and compare terminal output.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Series order</h3><p class="gt-point__text">Keep variable names aligned with the next chapter.</p></div>
+</div>
+</section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Chapter done</strong> when the script runs cleanly — open the next link in the series.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
+<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">What is the split between storage and service?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>storage does raw persistence. service holds the business rules and the orchestration. Keep that split so each module has one job.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">What if duration_minutes is negative?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Reject it. If duration is not None and duration is less than 0, raise ValueError with a clear message such as invalid duration.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">FAQ 3</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>storage does raw persistence. service holds the business rules and the orchestration. Keep that split so each module has one job.</p></div></details></div></section>
+
+
 
 ## Amazon
 

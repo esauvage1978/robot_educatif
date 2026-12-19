@@ -8,10 +8,17 @@ faqSchema:
     answer: "Every future cell must sit inside the grid and still be water, the character \".\". If one cell fails, the placement is refused."
   - question: "Why store the coordinates in flotte?"
     answer: "Part 4 uses that list when you fire. Each ship is the list of squares it occupies."
+heroImage: "/images/illustrations/python-bataille-navale-3-placement-bateaux.webp"
 ---
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Place the five ships with no overlap: free cells, horizontal or vertical, keyboard entry or a random draw. Chapter 3 of the Python Battleship project.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-bataille-navale-3-placement-bateaux.webp" alt="Python Battleship (3/6): placing the ships" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 **Direct answer** — Each ship occupies adjacent squares, **horizontally** or **vertically**. Before you write `#` on the grid, test every square with `cases_libres`. Store the coordinates in a `flotte` list for part 4 (shots).
 
 This chapter is part of the [Python Battleship project](/programmation/bataille-navale/) (a six-part series). You already know how to [create and display a grid](/en/python-battleship-2-grid-display/). What is left is to **place the ships** on the defense grid.
@@ -264,6 +271,20 @@ if __name__ == "__main__":
 ## Download this chapter
 
 **[bataille_chapitre_03.py](/downloads/bataille-navale/bataille_chapitre_03.py)**
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Key takeaways</h2>
+<p class="gt-section-intro">Three checkpoints for this lesson.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Chapter goal</h3><p class="gt-point__text">Run the downloadable script at the bottom before refactoring your copy.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Test early</h3><p class="gt-point__text">Execute after each section and compare terminal output.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Series order</h3><p class="gt-point__text">Keep variable names aligned with the next chapter.</p></div>
+</div>
+</section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Chapter done</strong> when the script runs cleanly — open the next link in the series.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
+<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">What does cases_libres check before you place a ship?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Every future cell must sit inside the grid and still be water, the character \".\". If one cell fails, the placement is refused.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Why store the coordinates in flotte?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Part 4 uses that list when you fire. Each ship is the list of squares it occupies.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">FAQ 3</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Every future cell must sit inside the grid and still be water, the character \".\". If one cell fails, the placement is refused.</p></div></details></div></section>
+
+
 
 ## Amazon
 

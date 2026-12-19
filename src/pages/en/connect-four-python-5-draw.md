@@ -3,10 +3,24 @@ layout: ../../layouts/EnPost.astro
 title: "Connect Four in Python, chapter 5: a draw"
 description: "End a Connect Four game on a win or on a full board, and test the win before the draw."
 updated: "11 November 2026"
+faqSchema:
+  - question: "Prerequisites?"
+    answer: "Python 3.10+ and the linked earlier lessons on this site."
+  - question: "How long?"
+    answer: "Allow 30–45 minutes to read and run the chapter script."
+  - question: "What is next?"
+    answer: "Follow the next-chapter link at the bottom — order matters."
+heroImage: "/images/illustrations/python-puissance-4-5-match-nul.webp"
 ---
 
 The downloadable script is the same file as on the French page, so its messages stay in French.
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p><strong>Test win before draw.</strong> After each legal move: if four in a row, stop; else if the board is full, declare a draw; otherwise switch players.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-puissance-4-5-match-nul.webp" alt="Connect Four in Python, chapter 5: a draw" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 A game ends in two ways. Someone has four in a row, or the board is full and nobody does. The board holds 42 tokens. If all 42 have been played without a win, the game is a draw.
 
 The order of the tests is the whole point of this chapter. After a successful drop:
@@ -146,6 +160,20 @@ def partie_deux_humains():
 if __name__ == "__main__":
     partie_deux_humains()
 ```
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Key takeaways</h2>
+<p class="gt-section-intro">Three checkpoints for this lesson.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Check order</h3><p class="gt-point__text">Win test before full-board test — the last token can win.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">42 cases</h3><p class="gt-point__text">Un plateau plein sans quatre alignés = nul.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Messages FR</h3><p class="gt-point__text">Le fichier téléchargeable garde les textes français ; la logique reste la même.</p></div>
+</div>
+</section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Chapter done</strong> when the script runs cleanly — open the next link in the series.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
+<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Prerequisites?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Python 3.10+ and the linked earlier lessons on this site.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">How long?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Allow 30–45 minutes to read and run the chapter script.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">What is next?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Follow the next-chapter link at the bottom — order matters.</p></div></details></div></section>
+
+
 
 ## Download
 

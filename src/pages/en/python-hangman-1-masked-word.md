@@ -8,6 +8,7 @@ faqSchema:
     answer: "You can replace one index when a letter matches. A string is immutable, so a list of the same length is the simplest way to reveal letters in place."
   - question: "Why use a set for letters already guessed?"
     answer: "Membership tests on a set are O(1) on average, so you can reject a repeated letter without scanning a list."
+heroImage: "/images/illustrations/python-pendu-1-cahier-mot-masque.webp"
 ---
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
@@ -20,6 +21,12 @@ This series has **six articles**. This one sets the rules and the **core** with 
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/programmation/pendu/">Hangman series</a> · <a href="/programmation/python/">Python course</a></nav>
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Set hangman rules, hardcode a secret word, build a mask of underscores the same length, and reveal each letter when the player guesses it right.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-pendu-1-cahier-mot-masque.webp" alt="Hangman in Python (1/6): brief and masked word" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 You work in a **terminal** (PowerShell, Command Prompt, or the built-in terminal in VS Code / Thonny): you run each script with `python your_file.py`.
 
 Example after a letter is found:
@@ -130,6 +137,20 @@ def main():
 if __name__ == "__main__":
     main()
 ```
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Key takeaways</h2>
+<p class="gt-section-intro">Three checkpoints for this lesson.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Chapter goal</h3><p class="gt-point__text">Run the downloadable script at the bottom before refactoring your copy.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Test early</h3><p class="gt-point__text">Execute after each section and compare terminal output.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Series order</h3><p class="gt-point__text">Keep variable names aligned with the next chapter.</p></div>
+</div>
+</section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Chapter done</strong> when the script runs cleanly — open the next link in the series.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
+<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Why store the mask as a list of characters?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>You can replace one index when a letter matches. A string is immutable, so a list of the same length is the simplest way to reveal letters in place.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Why use a set for letters already guessed?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Membership tests on a set are O(1) on average, so you can reject a repeated letter without scanning a list.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">FAQ 3</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>You can replace one index when a letter matches. A string is immutable, so a list of the same length is the simplest way to reveal letters in place.</p></div></details></div></section>
+
+
 
 ## Download this chapter
 

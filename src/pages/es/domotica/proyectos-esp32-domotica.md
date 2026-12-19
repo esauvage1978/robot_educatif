@@ -5,10 +5,24 @@ description: "Proyectos ESP32 + ESPHome: sensores, relés, LED, estación meteo,
 updated: "3 de diciembre de 2026"
 shareTitle: "10 proyectos ESP32 domótica"
 shareDescription: "Hub de proyectos ESP32 con ESPHome: por dificultad y enlaces a guías paso a paso."
+faqSchema:
+  - question: "¿Requisitos?"
+    answer: "Python 3.10+ y los capítulos previos enlazados arriba."
+  - question: "¿Cuánto tiempo?"
+    answer: "30–45 minutos para leer y probar el script."
+  - question: "¿Siguiente paso?"
+    answer: "Siga el enlace al capítulo siguiente al final."
+heroImage: "/images/illustrations/projets-esp32-domotique.webp"
 ---
 
 <nav class="breadcrumb" aria-label="Miga de pan"><a href="/es/domotica/">Domótica</a> · Proyectos ESP32</nav>
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p><strong>ESPHome + ESP32</strong> : commencez par un capteur USB (température), validez l’entité dans Home Assistant, puis seulement un relais ou la présence mmWave.</p>
+</div><div class="ans-i"><img src="/images/illustrations/projets-esp32-domotique.webp" alt="10 proyectos ESP32 para domótica con ESPHome y Home Assistant" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 <figure>
 <a href="/es/domotica/unboxing-kit-electrohobby-esp32/"><img src="/images/domotique/electrohobby-unboxing/14-colis-ouvert-cartes-electrohobby.webp" alt="Paquete de ElectroHobby.es abierto, con placas ESP32 y tarjetas memo" width="1600" height="2133" /></a>
 <figcaption><a href="/es/domotica/unboxing-kit-electrohobby-esp32/">Unboxing del kit ESP32 cedido por ElectroHobby.es</a> — 2 ESP32 DevKit, ESP32-C3 Super Mini y sensores.</figcaption>
@@ -178,3 +192,16 @@ Con un cargador USB de 5 V de calidad (1 A suele bastar para un sensor) o una fu
 - [Todas las guías](/es/domotica/)
 
 Recursos: [esphome.io](https://esphome.io), [community.home-assistant.io](https://community.home-assistant.io). Los enlaces de Amazon son enlaces de afiliado: el sitio puede recibir una comisión, sin coste adicional para ti.
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Puntos clave</h2>
+<p class="gt-section-intro">Tres ideas clave para este capítulo.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Alimentation USB</h3><p class="gt-point__text">Prototype sur 5 V USB avant tout travail sur le 230 V.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">YAML ESPHome</h3><p class="gt-point__text">Peu de C : configuration et flashing ESPHome.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Un projet à la fois</h3><p class="gt-point__text">Un nœud stable avant d’en empiler dix sur le Wi-Fi.</p></div>
+</div>
+</section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Capítulo listo</strong> cuando el script corre sin error — abra el enlace del capítulo siguiente.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2>
+<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Requisitos?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Python 3.10+ y los capítulos previos enlazados arriba.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Cuánto tiempo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>30–45 minutos para leer y probar el script.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Siguiente paso?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Siga el enlace al capítulo siguiente al final.</p></div></details></div></section>
+

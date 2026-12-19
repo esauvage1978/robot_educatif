@@ -3,10 +3,24 @@ layout: ../../layouts/EsPost.astro
 title: "Conecta 4 en Python, capítulo 5: tablas"
 description: "Terminar la partida con cuatro en línea o con el tablero lleno. Comprobar la victoria antes de las tablas."
 updated: "11 November 2026"
+faqSchema:
+  - question: "¿Requisitos?"
+    answer: "Python 3.10+ y los capítulos previos enlazados arriba."
+  - question: "¿Cuánto tiempo?"
+    answer: "30–45 minutos para leer y probar el script."
+  - question: "¿Siguiente paso?"
+    answer: "Siga el enlace al capítulo siguiente al final."
+heroImage: "/images/illustrations/python-puissance-4-5-match-nul.webp"
 ---
 
 El archivo descargable es el mismo que en la página francesa, así que los mensajes siguen en francés.
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p><strong>Test win before draw.</strong> After each legal move: if four in a row, stop; else if the board is full, declare a draw; otherwise switch players.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-puissance-4-5-match-nul.webp" alt="Conecta 4 en Python, capítulo 5: tablas" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 Una partida termina de dos maneras. Alguien tiene cuatro en línea, o el tablero está lleno y nadie los tiene. El tablero cabe 42 fichas. Si se han jugado las 42 sin victoria, la partida es tablas.
 
 El orden de las pruebas es el contenido de este capítulo. Después de una caída válida:
@@ -150,6 +164,20 @@ if __name__ == "__main__":
 ## Descarga
 
 **[puissance4_chapitre_05.py](/downloads/puissance4/puissance4_chapitre_05.py)**
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Puntos clave</h2>
+<p class="gt-section-intro">Tres ideas clave para este capítulo.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Check order</h3><p class="gt-point__text">Win test before full-board test — the last token can win.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">42 cases</h3><p class="gt-point__text">Un plateau plein sans quatre alignés = nul.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Messages FR</h3><p class="gt-point__text">Le fichier téléchargeable garde les textes français ; la logique reste la même.</p></div>
+</div>
+</section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Capítulo listo</strong> cuando el script corre sin error — abra el enlace del capítulo siguiente.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2>
+<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Requisitos?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Python 3.10+ y los capítulos previos enlazados arriba.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Cuánto tiempo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>30–45 minutos para leer y probar el script.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Siguiente paso?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Siga el enlace al capítulo siguiente al final.</p></div></details></div></section>
+
+
 
 ## Siguiente
 

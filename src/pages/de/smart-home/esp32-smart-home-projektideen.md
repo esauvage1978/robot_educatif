@@ -3,10 +3,24 @@ layout: ../../../layouts/DePost.astro
 title: "10 ESP32-Projekte fürs Smart Home mit ESPHome"
 description: "ESP32 Smart-Home-Projekte nach Schwierigkeit: Temperatur, Notfall-Taster, mmWave, CO₂ und mehr für Home Assistant. Übersicht Material, Kostenhinweis und FAQ."
 updated: "19. Dezember 2026"
+faqSchema:
+  - question: "Voraussetzungen?"
+    answer: "Python 3.10+ und die genannten Grundlagen-Kapitel."
+  - question: "Wie lange?"
+    answer: "Etwa 30–45 Minuten zum Lesen und Ausführen des Skripts."
+  - question: "Weiter?"
+    answer: "Dem Link zum nächsten Kapitel am Seitenende folgen."
+heroImage: "/images/illustrations/projets-esp32-domotique.webp"
 ---
 
 > **Kurzantwort** — Starten Sie mit **Projekt 1 (Temperatur BME280/DHT22)** : wenig Teile, ein bis zwei Stunden, sauberer Einstieg in ESPHome. Danach **Notfall-Taster** oder **Status-LED**; für Präsenz **LD2410 (mmWave)**. Board-Empfehlung: [Welche ESP32-Platine?](/de/smart-home/welche-esp32-platine-smart-home/). Flashen: [ESP32 mit ESPHome](/de/smart-home/esp32-esphome-flashen/), Einbindung: [ESPHome in Home Assistant](/de/smart-home/esphome-home-assistant-installieren/).
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p><strong>ESPHome + ESP32</strong>: mit Temperatur-Sensor starten, in Home Assistant prüfen, dann Relais oder mmWave.</p>
+</div><div class="ans-i"><img src="/images/illustrations/projets-esp32-domotique.webp" alt="10 ESP32-Projekte fürs Smart Home mit ESPHome" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 <figure>
 <a href="/de/smart-home/electrohobby-esp32-kit-auspacken/"><img src="/images/domotique/electrohobby-unboxing/14-colis-ouvert-cartes-electrohobby.webp" alt="Geöffnetes Paket von ElectroHobby.es mit ESP32-Platinen und Merkkarten" width="1600" height="2133" /></a>
 <figcaption><a href="/de/smart-home/electrohobby-esp32-kit-auspacken/">Unboxing des von ElectroHobby.es geschenkten ESP32-Kits</a> — 2 ESP32-DevKit, ESP32-C3 Super Mini und Sensoren.</figcaption>
@@ -133,3 +147,16 @@ Der ESP8266 funktioniert weiterhin, für neue Projekte ist der ESP32 aber die be
 ### Braucht ein ESP32-Sensor Internet?
 
 Nein. Der ESP32 spricht im lokalen Netz mit Home Assistant. Internet wird nur für die Installation und Updates von ESPHome gebraucht.
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Das Wichtigste</h2>
+<p class="gt-section-intro">Drei Punkte für dieses Kapitel.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Alimentation USB</h3><p class="gt-point__text">Prototype sur 5 V USB avant tout travail sur le 230 V.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">YAML ESPHome</h3><p class="gt-point__text">Peu de C : configuration et flashing ESPHome.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Un projet à la fois</h3><p class="gt-point__text">Un nœud stable avant d’en empiler dix sur le Wi-Fi.</p></div>
+</div>
+</section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Dieses Kapitel</strong> ist bestanden, wenn das Skript ohne Traceback läuft — dann das nächste Kapitel öffnen.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Voraussetzungen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Python 3.10+ und die genannten Grundlagen-Kapitel.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wie lange?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Etwa 30–45 Minuten zum Lesen und Ausführen des Skripts.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Weiter?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Dem Link zum nächsten Kapitel am Seitenende folgen.</p></div></details></div></section>
+

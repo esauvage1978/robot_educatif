@@ -11,6 +11,21 @@ const useCase = USE_CASES.find((u) => u.id === 'garage-porte-smartphone');
 const articlePath = GARAGE_DOOR_PATHS.en;
 const pubDate = new Date('2026-10-29T00:00:00Z');
 const articleUrl = `https://robot-educatif.info${articlePath}`;
+const heroImg = '/images/domotique/porte-garage-nodon-homey/nodon-sin-4-1-20-produit.webp';
+const faqSchema = [
+	{
+		question: 'Do I need a new garage door opener?',
+		answer: 'Usually no — a dry-contact module wired like the wall button is enough on many European installs when local rules allow it.',
+	},
+	{
+		question: 'ESP32 or Zigbee relay?',
+		answer: 'ESP32 + ESPHome suits Wi-Fi and custom automations; Zigbee or Shelly fits when you already run a mesh or want a certified relay module.',
+	},
+	{
+		question: 'Is remote open safe?',
+		answer: 'Use door state feedback, notifications, and only open when expected — never expose an unsecured webhook on the public internet.',
+	},
+];
 ---
 
 <DomotiqueToolLayout
@@ -21,11 +36,98 @@ const articleUrl = `https://robot-educatif.info${articlePath}`;
 	articlePath={articlePath}
 	hubLabel="Smart home"
 	repairGuide={false}
+	faqSchema={faqSchema}
+	image={heroImg}
+	guideTemplateStyle={true}
 	breadcrumbItems={[
 		{ name: 'Home', url: withBase('/en/') },
 		{ name: 'Smart home', url: withBase('/en/smart-home/') },
 		{ name: guide.title, url: withBase(articlePath) },
 	]}
 >
+	<section id="cat-answer">
+		<div class="rx">
+			<div class="ans rx-ans">
+				<div class="ans-t">
+					<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+					<p>
+						<strong>ESP32 + ESPHome or a Shelly/Zigbee relay</strong> can pulse your opener like a wall button: dry
+						contact, state in Home Assistant, and notifications — follow local electrical rules for mains wiring.
+					</p>
+				</div>
+				<div class="ans-i">
+					<img
+						src={heroImg}
+						alt="Smart garage door module for Home Assistant"
+						width="1200"
+						height="900"
+						loading="eager"
+						decoding="async"
+						data-pagefind-meta="image"
+					/>
+				</div>
+			</div>
+		</div>
+	</section>
 	<GarageDoorLocalizedPage guide={guide} articleUrl={articleUrl} useCase={useCase} lang="en" />
+	<section class="gt-points" aria-labelledby="gt-points-title">
+		<h2 id="gt-points-title" class="gt-h2">Key takeaways</h2>
+		<p class="gt-section-intro">Three checks before you wire anything to the opener.</p>
+		<div class="gt-points__grid">
+			<div class="gt-point">
+				<span class="gt-point__icon" aria-hidden="true">✓</span>
+				<h3 class="gt-point__title">Dry contact first</h3>
+				<p class="gt-point__text">Many installs only need a parallel push like the wall button — read your opener manual.</p>
+			</div>
+			<div class="gt-point">
+				<span class="gt-point__icon" aria-hidden="true">⚠</span>
+				<h3 class="gt-point__title">State feedback</h3>
+				<p class="gt-point__text">Add a door sensor or compatible controller so Home Assistant knows open vs closed.</p>
+			</div>
+			<div class="gt-point">
+				<span class="gt-point__icon" aria-hidden="true">ℹ</span>
+				<h3 class="gt-point__title">Secure remote access</h3>
+				<p class="gt-point__text">Use authenticated Home Assistant remote access, not an open URL on the internet.</p>
+			</div>
+		</div>
+	</section>
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+		<div class="rx">
+			<article class="cmp-c v">
+				<div class="feat">
+					<p>
+						<strong>Start with a dry-contact test on the bench</strong>, confirm state in Home Assistant, then mount the
+						module — remote open is only useful when you trust the feedback chain.
+					</p>
+				</div>
+			</article>
+		</div>
+	</section>
+	<section class="gt-faq" aria-labelledby="gt-faq-title">
+		<h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
+		<div class="gt-faq__list">
+			<details class="gt-fold gt-fold--faq">
+				<summary><span class="gt-fold__label">New opener required?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+				<div class="gt-fold__answer"><p>Usually not — a module wired like the wall button is enough on many installs.</p></div>
+			</details>
+			<details class="gt-fold gt-fold--faq">
+				<summary><span class="gt-fold__label">ESP32 or Zigbee?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+				<div class="gt-fold__answer"><p>ESP32 + ESPHome for Wi-Fi logic; Zigbee/Shelly when you want a certified relay on the mesh.</p></div>
+			</details>
+			<details class="gt-fold gt-fold--faq">
+				<summary><span class="gt-fold__label">Remote open safety?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+				<div class="gt-fold__answer"><p>Use authenticated HA access, notifications, and never leave an unsecured webhook public.</p></div>
+			</details>
+		</div>
+	</section>
+	<section class="gt-readalso" aria-labelledby="gt-readalso-title">
+		<h2 id="gt-readalso-title">Further reading</h2>
+		<h3><a href="/en/smart-home/esp32-smart-home-project-ideas/">ESP32 smart-home project ideas</a></h3>
+		<img src="/images/illustrations/projets-esp32-domotique.webp" alt="" width="1200" height="675" loading="lazy" />
+		<h3><a href="/en/smart-home/esp32-wiring-gpio-basics/">ESP32 GPIO wiring basics</a></h3>
+		<img src="/images/domotique/electrohobby-unboxing/14-colis-ouvert-cartes-electrohobby.webp" alt="" width="1200" height="900" loading="lazy" />
+		<h3><a href="/en/smart-home/getting-started/">Smart home getting started</a></h3>
+		<img src="/images/domotique/porte-garage-nodon-homey/nodon-sin-4-1-20-produit.webp" alt="" width="1200" height="900" loading="lazy" />
+	</section>
 </DomotiqueToolLayout>
