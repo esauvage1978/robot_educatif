@@ -34,7 +34,7 @@ Some links are affiliate links. We may earn a commission at no extra cost to you
 </ul>
 </section>
 
-Choosing a first coding robot, an Arduino kit, a Raspberry Pi or smart-home gear? Start here: each guide answers one buying question.
+Each link below answers **one** buying question (age, RAM, dongle, plug type) so you do not open a dozen tabs at once.
 
 <div class="tableau empile">
 <table>

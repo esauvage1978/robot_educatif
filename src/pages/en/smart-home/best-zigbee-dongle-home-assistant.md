@@ -16,7 +16,7 @@ faqSchema:
     answer: "Yes. A short USB extension away from the computer and Wi-Fi router cuts 2.4 GHz interference."
 ---
 
-On **robot-educatif.info**, we compare Zigbee USB coordinators for readers running **Home Assistant** in the UK or the US. To control Zigbee devices, you need a **coordinator**: a USB stick with a 2.4 GHz radio. The table uses manufacturer specs; real range depends on walls and mesh repeaters.
+Zigbee devices need a USB **coordinator** (2.4 GHz stick) on Home Assistant. This comparison uses manufacturer specs; real range depends on walls and how many **mains-powered Zigbee plugs** repeat the mesh.
 
 Partner links (`/go/`) may earn a commission at no extra cost. Check stock before checkout.
 

@@ -36,9 +36,7 @@ faqSchema:
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/">Home</a> · Brand hub</nav>
 
-<p><strong>Short answer (November 2026)</strong> — Pick a brand after you know the child’s age and your budget, not the logo on the box. This hub links to our full brand pages; each one explains what the maker is good at, where it falls short, and how warranty works in the UK, US and Canada.</p>
-
-<p>Start with our <a href="/en/buying-guides/">buying guides</a> if you are choosing a first robot, or our <a href="/en/comparisons/">comparisons</a> if you are torn between two models.</p>
+<p>Choosing a first robot? Open <a href="/en/buying-guides/">buying guides</a> by age; stuck between two models? Use <a href="/en/comparisons/">comparisons</a>.</p>
 
 <div class="tableau empile">
 <table>

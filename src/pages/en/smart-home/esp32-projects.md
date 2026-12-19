@@ -73,7 +73,7 @@ Your ESP32 will need a server. Most readers start with [Home Assistant Green or 
 
 ## Where to buy {#buy}
 
-- <a href="/go/az-us-8ba6d0fd8d/" rel="sponsored nofollow noopener">Home Assistant Green — Amazon.com search</a> · <a href="https://www.amazon.com/dp/B0B6P22YJC?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">SONOFF ZBDongle-E — Amazon.com</a> if you mix Zigbee with ESPHome.
+- <a href="/go/az-us-8ba6d0fd8d/" rel="sponsored nofollow noopener">Home Assistant Green — Amazon.com search</a> · <a href="/go/az-us-bc91ba396f/" rel="sponsored nofollow noopener" target="_blank">SONOFF ZBDongle-E — Amazon.com</a> if you mix Zigbee with ESPHome.
 - ESP32 boards: search <a href="/go/az-us-a70604b50e/" rel="sponsored nofollow noopener">ESP32 on Amazon.com</a> or open our [chip comparison](/en/smart-home/which-esp32-board-for-smart-home/) for exact DevKitC / C6 references.
 
 ## FAQ {#faq}
@@ -102,5 +102,3 @@ A temperature sensor or a simple door contact is enough to learn ESPHome, YAML a
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Soldering required?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Not for a first breadboard sensor.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">ESPHome vs Tasmota?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESPHome for Home Assistant — our tutorials assume it.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">First project?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Temperature or door contact before garage door.</p></div></details></div></section>
-<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
-

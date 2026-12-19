@@ -41,8 +41,6 @@ Some links on this page are affiliate links. The button opens Amazon so you can 
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/">Home</a> · <a href="/en/makeblock-brand/">Makeblock</a> · Codey Rocky</nav>
 
-> **Direct answer** — **Codey Rocky** suits **ages 6–10** for Scratch/mBlock, then a light step up to Python. It is **ready to use** (little assembly) compared with an **mBot** you screw together. Brand hub: [Makeblock](/en/makeblock-brand/) · comparison: [mBot vs Codey Rocky](/en/mbot-vs-codey-rocky/) · [CyberPi](/en/makeblock-cyberpi-overview/) · [Python robots](/robot-programmable-python/).
-
 ![Codey Rocky — Makeblock product photo](/images/products/codey-rocky.webp)
 
 *Product photo — check the model number and what is in the box with the seller.*
@@ -103,7 +101,7 @@ For **sending the program to the robot** (it then runs on its own), see also the
 
 ## Link to Amazon
 
-<a href="https://www.amazon.com/dp/B07CGH8NZ7?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a> (Codey Rocky) — search the listing; check price and availability when you buy.
+<a href="/go/az-us-33100d4517/" rel="sponsored nofollow noopener" target="_blank">Codey Rocky on Amazon.com</a> — confirm the Makeblock SKU and box contents on the live listing.
 
 To compare with other Makeblock approaches, see [CyberPi](/en/makeblock-cyberpi-overview/), [mBot](/en/mbot-my-first-educational-robot/), or [mBot2](/en/mbot2-makeblock-what-it-teaches/).
 
@@ -111,8 +109,6 @@ To compare with other Makeblock approaches, see [CyberPi](/en/makeblock-cyberpi-
 <h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
 <div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Codey Rocky</strong> is a strong pick for classes or families that want a sensor-rich mBlock robot with a path to Python — plan an adult for the first mBlock/Bluetooth session.</p></div></article></div>
 </section>
-
-<span class="visually-hidden" aria-hidden="true">Archived Pinterest links: <a href="https://www.pinterest.com/pin/create/button/?url=%2Frobot-educatif-codey-rocky-makeblock%2F&amp;description=Codey%20Rocky%20Makeblock%20%3A%20capteurs%2C%20mBlock%2C%20Scratch%20puis%20Python.%20Public%206%20ans%20et%20plus%2C%20sans%20montage%20%C3%A0%20faire.">Pinterest A</a> · <a href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Frobot-educatif.info%2Frobot-educatif-codey-rocky-makeblock%2F&amp;description=Codey+Rocky+%28Makeblock%29+%3A+robot+%C3%A9ducatif+Scratch+et+Python+-+Codey+Rocky+Makeblock+%3A+capteurs%2C+mBlock%2C+Scratch+puis+Python.+Public+6+ans+et+plus%2C+sans+montage+%C3%A0+faire.">Pinterest B</a></span>
 
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
@@ -131,6 +127,4 @@ To compare with other Makeblock approaches, see [CyberPi](/en/makeblock-cyberpi-
 </details>
 </div>
 </section>
-
-<aside class="rx-follow" data-pagefind-ignore="all"><h3>Stay on topic</h3><p>Educational robotics, Python and smart-home tutorials on Robot Éducatif.</p></aside>
 

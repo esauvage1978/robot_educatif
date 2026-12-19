@@ -54,7 +54,9 @@ Almost five or curious about arrows: [age 5 guide](/en/best-robot-for-a-5-year-o
 <span class="product-price-kicker">Amazon</span>
 <span class="product-price-date">Checked on 18/12/2026 06:25</span>
 </div>
-<div class="product-cta-group"><a class="cta amazon" href="/go/az-gb-ba59fceb98/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a><a class="cta amazon" href="/go/az-us-d393969fa1/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a><a class="cta amazon" href="/go/az-ca-2b68e245c7/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-us-d393969fa1/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a>
+<a class="cta amazon" href="/go/az-gb-ba59fceb98/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a>
+<a class="cta amazon" href="/go/az-ca-2b68e245c7/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
 </article>
 
 <article class="product-box">
@@ -65,7 +67,9 @@ Almost five or curious about arrows: [age 5 guide](/en/best-robot-for-a-5-year-o
 <ul class="pros"><li>No display</li><li>Suits story-led children</li><li>Coarse motor skills are enough</li></ul>
 <div class="cons"><h4>Main drawback</h4><ul><li>Confirm kit name and contents in your shop before you buy.</li></ul></div>
 <div class="product-price"><span class="when rxm-noprice">Amazon — Checked on 18/12/2026 06:25</span></div>
-<div class="product-cta-group"><a class="cta amazon" href="/go/az-gb-a5858a654a/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a><a class="cta amazon" href="/go/az-us-894653f9e1/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a><a class="cta amazon" href="/go/az-ca-ceed9a7cca/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-us-894653f9e1/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a>
+<a class="cta amazon" href="/go/az-gb-a5858a654a/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a>
+<a class="cta amazon" href="/go/az-ca-ceed9a7cca/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
 </article>
 
 <article class="product-box">
@@ -80,7 +84,9 @@ Almost five or curious about arrows: [age 5 guide](/en/best-robot-for-a-5-year-o
 <span class="product-price-kicker">Amazon</span>
 <span class="product-price-date">Checked on 18/12/2026 06:25</span>
 </div>
-<div class="product-cta-group"><a class="cta amazon" href="/go/az-gb-3c70b8b431/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a><a class="cta amazon" href="/go/az-us-69d2b177fc/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a><a class="cta amazon" href="/go/az-ca-3b5fd1fb54/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-us-69d2b177fc/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a>
+<a class="cta amazon" href="/go/az-gb-3c70b8b431/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a>
+<a class="cta amazon" href="/go/az-ca-3b5fd1fb54/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
 </article>
 
 ## Comparison table at a glance

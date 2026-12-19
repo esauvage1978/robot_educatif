@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/EnPost.astro
 title: "Home Assistant 2026.10 (7 Oct 2026): Matter, Reolink, Tuya local and batteries"
-description: "Home Assistant 2026.10 from 7 October 2026: Matter 1.6 fixes, Reolink and Tuya local integrations, better battery entities. Recommended hardware and local…"
+description: "Home Assistant 2026.10 (7 Oct 2026): Matter 1.6 pairing fixes, local Reolink AI, Tuya Local polish and steadier battery % — snapshot before you upgrade."
 updated: "28 October 2026"
 faqSchema:
   - question: "Update to Home Assistant 2026.10 now?"

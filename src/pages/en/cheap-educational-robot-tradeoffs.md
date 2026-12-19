@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "A cheap educational robot: what to accept, and what to avoid"
 description: "A cheap educational robot for a child: what you can accept on build quality, software and community, and what you should refuse before you buy."
-updated: "1 April 2026"
+updated: "19 December 2026"
 faqSchema:
   - question: "Are generic brands always a poor buy?"
     answer: "No. Ask for proof: an app that is kept up to date, an active YouTube channel or forum, and spare parts you can still buy."
@@ -10,11 +10,11 @@ faqSchema:
     answer: "Not always. A simple pack plus guided projects often beats a large box that stays half used."
   - question: "How do you choose an educational robot?"
     answer: "Look at three things: software that is current and documented, a community of tutorials and teachers, and a way to grow through accessories or boards."
-  - question: "Do the French spellings robot éducatif and robot educatif mean the same search?"
-    answer: "Yes. In French, both common spellings point to the same idea: a robot with a teaching purpose, rather than a closed toy."
+  - question: "Is a refurb or open-box robot worth it?"
+    answer: "Sometimes for boards with a seller warranty — verify return policy and that the app still updates before you buy."
 ---
 
-Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
+Some links are affiliate links. Prices are dated snapshots — confirm today’s listing on Amazon.com before checkout.
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
@@ -98,8 +98,8 @@ A **low price** is not a problem on its own. The risk is buying a product **with
 <div class="gt-fold__answer"><p>Current software, a teacher or YouTube community, and a path to grow. See our <a href="/en/best-programmable-robot-for-kids/">2026 overview</a> and <a href="/en/mbot-my-first-educational-robot/">mBot introduction</a>.</p></div>
 </details>
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Do French spellings robot éducatif and robot educatif match?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Yes — both mean a teaching robot, not a closed toy.</p></div>
+<summary><span class="gt-fold__label">Is a refurb or open-box robot worth it?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Only with a clear return window and proof the companion app still updates — otherwise spare parts are hard to source.</p></div>
 </details>
 </div>
 </section>

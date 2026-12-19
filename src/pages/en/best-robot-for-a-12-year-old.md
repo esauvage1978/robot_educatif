@@ -36,7 +36,7 @@ Some links on this page are affiliate links. If you buy through them, we may ear
 </ul>
 </section>
 
-**At 12, choose the kind of project, then the kit.** In England this is often Year 7, the start of secondary school; in the US, 7th grade. Three honest paths:
+**At 12, choose the project type first, then the kit** (US middle school / 7th grade). Three honest paths:
 
 - They want a robot that moves, in blocks now and Python next: **mBot2**.
 - They want to wire a board and write Arduino C: **ELEGOO Smart Robot Car V4.0**, with you for the fiddly steps. The maker rates it 13+.
@@ -64,7 +64,9 @@ We have not retested every listing for this page. Sensor lists below follow the 
 <span class="product-price-kicker">Amazon.com</span>
 <span class="product-price-date">Checked on 19/12/2026 06:25</span>
 </div>
-<div class="product-cta-group"><a class="cta amazon" href="/go/az-us-aa0fb23b7b/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a><a class="cta amazon" href="/go/az-gb-a34aebc7e6/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a><a class="cta amazon" href="/go/az-ca-03678a1e5d/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-us-aa0fb23b7b/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a>
+<a class="cta amazon" href="/go/az-gb-a34aebc7e6/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a>
+<a class="cta amazon" href="/go/az-ca-03678a1e5d/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
 </article>
 
 <article class="product-box">
@@ -79,7 +81,9 @@ We have not retested every listing for this page. Sensor lists below follow the 
 <span class="product-price-kicker">Amazon.com</span>
 <span class="product-price-date">Checked on 19/12/2026 06:25</span>
 </div>
-<div class="product-cta-group"><a class="cta amazon" href="/go/az-us-cc2c150156/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a><a class="cta amazon" href="/go/az-gb-9c43754e8c/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a><a class="cta amazon" href="/go/az-ca-d82d8c8350/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-us-cc2c150156/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a>
+<a class="cta amazon" href="/go/az-gb-9c43754e8c/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a>
+<a class="cta amazon" href="/go/az-ca-d82d8c8350/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
 </article>
 
 <article class="product-box">
@@ -94,7 +98,9 @@ We have not retested every listing for this page. Sensor lists below follow the 
 <span class="product-price-kicker">Amazon.com</span>
 <span class="product-price-date">Checked on 19/12/2026 06:25</span>
 </div>
-<div class="product-cta-group"><a class="cta amazon" href="/go/az-us-38fbd0ce47/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a><a class="cta amazon" href="/go/az-gb-c1b8f8eba6/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a><a class="cta amazon" href="/go/az-ca-1ddce59165/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-us-38fbd0ce47/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a>
+<a class="cta amazon" href="/go/az-gb-c1b8f8eba6/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a>
+<a class="cta amazon" href="/go/az-ca-1ddce59165/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
 </article>
 
 ## mBot2, ELEGOO V4.0 and Raspberry Pi 5 compared

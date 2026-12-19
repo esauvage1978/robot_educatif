@@ -9,7 +9,7 @@ lang: "en"
 frSlug: "rub:guides-achat"
 ---
 
-Zigbee key, connected plug, sensor or camera: here are our **smart home buying guides** to equip a first Home Assistant setup, with the specifications quoted in each article. Prices move often — check the shop page on the day you order.
+**Smart-home buying guides** for a first Home Assistant stack: Zigbee coordinator, mains plugs (mesh repeaters), battery sensors, outdoor cameras. Figures are dated — confirm **Amazon.com** listings via `/go/` links before checkout.
 
 Cross-check hubs and device models in the [Home Assistant / Homey / Zigbee / Matter compatibility matrix](/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/) before you bulk-buy sensors.
 

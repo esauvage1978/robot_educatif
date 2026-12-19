@@ -3,8 +3,8 @@ layout: ../../../layouts/EnPost.astro
 title: "Home Assistant Green vs Raspberry Pi 5: which to choose (2026)"
 description: "Home Assistant Green or a Raspberry Pi 5 for your smart home hub? Official specs side by side, what's in the box, what you must add, and who each one suits."
 heroImage: "/images/products/home-assistant-green.webp"
-updated: "17 November 2026"
-schemaUpdated: "2026-11-17"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 faqSchema:
   - question: "Home Assistant Green or Raspberry Pi 5 for a first hub?"
     answer: "Green if you want plug-and-play Home Assistant with case, storage and PSU included; Pi 5 4GB if you accept flashing a card and buying cooling and power for more headroom and NVMe options."
@@ -14,12 +14,12 @@ faqSchema:
     answer: "Yes — neither has a built-in coordinator; budget a dongle on a short USB extension for either path."
 ---
 
-<p><em>Last updated 17 November 2026.</em></p>
+<p><em>Last updated 19 December 2026.</em></p>
 
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
-<p>Choose <strong>Home Assistant Green</strong> for plug-and-play Home Assistant (case, eMMC, PSU in the box). Choose <strong>Raspberry Pi 5</strong> if you want more CPU/RAM, <strong>NVMe</strong> or GPIO — and accept flashing the OS plus cooling and power extras. Both still need a <strong>Zigbee USB coordinator</strong>.</p>
+<p><strong>Green</strong> (<a href="/go/az-us-7004ee669b/" rel="sponsored nofollow">Amazon.com</a>): HA OS, eMMC, PSU in the box. <strong>Pi 5 4GB</strong> (<a href="/go/az-us-19d260b107/" rel="sponsored nofollow">Amazon.com</a>) if you want NVMe, GPIO or a shared lab board — add cooling, official PSU and a flash step. Both paths still need a <strong>Zigbee dongle</strong> (<a href="/go/az-us-bc91ba396f/" rel="sponsored nofollow">SONOFF ZBDongle-E</a>).</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/products/home-assistant-green.webp" alt="Home Assistant Green hub" width="1200" height="800" loading="eager" decoding="async" /></figure>
 </section>

@@ -36,7 +36,7 @@ Some links on this page are affiliate links. If you buy through them, we may ear
 </ul>
 </section>
 
-**At 10, buy a robot that starts in blocks and can move to Python, if you want one purchase to last.** In England this is often Year 5; in the US, 5th grade. If the child is happy in Scratch-style blocks and the budget is tighter, the original mBot is still the right robot. If they mostly want to build three different machines, look at mBot Ranger. An Arduino car is a different hobby: the maker of the ELEGOO Smart Robot Car V4.0 rates it 13+, so at 10 it is an adult-led project, not a toy they wire alone.
+**At 10, pick a robot that starts in blocks and can move to Python if you want one purchase to last** (US 4th–5th grade). Stay on the **classic mBot** when blocks still feel new and the budget is tight. Choose **mBot Ranger** when they want three mechanical builds in one box. **ELEGOO Smart Robot Car V4.0** is Arduino C++ and rated **13+** — at 10 it is an adult-led wiring project, not a solo toy.
 
 Figures below for sensors and battery come from Makeblock's and ELEGOO's product pages, as checked for our comparison on 21 October 2026. They can change; the official page wins if a listing disagrees.
 
@@ -67,7 +67,9 @@ They can debug a program ("the robot turns too soon, so this block is wrong") an
 <span class="product-price-kicker">Amazon.com</span>
 <span class="product-price-date">Checked on 19/12/2026 06:25</span>
 </div>
-<div class="product-cta-group"><a class="cta amazon" href="/go/az-us-aa0fb23b7b/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a><a class="cta amazon" href="/go/az-gb-a34aebc7e6/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a><a class="cta amazon" href="/go/az-ca-03678a1e5d/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-us-aa0fb23b7b/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a>
+<a class="cta amazon" href="/go/az-gb-a34aebc7e6/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a>
+<a class="cta amazon" href="/go/az-ca-03678a1e5d/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
 </article>
 
 <article class="product-box">
@@ -82,7 +84,9 @@ They can debug a program ("the robot turns too soon, so this block is wrong") an
 <span class="product-price-kicker">Amazon.com</span>
 <span class="product-price-date">Checked on 19/12/2026 06:25</span>
 </div>
-<div class="product-cta-group"><a class="cta amazon" href="/go/az-us-d15f4ee758/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a><a class="cta amazon" href="/go/az-gb-b5d4d0b7cd/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a><a class="cta amazon" href="/go/az-ca-69a314920e/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-us-d15f4ee758/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a>
+<a class="cta amazon" href="/go/az-gb-b5d4d0b7cd/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a>
+<a class="cta amazon" href="/go/az-ca-69a314920e/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
 </article>
 
 <article class="product-box">
@@ -97,7 +101,9 @@ They can debug a program ("the robot turns too soon, so this block is wrong") an
 <span class="product-price-kicker">Amazon.com</span>
 <span class="product-price-date">Checked on 19/12/2026 06:25</span>
 </div>
-<div class="product-cta-group"><a class="cta amazon" href="/go/az-us-f030be64cd/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a><a class="cta amazon" href="/go/az-gb-9c43754e8c/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a><a class="cta amazon" href="/go/az-ca-d82d8c8350/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-us-f030be64cd/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a>
+<a class="cta amazon" href="/go/az-gb-9c43754e8c/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a>
+<a class="cta amazon" href="/go/az-ca-d82d8c8350/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
 </article>
 
 **mBot2** when the budget allows a robot for the next few years. Official page: [mBot2](https://www.makeblock.com/pages/mbot2-coding-robot). Comparison: [mBot vs mBot2](/en/mbot-vs-mbot2/). [CyberPi overview](/en/makeblock-cyberpi-overview/).

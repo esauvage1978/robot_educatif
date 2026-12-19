@@ -15,7 +15,7 @@ faqSchema:
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
-<p>List HA, router, and PoE switch, measure real watts, then divide usable Wh by load for runtime. A 230 V station or USB UPS with NUT fits different setups—automate battery alerts and graceful HA shutdown before empty.</p>
+<p>Measure watts at the plug for **HA + router + switch** (often 15–35 W). Runtime ≈ usable Wh ÷ load. US homes: **120 V UPS** or portable station with **NUT** or a mains witness sensor — automate shutdown before the battery hits 10%.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/illustrations/secours-electrique-home-assistant-onduleur-station.webp" alt="Backup power for Home Assistant, router and Zigbee mesh" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>

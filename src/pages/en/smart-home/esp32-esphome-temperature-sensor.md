@@ -47,15 +47,15 @@ Board choice: [which ESP32 for smart home](/en/smart-home/which-esp32-board-for-
 </tr></thead><tbody>
 <tr>
 <td data-label="Item"><span class="td-val">ESP32 dev board</span></td>
-<td data-label="Notes"><span class="td-val">Classic ESP32 or ESP32-C6 DevKit—<a href="https://www.amazon.com/dp/B0B3Z7Z24M?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">search UK</a> · <a href="https://www.amazon.com/dp/B0B3Z7Z24M?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">US</a></span></td>
+<td data-label="Notes"><span class="td-val">ESP32 or ESP32-C6 DevKit — <a href="/go/az-us-687e1d0e5e/" rel="sponsored nofollow noopener" target="_blank">Amazon.com</a></span></td>
 </tr>
 <tr>
 <td data-label="Item"><span class="td-val"><strong>DHT22</strong></span></td>
-<td data-label="Notes"><span class="td-val">Simple 1-wire, ±0.5 °C typical—<a href="https://www.amazon.com/dp/B08SFH6C6W?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">UK</a> · <a href="https://www.amazon.com/dp/B08SFH6C6W?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">US</a></span></td>
+<td data-label="Notes"><span class="td-val">1-wire, ±0.5 °C typical — <a href="/go/az-us-f27d8d3008/" rel="sponsored nofollow noopener" target="_blank">Amazon.com</a></span></td>
 </tr>
 <tr>
 <td data-label="Item"><span class="td-val"><strong>BME280</strong> (optional)</span></td>
-<td data-label="Notes"><span class="td-val">I2C, humidity + <strong>pressure</strong>—<a href="https://www.amazon.com/dp/B01M8KJ3VY?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">UK</a> · <a href="https://www.amazon.com/dp/B01M8KJ3VY?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">US</a></span></td>
+<td data-label="Notes"><span class="td-val">I2C humidity + <strong>pressure</strong> — <a href="/go/az-us-2831ede1da/" rel="sponsored nofollow noopener" target="_blank">Amazon.com</a></span></td>
 </tr>
 <tr>
 <td data-label="Item"><span class="td-val">Breadboard + dupont wires</span></td>

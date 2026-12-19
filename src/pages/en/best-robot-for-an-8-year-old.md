@@ -54,7 +54,9 @@ Compared with [age 6](/en/best-robot-for-a-6-year-old/), a kit, blocks and a fir
 <span class="product-price-kicker">Amazon</span>
 <span class="product-price-date">Checked on 18/12/2026 06:25</span>
 </div>
-<div class="product-cta-group"><a class="cta amazon" href="/go/az-gb-b5d4d0b7cd/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a><a class="cta amazon" href="/go/az-us-d15f4ee758/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a><a class="cta amazon" href="/go/az-ca-69a314920e/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-us-d15f4ee758/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a>
+<a class="cta amazon" href="/go/az-gb-b5d4d0b7cd/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a>
+<a class="cta amazon" href="/go/az-ca-69a314920e/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
 </article>
 
 <article class="product-box">
@@ -69,7 +71,9 @@ Compared with [age 6](/en/best-robot-for-a-6-year-old/), a kit, blocks and a fir
 <span class="product-price-kicker">Amazon</span>
 <span class="product-price-date">Checked on 18/12/2026 06:25</span>
 </div>
-<div class="product-cta-group"><a class="cta amazon" href="/go/az-gb-1afc302769/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a><a class="cta amazon" href="/go/az-us-33100d4517/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a><a class="cta amazon" href="/go/az-ca-1bd4d5cef5/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-us-33100d4517/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a>
+<a class="cta amazon" href="/go/az-gb-1afc302769/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a>
+<a class="cta amazon" href="/go/az-ca-1bd4d5cef5/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
 </article>
 
 <article class="product-box">
@@ -80,7 +84,9 @@ Compared with [age 6](/en/best-robot-for-a-6-year-old/), a kit, blocks and a fir
 <ul class="pros"><li>Playful family build</li><li>Tighter budget</li><li>Instant preset modes</li></ul>
 <div class="cons"><h4>Main drawback</h4><ul><li>No mBlock — shorter block ecosystem than mBot.</li></ul></div>
 <div class="product-price"><span class="when rxm-noprice">Amazon — Checked on 18/12/2026 06:25</span></div>
-<div class="product-cta-group"><a class="cta amazon" href="/go/az-gb-591f4137f4/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a><a class="cta amazon" href="/go/az-us-01ce197c3b/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a><a class="cta amazon" href="/go/az-ca-10999519f9/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-us-01ce197c3b/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a>
+<a class="cta amazon" href="/go/az-gb-591f4137f4/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a>
+<a class="cta amazon" href="/go/az-ca-10999519f9/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
 </article>
 
 ## Comparison table at a glance
