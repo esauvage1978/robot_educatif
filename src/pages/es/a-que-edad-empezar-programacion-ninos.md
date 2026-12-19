@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/EsPost.astro
 title: "¿A qué edad empezar a programar con niños? Guía 2026"
-description: "Programación infantil por edades: Scratch, robots sin pantalla, Python. Señales de madurez, errores de padres, solución de problemas — octubre 2026."
+description: "¿A qué edad programar con niños? Scratch, robots sin pantalla y Python por etapas, señales de madurez y compras Amazon.es — guía octubre 2026."
 updated: "31 de octubre de 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
@@ -13,15 +13,19 @@ faqSchema:
     answer: "No automáticamente. Programar exige nombrar el fallo y probar un cambio cada vez."
   - question: "¿Primero Scratch o robot?"
     answer: "A menudo Scratch (gratis). El robot cuando bucles y eventos están claros."
+heroImage: "/images/blog/guides-2026/mblock-online-wikimedia.png"
 ---
 
 Algunos enlaces son de afiliados. Compruebe el precio en Amazon.es el día de la compra.
 
-> **Respuesta directa (octubre 2026)** — **Lógica desde 4–6 años** sin pantalla. **Scratch** (MIT, bloques) suele encajar **7–9** con **20–40 minutos** de foco y ganas de **corregir**. **Python** a menudo **10–12**.
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="respuesta-30-segundos">La respuesta en 30 segundos</h2>
+<p><strong>Lógica desde 4–6 años</strong> sin pantalla. <strong>Scratch</strong> suele encajar <strong>7–9</strong> (20–40 min de foco). <strong>Python</strong> a menudo <strong>10–12</strong>. Empieza cuando el niño quiera entender el fallo, no solo por la edad del envase.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/guides-2026/mblock-online-wikimedia.png" alt="Scratch 3 en mBlock en línea" width="960" height="540" loading="eager" decoding="async" /></figure>
+</section>
 
-![Interfaz Scratch 3 en mBlock online.](/images/blog/guides-2026/mblock-online-wikimedia.png)
-
-*Matteo Ruffoni, Wikimedia Commons, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
 
 **Programar** = dar instrucciones precisas. Hub: [mejor robot programable](/es/mejor-robot-programable-para-ninos/) ; [Scratch escuela/casa](/es/scratch-escuela-casa-empezar/).
 
@@ -68,4 +72,40 @@ Sesiones cortas y repetidas; un proyecto terminable; preguntas en lugar de corre
 
 **En resumen:** empezar cuando el niño quiera entender por qué « no funciona » — no solo por la edad del envase.
 
-*Emmanuel Sauvage — octubre 2026.*
+
+## Preguntas frecuentes
+
+### ¿A qué edad puede un niño empezar a programar?
+
+4–6 años: lógica sin pantalla. 7–9: Scratch o mBlock. 10–12: sensores y Python.
+
+### ¿Hay que saber leer ya?
+
+Scratch 3 con lectura temprana y un adulto en los menús; ScratchJr prepara sin leer.
+
+### ¿Quien juega mucho a videojuegos está listo?
+
+No automáticamente: programar exige nombrar el fallo y probar un cambio.
+
+### ¿Primero Scratch o robot?
+
+A menudo Scratch (gratis); el robot cuando bucles y eventos están claros.
+
+<h2 id="conclusion">Conclusión</h2>
+<aside class="article-callout" role="note">
+<p><strong>En resumen</strong></p>
+<p>Empieza cuando el niño quiera entender por qué «no funciona» — no solo por la edad del envase. Hub: <a href="/es/mejor-robot-programable-para-ninos/">mejor robot programable</a>.</p>
+</aside>
+
+
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Leer también</h2>
+<div class="ac-grid">
+<a href="/es/scratch-escuela-casa-empezar/"><img src="/images/blog/guides-2026/mblock-online-wikimedia.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Scratch en casa</h3></a>
+<a href="/es/mejor-robot-programable-para-ninos/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Mejor robot programable</h3></a>
+<a href="/es/crear-cuenta-mblock/"><img src="/images/blog/sinscrire-mblock-compte/02-menu-compte.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Cuenta mBlock</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Sigue el tema</h3><p>Programación infantil y robots educativos en Robot Éducatif.</p></aside>
+
+*Emmanuel Sauvage

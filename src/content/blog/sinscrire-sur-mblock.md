@@ -20,7 +20,28 @@ relatedLinks:
     href: "/mon-premier-programme-mbot/"
   - title: "Dépannage Bluetooth mBlock"
     href: "/mblock-bluetooth-erreurs-frequentes-depannage/"
+faqSchema:
+  - question: "Faut-il un compte mBlock pour programmer ?"
+    answer: "Non pour essayer : l'éditeur s'utilise sans compte. Le compte sert à sauvegarder les projets en ligne et les retrouver sur un autre ordinateur."
+  - question: "Un enfant de moins de 16 ans peut-il créer un compte ?"
+    answer: "mBlock demande l'âge et affiche des messages pour les mineurs ; un parent ou enseignant peut créer le compte selon la politique Makeblock."
+  - question: "Je ne reçois pas l'e-mail de confirmation, que faire ?"
+    answer: "Vérifiez les indésirables et l'adresse saisie, puis renvoyez l'e-mail depuis l'écran de connexion ou contactez le support Makeblock."
+  - question: "mBlock est-il gratuit ?"
+    answer: "L'éditeur mBlock est gratuit ; certains services cloud peuvent être payants — vérifiez sur makeblock.com avant de souscrire."
+  - question: "Peut-on utiliser mBlock à l'école sans e-mail personnel ?"
+    answer: "Oui pour programmer sans compte ; si un compte est requis, l'établissement peut utiliser une adresse autorisée par sa charte."
+  - question: "Faut-il installer mBlock avant de créer un compte ?"
+    answer: "C'est la méthode la plus simple : installez mBlock 5, réglez le français, puis ouvrez le menu compte en haut à droite."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-reponse-en-30-secondes">La réponse en 30 secondes</h2>
+<p>Pour un <strong>compte mBlock 5</strong> : installez le logiciel, passez l'interface en <strong>français</strong>, ouvrez l'<strong>icône profil</strong> en haut à droite, saisissez l'<strong>e-mail</strong>, répondez sur l'<strong>âge</strong> (règles mineurs), choisissez un <strong>mot de passe</strong>, puis validez le lien reçu par mail. Le compte est utile pour la <strong>sauvegarde cloud</strong>, pas obligatoire pour coder en local.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/sinscrire-mblock-compte/02-menu-compte.png" alt="Menu compte mBlock 5 en haut à droite de l'interface" width="960" height="540" loading="lazy" decoding="async" /></figure>
+</section>
 
 Ce guide explique **comment créer un compte mBlock** et vous **connecter** dans l’application bureau — pas comment ouvrir mBlock dans le navigateur. Avant l’inscription, installez mBlock 5 : [Installer mBlock 5 sous Windows 10/11](/installer-mblock-5-sous-windows-10/), puis [premiers pas dans l’interface](/premier-pas-avec-mblock-5/).
 
@@ -131,9 +152,11 @@ Après validation, **consultez votre messagerie** : Makeblock envoie en principe
 
 Une fois connecté, vous pourrez enchaîner sur un [premier programme pour le mBot](/mon-premier-programme-mbot/) ou continuer à apprendre les bases de l’[interface mBlock 5](/premier-pas-avec-mblock-5/).
 
-**À lire aussi** : [mBlock ou Scratch ?](/mblock-vs-scratch-lequel-choisir/)
+<h2 id="notre-avis">Notre avis</h2>
 
-## FAQ
+<p>Créez le compte <strong>le jour où vous voulez synchroniser</strong> un projet entre la maison et l'école ; sinon, exportez des fichiers <code>.mblock</code> sur clé USB. En classe, un compte par binôme avec adresse d'établissement évite les melons personnels. En cas de blocage mail, le support Makeblock reste plus rapide avec une capture de l'écran d'inscription.</p>
+
+## Questions fréquentes — compte mBlock
 
 ### Faut-il un compte mBlock pour programmer ?
 
@@ -151,7 +174,13 @@ Vérifiez le dossier des courriers indésirables et que l'adresse saisie est cor
 
 L'éditeur mBlock est gratuit. Certains services ou contenus peuvent être payants : vérifiez sur le site officiel de Makeblock avant de souscrire quoi que ce soit.
 
+### Peut-on s'en servir à l'école sans adresse personnelle ?
 
-### Peut-on s’en servir à l’école sans adresse personnelle ?
+Oui, pour programmer sans compte. Si un compte est exigé par l'établissement, un enseignant ou un parent le crée avec une adresse autorisée par la charte, et l'élève enregistre aussi une copie .mblock en local.
 
-Oui, pour programmer sans compte. Si un compte est exigé par l’établissement, un enseignant ou un parent le crée avec une adresse autorisée par la charte, et l’élève enregistre aussi une copie .mblock en local.
+### Faut-il valider l'e-mail avant d'utiliser mBlock ?
+
+Certaines fonctions cloud restent limitées tant que le lien n'est pas cliqué ; le codage local reste possible. Validez le mail le jour de l'inscription pour éviter d'oublier.
+
+<h2 id="pour-conclure">Pour conclure</h2>
+<p>L'inscription mBlock prend quelques minutes si l'interface est déjà en français : profil, e-mail, âge, mot de passe, confirmation. Ensuite, enchaînez sur <a href="/mon-premier-programme-mbot/">le premier programme mBot</a> ou comparez <a href="/mblock-vs-scratch-lequel-choisir/">mBlock et Scratch</a>.</p>

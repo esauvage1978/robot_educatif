@@ -3,7 +3,36 @@ layout: ../../layouts/EnPost.astro
 title: "Create an mBlock 5 account"
 description: "Set the language, then create an mBlock account: profile menu, email, age, password and the confirmation email. The screenshots show the French interface."
 updated: "12 November 2026"
+heroImage: "/images/blog/sinscrire-mblock-compte/02-menu-compte.png"
+faqSchema:
+  - question: "Do I need an mBlock account for the mBot?"
+    answer: "No for local programs and pairing the robot. An account helps for cloud projects and the same work on another PC."
+  - question: "Which language first in mBlock?"
+    answer: "Set the language in the top bar before you follow the screenshots — a restart is often required."
+  - question: "Account under age 16?"
+    answer: "Makeblock asks for age; if you are under 16, parent or teacher notices may appear."
+  - question: "Email not confirmed?"
+    answer: "Check spam; some account features stay limited until you use the confirmation link."
 ---
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/">Home</a> · <a href="/en/makeblock-brand/">Makeblock</a> · mBlock account</nav>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p><strong>mBlock 5 account</strong>: choose language, then profile icon → email → age (16+) → password → <strong>confirm email</strong>. You can often keep working locally without an account. Start from <a href="/en/install-mblock-5-windows/">installed mBlock 5</a>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/sinscrire-mblock-compte/03-formulaire-email.png" alt="mBlock 5 email step in the account form" width="960" height="540" loading="lazy" decoding="async" /></figure>
+</section>
+<section class="gt-points">
+<h2 id="zu-pruefen">Things to check</h2>
+<ul>
+<li>Set language before screenshots</li>
+<li>Inbox for confirmation mail</li>
+<li>Account optional for local use</li>
+</ul>
+</section>
+
+<p><em>Updated 12 November 2026.</em></p>
 
 Install [mBlock 5 on Windows](/en/install-mblock-5-windows/) first, then look at the [interface](/en/first-steps-mblock-5/). The pictures on this page are the French screens of mBlock 5. The labels you see follow the language you chose in the app.
 
@@ -71,3 +100,43 @@ Open the message from Makeblock, including the spam folder. Until that link is u
 | 6 | Confirm the email |
 
 Next: the [first mBot program](/en/first-mbot-program/), or [mBlock or Scratch](/en/mblock-vs-scratch/). Wireless trouble is on [Bluetooth troubleshooting](/en/mblock-bluetooth-troubleshooting/).
+
+<h2 id="conclusion">Conclusion</h2>
+<aside class="article-callout" role="note">
+<p><strong>In short</strong></p>
+<p>An account is worth it for cloud saves and a second PC — for a first afternoon with the mBot, local work without signing in is often enough.</p>
+</aside>
+
+## FAQ mBlock account
+
+### Do I need an account for the mBot?
+
+No for local blocks and USB/Bluetooth pairing.
+
+### Which language first?
+
+Pick it in the mBlock top bar before following the steps.
+
+### Under age 16?
+
+A parent or teacher can create the account — follow the on-screen notices.
+
+### Email confirmation missing?
+
+Check spam and open the link from Makeblock.
+
+<h2 id="see-also">See also</h2>
+<ul>
+<li><a href="/en/makeblock-brand/">Makeblock brand</a></li>
+<li><a href="/en/mblock-online-no-install/">mBlock online</a></li>
+<li><a hreflang="fr" href="/sinscrire-compte-mblock/">French walkthrough</a></li>
+</ul>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Read also</h2>
+<div class="ac-grid">
+<a href="/en/install-mblock-5-windows/"><img src="/images/blog-thumbnails/premier-pas-avec-mblock-5.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Install mBlock 5</h3></a>
+<a href="/en/first-mbot-program/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>First mBot program</h3></a>
+<a href="/en/makeblock-brand/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Makeblock brand</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Stay on topic</h3><p>mBlock walkthroughs and mBot activities.</p></aside>

@@ -1,9 +1,34 @@
 ---
 layout: ../../layouts/EsPost.astro
 title: "Crear una cuenta de mBlock 5"
-description: "Elige el idioma y crea la cuenta: menú de perfil, correo, edad, contraseña y confirmación. Las capturas muestran la interfaz en francés."
+description: "Crear cuenta mBlock 5: idioma, perfil, correo, edad, contraseña y confirmación. Capturas en francés, pasos en español — noviembre 2026."
 updated: "12 de noviembre de 2026"
+heroImage: "/images/blog-thumbnails/sinscrire-sur-mblock.webp"
+schemaUpdated: "2026-11-12"
+faqSchema:
+  - question: "¿Hace falta cuenta mBlock para programar?"
+    answer: "No para probar: el editor funciona sin cuenta. Sirve sobre todo para guardar proyectos en la nube."
+  - question: "¿Puede crear cuenta un menor de 16 años?"
+    answer: "mBlock pregunta la edad y muestra avisos; un padre o profesor puede crear la cuenta."
+  - question: "No recibo el correo de confirmación"
+    answer: "Revisa spam y dirección; pide nuevo envío o contacta soporte Makeblock."
+  - question: "¿mBlock es gratuito?"
+    answer: "El editor es gratuito; verifica en el sitio oficial servicios de pago."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="respuesta-30-segundos">La respuesta en 30 segundos</h2>
+<p>Primero <a href="/es/instalar-mblock-5-windows/">instala mBlock 5</a>, luego abre el menú <strong>perfil</strong> (arriba a la derecha): correo → edad → contraseña → <strong>confirmación por e-mail</strong>. Las capturas están en francés; los rótulos siguen el idioma de la app.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog-thumbnails/sinscrire-sur-mblock.webp" alt="Cuenta mBlock 5" width="960" height="540" loading="eager" decoding="async" /></figure>
+</section>
+
+
+<aside class="article-callout" role="note">
+<p><strong>¿Por qué una cuenta?</strong></p>
+<p>Guarda proyectos en la nube Makeblock (si la opción aparece) y ábrelos en otro PC. Sin cuenta se trabaja en local: exporta los .mblock a menudo.</p>
+</aside>
 
 Primero [instala mBlock 5 en Windows](/es/instalar-mblock-5-windows/) y mira la [interfaz](/es/primeros-pasos-mblock-5/). Las imágenes de esta página son las ventanas francesas de mBlock 5. Los rótulos siguen el idioma elegido en la aplicación.
 
@@ -71,3 +96,36 @@ Abre el mensaje de Makeblock, también el spam. Hasta que no uses el enlace, alg
 | 6 | Confirmar el correo |
 
 Después, el [primer programa mBot](/es/primer-programa-mbot/) o [mBlock o Scratch](/es/mblock-vs-scratch/). Problemas inalámbricos: [Bluetooth](/es/mblock-bluetooth-solucion/).
+
+## Preguntas frecuentes
+
+### ¿Hace falta cuenta mBlock para programar?
+
+No para probar. El editor mBlock funciona sin cuenta; sirve sobre todo para la nube.
+
+### ¿Puede crear cuenta un menor de 16 años?
+
+mBlock pregunta la edad y muestra avisos; un padre o profesor puede crear la cuenta.
+
+### No recibo el correo de confirmación, ¿qué hago?
+
+Revisa spam y dirección; pide nuevo envío o contacta soporte Makeblock.
+
+### ¿mBlock es gratuito?
+
+El editor es gratuito. Verifica en el sitio oficial servicios de pago.
+
+<h2 id="conclusion">Conclusión</h2>
+<aside class="article-callout" role="note">
+<p><strong>En resumen</strong></p>
+<p>Elige idioma, crea la cuenta una vez y pasa al <a href="/es/primer-programa-mbot/">primer programa mBot</a> o a <a href="/es/mblock-vs-scratch/">mBlock vs Scratch</a>. Problemas Bluetooth: <a href="/es/mblock-bluetooth-solucion/">solución mBlock</a>.</p>
+</aside>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Leer también</h2>
+<div class="ac-grid">
+<a href="/es/instalar-mblock-5-windows/"><img src="/images/blog-thumbnails/premier-pas-avec-mblock-5.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Instalar mBlock 5</h3></a>
+<a href="/es/primer-programa-mbot/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Primer programa mBot</h3></a>
+<a href="/es/marca-makeblock/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Marca Makeblock</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Sigue el tema</h3><p>Tutoriales mBlock y actividades mBot en Robot Éducatif.</p></aside>

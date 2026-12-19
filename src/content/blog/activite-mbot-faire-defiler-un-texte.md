@@ -21,7 +21,28 @@ relatedLinks:
     href: "/mon-premier-programme-mbot/"
   - title: "Cours Arduino C — types et variables (pour comprendre int/float/bool)"
     href: "/c-arduino-types-variables/"
+faqSchema:
+  - question: "Comment faire défiler un texte sur la matrice LED du mBot ?"
+    answer: "Créez une variable X, affichez le message à la position X, diminuez X dans une boucle et attendez environ 0,1 s entre chaque image pour donner l'illusion d'un bandeau."
+  - question: "Pourquoi utiliser la formule longueur × 5 + 15 ?"
+    answer: "Chaque caractère occupe environ cinq colonnes sur la matrice ; la marge +15 laisse le texte entrer depuis la droite et sortir complètement à gauche."
+  - question: "Les accents français s'affichent-ils sur le mBot ?"
+    answer: "Souvent mal ou pas du tout selon la version de mBlock : testez d'abord en majuscules sans accent (SALUT, MBOT)."
+  - question: "Pourquoi mBlock déclare parfois le texte en float ?"
+    answer: "Le générateur Arduino utilise float par défaut ; pour une chaîne, passez en const char* dans l'onglet Arduino C après copie depuis l'aperçu."
+  - question: "Peut-on répéter le message plusieurs fois ?"
+    answer: "Oui avec une boucle extérieure (nombre de passes) et une boucle intérieure qui fait varier X pour chaque défilement."
+  - question: "Quelle vitesse de défilement choisir ?"
+    answer: "0,1 s par pas est un bon départ ; 0,05 s accélère, 0,2 s facilite la lecture en classe."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-reponse-en-30-secondes">La réponse en 30 secondes</h2>
+<p>Pour un <strong>bandeau défilant</strong> sur le mBot, on affiche le même texte en changeant sa <strong>position X</strong> à chaque tour de boucle (souvent <strong>X ← X − 1</strong> et <strong>attendre 0,1 s</strong>). Une <strong>double boucle</strong> répète le message : nombre d'étapes ≈ <strong>longueur × 5 + 15</strong>. Stockez le texte dans <strong>une seule variable</strong> pour éviter de le saisir deux fois.</p>
+</div>
+<figure class="gt-answer__media"><img src="/capture/activite-mbot-faire-defiler-un-texte/2.1/photo_affichage_hel.webp" alt="Mot affiché sur la matrice LED du robot mBot" width="960" height="540" loading="lazy" decoding="async" /></figure>
+</section>
 
 Sur le **mBot**, la **matrice LED** (souvent **5 colonnes × 8 lignes**) permet d’afficher lettres et symboles. Pour donner l’illusion d’un **bandeau qui défile**, on ne “fait pas tourner les pixels” à la main : on **affiche le même texte** plusieurs fois par seconde, mais en changeant à chaque fois sa **position horizontale** (souvent notée **`X`** dans mBlock).
 
@@ -424,3 +445,32 @@ Tu peux maintenant utiliser ce “moteur de défilement” dans tes projets (aff
 - Enchaîner avec [mesurer des distances](/activite-mbot-mesurer-des-distances/) pour afficher une valeur dynamique.
 - Varier la **vitesse** (`attendre 0,05` vs `0,2`) et observer la **lisibilité**.
 - Discuter en classe : **combien de colonnes** par caractère si on mesure sur une capture d’écran ? (lien avec **pixel** et **typographie**).
+
+<h2 id="notre-avis">Notre avis pédagogique</h2>
+
+<p>Le défilement sur matrice est un excellent pont entre <strong>arts visuels et algo</strong> : l'élève comprend qu'une animation, c'est une boucle rapide, pas de la magie. Gardez les messages courts au début, imposez la règle DRY (une variable texte), puis seulement le passage en Arduino C pour corriger le type. Suite logique : <a href="/activite-mbot-mesurer-des-distances/">afficher une distance mesurée</a> ou le <a href="/activite-mbot-detecteur-dintrusion/">détecteur d'intrusion</a>.</p>
+
+## Questions fréquentes
+
+### Comment faire défiler un texte sur la matrice LED du mBot ?
+
+Variable **X**, boucle : afficher le texte à X, diminuer X, attendre 0,1 s. Départ typique **X = 15** pour faire entrer le message depuis la droite.
+
+### Pourquoi le texte est-il coupé au premier essai ?
+
+La matrice n'a que quelques colonnes visibles : c'est normal. Le défilement sert justement à faire passer tout le mot dans la « fenêtre ».
+
+### Les accents posent-ils problème ?
+
+Oui sur beaucoup de versions : testez **SANS ACCENT** avant un atelier avec du français affiché.
+
+### Comment éviter l'erreur « variable float pour du texte » ?
+
+Copiez le code depuis l'aperçu Arduino, collez dans l'onglet Arduino C éditable, remplacez `float texte` par `const char* texte` comme dans la section 5.2 quater.
+
+### Peut-on enchaîner plusieurs messages ?
+
+Oui en remplaçant la variable texte entre deux boucles extérieures, ou en enchaînant deux séquences avec des longueurs calculées séparément.
+
+<h2 id="pour-conclure">Pour conclure</h2>
+<p>Vous disposez d'un <strong>moteur de défilement</strong> réutilisable : même logique pour un score, une consigne de sécurité ou une valeur capteur. Téléversez, réglez la vitesse, puis réutilisez les fichiers <code>.mblock</code> fournis en début d'article pour gagner du temps en classe.</p>

@@ -3,8 +3,36 @@ layout: ../../layouts/EnPost.astro
 title: "SONOFF: our take on the brand (Zigbee for Home Assistant)"
 description: "SONOFF on Robot Éducatif: ZBDongle-E, SNZB-02D sensor, strengths, limits, warranty and EN buying links for Home Assistant."
 updated: "3 November 2026"
+heroImage: "/images/products/sonoff-zbdongle-e.webp"
+faqSchema:
+  - question: "ZHA or Zigbee2MQTT with SONOFF?"
+    answer: "Both work with the ZBDongle-E — only one stack per USB stick."
+  - question: "Do I need a Raspberry Pi for SONOFF Zigbee?"
+    answer: "No: Home Assistant Green or a mini PC works."
+  - question: "Which SONOFF product first?"
+    answer: "ZBDongle-E coordinator, then SNZB-02D per heated room."
+  - question: "Cloud required for SONOFF Zigbee?"
+    answer: "No over ZHA/Zigbee2MQTT locally; check Wi-Fi models with eWeLink separately."
 ---
-<p><strong>Quick answer</strong> — <strong>SONOFF</strong> (ITEAD) is our default pick for a **Zigbee USB coordinator** on **Home Assistant** (**HA**, free local smart-home software): the **ZBDongle-E** with an external antenna. For temperature, see our <a href="/en/smart-home/zigbee-temperature-sensor/">Zigbee temperature sensor guide</a> (SNZB-02D). Smart-home hub: <a href="/en/smart-home/">all EN smart-home guides</a> · <a href="/en/brands/">brand pages</a>.</p>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/">Home</a> · <a href="/en/brands/">Brands</a> · SONOFF</nav>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p><strong>SONOFF</strong> (ITEAD) is our default <strong>Zigbee USB coordinator</strong> on <strong>Home Assistant</strong>: the <strong>ZBDongle-E</strong> with an external antenna. Temperature: <strong>SNZB-02D</strong>. Hub: <a href="/en/smart-home/">smart-home guides</a> · <a hreflang="fr" href="/marque-sonoff/">marque SONOFF (FR)</a>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/sonoff-zbdongle-e.webp" alt="SONOFF ZBDongle-E USB Zigbee coordinator" width="960" height="540" loading="lazy" decoding="async" /></figure>
+</section>
+<section class="gt-points">
+<h2 id="zu-pruefen">Things to check</h2>
+<ul>
+<li>One Zigbee stack per USB stick</li>
+<li>ZBDongle-E vs budget dongle</li>
+<li>Buy from known sellers</li>
+</ul>
+</section>
+
+<p><em>Updated 3 November 2026.</em></p>
 
 ![SONOFF ZBDongle-E USB Zigbee coordinator](/images/products/sonoff-zbdongle-e.webp)
 
@@ -47,12 +75,36 @@ updated: "3 November 2026"
 <p>The SONOFF ZBDongle-E is our first choice to start a Zigbee network on Home Assistant; pair it with an SNZB-02D per heated room if you automate heating.</p>
 </aside>
 
-<p><strong>Shop (affiliate — check price before checkout):</strong></p>
-<p><a href="https://www.amazon.com/dp/B0B6P22YJC?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">ZBDongle-E (Amazon US)</a> · <a href="https://www.amazon.com/dp/B0B6P22YJC?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">ZBDongle-E (Amazon.com)</a></p>
+<h2 id="shop">Where to buy (affiliate)</h2>
+<p><a href="/go/az-us-bc91ba396f/" rel="sponsored nofollow noopener">ZBDongle-E on Amazon.com</a> · <a href="/go/az-us-0a2269c1a8/" rel="sponsored nofollow noopener">SNZB-02D on Amazon.com</a> — check today&apos;s price before checkout.</p>
 
-<h2 id="faq">FAQ</h2>
-<p><strong>ZHA or Zigbee2MQTT with SONOFF?</strong> Both — see our <a href="/en/smart-home/zigbee2mqtt-vs-zha-home-assistant/">comparison</a>; only one stack per USB stick.</p>
-<p><strong>Need a French-only sensor article?</strong> We also maintain a French temperature guide with the same SNZB-02D pick — use the EN page above for an English walkthrough.</p>
+<h2 id="in-our-comparisons">In our comparisons</h2>
+<table>
+<thead><tr><th scope="col">Guide</th><th scope="col">SONOFF</th><th scope="col">Takeaway</th></tr></thead>
+<tbody>
+<tr><td><a href="/en/smart-home/best-zigbee-dongle-home-assistant/">Best Zigbee dongle</a></td><td>ZBDongle-E</td><td>SMA antenna, solid range.</td></tr>
+<tr><td><a href="/en/smart-home/zigbee-temperature-sensor/">Temperature sensor</a></td><td>SNZB-02D</td><td>LCD, ±0.2 °C (maker spec).</td></tr>
+<tr><td><a href="/en/smart-home/zigbee2mqtt-vs-zha-home-assistant/">ZHA vs Z2M</a></td><td>ZBDongle-E</td><td>Either stack works.</td></tr>
+</tbody>
+</table>
+
+## FAQ SONOFF
+
+### ZHA or Zigbee2MQTT with SONOFF?
+
+Both — see our [comparison](/en/smart-home/zigbee2mqtt-vs-zha-home-assistant/); only one stack per USB stick.
+
+### Need a French sensor article?
+
+Same SNZB-02D pick in French: <a hreflang="fr" href="/domotique/capteur-temperature-zigbee/">capteur température Zigbee (FR)</a>.
+
+### Cloud required?
+
+Zigbee devices run locally over ZHA or Zigbee2MQTT.
+
+### Raspberry Pi required?
+
+No — HA Green or a mini PC is enough; see [Raspberry Pi brand page](/en/raspberry-pi-brand/).
 
 <h2 id="see-also">See also</h2>
 <ul>
@@ -61,3 +113,12 @@ updated: "3 November 2026"
 <li><a href="/en/smart-home/">All smart-home guides</a></li>
 </ul>
 <p>All brands: <a href="/en/brands/">our brand pages</a>.</p>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Read also</h2>
+<div class="ac-grid">
+<a href="/en/smart-home/best-zigbee-dongle-home-assistant/"><img src="/images/products/sonoff-zbdongle-e.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Best Zigbee dongle</h3></a>
+<a href="/en/smart-home/zigbee-temperature-sensor/"><img src="/images/products/sonoff-snzb-02d.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Temperature sensor</h3></a>
+<a href="/en/raspberry-pi-brand/"><img src="/images/blog-thumbnails/raspberry-pi-3-vs-4-vs-5-comparatif-2026.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Raspberry Pi</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Stay on topic</h3><p>Smart-home and Zigbee guides.</p></aside>

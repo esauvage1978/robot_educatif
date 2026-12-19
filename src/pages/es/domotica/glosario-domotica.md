@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/EsPost.astro
 title: "Glosario de domótica: términos esenciales"
-description: "Las palabras de la domótica explicadas con sencillez: box, hub, Zigbee, Matter, MQTT, ESPHome, automatización, Flow, OTA, malla... cada una con un ejemplo concreto."
+description: "Glosario domótica: hub, Zigbee, Matter, MQTT, ESPHome, automatización — definiciones breves con ejemplos y FAQ para principiantes."
 updated: "30 de octubre de 2026"
 faqSchema:
   - question: "¿Box, hub y gateway son lo mismo?"
@@ -10,7 +10,18 @@ faqSchema:
     answer: "No. ZHA funciona sin MQTT. Este sistema de mensajes resulta útil si eliges Zigbee2MQTT o haces muchos proyectos de bricolaje."
   - question: "¿Dónde vuelvo a encontrar estas palabras en el recorrido?"
     answer: "En la elección de la caja, en los protocolos y en las automatizaciones."
+heroImage: "/images/blog-thumbnails/glossaire-domotique.webp"
+schemaUpdated: "2026-10-30"
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="respuesta-30-segundos">La respuesta en 30 segundos</h2>
+<p>Usa este glosario cuando una <strong>sigla o un término en inglés</strong> frena la lectura: cada entrada trae una definición breve y un <strong>ejemplo concreto</strong>. Recorrido completo: <a href="/es/domotica/empezar-domotica-guia-completa/">guía domótica</a>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog-thumbnails/glossaire-domotique.webp" alt="Ilustración glosario domótica" width="960" height="540" loading="eager" decoding="async" /></figure>
+</section>
+
 
 Estás leyendo un artículo sobre domótica y una palabra te frena: una sigla, un término en inglés o el nombre de una marca que nadie ha explicado. Es normal. Este sector ha cogido la costumbre de mezclarlo todo.
 
@@ -22,6 +33,18 @@ Este glosario sirve para eso. Cada término se explica en una o dos frases y se 
 - [Tus primeras automatizaciones](/es/domotica/primeras-automatizaciones-domotica/)
 - [Errores de principiante](/es/domotica/errores-principiante-domotica-faq/)
 - [Qué box domótica elegir (principiante)](/es/domotica/que-box-domotica-elegir-principiante/)
+
+
+<h2 id="tablas-rapidas">Tablas rápidas</h2>
+<table>
+<thead><tr><th scope="col">Término</th><th scope="col">Papel</th><th scope="col">Ejemplo</th></tr></thead>
+<tbody>
+<tr><td>Box / hub</td><td>Cerebro de la casa</td><td>Home Assistant, Homey</td></tr>
+<tr><td>Zigbee</td><td>Radio de bajo consumo</td><td>Sensor de temperatura a pilas</td></tr>
+<tr><td>Matter</td><td>Estándar común</td><td>Bombilla multimarca</td></tr>
+<tr><td>MQTT</td><td>Bus de mensajes</td><td>Zigbee2MQTT, proyectos ESP32</td></tr>
+</tbody>
+</table>
 
 ## Índice alfabético
 
@@ -247,15 +270,27 @@ Otra forma de gestionar Zigbee en Home Assistant: traduce los mensajes Zigbee en
 
 ## Preguntas frecuentes
 
-**¿Box, hub y gateway son lo mismo?**
+### ¿Box, hub y gateway son lo mismo?
+
 En el lenguaje corriente, casi. En detalle, la box (o hub) es el cerebro de la casa, mientras que una pasarela (gateway) puede ser solo un traductor de un lenguaje de radio a otro. Para retomar el hilo general, mira la [guía completa para empezar](/es/domotica/empezar-domotica-guia-completa/).
 
-**¿Hace falta conocer MQTT para empezar?**
+### ¿Hace falta conocer MQTT para empezar?
+
 No. ZHA funciona sin MQTT. Este sistema de mensajes resulta útil si eliges Zigbee2MQTT o haces muchos proyectos de bricolaje.
 
-**¿Dónde vuelvo a encontrar estas palabras en el recorrido?**
+### ¿Dónde vuelvo a encontrar estas palabras?
+
 En la [elección de la caja](/es/domotica/que-box-domotica-elegir-principiante/), en los [protocolos](/es/domotica/protocolos-domotica-zigbee-wifi-thread-matter/) y en las [automatizaciones](/es/domotica/primeras-automatizaciones-domotica/).
+
+
+<h2 id="conclusion">Conclusión</h2>
+<aside class="article-callout" role="note">
+<p><strong>En resumen</strong></p>
+<p>Guarda este glosario como marcador; para profundizar en protocolos y automatizaciones usa las guías enlazadas al inicio.</p>
+</aside>
 
 ---
 
 *Autor: Emmanuel Sauvage. Este glosario explica las palabras para empezar; para los detalles técnicos completos, hacen fe las especificaciones de los organismos de normalización (CSA, Thread Group, Z-Wave Alliance) y la documentación de los fabricantes.*
+
+<aside class="rx-follow"><h3>Sigue el tema</h3><p>Ruta principiante en domótica y guías Home Assistant en Robot Éducatif.</p></aside>

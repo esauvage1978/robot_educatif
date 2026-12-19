@@ -1,14 +1,36 @@
 ---
 title: "Glossaire de la domotique : termes essentiels"
-description: "Les mots de la domotique expliqués simplement : box, hub, Zigbee, Matter, MQTT, ESPHome, automatisation, fil pilote, TIC Linky… chacun avec un exemple concret."
+description: "Glossaire domotique : box, hub, Zigbee, Matter, MQTT, ESPHome, automatisation, fil pilote, TIC Linky… définitions courtes et exemples concrets pour débuter."
 pubDate: 2026-10-30T00:00:00Z
-updatedDate: 2026-10-30T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
+heroImage: "/images/products/home-assistant-green.webp"
 category: "debuter"
 priority: 3
+faqSchema:
+  - question: "Box, hub et passerelle : est-ce la même chose ?"
+    answer: "Dans le langage courant, le hub ou box est le cerveau de la maison ; la passerelle traduit parfois une seule radio vers le réseau IP."
+  - question: "Faut-il connaître MQTT pour débuter ?"
+    answer: "Non : ZHA dans Home Assistant fonctionne sans MQTT. MQTT devient utile avec Zigbee2MQTT ou des projets ESP32 avancés."
+  - question: "Quelle différence entre Zigbee et Wi-Fi domotique ?"
+    answer: "Zigbee est un maillage basse consommation dédié aux capteurs ; le Wi-Fi consomme plus et partage le routeur avec les PCs et TV."
+  - question: "Qu'est-ce que Matter en une phrase ?"
+    answer: "Standard inter-marques (Apple, Google, Amazon…) pour faire parler des appareils via Thread ou Wi-Fi avec une configuration unifiée."
+  - question: "Que signifie domotique locale ?"
+    answer: "Les automatisations tournent chez vous, sans dépendre du cloud du fabricant, typiquement avec Home Assistant ou Homey."
+  - question: "Où retrouver ces termes dans le parcours du site ?"
+    answer: "Dans le choix de la box, le guide protocoles et les premières automatisations, liés en bas de ce glossaire."
 ---
 
 import DomotiquePagesConnexes from '../../components/DomotiquePagesConnexes.astro';
 import ParcoursDebutantNav from '../../components/ParcoursDebutantNav.astro';
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-reponse-en-30-secondes">La réponse en 30 secondes</h2>
+<p>Ce <strong>glossaire domotique</strong> définit en une ou deux phrases les mots qui bloquent la lecture : <strong>box / hub</strong>, <strong>Zigbee</strong>, <strong>Matter</strong>, <strong>MQTT</strong>, <strong>ESPHome</strong>, <strong>automatisation</strong>, <strong>fil pilote</strong>, etc. Chaque entrée inclut un <strong>exemple maison</strong>. Utilisez l'index alphabétique ou revenez ici quand un article du site emploie un sigle obscur.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/home-assistant-green.webp" alt="Boîtier Home Assistant Green, hub domotique local" width="960" height="540" loading="lazy" decoding="async" /></figure>
+</section>
 
 Vous lisez un article sur la domotique et un mot vous arrête, un sigle, un terme anglais ou un nom de marque que personne n'a pris le temps de vous expliquer ? C'est normal. Ce domaine a pris l'habitude de mélanger tout cela.
 
@@ -247,17 +269,43 @@ Une radio en maillage qui fonctionne autour de 868 MHz en Europe, donc moins gê
 
 <ParcoursDebutantNav lang="fr" frSlug="glossaire-domotique" position="bottom" />
 
-## FAQ
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">À lire aussi</h2>
+<div class="ac-grid">
+<a href="/domotique/protocoles-domotique-zigbee-wifi-thread-matter/"><img src="/images/products/sonoff-zbdongle-e.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Protocoles Zigbee, Matter</h3></a>
+<a href="/domotique/quelle-box-domotique-choisir-debutant/"><img src="/images/products/home-assistant-green.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Choisir sa box</h3></a>
+<a href="/domotique/premieres-automatisations-domotique/"><img src="/images/products/sonoff-snzb-02d.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Premières automatisations</h3></a>
+</div>
+</section>
 
-**Box, hub et passerelle : est-ce la même chose ?**
-Dans le langage courant, presque. En détail, la box (ou hub) est le cerveau de la maison, alors qu'une passerelle peut n'être qu'un traducteur d'une langue radio vers une autre. Pour retrouver le fil général, voir le [guide complet pour débuter](/domotique/debuter-en-domotique-guide-complet/).
+<h2 id="notre-avis">Notre avis</h2>
 
-**Faut-il connaître MQTT pour débuter ?**
-Non. ZHA fonctionne sans MQTT. Ce système de messages devient utile si vous choisissez Zigbee2MQTT ou si vous faites beaucoup de projets de bricolage.
+<p>Gardez ce glossaire ouvert dans un onglet pendant vos premières semaines Home Assistant : la courbe d'apprentissage vient surtout du vocabulaire, pas du câblage. Quand un terme manque, consultez la doc fabricant puis comparez avec nos guides protocoles pour éviter les mélanges cloud / local.</p>
 
-**Où retrouver ces mots dans le parcours ?**
-Dans le [choix de la box](/domotique/quelle-box-domotique-choisir-debutant/), les [protocoles](/domotique/protocoles-domotique-zigbee-wifi-thread-matter/) et les [automatisations](/domotique/premieres-automatisations-domotique/).
+## Questions fréquentes
 
----
+### Box, hub et passerelle : est-ce la même chose ?
 
-*Auteur : Emmanuel Sauvage. Ce glossaire explique les mots pour débuter ; pour les détails techniques complets, les spécifications des organismes de normalisation (CSA, Thread Group, Z-Wave Alliance) et les documentations des fabricants font référence.*
+Dans le langage courant, presque. La **box** centralise capteurs et scènes ; une **passerelle** peut seulement traduire Zigbee vers IP. Suite : [débuter en domotique](/domotique/debuter-en-domotique-guide-complet/).
+
+### Faut-il connaître MQTT pour débuter ?
+
+Non. **ZHA** fonctionne sans MQTT. Ce bus de messages devient utile avec **Zigbee2MQTT** ou des projets ESP32 poussés.
+
+### Où retrouver ces mots dans le parcours ?
+
+[Choix de la box](/domotique/quelle-box-domotique-choisir-debutant/), [protocoles](/domotique/protocoles-domotique-zigbee-wifi-thread-matter/) et [premières automatisations](/domotique/premieres-automatisations-domotique/).
+
+### Zigbee et Z-Wave sont-ils interchangeables ?
+
+Non : radios et coordinateurs différents. En Europe, Zigbee 2,4 GHz est plus répandu dans nos guides ; Z-Wave utilise 868 MHz.
+
+### Que lire après ce glossaire ?
+
+Le parcours débutant : [par où commencer](/domotique/debuter-domotique-par-ou-commencer/) et la rubrique [domotique](/domotique/).
+
+<h2 id="pour-conclure">Pour conclure</h2>
+<p>Ce glossaire reste une <strong>aide de lecture</strong>, pas une norme technique. Pour les détails complets, les spécifications CSA, Thread Group, Z-Wave Alliance et les fiches fabricants font référence. Signez vos projets avec des termes précis — vos automatisations seront plus simples à déboguer.</p>
+
+<p><em>Auteur : Emmanuel Sauvage. Mis à jour le 19 décembre 2026.</em></p>
+<aside class="rx-follow"><h3>Restez sur le sujet</h3><p>Parcours débutant domotique et guides Home Assistant sur Robot Éducatif.</p></aside>

@@ -3,6 +3,7 @@ layout: ../../../layouts/EnPost.astro
 title: "Smart home glossary: essential terms"
 description: "Smart home words explained simply: hub, Zigbee, Matter, MQTT, ESPHome, automation, Flow, OTA, mesh... each with a concrete example."
 updated: "30 October 2026"
+heroImage: "/images/blog-thumbnails/glossaire-domotique.webp"
 faqSchema:
   - question: "Are box, hub and gateway the same thing?"
     answer: "In everyday language, almost. In detail, the box (or hub) is the brain of the house, while a gateway may only be a translator from one radio language to another."
@@ -11,6 +12,27 @@ faqSchema:
   - question: "Where do these words show up along the path?"
     answer: "In the choice of hub, the protocols guide and the first automations page."
 ---
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/">Home</a> · <a href="/en/smart-home/">Smart home</a> · Glossary</nav>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>This <strong>glossary</strong> explains smart-home terms (hub, Zigbee, MQTT, Matter, automation…) with a <strong>real-home example</strong> each. Use the alphabetical index below — path: <a href="/en/smart-home/begin-smart-home-complete-guide/">beginner guide</a>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog-thumbnails/glossaire-domotique.webp" alt="Smart home glossary overview" width="960" height="540" loading="lazy" decoding="async" /></figure>
+</section>
+<section class="gt-points">
+<h2 id="zu-pruefen">Things to check</h2>
+<ul>
+<li>Pick hub before protocol rabbit hole</li>
+<li>Plan Zigbee mains routers</li>
+<li>Schedule OTA updates</li>
+</ul>
+</section>
+
+<p><em>Updated 30 October 2026.</em></p>
+
+<p>French: <a hreflang="fr" href="/domotique/glossaire-domotique/">glossaire domotique (FR)</a>.</p>
 
 You are reading an article about the smart home and a word stops you: an acronym, an English term or a brand name nobody has taken the time to explain? That is normal. This field has a habit of mixing all of these together.
 
@@ -247,17 +269,36 @@ A mains-powered device that relays the Zigbee messages of the others: a plug, a 
 Another way of managing Zigbee in Home Assistant: it translates Zigbee messages into MQTT messages. It is an alternative to ZHA.  
 **Example:** the catalogue of compatible devices is very well documented by the community.
 
+<h2 id="conclusion">Conclusion</h2>
+<aside class="article-callout" role="note">
+<p><strong>In short</strong></p>
+<p>Read this glossary alongside the <a href="/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/">protocols guide</a> and <a href="/en/smart-home/first-smart-home-automations/">first automations</a>.</p>
+</aside>
+
 ## Frequently asked questions
 
-**Are box, hub and gateway the same thing?**
-In everyday language, almost. In detail, the box (or hub) is the brain of the house, while a gateway may only be a translator from one radio language to another. To pick up the general thread again, see the [complete beginner guide](/en/smart-home/begin-smart-home-complete-guide/).
+### Are box, hub and gateway the same thing?
 
-**Do I need to know MQTT to start?**
-No. ZHA works without MQTT. This messaging system becomes useful if you choose Zigbee2MQTT or do a lot of DIY projects.
+In everyday language, almost — the box is the brain; a gateway often only translates radio protocols.
 
-**Where do these words show up along the path?**
-In the [choice of hub](/en/smart-home/which-smart-home-hub-for-beginners/), the [protocols](/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/) and the [automations](/en/smart-home/first-smart-home-automations/).
+### Do I need to know MQTT to start?
 
----
+No — ZHA works without MQTT; MQTT matters for Zigbee2MQTT and many DIY stacks.
 
-*Author: Emmanuel Sauvage. This glossary explains words for beginners; for full technical details, the specifications of standards bodies (CSA, Thread Group, Z-Wave Alliance) and manufacturers' documentation are the reference.*
+### Where do these words show up along the path?
+
+When choosing a [hub](/en/smart-home/which-smart-home-hub-for-beginners/), reading [protocols](/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/) and writing [automations](/en/smart-home/first-smart-home-automations/).
+
+### Matter and Zigbee together?
+
+Matter is a common application layer; Zigbee remains its own mesh — both can coexist in one home.
+
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Read also</h2>
+<div class="ac-grid">
+<a href="/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/"><img src="/images/blog-thumbnails/smart-home-protocoles.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Protocols</h3></a>
+<a href="/en/smart-home/first-smart-home-automations/"><img src="/images/blog-thumbnails/prime-automatisations-domotique.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>First automations</h3></a>
+<a href="/en/smart-home/which-smart-home-hub-for-beginners/"><img src="/images/products/home-assistant-green.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Beginner hub</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Stay on topic</h3><p>Beginner smart-home path.</p></aside>

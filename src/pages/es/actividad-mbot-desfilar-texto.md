@@ -1,11 +1,28 @@
 ---
 layout: ../../layouts/EsPost.astro
 title: "Actividad mBot: hacer desfilar un texto en la matriz LED"
-description: "Hacer desfilar un mensaje en la matriz LED del mBot: posición X, bucles, regla longitud×5+15. Esquemas del programa."
+description: "Actividad mBot: texto deslizante en matriz LED — variable X, bucles, regla longitud×5+15, FAQ y enlace /go/ Amazon.es."
 updated: "31 de octubre de 2026"
+heroImage: "/images/models/makeblock-mbot-mcore.webp"
+schemaUpdated: "2026-10-31"
+faqSchema:
+  - question: "¿Cuántas columnas tiene la matriz LED del mBot?"
+    answer: "A menudo 5 columnas × 8 filas: una ventana móvil sobre un mensaje más ancho."
+  - question: "¿Para qué sirve la variable X?"
+    answer: "Desplaza el inicio del texto: al disminuir X el mensaje se desliza a la izquierda."
+  - question: "¿Qué es la regla longitud×5+15?"
+    answer: "Estima los pasos para que el texto salga por completo antes de repetir."
 ---
 
 Algunos enlaces de esta página son de afiliados. Si compras a través de ellos, podemos recibir una comisión sin coste extra para ti.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="respuesta-30-segundos">La respuesta en 30 segundos</h2>
+<p>Muestra el mismo texto en bucle cambiando la <strong>posición X</strong> en la matriz LED (5×8). Primero visualización fija, luego bucle que disminuye X, después regla <strong>longitud×5+15</strong> para repeticiones limpias.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/models/makeblock-mbot-mcore.webp" alt="mBot Makeblock con matriz LED" width="960" height="540" loading="eager" decoding="async" /></figure>
+</section>
 
 En el **mBot**, la **matriz LED** (a menudo **5 columnas × 8 filas**) permite mostrar letras y símbolos. Para dar la ilusión de un **banner que desfila**, no «haces girar los píxeles» a mano: **muestras el mismo texto** varias veces por segundo, pero cada vez cambias su **posición horizontal** (a menudo llamada **`X`** en mBlock).
 
@@ -413,4 +430,33 @@ Ya puedes usar este «motor de desfile» en tus proyectos (mostrar una puntuaci�
 - Variar la **velocidad** (`esperar 0,05` vs `0,2`) y observar la **legibilidad**.
 - Discutir en clase: **¿cuántas columnas** por carácter si se mide en una captura? (vínculo con **píxel** y **tipografía**).
 
-[mBot — Amazon.es](https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21)
+[mBot — precio del día en Amazon.es](/go/az-es-3d4cce7de1/)
+
+## Preguntas frecuentes
+
+### ¿Cuántas columnas tiene la matriz LED del mBot?
+
+A menudo 5×8: una ventana sobre un mensaje más ancho.
+
+### ¿Para qué sirve la variable X?
+
+Desplaza el inicio del texto; X que disminuye = deslizamiento a la izquierda.
+
+### ¿Qué es la regla longitud×5+15?
+
+Estima los pasos para vaciar el texto antes de repetir el banner.
+
+<h2 id="conclusion">Conclusión</h2>
+<aside class="article-callout" role="note">
+<p><strong>En resumen</strong></p>
+<p>Tienes un «motor de desfile» reutilizable: fijo → bucle X → repeticiones con longitud×5+15. Siguiente: <a href="/es/actividad-mbot-medir-distancias/">medir distancias</a>. Robot: <a href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener">mBot en Amazon.es</a>.</p>
+</aside>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Leer también</h2>
+<div class="ac-grid">
+<a href="/es/actividad-mbot-detector-intrusion/"><img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Detector de intrusión</h3></a>
+<a href="/es/actividad-mbot-medir-distancias/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Medir distancias</h3></a>
+<a href="/es/crear-cuenta-mblock/"><img src="/images/blog-thumbnails/premier-pas-avec-mblock-5.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Cuenta mBlock</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Sigue el tema</h3><p>Matriz LED y tutoriales mBot en Robot Éducatif.</p></aside>

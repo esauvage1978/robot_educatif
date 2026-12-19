@@ -1,10 +1,33 @@
 ---
 title: "Station météo Raspberry Pi avec BME280 et historique SQLite : tuto + code"
-description: "Construire une station météo intérieure ou abritée avec un BME280 sur Raspberry Pi 4 ou 5 : câblage I2C, code Python complet, historique SQLite, résumé quotidien et export CSV (option MQTT vers Home Assistant)."
+description: "Station météo Raspberry Pi 4 ou 5 + capteur BME280 : câblage I2C en 3,3 V, script Python, base SQLite, résumé quotidien, export CSV et piste MQTT Home Assistant."
 pubDate: 2026-10-19T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
+heroImage: "/images/blog-thumbnails/raspberry-pi-station-meteo-bme280-historique.webp"
 category: "home-assistant"
 priority: 6
+faqSchema:
+  - question: "BME280 ou capteur météo Zigbee sur Raspberry Pi ?"
+    answer: "Le BME280 en I2C filaire convient si le Pi est déjà sur place ; le Zigbee évite un câble mais demande une intégration ZHA ou Z2M."
+  - question: "Peut-on publier les mesures BME280 dans Home Assistant ?"
+    answer: "Oui via MQTT en prolongement ; ce tutoriel commence par SQLite local puis MQTT optionnel."
+  - question: "Où placer le module BME280 ?"
+    answer: "À l'abri du soleil direct, à plus de 10 cm du boîtier du Pi, dans une pièce de vie ventilée."
+  - question: "Pourquoi le BME280 n'est pas détecté en I2C ?"
+    answer: "Vérifiez câblage SDA/SCL, I2C activé dans raspi-config, et adresse 0x76 ou 0x77 — un BMP280 renvoie une autre puce."
+  - question: "Combien de temps dure l'installation ?"
+    answer: "Environ une heure pour câbler, installer le venv Python et lancer l'enregistrement toutes les 5 minutes."
+  - question: "Les données restent-elles chez moi ?"
+    answer: "Oui : fichier SQLite dans le home directory, sans cloud obligatoire."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-reponse-en-30-secondes">La réponse en 30 secondes</h2>
+<p>Branchez un <strong>BME280</strong> en <strong>I2C 3,3 V</strong> sur un <strong>Raspberry Pi 4 ou 5</strong>, activez I2C, installez la lib Adafruit dans un <strong>venv</strong>, lancez le script qui écrit dans <strong>~/meteo.db</strong> toutes les 5 minutes. Consultez min/max/moyenne du jour et exportez en <strong>CSV</strong>. MQTT vers Home Assistant reste optionnel une fois la base stable.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog-thumbnails/raspberry-pi-station-meteo-bme280-historique.webp" alt="Station météo DIY Raspberry Pi avec capteur BME280" width="960" height="540" loading="lazy" decoding="async" /></figure>
+</section>
 
 Le **BME280** mesure température, humidité et pression atmosphérique sur le bus **I2C** (deux fils de données plus l'alimentation). Avec un Raspberry Pi, il devient une petite station météo qui **garde l'historique** dans une base SQLite : vous pouvez ensuite consulter les minimums et maximums de chaque jour, ou exporter les données en CSV pour un tableur. La pression qui baisse vite reste un bon indice d'arrivée de dégradation. Ce projet complète les autres tutoriels de la [rubrique domotique](/domotique/) sur le même Pi ([capteur de dioxyde de carbone SCD41](/domotique/raspberry-pi-capteur-co2-scd41-home-assistant/), [capteur de porte](/domotique/raspberry-pi-capteur-ouverture-porte-notification/)).
 
@@ -287,19 +310,34 @@ Un résultat nettement négatif indique une pression qui chute ; positif, qu'ell
 - **`database is locked`** : ne lancez pas deux enregistreurs sur la même base.
 - **Carte SD** : une écriture toutes les 5 minutes reste très modérée ; évitez de descendre sous la minute.
 
+<h2 id="notre-avis">Notre avis</h2>
+
+<p>Ce montage est le <strong>meilleur premier capteur I2C</strong> sur Pi : peu de fils, bibliothèque mature, historique utile pour comparer chauffage et humidité. Montez d'abord SQLite, ajoutez Grafana ou MQTT seulement quand les mesures sont stables une semaine. Éloignez le module du CPU du Pi sinon les courbes mentent.</p>
+
 ## Questions fréquentes
 
 ### BME280 ou capteur météo Zigbee ?
 
-Le filaire sur I2C convient si le Pi est déjà sur place ; le Zigbee évite un câble mais demande une [intégration Zigbee](/domotique/home-assistant-zigbee2mqtt-ou-zha/) stable. Les deux peuvent coexister dans Home Assistant.
+Le filaire I2C convient si le Pi est déjà sur place ; le Zigbee évite un câble mais demande une [intégration Zigbee](/domotique/home-assistant-zigbee2mqtt-ou-zha/) stable.
 
 ### Peut-on publier les mesures dans Home Assistant ?
 
-Oui, en ajoutant vous-même une publication MQTT (comme sur le [capteur CO2](/domotique/raspberry-pi-capteur-co2-scd41-home-assistant/)) : ce tutoriel se concentre d'abord sur SQLite local ; MQTT reste un prolongement optionnel une fois la base qui tourne.
+Oui en MQTT, comme sur le [capteur CO2](/domotique/raspberry-pi-capteur-co2-scd41-home-assistant/) : ce tutoriel commence par SQLite local.
 
 ### Où placer le module pour des mesures fiables ?
 
-À l'abri du soleil direct, à plus de 10 cm du boîtier du Pi, idéalement dans un couloir ou une pièce de vie — pas dans un placard fermé. Pour sécuriser le serveur qui héberge la base, pensez au [secours électrique Home Assistant](/domotique/secours-electrique-home-assistant-onduleur-station/).
+À l'abri du soleil, à plus de 10 cm du boîtier du Pi. Pensez au [secours électrique](/domotique/secours-electrique-home-assistant-onduleur-station/) pour le serveur.
+
+### Que faire si la puce annoncée est un BMP280 ?
+
+Le BMP280 n'a pas d'humidité ; le code BME280 échoue. Remplacez le module ou adaptez le capteur.
+
+### Peut-on abaisser l'intervalle d'enregistrement ?
+
+Oui, mais évitez moins d'une minute sur carte SD pour préserver l'usure ; SSD USB ou NFS pour de l'agressif.
+
+<h2 id="pour-conclure">Pour conclure</h2>
+<p>Une station BME280 + SQLite est un socle fiable avant d'empiler Home Assistant, ESPHome ou Zigbee. Gardez ce script comme source de vérité locale, exportez mensuellement le CSV, puis reliez MQTT si besoin. Suite : <a href="/domotique/esp32-esphome-capteur-temperature/">ESP32 + ESPHome</a> et la rubrique <a href="/domotique/">domotique</a>.</p>
 
 > **Comment ce code a été vérifié** : nous n'avons pas monté ce capteur nous-mêmes. Le script a été contrôlé (syntaxe, installation des dépendances dans un venv, exécution) avec un capteur et un broker MQTT simulés, et chaque broche, adresse et fonction a été vérifiée dans les documentations officielles citées en fin d'article. Si un détail diffère sur votre module, la section Dépannage vous aide à le trouver.
 
@@ -312,3 +350,5 @@ Oui, en ajoutant vous-même une publication MQTT (comme sur le [capteur CO2](/do
 - Raspberry Pi, configuration I2C : https://www.raspberrypi.com/documentation/computers/configuration.html
 
 À lire aussi : la version ESP32 de ce capteur, [capteur température ESP32 + ESPHome](/domotique/esp32-esphome-capteur-temperature/), le [capteur CO2 SCD41 sur Raspberry Pi](/domotique/raspberry-pi-capteur-co2-scd41-home-assistant/) et [toute la rubrique domotique](/domotique/).
+
+<aside class="rx-follow"><h3>Restez sur le sujet</h3><p>Capteurs, Raspberry Pi et tutoriels domotique sur Robot Éducatif.</p></aside>
