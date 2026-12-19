@@ -3,7 +3,7 @@ layout: ../../../layouts/DomotiqueHub.astro
 title: "ESP32 projects with ESPHome and Home Assistant"
 description: "ESP32 and ESPHome projects: which board to choose (ESP32, S3, C3, C6, H2), a temperature sensor, a smartphone-controlled garage door and 10 project ideas."
 pubDate: 2026-10-23
-updatedDate: 2026-11-17
+updatedDate: 2026-12-19
 category: esp32
 lang: "en"
 frSlug: "rub:esp32"
