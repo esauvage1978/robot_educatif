@@ -7,7 +7,8 @@ export const PRODUCT_GO_BY_MARKET = {
     "uk": "/go/az-gb-85ba07832a/",
     "it": "/go/az-it-a67c207b9c/",
     "ca": "/go/az-ca-0f47d48594/",
-    "us": "/go/az-us-03f801e971/"
+    "us": "/go/az-us-03f801e971/",
+    "nl": "/go/az-nl-6f9dc9a730/"
   },
   "elegoo-penguin": {
     "de": "/go/az-de-20694a79fe/",
@@ -16,7 +17,8 @@ export const PRODUCT_GO_BY_MARKET = {
     "uk": "/go/az-gb-591f4137f4/",
     "it": "/go/az-it-cd661586b2/",
     "ca": "/go/az-ca-10999519f9/",
-    "us": "/go/az-us-01ce197c3b/"
+    "us": "/go/az-us-01ce197c3b/",
+    "nl": "/go/az-nl-0dc6605c70/"
   },
   "tale-bot-pro": {
     "de": "/go/az-de-3b981282cd/",
@@ -32,35 +34,47 @@ export const PRODUCT_GO_BY_MARKET = {
     "uk": "/go/az-gb-a34aebc7e6/",
     "it": "/go/az-it-9c79b7f2c0/",
     "us": "/go/az-us-aa0fb23b7b/",
-    "ca": "/go/az-ca-03678a1e5d/"
+    "ca": "/go/az-ca-03678a1e5d/",
+    "nl": "/go/az-nl-0dd3b05ed2/"
   },
   "codey-rocky": {
     "de": "/go/az-de-555286575e/",
     "es": "/go/az-es-2d1866e64e/",
     "fr": "/go/az-fr-8eda7036cb/",
     "uk": "/go/az-gb-1afc302769/",
-    "it": "/go/az-it-f92b5aaa48/"
+    "it": "/go/az-it-f92b5aaa48/",
+    "ca": "/go/az-ca-1bd4d5cef5/",
+    "us": "/go/az-us-33100d4517/",
+    "nl": "/go/az-nl-f07a918ec8/"
   },
   "cyberpi": {
     "de": "/go/az-de-6cf37824d2/",
     "es": "/go/az-es-2bf324ef3f/",
     "fr": "/go/az-fr-051fc1178c/",
     "uk": "/go/az-gb-e6b407b624/",
-    "it": "/go/az-it-63c3ef6ddc/"
+    "it": "/go/az-it-63c3ef6ddc/",
+    "ca": "/go/az-ca-25e6ee491c/",
+    "nl": "/go/az-nl-dc8ea1b583/"
   },
   "code-and-go-souris": {
     "de": "/go/az-de-894620472c/",
     "es": "/go/az-es-eadf95779f/",
     "fr": "/go/az-fr-94d8e0dcf5/",
     "uk": "/go/az-gb-577a67bb9d/",
-    "it": "/go/az-it-d2a2808279/"
+    "it": "/go/az-it-d2a2808279/",
+    "ca": "/go/az-ca-1744c15109/",
+    "us": "/go/az-us-4236525763/",
+    "nl": "/go/az-nl-9d4459b0ba/"
   },
   "elegoo-robot-car": {
     "de": "/go/az-de-9884d8cb8a/",
     "es": "/go/az-es-a9cfd739c1/",
     "fr": "/go/az-fr-501904de2c/",
     "uk": "/go/az-gb-9c43754e8c/",
-    "it": "/go/az-it-85761b67ea/"
+    "it": "/go/az-it-85761b67ea/",
+    "ca": "/go/az-ca-d82d8c8350/",
+    "us": "/go/az-us-f030be64cd/",
+    "nl": "/go/az-nl-abd2f5377c/"
   },
   "mbot": {
     "de": "/go/az-de-cba2aade06/",
@@ -69,7 +83,8 @@ export const PRODUCT_GO_BY_MARKET = {
     "uk": "/go/az-gb-b5d4d0b7cd/",
     "it": "/go/az-it-2b788b17eb/",
     "us": "/go/az-us-d15f4ee758/",
-    "ca": "/go/az-ca-69a314920e/"
+    "ca": "/go/az-ca-69a314920e/",
+    "nl": "/go/az-nl-b3a60197ff/"
   },
   "roborock-q7-m5": {
     "fr": "/go/az-fr-1caf5599f8/",
