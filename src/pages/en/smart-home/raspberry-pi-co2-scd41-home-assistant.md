@@ -2,10 +2,19 @@
 layout: ../../../layouts/EnPost.astro
 title: "Raspberry Pi CO₂ sensor (SCD41) with Home Assistant and MQTT"
 description: "Measure CO₂, temperature and humidity with SCD40/SCD41 on Raspberry Pi, publish via MQTT discovery, systemd service and ventilate alerts."
+heroImage: "/images/blog/raspberry-pi-comparatif-2026/gamme-pi-opt.jpg"
 updated: "2 November 2026"
 shareTitle: "Raspberry Pi CO₂ SCD41 with Home Assistant"
 shareDescription: "Wire SCD41 on I2C, publish MQTT discovery, alert when CO₂ rises—intermediate Pi project."
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Wire SCD41 on Raspberry Pi I2C and publish MQTT to Home Assistant for CO₂ alerts.</p>
+</div><div class="ans-i"><img src="/images/blog/raspberry-pi-comparatif-2026/gamme-pi-opt.jpg" alt="illustration" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
 
 *Also available in [French](/domotique/raspberry-pi-capteur-co2-scd41-home-assistant/).*
 
@@ -161,3 +170,6 @@ Sources: [Adafruit SCD-40/41 learn guide](https://learn.adafruit.com/adafruit-sc
 Also: [ESP32 smart home ideas](/en/smart-home/esp32-smart-home-project-ideas/) · [CO₂ trends and air quality](/en/smart-home/smart-home-trends-2027-ces-mmwave-local-ai-energy/).
 
 [All smart-home guides](/en/smart-home/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>SCD41 on Pi with MQTT into Home Assistant is a solid CO₂ path for ventilation alerts.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">SCD40 or SCD41?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>SCD41 for living rooms.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pi 4 or 5?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Both on I2C.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Calibration?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Follow Sensirion guidance.</p></div></details></div></section>

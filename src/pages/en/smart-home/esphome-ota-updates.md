@@ -11,7 +11,10 @@ faqSchema:
     answer: "Move the device closer to the router, retry, or use ESPHome safe mode / fallback AP. If the firmware is broken, reflash once over USB."
   - question: "Is OTA safe on a smart home ESP32?"
     answer: "Keep a strong OTA password, never expose port 3232 to the Internet, and store API keys in secrets.yaml — same LAN-only rule as Home Assistant."
+heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
 ---
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Enable OTA on first USB flash; never expose port 3232 on the internet.</p></div></article></div></section>
 **OTA** stands for “Over The Air”: updating the program of an ESP32, a small electronic board with Wi-Fi, over the wireless network, without unplugging it from the wall or carrying it back to the computer to plug in a USB cable. For a sensor fixed in a ceiling void, a wall tablet or a solenoid valve in the garden, this is what makes maintenance practical: you edit your configuration file (the YAML) from your armchair, and the board updates itself.
 
 **Expected result:** a new YAML version installed without a cable, and a recovery procedure if something goes wrong. **Time:** 10 minutes. **Difficulty:** beginner.
@@ -22,6 +25,13 @@ After the first USB flash, this **ESP32-C6-DevKitC-1** stays where it is install
 
 
 ## Prerequisites
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>ESPHome OTA updates ESP32 firmware over Wi‑Fi after the first USB flash: keep `ota:` in YAML, Install → Wirelessly, password and fallback AP.</p>
+</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="illustration" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 - A device already flashed once over USB with a YAML containing the `ota:` block ([first flash](/en/smart-home/flash-esp32-esphome/)).
 - The device powered, on Wi-Fi and visible in ESPHome (“Online” badge).
@@ -94,3 +104,5 @@ Yes — keep the `ota:` block and password in YAML; compile from ESPHome or Home
 Check signal, reserve a fixed IP if mDNS fails, and never forward OTA port 3232 from your router.
 
 <small>Updated on 17 November 2026. Source: [ESPHome documentation, OTA platform](https://esphome.io/components/ota/esphome/). Defaults may change between versions.</small>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Still need USB?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Only for first flash.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">OTA failed?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Safe mode or USB reflash.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Expose port 3232?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Never from the internet.</p></div></details></div></section>

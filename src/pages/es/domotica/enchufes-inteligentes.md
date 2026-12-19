@@ -2,8 +2,17 @@
 layout: ../../../layouts/EsPost.astro
 title: "Enchufes inteligentes para Home Assistant en España: guía 2026"
 description: "Cómo elegir un enchufe inteligente para hogares en España (Schuko tipo F, 230 V): Zigbee, Wi-Fi o Matter, medición de consumo, marcado y configuración en Home Assistant."
+heroImage: "/images/products/nous-a1z.webp"
 updated: "24 de octubre de 2026"
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p>Enchufes para HA: Zigbee requiere coordinador; Tapo Wi‑Fi sin dongle — comprueba integración.</p>
+</div><div class="ans-i"><img src="/images/products/nous-a1z.webp" alt="Smart plug" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
 
 El enchufe inteligente es el primer aparato domótico más fácil de adoptar, pero también aquel en el que **el país importa más**. Un modelo para enchufes británicos (tipo G) o estadounidenses (tipo A/B) es el producto equivocado para una casa en España. Esta guía explica en qué fijarse.
 
@@ -94,3 +103,6 @@ Shelly vende sus enchufes en **versiones por país** (europea Schuko, UK, EE. UU
 ¿Estás empezando de cero? Lee [Domótica para principiantes](/es/domotica/como-empezar/).
 
 [Todas las guías de domótica](/es/domotica/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Tipo de enchufe y medición en HA.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee or Wi‑Fi?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Zigbee meshes; Wi‑Fi simpler but often cloud.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Energy monitoring?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Check W/kWh in integration.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Leave plug on?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Yes for Zigbee repeater role.</p></div></details></div></section>

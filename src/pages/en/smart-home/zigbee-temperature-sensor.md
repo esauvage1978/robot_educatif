@@ -5,13 +5,25 @@ description: "Compare SNZB-02D, Aqara T1 and Tuya Zigbee temperature sensors: ac
 updated: "2 November 2026"
 shareTitle: "Zigbee temperature sensors for Home Assistant"
 shareDescription: "SNZB-02D vs Aqara vs Tuya: accuracy, battery life, placement and YAML heating examples for Home Assistant."
+heroImage: "/images/products/sonoff-snzb-02d.webp"
 ---
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Default: SNZB-02D for display and accuracy; add one sensor per heated room.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">How many sensors?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>4–5 for a typical flat.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee or ESP32?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Zigbee = batteries; ESP32 = USB DIY.</p></div></details></div></section>
 
 *Also available in [French](/domotique/capteur-temperature-zigbee/).*
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/smart-home/">Smart home</a> · Zigbee temperature sensors</nav>
 
-> **Quick answer (November 2026)** — For most homes: **SONOFF SNZB-02D** (LCD display, ±0.2 °C claimed, CR2450 ~2 years). Need atmospheric pressure or e-ink? **Aqara T1**. Minimum budget without display: **Tuya TS0201**.
+> **Quick answer
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Zigbee temp/humidity: default pick SONOFF SNZB-02D (LCD, ~2-year battery); Aqara T1 for pressure/e-ink; Tuya TS0201 budget without display.</p>
+</div><div class="ans-i"><img src="/images/products/sonoff-snzb-02d.webp" alt="illustration" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section> (November 2026)** — For most homes: **SONOFF SNZB-02D** (LCD display, ±0.2 °C claimed, CR2450 ~2 years). Need atmospheric pressure or e-ink? **Aqara T1**. Minimum budget without display: **Tuya TS0201**.
 
 Part of our [smart home hub](/en/smart-home/). **Zigbee** is a low-power 2.4 GHz mesh; **Home Assistant (HA)** is your local automation server; **ZHA** is Zigbee built into HA; **Zigbee2MQTT** is an alternative stack with an MQTT broker.
 

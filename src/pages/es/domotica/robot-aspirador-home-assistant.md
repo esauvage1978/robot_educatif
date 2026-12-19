@@ -2,8 +2,17 @@
 layout: ../../../layouts/EsPost.astro
 title: "Robot aspirador compatible con Home Assistant: marcas e integración"
 description: "Roborock, iRobot Roomba, Ecovacs, SwitchBot, Shark, Xiaomi, Dreame: integración oficial o comunitaria, local o nube según Home Assistant. Tabla y consejos de compra."
+heroImage: "/images/products/roborock-q7-m5.webp"
 updated: "24 de octubre de 2026"
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p>Para Home Assistant: Roborock (oficial, local) o Roomba; comprueba el modelo en la doc HA.</p>
+</div><div class="ans-i"><img src="/images/schemas/ha-aspirateur.svg" alt="HA vacuum" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
 
 Un robot aspirador brilla cuando se lanza **solo**: cuando la casa está vacía o solo en la cocina. Para eso debe estar en Home Assistant. No todas las marcas se integran igual: algunas en local, otras por nube, otras solo vía HACS. Tabla basada en la [documentación de Home Assistant](https://www.home-assistant.io/integrations/#vacuum) (octubre 2026).
 
@@ -116,3 +125,6 @@ Sustituye `vacuum.robot_salon` por tu entidad.
 ¿Aún no tienes servidor? [Instalar Home Assistant en Raspberry Pi 5](/es/domotica/instalar-home-assistant-raspberry-pi-5/).
 
 [Todas las guías](/es/domotica/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Elección HA: Roborock con control local.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Marque locale ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Roborock et Roomba selon doc HA.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Dreame ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>HACS communautaire.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pièce par pièce ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>LiDAR recommandé.</p></div></details></div></section>

@@ -6,6 +6,13 @@ updated: "11 dicembre 2026"
 shareTitle: "Plant Monitor MonkMakes: l'umidità del terreno passa dal 21 % al 100 % con l'irrigazione"
 shareDescription: "Come dialoga il Plant Monitor in seriale e cosa misura davvero nel vaso di una dracena."
 heroImage: "/images/blog/plant-monitor-esp32/sonde-plant-monitor-dans-le-pot.webp"
+faqSchema:
+  - question: "Do I need a host board for the Plant Monitor?"
+    answer: "Yes — readings leave via UART to an ESP32, micro:bit or similar host."
+  - question: "Where to buy the Plant Monitor?"
+    answer: "MonkMakes sells through retailers on monkmakes.com/retailers; price depends on channel."
+  - question: "Is 100% soil moisture right after watering normal?"
+    answer: "Yes on a capacitive probe — watch how fast it drops to pick an alert threshold."
 ---
 
 import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
@@ -28,12 +35,11 @@ export const Fig = ({ n, alt, cap }) => (
 
 Dopo [l'unboxing dei moduli MonkMakes](/it/unboxing-monkmakes-plant-monitor/), passiamo alla prova: ho piantato il **Plant Monitor** nel vaso della dracena del mio ufficio per sapere quando annaffiarla. Ecco come comunica e cosa ha misurato l'11 dicembre 2026.
 
-<section class="gt-answer">
-<div class="gt-answer__body">
-<h2 id="la-risposta-in-30-secondi">La risposta in 30 secondi</h2>
-<p>Il Plant Monitor misura tre valori: umidità del terreno (da 0 a 100 %), umidità dell'aria e temperatura. Risponde a comandi di una lettera inviati via seriale a 9600 baud; il comando j restituisce le tre misure in JSON. Nella mia dracena, l'umidità del terreno è passata dal 21-22 % prima dell'irrigazione al 100 % subito dopo: la sonda reagisce in modo netto. Temperatura e umidità dell'aria sono misurate a filo del vaso.</p>
-</div>
-<figure class="gt-answer__media"><img src="/images/blog/plant-monitor-esp32/sonde-plant-monitor-dans-le-pot.webp" alt="Sonda del Plant Monitor nel vaso della dracena" width="1200" height="900" /></figure>
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p>Il Plant Monitor misura umidità del terreno, dell'aria e temperatura su UART (comando j = JSON). Nel mio dracena: 21–22 % prima dell'irrigazione, 100 % subito dopo — la sonda reagisce nettamente.</p>
+</div><div class="ans-i"><img src="/images/blog/plant-monitor-esp32/sonde-plant-monitor-dans-le-pot.webp" alt="Plant Monitor" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 ## Dove posizionare la sonda
@@ -84,6 +90,28 @@ Per ricevere queste misure sul mio **Homey Pro**, ho collegato il Plant Monitor 
 - [L'unboxing dei tre moduli MonkMakes](/it/unboxing-monkmakes-plant-monitor/), tra cui il Plant Monitor.
 - [Primi passi con un ESP32 su ESPHome, collegato all'Homey Pro](/it/primi-passi-esp32-esphome-homey-pro/), con la configurazione completa.
 - [Prova dell'Heatzy Pilote Pro](/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/), poi comandato con la temperatura del sensore.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Il Plant Monitor risponde bene in UART e reagisce all’irrigazione; il valore arriva collegandolo a ESPHome o Homey con una soglia calibrata.</p></div></article></div>
+</section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">FAQ</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Do I need a host board for the Plant Monitor?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Yes — readings leave via UART to an ESP32, micro:bit or similar host.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Where to buy the Plant Monitor?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>MonkMakes sells through retailers on monkmakes.com/retailers; price depends on channel.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Is 100% soil moisture right after watering normal?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Yes on a capacitive probe — watch how fast it drops to pick an alert threshold.</p></div>
+</details>
+</div>
+</section>
 
 <p style={{ fontSize: "0.9rem", opacity: 0.85 }}>Fonti: <a href="https://monkmakes.com/pmon">scheda prodotto Plant Monitor</a> e <a href="https://monkmakes.com/downloads/datasheet_plant_monitor.pdf">datasheet</a> (MonkMakes).</p>
 
