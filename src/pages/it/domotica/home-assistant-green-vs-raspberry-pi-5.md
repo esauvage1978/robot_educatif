@@ -168,7 +168,7 @@ Nessuno dei due ha lo Zigbee integrato. Collegate un coordinatore USB tramite un
 
 **In sintesi:** Green per zero sbattimenti; Pi 5 per potenza e flessibilità.
 
-<h2 id="faq">FAQ</h2>
+<h2 id="faq">Domande frequenti</h2>
 
 ### Green o Pi 5 per chi inizia con Home Assistant?
 Il Green: cavo Ethernet e si apre l'interfaccia. Il Pi 5 se vuoi NVMe o più RAM.

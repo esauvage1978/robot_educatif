@@ -31,7 +31,7 @@ faqSchema:
 </ul>
 </section>
 
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/it/domotica/">Domotica</a> · ESP32 temperatura ESPHome</nav>
+<nav class="breadcrumb" aria-label="Percorso"><a href="/it/domotica/">Domotica</a> · ESP32 temperatura ESPHome</nav>
 
 > **Risposta diretta (novembre 2026)** — Con una scheda **ESP32** (microcontrollore Wi‑Fi), un sensore **DHT22** o **BME280** e l’add-on **ESPHome** (firmware che si configura con file **YAML**, testo strutturato) create un sensore temperatura/umidità che **Home Assistant** rileva in automatico, senza cloud obbligatorio. Alternativa pronta all’uso: [sensore temperatura Zigbee](/it/domotica/sensore-temperatura-zigbee/). Tutte le guide: [hub domotica](/it/domotica/).
 

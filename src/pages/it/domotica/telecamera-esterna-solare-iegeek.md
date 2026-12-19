@@ -37,14 +37,14 @@ faqSchema:
 <div class="cmp-foot"><span class="price"><b>Prezzo del giorno</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/aw-128847-ca3fdd7de1/" rel="sponsored nofollow noopener" target="_blank">Amazon</a></div>
 </article></div></div>
 
-<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
+<section class="gt-faq"><h2 id="gt-faq-title">Domande frequenti</h2>
 <details class="gt-fold gt-fold--faq"><summary>Wi-Fi o 4G?</summary><p>Wi-Fi se il router arriva; ZY-G4 off-grid.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>Registrazione continua?</summary><p>S7 e ZY-G4 24/7 AOV; ZY-C2 solo movimento.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>Comprare S7?</summary><p><a href="/go/aw-128847-ca3fdd7de1/">Link partner</a>.</p></details>
 </section>
 
 
-<nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/it/domotica/">Domotica</a> · Telecamera solare ieGeek</nav>
+<nav class="breadcrumb" aria-label="Percorso"><a href="/it/domotica/">Domotica</a> · Telecamera solare ieGeek</nav>
 
 > **Risposta rapida (novembre 2026)** — Con **Wi-Fi** fino al cancello, la **ieGeek S7** (registrazione continua AOV, batteria 9000 mAh) conviene per non perdere scene. Budget e solo **alert movimento** → **ZY-C2**. **Senza Internet fisso** → **ZY-G4** (4G LTE con SIM). Dati da schede ufficiali ieGeek (21 ottobre 2026), non test di laboratorio.
 
@@ -178,7 +178,7 @@ In Italia controllate copertura 4G dell’operatore scelto.
 
 Filmati solo sulla **vostra proprietà**; evitare strada pubblica e area del vicino. Zone di privacy/mascheramento in app. Riferimento: [Garante privacy – videosorveglianza domestica](https://www.garanteprivacy.it/home/docweb/-/docweb/display/docweb/3134436).
 
-## FAQ
+## Domande frequenti
 
 **Integrazione Home Assistant?** Molte ieGeek passano dall’app produttore ; verificate ONVIF/RTSP per il modello scelto prima dell’acquisto. Vedi [Home Assistant su Pi 5](/it/domotica/installare-home-assistant-raspberry-pi-5/).
 

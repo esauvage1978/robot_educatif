@@ -20,7 +20,7 @@ Questa pagina propone kit di partenza per obiettivo (comfort, risparmio, sicurez
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="la-risposta-in-30-secondi">La risposta in 30 secondi</h2>
-<p>Comprare «un po' di tutto» è il modo più rapido per scoraggiarsi: ci si ritrova con cinque app, dispositivi che non si parlano e nessuna regola davvero utile. Il metodo giusto è partire da ciò che volete ottenere, poi scegliere pochi oggetti.</p>
+<p>Un kit sensato per l’Italia: una presa smart o Zigbee, un sensore temperatura a batteria e, se previsto, una <a href="/it/domotica/miglior-chiavetta-zigbee-home-assistant/">chiavetta Zigbee</a> con Home Assistant. Un obiettivo, pochi marchi.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/domotique/smart-home-starter.webp" alt="primi dispositivi domotica da comprare" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>

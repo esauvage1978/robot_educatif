@@ -41,7 +41,7 @@ faqSchema:
 <div class="cmp-foot"><span class="price"><b>~20–45 €</b></span><span class="when">Aggiornato il 19 dicembre 2026</span><a class="cta v" href="/go/az-it-93c0ac1f3b/" rel="sponsored nofollow noopener" target="_blank">Amazon.it</a></div>
 </article></div></div>
 
-<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
+<section class="gt-faq"><h2 id="gt-faq-title">Domande frequenti</h2>
 <details class="gt-fold gt-fold--faq"><summary>Aggiornare ora?</summary><p>Sì con Matter, Reolink o Tuya Local.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>Backup?</summary><p>Snapshot Supervisor o copia /config.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>Protocolli?</summary><p><a href="/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/">Matrice compatibilità</a>.</p></details>

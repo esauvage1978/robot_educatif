@@ -16,7 +16,7 @@ faqSchema:
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La risposta in 30 secondi</h2>
-<p>Flash <strong>Home Assistant OS</strong> per Pi 5, avvio, onboarding, poi Zigbee o ESPHome.</p>
+<p>Gravate l’immagine <strong>Home Assistant OS</strong> per Pi 5, completate l’onboarding nel browser, poi aggiungete Zigbee o ESPHome.</p>
 </div><div class="ans-i"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="Raspberry Pi 5 Home Assistant" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 

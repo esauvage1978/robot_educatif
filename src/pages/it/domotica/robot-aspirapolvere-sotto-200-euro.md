@@ -16,7 +16,7 @@ faqSchema:
 
 I link affiliati possono generare una commissione senza costi aggiuntivi per voi.
 
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/it/domotica/">Domotica</a> · Robot sotto 200 €</nav>
+<nav class="breadcrumb" aria-label="Percorso"><a href="/it/domotica/">Domotica</a> · Robot sotto 200 €</nav>
 
 *Versione francese: [robot aspirateur à moins de 200 €](/domotique/robot-aspirateur-moins-de-200-euros/).*
 

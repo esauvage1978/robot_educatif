@@ -1,6 +1,6 @@
 ---
 layout: ../../../layouts/ItPost.astro
-title: Installare ESPHome in Home Assistant
+title: "Installare ESPHome in Home Assistant"
 description: "Installate ESPHome Device Builder: add-on, secrets.yaml, cifratura, primo ESP32-C6 e adozione in HA. Materiale, schema GPIO, YAML ESPHome e Home Assistant."
 updated: "30 ottobre 2026"
 heroImage: "/images/products/esp32-c6-devkitc.webp"

@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/ItPost.astro
 title: "Robot aspirapolvere: LiDAR vs telecamera (2026)"
-description: "Navigazione casuale, giroscopio, telecamera vSLAM o LiDAR: confronto per mappa, stanze e Home Assistant. Esempi e FAQ."
+description: "Navigazione casuale, giroscopio, telecamera vSLAM o LiDAR: confronto per mappa, stanze e Home Assistant. Esempi e domande frequenti."
 updated: "2 novembre 2026"
 ---
 
@@ -102,7 +102,7 @@ Mappa precisa = Home Assistant può dire « pulisci la cucina ». Dipende dall�
 <p>Scegliete prima la tecnologia di mappa, poi base e integrazione Home Assistant. Un LiDAR economico evita passeggiate casuali: verificate soglie e mobili bassi prima dell’acquisto.</p>
 </section>
 
-## FAQ
+## Domande frequenti
 
 **LiDAR consuma più batteria?**  
 Un po’ più del casuale, ma finisce prima il lavoro: meno passate inutili.
