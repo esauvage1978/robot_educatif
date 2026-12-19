@@ -1,15 +1,51 @@
 ---
 layout: ../../layouts/DePost.astro
 title: "Makeblock CyberPi: Test und Python-Tutorial für Einsteiger"
-description: "Test der Makeblock CyberPi, einer programmierbaren Platine mit Display und Sensoren: Stärken, Grenzen, Akkusicherheit und ein erstes Python-Programm mit mBlock."
-updated: "17. November 2026"
-schemaUpdated: "2026-11-17"
+description: "Test der Makeblock CyberPi: ESP32-Platine mit Display, Sensoren, mBuild und Python in mBlock. Stärken, Grenzen, Preis mit Datum und Tutorial für Einsteiger."
+updated: "18. Dezember 2026"
+schemaUpdated: "2026-12-18"
+heroImage: "/images/products/cyberpi.webp"
 faqSchema:
   - question: "Ab welchem Alter eignet sich die CyberPi?"
     answer: "Makeblock richtet CyberPi und mBot2 an ältere Kinder und Jugendliche (ca. 10+) aus, wenn Lesen am Computer sitzt und ein Erwachsener bei der ersten Installation hilft."
   - question: "Braucht die CyberPi einen mBot?"
     answer: "Nein. Die Platine läuft allein am Tisch; der mBot2 nutzt dieselbe CyberPi als Herzstück für fahrende Projekte."
+  - question: "Passen RJ25-Sensoren vom klassischen mBot?"
+    answer: "Nein. CyberPi nutzt mBuild. Der alte mBot bleibt bei mCore und RJ25."
+  - question: "CyberPi einzeln oder mBot2?"
+    answer: "CyberPi allein für Bildschirm und Code am Tisch; mBot2, wenn Räder und Akku im Paket wichtig sind."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">Die Antwort in 30 Sekunden</h2>
+<p><strong>Makeblock CyberPi</strong> ist eine ESP32-Platine mit Farbdisplay, Joystick und Sensoren — ideal für den Wechsel von <strong>mBlock-Blöcken</strong> zu <strong>Python</strong> auf dem Tisch. Wollen Sie sofort einen fahrenden Roboter, ist der <strong>mBot2</strong> mit derselben Platine meist schneller im Unterricht.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/cyberpi.webp" alt="Makeblock CyberPi mit Display und Joystick" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Was vor dem Kauf prüfen?</h2>
+<p class="gt-section-intro">Drei Punkte, bevor Sie nur die Platine oder gleich den mBot2 bestellen.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">mBuild-Bus</h3><p class="gt-point__text">Offizielle Module stecken per mBuild — nicht per RJ25 des ersten mBot.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">PC oder Tablet</h3><p class="gt-point__text">Programmierung läuft über mBlock; erste USB-Verbindung braucht oft einen Erwachsenen.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Packungsinhalt</h3><p class="gt-point__text">Angebot kann nur die Platine oder ein Go-Kit mit Pocket Shield sein — Fotos lesen.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Die CyberPi im Überblick</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · programmierbare Platine</div>
+<div><h3 class="pname">CyberPi</h3></div>
+<div class="cmp-body">
+<a href="/go/az-de-6cf37824d2/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/cyberpi.webp" alt="Makeblock CyberPi" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Display, Joystick, LEDs, Mikro und Lautsprecher integriert</li><li>mBlock: Blöcke und Python auf demselben Gerät</li><li>WLAN und Bluetooth für vernetzte Projekte</li></ul><p><strong>−</strong></p><ul><li>Rolle nicht von selbst — keine Motoren in der nackten Platine</li><li>Erweiterungen nur Makeblock mBuild</li></ul><p><strong>Hauptnachteil:</strong> ohne mBot2-Chassis bleiben Projekte zunächst am Schreibtisch.</p></div>
+</div>
+<div class="cmp-foot"><span class="when">Preis geprüft am 18. Dezember 2026 auf Amazon.de</span><a class="cta v" href="/go/az-de-6cf37824d2/" rel="sponsored nofollow noopener" target="_blank">Bei Amazon ansehen</a></div>
+</article></div></div>
+</section>
 
 Du hast von der **CyberPi** von [Makeblock](/de/marke-makeblock/) gehört und fragst dich, was man mit dieser kleinen durchsichtigen Platine mit Display wirklich anfangen kann? Sie interessiert neugierige Schülerinnen und Schüler der weiterführenden Schule, Technik-Lehrkräfte und Eltern, die ein Stück weiter gehen wollen als beim bloßen Videospiel. In diesem Artikel sagen wir dir, für wen sie sich eignet, was sie gut kann und was nicht, und führen dich dann Schritt für Schritt durch dein erstes Programm in **Python** – einer sehr verbreiteten Programmiersprache, die man als Text schreibt, im Gegensatz zu den bunten Blöcken, die man mit der Maus zusammensetzt.
 
@@ -77,13 +113,9 @@ Diese Einschätzung stützt sich auf die Dokumentation von Makeblock, auf die ve
 
 Wenn du für ein 10-jähriges Kind unsicher bist, vergleicht unser Ratgeber [Lernroboter für 10-Jährige](/de/lernroboter-10-jahre/) die Optionen nach Profil.
 
-Der Preis ändert sich je nach Angeboten und Sets: Prüfe vor der Bestellung den aktuellen Preis im Amazon-Angebot.
+Der Preis ändert sich je nach Angeboten und Sets: prüfe vor der Bestellung die aktuelle Amazon-Anzeige — [CyberPi über /go/](/go/az-de-6cf37824d2/) oder [mBot2 als fahrender Roboter](/go/az-de-4ea6c3bb28/).
 
-[Die Makeblock CyberPi auf Amazon.de ansehen](https://www.amazon.de/dp/B0BBZY9L59?tag=roboteducat00-21)
-
-Lieber gleich einen fertigen Roboter? Die CyberPi ist auch das „Gehirn“ des mBot2: [mBot2 / CyberPi-Kit auf Amazon.de](https://www.amazon.de/dp/B0919F9CKS?tag=roboteducat00-21). Weitere Makeblock-Elektronikkits: Suche auf Amazon.de.
-
-*Affiliate-Links: Die Seite erhält eine kleine Provision, wenn du über diese Links kaufst, ohne Mehrkosten für dich. Prüfe vor der Bestellung, ob das Angebot die CyberPi-Platine allein ist oder ein Set, das bereits den mBot2-Roboter enthält.*
+*Affiliate-Links: Die Seite erhält eine kleine Provision, wenn du über diese Links kaufst, ohne Mehrkosten für dich. Prüfe vor der Bestellung, ob das Angebot die CyberPi-Platine allein ist oder ein Set mit mBot2.*
 
 ## Tutorial: eine Nachricht anzeigen und auf Taste A reagieren (Python)
 
@@ -149,5 +181,28 @@ Starte das Programm im Live-Modus oder sende es an die Platine, wenn es ohne Com
 - **Fehlermeldung in einer Zeile**: Achte auf die Leerzeichen am Zeilenanfang, denn in Python zählt die Einrückung, und auf die Anführungszeichen, die geschlossen werden müssen.
 
 Und danach? Du kannst eine zweite Taste hinzufügen, den Wert des Lichtsensors anzeigen oder – wenn du deinen Code einen Roboter fahren lassen willst – den [mBot2](/de/mbot-vs-mbot2/) kennenlernen. Welche Software zu deinem Gerät passt, erfährst du in unserem Ratgeber [mBlock 5: Desktop, Browser oder Python für mBot?](/de/mblock-software-welche-waehlen/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Die <strong>CyberPi</strong> ist ein starkes „Schreibtisch-Gehirn“ fürs Programmieren mit sichtbarem Feedback. Wer vor allem einen <strong>fahrenden Lernroboter</strong> sucht, startet oft schneller mit dem <strong>mBot2</strong>.</p>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Ab welchem Alter eignet sich die CyberPi?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Ab etwa 10 Jahren für Python mit Begleitung; ab 8–9 mit Erwachsenen für die Block-Phase — Makeblock positioniert die Platine zusammen mit mBot2 Richtung Oberstufe der Grundschule / Unterstufe.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Braucht die CyberPi einen mBot?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Nein am Tisch. Der mBot2 steckt dieselbe CyberPi ein, wenn es rollen soll.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Passen RJ25-Sensoren vom klassischen mBot?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Nein — mBuild-Module verwenden. Der klassische mBot bleibt bei mCore.</p></div>
+</details>
+</div>
+</section>
 
 *Amazon-Partner — bei qualifizierten Käufen kann eine Provision anfallen, ohne Mehrkosten für dich.*

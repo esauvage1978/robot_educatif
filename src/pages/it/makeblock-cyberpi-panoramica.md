@@ -1,15 +1,51 @@
 ---
 layout: ../../layouts/ItPost.astro
 title: "CyberPi Makeblock: recensione e tutorial Python per iniziare"
-description: "Recensione della CyberPi di Makeblock, una scheda programmabile con schermo e sensori: punti di forza, limiti, sicurezza della batteria e primo programma Python con mBlock."
-updated: "17 novembre 2026"
-schemaUpdated: "2026-11-17"
+description: "Recensione CyberPi Makeblock: scheda ESP32 con schermo, sensori, bus mBuild e Python in mBlock. Punti chiave, prezzo datato e primo tutorial per ragazzi."
+updated: "18 dicembre 2026"
+schemaUpdated: "2026-12-18"
+heroImage: "/images/products/cyberpi.webp"
 faqSchema:
   - question: "Da che età ha senso la CyberPi?"
     answer: "Makeblock la posiziona insieme a mBot2 verso i 10 anni e oltre, con lettura autonoma al PC e un adulto per la prima installazione."
   - question: "Serve un robot mBot per usare la CyberPi?"
     answer: "No: la scheda funziona da sola sul tavolo; mBot2 integra la stessa CyberPi come cervello del robot."
+  - question: "I sensori RJ25 del mBot classico sono compatibili?"
+    answer: "No. CyberPi usa mBuild. Il vecchio mBot resta su mCore e RJ25."
+  - question: "CyberPi da sola o mBot2?"
+    answer: "CyberPi per progetti da scrivania; mBot2 se servono ruote e batteria integrate."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">La risposta in 30 secondi</h2>
+<p><strong>Makeblock CyberPi</strong> è una scheda ESP32 con schermo, joystick e sensori integrati: ottima per passare dai <strong>blocchi mBlock</strong> al <strong>Python</strong> sul tavolo. Se cercate subito un <strong>robot che si muove</strong>, l’<strong>mBot2</strong> con la stessa scheda è spesso più rapido.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/cyberpi.webp" alt="Scheda Makeblock CyberPi" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Cosa controllare prima dell’acquisto</h2>
+<p class="gt-section-intro">Tre verifiche prima di ordinare solo la scheda o il kit mBot2.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Bus mBuild</h3><p class="gt-point__text">Le estensioni ufficiali usano mBuild, non i connettori RJ25 del primo mBot.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Computer</h3><p class="gt-point__text">Serve mBlock e spesso un adulto per la prima connessione USB.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Contenuto scatola</h3><p class="gt-point__text">Alcune offerte includono solo la scheda, altre il kit Go con Pocket Shield.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">La CyberPi in sintesi</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · scheda programmabile</div>
+<div><h3 class="pname">CyberPi</h3></div>
+<div class="cmp-body">
+<a href="/go/az-it-63c3ef6ddc/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/cyberpi.webp" alt="Makeblock CyberPi" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Schermo, suono, luci e sensori integrati</li><li>mBlock: blocchi e Python sullo stesso hardware</li><li>Wi-Fi e Bluetooth</li></ul><p><strong>−</strong></p><ul><li>Non si muove da sola senza telaio robot</li><li>Estensioni Makeblock mBuild</li></ul><p><strong>Limite principale:</strong> senza mBot2 i primi progetti restano sul banco, non in pista.</p></div>
+</div>
+<div class="cmp-foot"><span class="when">Prezzo verificato il 18 dicembre 2026 su Amazon.it</span><a class="cta v" href="/go/az-it-63c3ef6ddc/" rel="sponsored nofollow noopener" target="_blank">Vedi su Amazon</a></div>
+</article></div></div>
+</section>
 
 Hai sentito parlare della **CyberPi** di [Makeblock](/it/marchio-makeblock/) e ti chiedi cosa si possa davvero fare con questa piccola scheda trasparente dotata di schermo? Interessa ai ragazzi curiosi delle medie, agli insegnanti di tecnologia e ai genitori che vogliono andare un po’ oltre il semplice videogioco. In questo articolo ti diciamo a chi è adatta, cosa fa bene, cosa non fa, e poi ti guidiamo passo dopo passo a scrivere il tuo primo programma in **Python**, un linguaggio di programmazione molto diffuso che si scrive con il testo, a differenza dei blocchi colorati che si assemblano con il mouse.
 
@@ -77,13 +113,9 @@ Questo parere si basa sulla documentazione di Makeblock, sulle specifiche pubbli
 
 Se sei indeciso per un bambino di 10 anni, la nostra guida al [robot programmabile per un bambino di 10 anni](/it/robot-programmabile-10-anni/) confronta le opzioni per profilo.
 
-Il prezzo cambia secondo le offerte e i kit: consulta la tariffa attuale sulla scheda Amazon prima di ordinare.
+Il prezzo cambia secondo offerte e kit: consulta [CyberPi su Amazon](/go/az-it-63c3ef6ddc/) o [mBot2 robot](/go/az-it-9c79b7f2c0/) prima di ordinare.
 
-[Vedi la CyberPi Makeblock su Amazon.it](https://www.amazon.it/dp/B0BBZY9L59?tag=roboteducat0f-21)
-
-Preferisci un robot pronto da montare? La CyberPi è anche il “cervello” del mBot2: [kit mBot2 / CyberPi su Amazon.it](https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21) · [tutte le offerte mBot2](https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21). Altri kit elettronici Makeblock: [ricerca su Amazon.it](https://www.amazon.it/dp/B07KG4JHBH?tag=roboteducat0f-21).
-
-*Link di affiliazione: il sito riceve una piccola commissione se acquisti tramite questi link, senza costi aggiuntivi per te. Prima di ordinare, verifica se l’annuncio è la scheda CyberPi da sola oppure un kit che include già il robot mBot2.*
+*Link di affiliazione: il sito riceve una piccola commissione se acquisti tramite questi link, senza costi aggiuntivi per te. Verifica se l’annuncio è la scheda sola o un kit con mBot2.*
 
 ## Tutorial: mostrare un messaggio e reagire al pulsante A in Python
 
@@ -149,5 +181,28 @@ Avvia il programma in modalità diretta, oppure invialo alla scheda se vuoi che 
 - **Messaggio di errore su una riga**: guarda gli spazi all’inizio delle righe, perché in Python l’allineamento conta, e le virgolette, che devono chiudersi.
 
 E poi? Puoi aggiungere un secondo pulsante, mostrare il valore del sensore di luce oppure, se vuoi vedere il tuo codice far muovere un robot, scoprire l’[mBot2](/it/mbot-vs-mbot2/). Per scegliere il software adatto al tuo dispositivo, leggi la nostra guida [mBlock 5: app desktop, browser o Python per mBot?](/it/software-mblock-quale-scegliere/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>La <strong>CyberPi</strong> è un ottimo cervello da tavolo per passare al Python con feedback visivo. Chi vuole soprattutto un <strong>robot che corre</strong> dovrebbe confrontare l’<strong>mBot2</strong> prima di fermarsi sulla scheda da sola.</p>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Da che età ha senso la CyberPi?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Verso i 10 anni con supporto per Python; già 8–9 con adulto per i blocchi.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Serve un robot mBot per usare la CyberPi?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>No sul tavolo. mBot2 integra la stessa scheda per muoversi.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">I sensori RJ25 del mBot classico sono compatibili?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>No — solo moduli mBuild.</p></div>
+</details>
+</div>
+</section>
 
 *Partner Amazon — può essere versata una commissione sugli acquisti idonei, senza costi aggiuntivi per te.*

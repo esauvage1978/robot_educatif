@@ -1,8 +1,9 @@
 ---
 layout: ../../layouts/EsPost.astro
 title: "Tale-Bot Pro de Matatalab: opinión, prueba y edad (5-9 años)"
-description: "Opinión sobre el Tale-Bot Pro de Matatalab, un robot que enseña a programar sin pantalla. Contenido del kit, funcionamiento, edad ideal, límites y alternativas."
-updated: "4 de diciembre de 2026"
+description: "Opinión Tale-Bot Pro Matatalab: robot sin pantalla para 5-9 años. Respuesta rápida, puntos clave, precio datado, prueba en familia y alternativas Botley o mBot."
+updated: "18 de diciembre de 2026"
+heroImage: "../../assets/tale-bot/tale-bot-pro-contenu.webp"
 faqSchema:
   - question: "¿El Tale-Bot Pro necesita una tableta, un smartphone o una cuenta?"
     answer: "No para jugar: bastan las teclas y las cartas. La aplicación de Matatalab sirve sobre todo para actualizar el software interno del robot."
@@ -17,6 +18,37 @@ faqSchema:
   - question: "¿Cuánto cuesta el Tale-Bot Pro?"
     answer: "El precio cambia según los vendedores y las épocas. Consúltalo en la ficha de Amazon o en la tienda oficial antes de pedir."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">La respuesta en 30 segundos</h2>
+<p>El <strong>Tale-Bot Pro</strong> de Matatalab enseña secuencias de órdenes <strong>sin pantalla</strong> (teclas y tapetes), ideal sobre todo entre <strong>5 y 7 años</strong>. A partir de 8–9 años, un <strong>mBot</strong> con bloques en el PC suele aportar más recorrido.</p>
+</div>
+<figure class="gt-answer__media"><img src="../../assets/tale-bot/tale-bot-pro-contenu.webp" alt="Contenido del kit Tale-Bot Pro Matatalab" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Qué comprobar antes de comprar</h2>
+<p class="gt-section-intro">Antes de pedir el Tale-Bot Pro, tres preguntas sencillas.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Edad real</h3><p class="gt-point__text">Historias guiadas desde 4 años; programar secuencias con sentido, mejor 5–9 con un adulto al principio.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Siguiente paso</h3><p class="gt-point__text">No prepara Scratch ni Python: planifique un robot con pantalla si el niño ya pide más técnica.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Referencia Pro</h3><p class="gt-point__text">Confirme en Amazon que el anuncio dice Tale-Bot <strong>Pro</strong>, no un modelo anterior.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">El producto probado</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Matatalab</b> · sin pantalla</div>
+<div><h3 class="pname">Tale-Bot Pro</h3></div>
+<div class="cmp-body">
+<a href="/go/az-es-ed0991f35b/" rel="sponsored nofollow noopener" target="_blank"><img src="../../assets/tale-bot/tale-bot-pro-deguisement-lapin.webp" alt="Tale-Bot Pro con disfraz" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Listo al sacarlo de la caja (cargado)</li><li>Historias, conteo y secuencias en el tapete</li><li>Voz clara y actividades para varios niños</li></ul><p><strong>−</strong></p><ul><li>Disfraces frágiles en nuestra prueba</li><li>Sin sensores avanzados que programar</li><li>Interés que puede acortarse tras los 7–8 años</li></ul><p><strong>Principal defecto:</strong> el techo pedagógico llega pronto si el niño quiere bloques en pantalla o sensores «de verdad».</p></div>
+</div>
+<div class="cmp-foot"><span class="when">Relevado el 18 de diciembre de 2026 — consulte el precio del día</span><a class="cta v" href="/go/az-es-ed0991f35b/" rel="sponsored nofollow noopener" target="_blank">Ver en Amazon</a></div>
+</article></div></div>
+</section>
 
 ¿Buscas un primer robot para tu hijo, pero no quieres ponerle una tableta en las manos? El **Tale-Bot Pro**, fabricado por [Matatalab](/es/marca-matatalab/), responde a ese deseo. Es un pequeño robot con ruedas que se maneja directamente con teclas y cartas, sin pantalla, y que acompaña historias ilustradas colocadas sobre la mesa o sobre una alfombra.
 
@@ -94,11 +126,9 @@ Recibimos el Tale-Bot Pro gratis de parte de Matatalab, sin condiciones sobre el
 
 **Nuestro veredicto**: el Tale-Bot Pro es un muy buen primer robot para un niño de 4 a 7 años que descubre la idea de dar órdenes en el orden correcto, sin pantalla. Encaja menos si tu hijo ya tiene más de 8 años y reclama retos más técnicos: un robot con sensores le aportará más.
 
-El precio varía según las épocas y los vendedores: consulta el precio que aparece en la ficha de Amazon el día en que pidas. Si prefieres comprar al fabricante, mira la tienda oficial en el [sitio de Matatalab](https://www.matatalab.com/) (la tienda en línea se llama hoy MatataStudio), que indica una garantía limitada de un año, detallada en nuestra [página sobre la marca Matatalab](/es/marca-matatalab/).
+El precio varía según las épocas y los vendedores: compruebe el importe del día en [Amazon con enlace /go/](/go/az-es-ed0991f35b/) o en la tienda oficial de [Matatalab](https://www.matatalab.com/) (MatataStudio). Garantía de un año según el fabricante — más contexto en [marca Matatalab](/es/marca-matatalab/).
 
-[Ver el Tale-Bot Pro en Amazon.es](https://www.amazon.es/dp/B09LYTM5BC?tag=roboteducat07-21)
-
-*Enlace de afiliado: si compras a través de este enlace, el sitio recibe una pequeña comisión, sin coste adicional para ti. Antes de pedir, compara las fotos y el nombre del anuncio con el Tale-Bot **Pro**.*
+*Enlace de afiliado: comisión posible sin coste extra. Compare fotos e intitulado «Tale-Bot Pro».*
 
 ## Otros dos robots sin pantalla para comparar
 
@@ -109,30 +139,27 @@ El Tale-Bot Pro no es el único robot que permite programar sin pantalla. Aquí 
 
 Elige el Tale-Bot Pro si a tu hijo le gustan las historias y los personajes, Botley si quieres retos más lógicos, y el ratón Code & Go si buscas un regalo de presupuesto reducido para compartir entre hermanos. Cuando tu hijo quiera programar en pantalla con bloques de colores, el [mBot](/es/mbot-mi-primer-robot-educativo/) es una etapa natural, hacia los 8 o 9 años.
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Nuestro veredicto</h2>
+<p>El <strong>Tale-Bot Pro</strong> es un excelente primer contacto con el orden de las órdenes entre <strong>4 y 7 años</strong>. Si el niño ya pide bloques en pantalla o sensores programables, mire antes el [mBot](/es/mbot-mi-primer-robot-educativo/) hacia los 8–9 años.</p>
+</section>
 
-### ¿El Tale-Bot Pro necesita una tableta, un smartphone o una cuenta?
-
-No para jugar: bastan las teclas y las cartas. La aplicación de Matatalab sirve sobre todo para actualizar el software interno del robot.
-
-### ¿Cómo se cambia el idioma del Tale-Bot Pro?
-
-Enciende el robot, colócalo sobre la bandera del idioma elegido en el tablero suministrado y espera a que diga su saludo en ese idioma. El tablero ofrece once idiomas y el ajuste se conserva al apagar el robot.
-
-### ¿A qué edad se puede empezar?
-
-Nuestro hijo jugó solo con las historias y el recuento a los 4 años. Para programar de verdad una secuencia, aconsejamos más bien de 5 a 9 años. Un adulto ayuda en las primeras sesiones, sobre todo con los más pequeños.
-
-### ¿Qué diferencia hay con un robot como el mBot?
-
-El Tale-Bot Pro se maneja con teclas y cartas, sin pantalla, y no se programa con un software. El mBot se programa con bloques en el ordenador y tiene sensores, lo que encaja mejor a partir de 8 o 10 años.
-
-### ¿Es resistente el Tale-Bot Pro?
-
-El robot nos pareció bien diseñado para el uso de un niño de 4 años, pero los disfraces son frágiles. No tenemos perspectiva de varios meses. Conviene guardarlos después de cada sesión.
-
-### ¿Cuánto cuesta el Tale-Bot Pro?
-
-El precio cambia según los vendedores y las épocas. Consúltalo en la [ficha de Amazon.es del Tale-Bot Pro](https://www.amazon.es/dp/B09LYTM5BC?tag=roboteducat07-21) o en la tienda oficial antes de pedir.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">¿El Tale-Bot Pro necesita tableta o cuenta?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>No para jugar: bastan teclas y tapetes. La app sirve sobre todo para actualizar el firmware.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">¿Cómo se cambia el idioma?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Coloque el robot sobre la bandera del tablero; el ajuste se guarda al apagar.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">¿Qué diferencia hay con el mBot?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>mBot usa bloques en el PC y sensores; encaja mejor a partir de 8–10 años.</p></div>
+</details>
+</div>
+</section>
 
 *Socio de Amazon — puede generarse una comisión en compras elegibles, sin coste adicional para ti.*
