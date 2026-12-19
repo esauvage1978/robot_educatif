@@ -3,7 +3,36 @@ layout: ../../layouts/EnPost.astro
 title: "mBot activity: scroll text on the LED matrix"
 description: "Scroll a message on the mBot LED matrix: X position, loops, length×5+15 rule. Program diagrams included."
 updated: "31 October 2026"
+heroImage: "/capture/activite-mbot-faire-defiler-un-texte/2.1/photo_affichage_hel.webp"
+faqSchema:
+  - question: "What starting X for scrolling?"
+    answer: "Often X = 15 so the message starts off-screen on the right."
+  - question: "How many steps in the inner loop?"
+    answer: "text_length × 5 + 15 as a workshop rule of thumb."
+  - question: "Accents on the matrix?"
+    answer: "Test HELLO/MBOT first — accents are often poorly supported."
+  - question: "float variable for text?"
+    answer: "In Arduino C declare text as String or const char*, not float."
 ---
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/">Home</a> · mBot · Scroll text</nav>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>Scrolling = decrease <strong>variable X</strong> in a loop, show the same text each step, <strong>wait 0.1 s</strong>. Several passes: outer loop + inner steps ≈ <strong>length×5+15</strong>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/capture/activite-mbot-faire-defiler-un-texte/4/defilement-boucle-diminue-x.png" alt="mBlock loop scrolling text by decreasing X" width="960" height="540" loading="lazy" decoding="async" /></figure>
+</section>
+<section class="gt-points">
+<h2 id="zu-pruefen">Things to check</h2>
+<ul>
+<li>Start X often 15</li>
+<li>Steps ≈ length×5+15</li>
+<li>Test without accents</li>
+</ul>
+</section>
+
+<p><em>Updated 31 October 2026.</em></p>
 
 Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you.
 
@@ -420,4 +449,36 @@ You can now reuse this “scroll engine” in your projects (show a score, an in
 - Vary the **speed** (`wait 0.05` vs `0.2`) and observe **readability**.
 - Discuss in class: **how many columns** per character if you measure on a screenshot? (link with **pixel** and **typography**).
 
-[mBot — Amazon.com](https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20)
+<h2 id="conclusion">Conclusion</h2>
+<aside class="article-callout" role="note">
+<p><strong>In short</strong></p>
+<p>Scrolling ties <strong>variables, loops and nesting</strong> — reuse the pattern for scores and instructions in class.</p>
+</aside>
+
+## FAQ scrolling text
+
+### Starting X?
+
+Typically 15 — adjust for message length.
+
+### Steps per pass?
+
+length×5+15 as a rule of thumb.
+
+### Accents?
+
+Test without accents first.
+
+### Upload error with text?
+
+Fix the string type in the Arduino C tab.
+
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Read also</h2>
+<div class="ac-grid">
+<a href="/en/mbot-activity-intrusion-detector/"><img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Intrusion detector</h3></a>
+<a href="/en/mbot-activity-measure-distance/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Measure distance</h3></a>
+<a href="/en/arduino-c-types-variables/"><img src="/images/blog-thumbnails/python-listes-et-boucles-for.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Types and variables</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Stay on topic</h3><p>LED matrix and mBot tutorials.</p></aside>

@@ -3,7 +3,36 @@ layout: ../../layouts/EnPost.astro
 title: "mBot activity: intrusion detector"
 description: "Intrusion detector with mBot: ultrasonic watches a threshold; LEDs and buzzer alert. Variables and conditions."
 updated: "30 October 2026"
+heroImage: "/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png"
+faqSchema:
+  - question: "What threshold for intrusion?"
+    answer: "About 3 cm change from the reference distance — not simple inequality, because readings jitter."
+  - question: "Why wait 3 seconds at the start?"
+    answer: "Time to place the robot and keep hands out of the ultrasonic beam."
+  - question: "USB or Bluetooth?"
+    answer: "USB first — more stable for class and first uploads."
+  - question: "Avoid counting the same intrusion twice?"
+    answer: "Wait about 1 second after the alert before the loop continues."
 ---
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/">Home</a> · mBot · Intrusion detector</nav>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>The mBot stores a <strong>reference distance</strong>, compares in a loop, and alerts when the reading moves more than <strong>3 cm</strong> — red LEDs, matrix face, beep. Variables: <code>reference</code>, <code>current_reading</code>, optional <code>intrusions</code>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="mBot triggering intrusion alert with red LEDs" width="960" height="540" loading="lazy" decoding="async" /></figure>
+</section>
+<section class="gt-points">
+<h2 id="zu-pruefen">Things to check</h2>
+<ul>
+<li>3 cm threshold</li>
+<li>USB in quiet classrooms</li>
+<li>1 s pause after alert</li>
+</ul>
+</section>
+
+<p><em>Updated 30 October 2026.</em></p>
 
 Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you.
 
@@ -265,4 +294,36 @@ And if you want to go further in programming, Scratch/mBlock are a very good doo
 
 **For the classroom**: our [10 free mBot classroom projects](/en/10-free-mbot-classroom-projects/) offer a full 10-session progression, with pupil sheets and answer keys in PDF.
 
-[mBot — Amazon.com](https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20)
+<h2 id="conclusion">Conclusion</h2>
+<aside class="article-callout" role="note">
+<p><strong>In short</strong></p>
+<p>Strong session for <strong>variables, conditions and loops</strong> with the ultrasonic sensor — next: <a href="/en/mbot-activity-measure-distance/">measure distances</a> or <a href="/en/mbot-activity-scroll-text/">scroll text</a>.</p>
+</aside>
+
+## FAQ intrusion detector
+
+### What threshold?
+
+About 3 cm from the starting reference.
+
+### Why 3 seconds at the start?
+
+To place the robot without disturbing the reading.
+
+### USB or Bluetooth?
+
+USB is recommended in class.
+
+### Counting intrusions twice?
+
+Add a 1 second wait after the alert.
+
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Read also</h2>
+<div class="ac-grid">
+<a href="/en/mbot-activity-measure-distance/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Measure distance</h3></a>
+<a href="/en/10-free-mbot-classroom-projects/"><img src="/images/blog-thumbnails/10-projets-mbot-gratuits-classe-faciles.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>10 classroom projects</h3></a>
+<a href="/en/first-mbot-program/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>First program</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Stay on topic</h3><p>More mBot classroom activities.</p></aside>

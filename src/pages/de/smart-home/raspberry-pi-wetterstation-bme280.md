@@ -1,60 +1,120 @@
 ---
 layout: ../../../layouts/DePost.astro
 title: "Wetterstation mit BME280 am Raspberry Pi und SQLite-Historie"
-description: "Temperatur, Luftfeuchte, Luftdruck per I2C — Python speichert alle 5 Minuten in SQLite, Tagesmin/max und CSV-Export. Für Innenraum oder überdachten Außenplatz."
+description: "Temperatur, Luftfeuchte, Luftdruck per I2C — Python speichert alle 5 Minuten in SQLite, Tagesmin/max und CSV-Export."
 updated: "24. Oktober 2026"
+heroImage: "/images/illustrations/raspberry-pi-station-meteo-bme280-historique.webp"
+faqSchema:
+  - question: "BME280 oder BMP280?"
+    answer: "BME280 hat Luftfeuchte; BMP280 nicht — dieses Tutorial braucht BME280."
+  - question: "Home Assistant anbinden?"
+    answer: "Ja per MQTT oder Export; alternativ ESPHome statt Pi-Skript."
+  - question: "Außen ohne Schutz?"
+    answer: "Unzuverlässig — Stevenson-Häuschen oder nur Innenraum."
+  - question: "I2C-Adresse 0x76 oder 0x77?"
+    answer: "Mit i2cdetect -y 1 prüfen; BME280_ADDR setzen wenn nötig."
 ---
+<nav class="breadcrumb" aria-label="Brotkrümel"><a href="/de/">Startseite</a> · <a href="/de/smart-home/">Smart Home</a> · BME280-Wetterstation</nav>
+
+<p><em>Französische Version:</em> <a hreflang="fr" href="/domotique/raspberry-pi-station-meteo-bme280-historique/">station météo BME280 (FR)</a>.</p>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="die-antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p><strong>BME280</strong> am <strong>Raspberry Pi 4/5</strong>: alle <strong>5 Minuten</strong> Messwerte in <strong>SQLite</strong> (<code>~/meteo.db</code>). Verdrahtung <strong>3,3 V</strong>, <strong>I2C</strong> aktivieren, Python-Venv — ca. <strong>1 Stunde</strong>. Modul: <a href="/go/az-de-67f7299405/" rel="sponsored nofollow noopener">BME280 bei Amazon.de</a>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/raspberry-pi-station-meteo-bme280-historique.webp" alt="Raspberry Pi Wetterlogger Illustration" width="960" height="540" loading="lazy" decoding="async" /></figure>
+</section>
+<section class="gt-points">
+<h2 id="zu-pruefen">Zu prüfen</h2>
+<ul>
+<li>Nur 3,3 V am BME280</li>
+<li>BMP280 nicht verwechseln</li>
+<li>Sensor vom Pi-Wärme absetzen</li>
+</ul>
+</section>
+
+<p><em>Aktualisiert am 24. Oktober 2026.</em></p>
 
 Der **BME280** liefert Temperatur, Luftfeuchte und Druck. Am **Raspberry Pi** wird daraus eine kleine **Wetterstation** mit **SQLite-Historie** — Daten bleiben lokal (DSGVO-freundlich), kein Cloud-Abo.
 
-Ca. 1 h, Anfänger bis Mittel. Modul [bei Amazon.de](https://www.amazon.de/dp/B01M8KJ3VY?tag=roboteducat00-21) (Werbelink). **BMP280** ohne Feuchte funktioniert nicht mit diesem Code.
+Ca. 1 h, Anfänger bis Mittel. **BMP280** ohne Feuchte funktioniert nicht mit diesem Code.
 
 ## Ziel
 
-- Messung alle 5 Min. in `~/meteo.db`
-- Tagesauswertung per `--resume`
-- CSV-Export `--csv`
+<div class="tableau empile">
+<table>
+<thead><tr><th scope="col">Schritt</th><th scope="col">Ergebnis</th><th scope="col">Hinweis</th></tr></thead>
+<tbody>
+<tr><td>I2C aktivieren</td><td>Bus auf Bookworm</td><td><code>raspi-config</code></td></tr>
+<tr><td>Verdrahtung</td><td>3,3 V, GND, SDA, SCL</td><td>Nicht 5 V</td></tr>
+<tr><td><code>i2cdetect</code></td><td>Adresse <strong>76</strong> oder <strong>77</strong></td><td><code>BME280_ADDR</code></td></tr>
+<tr><td>Python</td><td><code>meteo.db</code> alle 300 s</td><td>Skript im Repo</td></tr>
+<tr><td>Auswertung</td><td><code>--resume</code>, <code>--csv</code></td><td>7-Tage-Statistik</td></tr>
+</tbody>
+</table>
+</div>
 
 ## Verdrahtung (3,3 V)
 
 <div class="tableau empile">
 <table>
-<thead><tr>
-<th scope="col">BME280</th>
-<th scope="col">Pi</th>
-</tr></thead><tbody>
-<tr>
-<td data-label="BME280"><span class="td-val">VCC</span></td>
-<td data-label="Pi"><span class="td-val">3,3 V (Pin 1)</span></td>
-</tr>
-<tr>
-<td data-label="BME280"><span class="td-val">GND</span></td>
-<td data-label="Pi"><span class="td-val">GND (Pin 6)</span></td>
-</tr>
-<tr>
-<td data-label="BME280"><span class="td-val">SDA</span></td>
-<td data-label="Pi"><span class="td-val">Pin 3</span></td>
-</tr>
-<tr>
-<td data-label="BME280"><span class="td-val">SCL</span></td>
-<td data-label="Pi"><span class="td-val">Pin 5</span></td>
-</tr>
-</tbody>
-</table>
+<thead><tr><th scope="col">BME280</th><th scope="col">Pi</th><th scope="col">Rolle</th></tr></thead><tbody>
+<tr><td>VCC</td><td>Pin 1 (3,3 V)</td><td>Versorgung</td></tr>
+<tr><td>GND</td><td>Pin 6</td><td>Masse</td></tr>
+<tr><td>SDA</td><td>Pin 3</td><td>I2C-Daten</td></tr>
+<tr><td>SCL</td><td>Pin 5</td><td>I2C-Takt</td></tr>
+</tbody></table>
 </div>
 
-I2C aktivieren, `i2cdetect -y 1` → **76** oder **77**.
+I2C aktivieren, <code>i2cdetect -y 1</code> → **76** oder **77**.
 
+```bash
+sudo apt update
+sudo apt install -y python3-venv python3-gpiozero i2c-tools
+mkdir -p ~/capteurs && cd ~/capteurs
+python3 -m venv --system-site-packages venv
+source venv/bin/activate
 pip install adafruit-circuitpython-bme280
+```
 
-Skript: `/code/raspberry-pi/meteo_bme280_sqlite.py`. Optional `ALTITUDE_M` für Druck auf Meereshöhe (Wettertrend).
+Skript: <a href="/code/raspberry-pi/meteo_bme280_sqlite.py">meteo_bme280_sqlite.py</a>. Optional <code>ALTITUDE_M</code> für Druck auf Meereshöhe.
 
 ## Außen
 
-Nur mit **Strahlungsschutz** (Stevenson-Häuschen) und ohne direkte Sonne — sonst zu warm. Alternativ Werte nur in HA anzeigen: MQTT-Erweiterung des Skripts möglich.
+Nur mit **Strahlungsschutz** (Stevenson-Häuschen) und ohne direkte Sonne — sonst zu warm. Alternativ Werte nur in HA: <a href="/de/smart-home/esp32-esphome-temperatursensor/">ESP32 + BME280</a> oder <a href="/de/smart-home/zigbee-temperatursensor/">Zigbee</a>.
 
-Integration HA ohne Pi-Skript: [ESP32 + BME280](/de/smart-home/esp32-esphome-temperatursensor/) oder [Zigbee](/de/smart-home/zigbee-temperatursensor/).
+<h2 id="fazit">Fazit</h2>
+<aside class="article-callout" role="note">
+<p><strong>Kurz</strong></p>
+<p>Pi + BME280 = <strong>lokale Wetterhistorie</strong> ohne Abo — gut als Einstieg vor MQTT in Home Assistant.</p>
+</aside>
 
-Weiter: [CO₂ SCD41](/de/smart-home/raspberry-pi-co2-scd41-home-assistant/), [Home Assistant installieren](/de/smart-home/home-assistant-raspberry-pi-5-installation/).
+## FAQ Wetterstation
 
-[Alle Smart-Home-Ratgeber](/de/smart-home/)
+### BME280 oder BMP280?
+
+Nur BME280 für Feuchte in diesem Skript.
+
+### Home Assistant?
+
+Möglich per MQTT-Erweiterung oder [HA auf dem Pi](/de/smart-home/home-assistant-raspberry-pi-5-installation/).
+
+### Außenmontage?
+
+Stevenson-Häuschen oder nur überdachter Platz.
+
+### Chip zu warm?
+
+Sensor ≥10 cm vom Pi-Board entfernt halten.
+
+Weiter: <a href="/de/smart-home/raspberry-pi-co2-scd41-home-assistant/">CO₂ SCD41</a> · <a href="/de/smart-home/">Alle Smart-Home-Ratgeber</a>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Read also</h2>
+<div class="ac-grid">
+<a href="/de/smart-home/home-assistant-raspberry-pi-5-installation/"><img src="/images/blog-thumbnails/installer-home-assistant-raspberry-pi-5.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Home Assistant Pi</h3></a>
+<a href="/de/smart-home/esp32-esphome-temperatursensor/"><img src="/images/blog/plant-monitor-esp32/boitier-esp32-plant-monitor.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>ESPHome Sensor</h3></a>
+<a href="/de/marke-raspberry-pi/"><img src="/images/blog-thumbnails/raspberry-pi-3-vs-4-vs-5-comparatif-2026.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Raspberry Pi</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Stay on topic</h3><p>Weitere Pi- und Smart-Home-Projekte.</p></aside>
