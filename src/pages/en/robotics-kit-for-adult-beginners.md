@@ -100,7 +100,7 @@ This is the kit we recommend most often for starting, and for good reasons: it c
 - Step-by-step tutorials and example code included
 - A solid base for adding your own sensors
 
-<a href="https://www.amazon.com/dp/B07474MMB5?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a>
+<a href="/go/az-us-dd4b63a43d/" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a>
 
 ### 2. ELEGOO UNO R3 Super Starter Kit: learn electronics before the robot
 
@@ -113,7 +113,7 @@ This is not a robot, and that is exactly why it is useful: an UNO R3 board compa
 - Components you can reuse in later robots
 - The lowest budget in the shortlist
 
-<a href="https://www.amazon.com/dp/B01JD2Z5XW?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a>
+<a href="/go/az-us-da4ca4edc3/" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a>
 
 ### 3. Freenove 4WD Car Kit for ESP32: a connected robot from the start
 
@@ -126,7 +126,7 @@ Here the board is an **ESP32 with a camera**: the robot creates its own Wi-Fi ne
 - Obstacle avoidance, line following, and light following
 - A natural bridge to IoT and smart home
 
-<a href="https://www.amazon.com/dp/B08X6PTQFM?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a>
+<a href="/go/az-us-6e29e4e95b/" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a>
 
 ### 4. Freenove 4WD Smart Car Kit for Raspberry Pi: Python and the camera
 
@@ -139,7 +139,7 @@ This car is built around a **Raspberry Pi** (board and battery sold separately) 
 - Compatible with Raspberry Pi 5, 4, 3 B+, and Zero 2 W
 - A full tutorial and open code
 
-<a href="https://www.amazon.com/dp/B07YD2LT9D?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a>
+<a href="/go/az-us-ffbfb6b3a1/" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a>
 
 ### 5. SunFounder PiCar-X: toward vision and AI
 
@@ -152,7 +152,7 @@ The PiCar-X is also a robot for Raspberry Pi (board not included), with a **stee
 - Compatible with Raspberry Pi 5, 4, 3 B+, and Zero 2 W
 - A good follow-on after a first Arduino kit
 
-<a href="https://www.amazon.com/dp/B0CGLPF29H?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a>
+<a href="/go/az-us-c900a610b9/" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a>
 
 **SunFounder promo code:** `LOYAL10`, 10% off to enter at checkout on the official site [SunFounder](https://www.sunfounder.com/?ref=tpytgtyp) (terms according to SunFounder). This code does not apply on Amazon.
 
@@ -164,7 +164,7 @@ For the two Raspberry Pi kits, you need the board itself:
 - Compatible with the Freenove and SunFounder kits
 - Reusable afterward for other projects
 
-<a href="https://www.amazon.com/dp/B0CK3L9WD3?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a>
+<a href="/go/az-us-e62ca2a0e8/" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a>
 
 ## Which kit fits your goal?
 

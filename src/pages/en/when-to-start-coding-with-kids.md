@@ -140,9 +140,9 @@ No: Scratch alone often works **6–12 months**; robots after loops/events — [
 
 ## Amazon links (affiliate)
 
-- <a href="https://www.amazon.com/dp/B09LYTM5BC?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Programmable educational robots — Amazon.com</a>
+- <a href="/go/az-us-fdb3bb50c3/" rel="sponsored nofollow noopener" target="_blank">Programmable educational robots — Amazon.com</a>
 - Scratch books for beginners — Amazon.com
-- <a href="https://www.amazon.com/dp/B0BB949JCP?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Kids coding starter kits — Amazon.com</a>
+- <a href="/go/az-us-ed6d69c5d8/" rel="sponsored nofollow noopener" target="_blank">Kids coding starter kits — Amazon.com</a>
 
 *Amazon Associates — commission possible on eligible purchases. Check today’s price on the listing.*
 

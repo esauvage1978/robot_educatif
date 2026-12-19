@@ -159,7 +159,7 @@ This opinion is based on Makeblock’s documentation, on the board’s published
 
 If you are hesitating for a 10-year-old, our guide to the [best robot for a 10-year-old](/en/best-robot-for-a-10-year-old/) compares the options by profile.
 
-The price changes depending on the offers and kits. For a **CyberPi inside a rolling robot**, confirm the listing is **mBot2** (not classic mBot): <a href="https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">mBot2 — Amazon.com</a>. See [mBot vs mBot2](/en/mbot-vs-mbot2/) before you order.
+The price changes depending on the offers and kits. For a **CyberPi inside a rolling robot**, confirm the listing is **mBot2** (not classic mBot): <a href="/go/az-us-ec1bc8bab3/" rel="sponsored nofollow noopener" target="_blank">mBot2 — Amazon.com</a>. See [mBot vs mBot2](/en/mbot-vs-mbot2/) before you order.
 
 <h2 id="tutorial">Tutorial: display a message and react to button A in Python</h2>
 

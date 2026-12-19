@@ -40,7 +40,7 @@ Some links on this page are affiliate links. The button opens Amazon so you can 
 </div>
 </section>
 
-At home, a screen-free robot is programmed with buttons, cards or an arrow remote. Four references we often compare are the Tale-Bot Pro (ASIN B0CZ6R182M) at around $130, listing marked 3 to 5 years ([Check today's price on Amazon.](https://www.amazon.com/dp/B09LYTM5BC?tag=roboteducatif-20)); the Code & Go kit (ASIN B01A5YMCH4) at around $75, ages 4 and up ([Check today's price on Amazon.](https://www.amazon.com/dp/B01A5YMCH4?tag=roboteducatif-20)); the Bee-Bot (ASIN B08BTJFYT3) at around $95 ([Check today's price on Amazon.](https://www.amazon.com/dp/B08BTJFYT3?tag=roboteducatif-20)); and the Botley 2.0 (ASIN B083T58PKM) at around $110, ages 5 and up, described as screen-free on the listing ([Check today's price on Amazon.](https://www.amazon.com/dp/B083T5G5ZK?tag=roboteducatif-20)). Prices move: the button opens today's listing.
+At home, a screen-free robot is programmed with buttons, cards or an arrow remote. Four references we often compare are the Tale-Bot Pro (ASIN B0CZ6R182M) at around $130, listing marked 3 to 5 years ([Check today's price on Amazon.](/go/az-us-fdb3bb50c3/)); the Code & Go kit (ASIN B01A5YMCH4) at around $75, ages 4 and up ([Check today's price on Amazon.](/go/az-us-d393969fa1/)); the Bee-Bot (ASIN B08BTJFYT3) at around $95 ([Check today's price on Amazon.](/go/az-us-7212c4baa2/)); and the Botley 2.0 (ASIN B083T58PKM) at around $110, ages 5 and up, described as screen-free on the listing ([Check today's price on Amazon.](/go/az-us-dfcd5238ae/)). Prices move: the button opens today's listing.
 
 *Amazon affiliate: a commission is possible on an eligible purchase, at no extra cost. This choice follows the listings in the reading, not a workshop trial.*
 
@@ -50,10 +50,10 @@ These models share the same idea: the child sets a sequence of actions, the robo
 
 | Robot | How you program it | Age on the listing | Amazon.com price |
 | --- | --- | --- | --- |
-| Tale-Bot Pro (Matatalab), ASIN B0CZ6R182M. [Check today's price on Amazon.](https://www.amazon.com/dp/B09LYTM5BC?tag=roboteducatif-20) | Buttons on the robot, no screen | 3 to 5 years | around $130 |
-| Code & Go, mouse kit, ASIN B01A5YMCH4. [Check today's price on Amazon.](https://www.amazon.com/dp/B01A5YMCH4?tag=roboteducatif-20) | Buttons on the mouse, a maze | 4 years and up | around $75 |
-| Bee-Bot (TTS), ASIN B08BTJFYT3. [Check today's price on Amazon.](https://www.amazon.com/dp/B08BTJFYT3?tag=roboteducatif-20) | Arrows on its back, a grid on the floor | Not stated in the title | around $95 |
-| Botley 2.0, ASIN B083T58PKM. [Check today's price on Amazon.](https://www.amazon.com/dp/B083T5G5ZK?tag=roboteducatif-20) | An arrow remote, no screen | 5 years and up | around $110 |
+| Tale-Bot Pro (Matatalab), ASIN B0CZ6R182M. [Check today's price on Amazon.](/go/az-us-fdb3bb50c3/) | Buttons on the robot, no screen | 3 to 5 years | around $130 |
+| Code & Go, mouse kit, ASIN B01A5YMCH4. [Check today's price on Amazon.](/go/az-us-d393969fa1/) | Buttons on the mouse, a maze | 4 years and up | around $75 |
+| Bee-Bot (TTS), ASIN B08BTJFYT3. [Check today's price on Amazon.](/go/az-us-7212c4baa2/) | Arrows on its back, a grid on the floor | Not stated in the title | around $95 |
+| Botley 2.0, ASIN B083T58PKM. [Check today's price on Amazon.](/go/az-us-dfcd5238ae/) | An arrow remote, no screen | 5 years and up | around $110 |
 
 Amazon.com reading of 9 November 2026, 6:14 a.m. Another Tale-Bot Pro listing (ASIN B09LYTM5BC) had neither price nor stock that morning: the links on this page open the available listing, B0CZ6R182M.
 
@@ -99,7 +99,7 @@ Amazon.com reading of 9 November 2026, 6:14 a.m. Another Tale-Bot Pro listing (A
     <p class="noel26-desc">The commands are on the robot: no tablet to start a sequence. The cards are there to tell the story of the path.</p>
     <p class="noel26-price">around $130 on 9 November 2026</p>
     <div class="noel26-btns">
-      <a href="https://www.amazon.com/dp/B09LYTM5BC?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon.</a>
+      <a href="/go/az-us-fdb3bb50c3/" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon.</a>
     </div>
   </article>
   <article class="noel26-card">
@@ -108,7 +108,7 @@ Amazon.com reading of 9 November 2026, 6:14 a.m. Another Tale-Bot Pro listing (A
     <p class="noel26-desc">A mouse with buttons and a board to assemble. The mouse alone, without the maze, is a different listing.</p>
     <p class="noel26-price">around $75 on 9 November 2026</p>
     <div class="noel26-btns">
-      <a href="https://www.amazon.com/dp/B01A5YMCH4?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon.</a>
+      <a href="/go/az-us-d393969fa1/" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon.</a>
     </div>
   </article>
   <article class="noel26-card">
@@ -117,7 +117,7 @@ Amazon.com reading of 9 November 2026, 6:14 a.m. Another Tale-Bot Pro listing (A
     <p class="noel26-desc">A bee robot programmed by the arrows on its back. It moves one square at a time on a gridded mat.</p>
     <p class="noel26-price">around $95 on 9 November 2026</p>
     <div class="noel26-btns">
-      <a href="https://www.amazon.com/dp/B08BTJFYT3?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon.</a>
+      <a href="/go/az-us-7212c4baa2/" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon.</a>
     </div>
   </article>
   <article class="noel26-card">
@@ -142,7 +142,7 @@ Listing B0CZ6R182M says 3 to 5 years. The commands are on the robot, with no scr
 
 ### Code & Go, for a button maze
 
-Kit B01A5YMCH4 is marked 4 years and up. The mouse remembers the presses on its back, then it crosses the board. The walls clip on: there are pieces to put away, or the next session starts with a search for them. The mouse alone (B01B14XK00) is typically around $45. [Check today's price on Amazon.](https://www.amazon.com/dp/B01A5YMCH4?tag=roboteducatif-20) Its listing also says 4 years and up. It does not include the kit's maze: the course is then drawn on the floor.
+Kit B01A5YMCH4 is marked 4 years and up. The mouse remembers the presses on its back, then it crosses the board. The walls clip on: there are pieces to put away, or the next session starts with a search for them. The mouse alone (B01B14XK00) is typically around $45. [Check today's price on Amazon.](/go/az-us-d393969fa1/) Its listing also says 4 years and up. It does not include the kit's maze: the course is then drawn on the floor.
 
 ![Code & Go mouse on a maze you assemble](/images/products/code-and-go-souris.webp)
 

@@ -76,8 +76,8 @@ High CO₂ in a closed bedroom or office means stale air. This tutorial uses a R
 </table>
 </div>
 
-- Pi: [Amazon.com](https://www.amazon.com/dp/B0CK3L9WD3?tag=roboteducatif-20) · [US](https://www.amazon.com/dp/B0CK3L9WD3?tag=roboteducatif-20)  
-- SCD41 module: [UK](https://www.amazon.com/dp/B09P2P58BS?tag=roboteducatif-20) · [US](https://www.amazon.com/dp/B09P2P58BS?tag=roboteducatif-20)
+- Pi: [Amazon.com](/go/az-us-e62ca2a0e8/) · [US](/go/az-us-e62ca2a0e8/)  
+- SCD41 module: [UK](/go/az-us-759010ab1b/) · [US](/go/az-us-759010ab1b/)
 
 ## Wiring (I2C 0x62)
 

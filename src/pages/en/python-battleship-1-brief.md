@@ -39,9 +39,9 @@ Some links on this page are affiliate links. The button opens Amazon so you can 
 
 This project runs across **six articles**. You will code **Battleship** you can play in the **terminal**, reusing what you saw in the [Python track](/programmation/python/): lists, loops, `input`, functions, and conditions. Once the game runs, you can move it onto a Makeblock mBot2 or a Raspberry Pi 5 to show the grid on a screen or drive LEDs.
 
-<a href="https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a> (Makeblock mBot2)
+<a href="/go/az-us-ec1bc8bab3/" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a> (Makeblock mBot2)
 
-<a href="https://www.amazon.com/dp/B0CK2FCG1K?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a> (Raspberry Pi 5)
+<a href="/go/az-us-d1df9d049f/" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a> (Raspberry Pi 5)
 
 **Suggested level**: comfortable through the articles on [lists](/python-listes-et-chaines/) and, ideally, [files](/python-fichiers-texte/) (optional, for saving a game later).
 

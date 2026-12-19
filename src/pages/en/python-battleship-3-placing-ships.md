@@ -289,5 +289,5 @@ if __name__ == "__main__":
 ## Amazon
 
 - Python 3, exercises with solutions: Check today's price on Amazon
-- Python programming books for children: <a href="https://www.amazon.com/dp/B07CGH8NZ7?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a>
+- Python programming books for children: <a href="/go/az-us-fa58a49c77/" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a>
 - Python 3 exercises with solutions (Amazon search): Check today's price on Amazon

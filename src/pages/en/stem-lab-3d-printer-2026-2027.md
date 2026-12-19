@@ -66,7 +66,7 @@ A **STEM lab** that combines robotics (mBot, Arduino) and **digital fabrication*
 </table>
 </div>
 
-For the technical detail (FCC P3C, X2D Pro, QIDI Smart 5), the reference file is kept on **[scan3dlab.com — 2026–2027 release calendar](https://scan3dlab.com/imprimantes-3d/prochaines-sorties-imprimantes-3d-2026-2027/)** (official vs rumor tables, Black Friday stock links).
+For the technical detail (FCC P3C, X2D Pro, QIDI Smart 5), the reference file is kept on **[scan3dlab.com — 2026–2027 release calendar](https://scan3dlab.com/imprimantes-3d/prochaines-sorties-imprimantes-3d-2026-2027/)** (official vs rumor tables, seasonal stock links).
 
 ## Our recommendation by scenario
 
@@ -94,7 +94,7 @@ Beyond the FDM printer, a **small CNC** or **SainSmart** kits ([sainsmart.com](h
 - **Weeks 3–4**: model the robot’s missing parts in Tinkercad.
 - **Week 5 onward**: print the mounts; if the printer has not arrived yet, order open-source parts from [scan3dlab](https://scan3dlab.com/imprimantes-3d/choisir-imprimante-3d-2026/) and document the hardware choice in the project notebook.
 
-The scan3dlab links include **partner shops** (Creality, Qidi, Anycubic, Amazon) so you can check stock right away — essential when a regional grant pays out in October–November and requires an invoice before 27 November (Black Friday 2026).
+The scan3dlab links include **partner shops** (Creality, Qidi, Anycubic, Amazon) so you can check stock right away — essential when a regional grant pays out in October–November and requires an invoice before 27 November (late-November retail sales).
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
