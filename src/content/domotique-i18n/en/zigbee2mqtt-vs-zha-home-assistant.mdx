@@ -8,7 +8,25 @@ products: ["sonoff-zbdongle-e"]
 priority: 7
 lang: "en"
 frSlug: "home-assistant-zigbee2mqtt-ou-zha"
+faqSchema:
+  - question: "Is this aimed at local Home Assistant?"
+    answer: "Yes for our steps; Homey and Jeedom depend on protocol and apps."
+  - question: "Do I need a cloud subscription?"
+    answer: "Not for the local core described here."
+  - question: "Typical budget?"
+    answer: "Often €80–200 for a documented hub plus sensor or plug."
 ---
+
+
+> **Direct answer (December 2026)** — On **Home Assistant**, **ZHA** is simpler; **Zigbee2MQTT** exposes MQTT topics and wider Tuya support. Hardware: one USB coordinator (**Zigbee 3.0**). **Homey** has its own stack; **Jeedom** via plugins. Budget dongle ~€35–45. **Verdict**: ZHA to start, Z2M if you need diagnostics.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans rxm-noimg"><div class="ans-t">
+<h2 id="cat-answer-title">Direct answer</h2>
+<p>On <strong>Home Assistant</strong>, <strong>ZHA</strong> is simpler; <strong>Zigbee2MQTT</strong> exposes MQTT topics and wider Tuya support. Hardware: one USB coordinator (<strong>Zigbee 3.0</strong>). <strong>Homey</strong> has its own stack; <strong>Jeedom</strong> via plugins. Budget dongle ~€35–45. <strong>Verdict</strong>: ZHA to start, Z2M if you need diagnostics.</p>
+</div></div></div>
+</section>
+
 
 import ProductBox from '../../../components/ProductBox.astro';
 

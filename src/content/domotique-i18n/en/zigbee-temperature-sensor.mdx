@@ -8,7 +8,25 @@ products: ["sonoff-snzb-02d"]
 priority: 7
 lang: "en"
 frSlug: "capteur-temperature-zigbee"
+faqSchema:
+  - question: "Is this aimed at local Home Assistant?"
+    answer: "Yes for our steps; Homey and Jeedom depend on protocol and apps."
+  - question: "Do I need a cloud subscription?"
+    answer: "Not for the local core described here."
+  - question: "Typical budget?"
+    answer: "Often €80–200 for a documented hub plus sensor or plug."
 ---
+
+
+> **Direct answer (December 2026)** — **Zigbee 3.0** temp/humidity: our reference is SONOFF SNZB-02D (LCD, ~2-year battery); Aqara T1 if you need pressure. Pair on **Home Assistant** (**ZHA**/**Zigbee2MQTT**) or **Homey**; **Jeedom** plugins. Budget ~€15–25 per sensor plus dongle. **Verdict**: mesh with mains-powered routers.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans rxm-noimg"><div class="ans-t">
+<h2 id="cat-answer-title">Direct answer</h2>
+<p><strong>Zigbee 3.0</strong> temp/humidity: our reference is SONOFF SNZB-02D (LCD, ~2-year battery); Aqara T1 if you need pressure. Pair on <strong>Home Assistant</strong> (<strong>ZHA</strong>/<strong>Zigbee2MQTT</strong>) or <strong>Homey</strong>; <strong>Jeedom</strong> plugins. Budget ~€15–25 per sensor plus dongle. <strong>Verdict</strong>: mesh with mains-powered routers.</p>
+</div></div></div>
+</section>
+
 
 import ProductBox from '../../../components/ProductBox.astro';
 

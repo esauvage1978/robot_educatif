@@ -7,7 +7,25 @@ category: "esp32"
 priority: 6
 lang: "en"
 frSlug: "ouvrir-porte-garage-smartphone-esp32-esphome"
+faqSchema:
+  - question: "Is this aimed at local Home Assistant?"
+    answer: "Yes for our steps; Homey and Jeedom depend on protocol and apps."
+  - question: "Do I need a cloud subscription?"
+    answer: "Not for the local core described here."
+  - question: "Typical budget?"
+    answer: "Often €80–200 for a documented hub plus sensor or plug."
 ---
+
+
+> **Direct answer (December 2026)** — **ESP32 + ESPHome**: dry-contact relay in parallel with the wall button (short pulse), reed sensor for state, **cover** entity in **Home Assistant**; remote access via VPN or Nabu Casa only. **Wi-Fi** protocol. Budget ~€25–55. **Verdict**: never expose the relay raw on the internet.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans rxm-noimg"><div class="ans-t">
+<h2 id="cat-answer-title">Direct answer</h2>
+<p><strong>ESP32 + ESPHome</strong>: dry-contact relay in parallel with the wall button (short pulse), reed sensor for state, <strong>cover</strong> entity in <strong>Home Assistant</strong>; remote access via VPN or Nabu Casa only. <strong>Wi-Fi</strong> protocol. Budget ~€25–55. <strong>Verdict</strong>: never expose the relay raw on the internet.</p>
+</div></div></div>
+</section>
+
 
 Control the garage from Home Assistant and know **open vs closed**: a **3.3 V relay module** wired in **parallel** to the operator’s **dry-contact / push-button** inputs (short pulse only — check the motor manual). A **reed switch** on **GPIO** reports state; ESPHome exposes a `cover` entity. No change to safety photocells or obstacle detection.
 

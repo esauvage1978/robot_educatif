@@ -7,7 +7,25 @@ category: "debuter"
 priority: 3
 lang: "en"
 frSlug: "protocoles-domotique-zigbee-wifi-thread-matter"
+faqSchema:
+  - question: "Is this aimed at local Home Assistant?"
+    answer: "Yes for our steps; Homey and Jeedom depend on protocol and apps."
+  - question: "Do I need a cloud subscription?"
+    answer: "Not for the local core described here."
+  - question: "Typical budget?"
+    answer: "Often €80–200 for a documented hub plus sensor or plug."
 ---
+
+
+> **Direct answer (December 2026)** — Start with **Zigbee** sensors + USB coordinator on HA (**ZHA**/**Zigbee2MQTT**) or **Homey** built-in radio. **Wi-Fi** for mains plugs; **Matter** bridges ecosystems; **Jeedom** via plugins. Budget from ~€50 with dongle. **Verdict**: Zigbee mesh for batteries, Matter as 2027 add-on.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans rxm-noimg"><div class="ans-t">
+<h2 id="cat-answer-title">Direct answer</h2>
+<p>Start with <strong>Zigbee</strong> sensors + USB coordinator on HA (<strong>ZHA</strong>/<strong>Zigbee2MQTT</strong>) or <strong>Homey</strong> built-in radio. <strong>Wi-Fi</strong> for mains plugs; <strong>Matter</strong> bridges ecosystems; <strong>Jeedom</strong> via plugins. Budget from ~€50 with dongle. <strong>Verdict</strong>: Zigbee mesh for batteries, Matter as 2027 add-on.</p>
+</div></div></div>
+</section>
+
 
 Each device speaks a **radio stack** (Wi‑Fi, **Zigbee 3.0** / 802.15.4, Z-Wave, **Thread**, BLE, 433 MHz) and sometimes a **Matter** application layer on top. That choice drives whether you need a USB **coordinator**, a **Thread border router**, or only your router.
 

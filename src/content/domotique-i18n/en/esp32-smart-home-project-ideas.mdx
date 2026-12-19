@@ -8,7 +8,25 @@ products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 9
 lang: "en"
 frSlug: "projets-esp32-domotique"
+faqSchema:
+  - question: "Is this aimed at local Home Assistant?"
+    answer: "Yes for our steps; Homey and Jeedom depend on protocol and apps."
+  - question: "Do I need a cloud subscription?"
+    answer: "Not for the local core described here."
+  - question: "Typical budget?"
+    answer: "Often €80–200 for a documented hub plus sensor or plug."
 ---
+
+
+> **Direct answer (December 2026)** — Start with **ESPHome + ESP32**: one USB-flashed temperature sensor, confirm the entity in **Home Assistant**, then add a relay or mmWave presence. **Wi-Fi** stack; ESP32 + sensors. **Homey**/**Jeedom** bridges only. Budget ~€20–60. **Verdict**: validate one node before scaling.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans rxm-noimg"><div class="ans-t">
+<h2 id="cat-answer-title">Direct answer</h2>
+<p>Start with <strong>ESPHome + ESP32</strong>: one USB-flashed temperature sensor, confirm the entity in <strong>Home Assistant</strong>, then add a relay or mmWave presence. <strong>Wi-Fi</strong> stack; ESP32 + sensors. <strong>Homey</strong>/<strong>Jeedom</strong> bridges only. Budget ~€20–60. <strong>Verdict</strong>: validate one node before scaling.</p>
+</div></div></div>
+</section>
+
 
 import ProductBox from '../../../components/ProductBox.astro';
 import Esp32ProjectsHubGrid from '../../../components/Esp32ProjectsHubGrid.astro';

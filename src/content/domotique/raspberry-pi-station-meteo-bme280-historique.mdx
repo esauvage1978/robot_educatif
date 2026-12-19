@@ -21,6 +21,9 @@ faqSchema:
     answer: "Oui : fichier SQLite dans le home directory, sans cloud obligatoire."
 ---
 
+
+> **Réponse directe (décembre 2026)** — Branchez un **BME280** en **I2C 3,3 V** sur un **Raspberry Pi 4 ou 5**, activez I2C, installez la lib Adafruit dans un **venv**, lancez le script qui écrit dans **~/meteo.db** toutes les 5 minutes. Consultez min/max/moyenne du jour et exportez en **CSV**. MQTT vers Home Assistant reste optionnel une fois la base stable.
+
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="la-reponse-en-30-secondes">La réponse en 30 secondes</h2>

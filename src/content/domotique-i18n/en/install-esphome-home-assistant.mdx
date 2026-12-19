@@ -8,7 +8,25 @@ products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 7
 lang: "en"
 frSlug: "installer-esphome-home-assistant"
+faqSchema:
+  - question: "Is this aimed at local Home Assistant?"
+    answer: "Yes for our steps; Homey and Jeedom depend on protocol and apps."
+  - question: "Do I need a cloud subscription?"
+    answer: "Not for the local core described here."
+  - question: "Typical budget?"
+    answer: "Often €80–200 for a documented hub plus sensor or plug."
 ---
+
+
+> **Direct answer (December 2026)** — Install the **ESPHome Device Builder** add-on in **Home Assistant**, create `secrets.yaml`, then add a first ESP32 ready for USB flash. **Wi-Fi** + **ESPHome** protocol. **Homey**/**Jeedom** via limited bridges. Budget ~€20–60. **Verdict**: add-on before buying more boards.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans rxm-noimg"><div class="ans-t">
+<h2 id="cat-answer-title">Direct answer</h2>
+<p>Install the <strong>ESPHome Device Builder</strong> add-on in <strong>Home Assistant</strong>, create <code>secrets.yaml</code>, then add a first ESP32 ready for USB flash. <strong>Wi-Fi</strong> + <strong>ESPHome</strong> protocol. <strong>Homey</strong>/<strong>Jeedom</strong> via limited bridges. Budget ~€20–60. <strong>Verdict</strong>: add-on before buying more boards.</p>
+</div></div></div>
+</section>
+
 
 **ESPHome** compiles **YAML** into ESP32 firmware (sensors, relays, lights) and exposes entities to Home Assistant via the **encrypted Native API** — no custom C++ and no MQTT unless you add it. On **Home Assistant OS**, install the **ESPHome Device Builder** add-on (editor + compiler + OTA).
 

@@ -18,12 +18,15 @@ faqSchema:
 
 import ProductBox from '../../components/ProductBox.astro';
 
+
+> **Réponse directe (décembre 2026)** — Installez le complément **ESPHome Device Builder** dans Home Assistant, créez `secrets.yaml`, puis un premier appareil ESP32 prêt au flash USB. Protocole **Wi-Fi** + **ESPHome** ; matériel ESP32 et capteurs. **Home Assistant** natif ; **Homey**/**Jeedom** en pont. Budget ~20–60 €. **Verdict** : DIY local.
+
 **ESPHome Device Builder** dans HA OS : add-on, `secrets.yaml`, YAML minimal ESP32-C6, puis [flash USB](/domotique/flasher-code-esp32-esphome/) et adoption API chiffrée.
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p>Installez le complément <strong>ESPHome Device Builder</strong> dans Home Assistant, créez <code>secrets.yaml</code>, puis un premier appareil ESP32 prêt au flash USB.</p>
+<p>Installez le complément <strong>ESPHome Device Builder</strong> dans Home Assistant, créez <code>secrets.yaml</code>, puis un premier appareil ESP32 prêt au flash USB. Protocole <strong>Wi-Fi</strong> + <strong>ESPHome</strong> ; matériel ESP32 et capteurs. <strong>Home Assistant</strong> natif ; <strong>Homey</strong>/<strong>Jeedom</strong> en pont. Budget ~20–60 €. <strong>Verdict</strong> : DIY local.</p>
 </div><div class="ans-i"><img src="/images/products/esp32-c6-devkitc.webp" alt="Installer ESPHome dans Home Assistant" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 <section class="gt-points"><h2 id="gt-points-title">Les points à vérifier</h2><ul><li>Type d’installation HA (OS vs Container)</li><li>Clé api_encryption_key pour adoption</li><li>Premier flash par USB</li></ul></section>

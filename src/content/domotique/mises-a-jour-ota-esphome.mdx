@@ -7,14 +7,24 @@ category: "esp32"
 products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 7
 heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
+faqSchema:
+  - question: "Ce contenu cible-t-il Home Assistant en local ?"
+    answer: "Oui pour nos réglages ; Homey et Jeedom selon protocole et apps."
+  - question: "Faut-il un abonnement cloud ?"
+    answer: "Non pour le cœur local décrit ici ; évitez les intégrations cloud-only."
+  - question: "Quel budget indicatif ?"
+    answer: "Souvent 80–200 € pour un premier hub documenté plus capteur ou prise."
 ---
+
+
+> **Réponse directe (décembre 2026)** — L’OTA ESPHome met à jour le firmware d’un ESP32 en Wi‑Fi après un premier flash USB : bloc `ota:` dans le YAML, Install → Wirelessly, mot de passe et mode safe en secours. Protocole **Wi-Fi** + **ESPHome** ; matériel ESP32 et capteurs. **Home Assistant** natif ; **Homey**/**Jeedom** en pont. Budget ~20–60 €. **Verdict** : DIY local.
 
 **OTA** (mise à jour **sans fil** du firmware ESPHome) évite de démonter une carte murale ou un faux plafond : vous compilez le YAML depuis ESPHome, puis **Install → Wirelessly**. Nécessite un [premier flash USB](/domotique/flasher-code-esp32-esphome/) avec bloc `ota:` dans le YAML. Durée ~10 min.
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p>L’OTA ESPHome met à jour le firmware d’un ESP32 en Wi‑Fi après un premier flash USB : bloc `ota:` dans le YAML, Install → Wirelessly, mot de passe et mode safe en secours.</p>
+<p>L’OTA ESPHome met à jour le firmware d’un ESP32 en Wi‑Fi après un premier flash USB : bloc `ota:` dans le YAML, Install → Wirelessly, mot de passe et mode safe en secours. Protocole <strong>Wi-Fi</strong> + <strong>ESPHome</strong> ; matériel ESP32 et capteurs. <strong>Home Assistant</strong> natif ; <strong>Homey</strong>/<strong>Jeedom</strong> en pont. Budget ~20–60 €. <strong>Verdict</strong> : DIY local.</p>
 </div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="ESP32" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 

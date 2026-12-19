@@ -6,16 +6,26 @@ updatedDate: 2026-12-19T00:00:00Z
 category: "debuter"
 products: ["sonoff-zbdongle-e", "sonoff-snzb-02d", "tapo-p110"]
 priority: 2
+faqSchema:
+  - question: "Ce contenu cible-t-il Home Assistant en local ?"
+    answer: "Oui pour nos réglages ; Homey et Jeedom selon protocole et apps."
+  - question: "Faut-il un abonnement cloud ?"
+    answer: "Non pour le cœur local décrit ici ; évitez les intégrations cloud-only."
+  - question: "Quel budget indicatif ?"
+    answer: "Souvent 80–200 € pour un premier hub documenté plus capteur ou prise."
 ---
 
 import ProductBox from '../../components/ProductBox.astro';
 import DomotiquePagesConnexes from '../../components/DomotiquePagesConnexes.astro';
 import ParcoursDebutantNav from '../../components/ParcoursDebutantNav.astro';
 
+
+> **Réponse directe (décembre 2026)** — Partez d’un **objectif** (lumière, chauffage, alerte) : **clé Zigbee + capteur** si vous avez Home Assistant, ou **prise Wi-Fi** pour un premier test sans hub. Cette page liste des kits par budget. Compatible **Home Assistant** (ZHA/**Zigbee2MQTT**), **Homey** et **Jeedom**. Budget dans le guide. **Verdict** : suivez le comparatif.
+
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p>Partez d’un <strong>objectif</strong> (lumière, chauffage, alerte) : <strong>clé Zigbee + capteur</strong> si vous avez Home Assistant, ou <strong>prise Wi-Fi</strong> pour un premier test sans hub. Cette page liste des kits par budget.</p>
+<p>Partez d’un <strong>objectif</strong> (lumière, chauffage, alerte) : <strong>clé Zigbee + capteur</strong> si vous avez Home Assistant, ou <strong>prise Wi-Fi</strong> pour un premier test sans hub. Cette page liste des kits par budget. Compatible <strong>Home Assistant</strong> (ZHA/<strong>Zigbee2MQTT</strong>), <strong>Homey</strong> et <strong>Jeedom</strong>. Budget dans le guide. <strong>Verdict</strong> : suivez le comparatif.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/domotique/smart-home-starter.webp" alt="Premiers appareils domotique à acheter" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>

@@ -5,12 +5,22 @@ pubDate: 2026-10-19T00:00:00Z
 updatedDate: 2026-12-19T00:00:00Z
 category: "home-assistant"
 priority: 6
+faqSchema:
+  - question: "Ce contenu cible-t-il Home Assistant en local ?"
+    answer: "Oui pour nos réglages ; Homey et Jeedom selon protocole et apps."
+  - question: "Faut-il un abonnement cloud ?"
+    answer: "Non pour le cœur local décrit ici ; évitez les intégrations cloud-only."
+  - question: "Quel budget indicatif ?"
+    answer: "Souvent 80–200 € pour un premier hub documenté plus capteur ou prise."
 ---
+
+
+> **Réponse directe (décembre 2026)** — **PIR HC-SR501** sur GPIO du Pi → script Python qui publie la présence en **MQTT** ; Home Assistant allume les lumières connectées (Zigbee/Wi-Fi). Le Pi ne commute pas le 230 V. Compatible **Home Assistant** (ZHA/**Zigbee2MQTT**), **Homey** et **Jeedom**. Budget dans le guide. **Verdict** : suivez le comparatif.
 
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p><strong>PIR HC-SR501</strong> sur GPIO du Pi → script Python qui publie la présence en <strong>MQTT</strong> ; Home Assistant allume les lumières connectées (Zigbee/Wi-Fi). Le Pi ne commute pas le 230 V.</p>
+<p><strong>PIR HC-SR501</strong> sur GPIO du Pi → script Python qui publie la présence en <strong>MQTT</strong> ; Home Assistant allume les lumières connectées (Zigbee/Wi-Fi). Le Pi ne commute pas le 230 V. Compatible <strong>Home Assistant</strong> (ZHA/<strong>Zigbee2MQTT</strong>), <strong>Homey</strong> et <strong>Jeedom</strong>. Budget dans le guide. <strong>Verdict</strong> : suivez le comparatif.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/blog/joy-pi-note-2-unboxing/coffret-mousse-ouvert-joy-pi-note-2.webp" alt="Capteur PIR sur Raspberry Pi pour éclairage MQTT" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
