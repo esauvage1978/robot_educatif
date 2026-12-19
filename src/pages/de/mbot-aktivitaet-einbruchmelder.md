@@ -3,7 +3,36 @@ layout: ../../layouts/DePost.astro
 title: "mBot-Aktivität: Einbruchmelder"
 description: "Einbruchmelder mit mBot: Ultraschall überwacht einen Schwellwert; LEDs und Summer alarmieren. Variablen und Bedingungen."
 updated: "30. Oktober 2026"
+heroImage: "/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png"
+faqSchema:
+  - question: "Welchen Schwellwert für die Intrusion?"
+    answer: "Etwa 3 cm Abweichung von der Referenz-Distanz — nicht einfaches Ungleich, wegen Mess-Schwankungen."
+  - question: "Warum 3 Sekunden warten am Start?"
+    answer: "Zeit, den Roboter aufzustellen und die Hände aus dem Ultraschallfeld zu nehmen."
+  - question: "USB oder Bluetooth?"
+    answer: "USB zuerst — stabiler für Unterricht und erste Uploads."
+  - question: "Doppelzählen der Intrusionen vermeiden?"
+    answer: "Nach dem Alarm etwa 1 Sekunde warten, bevor die Schleife weiterläuft."
 ---
+<nav class="breadcrumb" aria-label="Brotkrümel"><a href="/de/">Startseite</a> · <a href="/de/kategorie/mbot/">mBot</a> · Einbruchmelder</nav>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="die-antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p>Der mBot speichert eine <strong>Referenz-Distanz</strong>, vergleicht in einer Schleife und alarmiert bei Abweichung &gt; <strong>3 cm</strong> mit roten LEDs, Matrix-Gesicht und Piepton. Variablen: <code>reference</code>, <code>mesure</code>, optional <code>intrusions</code>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="mBot erkennt eine Intrusion mit rotem Alarm" width="960" height="540" loading="lazy" decoding="async" /></figure>
+</section>
+<section class="gt-points">
+<h2 id="zu-pruefen">Zu prüfen</h2>
+<ul>
+<li>Schwellwert 3 cm testen</li>
+<li>USB-Verbindung im Unterricht</li>
+<li>Lautstärke Summer anpassen</li>
+</ul>
+</section>
+
+<p><em>Aktualisiert am 30. Oktober 2026.</em></p>
 
 Einige Links auf dieser Seite sind Affiliate-Links. Beim Kauf darüber kann eine Provision anfallen — ohne Mehrkosten für Sie.
 
@@ -268,4 +297,36 @@ Für tieferes Programmieren sind Scratch/mBlock ein sehr guter Einstieg: entsche
 
 **Für die Klasse**: unsere [10 kostenlosen mBot-Klassenprojekte](/de/10-kostenlose-mbot-klassenprojekte/) bieten eine vollständige Progression in 10 Sitzungen mit Schülerblätter und Lösungen als PDF.
 
-[mBot — Amazon.de](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21)
+<h2 id="fazit">Fazit</h2>
+<aside class="article-callout" role="note">
+<p><strong>Kurz</strong></p>
+<p>Ideal für <strong>Variablen, Bedingungen und Schleifen</strong> mit dem Ultraschallsensor — danach <a href="/de/mbot-aktivitaet-entfernung-messen/">Entfernung messen</a> oder <a href="/de/mbot-aktivitaet-text-scrollen/">Text scrollen</a>.</p>
+</aside>
+
+## FAQ Einbruchmelder
+
+### Welcher Schwellwert?
+
+Etwa 3 cm Abweichung von der Start-Referenz.
+
+### Warum 3 Sekunden am Anfang?
+
+Roboter platzieren, ohne die Messung zu stören.
+
+### USB oder Bluetooth?
+
+USB für den Unterricht empfohlen.
+
+### Intrusionen doppelt zählen?
+
+1 Sekunde Pause nach dem Alarm einbauen.
+
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Read also</h2>
+<div class="ac-grid">
+<a href="/de/mbot-aktivitaet-entfernung-messen/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Entfernung messen</h3></a>
+<a href="/de/10-kostenlose-mbot-klassenprojekte/"><img src="/images/blog-thumbnails/10-projets-mbot-gratuits-classe-faciles.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>10 Klassenprojekte</h3></a>
+<a href="/de/erstes-mbot-programm/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Erstes Programm</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Stay on topic</h3><p>Weitere mBot-Aktivitäten und Klassenreihen.</p></aside>

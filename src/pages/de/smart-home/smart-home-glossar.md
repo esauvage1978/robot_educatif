@@ -3,6 +3,7 @@ layout: ../../../layouts/DePost.astro
 title: "Smart-Home-Glossar: wichtige Begriffe"
 description: "Die Wörter des Smart Home einfach erklärt: Zentrale, Hub, Zigbee, Matter, MQTT, ESPHome, Automatisierung, Flow, OTA, Mesh... jeweils mit einem konkreten Beispiel."
 updated: "30. Oktober 2026"
+heroImage: "/images/blog-thumbnails/glossaire-domotique.webp"
 faqSchema:
   - question: "Sind Box, Hub und Gateway dasselbe?"
     answer: "Im Alltag fast. Genauer gesagt ist die Box (oder der Hub) das Gehirn des Hauses, während ein Gateway nur ein Übersetzer von einer Funksprache in eine andere sein kann."
@@ -11,6 +12,27 @@ faqSchema:
   - question: "Wo tauchen diese Wörter im Pfad auf?"
     answer: "In der Wahl der Zentrale, im Ratgeber zu den Protokollen und auf der Seite zu den ersten Automatisierungen."
 ---
+<nav class="breadcrumb" aria-label="Brotkrümel"><a href="/de/">Startseite</a> · <a href="/de/smart-home/">Smart Home</a> · Glossar</nav>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="die-antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p>Dieses <strong>Glossar</strong> erklärt Smart-Home-Begriffe (Hub, Zigbee, MQTT, Matter, Automatisierung…) mit je einem <strong>Beispiel aus dem Alltag</strong>. Alphabetischer Index unten — für den Pfad: <a href="/de/smart-home/smart-home-einstieg-kompletter-leitfaden/">Einstiegsleitfaden</a>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog-thumbnails/glossaire-domotique.webp" alt="Smart-Home-Glossar Überblick" width="960" height="540" loading="lazy" decoding="async" /></figure>
+</section>
+<section class="gt-points">
+<h2 id="zu-pruefen">Zu prüfen</h2>
+<ul>
+<li>Hub vor Protokoll-Stapel wählen</li>
+<li>Zigbee-Router (Netzstecker) einplanen</li>
+<li>OTA-Updates nicht mitten in der Nacht</li>
+</ul>
+</section>
+
+<p><em>Aktualisiert am 30. Oktober 2026.</em></p>
+
+<p>Französisch: <a hreflang="fr" href="/domotique/glossaire-domotique/">glossaire domotique (FR)</a>.</p>
 
 Sie lesen einen Artikel über Smart Home und ein Wort bremst Sie: eine Abkürzung, ein englischer Begriff oder ein Markenname, den Ihnen niemand erklärt hat? Das ist normal. In diesem Feld wird das alles gern vermischt.
 
@@ -244,17 +266,36 @@ Ein netzbetriebenes Gerät, das die Zigbee-Nachrichten der anderen weiterleitet:
 Eine andere Art, Zigbee in Home Assistant zu verwalten: Es übersetzt Zigbee-Nachrichten in MQTT-Nachrichten. Es ist eine Alternative zu ZHA.  
 **Beispiel:** Der Katalog kompatibler Geräte ist von der Community sehr gut dokumentiert.
 
+<h2 id="fazit">Fazit</h2>
+<aside class="article-callout" role="note">
+<p><strong>Kurz</strong></p>
+<p>Lesen Sie das Glossar parallel zum <a href="/de/smart-home/smart-home-protokolle-zigbee-wifi-thread-matter/">Protokoll-Ratgeber</a> und zu den <a href="/de/smart-home/erste-smart-home-automatisierungen/">ersten Automatisierungen</a>.</p>
+</aside>
+
 ## Häufige Fragen
 
-**Sind Box, Hub und Gateway dasselbe?**
-Im Alltag fast. Genauer gesagt ist die Box (oder der Hub) das Gehirn des Hauses, während ein Gateway nur ein Übersetzer von einer Funksprache in eine andere sein kann. Um den roten Faden wieder aufzunehmen, lesen Sie den [kompletten Einsteiger-Leitfaden](/de/smart-home/smart-home-einstieg-kompletter-leitfaden/).
+### Sind Box, Hub und Gateway dasselbe?
 
-**Muss ich MQTT kennen, um anzufangen?**
-Nein. ZHA funktioniert ohne MQTT. Dieses Nachrichtensystem wird nützlich, wenn Sie sich für Zigbee2MQTT entscheiden oder viele Bastelprojekte machen.
+Im Alltag fast — die Box ist das Gehirn; ein Gateway übersetzt oft nur zwischen Funkprotokollen.
 
-**Wo tauchen diese Wörter im Pfad auf?**
-In der [Wahl der Zentrale](/de/smart-home/welche-smart-home-zentrale-fuer-einsteiger/), im Ratgeber zu den [Protokollen](/de/smart-home/smart-home-protokolle-zigbee-wifi-thread-matter/) und auf der Seite zu den [Automatisierungen](/de/smart-home/erste-smart-home-automatisierungen/).
+### Muss ich MQTT kennen, um anzufangen?
 
----
+Nein — ZHA läuft ohne MQTT; MQTT wird bei Zigbee2MQTT und vielen DIY-Projekten relevant.
 
-*Autor: Emmanuel Sauvage. Dieses Glossar erklärt die Wörter für den Einstieg; für die vollständigen technischen Einzelheiten sind die Spezifikationen der Normungsorganisationen (CSA, Thread Group, Z-Wave Alliance) und die Dokumentationen der Hersteller maßgeblich.*
+### Wo tauchen diese Wörter im Pfad auf?
+
+Bei der [Zentralenwahl](/de/smart-home/welche-smart-home-zentrale-fuer-einsteiger/), bei [Protokollen](/de/smart-home/smart-home-protokolle-zigbee-wifi-thread-matter/) und bei [Automatisierungen](/de/smart-home/erste-smart-home-automatisierungen/).
+
+### Matter und Zigbee zusammen?
+
+Matter ist eine gemeinsame Schicht; Zigbee bleibt ein eigenes Funknetz — beides kann im selben Haus koexistieren.
+
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Read also</h2>
+<div class="ac-grid">
+<a href="/de/smart-home/smart-home-protokolle-zigbee-wifi-thread-matter/"><img src="/images/blog-thumbnails/smart-home-protocoles.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Protokolle</h3></a>
+<a href="/de/smart-home/erste-smart-home-automatisierungen/"><img src="/images/blog-thumbnails/prime-automatisations-domotique.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Automatisierungen</h3></a>
+<a href="/de/smart-home/welche-smart-home-zentrale-fuer-einsteiger/"><img src="/images/products/home-assistant-green.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Zentrale</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Stay on topic</h3><p>Smart-Home-Einstieg und Protokoll-Ratgeber.</p></aside>

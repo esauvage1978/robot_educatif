@@ -3,11 +3,38 @@ layout: ../../../layouts/EnPost.astro
 title: "Raspberry Pi weather station with BME280 and SQLite history (step-by-step)"
 description: "Build an indoor or sheltered outdoor weather logger on Pi 4/5: enable I2C, wire the BME280, Python script, SQLite every 5 min, daily min/max, CSV export."
 updated: "4 November 2026"
+heroImage: "/images/illustrations/raspberry-pi-station-meteo-bme280-historique.webp"
+faqSchema:
+  - question: "BME280 or BMP280?"
+    answer: "BME280 includes humidity; BMP280 does not — this tutorial needs BME280."
+  - question: "Can I feed Home Assistant?"
+    answer: "Yes via MQTT or export; or use ESPHome instead of this Pi script."
+  - question: "Outdoor without a screen?"
+    answer: "Not reliable — use a Stevenson screen or log indoors only."
+  - question: "I2C address 0x76 or 0x77?"
+    answer: "Confirm with i2cdetect -y 1; set BME280_ADDR if needed."
 ---
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/">Home</a> · <a href="/en/smart-home/">Smart home</a> · BME280 weather station</nav>
 
 *French version: [station météo BME280](/domotique/raspberry-pi-station-meteo-bme280-historique/).*
 
-> **Direct answer** — A **BME280** module on a **Raspberry Pi** (4 or 5) gives you temperature, humidity and pressure logged every **5 minutes** into a local **SQLite** database. You need four Dupont wires, **I2C** enabled, a Python virtual environment, and about **one hour** for a first run. Smart-home hub: [smart home guides](/en/smart-home/) · Pi brand page: [Raspberry Pi](/en/raspberry-pi-brand/) · complete kit: [Pi 5 kit guide](/kit-raspberry-pi-5-complet/) · CO₂ variant: [SCD41 MQTT](/en/smart-home/raspberry-pi-co2-scd41-home-assistant/) · ESP alternative: [ESPHome BME280](/en/smart-home/esp32-esphome-temperature-sensor/).
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>A <strong>BME280</strong> on a <strong>Raspberry Pi 4/5</strong> logs temperature, humidity and pressure every <strong>5 minutes</strong> into local <strong>SQLite</strong> (<code>~/meteo.db</code>). Wire at <strong>3.3 V</strong>, enable <strong>I2C</strong>, Python venv, about <strong>one hour</strong>. Module: <a href="/go/az-us-2831ede1da/" rel="sponsored nofollow noopener">BME280 on Amazon.com</a>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/raspberry-pi-station-meteo-bme280-historique.webp" alt="Raspberry Pi weather logging setup illustration" width="960" height="540" loading="lazy" decoding="async" /></figure>
+</section>
+<section class="gt-points">
+<h2 id="zu-pruefen">Things to check</h2>
+<ul>
+<li>3.3 V only on BME280</li>
+<li>Not BMP280 if you need humidity</li>
+<li>Keep sensor away from Pi heat</li>
+</ul>
+</section>
+
+<p><em>Updated 4 November 2026.</em></p>
 
 ![Raspberry Pi with sensors — illustration of a home weather logging setup](/images/illustrations/raspberry-pi-station-meteo-bme280-historique.webp)
 
@@ -60,7 +87,7 @@ updated: "4 November 2026"
 ## Parts list
 
 - Raspberry Pi **4 or 5**, **Raspberry Pi OS Bookworm**.
-- **BME280** I2C breakout ([search BME280 I2C on Amazon US](https://www.amazon.com/dp/B01M8KJ3VY?tag=roboteducatif-20) · [Amazon.com](https://www.amazon.com/dp/B01M8KJ3VY?tag=roboteducatif-20)). Do **not** buy a **BMP280** if you need humidity — it lacks the humidity channel.
+- **BME280** I2C breakout (<a href="/go/az-us-2831ede1da/" rel="sponsored nofollow noopener">BME280 on Amazon.com</a>). Do **not** buy a **BMP280** if you need humidity — it lacks the humidity channel.
 - Four jumper wires. For outdoor use, a **radiation shield** (ventilated, shaded).
 
 ## Wiring (copy this table)
@@ -174,19 +201,41 @@ A **negative** value means falling pressure locally — a hint only, not a profe
 </table>
 </div>
 
-## FAQ
+<h2 id="conclusion">Conclusion</h2>
+<aside class="article-callout" role="note">
+<p><strong>In short</strong></p>
+<p>A Pi + BME280 is a <strong>local, subscription-free</strong> weather history — ideal before wiring the same readings into Home Assistant.</p>
+</aside>
 
-**BME280 vs DHT22?**  
-BME280 adds **barometric pressure** and stable I2C reads; DHT22 is one-wire and slower.
+## FAQ BME280 station
 
-**Can I feed Home Assistant?**  
-Yes — MQTT or REST after export; see [Home Assistant Green vs Pi 5](/en/smart-home/home-assistant-green-vs-raspberry-pi-5/) for where a Pi fits in your stack.
+### BME280 vs DHT22?
 
-**Outdoor mounting?**  
-Use a **Stevenson screen** or ventilated shade; never expose the chip to direct sun or rain.
+BME280 adds <strong>barometric pressure</strong> and stable I2C reads; DHT22 is one-wire and slower.
 
-## Next reads
+### Can I feed Home Assistant?
+
+Yes — MQTT or REST after export; see [Green vs Pi 5](/en/smart-home/home-assistant-green-vs-raspberry-pi-5/).
+
+### Outdoor mounting?
+
+Use a <strong>Stevenson screen</strong> or ventilated shade; never expose the chip to direct sun or rain.
+
+### BMP280 instead?
+
+Wrong part — no humidity channel for this script.
+
+<h2 id="next-reads">Next reads</h2>
 
 - [All smart-home guides](/en/smart-home/)
 - [Zigbee dongle comparison](/en/smart-home/best-zigbee-dongle-home-assistant/) (if you later add sensors to HA)
 - French mirror content lives under `/domotique/` on the main site
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Read also</h2>
+<div class="ac-grid">
+<a href="/en/smart-home/home-assistant-green-vs-raspberry-pi-5/"><img src="/images/products/home-assistant-green.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>HA Green vs Pi 5</h3></a>
+<a href="/en/smart-home/esp32-esphome-temperature-sensor/"><img src="/images/blog/plant-monitor-esp32/boitier-esp32-plant-monitor.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>ESPHome sensor</h3></a>
+<a href="/en/raspberry-pi-brand/"><img src="/images/blog-thumbnails/raspberry-pi-3-vs-4-vs-5-comparatif-2026.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Raspberry Pi</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Stay on topic</h3><p>Pi weather and smart-home tutorials.</p></aside>

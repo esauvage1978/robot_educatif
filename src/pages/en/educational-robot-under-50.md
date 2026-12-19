@@ -3,12 +3,43 @@ layout: ../../layouts/EnPost.astro
 title: "Educational robot under $55: 2026 shortlist"
 description: "Under $55 on Amazon.com: Penguin Bot near $45, UNO kit near $50, CyberPi learning kit near $50. The mBot (around $75) sits in the under-$110 guide."
 updated: "11 November 2026"
+heroImage: "/images/products/elegoo-penguin.webp"
 faqSchema:
   - question: "Which moving robot in this Amazon.com reading is under $55?"
     answer: "The ELEGOO Penguin Bot, at around $45 on Amazon.com. It is a biped you program in Arduino, and it is the only mobile robot kept under $55 in that reading."
   - question: "Is the Makeblock mBot under $55 in that reading?"
     answer: "No. It was around $75 on Amazon.com. It is covered in the under-$110 guide."
+  - question: "UNO kit or Penguin for a first try?"
+    answer: "Penguin if you want movement; UNO kit if you want circuits without a walking robot."
+  - question: "Used robots under $55?"
+    answer: "This page uses new Amazon.com readings only — verify movement on video before buying used."
 ---
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/">Home</a> · Educational robots · Under $55</nav>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>Under <strong>$55</strong> (Nov. 2026 Amazon.com reading): only <strong>ELEGOO Penguin Bot</strong> (~$45) walks and programs in Arduino. Also under $55: <strong>UNO starter kit</strong> (~$50, not mobile) and <strong>CyberPi kit</strong> (~$50, coding board). <strong>mBot</strong> ~$75 → <a href="/en/educational-robot-under-100/">under-$110 guide</a>. Shop: <a href="/go/az-us-01ce197c3b/" rel="sponsored nofollow noopener">Penguin on Amazon.com</a>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/elegoo-penguin.webp" alt="ELEGOO Penguin Bot biped educational robot" width="960" height="540" loading="lazy" decoding="async" /></figure>
+</section>
+<section class="gt-points">
+<h2 id="zu-pruefen">Things to check before you buy</h2>
+<ul>
+<li>Only Penguin walks under $55 in this reading</li>
+<li>mBot is ~$75 — next band guide</li>
+<li>Verify power supply separately</li>
+</ul>
+</section>
+
+<p><em>Updated
+<div class="cmp-offers" style="margin:1.25rem 0">
+<article class="cmp-c"><div class="price">around $45 · relevé Nov. 2026</div><h3>ELEGOO Penguin Bot</h3><a href="/go/az-us-01ce197c3b/" rel="sponsored nofollow noopener">Amazon.com</a></article>
+<article class="cmp-c"><div class="price">around $75</div><h3>Makeblock mBot</h3><a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener">Amazon.com</a></article>
+</div>
+ 11 November 2026.</em></p>
+
+<p>French twin: <a hreflang="fr" href="/robot-moins-de-50-euros/">robot moins de 50 euros (FR)</a>.</p>
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
@@ -16,11 +47,11 @@ Figures below are typical Amazon.com listing bands from a late-2026 snapshot; pr
 
 On the Amazon.com reading of 11 November 2026 at 6:14, three purchases from this site sit under 50 euros. The ELEGOO **Penguin Bot**, a biped robot you program in Arduino, is **around $45**. The **UNO R3 Super Starter kit**, a board and components with no mobile robot, is **around $50**. The **CyberPi kit**, a Scratch and Python learning kit, is **around $50**: it is not a robot that moves. The **mBot**, often filed with the low prices, is **around $75**: it is covered in the [under-$110 guide](/en/educational-robot-under-100/). The figures come from that reading. The functions come from manufacturer manuals and from guides already published here.
 
-Fifty dollars is enough to see whether a child takes to it, to add a second robot very different from the one they already have, or to buy several simple copies. For an 8-year-old starting with blocks, the first robot in this reading is the mBot, at around $75, in mBlock. <a href="https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a> (mBot, around $75 on Amazon.com).
+Fifty dollars is enough to see whether a child takes to it, to add a second robot very different from the one they already have, or to buy several simple copies. For an 8-year-old starting with blocks, the first robot in this reading is the mBot, at around $75, in mBlock. <a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener">Check today's price on Amazon</a> (mBot, around $75 on Amazon.com).
 
 ## What this budget is actually for
 
-A kit left aside after two weeks commits around $45 with the Penguin, and around $140 with the mBot2. The mBot2 is over $110: it is cited here only to take it out of this budget. <a href="https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a> (mBot2, around $140 on Amazon.com). The low price limits the sum if the child changes their mind.
+A kit left aside after two weeks commits around $45 with the Penguin, and around $140 with the mBot2. The mBot2 is over $110: it is cited here only to take it out of this budget. <a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener">Check today's price on Amazon</a> (mBot2, around $140 on Amazon.com). The low price limits the sum if the child changes their mind.
 
 The same reading allows a simple calculation, with no accessories. Two Penguin Bots are roughly $88. Ten are roughly $440. Four mBots are about $300. Those are multiplications of the unit price, useful for siblings or a small club that wants the same model several times. Batteries, cells, and books are not in this reading: adding them would invent a total.
 
@@ -37,7 +68,7 @@ For a child under 8, the button robots in the reading are above $55: the site's 
 - An ELEGOO tutorial for obstacle avoidance
 - Assembly to do with an adult
 
-<a href="https://www.amazon.com/dp/B07GVD6GQH?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a> (Penguin Bot, ASIN B07GVD6GQH, around $45 on Amazon.com).
+<a href="/go/az-us-01ce197c3b/" rel="sponsored nofollow noopener">Check today's price on Amazon</a> (Penguin Bot, ASIN B07GVD6GQH, around $45 on Amazon.com).
 
 The Penguin Bot is the only mobile robot in the reading under $55. It walks on two legs, plays sounds, and is programmed like an Arduino project. The [ELEGOO obstacle-avoidance tutorial](https://wiki.elegoo.com/Robots%26Kits/Penguin-obstacle-avoidance) describes an ultrasonic sensor for the distance in front of the robot and two infrared sensors on the sides. Music goes through the speakers in the build. The same tutorial explains how to program that avoidance. The visible project is walking, avoidance, and a short sequence of moves.
 
@@ -45,7 +76,7 @@ The listing is aimed at ages 8 and up. At 8, an adult installs the Arduino IDE, 
 
 Assembly takes an afternoon: small screws and servo direction, which the ELEGOO tutorial spells out. It also shows a case plugged into a battery port. Depending on the listings, you sometimes read a USB-rechargeable battery, sometimes cells. This reading does not include that accessory. Check the price of the format written on today's listing, and do not add it by guesswork to the around $45.
 
-The step-by-step documentation is first ELEGOO's, in English on the wiki, with videos. It is not the French mBot corpus. The [ELEGOO brand](/en/elegoo-brand/) page already says so: the Penguin is a small budget, not the default classroom robot. The button above and <a href="https://www.amazon.com/dp/B07GVD6GQH?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a> open the same ASIN, B07GVD6GQH.
+The step-by-step documentation is first ELEGOO's, in English on the wiki, with videos. It is not the French mBot corpus. The [ELEGOO brand](/en/elegoo-brand/) page already says so: the Penguin is a small budget, not the default classroom robot. The button above and <a href="/go/az-us-01ce197c3b/" rel="sponsored nofollow noopener">Check today's price on Amazon</a> open the same ASIN, B07GVD6GQH.
 
 Once the sample program is uploaded and the power is connected, the robot should move forward. You then change a duration or an angle, upload the program again, and the gait changes. If nothing moves, go back over the USB cable, the battery port, and the servo direction before concluding that the board is at fault.
 
@@ -104,4 +135,42 @@ If the interest is electronics more than the robot, the UNO kit at around $50 is
 
 A remote-controlled robot with no software, a “robot” box that mentions neither blocks nor Arduino, or software announced as paid after the purchase, do not answer the title of this guide. The robot's price is the project's price only if the power supply named on the listing is already at home. Otherwise, check the price of that power supply separately.
 
-To go on: the [under-$110 guide](/en/educational-robot-under-100/), the [Christmas gifts 2026 guide](/en/educational-robot-christmas-gifts-2026/), the [gift for age 8](/cadeau-robot-enfant-8-ans/), and, for the mBot2 which is at around $140, the [gift for age 10](/cadeau-robot-enfant-10-ans/).
+<h2 id="conclusion">Conclusion</h2>
+<aside class="article-callout" role="note">
+<p><strong>In short</strong></p>
+<p>Under $55, the <strong>Penguin Bot</strong> is the only walking robot in this reading; stretch to the mBot only if ~$75 is acceptable for blocks instead of Arduino C on day one.</p>
+</aside>
+
+## FAQ under $55
+
+### Only mobile robot under $55?
+
+ELEGOO Penguin Bot (~$45) in the 11 November 2026 reading.
+
+### mBot in this budget?
+
+No — ~$75; see [under $110 guide](/en/educational-robot-under-100/).
+
+### UNO kit or Penguin?
+
+Penguin for movement; UNO for breadboard electronics without a rover.
+
+### Buying used?
+
+Ask for video of walking and obstacle tests; compare with today&apos;s new price.
+
+<h2 id="see-also">See also</h2>
+<ul>
+<li><a href="/en/educational-robot-under-100/">Under $110 guide</a></li>
+<li><a href="/en/elegoo-brand/">ELEGOO brand</a></li>
+<li><a href="/en/makeblock-brand/">Makeblock brand</a></li>
+</ul>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Read also</h2>
+<div class="ac-grid">
+<a href="/en/educational-robot-under-100/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Under $110 guide</h3></a>
+<a href="/en/elegoo-brand/"><img src="/images/products/elegoo-robot-car.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>ELEGOO brand</h3></a>
+<a href="/en/makeblock-brand/"><img src="/images/products/mbot2.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Makeblock brand</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Stay on topic</h3><p>Budget robot guides by age and price band.</p></aside>

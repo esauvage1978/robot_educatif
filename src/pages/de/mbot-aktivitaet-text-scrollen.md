@@ -3,7 +3,36 @@ layout: ../../layouts/DePost.astro
 title: "mBot-Aktivität: Text auf der LED-Matrix scrollen"
 description: "Nachricht auf der mBot-LED-Matrix scrollen: Position X, Schleifen, Regel Länge×5+15. Programm-Schemata."
 updated: "31. Oktober 2026"
+heroImage: "/capture/activite-mbot-faire-defiler-un-texte/2.1/photo_affichage_hel.webp"
+faqSchema:
+  - question: "Welche Startposition X für Scrollen?"
+    answer: "Oft X = 15, damit der Text rechts außerhalb startet und einläuft."
+  - question: "Wie viele Schritte in der inneren Schleife?"
+    answer: "text_laenge × 5 + 15 als Workshop-Näherung."
+  - question: "Umlaute auf der Matrix?"
+    answer: "Erst HELLO/MBOT testen — Akzente oft schlecht unterstützt."
+  - question: "float-Variable für Text?"
+    answer: "In Arduino C texte als String oder const char* deklarieren, nicht float."
 ---
+<nav class="breadcrumb" aria-label="Brotkrümel"><a href="/de/">Startseite</a> · mBot · Text scrollen</nav>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="die-antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p>Laufschrift = <strong>variable X</strong> in einer Schleife verringern, Text wiederholt anzeigen, <strong>0,1 s</strong> warten. Mehrere Durchläufe: äußere Schleife + innere Schritte ≈ <strong>Länge×5+15</strong>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/capture/activite-mbot-faire-defiler-un-texte/4/defilement-boucle-diminue-x.png" alt="mBlock-Schleife zum Scrollen mit sinkendem X" width="960" height="540" loading="lazy" decoding="async" /></figure>
+</section>
+<section class="gt-points">
+<h2 id="zu-pruefen">Zu prüfen</h2>
+<ul>
+<li>Start-X oft 15</li>
+<li>Regel Länge×5+15</li>
+<li>Text ohne Umlaute testen</li>
+</ul>
+</section>
+
+<p><em>Aktualisiert am 31. Oktober 2026.</em></p>
 
 Einige Links auf dieser Seite sind Affiliate-Links. Beim Kauf darüber kann eine Provision anfallen — ohne Mehrkosten für Sie.
 
@@ -417,4 +446,36 @@ Du kannst diese „Scroll-Engine“ jetzt in Projekten wiederverwenden (Punktest
 - Die **Geschwindigkeit** variieren (`warten 0,05` vs `0,2`) und die **Lesbarkeit** beobachten.
 - In der Klasse diskutieren: **wie viele Spalten** pro Zeichen, wenn man auf einem Screenshot misst? (Bezug zu **Pixel** und **Typografie**).
 
-[mBot — Amazon.de](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21)
+<h2 id="fazit">Fazit</h2>
+<aside class="article-callout" role="note">
+<p><strong>Kurz</strong></p>
+<p>Scrollen verbindet <strong>Variablen, Schleifen und verschachtelte Logik</strong> — wiederverwendbar für Punktestände und Anweisungen im Unterricht.</p>
+</aside>
+
+## FAQ Laufschrift
+
+### Startwert für X?
+
+Typisch 15 — an Nachrichtlänge anpassen.
+
+### Schritte pro Durchlauf?
+
+Länge×5+15 als Faustregel.
+
+### Umlaute?
+
+Zuerst ohne Akzente testen.
+
+### Upload-Fehler mit Text?
+
+String-Typ im Arduino-C-Tab korrigieren.
+
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Read also</h2>
+<div class="ac-grid">
+<a href="/de/mbot-aktivitaet-einbruchmelder/"><img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Einbruchmelder</h3></a>
+<a href="/de/mbot-aktivitaet-entfernung-messen/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Entfernung messen</h3></a>
+<a href="/de/arduino-c-datentypen-variablen/"><img src="/images/blog-thumbnails/python-listes-et-boucles-for.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Variablen in C</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Stay on topic</h3><p>mBot-Matrix- und Sensor-Tutorials.</p></aside>
