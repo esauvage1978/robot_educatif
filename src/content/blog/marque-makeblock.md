@@ -42,6 +42,15 @@ faqSchema:
 <figure class="gt-answer__media"><img src="/images/products/mbot2.webp" alt="Robot éducatif Makeblock mBot2 avec carte CyberPi" width="960" height="540" loading="lazy" decoding="async" /></figure>
 </section>
 
+<section class="gt-points">
+<h2 id="points-a-verifier">Points à vérifier avant l'achat</h2>
+<ul>
+<li>Vérifier le prix Amazon le jour de l'achat</li>
+<li>mBot ou mBot2 selon l'âge et l'envie de Python</li>
+<li>Prévoir 30 à 90 minutes pour la première connexion Bluetooth</li>
+</ul>
+</section>
+
 <p><em>Mis à jour le 19 décembre 2026.</em></p>
 
 <p><strong>Makeblock</strong> est la marque la plus présente sur Robot Éducatif : le mBot, le mBot2, le Codey Rocky et la carte CyberPi reviennent dans nos avis, nos tutoriels mBlock et la plupart de nos comparatifs. Retrouvez aussi le hub <a href="/categorie/mbot/">activités mBot</a> et notre page <a href="/marques/">toutes les marques</a>. Voici notre lecture consolidée : points forts, limites et garantie en France.</p>
@@ -73,6 +82,29 @@ faqSchema:
 </tbody>
 </table>
 
+<div class="merchant-cards-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1.25rem 0;">
+  <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
+    <h3 style="margin:0 0 0.35rem;font-size:1.05rem;"><a href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener">mBot</a></h3>
+    <p style="margin:0 0 0.5rem;font-size:0.9rem;">Prix relevé le 19 décembre 2026 — vérifier avant paiement.</p>
+    <a href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener" style="display:inline-block;background:#ff9900;color:#111;font-weight:700;padding:0.55rem 0.9rem;border-radius:8px;text-decoration:none;font-size:0.9rem;">Amazon.fr</a>
+  </div>
+  <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
+    <h3 style="margin:0 0 0.35rem;font-size:1.05rem;"><a href="/go/az-fr-1aa86e758c/" rel="sponsored nofollow noopener">mBot2</a></h3>
+    <p style="margin:0 0 0.5rem;font-size:0.9rem;">Relevé 10 novembre 2026 : environ 127,48&nbsp;€ — prix du jour sur la fiche.</p>
+    <a href="/go/az-fr-1aa86e758c/" rel="sponsored nofollow noopener" style="display:inline-block;background:#ff9900;color:#111;font-weight:700;padding:0.55rem 0.9rem;border-radius:8px;text-decoration:none;font-size:0.9rem;">Amazon.fr</a>
+  </div>
+  <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
+    <h3 style="margin:0 0 0.35rem;font-size:1.05rem;"><a href="/go/az-fr-8eda7036cb/" rel="sponsored nofollow noopener">Codey Rocky</a></h3>
+    <a href="/go/az-fr-8eda7036cb/" rel="sponsored nofollow noopener" style="display:inline-block;background:#ff9900;color:#111;font-weight:700;padding:0.55rem 0.9rem;border-radius:8px;text-decoration:none;font-size:0.9rem;">Amazon.fr</a>
+  </div>
+</div>
+
+<article class="cmp-c">
+<div class="price">Prix du jour · relevé novembre 2026 · liens /go/</div>
+<h3>Makeblock mBot</h3>
+<p><a href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener">mBot sur Amazon.fr</a> — premier robot roulant mBlock.</p>
+</article>
+
 <h2 id="points-forts">Points forts</h2>
 <ul>
 <li><strong>Robot complet</strong> : déplacement, capteur à ultrasons, suivi de ligne, lumières et buzzer, assez pour des défis variés.</li>
@@ -100,27 +132,31 @@ faqSchema:
 <p><strong>En bref</strong></p>
 <p>Makeblock est notre marque de référence pour un premier robot programmable sérieux à partir d'environ 8 ans, avec un peu d'aide adulte au début. Le mBot convient à un budget serré ; le mBot2 à un projet sur 2 à 3 ans avec Python. Pour un enfant qui veut avant tout construire avec des briques, voyez plutôt notre page <a href="/marque-lego/">LEGO</a>.</p>
 </aside>
-<p>Voir les produits (liens affiliés — vérifier le prix) : <a href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener" target="_blank">mBot</a> · <a href="/go/az-fr-1aa86e758c/" rel="sponsored nofollow noopener" target="_blank">mBot2</a> · <a href="/go/az-fr-8eda7036cb/" rel="sponsored nofollow noopener" target="_blank">Codey Rocky</a>.</p>
+## Questions fréquentes Makeblock
 
-<h2 id="faq-makeblock">FAQ Makeblock</h2>
+### À partir de quel âge offrir un Makeblock ?
 
-<h3>À partir de quel âge offrir un Makeblock ?</h3>
-<p>Le mBot est souvent indiqué 8 ans et plus sur les fiches ; un adulte reste utile pour la première connexion et le montage. Le mBot2 et Python se situent plutôt vers 10–12 ans selon notre <a href="/quel-robot-acheter-enfant-10-ans-guide-achat/">guide 10 ans</a>.</p>
+Le mBot est souvent indiqué 8 ans et plus sur les fiches ; un adulte reste utile pour la première connexion et le montage. Le mBot2 et Python se situent plutôt vers 10–12 ans selon notre [guide 10 ans](/quel-robot-acheter-enfant-10-ans-guide-achat/).
 
-<h3>mBot ou mBot2 pour commencer ?</h3>
-<p>mBot si le budget est serré et que l'objectif est un robot roulant avec blocs. mBot2 si vous visez CyberPi, écran et Python sans changer de marque plus tard.</p>
+### mBot ou mBot2 pour commencer ?
 
-<h3>Makeblock fonctionne-t-il à l'école ?</h3>
-<p>Oui : montage court, capteurs intégrés, progression Scratch puis Python. Nos <a href="/10-projets-mbot-gratuits-classe-faciles/">10 projets gratuits</a> et le guide <a href="/robots-technologie-college-guide/">robots en technologie au collège</a> détaillent des séances type.</p>
+mBot si le budget est serré et que l'objectif est un robot roulant avec blocs. mBot2 si vous visez CyberPi, écran et Python sans changer de marque plus tard.
 
-<h3>mBlock est-il gratuit ?</h3>
-<p>L'éditeur mBlock est gratuit ; certains contenus cloud peuvent être payants — vérifiez sur le site Makeblock avant de souscrire.</p>
+### Makeblock fonctionne-t-il à l'école ?
 
-<h3>Makeblock ou LEGO pour une classe ?</h3>
-<p>Makeblock pour équiper vite plusieurs robots roulants à coût maîtrisé ; LEGO pour la construction Technic et la FIRST LEGO League. Voir <a href="/mbot-vs-lego-robot-lequel-est-le-meilleur/">mBot vs robot LEGO</a>.</p>
+Oui : montage court, capteurs intégrés, progression Scratch puis Python. Nos [10 projets gratuits](/10-projets-mbot-gratuits-classe-faciles/) et le guide [robots en technologie au collège](/robots-technologie-college-guide/) détaillent des séances type.
 
-<h3>Où dépanner Bluetooth ou pilotes ?</h3>
-<p>Notre page <a href="/mblock-bluetooth-erreurs-frequentes-depannage/">dépannage Bluetooth mBlock</a> reprend les erreurs fréquentes sous Windows et macOS.</p>
+### mBlock est-il gratuit ?
+
+L'éditeur mBlock est gratuit ; certains contenus cloud peuvent être payants — vérifiez sur le site Makeblock avant de souscrire.
+
+### Makeblock ou LEGO pour une classe ?
+
+Makeblock pour équiper vite plusieurs robots roulants à coût maîtrisé ; LEGO pour la construction Technic et la FIRST LEGO League. Voir [mBot vs robot LEGO](/mbot-vs-lego-robot-lequel-est-le-meilleur/).
+
+### Où dépanner Bluetooth ou pilotes ?
+
+Notre page [dépannage Bluetooth mBlock](/mblock-bluetooth-erreurs-frequentes-depannage/) reprend les erreurs fréquentes sous Windows et macOS.
 
 <h2 id="pour-conclure">Pour conclure</h2>
 <p>Makeblock reste le fil rouge de nos comparatifs « premier robot programmable » : documentation en français, écosystème mBlock, et une vraie montée en puissance jusqu'à Python sur mBot2. Choisissez le mBot pour tester l'accroche, le mBot2 pour un projet long, Codey Rocky si vous voulez un compagnon sans montage. Ensuite : <a href="/mon-premier-programme-mbot/">premier programme</a>, <a href="/sinscrire-sur-mblock/">créer un compte mBlock</a> et le hub <a href="/marques/">marques</a>.</p>
@@ -132,3 +168,12 @@ faqSchema:
 <li><a href="/robot-pedagogique-ecole/">Choisir un robot pédagogique pour l'école</a></li>
 <li><a href="/mblock-vs-scratch-lequel-choisir/">mBlock ou Scratch ?</a></li>
 </ul>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">À lire aussi</h2>
+<div class="ac-grid">
+<a href="/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/"><img src="/images/products/mbot2.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>mBot vs mBot2</h3></a>
+<a href="/meilleur-robot-programmable-enfant-2026/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Meilleur robot programmable</h3></a>
+<a href="/marque-lego/"><img src="/images/products/lego-spike-essential.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>LEGO Education</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Restez sur le sujet</h3><p>Guides Makeblock, mBlock et activités mBot sur Robot Éducatif.</p></aside>

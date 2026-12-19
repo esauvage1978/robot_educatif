@@ -314,22 +314,27 @@ Un résultat nettement négatif indique une pression qui chute ; positif, qu'ell
 
 <p>Ce montage est le <strong>meilleur premier capteur I2C</strong> sur Pi : peu de fils, bibliothèque mature, historique utile pour comparer chauffage et humidité. Montez d'abord SQLite, ajoutez Grafana ou MQTT seulement quand les mesures sont stables une semaine. Éloignez le module du CPU du Pi sinon les courbes mentent.</p>
 
-<h2 id="faq-bme280">Questions fréquentes</h2>
+## Questions fréquentes
 
-<h3>BME280 ou capteur météo Zigbee ?</h3>
-<p>Le filaire I2C convient si le Pi est déjà sur place ; le Zigbee évite un câble mais demande une <a href="/domotique/home-assistant-zigbee2mqtt-ou-zha/">intégration Zigbee</a> stable.</p>
+### BME280 ou capteur météo Zigbee ?
 
-<h3>Peut-on publier les mesures dans Home Assistant ?</h3>
-<p>Oui en MQTT, comme sur le <a href="/domotique/raspberry-pi-capteur-co2-scd41-home-assistant/">capteur CO2</a> : ce tutoriel commence par SQLite local.</p>
+Le filaire I2C convient si le Pi est déjà sur place ; le Zigbee évite un câble mais demande une [intégration Zigbee](/domotique/home-assistant-zigbee2mqtt-ou-zha/) stable.
 
-<h3>Où placer le module pour des mesures fiables ?</h3>
-<p>À l'abri du soleil, à plus de 10 cm du boîtier du Pi. Pensez au <a href="/domotique/secours-electrique-home-assistant-onduleur-station/">secours électrique</a> pour le serveur.</p>
+### Peut-on publier les mesures dans Home Assistant ?
 
-<h3>Que faire si la puce annoncée est un BMP280 ?</h3>
-<p>Le BMP280 n'a pas d'humidité ; le code BME280 échoue. Remplacez le module ou adaptez le capteur.</p>
+Oui en MQTT, comme sur le [capteur CO2](/domotique/raspberry-pi-capteur-co2-scd41-home-assistant/) : ce tutoriel commence par SQLite local.
 
-<h3>Peut-on abaisser l'intervalle d'enregistrement ?</h3>
-<p>Oui, mais évitez moins d'une minute sur carte SD pour préserver l'usure ; SSD USB ou NFS pour de l'agressif.</p>
+### Où placer le module pour des mesures fiables ?
+
+À l'abri du soleil, à plus de 10 cm du boîtier du Pi. Pensez au [secours électrique](/domotique/secours-electrique-home-assistant-onduleur-station/) pour le serveur.
+
+### Que faire si la puce annoncée est un BMP280 ?
+
+Le BMP280 n'a pas d'humidité ; le code BME280 échoue. Remplacez le module ou adaptez le capteur.
+
+### Peut-on abaisser l'intervalle d'enregistrement ?
+
+Oui, mais évitez moins d'une minute sur carte SD pour préserver l'usure ; SSD USB ou NFS pour de l'agressif.
 
 <h2 id="pour-conclure">Pour conclure</h2>
 <p>Une station BME280 + SQLite est un socle fiable avant d'empiler Home Assistant, ESPHome ou Zigbee. Gardez ce script comme source de vérité locale, exportez mensuellement le CSV, puis reliez MQTT si besoin. Suite : <a href="/domotique/esp32-esphome-capteur-temperature/">ESP32 + ESPHome</a> et la rubrique <a href="/domotique/">domotique</a>.</p>
@@ -345,3 +350,5 @@ Un résultat nettement négatif indique une pression qui chute ; positif, qu'ell
 - Raspberry Pi, configuration I2C : https://www.raspberrypi.com/documentation/computers/configuration.html
 
 À lire aussi : la version ESP32 de ce capteur, [capteur température ESP32 + ESPHome](/domotique/esp32-esphome-capteur-temperature/), le [capteur CO2 SCD41 sur Raspberry Pi](/domotique/raspberry-pi-capteur-co2-scd41-home-assistant/) et [toute la rubrique domotique](/domotique/).
+
+<aside class="rx-follow"><h3>Restez sur le sujet</h3><p>Capteurs, Raspberry Pi et tutoriels domotique sur Robot Éducatif.</p></aside>

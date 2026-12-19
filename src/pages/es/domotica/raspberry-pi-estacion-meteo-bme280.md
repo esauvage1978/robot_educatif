@@ -82,7 +82,7 @@ python meteo_bme280_sqlite.py --csv &gt; meteo.csv</code></pre>
 <h2 id="compra">Compra</h2>
 <p><a href="/go/az-es-28d1845f8b/" rel="sponsored nofollow noopener">Módulo BME280 — Amazon.es</a> (precio del día).</p>
 
-<h2 id="faq">Preguntas frecuentes</h2>
+## Preguntas frecuentes
 
 ### ¿BME280 o BMP280?
 
@@ -101,3 +101,12 @@ No para el historial local; SQLite y CSV quedan en el Pi.
 <p><strong>En resumen</strong></p>
 <p>Tienes una mini estación local sin suscripción en la nube: cableado 3,3 V, script Python, cron o systemd. Amplía con MQTT o Home Assistant cuando quieras.</p>
 </aside>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Leer también</h2>
+<div class="ac-grid">
+<a href="/es/domotica/esp32-esphome-sensor-temperatura/"><img src="/images/blog-thumbnails/glossaire-domotique.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>ESP32 + ESPHome</h3></a>
+<a href="/es/domotica/glosario-domotica/"><img src="/images/blog-thumbnails/glossaire-domotique.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Glosario domótica</h3></a>
+<a href="/es/marca-raspberry-pi/"><img src="/images/blog-thumbnails/raspberry-pi-3-vs-4-vs-5-comparatif-2026.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Raspberry Pi</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Sigue el tema</h3><p>Sensores, Raspberry Pi y domótica en Robot Éducatif.</p></aside>

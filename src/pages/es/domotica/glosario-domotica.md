@@ -292,3 +292,5 @@ En la [elección de la caja](/es/domotica/que-box-domotica-elegir-principiante/)
 ---
 
 *Autor: Emmanuel Sauvage. Este glosario explica las palabras para empezar; para los detalles técnicos completos, hacen fe las especificaciones de los organismos de normalización (CSA, Thread Group, Z-Wave Alliance) y la documentación de los fabricantes.*
+
+<aside class="rx-follow"><h3>Sigue el tema</h3><p>Ruta principiante en domótica y guías Home Assistant en Robot Éducatif.</p></aside>

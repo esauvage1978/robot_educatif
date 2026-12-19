@@ -73,7 +73,7 @@ Sesiones cortas y repetidas; un proyecto terminable; preguntas en lugar de corre
 **En resumen:** empezar cuando el niño quiera entender por qué « no funciona » — no solo por la edad del envase.
 
 
-<h2 id="faq">Preguntas frecuentes</h2>
+## Preguntas frecuentes
 
 ### ¿A qué edad puede un niño empezar a programar?
 
@@ -97,5 +97,15 @@ A menudo Scratch (gratis); el robot cuando bucles y eventos están claros.
 <p>Empieza cuando el niño quiera entender por qué «no funciona» — no solo por la edad del envase. Hub: <a href="/es/mejor-robot-programable-para-ninos/">mejor robot programable</a>.</p>
 </aside>
 
+
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Leer también</h2>
+<div class="ac-grid">
+<a href="/es/scratch-escuela-casa-empezar/"><img src="/images/blog/guides-2026/mblock-online-wikimedia.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Scratch en casa</h3></a>
+<a href="/es/mejor-robot-programable-para-ninos/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Mejor robot programable</h3></a>
+<a href="/es/crear-cuenta-mblock/"><img src="/images/blog/sinscrire-mblock-compte/02-menu-compte.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Cuenta mBlock</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Sigue el tema</h3><p>Programación infantil y robots educativos en Robot Éducatif.</p></aside>
 
 *Emmanuel Sauvage

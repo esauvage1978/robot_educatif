@@ -450,22 +450,27 @@ Tu peux maintenant utiliser ce “moteur de défilement” dans tes projets (aff
 
 <p>Le défilement sur matrice est un excellent pont entre <strong>arts visuels et algo</strong> : l'élève comprend qu'une animation, c'est une boucle rapide, pas de la magie. Gardez les messages courts au début, imposez la règle DRY (une variable texte), puis seulement le passage en Arduino C pour corriger le type. Suite logique : <a href="/activite-mbot-mesurer-des-distances/">afficher une distance mesurée</a> ou le <a href="/activite-mbot-detecteur-dintrusion/">détecteur d'intrusion</a>.</p>
 
-<h2 id="faq-defilement-mbot">Questions fréquentes</h2>
+## Questions fréquentes
 
-<h3>Comment faire défiler un texte sur la matrice LED du mBot ?</h3>
-<p>Variable <strong>X</strong>, boucle : afficher le texte à X, diminuer X, attendre 0,1 s. Départ typique <strong>X = 15</strong> pour faire entrer le message depuis la droite.</p>
+### Comment faire défiler un texte sur la matrice LED du mBot ?
 
-<h3>Pourquoi le texte est-il coupé au premier essai ?</h3>
-<p>La matrice n'a que quelques colonnes visibles : c'est normal. Le défilement sert justement à faire passer tout le mot dans la « fenêtre ».</p>
+Variable **X**, boucle : afficher le texte à X, diminuer X, attendre 0,1 s. Départ typique **X = 15** pour faire entrer le message depuis la droite.
 
-<h3>Les accents posent-ils problème ?</h3>
-<p>Oui sur beaucoup de versions : testez <strong>SANS ACCENT</strong> avant un atelier avec du français affiché.</p>
+### Pourquoi le texte est-il coupé au premier essai ?
 
-<h3>Comment éviter l'erreur « variable float pour du texte » ?</h3>
-<p>Copiez le code depuis l'aperçu Arduino, collez dans l'onglet Arduino C éditable, remplacez <code>float texte</code> par <code>const char* texte</code> comme dans la section 5.2 quater.</p>
+La matrice n'a que quelques colonnes visibles : c'est normal. Le défilement sert justement à faire passer tout le mot dans la « fenêtre ».
 
-<h3>Peut-on enchaîner plusieurs messages ?</h3>
-<p>Oui en remplaçant la variable texte entre deux boucles extérieures, ou en enchaînant deux séquences avec des longueurs calculées séparément.</p>
+### Les accents posent-ils problème ?
+
+Oui sur beaucoup de versions : testez **SANS ACCENT** avant un atelier avec du français affiché.
+
+### Comment éviter l'erreur « variable float pour du texte » ?
+
+Copiez le code depuis l'aperçu Arduino, collez dans l'onglet Arduino C éditable, remplacez `float texte` par `const char* texte` comme dans la section 5.2 quater.
+
+### Peut-on enchaîner plusieurs messages ?
+
+Oui en remplaçant la variable texte entre deux boucles extérieures, ou en enchaînant deux séquences avec des longueurs calculées séparément.
 
 <h2 id="pour-conclure">Pour conclure</h2>
 <p>Vous disposez d'un <strong>moteur de défilement</strong> réutilisable : même logique pour un score, une consigne de sécurité ou une valeur capteur. Téléversez, réglez la vitesse, puis réutilisez les fichiers <code>.mblock</code> fournis en début d'article pour gagner du temps en classe.</p>

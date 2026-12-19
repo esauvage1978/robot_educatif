@@ -5,7 +5,7 @@ description: "Actividad mBot: texto deslizante en matriz LED — variable X, buc
 updated: "31 de octubre de 2026"
 heroImage: "/images/models/makeblock-mbot-mcore.webp"
 schemaUpdated: "2026-10-31"
-faqSchema: |
+faqSchema:
   - question: "¿Cuántas columnas tiene la matriz LED del mBot?"
     answer: "A menudo 5 columnas × 8 filas: una ventana móvil sobre un mensaje más ancho."
   - question: "¿Para qué sirve la variable X?"
@@ -432,7 +432,7 @@ Ya puedes usar este «motor de desfile» en tus proyectos (mostrar una puntuaci�
 
 [mBot — precio del día en Amazon.es](/go/az-es-3d4cce7de1/)
 
-<h2 id="faq">Preguntas frecuentes</h2>
+## Preguntas frecuentes
 
 ### ¿Cuántas columnas tiene la matriz LED del mBot?
 
@@ -451,3 +451,12 @@ Estima los pasos para vaciar el texto antes de repetir el banner.
 <p><strong>En resumen</strong></p>
 <p>Tienes un «motor de desfile» reutilizable: fijo → bucle X → repeticiones con longitud×5+15. Siguiente: <a href="/es/actividad-mbot-medir-distancias/">medir distancias</a>. Robot: <a href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener">mBot en Amazon.es</a>.</p>
 </aside>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Leer también</h2>
+<div class="ac-grid">
+<a href="/es/actividad-mbot-detector-intrusion/"><img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Detector de intrusión</h3></a>
+<a href="/es/actividad-mbot-medir-distancias/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Medir distancias</h3></a>
+<a href="/es/crear-cuenta-mblock/"><img src="/images/blog-thumbnails/premier-pas-avec-mblock-5.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Cuenta mBlock</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Sigue el tema</h3><p>Matriz LED y tutoriales mBot en Robot Éducatif.</p></aside>

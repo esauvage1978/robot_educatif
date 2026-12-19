@@ -290,3 +290,5 @@ Nella [scelta del box](/it/domotica/quale-box-domotica-per-principianti/), nei [
 ---
 
 *Autore: Emmanuel Sauvage. Questo glossario spiega le parole per iniziare; per i dettagli tecnici completi, fanno fede le specifiche degli enti di normazione (CSA, Thread Group, Z-Wave Alliance) e le documentazioni dei produttori.*
+
+<aside class="rx-follow"><h3>Resta sul tema</h3><p>Percorso principiante domotica e guide Home Assistant su Robot Éducatif.</p></aside>

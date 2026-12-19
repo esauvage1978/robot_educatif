@@ -97,25 +97,31 @@ faqSchema:
 <p>Le mBot2 est le bon choix si vous savez déjà que l'enfant restera sur Makeblock plusieurs années et voudra du <strong>Python</strong> sans racheter un autre robot. Si vous testez l'accroche ou si le budget bloque, le <strong>mBot</strong> suffit — voir le <a href="/mbot-avis-faut-il-acheter-pour-un-enfant/">avis mBot</a>.</p>
 </aside>
 
-<h2 id="faq-mbot2">FAQ mBot2</h2>
+## Questions fréquentes mBot2
 
-<h3>À partir de quel âge le mBot2 est-il adapté ?</h3>
-<p>La fiche indique 10 ans et plus. Un enfant plus jeune peut l'utiliser avec un adulte, mais le <a href="/quel-robot-acheter-enfant-10-ans-guide-achat/">guide 10 ans</a> compare ce robot aux autres kits du même âge.</p>
+### À partir de quel âge le mBot2 est-il adapté ?
 
-<h3>Le mBot2 se programme-t-il en blocs ou en Python ?</h3>
-<p>Les deux, dans mBlock. On commence par les blocs, puis on passe au Python sur le même robot. Voir <a href="/logiciel-mblock-makeblock-mbot-quel-choisir/">quel logiciel mBlock choisir</a>.</p>
+La fiche indique 10 ans et plus. Un enfant plus jeune peut l'utiliser avec un adulte, mais le [guide 10 ans](/quel-robot-acheter-enfant-10-ans-guide-achat/) compare ce robot aux autres kits du même âge.
 
-<h3>Quelle différence entre le mBot et le mBot2 ?</h3>
-<p>Le mBot2 est une évolution avec carte CyberPi et possibilités supplémentaires. La comparaison détaillée est dans <a href="/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/">mBot vs mBot2</a>.</p>
+### Le mBot2 se programme-t-il en blocs ou en Python ?
 
-<h3>Les accessoires du mBot fonctionnent-ils sur le mBot2 ?</h3>
-<p>Pas tous. Vérifiez la compatibilité sur la fiche du produit avant d'acheter un accessoire prévu pour l'autre robot.</p>
+Les deux, dans mBlock. On commence par les blocs, puis on passe au Python sur le même robot. Voir [quel logiciel mBlock choisir](/logiciel-mblock-makeblock-mbot-quel-choisir/).
 
-<h3>Faut-il un ordinateur puissant pour mBlock ?</h3>
-<p>Non. Un PC ou un portable récent avec USB et, plus tard, Bluetooth suffit. L'installation de mBlock et la première carte du robot prennent surtout du temps de configuration, pas de puissance de calcul.</p>
+### Quelle différence entre le mBot et le mBot2 ?
 
-<h3>Combien coûte le mBot2 au relevé du site ?</h3>
-<p>127,48&nbsp;€ sur Amazon.fr le 10 novembre 2026 ; le plus bas des 30 jours précédents dans le même relevé était 135,61&nbsp;€.</p>
+Le mBot2 est une évolution avec carte CyberPi et possibilités supplémentaires. La comparaison détaillée est dans [mBot vs mBot2](/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/).
+
+### Les accessoires du mBot fonctionnent-ils sur le mBot2 ?
+
+Pas tous. Vérifiez la compatibilité sur la fiche du produit avant d'acheter un accessoire prévu pour l'autre robot.
+
+### Faut-il un ordinateur puissant pour mBlock ?
+
+Non. Un PC ou un portable récent avec USB et, plus tard, Bluetooth suffit. L'installation de mBlock et la première carte du robot prennent surtout du temps de configuration, pas de puissance de calcul.
+
+### Combien coûte le mBot2 au relevé du site ?
+
+127,48&nbsp;€ sur Amazon.fr le 10 novembre 2026 ; le plus bas des 30 jours précédents dans le même relevé était 135,61&nbsp;€.
 
 <h2 id="pour-conclure">Pour conclure</h2>
 <p>Le mBot2 concentre ce que Makeblock fait de mieux après le mBot : <strong>CyberPi</strong>, écran, Wi-Fi et <strong>Python</strong> dans un robot qui roule déjà. Comparez toujours le prix du jour, prévoyez une heure de configuration la première fois, puis enchaînez sur <a href="/premier-pas-avec-mblock-5/">mBlock 5</a> et la fiche <a href="/marque-makeblock/">marque Makeblock</a>.</p>

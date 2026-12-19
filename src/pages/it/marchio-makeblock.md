@@ -18,6 +18,8 @@ faqSchema:
     answer: "Dipendono dal venditore; in Italia resta la garanzia legale di conformità. Makeblock offre assistenza via e-mail o chat."
 ---
 
+<nav class="breadcrumb" aria-label="Percorso"><a href="/it/">Robot educativi</a> · <a href="/it/marchi/">Marchi</a> · Makeblock</nav>
+
 <p>Alcuni link di questa pagina sono di affiliazione Amazon.it (<code>/go/</code>). Verificate prezzo e contenuto del kit il giorno dell'acquisto.</p>
 
 <section class="gt-answer">
@@ -28,6 +30,14 @@ faqSchema:
 <figure class="gt-answer__media"><img src="/images/blog/robots-educatif-500-1000-euros-2026/makeblock-mbot2.jpg" alt="Robot educativi Makeblock mBot2" width="960" height="540" loading="eager" decoding="async" /></figure>
 </section>
 
+<section class="gt-points">
+<h2 id="punti-da-verificare">Punti da verificare prima dell'acquisto</h2>
+<ul>
+<li>Verificare il prezzo su Amazon.it il giorno dell'acquisto</li>
+<li>mBot vs mBot2 per età e obiettivi Python</li>
+<li>Prevedere 30–90 min per il primo pairing Bluetooth</li>
+</ul>
+</section>
 
 <p>Makeblock è il marchio di cui parliamo di più. Le guide in italiano confrontano mBot e mBot2 sulle schede ufficiali; le pagine in francese aggiungono dettagli d'uso in laboratorio.</p>
 
@@ -76,13 +86,13 @@ faqSchema:
 </tbody>
 </table>
 
-<h2 id="verdetto">Il nostro verdetto</h2>
+<h2 id="conclusione">Conclusione: il nostro parere</h2>
 <aside class="article-callout" role="note">
 <p><strong>In breve</strong></p>
 <p>Makeblock è la nostra scelta di base per un primo robot programmabile serio dagli 8 anni: <strong>mBot</strong> con budget ridotto, <strong>mBot2</strong> per un progetto lungo con Python.</p>
 </aside>
 
-<h2 id="faq">Domande frequenti</h2>
+## Domande frequenti Makeblock
 
 ### Makeblock è un buon marchio per un primo robot?
 
@@ -94,19 +104,33 @@ mBot2 se prevedete Python in 1–2 anni; mBot se il budget è stretto e restate 
 
 ### Serve un account a pagamento su mBlock?
 
-No per programmare in locale. Per il cloud: <a href="/it/creare-account-mblock/">creare account mBlock 5</a>.
+No per programmare in locale. Per il cloud: [creare account mBlock 5](/it/creare-account-mblock/).
 
 ### Dove si scarica il software?
 
-<a href="/it/installare-mblock-5-windows/">mBlock 5 su Windows</a>.
+[mBlock 5 su Windows](/it/installare-mblock-5-windows/) o [mBlock online](/it/mblock-online-senza-installazione/).
 
 ### Garanzia e ricambi?
 
 Conservate la fattura del venditore; contattate Makeblock in caso di guasto a motori o sensori.
+
+### Makeblock o LEGO Education?
+
+Makeblock per un robot che rotola in fretta a buon prezzo; LEGO per costruzioni Technic e gare.
 
 <h2 id="vedi-anche">Vedi anche</h2>
 <ul>
 <li><a href="/it/marchio-elegoo/">ELEGOO</a></li>
 <li><a href="/it/marchio-raspberry-pi/">Raspberry Pi</a></li>
 <li><a href="/it/marchio-matatalab/">Matatalab</a></li>
+<li><a href="/it/marchi/">Tutti i marchi</a></li>
 </ul>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Leggi anche</h2>
+<div class="ac-grid">
+<a href="/it/mbot-vs-mbot2/"><img src="/images/products/mbot2.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>mBot vs mBot2</h3></a>
+<a href="/it/miglior-robot-programmabile-per-bambini/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Miglior robot programmabile</h3></a>
+<a href="/it/marchio-lego-education/"><img src="/images/products/lego-spike-essential.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>LEGO Education</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Resta sul tema</h3><p>Guide Makeblock, mBlock e attività mBot su Robot Éducatif.</p></aside>

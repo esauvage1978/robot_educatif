@@ -5,7 +5,7 @@ description: "Detector de intrusión mBot: ultrasónico, umbral, LED y zumbador,
 updated: "30 de octubre de 2026"
 heroImage: "/images/models/makeblock-mbot-mcore.webp"
 schemaUpdated: "2026-10-30"
-faqSchema: |
+faqSchema:
   - question: "¿Qué sensor usa el detector?"
     answer: "El sensor ultrasónico mide la distancia delante del robot."
   - question: "¿USB o Bluetooth?"
@@ -295,7 +295,7 @@ Y si quieres ir más lejos en programación, Scratch/mBlock son una muy buena pu
 
 [mBot — Amazon.es](/go/az-es-3d4cce7de1/)
 
-<h2 id="faq">Preguntas frecuentes</h2>
+## Preguntas frecuentes
 
 ### ¿Qué sensor usa el detector?
 
@@ -314,3 +314,12 @@ Cambia los centímetros en el bloque condición; 3–5 cm suelen ir bien en clas
 <p><strong>En resumen</strong></p>
 <p>Has aplicado <strong>variables, condiciones y bucles</strong> a un proyecto convincente. Para el aula: <a href="/es/10-proyectos-mbot-gratis-clase/">10 proyectos mBot</a>. Robot: <a href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener">mBot en Amazon.es</a>.</p>
 </aside>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Leer también</h2>
+<div class="ac-grid">
+<a href="/es/actividad-mbot-desfilar-texto/"><img src="/capture/activite-mbot-faire-defiler-un-texte/4/defilement-boucle-diminue-x.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Desfilar texto</h3></a>
+<a href="/es/actividad-mbot-medir-distancias/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Medir distancias</h3></a>
+<a href="/es/marca-makeblock/"><img src="/images/products/mbot2.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Marca Makeblock</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Sigue el tema</h3><p>Actividades mBot y guías Makeblock en Robot Éducatif.</p></aside>

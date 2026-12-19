@@ -5,7 +5,7 @@ description: "Creare account mBlock 5: lingua, profilo, e-mail, età, password e
 updated: "12 novembre 2026"
 heroImage: "/images/blog-thumbnails/sinscrire-sur-mblock.webp"
 schemaUpdated: "2026-11-12"
-faqSchema: |
+faqSchema:
   - question: "Serve un account mBlock per programmare?"
     answer: "No per provare: l'editor funziona senza account. Serve soprattutto per salvare i progetti nel cloud."
   - question: "Un minore di 16 anni può creare un account?"
@@ -97,7 +97,7 @@ Apri il messaggio di Makeblock, anche lo spam. Finché il link non è usato, alc
 
 Poi il [primo programma mBot](/it/primo-programma-mbot/) o [mBlock o Scratch](/it/mblock-vs-scratch/). Problemi senza filo: [Bluetooth](/it/mblock-bluetooth-problemi/).
 
-<h2 id="faq">Domande frequenti</h2>
+## Domande frequenti
 
 ### Serve un account mBlock per programmare?
 
@@ -120,3 +120,12 @@ L'editor è gratuito. Verifica sul sito ufficiale eventuali servizi a pagamento.
 <p><strong>In breve</strong></p>
 <p>Imposta la lingua, crea l'account una volta, poi passa al <a href="/it/primo-programma-mbot/">primo programma mBot</a> o a <a href="/it/mblock-vs-scratch/">mBlock vs Scratch</a>. Problemi Bluetooth: <a href="/it/mblock-bluetooth-problemi/">risoluzione mBlock</a>.</p>
 </aside>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Leggi anche</h2>
+<div class="ac-grid">
+<a href="/it/installare-mblock-5-windows/"><img src="/images/blog-thumbnails/premier-pas-avec-mblock-5.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Installare mBlock 5</h3></a>
+<a href="/it/primo-programma-mbot/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Primo programma mBot</h3></a>
+<a href="/it/marchio-makeblock/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Marchio Makeblock</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Resta sul tema</h3><p>Tutorial mBlock e attività mBot su Robot Éducatif.</p></aside>

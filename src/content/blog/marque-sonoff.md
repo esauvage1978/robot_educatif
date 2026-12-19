@@ -3,7 +3,6 @@ title: "SONOFF : notre avis Zigbee pour Home Assistant"
 description: "SONOFF (ITEAD) pour Home Assistant : dongle Zigbee ZBDongle-E, capteur SNZB-02D, prises S26, points forts, limites, garantie en France et liens d'achat vérifiés."
 pubDate: "2026-10-23"
 updatedDate: "2026-12-19"
-heroImage: "/images/products/sonoff-zbdongle-e.webp"
 headline: "SONOFF : guide de la marque pour la domotique locale"
 categories:
   - "SONOFF"
@@ -40,6 +39,15 @@ faqSchema:
 <figure class="gt-answer__media"><img src="/images/products/sonoff-zbdongle-e.webp" alt="SONOFF ZBDongle-E, coordinateur Zigbee USB avec antenne SMA" width="960" height="540" loading="lazy" decoding="async" /></figure>
 </section>
 
+<section class="gt-points">
+<h2 id="points-a-verifier">Points à vérifier avant l'achat</h2>
+<ul>
+<li>Un seul coordinateur Zigbee par clé USB (ZHA ou Zigbee2MQTT)</li>
+<li>ZBDongle-E plutôt que Dongle Lite si le salon est loin du Pi</li>
+<li>Acheter chez un revendeur connu — contrefaçons fréquentes</li>
+</ul>
+</section>
+
 <p><em>Mis à jour le 19 décembre 2026.</em></p>
 
 <p><strong>SONOFF</strong> revient dans nos comparatifs domotique parce que le rapport prix / intégration Home Assistant est solide. Nous n'avons pas audité toute la gamme eWeLink cloud : cet article se concentre sur le <strong>Zigbee local</strong> que nous recommandons dans les guides <a href="/domotique/">domotique</a> du site.</p>
@@ -63,6 +71,25 @@ faqSchema:
 </tbody>
 </table>
 </div>
+
+<div class="merchant-cards-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1.25rem 0;">
+  <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
+    <h3 style="margin:0 0 0.35rem;font-size:1.05rem;"><a href="/go/az-fr-06647672a3/" rel="sponsored nofollow noopener">ZBDongle-E</a></h3>
+    <p style="margin:0 0 0.5rem;font-size:0.9rem;">Prix du jour sur Amazon — relevé octobre 2026.</p>
+    <a href="/go/az-fr-06647672a3/" rel="sponsored nofollow noopener" style="display:inline-block;background:#ff9900;color:#111;font-weight:700;padding:0.55rem 0.9rem;border-radius:8px;text-decoration:none;font-size:0.9rem;">Amazon.fr</a>
+  </div>
+  <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
+    <h3 style="margin:0 0 0.35rem;font-size:1.05rem;"><a href="/go/az-fr-07b5baf038/" rel="sponsored nofollow noopener">SNZB-02D</a></h3>
+    <p style="margin:0 0 0.5rem;font-size:0.9rem;">Capteur température/humidité avec écran LCD.</p>
+    <a href="/go/az-fr-07b5baf038/" rel="sponsored nofollow noopener" style="display:inline-block;background:#ff9900;color:#111;font-weight:700;padding:0.55rem 0.9rem;border-radius:8px;text-decoration:none;font-size:0.9rem;">Amazon.fr</a>
+  </div>
+</div>
+
+<article class="cmp-c">
+<div class="price">Prix du jour · relevé 2026 · lien /go/</div>
+<h3>SONOFF ZBDongle-E</h3>
+<p><a href="/go/az-fr-06647672a3/" rel="sponsored nofollow noopener">ZBDongle-E sur Amazon.fr</a> — coordinateur Zigbee pour Home Assistant.</p>
+</article>
 
 <h2 id="points-forts">Points forts</h2>
 <ul>
@@ -92,28 +119,31 @@ faqSchema:
 <p>Pour démarrer un réseau Zigbee sous Home Assistant, le <strong>SONOFF ZBDongle-E</strong> est notre choix n°1 ; le <strong>SNZB-02D</strong> est notre capteur température préféré par pièce chauffée. Côté prises, notre premier choix reste souvent une référence concurrente bien intégrée ; SONOFF reste une alternative fiable et abordable.</p>
 </aside>
 
-<p><strong>Vérifier le prix avant paiement (liens affiliés) :</strong></p>
-<p><a href="/go/az-fr-06647672a3/" rel="sponsored nofollow noopener" target="_blank">ZBDongle-E</a> · <a href="/go/az-fr-07b5baf038/" rel="sponsored nofollow noopener" target="_blank">SNZB-02D</a></p>
+## Questions fréquentes SONOFF
 
-<h2 id="faq-sonoff">FAQ SONOFF</h2>
+### SONOFF est-il fiable avec Home Assistant ?
 
-<h3>SONOFF est-il fiable avec Home Assistant ?</h3>
-<p>Oui pour une grande partie de la gamme Zigbee (dongle, capteurs, prises), testée avec ZHA ou Zigbee2MQTT. Évitez de mélanger sans besoin les appareils qui dépendent encore du cloud eWeLink et ceux que vous voulez garder en local.</p>
+Oui pour une grande partie de la gamme Zigbee (dongle, capteurs, prises), testée avec ZHA ou Zigbee2MQTT. Évitez de mélanger sans besoin les appareils qui dépendent encore du cloud eWeLink et ceux que vous voulez garder en local.
 
-<h3>Faut-il le dongle SONOFF pour commencer ?</h3>
-<p>Le ZBDongle-E (ou un équivalent sur puce Silicon Labs EFR32) est un bon point de départ pour un réseau Zigbee unique. Une clé USB sur une petite rallonge, loin du boîtier, réduit les interférences Wi-Fi.</p>
+### Faut-il le dongle SONOFF pour commencer ?
 
-<h3>Quelle garantie en France ?</h3>
-<p>La garantie légale de conformité de deux ans s'ajoute à celle du vendeur. Conservez la facture ; les délais et modalités de retour figurent chez le marchand au moment de l'achat.</p>
+Le [ZBDongle-E](/go/az-fr-06647672a3/) (ou un équivalent sur puce Silicon Labs EFR32) est un bon point de départ pour un réseau Zigbee unique. Une clé USB sur une petite rallonge, loin du boîtier, réduit les interférences Wi-Fi.
 
-<h3>SONOFF ou un écosystème fermé ?</h3>
-<p>Si vous voulez rester dans Home Assistant, privilégiez le Zigbee local. Un écosystème uniquement cloud rend la maison dépendante des serveurs du fabricant.</p>
+### Quelle garantie en France ?
 
-<h3>Faut-il un Raspberry Pi pour utiliser du SONOFF ?</h3>
-<p>Non : Home Assistant Green ou un mini-PC conviennent aussi. Voir notre comparatif <a href="/domotique/home-assistant-green-vs-raspberry-pi-5/">Green vs Raspberry Pi 5</a>, et la fiche <a href="/marque-makeblock/">Makeblock</a> si vous cherchez un robot éducatif plutôt que de la domotique.</p>
+La garantie légale de conformité de deux ans s'ajoute à celle du vendeur. Conservez la facture ; les délais et modalités de retour figurent chez le marchand au moment de l'achat.
 
-<h3>ZHA ou Zigbee2MQTT avec une clé SONOFF ?</h3>
-<p>Les deux piles fonctionnent avec le ZBDongle-E. Choisissez-en une seule pour ce dongle : notre <a href="/domotique/home-assistant-zigbee2mqtt-ou-zha/">comparatif ZHA / Z2M</a> détaille les compromis.</p>
+### SONOFF ou un écosystème fermé ?
+
+Si vous voulez rester dans Home Assistant, privilégiez le Zigbee local. Un écosystème uniquement cloud rend la maison dépendante des serveurs du fabricant.
+
+### Faut-il un Raspberry Pi pour utiliser du SONOFF ?
+
+Non : Home Assistant Green ou un mini-PC conviennent aussi. Voir notre comparatif [Green vs Raspberry Pi 5](/domotique/home-assistant-green-vs-raspberry-pi-5/), et la fiche [Makeblock](/marque-makeblock/) si vous cherchez un robot éducatif plutôt que de la domotique.
+
+### ZHA ou Zigbee2MQTT avec une clé SONOFF ?
+
+Les deux piles fonctionnent avec le ZBDongle-E. Choisissez-en une seule pour ce dongle : notre [comparatif ZHA / Z2M](/domotique/home-assistant-zigbee2mqtt-ou-zha/) détaille les compromis.
 
 <h2 id="pour-conclure">Pour conclure</h2>
 <p>SONOFF reste la marque que nous citons en premier pour <strong>équiper une installation Home Assistant en Zigbee</strong> sans surpayer. Commencez par le dongle, ajoutez un capteur température par zone utile, puis des prises mesh si le signal faiblit. Pour la suite du parcours : <a href="/domotique/debuter-domotique-par-ou-commencer/">débuter en domotique</a>, <a href="/domotique/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027/">Matter, Thread, Zigbee ou Wi-Fi</a> et le hub <a href="/marques/">toutes nos marques</a>.</p>
@@ -125,3 +155,12 @@ faqSchema:
 <li><a href="/marque-raspberry-pi/">Raspberry Pi : notre avis</a></li>
 <li><a href="/domotique/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027/">Matter, Thread, Zigbee ou Wi-Fi en 2027</a></li>
 </ul>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">À lire aussi</h2>
+<div class="ac-grid">
+<a href="/domotique/meilleur-dongle-zigbee-home-assistant/"><img src="/images/products/sonoff-zbdongle-e.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Meilleur dongle Zigbee</h3></a>
+<a href="/domotique/capteur-temperature-zigbee/"><img src="/images/products/sonoff-snzb-02d.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Capteur température</h3></a>
+<a href="/marque-raspberry-pi/"><img src="/images/blog-thumbnails/raspberry-pi-3-vs-4-vs-5-comparatif-2026.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Raspberry Pi</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Restez sur le sujet</h3><p>Domotique locale, Zigbee et Home Assistant sur Robot Éducatif.</p></aside>

@@ -5,7 +5,7 @@ description: "Rilevatore intrusione mBot: ultrasuoni, soglia, LED e buzzer, cont
 updated: "30 ottobre 2026"
 heroImage: "/images/models/makeblock-mbot-mcore.webp"
 schemaUpdated: "2026-10-30"
-faqSchema: |
+faqSchema:
   - question: "Quale sensore usa il rilevatore?"
     answer: "Il sensore a ultrasuoni misura la distanza davanti al robot."
   - question: "Serve USB o Bluetooth?"
@@ -303,7 +303,7 @@ E se vuoi andare oltre in programmazione, Scratch/mBlock sono una porta d’ingr
 
 [mBot — Amazon.it](/go/az-it-2b788b17eb/)
 
-<h2 id="faq">Domande frequenti</h2>
+## Domande frequenti
 
 ### Quale sensore usa il rilevatore?
 
@@ -320,5 +320,14 @@ Modifica i centimetri nel blocco condizione; 3–5 cm vanno bene in laboratorio.
 <h2 id="conclusione">Conclusione</h2>
 <aside class="article-callout" role="note">
 <p><strong>In breve</strong></p>
-<p>Hai applicato <strong>variabili, condizioni e loop</strong> a un progetto credibile. Per la classe: <a href="/it/10-progetti-mbot-gratuiti-classe/">10 progetti mBot</a>. Robot: <a href="/go/az-it-2b788b17eb/" rel="sponsored nofollow noopener">mBot su Amazon.it</a>.</p>
+<p>Hai applicato <strong>variabili, condizioni e loop</strong> a un progetto credibile. Per la classe: <a href="/it/10-progetti-mbot-gratis-classe/">10 progetti mBot</a>. Robot: <a href="/go/az-it-2b788b17eb/" rel="sponsored nofollow noopener">mBot su Amazon.it</a>.</p>
 </aside>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Leggi anche</h2>
+<div class="ac-grid">
+<a href="/it/attivita-mbot-far-scorrere-testo/"><img src="/capture/activite-mbot-faire-defiler-un-texte/4/defilement-boucle-diminue-x.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Far scorrere testo</h3></a>
+<a href="/it/attivita-mbot-misurare-distanze/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Misurare distanze</h3></a>
+<a href="/it/marchio-makeblock/"><img src="/images/products/mbot2.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Marchio Makeblock</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Resta sul tema</h3><p>Attività mBot e guide Makeblock su Robot Éducatif.</p></aside>

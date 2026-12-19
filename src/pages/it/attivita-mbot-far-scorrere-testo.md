@@ -5,7 +5,7 @@ description: "Attività mBot: testo scorrevole su matrice LED — variabile X, l
 updated: "31 ottobre 2026"
 heroImage: "/images/models/makeblock-mbot-mcore.webp"
 schemaUpdated: "2026-10-31"
-faqSchema: |
+faqSchema:
   - question: "Che larghezza ha la matrice LED dell'mBot?"
     answer: "Spesso 5 colonne × 8 righe: una finestra mobile sul messaggio più largo."
   - question: "Perché serve la variabile X?"
@@ -24,6 +24,20 @@ Alcuni link di questa pagina sono di affiliazione. Se acquisti tramite questi li
 <figure class="gt-answer__media"><img src="/images/models/makeblock-mbot-mcore.webp" alt="mBot Makeblock con matrice LED" width="960" height="540" loading="eager" decoding="async" /></figure>
 </section>
 
+<section class="gt-points">
+<h2 id="punti-da-verificare">Punti da verificare</h2>
+<ul>
+<li>X di partenza spesso 15</li>
+<li>Passi ≈ lunghezza×5+15</li>
+<li>Testare senza accenti</li>
+</ul>
+</section>
+
+<article class="cmp-c">
+<div class="price">Prezzo del giorno · ottobre 2026 · link /go/</div>
+<h3>Makeblock mBot</h3>
+<p><a href="/go/az-it-2b788b17eb/" rel="sponsored nofollow noopener">mBot su Amazon.it</a></p>
+</article>
 
 Sul **mBot**, la **matrice LED** (spesso **5 colonne × 8 righe**) può mostrare lettere e simboli. Per creare l'illusione di un **banner scorrevole**, non «ruoti i pixel» a mano: **mostri lo stesso testo** più volte al secondo, ma ogni volta cambi la sua **posizione orizzontale** (spesso chiamata **`X`** in mBlock).
 
@@ -431,7 +445,7 @@ Ora puoi usare questo «motore di scorrimento» nei tuoi progetti (mostrare un p
 
 [mBot — prezzo del giorno su Amazon.it](/go/az-it-2b788b17eb/)
 
-<h2 id="faq">Domande frequenti</h2>
+## Domande frequenti
 
 ### Che larghezza ha la matrice LED dell'mBot?
 
@@ -450,3 +464,12 @@ Stima i passi per far uscire tutto il testo prima di ripetere il banner.
 <p><strong>In breve</strong></p>
 <p>Hai un «motore di scorrimento» riutilizzabile: fisso → loop X → ripetizioni con lunghezza×5+15. Prossimo passo: <a href="/it/attivita-mbot-misurare-distanze/">misurare distanze</a>. Robot: <a href="/go/az-it-2b788b17eb/" rel="sponsored nofollow noopener">mBot su Amazon.it</a>.</p>
 </aside>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Leggi anche</h2>
+<div class="ac-grid">
+<a href="/it/attivita-mbot-rilevatore-intrusione/"><img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Rilevatore intrusione</h3></a>
+<a href="/it/attivita-mbot-misurare-distanze/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Misurare distanze</h3></a>
+<a href="/it/creare-account-mblock/"><img src="/images/blog-thumbnails/premier-pas-avec-mblock-5.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Account mBlock</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Resta sul tema</h3><p>Matrice LED e tutorial mBot su Robot Éducatif.</p></aside>

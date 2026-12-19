@@ -318,22 +318,28 @@ Et si tu veux aller plus loin en programmation, Scratch/mBlock sont une très bo
 
 <p>Cette activité est l'une des plus parlantes pour comprendre <strong>variable + condition + boucle</strong> sur mBot : l'élève voit tout de suite si son seuil est trop sensible. En classe, fixez un couloir de test et imposez le test « mains hors champ » pendant la prise de référence. Pour enchaîner : <a href="/activite-mbot-mesurer-des-distances/">mesurer des distances</a> ou le <a href="/activite-mbot-faire-defiler-un-texte/">défilement sur la matrice LED</a>.</p>
 
-<h2 id="faq-detecteur-intrusion">Questions fréquentes</h2>
+## Questions fréquentes
 
-<h3>Comment fonctionne le détecteur d'intrusion avec le mBot ?</h3>
-<p>Le <strong>capteur à ultrasons</strong> mesure la distance devant le robot. Quand un objet entre dans la zone et dépasse le seuil choisi, le mBot déclenche une alerte : LED rouges, visage mécontent sur la matrice LED et un bip.</p>
+### Comment fonctionne le détecteur d'intrusion avec le mBot ?
 
-<h3>Quel capteur du mBot utiliser pour détecter une intrusion ?</h3>
-<p>Le capteur à ultrasons fourni avec le mBot. Pour des mesures stables, place le robot face à la zone à surveiller et évite les surfaces molles ou inclinées qui renvoient mal le son.</p>
+Le **capteur à ultrasons** mesure la distance devant le robot. Quand un objet entre dans la zone et dépasse le seuil choisi, le mBot déclenche une alerte : LED rouges, visage mécontent sur la matrice LED et un bip.
 
-<h3>Comment régler la distance de détection ?</h3>
-<p>En changeant la valeur du seuil dans la condition du programme — par exemple 3 cm puis 5 cm pour progresser sans tout réécrire.</p>
+### Quel capteur du mBot utiliser pour détecter une intrusion ?
 
-<h3>Peut-on compter les intrusions ?</h3>
-<p>Oui : une <strong>variable</strong> s'incrémente à chaque alerte et s'affiche sur la matrice LED. Ajoutez une pause d'une seconde après l'alarme pour ne pas compter plusieurs fois la même présence.</p>
+Le capteur à ultrasons fourni avec le mBot. Pour des mesures stables, place le robot face à la zone à surveiller et évite les surfaces molles ou inclinées qui renvoient mal le son.
 
-<h3>Faut-il le USB ou le Bluetooth pour cette activité ?</h3>
-<p>Le <strong>USB</strong> est recommandé pour téléverser et déboguer dans mBlock 5. Le Bluetooth suffit ensuite pour une démonstration sans fil une fois le programme chargé.</p>
+### Comment régler la distance de détection ?
 
-<h3>Cette activité convient-elle à la technologie au collège ?</h3>
-<p>Oui : elle illustre capteur, condition et boucle comme dans le guide <a href="/robots-technologie-college-guide/">robots en technologie</a>, avec une séance courte et un résultat visible.</p>
+En changeant la valeur du seuil dans la condition du programme — par exemple 3 cm puis 5 cm pour progresser sans tout réécrire.
+
+### Peut-on compter les intrusions ?
+
+Oui : une **variable** s'incrémente à chaque alerte et s'affiche sur la matrice LED. Ajoutez une pause d'une seconde après l'alarme pour ne pas compter plusieurs fois la même présence.
+
+### Faut-il le USB ou le Bluetooth pour cette activité ?
+
+Le **USB** est recommandé pour téléverser et déboguer dans mBlock 5. Le Bluetooth suffit ensuite pour une démonstration sans fil une fois le programme chargé.
+
+### Cette activité convient-elle à la technologie au collège ?
+
+Oui : elle illustre capteur, condition et boucle comme dans le guide [robots en technologie](/robots-technologie-college-guide/), avec une séance courte et un résultat visible.
