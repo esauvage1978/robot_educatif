@@ -179,9 +179,9 @@ except ValueError as e:
 
 ## Amazon (partenaire)
 
-- Python ligne de commande
+Pour aller au-delà de la bibliothèque standard, des livres sur **argparse** ou la ligne de commande Python restent optionnels : l’essentiel est de tester `agenda add`, `list` et `remove` depuis le terminal avant la [partie 6 — livraison](/projet-inter-agenda-6-livraison-extensions/). Le [cahier des charges](/projet-inter-agenda-1-cahier-des-charges/) rappelle les commandes minimales à couvrir.
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Suivez les étapes dans l’ordre, testez chaque modification, puis explorez les liens ci-dessous pour aller plus loin sans vous disperser.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Une fois les sous-commandes argparse reliées à <code>service</code> (sans logique métier dans <code>cli.py</code>), lancez trois scénarios manuels : ajout, liste sur une plage de dates, suppression par id invalide. Enchaînez ensuite vers l’emballage du package en [partie 6](/projet-inter-agenda-6-livraison-extensions/).</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">À qui s'adresse ce tutoriel ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ce guide s'adresse aux débutants ou intermédiaires qui suivent Agenda Python CLI (5/6) : argparse et ligne commande étape par étape sur le site Robot Éducatif.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Faut-il tout installer d'un coup ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Non : validez chaque étape (fichier de test, montage ou automatisation) avant de passer à la suite.</p></div></details>

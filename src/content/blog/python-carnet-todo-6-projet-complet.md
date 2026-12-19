@@ -60,7 +60,15 @@ N’oublie pas `import json` dans le fichier qui définit `charger_securise`.
 - `todo.py` — tout en un pour débuter  
 - ou `todo/` avec `storage.py`, `model.py`, `cli.py`
 
-## 3. Checklist
+## 3. Test manuel rapide (avant de coder des extensions)
+
+1. Supprimez `taches.json` (ou chemin de test), lancez le script : un fichier neuf apparaît au premier **ajout**.
+2. Ajoutez deux tâches, quittez, relancez : les titres et `prochain_id` sont identiques.
+3. Tentez un **id invalide** à la suppression : message clair, pas de traceback.
+4. Collez un caractère accentué dans un titre, sauvegardez, rouvrez le JSON : l’accent est lisible (`ensure_ascii=False`).
+5. Option **terminer** sans erreur : la boucle menu se ferme proprement.
+
+## 4. Checklist
 
 - [ ] UTF-8 partout.
 - [ ] `ensure_ascii=False` au dump.
@@ -68,7 +76,7 @@ N’oublie pas `import json` dans le fichier qui définit `charger_securise`.
 - [ ] Erreurs `int(input)` gérées.
 - [ ] Message si fichier créé au premier lancement.
 
-## 4. Extensions
+## 5. Extensions
 
 - **Priorité** : `1` à `3` dans chaque tâche, tri à l’affichage.
 - **Date d’échéance** : chaîne ISO `2026-04-01` (pas besoin de module au début).
@@ -84,4 +92,4 @@ N’oublie pas `import json` dans le fichier qui définit `charger_securise`.
 
 ## Amazon (partenaire)
 
-- Python 3 — manuels et projets
+Des recueils de **projets Python 3** ou guides CLI complètent la pratique, mais la série [Carnet Todo](/programmation/carnet-todo/) est autonome. Pour un second projet console du même niveau, enchaînez [Pendu](/programmation/pendu/) ou [Puissance 4](/programmation/puissance-4/).

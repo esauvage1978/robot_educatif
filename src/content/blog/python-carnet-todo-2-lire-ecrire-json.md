@@ -64,6 +64,24 @@ def sauvegarder(chemin: Path, data):
 - **JSON mal formé** : `json.JSONDecodeError` — tu peux afficher un message et repartir d’une base vide ([try/except](/python-erreurs-debogage/)).
 - **Fichier verrouillé** ou disque plein : rare en exercice ; à garder en tête.
 
+## 3 bis. `charger_securise` (fichier absent ou corrompu)
+
+Pour le menu CLI des parties suivantes, centralisez la lecture :
+
+```python
+def charger_securise(chemin: Path) -> dict:
+    if not chemin.exists():
+        return {"prochain_id": 1, "taches": []}
+    try:
+        with chemin.open("r", encoding="utf-8") as f:
+            return json.load(f)
+    except json.JSONDecodeError:
+        print("Fichier JSON illisible — nouvelle liste vide (sauvegarde l’ancien si besoin).")
+        return {"prochain_id": 1, "taches": []}
+```
+
+Vous évitez qu’un `taches.json` édité à la main fasse planter tout le programme au démarrage.
+
 ## 4. pathlib (optionnel mais propre)
 
 `Path("taches.json")` évite de mélanger les slash Windows/Unix ; `chemin.exists()` est explicite.
@@ -78,6 +96,15 @@ def sauvegarder(chemin: Path, data):
 
 [Partie 3 — Modèle de données : ajouter une tâche, incrémenter l’id](/python-carnet-todo-3-modele-donnees/).
 
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Points clés</h2>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">UTF-8</h3><p class="gt-point__text"><code>encoding="utf-8"</code> à l’ouverture en lecture et écriture.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Fichier absent</h3><p class="gt-point__text">Structure vide avec <code>prochain_id: 1</code> sans lever d’erreur.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">JSON invalide</h3><p class="gt-point__text"><code>charger_securise</code> + message utilisateur plutôt qu’un crash.</p></div>
+</div>
+</section>
+
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Deux fonctions <code>charger</code> et <code>sauvegarder</code> suffisent pour toute la série Carnet Todo : testez-les avant d’ajouter le menu en partie 4.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Fichier absent ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Retournez prochain_id 1 et taches vide.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">ensure_ascii et indent ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Accents conservés et JSON indenté pour la lecture.</p></div></details>
@@ -85,4 +112,4 @@ def sauvegarder(chemin: Path, data):
 
 ## Amazon (partenaire)
 
-- Python fichiers et données
+Les manuels « Python et données » ou JSON approfondissent le sujet, mais le [hub Carnet Todo](/programmation/carnet-todo/) et la leçon [fichiers texte](/python-fichiers-texte/) couvrent déjà l’essentiel pour ce projet. Un PC avec Python 3.10+ suffit ; aucun robot n’est nécessaire.

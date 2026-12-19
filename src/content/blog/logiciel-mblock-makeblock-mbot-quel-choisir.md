@@ -82,6 +82,10 @@ Sans **bonne configuration**, les blocs **moteurs** ou **capteurs** du **mBot** 
 
 Pour un atelier **robot Makeblock**, on part presque toujours de **mBlock**, pas de Scratch seul.
 
+## Connexion robot qui échoue ? Où chercher
+
+Si le **robot n’apparaît pas**, si le **téléversement** s’arrête à mi-chemin ou si le **Bluetooth** se déconnecte en boucle, ne changez pas encore de logiciel : la cause est presque toujours **pilote USB**, **mode Upload / Live**, pile faible ou **appareil mBot non ajouté** dans mBlock. Commencez par le câble **USB** et le guide [premiers pas avec mBlock 5](/premier-pas-avec-mblock-5/) ; pour les erreurs radio ou navigateur, suivez [dépannage Bluetooth / mBlock](/mblock-bluetooth-erreurs-frequentes-depannage/). L’installation Windows (CH340, UAC, SmartScreen) est détaillée dans [installer mBlock 5 sous Windows](/installer-mblock-5-sous-windows-10/) et le fil [télécharger mBlock 5](/telecharger-mblock-5-gratuit-guide-2026/) ; si les blocs moteurs manquent, vérifiez [installer les blocs du mBot](/installer-les-blocs-du-mbot/) avant de repasser à Scratch.
+
 ## En résumé
 
 Installez l’**application** sur la machine principale du projet robot ; gardez le **Web** pour les postes verrouillés ou les démos rapides ; n’ouvrez le **Python** que quand la **logique des blocs** est solide. Le logiciel n’est qu’un outil : le **projet** et la **compréhension** restent au centre — complétez avec [mBlock ou Scratch ?](/mblock-vs-scratch-lequel-choisir/) quand la question se pose encore.
