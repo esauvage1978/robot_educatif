@@ -31,8 +31,24 @@ const guide = {
 	productsTitle: '',
 	productsIntro: '',
 	products: [],
-	faqTitle: '',
-	faq: [],
+	faqTitle: 'Questions readers ask about robot vacuums',
+	faq: [
+		{
+			question: 'Is a Wi-Fi robot without Home Assistant a mistake?',
+			answerHtml:
+				'<p>Not if you have no smart-home hub yet. Once you want Zigbee automations, an officially integrated brand (e.g. Roborock) avoids another cloud silo.</p>',
+		},
+		{
+			question: 'LiDAR or camera for a cluttered living room?',
+			answerHtml:
+				'<p>LiDAR handles low obstacles and rugs more predictably; budget camera bots can work on simple layouts — see our navigation guide.</p>',
+		},
+		{
+			question: 'What is the best LiDAR robot under about $200 for US buyers?',
+			answerHtml:
+				'<p>We shortlist the Roborock Q7 M5 for mapping, suction class and official Home Assistant support — confirm price on Amazon.com before checkout.</p>',
+		},
+	],
 	readAlsoTitle: '',
 	readAlso: [],
 };
@@ -43,7 +59,7 @@ const guide = {
 	{title}
 	{description}
 	pubDate={new Date('2026-10-23')}
-	updatedDate={new Date('2026-11-18')}
+	updatedDate={new Date('2026-12-19')}
 	{articleSlug}
 	{articlePath}
 	lang="en"
@@ -52,43 +68,178 @@ const guide = {
 	proseExtraClass="gt-prose--rxm-host"
 >
 	<p>
+		Some links are affiliate links. We may earn a commission at no extra cost to you.
+	</p>
+
+	<nav class="breadcrumb" aria-label="Breadcrumb">
+		<a href="/en/">Home</a> · <a href="/en/smart-home/">Smart home</a> · Robot vacuums
+	</nav>
+
+	<section class="gt-answer">
+		<div class="gt-answer__body">
+			<h2 id="cat-answer">The answer in 30 seconds</h2>
+			<p>
+				<strong>Default path:</strong> LiDAR robot from a <strong>Home Assistant–friendly brand</strong> (Roborock first).{' '}
+				<strong>Budget under ~$200:</strong>{' '}
+				<a href="/go/az-us-4112b3ef12/">Roborock Q7 M5 on Amazon.com</a> — Checked on 19/12/2026.
+			</p>
+		</div>
+		<figure class="gt-answer__media">
+			<img
+				src="/images/blog-thumbnails/domotique-hub.png"
+				alt="Robot vacuum hub"
+				width="1200"
+				height="800"
+				loading="eager"
+				decoding="async"
+			/>
+		</figure>
+	</section>
+
+	<section class="gt-points">
+		<h2 id="points">Three buying criteria</h2>
+		<ul>
+			<li><strong>Navigation:</strong> LiDAR beats random bounce at comparable prices.</li>
+			<li><strong>Mop tier:</strong> expect drag pads under $200, not self-washing docks.</li>
+			<li><strong>Home Assistant:</strong> prefer official integrations when you already run a hub.</li>
+			<li><strong>US listing:</strong> use <code>/go/az-us-</code> links and read the exact SKU.</li>
+			<li><strong>Server first?</strong> See <a href={withBase('/en/smart-home/getting-started-guides/')}>getting started</a>.</li>
+		</ul>
+	</section>
+
+	<p>
 		A robot vacuum cleaner can be purchased on three criteria: navigation, washing system and integration with your smart home.
 		Our guides review these three points, manufacturers' sheets and Home Assistant documentation to support.
 	</p>
+	<p>
+		This hub does not replace the deep dives: open the under-$200 comparison when you are price-capped, the Home Assistant compatibility article when you already run a hub, and the navigation explainer when a retailer advertises “smart mapping” without saying LiDAR. Return here when you need a single map of those articles — not when you need firmware-level troubleshooting (see diagnostic guides if the entity goes unavailable).
+	</p>
+	<p>
+		US readers should treat every amount as a snapshot. Robot makers rename SKUs frequently; a Q7 M5 bundle with extra mop pads is still a Q7 class machine, but filters and return policies differ. Checked-on dates in our product box refer to the listing we used while editing, not a live price API.
+	</p>
+	<p>
+		If you are new to robot vacuums, read navigation before mop marketing: a drag pad helps daily grit on hard floors but will not rescue high-pile carpet. Pair your purchase with realistic prep — cables off the floor, thresholds taped where needed — so LiDAR mapping succeeds on the first training run. Re-run mapping after moving large furniture.
+	</p>
 
-	<h2>The essentials in a picture</h2>
-	<table>
-		<thead>
-			<tr><th>Guide</th><th>The issue dealt with</th><th>Our short answer</th></tr>
-		</thead>
-		<tbody>
-			<tr>
-				<td><a href={withBase('/en/smart-home/robot-vacuum-under-200/')}>Robot vacuum cleaner for less than 200</a></td>
-				<td>What a low budget model</td>
-				<td>Roborock Q7 M5 (LiDAR, 4200 Pa according to manufacturer)</td>
-			</tr>
-			<tr>
-				<td><a href={withBase('/en/smart-home/robot-vacuum-home-assistant/')}>Compatible Robots Home Assistant</a></td>
-				<td>which brands integrate, on-premises or in the cloud</td>
-				<td>Roborock (official integration, local piloting)</td>
-			</tr>
-			<tr>
-				<td><a href={withBase('/en/smart-home/robot-vacuum-navigation-lidar-camera-gyro/')}>LiDAR, camera or gyroscope</a></td>
-				<td>What Navigation</td>
-				<td>the LiDAR</td>
-			</tr>
-			<tr>
-				<td><a href={withBase('/en/smart-home/robot-vacuum-mop-self-cleaning-dock/')}>Robot Washer: Mops and Stations</a></td>
-				<td>What a washing system</td>
-				<td>Rotary mops with automatic lifting</td>
-			</tr>
-		</tbody>
-	</table>
+	<nav class="page-toc" aria-label="Table of contents">
+		<p><strong>On this page</strong></p>
+		<ol>
+			<li><a href="#lessentiel-en-un-tableau">Guide table</a></li>
+			<li><a href="#notre-meilleur-choix">Our best pick</a></li>
+			<li><a href="#guides-connexes">Related guides</a></li>
+			<li><a href="#gt-faq-title">FAQ</a></li>
+		</ol>
+	</nav>
 
-	<h2>Our best choice</h2>
+	<h2 id="lessentiel-en-un-tableau">The essentials in a picture</h2>
+	<div class="tableau empile">
+		<table>
+			<thead>
+				<tr><th scope="col">Guide</th><th scope="col">The issue dealt with</th><th scope="col">Our short answer</th></tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td data-label="Guide">
+						<span class="td-val"><a href={withBase('/en/smart-home/robot-vacuum-under-200/')}>Robot vacuum cleaner for less than 200</a></span>
+					</td>
+					<td data-label="The issue dealt with"><span class="td-val">What a low budget model</span></td>
+					<td data-label="Our short answer"><span class="td-val">Roborock Q7 M5 (LiDAR, 4200 Pa according to manufacturer)</span></td>
+				</tr>
+				<tr>
+					<td data-label="Guide">
+						<span class="td-val"><a href={withBase('/en/smart-home/robot-vacuum-home-assistant/')}>Compatible Robots Home Assistant</a></span>
+					</td>
+					<td data-label="The issue dealt with"><span class="td-val">which brands integrate, on-premises or in the cloud</span></td>
+					<td data-label="Our short answer"><span class="td-val">Roborock (official integration, local piloting)</span></td>
+				</tr>
+				<tr>
+					<td data-label="Guide">
+						<span class="td-val"><a href={withBase('/en/smart-home/robot-vacuum-navigation-lidar-camera-gyro/')}>LiDAR, camera or gyroscope</a></span>
+					</td>
+					<td data-label="The issue dealt with"><span class="td-val">What Navigation</span></td>
+					<td data-label="Our short answer"><span class="td-val">the LiDAR</span></td>
+				</tr>
+				<tr>
+					<td data-label="Guide">
+						<span class="td-val"><a href={withBase('/en/smart-home/robot-vacuum-mop-self-cleaning-dock/')}>Robot Washer: Mops and Stations</a></span>
+					</td>
+					<td data-label="The issue dealt with"><span class="td-val">What a washing system</span></td>
+					<td data-label="Our short answer"><span class="td-val">Rotary mops with automatic lifting</span></td>
+				</tr>
+			</tbody>
+		</table>
+	</div>
+
+	<h2 id="notre-meilleur-choix">Our best choice</h2>
 	<p>
 		<strong>A LiDAR navigation robot from a brand officially integrated into Home Assistant, such as Roborock.</strong> On a budget, it is
 		the <a href={withBase('/en/smart-home/robot-vacuum-under-200/')}>Roborock Q7 M5</a>. No smart home server yet? See the section{' '}
 		<a href={withBase('/en/smart-home/getting-started-guides/')}>Start</a>.
 	</p>
+
+	<article class="product-box">
+		<div class="product-badge">Roborock</div>
+		<h3 class="product-title">Q7 M5</h3>
+		<p class="product-desc">LiDAR hub pick under ~$200 — official Home Assistant path.</p>
+		<div class="product-stage">
+			<a href="/go/az-us-4112b3ef12/"><img src="/images/products/roborock-q7-m5.webp" alt="Roborock Q7 M5" width="600" height="600" loading="lazy" decoding="async" /></a>
+		</div>
+		<div class="product-price">
+			<span class="product-price-value">$199.99</span>
+			<span class="product-price-kicker">Amazon.com</span>
+			<span class="product-price-date">Checked on 19/12/2026</span>
+		</div>
+		<div class="product-cta-group">
+			<a class="cta amazon" href="/go/az-us-4112b3ef12/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a>
+		</div>
+	</article>
+
+	<h2 id="guides-connexes">Related robot vacuum guides</h2>
+	<ul>
+		<li>
+			<strong>Budget</strong>: <a href={withBase('/en/smart-home/robot-vacuum-under-200/')}>robot vacuum under $200</a> (LiDAR, suction, basic mop).
+		</li>
+		<li>
+			<strong>Integration</strong>:{' '}
+			<a href={withBase('/en/smart-home/robot-vacuum-home-assistant/')}>brands compatible with Home Assistant</a>.
+		</li>
+		<li>
+			<strong>Navigation</strong>:{' '}
+			<a href={withBase('/en/smart-home/robot-vacuum-navigation-lidar-camera-gyro/')}>LiDAR, camera or gyroscope</a>.
+		</li>
+		<li>
+			<strong>Mopping</strong>: <a href={withBase('/en/smart-home/robot-vacuum-mop-self-cleaning-dock/')}>mops and self-cleaning docks</a>.
+		</li>
+	</ul>
+
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+		<p>
+			Start with <strong>LiDAR</strong> and an <strong>integration you will actually use</strong>. If Home Assistant is already on your Pi or Green box,
+			shortlist Roborock before novelty brands with unclear entity support.
+		</p>
+	</section>
+
+	<section class="gt-faq">
+		<h2 id="gt-faq-title">Questions readers ask</h2>
+		<details class="gt-fold gt-fold--faq">
+			<summary>Is a Wi-Fi robot without Home Assistant a mistake?</summary>
+			<p>
+				Not without a hub. Once automations matter, pick a brand with an official HA integration to limit cloud silos.
+			</p>
+		</details>
+		<details class="gt-fold gt-fold--faq">
+			<summary>LiDAR or camera for a cluttered living room?</summary>
+			<p>
+				Prefer <strong>LiDAR</strong> for rugs and chair legs — see our{' '}
+				<a href={withBase('/en/smart-home/robot-vacuum-navigation-lidar-camera-gyro/')}>navigation guide</a>.
+			</p>
+		</details>
+		<details class="gt-fold gt-fold--faq">
+			<summary>What is the best LiDAR robot under about $200 for US buyers?</summary>
+			<p>
+				<strong>Roborock Q7 M5</strong> — <a href="/go/az-us-4112b3ef12/">Amazon.com</a>, Checked on 19/12/2026.
+			</p>
+		</details>
+	</section>
 </GuideArticleLayout>

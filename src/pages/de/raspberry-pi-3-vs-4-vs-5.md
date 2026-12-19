@@ -2,8 +2,53 @@
 layout: ../../layouts/DePost.astro
 title: "Raspberry Pi 3 vs 4 vs 5: welchen 2026 kaufen?"
 description: "Raspberry Pi 3 Model B, Pi 4 Model B und Pi 5 im Vergleich: CPU, RAM, USB, Ethernet, PCIe und Stromversorgung. Datentabelle und eine klare Empfehlung für jeden Einsatz."
-updated: "22. Oktober 2026"
+updated: "19. Dezember 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/illustrations/raspberry-pi-3-vs-4-vs-5-comparatif-2026.webp"
+faqSchema:
+  - question: "Lohnt 2026 noch ein Raspberry Pi 3?"
+    answer: "Nur bei Weiterverwendung oder sehr leichten GPIO-Skripten. Neu kaufen: Pi 4 oder Pi 5 wegen USB 3 und RAM."
+  - question: "Pi 4 oder Pi 5 für Home Assistant?"
+    answer: "Pi 5 mit 4 GB und Zigbee-Stick als DIY-Weg; Home Assistant Green als fertige Alternative."
+  - question: "Wo kaufen Leser in DE einen Pi 5?"
+    answer: "Offizielle Händler oder Amazon.de über /go/ — Revision und Zubehör prüfen."
 ---
+
+Einige Links sind Partnerlinks. Wir können eine Provision erhalten, ohne Mehrkosten für Sie.
+
+<nav class="breadcrumb" aria-label="Brotkrumen"><a href="/de/">Start</a> · <a href="/de/vergleiche/">Vergleiche</a> · Raspberry Pi 3 vs 4 vs 5</nav>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">Die Antwort in 30 Sekunden</h2>
+<p><strong>Nur Weiterverwenden:</strong> Pi 3. <strong>Preis/Leistung Server:</strong> Pi 4 (4 GB+). <strong>CPU, PCIe, 16 GB:</strong> Pi 5 mit Kühlung und 27-W-Netzteil.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/raspberry-pi-3-vs-4-vs-5-comparatif-2026.webp" alt="Raspberry Pi im Vergleich" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Was zwischen den Generationen wechselt</h2>
+<ul>
+<li><strong>USB und Ethernet:</strong> Pi 4/5 bringen USB 3 und echtes Gigabit.</li>
+<li><strong>RAM:</strong> Pi 3 stoppt bei 1 GB; Pi 5 bis 16 GB.</li>
+<li><strong>PCIe:</strong> nur Pi 5 — NVMe will Kühlung und Netzteil.</li>
+<li><strong>Wärme:</strong> Pi 5 braucht aktive Kühlung.</li>
+<li><strong>Amazon.de:</strong> <a href="/go/az-de-eac07b1bad/">Pi 5 8 GB</a> — Stand 19/12/2026.</li>
+</ul>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Empfohlene Neukauf-Platine</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Raspberry Pi</b></div>
+<div><h3 class="pname">Raspberry Pi 5 (8 GB)</h3></div>
+<div class="cmp-body">
+<a href="/go/az-de-eac07b1bad/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/raspberry-pi-5-8gb.webp" alt="Raspberry Pi 5 8 GB" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Cortex-A76, PCIe</li><li>Home Assistant, Desktop, Teen-Linux</li></ul><p><strong>−</strong></p><ul><li>Nur Platine — Netzteil, Gehäuse, microSD extra</li><li>Heizt ohne Kühler</li></ul><p><strong>Hauptnachteil:</strong> Gesamtbudget höher als Pi 4.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>Tagespreis</b></span><span class="when">Stand 19/12/2026</span><a class="cta v" href="/go/az-de-eac07b1bad/" rel="sponsored nofollow noopener" target="_blank">Amazon.de</a></div>
+</article></div></div>
+</section>
 
 Zwischen **[Raspberry Pi](/de/marke-raspberry-pi/) 3 Model B**, **Pi 4 Model B** und **Pi 5** liegt nicht nur ein Preisunterschied: **USB 3**, **echtes Gigabit-Ethernet**, **zwei Bildschirmausgänge**, dann **PCIe** und bis zu **16 GB RAM** beim Pi 5 verändern, was ein Projekt leisten kann. Die Daten stammen von den offiziellen Produktseiten von Raspberry Pi ([Pi 3 B](https://www.raspberrypi.com/products/raspberry-pi-3-model-b/), [Pi 4 B](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/), [Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/)).
 
@@ -108,3 +153,15 @@ Die Preise für Raspberry Pi schwanken oft (Lagerbestand, Händlermargen, Mehrwe
 Raspberry Pi führt seine zugelassenen Händler Land für Land auf der [offiziellen Händlerseite](https://www.raspberrypi.com/resellers/). Achten Sie beim offiziellen Netzteil auf die Version mit **EU-Stecker**.
 
 **Kurz gesagt:** Pi 3 = die historische Referenz, heute knapp bemessen; Pi 4 = der beste Kompromiss für Netzwerk und USB; Pi 5 = höchste Leistung und meiste RAM, auf Kosten von Wärme und Preis.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p><strong>Pi 5</strong> bei Headroom für Home Assistant, Container oder Teen-Workstation. <strong>Pi 4</strong> wenn I/O und Netzwerk im Vordergrund stehen. <strong>Pi 3</strong> nur für GPIO, das Sie schon besitzen.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">Häufige Fragen</h2>
+<details class="gt-fold gt-fold--faq"><summary>Pi 3 2026 noch kaufen?</summary><p>Nur Weiterverwendung oder leichte Skripte. Neu: Pi 4 oder Pi 5.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Pi 4 oder Pi 5 für Home Assistant?</summary><p>Pi 5 4 GB + Zigbee-Stick DIY; <a href="/de/smart-home/home-assistant-green-vs-raspberry-pi-5/">Green</a> weniger Tuning.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Pi 5 auf Amazon.de?</summary><p><a href="/go/az-de-eac07b1bad/">Listing</a> oder <a href="https://www.raspberrypi.com/resellers/">Händler</a>.</p></details>
+</section>

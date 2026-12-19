@@ -2,14 +2,57 @@
 layout: ../../../layouts/EsPost.astro
 title: "Robot aspirador por menos de 200 €: selección 2026"
 description: "Mejores robots aspiradores baratos 2026: Roborock Q7 M5, Dreame D9 Max Gen 2, Xiaomi S40C. LiDAR, autonomía y Home Assistant comparados."
-updated: "2 de noviembre de 2026"
+updated: "19 de diciembre de 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/products/roborock-q7-m5.webp"
 shareTitle: "Robots aspiradores por menos de 200 €"
 shareDescription: "Top 3 con LiDAR, precios honestos bajo 200 € y enlaces de compra equilibrados."
+faqSchema:
+  - question: "¿Mejor robot LiDAR por menos de 200 € en 2026?"
+    answer: "Roborock Q7 M5 por mapa, succión e integración oficial en Home Assistant."
+  - question: "¿LiDAR merece la pena bajo 200 €?"
+    answer: "Sí — evita navegación aleatoria."
+  - question: "¿Q7 M5 con Home Assistant?"
+    answer: "Sí vía integración Roborock oficial tras configuración."
 ---
 
 <nav class="breadcrumb" aria-label="Miga de pan"><a href="/es/domotica/">Domótica</a> · Robots &lt; 200 €</nav>
 
-**Respuesta directa (noviembre 2026)** — Por **menos de 200 €** en promoción puedes exigir **LiDAR** (mapa fiable) y app estable. Nuestra elección habitual es el **Roborock Q7 M5** (~140–190 €); **Dreame D9 Max Gen 2** y **Xiaomi S40C** compiten si el stock y el precio del día lo permiten.
+Algunos enlaces son de afiliado. Podemos percibir comisión sin coste extra.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">La respuesta en 30 segundos</h2>
+<p><strong>LiDAR bajo ~200 €:</strong> <strong>Roborock Q7 M5</strong> (<a href="/go/az-es-580f2f2514/">Amazon.es</a>). <strong>Alternativa:</strong> Dreame D9 Max Gen 2. <strong>LiDAR ajustado:</strong> Xiaomi S40C — confirma Home Assistant.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/roborock-q7-m5.webp" alt="Roborock Q7 M5" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Qué comprobar bajo 200 €</h2>
+<ul>
+<li><strong>Navegación:</strong> solo LiDAR.</li>
+<li><strong>Succión:</strong> ~3000 Pa mínimo.</li>
+<li><strong>Home Assistant:</strong> Roborock oficial frente a Dreame comunidad.</li>
+<li><strong>Fregado:</strong> mopa básica, sin base carísima.</li>
+<li><strong>Precio:</strong> <a href="/go/az-es-580f2f2514/">ficha del día</a> — relevé 19/12/2026.</li>
+</ul>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Selección de un vistazo</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Roborock</b></div>
+<div><h3 class="pname">Q7 M5</h3></div>
+<div class="cmp-body">
+<a href="/go/az-es-580f2f2514/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/roborock-q7-m5.webp" alt="Q7 M5" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>LiDAR, ~4200 Pa, fregado básico</li><li>Home Assistant oficial</li></ul><p><strong>−</strong></p><ul><li>Sin autovaciado</li></ul><p><strong>Principal defecto:</strong> Vaciar depósito a mano.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>140–190 €</b></span><span class="when">Relevé 19/12/2026</span><a class="cta v" href="/go/az-es-580f2f2514/" rel="sponsored nofollow noopener" target="_blank">Amazon.es</a></div>
+</article></div></div>
+</section>
+
+**Contexto** — Por **menos de 200 €** en promoción puedes exigir **LiDAR** (mapa fiable) y app estable. Nuestra elección habitual es el **Roborock Q7 M5** (~140–190 €); **Dreame D9 Max Gen 2** y **Xiaomi S40C** compiten si el stock y el precio del día lo permiten.
 
 En 2026 es posible un **robot aspirador competente por menos de 200 €**, con LiDAR y app. Esta guía forma parte del [hub domótica](/es/domotica/) junto a [navegación LiDAR vs cámara](/es/domotica/robot-aspirador-navegacion-lidar/) y [robots en Home Assistant](/es/domotica/robot-aspirador-home-assistant/).
 
@@ -143,18 +186,16 @@ Frecuencia: 2–3×/semana sin mascotas; diario con un animal.
 
 Bases con **autovaciado** (Qrevo S5V, L10s Ultra Gen 2): vaciar el depósito cada ~60 días en lugar de 2× por semana.
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+<p><strong>Roborock Q7 M5</strong> si quieres LiDAR, app sólida y Home Assistant oficial. Dreame o Xiaomi solo tras confirmar integración y SKU.</p>
+</section>
 
-**¿Aspirar vs fregar?** Aspirar quita polvo y pelo; fregar pasa mopa húmeda. A &lt;200 € el fregado es básico.
-
-**¿Sustituye el aspirador de mano?** En torno al 80 % del suelo; sofá y rincones siguen necesitando aspirador manual.
-
-**¿Programar por habitación?** Sí con app Roborock cuando el mapa está guardado.
-
-**¿Un solo enlace de compra para tres modelos?** No: cada fila del Top 3 tiene su búsqueda o ficha Amazon — compara precio y garantía el día de la compra.
-
----
-
-*Enlaces Amazon.es con tag roboteducat07-21. Precios orientativos, noviembre 2026.*
+<section class="gt-faq">
+<h2 id="gt-faq-title">Preguntas frecuentes</h2>
+<details class="gt-fold gt-fold--faq"><summary>¿Mejor LiDAR bajo 200 €?</summary><p><strong>Roborock Q7 M5</strong> — <a href="/go/az-es-580f2f2514/">Amazon.es</a>.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>¿LiDAR bajo 200 €?</summary><p>Sí — evita robots aleatorios.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>¿Q7 M5 y Home Assistant?</summary><p>Sí, <a href="https://www.home-assistant.io/integrations/roborock/">integración Roborock</a>.</p></details>
+</section>
 
 [Todas las guías](/es/domotica/)

@@ -5,9 +5,66 @@ pubDate: 2026-10-18T00:00:00Z
 category: "robots-aspirateurs"
 products: ["roborock-q7-m5"]
 priority: 10
+faqSchema:
+  - question: "Quelle différence entre aspirer et laver à moins de 200 € ?"
+    answer: "L’aspiration enlève poussière et poils ; le lavage est une serpillière traînée basique, sans frottement fort."
+  - question: "Un robot remplace-t-il l’aspirateur classique ?"
+    answer: "Pour 80 % du sol oui ; canapé, voiture et recoins étroits restent au balai ou aspirateur main."
+  - question: "Faut-il le LiDAR sous 200 € ?"
+    answer: "Oui : exigez le LiDAR pour éviter la navigation aléatoire sur cette tranche de prix."
 ---
 
 import ProductBox from '../../components/ProductBox.astro';
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Sous <strong>200 €</strong> en 2026, visez au minimum le <strong>LiDAR</strong> : notre choix est le <strong>Roborock Q7 M5</strong> (140–240 €, octobre 2026), avec 4200 Pa et intégration Home Assistant. Alternative : Dreame D9 Max Gen 2 ou Xiaomi S40C si stock — toujours avec LiDAR, pas de navigation aléatoire.</p>
+</div><div class="ans-i"><img src="/images/products/roborock-q7-m5.webp" alt="Roborock Q7 M5" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant d’acheter</h2>
+<p class="gt-section-intro">Robot aspirateur pas cher : trois critères qui évitent l’achat inutile ou incompatible domotique.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Navigation</h3><p class="gt-point__text">LiDAR obligatoire sous 200 € — refusez le simple gyroscope ou l’aléatoire.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Aspiration</h3><p class="gt-point__text">3000 Pa minimum ; 4000 Pa et plus pour poils et moquette fine.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Home Assistant</h3><p class="gt-point__text">Roborock Q7 M5 : intégration native ; autres marques à vérifier sur la page compatibilité HA.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Notre sélection en un coup d’œil</h2>
+<div class="rx"><div class="cmp">
+<article class="cmp-c v">
+<div class="brand"><b>Roborock</b></div>
+<div><h3 class="pname">Q7 M5</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-1caf5599f8/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/roborock-q7-m5.webp" alt="Q7 M5" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>LiDAR, 4200 Pa, lavage basique</li><li>Home Assistant officiel</li></ul><p><strong>−</strong></p><ul><li>Pas de station auto-vidage</li></ul><p><strong>Principal défaut :</strong> Vidage manuel du réservoir toutes les semaines.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>140–240 €</b></span><span class="when">Prix octobre 2026</span><a class="cta v" href="/go/az-fr-1caf5599f8/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a> </div>
+</article>
+<article class="cmp-c v">
+<div class="brand"><b>Dreame</b></div>
+<div><h3 class="pname">D9 Max Gen 2</h3></div>
+<div class="cmp-body">
+<img src="/images/products/roborock-q7-m5.webp" alt="Robot Dreame D9 Max Gen 2" width="600" height="600" loading="lazy" decoding="async" />
+<div class="feat"><p><strong>+</strong></p><ul><li>LiDAR, 4000 Pa</li><li>App Dreamehome FR</li></ul><p><strong>−</strong></p><ul><li>Stock variable en France</li><li>HA communautaire</li></ul><p><strong>Principal défaut :</strong> Disponibilité moins stable que Roborock.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>150–180 €</b></span><span class="when">Prix octobre 2026</span></div>
+</article>
+<article class="cmp-c v">
+<div class="brand"><b>Xiaomi</b></div>
+<div><h3 class="pname">S40C</h3></div>
+<div class="cmp-body">
+<img src="/images/products/roborock-q7-m5.webp" alt="Xiaomi S40C" width="600" height="600" loading="lazy" decoding="async" />
+<div class="feat"><p><strong>+</strong></p><ul><li>LiDAR le moins cher de la sélection</li></ul><p><strong>−</strong></p><ul><li>3000 Pa, sans lavage</li><li>HA à vérifier</li></ul><p><strong>Principal défaut :</strong> Moquette épaisse et gros poils moins bien gérés.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>130–170 €</b></span><span class="when">Prix octobre 2026</span></div>
+</article>
+</div></div>
+</section>
 
 Trouver un **robot aspirateur performant à moins de 200 €** est possible en 2026, avec LIDAR et app connectée. Voici notre sélection pour petits budgets.
 
@@ -304,19 +361,32 @@ Si budget +100 €, les **robots avec station auto-vidage** sont révolutionnai
 - [Installer Home Assistant sur Raspberry Pi 5](/domotique/home-assistant-raspberry-pi-5-installation/) (intégration locale)
 - [Débuter en domotique](/domotique/debuter-domotique-par-ou-commencer/)
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Pour la plupart des appartements 60–100 m², le Roborock Q7 M5 sous 200 € avec LiDAR suffit. Prenez le Xiaomi S40C seulement si le budget serre et que vous n’avez pas de moquette épaisse. Préparez la maison (câbles, jouets) et videz le réservoir chaque semaine.</p>
+</section>
 
-**Quelle différence entre aspirer et laver ?**
-**Aspirer** : enlever poussière, miettes, poils. **Laver** : serpillière humide pour nettoyer taches. À moins de 200 €, le lavage est basique (serpillière traînée, pas de frottement).
-
-**Un robot remplace-t-il l'aspirateur classique ?**
-**80 % oui**. Pour les 20 % restants (canapé, intérieur voiture, recoins étroits), garder un aspirateur balai.
-
-**Combien de temps dure une batterie ?**
-180 minutes = environ 150-200 m². Si plus grand, le robot retourne se recharger puis reprend où il s'était arrêté.
-
-**Peut-on programmer par pièce ?**
-Oui avec l'app Roborock : "Aspirer uniquement le salon à 14h" ou "Éviter la chambre entre 20h et 7h".
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Aspirer ou laver à ce prix ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>L’aspiration retire poussière et poils ; le lavage est une serpillière traînée basique, sans frottement puissant.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Le robot remplace-t-il l’aspirateur classique ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Pour environ 80 % du sol. Canapé, voiture et recoins étroits restent au balai.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Autonomie 180 minutes : quelle surface ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Environ 150–200 m² ; au-delà le robot recharge et reprend selon le modèle.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Nettoyage par pièce ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Oui avec l’app Roborock sur le Q7 M5, et via Home Assistant une fois intégré.</p></div>
+</details>
+</div>
+</section>
 
 ---
 

@@ -16,6 +16,13 @@ relatedLinks:
     href: "/robot-programmable-14-ans-ado/"
   - title: "Python vs Arduino"
     href: "/programmation-enfant-a-quel-age-commencer/"
+faqSchema:
+  - question: "Faut-il avoir fait du Scratch avant Python sur robot ?"
+    answer: "Non, mais Scratch aide ; à partir de 12 ans le mode Python de mBlock peut suffire avec un adulte sur la syntaxe."
+  - question: "Quel robot à 11 ans en Python ?"
+    answer: "mBot2 (robot complet) ou CyberPi seule si les roues ne sont pas le sujet — relevés novembre 2026 sur cette page."
+  - question: "Raspberry Pi ou ESP32 pour Python robot ?"
+    answer: "Le Pi 5 8 Go pour les bibliothèques complètes et la caméra ; l’ESP32 en MicroPython pour batterie et prix, à vérifier sur la fiche exacte."
 ---
 
 import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
@@ -23,6 +30,56 @@ import ComparisonTable from '../../components/ComparisonTable.astro';
 import ProductBox from '../../components/ProductBox.astro';
 
 <AffiliateDisclosure variant="compact" />
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Pour du Python sur un robot qui roule sans monter Linux : le **mBot2** (167,95 € relevé le 6 novembre 2026). Pour la carte seule : **CyberPi** (59,99 €). Pour vision, IA légère et bibliothèques complètes : **Raspberry Pi 5 8 Go** (209,09 €, carte nue). Les trois prix datent du relevé Amazon.fr du 6 novembre 2026.</p>
+</div><div class="ans-i"><img src="/images/products/mbot2.webp" alt="Makeblock mBot2 programmable en Python" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant d’acheter</h2>
+<p class="gt-section-intro">Python sur robot : trois questions de niveau et de budget avant de choisir entre kit fermé et carte libre.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Âge</h3><p class="gt-point__text">8–10 ans : blocs Python dans mBlock ; 11–13 ans : mBot2 ; 14 ans et plus : Pi ou ESP32.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Panier complet</h3><p class="gt-point__text">Le Pi 5 nécessite alimentation, microSD et boîtier — non inclus dans le relevé carte seule.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Objectif</h3><p class="gt-point__text">Rouler le premier jour → mBot2. Caméra et OpenCV → Pi 5 8 Go.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Notre sélection Python en un coup d’œil</h2>
+<div class="rx"><div class="cmp">
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b></div>
+<div><h3 class="pname">mBot2</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-1aa86e758c/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot2.webp" alt="mBot2" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>CyberPi, Wi-Fi, écran</li><li>Blocs puis Python</li><li>Robot prêt à rouler</li></ul><p><strong>−</strong></p><ul><li>Écosystème Makeblock</li><li>Prix au-dessus de 100 €</li></ul><p><strong>Principal défaut :</strong> Python limité à l’environnement embarqué, pas un PC complet.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>167,95 €</b></span><span class="when">Relevé le 6 novembre 2026</span><a class="cta v" href="/go/az-fr-1aa86e758c/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a> </div>
+</article>
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b></div>
+<div><h3 class="pname">CyberPi</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-051fc1178c/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/cyberpi.webp" alt="CyberPi" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Écran, Wi-Fi, capteurs</li><li>Sans châssis moteur</li></ul><p><strong>−</strong></p><ul><li>Pas de roues incluses</li></ul><p><strong>Principal défaut :</strong> Il faut déjà un robot ou monter soi-même les actionneurs.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>59,99 €</b></span><span class="when">Relevé le 6 novembre 2026</span><a class="cta v" href="/go/az-fr-051fc1178c/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a> </div>
+</article>
+<article class="cmp-c v">
+<div class="brand"><b>Raspberry Pi</b></div>
+<div><h3 class="pname">Raspberry Pi 5 (8 Go)</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-7dc730fd5d/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/blog/raspberry-pi-comparatif-2026/pi3-pi4-pi5-axes.svg" alt="Raspberry Pi 5" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Python complet, caméra, IA légère</li><li>HAT et GPIO</li></ul><p><strong>−</strong></p><ul><li>Pas un robot clé en main</li><li>Accessoires obligatoires</li></ul><p><strong>Principal défaut :</strong> La carte seule ne roule pas — il faut un châssis ou un HAT moteur.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>209,09 €</b></span><span class="when">Relevé le 6 novembre 2026</span><a class="cta v" href="/go/az-fr-7dc730fd5d/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a> </div>
+</article>
+</div></div>
+</section>
 
 <ComparisonTable
   products={[
@@ -211,22 +268,31 @@ Les cours gratuits qui tiennent la route sont le parcours Python de France IOI, 
 
 Scratch reste le bon départ jusque vers 10 ans, puis il bloque les projets qui ne tiennent pas dans des blocs. Python est le compromis qui se lit encore et qui continue après le robot. L'Arduino en C est le chemin quand le sujet devient le capteur, le moteur et la carte, plus que le langage. On peut très bien faire du Scratch deux ou trois mois, puis ouvrir le mode Python du mBot2, sans traiter le C comme une obligation.
 
-## Questions fréquentes
+Le choix tient en une phrase. Pour voir un robot rouler en Python sans monter une carte, le mBot2 à 167,95 €. Pour le même environnement sans les roues, la CyberPi à 59,99 €. Pour les bibliothèques et la caméra, le Pi 5 8 Go à 209,09 €, en sachant que la carte seule ne démarre pas. Les trois montants datent du 6 novembre 2026 et peuvent avoir bougé sur la fiche. Pour recouper ces trois pistes sans prix figé, le [guide robot programmable pour un enfant de 12 ans](/quel-robot-acheter-enfant-12-ans-guide-achat/) propose un tableau par profil.
 
-### Faut-il avoir fait du Scratch avant ?
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Le mBot2 est le meilleur compromis pédagogie et plaisir immédiat pour le Python collège. La CyberPi complète un châssis existant. Le Pi 5 8 Go devient le bon outil dès que le projet dépasse le robot Makeblock (vision, serveur, données).</p>
+</section>
 
-Non. Cela aide, parce que la boucle et la condition sont déjà là. Un enfant qui n'a jamais programmé passe plus facilement par quelques semaines de blocs, dans mBlock, avant le texte. S'il est déjà à l'aise avec un clavier et qu'il a 12 ans ou plus, le mode Python peut être le premier contact, avec un adulte sur la première erreur de syntaxe.
-
-### Quel robot à 11 ans ?
-
-Le mBot2, à 167,95 € le 6 novembre 2026, ou la CyberPi seule à 59,99 € si les roues ne sont pas le sujet. Les deux gardent les blocs sous la main. Un Raspberry Pi à cet âge n'est un bon choix que si quelqu'un à la maison accepte d'installer le système et de câbler.
-
-### Raspberry Pi ou ESP32 ?
-
-Le Pi fait tourner un Python complet, un bureau et une caméra. La carte 8 Go relevée ici est à 209,09 €, accessoires en plus. L'ESP32 exécute du MicroPython, tient sur batterie et coûte moins à la carte, mais son prix n'est pas dans ce relevé : consultez la fiche du module exact. Elle ne remplace pas le Pi le jour où le projet ouvre une vraie bibliothèque de vision.
-
-### Et si l'objectif est l'intelligence artificielle ?
-
-Prenez la carte Raspberry Pi 5 8 Go, à 209,09 € le 6 novembre 2026, puis une caméra dont le prix se consulte à part. C'est la seule des trois machines de ce guide qui a la mémoire pour un modèle léger de détection. Le mBot2 reste le bon robot pour apprendre Python. Il n'est pas le support d'un projet de vision.
-
-Le choix tient donc en une phrase. Pour voir un robot rouler en Python sans monter une carte, le mBot2 à 167,95 €. Pour le même environnement sans les roues, la CyberPi à 59,99 €. Pour les bibliothèques et la caméra, le Pi 5 8 Go à 209,09 €, en sachant que la carte seule ne démarre pas. Les trois montants datent du 6 novembre 2026 et peuvent avoir bougé sur la fiche. Pour recouper ces trois pistes sans prix figé, le [guide robot programmable pour un enfant de 12 ans](/quel-robot-acheter-enfant-12-ans-guide-achat/) propose un tableau par profil.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Faut-il avoir fait du Scratch avant ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Non, mais cela aide. Prévoyez quelques semaines de blocs dans mBlock, ou un adulte sur la première erreur de syntaxe à partir de 12 ans.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Quel robot à 11 ans ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>mBot2 (167,95 €) ou CyberPi seule (59,99 €) au relevé du 6 novembre 2026. Le Pi seulement si quelqu’un installe le système à la maison.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Raspberry Pi ou ESP32 ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Pi 5 8 Go pour Python complet et caméra ; ESP32 en MicroPython pour faible consommation — prix sur la fiche du module exact.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Et si l’objectif est l’IA ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Raspberry Pi 5 8 Go plus caméra (prix à part). Le mBot2 apprend le Python, pas un gros modèle de vision.</p></div>
+</details>
+</div>
+</section>
