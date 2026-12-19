@@ -35,7 +35,7 @@ Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite questi li
 
 Disegnare un quadrato è una delle migliori prime sfide per imparare a programmare. Servono pochissimi blocchi, ma ti costringe a farti le domande giuste: dov’è lo sprite? In che direzione guarda? Cosa deve fare, e quante volte?
 
-In questa attività farai camminare un piccolo sprite (il personaggio della scena, qui un panda) lungo un quadrato con lati di 200 passi. Prima capirai come è organizzata la scena, poi metterai lo sprite nel punto giusto e infine **programmerai il percorso da solo**. La soluzione si trova più in basso, richiusa, così potrai prima provare: si impara meglio provando, e anche sbagliando un po’.
+In questa attività farai camminare un piccolo sprite (il personaggio della scena, qui un panda) lungo un quadrato con lati di 200 passi. Prima capirai come è organizzata la scena, poi metterai lo sprite nel punto giusto e infine <strong>programmerai il percorso da solo</strong>. La soluzione si trova più in basso, richiusa, così potrai prima provare: si impara meglio provando, e anche sbagliando un po’.
 
 L’attività va bene a partire dagli 8 anni, con un adulto accanto per i più piccoli. Calcola circa 30 minuti.
 
@@ -43,58 +43,58 @@ L’attività va bene a partire dagli 8 anni, con un adulto accanto per i più p
 
 Un programma per programmare a blocchi e un po’ di confidenza con il suo schermo:
 
-- **Scratch** (il software gratuito del MIT, il Massachusetts Institute of Technology, utilizzabile online su [scratch.mit.edu](https://scratch.mit.edu/)) oppure **mBlock 5** (il software di Makeblock, costruito a partire da Scratch 3, che aggiunge la programmazione dei robot). Per installare mBlock, segui la nostra guida [installare mBlock 5 su Windows 10/11](/it/installare-mblock-5-windows/).
+- <strong>Scratch</strong> (il software gratuito del MIT, il Massachusetts Institute of Technology, utilizzabile online su [scratch.mit.edu](https://scratch.mit.edu/)) oppure <strong>mBlock 5</strong> (il software di Makeblock, costruito a partire da Scratch 3, che aggiunge la programmazione dei robot). Per installare mBlock, segui la nostra guida [installare mBlock 5 su Windows 10/11](/it/installare-mblock-5-windows/).
 - Aver fatto un giro dello schermo: la scena, le categorie di blocchi e l’area script. La guida [primi passi con mBlock 5](/it/primi-passi-mblock-5/) presenta ciascuna di queste zone.
 
 Gli screenshot di questo articolo vengono da mBlock 5. Con Scratch online i blocchi sono gli stessi; cambiano solo leggermente alcune voci di menu.
 
 ## La scena e il suo sistema di coordinate
 
-Per dire a uno sprite dove andare serve un modo per indicare un punto preciso sulla scena. Scratch e mBlock usano per questo un **piano cartesiano ortonormale**: due assi che si incrociano ad angolo retto, con la stessa graduazione su entrambi.
+Per dire a uno sprite dove andare serve un modo per indicare un punto preciso sulla scena. Scratch e mBlock usano per questo un <strong>piano cartesiano ortonormale</strong>: due assi che si incrociano ad angolo retto, con la stessa graduazione su entrambi.
 
-- L’asse **X** è orizzontale: i valori aumentano verso destra.
-- L’asse **Y** è verticale: i valori aumentano verso l’alto.
-- Il punto in cui i due assi si incrociano si chiama **origine**. Ha coordinate **(0, 0)** e si trova al **centro** della scena.
+- L’asse <strong>X</strong> è orizzontale: i valori aumentano verso destra.
+- L’asse <strong>Y</strong> è verticale: i valori aumentano verso l’alto.
+- Il punto in cui i due assi si incrociano si chiama <strong>origine</strong>. Ha coordinate <strong>(0, 0)</strong> e si trova al <strong>centro</strong> della scena.
 
-Le coordinate di un punto si scrivono **(x, y)**: prima l’**ascissa** (la posizione orizzontale), poi l’**ordinata** (la posizione verticale). Il punto (50, −30), per esempio, è 50 unità a destra del centro e 30 unità sotto.
+Le coordinate di un punto si scrivono <strong>(x, y)</strong>: prima l’<strong>ascissa</strong> (la posizione orizzontale), poi l’<strong>ordinata</strong> (la posizione verticale). Il punto (50, −30), per esempio, è 50 unità a destra del centro e 30 unità sotto.
 
 ![Schema del piano cartesiano della scena mBlock / Scratch: origine al centro, asse x da −240 a +240, asse y da −180 a +180.](/images/blog/activite-scratch-carre/repere-orthonorme-mblock.svg)
 
 *La scena è larga 480 unità e alta 360. Un’unità corrisponde a un «passo» dello sprite: quando scriverai «fai 10 passi», si sposterà di 10 unità.*
 
-> **Limiti della scena:** perché lo sprite resti visibile, **x** deve restare tra **−240** e **+240**, e **y** tra **−180** e **+180**.
+> <strong>Limiti della scena:</strong> perché lo sprite resti visibile, <strong>x</strong> deve restare tra <strong>−240</strong> e <strong>+240</strong>, e <strong>y</strong> tra <strong>−180</strong> e <strong>+180</strong>.
 
 ## Posizionare lo sprite nel punto di partenza
 
-Il nostro quadrato partirà dall’angolo in alto a sinistra. Posiziona quindi lo sprite alle coordinate **(−100, 100)**.
+Il nostro quadrato partirà dall’angolo in alto a sinistra. Posiziona quindi lo sprite alle coordinate <strong>(−100, 100)</strong>.
 
 ![Il panda posizionato nella parte alta a sinistra della scena, nel punto (−100, 100).](/capture/carre/01-placement-lutin-moins100-100.png)
 
 *Il panda, posizionato in alto a sinistra nella scena.*
 
-Ci sono due modi: **trascinare lo sprite con il mouse** sulla scena oppure **digitare i valori** nel pannello dello sprite, nella scheda **Sprite**. Il secondo metodo è il più preciso.
+Ci sono due modi: <strong>trascinare lo sprite con il mouse</strong> sulla scena oppure <strong>digitare i valori</strong> nel pannello dello sprite, nella scheda <strong>Sprite</strong>. Il secondo metodo è il più preciso.
 
 ![Il pannello Sprite di mBlock, con X = −100, Y = 100, Dimensione = 100 e Direzione = 90.](/capture/carre/02-saisie-coordonnees-lutin.png)
 
-*Il pannello Sprite: X vale −100 e Y vale 100. Nota anche il campo **Direzione**, che vale 90: lo sprite guarda verso destra. Tieni a mente questa informazione, ti servirà.*
+*Il pannello Sprite: X vale −100 e Y vale 100. Nota anche il campo <strong>Direzione</strong>, che vale 90: lo sprite guarda verso destra. Tieni a mente questa informazione, ti servirà.*
 
 ## Tocca a te programmare!
 
-Ecco la sfida. Lo sprite è in (−100, 100), guarda verso destra e il lato del quadrato misura **200 passi**.
+Ecco la sfida. Lo sprite è in (−100, 100), guarda verso destra e il lato del quadrato misura <strong>200 passi</strong>.
 
-> **La tua missione:** quando si preme la **barra spaziatrice**, lo sprite percorre i quattro lati del quadrato in **senso orario** (il verso delle lancette dell’orologio), poi torna al punto di partenza.
+> <strong>La tua missione:</strong> quando si preme la <strong>barra spaziatrice</strong>, lo sprite percorre i quattro lati del quadrato in <strong>senso orario</strong> (il verso delle lancette dell’orologio), poi torna al punto di partenza.
 
 Prima di toccare un solo blocco, prendi un foglio. Disegna il quadrato, annota dove si trova ciascuno dei quattro angoli e immagina cosa deve fare lo sprite a ogni angolo. Questo minuto di riflessione ti farà risparmiare molto tempo.
 
 ### Dove trovare i blocchi
 
-I blocchi sono ordinati per **categorie**, nella colonna di sinistra dell’area di programmazione. Ogni categoria ha il suo colore: blu per **Movimento**, arancione per **Controllo**, giallo per **Eventi**, e così via. In fondo alla colonna, il pulsante **estensione** permette di aggiungere altre categorie.
+I blocchi sono ordinati per <strong>categorie</strong>, nella colonna di sinistra dell’area di programmazione. Ogni categoria ha il suo colore: blu per <strong>Movimento</strong>, arancione per <strong>Controllo</strong>, giallo per <strong>Eventi</strong>, e così via. In fondo alla colonna, il pulsante <strong>estensione</strong> permette di aggiungere altre categorie.
 
 ![L’elenco delle categorie di blocchi di mBlock 5: Cerca, Movimento, Aspetto, Suono, Eventi, Controllo, Sensori, Operatori, Variabili, Blocchi personalizzati e il pulsante estensione.](/images/blog/premier-pas-mblock/mblock-categories-blocs.png)
 
 *Le categorie di blocchi di mBlock 5. Il pulsante «estensione», in basso, serve ad aggiungere quella della penna.*
 
-Poi assembli i blocchi nella grande **area script**, trascinandoli e incastrandoli uno sotto l’altro, come i pezzi di un puzzle. Un blocco che non si incastra non fa nulla: se resta separato dagli altri, non verrà eseguito.
+Poi assembli i blocchi nella grande <strong>area script</strong>, trascinandoli e incastrandoli uno sotto l’altro, come i pezzi di un puzzle. Un blocco che non si incastra non fa nulla: se resta separato dagli altri, non verrà eseguito.
 
 ![L’area script di mBlock 5, vuota: una griglia di punti su cui si depositano i blocchi.](/images/blog/premier-pas-mblock/mblock-zone-script.png)
 
@@ -102,21 +102,21 @@ Poi assembli i blocchi nella grande **area script**, trascinandoli e incastrando
 
 ### Un suggerimento per riuscirci: la penna e il ciclo
 
-Con la **penna** puoi far tracciare allo sprite una linea dietro di sé. Ecco gli ingredienti del metodo che usa meno blocchi, senza dirti in quale ordine metterli:
+Con la <strong>penna</strong> puoi far tracciare allo sprite una linea dietro di sé. Ecco gli ingredienti del metodo che usa meno blocchi, senza dirti in quale ordine metterli:
 
-- un blocco della categoria **Eventi** per partire dalla tastiera: «quando si preme il tasto spazio»;
-- la **penna**, che si aggiunge con il pulsante **estensione** (scegli l’estensione Penna): va abbassata perché lo sprite lasci una traccia;
-- il blocco **fai … passi**, della categoria **Movimento**;
-- il blocco **ruota ↻ di … gradi**, sempre in **Movimento**. La freccia ↻ ruota in senso orario;
-- il **ciclo** «**ripeti … volte**» della categoria **Controllo**: invece di copiare più volte gli stessi blocchi, li metti dentro il ciclo, che li ripete tutte le volte richieste.
+- un blocco della categoria <strong>Eventi</strong> per partire dalla tastiera: «quando si preme il tasto spazio»;
+- la <strong>penna</strong>, che si aggiunge con il pulsante <strong>estensione</strong> (scegli l’estensione Penna): va abbassata perché lo sprite lasci una traccia;
+- il blocco <strong>fai … passi</strong>, della categoria <strong>Movimento</strong>;
+- il blocco <strong>ruota ↻ di … gradi</strong>, sempre in <strong>Movimento</strong>. La freccia ↻ ruota in senso orario;
+- il <strong>ciclo</strong> «<strong>ripeti … volte</strong>» della categoria <strong>Controllo</strong>: invece di copiare più volte gli stessi blocchi, li metti dentro il ciclo, che li ripete tutte le volte richieste.
 
 Un quadrato è quattro volte la stessa cosa: un lato, poi una curva. Chiediti quindi cosa mettere nel ciclo, quante volte ripeterlo e di quanti gradi ruotare a ogni angolo.
 
-Se preferisci ragionare con le **coordinate** dei quattro angoli, puoi usare anche il blocco «scivola in … secondi a x: … y: …», che sposta dolcemente lo sprite fino a un punto dato. Entrambi i metodi sono validi.
+Se preferisci ragionare con le <strong>coordinate</strong> dei quattro angoli, puoi usare anche il blocco «scivola in … secondi a x: … y: …», che sposta dolcemente lo sprite fino a un punto dato. Entrambi i metodi sono validi.
 
 ### Come verificare il tuo lavoro
 
-Premi la **barra spaziatrice** sulla tastiera. Hai fatto bene se:
+Premi la <strong>barra spaziatrice</strong> sulla tastiera. Hai fatto bene se:
 
 1. lo sprite fa un giro completo in senso orario;
 2. torna esattamente al punto di partenza;
@@ -151,7 +151,7 @@ Ecco lo script contenuto nel file del progetto: quando si preme spazio, lo sprit
 
 *Lo script della soluzione. I quattro blocchi «scivola» seguono gli angoli del quadrato in senso orario.*
 
-Puoi **[scaricare il progetto `quadrato.mblock`](/capture/carre/quadrato.mblock)** : contiene il panda già posizionato in (−100, 100) e questo script. Aprilo con mBlock 5 (menu **File**, poi **Apri**). Se usi Scratch online, ricopia semplicemente i blocchi dallo screenshot.
+Puoi <strong>[scaricare il progetto `quadrato.mblock`](/capture/carre/quadrato.mblock)</strong> : contiene il panda già posizionato in (−100, 100) e questo script. Aprilo con mBlock 5 (menu <strong>File</strong>, poi <strong>Apri</strong>). Se usi Scratch online, ricopia semplicemente i blocchi dallo screenshot.
 
 ### Soluzione con la penna e «ripeti 4 volte»
 
@@ -181,8 +181,8 @@ Quando il quadrato è riuscito, modificalo per vedere cosa cambia ogni valore:
 
 - cambia la lunghezza del lato, per esempio 100 o 150 passi;
 - cambia il colore o lo spessore della linea con i blocchi dell’estensione Penna;
-- traccia un **triangolo equilatero**: ha 3 lati e lo sprite ruota di 120° a ogni angolo (360 diviso 3);
-- traccia un **esagono**: 6 lati e 60° a ogni angolo (360 diviso 6).
+- traccia un <strong>triangolo equilatero</strong>: ha 3 lati e lo sprite ruota di 120° a ogni angolo (360 diviso 3);
+- traccia un <strong>esagono</strong>: 6 lati e 60° a ogni angolo (360 diviso 6).
 
 Hai appena scoperto una regola utile: per una figura regolare con n lati, si ripete n volte «avanza, poi ruota di 360 ÷ n gradi».
 
@@ -208,7 +208,10 @@ Controlla che il blocco che abbassa la penna («abbassa penna») venga eseguito 
 
 *Autore: Emmanuel Sauvage.*
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Segui i passaggi in ordine, prova ogni modifica e usa i link qui sotto.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Un progetto finito in 30 minuti conta più di un tutorial infinito: esportate o condividete il link quando funziona.</p>
+</section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Dove trovare i blocchi</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>I blocchi sono ordinati per categorie, nella colonna di sinistra dell’area di programmazione. Ogni categoria ha il suo colore: blu per Movimento, arancione per Controllo, giallo per Eventi, e così via. In fondo alla colonna, il pulsante estensione permette di aggiungere altre categorie.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Un suggerimento per riuscirci: la penna e il ciclo</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Con la penna puoi far tracciare allo sprite una linea dietro di sé. Ecco gli ingredienti del metodo che usa meno blocchi, senza dirti in quale ordine metterli:</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Come verificare il tuo lavoro</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Premi la barra spaziatrice sulla tastiera. Hai fatto bene se:</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Le coordinate dei quattro angoli</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Il quadrato misura 200 passi per lato e il punto di partenza è (−100, 100). In senso orario, i quattro angoli sono quindi:</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Soluzione con le coordinate</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ecco lo script contenuto nel file del progetto: quando si preme spazio, lo sprite scivola per 1 secondo verso ciascuno dei tre angoli successivi, poi torna alla partenza.</p></div></details>
 </div></section>
@@ -219,3 +222,5 @@ Controlla che il blocco che abbassa la penna («abbassa penna») venga eseguito 
 </div>
 </section>
 <aside class="rx-follow"><h3>Resta in tema</h3><p>Tutorial robotica, Python e domotica su Robot Éducatif.</p></aside>
+
+<p><strong>Consiglio pratico:</strong> Un progetto finito in 30 minuti conta più di un tutorial infinito: esportate o condividete il link quando funziona.</p>

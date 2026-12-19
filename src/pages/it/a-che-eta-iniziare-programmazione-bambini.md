@@ -3,7 +3,7 @@ layout: ../../layouts/ItPost.astro
 title: "A che età far iniziare i bambini a programmare? Guida 2026"
 description: "Programmazione per bambini per fasce d’età: Scratch, robot senza schermo, Python. Segnali di maturità, errori dei genitori, risoluzione problemi — ottobre 2026."
 heroImage: "/images/blog/guides-2026/mblock-online-wikimedia.png"
-updated: "19 dicembre 2026"
+updated: "31 ottobre 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
   - question: "A che età un bambino può iniziare a programmare?"
@@ -24,25 +24,26 @@ faqSchema:
 <figure class="gt-answer__media"><img src="/images/blog/guides-2026/mblock-online-wikimedia.png" alt="" width="1200" height="675" loading="lazy" decoding="async" /></figure>
 </section>
 
-Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
+Alcuni link sono affiliati. Verificate il prezzo su Amazon.it il giorno dell’acquisto.
 
+> <strong>Risposta diretta (ottobre 2026)</strong> — <strong>Logica dai 4–6 anni</strong> senza schermo. <strong>Scratch</strong> (MIT, blocchi) spesso <strong>7–9</strong> con <strong>20–40 minuti</strong> di concentrazione e voglia di <strong>correggere</strong>. <strong>Python</strong> spesso <strong>10–12</strong>.
 
 ![Interfaccia Scratch 3 in mBlock online.](/images/blog/guides-2026/mblock-online-wikimedia.png)
 
 *Matteo Ruffoni, Wikimedia Commons, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.it).*
 
-**Programmare** = dare istruzioni precise. Hub: [miglior robot programmabile](/it/miglior-robot-programmabile-per-bambini/) ; [Scratch scuola/casa](/it/scratch-scuola-casa-inizio/).
+<strong>Programmare</strong> = dare istruzioni precise. Hub: [miglior robot programmabile](/it/miglior-robot-programmabile-per-bambini/) ; [Scratch scuola/casa](/it/scratch-scuola-casa-inizio/).
 
 ## Tabella per età (indicativa)
 
 | Età | Obiettivo | Strumenti |
 | --- | --- | --- |
-| **4–6** | Sequenze | Robot **senza schermo** |
-| **7–9** | Loop, eventi | **Scratch**, **mBlock** |
-| **10–12** | Sensori | mBot2, **Python** |
-| **12+** | Console | Python, **Raspberry Pi** |
+| <strong>4–6</strong> | Sequenze | Robot <strong>senza schermo</strong> |
+| <strong>7–9</strong> | Loop, eventi | <strong>Scratch</strong>, <strong>mBlock</strong> |
+| <strong>10–12</strong> | Sensori | mBot2, <strong>Python</strong> |
+| <strong>12+</strong> | Console | Python, <strong>Raspberry Pi</strong> |
 
-**Scratch** = linguaggio a **blocchi** del **MIT**. **mBlock** = stessa logica per robot Makeblock. **Python** = linguaggio **testuale**.
+<strong>Scratch</strong> = linguaggio a <strong>blocchi</strong> del <strong>MIT</strong>. <strong>mBlock</strong> = stessa logica per robot Makeblock. <strong>Python</strong> = linguaggio <strong>testuale</strong>.
 
 ![Robot educativo Makeblock mBot — programmazione a blocchi.](/images/models/makeblock-mbot-mcore.webp)
 
@@ -50,10 +51,10 @@ Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — c
 
 ## Fasi e link
 
-**4–6:** [robot 5 anni](/it/robot-programmabile-5-anni/), [Tale-Bot](/it/matatalab-tale-bot-robot-educativo/).  
-**7–9:** [Scratch](/it/scratch-scuola-casa-inizio/), [quadrato](/it/attivita-scratch-il-quadrato/), [8 anni](/it/robot-programmabile-8-anni/), [mBlock vs Scratch](/it/mblock-vs-scratch/).  
-**10–12:** [mBot vs mBot2](/it/mbot-vs-mbot2/), [10 anni](/it/robot-programmabile-10-anni/), [primo programma mBot](/it/primo-programma-mbot/).  
-**12+:** [12 anni](/it/robot-programmabile-12-anni/), [Raspberry Pi 3](/it/raspberry-pi-3-primi-passi/), [CyberPi](/it/makeblock-cyberpi-panoramica/).
+<strong>4–6:</strong> [robot 5 anni](/it/robot-programmabile-5-anni/), [Tale-Bot](/it/matatalab-tale-bot-robot-educativo/).  
+<strong>7–9:</strong> [Scratch](/it/scratch-scuola-casa-inizio/), [quadrato](/it/attivita-scratch-il-quadrato/), [8 anni](/it/robot-programmabile-8-anni/), [mBlock vs Scratch](/it/mblock-vs-scratch/).  
+<strong>10–12:</strong> [mBot vs mBot2](/it/mbot-vs-mbot2/), [10 anni](/it/robot-programmabile-10-anni/), [primo programma mBot](/it/primo-programma-mbot/).  
+<strong>12+:</strong> [12 anni](/it/robot-programmabile-12-anni/), [Raspberry Pi 3](/it/raspberry-pi-3-primi-passi/), [CyberPi](/it/makeblock-cyberpi-panoramica/).
 
 <section class="gt-points">
 <h2 id="points">Punti da verificare</h2>
@@ -82,7 +83,7 @@ Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — c
 
 ## Genitori, prezzi, problemi
 
-Sessioni brevi e ripetute; un progetto finibile; domande invece di correggere i blocchi al posto del bambino. Prezzi indicativi ottobre 2026*: Scratch **0 €** ; mBot **~85–110 €** (*verificare in negozio).
+Sessioni brevi e ripetute; un progetto finibile; domande invece di correggere i blocchi al posto del bambino. Prezzi indicativi ottobre 2026*: Scratch <strong>0 €</strong> ; mBot <strong>~85–110 €</strong> (*verificare in negozio).
 
 | Problema | Soluzione |
 | --- | --- |
@@ -99,13 +100,14 @@ Sessioni brevi e ripetute; un progetto finibile; domande invece di correggere i 
 
 ---
 
-**In sintesi:** iniziare quando il bambino vuole capire perché « non funziona » — non solo per l’età sulla confezione.
+<strong>In sintesi:</strong> iniziare quando il bambino vuole capire perché « non funziona » — non solo per l’età sulla confezione.
 
 *Emmanuel Sauvage — ottobre 2026.*
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Conclusione</h2>
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
 <p>Inizia senza schermo, poi Scratch; Python quando il bambino corregge gli errori da solo.</p>
+<p><strong>Consiglio pratico:</strong> Rileggete la pagina il giorno dell'acquisto: titoli Amazon e bundle cambiano spesso senza preavviso.</p>
 </section>
 
 <section class="gt-faq">

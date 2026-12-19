@@ -38,11 +38,11 @@ Alcuni link sono di affiliazione. Se acquistate tramite questi link, possiamo ri
 </ul>
 </section>
 
-**A 12 anni scegliete prima il tipo di progetto, poi il kit.** Spesso è la prima media. Tre strade oneste:
+<strong>A 12 anni scegliete prima il tipo di progetto, poi il kit.</strong> Spesso è la prima media. Tre strade oneste:
 
-- Un robot che si muove, ora a blocchi e poi in Python: **mBot2**.
-- Cablare una scheda e scrivere C Arduino: **ELEGOO Smart Robot Car V4.0**, i passaggi fini con voi. Il produttore indica 13+.
-- Linux, Python e un computer riutilizzabile: **Raspberry Pi 5**, che non è un robot finché non aggiungete telaio e motori.
+- Un robot che si muove, ora a blocchi e poi in Python: <strong>mBot2</strong>.
+- Cablare una scheda e scrivere C Arduino: <strong>ELEGOO Smart Robot Car V4.0</strong>, i passaggi fini con voi. Il produttore indica 13+.
+- Linux, Python e un computer riutilizzabile: <strong>Raspberry Pi 5</strong>, che non è un robot finché non aggiungete telaio e motori.
 
 Un dodicenne segue un tutorial, resta mezz'ora su un problema e ci tiene a un progetto finito. Driver, alimentazione e cavi lenti restano ostacoli. È normale.
 
@@ -162,6 +162,7 @@ La [guida dei 14 anni](/it/robot-programmabile-14-anni/) è per i linguaggi di t
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
 <p><strong>ELEGOO</strong> se conta il cablaggio. <strong>Pi 5</strong> se l'obiettivo è il computer. <strong>mBot2</strong> se il robot sul tavolo mantiene la motivazione.</p>
+<p><strong>Consiglio pratico:</strong> Ordinate pile o ricaricabili prima del regalo: un robot fermo il primo giorno finisce in un cassetto.</p>
 </section>
 
 <section class="gt-faq">

@@ -24,11 +24,11 @@ updated: "19 dicembre 2026"
 <div class="gt-point"><h3>Wi‑Fi / Python</h3><p>Solo <strong>mBot2</strong> con CyberPi offre Wi‑Fi e Python serio in mBlock.</p></div>
 </div>
 </section>
- **Risposta diretta (ottobre 2026)** — **Thymio 3** (set. 2026, **237 €**) punta alla **scuola secondaria** con **VPL** e molti sensori; **mBot2** (~**168 €**) conviene di più per **Python**, **CyberPi** e **Makeblock/mBlock**.
+ <strong>Risposta diretta (ottobre 2026)</strong> — <strong>Thymio 3</strong> (set. 2026, <strong>237 €</strong>) punta alla <strong>scuola secondaria</strong> con <strong>VPL</strong> e molti sensori; <strong>mBot2</strong> (~<strong>168 €</strong>) conviene di più per <strong>Python</strong>, <strong>CyberPi</strong> e <strong>Makeblock/mBlock</strong>.
 
 ![Makeblock mBot2: telaio in alluminio blu, due ruote e sensori anteriori](/images/models/makeblock-mbot2.webp)
 
-L’**mBot2** qui sopra è il robot di questo confronto: circa **168 €**, contro **237 €** di listino per il **Thymio 3** (settembre 2026).
+L’<strong>mBot2</strong> qui sopra è il robot di questo confronto: circa <strong>168 €</strong>, contro <strong>237 €</strong> di listino per il <strong>Thymio 3</strong> (settembre 2026).
 
 
 ## ⚡ Prezzi e disponibilità immediata (edizione 2026)
@@ -69,14 +69,14 @@ L’**mBot2** qui sopra è il robot di questo confronto: circa **168 €**, cont
 </table></div>
 
 
-**Mobsya** ha lanciato **Thymio 3** a **settembre 2026** a **237 €** (listino UE). Il robot svizzero mantiene sensori numerosi, **VPL** e **Aseba**, con più autonomia per la scuola secondaria. Nello stesso segmento c'è **[Makeblock mBot2](/it/marchio-makeblock/)** (~168 €), vedi [mBot vs mBot2](/en/mbot-vs-mbot2/).
+<strong>Mobsya</strong> ha lanciato <strong>Thymio 3</strong> a <strong>settembre 2026</strong> a <strong>237 €</strong> (listino UE). Il robot svizzero mantiene sensori numerosi, <strong>VPL</strong> e <strong>Aseba</strong>, con più autonomia per la scuola secondaria. Nello stesso segmento c'è <strong>[Makeblock mBot2](/it/marchio-makeblock/)</strong> (~168 €), vedi [mBot vs mBot2](/en/mbot-vs-mbot2/).
 
 ## Cosa cambia davvero su Thymio 3
 
-- **Sensori**: prossimità, suolo, accelerometro, micro — circa **39 comportamenti** in VPL.
-- **Batteria**: Li-ion USB-C (**2–3 h** di lezione indicate).
-- **Coding**: **VPL3**, export in **Aseba Studio**; niente Python nativo come CyberPi.
-- **Ecosistema**: attività Thymio II; niente **mBuild** Makeblock.
+- <strong>Sensori</strong>: prossimità, suolo, accelerometro, micro — circa <strong>39 comportamenti</strong> in VPL.
+- <strong>Batteria</strong>: Li-ion USB-C (<strong>2–3 h</strong> di lezione indicate).
+- <strong>Coding</strong>: <strong>VPL3</strong>, export in <strong>Aseba Studio</strong>; niente Python nativo come CyberPi.
+- <strong>Ecosistema</strong>: attività Thymio II; niente <strong>mBuild</strong> Makeblock.
 
 ## Thymio 3 o mBot2: quale comprare?
 
@@ -123,15 +123,17 @@ L’**mBot2** qui sopra è il robot di questo confronto: circa **168 €**, cont
 <div class="rx"><div class="cmp rx-one"><article class="cmp-c v"><div class="brand"><b>Makeblock</b> · mBot2</div>
 <div><span class="pname">mBot2 per la maggior parte delle famiglie</span></div>
 <div class="cmp-foot"><a class="cta v" href="/go/az-it-9c79b7f2c0/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>mBot2 su Amazon.it</span></a></div>
-<p class="when rx-affl">link affiliato</p></article></div></div></section>
+<p class="when rx-affl">link affiliato</p></article></div></div>
+<p><strong>Consiglio pratico:</strong> Prima seduta: collegate in USB, caricate un esempio ufficiale Makeblock e solo dopo provate il Bluetooth.</p>
+</section>
 
-Per il **primo robot in casa**: [miglior robot programmabile](/it/miglior-robot-programmabile-per-bambini/).
+Per il <strong>primo robot in casa</strong>: [miglior robot programmabile](/it/miglior-robot-programmabile-per-bambini/).
 
 <h2 id="faq">FAQ</h2>
 
 ### Thymio 3 o mBot2 in casa?
-**mBot2** per Python e Makeblock. **Thymio 3** se la scuola impone VPL.
+<strong>mBot2</strong> per Python e Makeblock. <strong>Thymio 3</strong> se la scuola impone VPL.
 
 ### Thymio ha Python?
-No — **VPL3** e **Aseba**, non come CyberPi sul mBot2.
+No — <strong>VPL3</strong> e <strong>Aseba</strong>, non come CyberPi sul mBot2.
 

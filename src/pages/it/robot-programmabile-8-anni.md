@@ -106,6 +106,7 @@ mBot2 troppo presto. Installazione e Bluetooth ancora compito degli adulti.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
 <p><strong>Il nostro consiglio:</strong> Montaggio e blocchi → mBot. Senza viti → Codey Rocky. Budget → Penguin Bot. Che funzioni la prima sera.</p>
+<p><strong>Consiglio pratico:</strong> Ordinate pile o ricaricabili prima del regalo: un robot fermo il primo giorno finisce in un cassetto.</p>
 </section>
 
 <section class="gt-faq">

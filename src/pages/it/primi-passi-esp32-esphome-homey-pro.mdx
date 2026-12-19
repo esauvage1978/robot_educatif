@@ -33,7 +33,7 @@ export const Fig = ({ n, alt, cap }) => (
 
 *Disponibile anche in [francese](/premiers-pas-esp32-esphome-homey-pro/) e in [inglese](/en/esp32-esphome-homey-pro-getting-started/).*
 
-Per portare le misure del [Plant Monitor di MonkMakes](/it/sensore-umidita-terreno-monkmakes-plant-monitor/) fino al mio **Homey Pro**, ho usato un **ESP32** programmato con **ESPHome**. Era il mio primo ESP32: ecco il montaggio, la configurazione completa e tutte le insidie incontrate, perché tu possa evitarle.
+Per portare le misure del [Plant Monitor di MonkMakes](/it/sensore-umidita-terreno-monkmakes-plant-monitor/) fino al mio <strong>Homey Pro</strong>, ho usato un <strong>ESP32</strong> programmato con <strong>ESPHome</strong>. Era il mio primo ESP32: ecco il montaggio, la configurazione completa e tutte le insidie incontrate, perché tu possa evitarle.
 
 <section class="gt-answer">
 <div class="gt-answer__body">
@@ -61,13 +61,13 @@ Per portare le misure del [Plant Monitor di MonkMakes](/it/sensore-umidita-terre
 <Fig n="esp32-devkit-alimente-usb-c" alt="Scheda ESP32 DevKit alimentata via USB-C, LED rosso acceso" cap="L'ESP32 alimentato dalla sua porta USB-C." />
 </Grid>
 
-- una scheda **ESP32 DevKit** con chip USB-seriale **CP2102** (Silicon Labs);
-- il **Plant Monitor** MonkMakes;
-- quattro **cavi Dupont femmina-femmina**;
-- un **cavo USB-C che trasmette dati**, non solo ricarica;
-- un PC (qui con Windows) con Python ed ESPHome, e un **Homey Pro** sulla stessa rete.
+- una scheda <strong>ESP32 DevKit</strong> con chip USB-seriale <strong>CP2102</strong> (Silicon Labs);
+- il <strong>Plant Monitor</strong> MonkMakes;
+- quattro <strong>cavi Dupont femmina-femmina</strong>;
+- un <strong>cavo USB-C che trasmette dati</strong>, non solo ricarica;
+- un PC (qui con Windows) con Python ed ESPHome, e un <strong>Homey Pro</strong> sulla stessa rete.
 
-L'ESP32 è un microcontrollore di Espressif che integra **Wi-Fi e Bluetooth** e dispone di interfacce **UART**, SPI e I2C ([pagina ufficiale Espressif](https://www.espressif.com/en/products/socs/esp32)). Ci interessa la UART: il Plant Monitor parla proprio in seriale.
+L'ESP32 è un microcontrollore di Espressif che integra <strong>Wi-Fi e Bluetooth</strong> e dispone di interfacce <strong>UART</strong>, SPI e I2C ([pagina ufficiale Espressif](https://www.espressif.com/en/products/socs/esp32)). Ci interessa la UART: il Plant Monitor parla proprio in seriale.
 
 ## Il cablaggio
 
@@ -75,10 +75,10 @@ L'ESP32 è un microcontrollore di Espressif che integra **Wi-Fi e Bluetooth** e 
 <Fig n="schema-cablage-plant-monitor-esp32-en" alt="Schema di cablaggio: TX_OUT del Plant Monitor su GPIO16, RX_IN su GPIO17, 3V su 3V3, GND su GND" cap="Il cablaggio: il TX da un lato va sempre sull'RX dall'altro." />
 </Grid>
 
-- **TX_OUT** del Plant Monitor (filo giallo nel mio caso) → **GPIO16**, l'RX dell'ESP32;
-- **RX_IN** (filo verde) → **GPIO17**, il TX dell'ESP32;
-- **3V** (filo rosso) → **3V3**: il Plant Monitor accetta al massimo 3,6 V, mai 5 V;
-- **GND** (filo nero) → **GND**.
+- <strong>TX_OUT</strong> del Plant Monitor (filo giallo nel mio caso) → <strong>GPIO16</strong>, l'RX dell'ESP32;
+- <strong>RX_IN</strong> (filo verde) → <strong>GPIO17</strong>, il TX dell'ESP32;
+- <strong>3V</strong> (filo rosso) → <strong>3V3</strong>: il Plant Monitor accetta al massimo 3,6 V, mai 5 V;
+- <strong>GND</strong> (filo nero) → <strong>GND</strong>.
 - Il pin ANALOG resta libero.
 
 ## La configurazione ESPHome completa
@@ -182,21 +182,21 @@ python -m esphome logs plante-bureau.yaml --device COM6
 
 ## Le insidie che ho incontrato
 
-1. **Il cavo USB-C faceva solo ricarica.** La scheda si accendeva, ma Windows non vedeva nessuna porta. Con un altro cavo che trasmette dati, la scheda è comparsa.
-2. **Mancava il driver CP210x su Windows.** Bisogna installare il driver Silicon Labs; il sito di Silicon Labs rifiuta i download da script, quindi va scaricato da un browser. Dopo, la scheda appare come porta COM (COM6 nel mio caso).
-3. **Il comando `esphome` non veniva riconosciuto**, perché non era nel PATH. La soluzione: `python -m esphome`.
-4. **Il percorso di ESP-IDF era troppo lungo per Windows.** Ho impostato la variabile `ESPHOME_ESP_IDF_PREFIX=C:\ESPHome\idf` per installarlo in una cartella corta.
-5. **Una password Wi-Fi sbagliata** compariva nei log come «4-Way Handshake Timeout». Corretta la password in `secrets.yaml`, la connessione ha funzionato.
-6. **I fili TX e RX erano invertiti.** Non arrivava nulla; scambiando i due fili lato ESP32, sono arrivate le risposte del sensore.
-7. **Una `sequence` di debug UART sostituisce il log predefinito.** Appena scrivi la tua sequenza, devi rimettere `UARTDebug::log_string(direction, bytes);` per continuare a vedere gli scambi.
-8. **`sscanf` non pubblicava nulla.** L'ho sostituito con una ricerca di ogni chiave con `find` seguita da `atof`, più tollerante con gli spazi del JSON.
-9. **L'IP cambiava con il DHCP.** Ho fissato l'indirizzo `192.168.1.200` nella sezione `manual_ip`.
+1. <strong>Il cavo USB-C faceva solo ricarica.</strong> La scheda si accendeva, ma Windows non vedeva nessuna porta. Con un altro cavo che trasmette dati, la scheda è comparsa.
+2. <strong>Mancava il driver CP210x su Windows.</strong> Bisogna installare il driver Silicon Labs; il sito di Silicon Labs rifiuta i download da script, quindi va scaricato da un browser. Dopo, la scheda appare come porta COM (COM6 nel mio caso).
+3. <strong>Il comando `esphome` non veniva riconosciuto</strong>, perché non era nel PATH. La soluzione: `python -m esphome`.
+4. <strong>Il percorso di ESP-IDF era troppo lungo per Windows.</strong> Ho impostato la variabile `ESPHOME_ESP_IDF_PREFIX=C:\ESPHome\idf` per installarlo in una cartella corta.
+5. <strong>Una password Wi-Fi sbagliata</strong> compariva nei log come «4-Way Handshake Timeout». Corretta la password in `secrets.yaml`, la connessione ha funzionato.
+6. <strong>I fili TX e RX erano invertiti.</strong> Non arrivava nulla; scambiando i due fili lato ESP32, sono arrivate le risposte del sensore.
+7. <strong>Una `sequence` di debug UART sostituisce il log predefinito.</strong> Appena scrivi la tua sequenza, devi rimettere `UARTDebug::log_string(direction, bytes);` per continuare a vedere gli scambi.
+8. <strong>`sscanf` non pubblicava nulla.</strong> L'ho sostituito con una ricerca di ogni chiave con `find` seguita da `atof`, più tollerante con gli spazi del JSON.
+9. <strong>L'IP cambiava con il DHCP.</strong> Ho fissato l'indirizzo `192.168.1.200` nella sezione `manual_ip`.
 
 ## L'Homey Pro e l'app ESPhome: la versione di ESPHome conta
 
-Per aggiungere l'ESP32 all'Homey Pro ho usato l'app della community **ESPhome**. Si collegava e poi si disconnetteva dopo circa 5 secondi con il messaggio «Seems 15 seconds is not enough time to connect». La causa è nota: l'app non è compatibile con **ESPHome 2025.10 e versioni successive** ([issue #105 del progetto](https://github.com/Baldhor/Homey-ESPhome-Enhanced/issues/105)).
+Per aggiungere l'ESP32 all'Homey Pro ho usato l'app della community <strong>ESPhome</strong>. Si collegava e poi si disconnetteva dopo circa 5 secondi con il messaggio «Seems 15 seconds is not enough time to connect». La causa è nota: l'app non è compatibile con <strong>ESPHome 2025.10 e versioni successive</strong> ([issue #105 del progetto](https://github.com/Baldhor/Homey-ESPhome-Enhanced/issues/105)).
 
-La soluzione: riflashare l'ESP32 con **ESPHome 2025.9.3**, installato in un ambiente Python separato per non toccare l'installazione principale:
+La soluzione: riflashare l'ESP32 con <strong>ESPHome 2025.9.3</strong>, installato in un ambiente Python separato per non toccare l'installazione principale:
 
 ```bash
 python -m venv esphome-2025.9
@@ -209,9 +209,9 @@ Dopo questo flash, l'Homey ha trovato la scheda `plante-bureau` all'indirizzo `1
 
 ## Creare il dispositivo «Dragonnier bureau» nell'Homey
 
-Nell'app ESPhome bisogna poi creare un **dispositivo virtuale** e associargli le misure della scheda:
+Nell'app ESPhome bisogna poi creare un <strong>dispositivo virtuale</strong> e associargli le misure della scheda:
 
-1. creare un dispositivo virtuale chiamato «Dragonnier bureau» (dracena dell'ufficio), di classe **Sensor**, collegato alla scheda `plante-bureau`;
+1. creare un dispositivo virtuale chiamato «Dragonnier bureau» (dracena dell'ufficio), di classe <strong>Sensor</strong>, collegato alla scheda `plante-bureau`;
 2. aggiungere una capability `measure_humidity` per l'umidità dell'aria;
 3. aggiungere una seconda capability `measure_humidity` per l'umidità del terreno, con indice `sol` perché non sovrascriva la prima;
 4. aggiungere una capability `measure_temperature` per la temperatura.
@@ -230,9 +230,9 @@ Attenzione ai titoli delle capability: l'app rifiuta accenti e apostrofi e rispo
 <Fig n="flow-homey-arrosage-dragonnier" alt="Flow avanzato Homey: quando l'umidità del terreno scende sotto il 15 % e arrosage_alerte non è sì, notifica push, poi arrosage_alerte su Sì e su No dopo 720 minuti; quando supera il 25 %, arrosage_alerte su No" cap="Il Flow avanzato di allerta irrigazione." />
 </Grid>
 
-- **Quando** la «Humidite sol» del Dragonnier bureau scende sotto il **15 %**, e **se** la variabile logica `arrosage_alerte` non è su sì: l'Homey invia una notifica push che avvisa che la dracena ha sete, con il valore dell'umidità del terreno;
-- la variabile `arrosage_alerte` passa allora a Sì e torna a No dopo un ritardo di **720 minuti** (12 ore): non più di un'allerta ogni mezza giornata;
-- un secondo trigger riporta `arrosage_alerte` a No appena l'umidità del terreno supera il **25 %**, cioè dopo l'irrigazione.
+- <strong>Quando</strong> la «Humidite sol» del Dragonnier bureau scende sotto il <strong>15 %</strong>, e <strong>se</strong> la variabile logica `arrosage_alerte` non è su sì: l'Homey invia una notifica push che avvisa che la dracena ha sete, con il valore dell'umidità del terreno;
+- la variabile `arrosage_alerte` passa allora a Sì e torna a No dopo un ritardo di <strong>720 minuti</strong> (12 ore): non più di un'allerta ogni mezza giornata;
+- un secondo trigger riporta `arrosage_alerte` a No appena l'umidità del terreno supera il <strong>25 %</strong>, cioè dopo l'irrigazione.
 
 ### Flow 2: comandare il radiatore Heatzy con la temperatura del sensore
 
@@ -242,10 +242,10 @@ Attenzione ai titoli delle capability: l'app rifiuta accenti e apostrofi e rispo
 
 Il radiatore dell'ufficio è comandato da un [Heatzy Pilote](/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/), un modulo a filo pilota senza sonda di temperatura. Il Plant Monitor, nella stessa stanza, gliene fa da sonda:
 
-- **Quando** cambia la temperatura del Dragonnier bureau, il Flow verifica che sia **dal lunedì al venerdì, tra le 08:00 e le 19:00**;
-- in questa fascia, se la temperatura è **inferiore a 19 °C**, il radiatore «Bureau» passa in **Comfort** (salvo se lo è già); altrimenti, se è **superiore a 21 °C**, passa in **Eco** (salvo se lo è già);
+- <strong>Quando</strong> cambia la temperatura del Dragonnier bureau, il Flow verifica che sia <strong>dal lunedì al venerdì, tra le 08:00 e le 19:00</strong>;
+- in questa fascia, se la temperatura è <strong>inferiore a 19 °C</strong>, il radiatore «Bureau» passa in <strong>Comfort</strong> (salvo se lo è già); altrimenti, se è <strong>superiore a 21 °C</strong>, passa in <strong>Eco</strong> (salvo se lo è già);
 - tra 19 e 21 °C non cambia nulla, il che evita continui cambi;
-- fuori da questi giorni e orari, il radiatore passa in **Eco** se non lo è già.
+- fuori da questi giorni e orari, il radiatore passa in <strong>Eco</strong> se non lo è già.
 
 <Grid single>
 <Fig n="dragonnier-plant-monitor-heatzy" alt="Dracena con la sonda del Plant Monitor nel vaso, con la scatola Heatzy visibile sullo sfondo" cap="La dracena, la sua sonda e, dietro, la scatola Heatzy del radiatore." />
@@ -266,8 +266,10 @@ Tieni presente che la temperatura è misurata a filo del vaso: confrontala per q
 <p style="margin:0">Il Plant Monitor e gli altri due moduli presentati qui ci sono stati inviati da <strong>Linda Monk</strong>, cofondatrice di <a href="https://monkmakes.com/" rel="noopener">MonkMakes</a> insieme a Simon Monk. Grazie! MonkMakes vende i suoi prodotti tramite rivenditori, elencati nella sua pagina <a href="https://monkmakes.com/retailers" rel="noopener">Retailers</a>.</p>
 </div>
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Testate lo YAML sul banco prima di chiudere il box: un Plant Monitor cablato male si sistema in pochi minuti.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Rileggete la pagina il giorno dell'acquisto: titoli Amazon e bundle cambiano spesso senza preavviso.</p>
+</section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">ESP32 non rilevato su USB?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Driver CP2102, altro cavo, porta USB posteriore.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Homey non vede il dispositivo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESPHome 2025.9.3 e app ESPhome aggiornata.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">TX e RX invertiti?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>TX sensore su RX ESP32 (GPIO16) e viceversa.</p></div></details></div></section>
-

@@ -39,11 +39,11 @@ Più script possono stare sullo stesso sprite e girare insieme. L’area degli s
 
 ## 2. Un suolo più largo del palco
 
-Il suolo è uno **sprite**, non uno sfondo. Lo sfondo non ha la categoria **Movimento**, quindi non cambia x.
+Il suolo è uno <strong>sprite</strong>, non uno sfondo. Lo sfondo non ha la categoria <strong>Movimento</strong>, quindi non cambia x.
 
-1. In **Sprite**, clicca **aggiungi**, poi **Disegna**.
+1. In <strong>Sprite</strong>, clicca <strong>aggiungi</strong>, poi <strong>Disegna</strong>.
 2. Disegna una mattonella il cui sopra è di un solo colore su tutto il percorso.
-3. Se ci sono più pezzi, **converti in bitmap** e poi il comando che fonde la selezione in una forma.
+3. Se ci sono più pezzi, <strong>converti in bitmap</strong> e poi il comando che fonde la selezione in una forma.
 4. Duplica (Ctrl+C, Ctrl+V), allinea cinque copie, seleziona tutto (Ctrl+A) e fondi di nuovo.
 5. Sposta il blocco sul bordo destro dell’area di disegno e aggiungi una mattonella. Nel percorso originale la larghezza passava allora a 841 pixel. Leggi il numero sul tuo schermo.
 6. Ripeti fino a un costume di almeno 7 000 pixel. Il palco di Scratch è largo 480 pixel.
@@ -52,7 +52,7 @@ Il suolo è uno **sprite**, non uno sfondo. Lo sfondo non ha la categoria **Movi
 
 Il palco va da x = −240 a x = 240. La x dello sprite è il centro del costume. Freccia destra: il suolo va di 5 pixel a sinistra. Freccia sinistra: il contrario.
 
-Crea tre variabili **solo per questo sprite**: `decor_largeur` (larghezza letta), `decor_debut` (x di partenza), `decor_fin` (x di fine).
+Crea tre variabili <strong>solo per questo sprite</strong>: `decor_largeur` (larghezza letta), `decor_debut` (x di partenza), `decor_fin` (x di fine).
 
 Quando si clicca la bandiera verde:
 
@@ -63,10 +63,10 @@ Quando si clicca la bandiera verde:
 
 Con 7 000, l’inizio vale 3 260 e la fine −3 260. Il bordo sinistro del costume coincide allora con il bordo sinistro del palco. Questo conto non è stato rifatto in Scratch per questo aggiornamento. Se il suolo non parte a sinistra, il segno o la larghezza letta non corrispondono al costume.
 
-Dentro **ripeti per sempre**:
+Dentro <strong>ripeti per sempre</strong>:
 
-- se **freccia destra premuta** e **posizione x > decor_fin**, **cambia x di −5**;
-- se **freccia sinistra premuta** e **posizione x < decor_debut**, **cambia x di 5**.
+- se <strong>freccia destra premuta</strong> e <strong>posizione x > decor_fin</strong>, <strong>cambia x di −5</strong>;
+- se <strong>freccia sinistra premuta</strong> e <strong>posizione x < decor_debut</strong>, <strong>cambia x di 5</strong>.
 
 Controllo: bandiera verde, il suolo è a sinistra. La freccia destra lo sposta e si ferma a `decor_fin`. La freccia sinistra lo riporta e si ferma a `decor_debut`.
 
@@ -74,7 +74,10 @@ Controllo: bandiera verde, il suolo è a sinistra. La freccia destra lo sposta e
 
 Esempi su [Scratch](https://scratch.mit.edu/). Su questo sito: [il quadrato](/it/attivita-scratch-il-quadrato/), [installare mBlock 5](/it/installare-mblock-5-windows/), [primo programma mBot](/it/primo-programma-mbot/).
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Seguite i passaggi in ordine, testate ogni modifica e usate i link qui sotto per andare avanti.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Un progetto finito in 30 minuti conta più di un tutorial infinito: esportate o condividete il link quando funziona.</p>
+</section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">A chi serve questo tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>A chi segue Scratch: far scorrere uno sfondo con le frecce passo dopo passo su Robot Éducatif.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Installare tutto insieme?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No: verificate ogni passaggio prima di andare avanti.</p></div></details>
@@ -90,3 +93,4 @@ Esempi su [Scratch](https://scratch.mit.edu/). Su questo sito: [il quadrato](/it
 </section>
 <aside class="rx-follow"><h3>Resta sul tema</h3><p>Tutorial di robotica educativa, Python e domotica su Robot Éducatif.</p></aside>
 
+<p><strong>Consiglio pratico:</strong> Un progetto finito in 30 minuti conta più di un tutorial infinito: esportate o condividete il link quando funziona.</p>

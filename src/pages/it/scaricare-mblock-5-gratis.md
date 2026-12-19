@@ -37,18 +37,18 @@ Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite essi, pot
 </div><div class="ans-i"><img src="/images/blog/installer-mblock/ecran-01-page-makeblock.png" alt="Makeblock download page" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
-<p><strong>Scaricare mBlock 5 gratuitamente</strong> richiede in genere **meno di 3 minuti** per download, UAC e driver USB — la copia dei file dipende dal disco. Che tu equipaggi un PC con <strong>Windows 10 o 11</strong>, un <strong>Mac (Intel o Apple Silicon M1/M2/M3)</strong> o un’aula, trovi qui i <strong>link ufficiali verificati</strong>, <strong>screenshot reali</strong>, la procedura per il <strong>driver USB CH340 per mBot</strong> (chip seriale sulla porta <code>COM</code>) e il passaggio dell’interfaccia nella tua lingua <strong>senza iscrizione obbligatoria</strong>.</p>
+<p><strong>Scaricare mBlock 5 gratuitamente</strong> richiede in genere <strong>meno di 3 minuti</strong> per download, UAC e driver USB — la copia dei file dipende dal disco. Che tu equipaggi un PC con <strong>Windows 10 o 11</strong>, un <strong>Mac (Intel o Apple Silicon M1/M2/M3)</strong> o un’aula, trovi qui i <strong>link ufficiali verificati</strong>, <strong>screenshot reali</strong>, la procedura per il <strong>driver USB CH340 per mBot</strong> (chip seriale sulla porta <code>COM</code>) e il passaggio dell’interfaccia nella tua lingua <strong>senza iscrizione obbligatoria</strong>.</p>
 
 <h2 id="download-ufficiale">1. Link ufficiali verificati (Windows 10/11, Mac, Linux, tablet)</h2>
 
-Non scaricare mai mBlock da siti mirror di terzi: recupera sempre l’installer firmato da **Makeblock Co., Ltd.** così da includere automaticamente le librerie mBot, mBot2 (**CyberPi**: scheda Wi-Fi Makeblock per mBot2) e il driver seriale USB.
+Non scaricare mai mBlock da siti mirror di terzi: recupera sempre l’installer firmato da <strong>Makeblock Co., Ltd.</strong> così da includere automaticamente le librerie mBot, mBot2 (<strong>CyberPi</strong>: scheda Wi-Fi Makeblock per mBot2) e il driver seriale USB.
 
 | Sistema operativo | Versione ufficiale consigliata (2026) | Dimensione indicativa | Driver USB CH340 incluso |
 |---|---|---|---|
-| **PC Windows 10 / Windows 11 (64 bit)** | `mBlock 5 PC Version (.exe)` su [mblock.cc/download](https://www.mblock.cc/en-us/download/) | ~380 MB (≈ 1,05 GB installato) | Sì (automatico) |
-| **Mac (macOS Intel & Apple M1/M2/M3)** | `mBlock 5 Mac Version (.dmg/.pkg)` su [mblock.cc/download](https://www.mblock.cc/en-us/download/) | ~390 MB | Sì |
-| **Chromebook / PC scuola bloccato** | Guida: <a href="/it/mblock-online-senza-installazione/">programmare con mBlock online senza installare</a> | 0 MB (browser) | Via **WebUSB** (USB dal browser) e **mLink** (ponte seriale Makeblock) |
-| **Tablet iPad (iOS) / Android** | App *mBlock* su App Store / Google Play | ~180 MB | Connessione Bluetooth |
+| <strong>PC Windows 10 / Windows 11 (64 bit)</strong> | `mBlock 5 PC Version (.exe)` su [mblock.cc/download](https://www.mblock.cc/en-us/download/) | ~380 MB (≈ 1,05 GB installato) | Sì (automatico) |
+| <strong>Mac (macOS Intel & Apple M1/M2/M3)</strong> | `mBlock 5 Mac Version (.dmg/.pkg)` su [mblock.cc/download](https://www.mblock.cc/en-us/download/) | ~390 MB | Sì |
+| <strong>Chromebook / PC scuola bloccato</strong> | Guida: <a href="/it/mblock-online-senza-installazione/">programmare con mBlock online senza installare</a> | 0 MB (browser) | Via <strong>WebUSB</strong> (USB dal browser) e <strong>mLink</strong> (ponte seriale Makeblock) |
+| <strong>Tablet iPad (iOS) / Android</strong> | App *mBlock* su App Store / Google Play | ~180 MB | Connessione Bluetooth |
 
 ![Screenshot: pagina ufficiale Makeblock Download per mBlock 5 su Windows](/images/blog/installer-mblock/ecran-01-page-makeblock.png)
 
@@ -61,24 +61,24 @@ Non scaricare mai mBlock da siti mirror di terzi: recupera sempre l’installer 
 
 <h2 id="windows">2. Installare mBlock 5 su PC Windows 10 e Windows 11</h2>
 
-**Prerequisiti rapidi:** Internet (~380 MB), account **amministratore** Windows (o adulto per **Sì** all’UAC), almeno **1,5–2 GB** liberi.
+<strong>Prerequisiti rapidi:</strong> Internet (~380 MB), account <strong>amministratore</strong> Windows (o adulto per <strong>Sì</strong> all’UAC), almeno <strong>1,5–2 GB</strong> liberi.
 
-1. **Scarica l’eseguibile ufficiale** (`V5.6.x.exe` circa 380 MB) in **mBlock PC version → Download for Windows**.
-2. **Avvia il file `.exe`** dalla cartella *Download* (`Ctrl + J`).
+1. <strong>Scarica l’eseguibile ufficiale</strong> (`V5.6.x.exe` circa 380 MB) in <strong>mBlock PC version → Download for Windows</strong>.
+2. <strong>Avvia il file `.exe`</strong> dalla cartella *Download* (`Ctrl + J`).
 
 ![Screenshot: Esplora file Windows — installer mBlock in Download](/capture/installer-mblock-5-sous-windows-10/explorateur_telechargement.png)
 
 *Doppio clic sull’`.exe` scaricato. Crediti: Emmanuel Sauvage, Robot Éducatif — ottobre 2026.*
 
-3. **Conferma l’UAC** — **User Account Control** — clic **Sì**. Senza diritti admin: <a href="/it/mblock-online-senza-installazione/">mBlock online</a>.
-4. **SmartScreen**: se compare *«Windows ha protetto il PC»* → **Ulteriori informazioni** → **Esegui comunque** solo se l’editore è **Makeblock** e la fonte è [mblock.cc](https://www.mblock.cc/en-us/download/).
-5. **Progressione**: copia in `Program Files` senza domande intermedie.
+3. <strong>Conferma l’UAC</strong> — <strong>User Account Control</strong> — clic <strong>Sì</strong>. Senza diritti admin: <a href="/it/mblock-online-senza-installazione/">mBlock online</a>.
+4. <strong>SmartScreen</strong>: se compare *«Windows ha protetto il PC»* → <strong>Ulteriori informazioni</strong> → <strong>Esegui comunque</strong> solo se l’editore è <strong>Makeblock</strong> e la fonte è [mblock.cc](https://www.mblock.cc/en-us/download/).
+5. <strong>Progressione</strong>: copia in `Program Files` senza domande intermedie.
 
 ![Screenshot: progresso installazione mBlock 5 su Windows](/images/blog/installer-mblock/ecran-09-progression.png)
 
 *Barra di avanzamento (Windows 10/11). Crediti: Emmanuel Sauvage, Robot Éducatif — ottobre 2026.*
 
-6. **Fine**: clic **Fine** / **Finish**.
+6. <strong>Fine</strong>: clic <strong>Fine</strong> / <strong>Finish</strong>.
 
 ![Screenshot: fine dell’installer mBlock 5](/capture/installer-mblock-5-sous-windows-10/installation_fin.png)
 
@@ -88,11 +88,11 @@ Approfondimento: [Installare mBlock 5 su Windows 10 e 11](/it/installare-mblock-
 
 <h2 id="driver-ch340">3. Driver USB mBot (CH340): il passaggio da non chiudere</h2>
 
-Alla fine dell’installazione si apre **Driver Setup (CH340 / CH341SER)**:
+Alla fine dell’installazione si apre <strong>Driver Setup (CH340 / CH341SER)</strong>:
 
-- Clic **Install**, attendi *Driver install success*.
-- Il **CH340** è il chip USB-seriale sulla **mCore del mBot**; necessario per **Arduino UNO / Nano** su `COM3`, `COM4`, ecc.
-- **Nessuna iscrizione obbligatoria** per programmare e salvare `.mblock`.
+- Clic <strong>Install</strong>, attendi *Driver install success*.
+- Il <strong>CH340</strong> è il chip USB-seriale sulla <strong>mCore del mBot</strong>; necessario per <strong>Arduino UNO / Nano</strong> su `COM3`, `COM4`, ecc.
+- <strong>Nessuna iscrizione obbligatoria</strong> per programmare e salvare `.mblock`.
 
 ![Screenshot: installazione mBlock 5 completata su Windows](/images/blog/installer-mblock/ecran-10-termine.png)
 
@@ -100,9 +100,9 @@ Alla fine dell’installazione si apre **Driver Setup (CH340 / CH341SER)**:
 
 <h2 id="macos">4. Installazione su Mac (macOS), Linux e Chromebook</h2>
 
-- **Mac**: `.dmg`/`.pkg` → trascina **mBlock** in **Applicazioni**; se bloccato: **Impostazioni di Sistema → Privacy e sicurezza → Apri comunque**.
-- **Linux**: browser con **mLink** ([mBlock online](/it/mblock-online-senza-installazione/)).
-- **Chromebook**: [mBlock online](/it/mblock-online-senza-installazione/) + **mLink** in Chrome.
+- <strong>Mac</strong>: `.dmg`/`.pkg` → trascina <strong>mBlock</strong> in <strong>Applicazioni</strong>; se bloccato: <strong>Impostazioni di Sistema → Privacy e sicurezza → Apri comunque</strong>.
+- <strong>Linux</strong>: browser con <strong>mLink</strong> ([mBlock online](/it/mblock-online-senza-installazione/)).
+- <strong>Chromebook</strong>: [mBlock online](/it/mblock-online-senza-installazione/) + <strong>mLink</strong> in Chrome.
 
 <h2 id="senza-installazione">5. Alternativa nel browser (PC bloccato o Chromebook)</h2>
 
@@ -114,14 +114,14 @@ Confronto: [Quale software mBlock scegliere?](/it/software-mblock-quale-sceglier
 
 <h2 id="dopo-download">6. Impostare la lingua e collegare il mBot</h2>
 
-1. **Globo** → Italiano o English.
-2. **Dispositivi** → **+ Aggiungi** → **mBot** (o **CyberPi / mBot2**) → **OK**.
-3. USB → **Connetti** → porta `COM`.
+1. <strong>Globo</strong> → Italiano o English.
+2. <strong>Dispositivi</strong> → <strong>+ Aggiungi</strong> → <strong>mBot</strong> (o <strong>CyberPi / mBot2</strong>) → <strong>OK</strong>.
+3. USB → <strong>Connetti</strong> → porta `COM`.
 4. [Primi passi con mBlock 5](/it/primi-passi-mblock-5/) · [Installare i blocchi del mBot](/it/installare-blocchi-mbot/).
 
 <h2 id="quale-robot">7. Con quale robot usare mBlock 5?</h2>
 
-L’encart prodotti a fine pagina riassume i link mBot/mBot2. **Le schede sotto** dettagliano i modelli più richiesti con **fascia di prezzo indicativa** su Amazon.it.
+L’encart prodotti a fine pagina riassume i link mBot/mBot2. <strong>Le schede sotto</strong> dettagliano i modelli più richiesti con <strong>fascia di prezzo indicativa</strong> su Amazon.it.
 
 <div class="merchant-cards-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1.25rem 0;">
   <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
@@ -147,13 +147,15 @@ L’encart prodotti a fine pagina riassume i link mBot/mBot2. **Le schede sotto*
 | Sintomo | Causa probabile | Cosa fare |
 |---|---|---|
 | Download bloccato | Antivirus, rete scolastica | Solo [mblock.cc](https://www.mblock.cc/en-us/download/); eccezione dopo verifica; [mBlock online](/it/mblock-online-senza-installazione/) |
-| **No** all’UAC | Nessun admin | Account amministratore o [ide.mblock.cc](https://ide.mblock.cc/) |
-| SmartScreen blocca | File poco noto | **Ulteriori informazioni → Esegui comunque** se **Makeblock** |
-| Nessuna porta **COM** | Driver CH340 saltato | **Setup_Driver_CH341** · [Bluetooth mBlock](/it/mblock-bluetooth-problemi/) |
-| Interfaccia in inglese | Lingua predefinita | **Globo → Italiano** · [Primi passi](/it/primi-passi-mblock-5/) |
+| <strong>No</strong> all’UAC | Nessun admin | Account amministratore o [ide.mblock.cc](https://ide.mblock.cc/) |
+| SmartScreen blocca | File poco noto | <strong>Ulteriori informazioni → Esegui comunque</strong> se <strong>Makeblock</strong> |
+| Nessuna porta <strong>COM</strong> | Driver CH340 saltato | <strong>Setup_Driver_CH341</strong> · [Bluetooth mBlock](/it/mblock-bluetooth-problemi/) |
+| Interfaccia in inglese | Lingua predefinita | <strong>Globo → Italiano</strong> · [Primi passi](/it/primi-passi-mblock-5/) |
 | Blocchi mBot assenti | Estensioni mancanti | [Installare blocchi mBot](/it/installare-blocchi-mbot/) |
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Use only the official Makeblock installer or ide.mblock.cc; install the CH340 driver for USB mBot.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><p>Scaricate solo da Makeblock ufficiale o aprite <strong>ide.mblock.cc</strong>; per mBot in USB installate il driver CH340.</p>
+<p><strong>Consiglio pratico:</strong> Salvate ogni progetto come file .mblock sul PC — recuperate in un attimo dopo un aggiornamento di mBlock.</p>
+</section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where to download?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Official mblock.cc/en-us/download only.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Need an account?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No for offline and USB.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">No install rights?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Use ide.mblock.cc online.</p></div></details></div></section>

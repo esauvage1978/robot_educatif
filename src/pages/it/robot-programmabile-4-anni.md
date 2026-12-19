@@ -106,6 +106,7 @@ Robot «serio» con app a 4 anni — l’app diventa compito degli adulti. Kit c
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
 <p><strong>Il nostro consiglio:</strong> Labirinto in casa → Code &amp; Go. Storie e carte → Tale-Bot Pro. Griglia robusta → Bee-Bot. Tutto senza schermo.</p>
+<p><strong>Consiglio pratico:</strong> Ordinate pile o ricaricabili prima del regalo: un robot fermo il primo giorno finisce in un cassetto.</p>
 </section>
 
 <section class="gt-faq">

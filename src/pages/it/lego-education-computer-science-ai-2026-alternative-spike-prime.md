@@ -82,27 +82,28 @@ faqSchema:
 <p class="when rx-affl">link affiliato</p>
 </article>
 </div></div>
+<p><strong>Consiglio pratico:</strong> Prima dell'acquisto SPIKE verificate app aggiornata e stock del rivenditore: LEGO non vende più Prime in diretta dal 2026.</p>
 </section>
 
-Dal **30 giugno 2026** **LEGO Education** non vende più **SPIKE** in diretta; successore **Computer Science & AI** (**da aprile 2026**, **339,95 $**). Hub, sensori **IA**, **Python**.
+Dal <strong>30 giugno 2026</strong> <strong>LEGO Education</strong> non vende più <strong>SPIKE</strong> in diretta; successore <strong>Computer Science & AI</strong> (<strong>da aprile 2026</strong>, <strong>339,95 $</strong>). Hub, sensori <strong>IA</strong>, <strong>Python</strong>.
 
 ## Posizionamento
 
-- **Target**: secondaria CS.
-- **Prezzo**: ~**340 $** vs **mBot2** ~168 €.
-- **Limite**: mattoncini persi; software meno aperto di **mBlock**.
+- <strong>Target</strong>: secondaria CS.
+- <strong>Prezzo</strong>: ~<strong>340 $</strong> vs <strong>mBot2</strong> ~168 €.
+- <strong>Limite</strong>: mattoncini persi; software meno aperto di <strong>mBlock</strong>.
 
 ## Alternative
 
-1. **[mBot2](/it/mbot-vs-mbot2/)** — Python, Wi-Fi, <a href="/go/az-it-9c79b7f2c0/" rel="sponsored nofollow noopener">mBot2 su Amazon.it</a>.
-2. **[mBot](/it/mbot-il-mio-primo-robot-educativo/)** — blocchi, <a href="/go/az-it-2b788b17eb/" rel="sponsored nofollow noopener">mBot su Amazon.it</a>.
+1. <strong>[mBot2](/it/mbot-vs-mbot2/)</strong> — Python, Wi-Fi, <a href="/go/az-it-9c79b7f2c0/" rel="sponsored nofollow noopener">mBot2 su Amazon.it</a>.
+2. <strong>[mBot](/it/mbot-il-mio-primo-robot-educativo/)</strong> — blocchi, <a href="/go/az-it-2b788b17eb/" rel="sponsored nofollow noopener">mBot su Amazon.it</a>.
 
 [mBot vs LEGO](/it/mbot-vs-lego-robot/), [guida](/it/miglior-robot-programmabile-per-bambini/).
 
 <h2 id="faq">FAQ</h2>
 
 ### Cosa sostituisce SPIKE Prime nel 2026?
-Il kit **Computer Science & AI** di LEGO Education.
+Il kit <strong>Computer Science & AI</strong> di LEGO Education.
 
 ### mBot2 o LEGO CS e IA?
-**LEGO** per meccanica e curriculum ufficiale; **mBot2** per Python e budget inferiore.
+<strong>LEGO</strong> per meccanica e curriculum ufficiale; <strong>mBot2</strong> per Python e budget inferiore.

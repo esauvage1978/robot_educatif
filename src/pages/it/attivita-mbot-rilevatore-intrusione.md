@@ -25,16 +25,16 @@ Alcuni link di questa pagina sono di affiliazione. Se acquisti tramite questi li
 </section>
 
 
-Trasformi il tuo **mBot** in un piccolo «guardiano»:
+Trasformi il tuo <strong>mBot</strong> in un piccolo «guardiano»:
 
-- **Sorveglia** ciò che ha davanti (con il **sensore ultrasonico**).
-- Se qualcosa si muove ed «entra» nella zona, attiva un **allarme**:
-  - LED **rossi**
-  - una faccia «scontenta» sulla **matrice LED**
-  - un **bip**
-- Nella versione migliorata, **conta** anche il numero di intrusioni.
+- <strong>Sorveglia</strong> ciò che ha davanti (con il <strong>sensore ultrasonico</strong>).
+- Se qualcosa si muove ed «entra» nella zona, attiva un <strong>allarme</strong>:
+  - LED <strong>rossi</strong>
+  - una faccia «scontenta» sulla <strong>matrice LED</strong>
+  - un <strong>bip</strong>
+- Nella versione migliorata, <strong>conta</strong> anche il numero di intrusioni.
 
-> **In classe / a casa:** abbassa il volume del buzzer o usa **solo i LED** se l’aula è silenziosa o se ci sono persone sensibili al rumore.
+> <strong>In classe / a casa:</strong> abbassa il volume del buzzer o usa <strong>solo i LED</strong> se l’aula è silenziosa o se ci sono persone sensibili al rumore.
 
 ## 1. Prerequisiti
 
@@ -43,21 +43,21 @@ Prima di iniziare, assicurati di avere:
 - Un [robot educativo mBot (Makeblock)](/it/mbot-il-mio-primo-robot-educativo/).
 - [mBlock 5 installato](/it/installare-mblock-5-windows/).
 - Una prima presa di confidenza con l’[interfaccia mBlock 5](/it/primi-passi-mblock-5/) (dove sono i blocchi, l’area script, la scheda Dispositivo).
-- I [blocchi di istruzione del mBot](/it/installare-blocchi-mbot/) (i blocchi **arancioni**).
+- I [blocchi di istruzione del mBot](/it/installare-blocchi-mbot/) (i blocchi <strong>arancioni</strong>).
 
-**Consiglio**: per evitare problemi di connessione, inizia se possibile in **USB** (il Bluetooth funziona, ma può essere più capriccioso).
+<strong>Consiglio</strong>: per evitare problemi di connessione, inizia se possibile in <strong>USB</strong> (il Bluetooth funziona, ma può essere più capriccioso).
 
 ## 2. Sensore ultrasonico
 
-Il **sensore ultrasonico** serve a misurare una **distanza**.
+Il <strong>sensore ultrasonico</strong> serve a misurare una <strong>distanza</strong>.
 
 ### Come funziona (versione semplice)
 
 Il sensore fa come un pipistrello:
 
-- **Invia** un piccolo «ping» (un ultrasuono, inudibile).
-- **Ascolta** l’eco che torna dopo aver rimbalzato su un ostacolo.
-- Calcola la distanza con il **tempo** tra «ping» ed «eco».
+- <strong>Invia</strong> un piccolo «ping» (un ultrasuono, inudibile).
+- <strong>Ascolta</strong> l’eco che torna dopo aver rimbalzato su un ostacolo.
+- Calcola la distanza con il <strong>tempo</strong> tra «ping» ed «eco».
 
 ```text
 mBot (sensore)                         ostacolo
@@ -68,30 +68,30 @@ mBot (sensore)                         ostacolo
 <details>
 <summary><strong>Per chi vuole approfondire</strong> — fisica del suono e formula della distanza</summary>
 
-Il suono viaggia nell’aria a una velocità finita: in pratica si usa spesso **circa 340 m/s** (in realtà piuttosto **~343 m/s a 20 °C**; il valore esatto dipende un po’ da **temperatura** e **umidità**).
+Il suono viaggia nell’aria a una velocità finita: in pratica si usa spesso <strong>circa 340 m/s</strong> (in realtà piuttosto <strong>~343 m/s a 20 °C</strong>; il valore esatto dipende un po’ da <strong>temperatura</strong> e <strong>umidità</strong>).
 
-Alla scala dell’Universo, 340 m/s è **enorme** per un essere umano (come un aereo di linea). Alla scala di un **piccolo robot** a poche decine di centimetri da un ostacolo, è invece **abbastanza lento** — e per fortuna:
+Alla scala dell’Universo, 340 m/s è <strong>enorme</strong> per un essere umano (come un aereo di linea). Alla scala di un <strong>piccolo robot</strong> a poche decine di centimetri da un ostacolo, è invece <strong>abbastanza lento</strong> — e per fortuna:
 
-- la **luce** va quasi a **300 000 km al secondo**: per misurare una distanza «soggiorno / aula», un sensore luminoso (laser, infrarosso molto rapido) vedrebbe un ritardo quasi nullo;
-- l’**onda sonora**, invece, impiega un **tempo misurabile** per l’**andata e ritorno**. È questo ritardo (qualche **microsecondo** o millisecondo) che la scheda del sensore misura con un cronometro elettronico.
+- la <strong>luce</strong> va quasi a <strong>300 000 km al secondo</strong>: per misurare una distanza «soggiorno / aula», un sensore luminoso (laser, infrarosso molto rapido) vedrebbe un ritardo quasi nullo;
+- l’<strong>onda sonora</strong>, invece, impiega un <strong>tempo misurabile</strong> per l’<strong>andata e ritorno</strong>. È questo ritardo (qualche <strong>microsecondo</strong> o millisecondo) che la scheda del sensore misura con un cronometro elettronico.
 
-**Formula (andata e ritorno).** Se `t` è il tempo tra l’emissione del ping e il ritorno dell’eco, la distanza `d` fino all’ostacolo è:
+<strong>Formula (andata e ritorno).</strong> Se `t` è il tempo tra l’emissione del ping e il ritorno dell’eco, la distanza `d` fino all’ostacolo è:
 
 `d = (v_suono × t) / 2`
 
-Il **÷2** viene dal fatto che `t` conta il **tragitto andata + ritorno**: l’onda percorre **due volte** la distanza `d`.
+Il <strong>÷2</strong> viene dal fatto che `t` conta il <strong>tragitto andata + ritorno</strong>: l’onda percorre <strong>due volte</strong> la distanza `d`.
 
-**Esempio d’ordine di grandezza.** Per un ostacolo a **34 cm** (0,34 m), l’andata e ritorno rappresenta **0,68 m**; con `v_suono ≈ 340 m/s`, il ritardo è dell’ordine di `0,68 / 340 ≈ 0,002 s`, cioè **2 ms**. È breve per noi, ma **ampiamente sufficiente** per un chip elettronico — da cui la precisione «a pochi centimetri» dei sensori ultrasonici comuni.
+<strong>Esempio d’ordine di grandezza.</strong> Per un ostacolo a <strong>34 cm</strong> (0,34 m), l’andata e ritorno rappresenta <strong>0,68 m</strong>; con `v_suono ≈ 340 m/s`, il ritardo è dell’ordine di `0,68 / 340 ≈ 0,002 s`, cioè <strong>2 ms</strong>. È breve per noi, ma <strong>ampiamente sufficiente</strong> per un chip elettronico — da cui la precisione «a pochi centimetri» dei sensori ultrasonici comuni.
 
 </details>
 
 ### Consigli pratici (per misure stabili)
 
-- Il sensore in genere funziona bene tra **~3 cm e ~400 cm**.
-- Per testare, usa un ostacolo **piatto** (libro, scatola), ben di fronte.
-- Se l’ostacolo è **morbido** (tenda) o **inclinato**, la misura può «saltare».
+- Il sensore in genere funziona bene tra <strong>~3 cm e ~400 cm</strong>.
+- Per testare, usa un ostacolo <strong>piatto</strong> (libro, scatola), ben di fronte.
+- Se l’ostacolo è <strong>morbido</strong> (tenda) o <strong>inclinato</strong>, la misura può «saltare».
 
-In questa attività non cerchiamo una misura perfetta al millimetro: vogliamo soprattutto rilevare un **cambiamento** (qualcosa è apparso / si è mosso).
+In questa attività non cerchiamo una misura perfetta al millimetro: vogliamo soprattutto rilevare un <strong>cambiamento</strong> (qualcosa è apparso / si è mosso).
 
 
 | Ruolo | Nome tipico nel codice | Nome consigliato IT | Nota |
@@ -105,14 +105,14 @@ In questa attività non cerchiamo una misura perfetta al millimetro: vogliamo so
 
 ### 3.1 Programma di base
 
-**Scopo**: il robot memorizza una distanza di «riferimento» all’avvio, poi confronta in loop.  
+<strong>Scopo</strong>: il robot memorizza una distanza di «riferimento» all’avvio, poi confronta in loop.  
 Se cambia molto, grida «intrusione!».
 
 #### L’idea
 
 1. Posiziona il mBot in modo che guardi la zona da sorvegliare.
 2. Attende 3 secondi (il tempo di posarlo).
-3. Misura una prima distanza: è il **riferimento**.
+3. Misura una prima distanza: è il <strong>riferimento</strong>.
 4. Poi misura in loop:
    - se è quasi uguale → resta calmo
    - se è molto diverso → attiva l’allarme
@@ -140,7 +140,7 @@ Per darti il tempo di:
 
 ### 3.1 bis Redazione del programma (mBlock 5) — versione molto guidata
 
-**Da creare in Variabili**:
+<strong>Da creare in Variabili</strong>:
 
 | Variabile (codice) | Nome IT consigliato | A cosa serve |
 |---|---|---|
@@ -148,25 +148,25 @@ Per darti il tempo di:
 | `mesure` | `misura` | Distanza attuale (cm) |
 | `intrusions` | `intrusioni` | Contatore (versione 3.2); alias didattico `nbr_intrusion` = stesso valore passato a un blocco |
 
-**Programma di base (rilevamento semplice)**:
+<strong>Programma di base (rilevamento semplice)</strong>:
 
-1. **Quando si clicca la bandiera verde** *(o «quando il mBot si avvia» se carichi)*  
-2. **Attendere 3 secondi**  
-3. **Impostare `reference` a** la `distanza ultrasonica (cm)`  
-4. **Per sempre**:
+1. <strong>Quando si clicca la bandiera verde</strong> *(o «quando il mBot si avvia» se carichi)*  
+2. <strong>Attendere 3 secondi</strong>  
+3. <strong>Impostare `reference` a</strong> la `distanza ultrasonica (cm)`  
+4. <strong>Per sempre</strong>:
    - impostare `mesure` alla `distanza ultrasonica (cm)`
-   - **se** `mesure` è molto diversa da `reference` **allora**:
-     - LED **rossi**
+   - <strong>se</strong> `mesure` è molto diversa da `reference` <strong>allora</strong>:
+     - LED <strong>rossi</strong>
      - faccia «arrabbiata»
-     - suonare una nota (bip) **0,25 pulsazione**
-   - **altrimenti**:
-     - LED **verdi**
+     - suonare una nota (bip) <strong>0,25 pulsazione</strong>
+   - <strong>altrimenti</strong>:
+     - LED <strong>verdi</strong>
      - faccia «calma»
 
 #### Il trucco che cambia tutto (molto importante)
 
 Il sensore può variare un po’ anche se nessuno passa.  
-Quindi invece di «≠», usa una **soglia**, ad esempio **3 cm**:
+Quindi invece di «≠», usa una <strong>soglia</strong>, ad esempio <strong>3 cm</strong>:
 
 ```text
 se |mesure - reference| > 3 allora intrusione
@@ -180,7 +180,7 @@ Così un piccolo «tremolio» di misura non fa scattare l’allarme.
 ## 3.2 Aggiunta di funzionalità
 
 Il programma di base funziona, ma manca una cosa:  
-**quante volte** è passato qualcuno?
+<strong>quante volte</strong> è passato qualcuno?
 
 Quindi:
 
@@ -192,9 +192,9 @@ Quindi:
 
 #### Da aggiungere nei blocchi (versione semplice)
 
-- All’inizio: **impostare `intrusions` a 0**
+- All’inizio: <strong>impostare `intrusions` a 0</strong>
 - Nel ramo «intrusione»:
-  - **aggiungere 1 a `intrusions`**
+  - <strong>aggiungere 1 a `intrusions`</strong>
   - mostrare `intrusions` sulla matrice LED
 
 > Suggerimento: per evitare di contare 20 volte la stessa intrusione (quando qualcuno resta davanti), aggiungi `attendere 1 secondo` dopo l’allarme.
@@ -203,19 +203,19 @@ Quindi:
 
 Quando lo script cresce, diventa difficile da leggere.
 
-Quindi organizziamo le azioni in «piccole funzioni» (in mBlock: **I miei blocchi**).
+Quindi organizziamo le azioni in «piccole funzioni» (in mBlock: <strong>I miei blocchi</strong>).
 
-**Scopo**: che il programma principale resti corto e chiaro.
+<strong>Scopo</strong>: che il programma principale resti corto e chiaro.
 
 ![Immagine del programma con contatore e sottoprogrammi](/capture/activite-mbot-detecteur-dintrusion/programme-detection-compteur-intrusion-sous-programme.png)
 
 #### Idea di suddivisione (molto semplice)
 
-- **Blocco personalizzato «Stato standby»**:
+- <strong>Blocco personalizzato «Stato standby»</strong>:
   - LED verdi
   - faccia calma
   - *(opzione didattica)* un parametro `nbr_intrusion` per mostrare il contatore anche in standby — vedi riquadro sotto
-- **Blocco personalizzato «Allarme intrusione»**:
+- <strong>Blocco personalizzato «Allarme intrusione»</strong>:
   - LED rossi
   - faccia arrabbiata
   - bip
@@ -224,37 +224,37 @@ Quindi organizziamo le azioni in «piccole funzioni» (in mBlock: **I miei blocc
 
 Poi, nel loop, fai solo:
 
-- se intrusione → chiamare **Allarme intrusione**
-- altrimenti → chiamare **Stato standby**
+- se intrusione → chiamare <strong>Allarme intrusione</strong>
+- altrimenti → chiamare <strong>Stato standby</strong>
 
 #### Perché ho aggiunto `nbr_intrusion` al blocco «Stato standby»? (didattica)
 
-Per l’insegnamento, ho volutamente dato al blocco personalizzato **«Stato standby»** un **parametro** del tipo `nbr_intrusion`, anche se **non era strettamente necessario**.
+Per l’insegnamento, ho volutamente dato al blocco personalizzato <strong>«Stato standby»</strong> un <strong>parametro</strong> del tipo `nbr_intrusion`, anche se <strong>non era strettamente necessario</strong>.
 
-In mBlock / Scratch, la variabile `intrusions` è in genere una variabile **globale**: una volta creata nella scheda *Variabili*, **tutto il programma** (compreso l’interno di un blocco personalizzato) può **leggerla** e **modificarla** senza doverla «passare come argomento».
+In mBlock / Scratch, la variabile `intrusions` è in genere una variabile <strong>globale</strong>: una volta creata nella scheda *Variabili*, <strong>tutto il programma</strong> (compreso l’interno di un blocco personalizzato) può <strong>leggerla</strong> e <strong>modificarla</strong> senza doverla «passare come argomento».
 
 **Cos’è lo *scope* di una variabile?**
 
-In informatica, lo **scope** (o portata) è **il posto del programma in cui una variabile esiste ed è visibile**.
+In informatica, lo <strong>scope</strong> (o portata) è <strong>il posto del programma in cui una variabile esiste ed è visibile</strong>.
 
-- **Variabile globale**: conosciuta **dappertutto** nel progetto (script principale, blocchi personalizzati, ecc.). Spesso è il caso di `intrusions`.
-- **Variabile locale**: visibile **solo** in un piccolo pezzo di codice (ad esempio **dentro** una funzione, o un parametro che esiste solo per quel blocco). Quando la funzione termina, quella variabile spesso «scompare» dal punto di vista del programma.
+- <strong>Variabile globale</strong>: conosciuta <strong>dappertutto</strong> nel progetto (script principale, blocchi personalizzati, ecc.). Spesso è il caso di `intrusions`.
+- <strong>Variabile locale</strong>: visibile <strong>solo</strong> in un piccolo pezzo di codice (ad esempio <strong>dentro</strong> una funzione, o un parametro che esiste solo per quel blocco). Quando la funzione termina, quella variabile spesso «scompare» dal punto di vista del programma.
 
-Quindi, per **Stato standby**, si *potrebbe* usare direttamente `intrusions` dentro il blocco: il contatore sarebbe comunque corretto, grazie allo scope **globale**.
+Quindi, per <strong>Stato standby</strong>, si *potrebbe* usare direttamente `intrusions` dentro il blocco: il contatore sarebbe comunque corretto, grazie allo scope <strong>globale</strong>.
 
-**Allora perché aggiungere `nbr_intrusion` lo stesso?**
+<strong>Allora perché aggiungere `nbr_intrusion` lo stesso?</strong>
 
-- Per mostrare agli studenti l’idea di **funzione che riceve un’informazione** (come in matematica: \(f(x)\)), anche se qui l’informazione è già disponibile altrove.
-- Per preparare linguaggi in cui si evita di contare troppo sulle variabili globali: si **passano esplicitamente** i valori di cui il blocco ha bisogno, il che rende il programma più leggibile.
+- Per mostrare agli studenti l’idea di <strong>funzione che riceve un’informazione</strong> (come in matematica: \(f(x)\)), anche se qui l’informazione è già disponibile altrove.
+- Per preparare linguaggi in cui si evita di contare troppo sulle variabili globali: si <strong>passano esplicitamente</strong> i valori di cui il blocco ha bisogno, il che rende il programma più leggibile.
 
-Quando mBlock **genera** il programma in **C** (Arduino), si vede spesso sotto forma di **funzioni** con **parametri**. Lo screenshot sotto illustra questa idea di scope e il modo in cui il blocco personalizzato riceve `nbr_intrusion`:
+Quando mBlock <strong>genera</strong> il programma in <strong>C</strong> (Arduino), si vede spesso sotto forma di <strong>funzioni</strong> con <strong>parametri</strong>. Lo screenshot sotto illustra questa idea di scope e il modo in cui il blocco personalizzato riceve `nbr_intrusion`:
 
 ![Estratto di codice C: scope della variabile intrusions e parametro nbr_intrusion](/capture/activite-mbot-detecteur-dintrusion/code-c-portee-variable.png)
 
 ## 3.4 Ottimizzazione della visualizzazione
 
-Ultimo piccolo dettaglio: a volte il contatore si mostra con **virgole** (es. `3.00`).  
-Per un contatore di intrusioni vogliamo un **numero intero**: `1`, `2`, `3`…
+Ultimo piccolo dettaglio: a volte il contatore si mostra con <strong>virgole</strong> (es. `3.00`).  
+Per un contatore di intrusioni vogliamo un <strong>numero intero</strong>: `1`, `2`, `3`…
 
 ### Opzione 1 (consigliata per i più giovani): restare nei blocchi
 
@@ -282,8 +282,8 @@ Puoi scaricare i programmi mBlock dell’attività:
 
 Se preferisci ricostruirlo a mano, puoi anche seguire:
 
-- la sezione **3.1 bis** (programma di base),
-- poi le aggiunte delle sezioni **3.2** e **3.3**,
+- la sezione <strong>3.1 bis</strong> (programma di base),
+- poi le aggiunte delle sezioni <strong>3.2</strong> e <strong>3.3</strong>,
 - aiutandoti con gli screenshot.
 
 Vedi anche: [Programmi mBlock](/programmes/) (indice francese).
@@ -296,9 +296,9 @@ Se vuoi progredire, ecco una progressione «facile»:
 - aggiungere un LED «arancione» quando l’ostacolo è «in mezzo»,
 - poi passare ad altre attività mBot del sito (sensori, motori, piccole sfide).
 
-E se vuoi andare oltre in programmazione, Scratch/mBlock sono una porta d’ingresso ottima: la cosa più importante è capire **variabili + condizioni + loop**.
+E se vuoi andare oltre in programmazione, Scratch/mBlock sono una porta d’ingresso ottima: la cosa più importante è capire <strong>variabili + condizioni + loop</strong>.
 
-**Per la classe**: i nostri [10 progetti mBot gratis](/it/10-progetti-mbot-gratis-classe/) propongono una progressione completa in 10 sessioni, con schede alunni e soluzioni in PDF.
+<strong>Per la classe</strong>: i nostri [10 progetti mBot gratis](/it/10-progetti-mbot-gratis-classe/) propongono una progressione completa in 10 sessioni, con schede alunni e soluzioni in PDF.
 
 [mBot — Amazon.it](/go/az-it-2b788b17eb/)
 
@@ -330,3 +330,5 @@ Modifica i centimetri nel blocco condizione; 3–5 cm vanno bene in laboratorio.
 </div>
 </section>
 <aside class="rx-follow"><h3>Resta sul tema</h3><p>Attività mBot e guide Makeblock su Robot Éducatif.</p></aside>
+
+<p><strong>Consiglio pratico:</strong> Prima seduta: collegate in USB, caricate un esempio ufficiale Makeblock e solo dopo provate il Bluetooth.</p>

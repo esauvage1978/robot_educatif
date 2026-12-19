@@ -42,95 +42,95 @@ Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite questi li
 </ul>
 </section>
 
-**mBlock online** (gratuito su **[ide.mblock.cc](https://ide.mblock.cc/)**) permette di programmare con **blocchi in stile Scratch 3** e **Python** (sui dispositivi supportati) **direttamente nel browser**, senza installare il software desktop completo (~1 GB). È la soluzione ideale su un **Chromebook**, su un **PC scolastico senza diritti amministratore**, o per avviare un laboratorio in meno di 30 secondi.
+<strong>mBlock online</strong> (gratuito su <strong>[ide.mblock.cc](https://ide.mblock.cc/)</strong>) permette di programmare con <strong>blocchi in stile Scratch 3</strong> e <strong>Python</strong> (sui dispositivi supportati) <strong>direttamente nel browser</strong>, senza installare il software desktop completo (~1 GB). È la soluzione ideale su un <strong>Chromebook</strong>, su un <strong>PC scolastico senza diritti amministratore</strong>, o per avviare un laboratorio in meno di 30 secondi.
 
 ![Interfaccia di mBlock online (ide.mblock.cc): scena Panda, blocchi Scratch e area script](/images/blog/guides-2026/mblock-online-wikimedia.png)
 
 <h2 id="passo-passo">1. Guida passo passo: aprire ide.mblock.cc in Chrome o Edge</h2>
 
-Ecco come avviare una sessione su **mBlock online** in meno di un minuto:
+Ecco come avviare una sessione su <strong>mBlock online</strong> in meno di un minuto:
 
-1. **Apri Chrome o Edge (versione recente)** — Firefox e Safari spesso limitano l’accesso USB seriale (**WebSerial** / **WebUSB**). **Google Chrome**, **Microsoft Edge** e **Chromium** gestiscono nativamente la comunicazione con le schede robotiche.
-2. **Vai su `https://ide.mblock.cc/`** — l’area di lavoro carica con la mascotte Panda.
-3. **Imposta la lingua dell’interfaccia** — clicca l’icona **globo** in alto a sinistra della barra blu, poi scegli **Italiano** (o un’altra lingua). Le categorie (*Movimento, Aspetto, Eventi, Controllo, Sensori*) si aggiornano subito.
-4. **Scegli il bersaglio (Sprite o Dispositivi)**:
-   - Scheda **Sprite (Oggetti)**: crea un gioco o un’animazione a schermo come in Scratch, senza robot collegato.
-   - Scheda **Dispositivi (Devices)**: programma un **mBot**, **mBot2 (CyberPi)**, **mBot Ranger**, **Codey Rocky**, **Halocode** o una scheda **Arduino UNO / Mega**.
+1. <strong>Apri Chrome o Edge (versione recente)</strong> — Firefox e Safari spesso limitano l’accesso USB seriale (<strong>WebSerial</strong> / <strong>WebUSB</strong>). <strong>Google Chrome</strong>, <strong>Microsoft Edge</strong> e <strong>Chromium</strong> gestiscono nativamente la comunicazione con le schede robotiche.
+2. <strong>Vai su `https://ide.mblock.cc/`</strong> — l’area di lavoro carica con la mascotte Panda.
+3. <strong>Imposta la lingua dell’interfaccia</strong> — clicca l’icona <strong>globo</strong> in alto a sinistra della barra blu, poi scegli <strong>Italiano</strong> (o un’altra lingua). Le categorie (*Movimento, Aspetto, Eventi, Controllo, Sensori*) si aggiornano subito.
+4. <strong>Scegli il bersaglio (Sprite o Dispositivi)</strong>:
+   - Scheda <strong>Sprite (Oggetti)</strong>: crea un gioco o un’animazione a schermo come in Scratch, senza robot collegato.
+   - Scheda <strong>Dispositivi (Devices)</strong>: programma un <strong>mBot</strong>, <strong>mBot2 (CyberPi)</strong>, <strong>mBot Ranger</strong>, <strong>Codey Rocky</strong>, <strong>Halocode</strong> o una scheda <strong>Arduino UNO / Mega</strong>.
 
 <h2 id="collegare-mbot">2. Collegare un mBot o mBot2 in USB con mLink / WebUSB</h2>
 
-Di default un browser è isolato dall’hardware del computer per sicurezza. Perché **mBlock online (`ide.mblock.cc`)** possa inviare il programma sul cavo USB del robot, coesistono due modalità:
+Di default un browser è isolato dall’hardware del computer per sicurezza. Perché <strong>mBlock online (`ide.mblock.cc`)</strong> possa inviare il programma sul cavo USB del robot, coesistono due modalità:
 
 ### Passo A — Aggiungere il robot nella scheda Dispositivi
 
-1. In basso a sinistra sotto la scena, apri la scheda **Dispositivi**.
-2. Se *CyberPi* è mostrato per impostazione predefinita e usi un **mBot classico (v1.1)**, clicca **+ Aggiungi**, seleziona **mBot** nella libreria dispositivi e conferma con **OK**.
-3. Per attivare le estensioni (matrice LED, servo, sensore ultrasonico…), clicca **+ Estensione** in fondo alla colonna dei blocchi (vedi [Installare i blocchi mBot](/it/installare-blocchi-mbot/)).
+1. In basso a sinistra sotto la scena, apri la scheda <strong>Dispositivi</strong>.
+2. Se *CyberPi* è mostrato per impostazione predefinita e usi un <strong>mBot classico (v1.1)</strong>, clicca <strong>+ Aggiungi</strong>, seleziona <strong>mBot</strong> nella libreria dispositivi e conferma con <strong>OK</strong>.
+3. Per attivare le estensioni (matrice LED, servo, sensore ultrasonico…), clicca <strong>+ Estensione</strong> in fondo alla colonna dei blocchi (vedi [Installare i blocchi mBot](/it/installare-blocchi-mbot/)).
 
 ### Passo B — Stabilire il collegamento USB (mLink 2 o connessione Web diretta)
 
-1. Collega il **mBot** in USB al computer e metti l’interruttore del robot su **ON**.
-2. Clicca il pulsante blu **Connetti** in basso a sinistra di `ide.mblock.cc`.
-3. Se il servizio **mLink** non è ancora attivo, mBlock online propone di avviare o scaricare **mLink** (ponte leggero di circa 60 MB per Windows, Mac, Linux o estensione Chromebook):
-   - Su **Chromebook**, installa l’estensione ufficiale *mLink* dal Chrome Web Store.
-   - Su **Windows / Mac**, se mLink è già presente, seleziona **Mostra tutti i dispositivi collegabili**, scegli la porta seriale (`COM3`, `COM4` o `/dev/tty.wchusbserial…`) e clicca **Connetti**.
+1. Collega il <strong>mBot</strong> in USB al computer e metti l’interruttore del robot su <strong>ON</strong>.
+2. Clicca il pulsante blu <strong>Connetti</strong> in basso a sinistra di `ide.mblock.cc`.
+3. Se il servizio <strong>mLink</strong> non è ancora attivo, mBlock online propone di avviare o scaricare <strong>mLink</strong> (ponte leggero di circa 60 MB per Windows, Mac, Linux o estensione Chromebook):
+   - Su <strong>Chromebook</strong>, installa l’estensione ufficiale *mLink* dal Chrome Web Store.
+   - Su <strong>Windows / Mac</strong>, se mLink è già presente, seleziona <strong>Mostra tutti i dispositivi collegabili</strong>, scegli la porta seriale (`COM3`, `COM4` o `/dev/tty.wchusbserial…`) e clicca <strong>Connetti</strong>.
 4. Scegli infine la modalità in basso a sinistra:
-   - **Modalità Live**: il programma gira in tempo reale con il cavo collegato (ideale per testare con la bandiera verde).
-   - **Modalità Carica (Upload)**: il codice viene compilato e flashato nella memoria del mBot così funziona in autonomia una volta scollegato il cavo.
+   - <strong>Modalità Live</strong>: il programma gira in tempo reale con il cavo collegato (ideale per testare con la bandiera verde).
+   - <strong>Modalità Carica (Upload)</strong>: il codice viene compilato e flashato nella memoria del mBot così funziona in autonomia una volta scollegato il cavo.
 
 <h2 id="salvare-senza-account">3. Salvare e riaprire un file .mblock senza creare un account</h2>
 
-In classe o a casa **non è obbligatorio creare un account Makeblock** (evita anche la raccolta di e-mail degli alunni):
+In classe o a casa <strong>non è obbligatorio creare un account Makeblock</strong> (evita anche la raccolta di e-mail degli alunni):
 
-- **Per salvare il lavoro**: clicca **File** (in alto a sinistra) → **Salva sul computer**. Il browser scarica un file `.mblock` in *Download* o su una chiavetta USB.
-- **Per riprendere un progetto**: su `ide.mblock.cc`, clicca **File → Apri dal computer** e seleziona il file `.mblock`.
-- **Compatibilità totale**: un file `.mblock` creato su `ide.mblock.cc` si apre allo stesso modo nell’app desktop [mBlock 5](/it/scaricare-mblock-5-gratis/), e viceversa.
+- <strong>Per salvare il lavoro</strong>: clicca <strong>File</strong> (in alto a sinistra) → <strong>Salva sul computer</strong>. Il browser scarica un file `.mblock` in *Download* o su una chiavetta USB.
+- <strong>Per riprendere un progetto</strong>: su `ide.mblock.cc`, clicca <strong>File → Apri dal computer</strong> e seleziona il file `.mblock`.
+- <strong>Compatibilità totale</strong>: un file `.mblock` creato su `ide.mblock.cc` si apre allo stesso modo nell’app desktop [mBlock 5](/it/scaricare-mblock-5-gratis/), e viceversa.
 
 <h2 id="confronto">4. Confronto: mBlock online vs mBlock 5 desktop</h2>
 
-| Criterio | **mBlock online (`ide.mblock.cc`)** | **mBlock 5 desktop (Windows / Mac)** |
+| Criterio | <strong>mBlock online (`ide.mblock.cc`)</strong> | <strong>mBlock 5 desktop (Windows / Mac)</strong> |
 |---|---|---|
-| **Installazione richiesta** | **Nessuna** (o piccolo ponte mLink ~60 MB per USB) | Installer completo (~380 MB di download, ~1 GB su disco) |
-| **Chromebook e PC bloccati** | **Perfettamente adatto** | Non installabile su Chromebook |
-| **Funzionamento offline** | No (serve caricare `ide.mblock.cc`) | **100 % offline** una volta installato |
-| **Programmazione a schermo (Scratch)** | Immediata, zero configurazione | Immediata dopo l’installazione |
-| **Caricamento USB mBot / mBot2** | Sì via Chrome/Edge + mLink | **Molto stabile** (driver CH340 incluso) |
-| **Aggiornamento firmware e Bluetooth** | Più sensibile alle impostazioni del browser | **Consigliato** per ripristinare il programma predefinito |
+| <strong>Installazione richiesta</strong> | <strong>Nessuna</strong> (o piccolo ponte mLink ~60 MB per USB) | Installer completo (~380 MB di download, ~1 GB su disco) |
+| <strong>Chromebook e PC bloccati</strong> | <strong>Perfettamente adatto</strong> | Non installabile su Chromebook |
+| <strong>Funzionamento offline</strong> | No (serve caricare `ide.mblock.cc`) | <strong>100 % offline</strong> una volta installato |
+| <strong>Programmazione a schermo (Scratch)</strong> | Immediata, zero configurazione | Immediata dopo l’installazione |
+| <strong>Caricamento USB mBot / mBot2</strong> | Sì via Chrome/Edge + mLink | <strong>Molto stabile</strong> (driver CH340 incluso) |
+| <strong>Aggiornamento firmware e Bluetooth</strong> | Più sensibile alle impostazioni del browser | <strong>Consigliato</strong> per ripristinare il programma predefinito |
 
-Per confrontare anche l’app tablet **mBlock Blockly** e l’editor **Python**, consulta [Quale software mBlock scegliere](/it/software-mblock-quale-scegliere/).
+Per confrontare anche l’app tablet <strong>mBlock Blockly</strong> e l’editor <strong>Python</strong>, consulta [Quale software mBlock scegliere](/it/software-mblock-quale-scegliere/).
 
 <h2 id="problemi">5. Risoluzione problemi: perché il mBot non viene rilevato online?</h2>
 
-1. **Nessuna porta COM nella finestra Connetti**:
-   - Verifica che l’interruttore del mBot sia su **ON** e che usi un cavo USB con dati (alcuni cavi di ricarica telefono non hanno i fili dati).
-   - Spunta **Mostra tutti i dispositivi collegabili**.
-   - Se manca il driver seriale su Windows, installa il driver **CH340** via mLink o segui [Installare mBlock 5 su Windows](/it/installare-mblock-5-windows/).
-2. **Usi Firefox o Safari**:
-   - Apri `https://ide.mblock.cc/` in **Google Chrome** o **Microsoft Edge**.
-3. **Il Bluetooth si interrompe o rifiuta l’associazione**:
-   - Non associare mai il mBot prima nelle impostazioni Bluetooth di Windows: passa dal pulsante **Connetti** di mBlock. Dettagli: [Problemi Bluetooth mBlock](/it/mblock-bluetooth-problemi/).
+1. <strong>Nessuna porta COM nella finestra Connetti</strong>:
+   - Verifica che l’interruttore del mBot sia su <strong>ON</strong> e che usi un cavo USB con dati (alcuni cavi di ricarica telefono non hanno i fili dati).
+   - Spunta <strong>Mostra tutti i dispositivi collegabili</strong>.
+   - Se manca il driver seriale su Windows, installa il driver <strong>CH340</strong> via mLink o segui [Installare mBlock 5 su Windows](/it/installare-mblock-5-windows/).
+2. <strong>Usi Firefox o Safari</strong>:
+   - Apri `https://ide.mblock.cc/` in <strong>Google Chrome</strong> o <strong>Microsoft Edge</strong>.
+3. <strong>Il Bluetooth si interrompe o rifiuta l’associazione</strong>:
+   - Non associare mai il mBot prima nelle impostazioni Bluetooth di Windows: passa dal pulsante <strong>Connetti</strong> di mBlock. Dettagli: [Problemi Bluetooth mBlock](/it/mblock-bluetooth-problemi/).
 
 <h2 id="robot-compatibili">6. Robot compatibili</h2>
 
 I robot educativi Makeblock si programmano da `ide.mblock.cc`. Verifica nome della scheda e prezzo del giorno prima dell’acquisto:
 
-- **[Makeblock mBot (circa 8–12 anni)](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21)** — classico delle scuole · blocchi Scratch e Arduino · [vedi prezzo su Amazon.it](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21)
-- **[Makeblock mBot2 CyberPi (circa 10–14 anni)](https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21)** — schermo a colori, Wi‑Fi, batteria · blocchi e Python
-- **[Makeblock Codey Rocky (circa 6–12 anni)](https://www.amazon.it/dp/B07CGH8NZ7?tag=roboteducat0f-21)** — pronto all’uso, matrice LED · Scratch e Python
+- <strong>[Makeblock mBot (circa 8–12 anni)](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21)</strong> — classico delle scuole · blocchi Scratch e Arduino · [vedi prezzo su Amazon.it](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21)
+- <strong>[Makeblock mBot2 CyberPi (circa 10–14 anni)](https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21)</strong> — schermo a colori, Wi‑Fi, batteria · blocchi e Python
+- <strong>[Makeblock Codey Rocky (circa 6–12 anni)](https://www.amazon.it/dp/B07CGH8NZ7?tag=roboteducat0f-21)</strong> — pronto all’uso, matrice LED · Scratch e Python
 
 <h2 id="faq">7. FAQ — mBlock online</h2>
 
 ### Come aprire mBlock online gratis?
 
-Apri **https://ide.mblock.cc** in Chrome o Edge, poi clicca l’icona **globo** in alto a sinistra e scegli la lingua.
+Apri <strong>https://ide.mblock.cc</strong> in Chrome o Edge, poi clicca l’icona <strong>globo</strong> in alto a sinistra e scegli la lingua.
 
 ### Si può programmare un mBot reale con mBlock online?
 
-Sì: collega il mBot in USB, clicca **Connetti** in basso a sinistra di `ide.mblock.cc` e usa il ponte **mLink** (o l’estensione Chromebook) per caricare il codice.
+Sì: collega il mBot in USB, clicca <strong>Connetti</strong> in basso a sinistra di `ide.mblock.cc` e usa il ponte <strong>mLink</strong> (o l’estensione Chromebook) per caricare il codice.
 
 ### Come salvare un progetto senza account?
 
-Usa **File → Salva sul computer** per ottenere il file `.mblock` in locale.
+Usa <strong>File → Salva sul computer</strong> per ottenere il file `.mblock` in locale.
 
 ### Quando preferire la versione PC/Mac da scaricare?
 
@@ -138,7 +138,7 @@ Quando lavori offline o devi aggiornare il firmware USB del mBot: segui [Scarica
 
 ## Consigli per la classe con ide.mblock.cc
 
-Su PC scolastici bloccati: segnalibro **https://ide.mblock.cc/** e installa solo l’estensione **mLink** Chromebook o il bridge leggero Windows/Mac quando serve l’USB. Chiedi agli alunni di salvare una copia .mblock su chiavetta o cloud a fine sessione — la cache del browser non è un backup.
+Su PC scolastici bloccati: segnalibro <strong>https://ide.mblock.cc/</strong> e installa solo l’estensione <strong>mLink</strong> Chromebook o il bridge leggero Windows/Mac quando serve l’USB. Chiedi agli alunni di salvare una copia .mblock su chiavetta o cloud a fine sessione — la cache del browser non è un backup.
 
 Se più robot condividono l’aula, etichetta cavi USB e porte COM. In modalità Live, una sola scheda del browser dovrebbe possedere la porta seriale; chiudere o aggiornare spesso la libera.
 
@@ -148,9 +148,9 @@ Quando poi serve ripristino firmware offline o Upload frequenti senza Wi‑Fi, p
 
 | Situazione | Preferisci |
 |---|---|
-| Debug dei blocchi con bandiera verde osservando i sensori | **Live** (cavo collegato) |
-| Il robot deve muoversi da solo senza PC | **Carica (Upload)** |
-| Aggiornare o ripristinare il firmware predefinito | meglio **mBlock 5 desktop** |
+| Debug dei blocchi con bandiera verde osservando i sensori | <strong>Live</strong> (cavo collegato) |
+| Il robot deve muoversi da solo senza PC | <strong>Carica (Upload)</strong> |
+| Aggiornare o ripristinare il firmware predefinito | meglio <strong>mBlock 5 desktop</strong> |
 | Gioco Scratch rapido senza hardware | scheda Sprite — nessuna connessione |
 
 Live è ideale per la prima lezione. Upload è l’obiettivo quando il programma è stabile.
@@ -179,14 +179,14 @@ Guide correlate: [Quale software mBlock](/it/software-mblock-quale-scegliere/), 
 
 ## Nota privacy per le scuole
 
-mBlock online si può usare **senza creare un account Makeblock**. Preferisci **File → Salva sul computer** così i lavori restano sullo storage scolastico o su una chiavetta. Se la scuola impone gli account, segui la policy IT ed evita e-mail personali per gli alunni più piccoli.
+mBlock online si può usare <strong>senza creare un account Makeblock</strong>. Preferisci <strong>File → Salva sul computer</strong> così i lavori restano sullo storage scolastico o su una chiavetta. Se la scuola impone gli account, segui la policy IT ed evita e-mail personali per gli alunni più piccoli.
 
 Le richieste WebSerial / WebUSB sono dialoghi di sicurezza del browser: gli alunni devono accettarle solo per un robot collegato fisicamente.
 
 ## Flusso Chromebook (sintesi)
 
 1. Apri Chrome → ide.mblock.cc  
-2. Se serve USB, installa **mLink** dal Chrome Web Store  
+2. Se serve USB, installa <strong>mLink</strong> dal Chrome Web Store  
 3. Dispositivi → aggiungi mBot o mBot2 → Connetti  
 4. Salva .mblock prima di chiudere la sessione Chromebook  
 
@@ -198,8 +198,12 @@ Quando Live funziona, prova un test a un blocco: entrambi i LED RGB rossi per un
 
 *Autore: Emmanuel Sauvage.*
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Segnalibro ide.mblock.cc sui PC bloccati: niente diritti admin.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Salvate ogni progetto come file .mblock sul PC — recuperate in un attimo dopo un aggiornamento di mBlock.</p>
+</section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Lingua sbagliata?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Icona globo per cambiare lingua.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Senza USB?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Blocchi visibili; upload richiede USB/mLink.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Firefox basta?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No per WebSerial.</p></div></details></div></section>
 
+<p><strong>Consiglio pratico:</strong> Salvate ogni progetto come file .mblock sul PC — recuperate in un attimo dopo un aggiornamento di mBlock.</p>

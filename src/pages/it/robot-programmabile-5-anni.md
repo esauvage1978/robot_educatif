@@ -106,6 +106,7 @@ Robot con tablet «per crescere» — a 5 anni l’app è lavoro degli adulti. C
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
 <p><strong>Il nostro consiglio:</strong> Prime frecce → Botley. Carte e storia → Tale-Bot Pro. Budget → Code &amp; Go. Senza schermo lo stesso giorno.</p>
+<p><strong>Consiglio pratico:</strong> Ordinate pile o ricaricabili prima del regalo: un robot fermo il primo giorno finisce in un cassetto.</p>
 </section>
 
 <section class="gt-faq">

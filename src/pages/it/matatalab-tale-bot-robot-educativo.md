@@ -18,7 +18,7 @@ faqSchema:
     answer: "Il prezzo cambia a seconda dei venditori e dei periodi. Consultalo sulla scheda Amazon o sul negozio ufficiale prima di ordinare."
 ---
 
-Cerchi un primo robot per tuo figlio, ma non vuoi mettergli in mano un tablet? Il **Tale-Bot Pro**, prodotto da [Matatalab](/it/marchio-matatalab/), risponde a questa esigenza. È un piccolo robot a ruote che si comanda direttamente con tasti e carte, senza schermo, e che accompagna storie illustrate appoggiate sul tavolo o su un tappeto.
+Cerchi un primo robot per tuo figlio, ma non vuoi mettergli in mano un tablet? Il <strong>Tale-Bot Pro</strong>, prodotto da [Matatalab](/it/marchio-matatalab/), risponde a questa esigenza. È un piccolo robot a ruote che si comanda direttamente con tasti e carte, senza schermo, e che accompagna storie illustrate appoggiate sul tavolo o su un tappeto.
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
@@ -53,7 +53,7 @@ In questo articolo ti spieghiamo cosa significa «programmare senza schermo», c
 
 ## Programmare senza schermo: di cosa parliamo?
 
-**Programmare** (o fare coding) significa dare a una macchina una serie di ordini precisi, nell’ordine giusto, perché svolga un compito. Una serie di ordini di questo tipo si chiama **sequenza**: «avanza di una casella, gira a destra, avanza ancora».
+<strong>Programmare</strong> (o fare coding) significa dare a una macchina una serie di ordini precisi, nell’ordine giusto, perché svolga un compito. Una serie di ordini di questo tipo si chiama <strong>sequenza</strong>: «avanza di una casella, gira a destra, avanza ancora».
 
 Con la maggior parte dei robot per bambini questa sequenza si costruisce su un tablet o un computer. Con il Tale-Bot Pro tutto avviene con le dita: il bambino preme i tasti e maneggia le carte, poi guarda il robot eseguire ciò che ha appena chiesto. Le prime nozioni di coding (l’ordine delle azioni, l’errore da individuare e poi correggere) si imparano così giocando, in piedi attorno a una mappa e senza fissare uno schermo.
 
@@ -61,9 +61,9 @@ Con la maggior parte dei robot per bambini questa sequenza si costruisce su un t
 
 Matatalab mette in evidenza i bambini che scoprono il coding in età molto precoce. Noi proponiamo un riferimento più preciso, basato su ciò che abbiamo visto a casa.
 
-- **A 4 anni** nostro figlio ha usato da solo le storie, il conteggio e i giochi di forme. Ama il robot, ma si tratta più di gioco guidato che di programmazione: è il robot a raccontare, e il bambino preme i tasti giusti.
-- **Da 5 a 9 anni** il bambino sa concatenare più ordini, prevedere dove arriverà il robot e correggere la sequenza quando il robot sbaglia casella. È la fascia per cui il Tale-Bot Pro è più utile come primo robot di programmazione.
-- **Dopo i 9 anni** la maggior parte dei bambini vorrà sensori, blocchi sullo schermo o un robot da assemblare da soli. Ne riparliamo nella parte sui limiti.
+- <strong>A 4 anni</strong> nostro figlio ha usato da solo le storie, il conteggio e i giochi di forme. Ama il robot, ma si tratta più di gioco guidato che di programmazione: è il robot a raccontare, e il bambino preme i tasti giusti.
+- <strong>Da 5 a 9 anni</strong> il bambino sa concatenare più ordini, prevedere dove arriverà il robot e correggere la sequenza quando il robot sbaglia casella. È la fascia per cui il Tale-Bot Pro è più utile come primo robot di programmazione.
+- <strong>Dopo i 9 anni</strong> la maggior parte dei bambini vorrà sensori, blocchi sullo schermo o un robot da assemblare da soli. Ne riparliamo nella parte sui limiti.
 
 Questa fascia d’età è quella delle nostre etichette «Da 5 anni»: da lì in poi il bambino legge o capisce una consegna semplice e può divertirsi da solo con il robot. La nostra guida al [robot programmabile a 5 anni](/it/robot-programmabile-5-anni/) spiega come si collocano gli altri robot per fascia d’età, mentre quella sul [robot programmabile a 6 anni](/it/robot-programmabile-6-anni/) propone il passo successivo.
 
@@ -77,18 +77,18 @@ La foto qui sotto, fornita da Matatalab, mostra il contenuto del kit: il robot i
 
 Quando l’abbiamo aperto, la consegna comprendeva due scatole. La prima contiene il robot e il suo cavo di alimentazione. Nel complesso abbiamo trovato:
 
-- il **Tale-Bot Pro**, consegnato carico e pronto a giocare, con il suo cavo di ricarica;
-- diversi **bracci e accessori**: ali, bracci, supporti compatibili con i mattoncini da costruzione tipo LEGO e pennarelli;
-- **tre travestimenti** da mettere sul robot (un coniglio, un poliziotto e un bambino);
-- **mappe di storie e attività** illustrate, oltre a griglie di gioco quadrettate;
-- una **plancia di impostazione** per scegliere la lingua del robot e la lunghezza degli spostamenti, 10 o 15 centimetri;
-- un libretto di **adesivi** riposizionabili, che non abbiamo provato, e i manuali.
+- il <strong>Tale-Bot Pro</strong>, consegnato carico e pronto a giocare, con il suo cavo di ricarica;
+- diversi <strong>bracci e accessori</strong>: ali, bracci, supporti compatibili con i mattoncini da costruzione tipo LEGO e pennarelli;
+- <strong>tre travestimenti</strong> da mettere sul robot (un coniglio, un poliziotto e un bambino);
+- <strong>mappe di storie e attività</strong> illustrate, oltre a griglie di gioco quadrettate;
+- una <strong>plancia di impostazione</strong> per scegliere la lingua del robot e la lunghezza degli spostamenti, 10 o 15 centimetri;
+- un libretto di <strong>adesivi</strong> riposizionabili, che non abbiamo provato, e i manuali.
 
 Il contenuto esatto può variare a seconda dei negozi e delle edizioni. Prima di acquistare, confronta l’elenco della scheda del venditore con quello di questo articolo.
 
 ## Come il bambino programma il robot
 
-Il Tale-Bot Pro è un piccolo robot a due motori, dotato di altoparlante, luci, grandi occhi luminosi e un **sensore ottico**, cioè un piccolo occhio capace di leggere segni stampati. È così che riconosce, per esempio, la bandiera scelta sulla plancia delle lingue.
+Il Tale-Bot Pro è un piccolo robot a due motori, dotato di altoparlante, luci, grandi occhi luminosi e un <strong>sensore ottico</strong>, cioè un piccolo occhio capace di leggere segni stampati. È così che riconosce, per esempio, la bandiera scelta sulla plancia delle lingue.
 
 ![Il Tale-Bot Pro vestito con il travestimento da bambino, posato su una mappa di storia, con i tasti colorati sulla parte superiore](../../assets/tale-bot/tale-bot-pro-deguisement-lapin.webp)
 
@@ -96,11 +96,11 @@ Il Tale-Bot Pro è un piccolo robot a due motori, dotato di altoparlante, luci, 
 
 Ecco come si svolge una sessione tipo, secondo il manuale e ciò che abbiamo osservato:
 
-1. **Si sceglie la lingua** una sola volta: il robot viene appoggiato sulla bandiera corrispondente della plancia e pronuncia il suo saluto nella lingua selezionata. L’impostazione resta memorizzata quando si spegne il robot. I passaggi sono riassunti nelle domande frequenti qui sotto.
-2. **Si stende una mappa** (per esempio la passeggiata allo zoo), sulla quale le caselle da 10 o 15 centimetri fanno da riferimento.
-3. **Il bambino prepara il suo percorso** premendo i tasti di direzione del robot: avanti, indietro, gira a sinistra, gira a destra. Ogni pressione aggiunge un ordine alla sequenza.
-4. **Preme il tasto di avvio** e il robot esegue la sequenza, casella dopo casella.
-5. **Si osserva e si corregge**: se il robot non arriva dove il bambino si aspettava, si cerca quale ordine è sbagliato e lo si modifica. Questa fase è la più preziosa, perché insegna a trovare un errore senza scoraggiarsi.
+1. <strong>Si sceglie la lingua</strong> una sola volta: il robot viene appoggiato sulla bandiera corrispondente della plancia e pronuncia il suo saluto nella lingua selezionata. L’impostazione resta memorizzata quando si spegne il robot. I passaggi sono riassunti nelle domande frequenti qui sotto.
+2. <strong>Si stende una mappa</strong> (per esempio la passeggiata allo zoo), sulla quale le caselle da 10 o 15 centimetri fanno da riferimento.
+3. <strong>Il bambino prepara il suo percorso</strong> premendo i tasti di direzione del robot: avanti, indietro, gira a sinistra, gira a destra. Ogni pressione aggiunge un ordine alla sequenza.
+4. <strong>Preme il tasto di avvio</strong> e il robot esegue la sequenza, casella dopo casella.
+5. <strong>Si osserva e si corregge</strong>: se il robot non arriva dove il bambino si aspettava, si cerca quale ordine è sbagliato e lo si modifica. Questa fase è la più preziosa, perché insegna a trovare un errore senza scoraggiarsi.
 
 Per i più piccoli subentrano le attività guidate. Ci sono le storie raccontate dal robot (la passeggiata allo zoo, la rana e il seme di girasole), il conteggio, per esempio ritrovare sei fragole, e i giochi di forme. Nell’attività di conteggio bisogna ricordarsi di premere il tasto di avvio per verificare la risposta: nostro figlio ha avuto bisogno di un po’ di tempo per capire questo gesto.
 
@@ -117,24 +117,24 @@ Abbiamo ricevuto il Tale-Bot Pro gratuitamente da Matatalab, senza alcuna condiz
 | Robustezza | I travestimenti ci sono sembrati fragili e hanno iniziato a rovinarsi. Non abbiamo esperienza di diversi mesi di uso del robot stesso. |
 | Durata dell’interesse | Buona tra i 4 e i 7 anni circa. Oltre, il bambino ha presto esaurito i percorsi. |
 
-**I punti di forza**: un avvio senza installazione né account, una voce gradevole, storie che catturano (nostro figlio ha riascoltato la passeggiata allo zoo più volte in un’ora), consegne semplici e un gioco che si pratica in più persone.
+<strong>I punti di forza</strong>: un avvio senza installazione né account, una voce gradevole, storie che catturano (nostro figlio ha riascoltato la passeggiata allo zoo più volte in un’ora), consegne semplici e un gioco che si pratica in più persone.
 
-**I limiti da conoscere**: il robot non prepara direttamente alla programmazione a blocchi né in Python, perché non ci sono né schermo né sensori avanzati da programmare. I travestimenti sono fragili. L’app Matatalab, che serve tra l’altro ad aggiornare il software interno del robot, non era disponibile sul Play Store di Android durante la nostra prova nella primavera 2023: verifica la sua disponibilità se usi un tablet Android. L’uso di base non richiede questa app.
+<strong>I limiti da conoscere</strong>: il robot non prepara direttamente alla programmazione a blocchi né in Python, perché non ci sono né schermo né sensori avanzati da programmare. I travestimenti sono fragili. L’app Matatalab, che serve tra l’altro ad aggiornare il software interno del robot, non era disponibile sul Play Store di Android durante la nostra prova nella primavera 2023: verifica la sua disponibilità se usi un tablet Android. L’uso di base non richiede questa app.
 
-**Il nostro verdetto**: il Tale-Bot Pro è un ottimo primo robot per un bambino da 4 a 7 anni che scopre l’idea di dare ordini nell’ordine giusto, senza schermo. Va meno bene se tuo figlio ha già più di 8 anni e chiede sfide più tecniche: un robot con sensori gli darà di più.
+<strong>Il nostro verdetto</strong>: il Tale-Bot Pro è un ottimo primo robot per un bambino da 4 a 7 anni che scopre l’idea di dare ordini nell’ordine giusto, senza schermo. Va meno bene se tuo figlio ha già più di 8 anni e chiede sfide più tecniche: un robot con sensori gli darà di più.
 
 Il prezzo varia a seconda dei periodi e dei venditori: consulta il prezzo indicato sulla scheda Amazon il giorno in cui ordini. Se preferisci acquistare dal produttore, guarda il negozio ufficiale sul [sito di Matatalab](https://www.matatalab.com/) (il negozio online oggi si chiama MatataStudio), che indica una garanzia limitata di un anno, descritta nella nostra [pagina sul marchio Matatalab](/it/marchio-matatalab/).
 
 [Vedi il Tale-Bot Pro su Amazon.it](https://www.amazon.it/dp/B09LYTM5BC?tag=roboteducat0f-21)
 
-*Link di affiliazione: se acquisti tramite questo link, il sito riceve una piccola commissione, senza costi aggiuntivi per te. Prima di ordinare, confronta foto e nome dell’annuncio con il Tale-Bot **Pro**.*
+*Link di affiliazione: se acquisti tramite questo link, il sito riceve una piccola commissione, senza costi aggiuntivi per te. Prima di ordinare, confronta foto e nome dell’annuncio con il Tale-Bot <strong>Pro</strong>.*
 
 ## Altri due robot senza schermo da confrontare
 
 Il Tale-Bot Pro non è l’unico robot che permette di programmare senza schermo. Ecco altre due idee, descritte più in dettaglio nella guida al [robot programmabile per 6 anni](/it/robot-programmabile-6-anni/):
 
-- **Botley 2.0 (Learning Resources)**: si comanda con un telecomando a frecce, senza app né tablet. Può seguire una linea nera e rilevare un ostacolo, il che introduce l’idea di condizione («se incontro un ostacolo, allora giro»). È pensato per bambini dai 5 anni. [Vedi Botley 2.0 su Amazon.it](https://www.amazon.it/dp/B083T5G5ZK?tag=roboteducat0f-21) · [tutte le offerte Botley 2.0](https://www.amazon.it/dp/B083T5G5ZK?tag=roboteducat0f-21).
-- **Code & Go Robot Mouse (Learning Resources)**: un gioco da tavolo con labirinto, muri, tunnel e carte sfida, in cui il topo si programma con i pulsanti sulla schiena. È una soluzione economica e ideale per giocare in più bambini. [Vedi Code & Go Robot Mouse su Amazon.it](https://www.amazon.it/dp/B01A5YMCH4?tag=roboteducat0f-21).
+- <strong>Botley 2.0 (Learning Resources)</strong>: si comanda con un telecomando a frecce, senza app né tablet. Può seguire una linea nera e rilevare un ostacolo, il che introduce l’idea di condizione («se incontro un ostacolo, allora giro»). È pensato per bambini dai 5 anni. [Vedi Botley 2.0 su Amazon.it](https://www.amazon.it/dp/B083T5G5ZK?tag=roboteducat0f-21) · [tutte le offerte Botley 2.0](https://www.amazon.it/dp/B083T5G5ZK?tag=roboteducat0f-21).
+- <strong>Code & Go Robot Mouse (Learning Resources)</strong>: un gioco da tavolo con labirinto, muri, tunnel e carte sfida, in cui il topo si programma con i pulsanti sulla schiena. È una soluzione economica e ideale per giocare in più bambini. [Vedi Code & Go Robot Mouse su Amazon.it](https://www.amazon.it/dp/B01A5YMCH4?tag=roboteducat0f-21).
 
 Scegli il Tale-Bot Pro se tuo figlio ama le storie e i personaggi, Botley se vuoi sfide più logiche e il topo Code & Go se cerchi un regalo a basso costo da condividere tra fratelli e sorelle. Quando tuo figlio avrà voglia di programmare sullo schermo con blocchi colorati, l’[mBot](/it/mbot-il-mio-primo-robot-educativo/) è un passo naturale, verso gli 8 o 9 anni.
 
@@ -170,7 +170,7 @@ Il prezzo cambia a seconda dei venditori e dei periodi. Consultalo sulla [scheda
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
-<div class="rx"><article class="cmp-c v"><div class="feat"><p>Ottimo primo robot narrativo per bambini piccoli se un adulto gestisce lingua e ricarica.</p></div></article></div>
+<p>Rileggete la pagina il giorno dell'acquisto: titoli Amazon e bundle cambiano spesso senza preavviso.</p>
 </section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2>
@@ -189,4 +189,3 @@ Il prezzo cambia a seconda dei venditori e dei periodi. Consultalo sulla [scheda
 </details>
 </div>
 </section>
-

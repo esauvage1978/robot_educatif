@@ -32,95 +32,95 @@ faqSchema:
 
 Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite essi, possiamo ricevere una commissione senza costi aggiuntivi per te. Verifica il prezzo su [Amazon.it](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21) — non inventiamo prezzi del giorno.
 
-> **Risposta diretta (ottobre 2026)** — In **mBlock 5** (editor a blocchi Makeblock simile a **Scratch** del MIT): **Dispositivi** → **Aggiungi (+)** → **mBot** (kit classico **mCore**) o **mBot2** (**CyberPi**) → **OK**. Compare la palette **arancione** (motori, sensori, LED, buzzer). Senza questo passo restano solo i blocchi Scratch standard. Prima: [Installare mBlock 5 su Windows](/it/installare-mblock-5-windows/) o [Scaricare mBlock 5 gratis](/it/scaricare-mblock-5-gratis/). Poi: [Primi passi mBlock 5](/it/primi-passi-mblock-5/) e [Primo programma mBot](/it/primo-programma-mbot/).
+> <strong>Risposta diretta (ottobre 2026)</strong> — In <strong>mBlock 5</strong> (editor a blocchi Makeblock simile a <strong>Scratch</strong> del MIT): <strong>Dispositivi</strong> → <strong>Aggiungi (+)</strong> → <strong>mBot</strong> (kit classico <strong>mCore</strong>) o <strong>mBot2</strong> (<strong>CyberPi</strong>) → <strong>OK</strong>. Compare la palette <strong>arancione</strong> (motori, sensori, LED, buzzer). Senza questo passo restano solo i blocchi Scratch standard. Prima: [Installare mBlock 5 su Windows](/it/installare-mblock-5-windows/) o [Scaricare mBlock 5 gratis](/it/scaricare-mblock-5-gratis/). Poi: [Primi passi mBlock 5](/it/primi-passi-mblock-5/) e [Primo programma mBot](/it/primo-programma-mbot/).
 
 <figure class="article-figure">
   <img src="/capture/mblock_add_mbot.webp" alt="Screenshot mBlock 5: libreria dispositivi con la tessera mBot nella griglia Makeblock." width="960" height="540" loading="eager" decoding="async" />
-  <figcaption>Libreria dispositivi mBlock 5 — la tessera **mBot** (seconda riga) è il robot blu classico. Screenshot — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
+  <figcaption>Libreria dispositivi mBlock 5 — la tessera <strong>mBot</strong> (seconda riga) è il robot blu classico. Screenshot — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
 </figure>
 
 | Criterio | Valore |
 | --- | --- |
-| **Obiettivo** | Mostrare i blocchi di comando mBot in mBlock 5 |
-| **Difficoltà** | Principiante (configurazione software) |
-| **Tempo** | 2–5 minuti |
-| **Materiale** | PC con [mBlock 5](/it/installare-mblock-5-windows/); il robot può restare spento |
-| **Risultato** | **mBot** in **Dispositivi**; categoria blocchi mBot visibile |
+| <strong>Obiettivo</strong> | Mostrare i blocchi di comando mBot in mBlock 5 |
+| <strong>Difficoltà</strong> | Principiante (configurazione software) |
+| <strong>Tempo</strong> | 2–5 minuti |
+| <strong>Materiale</strong> | PC con [mBlock 5](/it/installare-mblock-5-windows/); il robot può restare spento |
+| <strong>Risultato</strong> | <strong>mBot</strong> in <strong>Dispositivi</strong>; categoria blocchi mBot visibile |
 
-Per programmare l’[mBot educativo Makeblock](/it/mbot-il-mio-primo-robot-educativo/) serve **registrare il modello** nella libreria Makeblock. Non è un download separato: il **dispositivo attivo** carica motori, sensori e LED nella palette. Dubbi su desktop, browser o Python? Guida pilastro: [Quale software mBlock per mBot?](/it/software-mblock-quale-scegliere/).
+Per programmare l’[mBot educativo Makeblock](/it/mbot-il-mio-primo-robot-educativo/) serve <strong>registrare il modello</strong> nella libreria Makeblock. Non è un download separato: il <strong>dispositivo attivo</strong> carica motori, sensori e LED nella palette. Dubbi su desktop, browser o Python? Guida pilastro: [Quale software mBlock per mBot?](/it/software-mblock-quale-scegliere/).
 
 ## Quale dispositivo scegliere?
 
 | Il tuo kit | Seleziona in mBlock | Non confondere con |
 | --- | --- | --- |
-| mBot blu, due motori, **mCore** | **mBot** | mBot2, Ranger |
-| **mBot2**, **CyberPi** | **mBot2** o **CyberPi** | mBot v1 |
-| Pack **Ranger** | **mBot Ranger** | mBot classico |
+| mBot blu, due motori, <strong>mCore</strong> | <strong>mBot</strong> | mBot2, Ranger |
+| <strong>mBot2</strong>, <strong>CyberPi</strong> | <strong>mBot2</strong> o <strong>CyberPi</strong> | mBot v1 |
+| Pack <strong>Ranger</strong> | <strong>mBot Ranger</strong> | mBot classico |
 
 Menu diversi? Leggi [mBot vs mBot2](/it/mbot-vs-mbot2/).
 
 ## Prerequisiti
 
-- **mBlock 5** installato — [Installare mBlock 5 su Windows](/it/installare-mblock-5-windows/).
+- <strong>mBlock 5</strong> installato — [Installare mBlock 5 su Windows](/it/installare-mblock-5-windows/).
 - Conoscere l’interfaccia: [Primi passi con mBlock 5](/it/primi-passi-mblock-5/).
-- **USB** / **Bluetooth** servono **dopo** per testare; non obbligatori solo per i blocchi.
+- <strong>USB</strong> / <strong>Bluetooth</strong> servono <strong>dopo</strong> per testare; non obbligatori solo per i blocchi.
 
-**Tablet / iPad:** procedura per **mBlock desktop**. Sull’iPad usa l’app ufficiale mBlock.
+<strong>Tablet / iPad:</strong> procedura per <strong>mBlock desktop</strong>. Sull’iPad usa l’app ufficiale mBlock.
 
 ## 1. Aprire la zona «Dispositivi»
 
-Colonna sinistra → scheda **Dispositivi** (o **Devices** se l’UI è in inglese). Qui scegli **quale robot** programmi.
+Colonna sinistra → scheda <strong>Dispositivi</strong> (o <strong>Devices</strong> se l’UI è in inglese). Qui scegli <strong>quale robot</strong> programmi.
 
-Etichette tipiche: **Dispositivi**, **Aggiungi**, **Connetti**, **Live** / **Carica**.
+Etichette tipiche: <strong>Dispositivi</strong>, <strong>Aggiungi</strong>, <strong>Connetti</strong>, <strong>Live</strong> / <strong>Carica</strong>.
 
 <figure class="article-figure">
   <img src="/capture/mblock_appareil.png" alt="Screenshot mBlock 5: pannello Dispositivi con pulsante Aggiungi (+)." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Pannello **Dispositivi** — **Aggiungi (+)** apre la libreria. Può comparire un altro robot (es. CyberPi). Screenshot — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
+  <figcaption>Pannello <strong>Dispositivi</strong> — <strong>Aggiungi (+)</strong> apre la libreria. Può comparire un altro robot (es. CyberPi). Screenshot — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
 </figure>
 
-Clic su **Aggiungi** (o **+**).
+Clic su <strong>Aggiungi</strong> (o <strong>+</strong>).
 
 ## 2. Scegliere mBot dall’elenco
 
-Finestra **Libreria dispositivi**: **mBot**, **mBot2**, **Ranger**, **CyberPi**…
+Finestra <strong>Libreria dispositivi</strong>: <strong>mBot</strong>, <strong>mBot2</strong>, <strong>Ranger</strong>, <strong>CyberPi</strong>…
 
 <figure class="article-figure">
   <img src="/capture/mblock_add_mbot.webp" alt="Screenshot mBlock 5: griglia libreria con icona mBot." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Tessera **mBot**. Usa **Cerca** se l’elenco è lungo. Screenshot — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
+  <figcaption>Tessera <strong>mBot</strong>. Usa <strong>Cerca</strong> se l’elenco è lungo. Screenshot — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
 </figure>
 
 ## 3. Confermare con OK
 
-Seleziona **mBot** (o **mBot2**) → **OK**.
+Seleziona <strong>mBot</strong> (o <strong>mBot2</strong>) → <strong>OK</strong>.
 
 <figure class="article-figure">
   <img src="/capture/mblock_add_mbot_validation.webp" alt="Screenshot mBlock 5: mBot selezionato, pulsante OK attivo." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>**mBot** evidenziato prima di **OK**. Screenshot — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
+  <figcaption><strong>mBot</strong> evidenziato prima di <strong>OK</strong>. Screenshot — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
 </figure>
 
 ## 4. Verificare i blocchi mBot
 
-**mBot** compare in **Dispositivi** — clic per tenerlo **attivo**. Palette: **avanti**, **matrice LED**, **ultrasuoni** / **linea**, **buzzer**…
+<strong>mBot</strong> compare in <strong>Dispositivi</strong> — clic per tenerlo <strong>attivo</strong>. Palette: <strong>avanti</strong>, <strong>matrice LED</strong>, <strong>ultrasuoni</strong> / <strong>linea</strong>, <strong>buzzer</strong>…
 
 <figure class="article-figure">
   <img src="/capture/mbot_verification_bloc.webp" alt="Screenshot mBlock 5: mBot attivo e blocchi motore/LED nello script." width="960" height="540" loading="lazy" decoding="async" />
-  <figcaption>Con **mBot** attivo compaiono blocchi di movimento e LED. Screenshot — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
+  <figcaption>Con <strong>mBot</strong> attivo compaiono blocchi di movimento e LED. Screenshot — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
 </figure>
 
-**Verifica rapida:** mBot selezionato · blocchi **mBot** / **mCore** · prosegui con [Primo programma mBot](/it/primo-programma-mbot/).
+<strong>Verifica rapida:</strong> mBot selezionato · blocchi <strong>mBot</strong> / <strong>mCore</strong> · prosegui con [Primo programma mBot](/it/primo-programma-mbot/).
 
 ## Risoluzione problemi
 
 | Sintomo | Causa | Azione |
 | --- | --- | --- |
-| Nessun **mBot** in lista | Versione vecchia / Lite | Aggiorna da [mblock.cc](https://www.mblock.cc/en-us/download/); disattiva Lite; riavvia |
-| Solo Scratch | Nessun dispositivo Makeblock | **Dispositivi → Aggiungi → mBot → OK** |
-| Blocchi spariti | Altro dispositivo attivo | Clic di nuovo su **mBot** |
+| Nessun <strong>mBot</strong> in lista | Versione vecchia / Lite | Aggiorna da [mblock.cc](https://www.mblock.cc/en-us/download/); disattiva Lite; riavvia |
+| Solo Scratch | Nessun dispositivo Makeblock | <strong>Dispositivi → Aggiungi → mBot → OK</strong> |
+| Blocchi spariti | Altro dispositivo attivo | Clic di nuovo su <strong>mBot</strong> |
 | UI diversa | Modello sbagliato | [mBot vs mBot2](/it/mbot-vs-mbot2/) |
-| Robot muto dopo | Connessione | [Bluetooth mBlock](/it/mblock-bluetooth-problemi/); prova **USB** |
+| Robot muto dopo | Connessione | [Bluetooth mBlock](/it/mblock-bluetooth-problemi/); prova <strong>USB</strong> |
 | Senza installazione | Browser | [mBlock online](/it/mblock-online-senza-installazione/) |
 
-**Estensioni:** **Extension** / **+ Extension** — [support.makeblock.com](https://support.makeblock.com).
+<strong>Estensioni:</strong> <strong>Extension</strong> / <strong>+ Extension</strong> — [support.makeblock.com](https://support.makeblock.com).
 
 
 ## Prezzi indicativi (ottobre 2026)
@@ -129,12 +129,16 @@ Seleziona **mBot** (o **mBot2**) → **OK**.
 
 ---
 
-**Passo successivo:** [Primo programma mBot](/it/primo-programma-mbot/).
+<strong>Passo successivo:</strong> [Primo programma mBot](/it/primo-programma-mbot/).
 
 *Revisione 31 ottobre 2026 — Emmanuel Sauvage.*
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Verificate mBot vs mBot2 prima della lezione.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Prima seduta: collegate in USB, caricate un esempio ufficiale Makeblock e solo dopo provate il Bluetooth.</p>
+</section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Solo blocchi Scratch?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ripetere Aggiungi → mBot → OK.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">mBot assente?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Aggiornare mBlock da mblock.cc.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Tablet?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>App mBlock.</p></div></details></div></section>
 
+<p><strong>Consiglio pratico:</strong> Prima seduta: collegate in USB, caricate un esempio ufficiale Makeblock e solo dopo provate il Bluetooth.</p>

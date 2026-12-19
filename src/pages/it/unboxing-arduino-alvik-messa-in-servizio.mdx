@@ -69,14 +69,14 @@ export const Fig = ({ n, alt, cap }) => (
 <a href="/go/az-it-6eb6f817e4/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/blog/arduino-alvik/arduino-alvik-dessus-usb-c-tactile.webp" alt="Alvik" width="600" height="600" loading="lazy" decoding="async" /></a>
 <div class="feat"><p><strong>+</strong></p><ul><li>Pronto all'uso</li><li>Batteria e touchpad integrati</li><li>Sensori ToF e linea</li></ul><p><strong>−</strong></p><ul><li>Prezzo premium</li><li>Ramp software da affrontare</li><li>Non è un kit da montare</li></ul><p><strong>Svantaggio principale:</strong> Il costo resta ben sopra un kit Arduino fai-da-te.</p></div>
 </div>
-<div class="cmp-foot"><span class="price"><b>around $140</b></span><span class="when">Verificato il 17 December 2026</span><a class="cta v" href="/go/az-it-6eb6f817e4/" rel="sponsored nofollow noopener" target="_blank">Vedi su Amazon</a> </div>
+<div class="cmp-foot"><span class="price"><b>circa 140 $</b></span><span class="when">Verificato il 17 dicembre 2026</span><a class="cta v" href="/go/az-it-6eb6f817e4/" rel="sponsored nofollow noopener" target="_blank">Vedi su Amazon</a> </div>
 </article></div></div>
 </section>
 *Disponibile anche in [francese](/deballage-arduino-alvik-mise-en-route/), [inglese](/en/arduino-alvik-unboxing-setup/), [tedesco](/de/arduino-alvik-auspacken-einrichtung/), [spagnolo](/es/unboxing-arduino-alvik-puesta-en-marcha/) e [olandese](/nl/arduino-alvik-uitpakken-opstarten/).*
 
-> **Risposta diretta** — L'**Arduino Alvik** (rif. **AKX00066**) è un robot educativo pronto a muoversi, basato su **Arduino Nano ESP32** (modulo **u-blox NORA-W106**). Appena aperta la scatola, la finitura è curata; una **batteria 18650 ricaricabile** è integrata; i **tasti touch capacitivi** in alto permettono un primo test **senza schermo** (bip, LED rosse, poi esecuzione di una sequenza di movimento). Questo articolo è la **parte 1** (unboxing, tour del proprietario, messa in servizio). Un **secondo articolo** approfondirà MicroPython, l'Arduino IDE, i sensori avanzati e idee di progetto.
+> <strong>Risposta diretta</strong> — L'<strong>Arduino Alvik</strong> (rif. <strong>AKX00066</strong>) è un robot educativo pronto a muoversi, basato su <strong>Arduino Nano ESP32</strong> (modulo <strong>u-blox NORA-W106</strong>). Appena aperta la scatola, la finitura è curata; una <strong>batteria 18650 ricaricabile</strong> è integrata; i <strong>tasti touch capacitivi</strong> in alto permettono un primo test <strong>senza schermo</strong> (bip, LED rosse, poi esecuzione di una sequenza di movimento). Questo articolo è la <strong>parte 1</strong> (unboxing, tour del proprietario, messa in servizio). Un <strong>secondo articolo</strong> approfondirà MicroPython, l'Arduino IDE, i sensori avanzati e idee di progetto.
 
-L'**Arduino Alvik** è il robot programmabile ufficiale di Arduino per la didattica (scuola secondaria, fablab). La scheda arancione di benvenuto rimanda a [arduino.cc/alvik](https://www.arduino.cc/alvik) per documentazione e tutorial — tenetela a portata di mano.
+L'<strong>Arduino Alvik</strong> è il robot programmabile ufficiale di Arduino per la didattica (scuola secondaria, fablab). La scheda arancione di benvenuto rimanda a [arduino.cc/alvik](https://www.arduino.cc/alvik) per documentazione e tutorial — tenetela a portata di mano.
 
 <ProductBox
   lang="it"
@@ -102,7 +102,7 @@ L'**Arduino Alvik** è il robot programmabile ufficiale di Arduino per la didatt
 <Fig n="arduino-alvik-calage-nano-esp32" alt="Calaggio interno dell'Arduino Alvik che mette in evidenza la scheda Nano ESP32" cap="Il calaggio mostra bene la Nano ESP32." />
 </Grid>
 
-L'imballaggio è curato: niente effetto «giochino economico». Il calaggio mantiene il telaio e mette in scena la **Nano ESP32** al centro del piano superiore. Coerente con il posizionamento didattico: si capisce subito che il cervello è una vera scheda Arduino moderna (Wi-Fi, Bluetooth LE, MicroPython).
+L'imballaggio è curato: niente effetto «giochino economico». Il calaggio mantiene il telaio e mette in scena la <strong>Nano ESP32</strong> al centro del piano superiore. Coerente con il posizionamento didattico: si capisce subito che il cervello è una vera scheda Arduino moderna (Wi-Fi, Bluetooth LE, MicroPython).
 
 <Grid single>
 <Fig n="arduino-alvik-vue-ensemble" alt="Vista d'insieme a tre quarti dell'Arduino Alvik disimballato su superficie chiara" cap="Panoramica del robot disimballato." />
@@ -110,24 +110,24 @@ L'imballaggio è curato: niente effetto «giochino economico». Il calaggio mant
 
 ## Alimentazione: batteria 18650 e USB-C
 
-Sotto il telaio, uno **sportello avvitato** con **linguetta nera** dà accesso all'**18650** ricaricabile in dotazione. Buona abitudine alla prima sessione: **caricare la batteria** o tenere il robot **collegato in USB-C** durante le prove, soprattutto se una LED rossa segnala carica bassa.
+Sotto il telaio, uno <strong>sportello avvitato</strong> con <strong>linguetta nera</strong> dà accesso all'<strong>18650</strong> ricaricabile in dotazione. Buona abitudine alla prima sessione: <strong>caricare la batteria</strong> o tenere il robot <strong>collegato in USB-C</strong> durante le prove, soprattutto se una LED rossa segnala carica bassa.
 
 <Grid min="320px">
 <Fig n="arduino-alvik-dessous-batterie" alt="Parte inferiore dell'Arduino Alvik: sportello batteria avvitato, linguetta nera e ruota folle metallica" cap="Sportello batteria e ruota folle metallica." />
 <Fig n="arduino-alvik-eclairage-capteur-sol" alt="Arduino Alvik acceso: illuminazione LED bianco-blu del sensore colore e linea sotto il telaio" cap="Illuminazione del sensore a pavimento." />
 </Grid>
 
-Sul retro del telaio, un interruttore **OFF/ON** stacca l'alimentazione per riporre o trasportare.
+Sul retro del telaio, un interruttore <strong>OFF/ON</strong> stacca l'alimentazione per riporre o trasportare.
 
 ## Tour del proprietario: scheda, sensori ed estensioni
 
 ### Sopra: Nano ESP32 e pad tattile
 
-La **Arduino Nano ESP32** (modulo **u-blox NORA-W106**) è visibile in alto, con **porta USB-C** per alimentazione e programmazione. Il **pad capacitivo** raggruppa:
+La <strong>Arduino Nano ESP32</strong> (modulo <strong>u-blox NORA-W106</strong>) è visibile in alto, con <strong>porta USB-C</strong> per alimentazione e programmazione. Il <strong>pad capacitivo</strong> raggruppa:
 
-- una **croce direzionale** (su, giù, sinistra, destra);
-- un **tasto centrale** circolare;
-- una **spunta** e una **croce** di annullamento.
+- una <strong>croce direzionale</strong> (su, giù, sinistra, destra);
+- un <strong>tasto centrale</strong> circolare;
+- una <strong>spunta</strong> e una <strong>croce</strong> di annullamento.
 
 ### Fronte: sensore di distanza ToF
 
@@ -135,7 +135,7 @@ La **Arduino Nano ESP32** (modulo **u-blox NORA-W106**) è visibile in alto, con
 <Fig n="arduino-alvik-face-avant-capteur-tof" alt="Fronte dell'Arduino Alvik e sensore di distanza Time-of-Flight" cap="Sensore Time-of-Flight anteriore." />
 </Grid>
 
-Il sensore **Time-of-Flight (ToF)** misura le distanze per l'evitamento ostacoli o avvicinamenti graduali — un vero sensore da robot mobile, non un semplice paraurti.
+Il sensore <strong>Time-of-Flight (ToF)</strong> misura le distanze per l'evitamento ostacoli o avvicinamenti graduali — un vero sensore da robot mobile, non un semplice paraurti.
 
 ### Retro: Qwiic, Grove, servi
 
@@ -143,7 +143,7 @@ Il sensore **Time-of-Flight (ToF)** misura le distanze per l'evitamento ostacoli
 <Fig n="arduino-alvik-connectique-arriere" alt="Connettori posteriori Arduino Alvik: due porte Qwiic, due I2C Grove, uscite Servo A e B, interruttore OFF ON" cap="Due Qwiic, due Grove I2C, Servo A/B e interruttore." />
 </Grid>
 
-Sul retro: **2 porte Qwiic**, **2 porte I2C Grove**, **2 uscite Servo Motor (A/B)** e l'interruttore **OFF/ON**. Base solida per sensori, bracci o meccanismi senza saldature complicate sulla scheda principale.
+Sul retro: <strong>2 porte Qwiic</strong>, <strong>2 porte I2C Grove</strong>, <strong>2 uscite Servo Motor (A/B)</strong> e l'interruttore <strong>OFF/ON</strong>. Base solida per sensori, bracci o meccanismi senza saldature complicate sulla scheda principale.
 
 ### Fianchi e sotto: ruote, LEGO Technic, RESET/BOOT
 
@@ -151,25 +151,25 @@ Sul retro: **2 porte Qwiic**, **2 porte I2C Grove**, **2 uscite Servo Motor (A/B
 <Fig n="arduino-alvik-roue-fixations-lego-m3" alt="Fianco Arduino Alvik: ruota dentata, inserti filettati ottone M3 e fori compatibili LEGO Technic" cap="Ruota dentata, inserti M3 e fori LEGO Technic." />
 </Grid>
 
-Le **ruote dentate** nere e la **ruota folle metallica** danno un comportamento stabile da robot indoor. **Inserti ottone M3** e **fori LEGO Technic** invitano a personalizzare il telaio. Sotto, una finestra permette di raggiungere **RESET** e **BOOT** della Nano ESP32 per il flash.
+Le <strong>ruote dentate</strong> nere e la <strong>ruota folle metallica</strong> danno un comportamento stabile da robot indoor. <strong>Inserti ottone M3</strong> e <strong>fori LEGO Technic</strong> invitano a personalizzare il telaio. Sotto, una finestra permette di raggiungere <strong>RESET</strong> e <strong>BOOT</strong> della Nano ESP32 per il flash.
 
 ## Primi passi senza schermo: test del pad
 
 Senza aprire l'IDE, ho registrato una sequenza con le frecce e l'ho avviata dal tasto centrale. Comportamento osservato:
 
-1. **Ogni pressione su una freccia**: un **bip** e lampeggio della **LED rossa** associata.
-2. **Sequenza inserita**: Su, Su, Destra, Sinistra, Giù.
-3. **Tasto centrale**: la LED rossa di stato si spegne; il robot esegue con fluidità — **avanza due volte**, **rotazione sul posto a destra**, **rotazione sul posto a sinistra**, **indietro** — poi si ferma e **riaccende la LED rossa** per la sequenza successiva.
+1. <strong>Ogni pressione su una freccia</strong>: un <strong>bip</strong> e lampeggio della <strong>LED rossa</strong> associata.
+2. <strong>Sequenza inserita</strong>: Su, Su, Destra, Sinistra, Giù.
+3. <strong>Tasto centrale</strong>: la LED rossa di stato si spegne; il robot esegue con fluidità — <strong>avanza due volte</strong>, <strong>rotazione sul posto a destra</strong>, <strong>rotazione sul posto a sinistra</strong>, <strong>indietro</strong> — poi si ferma e <strong>riaccende la LED rossa</strong> per la sequenza successiva.
 
-Ottimo effetto wow in laboratorio o in famiglia: si capisce subito la **programmazione sequenziale** prima di scrivere codice.
+Ottimo effetto wow in laboratorio o in famiglia: si capisce subito la <strong>programmazione sequenziale</strong> prima di scrivere codice.
 
 ## Per chi è pensato — e rispetto a un kit da montare?
 
-L'Alvik è per **studenti della secondaria e adulti principianti** che vogliono un robot **già assemblato**, ricco di sensori, allineato sull'ecosistema **Arduino** (MicroPython, Arduino IDE). Per confrontare robot chiavi in mano e kit da montare, vedi la nostra guida [kit robot Arduino per bambini](/it/kit-robot-arduino-per-bambini/) e la serie [OSOYOO Sport Car](/it/unboxing-osoyoo-sport-car-v1/).
+L'Alvik è per <strong>studenti della secondaria e adulti principianti</strong> che vogliono un robot <strong>già assemblato</strong>, ricco di sensori, allineato sull'ecosistema <strong>Arduino</strong> (MicroPython, Arduino IDE). Per confrontare robot chiavi in mano e kit da montare, vedi la nostra guida [kit robot Arduino per bambini](/it/kit-robot-arduino-per-bambini/) e la serie [OSOYOO Sport Car](/it/unboxing-osoyoo-sport-car-v1/).
 
 ## Parte 2: il seguito su ROBOT éducatif
 
-In un **prossimo articolo** approfondiremo **MicroPython**, l'**Arduino IDE**, lettura dei sensori (ToF, linea, colore), primi programmi e idee di progetto (labirinto, evitamento ostacoli, IoT Wi-Fi). La parte 1 lascia un robot **già mobile e testabile**; la parte 2 affronterà **codice e sensori avanzati**.
+In un <strong>prossimo articolo</strong> approfondiremo <strong>MicroPython</strong>, l'<strong>Arduino IDE</strong>, lettura dei sensori (ToF, linea, colore), primi programmi e idee di progetto (labirinto, evitamento ostacoli, IoT Wi-Fi). La parte 1 lascia un robot <strong>già mobile e testabile</strong>; la parte 2 affronterà <strong>codice e sensori avanzati</strong>.
 
 ## Per approfondire
 
@@ -181,7 +181,7 @@ In un **prossimo articolo** approfondiremo **MicroPython**, l'**Arduino IDE**, l
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
-<div class="rx"><article class="cmp-c v"><div class="feat"><p>La parte 1 convince: finitura premium e forte effetto wow sul touchpad; il valore completo arriva nella parte 2 con MicroPython e sensori.</p></div></article></div>
+<p>Tenete l'IDE Arduino aperta mentre montate: compilare subito dopo ogni collegamento evita ore di debug a fine kit.</p>
 </section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2>
@@ -203,3 +203,5 @@ In un **prossimo articolo** approfondiremo **MicroPython**, l'**Arduino IDE**, l
 
 
 <p style={{ fontSize: "0.9rem", opacity: 0.85 }}>Test e foto: 17 dicembre 2026. Documentazione ufficiale: <a href="https://www.arduino.cc/alvik">arduino.cc/alvik</a> · Scheda prodotto: <a href="https://store.arduino.cc/products/alvik">store.arduino.cc/products/alvik</a>.</p>
+
+<p><strong>Consiglio pratico:</strong> Tenete l'IDE Arduino aperta mentre montate: compilare subito dopo ogni collegamento evita ore di debug a fine kit.</p>

@@ -27,22 +27,22 @@ Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — c
 
 Hub marche: [tutti i marchi](/it/marchi/) · confronto età superiori: [Makeblock](/it/marchio-makeblock/).
 
-![Robot Tale-Bot Pro Matatalab — photo de notre test](/images/illustrations/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab.webp)
+![Robot Tale-Bot Pro Matatalab — dal nostro test](/images/illustrations/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab.webp)
 
 *Foto prodotto — uso editoriale robot-educatif.info.*
 
 ## Il nostro test in italiano (Tale-Bot Pro)
 
-**Durata:** più sessioni da 20–30 minuti in una settimana (salotto, uso autonomo con supervisione).
+<strong>Durata:</strong> più sessioni da 20–30 minuti in una settimana (salotto, uso autonomo con supervisione).
 
-**Setup:** carica completa, accensione, blocchi fisici sul tappetino — **nessun Wi-Fi** obbligatorio per le modalità base.
+<strong>Setup:</strong> carica completa, accensione, blocchi fisici sul tappetino — <strong>nessun Wi-Fi</strong> obbligatorio per le modalità base.
 
-**Cosa abbiamo provato:**
+<strong>Cosa abbiamo provato:</strong>
 
-1. **Modalità storia** — il robot racconta e si muove seguendo i blocchi colorati; nostro figlio (4 anni) l’ha usata da solo dopo due spiegazioni.
-2. **Conteggio e forme** — esercizi vocali chiari; volume adeguato in ambiente domestico.
-3. **Registrazione suoni** — divertente ma richiede pazienza (tasto lungo); utile per personalizzare i percorsi.
-4. **Costumi** — divertenti ma **fragili**; meglio toglierli durante il trasporto in borsa.
+1. <strong>Modalità storia</strong> — il robot racconta e si muove seguendo i blocchi colorati; nostro figlio (4 anni) l’ha usata da solo dopo due spiegazioni.
+2. <strong>Conteggio e forme</strong> — esercizi vocali chiari; volume adeguato in ambiente domestico.
+3. <strong>Registrazione suoni</strong> — divertente ma richiede pazienza (tasto lungo); utile per personalizzare i percorsi.
+4. <strong>Costumi</strong> — divertenti ma <strong>fragili</strong>; meglio toglierli durante il trasporto in borsa.
 
 L’articolo originale con più foto resta in francese: [unboxing Tale-Bot Pro](/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab/) (link FR).
 
@@ -50,7 +50,7 @@ L’articolo originale con più foto resta in francese: [unboxing Tale-Bot Pro](
 
 - Voce chiara e ben udibile.
 - Molte attività pronte (storie, conteggio, formi, suoni).
-- Adatto **dai 3 anni** con adulto; a **3 anni e 10 mesi** modalità storia autonoma.
+- Adatto <strong>dai 3 anni</strong> con adulto; a <strong>3 anni e 10 mesi</strong> modalità storia autonoma.
 - Arriva carico e pronto all’uso.
 
 ## Limiti (dal nostro test)
@@ -61,7 +61,7 @@ L’articolo originale con più foto resta in francese: [unboxing Tale-Bot Pro](
 
 ## Garanzia e assistenza
 
-MatataStudio (23 ottobre 2026): garanzia limitata **1 anno** per difetti di fabbricazione; reso **30 giorni** sullo shop ufficiale; contact: support@matatalab.com. Resta la garanzia legale **24 mesi** (Codice del Consumo). Fonte: [warranty policy](https://shop.matatastudio.com/pages/warranty-policy).
+MatataStudio (23 ottobre 2026): garanzia limitata <strong>1 anno</strong> per difetti di fabbricazione; reso <strong>30 giorni</strong> sullo shop ufficiale; contact: support@matatalab.com. Resta la garanzia legale <strong>24 mesi</strong> (Codice del Consumo). Fonte: [warranty policy](https://shop.matatastudio.com/pages/warranty-policy).
 
 ## Il nostro verdetto
 
@@ -77,7 +77,9 @@ MatataStudio (23 ottobre 2026): garanzia limitata **1 anno** per difetti di fabb
 <a href="/go/az-it-29f91e5a8e/" rel="sponsored nofollow noopener">Amazon.it</a> — Verificato il 19/12/2026
 </p>
 
-<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusione</h2><p>Ottimo primo robot <strong>senza schermo</strong> per 3–5 anni.</p></section>
+<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><p>Ottimo primo robot <strong>senza schermo</strong> per 3–5 anni.</p>
+<p><strong>Consiglio pratico:</strong> Rileggete la pagina il giorno dell'acquisto: titoli Amazon e bundle cambiano spesso senza preavviso.</p>
+</section>
 <section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
 <details class="gt-fold gt-fold--faq"><summary>Serve tablet?</summary><p>No per le modalità base con blocchi fisici.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>Alternativa 8+?</summary><p><a href="/it/miglior-robot-programmabile-per-bambini/">Makeblock mBot</a>.</p></details>

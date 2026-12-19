@@ -19,7 +19,7 @@ faqSchema:
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="cat-answer">La risposta in 30 secondi</h2>
-<p>Per sketch leggibili, sudpdividi **loop()** in **funzioni** con **parametri**, **DRY** su soglie, poche **globali** — dopo **millis()** nella [lezione 4](/c-arduino-boucles-timing/).</p>
+<p>Per sketch leggibili, sudpdividi <strong>loop()</strong> in <strong>funzioni</strong> con <strong>parametri</strong>, <strong>DRY</strong> su soglie, poche <strong>globali</strong> — dopo <strong>millis()</strong> nella [lezione 4](/c-arduino-boucles-timing/).</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="mBot per esercizi Arduino" width="1200" height="800" loading="eager" decoding="async" /></figure>
 </section>
@@ -60,19 +60,19 @@ faqSchema:
 
 ![Arduino Uno / mBot per esercizi sulle funzioni](/images/lot2/arduino-uno-perspective.webp)
 
-Quando il programma robotico cresce, diventa difficile da leggere: tanti `if`, ripetizioni e costanti sparse. Le **funzioni** servono a:
+Quando il programma robotico cresce, diventa difficile da leggere: tanti `if`, ripetizioni e costanti sparse. Le <strong>funzioni</strong> servono a:
 
 - raggruppare un'azione: `idleState()`, `raiseAlarm()`
-- evitare copie (principio **DRY**)
+- evitare copie (principio <strong>DRY</strong>)
 - testare più facilmente
 
-Lezione **5** del [percorso Arduino C](/it/arduino-c/). Precedenti: [struttura sketch](/en/arduino-c-sketch-structure-serial/), [tipi](/en/arduino-c-types-variables/), [condizioni](/en/arduino-c-conditions-sensors/), [cicli e timing](/c-arduino-boucles-timing/).
+Lezione <strong>5</strong> del [percorso Arduino C](/it/arduino-c/). Precedenti: [struttura sketch](/en/arduino-c-sketch-structure-serial/), [tipi](/en/arduino-c-types-variables/), [condizioni](/en/arduino-c-conditions-sensors/), [cicli e timing](/c-arduino-boucles-timing/).
 
-Link di affiliazione possibili. Hardware: **mBot** o kit UNO — prezzo del giorno su **Amazon.it**.
+Link di affiliazione possibili. Hardware: <strong>mBot</strong> o kit UNO — prezzo del giorno su <strong>Amazon.it</strong>.
 
 ## 1) DRY (Don’t Repeat Yourself)
 
-DRY = **non ripetere la stessa informazione** in più posti (*Don't Repeat Yourself*).
+DRY = <strong>non ripetere la stessa informazione</strong> in più posti (*Don't Repeat Yourself*).
 
 Esempio: se scrivi 2 volte `"Il mio messaggio"`, rischi di modificarne uno e non l’altro. In robotica questo crea bug difficili da capire.
 
@@ -84,11 +84,11 @@ const char* message = "Il mio messaggio";
 
 ## 2) Scope (visibilità)
 
-- variabile **globale**: visibile ovunque
-- variabile **locale**: visibile nel blocco in cui è dichiarata
-- **parametro**: un valore «dato» a una funzione
+- variabile <strong>globale</strong>: visibile ovunque
+- variabile <strong>locale</strong>: visibile nel blocco in cui è dichiarata
+- <strong>parametro</strong>: un valore «dato» a una funzione
 
-In robotica, troppe globali = programma difficile da ragionare. Si tengono globali per gli **stati** necessari e si passa il resto come parametri.
+In robotica, troppe globali = programma difficile da ragionare. Si tengono globali per gli <strong>stati</strong> necessari e si passa il resto come parametri.
 
 ## 3) Esempio robotico (struttura)
 
@@ -105,7 +105,7 @@ loop():
 
 <h3 id="livello-semplice">Livello semplice</h3>
 
-**Esercizio 1** — Scrivi una funzione `void idleState()` che stampa `IDLE` su Serial. <span class="exo-badge exo-badge--simple">Semplice</span>
+<strong>Esercizio 1</strong> — Scrivi una funzione `void idleState()` che stampa `IDLE` su Serial. <span class="exo-badge exo-badge--simple">Semplice</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra soluzione</summary>
@@ -116,7 +116,7 @@ loop():
 </div>
 </details>
 
-**Esercizio 2** — Scrivi `void raiseAlarm()` che stampa `ALERT` e un «bip» simulato (`Serial.println("beep")`). <span class="exo-badge exo-badge--simple">Semplice</span>
+<strong>Esercizio 2</strong> — Scrivi `void raiseAlarm()` che stampa `ALERT` e un «bip» simulato (`Serial.println("beep")`). <span class="exo-badge exo-badge--simple">Semplice</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra soluzione</summary>
@@ -128,7 +128,7 @@ loop():
 </div>
 </details>
 
-**Esercizio 3** — Chiama `idleState()` in `setup()` (dopo `Serial.begin`). <span class="exo-badge exo-badge--simple">Semplice</span>
+<strong>Esercizio 3</strong> — Chiama `idleState()` in `setup()` (dopo `Serial.begin`). <span class="exo-badge exo-badge--simple">Semplice</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra soluzione</summary>
@@ -142,7 +142,7 @@ void loop() {}</code></pre>
 </div>
 </details>
 
-**Esercizio 4** — DRY: dichiara `const int DIST_STOP = 15;` e usala in `bool isStop(int d)`. <span class="exo-badge exo-badge--simple">Semplice</span>
+<strong>Esercizio 4</strong> — DRY: dichiara `const int DIST_STOP = 15;` e usala in `bool isStop(int d)`. <span class="exo-badge exo-badge--simple">Semplice</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra soluzione</summary>
@@ -152,7 +152,7 @@ bool isStop(int d) { return d &lt;= DIST_STOP; }</code></pre>
 </div>
 </details>
 
-**Esercizio 5** — Scrivi `int absInt(int v)` (valore assoluto) e usala per una soglia di intrusion. <span class="exo-badge exo-badge--simple">Semplice</span>
+<strong>Esercizio 5</strong> — Scrivi `int absInt(int v)` (valore assoluto) e usala per una soglia di intrusion. <span class="exo-badge exo-badge--simple">Semplice</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra soluzione</summary>
@@ -163,7 +163,7 @@ bool isStop(int d) { return d &lt;= DIST_STOP; }</code></pre>
 
 <h3 id="livello-intermedio">Livello intermedio</h3>
 
-**Esercizio 6** — Scrivi `bool intrusion(int ref, int measure, int threshold)` che restituisce true se `abs(measure-ref) > threshold`. <span class="exo-badge exo-badge--intermediate">Intermedio</span>
+<strong>Esercizio 6</strong> — Scrivi `bool intrusion(int ref, int measure, int threshold)` che restituisce true se `abs(measure-ref) > threshold`. <span class="exo-badge exo-badge--intermediate">Intermedio</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra soluzione</summary>
@@ -175,7 +175,7 @@ bool intrusion(int ref, int measure, int threshold) {
 </div>
 </details>
 
-**Esercizio 7** — Evita una globale: crea `void showCounter(int n)` invece di accedere direttamente a `intrusions`. <span class="exo-badge exo-badge--intermediate">Intermedio</span>
+<strong>Esercizio 7</strong> — Evita una globale: crea `void showCounter(int n)` invece di accedere direttamente a `intrusions`. <span class="exo-badge exo-badge--intermediate">Intermedio</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra soluzione</summary>
@@ -187,7 +187,7 @@ bool intrusion(int ref, int measure, int threshold) {
 </div>
 </details>
 
-**Esercizio 8** — Scrivi `void idleState(int intrusionCount)` che stampa un testo diverso secondo il contatore (se 0: OK, altrimenti: WARNING). <span class="exo-badge exo-badge--intermediate">Intermedio</span>
+<strong>Esercizio 8</strong> — Scrivi `void idleState(int intrusionCount)` che stampa un testo diverso secondo il contatore (se 0: OK, altrimenti: WARNING). <span class="exo-badge exo-badge--intermediate">Intermedio</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra soluzione</summary>
@@ -199,7 +199,7 @@ bool intrusion(int ref, int measure, int threshold) {
 </div>
 </details>
 
-**Esercizio 9** — Spiega in un commento: perché passare `intrusionCount` come parametro aiuta la didattica anche se la variabile è globale. <span class="exo-badge exo-badge--intermediate">Intermedio</span>
+<strong>Esercizio 9</strong> — Spiega in un commento: perché passare `intrusionCount` come parametro aiuta la didattica anche se la variabile è globale. <span class="exo-badge exo-badge--intermediate">Intermedio</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra soluzione</summary>
@@ -209,7 +209,7 @@ bool intrusion(int ref, int measure, int threshold) {
 </div>
 </details>
 
-**Esercizio 10** — Scrivi `unsigned long periodFromDistance(int d)` che restituisce 1000 ms se 35..69, 250 ms se &lt;35, altrimenti 100 ms. <span class="exo-badge exo-badge--intermediate">Intermedio</span>
+<strong>Esercizio 10</strong> — Scrivi `unsigned long periodFromDistance(int d)` che restituisce 1000 ms se 35..69, 250 ms se &lt;35, altrimenti 100 ms. <span class="exo-badge exo-badge--intermediate">Intermedio</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra soluzione</summary>
@@ -224,7 +224,7 @@ bool intrusion(int ref, int measure, int threshold) {
 
 <h3 id="livello-avanzato">Livello avanzato</h3>
 
-**Esercizio 11** — Scrivi `bool every(unsigned long period, unsigned long* last)` (timer generico). <span class="exo-badge exo-badge--advanced">Avanzato</span>
+<strong>Esercizio 11</strong> — Scrivi `bool every(unsigned long period, unsigned long* last)` (timer generico). <span class="exo-badge exo-badge--advanced">Avanzato</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra soluzione</summary>
@@ -237,7 +237,7 @@ bool intrusion(int ref, int measure, int threshold) {
 </div>
 </details>
 
-**Esercizio 12** — Crea `int readDistanceFake()` che restituisce una distanza che scende da 70 a 0 e poi risale (simulazione). <span class="exo-badge exo-badge--advanced">Avanzato</span>
+<strong>Esercizio 12</strong> — Crea `int readDistanceFake()` che restituisce una distanza che scende da 70 a 0 e poi risale (simulazione). <span class="exo-badge exo-badge--advanced">Avanzato</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra soluzione</summary>
@@ -253,7 +253,7 @@ bool intrusion(int ref, int measure, int threshold) {
 </div>
 </details>
 
-**Esercizio 13** — Scrivi `void radarTick(int distance_cm)` che stampa `beep` se distanza &lt; 70 (altrimenti nulla). <span class="exo-badge exo-badge--advanced">Avanzato</span>
+<strong>Esercizio 13</strong> — Scrivi `void radarTick(int distance_cm)` che stampa `beep` se distanza &lt; 70 (altrimenti nulla). <span class="exo-badge exo-badge--advanced">Avanzato</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra soluzione</summary>
@@ -264,7 +264,7 @@ bool intrusion(int ref, int measure, int threshold) {
 </div>
 </details>
 
-**Esercizio 14** — Mini-architettura: in `loop`, leggi la distanza, calcola `period`, poi se `every(period)` chiama `radarTick`. <span class="exo-badge exo-badge--advanced">Avanzato</span>
+<strong>Esercizio 14</strong> — Mini-architettura: in `loop`, leggi la distanza, calcola `period`, poi se `every(period)` chiama `radarTick`. <span class="exo-badge exo-badge--advanced">Avanzato</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra soluzione</summary>
@@ -294,7 +294,7 @@ void loop() {
 </div>
 </details>
 
-**Esercizio 15** — Scrivi `void logKV(const char* k, int v)` e usala per loggare `distance`. <span class="exo-badge exo-badge--advanced">Avanzato</span>
+<strong>Esercizio 15</strong> — Scrivi `void logKV(const char* k, int v)` e usala per loggare `distance`. <span class="exo-badge exo-badge--advanced">Avanzato</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra soluzione</summary>
@@ -307,7 +307,7 @@ void loop() {
 </div>
 </details>
 
-**Esercizio 16** — DRY: crea `const int THRESHOLD = 3;` e usalo in 2 posti (intrusion + allarme) senza ricopiare il `3`. <span class="exo-badge exo-badge--advanced">Avanzato</span>
+<strong>Esercizio 16</strong> — DRY: crea `const int THRESHOLD = 3;` e usalo in 2 posti (intrusion + allarme) senza ricopiare il `3`. <span class="exo-badge exo-badge--advanced">Avanzato</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra soluzione</summary>
@@ -318,7 +318,7 @@ bool intrusion(int ref, int measure) { return absInt(measure - ref) &gt; THRESHO
 </div>
 </details>
 
-**Esercizio 17** — Spiega in un commento cosa significa «modularità». <span class="exo-badge exo-badge--advanced">Avanzato</span>
+<strong>Esercizio 17</strong> — Spiega in un commento cosa significa «modularità». <span class="exo-badge exo-badge--advanced">Avanzato</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra soluzione</summary>
@@ -328,7 +328,7 @@ bool intrusion(int ref, int measure) { return absInt(measure - ref) &gt; THRESHO
 </div>
 </details>
 
-**Esercizio 18** — Crea `int speedFromDistance(int d)` che restituisce 0 se d&lt;=15, 80 se d&gt;=50, altrimenti 30. <span class="exo-badge exo-badge--advanced">Avanzato</span>
+<strong>Esercizio 18</strong> — Crea `int speedFromDistance(int d)` che restituisce 0 se d&lt;=15, 80 se d&gt;=50, altrimenti 30. <span class="exo-badge exo-badge--advanced">Avanzato</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra soluzione</summary>
@@ -341,7 +341,7 @@ bool intrusion(int ref, int measure) { return absInt(measure - ref) &gt; THRESHO
 </div>
 </details>
 
-**Esercizio 19** — Aggiungi `void drive(int v)` che simula l’invio della velocità motore (`Serial.println(v)`). <span class="exo-badge exo-badge--advanced">Avanzato</span>
+<strong>Esercizio 19</strong> — Aggiungi `void drive(int v)` che simula l’invio della velocità motore (`Serial.println(v)`). <span class="exo-badge exo-badge--advanced">Avanzato</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra soluzione</summary>
@@ -353,7 +353,7 @@ bool intrusion(int ref, int measure) { return absInt(measure - ref) &gt; THRESHO
 </div>
 </details>
 
-**Esercizio 20** — Mini-progetto: in `loop`, leggi una distanza simulata, calcola la velocità con `speedFromDistance`, poi chiama `drive(v)` ogni 200 ms (non bloccante). <span class="exo-badge exo-badge--advanced">Avanzato</span>
+<strong>Esercizio 20</strong> — Mini-progetto: in `loop`, leggi una distanza simulata, calcola la velocità con `speedFromDistance`, poi chiama `drive(v)` ogni 200 ms (non bloccante). <span class="exo-badge exo-badge--advanced">Avanzato</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra soluzione</summary>
@@ -387,6 +387,7 @@ void loop() {
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
 <p>Completa i venti esercizi su Serial e applica le funzioni su un <strong>mBot</strong> quando <code>loop()</code> diventa lungo — prosegui nel <a href="/it/arduino-c/">percorso Arduino C</a>.</p>
+<p><strong>Consiglio pratico:</strong> Tenete l'IDE Arduino aperta mentre montate: compilare subito dopo ogni collegamento evita ore di debug a fine kit.</p>
 </section>
 
 <section class="gt-faq">

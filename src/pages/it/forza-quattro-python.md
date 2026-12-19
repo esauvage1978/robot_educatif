@@ -43,8 +43,12 @@ Conta da 20 a 40 minuti per capitolo. Alla fine del capitolo 6 si gioca in due, 
 
 `python puissance4_chapitre_01.py` deve segnalare una griglia 6×7, l’ultima riga `[0, 0, 0, 1, 0, 0, 0]` e `False` per la griglia piena. Una riga diversa significa che la pedina di prova non è nella colonna di indice 3.
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Partite dal <a href="/it/forza-quattro-python-1-griglia/">capitolo 1</a> e proseguite fino al <a href="/it/forza-quattro-python-6-partita-completa/">capitolo 6</a> — ogni script è un traguardo.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Eseguite lo script da terminale nella cartella del capitolo; gli errori di indentazione sono quasi sempre spazi misti a tab.</p>
+</section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Serve Pygame?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — solo terminale e Python 3.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Lingua dell'output?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Francese nei file; spiegazione qui in italiano.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Durata?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Circa 20–40 minuti per capitolo.</p></div></details></div></section>
 
+<p><strong>Consiglio pratico:</strong> Eseguite lo script da terminale nella cartella del capitolo; gli errori di indentazione sono quasi sempre spazi misti a tab.</p>

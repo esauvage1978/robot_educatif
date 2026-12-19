@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Programma mBot: far lampeggiare i LED (mBlock)"
 description: "Tre attività mBlock sui LED RGB del mBot: rosso alternato, ciclo RGB e dissolvenza con variabili. Modalità Carica, controlli e risoluzione problemi."
-updated: "19 dicembre 2026"
+updated: "31 ottobre 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
   - question: "Come faccio lampeggiare i LED del mBot in mBlock?"
@@ -24,7 +24,9 @@ Alcuni link in questa pagina sono di affiliazione (Amazon.it). Se acquisti trami
 <figure class="gt-answer__media"><img src="/images/lot1/mbot-premier-hero.webp" alt="attivita mbot far lampeggiare led" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
-Il [robot educativo mBot Makeblock](/it/mbot-il-mio-primo-robot-educativo/) ha **due LED RGB** sulla scheda **mCore** — la **scheda elettronica principale** del robot (microcontrollore, alimentazione, connettori). Ogni LED è un **diodo luminoso (LED)** che mescola **rosso, verde e blu** (**RGB**: *Red, Green, Blue*). Tre brevi programmi: lampeggio **rosso alternato**, ciclo **rosso/verde/blu**, poi **dissolvenza progressiva** con una **variabile**. Ideale dopo il [primo programma mBot](/it/primo-programma-mbot/) o le [idee progetto in un’ora](/it/progetti-mbot-un-ora/).
+> <strong>Risposta diretta (ottobre 2026)</strong> — In <strong>mBlock 5</strong> (software a blocchi Makeblock, simile a <strong>Scratch</strong>), impila <strong>avvio</strong>, <strong>ciclo</strong>, blocchi <strong>LED RGB</strong> e <strong>attendi</strong> sul <strong>mBot classico</strong>; <strong>carica</strong> in modalità <strong>Carica (Upload)</strong> se il robot deve lampeggiare <strong>senza cavo USB</strong>.
+
+Il [robot educativo mBot Makeblock](/it/mbot-il-mio-primo-robot-educativo/) ha <strong>due LED RGB</strong> sulla scheda <strong>mCore</strong> — la <strong>scheda elettronica principale</strong> del robot (microcontrollore, alimentazione, connettori). Ogni LED è un <strong>diodo luminoso (LED)</strong> che mescola <strong>rosso, verde e blu</strong> (<strong>RGB</strong>: *Red, Green, Blue*). Tre brevi programmi: lampeggio <strong>rosso alternato</strong>, ciclo <strong>rosso/verde/blu</strong>, poi <strong>dissolvenza progressiva</strong> con una <strong>variabile</strong>. Ideale dopo il [primo programma mBot](/it/primo-programma-mbot/) o le [idee progetto in un’ora](/it/progetti-mbot-un-ora/).
 
 <figure class="article-figure">
   <img src="/images/lot1/mbot-premier-hero.webp" alt="Robot educativo mBot Makeblock classico, vista frontale, due LED RGB sulla scheda mCore." width="960" height="540" loading="eager" decoding="async" />
@@ -48,11 +50,11 @@ Il [robot educativo mBot Makeblock](/it/mbot-il-mio-primo-robot-educativo/) ha *
 
 | Criterio | Dettaglio |
 | --- | --- |
-| **Livello** | Principiante (cicli, attese); attività 3: intermedio (variabile) |
-| **Durata** | Circa 30–60 minuti per le tre attività |
-| **Materiale** | mBot carico, PC, cavo USB |
-| **Software** | <a href="/it/installare-mblock-5-windows/">mBlock 5</a>, <a href="/it/installare-blocchi-mbot/">blocchi mBot</a> |
-| **Risultato atteso** | LED che lampeggiano come descritto; attività 3: rampa colore fluida |
+| <strong>Livello</strong> | Principiante (cicli, attese); attività 3: intermedio (variabile) |
+| <strong>Durata</strong> | Circa 30–60 minuti per le tre attività |
+| <strong>Materiale</strong> | mBot carico, PC, cavo USB |
+| <strong>Software</strong> | <a href="/it/installare-mblock-5-windows/">mBlock 5</a>, <a href="/it/installare-blocchi-mbot/">blocchi mBot</a> |
+| <strong>Risultato atteso</strong> | LED che lampeggiano come descritto; attività 3: rampa colore fluida |
 
 <aside class="article-callout" role="note">
 <p><strong>Prerequisiti</strong></p>
@@ -72,26 +74,26 @@ Il [robot educativo mBot Makeblock](/it/mbot-il-mio-primo-robot-educativo/) ha *
   <figcaption>I blocchi LED compaiono nella palette arancione « mBot » dopo aver selezionato il dispositivo mBot. Screenshot mBlock 5 — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
 </figure>
 
-Ogni componente **R**, **G**, **B** da **0 a 255**; **0, 0, 0** = **spento**. Non confondere questi **LED laterali RGB** con la **matrice LED** centrale (testo scorrevole): vedi [far scorrere un testo](/it/attivita-mbot-far-scorrere-testo/).
+Ogni componente <strong>R</strong>, <strong>G</strong>, <strong>B</strong> da <strong>0 a 255</strong>; <strong>0, 0, 0</strong> = <strong>spento</strong>. Non confondere questi <strong>LED laterali RGB</strong> con la <strong>matrice LED</strong> centrale (testo scorrevole): vedi [far scorrere un testo](/it/attivita-mbot-far-scorrere-testo/).
 
 ## 1. Un po’ di teoria
 
-Nel [modello RGB](https://it.wikipedia.org/wiki/RGB), ogni componente va da **0 a 255**.
+Nel [modello RGB](https://it.wikipedia.org/wiki/RGB), ogni componente va da <strong>0 a 255</strong>.
 
-Esempi: rosso **255 – 0 – 0** · verde **0 – 255 – 0** · blu **0 – 0 – 255** · bianco **255 – 255 – 255** · spento **0 – 0 – 0**.
+Esempi: rosso <strong>255 – 0 – 0</strong> · verde <strong>0 – 255 – 0</strong> · blu <strong>0 – 0 – 255</strong> · bianco <strong>255 – 255 – 255</strong> · spento <strong>0 – 0 – 0</strong>.
 
-Circa **16 milioni** di colori (**16.777.216**).
+Circa <strong>16 milioni</strong> di colori (<strong>16.777.216</strong>).
 
 ## 2. Attività 1: lampeggio rosso alternato
 
-**Obiettivo:** accendere i LED **alternativamente sinistra e destra in rosso**, **10 volte**, **1 secondo** ciascuno. Un LED acceso **non** si spegne da solo: **0-0-0**.
+<strong>Obiettivo:</strong> accendere i LED <strong>alternativamente sinistra e destra in rosso</strong>, <strong>10 volte</strong>, <strong>1 secondo</strong> ciascuno. Un LED acceso <strong>non</strong> si spegne da solo: <strong>0-0-0</strong>.
 
 <figure class="article-figure">
   <img src="/images/lot3/leds-activite1-clignotement.webp" alt="Diagramma pedagogico dei blocchi mBlock per lampeggio rosso alternato dei LED del mBot" width="800" height="450" loading="lazy" decoding="async" />
   <figcaption>Sequenza blocchi attività 1 (ricostruire in mBlock 5). Diagramma — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
 </figure>
 
-**Pseudo-codice:**
+<strong>Pseudo-codice:</strong>
 
 ```text
 quando mBot avvia
@@ -102,7 +104,7 @@ ripeti 10 volte
   attendi 1 s
 ```
 
-**Criterio di successo:** dieci cicli, rosso a sinistra poi a destra, senza entrambi accesi.
+<strong>Criterio di successo:</strong> dieci cicli, rosso a sinistra poi a destra, senza entrambi accesi.
 
 Salva come `led_lampeggio_01.mblock`.
 
@@ -113,14 +115,14 @@ Salva come `led_lampeggio_01.mblock`.
 
 ## 3. Attività 2: rosso, verde, blu
 
-**Obiettivo:** **rosso, verde e blu** su **entrambi** i LED, **10 cicli**.
+<strong>Obiettivo:</strong> <strong>rosso, verde e blu</strong> su <strong>entrambi</strong> i LED, <strong>10 cicli</strong>.
 
 <figure class="article-figure">
   <img src="/images/lot3/leds-activite2-rgb.webp" alt="Diagramma pedagogico dei blocchi mBlock per ciclo rosso-verde-blu dei LED" width="800" height="450" loading="lazy" decoding="async" />
   <figcaption>Sequenza blocchi attività 2. Diagramma — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
 </figure>
 
-**Pseudo-codice:**
+<strong>Pseudo-codice:</strong>
 
 ```text
 quando mBot avvia
@@ -130,20 +132,20 @@ ripeti 10 volte
   entrambi i LED blu → attendi 1 s
 ```
 
-**Criterio di successo:** entrambi i LED alternano rosso, verde e blu dieci volte con circa un secondo di pausa.
+<strong>Criterio di successo:</strong> entrambi i LED alternano rosso, verde e blu dieci volte con circa un secondo di pausa.
 
 Salva come `led_rgb_ciclo.mblock`. Prossimo passo: [misurare distanze](/it/attivita-mbot-misurare-distanze/) o [rilevatore intrusione](/it/attivita-mbot-rilevatore-intrusione/).
 
 ## 4. Attività 3: visualizzazione progressiva
 
-**Obiettivo:** aumentare progressivamente rosso, verde e blu da **0 a 255**. Variabile (es. `intensita`), partenza **0**, incremento **1**, ogni passo **0,01 s**.
+<strong>Obiettivo:</strong> aumentare progressivamente rosso, verde e blu da <strong>0 a 255</strong>. Variabile (es. `intensita`), partenza <strong>0</strong>, incremento <strong>1</strong>, ogni passo <strong>0,01 s</strong>.
 
 <figure class="article-figure">
   <img src="/images/lot3/leds-activite3-progressif.webp" alt="Diagramma pedagogico della dissolvenza progressiva dei LED con variabile intensità" width="800" height="450" loading="lazy" decoding="async" />
   <figcaption>Attività 3: una variabile aumenta l’intensità colore. Diagramma — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
 </figure>
 
-**Pseudo-codice (fade rosso — ripetere per verde e blu):**
+<strong>Pseudo-codice (fade rosso — ripetere per verde e blu):</strong>
 
 ```text
 imposta intensita a 0
@@ -155,45 +157,46 @@ ripeti 255 volte
 
 Poi cicli con `(0, intensita, 0)` e `(0, 0, intensita)`. Esporta `led_fade_rgb.mblock`.
 
-**Criterio di successo:** salita graduale della luminosità per ogni colore; mantieni **0,01 s** o regola leggermente.
+<strong>Criterio di successo:</strong> salita graduale della luminosità per ogni colore; mantieni <strong>0,01 s</strong> o regola leggermente.
 
 ### Blocco personalizzato
 
-Tre parametri (passo, ritardo, indice colore **0/1/2**) evitano ripetizioni — utile nei [10 progetti mBot gratuiti per la classe](/it/10-progetti-mbot-gratis-classe/).
+Tre parametri (passo, ritardo, indice colore <strong>0/1/2</strong>) evitano ripetizioni — utile nei [10 progetti mBot gratuiti per la classe](/it/10-progetti-mbot-gratis-classe/).
 
-Conclusione: hai **usato** i LED RGB e visto **cicli**, **variabili** e **blocchi personalizzati** in mBlock.
+Conclusione: hai <strong>usato</strong> i LED RGB e visto <strong>cicli</strong>, <strong>variabili</strong> e <strong>blocchi personalizzati</strong> in mBlock.
 
 ## 5. Verifiche e risoluzione problemi
 
 | Problema | Causa frequente | Cosa fare |
 | --- | --- | --- |
-| Nessun LED acceso | Non collegato / dispositivo sbagliato | USB, batterie, **mBot** in mBlock |
-| Un LED resta acceso | Manca **0, 0, 0** | Spegni dopo ogni colore |
-| Ok in Live, stop senza cavo | Non caricato | **Carica** e ricarica |
+| Nessun LED acceso | Non collegato / dispositivo sbagliato | USB, batterie, <strong>mBot</strong> in mBlock |
+| Un LED resta acceso | Manca <strong>0, 0, 0</strong> | Spegni dopo ogni colore |
+| Ok in Live, stop senza cavo | Non caricato | <strong>Carica</strong> e ricarica |
 | Blocchi LED assenti | Libreria mBot off | <a href="/it/installare-blocchi-mbot/">Installare blocchi mBot</a> |
-| Lampeggio troppo veloce / lento | Valore **attendi** errato | **1 secondo** per attività 1 e 2 |
-| Colori spenti o sbagliati | RGB fuori range | Ogni componente **0–255** |
+| Lampeggio troppo veloce / lento | Valore <strong>attendi</strong> errato | <strong>1 secondo</strong> per attività 1 e 2 |
+| Colori spenti o sbagliati | RGB fuori range | Ogni componente <strong>0–255</strong> |
 
-Problemi Bluetooth in Live? Usa l’**USB** e consulta [mBlock Bluetooth](/it/mblock-bluetooth-problemi/).
+Problemi Bluetooth in Live? Usa l’<strong>USB</strong> e consulta [mBlock Bluetooth](/it/mblock-bluetooth-problemi/).
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
 <p>Le tre attività LED coprono cicli, RGB e Upload. Passate alla misura delle distanze quando il lampeggio è stabile.</p>
+<p><strong>Consiglio pratico:</strong> Prima seduta: collegate in USB, caricate un esempio ufficiale Makeblock e solo dopo provate il Bluetooth.</p>
 </section>
 
 ## FAQ
 
 ### Come lampeggiare i LED?
 
-Impila avvio, ciclo, blocchi **LED RGB** e **attendi**, poi carica.
+Impila avvio, ciclo, blocchi <strong>LED RGB</strong> e <strong>attendi</strong>, poi carica.
 
 ### Perché resta acceso?
 
-Invia esplicitamente **0, 0, 0**.
+Invia esplicitamente <strong>0, 0, 0</strong>.
 
 ### Live o Carica?
 
-**Live** = test con PC; **Carica** = programma nel robot senza cavo.
+<strong>Live</strong> = test con PC; <strong>Carica</strong> = programma nel robot senza cavo.
 
 ## 6. Approfondire
 

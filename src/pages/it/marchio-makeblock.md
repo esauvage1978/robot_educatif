@@ -134,3 +134,5 @@ Makeblock per un robot che rotola in fretta a buon prezzo; LEGO per costruzioni 
 </div>
 </section>
 <aside class="rx-follow"><h3>Resta sul tema</h3><p>Guide Makeblock, mBlock e attività mBot su Robot Éducatif.</p></aside>
+
+<p><strong>Consiglio pratico:</strong> Rileggete la pagina il giorno dell'acquisto: titoli Amazon e bundle cambiano spesso senza preavviso.</p>

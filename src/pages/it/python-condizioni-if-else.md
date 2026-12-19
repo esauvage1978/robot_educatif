@@ -14,32 +14,32 @@ faqSchema:
 
 <section class="gt-answer"><div class="gt-answer__body"><h2 id="risposta-in-30-secondi">La risposta in 30 secondi</h2><p>In <strong>Python 3</strong>, <code>if</code>/<code>elif</code>/<code>else</code> scelgono il codice da eseguire; usate <strong>and</strong>/<strong>or</strong>/<strong>not</strong> e 4 spazi di indentazione; <code>int(input())</code> per i numeri.</p></div><figure class="gt-answer__media"><img src="/images/lot2/python-plus-ou-moins-terminal.webp" alt="Terminale Python" width="920" height="520" loading="eager" decoding="async" /></figure></section>
 
-**Lezione 4** del [corso Python](/programmation/python/). Si parte da [lezione 3 — tipi e input](/it/python-tipi-e-input/) (`int(input(...))`, ecc.). Poi: [lezione 5 — cicli](/python-boucles-for-while/) e il [mini-gioco « più o meno »](/it/python-mini-gioco-terminale/) che unisce condizioni e cicli.
+<strong>Lezione 4</strong> del [corso Python](/programmation/python/). Si parte da [lezione 3 — tipi e input](/it/python-tipi-e-input/) (`int(input(...))`, ecc.). Poi: [lezione 5 — cicli](/python-boucles-for-while/) e il [mini-gioco « più o meno »](/it/python-mini-gioco-terminale/) che unisce condizioni e cicli.
 
 | Informazione | Dettaglio |
 | --- | --- |
-| **Obiettivo** | Scrivere `if` / `elif` / `else` chiari e testare input da tastiera |
-| **Livello** | Principiante (dopo variabili e `input`) |
-| **Durata** | 45–90 min (lezione + 5–10 esercizi) |
-| **Materiale** | PC con **Python 3** (interprete gratuito) |
-| **Prerequisiti** | [Lezione 2 — variabili](/python-variables-affichage/), [lezione 3 — input](/it/python-tipi-e-input/) |
-| **Risultato atteso** | Script pari/dispari, validazione voto, reazione a un menu |
+| <strong>Obiettivo</strong> | Scrivere `if` / `elif` / `else` chiari e testare input da tastiera |
+| <strong>Livello</strong> | Principiante (dopo variabili e `input`) |
+| <strong>Durata</strong> | 45–90 min (lezione + 5–10 esercizi) |
+| <strong>Materiale</strong> | PC con <strong>Python 3</strong> (interprete gratuito) |
+| <strong>Prerequisiti</strong> | [Lezione 2 — variabili](/python-variables-affichage/), [lezione 3 — input](/it/python-tipi-e-input/) |
+| <strong>Risultato atteso</strong> | Script pari/dispari, validazione voto, reazione a un menu |
 
 ![Terminale: troppo basso / troppo alto / vinto al gioco del numero](/images/lot2/python-plus-ou-moins-terminal.webp)
 
 *Sessione ricostruita: lo stesso principio di confronto alimenta « più o meno » (esercizio 4) e il [mini-progetto terminale](/it/python-mini-gioco-terminale/). Credit: Emmanuel Sauvage, Robot Éducatif — ottobre 2026.*
 
-Le **condizioni** decidono quale parte del programma gira. In Python un blocco legato a un `if` si riconosce dall’**indentazione** (di solito **4 spazi**): niente parentesi graffe `{}` come in **C** o **Java**.
+Le <strong>condizioni</strong> decidono quale parte del programma gira. In Python un blocco legato a un `if` si riconosce dall’<strong>indentazione</strong> (di solito <strong>4 spazi</strong>): niente parentesi graffe `{}` come in <strong>C</strong> o <strong>Java</strong>.
 
 ## 1. Confronti e operatori logici
 
-**Confronti**: `==` (uguale), `!=` (diverso), `<`, `>`, `<=`, `>=`.
+<strong>Confronti</strong>: `==` (uguale), `!=` (diverso), `<`, `>`, `<=`, `>=`.
 
-**Combinare** test:
+<strong>Combinare</strong> test:
 
-- **`and`**: entrambi devono essere veri.
-- **`or`**: almeno uno vero.
-- **`not`**: inverte il risultato.
+- <strong>`and`</strong>: entrambi devono essere veri.
+- <strong>`or`</strong>: almeno uno vero.
+- <strong>`not`</strong>: inverte il risultato.
 
 ```python
 age = 14
@@ -57,11 +57,11 @@ else:
     print("À retravailler")
 ```
 
-I **`:`** dopo la condizione sono obbligatori. La riga successiva **deve** essere indentata.
+I <strong>`:`</strong> dopo la condizione sono obbligatori. La riga successiva <strong>deve</strong> essere indentata.
 
 ## 3. Concatenare con `elif`
 
-Python prova le condizioni **in ordine** ed esegue il **primo** blocco la cui condizione è vera. Copri il caso « resto » con un **`else`** finale se serve.
+Python prova le condizioni <strong>in ordine</strong> ed esegue il <strong>primo</strong> blocco la cui condizione è vera. Copri il caso « resto » con un <strong>`else`</strong> finale se serve.
 
 ```python
 note = int(input("Note /20 ? "))
@@ -78,7 +78,7 @@ else:
 print(f"Mention : {mention}")
 ```
 
-Se più `if` si susseguono **senza** `elif`, **più** blocchi potrebbero eseguirsi; con `elif` ne vince uno solo.
+Se più `if` si susseguono <strong>senza</strong> `elif`, <strong>più</strong> blocchi potrebbero eseguirsi; con `elif` ne vince uno solo.
 
 ## 4. « Vero » o « falso » impliciti
 
@@ -95,14 +95,14 @@ print(f"Bonjour {texte}")
 
 ## 5. Annidamento (cenni)
 
-Puoi mettere un `if` **dentro** un altro: mantieni l’indentazione coerente. Per casi complessi, le [funzioni](/python-fonctions/) (lezione 6) aiutano a spezzare il codice.
+Puoi mettere un `if` <strong>dentro</strong> un altro: mantieni l’indentazione coerente. Per casi complessi, le [funzioni](/python-fonctions/) (lezione 6) aiutano a spezzare il codice.
 
 ## 6. Verificare lo script
 
 1. Salva `test_conditions.py` con uno degli esempi sopra.
-2. Apri un terminale nella cartella (PowerShell, Prompt dei comandi o terminale integrato **Thonny** / **VS Code**).
-3. Esegui `python test_conditions.py` e prova **almeno** un valore « vero » e uno « falso » per ogni ramo.
-4. Se non compare nulla, controlla **`:`** dopo `if` / `elif` / `else` e l’**indentazione** della riga seguente.
+2. Apri un terminale nella cartella (PowerShell, Prompt dei comandi o terminale integrato <strong>Thonny</strong> / <strong>VS Code</strong>).
+3. Esegui `python test_conditions.py` e prova <strong>almeno</strong> un valore « vero » e uno « falso » per ogni ramo.
+4. Se non compare nulla, controlla <strong>`:`</strong> dopo `if` / `elif` / `else` e l’<strong>indentazione</strong> della riga seguente.
 
 ## 7. Errori frequenti (risoluzione)
 
@@ -116,11 +116,11 @@ Puoi mettere un `if` **dentro** un altro: mantieni l’indentazione coerente. Pe
 
 ## Esercizi (20)
 
-Ogni esercizio riusa le **condizioni** della lezione (`if`, `elif`, `else`, `and`, `or`, `not`, confronti). Le **soluzioni** sono nascoste: clic su **Mostra la soluzione** per confrontare.
+Ogni esercizio riusa le <strong>condizioni</strong> della lezione (`if`, `elif`, `else`, `and`, `or`, `not`, confronti). Le <strong>soluzioni</strong> sono nascoste: clic su <strong>Mostra la soluzione</strong> per confrontare.
 
 ### Livello facile
 
-**Esercizio 1** — Con `n = 8`, stampa `pair` o `impair` a seconda che `n % 2` valga `0` o meno. <span class="exo-badge exo-badge--simple">Facile</span>
+<strong>Esercizio 1</strong> — Con `n = 8`, stampa `pair` o `impair` a seconda che `n % 2` valga `0` o meno. <span class="exo-badge exo-badge--simple">Facile</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -133,7 +133,7 @@ else:
 </div>
 </details>
 
-**Esercizio 2** — Chiedi un intero con `int(input(...))` e stampa se è **strettamente positivo**, **strettamente negativo** o **zero**. <span class="exo-badge exo-badge--simple">Facile</span>
+<strong>Esercizio 2</strong> — Chiedi un intero con `int(input(...))` e stampa se è <strong>strettamente positivo</strong>, <strong>strettamente negativo</strong> o <strong>zero</strong>. <span class="exo-badge exo-badge--simple">Facile</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -148,7 +148,7 @@ else:
 </div>
 </details>
 
-**Esercizio 3** — Due variabili `a = 3` e `b = 9`: stampa il **maggiore** usando solo `if` / `else` (senza `max`). <span class="exo-badge exo-badge--simple">Facile</span>
+<strong>Esercizio 3</strong> — Due variabili `a = 3` e `b = 9`: stampa il <strong>maggiore</strong> usando solo `if` / `else` (senza `max`). <span class="exo-badge exo-badge--simple">Facile</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -162,7 +162,7 @@ else:
 </div>
 </details>
 
-**Esercizio 4** — **Più o meno (un tentativo)**: `secret = 42`. Chiedi un intero; stampa `trop petit`, `trop grand` o `gagné`. <span class="exo-badge exo-badge--simple">Facile</span>
+<strong>Esercizio 4</strong> — <strong>Più o meno (un tentativo)</strong>: `secret = 42`. Chiedi un intero; stampa `trop petit`, `trop grand` o `gagné`. <span class="exo-badge exo-badge--simple">Facile</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -178,7 +178,7 @@ else:
 </div>
 </details>
 
-**Esercizio 5** — Chiedi una stringa; se dopo `strip()` è **vuota**, stampa `Erreur : pseudo vide`; altrimenti `Bienvenue,` e la stringa. <span class="exo-badge exo-badge--simple">Facile</span>
+<strong>Esercizio 5</strong> — Chiedi una stringa; se dopo `strip()` è <strong>vuota</strong>, stampa `Erreur : pseudo vide`; altrimenti `Bienvenue,` e la stringa. <span class="exo-badge exo-badge--simple">Facile</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -191,7 +191,7 @@ else:
 </div>
 </details>
 
-**Esercizio 6** — `x = int(input(...))`: stampa `dans [0, 10]` se `0 <= x <= 10`, altrimenti `hors plage`. <span class="exo-badge exo-badge--simple">Facile</span>
+<strong>Esercizio 6</strong> — `x = int(input(...))`: stampa `dans [0, 10]` se `0 <= x <= 10`, altrimenti `hors plage`. <span class="exo-badge exo-badge--simple">Facile</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -204,7 +204,7 @@ else:
 </div>
 </details>
 
-**Esercizio 7** — `ok = True`: se `ok` è vero, stampa `OK`; altrimenti `KO` (`if ok:` senza `== True`). <span class="exo-badge exo-badge--simple">Facile</span>
+<strong>Esercizio 7</strong> — `ok = True`: se `ok` è vero, stampa `OK`; altrimenti `KO` (`if ok:` senza `== True`). <span class="exo-badge exo-badge--simple">Facile</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -219,7 +219,7 @@ else:
 
 ### Livello intermedio
 
-**Esercizio 8** — Chiedi un **età** (`int`). Se `< 0` o `> 120`, stampa `âge improbable`; altrimenti se `age < 18` → `mineur`, else `majeur`. <span class="exo-badge exo-badge--inter">Intermedio</span>
+<strong>Esercizio 8</strong> — Chiedi un <strong>età</strong> (`int`). Se `< 0` o `> 120`, stampa `âge improbable`; altrimenti se `age < 18` → `mineur`, else `majeur`. <span class="exo-badge exo-badge--inter">Intermedio</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -234,7 +234,7 @@ else:
 </div>
 </details>
 
-**Esercizio 9** — Chiedi un **voto** su 20 (`int`). `recalé` se `< 10`, `passable` se `< 12`, `bien` se `< 16`, else `très bien` (catena `elif`). <span class="exo-badge exo-badge--inter">Intermedio</span>
+<strong>Esercizio 9</strong> — Chiedi un <strong>voto</strong> su 20 (`int`). `recalé` se `< 10`, `passable` se `< 12`, `bien` se `< 16`, else `très bien` (catena `elif`). <span class="exo-badge exo-badge--inter">Intermedio</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -251,7 +251,7 @@ else:
 </div>
 </details>
 
-**Esercizio 10** — **Menu**: stampa `1 = Salut` e `2 = Au revoir`, chiedi scelta (`input`), stampa il messaggio; se non è `1` né `2` → `option inconnue`. <span class="exo-badge exo-badge--inter">Intermedio</span>
+<strong>Esercizio 10</strong> — <strong>Menu</strong>: stampa `1 = Salut` e `2 = Au revoir`, chiedi scelta (`input`), stampa il messaggio; se non è `1` né `2` → `option inconnue`. <span class="exo-badge exo-badge--inter">Intermedio</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -268,7 +268,7 @@ else:
 </div>
 </details>
 
-**Esercizio 11** — Chiedi `a` e `b` (interi). Se `a == b` stampa `égaux`; altrimenti quale è maggiore. <span class="exo-badge exo-badge--inter">Intermedio</span>
+<strong>Esercizio 11</strong> — Chiedi `a` e `b` (interi). Se `a == b` stampa `égaux`; altrimenti quale è maggiore. <span class="exo-badge exo-badge--inter">Intermedio</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -284,7 +284,7 @@ else:
 </div>
 </details>
 
-**Esercizio 12** — `n = int(input(...))`: con `and`, stampa `dans la plage` solo se `n` è **≥ 10 e ≤ 20**, altrimenti `dehors`. <span class="exo-badge exo-badge--inter">Intermedio</span>
+<strong>Esercizio 12</strong> — `n = int(input(...))`: con `and`, stampa `dans la plage` solo se `n` è <strong>≥ 10 e ≤ 20</strong>, altrimenti `dehors`. <span class="exo-badge exo-badge--inter">Intermedio</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -297,7 +297,7 @@ else:
 </div>
 </details>
 
-**Esercizio 13** — Chiedi `rep` (carattere o breve stringa). `oui` se `o`/`O` (dopo `strip()`), `non` se `n`/`N`, else `réponse inattendue`. <span class="exo-badge exo-badge--inter">Intermedio</span>
+<strong>Esercizio 13</strong> — Chiedi `rep` (carattere o breve stringa). `oui` se `o`/`O` (dopo `strip()`), `non` se `n`/`N`, else `réponse inattendue`. <span class="exo-badge exo-badge--inter">Intermedio</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -312,7 +312,7 @@ else:
 </div>
 </details>
 
-**Esercizio 14** — `x = int(input(...))`: `positif ou nul` se `x >= 0`; altrimenti **`if` annidato** per `négatif pair` o `négatif impair`. <span class="exo-badge exo-badge--inter">Intermedio</span>
+<strong>Esercizio 14</strong> — `x = int(input(...))`: `positif ou nul` se `x >= 0`; altrimenti <strong>`if` annidato</strong> per `négatif pair` o `négatif impair`. <span class="exo-badge exo-badge--inter">Intermedio</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -330,7 +330,7 @@ else:
 
 ### Livello difficile
 
-**Esercizio 15** — Chiedi una **password** (stringa). Lunghezza **minore di 6** → `trop court`; **maggiore di 24** → `trop long`; altrimenti `OK`. <span class="exo-badge exo-badge--hard">Difficile</span>
+<strong>Esercizio 15</strong> — Chiedi una <strong>password</strong> (stringa). Lunghezza <strong>minore di 6</strong> → `trop court`; <strong>maggiore di 24</strong> → `trop long`; altrimenti `OK`. <span class="exo-badge exo-badge--hard">Difficile</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -345,7 +345,7 @@ else:
 </div>
 </details>
 
-**Esercizio 16** — **Voto** su 20. Fuori da 0–20 → `note invalide`; altrimenti catena `elif` come in lezione (16+ → Très bien, …). <span class="exo-badge exo-badge--hard">Difficile</span>
+<strong>Esercizio 16</strong> — <strong>Voto</strong> su 20. Fuori da 0–20 → `note invalide`; altrimenti catena `elif` come in lezione (16+ → Très bien, …). <span class="exo-badge exo-badge--hard">Difficile</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -366,7 +366,7 @@ else:
 </div>
 </details>
 
-**Esercizio 17** — Tre interi `a`, `b`, `c`: stampa `tous égaux`, `deux égaux` o `tous différents`. <span class="exo-badge exo-badge--hard">Difficile</span>
+<strong>Esercizio 17</strong> — Tre interi `a`, `b`, `c`: stampa `tous égaux`, `deux égaux` o `tous différents`. <span class="exo-badge exo-badge--hard">Difficile</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -383,7 +383,7 @@ else:
 </div>
 </details>
 
-**Esercizio 18** — **Età** per tariffa ridotta: sotto 12 → `enfant`, 12–17 → `ado`, 18–64 → `adulte`, 65+ → `senior`; negativa o oltre 120 → `âge invalide`. <span class="exo-badge exo-badge--hard">Difficile</span>
+<strong>Esercizio 18</strong> — <strong>Età</strong> per tariffa ridotta: sotto 12 → `enfant`, 12–17 → `ado`, 18–64 → `adulte`, 65+ → `senior`; negativa o oltre 120 → `âge invalide`. <span class="exo-badge exo-badge--hard">Difficile</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -402,7 +402,7 @@ else:
 </div>
 </details>
 
-**Esercizio 19** — Due risposte sì/no; `oui` (maiuscole/minuscole, dopo `strip()`) vale vero. `les deux` / `au moins un` / `aucun`. <span class="exo-badge exo-badge--hard">Difficile</span>
+<strong>Esercizio 19</strong> — Due risposte sì/no; `oui` (maiuscole/minuscole, dopo `strip()`) vale vero. `les deux` / `au moins un` / `aucun`. <span class="exo-badge exo-badge--hard">Difficile</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -418,7 +418,7 @@ else:
 </div>
 </details>
 
-**Esercizio 20** — Chiedi un **intero** `n`. `Fizz` se multiplo di 3, `Buzz` se di 5, `FizzBuzz` se entrambi, altrimenti `n` (`elif`, un solo messaggio). <span class="exo-badge exo-badge--hard">Difficile</span>
+<strong>Esercizio 20</strong> — Chiedi un <strong>intero</strong> `n`. `Fizz` se multiplo di 3, `Buzz` se di 5, `FizzBuzz` se entrambi, altrimenti `n` (`elif`, un solo messaggio). <span class="exo-badge exo-badge--hard">Difficile</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -437,9 +437,11 @@ else:
 
 ## Prossimi passi — lezione 5 e mini-progetto
 
-Padroneggi i **rami**; la [lezione 5 — cicli for e while](/python-boucles-for-while/) **ripete** il codice (più tentativi al « più o meno », scorrere una lista). Prosegui con il [mini-gioco terminale](/it/python-mini-gioco-terminale/) che unisce `if`, `while` e `random`. Per la serie: [hub Python](/programmation/python/), [liste e stringhe](/python-listes-et-chaines/) (lezione 7), [impiccato](/programmation/pendu/) e [battaglia navale](/programmation/bataille-navale/). Ripassa l’input: [lezione 3](/it/python-tipi-e-input/).
+Padroneggi i <strong>rami</strong>; la [lezione 5 — cicli for e while](/python-boucles-for-while/) <strong>ripete</strong> il codice (più tentativi al « più o meno », scorrere una lista). Prosegui con il [mini-gioco terminale](/it/python-mini-gioco-terminale/) che unisce `if`, `while` e `random`. Per la serie: [hub Python](/programmation/python/), [liste e stringhe](/python-listes-et-chaines/) (lezione 7), [impiccato](/programmation/pendu/) e [battaglia navale](/programmation/bataille-navale/). Ripassa l’input: [lezione 3](/it/python-tipi-e-input/).
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><p>Fate almeno cinque esercizi facili in terminale prima di aggiungere <code>while</code> nel mini-gioco.</p></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><p>Fate almeno cinque esercizi facili in terminale prima di aggiungere <code>while</code> nel mini-gioco.</p>
+<p><strong>Consiglio pratico:</strong> Eseguite lo script da terminale nella cartella del capitolo; gli errori di indentazione sono quasi sempre spazi misti a tab.</p>
+</section>
 <section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2><details class="gt-fold gt-fold--faq"><summary>A cosa serve if?</summary><p>Esegue un blocco se la condizione è vera.</p></details><details class="gt-fold gt-fold--faq"><summary>if vs elif</summary><p>Una catena elif sceglie un solo ramo.</p></details><details class="gt-fold gt-fold--faq"><summary>input() testuale</summary><p>Convertite con <code>int()</code> — lezione 3.</p></details></section>
 <section class="gt-readalso" aria-labelledby="gt-readalso-title"><h2 id="gt-readalso-title">Da leggere anche</h2><ul class="gt-readalso__grid"><li><a class="gt-readalso__card" href="/it/python-tipi-e-input/"><img src="/images/lot2/python-plus-ou-moins-terminal.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Tipi e input</h3></a></li><li><a class="gt-readalso__card" href="/it/python-mini-gioco-terminale/"><img src="/images/lot2/python-plus-ou-moins-terminal.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Mini-gioco</h3></a></li><li><a class="gt-readalso__card" href="/python-boucles-for-while/"><img src="/images/lot2/python-plus-ou-moins-terminal.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Lezione 5</h3></a></li></ul></section>
 

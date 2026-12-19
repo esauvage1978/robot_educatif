@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "mBot ultrasuoni (4/4): rallentare davanti ostacolo"
 description: "Tutorial mBlock 4/4: il mBot avanza, rallenta e si ferma davanti a un ostacolo piatto — soglie in cm, velocità motori, upload USB e risoluzione problemi."
-updated: "19 dicembre 2026"
+updated: "31 ottobre 2026"
 faqSchema:
   - question: "Serve codice Arduino o blocchi mBlock?"
     answer: "Solo blocchi mBlock / mBot. Impilate eventi, sensore a ultrasuoni, condizioni e motori. Nessuno sketch Arduino necessario."
@@ -22,7 +22,9 @@ faqSchema:
 
 Alcuni link di questa pagina sono di affiliazione. Se acquisti tramite questi link possiamo ricevere una commissione senza costi aggiuntivi per te.
 
-Chiudete la serie sul **sensore a ultrasuoni** del [mBot Makeblock](/it/mbot-il-mio-primo-robot-educativo/) — il modulo anteriore che misura in centimetri. Obiettivo: **avanzare**, **rallentare**, **fermarsi**. Tutto in **mBlock** con i **blocchi mBot**.
+> <strong>Risposta diretta (ottobre 2026)</strong> — In <strong>mBlock 5</strong> (software a blocchi Makeblock, simile a <strong>Scratch</strong>) leggete la <strong>distanza ultrasonica</strong> in <strong>cm</strong> (centimetri), calcolate una <strong>velocità</strong> tra due soglie (es. stop a 15 cm, massima oltre 50 cm) e impostate <strong>motore sinistro e destro</strong> alla stessa velocità. Caricate via <strong>USB</strong> (cavo dati PC ↔ scheda), ostacolo <strong>piatto</strong> (libro): il robot <strong>rallenta</strong> poi <strong>si ferma</strong> senza urtare. Non serve codice <strong>Arduino</strong>.
+
+Chiudete la serie sul <strong>sensore a ultrasuoni</strong> del [mBot Makeblock](/it/mbot-il-mio-primo-robot-educativo/) — il modulo anteriore che misura in centimetri. Obiettivo: <strong>avanzare</strong>, <strong>rallentare</strong>, <strong>fermarsi</strong>. Tutto in <strong>mBlock</strong> con i <strong>blocchi mBot</strong>.
 
 <aside class="article-callout" role="note">
 <p><strong>Obiettivo didattico</strong></p>
@@ -42,22 +44,22 @@ Chiudete la serie sul **sensore a ultrasuoni** del [mBot Makeblock](/it/mbot-il-
 
 | Criterio | Dettaglio |
 |---|---|
-| **Livello** | Intermedio (loop, condizioni, formula semplice) |
-| **Tempo** | 45–75 minuti circa |
-| **Materiale** | mBot con ultrasonico anteriore, PC, USB, ostacolo piatto |
-| **Software** | mBlock 5, Dispositivo → mBot, Upload |
-| **Esito** | Veloce oltre ~50 cm, rallentamento tra 50 e 15 cm, stop a ~15 cm |
+| <strong>Livello</strong> | Intermedio (loop, condizioni, formula semplice) |
+| <strong>Tempo</strong> | 45–75 minuti circa |
+| <strong>Materiale</strong> | mBot con ultrasonico anteriore, PC, USB, ostacolo piatto |
+| <strong>Software</strong> | mBlock 5, Dispositivo → mBot, Upload |
+| <strong>Esito</strong> | Veloce oltre ~50 cm, rallentamento tra 50 e 15 cm, stop a ~15 cm |
 
 ## Consegna
 
 Programmate il robot affinché:
 
-1. **Avanzi dritto**
-2. **Suoni / bip** in marcia
-3. **Rallenti** con ostacolo davanti
-4. **Si fermi** se troppo vicino
+1. <strong>Avanzi dritto</strong>
+2. <strong>Suoni / bip</strong> in marcia
+3. <strong>Rallenti</strong> con ostacolo davanti
+4. <strong>Si fermi</strong> se troppo vicino
 
-Progressione **morbida** — velocità calcolata dalla distanza.
+Progressione <strong>morbida</strong> — velocità calcolata dalla distanza.
 
 ---
 
@@ -69,9 +71,9 @@ Progressione **morbida** — velocità calcolata dalla distanza.
 
 | Distanza davanti al sensore | Comportamento |
 |----------------------------|---------------|
-| **≥ 50 cm** | Velocità normale (es. 80 %) |
-| **15–50 cm** | Rallentamento progressivo |
-| **≤ 15 cm** | Stop |
+| <strong>≥ 50 cm</strong> | Velocità normale (es. 80 %) |
+| <strong>15–50 cm</strong> | Rallentamento progressivo |
+| <strong>≤ 15 cm</strong> | Stop |
 
 <figure class="article-figure">
   <img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="mBot Makeblock di fronte a un ostacolo piatto; il sensore a ultrasuoni misura la distanza in centimetri." width="960" height="540" loading="lazy" decoding="async" />
@@ -86,7 +88,7 @@ Variabili: `distance_cm`, `velocita` (0–100).
 
 ### 2.1 Aggiornare la distanza
 
-Come in <a href="/it/attivita-mbot-misurare-distanze/">misurare distanze</a>: sensore in loop **per sempre**, breve attesa.
+Come in <a href="/it/attivita-mbot-misurare-distanze/">misurare distanze</a>: sensore in loop <strong>per sempre</strong>, breve attesa.
 
 <figure class="article-figure">
   <img src="/capture/capteur/mblock-capteur-ultrason-variable-lutin.png" alt="Screenshot mBlock: loop che legge il sensore ultrasonico del mBot in una variabile distanza." width="960" height="540" loading="lazy" decoding="async" />
@@ -96,9 +98,9 @@ Come in <a href="/it/attivita-mbot-misurare-distanze/">misurare distanze</a>: se
 ### 2.2 Velocità che scende avvicinandosi
 
 - `VELOCITA_MAX = 80`, `VELOCITA_MIN = 30`
-- regole: `>= 50` → 80 ; `<= 15` → 0 ; tra i due, formula o **gradini**
+- regole: `>= 50` → 80 ; `<= 15` → 0 ; tra i due, formula o <strong>gradini</strong>
 
-**In primaria — 3–4 gradini (consigliato):**
+<strong>In primaria — 3–4 gradini (consigliato):</strong>
 
 | Distanza | Velocità |
 |----------|----------|
@@ -107,11 +109,11 @@ Come in <a href="/it/attivita-mbot-misurare-distanze/">misurare distanze</a>: se
 | 16–29 cm | 30 |
 | ≤ 15 cm | 0 |
 
-**Opzione avanzata — formula lineare** tra 15 e 50 cm:
+<strong>Opzione avanzata — formula lineare</strong> tra 15 e 50 cm:
 
 `velocita = VELOCITA_MIN + (distance_cm - 15) × (VELOCITA_MAX - VELOCITA_MIN) / 35`
 
-In classe, restate sui **gradini** finché « se… allora » è chiaro — come in [ep. 2 (francese)](/serie-capteur-ultrason-mbot-2-radar-recul-paliers/).
+In classe, restate sui <strong>gradini</strong> finché « se… allora » è chiaro — come in [ep. 2 (francese)](/serie-capteur-ultrason-mbot-2-radar-recul-paliers/).
 
 ---
 
@@ -152,7 +154,7 @@ all'avvio
 
 USB, poi upload. Libro piatto. Se « trema »: `DIST_STOP` 18 cm, `attendi 0,05 s`, `VELOCITA_MIN` 30–40.
 
-**Successo:** ~40 cm veloce, ~25 cm più lento, ~15 cm stop senza urto.
+<strong>Successo:</strong> ~40 cm veloce, ~25 cm più lento, ~15 cm stop senza urto.
 
 ---
 
@@ -168,13 +170,13 @@ Aiuto: [Primi passi mBlock 5](/it/primi-passi-mblock-5/) · [Bluetooth mBlock](/
 
 | Sintomo | Causa probabile | Cosa fare |
 |---------|-----------------|-----------|
-| Distanza **0** o **400+** | Ostacolo mal posizionato o superficie inclinata | Obiettivo piatto a 20–80 cm |
+| Distanza <strong>0</strong> o <strong>400+</strong> | Ostacolo mal posizionato o superficie inclinata | Obiettivo piatto a 20–80 cm |
 | Nessun rallentamento | Velocità non su entrambi i motori | Controllare sinistra e destra |
-| **Scatti** | Soglia stop troppo bassa | `DIST_STOP` → 18 cm, pausa dopo sensore |
+| <strong>Scatti</strong> | Soglia stop troppo bassa | `DIST_STOP` → 18 cm, pausa dopo sensore |
 | Nessun suono | Blocco note assente | Testare un bip fuori dal loop |
 | Robot non visto | USB o modalità Live | [Primo programma](/it/primo-programma-mbot/) |
 
-Prima di comprare un sensore di ricambio, controllate la porta **RJ25** anteriore (connettore a colori Makeblock) — [accessori mBot](/it/accessori-mbot-da-dove-iniziare/).
+Prima di comprare un sensore di ricambio, controllate la porta <strong>RJ25</strong> anteriore (connettore a colori Makeblock) — [accessori mBot](/it/accessori-mbot-da-dove-iniziare/).
 
 ---
 
@@ -189,17 +191,18 @@ Prima di comprare un sensore di ricambio, controllate la porta **RJ25** anterior
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
 <p>Calibrate DIST_SLOW e DIST_STOP sul vostro pavimento, provate in USB e caricate solo quando il robot non trema. Riutilizzate questo blocco sicurezza prima di tornare al radar dell’episodio 3.</p>
+<p><strong>Consiglio pratico:</strong> Prima seduta: collegate in USB, caricate un esempio ufficiale Makeblock e solo dopo provate il Bluetooth.</p>
 </section>
 
 ## FAQ
 
 ### Arduino o mBlock?
 
-**Solo blocchi mBlock** — nessuno sketch Arduino.
+<strong>Solo blocchi mBlock</strong> — nessuno sketch Arduino.
 
 ### Cosa misura il sensore?
 
-**Distanza in cm** → **velocità motori** con le vostre soglie.
+<strong>Distanza in cm</strong> → <strong>velocità motori</strong> con le vostre soglie.
 
 ### mBot2?
 

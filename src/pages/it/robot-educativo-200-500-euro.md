@@ -59,13 +59,13 @@ Tra 8 e 10 anni contano i blocchi visivi e un robot che risponde subito. Tra 10 
 
 ![Makeblock mBot Ranger](/images/blog/robots-educatif-200-euros-2026/makeblock-mbot-ranger.jpg)
 
-Il Ranger era a **189,99 €** il 6 novembre 2026 — il kit mobile datato più vicino a questa pagina, ma fuori fascia. Circa 8–14 anni: tre forme, blocchi poi Arduino, primo montaggio spesso 1–2 ore con un adulto.
+Il Ranger era a <strong>189,99 €</strong> il 6 novembre 2026 — il kit mobile datato più vicino a questa pagina, ma fuori fascia. Circa 8–14 anni: tre forme, blocchi poi Arduino, primo montaggio spesso 1–2 ore con un adulto.
 
 <article class="cmp-c v"><div class="brand"><b>Makeblock · Codey Rocky</b></div><div><h3 class="pname">Codey Rocky</h3></div><a href="/go/az-it-f92b5aaa48/" target="_blank" rel="nofollow sponsored noopener"><img src="/images/products/codey-rocky.webp" alt="Makeblock Codey Rocky" width="176" height="176" loading="lazy" decoding="async" data-nozoom></a><ul class="checks"><li>Punto di forza: compatto e ludico</li><li>Attenzione: 147,90 €, sotto la fascia</li><li>Svantaggio principale: meno meccanica lunga del Ranger</li></ul><div class="cmp-foot"><a class="cta v sm" href="/go/az-it-f92b5aaa48/" target="_blank" rel="nofollow sponsored noopener">Prezzo del giorno su Amazon</a></div></article>
 
 ## Sotto la fascia: mBot2 ed ELEGOO
 
-Il mBot2 a **169,99 €** è la strada verso Python e Wi-Fi. La [macchina ELEGOO](/go/az-it-85761b67ea/) era a **75,99 €**: Arduino vero, più tecnico, dai 12 anni con adulto.
+Il mBot2 a <strong>169,99 €</strong> è la strada verso Python e Wi-Fi. La [macchina ELEGOO](/go/az-it-85761b67ea/) era a <strong>75,99 €</strong>: Arduino vero, più tecnico, dai 12 anni con adulto.
 
 ![ELEGOO Smart Robot Car Kit V4](/images/blog/robots-educatif-200-500-euros-2026/elegoo-smart-robot-car-kit-v4.jpg)
 
@@ -95,13 +95,13 @@ Grande kit Makeblock 10-in-1, circa 10–16 anni. Nessun prezzo nel rilevamento:
 
 | Robot | Prezzo il 6 novembre 2026 | Età | Programmazione | Posto in questa pagina |
 |-------|---------------------------|-----|----------------|------------------------|
-| **mBot Ranger** | 189,99 € | 8–14 | Blocchi e Arduino | Appena sotto i 200 € |
-| **mBot2** | 169,99 € | 10–16 | Blocchi e Python | Sotto la fascia |
-| **Codey Rocky** | 147,90 € | circa 6–12 | Blocchi | Sotto la fascia |
-| **Macchina ELEGOO** | 75,99 € | da 12 anni | Arduino (C) | Sotto la fascia |
-| **mBot Ultimate** | Consultare il prezzo | 10–16 | Blocchi e Arduino | Solo se il giorno è nella fascia |
-| **fischertechnik Robo Mission** | Consultare il prezzo | 10–16 | ROBO Pro Coding | Solo se il giorno è nella fascia |
-| **Ohbot v2.1** | Consultare il prezzo | 9–15 | Blocchi o Python | Solo se il giorno è nella fascia |
+| <strong>mBot Ranger</strong> | 189,99 € | 8–14 | Blocchi e Arduino | Appena sotto i 200 € |
+| <strong>mBot2</strong> | 169,99 € | 10–16 | Blocchi e Python | Sotto la fascia |
+| <strong>Codey Rocky</strong> | 147,90 € | circa 6–12 | Blocchi | Sotto la fascia |
+| <strong>Macchina ELEGOO</strong> | 75,99 € | da 12 anni | Arduino (C) | Sotto la fascia |
+| <strong>mBot Ultimate</strong> | Consultare il prezzo | 10–16 | Blocchi e Arduino | Solo se il giorno è nella fascia |
+| <strong>fischertechnik Robo Mission</strong> | Consultare il prezzo | 10–16 | ROBO Pro Coding | Solo se il giorno è nella fascia |
+| <strong>Ohbot v2.1</strong> | Consultare il prezzo | 9–15 | Blocchi o Python | Solo se il giorno è nella fascia |
 
 ## In base al profilo
 

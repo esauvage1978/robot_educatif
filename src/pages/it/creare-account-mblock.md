@@ -129,3 +129,5 @@ L'editor è gratuito. Verifica sul sito ufficiale eventuali servizi a pagamento.
 </div>
 </section>
 <aside class="rx-follow"><h3>Resta sul tema</h3><p>Tutorial mBlock e attività mBot su Robot Éducatif.</p></aside>
+
+<p><strong>Consiglio pratico:</strong> Salvate ogni progetto come file .mblock sul PC — recuperate in un attimo dopo un aggiornamento di mBlock.</p>

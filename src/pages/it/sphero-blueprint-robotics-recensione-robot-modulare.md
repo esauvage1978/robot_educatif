@@ -13,6 +13,8 @@ faqSchema:
     answer: "IDE Sphero e Python — non mBlock. Le classi già su Makeblock spesso restano su mBot2 finché non pianificano il cambio."
 ---
 
+Alcuni link sono di affiliazione. Possiamo ricevere una commissione senza costi extra per te. Verificate prezzo e contenuto della scheda il giorno dell'ordine.
+
 *Informativa: i link Amazon possono generare una commissione senza costi aggiuntivi. Verificate il prezzo prima dell'acquisto.*
 
 <section class="gt-answer">
@@ -84,19 +86,19 @@ faqSchema:
 </table></div>
 
 
-**Sphero** ha presentato **Blueprint Robotics** a **settembre–ottobre 2026**: piattaforma **modulare** per **liceo** e club, con **Python**.
+<strong>Sphero</strong> ha presentato <strong>Blueprint Robotics</strong> a <strong>settembre–ottobre 2026</strong>: piattaforma <strong>modulare</strong> per <strong>liceo</strong> e club, con <strong>Python</strong>.
 
 ## Punti di forza
 
-- **Modularità** senza saldature.
-- **Sensori** pre-cablati.
-- **Software**: IDE Sphero, export Python.
+- <strong>Modularità</strong> senza saldature.
+- <strong>Sensori</strong> pre-cablati.
+- <strong>Software</strong>: IDE Sphero, export Python.
 
 ## Blueprint vs mBot2 (~168 €)
 
-**mBot2** parte più veloce (mBlock, [confronto](/it/mbot-vs-mbot2/)). **Blueprint** per progetti lunghi dopo **BOLT/Mini**.
+<strong>mBot2</strong> parte più veloce (mBlock, [confronto](/it/mbot-vs-mbot2/)). <strong>Blueprint</strong> per progetti lunghi dopo <strong>BOLT/Mini</strong>.
 
-Sphero annuncia un altro robot educativo importante per il 2027. Non abbiamo ancora testato Blueprint per un trimestre intero; questa pagina si basa sul briefing autunnale 2026 e sulla nostra esperienza con **mBot2** in famiglia e club.
+Sphero annuncia un altro robot educativo importante per il 2027. Non abbiamo ancora testato Blueprint per un trimestre intero; questa pagina si basa sul briefing autunnale 2026 e sulla nostra esperienza con <strong>mBot2</strong> in famiglia e club.
 
 [Guida robot](/it/miglior-robot-programmabile-per-bambini/).
 
@@ -122,3 +124,5 @@ Sphero annuncia un altro robot educativo importante per il 2027. Non abbiamo anc
 </details>
 </div>
 </section>
+
+<p><strong>Consiglio pratico:</strong> Incrociate sempre prezzo /go/ datato, recensioni recenti in italiano e foto del venditore.</p>
