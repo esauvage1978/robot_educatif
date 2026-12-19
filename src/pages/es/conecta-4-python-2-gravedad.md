@@ -1,9 +1,24 @@
 ---
+heroImage: "/images/illustrations/python-puissance-4-2-affichage-gravite.webp"
+faqSchema:
+  - question: "¿Textos en francés?"
+    answer: "Sí en el archivo descargable, igual que la versión francesa."
+  - question: "¿Descarga?"
+    answer: "puissance4_chapitre_02.py en /downloads/puissance4/."
+  - question: "¿Capítulos previos?"
+    answer: "Recomendados para entender; el cap. 6 reúne todo."
 layout: ../../layouts/EsPost.astro
 title: "Conecta 4 en Python, capítulo 2: pantalla y gravedad"
 description: "Imprimir el tablero con . X O y dejar caer una ficha en la casilla libre más baja de una columna."
 updated: "11 November 2026"
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p><code>afficher_grille</code> imprime el tablero; <code>jouer_colonne</code> deja caer la ficha en la celda libre más baja.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-puissance-4-2-affichage-gravite.webp" alt="conecta-4-python-2-gravedad.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="points">Puntos clave</h2><ul><li><strong>SYM</strong> para . X O.</li><li><strong>Columnas 1–7</strong> visibles.</li><li><strong>colonne_jouable</strong> rechaza columna llena.</li><li><strong>False</strong> si no hay hueco.</li></ul></section>
 
 El archivo descargable es el mismo que en la página francesa, así que los mensajes siguen en francés.
 
@@ -85,4 +100,7 @@ if __name__ == "__main__":
 ## Siguiente
 
 [Capítulo 3 — leer una columna y turnarse](/es/conecta-4-python-3-turnos/). [Capítulo 1](/es/conecta-4-python-1-tablero/).
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Ejecute puissance4_chapitre_02.py y apile tres fichas en la columna 4.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Textos en francés?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sí en el archivo descargable, igual que la versión francesa.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Descarga?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>puissance4_chapitre_02.py en /downloads/puissance4/.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Capítulos previos?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Recomendados para entender; el cap. 6 reúne todo.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
 

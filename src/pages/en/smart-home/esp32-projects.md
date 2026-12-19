@@ -7,8 +7,33 @@ updatedDate: 2026-11-17
 category: esp32
 lang: "en"
 frSlug: "rub:esp32"
+heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
+faqSchema:
+  - question: "Do I need to solder for a first ESP32 sensor?"
+    answer: "No for a breadboard temperature or door sensor. Permanent installs use screw terminals — see each project guide."
+  - question: "ESPHome or Tasmota?"
+    answer: "ESPHome integrates natively with Home Assistant and matches our tutorials. Tasmota fits if you already use MQTT elsewhere."
+  - question: "Which project should I start with?"
+    answer: "A temperature sensor or door contact is enough to learn ESPHome, YAML and adoption before a garage-door build."
 ---
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Pick a <strong>DevKit ESP32</strong>, flash one <strong>ESPHome</strong> sensor, adopt it in <strong>Home Assistant</strong>, then browse the <strong>eleven step-by-step builds</strong> below.</p>
+</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="ESP32 DevKit for smart home projects" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Key points</h2>
+<ul>
+<li><strong>ESPHome YAML</strong> — no full-time C++ for most sensors.</li>
+<li><strong>USB first flash</strong>, then OTA over Wi-Fi.</li>
+<li><strong>Classic ESP32 DevKit</strong> is the best-documented start.</li>
+<li><strong>Compare chips</strong> before buying C6/S3 for Thread or camera.</li>
+<li><strong>Hub</strong>: Home Assistant Green or Pi 5 lists every node.</li>
+</ul>
+</section>
 
 <figure>
 <a href="/en/smart-home/electrohobby-esp32-kit-unboxing/"><img src="/images/domotique/electrohobby-unboxing/14-colis-ouvert-cartes-electrohobby.webp" alt="Opened ElectroHobby.es parcel with ESP32 boards and memo cards" width="1600" height="2133" /></a>
@@ -72,3 +97,10 @@ Yes. After the device is adopted in Home Assistant, later updates can go over th
 ### Which project should I start with?
 
 A temperature sensor or a simple door contact is enough to learn ESPHome, YAML and adoption. The garage-door project can wait until you are comfortable with a first successful flash.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Flash one temperature node successfully — that single win unlocks every other ESP32 walkthrough on this hub.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Soldering required?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Not for a first breadboard sensor.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">ESPHome vs Tasmota?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESPHome for Home Assistant — our tutorials assume it.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">First project?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Temperature or door contact before garage door.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
+

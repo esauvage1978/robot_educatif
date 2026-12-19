@@ -1,9 +1,24 @@
 ---
+heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
+faqSchema:
+  - question: "¿Sin puerto COM?"
+    answer: "Pruebe otro cable o instale driver CP210x/CH340."
+  - question: "¿Modo boot?"
+    answer: "Mantenga BOOT, pulse RESET y suelte."
+  - question: "¿Firefox?"
+    answer: "Use Chrome o Edge para flashear por USB."
 layout: ../../../layouts/EsPost.astro
 title: Flashear un ESP32 con ESPHome (USB)
 description: "Primer flasheo de un ESP32-C6: cable USB, controladores CP210x/CH340, ESPHome Web, modo boot y errores. Material, esquema GPIO, YAML ESPHome y Home Assista"
 updated: "30 de octubre de 2026"
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p>Primer <strong>flasheo por USB</strong> con ESPHome Web: cable de datos, puerto COM y modo boot si hace falta.</p>
+</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="flashear-esp32-esphome.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="points">Puntos clave</h2><ul><li><strong>Cable USB datos</strong>, no solo carga.</li><li><strong>Chrome/Edge</strong> para Web Serial.</li><li><strong>Drivers</strong> CP210x/CH340 en Windows.</li><li><strong>Después OTA</strong> por Wi-Fi.</li></ul></section>
 
 **Flashear** una placa ESP32 es escribir por primera vez su programa en su memoria. Esta primera escritura debe hacerse por cable USB, porque una placa nueva no conoce todavía ni tu red Wi-Fi ni ESPHome, el software que prepara ese programa a partir de un archivo de configuración llamado YAML (un simple texto que describe lo que debe hacer la placa). Después, todas las actualizaciones van por la red sin cable: se llaman [actualizaciones OTA](/es/domotica/actualizaciones-ota-esphome/). Este tutorial te guía paso a paso en ese primer flasheo con una ESP32-C6-DevKitC-1, una pequeña placa electrónica con Wi-Fi, desde un ordenador con Windows, macOS o Linux.
 
@@ -61,3 +76,7 @@ En ESPHome Web abre **Logs** tras la instalación: las líneas de arranque deben
 Ponlo en práctica con un [proyecto ESP32 paso a paso](/es/domotica/proyectos-esp32-domotica/) o con la guía completa del [sensor de temperatura](/es/domotica/esp32-esphome-sensor-temperatura/). Documentación oficial: [ESPHome Web](https://web.esphome.io/) y la [guía de inicio de ESPHome](https://esphome.io/guides/getting_started_hassio/).
 
 <small>Actualizado el 30 de octubre de 2026. Los nombres de menús de ESPHome y Home Assistant cambian: compruébalos en tu versión.</small>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Con la C6 en Wi-Fi y en Home Assistant, pase a actualizaciones OTA sin cable.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Sin puerto COM?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Pruebe otro cable o instale driver CP210x/CH340.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Modo boot?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Mantenga BOOT, pulse RESET y suelte.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Firefox?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Use Chrome o Edge para flashear por USB.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
+

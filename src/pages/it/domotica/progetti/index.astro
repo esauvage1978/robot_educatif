@@ -1,4 +1,150 @@
 ---
-import DomotiqueSectionIndexPage from '../../../../components/DomotiqueSectionIndexPage.astro';
+import DomotiqueToolLayout from '../../../../layouts/DomotiqueToolLayout.astro';
+import {
+	articlePathForSection,
+	buildSectionIndexItems,
+	hubPathForSection,
+	sectionCopy,
+} from '../../../../data/domotiqueSectionIndexes.mjs';
+import { withBase } from '../../../../lib/siteUrl';
+
+const lang = 'it';
+const section = 'esp32-projects';
+const copy = sectionCopy(lang, section);
+const items = buildSectionIndexItems(section, lang);
+const articlePath = articlePathForSection(section, lang);
+const hubPath = hubPathForSection(lang, section);
+const pubDate = new Date('2026-10-24T00:00:00Z');
+const faqSchema = [
+	{
+		question: 'Serve saldare per il primo progetto ESP32?',
+		answer: 'No per temperatura o contatto porta su breadboard; montaggio fisso secondo ogni guida.',
+	},
+	{
+		question: 'ESPHome o Tasmota?',
+		answer: 'ESPHome con Home Assistant — i tutorial del sito usano ESPHome.',
+	},
+	{
+		question: 'Da dove iniziare?',
+		answer: 'Sensore temperatura o porta prima del garage o monitoraggio energia.',
+	},
+];
 ---
-<DomotiqueSectionIndexPage section="esp32-projects" lang="it" />
+
+<DomotiqueToolLayout
+	title={copy.title}
+	description={copy.description}
+	lang="it"
+	{pubDate}
+	articlePath={articlePath}
+	hubLabel="Domotica"
+	guideTemplateStyle={true}
+	{faqSchema}
+	image="/images/domotique/esp32/esp32-c6-devkitc.webp"
+	breadcrumbItems={[
+		{ name: 'Home', url: withBase('/it/') },
+		{ name: 'Domotica', url: withBase(hubPath) },
+		{ name: copy.title, url: withBase(articlePath) },
+	]}
+	contentProvidesH1={true}
+>
+	<section id="cat-answer">
+		<div class="rx">
+			<div class="ans rx-ans">
+				<div class="ans-t">
+					<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+					<p>
+						Scegli un <strong>DevKit ESP32</strong>, flashea un sensore <strong>ESPHome</strong>, adottalo in <strong>Home Assistant</strong> e apri
+						un progetto dall’elenco.
+					</p>
+				</div>
+				<div class="ans-i">
+					<img
+						src="/images/domotique/esp32/esp32-c6-devkitc.webp"
+						alt="ESP32-C6 DevKit per progetti domotica"
+						width="1200"
+						height="900"
+						loading="eager"
+						decoding="async"
+						data-pagefind-meta="image"
+					/>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="gt-points">
+		<h2 id="points">Punti chiave</h2>
+		<ul>
+			<li><strong>YAML ESPHome</strong> senza C++ a tempo pieno.</li>
+			<li><strong>Primo flash USB</strong>, poi OTA in Wi-Fi.</li>
+			<li><strong>DevKitC classica</strong> — più guide.</li>
+			<li><strong>Confrontate i chip</strong> prima di C6/S3.</li>
+			<li><strong>Hub</strong>: Home Assistant Green o Raspberry Pi 5.</li>
+		</ul>
+	</section>
+	<div class="prose">
+		<h1>{copy.title}</h1>
+		<p>{copy.lead}</p>
+		<p>
+			<a href={withBase(hubPath)}>{copy.hubLabel}</a>
+		</p>
+		<ol class="section-index-list">
+			{items.map((item) => (
+				<li>
+					<a href={withBase(item.href)}>{item.title}</a>
+					{item.meta ? <span class="section-index-meta"> — {item.meta}</span> : null}
+				</li>
+			))}
+		</ol>
+	</div>
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+		<div class="rx">
+			<article class="cmp-c v">
+				<div class="feat">
+					<p>Un nodo temperatura flashato correttamente sblocca tutti gli altri tutorial ESP32 in questo indice.</p>
+				</div>
+			</article>
+		</div>
+	</section>
+	<section class="gt-readalso" aria-labelledby="gt-readalso-title">
+		<h2 id="gt-readalso-title" class="gt-h2">Da leggere anche</h2>
+		{items.slice(0, 3).map((item) => (
+			<div class="gt-readalso__card">
+				<a href={withBase(item.href)}>
+					<img src={withBase('/images/domotique/esp32/esp32-c6-devkitc.webp')} alt="" width="1200" height="630" loading="lazy" decoding="async" />
+					<h3 class="gt-readalso__title">{item.title}</h3>
+				</a>
+			</div>
+		))}
+	</section>
+	<section class="gt-faq" aria-labelledby="gt-faq-title">
+		<h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2>
+		<div class="gt-faq__list">
+			<details class="gt-fold gt-fold--faq">
+				<summary><span class="gt-fold__label">Saldatura?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+				<div class="gt-fold__answer"><p>No per il primo sensore su breadboard.</p></div>
+			</details>
+			<details class="gt-fold gt-fold--faq">
+				<summary><span class="gt-fold__label">ESPHome o Tasmota?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+				<div class="gt-fold__answer"><p>ESPHome — integrazione nativa Home Assistant.</p></div>
+			</details>
+			<details class="gt-fold gt-fold--faq">
+				<summary><span class="gt-fold__label">Primo progetto?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+				<div class="gt-fold__answer"><p>Temperatura o contatto porta prima del garage.</p></div>
+			</details>
+		</div>
+	</section>
+</DomotiqueToolLayout>
+
+<style>
+	.section-index-list {
+		list-style: decimal;
+		padding-left: 1.25rem;
+		margin: 1.5rem 0;
+	}
+	.section-index-meta {
+		color: rgb(var(--gray-dark, 80 80 90));
+		font-size: 0.92rem;
+	}
+</style>

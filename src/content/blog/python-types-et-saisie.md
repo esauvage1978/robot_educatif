@@ -3,7 +3,7 @@ title: "Python — types de base et saisie clavier (input)"
 description: "int, float, str, bool ; type(), conversions, input() et strip() ; pièges et 20 exercices avec solutions repliables."
 pubDate: 2026-03-28
 updatedDate: 2026-03-29
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
+heroImage: "../../../public/images/illustrations/python-types-et-saisie.webp"
 series: Python
 seriesOrder: 3
 tags: ["Python", "Programmation"]
@@ -17,7 +17,30 @@ categories:
   - "Programmation"
   - "Tutoriel"
   - "Débutant"
+faqSchema:
+  - question: "input donne un nombre ?"
+    answer: "Non — toujours du texte jusqu’à conversion."
+  - question: "\"3\"+\"5\" ?"
+    answer: "Concaténation \"35\" — int() d’abord pour additionner."
+  - question: "Entrée vide ?"
+    answer: "int(\"\") lève ValueError — validez ou try/except."
+
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p><code>input()</code> renvoie toujours une <strong>str</strong> : convertissez avec <code>int()</code> ou <code>float()</code> avant de calculer.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-types-et-saisie.webp" alt="python-types-et-saisie" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points">
+<h2 id="points">Points clés à retenir</h2>
+<ul>
+<li><strong>int, float, str, bool</strong> au programme.</li>
+<li><strong>strip()</strong> sur les saisies.</li>
+<li><strong>ValueError</strong> si conversion impossible.</li>
+<li><strong>20 exercices</strong> avec solutions repliables.</li>
+</ul>
+</section>
 Tu sais déjà afficher des variables ([leçon 2](/python-variables-affichage/)). Ici, le programme **réagit** à ce que tape l’utilisateur : tout passe par **`input()`**, qui renvoie **toujours** une chaîne (`str`). Savoir **convertir** proprement vers `int` ou `float` est indispensable avant d’enchaîner avec les [conditions](/python-conditions-if-else/).
 
 ![Console Python](../../assets/programmation/python-terminal.svg)
@@ -339,3 +362,7 @@ La [leçon 4](/python-conditions-if-else/) utilise ces conversions pour **tester
 ## Amazon (partenaire)
 
 - Exercices et problèmes Python
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Maîtrisez input + int avant le mini-jeu terminal et les conditions if/else.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">input donne un nombre ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Non — toujours du texte jusqu’à conversion.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">"3"+"5" ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Concaténation "35" — int() d’abord pour additionner.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Entrée vide ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>int("") lève ValueError — validez ou try/except.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
+

@@ -1,9 +1,24 @@
 ---
+heroImage: "/images/illustrations/home-assistant-raspberry-pi-5-installation.webp"
+faqSchema:
+  - question: "Hub subito?"
+    answer: "Opzionale — il Wi-Fi parte con l’app del produttore."
+  - question: "Chiavetta Zigbee?"
+    answer: "Quando aggiungete sensori a batteria o controllo locale."
+  - question: "Home Assistant?"
+    answer: "Ottimo per controllo locale — Green o Raspberry Pi 5."
 layout: ../../../layouts/ItPost.astro
 title: "Domotica per principianti: da dove iniziare nel 2026?"
 description: "Un primo piano domotico concreto per appartamenti e case in Italia: Wi-Fi, Zigbee, Thread e Matter spiegati, cosa comprare per primo e quali regole elettriche rispettare."
 updated: "17 novembre 2026"
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p>Partite da <strong>un bisogno concreto</strong>: presa, sensore o hub — Wi-Fi subito, Zigbee locale.</p>
+</div><div class="ans-i"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="come-iniziare.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="points">Punti chiave</h2><ul><li><strong>Tre domande</strong> prima dell’acquisto.</li><li><strong>Affitto</strong>: solo dispositivi da spina.</li><li><strong>Protocolli</strong> spiegati semplice.</li><li><strong>Piano</strong> passo passo.</li></ul></section>
 
 Alcuni link sono di affiliazione (`/go/`).
 
@@ -126,3 +141,7 @@ Home Assistant è flessibile; Homey integra più radio. Confronto: [Home Assista
 DevKitC classico per ESPHome — vedi [quale scheda ESP32](/it/domotica/quale-scheda-esp32-domotica/).
 
 [Tutte le guide alla domotica](/it/domotica/)
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Una presa smart e un’automazione battono dieci scatole mai configurate.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Hub subito?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Opzionale — il Wi-Fi parte con l’app del produttore.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Chiavetta Zigbee?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Quando aggiungete sensori a batteria o controllo locale.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Home Assistant?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ottimo per controllo locale — Green o Raspberry Pi 5.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
+

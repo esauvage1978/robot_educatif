@@ -1,9 +1,33 @@
 ---
 layout: ../../layouts/EnPost.astro
 title: "Connect Four in Python, chapter 2: display and gravity"
-description: "Print a Connect Four board with . X O, and drop a token into the lowest free cell of a column."
+description: "Connect Four in Python (2/6): print the board with . X O, apply gravity and jouer_colonne — script puissance4_chapitre_02.py to download."
 updated: "11 November 2026"
+faqSchema:
+  - question: "Token on top row?"
+    answer: "Loop order wrong — scan from bottom row upward."
+  - question: "French messages?"
+    answer: "Same script as the French tutorial — intentional."
+  - question: "Download?"
+    answer: "puissance4_chapitre_02.py under /downloads/puissance4/."
+heroImage: "/images/illustrations/python-puissance-4-2-affichage-gravite.webp"
+
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p><code>afficher_grille</code> prints the board; <code>jouer_colonne</code> drops a token to the lowest free cell.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-puissance-4-2-affichage-gravite.webp" alt="connect-four-python-2-display" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points">
+<h2 id="points">Key points</h2>
+<ul>
+<li><strong>SYM</strong> maps cells to . X O.</li>
+<li><strong>Columns 1–7</strong> shown for humans.</li>
+<li><strong>colonne_jouable</strong> blocks full columns.</li>
+<li><strong>False</strong> on failed drop — same player in ch. 3.</li>
+</ul>
+</section>
 
 The downloadable script is the same file as on the French page, so its messages stay in French.
 
@@ -85,4 +109,7 @@ if __name__ == "__main__":
 ## Next
 
 [Chapter 3 — read a column and take turns](/en/connect-four-python-3-turns/). [Chapter 1](/en/python-connect-four-1-grid-setup/).
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Run puissance4_chapitre_02.py and stack three tokens in column 4 before chapter 3.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Token on top row?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Loop order wrong — scan from bottom row upward.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">French messages?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Same script as the French tutorial — intentional.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Download?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>puissance4_chapitre_02.py under /downloads/puissance4/.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
 

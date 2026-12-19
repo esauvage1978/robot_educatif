@@ -1,9 +1,24 @@
 ---
+heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
+faqSchema:
+  - question: "Kein COM-Port?"
+    answer: "Anderes Kabel oder Treiber CP210x/CH340 prüfen."
+  - question: "Boot-Modus?"
+    answer: "BOOT gedrückt halten, RESET tippen, loslassen."
+  - question: "Firefox?"
+    answer: "Für USB-Flash Chrome oder Edge nutzen."
 layout: ../../../layouts/DePost.astro
 title: ESP32 mit ESPHome flashen (USB, Boot)
 description: "Erstes Flashen eines ESP32-C6: USB, CP210x/CH340-Treiber, ESPHome Web, Boot-Modus und Verbindungsfehler. Material, GPIO-Plan, ESPHome-YAML und Home Assista"
 updated: "30. Oktober 2026"
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p>Erstes <strong>USB-Flashen</strong> mit ESPHome Web oder HA: Datenkabel, COM-Port, Boot-Taste bei Bedarf.</p>
+</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="esp32-esphome-flashen.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="points">Wichtige Punkte</h2><ul><li><strong>USB-C Datenkabel</strong>, kein reines Ladekabel.</li><li><strong>Chrome/Edge</strong> für Web-Flash.</li><li><strong>CP210x/CH340</strong> Treiber unter Windows.</li><li><strong>Danach OTA</strong> ohne Kabel.</li></ul></section>
 
 **Flashen** bedeutet, das Programm einer ESP32-Platine zum ersten Mal in ihren Speicher zu schreiben. Dieses erste Schreiben muss per USB-Kabel geschehen, denn eine neue Platine kennt weder Ihr WLAN noch ESPHome, die Software, die dieses Programm aus einer Konfigurationsdatei namens YAML erzeugt (ein einfacher Text, der beschreibt, was die Platine tun soll). Danach laufen alle Updates ohne Kabel übers Netzwerk, man spricht von [OTA-Updates](/de/smart-home/esphome-ota-updates/). Dieses Tutorial führt Sie Schritt für Schritt durch das erste Flashen mit einem ESP32-C6-DevKitC-1, einer kleinen Elektronikplatine mit WLAN, von einem Windows-, macOS- oder Linux-Rechner aus.
 
@@ -61,3 +76,7 @@ In ESPHome Web nach der Installation **Logs** öffnen: Die Startzeilen sollten d
 Setzen Sie es mit einem [ESP32-Projekt Schritt für Schritt](/de/smart-home/esp32-smart-home-projektideen/) oder der vollständigen Anleitung zum [Temperatursensor](/de/smart-home/esp32-esphome-temperatursensor/) um. Offizielle Dokumentation: [ESPHome Web](https://web.esphome.io/) und die [ESPHome-Einstiegsanleitung](https://esphome.io/guides/getting_started_hassio/).
 
 <small>Aktualisiert am 30. Oktober 2026. Menünamen in ESPHome und Home Assistant ändern sich: Prüfen Sie sie in Ihrer Version.</small>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Wenn die C6 im WLAN ist und in Home Assistant erscheint, sind OTA-Updates der nächste Schritt.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Kein COM-Port?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Anderes Kabel oder Treiber CP210x/CH340 prüfen.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Boot-Modus?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>BOOT gedrückt halten, RESET tippen, loslassen.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Firefox?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Für USB-Flash Chrome oder Edge nutzen.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
+

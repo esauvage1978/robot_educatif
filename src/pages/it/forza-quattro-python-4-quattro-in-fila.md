@@ -1,9 +1,24 @@
 ---
+heroImage: "/images/illustrations/python-puissance-4-4-quatre-alignes.webp"
+faqSchema:
+  - question: "Messaggi in francese?"
+    answer: "Sì nel file scaricabile, come il tutorial francese."
+  - question: "Download?"
+    answer: "puissance4_chapitre_04.py in /downloads/puissance4/."
+  - question: "Capitoli precedenti?"
+    answer: "Consigliati; il cap. 6 riunisce le funzioni."
 layout: ../../layouts/ItPost.astro
 title: "Forza Quattro in Python, capitolo 4: quattro in fila"
 description: "Riconoscere una vittoria a partire dall’ultima pedina: orizzontale, verticale e le due diagonali."
 updated: "11 November 2026"
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p><code>quatre_alignes</code> controlla orizzontale, verticale e diagonali.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-puissance-4-4-quatre-alignes.webp" alt="forza-quattro-python-4-quattro-in-fila.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="points">Punti chiave</h2><ul><li><strong>Quattro direzioni</strong> dall’ultima mossa.</li><li><strong>Stesso giocatore</strong> in fila.</li><li><strong>Dopo ogni</strong> mossa valida.</li><li><strong>Pareggio</strong> al cap. 5.</li></ul></section>
 
 Il file da scaricare è lo stesso della pagina francese, quindi i messaggi restano in francese.
 
@@ -155,4 +170,7 @@ if __name__ == "__main__":
 ## Dopo
 
 [Capitolo 5 — il pareggio](/it/forza-quattro-python-5-pareggio/).
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Testate una vittoria orizzontale e una diagonale prima della partita completa.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Messaggi in francese?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sì nel file scaricabile, come il tutorial francese.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Download?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>puissance4_chapitre_04.py in /downloads/puissance4/.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Capitoli precedenti?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Consigliati; il cap. 6 riunisce le funzioni.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
 

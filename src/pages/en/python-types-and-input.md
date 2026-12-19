@@ -1,4 +1,5 @@
 ---
+heroImage: "/images/illustrations/python-types-et-saisie.webp"
 layout: ../../layouts/EnPost.astro
 title: "Python 3 input: types and asking for a value (lesson 3)"
 description: "Python input and types: int, float, str, bool, conversions, strip(). 20 exercises with solutions for asking a value from the keyboard."
@@ -9,6 +10,13 @@ faqSchema:
   - question: "Why does input() return text instead of a number?"
     answer: "Because the keyboard sends characters. \"12\" is text; int(\"12\") gives the number 12 for arithmetic."
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p><code>input()</code> always returns a <strong>str</strong> — use <code>int()</code> or <code>float()</code> before math.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-types-et-saisie.webp" alt="python-types-and-input.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="points">Key points</h2><ul><li><strong>int, float, str, bool</strong> basics.</li><li><strong>strip()</strong> on keyboard input.</li><li><strong>ValueError</strong> on bad conversion.</li><li><strong>Practice</strong> exercises with solutions.</li></ul></section>
 
 You already know how to display variables ([lesson 2 — variables and printing](/python-variables-affichage/)). Here the program **reacts** to what the user types. In **Python 3**, everything goes through **`input()`**: it **asks for a value**, waits for Enter, and **always** returns a text string (`str`). Converting cleanly to `int` or `float` is essential before [conditions](/python-conditions-if-else/) and projects such as [higher or lower](/en/python-mini-terminal-game/).
 
@@ -317,3 +325,7 @@ print(f"{name} is about {height} m tall")</code></pre>
 ## Amazon (affiliate)
 
 - Python exercises and problems — Amazon.com · Amazon.com — check today’s price on the listing.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Comfort with input and int() unlocks the terminal guessing game and if/else lesson.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">How do I ask for a value in Python 3?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Use input(\</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Why does input() return text instead of a number?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Because the keyboard sends characters. \</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
+

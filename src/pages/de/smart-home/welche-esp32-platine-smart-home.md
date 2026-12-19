@@ -1,9 +1,24 @@
 ---
+heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
+faqSchema:
+  - question: "Erste Platine?"
+    answer: "Klassischer ESP32 DevKitC — meiste Tutorials."
+  - question: "Thread?"
+    answer: "ESP32-C6 oder H2 mit 802.15.4."
+  - question: "Kamera?"
+    answer: "ESP32-S3 mit PSRAM bevorzugen."
 layout: ../../../layouts/DePost.astro
 title: "ESP32-Platine fürs Smart Home: ESP32, S3, C3, C6, H2"
 description: "Espressif-Chips für ESPHome im Überblick: Kerne, WLAN, Bluetooth, Thread oder Zigbee und GPIO. Welche DevKit-Platine für Sensor, Kamera oder Thread-Mesh."
 updated: "2. November 2026"
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p><strong>ESP32 DevKit</strong> für den Einstieg; <strong>S3</strong> für Kameras; <strong>C6</strong> für Wi-Fi 6 und Thread/Zigbee.</p>
+</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="welche-esp32-platine-smart-home.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="points">Wichtige Punkte</h2><ul><li><strong>5 SoCs</strong> in der Tabelle vergleichen.</li><li><strong>GPIO & USB</strong> je nach Chip.</li><li><strong>ESPHome</strong> Kompatibilität prüfen.</li><li><strong>Kein 5 V</strong> auf GPIO.</li></ul></section>
 
 <nav class="breadcrumb" aria-label="Brotkrumen"><a href="/de/smart-home/">Smart Home</a> · ESP32-Platinen</nav>
 
@@ -135,3 +150,7 @@ Ja für Temperatur oder ein Relais. Eine **Kamera** braucht oft **8 MB und PSRAM
 Ein klassisches DevKit (ESP32 oder ESP32-C6) mit klar beschrifteten GPIO reicht. Super-Mini-Boards sparen Platz, erschweren aber das erste Flashen und das Verkabeln.
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/). Wir haben auch das [Unboxing des ElectroHobby.es-Kits](/de/smart-home/electrohobby-esp32-kit-auspacken/) veröffentlicht (Geschenk der Marke): 2 ESP32-DevKit, ein ESP32-C3 Super Mini und Sensoren, für kommende Projekte.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Kaufen Sie zuerst eine gut dokumentierte DevKitC — dann Sensor- oder Thread-Projekt wählen.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Erste Platine?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Klassischer ESP32 DevKitC — meiste Tutorials.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Thread?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESP32-C6 oder H2 mit 802.15.4.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Kamera?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESP32-S3 mit PSRAM bevorzugen.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
+

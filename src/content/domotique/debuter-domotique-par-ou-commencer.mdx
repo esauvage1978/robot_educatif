@@ -6,6 +6,14 @@ updatedDate: 2026-10-30T00:00:00Z
 category: "debuter"
 products: ["tapo-p110", "sonoff-snzb-02d", "home-assistant-green", "sonoff-zbdongle-e"]
 priority: 2
+heroImage: "/images/illustrations/home-assistant-raspberry-pi-5-installation.webp"
+faqSchema:
+  - question: "Combien de temps pour installer Home Assistant ?"
+    answer: "Comptez une heure avec un Raspberry Pi, ou quelques minutes avec un Home Assistant Green branché sur le réseau."
+  - question: "Par quel appareil commencer avec un petit budget ?"
+    answer: "Un capteur Zigbee (ouverture ou température) et une clé USB Zigbee suffisent pour une première automatisation utile."
+  - question: "Faut-il une box propriétaire en plus de Home Assistant ?"
+    answer: "Non pour démarrer : Home Assistant et une clé Zigbee remplacent souvent une box de marque."
 ---
 
 import ProductBox from '../../components/ProductBox.astro';
@@ -15,6 +23,24 @@ import ParcoursDebutantNav from '../../components/ParcoursDebutantNav.astro';
 Vous avez envie de rendre votre maison plus intelligente, mais le vocabulaire vous freine : capteurs, box, applications, robots connectés… Par quoi commencer, sans dépenser pour rien ?
 
 Cette page vous donne le chemin le plus court. En quelques minutes de lecture, vous saurez fixer votre budget, choisir un premier équipement adapté à votre logement, et passer d'une simple prise connectée à des automatisations qui se déclenchent toutes seules. Chaque mot technique est expliqué quand il apparaît. Si vous voulez ensuite tout approfondir, le [guide complet pour débuter](/domotique/debuter-en-domotique-guide-complet/) reprend chaque étape en détail.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Commencez par <strong>un besoin concret</strong> (lumière, chauffage, alerte) : une <strong>prise Wi-Fi</strong> ou un <strong>hub local</strong> (Home Assistant Green + clé Zigbee) selon votre envie de bricolage.</p>
+</div><div class="ans-i"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="Installation Home Assistant pour débuter en domotique" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Points clés à retenir</h2>
+<ul>
+<li><strong>Un objectif</strong> avant le panier : évite les gadgets inutilisés.</li>
+<li><strong>Locataire</strong> : privilégiez prises et capteurs à pile.</li>
+<li><strong>Zigbee</strong> pour capteurs locaux ; Wi-Fi pour démarrer vite.</li>
+<li><strong>Home Assistant Green</strong> + ZBDongle-E comme duo documenté sur le site.</li>
+<li><strong>Budget</strong> : commencez petit, étendez quand la première automatisation marche.</li>
+</ul>
+</section>
 
 <DomotiquePagesConnexes
   title="Pour aller plus loin"
@@ -229,20 +255,38 @@ Les prix évoluent selon les boutiques : à vérifier chez le vendeur.
 
 ## FAQ
 
-**Combien de temps faut-il pour installer Home Assistant ?**
-Environ une heure avec un Raspberry Pi : on prépare la carte mémoire avec le logiciel gratuit Raspberry Pi Imager, on l'insère dans le Pi, on branche la clé Zigbee, puis on suit l'assistant. Avec un Home Assistant Green, comptez quelques minutes : on le branche, puis on ouvre l'adresse homeassistant.local:8123 dans un navigateur.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Temps d'installation Home Assistant ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Environ une heure sur Raspberry Pi ; quelques minutes avec Home Assistant Green.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Objets Wi-Fi déjà achetés ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Cherchez une intégration Home Assistant ; sinon gardez l'app fabricant et prenez du Zigbee pour la suite.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Pilotage depuis le téléphone ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Oui : apps iOS/Android Home Assistant ou navigateur.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Petit budget ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Capteur Zigbee + clé USB plutôt qu'un pack Wi-Fi fermé.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Box propriétaire en plus ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Souvent non au départ : HA + dongle Zigbee suffisent.</p></div>
+</details>
+</div>
+</section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
 
-**Mes objets connectés actuels sont-ils compatibles ?**
-S'ils fonctionnent en Wi-Fi et dépendent des serveurs de leur fabricant, ils ne seront probablement pas reconnus directement par Home Assistant. Cherchez le nom de la marque suivi de « home assistant » pour voir si une intégration existe. Sinon, gardez-les dans leur application et choisissez du Zigbee pour les nouveaux appareils.
 
-**Puis-je tout faire depuis mon téléphone ?**
-Oui. Home Assistant propose une application pour iPhone et pour Android, et vous pouvez aussi utiliser son interface dans le navigateur de n'importe quel ordinateur.
-
-**Par quel appareil commencer si mon budget est serré ?**
-Un capteur d’ouverture de porte ou un capteur de température Zigbee, plus une clé USB, suffisent pour un premier automatisme utile. Résistez au pack de dix gadgets Wi-Fi d'un écosystème fermé.
-
-**Faut-il une box propriétaire en plus de Home Assistant ?**
-Non pour démarrer. Home Assistant et une clé Zigbee remplacent souvent une box de marque. Gardez une box existante seulement si vous avez déjà de nombreux appareils liés à elle.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Une prise ou un capteur qui répond à un vrai besoin vaut mieux qu'un panier d'objets jamais configurés — ensuite seulement, élargissez le réseau Zigbee.</p></div></article></div>
+</section>
 
 ---
 
