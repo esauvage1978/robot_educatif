@@ -4,6 +4,13 @@ title: "GMKtec M6 Ultra als Smart-Home-Server: Home Assistant, Homey und lokaler
 description: "Ich habe den Mini-PC GMKtec M6 Ultra zu meinem Smart-Home-Server gemacht: Home Assistant in einer VM (2 Kerne, 2 GB, nach 59 s bereit), Auslesen des Homey Pro über die lokale API und ein Sprachassistent mit Whisper + Piper, der in 1,1 bis 1,3 s antwortet. Messwerte, Verarbeitung und Grenzen."
 updated: "25. November 2026"
 heroImage: "/images/domotique/gmktec/gmktec-m6-ultra-en-marche.webp"
+faqSchema:
+  - question: "Für wen ist dieses Tutorial?"
+    answer: "Für Einsteiger und Fortgeschrittene, die GMKtec M6 Ultra als Smart-Home-Server: Home Assistant, Homey und lokaler Sprachassistent Schritt für Schritt auf Robot Éducatif durchgehen."
+  - question: "Alles auf einmal installieren?"
+    answer: "Nein — jede Etappe einzeln prüfen."
+  - question: "Wo Hilfe finden?"
+    answer: "Verlinkte Lektionen unten oder das Formular am Artikelende."
 ---
 
 import ProductBox from '../../../components/ProductBox.astro';
@@ -14,6 +21,23 @@ export const Photo = ({src, alt, caption, portrait}) => (
     <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>{caption}</figcaption>
   </figure>
 );
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p><strong>GMKtec M6 Ultra als Smart-Home-Server: Home Assistant, Homey und lokaler Sprachassistent</strong> — Ich habe den Mini-PC GMKtec M6 Ultra zu meinem Smart-Home-Server gemacht: Home Assistant in einer VM (2 Kerne, 2 GB, nach 59 s bereit), Auslesen des Homey Pro über die lokale API und ein Sprachassistent mit Whisper + Piper, der in 1,1 bis 1,3 s antwortet. Messwerte, Verarbeitung und Grenzen.</p>
+</div><div class="ans-i"><img src="/images/domotique/gmktec/gmktec-m6-ultra-en-marche.webp" alt="GMKtec M6 Ultra als Smart-Home-Server: Home Assistant, Homey und lokaler Sprachassistent" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Drei Punkte vor dem Start</h2>
+<ul>
+<li>Voraussetzungen noch einmal lesen</li>
+<li>Zuerst eine Mini-Version testen</li>
+<li>Sicherungskopie der Dateien behalten</li>
+</ul>
+</section>
+
 
 *Auch auf [Französisch](/domotique/test-gmktec-m6-ultra-serveur-domotique-home-assistant/).*
 
@@ -195,22 +219,32 @@ Und für schwerere Aufgaben, als es der M6 Ultra mit 16 GB zulässt:
 - mehr Platz für Modelle, Sicherungen und Kameraaufnahmen: [SSD Samsung 990 EVO Plus 1 TB](/go/az-de-1c78a98c95/) für den zweiten M.2-Steckplatz;
 - ein Server, der alles zugleich macht (große KI-Modelle, Kameras mit Erkennung, mehrere VMs): der [GMKtec EVO-X2 (Ryzen AI Max+ 395, 64 GB)](/go/az-de-f90494ae3e/), in einer anderen Preisklasse.
 
-## Häufige Fragen
 
-**Kann man Home Assistant auf dem GMKtec M6 Ultra betreiben, ohne Windows zu löschen?**
-Ja. Ich habe es in einer QEMU-VM (2 Kerne, 2 GB) mit der WHPX-Beschleunigung von Windows gestartet, ohne Hyper-V zu aktivieren. Home Assistant antwortet 59 s nach einem Neustart und nutzt im Leerlauf nur etwa 11 % eines Kerns.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Schritt für Schritt vorgehen, jede Änderung testen, dann die Links unten nutzen.</p></div></article></div>
+</section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Für wen ist dieses Tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Für Einsteiger und Fortgeschrittene, die GMKtec M6 Ultra als Smart-Home-Server: Home Assistant, Homey und lokaler Sprachassistent Schritt für Schritt auf Robot Éducatif durchgehen.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Alles auf einmal installieren?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Nein — jede Etappe einzeln prüfen.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Wo Hilfe finden?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Verlinkte Lektionen unten oder das Formular am Artikelende.</p></div>
+</details>
+</div>
+</section>
 
-**Kann der GMKtec einen Homey Pro ersetzen?**
-Nicht bei den Funkstrecken: er hat weder Zigbee noch Z-Wave noch Thread integriert. Über die lokale API spricht er aber sehr gut mit ihm (Antwort in 32 bis 85 ms bei mir), und beide ergänzen sich.
-
-**Ist ein lokaler Sprachassistent schnell genug?**
-Ja für einfache Befehle und Fragen: 1,09 bis 1,27 s zwischen dem Ende der Frage und der fertigen Antwort, mit Whisper „base“ und Piper, beim Auslesen eines Sensorzustands am Homey. Das Whisper-Modell „small“ ist genauer, aber dreimal langsamer.
-
-**Wie viel verbraucht er, wenn er dauerhaft eingeschaltet ist?**
-Etwa 10,2 W im Mittel im Leerlauf laut HWiNFO (Schätzung von Prozessor und Grafikchip, keine Messung an der Steckdose), 35 bis 43 W unter Volllast.
-
-**Reichen 16 GB Speicher?**
-Für Home Assistant und den Sprachassistenten mit einem kleinen Modell ja. Für Home Assistant plus ein Modell mit 7 Milliarden Parametern dauerhaft wird es mit 6 GB Reserve für den Grafikchip eng: diese Reserve im BIOS verringern oder auf 32 GB gehen.
-
-Zum Weiterlesen: [Home Assistant auf einem Raspberry Pi 5 installieren](/de/smart-home/home-assistant-raspberry-pi-5-installation/), [der beste Zigbee-Stick für Home Assistant](/de/smart-home/bester-zigbee-stick-home-assistant/), [mein Test des Homey Pro](/de/smart-home/homey-pro-auspacken-einrichtung/) und die gesamte [Smart-Home-Rubrik](/de/smart-home/).
-
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Häufige Fragen</h2>
+<div class="ac-grid">
+<a href="/de/python-kurs/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Python-Kurs</h3></a><a href="/de/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/de/smart-home/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Smart Home</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Im Thema bleiben</h3><p>Robotik-, Python- und Smart-Home-Tutorials auf Robot Éducatif.</p></aside>

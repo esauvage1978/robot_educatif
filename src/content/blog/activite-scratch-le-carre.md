@@ -2,14 +2,38 @@
 title: "Activité Scratch : dessiner un carré, première leçon"
 description: "Première activité Scratch : faire le tour d’un carré avec le lutin (avancer et tourner de 90°). Idéal pour découvrir les blocs de mouvement en 2026."
 pubDate: "2020-04-10"
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
+heroImage: "../../assets/lot1/scratch-carre-hero.png"
 updatedDate: "2026-12-03"
 categories:
   - "Activité"
   - "Scratch"
   - "À partir de 8 ans"
   - "mBlock"
+faqSchema:
+  - question: "Pourquoi mon lutin ne dessine-t-il pas de carré ?"
+    answer: "Vérifiez l'angle de rotation : pour un carré, le lutin doit tourner de 90° à chaque coin. Vérifiez aussi que la distance parcourue est la même sur les quatre côtés."
+  - question: "Comment dessiner un carré avec une boucle ?"
+    answer: "Utilisez le bloc répéter 4 fois avec avancer de … pas puis tourner de 90°."
+  - question: "Cette activité fonctionne-t-elle dans mBlock ?"
+    answer: "Oui. mBlock reprend les blocs de mouvement de Scratch ; on peut ensuite programmer le mBot pour tracer le carré."
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p><strong>Activité Scratch : dessiner un carré, première leçon</strong> — Première activité Scratch : faire le tour d’un carré avec le lutin (avancer et tourner de 90°). Idéal pour découvrir les blocs de mouvement en 2026.</p>
+</div><div class="ans-i"><img src="/images/illustrations/activite-scratch-le-carre.webp" alt="Activité Scratch : dessiner un carré, première leçon" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Points à vérifier avant de continuer</h2>
+<ul>
+<li>Relire les prérequis du tutoriel</li>
+<li>Tester sur une petite version avant le projet complet</li>
+<li>Garder une sauvegarde de vos fichiers</li>
+</ul>
+</section>
+
+
 Dans cet article, je vous propose de faire votre première activité très facile pour découvrir [scratch](https://scratch.mit.edu/). Le but sera de déplacer notre petit lutin autour d’un carré de 200 pas de côté.
 
 ## 1\. Prérequis
@@ -115,24 +139,14 @@ Changez la longueur du côté, par exemple 100 ou 150 pas. Pour un triangle équ
 
 La suite sur un robot est le [premier programme mBot](/mon-premier-programme-mbot/). Pour choisir entre les deux logiciels, lisez [mBlock ou Scratch](/mblock-vs-scratch-lequel-choisir/).
 
-## FAQ
-
-### Pourquoi mon lutin ne dessine-t-il pas de carré ?
-
-Vérifiez l'angle de rotation : pour un carré, le lutin doit tourner de **90°** à chaque coin. Un angle de 60° ou de 120° donne un autre polygone. Vérifiez aussi que la distance parcourue est la même sur les quatre côtés.
-
-### Comment dessiner un carré avec une boucle ?
-
-Utilisez le bloc **répéter 4 fois** avec, à l'intérieur, « avancer de … pas » puis « tourner de 90° ». La boucle évite de recopier quatre fois les mêmes blocs.
-
-### Peut-on faire cette activité sans compte Scratch ?
-
-Oui. Scratch s'utilise en ligne sur scratch.mit.edu ou avec l'éditeur hors ligne, sans compte pour créer un projet. Un compte sert à enregistrer et partager ses projets.
-
-### Cette activité fonctionne-t-elle dans mBlock ?
-
-Oui. mBlock reprend les blocs de mouvement de Scratch. On peut ensuite ajouter les blocs du mBot pour faire tracer le carré au robot.
-
-### Faut-il connaître Scratch avant cette activité ?
-
-Non. Dessiner un carré est justement un premier programme : avancer, tourner, puis répéter. On peut l’expliquer en dix minutes, à la maison ou en classe.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Suivez les étapes dans l’ordre, testez chaque modification, puis explorez les liens ci-dessous pour aller plus loin sans vous disperser.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pourquoi mon lutin ne dessine-t-il pas de carré ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Vérifiez l'angle de rotation : pour un carré, le lutin doit tourner de 90° à chaque coin. Un angle de 60° ou de 120° donne un autre polygone. Vérifiez aussi que la distance parcourue est la même sur les quatre côtés.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Comment dessiner un carré avec une boucle ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Utilisez le bloc répéter 4 fois avec, à l'intérieur, « avancer de … pas » puis « tourner de 90° ». La boucle évite de recopier quatre fois les mêmes blocs.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Cette activité fonctionne-t-elle dans mBlock ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Oui. mBlock reprend les blocs de mouvement de Scratch ; on peut ensuite programmer le mBot pour tracer le carré.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Questions fréquentes</h2>
+<div class="ac-grid">
+<a href="/programmation/python/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Parcours Python</h3></a><a href="/programmation/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/domotique/debuter-domotique-par-ou-commencer/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Débuter la domotique</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Restez sur le sujet</h3><p>Tutoriels robotique, Python et domotique sur Robot Éducatif.</p></aside>

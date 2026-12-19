@@ -15,7 +15,32 @@ faqSchema:
     answer: "It creates a command (for example salutcli) after pip install. You then run the tool without calling python on the file."
   - question: "Can I keep a src/ layout?"
     answer: "Yes. Point setuptools at src in [tool.setuptools.packages.find] so tests and the package stay clearly separated."
+heroImage: "/images/illustrations/python-av-packaging-pyproject.webp"
 ---
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p><strong>pyproject.toml: modern Python packaging (guide)</strong> — Learn pyproject.toml (PEP 621): venv, python -m build, wheels, console_scripts and a salutcli mini-project, plus 20 guided exercises (October 2026).</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-packaging-pyproject.webp" alt="pyproject.toml: modern Python packaging (guide)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Things to check before you continue</h2>
+<ul>
+<li>Read the prerequisites for this lesson</li>
+<li>Try a minimal version before the full project</li>
+<li>Keep a backup copy of your files</li>
+</ul>
+</section>
+
+<article class="cmp-c">
+<div class="price">Check today’s price · updated November 2026</div>
+<h3>Makeblock mBot</h3>
+<p><a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener">mBot on Amazon.com</a> — programmable robot to practice between tutorial sessions.</p>
+</article>
+
 
 **Short answer (October 2026):** to make a Python project **installable** with **`pip`** (Python’s package installer), describe it in **`pyproject.toml`** following **PEP 621** — a **PEP** (*Python Enhancement Proposal*, an official language change proposal). Build a **wheel** (`.whl` archive) with **`python -m build`**, then test with **`pip install -e .`** or **`pip install dist/….whl`**. This lesson sits on the [advanced Python track](/programmation/python-avance/) after [advanced typing](/python-av-typing-avance/) and leads into the [CLI journal packaging chapter (6/6)](/projet-av-journal-6-package-pyproject/).
 
@@ -166,241 +191,14 @@ where = ["src"]
 | `ERROR: File "setup.py" not found` | Expected with **`pyproject.toml` only** — install **`build`** and run **`python -m build`**, not **`python setup.py`** |
 | `twine upload` rejected | Check version (not already on PyPI), TestPyPI vs production, and **2FA** |
 
-## FAQ
-
-**Do I need PyPI to learn this?** No. Local wheels and `pip install` are enough. PyPI is for **publishing** to others.
-
-**Wheel vs sdist?** A **wheel** installs as-is; an **sdist** is rebuilt from source on install.
-
-**Do I still need `setup.py`?** For new projects, **`pyproject.toml` only** with setuptools ≥ 61 is standard.
-
-**What does `[project.scripts]` do?** It creates a command (for example `salutcli`) after `pip install`. You then run the tool without calling `python` on the file.
-
-**Can I keep a src/ layout?** Yes. Point setuptools at `src` in `[tool.setuptools.packages.find]` so tests and the package stay clearly separated.
-
-## External resources
-
-- **[Packaging Python](https://packaging.python.org/)**
-- **[PEP 621](https://peps.python.org/pep-0621/)** — project metadata in `pyproject.toml`
-- **[setuptools](https://setuptools.pypa.io/)**
-
-## Exercises (20)
-
-### Easy level
-
-**Exercise 1** — Name the **two** common artefact files produced by **`python -m build`**. <span class="exo-badge exo-badge--simple">Easy</span>
-
-<details class="exercise-solution">
-<summary class="exercise-solution__summary">Show the solution</summary>
-<div class="exercise-solution__body">
-<pre class="exercise-solution__pre"><code class="language-text">.whl (wheel) and .tar.gz (sdist)</code></pre>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Follow the steps in order, test each change, then use the links below to continue without skipping prerequisites.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">What is pyproject.toml for?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>It is the modern configuration file for a Python project: metadata (name, version), dependencies, CLI scripts and build backend choice, as defined by PEP 621.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">How do I install a project in development mode?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>From the project root with an active venv, run pip install -e . (editable install). Source changes are picked up without reinstalling each time.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Which command builds a wheel and an sdist?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>After pip install build, run python -m build at the project root. Output files appear in dist/ (.whl and .tar.gz).</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">What does [project.scripts] do?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>It creates a command (for example salutcli) after pip install. You then run the tool without calling python on the file.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Can I keep a src/ layout?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Yes. Point setuptools at src in [tool.setuptools.packages.find] so tests and the package stay clearly separated.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Frequently asked questions</h2>
+<div class="ac-grid">
+<a href="/en/python-course/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Python course</h3></a><a href="/en/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/en/smart-home/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Smart home hub</h3></a>
 </div>
-</details>
-
-**Exercise 2** — What does **`pip install -e .`** do? <span class="exo-badge exo-badge--simple">Easy</span>
-
-<details class="exercise-solution">
-<summary class="exercise-solution__summary">Show the solution</summary>
-<div class="exercise-solution__body">
-<pre class="exercise-solution__pre"><code class="language-python"># Editable install: pip links to the current project's sources.
-# Changes under src/ apply without repeating pip install.</code></pre>
-</div>
-</details>
-
-**Exercise 3** — Where do you declare a **CLI** `foo` pointing to **`pkg.cli:main`**? <span class="exo-badge exo-badge--simple">Easy</span>
-
-<details class="exercise-solution">
-<summary class="exercise-solution__summary">Show the solution</summary>
-<div class="exercise-solution__body">
-<pre class="exercise-solution__pre"><code class="language-toml">[project.scripts]
-foo = "pkg.cli:main"</code></pre>
-</div>
-</details>
-
-**Exercise 4** — Difference between historical setuptools **`install_requires`** and **`[project] dependencies`**. <span class="exo-badge exo-badge--simple">Easy</span>
-
-<details class="exercise-solution">
-<summary class="exercise-solution__summary">Show the solution</summary>
-<div class="exercise-solution__body">
-<pre class="exercise-solution__pre"><code class="language-python"># PEP 621 standardises metadata in [project].dependencies;
-# setuptools maps them into wheel metadata (replaces legacy install_requires).</code></pre>
-</div>
-</details>
-
-**Exercise 5** — Why is a **`src/` layout** recommended? <span class="exo-badge exo-badge--simple">Easy</span>
-
-<details class="exercise-solution">
-<summary class="exercise-solution__summary">Show the solution</summary>
-<div class="exercise-solution__body">
-<pre class="exercise-solution__pre"><code class="language-python"># Avoids accidentally importing the wrong package from the current directory.</code></pre>
-</div>
-</details>
-
-**Exercise 6** — What is a **`MANIFEST.in`** file for? <span class="exo-badge exo-badge--simple">Easy</span>
-
-<details class="exercise-solution">
-<summary class="exercise-solution__summary">Show the solution</summary>
-<div class="exercise-solution__body">
-<pre class="exercise-solution__pre"><code class="language-python"># Include non-Python files in the sdist (data, templates).</code></pre>
-</div>
-</details>
-
-**Exercise 7** — **`[project.optional-dependencies]`**: example **`dev`** with **`pytest`**. <span class="exo-badge exo-badge--simple">Easy</span>
-
-<details class="exercise-solution">
-<summary class="exercise-solution__summary">Show the solution</summary>
-<div class="exercise-solution__body">
-<pre class="exercise-solution__pre"><code class="language-toml">[project.optional-dependencies]
-dev = ["pytest>=7"]</code></pre>
-</div>
-</details>
-
-### Intermediate level
-
-**Exercise 8** — **`pip install`** command with the **`dev`** extra. <span class="exo-badge exo-badge--inter">Intermediate</span>
-
-<details class="exercise-solution">
-<summary class="exercise-solution__summary">Show the solution</summary>
-<div class="exercise-solution__body">
-<pre class="exercise-solution__pre"><code class="language-text">pip install ".[dev]"</code></pre>
-</div>
-</details>
-
-**Exercise 9** — Role of **`__version__`** in **`__init__.py`** vs **`importlib.metadata.version("pkg")`**. <span class="exo-badge exo-badge--inter">Intermediate</span>
-
-<details class="exercise-solution">
-<summary class="exercise-solution__summary">Show the solution</summary>
-<div class="exercise-solution__body">
-<pre class="exercise-solution__pre"><code class="language-python"># importlib.metadata reads the installed version from wheel metadata —
-# source of truth after pip install (avoids drift from hard-coded __version__).</code></pre>
-</div>
-</details>
-
-**Exercise 10** — **`requires-python = ">=3.10"`** in **`[project]`**. <span class="exo-badge exo-badge--inter">Intermediate</span>
-
-<details class="exercise-solution">
-<summary class="exercise-solution__summary">Show the solution</summary>
-<div class="exercise-solution__body">
-<pre class="exercise-solution__pre"><code class="language-toml">requires-python = ">=3.10"</code></pre>
-</div>
-</details>
-
-**Exercise 11** — Why **`twine upload`** rather than **`pip`** for PyPI? <span class="exo-badge exo-badge--inter">Intermediate</span>
-
-<details class="exercise-solution">
-<summary class="exercise-solution__summary">Show the solution</summary>
-<div class="exercise-solution__body">
-<pre class="exercise-solution__pre"><code class="language-python"># Dedicated upload tool with checks and secure HTTPS uploads to the index.</code></pre>
-</div>
-</details>
-
-**Exercise 12** — **`packages = ["pkg"]`** in setuptools vs automatic **`find:`**. <span class="exo-badge exo-badge--inter">Intermediate</span>
-
-<details class="exercise-solution">
-<summary class="exercise-solution__summary">Show the solution</summary>
-<div class="exercise-solution__body">
-<pre class="exercise-solution__pre"><code class="language-python"># find discovers sub-packages; manual listing is fine for a simple structure.</code></pre>
-</div>
-</details>
-
-**Exercise 13** — Name a **build backend** other than **setuptools**. <span class="exo-badge exo-badge--inter">Intermediate</span>
-
-<details class="exercise-solution">
-<summary class="exercise-solution__summary">Show the solution</summary>
-<div class="exercise-solution__body">
-<pre class="exercise-solution__pre"><code class="language-text">hatchling, flit, poetry-core, pdm-backend</code></pre>
-</div>
-</details>
-
-**Exercise 14** — **`LICENSE`** file and **`[project] license`** — legal importance. <span class="exo-badge exo-badge--inter">Intermediate</span>
-
-<details class="exercise-solution">
-<summary class="exercise-solution__summary">Show the solution</summary>
-<div class="exercise-solution__body">
-<pre class="exercise-solution__pre"><code class="language-python"># Clarifies reuse rights; required for a serious publication.</code></pre>
-</div>
-</details>
-
-**Checkpoint before Hard level**: you can write a minimal `[project]` table, declare a `console_scripts` entry, build with `python -m build`, and install editable with `pip install -e .`. If any step fails, redo the `salutcli` mini-project first.
-
-### Hard level
-
-**Exercise 15** — **`dynamic = ["version"]`** with **`setuptools-scm`** — idea. <span class="exo-badge exo-badge--hard">Hard</span>
-
-<details class="exercise-solution">
-<summary class="exercise-solution__summary">Show the solution</summary>
-<div class="exercise-solution__body">
-<pre class="exercise-solution__pre"><code class="language-toml">[project]
-dynamic = ["version"]
-
-[tool.setuptools_scm]</code></pre>
-<p>Version is derived from Git tags (e.g. <code>v1.2.3</code> → <code>1.2.3</code>).</p>
-</div>
-</details>
-
-**Exercise 16** — A **`pip install`** conflict resolves **two** versions of the same package — how **`pip`** chooses (resolver concept). <span class="exo-badge exo-badge--hard">Hard</span>
-
-<details class="exercise-solution">
-<summary class="exercise-solution__summary">Show the solution</summary>
-<div class="exercise-solution__body">
-<pre class="exercise-solution__pre"><code class="language-python"># Backtracking on constraints; error if the graph is impossible.</code></pre>
-</div>
-</details>
-
-**Exercise 17** — **`[tool.setuptools.package-data]`** for **non-`.py`** files. <span class="exo-badge exo-badge--hard">Hard</span>
-
-<details class="exercise-solution">
-<summary class="exercise-solution__summary">Show the solution</summary>
-<div class="exercise-solution__body">
-<pre class="exercise-solution__pre"><code class="language-toml">[tool.setuptools.package-data]
-"pkg" = ["data/*.json"]</code></pre>
-</div>
-</details>
-
-**Exercise 18** — **`pip install --no-deps`**: risk. <span class="exo-badge exo-badge--hard">Hard</span>
-
-<details class="exercise-solution">
-<summary class="exercise-solution__summary">Show the solution</summary>
-<div class="exercise-solution__body">
-<pre class="exercise-solution__pre"><code class="language-python"># Incomplete environment; runtime crash if dependencies are missing.</code></pre>
-</div>
-</details>
-
-**Exercise 19** — **`uv`** / **`pip-tools compile`**: interest for a pinned **`requirements.txt`**. <span class="exo-badge exo-badge--hard">Hard</span>
-
-<details class="exercise-solution">
-<summary class="exercise-solution__summary">Show the solution</summary>
-<div class="exercise-solution__body">
-<pre class="exercise-solution__pre"><code class="language-python"># Reproducible resolution with hashes for deployments.</code></pre>
-</div>
-</details>
-
-**Exercise 20** — **Namespace packages** (`pkg.ns`) — one use case. <span class="exo-badge exo-badge--hard">Hard</span>
-
-<details class="exercise-solution">
-<summary class="exercise-solution__summary">Show the solution</summary>
-<div class="exercise-solution__body">
-<pre class="exercise-solution__pre"><code class="language-python"># Plugins shipped separately under the same logical namespace (multiple wheels).</code></pre>
-</div>
-</details>
-
-## End of the advanced track
-
-Guided project: [CLI log analyser hub](/programmation/projet-python-avance-journal/) — apply this lesson in [packaging chapter 6/6](/projet-av-journal-6-package-pyproject/) (commands and file layout are language-independent).
-
-## Go further (Python on this site)
-
-- [pathlib: paths and files](/en/python-pathlib/)
-- [Types and keyboard input](/en/python-types-and-input/)
-- [Terminal guessing game mini-project](/en/python-mini-terminal-game/)
-- [Advanced Python hub](/programmation/python-avance/)
-- [Intermediate Python hub](/programmation/python-intermediaire/)
-- [venv and pip lesson](/python-inter-venv-pip/)
-
-## Amazon (affiliate)
-
-Check today’s price on the listing. Partner link — commission possible on qualifying purchases, at no extra cost to you.
-
-- Python packaging books — Amazon.com — verify title and edition before buying.
-
-*Emmanuel Sauvage — updated 31 October 2026.*
+</section>
+<aside class="rx-follow"><h3>Stay on topic</h3><p>Educational robotics, Python and smart-home guides on Robot Éducatif.</p></aside>

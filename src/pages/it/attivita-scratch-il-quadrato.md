@@ -3,7 +3,33 @@ layout: ../../layouts/ItPost.astro
 title: "Come fare un quadrato su Scratch (attività facile)"
 description: "Come fare un quadrato su Scratch: posiziona lo sprite, pensa al percorso, poi programmalo con la penna e il ciclo «ripeti 4 volte». Attività passo passo per iniziare."
 updated: "31 ottobre 2026"
+faqSchema:
+  - question: "Dove trovare i blocchi"
+    answer: "I blocchi sono ordinati per categorie, nella colonna di sinistra dell’area di programmazione. Ogni categoria ha il suo colore: blu per Movimento, arancione per Controllo, giallo per Eventi, e così via. In fondo alla colonna, il pulsante estensione permette di aggiungere altre categorie."
+  - question: "Un suggerimento per riuscirci: la penna e il ciclo"
+    answer: "Con la penna puoi far tracciare allo sprite una linea dietro di sé. Ecco gli ingredienti del metodo che usa meno blocchi, senza dirti in quale ordine metterli:"
+  - question: "Come verificare il tuo lavoro"
+    answer: "Premi la barra spaziatrice sulla tastiera. Hai fatto bene se:"
+heroImage: "/images/illustrations/activite-scratch-le-carre.webp"
 ---
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p><strong>Come fare un quadrato su Scratch (attività facile)</strong> — Come fare un quadrato su Scratch: posiziona lo sprite, pensa al percorso, poi programmalo con la penna e il ciclo «ripeti 4 volte». Attività passo passo per iniziare.</p>
+</div><div class="ans-i"><img src="/images/illustrations/activite-scratch-le-carre.webp" alt="Come fare un quadrato su Scratch (attività facile)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Punti da verificare prima di continuare</h2>
+<ul>
+<li>Rileggere i prerequisiti del tutorial</li>
+<li>Provare una versione minima prima del progetto completo</li>
+<li>Tenere una copia di backup dei file</li>
+</ul>
+</section>
+
 
 Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite questi link, possiamo ricevere una commissione senza costi aggiuntivi.
 
@@ -181,3 +207,15 @@ No, i blocchi di movimento, controllo e penna sono gli stessi, perché mBlock 5 
 Controlla che il blocco che abbassa la penna («abbassa penna») venga eseguito prima degli spostamenti e che non sia seguito troppo presto da un blocco che la alza. Verifica anche di aver aggiunto l’estensione Penna.
 
 *Autore: Emmanuel Sauvage.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Segui i passaggi in ordine, prova ogni modifica e usa i link qui sotto.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Dove trovare i blocchi</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>I blocchi sono ordinati per categorie, nella colonna di sinistra dell’area di programmazione. Ogni categoria ha il suo colore: blu per Movimento, arancione per Controllo, giallo per Eventi, e così via. In fondo alla colonna, il pulsante estensione permette di aggiungere altre categorie.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Un suggerimento per riuscirci: la penna e il ciclo</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Con la penna puoi far tracciare allo sprite una linea dietro di sé. Ecco gli ingredienti del metodo che usa meno blocchi, senza dirti in quale ordine metterli:</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Come verificare il tuo lavoro</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Premi la barra spaziatrice sulla tastiera. Hai fatto bene se:</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Le coordinate dei quattro angoli</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Il quadrato misura 200 passi per lato e il punto di partenza è (−100, 100). In senso orario, i quattro angoli sono quindi:</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Soluzione con le coordinate</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ecco lo script contenuto nel file del progetto: quando si preme spazio, lo sprite scivola per 1 secondo verso ciascuno dei tre angoli successivi, poi torna alla partenza.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Domande frequenti</h2>
+<div class="ac-grid">
+<a href="/it/corso-python/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Corso Python</h3></a><a href="/it/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/it/domotica/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Domotica</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Resta in tema</h3><p>Tutorial robotica, Python e domotica su Robot Éducatif.</p></aside>

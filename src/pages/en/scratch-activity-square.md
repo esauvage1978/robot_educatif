@@ -3,7 +3,33 @@ layout: ../../layouts/EnPost.astro
 title: "How to draw a square in Scratch (easy activity)"
 description: "How to draw a square in Scratch: place the sprite, plan its route, then program it with the pen and a “repeat 4 times” loop. A step-by-step activity for beginners."
 updated: "31 October 2026"
+faqSchema:
+  - question: "Where to find the blocks"
+    answer: "The blocks are sorted into categories, in the left-hand column of the programming area. Each category has its own colour: blue for Motion, orange for Control, yellow for Events, and so on. At the bottom of the column, the extension button lets you add more categories."
+  - question: "A hint to get there: the pen and the loop"
+    answer: "You can make the sprite draw a line behind it with the pen. Here are the ingredients of the method that uses the fewest blocks, without telling you in which order to place them:"
+  - question: "How to check your work"
+    answer: "Press the space bar on your keyboard. You have succeeded if:"
+heroImage: "/images/illustrations/activite-scratch-le-carre.webp"
 ---
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p><strong>How to draw a square in Scratch (easy activity)</strong> — How to draw a square in Scratch: place the sprite, plan its route, then program it with the pen and a “repeat 4 times” loop. A step-by-step activity for beginners.</p>
+</div><div class="ans-i"><img src="/images/illustrations/activite-scratch-le-carre.webp" alt="How to draw a square in Scratch (easy activity)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Things to check before you continue</h2>
+<ul>
+<li>Read the prerequisites for this lesson</li>
+<li>Try a minimal version before the full project</li>
+<li>Keep a backup copy of your files</li>
+</ul>
+</section>
+
 
 Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you.
 
@@ -162,26 +188,14 @@ You have just discovered a useful rule: for a regular shape with n sides, you re
 
 If this first program was fun, the next step on a real robot is the [first mBot program](/en/first-mbot-program/). And if you hesitate between the two programs, read [mBlock or Scratch: which one should you choose?](/en/mblock-vs-scratch/).
 
-## FAQ
-
-### How do you draw a square in Scratch?
-
-Place the sprite at a corner, put the pen down, then repeat 4 times “move 200 steps” and “turn 90 degrees”. The sprite then draws four equal sides and four right angles. The other method uses the coordinates of the four corners with the “glide to x: y:” block. Both solutions are detailed above, in the folded section.
-
-### Why repeat 4 times, and why turn 90°?
-
-A square has 4 equal sides and 4 right angles. A right angle measures 90 degrees. The “repeat 4 times” loop replays the same two instructions (one side, one turn) at each corner, without copying the blocks. After four turns of 90°, the sprite has rotated 360°: it faces its starting direction again.
-
-### Is there a difference between Scratch and mBlock for this activity?
-
-No, the motion, control and pen blocks are the same, because mBlock 5 is built on Scratch 3. The difference lies in what you can do: Scratch is for creating animations and games, while mBlock also lets you program robots (such as mBot) and offers a Python mode. To choose, read [mBlock or Scratch: which one should you choose?](/en/mblock-vs-scratch/).
-
-### The sprite draws no line. What should I do?
-
-Check that the block that puts the pen down (“pen down”) runs before the movements, and that it is not followed by a block that lifts the pen too early. Also check that the Pen extension has been added.
-
-### Can I change the size of the square?
-
-Yes. Change the number of steps in the “move … steps” block: 100 draws a smaller square, 300 a larger one. Keep the 90° turns, or the figure will no longer be a square. If the sprite leaves the stage, start closer to the centre.
-
-*Author: Emmanuel Sauvage.*
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Follow the steps in order, test each change, then use the links below to continue without skipping prerequisites.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where to find the blocks</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>The blocks are sorted into categories, in the left-hand column of the programming area. Each category has its own colour: blue for Motion, orange for Control, yellow for Events, and so on. At the bottom of the column, the extension button lets you add more categories.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">A hint to get there: the pen and the loop</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>You can make the sprite draw a line behind it with the pen. Here are the ingredients of the method that uses the fewest blocks, without telling you in which order to place them:</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">How to check your work</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Press the space bar on your keyboard. You have succeeded if:</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">The coordinates of the four corners</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>The square is 200 steps on each side and the starting point is (−100, 100). Clockwise, the four corners are therefore:</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Solution with coordinates</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>This is the script contained in the project file: when space is pressed, the sprite glides for 1 second to each of the next three corners, then returns to the start.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Frequently asked questions</h2>
+<div class="ac-grid">
+<a href="/en/python-course/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Python course</h3></a><a href="/en/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/en/smart-home/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Smart home hub</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Stay on topic</h3><p>Educational robotics, Python and smart-home guides on Robot Éducatif.</p></aside>

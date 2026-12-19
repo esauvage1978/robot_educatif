@@ -11,7 +11,32 @@ faqSchema:
     answer: "Im Projektroot mit aktivem venv: pip install -e . (editierbare Installation). Quelländerungen gelten ohne Neuinstallation."
   - question: "Welcher Befehl erzeugt Wheel und sdist?"
     answer: "Nach pip install build: python -m build im Projektroot. Die Dateien liegen in dist/ (.whl und .tar.gz)."
+heroImage: "/images/illustrations/python-av-packaging-pyproject.webp"
 ---
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p><strong>pyproject.toml: modernes Python-Packaging (Leitfaden)</strong> — pyproject.toml (PEP 621): venv, python -m build, Wheel, console_scripts und Miniprojekt salutcli. 20 Übungen, Oktober 2026.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-packaging-pyproject.webp" alt="pyproject.toml: modernes Python-Packaging (Leitfaden)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Drei Punkte vor dem Start</h2>
+<ul>
+<li>Voraussetzungen noch einmal lesen</li>
+<li>Zuerst eine Mini-Version testen</li>
+<li>Sicherungskopie der Dateien behalten</li>
+</ul>
+</section>
+
+<article class="cmp-c">
+<div class="price">Tagespreis · Stand November 2026</div>
+<h3>Makeblock mBot</h3>
+<p><a href="/go/az-de-a693911536/" rel="sponsored nofollow noopener">mBot auf Amazon.de</a> — Programmierroboter zum Üben zwischen den Lektionen.</p>
+</article>
+
 
 **Kurzantwort (Oktober 2026):** Ein Python-Projekt wird mit **`pip`** (Paketmanager) **installierbar**, wenn Sie es in **`pyproject.toml`** nach **PEP 621** beschreiben — **PEP** bedeutet *Python Enhancement Proposal* (offizielle Sprachevolution). Mit **`python -m build`** entsteht ein **Wheel** (`.whl`), getestet wird mit **`pip install -e .`**. Die Lektion folgt auf dem [fortgeschrittenen Python-Pfad](/programmation/python-avance/) nach dem [Typing](/python-av-typing-avance/) und führt zum [Packaging-Kapitel (6/6) des CLI-Log-Projekts](/projet-av-journal-6-package-pyproject/).
 
@@ -391,3 +416,15 @@ Aktuellen Preis auf der Angebotsseite prüfen. Partnerlink — bei qualifizierte
 - <a href="/go/az-de-a693911536" rel="sponsored nofollow noopener" class="affiliate-link">Python-Packaging-Bücher auf Amazon.de</a> — Titel und Auflage vor dem Kauf prüfen.
 
 *Emmanuel Sauvage — aktualisiert am 31. Oktober 2026.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Schritt für Schritt vorgehen, jede Änderung testen, dann die Links unten nutzen.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wofür dient pyproject.toml?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Moderne Konfigurationsdatei eines Python-Projekts: Metadaten (Name, Version), Abhängigkeiten, CLI-Skripte und Build-Backend laut PEP 621.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wie installiere ich ein Projekt im Entwicklungsmodus?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Im Projektroot mit aktivem venv: pip install -e . (editierbare Installation). Quelländerungen gelten ohne Neuinstallation.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Welcher Befehl erzeugt Wheel und sdist?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nach pip install build: python -m build im Projektroot. Die Dateien liegen in dist/ (.whl und .tar.gz).</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Häufige Fragen</h2>
+<div class="ac-grid">
+<a href="/de/python-kurs/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Python-Kurs</h3></a><a href="/de/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/de/smart-home/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Smart Home</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Im Thema bleiben</h3><p>Robotik-, Python- und Smart-Home-Tutorials auf Robot Éducatif.</p></aside>

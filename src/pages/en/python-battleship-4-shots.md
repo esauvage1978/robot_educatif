@@ -8,7 +8,32 @@ faqSchema:
     answer: "The defender sees their hidden # cells. The shooter only sees ?, O, and X on their radar."
   - question: "What if a player types the same square again?"
     answer: "Return \"deja\" or \"case_deja_jouee\" without changing the grid. That is the anti-cheat rule."
+heroImage: "/images/illustrations/python-bataille-navale-4-tirs-et-marques.webp"
 ---
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p><strong>Python Battleship (4/6): shots and grid marks</strong> — Apply a shot to the opponent's defense grid, update radar and defense marks, and refuse a second shot on the same square in this Python chapter.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-battleship-4-shots.webp" alt="Python Battleship (4/6): shots and grid marks" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Things to check before you continue</h2>
+<ul>
+<li>Read the prerequisites for this lesson</li>
+<li>Try a minimal version before the full project</li>
+<li>Keep a backup copy of your files</li>
+</ul>
+</section>
+
+<article class="cmp-c">
+<div class="price">Check today’s price · updated November 2026</div>
+<h3>Makeblock mBot</h3>
+<p><a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener">mBot on Amazon.com</a> — programmable robot to practice between tutorial sessions.</p>
+</article>
+
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
@@ -107,165 +132,14 @@ Classic version: after a **hit**, the same player **shoots again** until they mi
 
 [Part 5 — Detect “sunk” and the end of the game](/python-bataille-navale-5-coule-et-victoire/).
 
-## FAQ
-
-**Why two grids (defense and radar)?**  
-The **defender** sees their hidden `#` cells; the **shooter** only sees `?`, `O`, and `X` on their radar.
-
-**What if a player types the same square again?**  
-Return `"deja"` or `"case_deja_jouee"` **without** changing the grid — that is an anti-cheat rule.
-
-**After a hit, who plays again?**  
-Under the classic rule, the same player continues until a miss ([part 6](/python-bataille-navale-6-jeu-complet/)).
-
-![A game in progress in the terminal](/images/blog/lot15/bataille-navale-partie-finie.png)
-
-## Full script for this chapter
-
-```python
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""
-Battleship — Chapter 4/6: shots on defense + radar.
-Run: python bataille_chapitre_04.py
-"""
-
-import random
-
-TAILLE = 10
-VIDE = "."
-NAVIRE = "#"
-TOUCHE = "X"
-MANQUE_DEFENSE = "o"
-RADAR_INCONNU = "?"
-RADAR_MANQUE = "O"
-RADAR_TOUCHE = "X"
-LONGUEURS_NAVIRES = [5, 4, 3, 3, 2]
-
-
-def nouvelle_grille_defense():
-    return [[VIDE for _ in range(TAILLE)] for _ in range(TAILLE)]
-
-
-def nouvelle_grille_radar():
-    return [[RADAR_INCONNU for _ in range(TAILLE)] for _ in range(TAILLE)]
-
-
-def lettre_ligne(i):
-    return chr(ord("A") + i)
-
-
-def afficher_grille_lettres(grille, titre="Grid"):
-    print(titre)
-    print("    " + " ".join(str(c + 1) for c in range(TAILLE)))
-    for i, ligne in enumerate(grille):
-        print(f"{lettre_ligne(i):2}  " + "  ".join(cell for cell in ligne))
-
-
-def parser_case(texte):
-    texte = texte.strip().upper().replace(" ", "")
-    if len(texte) < 2:
-        raise ValueError("Too short (e.g. B7)")
-    lettre = texte[0]
-    chiffres = texte[1:]
-    derniere = chr(ord("A") + TAILLE - 1)
-    if not ("A" <= lettre <= derniere):
-        raise ValueError(f"Row A–{derniere}")
-    ligne = ord(lettre) - ord("A")
-    colonne = int(chiffres) - 1
-    if not (0 <= colonne < TAILLE):
-        raise ValueError(f"Column 1–{TAILLE}")
-    return ligne, colonne
-
-
-def cases_libres(grille, cases):
-    for ligne, col in cases:
-        if not (0 <= ligne < TAILLE and 0 <= col < TAILLE):
-            return False
-        if grille[ligne][col] != VIDE:
-            return False
-    return True
-
-
-def cases_navire(debut_ligne, debut_col, longueur, horizontal):
-    coords = []
-    for k in range(longueur):
-        if horizontal:
-            coords.append((debut_ligne, debut_col + k))
-        else:
-            coords.append((debut_ligne + k, debut_col))
-    return coords
-
-
-def placer_navire(grille, coords):
-    for ligne, col in coords:
-        grille[ligne][col] = NAVIRE
-
-
-def essayer_placer(grille, debut_ligne, debut_col, longueur, horizontal):
-    coords = cases_navire(debut_ligne, debut_col, longueur, horizontal)
-    if not cases_libres(grille, coords):
-        return None
-    placer_navire(grille, coords)
-    return coords
-
-
-def placement_aleatoire(grille):
-    flotte = []
-    for L in LONGUEURS_NAVIRES:
-        for _ in range(5000):
-            h = random.choice([True, False])
-            i = random.randrange(TAILLE)
-            j = random.randrange(TAILLE)
-            coords = essayer_placer(grille, i, j, L, h)
-            if coords:
-                flotte.append(coords)
-                break
-        else:
-            raise RuntimeError("Random placement failed.")
-    return flotte
-
-
-def executer_tir(grille_defense_cible, grille_radar_tireur, ligne, col):
-    if grille_radar_tireur[ligne][col] != RADAR_INCONNU:
-        return "deja"
-    etat = grille_defense_cible[ligne][col]
-    if etat in (TOUCHE, MANQUE_DEFENSE):
-        return "incoherent"
-    if etat == NAVIRE:
-        grille_defense_cible[ligne][col] = TOUCHE
-        grille_radar_tireur[ligne][col] = RADAR_TOUCHE
-        return "touche"
-    grille_defense_cible[ligne][col] = MANQUE_DEFENSE
-    grille_radar_tireur[ligne][col] = RADAR_MANQUE
-    return "manque"
-
-
-def demo_tirs():
-    random.seed()
-    defense = nouvelle_grille_defense()
-    placement_aleatoire(defense)
-    radar = nouvelle_grille_radar()
-    afficher_grille_lettres(defense, "(DEBUG) Opponent grid — in a real game you do not see it")
-    for case in ["A1", "E5", "J10"]:
-        li, co = parser_case(case)
-        res = executer_tir(defense, radar, li, co)
-        print(case, "->", res)
-    afficher_grille_lettres(radar, "Your radar after 3 shots")
-
-
-def main():
-    demo_tirs()
-
-
-if __name__ == "__main__":
-    main()
-```
-
-## Download this chapter
-
-**[bataille_chapitre_04.py](/downloads/bataille-navale/bataille_chapitre_04.py)**
-
-## Amazon
-
-Check today's price on Amazon
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Follow the steps in order, test each change, then use the links below to continue without skipping prerequisites.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Who is this tutorial for?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Beginners and improvers working through Python Battleship (4/6): shots and grid marks step by step on Robot Éducatif.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Install everything at once?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — validate each step before moving on.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where to get help?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Read the linked lessons below or use the question form at the end of the article.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Frequently asked questions</h2>
+<div class="ac-grid">
+<a href="/en/python-course/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Python course</h3></a><a href="/en/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/en/smart-home/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Smart home hub</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Stay on topic</h3><p>Educational robotics, Python and smart-home guides on Robot Éducatif.</p></aside>

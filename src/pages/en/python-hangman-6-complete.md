@@ -8,7 +8,32 @@ faqSchema:
     answer: "As long as the script stays readable, under about 300 lines, one file is enough. Past that, split mots.py, affichage.py and jeu.py."
   - question: "How can you test without typing every time?"
     answer: "Keep a short list of short words in mots_pendu.txt and play several games in a row with play again."
+heroImage: "/images/illustrations/python-pendu-6-projet-complet.webp"
 ---
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p><strong>Hangman in Python (6/6): complete project and extensions</strong> — Organize pendu.py with constants, functions and main, walk through a final checklist, and extend the game with scores or accents via unicodedata.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-hangman-6-complete.webp" alt="Hangman in Python (6/6): complete project and extensions" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Things to check before you continue</h2>
+<ul>
+<li>Read the prerequisites for this lesson</li>
+<li>Try a minimal version before the full project</li>
+<li>Keep a backup copy of your files</li>
+</ul>
+</section>
+
+<article class="cmp-c">
+<div class="price">Check today’s price · updated November 2026</div>
+<h3>Makeblock mBot</h3>
+<p><a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener">mBot on Amazon.com</a> — programmable robot to practice between tutorial sessions.</p>
+</article>
+
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
@@ -186,21 +211,14 @@ if __name__ == "__main__":
     main()
 ```
 
-## FAQ
-
-**One file or several modules?**  
-As long as the script stays readable (under about 300 lines), one file is enough. Past that, split `mots.py`, `affichage.py` and `jeu.py`.
-
-**How can you test without typing every time?**  
-Keep a short list of short words in `mots_pendu.txt` and play several games in a row with “play again”.
-
-**What comes after hangman?**  
-Continue with [Connect Four](/en/connect-four-python/) or the [todo notebook](/programmation/carnet-todo/) to practice JSON files and menus.
-
-## Download this chapter
-
-**[pendu_chapitre_06.py](/downloads/pendu/pendu_chapitre_06.py)** — with **[mots_pendu.txt](/downloads/pendu/mots_pendu.txt)**. You can also pass another file: `python pendu_chapitre_06.py path/to/mots.txt`.
-
-## On Amazon
-
-A book search for Python game projects: Check today's price on Amazon.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Follow the steps in order, test each change, then use the links below to continue without skipping prerequisites.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Who is this tutorial for?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Beginners and improvers working through Hangman in Python (6/6): complete project and extensions step by step on Robot Éducatif.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Install everything at once?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — validate each step before moving on.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where to get help?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Read the linked lessons below or use the question form at the end of the article.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Frequently asked questions</h2>
+<div class="ac-grid">
+<a href="/en/python-course/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Python course</h3></a><a href="/en/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/en/smart-home/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Smart home hub</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Stay on topic</h3><p>Educational robotics, Python and smart-home guides on Robot Éducatif.</p></aside>

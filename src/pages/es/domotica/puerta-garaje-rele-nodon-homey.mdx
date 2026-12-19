@@ -4,6 +4,13 @@ title: "Puerta de garaje conectada: relé NodOn y Homey Pro"
 description: "Experiencia práctica: un relé Zigbee NodOn SIN-4-1-20 en paralelo con el pulsador original de una puerta Tubauto, controlado desde Homey Pro, con un sensor Aqara."
 updated: "20 de noviembre de 2026"
 heroImage: "/images/domotique/porte-garage-nodon-homey/boitier-plafond.webp"
+faqSchema:
+  - question: "¿A quién va dirigido este tutorial?"
+    answer: "A principiantes y niveles medios que siguen Puerta de garaje conectada: relé NodOn y Homey Pro paso a paso en Robot Éducatif."
+  - question: "¿Instalar todo de una vez?"
+    answer: "No — valida cada paso antes de continuar."
+  - question: "¿Dónde pedir ayuda?"
+    answer: "Lee las lecciones enlazadas abajo o el formulario al final."
 ---
 
 import ProductBox from '../../../components/ProductBox.astro';
@@ -14,6 +21,23 @@ export const Photo = ({src, alt, caption, portrait}) => (
     <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>{caption}</figcaption>
   </figure>
 );
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p><strong>Puerta de garaje conectada: relé NodOn y Homey Pro</strong> — Experiencia práctica: un relé Zigbee NodOn SIN-4-1-20 en paralelo con el pulsador original de una puerta Tubauto, controlado desde Homey Pro, con un sensor Aqara.</p>
+</div><div class="ans-i"><img src="/images/domotique/porte-garage-nodon-homey/boitier-plafond.webp" alt="Puerta de garaje conectada: relé NodOn y Homey Pro" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Puntos a comprobar antes de continuar</h2>
+<ul>
+<li>Releer los requisitos del tutorial</li>
+<li>Probar una versión mínima antes del proyecto completo</li>
+<li>Guardar copia de seguridad de los archivos</li>
+</ul>
+</section>
+
 
 *También disponible en [francés](/domotique/porte-garage-connectee-nodon-homey/).*
 
@@ -139,24 +163,32 @@ Una trampa que conviene conocer: una condición **no conectada a la entrada** �
 
 Sin cierre automático sin visibilidad, por las razones ya indicadas.
 
-## Preguntas frecuentes
 
-**¿Sigue funcionando el pulsador original?**
-Sí. El relé está en paralelo en los mismos bornes. Después del cableado volví a probar el pulsador de pared: sigue accionando la puerta.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Sigue los pasos en orden, prueba cada cambio y usa los enlaces de abajo.</p></div></article></div>
+</section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">¿A quién va dirigido este tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>A principiantes y niveles medios que siguen Puerta de garaje conectada: relé NodOn y Homey Pro paso a paso en Robot Éducatif.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">¿Instalar todo de una vez?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>No — valida cada paso antes de continuar.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">¿Dónde pedir ayuda?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Lee las lecciones enlazadas abajo o el formulario al final.</p></div>
+</details>
+</div>
+</section>
 
-**¿Hace falta un flow para imitar la pulsación?**
-No, no con este módulo en Homey: el **modo impulso a 1 000 ms** basta.
-
-**¿Puedo conectarme a los bornes de al lado del pulsador?**
-No lo hice. En esta placa, el par vecino puede ser una entrada de seguridad. Sin el manual del ProCom, lo más seguro es el paralelo sobre el pulsador.
-
-**¿Puede cerrarse la puerta sola a los 10 minutos?**
-Lo dejé fuera a propósito. El aviso informa; el cierre sigue siendo una acción confirmada, porque nadie ve lo que pasa por debajo de la puerta.
-
-**Para seguir leyendo**
-
-- [Prueba del Homey Pro: unboxing e instalación](/es/domotica/test-homey-pro-unboxing-instalacion/)
-- [Abrir una puerta de garaje desde el móvil (ESP32 / ESPHome)](/es/domotica/puerta-garaje-smartphone-esp32-esphome/)
-- [Zigbee, Wi-Fi, Thread o Matter: qué protocolo elegir](/es/domotica/protocolos-domotica-zigbee-wifi-thread-matter/)
-
-Sección: [domótica](/es/domotica/).
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Preguntas frecuentes</h2>
+<div class="ac-grid">
+<a href="/es/curso-python/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Curso Python</h3></a><a href="/programmation/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/es/domotica/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Domótica</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Mantente en el tema</h3><p>Tutoriales de robótica, Python y domótica en Robot Éducatif.</p></aside>

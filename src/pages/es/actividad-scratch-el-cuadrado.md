@@ -3,7 +3,33 @@ layout: ../../layouts/EsPost.astro
 title: "Cómo hacer un cuadrado en Scratch (actividad fácil)"
 description: "Cómo hacer un cuadrado en Scratch: coloca el objeto, piensa el recorrido y prográmalo con el lápiz y el bucle «repetir 4 veces». Actividad paso a paso para empezar."
 updated: "31 de octubre de 2026"
+faqSchema:
+  - question: "Dónde encontrar los bloques"
+    answer: "Los bloques están ordenados por categorías, en la columna izquierda de la zona de programación. Cada categoría tiene su color: azul para Movimiento, naranja para Control, amarillo para Eventos, etc. En la parte inferior de la columna, el botón extensión permite añadir categorías adicionales."
+  - question: "Una pista para lograrlo: el lápiz y el bucle"
+    answer: "Con el lápiz puedes hacer que el objeto trace una línea tras de sí. Estos son los ingredientes del método que menos bloques usa, sin decirte en qué orden colocarlos:"
+  - question: "Cómo comprobar tu trabajo"
+    answer: "Pulsa la barra espaciadora del teclado. Lo has logrado si:"
+heroImage: "/images/illustrations/activite-scratch-le-carre.webp"
 ---
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p><strong>Cómo hacer un cuadrado en Scratch (actividad fácil)</strong> — Cómo hacer un cuadrado en Scratch: coloca el objeto, piensa el recorrido y prográmalo con el lápiz y el bucle «repetir 4 veces». Actividad paso a paso para empezar.</p>
+</div><div class="ans-i"><img src="/images/illustrations/activite-scratch-le-carre.webp" alt="Cómo hacer un cuadrado en Scratch (actividad fácil)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Puntos a comprobar antes de continuar</h2>
+<ul>
+<li>Releer los requisitos del tutorial</li>
+<li>Probar una versión mínima antes del proyecto completo</li>
+<li>Guardar copia de seguridad de los archivos</li>
+</ul>
+</section>
+
 
 Algunos enlaces de esta página son de afiliados. Si compras a través de ellos, podemos recibir una comisión sin coste adicional.
 
@@ -181,3 +207,15 @@ No, los bloques de movimiento, control y lápiz son los mismos, porque mBlock 5 
 Comprueba que el bloque que baja el lápiz («bajar lápiz») se ejecuta antes de los movimientos y que no va seguido demasiado pronto de un bloque que lo sube. Comprueba también que la extensión Lápiz está añadida.
 
 *Autor: Emmanuel Sauvage.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Sigue los pasos en orden, prueba cada cambio y usa los enlaces de abajo.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Dónde encontrar los bloques</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Los bloques están ordenados por categorías, en la columna izquierda de la zona de programación. Cada categoría tiene su color: azul para Movimiento, naranja para Control, amarillo para Eventos, etc. En la parte inferior de la columna, el botón extensión permite añadir categorías adicionales.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Una pista para lograrlo: el lápiz y el bucle</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Con el lápiz puedes hacer que el objeto trace una línea tras de sí. Estos son los ingredientes del método que menos bloques usa, sin decirte en qué orden colocarlos:</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Cómo comprobar tu trabajo</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Pulsa la barra espaciadora del teclado. Lo has logrado si:</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Las coordenadas de las cuatro esquinas</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>El cuadrado mide 200 pasos de lado y el punto de partida es (−100, 100). En sentido horario, las cuatro esquinas son, por tanto:</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Solución con coordenadas</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Este es el script que contiene el archivo del proyecto: al pulsar espacio, el objeto se desliza durante 1 segundo hacia cada una de las tres esquinas siguientes y luego vuelve a la salida.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Preguntas frecuentes</h2>
+<div class="ac-grid">
+<a href="/es/curso-python/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Curso Python</h3></a><a href="/programmation/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/es/domotica/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Domótica</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Mantente en el tema</h3><p>Tutoriales de robótica, Python y domótica en Robot Éducatif.</p></aside>

@@ -3,7 +3,39 @@ layout: ../../layouts/DePost.astro
 title: "Arduino C Lektion 1: Sketch, setup(), loop() und Serial"
 description: "So ist ein Arduino-Sketch aufgebaut: setup() läuft einmal, loop() wiederholt sich, Serial zeigt Debug. Lektion 1, 12 Übungen mit Lösungen, Schritt für Schritt."
 updated: "23. Oktober 2026"
+faqSchema:
+  - question: "Leicht"
+    answer: "Übung 1: Schreibe einen leeren Sketch, der kompiliert: leere `setup()` und `loop()`. <span class=\"exo-badge exo-badge--simple\">Leicht</span>"
+  - question: "Mittel"
+    answer: "Übung 5: Deklariere eine Konstante `const int BAUD = 9600;` und verwende sie. <span class=\"exo-badge exo-badge--intermediate\">Mittel</span>"
+  - question: "Fortgeschritten"
+    answer: "Übung 9: Gib jede Sekunde `millis()` aus (Millisekunden seit dem Start). <span class=\"exo-badge exo-badge--advanced\">Fortgeschritten</span>"
+heroImage: "/images/illustrations/c-arduino-environnement-structure-sketch.webp"
 ---
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p><strong>Arduino C Lektion 1: Sketch, setup(), loop() und Serial</strong> — So ist ein Arduino-Sketch aufgebaut: setup() läuft einmal, loop() wiederholt sich, Serial zeigt Debug. Lektion 1, 12 Übungen mit Lösungen, Schritt für Schritt.</p>
+</div><div class="ans-i"><img src="/images/illustrations/arduino-c-sketch-aufbau-serial.webp" alt="Arduino C Lektion 1: Sketch, setup(), loop() und Serial" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Drei Punkte vor dem Start</h2>
+<ul>
+<li>Voraussetzungen noch einmal lesen</li>
+<li>Zuerst eine Mini-Version testen</li>
+<li>Sicherungskopie der Dateien behalten</li>
+</ul>
+</section>
+
+<article class="cmp-c">
+<div class="price">Tagespreis · Stand November 2026</div>
+<h3>Makeblock mBot</h3>
+<p><a href="/go/az-de-a693911536/" rel="sponsored nofollow noopener">mBot auf Amazon.de</a> — Programmierroboter zum Üben zwischen den Lektionen.</p>
+</article>
+
 
 **Arduino C** ist C/C++ für Mikrocontroller. In der Robotik ist die Idee einfach: Dein Programm läuft auf der Platine **in einer Schleife**, liest **Sensoren** und steuert **Aktoren** (LEDs, Motoren, Summer). Dies ist Lektion 1 unseres [Arduino-Kurses](/de/arduino/); der Code läuft auf jeder UNO-kompatiblen Platine, auch auf der eines [Arduino-Roboterbausatzes](/de/arduino-roboter-bausatz-fuer-kinder/).
 
@@ -281,26 +313,14 @@ void loop() {}</code></pre>
 
 ---
 
-## FAQ
-
-### Was ist ein Sketch?
-
-Ein Sketch ist das Arduino-Programm: `setup()` läuft einmal beim Start, `loop()` wiederholt sich danach unendlich. Dazwischen steht Ihre Logik.
-
-### Wozu dient `Serial`?
-
-`Serial.begin(9600)` öffnet die Verbindung zum Rechner. `print` und `println` zeigen Werte zum Debuggen, ohne schon ein Display am Board zu brauchen.
-
-### Warum bleibt `loop()` leer in manchen Übungen?
-
-Weil die Lektion zuerst `setup()` und Serial zeigt. Sobald etwas sich wiederholen soll — blinken, messen, warten — gehört es in `loop()`.
-
-### Welche Baudrate soll ich einstellen?
-
-Dieselbe in `Serial.begin` und im seriellen Monitor, oft 9600. Unterschiedliche Werte liefern nur Zeichensalat.
-
-### Wie geht es nach Lektion 1 weiter?
-
-Mit [Datentypen, Variablen und Konstanten](/de/arduino-c-datentypen-variablen/). Die [Kursübersicht Arduino C](/de/arduino/) zeigt den ganzen Pfad.
-
-Weiter: [Lektion 2: Datentypen, Variablen und Konstanten](/de/arduino-c-datentypen-variablen/) → · [Zur Kursübersicht](/de/arduino/)
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Schritt für Schritt vorgehen, jede Änderung testen, dann die Links unten nutzen.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Leicht</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Übung 1: Schreibe einen leeren Sketch, der kompiliert: leere `setup()` und `loop()`. <span class="exo-badge exo-badge--simple">Leicht</span></p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Mittel</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Übung 5: Deklariere eine Konstante `const int BAUD = 9600;` und verwende sie. <span class="exo-badge exo-badge--intermediate">Mittel</span></p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Fortgeschritten</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Übung 9: Gib jede Sekunde `millis()` aus (Millisekunden seit dem Start). <span class="exo-badge exo-badge--advanced">Fortgeschritten</span></p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Was ist ein Sketch?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ein Sketch ist das Arduino-Programm: `setup()` läuft einmal beim Start, `loop()` wiederholt sich danach unendlich. Dazwischen steht Ihre Logik.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wozu dient `Serial`?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>`Serial.begin(9600)` öffnet die Verbindung zum Rechner. `print` und `println` zeigen Werte zum Debuggen, ohne schon ein Display am Board zu brauchen.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Häufige Fragen</h2>
+<div class="ac-grid">
+<a href="/de/python-kurs/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Python-Kurs</h3></a><a href="/de/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/de/smart-home/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Smart Home</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Im Thema bleiben</h3><p>Robotik-, Python- und Smart-Home-Tutorials auf Robot Éducatif.</p></aside>

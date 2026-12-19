@@ -15,7 +15,32 @@ faqSchema:
     answer: "Crea un comando (por ejemplo salutcli) después de pip install, para ejecutar la herramienta sin llamar a python sobre el archivo."
   - question: "¿Puedo usar una carpeta src/?"
     answer: "Sí. Indica a setuptools que busque en src con [tool.setuptools.packages.find] para separar tests y paquete."
+heroImage: "/images/illustrations/python-av-packaging-pyproject.webp"
 ---
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p><strong>pyproject.toml: empaquetado moderno en Python</strong> — Guía pyproject.toml (PEP 621): venv, python -m build, wheel, console_scripts y el mini-proyecto salutcli, con 20 ejercicios. Actualizado en octubre 2026.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-packaging-pyproject.webp" alt="pyproject.toml: empaquetado moderno en Python" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Puntos a comprobar antes de continuar</h2>
+<ul>
+<li>Releer los requisitos del tutorial</li>
+<li>Probar una versión mínima antes del proyecto completo</li>
+<li>Guardar copia de seguridad de los archivos</li>
+</ul>
+</section>
+
+<article class="cmp-c">
+<div class="price">Precio del día · actualizado noviembre 2026</div>
+<h3>Makeblock mBot</h3>
+<p><a href="/go/az-es-1d841ba8de/" rel="sponsored nofollow noopener">mBot en Amazon.es</a> — robot programable para practicar entre sesiones del tutorial.</p>
+</article>
+
 
 **Respuesta directa (octubre de 2026):** para hacer un proyecto **instalable** con **`pip`** (instalador de paquetes Python), descríbelo en **`pyproject.toml`** según **PEP 621** — **PEP** significa *Python Enhancement Proposal* (propuesta oficial de mejora del lenguaje). Construye un **wheel** (`.whl`) con **`python -m build`** y prueba con **`pip install -e .`**. Lección del [recorrido Python avanzado](/programmation/python-avance/) tras el [tipado avanzado](/python-av-typing-avance/) y enlazada al [capítulo packaging (6/6) del journal CLI](/projet-av-journal-6-package-pyproject/).
 
@@ -395,33 +420,14 @@ Proyecto guiado: [hub journal CLI](/programmation/projet-python-avance-journal/)
 - [Hub intermedio](/programmation/python-intermediaire/)
 - [venv y pip](/python-inter-venv-pip/)
 
-
-## FAQ
-
-### ¿Hace falta publicar en PyPI para aprender esto?
-
-No. Las ruedas locales y `pip install` bastan. PyPI sirve para **publicar** el proyecto para otras personas.
-
-### ¿Qué diferencia hay entre wheel y sdist?
-
-Una **wheel** se instala tal cual; un **sdist** se reconstruye desde el código en la instalación.
-
-### ¿Sigo necesitando `setup.py`?
-
-En un proyecto nuevo, **`pyproject.toml` basta** con setuptools ≥ 61. Es el formato estándar actual (PEP 621).
-
-### ¿Para qué sirve `[project.scripts]`?
-
-Crea un comando (por ejemplo `salutcli`) después de `pip install`. Así ejecutas la herramienta sin llamar a `python` sobre el archivo.
-
-### ¿Puedo usar una carpeta `src/`?
-
-Sí. Indica a setuptools que busque en `src` con `[tool.setuptools.packages.find]` para separar claramente tests y paquete.
-
-## Amazon (afiliado)
-
-Consulta el **precio actual** en la ficha. Enlace de afiliado — comisión posible sin coste extra para ti.
-
-- <a href="/go/az-es-9d5471b875" rel="sponsored nofollow noopener" class="affiliate-link">Libros Python packaging en Amazon.es</a> — verifica edición antes de comprar.
-
-*Emmanuel Sauvage — actualizado el 31 de octubre de 2026.*
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Sigue los pasos en orden, prueba cada cambio y usa los enlaces de abajo.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Para qué sirve pyproject.toml?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Archivo de configuración moderno de un proyecto Python: metadatos, dependencias, scripts CLI y build backend según PEP 621.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Cómo instalo un proyecto en modo editable?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>En la raíz del proyecto, con venv activo: pip install -e . Los cambios en el código se ven sin reinstalar.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Qué comando genera wheel y sdist?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Tras pip install build, ejecuta python -m build en la raíz. Los archivos aparecen en dist/ (.whl y .tar.gz).</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Para qué sirve [project.scripts]?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Crea un comando (por ejemplo salutcli) después de pip install, para ejecutar la herramienta sin llamar a python sobre el archivo.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Puedo usar una carpeta src/?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sí. Indica a setuptools que busque en src con [tool.setuptools.packages.find] para separar tests y paquete.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Preguntas frecuentes</h2>
+<div class="ac-grid">
+<a href="/es/curso-python/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Curso Python</h3></a><a href="/programmation/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/es/domotica/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Domótica</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Mantente en el tema</h3><p>Tutoriales de robótica, Python y domótica en Robot Éducatif.</p></aside>
