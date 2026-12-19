@@ -5,13 +5,12 @@ description: "Home Assistant, Homey, Jeedom o nessuna centralina: trovate la sol
 updated: "6 novembre 2026"
 faqSchema:
   - question: "Home Assistant è gratuito?"
-    answer: "Il software Home Assistant è gratuito. L'hardware (un box Green o un Raspberry Pi, una chiavetta Zigbee) si paga a parte. Un abbonamento facoltativo, chiamato Nabu Casa, facilita l'accesso da remoto, ma nulla vi obbliga a sottoscriverlo per un uso interamente in casa."
-  - question: "Homey sostituisce Home Assistant?"
-    answer: "Per molti usi domestici, sì. Home Assistant resta più aperto per il fai-da-te, ESPHome e le integrazioni rare. Il modo più sicuro è confrontare l'elenco dei vostri dispositivi con il catalogo di app Homey e con l'elenco delle integrazioni di Home Assistant."
-  - question: "Posso cambiare box più avanti?"
-    answer: "Sì, soprattutto se avete scelto dispositivi che parlano linguaggi aperti come Zigbee o Matter. I dispositivi che dipendono interamente dai server della loro marca sono più difficili da migrare. La tabella di compatibilità aiuta a verificarlo prima dell'acquisto."
-  - question: "SmartThings è adatto all'Italia?"
-    answer: "Centraline e dispositivi sono venduti paese per paese, e Matter migliora la compatibilità. Verificate la disponibilità dove vivete, il tipo di presa e la tensione, e cosa continua a funzionare senza internet."
+    answer: "Software gratis; hardware a parte; Nabu Casa facoltativo."
+  - question: "Homey sostituisce HA?"
+    answer: "Per molti usi sì; HA più aperto a DIY ed ESPHome."
+  - question: "Cambiare centralina dopo?"
+    answer: "Sì con Zigbee/Matter; device cloud più difficili."
+heroImage: "/images/debutant/smart-home-control.webp"
 ---
 
 import ProductBox from '../../../components/ProductBox.astro';
@@ -22,9 +21,25 @@ Due nomi tornano di continuo: Home Assistant, un software gratuito che riunisce 
 
 Alla fine di questa pagina saprete quale soluzione si adatta al vostro progetto, quanto prevedere per partire e quali trappole evitare. Non esiste una box «migliore» per tutti: esiste quella che si adatta al vostro obiettivo, alla vostra casa e alla vostra voglia di smanettare.
 
-![Una mano tocca un tablet fissato alla parete di una cucina, che mostra una temperatura di 21,5 gradi](/images/debutant/smart-home-control.webp)
+<img src="/images/debutant/smart-home-control.webp" alt="Una mano tocca un tablet fissato alla parete di una cucina, che mostra una temperatura di 21,5 gradi" width="1200" height="900" loading="lazy" decoding="async" />
 
 *Un tablet fissato alla parete di una cucina, che mostra la temperatura e comanda la casa: un box domotico permette di riunire tutti i dispositivi su una dashboard di questo tipo. Foto: Jakub Zerdzicki, Pexels, licenza libera.*
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p><strong>Home Assistant</strong> per crescere in locale, <strong>Homey</strong> pronto all'uso — o prova senza centralina e unifica dopo.</p>
+</div><div class="ans-i"><img src="/images/debutant/smart-home-control.webp" alt="Quale box domotica per principianti" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points">
+<h2 id="gt-points-title">Da verificare</h2>
+<ul>
+<li>Lista device vs matrice</li>
+<li>Cloud obbligatorio in scheda</li>
+<li>Cosa funziona offline</li>
+</ul>
+</section>
 
 ## Per approfondire
 
@@ -182,20 +197,10 @@ Tre trappole tornano spesso. La prima è il cloud obbligatorio (cioè un funzion
 
 Per il seguito, passate ai [primi dispositivi da comprare](/it/domotica/primi-dispositivi-domotica-da-comprare/) o tornate alla [guida completa per iniziare](/it/domotica/iniziare-domotica-guida-completa/).
 
-## Domande frequenti
-
-**Home Assistant è gratuito?**
-Il software Home Assistant è gratuito. L'hardware (un box Green o un Raspberry Pi, una chiavetta Zigbee) si paga a parte. Un abbonamento facoltativo, chiamato Nabu Casa, facilita l'accesso da remoto, ma nulla vi obbliga a sottoscriverlo per un uso interamente in casa.
-
-**Homey sostituisce Home Assistant?**
-Per molti usi domestici, sì. Home Assistant resta più aperto per il fai-da-te, ESPHome e le integrazioni rare. Il modo più sicuro è confrontare l'elenco dei vostri dispositivi con il catalogo di app Homey e con l'elenco delle integrazioni di Home Assistant.
-
-**Posso cambiare box più avanti?**
-Sì, soprattutto se avete scelto dispositivi che parlano linguaggi aperti come Zigbee o Matter. I dispositivi che dipendono interamente dai server della loro marca sono più difficili da migrare. La [tabella di compatibilità](/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/) aiuta a verificarlo prima dell'acquisto.
-
-**SmartThings è adatto all'Italia?**
-Centraline e dispositivi sono venduti paese per paese, e Matter migliora la compatibilità. Verificate la disponibilità dove vivete, il tipo di presa e la tensione, e cosa continua a funzionare senza internet.
 
 ---
 
 *Informativa sull'affiliazione: i link Amazon.it riportano l'identificativo del sito (roboteducat0f-21). Se acquistate tramite questi link, può essere riconosciuta una commissione, senza costi aggiuntivi per voi. Verificate i prezzi presso il venditore. Autore: Emmanuel Sauvage.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>La tabella «risposta rapida» più sotto guida in base a obiettivo e voglia di smanettare.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Home Assistant è gratuito?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Software gratis; hardware a parte; Nabu Casa facoltativo.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Homey sostituisce HA?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Per molti usi sì; HA più aperto a DIY ed ESPHome.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Cambiare centralina dopo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sì con Zigbee/Matter; device cloud più difficili.</p></div></details></div></section>

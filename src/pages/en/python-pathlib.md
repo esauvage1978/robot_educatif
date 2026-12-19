@@ -3,6 +3,14 @@ layout: ../../layouts/EnPost.astro
 title: "Python pathlib: paths and files (Path, UTF-8, glob)"
 description: "pathlib tutorial: Path, portable paths, UTF-8 read/write, existence, glob. 20 exercises. Works with plain Python files — no robot required."
 updated: "31 October 2026"
+heroImage: "/images/illustrations/python-inter-pathlib.webp"
+faqSchema:
+  - question: "Why prefer pathlib over os.path.join?"
+    answer: "Path and / build portable paths; read_text and write_text make UTF-8 explicit."
+  - question: "When to use read_text?"
+    answer: "Small or medium files; stream with Path.open() for very large files."
+  - question: "Should I always set encoding=utf-8?"
+    answer: "Yes for text, to avoid UnicodeDecodeError when moving between Windows and Linux."
 ---
 
 Some book links below are affiliate links. Check today’s price. This lesson works with plain Python files on your computer — no robot required.
@@ -10,6 +18,14 @@ Some book links below are affiliate links. Check today’s price. This lesson wo
 Treating paths as **plain strings** (`"folder" + "\\" + "file.txt"`) quickly leads to bugs: **Windows** separators (`\`) vs **POSIX** (`/`), double slashes, ambiguous **relative** paths depending on the current directory, and forgotten **encoding** on read. The **`pathlib`** module (standard library, stable since Python 3.4+) provides **`Path`** objects that **represent** a path abstractly, then **render** it correctly for the system when needed.
 
 A **`Path`** can be **composed** with the **`/`** operator (overloaded), list a directory, test **file** vs **folder**, and read or write **text** in one line. It has become the **recommended** approach for **new code**; the older **`os.path`** module remains readable in legacy code, but **`pathlib`** unifies the API and improves **readability**.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p><strong>pathlib.Path</strong> composes paths with <code>/</code>, checks file vs folder, reads and writes <strong>UTF-8</strong> — the recommended approach for new Python code.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-inter-pathlib.webp" alt="Python pathlib paths and files" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="gt-points-title">Things to check</h2><ul><li>encoding=utf-8 on read_text/write_text</li><li>exists/is_file before reading</li><li>Prefer / over string joins</li></ul></section>
 
 | Task | `pathlib` | `os.path` (older OS path helpers) |
 |------|-----------|-----------|
@@ -307,3 +323,6 @@ Practice books (affiliate links):
 - Python pathlib / files — Amazon.com · Amazon.com
 
 *Author: Emmanuel Sauvage · updated 31 October 2026.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Keep UTF-8 and Path / composition as habits.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">pathlib vs os.path?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Path and /.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">read_text?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Small files.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">UTF-8?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Always.</p></div></details></div></section>

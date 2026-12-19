@@ -6,7 +6,16 @@ updatedDate: 2026-11-06T00:00:00Z
 category: "debuter"
 products: ["home-assistant-green", "raspberry-pi-5-4gb", "homey-pro-mini", "sonoff-zbdongle-e"]
 priority: 2
+heroImage: "/images/debutant/smart-home-control.webp"
+faqSchema:
+  - question: "Home Assistant est-il gratuit ?"
+    answer: "Le logiciel est gratuit ; le matériel (Green, Raspberry Pi, clé Zigbee) est payant. Nabu Casa est optionnel pour l’accès distant."
+  - question: "Homey remplace-t-il Home Assistant ?"
+    answer: "Pour l’usage quotidien souvent oui ; Home Assistant reste plus ouvert (ESPHome, intégrations rares)."
+  - question: "Peut-on changer de box plus tard ?"
+    answer: "Oui avec Zigbee ou Matter ; les appareils cloud-only sont plus difficiles à migrer."
 ---
+
 
 import ProductBox from '../../components/ProductBox.astro';
 import DomotiquePagesConnexes from '../../components/DomotiquePagesConnexes.astro';
@@ -17,6 +26,14 @@ Vous voulez automatiser votre maison, mais vous vous demandez s'il faut un boît
 Deux noms reviennent sans cesse : Home Assistant, un logiciel gratuit qui réunit tous vos appareils au même endroit, et Homey, un boîtier du commerce prêt à l'emploi. Vous croiserez aussi Zigbee, une radio économe en énergie utilisée par les capteurs à pile, et Matter, un langage commun que comprennent de plus en plus de marques.
 
 À la fin de cette page, vous saurez quelle solution correspond à votre projet, combien il faut prévoir pour démarrer, et quels pièges éviter. Il n'existe pas de « meilleure » box pour tout le monde : il y a celle qui convient à votre objectif, à votre logement et à votre goût pour le bricolage.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Choix de <strong>box domotique</strong> selon l’objectif : <strong>Home Assistant</strong> (local, évolutif), <strong>Homey</strong> (prêt à l’emploi), <strong>Jeedom</strong> ou démarrage <strong>sans hub</strong> en Wi-Fi.</p>
+</div><div class="ans-i"><img src="/images/debutant/smart-home-control.webp" alt="Quelle box domotique pour débuter" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="gt-points-title">Les points à vérifier</h2><ul><li>Objectif chauffage vs éclairage</li><li>Budget matériel + protocoles</li><li>Vérifier compatibilité avant achat</li></ul></section>
 
 ![Une main touche une tablette fixée sur le mur d'une cuisine, qui affiche une température de 21,5 degrés](/images/debutant/smart-home-control.webp)
 
@@ -181,22 +198,8 @@ Pour la suite, passez aux [premiers appareils à acheter](/domotique/premiers-ap
 
 <ParcoursDebutantNav lang="fr" frSlug="quelle-box-domotique-choisir-debutant" position="bottom" />
 
-## FAQ
-
-**Home Assistant est-il gratuit ?**
-Le logiciel Home Assistant est gratuit. Le matériel (boîtier Green ou Raspberry Pi, clé Zigbee) se paie à part. Un abonnement optionnel, appelé Nabu Casa, facilite l'accès à distance, mais rien ne vous oblige à le prendre pour un usage entièrement chez vous.
-
-**Homey remplace-t-il Home Assistant ?**
-Pour beaucoup d'usages à la maison, oui au quotidien. Home Assistant reste plus ouvert pour le bricolage, ESPHome et les intégrations rares. Le plus fiable : comparez votre liste d'appareils avec le catalogue d'applications Homey et avec la liste des intégrations de Home Assistant.
-
-**Puis-je changer de box plus tard ?**
-Oui, surtout si vous avez choisi des appareils qui parlent des langues ouvertes comme Zigbee ou Matter. Les appareils qui dépendent entièrement des serveurs de leur marque sont plus difficiles à migrer. Le [tableau de compatibilité](/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/) vous aide à vérifier cela avant l'achat.
-
-**SmartThings est-il adapté en Europe ?**
-Des hubs et des appareils sont vendus selon les pays, et Matter améliore la compatibilité. Vérifiez la disponibilité chez vous, le type de prise ou de tension, et ce qui continue de fonctionner sans Internet.
-
-**Faut-il un écran ou un haut-parleur dès le début ?**
-Non. Une box ou un Raspberry Pi plus une clé Zigbee suffisent pour les premières automations. Écran mural et assistant vocal peuvent s’ajouter plus tard, une fois le cerveau choisi.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Croisez votre liste d’appareils avec le <a href="/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/">tableau de compatibilité</a> avant d’acheter le hub.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">HA gratuit ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Logiciel oui, matériel non.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Homey vs HA ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Simplicité vs ouverture.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Migration ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Zigbee/Matter facilitent.</p></div></details></div></section>
 
 ---
 

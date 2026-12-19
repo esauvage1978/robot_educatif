@@ -5,20 +5,34 @@ description: "mBot-Programmierung für eine Unterrichtsstunde: Minutenplan, 7 Au
 updated: "31. Oktober 2026"
 faqSchema:
   - question: "Wie lange dauert ein mBot-Programm im Workshop?"
-    answer: "Planen Sie 45 bis 60 Minuten pro Herausforderung: 5 Min. Ziel, 30 Min. Programmieren und Testen, 10 Min. Robustheit, 5 Min. Demo."
-  - question: "Was kann man in einer Stunde auf dem mBot programmieren?"
-    answer: "Kurze Herausforderungen: eine LED-Ampel, ein Ultraschall-Radar, einen Einbruchszähler, einen Parcours mit festen Zeiten oder ein Mini-Szenario auf der LED-Matrix."
+    answer: "Planen Sie 45 bis 60 Minuten: 5 Min. Ziel, 30 Min. Code und Test, 10 Min. Robustheit, 5 Min. Demo."
+  - question: "Was kann man in einer Stunde programmieren?"
+    answer: "LED-Ampel, Ultraschall-Radar, Einbruchszähler, Parcours mit festen Zeiten oder Mini-Szenario auf der Matrix."
+  - question: "Welche Voraussetzungen?"
+    answer: "mBlock installiert, Roboter geladen, erste Schritte in mBlock erledigt — USB vor der Sitzung testen."
+heroImage: "/images/lot1/mbot-premier-hero.webp"
 ---
 
 Sie suchen **mBot-Programmierung** (der mit Blöcken programmierbare Lernroboter von Makeblock), die in **eine Stunde** Unterricht, AG oder Nachmittag zu Hause passt? Diese Seite liefert zuerst die **Methode** (Minutenplan), dann eine **Liste von Herausforderungen**, die sofort starten können, mit Links zu den Schritt-für-Schritt-Tutorials der Website.
 
-> **Direkte Antwort (Oktober 2026)** — Planen Sie **45–60 Minuten** pro Herausforderung: 5 Min. Ziel, 30 Min. Code/Test, 10 Min. Robustheit, 5 Min. Demo. Schnelle Ideen: [LED](/de/mbot-aktivitaet-leds-blinken/), [Ultraschall](/de/mbot-aktivitaet-entfernung-messen/), [Einbruch](/de/mbot-aktivitaet-einbruchmelder/). Installieren Sie [mBlock 5](/de/mblock-5-installieren-windows/) vor der Sitzung.
+Voraussetzung: **mBlock** installiert, Roboter **geladen** (oder Batterien in Ordnung), [erste Schritte in mBlock](/de/erste-schritte-mblock-5/) erledigt.
 
-Voraussetzung: **mBlock** installiert, Roboter **geladen** (oder Batterien in Ordnung), [erste Schritte in mBlock](/de/erste-schritte-mblock-5/) erledigt. Einige Kauf-Links stehen **nach** den Herausforderungen; es sind Affiliate-Links (Provision möglich). Prüfen Sie den Tagespreis auf Amazon.de.
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p><strong>45–60 Minuten</strong> pro Challenge: Minutenplan, dann 7 Ideen (LED, Radar, Einbruch, Parcours) mit Links zu Schritt-für-Schritt-Tutorials.</p>
+</div><div class="ans-i"><img src="/images/lot1/mbot-premier-hero.webp" alt="mBot Einstunden-Workshop" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
-![Makeblock mBot von schräg vorn, bereit für eine Einstunden-Herausforderung](/images/lot1/mbot-premier-hero.webp)
+<section class="gt-points">
+<h2 id="gt-points-title">Zu prüfen</h2>
+<ul>
+<li>Ein klares Erfolgskriterium</li>
+<li>2-Minuten-Demo am Ende</li>
+<li>USB/Bluetooth vor der Stunde</li>
+</ul>
+</section>
 
-*Der klassische mBot — ideal für kurze Block-Challenges in Scratch / mBlock. Produktfoto für diesen Artikel.*
 
 ## 1. Die Stunde aufteilen (eine Methode, die funktioniert)
 
@@ -81,14 +95,12 @@ Wenn Methode und Ideen klar sind, hier das gängigste Material für diese Worksh
 - Die **Abschlussdemo** vergessen: Sie verankert das Lernen.
 - 40 Minuten mit USB-Kabel oder Bluetooth verlieren: Testen Sie die Verbindung **vor** der Sitzung ([mBlock-Bluetooth-Probleme lösen](/de/mblock-bluetooth-probleme/), falls nötig).
 
-## Amazon-Links (Affiliate)
-
-- [Makeblock mBot](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21)
-
-*Amazon-Partner — Provision bei berechtigten Käufen möglich, ohne Mehrkosten für Sie.*
 
 **Tipp.** Beenden Sie immer mit einer **2-Minuten-Demo** vor jemandem: Das festigt das Ziel und verhindert, das Programm zu überkomplizieren.
 
 **Weiterlesen**: [bester Lernroboter 2026](/de/bester-lernroboter-2026/) · [Kaufberater](/de/kaufberater/).
 
 *Autor: Emmanuel Sauvage · aktualisiert am 31. Oktober 2026.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Eine einzige fertige Funktion pro Stunde schlägt ein zu breites Ziel — die Demo verankert das Lernen.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wie lange dauert ein mBot-Programm im Workshop?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Planen Sie 45 bis 60 Minuten: 5 Min. Ziel, 30 Min. Code und Test, 10 Min. Robustheit, 5 Min. Demo.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Was kann man in einer Stunde programmieren?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>LED-Ampel, Ultraschall-Radar, Einbruchszähler, Parcours mit festen Zeiten oder Mini-Szenario auf der Matrix.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Welche Voraussetzungen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>mBlock installiert, Roboter geladen, erste Schritte in mBlock erledigt — USB vor der Sitzung testen.</p></div></details></div></section>

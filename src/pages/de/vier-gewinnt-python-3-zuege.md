@@ -3,9 +3,34 @@ layout: ../../layouts/DePost.astro
 title: "Vier gewinnt in Python, Kapitel 3: Spalten und Züge"
 description: "Eine Spalte von 1 bis 7 einlesen, eine ungültige Eingabe ablehnen und nur nach einem echten Wurf den Spieler wechseln."
 updated: "11 November 2026"
+heroImage: "/images/lot10/puissance4-ch1-terminal-output.webp"
+faqSchema:
+  - question: "Warum Französisch in der Ausgabe?"
+    answer: "Dieselbe Skriptdatei wie auf der FR-Seite — Erklärung hier auf Deutsch."
+  - question: "Wann wechselt der Spieler?"
+    answer: "Nur wenn jouer_colonne True liefert — volle Spalte = gleicher Spieler."
+  - question: "Gewinn in diesem Kapitel?"
+    answer: "Nein — Siegmeldung kommt in Kapitel 4."
 ---
 
 Die herunterladbare Datei ist dieselbe wie auf der französischen Seite, deshalb bleiben die Meldungen auf Französisch.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p>Kapitel <strong>3/6</strong>: Spalte 1–7 einlesen, ungültige Eingaben ablehnen, J1/J2 nur nach gültigem Wurf wechseln — noch ohne Siegprüfung.</p>
+</div><div class="ans-i"><img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="Vier gewinnt Python Kapitel 3" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points">
+<h2 id="gt-points-title">Zu prüfen</h2>
+<ul>
+<li>4 dann 4: X unten, O darüber</li>
+<li>abc darf nicht abstürzen</li>
+<li>puissance4_chapitre_03.py herunterladen</li>
+</ul>
+</section>
+
 
 Das Brett kann einen Stein aufnehmen. Dieses Kapitel fragt einen Menschen nach der Spalte und wechselt zwischen X und O. Es erkennt noch keinen Sieg. Das ist Kapitel 4.
 
@@ -115,3 +140,5 @@ if __name__ == "__main__":
 
 [Kapitel 4 — vier in einer Reihe erkennen](/de/vier-gewinnt-python-4-vier-in-einer-reihe/).
 
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Weiter mit Kapitel 4, sobald Spaltenwahl und Alternance stabil laufen.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Warum Französisch in der Ausgabe?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Dieselbe Skriptdatei wie auf der FR-Seite — Erklärung hier auf Deutsch.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wann wechselt der Spieler?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nur wenn jouer_colonne True liefert — volle Spalte = gleicher Spieler.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Gewinn in diesem Kapitel?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein — Siegmeldung kommt in Kapitel 4.</p></div></details></div></section>

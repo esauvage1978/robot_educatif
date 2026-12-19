@@ -3,9 +3,34 @@ layout: ../../../layouts/DePost.astro
 title: ESPHome in Home Assistant installieren
 description: "ESPHome Device Builder: Add-on, secrets.yaml, Schlüssel, erstes ESP32-C6 und Einbindung in Home Assistant. Material, GPIO-Plan, ESPHome-YAML und Home Assis"
 updated: "30. Oktober 2026"
+heroImage: "/images/products/esp32-c6-devkitc.webp"
+faqSchema:
+  - question: "ESPHome ohne Home Assistant OS?"
+    answer: "Bei Container oder Core: pip oder Docker, Dashboard auf Port 6052 (Methode B)."
+  - question: "Warum secrets.yaml?"
+    answer: "WLAN, OTA und API-Schlüssel bleiben außerhalb der geteilten Geräte-YAML."
+  - question: "Erstes Flashen per USB?"
+    answer: "Ja — danach Updates per OTA ohne Kabel möglich."
 ---
 
 **ESPHome** ist eine Software, die aus einer ESP32-Platine, einer kleinen Elektronikplatine mit WLAN, ein Smart-Home-Gerät macht: Sie beschreiben in einer einfachen Konfigurationsdatei namens YAML, was die Platine tun soll, und ESPHome erzeugt daraus das Programm der Platine, ohne dass Sie Code schreiben. In Home Assistant, der freien Software, die Ihre vernetzten Geräte vereint, liefert das Add-on **ESPHome Device Builder** den Editor, den Compiler (das Werkzeug, das das Programm erstellt) und das Update-Werkzeug. Einmal installiert, dient es allen Ihren ESP32-Projekten.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p><strong>ESPHome Device Builder</strong> als Add-on (OS) oder pip/Docker: <code>secrets.yaml</code>, erstes Gerät, Validieren — ca. <strong>20 Min.</strong></p>
+</div><div class="ans-i"><img src="/images/products/esp32-c6-devkitc.webp" alt="ESPHome in Home Assistant installieren" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points">
+<h2 id="gt-points-title">Zu prüfen</h2>
+<ul>
+<li>Nur 2,4-GHz-WLAN</li>
+<li>api_encryption_key in secrets</li>
+<li>Installationstyp unter System → Info</li>
+</ul>
+</section>
+
 
 **Erwartetes Ergebnis:** ESPHome in der Seitenleiste, eine `secrets.yaml`-Datei und ein erstes, flashbereites Gerät. **Dauer:** 20 Minuten. **Schwierigkeit:** Einsteiger.
 
@@ -102,20 +127,6 @@ Das erste Flashen läuft per USB-Kabel: Folgen Sie [ESP32 mit ESPHome flashen](/
 Weiter: ein [ESP32-Projekt](/de/smart-home/esp32-smart-home-projektideen/) wählen und die [GPIO-Grundlagen der Verkabelung](/de/smart-home/esp32-verkabelung-gpio-grundlagen/) prüfen.
 
 <small>Aktualisiert am 30. Oktober 2026. Quellen: [ESPHome-Dokumentation](https://esphome.io/) und [Home-Assistant-Dokumentation](https://www.home-assistant.io/). Menünamen in Ihrer Version prüfen.</small>
-## FAQ
 
-### Wo installiere ich ESPHome, wenn ich kein Home Assistant OS habe?
-
-Bei Container oder Core installieren Sie ESPHome separat (pip oder Docker) und öffnen das Dashboard auf Port 6052 (Methode B dieser Anleitung).
-
-### Warum ist secrets.yaml Pflicht?
-
-Die Datei hält WLAN-Zugangsdaten, OTA und den verschlüsselten API-Schlüssel aus den Gerätedateien heraus, die Sie teilen oder versionieren.
-
-### Welches Board für ein erstes ESPHome-Projekt?
-
-ESP32-C6 DevKitC-1: WLAN 2,4 GHz, USB-C, bei ESPHome gut dokumentiert.
-
-### Muss das erste Flashen per USB erfolgen?
-
-Ja. Das erste Programm wird per USB-Kabel installiert. Sobald das Gerät in Home Assistant übernommen ist, können spätere Updates per OTA ohne Kabel erfolgen.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Nach der Installation direkt ein ESP32-Projekt wählen und GPIO-Grundlagen lesen.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">ESPHome ohne Home Assistant OS?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Bei Container oder Core: pip oder Docker, Dashboard auf Port 6052 (Methode B).</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Warum secrets.yaml?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>WLAN, OTA und API-Schlüssel bleiben außerhalb der geteilten Geräte-YAML.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Erstes Flashen per USB?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ja — danach Updates per OTA ohne Kabel möglich.</p></div></details></div></section>

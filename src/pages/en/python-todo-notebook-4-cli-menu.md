@@ -3,6 +3,7 @@ layout: ../../layouts/EnPost.astro
 title: "Python todo notebook (4/6): the command-line menu"
 description: "A while-loop menu for the todo notebook: list, add, toggle and delete by id, and turn a typed id into an int without crashing when the input is letters."
 updated: "29 March 2026"
+heroImage: "/images/illustrations/python-carnet-todo-4-menu-cli.webp"
 faqSchema:
   - question: "What happens if you type letters where an id is expected?"
     answer: "int() raises ValueError. The menu prints that the id is invalid and continues the loop, so the notebook is left unchanged."
@@ -13,6 +14,14 @@ faqSchema:
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
 The [model](/en/python-todo-notebook-3-data-model/) is ready. You need a clear text **interface** that calls the right functions and **shows** what they return. Turning typed text into a number is the same idea as in [types and input](/en/python-types-and-input/).
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>A <strong>while</strong> loop drives choices <strong>1–5</strong>: list, add, toggle or delete by <code>id</code>, with <code>int(input)</code> wrapped in <code>try/except</code>.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-carnet-todo-4-menu-cli.webp" alt="Python todo notebook command-line menu" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="gt-points-title">Things to check</h2><ul><li>Catch ValueError on bad ids</li><li>Quit with option 5 without crashing</li><li>Wire chapter 3 helpers from the menu</li></ul></section>
 
 ## 1. Show the list
 
@@ -82,6 +91,5 @@ def boucle(data, chemin):
 
 [Part 5 — When to save: after each action, or on the way out](/en/python-todo-notebook-5-persistence/).
 
-## On Amazon
-
-A book search for Python exercises: Check today's price on Amazon.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Test invalid ids, empty titles and quit before <a href="/en/python-todo-notebook-5-persistence/">chapter 5</a> wires JSON saving.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Letters for an id?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Catch ValueError and ask again.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Saving here?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — that is chapter 5.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Menu options?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Five choices in a while loop.</p></div></details></div></section>

@@ -6,6 +6,7 @@ updatedDate: 2026-12-03
 category: "esp32"
 products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 7
+heroImage: "/images/products/esp32-c6-devkitc.webp"
 faqSchema:
   - question: "Où installer ESPHome si je n'ai pas Home Assistant OS ?"
     answer: "Sur Container ou Core, installez ESPHome séparément (pip ou Docker) puis ouvrez le tableau de bord sur le port 6052."
@@ -13,13 +14,19 @@ faqSchema:
     answer: "Il garde Wi-Fi, OTA et clé API chiffrée hors des fichiers d'appareils que vous partagez ou versionnez."
   - question: "Quelle carte pour un premier projet ESPHome ?"
     answer: "ESP32-C6 DevKitC-1 : Wi-Fi 2,4 GHz, USB-C, bien documentée sur ESPHome et dans nos tutoriels GPIO."
-  - question: "Le premier flash doit-il se faire en USB ?"
-    answer: "Oui. Le premier programme s'installe par câble USB. Une fois l'appareil adopté dans Home Assistant, les mises à jour suivantes peuvent se faire en OTA, sans câble."
 ---
 
 import ProductBox from '../../components/ProductBox.astro';
 
 Ce guide décrit un **projet ESPHome** complet dans **Home Assistant** : installer l’outil, sécuriser les secrets, préparer une carte **ESP32** et l’adopter dans HA.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Installez le complément <strong>ESPHome Device Builder</strong> dans Home Assistant, créez <code>secrets.yaml</code>, puis un premier appareil ESP32 prêt au flash USB.</p>
+</div><div class="ans-i"><img src="/images/products/esp32-c6-devkitc.webp" alt="Installer ESPHome dans Home Assistant" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="gt-points-title">Les points à vérifier</h2><ul><li>Type d’installation HA (OS vs Container)</li><li>Clé api_encryption_key pour adoption</li><li>Premier flash par USB</li></ul></section>
 
 **ESPHome** est un logiciel qui transforme une carte ESP32, une petite carte électronique équipée du Wi-Fi, en appareil domotique : vous décrivez ce que la carte doit faire dans un simple fichier de configuration appelé YAML, et ESPHome en fait le programme de la carte, sans que vous ayez à écrire de code. Dans Home Assistant, le logiciel libre qui réunit vos appareils connectés, le module complémentaire **ESPHome Device Builder** fournit l'éditeur, le compilateur (l'outil qui fabrique le programme) et l'outil de mise à jour. Une fois installé, il sert à tous vos projets ESP32.
 
@@ -136,26 +143,6 @@ Le premier flash se fait par câble USB : suivez [flasher un ESP32 avec ESPHome]
 
 Suite : choisissez un [projet ESP32](/domotique/projets-esp32-domotique/) et vérifiez les bases du [câblage GPIO](/domotique/bases-cablage-esp32-gpio/).
 
-## FAQ
-
-### Où installer ESPHome si je n'ai pas Home Assistant OS ?
-
-Sur Container ou Core, installez ESPHome séparément (pip ou Docker) puis ouvrez le tableau de bord sur le port 6052.
-
-### Pourquoi secrets.yaml est-il obligatoire ?
-
-Il garde Wi-Fi, OTA et clé API chiffrée hors des fichiers d'appareils que vous partagez ou versionnez.
-
-### Quelle carte pour un premier projet ESPHome ?
-
-ESP32-C6 DevKitC-1 : Wi-Fi 2,4 GHz, USB-C, bien documentée sur ESPHome et dans nos tutoriels GPIO.
-
-### Le premier flash doit-il se faire en USB ?
-
-Oui. Le premier programme s'installe par câble USB. Une fois l'appareil adopté dans Home Assistant, les mises à jour suivantes peuvent se faire en OTA, sans câble.
-
-### ESPHome fonctionne-t-il avec un ESP32 déjà flashé en Tasmota ?
-
-Oui, en le reflashant par USB avec un firmware ESPHome. Sauvegardez d’abord vos réglages Tasmota : le passage écrase le firmware existant.
-
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Validez le tableau de bord ESPHome et un YAML avant le <a href="/domotique/flasher-code-esp32-esphome/">premier flash USB</a>.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Sans HA OS ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESPHome pip/Docker port 6052.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">secrets.yaml ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Wi-Fi et clés hors Git.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Quelle carte ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESP32-C6 DevKitC-1.</p></div></details></div></section>
 <small>Mis à jour le 3 décembre 2026. Sources : [documentation ESPHome](https://esphome.io/) et [documentation Home Assistant](https://www.home-assistant.io/). Vérifiez les noms de menus sur votre version.</small>

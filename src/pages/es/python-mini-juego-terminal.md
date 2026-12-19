@@ -4,27 +4,43 @@ title: "Juego Python en terminal: mayor o menor (mini-proyecto)"
 description: "Crear un juego Python « mayor o menor » en la terminal: random, while, input, try/except. Código completo, pruebas y variantes."
 updated: "31 de octubre de 2026"
 faqSchema:
-  - question: "¿Cómo hacer un juego en Python para principiantes?"
-    answer: "Basta un juego « mayor o menor » en la terminal: random.randint para el secreto, input para los intentos, while para repetir, try/except para entradas inválidas."
-  - question: "¿Hace falta un robot para este tutorial de Python?"
-    answer: "No. Este mini-proyecto se juega solo en la terminal. Basta un ordenador con Python 3."
+  - question: "¿Cómo crear un juego simple en Python?"
+    answer: "Adivina el número: random, input, while y try/except — solo terminal."
+  - question: "¿Hace falta un robot?"
+    answer: "No — basta Python 3 en el PC."
+  - question: "¿Qué lección es?"
+    answer: "Lección 10 de la serie Python."
+heroImage: "/images/lot2/python-plus-ou-moins-terminal.webp"
 ---
 
 ¿Quieres un **juego en Python** sencillo, jugable al momento en la **terminal** (la ventana de texto donde lanzas `python`)? Este mini-proyecto « mayor o menor » repasa **`input`**, **`int`**, **`while`**, **`if` / `elif` / `else`**, **`random`** y **`try` / `except`** ([gestión de errores con try/except](/python-erreurs-debogage/)).
 
 Guarda el script como `mayor_menor.py` y ejecuta:
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p><strong>Mayor o menor</strong> (1–100) con <code>random</code>, <code>while</code> y <code>try/except</code> — guarda <code>mayor_menor.py</code> y ejecuta <code>python mayor_menor.py</code>.</p>
+</div><div class="ans-i"><img src="/images/lot2/python-plus-ou-moins-terminal.webp" alt="Mini-juego Python en terminal" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points">
+<h2 id="gt-points-title">Lista de comprobación</h2>
+<ul>
+<li>Capturar ValueError con abc</li>
+<li>Probar el contador de intentos</li>
+<li>Guardar el script en un .py</li>
+</ul>
+</section>
+
+
 ```bash
 python mayor_menor.py
 ```
 
-![Ejemplo de partida en la terminal: propuestas 50 y 75, abc rechazado, victoria en 3 intentos](/images/lot2/python-plus-ou-moins-terminal.webp)
-
-*Sesión de ejemplo en la terminal: el programa pide un número, responde demasiado bajo / demasiado alto, rechaza `abc` y anuncia la victoria en 3 intentos.*
 
 **Recorrido.** Es la **lección 10** de la serie Python. Si lo necesitas, revisa [tipos y entrada](/es/python-tipos-y-entrada/) o [pathlib](/es/python-pathlib/). Visión completa: [curso de Python](/programmation/python/).
 
-Algunos enlaces a libros más abajo son de afiliados. Comprueba el precio del día en la ficha.
 
 ## 1. Reglas del juego
 
@@ -95,9 +111,7 @@ Tu número (1-100)? 62
 
 Más juegos de texto: [ahorcado](/programmation/pendu/), [batalla naval](/programmation/bataille-navale/), [cuatro en raya](/programmation/puissance-4/). Vuelve al [curso de Python](/programmation/python/).
 
-Libros de ejercicios (enlaces de afiliado — Amazon.es):
-
-- Proyectos Python juegos
-- Aprender Python 3 con ejercicios
-
 *Autor: Emmanuel Sauvage · actualizado el 31 de octubre de 2026.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Repasa input, bucles y errores antes de juegos de texto más largos.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Cómo crear un juego simple en Python?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Adivina el número: random, input, while y try/except — solo terminal.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Hace falta un robot?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — basta Python 3 en el PC.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Qué lección es?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Lección 10 de la serie Python.</p></div></details></div></section>

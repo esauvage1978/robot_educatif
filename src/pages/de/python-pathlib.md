@@ -3,11 +3,34 @@ layout: ../../layouts/DePost.astro
 title: "Python pathlib: Pfade und Dateien (Path, UTF-8, glob)"
 description: "pathlib-Tutorial in Python: Path-Objekt, portable Pfade, UTF-8-Dateien und glob. Zwanzig Übungen, ganz ohne Roboter, nur mit Dateien auf dem Rechner."
 updated: "31. Oktober 2026"
+heroImage: "/images/illustrations/python-inter-pathlib.webp"
+faqSchema:
+  - question: "Warum pathlib statt os.path?"
+    answer: "Path verbindet Pfad und Operationen in einem Objekt — klarer unter Windows und Linux."
+  - question: "Wie öffne ich eine Datei in UTF-8?"
+    answer: "read_text und write_text immer mit encoding=utf-8, sonst Unicode-Fallen."
+  - question: "Braucht man dafür einen Roboter?"
+    answer: "Nein — nur Python 3 und Textdateien auf dem Rechner."
 ---
 
-Einige Links auf dieser Seite sind Affiliate-Links. Beim Kauf darüber kann eine Provision anfallen — ohne Mehrkosten für Sie.
 
 Pfade als **einfache Zeichenketten** zu behandeln (`"folder" + "\\" + "file.txt"`) führt schnell zu Fehlern: **Windows**-Trenner (`\`) vs **POSIX** (`/`), double slashes, mehrdeutige **relative** Pfade je nach aktuellem Verzeichnis, und vergessene **Kodierung** beim Lesen. Das Modul **`pathlib`** (Standardbibliothek, stabil seit Python 3.4+) liefert **`Path`**-Objekte, die einen Pfad **abstrakt repräsentieren** und ihn bei Bedarf korrekt für das System **ausgeben**.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p><strong>pathlib.Path</strong> statt String-Pfaden: mit <code>/</code> zusammensetzen, <code>read_text</code>/<code>write_text</code> in UTF-8, <code>glob</code> für Muster.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-inter-pathlib.webp" alt="Python pathlib Tutorial" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points">
+<h2 id="gt-points-title">Zu prüfen</h2>
+<ul>
+<li>encoding=utf-8 immer setzen</li>
+<li>Operator / statt join</li>
+<li>glob in Tests isolieren</li>
+</ul>
+</section>
 
 Ein **`Path`** lässt sich mit dem Operator **`/`** (überladen) **zusammensetzen**, ein Verzeichnis auflisten, **Datei** vs **Ordner** prüfen und **Text** in einer Zeile lesen oder schreiben. Das ist der **empfohlene** Weg für **neuen Code**; das ältere Modul **`os.path`** bleibt in Legacy-Code lesbar, aber **`pathlib`** vereinheitlicht die API und verbessert die **Lesbarkeit**.
 
@@ -294,30 +317,9 @@ Nächster Schritt: [Klassen und OOP](/python-inter-poo-classes/) — Daten und V
 
 Lege einen Ordner `sensor_logs/` an, schreibe drei `.txt`-Dateien mit `Path.write_text(..., encoding="utf-8")`, liste sie mit `Path("sensor_logs").glob("*.txt")` und gib die Zeilenzahl aus.
 
-Übungsbücher (Partnerlinks):
 
-- Python pathlib / Dateien
-
-## FAQ
-
-### Warum pathlib und nicht `os.path`?
-
-`Path` verbindet den Pfad und die Operationen in einem Objekt: existiert, liest, schreibt, durchläuft. Der Code bleibt klarer und läuft unter Windows wie unter Linux.
-
-### Wie öffne ich eine Datei in UTF-8?
-
-Mit `Path("daten.txt").read_text(encoding="utf-8")` und `write_text(..., encoding="utf-8")`. Die Kodierung gehört immer dazu, sonst gibt es böse Überraschungen.
-
-### Was macht `glob`?
-
-Es listet Dateien zu einem Muster, etwa `Path("logs").glob("*.txt")`. So durchläuft man typischerweise einen Ordner mit Sensordaten oder Kopien.
-
-### Braucht man dafür einen Roboter?
-
-Nein. Ein Python-Interpreter und ein paar Textdateien reichen. Derselbe Code dient später auch für Logs eines Roboters oder eines ESP32.
-
-### Wie geht es weiter?
-
-Mit [Klassen und OOP](/python-inter-poo-classes/), um Daten und Verhalten zu strukturieren, wenn Dateien allein nicht mehr genügen.
 
 *Autor: Emmanuel Sauvage · Stand 31. Oktober 2026.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Die zwanzig Übungen unten festigen Path — danach passt pathlib zum Todo-Notebook und ESP-Logs.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Warum pathlib statt os.path?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Path verbindet Pfad und Operationen in einem Objekt — klarer unter Windows und Linux.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wie öffne ich eine Datei in UTF-8?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>read_text und write_text immer mit encoding=utf-8, sonst Unicode-Fallen.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Braucht man dafür einen Roboter?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein — nur Python 3 und Textdateien auf dem Rechner.</p></div></details></div></section>

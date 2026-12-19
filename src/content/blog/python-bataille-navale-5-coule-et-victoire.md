@@ -4,7 +4,14 @@ description: "Détecter un navire coulé et la victoire : parcourir la flotte, c
 shareDescription: "Parcourir la flotte pour savoir si un navire est entièrement touché ; tester si tous les navires sont coulés."
 pubDate: 2026-03-29
 updatedDate: 2026-11-03
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
+heroImage: "../../assets/blog-heroes/python-boucles-for-while.webp"
+faqSchema:
+  - question: "Quelle différence entre touché et coulé ?"
+    answer: "Touché : une case du navire est X. Coulé : toutes les cases de ce navire sont X sur la grille défense."
+  - question: "Dois-je parcourir toute la flotte à chaque tir ?"
+    answer: "Pour cinq petits navires, oui — lisible. Plus tard un compteur par navire suffit."
+  - question: "Qui gagne quand tous_coules est vrai ?"
+    answer: "L’adversaire qui a tiré : votre flotte est entièrement détruite."
 series: Bataille navale
 seriesOrder: 5
 tags: ["Python", "Programmation", "Projet"]
@@ -27,7 +34,18 @@ categories:
 
 Après un tir **touché**, il faut savoir si le navire est **coulé** (toutes ses cases sont `X` sur la grille défense) et si la **flotte entière** est détruite.
 
-![Grille avec un navire coulé et message de victoire](/images/illustrations/python-bataille-navale-5-coule-et-victoire.webp)
+![Grille
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Après un tir <strong>touché</strong>, <code>navire_coule</code> vérifie toutes les cases du navire ; <code>tous_coules</code> termine la partie quand chaque navire de la flotte est coulé.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-bataille-navale-5-coule-et-victoire.webp" alt="Bataille navale : navire coulé et victoire" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="gt-points-title">Les points à vérifier</h2><ul><li>navire_contenant après un touché</li><li>Toutes les cases X pour coulé</li><li>tous_coules sur la flotte défense</li></ul></section>
+
+![Grille
+ avec un navire coulé et message de victoire](/images/illustrations/python-bataille-navale-5-coule-et-victoire.webp)
 
 <p class="image-credit">Crédit : illustration du site — navire coulé sur grille océan</p>
 
@@ -101,12 +119,6 @@ Pour éviter de parcourir toute la flotte à chaque tir, tu peux maintenir un **
 ## Suite
 
 [Partie 6 — Assembler la boucle de jeu (2 joueurs ou IA)](/python-bataille-navale-6-jeu-complet/) · [Hub bataille navale](/programmation/bataille-navale/) · [Parcours Python](/programmation/python/)
-
-## FAQ
-
-- **Quelle différence entre touché et coulé ?** **Touché** = une case du navire est `X` ; **coulé** = toutes les cases de ce navire sont `X`.
-- **Dois-je parcourir toute la flotte à chaque tir ?** Pour 5 petits navires, oui — c’est lisible. Plus tard, un compteur par navire suffit.
-- **Qui gagne quand `tous_coules` est vrai ?** L’**adversaire** qui a tiré : votre flotte est entièrement détruite.
 
 ## Script complet du chapitre
 
@@ -302,4 +314,6 @@ if __name__ == "__main__":
 - [Hub programmation](/programmation/)
 - [Robots programmables Python](/robot-programmable-python/) (guide achat, hors série console)
 
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Validez <code>navire_coule</code> à la main sur un torpilleur de deux cases avant la <a href="/python-bataille-navale-6-jeu-complet/">partie 6</a>.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Touché vs coulé ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Une case X vs tout le navire.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Parcourir la flotte ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>OK pour cinq navires.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">tous_coules ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Victoire adverse.</p></div></details></div></section>
 <p class="affiliate-footer">Liens partenaires (sidebar série) : <a href="/go/az-fr-1aa86e758c/">mBot2</a> · <a href="/go/az-fr-7dc730fd5d/">Raspberry Pi 5</a> · <a href="/go/az-fr-051fc1178c/">CyberPi</a></p>

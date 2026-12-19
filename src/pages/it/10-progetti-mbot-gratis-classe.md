@@ -3,17 +3,39 @@ layout: ../../layouts/ItPost.astro
 title: "10 progetti mBot gratis per la classe (schede PDF + soluzioni)"
 description: "10 attività mBot progressive per primaria e inizio secondaria: durata, competenze e sfida per ogni sessione, schede alunni e soluzioni mBlock in PDF da scaricare gratis."
 updated: "30 ottobre 2026"
+heroImage: "/images/illustrations/10-projets-mbot-gratuits-classe-faciles.webp"
+faqSchema:
+  - question: "Quanto tempo per tutti e 10?"
+    answer: "Tra 4 e 6 sessioni da 45 min; almeno 2 per i primi 3 progetti."
+  - question: "Un mBot per alunno?"
+    answer: "No — 1 mBot ogni 2–3 alunni; per 24 alunni bastano circa 8 robot."
+  - question: "I PDF sono gratuiti?"
+    answer: "Sì, 100 % gratis per download e stampa in classe."
 ---
 
-Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite essi, potremmo ricevere una commissione senza costi aggiuntivi. Controlla il prezzo del giorno su Amazon.it prima di acquistare.
 
 **Makeblock mBot** — circa 8–12 anni · blocchi Scratch e Arduino · montaggio circa 15 minuti · ideale per la classe. [Amazon.it](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21)
 
 > **Glossario**: **Live** = anteprima collegata al PC; **Carica** = programma scritto nella memoria del robot.
 
-> **Risposta diretta (ottobre 2026)** — Questa pagina raccoglie **10 attività mBot gratuite** per la classe o casa: **15–60 min** ciascuna, dal semplice movimento al rilevatore multi-sensore. Scarica i **PDF** (schede alunni + soluzioni mBlock) qui sotto; installa [mBlock 5](/it/installare-mblock-5-windows/) prima della sessione 1; prevedi **1 robot ogni 2–3 alunni** e batterie ricaricabili.
-
 Stai preparando una sequenza di robotica e cerchi **attività mBot pronte all’uso**? Ecco **10 progetti gratuiti e progressivi**, dal primissimo programma (far avanzare il robot) alle sfide con sensori (radar di retromarcia, seguilinea, rilevatore di intrusione). Ogni progetto indica **durata**, **competenze** e una **sfida** per i gruppi più veloci.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p><strong>10 attività mBot gratuite</strong> con PDF e soluzioni mBlock: 15–60 min — installa <a href="/it/installare-mblock-5-windows/">mBlock 5</a> prima della sessione 1.</p>
+</div><div class="ans-i"><img src="/images/illustrations/10-projets-mbot-gratuits-classe-faciles.webp" alt="10 progetti mBot per la classe" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points">
+<h2 id="gt-points-title">Da verificare</h2>
+<ul>
+<li>mBlock 5 prima della sessione 1</li>
+<li>1 robot ogni 2–3 alunni</li>
+<li>Scarica i PDF sotto</li>
+</ul>
+</section>
+
 
 Le schede alunni e le soluzioni sono **scaricabili in PDF**, pronte da stampare o proiettare.
 
@@ -267,38 +289,5 @@ Una volta consolidate le basi, proponi:
 
 **Da leggere anche**: [miglior robot programmabile](/it/miglior-robot-programmabile-per-bambini/) · [guida scuola (FR)](/robot-pedagogique-ecole/)
 
-## FAQ — 10 progetti mBot classe
-
-### Quanto tempo per i 10 progetti?
-
-Tra **4 e 6 sessioni da 45 minuti**, a seconda del livello e del tempo di presa in mano. Conta almeno **2 sessioni per i primi 3 progetti** (installazione, primi programmi).
-
-### Serve un mBot per alunno?
-
-No, **1 mBot ogni 2–3 alunni** è ideale. Favorisce la collaborazione e riduce i costi. Per una classe di 24, **8 robot** bastano.
-
-### Posso adattare i progetti per 6–7 anni?
-
-I progetti 1–3 sono accessibili dai 6–7 anni con accompagnamento forte. Per i più piccoli, privilegia robot **senza schermo** come il [Tale-Bot](/it/matatalab-tale-bot-robot-educativo/).
-
-### I PDF sono davvero gratis?
-
-Sì, **100% gratis**. Puoi scaricarli, stamparli e condividerli liberamente in ambito pedagogico. Nessuna iscrizione richiesta.
-
-### Cosa fare con un solo mBot per tutta la classe?
-
-Organizza **rotazioni**: mentre un gruppo programma il mBot, gli altri lavorano su:
-- la progettazione del programma **su carta**
-- sfide **Scratch** al computer (logica simile)
-- la redazione del **diario di bordo**
-
-### Queste attività funzionano con mBot2?
-
-Sì, tutti i progetti sono **compatibili con mBot e mBot2**. Il mBot2 offre anche sensori aggiuntivi che possono arricchire i progetti 5–10. Vedi [mBot vs mBot2](/it/mbot-vs-mbot2/).
-
----
-
-**In sintesi**: questi **10 progetti mBot gratis** formano una sequenza completa per scoprire la robotica in classe, dal semplice movimento ai sensori. Ogni attività prepara la successiva e apre la strada a progetti più ambiziosi.
-
-**Scarica i PDF** e parti dalla prossima sessione!
-
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Parti dal progetto 1 e segui la tabella in ordine.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Quanto tempo per tutti e 10?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Tra 4 e 6 sessioni da 45 min; almeno 2 per i primi 3 progetti.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Un mBot per alunno?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — 1 mBot ogni 2–3 alunni; per 24 alunni bastano circa 8 robot.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">I PDF sono gratuiti?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sì, 100 % gratis per download e stampa in classe.</p></div></details></div></section>

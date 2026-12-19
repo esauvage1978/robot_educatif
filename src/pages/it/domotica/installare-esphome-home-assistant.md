@@ -3,9 +3,34 @@ layout: ../../../layouts/ItPost.astro
 title: Installare ESPHome in Home Assistant
 description: "Installate ESPHome Device Builder: add-on, secrets.yaml, cifratura, primo ESP32-C6 e adozione in HA. Materiale, schema GPIO, YAML ESPHome e Home Assistant."
 updated: "30 ottobre 2026"
+heroImage: "/images/products/esp32-c6-devkitc.webp"
+faqSchema:
+  - question: "ESPHome senza Home Assistant OS?"
+    answer: "Su Container/Core: pip o Docker, porta 6052."
+  - question: "Perché secrets.yaml?"
+    answer: "Credenziali fuori dagli YAML condivisi."
+  - question: "Primo flash via USB?"
+    answer: "Sì — poi aggiornamenti OTA."
 ---
 
 **ESPHome** è un software che trasforma una scheda ESP32, una piccola scheda elettronica con Wi-Fi, in un dispositivo domotico: descrivete ciò che la scheda deve fare in un semplice file di configurazione chiamato YAML, ed ESPHome lo trasforma nel programma della scheda, senza che dobbiate scrivere codice. In Home Assistant, il software libero che riunisce i vostri dispositivi connessi, l’add-on **ESPHome Device Builder** fornisce l’editor, il compilatore (lo strumento che costruisce il programma) e lo strumento di aggiornamento. Una volta installato, serve a tutti i vostri progetti ESP32.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p>Add-on <strong>ESPHome Device Builder</strong>, <code>secrets.yaml</code> e primo dispositivo — circa <strong>20 min</strong>, principiante.</p>
+</div><div class="ans-i"><img src="/images/products/esp32-c6-devkitc.webp" alt="Installare ESPHome in Home Assistant" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points">
+<h2 id="gt-points-title">Da verificare</h2>
+<ul>
+<li>Wi-Fi 2,4 GHz</li>
+<li>Chiave API in secrets</li>
+<li>Tipo installazione in Impostazioni</li>
+</ul>
+</section>
+
 
 **Risultato atteso:** ESPHome aperto nella barra laterale, un file `secrets.yaml` e un primo dispositivo pronto da flashare. **Durata:** 20 minuti. **Difficoltà:** principiante.
 
@@ -102,20 +127,6 @@ Il primo flash avviene via cavo USB: seguite [flashare un ESP32 con ESPHome](/it
 Avanti: scegliete un [progetto ESP32](/it/domotica/progetti-esp32-domotica/) e rivedete le [basi del cablaggio GPIO](/it/domotica/basi-cablaggio-esp32-gpio/).
 
 <small>Aggiornato il 30 ottobre 2026. Fonti: [documentazione ESPHome](https://esphome.io/) e [documentazione Home Assistant](https://www.home-assistant.io/). Verificate i nomi dei menu sulla vostra versione.</small>
-## FAQ
 
-### Dove installare ESPHome se non ho Home Assistant OS?
-
-Su Container o Core, installate ESPHome separatamente (pip o Docker) e aprite la dashboard sulla porta 6052 (metodo B di questa guida).
-
-### Perché secrets.yaml è obbligatorio?
-
-Tiene Wi‑Fi, OTA e chiave API cifrata fuori dai file dei dispositivi che condividete o versionate.
-
-### Quale scheda per un primo progetto ESPHome?
-
-ESP32-C6 DevKitC-1: Wi‑Fi 2,4 GHz, USB-C, ben documentata su ESPHome.
-
-### Il primo flash deve avvenire via USB?
-
-Sì. Il primo programma si installa con il cavo USB. Una volta adottato il dispositivo in Home Assistant, gli aggiornamenti successivi possono avvenire via OTA, senza cavo.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Dopo l'installazione scegli un progetto ESP32 e ripassa il cablaggio GPIO.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">ESPHome senza Home Assistant OS?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Su Container/Core: pip o Docker, porta 6052.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Perché secrets.yaml?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Credenziali fuori dagli YAML condivisi.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Primo flash via USB?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sì — poi aggiornamenti OTA.</p></div></details></div></section>

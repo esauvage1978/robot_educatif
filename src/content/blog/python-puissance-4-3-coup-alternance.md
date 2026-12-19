@@ -3,7 +3,14 @@ title: "Puissance 4 en Python (3/6) — coup valide et alternance"
 description: "Console, input colonne 1-7, alternance X/O ; demo de plusieurs tours sans detection victoire ; .py telechargeable."
 pubDate: 2026-03-29
 updatedDate: 2026-11-04
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
+heroImage: "../../assets/lot10/puissance4-ch1-terminal-output.webp"
+faqSchema:
+  - question: "Pourquoi ne pas changer de joueur si la colonne est pleine ?"
+    answer: "Sinon l’adversaire perdrait un tour ; on redemande une colonne jouable."
+  - question: "input() renvoie une chaîne : pourquoi int() ?"
+    answer: "Python lit du texte ; int() convertit pour comparer à la plage 1–7 des colonnes."
+  - question: "Où est la détection de victoire ?"
+    answer: "Quatre jetons alignés : partie 4 du tutoriel Puissance 4."
 series: Puissance 4
 seriesOrder: 3
 tags: ["Python", "Programmation", "Projet"]
@@ -20,9 +27,16 @@ categories:
 ---
 Après [jouer_colonne](/python-puissance-4-2-affichage-gravite/) (chapitre 2), on lit une **colonne au clavier**, on valide, on joue, puis on **passe la main** à l’autre joueur. Ce chapitre ne détecte pas encore la victoire ([chapitre 4](/python-puissance-4-4-quatre-alignes/)).
 
-<nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/programmation/">Programmation</a> · <a href="/programmation/puissance-4/">Puissance 4</a> · Partie 3/6</nav>
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p><code>demander_colonne</code> lit une colonne 1–7 ; après un coup réussi dans <code>jouer_colonne</code>, basculez <code>joueur = J2 if joueur == J1 else J1</code> — pas de changement si colonne pleine.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-puissance-4-3-coup-alternance.webp" alt="Puissance 4 : alternance des joueurs" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="gt-points-title">Les points à vérifier</h2><ul><li>ValueError sur saisie non numérique</li><li>Alternance seulement si jouer_colonne True</li><li>Victoire en partie 4</li></ul></section>
 
-> **Réponse directe** — Pour **alterner X et O** au Puissance 4 en console : après un coup réussi dans `jouer_colonne`, basculez `joueur = J2 if joueur == J1 else J1` ; si la colonne est pleine, **ne changez pas** de joueur. Hub série : [Puissance 4](/programmation/puissance-4/) · chapitre 1 : [cahier des charges](/python-puissance-4-1-cahier-grille/) · chapitre 2 : [gravité](/python-puissance-4-2-affichage-gravite/) · [robots Python](/robot-programmable-python/) (hors série jeu).
+
+<nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/programmation/">Programmation</a> · <a href="/programmation/puissance-4/">Puissance 4</a> · Partie 3/6</nav>
 
 ## 1. Lire une colonne (1 à 7 pour l’humain)
 
@@ -146,17 +160,9 @@ if __name__ == "__main__":
 
 **[puissance4_chapitre_03.py](/downloads/puissance4/puissance4_chapitre_03.py)**
 
-## FAQ
-
-**Pourquoi la colonne pleine ne change pas de joueur ?**  
-Sinon l’adversaire perdrait un tour — on redemande une colonne jouable.
-
-**`input()` renvoie une chaîne : pourquoi `int()` ?**  
-Python lit du texte ; `int()` convertit `"3"` en nombre pour comparer à `COLONNES`.
-
-**Où est la victoire ?**  
-Quatre jetons alignés : [partie 4](/python-puissance-4-4-quatre-alignes/).
-
 ## Suite
 
 [Partie 4 — Détecter quatre jetons alignés](/python-puissance-4-4-quatre-alignes/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Testez deux coups dans la même colonne : X puis O, sans message de victoire — la détection arrive en <a href="/python-puissance-4-4-quatre-alignes/">partie 4</a>.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Colonne pleine ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ne pas alterner le joueur.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">int() ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Convertir la saisie texte.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Victoire ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Chapitre 4.</p></div></details></div></section>

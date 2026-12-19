@@ -5,11 +5,28 @@ pubDate: 2026-10-30T00:00:00Z
 category: "esp32"
 products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 7
+heroImage: "/images/products/esp32-c6-devkitc.webp"
+faqSchema:
+  - question: "Le port série n’apparaît pas : que faire ?"
+    answer: "Câble USB-C de données (pas charge seule), pilote CP210x ou CH340, port UART de la carte."
+  - question: "Faut-il maintenir le bouton BOOT ?"
+    answer: "Souvent au premier flash : BOOT maintenu, RESET, puis relâcher BOOT avant ESPHome Web."
+  - question: "Pourquoi pas de Wi-Fi après flash ?"
+    answer: "ESP32 en 2,4 GHz uniquement : vérifiez SSID et mot de passe dans secrets.yaml."
 ---
+
 
 **Flasher** une carte ESP32, c'est écrire pour la première fois son programme dans sa mémoire. Cette première écriture passe obligatoirement par un câble USB, parce qu'une carte neuve ne connaît encore ni votre réseau Wi-Fi ni ESPHome, le logiciel qui prépare ce programme à partir d'un fichier de configuration appelé YAML (un simple texte qui décrit ce que la carte doit faire). Ensuite, toutes les mises à jour se font par le réseau, sans câble : on parle de [mises à jour OTA](/domotique/mises-a-jour-ota-esphome/). Ce tutoriel vous guide pas à pas dans ce premier flash avec une carte ESP32-C6 DevKitC-1, une petite carte électronique équipée du Wi-Fi, depuis un ordinateur Windows, macOS ou Linux.
 
 **Résultat attendu :** la carte démarre avec votre configuration, se connecte au Wi-Fi 2,4 GHz et apparaît dans Home Assistant. **Durée :** 15 à 30 minutes. **Difficulté :** débutant.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Premier <strong>flash USB</strong> d’un ESP32-C6 avec <strong>ESPHome Web</strong> (Chrome/Edge), fichier <code>.bin</code> Factory, port UART et mode BOOT si besoin.</p>
+</div><div class="ans-i"><img src="/images/products/esp32-c6-devkitc.webp" alt="Flasher un ESP32 avec ESPHome" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="gt-points-title">Les points à vérifier</h2><ul><li>Câble données, pas charge seule</li><li>Port UART sur DevKitC-1</li><li>Wi-Fi 2,4 GHz dans secrets</li></ul></section>
 
 ![Carte Espressif ESP32-C6-DevKitC-1 : module ESP32-C6-WROOM-1, ports UART et USB, boutons BOOT et RESET](/images/products/esp32-c6-devkitc.webp)
 
@@ -62,4 +79,6 @@ Dans ESPHome Web, ouvrez **Logs** après l'installation : les lignes de démarra
 
 Mettez en pratique avec un [projet ESP32 pas à pas](/domotique/projets-esp32-domotique/) ou le guide complet du [capteur de température](/domotique/esp32-esphome-capteur-temperature/). Documentation officielle : [ESPHome Web](https://web.esphome.io/) et [guide de démarrage ESPHome](https://esphome.io/guides/getting_started_hassio/).
 
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Après un flash réussi, adoptez l’appareil dans Home Assistant puis passez au <a href="/domotique/esp32-esphome-capteur-temperature/">capteur température</a>.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pas de port COM ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Câble données + pilote.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Mode BOOT ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>BOOT + RESET au besoin.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wi-Fi absent ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Réseau 2,4 GHz et secrets.</p></div></details></div></section>
 <small>Mis à jour le 30 octobre 2026. Les noms de menus d'ESPHome et de Home Assistant évoluent : vérifiez-les sur votre version.</small>

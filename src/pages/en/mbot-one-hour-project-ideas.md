@@ -3,6 +3,7 @@ layout: ../../layouts/EnPost.astro
 title: "mBot programming in 1 hour: challenge ideas and method"
 description: "mBot programming for a one-hour session: minute-by-minute plan, 7 challenges (LED, ultrasonic, course) and links to the step-by-step tutorials for class."
 updated: "31 October 2026"
+heroImage: "/images/lot1/mbot-premier-hero.webp"
 faqSchema:
   - question: "How long does an mBot program take in a workshop?"
     answer: "Plan 45 to 60 minutes per challenge: 5 min for the goal, 30 min of coding and testing, 10 min of robustness checks, 5 min for the demo."
@@ -11,6 +12,14 @@ faqSchema:
 ---
 
 Looking for **mBot programming** ideas (the Makeblock educational robot programmed with blocks) that fit a **one-hour** class, club or home session? This page starts with the **method** (a minute-by-minute plan), then gives a **list of challenges** ready to launch, with links to the step-by-step tutorials on this site.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>One-hour <strong>mBot</strong> session: 5 min goal, 30 min code/test, 15 min robustness, 10 min demo — pick one challenge (LED, ultrasonic, intrusion, course).</p>
+</div><div class="ans-i"><img src="/images/lot1/mbot-premier-hero.webp" alt="mBot one-hour programming challenges" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="gt-points-title">Things to check</h2><ul><li>State a clear success criterion</li><li>Short scripts, frequent tests</li><li>2-minute final demo</li></ul></section>
 
 > **Direct answer (October 2026)** — Plan **45–60 minutes** per mBot challenge: 5 min for the goal, 30 min of code/test, 10 min of robustness, 5 min of demo. Quick ideas: [LED](/en/mbot-activity-blink-leds/), [ultrasonic](/en/mbot-activity-measure-distance/), [intrusion](/en/mbot-activity-intrusion-detector/). Install [mBlock 5](/en/install-mblock-5-windows/) before the session.
 
@@ -84,3 +93,6 @@ Once the method and ideas are clear, here is the most common kit for these works
 - [Makeblock mBot — Amazon.com](https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20).
 
 *Author: Emmanuel Sauvage · updated 31 October 2026.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Pick a single challenge, announce the success rule, and end with a demo — see also <a href="/en/10-free-mbot-classroom-projects/">10 classroom PDF projects</a>.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">First session?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>LED traffic light — no sensor tuning.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Split the hour?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>5 + 30 + 15 + 10 minutes.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Extra sensor?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Kit LEDs, ultrasonic and line follower are enough.</p></div></details></div></section>

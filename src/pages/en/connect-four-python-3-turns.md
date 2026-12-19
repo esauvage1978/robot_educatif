@@ -3,9 +3,25 @@ layout: ../../layouts/EnPost.astro
 title: "Connect Four in Python, chapter 3: columns and turns"
 description: "Read a column from 1 to 7, reject a bad entry, and switch player only after a token really drops."
 updated: "11 November 2026"
+heroImage: "/images/illustrations/python-puissance-4-3-coup-alternance.webp"
+faqSchema:
+  - question: "Why not switch player when the column is full?"
+    answer: "Otherwise the opponent would lose a turn; ask for a playable column again."
+  - question: "Why int() on input?"
+    answer: "input returns text; int converts for the 1–7 column range."
+  - question: "Where is the win detection?"
+    answer: "Four in a row: chapter 4 of the Connect Four series."
 ---
 
 The downloadable script is the same file as on the French page, so its messages stay in French.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p><code>demander_colonne</code> reads columns 1–7; after a successful <code>jouer_colonne</code>, switch with <code>joueur = J2 if joueur == J1 else J1</code> — not when the column is full.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-puissance-4-3-coup-alternance.webp" alt="Connect Four column input and turns" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="gt-points-title">Things to check</h2><ul><li>Reject non-numeric input</li><li>Switch only on True from jouer_colonne</li><li>Win test in chapter 4</li></ul></section>
 
 The board can now receive a token. This chapter asks a human which column to use, and it alternates X and O. It does not yet know who won. That test is chapter 4.
 
@@ -114,4 +130,7 @@ if __name__ == "__main__":
 ## Next
 
 [Chapter 4 — detect four in a row](/en/connect-four-python-4-four-in-a-row/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Type column 4 twice: X then O stacked; no win message yet — that arrives in <a href="/en/connect-four-python-4-four-in-a-row/">chapter 4</a>.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Full column?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Do not switch player.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">int()?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Convert text input.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Win?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Chapter 4.</p></div></details></div></section>
 
