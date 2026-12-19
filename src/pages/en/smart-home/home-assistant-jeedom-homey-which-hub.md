@@ -1,13 +1,31 @@
 ---
 layout: ../../../layouts/EnPost.astro
 title: "Home Assistant, Jeedom, Homey or voice hubs: which brain for your smart home?"
-description: "Home Assistant, Jeedom, Homey Pro, Google Home, Alexa or Apple Home: local vs cloud, protocols, difficulty and who each suits. Comparison table for beginners."
-updated: "24 October 2026"
+description: "Home Assistant, Jeedom, Homey Pro, Google Home, Alexa or Apple Home: local vs cloud, protocols, difficulty and who each suits. Comparison table and FAQ for beginners."
+updated: "19 December 2026"
+heroImage: "/images/models/home-assistant-green.webp"
+faqSchema:
+  - question: "Is Home Assistant really free?"
+    answer: "The software is free. You pay for hardware and optionally Nabu Casa for easy remote access—not required locally."
+  - question: "Homey or Home Assistant for non-technical users?"
+    answer: "Homey Pro is quicker to set up. Home Assistant rewards tinkering and stays vendor-neutral."
+  - question: "Can voice assistants be enough alone?"
+    answer: "For a few Wi-Fi bulbs yes. Complex automations and offline use need a local hub."
+  - question: "What if I already bought cloud bulbs?"
+    answer: "Many can be re-paired on local Zigbee with the right hub; some stay cloud-only."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>Choose <strong>Home Assistant</strong> on Green or Raspberry Pi 5 for local, open control. Pick <strong>Homey Pro</strong> if you want radios in one box with minimal setup. <strong>Jeedom</strong> fits French-speaking plugin fans. <strong>Google Home, Alexa or Apple Home</strong> suffice for voice and a handful of devices—not as the only brain for advanced automations.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/models/home-assistant-green.webp" alt="Home Assistant Green hub for local smart home control" width="960" height="540" /></figure>
+</section>
 
 *Also available in [French](/domotique/home-assistant-jeedom-homey-quel-systeme-choisir/).*
 
-A connected home needs a **brain**—software or a box that reads sensors and runs automations. That choice fixes everything else: protocols, offline behaviour and day-to-day effort. Here are the main options from their official docs ([Home Assistant](https://www.home-assistant.io/installation/), [Jeedom](https://doc.jeedom.com/), [Homey Pro](https://homey.app/homey-pro/)).
+A connected home needs a **brain**—software or a box that reads sensors and runs automations. That choice fixes protocols, offline behaviour and day-to-day effort. Options below follow official docs ([Home Assistant](https://www.home-assistant.io/installation/), [Jeedom](https://doc.jeedom.com/), [Homey Pro](https://homey.app/homey-pro/)).
 
 ## At a glance
 
@@ -87,5 +105,36 @@ Voice hubs handle a few plugs, bulbs and thermostats well and are opening to **M
 4. **French community and plugins:** Jeedom.
 
 Next: [getting started](/en/smart-home/getting-started/) and [smart home for renters](/en/smart-home/smart-home-renters-no-drilling/).
+
+## Buying mistakes to avoid
+
+Cloud-only bulbs before choosing a hub multiply vendor accounts. Zigbee sensors without a matching coordinator stick stay in the drawer. Relying on an ISP router as the only “smart” layer breaks scenes when broadband drops—local hubs keep heating and lighting logic alive.
+
+## Migrating later
+
+Moving from Alexa to Home Assistant rarely auto-imports cloud devices; expect re-pairing on Zigbee or Wi-Fi local APIs. Homey can coexist during migration (433 MHz on Homey, everything else on HA). Running Jeedom and HA together is possible over MQTT but doubles maintenance—uncommon in a first flat.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p><strong>Home Assistant on Green or Pi 5</strong> balances cost, openness and our tutorial coverage. Homey Pro wins on setup time. Voice ecosystems are remote controls, not the only brain for serious automation.</p>
+</section>
+
+## Frequently asked questions
+
+### Is Home Assistant really free?
+
+Software yes; hardware and optional Nabu Casa are the costs.
+
+### Homey or Home Assistant?
+
+Homey for speed; HA for flexibility and no hardware lock-in.
+
+### Do voice hubs work offline?
+
+Basic routines sometimes; expect gaps when vendor clouds are unreachable.
+
+### Can I add HA later if I own Alexa devices?
+
+Yes—expose HA entities to voice once the local hub runs.
 
 [All smart-home guides](/en/smart-home/)

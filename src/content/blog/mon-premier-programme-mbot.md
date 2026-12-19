@@ -10,6 +10,15 @@ categories:
   - "Scratch"
   - "À partir de 8 ans"
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p>Le premier programme utile attend un appui sur le bouton du mCore, joue une note, et prouve que mBlock voit le robot. Branchez en USB, ajoutez l’appareil mBot dans mBlock, empilez les blocs événement / attente / son, enregistrez puis téléversez après chaque test.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/mon-premier-programme-mbot.webp" alt="Premier programme mBot dans mBlock — blocs et connexion USB" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
 > **Réponse directe (octobre 2026)** — Ouvrez mBlock, ajoutez **mBot**, connectez USB, glissez « avancer » sous « drapeau vert », **téléversez**, débranchez : le robot doit avancer. Sinon : port COM / mode Upload — [premiers pas](/premier-pas-avec-mblock-5/).
 
 Ce tutoriel vous guide **pas à pas** : du premier bloc dans mBlock 5 jusqu’au **téléversement** dans le robot. Le programme reste volontairement **simple** : au démarrage, le mBot attend que vous appuyiez sur le **bouton de la carte** ; il joue alors une **note (mélodie courte)**. L’objectif est surtout de comprendre le **enchaînement** (ouvrir le logiciel → empiler les blocs → enregistrer → connecter → tester → envoyer dans le robot), pas encore d’algorithmique avancée. Si vous hésitez encore sur le kit à acheter, notre [comparatif robots programmables 2026](/meilleur-robot-programmable-enfant-2026/) résume mBot, mBot2 et alternatives par âge.
@@ -116,6 +125,11 @@ Vous pouvez **ouvrir directement** le projet décrit dans cet article :
 - **[Télécharger `premier_programme.mblock`](/programmes/premier_programme.mblock)** (fichier mBlock 5).
 
 Pour aller plus loin : faites **répéter** la mélodie tant que le bouton est maintenu, ou en boucle, en ajoutant des blocs **répéter** / **pour toujours** (attention aux comportements inattendus — testez au fur et à mesure).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Tant que ce mini-script réagit au bouton, la chaîne logiciel → carte → moteurs est saine. Ne passez au Bluetooth qu’après un téléversement USB réussi, et gardez le fichier .mblock pour repartir d’une base connue en classe.</p>
+</section>
 
 ## FAQ
 

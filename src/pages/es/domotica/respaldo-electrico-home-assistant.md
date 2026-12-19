@@ -5,6 +5,14 @@ description: "Apagones: dimensionar SAI o estación, NUT en HA, apagado limpio d
 updated: "3 de noviembre de 2026"
 ---
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="respuesta-en-30-segundos">La respuesta en 30 segundos</h2>
+<p>Liste HA, router y switch, mida vatios reales y calcule horas con Wh útiles. Estación 230 V o SAI USB con NUT según la carga; automatice avisos de batería y apagado limpio del Pi antes de vaciar.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/secours-electrique-home-assistant-onduleur-station.webp" alt="Respaldo eléctrico para Home Assistant y red" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
 > **Respuesta rápida** — Mide **vatios reales** (Pi + router + dongle Zigbee). Un **SAI USB (NUT)** basta para cortes cortos; una **estación** (>300 Wh) para muchas horas. Prueba desenchufando la toma del respaldo, no solo el botón.
 
 Hub: [domótica](/es/domotica/) · [instalar HA en Pi 5](/es/domotica/instalar-home-assistant-raspberry-pi-5/) · [comparativa hubs](/es/domotica/home-assistant-jeedom-homey-que-sistema/) · [Zigbee](/es/domotica/mejor-dongle-zigbee-home-assistant/).
@@ -116,11 +124,18 @@ Automatización: aviso al pasar a batería; a &lt;25 % con condición «On Batte
 
 Tras apagado limpio, a veces hace falta **corte y restablecimiento** de la salida del SAI para que el Pi arranque; configura aviso «HA ha iniciado».
 
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+<p>Sin medición, las etiquetas engañan. Pruebe una desconexión corta con NUT activo y apague HA antes de agotar la batería para proteger la microSD.</p>
+</section>
+
 ## FAQ respaldo
 
 **¿Basta un SAI de 600 VA?** Depende de vatios reales — mira la etiqueta del router, no solo el Pi.
 
 **¿Estación sin NUT?** Usa sensor de red o enchufe testigo para alertas.
+
+**¿Debo secundar también la ONT de fibra?** Si solo alimenta la Wi‑Fi local pero el módem del operador está sin corriente, las notificaciones cloud pueden no salir: inclúyala en el listado si dependes de alertas remotas.
 
 Errores: dimensionar por etiqueta del cargador; olvidar router; SAI sobrecargado; integración cloud que falla sin Internet.
 

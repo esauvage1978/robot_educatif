@@ -16,6 +16,14 @@ faqSchema:
     answer: "Su Amazon cerca «mBot Makeblock», leggi con attenzione il titolo dell'annuncio (mBot o mBot2) e le foto prima di ordinare e confronta i venditori."
 ---
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="risposta-in-30-secondi">La risposta in 30 secondi</h2>
+<p>Il mBot classico si monta senza saldature e si programma in mBlock, oppure si prova subito con modalità preimpostate (linea, ostacoli). Prevedete pile, un adulto per il montaggio e USB per il primo caricamento.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="Robot educativo Makeblock mBot assemblato" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
 Cerchi un **robot mBot** per un primo contatto con la robotica? L’**mBot** di **Makeblock** (a volte scritto «m bot») è un piccolo robot da costruire e poi programmare, pensato per chi inizia a partire da circa **8–10 anni**, con un adulto che aiuta nel montaggio. Alla fine di questa pagina saprai cosa c’è nella scatola, come assemblarlo senza saldature, quali modalità funzionano senza scrivere codice e come passare a **mBlock**, il software di programmazione a blocchi di Makeblock (molto vicino a **Scratch**, il linguaggio a blocchi usato in molte scuole).
 
 ![Robot educativo mBot Makeblock assemblato, vista di tre quarti](/images/products/mbot.webp)
@@ -116,6 +124,11 @@ In classe o a casa la connessione **USB** è spesso la più semplice per iniziar
 - Gli accessori **RJ25** dell’mBot classico non si collegano così come sono al bus **mBuild** dell’mBot2.
 
 Questa non è una prova di laboratorio con misurazioni: il parere si basa sulla documentazione Makeblock, sull’uso scolastico comune del kit e sulla coerenza con le altre guide mBot di questo sito. I prezzi indicati dai venditori cambiano; verifica la scheda il giorno dell’acquisto.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Verificate l’assemblaggio con le modalità di fabbrica, poi installate mBlock e caricate un primo script. Passate al mBot2 solo se vi serve CyberPi; per iniziare, il mBot classico resta la scelta più rapida.</p>
+</section>
 
 ## Domande frequenti
 

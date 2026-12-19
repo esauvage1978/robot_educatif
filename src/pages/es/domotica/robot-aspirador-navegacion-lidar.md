@@ -7,6 +7,14 @@ shareTitle: "Navegación LiDAR en robots aspiradores"
 shareDescription: "Compara LiDAR, cámara, giroscopio y aleatorio: mapa, limpieza por habitación y domótica."
 ---
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="respuesta-en-30-segundos">La respuesta en 30 segundos</h2>
+<p>La navegación importa más que los vatios: LiDAR hace mapa preciso y limpia por habitación, también a oscuras; cámara vSLAM depende de la luz; giroscopio sin mapa real. En pisos típicos, empiece por LiDAR asequible.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog-thumbnails/robot-aspirateur-navigation-lidar-camera-gyroscope.webp" alt="Navegación de robot aspirador — LiDAR, cámara, giroscopio" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
 <nav class="breadcrumb" aria-label="Miga de pan"><a href="/es/domotica/">Domótica</a> · Navegación aspirador</nav>
 
 **Respuesta directa (noviembre 2026)** — Si puede elegir, priorice **LiDAR** (*láser* que mide distancias en 360°): mapa fiable, funciona a oscuras y permite «limpia la cocina» en **Home Assistant** (software domótico libre). La **cámara (vSLAM)** también mapea, pero depende de la luz. **Giroscopio** y **aleatorio** dejan huecos en pisos con varias habitaciones.
@@ -93,6 +101,11 @@ La navegación es orientarse; la **evitación** evita cables o calcetines. En ga
 ## Navegación y domótica {#domotica}
 
 Mapa preciso permite «limpia la cocina» en Home Assistant. Depende de la marca: [robots compatibles con HA](/es/domotica/robot-aspirador-home-assistant/). Fregado y bases: [robot fregasuelos](/es/domotica/robot-fregasuelos-estacion-autolimpieza/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+<p>Elija primero la cartografía, luego la base y Home Assistant. Un LiDAR barato evita rebotes aleatorios: mida umbrales y muebles bajos antes de comprar.</p>
+</section>
 
 ## FAQ {#faq}
 

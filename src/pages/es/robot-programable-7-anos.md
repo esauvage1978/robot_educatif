@@ -1,53 +1,122 @@
 ---
 layout: ../../layouts/EsPost.astro
-title: "Robot programable para 7 años: flechas o bloques"
-description: "A los 7 años, a menudo en 2.º de primaria, decide antes entre flechas sin pantalla y bloques tipo Scratch. Botley, Codey Rocky o un primer mBot con un adulto."
-updated: "29 de octubre de 2026"
+title: "Robot programable para 7 años (2026)"
+description: "A los 7 años, a menudo en 2.º: elegir flechas sin pantalla o bloques tipo Scratch. Botley, Codey Rocky, Code & Go o un primer mBot montado con vosotros."
+updated: "18 de diciembre de 2026"
+heroImage: "/images/blog-thumbnails/quel-robot-acheter-enfant-7-ans-guide-achat.webp"
+faqSchema:
+  - question: "¿Perdemos tiempo sin pantalla a los 7?"
+    answer: "No — planificar el recorrido es el ejercicio. La tablet suma sensores después."
+  - question: "¿Cuándo merece un mBot?"
+    answer: "Si le gusta montar y tenéis unos veinte minutos. No confundir con mBot2."
+  - question: "¿Qué pilas?"
+    answer: "Botley y ratón: AA. mBot: cuatro AA u opción recargable según caja."
 ---
 
-Algunos enlaces son de afiliación. Si compras a través de ellos, podemos recibir una comisión sin coste adicional para ti. No mostramos un precio. Comprueba el precio de hoy en Amazon.es.
+Algunos enlaces son de afiliación. Podemos recibir una comisión sin coste extra para usted. Los precios indicados proceden de un relevé fechado en Amazon — confirme siempre precio del día, referencia exacta y envío en la tienda.
 
-**A los 7 años decide entre flechas y bloques antes de mirar marcas.** A menudo es 2.º de primaria. Si leer aún cuesta, quédate en la [guía de 6 años](/es/robot-programable-6-anos/). Un robot sin pantalla a esta edad no es un paso atrás: el niño tiene que planear todo el recorrido antes de pulsar marcha.
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">La respuesta en 30 segundos</h2>
+<p><strong>Lectura lenta, sin tablet:</strong> Botley. <strong>Bloques sin tornillos:</strong> Codey Rocky. <strong>Montar juntos:</strong> mBot. <strong>Laberinto compartido:</strong> Code &amp; Go.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog-thumbnails/quel-robot-acheter-enfant-7-ans-guide-achat.webp" alt="" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
 
-Un montaje de unos 15 o 20 minutos, con destornillador y contigo, puede formar parte del juego. Tornillos minúsculos y un lío de cables siguen siendo un proyecto de adulto. Si el robot tiene que funcionar la mañana en que se abre, compra uno ya montado.
+<section class="gt-points">
+<h2 id="points">Qué comprobar a los 7 años años</h2>
+<ul>
+<li><strong>Echte Programmiersprache:</strong> Pfeile oder Blöcke — Lesen und Konzentration mitbedenken.</li>
+<li><strong>Autonomie:</strong> Erwachsene bei Bluetooth, Batterien, erstem Aufbau.</li>
+<li><strong>Bildschirm:</strong> Optional — ohne Display stärkt Planung.</li>
+<li><strong>Budget voll:</strong> Batterien und ggf. Tablet nicht vergessen.</li>
+<li><strong>Listings lesen:</strong> Kit-Name, Altersangabe, Lieferumfang am Bestelltag prüfen.</li>
+</ul>
+</section>
 
-Un robot de flechas suele agotar los retos en un año o dos. Un robot de bloques al estilo Scratch, con un camino hacia Python, puede acompañar la primaria. Ese es el motivo habitual para gastar más.
+## Por qué importa la edad
 
-## Alrededor del robot
+A los siete, elija flechas o bloques antes de comparar marcas. Sin pantalla no es retroceso: el niño planifica todo el recorrido antes de pulsar inicio. 
 
-Las pilas a menudo no vienen. Codey Rocky y mBot piden tablet u ordenador. El emparejamiento Bluetooth falla más a menudo que el código. Reserva una sesión tranquila para la configuración, no durante el momento de abrir el regalo. mBlock 5 se descarga de la web de Makeblock: la primera instalación la haces tú.
+## Tres robots comparados
 
-## Cuatro robots
+<article class="product-box">
+<div class="product-badge">Learning Resources</div>
+<h3 class="product-title">Botley 2.0</h3>
+<p class="product-desc">A los siete, elija flechas o bloques antes de comparar marcas</p>
+<div class="product-stage"><a href="/go/az-es-f675115d55/"><img src="/images/products/botley-2.webp" alt="Botley" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Arrows & cards</li><li>Kein Bildschirm</li><li>Längere Aufgaben</li></ul>
+<div class="cons"><h4>Principal inconveniente</h4><ul><li>Less long-term depth than blocks.</li></ul></div>
+<div class="product-price">
+<span class="product-price-value">66 €</span>
+<span class="product-price-kicker">Amazon.es</span>
+<span class="product-price-date">Actualizado el 18/12/2026 06:25</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-es-f675115d55/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.es</a></div>
+</article>
+<article class="product-box">
+<div class="product-badge">Makeblock</div>
+<h3 class="product-title">Codey Rocky</h3>
+<p class="product-desc">Blöcke, Sensoren, später Python.</p>
+<div class="product-stage"><a href="/go/az-es-2d1866e64e/"><img src="/images/products/codey-rocky.webp" alt="Codey Rocky" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Kein Aufbau</li><li>Scratch-ähnlich</li><li>USB-Laden</li></ul>
+<div class="cons"><h4>Principal inconveniente</h4><ul><li>Tablet und Erste Hilfe bei Bluetooth.</li></ul></div>
+<div class="product-price">
+<span class="product-price-value">178.99 €</span>
+<span class="product-price-kicker">Amazon.es</span>
+<span class="product-price-date">Actualizado el 18/12/2026 06:25</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-es-2d1866e64e/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.es</a></div>
+</article>
+<article class="product-box">
+<div class="product-badge">Learning Resources</div>
+<h3 class="product-title">Code & Go Robot Mouse</h3>
+<p class="product-desc">Labyrinth zu zweit oder dritt.</p>
+<div class="product-stage"><a href="/go/az-es-64aedd504e/"><img src="/images/products/code-and-go-souris.webp" alt="Code & Go" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Einfachste Steuerung</li><li>Modular</li><li>Ohne App</li></ul>
+<div class="cons"><h4>Principal inconveniente</h4><ul><li>Schneller ausgereizt als Botley.</li></ul></div>
+<div class="product-price">
+<span class="product-price-value">67.87 €</span>
+<span class="product-price-kicker">Amazon.es</span>
+<span class="product-price-date">Actualizado el 18/12/2026 06:25</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-es-64aedd504e/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.es</a></div>
+</article>
+<article class="product-box">
+<div class="product-badge">Makeblock</div>
+<h3 class="product-title">mBot (not mBot2)</h3>
+<p class="product-desc">Erster Schraubau mit Ultraschall und Linie.</p>
+<div class="product-stage"><a href="/go/az-es-03f6bf6325/"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>15–20 Min mit Erwachsenen</li><li>mBlock-Blöcke</li><li>Arduino später</li></ul>
+<div class="cons"><h4>Principal inconveniente</h4><ul><li>Nicht mBot2 oder Ersatzteil kaufen.</li></ul></div>
+<div class="product-price"><span class="when rxm-noprice">Amazon.es — Actualizado el 18/12/2026 06:25</span></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-es-03f6bf6325/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.es</a></div>
+</article>
 
-| Robot | Programación | Pantalla | Montaje | Para quién |
-|---|---|---|---|---|
-| Botley 2.0 | Flechas y tarjetas | No | Ninguno | Le gustan los recorridos y aún lee poco |
-| Code & Go Robot Mouse | Botones y placas | No | Encajar las placas | Varios niños |
-| Codey Rocky | Bloques mBlock y luego Python | Tablet u ordenador | Ninguno | Quiere luces y sonidos, sin tornillos |
-| mBot | Bloques mBlock y Arduino más adelante | Tablet u ordenador | Unos 15–20 minutos contigo | Le gusta construir |
+## Tabla comparativa rápida
 
-**Botley 2.0** llega más lejos que el primer juguete de botones: retos largos, obstáculo, línea negra, repeticiones en el mando. Es el adecuado mientras no quieras tablet. Quien ya se aburre de las flechas querrá bloques hacia los 8 años. [Buscar en Amazon.es](https://www.amazon.es/dp/B083T5G5ZK?tag=roboteducat07-21).
+<div class="tableau empile"><table>
+<thead><tr><th scope="col">Modell</th><th scope="col">Alter</th><th scope="col">Code</th><th scope="col">Stärke</th><th scope="col">Link</th></tr></thead>
+<tbody>
+<tr><td>Botley 2.0</td><td>6–8</td><td>Nein / Pfeile</td><td>Wege ohne Tablet</td><td><a href="/go/az-es-f675115d55/" rel="sponsored nofollow">/go/</a></td></tr><tr><td>Codey Rocky</td><td>6–12</td><td>Tablet / Blöcke</td><td>Langfristig</td><td><a href="/go/az-es-2d1866e64e/" rel="sponsored nofollow">/go/</a></td></tr><tr><td>mBot</td><td>7–10</td><td>Tablet / Aufbau</td><td>Erster Bausatz</td><td><a href="/go/az-es-03f6bf6325/" rel="sponsored nofollow">/go/</a></td></tr>
+</tbody>
+</table></div>
 
-**Code & Go Robot Mouse** sigue siendo el laberinto más simple para compartir. [Buscar en Amazon.es](https://www.amazon.es/dp/B01A5YMCH4?tag=roboteducat07-21).
+## Errores habituales al comprar
 
-**Codey Rocky**: bloques, sin montaje, luego Python. [Makeblock](/es/marca-makeblock/) · [Buscar en Amazon.es](https://www.amazon.es/dp/B07CGH8NZ7?tag=roboteducat07-21).
+Arduino-Bausatz zu früh oder mBot2 statt mBot verwechseln.
 
-**mBot** (chasis Bluetooth, no el mBot2) es el primer montaje de verdad: ultrasonidos, línea, bloques en mBlock y un modo Arduino que ahora no hace falta. Makeblock describe un montaje corto, del orden de 15 minutos, y alimentación con cuatro pilas AA o una batería opcional. Cuenta con pilas recargables. Ficha: [mBot](https://www.makeblock.com/products/buy-mbot). [Buscar en Amazon.es](https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21). Comprueba que no sea el mBot2 ni un recambio.
+## Qué hacer después
 
-## Decisión
+Mit 8 Jahren vertiefen dieselben Roboter oft weiter — nächsten Altersguide lesen.
 
-Sin pantalla y le gustan los laberintos: Botley. Bloques y sin tornillos: Codey Rocky. Le gusta construir y tienes media hora: mBot. Si leer sigue siendo un obstáculo, quédate en las flechas.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+<p>Pfeile wenn Lesen mühsam, Blöcke wenn Tablet passt, mBot wenn Schrauben Freude machen — sonst Code & Go zum Teilen.</p>
+</section>
 
-## Después
+<section class="gt-faq">
+<h2 id="gt-faq-title">Preguntas frecuentes</h2>
+<details class="gt-fold gt-fold--faq"><summary>¿Perdemos tiempo sin pantalla a los 7?</summary><p>No — planificar el recorrido es el ejercicio. La tablet suma sensores después.</p></details><details class="gt-fold gt-fold--faq"><summary>¿Cuándo merece un mBot?</summary><p>Si le gusta montar y tenéis unos veinte minutos. No confundir con mBot2.</p></details><details class="gt-fold gt-fold--faq"><summary>¿Qué pilas?</summary><p>Botley y ratón: AA. mBot: cuatro AA u opción recargable según caja.</p></details>
+</section>
 
-La [guía de 8 años](/es/robot-programable-8-anos/) profundiza la misma familia. El mBot2 es el tema de los [10 años](/es/robot-programable-10-anos/). [Comparativa](/es/mejor-robot-programable-para-ninos/).
-
-## Preguntas
-
-### ¿Un robot sin pantalla a los 7 años es tirar el dinero?
-
-No. Planear todo el recorrido antes de pulsar marcha es el ejercicio. La tablet añade sensores y sonidos.
-
-### ¿Saltamos directo al mBot2?
-
-Solo si Python ya se ve venir y el presupuesto aguanta. A los 7 bastan mBot o Codey Rocky.

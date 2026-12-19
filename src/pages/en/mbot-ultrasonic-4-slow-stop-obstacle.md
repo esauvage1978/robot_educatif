@@ -12,6 +12,14 @@ faqSchema:
     answer: "Yes, if mBot blocks are enabled and the front ultrasonic module is connected. Use the same cm thresholds as a starting point and tune them on your floor."
 ---
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>Map distance to motor speed: above twenty centimetres full speed, between ten and twenty ease off, below ten stop and beep. A forever loop reads the ultrasonic sensor in centimetres and sets both motors to the same value.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/serie-capteur-ultrason-mbot-4-ralentir-sarreter-obstacle.webp" alt="mBot ultrasonic lesson — slow down and stop at an obstacle" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
 Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you.
 
 > **Direct answer (October 2026)** — In **mBlock 5** (Makeblock’s block software, close to **Scratch**), read the **ultrasonic distance** in **cm** (centimetres), compute a **motor speed** between two thresholds (e.g. stop at 15 cm, full speed beyond 50 cm), and set **left and right motors** to the same speed. **Upload** over **USB** (data cable from PC to the board), place a **flat book** in front: the robot should **slow down** then **stop** without hitting it. No **Arduino** text code is required.
@@ -208,6 +216,11 @@ Before buying a spare sensor, check the front **RJ25** port (Makeblock colour-co
 - Compare [mBlock and Scratch](/en/mblock-vs-scratch/) for classroom software choices.
 
 ---
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Tune DIST_SLOW and DIST_STOP on your floor, test over USB, then upload once the robot no longer jitters. Reuse this safety loop in parking-style challenges before returning to episode three’s reverse radar.</p>
+</section>
 
 ## FAQ
 

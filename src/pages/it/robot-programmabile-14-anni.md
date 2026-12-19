@@ -1,68 +1,108 @@
 ---
 layout: ../../layouts/ItPost.astro
-title: "Robot programmabile a 14 anni: Arduino, Python o mBot2"
-description: "A 14 anni, spesso in terza media: una piattaforma aperta. C Arduino su un'auto robot, Python su Raspberry Pi, o mBot2 se il robot deve muoversi il primo giorno."
-updated: "29 ottobre 2026"
+title: "Robot programmabile a 14 anni (2026)"
+description: "A 14 anni: piattaforma aperta — Arduino su un’auto robot, Python su Raspberry Pi, o mBot2 se volete un robot che si muova subito. Prezzi datati e link /go/."
+updated: "18 dicembre 2026"
+heroImage: "/images/illustrations/robot-programmable-14-ans-ado.webp"
+faqSchema:
+  - question: "A 14 anni bastano le frecce?"
+    answer: "No — cercate Arduino, Pi o Python su scheda vera."
+  - question: "Raspberry Pi serve accessori?"
+    answer: "Sì: alimentatore e microSD; RAM in base al progetto."
+  - question: "ELEGOO o mBot2?"
+    answer: "ELEGOO per cablaggi e C; mBot2 per robot rapido e Python dopo."
 ---
 
-Alcuni link sono di affiliazione. Se acquistate tramite questi link, possiamo ricevere una commissione senza costi aggiuntivi per voi. Non indichiamo un prezzo. Controllate il prezzo del giorno su Amazon.it. Sensori extra, alimentatore e un corso sono acquisti a parte: non sommate una cifra convertita da un altro paese.
+Alcuni link sono affiliati. Possiamo ricevere una commissione senza costi extra per te. I prezzi sotto provengono da un rilevamento datato su Amazon — verifica sempre prezzo del giorno, kit esatto e spedizione sullo shop.
 
-**A 14 anni comprate una piattaforma riutilizzabile, non un giocattolo chiuso.** Spesso è la terza media. I progetti interessanti sono concreti: un robot che segue una linea con codice proprio, un'auto con camera, una piccola stazione meteo, uno script Python su un sensore. Telecomandi a frecce e carte illustrate sono il regalo sbagliato. Lo è anche un mucchio di elettronica sfusa se non ha mai finito un tutorial.
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">La risposta in 30 secondi</h2>
+<p><strong>Cablaggi e C:</strong> ELEGOO V4.0. <strong>PC e Python:</strong> Raspberry Pi 5 (+ alimentatore e SD). <strong>Robot subito:</strong> mBot2.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/robot-programmable-14-ans-ado.webp" alt="" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
 
-Un quattordicenne cerca una guida, resta bloccato mezz'ora e legge documentazione in inglese. Molto del materiale buono su Arduino e Raspberry Pi non è tradotto. La motivazione viene dal progetto scelto da lui, più che da una scheda di esercizi.
+<section class="gt-points">
+<h2 id="points">Cosa controllare a 14 anni anni</h2>
+<ul>
+<li><strong>Echte Programmiersprache:</strong> Blöcke reichen noch; ab 14 C oder Python.</li>
+<li><strong>Autonomie:</strong> Teens debuggen allein halbe Stunden.</li>
+<li><strong>Bildschirm:</strong> IDE und Dokumentation auf Englisch einplanen.</li>
+<li><strong>Budget voll:</strong> Netzteil, SD, Sensoren extra kalkulieren.</li>
+<li><strong>Listings lesen:</strong> Kit-Name, Altersangabe, Lieferumfang am Bestelltag prüfen.</li>
+</ul>
+</section>
 
-Sotto i 12 anni questa guida è troppo tecnica. A 12 anni e senza esperienza, partite dalla [guida dei 12 anni](/it/robot-programmabile-12-anni/).
+## Perché conta l’età
 
-## Cosa cercare
+A 14 anni si compra una piattaforma riutilizzabile. Spariscono i giocattoli a frecce; restano Arduino, Linux o Python. 
 
-Arduino, Raspberry Pi o una scheda con un vero percorso Python (il CyberPi dell'mBot2). Ricambi, tutorial, un linguaggio che esiste fuori dal giocattolo. Python, C/C++ su Arduino, JavaScript solo se il web interessa già.
+## Tre robot a confronto
 
-La scatola è l'inizio. Sensori, un alimentatore serio e un corso sono acquisti separati. Quei prezzi si controllano il giorno dell'ordine.
+<article class="product-box">
+<div class="product-badge">ELEGOO</div>
+<h3 class="product-title">Smart Robot Car V4.0</h3>
+<p class="product-desc">UNO, Kamera, Linie, Hindernis — laut Hersteller 13+.</p>
+<div class="product-stage"><a href="/go/az-it-040f0257e0/"><img src="/images/products/elegoo-robot-car.webp" alt="ELEGOO car" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Echtes Arduino</li><li>Anleitung inkl.</li><li>Erweiterbar</li></ul>
+<div class="cons"><h4>Limite principale</h4><ul><li>Netzteil, Zeit und ruhige Einrichtung nötig.</li></ul></div>
+<div class="product-price"><span class="when rxm-noprice">Amazon.it — Rilevato il 18/12/2026 06:25</span></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-it-040f0257e0/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.it</a></div>
+</article>
+<article class="product-box">
+<div class="product-badge">Raspberry Pi</div>
+<h3 class="product-title">Raspberry Pi 5 (4 GB)</h3>
+<p class="product-desc">Linux-PC für Python, Kamera, Hausprojekte.</p>
+<div class="product-stage"><a href="/go/az-it-36560c425d/"><img src="/images/products/raspberry-pi-5-4gb.webp" alt="Pi 5" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Riesige Community</li><li>Python nativ</li><li>Viele HATs</li></ul>
+<div class="cons"><h4>Limite principale</h4><ul><li>SD-Karte und 5-V-Netzteil separat.</li></ul></div>
+<div class="product-price">
+<span class="product-price-value">142.1 €</span>
+<span class="product-price-kicker">Amazon.it</span>
+<span class="product-price-date">Rilevato il 18/12/2026 06:25</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-it-36560c425d/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.it</a></div>
+</article>
+<article class="product-box">
+<div class="product-badge">Makeblock</div>
+<h3 class="product-title">mBot2</h3>
+<p class="product-desc">CyberPi, WLAN, Blöcke und Python.</p>
+<div class="product-stage"><a href="/go/az-it-069dc3af6b/"><img src="/images/products/mbot2.webp" alt="mBot2" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Fährt schnell</li><li>Display</li><li>Schul-tauglich</li></ul>
+<div class="cons"><h4>Limite principale</h4><ul><li>Weniger frei als ein Pi — dafür geführt.</li></ul></div>
+<div class="product-price">
+<span class="product-price-value">125 €</span>
+<span class="product-price-kicker">Amazon.it</span>
+<span class="product-price-date">Rilevato il 18/12/2026 06:25</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-it-069dc3af6b/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.it</a></div>
+</article>
 
-## Tre ingressi
+## Tabella comparativa
 
-| Strada | Primo acquisto | Linguaggio | Per chi |
-|---|---|---|---|
-| Robot Arduino | ELEGOO Smart Robot Car V4.0 | C/C++ | Cavi, motori, un'auto programmata da lui |
-| Computer Linux | Raspberry Pi 5, più alimentazione e memoria | Python | Il computer, camere, progetti in casa |
-| Robot che già esegue Python | mBot2 | Blocchi, poi Python | Si muove nel weekend, poi codice vero |
+<div class="tableau empile"><table>
+<thead><tr><th scope="col">Modell</th><th scope="col">Alter</th><th scope="col">Code</th><th scope="col">Stärke</th><th scope="col">Link</th></tr></thead>
+<tbody>
+<tr><td>ELEGOO V4.0</td><td>13+</td><td>C / Arduino</td><td>Robot auto</td><td><a href="/go/az-it-040f0257e0/" rel="sponsored nofollow">/go/</a></td></tr><tr><td>Raspberry Pi 5</td><td>12+</td><td>Python</td><td>Voller PC</td><td><a href="/go/az-it-36560c425d/" rel="sponsored nofollow">/go/</a></td></tr><tr><td>mBot2</td><td>10–16</td><td>Blöcke → Python</td><td>Roboter ready</td><td><a href="/go/az-it-069dc3af6b/" rel="sponsored nofollow">/go/</a></td></tr>
+</tbody>
+</table></div>
 
-**ELEGOO Smart Robot Car Kit V4.0** coincide con l'indicazione 13+ del produttore. Arduino UNO, camera, linea, ostacolo, manuale, montaggio di serie senza saldature. [ELEGOO V4.0](https://www.elegoo.com/products/elegoo-smart-robot-car-kit-v-4-0). [Kit Arduino](/it/kit-robot-arduino-per-bambini/). [Cerca su Amazon.it](https://www.amazon.it/dp/B07474MMB5?tag=roboteducat0f-21).
+## Errori comuni all’acquisto
 
-**Raspberry Pi 5** è il computer. Confrontate le generazioni in [Pi 3, 4 o 5](/it/raspberry-pi-3-vs-4-vs-5/). Servono alimentatore e microSD, altrimenti non parte. Un telaio da robot è un secondo progetto. [Cerca su Amazon.it](https://www.amazon.it/dp/B0CK3L9WD3?tag=roboteducat0f-21). Leggete il venditore: la ricerca mescola schede, kit e altre inserzioni.
+Zu kleines Spielzeug kaufen oder umgekehrt einen Lötkolben ohne Begleitung.
 
-**mBot2** è la scorciatoia se prima vuole un robot e solo dopo la catena di strumenti. CyberPi, blocchi e Python, Wi-Fi, schermo a colori. [mBot2](https://www.makeblock.com/pages/mbot2-coding-robot). [Amazon.it](https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21).
+## Passi successivi
 
-## Decisione
+Erste Skripte dokumentieren, ein Modul nach dem anderen testen, erst dann Zubehör nachkaufen.
 
-Gli piacciono i circuiti: ELEGOO. Gli piace il computer e accetta che il robot arrivi dopo: Raspberry Pi 5. Vuole qualcosa che attraversi il tavolo questo weekend, poi Python: mBot2.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>ELEGOO wenn Schaltung zählt, Pi wenn der Computer das Ziel ist, mBot2 wenn der Tisch-Roboter motiviert.</p>
+</section>
 
-## Come capire che funziona
+<section class="gt-faq">
+<h2 id="gt-faq-title">Domande frequenti</h2>
+<details class="gt-fold gt-fold--faq"><summary>A 14 anni bastano le frecce?</summary><p>No — cercate Arduino, Pi o Python su scheda vera.</p></details><details class="gt-fold gt-fold--faq"><summary>Raspberry Pi serve accessori?</summary><p>Sì: alimentatore e microSD; RAM in base al progetto.</p></details><details class="gt-fold gt-fold--faq"><summary>ELEGOO o mBot2?</summary><p>ELEGOO per cablaggi e C; mBot2 per robot rapido e Python dopo.</p></details>
+</section>
 
-ELEGOO: uno sketch di esempio muove l'auto e lui cambia un valore di velocità. Pi: desktop avviato e un file Python modificato da lui che gira. mBot2: un programma a blocchi e un breve esempio Python muovono entrambi il robot. Se non succede nulla di questo, non comprate altri pezzi: sistemate la prima configurazione.
-
-## Dopo
-
-La [guida dei 10 anni](/it/robot-programmabile-10-anni/) se l'esperienza di coding è più giovane dell'età. La [panoramica](/it/miglior-robot-programmabile-per-bambini/) se state scegliendo tra più figli.
-
-## FAQ
-
-### Un drone o un braccio robotico per i 14 anni?
-
-Solo dopo che una delle tre strade funziona. Un drone aggiunge regole di sicurezza e una buona probabilità di cadere prima che il primo programma sia a posto.
-
-### Deve saldare?
-
-Non con questi tre inizi. La saldatura arriva dopo, sorvegliata, quando un progetto la richiede davvero.
-
-### Conviene partire da Arduino o da Python?
-
-Se il robot deve muoversi subito, un kit Arduino in C è più diretto. Python su Raspberry Pi arriva dopo, quando serve un computer vero e non solo un telaio.
-
-### mBot2 a 14 anni è troppo semplice?
-
-No, se serve un primo robot che si muove in un pomeriggio. Poi si può passare ad Arduino o al Raspberry Pi senza buttare il lavoro sulla logica.
-
-### Serve un computer potente?
-
-No. Per Arduino e mBot2 basta un PC o un portatile recente. Per Python su Raspberry Pi, la scheda stessa è il computer.

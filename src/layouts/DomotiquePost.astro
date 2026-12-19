@@ -216,9 +216,9 @@ const noelHref = NOEL_PATHS.fr;
 			proseClass={articleRefonte ? 'guide-tpl--refonte' : undefined}
 		>
 			<Fragment slot="breadcrumb">
-				<div class="gt-breadcrumb">
+				<nav class="gt-breadcrumb" aria-label={pageLang === 'fr' ? "Fil d'Ariane" : pageLang === 'de' ? 'Brotkrumen-Navigation' : pageLang === 'es' ? 'Ruta de navegación' : pageLang === 'it' ? 'Percorso di navigazione' : pageLang === 'nl' ? 'Kruimelpad' : 'Breadcrumb'}>
 					<DomotiqueBreadcrumbNav currentLabel={breadcrumbLabel} />
-				</div>
+				</nav>
 			</Fragment>
 			<Fragment slot="kicker">
 				<span class="category-badge">{category === 'home-assistant' ? 'Home Assistant' : category === 'esp32' ? 'ESP32' : (badgeTx[category] ?? badgeTx._)[pageLang]}</span>
@@ -252,7 +252,7 @@ const noelHref = NOEL_PATHS.fr;
 			<slot />
 			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
 			<Fragment slot="readalso">
-				<EditorialReadAlso />
+				<EditorialReadAlso supplementalLinks={guideRelated} />
 			</Fragment>
 			<Fragment slot="engage-row">
 				<ShareBarVisuel url={withBase(selfPath)} title={title} description={description} lang={pageLang} />
