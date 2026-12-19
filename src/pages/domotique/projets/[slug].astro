@@ -1,10 +1,13 @@
 ---
-import DomotiqueToolLayout from '../../../layouts/DomotiqueToolLayout.astro';
+import GuideArticleLayout from '../../../layouts/GuideArticleLayout.astro';
 import SmartHomeProjectDetail from '../../../components/SmartHomeProjectDetail.astro';
 import {
 	PROJECT_SLUGS,
 	SLUG_TO_USE_CASE_ID,
 	projectPagePath,
+	buildSmartHomeProjectGuide,
+	buildProjectEditorialSections,
+	buildProjectConclusion,
 } from '../../../data/smartHomeProjectSlugs.mjs';
 import { getProjectPageContent } from '../../../data/smartHomeProjectContent.mjs';
 import { USE_CASES } from '../../../data/smartHomeUseCaseConfigurator.mjs';
@@ -28,33 +31,61 @@ if (!useCase || !content || !slug) {
 const articlePath = projectPagePath(slug);
 const articleUrl = `https://robot-educatif.info${articlePath}`;
 const pubDate = new Date('2026-10-28T00:00:00Z');
-
-const breadcrumbItems = [
-	{ name: 'Accueil', url: withBase('/') },
-	{ name: 'Domotique', url: withBase('/domotique/') },
-	{ name: 'Projets domotiques', url: withBase('/domotique/configurateur-projet-domotique/') },
-	{ name: useCase.title, url: withBase(articlePath) },
-];
 const seoTitle = buildSmartHomeProjectSeoTitle(useCase.title);
 const pageDescription = projectMetaDescriptionForSlug(slug, useCase.shortDesc, articlePath);
+
+const guide = buildSmartHomeProjectGuide(useCaseId, 'fr', { articlePath, useCase, content });
+const editorial = buildProjectEditorialSections(useCase, content, 'fr');
+const conclusion = buildProjectConclusion(useCase, content, 'fr');
+const minutes = Math.max(14, Math.min(40, 10 + (useCase.meta?.difficulty ?? 3) * 3));
 ---
 
-<DomotiqueToolLayout
+<GuideArticleLayout
 	title={seoTitle}
 	description={pageDescription}
 	lang="fr"
 	pubDate={pubDate}
+	updatedDate={new Date('2026-11-17T11:00:00+01:00')}
+	articleSlug={slug}
 	articlePath={articlePath}
-	hubLabel="Domotique"
-	repairGuide={true}
-	contentProvidesH1={true}
-	skipDefaultBreadcrumb={true}
-	breadcrumbItems={breadcrumbItems}
+	domotiqueSubnavCategory="home-assistant"
+	minutes={minutes}
+	guide={guide}
 >
-	<SmartHomeProjectDetail
-		useCase={useCase}
-		content={content}
-		slug={slug}
-		articleUrl={articleUrl}
-	/>
-</DomotiqueToolLayout>
+	{editorial.map((section) => (
+		<section class="shpp-editorial-preface">
+			<h2 id={section.id}>{section.title}</h2>
+			{section.paragraphs.map((p) => <p>{p}</p>)}
+		</section>
+	))}
+	<SmartHomeProjectDetail useCase={useCase} content={content} slug={slug} articleUrl={articleUrl} />
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">{conclusion.title}</h2>
+		<p>{conclusion.summary}</p>
+		<h3>{conclusion.stepsLabel}</h3>
+		<ol>
+			{conclusion.steps.map((step) => (
+				<li>{step}</li>
+			))}
+		</ol>
+	</section>
+</GuideArticleLayout>
+
+<style>
+	.guide-tpl :global(.shpp-header),
+	.guide-tpl :global(.shpp-geo),
+	.guide-tpl :global(.shpp-header .breadcrumb) {
+		display: none;
+	}
+	.shpp-editorial-preface {
+		margin: 0 0 1.75rem;
+	}
+	.shpp-editorial-preface h2 {
+		margin-top: 1.5rem;
+	}
+	.gsc-intent-conclusion {
+		margin-top: 2.25rem;
+		padding-top: 1rem;
+		border-top: 1px solid var(--gt-border, #e3e6dc);
+	}
+</style>

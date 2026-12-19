@@ -1,8 +1,9 @@
 ---
-import DomotiqueToolLayout from '../../../../layouts/DomotiqueToolLayout.astro';
+import GuideArticleLayout from '../../../../layouts/GuideArticleLayout.astro';
 import ProjectGuidePage from '../../../../components/ProjectGuidePage.astro';
 import { getProjectGuideBySlug, projectGuideSlugs } from '../../../../data/projectGuides/registry.mjs';
 import { USE_CASES } from '../../../../data/smartHomeUseCaseConfigurator.mjs';
+import { buildTranslatedProjectGuide } from '../../../../data/smartHomeProjectSlugs.mjs';
 import { withBase } from '../../../../lib/siteUrl';
 
 export function getStaticPaths() {
@@ -14,26 +15,41 @@ const pack = getProjectGuideBySlug('en', slug);
 if (!pack) {
 	return Astro.redirect(withBase('/404'));
 }
-const guide = pack.en;
+const guidePage = pack.en;
+const catalog = buildTranslatedProjectGuide(pack, 'en');
 const useCase = USE_CASES.find((u) => u.id === pack.id);
 const articlePath = pack.paths.en;
 const articleUrl = `https://robot-educatif.info${articlePath}`;
 const pubDate = new Date('2026-10-29T00:00:00Z');
+const articleSlug = slug;
 ---
 
-<DomotiqueToolLayout
-	title={guide.title}
-	description={guide.description}
+<GuideArticleLayout
+	title={guidePage.title}
+	description={guidePage.description}
 	lang="en"
 	pubDate={pubDate}
+	articleSlug={articleSlug}
 	articlePath={articlePath}
-	hubLabel="Smart home"
-	repairGuide={false}
-	breadcrumbItems={[
-		{ name: 'Home', url: withBase('/en/') },
-		{ name: 'Smart home', url: withBase('/en/smart-home/') },
-		{ name: guide.title, url: withBase(articlePath) },
-	]}
+	homeHref="/en/"
+	domotiqueSubnavCategory="home-assistant"
+	minutes={18}
+	guide={catalog}
 >
-	<ProjectGuidePage guide={guide} articleUrl={articleUrl} useCase={useCase} showConfigurator={Boolean(useCase)} lang="en" />
-</DomotiqueToolLayout>
+	<ProjectGuidePage
+		guide={guidePage}
+		articleUrl={articleUrl}
+		useCase={useCase}
+		showConfigurator={Boolean(useCase)}
+		lang="en"
+	/>
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Key takeaways</h2>
+		<p>{guidePage.articleDescription}</p>
+		<ol>
+			<li>Validate wiring against the step-by-step section before energising the gate motor.</li>
+			<li>Test manual control, then add phone or Home Assistant automations.</li>
+			<li>Keep the original push button as a parallel dry contact.</li>
+		</ol>
+	</section>
+</GuideArticleLayout>
