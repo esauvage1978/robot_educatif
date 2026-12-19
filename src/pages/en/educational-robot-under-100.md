@@ -12,8 +12,8 @@ faqSchema:
     answer: "A £60 robot with no community or abandoned app often costs more in lost time and a second purchase. Prefer brands with tutorials, spare parts and maintained software (Makeblock, ELEGOO on Arduino)."
   - question: "Scratch or Arduino on a sub-$110 robot?"
     answer: "Scratch via mBlock suits ages 8–11: visual blocks and quick wins. Arduino C needs more reading and patience — usually 12+ or a coding adult. The mBot supports both; the ELEGOO Car is mainly Arduino text."
-  - question: "What should I check before Christmas?"
-    answer: "PC/tablet compatibility with mBlock or the Arduino IDE, batteries included or not, recent app store reviews, delivery date. Plan 30–60 minutes of adult setup the first evening."
+  - question: "What should I check before the first evening?"
+    answer: "PC or tablet compatibility with mBlock or the Arduino IDE, batteries included or not, recent app store reviews, and delivery lead time. Plan 30–60 minutes of adult setup before the child unwraps the box."
 ---
 
 Some links on this page are affiliate links. **Amazon.com** is the default shop below. Check today’s listing before you buy. Amounts are **indicative** — always confirm today’s price, exact SKU and delivery on the seller page.
@@ -41,11 +41,9 @@ Some links on this page are affiliate links. **Amazon.com** is the default shop 
 
 ![Makeblock mBot educational robot with ultrasonic sensor at the front.](/images/products/mbot.webp)
 
-*Makeblock mBot product photo — **Emmanuel Sauvage**, Educational Robotics — October 2026.*
+**How this guide works:** we combine manufacturer specs, tutorial depth on this site, community feedback and **dated Amazon checks**. Figures are indicative — confirm the SKU on the day you order.
 
-**How this guide works:** we do **not** claim lab tests on every kit. We combine **manufacturer specs**, **verifiable user feedback**, **tutorial availability** (including activities on this site) and **prices seen online in October 2026**. Figures below are **indicative**, not guaranteed listing prices.
-
-Place this budget in context with our hub [best programmable robots for kids](/en/best-programmable-robot-for-kids/) (main buying guide by age). For tighter budgets see the French guide [robots under $55](/robot-moins-de-50-euros/) if you read French.
+Place this band next to [best programmable robots by age](/en/best-programmable-robot-for-kids/) or [robots under $55](/en/educational-robot-under-50/) if the budget is tighter.
 
 ## Why the ~$110 band matters
 
@@ -138,7 +136,7 @@ Preset walk/dance modes out of the box; Arduino code on GitHub for advanced user
 | Unknown discount brand | Stick to Makeblock or ELEGOO |
 | Buying mBot2 at ~£170 for an 8-year-old | mBot v1 first — [mBot vs mBot2](/en/mbot-vs-mbot2/) |
 | Bluetooth-only on day one | USB cable + [install mBlock 5](/en/install-mblock-5-windows/) |
-| No batteries Christmas Eve | Rechargeable AA pack ready |
+| No batteries on unboxing night | Rechargeable AA pack ready |
 
 ## Troubleshooting (mBot / mBlock)
 
@@ -166,7 +164,7 @@ For ELEGOO: select **Arduino UNO** in the IDE, pick the correct **COM** port, ru
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
-<p>Stretch to the <strong>mBot</strong> when this is the child’s first serious programmable robot. Choose the <strong>ELEGOO car</strong> when they already read wiring diagrams and want a camera. Keep the <strong>Penguin</strong> as a stocking stuffer, not the main curriculum.</p>
+<p>Stretch to the <strong>mBot</strong> when this is the child’s first serious programmable robot. Choose the <strong>ELEGOO car</strong> when they already read wiring diagrams and want a camera. Use the <strong>Penguin</strong> only to test interest, not as the main learning platform.</p>
 </section>
 
 <section class="gt-faq">
@@ -180,4 +178,3 @@ For ELEGOO: select **Arduino UNO** in the IDE, pick the correct **COM** port, ru
 
 **Read next:** [best programmable robots by age](/en/best-programmable-robot-for-kids/) · [best robot for a 10-year-old](/en/best-robot-for-a-10-year-old/) (budget above $110) · [mBlock software guide](/en/mblock-software-which-to-choose/) · [mBot accessories](/en/mbot-accessories-where-to-start/)
 
-*Last substantive update: 31 October 2026 — Emmanuel Sauvage.*
