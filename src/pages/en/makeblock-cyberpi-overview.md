@@ -1,9 +1,10 @@
 ---
 layout: ../../layouts/EnPost.astro
 title: "Makeblock CyberPi: review and Python tutorial for beginners"
-description: "Review of the Makeblock CyberPi, a programmable board with a screen and sensors: strengths, limits, battery safety and a first Python program with mBlock."
-updated: "17 November 2026"
-schemaUpdated: "2026-11-17"
+description: "Makeblock CyberPi review: ESP32 board with screen, sensors, mBuild bus and Python in mBlock. Strengths, limits, dated price and a first Python tutorial."
+updated: "18 December 2026"
+schemaUpdated: "2026-12-18"
+heroImage: "/images/products/cyberpi.webp"
 faqSchema:
   - question: "What is the Makeblock CyberPi?"
     answer: "CyberPi is a compact ESP32 board with a 1.44-inch colour screen, joystick, microphone, speaker, light sensor and gyroscope. It powers the mBot2 robot and can be bought alone for desk projects in mBlock blocks or Python."
@@ -44,6 +45,37 @@ Some links on this page are affiliate links. **Amazon.com** is the default shop 
 <li><a href="#buy">Where to buy</a></li>
 </ul>
 </div>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">The answer in 30 seconds</h2>
+<p><strong>Makeblock CyberPi</strong> is an ESP32 board with a colour screen, joystick and onboard sensors — strong for moving from <strong>mBlock blocks</strong> to <strong>Python</strong> on the desk. If you need a <strong>rolling robot</strong> in week one, <strong>mBot2</strong> with the same brain is usually faster.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/cyberpi.webp" alt="Makeblock CyberPi programmable board" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">What to check before you buy</h2>
+<p class="gt-section-intro">Three checks before you order the board alone or a full mBot2 kit.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">mBuild bus</h3><p class="gt-point__text">Official extensions use mBuild, not RJ25 ports on the classic mBot.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Computer setup</h3><p class="gt-point__text">mBlock on a PC or tablet; budget adult time for the first USB pairing.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Listing contents</h3><p class="gt-point__text">Some offers ship the board only, others the Go kit with Pocket Shield — read photos and title.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">CyberPi at a glance</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · dev board</div>
+<div><h3 class="pname">CyberPi</h3></div>
+<div class="cmp-body">
+<a href="/go/az-us-769c74eb84/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/cyberpi.webp" alt="Makeblock CyberPi" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Built-in screen, sound, light and motion sensing</li><li>Same mBlock path from blocks to Python</li><li>Wi-Fi and Bluetooth for connected projects</li></ul><p><strong>−</strong></p><ul><li>Does not drive wheels without a robot chassis</li><li>Makeblock mBuild extensions, not generic RJ25 kits</li></ul><p><strong>Main drawback:</strong> without mBot2 you start with desk projects, not line-following on the floor.</p></div>
+</div>
+<div class="cmp-foot"><span class="price sm"><b>$46.74</b></span><span class="when">Checked on 18 December 2026 on Amazon.com</span><a class="cta v sm" href="/go/az-us-769c74eb84/" rel="sponsored nofollow noopener" target="_blank">See on Amazon</a></div>
+</article></div></div>
+</section>
 
 You have heard about the **CyberPi** from [Makeblock](/en/makeblock-brand/), and you are wondering what you can really do with this small transparent board with a screen? It interests curious middle-schoolers, technology teachers and parents who want to go a little further than simple video games. In this article we tell you who it suits, what it does well, what it does not do, and then we guide you step by step to write your first program in **Python**, a very widely used programming language that you write as text, as opposed to the coloured blocks you assemble with a mouse.
 
@@ -196,26 +228,30 @@ What next? You can add a second button, display the light sensor’s value or, i
 
 <h2 id="buy">Where to buy (affiliate)</h2>
 
-- <a href="https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 (CyberPi robot) — Amazon.com</a>
-- <a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener">Makeblock mBot2 — Amazon.com</a>
-- <a href="https://www.amazon.com/dp/B09LYTM5BC?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Programmable educational robots — Amazon.com search</a>
+- <a href="/go/az-us-769c74eb84/" rel="sponsored nofollow noopener" target="_blank">Makeblock CyberPi — Amazon.com</a>
+- <a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 (rolling robot) — Amazon.com</a>
 
 *Amazon Associates — a commission may be earned on eligible purchases, at no extra cost to you.*
 
-<h2 id="faq">FAQ</h2>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p><strong>CyberPi</strong> fits makers who want visible feedback while learning Python. Families who mainly want a <strong>first driving robot</strong> should compare <strong>mBot2</strong> before buying the board alone.</p>
+</section>
 
-### What is the Makeblock CyberPi?
-
-CyberPi is an ESP32 board with a colour screen, sound, light and motion sensors. It is the brain of mBot2 and works on its own for desk coding in mBlock.
-
-### At what age is CyberPi appropriate?
-
-Often from **8–9** with an adult for blocks, and **10+** for a first Python project with support. See [when to start coding](/en/when-to-start-coding-with-kids/).
-
-### Can I use old mBot RJ25 sensors on CyberPi?
-
-No — use **mBuild** modules. Classic mBot uses **RJ25** on mCore. See [mBot vs mBot2](/en/mbot-vs-mbot2/).
-
-### CyberPi board alone or full mBot2?
-
-**CyberPi alone** for compact desk projects; **mBot2** if you want wheels, line following and a built-in battery without buying twice.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">What is the Makeblock CyberPi?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>ESP32 board with screen, sound and sensors — brain of mBot2 and a standalone desk coder in mBlock.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">At what age is CyberPi appropriate?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Often 8–9 with an adult for blocks and 10+ for Python — see <a href="/en/when-to-start-coding-with-kids/">when to start coding</a>.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Can I use old mBot RJ25 sensors on CyberPi?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>No — mBuild modules only. Classic mBot stays on mCore/RJ25; see <a href="/en/mbot-vs-mbot2/">mBot vs mBot2</a>.</p></div>
+</details>
+</div>
+</section>

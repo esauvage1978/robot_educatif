@@ -1,13 +1,50 @@
 ---
 layout: ../../layouts/DePost.astro
 title: "Sphero Blueprint Robotics (2026): Test des modularen Schulroboters"
-description: "Sphero Blueprint Robotics kommt Ende 2026: modularer Aufbau, Sensoren, Python. Vergleich mit mBot2, BOLT und STEM-Kits für Schulteams, Clubs und AGs."
-updated: "28. Oktober 2026"
+description: "Sphero Blueprint Robotics Ende 2026: modularer Schulroboter, Sensoren, Python. Prüfpunkte, mBot2 mit Datum, Vergleich BOLT/mBot2 und Fazit für AGs."
+updated: "18. Dezember 2026"
+heroImage: "/images/blog-thumbnails/sphero-blueprint-robotics-presentation-avis-robot-modulaire.webp"
+faqSchema:
+  - question: "Ist Blueprint Robotics schon frei im Handel?"
+    answer: "Sphero startete Auslieferungen im Herbst 2026 — Verfügbarkeit und Schulpreis vor dem Kauf beim Hersteller oder Fachhändler prüfen."
+  - question: "Blueprint oder mBot2 für 10-Jährige?"
+    answer: "Zuhause und erste Scratch-Roboter: meist mBot2 mit mBlock. Blueprint zielt auf Technik-Oberstufe und längere Mechanik-Projekte."
+  - question: "Welche Software nutzt Blueprint?"
+    answer: "Sphero IDE mit Python — nicht mBlock. Makeblock-Teams bleiben auf mBot2, bis ein Wechsel geplant ist."
 ---
 
-*Hinweis: Amazon-Links auf dieser Seite können uns eine Provision einbringen, ohne Mehrkosten für Sie. Preise ändern sich häufig—bitte vor dem Kauf prüfen.*
+*Hinweis: Amazon-Links können eine Provision einbringen, ohne Mehrkosten. Preise ändern sich — bitte vor dem Kauf prüfen.*
 
-> **Kurzantwort (Oktober 2026)** — **Sphero Blueprint Robotics** (Sept.–Okt. 2026) richtet sich an **Oberstufe/AGs** mit **Modularbau** und **Python**; als **Erstroboter ~170 €** bleibt **mBot2** mit **mBlock** praktischer.
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">Die Antwort in 30 Sekunden</h2>
+<p><strong>Sphero Blueprint Robotics</strong> (Herbst 2026) richtet sich an <strong>Oberstufe und AGs</strong> mit modularer Mechanik und <strong>Python</strong>. Für einen <strong>ersten dokumentierten Klassenroboter</strong> um ~125&nbsp;€ bleibt der <strong>Makeblock mBot2</strong> mit <strong>mBlock</strong> der pragmatische Weg.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog-thumbnails/sphero-blueprint-robotics-presentation-avis-robot-modulaire.webp" alt="Sphero Blueprint Robotics modularer Roboter" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Was vor der Investition prüfen?</h2>
+<p class="gt-section-intro">Blueprint ersetzt keine BOLT-Kugel — Budget, Software und Schulung einplanen.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Zielgruppe</h3><p class="gt-point__text">Technik-Unterricht, STI-Fächer, Vereinswerkstätten — kein erstes Spielzeug ab 8.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Software</h3><p class="gt-point__text">Sphero IDE statt mBlock: Lehrkraft oder Mentor braucht Einarbeitung.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Sofort kaufen</h3><p class="gt-point__text">mBot2 unten mit Preisstand 18. Dezember 2026 auf Amazon.de.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Praktikable Alternative: mBot2</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · Klassenroboter</div>
+<div><h3 class="pname">mBot2</h3></div>
+<div class="cmp-body">
+<a href="/go/az-de-4ea6c3bb28/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot2.webp" alt="Makeblock mBot2" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>mBlock (Scratch) und später Python</li><li>Fahrender Roboter nach dem Aufbau</li><li>Viele deutschsprachige Anleitungen</li></ul><p><strong>−</strong></p><ul><li>Weniger Wettkampf-Mechanik als VEX/Blueprint</li></ul><p><strong>Hauptnachteil:</strong> geringere modulare Mechanik als ein Blueprint-Trimesterprojekt.</p></div>
+</div>
+<div class="cmp-foot"><span class="price sm"><b>125,43&nbsp;€</b></span><span class="when">Geprüft am 18. Dezember 2026</span><a class="cta v sm" href="/go/az-de-4ea6c3bb28/" rel="sponsored nofollow noopener" target="_blank">Bei Amazon</a></div>
+</article></div></div>
+</section>
 
 ## ⚡ Preise und Verfügbarkeit sofort (Ausgabe 2026)
 
@@ -59,4 +96,29 @@ updated: "28. Oktober 2026"
 
 **mBot2** startet schneller (mBlock, [Vergleich](/de/mbot-vs-mbot2/)). **Blueprint** für längere Projekte nach **BOLT/Mini**.
 
+Sphero kündigt für 2027 einen weiteren großen Bildungsroboter an — Blueprint ist der modulare Schritt dazwischen. Wir haben noch kein Langzeit-Workshop-Fazit; diese Seite stützt sich auf Herstellerangaben Oktober 2026 und unsere Erfahrung mit **mBot2** in Familien und AGs.
+
 [Kaufberater Roboter](/de/bester-programmierbarer-roboter-fuer-kinder/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p><strong>Blueprint</strong> lohnt den Blick für Technik-Lehrkräfte mit <strong>Python</strong> und Mechanik-Fokus. Solange der Schulpreis offen bleibt, empfehlen wir den <strong>mBot2</strong> zu 125,43&nbsp;€ (18. Dezember 2026) als erprobten Einstieg.</p>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Ist Blueprint Robotics schon frei im Handel?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Auslieferungen starteten laut Sphero im Herbst 2026 — Verfügbarkeit vor Bestellung prüfen.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Blueprint oder mBot2 für 10-Jährige?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>mBot2 und mBlock für Zuhause; Blueprint eher Oberstufe und Vereine.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Welche Software nutzt Blueprint?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Sphero IDE mit Python — nicht mBlock.</p></div>
+</details>
+</div>
+</section>

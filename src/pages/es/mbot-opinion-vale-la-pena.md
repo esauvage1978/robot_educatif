@@ -1,9 +1,57 @@
 ---
 layout: ../../layouts/EsPost.astro
 title: "Opinión mBot 2026: ¿merece la pena comprarlo para un niño?"
-description: "Opinión completa mBot 2026: rangos de precio, pros y contras. ¿Conviene comprar el mBot para un niño? Nuestro veredicto."
-updated: "30 de octubre de 2026"
+description: "Opinión mBot 2026: respuesta en 30 s, puntos clave, precios datados mBot y mBot2, pros y contras honestos y veredicto para familias y clubs."
+updated: "18 de diciembre de 2026"
+heroImage: "/images/products/mbot.webp"
+faqSchema:
+  - question: "¿Merece la pena el mBot para un niño?"
+    answer: "Sí si busca un robot Scratch con sensores reales, tiene unos 8 años y un adulto puede ayudar en la primera instalación. A 10 años con ganas de Python, valore el mBot2."
+  - question: "¿mBot clásico o mBot2?"
+    answer: "mBot clásico para primer presupuesto y bloques. mBot2 si quiere varios años de proyecto y código textual en CyberPi."
+  - question: "¿Qué fallos hay que anticipar?"
+    answer: "Montaje con tornillos, primer Bluetooth 30–90 minutos en algunos PC y aburrimiento si no hay mini-proyectos cada semana."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">La respuesta en 30 segundos</h2>
+<p>El <strong>mBot</strong> Makeblock sigue siendo una compra sólida para un <strong>primer robot Scratch</strong> (~8 años) con ultrasonidos y línea. Si ya sabe que quiere <strong>Python</strong> varios años, compare el <strong>mBot2</strong> antes de decidir.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="Robot educativo Makeblock mBot montado" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Qué comprobar antes de comprar</h2>
+<p class="gt-section-intro">Tres filtros antes de elegir mBot, mBot2 u otro kit.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">PC estable</h3><p class="gt-point__text">mBlock en Windows funciona mejor; reserve tiempo adulto para Bluetooth o use USB.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Modelo exacto</h3><p class="gt-point__text">En Amazon, confirme «mBot» Bluetooth frente a mBot2 o placas sueltas.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Presupuesto total</h3><p class="gt-point__text">Pilas recargables, cable de repuesto y quizá un accesorio al mes 3.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Los dos mBot en resumen</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · mBot clásico</div>
+<div><h3 class="pname">mBot</h3></div>
+<div class="cmp-body">
+<a href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="Makeblock mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Scratch / mBlock y sensores clásicos</li><li>Precio de entrada más bajo</li><li>Ecosistema de tutoriales amplio</li></ul><p><strong>−</strong></p><ul><li>Sin pantalla CyberPi ni Python nativo cómodo</li></ul><p><strong>Principal defecto:</strong> la curva se queda corta si el niño pide Python enseguida — ahí entra el mBot2.</p></div>
+</div>
+<div class="cmp-foot"><span class="when">Relevado el 18 de diciembre de 2026</span><a class="cta v" href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener" target="_blank">Ver mBot en Amazon</a></div>
+</article>
+<article class="cmp-c y">
+<div class="brand"><b>Makeblock</b> · evolución</div>
+<div><h3 class="pname">mBot2</h3></div>
+<div class="cmp-body">
+<a href="/go/az-es-995228ebcb/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot2.webp" alt="Makeblock mBot2" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>CyberPi con pantalla, Wi‑Fi, Python</li><li>Motores con encoder para recorridos precisos</li></ul><p><strong>−</strong></p><ul><li>Más caro que el mBot clásico</li></ul><p><strong>Principal defecto:</strong> sobredimensionado si el niño solo quiere probar Scratch unas tardes.</p></div>
+</div>
+<div class="cmp-foot"><span class="price sm"><b>205,68&nbsp;€</b></span><span class="when">Relevado el 18 de diciembre de 2026</span><a class="cta v sm" href="/go/az-es-995228ebcb/" rel="sponsored nofollow noopener" target="_blank">Ver mBot2</a></div>
+</article></div></div>
+</section>
 
 El **mBot** suele ser el primer robot programable «de verdad» que se contempla tras un juguete de programación sin pantalla. La pregunta **«¿hay que comprarlo?»** no se responde con un sí/no: depende de la **edad**, del **tiempo adulto disponible**, del **equipo** (PC Windows; las tabletas a veces son limitadas) y del objetivo — **descubrimiento corto** o **proyecto de varios años**.
 
@@ -16,7 +64,7 @@ Esta opinión se basa en un uso típico **familia / club**, los usos habituales 
 - **Robot completo**: desplazamiento, **sensor de distancia** (ultrasonidos), **seguimiento de línea**, luces y **zumbador** — suficiente para retos variados sin cambiar de marca.
 - **Software pedagógico reconocido**: **mBlock**, cercano a **Scratch**, con muchos **tutoriales** y experiencias — ver [instalar mBlock en Windows](/es/instalar-mblock-5-windows/), [primeros pasos](/es/primeros-pasos-mblock-5/) y [qué mBlock elegir](/es/software-mblock-cual-elegir/).
 - **Relación calidad/precio** a menudo **muy competitiva** frente a soluciones «escolares» más caras, sin dejar de ser **reparable** y **ampliable** (accesorios oficiales — [guía de accesorios](/es/accesorios-mbot-por-donde-empezar/)).
-- **Posible paso al código texto** en el **mBot2** (Python en **CyberPi**), sin salir del ecosistema [Makeblock](/marque-makeblock/).
+- **Posible paso al código texto** en el **mBot2** (Python en **CyberPi**), sin salir del ecosistema [Makeblock](/es/marca-makeblock/).
 
 ### Límites honestos
 
@@ -42,12 +90,12 @@ Muchas familias dudan entre ambos. En resumen:
 
 | Situación | Recomendación |
 |-----------|----------------|
-| **6–7 años**, poca paciencia con la técnica | Mejor un **robot sin pantalla** o talleres muy guiados — [guía robots sin pantalla](/robot-educatif-sans-ecran-guide/) |
+| **6–7 años**, poca paciencia con la técnica | Mejor un **robot sin pantalla** o talleres muy guiados — [robot programable 5 años](/es/robot-programable-5-anos/) y alternativas sin pantalla |
 | **8 años**, interés por los ordenadores, adulto disponible 1–2 h para la instalación | **mBot**: excelente **primer paso** |
 | **10+ años**, club de robótica o ganas de Python | **mBot2** a menudo **más rentable** a largo plazo |
 | Adolescente que quiere **montaje libre** al estilo **FIRST LEGO League (FIRST LEGO League (FLL))** / LEGO Technic | Comparar con una oferta **LEGO SPIKE** ([comparativa mBot vs LEGO](/es/mbot-vs-lego-robot/)) |
 
-Para encuadrar expectativas por edad en programación: [a qué edad empezar](/programmation-enfant-a-quel-age-commencer/).
+Para encuadrar expectativas por edad en programación: [a qué edad empezar](/es/a-que-edad-empezar-programacion-ninos/).
 
 ## 4. Presupuesto real (más allá del precio de la caja)
 
@@ -56,9 +104,9 @@ Prever si es posible:
 - **Pilas recargables** y cargador (uso intensivo).
 - Un **cable USB** de recambio si el Bluetooth falla.
 - Un **accesorio** a los 2–3 meses (nuevo sensor, set de competición) para **relanzar** el interés — [accesorios por prioridad](/es/accesorios-mbot-por-donde-empezar/).
-- Un **libro** o fichas de actividades (Scratch / robótica) si al niño le gusta el **papel** — ideas de regalo: [robótica y ocasiones](/idees-cadeaux-robotique-noel-rentree-anniversaire/).
+- Un **libro** o fichas de actividades (Scratch / robótica) si al niño le gusta el **papel** — ideas de regalo: [robotica por edad](/es/ideas-regalo-robotica-por-edad/).
 
-Si el presupuesto es realmente limitado: lee primero [robot educativo barato: los compromisos](/robot-educatif-pas-cher-compromis/).
+Si el presupuesto es realmente limitado: compare también robots más económicos en [mejor robot programable para niños](/es/mejor-robot-programable-para-ninos/).
 
 ## 5. Veredicto: «¿hay que comprarlo?»
 
@@ -68,42 +116,30 @@ Si el presupuesto es realmente limitado: lee primero [robot educativo barato: lo
 
 El artículo [presentación del mBot](/es/mbot-mi-primer-robot-educativo/) completa esta página con el vocabulario del kit y las primeras actividades posibles.
 
-## Enlaces Amazon (búsqueda afiliada)
+Compras recomendadas: [mBot en /go/](/go/az-es-3d4cce7de1/) · [mBot2](/go/az-es-995228ebcb/). Accesorios: [guía por prioridad](/es/accesorios-mbot-por-donde-empezar/).
 
-- [mBot Makeblock en Amazon.es](https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21)
-- [mBot2 Makeblock en Amazon.es](https://www.amazon.es/dp/B0919F9CKS?tag=roboteducat07-21)
-- [Accesorios mBot / Makeblock](https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21)
-- [Libro Scratch / robótica para niños](https://www.amazon.es/dp/B07KG4JHBH?tag=roboteducat07-21)
+*Socio Amazon — comisión posible sin coste adicional. Compare vendedor y modelo en la ficha.*
 
-*Socio Amazon — puede generarse una comisión en compras elegibles, **sin coste adicional** para ti. Los enlaces abren páginas de producto o búsqueda: compara vendedores, opiniones y condiciones antes de la cesta.*
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Nuestro veredicto</h2>
+<p>En <strong>2026</strong> el mBot sigue siendo apuesta segura con acompañamiento adulto y mini-proyectos regulares. El debate real es <strong>mBot vs mBot2</strong>, no un simple sí/no.</p>
+</section>
 
----
-
-**En síntesis**: en **2026** el mBot sigue siendo una apuesta segura **si** el proyecto está acompañado y **si** niño + familia están listos para una **pequeña inversión técnica** al inicio. El «mejor» modelo para ti es casi siempre **mBot vs mBot2**, no «mBot sí/no».
-
-## Precio y dónde comprar
-
-### mBot clásico (8–12 años, Scratch)
-
-**Makeblock mBot**
-- Edad: unos 8–12 años
-- Lenguajes: Scratch, Arduino
-- Pros: montaje en unos 15 minutos; programación por bloques intuitiva; compatible Scratch y Arduino; muchos sensores incluidos
-- Insignia: Mejor elección desde 8 años
-
-[Amazon.es](https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21) — consulta el precio del día.
-
-**Ideal para**: primer robot programable, familia, club, primaria/secundaria.
-
-### mBot2 (10–14 años, Python incluido)
-
-**Makeblock mBot2**
-- Edad: unos 10–14 años
-- Lenguajes: Scratch, Python
-- Pros: placa CyberPi con pantalla a color; compatible Python y Scratch; Wi-Fi e IoT (Internet de las cosas: conexión a red) integrados; muy ampliable con extensiones mBuild
-- Insignia: Evolución Python
-
-[Amazon.es](https://www.amazon.es/dp/B0919F9CKS?tag=roboteducat07-21) — consulta el precio del día.
-
-**Ideal para**: proyecto de 2–3 años, Python, secundaria, programación textual.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">¿Merece la pena el mBot para un niño?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Sí con ~8 años, PC y ganas de Scratch con sensores reales; valore mBot2 si el objetivo es Python pronto.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">¿mBot clásico o mBot2?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>mBot para presupuesto ajustado; mBot2 para 2–3 años de proyecto — ver [comparativa](/es/mbot-vs-mbot2/).</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">¿Qué fallos anticipar?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Montaje, primer Bluetooth y riesgo de abandono sin retos semanales — ver [Bluetooth mBlock](/es/mblock-bluetooth-solucion/).</p></div>
+</details>
+</div>
+</section>
 
