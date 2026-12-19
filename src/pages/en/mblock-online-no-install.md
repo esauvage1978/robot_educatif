@@ -2,7 +2,8 @@
 layout: ../../layouts/EnPost.astro
 title: "mBlock online free: open ide.mblock.cc (no install, browser) (tutorial)"
 description: "mBlock online at ide.mblock.cc: Scratch and Python in Chrome with no install, mBot USB link and local .mblock save."
-updated: "4 December 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 heroImage: "/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp"
 faqSchema:
   - question: "Wrong language?"

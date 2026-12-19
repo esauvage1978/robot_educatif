@@ -11,8 +11,6 @@ homeHref: "/en/"
 minutesRead: 9
 ---
 
-<section id="cat-answer" hidden aria-hidden="true"></section>
-
 Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. Check today’s price on the product card before you buy.
 
 ![The mBlock online interface: stage, sprites, blocks and script area.](/images/blog/guides-2026/mblock-online-wikimedia.png)
@@ -71,6 +69,13 @@ Motor and sensor blocks appear only after you **add the device** in mBlock. Step
 - **mBlock**: Makeblock robots, boards, sensors, hardware connection.
 
 For a **Makeblock robot** workshop, start from **mBlock**, not Scratch alone.
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title">Questions readers ask</h2>
+<details class="gt-fold gt-fold--faq"><summary>Desktop mBlock or ide.mblock.cc for my child’s mBot?</summary><p>Use the <strong>desktop app</strong> on the machine that owns the USB cable — reliable upload and firmware. Bookmark <strong>ide.mblock.cc</strong> when school IT blocks installs or for a quick block demo.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Can mBlock online upload to mBot2 over Bluetooth?</summary><p>Bluetooth in the browser is hit-or-miss. Prove the robot on <strong>USB</strong> first, then try wireless — see <a href="/en/mblock-bluetooth-troubleshooting/">Bluetooth troubleshooting</a>.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>When should we open Python mode in mBlock?</summary><p>After loops, variables and sensors work in blocks — often ages 10–12 on <strong>mBot2</strong> or <strong>CyberPi</strong>. Test one robot before a full class set.</p></details>
+</section>
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
