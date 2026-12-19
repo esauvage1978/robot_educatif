@@ -2,7 +2,7 @@
 title: "Robot éducatif sans écran : lesquels choisir par âge ?"
 description: "Robots éducatifs sans écran, classés par âge : logique au sol, sécurité, puis passage vers Scratch. Tale-Bot et Matatalab présentés simplement pour l’école."
 pubDate: "2026-03-30"
-updatedDate: "2026-11-09"
+updatedDate: "2026-12-19"
 heroImage: "../../assets/tale-bot/tale-bot-pro-hero.webp"
 amazonPreset: sansEcran
 faqSchema:
@@ -32,7 +32,7 @@ relatedLinks:
     href: "/programmation-enfant-a-quel-age-commencer/"
 ---
 
-À la maison, un robot sans écran se programme avec des boutons, des cartes ou une télécommande à flèches. Le 9 novembre 2026 à 6 h 14, quatre références étaient disponibles sur Amazon.fr : le [Tale-Bot Pro](/go/az-fr-5baf9d0011/) (121,99 €, fiche indiquée 3 à 5 ans), le [kit Code & Go](/go/az-fr-94d8e0dcf5/) (68,06 €, 4 ans et plus), le [Bee-Bot](https://www.amazon.fr/dp/B08BTJFYT3?tag=manuso06-21) (88,80 €) et le [Botley 2.0](/go/az-fr-a7f91aab25/) (103,20 €, 5 ans et plus, décrit sans écran sur la fiche). Les prix bougent : le bouton ouvre la fiche du jour.
+À la maison, un robot sans écran se programme avec des boutons, des cartes ou une télécommande à flèches. Au relevé du **19 décembre 2026** (aligné sur le [comparatif robots](/meilleur-robot-programmable-enfant-2026/)), quatre références courantes sur Amazon.fr : le [Tale-Bot Pro](/go/az-fr-5baf9d0011/) (121,99 €, fiche indiquée 3 à 5 ans), le [kit Code & Go](/go/az-fr-94d8e0dcf5/) (68,06 €, 4 ans et plus), le [Bee-Bot](https://www.amazon.fr/dp/B08BTJFYT3?tag=manuso06-21) (88,80 €) et le [Botley 2.0](/go/az-fr-a7f91aab25/) (103,20 €, 5 ans et plus, décrit sans écran sur la fiche). Les prix bougent : le bouton ouvre la fiche du jour.
 
 *Partenaire Amazon : une commission est possible sur un achat éligible, sans surcoût. Ce choix s’appuie sur les fiches du relevé, pas sur un essai en atelier.*
 
@@ -72,38 +72,43 @@ Ces modèles tiennent dans la même idée : l’enfant pose une suite d’action
 <th scope="col">Robot</th>
 <th scope="col">Comment on programme</th>
 <th scope="col">Âge sur la fiche</th>
-<th scope="col">Prix Amazon.fr</th>
+<th scope="col">Prix (19/12/2026)</th>
+<th scope="col">Limite réelle</th>
 </tr></thead>
 <tbody>
 <tr>
 <td data-label="Robot"><span class="td-val"><a href="/go/az-fr-5baf9d0011/" rel="sponsored nofollow noopener" target="_blank">Tale-Bot Pro</a> (Matatalab)</span></td>
 <td data-label="Comment on programme"><span class="td-val">Touches sur le robot, sans écran</span></td>
 <td data-label="Âge sur la fiche"><span class="td-val">3 à 5 ans</span></td>
-<td data-label="Prix Amazon.fr"><span class="td-val">121,99 €</span></td>
+<td data-label="Prix (19/12/2026)"><span class="td-val">121,99 €</span></td>
+<td data-label="Limite réelle"><span class="td-val">Narration ; vers 6 ans blocs possibles</span></td>
 </tr>
 <tr>
 <td data-label="Robot"><span class="td-val"><a href="/go/az-fr-94d8e0dcf5/" rel="sponsored nofollow noopener" target="_blank">Code &amp; Go</a>, kit souris</span></td>
 <td data-label="Comment on programme"><span class="td-val">Boutons sur la souris, labyrinthe</span></td>
 <td data-label="Âge sur la fiche"><span class="td-val">4 ans et plus</span></td>
-<td data-label="Prix Amazon.fr"><span class="td-val">68,06 €</span></td>
+<td data-label="Prix (19/12/2026)"><span class="td-val">68,06 €</span></td>
+<td data-label="Limite réelle"><span class="td-val">Séquences courtes ; labyrinthe à ranger</span></td>
 </tr>
 <tr>
-<td data-label="Robot"><span class="td-val"><a href="https://www.amazon.fr/dp/B08BTJFYT3?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank">Bee-Bot</a> (TTS)</span></td>
+<td data-label="Robot"><span class="td-val">Bee-Bot (TTS)</span></td>
 <td data-label="Comment on programme"><span class="td-val">Flèches sur le dos, grille au sol</span></td>
 <td data-label="Âge sur la fiche"><span class="td-val">Non indiqué dans le titre</span></td>
-<td data-label="Prix Amazon.fr"><span class="td-val">88,80 €</span></td>
+<td data-label="Prix (19/12/2026)"><span class="td-val">88,80 €</span></td>
+<td data-label="Limite réelle"><span class="td-val">Grille / tapis à prévoir</span></td>
 </tr>
 <tr>
 <td data-label="Robot"><span class="td-val"><a href="/go/az-fr-a7f91aab25/" rel="sponsored nofollow noopener" target="_blank">Botley 2.0</a></span></td>
 <td data-label="Comment on programme"><span class="td-val">Télécommande à flèches, sans écran</span></td>
 <td data-label="Âge sur la fiche"><span class="td-val">5 ans et plus</span></td>
-<td data-label="Prix Amazon.fr"><span class="td-val">103,20 €</span></td>
+<td data-label="Prix (19/12/2026)"><span class="td-val">103,20 €</span></td>
+<td data-label="Limite réelle"><span class="td-val">Peu de pont Scratch ; vers 8 ans mBlock</span></td>
 </tr>
 </tbody>
 </table>
 </div>
 
-Relevé Amazon.fr du 9 novembre 2026, 6 h 14. Une autre annonce Tale-Bot Pro (ASIN B09LYTM5BC) n’avait ni prix ni stock ce matin-là : les liens de cette page ouvrent la fiche disponible, B0CZ6R182M.
+Prix indicatifs relevés le **19 décembre 2026** — ouvrez la fiche affiliée pour le tarif du jour. Une autre annonce Tale-Bot Pro (ASIN B09LYTM5BC) n’avait ni prix ni stock ce matin-là : les liens de cette page ouvrent la fiche disponible, B0CZ6R182M.
 
 <div class="rx rxm-prods"><div class="cmp rx-picks rxm-n3">
 <article class="cmp-c">
