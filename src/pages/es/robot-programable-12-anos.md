@@ -1,11 +1,40 @@
 ---
 layout: ../../layouts/EsPost.astro
 title: "Robot programable 12 años: mBot2, ELEGOO o Raspberry Pi 5"
-description: "Tres caminos a los 12–14 años: mBot2, ELEGOO Smart Robot Car V4.0 y Raspberry Pi 5. Consultad el precio del día en Amazon.es."
-updated: "9 de noviembre de 2026"
+description: "A los 12–14 años: mBot2, ELEGOO Smart Robot Car V4.0 y Raspberry Pi 5. Precios Amazon.es del 19/12/2026, tabla comparativa y enlaces /go/."
+updated: "19 de diciembre de 2026"
+heroImage: "/images/illustrations/quel-robot-acheter-enfant-12-ans-guide-achat.webp"
+faqSchema:
+  - question: "¿Qué robot programable a los 12 años primero?"
+    answer: "mBot2 para bloques y luego Python. ELEGOO para Arduino con un adulto. Raspberry Pi 5 si quieren Linux y proyectos largos."
+  - question: "¿Hace falta saber programar ya?"
+    answer: "No. Los bloques bastan al inicio. Prevé ayuda adulta en la primera instalación del software."
+  - question: "¿12 años es demasiado pronto para Arduino?"
+    answer: "No para un kit con manual, si un adulto lleva el cableado. Demasiado pronto es una placa suelta sin objetivo."
+  - question: "¿mBot2 y Raspberry Pi a la vez?"
+    answer: "Uno de los dos. Dos plataformas son dos configuraciones y un robot que no se termina."
 ---
 
-Algunos enlaces son de afiliación. Si compras a través de ellos, podemos recibir una comisión sin coste adicional para ti. No mostramos un precio. Comprueba el precio de hoy en Amazon.es.
+Algunos enlaces son de afiliación. Si compras a través de ellos, podemos recibir una comisión sin coste adicional para ti. Los precios de abajo proceden de un relevé datado — confirma precio del día, nombre del kit y envío en Amazon.es.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">La respuesta en 30 segundos</h2>
+<p><strong>mBot2</strong> para un robot que se mueve en bloques y Python. <strong>ELEGOO V4.0</strong> para cableado Arduino contigo (fabricante: 13+). <strong>Raspberry Pi 5</strong> si el objetivo es un ordenador real — el chasis viene después.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/quel-robot-acheter-enfant-12-ans-guide-achat.webp" alt="Niño de 12 años con robot programable y portátil" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Qué buscar a los 12 años</h2>
+<ul>
+<li><strong>Lenguaje para la ESO:</strong> Python o C de Arduino, con bloques si aún hace falta.</li>
+<li><strong>Resultado visible:</strong> robot que rueda esta semana u ordenador Linux que arranca — no una placa suelta sin plan.</li>
+<li><strong>Proyectos largos:</strong> de una hora a varias semanas; controladores y cables siguen tropiezo.</li>
+<li><strong>Adulto como desbloqueador:</strong> instalación y primer cableado; luego menos mano en cada bloque.</li>
+<li><strong>Extras en el presupuesto:</strong> la Pi pide fuente y microSD; el chasis de motores es otra compra.</li>
+</ul>
+</section>
 
 **A los 12 años elige primero el tipo de proyecto y después el kit.** A menudo es 1.º de ESO. Tres caminos honestos:
 
@@ -13,13 +42,60 @@ Algunos enlaces son de afiliación. Si compras a través de ellos, podemos recib
 - Cablear una placa y escribir C de Arduino: **ELEGOO Smart Robot Car V4.0**, los pasos finos contigo. El fabricante indica 13+.
 - Linux, Python y un ordenador que se reutiliza: **Raspberry Pi 5**, que no es un robot hasta que añades chasis y motores.
 
-Un niño de 12 sigue un tutorial, se queda media hora con un problema y le importa un proyecto terminado. Los controladores, la alimentación y los cables flojos siguen siendo tropiezos. Es normal. No es un motivo para comprar el kit más complicado del catálogo.
+Un niño de 12 sigue un tutorial, se queda media hora con un problema y le importa un proyecto terminado. Los controladores, la alimentación y los cables flojos siguen siendo tropiezos. Es normal.
 
 ## Qué buscar
 
 Un sistema abierto gana a un juguete cerrado: tutoriales, recambios, un lenguaje que puede volver a encontrar. Cuenta los extras. Una Pi pide alimentación y microSD; convertirla en robot es una segunda compra. Un mBot2 es un robot el primer día.
 
-No hemos vuelto a probar cada anuncio para esta página. Las listas de sensores siguen las fichas de los fabricantes ya usadas en la comparativa (revisión del 21 de octubre de 2026). En Amazon.es el mBot2 se abre como búsqueda por nombre, no como ficha de producto dada por buena.
+No hemos vuelto a probar cada anuncio para esta página. Las listas de sensores siguen las fichas de los fabricantes ya usadas en la comparativa (revisión del 21 de octubre de 2026).
+
+## Tres kits en detalle
+
+<article class="product-box">
+<div class="product-badge">Makeblock · ESO</div>
+<h3 class="product-title">mBot2</h3>
+<p class="product-desc">CyberPi, Wi-Fi, bloques y Python.</p>
+<div class="product-stage"><a href="/go/az-es-995228ebcb/"><img src="/images/products/mbot2.webp" alt="mBot2" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Robot el primer día</li><li>Pantalla e IoT</li><li>Documentación amplia</li></ul>
+<div class="cons"><h4>Principal inconveniente</h4><ul><li>Menos libre que una Pi — pero guiado.</li></ul></div>
+<div class="product-price">
+<span class="product-price-value">167.95 €</span>
+<span class="product-price-kicker">Amazon.es</span>
+<span class="product-price-date">Actualizado el 19/12/2026 06:25</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-es-995228ebcb/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.es</a></div>
+</article>
+
+<article class="product-box">
+<div class="product-badge">ELEGOO</div>
+<h3 class="product-title">Smart Robot Car V4.0</h3>
+<p class="product-desc">UNO R3, cámara, línea — cableado supervisado al principio.</p>
+<div class="product-stage"><a href="/go/az-es-a9cfd739c1/"><img src="/images/products/elegoo-robot-car.webp" alt="ELEGOO V4.0" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Arduino real</li><li>Kit completo</li><li>Ampliable</li></ul>
+<div class="cons"><h4>Principal inconveniente</h4><ul><li>13+ según fabricante; tiempo de montaje.</li></ul></div>
+<div class="product-price">
+<span class="product-price-value">75.99 €</span>
+<span class="product-price-kicker">Amazon.es</span>
+<span class="product-price-date">Actualizado el 19/12/2026 06:25</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-es-a9cfd739c1/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.es</a></div>
+</article>
+
+<article class="product-box">
+<div class="product-badge">Raspberry Pi</div>
+<h3 class="product-title">Raspberry Pi 5 (8 GB)</h3>
+<p class="product-desc">PC Linux para Python, visión y proyectos largos.</p>
+<div class="product-stage"><a href="/go/az-es-f050c6af88/"><img src="/images/products/raspberry-pi-5-8gb.webp" alt="Raspberry Pi 5 8 GB" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Python nativo</li><li>Visión y servidor</li><li>Gran comunidad</li></ul>
+<div class="cons"><h4>Principal inconveniente</h4><ul><li>Solo la placa — fuente, SD y caja aparte.</li></ul></div>
+<div class="product-price">
+<span class="product-price-value">152.9 €</span>
+<span class="product-price-kicker">Amazon.es</span>
+<span class="product-price-date">Actualizado el 19/12/2026 06:25</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-es-f050c6af88/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.es</a></div>
+</article>
 
 ## Comparativa mBot2, ELEGOO V4.0 y Raspberry Pi 5 (8 GB)
 
@@ -71,18 +147,6 @@ No hemos vuelto a probar cada anuncio para esta página. Las listas de sensores 
 </table>
 </div>
 
-**mBot2** con CyberPi: bloques, Python, Wi-Fi, pantalla a color, batería que Makeblock describe en torno a cinco horas. [mBot2](https://www.makeblock.com/pages/mbot2-coding-robot). El CyberPi tiene que estar en la caja.
-
-<p><a href="/go/az-es-995228ebcb/" class="btn btn-action" rel="nofollow sponsored noopener">Ver mBot2 →</a></p>
-
-**ELEGOO Smart Robot Car Kit V4.0**: UNO R3, cámara, línea, obstáculo, montaje de serie sin soldar. ELEGOO: 13+. A los 12 el cableado se supervisa. [ELEGOO V4.0](https://www.elegoo.com/products/elegoo-smart-robot-car-kit-v-4-0). [Cómo elegir un kit Arduino](/es/kit-robot-arduino-para-ninos/).
-
-<p><a href="/go/az-es-a9cfd739c1/" class="btn btn-action" rel="nofollow sponsored noopener">Ver ELEGOO V4.0 →</a></p>
-
-**Raspberry Pi 5** es el ordenador. La placa sola no mueve motores. Compara generaciones en [Pi 3, 4 o 5](/es/raspberry-pi-3-vs-4-vs-5/). La RAM se elige por el uso, no por la palabra robot. Lee al vendedor antes de pagar.
-
-<p><a href="/go/az-es-f050c6af88/" class="btn btn-action" rel="nofollow sponsored noopener">Ver Raspberry Pi 5 (8 GB) →</a></p>
-
 Si sigue a gusto con los bloques y no quiere montar, siguen valiendo la [guía de 10 años](/es/robot-programable-10-anos/) y Codey Rocky.
 
 ## Cómo saber que funciona
@@ -93,17 +157,15 @@ mBot2: el robot se mueve con un programa de bloques y con un ejemplo corto de Py
 
 La [guía de 14 años](/es/robot-programable-14-anos/) es para lenguajes de texto y proyectos que ya no caben en una sola caja. La [comparativa](/es/mejor-robot-programable-para-ninos/) mantiene a la vista las opciones más jóvenes.
 
-## Preguntas
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+<p><strong>ELEGOO</strong> si el cableado importa. <strong>Pi 5</strong> si el ordenador es el objetivo. <strong>mBot2</strong> si un robot en la mesa mantiene la motivación.</p>
+</section>
 
-### ¿12 años es demasiado pronto para Arduino?
-
-No para un kit con manual, si un adulto lleva el cableado. Demasiado pronto es una placa de pruebas suelta sin un objetivo.
-
-### ¿mBot2 y Raspberry Pi a la vez?
-
-Uno de los dos. Dos plataformas son dos configuraciones y un robot que no se termina. La segunda se añade cuando la primera se usa de verdad.
-
-## Preguntas frecuentes
-
-### ¿Qué robot programable a los 12 años primero?
-**mBot2** para bloques y luego Python. **ELEGOO** para Arduino con un adulto. **Raspberry Pi 5** si quieren Linux y proyectos largos.
+<section class="gt-faq">
+<h2 id="gt-faq-title">Preguntas frecuentes</h2>
+<details class="gt-fold gt-fold--faq"><summary>¿Qué robot programable a los 12 años primero?</summary><p><strong>mBot2</strong> para bloques y luego Python. <strong>ELEGOO</strong> para Arduino con un adulto. <strong>Raspberry Pi 5</strong> si quieren Linux y proyectos largos.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>¿Hace falta saber programar ya?</summary><p>No. Los bloques bastan al inicio. Prevé ayuda adulta en la primera instalación.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>¿12 años es demasiado pronto para Arduino?</summary><p>No para un kit con manual, si un adulto lleva el cableado. Demasiado pronto es una placa de pruebas suelta sin un objetivo.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>¿mBot2 y Raspberry Pi a la vez?</summary><p>Uno de los dos. La segunda plataforma se añade cuando la primera se usa de verdad.</p></details>
+</section>
