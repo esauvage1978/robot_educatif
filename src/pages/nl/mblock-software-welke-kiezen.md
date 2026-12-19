@@ -11,6 +11,8 @@ homeHref: "/nl/"
 minutesRead: 9
 ---
 
+<section id="cat-answer" hidden aria-hidden="true"></section>
+
 Sommige links zijn affiliate-links. Bekijk de dagprijs op de productkaart.
 
 ![mBlock online: podium, blokken en scriptgebied](/images/blog/guides-2026/mblock-online-wikimedia.png)
@@ -85,3 +87,5 @@ Voor een Makeblock-robot-workshop start u bijna altijd vanuit **mBlock**, niet a
 <div class="cmp-foot"><a class="cta v" href="/en/install-mblock-5-windows/">mBlock installeren (EN)</a></div>
 </article></div></div>
 </section>
+
+<aside class="rx-follow" data-pagefind-ignore="all"><h3>Blijf op het thema</h3><p>Educatieve robotica, mBlock en Makeblock-gidsen op Robot Éducatif.</p></aside>

@@ -11,6 +11,8 @@ homeHref: "/en/"
 minutesRead: 9
 ---
 
+<section id="cat-answer" hidden aria-hidden="true"></section>
+
 Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. Check today’s price on the product card before you buy.
 
 ![The mBlock online interface: stage, sprites, blocks and script area.](/images/blog/guides-2026/mblock-online-wikimedia.png)
@@ -85,3 +87,5 @@ Install the **desktop app** on your main robot machine; keep the **web IDE** on 
 <div class="cmp-foot"><a class="cta v" href="/en/install-mblock-5-windows/">Install mBlock on Windows</a></div>
 </article></div></div>
 </section>
+
+<aside class="rx-follow" data-pagefind-ignore="all"><h3>Stay on topic</h3><p>Educational robotics, mBlock and Makeblock guides on Robot Éducatif.</p></aside>

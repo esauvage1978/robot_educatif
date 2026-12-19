@@ -25,7 +25,7 @@ faqSchema:
   - question: "pip dit externally managed environment sous Linux"
     answer: "Créez un venv (recommandé) ou utilisez le paquet système (apt install python3-xxx)."
 ---
-<section class="gt-answer">
+<section id="cat-answer" class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="gt-answer-title">La réponse en 30 secondes</h2>
 <p>Sur Python 3, créez un environnement isolé avec <code>python -m venv .venv</code>, activez-le, puis installez avec <code>pip install</code> dans cet env — pas sur le Python système.</p>
@@ -364,3 +364,5 @@ requests==2.31.0
 </details>
 </div>
 </section>
+
+<aside class="rx-follow" data-pagefind-ignore="all"><h3>Restez sur le sujet</h3><p>Tutoriels robotique, Python et domotique sur Robot Éducatif.</p></aside>

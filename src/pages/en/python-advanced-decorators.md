@@ -15,7 +15,7 @@ Some links on this page are affiliate links. The button opens Amazon so you can 
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/programmation/python-avance/">Advanced Python</a> · Lesson 2 — decorators</nav>
 
-<section class="gt-answer">
+<section id="cat-answer" class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="gt-answer-title">The answer in 30 seconds</h2>
 <p>A <strong>decorator</strong> wraps a function to add logging, caching, or validation. <strong>@decor</strong> above <strong>def</strong> is the same as <strong>f = decor(f)</strong>. Use <strong>functools.wraps</strong> to keep the original name and docstring.</p>
@@ -395,5 +395,7 @@ Check today's price on Amazon
 </details>
 </div>
 </section>
+
+<aside class="rx-follow" data-pagefind-ignore="all"><h3>Stay on topic</h3><p>Educational robotics, Python and smart-home tutorials on Robot Éducatif.</p></aside>
 
 **Next in the course** — [asyncio](/en/python-advanced-asyncio/) · [advanced typing](/en/python-advanced-typing/) · [decorators project journal](/en/python-journal-cli-3-decorators/) · [programming hub](/programmation/).

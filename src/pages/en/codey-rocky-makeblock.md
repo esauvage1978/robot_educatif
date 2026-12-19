@@ -19,7 +19,7 @@ faqSchema:
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
-<section class="gt-answer">
+<section id="cat-answer" class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="gt-answer-title">The answer in 30 seconds</h2>
 <p><strong>Codey Rocky</strong> fits <strong>ages 6–10</strong> for mBlock/Scratch then light Python; little assembly, built-in sensors, full <a href="/en/makeblock-brand/">Makeblock</a> ecosystem.</p>
@@ -131,4 +131,6 @@ To compare with other Makeblock approaches, see [CyberPi](/en/makeblock-cyberpi-
 </details>
 </div>
 </section>
+
+<aside class="rx-follow" data-pagefind-ignore="all"><h3>Stay on topic</h3><p>Educational robotics, Python and smart-home tutorials on Robot Éducatif.</p></aside>
 

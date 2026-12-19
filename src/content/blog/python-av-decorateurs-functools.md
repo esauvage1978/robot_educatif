@@ -28,7 +28,7 @@ categories:
 
 <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/programmation/python-avance/">Python avancé</a> · Leçon 2 — décorateurs</nav>
 
-<section class="gt-answer">
+<section id="cat-answer" class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="gt-answer-title">La réponse en 30 secondes</h2>
 <p>Un <strong>décorateur</strong> enveloppe une fonction pour y ajouter trace, cache ou validation. <strong>@decor</strong> au-dessus de <strong>def</strong> équivaut à <strong>f = decor(f)</strong>. Pensez à <strong>functools.wraps</strong> pour garder le nom et la doc d’origine.</p>
@@ -406,5 +406,7 @@ fib.cache_clear()</code></pre>
 </details>
 </div>
 </section>
+
+<aside class="rx-follow" data-pagefind-ignore="all"><h3>Restez sur le sujet</h3><p>Tutoriels robotique, Python et domotique sur Robot Éducatif.</p></aside>
 
 **Suite du parcours** — [asyncio](/python-av-asyncio/) · [typage avancé](/python-av-typing-avance/) · [journal de projet décorateurs](/projet-av-journal-3-decorateurs/) · [hub programmation](/programmation/).

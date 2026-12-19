@@ -15,7 +15,7 @@ faqSchema:
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
-<section class="gt-answer">
+<section id="cat-answer" class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="gt-answer-title">The answer in 30 seconds</h2>
 <p>On Python 3, create an isolated environment with <code>python -m venv .venv</code>, activate it, then run <code>pip install</code> inside that env — not on the system Python.</p>
@@ -348,3 +348,5 @@ requests==2.31.0
 </details>
 </div>
 </section>
+
+<aside class="rx-follow" data-pagefind-ignore="all"><h3>Stay on topic</h3><p>Educational robotics, Python and smart-home tutorials on Robot Éducatif.</p></aside>
