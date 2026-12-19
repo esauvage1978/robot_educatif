@@ -181,6 +181,10 @@ Je nach Modell RTSP/App — vor Kauf prüfen. Siehe [Home Assistant auf Raspberr
 - [Notstrom / USV](/de/smart-home/home-assistant-notstrom-usv/)  
 - [Türklinger-Benachrichtigung mit Pi](/de/smart-home/raspberry-pi-tuersensor-benachrichtigung/)
 
-<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Fazit</h2><p><strong>Netz</strong> und <strong>Aufnahmemodus</strong> zuerst wählen — Tagespreis auf Amazon vor Bestellung der S7 prüfen.</p></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Cloud-Abo nötig?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nicht zwingend — microSD lokal; Cloud laut App optional.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Home Assistant?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Modellabhängig (RTSP/App) — vor Kauf Doku lesen.</p></div></details>
+</section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>WLAN-Reichweite</strong> und Aufzeichnungsmodus (SD vs. Cloud) vor dem Modell festlegen — Tagespreis der S7-Serie auf Amazon.de vor Bestellung.</p></div></article></div></section>
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)

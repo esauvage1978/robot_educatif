@@ -121,20 +121,15 @@ Der **mBot2** oben ist der Roboter dieser Gegenüberstellung: Amazon.de nannte i
 <div class="cmp-body"><img src="/images/products/mbot2.webp" alt="mBot2" width="300" height="300" loading="lazy" decoding="async" data-nozoom></div>
 <div class="cmp-foot"><a class="cta v" href="/go/az-de-4ea6c3bb28/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Angebot ansehen</span></a></div><p class="when rx-affl">Partnerlink</p></article>
 </div></div>
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<div class="rx"><div class="cmp rx-one"><article class="cmp-c v"><div class="brand"><b>Makeblock</b> · mBot2</div>
-<div><span class="pname">mBot2 für die meisten Familien</span></div>
-<div class="cmp-foot"><a class="cta v" href="/go/az-de-4ea6c3bb28/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>mBot2 auf Amazon.de</span></a></div>
-<p class="when rx-affl">Partnerlink</p></article></div></div></section>
-
 
 Für den **ersten Heimroboter**: [bester programmierbarer Roboter](/de/bester-programmierbarer-roboter-fuer-kinder/).
 
-<h2 id="faq">FAQ</h2>
-
-### Thymio 3 oder mBot2 zu Hause?
-**mBot2** für Python und Makeblock. **Thymio 3** wenn die Schule VPL vorgibt.
-
-### Hat Thymio Python?
-Nein — **VPL3** und **Aseba**, nicht wie CyberPi auf dem mBot2.
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Thymio 3 oder mBot2 zu Hause?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><strong>mBot2</strong> für Python und mBlock; <strong>Thymio 3</strong> wenn die Schule VPL vorgibt.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Hat Thymio Python?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein — <strong>VPL3</strong> und <strong>Aseba</strong>, nicht CyberPi-Python wie beim mBot2.</p></div></details>
+</section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>mBot2</strong> für die meisten Familien (Python, WLAN, Amazon.de). <strong>Thymio 3</strong> wenn VPL und Sensorfülle den ~70 € Aufpreis pro Einheit rechtfertigen.</p></div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-de-4ea6c3bb28/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>mBot2 auf Amazon.de</span></a></div>
+<p class="when rx-affl">Partnerlink</p></article></div></section>
 

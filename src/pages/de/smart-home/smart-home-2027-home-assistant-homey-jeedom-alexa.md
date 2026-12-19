@@ -89,11 +89,6 @@ HA = flexibel, Homey = einfach, Jeedom = FR-Plugins, Sprachassistenten nur ergä
 
 [Protokolle](/de/smart-home/matter-thread-zigbee-wifi-protokoll-wahl-2027/) · [Ratgeber](/de/smart-home/)
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p>Wählen Sie nach **Tinkering-Lust**: Home Assistant für Tiefe, Homey für Tempo, Jeedom bei bestehendem Plugin-Bestand, Alexa/Google nur als Mikrofon. Start: **Green** oder **ZBDongle-E** — Matrix vor jedem Gerät prüfen.</p>
-</section>
-
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
 <div class="gt-faq__list">
@@ -101,4 +96,8 @@ HA = flexibel, Homey = einfach, Jeedom = FR-Plugins, Sprachassistenten nur ergä
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Ersetzt Homey Home Assistant?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Für viele Haushalte ja. HA gewinnt bei ESPHome und Nischen-Integrationen.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Alles auf Matter umstellen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein — Geräte nach und nach ersetzen; Zigbee-Sensoren mit USB-Stick behalten.</p></div></details>
 </div>
+</section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>HA</strong> für Tiefe und ESPHome, <strong>Homey</strong> für Tempo ohne YAML, <strong>Jeedom</strong> bei FR-Plugin-Bestand, Sprachassistenten nur ergänzend — Start mit Green oder ZBDongle-E, Matrix vor jedem Neu-Gerät.</p></div></article></div>
 </section>
