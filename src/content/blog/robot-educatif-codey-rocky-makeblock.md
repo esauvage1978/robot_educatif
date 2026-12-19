@@ -19,7 +19,32 @@ categories:
   - "Codey Rocky"
   - "Makeblock"
   - "Programmation"
+faqSchema:
+  - question: "À partir de quel âge pour Codey Rocky ?"
+    answer: "Souvent 6 ans et plus : Scratch/mBlock puis une montée Python légère ; à 6–8 ans, un adulte aide pour Bluetooth et mise à jour."
+  - question: "Différence avec un mBot ?"
+    answer: "Codey Rocky est prêt à l'emploi (tête Codey + base Rocky) ; le mBot classique est un kit à monter."
+  - question: "Scratch et Python ?"
+    answer: "Oui : blocs mBlock puis Python sur le même robot sans changer de matériel."
 ---
+<section id="cat-answer" class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p><strong>Codey Rocky</strong> convient aux <strong>6–10 ans</strong> pour mBlock/Scratch puis Python ; peu de montage, capteurs intégrés, écosystème <a href="/marque-makeblock/">Makeblock</a>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/codey-rocky.webp" alt="Robot éducatif Codey Rocky Makeblock" width="1200" height="900" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Trois critères avant d'acheter</h2>
+<p class="gt-section-intro">Pour une classe ou la maison, vérifiez ces points avant la première séance.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Prêt à l'emploi</h3><p class="gt-point__text">Peu de visserie : l'accent est sur la programmation et les capteurs intégrés.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Bluetooth & mBlock</h3><p class="gt-point__text">Prévoir un adulte pour la première paire et l'upload — guides <a href="/installer-mblock-5-sous-windows-10/">mBlock 5</a>.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Vs mBot</h3><p class="gt-point__text">Plus « compagnon » expressif qu'un châssis à monter : voir le <a href="/mbot-vs-codey-rocky-comparatif/">comparatif mBot</a>.</p></div>
+</div>
+</section>
+
 **Codey Rocky** est un robot éducatif **[Makeblock](/marque-makeblock/)** en deux parties : un **module « tête » programmable (Codey)** avec écran et capteurs, et une **base mobile (Rocky)** pour se déplacer. Il s’adresse souvent aux **6 ans et plus** et s’intègre dans **mBlock 5**, comme le [mBot2](/mbot2-de-makeblock-le-robot-educatif-pour-apprendre-la-robotique/).
 
 <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/">Accueil</a> · <a href="/marque-makeblock/">Makeblock</a> · Codey Rocky</nav>
@@ -92,8 +117,29 @@ Pour le mode **transfert du programme vers le robot** (exécution autonome), voi
 
 Pour comparer avec d’autres approches Makeblock, voir [CyberPi](/decouvrez-makeblock-cyberpi-une-carte-de-developpement-electronique-polyvalente/), [mBot](/mbot-mon-premier-robot-educatif/) ou [mBot2](/mbot2-de-makeblock-le-robot-educatif-pour-apprendre-la-robotique/).
 
-## Conclusion
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Codey Rocky</strong> est un bon candidat pour une classe ou une famille qui veut un robot capteuriel aligné sur mBlock, avec une montée Python possible — à condition de prévoir un adulte pour la première connexion mBlock/Bluetooth.</p></div></article></div>
+</section>
 
-**Codey Rocky** est un bon candidat pour une **classe ou une famille** qui veut un robot **mignon**, **capteuriel** et **aligné sur mBlock**, avec une montée possible vers **Python**. Les logiciels et le Bluetooth demandent un minimum de **rigueur** au démarrage, mais le potentiel pédagogique est net pour le **cycle primaire / début collège**. Les ressources ci-dessus donnent des **exemples de programmes** réutilisables ou adaptables pour vos séquences.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">À partir de quel âge ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Souvent 6 ans et plus ; à 6–8 ans, un adulte aide pour les mises à jour et le Bluetooth.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Différence avec un mBot ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Codey Rocky est prêt à l'emploi ; le mBot classique est un kit aluminium à monter.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Scratch et Python sur le même robot ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Oui : blocs mBlock puis mode Python dans mBlock 5, sans changer de matériel.</p></div>
+</details>
+</div>
+</section>
+
+<aside class="rx-follow" data-pagefind-ignore="all"><h3>Restez sur le sujet</h3><p>Tutoriels robotique, Python et domotique sur Robot Éducatif.</p></aside>
 
 <span class="visually-hidden" aria-hidden="true">Liens Pinterest archivés : <a href="https://www.pinterest.com/pin/create/button/?url=%2Frobot-educatif-codey-rocky-makeblock%2F&amp;description=Codey%20Rocky%20Makeblock%20%3A%20capteurs%2C%20mBlock%2C%20Scratch%20puis%20Python.%20Public%206%20ans%20et%20plus%2C%20sans%20montage%20%C3%A0%20faire.">Pinterest A</a> · <a href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Frobot-educatif.info%2Frobot-educatif-codey-rocky-makeblock%2F&amp;description=Codey+Rocky+%28Makeblock%29+%3A+robot+%C3%A9ducatif+Scratch+et+Python+-+Codey+Rocky+Makeblock+%3A+capteurs%2C+mBlock%2C+Scratch+puis+Python.+Public+6+ans+et+plus%2C+sans+montage+%C3%A0+faire.">Pinterest B</a></span>

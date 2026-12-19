@@ -6,6 +6,13 @@ updatedDate: 2026-11-30T00:00:00Z
 category: "debuter"
 heroImage: "/images/domotique/homey-agent-ia/conversation-agent-ia-homey.webp"
 priority: 2
+faqSchema:
+  - question: "L'agent peut-il casser mes flows existants ?"
+    answer: "Il peut faire ce que la clé autorise. Limitez les permissions, demandez explicitement de ne pas toucher aux autres flows, et relisez après chaque création."
+  - question: "Faut-il savoir programmer ?"
+    answer: "Non : une phrase en français suffit, mais il faut savoir relire un flow dans l'application Homey."
+  - question: "Que se passe-t-il si je révoque la clé ?"
+    answer: "L'agent perd l'accès ; les flows déjà créés restent en place et continuent de tourner sur la Homey."
 ---
 
 import ProductBox from '../../components/ProductBox.astro';
@@ -18,6 +25,24 @@ export const Shot = ({src, alt, caption, w, h, max}) => (
 );
 
 *Testé à la maison le 25 novembre 2026.*
+
+<section id="cat-answer" class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p>Une <strong>clé API Homey Pro</strong> avec droits minimaux permet à un <strong>agent IA</strong> de lire les cartes Flow et de <strong>créer un Advanced Flow</strong> sur simple demande — à condition de <strong>relire</strong> chaque automatisation dans l’app.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/domotique/homey-agent-ia/conversation-agent-ia-homey.webp" alt="Conversation avec l'agent IA Homey pour créer un Advanced Flow" width="647" height="385" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Trois règles avant de confier une clé</h2>
+<p class="gt-section-intro">Ces réflexes limitent les erreurs quand l’agent agit sur votre maison.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Moindre privilège</h3><p class="gt-point__text">Une clé dédiée, uniquement lire/contrôler les appareils et créer des Flows si besoin.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Relecture</h3><p class="gt-point__text">Ouvrez l’onglet Flow après chaque création : bon appareil, bonne heure, flow activé.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Révocation</h3><p class="gt-point__text">En cas de doute, supprimez la clé dans Paramètres → Clés d’API.</p></div>
+</div>
+</section>
 
 Ce soir, je n'ai pas ouvert l'éditeur de Flows. J'ai écrit une phrase à un agent IA : « peux-tu me créer un advanced flow qui allume la prise extérieure à 18h et l'éteint à 21h ». Une minute plus tard, l'Advanced Flow existait, activé, dans ma **Homey Pro**. Voici comment c'est branché, ce que j'ai vérifié derrière, et pourquoi je reste prudent.
 
@@ -136,19 +161,34 @@ Pour un usage comme le mien, une prise extérieure Zigbee étanche suffit. Celle
   cons={["Non testée sur ma Homey", "Format de fiche à vérifier selon le pays"]}
 />
 
-## Questions fréquentes
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<div class="rx"><article class="cmp-c v"><div class="brand"><b>Homey Pro</b> · clé API + agent IA</div><div><span class="pname">Advanced Flows sur demande</span></div><div class="cmp-body"><div class="feat"><p><strong>Utile pour des horaires simples</strong> (prises, lumières) si vous relisez chaque flow et gardez une clé révocable à permissions minimales.</p></div></div></article></div>
+</section>
 
-**L'agent peut-il casser mes flows existants ?**
-Il peut faire ce que la clé autorise. Dans mon cas, il n'a pas touché à « Garage ouvert >= 10 min », et je le lui demande explicitement dans mes prompts. Limitez les permissions et relisez après chaque création.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">L'agent peut-il casser mes flows existants ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Il peut faire ce que la clé autorise. Limitez les permissions et relisez après chaque création ; indiquez dans le prompt de ne pas modifier les autres flows.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Faut-il savoir programmer ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Non : une phrase en français suffit, mais il faut savoir relire un flow dans l’application Homey.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Que se passe-t-il si je révoque la clé ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>L’agent perd l’accès ; les flows déjà créés restent en place et continuent sur la box.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Ancienne Homey Pro (2019) ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>D’après Athom sur le forum, les clés API concernent la nouvelle génération de Homey Pro.</p></div>
+</details>
+</div>
+</section>
 
-**Faut-il savoir programmer ?**
-Non. Je n'ai écrit aucune ligne de code : une phrase en français a suffi. Il faut en revanche savoir relire un flow dans l'appli.
-
-**Que se passe-t-il si je révoque la clé ?**
-L'agent perd l'accès à la Homey. Les flows déjà créés restent en place et continuent de tourner.
-
-**Cela marche-t-il sur une ancienne Homey Pro (2019) ?**
-D'après un développeur d'Athom sur le forum officiel, les clés API sont réservées à la nouvelle génération de Homey Pro.
+<aside class="rx-follow" data-pagefind-ignore="all"><h3>Restez sur le sujet</h3><p>Domotique, robotique éducative et tutoriels Python sur Robot Éducatif.</p></aside>
 
 ## Sources
 

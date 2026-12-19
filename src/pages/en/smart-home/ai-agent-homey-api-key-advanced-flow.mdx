@@ -4,6 +4,13 @@ title: "An AI agent builds my Homey Advanced Flows with an API key"
 description: "Hands-on: a Homey Pro API key given to a Grok AI agent, which creates an Advanced Flow from one sentence and controls the home by voice or by typed prompt."
 updated: "25 November 2026"
 heroImage: "/images/domotique/homey-agent-ia/conversation-agent-ia-homey.webp"
+faqSchema:
+  - question: "Can the agent break my existing flows?"
+    answer: "It can do whatever the key allows. Limit permissions, ask explicitly not to touch other flows, and review after each creation."
+  - question: "Do I need to code?"
+    answer: "No: one plain-language sentence is enough, but you must be able to read a flow in the Homey app."
+  - question: "What happens if I revoke the key?"
+    answer: "The agent loses access; flows already created stay on the Homey and keep running."
 ---
 
 export const Shot = ({src, alt, caption, w, h, max}) => (
@@ -16,6 +23,24 @@ export const Shot = ({src, alt, caption, w, h, max}) => (
 *Also available in [French](/domotique/agent-ia-homey-cle-api-advanced-flow/).*
 
 *Tested at home on 25 November 2026.*
+
+<section id="cat-answer" class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">The answer in 30 seconds</h2>
+<p>A <strong>Homey Pro API key</strong> with least privilege lets an <strong>AI agent</strong> read Flow cards and <strong>create an Advanced Flow</strong> from one sentence — if you <strong>review</strong> every automation in the app.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/domotique/homey-agent-ia/conversation-agent-ia-homey.webp" alt="Chat with the Homey AI agent about creating an Advanced Flow" width="647" height="385" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Three rules before you share a key</h2>
+<p class="gt-section-intro">These habits reduce mistakes when an agent acts on your home.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Least privilege</h3><p class="gt-point__text">One dedicated key: read/control devices and create Flows only if you need that.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Review</h3><p class="gt-point__text">Open the Flow tab after each creation: right device, right time, flow enabled.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Revocation</h3><p class="gt-point__text">If in doubt, delete the key under Settings → API Keys.</p></div>
+</div>
+</section>
 
 Tonight I did not open the Flow editor. I wrote one sentence to an AI agent: "can you create an advanced flow that turns the outdoor plug on at 6pm and off at 9pm" (I wrote it in French). A minute later the Advanced Flow existed, enabled, on my **Homey Pro**. Here is how it is wired, what I checked afterwards, and why I stay careful.
 
@@ -111,19 +136,34 @@ I chose an API key with a Grok agent for a practical reason: I already use this 
 
 Everything runs on a Homey Pro (2026 model), which I [unboxed and set up here](/en/smart-home/homey-pro-unboxing-setup/). To choose between hubs, see [Home Assistant, Jeedom or Homey](/en/smart-home/home-assistant-jeedom-homey-which-hub/). Availability of the Homey Pro varies by country: see the [official Homey Pro page](https://homey.app/en-gb/homey-pro/). For a schedule like mine, any weatherproof outdoor smart plug supported by your Homey will do; check the Homey App Store before buying.
 
-## Frequently asked questions
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<div class="rx"><article class="cmp-c v"><div class="brand"><b>Homey Pro</b> · API key + AI agent</div><div><span class="pname">Advanced Flows on demand</span></div><div class="cmp-body"><div class="feat"><p><strong>Handy for simple schedules</strong> (plugs, lights) if you review each flow and keep a revocable key with minimal permissions.</p></div></div></article></div>
+</section>
 
-**Can the agent break my existing flows?**
-It can do whatever the key allows. In my case it did not touch "Garage ouvert >= 10 min", and I say so explicitly in my prompts. Limit permissions and review after each creation.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Can the agent break my existing flows?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>It can do whatever the key allows. Limit permissions, say explicitly not to change other flows, and review after each creation.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Do I need to code?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>No: one sentence is enough, but you need to read flows in the Homey app.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">What happens if I revoke the key?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>The agent loses access; existing flows stay on the hub and keep running.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Older Homey Pro (2019)?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>According to Athom on the forum, API keys apply to the newer Homey Pro generation.</p></div>
+</details>
+</div>
+</section>
 
-**Do I need to code?**
-No. I did not write a single line of code: one sentence was enough. You do need to be able to read a flow in the app.
-
-**What happens if I revoke the key?**
-The agent loses access to the Homey. Flows already created stay in place and keep running.
-
-**Does it work on an older Homey Pro (2019)?**
-According to an Athom developer on the official forum, API keys are only available on the newer generation of Homey Pro.
+<aside class="rx-follow" data-pagefind-ignore="all"><h3>Stay on topic</h3><p>Smart home, educational robotics and Python tutorials on Robot Éducatif.</p></aside>
 
 ## Sources
 

@@ -3,6 +3,7 @@ layout: ../../layouts/EnPost.astro
 title: "Intermediate Python: virtual environments and pip"
 description: "Python virtual environments: create a venv, activate it, install with pip, and freeze a requirements file. Twenty corrected exercises, step by step."
 updated: "2 November 2026"
+heroImage: "/images/blog-thumbnails/python-inter-venv-pip.webp"
 faqSchema:
   - question: "Why use venv instead of pip install --user?"
     answer: "--user installs into a user folder shared by all of your scripts. A venv isolates one project so versions do not get mixed."
@@ -13,6 +14,24 @@ faqSchema:
 ---
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
+
+<section id="cat-answer" class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">The answer in 30 seconds</h2>
+<p>On Python 3, create an isolated environment with <code>python -m venv .venv</code>, activate it, then run <code>pip install</code> inside that env — not on the system Python.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog-thumbnails/python-inter-venv-pip.webp" alt="Python virtual environment workflow diagram" width="1200" height="630" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Three habits that save classroom laptops</h2>
+<p class="gt-section-intro">Before you install anything on a shared or school machine.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">One venv per project</h3><p class="gt-point__text">Keep <code>.venv</code> in <code>.gitignore</code> and commit <code>requirements.txt</code> instead.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">python -m pip</h3><p class="gt-point__text">Prefer <code>python -m pip</code> when several Python versions are installed.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Pin versions</h3><p class="gt-point__text"><code>pip freeze &gt; requirements.txt</code> reproduces the same environment elsewhere.</p></div>
+</div>
+</section>
 
 > **Direct answer (November 2026)** — On Python 3, create an isolated environment with `python -m venv .venv`, activate it (`source .venv/bin/activate`, or `.venv\Scripts\activate` on Windows), then install packages with `pip install`. The usual order is **venv first**, **pip next**, inside the activated environment.
 
@@ -306,3 +325,28 @@ requests==2.31.0
 ## On Amazon
 
 - Python deployment books: Check today's price on Amazon
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p><strong>Create a venv before every new project</strong> and freeze <code>requirements.txt</code> once dependencies settle — that is the base for pathlib, classes, and pytest in the intermediate track.</p>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Why use venv instead of pip install --user?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p><code>--user</code> installs into a shared user folder; a venv isolates one project so versions do not mix.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Should I commit the .venv folder to Git?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>No. Add <code>.venv/</code> to <code>.gitignore</code> and commit <code>requirements.txt</code>.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">pip says externally managed environment on Linux</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Create a venv (recommended) or use the system package (<code>apt install python3-xxx</code>).</p></div>
+</details>
+</div>
+</section>
+
+<aside class="rx-follow" data-pagefind-ignore="all"><h3>Stay on topic</h3><p>Educational robotics, Python and smart-home tutorials on Robot Éducatif.</p></aside>

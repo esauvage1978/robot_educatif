@@ -5,6 +5,13 @@ title: "Een AI-agent maakt mijn Homey Advanced Flows met een API-sleutel"
 description: "Praktijkervaring: een API-sleutel van de Homey Pro voor een Grok AI-agent, die met één zin een Advanced Flow maakt en het huis bedient met spraak of een prompt."
 updated: "25 november 2026"
 heroImage: "/images/domotique/homey-agent-ia/conversation-agent-ia-homey.webp"
+faqSchema:
+  - question: "Kan de agent bestaande flows verpesten?"
+    answer: "Hij kan wat de sleutel toestaat. Beperk rechten, vraag expliciet andere flows niet aan te raken en controleer na elke creatie."
+  - question: "Moet ik kunnen programmeren?"
+    answer: "Nee: één zin volstaat, maar u moet een flow in de Homey-app kunnen nalezen."
+  - question: "Wat als ik de sleutel intrek?"
+    answer: "De agent verliest toegang; bestaande flows blijven op de Homey draaien."
 ---
 
 import ProductBox from '../../components/ProductBox.astro';
@@ -19,6 +26,24 @@ export const Shot = ({src, alt, caption, w, h, max}) => (
 *Ook beschikbaar in het [Frans](/domotique/agent-ia-homey-cle-api-advanced-flow/) en het [Engels](/en/smart-home/ai-agent-homey-api-key-advanced-flow/).*
 
 *Thuis getest op 25 november 2026.*
+
+<section id="cat-answer" class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">Het antwoord in 30 seconden</h2>
+<p>Met een <strong>Homey Pro API-sleutel</strong> met minimale rechten kan een <strong>AI-agent</strong> Flow-kaarten lezen en van één zin een <strong>Advanced Flow</strong> maken — als u elke automatisering in de app <strong>nakijkt</strong>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/domotique/homey-agent-ia/conversation-agent-ia-homey.webp" alt="Chat met de Homey AI-agent over een Advanced Flow" width="647" height="385" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Drie regels vóór u een sleutel deelt</h2>
+<p class="gt-section-intro">Zo voorkomt u fouten wanneer een agent uw huis aanstuurt.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Minimale rechten</h3><p class="gt-point__text">Eigen sleutel: apparaten lezen/sturen en flows alleen aanmaken indien nodig.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Nalezen</h3><p class="gt-point__text">Open na elke creatie het tabblad Flow: apparaat, tijd, flow ingeschakeld.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Intrekken</h3><p class="gt-point__text">Bij twijfel de sleutel verwijderen onder Instellingen → API-sleutels.</p></div>
+</div>
+</section>
 
 Vanavond heb ik de Flow-editor niet geopend. Ik schreef één zin aan een AI-agent (in het Frans): "kun je een advanced flow maken die het buitenstopcontact om 18 uur aanzet en om 21 uur uitzet?" Een minuut later stond de Advanced Flow, ingeschakeld, op mijn **Homey Pro**. Zo is het gekoppeld, dit heb ik daarna gecontroleerd, en daarom blijf ik voorzichtig.
 
@@ -137,19 +162,34 @@ Voor gebruik zoals het mijne volstaat een weerbestendig Zigbee-buitenstopcontact
   cons={["Niet getest op mijn Homey", "Compatibiliteit vooraf controleren"]}
 />
 
-## Veelgestelde vragen
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Onze conclusie</h2>
+<div class="rx"><article class="cmp-c v"><div class="brand"><b>Homey Pro</b> · API-sleutel + AI-agent</div><div><span class="pname">Advanced Flows op aanvraag</span></div><div class="cmp-body"><div class="feat"><p><strong>Handig voor eenvoudige schema’s</strong> (stopcontacten, licht) als u elke flow naleest en een intrekbare sleutel met minimale rechten gebruikt.</p></div></div></article></div>
+</section>
 
-**Kan de agent mijn bestaande flows kapotmaken?**
-Hij kan wat de sleutel toestaat. Bij mij liet hij "Garage ouvert >= 10 min" ongemoeid, en ik zet dat expliciet in mijn prompts. Beperk de rechten en lees na na elke aanmaak.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Veelgestelde vragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Kan de agent mijn bestaande flows kapotmaken?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Hij kan wat de sleutel toestaat. Beperk rechten, vraag andere flows niet te wijzigen en controleer na elke aanmaak.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Moet ik kunnen programmeren?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Nee: één zin volstaat, maar u moet een flow in de Homey-app kunnen nalezen.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Wat als ik de sleutel intrek?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>De agent verliest toegang; bestaande flows blijven op de Homey draaien.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Oudere Homey Pro (2019)?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Volgens Athom op het forum zijn API-sleutels voor de nieuwe generatie Homey Pro.</p></div>
+</details>
+</div>
+</section>
 
-**Moet ik kunnen programmeren?**
-Nee. Ik schreef geen regel code: één zin was genoeg. Wel moet u een flow in de app kunnen nalezen.
-
-**Wat gebeurt er als ik de sleutel intrek?**
-De agent verliest de toegang tot de Homey. Bestaande flows blijven staan en blijven draaien.
-
-**Werkt dit op een oudere Homey Pro (2019)?**
-Volgens een ontwikkelaar van Athom op het officiële forum zijn API-sleutels alleen beschikbaar op de nieuwe generatie Homey Pro.
+<aside class="rx-follow" data-pagefind-ignore="all"><h3>Blijf op het thema</h3><p>Smart home, educatieve robotica en Python-tutorials op Robot Éducatif.</p></aside>
 
 ## Bronnen
 
