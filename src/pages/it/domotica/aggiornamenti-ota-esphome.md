@@ -2,8 +2,17 @@
 layout: ../../../layouts/ItPost.astro
 title: Aggiornamenti OTA ESPHome senza cavo
 description: "Aggiornate un ESP32 via Wi-Fi con ESPHome: OTA, password, Home Assistant, safe mode e problemi frequenti. Materiale, schema GPIO, YAML ESPHome e Home Assis"
+heroImage: "/images/illustrations/esp32-esphome-capteur-temperature.webp"
 updated: "30 ottobre 2026"
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">The answer in 30 seconds</h2>
+<p><strong>OTA</strong> updates flash a running ESP32 over Wi‑Fi after the first USB install. Keep `ota:` and `safe_mode` in YAML, stay on the same LAN as Home Assistant, and retry over USB if a build fails.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/esp32-esphome-capteur-temperature.webp" alt="" width="1200" height="675" loading="lazy" decoding="async" /></figure>
+</section>
 
 **OTA** sta per «Over The Air», letteralmente «via etere»: aggiornare il programma di un ESP32, una piccola scheda elettronica con Wi-Fi, tramite la rete wireless, senza scollegarlo dal muro né riportarlo al computer per collegare un cavo USB. Per un sensore fissato nel controsoffitto, un tablet a muro o un’elettrovalvola in giardino, è ciò che rende la manutenzione praticabile: modificate il file di configurazione (lo YAML) comodamente dal divano e la scheda si aggiorna da sola.
 
@@ -72,3 +81,15 @@ Mantenete una password OTA, non esponetela mai su Internet (la porta 3232 non de
 Avanti: [progetti ESP32 passo dopo passo](/it/domotica/progetti-esp32-domotica/) e [basi del cablaggio GPIO](/it/domotica/basi-cablaggio-esp32-gpio/).
 
 <small>Aggiornato il 30 ottobre 2026. Fonte: [documentazione ESPHome, piattaforma OTA](https://esphome.io/components/ota/esphome/). I valori predefiniti possono cambiare tra le versioni.</small>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Enable OTA on every ESPHome node you mount out of reach; test once on the bench.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Is OTA safe without USB?</summary><p>Yes if the first flash included `ota:` and Wi‑Fi works — keep safe mode enabled.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>What if OTA fails?</summary><p>Use USB serial fallback and re-flash the last known good YAML.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Does Home Assistant trigger OTA?</summary><p>ESPHome dashboard or add-on compiles and pushes builds over the LAN.</p></details>
+</section>

@@ -2,9 +2,30 @@
 layout: ../../../layouts/EsPost.astro
 title: "Guías de domótica para el hogar en España"
 description: "Guías independientes de domótica para hogares en España: cómo empezar, centrales Home Assistant, dongles Zigbee, enchufes inteligentes y módulos Shelly, con las reglas de enchufe, tensión y marcado."
-updated: "24 de octubre de 2026"
+heroImage: "/images/illustrations/home-assistant-raspberry-pi-5-installation.webp"
+faqSchema:
+  - question: "¿Por dónde empiezo en España?"
+    answer: "Guía para principiantes, luego Home Assistant Green o Raspberry Pi 5."
+  - question: "¿Basta la app de marca?"
+    answer: "Para pocos dispositivos sí; Home Assistant mezcla marcas en local."
+  - question: "¿Qué dongle Zigbee primero?"
+    answer: "Un stick CC2652 o Connect ZBT-2 — ver comparativa."
+  - question: "¿Sirven guías de EE. UU.?"
+    answer: "Conceptos sí; enchufes y tiendas difieren."
+  - question: "¿ESP32 sin central?"
+    answer: "Sí en pruebas; Home Assistant aporta cuadro de mandos."
+updated: "19 de diciembre de 2026"
 ---
 
+Algunos enlaces son de afiliación (`/go/`). Comprueba el precio el día de la compra.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">La respuesta en 30 segundos</h2>
+<p><strong>Una central</strong> (Home Assistant Green o Pi 5), <strong>un protocolo</strong> (Zigbee o Matter) y <strong>una habitación</strong> bastan al principio. Este hub reúne las guías con reglas de enchufe Schuko y 230 V en España.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="Home Assistant en Raspberry Pi 5" width="960" height="540" /></figure>
+</section>
 Nuestras guías de domótica, reescritas para **hogares en España**: señalamos dónde el tipo de enchufe (Schuko tipo F), la tensión de red (230 V) y el marcado (CE) cambian lo que conviene comprar.
 
 ## Solución de problemas & referencia (nuevo)
@@ -60,3 +81,9 @@ Aquí tienes las **26 guías** de esta sección, agrupadas por tema. Los datos t
 - [Cámara de vigilancia exterior solar](/es/domotica/camara-vigilancia-exterior-solar-iegeek/) — ieGeek S7, ZY-C2, ZS-GX4S, ZY-G4
 
 **Nuestra recomendación:** ¿empiezas de cero? Lee primero [Domótica para principiantes](/es/domotica/como-empezar/) y elige después tu central con [Home Assistant Green vs Raspberry Pi 5](/es/domotica/home-assistant-green-vs-raspberry-pi-5/).
+
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Conclusión</h2>
+<p>Lee <a href="/es/domotica/como-empezar/">cómo empezar</a>, instala <strong>Home Assistant</strong> en Green o Pi 5, añade un <a href="/es/domotica/mejor-dongle-zigbee-home-assistant/">dongle Zigbee</a> y automatiza un caso real antes de ampliar.</p>
+</section>

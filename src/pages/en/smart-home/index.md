@@ -2,8 +2,30 @@
 layout: ../../../layouts/EnPost.astro
 title: "Smart home guides for UK and US homes: where to start"
 description: "Independent smart home guides for UK and US homes: getting started, Home Assistant hubs, Zigbee dongles and smart plugs, with local plug and voltage rules."
-updated: "24 October 2026"
+updated: "19 December 2026"
+heroImage: "/images/illustrations/home-assistant-raspberry-pi-5-installation.webp"
+faqSchema:
+  - question: "Where should a UK or US beginner start?"
+    answer: "Read getting started, then choose Home Assistant Green or Raspberry Pi 5."
+  - question: "Do I need Home Assistant or a brand app?"
+    answer: "A brand app is enough for a few devices; HA helps when you mix brands locally."
+  - question: "Which Zigbee dongle first?"
+    answer: "A well-supported CC2652 or Connect ZBT-2 stick—see our dongle comparison."
+  - question: "Will a US guide work in the UK?"
+    answer: "Concepts yes; plugs, voltage and listings differ—follow the hub for your market."
+  - question: "Can I start with ESP32 without a hub?"
+    answer: "Yes for bench tests; Home Assistant adds dashboards and automations."
 ---
+
+Some links are affiliate links (`/go/`). We may earn a commission at no extra cost to you.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p><strong>Start with one hub</strong> (Home Assistant Green or Pi 5), <strong>one protocol</strong> (often Zigbee or Matter) and <strong>one room</strong> before buying sensors everywhere. This hub lists every guide in the section with UK/US plug and voltage notes.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="Home Assistant on Raspberry Pi 5" width="960" height="540" /></figure>
+</section>
 
 Our smart home guides, rewritten for **UK and US homes**: we flag where plugs (Type G or Type A/B), mains voltage (230 V or 120 V) and safety markings (UKCA, FCC, UL/ETL) change what you should buy.
 
@@ -60,6 +82,22 @@ Below are all **26 guides** in this section, grouped by topic. Specifications co
 - [Solar outdoor security cameras](/en/smart-home/solar-outdoor-security-camera-iegeek/) — ieGeek S7, ZY-C2, ZS-GX4S, ZY-G4 compared
 
 **Where to start:** new to the smart home? Read [Smart home for beginners](/en/smart-home/getting-started/), then choose your hub in [Home Assistant Green vs Raspberry Pi 5](/en/smart-home/home-assistant-green-vs-raspberry-pi-5/).
+
+<div class="tableau empile">
+<table>
+<thead><tr><th scope="col">Topic</th><th scope="col">First guide</th><th scope="col">Why</th></tr></thead>
+<tbody>
+<tr><td>Beginner</td><td><a href="/en/smart-home/getting-started/">Getting started</a></td><td>Protocols and a weekend plan</td></tr>
+<tr><td>Hub</td><td><a href="/en/smart-home/home-assistant-green-vs-raspberry-pi-5/">Green vs Pi 5</a></td><td>Hardware choice</td></tr>
+<tr><td>Radio</td><td><a href="/en/smart-home/best-zigbee-dongle-home-assistant/">Zigbee dongle</a></td><td>One stick for many sensors</td></tr>
+</tbody>
+</table>
+</div>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Read <a href="/en/smart-home/getting-started/">getting started</a>, install <strong>Home Assistant</strong> on Green or Pi 5, add a <a href="/en/smart-home/best-zigbee-dongle-home-assistant/">Zigbee dongle</a>, then automate one real scenario (light, door or temperature) before expanding.</p>
+</section>
 
 ## FAQ
 

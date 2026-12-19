@@ -2,8 +2,17 @@
 layout: ../../layouts/EsPost.astro
 title: "Eilik: un compañero de mesa, no un kit de código"
 description: "Para qué sirve un robot de mesa como Eilik en un taller: tacto, reacciones y sesiones cortas. No sustituye a un robot programable."
+heroImage: "/images/illustrations/robot-educatif-eilik-compagnon.webp"
 updated: "12 de noviembre de 2026"
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">The answer in 30 seconds</h2>
+<p><strong>Eilik</strong> is a <strong>desktop companion</strong> for touch reactions and short workshops — not a programmable robotics kit.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/robot-educatif-eilik-compagnon.webp" alt="" width="1200" height="800" loading="lazy" decoding="async" /></figure>
+</section>
 
 **Eilik** está entre los compañeros pequeños de mesa: reacciona al tacto, muestra animaciones en una pantalla pequeña y propone juegos cortos o « estados de ánimo ». Esta página dice para qué sirve. No es un kit de robótica ni un curso de programación.
 
@@ -40,3 +49,15 @@ La programación abierta, un recorrido pensado por el alumnado, o un trimestre d
 **¿Basta para un curso de programación?** No como única herramienta. Puede ser el motivo para empezar.
 
 **¿En qué se diferencia de un robot de clase?** Eilik pone el peso en un personaje y en reacciones ya hechas. Un robot de aula lo pone en escribir el comportamiento. Los dos pueden estar en el mismo curso. No es el mismo trabajo.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>See the guides linked above for your next step.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Is Eilik a coding robot?</summary><p>No — it is a desktop companion for short reactive sessions.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>What age?</summary><p>Roughly 8–14 as a conversation starter, not a full-year coding course.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Computer required?</summary><p>Often not for play; programming projects use a computer elsewhere.</p></details>
+</section>
