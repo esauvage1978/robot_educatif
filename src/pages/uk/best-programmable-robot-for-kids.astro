@@ -2,10 +2,161 @@
 import EnPost from '../../layouts/EnPost.astro';
 import BestProgrammableRobotAngloBody from '../../components/BestProgrammableRobotAngloBody.astro';
 import { BEST_PROGRAMMABLE_ROBOT_ANGLO } from '../../data/bestProgrammableRobotAnglo.mjs';
+import { productAffiliateHref } from '../../lib/productGoUrl.mjs';
 
 const c = BEST_PROGRAMMABLE_ROBOT_ANGLO.uk;
+const market = c.market;
+const heroImage = '/images/products/mbot2.webp';
+const faqSchema = [
+	{
+		question: 'Which programmable robot for an 8-year-old in the UK?',
+		answer: 'mBot with mBlock blocks often fits Key Stage 2 with an adult for the first Bluetooth pairing.',
+	},
+	{
+		question: 'mBot or mBot2 for Year 6?',
+		answer: 'mBot for budget and blocks; mBot2 if you want Python, CyberPi and longer secondary projects.',
+	},
+	{
+		question: 'Are GBP prices on this page live?',
+		answer: 'No — use our /go/ links to Amazon.co.uk and confirm VAT-inclusive price at checkout.',
+	},
+];
+
+function go(id: string) {
+	return productAffiliateHref({ productId: id, market });
+}
 ---
 
-<EnPost title={c.title} description={c.description} updated={c.updated} lang={c.htmlLang}>
+<EnPost title={c.title} description={c.description} updated={c.updated} lang={c.htmlLang} heroImage={heroImage} faqSchema={faqSchema}>
+	<section class="gt-answer">
+		<div class="gt-answer__body">
+			<h2 id="cat-answer">The answer in 30 seconds</h2>
+			<p>
+				<strong>Ages 5–7:</strong> <a href={go('botley-2')}>Botley 2.0</a> screen-free. <strong>8–12:</strong>{' '}
+				<a href={go('mbot')}>mBot</a> in mBlock. <strong>10–14:</strong> <a href={go('mbot2')}>mBot2</a> for Python.{' '}
+				<strong>Teen Arduino:</strong> <a href={go('elegoo-robot-car')}>ELEGOO car</a>. Prices in the table use our latest Amazon.co.uk snapshot.
+			</p>
+		</div>
+		<figure class="gt-answer__media">
+			<img src="/images/products/mbot2.webp" alt="Makeblock mBot2" width="1200" height="800" loading="eager" decoding="async" />
+		</figure>
+	</section>
+
+	<section class="gt-points">
+		<h2 id="points">What to check before you buy</h2>
+		<div class="gt-points__grid">
+			<div class="gt-point">
+				<h3>Key Stage fit</h3>
+				<p>Match computing expectations — see <a href="/uk/best-robot-for-an-8-year-old/">8-year</a> and <a href="/uk/best-robot-for-a-10-year-old/">10-year</a> guides.</p>
+			</div>
+			<div class="gt-point">
+				<h3>Setup before Christmas</h3>
+				<p>Install <a href="/en/install-mblock-5-windows/">mBlock 5</a> and charge cells before 24 December.</p>
+			</div>
+			<div class="gt-point">
+				<h3>True budget</h3>
+				<p>AA cells, storage and courier cut-offs matter as much as list price.</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="gt-products" aria-labelledby="gt-products-title">
+		<h2 id="gt-products-title" class="gt-h2">Three picks to compare first</h2>
+		<div class="rx">
+			<div class="cmp">
+				<article class="cmp-c v">
+					<div class="brand"><b>Makeblock</b></div>
+					<div><h3 class="pname">mBot</h3></div>
+					<div class="cmp-body">
+						<a href={go('mbot')} rel="sponsored nofollow noopener" target="_blank">
+							<img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" />
+						</a>
+						<div class="feat">
+							<p><strong>+</strong></p>
+							<ul><li>Scratch/mBlock, quick build</li><li>Common in UK primaries</li></ul>
+							<p><strong>−</strong></p>
+							<ul><li>Limited Python</li></ul>
+							<p><strong>Main drawback:</strong> Upgrade path is mBot2, not RJ25 add-ons.</p>
+						</div>
+					</div>
+					<div class="cmp-foot">
+						<a class="cta v" href={go('mbot')} rel="sponsored nofollow noopener" target="_blank">Amazon.co.uk</a>
+					</div>
+				</article>
+				<article class="cmp-c v">
+					<div class="brand"><b>Makeblock</b></div>
+					<div><h3 class="pname">mBot2</h3></div>
+					<div class="cmp-body">
+						<a href={go('mbot2')} rel="sponsored nofollow noopener" target="_blank">
+							<img src="/images/products/mbot2.webp" alt="mBot2" width="600" height="600" loading="lazy" decoding="async" />
+						</a>
+						<div class="feat">
+							<p><strong>+</strong></p>
+							<ul><li>CyberPi, Python, Wi-Fi</li><li>KS2–3 projects</li></ul>
+							<p><strong>−</strong></p>
+							<ul><li>Higher price than mBot</li></ul>
+							<p><strong>Main drawback:</strong> mBuild ports, not classic RJ25.</p>
+						</div>
+					</div>
+					<div class="cmp-foot">
+						<a class="cta v" href={go('mbot2')} rel="sponsored nofollow noopener" target="_blank">Amazon.co.uk</a>
+					</div>
+				</article>
+				<article class="cmp-c v">
+					<div class="brand"><b>Learning Resources</b></div>
+					<div><h3 class="pname">Botley 2.0</h3></div>
+					<div class="cmp-body">
+						<a href={go('botley-2')} rel="sponsored nofollow noopener" target="_blank">
+							<img src="/images/products/botley-2.webp" alt="Botley 2.0" width="600" height="600" loading="lazy" decoding="async" />
+						</a>
+						<div class="feat">
+							<p><strong>+</strong></p>
+							<ul><li>No tablet, ages 5–7</li><li>Floor sequences</li></ul>
+							<p><strong>−</strong></p>
+							<ul><li>Lower ceiling before text code</li></ul>
+							<p><strong>Main drawback:</strong> Less bridge to Python long term.</p>
+						</div>
+					</div>
+					<div class="cmp-foot">
+						<a class="cta v" href={go('botley-2')} rel="sponsored nofollow noopener" target="_blank">Amazon.co.uk</a>
+					</div>
+				</article>
+			</div>
+		</div>
+	</section>
+
 	<BestProgrammableRobotAngloBody marketKey="uk" />
+
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+		<div class="rx">
+			<div class="cmp rx-one">
+				<article class="cmp-c v">
+					<div class="brand"><b>Makeblock</b> · mBot</div>
+					<div><span class="pname">Default UK family pick for Key Stage 2</span></div>
+					<div class="cmp-body">
+						<a href={go('mbot')} target="_blank" rel="sponsored nofollow noopener">
+							<img src="/images/products/mbot.webp" alt="Makeblock mBot" width="300" height="300" loading="lazy" decoding="async" data-nozoom />
+						</a>
+						<div class="feat">
+							<p>
+								<strong>mBot</strong> balances price, teacher familiarity and mBlock tutorials. Choose <strong>mBot2</strong> when Python is
+								already on the curriculum — <a href="/en/mbot-vs-mbot2/">compare</a>.
+							</p>
+						</div>
+					</div>
+					<div class="cmp-foot">
+						<a class="cta v" href={go('mbot')} data-go="amazon" target="_blank" rel="sponsored nofollow noopener">See mBot on Amazon.co.uk</a>
+					</div>
+				</article>
+			</div>
+		</div>
+	</section>
+
+	<section class="gt-faq">
+		<h2 id="gt-faq-title">Questions parents ask</h2>
+		<details class="gt-fold gt-fold--faq"><summary>Which robot for an 8-year-old in the UK?</summary><p><a href={go('mbot')}>mBot</a> with mBlock — plan Bluetooth help the first session.</p></details>
+		<details class="gt-fold gt-fold--faq"><summary>mBot or mBot2 for Year 6?</summary><p>mBot on a budget; mBot2 when Python projects matter.</p></details>
+		<details class="gt-fold gt-fold--faq"><summary>Are GBP prices live?</summary><p>Confirm on Amazon.co.uk via our <code>/go/</code> links — VAT where listed.</p></details>
+	</section>
 </EnPost>

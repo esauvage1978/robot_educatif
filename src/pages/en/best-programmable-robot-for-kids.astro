@@ -2,10 +2,165 @@
 import EnPost from '../../layouts/EnPost.astro';
 import BestProgrammableRobotAngloBody from '../../components/BestProgrammableRobotAngloBody.astro';
 import { BEST_PROGRAMMABLE_ROBOT_ANGLO } from '../../data/bestProgrammableRobotAnglo.mjs';
+import { productAffiliateHref } from '../../lib/productGoUrl.mjs';
 
 const c = BEST_PROGRAMMABLE_ROBOT_ANGLO.us;
+const market = c.market;
+const heroImage = '/images/products/mbot2.webp';
+const faqSchema = [
+	{
+		question: 'Which programmable robot for an 8-year-old?',
+		answer: 'mBot with mBlock blocks often fits from 8 with an adult for the first install.',
+	},
+	{
+		question: 'mBot or mBot2 for a 10-year-old?',
+		answer: 'mBot for budget and blocks; mBot2 if you want Python, CyberPi and longer projects.',
+	},
+	{
+		question: 'Where do I check today’s US price?',
+		answer: 'Use our /go/ links to Amazon.com — confirm SKU and sales tax at checkout.',
+	},
+];
+
+function go(id: string) {
+	return productAffiliateHref({ productId: id, market });
+}
 ---
 
-<EnPost title={c.title} description={c.description} updated={c.updated} lang={c.htmlLang}>
+<EnPost title={c.title} description={c.description} updated={c.updated} lang={c.htmlLang} heroImage={heroImage} faqSchema={faqSchema}>
+	<section class="gt-answer">
+		<div class="gt-answer__body">
+			<h2 id="cat-answer">The answer in 30 seconds</h2>
+			<p>
+				<strong>Ages 5–7:</strong> <a href={go('botley-2')}>Botley 2.0</a> screen-free. <strong>8–12:</strong>{' '}
+				<a href={go('mbot')}>mBot</a> in mBlock. <strong>10–14:</strong> <a href={go('mbot2')}>mBot2</a> for Python.{' '}
+				<strong>Teen Arduino:</strong> <a href={go('elegoo-robot-car')}>ELEGOO car</a>. See the comparison table below for dated US snapshots.
+			</p>
+		</div>
+		<figure class="gt-answer__media">
+			<img src="/images/products/mbot2.webp" alt="Makeblock mBot2 programmable robot" width="1200" height="800" loading="eager" decoding="async" />
+		</figure>
+	</section>
+
+	<section class="gt-points">
+		<h2 id="points">What to check before you buy</h2>
+		<div class="gt-points__grid">
+			<div class="gt-point">
+				<h3>Age and patience</h3>
+				<p>Match the kit to real attention span — use our <a href="/en/best-robot-for-an-8-year-old/">8-year</a> and <a href="/en/best-robot-for-a-10-year-old/">10-year</a> guides first.</p>
+			</div>
+			<div class="gt-point">
+				<h3>Software</h3>
+				<p>Install <a href="/en/install-mblock-5-windows/">mBlock 5</a> before unboxing day.</p>
+			</div>
+			<div class="gt-point">
+				<h3>True budget</h3>
+				<p>Rechargeable cells, storage and adult driver time count as much as list price.</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="gt-products" aria-labelledby="gt-products-title">
+		<h2 id="gt-products-title" class="gt-h2">Three picks to compare first</h2>
+		<div class="rx">
+			<div class="cmp">
+				<article class="cmp-c v">
+					<div class="brand"><b>Makeblock</b></div>
+					<div><h3 class="pname">mBot</h3></div>
+					<div class="cmp-body">
+						<a href={go('mbot')} rel="sponsored nofollow noopener" target="_blank">
+							<img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" />
+						</a>
+						<div class="feat">
+							<p><strong>+</strong></p>
+							<ul><li>Scratch/mBlock, quick build</li><li>Ultrasonic and line sensors</li></ul>
+							<p><strong>−</strong></p>
+							<ul><li>Limited Python path</li></ul>
+							<p><strong>Main drawback:</strong> Upgrade path is mBot2, not RJ25 add-ons.</p>
+						</div>
+					</div>
+					<div class="cmp-foot">
+						<span class="price"><b>≈ $70</b></span>
+						<span class="when">Checked on 19/12/2026</span>
+						<a class="cta v" href={go('mbot')} rel="sponsored nofollow noopener" target="_blank">Amazon.com</a>
+					</div>
+				</article>
+				<article class="cmp-c v">
+					<div class="brand"><b>Makeblock</b></div>
+					<div><h3 class="pname">mBot2</h3></div>
+					<div class="cmp-body">
+						<a href={go('mbot2')} rel="sponsored nofollow noopener" target="_blank">
+							<img src="/images/products/mbot2.webp" alt="mBot2" width="600" height="600" loading="lazy" decoding="async" />
+						</a>
+						<div class="feat">
+							<p><strong>+</strong></p>
+							<ul><li>CyberPi, Python, Wi-Fi</li><li>Longer curriculum</li></ul>
+							<p><strong>−</strong></p>
+							<ul><li>Higher price than classic mBot</li></ul>
+							<p><strong>Main drawback:</strong> mBuild ecosystem, not classic RJ25 ports.</p>
+						</div>
+					</div>
+					<div class="cmp-foot">
+						<span class="price"><b>≈ $186</b></span>
+						<span class="when">Checked on 19/12/2026</span>
+						<a class="cta v" href={go('mbot2')} rel="sponsored nofollow noopener" target="_blank">Amazon.com</a>
+					</div>
+				</article>
+				<article class="cmp-c v">
+					<div class="brand"><b>Learning Resources</b></div>
+					<div><h3 class="pname">Botley 2.0</h3></div>
+					<div class="cmp-body">
+						<a href={go('botley-2')} rel="sponsored nofollow noopener" target="_blank">
+							<img src="/images/products/botley-2.webp" alt="Botley 2.0" width="600" height="600" loading="lazy" decoding="async" />
+						</a>
+						<div class="feat">
+							<p><strong>+</strong></p>
+							<ul><li>No tablet, ages 5–7</li><li>Sequences on the floor</li></ul>
+							<p><strong>−</strong></p>
+							<ul><li>Lower ceiling before text code</li></ul>
+							<p><strong>Main drawback:</strong> Less bridge to Python long term.</p>
+						</div>
+					</div>
+					<div class="cmp-foot">
+						<a class="cta v" href={go('botley-2')} rel="sponsored nofollow noopener" target="_blank">Amazon.com</a>
+					</div>
+				</article>
+			</div>
+		</div>
+	</section>
+
 	<BestProgrammableRobotAngloBody marketKey="us" />
+
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+		<div class="rx">
+			<div class="cmp rx-one">
+				<article class="cmp-c v">
+					<div class="brand"><b>Makeblock</b> · mBot</div>
+					<div><span class="pname">Default US family pick for grades 3–5</span></div>
+					<div class="cmp-body">
+						<a href={go('mbot')} target="_blank" rel="sponsored nofollow noopener">
+							<img src="/images/products/mbot.webp" alt="Makeblock mBot" width="300" height="300" loading="lazy" decoding="async" data-nozoom />
+						</a>
+						<div class="feat">
+							<p>
+								<strong>mBot</strong> balances price, teacher familiarity and mBlock tutorials. Step up to <strong>mBot2</strong> when
+								Python is already on the wish list — <a href="/en/mbot-vs-mbot2/">compare</a>.
+							</p>
+						</div>
+					</div>
+					<div class="cmp-foot">
+						<a class="cta v" href={go('mbot')} data-go="amazon" target="_blank" rel="sponsored nofollow noopener">See mBot on Amazon.com</a>
+					</div>
+				</article>
+			</div>
+		</div>
+	</section>
+
+	<section class="gt-faq">
+		<h2 id="gt-faq-title">Questions parents ask</h2>
+		<details class="gt-fold gt-fold--faq"><summary>Which programmable robot for an 8-year-old?</summary><p><a href={go('mbot')}>mBot</a> with mBlock blocks, with an adult for Bluetooth the first time.</p></details>
+		<details class="gt-fold gt-fold--faq"><summary>mBot or mBot2 for a 10-year-old?</summary><p>mBot on a budget; mBot2 when Python and Wi-Fi projects matter.</p></details>
+		<details class="gt-fold gt-fold--faq"><summary>Where do I check today’s US price?</summary><p>Follow our <code>/go/az-us-</code> links and confirm on Amazon.com before checkout.</p></details>
+	</section>
 </EnPost>

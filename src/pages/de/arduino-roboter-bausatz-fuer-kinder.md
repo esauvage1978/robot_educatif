@@ -1,9 +1,74 @@
 ---
 layout: ../../layouts/DePost.astro
 title: "Arduino-Roboterbausatz für Kinder: so wählen Sie (2026)"
-description: "ELEGOO Smart Robot Car V4.0 zu 79,99 € bei Amazon.de (16. November 2026): Alter, Lieferumfang, Penguin Bot und erste Schritte mit der Arduino IDE."
-updated: "16. November 2026"
+description: "ELEGOO Smart Robot Car V4.0 und Penguin Bot: Alter, Lieferumfang, Preise /go/ Stand 19/12/2026."
+updated: "19. Dezember 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/products/elegoo-robot-car.webp"
+faqSchema:
+  - question: "Welches Arduino-Roboter-Kit?"
+    answer: "ELEGOO Auto ab 12 Jahren; Penguin Bot ab 8 mit Erwachsenem."
+  - question: "Arduino IDE kostenlos?"
+    answer: "Ja, Download von arduino.cc."
+  - question: "Arduino oder mBot?"
+    answer: "mBot Blöcke ab ~8; Arduino-Kit ab ~12 für Kabel und C."
 ---
+
+Einige Links sind Partnerlinks (/go/). Stand Preise: 19/12/2026.
+
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Start</a> · Arduino Kit</nav>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">Die Antwort in 30 Sekunden</h2>
+<p>Erstes fahrendes Arduino-Projekt: **ELEGOO Smart Robot Car V4.0** (79,99 €, <a href="/go/az-de-9884d8cb8a/">Amazon.de</a>). **8–10 Jahre**: **Penguin Bot** (69,99 €) mit Erwachsenem. Blöcke zuerst? → <a href="/de/bester-programmierbarer-roboter-fuer-kinder/">programmierbare Roboter</a>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/elegoo-robot-car.webp" alt="ELEGOO Robot Car" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Vor dem Kauf prüfen</h2>
+<ul>
+<li><strong>Alter:</strong> Auto 12+ (ELEGOO 13+); Penguin 8+ mit Erwachsenem.</li>
+<li><strong>Zeit:</strong> IDE, COM-Port, erste Compiler-Fehler einplanen.</li>
+<li><strong>Alternative:</strong> <a href="/go/az-de-cba2aade06/">mBot</a> in Blöcken vor reinem C.</li>
+</ul>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Zwei ELEGOO-Kits im Vergleich</h2>
+<div class="rx"><div class="cmp">
+<article class="cmp-c v">
+<div class="brand"><b>ELEGOO</b></div><div><h3 class="pname">Smart Robot Car V4.0</h3></div>
+<div class="cmp-body">
+<a href="/go/az-de-9884d8cb8a/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/elegoo-robot-car.webp" alt="ELEGOO Car" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Ultraschall, Linie, IR</li><li>UNO R3 + Beispiele</li></ul><p><strong>−</strong></p><ul><li>1–3 h Montage</li></ul><p><strong>Hauptnachteil:</strong> Kamera/Wi-Fi je nach Tagesangebot prüfen.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>79,99 €</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-de-9884d8cb8a/" rel="sponsored nofollow noopener" target="_blank">Amazon.de</a></div>
+</article>
+<article class="cmp-c v">
+<div class="brand"><b>ELEGOO</b></div><div><h3 class="pname">Penguin Bot</h3></div>
+<div class="cmp-body">
+<a href="/go/az-de-20694a79fe/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/elegoo-penguin.webp" alt="Penguin Bot" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Biped, ~30 min Montage</li><li>Beispielprogramm geladen</li></ul><p><strong>−</strong></p><ul><li>Weniger Sensoren als Auto</li></ul><p><strong>Hauptnachteil:</strong> Wenig Erweiterungen ohne Zusatzmodule.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>69,99 €</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-de-20694a79fe/" rel="sponsored nofollow noopener" target="_blank">Amazon.de</a></div>
+</article>
+</div></div>
+</section>
+
+<div class="tableau empile">
+<table>
+<thead><tr><th scope="col">Produkt</th><th scope="col">Preis (19/12/2026)</th><th scope="col">Amazon.de</th></tr></thead>
+<tbody>
+<tr><td><strong>ELEGOO Car V4.0</strong></td><td>79,99 €</td><td><a href="/go/az-de-9884d8cb8a/">Preis prüfen →</a></td></tr>
+<tr><td><strong>Penguin Bot</strong></td><td>69,99 €</td><td><a href="/go/az-de-20694a79fe/">Preis prüfen →</a></td></tr>
+<tr><td><strong>mBot (Blöcke)</strong></td><td>89,99 €</td><td><a href="/go/az-de-cba2aade06/">Preis prüfen →</a></td></tr>
+</tbody>
+</table>
+</div>
+
+
 
 Ein Arduino-Roboterbausatz ist eine Kiste mit Bauteilen: Steuerplatine, Motoren, Sensoren, Fahrgestell und Kabel. Das Kind baut den Roboter und programmiert ihn in C/C++ mit der kostenlosen [Arduino IDE](https://www.arduino.cc/en/software). Das ist ein Schritt über einen blockbasierten Roboter wie den mBot hinaus. Mehr Verkabelung, mehr Tippen, und genau das lässt sich auf andere Elektronik übertragen.
 
@@ -147,3 +212,9 @@ Der **mBot** wird mit Blöcken in mBlock programmiert und ist in etwa 15 Minuten
 ### Der Arduino-Roboter fährt nicht, was tun?
 
 Wenn das Hochladen geklappt hat, sind oft die Zellen leer oder verkehrt eingelegt, der Schalter ist aus oder ein Motor verpolt. Erscheint kein Port, ein anderes USB-Kabel versuchen, denn manche Kabel laden nur. USB allein treibt die Motoren oft nicht an.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Die **ELEGOO-Voiture** lohnt für längere Arduino-C-Projekte; der **Penguin Bot** für jüngere mit weniger Kabel. IDE vor dem Auspacken installieren — <a href="/de/arduino-c/">Arduino-C-Kurs</a> nach dem ersten <code>Blink</code>.</p>
+</section>
+

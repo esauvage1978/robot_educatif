@@ -1,23 +1,74 @@
 ---
 layout: ../../layouts/DePost.astro
 title: "Arduino C Lektion 5: Funktionen, Modularität und gute Praktiken"
-description: "Funktionen Arduino: Scope, DRY, lesbarer Code, Globale vermeiden. 20 Übungen mit Lösungen."
-updated: "31. Oktober 2026"
+description: "Funktionen Arduino: Scope, DRY, lesbarer Code, Globale vermeiden. 20 Übungen — /go/ Links Stand 19/12/2026."
+updated: "19. Dezember 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/products/mbot.webp"
+faqSchema:
+  - question: "Wozu dienen Funktionen in Arduino C?"
+    answer: "Aktionen benennen (`lireCapteur()`, `drive()`) ohne Code in loop() zu kopieren."
+  - question: "Viele globale Variablen?"
+    answer: "So wenig wie möglich — Daten als Parameter übergeben."
+  - question: "mBot oder UNO?"
+    answer: "mBot oder UNO — beide für diese Lektion; Stand 19/12/2026."
 ---
 
-![Arduino-Uno-Platine schräg fotografiert — die Platine, auf der diese Funktionsübungen laufen](/images/lot2/arduino-uno-perspective.webp)
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/de/arduino-c/">Arduino C</a> · Lektion 5 — Funktionen</nav>
 
-*Die Arduino Uno, die übliche Platine für diesen Kurs. Foto: Creative Tools — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) — [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arduino-uno-perspective.jpg) (skaliert / WebP).*
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">Die Antwort in 30 Sekunden</h2>
+<p>Für lesbare Robotik-Sketches **loop()** in **Funktionen** mit **Parametern** teilen, **DRY** auf Schwellen anwenden, **Globale** minimieren — Basis nach **millis()** in der [Timing-Lektion](/c-arduino-boucles-timing/).</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="mBot für Arduino-Übungen" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Punkte vor dem Programmieren</h2>
+<ul>
+<li><strong>DRY:</strong> Schwellen und Meldungen einmal definieren.</li>
+<li><strong>Scope:</strong> Lokale Variablen und Parameter bevorzugen.</li>
+<li><strong>Voraussetzung:</strong> Schleifen, Bedingungen, <code>millis()</code> gesehen.</li>
+<li><strong>Hardware:</strong> <a href="/go/az-de-cba2aade06/">Amazon.de</a> — Stand 19/12/2026.</li>
+</ul>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Empfohlenes Übungsmaterial</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Makeblock</b></div>
+<div><h3 class="pname">mBot</h3></div>
+<div class="cmp-body">
+<a href="/go/az-de-cba2aade06/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Arduino-kompatible Platine</li><li>Sensoren für Funktionsübungen</li></ul><p><strong>−</strong></p><ul><li>Batterien einplanen</li></ul><p><strong>Hauptnachteil:</strong> Serial-Übungen gehen auch nur mit UNO.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>89,99 €</b></span><span class="when">Stand 19/12/2026</span><a class="cta v" href="/go/az-de-cba2aade06/" rel="sponsored nofollow noopener" target="_blank">Amazon</a></div>
+</article></div></div>
+</section>
+
+<div class="tableau empile">
+<table>
+<thead><tr><th scope="col">Ansatz</th><th scope="col">Lesbarkeit</th><th scope="col">Wartung</th></tr></thead>
+<tbody>
+<tr><td><strong>Funktionen + Parameter</strong></td><td>Hoch</td><td>Ein Ort zum Korrigieren</td></tr>
+<tr><td><strong>Alles in loop()</strong></td><td>Am Anfang OK</td><td>Schwer ab ~80 Zeilen</td></tr>
+<tr><td><strong>Globale überall</strong></td><td>Niedrig</td><td>Seiteneffekte schwer zu finden</td></tr>
+</tbody>
+</table>
+</div>
+
+![Arduino Uno / mBot für Funktionsübungen](/images/lot2/arduino-uno-perspective.webp)
 
 Wenn dein Robotik-Programm wächst, wird es schwer lesbar: viele `if`, viele Wiederholungen und Konstanten überall. **Funktionen** helfen dir dabei:
 
 - eine Aktion zu bündeln: `idleState()`, `raiseAlarm()`
-- Code nicht zu kopieren (Prinzip **DRY** (*Don't Repeat Yourself* — Wiederholungen vermeiden))
+- Code nicht zu kopieren (Prinzip **DRY** (*Don't Repeat Yourself*))
 - leichter zu testen
 
-Das ist Lektion **5** des [Arduino-C-Kurses](/de/arduino-c/). Vorherige Lektionen: [Sketch-Aufbau](/de/arduino-c-sketch-aufbau-serial/), [Datentypen](/de/arduino-c-datentypen-variablen/), [Bedingungen](/de/arduino-c-bedingungen-sensoren/), [Schleifen und Timing](/c-arduino-boucles-timing/). Kurz zur Erinnerung: `delay()` blockiert die Schleife; für parallele Aufgaben eher `millis()` nutzen.
+Das ist Lektion **5** des [Arduino-C-Kurses](/de/arduino-c/). Vorherige Lektionen: [Sketch-Aufbau](/de/arduino-c-sketch-aufbau-serial/), [Datentypen](/de/arduino-c-datentypen-variablen/), [Bedingungen](/de/arduino-c-bedingungen-sensoren/), [Schleifen und Timing](/c-arduino-boucles-timing/). Kurz: `delay()` blockiert; für parallele Aufgaben eher `millis()` nutzen.
 
-Einige Links auf dieser Seite sind Affiliate-Links: Bei einem Kauf darüber können wir eine Provision erhalten — ohne Mehrkosten für dich. Um die Übungen auf echter Hardware auszuführen, reicht ein **Arduino-Uno-Starterkit** (Platine, USB-Kabel, LEDs, Widerstände, Breadboard) — Tagespreis auf [Amazon.de](https://www.amazon.de/dp/B009UKZV0A?tag=roboteducat00-21) prüfen. Bücher zu C für Arduino: [Amazon.de](https://www.amazon.de/dp/B009UKZV0A?tag=roboteducat00-21).
+Einige Links sind Affiliate-Links — Provision möglich, ohne Mehrkosten. Übungen auf Hardware: **mBot** oder UNO-Starterkit — Tagespreis über **Amazon.de** (`/go/` unten).
 
 ## 1) DRY (Don't Repeat Yourself — Wiederholungen vermeiden)
 
@@ -332,4 +383,18 @@ void loop() {
 </div>
 </details>
 
-*Autor: Emmanuel Sauvage.*
+
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Wernt die zwanzig Serial-Übungen, dann dieselben Funktionsmuster auf einem <strong>mBot</strong>: wenn <code>loop()</code> zu lang wird, lohnt sich ein Extrakt — weiter im <a href="/de/arduino-c/">Arduino-C-Kurs</a>.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">Häufige Fragen</h2>
+<details class="gt-fold gt-fold--faq"><summary>Wozu dienen Funktionen in Arduino C?</summary><p>Aktionen benennen (`lireCapteur()`, `drive()`) ohne Code in loop() zu kopieren.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Viele globale Variablen?</summary><p>So wenig wie möglich — Daten als Parameter übergeben.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>mBot oder UNO?</summary><p>Beides für Serial-Übungen; mBot zeigt Timing auf Motoren. <a href="/go/az-de-cba2aade06/">mBot auf Amazon.de</a>.</p></details>
+</section>
+
+*Emmanuel Sauvage*

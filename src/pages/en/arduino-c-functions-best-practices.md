@@ -2,8 +2,52 @@
 layout: ../../layouts/EnPost.astro
 title: "Arduino functions: create and call functions in C"
 description: "Arduino functions: scope, DRY, readable code, avoid globals. 20 exercises with solutions."
-updated: "31 October 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/products/mbot.webp"
+faqSchema:
+  - question: "What are Arduino functions for?"
+    answer: "They name reusable chunks of code (read a sensor, drive a motor) instead of copying everything inside loop()."
+  - question: "Should I keep many global variables?"
+    answer: "As few as possible — pass data as parameters and return results to limit side effects."
+  - question: "What hardware do these exercises need?"
+    answer: "Arduino UNO or compatible mBot, USB cable, Arduino IDE 2.x; lessons 1–4 of the Arduino C track first."
 ---
+
+Some links are affiliate links. We may earn a commission at no extra cost to you.
+
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/arduino-c/">Arduino C</a> · Lesson 5 — functions and modularity</nav>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">The answer in 30 seconds</h2>
+<p>For a readable robot sketch, split <strong><code>loop()</code></strong> into <strong>functions</strong> (<code>readSensor()</code>, <code>drive()</code>) with <strong>parameters</strong> instead of globals everywhere. The <strong>DRY</strong> principle stops you copying thresholds and messages; one function = one testable job. This follows the <strong><code>millis()</code></strong> timing from <a href="/en/arduino-c-loops-and-timing/">lesson 4</a>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="mBot robot for Arduino function exercises" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">What to check before you code</h2>
+<p class="gt-section-intro">Functions on a robot sketch: three habits that keep the program readable after the loops lesson.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Prerequisites</h3><p class="gt-point__text">Loops, conditions and <code>millis()</code> from lessons 1–4 of the <a href="/en/arduino-c/">Arduino C track</a>.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">DRY</h3><p class="gt-point__text">A threshold or message copied twice → constant or function, or one bug fixes only one copy.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Scope</h3><p class="gt-point__text">Local variables and parameters; globals only for state truly shared across functions.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Hardware to practise on</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Makeblock</b></div>
+<div><h3 class="pname">mBot</h3></div>
+<div class="cmp-body">
+<a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="Makeblock mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Arduino-compatible board</li><li>Sensors to test read functions</li><li>Matches this site’s C lessons</li></ul><p><strong>−</strong></p><ul><li>Batteries often extra</li><li>Serial-only exercises work on a bare UNO too</li></ul><p><strong>Main drawback:</strong> Without a robot, a UNO alone is enough for every Serial exercise here.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>$69.99</b></span><span class="when">Checked on 19/12/2026</span><a class="cta v" href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener" target="_blank">Amazon.com</a> </div>
+</article></div></div>
+</section>
 
 ![Arduino Uno board seen from an angle — the board on which these function exercises run](/images/lot2/arduino-uno-perspective.webp)
 
@@ -17,9 +61,9 @@ When your robotics program grows, it becomes hard to read: many `if`s, lots of r
 
 These exercises use **Serial** output in the Arduino **IDE** (**Integrated Development Environment**): you can practise in simulation without live robot wiring.
 
-This is lesson **5** of the [Arduino C course](/en/arduino-c/). Previous lessons: [sketch structure](/en/arduino-c-sketch-structure-serial/), [types](/en/arduino-c-types-variables/), [conditions](/en/arduino-c-conditions-sensors/), [loops and timing](/c-arduino-boucles-timing/).
+This is lesson **5** of the [Arduino C course](/en/arduino-c/). Previous lessons: [sketch structure](/en/arduino-c-sketch-structure-serial/), [types](/en/arduino-c-types-variables/), [conditions](/en/arduino-c-conditions-sensors/), [loops and timing](/en/arduino-c-loops-and-timing/).
 
-Some links on this page are affiliate links: if you buy through them, we may earn a commission at no extra cost to you. To run the exercises on real hardware, an **Arduino Uno starter kit** (board, USB cable, LEDs, resistors, breadboard) is enough — check today’s price on [Amazon.com](https://www.amazon.com/dp/B009UKZV0A?tag=roboteducatif-20) · [Amazon.com](https://www.amazon.com/dp/B009UKZV0A?tag=roboteducatif-20). Books on C for Arduino: Amazon.com · Amazon.com.
+To run the exercises on real hardware, an **Arduino Uno starter kit** (board, USB cable, LEDs, resistors, breadboard) is enough — or an [mBot](/go/az-us-d15f4ee758/) for motors and sensors while you practise.
 
 ## 1) DRY (Don't Repeat Yourself)
 
@@ -333,5 +377,17 @@ void loop() {
 }</code></pre>
 </div>
 </details>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Split <strong>loop()</strong> into small functions with <strong>parameters</strong>, apply <strong>DRY</strong> on thresholds, and reserve <strong>globals</strong> for real shared state — that is how a robot sketch stays readable after <a href="/en/arduino-c-loops-and-timing/">lesson 4 timing</a>.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">Questions learners ask</h2>
+<details class="gt-fold gt-fold--faq"><summary>What are Arduino functions for?</summary><p>They name reusable chunks of code instead of duplicating logic inside <code>loop()</code>.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Should I keep many global variables?</summary><p>As few as possible — pass values in and return results to limit hidden coupling.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>What hardware do these exercises need?</summary><p>Arduino UNO or mBot, USB cable, Arduino IDE 2.x; complete lessons 1–4 first.</p></details>
+</section>
 
 *Author: Emmanuel Sauvage.*

@@ -7,10 +7,123 @@ import GscNotreChoixCompact from '../../components/GscNotreChoixCompact.astro';
 const title = 'Beste programmeerbare robot voor kinderen (2026): leeftijd 5–14';
 const description =
 	'Vergelijking Botley 2.0, mBot, mBot2, Codey Rocky en ELEGOO voor kinderen van 5 tot 14 jaar. Amazon.nl, tips per leeftijd en links naar diepere gidsen.';
-const updated = '4 november 2026';
+const updated = '19 december 2026';
+const heroImage = '/images/products/mbot2.webp';
+const faqSchema = [
+	{
+		question: 'Welke programmeerbare robot voor een kind van 8 jaar?',
+		answer: 'mBot met mBlock-blokken past vaak vanaf 8 jaar met een volwassene bij de eerste installatie.',
+	},
+	{
+		question: 'mBot of mBot2 voor 10 jaar?',
+		answer: 'mBot voor budget en blokken; mBot2 als Python en Wi-Fi-projecten het doel zijn.',
+	},
+	{
+		question: 'Waar controleer ik de prijs op Amazon.nl?',
+		answer: 'Via onze /go/-links — altijd de live prijs op de verkoperpagina bevestigen.',
+	},
+];
 ---
 
-<EnPost title={title} description={description} updated={updated} lang="nl">
+<EnPost title={title} description={description} updated={updated} lang="nl" heroImage={heroImage} faqSchema={faqSchema}>
+	<section class="gt-answer">
+		<div class="gt-answer__body">
+			<h2 id="cat-answer">Het antwoord in 30 seconden</h2>
+			<p>
+				<strong>5–7 jaar:</strong> <a href="/go/az-nl-6f9dc9a730/">Botley 2.0</a> zonder scherm. <strong>8–12 jaar:</strong>{' '}
+				<a href="/go/az-nl-b3a60197ff/">mBot</a> met mBlock. <strong>10–14 jaar:</strong>{' '}
+				<a href="/go/az-nl-0dd3b05ed2/">mBot2</a> voor Python. <strong>Arduino-tiener:</strong>{' '}
+				<a href="/go/az-nl-abd2f5377c/">ELEGOO-auto</a>.
+			</p>
+		</div>
+		<figure class="gt-answer__media">
+			<img src="/images/products/mbot2.webp" alt="Makeblock mBot2" width="1200" height="800" loading="eager" decoding="async" />
+		</figure>
+	</section>
+
+	<section class="gt-points">
+		<h2 id="points-top">Wat te controleren vóór aankoop</h2>
+		<div class="gt-points__grid">
+			<div class="gt-point">
+				<h3>Leeftijd en geduld</h3>
+				<p>Te moeilijk = kast — zie <a href="/en/best-robot-for-an-8-year-old/">gids 8 jaar (EN)</a>.</p>
+			</div>
+			<div class="gt-point">
+				<h3>Software</h3>
+				<p>Installeer <a href="/en/install-mblock-5-windows/">mBlock 5 (EN)</a> vóór het uitpakken.</p>
+			</div>
+			<div class="gt-point">
+				<h3>Echt budget</h3>
+				<p>Batterijen en volwassen hulp bij Bluetooth tellen mee.</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="gt-products" aria-labelledby="gt-products-title">
+		<h2 id="gt-products-title" class="gt-h2">Drie referenties om eerst te vergelijken</h2>
+		<div class="rx">
+			<div class="cmp">
+				<article class="cmp-c v">
+					<div class="brand"><b>Makeblock</b></div>
+					<div><h3 class="pname">mBot</h3></div>
+					<div class="cmp-body">
+						<a href="/go/az-nl-b3a60197ff/" rel="sponsored nofollow noopener" target="_blank">
+							<img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" />
+						</a>
+						<div class="feat">
+							<p><strong>+</strong></p>
+							<ul><li>Scratch/mBlock</li><li>Snelle montage</li></ul>
+							<p><strong>−</strong></p>
+							<ul><li>Beperkt Python</li></ul>
+							<p><strong>Belangrijkste nadeel:</strong> Upgrade = mBot2.</p>
+						</div>
+					</div>
+					<div class="cmp-foot">
+						<a class="cta v" href="/go/az-nl-b3a60197ff/" rel="sponsored nofollow noopener" target="_blank">Amazon.nl</a>
+					</div>
+				</article>
+				<article class="cmp-c v">
+					<div class="brand"><b>Makeblock</b></div>
+					<div><h3 class="pname">mBot2</h3></div>
+					<div class="cmp-body">
+						<a href="/go/az-nl-0dd3b05ed2/" rel="sponsored nofollow noopener" target="_blank">
+							<img src="/images/products/mbot2.webp" alt="mBot2" width="600" height="600" loading="lazy" decoding="async" />
+						</a>
+						<div class="feat">
+							<p><strong>+</strong></p>
+							<ul><li>CyberPi, Python, Wi-Fi</li></ul>
+							<p><strong>−</strong></p>
+							<ul><li>Hogere prijs</li></ul>
+							<p><strong>Belangrijkste nadeel:</strong> mBuild, geen RJ25.</p>
+						</div>
+					</div>
+					<div class="cmp-foot">
+						<a class="cta v" href="/go/az-nl-0dd3b05ed2/" rel="sponsored nofollow noopener" target="_blank">Amazon.nl</a>
+					</div>
+				</article>
+				<article class="cmp-c v">
+					<div class="brand"><b>Learning Resources</b></div>
+					<div><h3 class="pname">Botley 2.0</h3></div>
+					<div class="cmp-body">
+						<a href="/go/az-nl-6f9dc9a730/" rel="sponsored nofollow noopener" target="_blank">
+							<img src="/images/products/botley-2.webp" alt="Botley 2.0" width="600" height="600" loading="lazy" decoding="async" />
+						</a>
+						<div class="feat">
+							<p><strong>+</strong></p>
+							<ul><li>Zonder scherm, 5–7 jaar</li></ul>
+							<p><strong>−</strong></p>
+							<ul><li>Minder diepgang</li></ul>
+							<p><strong>Belangrijkste nadeel:</strong> Weinig brug naar tekstcode.</p>
+						</div>
+					</div>
+					<div class="cmp-foot">
+						<a class="cta v" href="/go/az-nl-6f9dc9a730/" rel="sponsored nofollow noopener" target="_blank">Amazon.nl</a>
+					</div>
+				</article>
+			</div>
+		</div>
+	</section>
+
 	<AffiliateDisclosure locale="nl" />
 
 	<nav class="breadcrumb" aria-label="Kruimelpad">
@@ -97,4 +210,37 @@ const updated = '4 november 2026';
 		<strong>Kortom:</strong> de beste robot is degene die echt gebruikt wordt — duidelijke software, gevarieerde uitdagingen en een
 		honest budget. Start vanuit een leeftijdsgids en controleer de prijs bij de verkoper.
 	</p>
+
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Onze conclusie</h2>
+		<div class="rx">
+			<div class="cmp rx-one">
+				<article class="cmp-c v">
+					<div class="brand"><b>Makeblock</b> · mBot</div>
+					<div><span class="pname">Standaardkeuze voor 8–12 jaar</span></div>
+					<div class="cmp-body">
+						<a href="/go/az-nl-b3a60197ff/" target="_blank" rel="sponsored nofollow noopener">
+							<img src="/images/products/mbot.webp" alt="mBot" width="300" height="300" loading="lazy" decoding="async" data-nozoom />
+						</a>
+						<div class="feat">
+							<p>
+								<strong>mBot</strong> voor prijs en mBlock — <strong>mBot2</strong> bij Python —{' '}
+								<a href="/en/mbot-vs-mbot2/">vergelijk (EN)</a>.
+							</p>
+						</div>
+					</div>
+					<div class="cmp-foot">
+						<a class="cta v" href="/go/az-nl-b3a60197ff/" rel="sponsored nofollow noopener" target="_blank">mBot op Amazon.nl</a>
+					</div>
+				</article>
+			</div>
+		</div>
+	</section>
+
+	<section class="gt-faq">
+		<h2 id="gt-faq-title">Veelgestelde vragen</h2>
+		<details class="gt-fold gt-fold--faq"><summary>Welke robot voor 8 jaar?</summary><p><a href="/go/az-nl-b3a60197ff/">mBot</a> met mBlock en een volwassene bij Bluetooth.</p></details>
+		<details class="gt-fold gt-fold--faq"><summary>mBot of mBot2?</summary><p>mBot voor budget; mBot2 voor Python en Wi-Fi.</p></details>
+		<details class="gt-fold gt-fold--faq"><summary>Live prijs Amazon.nl?</summary><p>Altijd bevestigen via onze <code>/go/</code>-links op de verkoperpagina.</p></details>
+	</section>
 </EnPost>
