@@ -4,21 +4,34 @@ title: "Programmare mBot in 1 ora: idee di sfide e metodo"
 description: "Programmazione mBot per una sessione di un’ora: piano minuto per minuto, 7 sfide (LED, ultrasuoni, percorso) e link ai tutorial passo passo per la classe."
 updated: "31 ottobre 2026"
 faqSchema:
-  - question: "Quanto tempo serve per un programma mBot in laboratorio?"
-    answer: "Prevedi da 45 a 60 minuti per sfida: 5 min di obiettivo, 30 min di codice e test, 10 min di robustezza, 5 min di demo."
-  - question: "Cosa programmare su mBot in un’ora?"
-    answer: "Sfide brevi: semaforo a LED, radar a ultrasuoni, contatore di intrusioni, percorso a durate fisse o mini scenario sulla matrice LED."
+  - question: "Quanto dura un workshop mBot?"
+    answer: "45–60 min: 5 obiettivo, 30 codice, 10 robustezza, 5 demo."
+  - question: "Cosa programmare in un'ora?"
+    answer: "Semaforo LED, radar ultrasuoni, contatore intrusioni o percorso a tempi fissi."
+  - question: "Prerequisiti?"
+    answer: "mBlock installato, robot carico, USB testato prima."
+heroImage: "/images/lot1/mbot-premier-hero.webp"
 ---
 
 Cerchi un **programma mBot** (il robot educativo Makeblock programmabile a blocchi) che stia in **un’ora** di lezione, di club o a casa? Questa pagina dà prima il **metodo** (suddivisione minuto per minuto), poi un **elenco di sfide** pronte da lanciare, con link ai tutorial passo passo del sito.
 
-> **Risposta diretta (ottobre 2026)** — Prevedi **45–60 minuti** per sfida: 5 min di obiettivo, 30 min di codice/test, 10 min di robustezza, 5 min di demo. Idee rapide: [LED](/it/attivita-mbot-far-lampeggiare-led/), [ultrasuoni](/it/attivita-mbot-misurare-distanze/), [intrusione](/it/attivita-mbot-rilevatore-intrusione/). Installa [mBlock 5](/it/installare-mblock-5-windows/) prima della sessione.
+Prerequisiti: **mBlock** installato, robot **carico** (o pile a posto) e [primi passi con mBlock](/it/primi-passi-mblock-5/) già fatti.
 
-Prerequisiti: **mBlock** installato, robot **carico** (o pile a posto) e [primi passi con mBlock](/it/primi-passi-mblock-5/) già fatti. Alcuni link di acquisto compaiono **dopo** le sfide; sono link di affiliazione (commissione possibile). Controlla il prezzo del giorno su Amazon.it.
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p><strong>45–60 minuti</strong> per sfida: piano minuti e 7 idee con link ai tutorial passo passo.</p>
+</div><div class="ans-i"><img src="/images/lot1/mbot-premier-hero.webp" alt="Progetti mBot in un'ora" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
-![mBot Makeblock visto di tre quarti, pronto per una sfida di un’ora](/images/lot1/mbot-premier-hero.webp)
-
-*Il mBot classico — ideale per sfide brevi a blocchi in Scratch / mBlock. Foto prodotto usata per questo articolo.*
+<section class="gt-points">
+<h2 id="gt-points-title">Da verificare</h2>
+<ul>
+<li>Un criterio di successo</li>
+<li>Demo 2 minuti a fine ora</li>
+<li>USB/Bluetooth prima</li>
+</ul>
+</section>
 
 ## 1. Spezzare l’ora (un metodo che funziona)
 
@@ -92,3 +105,6 @@ Quando metodo e idee sono chiari, ecco il materiale più comune per questi labor
 **Da leggere anche**: [miglior robot educativo 2026](/it/miglior-robot-educativo-2026/).
 
 *Autore: Emmanuel Sauvage · aggiornato il 31 ottobre 2026.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Una funzione finita per ora batte un obiettivo troppo largo.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Quanto dura un workshop mBot?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>45–60 min: 5 obiettivo, 30 codice, 10 robustezza, 5 demo.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Cosa programmare in un'ora?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Semaforo LED, radar ultrasuoni, contatore intrusioni o percorso a tempi fissi.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Prerequisiti?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>mBlock installato, robot carico, USB testato prima.</p></div></details></div></section>

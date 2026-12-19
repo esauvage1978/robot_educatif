@@ -3,9 +3,34 @@ layout: ../../layouts/EsPost.astro
 title: "Conecta 4 en Python, capítulo 3: columnas y turnos"
 description: "Leer una columna del 1 al 7, rechazar un dato malo y cambiar de jugador solo después de una caída real."
 updated: "11 November 2026"
+heroImage: "/images/lot10/puissance4-ch1-terminal-output.webp"
+faqSchema:
+  - question: "¿Por qué mensajes en francés?"
+    answer: "Mismo script que la página FR — explicación aquí en español."
+  - question: "¿Cuándo cambia el jugador?"
+    answer: "Solo si jouer_colonne devuelve True."
+  - question: "¿Victoria en este capítulo?"
+    answer: "No — llega en el capítulo 4."
 ---
 
 El archivo descargable es el mismo que en la página francesa, así que los mensajes siguen en francés.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p>Capítulo <strong>3/6</strong>: columna 1–7, entradas inválidas rechazadas, alternancia J1/J2 tras jugada válida — sin detectar victoria.</p>
+</div><div class="ans-i"><img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="Conecta 4 Python capítulo 3" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points">
+<h2 id="gt-points-title">Lista de comprobación</h2>
+<ul>
+<li>4 y otra vez 4: X abajo, O encima</li>
+<li>abc no debe cerrar el programa</li>
+<li>Descargar puissance4_chapitre_03.py</li>
+</ul>
+</section>
+
 
 El tablero ya puede recibir una ficha. Este capítulo pregunta a una persona qué columna usar y alterna X y O. Todavía no sabe quién ha ganado. Esa prueba es el capítulo 4.
 
@@ -115,3 +140,5 @@ if __name__ == "__main__":
 
 [Capítulo 4 — detectar cuatro en línea](/es/conecta-4-python-4-cuatro-en-linea/).
 
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Pasa al capítulo 4 cuando columnas y turnos sean estables.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Por qué mensajes en francés?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Mismo script que la página FR — explicación aquí en español.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Cuándo cambia el jugador?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Solo si jouer_colonne devuelve True.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Victoria en este capítulo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — llega en el capítulo 4.</p></div></details></div></section>

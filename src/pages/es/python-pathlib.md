@@ -3,11 +3,34 @@ layout: ../../layouts/EsPost.astro
 title: "Python pathlib: rutas y archivos (Path, UTF-8, glob)"
 description: "Tutorial pathlib en Python: objeto Path, rutas portables, archivos UTF-8 y patrones glob. Veinte ejercicios, sin robot, solo con archivos en el ordenador."
 updated: "31 de octubre de 2026"
+heroImage: "/images/illustrations/python-inter-pathlib.webp"
+faqSchema:
+  - question: "¿pathlib u os.path?"
+    answer: "Path une ruta y operaciones — más claro en Windows y Linux."
+  - question: "¿UTF-8?"
+    answer: "Siempre encoding=utf-8 en read_text y write_text."
+  - question: "¿Hace falta robot?"
+    answer: "No — solo Python 3 y archivos de texto."
 ---
 
-Algunos enlaces de esta página son de afiliados. Si compras a través de ellos, podemos recibir una comisión sin coste extra para ti.
 
 Tratar las rutas como **simples cadenas** (`"carpeta" + "\\" + "archivo.txt"`) lleva rápido a errores: separadores **Windows** (`\`) vs **POSIX** (`/`), dobles barras, rutas **relativas** ambiguas según el directorio actual, y olvidos de **codificación** al leer. El módulo **`pathlib`** (biblioteca estándar, estable desde Python 3.4+) propone objetos **`Path`** que **representan** una ruta de forma abstracta y luego la **renderizan** correctamente para el sistema cuando hace falta.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p><strong>pathlib.Path</strong>: componer con <code>/</code>, leer/escribir texto en UTF-8 y <code>glob</code> para patrones.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-inter-pathlib.webp" alt="Tutorial pathlib Python" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points">
+<h2 id="gt-points-title">Lista de comprobación</h2>
+<ul>
+<li>encoding=utf-8 explícito</li>
+<li>Usar / en lugar de concatenar</li>
+<li>Aislar glob en pruebas</li>
+</ul>
+</section>
 
 Un **`Path`** sabe **componerse** con el operador **`/`** (sobrecargado), listar un directorio, probar **archivo** vs **carpeta**, leer o escribir **texto** en una línea. Se ha convertido en el enfoque **recomendado** para el **código nuevo**; el módulo antiguo **`os.path`** sigue siendo legible en código legacy, pero **`pathlib`** unifica la API y mejora la **legibilidad**.
 
@@ -301,30 +324,7 @@ Siguiente paso: [Clases y POO](/python-inter-poo-classes/) — estructurar datos
 
 Crea una carpeta `sensor_logs/`, escribe tres archivos `.txt` con `Path.write_text(..., encoding="utf-8")`, listalos con `Path("sensor_logs").glob("*.txt")` e imprime el número de líneas de cada uno.
 
-Libros de ejercicios (enlaces de afiliado):
-
-- Python pathlib / archivos
-
-## FAQ
-
-### ¿Por qué pathlib y no `os.path`?
-
-`Path` une la ruta y las operaciones en un solo objeto: existe, lee, escribe, recorre. El código es más claro y se porta mejor entre Windows y Linux.
-
-### ¿Cómo abro un archivo en UTF-8?
-
-`Path("datos.txt").read_text(encoding="utf-8")` y `write_text(..., encoding="utf-8")`. Indica siempre la codificación para evitar sorpresas.
-
-### ¿Qué hace `glob`?
-
-Lista archivos que coinciden con un patrón, por ejemplo `Path("logs").glob("*.txt")`. Es la forma habitual de recorrer una carpeta de sensores o copias.
-
-### ¿Hace falta un robot para esta lección?
-
-No. Basta un intérprete Python y unos archivos de texto. El mismo código servirá luego para logs de un robot o de un ESP32.
-
-### ¿Qué viene después?
-
-Las [clases y la POO](/python-inter-poo-classes/), para estructurar datos y comportamiento cuando los archivos ya no bastan.
-
 *Autor: Emmanuel Sauvage · actualizado el 31 de octubre de 2026.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Los veinte ejercicios fijan Path antes del cuaderno todo o logs.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿pathlib u os.path?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Path une ruta y operaciones — más claro en Windows y Linux.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿UTF-8?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Siempre encoding=utf-8 en read_text y write_text.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Hace falta robot?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — solo Python 3 y archivos de texto.</p></div></details></div></section>

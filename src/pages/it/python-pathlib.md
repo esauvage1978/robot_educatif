@@ -3,11 +3,35 @@ layout: ../../layouts/ItPost.astro
 title: "Python pathlib: percorsi e file (Path, UTF-8, glob)"
 description: "Tutorial pathlib: Path, percorsi portabili, UTF-8, glob. 20 esercizi. Funziona con semplici file Python — nessun robot necessario."
 updated: "31 ottobre 2026"
+heroImage: "/images/illustrations/python-inter-pathlib.webp"
+faqSchema:
+  - question: "pathlib o os.path?"
+    answer: "Path unisce percorso e operazioni — più chiaro su Windows e Linux."
+  - question: "UTF-8?"
+    answer: "Sempre encoding=utf-8 in read_text e write_text."
+  - question: "Serve un robot?"
+    answer: "No — solo Python 3 e file di testo."
 ---
 
-Alcuni link di questa pagina sono di affiliazione. Se acquisti tramite questi link possiamo ricevere una commissione senza costi aggiuntivi per te.
 
 Trattare i percorsi come **semplici stringhe** (`"cartella" + "\\" + "file.txt"`) porta in fretta a bug: separatori **Windows** (`\`) vs **POSIX** (`/`), doppie barre, percorsi **relativi** ambigui secondo la directory corrente, e dimenticanze di **encoding** in lettura. Il modulo **`pathlib`** (libreria standard, stabile da Python 3.4+) propone oggetti **`Path`** che **rappresentano** un percorso in modo astratto, poi lo **rendono** correttamente per il sistema al momento opportuno.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p><strong>pathlib.Path</strong>: comporre con <code>/</code>, testo UTF-8 e <code>glob</code> per i pattern.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-inter-pathlib.webp" alt="Tutorial pathlib Python" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points">
+<h2 id="gt-points-title">Da verificare</h2>
+<ul>
+<li>encoding=utf-8 esplicito</li>
+<li>Operatore / al posto delle stringhe</li>
+<li>glob isolato nei test</li>
+</ul>
+</section>
+
 
 Un **`Path`** sa **comporre** con l’operatore **`/`** (sovraccaricato), elencare una directory, testare **file** vs **cartella**, leggere o scrivere **testo** in una riga. È diventato l’approccio **consigliato** per il **codice nuovo**; il vecchio modulo **`os.path`** resta leggibile nel legacy, ma **`pathlib`** unifica l’API e migliora la **leggibilità**.
 
@@ -312,3 +336,6 @@ Libri di esercizi (link partner):
 - Python pathlib / file
 
 *Autore: Emmanuel Sauvage · aggiornato il 31 ottobre 2026.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>I venti esercizi consolidano Path prima del todo o dei log.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">pathlib o os.path?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Path unisce percorso e operazioni — più chiaro su Windows e Linux.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">UTF-8?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sempre encoding=utf-8 in read_text e write_text.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Serve un robot?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — solo Python 3 e file di testo.</p></div></details></div></section>

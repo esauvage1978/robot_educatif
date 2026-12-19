@@ -3,9 +3,34 @@ layout: ../../layouts/ItPost.astro
 title: "Forza Quattro in Python, capitolo 3: colonne e turni"
 description: "Leggere una colonna da 1 a 7, rifiutare un dato sbagliato e cambiare giocatore solo dopo una caduta riuscita."
 updated: "11 November 2026"
+heroImage: "/images/lot10/puissance4-ch1-terminal-output.webp"
+faqSchema:
+  - question: "Perché messaggi in francese?"
+    answer: "Stesso script della pagina FR — spiegazione qui in italiano."
+  - question: "Quando cambia giocatore?"
+    answer: "Solo se jouer_colonne restituisce True."
+  - question: "Vittoria in questo capitolo?"
+    answer: "No — arriva al capitolo 4."
 ---
 
 Il file da scaricare è lo stesso della pagina francese, quindi i messaggi restano in francese.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p>Capitolo <strong>3/6</strong>: colonna 1–7, input non validi respinti, alternanza J1/J2 dopo mossa valida — senza vittoria.</p>
+</div><div class="ans-i"><img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="Forza Quattro Python capitolo 3" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points">
+<h2 id="gt-points-title">Da verificare</h2>
+<ul>
+<li>4 poi 4: X sotto, O sopra</li>
+<li>abc non deve chiudere il programma</li>
+<li>Scarica puissance4_chapitre_03.py</li>
+</ul>
+</section>
+
 
 Il tavoliere può ricevere una pedina. Questo capitolo chiede a una persona quale colonna usare e alterna X e O. Non sa ancora chi ha vinto. Quel controllo è il capitolo 4.
 
@@ -115,3 +140,5 @@ if __name__ == "__main__":
 
 [Capitolo 4 — riconoscere quattro in fila](/it/forza-quattro-python-4-quattro-in-fila/).
 
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Passa al capitolo 4 quando colonne e turni sono stabili.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Perché messaggi in francese?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Stesso script della pagina FR — spiegazione qui in italiano.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Quando cambia giocatore?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Solo se jouer_colonne restituisce True.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Vittoria in questo capitolo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — arriva al capitolo 4.</p></div></details></div></section>

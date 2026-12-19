@@ -5,13 +5,12 @@ description: "Home Assistant, Homey, Jeedom oder gar keine Zentrale: Finden Sie 
 updated: "6. November 2026"
 faqSchema:
   - question: "Ist Home Assistant kostenlos?"
-    answer: "Die Software Home Assistant ist kostenlos. Die Hardware (ein Green oder ein Raspberry Pi, ein Zigbee-Stick) kostet extra. Ein optionales Abo namens Nabu Casa erleichtert den Fernzugriff, aber nichts zwingt Sie dazu, wenn alles zu Hause bleibt."
+    answer: "Software gratis; Hardware (Green, Pi, Zigbee-Stick) extra. Nabu Casa ist optional."
   - question: "Ersetzt Homey Home Assistant?"
-    answer: "Für viele Alltagsfälle im Haushalt ja. Home Assistant bleibt offener für DIY, ESPHome und seltene Integrationen. Am sichersten vergleichen Sie Ihre Geräteliste mit dem Homey-App-Katalog und mit der Liste der Home-Assistant-Integrationen."
-  - question: "Kann ich später die Zentrale wechseln?"
-    answer: "Ja, besonders wenn Sie Geräte gewählt haben, die offene Sprachen wie Zigbee oder Matter sprechen. Geräte, die ganz von den Servern ihrer Marke abhängen, lassen sich schwerer umziehen. Die Kompatibilitätstabelle hilft Ihnen, das vor dem Kauf zu prüfen."
-  - question: "Ist SmartThings in Deutschland, Österreich und der Schweiz sinnvoll?"
-    answer: "Zentralen und Geräte werden länderweise verkauft, und Matter verbessert die Kompatibilität. Prüfen Sie die Verfügbarkeit bei Ihnen, den Steckertyp und was ohne Internet weiterläuft."
+    answer: "Für viele Alltagsfälle ja — HA bleibt offener für DIY und ESPHome."
+  - question: "Zentrale später wechseln?"
+    answer: "Ja mit Zigbee/Matter; cloudgebundene Geräte sind schwerer zu migrieren."
+heroImage: "/images/debutant/smart-home-control.webp"
 ---
 
 import ProductBox from '../../../components/ProductBox.astro';
@@ -22,9 +21,25 @@ Zwei Namen fallen ständig: Home Assistant, eine kostenlose Software, die alle I
 
 Am Ende dieser Seite wissen Sie, welche Lösung zu Ihrem Vorhaben passt, was Sie für den Start einplanen sollten und welche Fallen Sie meiden. Die „beste“ Zentrale für alle gibt es nicht: Es gibt die, die zu Ihrem Ziel, Ihrer Wohnung und Ihrer Lust am Basteln passt.
 
-![Eine Hand berührt ein an einer Küchenwand befestigtes Tablet, das eine Temperatur von 21,5 Grad anzeigt](/images/debutant/smart-home-control.webp)
+<img src="/images/debutant/smart-home-control.webp" alt="Eine Hand berührt ein an einer Küchenwand befestigtes Tablet, das eine Temperatur von 21,5 Grad anzeigt" width="1200" height="900" loading="lazy" decoding="async" />
 
 *Ein an der Küchenwand befestigtes Tablet, das die Temperatur anzeigt und das Haus steuert: Mit einer Zentrale führen Sie alle Ihre Geräte auf einem solchen Dashboard zusammen. Foto: Jakub Zerdzicki, Pexels, freie Lizenz.*
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p><strong>Home Assistant</strong> zum lokalen Wachsen, <strong>Homey</strong> für Plug-and-Play — oder ohne Zentrale mit WLAN testen, dann vereinheitlichen.</p>
+</div><div class="ans-i"><img src="/images/debutant/smart-home-control.webp" alt="Smart-Home-Zentrale für Einsteiger" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points">
+<h2 id="gt-points-title">Zu prüfen</h2>
+<ul>
+<li>Geräteliste mit Kompatibilitätstabelle</li>
+<li>Cloud-Zwang im Datenblatt</li>
+<li>Was läuft ohne Internet</li>
+</ul>
+</section>
 
 ## Weiterlesen
 
@@ -182,20 +197,8 @@ Drei Fallen kommen oft vor. Die erste ist ein Cloud-Zwang (ein Betrieb, der die 
 
 Für den nächsten Schritt gehen Sie zu den [ersten Geräten zum Kaufen](/de/smart-home/erste-smart-home-geraete-kaufen/) oder zurück zum [kompletten Einsteiger-Leitfaden](/de/smart-home/smart-home-einstieg-kompletter-leitfaden/).
 
-## Häufige Fragen
-
-**Ist Home Assistant kostenlos?**
-Die Software Home Assistant ist kostenlos. Die Hardware (ein Green oder ein Raspberry Pi, ein Zigbee-Stick) kostet extra. Ein optionales Abo namens Nabu Casa erleichtert den Fernzugriff, aber nichts zwingt Sie dazu, wenn alles zu Hause bleibt.
-
-**Ersetzt Homey Home Assistant?**
-Für viele Alltagsfälle im Haushalt ja. Home Assistant bleibt offener für DIY, ESPHome und seltene Integrationen. Am sichersten vergleichen Sie Ihre Geräteliste mit dem Homey-App-Katalog und mit der Liste der Home-Assistant-Integrationen.
-
-**Kann ich später die Zentrale wechseln?**
-Ja, besonders wenn Sie Geräte gewählt haben, die offene Sprachen wie Zigbee oder Matter sprechen. Geräte, die ganz von den Servern ihrer Marke abhängen, lassen sich schwerer umziehen. Die [Kompatibilitätstabelle](/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/) hilft Ihnen, das vor dem Kauf zu prüfen.
-
-**Ist SmartThings in Deutschland, Österreich und der Schweiz sinnvoll?**
-Zentralen und Geräte werden länderweise verkauft, und Matter verbessert die Kompatibilität. Prüfen Sie die Verfügbarkeit bei Ihnen, den Steckertyp und was ohne Internet weiterläuft.
 
 ---
 
-*Hinweis zu Affiliate-Links: Die Amazon.de-Links tragen die Kennung der Website (roboteducat00-21). Wenn Sie darüber kaufen, kann eine Provision gezahlt werden, ohne Mehrkosten für Sie. Preise beim Händler prüfen. Autor: Emmanuel Sauvage.*
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Wählen Sie nach Ziel und Bastel-Lust — die Tabelle „Antwort auf einen Blick“ unten hilft bei der Entscheidung.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Ist Home Assistant kostenlos?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Software gratis; Hardware (Green, Pi, Zigbee-Stick) extra. Nabu Casa ist optional.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Ersetzt Homey Home Assistant?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Für viele Alltagsfälle ja — HA bleibt offener für DIY und ESPHome.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zentrale später wechseln?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ja mit Zigbee/Matter; cloudgebundene Geräte sind schwerer zu migrieren.</p></div></details></div></section>

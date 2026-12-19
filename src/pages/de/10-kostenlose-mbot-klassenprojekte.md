@@ -3,11 +3,32 @@ layout: ../../layouts/DePost.astro
 title: "10 mBot-Klassenprojekte: gratis PDF + Lösungen"
 description: "10 progressive mBot-Aktivitäten für die Grundschule und Sekundarstufe: Dauer, Kompetenzen und Herausforderung je Sitzung, kostenlose PDF-Schülerblätter und mBlock-Lösungen."
 updated: "30. Oktober 2026"
+heroImage: "/images/illustrations/10-projets-mbot-gratuits-classe-faciles.webp"
+faqSchema:
+  - question: "Wie viel Zeit für alle 10 Projekte?"
+    answer: "Zwischen 4 und 6 Sitzungen à 45 Minuten, je nach Niveau. Planen Sie mindestens 2 Sitzungen für die ersten 3 Projekte."
+  - question: "Brauche ich einen mBot pro Schüler?"
+    answer: "Nein — 1 mBot für 2 bis 3 Schüler ist ideal. Für 24 Schüler reichen etwa 8 Roboter."
+  - question: "Sind die PDFs wirklich kostenlos?"
+    answer: "Ja, 100 % kostenlos zum Download, Druck und pädagogischen Teilen ohne Registrierung."
 ---
 
-Einige Links auf dieser Seite sind Affiliate-Links. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision — ohne Mehrkosten für Sie. Prüfen Sie den aktuellen Preis auf Amazon.de vor dem Kauf.
 
-> **Direkte Antwort (Oktober 2026)** — Diese Seite bündelt **10 kostenlose mBot-Aktivitäten** für Klasse oder Zuhause: je **15 bis 60 Min.**, vom einfachen Fahren bis zum Multi-Sensor-Detektor. Laden Sie die **PDFs** (Schülerblätter + mBlock-Lösungen) unten herunter; installieren Sie [mBlock 5](/de/mblock-5-installieren-windows/) vor Sitzung 1; planen Sie **1 Roboter für 2–3 Schüler** und Akkus. **STEM** entspricht hier **MINT** (Mathematik, Informatik, Naturwissenschaft, Technik).
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p><strong>10 kostenlose mBot-Projekte</strong> mit PDF-Schülerblättern und mBlock-Lösungen: 15–60 Min. pro Sitzung, von Motoren bis Einbruchmelder — vorher <a href="/de/mblock-5-installieren-windows/">mBlock 5</a> installieren.</p>
+</div><div class="ans-i"><img src="/images/illustrations/10-projets-mbot-gratuits-classe-faciles.webp" alt="10 mBot-Klassenprojekte" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points">
+<h2 id="gt-points-title">Zu prüfen</h2>
+<ul>
+<li>mBlock 5 vor Sitzung 1</li>
+<li>1 Roboter für 2–3 Schüler</li>
+<li>PDFs unten herunterladen</li>
+</ul>
+</section>
 
 Sie bereiten eine Robotik-Sequenz vor und suchen **einsatzbereite mBot-Aktivitäten**? Hier sind **10 kostenlose, progressive Projekte**, vom allerersten Programm (Roboter bewegen) bis zu Sensor-Herausforderungen (Rückfahr-Radar, Linienfolger, Einbruchmelder). Jedes Projekt nennt **Dauer**, **geübte Kompetenzen** und eine **Herausforderung** für schnelle Gruppen.
 
@@ -263,37 +284,12 @@ Wenn die Grundlagen sitzen, bieten Sie an:
 
 **Weiterlesen**: [pädagogischen Roboter für die Schule wählen](/robot-pedagogique-ecole/)
 
-## FAQ — 10 mBot-Klassenprojekte
-
-### Wie viel Zeit für alle 10 Projekte?
-
-Zwischen **4 und 6 Sitzungen à 45 Minuten**, je nach Niveau und Einarbeitungszeit. Mindestens **2 Sitzungen für die ersten 3 Projekte** (Installation, erste Programme).
-
-### Brauche ich einen mBot pro Schüler?
-
-Nein, **1 mBot für 2 bis 3 Schüler** ist ideal. Das fördert Zusammenarbeit und senkt die Kosten. Für 24 Schüler reichen **8 Roboter**.
-
-### Kann ich die Projekte für 6–7-Jährige anpassen?
-
-Die Projekte 1 bis 3 sind ab ca. 6–7 Jahren mit starker Begleitung machbar. Für Jüngere eignen sich eher **bildschirmfreie** Roboter wie der [Tale-Bot](/de/matatalab-tale-bot-lernroboter/).
-
-### Sind die PDFs wirklich kostenlos?
-
-Ja, **100 % kostenlos**. Sie dürfen sie herunterladen, drucken und im pädagogischen Rahmen frei teilen. Keine Registrierung nötig.
-
-### Was tun mit nur einem mBot für die ganze Klasse?
-
-Organisieren Sie **Rotationen**: während eine Gruppe den mBot programmiert, arbeiten die anderen an:
-- der Programmentwicklung **auf Papier**
-- **Scratch**-Herausforderungen am Computer (ähnliche Logik)
-- dem **Logbuch**
-
-### Funktionieren die Aktivitäten mit mBot2?
-
-Ja, alle Projekte sind **mit mBot und mBot2 kompatibel**. mBot2 bietet sogar zusätzliche Sensoren, die die Projekte 5 bis 10 bereichern können. Siehe [mBot vs mBot2](/de/mbot-vs-mbot2/).
 
 ---
 
 **Kurz gesagt**: diese **10 kostenlosen mBot-Projekte** bilden eine komplette Sequenz zur Entdeckung der Robotik in der Klasse, vom einfachen Fahren bis zu den Sensoren. Jede Aktivität bereitet die nächste vor und öffnet den Weg zu ambitionierteren Projekten.
 
 **Laden Sie die PDFs herunter** und starten Sie in der nächsten Sitzung!
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Starten Sie mit Projekt 1 und arbeiten Sie die Tabelle der Reihe nach ab — jede Aktivität bereitet die nächste vor.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wie viel Zeit für alle 10 Projekte?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Zwischen 4 und 6 Sitzungen à 45 Minuten, je nach Niveau. Planen Sie mindestens 2 Sitzungen für die ersten 3 Projekte.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Brauche ich einen mBot pro Schüler?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein — 1 mBot für 2 bis 3 Schüler ist ideal. Für 24 Schüler reichen etwa 8 Roboter.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Sind die PDFs wirklich kostenlos?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ja, 100 % kostenlos zum Download, Druck und pädagogischen Teilen ohne Registrierung.</p></div></details></div></section>

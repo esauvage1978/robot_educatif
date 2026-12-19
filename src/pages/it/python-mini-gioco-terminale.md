@@ -4,27 +4,43 @@ title: "Gioco Python al terminale: indovina il numero (mini-progetto)"
 description: "Creare un gioco Python « indovina il numero » nel terminale: random, while, input, try/except. Codice completo, test e varianti."
 updated: "31 ottobre 2026"
 faqSchema:
-  - question: "Come creare un gioco in Python da principiante?"
-    answer: "Basta un gioco « indovina il numero » al terminale: random.randint per il segreto, input per i tentativi, while per ripetere, try/except per input non validi."
-  - question: "Serve un robot per questo tutorial Python?"
-    answer: "No. Questo mini-progetto si gioca solo nel terminale. Bastano un computer e Python 3."
+  - question: "Come creare un gioco Python semplice?"
+    answer: "Indovina il numero: random, input, while, try/except nel terminale."
+  - question: "Serve un robot?"
+    answer: "No — solo Python 3 sul PC."
+  - question: "Quale lezione?"
+    answer: "Lezione 10 della serie Python."
+heroImage: "/images/lot2/python-plus-ou-moins-terminal.webp"
 ---
 
 Vuoi un **gioco in Python** semplice, giocabile subito nel **terminale** (la finestra di testo dove lanci `python`)? Questo mini-progetto « indovina il numero » riprende **`input`**, **`int`**, **`while`**, **`if` / `elif` / `else`**, **`random`** e **`try` / `except`** ([gestione degli errori con try/except](/python-erreurs-debogage/)).
 
 Salva lo script come `indovina_numero.py`, poi esegui:
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p><strong>Indovina il numero</strong> (1–100) con <code>random</code>, <code>while</code> e <code>try/except</code> — salva <code>indovina.py</code> e lancia <code>python indovina.py</code>.</p>
+</div><div class="ans-i"><img src="/images/lot2/python-plus-ou-moins-terminal.webp" alt="Mini-gioco Python terminale" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points">
+<h2 id="gt-points-title">Da verificare</h2>
+<ul>
+<li>ValueError con abc</li>
+<li>Contatore tentativi</li>
+<li>File .py salvato</li>
+</ul>
+</section>
+
+
 ```bash
 python indovina_numero.py
 ```
 
-![Esempio di partita nel terminale: proposte 50 e 75, abc rifiutato, vittoria in 3 colpi](/images/lot2/python-plus-ou-moins-terminal.webp)
-
-*Sessione di esempio nel terminale: il programma chiede un numero, risponde troppo piccolo / troppo grande, rifiuta `abc`, poi annuncia la vittoria in 3 colpi.*
 
 **Percorso.** È la **lezione 10** della serie Python. Se serve, rivedi [tipi e input](/it/python-tipi-e-input/) o [pathlib](/it/python-pathlib/). Panoramica completa: [corso Python](/programmation/python/).
 
-Alcuni link ai libri più sotto sono di affiliazione. Controlla il prezzo del giorno sulla scheda.
 
 ## 1. Regole del gioco
 
@@ -101,3 +117,6 @@ Libri di esercizi (link partner — Amazon.it):
 - Imparare Python 3 con esercizi
 
 *Autore: Emmanuel Sauvage · aggiornato il 31 ottobre 2026.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Ripassa input, cicli e gestione errori prima di giochi testuali più lunghi.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Come creare un gioco Python semplice?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Indovina il numero: random, input, while, try/except nel terminale.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Serve un robot?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — solo Python 3 sul PC.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Quale lezione?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Lezione 10 della serie Python.</p></div></details></div></section>

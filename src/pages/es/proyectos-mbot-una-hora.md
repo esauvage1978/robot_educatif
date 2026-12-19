@@ -4,21 +4,34 @@ title: "Programar mBot en 1 hora: ideas de retos y método"
 description: "Programación mBot para una sesión de una hora: plan minuto a minuto, 7 retos (LED, ultrasonidos, recorrido) y enlaces a los tutoriales paso a paso, en clase."
 updated: "31 de octubre de 2026"
 faqSchema:
-  - question: "¿Cuánto tiempo lleva un programa mBot en un taller?"
-    answer: "Cuenta de 45 a 60 minutos por reto: 5 min de objetivo, 30 min de código y pruebas, 10 min de robustez, 5 min de demo."
-  - question: "¿Qué programar en un mBot en una hora?"
-    answer: "Retos cortos: semáforo LED, radar de ultrasonidos, contador de intrusiones, recorrido con duraciones fijas o mini escenario en la matriz LED."
+  - question: "¿Cuánto dura un taller mBot?"
+    answer: "45–60 min: 5 min objetivo, 30 código, 10 robustez, 5 demo."
+  - question: "¿Qué programar en una hora?"
+    answer: "Semáforo LED, radar ultrasónico, contador de intrusos o recorrido a tiempos fijos."
+  - question: "¿Requisitos?"
+    answer: "mBlock instalado, robot cargado y USB probado antes de la sesión."
+heroImage: "/images/lot1/mbot-premier-hero.webp"
 ---
 
 ¿Buscas un **programa mBot** (el robot educativo de Makeblock programable por bloques) que quepa en **una hora** de clase, de club o en casa? Esta página da primero el **método** (reparto minuto a minuto) y luego una **lista de retos** listos para lanzar, con enlaces a los tutoriales paso a paso del sitio.
 
-> **Respuesta directa (octubre 2026)** — Prevé **45–60 minutos** por reto: 5 min de objetivo, 30 min de código/prueba, 10 min de robustez, 5 min de demo. Ideas rápidas: [LED](/es/actividad-mbot-hacer-parpadear-leds/), [ultrasonidos](/es/actividad-mbot-medir-distancias/), [intrusión](/es/actividad-mbot-detector-intrusion/). Instala [mBlock 5](/es/instalar-mblock-5-windows/) antes de la sesión.
+Requisitos: **mBlock** instalado, robot **cargado** (o pilas en buen estado) y [primeros pasos con mBlock](/es/primeros-pasos-mblock-5/) ya hechos.
 
-Requisitos: **mBlock** instalado, robot **cargado** (o pilas en buen estado) y [primeros pasos con mBlock](/es/primeros-pasos-mblock-5/) ya hechos. Algunos enlaces de compra aparecen **después** de los retos; son enlaces de afiliados (comisión posible). Comprueba el precio del día en Amazon.es.
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p><strong>45–60 minutos</strong> por reto: reparto de minutos y 7 ideas con enlaces a tutoriales paso a paso.</p>
+</div><div class="ans-i"><img src="/images/lot1/mbot-premier-hero.webp" alt="Proyectos mBot en una hora" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
-![mBot Makeblock visto en tres cuartos, listo para un reto de una hora](/images/lot1/mbot-premier-hero.webp)
-
-*El mBot clásico — ideal para retos cortos por bloques en Scratch / mBlock. Foto de producto usada para este artículo.*
+<section class="gt-points">
+<h2 id="gt-points-title">Lista de comprobación</h2>
+<ul>
+<li>Un criterio de éxito claro</li>
+<li>Demo de 2 minutos al final</li>
+<li>Probar USB/Bluetooth antes</li>
+</ul>
+</section>
 
 ## 1. Dividir la hora (un método que funciona)
 
@@ -92,3 +105,6 @@ Cuando el método y las ideas están claros, este es el material más habitual p
 **También leer**: [mejor robot educativo 2026](/es/mejor-robot-educativo-2026/).
 
 *Autor: Emmanuel Sauvage · actualizado el 31 de octubre de 2026.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Una sola función terminada por hora vale más que un objetivo demasiado amplio.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Cuánto dura un taller mBot?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>45–60 min: 5 min objetivo, 30 código, 10 robustez, 5 demo.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Qué programar en una hora?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Semáforo LED, radar ultrasónico, contador de intrusos o recorrido a tiempos fijos.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Requisitos?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>mBlock instalado, robot cargado y USB probado antes de la sesión.</p></div></details></div></section>
