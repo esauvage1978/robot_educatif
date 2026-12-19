@@ -310,7 +310,7 @@ const noelHref = NOEL_PATHS.es;
 			<slot />
 			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
 			<Fragment slot="readalso">
-				<EditorialReadAlso />
+				<EditorialReadAlso supplementalLinks={hubRelated} />
 			</Fragment>
 			<Fragment slot="engage-row">
 				<ShareBarVisuel url={withBase(_n)} title={title} description={description} lang="es" />

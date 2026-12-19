@@ -6,11 +6,15 @@ import { isInvalidAnchorTitle, humanizeUrlPath, normalizeMaillageHref } from '..
 import { resolveRelatedThumbs } from '../lib/sidebarRelatedThumb';
 import planData from '../data/maillage-plan.json';
 
+type Link = { href: string; title: string };
+
 type Props = {
 	pathname?: string;
+	/** Liens de secours (hub / relatedLinks) quand le plan éditorial en propose trop peu. */
+	supplementalLinks?: Link[];
 };
 
-const { pathname = Astro.url.pathname } = Astro.props;
+const { pathname = Astro.url.pathname, supplementalLinks = [] } = Astro.props;
 const base = import.meta.env.BASE_URL || '/';
 let path = pathname;
 if (base !== '/' && path.startsWith(base)) path = path.slice(base.length - 1) || '/';
@@ -20,16 +24,23 @@ if (MAILLAGE_EXCLUDE_PATHS.has(path)) {
 	return null;
 }
 
-const rawLinks = (planData.outbound?.[path] ?? []) as { href: string; title: string }[];
-const links = rawLinks
-	.filter((link) => link.href?.startsWith('/'))
-	.map((link) => {
-		const href = normalizeMaillageHref(link.href);
-		let title = link.title;
-		if (isInvalidAnchorTitle(title)) title = humanizeUrlPath(href);
-		return { href, title };
-	});
-if (!links.length) {
+const rawPlan = (planData.outbound?.[path] ?? []) as Link[];
+const seen = new Set<string>();
+const merged: Link[] = [];
+
+function pushLink(link: Link) {
+	const href = normalizeMaillageHref(link.href);
+	if (!href.startsWith('/') || seen.has(href)) return;
+	seen.add(href);
+	let title = link.title;
+	if (isInvalidAnchorTitle(title)) title = humanizeUrlPath(href);
+	merged.push({ href, title });
+}
+
+for (const link of supplementalLinks) pushLink(link);
+for (const link of rawPlan) pushLink(link);
+
+if (!merged.length) {
 	return null;
 }
 
@@ -37,33 +48,54 @@ const lang = detectContentLang(path);
 const heading = READ_ALSO_HEADING[lang] ?? READ_ALSO_HEADING.en;
 const allPosts = await getCollection('blog');
 const domotiquePosts = await getCollection('domotique');
-const cards = resolveRelatedThumbs(links, path, allPosts, domotiquePosts);
+
+const FALLBACK_THUMB = '/images/mascotte/b0t-idee.webp';
+const MIN_CARDS = 3;
+const MAX_CARDS = 5;
+
+function safeThumb(src: string): string {
+	if (!src || /blog-placeholder/i.test(src)) return withBase(FALLBACK_THUMB);
+	return src;
+}
+
+if (merged.length < MIN_CARDS) {
+	return null;
+}
+
+let cards = resolveRelatedThumbs(merged.slice(0, MAX_CARDS), path, allPosts, domotiquePosts).map((link) => ({
+	...link,
+	imgSrc: safeThumb(link.imgSrc ? withBase(link.imgSrc) : ''),
+}));
 ---
 
-<section class="editorial-read-also" data-pagefind-ignore="all" aria-labelledby="editorial-read-also-title">
-	<h2 id="editorial-read-also-title">{heading}</h2>
+<div class="editorial-read-also" data-pagefind-ignore="all" aria-labelledby="gt-readalso-title">
+	<h2 id="gt-readalso-title" class="gt-h2">{heading}</h2>
 	<ul class="gt-readalso__grid">
 		{cards.map((link) => (
 			<li>
 				<a class="gt-readalso__card" href={withBase(link.href)}>
-					{link.imgSrc && (
-						<img src={withBase(link.imgSrc)} alt="" width="1200" height="630" loading="lazy" decoding="async" />
-					)}
-					<span class="gt-readalso__title">{link.title}</span>
+					<img
+						src={link.imgSrc || withBase(FALLBACK_THUMB)}
+						alt=""
+						width="1200"
+						height="630"
+						loading="lazy"
+						decoding="async"
+					/>
+					<h3 class="gt-readalso__title">{link.title}</h3>
 				</a>
 			</li>
 		))}
 	</ul>
-</section>
+</div>
 
 <style>
-	.editorial-read-also {
-		margin-top: 2rem;
-		padding-top: 1.25rem;
-		border-top: 1px solid var(--surface-border, rgba(15, 23, 42, 0.12));
-	}
-	.editorial-read-also h2 {
-		font-size: 1.15rem;
-		margin: 0 0 0.75rem;
+	.editorial-read-also h3.gt-readalso__title {
+		font-size: inherit;
+		margin: 0;
+		font-weight: 700;
+		color: var(--gt-green);
+		padding: 0 1rem;
+		line-height: 1.35;
 	}
 </style>

@@ -1,0 +1,32 @@
+---
+import StemAgeHubLayout from '../../layouts/StemAgeHubLayout.astro';
+import { buildStemAgeHubPage } from '../../data/stemAgeHubs/buildStemAgeHubGuide.mjs';
+
+interface Props {
+	band: '4-7' | '6-9' | '8-12' | '10-14';
+	lang: 'fr' | 'en' | 'uk' | 'ca' | 'de' | 'it' | 'es' | 'nl';
+}
+
+const { band, lang } = Astro.props;
+const page = buildStemAgeHubPage(band, lang);
+const layoutLang = page.lang;
+---
+
+<StemAgeHubLayout
+	guide={page.guide}
+	extras={page.extras}
+	title={page.title}
+	description={page.description}
+	pubDate={page.pubDate}
+	updatedDate={page.updatedDate}
+	articleSlug={page.articleSlug}
+	articlePath={page.articlePath}
+	lang={layoutLang}
+	htmlLang={page.htmlLang}
+	market={page.market}
+	homeHref={page.homeHref}
+	minutes={page.minutes}
+	categories={page.categories}
+	shareTitle={page.title}
+	shareDescription={page.description}
+/>
