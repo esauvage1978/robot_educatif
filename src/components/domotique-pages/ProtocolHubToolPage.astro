@@ -1,0 +1,40 @@
+---
+import DomotiqueToolLayout from '../../layouts/DomotiqueToolLayout.astro';
+import ProtocolHubMatrixContent from './ProtocolHubMatrixContent.astro';
+import {
+	PROTOCOL_HUB_PATHS,
+	PROTOCOL_HUB_META,
+	copyLang,
+	faqSchemaItems,
+	webApplicationJsonLd as buildWebAppJsonLd,
+} from '../../data/smartHomeProtocolHub.mjs';
+
+interface Props {
+	lang: 'fr' | 'en' | 'uk' | 'ca' | 'de' | 'it' | 'es' | 'nl';
+	hubLabel: string;
+}
+
+const { lang, hubLabel } = Astro.props;
+const articlePath = PROTOCOL_HUB_PATHS[lang];
+const copy = copyLang(lang);
+const meta = PROTOCOL_HUB_META[copy] ?? PROTOCOL_HUB_META.en;
+const pubDate = new Date('2026-12-19T00:00:00Z');
+const updatedDate = new Date('2026-12-19T12:00:00+01:00');
+const faqSchema = faqSchemaItems(lang);
+const webAppLd = buildWebAppJsonLd(lang);
+---
+
+<DomotiqueToolLayout
+	title={meta.title}
+	description={meta.description}
+	{lang}
+	{pubDate}
+	{updatedDate}
+	{articlePath}
+	{hubLabel}
+	guideTemplateStyle={true}
+	{faqSchema}
+	webApplicationJsonLd={webAppLd}
+>
+	<ProtocolHubMatrixContent {lang} />
+</DomotiqueToolLayout>

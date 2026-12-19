@@ -85,10 +85,7 @@ const getAmazonUrl = (p: any) => {
 	return href.startsWith('/') ? withBase(href) : href;
 };
 
-const getModelHref = (p: any, amzUrl: string) => {
-	if (p.modelGo) return withBase(p.modelGo);
-	return amzUrl;
-};
+const getModelHref = (_p: any, amzUrl: string) => amzUrl;
 
 const productImg = (p: any) => {
 	const cut = productCutoutRel(p.id);
