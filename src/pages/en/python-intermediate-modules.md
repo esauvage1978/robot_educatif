@@ -10,7 +10,32 @@ faqSchema:
     answer: "You do not control the list of imported names, you can overwrite variables, and linters lose track of where each name came from."
   - question: "Where do imports go?"
     answer: "At the top of the file, after the module docstring, grouped as the standard library, then third-party packages, then your project, following PEP 8."
+heroImage: "/images/illustrations/python-inter-modules-imports.webp"
 ---
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p><strong>Intermediate Python: modules, packages, and imports</strong> — Python modules and imports: import, from, the role of __main__, and the PEP 8 order. Twenty corrected exercises for a clear, structured program.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-intermediate-modules.webp" alt="Intermediate Python: modules, packages, and imports" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Things to check before you continue</h2>
+<ul>
+<li>Read the prerequisites for this lesson</li>
+<li>Try a minimal version before the full project</li>
+<li>Keep a backup copy of your files</li>
+</ul>
+</section>
+
+<article class="cmp-c">
+<div class="price">Check today’s price · updated November 2026</div>
+<h3>Makeblock mBot</h3>
+<p><a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener">mBot on Amazon.com</a> — programmable robot to practice between tutorial sessions.</p>
+</article>
+
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
@@ -354,21 +379,14 @@ print(TAILLE_MAX)</code></pre>
 </div>
 </details>
 
-## FAQ
-
-**What is the difference between `import math` and `from math import sqrt`?**  
-The first keeps the **`math.` prefix** (more explicit). The second imports one **name** into the current namespace (shorter when you use it a lot).
-
-**Why avoid `from module import *`?**  
-You do not control the list of imported names, you risk **overwriting** variables, and linters lose the thread.
-
-**Where do imports go?**  
-At the **top of the file**, after the module docstring, grouped as the standard library, third-party packages, then your project (PEP 8).
-
-## What comes next
-
-[Virtual environments and pip](/en/python-intermediate-venv-pip/): isolate dependencies and pin versions so projects can be reproduced.
-
-## On Amazon
-
-- Python software architecture books: Check today's price on Amazon
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Follow the steps in order, test each change, then use the links below to continue without skipping prerequisites.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">What is the difference between import math and from math import sqrt?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>import math keeps the math. prefix, which is more explicit. from math import sqrt brings one name into the current namespace, which is shorter when you use that name a lot.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Why avoid from module import *?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>You do not control the list of imported names, you can overwrite variables, and linters lose track of where each name came from.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where do imports go?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>At the top of the file, after the module docstring, grouped as the standard library, then third-party packages, then your project, following PEP 8.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Frequently asked questions</h2>
+<div class="ac-grid">
+<a href="/en/python-course/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Python course</h3></a><a href="/en/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/en/smart-home/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Smart home hub</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Stay on topic</h3><p>Educational robotics, Python and smart-home guides on Robot Éducatif.</p></aside>

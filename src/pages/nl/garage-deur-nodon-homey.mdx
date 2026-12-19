@@ -5,6 +5,13 @@ title: "Slimme garagedeur: NodOn-relais en Homey Pro"
 description: "Praktijkervaring: een Zigbee-relais NodOn SIN-4-1-20 parallel op de originele knop van een Tubauto-deur, bediend vanuit Homey Pro, met een Aqara-sensor."
 updated: "20 november 2026"
 heroImage: "/images/domotique/porte-garage-nodon-homey/boitier-plafond.webp"
+faqSchema:
+  - question: "Voor wie is deze tutorial?"
+    answer: "Voor beginners en gevorderden die Slimme garagedeur: NodOn-relais en Homey Pro stap voor stap op Robot Éducatif volgen."
+  - question: "Alles in één keer installeren?"
+    answer: "Nee — valideer elke stap eerst."
+  - question: "Waar hulp vinden?"
+    answer: "Lees de gekoppelde lessen hieronder of het formulier onderaan."
 ---
 
 import ProductBox from '../../components/ProductBox.astro';
@@ -15,6 +22,23 @@ export const Photo = ({src, alt, caption, portrait}) => (
     <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>{caption}</figcaption>
   </figure>
 );
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Het antwoord in 30 seconden</h2>
+<p><strong>Slimme garagedeur: NodOn-relais en Homey Pro</strong> — Praktijkervaring: een Zigbee-relais NodOn SIN-4-1-20 parallel op de originele knop van een Tubauto-deur, bediend vanuit Homey Pro, met een Aqara-sensor.</p>
+</div><div class="ans-i"><img src="/images/domotique/porte-garage-nodon-homey/boitier-plafond.webp" alt="Slimme garagedeur: NodOn-relais en Homey Pro" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Punten om te controleren voor je verdergaat</h2>
+<ul>
+<li>Lees de vereisten van de tutorial nog eens</li>
+<li>Test eerst een kleine versie</li>
+<li>Bewaar een back-up van je bestanden</li>
+</ul>
+</section>
+
 
 *Ook beschikbaar in het [Frans](/domotique/porte-garage-connectee-nodon-homey/) en het [Engels](/en/smart-home/garage-door-nodon-relay-homey/).*
 
@@ -140,24 +164,32 @@ Een valkuil om te kennen: een voorwaarde die **aan de ingang niet is aangesloten
 
 Geen automatische sluiting zonder zicht, om de redenen die al zijn genoemd.
 
-## Veelgestelde vragen
 
-**Werkt de originele knop nog?**
-Ja. Het relais staat parallel op dezelfde klemmen. Na het aansluiten heb ik de drukknop aan de muur opnieuw getest: hij beweegt de deur nog steeds.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Onze conclusie</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Volg de stappen op volgorde, test elke wijziging en gebruik de links hieronder.</p></div></article></div>
+</section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Veelgestelde vragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Voor wie is deze tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Voor beginners en gevorderden die Slimme garagedeur: NodOn-relais en Homey Pro stap voor stap op Robot Éducatif volgen.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Alles in één keer installeren?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Nee — valideer elke stap eerst.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Waar hulp vinden?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Lees de gekoppelde lessen hieronder of het formulier onderaan.</p></div>
+</details>
+</div>
+</section>
 
-**Heb ik een flow nodig om een knopdruk na te bootsen?**
-Niet met deze module in Homey: de **impulsmodus op 1.000 ms** is voldoende.
-
-**Kan ik op de klemmen naast de knop aansluiten?**
-Dat heb ik niet gedaan. Op deze print kan het naburige paar een veiligheidsingang zijn. Zonder de handleiding van de ProCom is parallel op de knop de veiligere keuze.
-
-**Kan de deur na 10 minuten vanzelf sluiten?**
-Dat heb ik bewust weggelaten. De waarschuwing informeert; het sluiten blijft een bevestigde actie, omdat niemand ziet wat er onder de deur door gaat.
-
-**Verder lezen** (artikelen in het Engels of Frans)
-
-- [Homey Pro review: unboxing and setup](/en/smart-home/homey-pro-unboxing-setup/)
-- [Open a garage door from a smartphone (ESP32 / ESPHome)](/en/smart-home/garage-door-smartphone-esp32-esphome/)
-- [Zigbee, Wi-Fi, Thread or Matter](/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/)
-
-Overzicht van de Nederlandstalige site: [startpagina](/nl/).
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Veelgestelde vragen</h2>
+<div class="ac-grid">
+<a href="/nl/python-cursus/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Python-cursus</h3></a><a href="/nl/smart-home/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Smart home</h3></a><a href="/domotique/debuter-domotique-par-ou-commencer/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Domotica starten</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Blijf bij het onderwerp</h3><p>Robotica-, Python- en smart-home-tutorials op Robot Éducatif.</p></aside>

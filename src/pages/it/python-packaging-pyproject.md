@@ -11,7 +11,32 @@ faqSchema:
     answer: "Nella root del progetto, con venv attivo: pip install -e . (installazione editabile). Le modifiche al codice sono visibili senza reinstallare."
   - question: "Quale comando produce wheel e sdist?"
     answer: "Dopo pip install build, eseguire python -m build nella root: i file compaiono in dist/ (.whl e .tar.gz)."
+heroImage: "/images/illustrations/python-av-packaging-pyproject.webp"
 ---
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p><strong>pyproject.toml: packaging Python moderno (guida)</strong> — pyproject.toml (PEP 621): venv, python -m build, wheel, console_scripts e mini-progetto salutcli. 20 esercizi, ottobre 2026.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-packaging-pyproject.webp" alt="pyproject.toml: packaging Python moderno (guida)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Punti da verificare prima di continuare</h2>
+<ul>
+<li>Rileggere i prerequisiti del tutorial</li>
+<li>Provare una versione minima prima del progetto completo</li>
+<li>Tenere una copia di backup dei file</li>
+</ul>
+</section>
+
+<article class="cmp-c">
+<div class="price">Prezzo del giorno · aggiornato ottobre 2026</div>
+<h3>Makeblock mBot</h3>
+<p><a href="/go/az-it-9e8c8e5f2a/" rel="sponsored nofollow noopener">mBot su Amazon.it</a> — robot programmabile per esercitarsi tra una lezione e l’altra.</p>
+</article>
+
 
 **In sintesi (ottobre 2026):** per rendere un progetto **installabile** con **`pip`** (gestore pacchetti Python), descrivetelo in **`pyproject.toml`** secondo la **PEP 621** — **PEP** significa *Python Enhancement Proposal* (proposta ufficiale di evoluzione del linguaggio). Costruite un **wheel** (`.whl`) con **`python -m build`**, poi testate con **`pip install -e .`**. Lezione del [percorso Python avanzato](/programmation/python-avance/) dopo il [typing avanzato](/python-av-typing-avance/) e collegata al [capitolo packaging (6/6) del journal CLI](/projet-av-journal-6-package-pyproject/).
 
@@ -390,3 +415,15 @@ Verificate titolo, edizione e **prezzo attuale** su Amazon.it. Link partner — 
 
 - <a href="/go/az-it-37cd0256df" rel="sponsored nofollow noopener" class="affiliate-link">Libri Python packaging su Amazon.it</a> — controllate edizione prima dell’acquisto.
 *Emmanuel Sauvage — aggiornato il 31 ottobre 2026.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Segui i passaggi in ordine, prova ogni modifica e usa i link qui sotto.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">A cosa serve pyproject.toml?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>File di configurazione moderno di un progetto Python: metadati, dipendenze, script CLI e build backend secondo la PEP 621.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Come installo un progetto in modalità sviluppo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nella root del progetto, con venv attivo: pip install -e . (installazione editabile). Le modifiche al codice sono visibili senza reinstallare.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Quale comando produce wheel e sdist?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Dopo pip install build, eseguire python -m build nella root: i file compaiono in dist/ (.whl e .tar.gz).</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Domande frequenti</h2>
+<div class="ac-grid">
+<a href="/it/corso-python/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Corso Python</h3></a><a href="/it/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/it/domotica/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Domotica</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Resta in tema</h3><p>Tutorial robotica, Python e domotica su Robot Éducatif.</p></aside>

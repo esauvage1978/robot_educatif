@@ -4,6 +4,13 @@ title: "Vernetztes Garagentor: NodOn-Relais und Homey Pro"
 description: "Praxistest: ein Zigbee-Relais NodOn SIN-4-1-20 parallel zur Originaltaste eines Tubauto-Tors, gesteuert über Homey Pro, mit einem Aqara-Sensor."
 updated: "20. November 2026"
 heroImage: "/images/domotique/porte-garage-nodon-homey/boitier-plafond.webp"
+faqSchema:
+  - question: "Für wen ist dieses Tutorial?"
+    answer: "Für Einsteiger und Fortgeschrittene, die Vernetztes Garagentor: NodOn-Relais und Homey Pro Schritt für Schritt auf Robot Éducatif durchgehen."
+  - question: "Alles auf einmal installieren?"
+    answer: "Nein — jede Etappe einzeln prüfen."
+  - question: "Wo Hilfe finden?"
+    answer: "Verlinkte Lektionen unten oder das Formular am Artikelende."
 ---
 
 import ProductBox from '../../../components/ProductBox.astro';
@@ -14,6 +21,23 @@ export const Photo = ({src, alt, caption, portrait}) => (
     <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>{caption}</figcaption>
   </figure>
 );
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p><strong>Vernetztes Garagentor: NodOn-Relais und Homey Pro</strong> — Praxistest: ein Zigbee-Relais NodOn SIN-4-1-20 parallel zur Originaltaste eines Tubauto-Tors, gesteuert über Homey Pro, mit einem Aqara-Sensor.</p>
+</div><div class="ans-i"><img src="/images/domotique/porte-garage-nodon-homey/boitier-plafond.webp" alt="Vernetztes Garagentor: NodOn-Relais und Homey Pro" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Drei Punkte vor dem Start</h2>
+<ul>
+<li>Voraussetzungen noch einmal lesen</li>
+<li>Zuerst eine Mini-Version testen</li>
+<li>Sicherungskopie der Dateien behalten</li>
+</ul>
+</section>
+
 
 *Auch auf [Französisch](/domotique/porte-garage-connectee-nodon-homey/).*
 
@@ -139,24 +163,32 @@ Eine Falle, die man kennen sollte: eine Bedingung, die **am Eingang nicht verbun
 
 Kein automatisches Schließen ohne Sicht, aus den schon genannten Gründen.
 
-## Häufige Fragen
 
-**Funktioniert die Originaltaste noch?**
-Ja. Das Relais liegt parallel an denselben Klemmen. Nach dem Anschluss habe ich den Wandtaster erneut geprüft: er bewegt das Tor weiterhin.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Schritt für Schritt vorgehen, jede Änderung testen, dann die Links unten nutzen.</p></div></article></div>
+</section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Für wen ist dieses Tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Für Einsteiger und Fortgeschrittene, die Vernetztes Garagentor: NodOn-Relais und Homey Pro Schritt für Schritt auf Robot Éducatif durchgehen.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Alles auf einmal installieren?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Nein — jede Etappe einzeln prüfen.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Wo Hilfe finden?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Verlinkte Lektionen unten oder das Formular am Artikelende.</p></div>
+</details>
+</div>
+</section>
 
-**Brauche ich einen Flow, um einen Tastendruck nachzubilden?**
-Nicht mit diesem Modul in Homey: der **Impulsmodus mit 1 000 ms** reicht.
-
-**Kann ich die Klemmen neben dem Taster nutzen?**
-Das habe ich nicht getan. Auf dieser Platine kann das benachbarte Paar ein Sicherheitseingang sein. Ohne die ProCom-Anleitung ist der Parallelanschluss an den Taster die sicherere Lösung.
-
-**Kann sich das Tor nach 10 Minuten von selbst schließen?**
-Das habe ich bewusst weggelassen. Die Warnung informiert; das Schließen bleibt eine bestätigte Aktion, weil niemand sieht, was unter dem Tor durchgeht.
-
-**Weiterlesen**
-
-- [Homey Pro im Test: Auspacken und Einrichtung](/de/smart-home/homey-pro-auspacken-einrichtung/)
-- [Garagentor per Smartphone öffnen (ESP32 / ESPHome)](/de/smart-home/garagentor-smartphone-esp32-esphome/)
-- [Zigbee, WLAN, Thread oder Matter: welches Protokoll](/de/smart-home/smart-home-protokolle-zigbee-wifi-thread-matter/)
-
-Übersicht: [Smart Home](/de/smart-home/).
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Häufige Fragen</h2>
+<div class="ac-grid">
+<a href="/de/python-kurs/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Python-Kurs</h3></a><a href="/de/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/de/smart-home/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Smart Home</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Im Thema bleiben</h3><p>Robotik-, Python- und Smart-Home-Tutorials auf Robot Éducatif.</p></aside>

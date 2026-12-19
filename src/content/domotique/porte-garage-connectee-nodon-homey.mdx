@@ -5,6 +5,13 @@ pubDate: 2026-11-20T00:00:00Z
 category: "debuter"
 heroImage: "/images/domotique/porte-garage-nodon-homey/boitier-plafond.webp"
 priority: 2
+faqSchema:
+  - question: "Le bouton d'origine fonctionne-t-il encore ?"
+    answer: "Oui : le relais est câblé en parallèle sur le même contact que le poussoir mural."
+  - question: "Faut-il un flow pour imiter l'appui ?"
+    answer: "Non avec ce module dans Homey : le mode impulsion à 1 000 ms suffit."
+  - question: "La porte peut-elle se fermer seule au bout de 10 minutes ?"
+    answer: "Volontairement non : l’alerte prévient, la fermeture reste une action confirmée."
 ---
 
 import ProductBox from '../../components/ProductBox.astro';
@@ -15,6 +22,23 @@ export const Photo = ({src, alt, caption, portrait}) => (
     <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>{caption}</figcaption>
   </figure>
 );
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p><strong>Porte de garage connectée : relais NodOn et Homey Pro</strong> — Retour d'expérience : un relais Zigbee NodOn SIN-4-1-20 branché en parallèle du bouton d'origine d'une porte Tubauto, piloté depuis Homey Pro, avec un capteur Aqara.</p>
+</div><div class="ans-i"><img src="/images/domotique/porte-garage-nodon-homey/boitier-plafond.webp" alt="Porte de garage connectée : relais NodOn et Homey Pro" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Points à vérifier avant de continuer</h2>
+<ul>
+<li>Relire les prérequis du tutoriel</li>
+<li>Tester sur une petite version avant le projet complet</li>
+<li>Garder une sauvegarde de vos fichiers</li>
+</ul>
+</section>
+
 
 *Test réalisé le 20 novembre 2026.*
 
@@ -137,24 +161,31 @@ Un piège à connaître : une condition **non reliée en entrée** — par exemp
 
 Pas de fermeture automatique sans visibilité, pour les raisons déjà indiquées.
 
-## Questions fréquentes
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Suivez les étapes dans l’ordre, testez chaque modification, puis explorez les liens ci-dessous pour aller plus loin sans vous disperser.</p></div></article></div>
+</section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Le bouton d'origine fonctionne-t-il encore ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Oui. Le relais est en parallèle sur les mêmes bornes ; le poussoir mural actionne toujours la porte.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Faut-il un flow pour imiter l'appui ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Non : le mode impulsion à 1 000 ms du relais NodOn dans Homey suffit.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">La porte peut-elle se fermer seule au bout de 10 minutes ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Volontairement non : l’alerte prévient ; la fermeture reste une action confirmée.</p></div>
+</details>
+</div>
+</section>
 
-**Le bouton d'origine fonctionne-t-il encore ?**
-Oui. Le relais est en parallèle sur les mêmes bornes. Après le branchement, j'ai retesté le poussoir mural : il actionne toujours la porte.
-
-**Faut-il un flow pour imiter l'appui ?**
-Non, pas avec ce module dans Homey : le **mode impulsion à 1 000 ms** suffit.
-
-**Puis-je me brancher sur les bornes à côté du bouton ?**
-Je ne l'ai pas fait. Sur cette carte, la paire voisine peut servir à une sécurité. Sans la notice du ProCom, le plus sûr reste le parallèle sur le bouton.
-
-**La porte peut-elle se fermer toute seule au bout de 10 minutes ?**
-Je l'ai volontairement écarté. L'alerte prévient ; la fermeture reste une action confirmée, parce que personne ne voit ce qui passe sous la porte.
-
-**À lire aussi**
-
-- [Test Homey Pro : déballage et installation](/domotique/test-homey-pro-deballage-installation/)
-- [Ouvrir une porte de garage depuis un smartphone (ESP32 / ESPHome)](/domotique/ouvrir-porte-garage-smartphone-esp32-esphome/)
-- [Zigbee, Wi-Fi, Thread ou Matter : quel protocole choisir](/domotique/protocoles-domotique-zigbee-wifi-thread-matter/)
-
-Rubrique générale : [domotique](/domotique/).
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Questions fréquentes</h2>
+<div class="ac-grid">
+<a href="/domotique/test-homey-pro-deballage-installation/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Test Homey Pro</h3></a><a href="/domotique/ouvrir-porte-garage-smartphone-esp32-esphome/"><img src="/images/illustrations/esp32-esphome-capteur-temperature.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Garage avec ESP32</h3></a><a href="/domotique/protocoles-domotique-zigbee-wifi-thread-matter/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Protocoles domotique</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Restez sur le sujet</h3><p>Tutoriels robotique, Python et domotique sur Robot Éducatif.</p></aside>

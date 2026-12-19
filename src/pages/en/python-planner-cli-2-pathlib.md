@@ -8,7 +8,32 @@ faqSchema:
     answer: "If the process is killed mid-write, a direct overwrite can leave truncated JSON. Write a temporary file in the same folder, then replace. On the same volume that replacement is atomic."
   - question: "Where should the default file live?"
     answer: "Path.home() / \".agenda\" / \"agenda.json\" fits personal use. ./data/agenda.json makes tests and sharing the repository easier. Document the choice in the README."
+heroImage: "/images/illustrations/projet-inter-agenda-2-donnees-pathlib.webp"
 ---
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p><strong>CLI planner project (2/6): data, pathlib, and JSON</strong> — Where the planner file lives, how pathlib.Path reads and writes UTF-8 JSON atomically, and what a missing file returns. Twelve exercises.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-planner-cli-2-pathlib.webp" alt="CLI planner project (2/6): data, pathlib, and JSON" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Things to check before you continue</h2>
+<ul>
+<li>Read the prerequisites for this lesson</li>
+<li>Try a minimal version before the full project</li>
+<li>Keep a backup copy of your files</li>
+</ul>
+</section>
+
+<article class="cmp-c">
+<div class="price">Check today’s price · updated November 2026</div>
+<h3>Makeblock mBot</h3>
+<p><a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener">mBot on Amazon.com</a> — programmable robot to practice between tutorial sessions.</p>
+</article>
+
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
@@ -152,21 +177,14 @@ def data_path() -> Path:
 </div>
 </details>
 
-## FAQ
-
-**Why `Path.replace` rather than overwriting the file directly?**
-If the process is killed during the write, a direct overwrite can leave truncated JSON. Writing a temporary file in the same folder, then **`replace`**, limits that risk (an atomic operation on the same volume).
-
-**Where should the default file live?**
-`Path.home() / ".agenda" / "agenda.json"` fits personal use; `./data/agenda.json` makes tests and sharing the repository easier — document the choice in the README.
-
-**Do you need `indent=2` in `json.dump`?**
-Yes, for a file you can read by hand and for clear Git diffs. At very high volume in production you might compact the JSON. That is not the case here.
-
-## Next
-
-[Domain model and classes](/en/python-planner-cli-3-model/)
-
-## Amazon
-
-Check today's price on Amazon
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Follow the steps in order, test each change, then use the links below to continue without skipping prerequisites.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Who is this tutorial for?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Beginners and improvers working through CLI planner project (2/6): data, pathlib, and JSON step by step on Robot Éducatif.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Install everything at once?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — validate each step before moving on.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where to get help?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Read the linked lessons below or use the question form at the end of the article.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Frequently asked questions</h2>
+<div class="ac-grid">
+<a href="/en/python-course/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Python course</h3></a><a href="/en/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/en/smart-home/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Smart home hub</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Stay on topic</h3><p>Educational robotics, Python and smart-home guides on Robot Éducatif.</p></aside>

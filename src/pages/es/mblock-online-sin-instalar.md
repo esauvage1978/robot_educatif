@@ -3,7 +3,33 @@ layout: ../../layouts/EsPost.astro
 title: "mBlock online (ide.mblock.cc): programar sin instalar"
 description: "Programa un mBot en ide.mblock.cc sin instalar nada: Chrome o Edge, USB o Bluetooth con mLink, y guarda tu archivo .mblock en el ordenador. Guía gratuita 2026."
 updated: "4 de diciembre de 2026"
+faqSchema:
+  - question: "Paso A — Añadir el robot en la pestaña Dispositivos"
+    answer: "1. Abajo a la izquierda bajo el escenario, abre la pestaña Dispositivos."
+  - question: "Paso B — Establecer el enlace USB (mLink 2 o conexión web directa)"
+    answer: "1. Conecta el mBot por USB al ordenador y pon el interruptor del robot en ON."
+  - question: "¿Cómo abrir mBlock online gratis?"
+    answer: "Abre https://ide.mblock.cc en Chrome o Edge, haz clic en el icono del globo arriba a la izquierda y elige el idioma."
+heroImage: "/images/blog/guides-2026/mblock-online-wikimedia.png"
 ---
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p><strong>mBlock online (ide.mblock.cc): programar sin instalar</strong> — Programa un mBot en ide.mblock.cc sin instalar nada: Chrome o Edge, USB o Bluetooth con mLink, y guarda tu archivo .mblock en el ordenador. Guía gratuita 2026.</p>
+</div><div class="ans-i"><img src="/images/illustrations/activite-scratch-le-carre.webp" alt="mBlock online (ide.mblock.cc): programar sin instalar" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Puntos a comprobar antes de continuar</h2>
+<ul>
+<li>Releer los requisitos del tutorial</li>
+<li>Probar una versión mínima antes del proyecto completo</li>
+<li>Guardar copia de seguridad de los archivos</li>
+</ul>
+</section>
+
 
 Algunos enlaces de esta página son de afiliados. Si compras a través de ellos, podemos recibir una comisión sin coste adicional. Comprueba el precio del día en la ficha de la tienda.
 
@@ -93,87 +119,14 @@ Los robots educativos Makeblock se programan desde `ide.mblock.cc`. Verifica el 
 - **[Makeblock mBot2 CyberPi (aprox. 10–14 años)](https://www.amazon.es/dp/B0919F9CKS?tag=roboteducat07-21)** — pantalla a color, Wi‑Fi, batería · bloques y Python
 - **[Makeblock Codey Rocky (aprox. 6–12 años)](https://www.amazon.es/dp/B07CGH8NZ7?tag=roboteducat07-21)** — listo para jugar, matriz LED · Scratch y Python
 
-## FAQ
-
-### ¿Cómo abrir mBlock online gratis?
-
-Abre **https://ide.mblock.cc** en Chrome o Edge, haz clic en el icono del **globo** arriba a la izquierda y elige el idioma.
-
-### ¿Se puede programar un mBot real con mBlock online?
-
-Sí: conecta el mBot por USB, haz clic en **Conectar** abajo a la izquierda de `ide.mblock.cc` y usa el puente **mLink** (o la extensión Chromebook) para cargar el código.
-
-### ¿Cómo guardar un proyecto sin cuenta?
-
-Usa **Archivo → Guardar en el ordenador** para obtener tu archivo `.mblock` en local.
-
-### ¿Cuándo preferir la versión PC/Mac para descargar?
-
-Cuando trabajas sin conexión o debes actualizar el firmware USB del mBot: sigue [Descargar mBlock 5 gratis](/es/descargar-mblock-5-gratis/).
-
-### ¿Sirven Firefox o Safari para un mBot real?
-
-No para todas las funciones de hardware de Makeblock. Copia `https://ide.mblock.cc/` en **Google Chrome** o **Microsoft Edge**, los navegadores plenamente compatibles con USB y Bluetooth.
-
-
-## Consejos de aula para ide.mblock.cc
-
-En PC escolares bloqueados: marca **https://ide.mblock.cc/** y instala solo la extensión **mLink** de Chromebook o el puente ligero Windows/Mac cuando haga falta USB. Pide a los alumnos que guarden una copia .mblock en memoria USB o en la nube al final de la sesión — la caché del navegador no es una copia de seguridad.
-
-Si varios robots comparten el aula, etiqueta cables USB y puertos COM. En modo En directo, solo una pestaña del navegador debería poseer el puerto serie; cerrarla o actualizarla suele liberarlo.
-
-Cuando más adelante necesites restaurar firmware sin conexión o cargas frecuentes sin Wi‑Fi, pasa a la [guía de descarga de escritorio](/es/descargar-mblock-5-gratis/) y conserva los mismos archivos .mblock.
-
-## Modos En directo vs Cargar — cuándo usar cada uno
-
-| Situación | Preferir |
-|---|---|
-| Depurar bloques con la bandera verde mirando sensores | **En directo** (cable conectado) |
-| El robot debe circular solo sin el PC | **Cargar (Upload)** |
-| Actualizar o restaurar el firmware por defecto | mejor **mBlock 5 de escritorio** |
-| Juego Scratch rápido sin hardware | pestaña Objetos — no hace falta Conectar |
-
-En directo es ideal para la primera clase. Cargar es el objetivo cuando el programa es estable.
-
-## Fichas de producto (comprueba el precio del día)
-
-### Makeblock mBot (aprox. 8–12 años)
-
-Clásico de escuelas · bloques Scratch y luego Arduino. Confirma que el anuncio sea el kit educativo Bluetooth/USB, no solo una placa de repuesto.
-
-- [Amazon.es — consultar precio](https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21)
-
-### Makeblock mBot2 CyberPi (aprox. 10–14 años)
-
-Pantalla a color, Wi‑Fi, batería · bloques y Python. Ideal cuando un solo robot debe crecer con el alumno.
-
-- [Amazon.es — consultar precio](https://www.amazon.es/dp/B0919F9CKS?tag=roboteducat07-21)
-
-### Makeblock Codey Rocky (aprox. 6–12 años)
-
-Listo para jugar · matriz LED expresiva · Scratch y Python.
-
-- [Codey Rocky en Amazon.es — 178,99 € el 9 de noviembre de 2026](https://www.amazon.es/dp/B07CGH8NZ7?tag=roboteducat07-21)
-
-Guías relacionadas: [Qué software mBlock](/es/software-mblock-cual-elegir/), [Primeros pasos mBlock 5](/es/primeros-pasos-mblock-5/), [Solución Bluetooth](/es/mblock-bluetooth-solucion/).
-
-## Nota de privacidad para centros escolares
-
-mBlock online se puede usar **sin crear una cuenta Makeblock**. Prefiere **Archivo → Guardar en el ordenador** para que el trabajo quede en el almacenamiento del centro o en una memoria USB. Si la política exige cuentas, sigue la normativa TI y evita correos personales de alumnos pequeños.
-
-Los avisos WebSerial / WebUSB son diálogos de seguridad del navegador: los alumnos solo deben aceptarlos para un robot conectado físicamente.
-
-## Flujo Chromebook (resumen)
-
-1. Abrir Chrome → ide.mblock.cc  
-2. Si hace falta USB, instalar **mLink** desde Chrome Web Store  
-3. Dispositivos → añadir mBot o mBot2 → Conectar  
-4. Guardar .mblock antes de cerrar la sesión del Chromebook  
-
-Así se evita la app de escritorio de ~1 GB en dispositivos gestionados.
-
-## Siguientes pasos tras conectar
-
-Cuando En directo funcione, prueba un test de un bloque: ambos LED RGB en rojo un segundo. Luego [Primeros pasos en mBlock 5](/es/primeros-pasos-mblock-5/) o [Instalar bloques mBot](/es/instalar-bloques-mbot/) si faltan extensiones. Solo Bluetooth: lee [Solución Bluetooth](/es/mblock-bluetooth-solucion/) antes de cambiar el emparejamiento de Windows.
-
-*Autor: Emmanuel Sauvage.*
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Sigue los pasos en orden, prueba cada cambio y usa los enlaces de abajo.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Paso A — Añadir el robot en la pestaña Dispositivos</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>1. Abajo a la izquierda bajo el escenario, abre la pestaña Dispositivos.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Paso B — Establecer el enlace USB (mLink 2 o conexión web directa)</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>1. Conecta el mBot por USB al ordenador y pon el interruptor del robot en ON.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Cómo abrir mBlock online gratis?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Abre https://ide.mblock.cc en Chrome o Edge, haz clic en el icono del globo arriba a la izquierda y elige el idioma.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Se puede programar un mBot real con mBlock online?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sí: conecta el mBot por USB, haz clic en Conectar abajo a la izquierda de `ide.mblock.cc` y usa el puente mLink (o la extensión Chromebook) para cargar el código.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Cómo guardar un proyecto sin cuenta?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Usa Archivo → Guardar en el ordenador para obtener tu archivo `.mblock` en local.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Preguntas frecuentes</h2>
+<div class="ac-grid">
+<a href="/es/curso-python/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Curso Python</h3></a><a href="/programmation/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/es/domotica/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Domótica</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Mantente en el tema</h3><p>Tutoriales de robótica, Python y domótica en Robot Éducatif.</p></aside>

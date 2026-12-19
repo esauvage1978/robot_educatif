@@ -8,7 +8,32 @@ faqSchema:
     answer: "Both forms are slices. i:j runs from index i inclusive to j exclusive. The third number k is the step: [::-1] reverses the order, which is handy for palindromes (exercise 20)."
   - question: "Why does split(\",\") fail on my CSV?"
     answer: "If a cell contains a comma inside quoted text, a plain split is not enough: you need the csv module (seen later) or stricter rules. For a simple list such as a,b,c, split is the right tool."
+heroImage: "/images/illustrations/python-listes-et-chaines.webp"
 ---
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p><strong>Python: lists and strings</strong> — Python lists and strings: indexes, slices, common methods, split and join. Twenty corrected exercises for working with text one step at a time.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-lists-and-strings.webp" alt="Python: lists and strings" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Things to check before you continue</h2>
+<ul>
+<li>Read the prerequisites for this lesson</li>
+<li>Try a minimal version before the full project</li>
+<li>Keep a backup copy of your files</li>
+</ul>
+</section>
+
+<article class="cmp-c">
+<div class="price">Check today’s price · updated November 2026</div>
+<h3>Makeblock mBot</h3>
+<p><a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener">mBot on Amazon.com</a> — programmable robot to practice between tutorial sessions.</p>
+</article>
+
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
@@ -316,26 +341,14 @@ else:
 </div>
 </details>
 
-## Frequently asked questions
-
-**What is the difference between `liste[i:j]` and `liste[i:j:k]`?**  
-Both forms are **slices**. `i:j` runs from index `i` **inclusive** to `j` **exclusive**. The third number `k` is the **step**: `[::-1]` reverses the order (very handy for palindromes, exercise 20).
-
-**Why does `split(",")` fail on my CSV?**  
-If a cell contains a **comma inside** quoted text, a plain `split` is not enough: you need the **`csv`** module (seen later) or stricter rules. For simple lists (`a,b,c`), `split` is fine.
-
-**A list or a string for storing words?**  
-A **list of strings** (`["chat", "chien"]`) lets you change one word without touching the others. One long string is mainly for **display** or **export** (`join`).
-
-**The error `IndexError: list index out of range`?**  
-The index you asked for **does not exist** (often `len(liste)` when the last valid index is `len(liste) - 1`). Check with `print(len(scores))` before you read `scores[i]`.
-
-## Next in the track
-
-Reading and writing **text files** ([lesson 8](/en/python-text-files/)) lets you save lists (scores, nicknames) to disk. Next: [errors and debugging](/en/python-errors-and-debugging/) to read the messages when an index or a type is wrong.
-
-## Python resources (affiliate)
-
-- Beginner Python books: Check today's price on Amazon.
-- Python exercises and projects: Check today's price on Amazon.
-- Python data structures: Check today's price on Amazon.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Follow the steps in order, test each change, then use the links below to continue without skipping prerequisites.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Easy</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercise 1 — Create `nombres = [3, 7, 1]` and print its length with `len`. <span class="exo-badge exo-badge--simple">Easy</span></p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Intermediate</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercise 8 — For `lettres = ["a", "b", "c", "d", "e"]`, print the slice from index 1 to 3 exclusive (expected result: `b` and `c`). <span class="exo-badge exo-badge--inter">Intermediate</span></p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Hard</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercise 15 — From `"pomme,poire,banane"`, get a list of three fruits, then print them again on one line, separated by ` | `, with `join`. <span class="exo-badge exo-badge--hard">Hard</span></p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Frequently asked questions</h2>
+<div class="ac-grid">
+<a href="/en/python-course/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Python course</h3></a><a href="/en/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/en/smart-home/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Smart home hub</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Stay on topic</h3><p>Educational robotics, Python and smart-home guides on Robot Éducatif.</p></aside>

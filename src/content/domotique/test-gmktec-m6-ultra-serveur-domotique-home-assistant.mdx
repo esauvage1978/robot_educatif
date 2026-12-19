@@ -6,9 +6,14 @@ category: "home-assistant"
 heroImage: "/images/domotique/gmktec/gmktec-m6-ultra-en-marche.webp"
 products: ["gmktec-m6-ultra"]
 priority: 2
+faqSchema:
+  - question: "À qui s’adresse ce tutoriel ?"
+    answer: "Ce guide s’adresse aux débutants ou intermédiaires qui suivent Test GMKtec M6 Ultra en serveur domotique : Home Assistant, Homey et assistant vocal local étape par étape sur Robot Éducatif."
+  - question: "Faut-il tout installer d’un coup ?"
+    answer: "Non : validez chaque étape avant de passer à la suite."
+  - question: "Où trouver de l’aide ?"
+    answer: "Relisez les leçons liées ci-dessous ou utilisez le formulaire en bas d’article."
 ---
-
-import ProductBox from '../../components/ProductBox.astro';
 
 export const Photo = ({src, alt, caption, portrait}) => (
   <figure style={{margin: '1.5rem auto', maxWidth: portrait ? '420px' : '760px'}}>
@@ -16,6 +21,23 @@ export const Photo = ({src, alt, caption, portrait}) => (
     <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>{caption}</figcaption>
   </figure>
 );
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p><strong>Test GMKtec M6 Ultra en serveur domotique : Home Assistant, Homey et assistant vocal local</strong> — J'ai fait du mini-PC GMKtec M6 Ultra mon serveur domotique : Home Assistant en VM (2 cœurs, 2 Go, prêt en 59 s), lecture du Homey Pro par son API locale, assistant vocal Whisper + Piper qui répond en 1,1 à 1,3 s. Mesures, finition et limites.</p>
+</div><div class="ans-i"><img src="/images/domotique/gmktec/gmktec-m6-ultra-en-marche.webp" alt="Test GMKtec M6 Ultra en serveur domotique : Home Assistant, Homey et assistant vocal local" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Points à vérifier avant de continuer</h2>
+<ul>
+<li>Relire les prérequis du tutoriel</li>
+<li>Tester sur une petite version avant le projet complet</li>
+<li>Garder une sauvegarde de vos fichiers</li>
+</ul>
+</section>
+
 
 <div class="shelly-encart" style="margin-bottom:1.25rem;">
 <p><strong>Produit reçu gratuitement pour ce test</strong></p>
@@ -136,56 +158,38 @@ Le GMKtec M6 Ultra est à l'aise comme **serveur Home Assistant** pour une maiso
 
 Il est moins pertinent si vous voulez seulement allumer des lumières et recevoir des alertes : un Home Assistant Green consomme moins, ne fait aucun bruit et se branche sans configuration. Et il demande des accessoires : un dongle Zigbee pour les capteurs Zigbee si vous n'avez pas de Homey, et plus de mémoire si vous comptez faire tourner en même temps Home Assistant, un modèle de 7 ou 8 milliards de paramètres et de la vidéosurveillance avec détection.
 
-<ProductBox
-  productId="gmktec-m6-ultra"
-  name="GMKtec NucBox M6 Ultra (Ryzen 5 7640HS, 16 Go, 512 Go)"
-  asin="B0GR5DZRX9"
-  image="/images/domotique/gmktec/gmktec-m6-ultra-en-marche.webp"
-  preferLocalImage
-  priceRange="à vérifier chez le vendeur"
-  pros={[
-    'Home Assistant en VM prêt en 59 s',
-    'Assistant vocal local en ~1,2 s',
-    'Environ 10 W au repos (estimation)',
-    '2 ports Ethernet 2,5 G'
-  ]}
-  cons={[
-    '~9,8 Go visibles avec 6 Go réservés au GPU',
-    'Pas de radio Zigbee ou Thread intégrée'
-  ]}
-  badge="Testé chez moi"
-/>
-
-Pour une installation plus simple, ou en complément pour les radios :
-
-<ProductBox
-  productId="home-assistant-green"
-  name="Home Assistant Green"
-  asin="B0CXVKSG19"
-  image="/images/products/home-assistant-green.webp"
-  priceRange="à vérifier chez le vendeur"
-  pros={[
-    'Prêt à l\'emploi, sans configuration',
-    'Silencieux, très basse consommation'
-  ]}
-  cons={[
-    'Pas assez puissant pour un assistant vocal local avec IA'
-  ]}
-  badge="Plus simple"
-/>
-
-<ProductBox
-  productId="sonoff-zbdongle-e"
-  name="SONOFF ZBDongle-E"
-  asin="B0B6P22YJC"
-  image="/images/products/sonoff-zbdongle-e.webp"
-  priceRange="à vérifier chez le vendeur"
-  pros={[
-    'Ajoute le Zigbee à Home Assistant',
-    'Se branche en façade du mini-PC'
-  ]}
-  badge="Dongle Zigbee"
-/>
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Produits cités dans ce test</h2>
+<div class="rx"><div class="cmp">
+<article class="cmp-c v">
+<div class="brand"><b>Testé chez moi</b></div>
+<div><h3 class="pname">GMKtec NucBox M6 Ultra (16 Go / 512 Go)</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-3aab64cc3a/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/domotique/gmktec/gmktec-m6-ultra-en-marche.webp" alt="GMKtec NucBox M6 Ultra" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p>Mini-PC Windows 11 Pro testé comme serveur domotique (Home Assistant en VM, assistant vocal local, lien avec un Homey Pro).</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>550–700 €</b></span><span class="when">Prix relevé novembre 2026</span><a class="cta v" href="/go/az-fr-3aab64cc3a/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div>
+</article>
+<article class="cmp-c v">
+<div class="brand"><b>Plus simple</b></div>
+<div><h3 class="pname">Home Assistant Green</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-5f6b6ff91f/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/home-assistant-green.webp" alt="Home Assistant Green" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p>Box dédiée, silencieuse, pour démarrer sans machine virtuelle.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>100–130 €</b></span><span class="when">Prix relevé novembre 2026</span><a class="cta v" href="/go/az-fr-5f6b6ff91f/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div>
+</article>
+<article class="cmp-c v">
+<div class="brand"><b>Dongle Zigbee</b></div>
+<div><h3 class="pname">SONOFF ZBDongle-E</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-06647672a3/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/sonoff-zbdongle-e.webp" alt="SONOFF ZBDongle-E" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p>Ajoute le Zigbee à Home Assistant ; se branche en façade du mini-PC.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>25–35 €</b></span><span class="when">Prix relevé novembre 2026</span><a class="cta v" href="/go/az-fr-06647672a3/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div>
+</article>
+</div></div>
+</section>
 
 Pour reproduire mon installation de bureau, le switch HDMI 4K GANA et le switch Ethernet sont décrits plus haut, photos à l'appui. Je n'indique pas de fiche produit : je n'ai pas pu rattacher avec certitude le GANA ni le switch réseau à une référence Amazon précise. Le GMKtec a son propre clavier et sa propre souris ; le switch ne sert qu'à basculer l'image.
 
@@ -195,21 +199,33 @@ Et pour des usages plus lourds que ce que permet le M6 Ultra en 16 Go :
 - plus de place pour les modèles, les sauvegardes et les enregistrements de caméras : [SSD Samsung 990 EVO Plus 1 To](/go/az-fr-6b298eca4d/) pour le second emplacement M.2 ;
 - un serveur qui fait tout à la fois (gros modèles d'IA, vidéosurveillance avec détection, plusieurs VM) : le [GMKtec EVO-X2 (Ryzen AI Max+ 395, 64 Go)](/go/az-fr-00babaa73f/), dans une autre gamme de prix.
 
-## Questions fréquentes
-
-**Peut-on faire tourner Home Assistant sur le GMKtec M6 Ultra sans effacer Windows ?**
-Oui. Je l'ai lancé dans une machine virtuelle QEMU (2 cœurs, 2 Go) avec l'accélération WHPX de Windows, sans activer Hyper-V. Home Assistant répond en 59 s après un redémarrage et n'utilise qu'environ 11 % d'un cœur au repos.
-
-**Le GMKtec peut-il remplacer un Homey Pro ?**
-Pas pour les radios : il n'a ni Zigbee, ni Z-Wave, ni Thread intégrés. En revanche, il dialogue très bien avec lui par son API locale (réponse en 32 à 85 ms chez moi), et les deux se complètent.
-
-**Un assistant vocal local est-il assez rapide ?**
-Oui pour les commandes et questions simples : 1,09 à 1,27 s entre la fin de la question et la réponse prête, avec Whisper « base » et Piper, en lisant l'état d'un capteur sur le Homey. Le modèle Whisper « small » est plus précis mais trois fois plus lent.
-
-**Combien consomme-t-il allumé en permanence ?**
-Environ 10,2 W en moyenne au repos d'après HWiNFO (estimation du processeur et de la puce graphique, pas une mesure à la prise), 35 à 43 W en pleine charge.
-
-**16 Go de mémoire suffisent-ils ?**
-Pour Home Assistant et l'assistant vocal avec un petit modèle, oui. Pour Home Assistant plus un modèle de 7 milliards de paramètres en permanence, c'est juste avec 6 Go réservés à la puce graphique : réduisez cette réserve dans le BIOS ou passez à 32 Go.
-
 Pour aller plus loin : [installer Home Assistant sur Raspberry Pi 5](/domotique/home-assistant-raspberry-pi-5-installation/), [le meilleur dongle Zigbee pour Home Assistant](/domotique/meilleur-dongle-zigbee-home-assistant/), [mon test du Homey Pro](/domotique/test-homey-pro-deballage-installation/) et toute la [rubrique domotique](/domotique/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Suivez les étapes dans l’ordre, testez chaque modification, puis explorez les liens ci-dessous pour aller plus loin sans vous disperser.</p></div></article></div>
+</section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">À qui s’adresse ce tutoriel ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Ce guide s’adresse aux débutants ou intermédiaires qui suivent Test GMKtec M6 Ultra en serveur domotique : Home Assistant, Homey et assistant vocal local étape par étape sur Robot Éducatif.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Faut-il tout installer d’un coup ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Non : validez chaque étape avant de passer à la suite.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Où trouver de l’aide ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Relisez les leçons liées ci-dessous ou utilisez le formulaire en bas d’article.</p></div>
+</details>
+</div>
+</section>
+
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">À lire aussi</h2>
+<div class="ac-grid">
+<a href="/programmation/python/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Parcours Python</h3></a><a href="/programmation/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/domotique/debuter-domotique-par-ou-commencer/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Débuter la domotique</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Restez sur le sujet</h3><p>Tutoriels robotique, Python et domotique sur Robot Éducatif.</p></aside>

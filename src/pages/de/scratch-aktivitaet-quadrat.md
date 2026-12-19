@@ -3,7 +3,33 @@ layout: ../../layouts/DePost.astro
 title: "Quadrat in Scratch zeichnen (einfache Aktivität)"
 description: "So zeichnen Sie ein Quadrat in Scratch: Figur platzieren, den Weg überlegen und dann mit Stift und der Schleife „wiederhole 4 mal“ programmieren. Schritt für Schritt für Einsteiger."
 updated: "31. Oktober 2026"
+faqSchema:
+  - question: "Wo man die Blöcke findet"
+    answer: "Die Blöcke sind in Kategorien sortiert, in der linken Spalte des Programmierbereichs. Jede Kategorie hat ihre Farbe: Blau für Bewegung, Orange für Steuerung, Gelb für Ereignisse und so weiter. Unten in der Spalte können Sie mit der Schaltfläche Erweiterung weitere Kategorien hinzufügen."
+  - question: "Ein Hinweis, wie es gelingt: Stift und Schleife"
+    answer: "Mit dem Stift kann die Figur hinter sich eine Linie zeichnen. Hier sind die"
+  - question: "So prüfen Sie Ihre Arbeit"
+    answer: "Drücken Sie die Leertaste auf Ihrer Tastatur. Es ist gelungen, wenn:"
+heroImage: "/images/illustrations/activite-scratch-le-carre.webp"
 ---
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p><strong>Quadrat in Scratch zeichnen (einfache Aktivität)</strong> — So zeichnen Sie ein Quadrat in Scratch: Figur platzieren, den Weg überlegen und dann mit Stift und der Schleife „wiederhole 4 mal“ programmieren. Schritt für Schritt für Einsteiger.</p>
+</div><div class="ans-i"><img src="/images/illustrations/activite-scratch-le-carre.webp" alt="Quadrat in Scratch zeichnen (einfache Aktivität)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Drei Punkte vor dem Start</h2>
+<ul>
+<li>Voraussetzungen noch einmal lesen</li>
+<li>Zuerst eine Mini-Version testen</li>
+<li>Sicherungskopie der Dateien behalten</li>
+</ul>
+</section>
+
 
 Einige Links auf dieser Seite sind Affiliate-Links. Bei einem Kauf können wir eine Provision erhalten — ohne Mehrkosten für Sie.
 
@@ -181,3 +207,15 @@ Nein, die Blöcke für Bewegung, Steuerung und Stift sind dieselben, denn mBlock
 Prüfen Sie, dass der Block, der den Stift aufsetzt („schalte Stift ein“), vor den Bewegungen ausgeführt wird und dass ihm nicht zu früh ein Block folgt, der den Stift wieder anhebt. Prüfen Sie außerdem, ob die Erweiterung Stift hinzugefügt wurde.
 
 *Autor: Emmanuel Sauvage.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Schritt für Schritt vorgehen, jede Änderung testen, dann die Links unten nutzen.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wo man die Blöcke findet</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Die Blöcke sind in Kategorien sortiert, in der linken Spalte des Programmierbereichs. Jede Kategorie hat ihre Farbe: Blau für Bewegung, Orange für Steuerung, Gelb für Ereignisse und so weiter. Unten in der Spalte können Sie mit der Schaltfläche Erweiterung weitere Kategorien hinzufügen.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Ein Hinweis, wie es gelingt: Stift und Schleife</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Mit dem Stift kann die Figur hinter sich eine Linie zeichnen. Hier sind die</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">So prüfen Sie Ihre Arbeit</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Drücken Sie die Leertaste auf Ihrer Tastatur. Es ist gelungen, wenn:</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Die Koordinaten der vier Ecken</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Das Quadrat hat 200 Schritte Seitenlänge, und der Startpunkt ist (−100, 100). Im Uhrzeigersinn sind die vier Ecken also:</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Lösung mit Koordinaten</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Das ist das Skript aus der Projektdatei: Beim Drücken der Leertaste gleitet die Figur jeweils 1 Sekunde lang zu den drei folgenden Ecken und kehrt dann zum Start zurück.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Häufige Fragen</h2>
+<div class="ac-grid">
+<a href="/de/python-kurs/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Python-Kurs</h3></a><a href="/de/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/de/smart-home/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Smart Home</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Im Thema bleiben</h3><p>Robotik-, Python- und Smart-Home-Tutorials auf Robot Éducatif.</p></aside>

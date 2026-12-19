@@ -16,7 +16,38 @@ categories:
   - "Arduino"
   - "Programmation"
   - "Débutant"
+heroImage: "../../assets/lot2/arduino-uno-perspective.webp"
+faqSchema:
+  - question: "Niveau simple"
+    answer: "Exercice 1 — Écris un sketch vide qui compile : `setup()` + `loop()` vides. <span class=\"exo-badge exo-badge--simple\">Simple</span>"
+  - question: "Niveau intermédiaire"
+    answer: "Exercice 8 — Crée une variable globale `int compteur = 0;` et affiche-la toutes les secondes, puis incrémente-la. <span class=\"exo-badge exo-badge--intermediate\">Intermédiaire</span>"
+  - question: "Niveau avancé (débutant + rigueur)"
+    answer: "Exercice 13 — Affiche `millis()` toutes les secondes (le nombre de millisecondes depuis le démarrage). <span class=\"exo-badge exo-badge--advanced\">Avancé</span>"
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p><strong>Arduino C : structure sketch, setup/loop, Serial Monitor</strong> — Structure d’un sketch Arduino : setup une fois, loop en continu et Serial Monitor pour vérifier. Vingt exercices corrigés pour ce premier cours de robot.</p>
+</div><div class="ans-i"><img src="/images/illustrations/c-arduino-environnement-structure-sketch.webp" alt="Arduino C : structure sketch, setup/loop, Serial Monitor" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Points à vérifier avant de continuer</h2>
+<ul>
+<li>Relire les prérequis du tutoriel</li>
+<li>Tester sur une petite version avant le projet complet</li>
+<li>Garder une sauvegarde de vos fichiers</li>
+</ul>
+</section>
+
+<article class="cmp-c">
+<div class="price">Prix du jour · relevé novembre 2026</div>
+<h3>Makeblock mBot</h3>
+<p><a href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener">mBot sur Amazon.fr</a> — robot programmable pour pratiquer entre les séances du tutoriel.</p>
+</article>
+
+
 > **Réponse directe (novembre 2026)** — Un sketch Arduino = fichier `.ino` avec **`setup()`** (une fois) et **`loop()`** (infini). L’IDE ajoute les `#include` Arduino et le `main()` caché ; vous ne l’écrivez pas à la main.
 
 Leçon **1** du [parcours Arduino C](/programmation/arduino-c/) : structure, compilation et **Serial** (moniteur série = fenêtre texte sur le PC pour déboguer).
@@ -440,14 +471,14 @@ void loop() {
 
 → [Leçon 2 — types, variables et constantes](/c-arduino-types-variables/) · [Leçon 4 — fonctions et modularité](/c-arduino-fonctions-modularite-bonnes-pratiques/) · [Hub Arduino C](/programmation/arduino-c/) · [Meilleur kit robot Arduino enfant](/meilleur-robot-educatif-arduino-kit-choisir/)
 
-## FAQ
-
-**Pourquoi mon sketch ne compile pas ?**  
-Vérifiez chaque `;` manquant, une `{` non fermée, ou une broche mal nommée — le message d’erreur de l’IDE Arduino indique la ligne.
-
-**Serial ne montre rien :**  
-Même vitesse (**9600** bauds) dans `Serial.begin(9600)` et dans le menu Moniteur série, bon port USB sélectionné.
-
-**Suite pédagogique :**  
-Après cette leçon, enchaînez sur [les types et variables](/c-arduino-types-variables/) avant les capteurs.
-
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Suivez les étapes dans l’ordre, testez chaque modification, puis explorez les liens ci-dessous pour aller plus loin sans vous disperser.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Niveau simple</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercice 1 — Écris un sketch vide qui compile : `setup()` + `loop()` vides. <span class="exo-badge exo-badge--simple">Simple</span></p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Niveau intermédiaire</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercice 8 — Crée une variable globale `int compteur = 0;` et affiche-la toutes les secondes, puis incrémente-la. <span class="exo-badge exo-badge--intermediate">Intermédiaire</span></p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Niveau avancé (débutant + rigueur)</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercice 13 — Affiche `millis()` toutes les secondes (le nombre de millisecondes depuis le démarrage). <span class="exo-badge exo-badge--advanced">Avancé</span></p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Questions fréquentes</h2>
+<div class="ac-grid">
+<a href="/programmation/python/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Parcours Python</h3></a><a href="/programmation/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/domotique/debuter-domotique-par-ou-commencer/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Débuter la domotique</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Restez sur le sujet</h3><p>Tutoriels robotique, Python et domotique sur Robot Éducatif.</p></aside>

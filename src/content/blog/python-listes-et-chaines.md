@@ -5,7 +5,7 @@ pubDate: 2026-03-28
 updatedDate: "2026-11-02"
 shareTitle: "Python — listes et chaînes de caractères"
 shareDescription: "Listes et chaînes Python : indices, slicing, méthodes, split/join. 20 exercices avec solutions."
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
+heroImage: "../../assets/programmation/bandeau-python.svg"
 series: Python
 seriesOrder: 7
 tags: ["Python", "Programmation"]
@@ -19,7 +19,37 @@ categories:
   - "Programmation"
   - "Tutoriel"
   - "Intermédiaire"
+faqSchema:
+  - question: "Niveau simple"
+    answer: "Exercice 1 — Crée `nombres = [3, 7, 1]` et affiche sa longueur avec `len`. <span class=\"exo-badge exo-badge--simple\">Simple</span>"
+  - question: "Niveau intermédiaire"
+    answer: "Exercice 8 — Pour `lettres = [\"a\", \"b\", \"c\", \"d\", \"e\"]`, affiche la tranche des indices 1 à 3 exclus (résultat attendu : `b` et `c`). <span class=\"exo-badge exo-badge--inter\">Intermédiaire</span>"
+  - question: "Niveau difficile"
+    answer: "Exercice 15 — À partir de `\"pomme,poire,banane\"`, obtiens une liste de trois fruits, puis réaffiche-les sur une ligne, séparés par ` | `, avec `join`. <span class=\"exo-badge exo-badge--hard\">Difficile</span>"
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p><strong>Python — listes et chaînes de caractères</strong> — Listes et chaînes Python : indices, tranches, méthodes courantes, split et join. Vingt exercices corrigés pour manipuler du texte pas à pas, avec des exemples.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-listes-et-chaines.webp" alt="Python — listes et chaînes de caractères" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Points à vérifier avant de continuer</h2>
+<ul>
+<li>Relire les prérequis du tutoriel</li>
+<li>Tester sur une petite version avant le projet complet</li>
+<li>Garder une sauvegarde de vos fichiers</li>
+</ul>
+</section>
+
+<article class="cmp-c">
+<div class="price">Prix du jour · relevé novembre 2026</div>
+<h3>Makeblock mBot</h3>
+<p><a href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener">mBot sur Amazon.fr</a> — robot programmable pour pratiquer entre les séances du tutoriel.</p>
+</article>
+
+
 Les **listes** regroupent plusieurs valeurs dans un **ordre** (souvent homogènes : des nombres, des noms…). Les **chaînes** (`str`, abréviation de *string* en anglais = « chaîne de caractères ») se manipulent aussi par **indices** et **tranches**, mais sont **immuables** : une méthode comme `lower()` renvoie une **nouvelle** chaîne plutôt que de « modifier sur place » la variable.
 
 > **Parcours Python (7/10)** — [Sommaire du parcours](/programmation/python/) · [Leçon 6 — fonctions](/python-fonctions/) · [Leçon 8 — fichiers texte](/python-fichiers-texte/) · [Python intermédiaire — venv et pip](/python-inter-venv-pip/)
@@ -324,20 +354,6 @@ else:
 </div>
 </details>
 
-## Questions fréquentes
-
-**Quelle différence entre `liste[i:j]` et `liste[i:j:k]` ?**  
-Les deux formes sont des **tranches** (*slicing*). `i:j` va de l’indice `i` **inclus** à `j` **exclus**. Le troisième nombre `k` est le **pas** : `[::-1]` inverse l’ordre (très pratique pour les palindromes, exercice 20).
-
-**Pourquoi `split(",")` ne marche pas sur mon CSV ?**  
-Si une cellule contient une **virgule à l’intérieur** d’un texte entre guillemets, un simple `split` ne suffit pas : il faut le module **`csv`** (vu plus tard) ou des règles plus strictes. Pour des listes simples (`a,b,c`), `split` convient.
-
-**Liste ou chaîne pour stocker des mots ?**  
-Une **liste de chaînes** (`["chat", "chien"]`) permet de modifier un mot sans toucher aux autres. Une seule grande chaîne convient surtout à l’**affichage** ou à l’**export** (`join`).
-
-**Erreur `IndexError: list index out of range` ?**  
-L’indice demandé **n’existe pas** (souvent `len(liste)` alors que le dernier indice valide est `len(liste) - 1`). Vérifie avec `print(len(scores))` avant d’accéder à `scores[i]`.
-
 ## Suite du parcours
 
 Lire et écrire des **fichiers texte** ([leçon 8](/python-fichiers-texte/)) permet de sauver des listes (scores, pseudos) sur le disque. Ensuite : [erreurs et débogage](/python-erreurs-debogage/) pour lire les messages quand un indice ou un type est incorrect.
@@ -347,3 +363,15 @@ Lire et écrire des **fichiers texte** ([leçon 8](/python-fichiers-texte/)) per
 - Apprendre Python — livres débutant
 - Exercices et projets Python
 - [Structures de données Python](/go/az-fr-7228657cbb/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Suivez les étapes dans l’ordre, testez chaque modification, puis explorez les liens ci-dessous pour aller plus loin sans vous disperser.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Niveau simple</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercice 1 — Crée `nombres = [3, 7, 1]` et affiche sa longueur avec `len`. <span class="exo-badge exo-badge--simple">Simple</span></p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Niveau intermédiaire</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercice 8 — Pour `lettres = ["a", "b", "c", "d", "e"]`, affiche la tranche des indices 1 à 3 exclus (résultat attendu : `b` et `c`). <span class="exo-badge exo-badge--inter">Intermédiaire</span></p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Niveau difficile</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercice 15 — À partir de `"pomme,poire,banane"`, obtiens une liste de trois fruits, puis réaffiche-les sur une ligne, séparés par ` | `, avec `join`. <span class="exo-badge exo-badge--hard">Difficile</span></p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Questions fréquentes</h2>
+<div class="ac-grid">
+<a href="/programmation/python/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Parcours Python</h3></a><a href="/programmation/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/domotique/debuter-domotique-par-ou-commencer/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Débuter la domotique</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Restez sur le sujet</h3><p>Tutoriels robotique, Python et domotique sur Robot Éducatif.</p></aside>

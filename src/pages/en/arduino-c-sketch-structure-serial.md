@@ -5,7 +5,39 @@ description: "How an Arduino sketch works: setup() runs once, loop() repeats, an
 updated: "2 November 2026"
 shareTitle: "Arduino C lesson 1 — sketch structure"
 shareDescription: "setup(), loop(), compile and Serial.println — first steps on any UNO-class board."
+faqSchema:
+  - question: "Easy"
+    answer: "Exercise 1: Write an empty sketch that compiles: empty `setup()` and `loop()`. <span class=\"exo-badge exo-badge--simple\">Easy</span>"
+  - question: "Intermediate"
+    answer: "Exercise 5: Declare a constant `const int BAUD = 9600;` and use it. <span class=\"exo-badge exo-badge--intermediate\">Intermediate</span>"
+  - question: "Advanced"
+    answer: "Exercise 9: Print `millis()` (milliseconds since start-up) every second. <span class=\"exo-badge exo-badge--advanced\">Advanced</span>"
+heroImage: "/images/illustrations/c-arduino-environnement-structure-sketch.webp"
 ---
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p><strong>Arduino lesson 1: setup(), loop() and Serial Monitor</strong> — How an Arduino sketch works: setup() runs once, loop() repeats, and Serial helps you debug. Lesson 1 of the Arduino C course, with 12 exercises and answers.</p>
+</div><div class="ans-i"><img src="/images/illustrations/arduino-c-sketch-structure-serial.webp" alt="Arduino lesson 1: setup(), loop() and Serial Monitor" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Things to check before you continue</h2>
+<ul>
+<li>Read the prerequisites for this lesson</li>
+<li>Try a minimal version before the full project</li>
+<li>Keep a backup copy of your files</li>
+</ul>
+</section>
+
+<article class="cmp-c">
+<div class="price">Check today’s price · updated November 2026</div>
+<h3>Makeblock mBot</h3>
+<p><a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener">mBot on Amazon.com</a> — programmable robot to practice between tutorial sessions.</p>
+</article>
+
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/arduino/">Arduino course</a> · Lesson 1</nav>
 
@@ -293,19 +325,14 @@ void loop() {}</code></pre>
 
 Next: [Lesson 2: types, variables and constants](/en/arduino-c-types-variables/) → · [Back to the course hub](/en/arduino/)
 
-## FAQ
-
-**What baud rate for Serial?**  
-**9600** is fine for lessons; match `Serial.begin(9600)` and the Serial Monitor dropdown.
-
-**Verify vs Upload?**  
-**Verify** compiles only; **Upload** sends the binary to the board—compile often, upload when ready.
-
-**Same code on mBot mCore?**  
-Logic is identical; mBlock may wrap Makeblock libraries—see [mBot vs mBot2](/en/mbot-vs-mbot2/).
-
-**What is a sketch?**  
-A sketch is the Arduino program: `setup()` runs once at start, then `loop()` repeats. Your logic lives between those two functions.
-
-**Why is `loop()` empty in some exercises?**  
-Because lesson 1 first shows `setup()` and Serial. Anything that should repeat — blink, measure, wait — belongs in `loop()` after that.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Follow the steps in order, test each change, then use the links below to continue without skipping prerequisites.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Easy</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercise 1: Write an empty sketch that compiles: empty `setup()` and `loop()`. <span class="exo-badge exo-badge--simple">Easy</span></p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Intermediate</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercise 5: Declare a constant `const int BAUD = 9600;` and use it. <span class="exo-badge exo-badge--intermediate">Intermediate</span></p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Advanced</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercise 9: Print `millis()` (milliseconds since start-up) every second. <span class="exo-badge exo-badge--advanced">Advanced</span></p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Frequently asked questions</h2>
+<div class="ac-grid">
+<a href="/en/python-course/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Python course</h3></a><a href="/en/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/en/smart-home/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Smart home hub</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Stay on topic</h3><p>Educational robotics, Python and smart-home guides on Robot Éducatif.</p></aside>

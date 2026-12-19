@@ -16,7 +16,39 @@ categories:
   - "Programmation"
   - "Bataille navale"
   - "Projet"
+heroImage: "../../assets/programmation/bandeau-bataille-navale.svg"
+faqSchema:
+  - question: "À qui s’adresse ce tutoriel ?"
+    answer: "Ce guide s’adresse aux débutants ou intermédiaires qui suivent Bataille navale Python (4/6) : tirs et marques grilles étape par étape sur Robot Éducatif."
+  - question: "Faut-il tout installer d’un coup ?"
+    answer: "Non : validez chaque étape avant de passer à la suite."
+  - question: "Où trouver de l’aide ?"
+    answer: "Relisez les leçons liées ci-dessous ou utilisez le formulaire en bas d’article."
 ---
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p><strong>Bataille navale Python (4/6) : tirs et marques grilles</strong> — Appliquer un tir sur la grille défense adverse, mettre à jour radar et défense ; interdire de rejouer la même case.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-bataille-navale-4-tirs-et-marques.webp" alt="Bataille navale Python (4/6) : tirs et marques grilles" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Points à vérifier avant de continuer</h2>
+<ul>
+<li>Relire les prérequis du tutoriel</li>
+<li>Tester sur une petite version avant le projet complet</li>
+<li>Garder une sauvegarde de vos fichiers</li>
+</ul>
+</section>
+
+<article class="cmp-c">
+<div class="price">Prix du jour · relevé novembre 2026</div>
+<h3>Makeblock mBot</h3>
+<p><a href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener">mBot sur Amazon.fr</a> — robot programmable pour pratiquer entre les séances du tutoriel.</p>
+</article>
+
 
 <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/programmation/bataille-navale/">Série Bataille navale</a> · Partie 4/6</nav>
 
@@ -113,165 +145,14 @@ Version classique : après un **touché**, le même joueur **rejoue** jusqu’à
 
 [Partie 5 — Détecter « coulé » et la fin de partie](/python-bataille-navale-5-coule-et-victoire/).
 
-## FAQ
-
-**Pourquoi deux grilles (défense et radar) ?**  
-Le **défenseur** voit ses `#` cachés ; le **tireur** ne voit que `?`, `O` et `X` sur son radar.
-
-**Que faire si un joueur retape la même case ?**  
-Retourne `"deja"` ou `"case_deja_jouee"` **sans** modifier la grille — c’est une règle anti-triche.
-
-**Et après un touché, qui rejoue ?**  
-En règle classique, le même joueur continue jusqu’à un manqué ([partie 6](/python-bataille-navale-6-jeu-complet/)).
-
-![Exemple de partie en cours dans le terminal](/images/blog/lot15/bataille-navale-partie-finie.png)
-
-## Script complet du chapitre
-
-```python
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""
-Bataille navale — Chapitre 4/6 : tirs sur defense + radar.
-Lancer : python bataille_chapitre_04.py
-"""
-
-import random
-
-TAILLE = 10
-VIDE = "."
-NAVIRE = "#"
-TOUCHE = "X"
-MANQUE_DEFENSE = "o"
-RADAR_INCONNU = "?"
-RADAR_MANQUE = "O"
-RADAR_TOUCHE = "X"
-LONGUEURS_NAVIRES = [5, 4, 3, 3, 2]
-
-
-def nouvelle_grille_defense():
-    return [[VIDE for _ in range(TAILLE)] for _ in range(TAILLE)]
-
-
-def nouvelle_grille_radar():
-    return [[RADAR_INCONNU for _ in range(TAILLE)] for _ in range(TAILLE)]
-
-
-def lettre_ligne(i):
-    return chr(ord("A") + i)
-
-
-def afficher_grille_lettres(grille, titre="Grille"):
-    print(titre)
-    print("    " + " ".join(str(c + 1) for c in range(TAILLE)))
-    for i, ligne in enumerate(grille):
-        print(f"{lettre_ligne(i):2}  " + "  ".join(cell for cell in ligne))
-
-
-def parser_case(texte):
-    texte = texte.strip().upper().replace(" ", "")
-    if len(texte) < 2:
-        raise ValueError("Trop court (ex. B7)")
-    lettre = texte[0]
-    chiffres = texte[1:]
-    derniere = chr(ord("A") + TAILLE - 1)
-    if not ("A" <= lettre <= derniere):
-        raise ValueError(f"Ligne A–{derniere}")
-    ligne = ord(lettre) - ord("A")
-    colonne = int(chiffres) - 1
-    if not (0 <= colonne < TAILLE):
-        raise ValueError(f"Colonne 1–{TAILLE}")
-    return ligne, colonne
-
-
-def cases_libres(grille, cases):
-    for ligne, col in cases:
-        if not (0 <= ligne < TAILLE and 0 <= col < TAILLE):
-            return False
-        if grille[ligne][col] != VIDE:
-            return False
-    return True
-
-
-def cases_navire(debut_ligne, debut_col, longueur, horizontal):
-    coords = []
-    for k in range(longueur):
-        if horizontal:
-            coords.append((debut_ligne, debut_col + k))
-        else:
-            coords.append((debut_ligne + k, debut_col))
-    return coords
-
-
-def placer_navire(grille, coords):
-    for ligne, col in coords:
-        grille[ligne][col] = NAVIRE
-
-
-def essayer_placer(grille, debut_ligne, debut_col, longueur, horizontal):
-    coords = cases_navire(debut_ligne, debut_col, longueur, horizontal)
-    if not cases_libres(grille, coords):
-        return None
-    placer_navire(grille, coords)
-    return coords
-
-
-def placement_aleatoire(grille):
-    flotte = []
-    for L in LONGUEURS_NAVIRES:
-        for _ in range(5000):
-            h = random.choice([True, False])
-            i = random.randrange(TAILLE)
-            j = random.randrange(TAILLE)
-            coords = essayer_placer(grille, i, j, L, h)
-            if coords:
-                flotte.append(coords)
-                break
-        else:
-            raise RuntimeError("Placement aleatoire impossible.")
-    return flotte
-
-
-def executer_tir(grille_defense_cible, grille_radar_tireur, ligne, col):
-    if grille_radar_tireur[ligne][col] != RADAR_INCONNU:
-        return "deja"
-    etat = grille_defense_cible[ligne][col]
-    if etat in (TOUCHE, MANQUE_DEFENSE):
-        return "incoherent"
-    if etat == NAVIRE:
-        grille_defense_cible[ligne][col] = TOUCHE
-        grille_radar_tireur[ligne][col] = RADAR_TOUCHE
-        return "touche"
-    grille_defense_cible[ligne][col] = MANQUE_DEFENSE
-    grille_radar_tireur[ligne][col] = RADAR_MANQUE
-    return "manque"
-
-
-def demo_tirs():
-    random.seed()
-    defense = nouvelle_grille_defense()
-    placement_aleatoire(defense)
-    radar = nouvelle_grille_radar()
-    afficher_grille_lettres(defense, "(DEBUG) Grille adverse — en vrai tu ne la vois pas")
-    for case in ["A1", "E5", "J10"]:
-        li, co = parser_case(case)
-        res = executer_tir(defense, radar, li, co)
-        print(case, "->", res)
-    afficher_grille_lettres(radar, "Ton radar apres 3 tirs")
-
-
-def main():
-    demo_tirs()
-
-
-if __name__ == "__main__":
-    main()
-```
-
-## Télécharger ce chapitre
-
-**[bataille_chapitre_04.py](/downloads/bataille-navale/bataille_chapitre_04.py)**
-
-## Amazon (partenaire)
-
-- Python — bonnes pratiques
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Suivez les étapes dans l’ordre, testez chaque modification, puis explorez les liens ci-dessous pour aller plus loin sans vous disperser.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">À qui s’adresse ce tutoriel ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ce guide s’adresse aux débutants ou intermédiaires qui suivent Bataille navale Python (4/6) : tirs et marques grilles étape par étape sur Robot Éducatif.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Faut-il tout installer d’un coup ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Non : validez chaque étape avant de passer à la suite.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Où trouver de l’aide ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Relisez les leçons liées ci-dessous ou utilisez le formulaire en bas d’article.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Questions fréquentes</h2>
+<div class="ac-grid">
+<a href="/programmation/python/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Parcours Python</h3></a><a href="/programmation/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/domotique/debuter-domotique-par-ou-commencer/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Débuter la domotique</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Restez sur le sujet</h3><p>Tutoriels robotique, Python et domotique sur Robot Éducatif.</p></aside>
