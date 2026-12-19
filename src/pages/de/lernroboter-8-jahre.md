@@ -13,7 +13,7 @@ faqSchema:
     answer: "Nein. mBlock 5 läuft unter Windows, macOS und auf Tablets — Systemvoraussetzungen vor dem Kauf prüfen."
 ---
 
-Einige Links sind Partnerlinks. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision, ohne Mehrkosten für Sie. Preise unten stammen aus einem datierten Amazon-Releve — bitte Tagespreis, Kit-Name und Lieferung auf der Shop-Seite prüfen.
+Einige Links sind Partnerlinks (Amazon.de über `/go/`). Preise sind datiert — am Kauftag Kit-Name, Akku-Typ (4× AA oder LiPo) und ob Bluetooth-Stick im Karton ist prüfen.
 
 <section class="gt-answer">
 <div class="gt-answer__body">

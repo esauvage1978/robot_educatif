@@ -13,7 +13,7 @@ faqSchema:
     answer: "Meist nicht. Vor dem Auspacken AA- oder AAA-Packs bereitlegen."
 ---
 
-Einige Links sind Partnerlinks. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision, ohne Mehrkosten für Sie. Preise unten stammen aus einem datierten Amazon-Releve — bitte Tagespreis, Kit-Name und Lieferung auf der Shop-Seite prüfen.
+Einige Links sind Partnerlinks. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision, ohne Mehrkosten für Sie. Preise unten stammen aus einer datierten Amazon-Abfrage — Tagespreis, Kit-Name und Lieferung auf der Shop-Seite prüfen.
 
 <section class="gt-answer">
 <div class="gt-answer__body">
@@ -104,7 +104,7 @@ Ein « richtiger » Arduino-Bausatz wirkt seriös, ersetzt aber bei sechs den er
 
 ## Nächste Schritte
 
-[Makeblock](makeblock) · mBlock einrichten: [/de/marke-makeblock/](mblock). Der Überblick aller Altersguides bleibt auf der Startseite der Kategorie.
+[Marke Makeblock](/de/marke-makeblock/) · mBlock: [Installation unter Windows](/de/mblock-5-installieren-windows/). Der Überblick aller Altersguides bleibt auf der Startseite der Kategorie.
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>

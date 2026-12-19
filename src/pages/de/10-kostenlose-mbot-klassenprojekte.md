@@ -85,7 +85,7 @@ Die Sequenz deckt ab, was in der Programmiereinführung und in der Technik erwar
 - Für Projekt 8: schwarzes Klebeband auf weißem Untergrund (oder eine gedruckte Bahn)
 - Für Projekt 9: eine LED-Matrix
 
-Noch keine Roboter? Unser Leitfaden zur [Wahl eines pädagogischen Roboters für die Schule](/robot-pedagogique-ecole/) vergleicht Optionen, und [mBot vs mBot2](/de/mbot-vs-mbot2/) hilft bei der Entscheidung zwischen den beiden Modellen.
+Noch keine Roboter? Der [Vergleich programmierbarer Roboter](/de/bester-programmierbarer-roboter-fuer-kinder/) nennt Budget und Zielalter; [mBot vs mBot2](/de/mbot-vs-mbot2/) entscheidet zwischen erstem Bausatz und Python-Pfad. Für reine Klassensets rechnen Sie mit **8 mBot für 24 Lernende** (2–3 pro Team).
 
 ## Die 10 progressiven Projekte
 
@@ -282,14 +282,7 @@ Wenn die Grundlagen sitzen, bieten Sie an:
 - Vergleich mit Scratch: [mBlock oder Scratch?](/de/mblock-vs-scratch/)
 - Zu Hause: [bester programmierbarer Roboter für Kinder](/de/bester-programmierbarer-roboter-fuer-kinder/), nach Alter
 
-**Weiterlesen**: [pädagogischen Roboter für die Schule wählen](/robot-pedagogique-ecole/)
 
 
----
-
-**Kurz gesagt**: diese **10 kostenlosen mBot-Projekte** bilden eine komplette Sequenz zur Entdeckung der Robotik in der Klasse, vom einfachen Fahren bis zu den Sensoren. Jede Aktivität bereitet die nächste vor und öffnet den Weg zu ambitionierteren Projekten.
-
-**Laden Sie die PDFs herunter** und starten Sie in der nächsten Sitzung!
-
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Starten Sie mit Projekt 1 und arbeiten Sie die Tabelle der Reihe nach ab — jede Aktivität bereitet die nächste vor.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>PDFs vor der ersten Stunde drucken, [mBlock 5](/de/mblock-5-installieren-windows/) auf allen PCs testen — dann Projekt 1 bis 3 in zwei Sitzungen, Sensoren ab Projekt 5. Wer früher abbricht, bleibt bei Projekten 1–4 ohne Ultraschall-Kalibrierung.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wie viel Zeit für alle 10 Projekte?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Zwischen 4 und 6 Sitzungen à 45 Minuten, je nach Niveau. Planen Sie mindestens 2 Sitzungen für die ersten 3 Projekte.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Brauche ich einen mBot pro Schüler?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein — 1 mBot für 2 bis 3 Schüler ist ideal. Für 24 Schüler reichen etwa 8 Roboter.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Sind die PDFs wirklich kostenlos?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ja, 100 % kostenlos zum Download, Druck und pädagogischen Teilen ohne Registrierung.</p></div></details></div></section>

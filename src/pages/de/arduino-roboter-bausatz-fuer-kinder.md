@@ -195,26 +195,19 @@ Dreht sich der Roboter im Kreis, ist ein Motor vertauscht oder die beiden Motore
 Kompiliert der Sketch nicht, fehlt meist eine Bibliothek (AFMotor, Servo, NewPing) oder ein Semikolon oder eine Klammer. Bibliotheken kommen über die Bibliotheksverwaltung der IDE.
 
 Danach kann ein Teenager zur ESP32 wechseln und Sensoren an Home Assistant anschließen. Einstiege sind die [ESP32-Projektideen](/de/smart-home/esp32-smart-home-projektideen/) und der [ESPHome-Temperatursensor](/de/smart-home/esp32-esphome-temperatursensor/).
-## FAQ
-
-### Welcher Arduino-Roboterbausatz für Kinder?
-
-Das **ELEGOO Smart Robot Car V4.0**, das ELEGOO mit 13+ angibt: UNO-kompatible Platine, Ultraschallsensor, Linienverfolgung und Infrarot-Fernbedienung. Für jüngere Kinder ab etwa 8 Jahren ist der kleinere **ELEGOO Penguin Bot** die Arduino-Option dieser Seite, mit einem Erwachsenen daneben.
-
-### Ab welchem Alter eignet sich ein Arduino-Bausatz?
-
-Mit etwa **12 Jahren** ist C/C++ in der Arduino IDE ein vernünftiger Einstieg, mit 10 Jahren, wenn ein Erwachsener dabeisitzt. Darunter ist ein Roboter mit Blöcken wie der mBot meist der ruhigere Start. Die Tabelle « Passt das Alter? » zeigt die Empfehlung je Altersgruppe.
-
-### Arduino-Roboter oder mBot: was ist der Unterschied?
-
-Der **mBot** wird mit Blöcken in mBlock programmiert und ist in etwa 15 Minuten montiert. Ein **Arduino-Autobausatz** wird in C/C++ programmiert, die Montage ist technischer, und das Kind sieht, was jede Leitung tut. Der Arduino-Weg passt eher ab 12 Jahren, wenn es um Elektronik geht.
-
-### Der Arduino-Roboter fährt nicht, was tun?
-
-Wenn das Hochladen geklappt hat, sind oft die Zellen leer oder verkehrt eingelegt, der Schalter ist aus oder ein Motor verpolt. Erscheint kein Port, ein anderes USB-Kabel versuchen, denn manche Kabel laden nur. USB allein treibt die Motoren oft nicht an.
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p>Die **ELEGOO-Voiture** lohnt für längere Arduino-C-Projekte; der **Penguin Bot** für jüngere mit weniger Kabel. IDE vor dem Auspacken installieren — <a href="/de/arduino-c/">Arduino-C-Kurs</a> nach dem ersten <code>Blink</code>.</p>
+<p>Das <strong>ELEGOO Smart Robot Car V4.0</strong> lohnt für längere Arduino-C-Projekte mit Ultraschall und Linie; der <strong>Penguin Bot</strong> für jüngere mit weniger Kabel. Arduino IDE vor dem Auspacken installieren — danach <a href="/de/arduino-c/">Arduino-C-Kurs</a> ab dem ersten <code>Blink</code>.</p>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Welcher Arduino-Roboterbausatz für Kinder?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><strong>ELEGOO Smart Robot Car V4.0</strong> (Hersteller 13+): UNO, Ultraschall, Linie, IR-Fernbedienung. Ab ~8 mit Erwachsenem: <strong>Penguin Bot</strong>.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Ab welchem Alter?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>C/C++ ab ~12 realistisch; mit 10 nur mit Begleitung. Darunter: <a href="/go/az-de-cba2aade06/">mBot</a> in Blöcken.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Arduino oder mBot?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><strong>mBot</strong>: Blöcke, ~15 Min. Montage. <strong>Arduino-Kit</strong>: C, Verkabelung, ab ~12.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Roboter fährt nicht?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Batterien, Schalter, Motorpolung; USB versorgt Motoren meist nicht — geladene AA/AAA und Schalter „an“.</p></div></details>
+</div>
 </section>
 

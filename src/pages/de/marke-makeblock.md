@@ -106,7 +106,7 @@ faqSchema:
 <h2 id="garantie">Garantie und Kundendienst</h2>
 <p>Offizielle Makeblock-Garantie (Stand 23.10.2026): 12 Monate Elektronik, 6 Monate Akku, 3 Monate Motoren; Kabel und Mechanik ausgenommen. Support: <strong>service@makeblock.com</strong>. Gesetzliche Gewährleistung beim Händler bleibt. Quelle: <a href="https://www.makeblock.com/pages/makeblock-warranty" target="_blank" rel="noopener">Makeblock Warranty</a>.</p>
 
-<h2 id="fazit">Fazit</h2>
+<h2 id="fazit">Unser Fazit (Kurz)</h2>
 <aside class="article-callout" role="note">
 <p><strong>Kurz gesagt</strong></p>
 <p>Makeblock ist unsere Standardempfehlung ab etwa 8 Jahren: <strong>mBot</strong> bei knappem Budget, <strong>mBot2</strong> für Python-Projekte. Wer vor allem mit Steinen bauen will: <a href="/de/marke-lego-education/">LEGO Education</a>.</p>
@@ -152,4 +152,18 @@ Makeblock für schnellen Rollroboter; LEGO für Bau und Wettbewerbe.
 <a href="/de/marke-lego-education/"><img src="/images/products/lego-spike-essential.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>LEGO Education Marke</h3></a>
 </div>
 </section>
-<aside class="rx-follow"><h3>Stay on topic</h3><p>Mehr Makeblock-Ratgeber auf Robot Éducatif — mBlock, mBot und Klassenprojekte.</p></aside>
+<aside class="rx-follow"><h3>Mehr zum Thema</h3><p>Weitere Makeblock-Ratgeber auf Robot Éducatif — mBlock, mBot und Klassenprojekte.</p></aside>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Makeblock bleibt unsere Hausmarke ab ~8 Jahren: <strong>mBot</strong> (~90 €) für den ersten Upload, <strong>mBot2</strong> wenn Python auf dem Roboter geplant ist — Garantie 12 Monate Elektronik laut Makeblock.</p>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">mBot oder mBot2?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>mBot für Blöcke; mBot2 für CyberPi, WLAN und Python — <a href="/de/mbot-vs-mbot2/">Vergleich</a>.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Kostenpflichtiges mBlock-Konto?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein für lokale Programme und USB/Bluetooth-Verbindung.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Makeblock oder LEGO?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Makeblock für Rollroboter und Code; LEGO für Steine und Wettbewerbe.</p></div></details>
+</div>
+</section>

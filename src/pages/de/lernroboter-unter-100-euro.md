@@ -123,11 +123,6 @@ Bei **~90 €** Budget direkt **mBot** statt Penguin allein.
 <div class="cmp-body"><img src="/images/products/elegoo-penguin.webp" alt="Penguin" width="300" height="300" loading="lazy" decoding="async" data-nozoom></div>
 <div class="cmp-foot"><a class="cta v" href="/go/az-de-20694a79fe/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Angebot ansehen</span></a></div><p class="when rx-affl">Partnerlink</p></article>
 </div></div>
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<div class="rx"><div class="cmp rx-one"><article class="cmp-c v"><div class="brand"><b>Makeblock</b> · mBot</div>
-<div><span class="pname">mBot unter 100 €</span></div>
-<div class="cmp-foot"><a class="cta v" href="/go/az-de-cba2aade06/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>mBot auf Amazon.de</span></a></div>
-<p class="when rx-affl">Partnerlink</p></article></div></div></section>
 
 ## Häufige Fehler
 
@@ -153,18 +148,18 @@ Bei **~90 €** Budget direkt **mBot** statt Penguin allein.
 - [Programmierbare Lernroboter — Amazon.de](/go/az-de-5624342488)
 - [Scratch-Roboter Kinder — Amazon.de](/go/az-de-2ff9b9baba)
 
-<h2 id="faq">FAQ</h2>
-
-### Ohne Roboter lernen?
-
-Ja — [Scratch Schule & Zuhause](/de/scratch-schule-zuhause-einstieg/) ist **kostenlos**. Roboter lohnen, wenn **Schleifen** und **Ereignisse** sitzen.
-
-### Ab welchem Alter programmieren?
-
-[Ab welchem Alter programmieren Kinder?](/de/ab-welchem-alter-programmieren-kinder/)
-
----
-
 **Weiter:** [Vergleich nach Alter](/de/bester-programmierbarer-roboter-fuer-kinder/) · [10 Jahre](/de/lernroboter-10-jahre/) · [mBlock-Software](/de/mblock-software-welche-waehlen/) · [Zubehör mBot](/de/mbot-zubehoer-einstieg/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<div class="rx"><div class="cmp rx-one"><article class="cmp-c v"><div class="brand"><b>Makeblock</b> · mBot</div>
+<div><span class="pname">mBot unter 100 €</span></div>
+<div class="feat"><p>Unter 100 € ist der <strong>mBot</strong> (~85–109 €) die dokumentierteste Wahl für 8–12 mit mBlock; <strong>ELEGOO Car</strong> nur ab ~12 mit Zeit für Verdrahtung.</p></div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-de-cba2aade06/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>mBot auf Amazon.de</span></a></div>
+<p class="when rx-affl">Partnerlink</p></article></div></div></section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Sinnvollster Roboter unter 100 €?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><strong>mBot</strong> für 8–12 mit Blöcken; <strong>ELEGOO Car</strong> für 12+ mit Arduino.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Scratch oder Arduino?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Scratch/mBlock bis ~11; Arduino C eher ab 12 — siehe FAQ im Frontmatter.</p></div></details>
+</div></section>
 
 *Letzte inhaltliche Aktualisierung: 31. Oktober 2026 — Emmanuel Sauvage.*

@@ -123,4 +123,13 @@ Nein — HA Green oder Mini-PC reichen; siehe [Raspberry Pi Marke](/de/marke-ras
 <a href="/de/marke-raspberry-pi/"><img src="/images/blog-thumbnails/raspberry-pi-3-vs-4-vs-5-comparatif-2026.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Raspberry Pi</h3></a>
 </div>
 </section>
-<aside class="rx-follow"><h3>Stay on topic</h3><p>Smart-Home-Einstieg und Zigbee-Ratgeber auf Robot Éducatif.</p></aside>
+<aside class="rx-follow"><h3>Mehr zum Thema</h3><p>Smart-Home-Einstieg und Zigbee-Ratgeber auf Robot Éducatif.</p></aside>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">ZBDongle-E oder SkyConnect?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Beide solide; SONOFF oft günstiger — <a href="/de/smart-home/bester-zigbee-stick-home-assistant/">Stick-Vergleich</a>.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Ohne Cloud?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Zigbee über ZHA/Zigbee2MQTT lokal; Wi-Fi-Modelle mit eWeLink separat prüfen.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Brauche ich einen Pi?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein — HA Green oder Mini-PC reicht.</p></div></details>
+</div>
+</section>

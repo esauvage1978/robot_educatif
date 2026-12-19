@@ -235,12 +235,12 @@ Guides [5](/de/lernroboter-5-jahre/) bis [12](/de/lernroboter-12-jahre/) Jahre, 
 
 *Emmanuel Sauvage*
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Fazit</h2>
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
 <p>Der genutzte Roboter schlägt die teuerste Box: klare Software, ehrliches Budget, Passung zum Alter — Preise am Kauftag auf <a href="/go/az-de-4ea6c3bb28/">Amazon.de</a> prüfen.</p>
 </section>
 
 <section class="gt-faq">
-<h2 id="gt-faq-title">FAQ</h2>
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
 <details class="gt-fold gt-fold--faq"><summary>Roboter nach Alter?</summary><p>Botley 5–7, mBot 8–12, mBot2 10–14, ELEGOO 12+.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>Python sofort?</summary><p>Nein — meist 10–12 Jahre.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>mBot oder mBot2?</summary><p>mBot budget &amp; Blöcke; mBot2 Python und CyberPi.</p></details>

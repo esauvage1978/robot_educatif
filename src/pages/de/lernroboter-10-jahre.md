@@ -15,7 +15,7 @@ faqSchema:
     answer: "Der Hersteller nennt 13+. Mit 10 nur kaufen, wenn Sie Verdrahtung und Arduino IDE führen — das ist kein Scratch-Spielzeug."
 ---
 
-Einige Links sind Partnerlinks. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision, ohne Mehrkosten für Sie. Preise unten stammen aus einem datierten Amazon-Releve — bitte Tagespreis, Kit-Name und Lieferung auf Amazon.de prüfen.
+Einige Links sind Partnerlinks. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision, ohne Mehrkosten für Sie. Preise unten stammen aus einer datierten Amazon-Abfrage — Tagespreis, Kit-Name und Lieferung auf Amazon.de prüfen.
 
 <section class="gt-answer">
 <div class="gt-answer__body">

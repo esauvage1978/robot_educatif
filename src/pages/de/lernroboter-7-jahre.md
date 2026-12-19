@@ -13,7 +13,7 @@ faqSchema:
     answer: "Botley und Maus: meist AA. mBot: vier AA oder optionaler Akku laut Packung."
 ---
 
-Einige Links sind Partnerlinks. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision, ohne Mehrkosten für Sie. Preise unten stammen aus einem datierten Amazon-Releve — bitte Tagespreis, Kit-Name und Lieferung auf der Shop-Seite prüfen.
+Einige Links sind Partnerlinks. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision, ohne Mehrkosten für Sie. Preise unten stammen aus einer datierten Amazon-Abfrage — Tagespreis, Kit-Name und Lieferung auf der Shop-Seite prüfen.
 
 <section class="gt-answer">
 <div class="gt-answer__body">
@@ -112,7 +112,7 @@ Mit 8 Jahren vertiefen dieselben Roboter oft weiter — nächsten Altersguide le
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p>Pfeile wenn Lesen mühsam, Blöcke wenn Tablet passt, mBot wenn Schrauben Freude machen — sonst Code & Go zum Teilen.</p>
+<p><strong>Botley</strong> wenn Lesen noch mühsam ist; <strong>Codey Rocky</strong> für erste Blöcke am Tablet; <strong>mBot</strong> ab ~7 nur mit Erwachsenen beim Aufbau (~15 Min.) — sonst <strong>Code &amp; Go</strong> zum Teilen unter Geschwistern.</p>
 </section>
 
 <section class="gt-faq">

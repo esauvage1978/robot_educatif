@@ -95,31 +95,14 @@ Verkaufsbedingungen von Raspberry Pi Ltd (Stand 19. Dezember 2026): **12 Monate*
 <p>Shop: <a href="/go/az-de-f13148907f/" rel="sponsored nofollow noopener">Raspberry Pi 5 4 GB — Amazon.de</a></p>
 </section>
 
-## Häufige Fragen
-
-### Wofür nutzt Robot Éducatif den Raspberry Pi?
-
-Vor allem Home Assistant, MQTT-Sensoren und Jugend-Python — nicht als Bodenroboter in der Grundschule.
-
-### Welchen Raspberry Pi 2026 kaufen?
-
-Pi 5 neu; Pi 4 nur mit vorhandenem Zubehör; kein Pi 3 für eine neue Zentrale.
-
-### Wie viel RAM beim Pi 5?
-
-4 GB für die meisten HA-Haushalte; 8 GB bei schweren Add-ons.
-
-### Brauche ich das offizielle Netzteil?
-
-Beim Pi 5 ja — das 27-W-USB-C-Netzteil verhindert Spannungseinbrüche.
-
-### Wo läuft die Garantie?
-
-Über Ihren Händler nach den Bedingungen von Raspberry Pi Ltd.
-
-### Pi 5 oder Lernroboter?
-
-Roboter zuerst unter 12; Pi ab etwa 12–14.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Welchen Pi 2026?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><strong>Pi 5</strong> neu; Pi 4 nur mit Zubehör; kein Pi 3 für neue Zentralen.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wie viel RAM?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>4 GB für HA und Lernprojekte; 8 GB bei Docker oder vielen Tabs — <a href="/de/raspberry-pi-5-welcher-ram/">Ratgeber</a>.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pi 5 oder Lernroboter?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Unter 12 zuerst Roboter; Pi ab ~12–14 für Linux und Python.</p></div></details>
+</div>
+</section>
 
 ## Siehe auch
 

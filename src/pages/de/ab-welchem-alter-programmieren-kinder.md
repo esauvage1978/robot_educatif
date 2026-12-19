@@ -82,13 +82,15 @@ Hypothese ändern nach Fehlschlag; Programm vor Start erklären; Updates aushalt
 *Emmanuel Sauvage — Oktober 2026.*
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
-<p>See the guides linked above for your next step.</p>
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Starten Sie, wenn Ihr Kind <strong>fehlschlagen will verstehen</strong> — nicht wegen der Altersangabe auf der Verpackung. Für 4–6 Jahre reicht ein <a href="/de/lernroboter-5-jahre/">bildschirmfreier Roboter</a>; ab 7–9 lohnt sich <a href="/de/scratch-schule-zuhause-einstieg/">Scratch</a> in 20–30-Minuten-Slots; Python erst, wenn Schleifen und Variablen ohne ständige Hilfe sitzen (meist 10–12).</p></div></article></div>
 </section>
 
-<section class="gt-faq">
-<h2 id="gt-faq-title">FAQ</h2>
-<details class="gt-fold gt-fold--faq"><summary>Ab welchem Alter?</summary><p>4–6 ohne Bildschirm, 7–9 Scratch, 10–12 Python.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Lesen nötig?</summary><p>ScratchJr früher; Scratch 3 mit Hilfe.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Scratch oder Roboter zuerst?</summary><p>Oft Scratch, dann Roboter.</p></details>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Ab welchem Alter kann ein Kind programmieren?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>4–6: Logik ohne Bildschirm. 7–9: Scratch oder mBlock bei 20–40 Minuten Fokus. 10–12: Sensoren und Python-Einstieg. Verpackungsalter ist nur grob — Motivation und Erwachsenenzeit zählen mehr.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Muss das Kind schon lesen können?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Für Scratch 3 reicht frühes Lesen mit Erwachsenen für Menüs. ScratchJr (5–7) ohne Lesen. Python meist ab 10–12 mit Begleitung.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Scratch oder Roboter zuerst?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Oft Scratch zuerst (kostenlos, sofort Feedback). Roboter, wenn Schleifen und Ereignisse sitzen — sonst frustriert die Verbindungsarbeit vor der Logik.</p></div></details>
+</div>
 </section>

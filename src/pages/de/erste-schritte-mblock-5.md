@@ -9,7 +9,7 @@ Einige Links auf dieser Seite sind Affiliate-Links. Wenn Sie darüber kaufen, er
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="die-antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
-<p>Einige Links auf dieser Seite sind Affiliate-Links. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision — ohne Mehrkosten für Sie. Prüfen Sie den aktuellen Preis auf Amazon.de vor dem Kauf.</p>
+<p><strong>mBlock 5</strong> nach der Installation: Gerät hinzufügen (z. B. <strong>mBot</strong>), per <strong>USB</strong> verbinden, dann <strong>Live-Modus</strong> zum Testen oder <strong>Hochladen</strong> für Betrieb ohne PC. Häufigster Fehler: falscher <strong>COM-Port</strong> — siehe <a href="/de/mblock-bluetooth-probleme/">Bluetooth-Hilfe</a>.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/blog/premier-pas-mblock/mblock-vue-globale.png" alt="erste schritte mblock 5" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
@@ -169,5 +169,12 @@ Die **Oberfläche** (Bühne, Blöcke, Skriptbereich) ähnelt sich bei **[mBlock 
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p>Behalten Sie die Kernschritte im Kopf und prüfen Sie den Tagespreis beim Händler vor dem Kauf.</p>
+<p>Ohne hinzugefügtes <strong>Gerät</strong> sehen Sie nur Scratch-Blöcke — erst Reiter „Gerät“, dann <a href="/de/mbot-bloecke-installieren/">mBot-Blöcke</a>, danach <a href="/de/erstes-mbot-programm/">erstes Programm</a>. Für Hardware oft günstiger als mBot2: <a href="/go/az-de-cba2aade06/">klassischer mBot auf Amazon.de</a>.</p>
+</section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">mBlock 5 = Scratch?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ähnliche Bühne, aber Makeblock-Treiber, Roboterblöcke und Firmware-Upload nur in mBlock.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Keine Roboter-Blöcke?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Gerät im Reiter „Gerät“ wählen und Erweiterung installieren — <a href="/de/mbot-bloecke-installieren/">Anleitung</a>.</p></div></details>
+</div>
 </section>
