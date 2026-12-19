@@ -14,7 +14,7 @@ faqSchema:
     answer: "Hält den Stick vom PC und USB-3-Ports fern und reduziert Störungen auf 2,4 GHz."
 ---
 
-Um Zigbee-Geräte aus **Home Assistant** zu steuern, brauchen Sie einen **Zigbee-Koordinator**: einen USB-Stick mit Funkchip. Zigbee funkt **weltweit auf 2,4 GHz**, dieselben Sticks funktionieren also in Deutschland, Österreich und der Schweiz; nur Händler und Lagerbestand ändern sich. Die Tabelle listet Chips und Funktionen laut Herstellerseiten; wir haben die Reichweite nicht selbst gemessen und nennen daher keine Reichweitenwerte.
+Für Zigbee in **Home Assistant** brauchen Sie einen **USB-Koordinator**. Zigbee läuft weltweit auf **2,4 GHz** — Sticks gelten in DE, AT und CH gleich; nur Shop und Lager variieren. Chips und Features laut Hersteller; keine eigenen Reichweitenmessungen.
 
 <section class="gt-answer">
 <div class="gt-answer__body">
@@ -113,21 +113,6 @@ Offizielle Seiten: [SONOFF ZBDongle-E](https://sonoff.tech/products/sonoff-zigbe
 </article>
 </div></div>
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<div class="rx"><div class="cmp rx-one">
-<article class="cmp-c v">
-<div class="brand"><b>SONOFF</b> · ZBDongle-E</div>
-<div><span class="pname">ZBDongle-E für die meisten Haushalte</span></div>
-<div class="cmp-body">
-<a href="/go/az-de-cb0f773ca9/" target="_blank" rel="sponsored nofollow noopener"><img src="/images/products/sonoff-zbdongle-e.webp" alt="ZBDongle-E" width="300" height="300" loading="lazy" decoding="async" data-nozoom></a>
-</div>
-<div class="cmp-foot"><a class="cta v" href="/go/az-de-cb0f773ca9/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>ZBDongle-E auf Amazon.de</span></a></div>
-<p class="when rx-affl">Partnerlink</p>
-</article>
-</div></div>
-</section>
-
 ## 2. ZHA oder Zigbee2MQTT?
 
 - **ZHA** ist in Home Assistant eingebaut: der einfachste Weg für Einsteiger.
@@ -148,20 +133,18 @@ Hardware von SONOFF und Home Assistant wird über offizielle Händler und große
 Sie suchen eine Zentrale? Siehe [Home Assistant Green vs Raspberry Pi 5](/de/smart-home/home-assistant-green-vs-raspberry-pi-5/).
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)
-<h2 id="faq">FAQ</h2>
 
-### Welcher ist der beste Zigbee-Stick für Home Assistant?
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="faq" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Welcher Stick für die meisten?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><strong>ZBDongle-E</strong> (externe Antenne). Thread und Nabu-Support: <strong>Connect ZBT-2</strong>. Budget/kleine Wohnung: <strong>Dongle Lite MG21</strong>.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Alternative zum ZBT-2?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>SONOFF ZBDongle-E — gleicher Chiphersteller, kein Thread out of the box. Siehe Tabelle oben.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">ZHA oder Zigbee2MQTT?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ZHA = eingebaut. Zigbee2MQTT = mehr Geräte, MQTT-Broker nötig. Alle vier Sticks unterstützen beides.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Montage-Tipps?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>1 m USB-Verlängerung, weg von USB 3. Kanal 15/20/25 zu WLAN; netzbetriebene Steckdosen als Repeater.</p></div></details>
+</div>
+</section>
 
-Für die meisten Nutzer der **SONOFF ZBDongle-E** (EFR32MG21, externe Antenne, gut dokumentiert). Wer den offiziellen Support von Nabu Casa und Thread möchte, nimmt den **Home Assistant Connect ZBT-2**. Für kleine Wohnungen und das kleinste Budget reicht der **SONOFF Dongle Lite MG21**.
-
-### Welche Alternative gibt es zum Home Assistant Connect ZBT-2?
-
-Der **SONOFF ZBDongle-E** mit demselben Chiphersteller (Silicon Labs) und externer Antenne. Er läuft mit ZHA und Zigbee2MQTT, ist aber nicht standardmäßig für Thread ausgelegt. Die Unterschiede stehen in der Vergleichstabelle oben.
-
-### Brauche ich ZHA oder Zigbee2MQTT?
-
-**ZHA** ist in Home Assistant eingebaut und der einfachste Weg für Einsteiger. **Zigbee2MQTT** unterstützt eine sehr große Geräteliste, braucht aber ein MQTT-Broker-Add-on. Alle vier Sticks dieser Seite funktionieren mit beiden.
-
-### Wie verbinde ich den Zigbee-Stick richtig?
-
-Mit einem **USB-Verlängerungskabel** von etwa 1 m, weg vom Computer und von USB-3-Anschlüssen, die 2,4 GHz stören. Zigbee- und WLAN-Kanäle trennen und früh netzbetriebene Zigbee-Geräte ergänzen, die als Repeater arbeiten.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Für D-A-CH-Haushalte reicht meist der <a href="/go/az-de-cb0f773ca9/" rel="sponsored nofollow noopener">SONOFF ZBDongle-E</a> mit Verlängerungskabel und zwei Zigbee-Steckdosen als Mesh. Thread-Pläne: <strong>Connect ZBT-2</strong> statt Bastelfirmware.</p>
+</section>

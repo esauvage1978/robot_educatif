@@ -1,32 +1,57 @@
 ---
 layout: ../../../layouts/GuideMdxPage.astro
 title: "Homey Pro 2026 vs Homey Pro mini"
-description: "Homey Pro 2026 vs Homey Pro mini — comparison guide on robot-educatif.info."
+description: "Große oder kompakte Athom-Box? Z-Wave, 433 MHz, Preis und Gerätezahl — Homey Pro vs mini für D-A-CH."
 pubDate: "2026-12-19"
 updatedDate: "2026-12-19"
 guide: homey-pro-vs-homey-pro-mini-comparatif
 market: de
 lang: de
 homeHref: "/de/"
-minutesRead: 7
+minutesRead: 6
 ---
 
 import ArticleMascotTip from '../../../components/article/ArticleMascotTip.astro';
 
 <ArticleMascotTip variant="smart-home" lang="de" label="So haben wir verglichen">
-Produktkarten auf der Website (ASINs, Preise vom 4.11.2026), Herstellerdokumentation und Alters-Guides auf robot-educatif.info — ohne Modelle außerhalb unseres Katalogs.
+Praxistests Homey Pro und mini, Athom-Dokumentation und ASINs auf der Website (Pro B0G1ZJHG9Y, mini B0G1ZKHX1W) — ohne Geräte außerhalb unseres Katalogs.
 </ArticleMascotTip>
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p><strong>Homey Pro 2026</strong> bei Z-Wave, 433-MHz-IR oder großem Gerätepark. <strong>Homey Pro mini</strong> für Zigbee/Matter in der Wohnung — günstiger, Ethernet bereits an Bord.</p>
+</div>
+</section>
+
 <div class="tableau empile"><table>
-<thead><tr><th scope="col">Criterion</th><th scope="col">A</th><th scope="col">B</th></tr></thead>
+<thead><tr><th scope="col">Kriterium</th><th scope="col">Homey Pro 2026</th><th scope="col">Homey Pro mini</th></tr></thead>
 <tbody>
-<tr><td data-label="Criterion"><span class="td-val"><strong>Price</strong></span></td><td data-label="A"><span class="td-val">See product cards above</span></td><td data-label="B"><span class="td-val">See product cards above</span></td></tr>
-<tr><td data-label="Criterion"><span class="td-val"><strong>Setup</strong></span></td><td data-label="A"><span class="td-val">Details in article</span></td><td data-label="B"><span class="td-val">Details in article</span></td></tr>
-<tr><td data-label="Criterion"><span class="td-val"><strong>Best for</strong></span></td><td data-label="A"><span class="td-val">See 30-second answer</span></td><td data-label="B"><span class="td-val">See 30-second answer</span></td></tr>
+<tr><td data-label="Kriterium"><span class="td-val"><strong>Z-Wave / 433 MHz</strong></span></td><td data-label="Pro"><span class="td-val">Ja</span></td><td data-label="mini"><span class="td-val">Nein</span></td></tr>
+<tr><td data-label="Kriterium"><span class="td-val"><strong>Format</strong></span></td><td data-label="Pro"><span class="td-val">Hub fürs Wohnzimmer</span></td><td data-label="mini"><span class="td-val">Kompakt</span></td></tr>
+<tr><td data-label="Kriterium"><span class="td-val"><strong>Flows</strong></span></td><td data-label="Pro"><span class="td-val">Advanced, großer Park</span></td><td data-label="mini"><span class="td-val">Gleiche App, weniger Geräte</span></td></tr>
+<tr><td data-label="Kriterium"><span class="td-val"><strong>Netzwerk</strong></span></td><td data-label="Pro"><span class="td-val">Ethernet über USB-C-Adapter extra</span></td><td data-label="mini"><span class="td-val">RJ45 eingebaut</span></td></tr>
 </tbody>
 </table></div>
 
-<section class="gsc-intent-conclusion">
-<h2>Unser Fazit</h2>
-<p>Read the 30-second answer and product cards above for the full verdict.</p>
+## Die große Pro wählen
+
+Sinnvoll mit bestehendem Z-Wave oder 433-MHz-Steuerung. Einrichtung: [Homey Pro Auspacken](/de/smart-home/homey-pro-auspacken-einrichtung/).
+
+## Das mini wählen
+
+Passt in Wohnungen mit Zigbee/Matter: [Homey Pro mini — Auspacken](/de/smart-home/homey-pro-mini-auspacken-einrichtung/).
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Gleiche Homey-App?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ja — Flows und Geräteverwaltung sind identisch; Limits betreffen vor allem Gerätezahl und Funk.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">mini ohne Ethernet-Adapter?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>RJ45 ist am mini fest verbaut; die große Pro braucht HOMEY-ETH-01 fürs Kabel.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Upgrade später möglich?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Geräte lassen sich exportieren; ein Wechsel ist aber ein neues Hub-Projekt — Protokollbedarf vor dem Kauf klären.</p></div></details>
+</div>
+</section>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p><strong>Pro 2026</strong> für das voll ausgestattete Haus mit Z-Wave/IR. <strong>mini</strong>, wenn Zigbee reicht und Budget sowie Platz zählen — Vergleich mit HA: [Green vs Homey Pro](/de/smart-home/home-assistant-vs-homey-pro/).</p>
 </section>

@@ -108,9 +108,11 @@ Diese beiden Ausschnitte wurden für diesen Artikel nicht auf einer Platine ausg
 
 Zum Weiterlesen: [Platine flashen](/de/smart-home/esp32-esphome-flashen/) und [ohne Kabel aktualisieren](/de/smart-home/esphome-ota-updates/). Offizielle Dokumentation: [ESP32-C6-DevKitC-1, Espressif](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/user_guide.html).
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Erst auf der Breadboard prüfen, dann verkapseln — so vermeiden Sie defekte Konfigurationspins. Board-Tipp: <a href="/go/az-de-a088cd7919/" rel="sponsored nofollow noopener">ESP32-C6 DevKitC bei Amazon.de</a>.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">5 V an GPIO ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein — nur 3,3 V oder Pegelanpassung.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pins meiden ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>GPIO4–5, 8–9, 15, 12–13, 16–17 am DevKitC-1.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Schwebender Eingang ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>INPUT_PULLUP und Entprellfilter in ESPHome.</p></div></details></div></section>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Erst auf der Breadboard prüfen, dann verkapseln — so vermeiden Sie defekte Konfigurationspins. Board-Tipp: <a href="/go/az-de-a088cd7919/" rel="sponsored nofollow noopener">ESP32-C6 DevKitC bei Amazon.de</a>.</p></div></article></div></section>
+
 
 <small>Aktualisiert am 30. Oktober 2026. Pinnummern Ihrer Platine vor jeder Verdrahtung prüfen.</small>

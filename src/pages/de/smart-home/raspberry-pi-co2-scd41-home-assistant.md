@@ -88,5 +88,16 @@ Weiter: [Wetterstation BME280](/de/smart-home/raspberry-pi-wetterstation-bme280/
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>SCD41 on Pi with MQTT into Home Assistant is a solid CO₂ path for ventilation alerts.</p></div></article></div></section>
-<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">SCD40 or SCD41?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>SCD41 for living rooms.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pi 4 or 5?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Both on I2C.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Calibration?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Follow Sensirion guidance.</p></div></details></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">SCD40 oder SCD41?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>SCD41 für Wohnräume und höhere Genauigkeit.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pi 4 oder 5?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Beide über I2C; auf dem Pi 5 gpiozero/lgpio nutzen.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Kalibrierung nötig?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ab Werk kalibriert; bei Auffälligkeiten Sensirion-Datenblatt und Frischluft-Referenz beachten.</p></div></details>
+</div>
+</section>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p><strong>SCD41</strong> am Pi mit MQTT Discovery liefert belastbare CO₂-Werte für Lüftungs-Pushs in Home Assistant — günstiger als viele WLAN-Kompaktgeräte, vorausgesetzt I2C und Mosquitto laufen stabil.</p>
+</section>

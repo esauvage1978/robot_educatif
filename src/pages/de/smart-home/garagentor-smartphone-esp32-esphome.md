@@ -15,16 +15,16 @@ heroImage: "/images/blog-thumbnails/domotique-hub.png"
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
-<p><strong>Garagentor per Smartphone: ESP32, ESPHome und Home Assistant</strong> — Sicherer Anleitung: Relais am Taster-Eingang der Torantrieb-Niederspannung, Reed-Kontakt, Cover in der HA-App — keine 230-V-Arbeiten, Bestätigung vor Öffnen.</p>
+<p><strong>ESP32 + ESPHome</strong>: Relais parallel zum Tor-Taster (Niederspannung), Reed für Zustand, <strong>Cover</strong> in HA — ohne 230-V-Griff, mit Bestätigung vor Öffnen.</p>
 </div><div class="ans-i"><img src="/images/blog-thumbnails/domotique-hub.png" alt="Garagentor per Smartphone: ESP32, ESPHome und Home Assistant" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Was Sie vorher prüfen sollten</h2>
 <ul>
-<li>Voraussetzungen des Tutorials lesen</li>
-<li>Zuerst eine Mini-Version testen</li>
-<li>Sicherungskopie der Dateien behalten</li>
+<li>Taster-Spannung am Antrieb messen — nur Niederspannung am Relais</li>
+<li>Relais und Reed erst auf dem Tisch testen</li>
+<li>YAML und OTA-Passwort sichern</li>
 </ul>
 </section>
 
@@ -102,14 +102,16 @@ Details ESPHome: [Temperatur-Tutorial](/de/smart-home/esp32-esphome-temperaturse
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Arbeiten Sie die Schritte der Reihe nach ab, testen Sie jede Änderung und nutzen Sie die Links unten für den nächsten Schritt.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Für wen ist dieses Tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Für Einsteiger und Fortgeschrittene, die Garagentor per Smartphone: ESP32, ESPHome und Home Assistant Schritt für Schritt nacharbeiten.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Alles auf einmal installieren?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein — testen Sie jeden Schritt einzeln, bevor Sie weitermachen.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wo Hilfe finden?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Verlinkte Lektionen lesen oder unten auf der Seite eine Frage stellen.</p></div></details>
 </div></section>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Relais nur an der <strong>Niederspannungs-Taste</strong>, Reed für Zustand, in HA mit Bestätigung vor <code>cover.open</code> — dann OTA für Wartung ohne Leiter.</p></div></article></div></section>
+
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
-<h2 id="gt-readalso-boost" class="visually-hidden">Häufige Fragen</h2>
+<h2 id="gt-readalso-boost" class="visually-hidden">Lesen Sie auch</h2>
 <div class="ac-grid">
 <a href="/de/smart-home/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Smart Home</h3></a>
 <a href="/de/smart-home/smart-home-glossar/"><img src="/images/products/sonoff-zbdongle-e.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Glossar</h3></a>

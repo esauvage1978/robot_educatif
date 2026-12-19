@@ -109,20 +109,21 @@ journalctl -u tuer-reed.service -f
 
 **Mosquitto broker**-Add-on und Integration **MQTT** aktivieren. Das Skript sendet **MQTT Discovery** auf `homeassistant/.../config` — Entitäten erscheinen automatisch. Dedizierten HA-Benutzer anlegen.
 
-## FAQ
-
-**Push bei jeder Öffnung nervt?**  
-Entfernen Sie `NTFY_URL` und nutzen Sie eine HA-Automatisierung „Tür offen seit 5 Minuten“.
-
-**Zustand vertauscht?**  
-Kontakt ist „normally closed“ — tauschen Sie `when_pressed` / `when_released` im Skript.
-
-**Ohne Pi?**  
-[Fensterkontakt Zigbee](/de/smart-home/zigbee-temperatursensor/) (andere Geräteklasse) oder [Zigbee2MQTT vs ZHA](/de/smart-home/zigbee2mqtt-oder-zha-home-assistant/).
-
-Weiter: [PIR-Beleuchtung](/de/smart-home/raspberry-pi-bewegungsmelder-beleuchtung/), [HA auf Pi 5 installieren](/de/smart-home/home-assistant-raspberry-pi-5-installation/), [Notstrom-USV](/de/smart-home/home-assistant-notstrom-usv/).
+Weiter: [PIR-Beleuchtung](/de/smart-home/raspberry-pi-bewegungsmelder-beleuchtung/), [HA auf Pi 5](/de/smart-home/home-assistant-raspberry-pi-5-installation/), [Notstrom-USV](/de/smart-home/home-assistant-notstrom-usv/).
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Reed contact on Pi with ntfy is a cheap local alert; add MQTT for Home Assistant state.</p></div></article></div></section>
-<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Is ntfy free?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Yes with mobile apps.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee instead?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>If you cannot wire to the Pi.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Which GPIO?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>See tutorial pin choice.</p></div></details></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zu viele Push-Meldungen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><code>NTFY_URL</code> entfernen und in HA automatisieren: „Tür offen seit 5 Minuten“.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Offen/Zu vertauscht?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Bei normally closed <code>when_pressed</code> / <code>when_released</code> im Skript tauschen.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Ohne Verdrahtung am Pi?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Zigbee-Türsensor — [Zigbee2MQTT oder ZHA](/de/smart-home/zigbee2mqtt-oder-zha-home-assistant/).</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">ntfy kostenlos?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ja mit Apps; optional eigener Server.</p></div></details>
+</div>
+</section>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Reed-Kontakt am Pi mit <strong>ntfy</strong> ist ein günstiger lokaler Alarm; <strong>MQTT Discovery</strong> bindet denselben Kontakt sauber in Home Assistant ein.</p>
+</section>

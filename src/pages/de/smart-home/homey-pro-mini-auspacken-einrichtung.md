@@ -97,10 +97,6 @@ Offizielle Produktseite: [Homey Pro mini](https://homey.app/de-de/homey-pro-mini
 Weiter: [Smart Home Einstieg](/de/smart-home/einstieg/). Homey Pro mini [bei Amazon.de](https://www.amazon.de/dp/B0D9Y5Y9YQ?tag=roboteducat00-21) (Werbelink, Verfügbarkeit prüfen).
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<div class="rx"><article class="cmp-c v"><div class="feat"><p>Quick, straightforward setup: the mini is ready, with free Ethernet in the box.</p></div></article></div>
-</section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
 <div class="gt-faq__list">
@@ -118,3 +114,9 @@ Weiter: [Smart Home Einstieg](/de/smart-home/einstieg/). Homey Pro mini [bei Ama
 </details>
 </div>
 </section>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Quick, straightforward setup: the mini is ready, with free Ethernet in the box.</p></div></article></div>
+</section>
+
