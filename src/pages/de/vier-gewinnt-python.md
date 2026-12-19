@@ -1,13 +1,28 @@
 ---
 layout: ../../layouts/DePost.astro
 title: "Vier gewinnt in Python: sechs Kapitel im Terminal"
-description: "Vier gewinnt im Terminal: Raster 6×7, Schwerkraft, Züge, vier in einer Reihe, Unentschieden, dann eine Partie gegen einen zufälligen Gegner."
+description: "Vier gewinnt in Python im Terminal: sechs Kapitel von Raster und Schwerkraft bis Komplettspiel mit zufälliger KI — ohne Pygame, nur Standardbibliothek."
 updated: "11 November 2026"
+heroImage: "/images/lot10/puissance4-ch6-terminal-session.webp"
+faqSchema:
+  - question: "Brauche ich Pygame für diese Vier-gewinnt-Serie ?"
+    answer: "Nein. Alles läuft im Terminal mit Listen, Schleifen und if — nur Python 3 nötig."
+  - question: "In welcher Sprache sind die Meldungen in den Skripten ?"
+    answer: "Französisch (Grille, Colonne) — der Python-Code ist sprachneutral; die DE-Seiten erklären die Schritte auf Deutsch."
+  - question: "Wie lange dauert die ganze Serie ?"
+    answer: "Rechnen Sie mit 20 bis 40 Minuten pro Kapitel, sechs Kapitel insgesamt."
 ---
 
 Die herunterladbare Datei ist dieselbe wie auf der französischen Seite, deshalb bleiben die Meldungen auf Französisch.
 
 Zwei Spieler lassen Steine in Spalten fallen. Wer zuerst vier in einer Reihe hat, gewinnt. Das Spiel entsteht in Python 3 im Terminal, ohne Pygame und ohne zusätzliche Bibliothek.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p><strong>Sechs Kapitel</strong> bauen Vier gewinnt im Terminal: 6×7-Gitter, Anzeige, Züge, Sieg, Remis, dann Menü mit <strong>Zufalls-KI</strong> — jeweils ein lauffähiges Skript pro Schritt.</p>
+</div><div class="ans-i"><img src="/images/lot10/puissance4-ch6-terminal-session.webp" alt="Vier gewinnt Python Serie" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 Sie brauchen Listen, Schleifen mit `for` und `while`, und `if`. Die Reihe hat sechs Kapitel. Jedes endet mit einem lauffähigen Skript, das nächste Kapitel baut darauf auf.
 
@@ -27,4 +42,9 @@ Rechnen Sie mit 20 bis 40 Minuten je Kapitel. Am Ende von Kapitel 6 spielen zwei
 ## So prüfen Sie den Anfang
 
 `python puissance4_chapitre_01.py` soll ein Brett 6×7 melden, die unterste Zeile `[0, 0, 0, 1, 0, 0, 0]` und `False` für ein volles Brett. Eine andere Zeile heißt: der Demonstrationsstein liegt nicht in Spaltenindex 3.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Starten Sie mit <a href="/de/python-vier-gewinnt-1-gitter/">Kapitel 1</a> und arbeiten Sie der Reihe nach bis <a href="/de/python-vier-gewinnt-6-komplettspiel/">Kapitel 6</a> — jedes Skript ist ein Meilenstein.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pygame nötig ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein — nur Terminal und Python 3.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Sprache der Ausgabe ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Französisch in den Dateien; Erklärung hier auf Deutsch.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Dauer ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Etwa 20–40 Minuten pro Kapitel.</p></div></details></div></section>
 

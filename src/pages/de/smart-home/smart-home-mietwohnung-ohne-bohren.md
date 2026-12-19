@@ -1,9 +1,18 @@
 ---
 layout: ../../../layouts/DePost.astro
 title: "Smart Home in der Mietwohnung: was ohne Bohren geht (DE, AT, CH)"
-description: "Mieter und temporäre Wohnungen: Schuko-Steckdosen, batteriebetriebene Sensoren, Heizkörperthermostate, Funk-Taster und Kameras ohne Bohrlöcher — was erlaubt ist und was mitzieht beim Umzug."
+description: "Smart Home in der Mietwohnung ohne Bohren: Schuko-Steckdosen, Zigbee-Sensoren, Funk-Taster und transportabler Home-Assistant-Hub — was mitzieht beim Umzug."
 updated: "17. November 2026"
----
+heroImage: "/images/products/tapo-p110.webp"
+faqSchema:
+  - question: "Darf ich Smart Home in der Mietwohnung ohne Zustimmung installieren ?"
+    answer: "Ja für Einstecken, Kleben oder Aufschrauben ohne feste Elektroarbeit: smarte Steckdosen, batteriebetriebene Sensoren, smarte Lampen."
+  - question: "Womit soll ein Mieter in DE/AT/CH anfangen ?"
+    answer: "Zigbee-Stick an Home Assistant plus Steckdosen und Temperatursensoren — nichts an der Wand fixiert."
+  - question: "Was darf der Vermieter smarte Steckdosen verbieten ?"
+    answer: "In der Regel nicht, solange die feste Installation unberührt bleibt — bei Unsicherheit schriftlich fragen."
+  - question: "Zigbee oder WLAN in der Mietwohnung ?"
+    answer: "WLAN-Steckdosen am schnellsten; Zigbee mit Home Assistant spart Strom bei Sensoren und bleibt lokal."
 
 Einige Links sind Partnerlinks (`/go/`).
 
@@ -17,6 +26,13 @@ Einige Links sind Partnerlinks (`/go/`).
 </div>
 
 Als Mieter können Sie trotzdem ein vernetztes Zuhause haben. Die Regel: **Alles, was eingesteckt, geklebt oder auf eine bestehende Aufnahme geschraubt wird**, lässt sich wieder mitnehmen. Alles an der festen Elektroinstallation, an Unterputz-Schaltern oder an der Heizungsanlage braucht die Zustimmung des Vermieters — und oft eine Elektrofachkraft.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p>In der Mietwohnung: <strong>smarte Steckdosen</strong>, <strong>Batterie-Sensoren</strong>, smarte Lampen und <strong>Zigbee-Taster</strong> ohne Bohren; Hub (Green oder Pi 5 + Stick) steckt um. Keine Unterputz-Module ohne Erlaubnis.</p>
+</div><div class="ans-i"><img src="/images/products/tapo-p110.webp" alt="Smarte Steckdose Mietwohnung" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 ## Übersicht {#uebersicht}
 
@@ -135,5 +151,11 @@ WLAN-Steckdosen sind am schnellsten; Zigbee mit Home Assistant spart Strom bei S
 ### Was passt in einen Umzugskarton?
 
 Steckdosen, Zigbee-Sensoren, Funk-Taster und der USB-Stick — nicht eingebaute Schalter.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><a href="/go/az-de-268943419b/" rel="sponsored nofollow noopener">ZBDongle-E</a> plus Zigbee-Steckdose und Temperatursensor — beim Umzug passt alles in einen Karton, ohne Löcher in der Wand.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Ohne Vermieter ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Einstecken, kleben, Lampen tauschen — keine feste Elektroarbeit.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Einstieg ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Zigbee-Stick, Steckdose und Temperatursensor.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Steckdosen verboten ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Meist nein, wenn nichts an der Installation geändert wird.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee oder WLAN ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>WLAN schneller; Zigbee mit HA effizienter bei Sensoren.</p></div></details></div></section>
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)

@@ -9,9 +9,17 @@ faqSchema:
     answer: "Makeblock la orienta a partir de unos 10 años, con lectura en el PC y un adulto en la primera instalación."
   - question: "¿Hace falta un mBot para la CyberPi?"
     answer: "No. La placa funciona sola; el mBot2 usa la misma CyberPi como cerebro del robot."
+heroImage: "/images/products/cyberpi.webp"
 ---
 
 ¿Has oído hablar de la **CyberPi** de [Makeblock](/es/marca-makeblock/) y te preguntas qué se puede hacer realmente con esta pequeña placa transparente con pantalla? Interesa a los estudiantes curiosos de secundaria, a los profesores de tecnología y a los padres que quieren ir un poco más allá del simple videojuego. En este artículo te decimos a quién le conviene, qué hace bien, qué no hace y, a continuación, te guiamos paso a paso para escribir tu primer programa en **Python**, un lenguaje de programación muy utilizado que se escribe con texto, a diferencia de los bloques de colores que se ensamblan con el ratón.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p>La <strong>CyberPi</strong> es una placa Makeblock con pantalla, sensores y Wi‑Fi: ideal a partir de ~10 años con <strong>mBlock en modo Python</strong>; no hace falta mBot para el primer programa en la mesa.</p>
+</div><div class="ans-i"><img src="/images/products/cyberpi.webp" alt="Makeblock CyberPi" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 ## ¿Qué es la CyberPi?
 
@@ -147,5 +155,10 @@ Ejecuta el programa en modo directo, o envíalo a la placa si quieres que siga f
 - **Mensaje de error en una línea**: fíjate en los espacios al comienzo de las líneas, porque en Python la alineación cuenta, y en las comillas, que deben cerrarse.
 
 ¿Y ahora qué? Puedes añadir un segundo botón, mostrar el valor del sensor de luz o, si quieres ver cómo tu código hace rodar un robot, descubrir el [mBot2](/es/mbot-vs-mbot2/). Para elegir el software adecuado a tu dispositivo, lee nuestra guía [mBlock 5: app de escritorio, navegador o Python para mBot](/es/software-mblock-cual-elegir/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="brand"><b>Makeblock</b></div><div><h3 class="pname">CyberPi</h3></div><img src="/images/products/cyberpi.webp" alt="CyberPi Makeblock" width="300" height="300" loading="lazy" decoding="async" data-nozoom /><div class="feat"><p>Para el primer script: instala <a href="/es/instalar-mblock-5-windows-10/">mBlock 5</a>, conecta por USB y repite el ejemplo del botón A antes de pasar al <a href="/es/mbot-vs-mbot2/">mBot2</a>.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Edad mínima?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Makeblock orienta la CyberPi a partir de unos 10 años con apoyo adulto al inicio.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Sin mBot?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sí: la placa funciona sola en proyectos de mesa.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Python o bloques?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>mBlock permite ambos; este tutorial usa modo Python.</p></div></details></div></section>
 
 *Socio de Amazon — puede generarse una comisión en compras elegibles, sin coste adicional para ti.*

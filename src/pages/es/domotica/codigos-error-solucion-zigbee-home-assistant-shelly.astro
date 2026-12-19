@@ -16,6 +16,62 @@ const pubDate = new Date('2026-10-24T00:00:00Z');
 	articlePath="/es/domotica/codigos-error-solucion-zigbee-home-assistant-shelly/"
 	hubLabel="Domótica"
 	repairGuide={true}
+	image="/images/products/sonoff-zbdongle-e.webp"
 >
+	<section id="cat-answer">
+		<div class="rx">
+			<div class="ans rx-ans">
+				<div class="ans-t">
+					<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+					<p>
+						<strong>Error 205</strong>, sin ruta Zigbee, interview failed o Shelly offline: filtrad por sistema
+						(Zigbee2MQTT, ZHA, Shelly, Homey) — cada ficha indica tiempo, herramientas y solución antes de los logs.
+					</p>
+				</div>
+				<div class="ans-i">
+					<img
+						src="/images/products/sonoff-zbdongle-e.webp"
+						alt="Dongle Zigbee para depuración domótica"
+						width="1200"
+						height="900"
+						loading="eager"
+						decoding="async"
+						data-pagefind-meta="image"
+					/>
+				</div>
+			</div>
+		</div>
+	</section>
 	<TroubleshootingHubContent lang={lang} />
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+		<div class="rx">
+			<article class="cmp-c v">
+				<div class="feat">
+					<p>
+						Si el emparejamiento se bloquea, acercad el dispositivo al coordinador y fijad un canal Zigbee — un
+						<a href="/go/az-es-a772e10f6e/" rel="sponsored nofollow noopener">ZBDongle-E</a> actualizado resuelve la
+						mayoría de los Error 205 en alquiler o vivienda propia.
+					</p>
+				</div>
+			</article>
+		</div>
+	</section>
+	<section class="gt-faq" aria-labelledby="gt-faq-title">
+		<h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2>
+		<div class="gt-faq__list">
+			<details class="gt-fold gt-fold--faq">
+				<summary><span class="gt-fold__label">¿Error 205 Z2M?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+				<div class="gt-fold__answer"><p>A menos de 1 m, modo emparejamiento, canal fijo, reiniciar Z2M.</p></div>
+			</details>
+			<details class="gt-fold gt-fold--faq">
+				<summary><span class="gt-fold__label">¿No network route?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+				<div class="gt-fold__answer"><p>Añadid un enchufe Zigbee enchufado entre coordinador y sensor.</p></div>
+			</details>
+			<details class="gt-fold gt-fold--faq">
+				<summary><span class="gt-fold__label">¿Shelly offline?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+				<div class="gt-fold__answer"><p>Wi-Fi 2,4 GHz, reserva DHCP, prueba de corriente.</p></div>
+			</details>
+		</div>
+	</section>
 </DomotiqueToolLayout>

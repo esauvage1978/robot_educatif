@@ -1,10 +1,17 @@
 ---
 title: "OSOYOO Sport Car V1.0 : assemblage et branchement (leçon 1, conseils de montage)"
-description: "Montage et câblage de l'OSOYOO Sport Car V1.0 : Emmanuel a suivi la leçon 1 d'OSOYOO, avec une bielle fournie en plus, un vrai tournevis, et un peu de jeu aux roues avant."
+description: "Montage et câblage OSOYOO Sport Car V1.0 : leçon 1 officielle, servos sur le shield, batterie et câbles capteurs — tutoriel pas à pas avec photos."
 shareTitle: "OSOYOO Sport Car V1.0 : assemblage et branchement"
 shareDescription: "Montage du kit Arduino selon la leçon 1 : notice fiable, bielle en plus, jeu au manchon des roues avant, puis raccordement."
 pubDate: "2026-11-12"
 heroImage: "../../assets/osoyoo/voiture-cablee-osoyoo-sport-car-v1.webp"
+faqSchema:
+  - question: "Quelle notice suivre pour assembler l'OSOYOO Sport Car V1.0 ?"
+    answer: "La leçon 1 sur osoyoo.com (installation matériel, câblage, test servo) : la vidéo officielle ne donne pas les références de pièces."
+  - question: "Faut-il serrer les roues avant au maximum ?"
+    answer: "Non : laissez un peu de jeu au manchon métallique pour que les roues tournent librement, comme indiqué à l'étape 8 de la leçon 1."
+  - question: "Sur quelles broches brancher les servos de direction et ultrason ?"
+    answer: "Selon la leçon 1 : servo MG90S (orange) sur D9, servo bleu sur D10 du shield moteur, après retrait des cavaliers ENB-D6, IN3-D9 et IN4-D10."
 categories:
   - "Arduino"
   - "Tutoriel"
@@ -35,6 +42,13 @@ import ProductBox from '../../components/ProductBox.astro';
 **Série OSOYOO Sport Car V1.0** — [Partie 1 : unboxing](/unboxing-osoyoo-sport-car-v1-arduino/) · Vous êtes sur la partie 2 (assemblage et branchement) · [Partie 3 : prise en main et utilisation](/utilisation-osoyoo-sport-car-v1-arduino/).
 
 > **Réponse directe** — Après l'[unboxing](/unboxing-osoyoo-sport-car-v1-arduino/), j'ai **assemblé et branché** l'**OSOYOO Sport Car V1.0**. J'ai commencé par la vidéo officielle, mais elle ne donne pas les références des pièces : je suis donc passé à la [leçon 1 sur osoyoo.com](https://osoyoo.com/fr/2021/02/20/sg90-servo-steering-robot-car-lesson-1-hardware-installation-and-servo-test/), qui détaille l'installation du matériel, le câblage et le test du servo SG90. La notice est fiable. La [partie 3 porte sur la prise en main et l'utilisation](/utilisation-osoyoo-sport-car-v1-arduino/).
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Suivez la <strong>leçon 1 OSOYOO</strong> (pas seulement la vidéo) : châssis, servos sur <strong>D9/D10</strong>, shield et capteurs câblés, puis IDE Arduino et alignement du servo avec <code>steering.ino</code>.</p>
+</div><div class="ans-i"><img src="/images/blog/osoyoo-sport-car-v1-assemblage/voiture-cablee-osoyoo-sport-car-v1.webp" alt="OSOYOO Sport Car V1.0 câblée" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 Le 12 novembre 2026, la fiche [OSOYOO Sport Car V1.0](https://www.amazon.fr/dp/B098T6527G?tag=manuso06-21) sur Amazon.fr affichait **76,10 €** (lien affilié). Le prix visible sur la fiche au moment de l'achat fait foi. Le kit est également disponible sur la <a href="https://osoyoo.store/products/arduino-robot-smart-car-servo-steering-diy-kit" rel="sponsored noopener" target="_blank">boutique officielle OSOYOO</a> (lien direct, non affilié).
 
@@ -110,6 +124,11 @@ La leçon 1 ne s'arrête pas au câblage : elle enchaîne sur l'installation de 
 Poursuivre avec la [partie 3 : prise en main et utilisation](/utilisation-osoyoo-sport-car-v1-arduino/).
 
 Pour le contenu de la boîte et le programme des six leçons, voir l'[unboxing de l'OSOYOO Sport Car V1.0](/unboxing-osoyoo-sport-car-v1-arduino/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="brand"><b>OSOYOO</b></div><div><h3 class="pname">Sport Car V1.0</h3></div><a href="/go/az-fr-92cfb18f70/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/blog/osoyoo-sport-car-v1-assemblage/voiture-cablee-osoyoo-sport-car-v1.webp" alt="OSOYOO Sport Car" width="300" height="300" loading="lazy" decoding="async" data-nozoom /></a><div class="feat"><p>La leçon 1 en ligne vaut le détour : montage, câblage et test servo avant de passer aux six leçons de conduite.</p></div><div class="cmp-foot"><a class="cta v" href="/go/az-fr-92cfb18f70/" rel="sponsored nofollow noopener" target="_blank">Voir le kit sur Amazon</a></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Quelle notice suivre ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>La leçon 1 osoyoo.com : la vidéo seule ne liste pas les références de pièces.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Jeu aux roues avant ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Un peu de jeu au manchon métallique : trop serré bloque la rotation.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Broches des servos ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>MG90S sur D9, servo ultrason sur D10 selon la leçon 1.</p></div></details></div></section>
 
 <p style="margin:1rem 0;"><a href="https://www.amazon.fr/dp/B098T6527G?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank" class="btn btn-action"><strong>Voir le kit OSOYOO Sport Car sur Amazon →</strong></a> <small>(lien affilié)</small></p>
 <p style="margin:1rem 0;"><a href="https://osoyoo.store/products/arduino-robot-smart-car-servo-steering-diy-kit" rel="sponsored noopener" target="_blank" class="btn btn-action"><strong>Voir le kit sur la boutique officielle OSOYOO</strong></a> <small>(lien direct, non affilié)</small></p>

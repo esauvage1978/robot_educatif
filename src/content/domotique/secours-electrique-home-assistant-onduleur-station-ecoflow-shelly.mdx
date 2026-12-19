@@ -5,6 +5,7 @@ pubDate: 2026-10-26T00:00:00Z
 updatedDate: 2026-10-26T00:00:00Z
 category: "home-assistant"
 priority: 1
+heroImage: "/images/illustrations/secours-electrique-home-assistant-onduleur-station.webp"
 faqSchema:
   - question: "Combien consomment réellement une box domotique (Home Assistant / Homey) et une box fibre ?"
     answer: "L'ensemble complet (box Internet fibre + boîtier ONT + Raspberry Pi 5 sous Home Assistant avec SSD NVMe ou Homey Pro mini + dongle Zigbee) consomme en moyenne entre 18 W et 25 W en régime continu."
@@ -19,6 +20,13 @@ faqSchema:
 Lors d'une coupure de courant ou de la disjonction d'un différentiel en plein hiver, une maison connectée non secourue devient aveugle au pire moment : plus d'alerte smartphone car la **box fibre et son boîtier ONT** sont éteints, risque de **corruption de la base SQLite** sur le Raspberry Pi ou la box domotique, et perte du réseau **Zigbee / Thread**. Pourtant, l'ensemble du cœur domotique et réseau ne consomme que **18 à 25 W**.
 
 Dans ce tutoriel pas à pas, nous mesurons la consommation réelle de chaque équipement, nous calculons **l'autonomie réelle** (en tenant compte des pertes de conversion 230 V vs 12 V DC / USB-C PD), et nous mettons en place une **détection de coupure secteur avec un module Shelly** pour alerter votre téléphone et déclencher une **extinction propre** de Home Assistant ou Homey avant que la batterie ne soit vide.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Le cœur domotique + box ne consomme que <strong>18–25 W</strong> : privilégiez le <strong>DC/USB-C</strong>, une station EcoFlow en EPS, et une <strong>Shelly Plug S</strong> sur une prise non secourue pour détecter la coupure et arrêter proprement HA.</p>
+</div><div class="ans-i"><img src="/images/illustrations/secours-electrique-home-assistant-onduleur-station.webp" alt="Secours électrique domotique Home Assistant" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 ## Objectif
 
@@ -449,3 +457,9 @@ En complément des stations **EcoFlow / ALLPOWERS** citées plus haut, **Growatt
 - [Piloter un radiateur électrique (fil pilote ou contacteur) avec Shelly et Zigbee : schéma diode et délestage](/domotique/piloter-chauffage-electrique-fil-pilote-zigbee-shelly-home-assistant/)
 - [Automatiser sa porte de garage avec Homey Pro / Mini et Shelly](/domotique/ouvrir-porte-garage-smartphone-esp32-esphome/)
 - [Codes erreurs et dépannage Zigbee, Home Assistant et Shelly](/domotique/codes-erreurs-depannage-zigbee-home-assistant-shelly/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="brand"><b>Secours</b></div><div><h3 class="pname">Shelly Plug S Gen3</h3></div><div class="feat"><p>Une <a href="/go/aw-121790-040366de94/" rel="sponsored nofollow noopener">Shelly Plug S</a> sur le secteur amont détecte la coupure avant que la box sur batterie ne masque l’absence de 230 V.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Consommation réelle ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Environ 18 à 25 W pour box fibre + ONT + Home Assistant ou Homey et dongle Zigbee.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Perte onduleur 230 V ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>8–12 W d’autoconsommation ; le DC/USB-C rend mieux sur une petite charge.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">EPS EcoFlow et Pi 5 ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Oui en général ; River 3 ou mini-UPS DC réduit le risque de micro-coupure.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Détecter la coupure ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Shelly sur prise non secourée ou état secteur de la station / NUT.</p></div></details></div></section>

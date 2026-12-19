@@ -1,8 +1,15 @@
 ---
 title: "Carnet Todo en Python (2/6) — lire et écrire du JSON"
-description: "json.load et json.dump ; encoding utf-8 ; indent pour lisibilité ; fichier vide ou absent : état par défaut."
+description: "Carnet Todo Python (2/6) : lire et écrire taches.json avec json.load et json.dump, UTF-8, indent 2 et structure vide si le fichier manque."
 pubDate: 2026-03-29
 heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
+faqSchema:
+  - question: "Que faire si taches.json n'existe pas encore ?"
+    answer: "La fonction charger retourne une structure vide : prochain_id à 1 et liste taches vide, prête à recevoir des tâches."
+  - question: "Pourquoi utiliser ensure_ascii=False et indent=2 dans json.dump ?"
+    answer: "ensure_ascii=False garde les accents français dans le fichier ; indent=2 rend le JSON lisible à l'œil dans un éditeur de texte."
+  - question: "Comment gérer un JSON mal formé ?"
+    answer: "json.load lève JSONDecodeError : entourez avec try/except et repartez d'une base vide ou affichez un message clair à l'utilisateur."
 series: Carnet Todo
 seriesOrder: 2
 tags: ["Python", "Programmation", "Projet"]
@@ -18,6 +25,13 @@ categories:
   - "Projet"
 ---
 Le module **`json`** convertit entre **texte JSON** et **objets Python** (`dict`, `list`, `str`, `bool`, `int`, `float`, `None`).
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p><strong>json.load</strong> lit <code>taches.json</code> en UTF-8 ; si le fichier manque, retournez une structure vide. <strong>json.dump</strong> sauvegarde avec <code>ensure_ascii=False</code> et <code>indent=2</code>.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-carnet-todo-1-cahier-json.webp" alt="Carnet Todo Python et fichier JSON" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 ## 1. Charger
 
@@ -63,6 +77,11 @@ def sauvegarder(chemin: Path, data):
 ## Suite
 
 [Partie 3 — Modèle de données : ajouter une tâche, incrémenter l’id](/python-carnet-todo-3-modele-donnees/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Deux fonctions <code>charger</code> et <code>sauvegarder</code> suffisent pour toute la série Carnet Todo : testez-les avant d’ajouter le menu en partie 4.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Fichier absent ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Retournez prochain_id 1 et taches vide.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">ensure_ascii et indent ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Accents conservés et JSON indenté pour la lecture.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">JSON invalide ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Attrapez JSONDecodeError et repartez d’une base vide.</p></div></details></div></section>
 
 ## Amazon (partenaire)
 

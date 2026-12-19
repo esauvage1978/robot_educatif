@@ -1,15 +1,30 @@
 ---
 title: "Câblage ESP32 : GPIO, 3,3 V et pull-up"
-description: "Câbler un ESP32-C6 sans l’abîmer : 3,3 V, broches à éviter, pull-up, résistance LED, masse commune et test. Matériel, schéma GPIO, YAML ESPHome et Home Ass"
+description: "Câbler un ESP32-C6 sans l’abîmer : 3,3 V, broches à éviter, pull-up, résistance LED, masse commune et test ESPHome sur DevKitC-1."
 pubDate: 2026-10-30T00:00:00Z
 category: "esp32"
 products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 7
+heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
+faqSchema:
+  - question: "Peut-on brancher du 5 V directement sur une GPIO de l'ESP32-C6 ?"
+    answer: "Non : les GPIO sont en 3,3 V. Utilisez une alimentation 3,3 V compatible ou un convertisseur / diviseur de niveau pour un capteur 5 V."
+  - question: "Quelles broches éviter au démarrage sur le DevKitC-1 ?"
+    answer: "GPIO4, 5, 8, 9 et 15 servent au boot ou à la LED/bouton ; GPIO12/13 pour l'USB natif ; GPIO16/17 pour la console UART0."
+  - question: "Comment éviter qu'une entrée « flotte » dans ESPHome ?"
+    answer: "Activez INPUT_PULLUP sur la broche du bouton, avec antirebond delayed_on/off ; ajoutez un pull-up externe 10 kΩ si le câble est long."
 ---
 
 Câbler un ESP32, une petite carte électronique équipée du Wi-Fi, demande de respecter quelques règles simples, mais en ignorer une seule suffit à griller une broche ou à obtenir des mesures instables. Ce tutoriel rassemble les bases utiles aux [projets ESP32 du site](/domotique/projets-esp32-domotique/), avec l'ESP32-C6-DevKitC-1 comme carte de référence. Vous y apprendrez ce que sont les GPIO, les broches métalliques alignées sur le bord de la carte, comment choisir la bonne, et comment brancher en sécurité un bouton et une LED.
 
 **Résultat attendu :** savoir choisir une broche, brancher un bouton et une LED sans risque, et tester le montage avec ESPHome. **Durée :** 30 minutes. **Difficulté :** débutant.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>ESP32-C6 en <strong>3,3 V</strong> seulement : GPIO libres pour bouton/LED, évitez les broches de boot. Pull-up interne dans ESPHome, résistance ~330 Ω sur la LED, masse commune, test une brique à la fois.</p>
+</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="ESP32-C6 DevKitC" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 ## Règle n°1 : les broches fonctionnent en 3,3 V
 
@@ -94,5 +109,10 @@ Ces deux extraits n'ont pas été exécutés sur une carte pour cet article ; il
 | Composant chaud | Court-circuit ou mauvaise polarité | Débranchez immédiatement et revérifiez |
 
 Pour aller plus loin : [flasher une carte](/domotique/flasher-code-esp32-esphome/) et [mettre à jour sans câble](/domotique/mises-a-jour-ota-esphome/). Documentation officielle : [ESP32-C6-DevKitC-1, Espressif](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/user_guide.html).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Testez sur breadboard, une GPIO à la fois, avant d’enfermer la carte : c’est la meilleure assurance contre une broche de configuration grillée.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">5 V sur une GPIO ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Non — 3,3 V ou adaptation de niveau.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Broches à éviter ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>GPIO4–5, 8–9, 15, 12–13, 16–17 sur le DevKitC-1.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Entrée instable ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>INPUT_PULLUP et filtre antirebond dans ESPHome.</p></div></details></div></section>
 
 <small>Mis à jour le 30 octobre 2026. Vérifiez les numéros de broches de votre carte avant tout câblage.</small>
