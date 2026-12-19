@@ -1,56 +1,108 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "Best coding robot for a 14-year-old"
-description: "At 14, choose an open platform: Arduino C on a robot car, Python on a Raspberry Pi, or mBot2 if they still want a robot that works on day one."
-updated: "29 October 2026"
+title: "Best coding robot for a 14-year-old (2026)"
+description: "At 14, buy a reusable platform: Arduino C on a robot car, Python on a Raspberry Pi, or mBot2 if you want a robot that moves on day one. Dated prices and /go/ shop links."
+updated: "18 December 2026"
+heroImage: "/images/illustrations/robot-programmable-14-ans-ado.webp"
+faqSchema:
+  - question: "Is an arrow robot enough at 14?"
+    answer: "No — look for Arduino, Pi, or Python on a real board."
+  - question: "Does Raspberry Pi need extras?"
+    answer: "Yes: power supply and microSD; pick RAM for the project."
+  - question: "ELEGOO or mBot2?"
+    answer: "ELEGOO for wiring and C; mBot2 for a fast robot with Python later."
 ---
 
-Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. No price is shown: offers change, and a figure copied from a French shop would not be a checked price in the UK, the US or Canada. Open the link for your shop, then confirm today's price, the exact kit name and delivery.
+Some links are affiliate links. We may earn a commission at no extra cost to you. Prices below come from a dated Amazon check — always confirm today’s price, exact kit name and delivery in your shop.
 
-**At 14, buy a platform they can reuse, not a closed toy.** In England this is often Year 9; in the US, 9th grade. The interesting projects are concrete: a robot that follows a line with its own code, a camera car, a small weather station, a Python script that talks to a sensor. Arrow remotes and picture cards are the wrong gift. So is a bare electronics assortment if they have never finished a tutorial.
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">The answer in 30 seconds</h2>
+<p><strong>Wiring &amp; C:</strong> ELEGOO Smart Robot Car V4.0. <strong>Computer &amp; Python:</strong> Raspberry Pi 5 (+ PSU &amp; SD). <strong>Robot first, then code:</strong> mBot2.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/robot-programmable-14-ans-ado.webp" alt="" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
 
-A 14-year-old can search a tutorial, stay stuck for half an hour, and read documentation in English. That last point matters: a lot of the good Arduino and Raspberry Pi material is not translated. Motivation comes from a project they chose, more than from a worksheet.
+<section class="gt-points">
+<h2 id="points">What to check at age 14</h2>
+<ul>
+<li><strong>Echte Programmiersprache:</strong> Blöcke reichen noch; ab 14 C oder Python.</li>
+<li><strong>Autonomie:</strong> Teens debuggen allein halbe Stunden.</li>
+<li><strong>Bildschirm:</strong> IDE und Dokumentation auf Englisch einplanen.</li>
+<li><strong>Budget voll:</strong> Netzteil, SD, Sensoren extra kalkulieren.</li>
+<li><strong>Listings lesen:</strong> Kit-Name, Altersangabe, Lieferumfang am Bestelltag prüfen.</li>
+</ul>
+</section>
 
-This guide is too technical under 12. If they are 12 and new to coding, start with the [12-year guide](/en/best-robot-for-a-12-year-old/).
+## Why age matters here
 
-## What to look for
+At 14 you buy a reusable platform. Arrow toys drop away; Arduino, Linux or Python on real hardware stays. 
 
-Prefer Arduino, Raspberry Pi or a board with a real Python path (mBot2's CyberPi). You get spare parts, tutorials and a language that exists outside the toy. The languages worth aiming at are Python, C/C++ on Arduino, and JavaScript only if they already care about the web.
+## Three robots compared
 
-Budget for more than the box. A kit is the start. Extra sensors, a proper power supply and a book or a course are separate purchases. Check those prices on the day; do not add a converted euro figure and call it a local total.
+<article class="product-box">
+<div class="product-badge">ELEGOO</div>
+<h3 class="product-title">Smart Robot Car V4.0</h3>
+<p class="product-desc">UNO, Kamera, Linie, Hindernis — laut Hersteller 13+.</p>
+<div class="product-stage"><a href="/go/az-gb-12f952c46c/"><img src="/images/products/elegoo-robot-car.webp" alt="ELEGOO car" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Echtes Arduino</li><li>Anleitung inkl.</li><li>Erweiterbar</li></ul>
+<div class="cons"><h4>Main drawback</h4><ul><li>Netzteil, Zeit und ruhige Einrichtung nötig.</li></ul></div>
+<div class="product-price">
+<span class="product-price-value">70.99 £</span>
+<span class="product-price-kicker">Amazon</span>
+<span class="product-price-date">Checked on 18/12/2026 06:25</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-gb-12f952c46c/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">UK</a><a class="cta amazon" href="/go/az-us-012c4a655c/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">US</a><a class="cta amazon" href="/go/az-ca-227ce2c15b/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">CA</a></div>
+</article>
+<article class="product-box">
+<div class="product-badge">Raspberry Pi</div>
+<h3 class="product-title">Raspberry Pi 5 (4 GB)</h3>
+<p class="product-desc">Linux-PC für Python, Kamera, Hausprojekte.</p>
+<div class="product-stage"><a href="/go/az-gb-02b633bd53/"><img src="/images/products/raspberry-pi-5-4gb.webp" alt="Pi 5" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Riesige Community</li><li>Python nativ</li><li>Viele HATs</li></ul>
+<div class="cons"><h4>Main drawback</h4><ul><li>SD-Karte und 5-V-Netzteil separat.</li></ul></div>
+<div class="product-price"><span class="when rxm-noprice">UK — Checked on 18/12/2026 06:25</span></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-gb-02b633bd53/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">UK</a><a class="cta amazon" href="/go/az-us-19d260b107/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">US</a><a class="cta amazon" href="/go/az-ca-0e3e7b567d/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">CA</a></div>
+</article>
+<article class="product-box">
+<div class="product-badge">Makeblock</div>
+<h3 class="product-title">mBot2</h3>
+<p class="product-desc">CyberPi, WLAN, Blöcke und Python.</p>
+<div class="product-stage"><a href="/go/az-gb-3785d993b5/"><img src="/images/products/mbot2.webp" alt="mBot2" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Fährt schnell</li><li>Display</li><li>Schul-tauglich</li></ul>
+<div class="cons"><h4>Main drawback</h4><ul><li>Weniger frei als ein Pi — dafür geführt.</li></ul></div>
+<div class="product-price">
+<span class="product-price-value">114.93 £</span>
+<span class="product-price-kicker">Amazon</span>
+<span class="product-price-date">Checked on 18/12/2026 06:25</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-gb-3785d993b5/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">UK</a><a class="cta amazon" href="/go/az-us-281c7ed585/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">US</a><a class="cta amazon" href="/go/az-ca-03678a1e5d/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">CA</a></div>
+</article>
 
-## Three ways in
+## Comparison table at a glance
 
-| Path | First purchase | Language | Who it suits |
-|---|---|---|---|
-| Arduino robot | ELEGOO Smart Robot Car V4.0 | C/C++ | Wants wires, motors and a car that they coded |
-| Linux computer | Raspberry Pi 5, plus power and storage | Python | Wants computing, cameras, home projects |
-| Robot that already runs Python | mBot2 | Blocks, then Python | Wants a robot moving this week, then real code |
+<div class="tableau empile"><table>
+<thead><tr><th scope="col">Modell</th><th scope="col">Alter</th><th scope="col">Code</th><th scope="col">Stärke</th><th scope="col">Link</th></tr></thead>
+<tbody>
+<tr><td>ELEGOO V4.0</td><td>13+</td><td>C / Arduino</td><td>Robot auto</td><td><a href="/go/az-gb-12f952c46c/" rel="sponsored nofollow">/go/</a></td></tr><tr><td>Raspberry Pi 5</td><td>12+</td><td>Python</td><td>Voller PC</td><td><a href="/go/az-gb-02b633bd53/" rel="sponsored nofollow">/go/</a></td></tr><tr><td>mBot2</td><td>10–16</td><td>Blöcke → Python</td><td>Roboter ready</td><td><a href="/go/az-gb-3785d993b5/" rel="sponsored nofollow">/go/</a></td></tr>
+</tbody>
+</table></div>
 
-**ELEGOO Smart Robot Car Kit V4.0** matches the maker's 13+ rating at this age. Arduino UNO, camera, line following, obstacle sensing, a manual, no soldering on the stock build. Official page: [ELEGOO V4.0](https://www.elegoo.com/products/elegoo-smart-robot-car-kit-v-4-0). How we compare Arduino kits: [Arduino robot kit](/en/arduino-robot-kit-for-kids/). [Search on Amazon.com](https://www.amazon.com/dp/B07474MMB5?tag=roboteducatif-20).
+## Common buying mistakes
 
-**Raspberry Pi 5** is the computer. Pick the RAM for the workload: [which RAM](/en/raspberry-pi-5-which-ram/), and [Pi 3 vs 4 vs 5](/en/raspberry-pi-3-vs-4-vs-5/) if a cheaper older board is on the table. Add an official-style power supply and a microSD card, or the board does not boot. A robot chassis is a second project. [Amazon.com](https://www.amazon.com/dp/B0CK3L9WD3?tag=roboteducatif-20) · [Amazon.com](https://www.amazon.com/dp/B0CK3L9WD3?tag=roboteducatif-20) · [Amazon.ca](https://www.amazon.ca/dp/B0CK3L9WD3?tag=roboteducat03-20). Read the seller: search results mix official boards, kits and unofficial listings.
-
-**mBot2** is the shortcut when they want a robot before they want a toolchain. CyberPi, blocks and Python, Wi-Fi, colour screen. Official page: [mBot2](https://www.makeblock.com/pages/mbot2-coding-robot). [mBot vs mBot2](/en/mbot-vs-mbot2/). Product page already used on this site: [Amazon.com](https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20).
-
-## A simple decision
-
-They like building circuits: ELEGOO. They like computers and will accept that a robot comes later: Raspberry Pi 5. They want something that drives across the table this weekend, then a path into Python: mBot2.
-
-## How to know it works
-
-ELEGOO: one example sketch from the manual moves the car, and they can change a speed value. Pi: they boot to the desktop and run a Python file they edited. mBot2: a block program and a short Python example both move the robot. If none of that happens, stop buying more parts and fix the first setup.
+Zu kleines Spielzeug kaufen oder umgekehrt einen Lötkolben ohne Begleitung.
 
 ## What comes next
 
-The [10-year guide](/en/best-robot-for-a-10-year-old/) if the teenager is newer to coding than their age suggests. The [overview](/en/best-programmable-robot-for-kids/) if you are choosing between several children.
+Erste Skripte dokumentieren, ein Modul nach dem anderen testen, erst dann Zubehör nachkaufen.
 
-## Questions parents ask
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>ELEGOO wenn Schaltung zählt, Pi wenn der Computer das Ziel ist, mBot2 wenn der Tisch-Roboter motiviert.</p>
+</section>
 
-### Is a drone or a robot arm a better 14th-birthday gift?
+<section class="gt-faq">
+<h2 id="gt-faq-title">Questions parents ask</h2>
+<details class="gt-fold gt-fold--faq"><summary>Is an arrow robot enough at 14?</summary><p>No — look for Arduino, Pi, or Python on a real board.</p></details><details class="gt-fold gt-fold--faq"><summary>Does Raspberry Pi need extras?</summary><p>Yes: power supply and microSD; pick RAM for the project.</p></details><details class="gt-fold gt-fold--faq"><summary>ELEGOO or mBot2?</summary><p>ELEGOO for wiring and C; mBot2 for a fast robot with Python later.</p></details>
+</section>
 
-Only after one of the three paths above is going well. A drone adds safety rules and a higher chance of a crash before the first program works.
-
-### Do they need to solder?
-
-Not for these three starter kits. Soldering is a later skill, with supervision, when a project actually needs it.
