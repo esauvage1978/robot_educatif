@@ -19,14 +19,22 @@ categories:
   - "Projet"
 heroImage: ../../assets/blog-heroes/hero-scratch-mblock.webp
 ---
-**Réponse directe** — Chaque navire occupe des cases contiguës **horizontalement** ou **verticalement**. Avant d’écrire `#` sur la grille, testez toutes les cases avec `cases_libres`. Mémorisez les coordonnées dans une liste `flotte` pour la partie 4 (tirs).
-
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p>Placer les 5 navires sans chevauchement : cases_libres, orientation H/V, saisie clavier ou tirage aléatoire. Chapitre 3 du projet Python.</p>
+<p>Chaque navire occupe des cases <strong>contiguës</strong> en <strong>H</strong> ou <strong>V</strong>. Avant d’écrire <code>#</code>, validez avec <code>cases_libres</code> ; stockez les coordonnées dans <code>flotte</code> pour les tirs du chapitre 4.</p>
 </div><div class="ans-i"><img src="/images/illustrations/python-bataille-navale-3-placement-bateaux.webp" alt="Bataille navale en Python (3/6) — placement des navires" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier</h2>
+<ul>
+<li>17 cases au total — 5 navires de tailles 5, 4, 3, 3, 2</li>
+<li>Pas de chevauchement : retester chaque case avant <code>NAVIRE</code></li>
+<li>Mode manuel ou <code>random</code> : les deux passent par la même fonction de validation</li>
+</ul>
+</section>
+
 Ce chapitre fait partie du [projet Bataille navale en Python](/programmation/bataille-navale/) (série 6 parties). Vous savez déjà [créer et afficher une grille](/python-bataille-navale-2-grille-et-affichage/). Il reste à **poser les navires** sur la grille défense.
 
 ![Exemple de grille 10×10 avec navires placés au hasard](/images/blog/lot15/pendu-console-exemple.png)
@@ -285,7 +293,7 @@ if __name__ == "__main__":
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Objectif du chapitre</h3><p class="gt-point__text">Lisez le script complet en fin d’article avant de modifier votre copie.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Tester tôt</h3><p class="gt-point__text">Exécutez le fichier après chaque section pour voir la sortie console.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Série</h3><p class="gt-point__text">Gardez les noms de variables identiques au chapitre suivant.</p></div>
 </div>
 </section>
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Bataille navale en Python (3/6) </strong> — validez le script du chapitre, puis enchaînez avec la partie suivante du parcours.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><p>Flotte posée et liste <code>flotte</code> remplie : passez aux <a href="/python-bataille-navale-4-tirs-et-marques/">tirs et marques</a> en réutilisant exactement les mêmes coordonnées.</p></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
 <div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Prérequis ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Python 3.10+ et les leçons du parcours indiquées en tête d’article.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Combien de temps ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Comptez 30 à 45 minutes pour lire, coder et tester le script du chapitre.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Et la suite ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Suivez le lien « Suite » ou « Next » en fin d’article — chaque chapitre s’appuie sur le précédent.</p></div></details></div></section>

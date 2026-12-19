@@ -38,13 +38,13 @@ faqSchema:
 <figure class="gt-answer__media"><img src="/images/illustrations/le-robot-tale-bot-de-chez-matatalab-questions-reponses.webp" alt="Robot Tale-Bot Pro Matatalab, jouet éducatif programmable" width="960" height="540" loading="lazy" decoding="async" /></figure>
 </section>
 
-<section class="gt-points">
-<h2 id="points-a-verifier">Points à vérifier avant l'achat</h2>
-<ul>
-<li>Mise à jour firmware : batterie pleine, app Matatalab (vérifiez Android du moment)</li>
-<li>Planche 11 langues : la ranger avec la boîte</li>
-<li>Pas un mBot : robot sans écran pour 3–6 ans environ</li>
-</ul>
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Points à vérifier avant l'achat</h2>
+<div class="gt-points__grid">
+<div class="gt-point"><h3>Âge</h3><p>3–6 ans sans lecture : boutons sur le robot, pas de tablette obligatoire pour jouer.</p></div>
+<div class="gt-point"><h3>Firmware</h3><p>Mise à jour via app Matatalab : batterie pleine et modèle iOS/Android supporté.</p></div>
+<div class="gt-point"><h3>Confusion mBot</h3><p>Ce n’est pas un Makeblock : repères spatiaux et oral, pas mBlock sur PC.</p></div>
+</div>
 </section>
 
 <article class="cmp-c">
@@ -53,9 +53,7 @@ faqSchema:
 <p><a href="/go/az-fr-5baf9d0011/" rel="sponsored nofollow noopener">Tale-Bot Pro sur Amazon.fr</a> — vérifier cartes et accessoires sur la fiche.</p>
 </article>
 
-<p>Le robot Tale-bot pro de chez <a href="/marque-matatalab/">Matatalab</a> est un outil éducatif amusant et interactif qui permet aux enfants de découvrir le monde de la robotique et de la programmation <strong>sans écran sur le robot</strong>. Cet article regroupe les questions que nous recevons le plus souvent en 2026.</p>
-
-<p>Les recherches du type <strong>« robot tale bot »</strong> (avec ou sans tiret, ou « Tale Bot ») désignent en général <strong>ce</strong> robot programmable sans écran, et non les robots Makeblock du type <strong>mBot</strong>. Pour une présentation complète, lisez <a href="/le-robot-tale-bot-de-chez-matatalab-un-outil-educatif-pour-enfants/">notre article Tale-Bot</a> et le <a href="/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab/">déballage</a>.</p>
+<p>Cette FAQ regroupe les questions parent / enseignant les plus fréquentes en 2026. Pour le tour d’horizon produit, voir l’<a href="/le-robot-tale-bot-de-chez-matatalab-un-outil-educatif-pour-enfants/">article Tale-Bot</a> et le <a href="/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab/">déballage</a>.</p>
 
 <h2 id="positionnement">Tale-Bot, mBot ou autre ?</h2>
 

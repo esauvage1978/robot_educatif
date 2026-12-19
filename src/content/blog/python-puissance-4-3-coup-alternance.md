@@ -33,7 +33,14 @@ Après [jouer_colonne](/python-puissance-4-2-affichage-gravite/) (chapitre 2), o
 <p><code>demander_colonne</code> lit une colonne 1–7 ; après un coup réussi dans <code>jouer_colonne</code>, basculez <code>joueur = J2 if joueur == J1 else J1</code> — pas de changement si colonne pleine.</p>
 </div><div class="ans-i"><img src="/images/illustrations/python-puissance-4-3-coup-alternance.webp" alt="Puissance 4 : alternance des joueurs" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
-<section class="gt-points"><h2 id="gt-points-title">Les points à vérifier</h2><ul><li>ValueError sur saisie non numérique</li><li>Alternance seulement si jouer_colonne True</li><li>Victoire en partie 4</li></ul></section>
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier</h2>
+<div class="gt-points__grid">
+<div class="gt-point"><h3>Saisie</h3><p>Colonnes humaines 1–7 converties en index 0–6 avec validation.</p></div>
+<div class="gt-point"><h3>Tour</h3><p>Changez de joueur seulement si <code>jouer_colonne</code> a renvoyé <code>True</code>.</p></div>
+<div class="gt-point"><h3>Suite</h3><p>Pas encore de victoire : quatre alignés au <a href="/python-puissance-4-4-quatre-alignes/">chapitre 4</a>.</p></div>
+</div>
+</section>
 
 
 <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/programmation/">Programmation</a> · <a href="/programmation/puissance-4/">Puissance 4</a> · Partie 3/6</nav>

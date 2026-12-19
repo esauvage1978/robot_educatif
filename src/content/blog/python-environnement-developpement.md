@@ -28,17 +28,18 @@ faqSchema:
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p><strong>Python : environnement de développement (Win, Mac, Linux)</strong> — Installer Python gratuitement, choisir un éditeur adapté sur PC et coder sur mobile : VS Code, Thonny, Pydroid 3.</p>
+<p>Installez <strong>Python 3</strong> depuis python.org (cochez <strong>Add to PATH</strong> sous Windows), ouvrez un éditeur <strong>VS Code</strong> ou <strong>Thonny</strong>, puis vérifiez <code>python --version</code>. Sur mobile, <strong>Pydroid 3</strong> permet de pratiquer hors PC.</p>
 </div><div class="ans-i"><img src="/images/illustrations/python-environnement-developpement.webp" alt="Python : environnement de développement (Win, Mac, Linux)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Points à vérifier avant de continuer</h2>
-<ul>
-<li>Relire les prérequis du tutoriel</li>
-<li>Tester sur une petite version avant le projet complet</li>
-<li>Garder une sauvegarde de vos fichiers</li>
-</ul>
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant d’installer</h2>
+<p class="gt-section-intro">Parcours Python (1/6) : trois contrôles qui évitent les « python introuvable ».</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">PATH Windows</h3><p class="gt-point__text">Cochez <strong>Add python.exe to PATH</strong> dans l’installateur officiel.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Version</h3><p class="gt-point__text">Visez Python <strong>3.10+</strong> pour coller aux tutoriels du site.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Éditeur</h3><p class="gt-point__text">VS Code + extension Python, ou Thonny tout-en-un pour débuter sans configurer.</p></div>
+</div>
 </section>
 
 Bien choisir ton **environnement** dès le début évite la frustration : interpréteur à jour, éditeur lisible, et sur mobile une appli qui gère vraiment Python 3.

@@ -35,7 +35,7 @@ faqSchema:
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant d'acheter</h2>
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant de tester</h2>
 <p class="gt-section-intro">Avant d'ajouter des tests à votre projet Python, ces trois contrôles évitent les mauvaises surprises.</p>
 <div class="gt-points__grid">
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">pytest</h3><p class="gt-point__text">Installer pytest dans un venv dédié au projet.</p></div>
@@ -44,18 +44,8 @@ faqSchema:
 </div>
 </section>
 
-<section class="gt-products" aria-labelledby="gt-products-title">
-<h2 id="gt-products-title" class="gt-h2">Le produit testé en un coup d'œil</h2>
-<div class="rx"><div class="cmp"><article class="cmp-c v">
-<div class="brand"><b>Python</b></div>
-<div><h3 class="pname">Tests & qualité</h3></div>
-<div class="cmp-body">
-<a href="https://docs.pytest.org/" rel="noopener" target="_blank"><img src="/images/blog-heroes/hero-scratch-mblock.webp" alt="Tests & qualité" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>pytest simple</li><li>unittest intégré</li><li>Ruff rapide</li></ul><p><strong>−</strong></p><ul><li>Courbe pytest fixtures</li><li>assert désactivé avec -O</li><li>CI à configurer</li></ul><p><strong>Principal défaut :</strong> Sans habitude de tests, les régressions reviennent vite sur les projets agenda.</p></div>
-</div>
-<div class="cmp-foot"><span class="when">Relevé le 29 mars 2026</span><a class="cta v" href="https://docs.pytest.org/" rel="noopener" target="_blank">Site officiel</a> </div>
-</article></div></div>
-</section>
+<p><strong>Stack conseillée :</strong> <code>pytest</code> pour les suites neuves, <code>unittest</code> si vous restez 100 % bibliothèque standard, <code>ruff</code> en analyse statique sur les mêmes dossiers que les tests. Documentation : <a href="https://docs.pytest.org/" rel="noopener" target="_blank">docs.pytest.org</a>.</p>
+
 On distingue souvent les **tests unitaires** (une unité isolée, souvent une fonction ou une classe avec dépendances simulées), les **tests d’intégration** (plusieurs composants ensemble), et les **tests bout-en-bout** (application réelle). Ce cours se concentre sur les **bases** des tests unitaires et sur l’**analyse statique** (linters), complémentaire : le linter trouve du code **suspect** sans l’exécuter ; les tests vérifient la **logique** avec des exemples.
 
 ## 1. `assert` : garde-fou rapide
