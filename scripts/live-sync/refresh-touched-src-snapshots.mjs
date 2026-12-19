@@ -21,7 +21,18 @@ if (!dist || !fs.existsSync(dist)) {
 	process.exit(1);
 }
 
-const fullSet = new Set(JSON.parse(fs.readFileSync(manifestPath, 'utf8')).fullDocumentPaths || []);
+const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+const fullDir = path.join(ROOT, 'src/content/live-import/full');
+const fromDisk = fs.existsSync(fullDir)
+	? fs
+			.readdirSync(fullDir)
+			.filter((f) => f.endsWith('.html.gz'))
+			.map((f) => {
+				const fl = f.slice(0, -'.html.gz'.length);
+				return fl === 'home' ? '/' : `/${fl.replace(/__/g, '/')}/`;
+			})
+	: [];
+const fullSet = new Set([...(manifest.fullDocumentPaths || []), ...fromDisk]);
 
 function gitChangedFiles() {
 	const paths = ['src/content/blog', 'src/pages', 'src/content/domotique'];
