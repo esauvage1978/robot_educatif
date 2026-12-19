@@ -8,10 +8,17 @@ faqSchema:
     answer: "Catch the type you know how to handle, such as ValueError when int() cannot convert the text. Avoid a bare except:, which would hide any error and make debugging harder. You can chain except ValueError: and except ZeroDivisionError: for different messages."
   - question: "How do I read a Python traceback?"
     answer: "Read from the bottom upward. The last line gives the error type and a short text. Just above it, the caret ^ often points at the part of the line that failed. Walk back up to see which file and which function chained the calls."
+heroImage: "/images/illustrations/python-erreurs-debogage.webp"
 ---
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Python errors: read a traceback, isolate the failing case with try and except, then debug without hiding the cause. Twenty corrected exercises.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-erreurs-debogage.webp" alt="Python: errors, exceptions and debugging" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 A **bug** is unwanted behavior; an **exception** is the mechanism by which Python **stops** a line that fails and shows a **traceback**. Knowing how to **read** that message and **wrap** fragile spots with `try` / `except` makes programs more **robust** — as with missing [files](/en/python-text-files/) or **`int(input())`** receiving invalid text.
 
 ## 1. Common errors at the start
@@ -374,6 +381,20 @@ except ZeroDivisionError:
 ## Next in the track
 
 The [higher-or-lower mini-game](/en/python-mini-terminal-game/) brings together loops, `input`, `random` and a clean `try` / `except` on the input.
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Key takeaways</h2>
+<p class="gt-section-intro">Three checkpoints for this lesson.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Chapter goal</h3><p class="gt-point__text">Run the downloadable script at the bottom before refactoring your copy.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Test early</h3><p class="gt-point__text">Execute after each section and compare terminal output.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Series order</h3><p class="gt-point__text">Keep variable names aligned with the next chapter.</p></div>
+</div>
+</section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Chapter done</strong> when the script runs cleanly — open the next link in the series.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
+<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Which exception should I catch?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Catch the type you know how to handle, such as ValueError when int() cannot convert the text. Avoid a bare except:, which would hide any error and make debugging harder. You can chain except ValueError: and except ZeroDivisionError: for different messages.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">How do I read a Python traceback?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Read from the bottom upward. The last line gives the error type and a short text. Just above it, the caret ^ often points at the part of the line that failed. Walk back up to see which file and which function chained the calls.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">FAQ 3</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Catch the type you know how to handle, such as ValueError when int() cannot convert the text. Avoid a bare except:, which would hide any error and make debugging harder. You can chain except ValueError: and except ZeroDivisionError: for different messages.</p></div></details></div></section>
+
+
 
 ## Amazon (affiliate)
 

@@ -6,10 +6,18 @@ updatedDate: 2026-12-04T00:00:00Z
 category: "esp32"
 products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 9
+heroImage: "/images/illustrations/projets-esp32-domotique.webp"
 ---
 
 import ProductBox from '../../components/ProductBox.astro';
 import Esp32ProjectsHubGrid from '../../components/Esp32ProjectsHubGrid.astro';
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p><strong>ESPHome + ESP32</strong> : commencez par un capteur USB (température), validez l’entité dans Home Assistant, puis seulement un relais ou la présence mmWave.</p>
+</div><div class="ans-i"><img src="/images/illustrations/projets-esp32-domotique.webp" alt="Projets ESP32 pour la domotique avec ESPHome (2026)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 Un **ESP32 flashé avec ESPHome** est une petite carte électronique équipée du Wi-Fi (l'ESP32) à laquelle ESPHome, un logiciel qui prépare son programme à partir d'un simple fichier de configuration, donne un rôle précis. Selon ce que vous lui branchez, elle devient un capteur, un relais, un détecteur ou une lumière visible dans Home Assistant, le logiciel libre qui réunit vos appareils connectés. Chacun des projets ci-dessous a sa propre page : matériel avec quantités, schéma de câblage, fichier YAML complet, étapes avec vérification, intégration Home Assistant et dépannage. Si vous débutez, commencez par un projet de niveau Débutant et lisez d'abord les quatre guides de base, qui expliquent les mots et les gestes communs à tous les montages.
 
@@ -135,3 +143,34 @@ Avec un chargeur USB 5 V de qualité (1 A suffit généralement pour un capteur)
 Les liens Amazon et Shelly de cette page sont des liens affiliés : le site peut percevoir une commission sans surcoût pour vous.
 
 <small>Mis à jour le 3 décembre 2026.</small>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Points clés</h2>
+<p class="gt-section-intro">Trois repères avant de passer à la suite.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Alimentation USB</h3><p class="gt-point__text">Prototype sur 5 V USB avant tout travail sur le 230 V.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">YAML ESPHome</h3><p class="gt-point__text">Peu de C : configuration et flashing ESPHome.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Un projet à la fois</h3><p class="gt-point__text">Un nœud stable avant d’en empiler dix sur le Wi-Fi.</p></div>
+</div>
+</section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Commencez par le capteur température</strong>, validez l’entité dans Home Assistant, puis seulement un relais ou la porte de garage — un nœud stable avant d’en déployer dix.</p></div></article></div>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">FAQ (accordéon)</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Faut-il savoir programmer ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Non : ESPHome se configure en YAML ; reprenez les YAML complets de chaque fiche projet.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Sans internet ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Oui sur le LAN : l’ESP32 parle à Home Assistant en local ; internet sert surtout aux mises à jour.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">ESP32 ou Zigbee ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>ESP32 pour capteurs alimentés et GPIO custom ; Zigbee pour piles et maillage si vous avez déjà un coordinateur.</p></div>
+</details>
+</div>
+</section>
+

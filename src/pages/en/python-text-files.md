@@ -8,6 +8,7 @@ faqSchema:
     answer: "Use with open(path, \"r\", encoding=\"utf-8\") as f, then read() or a loop over the file. The with block closes the file even if an error happens."
   - question: "What is the difference between modes w and a?"
     answer: "Mode w recreates the file and drops the previous contents. Mode a appends at the end and leaves what is already there."
+heroImage: "/images/illustrations/python-fichiers-texte.webp"
 ---
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
@@ -16,6 +17,12 @@ Some links on this page are affiliate links. The button opens Amazon so you can 
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/programmation/python/">Python course</a> · Lesson 8 — files</nav>
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Read and write a text file in Python with open, with, modes r, w, and a, and UTF-8. Twenty corrected exercises so you can practice on real files.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-fichiers-texte.webp" alt="Python: reading and writing text files" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 This lesson is part of the [beginner Python course](/programmation/python/) (variables, loops, lists, functions). Prerequisite: [lists and strings](/en/python-lists-and-strings/). Next: [errors and debugging](/en/python-errors-and-debugging/).
 
 ![Sample text file open in an editor — teaching illustration](/images/illustrations/python-fichiers-texte.webp)
@@ -315,6 +322,20 @@ with open("resume.txt", "w", encoding="utf-8") as f:
 ## Next in the course
 
 Handling **errors** cleanly ([lesson 9](/en/python-errors-and-debugging/)) keeps your program from crashing hard if a file is missing or a number conversion fails. Next project in the same series: [Todo notebook](/programmation/carnet-todo/) or [Battleship](/programmation/bataille-navale/).
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Key takeaways</h2>
+<p class="gt-section-intro">Three checkpoints for this lesson.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Chapter goal</h3><p class="gt-point__text">Run the downloadable script at the bottom before refactoring your copy.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Test early</h3><p class="gt-point__text">Execute after each section and compare terminal output.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Series order</h3><p class="gt-point__text">Keep variable names aligned with the next chapter.</p></div>
+</div>
+</section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Chapter done</strong> when the script runs cleanly — open the next link in the series.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
+<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">How do you open a text file in Python?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Use with open(path, \"r\", encoding=\"utf-8\") as f, then read() or a loop over the file. The with block closes the file even if an error happens.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">What is the difference between modes w and a?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Mode w recreates the file and drops the previous contents. Mode a appends at the end and leaves what is already there.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">FAQ 3</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Use with open(path, \"r\", encoding=\"utf-8\") as f, then read() or a loop over the file. The with block closes the file even if an error happens.</p></div></details></div></section>
+
+
 
 ## Amazon
 

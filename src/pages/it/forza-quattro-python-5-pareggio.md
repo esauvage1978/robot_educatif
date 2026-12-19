@@ -3,10 +3,24 @@ layout: ../../layouts/ItPost.astro
 title: "Forza Quattro in Python, capitolo 5: il pareggio"
 description: "Chiudere la partita con quattro in fila o con il tavoliere pieno. Controllare la vittoria prima del pareggio."
 updated: "11 November 2026"
+faqSchema:
+  - question: "Prerequisiti?"
+    answer: "Python 3.10+ e i capitoli collegati in testa."
+  - question: "Quanto tempo?"
+    answer: "30–45 minuti per leggere ed eseguire lo script."
+  - question: "E dopo?"
+    answer: "Seguire il link al capitolo successivo in fondo."
+heroImage: "/images/illustrations/python-puissance-4-5-match-nul.webp"
 ---
 
 Il file da scaricare è lo stesso della pagina francese, quindi i messaggi restano in francese.
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p><strong>Test win before draw.</strong> After each legal move: if four in a row, stop; else if the board is full, declare a draw; otherwise switch players.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-puissance-4-5-match-nul.webp" alt="Forza Quattro in Python, capitolo 5: il pareggio" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 Una partita finisce in due modi. Qualcuno ha quattro in fila, oppure il tavoliere è pieno e nessuno li ha. Il tavoliere contiene 42 pedine. Se tutte e 42 sono state giocate senza una vittoria, la partita è un pareggio.
 
 L’ordine dei controlli è il senso di questo capitolo. Dopo una caduta riuscita:
@@ -154,4 +168,16 @@ if __name__ == "__main__":
 ## Dopo
 
 [Capitolo 6 — partita completa e avversario casuale](/it/forza-quattro-python-6-partita-completa/).
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Punti chiave</h2>
+<p class="gt-section-intro">Tre punti da tenere a mente in questo capitolo.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Check order</h3><p class="gt-point__text">Win test before full-board test — the last token can win.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">42 cases</h3><p class="gt-point__text">Un plateau plein sans quatre alignés = nul.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Messages FR</h3><p class="gt-point__text">Le fichier téléchargeable garde les textes français ; la logique reste la même.</p></div>
+</div>
+</section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Capitolo ok</strong> quando lo script gira senza errori — passate al link successivo.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2>
+<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Prerequisiti?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Python 3.10+ e i capitoli collegati in testa.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Quanto tempo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>30–45 minuti per leggere ed eseguire lo script.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">E dopo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Seguire il link al capitolo successivo in fondo.</p></div></details></div></section>
 

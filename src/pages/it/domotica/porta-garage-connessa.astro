@@ -11,6 +11,21 @@ const useCase = USE_CASES.find((u) => u.id === 'garage-porte-smartphone');
 const articlePath = GARAGE_DOOR_PATHS.it;
 const pubDate = new Date('2026-10-29T00:00:00Z');
 const articleUrl = `https://robot-educatif.info${articlePath}`;
+const heroImg = '/images/domotique/porte-garage-nodon-homey/nodon-sin-4-1-20-produit.webp';
+const faqSchema = [
+	{
+		question: 'Serve un nuovo motore?',
+		answer: 'Di solito no — un modulo a contatto pulito in parallelo al pulsante a muro basta in molte installazioni, nel rispetto delle norme locali.',
+	},
+	{
+		question: 'ESP32 o relè Zigbee?',
+		answer: 'ESP32 + ESPHome per Wi-Fi e logica personalizzata; Zigbee o Shelly se avete già una mesh o un relè certificato.',
+	},
+	{
+		question: 'Aprire da remoto è sicuro?',
+		answer: 'Feedback di stato, notifiche e accesso autenticato a Home Assistant — mai webhook pubblici non protetti.',
+	},
+];
 ---
 
 <DomotiqueToolLayout
@@ -21,11 +36,98 @@ const articleUrl = `https://robot-educatif.info${articlePath}`;
 	articlePath={articlePath}
 	hubLabel="Domotica"
 	repairGuide={false}
+	faqSchema={faqSchema}
+	image={heroImg}
+	guideTemplateStyle={true}
 	breadcrumbItems={[
 		{ name: 'Home', url: withBase('/it/') },
 		{ name: 'Domotica', url: withBase('/it/domotica/') },
 		{ name: guide.title, url: withBase(articlePath) },
 	]}
 >
+	<section id="cat-answer">
+		<div class="rx">
+			<div class="ans rx-ans">
+				<div class="ans-t">
+					<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+					<p>
+						<strong>ESP32 + ESPHome o relè Shelly/Zigbee</strong> impulsano il motore come il pulsante a muro: contatto
+						pulito, stato in Home Assistant e automazioni — rispettate le norme elettriche locali.
+					</p>
+				</div>
+				<div class="ans-i">
+					<img
+						src={heroImg}
+						alt="Porta garage connessa con Home Assistant"
+						width="1200"
+						height="900"
+						loading="eager"
+						decoding="async"
+						data-pagefind-meta="image"
+					/>
+				</div>
+			</div>
+		</div>
+	</section>
 	<GarageDoorLocalizedPage guide={guide} articleUrl={articleUrl} useCase={useCase} lang="it" />
+	<section class="gt-points" aria-labelledby="gt-points-title">
+		<h2 id="gt-points-title" class="gt-h2">Punti chiave</h2>
+		<p class="gt-section-intro">Tre controlli prima di cablare il motore.</p>
+		<div class="gt-points__grid">
+			<div class="gt-point">
+				<span class="gt-point__icon" aria-hidden="true">✓</span>
+				<h3 class="gt-point__title">Contatto pulito</h3>
+				<p class="gt-point__text">Molti motori accettano un pulsante in parallelo — leggete il manuale.</p>
+			</div>
+			<div class="gt-point">
+				<span class="gt-point__icon" aria-hidden="true">⚠</span>
+				<h3 class="gt-point__title">Stato reale</h3>
+				<p class="gt-point__text">Sensore porta o controller compatibile per aperto/chiuso in HA.</p>
+			</div>
+			<div class="gt-point">
+				<span class="gt-point__icon" aria-hidden="true">ℹ</span>
+				<h3 class="gt-point__title">Accesso sicuro</h3>
+				<p class="gt-point__text">Accesso remoto autenticato a Home Assistant, senza URL aperti.</p>
+			</div>
+		</div>
+	</section>
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+		<div class="rx">
+			<article class="cmp-c v">
+				<div class="feat">
+					<p>
+						<strong>Testate il contatto pulido su banco</strong>, confermate lo stato in Home Assistant e montate poi —
+						l’apertura remota ha senso solo con feedback affidabile.
+					</p>
+				</div>
+			</article>
+		</div>
+	</section>
+	<section class="gt-faq" aria-labelledby="gt-faq-title">
+		<h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2>
+		<div class="gt-faq__list">
+			<details class="gt-fold gt-fold--faq">
+				<summary><span class="gt-fold__label">Nuovo motore?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+				<div class="gt-fold__answer"><p>Di solito no — modulo in parallelo al pulsante spesso sufficiente.</p></div>
+			</details>
+			<details class="gt-fold gt-fold--faq">
+				<summary><span class="gt-fold__label">ESP32 o Zigbee?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+				<div class="gt-fold__answer"><p>ESP32 per Wi-Fi; Zigbee/Shelly per relè certificato sulla mesh.</p></div>
+			</details>
+			<details class="gt-fold gt-fold--faq">
+				<summary><span class="gt-fold__label">Apertura sicura?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+				<div class="gt-fold__answer"><p>Accesso HA autenticato e notifiche — niente webhook pubblici.</p></div>
+			</details>
+		</div>
+	</section>
+	<section class="gt-readalso" aria-labelledby="gt-readalso-title">
+		<h2 id="gt-readalso-title">Da leggere anche</h2>
+		<h3><a href="/it/domotica/progetti-esp32-domotica/">Progetti ESP32</a></h3>
+		<img src="/images/illustrations/projets-esp32-domotique.webp" alt="" width="1200" height="675" loading="lazy" />
+		<h3><a href="/it/domotica/basi-cablaggio-esp32-gpio/">Cablaggio GPIO ESP32</a></h3>
+		<img src="/images/domotique/electrohobby-unboxing/14-colis-ouvert-cartes-electrohobby.webp" alt="" width="1200" height="900" loading="lazy" />
+		<h3><a href="/it/domotica/">Hub domotica</a></h3>
+		<img src="/images/domotique/porte-garage-nodon-homey/nodon-sin-4-1-20-produit.webp" alt="" width="1200" height="900" loading="lazy" />
+	</section>
 </DomotiqueToolLayout>
