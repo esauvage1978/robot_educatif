@@ -1,9 +1,27 @@
 ---
 layout: ../../../layouts/EsPost.astro
 title: "Home Assistant, Jeedom, Homey o caja comercial: ¿qué «cerebro» para la domótica?"
-description: "Home Assistant, Jeedom, Homey Pro, Google Home, Alexa o Apple Casa: local o nube, protocolos, dificultad y perfil recomendado. Tabla comparativa para empezar."
-updated: "24 de octubre de 2026"
+description: "Home Assistant, Jeedom, Homey Pro, Google Home, Alexa o Apple Casa: local o nube, protocolos, dificultad y perfil. Tabla comparativa y FAQ para elegir bien su central."
+updated: "19 de diciembre de 2026"
+heroImage: "/images/models/home-assistant-green.webp"
+faqSchema:
+  - question: "¿Home Assistant es gratis?"
+    answer: "El software sí. Pagas hardware y, si quieres, Nabu Casa para acceso remoto fácil — no es obligatorio en local."
+  - question: "¿Homey o Home Assistant para principiantes?"
+    answer: "Homey Pro se configura más rápido. Home Assistant ofrece más libertad y tutoriales locales."
+  - question: "¿Bastan los asistentes de voz?"
+    answer: "Para pocas lámparas sí. Automatizaciones avanzadas piden una central local."
+  - question: "¿Puedo cambiar más tarde?"
+    answer: "Sí, pero muchos dispositivos cloud hay que emparejarlos de nuevo en Zigbee o APIs locales."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-respuesta-en-30-segundos">La respuesta en 30 segundos</h2>
+<p>Elija <strong>Home Assistant</strong> (Green o Raspberry Pi 5) para control local abierto. <strong>Homey Pro</strong> si quiere radios en una sola caja sin montar nada. <strong>Jeedom</strong> si prefiere plugins. Los asistentes vocales valen para pocos dispositivos, no como único cerebro de automatizaciones serias.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/models/home-assistant-green.webp" alt="Home Assistant Green como central domótica local" width="960" height="540" /></figure>
+</section>
 
 Una casa conectada necesita un **cerebro**: el software o caja que recibe datos de sensores y lanza automatizaciones. Condiciona protocolos, funcionamiento sin Internet y facilidad diaria. Opciones principales según documentación oficial ([Home Assistant](https://www.home-assistant.io/installation/), [Jeedom](https://doc.jeedom.com/), [Homey Pro](https://homey.app/es-es/homey-pro/)).
 
@@ -59,7 +77,7 @@ Una casa conectada necesita un **cerebro**: el software o caja que recibe datos 
 
 ## Home Assistant: el más abierto
 
-Proyecto open source de Nabu Casa. Se instala en [Raspberry Pi 5](/es/domotica/instalar-home-assistant-raspberry-pi-5/), mini-PC o Green. Más de 1 500 integraciones, de Philips Hue a [robots aspiradores Roborock](/es/domotica/robot-aspirador-home-assistant/). Un dongle USB añade Zigbee o Thread ([qué dongle](/es/domotica/mejor-dongle-zigbee-home-assistant/)).
+Proyecto open source de Nabu Casa. Se instala en [Raspberry Pi 5](/es/domotica/instalar-home-assistant-raspberry-pi-5/), mini-PC o Green. Más de 1 500 integraciones, de Philips Hue a [robots aspiradores](/es/domotica/robot-aspirador-home-assistant/). Un dongle USB añade Zigbee o Thread ([qué dongle](/es/domotica/mejor-dongle-zigbee-home-assistant/)).
 
 A cambio: configuración ocasional y actualizaciones mensuales. Acceso remoto: propio o Home Assistant Cloud (opcional de pago).
 
@@ -85,5 +103,36 @@ Gestionan bien unos enchufes y bombillas; se abren a **Matter** (ver [protocolos
 4. **Prefiero plugins**: Jeedom.
 
 Siguiente paso: [Domótica para principiantes](/es/domotica/como-empezar/) y [domótica en alquiler](/es/domotica/domotica-alquiler-sin-obras/).
+
+## Errores habituales al comprar
+
+Bombillas solo en la nube antes de elegir central multiplican cuentas de fabricante. Sensores Zigbee sin coordinador compatible quedan sin usar. Confiar solo en la app del router falla cuando cae Internet — una central local mantiene escenas de luz y calefacción supervisada.
+
+## Cambiar más adelante
+
+Pasar de Alexa a Home Assistant rara vez migra dispositivos automáticamente. Homey puede coexistir (433 MHz en Homey, resto en HA). Dos servidores Jeedom+HA vía MQTT es posible pero pesado de mantener.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Conclusión</h2>
+<p><strong>Home Assistant en Green o Pi 5</strong> equilibra coste, apertura y nuestros tutoriales. Homey Pro gana en tiempo de puesta en marcha. Los asistentes vocales son mando a distancia, no el cerebro de una instalación ambiciosa.</p>
+</section>
+
+## Preguntas frecuentes
+
+### ¿Home Assistant es gratis?
+
+El software sí; el hardware y Nabu Casa opcional, no.
+
+### ¿Homey o Home Assistant?
+
+Homey por rapidez; HA por flexibilidad.
+
+### ¿Funcionan sin Internet?
+
+Parcialmente en voz; las nubes del fabricante siguen siendo un riesgo.
+
+### ¿Puedo añadir HA si ya tengo Alexa?
+
+Sí, exponiendo entidades de HA a la voz.
 
 [Todas las guías](/es/domotica/)

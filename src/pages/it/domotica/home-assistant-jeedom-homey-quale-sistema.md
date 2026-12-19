@@ -1,13 +1,31 @@
 ---
 layout: ../../../layouts/ItPost.astro
-title: "Home Assistant, Jeedom, Homey o box commerciali: quale « cervello » per la domotica?"
-description: "Home Assistant, Jeedom, Homey Pro, Google Home, Alexa o Apple Casa: locale o cloud, protocolli, difficoltà e profilo consigliato. Tabella comparativa per chi inizia in Italia."
-updated: "24 ottobre 2026"
+title: "Home Assistant, Jeedom, Homey o box commerciali: quale «cervello» per la domotica?"
+description: "Home Assistant, Jeedom, Homey Pro, Google Home, Alexa o Apple Casa: locale o cloud, protocolli, difficoltà e profilo. Tabella comparativa e FAQ per chi inizia."
+updated: "19 dicembre 2026"
+heroImage: "/images/models/home-assistant-green.webp"
+faqSchema:
+  - question: "Home Assistant è gratuito?"
+    answer: "Il software sì. Si paga l'hardware e opzionalmente Nabu Casa per l'accesso remoto — non obbligatorio in locale."
+  - question: "Homey o Home Assistant per chi non è tecnico?"
+    answer: "Homey Pro si configura più in fretta. Home Assistant offre più libertà e i nostri tutorial."
+  - question: "Bastano gli assistenti vocali?"
+    answer: "Per poche lampadine sì. Automazioni avanzate richiedono un hub locale."
+  - question: "Si può cambiare idea dopo?"
+    answer: "Sì, ma molti dispositivi cloud vanno ri-associati su Zigbee o API locali."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-risposta-in-30-secondi">La risposta in 30 secondi</h2>
+<p>Per controllo <strong>locale e aperto</strong>, consigliamo <strong>Home Assistant</strong> (Green o Raspberry Pi 5). <strong>Homey Pro</strong> se volete tutte le radio in un box senza montaggio. <strong>Jeedom</strong> per chi ama i plugin. Gli assistenti vocali bastano per pochi dispositivi, non come unico cervello per automazioni serie.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/models/home-assistant-green.webp" alt="Home Assistant Green come hub domotico locale" width="960" height="540" /></figure>
+</section>
 
 Una casa smart ha bisogno di un **software o box** che riceve i dati dei sensori e lancia le automazioni. La scelta condiziona protocolli, funzionamento senza Internet e complessità quotidiana. Ecco le opzioni principali, dalle documentazioni ufficiali ([Home Assistant](https://www.home-assistant.io/installation/), [Jeedom](https://doc.jeedom.com/), [Homey Pro](https://homey.app/homey-pro/)).
 
-## L’essenziale in una tabella
+## L'essenziale in una tabella
 
 <div class="tableau empile">
 <table>
@@ -59,13 +77,13 @@ Una casa smart ha bisogno di un **software o box** che riceve i dati dei sensori
 
 ## Home Assistant: il più aperto
 
-Progetto open source di Nabu Casa. Si installa su [Raspberry Pi 5](/it/domotica/installare-home-assistant-raspberry-pi-5/), mini-PC o box Green. Oltre 1 500 integrazioni, da Philips Hue ai [robot aspirapolvere Roborock](/it/domotica/robot-aspirapolvere-home-assistant/). Una chiavetta USB aggiunge Zigbee o Thread ([quale chiavetta](/it/domotica/miglior-chiavetta-zigbee-home-assistant/)).
+Progetto open source di Nabu Casa. Si installa su [Raspberry Pi 5](/it/domotica/installare-home-assistant-raspberry-pi-5/), mini-PC o box Green. Oltre 1 500 integrazioni, da Philips Hue ai [robot aspirapolvere](/it/domotica/robot-aspirapolvere-home-assistant/). Una chiavetta USB aggiunge Zigbee o Thread ([quale chiavetta](/it/domotica/miglior-chiavetta-zigbee-home-assistant/)).
 
-Contro: serve accettare un po’ di configurazione e attenzione agli aggiornamenti. L’accesso remoto: configurazione propria o abbonamento opzionale Home Assistant Cloud.
+Contro: serve accettare un po' di configurazione e attenzione agli aggiornamenti. L'accesso remoto: configurazione propria o abbonamento opzionale Home Assistant Cloud.
 
 ## Jeedom: alternativa a plugin
 
-Sviluppato in Francia, con documentazione anche in italiano limitata rispetto al francese. Core GPL; funzioni via **plugin** (gratuiti o a pagamento sul Market). Buona scelta se venite da quell’ecosistema.
+Sviluppato in Francia, con documentazione anche in italiano limitata rispetto al francese. Core GPL; funzioni via **plugin** (gratuiti o a pagamento sul Market). Buona scelta se venite da quell'ecosistema.
 
 ## Homey Pro: box completo
 
@@ -85,5 +103,36 @@ Gestiscono bene poche prese e lampadine e si aprono a **Matter** (vedi [protocol
 4. **Community e plugin in francese**: Jeedom.
 
 Prossimi passi: [domotica per principianti](/it/domotica/come-iniziare/) e [domotica in affitto](/it/domotica/domotica-in-affitto-senza-lavori/).
+
+## Errori comuni prima dell'acquisto
+
+Lampadine solo cloud prima della centrale moltiplicano gli account. Sensori Zigbee senza coordinatore restano inutilizzati. Affidarsi solo al router operatore interrompe le scene se cade la linea — un hub locale mantiene luci e riscaldamento supervisionati.
+
+## Cambiare in seguito
+
+Da Alexa a Home Assistant raramente si migrano i dispositivi da soli. Homey può convivere (433 MHz su Homey, resto su HA). Due server Jeedom+HA via MQTT è possibile ma oneroso.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Conclusione</h2>
+<p><strong>Home Assistant su Green o Pi 5</strong> bilancia costo, apertura e i nostri tutorial. Homey Pro vince sui tempi di avvio. Gli assistenti vocali sono telecomando, non il cervello di un'installazione ambiziosa.</p>
+</section>
+
+## Domande frequenti
+
+### Home Assistant è gratuito?
+
+Il software sì; hardware e Nabu Casa facoltativo.
+
+### Homey o Home Assistant?
+
+Homey per velocità; HA per flessibilità.
+
+### Funzionano offline?
+
+In parte; le cloud dei produttori restano un rischio.
+
+### Posso aggiungere HA con Alexa già in casa?
+
+Sì, esponendo le entità HA alla voce.
 
 [Tutte le guide](/it/domotica/)
