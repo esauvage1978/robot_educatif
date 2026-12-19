@@ -3,7 +3,7 @@ title: "Robot éducatif sans écran : lesquels choisir par âge ?"
 description: "Robots éducatifs sans écran, classés par âge : logique au sol, sécurité, puis passage vers Scratch. Tale-Bot et Matatalab présentés simplement pour l’école."
 pubDate: "2026-03-30"
 updatedDate: "2026-11-09"
-heroImage: "/images/products/tale-bot-pro-kit.webp"
+heroImage: "../../assets/tale-bot/tale-bot-pro-hero.webp"
 amazonPreset: sansEcran
 faqSchema:
   - question: "Quel robot sans écran pour 4 ans ?"

@@ -3,7 +3,7 @@ title: "mBot vs mBot2 : différences, prix et lequel choisir ?"
 description: "mBot vs mBot2 : tableau comparatif, différences prix, CyberPi, Python. Lequel choisir en 2026 selon l'âge et budget ?"
 pubDate: "2023-04-09"
 updatedDate: "2026-11-09"
-heroImage: "/images/illustrations/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants.webp"
+heroImage: "../../assets/blog-heroes/hero-mbot-vs.webp"
 amazonPreset: mbotVs
 faqSchema:
   - question: "Les accessoires RJ25 du mBot classique sont-ils compatibles avec le mBot2 ?"

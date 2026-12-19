@@ -3,7 +3,7 @@ title: "mBot vs Codey Rocky : quel robot Makeblock choisir ?"
 description: "mBot ou Codey Rocky ? Comparatif montage, âge, capteurs, usage famille ou classe, limites Bluetooth et liens tutoriels Makeblock."
 pubDate: "2026-03-30"
 updatedDate: "2026-11-09"
-heroImage: "/images/blog/guides-2026/mbot-vs-codey-schema.svg"
+heroImage: "../../assets/blog-heroes/hero-mbot-vs.webp"
 amazonPreset: mbot
 faqSchema:
   - question: "mBot ou Codey Rocky pour un enfant de 6 ans ?"

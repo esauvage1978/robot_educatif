@@ -3,7 +3,7 @@ title: "Quel robot éducatif choisir en 2026 ?"
 description: "Guide 2026 : familles de robots (sans écran, Scratch, Python, kits avancés). Âge, temps adulte et prix relevés le 9 novembre 2026."
 pubDate: "2026-04-02"
 updatedDate: "2026-11-06"
-heroImage: "/images/illustrations/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants.webp"
+heroImage: "../../assets/blog-heroes/hero-mbot-vs.webp"
 amazonPreset: general
 faqSchema:
   - question: "Quel robot éducatif choisir en 2026 selon l’âge ?"
