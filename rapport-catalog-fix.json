@@ -5,11 +5,39 @@
  "quel-robot-educatif-autour-de-200-euros-guide-2026/index.html": {
   "tableau_b1": 1
  },
+ "thymio-vs-mbot-comparatif/index.html": {
+  "accordeons_doublons": 4
+ },
  "robot-educatif-cadeau-noel-2026/index.html": {
   "tableau_b1": 1
  },
- "nl/smart-home/protocollen-hubs-matrix-installatiekosten/index.html": {
-  "conclusion": 1
+ "nl/educatieve-robots-6-9-jaar/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "nl/thymio-vs-mbot/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "nl/educatieve-robots-4-7-jaar/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "nl/homey-pro-vs-homey-pro-mini/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "nl/educatieve-robots-8-12-jaar/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "nl/home-assistant-vs-homey-pro/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "nl/educatieve-robots-10-14-jaar/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
  },
  "nl/kerstcadeau-leerrobot-2026/index.html": {
   "tableau_b1": 1
@@ -18,23 +46,96 @@
   "accordeons_doublons": 4
  },
  "nl/mblock-software-welke-kiezen/index.html": {
-  "accordeons_doublons": 4
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "nl/mbot2-vs-sphero-bolt-plus/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
  },
  "nl/beste-programmeerbare-robot-voor-kinderen/index.html": {
+  "tableau_b1": 1
+ },
+ "it/robot-educativi-4-7-anni/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion": 1,
+  "tableau_b1": 1
+ },
+ "it/robot-educativi-6-9-anni/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion": 1,
+  "tableau_b1": 1
+ },
+ "it/robot-educativi-8-12-anni/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion": 1,
   "tableau_b1": 1
  },
  "it/robot-programmabile-4-anni/index.html": {
   "conclusion": 1,
   "tableau_b1": 1
  },
+ "it/raspberry-pi-5-quale-ram/index.html": {
+  "conclusion": 1
+ },
  "it/software-mblock-quale-scegliere/index.html": {
   "accordeons_doublons": 4
  },
- "it/domotica/matrice-protocolli-hub-costo-installazione/index.html": {
-  "conclusion": 1
- },
  "it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/index.html": {
   "accordeons_doublons": 4
+ },
+ "it/domotica/homey-pro-vs-homey-pro-mini/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "it/domotica/home-assistant-vs-homey-pro/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "it/domotica/progetti/cancello-elettrico-dal-telefono/index.html": {
+  "accordeons_doublons": 4
+ },
+ "it/domotica/progetti/porta-garage-esp32/index.html": {
+  "accordeons_doublons": 4
+ },
+ "it/domotica/progetti/sensore-apertura-porta-finestra/index.html": {
+  "accordeons_doublons": 4
+ },
+ "it/domotica/progetti/stazione-meteo-bme280-bh1750/index.html": {
+  "accordeons_doublons": 4
+ },
+ "it/domotica/progetti/irrigazione-automatica/index.html": {
+  "accordeons_doublons": 4
+ },
+ "it/domotica/progetti/campanello-connesso/index.html": {
+  "accordeons_doublons": 4
+ },
+ "it/domotica/progetti/rilevatore-presenza-mmwave-ld2410/index.html": {
+  "accordeons_doublons": 4
+ },
+ "it/domotica/progetti/livello-sale-addolcitore-sensore/index.html": {
+  "accordeons_doublons": 4
+ },
+ "it/domotica/progetti/sensore-temperatura-umidita/index.html": {
+  "accordeons_doublons": 4
+ },
+ "it/domotica/progetti/illuminazione-led-ws2812/index.html": {
+  "accordeons_doublons": 4
+ },
+ "it/domotica/progetti/sensore-perdita-acqua/index.html": {
+  "accordeons_doublons": 4
+ },
+ "it/domotica/progetti/contatore-energia-impulsi/index.html": {
+  "accordeons_doublons": 4
+ },
+ "it/thymio-vs-mbot/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "it/robot-educativi-10-14-anni/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion": 1,
+  "tableau_b1": 1
  },
  "it/regalo-natale-robot-educativo-2026/index.html": {
   "tableau_b1": 1
@@ -63,7 +164,16 @@
   "conclusion": 1,
   "tableau_b1": 1
  },
+ "it/mbot2-vs-sphero-bolt-plus/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
  "it/robot-programmabile-12-anni/index.html": {
+  "conclusion": 1,
+  "tableau_b1": 1
+ },
+ "robots-educatifs-10-14-ans/index.html": {
+  "accordeons_doublons": 4,
   "conclusion": 1,
   "tableau_b1": 1
  },
@@ -79,6 +189,9 @@
   "conclusion": 1,
   "tableau_b1": 1
  },
+ "raspberry-pi-5-quelle-version-memoire-acheter/index.html": {
+  "conclusion": 1
+ },
  "robot-programmable-python/index.html": {
   "tableau_b1": 1
  },
@@ -91,27 +204,361 @@
   "conclusion": 1,
   "tableau_b1": 1
  },
- "cadeau-robot-enfant-10-ans/index.html": {
-  "tableau_b1": 1
+ "domotique/rubrique/robots-aspirateurs/index.html": {
+  "conclusion_pilote_css": 1
  },
- "domotique/rubrique/esp32/index.html": {
+ "domotique/projets-esp32/sonnette-connectee/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "domotique/projets-esp32/station-meteo-bme280-bh1750/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "domotique/projets-esp32/arrosage-automatique/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "domotique/projets-esp32/detecteur-presence-mmwave-ld2410/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "domotique/projets-esp32/compteur-linky-tic/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "domotique/projets-esp32/porte-garage/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "domotique/projets-esp32/eclairage-led-ws2812/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "domotique/projets-esp32/detecteur-fuite-eau/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "domotique/projets-esp32/capteur-ouverture-porte-fenetre/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "domotique/projets-esp32/capteur-temperature-humidite/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "domotique/projets-esp32/niveau-sel-adoucisseur-capteur-connecte/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "domotique/home-assistant-vs-homey-pro-comparatif/index.html": {
   "accordeons_doublons": 4
  },
  "domotique/robot-aspirateur-navigation-lidar-camera-gyroscope/index.html": {
   "conclusion": 1,
   "tableau_b1": 1
  },
- "domotique/test-heatzy-pilote-pro-fil-pilote-homey/index.html": {
+ "domotique/homey-pro-vs-homey-pro-mini-comparatif/index.html": {
   "accordeons_doublons": 4
  },
- "domotique/matrice-protocoles-hubs-domotique/index.html": {
-  "conclusion": 1
+ "domotique/projets/sirene-connectee-zigbee-alarme/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/chauffage-hors-gel-residence-secondaire-distance/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/eclairage-automatique-placard-dressing-porte/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/mesurer-consommation-pompe-a-chaleur-tableau/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/connecter-poele-granules-contact-sec/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/verrouillage-nocturne-porte-garage-secours/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/couper-chargeur-velo-trottinette-fin-charge/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/va-et-vient-sans-fil-bouton-zigbee/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/arrosage-jardin-automatique-meteo-locale/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/routeur-solaire-surplus-chauffe-eau/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/thermostat-plancher-chauffant-electrique-ntc/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/buanderie-sechage-linge-humidite-vmc-connectee/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/robot-tondeuse-inhibition-pluie-gel-home-assistant/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/minuterie-cave-couloir-extinction-preavis/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/veilleuse-automatique-pied-de-lit-nuit/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/sonde-humidite-sol-potager-zigbee/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/bouton-urgence-senior-maintien-domicile/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/capteur-co2-cov-humidite-qualite-air/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/chauffage-multizone-sonde-deportee-equilibrage/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/prise-connectee-exterieure-etanche-ip44-jardin/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/electrovanne-arrosage-multizone-24v/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/suivre-production-kit-solaire-balcon-plug-play/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/boite-aux-lettres-connectee/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/store-enrouleur-interieur-motorise-zigbee/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/tablette-murale-dashboard-home-assistant/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/store-banne-automatise-vent-soleil/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/simulation-presence-eclairage-vacances-realiste/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/alerte-portillon-jardin-reste-ouvert/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/deshumidificateur-automatique-cave-hygrometre/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/thermostat-connecte-chaudiere-contact-sec/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/detecteur-place-parking-garage-ultrason/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/variateur-led-connecte/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/detecteur-monoxyde-carbone-co-connecte/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/va-et-vient-connecte/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/centraliser-volets-roulants-un-bouton/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/velux-fenetre-toit-pluie-automatique/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/detecter-talon-consommation-electrique-derive/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/tetes-thermostatiques-connectees/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/motoriser-rideaux-existants/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/eclairage-circadien-temperature-couleur-ha/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/piloter-climatisation-pac-air-air-ir-wifi/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/eclairage-salle-bain-mode-nuit-anti-eblouissement/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/detection-presence-famille-ble-proxy-esphome/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/alerte-fin-lave-linge/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/alerte-fin-seche-linge-lave-vaisselle-puissance/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/filtration-piscine-temperature-eau-connectee/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/etendre-portee-reseau-zigbee-prises-routeurs/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/vmc-automatisee-humidite/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/suivi-consommation-electrique/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/ruban-led-cuisine-detection-main-mouvement/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/seche-serviettes-connecte-programmation-douche/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/sauvegarde-automatique-chiffree-home-assistant/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/detecteur-fumee-connecte-zigbee/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/porte-garage-connectee/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/serre-jardin-aeration-temperature-connectee/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/volets-fermeture-automatique-canicule-soleil/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/couper-veilles-automatiquement/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/eclairage-automatique-presence/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/clavier-code-exterieur-zigbee-wifi/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/vanne-eau-motorisee-coupure-automatique-fuite/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/porte-poulailler-automatique-solaire-connectee/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/motoriser-volet-sangle-manivelle-existant/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/boite-colis-connectee-livraison-location/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/niveau-cuve-eau-pluie-fioul-ultrason/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/camera-exterieure-solaire-sans-fil/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/eclairage-allee-couplage-portail/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/installer-home-assistant/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/projecteur-exterieur-detecteur-mouvement-connecte/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/sonnette-connectee-notification-photo/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/volet-roulant-connecte/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/eclairage-jardin-12v-24v-connecte/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/portail-electrique-connecte/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/eclairage-escalier-marche-par-marche-nuit/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/serrure-connectee-cylindre-europeen-sans-percer/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/onduleur-box-internet-home-assistant/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/automatisation-edf-tempo-jours-rouges-blancs/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/pergola-bioclimatique-lames-soleil-pluie/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/delestage-electrique-automatique-linky-abonnement/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/couper-chauffage-fenetre-ouverte-automatique/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/ouverture-portail-approche-voiture-beacon/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/acces-distance-securise-home-assistant-vpn/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/prise-renforcee-recharge-voiture-heures-creuses/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/alarme-temperature-congelateur/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/interrupteur-mode-decouple-ampoule-zigbee/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/detecteur-fuite-eau-zigbee-alerte/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/piscine-filtration-surplus-solaire-photovoltaique/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/capteur-vibration-bris-vitre-zigbee/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/plancher-chauffant-hydraulique-collecteur-connecte/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/redemarrage-automatique-box-internet-watchdog/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/alarme-maison-diy-home-assistant-alarmo/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/radiateur-fil-pilote/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/chauffe-eau-connecte/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/circulateur-bouclage-eau-chaude-sanitaire-connecte/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/detecteur-presence-radar-mmwave-immobile/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/portillon-gache-electrique-nfc-smartphone/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/domotiser-telerupteur-tableau-shelly-pro/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/ventilateur-plafond-automatique-temperature-ete/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/domotiser-interphone-filaire-contact-sec/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/compteur-eau-connecte-impulsions-divisionnaire/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/projets/eclairage-sans-neutre/index.html": {
+  "accordeons_doublons": 4
+ },
+ "domotique/test-heatzy-pilote-pro-fil-pilote-homey/index.html": {
+  "accordeons_doublons": 4
  },
  "uk/lego-spike-alternatives-2026/index.html": {
   "tableau_b1": 1
  },
  "uk/mblock-software-which-to-choose/index.html": {
-  "accordeons_doublons": 4
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
  },
  "uk/equip-a-classroom-robot-packs-2026/index.html": {
   "tableau_b1": 1
@@ -122,12 +569,17 @@
  "uk/programming-gifts-for-teens/index.html": {
   "tableau_b1": 1
  },
- "uk/robot-gift-for-an-8-year-old/index.html": {
-  "tableau_b1": 1
+ "uk/educational-robots-ages-6-9/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
  },
  "uk/best-robot-for-a-4-year-old/index.html": {
   "conclusion": 1,
   "tableau_b1": 1
+ },
+ "uk/thymio-vs-mbot/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
  },
  "uk/best-robot-for-a-12-year-old/index.html": {
   "conclusion": 1,
@@ -136,6 +588,14 @@
  "uk/best-robot-for-a-10-year-old/index.html": {
   "conclusion": 1,
   "tableau_b1": 1
+ },
+ "uk/educational-robots-ages-4-7/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "uk/educational-robots-ages-8-12/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
  },
  "uk/best-robot-for-a-5-year-old/index.html": {
   "conclusion": 1,
@@ -151,10 +611,11 @@
  "uk/raspberry-pi-5-complete-kit/index.html": {
   "tableau_b1": 1
  },
- "uk/best-python-programmable-robot/index.html": {
-  "tableau_b1": 1
+ "uk/educational-robots-ages-10-14/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
  },
- "uk/robot-gift-for-a-10-year-old/index.html": {
+ "uk/best-python-programmable-robot/index.html": {
   "tableau_b1": 1
  },
  "uk/raspberry-pi-3-vs-4-vs-5/index.html": {
@@ -172,10 +633,60 @@
  "uk/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/index.html": {
   "accordeons_doublons": 4
  },
- "uk/smart-home/protocols-hubs-matrix-installation-cost/index.html": {
-  "conclusion": 1
- },
  "uk/smart-home/robot-vacuum-navigation-lidar-camera-gyro/index.html": {
+  "conclusion": 1,
+  "tableau_b1": 1
+ },
+ "uk/smart-home/homey-pro-vs-homey-pro-mini/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "uk/smart-home/projects/electric-gate-from-phone/index.html": {
+  "accordeons_doublons": 4
+ },
+ "uk/smart-home/robot-vacuums/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "uk/smart-home/home-assistant-vs-homey-pro/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "uk/smart-home/esp32-projects/water-leak-detector/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "uk/smart-home/esp32-projects/mmwave-presence-ld2410/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "uk/smart-home/esp32-projects/energy-meter-pulse/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "uk/smart-home/esp32-projects/weather-station-bme280-bh1750/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "uk/smart-home/esp32-projects/water-softener-salt-level-sensor/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "uk/smart-home/esp32-projects/garage-door/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "uk/smart-home/esp32-projects/smart-doorbell/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "uk/smart-home/esp32-projects/temperature-humidity-sensor/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "uk/smart-home/esp32-projects/automatic-irrigation/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "uk/smart-home/esp32-projects/door-window-sensor/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "uk/mbot2-vs-sphero-bolt-plus/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "robots-educatifs-8-12-ans/index.html": {
+  "accordeons_doublons": 4,
   "conclusion": 1,
   "tableau_b1": 1
  },
@@ -190,6 +701,10 @@
  "de/lernroboter-weihnachtsgeschenke-2026/index.html": {
   "tableau_b1": 1
  },
+ "de/bildungsroboter-4-7-jahre/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
  "de/mbot-test-kaufen/index.html": {
   "conclusion": 1,
   "tableau_b1": 1
@@ -198,9 +713,21 @@
   "conclusion": 1,
   "tableau_b1": 1
  },
+ "de/bildungsroboter-8-12-jahre/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
  "de/lernroboter-4-jahre/index.html": {
   "conclusion": 1,
   "tableau_b1": 1
+ },
+ "de/bildungsroboter-6-9-jahre/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "de/thymio-vs-mbot/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
  },
  "de/lernroboter-12-jahre/index.html": {
   "conclusion": 1,
@@ -217,8 +744,53 @@
   "conclusion": 1,
   "tableau_b1": 1
  },
- "de/smart-home/protokolle-hubs-matrix-installationskosten/index.html": {
-  "conclusion": 1
+ "de/bildungsroboter-10-14-jahre/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "de/smart-home/homey-pro-vs-homey-pro-mini/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "de/smart-home/home-assistant-vs-homey-pro/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "de/smart-home/projekte/garagentor-esp32/index.html": {
+  "accordeons_doublons": 4
+ },
+ "de/smart-home/projekte/temperatur-feuchtigkeitssensor/index.html": {
+  "accordeons_doublons": 4
+ },
+ "de/smart-home/projekte/wasserleckagesensor/index.html": {
+  "accordeons_doublons": 4
+ },
+ "de/smart-home/projekte/smarte-tuerklingel/index.html": {
+  "accordeons_doublons": 4
+ },
+ "de/smart-home/projekte/led-beleuchtung-ws2812/index.html": {
+  "accordeons_doublons": 4
+ },
+ "de/smart-home/projekte/wetterstation-bme280-bh1750/index.html": {
+  "accordeons_doublons": 4
+ },
+ "de/smart-home/projekte/elektrisches-tor-vom-telefon/index.html": {
+  "accordeons_doublons": 4
+ },
+ "de/smart-home/projekte/stromzaehler-impulse/index.html": {
+  "accordeons_doublons": 4
+ },
+ "de/smart-home/projekte/automatische-bewaesserung/index.html": {
+  "accordeons_doublons": 4
+ },
+ "de/smart-home/projekte/tuer-fenster-oeffnungssensor/index.html": {
+  "accordeons_doublons": 4
+ },
+ "de/smart-home/projekte/enthaerter-salzstand-sensor/index.html": {
+  "accordeons_doublons": 4
+ },
+ "de/smart-home/projekte/praesenzmelder-mmwave-ld2410/index.html": {
+  "accordeons_doublons": 4
  },
  "de/smart-home/heatzy-pilote-pro-test-steuerdraht-homey/index.html": {
   "accordeons_doublons": 4
@@ -231,9 +803,16 @@
   "conclusion": 1,
   "tableau_b1": 1
  },
+ "de/mbot2-vs-sphero-bolt-plus/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
  "es/robot-programable-4-anos/index.html": {
   "conclusion": 1,
   "tableau_b1": 1
+ },
+ "es/mejor-robot-educativo-2026/index.html": {
+  "conclusion_pilote_css": 1
  },
  "es/robot-programable-10-anos/index.html": {
   "conclusion": 1,
@@ -243,11 +822,66 @@
   "conclusion": 1,
   "tableau_b1": 2
  },
- "es/domotica/matriz-protocolos-hubs-costo-instalacion/index.html": {
-  "conclusion": 1
+ "es/domotica/homey-pro-vs-homey-pro-mini/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "es/domotica/home-assistant-vs-homey-pro/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
  },
  "es/domotica/prueba-heatzy-pilote-pro-hilo-piloto-homey/index.html": {
   "accordeons_doublons": 4
+ },
+ "es/domotica/proyectos/porton-electrico-desde-el-telefono/index.html": {
+  "accordeons_doublons": 4
+ },
+ "es/domotica/proyectos/sensor-apertura-puerta-ventana/index.html": {
+  "accordeons_doublons": 4
+ },
+ "es/domotica/proyectos/puerta-garaje-esp32/index.html": {
+  "accordeons_doublons": 4
+ },
+ "es/domotica/proyectos/sensor-temperatura-humedad/index.html": {
+  "accordeons_doublons": 4
+ },
+ "es/domotica/proyectos/nivel-sal-descalcificador-sensor/index.html": {
+  "accordeons_doublons": 4
+ },
+ "es/domotica/proyectos/iluminacion-led-ws2812/index.html": {
+  "accordeons_doublons": 4
+ },
+ "es/domotica/proyectos/detector-presencia-mmwave-ld2410/index.html": {
+  "accordeons_doublons": 4
+ },
+ "es/domotica/proyectos/contador-energia-impulsos/index.html": {
+  "accordeons_doublons": 4
+ },
+ "es/domotica/proyectos/detector-fuga-agua/index.html": {
+  "accordeons_doublons": 4
+ },
+ "es/domotica/proyectos/riego-automatico/index.html": {
+  "accordeons_doublons": 4
+ },
+ "es/domotica/proyectos/estacion-meteo-bme280-bh1750/index.html": {
+  "accordeons_doublons": 4
+ },
+ "es/domotica/proyectos/timbre-conectado/index.html": {
+  "accordeons_doublons": 4
+ },
+ "es/robots-educativos-8-12-anos/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion": 1,
+  "tableau_b1": 1
+ },
+ "es/robots-educativos-10-14-anos/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion": 1,
+  "tableau_b1": 1
+ },
+ "es/thymio-vs-mbot/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
  },
  "es/robot-programable-5-anos/index.html": {
   "conclusion": 1,
@@ -257,6 +891,14 @@
   "accordeons_doublons": 4
  },
  "es/robot-programable-8-anos/index.html": {
+  "conclusion": 1,
+  "tableau_b1": 1
+ },
+ "es/raspberry-pi-5-que-ram/index.html": {
+  "conclusion": 1
+ },
+ "es/robots-educativos-4-7-anos/index.html": {
+  "accordeons_doublons": 4,
   "conclusion": 1,
   "tableau_b1": 1
  },
@@ -271,11 +913,21 @@
  "es/regalo-navidad-robot-educativo-2026/index.html": {
   "tableau_b1": 1
  },
+ "es/robots-educativos-6-9-anos/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion": 1,
+  "tableau_b1": 1
+ },
+ "es/mbot2-vs-sphero-bolt-plus/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
  "ca/lego-spike-alternatives-2026/index.html": {
   "tableau_b1": 1
  },
  "ca/mblock-software-which-to-choose/index.html": {
-  "accordeons_doublons": 4
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
  },
  "ca/equip-a-classroom-robot-packs-2026/index.html": {
   "tableau_b1": 1
@@ -286,12 +938,17 @@
  "ca/programming-gifts-for-teens/index.html": {
   "tableau_b1": 1
  },
- "ca/robot-gift-for-an-8-year-old/index.html": {
-  "tableau_b1": 1
+ "ca/educational-robots-ages-6-9/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
  },
  "ca/best-robot-for-a-4-year-old/index.html": {
   "conclusion": 1,
   "tableau_b1": 1
+ },
+ "ca/thymio-vs-mbot/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
  },
  "ca/best-robot-for-a-12-year-old/index.html": {
   "conclusion": 1,
@@ -300,6 +957,14 @@
  "ca/best-robot-for-a-10-year-old/index.html": {
   "conclusion": 1,
   "tableau_b1": 1
+ },
+ "ca/educational-robots-ages-4-7/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "ca/educational-robots-ages-8-12/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
  },
  "ca/best-robot-for-a-5-year-old/index.html": {
   "conclusion": 1,
@@ -315,10 +980,11 @@
  "ca/raspberry-pi-5-complete-kit/index.html": {
   "tableau_b1": 1
  },
- "ca/best-python-programmable-robot/index.html": {
-  "tableau_b1": 1
+ "ca/educational-robots-ages-10-14/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
  },
- "ca/robot-gift-for-a-10-year-old/index.html": {
+ "ca/best-python-programmable-robot/index.html": {
   "tableau_b1": 1
  },
  "ca/raspberry-pi-3-vs-4-vs-5/index.html": {
@@ -336,12 +1002,57 @@
  "ca/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/index.html": {
   "accordeons_doublons": 4
  },
- "ca/smart-home/protocols-hubs-matrix-installation-cost/index.html": {
-  "conclusion": 1
- },
  "ca/smart-home/robot-vacuum-navigation-lidar-camera-gyro/index.html": {
   "conclusion": 1,
   "tableau_b1": 1
+ },
+ "ca/smart-home/homey-pro-vs-homey-pro-mini/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "ca/smart-home/projects/electric-gate-from-phone/index.html": {
+  "accordeons_doublons": 4
+ },
+ "ca/smart-home/robot-vacuums/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "ca/smart-home/home-assistant-vs-homey-pro/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "ca/smart-home/esp32-projects/water-leak-detector/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "ca/smart-home/esp32-projects/mmwave-presence-ld2410/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "ca/smart-home/esp32-projects/energy-meter-pulse/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "ca/smart-home/esp32-projects/weather-station-bme280-bh1750/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "ca/smart-home/esp32-projects/water-softener-salt-level-sensor/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "ca/smart-home/esp32-projects/garage-door/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "ca/smart-home/esp32-projects/smart-doorbell/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "ca/smart-home/esp32-projects/temperature-humidity-sensor/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "ca/smart-home/esp32-projects/automatic-irrigation/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "ca/smart-home/esp32-projects/door-window-sensor/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "ca/mbot2-vs-sphero-bolt-plus/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
  },
  "quel-robot-acheter-enfant-7-ans-guide-achat/index.html": {
   "accordeons_doublons": 4,
@@ -356,23 +1067,29 @@
  "kit-robotique-adulte-debutant/index.html": {
   "accordeons_doublons": 4
  },
- "cadeau-robot-enfant-8-ans/index.html": {
-  "tableau_b1": 1
- },
  "robot-enfant-4-ans/index.html": {
   "conclusion_pilote_css": 1
  },
  "robot-pedagogique-ecole/index.html": {
   "tableau_b1": 1
  },
+ "mbot2-vs-sphero-bolt-plus-comparatif/index.html": {
+  "accordeons_doublons": 4
+ },
  "cadeau-geek-ado-programmation/index.html": {
+  "tableau_b1": 1
+ },
+ "robots-educatifs-4-7-ans/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion": 1,
   "tableau_b1": 1
  },
  "en/lego-spike-alternatives-2026/index.html": {
   "tableau_b1": 1
  },
  "en/mblock-software-which-to-choose/index.html": {
-  "accordeons_doublons": 4
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
  },
  "en/equip-a-classroom-robot-packs-2026/index.html": {
   "tableau_b1": 1
@@ -383,12 +1100,17 @@
  "en/programming-gifts-for-teens/index.html": {
   "tableau_b1": 1
  },
- "en/robot-gift-for-an-8-year-old/index.html": {
-  "tableau_b1": 1
+ "en/educational-robots-ages-6-9/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
  },
  "en/best-robot-for-a-4-year-old/index.html": {
   "conclusion": 1,
   "tableau_b1": 1
+ },
+ "en/thymio-vs-mbot/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
  },
  "en/best-robot-for-a-12-year-old/index.html": {
   "conclusion": 1,
@@ -397,6 +1119,14 @@
  "en/best-robot-for-a-10-year-old/index.html": {
   "conclusion": 1,
   "tableau_b1": 1
+ },
+ "en/educational-robots-ages-4-7/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "en/educational-robots-ages-8-12/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
  },
  "en/best-robot-for-a-5-year-old/index.html": {
   "conclusion": 1,
@@ -412,10 +1142,11 @@
  "en/raspberry-pi-5-complete-kit/index.html": {
   "tableau_b1": 1
  },
- "en/best-python-programmable-robot/index.html": {
-  "tableau_b1": 1
+ "en/educational-robots-ages-10-14/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
  },
- "en/robot-gift-for-a-10-year-old/index.html": {
+ "en/best-python-programmable-robot/index.html": {
   "tableau_b1": 1
  },
  "en/raspberry-pi-3-vs-4-vs-5/index.html": {
@@ -433,14 +1164,64 @@
  "en/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/index.html": {
   "accordeons_doublons": 4
  },
- "en/smart-home/protocols-hubs-matrix-installation-cost/index.html": {
-  "conclusion": 1
- },
  "en/smart-home/robot-vacuum-navigation-lidar-camera-gyro/index.html": {
   "conclusion": 1,
   "tableau_b1": 1
  },
+ "en/smart-home/homey-pro-vs-homey-pro-mini/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "en/smart-home/projects/electric-gate-from-phone/index.html": {
+  "accordeons_doublons": 4
+ },
+ "en/smart-home/robot-vacuums/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "en/smart-home/home-assistant-vs-homey-pro/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
+ "en/smart-home/esp32-projects/water-leak-detector/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "en/smart-home/esp32-projects/mmwave-presence-ld2410/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "en/smart-home/esp32-projects/energy-meter-pulse/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "en/smart-home/esp32-projects/weather-station-bme280-bh1750/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "en/smart-home/esp32-projects/water-softener-salt-level-sensor/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "en/smart-home/esp32-projects/garage-door/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "en/smart-home/esp32-projects/smart-doorbell/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "en/smart-home/esp32-projects/temperature-humidity-sensor/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "en/smart-home/esp32-projects/automatic-irrigation/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "en/smart-home/esp32-projects/door-window-sensor/index.html": {
+  "conclusion_pilote_css": 1
+ },
+ "en/mbot2-vs-sphero-bolt-plus/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion_pilote_css": 1
+ },
  "quel-robot-acheter-enfant-5-ans-guide-achat/index.html": {
+  "accordeons_doublons": 4,
+  "conclusion": 1,
+  "tableau_b1": 1
+ },
+ "robots-educatifs-6-9-ans/index.html": {
   "accordeons_doublons": 4,
   "conclusion": 1,
   "tableau_b1": 1

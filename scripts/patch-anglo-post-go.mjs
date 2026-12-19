@@ -31,14 +31,20 @@ function walk(d, acc = []) {
 
 function stripForeignGoLinks(html, market) {
 	const { drop } = SHOP[market];
+	// Liens texte uniquement : ne pas utiliser [\s\S]*? sur les <a><img></a> des fiches produit
+	// (sinon le motif s'étend jusqu'au prochain « · » dans le corps d'article).
+	const textOnlyInner = '((?:(?!</a>)[^<])*)';
 	for (const p of drop) {
 		const re = new RegExp(
-			`\\s*(?:·|,)\\s*<a\\b[^>]*href=(["'])/go/${p}-[a-f0-9]{10}/?\\1[^>]*>[\\s\\S]*?</a>`,
+			`\\s*(?:·|,)\\s*<a\\b[^>]*href=(["'])/go/${p}-[a-f0-9]{10}/?\\1[^>]*>${textOnlyInner}</a>`,
 			'gi',
 		);
 		html = html.replace(re, '');
 		html = html.replace(
-			new RegExp(`<a\\b[^>]*href=(["'])/go/${p}-[a-f0-9]{10}/?\\1[^>]*>[\\s\\S]*?</a>\\s*(?:·|,)\\s*`, 'gi'),
+			new RegExp(
+				`<a\\b[^>]*href=(["'])/go/${p}-[a-f0-9]{10}/?\\1[^>]*>${textOnlyInner}</a>\\s*(?:·|,)\\s*`,
+				'gi',
+			),
 			'',
 		);
 	}

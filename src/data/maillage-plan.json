@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-19T13:52:32.682Z",
-  "pageCount": 1230,
+  "pageCount": 1228,
   "outbound": {
     "/about/": [
       {
@@ -595,7 +595,7 @@
     "/de/angebote/ecovacs-weihnachtsaktion-2026/": [
       {
         "href": "/de/mblock-5-installieren-windows/",
-        "title": "mBlock 5 unter Windows 10 und 11 installieren (Schritt für Schritt)"
+        "title": "mBlock 5 unter Windows 10 und 11 installieren (Schritt für Schritt) (Tutorial)"
       },
       {
         "href": "/de/smart-home/zigbee-reichweiten-simulator/",
@@ -697,7 +697,7 @@
       },
       {
         "href": "/de/bester-programmierbarer-roboter-fuer-kinder/",
-        "title": "Programmierbarer Roboter Kind: Vergleich nach Alter (Weihnachten 2026)"
+        "title": "Programmierbarer Roboter Kind: Vergleich nach Alter (2026)"
       },
       {
         "href": "/de/arduino-c-funktionen-best-practices/",
@@ -777,7 +777,7 @@
     "/de/bildungsroboter-10-14-jahre/": [
       {
         "href": "/de/bester-programmierbarer-roboter-fuer-kinder/",
-        "title": "Programmierbarer Roboter Kind: Vergleich nach Alter (Weihnachten 2026)"
+        "title": "Programmierbarer Roboter Kind: Vergleich nach Alter (2026)"
       },
       {
         "href": "/de/python-vier-gewinnt-1-gitter/",
@@ -819,7 +819,7 @@
     "/de/bildungsroboter-6-9-jahre/": [
       {
         "href": "/de/lernroboter-5-jahre/",
-        "title": "Lernroboter ab 5 Jahren ohne Bildschirm: Botley, Bee-Bot oder Code & Go"
+        "title": "Lernroboter mit 5 Jahren: Pfeile, Karten oder Maus"
       },
       {
         "href": "/de/bildungsroboter-10-14-jahre/",
@@ -851,7 +851,7 @@
       },
       {
         "href": "/de/vergleiche/",
-        "title": "Vergleiche: Roboter und Platinen im direkten Duell"
+        "title": "Vergleiche auf robot-educatif.info: Roboter, Pi und Smart Home"
       },
       {
         "href": "/de/smart-home/esphome-ota-updates/",
@@ -879,7 +879,7 @@
       },
       {
         "href": "/de/smart-home/matter-1-6-neue-funktionen-nfc-einrichtung/",
-        "title": "Matter 1.6 (17. Juni 2026): NFC, Multi-Admin und Auswirkungen auf Smart Home"
+        "title": "Matter 1.6 (17. Juni 2026): NFC, Multi-Admin und Smart Home"
       },
       {
         "href": "/de/zubehoer/",
@@ -963,7 +963,7 @@
       },
       {
         "href": "/de/arduino-c-datentypen-variablen/",
-        "title": "Arduino C Lektion 2: Datentypen, Variablen und Konstanten"
+        "title": "Arduino C Lektion 2: Datentypen, Variablen und Konstanten (Tutorial)"
       },
       {
         "href": "/de/mblock-software-welche-waehlen/",
@@ -981,7 +981,7 @@
       },
       {
         "href": "/de/smart-home/home-assistant-raspberry-pi-5-installation/",
-        "title": "Home Assistant auf Raspberry Pi 5: Installation 2026"
+        "title": "Home Assistant auf Raspberry Pi 5: Installation 2026 (Tutorial)"
       }
     ],
     "/de/lernroboter-10-jahre/": [
@@ -995,7 +995,7 @@
       },
       {
         "href": "/de/arduino-c-datentypen-variablen/",
-        "title": "Arduino C Lektion 2: Datentypen, Variablen und Konstanten"
+        "title": "Arduino C Lektion 2: Datentypen, Variablen und Konstanten (Tutorial)"
       }
     ],
     "/de/lernroboter-12-jahre/": [
@@ -1009,7 +1009,7 @@
       },
       {
         "href": "/de/mblock-online-ohne-installation/",
-        "title": "mBlock online (ide.mblock.cc): programmieren ohne Installation"
+        "title": "mBlock online (ide.mblock.cc): programmieren ohne Installation (Tutorial)"
       }
     ],
     "/de/lernroboter-14-jahre/": [
@@ -1061,7 +1061,7 @@
       },
       {
         "href": "/de/mbot-bloecke-installieren/",
-        "title": "mBot-Blöcke in mBlock 5 installieren (echte Screenshots)"
+        "title": "mBot-Blöcke in mBlock 5 installieren (echte Screenshots) (Tutorial)"
       },
       {
         "href": "/de/lernroboter-12-jahre/",
@@ -1135,7 +1135,7 @@
       },
       {
         "href": "/de/mbot-bloecke-installieren/",
-        "title": "mBot-Blöcke in mBlock 5 installieren (echte Screenshots)"
+        "title": "mBot-Blöcke in mBlock 5 installieren (echte Screenshots) (Tutorial)"
       }
     ],
     "/de/makeblock-cyberpi-ueberblick/": [
@@ -1149,7 +1149,7 @@
       },
       {
         "href": "/de/smart-home/smart-home-mietwohnung-ohne-bohren/",
-        "title": "Smart Home in der Mietwohnung: was ohne Bohren geht (DE, AT, CH)"
+        "title": "Smart Home Mietwohnung Ohne Bohren"
       }
     ],
     "/de/marke-elegoo/": [
@@ -1425,7 +1425,7 @@
       },
       {
         "href": "/de/mblock-online-ohne-installation/",
-        "title": "mBlock online (ide.mblock.cc): programmieren ohne Installation"
+        "title": "mBlock online (ide.mblock.cc): programmieren ohne Installation (Tutorial)"
       },
       {
         "href": "/de/mbot-test-kaufen/",
@@ -1435,7 +1435,7 @@
     "/de/mbot-ein-stunden-projekte/": [
       {
         "href": "/de/esp32-esphome-homey-pro-erste-schritte/",
-        "title": "Erste Schritte mit einem ESP32 unter ESPHome: Plant Monitor anschließen und in den Homey Pro einbinden"
+        "title": "Erste Schritte mit einem ESP32 unter ESPHome: Plant Monitor anschließen und in den Homey Pro einbinden (Tutorial)"
       },
       {
         "href": "/de/marke-raspberry-pi/",
@@ -1611,7 +1611,7 @@
       },
       {
         "href": "/de/mbot-bloecke-installieren/",
-        "title": "mBot-Blöcke in mBlock 5 installieren (echte Screenshots)"
+        "title": "mBot-Blöcke in mBlock 5 installieren (echte Screenshots) (Tutorial)"
       }
     ],
     "/de/osoyoo-sport-car-v1-inbetriebnahme/": [
@@ -1635,7 +1635,7 @@
       },
       {
         "href": "/de/mbot-bloecke-installieren/",
-        "title": "mBot-Blöcke in mBlock 5 installieren (echte Screenshots)"
+        "title": "mBot-Blöcke in mBlock 5 installieren (echte Screenshots) (Tutorial)"
       },
       {
         "href": "/de/vier-gewinnt-python-1-raster/",
@@ -1645,7 +1645,7 @@
     "/de/partner/aosu-da/": [
       {
         "href": "/de/bester-programmierbarer-roboter-fuer-kinder/",
-        "title": "Programmierbarer Roboter Kind: Vergleich nach Alter (Weihnachten 2026)"
+        "title": "Programmierbarer Roboter Kind: Vergleich nach Alter (2026)"
       },
       {
         "href": "/de/robotik-geschenkideen-nach-alter/",
@@ -1757,7 +1757,7 @@
     "/de/python-packaging-pyproject/": [
       {
         "href": "/de/smart-home/smart-home-mietwohnung-ohne-bohren/",
-        "title": "Smart Home in der Mietwohnung: was ohne Bohren geht (DE, AT, CH)"
+        "title": "Smart Home Mietwohnung Ohne Bohren"
       },
       {
         "href": "/de/osoyoo-sport-car-v1-auspacken/",
@@ -1813,11 +1813,11 @@
     "/de/raspberry-pi-3-erste-schritte/": [
       {
         "href": "/de/lernroboter-8-jahre/",
-        "title": "Lernroboter mit 8 Jahren: Blöcke, Sensoren, kurzer Aufbau"
+        "title": "Lernroboter mit 8 Jahren: mBot, Codey Rocky oder Penguin"
       },
       {
         "href": "/de/marke-makeblock/",
-        "title": "Makeblock: unsere Einschätzung der Marke (mBot, mBot2)"
+        "title": "Makeblock: unsere Einschätzung der Marke (mBot, mBot2, Codey Rocky)"
       },
       {
         "href": "/de/preissenkungen/",
@@ -1835,7 +1835,7 @@
       },
       {
         "href": "/de/mblock-online-ohne-installation/",
-        "title": "mBlock online (ide.mblock.cc): programmieren ohne Installation"
+        "title": "mBlock online (ide.mblock.cc): programmieren ohne Installation (Tutorial)"
       }
     ],
     "/de/raspberry-pi-4-welcher-ram/": [
@@ -1873,7 +1873,7 @@
       },
       {
         "href": "/de/smart-home/matter-1-6-neue-funktionen-nfc-einrichtung/",
-        "title": "Matter 1.6 (17. Juni 2026): NFC, Multi-Admin und Auswirkungen auf Smart Home"
+        "title": "Matter 1.6 (17. Juni 2026): NFC, Multi-Admin und Smart Home"
       },
       {
         "href": "/de/lernroboter-6-jahre/",
@@ -1929,7 +1929,7 @@
       },
       {
         "href": "/de/vergleiche/",
-        "title": "Vergleiche: Roboter und Platinen im direkten Duell"
+        "title": "Vergleiche auf robot-educatif.info: Roboter, Pi und Smart Home"
       },
       {
         "href": "/de/impressum/",
@@ -1947,7 +1947,7 @@
       },
       {
         "href": "/de/smart-home/matter-1-6-neue-funktionen-nfc-einrichtung/",
-        "title": "Matter 1.6 (17. Juni 2026): NFC, Multi-Admin und Auswirkungen auf Smart Home"
+        "title": "Matter 1.6 (17. Juni 2026): NFC, Multi-Admin und Smart Home"
       }
     ],
     "/de/smart-home/bester-zigbee-stick-home-assistant/": [
@@ -2003,7 +2003,7 @@
       },
       {
         "href": "/de/smart-home/smart-home-mietwohnung-ohne-bohren/",
-        "title": "Smart Home in der Mietwohnung: was ohne Bohren geht (DE, AT, CH)"
+        "title": "Smart Home Mietwohnung Ohne Bohren"
       }
     ],
     "/de/smart-home/ersatzteile-sensoren-kompatible-guenstiger/": [
@@ -2031,7 +2031,7 @@
       },
       {
         "href": "/de/smart-home/home-assistant-raspberry-pi-5-installation/",
-        "title": "Home Assistant auf Raspberry Pi 5: Installation 2026"
+        "title": "Home Assistant auf Raspberry Pi 5: Installation 2026 (Tutorial)"
       }
     ],
     "/de/smart-home/erste-smart-home-geraete-kaufen/": [
@@ -2041,7 +2041,7 @@
       },
       {
         "href": "/de/smart-home/home-assistant-raspberry-pi-5-installation/",
-        "title": "Home Assistant auf Raspberry Pi 5: Installation 2026"
+        "title": "Home Assistant auf Raspberry Pi 5: Installation 2026 (Tutorial)"
       },
       {
         "href": "/de/smart-home/error/",
@@ -2107,11 +2107,11 @@
     "/de/smart-home/esphome-home-assistant-installieren/": [
       {
         "href": "/de/smart-home/esp32-esphome-temperatursensor/",
-        "title": "ESP32-Temperatursensor mit ESPHome für Home Assistant"
+        "title": "ESP32-Temperatursensor mit ESPHome für Home Assistant (Tutorial)"
       },
       {
         "href": "/de/smart-home/matter-1-6-neue-funktionen-nfc-einrichtung/",
-        "title": "Matter 1.6 (17. Juni 2026): NFC, Multi-Admin und Auswirkungen auf Smart Home"
+        "title": "Matter 1.6 (17. Juni 2026): NFC, Multi-Admin und Smart Home"
       },
       {
         "href": "/de/smart-home/projekte/",
@@ -2289,7 +2289,7 @@
     "/de/smart-home/home-assistant-vs-homey-pro/": [
       {
         "href": "/de/smart-home/matter-1-6-neue-funktionen-nfc-einrichtung/",
-        "title": "Matter 1.6 (17. Juni 2026): NFC, Multi-Admin und Auswirkungen auf Smart Home"
+        "title": "Matter 1.6 (17. Juni 2026): NFC, Multi-Admin und Smart Home"
       },
       {
         "href": "/de/smart-home/raspberry-pi-tuersensor-benachrichtigung/",
@@ -2517,7 +2517,7 @@
       },
       {
         "href": "/de/smart-home/smart-home-mietwohnung-ohne-bohren/",
-        "title": "Smart Home in der Mietwohnung: was ohne Bohren geht (DE, AT, CH)"
+        "title": "Smart Home Mietwohnung Ohne Bohren"
       },
       {
         "href": "/de/smart-home/electrohobby-esp32-kit-auspacken/",
@@ -2531,11 +2531,11 @@
       },
       {
         "href": "/de/smart-home/smart-home-mietwohnung-ohne-bohren/",
-        "title": "Smart Home in der Mietwohnung: was ohne Bohren geht (DE, AT, CH)"
+        "title": "Smart Home Mietwohnung Ohne Bohren"
       },
       {
         "href": "/de/smart-home/matter-1-6-neue-funktionen-nfc-einrichtung/",
-        "title": "Matter 1.6 (17. Juni 2026): NFC, Multi-Admin und Auswirkungen auf Smart Home"
+        "title": "Matter 1.6 (17. Juni 2026): NFC, Multi-Admin und Smart Home"
       }
     ],
     "/de/smart-home/saugroboter-wischstation-selbstreinigung/": [
@@ -2759,13 +2759,13 @@
       },
       {
         "href": "/de/smart-home/home-assistant-raspberry-pi-5-installation/",
-        "title": "Home Assistant auf Raspberry Pi 5: Installation 2026"
+        "title": "Home Assistant auf Raspberry Pi 5: Installation 2026 (Tutorial)"
       }
     ],
     "/de/sphero-blueprint-robotics-test-modularer-roboter/": [
       {
         "href": "/de/marke-makeblock/",
-        "title": "Makeblock: unsere Einschätzung der Marke (mBot, mBot2)"
+        "title": "Makeblock: unsere Einschätzung der Marke (mBot, mBot2, Codey Rocky)"
       },
       {
         "href": "/de/mbot-vs-lego-roboter/",
@@ -2773,7 +2773,7 @@
       },
       {
         "href": "/de/smart-home/home-assistant-raspberry-pi-5-installation/",
-        "title": "Home Assistant auf Raspberry Pi 5: Installation 2026"
+        "title": "Home Assistant auf Raspberry Pi 5: Installation 2026 (Tutorial)"
       }
     ],
     "/de/thymio-3-test-preis-vs-mbot2/": [
@@ -2801,7 +2801,7 @@
       },
       {
         "href": "/de/mblock-online-ohne-installation/",
-        "title": "mBlock online (ide.mblock.cc): programmieren ohne Installation"
+        "title": "mBlock online (ide.mblock.cc): programmieren ohne Installation (Tutorial)"
       }
     ],
     "/de/vergleiche/": [
@@ -2867,11 +2867,11 @@
       },
       {
         "href": "/de/smart-home/home-assistant-raspberry-pi-5-installation/",
-        "title": "Home Assistant auf Raspberry Pi 5: Installation 2026"
+        "title": "Home Assistant auf Raspberry Pi 5: Installation 2026 (Tutorial)"
       },
       {
         "href": "/de/lernroboter-8-jahre/",
-        "title": "Lernroboter mit 8 Jahren: Blöcke, Sensoren, kurzer Aufbau"
+        "title": "Lernroboter mit 8 Jahren: mBot, Codey Rocky oder Penguin"
       }
     ],
     "/de/vier-gewinnt-python-5-unentschieden/": [
@@ -2885,7 +2885,7 @@
       },
       {
         "href": "/de/bester-programmierbarer-roboter-fuer-kinder/",
-        "title": "Programmierbarer Roboter Kind: Vergleich nach Alter (Weihnachten 2026)"
+        "title": "Programmierbarer Roboter Kind: Vergleich nach Alter (2026)"
       }
     ],
     "/de/vier-gewinnt-python-6-komplettes-spiel/": [
@@ -2933,7 +2933,7 @@
     "/de/zubehoer/": [
       {
         "href": "/de/vergleiche/",
-        "title": "Vergleiche: Roboter und Platinen im direkten Duell"
+        "title": "Vergleiche auf robot-educatif.info: Roboter, Pi und Smart Home"
       },
       {
         "href": "/de/mbot-vs-mbot2/",
@@ -3005,7 +3005,7 @@
     "/domotique/diagnostic-par-symptome/": [
       {
         "href": "/domotique/esp32-esphome-capteur-temperature/",
-        "title": "Capteur température ESP32 + ESPHome (tuto Home Assistant)"
+        "title": "Capteur température ESP32 + ESPHome (tuto Home Assistant) (tutoriel)"
       },
       {
         "href": "/domotique/premiers-appareils-domotique-acheter/",
@@ -3273,7 +3273,7 @@
       },
       {
         "href": "/en/smart-home/esp32-esphome-temperature-sensor/",
-        "title": "ESP32 + ESPHome: room temperature sensor for Home Assistant"
+        "title": "ESP32 + ESPHome: room temperature sensor for Home Assistant (tutorial)"
       }
     ],
     "/en/arduino-alvik-unboxing-setup/": [
@@ -3422,12 +3422,12 @@
         "title": "Python: a development environment (Windows, Mac, Linux)"
       },
       {
-        "href": "/en/monkmakes-plant-monitor-soil-moisture-sensor/",
-        "title": "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
-      },
-      {
         "href": "/en/smart-home/esp32-wiring-gpio-basics/",
         "title": "ESP32 wiring: GPIO, 3.3 V and pull-ups"
+      },
+      {
+        "href": "/en/sonoff-brand/",
+        "title": "SONOFF: our take on the brand (Zigbee for Home Assistant)"
       }
     ],
     "/en/best-python-programmable-robot/": [
@@ -3475,7 +3475,7 @@
     "/en/best-robot-for-a-14-year-old/": [
       {
         "href": "/en/best-robot-for-a-10-year-old/",
-        "title": "Best robot for a 10-year-old (Christmas 2026)"
+        "title": "Best robot for a 10-year-old (2026)"
       },
       {
         "href": "/en/which-educational-robot-by-age/",
@@ -3786,12 +3786,12 @@
         "title": "Python Battleship (4/6): shots and grid marks"
       },
       {
-        "href": "/en/monkmakes-plant-monitor-soil-moisture-sensor/",
-        "title": "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
-      },
-      {
         "href": "/en/python-hangman-2-word-list/",
         "title": "Hangman in Python (2/6): words from a file"
+      },
+      {
+        "href": "/en/educational-robot-200-500-guide/",
+        "title": "Educational robots $200–500: which are worth it?"
       }
     ],
     "/en/educational-robot-200-500-guide/": [
@@ -3839,7 +3839,7 @@
     "/en/educational-robot-around-200/": [
       {
         "href": "/en/smart-home/install-home-assistant-raspberry-pi-5/",
-        "title": "Install Home Assistant on Raspberry Pi 5 (2026 condensed guide)"
+        "title": "Install Home Assistant on Raspberry Pi 5 (2026 condensed guide) (tutorial)"
       },
       {
         "href": "/en/python-todo-notebook-4-cli-menu/",
@@ -3927,7 +3927,7 @@
       },
       {
         "href": "/en/best-robot-for-a-4-year-old/",
-        "title": "Best coding robot for a 4-year-old"
+        "title": "Best coding robot for a 4-year-old (2026)"
       },
       {
         "href": "/en/smart-home/install-esphome-home-assistant/",
@@ -4015,7 +4015,7 @@
       },
       {
         "href": "/en/esp32-esphome-homey-pro-getting-started/",
-        "title": "First steps with an ESP32 on ESPHome: wiring the Plant Monitor and adding it to the Homey Pro"
+        "title": "First steps with an ESP32 on ESPHome: wiring the Plant Monitor and adding it to the Homey Pro (tutorial)"
       }
     ],
     "/en/esp32-esphome-homey-pro-getting-started/": [
@@ -4182,8 +4182,8 @@
         "title": "Codey Rocky (Makeblock): a Scratch and Python educational robot"
       },
       {
-        "href": "/en/smart-home/best-zigbee-dongle-home-assistant/",
-        "title": "Best Zigbee dongle for Home Assistant (2026): compared"
+        "href": "/en/monkmakes-plant-monitor-soil-moisture-sensor/",
+        "title": "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
       }
     ],
     "/en/makeblock-cyberpi-overview/": [
@@ -4291,7 +4291,7 @@
       },
       {
         "href": "/en/best-robot-for-an-8-year-old/",
-        "title": "Best coding robot for an 8-year-old"
+        "title": "Best coding robot for an 8-year-old (2026)"
       },
       {
         "href": "/en/python-course/",
@@ -4347,7 +4347,7 @@
       },
       {
         "href": "/en/scratch-programmable-robot/",
-        "title": "Which programmable robot for Scratch in 2026?"
+        "title": "Which programmable robot for Scratch in 2026? (tutorial)"
       },
       {
         "href": "/en/python-text-files/",
@@ -4427,7 +4427,7 @@
     "/en/mbot-my-first-educational-robot/": [
       {
         "href": "/en/best-robot-for-an-8-year-old/",
-        "title": "Best coding robot for an 8-year-old"
+        "title": "Best coding robot for an 8-year-old (2026)"
       },
       {
         "href": "/en/python-development-environment/",
@@ -4575,7 +4575,7 @@
       },
       {
         "href": "/en/smart-home/esp32-esphome-temperature-sensor/",
-        "title": "ESP32 + ESPHome: room temperature sensor for Home Assistant"
+        "title": "ESP32 + ESPHome: room temperature sensor for Home Assistant (tutorial)"
       }
     ],
     "/en/mbot2-vs-cyberpi/": [
@@ -4598,12 +4598,12 @@
         "title": "HOW WE Measure"
       },
       {
-        "href": "/en/monkmakes-plant-monitor-soil-moisture-sensor/",
-        "title": "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
-      },
-      {
         "href": "/en/python-intermediate-modules/",
         "title": "Intermediate Python: modules, packages, and imports"
+      },
+      {
+        "href": "/en/educational-robots-ages-4-7/",
+        "title": "Educational Robots Ages 4 7"
       }
     ],
     "/en/mbot3-release-date-rumors-mbot2-rover-alternatives/": [
@@ -4630,8 +4630,8 @@
         "title": "Smart home beginner mistakes (FAQ)"
       },
       {
-        "href": "/en/python-todo-notebook-2-read-write-json/",
-        "title": "Python todo notebook (2/6): read and write JSON"
+        "href": "/en/mbot3-release-date-rumors-mbot2-rover-alternatives/",
+        "title": "mBot3 release date rumors and alternatives (mBot2 Rover, 2026)"
       }
     ],
     "/en/monkmakes-plant-monitor-unboxing/": [
@@ -4693,7 +4693,7 @@
     "/en/partners/aosu-da/": [
       {
         "href": "/en/best-robot-for-a-4-year-old/",
-        "title": "Best coding robot for a 4-year-old"
+        "title": "Best coding robot for a 4-year-old (2026)"
       },
       {
         "href": "/en/python-battleship-3-placing-ships/",
@@ -4724,12 +4724,12 @@
         "title": "Educational robots around $200: 2026 guide"
       },
       {
-        "href": "/en/mbot3-release-date-rumors-mbot2-rover-alternatives/",
-        "title": "mBot3 release date rumors and alternatives (mBot2 Rover, 2026)"
-      },
-      {
         "href": "/en/lego-education-computer-science-ai-2026-spike-prime-alternatives/",
         "title": "LEGO Education Computer Science & AI (2026): price and Spike alternatives"
+      },
+      {
+        "href": "/en/smart-home/error/aqara-interview-sleep/",
+        "title": "Aqara — interview failed (capteur endormi)"
       }
     ],
     "/en/price-drops/how-we-measure/": [
@@ -4959,7 +4959,7 @@
     "/en/python-conditions-if-else/": [
       {
         "href": "/en/scratch-programmable-robot/",
-        "title": "Which programmable robot for Scratch in 2026?"
+        "title": "Which programmable robot for Scratch in 2026? (tutorial)"
       },
       {
         "href": "/en/smart-home/error/ha-supervisor-emmc-recorder/",
@@ -5009,7 +5009,7 @@
       },
       {
         "href": "/en/arduino-c-types-variables/",
-        "title": "Arduino C lesson 2: types, variables and constants"
+        "title": "Arduino C lesson 2: types, variables and constants (tutorial)"
       }
     ],
     "/en/python-errors-and-debugging/": [
@@ -5201,7 +5201,7 @@
       },
       {
         "href": "/en/smart-home/esp32-esphome-temperature-sensor/",
-        "title": "ESP32 + ESPHome: room temperature sensor for Home Assistant"
+        "title": "ESP32 + ESPHome: room temperature sensor for Home Assistant (tutorial)"
       },
       {
         "href": "/en/mbot-review-worth-buying/",
@@ -5351,7 +5351,7 @@
     "/en/python-mini-terminal-game/": [
       {
         "href": "/en/best-robot-for-a-10-year-old/",
-        "title": "Best robot for a 10-year-old (Christmas 2026)"
+        "title": "Best robot for a 10-year-old (2026)"
       },
       {
         "href": "/en/smart-home/best-zigbee-dongle-home-assistant/",
@@ -5359,7 +5359,7 @@
       },
       {
         "href": "/en/best-robot-for-a-4-year-old/",
-        "title": "Best coding robot for a 4-year-old"
+        "title": "Best coding robot for a 4-year-old (2026)"
       }
     ],
     "/en/python-packaging-pyproject/": [
@@ -5513,7 +5513,7 @@
       },
       {
         "href": "/en/scratch-programmable-robot/",
-        "title": "Which programmable robot for Scratch in 2026?"
+        "title": "Which programmable robot for Scratch in 2026? (tutorial)"
       }
     ],
     "/en/python-todo-notebook-1-brief-and-json/": [
@@ -5555,7 +5555,7 @@
       },
       {
         "href": "/en/install-mbot-blocks/",
-        "title": "Install mBot blocks in mBlock 5 (real screenshots)"
+        "title": "Install mBot blocks in mBlock 5 (real screenshots) (tutorial)"
       }
     ],
     "/en/python-todo-notebook-4-cli-menu/": [
@@ -5603,11 +5603,11 @@
     "/en/python-types-and-input/": [
       {
         "href": "/en/arduino-c-types-variables/",
-        "title": "Arduino C lesson 2: types, variables and constants"
+        "title": "Arduino C lesson 2: types, variables and constants (tutorial)"
       },
       {
         "href": "/en/esp32-esphome-homey-pro-getting-started/",
-        "title": "First steps with an ESP32 on ESPHome: wiring the Plant Monitor and adding it to the Homey Pro"
+        "title": "First steps with an ESP32 on ESPHome: wiring the Plant Monitor and adding it to the Homey Pro (tutorial)"
       },
       {
         "href": "/en/mblock-bluetooth-troubleshooting/",
@@ -5687,7 +5687,7 @@
     "/en/raspberry-pi-5-which-ram/": [
       {
         "href": "/en/install-mbot-blocks/",
-        "title": "Install mBot blocks in mBlock 5 (real screenshots)"
+        "title": "Install mBot blocks in mBlock 5 (real screenshots) (tutorial)"
       },
       {
         "href": "/en/python-conditions-if-else/",
@@ -5925,7 +5925,7 @@
     "/en/smart-home/begin-smart-home-complete-guide/": [
       {
         "href": "/en/best-robot-for-a-10-year-old/",
-        "title": "Best robot for a 10-year-old (Christmas 2026)"
+        "title": "Best robot for a 10-year-old (2026)"
       },
       {
         "href": "/en/smart-home/raspberry-pi-pir-motion-sensor-lighting/",
@@ -5975,7 +5975,7 @@
       },
       {
         "href": "/en/best-robot-for-an-8-year-old/",
-        "title": "Best coding robot for an 8-year-old"
+        "title": "Best coding robot for an 8-year-old (2026)"
       }
     ],
     "/en/smart-home/connected-garage-door/": [
@@ -6063,7 +6063,7 @@
       },
       {
         "href": "/en/smart-home/install-home-assistant-raspberry-pi-5/",
-        "title": "Install Home Assistant on Raspberry Pi 5 (2026 condensed guide)"
+        "title": "Install Home Assistant on Raspberry Pi 5 (2026 condensed guide) (tutorial)"
       },
       {
         "href": "/en/smart-home/best-zigbee-dongle-home-assistant/",
@@ -6347,7 +6347,7 @@
       },
       {
         "href": "/en/smart-home/install-home-assistant-raspberry-pi-5/",
-        "title": "Install Home Assistant on Raspberry Pi 5 (2026 condensed guide)"
+        "title": "Install Home Assistant on Raspberry Pi 5 (2026 condensed guide) (tutorial)"
       }
     ],
     "/en/smart-home/homey-pro-mini-unboxing-setup/": [
@@ -6725,7 +6725,7 @@
       },
       {
         "href": "/en/smart-home/install-home-assistant-raspberry-pi-5/",
-        "title": "Install Home Assistant on Raspberry Pi 5 (2026 condensed guide)"
+        "title": "Install Home Assistant on Raspberry Pi 5 (2026 condensed guide) (tutorial)"
       }
     ],
     "/en/smart-home/spare-parts-sensors-compatible-budget/": [
@@ -6856,16 +6856,16 @@
     ],
     "/en/stem-lab-3d-printer-2026-2027/": [
       {
-        "href": "/en/monkmakes-plant-monitor-soil-moisture-sensor/",
-        "title": "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
-      },
-      {
         "href": "/en/best-python-programmable-robot/",
         "title": "Best Python programmable robot: a complete 2026 guide"
       },
       {
         "href": "/en/best-robot-for-a-4-year-old/",
-        "title": "Best coding robot for a 4-year-old"
+        "title": "Best coding robot for a 4-year-old (2026)"
+      },
+      {
+        "href": "/en/smart-home/error/shelly-dimmer-calibration-failed/",
+        "title": "Shelly Dimmer 2 — calibration failed (flicker / charge < 10 W)"
       }
     ],
     "/en/thymio-3-review-price-vs-mbot2/": [
@@ -6875,7 +6875,7 @@
       },
       {
         "href": "/en/smart-home/install-home-assistant-raspberry-pi-5/",
-        "title": "Install Home Assistant on Raspberry Pi 5 (2026 condensed guide)"
+        "title": "Install Home Assistant on Raspberry Pi 5 (2026 condensed guide) (tutorial)"
       },
       {
         "href": "/en/smart-home/error/ha-supervisor-emmc-recorder/",
@@ -6995,7 +6995,7 @@
       },
       {
         "href": "/es/primeros-pasos-esp32-esphome-homey-pro/",
-        "title": "Primeros pasos con un ESP32 en ESPHome: conectar el Plant Monitor y añadirlo al Homey Pro"
+        "title": "Primeros pasos con un ESP32 en ESPHome: conectar el Plant Monitor y añadirlo al Homey Pro (tutorial)"
       },
       {
         "href": "/es/domotica/esp32-esphome-sensor-temperatura/",
@@ -7033,7 +7033,7 @@
     "/es/actividad-mbot-hacer-parpadear-leds/": [
       {
         "href": "/es/robot-programable-8-anos/",
-        "title": "Robot programable para 8 años: bloques y sensores"
+        "title": "Robot programable para 8 años: guía 2026"
       },
       {
         "href": "/es/domotica/errores-principiante-domotica-faq/",
@@ -7167,7 +7167,7 @@
       },
       {
         "href": "/es/raspberry-pi-3-vs-4-vs-5/",
-        "title": "Raspberry Pi 3 vs 4 vs 5: ¿cuál comprar en 2026?"
+        "title": "Raspberry Pi 3 vs 4 vs 5: cuál comprar en 2026"
       }
     ],
     "/es/colaboracion/": [
@@ -7209,7 +7209,7 @@
       },
       {
         "href": "/es/domotica/matter-1-6-novedades-nfc-casa-inteligente/",
-        "title": "Matter 1.6 (17 junio 2026): NFC, multi-admin y hogar inteligente"
+        "title": "Matter 1.6 (17 junio 2026): NFC, multi-admin y hogar conectado"
       }
     ],
     "/es/conecta-4-python-3-turnos/": [
@@ -7509,7 +7509,7 @@
     "/es/domotica/hogar-inteligente-2027-home-assistant-homey-jeedom-alexa/": [
       {
         "href": "/es/domotica/home-assistant-2026-10-matter-reolink-tuya-baterias/",
-        "title": "Home Assistant 2026.10 (7 oct 2026): Matter, Reolink, Tuya local y baterías"
+        "title": "Home Assistant 2026.10 (7 oct. 2026): Matter, Reolink, Tuya local y baterías"
       },
       {
         "href": "/es/domotica/raspberry-pi-sensor-puerta-notificacion/",
@@ -7545,7 +7545,7 @@
       },
       {
         "href": "/es/domotica/home-assistant-2026-10-matter-reolink-tuya-baterias/",
-        "title": "Home Assistant 2026.10 (7 oct 2026): Matter, Reolink, Tuya local y baterías"
+        "title": "Home Assistant 2026.10 (7 oct. 2026): Matter, Reolink, Tuya local y baterías"
       }
     ],
     "/es/domotica/home-assistant-jeedom-homey-que-sistema/": [
@@ -7607,7 +7607,7 @@
     "/es/domotica/instalar-esphome-home-assistant/": [
       {
         "href": "/es/domotica/home-assistant-2026-10-matter-reolink-tuya-baterias/",
-        "title": "Home Assistant 2026.10 (7 oct 2026): Matter, Reolink, Tuya local y baterías"
+        "title": "Home Assistant 2026.10 (7 oct. 2026): Matter, Reolink, Tuya local y baterías"
       },
       {
         "href": "/es/domotica/hogar-inteligente-2027-home-assistant-homey-jeedom-alexa/",
@@ -7681,7 +7681,7 @@
       },
       {
         "href": "/es/domotica/instalar-home-assistant-raspberry-pi-5/",
-        "title": "Instalar Home Assistant en Raspberry Pi 5: guía completa 2026"
+        "title": "Instalar Home Assistant en Raspberry Pi 5: guía completa 2026 (tutorial)"
       },
       {
         "href": "/es/domotica/robot-aspirador-menos-200-euros/",
@@ -7727,7 +7727,7 @@
       },
       {
         "href": "/es/domotica/instalar-home-assistant-raspberry-pi-5/",
-        "title": "Instalar Home Assistant en Raspberry Pi 5: guía completa 2026"
+        "title": "Instalar Home Assistant en Raspberry Pi 5: guía completa 2026 (tutorial)"
       }
     ],
     "/es/domotica/protocolos-domotica-zigbee-wifi-thread-matter/": [
@@ -7737,7 +7737,7 @@
       },
       {
         "href": "/es/domotica/matter-1-6-novedades-nfc-casa-inteligente/",
-        "title": "Matter 1.6 (17 junio 2026): NFC, multi-admin y hogar inteligente"
+        "title": "Matter 1.6 (17 junio 2026): NFC, multi-admin y hogar conectado"
       },
       {
         "href": "/es/domotica/home-assistant-jeedom-homey-que-sistema/",
@@ -7825,7 +7825,7 @@
       },
       {
         "href": "/es/domotica/matter-1-6-novedades-nfc-casa-inteligente/",
-        "title": "Matter 1.6 (17 junio 2026): NFC, multi-admin y hogar inteligente"
+        "title": "Matter 1.6 (17 junio 2026): NFC, multi-admin y hogar conectado"
       }
     ],
     "/es/domotica/que-box-domotica-elegir-principiante/": [
@@ -7835,7 +7835,7 @@
       },
       {
         "href": "/es/domotica/instalar-home-assistant-raspberry-pi-5/",
-        "title": "Instalar Home Assistant en Raspberry Pi 5: guía completa 2026"
+        "title": "Instalar Home Assistant en Raspberry Pi 5: guía completa 2026 (tutorial)"
       },
       {
         "href": "/es/domotica/raspberry-pi-estacion-meteo-bme280/",
@@ -7863,7 +7863,7 @@
       },
       {
         "href": "/es/domotica/home-assistant-2026-10-matter-reolink-tuya-baterias/",
-        "title": "Home Assistant 2026.10 (7 oct 2026): Matter, Reolink, Tuya local y baterías"
+        "title": "Home Assistant 2026.10 (7 oct. 2026): Matter, Reolink, Tuya local y baterías"
       },
       {
         "href": "/es/domotica/simulador-cobertura-zigbee/",
@@ -8143,7 +8143,7 @@
       },
       {
         "href": "/es/domotica/instalar-home-assistant-raspberry-pi-5/",
-        "title": "Instalar Home Assistant en Raspberry Pi 5: guía completa 2026"
+        "title": "Instalar Home Assistant en Raspberry Pi 5: guía completa 2026 (tutorial)"
       },
       {
         "href": "/es/conecta-4-python-4-cuatro-en-linea/",
@@ -8161,7 +8161,7 @@
       },
       {
         "href": "/es/instalar-mblock-5-windows/",
-        "title": "Instalar mBlock 5 en Windows 10/11 (controlador CH340)"
+        "title": "Instalar mBlock 5 en Windows 10/11 (controlador CH340) (tutorial)"
       }
     ],
     "/es/": [
@@ -8175,7 +8175,7 @@
       },
       {
         "href": "/es/robot-programable-5-anos/",
-        "title": "Robot a los 5 años sin pantalla: Botley, Bee-Bot o Code & Go"
+        "title": "Robot programable para 5 años: guía 2026"
       }
     ],
     "/es/instalar-bloques-mbot/": [
@@ -8307,7 +8307,7 @@
     "/es/marca-raspberry-pi/": [
       {
         "href": "/es/instalar-bloques-mbot/",
-        "title": "Instalar los bloques del mBot en mBlock 5 (capturas reales)"
+        "title": "Instalar los bloques del mBot en mBlock 5 (capturas reales) (tutorial)"
       },
       {
         "href": "/es/domotica/proyectos-esp32-domotica/",
@@ -8377,7 +8377,7 @@
     "/es/mblock-vs-scratch/": [
       {
         "href": "/es/robot-programable-8-anos/",
-        "title": "Robot programable para 8 años: bloques y sensores"
+        "title": "Robot programable para 8 años: guía 2026"
       },
       {
         "href": "/es/domotica/agente-ia-homey-clave-api-advanced-flow/",
@@ -8441,13 +8441,13 @@
       },
       {
         "href": "/es/robot-programable-5-anos/",
-        "title": "Robot a los 5 años sin pantalla: Botley, Bee-Bot o Code & Go"
+        "title": "Robot programable para 5 años: guía 2026"
       }
     ],
     "/es/mbot-vs-mbot2/": [
       {
         "href": "/es/domotica/matter-1-6-novedades-nfc-casa-inteligente/",
-        "title": "Matter 1.6 (17 junio 2026): NFC, multi-admin y hogar inteligente"
+        "title": "Matter 1.6 (17 junio 2026): NFC, multi-admin y hogar conectado"
       },
       {
         "href": "/es/conecta-4-python-5-tablas/",
@@ -8549,7 +8549,7 @@
       },
       {
         "href": "/es/domotica/instalar-home-assistant-raspberry-pi-5/",
-        "title": "Instalar Home Assistant en Raspberry Pi 5: guía completa 2026"
+        "title": "Instalar Home Assistant en Raspberry Pi 5: guía completa 2026 (tutorial)"
       },
       {
         "href": "/es/montaje-conexion-osoyoo-sport-car-v1/",
@@ -8563,7 +8563,7 @@
       },
       {
         "href": "/es/domotica/instalar-home-assistant-raspberry-pi-5/",
-        "title": "Instalar Home Assistant en Raspberry Pi 5: guía completa 2026"
+        "title": "Instalar Home Assistant en Raspberry Pi 5: guía completa 2026 (tutorial)"
       },
       {
         "href": "/es/domotica/domotica-alquiler-sin-obras/",
@@ -8689,7 +8689,7 @@
       },
       {
         "href": "/es/domotica/matter-1-6-novedades-nfc-casa-inteligente/",
-        "title": "Matter 1.6 (17 junio 2026): NFC, multi-admin y hogar inteligente"
+        "title": "Matter 1.6 (17 junio 2026): NFC, multi-admin y hogar conectado"
       },
       {
         "href": "/es/robots-educativos-2026-2027-calendario-guia-compra/",
@@ -8801,7 +8801,7 @@
       },
       {
         "href": "/es/instalar-bloques-mbot/",
-        "title": "Instalar los bloques del mBot en mBlock 5 (capturas reales)"
+        "title": "Instalar los bloques del mBot en mBlock 5 (capturas reales) (tutorial)"
       },
       {
         "href": "/es/robots-educativos-2026-2027-calendario-guia-compra/",
@@ -8889,13 +8889,13 @@
       },
       {
         "href": "/es/robot-programable-4-anos/",
-        "title": "Robot programable para 4 años"
+        "title": "Robot programable para 4 años: guía 2026"
       }
     ],
     "/es/robot-programable-7-anos/": [
       {
         "href": "/es/domotica/home-assistant-2026-10-matter-reolink-tuya-baterias/",
-        "title": "Home Assistant 2026.10 (7 oct 2026): Matter, Reolink, Tuya local y baterías"
+        "title": "Home Assistant 2026.10 (7 oct. 2026): Matter, Reolink, Tuya local y baterías"
       },
       {
         "href": "/es/mbot-mi-primer-robot-educativo/",
@@ -9035,7 +9035,7 @@
     "/es/sensor-humedad-suelo-monkmakes-plant-monitor/": [
       {
         "href": "/es/raspberry-pi-3-vs-4-vs-5/",
-        "title": "Raspberry Pi 3 vs 4 vs 5: ¿cuál comprar en 2026?"
+        "title": "Raspberry Pi 3 vs 4 vs 5: cuál comprar en 2026"
       },
       {
         "href": "/es/shelly-gen4-que-modulo-elegir/",
@@ -9161,7 +9161,7 @@
     "/es/unboxing-joy-pi-note-2-raspberry-pi-5/": [
       {
         "href": "/es/robot-programable-8-anos/",
-        "title": "Robot programable para 8 años: bloques y sensores"
+        "title": "Robot programable para 8 años: guía 2026"
       },
       {
         "href": "/es/robots-educativos-4-7-anos/",
@@ -9299,7 +9299,7 @@
       },
       {
         "href": "/it/installare-mblock-5-windows/",
-        "title": "Installare mBlock 5 su Windows 10/11 (driver CH340)"
+        "title": "Installare mBlock 5 su Windows 10/11 (driver CH340) (tutorial)"
       },
       {
         "href": "/it/progetti-mbot-un-ora/",
@@ -9317,7 +9317,7 @@
       },
       {
         "href": "/it/domotica/raspberry-pi-stazione-meteo-bme280/",
-        "title": "Stazione meteo Raspberry Pi con BME280 e storico SQLite: tutorial + codice"
+        "title": "Stazione meteo Raspberry Pi con BME280 e storico SQLite"
       }
     ],
     "/it/arduino-c/": [
@@ -9373,7 +9373,7 @@
       },
       {
         "href": "/it/installare-mblock-5-windows/",
-        "title": "Installare mBlock 5 su Windows 10/11 (driver CH340)"
+        "title": "Installare mBlock 5 su Windows 10/11 (driver CH340) (tutorial)"
       }
     ],
     "/it/attivita-mbot-misurare-distanze/": [
@@ -9425,7 +9425,7 @@
       },
       {
         "href": "/it/installare-blocchi-mbot/",
-        "title": "Installare i blocchi mBot in mBlock 5 (screenshot reali)"
+        "title": "Installare i blocchi mBot in mBlock 5 (screenshot reali) (tutorial)"
       },
       {
         "href": "/it/domotica/ricambi-sensori-compatibili-economici/",
@@ -9453,11 +9453,11 @@
       },
       {
         "href": "/it/domotica/raspberry-pi-stazione-meteo-bme280/",
-        "title": "Stazione meteo Raspberry Pi con BME280 e storico SQLite: tutorial + codice"
+        "title": "Stazione meteo Raspberry Pi con BME280 e storico SQLite"
       },
       {
         "href": "/it/miglior-robot-programmabile-per-bambini/",
-        "title": "Robot programmabile bambini: confronto per età (Natale 2026)"
+        "title": "Robot programmabile bambini: confronto per età (2026)"
       }
     ],
     "/it/domotica/agente-ia-homey-chiave-api-advanced-flow/": [
@@ -9575,7 +9575,7 @@
     "/it/domotica/error/": [
       {
         "href": "/it/domotica/home-assistant-2026-10-matter-reolink-tuya-batterie/",
-        "title": "Home Assistant 2026.10 (7 ott 2026): Matter, Reolink, Tuya locale e batterie"
+        "title": "Home Assistant 2026.10 (7 ott. 2026): Matter, Reolink, Tuya locale e batterie"
       },
       {
         "href": "/it/domotica/progetti-esp32-domotica/",
@@ -9593,7 +9593,7 @@
       },
       {
         "href": "/it/domotica/esp32-esphome-sensore-temperatura/",
-        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant"
+        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant (tutorial)"
       },
       {
         "href": "/it/domotica/home-assistant-vs-homey-pro/",
@@ -9603,7 +9603,7 @@
     "/it/domotica/esp32-esphome-sensore-temperatura/": [
       {
         "href": "/it/domotica/installare-home-assistant-raspberry-pi-5/",
-        "title": "Installare Home Assistant su Raspberry Pi 5: guida completa 2026"
+        "title": "Installare Home Assistant su Raspberry Pi 5: guida completa 2026 (tutorial)"
       },
       {
         "href": "/it/domotica/come-iniziare/",
@@ -9611,7 +9611,7 @@
       },
       {
         "href": "/it/domotica/raspberry-pi-stazione-meteo-bme280/",
-        "title": "Stazione meteo Raspberry Pi con BME280 e storico SQLite: tutorial + codice"
+        "title": "Stazione meteo Raspberry Pi con BME280 e storico SQLite"
       }
     ],
     "/it/domotica/flashare-esp32-esphome/": [
@@ -9771,7 +9771,7 @@
     "/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/": [
       {
         "href": "/it/domotica/esp32-esphome-sensore-temperatura/",
-        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant"
+        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant (tutorial)"
       },
       {
         "href": "/it/domotica/installare-esphome-home-assistant/",
@@ -9803,7 +9803,7 @@
       },
       {
         "href": "/it/domotica/home-assistant-2026-10-matter-reolink-tuya-batterie/",
-        "title": "Home Assistant 2026.10 (7 ott 2026): Matter, Reolink, Tuya locale e batterie"
+        "title": "Home Assistant 2026.10 (7 ott. 2026): Matter, Reolink, Tuya locale e batterie"
       },
       {
         "href": "/it/domotica/unboxing-kit-electrohobby-esp32/",
@@ -9817,7 +9817,7 @@
       },
       {
         "href": "/it/domotica/installare-home-assistant-raspberry-pi-5/",
-        "title": "Installare Home Assistant su Raspberry Pi 5: guida completa 2026"
+        "title": "Installare Home Assistant su Raspberry Pi 5: guida completa 2026 (tutorial)"
       },
       {
         "href": "/it/domotica/errori-principianti-domotica-faq/",
@@ -9887,17 +9887,17 @@
       },
       {
         "href": "/it/domotica/installare-home-assistant-raspberry-pi-5/",
-        "title": "Installare Home Assistant su Raspberry Pi 5: guida completa 2026"
+        "title": "Installare Home Assistant su Raspberry Pi 5: guida completa 2026 (tutorial)"
       },
       {
         "href": "/it/domotica/home-assistant-2026-10-matter-reolink-tuya-batterie/",
-        "title": "Home Assistant 2026.10 (7 ott 2026): Matter, Reolink, Tuya locale e batterie"
+        "title": "Home Assistant 2026.10 (7 ott. 2026): Matter, Reolink, Tuya locale e batterie"
       }
     ],
     "/it/domotica/prime-automazioni-domotica/": [
       {
         "href": "/it/domotica/esp32-esphome-sensore-temperatura/",
-        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant"
+        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant (tutorial)"
       },
       {
         "href": "/it/domotica/installare-esphome-home-assistant/",
@@ -9905,7 +9905,7 @@
       },
       {
         "href": "/it/domotica/raspberry-pi-stazione-meteo-bme280/",
-        "title": "Stazione meteo Raspberry Pi con BME280 e storico SQLite: tutorial + codice"
+        "title": "Stazione meteo Raspberry Pi con BME280 e storico SQLite"
       }
     ],
     "/it/domotica/primi-dispositivi-domotica-da-comprare/": [
@@ -9957,7 +9957,7 @@
       },
       {
         "href": "/it/domotica/esp32-esphome-sensore-temperatura/",
-        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant"
+        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant (tutorial)"
       },
       {
         "href": "/it/domotica/installare-esphome-home-assistant/",
@@ -9989,7 +9989,7 @@
       },
       {
         "href": "/it/domotica/esp32-esphome-sensore-temperatura/",
-        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant"
+        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant (tutorial)"
       }
     ],
     "/it/domotica/raspberry-pi-co2-scd41-home-assistant/": [
@@ -10079,7 +10079,7 @@
     "/it/domotica/robot-aspirapolvere-navigazione-lidar/": [
       {
         "href": "/it/domotica/installare-home-assistant-raspberry-pi-5/",
-        "title": "Installare Home Assistant su Raspberry Pi 5: guida completa 2026"
+        "title": "Installare Home Assistant su Raspberry Pi 5: guida completa 2026 (tutorial)"
       },
       {
         "href": "/it/domotica/matter-thread-zigbee-wifi-quale-protocollo-2027/",
@@ -10139,7 +10139,7 @@
       },
       {
         "href": "/it/domotica/matter-1-6-novita-nfc-smart-home/",
-        "title": "Matter 1.6 (17 giugno 2026): NFC, multi-admin e casa intelligente"
+        "title": "Matter 1.6 (17 giugno 2026): NFC, multi-admin e smart home"
       },
       {
         "href": "/it/domotica/home-assistant-vs-homey-pro/",
@@ -10153,7 +10153,7 @@
       },
       {
         "href": "/it/domotica/esp32-esphome-sensore-temperatura/",
-        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant"
+        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant (tutorial)"
       },
       {
         "href": "/it/domotica/installare-esphome-home-assistant/",
@@ -10227,7 +10227,7 @@
       },
       {
         "href": "/it/domotica/home-assistant-2026-10-matter-reolink-tuya-batterie/",
-        "title": "Home Assistant 2026.10 (7 ott 2026): Matter, Reolink, Tuya locale e batterie"
+        "title": "Home Assistant 2026.10 (7 ott. 2026): Matter, Reolink, Tuya locale e batterie"
       }
     ],
     "/it/domotica/test-homey-pro-unboxing-installazione/": [
@@ -10303,7 +10303,7 @@
     "/it/forza-quattro-python-2-visualizzazione/": [
       {
         "href": "/it/marchio-raspberry-pi/",
-        "title": "Raspberry Pi: il nostro parere sul marchio"
+        "title": "Raspberry Pi: our take on the brand (Pi 3, 4, 5)"
       },
       {
         "href": "/it/marchio-elegoo/",
@@ -10345,7 +10345,7 @@
     "/it/forza-quattro-python-5-pareggio/": [
       {
         "href": "/it/installare-mblock-5-windows/",
-        "title": "Installare mBlock 5 su Windows 10/11 (driver CH340)"
+        "title": "Installare mBlock 5 su Windows 10/11 (driver CH340) (tutorial)"
       },
       {
         "href": "/it/forza-quattro-python-3-turni/",
@@ -10443,7 +10443,7 @@
     "/it/kit-robot-arduino-per-bambini/": [
       {
         "href": "/it/domotica/esp32-esphome-sensore-temperatura/",
-        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant"
+        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant (tutorial)"
       },
       {
         "href": "/it/domotica/casa-intelligente-2027-home-assistant-homey-jeedom-alexa/",
@@ -10485,7 +10485,7 @@
     "/it/marchi/": [
       {
         "href": "/it/domotica/home-assistant-2026-10-matter-reolink-tuya-batterie/",
-        "title": "Home Assistant 2026.10 (7 ott 2026): Matter, Reolink, Tuya locale e batterie"
+        "title": "Home Assistant 2026.10 (7 ott. 2026): Matter, Reolink, Tuya locale e batterie"
       },
       {
         "href": "/it/accessori-mbot-da-dove-iniziare/",
@@ -10517,7 +10517,7 @@
       },
       {
         "href": "/it/installare-mblock-5-windows/",
-        "title": "Installare mBlock 5 su Windows 10/11 (driver CH340)"
+        "title": "Installare mBlock 5 su Windows 10/11 (driver CH340) (tutorial)"
       },
       {
         "href": "/it/forza-quattro-python-5-pareggio/",
@@ -10545,7 +10545,7 @@
       },
       {
         "href": "/it/domotica/matter-1-6-novita-nfc-smart-home/",
-        "title": "Matter 1.6 (17 giugno 2026): NFC, multi-admin e casa intelligente"
+        "title": "Matter 1.6 (17 giugno 2026): NFC, multi-admin e smart home"
       },
       {
         "href": "/it/robot-educativo-sotto-100-euro/",
@@ -10577,7 +10577,7 @@
       },
       {
         "href": "/it/robot-programmabile-5-anni/",
-        "title": "Robot a 5 anni senza schermo: Botley, Bee-Bot o Code & Go"
+        "title": "Robot programmabile a 5 anni: guida 2026"
       }
     ],
     "/it/mblock-bluetooth-problemi/": [
@@ -10597,7 +10597,7 @@
     "/it/mblock-online-senza-installazione/": [
       {
         "href": "/it/installare-blocchi-mbot/",
-        "title": "Installare i blocchi mBot in mBlock 5 (screenshot reali)"
+        "title": "Installare i blocchi mBot in mBlock 5 (screenshot reali) (tutorial)"
       },
       {
         "href": "/it/marchi/",
@@ -10615,7 +10615,7 @@
       },
       {
         "href": "/it/domotica/raspberry-pi-stazione-meteo-bme280/",
-        "title": "Stazione meteo Raspberry Pi con BME280 e storico SQLite: tutorial + codice"
+        "title": "Stazione meteo Raspberry Pi con BME280 e storico SQLite"
       },
       {
         "href": "/it/progetti-mbot-un-ora/",
@@ -10769,7 +10769,7 @@
       },
       {
         "href": "/it/robot-programmabile-8-anni/",
-        "title": "Robot programmabile a 8 anni: blocchi e sensori"
+        "title": "Robot programmabile a 8 anni: guida 2026"
       },
       {
         "href": "/it/domotica/progetti/",
@@ -10881,7 +10881,7 @@
       },
       {
         "href": "/it/miglior-robot-programmabile-per-bambini/",
-        "title": "Robot programmabile bambini: confronto per età (Natale 2026)"
+        "title": "Robot programmabile bambini: confronto per età (2026)"
       },
       {
         "href": "/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/",
@@ -10895,7 +10895,7 @@
       },
       {
         "href": "/it/domotica/raspberry-pi-stazione-meteo-bme280/",
-        "title": "Stazione meteo Raspberry Pi con BME280 e storico SQLite: tutorial + codice"
+        "title": "Stazione meteo Raspberry Pi con BME280 e storico SQLite"
       },
       {
         "href": "/it/python-forza-4-6-gioco-completo/",
@@ -10909,7 +10909,7 @@
       },
       {
         "href": "/it/domotica/esp32-esphome-sensore-temperatura/",
-        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant"
+        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant (tutorial)"
       },
       {
         "href": "/it/domotica/installare-esphome-home-assistant/",
@@ -10919,7 +10919,7 @@
     "/it/python-forza-4-1-griglia/": [
       {
         "href": "/it/robot-programmabile-4-anni/",
-        "title": "Robot per bambini di 4 anni: quale scegliere (senza schermo)"
+        "title": "Robot programmabile a 4 anni: guida 2026"
       },
       {
         "href": "/it/python-tipi-e-input/",
@@ -10975,11 +10975,11 @@
     "/it/python-pathlib/": [
       {
         "href": "/it/domotica/esp32-esphome-sensore-temperatura/",
-        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant"
+        "title": "ESP32 e ESPHome: sensore temperatura in Home Assistant (tutorial)"
       },
       {
         "href": "/it/domotica/matter-1-6-novita-nfc-smart-home/",
-        "title": "Matter 1.6 (17 giugno 2026): NFC, multi-admin e casa intelligente"
+        "title": "Matter 1.6 (17 giugno 2026): NFC, multi-admin e smart home"
       },
       {
         "href": "/it/domotica/installare-esphome-home-assistant/",
@@ -11101,7 +11101,7 @@
     "/it/robot-educativi-10-14-anni/": [
       {
         "href": "/it/installare-blocchi-mbot/",
-        "title": "Installare i blocchi mBot in mBlock 5 (screenshot reali)"
+        "title": "Installare i blocchi mBot in mBlock 5 (screenshot reali) (tutorial)"
       },
       {
         "href": "/it/domotica/flashare-esp32-esphome/",
@@ -11319,7 +11319,7 @@
       },
       {
         "href": "/it/robot-programmabile-4-anni/",
-        "title": "Robot per bambini di 4 anni: quale scegliere (senza schermo)"
+        "title": "Robot programmabile a 4 anni: guida 2026"
       }
     ],
     "/it/scaricare-mblock-5-gratis/": [
@@ -11423,11 +11423,11 @@
     "/it/thymio-3-recensione-prezzo-vs-mbot2/": [
       {
         "href": "/it/robot-programmabile-8-anni/",
-        "title": "Robot programmabile a 8 anni: blocchi e sensori"
+        "title": "Robot programmabile a 8 anni: guida 2026"
       },
       {
         "href": "/it/marchio-raspberry-pi/",
-        "title": "Raspberry Pi: il nostro parere sul marchio"
+        "title": "Raspberry Pi: our take on the brand (Pi 3, 4, 5)"
       },
       {
         "href": "/it/robot-educativo-sotto-100-euro/",
@@ -11689,7 +11689,7 @@
       },
       {
         "href": "/nl/eerste-stappen-esp32-esphome-homey-pro/",
-        "title": "Eerste stappen met een ESP32 op ESPHome: de Plant Monitor aansluiten en toevoegen aan de Homey Pro"
+        "title": "Eerste stappen met een ESP32 op ESPHome: de Plant Monitor aansluiten en toevoegen aan de Homey Pro (tutorial)"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12323,7 +12323,7 @@
       },
       {
         "href": "/nl/eerste-stappen-esp32-esphome-homey-pro/",
-        "title": "Eerste stappen met een ESP32 op ESPHome: de Plant Monitor aansluiten en toevoegen aan de Homey Pro"
+        "title": "Eerste stappen met een ESP32 op ESPHome: de Plant Monitor aansluiten en toevoegen aan de Homey Pro (tutorial)"
       },
       {
         "href": "/nl/heatzy-pilote-pro-test-stuurdraad-homey/",
@@ -12341,7 +12341,7 @@
     "/nl/unboxing-joy-pi-note-2-raspberry-pi-5/": [
       {
         "href": "/nl/eerste-stappen-esp32-esphome-homey-pro/",
-        "title": "Eerste stappen met een ESP32 op ESPHome: de Plant Monitor aansluiten en toevoegen aan de Homey Pro"
+        "title": "Eerste stappen met een ESP32 op ESPHome: de Plant Monitor aansluiten en toevoegen aan de Homey Pro (tutorial)"
       },
       {
         "href": "/nl/mbot-vs-lego-robot/",
@@ -12955,7 +12955,7 @@
       },
       {
         "href": "/uk/esp32-esphome-homey-pro-getting-started/",
-        "title": "First steps with an ESP32 on ESPHome: wiring the Plant Monitor and adding it to the Homey Pro"
+        "title": "First steps with an ESP32 on ESPHome: wiring the Plant Monitor and adding it to the Homey Pro (tutorial)"
       }
     ],
     "/uk/smart-home/esp32-smart-home-project-ideas/": [
@@ -13109,7 +13109,7 @@
       },
       {
         "href": "/robot-programmable-scratch-lequel-choisir/",
-        "title": "Robot programmable avec Scratch : lequel choisir en 2026 ?"
+        "title": "Robot programmable avec Scratch : lequel choisir en 2026 ? (tutoriel)"
       }
     ],
     "/activite-mbot-faire-defiler-un-texte/": [
@@ -13851,7 +13851,7 @@
       },
       {
         "href": "/domotique/esp32-esphome-capteur-temperature/",
-        "title": "Capteur température ESP32 + ESPHome (tuto Home Assistant)"
+        "title": "Capteur température ESP32 + ESPHome (tuto Home Assistant) (tutoriel)"
       }
     ],
     "/mise-en-route-raspberry-pi-3-modele-b/": [
@@ -14155,7 +14155,7 @@
       },
       {
         "href": "/c-arduino-types-variables/",
-        "title": "Arduino C — types, variables et constantes (20 exercices)"
+        "title": "Arduino C — types, variables et constantes (20 exercices) (tutoriel)"
       },
       {
         "href": "/programmation-enfant-a-quel-age-commencer/",
@@ -14263,7 +14263,7 @@
     "/python-bataille-navale-6-jeu-complet/": [
       {
         "href": "/robot-programmable-scratch-lequel-choisir/",
-        "title": "Robot programmable avec Scratch : lequel choisir en 2026 ?"
+        "title": "Robot programmable avec Scratch : lequel choisir en 2026 ? (tutoriel)"
       },
       {
         "href": "/domotique/debuter-domotique-par-ou-commencer/",
@@ -14299,7 +14299,7 @@
       },
       {
         "href": "/premiers-pas-esp32-esphome-homey-pro/",
-        "title": "Premiers pas avec un ESP32 sous ESPHome : brancher le Plant Monitor et l'ajouter au Homey Pro"
+        "title": "Premiers pas avec un ESP32 sous ESPHome : brancher le Plant Monitor et l'ajouter au Homey Pro (tutoriel)"
       }
     ],
     "/python-carnet-todo-2-lire-ecrire-json/": [
@@ -14333,7 +14333,7 @@
     "/python-carnet-todo-4-menu-cli/": [
       {
         "href": "/premiers-pas-esp32-esphome-homey-pro/",
-        "title": "Premiers pas avec un ESP32 sous ESPHome : brancher le Plant Monitor et l'ajouter au Homey Pro"
+        "title": "Premiers pas avec un ESP32 sous ESPHome : brancher le Plant Monitor et l'ajouter au Homey Pro (tutoriel)"
       },
       {
         "href": "/equiper-classe-robots-budget-packs-2026/",
@@ -14873,7 +14873,7 @@
       },
       {
         "href": "/robot-programmable-scratch-lequel-choisir/",
-        "title": "Robot programmable avec Scratch : lequel choisir en 2026 ?"
+        "title": "Robot programmable avec Scratch : lequel choisir en 2026 ? (tutoriel)"
       }
     ],
     "/quel-robot-educatif-entre-500-et-1000-euros-guide-2026/": [
@@ -15237,7 +15237,7 @@
       },
       {
         "href": "/premiers-pas-esp32-esphome-homey-pro/",
-        "title": "Premiers pas avec un ESP32 sous ESPHome : brancher le Plant Monitor et l'ajouter au Homey Pro"
+        "title": "Premiers pas avec un ESP32 sous ESPHome : brancher le Plant Monitor et l'ajouter au Homey Pro (tutoriel)"
       }
     ],
     "/sinscrire-sur-mblock/": [
@@ -15405,7 +15405,7 @@
       },
       {
         "href": "/domotique/esp32-esphome-capteur-temperature/",
-        "title": "Capteur température ESP32 + ESPHome (tuto Home Assistant)"
+        "title": "Capteur température ESP32 + ESPHome (tuto Home Assistant) (tutoriel)"
       }
     ],
     "/domotique/camera-surveillance-exterieure-solaire-iegeek/": [
@@ -15639,7 +15639,7 @@
       },
       {
         "href": "/domotique/esp32-esphome-capteur-temperature/",
-        "title": "Capteur température ESP32 + ESPHome (tuto Home Assistant)"
+        "title": "Capteur température ESP32 + ESPHome (tuto Home Assistant) (tutoriel)"
       },
       {
         "href": "/domotique/robot-aspirateur-laveur-serpilliere-station/",
@@ -15825,7 +15825,7 @@
       },
       {
         "href": "/domotique/esp32-esphome-capteur-temperature/",
-        "title": "Capteur température ESP32 + ESPHome (tuto Home Assistant)"
+        "title": "Capteur température ESP32 + ESPHome (tuto Home Assistant) (tutoriel)"
       }
     ],
     "/domotique/quelle-box-domotique-choisir-debutant/": [
@@ -19316,12 +19316,12 @@
         "title": "Python Battleship 4 Shots"
       },
       {
-        "href": "/uk/monkmakes-plant-monitor-soil-moisture-sensor/",
-        "title": "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
-      },
-      {
         "href": "/uk/python-hangman-2-word-list/",
         "title": "Python Hangman 2 Word List"
+      },
+      {
+        "href": "/uk/educational-robot-200-500-guide/",
+        "title": "Educational Robot 200 500 Guide"
       }
     ],
     "/ca/download-mblock-5-free/": [
@@ -19330,12 +19330,12 @@
         "title": "Python Battleship 4 Shots"
       },
       {
-        "href": "/ca/monkmakes-plant-monitor-soil-moisture-sensor/",
-        "title": "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
-      },
-      {
         "href": "/ca/python-hangman-2-word-list/",
         "title": "Python Hangman 2 Word List"
+      },
+      {
+        "href": "/ca/educational-robot-200-500-guide/",
+        "title": "Educational Robot 200 500 Guide"
       }
     ],
     "/uk/educational-robot-200-500-guide/": [
@@ -19629,7 +19629,7 @@
       },
       {
         "href": "/uk/esp32-esphome-homey-pro-getting-started/",
-        "title": "First steps with an ESP32 on ESPHome: wiring the Plant Monitor and adding it to the Homey Pro"
+        "title": "First steps with an ESP32 on ESPHome: wiring the Plant Monitor and adding it to the Homey Pro (tutorial)"
       }
     ],
     "/ca/equip-a-classroom-robot-packs-2026/": [
@@ -19643,7 +19643,7 @@
       },
       {
         "href": "/ca/esp32-esphome-homey-pro-getting-started/",
-        "title": "First steps with an ESP32 on ESPHome: wiring the Plant Monitor and adding it to the Homey Pro"
+        "title": "First steps with an ESP32 on ESPHome: wiring the Plant Monitor and adding it to the Homey Pro (tutorial)"
       }
     ],
     "/uk/first-mbot-program/": [
@@ -19880,8 +19880,8 @@
         "title": "Codey Rocky Makeblock"
       },
       {
-        "href": "/uk/smart-home/best-zigbee-dongle-home-assistant/",
-        "title": "Best Zigbee Dongle Home Assistant"
+        "href": "/uk/monkmakes-plant-monitor-soil-moisture-sensor/",
+        "title": "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
       }
     ],
     "/ca/makeblock-brand/": [
@@ -19894,8 +19894,8 @@
         "title": "Codey Rocky Makeblock"
       },
       {
-        "href": "/ca/smart-home/best-zigbee-dongle-home-assistant/",
-        "title": "Best Zigbee Dongle Home Assistant"
+        "href": "/ca/monkmakes-plant-monitor-soil-moisture-sensor/",
+        "title": "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
       }
     ],
     "/uk/makeblock-cyberpi-overview/": [
@@ -20816,6 +20816,10 @@
       {
         "href": "/uk/python-battleship-3-placing-ships/",
         "title": "Python Battleship 3 Placing Ships"
+      },
+      {
+        "href": "/uk/python-advanced-decorators/",
+        "title": "Python Advanced Decorators"
       }
     ],
     "/ca/partners/aosu-da/": [
@@ -20826,6 +20830,10 @@
       {
         "href": "/ca/python-battleship-3-placing-ships/",
         "title": "Python Battleship 3 Placing Ships"
+      },
+      {
+        "href": "/ca/python-advanced-decorators/",
+        "title": "Python Advanced Decorators"
       }
     ],
     "/uk/partners/": [
@@ -20862,12 +20870,12 @@
         "title": "Educational Robot Around 200"
       },
       {
-        "href": "/uk/mbot3-release-date-rumors-mbot2-rover-alternatives/",
-        "title": "Mbot3 Release Date Rumors Mbot2 Rover Alternatives"
-      },
-      {
         "href": "/uk/lego-education-computer-science-ai-2026-spike-prime-alternatives/",
         "title": "Lego Education Computer Science AI 2026 Spike Prime Alternatives"
+      },
+      {
+        "href": "/uk/smart-home/error/aqara-interview-sleep/",
+        "title": "Aqara Interview Sleep"
       }
     ],
     "/ca/partnership/": [
@@ -20876,12 +20884,12 @@
         "title": "Educational Robot Around 200"
       },
       {
-        "href": "/ca/mbot3-release-date-rumors-mbot2-rover-alternatives/",
-        "title": "Mbot3 Release Date Rumors Mbot2 Rover Alternatives"
-      },
-      {
         "href": "/ca/lego-education-computer-science-ai-2026-spike-prime-alternatives/",
         "title": "Lego Education Computer Science AI 2026 Spike Prime Alternatives"
+      },
+      {
+        "href": "/ca/smart-home/error/aqara-interview-sleep/",
+        "title": "Aqara Interview Sleep"
       }
     ],
     "/uk/programming-gifts-for-teens/": [
@@ -22571,7 +22579,7 @@
       },
       {
         "href": "/uk/esp32-esphome-homey-pro-getting-started/",
-        "title": "First steps with an ESP32 on ESPHome: wiring the Plant Monitor and adding it to the Homey Pro"
+        "title": "First steps with an ESP32 on ESPHome: wiring the Plant Monitor and adding it to the Homey Pro (tutorial)"
       },
       {
         "href": "/uk/mblock-bluetooth-troubleshooting/",
@@ -22585,7 +22593,7 @@
       },
       {
         "href": "/ca/esp32-esphome-homey-pro-getting-started/",
-        "title": "First steps with an ESP32 on ESPHome: wiring the Plant Monitor and adding it to the Homey Pro"
+        "title": "First steps with an ESP32 on ESPHome: wiring the Plant Monitor and adding it to the Homey Pro (tutorial)"
       },
       {
         "href": "/ca/mblock-bluetooth-troubleshooting/",
@@ -24892,23 +24900,19 @@
     ],
     "/uk/stem-lab-3d-printer-2026-2027/": [
       {
-        "href": "/uk/monkmakes-plant-monitor-soil-moisture-sensor/",
-        "title": "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
-      },
-      {
         "href": "/uk/best-python-programmable-robot/",
         "title": "Best Python Programmable Robot"
       },
       {
         "href": "/uk/best-robot-for-a-4-year-old/",
         "title": "Best Robot FOR A 4 Year OLD"
+      },
+      {
+        "href": "/uk/smart-home/error/shelly-dimmer-calibration-failed/",
+        "title": "Shelly Dimmer Calibration Failed"
       }
     ],
     "/ca/stem-lab-3d-printer-2026-2027/": [
-      {
-        "href": "/ca/monkmakes-plant-monitor-soil-moisture-sensor/",
-        "title": "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
-      },
       {
         "href": "/ca/best-python-programmable-robot/",
         "title": "Best Python Programmable Robot"
@@ -24916,6 +24920,10 @@
       {
         "href": "/ca/best-robot-for-a-4-year-old/",
         "title": "Best Robot FOR A 4 Year OLD"
+      },
+      {
+        "href": "/ca/smart-home/error/shelly-dimmer-calibration-failed/",
+        "title": "Shelly Dimmer Calibration Failed"
       }
     ],
     "/uk/thymio-3-review-price-vs-mbot2/": [

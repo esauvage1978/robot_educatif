@@ -16,7 +16,7 @@ heroImage: "/images/illustrations/projet-inter-agenda-2-donnees-pathlib.webp"
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
 <p><strong>CLI planner project (2/6): data, pathlib, and JSON</strong> — Where the planner file lives, how pathlib.Path reads and writes UTF-8 JSON atomically, and what a missing file returns. Twelve exercises.</p>
-</div><div class="ans-i"><img src="/images/illustrations/python-planner-cli-2-pathlib.webp" alt="CLI planner project (2/6): data, pathlib, and JSON" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</div><div class="ans-i"><img src="/images/illustrations/projet-inter-agenda-2-donnees-pathlib.webp" alt="CLI planner project (2/6): data, pathlib, and JSON" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">

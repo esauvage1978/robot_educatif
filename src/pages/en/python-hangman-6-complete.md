@@ -16,7 +16,7 @@ heroImage: "/images/illustrations/python-pendu-6-projet-complet.webp"
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
 <p><strong>Hangman in Python (6/6): complete project and extensions</strong> — Organize pendu.py with constants, functions and main, walk through a final checklist, and extend the game with scores or accents via unicodedata.</p>
-</div><div class="ans-i"><img src="/images/illustrations/python-hangman-6-complete.webp" alt="Hangman in Python (6/6): complete project and extensions" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</div><div class="ans-i"><img src="/images/illustrations/python-pendu-6-projet-complet.webp" alt="Hangman in Python (6/6): complete project and extensions" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">

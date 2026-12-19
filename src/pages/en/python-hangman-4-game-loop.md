@@ -16,7 +16,7 @@ heroImage: "/images/illustrations/python-pendu-4-boucle-partie.webp"
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
 <p><strong>Hangman in Python (4/6): game loop and input checks</strong> — Use a while True game loop with clear win and loss exits, reject a bad or repeated letter, and play again without restarting the Python script.</p>
-</div><div class="ans-i"><img src="/images/illustrations/python-hangman-4-game-loop.webp" alt="Hangman in Python (4/6): game loop and input checks" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</div><div class="ans-i"><img src="/images/illustrations/python-pendu-4-boucle-partie.webp" alt="Hangman in Python (4/6): game loop and input checks" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">

@@ -23,7 +23,7 @@ heroImage: "/images/illustrations/python-av-packaging-pyproject.webp"
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
 <p><strong>pyproject.toml: modern Python packaging (guide)</strong> — Learn pyproject.toml (PEP 621): venv, python -m build, wheels, console_scripts and a salutcli mini-project, plus 20 guided exercises (October 2026).</p>
-</div><div class="ans-i"><img src="/images/illustrations/python-packaging-pyproject.webp" alt="pyproject.toml: modern Python packaging (guide)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</div><div class="ans-i"><img src="/images/illustrations/python-av-packaging-pyproject.webp" alt="pyproject.toml: modern Python packaging (guide)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">

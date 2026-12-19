@@ -107,19 +107,30 @@ def concl_card(pb):
 
 def fx_concl(s, rep):
     n = 0
+    frm = 0
     while True:
-        m = re.search(r'<section(?=[^>]*\bclass="gsc-intent-conclusion")[^>]*>', s)
+        m = re.search(r'<section(?=[^>]*\bclass="gsc-intent-conclusion")[^>]*>', s[frm:])
         if not m: break
-        a, b = M.span(s, m.start())
+        a, b = M.span(s, frm + m.start())
         sec = BeautifulSoup(s[a:b], 'html.parser').section
         pbs = sec.select('article.product-box')
+        if not pbs:
+            # Conclusion prose seule (pas de fiche produit) : ne pas remplacer la section (évite de perdre prix/dates du texte).
+            frm = b
+            continue
         h = sec.find(['h2', 'h3']); noel = sec.select_one('p.gsc-intent-noel')
         cards = ''.join(concl_card(pb) for pb in pbs)
+        extras = ''.join(
+            '<div class="rx">' + M.strip_cid(str(art)) + '</div>'
+            for art in sec.select('article.cmp-c')
+            if 'product-box' not in (art.get('class') or []))
+        cards = cards + extras
         new = ('<section class="gsc-intent-conclusion rxm-concl" aria-labelledby="%s"><div class="rx rxm-h">' % A(h.get('id', 'gsc-intent-conclusion-title'))
                + M.st(E(T(h)), 'ti-trophy', '', h.get('id', 'gsc-intent-conclusion-title')) + '</div>'
                + '<div class="rx"><div class="cmp rx-one">' + cards + '</div></div>'
                + (M.strip_cid(str(noel)) if noel is not None else '') + '</section>')
         s = splice_out(s, a, b, new); n += 1
+        frm = 0
     if n: rep['conclusion'] = n
     return s
 

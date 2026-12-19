@@ -112,7 +112,7 @@ Weiter: <a href="/de/smart-home/raspberry-pi-co2-scd41-home-assistant/">CO₂ SC
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
 <h2 id="gt-readalso-boost" class="visually-hidden">Read also</h2>
 <div class="ac-grid">
-<a href="/de/smart-home/home-assistant-raspberry-pi-5-installation/"><img src="/images/blog-thumbnails/installer-home-assistant-raspberry-pi-5.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Home Assistant Pi</h3></a>
+<a href="/de/smart-home/home-assistant-raspberry-pi-5-installation/"><img src="/images/blog-thumbnails/home-assistant-raspberry-pi-5-installation.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Home Assistant Pi</h3></a>
 <a href="/de/smart-home/esp32-esphome-temperatursensor/"><img src="/images/blog/plant-monitor-esp32/boitier-esp32-plant-monitor.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>ESPHome Sensor</h3></a>
 <a href="/de/marke-raspberry-pi/"><img src="/images/blog-thumbnails/raspberry-pi-3-vs-4-vs-5-comparatif-2026.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Raspberry Pi</h3></a>
 </div>

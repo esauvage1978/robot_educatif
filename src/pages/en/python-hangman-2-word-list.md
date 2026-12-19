@@ -16,7 +16,7 @@ heroImage: "/images/illustrations/python-pendu-2-mots-depuis-fichier.webp"
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
 <p><strong>Hangman in Python (2/6): words from a file</strong> — Read a UTF-8 text file with one word per line, skip every blank line, then pick the secret hangman word at random with random.choice for each game.</p>
-</div><div class="ans-i"><img src="/images/illustrations/python-hangman-2-word-list.webp" alt="Hangman in Python (2/6): words from a file" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</div><div class="ans-i"><img src="/images/illustrations/python-pendu-2-mots-depuis-fichier.webp" alt="Hangman in Python (2/6): words from a file" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">

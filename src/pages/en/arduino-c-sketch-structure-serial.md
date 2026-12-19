@@ -20,7 +20,7 @@ heroImage: "/images/illustrations/c-arduino-environnement-structure-sketch.webp"
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
 <p><strong>Arduino lesson 1: setup(), loop() and Serial Monitor</strong> — How an Arduino sketch works: setup() runs once, loop() repeats, and Serial helps you debug. Lesson 1 of the Arduino C course, with 12 exercises and answers.</p>
-</div><div class="ans-i"><img src="/images/illustrations/arduino-c-sketch-structure-serial.webp" alt="Arduino lesson 1: setup(), loop() and Serial Monitor" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</div><div class="ans-i"><img src="/images/illustrations/c-arduino-environnement-structure-sketch.webp" alt="Arduino lesson 1: setup(), loop() and Serial Monitor" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">

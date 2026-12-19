@@ -18,7 +18,7 @@ heroImage: "/images/illustrations/c-arduino-environnement-structure-sketch.webp"
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
 <p><strong>Arduino C Lektion 1: Sketch, setup(), loop() und Serial</strong> — So ist ein Arduino-Sketch aufgebaut: setup() läuft einmal, loop() wiederholt sich, Serial zeigt Debug. Lektion 1, 12 Übungen mit Lösungen, Schritt für Schritt.</p>
-</div><div class="ans-i"><img src="/images/illustrations/arduino-c-sketch-aufbau-serial.webp" alt="Arduino C Lektion 1: Sketch, setup(), loop() und Serial" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</div><div class="ans-i"><img src="/images/illustrations/c-arduino-environnement-structure-sketch.webp" alt="Arduino C Lektion 1: Sketch, setup(), loop() und Serial" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
