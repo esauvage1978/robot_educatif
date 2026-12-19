@@ -74,6 +74,8 @@ Comprobación: bandera verde, el suelo está a la izquierda. La flecha derecha l
 
 Ejemplos en [Scratch](https://scratch.mit.edu/). En este sitio: [el cuadrado](/es/actividad-scratch-el-cuadrado/), [instalar mBlock 5](/es/instalar-mblock-5-windows/), [primer programa mBot](/es/primer-programa-mbot/).
 
+
+**Trampa frecuente:** duplicar el disfraz del fondo sin renombrar capas — el desplazamiento se aplica al personaje en lugar del escenario.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Siga los pasos en orden, pruebe cada cambio y use los enlaces de abajo para continuar.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Para quién es este tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Para quienes siguen Scratch: desplazar un decorado con las flechas paso a paso en Robot Éducatif.</p></div></details>

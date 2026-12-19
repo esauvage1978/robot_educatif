@@ -44,7 +44,7 @@ faqSchema:
 <div><h3 class="pname">Tale-Bot Pro</h3></div>
 <div class="cmp-body">
 <a href="/go/az-es-ed0991f35b/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/tale-bot-pro-kit.webp" alt="Tale-Bot Pro con disfraz" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Listo al sacarlo de la caja (cargado)</li><li>Historias, conteo y secuencias en el tapete</li><li>Voz clara y actividades para varios niños</li></ul><p><strong>−</strong></p><ul><li>Disfraces frágiles en nuestra prueba</li><li>Sin sensores avanzados que programar</li><li>Interés que puede acortarse tras los 7–8 años</li></ul><p><strong>Principal defecto:</strong> el techo pedagógico llega pronto si el niño quiere bloques en pantalla o sensores «de verdad».</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Listo al sacarlo de la caja (cargado)</li><li>Historias, conteo y secuencias en el tapete</li><li>Voz clara y actividades para varios niños</li></ul><p><strong>−</strong></p><ul><li>Disfraces frágiles en nuestra prueba</li><li>Sin sensores avanzados que programar</li><li>Interés que puede acortarse tras los 7–8 años</li></ul><p><strong>Principal inconveniente: </strong> el techo pedagógico llega pronto si el niño quiere bloques en pantalla o sensores «de verdad».</p></div>
 </div>
 <div class="cmp-foot"><span class="when">Relevado el 18 de diciembre de 2026 — consulte el precio del día</span><a class="cta v" href="/go/az-es-ed0991f35b/" rel="sponsored nofollow noopener" target="_blank">Ver en Amazon</a></div>
 </article></div></div>
@@ -139,6 +139,8 @@ El Tale-Bot Pro no es el único robot que permite programar sin pantalla. Aquí 
 
 Elige el Tale-Bot Pro si a tu hijo le gustan las historias y los personajes, Botley si quieres retos más lógicos, y el ratón Code & Go si buscas un regalo de presupuesto reducido para compartir entre hermanos. Cuando tu hijo quiera programar en pantalla con bloques de colores, el [mBot](/es/mbot-mi-primer-robot-educativo/) es una etapa natural, hacia los 8 o 9 años.
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestro veredicto</h2>
 <p>El <strong>Tale-Bot Pro</strong> es un excelente primer contacto con el orden de las órdenes entre <strong>4 y 7 años</strong>. Si el niño ya pide bloques en pantalla o sensores programables, mire antes el [mBot](/es/mbot-mi-primer-robot-educativo/) hacia los 8–9 años.</p>

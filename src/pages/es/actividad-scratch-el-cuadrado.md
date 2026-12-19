@@ -4,12 +4,12 @@ title: "Cómo hacer un cuadrado en Scratch (actividad fácil)"
 description: "Cómo hacer un cuadrado en Scratch: coloca el objeto, piensa el recorrido y prográmalo con el lápiz y el bucle «repetir 4 veces». Actividad paso a paso para empezar."
 updated: "31 de octubre de 2026"
 faqSchema:
-  - question: "Dónde encontrar los bloques"
-    answer: "Los bloques están ordenados por categorías, en la columna izquierda de la zona de programación. Cada categoría tiene su color: azul para Movimiento, naranja para Control, amarillo para Eventos, etc. En la parte inferior de la columna, el botón extensión permite añadir categorías adicionales."
-  - question: "Una pista para lograrlo: el lápiz y el bucle"
-    answer: "Con el lápiz puedes hacer que el objeto trace una línea tras de sí. Estos son los ingredientes del método que menos bloques usa, sin decirte en qué orden colocarlos:"
-  - question: "Cómo comprobar tu trabajo"
-    answer: "Pulsa la barra espaciadora del teclado. Lo has logrado si:"
+  - question: "¿Cómo se hace un cuadrado en Scratch?"
+    answer: "Coloca el objeto, baja el lápiz y repite 4 veces «mover 200 pasos» y «girar 90 grados» en sentido horario, o usa «deslizar a x: y:» con las cuatro esquinas."
+  - question: "¿Por qué repetir 4 veces y girar 90°?"
+    answer: "Un cuadrado tiene cuatro lados iguales y ángulos de 90°. Cuatro giros de 90° suman 360° y el objeto vuelve a mirar como al inicio."
+  - question: "¿El objeto no dibuja ninguna línea — qué reviso?"
+    answer: "Añade la extensión Lápiz, ejecuta «bajar lápiz» antes de mover y no «subir lápiz» hasta el final del recorrido."
 heroImage: "/images/illustrations/activite-scratch-le-carre.webp"
 ---
 
@@ -17,33 +17,29 @@ heroImage: "/images/illustrations/activite-scratch-le-carre.webp"
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
-<p><strong>Cómo hacer un cuadrado en Scratch (actividad fácil)</strong> — Cómo hacer un cuadrado en Scratch: coloca el objeto, piensa el recorrido y prográmalo con el lápiz y el bucle «repetir 4 veces». Actividad paso a paso para empezar.</p>
+<p>Coloca el panda en <strong>(−100, 100)</strong>, baja el <strong>lápiz</strong> y en un bucle «<strong>repetir 4 veces</strong>» ejecuta <strong>200 pasos</strong> + <strong>girar 90°</strong> en sentido horario. Alternativa: cuatro bloques «deslizar» hacia cada esquina.</p>
 </div><div class="ans-i"><img src="/images/illustrations/activite-scratch-le-carre.webp" alt="Cómo hacer un cuadrado en Scratch (actividad fácil)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Puntos a comprobar antes de continuar</h2>
-<ul>
-<li>Releer los requisitos del tutorial</li>
-<li>Probar una versión mínima antes del proyecto completo</li>
-<li>Guardar copia de seguridad de los archivos</li>
-</ul>
+<h2 id="gt-points-title" class="gt-h2">Antes de programar</h2>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Coordenadas</h3><p class="gt-point__text">Origen en el centro; el cuadrado de 200 pasos cabe si partís de (−100, 100).</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Extensión Lápiz</h3><p class="gt-point__text">Botón <strong>extensiones</strong> abajo a la izquierda → añade Lápiz antes de buscar «bajar lápiz».</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Dirección inicial</h3><p class="gt-point__text">El panda debe mirar a la <strong>derecha</strong> (dirección 90) para que el giro ↻ 90° cierre el cuadrado.</p></div>
+</div>
 </section>
 
 
 Algunos enlaces de esta página son de afiliados. Si compras a través de ellos, podemos recibir una comisión sin coste adicional.
 
-Dibujar un cuadrado es uno de los mejores primeros retos para aprender a programar. Hacen falta muy pocos bloques, pero te obliga a hacerte las preguntas adecuadas: ¿dónde está el objeto? ¿Hacia dónde mira? ¿Qué debe hacer y cuántas veces?
-
-En esta actividad vas a hacer caminar a un pequeño objeto (el personaje del escenario, aquí un panda) alrededor de un cuadrado de 200 pasos de lado. Primero entenderás cómo se localizan los puntos en el escenario, luego colocarás el objeto en el sitio correcto y por último **programarás tú mismo el recorrido**. La solución está más abajo, plegada, para que puedas probar primero: se aprende mejor intentándolo, e incluso equivocándose un poco.
-
-La actividad es adecuada desde los 8 años, con un adulto al lado para los más pequeños. Calcula unos 30 minutos.
+Primer reto clásico con pocos bloques: hay que fijar **posición**, **dirección** y **repetición**. Un panda recorre un cuadrado de **200 pasos**; la solución va plegada abajo — pruébalo antes de abrirla (~30 min, desde 8 años con adulto cerca).
 
 ## Lo que necesitas antes de empezar
 
 Un programa para programar con bloques y algo de familiaridad con su pantalla:
 
-- **Scratch** (el software gratuito del MIT, el Instituto Tecnológico de Massachusetts, que se puede usar en línea en [scratch.mit.edu](https://scratch.mit.edu/)) o **mBlock 5** (el software de Makeblock, construido a partir de Scratch 3, que añade la programación de robots). Para instalar mBlock, sigue nuestra guía [instalar mBlock 5 en Windows 10/11](/es/instalar-mblock-5-windows/).
+- **Scratch** en línea ([scratch.mit.edu](https://scratch.mit.edu/)) o **mBlock 5** (Scratch 3 + robots Makeblock). Instalación: [mBlock 5 en Windows](/es/instalar-mblock-5-windows/).
 - Haber dado una vuelta por la pantalla: el escenario, las categorías de bloques y la zona de scripts. La guía [primeros pasos con mBlock 5](/es/primeros-pasos-mblock-5/) presenta cada una de estas zonas.
 
 Las capturas de este artículo proceden de mBlock 5. Con Scratch en línea los bloques son los mismos; solo cambian ligeramente algunos nombres de menús.
@@ -110,7 +106,7 @@ Con el **lápiz** puedes hacer que el objeto trace una línea tras de sí. Estos
 - el bloque **girar ↻ … grados**, también en **Movimiento**. La flecha ↻ gira en sentido horario;
 - el **bucle** «**repetir … veces**» de la categoría **Control**: en lugar de copiar varias veces los mismos bloques, se colocan dentro del bucle, que los repite tantas veces como se le pida.
 
-Un cuadrado es cuatro veces lo mismo: un lado y luego un giro. Pregúntate entonces qué hay que meter en el bucle, cuántas veces repetirlo y cuántos grados girar en cada esquina.
+Un cuadrado repite **cuatro veces** la misma pareja: avanzar el lado y girar. Trampa habitual: usar **girar ↺** (antihorario) en lugar de **↻** — el objeto se sale del escenario y parece «atascado» en el borde.
 
 Si prefieres razonar con las **coordenadas** de tus cuatro esquinas, también puedes usar el bloque «deslizar en … segundos a x: … y: …», que desplaza el objeto con suavidad hasta un punto dado. Los dos métodos son válidos.
 
@@ -188,34 +184,17 @@ Acabas de descubrir una regla útil: para una figura regular de n lados, se repi
 
 Si este primer programa te ha gustado, el siguiente paso con un robot real es el [primer programa mBot](/es/primer-programa-mbot/). Y si dudas entre los dos programas, lee [mBlock o Scratch: ¿cuál elegir?](/es/mblock-vs-scratch/).
 
-## Preguntas frecuentes
-
-### ¿Cómo se hace un cuadrado en Scratch?
-
-Coloca el objeto en una esquina, baja el lápiz y luego repite 4 veces «mover 200 pasos» y «girar 90 grados». El objeto traza así cuatro lados iguales y cuatro ángulos rectos. El otro método consiste en usar las coordenadas de las cuatro esquinas con el bloque «deslizar a x: y:». Las dos soluciones se detallan más arriba, en la sección plegada.
-
-### ¿Por qué hay que repetir 4 veces y por qué girar 90°?
-
-Un cuadrado tiene 4 lados iguales y 4 ángulos rectos. Un ángulo recto mide 90 grados. El bucle «repetir 4 veces» vuelve a ejecutar las mismas dos instrucciones (un lado, un giro) en cada esquina, sin copiar los bloques. Tras cuatro giros de 90°, el objeto ha girado 360°: vuelve a mirar en su dirección inicial.
-
-### ¿Hay alguna diferencia entre Scratch y mBlock para esta actividad?
-
-No, los bloques de movimiento, control y lápiz son los mismos, porque mBlock 5 está construido a partir de Scratch 3. La diferencia está en las posibilidades: Scratch sirve para crear animaciones y juegos, mientras que mBlock permite además programar robots (como mBot) y ofrece un modo Python. Para elegir, lee [mBlock o Scratch: ¿cuál elegir?](/es/mblock-vs-scratch/).
-
-### El objeto no traza ninguna línea, ¿qué hago?
-
-Comprueba que el bloque que baja el lápiz («bajar lápiz») se ejecuta antes de los movimientos y que no va seguido demasiado pronto de un bloque que lo sube. Comprueba también que la extensión Lápiz está añadida.
-
-*Autor: Emmanuel Sauvage.*
-
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Sigue los pasos en orden, prueba cada cambio y usa los enlaces de abajo.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Intentad primero el cuadrado con lápiz; si falla un giro, comprobad <strong>dirección 90</strong> y la flecha ↻ (horario). Siguiente paso robot: <a href="/es/primer-programa-mbot/">primer programa mBot</a>.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list">
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Dónde encontrar los bloques</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Los bloques están ordenados por categorías, en la columna izquierda de la zona de programación. Cada categoría tiene su color: azul para Movimiento, naranja para Control, amarillo para Eventos, etc. En la parte inferior de la columna, el botón extensión permite añadir categorías adicionales.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Una pista para lograrlo: el lápiz y el bucle</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Con el lápiz puedes hacer que el objeto trace una línea tras de sí. Estos son los ingredientes del método que menos bloques usa, sin decirte en qué orden colocarlos:</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Cómo comprobar tu trabajo</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Pulsa la barra espaciadora del teclado. Lo has logrado si:</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Las coordenadas de las cuatro esquinas</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>El cuadrado mide 200 pasos de lado y el punto de partida es (−100, 100). En sentido horario, las cuatro esquinas son, por tanto:</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Solución con coordenadas</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Este es el script que contiene el archivo del proyecto: al pulsar espacio, el objeto se desliza durante 1 segundo hacia cada una de las tres esquinas siguientes y luego vuelve a la salida.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Cómo se hace un cuadrado en Scratch?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Lápiz abajo, bucle «repetir 4» con <strong>200 pasos</strong> y <strong>girar 90°</strong>, o cuatro «deslizar» a las esquinas (−100,100) → (100,100) → (100,−100) → (−100,−100).</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Por qué repetir 4 veces y girar 90°?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Cuatro lados y cuatro ángulos rectos; 4 × 90° = 360° y el objeto recupera su orientación inicial.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Scratch o mBlock para esta actividad?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Los bloques son equivalentes (Scratch 3). mBlock añade robots y Python — ver <a href="/es/mblock-vs-scratch/">mBlock vs Scratch</a>.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">El objeto no dibuja línea — ¿qué reviso?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Extensión <strong>Lápiz</strong> activa; «bajar lápiz» antes de mover; «subir lápiz» solo al terminar.</p></div></details>
 </div></section>
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
-<h2 id="gt-readalso-boost" class="visually-hidden">Preguntas frecuentes</h2>
+<h2 id="gt-readalso-boost" class="visually-hidden">Leer también</h2>
 <div class="ac-grid">
 <a href="/es/curso-python/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Curso Python</h3></a><a href="/programmation/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/es/domotica/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Domótica</h3></a>
 </div>
 </section>
-<aside class="rx-follow"><h3>Mantente en el tema</h3><p>Tutoriales de robótica, Python y domótica en Robot Éducatif.</p></aside>
+<aside class="rx-follow"><h3>Mantente en el tema</h3><p>Tutoriales de robótica, Python y domótica en robot-educatif.info.</p></aside>

@@ -7,7 +7,7 @@ updated: "24 de octubre de 2026"
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
-<p>Para <strong>sensores a pilas</strong>, empiece con <strong>Zigbee</strong> y coordinador USB en Home Assistant. <strong>Wi-Fi</strong> para enchufes. <strong>Matter</strong> unifica ecosistemas. <a href="/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/">Matriz</a>.</p>
+<p>Para <strong>sensores a pilas</strong>, empieza con <strong>Zigbee</strong> y coordinador USB en Home Assistant. <strong>Wi-Fi</strong> para enchufes. <strong>Matter</strong> unifica ecosistemas. <a href="/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/">Matriz</a>.</p>
 </div><div class="ans-i"><img src="/images/products/sonoff-zbdongle-e.webp" alt="SONOFF ZBDongle-E" width="1200" height="800" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 

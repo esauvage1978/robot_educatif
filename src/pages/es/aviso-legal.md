@@ -1,11 +1,11 @@
 ---
 layout: ../../layouts/EsPost.astro
 title: "Aviso legal"
-description: "Aviso legal de Robot Éducatif: editor Sauvtek SARL, alojamiento, afiliación, artículos patrocinados y responsabilidad. Traducción de las mentions légales francesas."
+description: "Aviso legal de Robot Éducatif: editor Sauvtek SARL, alojamiento, afiliación, artículos patrocinados y responsabilidad."
 updated: "4 de diciembre de 2026"
 ---
 
-Traducción al español de las [mentions légales francesas](/mentions-legales/) (versión original del 4 de diciembre de 2026). En caso de discrepancia prevalece la versión francesa.
+Versión en español del [aviso legal del sitio](/mentions-legales/) (actualizado el 4 de diciembre de 2026). Ante cualquier discrepancia entre traducciones, prevalece el texto publicado por el editor en la versión de referencia enlazada.
 
 ## 1. Editor
 
@@ -31,7 +31,7 @@ Las marcas, logotipos y productos citados pertenecen a sus respectivos titulares
 
 ## 4. Enlaces de afiliación
 
-Algunos enlaces del sitio son enlaces de afiliación: si realizas una compra válida a través de ellos, el editor puede recibir una comisión, sin coste adicional para ti. Estos ingresos ayudan a financiar el sitio. En las guías en español los enlaces de afiliación se indican como tales. El sitio participa en el Programa de Afiliados de Amazon EU (amazon.es). Las páginas francesas enlazan a amazon.fr.
+Algunos enlaces del sitio son enlaces de afiliación: si realizas una compra válida a través de ellos, el editor puede recibir una comisión, sin coste adicional para ti. Estos ingresos ayudan a financiar el sitio. En las guías en español los enlaces de afiliación se indican como tales. El sitio participa en el Programa de Afiliados de Amazon EU (amazon.es).
 
 ## 5. Artículos patrocinados
 
@@ -39,7 +39,7 @@ El sitio puede publicar **artículos patrocinados** remunerados, distintos de lo
 
 ## 6. Datos personales
 
-El tratamiento de los datos personales se describe en detalle en la [política de privacidad](/politique-de-confidentialite/) (en francés). Los usuarios disponen de los derechos de acceso, rectificación, supresión, limitación, oposición y portabilidad previstos en el RGPD, que pueden ejercer a través de los datos de contacto indicados en [emmanuelsauvage.fr](https://emmanuelsauvage.fr/).
+El tratamiento de los datos personales se describe en detalle en la [política de privacidad](/politique-de-confidentialite/). Los usuarios disponen de los derechos de acceso, rectificación, supresión, limitación, oposición y portabilidad previstos en el RGPD, que pueden ejercer a través de los datos de contacto indicados en [emmanuelsauvage.fr](https://emmanuelsauvage.fr/).
 
 ## 7. Propiedad intelectual
 
@@ -49,7 +49,7 @@ Las bibliotecas, programas y recursos de terceros (por ejemplo, dependencias de 
 
 ## 8. Créditos fotográficos
 
-Foto ilustrativa del banner de la página de inicio de la versión francesa: Wikimedia Commons (licencia CC BY-SA), conforme a sus condiciones.
+Foto ilustrativa del banner de la página de inicio: Wikimedia Commons (licencia CC BY-SA), conforme a sus condiciones.
 
 ## 9. Limitación de responsabilidad
 

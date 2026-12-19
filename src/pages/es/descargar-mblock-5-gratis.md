@@ -32,9 +32,9 @@ Algunos enlaces de esta página son de afiliados. Si compras a través de ellos,
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
-<h2 id="cat-answer-title">The answer in 30 seconds</h2>
-<p>Download mBlock 5 free from mblock.cc/en-us/download (Windows/Mac ~380 MB) or use ide.mblock.cc without install.</p>
-</div><div class="ans-i"><img src="/images/blog/installer-mblock/ecran-01-page-makeblock.png" alt="Makeblock download page" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p><strong>Descargar mBlock 5 gratis</strong> desde <a href="https://www.mblock.cc/en-us/download/">mblock.cc/download</a> (Windows/Mac, ~380&nbsp;MB) o usar <a href="https://ide.mblock.cc/">ide.mblock.cc</a> sin instalar. En PC con mBot, no cierres el instalador del <strong>controlador CH340</strong>.</p>
+</div><div class="ans-i"><img src="/images/blog/installer-mblock/ecran-01-page-makeblock.png" alt="Página oficial de descarga de mBlock 5 en Makeblock" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <p><strong>Descargar mBlock 5 gratis</strong> suele llevar **menos de 3 minutos** para la descarga, el UAC y el controlador USB — copiar archivos depende del disco. Tanto si equipas un PC con <strong>Windows 10 o 11</strong>, un <strong>Mac (Intel o Apple Silicon M1/M2/M3)</strong> o un aula, encontrarás abajo los <strong>enlaces oficiales verificados</strong>, <strong>capturas reales</strong>, el procedimiento para el <strong>controlador USB CH340 para mBot</strong> (chip serie en puerto <code>COM</code>) y el cambio de idioma <strong>sin registro obligatorio</strong>.</p>
@@ -125,19 +125,19 @@ El recuadro de productos al final resume los enlaces mBot/mBot2. **Las tarjetas 
 
 <div class="merchant-cards-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1.25rem 0;">
   <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot (v1.1 Bluetooth)</a></h3>
+    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot (v1.1 Bluetooth)</a></h3>
     <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Ideal desde 8 años · Montaje ~15 min</p>
-    <p style="margin:0 0 0.75rem;font-weight:700;"><a href="https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">Precio orientativo: ~85–109 € (consultar precio del día)</a></p>
+    <p style="margin:0 0 0.75rem;font-weight:700;"><span style="color:#0f172a;">Precio orientativo: ~85–109 € (consultar precio del día)</span></p>
     <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
-      <a href="https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank" class="affiliate-link" data-product-id="mbot" data-placement="content" style="background:#ff9900;color:#111;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Ver en Amazon.es</a>
+      <a href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener" target="_blank" class="affiliate-link" data-product-id="mbot" data-placement="content" style="background:#ff9900;color:#111;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Ver mBot en Amazon</a>
     </div>
   </div>
   <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.es/dp/B0919F9CKS?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 (con CyberPi Wi-Fi)</a></h3>
+    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="/go/az-es-995228ebcb/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 (con CyberPi Wi-Fi)</a></h3>
     <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Ideal 10–14 años · Batería ~5 h</p>
-    <p style="margin:0 0 0.75rem;font-weight:700;"><a href="https://www.amazon.es/dp/B0919F9CKS?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">Precio orientativo: ~159–179 € (consultar precio del día)</a></p>
+    <p style="margin:0 0 0.75rem;font-weight:700;"><span style="color:#0f172a;">Precio orientativo: ~159–179 € (consultar precio del día)</span></p>
     <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
-      <a href="https://www.amazon.es/dp/B0919F9CKS?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank" class="affiliate-link" data-product-id="mbot2" data-placement="content" style="background:#ff9900;color:#111;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Ver en Amazon.es</a>
+      <a href="/go/az-es-995228ebcb/" rel="sponsored nofollow noopener" target="_blank" class="affiliate-link" data-product-id="mbot2" data-placement="content" style="background:#ff9900;color:#111;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Ver mBot2 en Amazon</a>
     </div>
   </div>
 </div>
@@ -153,9 +153,14 @@ El recuadro de productos al final resume los enlaces mBot/mBot2. **Las tarjetas 
 | Interfaz en inglés | Idioma por defecto | **Globo → Español** · [Primeros pasos](/es/primeros-pasos-mblock-5/) |
 | Bloques mBot ausentes | Extensiones faltantes | [Instalar bloques mBot](/es/instalar-bloques-mbot/) |
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Use only the official Makeblock installer or ide.mblock.cc; install the CH340 driver for USB mBot.</p></div></article></div></section>
-<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where to download?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Official mblock.cc/en-us/download only.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Need an account?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No for offline and USB.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">No install rights?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Use ide.mblock.cc online.</p></div></details></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Instala solo desde Makeblock o usa <a href="https://ide.mblock.cc/">ide.mblock.cc</a>; con mBot por USB, confirma el controlador CH340 antes de cerrar el asistente.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Dónde descargar mBlock 5?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Solo <a href="https://www.mblock.cc/en-us/download/">mblock.cc/en-us/download</a>: instalador Windows 64 bits (~380 MB) o macOS. Cambia el idioma con el globo superior.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Hace falta cuenta?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No: uso sin conexión, guardar en el PC y carga USB hacia mBot o mBot2 funcionan sin registro.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Controlador CH340?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Al terminar la instalación, acepta <strong>Setup_Driver_CH341</strong> y pulsa Install; el mBot debe aparecer en un puerto COM.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Sin derechos de instalación?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><a href="/es/mblock-online-sin-instalar/">mBlock en línea</a> en Chrome o Edge — sin descargar 380 MB.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">mblock.cc vs ide.mblock.cc</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>La primera sirve para la app de escritorio; ide.mblock.cc es el IDE en el navegador.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Es gratis?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sí: instalador y versión web oficiales son gratuitos. Evita espejos y enlaces «crack».</p></div></details>
+</div></section>
 
-<p style="margin-top:1.5rem
+<p style="margin-top:1.5rem"><em>Emmanuel Sauvage</em></p>

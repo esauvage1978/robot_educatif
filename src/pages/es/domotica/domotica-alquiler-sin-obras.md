@@ -139,23 +139,9 @@ Un [Home Assistant Green o Raspberry Pi 5](/es/domotica/home-assistant-green-vs-
 
 Un robot educativo en la misma vivienda se elige por el suelo libre, el ruido de los motores y una sola caja el día de la mudanza: [equipo de robótica para inquilinos](/es/equipo-robotica-para-inquilinos/).
 
-Enchufe Zigbee de ejemplo: <a href="/go/az-es-2035357ee8/" rel="sponsored nofollow noopener">SONOFF ZBDongle-E en Amazon.es</a> si montas Home Assistant. Guías relacionadas: [matriz compatibilidad](/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/), [navegación LiDAR aspirador](/es/domotica/robot-aspirador-navegacion-lidar/).
+Coordinador Zigbee de referencia: <a href="/go/az-es-a772e10f6e/" rel="sponsored nofollow noopener">SONOFF ZBDongle-E en Amazon.es</a> si monta Home Assistant (precio del día en ficha). Relacionado: [matriz de compatibilidad](/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/), [robot aspirador LiDAR](/es/domotica/robot-aspirador-navegacion-lidar/).
 
-## FAQ {#faq}
-
-### ¿Puedo dejar enchufes inteligentes al mudarme?
-
-Sí: son tuyos si los compraste tú.
-
-### ¿Zigbee o Wi‑Fi en alquiler?
-
-Wi‑Fi es más rápido; Zigbee con HA ahorra batería en sensores. Ver [cómo empezar](/es/domotica/como-empezar/).
-
-### ¿Necesito permiso para un termostato en el radiador?
-
-En radiadores de agua suele bastar cambiar la cabeza; guarda la original.
-
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="brand"><b>Alquiler</b></div><div><h3 class="pname">Zigbee + enchufe medidor</h3></div><div class="feat"><p>Una <a href="/go/az-es-a772e10f6e/" rel="sponsored nofollow noopener">clave Zigbee</a>, un enchufe conectado y un sensor de temperatura a pilas bastan para empezar sin taladrar — todo cabe en una caja al mudarte.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="brand"><b>Alquiler</b></div><div><h3 class="pname">Zigbee + enchufe medidor</h3></div><div class="feat"><p>Un <a href="/go/az-es-a772e10f6e/" rel="sponsored nofollow noopener">dongle Zigbee</a>, un enchufe con medición y un sensor de temperatura a pilas bastan para empezar sin taladrar — todo cabe en una caja al mudarse.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Sin permiso del propietario?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sí para enchufes, sensores a pilas, bombillas y botones inalámbricos.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Por dónde empezar?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Enchufe conectado o Zigbee y sensor temperatura/humedad a pilas.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Al mudarme?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Llévate hub, enchufes y sensores; devuelve bombillas y cabezales originales.</p></div></details>

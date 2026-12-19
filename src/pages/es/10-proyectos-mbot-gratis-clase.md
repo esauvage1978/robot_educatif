@@ -14,9 +14,9 @@ faqSchema:
 ---
 
 
-**Makeblock mBot** — unos 8–12 años · bloques Scratch y Arduino · montaje unos 15 minutos · ideal para el aula. [Amazon.es](https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21)
+**Makeblock mBot** — 8–12 años · mBlock (bloques tipo Scratch) · montaje ~15 min · 1 robot por 2–3 alumnos. Kit: [mBot en Amazon.es](/go/az-es-3d4cce7de1/) (consulta precio del día).
 
-¿Preparas una secuencia de robótica y buscas **actividades mBot listas para usar**? Aquí tienes **10 proyectos gratuitos y progresivos**, desde el primer programa (hacer avanzar el robot) hasta retos con sensores (radar de marcha atrás, seguidor de línea, detector de intrusión). Cada proyecto indica su **duración**, las **competencias** y un **reto** para los grupos rápidos.
+Aquí tienes **10 proyectos gratuitos y progresivos**, del primer avance con motores al **detector de intrusión** (ultrasonido + matriz LED). Cada ficha indica **duración**, **competencias** y un **reto** para quien termina antes.
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
@@ -25,13 +25,13 @@ faqSchema:
 </div><div class="ans-i"><img src="/images/illustrations/10-projets-mbot-gratuits-classe-faciles.webp" alt="10 proyectos mBot para clase" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
-<section class="gt-points">
-<h2 id="gt-points-title">Lista de comprobación</h2>
-<ul>
-<li>mBlock 5 antes de la sesión 1</li>
-<li>1 robot por 2–3 alumnos</li>
-<li>PDF abajo</li>
-</ul>
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Antes de la sesión 1</h2>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">mBlock instalado</h3><p class="gt-point__text"><a href="/es/instalar-mblock-5-windows/">mBlock 5</a> probado en cada PC; reserva 20 min si es la primera vez en el centro.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Conexión estable</h3><p class="gt-point__text">USB la primera semana; ten a mano la guía <a href="/es/mblock-bluetooth-solucion/">Bluetooth</a> si luego quitáis cables.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Material extra</h3><p class="gt-point__text">Pilas recargables; para el proyecto 8, cinta negra + fondo blanco; para el 9, matriz LED en el mBot.</p></div>
+</div>
 </section>
 
 
@@ -86,7 +86,7 @@ La secuencia cubre lo esperado en la iniciación a la programación y en tecnolo
 - Para el proyecto 8: cinta adhesiva negra sobre fondo blanco (o una pista impresa)
 - Para el proyecto 9: una matriz LED
 
-¿Aún no tienes robots? Nuestra guía para [elegir un robot pedagógico para la escuela](/robot-pedagogique-ecole/) compara las opciones, y [mBot vs mBot2](/es/mbot-vs-mbot2/) ayuda a decidir entre los dos modelos.
+¿Aún no tenéis robots? Comparad [mBot vs mBot2](/es/mbot-vs-mbot2/) y la guía [mejor robot programable para niños](/es/mejor-robot-programable-para-ninos/) antes de pedir un lote para el aula.
 
 ## Los 10 proyectos progresivos
 
@@ -182,7 +182,7 @@ Programa inspirado en los coches:
 - Distancia entre 15 y 30 cm: LED naranjas, ralentizar
 - Distancia < 15 cm: LED rojos, detenerse y pitar
 
-Ver la serie: [Sensor ultrasónico mBot — radar de marcha atrás](/serie-capteur-ultrason-mbot-2-radar-recul-paliers/).
+Profundiza en el ultrasónico con [medir distancias](/es/actividad-mbot-medir-distancias/) y el [detector de intrusión](/es/actividad-mbot-detector-intrusion/).
 
 ### Proyecto 7: Evitación inteligente de obstáculo
 
@@ -285,7 +285,5 @@ Una vez dominadas las bases, propone:
 - Comparar con Scratch: [¿mBlock o Scratch?](/es/mblock-vs-scratch/)
 - En casa: [mejor robot programable para niños](/es/mejor-robot-programable-para-ninos/), según la edad
 
-**También leer**: [elegir un robot pedagógico para la escuela](/robot-pedagogique-ecole/)
-
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Empieza por el proyecto 1 y sigue la tabla en orden — cada actividad prepara la siguiente.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Seguid la tabla en orden: proyectos 1–3 en dos sesiones; reservad la 8 (línea) y la 10 (varios sensores) cuando el modo <strong>Carga</strong> y los bloques <strong>si… entonces</strong> ya sean familiares.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Cuánto tiempo para los 10 proyectos?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Entre 4 y 6 sesiones de 45 minutos; prevé 2 sesiones para los 3 primeros.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Un mBot por alumno?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — 1 mBot cada 2–3 alumnos; para 24 alumnos bastan unos 8 robots.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Los PDF son gratis?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sí, 100 % gratuitos para descargar e imprimir en el aula.</p></div></details></div></section>

@@ -1,14 +1,14 @@
 ---
 layout: ../../layouts/EsPost.astro
 title: "Robot programable para 7 años (2026)"
-description: "A los 7 años, a menudo en 2.º: elegir flechas sin pantalla o bloques tipo Scratch. Botley, Codey Rocky, Code & Go o un primer mBot montado con vosotros."
+description: "A los 7 años, a menudo en 2.º: elegir flechas sin pantalla o bloques tipo Scratch. Botley, Codey Rocky, Code & Go o un primer mBot montado contigo."
 updated: "18 de diciembre de 2026"
 heroImage: "/images/blog-thumbnails/quel-robot-acheter-enfant-7-ans-guide-achat.webp"
 faqSchema:
   - question: "¿Perdemos tiempo sin pantalla a los 7?"
     answer: "No — planificar el recorrido es el ejercicio. La tablet suma sensores después."
   - question: "¿Cuándo merece un mBot?"
-    answer: "Si le gusta montar y tenéis unos veinte minutos. No confundir con mBot2."
+    answer: "Si le gusta montar y puedes dedicar unos veinte minutos. No confundir con mBot2."
   - question: "¿Qué pilas?"
     answer: "Botley y ratón: AA. mBot: cuatro AA u opción recargable según caja."
 ---
@@ -26,11 +26,11 @@ Algunos enlaces son de afiliación. Podemos recibir una comisión sin coste extr
 <section class="gt-points">
 <h2 id="points">Qué comprobar a los 7 años años</h2>
 <ul>
-<li><strong>Echte Programmiersprache:</strong> Pfeile oder Blöcke — Lesen und Konzentration mitbedenken.</li>
-<li><strong>Autonomie:</strong> Erwachsene bei Bluetooth, Batterien, erstem Aufbau.</li>
-<li><strong>Bildschirm:</strong> Optional — ohne Display stärkt Planung.</li>
-<li><strong>Budget voll:</strong> Batterien und ggf. Tablet nicht vergessen.</li>
-<li><strong>Listings lesen:</strong> Kit-Name, Altersangabe, Lieferumfang am Bestelltag prüfen.</li>
+<li><strong>Lenguaje de programación:</strong> flechas o bloques — valora lectura y concentración (15–25 min).</li>
+<li><strong>Autonomía:</strong> adulto en Bluetooth, pilas y primer montaje.</li>
+<li><strong>Pantalla:</strong> opcional — sin display refuerza planificar el recorrido.</li>
+<li><strong>Presupuesto real:</strong> pilas y, si aplica, tablet no van en el precio del robot.</li>
+<li><strong>Ficha del día:</strong> nombre del kit, edad y contenido de la caja en Amazon.es.</li>
 </ul>
 </section>
 
@@ -110,6 +110,8 @@ Arduino-Bausatz zu früh oder mBot2 statt mBot verwechseln.
 
 Mit 8 Jahren vertiefen dieselben Roboter oft weiter — nächsten Altersguide lesen.
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <p>Pfeile wenn Lesen mühsam, Blöcke wenn Tablet passt, mBot wenn Schrauben Freude machen — sonst Code & Go zum Teilen.</p>

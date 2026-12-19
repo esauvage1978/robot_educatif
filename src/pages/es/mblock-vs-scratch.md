@@ -44,7 +44,7 @@ Algunos enlaces son de afiliado. Podemos percibir comisión sin coste extra.
 <div><h3 class="pname">mBot</h3></div>
 <div class="cmp-body">
 <a href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Montaje ~15 min</li><li>Bloques tipo Scratch</li><li>Sensores línea y ultrasonidos</li></ul><p><strong>−</strong></p><ul><li>Comunidad más pequeña</li><li>Poco más que Scratch sin robot</li></ul><p><strong>Principal defecto:</strong> mBlock brilla con chasis que se mueve.</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Montaje ~15 min</li><li>Bloques tipo Scratch</li><li>Sensores línea y ultrasonidos</li></ul><p><strong>−</strong></p><ul><li>Comunidad más pequeña</li><li>Poco más que Scratch sin robot</li></ul><p><strong>Principal inconveniente: </strong> mBlock brilla con chasis que se mueve.</p></div>
 </div>
 <div class="cmp-foot"><span class="price"><b>~90 €</b></span><span class="when">Relevé 19/12/2026</span><a class="cta v" href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener" target="_blank">Amazon.es</a></div>
 </article></div></div>
@@ -273,6 +273,8 @@ De los 6 a los 10 años, para un primer contacto, empieza por Scratch. De los 8 
 
 Scratch y mBlock se complementan. Scratch enseña a pensar un programa. mBlock aplica ese pensamiento a objetos reales. Según el objetivo sea creativo o técnico, uno llega más lejos que el otro. Se puede empezar por Scratch y pasar a mBlock cuando la robótica se convierte en el tema. Con mBlock listo, la [guía robot 12 años](/es/robot-programable-12-anos/) compara mBot2, ELEGOO y Raspberry Pi 5 por perfil.
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <p>Quédate en <strong>Scratch</strong> para creatividad y aulas sin kits. Pasa a <strong>mBlock</strong> cuando llegue el robot — conservas bloques y ganas motores, sensores y export.</p>

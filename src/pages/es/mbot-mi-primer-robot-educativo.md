@@ -125,6 +125,8 @@ En clase o en casa, la conexión **USB** suele ser la más sencilla para empezar
 
 Esto no es una prueba de laboratorio con mediciones: la opinión se basa en la documentación de Makeblock, el uso escolar habitual del kit y la coherencia con las demás guías de mBot de este sitio. Los precios que indican los vendedores cambian; comprueba la ficha el día de la compra.
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <p>Valide el montaje con los modos integrados, luego abra mBlock y suba su primer script. Solo elija mBot2 si busca CyberPi y bus mBuild; si no, el mBot clásico sigue siendo la puerta más rápida.</p>

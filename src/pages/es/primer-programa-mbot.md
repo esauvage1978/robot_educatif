@@ -209,6 +209,8 @@ Para ir más allá: haz **repetir** la melodía con **repetir** / **por siempre*
 
 Libros generales sobre Scratch y robótica pueden complementar estos tutoriales; empieza por las actividades mBot anteriores, acordes a tu hardware.
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <div class="rx"><article class="cmp-c v"><div class="feat"><p>Tres bloques bastan para la primera carga fiable; cuando el botón hace sonar la nota, pasa a LED o ultrasonidos con la misma rutina guardar–conectar–cargar.</p></div></article></div>

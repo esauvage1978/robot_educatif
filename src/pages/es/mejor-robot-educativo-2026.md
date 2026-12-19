@@ -63,13 +63,11 @@ Algunos enlaces son de afiliado. Podemos percibir comisión sin coste extra para
 </div></div>
 </section>
 
-> **Contexto (octubre 2026)** — En 2026, decide por **edad**, **lenguaje** (bloques vs Python) y **presupuesto**: hub [mejor robot programable](/es/mejor-robot-programable-para-ninos/) + guías de [5 años](/es/robot-programable-5-anos/) a [12 años](/es/robot-programable-12-anos/).
-
 Elegir un **robot educativo en 2026** no es una cuestión de «la mejor marca sobre el papel», sino de **alinear tres realidades**: la **edad real** del niño (motivación incluida), el **tiempo** que puedes dedicar a arranques y actualizaciones, y un **presupuesto total** que incluya accesorios y pilas. **Scratch** es aquí un **lenguaje de programación por bloques** (encajas instrucciones visuales sin escribir código) — la puerta de entrada habitual entre unos 7 y 12 años. **Python** es un **lenguaje textual**: se escribe código con teclado; suele requerir **lectura fluida** y algo de **mecanografía**, adecuado a partir de **10–11 años** con apoyo.
 
 Esta guía está deliberadamente **estructurada por familias de productos**: identificas tu perfil y luego afilas con nuestros artículos detallados y **búsquedas Amazon** para comparar precios y disponibilidad del momento.
 
-> **Referencias de precio (Amazon.es, octubre 2026)** — los rangos indicados son **indicativos** (ofertas nuevas habituales). Pueden variar mucho según promociones, importadores y packs; comprueba siempre la **ficha del producto** antes de pagar.
+Los rangos de precio son **indicativos** (relevo habitual en Amazon.es vía `/go/`): confirma ficha, envío y packs el día de la compra.
 
 ## Guías por edad (fotos y criterios)
 
@@ -206,28 +204,8 @@ Cruza la sección 1 y la tabla: un **niño de 8 años** con adulto disponible pa
 - Opinión enfocada: [¿merece la pena el mBot?](/es/mbot-opinion-vale-la-pena/)
 - Presupuesto: [200–500 €](/es/robot-educativo-200-500-euros/)
 
-## Notas FAQ (en la página)
 
-### ¿Qué robot para principiantes?
-
-[Robot 5 años](/es/robot-programable-5-anos/) y luego **mBot** desde unos 8 — [opinión mBot](/es/mbot-opinion-vale-la-pena/).
-
-### ¿Qué software antes de abrir la caja?
-
-**mBlock 5** ([guía Windows](/es/instalar-mblock-5-windows/)) o app **SPIKE** de la caja. Prueba **antes** del regalo.
-
-### ¿mBot o mBot2?
-
-[mBot vs mBot2](/es/mbot-vs-mbot2/).
-
-### ¿LEGO o Makeblock?
-
-[mBot vs LEGO](/es/mbot-vs-lego-robot/).
-
-### ¿Qué presupuesto tiene sentido en 2026?
-
-Empieza por el perfil de edad y el uso real, no por el precio más alto. Un mBot o un robot de botones usado a menudo vale más que un kit caro que se queda en la caja.
-
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <p>En 2026, el robot adecuado es el que <strong>se enchufa a menudo</strong>. Cruza edad, software y presupuesto real; usa <code>/go/</code> para validar precio el día de la compra.</p>

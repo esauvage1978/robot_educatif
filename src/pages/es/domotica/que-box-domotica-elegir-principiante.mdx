@@ -15,11 +15,9 @@ heroImage: "/images/debutant/smart-home-control.webp"
 
 import ProductBox from '../../../components/ProductBox.astro';
 
-Quieres automatizar tu casa, pero te preguntas si hace falta una central y cuál. Esa caja se llama box domótica (o hub). Hace de director de orquesta: recibe lo que dicen los sensores y decide qué hacer, por ejemplo encender una lámpara o apagar un radiador.
+La **box domótica** (hub) centraliza sensores y actuadores: sin ella, cada marca trae su app. Aquí comparas **Home Assistant** (software libre, más DIY), **Homey** (caja lista) y el camino **sin central** (solo Wi-Fi/Matter).
 
-Dos nombres aparecen sin parar: Home Assistant, un programa gratuito que reúne todos tus dispositivos en un solo sitio, y Homey, una caja ya preparada que se compra en tienda. También encontrarás Zigbee, una radio de bajo consumo que usan los sensores de pila, y Matter, un lenguaje común que cada vez más marcas entienden.
-
-Al final de esta página sabrás qué solución encaja con tu proyecto, cuánto prever para empezar y qué trampas evitar. No existe una box «mejor» para todos: existe la que se ajusta a tu objetivo, a tu casa y a tus ganas de trastear.
+No hay una box «mejor» universal: depende del objetivo (calefacción, luz, alquiler), del presupuesto y de si aceptas flashear una Raspberry Pi o prefieres enchufar y listo.
 
 <img src="/images/debutant/smart-home-control.webp" alt="Una mano toca una tableta fijada a la pared de una cocina, que muestra una temperatura de 21,5 grados" width="1200" height="900" loading="lazy" decoding="async" />
 
@@ -35,9 +33,9 @@ Al final de esta página sabrás qué solución encaja con tu proyecto, cuánto 
 <section class="gt-points">
 <h2 id="gt-points-title">Lista de comprobación</h2>
 <ul>
-<li>Lista de dispositivos vs matriz</li>
-<li>Cloud obligatorio en ficha</li>
-<li>Qué funciona sin internet</li>
+<li>¿Cada dispositivo que miras funciona <strong>sin internet</strong> en tu caja elegida?</li>
+<li>¿La ficha exige <strong>suscripción cloud</strong> o solo cuenta gratuita?</li>
+<li>Cruza modelos con la <a href="/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/">matriz de compatibilidad</a></li>
 </ul>
 </section>
 

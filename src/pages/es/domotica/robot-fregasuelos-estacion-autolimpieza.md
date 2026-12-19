@@ -9,23 +9,17 @@ updated: "4 de noviembre de 2026"
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="cat-answer">La respuesta en 30 segundos</h2>
-<p><strong>Elija mopa rotativa con elevación en alfombras y estación con lavado si frega a diario.</strong> Hub: <a href="/es/domotica/">domótica</a>.</p>
+<p><strong>Elige mopa rotativa con elevación en alfombras y estación con lavado si fregas a diario.</strong> Hub: <a href="/es/domotica/">domótica</a>.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/illustrations/robot-aspirateur-moins-de-200-euros.webp" alt="Robot aspirador" width="1200" height="800" loading="lazy" decoding="async" /></figure>
 </section>
 
 
-> **Respuesta directa** — Un robot **fregasuelos** no es un solo producto: la **mopa arrastrada** sirve para mantenimiento ligero; las **discos rotativos** o el **rodillo** limpian manchas secas; la **estación** vacía el polvo, enjuaga la mopa y a veces seca. Para muchos hogares con suelo duro y alguna alfombra, busque **mopa rotativa con elevación automática** y base con **lavado + secado**. Hub: [domótica](/es/domotica/) · [por dónde empezar](/es/domotica/como-empezar/) · [guía completa](/es/domotica/empezar-domotica-guia-completa/) · robots en HA: [aspirador compatible Home Assistant](/es/domotica/robot-aspirador-home-assistant/) · presupuesto: [robots &lt; 200 €](/es/domotica/robot-aspirador-menos-200-euros/).
+Un robot **fregasuelos** no es un solo producto: la **mopa arrastrada** sirve para mantenimiento ligero; los **discos rotativos** o el **rodillo** atacan manchas secas; la **estación** vacía el polvo, enjuaga la mopa y a veces seca. En pisos con suelo duro y pocas alfombras, prioriza **mopa rotativa con elevación automática** y base con **lavado y secado**. Más contexto: [robots &lt; 200 €](/es/domotica/robot-aspirador-menos-200-euros/) y [compatibilidad Home Assistant](/es/domotica/robot-aspirador-home-assistant/).
 
-« Aspirador y fregador » aparece en casi todos los robots recientes, pero cubre sistemas muy distintos. Una mopa húmeda arrastrada no se parece a dos discos rotativos. Esta guía compara **mecanismos**, **estaciones** y **mantenimiento** con cifras orientativas (precios a verificar en tienda).
+![Robot aspirador con mopa — ilustración](/images/illustrations/robot-aspirateur-moins-de-200-euros.webp)
 
-![Robot aspirador — illustration guide budget](/images/illustrations/robot-aspirateur-moins-de-200-euros.webp)
-
-*Robots entrée de gamme : souvent mopa arrastrada; vérifiez elevación de mopa si tiene alfombras.*
-
-![Console Puissance 4 — exemple visuel pédagogique du site](/images/blog/lot11/puissance4-console-exemple.png)
-
-*Autre illustration du site (programmation) — les tableaux ci-dessus restent la référence pour choisir mopas et stations.*
+*En gama entrada suele ir mopa arrastrada; comprueba elevación de mopa si tienes alfombras.*
 
 ## Mopas: tabla resumen
 
@@ -163,7 +157,7 @@ Sí con poca agua y sin productos agresivos; prueba en una zona oculta.
 No, pero evita vaciar el depósito a diario en hogares con mascotas.
 
 **¿Zigbee / Matter?**  
-Algunos modelos exponen mapa o estado vía cloud; para HA local, verifique integración antes de comprar — [matriz compatibilidad EN](/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/) o guías en [domótica](/es/domotica/).
+Algunos modelos exponen mapa o estado vía cloud; para HA local, comprueba la integración antes de comprar — [matriz de compatibilidad](/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/) y [hub domótica](/es/domotica/).
 
 ## Siguiente lectura
 

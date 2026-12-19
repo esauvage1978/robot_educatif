@@ -93,6 +93,8 @@ faqSchema:
 <p>Makeblock es nuestra opción por defecto para un primer robot programable serio desde unos 8 años: <strong>mBot</strong> con presupuesto ajustado, <strong>mBot2</strong> para un proyecto de 2–3 años con Python.</p>
 </aside>
 
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
+
 ## Preguntas frecuentes Makeblock
 
 ### ¿Makeblock es buena marca para un primer robot?

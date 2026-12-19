@@ -19,7 +19,6 @@ faqSchema:
 </div>
 
 
-
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
@@ -275,6 +274,8 @@ Los **logos** y visuales de marca corresponden al **sitio Makeblock** y a sus **
 
 ---
 
+
+**Trampa frecuente:** conectar el mBot por USB sin instalar antes el driver CH340 — Windows ve «dispositivo desconocido» y el niño pierde la primera sesión.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Tras instalar, añada el dispositivo mBot antes del primer upload.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿SmartScreen bloquea?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Más información → Ejecutar de todos modos si el archivo es de mblock.cc.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Sin puerto COM?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Instale CH340 y use cable USB de datos.</p></div></details>

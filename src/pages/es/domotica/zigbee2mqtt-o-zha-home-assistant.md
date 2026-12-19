@@ -46,7 +46,7 @@ Algunos enlaces son de afiliado. Podemos percibir comisión sin coste extra.
 <div><h3 class="pname">ZBDongle-E</h3></div>
 <div class="cmp-body">
 <a href="/go/az-es-a772e10f6e/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/sonoff-zbdongle-e.webp" alt="ZBDongle-E" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>ZHA y Zigbee2MQTT</li><li>Antena externa</li></ul><p><strong>−</strong></p><ul><li>Emparejar firmware ember/zstack</li></ul><p><strong>Principal defecto:</strong> Driver incorrecto = frustración.</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>ZHA y Zigbee2MQTT</li><li>Antena externa</li></ul><p><strong>−</strong></p><ul><li>Emparejar firmware ember/zstack</li></ul><p><strong>Principal inconveniente: </strong> Driver incorrecto = frustración.</p></div>
 </div>
 <div class="cmp-foot"><span class="price"><b>Precio del día</b></span><span class="when">Relevé 19/12/2026</span><a class="cta v" href="/go/az-es-a772e10f6e/" rel="sponsored nofollow noopener" target="_blank">Amazon.es</a></div>
 </article></div></div>
@@ -182,6 +182,8 @@ Migración sin reemparejar solo **entre claves dentro de ZHA**. Cambiar ZHA ↔ 
 - **Maker + MQTT/Python**: **Zigbee2MQTT**.  
 - **Modelo concreto**: búscalo en listas de soporte de ambos antes de elegir.
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <p>Empieza con <strong>ZHA</strong> salvo que MQTT ya sea parte de tu hobby. Pasa a <strong>Zigbee2MQTT</strong> cuando necesites temas o dispositivos concretos — tras consultar las listas, no al azar.</p>

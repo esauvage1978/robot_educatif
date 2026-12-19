@@ -17,7 +17,7 @@ faqSchema:
 <p>Elija una <strong>página de marca</strong> cuando conozca la edad y el presupuesto. Cada ficha enlaza fortalezas, límites, garantía y enlaces <code>/go/</code> fechados.</p>
 </div><div class="ans-i"><img src="/images/blog-thumbnails/domotique-hub.png" alt="Hub de marcas robot educativo" width="1200" height="800" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
-<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
+<section class="gt-faq"><h2 id="gt-faq-title">Preguntas frecuentes</h2>
 <details class="gt-fold gt-fold--faq"><summary>¿Primer robot?</summary><p>Matatalab 3–5; Makeblock mBot desde ~8 años.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>¿Marcas domótica?</summary><p>Raspberry Pi y guías Home Assistant.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>¿Una marca para todo el centro?</summary><p>Raro — mezcle por edades.</p></details>
@@ -32,6 +32,8 @@ faqSchema:
 <li><a href="/es/marca-lego-education/">LEGO Education</a>: SPIKE, WeDo y BricQ — construcción y código con ladrillos (venta directa SPIKE finalizada en 2026).</li>
 </ul>
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Conclusión</h2>
 <p>Elija la <strong>marca</strong> acorde a la edad: <a href="/es/marca-matatalab/">Matatalab</a> de 3 a 5 años, <a href="/es/marca-makeblock/">Makeblock</a> desde ~8. Compruebe el precio del día en Amazon.</p>

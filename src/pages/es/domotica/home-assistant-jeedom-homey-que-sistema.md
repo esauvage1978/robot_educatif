@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/EsPost.astro
 title: "Home Assistant, Jeedom, Homey o caja comercial: ¿qué «cerebro» para la domótica?"
-description: "Home Assistant, Jeedom, Homey Pro, Google Home, Alexa o Apple Casa: local o nube, protocolos, dificultad y perfil. Tabla comparativa y FAQ para elegir bien su central."
+description: "Home Assistant, Jeedom, Homey Pro, Google Home, Alexa o Apple Casa: local o nube, protocolos, dificultad y perfil. Tabla comparativa y FAQ para elegir tu central."
 updated: "19 de diciembre de 2026"
 heroImage: "/images/models/home-assistant-green.webp"
 faqSchema:
@@ -18,7 +18,7 @@ faqSchema:
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="la-respuesta-en-30-segundos">La respuesta en 30 segundos</h2>
-<p>Elija <strong>Home Assistant</strong> (Green o Raspberry Pi 5) para control local abierto. <strong>Homey Pro</strong> si quiere radios en una sola caja sin montar nada. <strong>Jeedom</strong> si prefiere plugins. Los asistentes vocales valen para pocos dispositivos, no como único cerebro de automatizaciones serias.</p>
+<p>Elige <strong>Home Assistant</strong> (Green o Raspberry Pi 5) para control local abierto y máxima libertad. <strong>Homey Pro</strong> si quieres Zigbee, Z-Wave y Wi‑Fi en una caja sin montar dongles. <strong>Jeedom</strong> si prefieres el ecosistema de plugins francés. Los asistentes de voz valen para pocas lámparas, no como único cerebro de automatizaciones serias.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/models/home-assistant-green.webp" alt="Home Assistant Green como central domótica local" width="960" height="540" /></figure>
 </section>

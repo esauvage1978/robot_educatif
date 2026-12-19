@@ -20,7 +20,7 @@ Esta página propone kits de inicio por objetivo (confort, ahorro, seguridad, lu
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="la-respuesta-en-30-segundos">La respuesta en 30 segundos</h2>
-<p>Comprar «un poco de todo» es la forma más rápida de desanimarse: acabas con cinco apps, dispositivos que no se hablan y ninguna regla realmente útil. El método correcto es partir de lo que quieres conseguir y elegir después pocos objetos.</p>
+<p>Elige <strong>un objetivo</strong> (luz al entrar, temperatura en un dormitorio…) y <strong>3–5 dispositivos</strong> compatibles con la misma central — no mezcles cinco apps sin reglas.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/domotique/smart-home-starter.webp" alt="primeros dispositivos domotica comprar" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
@@ -118,23 +118,17 @@ Si tienes un proyecto concreto (garaje, persianas...), elige el material según 
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
-<p>Quédese con los pasos clave y compruebe el precio del día en la ficha del vendedor antes de comprar.</p>
+<p>Quédate con un kit por objetivo; comprueba compatibilidad en la matriz y el precio del día en la ficha antes de pagar.</p>
 </section>
 
-## Preguntas frecuentes
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Zigbee o Wi-Fi al principio?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Wi-Fi: prueba sin caja (una app por marca). Zigbee: mejor con central y sensores de pila — ver <a href="/es/domotica/protocolos-domotica-zigbee-wifi-thread-matter/">protocolos</a>.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Cuántos repetidores Zigbee?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Un enchufe o bombilla en red cada ~8–10 m ayuda; muros gruesos exigen más — mira LQI en ZHA o Zigbee2MQTT.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Mezclar Sonoff, Aqara e IKEA?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>A menudo sí en HA; comprueba cada SKU en la <a href="/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/">matriz</a> y listas ZHA/Z2M.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Automatizaciones de ejemplo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><a href="/es/domotica/primeras-automatizaciones-domotica/">Primeras automatizaciones</a>; panorama en la <a href="/es/domotica/empezar-domotica-guia-completa/">guía completa</a>.</p></div></details>
+</div>
+</section>
 
-**¿Zigbee o Wi-Fi para la primera compra?**
-El Wi-Fi permite probar sin caja, con una app por marca. Zigbee resulta más interesante cuando ya tienes una caja y quieres sensores de pila y automatizaciones que se queden en casa. Detalles en nuestra página sobre [protocolos](/es/domotica/protocolos-domotica-zigbee-wifi-thread-matter/).
-
-**¿Cuántos repetidores Zigbee debo prever?**
-Como referencia, un enchufe o una bombilla Zigbee alimentados por la red cada ocho o diez metros suele ayudar, y hacen falta más si los muros son gruesos. Más que una regla ya hecha, mide la calidad del enlace de radio en tu app (ZHA o Zigbee2MQTT, las dos herramientas que gestionan Zigbee en Home Assistant).
-
-**¿Puedo mezclar Sonoff, Aqara e IKEA?**
-A menudo sí con Zigbee y Home Assistant, pero cada dispositivo tiene sus pequeñas particularidades (método de emparejamiento, pila, comportamientos propios). La [tabla de compatibilidad](/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/) y las listas de dispositivos de ZHA y Zigbee2MQTT ayudan a comprobarlo.
-
-**¿Dónde veo automatizaciones con este material?**
-En nuestras [primeras automatizaciones](/es/domotica/primeras-automatizaciones-domotica/). Para retomar el hilo general, vuelve a la [guía completa para empezar](/es/domotica/empezar-domotica-guia-completa/).
-
----
-
-*Aviso de afiliación: los enlaces a Amazon.es llevan el identificador del sitio (roboteducat07-21). Si compras a través de ellos, puede recibirse una comisión, sin coste adicional para ti. Comprueba los precios con el vendedor. Autor: Emmanuel Sauvage.*
+*Aviso de afiliación: enlaces Amazon.es con identificador del sitio. Comisión posible sin coste extra. Autor: Emmanuel Sauvage.*

@@ -8,9 +8,9 @@ updated: "24 de octubre de 2026"
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
-<h2 id="cat-answer-title">The answer in 30 seconds</h2>
-<p>Wire SCD41 on Raspberry Pi I2C and publish MQTT to Home Assistant for CO₂ alerts.</p>
-</div><div class="ans-i"><img src="/images/blog/raspberry-pi-comparatif-2026/gamme-pi-opt.jpg" alt="illustration" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p>SCD41 en I2C del Pi, publicación MQTT y descubrimiento en <strong>Home Assistant</strong> para alertas de CO₂.</p>
+</div><div class="ans-i"><img src="/images/blog/raspberry-pi-comparatif-2026/gamme-pi-opt.jpg" alt="Sensor CO2 SCD41 con Raspberry Pi" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 

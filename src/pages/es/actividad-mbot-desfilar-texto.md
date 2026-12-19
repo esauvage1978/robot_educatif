@@ -68,7 +68,7 @@ Programa mBlock: [`afficher_1_mot.mblock`](/capture/activite-mbot-faire-defiler-
 
 En mBlock, un bloque del tipo **«mostrar el texto en la posición X»** (el texto puede variar) coloca el **inicio** del texto en una abscisa `X` en la matriz.
 
-- Si quieres el vínculo con la programación «texto» en **Arduino C**, `X` es una **variable** clásica: le das un tipo (a menudo `int`) y modificas su valor a lo largo de los bucles. Ver: [Arduino C — tipos y variables](/c-arduino-types-variables/).
+- Si quieres el vínculo con la programación «texto» en **Arduino C**, `X` es una **variable** clásica: le das un tipo (a menudo `int`) y modificas su valor a lo largo de los bucles. Ver: [tipos y variables](/en/arduino-c-types-variables/) en el recorrido Arduino.
 
 - **`X` grande**: el texto empieza **a la derecha**; una parte puede quedar **fuera de pantalla** (invisible).
 - **`X` disminuye**: el texto se desplaza hacia la **izquierda** → efecto de **desfile**.
@@ -400,7 +400,7 @@ void loop() {
 
 Los caracteres **acentuados** suelen estar **mal soportados** o ser **invisibles** según la versión / el modo de visualización. Para un taller:
 
-- prueba primero con **`HELLO`**, **`MBOT`**, **`SALUT`**;
+- prueba primero con **`HOLA`**, **`MBOT`**, **`ROBOT`** sin acentos;
 - si debes mostrar texto en español, prevé **sin acentos** o una **abreviatura**, hasta validar en tu versión de mBlock.
 
 ---
@@ -432,19 +432,14 @@ Ya puedes usar este «motor de desfile» en tus proyectos (mostrar una puntuaci�
 
 [mBot — precio del día en Amazon.es](/go/az-es-3d4cce7de1/)
 
-## Preguntas frecuentes
-
-### ¿Cuántas columnas tiene la matriz LED del mBot?
-
-A menudo 5×8: una ventana sobre un mensaje más ancho.
-
-### ¿Para qué sirve la variable X?
-
-Desplaza el inicio del texto; X que disminuye = deslizamiento a la izquierda.
-
-### ¿Qué es la regla longitud×5+15?
-
-Estima los pasos para vaciar el texto antes de repetir el banner.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Cuántas columnas tiene la matriz LED del mBot?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>A menudo <strong>5×8</strong>: una ventana móvil sobre un mensaje más ancho que la pantalla.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Para qué sirve la variable X?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Coloca el <strong>inicio</strong> del texto en la matriz; si <code>X</code> baja en cada paso del bucle, el mensaje se desliza hacia la izquierda.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Qué es la regla longitud×5+15?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Estima cuántas iteraciones necesita el bucle interior para que el texto <strong>salga por completo</strong> antes de repetir el banner (ajusta el <code>+15</code> si cambias la velocidad de desfile).</p></div></details>
+</div>
+</section>
 
 <h2 id="conclusion">Conclusión</h2>
 <aside class="article-callout" role="note">
@@ -459,4 +454,4 @@ Estima los pasos para vaciar el texto antes de repetir el banner.
 <a href="/es/crear-cuenta-mblock/"><img src="/images/blog-thumbnails/premier-pas-avec-mblock-5.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Cuenta mBlock</h3></a>
 </div>
 </section>
-<aside class="rx-follow"><h3>Sigue el tema</h3><p>Matriz LED y tutoriales mBot en Robot Éducatif.</p></aside>
+<aside class="rx-follow"><h3>Sigue el tema</h3><p>Matriz LED y tutoriales mBot en robot-educatif.info.</p></aside>

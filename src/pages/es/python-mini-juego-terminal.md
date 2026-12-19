@@ -113,5 +113,7 @@ Más juegos de texto: [ahorcado](/programmation/pendu/), [batalla naval](/progra
 
 *Autor: Emmanuel Sauvage · actualizado el 31 de octubre de 2026.*
 
+
+**Trampa frecuente:** dejar el `while True` sin condición de salida clara — el jugador no puede terminar la partida con `q`.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Repasa input, bucles y errores antes de juegos de texto más largos.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Cómo crear un juego simple en Python?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Adivina el número: random, input, while y try/except — solo terminal.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Hace falta un robot?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — basta Python 3 en el PC.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Qué lección es?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Lección 10 de la serie Python.</p></div></details></div></section>

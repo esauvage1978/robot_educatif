@@ -157,6 +157,8 @@ mBot2: el robot se mueve con un programa de bloques y con un ejemplo corto de Py
 
 La [guía de 14 años](/es/robot-programable-14-anos/) es para lenguajes de texto y proyectos que ya no caben en una sola caja. La [comparativa](/es/mejor-robot-programable-para-ninos/) mantiene a la vista las opciones más jóvenes.
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <p><strong>ELEGOO</strong> si el cableado importa. <strong>Pi 5</strong> si el ordenador es el objetivo. <strong>mBot2</strong> si un robot en la mesa mantiene la motivación.</p>
