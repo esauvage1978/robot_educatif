@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/ItPost.astro
-title: "Primi passi con mBlock 5: capire l’ambiente"
-description: "mBlock 5 per iniziare: scena, sprite, palette di blocchi e connessione del robot. Guida passo passo per bambini e genitori che aprono il primo programma."
+title: "Primi passi con mBlock 5: guida all’interfaccia (mBot, Scratch)"
+description: "Scena, sprite e blocchi in mBlock 5: collegare mBot via USB o Bluetooth, modalità Live e Carica. Guida chiara per genitori e insegnanti."
 updated: "31 ottobre 2026"
 ---
 Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite essi, potremmo ricevere una commissione senza costi aggiuntivi. Controlla il prezzo del giorno su Amazon.it prima di acquistare.

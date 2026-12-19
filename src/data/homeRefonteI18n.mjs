@@ -54,7 +54,7 @@ export const HOME_RE = {
 			],
 		},
 		season: {
-			noel: { kicker: 'Noël 2026', title: 'Le guide cadeaux robotique par âge et par budget', text: 'Une sélection mise à jour pour la saison, avec les mêmes repères d’âge que nos guides permanents. Vérifiez le prix du jour chez le marchand.', cta: 'Voir le guide cadeaux', href: NOEL_PATHS.fr, img: '/images/illustrations/robot-educatif-cadeau-noel-2026.webp', imgAlt: 'Illustration : des enfants découvrent un petit robot au pied du sapin', bfCta: 'Voir le Black Friday', bfHref: '/black-friday/' },
+			noel: { kicker: 'Noël 2026', title: 'Le guide cadeaux robotique par âge et par budget', text: 'Une sélection mise à jour pour la saison, avec les mêmes repères d’âge que nos guides permanents. Vérifiez le prix du jour chez le marchand.', cta: 'Voir le guide cadeaux', href: NOEL_PATHS.fr, img: '/images/illustrations/robot-educatif-cadeau-noel-2026.webp', imgAlt: 'Illustration : des enfants découvrent un petit robot au pied du sapin' },
 			off: { kicker: 'Guides par budget', title: 'Choisir un robot selon son budget', text: 'Des repères de prix pour comparer avant d’acheter.', cta: 'Robots autour de 200 €', href: '/quel-robot-educatif-autour-de-200-euros-guide-2026/' },
 		},
 		products: {
@@ -157,7 +157,7 @@ const EN_BASE = {
 		],
 	},
 	season: {
-		noel: { kicker: 'Christmas 2026', title: 'The robotics gift guide by age and budget', text: 'A seasonal selection that uses the same age milestones as our permanent guides. Always check today’s price at the shop.', cta: 'See the gift guide', href: NOEL_PATHS.en, img: '/images/illustrations/robot-educatif-cadeau-noel-2026.webp', imgAlt: 'Illustration: children discovering a small robot under the Christmas tree', bfCta: 'Black Friday deals', bfHref: '/en/black-friday/' },
+		noel: { kicker: 'Christmas 2026', title: 'The robotics gift guide by age and budget', text: 'A seasonal selection that uses the same age milestones as our permanent guides. Always check today’s price at the shop.', cta: 'See the gift guide', href: NOEL_PATHS.en, img: '/images/illustrations/robot-educatif-cadeau-noel-2026.webp', imgAlt: 'Illustration: children discovering a small robot under the Christmas tree' },
 		off: { kicker: 'Budget guides', title: 'Choose a robot by budget', text: 'Price milestones to compare before you buy.', cta: 'Robots under 100', href: '/en/educational-robot-under-100/' },
 	},
 	products: {
@@ -217,8 +217,8 @@ const EN_BASE = {
 };
 
 HOME_RE.en = EN_BASE;
-HOME_RE.uk = { ...EN_BASE, season: { ...EN_BASE.season, noel: { ...EN_BASE.season.noel, href: NOEL_PATHS.uk, bfHref: '/uk/black-friday/' } }, products: { ...EN_BASE.products, allHref: '/uk/best-programmable-robot-for-kids/' } };
-HOME_RE.ca = { ...EN_BASE, season: { ...EN_BASE.season, noel: { ...EN_BASE.season.noel, href: NOEL_PATHS.ca, bfHref: '/ca/black-friday/' } }, products: { ...EN_BASE.products, allHref: '/ca/best-programmable-robot-for-kids/' } };
+HOME_RE.uk = { ...EN_BASE, season: { ...EN_BASE.season, noel: { ...EN_BASE.season.noel, href: NOEL_PATHS.uk } }, products: { ...EN_BASE.products, allHref: '/uk/best-programmable-robot-for-kids/' } };
+HOME_RE.ca = { ...EN_BASE, season: { ...EN_BASE.season, noel: { ...EN_BASE.season.noel, href: NOEL_PATHS.ca } }, products: { ...EN_BASE.products, allHref: '/ca/best-programmable-robot-for-kids/' } };
 
 HOME_RE.de = {
 	ill: 'Illustration',
@@ -259,7 +259,7 @@ HOME_RE.de = {
 		],
 	},
 	season: {
-		noel: { kicker: 'Weihnachten 2026', title: 'Der Geschenke-Ratgeber nach Alter und Budget', text: 'Eine saisonale Auswahl mit denselben Altersstufen wie unsere Ratgeber. Tagespreis immer beim Händler prüfen.', cta: 'Zum Geschenke-Guide', href: NOEL_PATHS.de, img: '/images/illustrations/robot-educatif-cadeau-noel-2026.webp', imgAlt: 'Illustration: Kinder entdecken einen kleinen Roboter unter dem Weihnachtsbaum', bfCta: 'Zum Black Friday', bfHref: '/de/black-friday/' },
+		noel: { kicker: 'Weihnachten 2026', title: 'Der Geschenke-Ratgeber nach Alter und Budget', text: 'Eine saisonale Auswahl mit denselben Altersstufen wie unsere Ratgeber. Tagespreis immer beim Händler prüfen.', cta: 'Zum Geschenke-Guide', href: NOEL_PATHS.de, img: '/images/illustrations/robot-educatif-cadeau-noel-2026.webp', imgAlt: 'Illustration: Kinder entdecken einen kleinen Roboter unter dem Weihnachtsbaum' },
 		off: { kicker: 'Nach Budget', title: 'Einen Roboter nach Budget wählen', text: 'Preisstufen zum Vergleichen vor dem Kauf.', cta: 'Lernroboter unter 100 €', href: '/de/lernroboter-unter-100-euro/' },
 	},
 	products: {
@@ -349,7 +349,7 @@ HOME_RE.it = {
 		],
 	},
 	season: {
-		noel: { kicker: 'Natale 2026', title: 'La guida ai regali di robotica per età e budget', text: 'Una selezione stagionale con gli stessi riferimenti di età delle nostre guide. Controlla sempre il prezzo del giorno.', cta: 'Vedi la guida regali', href: NOEL_PATHS.it, img: '/images/illustrations/robot-educatif-cadeau-noel-2026.webp', imgAlt: 'Illustrazione: bambini scoprono un piccolo robot sotto l’albero di Natale', bfCta: 'Black Friday', bfHref: '/it/black-friday/' },
+		noel: { kicker: 'Natale 2026', title: 'La guida ai regali di robotica per età e budget', text: 'Una selezione stagionale con gli stessi riferimenti di età delle nostre guide. Controlla sempre il prezzo del giorno.', cta: 'Vedi la guida regali', href: NOEL_PATHS.it, img: '/images/illustrations/robot-educatif-cadeau-noel-2026.webp', imgAlt: 'Illustrazione: bambini scoprono un piccolo robot sotto l’albero di Natale' },
 		off: { kicker: 'Per budget', title: 'Scegliere un robot per budget', text: 'Fasce di prezzo per confrontare prima di acquistare.', cta: 'Robot sotto 100 €', href: '/it/robot-educativo-sotto-100-euro/' },
 	},
 	products: {
@@ -438,7 +438,7 @@ HOME_RE.es = {
 		],
 	},
 	season: {
-		noel: { kicker: 'Navidad 2026', title: 'La guía de regalos de robótica por edad y presupuesto', text: 'Una selección de temporada con las mismas referencias de edad que nuestras guías. Comprueba siempre el precio del día.', cta: 'Ver la guía de regalos', href: NOEL_PATHS.es, img: '/images/illustrations/robot-educatif-cadeau-noel-2026.webp', imgAlt: 'Ilustración: niños descubren un pequeño robot bajo el árbol de Navidad', bfCta: 'Black Friday', bfHref: '/es/black-friday/' },
+		noel: { kicker: 'Navidad 2026', title: 'La guía de regalos de robótica por edad y presupuesto', text: 'Una selección de temporada con las mismas referencias de edad que nuestras guías. Comprueba siempre el precio del día.', cta: 'Ver la guía de regalos', href: NOEL_PATHS.es, img: '/images/illustrations/robot-educatif-cadeau-noel-2026.webp', imgAlt: 'Ilustración: niños descubren un pequeño robot bajo el árbol de Navidad' },
 		off: { kicker: 'Por presupuesto', title: 'Elegir un robot según el presupuesto', text: 'Rangos de precio para comparar antes de comprar.', cta: 'Robots por menos de 100 €', href: '/es/robot-educativo-menos-de-100-euros/' },
 	},
 	products: {
@@ -528,7 +528,7 @@ HOME_RE.nl = {
 		],
 	},
 	season: {
-		noel: { kicker: 'Kerst 2026', title: 'Kerstcadeaus: leerrobots per leeftijd', text: 'Een seizoensselectie met leerrobots per leeftijd. Controleer altijd de dagprijs bij de verkoper.', cta: 'Bekijk de cadeaugids', href: NOEL_PATHS.nl, img: '/images/illustrations/robot-educatif-cadeau-noel-2026.webp', imgAlt: 'Illustratie: kinderen ontdekken een kleine robot onder de kerstboom', bfCta: 'Black Friday', bfHref: '/en/black-friday/' },
+		noel: { kicker: 'Kerst 2026', title: 'Kerstcadeaus: leerrobots per leeftijd', text: 'Een seizoensselectie met leerrobots per leeftijd. Controleer altijd de dagprijs bij de verkoper.', cta: 'Bekijk de cadeaugids', href: NOEL_PATHS.nl, img: '/images/illustrations/robot-educatif-cadeau-noel-2026.webp', imgAlt: 'Illustratie: kinderen ontdekken een kleine robot onder de kerstboom' },
 		off: { kicker: 'Prijzen', title: 'Prijsdalingen bij partners', text: 'Overzicht van prijsdalingen en hoe we ze meten.', cta: 'Naar de prijsdalingen', href: '/nl/prijsdalingen/' },
 	},
 	products: {

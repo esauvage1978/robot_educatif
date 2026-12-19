@@ -24,7 +24,8 @@
   "description": "Comment ces baisses de prix sont mesurées : seuil retenu, prix d'origine, exclusion d'Amazon et programmes qui interdisent la comparaison de prix."
  },
  "https://robot-educatif.info/ca/": {
-  "description": "Independent guides for Canadian families and teachers: coding robots by age, Arduino kits, Raspberry Pi and mBlock. Gift guide by age and budget."
+  "title": "Educational coding robots for kids in Canada — buying guides",
+  "description": "Compare mBot, LEGO and Arduino kits by age. Independent guides with Amazon.ca prices checked on the day you shop — mBlock install help included."
  },
  "https://robot-educatif.info/ca/10-free-mbot-classroom-projects/": {
   "description": "10 progressive mBot activities for upper primary and lower secondary: duration, skills and challenge for each session, free PDF pupil sheets and solutions."
@@ -78,8 +79,8 @@
   "description": "Matatalab Tale-Bot Pro: our hands-on test with a 4-year-old, story mode, strengths, limits and warranty — full English summary of our test and verdict."
  },
  "https://robot-educatif.info/ca/mblock-online-no-install/": {
-  "title": "mBlock online (Canada): open ide.mblock.cc free, no install",
-  "description": "Use mBlock online at ide.mblock.cc with no install: open in Chrome or Edge, free Scratch/Python in the browser, connect mBot over USB. Official link at the top."
+  "title": "mBlock online free (Canada): ide.mblock.cc — no download",
+  "description": "Program an mBot from ide.mblock.cc in Chrome — free, no install. Scratch/Python in the browser, USB on Windows, save .mblock files locally."
  },
  "https://robot-educatif.info/ca/mblock-vs-scratch/": {
   "title": "mBlock vs Scratch: Which to Choose for Beginners",
@@ -1530,8 +1531,8 @@
   "description": "stk500_getsync(), port COM invisible, moteurs à l'envers, ultrason bloqué : répertoire des erreurs mBlock / Arduino pour mBot, avec difficulté et temps."
  },
  "https://robot-educatif.info/mblock-en-ligne-programmer-sans-installer/": {
-  "title": "mBlock en ligne gratuit : ouvrir ide.mblock.cc (Scratch, Python, sans install)",
-  "description": "Accès direct à ide.mblock.cc : mBlock en ligne gratuit en français, blocs Scratch et Python dans Chrome ou Edge, sans téléchargement ni compte obligatoire. Lien officiel + connexion mBot USB."
+  "title": "mBlock en ligne gratuit : ide.mblock.cc sans installation (mBot, Scratch)",
+  "description": "Ouvrez ide.mblock.cc dans Chrome ou Edge : blocs Scratch, Python, connexion USB au mBot avec mLink — sans télécharger mBlock sur le PC."
  },
  "https://robot-educatif.info/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/": {
   "description": "mBot vs mBot2 : tableau comparatif, différences de prix, CyberPi, Python. Lequel choisir en 2026 selon l'âge et le budget ? Ce qui les rapproche et sépare."
