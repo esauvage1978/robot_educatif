@@ -1,58 +1,115 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "Best coding robot for a 4-year-old"
-description: "What to buy at 4: a sturdy screen-free robot with big buttons or picture cards, short sessions, and no build kit. What to leave for later."
-updated: "29 October 2026"
+title: "Best coding robot for a 4-year-old (2026)"
+description: "At four, pick a screen-free robot with big buttons or picture cards: Code & Go, Tale-Bot or Bee-Bot. What fits, what to skip, and checked Amazon prices."
+updated: "18 December 2026"
+heroImage: "/images/illustrations/robot-enfant-4-ans.webp"
+faqSchema:
+  - question: "Does a 4-year-old need a tablet?"
+    answer: "No. Buttons on the robot or thick cards are enough. A tablet is a later choice."
+  - question: "How long will they use it?"
+    answer: "Often one or two years while paths get longer. Many move on around age 6 — that is normal."
+  - question: "Are batteries included?"
+    answer: "Usually not. Have AA or AAA packs ready before unboxing."
 ---
 
-Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. No price is shown: offers change, and a figure copied from a French shop would not be a checked price in the UK, the US or Canada. Open the link for your shop, then confirm today's price, the exact kit name and delivery.
+Some links are affiliate links. We may earn a commission at no extra cost to you. Prices below come from a dated Amazon check — always confirm today’s price, exact kit name and delivery in your shop.
 
-**At 4, buy a robot the child can run with two or three big commands, without a screen and without a screwdriver.** In England this is nursery or the start of Reception; in the US it is pre-K. The age on the box matters more than the school label.
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">The answer in 30 seconds</h2>
+<p><strong>First floor sequences:</strong> <strong>Code &amp; Go mouse</strong>. <strong>Stories and cards:</strong> <strong>Tale-Bot</strong>. <strong>Grid like nursery:</strong> <strong>Bee-Bot</strong>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/robot-enfant-4-ans.webp" alt="Four-year-old with a screen-free floor robot" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
 
-A four-year-old can follow a short sequence ("forward, turn, forward"), likes an immediate result (a light, a sound, a robot that actually moves) and usually stays with a guided activity for about five to ten minutes. They learn by copying you. The robot is a reason to play together, not a lesson they do alone.
+<section class="gt-points">
+<h2 id="points">What to check at age 4</h2>
+<ul>
+<li><strong>Coding without reading:</strong> Three big symbols or buttons — the child grasps order, not the manual.</li>
+<li><strong>No screen:</strong> Planning stays in the head and in the robot’s movement.</li>
+<li><strong>Ready to go:</strong> No screw build on day one; five minutes of setup at most.</li>
+<li><strong>Play together:</strong> You show a path, they copy, then change one step.</li>
+<li><strong>Check the listing:</strong> Maker’s age, batteries in the box, enough floor space for a grid or maze.</li>
+</ul>
+</section>
 
-## What to look for
+## Why age matters here
 
-Choose a robot that works with **big buttons on the robot** or **thick picture cards**. A remote with more than a few keys is already a lot. The shell should survive drops. Button batteries must not be reachable by small fingers. The robot should stay on a mat or a floor grid, not shoot across the room.
+At four, many children stick with a guided task for five to ten minutes when it works. They want an immediate result: the robot moves, beeps or lights up. Arduino, Python and kits with tiny parts belong in older guides — here the win is success the same afternoon.
 
-Leave mBot, Arduino cars and Raspberry Pi for later. Those kits assume reading, a computer and an adult build. They are covered from the [8-year guide](/en/best-robot-for-an-8-year-old/) onward.
+Almost five or curious about arrows: [age 5 guide](/en/best-robot-for-a-5-year-old/). Clearly older or tablet OK: see [age 6](/en/best-robot-for-a-6-year-old/).
 
-## Three kinds of robot that fit
+## Three robots compared
 
-| Kind | How the child codes | Screen | Who it suits |
-|---|---|---|---|
-| Button robot (Bee-Bot family, Code & Go Robot Mouse) | A few buttons on the robot, then go | No | First sequences on a floor grid or a maze |
-| Card robot (Matatalab Tale-Bot) | Physical cards in a row | No | A child who likes stories and placing cards |
-| Anything with a tablet or a build | Blocks or parts | Yes | Not the default at 4 |
+<article class="product-box">
+<div class="product-badge">Learning Resources</div>
+<h3 class="product-title">Code & Go Robot Mouse</h3>
+<p class="product-desc">Buttons on the back, modular maze plates — no tablet.</p>
+<div class="product-stage"><a href="/go/az-gb-ba59fceb98/"><img src="/images/products/code-and-go-souris.webp" alt="Code & Go mouse" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Easiest start</li><li>Good on the floor together</li><li>No screen</li></ul>
+<div class="cons"><h4>Main drawback</h4><ul><li>Less depth than Botley — outgrown sooner for some children.</li></ul></div>
+<div class="product-price">
+<span class="product-price-value">55.1 £</span>
+<span class="product-price-kicker">Amazon</span>
+<span class="product-price-date">Checked on 18/12/2026 06:25</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-gb-ba59fceb98/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a><a class="cta amazon" href="/go/az-us-d393969fa1/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a><a class="cta amazon" href="/go/az-ca-2b68e245c7/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
+</article>
 
-**A button robot** is the safest start. Learning Resources sells the Code & Go Robot Mouse from about age 4: buttons on its back, maze plates, no tablet. Bee-Bot-style robots do the same job with a floor grid. Check the age printed on the current box; ranges differ by model. [Search on Amazon.com](https://www.amazon.com/dp/B01A5YMCH4?tag=roboteducatif-20). These links open a search. Confirm the model before you buy.
+<article class="product-box">
+<div class="product-badge">Matatalab</div>
+<h3 class="product-title">Tale-Bot</h3>
+<p class="product-desc">Line up physical cards — the robot plays the story.</p>
+<div class="product-stage"><a href="/go/az-gb-a5858a654a/"><img src="/images/products/tale-bot-pro-kit.webp" alt="Tale-Bot" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>No display</li><li>Suits story-led children</li><li>Coarse motor skills are enough</li></ul>
+<div class="cons"><h4>Main drawback</h4><ul><li>Confirm kit name and contents in your shop before you buy.</li></ul></div>
+<div class="product-price"><span class="when rxm-noprice">Amazon — Checked on 18/12/2026 06:25</span></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-gb-a5858a654a/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a><a class="cta amazon" href="/go/az-us-894653f9e1/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a><a class="cta amazon" href="/go/az-ca-ceed9a7cca/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
+</article>
 
-**Matatalab Tale-Bot** is the screen-free option already described on our [Matatalab page](/en/matatalab-brand/): the child lines up cards, the robot plays the sequence. It suits a child who likes a story more than a bare maze. [Search on Amazon.com](https://www.amazon.com/dp/B09LYTM5BC?tag=roboteducatif-20).
+<article class="product-box">
+<div class="product-badge">TTS</div>
+<h3 class="product-title">Bee-Bot</h3>
+<p class="product-desc">Floor robot with big buttons — ideal on a numbered grid.</p>
+<div class="product-stage"><a href="/go/az-gb-3c70b8b431/"><img src="/images/products/bee-bot-wikimedia.jpg" alt="Bee-Bot" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Very sturdy</li><li>Same idea as many nurseries</li><li>No app</li></ul>
+<div class="cons"><h4>Main drawback</h4><ul><li>Costs more than the mouse; plan a mat or grid separately.</li></ul></div>
+<div class="product-price">
+<span class="product-price-value">159.95 £</span>
+<span class="product-price-kicker">Amazon</span>
+<span class="product-price-date">Checked on 18/12/2026 06:25</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-gb-3c70b8b431/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a><a class="cta amazon" href="/go/az-us-69d2b177fc/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a><a class="cta amazon" href="/go/az-ca-3b5fd1fb54/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
+</article>
 
-**Botley 2.0** is often sold from age 5. At 4 it is only worth it if the child already chains moves without frustration. Otherwise wait for the [5-year guide](/en/best-robot-for-a-5-year-old/).
+## Comparison table at a glance
 
-## Before you order
+<div class="tableau empile"><table>
+<thead><tr><th scope="col">Model</th><th scope="col">Age</th><th scope="col">Control</th><th scope="col">Strength</th><th scope="col">Shop</th></tr></thead>
+<tbody>
+<tr><td>Code &amp; Go</td><td>4–7</td><td>Buttons</td><td>Home maze</td><td><a href="/go/az-gb-ba59fceb98/" rel="sponsored nofollow">/go/</a></td></tr>
+<tr><td>Tale-Bot</td><td>3–5</td><td>Cards</td><td>Story + sequence</td><td><a href="/go/az-gb-a5858a654a/" rel="sponsored nofollow">/go/</a></td></tr>
+<tr><td>Bee-Bot</td><td>3–7</td><td>Buttons</td><td>Grid / nursery style</td><td><a href="/go/az-gb-3c70b8b431/" rel="sponsored nofollow">/go/</a></td></tr>
+</tbody>
+</table></div>
 
-Plan to sit on the floor with them. Show one path, let them copy it, then change a single step when the robot misses. Sessions of a few minutes are a success.
+## Common buying mistakes
 
-Check whether batteries are in the box. Many of these kits do not include them.
-
-## Mistakes
-
-Buying a "real coding robot" with an app because it looks more educational. At 4 the app becomes the activity, and the child waits for you to fight Bluetooth.
-
-Buying a kit with small screws. The first success should be a robot that moves, not a build that you finish alone.
+Buying a “real coding robot” with an app because it looks more educational — at 4 the app becomes your job, not the child’s. A screw kit as a first gift: the win should be movement, not assembly.
 
 ## What comes next
 
-The [5-year guide](/en/best-robot-for-a-5-year-old/) is the next step, when sequences get longer. The [overview by age](/en/best-programmable-robot-for-kids/) is there when you want to see the later robots.
+[Matatalab brand page](/en/matatalab-brand/) · [Overview by age](/en/best-programmable-robot-for-kids/). Next step: [5-year guide](/en/best-robot-for-a-5-year-old/).
 
-## Questions parents ask
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p><strong>Our pick:</strong> Budget and maze at home → Code &amp; Go. Story and cards → Tale-Bot. Nursery-style grid → Bee-Bot. All screen-free — buy the starter that runs the same afternoon.</p>
+</section>
 
-### Does a 4-year-old need a tablet?
-
-No. Buttons or cards are enough. A tablet is a later choice, from about 6 or 7, and only if you want it.
-
-### How long will they use it?
-
-A button robot stays interesting while the paths get longer. Many children move on around 6. That is normal; it is not a failed purchase if the first months are playful and short.
+<section class="gt-faq">
+<h2 id="gt-faq-title">Questions parents ask</h2>
+<details class="gt-fold gt-fold--faq"><summary>Does a 4-year-old need a tablet?</summary><p>No. Buttons on the robot or thick cards are enough. A tablet is a later choice.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>How long will they use it?</summary><p>Often one or two years while paths get longer. Many move on around age 6 — that is normal.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Are batteries included?</summary><p>Usually not. Have AA or AAA packs ready before unboxing.</p></details>
+</section>

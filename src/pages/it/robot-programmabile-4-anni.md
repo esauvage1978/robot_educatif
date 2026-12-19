@@ -1,63 +1,115 @@
 ---
 layout: ../../layouts/ItPost.astro
-title: "Robot per bambini di 4 anni: quale scegliere (senza schermo)"
-description: "Robot per bambini di 4 anni: robot a tasti o a carte, senza schermo e senza kit da montare. Cosa controllare prima di ordinare e gli errori da evitare."
-updated: "29 ottobre 2026"
+title: "Robot programmabile a 4 anni: guida 2026"
+description: "A 4 anni: robot senza schermo con pulsanti grandi o carte. Code & Go, Tale-Bot Pro o Bee-Bot secondo il profilo del bambino."
+updated: "18 dicembre 2026"
+heroImage: "/images/illustrations/robot-enfant-4-ans.webp"
+faqSchema:
+  - question: "Serve il tablet a 4 anni?"
+    answer: "No. Pulsanti sul robot o carte spesse bastano. Il tablet viene dopo."
+  - question: "Per quanto tempo resta interessante?"
+    answer: "Spesso uno-due anni finché i percorsi si allungano. A 6 anni molti passano alle frecce — è normale."
+  - question: "Le pile sono incluse?"
+    answer: "Quasi mai. Tenete AA o AAA pronte prima di aprire."
 ---
 
-Alcuni link sono di affiliazione. Se acquistate tramite questi link, possiamo ricevere una commissione senza costi aggiuntivi per voi. Non indichiamo un prezzo: le offerte cambiano, e una cifra copiata da un negozio francese non è un prezzo verificato in Italia. Aprite il link su Amazon.it e controllate il prezzo del giorno, il nome esatto del kit e la spedizione.
+Alcuni link sono affiliati. Possiamo ricevere una commissione senza costi extra per te. I prezzi sotto provengono da un rilevamento datato su Amazon — verifica sempre prezzo del giorno, kit esatto e spedizione sullo shop.
 
-**A 4 anni comprate un robot che il bambino comanda con due o tre istruzioni grandi, senza schermo e senza cacciavite.** È l'età della scuola dell'infanzia. Conta l'età stampata sulla scatola, non la sezione.
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">La risposta in 30 secondi</h2>
+<p><strong>Prime sequenze a terra:</strong> <strong>Code &amp; Go</strong>. <strong>Storie con le carte:</strong> <strong>Tale-Bot Pro</strong>. <strong>Griglia da nido:</strong> <strong>Bee-Bot</strong>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/robot-enfant-4-ans.webp" alt="Bambino di quattro anni con robot senza schermo" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
 
-Un bambino di 4 anni segue una sequenza corta (« avanti, gira, avanti »), ha bisogno di un risultato subito visibile e resta su un'attività guidata circa cinque o dieci minuti. Impara copiando. Il robot è un pretesto per giocare insieme sul pavimento.
+<section class="gt-points">
+<h2 id="points">Cosa controllare a 4 anni</h2>
+<ul>
+<li><strong>Senza leggere:</strong> Tre simboli o pulsanti grandi — il bambino capisce l’ordine, non il manuale.</li>
+<li><strong>Senza schermo:</strong> Il piano resta in testa e nel movimento.</li>
+<li><strong>Subito pronto:</strong> Niente viti il primo giorno.</li>
+<li><strong>Giocare insieme:</strong> Mostrate un percorso, il bambino copia e cambia un passo.</li>
+<li><strong>Scheda:</strong> Età del produttore, pile, spazio sul pavimento.</li>
+</ul>
+</section>
 
-## Cosa cercare
+## Perché conta l’età
 
-Tasti grandi sul robot, oppure carte spesse con i disegni. Un telecomando con molte frecce è già troppo. La scocca deve reggere le cadute. Le pile a bottone non devono essere raggiungibili. Il robot resta su un tappeto o su una griglia, non attraversa la stanza.
+A 4 anni il bambino resta cinque-dieci minuti se l’attività funziona. Vuole un risultato subito. Arduino e kit con viti piccole sono per guide più grandi — qui conta il successo lo stesso pomeriggio.
 
-mBot, auto Arduino e Raspberry Pi arrivano dopo, dal [guida per gli 8 anni](/it/robot-programmabile-8-anni/).
+Quasi 5 anni: [guida 5 anni](/it/robot-programmabile-5-anni/). Con tablet: [guida 6 anni](/it/robot-programmabile-6-anni/).
 
-## Tre strade
+## Tre robot a confronto
 
-| Tipo | Come programma | Schermo | Per chi |
-|---|---|---|---|
-| Robot a tasti (famiglia Bee-Bot, Code & Go Robot Mouse) | Pochi tasti, poi via | No | Prime sequenze su una griglia |
-| Robot a carte (Matatalab Tale-Bot) | Carte in fila | No | Storie e carte da disporre |
-| Qualsiasi cosa con tablet o viti | Blocchi o pezzi piccoli | Sì | Non è la scelta base a 4 anni |
+<article class="product-box">
+<div class="product-badge">Learning Resources</div>
+<h3 class="product-title">Code & Go Robot Mouse</h3>
+<p class="product-desc">Pulsanti sul dorso, labirinto modulare — senza tablet.</p>
+<div class="product-stage"><a href="/go/az-it-d2a2808279/"><img src="/images/products/code-and-go-souris.webp" alt="Code & Go" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Ingresso semplicissimo</li><li>In due sul pavimento</li><li>Senza schermo</li></ul>
+<div class="cons"><h4>Limite principale</h4><ul><li>Meno profondità di Botley.</li></ul></div>
+<div class="product-price">
+<span class="product-price-value">77.94 €</span>
+<span class="product-price-kicker">Amazon.it</span>
+<span class="product-price-date">Rilevato il 18/12/2026 06:25</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-it-d2a2808279/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.it</a></div>
+</article>
 
-**Code & Go Robot Mouse** di Learning Resources è un robot a tasti che il produttore indica circa dai 4 anni: tasti sul dorso, piastre da labirinto, niente tablet. I robot in stile Bee-Bot fanno lo stesso lavoro su una griglia a terra. Controllate l'età sulla confezione attuale. [Cerca su Amazon.it](https://www.amazon.it/dp/B01A5YMCH4?tag=roboteducat0f-21). È una ricerca: verificate il modello.
+<article class="product-box">
+<div class="product-badge">Matatalab</div>
+<h3 class="product-title">Tale-Bot Pro</h3>
+<p class="product-desc">Carte in fila — il robot racconta la storia.</p>
+<div class="product-stage"><a href="/go/az-it-c307c9aa46/"><img src="/images/products/tale-bot-pro-kit.webp" alt="Tale-Bot Pro" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Senza schermo</li><li>Per chi ama le storie</li><li>Motricità ampia</li></ul>
+<div class="cons"><h4>Limite principale</h4><ul><li>Verificare disponibilità su Amazon.it.</li></ul></div>
+<div class="product-price"><span class="when rxm-noprice">Amazon.it — Rilevato il 18/12/2026 06:25</span></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-it-c307c9aa46/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.it</a></div>
+</article>
 
-**Tale-Bot** di Matatalab resta senza schermo: si mettono le carte in fila e il robot esegue. [Pagina Matatalab](/it/marchio-matatalab/). [Cerca su Amazon.it](https://www.amazon.it/dp/B09LYTM5BC?tag=roboteducat0f-21).
+<article class="product-box">
+<div class="product-badge">TTS</div>
+<h3 class="product-title">Bee-Bot</h3>
+<p class="product-desc">Robot da pavimento a pulsanti — ideale su griglia numerata.</p>
+<div class="product-stage"><a href="/go/az-it-74ffb508dd/"><img src="/images/products/bee-bot-wikimedia.jpg" alt="Bee-Bot" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Molto robusto</li><li>Come a scuola</li><li>Senza app</li></ul>
+<div class="cons"><h4>Limite principale</h4><ul><li>Più caro; tappeto a parte.</li></ul></div>
+<div class="product-price">
+<span class="product-price-value">93.99 €</span>
+<span class="product-price-kicker">Amazon.it</span>
+<span class="product-price-date">Rilevato il 18/12/2026 06:25</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-it-74ffb508dd/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.it</a></div>
+</article>
 
-**Botley 2.0** è spesso indicato dai 5 anni. A 4 anni ha senso solo se le sequenze corte riescono già senza frustrazione. Altrimenti la [guida per i 5 anni](/it/robot-programmabile-5-anni/).
+## Tabella comparativa
 
-## Prima dell'ordine
+<div class="tableau empile"><table>
+<thead><tr><th scope="col">Modello</th><th scope="col">Età</th><th scope="col">Controllo</th><th scope="col">Punto di forza</th><th scope="col">Shop</th></tr></thead>
+<tbody>
+<tr><td>Code &amp; Go</td><td>4–7</td><td>Pulsanti</td><td>Labirinto</td><td><a href="/go/az-it-d2a2808279/" rel="sponsored nofollow">/go/</a></td></tr>
+<tr><td>Tale-Bot Pro</td><td>3–5</td><td>Carte</td><td>Storia</td><td><a href="/go/az-it-c307c9aa46/" rel="sponsored nofollow">/go/</a></td></tr>
+<tr><td>Bee-Bot</td><td>3–7</td><td>Pulsanti</td><td>Griglia</td><td><a href="/go/az-it-74ffb508dd/" rel="sponsored nofollow">/go/</a></td></tr>
+</tbody>
+</table></div>
 
-Sedetevi per terra. Mostrate un percorso, fatelo rifare, poi cambiate un solo passo. Qualche minuto è un successo. Le pile spesso non sono nella scatola.
+## Errori comuni all’acquisto
 
-## Errori frequenti
+Robot «serio» con app a 4 anni — l’app diventa compito degli adulti. Kit con viti come primo regalo.
 
-Comprare un « vero robot da coding » con app perché sembra più scolastico. A 4 anni l'app diventa l'attività, e il bambino aspetta mentre sistemate il Bluetooth.
+## Passi successivi
 
-Comprare un kit con viti piccole. Il primo successo è un robot che si muove.
+[Matatalab](/it/marchio-matatalab/) · [Panoramica per età](/it/miglior-robot-programmabile-bambini/).
 
-## Dopo
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p><strong>Il nostro consiglio:</strong> Labirinto in casa → Code &amp; Go. Storie e carte → Tale-Bot Pro. Griglia robusta → Bee-Bot. Tutto senza schermo.</p>
+</section>
 
-La [guida per i 5 anni](/it/robot-programmabile-5-anni/) è il passo successivo. La [panoramica per età](/it/miglior-robot-programmabile-per-bambini/) mostra i robot più grandi.
-
-## FAQ
-### Serve un tablet a 4 anni?
-
-No. Bastano tasti o carte.
-
-### Quanto dura?
-
-Finché i percorsi si allungano. Molti bambini cambiano verso i 6 anni. Non è un acquisto sbagliato se i primi mesi sono stati brevi e giocosi.
-
-### Quale robot per bambini di 4 anni scegliere?
-
-Un **robot a tasti** come il Code & Go Robot Mouse, indicato dal produttore circa dai 4 anni, oppure un **robot a carte** come il Tale-Bot di Matatalab. Entrambi funzionano senza schermo e senza viti. Botley 2.0 è spesso indicato dai 5 anni.
-
-### Serve un robot programmabile con app a 4 anni?
-
-Meglio di no. A 4 anni l'app diventa l'attività principale e il bambino aspetta mentre si sistema il Bluetooth. Tasti grandi o carte spesse danno un risultato subito visibile.
+<section class="gt-faq">
+<h2 id="gt-faq-title">Domande frequenti</h2>
+<details class="gt-fold gt-fold--faq"><summary>Serve il tablet a 4 anni?</summary><p>No. Pulsanti sul robot o carte spesse bastano. Il tablet viene dopo.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Per quanto tempo resta interessante?</summary><p>Spesso uno-due anni finché i percorsi si allungano. A 6 anni molti passano alle frecce — è normale.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Le pile sono incluse?</summary><p>Quasi mai. Tenete AA o AAA pronte prima di aprire.</p></details>
+</section>

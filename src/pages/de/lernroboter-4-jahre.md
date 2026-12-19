@@ -1,68 +1,115 @@
 ---
 layout: ../../layouts/DePost.astro
 title: "Lernroboter mit 4 Jahren: Tasten, Karten, ohne Bildschirm"
-description: "Mit 4 Jahren einen Roboter ohne Bildschirm, mit großen Tasten oder Karten. Was ein Kind schafft, was Sie weglassen, und worauf die Packung geprüft werden muss."
-updated: "29. Oktober 2026"
+description: "Mit 4 Jahren: Roboter ohne Bildschirm mit großen Tasten oder Karten — Code & Go, Tale-Bot Pro oder Bee-Bot. Was passt, was Sie weglassen."
+updated: "18. Dezember 2026"
+heroImage: "/images/illustrations/robot-enfant-4-ans.webp"
+faqSchema:
+  - question: "Braucht ein Vierjähriger ein Tablet?"
+    answer: "Nein. Große Tasten am Roboter oder Bildkarten reichen. Ein Tablet kommt erst später."
+  - question: "Wie lange bleibt so ein Roboter interessant?"
+    answer: "Oft ein bis zwei Jahre, solange die Wege länger werden. Mit 6 wechseln viele zum Pfeilroboter — das ist normal."
+  - question: "Sind Batterien dabei?"
+    answer: "Meist nicht. Vor dem Auspacken AA- oder AAA-Packs bereitlegen."
 ---
 
-Einige Links sind Partnerlinks. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision, ohne Mehrkosten für Sie. Ein Preis steht hier bewusst nicht: Angebote wechseln, und ein aus Frankreich übernommener Betrag wäre kein geprüfter Preis bei Amazon.de. Öffnen Sie den Link und prüfen Sie Tagespreis, genaue Kit-Bezeichnung und Lieferung nach Deutschland.
+Einige Links sind Partnerlinks. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision, ohne Mehrkosten für Sie. Preise unten stammen aus einem datierten Amazon-Releve — bitte Tagespreis, Kit-Name und Lieferung auf der Shop-Seite prüfen.
 
-**Mit 4 Jahren kaufen Sie einen Roboter, den das Kind mit zwei oder drei großen Befehlen steuert, ohne Bildschirm und ohne Schraubenzieher.** Das ist Kita-Alter, nicht die 1. Klasse. Das Alter auf der Packung zählt mehr als die Schulstufe.
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">Die Antwort in 30 Sekunden</h2>
+<p><strong>Erste Folgen auf dem Boden:</strong> <strong>Code &amp; Go Robot Mouse</strong>. <strong>Geschichte und Karten:</strong> <strong>Tale-Bot Pro</strong>. <strong>Raster wie in der Kita:</strong> <strong>Bee-Bot</strong>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/robot-enfant-4-ans.webp" alt="Kind mit Tastenroboter ohne Bildschirm" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
 
-Ein vierjähriges Kind kann eine kurze Folge verstehen (« vor, drehen, vor »), braucht ein sofort sichtbares Ergebnis und bleibt bei einer angeleiteten Aufgabe oft nur fünf bis zehn Minuten. Es lernt durch Nachmachen. Der Roboter ist ein Anlass, gemeinsam auf dem Boden zu spielen.
+<section class="gt-points">
+<h2 id="points">Worauf Sie mit 4 Jahren achten sollten</h2>
+<ul>
+<li><strong>Ohne Lesen:</strong> Drei große Symbole oder Tasten — das Kind soll die Reihenfolge verstehen, nicht die Anleitung lesen.</li>
+<li><strong>Kein Bildschirm:</strong> Der Plan bleibt im Kopf und in der Bewegung des Roboters.</li>
+<li><strong>Sofort fertig:</strong> Kein Schraubenprojekt am ersten Tag; fünf Minuten Aufbau maximal.</li>
+<li><strong>Gemeinsam spielen:</strong> Sie zeigen einen Weg, das Kind kopiert, dann ändert es einen Schritt.</li>
+<li><strong>Packung prüfen:</strong> Alter des Herstellers, Batterien im Karton, genug Bodenfläche für ein Raster oder Labyrinth.</li>
+</ul>
+</section>
 
-## Worauf es ankommt
+## Warum das Alter zählt
 
-Große Tasten am Roboter oder dicke Bildkarten. Eine Fernbedienung mit vielen Tasten ist schon zu viel. Das Gehäuse muss Stürze aushalten. Knopfzellen dürfen nicht erreichbar sein. Der Roboter soll auf einer Matte oder einem Raster bleiben.
+Mit 4 Jahren hält ein Kind bei einer gelungenen Aufgabe oft fünf bis zehn Minuten. Es will ein sofortiges Ergebnis: der Roboter fährt, piept oder leuchtet. Arduino, Python und Bausätze mit Kleinteilen gehören in ältere Guides — hier zählt der erste Erfolg am gleichen Nachmittag.
 
-mBot, Arduino-Autos und Raspberry Pi gehören später dazu, ab dem [Ratgeber für 8 Jahre](/de/lernroboter-8-jahre/).
+Fast 5 oder schon neugierig auf Pfeile: [Guide 5 Jahre](/de/lernroboter-5-jahre/). Deutlich älter oder Tablet gewünscht: erst ab [6 Jahren](/de/lernroboter-6-jahre/) sinnvoll.
 
-## Drei passende Arten
+## Drei Roboter im Vergleich
 
-| Art | So programmiert das Kind | Bildschirm | Passend für |
-|---|---|---|---|
-| Tastenroboter (Bee-Bot-Familie, Code & Go Robot Mouse) | Wenige Tasten, dann Start | Nein | Erste Folgen auf einem Raster oder Labyrinth |
-| Kartenroboter (Matatalab Tale-Bot) | Karten in einer Reihe | Nein | Geschichten und Karten legen |
-| Alles mit Tablet oder Aufbau | Blöcke oder Kleinteile | Ja | Mit 4 nicht die erste Wahl |
+<article class="product-box">
+<div class="product-badge">Learning Resources</div>
+<h3 class="product-title">Code & Go Robot Mouse</h3>
+<p class="product-desc">Tasten auf dem Rücken, modulares Labyrinth — kein Tablet.</p>
+<div class="product-stage"><a href="/go/az-de-894620472c/"><img src="/images/products/code-and-go-souris.webp" alt="Code & Go Robot Mouse" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Einfachster Einstieg</li><li>Gut zu zweit auf dem Boden</li><li>Kein Bildschirm</li></ul>
+<div class="cons"><h4>Hauptnachteil</h4><ul><li>Weniger Tiefe als Botley — bei manchen Kindern schneller ausgereizt.</li></ul></div>
+<div class="product-price">
+<span class="product-price-value">82.05 €</span>
+<span class="product-price-kicker">Amazon.de</span>
+<span class="product-price-date">Stand 18/12/2026 06:25</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-de-894620472c/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Tagespreis — Amazon.de</a></div>
+</article>
 
-**Code & Go Robot Mouse** von Learning Resources ist ein Tastenroboter, den der Hersteller etwa ab 4 Jahren führt: Tasten auf dem Rücken, Labyrinthplatten, kein Tablet. Roboter im Stil des Bee-Bot leisten dasselbe auf einem Bodenraster. Das Alter auf der aktuellen Packung prüfen. [Bei Amazon.de suchen](https://www.amazon.de/dp/B01A5YMCH4?tag=roboteducat00-21). Die Suche zeigt Treffer; das Modell vor dem Kauf vergleichen.
+<article class="product-box">
+<div class="product-badge">Matatalab</div>
+<h3 class="product-title">Tale-Bot Pro</h3>
+<p class="product-desc">Karten in einer Reihe legen — der Roboter spielt die Geschichte ab.</p>
+<div class="product-stage"><a href="/go/az-de-3b981282cd/"><img src="/images/products/tale-bot-pro-kit.webp" alt="Tale-Bot Pro" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Ohne Display</li><li>Passt zu Kindern, die Geschichten mögen</li><li>Grobe Motorik reicht</li></ul>
+<div class="cons"><h4>Hauptnachteil</h4><ul><li>Verfügbarkeit und Kit-Inhalt auf Amazon.de prüfen — Listings wechseln.</li></ul></div>
+<div class="product-price"><span class="when rxm-noprice">Amazon.de — Stand 18/12/2026 06:25</span></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-de-3b981282cd/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.de</a></div>
+</article>
 
-**Matatalab Tale-Bot** bleibt ohne Bildschirm: Karten legen, der Roboter spielt die Folge ab. Mehr dazu auf unserer [Matatalab-Seite](/de/marke-matatalab/). [Bei Amazon.de suchen](https://www.amazon.de/dp/B09LYTM5BC?tag=roboteducat00-21).
+<article class="product-box">
+<div class="product-badge">TTS</div>
+<h3 class="product-title">Bee-Bot</h3>
+<p class="product-desc">Bodenroboter mit großen Tasten — ideal auf einem Raster oder in der Kita-Nachstellung.</p>
+<div class="product-stage"><a href="/go/az-de-092f266c02/"><img src="/images/products/bee-bot-wikimedia.jpg" alt="Bee-Bot Bodenroboter" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Sehr robust</li><li>Gleiches Prinzip wie in vielen Kitas</li><li>Keine App</li></ul>
+<div class="cons"><h4>Hauptnachteil</h4><ul><li>Teurer als die Maus; Raster oder Matte separat einplanen.</li></ul></div>
+<div class="product-price">
+<span class="product-price-value">95.99 €</span>
+<span class="product-price-kicker">Amazon.de</span>
+<span class="product-price-date">Stand 18/12/2026 06:25</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-de-092f266c02/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.de</a></div>
+</article>
 
-**Botley 2.0** wird oft erst ab 5 Jahren geführt. Mit 4 nur, wenn das Kind Folgen schon ohne Frust schafft. Sonst der [Ratgeber für 5 Jahre](/de/lernroboter-5-jahre/).
+## Vergleichstabelle auf einen Blick
 
-## Vor der Bestellung
+<div class="tableau empile"><table>
+<thead><tr><th scope="col">Modell</th><th scope="col">Alter</th><th scope="col">Steuerung</th><th scope="col">Stärke</th><th scope="col">Shop</th></tr></thead>
+<tbody>
+<tr><td>Code &amp; Go</td><td>4–7</td><td>Tasten</td><td>Labyrinth zu Hause</td><td><a href="/go/az-de-894620472c/" rel="sponsored nofollow">/go/</a></td></tr>
+<tr><td>Tale-Bot Pro</td><td>3–5</td><td>Karten</td><td>Geschichte + Folge</td><td><a href="/go/az-de-3b981282cd/" rel="sponsored nofollow">/go/</a></td></tr>
+<tr><td>Bee-Bot</td><td>3–7</td><td>Tasten</td><td>Raster / Kita-Erfahrung</td><td><a href="/go/az-de-092f266c02/" rel="sponsored nofollow">/go/</a></td></tr>
+</tbody>
+</table></div>
 
-Sie setzen sich dazu. Ein Weg vormachen, nachmachen lassen, dann einen einzigen Schritt ändern. Ein paar Minuten sind ein Erfolg. Batterien liegen oft nicht in der Packung.
+## Typische Fehler beim Kauf
 
-## Typische Fehler
+Einen « echten » Roboter mit App kaufen, weil er erwachsener wirkt — mit 4 wird die App zur Hürde. Einen Schraubenkasten als erstes Geschenk: der Erfolg soll Fahren sein, nicht Montage.
 
-Einen « richtigen Coding-Roboter » mit App kaufen, weil er schulischer wirkt. Mit 4 wird die App zur Beschäftigung, und das Kind wartet, während Sie Bluetooth einrichten.
+## Nächste Schritte
 
-Einen Bausatz mit kleinen Schrauben kaufen. Der erste Erfolg ist ein Roboter, der fährt.
+[Matatalab](/de/marke-matatalab/) · [Übersicht programmierbare Roboter](/de/bester-programmierbarer-roboter-fuer-kinder/). Der [Guide für 5 Jahre](/de/lernroboter-5-jahre/) kommt als Nächstes.
 
-## Danach
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p><strong>Unser Tipp:</strong> Budget und Labyrinth zu Hause → Code &amp; Go. Kind liebt Geschichten und Kartenlegen → Tale-Bot Pro. Kita-Raster oder maximale Robustheit → Bee-Bot. Alles ohne Bildschirm — kaufen Sie den Einstieg, der am gleichen Nachmittag läuft.</p>
+</section>
 
-Der [Ratgeber für 5 Jahre](/de/lernroboter-5-jahre/) ist der nächste Schritt. Die [Übersicht nach Alter](/de/bester-programmierbarer-roboter-fuer-kinder/) zeigt die späteren Modelle.
-
-## FAQ
-
-### Braucht ein Vierjähriger ein Tablet?
-
-Nein. Tasten oder Karten genügen.
-
-### Wie lange bleibt der Roboter in Gebrauch?
-
-Solange die Wege länger werden. Viele Kinder wechseln um das 6. Lebensjahr. Das ist kein Fehlkauf, wenn die ersten Monate kurz und spielerisch waren.
-
-### Welche Marke mit 4 Jahren?
-
-Achten Sie auf große Tasten oder Karten, keine kleine App-Pflicht und eine feste Bauweise. Der Name zählt weniger als die Bedienung ohne Bildschirm.
-
-### Kann das Kind allein spielen?
-
-Kurze, beaufsichtigte Einheiten reichen. Ein Vierjähriger braucht oft die Hand eines Erwachsenen, dann wiederholt er die Strecke allein.
-
-### Lohnt sich ein teures Set?
-
-Nur wenn die Wege länger werden und das Kind oft damit spielt. Ein einfaches Tastenmodell schlägt ein unbenutztes Premium-Set.
+<section class="gt-faq">
+<h2 id="gt-faq-title">Häufige Fragen</h2>
+<details class="gt-fold gt-fold--faq"><summary>Braucht ein Vierjähriger ein Tablet?</summary><p>Nein. Große Tasten am Roboter oder Bildkarten reichen. Ein Tablet kommt erst später.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Wie lange bleibt so ein Roboter interessant?</summary><p>Oft ein bis zwei Jahre, solange die Wege länger werden. Mit 6 wechseln viele zum Pfeilroboter — das ist normal.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Sind Batterien dabei?</summary><p>Meist nicht. Vor dem Auspacken AA- oder AAA-Packs bereitlegen.</p></details>
+</section>
