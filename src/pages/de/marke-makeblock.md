@@ -145,7 +145,7 @@ Makeblock für schnellen Rollroboter; LEGO für Bau und Wettbewerbe.
 <li><a href="/de/marken/">Alle Marken</a></li>
 </ul>
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
-<h2 id="gt-readalso-boost" class="visually-hidden">Read also</h2>
+<h2 id="gt-readalso-boost" class="visually-hidden">Mehr lesen</h2>
 <div class="ac-grid">
 <a href="/de/mbot-vs-mbot2/"><img src="/images/products/mbot2.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>mBot vs mBot2</h3></a>
 <a href="/de/bester-programmierbarer-roboter-fuer-kinder/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Bester programmierbarer Roboter</h3></a>

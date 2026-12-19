@@ -116,7 +116,7 @@ Nein — HA Green oder Mini-PC reichen; siehe [Raspberry Pi Marke](/de/marke-ras
 </ul>
 <p>Alle Marken: <a href="/de/marken/">unsere Markenseiten</a>.</p>
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
-<h2 id="gt-readalso-boost" class="visually-hidden">Read also</h2>
+<h2 id="gt-readalso-boost" class="visually-hidden">Mehr lesen</h2>
 <div class="ac-grid">
 <a href="/de/smart-home/bester-zigbee-stick-home-assistant/"><img src="/images/products/sonoff-zbdongle-e.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Bester Zigbee-Stick</h3></a>
 <a href="/de/smart-home/zigbee-temperatursensor/"><img src="/images/products/sonoff-snzb-02d.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Temperatursensor</h3></a>

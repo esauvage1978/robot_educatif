@@ -32,11 +32,9 @@ faqSchema:
 </ul>
 </section>
 
-<p><em>Aktualisiert am 31. Oktober 2026.</em></p>
-
 Einige Links auf dieser Seite sind Affiliate-Links. Beim Kauf darüber kann eine Provision anfallen — ohne Mehrkosten für Sie.
 
-Am **mBot** kann die **LED-Matrix** (oft **5 Spalten × 8 Zeilen**) Buchstaben und Symbole zeigen. Für die Illusion eines **laufenden Bandes** drehst du Pixel nicht von Hand: du **zeigst denselben Text** mehrmals pro Sekunde, änderst aber jedes Mal seine **horizontale Position** (in mBlock oft **`X`**).
+Die **LED-Matrix** am mBot hat **5×8 Pixel** — zu schmal für ganze Wörter, aber gut für Laufschrift. Trick: denselben Text in einer Schleife **alle ~0,1 s** neu zeichnen und die **X-Position** (in mBlock) schrittweise verringern; das Auge liest Bewegung, obwohl nur ein kleines Fenster sichtbar ist.
 
 Am Ende dieser Aktivität hast du ein **wiederverwendbares Muster**, um beliebige Nachrichten mehrmals in anderen Projekten anzuzeigen.
 
@@ -471,11 +469,11 @@ Zuerst ohne Akzente testen.
 String-Typ im Arduino-C-Tab korrigieren.
 
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
-<h2 id="gt-readalso-boost" class="visually-hidden">Read also</h2>
+<h2 id="gt-readalso-boost" class="visually-hidden">Mehr lesen</h2>
 <div class="ac-grid">
 <a href="/de/mbot-aktivitaet-einbruchmelder/"><img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Einbruchmelder</h3></a>
 <a href="/de/mbot-aktivitaet-entfernung-messen/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Entfernung messen</h3></a>
 <a href="/de/arduino-c-datentypen-variablen/"><img src="/images/blog-thumbnails/python-listes-et-boucles-for.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Variablen in C</h3></a>
 </div>
 </section>
-<aside class="rx-follow"><h3>Stay on topic</h3><p>mBot-Matrix- und Sensor-Tutorials.</p></aside>
+<aside class="rx-follow"><h3>Mehr zum Thema</h3><p>mBot-Matrix- und Sensor-Tutorials.</p></aside>
