@@ -1,11 +1,29 @@
 ---
 layout: ../../layouts/ItPost.astro
 title: "Attività mBot: rilevatore di intrusione"
-description: "Rilevatore di intrusione con mBot: l’ultrasonico sorveglia una soglia; LED e buzzer allertano. Variabili e condizioni."
+description: "Rilevatore intrusione mBot: ultrasuoni, soglia, LED e buzzer, contatore — tutorial mBlock con FAQ e link /go/ Amazon.it."
 updated: "30 ottobre 2026"
+heroImage: "/images/models/makeblock-mbot-mcore.webp"
+schemaUpdated: "2026-10-30"
+faqSchema: |
+  - question: "Quale sensore usa il rilevatore?"
+    answer: "Il sensore a ultrasuoni misura la distanza davanti al robot."
+  - question: "Serve USB o Bluetooth?"
+    answer: "Consigliato USB per la prima prova; il Bluetooth può essere instabile."
+  - question: "Come regolare la soglia?"
+    answer: "Cambia i centimetri nella condizione; prova 3–5 cm in classe."
 ---
 
 Alcuni link di questa pagina sono di affiliazione. Se acquisti tramite questi link possiamo ricevere una commissione senza costi aggiuntivi per te.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="risposta-30-secondi">La risposta in 30 secondi</h2>
+<p>Il <strong>sensore ultrasuoni</strong> misura la distanza: sotto una <strong>soglia</strong> (es. 5 cm) accendi LED rossi, faccia «arrabbiata» sulla matrice e un <strong>bip</strong>. Versione avanzata: variabile <code>intrusioni</code> che aumenta a ogni allarme.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/models/makeblock-mbot-mcore.webp" alt="mBot con sensore ultrasuoni" width="960" height="540" loading="eager" decoding="async" /></figure>
+</section>
+
 
 Trasformi il tuo **mBot** in un piccolo «guardiano»:
 
@@ -283,5 +301,24 @@ E se vuoi andare oltre in programmazione, Scratch/mBlock sono una porta d’ingr
 
 **Per la classe**: i nostri [10 progetti mBot gratis](/it/10-progetti-mbot-gratis-classe/) propongono una progressione completa in 10 sessioni, con schede alunni e soluzioni in PDF.
 
-[mBot — Amazon.it](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21)
+[mBot — Amazon.it](/go/az-it-2b788b17eb/)
 
+<h2 id="faq">Domande frequenti</h2>
+
+### Quale sensore usa il rilevatore?
+
+Il sensore a ultrasuoni misura la distanza davanti al robot.
+
+### Serve USB o Bluetooth?
+
+USB consigliato per la prima prova; Bluetooth opzionale ma più capriccioso.
+
+### Come regolare la soglia?
+
+Modifica i centimetri nel blocco condizione; 3–5 cm vanno bene in laboratorio.
+
+<h2 id="conclusione">Conclusione</h2>
+<aside class="article-callout" role="note">
+<p><strong>In breve</strong></p>
+<p>Hai applicato <strong>variabili, condizioni e loop</strong> a un progetto credibile. Per la classe: <a href="/it/10-progetti-mbot-gratuiti-classe/">10 progetti mBot</a>. Robot: <a href="/go/az-it-2b788b17eb/" rel="sponsored nofollow noopener">mBot su Amazon.it</a>.</p>
+</aside>

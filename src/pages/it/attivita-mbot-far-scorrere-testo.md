@@ -1,11 +1,29 @@
 ---
 layout: ../../layouts/ItPost.astro
 title: "Attività mBot: far scorrere un testo sulla matrice LED"
-description: "Far scorrere un messaggio sulla matrice LED del mBot: posizione X, loop, regola lunghezza×5+15. Schemi del programma."
+description: "Attività mBot: testo scorrevole su matrice LED — variabile X, loop, regola lunghezza×5+15, FAQ e link Amazon.it /go/."
 updated: "31 ottobre 2026"
+heroImage: "/images/models/makeblock-mbot-mcore.webp"
+schemaUpdated: "2026-10-31"
+faqSchema: |
+  - question: "Che larghezza ha la matrice LED dell'mBot?"
+    answer: "Spesso 5 colonne × 8 righe: una finestra mobile sul messaggio più largo."
+  - question: "Perché serve la variabile X?"
+    answer: "Sposta l'inizio del testo: diminuendo X il banner scorre verso sinistra."
+  - question: "Qual è la regola lunghezza×5+15?"
+    answer: "Stima i passi per far uscire tutto il testo dalla matrice prima di ripetere."
 ---
 
 Alcuni link di questa pagina sono di affiliazione. Se acquisti tramite questi link possiamo ricevere una commissione senza costi aggiuntivi per te.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="risposta-30-secondi">La risposta in 30 secondi</h2>
+<p>Mostra lo stesso testo in loop cambiando la <strong>posizione X</strong> sulla matrice LED (5×8). Prima visualizzazione fissa, poi un loop che decrementa X, infine <strong>lunghezza×5+15</strong> passi per ripetizioni pulite.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/models/makeblock-mbot-mcore.webp" alt="mBot Makeblock con matrice LED" width="960" height="540" loading="eager" decoding="async" /></figure>
+</section>
+
 
 Sul **mBot**, la **matrice LED** (spesso **5 colonne × 8 righe**) può mostrare lettere e simboli. Per creare l'illusione di un **banner scorrevole**, non «ruoti i pixel» a mano: **mostri lo stesso testo** più volte al secondo, ma ogni volta cambi la sua **posizione orizzontale** (spesso chiamata **`X`** in mBlock).
 
@@ -411,4 +429,24 @@ Ora puoi usare questo «motore di scorrimento» nei tuoi progetti (mostrare un p
 - Variare la **velocità** (`attendi 0,05` vs `0,2`) e osservare la **leggibilità**.
 - Discutere in classe: **quante colonne** per carattere se si misura su uno screenshot? (legame con **pixel** e **tipografia**).
 
-[mBot — Amazon.it](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21)
+[mBot — prezzo del giorno su Amazon.it](/go/az-it-2b788b17eb/)
+
+<h2 id="faq">Domande frequenti</h2>
+
+### Che larghezza ha la matrice LED dell'mBot?
+
+Spesso 5×8: una finestra su un messaggio più largo.
+
+### Perché serve la variabile X?
+
+Sposta l'inizio del testo; X che diminuisce = scorrimento verso sinistra.
+
+### Qual è la regola lunghezza×5+15?
+
+Stima i passi per far uscire tutto il testo prima di ripetere il banner.
+
+<h2 id="conclusione">Conclusione</h2>
+<aside class="article-callout" role="note">
+<p><strong>In breve</strong></p>
+<p>Hai un «motore di scorrimento» riutilizzabile: fisso → loop X → ripetizioni con lunghezza×5+15. Prossimo passo: <a href="/it/attivita-mbot-misurare-distanze/">misurare distanze</a>. Robot: <a href="/go/az-it-2b788b17eb/" rel="sponsored nofollow noopener">mBot su Amazon.it</a>.</p>
+</aside>

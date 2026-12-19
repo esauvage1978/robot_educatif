@@ -1,11 +1,28 @@
 ---
 layout: ../../layouts/EsPost.astro
 title: "Actividad mBot: detector de intrusión"
-description: "Detector de intrusión con mBot: el ultrasónico vigila un umbral; LED y zumbador alertan. Variables y condiciones."
+description: "Detector de intrusión mBot: ultrasónico, umbral, LED y zumbador, contador — tutorial mBlock con FAQ y /go/ Amazon.es."
 updated: "30 de octubre de 2026"
+heroImage: "/images/models/makeblock-mbot-mcore.webp"
+schemaUpdated: "2026-10-30"
+faqSchema: |
+  - question: "¿Qué sensor usa el detector?"
+    answer: "El sensor ultrasónico mide la distancia delante del robot."
+  - question: "¿USB o Bluetooth?"
+    answer: "Se recomienda USB en la primera prueba; Bluetooth puede fallar."
+  - question: "¿Cómo ajustar el umbral?"
+    answer: "Cambia los centímetros en la condición; prueba 3–5 cm en clase."
 ---
 
 Algunos enlaces de esta página son de afiliados. Si compras a través de ellos, podemos recibir una comisión sin coste extra para ti.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="respuesta-30-segundos">La respuesta en 30 segundos</h2>
+<p>El <strong>ultrasonido</strong> mide distancia: por debajo de un <strong>umbral</strong> (p. ej. 5 cm) enciende LED rojos, cara enfadada en la matriz y un <strong>bip</strong>. Versión avanzada: variable <code>intrusiones</code> que suma cada alerta.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/models/makeblock-mbot-mcore.webp" alt="mBot con sensor ultrasónico" width="960" height="540" loading="eager" decoding="async" /></figure>
+</section>
 
 Vas a transformar tu **mBot** en un pequeño «guardián»:
 
@@ -276,4 +293,24 @@ Y si quieres ir más lejos en programación, Scratch/mBlock son una muy buena pu
 
 **Para el aula**: nuestros [10 proyectos mBot gratis](/es/10-proyectos-mbot-gratis-clase/) proponen una progresión completa en 10 sesiones, con fichas de alumnos y soluciones en PDF.
 
-[mBot — Amazon.es](https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21)
+[mBot — Amazon.es](/go/az-es-3d4cce7de1/)
+
+<h2 id="faq">Preguntas frecuentes</h2>
+
+### ¿Qué sensor usa el detector?
+
+El sensor ultrasónico mide la distancia delante del robot.
+
+### ¿USB o Bluetooth?
+
+USB recomendado en la primera prueba; Bluetooth opcional pero más delicado.
+
+### ¿Cómo ajustar el umbral?
+
+Cambia los centímetros en el bloque condición; 3–5 cm suelen ir bien en clase.
+
+<h2 id="conclusion">Conclusión</h2>
+<aside class="article-callout" role="note">
+<p><strong>En resumen</strong></p>
+<p>Has aplicado <strong>variables, condiciones y bucles</strong> a un proyecto convincente. Para el aula: <a href="/es/10-proyectos-mbot-gratis-clase/">10 proyectos mBot</a>. Robot: <a href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener">mBot en Amazon.es</a>.</p>
+</aside>
