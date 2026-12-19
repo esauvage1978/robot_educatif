@@ -4,6 +4,21 @@ title: "Smart-home protocols: Zigbee, Wi-Fi, Thread, Matter"
 description: "Zigbee, Wi-Fi, Z-Wave, Thread and Matter explained: mesh, gateways, battery life and Home Assistant. Comparison table and beginner picks."
 updated: "2 November 2026"
 ---
+<section class="gt-answer">
+<div class="gt-answer__body"><h2 id="cat-answer">The answer in 30 seconds</h2><p>Start with <strong>Zigbee</strong> + USB coordinator on Home Assistant for battery sensors. <strong>Wi-Fi</strong> for mains plugs. <strong>Matter</strong> spans ecosystems — smaller catalog than Zigbee. <a href="/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/">Matrice</a>.</p></div>
+<figure class="gt-answer__media"><img src="/images/products/sonoff-zbdongle-e.webp" alt="ZBDongle-E" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<a href="/go/az-us-bc91ba396f/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/sonoff-zbdongle-e.webp" alt="ZBDongle-E" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="cmp-foot"><span class="when">19/12/2026</span><a class="cta v" href="/go/az-us-bc91ba396f/" rel="sponsored nofollow noopener" target="_blank">Amazon</a></div>
+</article></div></div>
+<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Zigbee gateway?</summary><p>USB coordinator — compare sticks in our buying guide.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Matter vs Zigbee?</summary><p>Matter is an app layer; Zigbee catalog remains larger for sensors.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Hub matrix?</summary><p><a href="/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/">Interactive matrix</a>.</p></details>
+</section>
+<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusion</h2><p>Local HA → Zigbee first; multi-voice assistants → Matter devices.</p></section>
+
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/smart-home/">Smart home</a> · Protocols</nav>
 

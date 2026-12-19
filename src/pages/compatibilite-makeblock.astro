@@ -5,12 +5,22 @@ import { MAKEBLOCK_PAGE } from '../data/makeblockCompat.mjs';
 import { withBase } from '../lib/siteUrl';
 
 const pubDate = new Date('2026-10-24T00:00:00Z');
-const updatedDate = new Date('2026-11-19T03:00:00+01:00');
+const updatedDate = new Date('2026-12-19T00:00:00Z');
 const makeblockFaq = [
 	{
 		question: 'RJ25 ou mBuild : comment choisir ?',
 		answer:
 			'Le mBot classique utilise des capteurs RJ25 sur la carte mCore. Le mBot2 et la plupart des extensions récentes passent par le bus mBuild. Un capteur RJ25 ne se branche pas directement sur un mBot2 sans adaptateur prévu par Makeblock.',
+	},
+	{
+		question: 'mBot ou mBot2 pour un premier achat ?',
+		answer:
+			'mBot pour découvrir la robotique avec blocs mBlock ; mBot2 si vous visez Python, l’écran CyberPi et le Wi-Fi. Comparez les deux dans notre guide mBot vs mBot2.',
+	},
+	{
+		question: 'Où acheter un mBot compatible ?',
+		answer:
+			'Lien partenaire Amazon.fr /go/az-fr-1d10774f85/ — relevé le 19 décembre 2026 ; vérifiez la référence exacte (RJ25 vs mBuild) avant commande.',
 	},
 ];
 ---
@@ -26,19 +36,34 @@ const makeblockFaq = [
 	faqSchema={makeblockFaq}
 	heroImage={withBase('/images/models/makeblock-mbot2.webp')}
 >
-	<p>
-		<strong>Réponse rapide</strong> — Avant d’acheter un capteur Makeblock, vérifiez la <strong>connectique</strong> (RJ25 sur mBot classique,{' '}
-		<strong>mBuild</strong> sur mBot2) et le robot cible. Cette matrice interactive croise accessoires et modèles ; les liens Amazon sont{' '}
-		<strong>partenaires</strong> (commission éventuelle, prix du jour sur le site marchand).
-	</p>
-	<figure>
-		<img
-			src={withBase('/images/models/makeblock-mbot2.webp')}
-			alt="Makeblock mBot2 — châssis bleu en aluminium, deux roues et capteurs avant (photo produit)"
-			width="800"
-			height="600"
-		/>
-	</figure>
+	<section id="cat-answer">
+		<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+			<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+			<p>
+				Avant d’acheter un capteur Makeblock, vérifiez la <strong>connectique</strong> (RJ25 sur mBot classique, <strong>mBuild</strong> sur mBot2) et le robot cible. Cette matrice croise accessoires et modèles ; les liens Amazon sont <strong>partenaires</strong> (commission possible, prix du jour sur le site marchand).
+			</p>
+		</div><div class="ans-i">
+			<img
+				src={withBase('/images/models/makeblock-mbot2.webp')}
+				alt="Makeblock mBot2 — châssis bleu en aluminium, deux roues et capteurs avant"
+				width="800"
+				height="600"
+				loading="eager"
+				decoding="async"
+				data-pagefind-meta="image"
+			/>
+		</div></div></div>
+	</section>
+
+	<section class="gt-points" aria-labelledby="gt-points-title">
+		<h2 id="gt-points-title">Les points à vérifier</h2>
+		<div class="gt-points__grid">
+			<div class="gt-point"><h3>Connecteur</h3><p>RJ25 (mBot) vs prise mBuild (mBot2).</p></div>
+			<div class="gt-point"><h3>Logiciel</h3><p>mBlock 5, Scratch ou Python sur CyberPi.</p></div>
+			<div class="gt-point"><h3>Alimentation</h3><p>Piles AA ou batterie selon le châssis.</p></div>
+		</div>
+	</section>
+
 	<p>
 		Hub Makeblock : <a href={withBase('/accessoires-mbot-par-ou-commencer/')}>accessoires mBot — par où commencer</a> ·{' '}
 		<a href={withBase('/marque-makeblock/')}>notre avis sur la marque Makeblock</a> ·{' '}
@@ -48,18 +73,57 @@ const makeblockFaq = [
 	</p>
 	<p>{MAKEBLOCK_PAGE.intro}</p>
 	<MakeblockCompatMatrix />
-	<section>
-		<h2>FAQ</h2>
-		{makeblockFaq.map((item) => (
-			<div>
-				<h3>{item.question}</h3>
-				<p>{item.answer}</p>
+
+	<div class="rx"><div class="cmp">
+		<article class="cmp-c v">
+			<div class="brand"><b>Makeblock</b></div>
+			<div><h3 class="pname">mBot</h3></div>
+			<div class="cmp-body">
+				<a href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
 			</div>
+			<div class="cmp-foot"><span class="price"><b>89,99 €</b></span><span class="when">Relevé le 19 décembre 2026</span><a class="cta v" href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div>
+		</article>
+		<article class="cmp-c v">
+			<div class="brand"><b>Makeblock</b></div>
+			<div><h3 class="pname">mBot2</h3></div>
+			<div class="cmp-body">
+				<a href="/go/az-fr-1aa86e758c/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot2.webp" alt="mBot2" width="600" height="600" loading="lazy" decoding="async" /></a>
+			</div>
+			<div class="cmp-foot"><span class="price"><b>127–168 €</b></span><span class="when">Relevé le 19 décembre 2026</span><a class="cta v" href="/go/az-fr-1aa86e758c/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div>
+		</article>
+	</div></div>
+
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+		<p>Filtrez la matrice par robot avant d’ajouter un capteur au panier. En cas de doute entre châssis, lisez <a href={withBase('/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/')}>mBot vs mBot2</a>.</p>
+	</section>
+
+	<section class="gt-faq">
+		<h2 id="gt-faq-title">FAQ</h2>
+		{makeblockFaq.map((item) => (
+			<details class="gt-fold gt-fold--faq">
+				<summary>{item.question}</summary>
+				<p>{item.answer}</p>
+			</details>
 		))}
 	</section>
+
+	<section class="gt-readalso" aria-labelledby="gt-readalso-title">
+		<h2 id="gt-readalso-title">À lire aussi</h2>
+		<ul class="gt-readalso__grid">
+			<li><a class="gt-readalso__card" href={withBase('/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/')}><img src="/images/models/makeblock-mbot2.webp" alt="" width="1200" height="630" loading="lazy" decoding="async" /><h3>mBot vs mBot2</h3></a></li>
+			<li><a class="gt-readalso__card" href={withBase('/accessoires-mbot-par-ou-commencer/')}><img src="/images/products/mbot.webp" alt="" width="1200" height="630" loading="lazy" decoding="async" /><h3>Accessoires mBot</h3></a></li>
+			<li><a class="gt-readalso__card" href={withBase('/marque-makeblock/')}><img src="/images/products/mbot2.webp" alt="" width="1200" height="630" loading="lazy" decoding="async" /><h3>Marque Makeblock</h3></a></li>
+		</ul>
+	</section>
+
+	<section class="gt-engage" aria-labelledby="gt-engage-title">
+		<h2 id="gt-engage-title" class="visually-hidden">Partage et avis</h2>
+	</section>
+	<div class="rx-follow" role="navigation" aria-label="Réseaux"></div>
+
 	<p>
 		Pour choisir vos premiers capteurs : <a href={withBase('/accessoires-mbot-par-ou-commencer/')}>accessoires mBot par où commencer</a>
-		· <a href={withBase('/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/')}>mBot vs mBot2</a> ·{' '}
-		<a href={withBase('/serie-capteur-ultrason-mbot-1-mesurer-distance/')}>série capteur ultrason mBot</a>.
+		· <a href={withBase('/serie-capteur-ultrason-mbot-1-mesurer-distance/')}>série capteur ultrason mBot</a>.
 	</p>
 </RobotToolLayout>

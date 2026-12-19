@@ -1,50 +1,56 @@
 ---
-layout: ../../../layouts/EnPost.astro
-title: "Home Assistant 2026.10 (7 ott 2026): Matter, Reolink, Tuya locale e batterie"
-description: "Home Assistant 2026.10 del 7 ottobre 2026: correzioni Matter 1.6, integrazioni Reolink e Tuya locale, entità batteria più affidabili. Hardware consigliato e…"
+layout: ../../../layouts/ItPost.astro
+title: "Home Assistant 2026.10 (7 ott. 2026): Matter, Reolink, Tuya locale e batterie"
+description: "Home Assistant 2026.10 del 7 ottobre 2026: correzioni Matter 1.6, integrazioni Reolink e Tuya locale, entità batteria più stabili. Hardware consigliato e…"
 updated: "28 ottobre 2026"
+faqSchema:
+  - question: "Aggiornare subito a Home Assistant 2026.10?"
+    answer: "Sì se usate Matter, Reolink locale o Tuya Local — snapshot prima."
+  - question: "Backup?"
+    answer: "Snapshot Supervisor o copia di /config obbligatoria."
+  - question: "Dove confrontare i protocolli?"
+    answer: "Matrice su /it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/."
 ---
-
-<section class="re-dom-gear-2027">
-<h2>⚡ Materiale consigliato e offerte (edizione 2026–2027)</h2>
-<p class="re-dom-gear-lead">Matter 1.6, Home Assistant, Zigbee — link partner Amazon (edizione 2026–2027).</p>
-<div class="tableau empile">
-<table>
-<thead><tr>
-<th>Prodotto</th><th>Uso</th><th>Prezzo indicativo</th><th></th>
-</tr></thead><tbody>
-<tr>
-<td data-label="Prodotto"><span class="td-val">Home Assistant Green</span></td>
-<td data-label="Uso">Hub HA locale</td>
-<td data-label="Prezzo indicativo"><span class="td-val" data-amazon-price="1">Vedi il prezzo del giorno</span></td>
-<td data-label=""><a href="https://www.amazon.it/dp/B0CXVKSG19?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Vedi offerta →</a></td>
-</tr>
-<tr>
-<td data-label="Prodotto"><span class="td-val">SONOFF ZBDongle-E</span></td>
-<td data-label="Uso">Coordinatore Zigbee</td>
-<td data-label="Prezzo indicativo"><span class="td-val" data-amazon-price="1">25,53 €</span></td>
-<td data-label=""><a class="btn btn-action btn-sm" href="https://www.amazon.it/dp/B0B6P22YJC?tag=roboteducat0f-21" data-amazon-query="SONOFF ZBDongle-E" data-amazon-query="SONOFF ZBDongle-E" data-amazon-query="SONOFF ZBDongle-E" target="_blank" rel="sponsored nofollow noopener">Vedi offerta →</a></td>
-</tr>
-<tr>
-<td data-label="Prodotto"><span class="td-val">Aqara FP2 / mmWave</span></td>
-<td data-label="Uso">Presenza mmWave</td>
-<td data-label="Prezzo indicativo"><span class="td-val">Presence sensor ≈ 45–90 €</span></td>
-<td data-label=""><a href="https://www.amazon.it/dp/B0BSXCLR8R?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Vedi offerta →</a></td>
-</tr>
-<tr>
-<td data-label="Prodotto"><span class="td-val">Tapo P110M Matter</span></td>
-<td data-label="Uso">Presa Matter</td>
-<td data-label="Prezzo indicativo"><span class="td-val">Matter plug ≈ 18–35 €</span></td>
-<td data-label=""><a href="https://www.amazon.it/dp/B0CDCLMC6W?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Vedi offerta →</a></td>
-</tr>
-</tbody></table></div>
-<p class="re-dom-gear-note">Verify price and stock · affiliate links.</p>
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p><strong>Home Assistant 2026.10</strong> (7 ott.) migliora <strong>Matter 1.6</strong>, IA locale <strong>Reolink</strong>, <strong>Tuya Local</strong> e percentuali batteria più stabili. Pianificate snapshot e add-on Zigbee prima del core.</p>
+</div><div class="ans-i"><img src="/images/products/home-assistant-green.webp" alt="Home Assistant Green" width="1200" height="800" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
-*Disponibile anche in [Francese](/domotique/home-assistant-2026-10-nouveautes-matter-reolink-tuya-batteries/).*
+<section class="gt-points">
+<h2 id="gt-points-title">Punti da verificare</h2>
+<div class="gt-points__grid">
+<div class="gt-point"><h3>Backup</h3><p>Snapshot prima di core e add-on Zigbee.</p></div>
+<div class="gt-point"><h3>Matter</h3><p>Border router Thread e OTA se supportati.</p></div>
+<div class="gt-point"><h3>Batterie</h3><p>Avviso sotto il 20 % prima dell’inverno.</p></div>
+</div>
+</section>
 
-**Home Assistant 2026.10** del **7 ottobre 2026**: fix Matter 1.6, **Reolink** migliorato, **Tuya locale** più stabile, entità **batteria** più affidabili.
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Home Assistant</b></div><div><h3 class="pname">Green</h3></div>
+<div class="cmp-body">
+<a href="/go/az-it-d2a49e66a6/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/home-assistant-green.webp" alt="HA Green" width="600" height="600" loading="lazy" decoding="async" /></a>
+</div>
+<div class="cmp-foot"><span class="price"><b>Prezzo del giorno</b></span><span class="when">Aggiornato il 19 dicembre 2026</span><a class="cta v" href="/go/az-it-d2a49e66a6/" rel="sponsored nofollow noopener" target="_blank">Amazon.it</a></div>
+</article><article class="cmp-c v">
+<div class="brand"><b>SONOFF</b></div><div><h3 class="pname">ZBDongle-E</h3></div>
+<div class="cmp-body">
+<a href="/go/az-it-93c0ac1f3b/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/sonoff-zbdongle-e.webp" alt="ZBDongle-E" width="600" height="600" loading="lazy" decoding="async" /></a>
+</div>
+<div class="cmp-foot"><span class="price"><b>~20–45 €</b></span><span class="when">Aggiornato il 19 dicembre 2026</span><a class="cta v" href="/go/az-it-93c0ac1f3b/" rel="sponsored nofollow noopener" target="_blank">Amazon.it</a></div>
+</article></div></div>
 
-Automazioni in [100 progetti](/domotique/configurateur-projet-domotique/), architettura [senza cloud](/domotique/debuter-en-domotique-guide-complet/). Vedi [Matter 1.6](/it/domotica/matter-1-6-novita-nfc-smart-home/).
+<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Aggiornare ora?</summary><p>Sì con Matter, Reolink o Tuya Local.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Backup?</summary><p>Snapshot Supervisor o copia /config.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Protocolli?</summary><p><a href="/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/">Matrice compatibilità</a>.</p></details>
+</section>
 
-[Guide domotica](/it/domotica/)
+<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusione</h2><p>Aggiornate se Matter o Reolink vi riguardano — carichi critici sul riscaldamento meglio su prese locali.</p></section>
+
+*Anche in [francese](/domotique/home-assistant-2026-10-nouveautes-matter-reolink-tuya-batteries/).*
+
+**Home Assistant 2026.10** è uscito il **7 ottobre 2026** con Matter 1.6, integrazione **Reolink** più solida, **Tuya Local** e entità **batteria** più affidabili.
+
+[Matter 1.6](/it/domotica/matter-1-6-novita-nfc-configurazione/) · [Tutte le guide](/it/domotica/)

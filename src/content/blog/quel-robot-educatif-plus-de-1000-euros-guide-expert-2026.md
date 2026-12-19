@@ -25,7 +25,38 @@ tags:
   - "plus de 1000 euros"
   - "ROS"
   - "Python"
+faqSchema:
+  - question: "Faut-il dépasser 1 000 € pour apprendre la robotique ?"
+    answer: "Non : un mBot ou Raspberry Pi suffit souvent ; cette tranche cible des plateformes pro ou lycées équipés."
 ---
+<section id="cat-answer">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Au-delà de <strong>1 000 €</strong>, les robots visent lycée, fablab ou recherche (bras collaboratifs, quadrupèdes, plateformes ROS). Vérifiez SAV, pièces et formation avant commande — le prix seul ne garantit pas la pédagogie.</p>
+<img src="/images/models/makeblock-mbot2.webp" alt="Robot éducatif premium" width="1200" height="800" loading="eager" decoding="async" />
+</section>
+
+<section class="gt-points">
+<h2 id="gt-points-title">Expert : trois questions</h2>
+<ul>
+<li><strong>Objectif</strong> : compétition, cours, R&amp;D ?</li>
+<li><strong>OS</strong> : ROS, Linux embarqué, cloud constructeur ?</li>
+<li><strong>Budget total</strong> : batteries, licences, maintenance.</li>
+</ul>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title">Repère grand public (entrée de gamme)</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Makeblock</b></div>
+<div><h3 class="pname">mBot2</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-1aa86e758c/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot2.webp" alt="Makeblock mBot2" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Python et blocs mBlock</li><li>Carte CyberPi</li><li>Bien en dessous de 1 000 €</li></ul><p><strong>−</strong></p><ul><li>Pas une plateforme ROS</li></ul></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>167,95 €</b></span><span class="when">Relevé le 19 décembre 2026</span><a class="cta v" href="/go/az-fr-1aa86e758c/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div>
+</article></div></div>
+</section>
+
 
 Au-delà de 1 000 €, on quitte les kits de découverte. Bras, humanoïde, base mobile ou lot de classe : Python, parfois ROS, vision, capteurs plus lourds. Ces plateformes servent un projet long, une formation, ou un labo, pas une après-midi de déballage. Aucune d’elles n’est dans le relevé Amazon.fr du 6 novembre 2026, 11 h 23. Cette page n’affiche donc pas de prix actuel, et elle ne convertit pas un tarif en dollars vu sur une boutique étrangère. Consulter le prix sur la fiche du bundle exact (bras seul, kit vision, nombre de robots).
 
@@ -158,3 +189,10 @@ Sphero est d’abord un écosystème : robots dont le BOLT+, activités, logicie
 Un étudiant qui veut lier une caméra et une pince regarde le myCobot avec le kit IA, en vérifiant que le bras est dans le panier. Un projet d’humanoïde regarde le Bioloid Premium, avec le temps de calibration. Un effet visuel en classe regarde l’UGOT, après devis. Une base qui roule et qui parle ROS regarde le myAGV. Un établissement qui veut le même logiciel dans plusieurs salles regarde un lot Sphero, pas une fiche unitaire prise pour un système de recherche.
 
 Au-dessus de 1 000 €, le choix se fait sur le type de machine et sur le bundle écrit sur la facture. Cette page ne désigne pas un prix gagnant : le relevé du 6 novembre 2026 ne contient aucune de ces références. Les repères grand public restent dans [le panorama 2026](/meilleur-robot-programmable-enfant-2026/).
+
+<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusion</h2><p>Ne commandez un kit &gt;1 000 € qu’avec un <strong>projet précis</strong> (compétition, labo). Sinon, restez sur <a href="/quel-robot-educatif-entre-500-et-1000-euros-guide-2026/">500–1 000 €</a> ou <a href="/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/">mBot vs mBot2</a>.</p></section>
+<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>ROS obligatoire ?</summary><p>Seulement sur certaines plateformes expert ; pas pour un premier robot enfant.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Garantie France ?</summary><p>Vendeur + constructeur : conservez facture et numéro de série.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Kit Makeblock entrée de gamme ?</summary><p><a href="/go/az-fr-1aa86e758c/">mBot2 Amazon</a> — 19 décembre 2026.</p></details>
+</section>

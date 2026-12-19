@@ -9,6 +9,44 @@ faqSchema:
   - question: "Do Ozobot Evo, mBot Ultimate and Ohbot belong in the around-$200 shortlist?"
     answer: "They were not priced in our last US snapshot used here, so this page gives them no dollar figure. Count one of them in this band only if today's listing is actually close to $200. An older button on this page opened an mBot listing at around $95, which is a different robot, and that link is no longer offered."
 ---
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/">Home</a> · Buying guide</nav>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">The answer in 30 seconds</h2>
+<p>On <strong>10 November 2026</strong> none of the three priced robots sat near <strong>$200</strong> on Amazon.com: Ranger ~$150, mBot2 ~$140, Codey Rocky ~$125. This guide explains the band anyway.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/robots-educatif-200-euros-2026/makeblock-mbot-ranger.jpg" alt="" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="gt-points-title">Check before you buy</h2>
+<ul>
+<li><strong>Today's price</strong> — promotions move robots out of the title band overnight</li>
+<li><strong>Age</strong> — match motor skills and screen time.</li>
+<li><strong>Software</strong> — mBlock blocks vs Python on mBot2.</li>
+</ul>
+</section>
+
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot</h3></div>
+<div class="cmp-body"><a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<div class="cmp-foot"><span class="price"><b>~$95</b></span><span class="when">Checked on 19 December 2026</span><a class="cta v" href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener" target="_blank">Amazon.com</a></div>
+</article>
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot2</h3></div>
+<div class="cmp-body"><a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot2.webp" alt="mBot2" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<div class="cmp-foot"><span class="price"><b>~$140–190</b></span><span class="when">Checked on 19 December 2026</span><a class="cta v" href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener" target="_blank">Amazon.com</a></div>
+</article></div></div>
+
+<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusion</h2><p>Always open Amazon for <strong>today's price</strong> before checkout. See <a href="/en/mbot-vs-mbot2/">mBot vs mBot2</a> if torn between chassis.</p></section>
+<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Do prices move?</summary><p>Yes — we date each snapshot; affiliate /go/ links open the live listing.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>mBot or mBot2?</summary><p>mBot to start; mBot2 for Python and CyberPi screen.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>mBot Ranger?</summary><p><a href="/go/az-us-106cc10313/">Ranger on Amazon.com</a> — checked 19 December 2026.</p></details>
+</section>
+
+
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 

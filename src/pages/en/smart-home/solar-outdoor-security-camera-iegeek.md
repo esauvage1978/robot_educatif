@@ -5,7 +5,43 @@ description: "Wire-free outdoor cameras: Wi-Fi vs 4G, 24/7 vs motion, battery an
 updated: "2 November 2026"
 shareTitle: "Solar outdoor security cameras — ieGeek comparison"
 shareDescription: "Spec comparison from manufacturer pages; UK/US privacy notes and shop links."
+faqSchema:
+  - question: "Wi-Fi or 4G for a solar camera?"
+    answer: "Wi-Fi if 2.4 GHz reaches the mount; ZY-G4 with SIM when no broadband."
+  - question: "Continuous recording or motion only?"
+    answer: "S7 and ZY-G4 advertise 24/7 AOV; ZY-C2 is motion-only on specs."
+  - question: "Where is the French guide?"
+    answer: "/domotique/camera-surveillance-exterieure-solaire-iegeek/"
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Pick <strong>Wi-Fi vs 4G</strong> first, then <strong>24/7 vs motion-only</strong>. ieGeek <strong>S7</strong> for Wi-Fi AOV; <strong>ZY-G4</strong> without fixed Internet. Spec comparison — not a hands-on test.</p>
+</div><div class="ans-i"><img src="/images/domotique/camera-surveillance-exterieure-solaire.webp" alt="Solar outdoor security camera" width="1200" height="800" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points">
+<h2 id="gt-points-title">Things to check</h2>
+<div class="gt-points__grid">
+<div class="gt-point"><h3>Network</h3><p>Test Wi-Fi at the mount with your phone.</p></div>
+<div class="gt-point"><h3>Storage</h3><p>microSD 128–256 GB depending on model.</p></div>
+<div class="gt-point"><h3>Privacy</h3><p>Avoid filming public roads; use privacy zones.</p></div>
+</div>
+</section>
+
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>ieGeek</b></div><div><h3 class="pname">S7</h3></div>
+<div class="cmp-body">
+<a href="/go/aw-128847-ca3fdd7de1/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/domotique/camera-surveillance-exterieure-solaire.webp" alt="ieGeek S7" width="600" height="600" loading="lazy" decoding="async" /></a>
+</div>
+<div class="cmp-foot"><span class="price"><b>Check price</b></span><span class="when">19 December 2026</span><a class="cta v" href="/go/aw-128847-ca3fdd7de1/" rel="sponsored nofollow noopener" target="_blank">Amazon</a></div>
+</article></div></div>
+<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Wi-Fi or 4G?</summary><p>Wi-Fi if router reaches the mount point; 4G ZY-G4 off-grid.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Continuous recording?</summary><p>S7 and ZY-G4 advertise 24/7 AOV; ZY-C2 motion-only.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Buy S7?</summary><p><a href="/go/aw-128847-ca3fdd7de1/">Partner link</a>.</p></details>
+</section>
+
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/smart-home/">Smart home hub</a> · Outdoor solar cameras</nav>
 
@@ -186,5 +222,7 @@ These cameras are primarily **vendor-app/cloud** products. Local RTSP or officia
 </tbody>
 </table>
 </div>
+
+<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusion</h2><p>Match <strong>network</strong> and <strong>recording mode</strong> to your gate — verify today’s price on Amazon before ordering the S7.</p></section>
 
 [All smart-home guides](/en/smart-home/)

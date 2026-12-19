@@ -1,45 +1,48 @@
 ---
-layout: ../../../layouts/EnPost.astro
+layout: ../../../layouts/ItPost.astro
 title: "Tendenze domotica 2027: CES, mmWave, IA locale ed energia senza abbonamento"
 description: "Tendenze post-CES 2027: sensori mmWave come Aqara FP300, IA on-device, monitoraggio energia senza SaaS. Matter 1.6, Thread e progetti Home Assistant per una…"
 updated: "28 ottobre 2026"
+faqSchema:
+  - question: "mmWave o PIR?"
+    answer: "mmWave per presenza fine; PIR più economico per iniziare."
+  - question: "Senza abbonamento?"
+    answer: "Sì con HA locale, Zigbee/Matter e SD/NAS."
+  - question: "Confrontare hub?"
+    answer: "Matrice su /it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/."
 ---
 
-<section class="re-dom-gear-2027">
-<h2>⚡ Materiale consigliato e offerte (edizione 2026–2027)</h2>
-<p class="re-dom-gear-lead">Matter 1.6, Home Assistant, Zigbee — link partner Amazon (edizione 2026–2027).</p>
-<div class="tableau empile">
-<table>
-<thead><tr>
-<th>Prodotto</th><th>Uso</th><th>Prezzo indicativo</th><th></th>
-</tr></thead><tbody>
-<tr>
-<td data-label="Prodotto"><span class="td-val">Home Assistant Green</span></td>
-<td data-label="Uso">Hub HA locale</td>
-<td data-label="Prezzo indicativo"><span class="td-val" data-amazon-price="1">Vedi il prezzo del giorno</span></td>
-<td data-label=""><a href="https://www.amazon.it/dp/B0CXVKSG19?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Vedi offerta →</a></td>
-</tr>
-<tr>
-<td data-label="Prodotto"><span class="td-val">SONOFF ZBDongle-E</span></td>
-<td data-label="Uso">Coordinatore Zigbee</td>
-<td data-label="Prezzo indicativo"><span class="td-val" data-amazon-price="1">25,53 €</span></td>
-<td data-label=""><a class="btn btn-action btn-sm" href="https://www.amazon.it/dp/B0B6P22YJC?tag=roboteducat0f-21" data-amazon-query="SONOFF ZBDongle-E" data-amazon-query="SONOFF ZBDongle-E" data-amazon-query="SONOFF ZBDongle-E" target="_blank" rel="sponsored nofollow noopener">Vedi offerta →</a></td>
-</tr>
-<tr>
-<td data-label="Prodotto"><span class="td-val">Aqara FP2 / mmWave</span></td>
-<td data-label="Uso">Presenza mmWave</td>
-<td data-label="Prezzo indicativo"><span class="td-val">Presence sensor ≈ 45–90 €</span></td>
-<td data-label=""><a href="https://www.amazon.it/dp/B0BSXCLR8R?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Vedi offerta →</a></td>
-</tr>
-<tr>
-<td data-label="Prodotto"><span class="td-val">Tapo P110M Matter</span></td>
-<td data-label="Uso">Presa Matter</td>
-<td data-label="Prezzo indicativo"><span class="td-val">Matter plug ≈ 18–35 €</span></td>
-<td data-label=""><a href="https://www.amazon.it/dp/B0CDCLMC6W?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Vedi offerta →</a></td>
-</tr>
-</tbody></table></div>
-<p class="re-dom-gear-note">Verify price and stock · affiliate links.</p>
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p>Tendenze 2027: <strong>mmWave</strong>, <strong>IA locale</strong>, energia migliore in HA — senza cloud obbligatorio con Zigbee/Matter.</p>
+</div><div class="ans-i"><img src="/images/blog-thumbnails/domotique-hub.png" alt="Tendenze domotica 2027" width="1200" height="800" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
+
+<section class="gt-points">
+<h2 id="gt-points-title">Punti da verificare</h2>
+<div class="gt-points__grid">
+<div class="gt-point"><h3>Presenza</h3><p>mmWave vs PIR secondo il budget.</p></div>
+<div class="gt-point"><h3>Video</h3><p>IA locale senza SaaS camera.</p></div>
+<div class="gt-point"><h3>Hub</h3><p><a href="/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/">Matrice</a>.</p></div>
+</div>
+</section>
+
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>SONOFF</b></div><div><h3 class="pname">ZBDongle-E</h3></div>
+<div class="cmp-body">
+<a href="/go/az-it-93c0ac1f3b/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/sonoff-zbdongle-e.webp" alt="ZBDongle-E" width="600" height="600" loading="lazy" decoding="async" /></a>
+</div>
+<div class="cmp-foot"><span class="price"><b>~20–45 €</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-it-93c0ac1f3b/" rel="sponsored nofollow noopener" target="_blank">Amazon.it</a></div>
+</article></div></div>
+
+<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>mmWave o PIR?</summary><p>mmWave per presenza fine; PIR più economico.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Senza abbonamento?</summary><p>HA locale + SD/NAS evita cloud camera.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Confrontare hub?</summary><p><a href="/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/">Matrice</a>.</p></details>
+</section>
+
+<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusione</h2><p>mmWave e IA locale ripagano con HA stabile — prezzo del giorno su Amazon.</p></section>
 
 *Disponibile anche in [Francese](/domotique/tendances-domotique-2027-ces-mmwave-ia-locale-energie-sans-abonnement/).*
 
