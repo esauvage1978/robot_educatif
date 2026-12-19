@@ -38,7 +38,7 @@ Der **mBot** ist oft der erste „richtige“ programmierbare Roboter, den Famil
 <div><h3 class="pname">mBot</h3></div>
 <div class="cmp-body">
 <a href="/go/az-de-022942ee9b/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Scratch/mBlock</li><li>Sensoren in der Box</li><li>Viele Tutorials</li></ul><p><strong>−</strong></p><ul><li>Montage und Kabel</li><li>Zickige Erstverbindung</li><li>Kein natives Python</li></ul><p><strong>Principal défaut :</strong> Erste Bluetooth-Kopplung can frustrate without a patient adult.</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Scratch/mBlock</li><li>Sensoren in der Box</li><li>Viele Tutorials</li></ul><p><strong>−</strong></p><ul><li>Montage und Kabel</li><li>Zickige Erstverbindung</li><li>Kein natives Python</li></ul><p><strong>Principal défaut :</strong> Die erste Bluetooth-Kopplung frustriert ohne geduldigen Erwachsenen.</p></div>
 </div>
 <div class="cmp-foot"><span class="price"><b>ca. 80–100 €</b></span><span class="when">Stand 30. Oktober 2026</span><a class="cta v" href="/go/az-de-022942ee9b/" rel="sponsored nofollow noopener" target="_blank">Bei Amazon ansehen</a> </div>
 </article></div></div>
