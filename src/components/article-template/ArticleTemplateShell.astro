@@ -12,8 +12,9 @@ import { getCollection } from 'astro:content';
 import { resolveRelatedThumbs } from '../../lib/sidebarRelatedThumb';
 import { withBase } from '../../lib/siteUrl';
 import HeroBands from '../article/HeroBands.astro';
+import FollowBlock from '../FollowBlock.astro';
 
-type Lang = 'fr' | 'en' | 'de' | 'es' | 'it' | 'nl';
+type Lang = 'fr' | 'en' | 'uk' | 'ca' | 'de' | 'es' | 'it' | 'nl';
 interface Crumb {
 	label: string;
 	href?: string;
@@ -31,6 +32,37 @@ interface Props {
 	/** Classe du conteneur de texte d'origine (ex. article-content) */
 	extraProseClass?: string;
 	variant?: string;
+	/** Affiche le bloc suivi (aside.follow-block → rx-follow en prod). */
+	showFollow?: boolean;
+}
+
+const CHAPEAU_MIN = 60;
+
+const CHAPEAU_PAD: Record<Lang, string> = {
+	fr: ' — guide pratique, tutoriels et comparatifs robots éducatifs sur robot-educatif.info.',
+	en: ' — practical tutorials, projects and buying guides on robot-educatif.info.',
+	uk: ' — practical tutorials, projects and buying guides on robot-educatif.info.',
+	ca: ' — practical tutorials, projects and buying guides on robot-educatif.info.',
+	de: ' — Praxis-Guides, Projekte und Kaufberatung zu Lernrobotern auf robot-educatif.info.',
+	es: ' — guías prácticas, tutoriales y comparativas de robots educativos en robot-educatif.info.',
+	it: ' — guide pratiche, tutorial e confronti sui robot educativi su robot-educatif.info.',
+	nl: ' — praktische gidsen, tutorials en koopadvies over educatieve robots op robot-educatif.info.',
+};
+
+function chapeauText(raw: string | undefined, title: string, lang: Lang): string | undefined {
+	const d = (raw ?? '').trim();
+	if (!d) return undefined;
+	if (d.length >= CHAPEAU_MIN) return d;
+	const pad = CHAPEAU_PAD[lang] ?? CHAPEAU_PAD.fr;
+	const combined = d.endsWith('.') ? `${d.slice(0, -1)}${pad}` : `${d}${pad}`;
+	if (combined.length >= CHAPEAU_MIN) return combined;
+	return `${d} ${title}`.slice(0, 220).trim();
+}
+
+/** Libellés suivi (8 marchés) → FollowBlock accepte fr|en|de|es|it|nl ; uk/ca → en. */
+function followLangFor(lang: Lang): 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl' {
+	if (lang === 'uk' || lang === 'ca' || lang === 'en') return 'en';
+	return lang;
 }
 
 const {
@@ -42,11 +74,16 @@ const {
 	proseClass,
 	extraProseClass,
 	variant = 'article',
+	showFollow = true,
 } = Astro.props;
+
+const lede = chapeauText(description, title, lang);
 
 const L = {
 	fr: { crumbs: "Fil d'Ariane", same: 'Sur le même sujet', engage: 'Partager, noter et poser une question' },
 	en: { crumbs: 'Breadcrumb', same: 'On the same topic', engage: 'Share, rate and ask a question' },
+	uk: { crumbs: 'Breadcrumb', same: 'On the same topic', engage: 'Share, rate and ask a question' },
+	ca: { crumbs: 'Breadcrumb', same: 'On the same topic', engage: 'Share, rate and ask a question' },
 	de: { crumbs: 'Brotkrumen-Navigation', same: 'Zum selben Thema', engage: 'Teilen, bewerten und eine Frage stellen' },
 	es: { crumbs: 'Ruta de navegación', same: 'Sobre el mismo tema', engage: 'Compartir, valorar y hacer una pregunta' },
 	it: { crumbs: 'Percorso di navigazione', same: 'Sullo stesso argomento', engage: 'Condividi, valuta e fai una domanda' },
@@ -70,6 +107,7 @@ const hasBefore = Astro.slots.has('before');
 const hasEngageRow = Astro.slots.has('engage-row');
 const refonteShell = variant === 'domotique-refonte';
 const heroMedia = hasMedia && !refonteShell;
+const followLang = followLangFor(lang);
 ---
 
 <main class:list={['guide-tpl', 'guide-tpl--article', refonteShell && 'guide-tpl--refonte']} data-guide-template={`${variant}-v1`}>
@@ -99,7 +137,7 @@ const heroMedia = hasMedia && !refonteShell;
 				<div class="gt-hero__text">
 					<slot name="kicker" />
 					<h1 class="gt-title">{title}</h1>
-					{description ? <p class="gt-lede-pill">{description}</p> : null}
+					{lede ? <p class="gt-lede-pill">{lede}</p> : null}
 					<div class="gt-author gt-author--byline"><slot name="byline" /></div>
 					{hasMeta && (
 						<div class="gt-meta">
@@ -113,7 +151,7 @@ const heroMedia = hasMedia && !refonteShell;
 				<div class="gt-hero__text">
 					<slot name="kicker" />
 					<h1 class="gt-title">{title}</h1>
-					{description ? <p class="gt-lede">{description}</p> : null}
+					{lede ? <p class="gt-lede">{lede}</p> : null}
 					<div class="gt-author gt-author--byline"><slot name="byline" /></div>
 					{hasMeta && (
 						<div class="gt-meta">
@@ -139,7 +177,7 @@ const heroMedia = hasMedia && !refonteShell;
 			<slot />
 		</div>
 
-		<section class="gt-readalso gt-readalso--generic">
+		<section class="gt-readalso gt-readalso--generic" aria-labelledby="gt-readalso-title">
 			<slot name="readalso" />
 			{related.length > 0 && (
 				<div class="gt-related" data-pagefind-ignore="all">
@@ -171,6 +209,7 @@ const heroMedia = hasMedia && !refonteShell;
 			{hasEngageRow && (
 				<div class="gt-engage__row">
 					<slot name="engage-row" />
+					{showFollow && <FollowBlock lang={followLang} />}
 				</div>
 			)}
 			<slot name="engage" />
