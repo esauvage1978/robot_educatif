@@ -1,9 +1,24 @@
 ---
+heroImage: "/images/illustrations/python-puissance-4-2-affichage-gravite.webp"
+faqSchema:
+  - question: "Messaggi in francese?"
+    answer: "Sì nel file scaricabile, come il tutorial francese."
+  - question: "Download?"
+    answer: "puissance4_chapitre_02.py in /downloads/puissance4/."
+  - question: "Capitoli precedenti?"
+    answer: "Consigliati; il cap. 6 riunisce le funzioni."
 layout: ../../layouts/ItPost.astro
 title: "Forza Quattro in Python, capitolo 2: visualizzazione e gravità"
 description: "Stampare il tavoliere con . X O e far cadere una pedina nella casella libera più bassa di una colonna."
 updated: "11 November 2026"
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p><code>afficher_grille</code> stampa la griglia; <code>jouer_colonne</code> fa cadere il gettone nella cella libera più in basso.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-puissance-4-2-affichage-gravite.webp" alt="forza-quattro-python-2-visualizzazione.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="points">Punti chiave</h2><ul><li><strong>SYM</strong> per . X O.</li><li><strong>Colonne 1–7</strong> mostrate.</li><li><strong>colonne_jouable</strong> se piena.</li><li><strong>False</strong> se caduta impossibile.</li></ul></section>
 
 Il file da scaricare è lo stesso della pagina francese, quindi i messaggi restano in francese.
 
@@ -85,4 +100,7 @@ if __name__ == "__main__":
 ## Dopo
 
 [Capitolo 3 — leggere una colonna e alternare i turni](/it/forza-quattro-python-3-turni/). [Capitolo 1](/it/forza-quattro-python-1-griglia/).
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Eseguite puissance4_chapitre_02.py con tre gettoni nella colonna 4.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Messaggi in francese?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sì nel file scaricabile, come il tutorial francese.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Download?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>puissance4_chapitre_02.py in /downloads/puissance4/.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Capitoli precedenti?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Consigliati; il cap. 6 riunisce le funzioni.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
 

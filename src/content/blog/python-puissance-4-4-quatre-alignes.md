@@ -3,7 +3,7 @@ title: "Puissance 4 en Python (4/6) — détecter quatre alignés"
 description: "Console, compte_direction et victoire ; test automatique + partie avec arret sur gagnant ; .py telechargeable."
 pubDate: 2026-03-29
 updatedDate: 2026-03-29
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
+heroImage: "../../../public/images/illustrations/python-puissance-4-4-quatre-alignes.webp"
 series: Puissance 4
 seriesOrder: 4
 tags: ["Python", "Programmation", "Projet"]
@@ -21,7 +21,30 @@ categories:
   - "Programmation"
   - "Puissance 4"
   - "Projet"
+faqSchema:
+  - question: "Vérifier toute la grille ?"
+    answer: "Inutile : seule la dernière case peut créer un alignement."
+  - question: "Diagonale montante ?"
+    answer: "Incluez les deux pentes (+1,+1) et (+1,-1)."
+  - question: "Match nul avant victoire ?"
+    answer: "Tester victoire avant remis en partie 6."
+
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p><code>quatre_alignes</code> teste horizontal, vertical et les deux diagonales après chaque coup.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-puissance-4-4-quatre-alignes.webp" alt="python-puissance-4-4-quatre-alignes" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points">
+<h2 id="points">Points clés à retenir</h2>
+<ul>
+<li><strong>4 directions</strong> depuis la dernière case jouée.</li>
+<li><strong>Compteur</strong> de jetons consécutifs du même joueur.</li>
+<li><strong>Appel</strong> après jouer_colonne réussi.</li>
+<li><strong>Prépare</strong> le match nul partie 5.</li>
+</ul>
+</section>
 On teste les **quatre directions** (horizontal, vertical, deux diagonales) à partir de la **dernière case jouée** : on compte les pions consécutifs du même joueur dans chaque sens sur un axe. Ce chapitre appartient au [projet Puissance 4](/programmation/puissance-4/) (six parties) ; prérequis : [partie 3 — alternance](/python-puissance-4-3-coup-alternance/).
 
 > **Réponse rapide** — Ajoute `compte_direction` puis `victoire` : pour chaque axe, additionne les pions dans les deux sens et soustrais 1 (double compte du dernier pion). Si `total >= 4`, la partie s’arrête.
@@ -207,3 +230,7 @@ if __name__ == "__main__":
 ## Suite
 
 [Partie 5 — Match nul, messages et fin de partie](/python-puissance-4-5-match-nul/).
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Testez une victoire horizontale et une diagonale avant d’enchaîner sur grille_pleine.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Vérifier toute la grille ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Inutile : seule la dernière case peut créer un alignement.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Diagonale montante ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Incluez les deux pentes (+1,+1) et (+1,-1).</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Match nul avant victoire ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Tester victoire avant remis en partie 6.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
+

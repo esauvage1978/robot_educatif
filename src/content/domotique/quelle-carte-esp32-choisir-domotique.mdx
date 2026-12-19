@@ -1,13 +1,39 @@
 ---
 title: "Quelle carte ESP32 choisir pour la domotique : ESP32, S3, C3, C6 ou H2 ?"
-description: "Les puces ESP32 comparées d'après les fiches Espressif : cœurs, fréquence, Wi-Fi, Bluetooth, Thread/Zigbee, USB et GPIO. Laquelle choisir pour un capteur ESPHome, une caméra ou un appareil Thread."
+description: "Les puces ESP32 comparées d'après les fiches Espressif : cœurs, Wi-Fi, Bluetooth, Thread/Zigbee, USB et GPIO — quel DevKit pour ESPHome, caméra ou Thread."
 pubDate: 2026-10-23T00:00:00Z
 updated: "17 novembre 2026"
 category: "esp32"
 priority: 4
+heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
+faqSchema:
+  - question: "Quelle carte ESP32 pour un premier capteur ESPHome ?"
+    answer: "Un ESP32 DevKitC classique reste le plus documenté ; le C6 intéresse si vous voulez Wi-Fi 6 et la radio 802.15.4 (Thread/Zigbee)."
+  - question: "ESP32-S3 ou classique pour une caméra ?"
+    answer: "Préférez l'ESP32-S3 avec PSRAM pour les flux image ; l'ESP32 classique suffit pour relais et capteurs simples."
+  - question: "Peut-on mettre du 5 V sur une GPIO ?"
+    answer: "Non : logique 3,3 V sur les broches ; alimentez les capteurs en 3,3 V ou utilisez un adaptateur de niveau."
 ---
 
 Certains liens sont affiliés (`/go/`) : ils peuvent générer une commission sans surcoût.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Pour débuter en <strong>ESPHome</strong> : <strong>ESP32 DevKitC</strong> classique. <strong>S3</strong> pour caméra ; <strong>C6</strong> si vous visez <strong>Wi-Fi 6 + Thread</strong>.</p>
+</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="ESP32-C6 DevKitC pour domotique" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Points clés à retenir</h2>
+<ul>
+<li><strong>Cinq SoC</strong> Espressif : tableau comparatif ci-dessous.</li>
+<li><strong>GPIO & USB</strong> changent selon la puce.</li>
+<li><strong>Carte DevKit</strong> plutôt que module nu pour le premier flash.</li>
+<li><strong>4 Mo flash</strong> suffisent pour ESPHome basique.</li>
+<li><strong>Vérifiez ESPHome</strong> avant d’acheter C6/H2 pour Thread.</li>
+</ul>
+</section>
 
 ![Carte de développement ESP32-C6-DevKitC](/images/products/esp32-c6-devkitc.webp)
 
@@ -102,3 +128,10 @@ Le **C6** est la première puce de la famille à réunir **Wi-Fi 6**, BLE 5 et u
 - **Alimentation** : 5 V par USB ; pour un usage permanent, un bloc secteur de qualité.
 
 Une fois la carte choisie, suivez [notre tuto ESPHome complet](/domotique/esp32-esphome-capteur-temperature/) puis piochez une idée dans les [10 projets ESP32](/domotique/projets-esp32-domotique/). Nous avons aussi publié le [déballage du kit ElectroHobby.es](/domotique/unboxing-kit-electrohobby-esp32/) (produit offert par la marque) : 2 ESP32 DevKit, un ESP32-C3 Super Mini et des capteurs, pour les projets à venir.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Achetez une DevKit bien documentée avant d’empiler les mini-cartes C3 : vous gagnerez du temps au premier flash ESPHome.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Premier capteur ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESP32 DevKitC classique — le plus de tutoriels ESPHome.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Caméra ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESP32-S3 avec PSRAM.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">5 V sur GPIO ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Non — 3,3 V ou level shifter.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
+

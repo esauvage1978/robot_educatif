@@ -1,4 +1,5 @@
 ---
+heroImage: "/images/illustrations/python-carnet-todo-3-modele-donnees.webp"
 layout: ../../layouts/EnPost.astro
 title: "Python todo notebook (3/6): the data model"
 description: "Add a task, find it by id, toggle done and delete it, while prochain_id stays consistent. The notebook rules live in this chapter, before the menu."
@@ -9,6 +10,13 @@ faqSchema:
   - question: "Are deleted task ids reused?"
     answer: "No. Tasks you keep keep their ids, and prochain_id only goes up. That is simpler if another file still refers to an old id."
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p><code>ajouter_tache</code>, find by id, toggle <code>fait</code> and delete while <code>prochain_id</code> only increases.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-carnet-todo-3-modele-donnees.webp" alt="python-todo-notebook-3-data-model.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="points">Key points</h2><ul><li><strong>Blank title</strong> returns False.</li><li><strong>Ids not reused</strong> after delete.</li><li><strong>Business logic</strong> before CLI menu.</li><li><strong>JSON</strong> from chapter 2.</li></ul></section>
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
@@ -74,3 +82,7 @@ The **ids** of the tasks you keep are **not** reused. That is the simpler choice
 ## On Amazon
 
 A book search for clean Python practice: Check today's price on Amazon.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Test add/find/toggle on a tiny JSON file before chapter 4’s menu.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">What does ajouter_tache do with a blank title?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>It strips spaces and returns False. It does not append a task, and it does not change prochain_id.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Are deleted task ids reused?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No. Tasks you keep keep their ids, and prochain_id only goes up. That is simpler if another file still refers to an old id.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
+

@@ -1,20 +1,28 @@
 ---
 layout: ../../layouts/EnPost.astro
 title: "Hangman in Python (3/6): display, letters and ASCII hangman"
-description: "Present the masked word, remaining lives and guessed letters clearly, sort those guesses, and draw a step-by-step ASCII hangman from strings."
+description: "Hangman chapter 3: present the masked word, remaining lives, sorted guessed letters and step-by-step ASCII hangman art in the terminal."
 updated: "28 March 2026"
+heroImage: "/images/illustrations/python-pendu-3-affichage-lettres.webp"
 faqSchema:
   - question: "How do the ASCII stages line up with remaining lives?"
     answer: "If you start with 7 lives and each mistake costs one, the drawing index is 7 minus vies, from 0 through 6."
   - question: "Why sort the guessed letters before printing them?"
     answer: "A set has no stable order. sorted(essayees) gives the player a readable A-to-Z list."
+  - question: "When is the full game loop added?"
+    answer: "Chapter 4 wires input and win/lose tests; chapter 3 focuses on display only."
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Show the <strong>masked word</strong>, sorted guessed letters and optional <strong>ASCII hangman</strong> stages.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-pendu-3-affichage-lettres.webp" alt="python-hangman-3-display.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="points">Key points</h2><ul><li><strong>afficher_etat</strong> before each guess.</li><li><strong>sorted(essayees)</strong> for display.</li><li><strong>PENDU_ETAPES</strong> tied to lives.</li><li><strong>Chapter 4</strong> adds the game loop.</li></ul></section>
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
 A readable **terminal** interface changes everything: the player sees the **masked word**, their **lives**, and the letters **already played** at a glance. This short article also adds a progressive **ASCII hangman** (optional, but motivating).
-
-![Python console](../../assets/programmation/python-terminal.svg)
 
 ## 1. Turn header
 
@@ -131,3 +139,7 @@ if __name__ == "__main__":
 ## On Amazon
 
 A book search for Python exercises: Check today's price on Amazon.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Run pendu_chapitre_03.py once the display is clear before the full loop.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">How do the ASCII stages line up with remaining lives?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>If you start with 7 lives and each mistake costs one, the drawing index is 7 minus vies, from 0 through 6.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Why sort the guessed letters before printing them?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>A set has no stable order. sorted(essayees) gives the player a readable A-to-Z list.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
+

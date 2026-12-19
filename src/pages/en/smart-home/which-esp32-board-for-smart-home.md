@@ -1,9 +1,24 @@
 ---
+heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
+faqSchema:
+  - question: "First board?"
+    answer: "Classic ESP32 DevKit — widest ESPHome docs."
+  - question: "Thread?"
+    answer: "ESP32-C6 or H2 with 802.15.4."
+  - question: "Camera?"
+    answer: "ESP32-S3 with PSRAM."
 layout: ../../../layouts/EnPost.astro
 title: "Which ESP32 board for smart home: classic, S3, C3, C6 or H2?"
 description: "Espressif ESP32 family compared: cores, Wi-Fi, Bluetooth, Thread/Zigbee, USB and GPIO. Pick the right board for ESPHome sensors, cameras or Thread experiments."
 updated: "2 November 2026"
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Start with a <strong>classic ESP32 DevKit</strong>; pick <strong>S3</strong> for cameras and <strong>C6</strong> for Wi-Fi 6 plus Thread.</p>
+</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="which-esp32-board-for-smart-home.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="points">Key points</h2><ul><li><strong>Compare five SoCs</strong> in the table.</li><li><strong>GPIO and USB</strong> differ by chip.</li><li><strong>ESPHome</strong> board support.</li><li><strong>3.3 V logic</strong> only on pins.</li></ul></section>
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/smart-home/">Smart home guides</a> · Which ESP32 board?</nav>
 
@@ -125,3 +140,7 @@ Classic ESP32 is cheaper and better documented. C6 only if you already plan **80
 Support moves quickly; read the current ESPHome release notes before buying hardware for Zigbee-only use.
 
 [All smart-home guides](/en/smart-home/). We have also published the [ElectroHobby.es kit unboxing](/en/smart-home/electrohobby-esp32-kit-unboxing/) (product gifted by the brand): 2 ESP32 DevKit boards, an ESP32-C3 Super Mini and sensors, for upcoming projects.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Buy one well-documented DevKit before sensors or Thread experiments.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">First board?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Classic ESP32 DevKit — widest ESPHome docs.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Thread?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESP32-C6 or H2 with 802.15.4.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Camera?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESP32-S3 with PSRAM.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
+

@@ -1,9 +1,24 @@
 ---
+heroImage: "/images/illustrations/home-assistant-raspberry-pi-5-installation.webp"
+faqSchema:
+  - question: "Zentrale sofort?"
+    answer: "Optional — WLAN-Stecker läuft zuerst mit App."
+  - question: "Zigbee-Stick?"
+    answer: "Sobald Batterie-Sensoren oder lokale Steuerung."
+  - question: "Home Assistant?"
+    answer: "Lokale Kontrolle — Green oder Raspberry Pi 5."
 layout: ../../../layouts/DePost.astro
 title: "Smart Home für Einsteiger (DE, AT, CH): wo anfangen 2026?"
 description: "Ein praktischer erster Smart-Home-Plan für DE, AT und CH: WLAN, Zigbee, Thread und Matter erklärt, was zuerst kaufen und welche Zentrale zum Einstieg passt."
 updated: "17. November 2026"
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p>Zuerst <strong>ein echtes Ziel</strong>: Stecker, Sensor oder Zentrale — WLAN schnell, Zigbee lokal.</p>
+</div><div class="ans-i"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="einstieg.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="points">Wichtige Punkte</h2><ul><li><strong>Drei Fragen</strong> vor dem Kauf.</li><li><strong>DE/AT/CH</strong> Stecker und Normen.</li><li><strong>Mieter</strong>: nur Steckergeräte.</li><li><strong>Standards</strong> einfach erklärt.</li></ul></section>
 
 Einige Links sind Partnerlinks (`/go/`).
 
@@ -139,3 +154,7 @@ Ja für Steckdosen, Lampen und Kameras. Zigbee oder Thread lohnen sich, sobald v
 Eine zuverlässige Zentrale oder Home Assistant, dann zwei, drei Geräte eines Protokolls. Mischen Sie nicht fünf Funkstandards im ersten Monat.
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Eine Steckdose plus eine Automation schlagen fünf unkonfigurierte Gadgets.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zentrale sofort?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Optional — WLAN-Stecker läuft zuerst mit App.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee-Stick?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sobald Batterie-Sensoren oder lokale Steuerung.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Home Assistant?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Lokale Kontrolle — Green oder Raspberry Pi 5.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
+

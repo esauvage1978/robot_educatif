@@ -1,4 +1,5 @@
 ---
+heroImage: "/images/illustrations/projet-av-journal-1-architecture.webp"
 layout: ../../layouts/EnPost.astro
 title: "CLI journal project (1/6): architecture and scope"
 description: "A CLI that reads log files line by line. This chapter sets the parser, stats, and CLI modules, the line format, memory limits, and what done looks like."
@@ -9,6 +10,13 @@ faqSchema:
   - question: "Where does a date-range filter belong?"
     answer: "In the parser, or in a generator derived from it, so stats already receives filtered lines."
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p><strong>journal-stats</strong> splits <code>parser</code>, <code>stats</code> and <code>cli</code> for line-by-line log analysis.</p>
+</div><div class="ans-i"><img src="/images/illustrations/projet-av-journal-1-architecture.webp" alt="python-journal-cli-1-architecture.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="points">Key points</h2><ul><li><strong>Iterator</strong> for large files.</li><li><strong>Log line format</strong> documented.</li><li><strong>12 exercises</strong> with solutions.</li><li><strong>Part 2</strong> builds the parser generator.</li></ul></section>
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
@@ -140,3 +148,7 @@ Project hub: [advanced Python journal CLI](/programmation/projet-python-avance-j
 ## Amazon
 
 Check today's price on Amazon
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Freeze the module layout before writing parse_lines in chapter 2.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Why an Iterator instead of a list for a 1 GB log?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>An iterator keeps memory roughly constant and processes the file as a stream. A list would hold every line in memory at once.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where does a date-range filter belong?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>In the parser, or in a generator derived from it, so stats already receives filtered lines.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
+

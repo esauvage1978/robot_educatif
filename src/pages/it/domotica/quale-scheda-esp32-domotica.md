@@ -1,9 +1,24 @@
 ---
+heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
+faqSchema:
+  - question: "Prima scheda?"
+    answer: "ESP32 DevKit classica — più guide."
+  - question: "Thread?"
+    answer: "ESP32-C6 o H2 con 802.15.4."
+  - question: "Telecamera?"
+    answer: "ESP32-S3 con PSRAM."
 layout: ../../../layouts/ItPost.astro
 title: "Quale scheda ESP32 per la domotica? Confronto chip 2026"
 description: "ESP32, S3, C3, C6 o H2: core, Wi-Fi, Bluetooth, Thread/Zigbee e GPIO per ESPHome. Quale DevKit comprare per sensori o telecamera."
 updated: "2 novembre 2026"
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p>Iniziate con <strong>ESP32 DevKit</strong> classica; <strong>S3</strong> per le telecamere; <strong>C6</strong> per Wi-Fi 6 e Thread.</p>
+</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="quale-scheda-esp32-domotica.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="points">Punti chiave</h2><ul><li><strong>Cinque SoC</strong> nella tabella.</li><li><strong>GPIO e USB</strong> a seconda del chip.</li><li><strong>Supporto ESPHome</strong>.</li><li><strong>Logica 3,3 V</strong> sulle GPIO.</li></ul></section>
 
 <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/it/domotica/">Domotica</a> · Scheda ESP32</nav>
 
@@ -111,3 +126,7 @@ Scheda scelta? Seguite il [tutorial ESPHome temperatura](/it/domotica/esp32-esph
 - **Quale dongle Zigbee?** Vedi [miglior chiavetta Zigbee per Home Assistant](/it/domotica/miglior-chiavetta-zigbee-home-assistant/).
 
 [Tutte le guide domotica](/it/domotica/). Abbiamo anche pubblicato l’[unboxing del kit ElectroHobby.es](/it/domotica/unboxing-kit-electrohobby-esp32/) (prodotto offerto dal marchio): 2 ESP32 DevKit, un ESP32-C3 Super Mini e sensori, per i progetti in arrivo.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Una DevKit ben documentata prima del primo sensore o esperimento Thread.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Prima scheda?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESP32 DevKit classica — più guide.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Thread?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESP32-C6 o H2 con 802.15.4.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Telecamera?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESP32-S3 con PSRAM.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
+

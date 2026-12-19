@@ -1,9 +1,24 @@
 ---
+heroImage: "/images/lot10/puissance4-ch6-terminal-session.webp"
+faqSchema:
+  - question: "¿Textos en francés?"
+    answer: "Sí en el archivo descargable, igual que la versión francesa."
+  - question: "¿Descarga?"
+    answer: "puissance4_chapitre_06.py en /downloads/puissance4/."
+  - question: "¿Capítulos previos?"
+    answer: "Recomendados para entender; el cap. 6 reúne todo."
 layout: ../../layouts/EsPost.astro
 title: "Conecta 4 en Python, capítulo 6: la partida completa"
 description: "Conecta 4 en la terminal entre dos personas o contra un rival que elige al azar una columna libre."
 updated: "11 November 2026"
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p><code>puissance4_chapitre_06.py</code>: menú a dos jugadores o <strong>humano vs IA aleatoria</strong>.</p>
+</div><div class="ans-i"><img src="/images/lot10/puissance4-ch6-terminal-session.webp" alt="conecta-4-python-6-partida-completa.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="points">Puntos clave</h2><ul><li><strong>Menú</strong> 1 = dos humanos.</li><li><strong>IA</strong> elige columna legal al azar.</li><li><strong>q</strong> sale.</li><li><strong>Victoria</strong> antes de empate.</li></ul></section>
 
 El archivo descargable es el mismo que en la página francesa, así que los mensajes siguen en francés.
 
@@ -214,4 +229,7 @@ if __name__ == "__main__":
 ## Serie
 
 [Los seis capítulos](/es/conecta-4-python/). [Capítulo 5 — tablas](/es/conecta-4-python-5-tablas/).
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Juegue el modo 2 hasta ganar una vez para validar la serie.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Textos en francés?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sí en el archivo descargable, igual que la versión francesa.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Descarga?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>puissance4_chapitre_06.py en /downloads/puissance4/.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Capítulos previos?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Recomendados para entender; el cap. 6 reúne todo.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
 

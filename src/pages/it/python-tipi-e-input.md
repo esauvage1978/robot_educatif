@@ -1,4 +1,5 @@
 ---
+heroImage: "/images/illustrations/python-types-et-saisie.webp"
 layout: ../../layouts/ItPost.astro
 title: "Python 3 input: tipi e chiedere un valore (lezione 3)"
 description: "Python input e tipi: int, float, str, bool, conversioni, strip(). 20 esercizi con soluzioni per chiedere un valore da tastiera."
@@ -9,6 +10,13 @@ faqSchema:
   - question: "Perché input() restituisce testo e non un numero?"
     answer: "Perché la tastiera invia caratteri. \"12\" è testo; int(\"12\") dà il numero 12 per i calcoli."
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p><code>input()</code> restituisce sempre una <strong>str</strong>: usate <code>int()</code> o <code>float()</code> prima di calcolare.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-types-et-saisie.webp" alt="python-tipi-e-input.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="points">Punti chiave</h2><ul><li><strong>int, float, str, bool</strong>.</li><li><strong>strip()</strong> sugli input.</li><li><strong>ValueError</strong> se la conversione fallisce.</li><li><strong>Esercizi</strong> con soluzioni.</li></ul></section>
 
 Sai già usare variabili e stampa ([lezione 2 — variabili e stampa](/python-variables-affichage/)). Qui il programma **reagisce** alla tastiera. In **Python 3** tutto passa da **`input()`**: **chiede un valore**, attende Invio e restituisce **sempre** una stringa (`str`). Convertire bene in `int` o `float` è indispensabile prima delle [condizioni e if/else](/python-conditions-if-else/). Pratica: [mini-gioco al terminale](/it/python-mini-gioco-terminale/).
 
@@ -311,3 +319,7 @@ Il passo successivo è **testare** i valori convertiti (pari / dispari, menu, vo
 ## Amazon (partner)
 
 - Esercizi e problemi Python — verifica il prezzo attuale sulla scheda.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Con input e int() potete passare al mini-gioco da terminale e al if/else.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Come chiedere un valore in Python 3?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Usa input(\</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Perché input() restituisce testo e non un numero?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Perché la tastiera invia caratteri. \</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
+

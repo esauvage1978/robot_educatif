@@ -1,9 +1,24 @@
 ---
+heroImage: "/images/illustrations/home-assistant-raspberry-pi-5-installation.webp"
+faqSchema:
+  - question: "¿Hub el primer día?"
+    answer: "Opcional — el Wi-Fi funciona con la app del fabricante."
+  - question: "¿Dongle Zigbee?"
+    answer: "Cuando añada sensores a pilas o control local."
+  - question: "¿Home Assistant?"
+    answer: "Buena opción local — Green o Raspberry Pi 5."
 layout: ../../../layouts/EsPost.astro
 title: "Domótica para principiantes: ¿por dónde empezar en 2026?"
 description: "Un primer plan de domótica práctico para pisos y casas en España: Wi-Fi, Zigbee, Thread y Matter explicados, qué comprar primero y qué normas eléctricas tener en cuenta."
 updated: "24 de octubre de 2026"
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p>Elija <strong>una necesidad real</strong> primero: enchufe, sensor o central — Wi-Fi rápido, Zigbee local.</p>
+</div><div class="ans-i"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="como-empezar.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="points">Puntos clave</h2><ul><li><strong>Tres preguntas</strong> antes de comprar.</li><li><strong>Alquiler</strong>: enchufes sin obras.</li><li><strong>Zigbee/Thread/Matter</strong> explicados.</li><li><strong>Paso a paso</strong> en la guía.</li></ul></section>
 
 Una casa inteligente no tiene por qué empezar con una gran central y un fin de semana de cables. Esta guía propone un camino paso a paso que funciona igual en un **piso de alquiler** que en una **casa en propiedad**, y señala lo que importa en España: **enchufes, marcado y quién puede tocar la instalación**.
 
@@ -100,3 +115,7 @@ Una casa inteligente no tiene por qué empezar con una gran central y un fin de 
 **Siguiente lectura:** [Enchufes inteligentes para España](/es/domotica/enchufes-inteligentes/), [domótica en alquiler sin obras](/es/domotica/domotica-alquiler-sin-obras/), [matriz de compatibilidad](/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/) y [test Homey Pro mini](/es/domotica/test-homey-pro-mini-unboxing-instalacion/).
 
 [Todas las guías de domótica](/es/domotica/)
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Un enchufe inteligente y una automatización valen más que diez cajas sin configurar.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Hub el primer día?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Opcional — el Wi-Fi funciona con la app del fabricante.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Dongle Zigbee?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Cuando añada sensores a pilas o control local.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Home Assistant?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Buena opción local — Green o Raspberry Pi 5.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
+

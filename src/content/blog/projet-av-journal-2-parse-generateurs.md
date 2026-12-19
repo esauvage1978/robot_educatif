@@ -3,7 +3,7 @@ title: "Projet Journal CLI (2/6) — parsing par générateurs"
 description: "Lecture ligne à ligne, yield, regex ou split, lignes ignorées ; 12 exercices."
 pubDate: 2026-03-29
 updatedDate: 2026-03-29
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
+heroImage: "../../../public/images/illustrations/projet-av-journal-2-parse-generateurs.webp"
 series: Projet Python avancé — Journal CLI
 seriesOrder: 2
 tags: ["Python", "Projet", "Générateurs"]
@@ -17,7 +17,30 @@ categories:
   - "Programmation"
   - "Projet"
   - "Avancé"
+faqSchema:
+  - question: "Regex trop stricte ?"
+    answer: "Prévoir une ligne « brute » si le format ne matche pas."
+  - question: "Encoding ?"
+    answer: "Ouvrir en UTF-8 ; errors=replace en secours."
+  - question: "Plusieurs fichiers ?"
+    answer: "chaînage d’itérateurs ou boucle dans cli."
+
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p><strong>parse_lines</strong> renvoie un générateur de <code>LogLine</code> : regex ou split, sans charger tout le fichier en mémoire.</p>
+</div><div class="ans-i"><img src="/images/illustrations/projet-av-journal-2-parse-generateurs.webp" alt="projet-av-journal-2-parse-generateurs" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points">
+<h2 id="points">Points clés à retenir</h2>
+<ul>
+<li><strong>Regex</strong> ou split pour le préfixe horodaté.</li>
+<li><strong>yield</strong> ligne par ligne.</li>
+<li><strong>LogLine</strong> typé (dataclass ou NamedTuple).</li>
+<li><strong>Tests</strong> sur fichiers échantillons.</li>
+</ul>
+</section>
 Implémente **`parse_lines(path: Path) -> Iterator[LogLine]`** en ouvrant le fichier en **`encoding="utf-8"`** avec gestion **`errors="replace"`** ou **`strict`** selon politique documentée. Pour chaque ligne non vide, extrais **timestamp**, **niveau**, **message** avec **`re.compile`** précompilée en **constante de module** pour éviter de recompiler à chaque ligne.
 
 ## Performance
@@ -157,3 +180,7 @@ datetime.strptime(m.group("ts"), "%Y-%m-%d %H:%M:%S")</code></pre>
 ## Amazon (partenaire)
 
 - Python performance
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Un parser propre et testé rend les statistiques de la partie 3 triviales à écrire.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Regex trop stricte ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Prévoir une ligne « brute » si le format ne matche pas.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Encoding ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ouvrir en UTF-8 ; errors=replace en secours.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Plusieurs fichiers ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>chaînage d’itérateurs ou boucle dans cli.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
+

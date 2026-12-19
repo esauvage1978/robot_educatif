@@ -3,7 +3,7 @@ title: "Puissance 4 en Python (6/6) — jeu complet et IA aléatoire"
 description: "Console, menu deux humains ou vs IA ; script final telechargeable ; pistes d'extension."
 pubDate: 2026-03-29
 updatedDate: "2026-11-02"
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
+heroImage: "../../../public/images/illustrations/python-puissance-4-6-jeu-complet.webp"
 series: Puissance 4
 seriesOrder: 6
 tags: ["Python", "Programmation", "Projet"]
@@ -17,7 +17,30 @@ categories:
   - "Programmation"
   - "Puissance 4"
   - "Projet"
+faqSchema:
+  - question: "IA forte ?"
+    answer: "Non — colonne aléatoire ; Minimax serait un bonus."
+  - question: "Messages en français ?"
+    answer: "Oui dans le fichier téléchargeable, volontairement."
+  - question: "Besoin des chapitres 1–5 ?"
+    answer: "Recommandé pour comprendre ; le ch. 6 regroupe tout."
+
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p><code>puissance4_chapitre_06.py</code> : menu deux joueurs ou <strong>humain vs KI aléatoire</strong>, victoire, nul et <code>q</code> pour quitter.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-puissance-4-6-jeu-complet.webp" alt="python-puissance-4-6-jeu-complet" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points">
+<h2 id="points">Points clés à retenir</h2>
+<ul>
+<li><strong>Menu</strong> 1 = deux humains, 2 = vs IA.</li>
+<li><strong>IA</strong> : random.choice sur colonnes jouables.</li>
+<li><strong>Boucle</strong> : coup → victoire → nul → tour suivant.</li>
+<li><strong>q</strong> pour abandonner proprement.</li>
+</ul>
+</section>
 Ce dernier chapitre ajoute un **menu** (`1` = deux humains, `2` = toi contre une **IA** qui choisit une colonne jouable au **hasard**), et la possibilité de quitter avec **`q`** pendant ta partie.
 
 > **Série Puissance 4 (6/6)** — [Sommaire](/programmation/puissance-4/) · [Partie 5 — match nul](/python-puissance-4-5-match-nul/) · [Partie 1 — grille](/python-puissance-4-1-cahier-grille/)
@@ -244,3 +267,7 @@ if __name__ == "__main__":
 ## Télécharger ce chapitre
 
 **[puissance4_chapitre_06.py](/downloads/puissance4/puissance4_chapitre_06.py)**
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Jouez une partie mode 2 jusqu’à victoire : vous validez toute la série Puissance 4.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">IA forte ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Non — colonne aléatoire ; Minimax serait un bonus.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Messages en français ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Oui dans le fichier téléchargeable, volontairement.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Besoin des chapitres 1–5 ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Recommandé pour comprendre ; le ch. 6 regroupe tout.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
+

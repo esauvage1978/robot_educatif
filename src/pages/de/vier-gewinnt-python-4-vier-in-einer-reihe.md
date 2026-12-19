@@ -1,9 +1,24 @@
 ---
+heroImage: "/images/illustrations/python-puissance-4-4-quatre-alignes.webp"
+faqSchema:
+  - question: "Französische Meldungen?"
+    answer: "Ja — dieselbe Datei wie im französischen Tutorial."
+  - question: "Skript-Download?"
+    answer: "puissance4_chapitre_04.py unter /downloads/puissance4/."
+  - question: "Vorherige Kapitel?"
+    answer: "Empfohlen, aber Kapitel 6 bündelt alles."
 layout: ../../layouts/DePost.astro
 title: "Vier gewinnt in Python, Kapitel 4: vier in einer Reihe"
 description: "Einen Sieg vom letzten Stein aus erkennen: waagerecht, senkrecht und beide Diagonalen."
 updated: "11 November 2026"
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p><code>quatre_alignes</code> prüft horizontal, vertikal und beide Diagonalen.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-puissance-4-4-quatre-alignes.webp" alt="vier-gewinnt-python-4-vier-in-einer-reihe.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="points">Wichtige Punkte</h2><ul><li><strong>Vier Richtungen</strong> ab letztem Zug.</li><li><strong>Gleicher Spieler</strong> zählt.</li><li><strong>Nach jedem</strong> gültigen Wurf.</li><li><strong>Vorbereitung</strong> Remis in Kap. 5.</li></ul></section>
 
 Die herunterladbare Datei ist dieselbe wie auf der französischen Seite, deshalb bleiben die Meldungen auf Französisch.
 
@@ -155,4 +170,7 @@ if __name__ == "__main__":
 ## Weiter
 
 [Kapitel 5 — Unentschieden](/de/vier-gewinnt-python-5-unentschieden/).
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Testen Sie einen horizontalen und einen diagonalen Sieg vor dem Komplettspiel.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Französische Meldungen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ja — dieselbe Datei wie im französischen Tutorial.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Skript-Download?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>puissance4_chapitre_04.py unter /downloads/puissance4/.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Vorherige Kapitel?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Empfohlen, aber Kapitel 6 bündelt alles.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
 

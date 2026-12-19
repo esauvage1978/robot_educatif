@@ -3,7 +3,7 @@ title: "Puissance 4 en Python (2/6) — affichage et gravité"
 description: "Puissance 4 en Python, partie 2 : afficher la grille dans la console, poser un jeton et appliquer la gravité. Script complet à télécharger et à relancer."
 pubDate: 2026-03-29
 updatedDate: 2026-03-28
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
+heroImage: "../../../public/images/illustrations/python-puissance-4-2-affichage-gravite.webp"
 series: Puissance 4
 seriesOrder: 2
 tags: ["Python", "Programmation", "Projet"]
@@ -17,7 +17,30 @@ categories:
   - "Programmation"
   - "Puissance 4"
   - "Projet"
+faqSchema:
+  - question: "Pion en haut ?"
+    answer: "La boucle part du mauvais sens — parcourez depuis la ligne du bas."
+  - question: "Colonne 8 ?"
+    answer: "Rejetée par colonne_jouable (hors 0–6)."
+  - question: "Script téléchargeable ?"
+    answer: "puissance4_chapitre_02.py dans /downloads/puissance4/."
+
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p><code>afficher_grille</code> en ASCII, <code>jouer_colonne</code> pour la gravité : le pion tombe dans la case libre la plus basse.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-puissance-4-2-affichage-gravite.webp" alt="python-puissance-4-2-affichage-gravite" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points">
+<h2 id="points">Points clés à retenir</h2>
+<ul>
+<li><strong>SYM</strong> pour . X O.</li>
+<li><strong>Colonnes 1–7</strong> affichées, indices 0–6 en code.</li>
+<li><strong>colonne_jouable</strong> refuse colonne pleine.</li>
+<li><strong>False</strong> si chute impossible — garde le joueur en partie 3.</li>
+</ul>
+</section>
 Tu reprends la grille du [chapitre 1](/python-puissance-4-1-cahier-grille/). Ce chapitre ajoute l’**affichage** lisible dans le terminal et la fonction **`jouer_colonne`** : le pion tombe à la **plus basse** case libre de la colonne.
 
 ## 1. Affichage ASCII
@@ -137,3 +160,7 @@ if __name__ == "__main__":
 ## Suite
 
 [Partie 3 — Alterner les joueurs et lire une colonne valide](/python-puissance-4-3-coup-alternance/).
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Exécutez puissance4_chapitre_02.py : trois pions empilés en colonne 4 confirment gravité et affichage.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pion en haut ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>La boucle part du mauvais sens — parcourez depuis la ligne du bas.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Colonne 8 ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Rejetée par colonne_jouable (hors 0–6).</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Script téléchargeable ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>puissance4_chapitre_02.py dans /downloads/puissance4/.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
+

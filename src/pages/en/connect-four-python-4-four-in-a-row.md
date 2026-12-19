@@ -3,7 +3,31 @@ layout: ../../layouts/EnPost.astro
 title: "Connect Four in Python, chapter 4: four in a row"
 description: "Detect a Connect Four win from the last token: horizontal, vertical and both diagonals."
 updated: "11 November 2026"
+faqSchema:
+  - question: "Scan whole grid?"
+    answer: "Only the last move can complete a line of four."
+  - question: "Both diagonals?"
+    answer: "Yes — (dr,dc) pairs (0,1),(1,1),(1,-1)."
+  - question: "Draw vs win?"
+    answer: "Check win before full board in chapter 6."
+heroImage: "/images/illustrations/python-puissance-4-4-quatre-alignes.webp"
+
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p><code>quatre_alignes</code> checks horizontal, vertical and both diagonals from the last move.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-puissance-4-4-quatre-alignes.webp" alt="connect-four-python-4-four-in-a-row" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points">
+<h2 id="points">Key points</h2>
+<ul>
+<li><strong>Four directions</strong> from the played cell.</li>
+<li><strong>Same player</strong> tokens counted.</li>
+<li><strong>Call after</strong> each successful drop.</li>
+<li><strong>Prepares</strong> draw detection in ch. 5.</li>
+</ul>
+</section>
 
 The downloadable script is the same file as on the French page, so its messages stay in French.
 
@@ -155,4 +179,7 @@ if __name__ == "__main__":
 ## Next
 
 [Chapter 5 — a draw](/en/connect-four-python-5-draw/).
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Test a horizontal win and a diagonal before wiring the full game loop.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Scan whole grid?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Only the last move can complete a line of four.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Both diagonals?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Yes — (dr,dc) pairs (0,1),(1,1),(1,-1).</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Draw vs win?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Check win before full board in chapter 6.</p></div></details></div></section>
+<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
 
