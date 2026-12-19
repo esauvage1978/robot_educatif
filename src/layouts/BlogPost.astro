@@ -18,7 +18,6 @@ import { reviewPageForPath } from '../lib/reviewOffers.mjs';
 import ChooseRobotBox from '../components/ChooseRobotBox.astro';
 import { CHOOSE_ROBOT_SLUGS } from '../lib/chooseRobotLinks';
 import PinterestShare from '../components/PinterestShare.astro';
-import FollowBlock from '../components/FollowBlock.astro';
 import ArticleByline from '../components/ArticleByline.astro';
 import ShareBarVisuel from '../components/ShareBarVisuel.astro';
 import { categoryToSlug } from '../lib/categories';
@@ -307,7 +306,7 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 				/>
 			)}
 			<Fragment slot="readalso">
-				<EditorialReadAlso pathname={Astro.url.pathname} />
+				<EditorialReadAlso pathname={Astro.url.pathname} supplementalLinks={relatedLinks} />
 			</Fragment>
 			{articleSlug && (
 				<Fragment slot="engage-row">
@@ -317,7 +316,6 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 						description={shareDescription ?? description}
 						media={pinterestMediaUrl}
 					/>
-					<FollowBlock />
 				</Fragment>
 			)}
 			<Fragment slot="engage">
