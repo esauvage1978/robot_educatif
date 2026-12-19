@@ -1,3 +1,4 @@
+
 ---
 layout: ../../layouts/EnPost.astro
 title: "MonkMakes Plant Monitor unboxing: the plant sensor and two MonkMakes speakers in photos"
@@ -24,6 +25,7 @@ export const Fig = ({ n, alt, cap }) => (
 
 <AffiliateDisclosure variant="compact" locale="en" />
 
+
 *Also available in [French](/unboxing-monkmakes-plant-monitor/).*
 
 I received three **MonkMakes** modules. MonkMakes is a British brand that designs small electronics boards for learning with the micro:bit, the Raspberry Pi or a microcontroller. The star of the parcel is the **Plant Monitor**, a sensor I then pushed into the pot of my office dragon tree. Here is the unboxing, board by board.
@@ -34,13 +36,35 @@ I received three **MonkMakes** modules. MonkMakes is a British brand that design
 <p style="margin:0">The Plant Monitor and the other two modules shown here were sent to us by <strong>Linda Monk</strong>, who co-founded <a href="https://monkmakes.com/" rel="noopener">MonkMakes</a> with Simon Monk. Thank you! MonkMakes sells its products through retailers, listed on its <a href="https://monkmakes.com/retailers" rel="noopener">Retailers</a> page.</p>
 </div>
 
-<section class="gt-answer">
-<div class="gt-answer__body">
-<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
 <p>The parcel holds three MonkMakes boards, each in its own anti-static bag: the Plant Monitor, which measures soil moisture, air humidity and temperature and sends them over a serial (UART) link; the Speaker for micro:bit, a small amplified speaker that connects with crocodile clips; and the Amplified Speaker 2, an amplified speaker with a 3.5 mm jack, powered from 3.3 to 6 V. A QR code on each bag leads to the online instructions.</p>
-</div>
-<figure class="gt-answer__media"><img src="/images/blog/plant-monitor-esp32/sachets-monkmakes-plant-monitor-speaker-amplified-speaker.webp" alt="The three MonkMakes modules in their anti-static bags" width="1200" height="1600" /></figure>
+</div><div class="ans-i"><img src="/images/blog/plant-monitor-esp32/sachets-monkmakes-plant-monitor-speaker-amplified-speaker.webp" alt="The three MonkMakes modules in their anti-static bags" width="1200" height="1600" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">What to check before you buy</h2>
+<p class="gt-section-intro">Before you order or wire the kit from this unboxing, these three checks avoid surprises.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Probe and UART</h3><p class="gt-point__text">You need a host board (ESP32, micro:bit, Pi…) and 3V/GND/TX/RX wiring to read measurements.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Retailers</h3><p class="gt-point__text">The Plant Monitor is not always on Amazon — use MonkMakes’ Retailers page for a local channel.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">No paper manual</h3><p class="gt-point__text">The antistatic bag QR code must lead to an always-available online datasheet.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">The product tested at a glance</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>MonkMakes</b></div>
+<div><h3 class="pname">Plant Monitor</h3></div>
+<div class="cmp-body">
+<a href="/go/az-us-687e1d0e5e/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/blog/plant-monitor-esp32/monkmakes-plant-monitor-face-avant.webp" alt="MonkMakes Plant Monitor" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Soil moisture, air humidity and temperature</li><li>Probe plus UART serial output</li><li>Compact board for desk plants</li></ul><p><strong>−</strong></p><ul><li>No built-in Wi‑Fi</li><li>Needs a host microcontroller</li><li>Price varies by retailer</li></ul><p><strong>Principal défaut :</strong> You need a host board and wiring before readings reach your hub.</p></div>
+</div>
+<div class="cmp-foot"><span class="when">Checked on 11 December 2026</span><a class="cta v" href="/go/az-us-687e1d0e5e/" rel="sponsored nofollow noopener" target="_blank">See on Amazon</a> <a class="cta v" href="https://monkmakes.com/retailers" rel="noopener" target="_blank">Find retailers</a> </div>
+</article></div></div>
+</section>
+
 
 ## Three anti-static bags and online instructions
 
@@ -88,6 +112,28 @@ The **Amplified Speaker 2** is an amplified speaker on a circuit board. MonkMake
 ## Next: the Plant Monitor at work
 
 The Plant Monitor is already in use: its probe sits in my dragon tree's pot and it sends its readings to my Homey Pro through an ESP32. I describe its first readings in [the soil moisture sensor test](/en/monkmakes-plant-monitor-soil-moisture-sensor/), then the wiring, the ESPHome configuration and the Homey Flows in [my first steps with the ESP32](/en/esp32-esphome-homey-pro-getting-started/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>This unboxing shows careful packaging and online docs; value comes once the Plant Monitor is wired to your smart home.</p></div></article></div>
+</section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Do I need a host board for the Plant Monitor?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Yes — readings leave via UART to an ESP32, micro:bit or similar host.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Where to buy the Plant Monitor?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>MonkMakes sells through retailers on monkmakes.com/retailers; price depends on channel.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Are both speakers part of this test?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>This unboxing also covers the micro:bit speaker and Amplified Speaker 2; Plant Monitor follow-up lives in other posts.</p></div>
+</details>
+</div>
+</section>
 
 ## Going further
 
