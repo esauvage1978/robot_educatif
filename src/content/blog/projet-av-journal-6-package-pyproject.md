@@ -47,6 +47,17 @@ categories:
 </div>
 </section>
 
+## Back-ends PEP 517 (repère)
+
+| Back-end | `build-backend` | Convient surtout à |
+| --- | --- | --- |
+| setuptools | `setuptools.build_meta` | Packages classiques, scripts console, src layout |
+| hatchling | `hatchling.build` | pyproject.toml court, wheels rapides |
+| flit | `flit_core.buildapi` | Petites libs uniques sur PyPI |
+| poetry-core | `poetry.core.masonry.api` | Lock deps et publication intégrés |
+
+<div class="rx"><article class="cmp-c v"><div class="brand"><b>PyPA · build</b></div><div><h3 class="pname">python -m build</h3></div><img src="/images/illustrations/projet-av-journal-6-package-pyproject.webp" alt="" width="176" height="176" loading="lazy" decoding="async" data-nozoom /><p>Outil officiel wheel + sdist. <strong>0 €</strong> (open source) — relevé le 19 décembre 2026.</p><div class="cmp-foot"><a class="cta v sm" href="/go/az-fr-1d10774f85/" target="_blank" rel="nofollow sponsored noopener">Voir le matériel Python sur Amazon</a></div></article></div>
+
 Finalise le **`pyproject.toml`** : **`[project]`** avec **`name = "journal-stats"`** (nom à adapter si déjà pris sur PyPI), **`version`**, **`requires-python`**, **`dependencies`**, **`[project.scripts]`** pour **`journal-stats = "journal_stats.cli:main"`**. Structure **`src/journal_stats/`** pour le **src layout**.
 
 **`python -m build`** produit wheel + sdist ; **`twine upload dist/*`** vers **TestPyPI** pour un essai. Le **README** documente : installation, exemple **`journal-stats analyze a.log b.log`**, options **`--async` / `--no-async`**, **`--json`** pour sortie machine.

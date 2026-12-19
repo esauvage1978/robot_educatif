@@ -37,6 +37,17 @@ Some links on this page are affiliate links. The button opens Amazon so you can 
 </ul>
 </section>
 
+## PEP 517 build backends (reference)
+
+| Backend | `build-backend` | Best for |
+| --- | --- | --- |
+| setuptools | `setuptools.build_meta` | Classic packages, console scripts, src layout |
+| hatchling | `hatchling.build` | Short pyproject files, fast wheels |
+| flit | `flit_core.buildapi` | Small single-module libraries |
+| poetry-core | `poetry.core.masonry.api` | Locked deps and integrated publish |
+
+<div class="rx"><article class="cmp-c v"><div class="brand"><b>PyPA · build</b></div><div><h3 class="pname">python -m build</h3></div><img src="/images/illustrations/projet-av-journal-6-package-pyproject.webp" alt="" width="176" height="176" loading="lazy" decoding="async" data-nozoom /><p>Official wheel + sdist tool. <strong>0 €</strong> (open source) — price check 19 December 2026.</p><div class="cmp-foot"><a class="cta v sm" href="/go/az-fr-1d10774f85/" target="_blank" rel="nofollow sponsored noopener">See Python gear on Amazon</a></div></article></div>
+
 Finish **`pyproject.toml`**: a **`[project]`** table with **`name = "journal-stats"`** (change the name if it is already taken on PyPI), **`version`**, **`requires-python`**, **`dependencies`**, and **`[project.scripts]`** so **`journal-stats = "journal_stats.cli:main"`**. Use a **`src/journal_stats/`** tree for the **src layout**.
 
 **`python -m build`** produces a wheel and an sdist; **`twine upload dist/*`** sends them to **TestPyPI** for a trial. The **README** documents installation, an example **`journal-stats analyze a.log b.log`**, the **`--async` / `--no-async`** options, and **`--json`** for machine-readable output.

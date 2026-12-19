@@ -1,6 +1,7 @@
 ---
 import RobotToolLayout from '../layouts/RobotToolLayout.astro';
 import MbotSensorCalibrationTable from '../components/MbotSensorCalibrationTable.astro';
+import FollowBlock from '../components/FollowBlock.astro';
 import { SENSOR_CALIB_PAGE } from '../data/mbotSensorCalibration.mjs';
 import { withBase } from '../lib/siteUrl';
 
@@ -37,9 +38,20 @@ const faqSchema = [
 	heroImage={hero}
 	faqSchema={faqSchema}
 >
+	<figure class="ans-i" style="margin:0 0 1.25rem;">
+		<img
+			src={hero}
+			alt="mBot2 Makeblock — capteurs à régler dans mBlock"
+			width="1200"
+			height="900"
+			loading="eager"
+			decoding="async"
+			style="max-width:100%;height:auto;border-radius:12px;"
+		/>
+	</figure>
 	<section class="gt-answer">
 		<div class="gt-answer__body">
-			<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+			<h2 id="cat-answer">La réponse en 30 secondes</h2>
 			<p>
 				Ce <strong>tableau interactif</strong> liste réglages et dépannage pour ligne Quad RGB, ultrason, gyro CyberPi et lumière sur <strong>mBot</strong> et <strong>mBot2</strong>. Filtrez par capteur, lisez seuils mBlock et vérifiez batterie et tapis avant de changer le matériel.
 			</p>
@@ -97,4 +109,30 @@ const faqSchema = [
 			</details>
 		))}
 	</section>
+	<section class="gt-readalso" aria-labelledby="gt-readalso-title">
+		<h2 id="gt-readalso-title">À lire aussi</h2>
+		<ul class="gt-readalso__grid">
+			<li>
+				<a class="gt-readalso__card" href={withBase('/mblock-depannage-codes-erreurs-mbot-arduino/')}>
+					<img src={withBase('/images/products/mbot2.webp')} alt="" width="640" height="360" loading="lazy" decoding="async" />
+					<h3>Dépannage mBlock mBot</h3>
+				</a>
+			</li>
+			<li>
+				<a class="gt-readalso__card" href={withBase('/serie-capteur-ultrason-mbot-1-brancher-test-mesure/')}>
+					<img src={withBase('/images/products/mbot2.webp')} alt="" width="640" height="360" loading="lazy" decoding="async" />
+					<h3>Série capteur ultrason mBot</h3>
+				</a>
+			</li>
+			<li>
+				<a class="gt-readalso__card" href={withBase('/accessoires-mbot-par-ou-commencer/')}>
+					<img src={withBase('/images/schemas/mbot2-capteurs.svg')} alt="" width="640" height="360" loading="lazy" decoding="async" />
+					<h3>Accessoires mBot</h3>
+				</a>
+			</li>
+		</ul>
+	</section>
+	<aside class="rx-follow">
+		<FollowBlock lang="fr" />
+	</aside>
 </RobotToolLayout>
