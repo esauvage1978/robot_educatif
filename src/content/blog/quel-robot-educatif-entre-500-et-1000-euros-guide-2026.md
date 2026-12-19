@@ -25,9 +25,28 @@ tags:
   - "budget"
   - "premium"
   - "500-1000 euros"
+faqSchema:
+  - question: "Le mBot2 est-il un robot 500–1000 € ?"
+    answer: "Non au relevé du 6 novembre 2026 (167,95 € seul) ; ce guide liste des kits plus lourds sans inventer un total accessoires."
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Entre <strong>500 et 1 000 €</strong>, on vise des kits longs (mécanique, vision, parfois ROS). Au relevé du <strong>6 novembre 2026</strong>, le <strong>mBot2 seul</strong> est à <strong>167,95 €</strong> : il n’entre pas dans la tranche. Ne additionnez pas des accessoires non relevés pour « gonfler » le budget — ouvrez chaque fiche Amazon.</p>
+</div><div class="ans-i"><img src="/images/products/mbot2.webp" alt="Makeblock mBot2" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
-Entre 500 et 1 000 €, on quitte le robot de salon pour des kits plus longs : mécanique, capteurs, parfois de la vision. Le relevé Amazon.fr du 6 novembre 2026, 11 h 23, ne place aucun de ces ensembles dans la tranche. Le [mBot2](https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21) seul était à **167,95 €**. La [carte CyberPi](https://www.amazon.fr/dp/B0BBZY9L59?tag=manuso06-21) en kit d’apprentissage était à **59,99 €**. Additionner des accessoires non relevés pour « atteindre » 500 € donnerait un total inventé : ce guide ne le fait pas. Le fischertechnik TXT 4.0, le mBot Ultimate, un châssis DFRobot avec HuskyLens et la famille Unitree Go n’ont pas de prix dans ce relevé. Consulter le prix, et ne les compter ici que si la fiche du jour est entre 500 et 1 000 €.
+<section class="gt-points">
+<h2 id="gt-points-title">Points à vérifier</h2>
+<div class="gt-points__grid">
+<div class="gt-point"><h3>Prix total</h3><p>Kit + options + frais port : seul le panier réel compte.</p></div>
+<div class="gt-point"><h3>Durée</h3><p>Projets sur plusieurs mois : prévoir accompagnement adulte.</p></div>
+<div class="gt-point"><h3>Suite</h3><p>Arduino, Python ou Linux selon le kit (fischertechnik, Unitree, etc.).</p></div>
+</div>
+</section>
+
+
+Entre 500 et 1 000 €, on quitte le robot de salon pour des kits plus longs : mécanique, capteurs, parfois de la vision. Le relevé Amazon.fr du 6 novembre 2026, 11 h 23, ne place aucun de ces ensembles dans la tranche. Le [mBot2](/go/az-fr-1aa86e758c/) seul était à **167,95 €**. La [carte CyberPi](https://www.amazon.fr/dp/B0BBZY9L59?tag=manuso06-21) en kit d’apprentissage était à **59,99 €**. Additionner des accessoires non relevés pour « atteindre » 500 € donnerait un total inventé : ce guide ne le fait pas. Le fischertechnik TXT 4.0, le mBot Ultimate, un châssis DFRobot avec HuskyLens et la famille Unitree Go n’ont pas de prix dans ce relevé. Consulter le prix, et ne les compter ici que si la fiche du jour est entre 500 et 1 000 €.
 
 ## Ce que cette tranche demande
 
@@ -155,3 +174,33 @@ Le relevé Amazon.fr ne donne pas le prix de ce panier, et cette page n’additi
 Un parent qui veut un robot éducatif large et documenté prend le mBot2, en sachant qu’il coûte 167,95 €, pas 500. Un collège, un lycée ou un club qui veut une ligne de cours regarde le TXT 4.0, après le prix du jour. Un passionné de construction regarde l’Ultimate ou un montage DFRobot, chacun à son prix réel, sans les additionner de tête. Un quadrupède Unitree ne se choisit que si la référence, le SAV et le prix du jour sont acceptés, et souvent ce n’est plus cette page.
 
 Entre 500 et 1 000 €, le relevé du 6 novembre 2026 ne désigne pas de robot gagnant. Il écarte le mBot2 et la CyberPi, trop bas pour être le cœur de la tranche, et il laisse les autres en « consulter le prix ».
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Modèles Makeblock cités dans ce guide</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
+</div>
+<div class="cmp-foot"><span class="price"><b>89,99 €</b></span><span class="when">Relevé le 19 décembre 2026</span><a class="cta v" href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div>
+</article>
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot2</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-1aa86e758c/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot2.webp" alt="mBot2" width="600" height="600" loading="lazy" decoding="async" /></a>
+</div>
+<div class="cmp-foot"><span class="price"><b>127–168 €</b></span><span class="when">Relevé le 19 décembre 2026</span><a class="cta v" href="/go/az-fr-1aa86e758c/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div>
+</article></div></div>
+</section>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Recalculez le <strong>prix du jour</strong> sur Amazon avant d’acheter : les promotions déplacent souvent un robot hors de la fourchette annoncée. En cas de doute, le <a href="/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/">comparatif mBot vs mBot2</a> tranche.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Les prix bougent-ils souvent ?</summary><p>Oui — nous datons chaque relevé ; le bouton Amazon ouvre la fiche actuelle.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>mBot ou mBot2 ?</summary><p>mBot pour découvrir ; mBot2 pour Python et CyberPi. Voir notre comparatif dédié.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Et le mBot Ranger ?</summary><p><a href="/go/az-fr-56025dcab5/" rel="sponsored nofollow noopener">Ranger sur Amazon</a> — relevé le 19 décembre 2026.</p></details>
+</section>

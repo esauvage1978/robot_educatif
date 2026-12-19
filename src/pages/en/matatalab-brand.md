@@ -9,6 +9,23 @@ shareDescription: "Screen-free coding robot for ages 3–5: our family test, str
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/">Educational robots</a> · Matatalab brand</nav>
 
+<section class="gt-answer">
+<div class="gt-answer__body"><h2 id="cat-answer">The answer in 30 seconds</h2><p>Matatalab (MatataStudio) makes <strong>screen-free</strong> coding robots for <strong>ages 3–5</strong>. Our <strong>Tale-Bot Pro</strong> test at home: clear voice, story mode, child stayed engaged — handle costumes gently.</p></div>
+<figure class="gt-answer__media"><img src="/images/products/tale-bot-pro-kit.webp" alt="Tale-Bot Pro" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+<article class="product-box">
+<div class="product-badge">Matatalab</div><h3 class="product-title">Tale-Bot Pro</h3>
+<div class="product-stage"><a href="/go/az-us-4a46fed10c/"><img src="/images/products/tale-bot-pro-kit.webp" alt="Tale-Bot Pro" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<div class="product-price"><span class="product-price-date">Checked on 19 December 2026</span></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-us-4a46fed10c/" rel="nofollow sponsored noopener" target="_blank">Amazon.com</a></div>
+</article>
+<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusion</h2><p>Best <strong>first screen-free</strong> robot for preschool — verify today's price on Amazon.</p></section>
+<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Age?</summary><p>3–5 on listing; our test at 4 years.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Tablet required?</summary><p>No for daily use — cards and buttons on the bot.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Buy link?</summary><p><a href="/go/az-us-4a46fed10c/">Amazon.com</a> — Checked on 19 December 2026.</p></details>
+</section>
+
 > **Quick answer (November 2026)** — The **Tale-Bot Pro** is an excellent **screen-free** first robot for **ages 3 to 5**: children use story and counting modes alone for long sessions. Handle costumes gently; check the Android app availability in your region.
 
 Matatalab (official store now trading as **MatataStudio**) makes screen-free coding robots for young children. We tested its **Tale-Bot Pro** at home for several days with our **4-year-old** son. This page summarises that test in English; the day-one diary is still available in French.

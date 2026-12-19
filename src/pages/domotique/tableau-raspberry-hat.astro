@@ -6,6 +6,20 @@ import { withBase } from '../../lib/siteUrl';
 
 const lang = 'fr';
 const pubDate = new Date('2026-10-24T00:00:00Z');
+const faqSchema = [
+	{
+		question: 'Un HAT Zigbee fonctionne-t-il sur Pi Zero 2 W ?',
+		answer: 'Souvent en statut warn : alimentation USB et GPIO limités. Préférez une clé USB Zigbee sur un hub alimenté ou un Pi 4/5 pour le coordinateur.',
+	},
+	{
+		question: 'Pi 5 ou Green pour Home Assistant ?',
+		answer: 'Green pour simplicité Nabu Casa ; Pi 5 + NVMe si vous hébergez Frigate et plusieurs add-ons.',
+	},
+	{
+		question: 'Quel dongle Zigbee après le choix du Pi ?',
+		answer: 'SONOFF ZBDongle-E via /go/az-fr-06647672a3/ — relevé le 19 décembre 2026 ; voir comparatif dongles Zigbee.',
+	},
+];
 ---
 
 <DomotiqueToolLayout
@@ -15,20 +29,47 @@ const pubDate = new Date('2026-10-24T00:00:00Z');
 	pubDate={pubDate}
 	articlePath="/domotique/tableau-raspberry-hat/"
 	hubLabel="Domotique"
+	image="/images/products/raspberry-pi-5.webp"
+	faqSchema={faqSchema}
+	guideTemplateStyle={true}
 >
+	<section id="cat-answer" class="gt-answer">
+		<div class="gt-answer__body">
+			<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+			<p>
+				Ce tableau croise <strong>Pi 3, 4, 5 et Zero 2 W</strong> avec HAT, dongles Zigbee et alimentation pour la domotique. Vérifiez le statut <strong>ok / warn / no</strong> avant d’acheter — un HAT mécanique incompatible ne doit pas être forcé sur le GPIO.
+			</p>
+		</div>
+		<figure class="gt-answer__media">
+			<img src="/images/products/raspberry-pi-5.webp" alt="Raspberry Pi 5" width="1200" height="800" loading="eager" decoding="async" />
+		</figure>
+	</section>
+
+	<section class="gt-points">
+		<h2 id="gt-points-title">Les points à vérifier</h2>
+		<ul>
+			<li><strong>Alimentation</strong> : 3 A recommandés pour Pi 5 + périphériques.</li>
+			<li><strong>HAT empilé</strong> : hauteur boîtier et dissipation thermique.</li>
+			<li><strong>Zigbee</strong> : clé USB sur rallonge, loin du Wi-Fi 2,4 GHz.</li>
+		</ul>
+	</section>
+
 	<p>{HAT_PAGE.intro}</p>
 	<p>
 		Contexte : <a href={withBase('/domotique/')}>hub domotique</a> ·{' '}
-		<a href={withBase('/domotique/home-assistant-raspberry-pi-5-installation/')}>installer Home Assistant sur Pi 5</a>.
+		<a href={withBase('/domotique/home-assistant-raspberry-pi-5-installation/')}>installer Home Assistant sur Pi 5</a> ·{' '}
+		<a href={withBase('/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/')}>matrice compatibilité hubs</a>.
 	</p>
 	<RaspberryPiHatMatrix />
-	<p>
-		Installation complète :{' '}
-		<a href={withBase('/domotique/home-assistant-raspberry-pi-5-installation/')}>Home Assistant sur Raspberry Pi 5</a>
-		· <a href={withBase('/raspberry-pi-3-vs-4-vs-5-comparatif-2026/')}>comparatif Pi 3 / 4 / 5</a>
-		· <a href={withBase('/domotique/rubrique/debuter/')}>démarrer en domotique</a>
-		· <a href={withBase('/domotique/raspberry-pi-detecteur-presence-pir-eclairage/')}>capteur PIR sur GPIO</a>.
-	</p>
+
+	<div class="rx"><div class="cmp"><article class="cmp-c v">
+		<div class="brand"><b>SONOFF</b></div><div><h3 class="pname">ZBDongle-E</h3></div>
+		<div class="cmp-body">
+			<a href="/go/az-fr-06647672a3/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/sonoff-zbdongle-e.webp" alt="ZBDongle-E" width="600" height="600" loading="lazy" decoding="async" /></a>
+		</div>
+		<div class="cmp-foot"><span class="price"><b>~35–45 €</b></span><span class="when">Relevé le 19 décembre 2026</span><a class="cta v" href="/go/az-fr-06647672a3/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div>
+	</article></div></div>
+
 	<h2>Comment lire le tableau</h2>
 	<ul>
 		<li><strong>ok</strong> : usage courant documenté sur le site ou la communauté Home Assistant.</li>
@@ -39,4 +80,19 @@ const pubDate = new Date('2026-10-24T00:00:00Z');
 		Après le choix du matériel, ajoutez un coordinateur Zigbee USB : voir{' '}
 		<a href={withBase('/domotique/meilleur-dongle-zigbee-home-assistant/')}>comparatif dongles Zigbee</a>.
 	</p>
+
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+		<p>Choisissez le <strong>Pi</strong> selon RAM et stockage (NVMe pour Frigate), puis validez chaque HAT dans le tableau avant commande.</p>
+	</section>
+
+	<section class="gt-faq">
+		<h2 id="gt-faq-title">FAQ</h2>
+		{faqSchema.map((item) => (
+			<details class="gt-fold gt-fold--faq">
+				<summary>{item.question}</summary>
+				<p>{item.answer}</p>
+			</details>
+		))}
+	</section>
 </DomotiqueToolLayout>

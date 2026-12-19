@@ -4,6 +4,21 @@ title: "Zigbee, Wi-Fi, Thread o Matter: quale protocollo scegliere?"
 description: "Protocolli domotici spiegati in modo semplice: frequenze, mesh, gateway, consumi e compatibilità con Home Assistant, con una tabella e consigli per l’Italia."
 updated: "4 dicembre 2026"
 ---
+<section class="gt-answer">
+<div class="gt-answer__body"><h2 id="cat-answer">La risposta in 30 secondi</h2><p>Per sensori a batteria: <strong>Zigbee</strong> + chiavetta USB su Home Assistant. Wi-Fi per prese. Matter per multi-ecosistema. <a href="/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/">Matrice</a>.</p></div>
+<figure class="gt-answer__media"><img src="/images/products/sonoff-zbdongle-e.webp" alt="ZBDongle-E" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<a href="/go/az-it-93c0ac1f3b/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/sonoff-zbdongle-e.webp" alt="ZBDongle-E" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="cmp-foot"><span class="when">19/12/2026</span><a class="cta v" href="/go/az-it-93c0ac1f3b/" rel="sponsored nofollow noopener" target="_blank">Amazon</a></div>
+</article></div></div>
+<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Zigbee gateway?</summary><p>USB coordinator — compare sticks in our buying guide.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Matter vs Zigbee?</summary><p>Matter is an app layer; Zigbee catalog remains larger for sensors.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Hub matrix?</summary><p><a href="/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/">Interactive matrix</a>.</p></details>
+</section>
+<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusion</h2><p>Local HA → Zigbee first; multi-voice assistants → Matter devices.</p></section>
+
 
 Alcuni link sono di affiliazione (`/go/`): possono generare una commissione senza costi aggiuntivi.
 

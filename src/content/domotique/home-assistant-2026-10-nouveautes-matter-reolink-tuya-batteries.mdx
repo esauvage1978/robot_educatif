@@ -1,14 +1,30 @@
 ---
 title: "Home Assistant 2026.10 (7 oct. 2026) : Matter, Reolink, Tuya local et batteries"
-description: "Home Assistant 2026.10 du 7 octobre 2026 : correctifs Matter 1.6, intégrations Reolink et Tuya local, capteurs batterie plus fiables. Matériel conseillé et…"
+description: "Home Assistant 2026.10 (7 oct. 2026) : Matter 1.6, Reolink IA locale, Tuya Local et batteries plus fiables — matériel et mise à jour."
 pubDate: 2026-10-28T00:00:00Z
 category: "home-assistant"
 priority: 1
+heroImage: "/images/products/home-assistant-green.webp"
+faqSchema:
+  - question: "Faut-il passer à Home Assistant 2026.10 ?"
+    answer: "Oui si vous utilisez Matter, Reolink local ou Tuya Local : correctifs batteries et OTA Matter."
+  - question: "Sauvegarde avant mise à jour ?"
+    answer: "Snapshot Supervisor ou copie /config obligatoire avant core et add-ons."
+  - question: "Où comparer les protocoles ?"
+    answer: "Matrice /domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/."
 ---
 
 import DomotiqueGearOffers202627 from '../../components/DomotiqueGearOffers202627.astro';
 
 <DomotiqueGearOffers202627 lang="fr" />
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">La réponse en 30 secondes</h2>
+<p><strong>Home Assistant 2026.10</strong> (7 oct.) renforce <strong>Matter 1.6</strong>, l’IA <strong>Reolink</strong> locale et <strong>Tuya Local</strong>, avec des pourcentages batterie plus stables. Planifiez snapshot + mise à jour add-ons Zigbee avant de basculer.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/home-assistant-green.webp" alt="Home Assistant Green" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
 
 Sortie le **7 octobre 2026**, **Home Assistant 2026.10** consolide Matter 1.6, améliore les intégrations **Reolink** (flux RTSP, détection IA locale) et **Tuya Local** (moins de cloud), et corrige la remontée **batterie** sur capteurs Zigbee/Matter. C’est la mise à jour à planifier si vous visez une [installation 100 % locale](/domotique/debuter-en-domotique-guide-complet/).
 
@@ -81,3 +97,24 @@ Voir l’offre →
 
 - [Matter 1.6 : NFC et multi-admin](/domotique/matter-1-6-nouveautes-nfc-maison-connectee/)
 - [Tendances domotique 2027 (CES, mmWave, IA locale)](/domotique/tendances-domotique-2027-ces-mmwave-ia-locale-energie-sans-abonnement/)
+
+<section class="gsc-intent-conclusion">
+<h2 id="gsc-intent-conclusion-title">Conclusion</h2>
+<p>Mettez à jour si Matter ou Reolink vous concerne ; gardez des prises locales pour le chauffage critique.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq">
+<summary>OTA Matter ?</summary>
+<p>2026.10 permet certaines mises à jour depuis HA selon appareil certifié.</p>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary>Tuya cloud encore utile ?</summary>
+<p>Tuya Local réduit les timeouts ; ESP/Matter pour fonctions vitales.</p>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary>Matrice protocoles ?</summary>
+<p><a href="/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/">Comparer Zigbee, Matter, hubs</a>.</p>
+</details>
+</section>

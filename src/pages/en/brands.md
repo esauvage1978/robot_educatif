@@ -4,6 +4,17 @@ title: "Brand pages: Makeblock, Matatalab, LEGO, Raspberry Pi, SONOFF"
 description: "Our brand hub: strengths, limits, warranty and buying links for educational robots and smart-home gear."
 updated: "5 November 2026"
 ---
+<section class="gt-answer">
+<h2 id="cat-answer">The answer in 30 seconds</h2>
+<p>Pick a <strong>brand page</strong> after you know age and budget. Each hub entry links to strengths, limits, warranty and dated shop links.</p>
+<img src="/images/blog-thumbnails/domotique-hub.png" alt="Brand hub" width="1200" height="800" loading="eager" decoding="async" />
+</section>
+<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>First robot?</summary><p>Matatalab 3–5; Makeblock mBot from ~8 with adult setup help.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Smart home brands?</summary><p>SONOFF and Raspberry Pi pages cover Home Assistant gear.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>School-wide brand?</summary><p>Mix by age — rarely one logo for every grade.</p></details>
+</section>
+
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/">Home</a> · Brand hub</nav>
 

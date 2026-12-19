@@ -4,6 +4,21 @@ title: "Solar-Außenkamera: Kaufberatung ieGeek (S7, ZY-C2, ZS-GX4S, ZY-G4)"
 description: "Akku und Solarpanel, WLAN 2,4 GHz oder 4G, Daueraufnahme vs. Bewegung — Vergleich laut ieGeek-Fiches (November 2026), Datenschutz DE."
 updated: "3. November 2026"
 ---
+<section class="gt-answer">
+<h2 id="cat-answer">30s answer</h2>
+<p>Pick <strong>Wi-Fi vs 4G</strong> first, then <strong>24/7 vs motion-only</strong>. ieGeek <strong>S7</strong> for Wi-Fi AOV; <strong>ZY-G4</strong> without fixed Internet. Spec comparison — not hands-on test.</p>
+<img src="/images/domotique/camera-surveillance-exterieure-solaire.webp" alt="Solar camera" width="1200" height="800" loading="eager" decoding="async" />
+</section>
+<article class="cmp-c v">
+<a href="/go/aw-128847-ca3fdd7de1/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/domotique/camera-surveillance-exterieure-solaire.webp" alt="S7" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="cmp-foot"><span class="when">19/12/2026</span><a class="cta v" href="/go/aw-128847-ca3fdd7de1/">ieGeek S7</a></div>
+</article>
+<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Wi-Fi or 4G?</summary><p>Wi-Fi if router reaches the mount point; 4G ZY-G4 off-grid.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Continuous recording?</summary><p>S7 and ZY-G4 advertise 24/7 AOV; ZY-C2 motion-only.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Buy S7?</summary><p><a href="/go/aw-128847-ca3fdd7de1/">Partner link</a>.</p></details>
+</section>
+
 
 > **Kurzantwort (November 2026)** — Mit **WLAN am Carport**: **ieGeek S7** (24/7-Aufnahme, großer Akku). Nur **Alarme günstig**: **ZY-C2**. **Ohne Internet**: **ZY-G4** (4G + SIM). Diese Seite gehört zum Hub [Smart Home Einstieg](/de/smart-home/einstieg/).
 

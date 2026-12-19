@@ -4,11 +4,25 @@ description: "Tendances domotique 2027 après le CES : capteurs mmWave Aqara FP3
 pubDate: 2026-10-28T00:00:00Z
 category: "home-assistant"
 priority: 1
+heroImage: "/images/blog-thumbnails/domotique-hub.png"
+faqSchema:
+  - question: "La domotique 2027 sans abonnement est-elle réaliste ?"
+    answer: "Oui avec Home Assistant local, capteurs Zigbee et caméras sans cloud obligatoire."
+  - question: "mmWave remplace-t-il le PIR ?"
+    answer: "Il détecte la présence fine et l’immobilité ; le PIR reste moins cher pour débuter."
+  - question: "Où comparer Matter et hubs ?"
+    answer: "Matrice /domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/."
 ---
 
 import DomotiqueGearOffers202627 from '../../components/DomotiqueGearOffers202627.astro';
 
 <DomotiqueGearOffers202627 lang="fr" />
+
+<section class="gt-answer">
+<h2 id="cat-answer">La réponse en 30 secondes</h2>
+<p>Après le <strong>CES</strong>, les tendances 2027 : capteurs <strong>mmWave</strong>, <strong>IA locale</strong> (Reolink, Frigate), <strong>énergie</strong> et piles mieux remontées dans HA — le tout sans abonnement cloud si vous restez sur Zigbee/Matter et serveur maison.</p>
+<img src="/images/blog-thumbnails/domotique-hub.png" alt="Tendances domotique" width="1200" height="800" loading="eager" decoding="async" />
+</section>
 
 Au **CES 2027** (Las Vegas, janvier 2027), sept tendances structurent la domotique **sans abonnement** — en lien avec notre hub [100 projets domotique utiles 2026](/domotique/configurateur-projet-domotique/) et le guide [maison connectée 100 % locale](/domotique/debuter-en-domotique-guide-complet/).
 
@@ -97,3 +111,24 @@ Voir l’offre →
 
 - [Home Assistant 2026.10](/domotique/home-assistant-2026-10-nouveautes-matter-reolink-tuya-batteries/)
 - [Comparatif plateformes 2027](/domotique/maison-connectee-2027-comparatif-home-assistant-homey-jeedom-alexa/)
+
+<section class="gsc-intent-conclusion">
+<h2 id="gsc-intent-conclusion-title">Conclusion</h2>
+<p>Priorisez <strong>local</strong> + <strong>capteurs filaires/alimentés</strong> pour le maillage ; ajoutez mmWave là où le PIR ment.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq">
+<summary>Batteries domotiques ?</summary>
+<p>Intégration native HA 2026.10 pour certaines marques onduleurs/V2H.</p>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary>IA caméra ?</summary>
+<p>Reolink + Frigate sur mini PC ou Pi 5 NVMe.</p>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary>Compatibilité hubs ?</summary>
+<p><a href="/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/">Matrice interactive</a>.</p>
+</details>
+</section>

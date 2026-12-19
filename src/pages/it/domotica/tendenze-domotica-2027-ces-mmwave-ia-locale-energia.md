@@ -4,6 +4,13 @@ title: "Tendenze domotica 2027: CES, mmWave, IA locale ed energia senza abboname
 description: "Tendenze post-CES 2027: sensori mmWave come Aqara FP300, IA on-device, monitoraggio energia senza SaaS. Matter 1.6, Thread e progetti Home Assistant per una…"
 updated: "28 ottobre 2026"
 ---
+<section class="gt-answer"><h2 id="cat-answer">30 seconds</h2><p>2027 trends: <strong>mmWave</strong> presence, <strong>local AI</strong> cameras, better energy entities in HA — without mandatory cloud subscriptions on Zigbee/Matter setups.</p><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="1200" height="800" loading="eager" decoding="async" /></section>
+<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>mmWave vs PIR?</summary><p>mmWave detects fine presence; PIR cheaper first sensor.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Subscriptions?</summary><p>Local HA + SD/NAS recording avoids camera cloud fees.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Hub choice?</summary><p>Use our compatibility matrix.</p></details>
+</section>
+
 
 <section class="re-dom-gear-2027">
 <h2>⚡ Materiale consigliato e offerte (edizione 2026–2027)</h2>

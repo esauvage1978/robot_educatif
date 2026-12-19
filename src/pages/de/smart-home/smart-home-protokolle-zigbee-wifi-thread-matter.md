@@ -4,6 +4,21 @@ title: "Smart-Home-Protokolle: Zigbee, WLAN, Z-Wave, Thread und Matter erklärt"
 description: "Welches Funkprotokoll passt zu Ihrem Zuhause? Frequenzen, Mesh, Gateway, Stromverbrauch und Home-Assistant-Kompatibilität im Vergleich — für Deutschland, Österreich und die Schweiz."
 updated: "24. Oktober 2026"
 ---
+<section class="gt-answer">
+<div class="gt-answer__body"><h2 id="cat-answer">Die Antwort in 30 Sekunden</h2><p>Für <strong>Zigbee-Sensoren</strong> starten Sie mit <strong>USB-Koordinator</strong> an Home Assistant. <strong>WLAN</strong> für Steckdosen. <strong>Matter</strong> vereinheitlicht Ökosysteme — Katalog noch kürzer als Zigbee. <a href="/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/">Matrice</a>.</p></div>
+<figure class="gt-answer__media"><img src="/images/products/sonoff-zbdongle-e.webp" alt="ZBDongle-E" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<a href="/go/az-de-cb0f773ca9/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/sonoff-zbdongle-e.webp" alt="ZBDongle-E" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="cmp-foot"><span class="when">19/12/2026</span><a class="cta v" href="/go/az-de-cb0f773ca9/" rel="sponsored nofollow noopener" target="_blank">Amazon</a></div>
+</article></div></div>
+<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Zigbee gateway?</summary><p>USB coordinator — compare sticks in our buying guide.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Matter vs Zigbee?</summary><p>Matter is an app layer; Zigbee catalog remains larger for sensors.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Hub matrix?</summary><p><a href="/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/">Interactive matrix</a>.</p></details>
+</section>
+<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusion</h2><p>Local HA → Zigbee first; multi-voice assistants → Matter devices.</p></section>
+
 
 Bevor Sie den ersten Sensor kaufen, entscheiden Sie, **welche Sprache Ihre Geräte sprechen**. Eine WLAN-Steckdose (Schuko), ein Zigbee-Sensor und eine Matter-Lampe lassen sich nicht gleich anschließen — und diese Wahl bestimmt, welche Zentrale Sie brauchen. Diese Seite fasst die fünf Protokolle zusammen, die Sie im Handel sehen, anhand der offiziellen Dokumentationen ([Connectivity Standards Alliance](https://csa-iot.org/all-solutions/matter/), [Thread Group](https://www.threadgroup.org/What-is-Thread/Overview), [Z-Wave Alliance](https://z-wavealliance.org/), [Home-Assistant-Integrationen](https://www.home-assistant.io/integrations/)).
 

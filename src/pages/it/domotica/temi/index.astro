@@ -1,4 +1,78 @@
 ---
-import DomotiqueSectionIndexPage from '../../../../components/DomotiqueSectionIndexPage.astro';
+import DomotiqueToolLayout from '../../../../layouts/DomotiqueToolLayout.astro';
+import {
+	articlePathForSection,
+	buildSectionIndexItems,
+	hubPathForSection,
+	sectionCopy,
+} from '../../../../data/domotiqueSectionIndexes.mjs';
+import { withBase } from '../../../../lib/siteUrl';
+
+const lang = 'it' as const;
+const section = 'rubrique' as const;
+const copy = sectionCopy(lang, section);
+const items = buildSectionIndexItems(section, lang);
+const articlePath = articlePathForSection(section, lang);
+const hubPath = hubPathForSection(lang, section);
+const pubDate = new Date('2026-10-24T00:00:00Z');
+const faqSchema = [
+	{ question: 'A cosa serve questo indice?', answer: 'Cinque sezioni con link agli hub dettagliati.' },
+	{ question: 'Da dove iniziare?', answer: 'Sezione iniziare e chiavetta Zigbee con Home Assistant.' },
+	{ question: 'Matrice protocolli?', answer: '/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/' },
+];
 ---
-<DomotiqueSectionIndexPage section="rubrique" lang="it" />
+
+<DomotiqueToolLayout
+	title={copy.title}
+	description={copy.description}
+	lang="it"
+	pubDate={pubDate}
+	articlePath={articlePath}
+	hubLabel="Domotica"
+	breadcrumbItems={[
+		{ name: 'Home', url: withBase('/it/') },
+		{ name: 'Domotica', url: withBase(hubPath) },
+		{ name: copy.title, url: withBase(articlePath) },
+	]}
+	contentProvidesH1={true}
+	guideTemplateStyle={true}
+	image="/images/blog-thumbnails/domotique-hub.png"
+	faqSchema={faqSchema}
+>
+	<section class="gt-answer">
+		<div class="gt-answer__body">
+			<h2 id="cat-answer">La risposta in 30 secondi</h2>
+			<p>Cinque <strong>sezioni</strong> per navigare la domotica del sito. Scegliete la fase giusta.</p>
+		</div>
+		<figure class="gt-answer__media"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="1200" height="800" loading="eager" decoding="async" /></figure>
+	</section>
+	<section class="gt-points">
+		<h2 id="gt-points-title">Checklist</h2>
+		<ul>
+			<li><strong>Goal</strong> — security, comfort, energy.</li>
+			<li><strong>Hub</strong> — local Home Assistant vs cloud.</li>
+			<li><strong>Protocols</strong> — <a href={withBase('/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/')}>compatibility matrix</a>.</li>
+		</ul>
+	</section>
+	<div class="prose">
+		<h1>{copy.title}</h1>
+		<p>{copy.lead}</p>
+		<ol class="section-index-list">
+			{items.map((item) => (
+				<li><a href={withBase(item.href)}>{item.title}</a></li>
+			))}
+		</ol>
+	</div>
+	<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusion</h2><p>Open the section that matches your next purchase or install step.</p></section>
+	<section class="gt-faq">
+		<h2 id="gt-faq-title">FAQ</h2>
+		<details class="gt-fold gt-fold--faq"><summary>{faqSchema[0].question}</summary><p>{faqSchema[0].answer}</p></details>
+		<details class="gt-fold gt-fold--faq"><summary>{faqSchema[1].question}</summary><p>{faqSchema[1].answer}</p></details>
+		<details class="gt-fold gt-fold--faq"><summary>{faqSchema[2].question}</summary><p>{faqSchema[2].answer}</p></details>
+	</section>
+</DomotiqueToolLayout>
+
+<style>
+	.section-index-list { list-style: decimal; padding-left: 1.25rem; margin: 1.5rem 0; }
+	.section-index-list li { margin: 0.35rem 0; }
+</style>

@@ -4,6 +4,13 @@ title: "Smart-Home-Trends 2027: CES, mmWave, lokale KI und Energie ohne Abo"
 description: "Trends nach CES 2027: mmWave-Sensoren wie Aqara FP300, lokale KI, Energieüberwachung ohne SaaS-Abo. Matter 1.6, Thread und Home-Assistant-Projekte für ein…"
 updated: "28. Oktober 2026"
 ---
+<section class="gt-answer"><h2 id="cat-answer">30 seconds</h2><p>2027 trends: <strong>mmWave</strong> presence, <strong>local AI</strong> cameras, better energy entities in HA — without mandatory cloud subscriptions on Zigbee/Matter setups.</p><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="1200" height="800" loading="eager" decoding="async" /></section>
+<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>mmWave vs PIR?</summary><p>mmWave detects fine presence; PIR cheaper first sensor.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Subscriptions?</summary><p>Local HA + SD/NAS recording avoids camera cloud fees.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Hub choice?</summary><p>Use our compatibility matrix.</p></details>
+</section>
+
 
 <section class="re-dom-gear-2027">
 <h2>⚡ Empfohlenes Material & Angebote (Edition 2026–2027)</h2>

@@ -2,14 +2,31 @@
 layout: ../../layouts/EsPost.astro
 title: "Matatalab: nuestra opinión sobre la marca (Tale-Bot Pro probado)"
 description: "Matatalab Tale-Bot Pro: prueba en casa con un niño de 4 años, modo historia, disfraces, puntos fuertes, límites y garantía — resumen en español."
-updated: "2 de noviembre de 2026"
+updated: "19 de diciembre de 2026"
 shareTitle: "Matatalab Tale-Bot Pro — nuestra prueba"
 shareDescription: "Robot de programación sin pantalla de 3 a 5 años: prueba en familia, modo historia, disfraces frágiles y dónde comprar en Amazon.es."
+heroImage: "/images/products/tale-bot-pro-kit.webp"
+faqSchema:
+  - question: "¿A qué edad sirve el Tale-Bot Pro?"
+    answer: "La ficha indica 3 a 5 años; nuestra prueba a los 4 años fue autónoma en modo historia."
+  - question: "¿Hace falta tablet?"
+    answer: "No para el uso diario: botones y cartas en el robot."
+  - question: "¿Dónde comprarlo?"
+    answer: "Amazon.es vía /go/az-es-4edce84095/ — relevé 19/12/2026."
 ---
 
 <nav class="breadcrumb" aria-label="Miga de pan"><a href="/es/">Robots y tecnología</a> · <a href="/es/marcas/">Marcas</a> · Matatalab</nav>
 
-> **Respuesta rápida (noviembre de 2026)** — El **Tale-Bot Pro** es un excelente primer robot **sin pantalla** para **3 a 5 años**: nuestro hijo usó el modo historia solo durante sesiones largas. Trata los **disfraces** con cuidado; comprueba si la app de Android está disponible en tu región.
+<section class="gt-answer">
+<div class="gt-answer__body"><h2 id="cat-answer">La respuesta en 30 segundos</h2><p><strong>Matatalab</strong> (MatataStudio) ofrece robots <strong>sin pantalla</strong> para <strong>3–5 años</strong>. El <strong>Tale-Bot Pro</strong> destacó en nuestra prueba: voz clara, historias, uso autónomo — cuidado con los disfraces.</p></div>
+<figure class="gt-answer__media"><img src="/images/products/tale-bot-pro-kit.webp" alt="Tale-Bot Pro" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+<article class="product-box">
+<div class="product-badge">Matatalab</div><h3 class="product-title">Tale-Bot Pro</h3>
+<div class="product-stage"><a href="/go/az-es-4edce84095/"><img src="/images/products/tale-bot-pro-kit.webp" alt="Tale-Bot Pro" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<div class="product-price"><span class="product-price-date">19 de diciembre de 2026</span></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-es-4edce84095/" rel="nofollow sponsored noopener" target="_blank">Amazon.es</a></div>
+</article>
 
 Matatalab (la tienda oficial opera ahora como **MatataStudio**) fabrica robots de programación sin pantalla para niños pequeños. Probamos el **Tale-Bot Pro** en casa durante varios días con nuestro hijo de **4 años**. Aquí va el resumen en español; el diario del primer día sigue disponible en francés.
 
@@ -51,7 +68,14 @@ Tienda oficial MatataStudio (consultado el 2 de noviembre de 2026): garantía li
 <p>El Tale-Bot Pro es nuestra opción para un primer robot <strong>sin tablet</strong> de 3 a 5 años. Para programación por bloques desde 6–8 años, mira nuestra <a href="/es/mejor-robot-programable-para-ninos/">guía de robots programables</a>.</p>
 </aside>
 
-En Amazon.es: [Tale-Bot Pro](https://www.amazon.es/dp/B09LYTM5BC?tag=roboteducat07-21) (enlace de afiliado).
+En Amazon.es: [Tale-Bot Pro](/go/az-es-4edce84095/) — verificado el 19/12/2026.
+
+<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusión</h2><p>Mejor primer robot <strong>sin pantalla</strong> de 3 a 5 años — comprueba el precio del día.</p></section>
+<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>¿Edad?</summary><p>3–5 años en la ficha.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>¿Tablet?</summary><p>No obligatoria para el día a día.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>¿Enlace de compra?</summary><p><a href="/go/az-es-4edce84095/">Amazon.es</a>.</p></details>
+</section>
 
 ## Ver también
 

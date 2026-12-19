@@ -4,6 +4,17 @@ title: "Home Assistant 2026.10 (7 oct 2026): Matter, Reolink, Tuya local y bater
 description: "Home Assistant 2026.10 del 7 de octubre de 2026: correcciones Matter 1.6, integraciones Reolink y Tuya local, entidades de batería más estables. Hardware…"
 updated: "28 de octubre de 2026"
 ---
+<section class="gt-answer">
+<h2 id="cat-answer">30 seconds</h2>
+<p><strong>Home Assistant 2026.10</strong> improves Matter 1.6, local Reolink AI, Tuya Local and battery %. Snapshot before updating core and Zigbee add-ons.</p>
+<img src="/images/products/home-assistant-green.webp" alt="HA Green" width="1200" height="800" loading="eager" decoding="async" />
+</section>
+<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Update now?</summary><p>Yes if you use Matter, Reolink or Tuya Local.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Backup?</summary><p>Supervisor snapshot or /config copy mandatory.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Protocols?</summary><p><a href="/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/">Compatibility matrix</a>.</p></details>
+</section>
+
 
 <section class="re-dom-gear-2027">
 <h2>⚡ Material recomendado y ofertas (edición 2026–2027)</h2>

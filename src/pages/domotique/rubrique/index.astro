@@ -1,4 +1,77 @@
 ---
-import DomotiqueSectionIndexPage from '../../../components/DomotiqueSectionIndexPage.astro';
+import DomotiqueToolLayout from '../../../layouts/DomotiqueToolLayout.astro';
+import {
+	articlePathForSection,
+	buildSectionIndexItems,
+	hubPathForSection,
+	sectionCopy,
+} from '../../../data/domotiqueSectionIndexes.mjs';
+import { withBase } from '../../../lib/siteUrl';
+
+const lang = 'fr' as const;
+const section = 'rubrique' as const;
+const copy = sectionCopy(lang, section);
+const items = buildSectionIndexItems(section, lang);
+const articlePath = articlePathForSection(section, lang);
+const hubPath = hubPathForSection(lang, section);
+const pubDate = new Date('2026-10-24T00:00:00Z');
+const faqSchema = [
+	{ question: 'À quoi sert cet index rubriques ?', answer: 'Il liste les cinq rubriques domotique (débuter, Home Assistant, ESP32, guides d’achat, robots aspirateurs) avec liens vers les hubs détaillés.' },
+	{ question: 'Par où commencer en domotique ?', answer: 'Rubrique Débuter, puis une clé Zigbee si vous choisissez Home Assistant.' },
+	{ question: 'Où comparer les protocoles et hubs ?', answer: 'Matrice interactive /domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/.' },
+];
 ---
-<DomotiqueSectionIndexPage section="rubrique" lang="fr" />
+<DomotiqueToolLayout
+	title={copy.title}
+	description={copy.description}
+	lang="fr"
+	pubDate={pubDate}
+	articlePath={articlePath}
+	hubLabel="Domotique"
+	breadcrumbItems={[
+		{ name: 'Accueil', url: withBase('/') },
+		{ name: 'Domotique', url: withBase(hubPath) },
+		{ name: copy.title, url: withBase(articlePath) },
+	]}
+	contentProvidesH1={true}
+	guideTemplateStyle={true}
+	image="/images/blog-thumbnails/domotique-hub.png"
+	faqSchema={faqSchema}
+>
+	<section class="gt-answer">
+		<div class="gt-answer__body">
+			<h2 id="cat-answer">La réponse en 30 secondes</h2>
+			<p>Cinq <strong>rubriques</strong> pour parcourir la domotique du site : débuter, Home Assistant, ESP32, guides d’achat et robots aspirateurs. Ouvrez la section qui correspond à votre étape — chaque lien mène au hub détaillé.</p>
+		</div>
+		<figure class="gt-answer__media"><img src="/images/blog-thumbnails/domotique-hub.png" alt="Rubriques domotique" width="1200" height="800" loading="eager" decoding="async" /></figure>
+	</section>
+	<section class="gt-points">
+		<h2 id="gt-points-title">Les points à vérifier</h2>
+		<div class="gt-points__grid">
+			<div class="gt-point"><h3>Objectif</h3><p>Sécurité, confort, énergie : la rubrique change.</p></div>
+			<div class="gt-point"><h3>Box</h3><p>Home Assistant local vs cloud fabricant.</p></div>
+			<div class="gt-point"><h3>Protocole</h3><p>Zigbee pour capteurs — voir <a href={withBase('/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/')}>matrice compatibilité</a>.</p></div>
+		</div>
+	</section>
+	<div class="prose">
+		<h1>{copy.title}</h1>
+		<p>{copy.lead}</p>
+		<ol class="section-index-list">
+			{items.map((item) => (
+				<li><a href={withBase(item.href)}>{item.title}</a></li>
+			))}
+		</ol>
+	</div>
+	<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusion</h2><p>Commencez par <strong>Débuter</strong> si vous n’avez pas encore de serveur ; sinon ouvrez <strong>Home Assistant</strong> ou <strong>Guides d’achat</strong> selon votre liste de courses.</p></section>
+	<section class="gt-faq">
+		<h2 id="gt-faq-title">FAQ</h2>
+		<details class="gt-fold gt-fold--faq"><summary>Premier équipement ?</summary><p>Rubrique Débuter + dongle Zigbee comparé.</p></details>
+		<details class="gt-fold gt-fold--faq"><summary>Projets DIY ?</summary><p>ESP32 / ESPHome dans la rubrique dédiée.</p></details>
+		<details class="gt-fold gt-fold--faq"><summary>Aspirateur robot ?</summary><p>Rubrique robots aspirateurs — priorité LiDAR + Home Assistant.</p></details>
+	</section>
+</DomotiqueToolLayout>
+
+<style>
+	.section-index-list { list-style: decimal; padding-left: 1.25rem; margin: 1.5rem 0; }
+	.section-index-list li { margin: 0.35rem 0; }
+</style>
