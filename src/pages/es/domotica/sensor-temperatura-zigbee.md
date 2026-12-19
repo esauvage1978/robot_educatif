@@ -5,9 +5,47 @@ description: "SNZB-02D, Aqara T1 y más: precisión, pilas y emparejado ZHA. Tab
 updated: "2 de noviembre de 2026"
 shareTitle: "Sensor temperatura Zigbee — comparativa compra"
 shareDescription: "Elige SNZB-02D con pantalla o Aqara T1; tabla, ubicación y FAQ para Home Assistant."
+heroImage: "/images/products/sonoff-snzb-02d.webp"
+faqSchema:
+  - question: "¿Cuántos sensores Zigbee para 100 m²?"
+    answer: "Cuatro o cinco en las habitaciones calefactadas principales; no hace falta en WC ni trasteros."
+  - question: "¿Zigbee o sensor ESP32 casero?"
+    answer: "Zigbee usa pilas y se empareja en minutos con ZHA; ESP32 es más barato pero va con cable USB y YAML ESPHome."
+  - question: "¿±0,5 °C basta para la calefacción?"
+    answer: "Sí para un umbral de confort (p. ej. 19 °C). Para habitación de bebé o comparar estancias, mejor ±0,2 °C (SNZB-02D)."
 ---
 
 <nav class="breadcrumb" aria-label="Miga de pan"><a href="/es/domotica/">Domótica</a> · Sensor temperatura Zigbee</nav>
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p>Sensor Zigbee temperatura/humedad: nuestro favorito es el SONOFF SNZB-02D (LCD, ~2 años de pila); Aqara T1 si quieres presión o e-ink; Tuya TS0201 si buscas el precio mínimo sin pantalla.</p>
+</div><div class="ans-i"><img src="/images/products/sonoff-snzb-02d.webp" alt="SONOFF SNZB-02D con pantalla LCD" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Puntos a comprobar antes de comprar</h2>
+<p class="gt-section-intro">Antes de pedir sensores o montar automatizaciones de calefacción, estos tres checks evitan sorpresas.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Coordinador Zigbee</h3><p class="gt-point__text">Dongle USB con <strong>ZHA</strong> o <strong>Zigbee2MQTT</strong> ya activo en Home Assistant.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Ubicación</h3><p class="gt-point__text">Altura de pecho, lejos de radiador, sol directo y cocina activa.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Pila</h3><p class="gt-point__text">CR2450 o CR2032 — conviene tener repuesto (cambio anual o bianual).</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Nuestra elección en un vistazo</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>SONOFF</b></div>
+<div><h3 class="pname">SNZB-02D</h3></div>
+<div class="cmp-body">
+<a href="/go/az-es-41a9d730f0/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/sonoff-snzb-02d.webp" alt="SONOFF SNZB-02D" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Pantalla LCD temperatura y humedad</li><li>Precisión anunciada ±0,2 °C</li><li>Compatible ZHA y Zigbee2MQTT</li></ul><p><strong>−</strong></p><ul><li>Requiere coordinador Zigbee</li><li>No mide CO₂</li></ul><p><strong>Principal inconveniente:</strong> Sin coordinador Zigbee integrado: hay que comprar el dongle por separado si aún no lo tienes.</p></div>
+</div>
+<div class="cmp-foot"><span class="price sm"><b>~25–35 €</b></span><span class="when">Consultado el 19 de diciembre de 2026</span><a class="cta v" href="/go/az-es-41a9d730f0/" rel="sponsored nofollow noopener" target="_blank">Ver en Amazon</a></div>
+</article></div></div>
+</section>
 
 > **Respuesta rápida (noviembre 2026)** — Para la mayoría de hogares con **Home Assistant**, el **SONOFF SNZB-02D** equilibra **pantalla LCD**, precisión **±0,2 °C** y **~2 años** de pila CR2450. Si priorizas diseño o **HomeKit**, mira **Aqara T1**. Necesitas un **coordinador Zigbee** (dongle USB) con **ZHA** o **Zigbee2MQTT**.
 
@@ -186,3 +224,17 @@ Humedad confort **40–60 % RH** (OMS).
 *Enlaces Amazon.es tag roboteducat07-21. Selección documental, noviembre 2026.*
 
 [Todas las guías](/es/domotica/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Para la mayoría de hogares: <strong>SONOFF SNZB-02D</strong> (pantalla y precisión). <strong>Aqara T1</strong> si quieres presión atmosférica o e-ink.</p></div></article></div>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Cuántos sensores para 100 m²?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Cuatro o cinco habitaciones calefactadas; no hace falta en pasillos ni aseos.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Zigbee o ESP32 casero?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Zigbee = pilas y emparejado rápido; ESP32 = USB y más trabajo de configuración.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Basta ±0,5 °C para la calefacción?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sí para un termostato de confort; para un bebé o comparar estancias, mejor ±0,2 °C.</p></div></details>
+</div>
+</section>

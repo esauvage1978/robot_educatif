@@ -6,6 +6,13 @@ updated: "11. Dezember 2026"
 shareTitle: "MonkMakes Plant Monitor: Bodenfeuchte steigt beim Gießen von 21 % auf 100 %"
 shareDescription: "Wie der Plant Monitor seriell kommuniziert und was er im Topf eines Drachenbaums wirklich misst."
 heroImage: "/images/blog/plant-monitor-esp32/sonde-plant-monitor-dans-le-pot.webp"
+faqSchema:
+  - question: "Do I need a host board for the Plant Monitor?"
+    answer: "Yes — readings leave via UART to an ESP32, micro:bit or similar host."
+  - question: "Where to buy the Plant Monitor?"
+    answer: "MonkMakes sells through retailers on monkmakes.com/retailers; price depends on channel."
+  - question: "Is 100% soil moisture right after watering normal?"
+    answer: "Yes on a capacitive probe — watch how fast it drops to pick an alert threshold."
 ---
 
 import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
@@ -28,12 +35,11 @@ export const Fig = ({ n, alt, cap }) => (
 
 Nach dem [Auspacken der MonkMakes-Module](/de/monkmakes-plant-monitor-auspacken/) folgt der Test: Ich habe den **Plant Monitor** in den Topf meines Drachenbaums im Büro gesteckt, um zu wissen, wann er Wasser braucht. So kommuniziert er, und das hat er am 11. Dezember 2026 gemessen.
 
-<section class="gt-answer">
-<div class="gt-answer__body">
-<h2 id="die-antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
-<p>Der Plant Monitor misst drei Werte: Bodenfeuchte (0 bis 100 %), Luftfeuchte und Temperatur. Er antwortet auf Ein-Buchstaben-Befehle über eine serielle Verbindung mit 9600 Baud; der Befehl j liefert alle drei Werte als JSON. In meinem Drachenbaum stieg die Bodenfeuchte von 21-22 % vor dem Gießen auf 100 % direkt danach: Die Sonde reagiert deutlich. Temperatur und Luftfeuchte werden direkt über dem Topf gemessen.</p>
-</div>
-<figure class="gt-answer__media"><img src="/images/blog/plant-monitor-esp32/sonde-plant-monitor-dans-le-pot.webp" alt="Sonde des Plant Monitor im Topf des Drachenbaums" width="1200" height="900" /></figure>
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p>Der Plant Monitor misst Bodenfeuchte, Luftfeuchte und Temperatur per UART (j = JSON). In meinem Drachenbaum: 21–22 % vor dem Gießen, 100 % direkt danach — die Sonde reagiert klar.</p>
+</div><div class="ans-i"><img src="/images/blog/plant-monitor-esp32/sonde-plant-monitor-dans-le-pot.webp" alt="Plant Monitor" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 ## Wo die Sonde hingehört
@@ -84,6 +90,28 @@ Um die Messwerte auf meinem **Homey Pro** zu erhalten, habe ich den Plant Monito
 - [Das Auspacken der drei MonkMakes-Module](/de/monkmakes-plant-monitor-auspacken/), darunter der Plant Monitor.
 - [Erste Schritte mit einem ESP32 unter ESPHome, verbunden mit dem Homey Pro](/de/esp32-esphome-homey-pro-erste-schritte/), mit der vollständigen Konfiguration.
 - [Heatzy Pilote Pro im Test](/de/smart-home/heatzy-pilote-pro-test-steuerdraht-homey/), später mit der Temperatur des Sensors gesteuert.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Der Plant Monitor liefert klare UART-Werte und reagiert stark aufs Gießen — der Nutzen kommt mit ESP32/ESPHome oder Homey und einem passenden Schwellenwert.</p></div></article></div>
+</section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">FAQ</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Brauche ich eine Master-Karte?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Ja — Messwerte gehen per UART zu ESP32, micro:bit oder ähnlich.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Wo kaufe ich den Plant Monitor?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Über Händler auf monkmakes.com/retailers.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Sind 100 % Bodenfeuchte nach dem Gießen normal?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Ja — beobachten Sie den Rückgang für den Alarm-Schwellenwert.</p></div>
+</details>
+</div>
+</section>
 
 <p style={{ fontSize: "0.9rem", opacity: 0.85 }}>Quellen: <a href="https://monkmakes.com/pmon">Produktseite Plant Monitor</a> und <a href="https://monkmakes.com/downloads/datasheet_plant_monitor.pdf">Datenblatt</a> (MonkMakes).</p>
 

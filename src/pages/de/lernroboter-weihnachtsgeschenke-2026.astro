@@ -3,18 +3,110 @@ import DePost from '../../layouts/DePost.astro';
 import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
 import ComparisonTable from '../../components/ComparisonTable.astro';
 import { NOEL_COMPARISON } from '../../data/noelGuideI18n.mjs';
-import { productAmazonUrl } from '../../lib/guideAffiliateProducts.mjs';
 import NoelFetesGiftMatrix from '../../components/NoelFetesGiftMatrix.astro';
+import { productAffiliateHref } from '../../lib/productGoUrl.mjs';
+import { amazonListingUrl } from '../../lib/amazonMarket.mjs';
+import { withBase } from '../../lib/siteUrl';
 
 const title = 'Lernroboter zu Weihnachten 2026: Geschenk-Tipps nach Alter';
 const description =
 	'Weihnachtsguide 2026 für programmierbare Roboter: mBot, mBot2, ELEGOO Penguin Bot und Raspberry Pi 5 mit Amazon.de-Preisen, Fotos und Altersempfehlungen für Eltern.';
-const updated = '6. November 2026';
+const updated = '17. November 2026';
+const heroImage = '/images/models/makeblock-mbot2.webp';
+const faqSchema = [
+	{
+		question: 'Scratch oder Python zuerst?',
+		answer: 'Scratch-Blöcke bis etwa 10–11 Jahre, danach Python auf mBot2. Siehe mBlock-5-Anleitung auf dieser Website.',
+	},
+	{
+		question: 'Nutzen Schulen diese Roboter?',
+		answer: 'Ja — mBot in vielen MINT-AGs. Mit der Lehrkraft abstimmen, bevor Sie ein zweites Ökosystem kaufen.',
+	},
+	{
+		question: 'Sind Tabellenpreise garantiert?',
+		answer: 'Nein — Amazon-Preise ändern sich. Immer die Verkäuferseite am Kauftag prüfen.',
+	},
+];
 const cmp = NOEL_COMPARISON.de;
+
+function goDe(key: string) {
+	const href = productAffiliateHref({
+		productId: key,
+		market: 'de',
+		fallbackHref: amazonListingUrl({ query: key, market: 'de' }),
+	});
+	return href.startsWith('/') ? withBase(href) : href;
+}
 ---
 
-<DePost title={title} description={description} updated={updated}>
+<DePost title={title} description={description} updated={updated} heroImage={heroImage} faqSchema={faqSchema}>
 	<AffiliateDisclosure locale="de" />
+
+	<section class="gt-answer">
+		<div class="gt-answer__body">
+			<h2 id="antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+			<p>
+				Zu Weihnachten 2026: <strong>7–9 Jahre</strong> oft <strong>mBot</strong>; <strong>10–13</strong>{' '}
+				<strong>mBot2</strong>; Teens <strong>ELEGOO Penguin</strong> oder <strong>Raspberry Pi 5</strong> — Preise auf{' '}
+				<strong>Amazon.de</strong> am Kauftag prüfen.
+			</p>
+		</div>
+		<figure class="gt-answer__media">
+			<img
+				src="/images/illustrations/noel-robot-sapin.webp"
+				alt="Lernroboter als Weihnachtsgeschenk"
+				width="1200"
+				height="675"
+				loading="eager"
+				decoding="async"
+			/>
+		</figure>
+	</section>
+
+	<section class="gt-points">
+		<h2 id="kaufkriterien">Was vor dem Kauf prüfen</h2>
+		<div class="gt-points__grid">
+			<div class="gt-point">
+				<h3>Alter und PC</h3>
+				<p>mBlock braucht Windows/macOS/Chromebook — vor dem 24. installieren.</p>
+			</div>
+			<div class="gt-point">
+				<h3>Lieferung</h3>
+				<p>Dezember-Lieferfristen auf Amazon.de früh prüfen.</p>
+			</div>
+			<div class="gt-point">
+				<h3>Budget gesamt</h3>
+				<p>Akkus, USB-Kabel und Erwachsenenzeit für Setup einplanen.</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+		<div class="rx">
+			<div class="cmp rx-one">
+				<article class="cmp-c v">
+					<div class="brand">
+						<b>Makeblock</b> · mBot
+					</div>
+					<div>
+						<span class="pname">Sicherer Weihnachtseinstieg</span>
+					</div>
+					<div class="cmp-body">
+						<a href={goDe('mbot')} target="_blank" rel="sponsored nofollow noopener">
+							<img src="/images/products/mbot.webp" alt="Makeblock mBot" width="300" height="300" loading="lazy" decoding="async" data-nozoom />
+						</a>
+					</div>
+					<div class="cmp-foot">
+						<a class="cta v" href={goDe('mbot')} data-go="amazon" target="_blank" rel="sponsored nofollow noopener">
+							<span>mBot auf Amazon.de</span>
+						</a>
+					</div>
+					<p class="when rx-affl">Partnerlink</p>
+				</article>
+			</div>
+		</div>
+	</section>
 
 	<nav class="breadcrumb" aria-label="Brotkrumen">
 		<a href="/de/">Start</a> · <a href="/de/kaufberater/">Kaufberater</a> · <a href="/de/bester-programmierbarer-roboter-fuer-kinder/">Programmierroboter</a> · Weihnachtsgeschenke
@@ -24,6 +116,14 @@ const cmp = NOEL_COMPARISON.de;
 		Alle Ratgeber finden Sie im <a href="/de/kaufberater/">Kaufberater-Hub</a> — diese Weihnachtsausgabe 2026 konzentriert sich auf Amazon.de und typische Geschenke ab 8 Jahren.
 	</p>
 
+	<div class="tableau empile">
+		<table>
+			<caption class="sr-only">Preisüberblick Weihnachtsgeschenke</caption>
+			<tbody>
+				<tr><td><span class="td-val">Detailvergleich in der folgenden Tabelle (mBot, mBot2, Penguin, Pi 5).</span></td></tr>
+			</tbody>
+		</table>
+	</div>
 	<ComparisonTable market="de" locale="de" title={cmp.title} products={cmp.products} />
 
 	<NoelFetesGiftMatrix market="de" locale="de" />
@@ -62,10 +162,10 @@ const cmp = NOEL_COMPARISON.de;
 	/>
 	<p>
 		Physische Tasten (
-		<a href={productAmazonUrl('bee-bot', 'de')} target="_blank" rel="sponsored nofollow noopener">Code &amp; Go Robot Mouse</a>,{' '}
-		<a href={productAmazonUrl('tale-bot-pro', 'de')} target="_blank" rel="sponsored nofollow noopener">Matatalab Tale-Bot Pro</a>
+		<a href={goDe('code-and-go-souris')} target="_blank" rel="sponsored nofollow noopener">Code &amp; Go Robot Mouse</a>,{' '}
+		<a href={goDe('tale-bot-pro')} target="_blank" rel="sponsored nofollow noopener">Matatalab Tale-Bot Pro</a>
 		) statt reiner Fernsteuerung. Vermeiden Sie „Roboter“, die nur fahren, aber nicht
-		programmierbar sind. In Kitas und Grundschulen sind oft <strong><a href={productAmazonUrl('bee-bot', 'de')} target="_blank" rel="sponsored nofollow noopener">Bodenroboter zum Programmieren</a></strong> aus Leihpools der Stadt verfügbar — fragen Sie
+		programmierbar sind. In Kitas und Grundschulen sind oft <strong><a href={goDe('code-and-go-souris')} target="_blank" rel="sponsored nofollow noopener">Bodenroboter zum Programmieren</a></strong> aus Leihpools der Stadt verfügbar — fragen Sie
 		erst die Erzieherin, bevor Sie ein zweites Modell kaufen. Mehr:{' '}
 		<a href="/de/bester-programmierbarer-roboter-fuer-kinder/">Roboter nach Alter</a>.
 	</p>
@@ -80,7 +180,7 @@ const cmp = NOEL_COMPARISON.de;
 	/>
 	<p>
 		In dieser Altersstufe sind <strong>15–30 Minuten Montage</strong> realistisch; Kinder verstehen „wenn Hindernis, dann drehen“.
-		Der <a href={productAmazonUrl('mbot', 'de')} target="_blank" rel="sponsored nofollow noopener"><strong>Makeblock mBot</strong></a> ist in deutschen Schulen, <strong>Schul-AGs (Arbeitsgemeinschaften)</strong> und
+		Der <a href={goDe('mbot')} target="_blank" rel="sponsored nofollow noopener"><strong>Makeblock mBot</strong></a> ist in deutschen Schulen, <strong>Schul-AGs (Arbeitsgemeinschaften)</strong> und
 		Ferien-Workshops verbreitet: große Lehrer-Community,{' '}
 		<a href="/de/mblock-5-installieren-windows/">mBlock 5 unter Windows</a>, Linienfolger und Ultraschall inklusive. Zum Stand unseres
 		Feeds liegt der mBot oft um <strong>90 €</strong>; Aktionen vor Weihnachten sind üblich — deshalb immer die Tabellenpreise mit der
@@ -96,7 +196,7 @@ const cmp = NOEL_COMPARISON.de;
 		products={[{ id: 'mbot2', badge: 'Scratch, dann Python' }]}
 	/>
 	<p>
-		<strong><a href={productAmazonUrl('mbot2', 'de')} target="_blank" rel="sponsored nofollow noopener">mBot2</a></strong> mit CyberPi (Display, WLAN, Mikrofon) bietet Python neben Scratch — sinnvoll, wenn Blöcke zu leicht
+		<strong><a href={goDe('mbot2')} target="_blank" rel="sponsored nofollow noopener">mBot2</a></strong> mit CyberPi (Display, WLAN, Mikrofon) bietet Python neben Scratch — sinnvoll, wenn Blöcke zu leicht
 		wirken, Arduino-Löten aber noch zu früh ist. Details: <a href="/de/mbot-vs-mbot2/">mBot vs mBot2</a>. Der mBot2 lag zuletzt
 		bei etwa <strong>159 €</strong> auf Amazon.de; Bundles mit Zubehör können höher liegen.
 	</p>
@@ -113,8 +213,8 @@ const cmp = NOEL_COMPARISON.de;
 		]}
 	/>
 	<p>
-		Jugendliche mit <strong>Text-Code-Wunsch</strong> greifen oft zum <strong><a href={productAmazonUrl('elegoo-penguin', 'de')} target="_blank" rel="sponsored nofollow noopener">ELEGOO Penguin Bot</a></strong> (Zweibeiner, Arduino C,
-		oft unter <strong>70 €</strong>) oder zum <strong><a href={productAmazonUrl('raspberry-pi-5-8gb', 'de')} target="_blank" rel="sponsored nofollow noopener">Raspberry Pi 5 (8 GB)</a></strong> für Linux, Kameras und Robot-HATs — siehe{' '}
+		Jugendliche mit <strong>Text-Code-Wunsch</strong> greifen oft zum <strong><a href={goDe('elegoo-penguin')} target="_blank" rel="sponsored nofollow noopener">ELEGOO Penguin Bot</a></strong> (Zweibeiner, Arduino C,
+		oft unter <strong>70 €</strong>) oder zum <strong><a href={goDe('raspberry-pi-5-8gb')} target="_blank" rel="sponsored nofollow noopener">Raspberry Pi 5 (8 GB)</a></strong> für Linux, Kameras und Robot-HATs — siehe{' '}
 		<a href="/de/raspberry-pi-5-welcher-ram/">RAM-Vergleich Pi 5</a>. Planen Sie Netzteil (offizielles 27 W), Gehäuse und microSD
 		extra ein.
 	</p>
@@ -179,7 +279,7 @@ const cmp = NOEL_COMPARISON.de;
 		<li>Akkus laden — Heiligabend ohne Strom frustriert.</li>
 	</ol>
 
-	<h2>FAQ</h2>
+	<h2 id="faq">FAQ</h2>
 	<h3>Sind die Tabellenpreise garantiert?</h3>
 	<p>
 		Nein — Amazon.de ändert Preise stündlich. Die Tabelle zeigt unseren letzten API-Check; immer die Produktseite bestätigen.

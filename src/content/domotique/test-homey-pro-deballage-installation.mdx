@@ -8,6 +8,13 @@ heroImage: "/images/domotique/homey/homey-pro-boite.webp"
 products: ["homey-pro-2026", "homey-pro-ethernet-adapter"]
 priority: 2
 articleTheme: refonte
+faqSchema:
+  - question: "Faut-il l’adaptateur Ethernet ?"
+    answer: "Seulement pour du filaire sur le grand Homey Pro ; le Wi‑Fi suffit pour démarrer."
+  - question: "Pourquoi le Wi‑Fi peut échouer ?"
+    answer: "Certains routeurs (ex. Freebox) ont refusé le mot de passe jusqu’à repasser en WPA2 — redémarrer aide."
+  - question: "Combien de temps pour installer ?"
+    answer: "Comptez environ une heure : compte, réseau et première maison dans l’app."
 ---
 
 import ProductBox from '../../components/ProductBox.astro';
@@ -32,15 +39,6 @@ export const Photo = ({src, alt, caption, portrait}) => (
 );
 
 *Test commencé le 3 novembre 2026.*
-
-<QuickAnswer
-  lang="fr"
-  imageSrc="/images/domotique/homey/homey-pro-contenu-adaptateur-ethernet.webp"
-  imageAlt="Homey Pro posé à côté de l'adaptateur Ethernet, de l'alimentation et de la notice"
->
-<p>Je m'appelle Emmanuel. J'utilise déjà Home Assistant sur un Raspberry Pi. Cette <strong>partie 1</strong> documente le déballage et l'installation du <strong>Homey Pro</strong> d'Athom : hub qui centralise Zigbee, Matter, Thread, Z-Wave, Wi-Fi, Bluetooth, 433 MHz et infrarouge. La motorisation de la porte de garage a sa propre page : <a href="/domotique/porte-garage-connectee-nodon-homey/">porte de garage connectée avec NodOn et Homey</a>. Rubrique : <a href="/domotique/rubrique/debuter/">Débuter en domotique</a> · <a href="/domotique/">hub domotique</a>.</p>
-<p>Contrairement au <a href="/domotique/test-homey-pro-mini-deballage-installation/">Homey Pro mini</a>, le grand modèle n'a pas de prise réseau : l'adaptateur Ethernet s'achète à part.</p>
-</QuickAnswer>
 
 <div class="re-review-grid">
 
@@ -98,6 +96,44 @@ export const Photo = ({src, alt, caption, portrait}) => (
 <Photo portrait src="/images/domotique/homey/homey-pro-alimentation-boite.webp" alt="Compartiment du carton avec le chargeur secteur et le câble d'alimentation enroulé" caption="Alimentation et câble, sous le boîtier." />
 
 </div>
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Partie 1 du test Homey Pro : dans la boîte, hub, alimentation et notice — pas de RJ45 intégré, dongle Ethernet en option. J’ai branché le Wi‑Fi après un souci de mot de passe sur ma Freebox.</p>
+</div><div class="ans-i"><img src="/images/domotique/homey/homey-pro-boite.webp" alt="Homey" width="900" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant d'acheter</h2>
+<p class="gt-section-intro">Avant de commander ou de brancher le kit testé ici, ces trois contrôles évitent les mauvaises surprises.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Réseau</h3><p class="gt-point__text">Wi‑Fi 2,4/5 GHz ou câble via adaptateur USB‑C officiel seulement.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">RJ45</h3><p class="gt-point__text">Le grand Homey Pro n’a pas de port réseau intégré : l’adaptateur Ethernet est en option.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Compte</h3><p class="gt-point__text">Prévoir un compte Athom et ~1 h pour la première maison dans l’app.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Le produit testé en un coup d'œil</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Athom</b></div>
+<div><h3 class="pname">Homey Pro</h3></div>
+<div class="cmp-body">
+<a href="https://homey.app/fr-fr/homey-pro/" rel="noopener" target="_blank"><img src="/images/domotique/homey/homey-pro-boite.webp" alt="Homey Pro hub" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Zigbee, Matter, Thread, Z-Wave et plus</li><li>Automatisations locales</li><li>App claire pour la maison</li></ul><p><strong>−</strong></p><ul><li>Pas de RJ45 sans accessoire</li><li>Prix élevé</li><li>Wi‑Fi parfois capricieux selon box</li></ul><p><strong>Principal défaut :</strong> Sans adaptateur officiel, seul le Wi‑Fi relie la box au réseau.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>449 €</b></span><span class="when">Relevé le 7 novembre 2026</span><a class="cta v" href="https://homey.app/fr-fr/homey-pro/" rel="noopener" target="_blank">Voir chez le fabricant</a> </div>
+</article><article class="cmp-c v">
+<div class="brand"><b>Athom</b></div>
+<div><h3 class="pname">Homey Pro Ethernet Adapter</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-48566bb962/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/domotique/homey/homey-pro-mini-adaptateur.webp" alt="Homey Ethernet adapter" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>USB‑C vers RJ45 officiel</li><li>HOMEY-ETH-01</li></ul><p><strong>−</strong></p><ul><li>Absent de la boîte du Pro</li><li>Inutile sur le mini</li></ul><p><strong>Principal défaut :</strong> À acheter en plus si vous voulez du filaire sur le grand modèle.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>29,00 €</b></span><span class="when">Relevé le 7 novembre 2026</span><a class="cta v" href="/go/az-fr-48566bb962/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a> </div>
+</article></div></div>
+</section>
+
+
 
 <Photo src="/images/domotique/homey/homey-pro-contenu-adaptateur-ethernet.webp" alt="Homey Pro branché sur l'adaptateur Ethernet, à côté de la boîte, du guide et de l'alimentation" caption="Boîtier relié à l'adaptateur Ethernet, avec l'alimentation et la notice." />
 
@@ -237,3 +273,24 @@ Le mini embarque déjà l’Ethernet. Le grand modèle est plus puissant, mais l
 - [Matter, Thread, Zigbee : quel protocole en 2027](/domotique/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027/)
 
 Rubrique générale : [domotique](/domotique/).
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Partie 1 validée : le Homey Pro est en service ; retenez surtout le choix Wi‑Fi/Ethernet et le prix du dongle officiel si vous voulez du filaire.</p></div></article></div>
+</section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Faut-il l’adaptateur Ethernet ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Seulement pour du filaire sur le grand Homey Pro ; le Wi‑Fi suffit pour démarrer.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Pourquoi le Wi‑Fi peut échouer ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Certains routeurs (ex. Freebox) ont refusé le mot de passe jusqu’à repasser en WPA2 — redémarrer aide.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Combien de temps pour installer ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Comptez environ une heure : compte, réseau et première maison dans l’app.</p></div>
+</details>
+</div>
+</section>

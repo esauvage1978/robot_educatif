@@ -2,14 +2,49 @@
 layout: ../../../layouts/EnPost.astro
 title: "Best Zigbee dongle for Home Assistant (2026): compared"
 description: "SONOFF ZBDongle-E, Home Assistant Connect ZBT-2, SONOFF Dongle Lite MG21 or ConBee II? Chips, Thread support, ZHA and Zigbee2MQTT compatibility compared."
+heroImage: "/images/products/sonoff-zbdongle-e.webp"
 updated: "4 December 2026"
+schemaUpdated: "2026-12-04"
+faqSchema:
+  - question: "Does any dongle work in the UK and the US?"
+    answer: "Yes. Zigbee 3.0 uses 2.4 GHz globally. What changes is the shop, plug type for mains-powered repeaters, and Amazon marketplace."
+  - question: "ZHA or Zigbee2MQTT for a first home?"
+    answer: "Start with ZHA if you only use Home Assistant. Pick Zigbee2MQTT when you need exotic devices or MQTT logging."
+  - question: "Do I need Thread on the coordinator?"
+    answer: "Not in 2026 for Zigbee-only homes. ZBT-2 is future-proof if you plan Thread border routing on the same stick later."
+  - question: "Should I use a USB extension with the dongle?"
+    answer: "Yes. A short USB extension away from the computer and Wi-Fi router cuts 2.4 GHz interference."
 ---
 
 On **robot-educatif.info**, we compare Zigbee USB coordinators for readers running **Home Assistant** in the UK or the US. To control Zigbee devices, you need a **coordinator**: a USB stick with a 2.4 GHz radio. The table uses manufacturer specs; real range depends on walls and mesh repeaters.
 
 Partner links (`/go/`) may earn a commission at no extra cost. Check stock before checkout.
 
-![SONOFF ZBDongle-E Zigbee USB coordinator for Home Assistant](/images/products/sonoff-zbdongle-e.webp)
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>For most homes, buy the <strong>SONOFF ZBDongle-E</strong> (external antenna, MG21, works in <strong>ZHA</strong> and <strong>Zigbee2MQTT</strong>). Pick <strong>Home Assistant Connect ZBT-2</strong> if you want official Nabu Casa hardware and optional <strong>Thread</strong> firmware. Use a <strong>USB extension</strong> away from USB 3 noise.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/sonoff-zbdongle-e.webp" alt="SONOFF ZBDongle-E Zigbee USB coordinator" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points-to-check">What to check before you buy</h2>
+<div class="gt-points__grid">
+<div class="gt-point">
+<h3>Integration</h3>
+<p>Choose <strong>ZHA</strong> for simplicity or <strong>Zigbee2MQTT</strong> for device breadth — both work with the sticks in our table.</p>
+</div>
+<div class="gt-point">
+<h3>Mesh repeaters</h3>
+<p>Plan two <strong>mains-powered</strong> Zigbee plugs early — range beats antenna marketing.</p>
+</div>
+<div class="gt-point">
+<h3>Thread later</h3>
+<p>Only <strong>ZBT-2</strong> is Thread-ready among these picks; Zigbee-only homes do not need it in 2026.</p>
+</div>
+</div>
+</section>
 
 <div class="article-toc" role="navigation" aria-label="On this page">
 <p class="article-toc-title">On this page</p>
@@ -76,6 +111,42 @@ Partner links (`/go/`) may earn a commission at no extra cost. Check stock befor
 
 Official pages: [SONOFF ZBDongle-E](https://sonoff.tech/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e), [Home Assistant Connect ZBT-2](https://www.home-assistant.io/connect/zbt-2/), [ConBee II](https://phoscon.de/en/conbee2). The price is on the shop page of the chosen country.
 
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
+<article class="cmp-c v">
+<div class="brand"><b>SONOFF</b> · ZBDongle-E</div>
+<div><h3 class="pname">ZBDongle-E</h3></div>
+<div class="cmp-body">
+<img src="/images/products/sonoff-zbdongle-e.webp" alt="SONOFF ZBDongle-E" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat">
+<div><h5><span>For who?</span></h5><p>Most Home Assistant users who want the best-documented Zigbee stick.</p></div>
+<div><h5><span>Strengths</span></h5><ul class="checks"><li>External antenna</li><li>ZHA + Z2M</li><li>MG21 chip</li></ul></div>
+<div><h5><span>Downside</span></h5><p>Zigbee firmware only by default.</p></div>
+<div><h5><span>Main flaw</span></h5><p>Still needs a USB extension in noisy PC setups.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-us-bc91ba396f/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See on Amazon.com</span></a>
+</div>
+<p class="when rx-affl">Affiliate link</p>
+</article>
+<article class="cmp-c">
+<div class="brand"><b>Home Assistant</b> · Connect ZBT-2</div>
+<div><h3 class="pname">Connect ZBT-2</h3></div>
+<div class="cmp-body">
+<img src="/images/products/sonoff-zbdongle-e.webp" alt="Home Assistant Connect ZBT-2 — use official product image on seller page" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat">
+<div><h5><span>For who?</span></h5><p>Buyers who want official hardware and optional Thread firmware.</p></div>
+<div><h5><span>Strengths</span></h5><ul class="checks"><li>MG24 chip</li><li>Optimised case</li><li>Nabu Casa support</li></ul></div>
+<div><h5><span>Downside</span></h5><p>Internal antenna; often pricier than SONOFF.</p></div>
+<div><h5><span>Main flaw</span></h5><p>No US /go/ slug in our product map — buy from official resellers.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="https://www.home-assistant.io/connect/zbt-2/" rel="noopener" target="_blank"><span>Official ZBT-2 page</span></a>
+</div>
+</article>
+</div></div>
+
 ## 2. ZHA or Zigbee2MQTT? {#zha}
 
 - **ZHA** is built into Home Assistant: the simplest route for beginners.
@@ -93,8 +164,8 @@ All four dongles above work with both.
 
 | Model | UK | US |
 |---|---|---|
-| SONOFF ZBDongle-E | <a href="https://www.amazon.com/dp/B0B6P22YJC?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Amazon.com</a> | <a href="/go/az-us-1d41f4ef62/" rel="sponsored nofollow noopener">Amazon.com</a> |
-| Home Assistant Green (hub + Zigbee path) | <a href="https://www.amazon.com/dp/B0B6P22YJC?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Home Assistant hardware (UK)</a> | <a href="/go/az-us-8ba6d0fd8d/" rel="sponsored nofollow noopener">Home Assistant Green search</a> |
+| SONOFF ZBDongle-E | <a href="/go/az-gb-2c98d1dd3f/" rel="sponsored nofollow noopener">Amazon.co.uk</a> | <a href="/go/az-us-bc91ba396f/" rel="sponsored nofollow noopener">Amazon.com</a> |
+| Home Assistant Green (hub) | <a href="/go/az-gb-57c3a0468e/" rel="sponsored nofollow noopener">Amazon.co.uk</a> | <a href="/go/az-us-7004ee669b/" rel="sponsored nofollow noopener">Amazon.com</a> |
 
 Official pages remain the reference for firmware: [SONOFF ZBDongle-E](https://sonoff.tech/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e), [Home Assistant Connect ZBT-2](https://www.home-assistant.io/connect/zbt-2/).
 
@@ -102,7 +173,27 @@ Cross-read: [compatibility matrix](/en/smart-home/compatibility-matrix-home-assi
 
 Choosing a hub? See [Home Assistant Green vs Raspberry Pi 5](/en/smart-home/home-assistant-green-vs-raspberry-pi-5/).
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<div class="rx"><div class="cmp rx-one">
+<article class="cmp-c v">
+<div class="brand"><b>SONOFF</b> · ZBDongle-E</div>
+<div><span class="pname">ZBDongle-E for most Zigbee-only homes</span></div>
+<div class="cmp-body">
+<a href="/go/az-us-bc91ba396f/" target="_blank" rel="sponsored nofollow noopener"><img src="/images/products/sonoff-zbdongle-e.webp" alt="SONOFF ZBDongle-E" width="300" height="300" loading="lazy" decoding="async" data-nozoom></a>
+<div class="feat">
+<div><h5><span>Why we pick it</span></h5><p>External antenna, broad docs and both integrations. Move to <strong>ZBT-2</strong> only when <strong>Thread</strong> on the same coordinator is part of your roadmap.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-us-bc91ba396f/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See ZBDongle-E on Amazon.com</span></a>
+</div>
+<p class="when rx-affl">Affiliate link</p>
+</article>
+</div></div>
+</section>
+
+<h2 id="faq">FAQ</h2>
 
 ### Does any dongle work in the UK and the US?
 

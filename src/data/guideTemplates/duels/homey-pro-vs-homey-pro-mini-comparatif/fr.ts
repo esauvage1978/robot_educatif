@@ -1,0 +1,81 @@
+import type { GuideTemplate } from '../../types';
+
+export const homeyProVsMiniFr: GuideTemplate = {
+	breadcrumb: [
+		{ label: 'Accueil', href: '/' },
+		{ label: 'Domotique', href: '/domotique/' },
+		{ label: 'Homey Pro vs mini' },
+	],
+	h1: 'Homey Pro 2026 vs Homey Pro mini : quelle box Athom pour votre logement ?',
+	lede:
+		"La Homey Pro 2026 (B0G1ZJHG9Y) reste la référence multiprotocole Athom ; la Homey Pro mini (B0G1ZKHX1W) compresse Zigbee, Thread et Wi-Fi dans un format salon. Ce duel compare radios, prix et cas d’usage pour éviter d’acheter trop — ou pas assez — de hub.",
+	authorRole: 'Teste la domotique à la maison, en famille',
+	illustration: {
+		src: '/images/models/homey-pro-2026.webp',
+		srcSmall: '/images/models/homey-mini.webp',
+		width: 1200,
+		height: 800,
+		alt: 'Homey Pro 2026 et Homey Pro mini côte à côte.',
+	},
+	answer: {
+		title: 'La réponse en 30 secondes',
+		html:
+			"<strong>Choisissez Homey Pro 2026</strong> si vous avez besoin de <strong>Z-Wave</strong>, de <strong>433 MHz / infrarouge</strong>, de <strong>plus d’appareils</strong> et de <strong>Flows complexes</strong> sur une grande maison. <strong>Choisissez Homey Pro mini</strong> si votre installation reste surtout en <strong>Zigbee / Matter / Wi-Fi</strong>, que vous voulez un <strong>format discret</strong> et un <strong>budget plus bas</strong> sans radios rares.",
+		ctaLabel: 'Comparer les modèles',
+		ctaHref: '#modeles',
+		ctaProductLabel: 'Voir Homey Pro mini',
+		ctaProductHref: '/go/az-fr-0c5f2e9151/',
+	},
+	pointsTitle: 'Les 4 points à vérifier',
+	pointsIntro: 'Avant de prendre la grande ou la petite box, validez ces quatre critères.',
+	points: [
+		{ icon: 'puzzle', title: 'Protocoles déjà en maison', text: 'Capteurs <strong>Z-Wave</strong> ou volets <strong>RTS 433 MHz</strong> ? Seule la <strong>grande Pro</strong> couvre tout l’éventail Athom.' },
+		{ icon: 'clock', title: 'Taille du parc', text: 'Au-delà de quelques dizaines d’appareils et scènes lourdes, la Pro 2026 garde plus de marge.' },
+		{ icon: 'shield', title: 'Ethernet', text: 'La grande Pro nécessite souvent l’<strong>adaptateur Ethernet en option</strong> ; le mini intègre <strong>Wi-Fi</strong> pour un emplacement flexible.' },
+		{ icon: 'family', title: 'Évolutivité', text: 'Si vous hésitez entre HA et Homey, lisez d’abord <a href="/domotique/home-assistant-vs-homey-pro-comparatif/">Home Assistant vs Homey Pro</a>.' },
+	],
+	productsTitle: 'Homey Pro et mini en fiche',
+	productsIntro: 'ASIN Amazon.fr utilisés sur ce site (Homey Pro 2026 et mini).',
+	products: [
+		{
+			id: 'homey-pro-2026',
+			name: 'Homey Pro (2026)',
+			kicker: 'Athom · hub complet',
+			asin: 'B0G1ZJHG9Y',
+			image: '/images/models/homey-pro-2026.webp',
+			imageAlt: 'Homey Pro 2026',
+			imageWidth: 800,
+			imageHeight: 600,
+			forWho: 'Maisons déjà mixtes Z-Wave, Zigbee, IR et Matter qui veulent une seule appli Athom.',
+			strengths: 'Flows, Advanced Flows, large couverture radio, intégrations cloud et locales.',
+			toKnow: 'Prix et encombrement supérieurs au mini ; adaptateur Ethernet souvent à prévoir.',
+		},
+		{
+			id: 'homey-pro-mini',
+			name: 'Homey Pro mini',
+			kicker: 'Athom · format compact',
+			asin: 'B0G1ZKHX1W',
+			image: '/images/models/homey-mini.webp',
+			imageAlt: 'Homey Pro mini',
+			imageWidth: 800,
+			imageHeight: 600,
+			forWho: 'Appartements et petites maisons surtout Zigbee/Matter sans parc Z-Wave historique.',
+			strengths: 'Discret, plus abordable, mêmes Flows de base pour automatiser lumières et capteurs.',
+			toKnow: 'Pas de Z-Wave ni 433 MHz intégrés : mauvais choix si vous avez déjà ces modules.',
+		},
+	],
+	faqTitle: 'FAQ — Pro ou mini ?',
+	faq: [
+		{ question: 'Le mini remplace-t-il la Pro 2026 ?', answerHtml: 'Non si vous utilisez <strong>Z-Wave ou IR 433 MHz</strong> ; oui pour un <strong>parc compact Zigbee/Matter</strong>.' },
+		{ question: 'Même appli mobile ?', answerHtml: 'Oui, les deux se pilotent avec l’<strong>appli Homey</strong> et les Flows.' },
+		{ question: 'Peut-on passer du mini à la Pro ?', answerHtml: 'Oui, mais il faut <strong>ré-appairer</strong> une partie des appareils selon protocole.' },
+		{ question: 'Comparatif avec Home Assistant ?', answerHtml: 'Voir <a href="/domotique/home-assistant-vs-homey-pro-comparatif/">HA Green vs Homey Pro</a> pour le choix inter-écosystème.' },
+	],
+	readAlsoTitle: 'À lire aussi',
+	readAlso: [
+		{ title: 'Test Homey Pro mini', href: '/domotique/test-homey-pro-mini-deballage-installation/', text: 'Notre prise en main du petit modèle.', image: '/images/models/homey-mini.webp' },
+		{ title: 'Test Homey Pro', href: '/domotique/test-homey-pro-deballage-installation/', text: 'Déballage de la grande Pro.', image: '/images/models/homey-pro-2026.webp' },
+		{ title: 'Home Assistant vs Homey', href: '/domotique/home-assistant-vs-homey-pro-comparatif/', text: 'Choisir entre HA et Homey.', image: '/images/products/home-assistant-green.webp' },
+		{ title: 'Débuter domotique', href: '/domotique/debuter-domotique-par-ou-commencer/', text: 'Premiers capteurs.', image: '/images/domotique/homey/homey-pro-boite.webp' },
+	],
+};

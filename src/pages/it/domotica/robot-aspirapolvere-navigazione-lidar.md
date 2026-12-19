@@ -5,6 +5,14 @@ description: "Navigazione casuale, giroscopio, telecamera vSLAM o LiDAR: confron
 updated: "2 novembre 2026"
 ---
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="risposta-in-30-secondi">La risposta in 30 secondi</h2>
+<p>La navigazione conta più dei watt: LiDAR mappa con precisione e pulisce stanza per stanza, anche al buio; camera vSLAM dipende dalla luce; giroscopio senza mappa vera. In appartamento, partite da LiDAR entry-level.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog-thumbnails/robot-aspirateur-navigation-lidar-camera-gyroscope.webp" alt="Navigazione aspirapolvere — LiDAR, camera, giroscopio" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/it/domotica/">Domotica</a> · Navigazione robot</nav>
 
 > **Risposta rapida (novembre 2026)** — Per la maggior parte delle case: **LiDAR** (laser rotante). Mappa precisa, funziona al buio, pulizia per stanza e integrazione Home Assistant più affidabile. Entry level recenti: [sotto 200 €](/it/domotica/robot-aspirapolvere-sotto-200-euro/).
@@ -88,6 +96,11 @@ La navigazione orienta; l’**evitamento** evita cavi e calzini. IR, luce strutt
 ## Navigazione e domotica
 
 Mappa precisa = Home Assistant può dire « pulisci la cucina ». Dipende dall’integrazione: [robot compatibili HA](/it/domotica/robot-aspirapolvere-home-assistant/). Per mop e stazioni: [lavapavimenti](/it/domotica/robot-lavapavimenti-stazione-autopulente/). Budget: [sotto 200 €](/it/domotica/robot-aspirapolvere-sotto-200-euro/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Scegliete prima la tecnologia di mappa, poi base e integrazione Home Assistant. Un LiDAR economico evita passeggiate casuali: verificate soglie e mobili bassi prima dell’acquisto.</p>
+</section>
 
 ## FAQ
 

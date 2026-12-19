@@ -5,15 +5,19 @@ description: "Inquilinos: qué robot o kit comprar sin taller ni taladros. Preci
 updated: "8 de noviembre de 2026"
 ---
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="respuesta-en-30-segundos">La respuesta en 30 segundos</h2>
+<p>En alquiler basta un robot a pilas o USB que quepa en una caja: mBot o Codey Rocky si hay un metro de suelo libre; kits de mesa si no. Evite resina, láser y cualquier fijación al hueco del propietario: el equipo se lleva al mudarse.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/equipement-robotique-locataire/es.webp" alt="Material de mesa, robot de suelo en una caja, sin fijar a la pared" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
 *Aviso: los enlaces de Amazon.es de esta página pueden generarnos una comisión, sin coste adicional. Los precios salen del extracto de Amazon.es del 8 de noviembre de 2026, a las 18:27 (París). Cambian.*
 
 Quien vive de alquiler aprende robótica con un robot de batería o cable USB, que cabe en una sola caja y se va el día de la mudanza. Manda el suelo libre, no la ficha más larga. Con menos de un metro libre, el [Codey Rocky](https://www.amazon.es/dp/B07CGH8NZ7?tag=roboteducat07-21) estaba a 178,99 € el 8 de noviembre de 2026 y se queda en la mesa. Con un metro libre, y pilas aparte, el [mBot](https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21) estaba a 89,99 €. Quien quiere ver los cables pasa al [coche ELEGOO 4.0](https://www.amazon.es/dp/B078Y9RYM2?tag=roboteducat07-21), 99,99 €. Resina, láser, un brazo atornillado a la pared y un módulo empotrado se quedan fuera.
 
 Los enchufes sin obra son otra pregunta: [domótica en alquiler](/es/domotica/domotica-alquiler-sin-obras/). La edad, sin el contrato, está en [el robot programable](/es/mejor-robot-programable-para-ninos/).
-
-![Tres fichas: material de mesa, robot de suelo para guardar, y lo que no se fija a la pared](/images/blog/equipement-robotique-locataire/es.webp)
-
-*Tres familias para una vivienda alquilada. Esquema: Robot Éducatif, noviembre de 2026.*
 
 ## ¿Qué se puede apoyar sin el consentimiento escrito?
 
@@ -188,6 +192,11 @@ Pasado un trimestre, comprar el robot compacto y quedártelo suele costar menos 
 **La salida muestra una caja de cables.** Si no hay agujero ni adhesivo, la caja se va contigo. La foto del rincón vacío sirve para decirlo con calma.
 
 **Querías un taller.** El contrato y la habitación aún no dan para eso. La CyberPi o un kit Arduino de mesa enseñan código y sensores hasta que una vivienda tenga sitio para un banco.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+<p>Priorice espacio, ruido y duración del contrato. Guarde cargador y tornillos en la misma caja desde el primer día y pruebe el robot en su habitación antes de las horas silenciosas.</p>
+</section>
 
 ## FAQ
 

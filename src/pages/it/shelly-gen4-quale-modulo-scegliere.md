@@ -11,10 +11,27 @@ faqSchema:
     answer: "Shelly 1L Gen4 con bypass incluso, massimo 200 W — adatto a molte installazioni più vecchie."
   - question: "Shelly i4 Gen4 serve a comandare un carico?"
     answer: "No: sono solo quattro ingressi per pulsanti o scenari in Home Assistant, senza relè di potenza."
+heroImage: "/images/models/shelly-plus-1pm.webp"
 ---
 
 Alcuni link possono essere di affiliazione (Shelly ufficiale o Amazon.it tramite `/go/`).
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="risposta-in-30-secondi">La risposta in 30 secondi</h2>
+<p><strong>Shelly 1PM Gen4</strong> per luce o carico con <strong>misura consumi</strong>; <strong>2PM</strong> per tapparella o due circuiti; <strong>1L</strong> senza <strong>neutro</strong> in scatola.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/models/shelly-plus-1pm.webp" alt="Modulo Shelly 1PM" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="controlli-prima">Cosa verificare</h2>
+<div class="gt-points__grid">
+<div class="gt-point"><h3>Neutro in scatola</h3><p>Senza neutro → <strong>1L Gen4</strong> con bypass LED.</p></div>
+<div class="gt-point"><h3>Consumi</h3><p>Scaldabagno o lavatrice → <strong>1PM</strong> o <strong>2PM</strong> con limiti d’ampere del produttore.</p></div>
+<div class="gt-point"><h3>Home Assistant</h3><p>Wi‑Fi, Zigbee o Matter — vedi [Green vs Pi 5](/it/domotica/home-assistant-green-vs-raspberry-pi-5/).</p></div>
+</div>
+</section>
 I moduli **Shelly Gen4** si installano dietro un interruttore o una presa esistente e rendono "smart" luci, tapparelle o apparecchi senza cambiare le placche. Tutti i modelli di questa pagina supportano **Wi-Fi, Bluetooth, Zigbee 3.0 e Matter** e funzionano con l'app Shelly, Home Assistant, Google Home, Alexa e SmartThings. Non li abbiamo testati: i dati qui sotto provengono dalla [knowledge base ufficiale Shelly](https://kb.shelly.cloud/knowledge-base/) e dal [negozio Shelly Italia](https://www.shelly.com/it/products/shelly-1-mini-gen4), consultati il 23 ottobre 2026.
 
 <aside class="article-callout" role="note"><p><strong>Sicurezza</strong></p><p>Questi moduli si collegano alla rete a 230 V. L'installazione nella scatola da incasso va affidata a un elettricista qualificato, nel rispetto della norma CEI 64-8.</p></aside>
@@ -113,6 +130,23 @@ I moduli **Shelly Gen4** si installano dietro un interruttore o una presa esiste
 
 Fonti: schede KB [Shelly 1 Gen4](https://kb.shelly.cloud/knowledge-base/shelly-1-gen4), [1PM Gen4](https://kb.shelly.cloud/knowledge-base/shelly-1pm-gen4), [2PM Gen4](https://kb.shelly.cloud/knowledge-base/shelly-2pm-gen4), [i4 Gen4](https://kb.shelly.cloud/knowledge-base/shelly-i4-gen4), [1L Gen4](https://kb.shelly.cloud/knowledge-base/shelly-1l-gen4). Protezione a monte richiesta dal produttore: interruttore magnetotermico curva B o C, max 16 A (10 A per il 1L).
 
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
+<article class="cmp-c v"><div class="brand"><b>Shelly</b> · 1PM Gen4</div><div><h3 class="pname">Relè + misura</h3></div>
+<div class="cmp-body"><img src="/images/models/shelly-plus-1pm.webp" alt="Shelly 1PM" width="300" height="300" loading="lazy" decoding="async" data-nozoom></div>
+<div class="cmp-foot"><a class="cta v" href="https://www.shelly.com/it/products/shelly-1pm-gen4" target="_blank" rel="noopener noreferrer"><span>Negozio Shelly</span></a></div><p class="when">link ufficiale Shelly</p></article>
+<article class="cmp-c"><div class="brand"><b>Shelly</b> · 2PM Gen4</div><div><h3 class="pname">Tapparella / 2 canali</h3></div>
+<div class="cmp-body"><img src="/images/models/shelly-plus-2pm.webp" alt="Shelly 2PM" width="300" height="300" loading="lazy" decoding="async" data-nozoom></div>
+<div class="cmp-foot"><a class="cta v" href="https://www.shelly.com/it/products/shelly-2pm-gen4" target="_blank" rel="noopener noreferrer"><span>Negozio Shelly</span></a></div><p class="when">link ufficiale Shelly</p></article>
+</div></div>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<div class="rx"><div class="cmp rx-one"><article class="cmp-c v"><div class="brand"><b>Shelly</b> · 1PM Gen4</div>
+<div><span class="pname">Il più versatile con misura</span></div>
+<div class="cmp-foot"><a class="cta v" href="https://www.shelly.com/it/products/shelly-1pm-gen4" target="_blank" rel="noopener noreferrer"><span>Shelly 1PM Gen4</span></a></div>
+<p class="when">acquisto ufficiale · coordinatore Zigbee: <a href="/go/az-it-93c0ac1f3b/" rel="sponsored nofollow noopener">Sonoff ZBDongle‑E</a></p>
+</article></div></div></section>
+
 ## 2. Quale scegliere?
 
 - **Accendere una luce o comandare un cancello/una caldaia** (contatto pulito): **Shelly 1 Gen4**.
@@ -131,7 +165,7 @@ Tutti i modelli sono venduti sul [negozio ufficiale Shelly Italia](https://www.s
 
 **In breve:** 1 Gen4 per comandare, 1PM Gen4 per comandare e misurare, 2PM per due canali o tapparelle, i4 per i pulsanti, 1L se manca il neutro.
 
-## Domande frequenti
+<h2 id="faq">FAQ</h2>
 
 ### Posso usare solo Zigbee senza Wi-Fi?
 

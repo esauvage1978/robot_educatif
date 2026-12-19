@@ -6,6 +6,7 @@ updatedDate: 2026-11-17
 category: "home-assistant"
 products: ["home-assistant-green", "raspberry-pi-5"]
 priority: 4
+heroImage: "/images/products/home-assistant-green.webp"
 faqSchema:
   - question: "Home Assistant Green ou Raspberry Pi 5 pour débuter ?"
     answer: "Green si vous voulez brancher et ouvrir Home Assistant sans assembler de carte ; Pi 5 4 Go si vous acceptez flash, boîtier et alimentation pour plus de puissance et d'évolutivité (NVMe, GPIO)."
@@ -13,11 +14,41 @@ faqSchema:
     answer: "4 Go LPDDR4 suffisent pour la plupart des foyers (quelques dizaines d'appareils Zigbee, peu de caméras). Au-delà, envisagez Pi 5 8 Go."
   - question: "Peut-on ajouter Zigbee au Green ?"
     answer: "Oui via clé USB Zigbee (dongle), comme sur le Pi 5 — pas de coordinateur intégré sur le Green."
+  - question: "Raspberry Pi 5 4 Go ou 8 Go pour Home Assistant ?"
+    answer: "4 Go pour une installation classique sans lourde charge caméras ; 8 Go si vous prévoyez beaucoup d’intégrations, caméras ou add-ons gourmands en RAM."
 ---
 
 import ProductBox from '../../components/ProductBox.astro';
 
 Vous hésitez entre **Home Assistant Green** et **[Raspberry Pi](/marque-raspberry-pi/) 5** pour héberger votre box domotique ? Ce comparatif détaillé vous aide à choisir selon votre budget, niveau technique, besoins futurs et profil d'utilisateur. Les deux options sont excellentes en 2026, mais répondent à des usages différents.
+
+*Certains liens Amazon sont affiliés. Vérifiez le prix sur la fiche du jour.*
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-reponse-en-30-secondes">La réponse en 30 secondes</h2>
+<p>Choisissez le <strong>Home Assistant Green</strong> si vous voulez <strong>brancher et ouvrir HA</strong> sans monter carte, boîtier et stockage. Choisissez le <strong>Raspberry Pi 5</strong> (4 ou 8 Go) si vous acceptez <strong>assembler</strong> alimentation, boîtier et SSD/SD pour plus de <strong>puissance</strong>, <strong>NVMe</strong> et <strong>GPIO</strong>. Les deux nécessitent une <strong>clé Zigbee USB</strong> pour un réseau capteurs.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/home-assistant-green.webp" alt="Home Assistant Green" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="les-points-a-verifier">Les points à vérifier</h2>
+<div class="gt-points__grid">
+<div class="gt-point">
+<h3>Nombre d’appareils et caméras</h3>
+<p>Green 4 Go suffit pour beaucoup de foyers ; Pi 5 8 Go si vous empilez caméras, add-ons lourds ou historiques longs.</p>
+</div>
+<div class="gt-point">
+<h3>Temps de montage</h3>
+<p>Green : installation HAOS en minutes. Pi 5 : flash, boîtier, alimentation 27 W officielle, puis option NVMe.</p>
+</div>
+<div class="gt-point">
+<h3>Évolutivité matérielle</h3>
+<p>Pi 5 seul réutilisable hors domotique ; Green verrouillé sur HAOS Nabu Casa.</p>
+</div>
+</div>
+</section>
 
 ## Les deux options principales
 
@@ -66,7 +97,44 @@ Vous hésitez entre **Home Assistant Green** et **[Raspberry Pi](/marque-raspber
   position={3}
 />
 
-**Où acheter (liens partenaires, prix du jour) :** <a href="/go/az-fr-c30d633af6/" rel="sponsored nofollow noopener">Home Assistant Green sur Amazon</a> · <a href="/go/az-fr-03bbe7f3f8/" rel="sponsored nofollow noopener">Raspberry Pi 5 4 Go sur Amazon</a>
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
+<article class="cmp-c">
+<div class="brand"><b>Nabu Casa</b> · Home Assistant Green</div>
+<div><h3 class="pname">Home Assistant Green</h3></div>
+<div class="cmp-body">
+<img src="/images/products/home-assistant-green.webp" alt="Home Assistant Green" width="300" height="300" loading="lazy" decoding="async" data-nozoom />
+<div class="feat">
+<div><h5><span>Pour qui ?</span></h5><p>Débutants, locataires, salon silencieux : HA sans assembler de carte.</p></div>
+<div><h5><span>Points forts</span></h5><ul class="checks"><li>Boîtier et alim inclus</li><li>Support Nabu Casa</li><li>Sans ventilateur</li></ul></div>
+<div><h5><span>Contre</span></h5><p>HAOS seulement ; Zigbee en USB.</p></div>
+<div><h5><span>Défaut principal</span></h5><p>Moins évolutif qu’un Pi 5 avec NVMe.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-fr-5f6b6ff91f/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Voir sur Amazon</span></a>
+</div>
+<p class="when rx-affl">Lien affilié</p>
+</article>
+<article class="cmp-c v">
+<div class="brand"><b>Raspberry Pi</b> · Pi 5 8 Go</div>
+<div><h3 class="pname">Raspberry Pi 5 8 Go</h3></div>
+<div class="cmp-body">
+<img src="/images/products/raspberry-pi-5-8gb.webp" alt="Raspberry Pi 5 8 Go" width="300" height="300" loading="lazy" decoding="async" data-nozoom />
+<div class="feat">
+<div><h5><span>Pour qui ?</span></h5><p>Makers, caméras multiples, NVMe, GPIO pour prototyper.</p></div>
+<div><h5><span>Points forts</span></h5><ul class="checks"><li>CPU A76 2,4 GHz</li><li>8 Go RAM</li><li>Boot NVMe possible</li></ul></div>
+<div><h5><span>Contre</span></h5><p>Carte seule : boîtier, alim 27 W, stockage en plus.</p></div>
+<div><h5><span>Défaut principal</span></h5><p>Temps de montage et courbe d’apprentissage plus longs.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-fr-7dc730fd5d/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Voir sur Amazon</span></a>
+</div>
+<p class="when rx-affl">Lien affilié</p>
+</article>
+</div></div>
+
+**Où acheter (liens partenaires, prix du jour) :** <a href="/go/az-fr-5f6b6ff91f/" rel="sponsored nofollow noopener" data-go="amazon">Home Assistant Green sur Amazon</a> · <a href="/go/az-fr-7dc730fd5d/" rel="sponsored nofollow noopener" data-go="amazon">Raspberry Pi 5 8 Go sur Amazon</a>
 
 ## Tableau comparatif : Home Assistant Green vs Raspberry Pi 5
 
@@ -225,7 +293,7 @@ Vous hésitez entre **Home Assistant Green** et **[Raspberry Pi](/marque-raspber
 **Option 1 — Green seul** : board + boîtier + alimentation inclus  
 **Option 2 — Pack "prêt à démarrer"** :
 - Home Assistant Green
-- Dongle Zigbee SONOFF ZBDongle-E ([lien Amazon](https://www.amazon.fr/dp/B0B6P22YJC?tag=manuso06-21))
+- Dongle Zigbee SONOFF ZBDongle-E ([lien Amazon](/go/az-fr-06647672a3/))
 - Câble Ethernet 2 m
 - 3 capteurs SNZB-02D ([lien Amazon](https://www.amazon.fr/dp/B0BYZP8NK2?tag=manuso06-21))
 
@@ -239,7 +307,7 @@ Prix : à vérifier chez le vendeur. Aucun tournevis, aucun flashage, aucune con
 
 **Profil 3 — Bureau ou salon** : vous voulez éviter un ventilateur. Le Green n’en a pas. Le Pi 5 en a un dans le refroidisseur actif. Le niveau sonore n’est pas mesuré ici.
 
-*Lien Amazon : [Home Assistant Green](https://www.amazon.fr/dp/B0CXVKSG19?tag=manuso06-21) ou boutique Nabu Casa.*
+*Lien Amazon : [Home Assistant Green](/go/az-fr-5f6b6ff91f/) ou boutique Nabu Casa.*
 
 ## Raspberry Pi 5 : puissance et évolutivité
 
@@ -737,24 +805,50 @@ Le temps dépend de la box et du premier démarrage. Cette page ne le chiffre pa
 
 **À lire aussi** : [onduleur et secours électrique](/domotique/secours-electrique-home-assistant-onduleur-station/)
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<div class="rx"><div class="cmp rx-one">
+<article class="cmp-c v">
+<div class="brand"><b>Raspberry Pi</b> · Pi 5 4 Go</div>
+<div><span class="pname">Pi 5 4 Go pour le meilleur rapport qualité-prix domotique</span></div>
+<div class="cmp-body">
+<a href="/go/az-fr-7dc730fd5d/" target="_blank" rel="sponsored nofollow noopener" data-go="amazon"><img src="/images/products/raspberry-pi-5-4gb.webp" alt="Raspberry Pi 5" width="300" height="300" loading="lazy" decoding="async" data-nozoom /></a>
+<div class="feat">
+<div><h5><span>Pourquoi on le retient</span></h5><p>Pour environ 90 % des installations (dizaines d’appareils Zigbee, peu de caméras), le <strong>Pi 5</strong> reste le cœur le plus flexible. Le <strong>Green</strong> gagne si vous refusez tout montage et valorisez le silence/clé en main.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-fr-5f6b6ff91f/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Voir le Green sur Amazon</span></a>
+<a class="cta v" href="/go/az-fr-7dc730fd5d/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Pi 5 8 Go sur Amazon</span></a>
+</div>
+<p class="when rx-affl">Liens affiliés</p>
+</article>
+</div></div>
+</section>
 
-**Et si j'ai déjà un Raspberry Pi 3 ou 4 ?**
+<h2 id="faq">FAQ</h2>
+
+### Et si j'ai déjà un Raspberry Pi 3 ou 4 ?
 **Pi 3** : trop lent pour HA en 2026 (1 Go RAM, CPU vieillissant ARM Cortex-A53). OK pour tester, pas pour usage quotidien. **Pi 4 4 Go** : encore correct (utilisation 2024–2026). Garder pour HA, upgrader vers Pi 5 uniquement si > 30 appareils Zigbee ou besoin boot NVMe direct (Pi 4 nécessite boot SD puis pivot root = plus lent).
 
-**Peut-on installer Home Assistant sur un vieux PC ?**
+### Peut-on installer Home Assistant sur un vieux PC ?
+
 Oui, avec HAOS x86-64. Un PC de bureau consomme en général plus qu’un Green ou qu’un Pi 5, mais cette page n’a pas mesuré les watts ni converti ça en euros. L’intérêt apparaît surtout si la machine tourne déjà en permanence. [Guide installation sur Raspberry Pi 5](/domotique/home-assistant-raspberry-pi-5-installation/).
 
-**Home Assistant Green vs Yellow (ancien modèle) ?**
+### Home Assistant Green ou Yellow (ancien modèle) ?
+
 **Yellow** = 2023, Raspberry Pi Compute Module 4, 4 Go RAM, eMMC 16 Go, Zigbee/Z-Wave intégrés. **Green** = 2024, moins cher, plus compact, mais Zigbee/Z-Wave en USB (pas intégré). **Verdict** : Green meilleur rapport qualité/prix octobre 2026 (Yellow discontinué en 2025).
 
-**Peut-on faire tourner autre chose que Home Assistant sur Green/Pi 5 ?**
+### Peut-on faire tourner autre chose que Home Assistant sur Green ou Pi 5 ?
+
 **Green** : non (HAOS uniquement, pas d'OS alternatif). **Pi 5** : oui, installer Raspberry Pi OS → Docker → Home Assistant Container + Plex + Pi-hole + Jellyfin. Mais **pas recommandé** : HAOS = optimisé HA, OS générique = complexité × 5.
 
-**Quelle durée de vie pour Green et Pi 5 ?**
+### Quelle durée de vie pour Green et Pi 5 ?
+
 Cette page ne donne pas une durée en années. L’eMMC du Green est soudé, la microSD du Pi se change, un SSD s’use selon les écritures réelles. Le support logiciel de Home Assistant OS a sa propre durée, indiquée par le projet, pas par un chiffre fixe ici.
 
-**Puis-je utiliser Green et Pi 5 ensemble ?**
+### Puis-je utiliser Green et Pi 5 ensemble ?
+
 Oui : Green = instance principale (salon), Pi 5 = instance secondaire (garage, test). Les deux peuvent communiquer via intégrations HA (partage entités). Intérêt : séparer réseaux Zigbee (coordinateur principal + coordinateur secondaire = 200+ appareils possibles).
 
 <div class="shelly-encart">

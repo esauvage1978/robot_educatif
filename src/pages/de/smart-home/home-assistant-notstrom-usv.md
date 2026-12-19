@@ -5,6 +5,14 @@ description: "Pi 5, Green, Fritzbox und Zigbee-Mesh bei Stromausfall: messen sta
 updated: "24. Oktober 2026"
 ---
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p>Listen Sie HA, Router und Switch auf, messen Sie Watt an der Steckdose, rechnen Sie nutzbare Wh durch Last. Powerstation 230 V oder USV mit NUT je nach Setup—Alarm bei Batterie und sauberes HA-Shutdown vor Leere.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/secours-electrique-home-assistant-onduleur-station.webp" alt="Notstrom für Home Assistant, Router und Zigbee" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
 Kurze **Stromausfälle** in Deutschland (Gewitter, Netzstörung) rebooten Home Assistant, die **Fritzbox** und Teile des **Zigbee-Mesh**. Länger ausfallende Alarme und Leck-Sensoren fehlen genau dann. Dieser Ratgeber hilft beim **Dimensionieren**, der Wahl zwischen **USV** und **Powerstation**, MQTT/NUT-Anbindung und **sauberem Shutdown** — **ohne erfundene Preise**.
 
 Voraussetzung: laufendes [Home Assistant OS](/de/smart-home/home-assistant-raspberry-pi-5-installation/), Handy-App für Benachrichtigungen, **Steckdosen-Zähler** oder Wattmeter.
@@ -120,3 +128,23 @@ Quellen: [HA NUT](https://www.home-assistant.io/integrations/nut/), [Add-on NUT]
 Weiter: [Einstieg](/de/smart-home/einstieg/), [Solar-Außenkamera](/de/smart-home/solar-aussenkamera-iegeek/), [ESP32](/de/smart-home/esp32-esphome-temperatursensor/).
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Ohne Messung täuschen VA-Angaben. Kurztest nach NUT/MQTT-Einrichtung, dann automatisches Herunterfahren bevor die Zelle leer ist—so überlebt die SD-Karte den nächsten Ausfall.</p>
+</section>
+
+## FAQ
+
+### Braucht Zigbee wirklich Strom auf Steckdosen?
+
+Ja für Router-Steckdosen: entfernte Batterie-Sensoren fallen aus, wenn keine powered Router da sind. Karte in ZHA/Z2M prüfen.
+
+### USV oder Powerstation?
+
+USV mit NUT passt bei wenigen Watt am Pi; Powerstation liefert 230 V für Fritzbox und Switch. Messen Sie zuerst.
+
+### Wie testen ohne Risiko?
+
+Stecker der USV/Station ziehen wenn voll geladen, nicht den FI—kurz halten, Autonomie notieren, Shutdown-Automation anpassen.
+

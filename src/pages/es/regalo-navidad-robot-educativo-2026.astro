@@ -3,18 +3,78 @@ import EsPost from '../../layouts/EsPost.astro';
 import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
 import ComparisonTable from '../../components/ComparisonTable.astro';
 import { NOEL_COMPARISON } from '../../data/noelGuideI18n.mjs';
-import { productAmazonUrl } from '../../lib/guideAffiliateProducts.mjs';
 import NoelFetesGiftMatrix from '../../components/NoelFetesGiftMatrix.astro';
+import { productAffiliateHref } from '../../lib/productGoUrl.mjs';
+import { amazonListingUrl } from '../../lib/amazonMarket.mjs';
+import { withBase } from '../../lib/siteUrl';
 
 const title = 'Regalo Navidad 2026: robots educativos programables para niños';
 const description =
 	'Guía de regalos Navidad 2026: mBot, mBot2, ELEGOO Penguin Bot y Raspberry Pi 5 con precios Amazon.es, fotos reales y consejos por edad para familias.';
-const updated = '6 de noviembre de 2026';
+const updated = '17 de noviembre de 2026';
+const heroImage = '/images/models/makeblock-mbot2.webp';
+const faqSchema = [
+	{
+		question: '¿Scratch o Python primero?',
+		answer: 'Bloques hasta 10–11 años, luego Python en mBot2. Guía mBlock 5 en este sitio.',
+	},
+	{
+		question: '¿Los coles usan estos robots?',
+		answer: 'Sí — muchos usan mBot. Pregunta al profesor antes de duplicar ecosistema.',
+	},
+	{
+		question: '¿Precios garantizados en la tabla?',
+		answer: 'No — confirma siempre en Amazon.es el día de compra.',
+	},
+];
 const cmp = NOEL_COMPARISON.es;
+
+function goEs(key: string) {
+	const href = productAffiliateHref({
+		productId: key,
+		market: 'es',
+		fallbackHref: amazonListingUrl({ query: key, market: 'es' }),
+	});
+	return href.startsWith('/') ? withBase(href) : href;
+}
 ---
 
-<EsPost title={title} description={description} updated={updated}>
+<EsPost title={title} description={description} updated={updated} heroImage={heroImage} faqSchema={faqSchema}>
 	<AffiliateDisclosure locale="es" />
+
+	<section class="gt-answer">
+		<div class="gt-answer__body">
+			<h2 id="respuesta-en-30-segundos">La respuesta en 30 segundos</h2>
+			<p>
+				Navidad 2026: <strong>7–9 años</strong> suele ir <strong>mBot</strong>; <strong>10–13</strong> <strong>mBot2</strong>; teens{' '}
+				<strong>ELEGOO Penguin</strong> o <strong>Raspberry Pi 5</strong> — precio en <strong>Amazon.es</strong> hoy.
+			</p>
+		</div>
+		<figure class="gt-answer__media">
+			<img src="/images/models/makeblock-mbot2.webp" alt="Makeblock mBot2 regalo Navidad" width="1200" height="800" loading="eager" decoding="async" />
+		</figure>
+	</section>
+
+	<section class="gt-points">
+		<h2 id="comprobar-antes">Qué comprobar</h2>
+		<div class="gt-points__grid">
+			<div class="gt-point"><h3>Edad y PC</h3><p>Instala mBlock antes del 24 de diciembre.</p></div>
+			<div class="gt-point"><h3>Envío</h3><p>Plazos de entrega en diciembre.</p></div>
+			<div class="gt-point"><h3>Presupuesto total</h3><p>Pilas y tiempo adulto para montaje.</p></div>
+		</div>
+	</section>
+
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+		<div class="rx"><div class="cmp rx-one">
+			<article class="cmp-c v">
+				<div class="brand"><b>Makeblock</b> · mBot</div>
+				<div><span class="pname">Regalo seguro Navidad</span></div>
+				<div class="cmp-foot"><a class="cta v" href={goEs('mbot')} data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>mBot en Amazon.es</span></a></div>
+				<p class="when rx-affl">enlace de afiliado</p>
+			</article>
+		</div></div>
+	</section>
 
 	<nav class="breadcrumb" aria-label="Miga de pan">
 		<a href="/es/">Inicio</a> · <a href="/es/mejor-robot-programable-para-ninos/">Guías robots</a> · Regalos Navidad 2026
@@ -24,6 +84,14 @@ const cmp = NOEL_COMPARISON.es;
 		Consulte el <a href="/es/mejor-robot-programable-para-ninos/">comparativo general de robots programables</a> — esta guía Navidad 2026 cita precios Amazon.es.
 	</p>
 
+	<div class="tableau empile">
+		<table>
+			<caption class="sr-only">Resumen precios regalos Navidad</caption>
+			<tbody>
+				<tr><td><span class="td-val">Comparativa detallada en la tabla siguiente (mBot, mBot2, Penguin, Pi 5).</span></td></tr>
+			</tbody>
+		</table>
+	</div>
 	<ComparisonTable market="es" locale="es" title={cmp.title} products={cmp.products} />
 
 	<NoelFetesGiftMatrix market="es" locale="es" />
@@ -59,10 +127,10 @@ const cmp = NOEL_COMPARISON.es;
 	/>
 	<p>
 		Busque robots con botones físicos (
-		<a href={productAmazonUrl('bee-bot', 'es')} target="_blank" rel="sponsored nofollow noopener">Code &amp; Go Robot Mouse</a>,{' '}
-		<a href={productAmazonUrl('tale-bot-pro', 'es')} target="_blank" rel="sponsored nofollow noopener">Matatalab Tale-Bot Pro</a>
+		<a href={goEs('code-and-go-souris')} target="_blank" rel="sponsored nofollow noopener">Code &amp; Go Robot Mouse</a>,{' '}
+		<a href={goEs('tale-bot-pro')} target="_blank" rel="sponsored nofollow noopener">Matatalab Tale-Bot Pro</a>
 		), no radiocontrol sin modo programación. En muchas guarderías públicas
-		ya hay <a href={productAmazonUrl('bee-bot', 'es')} target="_blank" rel="sponsored nofollow noopener">robots de suelo en préstamo</a> — pregunte antes de duplicar en casa.
+		ya hay <a href={goEs('code-and-go-souris')} target="_blank" rel="sponsored nofollow noopener">robots de suelo en préstamo</a> — pregunte antes de duplicar en casa.
 	</p>
 
 	<h2 id="edad-7-9">7–9 años: primer robot</h2>
@@ -74,7 +142,7 @@ const cmp = NOEL_COMPARISON.es;
 		products={[{ id: 'mbot', badge: 'Apuesta segura, 8–12 años' }]}
 	/>
 	<p>
-		El <a href={productAmazonUrl('mbot', 'es')} target="_blank" rel="sponsored nofollow noopener"><strong>Makeblock mBot</strong></a> sigue siendo la apuesta segura: montaje corto (15–30 min), sensores de línea y ultrasonidos,
+		El <a href={goEs('mbot')} target="_blank" rel="sponsored nofollow noopener"><strong>Makeblock mBot</strong></a> sigue siendo la apuesta segura: montaje corto (15–30 min), sensores de línea y ultrasonidos,
 		<a href="/es/instalar-mblock-5-windows/">mBlock 5 en Windows o macOS</a>. En extraescolares y aulas de robótica (Comunidad de Madrid,
 		Cataluña, País Vasco) es el kit más citado. Precio orientativo en torno a <strong>90 €</strong> — confirme en Amazon.es el día de la compra.
 	</p>
@@ -88,7 +156,7 @@ const cmp = NOEL_COMPARISON.es;
 		products={[{ id: 'mbot2', badge: 'Scratch y después Python' }]}
 	/>
 	<p>
-		<strong><a href={productAmazonUrl('mbot2', 'es')} target="_blank" rel="sponsored nofollow noopener">mBot2</a></strong> con <strong>CyberPi</strong> (mini ordenador integrado con pantalla y Wi‑Fi) permite pasar a{' '}
+		<strong><a href={goEs('mbot2')} target="_blank" rel="sponsored nofollow noopener">mBot2</a></strong> con <strong>CyberPi</strong> (mini ordenador integrado con pantalla y Wi‑Fi) permite pasar a{' '}
 		<strong>Python</strong> sin cables sueltos. Ideal si Scratch ya le resulta fácil. Más detalle en{' '}
 		<a href="/es/mbot-vs-mbot2/">mBot vs mBot2</a> y en{' '}
 		<a href="/es/mejor-robot-programable-para-ninos/">robots por edad</a>. Presupuesto habitual unos <strong>205 €</strong> según
@@ -176,7 +244,7 @@ const cmp = NOEL_COMPARISON.es;
 		<li>Pilas o baterías cargadas el día del regalo.</li>
 	</ol>
 
-	<h2>Preguntas frecuentes</h2>
+	<h2 id="faq">Preguntas frecuentes</h2>
 	<h3>¿Los precios de la tabla son definitivos?</h3>
 	<p>No — Amazon.es cambia precios a menudo. Fecha de la consulta bajo el comparativo; confirme en la ficha del producto.</p>
 	<h3>¿Scratch o Python primero?</h3>

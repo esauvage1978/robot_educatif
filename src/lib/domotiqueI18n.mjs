@@ -222,6 +222,18 @@ export const DOMOTIQUE_SLUGS = {
 		it: 'test-heatzy-pilote-pro-filo-pilota-homey',
 		es: 'prueba-heatzy-pilote-pro-hilo-piloto-homey',
 	},
+	'home-assistant-vs-homey-pro-comparatif': {
+		en: 'home-assistant-vs-homey-pro',
+		de: 'home-assistant-vs-homey-pro',
+		it: 'home-assistant-vs-homey-pro',
+		es: 'home-assistant-vs-homey-pro',
+	},
+	'homey-pro-vs-homey-pro-mini-comparatif': {
+		en: 'homey-pro-vs-homey-pro-mini',
+		de: 'homey-pro-vs-homey-pro-mini',
+		it: 'homey-pro-vs-homey-pro-mini',
+		es: 'homey-pro-vs-homey-pro-mini',
+	},
 };
 
 export const DOMOTIQUE_BASE = {

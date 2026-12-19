@@ -3,6 +3,7 @@ layout: ../../layouts/EnPost.astro
 title: "Raspberry Pi 4: which RAM version should you buy?"
 description: "Pi 4: 2, 4 or 8GB RAM by project, accessory basket, troubleshooting and UK/US price guidance (Oct 2026)."
 updated: "31 October 2026"
+heroImage: "/images/blog/raspberry-pi-comparatif-2026/gamme-pi-opt.jpg"
 schemaUpdated: "2026-10-31"
 faqSchema:
   - question: "2GB or 4GB for a first Raspberry Pi 4?"
@@ -14,6 +15,19 @@ faqSchema:
   - question: "Do I need a fan case on Pi 4?"
     answer: "For long sessions (compiling, server, busy desktop), a fan case or serious heatsinks reduce thermal throttling. For a light headless script, passive cooling may be enough."
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>For a first Pi 4 in 2026: 4GB desktop/Python, 8GB Docker, 2GB headless. RAM is soldered.</p>
+</div><div class="ans-i"><img src="/images/blog/raspberry-pi-comparatif-2026/gamme-pi-opt.jpg" alt="Raspberry Pi" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points" aria-labelledby="gt-points-title"><h2 id="gt-points-title" class="gt-h2">Points to check</h2><div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">RAM</h3><p class="gt-point__text">Soldered — choose 4GB or 8GB when unsure.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">PSU</h3><p class="gt-point__text">USB-C ~3 A recommended.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Cooling</h3><p class="gt-point__text">Ventilated case for long compile sessions.</p></div></div></section>
+<section class="gt-products"><div class="rx"><div class="cmp"><article class="cmp-c v"><div class="brand"><b>Raspberry Pi</b></div><div><h3 class="pname">Pi 4 Model B — 4GB</h3></div><div class="cmp-body"><a href="/go/az-us-38fbd0ce47/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/blog/raspberry-pi-comparatif-2026/gamme-pi-opt.jpg" alt="Pi 4" width="600" height="600" loading="lazy" decoding="async" /></a><div class="feat"><p><strong>Principal défaut :</strong> Confirm RAM SKU on listing.</p></div></div><div class="cmp-foot"><span class="when">Checked 19 December 2026</span><a class="cta v" href="/go/az-us-38fbd0ce47/" rel="sponsored nofollow noopener" target="_blank">Amazon</a></div></article></div></div></section>
+
 
 import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
 
@@ -145,5 +159,8 @@ Confirm memory size on the listing before you buy.
 ---
 
 **Summary**: to **start** or for **mixed use**, aim for **4GB**; step up to **8GB** if you run **several apps** or compile often; **2GB** for **network / headless**; **1GB** only if **price** and **need** are truly minimal.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Default: 4GB mixed use; 8GB Docker; 2GB headless.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">2GB or 4GB?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>4GB for desktop; 2GB headless.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Upgrade RAM later?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — soldered.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Fan case needed?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>For compile/server loads, yes.</p></div></details></div></section>
 
 *Emmanuel Sauvage*

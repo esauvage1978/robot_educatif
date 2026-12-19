@@ -15,6 +15,14 @@ faqSchema:
     answer: "Often Scratch (or mBlock online) first: zero cost, one finishable project per session. A robot makes sense when loops and events are understood — see our Scratch school/home guide and the age-based robot comparison."
 ---
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>Ignore box ages: watch attention and frustration. Roughly 4–6 offline logic, 7–9 Scratch or mBlock, 10–12 sensors and longer projects, 12+ Python or boards. An adult still helps with installs and backups.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/guides-2026/mblock-online-wikimedia.png" alt="Block coding interface similar to Scratch for children" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
 Some links on this page are affiliate links. **Amazon.com** is the default shop below. Check today’s listing before you buy. Check today’s listing — we do not invent local prices.
 
 > **Direct answer (October 2026)** — You can build **logic from ages 4–6** without a screen (tokens, floor paths). **Computer/tablet coding** with **Scratch** (free block language from MIT) fits around **7–9** if the child stays **20–40 minutes** on a task and will **fix** after failure. **Python** (typed text language) often starts around **10–12**, depending on kit and support. The age on the box is not enough: weigh **motivation**, **frustration** and **adult time** for install, save and troubleshooting.
@@ -114,7 +122,12 @@ Fast on YouTube or a game does not mean ready to **debug**. Coding needs words: 
 | Robot still | USB, battery, mBlock | [mBot blocks](/en/install-mbot-blocks/), [Bluetooth](/en/mblock-bluetooth-troubleshooting/) |
 | “Want another robot” | Bored or wrong kit | Free Scratch first; [mBot vs LEGO](/en/mbot-vs-lego-robot/) when ready |
 
-## 7. Mini-FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Step up only when the child asks to retry the next day. Start screen-free or Scratch, add an mBot when they tolerate twenty minutes of debugging, and keep Python for when loops already make sense on screen.</p>
+</section>
+
+## FAQ
 
 **Six years old, little reading?**  
 Tokens, floor paths, [5-year robot guide](/en/best-robot-for-a-5-year-old/); **ScratchJr** on tablet if available.

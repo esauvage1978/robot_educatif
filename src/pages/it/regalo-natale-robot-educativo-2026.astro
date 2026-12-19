@@ -3,18 +3,78 @@ import ItPost from '../../layouts/ItPost.astro';
 import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
 import ComparisonTable from '../../components/ComparisonTable.astro';
 import { NOEL_COMPARISON } from '../../data/noelGuideI18n.mjs';
-import { productAmazonUrl } from '../../lib/guideAffiliateProducts.mjs';
 import NoelFetesGiftMatrix from '../../components/NoelFetesGiftMatrix.astro';
+import { productAffiliateHref } from '../../lib/productGoUrl.mjs';
+import { amazonListingUrl } from '../../lib/amazonMarket.mjs';
+import { withBase } from '../../lib/siteUrl';
 
 const title = 'Regalo Natale 2026: robot educativi programmabili per bambini';
 const description =
 	'Guida regali Natale 2026: mBot, mBot2, ELEGOO Penguin Bot e Raspberry Pi 5 con prezzi Amazon.it aggiornati, foto prodotto e consigli per età e budget.';
-const updated = '6 novembre 2026';
+const updated = '17 novembre 2026';
+const heroImage = '/images/models/makeblock-mbot2.webp';
+const faqSchema = [
+	{
+		question: 'Scratch o Python per primo?',
+		answer: 'Blocchi fino a 10–11 anni, poi Python su mBot2. Vedi guida mBlock su questo sito.',
+	},
+	{
+		question: 'Le scuole usano questi robot?',
+		answer: 'Spesso mBot in laboratori STEM — chiedi al docente prima di comprare un secondo ecosistema.',
+	},
+	{
+		question: 'Prezzi in tabella garantiti?',
+		answer: 'No — verifica sempre Amazon.it il giorno dell’acquisto.',
+	},
+];
 const cmp = NOEL_COMPARISON.it;
+
+function goIt(key: string) {
+	const href = productAffiliateHref({
+		productId: key,
+		market: 'it',
+		fallbackHref: amazonListingUrl({ query: key, market: 'it' }),
+	});
+	return href.startsWith('/') ? withBase(href) : href;
+}
 ---
 
-<ItPost title={title} description={description} updated={updated}>
+<ItPost title={title} description={description} updated={updated} heroImage={heroImage} faqSchema={faqSchema}>
 	<AffiliateDisclosure locale="it" />
+
+	<section class="gt-answer">
+		<div class="gt-answer__body">
+			<h2 id="risposta-in-30-secondi">La risposta in 30 secondi</h2>
+			<p>
+				Natale 2026: <strong>7–9 anni</strong> spesso <strong>mBot</strong>; <strong>10–13</strong> <strong>mBot2</strong>; teen{' '}
+				<strong>ELEGOO Penguin</strong> o <strong>Raspberry Pi 5</strong> — prezzo su <strong>Amazon.it</strong> oggi.
+			</p>
+		</div>
+		<figure class="gt-answer__media">
+			<img src="/images/models/makeblock-mbot2.webp" alt="Makeblock mBot2 regalo Natale" width="1200" height="800" loading="eager" decoding="async" />
+		</figure>
+	</section>
+
+	<section class="gt-points">
+		<h2 id="controlli-prima">Cosa controllare</h2>
+		<div class="gt-points__grid">
+			<div class="gt-point"><h3>Età e PC</h3><p>Installa mBlock prima del 24 dicembre.</p></div>
+			<div class="gt-point"><h3>Consegna</h3><p>Tempi Amazon.it a dicembre.</p></div>
+			<div class="gt-point"><h3>Budget totale</h3><p>Pile e tempo adulto per il montaggio.</p></div>
+		</div>
+	</section>
+
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+		<div class="rx"><div class="cmp rx-one">
+			<article class="cmp-c v">
+				<div class="brand"><b>Makeblock</b> · mBot</div>
+				<div><span class="pname">Regalo sicuro sotto l’albero</span></div>
+				<div class="cmp-foot"><a class="cta v" href={goIt('mbot')} data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>mBot su Amazon.it</span></a></div>
+				<p class="when rx-affl">link affiliato</p>
+			</article>
+		</div></div>
+	</section>
 
 	<nav class="breadcrumb" aria-label="Breadcrumb">
 		<a href="/it/">Home</a> · <a href="/it/miglior-robot-programmabile-per-bambini/">Guide robot</a> · Regali Natale 2026
@@ -24,6 +84,14 @@ const cmp = NOEL_COMPARISON.it;
 		Hub completo: <a href="/it/miglior-robot-programmabile-per-bambini/">miglior robot programmabile per bambini</a> — qui selezioniamo i regali Natale 2026 su Amazon.it.
 	</p>
 
+	<div class="tableau empile">
+		<table>
+			<caption class="sr-only">Riepilogo prezzi regali Natale</caption>
+			<tbody>
+				<tr><td><span class="td-val">Confronto dettagliato nella tabella seguente (mBot, mBot2, Penguin, Pi 5).</span></td></tr>
+			</tbody>
+		</table>
+	</div>
 	<ComparisonTable market="it" locale="it" title={cmp.title} products={cmp.products} />
 
 	<NoelFetesGiftMatrix market="it" locale="it" />
@@ -36,7 +104,6 @@ const cmp = NOEL_COMPARISON.it;
 		usiamo la stessa fonte prezzi — ad esempio <strong>89,99 €</strong> per mBot, <strong>170 €</strong> per mBot2,{' '}
 		<strong>50 €</strong> circa per ELEGOO Penguin Bot e <strong>204,99 €</strong> per Raspberry Pi 5 8 GB quando disponibili.
 		Approfondimento: <a href="/it/miglior-robot-programmabile-per-bambini/">confronto robot programmabili</a>.
-		Prima del Natale, seguite anche <a href="/it/black-friday/">Black Friday 2026 — robot educativi e domotica</a> con foto prodotto e prezzi Amazon.it.
 	</p>
 
 	<h2>Perché un robot educativo?</h2>
@@ -62,8 +129,8 @@ const cmp = NOEL_COMPARISON.it;
 	/>
 	<p>
 		Cercate pulsanti fisici (
-		<a href={productAmazonUrl('bee-bot', 'it')} target="_blank" rel="sponsored nofollow noopener">Code &amp; Go Robot Mouse</a>,{' '}
-		<a href={productAmazonUrl('tale-bot-pro', 'it')} target="_blank" rel="sponsored nofollow noopener">Matatalab Tale-Bot Pro</a>
+		<a href={goIt('code-and-go-souris')} target="_blank" rel="sponsored nofollow noopener">Code &amp; Go Robot Mouse</a>,{' '}
+		<a href={goIt('tale-bot-pro')} target="_blank" rel="sponsored nofollow noopener">Matatalab Tale-Bot Pro</a>
 		), non radiocomandi da giocattolo. Guida per età:{' '}
 		<a href="/it/miglior-robot-programmabile-per-bambini/">robot programmabili</a>.
 	</p>
@@ -77,7 +144,7 @@ const cmp = NOEL_COMPARISON.it;
 		products={[{ id: 'mbot', badge: 'Scelta sicura, 8–12 anni' }]}
 	/>
 	<p>
-		Il <a href={productAmazonUrl('mbot', 'it')} target="_blank" rel="sponsored nofollow noopener"><strong>Makeblock mBot</strong></a> resta la scelta sicura in Italia: montaggio in 15–30 minuti, community docente ampia,
+		Il <a href={goIt('mbot')} target="_blank" rel="sponsored nofollow noopener"><strong>Makeblock mBot</strong></a> resta la scelta sicura in Italia: montaggio in 15–30 minuti, community docente ampia,
 		sensori linea e ultrasuoni inclusi, <a href="/it/installare-mblock-5-windows/">mBlock su Windows o macOS</a>. Nei plessi che
 		adottano progetti <strong>STEM</strong> (scienza, tecnologia, ingegneria, matematica) e laboratori di coding — spesso legati
 		all’<strong>Hour of Code</strong> (iniziativa di programmazione a scuola) — mBot compare come kit condiviso. Il prezzo segue
@@ -93,7 +160,7 @@ const cmp = NOEL_COMPARISON.it;
 		products={[{ id: 'mbot2', badge: 'Scratch, poi Python' }]}
 	/>
 	<p>
-		<strong><a href={productAmazonUrl('mbot2', 'it')} target="_blank" rel="sponsored nofollow noopener">mBot2</a></strong> con CyberPi (schermo, Wi‑Fi) apre a <strong>Python</strong> mantenendo i blocchi — ideale se Scratch
+		<strong><a href={goIt('mbot2')} target="_blank" rel="sponsored nofollow noopener">mBot2</a></strong> con CyberPi (schermo, Wi‑Fi) apre a <strong>Python</strong> mantenendo i blocchi — ideale se Scratch
 		è già facile. Confronto: <a href="/it/mbot-vs-mbot2/">mBot vs mBot2</a>. Budget indicativo <strong>170 €</strong>, coerente
 		con la tabella sopra.
 	</p>
@@ -110,8 +177,8 @@ const cmp = NOEL_COMPARISON.it;
 		]}
 	/>
 	<p>
-		<strong><a href={productAmazonUrl('elegoo-penguin', 'it')} target="_blank" rel="sponsored nofollow noopener">ELEGOO Penguin Bot</a></strong> per Arduino C divertente (circa <strong>50 €</strong> in tabella);{' '}
-		<strong><a href={productAmazonUrl('raspberry-pi-5-8gb', 'it')} target="_blank" rel="sponsored nofollow noopener">Raspberry Pi 5 8 GB</a></strong> per Linux, visione artificiale e robot con{' '}
+		<strong><a href={goIt('elegoo-penguin')} target="_blank" rel="sponsored nofollow noopener">ELEGOO Penguin Bot</a></strong> per Arduino C divertente (circa <strong>50 €</strong> in tabella);{' '}
+		<strong><a href={goIt('raspberry-pi-5-8gb')} target="_blank" rel="sponsored nofollow noopener">Raspberry Pi 5 8 GB</a></strong> per Linux, visione artificiale e robot con{' '}
 		<strong>HAT</strong> (schede di espansione montate sopra il Pi). Per domotica e sensori connessi si parla spesso di{' '}
 		<strong>IoT</strong> (Internet delle Cose) — un passo successivo rispetto al mBot sotto l’albero. Confronto RAM:{' '}
 		<a href="/it/raspberry-pi-3-vs-4-vs-5/">guida Raspberry Pi</a>.
@@ -179,7 +246,7 @@ const cmp = NOEL_COMPARISON.it;
 		aggiornamento prezzi del <strong>4 novembre 2026</strong>.
 	</p>
 
-	<h2>FAQ</h2>
+	<h2 id="faq">FAQ</h2>
 	<h3>I prezzi in tabella sono fissi?</h3>
 	<p>No — Amazon.it varia spesso. Data dell’ultimo controllo sotto il comparativo; confermare in pagina prodotto.</p>
 	<h3>Usano questi robot a scuola?</h3>

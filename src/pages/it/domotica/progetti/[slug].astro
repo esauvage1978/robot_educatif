@@ -1,17 +1,19 @@
 ---
-import DomotiqueToolLayout from '../../../../layouts/DomotiqueToolLayout.astro';
+import GuideArticleLayout from '../../../../layouts/GuideArticleLayout.astro';
 import ProjectGuidePage from '../../../../components/ProjectGuidePage.astro';
 import Esp32ProjectDetail from '../../../../components/Esp32ProjectDetail.astro';
 import { getProjectGuideBySlug, projectGuideSlugs } from '../../../../data/projectGuides/registry.mjs';
 import { ESP32_HUB_PATHS, getProjectBySlug, projectSlugs } from '../../../../data/esp32Projects/index.mjs';
 import { PROJECTS_DATE, SITE_ORIGIN } from '../../../../data/esp32Projects/shared.mjs';
-import { UI } from '../../../../data/esp32Projects/ui.mjs';
 import { USE_CASES } from '../../../../data/smartHomeUseCaseConfigurator.mjs';
+import {
+	buildEsp32CatalogGuide,
+	buildTranslatedProjectGuide,
+} from '../../../../data/smartHomeProjectSlugs.mjs';
 import { withBase } from '../../../../lib/siteUrl';
 
 const lang = 'it';
 
-/** Ce dossier sert les guides projet (configurateur) ET les projets ESP32 (src/data/esp32Projects). */
 export function getStaticPaths() {
 	const slugs = new Set([...projectGuideSlugs('it'), ...projectSlugs('it')]);
 	return [...slugs].map((slug) => ({ params: { slug } }));
@@ -23,45 +25,52 @@ const esp32 = pack ? null : getProjectBySlug(lang, slug);
 if (!pack && !esp32) {
 	return Astro.redirect(withBase('/404'));
 }
-const ui = UI[lang];
-const guide = pack ? pack[lang] : null;
-const loc = esp32 ? esp32.locales[lang] : null;
-const useCase = pack ? USE_CASES.find((u) => u.id === pack.id) : undefined;
+
 const articlePath = pack ? pack.paths[lang] : esp32.paths[lang];
 const articleUrl = `${SITE_ORIGIN}${articlePath}`;
 const pubDate = new Date(pack ? '2026-10-29T00:00:00Z' : `${PROJECTS_DATE}T00:00:00Z`);
-const pageTitle = guide ? guide.title : loc.title;
-const pageDescription = guide ? guide.description : loc.description;
-const breadcrumbItems = esp32
-	? [
-			{ name: ui.home, url: withBase('/it/') },
-			{ name: ui.section, url: withBase('/it/domotica/') },
-			{ name: ui.hubName, url: withBase(ESP32_HUB_PATHS[lang]) },
-			{ name: loc.h1, url: withBase(articlePath) },
-		]
-	: [
-			{ name: 'Home', url: withBase('/it/') },
-			{ name: 'Domotica', url: withBase('/it/domotica/') },
-			{ name: pageTitle, url: withBase(articlePath) },
-		];
+const pageTitle = pack ? pack[lang].title : esp32.locales[lang].title;
+const pageDescription = pack ? pack[lang].description : esp32.locales[lang].description;
+const catalog = pack
+	? buildTranslatedProjectGuide(pack, lang)
+	: buildEsp32CatalogGuide(esp32.locales[lang], lang, articlePath);
 ---
 
-<DomotiqueToolLayout
+<GuideArticleLayout
 	title={pageTitle}
 	description={pageDescription}
-	heading={esp32 ? loc.h1 : pageTitle}
 	lang="it"
 	pubDate={pubDate}
+	articleSlug={slug}
 	articlePath={articlePath}
-	hubLabel="Domotica"
-	repairGuide={false}
-	breadcrumbItems={breadcrumbItems}
+	homeHref="/it/"
+	domotiqueSubnavCategory="home-assistant"
+	minutes={pack ? 20 : 16}
+	guide={catalog}
 >
 	{
-		esp32 ? (
-			<Esp32ProjectDetail project={esp32} lang={lang} articleUrl={articleUrl} />
+		pack ? (
+			<ProjectGuidePage
+				guide={pack[lang]}
+				articleUrl={articleUrl}
+				useCase={USE_CASES.find((u) => u.id === pack.id)}
+				showConfigurator={Boolean(USE_CASES.find((u) => u.id === pack.id))}
+				lang="it"
+			/>
 		) : (
-			<ProjectGuidePage guide={guide} articleUrl={articleUrl} useCase={useCase} showConfigurator={Boolean(useCase)} lang="it" />
+			<Esp32ProjectDetail project={esp32} lang={lang} articleUrl={articleUrl} />
 		)
 	}
-</DomotiqueToolLayout>
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Cosa tenere a mente</h2>
+		<p>{pageDescription}</p>
+		<ol>
+			<li>Verifica schema e lista materiali con il tutorial.</li>
+			<li>Stacca tensione, cabla ed esegui la prova a vuoto.</li>
+			<li>Prova il comando manuale prima delle automazioni in Home Assistant.</li>
+		</ol>
+		<p>
+			<a href={withBase(ESP32_HUB_PATHS[lang])}>Altre idee ESP32</a>
+		</p>
+	</section>
+</GuideArticleLayout>

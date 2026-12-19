@@ -5,11 +5,21 @@ pubDate: 2026-10-30T00:00:00Z
 category: "esp32"
 products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 7
+heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
 ---
 
 **OTA** signifie « Over The Air », littéralement « par les airs » : mettre à jour le programme d'un ESP32, une petite carte électronique équipée du Wi-Fi, par le réseau sans fil, sans la débrancher du mur ni la rapporter à l'ordinateur pour y brancher un câble USB. Pour un capteur fixé dans un faux plafond, une tablette murale ou une électrovanne dans le jardin, c'est ce qui rend la maintenance praticable : vous modifiez votre fichier de configuration (le YAML) depuis votre fauteuil, et la carte se met à jour toute seule.
 
-**Résultat attendu :** une nouvelle version du YAML installée sans câble, et une procédure de récupération si quelque chose tourne mal. **Durée :** 10 minutes. **Difficulté :** débutant.
+**Résultat attendu :** une nouvelle version du YAML installée sans câble, et une procédure de récupération si quelque chose tourne mal. **Durée :** 10 minutes.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>L’OTA ESPHome met à jour le firmware d’un ESP32 en Wi‑Fi après un premier flash USB : bloc `ota:` dans le YAML, Install → Wirelessly, mot de passe et mode safe en secours.</p>
+</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="ESP32" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+**Difficulté :** débutant.
 
 ## Prérequis
 
@@ -72,5 +82,10 @@ La carte se récupère presque toujours sans câble :
 Gardez un mot de passe OTA, ne l'exposez pas sur Internet (le port 3232 ne doit jamais être redirigé depuis la box) et conservez la clé de chiffrement de l'API en lieu sûr. Mettez à jour ESPHome régulièrement : chaque version publie ses changements dans les [notes de version](https://esphome.io/changelog/). Après une montée de version, lisez la liste des changements incompatibles avant de réinstaller les appareils.
 
 Pour la suite : [projets ESP32 pas à pas](/domotique/projets-esp32-domotique/) et [bases du câblage GPIO](/domotique/bases-cablage-esp32-gpio/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Activez OTA dès le premier flash USB ; gardez le mot de passe et le Wi‑Fi de secours avant de fixer une carte dans un faux plafond.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Faut-il encore le câble USB ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Une fois pour le premier flash ; ensuite l’OTA suffit si le YAML contient `ota:`.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Que faire si l’OTA échoue ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Safe mode, réseau Fallback ou reflash USB.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Le port 3232 doit-il être exposé ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Non — jamais rediriger OTA depuis la box Internet.</p></div></details></div></section>
 
 <small>Mis à jour le 30 octobre 2026. Source : [documentation ESPHome, plateforme OTA](https://esphome.io/components/ota/esphome/). Les paramètres par défaut peuvent évoluer d'une version à l'autre.</small>

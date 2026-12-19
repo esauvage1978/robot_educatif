@@ -9,19 +9,65 @@ import NoelFetesGiftMatrix from '../../components/NoelFetesGiftMatrix.astro';
 const title = 'Educational robot Christmas gifts 2026: Canada guide by age';
 const description =
 	'Christmas 2026 gift guide for Canadian families: mBot, mBot2, ELEGOO Penguin Bot and Raspberry Pi 5 with Amazon.ca links, photos and age tips for coding robots.';
+const heroImage = '/images/illustrations/noel-robot-sapin.webp';
 const updated = '6 November 2026';
 const cmp = NOEL_COMPARISON.ca;
+const faqSchema = [
+	{
+		question: 'Are table prices guaranteed on Amazon.ca?',
+		answer: 'No — prices move often. The comparison shows our last API check; confirm on the seller page.',
+	},
+	{
+		question: 'Scratch or Python first?',
+		answer: 'Blocks until about 10–11, then Python on mBot2. Install mBlock before unboxing.',
+	},
+	{
+		question: 'Do Canadian schools use these robots?',
+		answer: 'Yes — mBot appears in provincial STEM grants and library maker programs. Align with the teacher first.',
+	},
+];
 ---
 
-<EnPost title={title} description={description} updated={updated} lang="en-CA">
+<EnPost title={title} description={description} updated={updated} lang="en-CA" heroImage={heroImage} faqSchema={faqSchema}>
 	<AffiliateDisclosure locale="en" />
+
+	<section class="gt-answer">
+		<div class="gt-answer__body">
+			<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+			<p>
+				Canadian <strong>Christmas 2026</strong> gifts on <strong>Amazon.ca</strong>: screen-free robots ages 4–6,{' '}
+				<strong>mBot</strong> ages 7–9, <strong>mBot2</strong> ages 10–13, <strong>ELEGOO Penguin</strong> or{' '}
+				<strong>Raspberry Pi 5</strong> for teens. Order early for rural Canada Post routes.
+			</p>
+		</div>
+		<figure class="gt-answer__media">
+			<img src="/images/models/makeblock-mbot-mcore.webp" alt="Makeblock mBot classroom robot" width="1200" height="800" loading="eager" decoding="async" />
+		</figure>
+	</section>
+
+	<section class="gt-points">
+		<h2 id="points-to-check">What to check before you buy</h2>
+		<div class="gt-points__grid">
+			<div class="gt-point">
+				<h3>Shipping cut-off</h3>
+				<p>Check <strong>Amazon.ca</strong> delivery to your postal code — mid-December for remote communities.</p>
+			</div>
+			<div class="gt-point">
+				<h3>French immersion</h3>
+				<p>mBlock blocks work in English or French on the same Makeblock kit.</p>
+			</div>
+			<div class="gt-point">
+				<h3>Pi 5 extras</h3>
+				<p>Budget official USB-C power (Type A plug), case and microSD — board-only is not a full gift.</p>
+			</div>
+		</div>
+	</section>
 
 	<nav class="breadcrumb" aria-label="Breadcrumb">
 		<a href="/en/">Home</a> · <a href="/en/best-programmable-robot-for-kids/">Programmable robots</a> · Christmas gifts 2026
 	</nav>
 
 	<p>
-		<a href="/ca/black-friday/">Black Friday 2026 deals hub (Canada)</a> ·{' '}
 		<a href="/en/best-programmable-robot-for-kids/">Browse our robot buying guides for Canada</a> — this Christmas 2026 edition
 		targets <strong>Amazon.ca</strong> shoppers in Ontario, Quebec, BC and the rest of the country.
 	</p>
@@ -193,6 +239,44 @@ const cmp = NOEL_COMPARISON.ca;
 		<a href="/en/educational-robot-christmas-gifts-2026/">educational robot gifts on /en/</a>. This page is written for{' '}
 		<strong>Amazon.ca</strong> and Canadian shipping realities.
 	</p>
+
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+		<div class="rx">
+			<div class="cmp rx-one">
+				<article class="cmp-c v">
+					<div class="brand">
+						<b>Makeblock</b> · mBot
+					</div>
+					<div>
+						<span class="pname">mBot for most first Canadian gifts</span>
+					</div>
+					<div class="cmp-body">
+						<a href="/go/az-ca-69a314920e/" target="_blank" rel="sponsored nofollow noopener">
+							<img src="/images/products/mbot.webp" alt="Makeblock mBot" width="300" height="300" loading="lazy" decoding="async" data-nozoom />
+						</a>
+						<div class="feat">
+							<div>
+								<h5>
+									<span>Why we pick it</span>
+								</h5>
+								<p>
+									<strong>mBot</strong> is widely used in Canadian classrooms and maker spaces. Choose <strong>mBot2</strong> when
+									Python is already the goal — <a href="/en/mbot-vs-mbot2/">mBot vs mBot2</a>.
+								</p>
+							</div>
+						</div>
+					</div>
+					<div class="cmp-foot">
+						<a class="cta v" href="/go/az-ca-69a314920e/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener">
+							<span>See mBot on Amazon.ca</span>
+						</a>
+					</div>
+					<p class="when rx-affl">Affiliate link</p>
+				</article>
+			</div>
+		</div>
+	</section>
 
 	<p>
 		<strong>Bottom line:</strong> match the robot to age, setup time and coding goal. The comparison table highlights our four

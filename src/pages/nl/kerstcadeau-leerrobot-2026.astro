@@ -7,34 +7,148 @@ import { NOEL_COMPARISON } from '../../data/noelGuideI18n.mjs';
 
 const title = 'Kerstcadeaus 2026: leerrobots per leeftijd';
 const description =
-	'Black Friday en Kerst 2026: Makeblock mBot, mBot2 en ELEGOO met prijzen op Amazon.nl (EUR), foto’s en tips per leeftijd en budget.';
+	'Kerst 2026: Makeblock mBot, mBot2 en ELEGOO met tips per leeftijd en budget voor programmeerbare robots op Amazon.nl.';
+const heroImage = '/images/illustrations/noel-robot-sapin.webp';
 const updated = '22 november 2026';
 const cmp = NOEL_COMPARISON.nl;
+const faqSchema = [
+	{
+		question: 'Zijn de prijzen in de tabel vast?',
+		answer: 'Nee — controleer altijd de live prijs op Amazon.nl vóór u bestelt.',
+	},
+	{
+		question: 'Scratch of Python eerst?',
+		answer: 'Blokken tot ongeveer 10–11 jaar, daarna Python op mBot2. Installeer mBlock vóór de eerste sessie.',
+	},
+	{
+		question: 'Welke robot voor 8 jaar?',
+		answer: 'De klassieke mBot is de meest gedocumenteerde eerste stap op deze site.',
+	},
+];
 ---
 
-<EnPost title={title} description={description} updated={updated} lang="nl">
+<EnPost title={title} description={description} updated={updated} lang="nl" heroImage={heroImage} faqSchema={faqSchema}>
 	<AffiliateDisclosure locale="nl" />
+
+	<section class="gt-answer">
+		<div class="gt-answer__body">
+			<h2 id="het-antwoord-in-30-seconden">Het antwoord in 30 seconden</h2>
+			<p>
+				Voor <strong>Kerst 2026</strong>: schermloze robots voor <strong>4–6 jaar</strong>, <strong>mBot</strong> rond 8 jaar,{' '}
+				<strong>mBot2</strong> vanaf 10 jaar voor Python, <strong>ELEGOO</strong> of <strong>Raspberry Pi 5</strong> voor tieners.
+				Prijzen op <strong>Amazon.nl</strong> zijn indicatief — open de productpagina vóór checkout.
+			</p>
+		</div>
+		<figure class="gt-answer__media">
+			<img src="/images/models/makeblock-mbot2.webp" alt="Makeblock mBot2 leerrobot" width="1200" height="800" loading="eager" decoding="async" />
+		</figure>
+	</section>
+
+	<section class="gt-points">
+		<h2 id="controleer-voor-aankoop">Wat te controleren vóór aankoop</h2>
+		<div class="gt-points__grid">
+			<div class="gt-point">
+				<h3>mBlock-installatie</h3>
+				<p>
+					Plan een avond voor USB-drivers — <a href="/en/install-mblock-5-windows/">mBlock op Windows</a> (Engelstalige handleiding).
+				</p>
+			</div>
+			<div class="gt-point">
+				<h3>Batterijen</h3>
+				<p>Laad LiPo- of AA-packs op vóór kerstavond.</p>
+			</div>
+			<div class="gt-point">
+				<h3>Schoolkeuze</h3>
+				<p>Vraag de docent welk platform de club gebruikt om dubbele ecosystemen te vermijden.</p>
+			</div>
+		</div>
+	</section>
 
 	<nav class="breadcrumb" aria-label="Kruimelpad">
 		<a href="/nl/">Home</a> · <a href="/nl/partner/">Partners</a> · Kerstcadeaus leerrobots 2026
 	</nav>
 
 	<p>
-		Deze gids bundelt onze <strong>kerst- en Black Friday-keuzes 2026</strong> voor programmeerbare robots. Prijzen zijn
-		indicatief op basis van het laatste <strong>Amazon.nl</strong>-overzicht — controleer altijd de live prijs vóór u bestelt.
+		Deze gids bundelt onze <strong>kerstkeuzes 2026</strong> voor programmeerbare robots. Prijzen zijn indicatief op basis van het
+		laatste <strong>Amazon.nl</strong>-overzicht.
 	</p>
 
 	<ComparisonTable market="nl" locale="nl" title={cmp.title} products={cmp.products} />
 
 	<NoelFetesGiftMatrix market="nl" locale="nl" />
 
+	<h2>Waarom een codeerrobot onder de kerstboom</h2>
 	<p>
-		Voor uitgebreidere vergelijkingen per leeftijd, zie onze Engelstalige hub{' '}
-		<a href="/en/best-programmable-robot-for-kids/">best programmable robot for kids</a> of de Franse{' '}
-		<a hreflang="fr" href="/robot-educatif-cadeau-noel-2026/">gids cadeaux Noël</a>.
+		Een herlaadbare kit blijft jaren bruikbaar: firmware-updates, reservedelen en eerlijke doorverkoop als interesses verschuiven.
+		Kinderen oefenen lussen en debuggen zonder cursusboek; het gezin kan op 25 december al een eerste programma rijden.
 	</p>
 
+	<figure>
+		<img src="/images/illustrations/noel-trois-budgets.webp" alt="Drie cadeaus van verschillende grootte" width="1280" height="720" loading="lazy" decoding="async" />
+		<figcaption>Kies eerst het budget, daarna het model.</figcaption>
+	</figure>
+
+	<h2 id="leeftijd-7-9">7–9 jaar: eerste programmeerbare robot</h2>
+	<ComparisonTable variant="cards" market="nl" locale="nl" title="" products={[{ id: 'mbot', badge: 'Eerste robot, 8–12 jaar' }]} />
 	<p>
-		<a href="/black-friday/" hreflang="fr">Black Friday 2026</a> · <a href="/nl/prijsdalingen/">Prijsoverzicht</a>
+		De <strong>Makeblock mBot</strong> blijft de veilige standaard: lijnvolger, ultrasoon en grote community rond mBlock. Zie{' '}
+		<a href="/en/mbot-vs-mbot2/">mBot vs mBot2</a> (Engels) als Python al in zicht is.
 	</p>
+
+	<h2 id="leeftijd-10-13">10–13 jaar: mBot2 en Python</h2>
+	<ComparisonTable variant="cards" market="nl" locale="nl" title="" products={[{ id: 'mbot2', badge: 'Scratch, daarna Python' }]} />
+	<p>
+		<strong>mBot2</strong> met CyberPi (kleurenscherm, Wi‑Fi) past wanneer Scratch te eenvoudig wordt maar Arduino nog te zwaar is.
+	</p>
+
+	<h2>Besteltips vóór kerst</h2>
+	<ol>
+		<li>Controleer levertijd op Amazon.nl — bestel vroeg in december.</li>
+		<li>Reserveer tijd voor mBlock en Bluetooth op Windows.</li>
+		<li>Bewaar de bon voor eventuele retour of doorverkoop.</li>
+	</ol>
+
+	<p>
+		Meer vergelijkingen: <a href="/en/best-programmable-robot-for-kids/">best programmable robot</a> ·{' '}
+		<a hreflang="fr" href="/robot-educatif-cadeau-noel-2026/">gids cadeaux Noël (FR)</a> · <a href="/nl/prijsdalingen/">prijsoverzicht</a>.
+	</p>
+
+	<h2 id="faq">Veelgestelde vragen</h2>
+	<h3>Zijn tabelprijzen gegarandeerd?</h3>
+	<p>Nee — Amazon.nl wijzigt prijzen vaak. Bevestig op de verkoperspagina.</p>
+	<h3>Scratch of Python eerst?</h3>
+	<p>Blokken tot 10–11 jaar, daarna Python op mBot2.</p>
+	<h3>Welke robot op school?</h3>
+	<p>Stem af met de leerkracht voordat u een tweede merk koopt.</p>
+
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Onze conclusie</h2>
+		<div class="rx">
+			<div class="cmp rx-one">
+				<article class="cmp-c v">
+					<div class="brand">
+						<b>Makeblock</b> · mBot
+					</div>
+					<div>
+						<span class="pname">mBot voor de meeste eerste kerstcadeaus</span>
+					</div>
+					<div class="cmp-body">
+						<img src="/images/products/mbot.webp" alt="Makeblock mBot" width="300" height="300" loading="lazy" decoding="async" data-nozoom />
+						<div class="feat">
+							<div>
+								<h5>
+									<span>Waarom deze keuze</span>
+								</h5>
+								<p>
+									<strong>mBot</strong> combineert prijs, tutorials en clubervaring. Kies <strong>mBot2</strong> wanneer Python al op het
+									verlanglijstje staat.
+								</p>
+							</div>
+						</div>
+					</div>
+					<p class="when">Open de Amazon.nl-knop in de vergelijkingstabel voor de actuele partnerlink.</p>
+				</article>
+			</div>
+		</div>
+	</section>
 </EnPost>

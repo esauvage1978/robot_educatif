@@ -2,6 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "LEGO Education Computer Science & AI (2026): price and Spike alternatives"
 description: "LEGO CS & AI kit from April 2026 (~around $340): hub, AI sensors, Python. mBot2 alternatives and how it compares to discontinued SPIKE Prime (June 2026)."
+heroImage: "/images/illustrations/alternatives-lego-spike-comparatif-2026.webp"
 updated: "17 November 2026"
 schemaUpdated: "2026-11-17"
 faqSchema:
@@ -29,17 +30,44 @@ Some links on this page are affiliate links. **Amazon.com** / **Amazon.com** —
 
 <p><em>Last updated 17 November 2026.</em></p>
 
-> **Direct answer (November 2026)** — The **LEGO Education Computer Science & AI** kit (**around $340** US MSRP from **April 2026**) is LEGO’s post-SPIKE classroom offer. Direct **SPIKE Prime / Essential** sales ended **30 June 2026**. For **Python and Wi-Fi** at roughly half the kit cost, **mBot2** remains the best-documented rolling alternative here.
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>The <strong>LEGO Education Computer Science &amp; AI</strong> kit (~<strong>$340</strong> US MSRP from <strong>April 2026</strong>) replaces direct <strong>SPIKE Prime / Essential</strong> sales (ended <strong>30 June 2026</strong>). For <strong>Python, Wi-Fi and a driving robot</strong> at roughly half the classroom kit cost, <strong>mBot2</strong> is the best-documented rolling alternative on this site.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/models/makeblock-mbot2.webp" alt="Makeblock mBot2 — SPIKE alternative with Python" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points-to-check">What to check before you buy</h2>
+<div class="gt-points__grid">
+<div class="gt-point">
+<h3>FLL or school curriculum</h3>
+<p>Teams still on <strong>SPIKE Prime</strong> may need reseller stock through <strong>2027–2028</strong> — confirm league rules before switching brands.</p>
+</div>
+<div class="gt-point">
+<h3>Brick motivation</h3>
+<p>LEGO wins when long Technic builds are the hook; Makeblock wins when you need a <strong>wheeled robot this week</strong>.</p>
+</div>
+<div class="gt-point">
+<h3>Python depth</h3>
+<p>Compare lesson plans: LEGO’s app Python vs <strong>mBlock Python</strong> on CyberPi — pick the stack your club already teaches.</p>
+</div>
+</div>
+</section>
 
 <div class="article-toc" role="navigation" aria-label="Table of contents">
 <p class="article-toc-title">Contents</p>
 <ul>
+<li><a href="#the-answer-in-30-seconds">30-second answer</a></li>
+<li><a href="#points-to-check">What to check</a></li>
 <li><a href="#context">SPIKE and the new kit</a></li>
 <li><a href="#compare-prices">Price comparison table</a></li>
 <li><a href="#class-cost">Class budget</a></li>
 <li><a href="#alternatives">Alternatives we document</a></li>
 <li><a href="#lego-brand">LEGO Education brand</a></li>
 <li><a href="#buy">Where to buy</a></li>
+<li><a href="#faq">FAQ</a></li>
 </ul>
 </div>
 
@@ -63,7 +91,7 @@ LEGO’s **SPIKE update 2026** page confirms direct catalogue end for SPIKE sets
 <tr>
 <td data-label="Product"><span class="td-val"><strong>Makeblock mBot2</strong></span></td>
 <td data-label="Indicative price"><span class="td-val">Check listing</span></td>
-<td data-label="Buy"><span class="td-val"><a href="https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Amazon.com</a> · <a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener">Amazon.com</a></span></td>
+<td data-label="Buy"><span class="td-val"><a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener">Amazon.com</a></span></td>
 </tr>
 <tr>
 <td data-label="Product"><span class="td-val"><strong>LEGO SPIKE Essential</strong> (reseller)</span></td>
@@ -73,12 +101,12 @@ LEGO’s **SPIKE update 2026** page confirms direct catalogue end for SPIKE sets
 <tr>
 <td data-label="Product"><span class="td-val"><strong>LEGO SPIKE Prime</strong> (reseller)</span></td>
 <td data-label="Indicative price"><span class="td-val">Last catalogue ~$415</span></td>
-<td data-label="Buy"><span class="td-val"><a href="/go/az-us-c3cad4d0f0/" rel="sponsored nofollow noopener">Amazon.com</a> · <a href="https://www.amazon.com/dp/B07QN7ZJF9?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Amazon.com</a></span></td>
+<td data-label="Buy"><span class="td-val"><a href="/go/az-us-c3cad4d0f0/" rel="sponsored nofollow noopener">Amazon.com</a></span></td>
 </tr>
 <tr>
 <td data-label="Product"><span class="td-val"><strong>Raspberry Pi 5 (4 GB)</strong></span></td>
 <td data-label="Indicative price"><span class="td-val">Board + accessories</span></td>
-<td data-label="Buy"><span class="td-val"><a href="https://www.amazon.com/dp/B0CK3L9WD3?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Amazon.com</a> · <a href="/go/az-us-a66a9832d5/" rel="sponsored nofollow noopener">Amazon.com</a> — see <a href="/en/raspberry-pi-5-which-ram/">Pi 5 RAM guide</a></span></td>
+<td data-label="Buy"><span class="td-val"><a href="/go/az-us-38fbd0ce47/" rel="sponsored nofollow noopener">Amazon.com</a> — see <a href="/en/raspberry-pi-5-which-ram/">Pi 5 RAM guide</a></span></td>
 </tr>
 </tbody>
 </table></div>
@@ -121,6 +149,43 @@ LEGO’s **SPIKE update 2026** page confirms direct catalogue end for SPIKE sets
 
 Schools already in **FLL** may still prefer **reseller SPIKE Prime** while stock lasts. Everyone else should weigh **mBot2** against **CS &amp; AI** using the same lesson goals (building vs driving, Python depth, storage at home).
 
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · mBot2</div>
+<div><h3 class="pname">mBot2</h3></div>
+<div class="cmp-body">
+<img src="/images/products/mbot2.webp" alt="Makeblock mBot2" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat">
+<div><h5><span>For who?</span></h5><p>Families and clubs who want Python and Wi-Fi without Technic bricks or ~$340 MSRP.</p></div>
+<div><h5><span>Strengths</span></h5><ul class="checks"><li>mBlock + Python</li><li>CyberPi screen</li><li>Documented on this site</li></ul></div>
+<div><h5><span>Downside</span></h5><p>No LEGO bricks; mBuild accessories only.</p></div>
+<div><h5><span>Main flaw</span></h5><p>Not FLL-legal — wrong pick if the child competes in LEGO leagues.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-us-aa0fb23b7b/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See mBot2 on Amazon.com</span></a>
+</div>
+<p class="when rx-affl">Affiliate link</p>
+</article>
+<article class="cmp-c">
+<div class="brand"><b>LEGO Education</b> · SPIKE Essential</div>
+<div><h3 class="pname">SPIKE Essential (reseller)</h3></div>
+<div class="cmp-body">
+<img src="/images/products/lego-spike-essential.webp" alt="LEGO SPIKE Essential hub and bricks" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat">
+<div><h5><span>For who?</span></h5><p>Brick lovers who still want a supported LEGO hub when Prime is gone from LEGO direct.</p></div>
+<div><h5><span>Strengths</span></h5><ul class="checks"><li>Technic + hub</li><li>School lesson packs</li><li>Gentler than Prime</li></ul></div>
+<div><h5><span>Downside</span></h5><p>Reseller pricing; parts scatter at home.</p></div>
+<div><h5><span>Main flaw</span></h5><p>No longer sold new from LEGO — confirm box version before paying premium.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-us-5e9cc5eef8/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See SPIKE Essential</span></a>
+</div>
+<p class="when rx-affl">Affiliate link</p>
+</article>
+</div></div>
+
 <h2 id="alternatives">Alternatives we document</h2>
 
 1. **[mBot2](/en/makeblock-brand/)** — Python, Wi-Fi, no studs; compare [mBot vs mBot2](/en/mbot-vs-mbot2/).
@@ -138,19 +203,31 @@ Also read [best programmable robot by age](/en/best-programmable-robot-for-kids/
 
 <h2 id="buy">Where to buy (affiliate)</h2>
 
-**Makeblock**
-
-- <a href="https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">mBot2 — Amazon.com</a>
-- <a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener">mBot2 — Amazon.com</a>
-
-**LEGO (reseller listings — confirm set number)**
-
-- <a href="/go/az-us-5e9cc5eef8/" rel="sponsored nofollow noopener">SPIKE Essential</a>
-- <a href="/go/az-us-c3cad4d0f0/" rel="sponsored nofollow noopener">SPIKE Prime</a> · <a href="https://www.amazon.com/dp/B07QN7ZJF9?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">UK</a>
-
-- Programmable educational robots — UK search
+- <a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener">Makeblock mBot2 — Amazon.com</a>
+- <a href="/go/az-us-5e9cc5eef8/" rel="sponsored nofollow noopener">LEGO SPIKE Essential (reseller)</a>
+- <a href="/go/az-us-c3cad4d0f0/" rel="sponsored nofollow noopener">LEGO SPIKE Prime (reseller)</a>
 
 *Amazon partner — commission possible on eligible purchases.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<div class="rx"><div class="cmp rx-one">
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · mBot2</div>
+<div><span class="pname">mBot2 unless LEGO bricks are non‑negotiable</span></div>
+<div class="cmp-body">
+<a href="/go/az-us-aa0fb23b7b/" target="_blank" rel="sponsored nofollow noopener"><img src="/images/products/mbot2.webp" alt="Makeblock mBot2" width="300" height="300" loading="lazy" decoding="async" data-nozoom></a>
+<div class="feat">
+<div><h5><span>Why we pick it</span></h5><p>After SPIKE’s direct exit, most families who want <strong>Python</strong> without ~$3k class packs should start with <strong>mBot2</strong>. Stay on LEGO when <strong>FLL</strong> or brick curricula lock the choice.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-us-aa0fb23b7b/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See mBot2 on Amazon.com</span></a>
+</div>
+<p class="when rx-affl">Affiliate link</p>
+</article>
+</div></div>
+</section>
 
 <h2 id="faq">FAQ</h2>
 

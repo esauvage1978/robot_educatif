@@ -15,6 +15,14 @@ faqSchema:
     answer: "Am Ende des Artikels: direkter Link zu premier_programme.mblock. In mBlock 5 öffnen (Datei → Öffnen) und mit Ihrem Skript vergleichen."
 ---
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p>Drei Blöcke reichen: beim Start warten, bis die Taste auf der Platine gedrückt ist, dann eine Note spielen. USB-Verbindung, Gerät mBot wählen, speichern, live testen, hochladen—der Ablauf zählt mehr als die Melodie.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/models/makeblock-mbot-mcore.webp" alt="Makeblock mBot mit mCore für das erste Button-Programm" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
 Einige Links sind **Amazon.de**-Partnerlinks: bei einem Kauf kann eine Provision anfallen, ohne Mehrkosten für Sie.
 
 > **Kurzantwort (17. November 2026)** — **mBlock 5** öffnen, Gerät **mBot** wählen, stapeln: **Wenn mBot startet** → **warte bis** (Taster gedrückt) → **Note spielen**. Speichern, per **USB** verbinden, **hochladen**. Hilfe bei der Verbindung: [erste Schritte mBlock](/de/erste-schritte-mblock-5/).
@@ -109,6 +117,11 @@ Das hier beschriebene Projekt zum Herunterladen: **[premier_programme.mblock](/p
 Danach können Sie die Melodie mit **wiederhole** / **wiederhole fortlaufend** wiederholen lassen und dabei laufend testen. Dieselbe Logik in Code schreiben Sie im [Arduino-C-Kurs](/de/arduino/). Weitere Anleitungen unter [Anleitungen](/de/anleitungen/).
 
 Hardware (Affiliate): <a href="/go/az-de-cba2aade06/" rel="sponsored nofollow noopener">Makeblock mBot bei Amazon.de</a> — Tagespreis prüfen.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Klingt die Note nach dem Tastendruck, ist die Kette software → Board → Motoren in Ordnung. Nutzen Sie die Beispiel-.mblock-Datei als Reset, beheben Sie USB-Probleme vor Bluetooth und gehen Sie dann zur Ultraschall-Serie.</p>
+</section>
 
 ## Häufige Fragen
 

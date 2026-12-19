@@ -3,7 +3,12 @@ layout: ../../../layouts/EnPost.astro
 title: "Robot vacuums that work with Home Assistant: brands and how they integrate"
 description: "Roborock, Roomba, Ecovacs, SwitchBot, Shark, Xiaomi, Dreame: official or community integrations, local vs cloud, from Home Assistant docs. Table and buying advice."
 updated: "24 October 2026"
+heroImage: "/images/products/roborock-q7-m5.webp"
 ---
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Our HA pick: Roborock for local control; verify the exact model in Home Assistant docs.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Best local brand?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Roborock and Roomba per HA docs.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Dreame?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Community HACS only.</p></div></details></div></section>
 
 *Also available in [French](/domotique/robot-aspirateur-compatible-home-assistant/).*
 
@@ -15,6 +20,13 @@ A robot vacuum pays off when it runs **on its own**—when the house is empty, a
 </figure>
 
 ## At a glance
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>For Home Assistant prefer Roborock (official, local) or Roomba Wi‑Fi; check each model on the HA integration page before buying.</p>
+</div><div class="ans-i"><img src="/images/products/roborock-q7-m5.webp" alt="illustration" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 <div class="tableau empile">
 <table>
