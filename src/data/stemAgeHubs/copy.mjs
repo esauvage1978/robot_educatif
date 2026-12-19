@@ -149,7 +149,7 @@ export const BAND_COPY = {
 			lede: 'Hub pilier : repères par année, trois robots testés et liens vers nos guides 4, 5, 6 et 7 ans sans refaire le même article.',
 			metaTitle: 'Robots éducatifs 4–7 ans : hub par tranche (2026)',
 			metaDesc:
-				'Quel robot entre 4 et 7 ans ? Comparatif Botley 2.0, Code & Go et suites vers nos guides par année. Sans écran, séquences courtes et liens d’achat vérifiés.',
+				'Quel robot entre 4 et 7 ans ? Comparatif Botley 2.0, Code & Go et suites vers nos guides par année. Sans écran, séquences courtes et liens affiliés vérifiés.',
 			answerHtml:
 				'Entre <strong>4 et 7 ans</strong>, privilégiez un robot <strong>sans écran</strong> que l’enfant programme avec des flèches ou des cartes. <strong>Botley 2.0</strong> tient jusqu’à 7 ans ; la souris <strong>Code &amp; Go</strong> reste l’entrée la plus douce. Ouvrez ensuite le guide de l’âge exact (4, 5, 6 ou 7 ans) pour le détail.',
 			methodHtml:
@@ -317,7 +317,7 @@ export const BAND_COPY = {
 			lede: 'Collège et lycée : hub 10–14 ans avec mBot2, voiture ELEGOO et CyberPi, liens guides 10, 12, 14 ans et comparatif mBot2.',
 			metaTitle: 'Robots éducatifs 10–14 ans : hub collège (2026)',
 			metaDesc:
-				'Robot 10 à 14 ans : mBot2 Scratch/Python, ELEGOO Robot Car, CyberPi. Guides 10, 12 et 14 ans, comparatif mBot vs mBot2, liens d’achat vérifiés.',
+				'Robot 10 à 14 ans : mBot2 Scratch/Python, ELEGOO Robot Car, CyberPi. Guides 10, 12 et 14 ans, comparatif mBot vs mBot2, liens affiliés vérifiés.',
 			answerHtml:
 				'Pour <strong>10–14 ans</strong>, <strong>mBot2</strong> reste le pivot Scratch puis Python. <strong>ELEGOO Robot Car</strong> convient aux ados qui veulent Arduino ; <strong>CyberPi</strong> ou un <strong>mBot</strong> classique restent des rampes plus douces.',
 			methodHtml:
