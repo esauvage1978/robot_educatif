@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "mBlock online (Canada): open ide.mblock.cc free, no install"
-description: "Use mBlock online at ide.mblock.cc with no install: open in Chrome or Edge, free Scratch/Python in the browser, connect mBot over USB. Official link at the top."
+title: "mBlock online free (Canada): ide.mblock.cc — no download"
+description: "Program an mBot from ide.mblock.cc in Chrome — free, no install. Scratch/Python in the browser, USB on Windows, save .mblock files locally."
 updated: "19 December 2026"
 lang: "en-CA"
 ---

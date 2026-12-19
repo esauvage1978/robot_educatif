@@ -16,6 +16,7 @@ import { normalizeAstroBase } from './src/lib/astroBase.mjs';
 import { vitePluginDevWampUrlMirror } from './src/vite/dev-wamp-url-mirror.mjs';
 import { buildSitemapMetadata } from './src/lib/sitemapMetadata.mjs';
 import { isSearchPagePath } from './src/lib/siteSearch.mjs';
+import { excludeFromSitemap } from './src/lib/sitemapExclude.mjs';
 
 // Build metadata synchronously at config time
 const { articleDates, latestDate, domotiqueLatest } = buildSitemapMetadata();
@@ -124,8 +125,12 @@ export default defineConfig({
 				if (path.includes('/stats-articles-interne') || path.endsWith('/404') || isSearchPagePath(path)) {
 					return false;
 				}
-				
-return true;
+
+				if (excludeFromSitemap(path)) {
+					return false;
+				}
+
+				return true;
 			},
 			serialize: (item) => {
 				const url = new URL(item.url);

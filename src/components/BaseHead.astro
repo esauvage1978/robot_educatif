@@ -4,7 +4,6 @@
 import globalCss from '../styles/global.css?inline';
 import darkMobileFix from '../styles/dark-mobile-surfaces-fix.css?inline';
 import type { ImageMetadata } from 'astro';
-import FallbackImage from '../assets/blog-placeholder-1.jpg';
 import { SITE_TITLE, PINTEREST_ENABLED, PINTEREST_DOMAIN_VERIFY, ARTICLE_AUTHOR } from '../consts';
 import { withBase } from '../lib/siteUrl';
 import GoogleConsentDefault from './GoogleConsentDefault.astro';
@@ -21,6 +20,8 @@ interface Props {
 	preloadLcpImage?: string;
 	/** Ne pas indexer (pages internes, brouillons, etc.) */
 	noIndex?: boolean;
+	/** Désindexer tout en laissant suivre les liens (fiches partenaires, hubs promo) */
+	noIndexFollow?: boolean;
 	/** Type Open Graph (article | website) */
 	ogType?: 'article' | 'website';
 	/** Date de publication (articles) */
@@ -30,7 +31,18 @@ interface Props {
 }
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
-const { title: rawTitle, description: rawDescription, image: imageProp, preloadLcpImage, noIndex = false, ogType = 'website', pubDate, updatedDate } = Astro.props;
+const {
+	title: rawTitle,
+	description: rawDescription,
+	image: imageProp,
+	preloadLcpImage,
+	noIndex = false,
+	noIndexFollow = false,
+	ogType = 'website',
+	pubDate,
+	updatedDate,
+} = Astro.props;
+const FALLBACK_OG_IMAGE = '/mbot2-hero-v2.webp';
 const _p = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
 const title = fitPageTitle(rawTitle);
 const description = ensureMetaDescription(rawDescription, { title: rawTitle, pathname: Astro.url.pathname });
@@ -40,9 +52,9 @@ const hasExplicitImage =
 	!(typeof imageProp === 'string' &&
 		(imageProp.includes('blog-placeholder') || imageProp.includes('/images/blog-thumbnails/')));
 const autoOgImage = hasExplicitImage ? undefined : resolvePageOgImageFromPath(_p);
-const image = hasExplicitImage ? imageProp : autoOgImage ?? FallbackImage;
+const image = hasExplicitImage ? imageProp : autoOgImage ?? FALLBACK_OG_IMAGE;
 // Handle both ImageMetadata objects and plain string paths
-const imagePath = typeof image === 'string' ? image : (image?.src || FallbackImage.src);
+const imagePath = typeof image === 'string' ? image : (image?.src || FALLBACK_OG_IMAGE);
 const ogImageUrl = new URL(imagePath, Astro.site).toString();
 const isIllustration = imagePath.includes('/images/illustrations/');
 const ogW = isIllustration ? '960' : '1200';
@@ -85,7 +97,9 @@ const isNl = _p === '/nl/' || _p.startsWith('/nl/');
 	href={withBase('/rss.xml')}
 />
 <meta name="generator" content={Astro.generator} />
-{noIndex && <meta name="robots" content="noindex, nofollow" />}
+{(noIndexFollow || noIndex) && (
+	<meta name="robots" content={noIndexFollow ? 'noindex, follow' : 'noindex, nofollow'} />
+)}
 
 <!-- Polices RRI-17 : Inter (texte) + Space Grotesk (titres) -->
 <link rel="preload" href={withBase('/fonts/inter-latin-wght-normal.woff2')} as="font" type="font/woff2" crossorigin />

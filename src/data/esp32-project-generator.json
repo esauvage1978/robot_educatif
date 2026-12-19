@@ -1,0 +1,178 @@
+{
+  "boards": [
+    {
+      "id": "esp32-devkit",
+      "esphomeBoard": "esp32dev",
+      "labelKey": "boardDevkit",
+      "bomPart": "board-devkit",
+      "i2c": { "sda": "GPIO21", "scl": "GPIO22" },
+      "notesKey": "boardDevkitNote"
+    },
+    {
+      "id": "esp32-c3",
+      "esphomeBoard": "esp32-c3-devkitm-1",
+      "labelKey": "boardC3",
+      "bomPart": "board-c3",
+      "i2c": { "sda": "GPIO6", "scl": "GPIO7" },
+      "notesKey": "boardC3Note"
+    },
+    {
+      "id": "esp32-s3",
+      "esphomeBoard": "esp32-s3-devkitc-1",
+      "labelKey": "boardS3",
+      "bomPart": "board-s3",
+      "i2c": { "sda": "GPIO8", "scl": "GPIO9" },
+      "notesKey": "boardS3Note"
+    }
+  ],
+  "hubs": [
+    { "id": "ha", "labelKey": "hubHa", "yamlFlavor": "esphome" },
+    { "id": "homey", "labelKey": "hubHomey", "yamlFlavor": "esphome" },
+    { "id": "standalone", "labelKey": "hubStandalone", "yamlFlavor": "web" }
+  ],
+  "power": [
+    { "id": "usb", "labelKey": "powerUsb", "bomPart": "usb-psu" },
+    { "id": "battery", "labelKey": "powerBattery", "bomPart": "battery-kit" },
+    { "id": "din", "labelKey": "powerDin", "bomPart": "din-psu" }
+  ],
+  "bomParts": {
+    "board-devkit": { "asin": "B0B3Z7Z24M", "priceEur": 9, "priceGbp": 8, "priceUsd": 10, "priceCad": 14, "image": "/images/products/esp32-c6-devkitc.webp" },
+    "board-c3": { "asin": "B09Y7CR98D", "priceEur": 7, "priceGbp": 6, "priceUsd": 8, "priceCad": 11 },
+    "board-s3": { "asin": "B0F18J6G4C", "priceEur": 14, "priceGbp": 12, "priceUsd": 16, "priceCad": 22, "image": "/images/products/esp32-c6-devkitc.webp" },
+    "usb-psu": { "asin": "B0B3Z7Z24M", "priceEur": 0, "optional": true },
+    "battery-kit": { "priceEur": 12, "priceGbp": 11, "priceUsd": 14, "priceCad": 18 },
+    "din-psu": { "priceEur": 18, "priceGbp": 16, "priceUsd": 22, "priceCad": 28 },
+    "dupont": { "priceEur": 6, "priceGbp": 5, "priceUsd": 7, "priceCad": 9 },
+    "bme280": { "asin": "B01M8KJ3VY", "priceEur": 6, "priceGbp": 5, "priceUsd": 7, "priceCad": 9 },
+    "sht40": { "asin": "B08SFH6C6W", "priceEur": 8, "priceGbp": 7, "priceUsd": 9, "priceCad": 12 },
+    "scd41": { "asin": "B09P2P58BS", "priceEur": 42, "priceGbp": 38, "priceUsd": 45, "priceCad": 58 },
+    "sgp40": { "priceEur": 18, "priceGbp": 16, "priceUsd": 20, "priceCad": 26 },
+    "lm393": { "priceEur": 3, "priceGbp": 3, "priceUsd": 4, "priceCad": 5 },
+    "pzem": { "priceEur": 22, "priceGbp": 20, "priceUsd": 24, "priceCad": 32 },
+    "water-probe": { "priceEur": 4, "priceGbp": 4, "priceUsd": 5, "priceCad": 6 },
+    "relay-3v3": { "asin": "B07VGSDRT5", "priceEur": 4, "priceGbp": 4, "priceUsd": 5, "priceCad": 7 },
+    "flyback-diode": { "priceEur": 1, "priceGbp": 1, "priceUsd": 1, "priceCad": 2 },
+    "soil-cap": { "priceEur": 3, "priceGbp": 3, "priceUsd": 4, "priceCad": 5 },
+    "pump-relay": { "asin": "B07VGSDRT5", "priceEur": 6, "priceGbp": 5, "priceUsd": 7, "priceCad": 9 },
+    "ld2410": { "asin": "B0BSXCLR8R", "priceEur": 12, "priceGbp": 11, "priceUsd": 14, "priceCad": 18 },
+    "reed": { "priceEur": 5, "priceGbp": 4, "priceUsd": 6, "priceCad": 8 },
+    "enclosure": { "priceEur": 8, "priceGbp": 7, "priceUsd": 9, "priceCad": 12 }
+  },
+  "projects": [
+    {
+      "id": "linky",
+      "difficulty": 4,
+      "timeHours": "2–4",
+      "esp32ProjectId": "energy-meter",
+      "guideFr": null,
+      "wiring": [
+        { "signal": "VCC", "role": "sensorPower", "voltage": "3.3V", "gpioKey": "3V3" },
+        { "signal": "GND", "role": "ground", "voltage": "GND", "gpioKey": "GND" },
+        { "signal": "DO", "role": "pulseIn", "voltage": "3.3V", "gpioDefault": "GPIO10", "gpioByBoard": { "esp32-c3": "GPIO4", "esp32-s3": "GPIO10" } }
+      ],
+      "bom": ["board-s3", "lm393", "dupont", "enclosure"],
+      "bomFr": ["board-s3", "lm393", "dupont", "enclosure"],
+      "bomIntl": ["board-s3", "pzem", "dupont", "enclosure"],
+      "yamlId": "linky",
+      "safetyKey": "safetyLinky"
+    },
+    {
+      "id": "co2",
+      "difficulty": 3,
+      "timeHours": "2–3",
+      "guideFr": "/domotique/raspberry-pi-capteur-co2-scd41-home-assistant/",
+      "guideEn": "/en/smart-home/raspberry-pi-co2-scd41-home-assistant/",
+      "wiring": [
+        { "signal": "VCC", "role": "sensorPower", "voltage": "3.3V", "gpioKey": "3V3" },
+        { "signal": "GND", "role": "ground", "voltage": "GND", "gpioKey": "GND" },
+        { "signal": "SDA", "role": "i2cSda", "voltage": "3.3V", "gpioKey": "i2cSda" },
+        { "signal": "SCL", "role": "i2cScl", "voltage": "3.3V", "gpioKey": "i2cScl" }
+      ],
+      "bom": ["board-s3", "scd41", "sgp40", "dupont", "enclosure"],
+      "yamlId": "co2"
+    },
+    {
+      "id": "water-leak",
+      "difficulty": 2,
+      "timeHours": "1–2",
+      "esp32ProjectId": "water-leak",
+      "wiring": [
+        { "signal": "VCC", "role": "sensorPower", "voltage": "3.3V", "gpioKey": "3V3" },
+        { "signal": "GND", "role": "ground", "voltage": "GND", "gpioKey": "GND" },
+        { "signal": "SIG", "role": "digitalIn", "voltage": "3.3V", "gpioDefault": "GPIO4", "gpioByBoard": { "esp32-devkit": "GPIO4", "esp32-c3": "GPIO3", "esp32-s3": "GPIO4" } }
+      ],
+      "bom": ["board-c3", "water-probe", "dupont", "enclosure"],
+      "yamlId": "water-leak"
+    },
+    {
+      "id": "weather",
+      "difficulty": 2,
+      "timeHours": "1–2",
+      "esp32ProjectId": "weather-station",
+      "wiring": [
+        { "signal": "VCC", "role": "sensorPower", "voltage": "3.3V", "gpioKey": "3V3" },
+        { "signal": "GND", "role": "ground", "voltage": "GND", "gpioKey": "GND" },
+        { "signal": "SDA", "role": "i2cSda", "voltage": "3.3V", "gpioKey": "i2cSda" },
+        { "signal": "SCL", "role": "i2cScl", "voltage": "3.3V", "gpioKey": "i2cScl" }
+      ],
+      "bom": ["board-s3", "bme280", "sht40", "dupont", "enclosure"],
+      "yamlId": "weather"
+    },
+    {
+      "id": "fil-pilote",
+      "difficulty": 4,
+      "timeHours": "2–3",
+      "guideFr": "/domotique/test-heatzy-pilote-pro-fil-pilote-homey/",
+      "guideEn": "/en/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
+      "wiring": [
+        { "signal": "IN", "role": "relayIn", "voltage": "3.3V", "gpioDefault": "GPIO5", "gpioByBoard": { "esp32-c3": "GPIO5", "esp32-s3": "GPIO5" } },
+        { "signal": "COM/NO", "role": "pilotWire", "voltage": "pilot", "gpioKey": "relayContact", "safetyKey": "safety230" }
+      ],
+      "bom": ["board-c3", "relay-3v3", "flyback-diode", "dupont", "enclosure"],
+      "yamlId": "fil-pilote",
+      "safetyKey": "safetyFilPilote"
+    },
+    {
+      "id": "irrigation",
+      "difficulty": 3,
+      "timeHours": "2–4",
+      "esp32ProjectId": "irrigation",
+      "wiring": [
+        { "signal": "VCC", "role": "sensorPower", "voltage": "3.3V", "gpioKey": "3V3" },
+        { "signal": "GND", "role": "ground", "voltage": "GND", "gpioKey": "GND" },
+        { "signal": "AO", "role": "analogIn", "voltage": "3.3V", "gpioDefault": "GPIO34", "gpioByBoard": { "esp32-c3": "GPIO4", "esp32-s3": "GPIO4" } },
+        { "signal": "IN", "role": "relayIn", "voltage": "3.3V", "gpioDefault": "GPIO5", "gpioByBoard": { "esp32-c3": "GPIO5", "esp32-s3": "GPIO5" } }
+      ],
+      "bom": ["board-devkit", "soil-cap", "pump-relay", "dupont", "enclosure"],
+      "yamlId": "irrigation"
+    },
+    {
+      "id": "mmwave",
+      "difficulty": 3,
+      "timeHours": "2–3",
+      "esp32ProjectId": "mmwave-presence",
+      "wiring": [
+        { "signal": "VCC", "role": "sensorPower", "voltage": "3.3V", "gpioKey": "3V3" },
+        { "signal": "GND", "role": "ground", "voltage": "GND", "gpioKey": "GND" },
+        { "signal": "TX→RX", "role": "uartRx", "voltage": "3.3V", "gpioDefault": "GPIO16", "gpioByBoard": { "esp32-c3": "GPIO20", "esp32-s3": "GPIO17" } },
+        { "signal": "RX→TX", "role": "uartTx", "voltage": "3.3V", "gpioDefault": "GPIO17", "gpioByBoard": { "esp32-c3": "GPIO21", "esp32-s3": "GPIO18" } }
+      ],
+      "bom": ["board-s3", "ld2410", "dupont", "enclosure"],
+      "yamlId": "mmwave"
+    },
+    {
+      "id": "garage",
+      "difficulty": 3,
+      "timeHours": "2–3",
+      "esp32ProjectId": "garage-door",
+      "wiring": [
+        { "signal": "IN", "role": "relayIn", "voltage": "3.3V", "gpioDefault": "GPIO5", "gpioByBoard": { "esp32-c3": "GPIO5", "esp32-s3": "GPIO5" } },
+        { "signal": "COM/NO", "role": "dryContact", "voltage": "dry", "gpioKey": "relayContact" },
+        { "signal": "SIG", "role": "reedIn", "voltage": "3.3V", "gpioDefault": "GPIO4", "gpioByBoard": { "esp32-c3": "GPIO4", "esp32-s3": "GPIO4" } }
+      ],
+      "bom": ["board-c3", "relay-3v3", "reed", "dupont", "enclosure"],
+      "yamlId": "garage",
+      "safetyKey": "safetyGarage"
+    }
+  ]
+}
