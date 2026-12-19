@@ -2,17 +2,26 @@
 layout: ../../layouts/EsPost.astro
 title: "Thymio 3 (2026): novedades, precio 237 € y comparativa con mBot2"
 description: "Thymio 3 llega en septiembre de 2026 por unos 237 €: sensores, VPL y batería. ¿Mejor que el Makeblock mBot2 (~168 €)? Opinión, escuela y comparativa."
+heroImage: "/images/models/makeblock-mbot2.webp"
 updated: "28 de octubre de 2026"
 ---
 
 *Aviso: los enlaces de Amazon pueden generar una comisión sin coste extra. Los precios cambian a menudo—compruebe antes de comprar.*
 
-> **Respuesta directa (octubre 2026)** — **Thymio 3** (sept. 2026, **237 €**) apunta a **secundaria** con **VPL** y muchos sensores; **mBot2** (~**168 €**) encaja mejor si buscas **Python**, **CyberPi** y **Makeblock/mBlock**.
+<section class="gt-answer"><div class="gt-answer__body"><h2 id="respuesta-en-30-segundos">La respuesta en 30 segundos</h2><p><strong>mBot2</strong> como alternativa documentada a SPIKE/Thymio para Python.</p></div><figure class="gt-answer__media"><img src="/images/models/makeblock-mbot2.webp" alt="mBot2" width="1200" height="800" loading="eager" decoding="async" /></figure></section>
+ **Respuesta directa (octubre 2026)** — **Thymio 3** (sept. 2026, **237 €**) apunta a **secundaria** con **VPL** y muchos sensores; **mBot2** (~**168 €**) encaja mejor si buscas **Python**, **CyberPi** y **Makeblock/mBlock**.
 
 ![Makeblock mBot2: chasis de aluminio azul, dos ruedas y sensores delanteros](/images/models/makeblock-mbot2.webp)
 
 El **mBot2** de arriba es el robot de esta comparativa: unos **168 €**, frente a **237 €** de precio de lista del **Thymio 3** (septiembre de 2026).
 
+
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
+<article class="cmp-c v"><div class="brand"><b>Makeblock</b> · mBot2</div><div><h3 class="pname">mBot2</h3></div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-es-995228ebcb/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Ver oferta</span></a></div><p class="when rx-affl">enlace de afiliado</p></article>
+<article class="cmp-c"><div class="brand"><b>Makeblock</b> · mBot</div><div><h3 class="pname">mBot</h3></div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-es-3d4cce7de1/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Ver oferta</span></a></div><p class="when rx-affl">enlace de afiliado</p></article>
+</div></div>
 ## ⚡ Precios y disponibilidad inmediata (edición 2026)
 
 <div class="tableau empile"><table>

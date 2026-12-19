@@ -2,8 +2,28 @@
 layout: ../../layouts/DePost.astro
 title: "Thymio 3 (2026): Neuerungen, Preis 237 € und Vergleich mit mBot2"
 description: "Thymio 3 erscheint September 2026 für ca. 237 €: Sensoren, VPL, Akku. Besser als Makeblock mBot2 (~168 €)? Test, Schule und Vergleich für Familien."
+heroImage: "/images/models/makeblock-mbot2.webp"
+schemaUpdated: "2026-10-28"
+faqSchema:
+  - question: "Thymio 3 oder mBot2 als erster Heimroboter?"
+    answer: "mBot2 für Scratch und Python auf CyberPi. Thymio 3 wenn die Schule VPL nutzt und Sie sensorreiche Robotik ohne Kind-Display wollen."
+  - question: "Hat Thymio 3 Python?"
+    answer: "Nein wie mBot2 — VPL3 auf dem Roboter, Aseba Studio am PC."
 updated: "28. Oktober 2026"
 ---
+
+<section class="gt-answer"><div class="gt-answer__body"><h2 id="antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p><strong>Thymio 3</strong> (~237 €) für <strong>VPL</strong> und viele Sensoren in der Sekundarstufe. <strong>mBot2</strong> für <strong>Python</strong>, <strong>WLAN</strong> und Makeblock/mBlock.</p></div>
+<figure class="gt-answer__media"><img src="/images/models/makeblock-mbot2.webp" alt="mBot2" width="1200" height="800" loading="eager" decoding="async" /></figure></section>
+
+<section class="gt-points">
+<h2 id="kaufkriterien">Was vor dem Kauf prüfen</h2>
+<div class="gt-points__grid">
+<div class="gt-point"><h3>Schule vs. Zuhause</h3><p><strong>Thymio</strong> wenn die Klasse <strong>VPL</strong> nutzt. <strong>mBot2</strong> für Scratch→Python zu Hause.</p></div>
+<div class="gt-point"><h3>Budget Klassensatz</h3><p>Thymio 3 kostet pro Einheit oft ~70 € mehr — bei 10 Robotern schnell spürbar.</p></div>
+<div class="gt-point"><h3>WLAN / Python</h3><p>Nur <strong>mBot2</strong> mit CyberPi für WLAN und ernsthaftes Python in mBlock.</p></div>
+</div>
+</section>
 
 *Hinweis: Amazon-Links auf dieser Seite können uns eine Provision einbringen, ohne Mehrkosten für Sie. Preise ändern sich häufig—bitte vor dem Kauf prüfen.*
 
@@ -21,11 +41,11 @@ Der **mBot2** oben ist der Roboter dieser Gegenüberstellung: Amazon.de nannte i
 <tr>
 <td data-label="Produkt"><span class="td-val"><strong>Makeblock mBot2</strong></span></td>
 <td data-label="Richtpreis (Okt. 2026)"><span class="td-val" data-amazon-price="1">158,90 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.de/dp/B0919F9CKS?tag=roboteducat00-21" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Preis prüfen →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-de-4ea6c3bb28/" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Preis prüfen →</a></span></td>
 </tr><tr>
 <td data-label="Produkt"><span class="td-val"><strong>Makeblock mBot2 Rover</strong></span></td>
 <td data-label="Richtpreis (Okt. 2026)"><span class="td-val" data-amazon-price="1">Tagespreis ansehen</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.de/dp/B0919F9CKS?tag=roboteducat00-21" rel="sponsored nofollow noopener" target="_blank">Preis prüfen →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-de-4ea6c3bb28/" rel="sponsored nofollow noopener" target="_blank">Preis prüfen →</a></span></td>
 </tr><tr>
 <td data-label="Produkt"><span class="td-val"><strong>Makeblock mBot Ranger</strong></span></td>
 <td data-label="Richtpreis (Okt. 2026)"><span class="td-val">~159–189 €</span></td>
@@ -93,5 +113,28 @@ Der **mBot2** oben ist der Roboter dieser Gegenüberstellung: Amazon.de nannte i
 </table>
 </div>
 
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
+<article class="cmp-c"><div class="brand"><b>Mobsya</b> · Thymio 3</div><div><h3 class="pname">Thymio 3</h3></div>
+<div class="cmp-body"><img src="/images/models/makeblock-mbot2.webp" alt="Thymio 3" width="300" height="300" loading="lazy" decoding="async" data-nozoom></div>
+<p class="when">Offizielle Vertriebskanäle — kein /go/-Eintrag</p></article>
+<article class="cmp-c v"><div class="brand"><b>Makeblock</b> · mBot2</div><div><h3 class="pname">mBot2</h3></div>
+<div class="cmp-body"><img src="/images/products/mbot2.webp" alt="mBot2" width="300" height="300" loading="lazy" decoding="async" data-nozoom></div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-de-4ea6c3bb28/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Angebot ansehen</span></a></div><p class="when rx-affl">Partnerlink</p></article>
+</div></div>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<div class="rx"><div class="cmp rx-one"><article class="cmp-c v"><div class="brand"><b>Makeblock</b> · mBot2</div>
+<div><span class="pname">mBot2 für die meisten Familien</span></div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-de-4ea6c3bb28/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>mBot2 auf Amazon.de</span></a></div>
+<p class="when rx-affl">Partnerlink</p></article></div></div></section>
+
+
 Für den **ersten Heimroboter**: [bester programmierbarer Roboter](/de/bester-programmierbarer-roboter-fuer-kinder/).
+
+<h2 id="faq">FAQ</h2>
+
+### Thymio 3 oder mBot2 zu Hause?
+**mBot2** für Python und Makeblock. **Thymio 3** wenn die Schule VPL vorgibt.
+
+### Hat Thymio Python?
+Nein — **VPL3** und **Aseba**, nicht wie CyberPi auf dem mBot2.
 

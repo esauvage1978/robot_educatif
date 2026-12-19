@@ -2,6 +2,7 @@
 layout: ../../layouts/DePost.astro
 title: "Lernroboter unter 100 €: beste Kits 2026"
 description: "Programmierbare Roboter unter 100 €: Makeblock mBot, ELEGOO Car und Penguin — Kriterien, Preisspannen Oktober 2026, mBlock- und Arduino-Fehlersuche."
+heroImage: "/images/products/mbot.webp"
 updated: "31. Oktober 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
@@ -15,6 +16,14 @@ faqSchema:
     answer: "PC/Tablet mit mBlock oder Arduino-IDE, Batterien, aktuelle App-Bewertungen, Liefertermin. Erste Einrichtung: 30–60 Minuten Erwachsenenzeit."
 ---
 
+<section class="gt-answer"><div class="gt-answer__body"><h2 id="antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p>Unter 100 €: für <strong>8–12 Jahre</strong> meist <strong>mBot</strong>; für <strong>12+</strong> mit Arduino oft <strong>ELEGOO Car</strong>; <strong>Penguin</strong> zum Testen.</p></div>
+<figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="mBot" width="1200" height="800" loading="eager" decoding="async" /></figure></section>
+<section class="gt-points"><h2 id="kaufkriterien">Kaufkriterien</h2><div class="gt-points__grid">
+<div class="gt-point"><h3>Software</h3><p>mBlock oder Arduino-IDE vor dem Auspacken testen.</p></div>
+<div class="gt-point"><h3>Gesamtkosten</h3><p>Akkus und Matte einplanen.</p></div>
+<div class="gt-point"><h3>Community</h3><p>Makeblock oder ELEGOO statt No-Name.</p></div>
+</div></section>
 Einige Links sind Affiliate-Links. **Preise unten sind indikative EU-Spannen (Oktober 2026)** — immer den aktuellen Shop-Preis, die genaue SKU und die Lieferung prüfen.
 
 > **Kurzantwort (Oktober 2026)** — **Unter 100 €** ist für **8–12-Jährige**, die Roboterik entdecken, meist der **Makeblock mBot** (beobachtet **~85–109 €**) die sicherste Wahl: kurzer Aufbau, **Scratch**-Blöcke in **mBlock**, viele Sensoren, große Community. Für **12+** mit **Elektronik**- und **Kamera**-Interesse: **ELEGOO Smart Robot Car V4.0** (~**75–95 €**). Der **Penguin Bot** (~**35–45 €**) eignet sich zum **Interesse testen** oder als **Zweitroboter**.
@@ -103,6 +112,20 @@ Bei **~90 €** Budget direkt **mBot** statt Penguin allein.
 | **ELEGOO Car** | ~75–95 € | 12+ | Arduino C | Ja |
 | **Penguin** | ~35–45 € | 8+ | Presets / Arduino | Nein |
 
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
+<article class="cmp-c v"><div class="brand"><b>Makeblock</b> · mBot</div><div><h3 class="pname">mBot</h3></div>
+<div class="cmp-body"><img src="/images/products/mbot.webp" alt="mBot" width="300" height="300" loading="lazy" decoding="async" data-nozoom></div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-de-cba2aade06/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Angebot ansehen</span></a></div><p class="when rx-affl">Partnerlink</p></article>
+<article class="cmp-c"><div class="brand"><b>ELEGOO</b> · Penguin</div><div><h3 class="pname">Penguin Bot</h3></div>
+<div class="cmp-body"><img src="/images/products/elegoo-penguin.webp" alt="Penguin" width="300" height="300" loading="lazy" decoding="async" data-nozoom></div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-de-20694a79fe/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Angebot ansehen</span></a></div><p class="when rx-affl">Partnerlink</p></article>
+</div></div>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<div class="rx"><div class="cmp rx-one"><article class="cmp-c v"><div class="brand"><b>Makeblock</b> · mBot</div>
+<div><span class="pname">mBot unter 100 €</span></div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-de-cba2aade06/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>mBot auf Amazon.de</span></a></div>
+<p class="when rx-affl">Partnerlink</p></article></div></div></section>
+
 ## Häufige Fehler
 
 | Fehler | Lösung |
@@ -127,7 +150,7 @@ Bei **~90 €** Budget direkt **mBot** statt Penguin allein.
 - [Programmierbare Lernroboter — Amazon.de](/go/az-de-5624342488)
 - [Scratch-Roboter Kinder — Amazon.de](/go/az-de-2ff9b9baba)
 
-## FAQ
+<h2 id="faq">FAQ</h2>
 
 ### Ohne Roboter lernen?
 

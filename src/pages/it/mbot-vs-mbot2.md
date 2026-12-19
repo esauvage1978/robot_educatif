@@ -2,6 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "mBot vs mBot2: differenze, prezzi e quale scegliere"
 description: "Confronto mBot vs mBot2 2026: prezzi indicativi ottobre, CyberPi, Python, RJ25 e mBuild. Quale robot Makeblock per età, budget e accessori extra."
+heroImage: "/images/illustrations/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants.webp"
 updated: "31 ottobre 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
@@ -14,6 +15,42 @@ faqSchema:
   - question: "Serve l'mBot2 per imparare Python?"
     answer: "L'mBot2 rende Python naturale grazie a CyberPi e mBlock. L'mBot classico resta centrato sui blocchi; per Python serio senza ricomprare, l'mBot2 è spesso la scelta migliore."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="risposta-in-30-secondi">La risposta in 30 secondi</h2>
+<p>Scegli l'<strong>mBot</strong> per un primo robot <strong>Scratch / mBlock</strong> con budget contenuto (<strong>mCore</strong>, pile AA, sensori <strong>RJ25</strong>). Scegli l'<strong>mBot2</strong> se vuoi <strong>Python</strong>, schermo <strong>CyberPi</strong>, <strong>Wi‑Fi</strong>, batteria Li-ion e motori con <strong>encoder</strong>. Gli accessori <strong>RJ25</strong> del mBot classico <strong>non</strong> vanno sul mBot2: usa moduli <strong>mBuild</strong>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/models/makeblock-mbot2.webp" alt="Makeblock mBot2 con CyberPi" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="controlli-prima">Cosa controllare prima dell'acquisto</h2>
+<div class="gt-points__grid">
+<div class="gt-point">
+<h3>Età e pazienza</h3>
+<p>mBot va bene in molti laboratori dagli 8 anni con un adulto. mBot2 ha più senso da 9–10 anni con progetti lunghi e codice testuale.</p>
+</div>
+<div class="gt-point">
+<h3>Generazione accessori</h3>
+<p>Verifica se gli extra sono <strong>RJ25</strong> (mBot classico) o <strong>mBuild</strong> (mBot2). Mescolare senza scheda Makeblock è l'errore costoso più comune.</p>
+</div>
+<div class="gt-point">
+<h3>Computer a casa</h3>
+<p>Entrambi richiedono <strong>mBlock</strong> su PC o tablet — <a href="/it/installare-mblock-5-windows/">guida mBlock 5</a>.</p>
+</div>
+</div>
+</section>
+
+<div class="article-toc" role="navigation" aria-label="Sommario">
+<p class="article-toc-title">Sommario</p>
+<ul>
+<li><a href="#risposta-in-30-secondi">Risposta in 30 s</a></li>
+<li><a href="#controlli-prima">Cosa controllare</a></li>
+<li><a href="#tabella">Tabella</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ul>
+</div>
 
 > **Trasparenza affiliati** — Alcuni link portano ad Amazon.it (partner). Acquisti idonei possono generare una commissione per il sito, senza costi extra per te. **Prezzi indicativi: ottobre 2026** — controlla sempre il prezzo in annuncio.
 
@@ -74,20 +111,66 @@ I dettagli possono variare leggermente per **revisione** del kit.
 
 **In sintesi**: l’**mBot** copre **scoperta e prime sfide**; l’**mBot2** aggiunge **progetti ambiziosi** (precisione, schermo, suono) e **Scratch → Python**. Approfondimento: [CyberPi](/it/makeblock-cyberpi-panoramica/) e [mBot: il mio primo robot](/it/mbot-il-mio-primo-robot-educativo/).
 
-<div class="merchant-cards-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1.25rem 0;">
-  <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot</a></h3>
-    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Ingresso · pile AA · porte RJ25.</p>
-    <p style="margin:0 0 0.75rem;font-weight:700;"><a href="https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">89,99 € il 9 novembre 2026 — verifica il prezzo del giorno</a></p>
-    <a href="https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank" style="display:inline-block;background:#ff9900;color:#111;font-weight:700;padding:0.55rem 0.9rem;border-radius:8px;text-decoration:none;font-size:0.9rem;">Controlla il prezzo su Amazon</a>
-  </div>
-  <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2</a></h3>
-    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">CyberPi · Python · batteria Li-ion.</p>
-    <p style="margin:0 0 0.75rem;font-weight:700;"><a href="https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">169,99 € il 9 novembre 2026 — verifica il prezzo del giorno</a></p>
-    <a href="https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank" style="display:inline-block;background:#ff9900;color:#111;font-weight:700;padding:0.55rem 0.9rem;border-radius:8px;text-decoration:none;font-size:0.9rem;">Controlla il prezzo su Amazon</a>
-  </div>
+
+
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
+<article class="cmp-c">
+<div class="brand"><b>Makeblock</b> · mBot</div>
+<div><h3 class="pname">mBot (klassisch)</h3></div>
+<div class="cmp-body">
+<img src="/images/products/mbot.webp" alt="Makeblock mBot" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat">
+<div><h5><span>Per chi?</span></h5><p>Prime laboratori, budget contenuto, blocchi dagli 8 anni circa.</p></div>
+<div><h5><span>Punti forti</span></h5><ul class="checks"><li>Percorso mBlock / Scratch</li><li>Ecosistema RJ25</li><li>Prezzo d'ingresso più basso</li></ul></div>
+<div><h5><span>Debolezza</span></h5><p>Nessun display a colori; pile AA; percorso Python limitato.</p></div>
+<div><h5><span>Difetto principale</span></h5><p>Accessori RJ25 della vecchia generazione <strong>non</strong> vanno sul mBot2.</p></div>
 </div>
+</div>
+<div class="cmp-foot">
+<span class="price"><span><b>Vedi su Amazon.it</b><small>su Amazon.it</small></span></span>
+<a class="cta v" href="/go/az-it-2b788b17eb/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Vedi offerta</span></a>
+</div>
+<p class="when rx-affl">link affiliato</p>
+</article>
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · mBot2</div>
+<div><h3 class="pname">mBot2</h3></div>
+<div class="cmp-body">
+<img src="/images/products/mbot2.webp" alt="Makeblock mBot2" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat">
+<div><h5><span>Per chi?</span></h5><p>Da 10 anni se vuoi Python, Wi‑Fi e progetti pluriennali.</p></div>
+<div><h5><span>Punti forti</span></h5><ul class="checks"><li>Display CyberPi e Python</li><li>Encoder e giroscopio</li><li>Batteria Li-ion USB-C</li></ul></div>
+<div><h5><span>Debolezza</span></h5><p>Prezzo più alto; solo accessori mBuild; avvio più impegnativo.</p></div>
+<div><h5><span>Difetto principale</span></h5><p>Non compatibile con pacchi RJ25 del mBot classico senza verifica adattatori.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<span class="price"><span><b>Vedi su Amazon.it</b><small>su Amazon.it</small></span></span>
+<a class="cta v" href="/go/az-it-9c79b7f2c0/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Vedi offerta</span></a>
+</div>
+<p class="when rx-affl">link affiliato</p>
+</article>
+</div></div>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<div class="rx"><div class="cmp rx-one">
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · mBot2</div>
+<div><span class="pname">mBot2 per uso pluriennale</span></div>
+<div class="cmp-body">
+<a href="/go/az-it-9c79b7f2c0/" target="_blank" rel="sponsored nofollow noopener"><img src="/images/products/mbot2.webp" alt="Makeblock mBot2" width="300" height="300" loading="lazy" decoding="async" data-nozoom></a>
+<div class="feat">
+<div><h5><span>Perché lo scegliamo</span></h5><p>Python, schermo, batteria e encoder giustificano il salto per anni di uso. Resta sull'<strong>mBot</strong> se il budget è stretto e i blocchi bastano.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-it-9c79b7f2c0/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>mBot2 su Amazon.it</span></a>
+</div>
+<p class="when rx-affl">link affiliato</p>
+</article>
+</div></div>
+</section>
 
 ## Accessori ed evolutività
 
@@ -135,8 +218,8 @@ Al college, quando contano il testo e Arduino, la [guida robot programmabile 12 
 
 ## Acquistare su Amazon.it (affiliati)
 
-- [mBot Makeblock su Amazon.it](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21)
-- [mBot2 Makeblock su Amazon.it](https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21)
+- [mBot Makeblock su Amazon.it](/go/az-it-2b788b17eb/
+- [mBot2 Makeblock su Amazon.it](/go/az-it-9c79b7f2c0/
 
 *Link affiliati — commissione possibile su acquisti idonei, senza sovraccosto.*
 
@@ -147,7 +230,7 @@ Al college, quando contano il testo e Arduino, la [guida robot programmabile 12 
 - [Miglior robot programmabile](/it/miglior-robot-programmabile-per-bambini/)
 - [Thymio 3 vs mBot2](/it/thymio-3-recensione-prezzo-vs-mbot2/)
 
-## FAQ
+<h2 id="faq">FAQ</h2>
 
 ### Gli accessori RJ25 v1 vanno sul mBot2?
 

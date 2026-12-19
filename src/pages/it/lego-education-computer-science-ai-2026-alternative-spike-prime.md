@@ -2,13 +2,22 @@
 layout: ../../layouts/ItPost.astro
 title: "LEGO Education Computer Science & AI (2026): prezzo e alternative a Spike"
 description: "Kit LEGO CS & AI da aprile 2026 (~339,95 $): hub, sensori IA, Python. Alternative mBot2 e confronto con SPIKE Prime fuori catalogo (giugno 2026)."
+heroImage: "/images/models/makeblock-mbot2.webp"
 updated: "28 ottobre 2026"
 ---
 
 *Informativa: i link Amazon in questa pagina possono generare una commissione senza costi aggiuntivi. I prezzi cambiano spesso—verificate prima dell'acquisto.*
 
-> **Risposta diretta (ottobre 2026)** — Il kit **LEGO Education Computer Science & AI** (**339,95 $** da **aprile 2026**) sostituisce le vendite dirette **SPIKE**; per **~170 € Python** senza mattoncini, **mBot2** resta l'alternativa più documentata.
+<section class="gt-answer"><div class="gt-answer__body"><h2 id="respuesta-en-30-segundos">La risposta in 30 secondi</h2><p><strong>mBot2</strong> como alternativa documentada a SPIKE/Thymio para Python.</p></div><figure class="gt-answer__media"><img src="/images/models/makeblock-mbot2.webp" alt="mBot2" width="1200" height="800" loading="eager" decoding="async" /></figure></section>
+ **Risposta diretta (ottobre 2026)** — Il kit **LEGO Education Computer Science & AI** (**339,95 $** da **aprile 2026**) sostituisce le vendite dirette **SPIKE**; per **~170 € Python** senza mattoncini, **mBot2** resta l'alternativa più documentata.
 
+
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
+<article class="cmp-c v"><div class="brand"><b>Makeblock</b> · mBot2</div><div><h3 class="pname">mBot2</h3></div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-it-9c79b7f2c0/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Vedi offerta</span></a></div><p class="when rx-affl">link affiliato</p></article>
+<article class="cmp-c"><div class="brand"><b>Makeblock</b> · mBot</div><div><h3 class="pname">mBot</h3></div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-it-2b788b17eb/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Vedi offerta</span></a></div><p class="when rx-affl">link affiliato</p></article>
+</div></div>
 ## ⚡ Prezzi e disponibilità immediata (edizione 2026)
 
 <div class="tableau empile"><table>

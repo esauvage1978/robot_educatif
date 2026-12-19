@@ -5,6 +5,7 @@ description: "Comparativa de los módulos Shelly Gen4 empotrables: carga máxima
 updated: "23 de octubre de 2026"
 ---
 
+<section class="gt-answer"><div class="gt-answer__body"><h2 id="respuesta-en-30-segundos">30 s</h2><p><strong>Shelly 1PM</strong> con medición; <strong>2PM</strong> persiana; <strong>1L</strong> sin neutro — datos oficiales.</p></div></section>
 Los módulos **Shelly Gen4** se instalan detrás de un interruptor o enchufe existente y convierten en «inteligentes» luces, persianas o aparatos sin cambiar los mecanismos. Todos los modelos de esta página admiten **Wi-Fi, Bluetooth, Zigbee 3.0 y Matter** y funcionan con la app de Shelly, Home Assistant, Google Home, Alexa y SmartThings. No los hemos probado: los datos proceden de la [base de conocimiento oficial de Shelly](https://kb.shelly.cloud/knowledge-base/) y de la [tienda Shelly España](https://www.shelly.com/es/products/shelly-1-gen4), consultadas el 23 de octubre de 2026.
 
 <aside class="article-callout" role="note"><p><strong>Seguridad</strong></p><p>Estos módulos se conectan a la red de 230 V. La instalación en la caja de mecanismos debe hacerla un instalador electricista autorizado, conforme al REBT.</p></aside>
@@ -90,6 +91,13 @@ Los módulos **Shelly Gen4** se instalan detrás de un interruptor o enchufe exi
 </div>
 
 Fuentes: fichas KB [Shelly 1 Gen4](https://kb.shelly.cloud/knowledge-base/shelly-1-gen4), [1PM Gen4](https://kb.shelly.cloud/knowledge-base/shelly-1pm-gen4), [2PM Gen4](https://kb.shelly.cloud/knowledge-base/shelly-2pm-gen4), [i4 Gen4](https://kb.shelly.cloud/knowledge-base/shelly-i4-gen4), [1L Gen4](https://kb.shelly.cloud/knowledge-base/shelly-1l-gen4). Protección previa exigida por el fabricante: magnetotérmico curva B o C, máx. 16 A (10 A para el 1L).
+
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
+<article class="cmp-c v"><div class="brand"><b>SONOFF</b> · ZBDongle-E</div><div><h3 class="pname">Coordinador Zigbee</h3></div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-es-a772e10f6e/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Ver oferta</span></a></div><p class="when rx-affl">enlace de afiliado</p></article>
+<article class="cmp-c"><div class="brand"><b>Nabu Casa</b> · Green</div><div><h3 class="pname">Home Assistant</h3></div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-es-1d841ba8de/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Ver oferta</span></a></div><p class="when rx-affl">enlace de afiliado</p></article>
+</div></div>
 
 ## 2. ¿Cuál elegir?
 

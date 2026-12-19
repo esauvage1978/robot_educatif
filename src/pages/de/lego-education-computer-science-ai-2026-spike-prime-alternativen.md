@@ -1,5 +1,6 @@
 ---
 layout: ../../layouts/DePost.astro
+heroImage: "/images/illustrations/alternatives-lego-spike-comparatif-2026.webp"
 title: "LEGO Education Computer Science & AI (2026): Preis und Spike-Alternativen"
 description: "LEGO CS-&-AI-Kit ab April 2026 (~339,95 $): Hub, KI-Sensoren, Python. mBot2-Alternativen und Vergleich zum eingestellten SPIKE Prime (Juni 2026)."
 updated: "17. November 2026"
@@ -12,6 +13,18 @@ faqSchema:
   - question: "Lohnt sich ein Neukauf von SPIKE Prime 2026?"
     answer: "Nur über Restbestände oder Gebrauchtmarkt; LEGO rät zum neuen CS-&-AI-Set. Für Schulen mit begrenztem Budget bleiben mBot2, micro:bit V2 oder Raspberry Pi 5 die häufigsten Ersatzpfade."
 ---
+
+<section class="gt-answer"><div class="gt-answer__body">
+<h2 id="antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p>Das LEGO <strong>Computer Science & AI</strong>-Kit ersetzt SPIKE im Direktvertrieb; für <strong>Python</strong> und einen fahrbaren Roboter ohne Steine-Kosten ist <strong>mBot2</strong> hier die dokumentierteste Alternative.</p>
+</div><figure class="gt-answer__media"><img src="/images/models/makeblock-mbot2.webp" alt="mBot2" width="1200" height="800" loading="eager" decoding="async" /></figure></section>
+<section class="gt-points"><h2 id="kaufkriterien">Kaufkriterien</h2><div class="gt-points__grid">
+<div class="gt-point"><h3>FLL</h3><p>SPIKE Prime noch in Ligen bis 2027–28 — Regeln prüfen.</p></div>
+<div class="gt-point"><h3>Steine</h3><p>LEGO wenn Technic motiviert; Makeblock wenn der Roboter diese Woche fahren soll.</p></div>
+<div class="gt-point"><h3>Python</h3><p>mBlock-Python auf CyberPi vs LEGO-App vergleichen.</p></div>
+</div></section>
+<div class="article-toc" role="navigation" aria-label="Inhaltsverzeichnis"><p class="article-toc-title">Inhalt</p><ul>
+<li><a href="#antwort-in-30-sekunden">Kurzantwort</a></li><li><a href="#faq">FAQ</a></li></ul></div>
 
 *Hinweis: Links mit `/go/` oder „Amazon“ können uns eine Provision einbringen, ohne Mehrkosten für Sie. Preise ändern sich häufig — bitte vor dem Kauf prüfen.*
 
@@ -38,7 +51,7 @@ faqSchema:
 </tr><tr>
 <td data-label="Produkt"><span class="td-val"><strong>Makeblock mBot2 Rover</strong></span></td>
 <td data-label="Richtpreis (Nov. 2026)"><span class="td-val" data-amazon-price="1">Tagespreis ansehen</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.de/dp/B0919F9CKS?tag=roboteducat00-21" rel="sponsored nofollow noopener" target="_blank">Preis prüfen →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-de-4ea6c3bb28/" rel="sponsored nofollow noopener" target="_blank">Preis prüfen →</a></span></td>
 </tr><tr>
 <td data-label="Produkt"><span class="td-val"><strong>Makeblock mBot Ranger</strong></span></td>
 <td data-label="Richtpreis (Nov. 2026)"><span class="td-val">~159–189 €</span></td>
@@ -66,6 +79,22 @@ faqSchema:
 ![LEGO Education SPIKE Essential — Hub und Technic-Steine (Produktfoto)](/images/products/lego-spike-essential.webp)
 
 *SPIKE Essential illustriert das LEGO-Ökosystem; das neue **Computer Science & AI**-Set baut auf ähnlicher Hub-Logik auf, mit stärkerem KI-Schwerpunkt.*
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
+<article class="cmp-c v"><div class="brand"><b>Makeblock</b> · mBot2</div><div><h3 class="pname">mBot2</h3></div>
+<div class="cmp-body"><img src="/images/products/mbot2.webp" alt="mBot2" width="300" height="300" loading="lazy" decoding="async" data-nozoom></div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-de-4ea6c3bb28/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Angebot ansehen</span></a></div>
+<p class="when rx-affl">Partnerlink</p></article>
+<article class="cmp-c"><div class="brand"><b>Makeblock</b> · mBot</div><div><h3 class="pname">mBot</h3></div>
+<div class="cmp-body"><img src="/images/products/mbot.webp" alt="mBot" width="300" height="300" loading="lazy" decoding="async" data-nozoom></div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-de-cba2aade06/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Angebot ansehen</span></a></div>
+<p class="when rx-affl">Partnerlink</p></article>
+</div></div>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<div class="rx"><div class="cmp rx-one"><article class="cmp-c v"><div class="brand"><b>Makeblock</b> · mBot2</div>
+<div><span class="pname">mBot2 statt LEGO CS & AI</span></div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-de-4ea6c3bb28/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>mBot2 auf Amazon.de</span></a></div>
+<p class="when rx-affl">Partnerlink</p></article></div></div></section>
+
 
 ## Was sich bei LEGO Education ändert
 
@@ -110,7 +139,7 @@ Vergleich SPIKE mit anderen Marken (FR, ausführlicher): [/alternatives-lego-spi
 | Offizielles LEGO-Curriculum | **Computer Science & AI** (Reseller / LEGO Education) |
 | FLL-Wettbewerb | SPIKE noch bis 2027–28; danach Regelwerk prüfen |
 
-## Häufige Fragen
+<h2 id="faq">FAQ</h2>
 
 ### Ist SPIKE Prime 2026 noch kaufbar?
 
