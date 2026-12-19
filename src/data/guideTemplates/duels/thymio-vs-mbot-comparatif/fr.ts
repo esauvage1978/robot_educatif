@@ -1,0 +1,81 @@
+import type { GuideTemplate } from '../../types';
+
+export const thymioVsMbotFr: GuideTemplate = {
+	breadcrumb: [
+		{ label: 'Accueil', href: '/' },
+		{ label: 'Comparatifs', href: '/categorie/comparatif/' },
+		{ label: 'Thymio vs mBot' },
+	],
+	h1: 'Thymio II/III vs Makeblock mBot : quel robot pour l’école et la maison ?',
+	lede:
+		"Thymio (boutique officielle, 237 € TTC) et le mBot classique Makeblock (~90 € sur Amazon) incarnent deux cultures : robot suisse très capteurs, VPL et MicroPython, contre kit aluminium modulaire et mBlock. Ce duel aide les enseignants et parents à choisir sans mélanger les âges ni les logiciels.",
+	authorRole: 'Rédacteur spécialisé en robots éducatifs et programmation pour les enfants',
+	illustration: {
+		src: '/images/products/mbot.webp',
+		srcSmall: '/images/blog-thumbnails/thymio-3-nouveautes-prix-avis-comparatif-mbot2.webp',
+		width: 1200,
+		height: 800,
+		alt: 'Makeblock mBot classique, robot éducatif à châssis aluminium.',
+	},
+	answer: {
+		title: 'La réponse en 30 secondes',
+		html:
+			"<strong>Choisissez Thymio</strong> (III ou II d’occasion) si vous visez le <strong>Cycle 2/3</strong>, une <strong>pléthore de capteurs prêts</strong>, le <strong>VPL</strong> et <strong>MicroPython</strong> sans Amazon, avec budget autour de <strong>237&nbsp;€</strong> chez Mobsya. <strong>Choisissez le mBot classique</strong> si vous voulez un <strong>montage Makeblock</strong>, <strong>mBlock</strong>, un prix d’entrée près de <strong>90&nbsp;€</strong> et un écosystème de tutoriels très fourni sur notre site.",
+		ctaLabel: 'Voir les modèles',
+		ctaHref: '#modeles',
+		ctaProductLabel: 'Voir le mBot sur Amazon',
+		ctaProductHref: '/go/az-fr-0b15bc9655/',
+	},
+	pointsTitle: 'Les 4 points à vérifier',
+	pointsIntro: 'Avant de commander chez Mobsya ou sur Amazon, vérifiez ces quatre points.',
+	points: [
+		{ icon: 'learn', title: 'Tranche d’âge', text: 'Thymio cible le <strong>primaire</strong> et le début collège ; le mBot convient dès <strong>8–10 ans</strong> avec montage et blocs mBlock.' },
+		{ icon: 'puzzle', title: 'Où acheter', text: 'Thymio : <strong>boutique thymio.org</strong> (pas d’ASIN sur ce site). mBot : <strong>Amazon</strong> et revendeurs Makeblock — lien /go/ sur la fiche produit.' },
+		{ icon: 'screen', title: 'Logiciels', text: 'Thymio Suite (VPL, blocs, Aseba). mBot : <strong>mBlock 5</strong> — voir <a href="/logiciel-mblock-makeblock-mbot-quel-choisir/">quel logiciel choisir</a>.' },
+		{ icon: 'family', title: 'Pédagogie', text: 'Thymio excelle en <strong>comportements et capteurs</strong>. mBot en <strong>robot mobile modulaire</strong> et préparation mBot2/CyberPi.' },
+	],
+	productsTitle: 'Thymio et mBot côte à côte',
+	productsIntro: 'Prix mBot relevé sur Amazon.fr le 04/11/2026 ; Thymio 237 € TTC (article Thymio 3, oct. 2026).',
+	products: [
+		{
+			id: 'thymio',
+			name: 'Thymio III',
+			kicker: 'Mobsya · capteurs, VPL, MicroPython',
+			image: '/images/blog-thumbnails/thymio-3-nouveautes-prix-avis-comparatif-mbot2.webp',
+			imageAlt: 'Illustration robot Thymio',
+			imageWidth: 600,
+			imageHeight: 400,
+			forWho: 'Classes primaire et familles qui veulent un robot très riche en capteurs sans passer par Amazon.',
+			strengths: 'Proximité, sol, lumière, micro, VPL tactile, suites Thymio et MicroPython pour le Cycle 3.',
+			toKnow: 'Prix d’entrée plus élevé que le mBot ; pas vendu sur Amazon dans notre catalogue — délais boutique officielle.',
+			shop: { label: 'thymio.org', url: 'https://www.thymio.org/', price: '237,00 € TTC', date: '28/10/2026' },
+		},
+		{
+			id: 'mbot',
+			name: 'Makeblock mBot (v1.1)',
+			kicker: 'Makeblock · premier robot à monter',
+			asin: 'B07XR98YYQ',
+			image: '/images/products/mbot.webp',
+			imageAlt: 'Makeblock mBot classique',
+			imageWidth: 600,
+			imageHeight: 600,
+			forWho: 'Familles et collèges qui débutent avec un robot à assembler et mBlock, budget contenu.',
+			strengths: 'Châssis aluminium, ultrason, suiveur de ligne, nombreux tutoriels mBlock sur robot-educatif.info.',
+			toKnow: 'Pas d’écran embarqué : le retour passe par le PC ; moins de capteurs natifs qu’un Thymio.',
+		},
+	],
+	faqTitle: 'FAQ — Thymio ou mBot ?',
+	faq: [
+		{ question: 'Thymio est-il sur Amazon ?', answerHtml: 'Pas dans notre sélection : nous pointons la <strong>boutique officielle</strong> thymio.org à 237 € TTC.' },
+		{ question: 'Le mBot est-il dépassé face au mBot2 ?', answerHtml: 'Non pour un <strong>premier budget</strong> : voir <a href="/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/">mBot vs mBot2</a> si vous visez Python et CyberPi.' },
+		{ question: 'Quel robot pour une classe de CM1 ?', answerHtml: '<strong>Thymio</strong> si le budget suit et que l’enseignant connaît la suite. <strong>mBot</strong> pour un parcours montage + mBlock moins cher.' },
+		{ question: 'Peut-on coder en Python ?', answerHtml: 'Thymio : <strong>MicroPython</strong>. mBot classique : surtout blocs ; Python arrive avec <strong>mBot2</strong>.' },
+	],
+	readAlsoTitle: 'À lire aussi',
+	readAlso: [
+		{ title: 'Thymio 3 vs mBot2', href: '/thymio-3-nouveautes-prix-avis-comparatif-mbot2/', text: 'Si vous hésitez avec la génération Makeblock récente.', image: '/images/blog-thumbnails/thymio-3-nouveautes-prix-avis-comparatif-mbot2.webp' },
+		{ title: 'mBot vs mBot2', href: '/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/', text: 'Montée en gamme Makeblock.', image: '/images/blog-thumbnails/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants.webp' },
+		{ title: 'Robot 8 ans', href: '/quel-robot-acheter-enfant-8-ans-guide-achat/', text: 'Âge typique du premier mBot.', image: '/images/blog-thumbnails/quel-robot-acheter-enfant-8-ans-guide-achat.webp' },
+		{ title: 'Logiciel mBlock', href: '/logiciel-mblock-makeblock-mbot-quel-choisir/', text: 'Brancher le mBot au PC.', image: '/images/blog-thumbnails/logiciel-mblock-makeblock-mbot-quel-choisir.webp' },
+	],
+};
