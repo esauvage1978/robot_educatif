@@ -1,9 +1,24 @@
 ---
+heroImage: "/images/lot10/puissance4-ch6-terminal-session.webp"
+faqSchema:
+  - question: "Französische Meldungen?"
+    answer: "Ja — dieselbe Datei wie im französischen Tutorial."
+  - question: "Skript-Download?"
+    answer: "puissance4_chapitre_06.py unter /downloads/puissance4/."
+  - question: "Vorherige Kapitel?"
+    answer: "Kapitel 1–5 erklären die Bausteine; Kapitel 6 bündelt die ganze Partie."
 layout: ../../layouts/DePost.astro
 title: "Vier gewinnt in Python, Kapitel 6: die ganze Partie"
-description: "Vier gewinnt im Terminal zu zweit oder gegen einen Gegner, der eine freie Spalte zufällig wählt."
+description: "Vier gewinnt im Terminal zu zweit oder gegen einen Gegner, der eine freie Spalte zufällig wählt. Vollständiges Skript zum Download."
 updated: "11 November 2026"
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p><code>puissance4_chapitre_06.py</code>: Menü für zwei Spieler oder <strong>Mensch vs Zufalls-KI</strong> mit Sieg-, Remis- und Schwerkraft-Logik.</p>
+</div><div class="ans-i"><img src="/images/lot10/puissance4-ch6-terminal-session.webp" alt="Terminalausgabe Vier gewinnt Kapitel 6" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points"><h2 id="points">Wichtige Punkte</h2><ul><li><strong>Menü</strong> 1 = zwei Menschen am gleichen PC.</li><li><strong>KI</strong> wählt eine zufällige freie Spalte.</li><li><strong>q</strong> beendet die Partie.</li><li><strong>Sieg</strong> vor Remis prüfen, dann Spielerwechsel.</li></ul></section>
 
 Die herunterladbare Datei ist dieselbe wie auf der französischen Seite, deshalb bleiben die Meldungen auf Französisch.
 
@@ -62,7 +77,7 @@ def nouvelle_grille():
 def afficher_grille(grille):
     print("  " + " ".join(str(c + 1) for c in range(COLONNES)))
     for ligne in grille:
-        print("  " + " ".join(SYM[cell] for cell in ligne))
+        print("  " + " ".join(SYM[cell] for cell in ligne])
 
 
 def colonne_jouable(grille, col):
@@ -215,3 +230,5 @@ if __name__ == "__main__":
 
 [Alle sechs Kapitel](/de/vier-gewinnt-python/). [Kapitel 5 — Unentschieden](/de/vier-gewinnt-python-5-unentschieden/).
 
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Spielen Sie Modus 2 einmal bis zum Sieg — dann ist die Serie geschafft.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Französische Meldungen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ja — dieselbe Datei wie im französischen Tutorial.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Skript-Download?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>puissance4_chapitre_06.py unter /downloads/puissance4/.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Vorherige Kapitel?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Kapitel 1–5 erklären die Bausteine; Kapitel 6 bündelt die ganze Partie.</p></div></details></div></section>
