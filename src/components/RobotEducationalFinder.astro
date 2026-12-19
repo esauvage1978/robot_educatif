@@ -1,0 +1,223 @@
+---
+import { FINDER_UI, FINDER_CATALOG } from '../data/robotFinder.mjs';
+import productsData from '../data/products.json';
+import { withBase } from '../lib/siteUrl';
+
+type Lang = keyof typeof FINDER_UI;
+
+interface Props {
+	lang: Lang;
+}
+
+const { lang } = Astro.props;
+const ui = FINDER_UI[lang] || FINDER_UI.fr;
+
+const robotsJson = JSON.stringify(
+	FINDER_CATALOG.map((r) => {
+		const prod = r.productId ? productsData[r.productId] : null;
+		return {
+			id: r.id,
+			name: r.name,
+			brand: r.brand,
+			ageMin: r.ageMin,
+			ageMax: r.ageMax,
+			priceEur: r.priceEur,
+			screen: r.screen,
+			coding: r.coding,
+			context: r.context,
+			build: r.build,
+			tags: r.tags,
+			hrefResolved: withBase(r.href),
+			goHref: prod?.modelGo ? withBase(prod.modelGo) : null,
+		};
+	}),
+);
+const uiJson = JSON.stringify(ui);
+---
+
+<div class="rf" data-rf data-lang={lang} data-robots={robotsJson} data-ui={uiJson}>
+	<p class="rf-hint">{ui.hint}</p>
+	<form class="rf-form" data-rf-form>
+		<div class="rf-grid">
+			<label class="rf-field">
+				<span>{ui.age}</span>
+				<input type="number" data-rf-age min="3" max="18" placeholder={ui.agePlaceholder} />
+			</label>
+			<label class="rf-field">
+				<span>{ui.budget}</span>
+				<select data-rf-budget>
+					<option value="any">{ui.budgetAny}</option>
+					<option value="lt80">{ui.budgetLt80}</option>
+					<option value="80-150">{ui.budget80150}</option>
+					<option value="150-250">{ui.budget150250}</option>
+					<option value="250-500">{ui.budget250500}</option>
+					<option value="500+">{ui.budget500}</option>
+				</select>
+			</label>
+			<label class="rf-field">
+				<span>{ui.screen}</span>
+				<select data-rf-screen>
+					<option value="any">{ui.screenAny}</option>
+					<option value="no-screen">{ui.screenNo}</option>
+					<option value="screen-ok">{ui.screenOk}</option>
+					<option value="screen-required">{ui.screenRequired}</option>
+				</select>
+			</label>
+			<label class="rf-field">
+				<span>{ui.coding}</span>
+				<select data-rf-coding>
+					<option value="any">{ui.codingAny}</option>
+					<option value="buttons">{ui.codingButtons}</option>
+					<option value="scratch">{ui.codingScratch}</option>
+					<option value="python">{ui.codingPython}</option>
+					<option value="arduino">{ui.codingArduino}</option>
+				</select>
+			</label>
+			<label class="rf-field">
+				<span>{ui.context}</span>
+				<select data-rf-context>
+					<option value="any">{ui.contextAny}</option>
+					<option value="home">{ui.contextHome}</option>
+					<option value="school">{ui.contextSchool}</option>
+				</select>
+			</label>
+			<label class="rf-field">
+				<span>{ui.build}</span>
+				<select data-rf-build>
+					<option value="any">{ui.buildAny}</option>
+					<option value="ready">{ui.buildReady}</option>
+					<option value="kit">{ui.buildKit}</option>
+				</select>
+			</label>
+			<label class="rf-field rf-field--wide">
+				<span>{ui.search}</span>
+				<input type="search" data-rf-q autocomplete="off" />
+			</label>
+		</div>
+		<div class="rf-actions">
+			<button type="submit" class="rf-btn">{ui.apply}</button>
+			<button type="button" class="rf-btn rf-btn--ghost" data-rf-reset>{ui.reset}</button>
+			<span class="rf-count" data-rf-count aria-live="polite"></span>
+		</div>
+	</form>
+	<p class="rf-empty" data-rf-empty hidden>{ui.noResults}</p>
+	<div class="rf-list" data-rf-list role="list"></div>
+</div>
+
+<script>
+	import { initRobotFinder } from '../lib/robotFinderClient.mjs';
+	document.querySelectorAll('[data-rf]').forEach((root) => initRobotFinder(root));
+</script>
+
+<style>
+	.rf {
+		margin: 1.25rem 0 2rem;
+		padding: 1rem 1.1rem 1.25rem;
+		border-radius: 12px;
+		border: 1px solid rgba(20, 184, 166, 0.35);
+		background: linear-gradient(135deg, rgba(20, 184, 166, 0.07), rgba(15, 118, 110, 0.03));
+	}
+	.rf-hint {
+		margin: 0 0 0.85rem;
+		font-size: 0.92rem;
+		color: rgb(var(--gray-dark));
+	}
+	.rf-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+		gap: 0.65rem 0.85rem;
+	}
+	.rf-field {
+		display: flex;
+		flex-direction: column;
+		gap: 0.25rem;
+		font-size: 0.88rem;
+	}
+	.rf-field--wide {
+		grid-column: 1 / -1;
+	}
+	.rf-field input,
+	.rf-field select {
+		font: inherit;
+		padding: 0.4rem 0.5rem;
+		border-radius: 8px;
+		border: 1px solid rgba(0, 0, 0, 0.14);
+	}
+	.rf-actions {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.5rem 0.75rem;
+		margin-top: 0.85rem;
+	}
+	.rf-btn {
+		font: inherit;
+		padding: 0.55rem 1.1rem;
+		border-radius: 8px;
+		border: 0;
+		background: #0f766e;
+		color: #fff;
+		font-weight: 600;
+		cursor: pointer;
+	}
+	.rf-btn--ghost {
+		background: transparent;
+		color: #0f766e;
+		border: 1px solid rgba(15, 118, 110, 0.45);
+	}
+	.rf-count {
+		font-size: 0.88rem;
+		opacity: 0.85;
+		margin-left: auto;
+	}
+	.rf-list {
+		display: grid;
+		gap: 0.75rem;
+		margin-top: 1rem;
+	}
+	:global(.rf-card) {
+		padding: 0.85rem 1rem;
+		border-radius: 10px;
+		border: 1px solid rgba(0, 0, 0, 0.08);
+		background: #fff;
+	}
+	:global(.rf-card__head) {
+		display: flex;
+		justify-content: space-between;
+		align-items: flex-start;
+		gap: 0.5rem;
+	}
+	:global(.rf-card__title) {
+		margin: 0;
+		font-size: 1.05rem;
+	}
+	:global(.rf-card__score) {
+		font-size: 0.82rem;
+		font-weight: 700;
+		color: #0f766e;
+		white-space: nowrap;
+	}
+	:global(.rf-card__brand) {
+		margin: 0.2rem 0 0.5rem;
+		font-size: 0.88rem;
+		opacity: 0.8;
+	}
+	:global(.rf-card__meta) {
+		margin: 0;
+		padding-left: 1.1rem;
+		font-size: 0.88rem;
+	}
+	:global(.rf-card__actions) {
+		margin: 0.55rem 0 0;
+		font-size: 0.9rem;
+	}
+	:global(.rf-card__guide) {
+		font-weight: 600;
+		color: var(--accent);
+	}
+	.rf-empty {
+		margin: 1rem 0 0;
+		font-weight: 600;
+		color: #b45309;
+	}
+</style>

@@ -17,7 +17,7 @@ const REDIRECT = new Map(
 		'/domotique/volet-roulant-sans-neutral/': '/domotique/projets/volet-roulant-connecte/',
 		'/python-listes-et-boucles-for/': '/python-boucles-for-while/',
 		'/meilleur-robot-educatif-6-ans/': '/quel-robot-acheter-enfant-6-ans-guide-achat/',
-		'/outils/quel-robot-educatif-choisir/': '/outil-quel-robot-enfant/',
+		'/outils/quel-robot-educatif-choisir/': '/quel-robot-educatif-choisir/',
 		'/en/robot-for-8-year-old/': '/en/best-robot-for-an-8-year-old/',
 		'/en/robot-for-10-year-old/': '/en/best-robot-for-a-10-year-old/',
 		'/en/robot-for-12-year-old/': '/en/best-robot-for-a-12-year-old/',

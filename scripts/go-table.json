@@ -1,7 +1,7 @@
 {
  "site": "robot-educatif.info",
- "updated": "2026-12-19T16:45:29.544Z",
- "count": 2398,
+ "updated": "2026-12-19T18:09:46.154Z",
+ "count": 2406,
  "links": {
   "aw-100407-4c2e3e8a07": {
    "url": "https://www.awin1.com/awclick.php?mid=100407&id=3126073",
@@ -7270,6 +7270,12 @@
    "country": "DE",
    "tag": "robotedude-21"
   },
+  "az-de-8a29346371": {
+   "url": "https://www.amazon.de/dp/B0CGLPF29H?tag=roboteducat00-21",
+   "merchant": "amazon",
+   "country": "DE",
+   "tag": "roboteducat00-21"
+  },
   "az-de-8b1929b9ab": {
    "url": "https://www.amazon.de/dp/B09P2P58BS?tag=robotedude-21",
    "merchant": "amazon",
@@ -8109,6 +8115,12 @@
    "merchant": "amazon",
    "country": "ES",
    "tag": "robotedues-21"
+  },
+  "az-es-4ed23aa399": {
+   "url": "https://www.amazon.es/dp/B0CGLPF29H?tag=roboteducat07-21",
+   "merchant": "amazon",
+   "country": "ES",
+   "tag": "roboteducat07-21"
   },
   "az-es-4edce84095": {
    "url": "https://www.amazon.es/dp/B09LYTM5BC?tag=robotedues-21",
@@ -13402,6 +13414,12 @@
    "country": "IT",
    "tag": "roboteduit-21"
   },
+  "az-it-8d7764e078": {
+   "url": "https://www.amazon.it/dp/B0CGLPF29H?tag=roboteducat0f-21",
+   "merchant": "amazon",
+   "country": "IT",
+   "tag": "roboteducat0f-21"
+  },
   "az-it-8defbd0b33": {
    "url": "https://www.amazon.it/dp/B09P8Q3QZQ?tag=roboteduit-21",
    "merchant": "amazon",
@@ -13906,6 +13924,12 @@
    "country": "NL",
    "tag": "robotedunl-21"
   },
+  "az-nl-62223c646f": {
+   "url": "https://www.amazon.nl/dp/B07KG4JHBH?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
+  },
   "az-nl-6f9dc9a730": {
    "url": "https://www.amazon.nl/dp/B083T58PKM?tag=robotedunl-21",
    "merchant": "amazon",
@@ -13930,6 +13954,12 @@
    "country": "NL",
    "tag": "manuso0607-21"
   },
+  "az-nl-aa1091e9fa": {
+   "url": "https://www.amazon.nl/dp/B0CGLPF29H?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
+  },
   "az-nl-abd2f5377c": {
    "url": "https://www.amazon.nl/dp/B078Y9RYM2?tag=robotedunl-21",
    "merchant": "amazon",
@@ -13948,6 +13978,12 @@
    "country": "NL",
    "tag": "robotedunl-21"
   },
+  "az-nl-c3b44a3a77": {
+   "url": "https://www.amazon.nl/dp/B07YD2LT9D?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
+  },
   "az-nl-c6ab56c75e": {
    "url": "https://www.amazon.nl/gp/browse.html?node=340861031&tag=robotedunl-21",
    "merchant": "amazon",
@@ -13965,6 +14001,12 @@
    "merchant": "amazon",
    "country": "NL",
    "tag": "robotedunl-21"
+  },
+  "az-nl-cee0a39de0": {
+   "url": "https://www.amazon.nl/dp/B08X6PTQFM?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
   },
   "az-nl-d651e3b404": {
    "url": "https://www.amazon.nl/dp/B0CXVKSG19?tag=robotedunl-21",
@@ -14007,6 +14049,12 @@
    "merchant": "amazon",
    "country": "NL",
    "tag": "robotedunl-21"
+  },
+  "az-nl-ec7f312834": {
+   "url": "https://www.amazon.nl/dp/B01JD2Z5XW?tag=manuso0607-21",
+   "merchant": "amazon",
+   "country": "NL",
+   "tag": "manuso0607-21"
   },
   "az-nl-f07a918ec8": {
    "url": "https://www.amazon.nl/dp/B0G8JZD2ZK?tag=robotedunl-21",

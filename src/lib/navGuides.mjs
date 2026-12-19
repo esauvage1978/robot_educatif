@@ -37,6 +37,7 @@ export const NAV_GUIDES_FR = {
 				{ href: '/robot-educatif-cadeau-noel-2026/', label: 'Guide cadeaux Noël', hint: '' },
 				{ href: '/robot-educatif-sans-ecran-guide/', label: 'Robots sans écran', hint: '' },
 				{ href: '/robot-programmable-scratch-lequel-choisir/', label: 'Robots Scratch', hint: '' },
+				{ href: '/quel-robot-educatif-choisir/', label: 'Comparateur robots', hint: 'Filtres' },
 				{ href: '/outil-quel-robot-enfant/', label: 'Quiz : quel robot ?', hint: '' },
 			],
 		},
@@ -64,6 +65,7 @@ export const NAV_GUIDES_EN = {
 			title: 'To compare',
 			links: [
 				{ href: '/en/best-programmable-robot-for-kids/', label: 'Compare the main robots', hint: '' },
+				{ href: '/en/educational-robot-finder/', label: 'Robot finder (filters)', hint: '' },
 				{ href: '/en/robotics-equipment-for-renters/', label: 'For renters', hint: 'No workshop' },
 				{ href: '/en/educational-robot-christmas-gifts-2026/', label: 'Christmas gifts 2026', hint: '' },
 				{ href: '/en/mbot-vs-mbot2/', label: 'mBot vs mBot2', hint: '' },

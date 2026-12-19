@@ -1,0 +1,809 @@
+{
+  "version": 1,
+  "updated": "2026-12-19",
+  "robots": [
+    {
+      "id": "code-and-go",
+      "name": "Learning Resources Code & Go",
+      "brand": "Learning Resources",
+      "ageMin": 4,
+      "ageMax": 7,
+      "priceEur": 68,
+      "screen": "none",
+      "coding": [
+        "buttons"
+      ],
+      "context": [
+        "home",
+        "both"
+      ],
+      "mobility": true,
+      "build": "ready",
+      "tags": [
+        "screen-free",
+        "preschool"
+      ],
+      "productId": "code-and-go-souris",
+      "href": "/robot-enfant-4-ans/",
+      "asin": "B01A5YMCH4"
+    },
+    {
+      "id": "botley-2",
+      "name": "Botley 2.0",
+      "brand": "Learning Resources",
+      "ageMin": 5,
+      "ageMax": 9,
+      "priceEur": 103,
+      "screen": "none",
+      "coding": [
+        "cards",
+        "buttons"
+      ],
+      "context": [
+        "home",
+        "both"
+      ],
+      "mobility": true,
+      "build": "ready",
+      "tags": [
+        "screen-free"
+      ],
+      "productId": "botley-2",
+      "href": "/robot-educatif-sans-ecran-guide/",
+      "asin": "B083T58PKM"
+    },
+    {
+      "id": "tale-bot",
+      "name": "Matatalab Tale-Bot Pro",
+      "brand": "Matatalab",
+      "ageMin": 4,
+      "ageMax": 8,
+      "priceEur": 120,
+      "screen": "none",
+      "coding": [
+        "buttons",
+        "cards"
+      ],
+      "context": [
+        "home",
+        "both"
+      ],
+      "mobility": true,
+      "build": "ready",
+      "tags": [
+        "screen-free",
+        "preschool"
+      ],
+      "href": "/le-robot-tale-bot-de-chez-matatalab-un-outil-educatif-pour-enfants/",
+      "asin": "B09LYTM5BC"
+    },
+    {
+      "id": "sphero-indi",
+      "name": "Sphero indi",
+      "brand": "Sphero",
+      "ageMin": 4,
+      "ageMax": 7,
+      "priceEur": 110,
+      "screen": "none",
+      "coding": [
+        "cards",
+        "blocks"
+      ],
+      "context": [
+        "home",
+        "school"
+      ],
+      "mobility": true,
+      "build": "ready",
+      "tags": [
+        "screen-free"
+      ],
+      "href": "/robot-enfant-4-ans/"
+    },
+    {
+      "id": "ozobot-bit",
+      "name": "Ozobot Bit",
+      "brand": "Ozobot",
+      "ageMin": 6,
+      "ageMax": 12,
+      "priceEur": 69,
+      "screen": "optional",
+      "coding": [
+        "markers",
+        "blocks"
+      ],
+      "context": [
+        "home",
+        "school"
+      ],
+      "mobility": true,
+      "build": "ready",
+      "tags": [
+        "compact"
+      ],
+      "href": "/robot-educatif-sans-ecran-guide/"
+    },
+    {
+      "id": "ozobot-evo",
+      "name": "Ozobot Evo",
+      "brand": "Ozobot",
+      "ageMin": 8,
+      "ageMax": 14,
+      "priceEur": 189,
+      "screen": "optional",
+      "coding": [
+        "blocks",
+        "python"
+      ],
+      "context": [
+        "home",
+        "school"
+      ],
+      "mobility": true,
+      "build": "ready",
+      "tags": [],
+      "href": "/quel-robot-educatif-autour-de-200-euros-guide-2026/"
+    },
+    {
+      "id": "codey-rocky",
+      "name": "Makeblock Codey Rocky",
+      "brand": "Makeblock",
+      "ageMin": 6,
+      "ageMax": 12,
+      "priceEur": 150,
+      "screen": "optional",
+      "coding": [
+        "scratch",
+        "python"
+      ],
+      "context": [
+        "home",
+        "both"
+      ],
+      "mobility": true,
+      "build": "ready",
+      "tags": [
+        "editor-pick"
+      ],
+      "productId": "codey-rocky",
+      "href": "/robot-educatif-codey-rocky-makeblock/",
+      "asin": "B07CGH8NZ7"
+    },
+    {
+      "id": "mbot",
+      "name": "Makeblock mBot",
+      "brand": "Makeblock",
+      "ageMin": 8,
+      "ageMax": 12,
+      "priceEur": 90,
+      "screen": "required",
+      "coding": [
+        "scratch",
+        "arduino"
+      ],
+      "context": [
+        "home",
+        "school",
+        "both"
+      ],
+      "mobility": true,
+      "build": "kit",
+      "tags": [
+        "editor-pick",
+        "classroom"
+      ],
+      "productId": "mbot",
+      "href": "/mbot-mon-premier-robot-educatif/",
+      "asin": "B07XR98YYQ"
+    },
+    {
+      "id": "mbot2",
+      "name": "Makeblock mBot2",
+      "brand": "Makeblock",
+      "ageMin": 10,
+      "ageMax": 14,
+      "priceEur": 168,
+      "screen": "required",
+      "coding": [
+        "scratch",
+        "python"
+      ],
+      "context": [
+        "home",
+        "school",
+        "both"
+      ],
+      "mobility": true,
+      "build": "kit",
+      "tags": [
+        "editor-pick",
+        "classroom"
+      ],
+      "productId": "mbot2",
+      "href": "/mbot2-de-makeblock-le-robot-educatif-pour-apprendre-la-robotique/",
+      "asin": "B0919F9CKS"
+    },
+    {
+      "id": "mbot-ranger",
+      "name": "Makeblock mBot Ranger",
+      "brand": "Makeblock",
+      "ageMin": 10,
+      "ageMax": 14,
+      "priceEur": 143,
+      "screen": "required",
+      "coding": [
+        "scratch",
+        "arduino"
+      ],
+      "context": [
+        "home"
+      ],
+      "mobility": true,
+      "build": "kit",
+      "tags": [],
+      "productId": "mbot-ranger",
+      "href": "/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/",
+      "asin": "B07KG4JHBH"
+    },
+    {
+      "id": "cyberpi",
+      "name": "Makeblock CyberPi",
+      "brand": "Makeblock",
+      "ageMin": 10,
+      "ageMax": 16,
+      "priceEur": 60,
+      "screen": "required",
+      "coding": [
+        "scratch",
+        "python"
+      ],
+      "context": [
+        "school",
+        "both"
+      ],
+      "mobility": false,
+      "build": "ready",
+      "tags": [],
+      "productId": "cyberpi",
+      "href": "/decouvrez-makeblock-cyberpi-une-carte-de-developpement-electronique-polyvalente/",
+      "asin": "B0BBZY9L59"
+    },
+    {
+      "id": "mbot-ultimate",
+      "name": "Makeblock mBot Ultimate 2.0",
+      "brand": "Makeblock",
+      "ageMin": 12,
+      "ageMax": 16,
+      "priceEur": 349,
+      "screen": "required",
+      "coding": [
+        "scratch",
+        "arduino",
+        "python"
+      ],
+      "context": [
+        "home",
+        "school"
+      ],
+      "mobility": true,
+      "build": "kit",
+      "tags": [],
+      "href": "/quel-robot-educatif-entre-200-et-500-euros-guide-2026/"
+    },
+    {
+      "id": "arduino-alvik",
+      "name": "Arduino Alvik",
+      "brand": "Arduino",
+      "ageMin": 11,
+      "ageMax": 18,
+      "priceEur": 127,
+      "screen": "required",
+      "coding": [
+        "python",
+        "arduino"
+      ],
+      "context": [
+        "school",
+        "both"
+      ],
+      "mobility": true,
+      "build": "ready",
+      "tags": [
+        "editor-pick"
+      ],
+      "productId": "arduino-alvik",
+      "href": "/deballage-arduino-alvik-mise-en-route/",
+      "asin": "B0D3Q9HX48"
+    },
+    {
+      "id": "thymio-3",
+      "name": "Thymio 3",
+      "brand": "Mobsya",
+      "ageMin": 6,
+      "ageMax": 14,
+      "priceEur": 229,
+      "screen": "optional",
+      "coding": [
+        "blocks",
+        "python"
+      ],
+      "context": [
+        "school",
+        "both"
+      ],
+      "mobility": true,
+      "build": "ready",
+      "tags": [],
+      "href": "/thymio-3-nouveautes-prix-avis-comparatif-mbot2/"
+    },
+    {
+      "id": "lego-spike-essential",
+      "name": "LEGO SPIKE Essential",
+      "brand": "LEGO Education",
+      "ageMin": 6,
+      "ageMax": 10,
+      "priceEur": 280,
+      "screen": "required",
+      "coding": [
+        "scratch",
+        "blocks"
+      ],
+      "context": [
+        "school",
+        "both"
+      ],
+      "mobility": true,
+      "build": "kit",
+      "tags": [
+        "lego"
+      ],
+      "href": "/alternatives-lego-spike-comparatif-2026/"
+    },
+    {
+      "id": "lego-spike-prime",
+      "name": "LEGO SPIKE Prime",
+      "brand": "LEGO Education",
+      "ageMin": 10,
+      "ageMax": 14,
+      "priceEur": 450,
+      "screen": "required",
+      "coding": [
+        "scratch",
+        "python"
+      ],
+      "context": [
+        "school"
+      ],
+      "mobility": true,
+      "build": "kit",
+      "tags": [
+        "lego",
+        "classroom"
+      ],
+      "href": "/mbot-vs-lego-robot-lequel-est-le-meilleur/"
+    },
+    {
+      "id": "sphero-bolt",
+      "name": "Sphero BOLT+",
+      "brand": "Sphero",
+      "ageMin": 8,
+      "ageMax": 14,
+      "priceEur": 199,
+      "screen": "required",
+      "coding": [
+        "blocks",
+        "javascript"
+      ],
+      "context": [
+        "home",
+        "school"
+      ],
+      "mobility": true,
+      "build": "ready",
+      "tags": [],
+      "href": "/robot-programmable-scratch-lequel-choisir/"
+    },
+    {
+      "id": "sphero-rvr",
+      "name": "Sphero RVR+",
+      "brand": "Sphero",
+      "ageMin": 10,
+      "ageMax": 16,
+      "priceEur": 279,
+      "screen": "required",
+      "coding": [
+        "python",
+        "javascript"
+      ],
+      "context": [
+        "school"
+      ],
+      "mobility": true,
+      "build": "ready",
+      "tags": [],
+      "href": "/quel-robot-educatif-entre-200-et-500-euros-guide-2026/"
+    },
+    {
+      "id": "sphero-blueprint",
+      "name": "Sphero Blueprint",
+      "brand": "Sphero",
+      "ageMin": 14,
+      "ageMax": 18,
+      "priceEur": 899,
+      "screen": "required",
+      "coding": [
+        "python"
+      ],
+      "context": [
+        "school"
+      ],
+      "mobility": true,
+      "build": "kit",
+      "tags": [],
+      "href": "/en/sphero-blueprint-robotics-review-modular-robot/"
+    },
+    {
+      "id": "elegoo-car",
+      "name": "ELEGOO kit voiture robot",
+      "brand": "ELEGOO",
+      "ageMin": 13,
+      "ageMax": 18,
+      "priceEur": 80,
+      "screen": "required",
+      "coding": [
+        "arduino"
+      ],
+      "context": [
+        "home"
+      ],
+      "mobility": true,
+      "build": "kit",
+      "tags": [],
+      "productId": "elegoo-robot-car",
+      "href": "/meilleur-robot-educatif-arduino-kit-choisir/",
+      "asin": "B078Y9RYM2"
+    },
+    {
+      "id": "elegoo-penguin",
+      "name": "ELEGOO Penguin Bot",
+      "brand": "ELEGOO",
+      "ageMin": 8,
+      "ageMax": 14,
+      "priceEur": 38,
+      "screen": "required",
+      "coding": [
+        "arduino"
+      ],
+      "context": [
+        "home"
+      ],
+      "mobility": true,
+      "build": "kit",
+      "tags": [
+        "budget"
+      ],
+      "productId": "elegoo-penguin",
+      "href": "/robot-moins-de-50-euros/",
+      "asin": "B07GVD6GQH"
+    },
+    {
+      "id": "elegoo-uno",
+      "name": "ELEGOO UNO R3 Super Starter",
+      "brand": "ELEGOO",
+      "ageMin": 14,
+      "ageMax": 99,
+      "priceEur": 46,
+      "screen": "required",
+      "coding": [
+        "arduino"
+      ],
+      "context": [
+        "home",
+        "school"
+      ],
+      "mobility": false,
+      "build": "kit",
+      "tags": [
+        "budget"
+      ],
+      "productId": "elegoo-uno-super-starter",
+      "href": "/meilleur-robot-educatif-arduino-kit-choisir/",
+      "asin": "B01JD2Z5XW"
+    },
+    {
+      "id": "freenove-esp32",
+      "name": "Freenove 4WD ESP32 (caméra)",
+      "brand": "Freenove",
+      "ageMin": 14,
+      "ageMax": 99,
+      "priceEur": 70,
+      "screen": "required",
+      "coding": [
+        "arduino",
+        "python"
+      ],
+      "context": [
+        "home"
+      ],
+      "mobility": true,
+      "build": "kit",
+      "tags": [],
+      "productId": "freenove-esp32-car",
+      "href": "/meilleur-robot-educatif-arduino-kit-choisir/",
+      "asin": "B08X6PTQFM"
+    },
+    {
+      "id": "freenove-pi-car",
+      "name": "Freenove 4WD Smart Car (Raspberry Pi)",
+      "brand": "Freenove",
+      "ageMin": 14,
+      "ageMax": 99,
+      "priceEur": 70,
+      "screen": "required",
+      "coding": [
+        "python"
+      ],
+      "context": [
+        "home"
+      ],
+      "mobility": true,
+      "build": "kit",
+      "tags": [],
+      "productId": "freenove-4wd-rpi",
+      "href": "/quel-robot-acheter-enfant-12-ans-guide-achat/",
+      "asin": "B07YD2LT9D"
+    },
+    {
+      "id": "sunfounder-picar",
+      "name": "SunFounder PiCar-X",
+      "brand": "SunFounder",
+      "ageMin": 10,
+      "ageMax": 16,
+      "priceEur": 90,
+      "screen": "required",
+      "coding": [
+        "python",
+        "scratch"
+      ],
+      "context": [
+        "home"
+      ],
+      "mobility": true,
+      "build": "kit",
+      "tags": [],
+      "productId": "sunfounder-picar-x",
+      "href": "/quel-robot-acheter-enfant-12-ans-guide-achat/",
+      "asin": "B0CGLPF29H"
+    },
+    {
+      "id": "raspberry-pi-5-4gb",
+      "name": "Raspberry Pi 5 (4 Go)",
+      "brand": "Raspberry Pi",
+      "ageMin": 12,
+      "ageMax": 99,
+      "priceEur": 139,
+      "screen": "required",
+      "coding": [
+        "python"
+      ],
+      "context": [
+        "home",
+        "school"
+      ],
+      "mobility": false,
+      "build": "ready",
+      "tags": [],
+      "productId": "raspberry-pi-5-4gb",
+      "href": "/raspberry-pi-5-quelle-ram-choisir/",
+      "asin": "B0CK3L9WD3"
+    },
+    {
+      "id": "raspberry-pi-5-8gb",
+      "name": "Raspberry Pi 5 (8 Go)",
+      "brand": "Raspberry Pi",
+      "ageMin": 12,
+      "ageMax": 99,
+      "priceEur": 209,
+      "screen": "required",
+      "coding": [
+        "python"
+      ],
+      "context": [
+        "home",
+        "school"
+      ],
+      "mobility": false,
+      "build": "ready",
+      "tags": [],
+      "productId": "raspberry-pi-5-8gb",
+      "href": "/raspberry-pi-5-quelle-ram-choisir/",
+      "asin": "B0CK2FCG1K"
+    },
+    {
+      "id": "ohbot",
+      "name": "Ohbot 2.1",
+      "brand": "Ohbot",
+      "ageMin": 7,
+      "ageMax": 12,
+      "priceEur": 249,
+      "screen": "required",
+      "coding": [
+        "blocks",
+        "python"
+      ],
+      "context": [
+        "home",
+        "school"
+      ],
+      "mobility": false,
+      "build": "kit",
+      "tags": [],
+      "href": "/quel-robot-educatif-autour-de-200-euros-guide-2026/"
+    },
+    {
+      "id": "vex-iq",
+      "name": "VEX IQ (2e gén.)",
+      "brand": "VEX Robotics",
+      "ageMin": 8,
+      "ageMax": 14,
+      "priceEur": 399,
+      "screen": "required",
+      "coding": [
+        "blocks",
+        "python"
+      ],
+      "context": [
+        "school"
+      ],
+      "mobility": true,
+      "build": "kit",
+      "tags": [
+        "competition"
+      ],
+      "href": "/quel-robot-educatif-entre-200-et-500-euros-guide-2026/"
+    },
+    {
+      "id": "fischertechnik-stem",
+      "name": "fischertechnik STEM Coding Robo",
+      "brand": "fischertechnik",
+      "ageMin": 8,
+      "ageMax": 14,
+      "priceEur": 320,
+      "screen": "required",
+      "coding": [
+        "blocks"
+      ],
+      "context": [
+        "school",
+        "both"
+      ],
+      "mobility": true,
+      "build": "kit",
+      "tags": [],
+      "href": "/quel-robot-educatif-entre-200-et-500-euros-guide-2026/"
+    },
+    {
+      "id": "dash-robot",
+      "name": "Wonder Workshop Dash",
+      "brand": "Wonder Workshop",
+      "ageMin": 6,
+      "ageMax": 11,
+      "priceEur": 180,
+      "screen": "required",
+      "coding": [
+        "blocks"
+      ],
+      "context": [
+        "home",
+        "school"
+      ],
+      "mobility": true,
+      "build": "ready",
+      "tags": [],
+      "href": "/robot-programmable-scratch-lequel-choisir/"
+    },
+    {
+      "id": "petoi-bittle",
+      "name": "Petoi Bittle X",
+      "brand": "Petoi",
+      "ageMin": 14,
+      "ageMax": 99,
+      "priceEur": 289,
+      "screen": "required",
+      "coding": [
+        "python",
+        "arduino"
+      ],
+      "context": [
+        "home"
+      ],
+      "mobility": true,
+      "build": "kit",
+      "tags": [],
+      "href": "/quel-robot-educatif-entre-200-et-500-euros-guide-2026/"
+    },
+    {
+      "id": "robo-master-s1",
+      "name": "DJI RoboMaster S1",
+      "brand": "DJI",
+      "ageMin": 14,
+      "ageMax": 99,
+      "priceEur": 549,
+      "screen": "required",
+      "coding": [
+        "python"
+      ],
+      "context": [
+        "home"
+      ],
+      "mobility": true,
+      "build": "kit",
+      "tags": [],
+      "href": "/quel-robot-educatif-entre-500-et-1000-euros-guide-2026/"
+    },
+    {
+      "id": "unitree-go2",
+      "name": "Unitree Go2 Edu",
+      "brand": "Unitree",
+      "ageMin": 16,
+      "ageMax": 99,
+      "priceEur": 1899,
+      "screen": "required",
+      "coding": [
+        "python"
+      ],
+      "context": [
+        "school"
+      ],
+      "mobility": true,
+      "build": "ready",
+      "tags": [
+        "research"
+      ],
+      "href": "/quel-robot-educatif-plus-de-1000-euros-guide-expert-2026/"
+    },
+    {
+      "id": "mbot-neo",
+      "name": "Makeblock mBot Neo",
+      "brand": "Makeblock",
+      "ageMin": 8,
+      "ageMax": 12,
+      "priceEur": 130,
+      "screen": "required",
+      "coding": [
+        "scratch",
+        "python"
+      ],
+      "context": [
+        "home",
+        "both"
+      ],
+      "mobility": true,
+      "build": "kit",
+      "tags": [],
+      "href": "/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/"
+    },
+    {
+      "id": "cubetto",
+      "name": "Cubetto Playset",
+      "brand": "Primo Toys",
+      "ageMin": 3,
+      "ageMax": 6,
+      "priceEur": 220,
+      "screen": "none",
+      "coding": [
+        "blocks"
+      ],
+      "context": [
+        "home"
+      ],
+      "mobility": true,
+      "build": "ready",
+      "tags": [
+        "screen-free",
+        "preschool"
+      ],
+      "href": "/robot-enfant-4-ans/"
+    }
+  ]
+}

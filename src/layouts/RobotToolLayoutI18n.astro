@@ -1,0 +1,173 @@
+---
+import ArticleQuestionForm from '../components/ArticleQuestionForm.astro';
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import FormattedDate from '../components/FormattedDate.astro';
+import Header from '../components/Header.astro';
+import PageRatingWidget from '../components/PageRatingWidget.astro';
+import ShareBarVisuel from '../components/ShareBarVisuel.astro';
+import StructuredDataArticle from '../components/StructuredDataArticle.astro';
+import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
+import StructuredDataFaq from '../components/StructuredDataFaq.astro';
+import EditorialReadAlso from '../components/EditorialReadAlso.astro';
+import { ARTICLE_AUTHOR } from '../consts';
+import { finderHubPath } from '../data/robotFinder.mjs';
+import { withBase } from '../lib/siteUrl';
+import { resolveToolOrHubPathOg } from '../lib/toolPageOgImage.mjs';
+
+type ToolLang = 'fr' | 'en' | 'uk' | 'ca' | 'de' | 'it' | 'es' | 'nl';
+
+interface Props {
+	title: string;
+	description: string;
+	lang: ToolLang;
+	pubDate: Date;
+	updatedDate?: Date;
+	articlePath: string;
+	hubLabel: string;
+	hubPath?: string;
+	faqSchema?: { question: string; answer: string }[];
+	heroImage?: string;
+}
+
+const {
+	title,
+	description,
+	lang,
+	pubDate,
+	updatedDate = new Date('2026-12-19T00:00:00Z'),
+	articlePath,
+	hubLabel,
+	hubPath: hubPathProp,
+	faqSchema = [],
+	heroImage,
+} = Astro.props;
+
+const hubPath = hubPathProp ?? finderHubPath(lang);
+const toolOgImage = heroImage ?? resolveToolOrHubPathOg(articlePath);
+const articleSlug = articlePath.replace(/^\/(fr\/)?/, '').replace(/\/$/, '');
+const formLang: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl' =
+	lang === 'uk' || lang === 'ca' ? 'en' : lang === 'fr' ? 'fr' : lang;
+const htmlLang =
+	lang === 'fr' ? 'fr' : lang === 'uk' ? 'en-GB' : lang === 'ca' ? 'en-CA' : lang === 'nl' ? 'nl' : lang;
+const homeCrumb =
+	lang === 'fr' ? 'Accueil' : lang === 'de' ? 'Startseite' : lang === 'it' ? 'Home' : lang === 'es' ? 'Inicio' : 'Home';
+const homeHref = lang === 'fr' ? '/' : lang === 'uk' ? '/uk/' : lang === 'ca' ? '/ca/' : lang === 'nl' ? '/nl/' : `/${lang}/`;
+const updatedLabel =
+	lang === 'fr'
+		? 'Mis à jour le'
+		: lang === 'de'
+			? 'Aktualisiert am'
+			: lang === 'it'
+				? 'Aggiornato il'
+				: lang === 'es'
+					? 'Actualizado el'
+					: lang === 'nl'
+						? 'Bijgewerkt op'
+						: 'Updated';
+const dateLocale =
+	lang === 'fr'
+		? 'fr-FR'
+		: lang === 'de'
+			? 'de-DE'
+			: lang === 'it'
+				? 'it-IT'
+				: lang === 'es'
+					? 'es-ES'
+					: lang === 'nl'
+						? 'nl-NL'
+						: lang === 'uk'
+							? 'en-GB'
+							: lang === 'ca'
+								? 'en-CA'
+								: 'en-US';
+
+const breadcrumbJsonLd = [
+	{ name: homeCrumb, url: withBase(homeHref) },
+	{ name: hubLabel, url: withBase(hubPath) },
+	{ name: title, url: withBase(articlePath) },
+];
+---
+
+<html lang={htmlLang}>
+	<head>
+		<BaseHead title={title} description={description} image={toolOgImage} ogType="article" pubDate={pubDate} updatedDate={updatedDate} />
+		<StructuredDataFaq items={faqSchema} />
+		<StructuredDataArticle
+			title={title}
+			description={description}
+			pubDate={pubDate}
+			updatedDate={updatedDate}
+			articleSlug={articleSlug}
+			heroImage={toolOgImage}
+		/>
+		<StructuredDataBreadcrumb items={breadcrumbJsonLd} />
+		<style>
+			main {
+				width: 100%;
+				padding-top: 0;
+			}
+			.article-header {
+				max-width: none;
+				width: 100%;
+				margin: 0;
+				padding: 0 0 1rem;
+				box-sizing: border-box;
+			}
+			.article-header h1 {
+				font-size: clamp(1.65rem, 4vw, 2.35rem);
+				line-height: 1.2;
+				margin-bottom: 0.75rem;
+			}
+			.article-content {
+				max-width: none;
+				width: 100%;
+				margin: 0;
+				padding: 0 0 3rem;
+				box-sizing: border-box;
+				min-width: 0;
+			}
+			.category-badge {
+				display: inline-block;
+				padding: 0.25rem 0.75rem;
+				background: var(--accent);
+				color: white;
+				border-radius: 999px;
+				font-size: 0.8rem;
+				font-weight: 600;
+				text-transform: uppercase;
+				margin-bottom: 0.75rem;
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<div class="page-layout">
+				<article>
+					<header class="article-header">
+						<span class="category-badge">{hubLabel}</span>
+						<h1>{title}</h1>
+						<p style="font-size: 1.05rem; color: rgb(var(--gray-dark));">{description}</p>
+						<p style="font-size: 0.9rem; color: rgb(var(--gray-dark)); margin-top: 0.75rem;">
+							{updatedLabel}{' '}
+							<FormattedDate date={updatedDate} locale={dateLocale} /> · {ARTICLE_AUTHOR}
+						</p>
+					</header>
+					<div class="article-content prose">
+						<slot />
+						<EditorialReadAlso pathname={articlePath} />
+					</div>
+					<div class="article-content">
+						<div class="rx-share">
+							<ShareBarVisuel url={withBase(articlePath)} title={title} description={description} lang={formLang} />
+						</div>
+						<PageRatingWidget lang={formLang} />
+						<ArticleQuestionForm lang={formLang} pageTitle={title} />
+					</div>
+				</article>
+			</div>
+		</main>
+		<Footer />
+	</body>
+</html>
