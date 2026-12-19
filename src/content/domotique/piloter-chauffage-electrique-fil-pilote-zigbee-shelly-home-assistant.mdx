@@ -2,7 +2,7 @@
 title: "Piloter un radiateur électrique (fil pilote ou contacteur) avec Shelly et Zigbee sous Home Assistant ou Homey : schéma diode, délestage et économies"
 description: "Guide pratique pour piloter vos radiateurs électriques (fil pilote 4/6 ordres avec diode 1N4007, module Zigbee NodOn ou Shelly Plus 2PM / 1 Mini Gen3) sous Home Assistant et Homey : schéma, capteur de température, coupure fenêtre ouverte et délestage."
 pubDate: 2026-10-26T00:00:00Z
-updatedDate: 2026-10-26T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "home-assistant"
 priority: 1
 heroImage: "/images/blog-thumbnails/piloter-chauffage-electrique-fil-pilote-zigbee-shelly-home-assistant.webp"
@@ -17,16 +17,14 @@ faqSchema:
     answer: "Le module Zigbee fil pilote natif (type NodOn SIN-4-FP-21) génère directement les 6 ordres sans diode externe et étend le maillage Zigbee. Le montage Shelly (Shelly 1 Mini Gen3 ou Shelly Plus 2PM + diodes 1N4007) fonctionne en Wi-Fi local sans dongle Zigbee et revient deux fois moins cher si vous n'avez besoin que des ordres Confort et Arrêt/Éco."
 ---
 
-En hiver, le chauffage électrique représente **60 à 70 % de la facture d'électricité** d'un logement équipé de radiateurs à inertie ou de panneaux rayonnants. Pourtant, la plupart des radiateurs restent bloqués en mode **Confort** toute la journée parce que leurs menus intégrés sont fastidieux à programmer pièce par pièce.
-
-Dans ce tutoriel complet, nous voyons comment piloter proprement chaque radiateur sous **Home Assistant** ou **Homey Pro / Homey Pro mini** : différence cruciale entre **commande par fil pilote** et **coupure par contacteur**, **schéma de câblage avec diode `1N4007`** sur module **Shelly** ou module **Zigbee fil pilote natif**, couplage avec un **capteur de température déporté** et un **capteur d'ouverture de fenêtre**, délestage automatique et calcul réel du retour sur investissement.
-
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
 <p>Ne coupez pas le <strong>230 V</strong> d’un radiateur à carte : commandez le <strong>fil pilote noir</strong> avec un module Zigbee fil pilote ou un <strong>Shelly + diode 1N4007</strong>, capteur de température et fenêtre ouverte, sous disjoncteur coupé.</p>
 </div><div class="ans-i"><img src="/images/blog-thumbnails/piloter-chauffage-electrique-fil-pilote-zigbee-shelly-home-assistant.webp" alt="Pilotage chauffage fil pilote Shelly Zigbee" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
+
+Le chauffage électrique peut représenter **60 à 70 %** de la facture hivernale. Ce guide couvre le **fil pilote** (pas la coupure brutale du 230 V) sous **Home Assistant** ou **Homey** : module Zigbee type NodOn SIN-4-FP-21, ou **Shelly + diode 1N4007**, couplé à température déportée et fenêtre ouverte.
 
 ## Objectif
 

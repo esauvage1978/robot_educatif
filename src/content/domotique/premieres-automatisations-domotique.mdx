@@ -2,15 +2,15 @@
 title: "Premières automatisations domotique utiles"
 description: "Dix premières automatisations simples pour votre maison : lumière, chauffage, machine à laver, absence… expliquées pour Home Assistant et pour Homey, sans obligation de coder."
 pubDate: 2026-10-30T00:00:00Z
-updatedDate: 2026-10-30T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "debuter"
 priority: 2
 ---
 
 <section class="gt-answer">
 <div class="gt-answer__body">
-<h2 id="cat-answer">The answer in 30 seconds</h2>
-<p>Start with <strong>one room</strong>: motion light, open-window heating pause, or washer-finished notification. Use the hub’s visual editor before YAML.</p>
+<h2 id="cat-answer">La réponse en 30 secondes</h2>
+<p>Partez d’<strong>une pièce</strong> : lumière sur mouvement, chauffage coupé fenêtre ouverte, ou notification fin de cycle lave-linge. Utilisez l’éditeur visuel du hub avant le YAML.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="" width="1200" height="675" loading="lazy" decoding="async" /></figure>
 </section>
@@ -18,9 +18,7 @@ priority: 2
 import DomotiquePagesConnexes from '../../components/DomotiquePagesConnexes.astro';
 import ParcoursDebutantNav from '../../components/ParcoursDebutantNav.astro';
 
-Votre box est branchée, vos premiers capteurs sont reconnus, et maintenant ? C'est le moment où la domotique devient vraiment utile : quand la maison agit toute seule. Une bonne automatisation répond à un besoin réel (« je ne veux pas chauffer avec les fenêtres ouvertes »), pas à l'envie d'un gadget.
-
-Cette page vous donne dix idées simples. Pour chacune, vous saurez à quoi elle sert, de quoi vous avez besoin, et comment la créer dans Home Assistant (un logiciel gratuit qui réunit tous vos appareils) comme dans Homey (un boîtier du commerce prêt à l'emploi). Pas besoin de savoir coder. Le matériel nécessaire est présenté dans les [premiers appareils à acheter](/domotique/premiers-appareils-domotique-acheter/), et les mots inconnus sont dans le [glossaire](/domotique/glossaire-domotique/).
+Dix automatisations utiles sans coder : pour chacune, matériel, logique Home Assistant (déclencheur / condition / action) et équivalent Homey Flow. Matériel : [premiers appareils](/domotique/premiers-appareils-domotique-acheter/) ; vocabulaire : [glossaire](/domotique/glossaire-domotique/).
 
 <DomotiquePagesConnexes
   title="Pour aller plus loin"
@@ -175,13 +173,6 @@ Dans notre [configurateur de projet](/domotique/configurateur-projet-domotique/)
 *Auteur : Emmanuel Sauvage. Exemples pédagogiques : adaptez les noms d'appareils et les seuils à votre installation.*
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
-<p>Ship one automation that saves daily friction, then add sensors.</p>
-</section>
-
-<section class="gt-faq">
-<h2 id="gt-faq-title">FAQ</h2>
-<details class="gt-fold gt-fold--faq"><summary>Do I need YAML?</summary><p>Not for these ten starters — use the visual editor first.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Homey vs Home Assistant?</summary><p>Same ideas; pick the hub you already own.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Why intermittent triggers?</summary><p>Weak Zigbee link or tight conditions — check battery and RSSI.</p></details>
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Validez d’abord une automatisation à fort gain (fenêtre + chauffage ou fin de cycle lave-linge), puis ajoutez capteurs Zigbee 2,4 GHz sur secteur pour renforcer le maillage.</p>
 </section>

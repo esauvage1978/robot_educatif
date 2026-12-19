@@ -29,7 +29,7 @@ faqSchema:
 <figure class="gt-answer__media"><img src="/images/blog-thumbnails/raspberry-pi-station-meteo-bme280-historique.webp" alt="Station météo DIY Raspberry Pi avec capteur BME280" width="960" height="540" loading="lazy" decoding="async" /></figure>
 </section>
 
-Le **BME280** mesure température, humidité et pression atmosphérique sur le bus **I2C** (deux fils de données plus l'alimentation). Avec un Raspberry Pi, il devient une petite station météo qui **garde l'historique** dans une base SQLite : vous pouvez ensuite consulter les minimums et maximums de chaque jour, ou exporter les données en CSV pour un tableur. La pression qui baisse vite reste un bon indice d'arrivée de dégradation. Ce projet complète les autres tutoriels de la [rubrique domotique](/domotique/) sur le même Pi ([capteur de dioxyde de carbone SCD41](/domotique/raspberry-pi-capteur-co2-scd41-home-assistant/), [capteur de porte](/domotique/raspberry-pi-capteur-ouverture-porte-notification/)).
+**BME280** en I2C sur Pi : enregistrement SQLite `~/meteo.db`, résumé journalier et export CSV ; MQTT vers HA en option une fois la base stable. Voir aussi [SCD41 CO₂](/domotique/raspberry-pi-capteur-co2-scd41-home-assistant/) sur le même Pi.
 
 ## Objectif
 

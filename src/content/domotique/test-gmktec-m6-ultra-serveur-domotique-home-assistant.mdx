@@ -2,17 +2,18 @@
 title: "Test GMKtec M6 Ultra en serveur domotique : Home Assistant, Homey et assistant vocal local"
 description: "J'ai fait du mini-PC GMKtec M6 Ultra mon serveur domotique : Home Assistant en VM (2 cœurs, 2 Go, prêt en 59 s), lecture du Homey Pro par son API locale, assistant vocal Whisper + Piper qui répond en 1,1 à 1,3 s. Mesures, finition et limites."
 pubDate: 2026-11-25T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "home-assistant"
 heroImage: "/images/domotique/gmktec/gmktec-m6-ultra-en-marche.webp"
 products: ["gmktec-m6-ultra"]
 priority: 2
 faqSchema:
-  - question: "À qui s’adresse ce tutoriel ?"
-    answer: "Ce guide s’adresse aux débutants ou intermédiaires qui suivent Test GMKtec M6 Ultra en serveur domotique : Home Assistant, Homey et assistant vocal local étape par étape sur Robot Éducatif."
-  - question: "Faut-il tout installer d’un coup ?"
-    answer: "Non : validez chaque étape avant de passer à la suite."
-  - question: "Où trouver de l’aide ?"
-    answer: "Relisez les leçons liées ci-dessous ou utilisez le formulaire en bas d’article."
+  - question: "Le M6 Ultra remplace-t-il un Raspberry Pi pour Home Assistant ?"
+    answer: "Oui pour une VM HA OS plus confortable (CPU/RAM) ; le Pi 5 reste plus sobre en watts si vous visez un secours sur batterie."
+  - question: "Home Assistant et Homey peuvent-ils coexister sur la même machine ?"
+    answer: "Homey reste le hub radio ; le M6 peut héberger HA en VM et consommer l’API locale Homey pour centraliser."
+  - question: "L’assistant vocal local est-il utilisable au quotidien ?"
+    answer: "Whisper + Piper répond en ~1,2 s dans notre test ; il complète Alexa/Google, il ne les remplace pas toutes seules."
 ---
 
 export const Photo = ({src, alt, caption, portrait}) => (
@@ -25,19 +26,9 @@ export const Photo = ({src, alt, caption, portrait}) => (
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p><strong>Test GMKtec M6 Ultra en serveur domotique : Home Assistant, Homey et assistant vocal local</strong> — J'ai fait du mini-PC GMKtec M6 Ultra mon serveur domotique : Home Assistant en VM (2 cœurs, 2 Go, prêt en 59 s), lecture du Homey Pro par son API locale, assistant vocal Whisper + Piper qui répond en 1,1 à 1,3 s. Mesures, finition et limites.</p>
+<p>Mini-PC <strong>GMKtec M6 Ultra</strong> en serveur domotique : VM <strong>Home Assistant OS</strong> (prêt ~59 s), lecture du <strong>Homey Pro</strong> via API locale, pipeline vocal <strong>Whisper + Piper</strong> (~1,2 s de latence mesurée).</p>
 </div><div class="ans-i"><img src="/images/domotique/gmktec/gmktec-m6-ultra-en-marche.webp" alt="Test GMKtec M6 Ultra en serveur domotique : Home Assistant, Homey et assistant vocal local" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
-
-<section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Points à vérifier avant de continuer</h2>
-<ul>
-<li>Relire les prérequis du tutoriel</li>
-<li>Tester sur une petite version avant le projet complet</li>
-<li>Garder une sauvegarde de vos fichiers</li>
-</ul>
-</section>
-
 
 <div class="shelly-encart" style="margin-bottom:1.25rem;">
 <p><strong>Produit reçu gratuitement pour ce test</strong></p>
@@ -202,22 +193,23 @@ Et pour des usages plus lourds que ce que permet le M6 Ultra en 16 Go :
 Pour aller plus loin : [installer Home Assistant sur Raspberry Pi 5](/domotique/home-assistant-raspberry-pi-5-installation/), [le meilleur dongle Zigbee pour Home Assistant](/domotique/meilleur-dongle-zigbee-home-assistant/), [mon test du Homey Pro](/domotique/test-homey-pro-deballage-installation/) et toute la [rubrique domotique](/domotique/).
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Suivez les étapes dans l’ordre, testez chaque modification, puis explorez les liens ci-dessous pour aller plus loin sans vous disperser.</p></div></article></div>
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Pour cumuler Homey (radios intégrées) et HA (automatisations ouvertes), un mini-PC type M6 Ultra tient HA en VM tout en restant assez compact ; chiffrez la consommation à la prise si vous le secourez sur batterie — ce n’est pas un Green au repos.</p>
 </section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
 <div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">À qui s’adresse ce tutoriel ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Ce guide s’adresse aux débutants ou intermédiaires qui suivent Test GMKtec M6 Ultra en serveur domotique : Home Assistant, Homey et assistant vocal local étape par étape sur Robot Éducatif.</p></div>
+<summary><span class="gt-fold__label">Le M6 Ultra remplace-t-il un Raspberry Pi pour Home Assistant ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Oui pour une VM HA OS plus confortable (CPU/RAM) ; le Pi 5 reste plus sobre en watts si vous visez un secours sur batterie.</p></div>
 </details>
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Faut-il tout installer d’un coup ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Non : validez chaque étape avant de passer à la suite.</p></div>
+<summary><span class="gt-fold__label">Home Assistant et Homey peuvent-ils coexister sur la même machine ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Homey reste le hub radio ; le M6 peut héberger HA en VM et consommer l’API locale Homey pour centraliser.</p></div>
 </details>
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Où trouver de l’aide ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Relisez les leçons liées ci-dessous ou utilisez le formulaire en bas d’article.</p></div>
+<summary><span class="gt-fold__label">L’assistant vocal local est-il utilisable au quotidien ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Whisper + Piper répond en ~1,2 s dans notre test ; il complète Alexa/Google, il ne les remplace pas toutes seules.</p></div>
 </details>
 </div>
 </section>

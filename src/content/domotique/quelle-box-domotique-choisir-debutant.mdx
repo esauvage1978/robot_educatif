@@ -2,7 +2,7 @@
 title: "Quelle box domotique choisir quand on débute ?"
 description: "Home Assistant, Homey, Jeedom ou aucun boîtier : trouvez la solution selon votre objectif, votre logement et votre budget, sans abonnement caché en 2026."
 pubDate: 2026-10-30T00:00:00Z
-updatedDate: 2026-11-06T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "debuter"
 products: ["home-assistant-green", "raspberry-pi-5-4gb", "homey-pro-mini", "sonoff-zbdongle-e"]
 priority: 2
@@ -21,19 +21,16 @@ import ProductBox from '../../components/ProductBox.astro';
 import DomotiquePagesConnexes from '../../components/DomotiquePagesConnexes.astro';
 import ParcoursDebutantNav from '../../components/ParcoursDebutantNav.astro';
 
-Vous voulez automatiser votre maison, mais vous vous demandez s'il faut un boîtier central, et lequel. Ce boîtier s'appelle une box domotique (ou hub). Elle joue le rôle de chef d'orchestre : elle reçoit ce que disent vos capteurs et décide quoi faire, par exemple allumer une lampe ou couper un radiateur.
-
-Deux noms reviennent sans cesse : Home Assistant, un logiciel gratuit qui réunit tous vos appareils au même endroit, et Homey, un boîtier du commerce prêt à l'emploi. Vous croiserez aussi Zigbee, une radio économe en énergie utilisée par les capteurs à pile, et Matter, un langage commun que comprennent de plus en plus de marques.
-
-À la fin de cette page, vous saurez quelle solution correspond à votre projet, combien il faut prévoir pour démarrer, et quels pièges éviter. Il n'existe pas de « meilleure » box pour tout le monde : il y a celle qui convient à votre objectif, à votre logement et à votre goût pour le bricolage.
-
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p>Choix de <strong>box domotique</strong> selon l’objectif : <strong>Home Assistant</strong> (local, évolutif), <strong>Homey</strong> (prêt à l’emploi), <strong>Jeedom</strong> ou démarrage <strong>sans hub</strong> en Wi-Fi.</p>
+<p><strong>Home Assistant</strong> si vous voulez du local et de l’ESPHome ; <strong>Homey</strong> pour un boîtier prêt avec Zigbee/Matter intégrés ; <strong>Jeedom</strong> en alternative francophone ; démarrage <strong>sans hub</strong> possible en Wi-Fi seul (plus de clouds).</p>
 </div><div class="ans-i"><img src="/images/debutant/smart-home-control.webp" alt="Quelle box domotique pour débuter" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
-<section class="gt-points"><h2 id="gt-points-title">Les points à vérifier</h2><ul><li>Objectif chauffage vs éclairage</li><li>Budget matériel + protocoles</li><li>Vérifier compatibilité avant achat</li></ul></section>
+
+Pas de hub universel : listez vos appareils cibles et croisez-les avec la [matrice de compatibilité](/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/) avant d’acheter.
+
+<section class="gt-points"><h2 id="gt-points-title">Les points à vérifier</h2><ul><li>Objectif chauffage vs éclairage</li><li>Budget matériel + protocoles</li><li>Compatibilité appareils avant achat</li></ul></section>
 
 ![Une main touche une tablette fixée sur le mur d'une cuisine, qui affiche une température de 21,5 degrés](/images/debutant/smart-home-control.webp)
 

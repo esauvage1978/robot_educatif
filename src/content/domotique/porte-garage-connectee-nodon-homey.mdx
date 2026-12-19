@@ -2,6 +2,7 @@
 title: "Porte de garage connectée : relais NodOn et Homey Pro"
 description: "Retour d'expérience : un relais Zigbee NodOn SIN-4-1-20 branché en parallèle du bouton d'origine d'une porte Tubauto, piloté depuis Homey Pro, avec un capteur Aqara."
 pubDate: 2026-11-20T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "debuter"
 heroImage: "/images/domotique/porte-garage-nodon-homey/boitier-plafond.webp"
 priority: 2
@@ -26,19 +27,9 @@ export const Photo = ({src, alt, caption, portrait}) => (
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p><strong>Porte de garage connectée : relais NodOn et Homey Pro</strong> — Retour d'expérience : un relais Zigbee NodOn SIN-4-1-20 branché en parallèle du bouton d'origine d'une porte Tubauto, piloté depuis Homey Pro, avec un capteur Aqara.</p>
+<p>Relais Zigbee <strong>NodOn SIN-4-1-20</strong> en parallèle du bouton Tubauto (impulsion 1 s), capteur <strong>Aqara</strong> pour l’état, flows Homey : alerte porte ouverte la nuit, pas de fermeture auto sans confirmation.</p>
 </div><div class="ans-i"><img src="/images/domotique/porte-garage-nodon-homey/boitier-plafond.webp" alt="Porte de garage connectée : relais NodOn et Homey Pro" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
-
-<section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Points à vérifier avant de continuer</h2>
-<ul>
-<li>Relire les prérequis du tutoriel</li>
-<li>Tester sur une petite version avant le projet complet</li>
-<li>Garder une sauvegarde de vos fichiers</li>
-</ul>
-</section>
-
 
 *Test réalisé le 20 novembre 2026.*
 
@@ -162,7 +153,8 @@ Un piège à connaître : une condition **non reliée en entrée** — par exemp
 Pas de fermeture automatique sans visibilité, pour les raisons déjà indiquées.
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Suivez les étapes dans l’ordre, testez chaque modification, puis explorez les liens ci-dessous pour aller plus loin sans vous disperser.</p></div></article></div>
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Pour un garage sur Homey : NodOn en contact sec parallèle + capteur d’ouverture ; gardez le poussoir mural et refusez la fermeture à distance sans visibilité. Variante DIY : <a href="/domotique/ouvrir-porte-garage-smartphone-esp32-esphome/">ESP32 et ESPHome</a>.</p>
 </section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>

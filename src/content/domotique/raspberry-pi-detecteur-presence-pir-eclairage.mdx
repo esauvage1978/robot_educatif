@@ -2,26 +2,28 @@
 title: "Capteur PIR HC-SR501 sur Raspberry Pi : éclairage via MQTT"
 description: "Câbler un PIR HC-SR501 sur Raspberry Pi 4 ou 5, publier la présence en MQTT (Message Queuing Telemetry Transport) et piloter vos lampes dans Home Assistant. Code gpiozero par étapes, compatible Pi 5."
 pubDate: 2026-10-19T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "home-assistant"
 priority: 6
 ---
-Allumer le couloir ou le cellier quand quelqu'un passe, sans interrupteur : c'est l'usage le plus simple d'un **capteur PIR** (infrarouge passif). Ici le Raspberry Pi ne commande **aucun appareil en 230 V** : il signale la présence à Home Assistant, qui allume vos lampes connectées existantes. C'est plus sûr et plus souple. Les messages passent par **MQTT** (Message Queuing Telemetry Transport, messagerie légère entre le Pi et Home Assistant). Retrouvez d'autres idées dans la [rubrique domotique](/domotique/) et le guide [Zigbee2MQTT ou ZHA (Zigbee Home Automation)](/domotique/home-assistant-zigbee2mqtt-ou-zha/) si vos lampes sont Zigbee. Le lien matériel ci-dessous est un **lien partenaire Amazon** (prix à vérifier au moment de l'achat).
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p><strong>PIR HC-SR501</strong> sur GPIO du Pi → script Python qui publie la présence en <strong>MQTT</strong> ; Home Assistant allume les lumières connectées (Zigbee/Wi-Fi). Le Pi ne commute pas le 230 V.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/joy-pi-note-2-unboxing/coffret-mousse-ouvert-joy-pi-note-2.webp" alt="Capteur PIR sur Raspberry Pi pour éclairage MQTT" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
+Le Pi signale le mouvement ; les lampes restent pilotées par Home Assistant. Lampes Zigbee : voir [ZHA ou Zigbee2MQTT](/domotique/home-assistant-zigbee2mqtt-ou-zha/).
 
 ## Objectif
 
 - Détecter un mouvement avec un PIR HC-SR501 sur un GPIO.
-- Publier un capteur « Présence » dans Home Assistant via **MQTT** (messagerie légère Pi ↔ serveur, voir intro).
+- Publier un capteur « Présence » dans Home Assistant via **MQTT**.
 - Allumer une lumière à la détection et l'éteindre après 2 minutes sans mouvement.
 
 ## Durée, niveau et budget
-
-<section class="gt-answer">
-<div class="gt-answer__body">
-<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
-<p>Allumer le couloir ou le cellier quand quelqu'un passe, sans interrupteur : c'est l'usage le plus simple d'un **capteur PIR** (infrarouge passif). Ici le Raspberry Pi ne commande **aucun appareil en 230 V** : il signale la présence à Home Assistant, qui allume vos lampes connectées existantes. C'est plus sûr et plus souple. Les messages passent par **MQTT** (Message Queuing Telemetry Transport, mes</p>
-</div>
-<figure class="gt-answer__media"><img src="/images/blog/joy-pi-note-2-unboxing/coffret-mousse-ouvert-joy-pi-note-2.webp" alt="raspberry pi detecteur presence pir eclairage" width="1200" height="675" loading="eager" decoding="async" /></figure>
-</section>
 
 <div class="tableau empile">
 <table>
@@ -279,7 +281,7 @@ Pour ce mode nuit, mieux vaut une ampoule réellement dimmable, sinon elle passe
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
-<p>Retenez l’essentiel de ce guide et vérifiez le prix du jour sur la fiche marchand avant d’acheter.</p>
+<p>PIR sur Pi + MQTT : montage simple et sans 230 V ; si le couloir est déjà en Zigbee, un détecteur à pile évite de laisser un Pi allumé pour un seul passage.</p>
 </section>
 
 ## Questions fréquentes
