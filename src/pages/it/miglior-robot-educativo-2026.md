@@ -116,12 +116,17 @@ Per famiglie in cui un **adulto** guida **Linux** o elettronica: [Raspberry Pi p
 
 Usa questa tabella come **filtro**, non come legge assoluta:
 
-| Età indicativa | Adulto poco disponibile | Adulto disponibile + PC Windows |
-|---------------|------------------|----------------------------------|
-| **5–6** | Giochi senza schermo, poche pezzi | Rinforzare con libri / attività guidate |
-| **7–8** | Robot semplice o laboratori brevi | **mBot** o SPIKE Essential se budget |
-| **9–10** | Modello confezionato con tutorial video | **mBot2** già pertinente |
-| **11–14** | Usato **FIRST LEGO League (FLL)** / Prime se club | **SPIKE Prime** o **mBot2** + Python |
+<div class="tableau empile">
+<table>
+<thead><tr><th scope="col">Età indicativa</th><th scope="col">Adulto poco disponibile</th><th scope="col">Adulto disponibile + PC Windows</th></tr></thead>
+<tbody>
+<tr><td data-label="Età indicativa"><span class="td-val"><strong>5–6</strong></span></td><td data-label="Adulto poco disponibile"><span class="td-val">Giochi senza schermo, poche pezzi</span></td><td data-label="Adulto disponibile + PC Windows"><span class="td-val">Rinforzare con libri / attività guidate</span></td></tr>
+<tr><td data-label="Età indicativa"><span class="td-val"><strong>7–8</strong></span></td><td data-label="Adulto poco disponibile"><span class="td-val">Robot semplice o laboratori brevi</span></td><td data-label="Adulto disponibile + PC Windows"><span class="td-val"><strong>mBot</strong> o SPIKE Essential se budget</span></td></tr>
+<tr><td data-label="Età indicativa"><span class="td-val"><strong>9–10</strong></span></td><td data-label="Adulto poco disponibile"><span class="td-val">Modello confezionato con tutorial video</span></td><td data-label="Adulto disponibile + PC Windows"><span class="td-val"><strong>mBot2</strong> già pertinente</span></td></tr>
+<tr><td data-label="Età indicativa"><span class="td-val"><strong>11–14</strong></span></td><td data-label="Adulto poco disponibile"><span class="td-val">Usato <strong>FLL</strong> / Prime se club</span></td><td data-label="Adulto disponibile + PC Windows"><span class="td-val"><strong>SPIKE Prime</strong> o <strong>mBot2</strong> + Python</span></td></tr>
+</tbody>
+</table>
+</div>
 
 **Evolvibilità (riepilogo)**:
 

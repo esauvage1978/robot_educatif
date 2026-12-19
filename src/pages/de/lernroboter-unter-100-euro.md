@@ -40,11 +40,14 @@ Einordnung: [bester programmierbarer Roboter nach Alter](/de/bester-programmierb
 
 Unter **~50 €** oft **Einstiegs-** oder Spielzeugqualität. **~85–100 €** bringt **Klassen-** und **Heimreferenzen**: mehrere **Sensoren**, gepflegte Software, manchmal **Arduino**. Darüber lohnt **mBot2** — optional für den **ersten** Kauf.
 
-| Info | Detail |
-| --- | --- |
-| **Ziel** | Seriösen Roboter unter 100 € wählen |
-| **Schwierigkeit** | mBot **leicht**; ELEGOO Car **mittel** |
-| **Software** | **mBlock 5** (kostenlos), **Arduino IDE** (kostenlos) |
+<div class="tableau empile"><table>
+<thead><tr><th scope="col">Info</th><th scope="col">Detail</th></tr></thead>
+<tbody>
+<tr><td data-label="Info"><span class="td-val"><strong>Ziel</strong></span></td><td data-label="Detail"><span class="td-val">Seriösen Roboter unter 100 € wählen</span></td></tr>
+<tr><td data-label="Info"><span class="td-val"><strong>Schwierigkeit</strong></span></td><td data-label="Detail"><span class="td-val">mBot <strong>leicht</strong>; ELEGOO Car <strong>mittel</strong></span></td></tr>
+<tr><td data-label="Info"><span class="td-val"><strong>Software</strong></span></td><td data-label="Detail"><span class="td-val"><strong>mBlock 5</strong> (kostenlos), <strong>Arduino IDE</strong> (kostenlos)</span></td></tr>
+</tbody>
+</table></div>
 
 **Scratch** = kostenlose **Block**-Sprache des **MIT**. **Arduino** = Mikrocontroller-Ökosystem; **Arduino C** = Textcode darauf. **IR** = Infrarot (Fernbedienung, Liniensensor).
 

@@ -95,19 +95,18 @@ Consulta también [mejor robot programable para niños](/es/mejor-robot-programa
 
 Los detalles pueden variar según la **revisión** del kit.
 
-| Criterio | mBot (clásico) | mBot2 |
-|--------|-------------------|--------|
-| **MCU** (microcontrolador = « cerebro » del robot) | **ATmega328P** en mCore (16 MHz, compatible **Arduino**) | **ESP32** (CyberPi, dual-core 240 MHz) |
-| **Alimentación** | 4× pilas **AA** (~1 h) o **LiPo** opcional | Batería **Li-ion 2500 mAh** integrada (~5 h) |
-| **Placa** | **mCore** | **CyberPi** (Wi‑Fi, **Python** avanzado) |
-| **Programación** | Bloques **mBlock** | **mBlock** + **Python** |
-| **Bus de sensores** | **RJ25** (puertos 1–4) | **mBuild** (CyberPi) |
-| **Motores** | Dos motores | Motores con **encoders** (movimientos más precisos) |
-| **Sensores habituales** | **Línea**, **ultrasonidos**, **IR** (infrarrojos, mando según kit) | Ultrasonidos, línea, **luz**, **giroscopio** |
-| **Retorno visual / sonido** | LED RGB, **zumbador** | **Pantalla 1,44"**, **altavoz**, **micrófono** |
-| **Conectividad** | A menudo **Bluetooth** (verifica ficha) | **Bluetooth** y **Wi‑Fi** |
-| **Chasis** | Aleación de aluminio | Aleación de aluminio, batería integrada |
-| **Público aconsejado** | Descubrimiento, clubes, **precio controlado** | Secundaria, proyectos largos, **Python** |
+<div class="tableau empile" id="table">
+<table>
+<thead><tr><th scope="col">Criterio</th><th scope="col"><strong>mBot (clásico)</strong></th><th scope="col"><strong>mBot2</strong></th></tr></thead>
+<tbody>
+<tr><td><span class="td-val">Placa</span></td><td data-label="mBot (clásico)"><span class="td-val"><strong>mCore</strong> (compatible Arduino)</span></td><td data-label="mBot2"><span class="td-val"><strong>CyberPi</strong> (Wi‑Fi)</span></td></tr>
+<tr><td><span class="td-val">Programación</span></td><td data-label="mBot (clásico)"><span class="td-val">Bloques <strong>mBlock</strong></span></td><td data-label="mBot2"><span class="td-val"><strong>mBlock</strong> + <strong>Python</strong></span></td></tr>
+<tr><td><span class="td-val">Motores</span></td><td data-label="mBot (clásico)"><span class="td-val">Dos motores DC</span></td><td data-label="mBot2"><span class="td-val"><strong>Encoders</strong></span></td></tr>
+<tr><td><span class="td-val">Conectividad</span></td><td data-label="mBot (clásico)"><span class="td-val">Bluetooth (según pack)</span></td><td data-label="mBot2"><span class="td-val"><strong>Bluetooth y Wi‑Fi</strong></span></td></tr>
+<tr><td><span class="td-val">Ideal para</span></td><td data-label="mBot (clásico)"><span class="td-val">Primer robot, presupuesto</span></td><td data-label="mBot2"><span class="td-val">Secundaria, <strong>Python</strong></span></td></tr>
+</tbody>
+</table>
+</div>
 
 **En resumen**: el **mBot** cubre **descubrimiento y primeros retos**; el **mBot2** añade **proyectos ambiciosos** (precisión, pantalla, sonido) y **Scratch → Python**. Contexto: [CyberPi](/es/makeblock-cyberpi-resumen/) y [mi primer robot mBot](/es/mbot-mi-primer-robot-educativo/).
 
