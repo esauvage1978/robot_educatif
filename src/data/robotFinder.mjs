@@ -1,5 +1,8 @@
 import catalog from './robot-finder-catalog.json';
+import goByRobot from './robot-finder-go.json';
 import { ROBOT_TOOL_PATHS } from '../lib/robotToolPaths.mjs';
+import { expandLangPair, findPair } from '../lib/i18n.mjs';
+import { BUDGET_LIMITS } from '../lib/robotFinderCore.mjs';
 
 export const FINDER_PAGE_PATHS = ROBOT_TOOL_PATHS.robotFinder;
 
@@ -328,6 +331,7 @@ export const FINDER_UI = {
 		coding: 'Programmation',
 		codingAny: 'Tous langages',
 		codingButtons: 'Boutons / cartes',
+		codingNoCode: 'Débutant sans code',
 		codingScratch: 'Scratch / blocs',
 		codingPython: 'Python',
 		codingArduino: 'Arduino C',
@@ -350,7 +354,18 @@ export const FINDER_UI = {
 		codingLabel: 'Code',
 		screenLabel: 'Écran',
 		seeGuide: 'Fiche sur le site',
-		amazon: 'Voir sur Amazon',
+		amazon: 'Amazon',
+		partner: 'Boutique',
+		top3Title: 'Top 3 personnalisé',
+		compareTitle: 'Comparer les 3 sélectionnés',
+		compat: 'Compatibilité',
+		longevity: 'Évolutivité ~',
+		copyLink: 'Copier le lien de ma sélection',
+		copyOk: 'Lien copié',
+		print: 'Imprimer / PDF',
+		modelCol: 'Modèle',
+		strengthCol: 'Point fort',
+		forWhoCol: 'Pour qui',
 		hint: 'Les prix et disponibilités changent : ouvrez toujours la fiche avant d’acheter.',
 	},
 	en: {
@@ -394,6 +409,18 @@ export const FINDER_UI = {
 		screenLabel: 'Screen',
 		seeGuide: 'Read our guide',
 		amazon: 'Amazon',
+		partner: 'Store',
+		codingNoCode: 'No code yet',
+		top3Title: 'Your top 3',
+		compareTitle: 'Side-by-side comparison',
+		compat: 'Match',
+		longevity: '~Years',
+		copyLink: 'Copy my selection link',
+		copyOk: 'Link copied',
+		print: 'Print / PDF',
+		modelCol: 'Robot',
+		strengthCol: 'Strength',
+		forWhoCol: 'Best for',
 		hint: 'Prices change — open the guide before buying.',
 	},
 	de: {
@@ -437,6 +464,18 @@ export const FINDER_UI = {
 		screenLabel: 'Bildschirm',
 		seeGuide: 'Ratgeber lesen',
 		amazon: 'Amazon',
+		partner: 'Shop',
+		codingNoCode: 'Ohne Code starten',
+		top3Title: 'Ihre Top 3',
+		compareTitle: 'Direktvergleich',
+		compat: 'Passung',
+		longevity: '~Jahre',
+		copyLink: 'Link zur Auswahl kopieren',
+		copyOk: 'Kopiert',
+		print: 'Drucken / PDF',
+		modelCol: 'Modell',
+		strengthCol: 'Stärke',
+		forWhoCol: 'Für wen',
 		hint: 'Preise ändern sich — Ratgeber vor dem Kauf lesen.',
 	},
 	es: {
@@ -480,6 +519,18 @@ export const FINDER_UI = {
 		screenLabel: 'Pantalla',
 		seeGuide: 'Guía en el sitio',
 		amazon: 'Amazon',
+		partner: 'Tienda',
+		codingNoCode: 'Sin código al inicio',
+		top3Title: 'Tus 3 mejores',
+		compareTitle: 'Comparación',
+		compat: 'Afinidad',
+		longevity: '~Años',
+		copyLink: 'Copiar enlace de mi selección',
+		copyOk: 'Copiado',
+		print: 'Imprimir / PDF',
+		modelCol: 'Modelo',
+		strengthCol: 'Ventaja',
+		forWhoCol: 'Para quién',
 		hint: 'Los precios cambian — lee la guía antes de comprar.',
 	},
 	it: {
@@ -523,6 +574,18 @@ export const FINDER_UI = {
 		screenLabel: 'Schermo',
 		seeGuide: 'Guida sul sito',
 		amazon: 'Amazon',
+		partner: 'Negozio',
+		codingNoCode: 'Senza codice',
+		top3Title: 'La tua top 3',
+		compareTitle: 'Confronto',
+		compat: 'Affinità',
+		longevity: '~Anni',
+		copyLink: 'Copia link della selezione',
+		copyOk: 'Copiato',
+		print: 'Stampa / PDF',
+		modelCol: 'Modello',
+		strengthCol: 'Punto di forza',
+		forWhoCol: 'Per chi',
 		hint: 'I prezzi cambiano — apri la guida prima di acquistare.',
 	},
 	nl: {
@@ -566,9 +629,95 @@ export const FINDER_UI = {
 		screenLabel: 'Scherm',
 		seeGuide: 'Gids op de site',
 		amazon: 'Amazon',
+		partner: 'Winkel',
+		codingNoCode: 'Zonder code',
+		top3Title: 'Jouw top 3',
+		compareTitle: 'Vergelijking',
+		compat: 'Match',
+		longevity: '~Jaar',
+		copyLink: 'Link van mijn selectie kopiëren',
+		copyOk: 'Gekopieerd',
+		print: 'Afdrukken / PDF',
+		modelCol: 'Model',
+		strengthCol: 'Sterk punt',
+		forWhoCol: 'Voor wie',
 		hint: 'Prijzen wijzigen — lees de gids vóór aankoop.',
 	},
 };
 
 FINDER_UI.uk = FINDER_UI.en;
 FINDER_UI.ca = FINDER_UI.en;
+
+const GO_MARKET = {
+	fr: 'fr',
+	en: 'us',
+	uk: 'uk',
+	ca: 'ca',
+	de: 'de',
+	es: 'es',
+	it: 'it',
+	nl: 'nl',
+};
+
+const FX = { gbp: 0.87, usd: 1.08, cad: 1.48 };
+
+/** @param {{ priceEur: number }} r @param {string} lang */
+function priceForLang(r, lang) {
+	const eur = r.priceEur;
+	if (lang === 'uk') return { amount: Math.round(eur * FX.gbp), label: `~${Math.round(eur * FX.gbp)} £` };
+	if (lang === 'en') return { amount: Math.round(eur * FX.usd), label: `~$${Math.round(eur * FX.usd)}` };
+	if (lang === 'ca') return { amount: Math.round(eur * FX.cad), label: `~${Math.round(eur * FX.cad)} CA$` };
+	const sym = BUDGET_LIMITS[lang]?.sym || '€';
+	return { amount: eur, label: `~${eur} ${sym}` };
+}
+
+function localizeGuideHref(frHref, lang) {
+	const pair = expandLangPair(findPair(frHref) || { fr: frHref });
+	if (lang === 'uk') return pair.uk || pair.en || frHref;
+	if (lang === 'ca') return pair.ca || pair.en || frHref;
+	if (lang === 'nl') return pair.nl || pair.en || frHref;
+	return pair[lang] || pair.en || frHref;
+}
+
+/** Payload robots pour le client (sans URL Amazon brutes). */
+export function buildFinderRobotsForLang(lang) {
+	const market = GO_MARKET[lang] || 'fr';
+	const goMap = goByRobot.robots || {};
+	return FINDER_CATALOG.map((r) => {
+		const price = priceForLang(r, lang);
+		const goLinks = [];
+		const entry = goMap[r.id];
+		if (entry?.[market]) goLinks.push(entry[market]);
+		const coding = (r.coding || []).map((c) => (c === 'scratch' ? 'scratch' : c === 'markers' ? 'blocks' : c));
+		return {
+			id: r.id,
+			name: r.name,
+			brand: r.brand,
+			ageMin: r.ageMin,
+			ageMax: r.ageMax,
+			priceAmount: price.amount,
+			priceLabel: price.label,
+			priceDate: catalog.updated || '2026-12-19',
+			screen: r.screen,
+			coding,
+			context: r.context,
+			longevityYears: r.longevityYears || 3,
+			highlight: r.highlightFr || r.tags?.[0] || '',
+			forWho:
+				lang === 'fr'
+					? `${r.ageMin}–${r.ageMax} ans`
+					: lang === 'de'
+						? `${r.ageMin}–${r.ageMax} Jahre`
+						: lang === 'es'
+							? `${r.ageMin}–${r.ageMax} años`
+							: lang === 'it'
+								? `${r.ageMin}–${r.ageMax} anni`
+								: lang === 'nl'
+									? `${r.ageMin}–${r.ageMax} jaar`
+									: `Ages ${r.ageMin}–${r.ageMax}`,
+			image: r.image || null,
+			href: localizeGuideHref(r.href, lang),
+			goLinks: goLinks.slice(0, 3),
+		};
+	});
+}

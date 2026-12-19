@@ -1,102 +1,119 @@
 /**
- * Filtrage et score des robots du catalogue (côté client).
- * @typedef {{ id: string, ageMin: number, ageMax: number, priceEur: number, screen: string, coding: string[], context: string[], mobility: boolean, build: string, brands: string[], tags: string[] }} CatalogRobot
+ * Score et filtre le catalogue « Trouveur de robot » (client).
  */
 
-/** @param {number} age @param {CatalogRobot} r */
-function ageFits(age, r) {
-	if (!age) return true;
-	return age >= r.ageMin && age <= r.ageMax;
+/** @param {number} age @param {{ ageMin: number, ageMax: number }} r */
+function ageScore(age, r) {
+	if (!age) return 70;
+	if (age < r.ageMin) return Math.max(0, 40 - (r.ageMin - age) * 12);
+	if (age > r.ageMax) return Math.max(0, 40 - (age - r.ageMax) * 10);
+	const mid = (r.ageMin + r.ageMax) / 2;
+	return Math.min(100, 92 - Math.abs(age - mid) * 6);
 }
 
-/** @param {string} budgetId @param {CatalogRobot} r */
-function budgetFits(budgetId, r) {
-	if (!budgetId || budgetId === 'any') return true;
-	const p = r.priceEur;
-	switch (budgetId) {
-		case 'lt80':
-			return p < 80;
-		case '80-150':
-			return p >= 80 && p < 150;
-		case '150-250':
-			return p >= 150 && p < 250;
-		case '250-500':
-			return p >= 250 && p < 500;
-		case '500+':
-			return p >= 500;
-		default:
-			return true;
+/** @param {number} budgetMax @param {{ priceAmount: number }} r */
+function budgetScore(budgetMax, r) {
+	if (!budgetMax || budgetMax <= 0) return 75;
+	const p = r.priceAmount;
+	if (p <= budgetMax) return 100;
+	const over = p - budgetMax;
+	if (over > budgetMax * 0.25) return Math.max(0, 35 - over / 8);
+	return Math.max(45, 85 - over / 4);
+}
+
+/** Map coding filter → catalog codes */
+const CODING_MAP = {
+	nocode: ['buttons', 'cards', 'markers'],
+	blocks: ['blocks', 'scratch'],
+	scratch: ['scratch', 'blocks'],
+	python: ['python', 'javascript'],
+	arduino: ['arduino', 'javascript'],
+};
+
+/** @param {string} filter @param {string[]} coding */
+function codingScore(filter, coding) {
+	if (!filter || filter === 'any') return 80;
+	const want = CODING_MAP[filter] || [filter];
+	if (want.some((c) => coding.includes(c))) return 100;
+	if (filter === 'blocks' && coding.includes('scratch')) return 95;
+	if (filter === 'nocode' && (coding.includes('buttons') || coding.includes('cards'))) return 95;
+	return 35;
+}
+
+/** @param {string} filter @param {string} screen */
+function screenScore(filter, screen) {
+	if (!filter || filter === 'any') return 85;
+	if (filter === 'none') {
+		if (screen === 'none') return 100;
+		if (screen === 'optional') return 72;
+		return 20;
 	}
+	if (filter === 'device') {
+		if (screen === 'required') return 100;
+		if (screen === 'optional') return 85;
+		return 25;
+	}
+	return 85;
 }
 
-/** @param {string} screenId @param {CatalogRobot} r */
-function screenFits(screenId, r) {
-	if (!screenId || screenId === 'any') return true;
-	if (screenId === 'no-screen') return r.screen === 'none' || r.screen === 'optional';
-	if (screenId === 'screen-ok') return r.screen !== 'none';
-	if (screenId === 'screen-required') return r.screen === 'required';
-	return true;
-}
-
-/** @param {string} codingId @param {CatalogRobot} r */
-function codingFits(codingId, r) {
-	if (!codingId || codingId === 'any') return true;
-	return r.coding.includes(codingId);
-}
-
-/** @param {string} ctxId @param {CatalogRobot} r */
-function contextFits(ctxId, r) {
-	if (!ctxId || ctxId === 'any') return true;
-	return r.context.includes(ctxId) || r.context.includes('both');
-}
-
-/** @param {string} buildId @param {CatalogRobot} r */
-function buildFits(buildId, r) {
-	if (!buildId || buildId === 'any') return true;
-	return r.build === buildId;
+/** @param {string} filter @param {string[]} context */
+function useScore(filter, context) {
+	if (!filter || filter === 'any') return 85;
+	if (context.includes(filter) || context.includes('both')) return 100;
+	if (filter === 'home' && context.includes('school')) return 55;
+	if (filter === 'school' && context.includes('home')) return 55;
+	return 40;
 }
 
 /**
- * @param {CatalogRobot[]} robots
- * @param {{ age?: string, budget?: string, screen?: string, coding?: string, context?: string, build?: string, q?: string }} filters
+ * @param {object} r robot enrichi
+ * @param {{ age?: string, budget?: string, screen?: string, lang?: string, use?: string }} filters
  */
-export function filterRobots(robots, filters) {
+export function compatibilityPercent(r, filters) {
 	const age = filters.age ? Number.parseInt(filters.age, 10) : 0;
-	const q = (filters.q || '').trim().toLowerCase();
+	const budgetMax = filters.budget ? Number.parseInt(filters.budget, 10) : 0;
+	const parts = [
+		ageScore(age, r) * 0.32,
+		budgetScore(budgetMax, r) * 0.28,
+		screenScore(filters.screen, r.screen) * 0.15,
+		codingScore(filters.lang || filters.coding, r.coding) * 0.15,
+		useScore(filters.use || filters.context, r.context) * 0.1,
+	];
+	let total = parts.reduce((a, b) => a + b, 0);
+	if (r.tags?.includes('editor-pick')) total += 4;
+	if (age && age >= r.ageMin && age <= r.ageMax && budgetMax && r.priceAmount <= budgetMax) total += 3;
+	return Math.min(99, Math.round(total));
+}
+
+/**
+ * @param {object[]} robots
+ * @param {Record<string, string>} filters
+ */
+export function rankRobots(robots, filters) {
+	const age = filters.age ? Number.parseInt(filters.age, 10) : 0;
+	const budgetMax = filters.budget ? Number.parseInt(filters.budget, 10) : 0;
 
 	return robots
-		.filter((r) => {
-			if (age && !ageFits(age, r)) return false;
-			if (!budgetFits(filters.budget, r)) return false;
-			if (!screenFits(filters.screen, r)) return false;
-			if (!codingFits(filters.coding, r)) return false;
-			if (!contextFits(filters.context, r)) return false;
-			if (!buildFits(filters.build, r)) return false;
-			if (q) {
-				const hay = `${r.name} ${r.brand} ${(r.tags || []).join(' ')}`.toLowerCase();
-				if (!hay.includes(q)) return false;
-			}
+		.map((r) => {
+			const pct = compatibilityPercent(r, filters);
+			return { robot: r, score: pct };
+		})
+		.filter(({ robot: r, score }) => {
+			if (score < 28) return false;
+			if (age && (age < r.ageMin - 2 || age > r.ageMax + 2)) return false;
+			if (budgetMax > 0 && r.priceAmount > budgetMax * 1.35) return false;
 			return true;
 		})
-		.map((r) => ({ robot: r, score: scoreRobot(r, filters, age) }))
 		.sort((a, b) => b.score - a.score);
 }
 
-/** @param {CatalogRobot} r @param {Record<string, string>} filters @param {number} age */
-function scoreRobot(r, filters, age) {
-	let s = 50;
-	if (age) {
-		const mid = (r.ageMin + r.ageMax) / 2;
-		s += Math.max(0, 25 - Math.abs(age - mid) * 4);
-	}
-	if (filters.screen === 'no-screen' && r.screen === 'none') s += 12;
-	if (filters.screen === 'screen-required' && r.screen === 'required') s += 8;
-	if (filters.coding && filters.coding !== 'any' && r.coding.includes(filters.coding)) s += 15;
-	if (filters.context && filters.context !== 'any' && (r.context.includes(filters.context) || r.context.includes('both'))) {
-		s += 10;
-	}
-	if (r.tags?.includes('editor-pick')) s += 6;
-	return s;
-}
-
-export const BUDGET_BANDS = ['lt80', '80-150', '150-250', '250-500', '500+'];
+export const BUDGET_LIMITS = {
+	fr: { min: 30, max: 400, sym: '€' },
+	de: { min: 30, max: 400, sym: '€' },
+	es: { min: 30, max: 400, sym: '€' },
+	it: { min: 30, max: 400, sym: '€' },
+	nl: { min: 30, max: 400, sym: '€' },
+	uk: { min: 30, max: 350, sym: '£' },
+	en: { min: 40, max: 450, sym: '$' },
+	ca: { min: 40, max: 500, sym: 'CA$' },
+};

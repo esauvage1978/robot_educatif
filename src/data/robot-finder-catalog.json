@@ -25,7 +25,8 @@
       ],
       "productId": "code-and-go-souris",
       "href": "/robot-enfant-4-ans/",
-      "asin": "B01A5YMCH4"
+      "asin": "B01A5YMCH4",
+      "longevityYears": 3
     },
     {
       "id": "botley-2",
@@ -50,7 +51,36 @@
       ],
       "productId": "botley-2",
       "href": "/robot-educatif-sans-ecran-guide/",
-      "asin": "B083T58PKM"
+      "asin": "B083T58PKM",
+      "longevityYears": 3
+    },
+    {
+      "id": "bee-bot",
+      "name": "TTS Bee-Bot",
+      "brand": "TTS",
+      "ageMin": 4,
+      "ageMax": 8,
+      "priceEur": 89,
+      "screen": "none",
+      "coding": [
+        "buttons",
+        "blocks"
+      ],
+      "context": [
+        "home",
+        "school",
+        "both"
+      ],
+      "mobility": true,
+      "build": "ready",
+      "tags": [
+        "screen-free",
+        "classroom"
+      ],
+      "href": "/robot-educatif-sans-ecran-guide/",
+      "asin": "B08BTJFYT3",
+      "longevityYears": 3,
+      "highlightFr": "Grille au sol, très répandu en maternelle."
     },
     {
       "id": "tale-bot",
@@ -75,7 +105,8 @@
         "preschool"
       ],
       "href": "/le-robot-tale-bot-de-chez-matatalab-un-outil-educatif-pour-enfants/",
-      "asin": "B09LYTM5BC"
+      "asin": "B09LYTM5BC",
+      "longevityYears": 3
     },
     {
       "id": "sphero-indi",
@@ -98,7 +129,8 @@
       "tags": [
         "screen-free"
       ],
-      "href": "/robot-enfant-4-ans/"
+      "href": "/robot-enfant-4-ans/",
+      "longevityYears": 3
     },
     {
       "id": "ozobot-bit",
@@ -121,7 +153,8 @@
       "tags": [
         "compact"
       ],
-      "href": "/robot-educatif-sans-ecran-guide/"
+      "href": "/robot-educatif-sans-ecran-guide/",
+      "longevityYears": 4
     },
     {
       "id": "ozobot-evo",
@@ -142,7 +175,8 @@
       "mobility": true,
       "build": "ready",
       "tags": [],
-      "href": "/quel-robot-educatif-autour-de-200-euros-guide-2026/"
+      "href": "/quel-robot-educatif-autour-de-200-euros-guide-2026/",
+      "longevityYears": 4
     },
     {
       "id": "codey-rocky",
@@ -167,7 +201,9 @@
       ],
       "productId": "codey-rocky",
       "href": "/robot-educatif-codey-rocky-makeblock/",
-      "asin": "B07CGH8NZ7"
+      "asin": "B07CGH8NZ7",
+      "longevityYears": 4,
+      "highlightFr": "Souvent cité dans nos guides 2026."
     },
     {
       "id": "mbot",
@@ -194,7 +230,9 @@
       ],
       "productId": "mbot",
       "href": "/mbot-mon-premier-robot-educatif/",
-      "asin": "B07XR98YYQ"
+      "asin": "B07XR98YYQ",
+      "longevityYears": 3,
+      "highlightFr": "Souvent cité dans nos guides 2026."
     },
     {
       "id": "mbot2",
@@ -221,7 +259,9 @@
       ],
       "productId": "mbot2",
       "href": "/mbot2-de-makeblock-le-robot-educatif-pour-apprendre-la-robotique/",
-      "asin": "B0919F9CKS"
+      "asin": "B0919F9CKS",
+      "longevityYears": 3,
+      "highlightFr": "Souvent cité dans nos guides 2026."
     },
     {
       "id": "mbot-ranger",
@@ -243,7 +283,8 @@
       "tags": [],
       "productId": "mbot-ranger",
       "href": "/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/",
-      "asin": "B07KG4JHBH"
+      "asin": "B07KG4JHBH",
+      "longevityYears": 3
     },
     {
       "id": "cyberpi",
@@ -266,7 +307,8 @@
       "tags": [],
       "productId": "cyberpi",
       "href": "/decouvrez-makeblock-cyberpi-une-carte-de-developpement-electronique-polyvalente/",
-      "asin": "B0BBZY9L59"
+      "asin": "B0BBZY9L59",
+      "longevityYears": 4
     },
     {
       "id": "mbot-ultimate",
@@ -288,7 +330,9 @@
       "mobility": true,
       "build": "kit",
       "tags": [],
-      "href": "/quel-robot-educatif-entre-200-et-500-euros-guide-2026/"
+      "href": "/quel-robot-educatif-entre-200-et-500-euros-guide-2026/",
+      "asin": "B01K0CY7K4",
+      "longevityYears": 3
     },
     {
       "id": "arduino-alvik",
@@ -313,7 +357,9 @@
       ],
       "productId": "arduino-alvik",
       "href": "/deballage-arduino-alvik-mise-en-route/",
-      "asin": "B0D3Q9HX48"
+      "asin": "B0D3Q9HX48",
+      "longevityYears": 4,
+      "highlightFr": "Souvent cité dans nos guides 2026."
     },
     {
       "id": "thymio-3",
@@ -334,7 +380,8 @@
       "mobility": true,
       "build": "ready",
       "tags": [],
-      "href": "/thymio-3-nouveautes-prix-avis-comparatif-mbot2/"
+      "href": "/thymio-3-nouveautes-prix-avis-comparatif-mbot2/",
+      "longevityYears": 4
     },
     {
       "id": "lego-spike-essential",
@@ -357,7 +404,9 @@
       "tags": [
         "lego"
       ],
-      "href": "/alternatives-lego-spike-comparatif-2026/"
+      "href": "/alternatives-lego-spike-comparatif-2026/",
+      "asin": "B09LMS9YXX",
+      "longevityYears": 3
     },
     {
       "id": "lego-spike-prime",
@@ -380,7 +429,9 @@
         "lego",
         "classroom"
       ],
-      "href": "/mbot-vs-lego-robot-lequel-est-le-meilleur/"
+      "href": "/mbot-vs-lego-robot-lequel-est-le-meilleur/",
+      "asin": "B07QN7ZJF9",
+      "longevityYears": 3
     },
     {
       "id": "sphero-bolt",
@@ -401,7 +452,9 @@
       "mobility": true,
       "build": "ready",
       "tags": [],
-      "href": "/robot-programmable-scratch-lequel-choisir/"
+      "href": "/robot-programmable-scratch-lequel-choisir/",
+      "asin": "B07R7L98K1",
+      "longevityYears": 4
     },
     {
       "id": "sphero-rvr",
@@ -421,7 +474,8 @@
       "mobility": true,
       "build": "ready",
       "tags": [],
-      "href": "/quel-robot-educatif-entre-200-et-500-euros-guide-2026/"
+      "href": "/quel-robot-educatif-entre-200-et-500-euros-guide-2026/",
+      "longevityYears": 4
     },
     {
       "id": "sphero-blueprint",
@@ -440,7 +494,8 @@
       "mobility": true,
       "build": "kit",
       "tags": [],
-      "href": "/en/sphero-blueprint-robotics-review-modular-robot/"
+      "href": "/sphero-blueprint-robotics-presentation-avis-robot-modulaire/",
+      "longevityYears": 3
     },
     {
       "id": "elegoo-car",
@@ -461,7 +516,8 @@
       "tags": [],
       "productId": "elegoo-robot-car",
       "href": "/meilleur-robot-educatif-arduino-kit-choisir/",
-      "asin": "B078Y9RYM2"
+      "asin": "B078Y9RYM2",
+      "longevityYears": 3
     },
     {
       "id": "elegoo-penguin",
@@ -484,7 +540,8 @@
       ],
       "productId": "elegoo-penguin",
       "href": "/robot-moins-de-50-euros/",
-      "asin": "B07GVD6GQH"
+      "asin": "B07GVD6GQH",
+      "longevityYears": 4
     },
     {
       "id": "elegoo-uno",
@@ -508,7 +565,8 @@
       ],
       "productId": "elegoo-uno-super-starter",
       "href": "/meilleur-robot-educatif-arduino-kit-choisir/",
-      "asin": "B01JD2Z5XW"
+      "asin": "B01JD2Z5XW",
+      "longevityYears": 4
     },
     {
       "id": "freenove-esp32",
@@ -530,7 +588,8 @@
       "tags": [],
       "productId": "freenove-esp32-car",
       "href": "/meilleur-robot-educatif-arduino-kit-choisir/",
-      "asin": "B08X6PTQFM"
+      "asin": "B08X6PTQFM",
+      "longevityYears": 4
     },
     {
       "id": "freenove-pi-car",
@@ -551,7 +610,8 @@
       "tags": [],
       "productId": "freenove-4wd-rpi",
       "href": "/quel-robot-acheter-enfant-12-ans-guide-achat/",
-      "asin": "B07YD2LT9D"
+      "asin": "B07YD2LT9D",
+      "longevityYears": 4
     },
     {
       "id": "sunfounder-picar",
@@ -573,7 +633,8 @@
       "tags": [],
       "productId": "sunfounder-picar-x",
       "href": "/quel-robot-acheter-enfant-12-ans-guide-achat/",
-      "asin": "B0CGLPF29H"
+      "asin": "B0CGLPF29H",
+      "longevityYears": 4
     },
     {
       "id": "raspberry-pi-5-4gb",
@@ -595,7 +656,8 @@
       "tags": [],
       "productId": "raspberry-pi-5-4gb",
       "href": "/raspberry-pi-5-quelle-ram-choisir/",
-      "asin": "B0CK3L9WD3"
+      "asin": "B0CK3L9WD3",
+      "longevityYears": 4
     },
     {
       "id": "raspberry-pi-5-8gb",
@@ -617,7 +679,8 @@
       "tags": [],
       "productId": "raspberry-pi-5-8gb",
       "href": "/raspberry-pi-5-quelle-ram-choisir/",
-      "asin": "B0CK2FCG1K"
+      "asin": "B0CK2FCG1K",
+      "longevityYears": 4
     },
     {
       "id": "ohbot",
@@ -638,7 +701,8 @@
       "mobility": false,
       "build": "kit",
       "tags": [],
-      "href": "/quel-robot-educatif-autour-de-200-euros-guide-2026/"
+      "href": "/quel-robot-educatif-autour-de-200-euros-guide-2026/",
+      "longevityYears": 3
     },
     {
       "id": "vex-iq",
@@ -660,7 +724,8 @@
       "tags": [
         "competition"
       ],
-      "href": "/quel-robot-educatif-entre-200-et-500-euros-guide-2026/"
+      "href": "/quel-robot-educatif-entre-200-et-500-euros-guide-2026/",
+      "longevityYears": 4
     },
     {
       "id": "fischertechnik-stem",
@@ -680,7 +745,9 @@
       "mobility": true,
       "build": "kit",
       "tags": [],
-      "href": "/quel-robot-educatif-entre-200-et-500-euros-guide-2026/"
+      "href": "/quel-robot-educatif-entre-200-et-500-euros-guide-2026/",
+      "asin": "B084H9R8QZ",
+      "longevityYears": 4
     },
     {
       "id": "dash-robot",
@@ -700,7 +767,8 @@
       "mobility": true,
       "build": "ready",
       "tags": [],
-      "href": "/robot-programmable-scratch-lequel-choisir/"
+      "href": "/robot-programmable-scratch-lequel-choisir/",
+      "longevityYears": 3
     },
     {
       "id": "petoi-bittle",
@@ -720,7 +788,8 @@
       "mobility": true,
       "build": "kit",
       "tags": [],
-      "href": "/quel-robot-educatif-entre-200-et-500-euros-guide-2026/"
+      "href": "/quel-robot-educatif-entre-200-et-500-euros-guide-2026/",
+      "longevityYears": 4
     },
     {
       "id": "robo-master-s1",
@@ -739,7 +808,8 @@
       "mobility": true,
       "build": "kit",
       "tags": [],
-      "href": "/quel-robot-educatif-entre-500-et-1000-euros-guide-2026/"
+      "href": "/quel-robot-educatif-entre-500-et-1000-euros-guide-2026/",
+      "longevityYears": 4
     },
     {
       "id": "unitree-go2",
@@ -760,7 +830,8 @@
       "tags": [
         "research"
       ],
-      "href": "/quel-robot-educatif-plus-de-1000-euros-guide-expert-2026/"
+      "href": "/quel-robot-educatif-plus-de-1000-euros-guide-expert-2026/",
+      "longevityYears": 4
     },
     {
       "id": "mbot-neo",
@@ -781,7 +852,9 @@
       "mobility": true,
       "build": "kit",
       "tags": [],
-      "href": "/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/"
+      "href": "/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/",
+      "asin": "B0CQXKX64J",
+      "longevityYears": 3
     },
     {
       "id": "cubetto",
@@ -803,7 +876,8 @@
         "screen-free",
         "preschool"
       ],
-      "href": "/robot-enfant-4-ans/"
+      "href": "/robot-enfant-4-ans/",
+      "longevityYears": 3
     }
   ]
 }

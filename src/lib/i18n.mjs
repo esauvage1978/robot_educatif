@@ -657,10 +657,10 @@ const EN_RATTACHEES = [
 		en: '/en/educational-robot-finder/',
 		uk: '/uk/educational-robot-finder/',
 		ca: '/ca/educational-robot-finder/',
-		de: '/de/lernroboter-finden/',
+		de: '/de/lernroboter-finder/',
 		es: '/es/buscador-robot-educativo/',
 		it: '/it/trova-robot-educativo/',
-		nl: '/nl/educatieve-robot-kiezen/',
+		nl: '/nl/educatieve-robot-kiezer/',
 	},
 	// Lot EN 4 (12/11/2026) : leçons Python restantes et guides d’achat.
 	{ fr: '/python-av-typing-avance/', en: '/en/python-advanced-typing/' },

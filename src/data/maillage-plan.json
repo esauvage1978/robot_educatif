@@ -1128,18 +1128,18 @@
         "title": "ESP32-Platine fürs Smart Home: ESP32, S3, C3, C6, H2"
       }
     ],
-    "/de/lernroboter-finden/": [
+    "/de/lernroboter-finder/": [
       {
-        "href": "/de/raspberry-pi-5-welcher-ram/",
-        "title": "Raspberry Pi 5: 4, 8 oder 16 GB? Die richtige Wahl (2026)"
+        "href": "/de/marken/",
+        "title": "Unsere Markenseiten: Makeblock, Matatalab, ELEGOO, LEGO Education, Raspberry Pi, SONOFF"
       },
       {
-        "href": "/de/lernroboter-5-jahre/",
-        "title": "Lernroboter mit 5 Jahren: Pfeile, Karten oder Maus"
+        "href": "/de/python-vier-gewinnt-1-gitter/",
+        "title": "Vier gewinnt in Python (1/6) — Gitter 6×7 und Datenmodell"
       },
       {
-        "href": "/de/lego-education-computer-science-ai-2026-spike-prime-alternativen/",
-        "title": "LEGO Education Computer Science & AI (2026): Preis und Spike-Alternativen"
+        "href": "/de/bildungsroboter-2026-2027-kalender-kaufberater/",
+        "title": "Bildungsroboter 2026–2027: Kalender der Neuheiten und Kaufberater"
       }
     ],
     "/de/lernroboter-unter-100-euro/": [
@@ -1564,8 +1564,8 @@
     ],
     "/de/mbot-zubehoer-einstieg/": [
       {
-        "href": "/de/lernroboter-finden/",
-        "title": "Lernroboter Finden"
+        "href": "/de/lernroboter-finder/",
+        "title": "Lernroboter Finder"
       },
       {
         "href": "/de/smart-home/",
@@ -11762,8 +11762,8 @@
         "title": "Smart Home"
       },
       {
-        "href": "/nl/educatieve-robot-kiezen/",
-        "title": "Educatieve Robot Kiezen"
+        "href": "/nl/educatieve-robot-kiezer/",
+        "title": "Educatieve Robot Kiezer"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -11774,18 +11774,18 @@
         "title": "Elegoo Kerst Sale 2026"
       }
     ],
-    "/nl/educatieve-robot-kiezen/": [
+    "/nl/educatieve-robot-kiezer/": [
       {
-        "href": "/nl/prijsdalingen/hoe-we-meten/",
-        "title": "Hoe prijsdalingen worden gemeten"
+        "href": "/nl/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra als domoticaserver: Home Assistant, Homey en lokale spraakassistent"
       },
       {
-        "href": "/nl/sajuworlds-test-ai-spelmaker-kinderen/",
-        "title": "SajuWorlds test (2026): AI-spelmaker voor kinderen uitgeprobeerd"
+        "href": "/nl/prijsdalingen/",
+        "title": "Prijsdalingen bij partners"
       },
       {
-        "href": "/nl/unboxing-monkmakes-plant-monitor/",
-        "title": "Unboxing Monkmakes Plant Monitor"
+        "href": "/nl/educatieve-robots-4-7-jaar/",
+        "title": "Educatieve Robots 4 7 Jaar"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12004,8 +12004,8 @@
         "title": "Esp32 Projects"
       },
       {
-        "href": "/nl/educatieve-robot-kiezen/",
-        "title": "Educatieve Robot Kiezen"
+        "href": "/nl/educatieve-robot-kiezer/",
+        "title": "Educatieve Robot Kiezer"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12150,8 +12150,8 @@
     ],
     "/nl/monkmakes-plant-monitor-bodemvochtsensor/": [
       {
-        "href": "/nl/educatieve-robot-kiezen/",
-        "title": "Educatieve Robot Kiezen"
+        "href": "/nl/educatieve-robot-kiezer/",
+        "title": "Educatieve Robot Kiezer"
       },
       {
         "href": "/nl/prijsdalingen/",
@@ -12480,8 +12480,8 @@
     ],
     "/nl/unboxing-monkmakes-plant-monitor/": [
       {
-        "href": "/nl/educatieve-robot-kiezen/",
-        "title": "Educatieve Robot Kiezen"
+        "href": "/nl/educatieve-robot-kiezer/",
+        "title": "Educatieve Robot Kiezer"
       },
       {
         "href": "/nl/unboxing-kit-electrohobby-esp32/",

@@ -33,10 +33,10 @@ export const ROBOT_TOOL_PATHS = {
 		en: '/en/educational-robot-finder/',
 		uk: '/uk/educational-robot-finder/',
 		ca: '/ca/educational-robot-finder/',
-		de: '/de/lernroboter-finden/',
+		de: '/de/lernroboter-finder/',
 		es: '/es/buscador-robot-educativo/',
 		it: '/it/trova-robot-educativo/',
-		nl: '/nl/educatieve-robot-kiezen/',
+		nl: '/nl/educatieve-robot-kiezer/',
 	},
 };
 
