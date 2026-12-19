@@ -23,4 +23,18 @@ Some links on this page are affiliate links. If you buy through them, we may ear
 
 ![mBlock online in the browser](/images/blog/guides-2026/mblock-online-wikimedia.png)
 
-For a full comparison of web vs desktop, see the [French guide](/mblock-en-ligne-programmer-sans-installer/) or the [US/EN page](/en/mblock-online-no-install/). To **create a cloud account** (optional), use [Create mBlock account](/en/create-mblock-account/) in the desktop app flow.
+## Browser vs desktop on a school PC
+
+**Use ide.mblock.cc** when IT blocks `.exe` installs, on a **Chromebook**, or when a workshop must start in under a minute. The web editor connects to an mBot over **USB** on Windows (Chrome/Edge) or uses the matching wireless kit if your listing includes a dongle — confirm **Bluetooth vs 2.4 GHz** on **amazon.ca** before class day.
+
+**Install mBlock 5** when you need reliable firmware flashing, offline labs, or Python that survives sleep mode: [Download mBlock 5 free (Canada)](/ca/download-mblock-5-free/). Windows steps: [Install mBlock on Windows](/en/install-mblock-5-windows/) (EN).
+
+## Save projects without an account
+
+Use **File → Save to your computer** (`.mblock`). Store copies on USB or Google Drive — school accounts sometimes wipe browser storage on logout. For a classroom hub, see [Install mBot blocks](/en/install-mbot-blocks/) and [First mBot program](/en/first-mbot-program/) (EN tutorials).
+
+## Connect an mBot from Canada
+
+Typical path: open [ide.mblock.cc](https://ide.mblock.cc/), pick your board, plug in USB, allow the browser to access the serial device once. If the port is missing, try another cable (data, not charge-only) and a rear USB port on a desktop.
+
+For a full web vs desktop comparison, see the [French guide](/mblock-en-ligne-programmer-sans-installer/) or the [US/EN page](/en/mblock-online-no-install/). To **create a cloud account** (optional), use [Create mBlock account](/en/create-mblock-account/) in the desktop app flow.

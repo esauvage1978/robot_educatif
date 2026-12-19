@@ -12,7 +12,7 @@ lang: "en-CA"
 
 ## Quick picks (confirm CA$ on amazon.ca)
 
-**Top choice — Roborock Q7 M5** ([amazon.ca listing](https://www.amazon.ca/dp/B0DT4FJJXM?tag=roboteducat03-20) — confirm ASIN and CA$ on the page)
+**Top choice — Roborock Q7 M5** ([amazon.ca via /go/](/go/az-ca-09a9c5d963/) — confirm ASIN **B0DT4FJJXM** and today’s CA$ on the page)
 - LiDAR navigation, strong suction class for the price tier (maker spec ~4200 Pa)
 - Roborock app; good baseline for flats and pets
 - **Home Assistant:** official [Roborock](https://www.home-assistant.io/integrations/roborock/) integration after setup
@@ -67,4 +67,15 @@ lang: "en-CA"
 </table>
 </div>
 
-Related: [robot vacuums in Home Assistant](/ca/smart-home/robot-vacuum-home-assistant/) · [LiDAR vs camera navigation](/ca/smart-home/robot-vacuum-navigation-lidar-camera-gyro/) · [smart home hub](/ca/smart-home/).
+## What to skip under CA$200
+
+**Gyro-only “random bounce” bots** without LiDAR rarely map an open kitchen + hallway — they miss crumbs along baseboards after a week. **Self-empty docks** at this price are rare; budget manual bin emptying instead. **Mop pressure** is light in this band: treat mopping as a wipe, not a steam clean.
+
+## Home Assistant in Canada
+
+If you already run a hub, the Roborock line is the easiest HA path (official integration). Dreame/Xiaomi need more model matching — snapshot the exact **amazon.ca** title before buying. Pairing tips: [robot vacuums in Home Assistant](/ca/smart-home/robot-vacuum-home-assistant/) · [LiDAR vs camera navigation](/ca/smart-home/robot-vacuum-navigation-lidar-camera-gyro/) · [smart home hub](/ca/smart-home/).
+
+<section class="gsc-intent-conclusion">
+<h2>Our conclusion</h2>
+<p><strong>Default pick:</strong> <strong>Roborock Q7 M5</strong> when LiDAR and HA matter. <strong>Dreame D9 Max G2</strong> if the listing is cheaper and you accept HACS. <strong>Xiaomi S40C</strong> for hard floors only. Confirm **CA$**, voltage and warranty on **amazon.ca** the day you order.</p>
+</section>
