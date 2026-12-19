@@ -1,9 +1,19 @@
 ---
 title: "Thymio 3 : nouveautés, prix, avis et comparaison avec mBot2 (2026)"
-description: "Thymio 3 (sept. 2026, 237 € TTC) : MicroPython, Scratch, IA embarquée. Comparatif terrain mBot2 (~149–169 €), budget flotte 6/10 robots, Cycle 2/3 vs SNT."
+description: "Thymio 3 (sept. 2026, 237 € TTC) : MicroPython, Scratch, IA embarquée. Comparatif mBot2 (~168 €), budget flotte et usages Cycle 2/3 vs SNT."
 pubDate: "2026-10-28"
-heroImage: "../../assets/blog-heroes/hero-mbot-vs.webp"
+updatedDate: "2026-11-17"
+heroImage: "/images/blog-thumbnails/thymio-3-nouveautes-prix-avis-comparatif-mbot2.webp"
 amazonPreset: mbot2
+faqSchema:
+  - question: "Thymio 3 ou mBot2 pour une classe de primaire ?"
+    answer: "Thymio 3 pour la densité de capteurs, le VPL et MicroPython sans montage long. mBot2 plutôt à partir du collège ou pour Python sur CyberPi et le Wi-Fi."
+  - question: "Quel prix pour dix robots Thymio 3 vs mBot2 ?"
+    answer: "Environ 2 370 € TTC pour dix Thymio 3 à 237 €, contre environ 1 680 € pour dix mBot2 à 168 € — soit ~70 € d’écart par unité."
+  - question: "Le Thymio 3 se commande-t-il sur Amazon ?"
+    answer: "Le Thymio 3 passe surtout par des revendeurs spécialisés (Technologie Services, A4) ; le mBot2 est en stock rapide sur Amazon.fr."
+  - question: "Peut-on faire de l’IA sans cloud sur Thymio 3 ?"
+    answer: "Mobsya annonce des activités d’IA embarquée pédagogique (classification, réseaux simplifiés) directement sur le robot."
 categories:
   - "Guide"
   - "Comparatif"
@@ -20,47 +30,33 @@ import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
 
 <AffiliateDisclosure variant="compact" />
 
-> **Réponse directe (octobre 2026)** — Le **Thymio 3** (sept. 2026, **237 € TTC**, Mobsya / EPFL) excelle en **Cycle 2/3** (capteurs, VPL, **MicroPython**, blocs **IA embarquée**) ; le **Makeblock mBot2** (~**149–169 €**) reste le meilleur rapport qualité-prix pour **Cycle 4 / SNT** (**Scratch → Python**, **CyberPi**, Wi-Fi).
+**Mobsya** (projet **EPFL / INRIA**) a lancé le **Thymio 3** en **septembre 2026** à **237 € TTC** — distribué en France notamment par **Technologie Services** et **A4 pour l'Éducation nationale**. C'est le successeur du **Thymio II**, avec **extensions matérielles annoncées début 2027**. Face à lui, le **[Makeblock mBot2](/marque-makeblock/)** (~**168 €** sur Amazon.fr) reste la référence documentée sur ce site.
 
-## ⚡ Comparer les prix et la disponibilité immédiate (Édition 2026)
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-reponse-en-30-secondes">La réponse en 30 secondes</h2>
+<p>Le <strong>Thymio 3</strong> (<strong>237 €</strong>) excelle en <strong>primaire / Cycle 2-3</strong> : capteurs denses, <strong>VPL3</strong>, <strong>MicroPython</strong>, blocs <strong>IA embarquée</strong>, sans long montage. Le <strong>mBot2</strong> (~<strong>168 €</strong>) gagne pour <strong>collège / SNT</strong> : <strong>CyberPi</strong>, écran, <strong>Wi-Fi</strong>, châssis <strong>mBuild</strong> évolutif et stock <strong>Amazon</strong>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/mbot2.webp" alt="Makeblock mBot2, comparé au Thymio 3" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
 
-<div class="tableau empile"><table>
-<thead><tr><th scope="col">Produit</th><th scope="col">Prix indicatif (oct. 2026)</th><th scope="col">Amazon</th></tr></thead>
-<tbody>
-<tr>
-<td data-label="Produit"><span class="td-val"><strong>Makeblock mBot2</strong></span></td>
-<td data-label="Prix indicatif (oct. 2026)"><span class="td-val" data-amazon-price="1">167,95 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Voir le prix →</a></span></td>
-</tr><tr>
-<td data-label="Produit"><span class="td-val"><strong>Makeblock mBot2 Rover</strong></span></td>
-<td data-label="Prix indicatif (oct. 2026)"><span class="td-val" data-amazon-price="1">Voir le prix du jour</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank">Voir le prix →</a></span></td>
-</tr><tr>
-<td data-label="Produit"><span class="td-val"><strong>Makeblock mBot Ranger</strong></span></td>
-<td data-label="Prix indicatif (oct. 2026)"><span class="td-val">~159–189 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.fr/dp/B07KG4JHBH?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank">Voir le prix →</a></span></td>
-</tr><tr>
-<td data-label="Produit"><span class="td-val"><strong>Sphero BOLT / Mini</strong></span></td>
-<td data-label="Prix indicatif (oct. 2026)"><span class="td-val">~49–149 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.fr/dp/B08FJ7G1TG?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank">Voir le prix →</a></span></td>
-</tr><tr>
-<td data-label="Produit"><span class="td-val"><strong>LEGO Education STEM kit</strong></span></td>
-<td data-label="Prix indicatif (oct. 2026)"><span class="td-val">~200–350 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.fr/dp/B07CGH8NZ7?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank">Voir le prix →</a></span></td>
-</tr><tr>
-<td data-label="Produit"><span class="td-val"><strong>BBC micro:bit V2 Go</strong></span></td>
-<td data-label="Prix indicatif (oct. 2026)"><span class="td-val">~25–35 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.fr/dp/B0BB949JCP?tag=manuso06-21" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Voir le prix →</a></span></td>
-</tr><tr>
-<td data-label="Produit"><span class="td-val"><strong>Raspberry Pi 5 (4 GB)</strong></span></td>
-<td data-label="Prix indicatif (oct. 2026)"><span class="td-val" data-amazon-price="1">145,22 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.fr/dp/B0CK3L9WD3?tag=manuso06-21" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Voir le prix →</a></span></td>
-</tr>
-</tbody>
-</table></div>
-
-
-**Mobsya** (projet **EPFL / INRIA**) a lancé le **Thymio 3** en **septembre 2026** à **237 € TTC** — distribué en France notamment par **Technologie Services** et **A4 pour l'Éducation nationale**. C'est le successeur du **Thymio II**, avec **extensions matérielles annoncées début 2027**. Face à lui, le **[Makeblock mBot2](/marque-makeblock/)** (~**149–169 €**) reste la référence documentée sur ce site ([mBot vs mBot2](/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/), [dossier 2026–2027](/robots-educatifs-2026-2027-nouveautes-calendrier-comparatif/)).
+<section class="gt-points">
+<h2 id="les-points-a-verifier">Les points à vérifier</h2>
+<div class="gt-points__grid">
+<div class="gt-point">
+<h3>Cycle scolaire visé</h3>
+<p>Thymio pour la découverte capteurs et la logique visuelle ; mBot2 quand Python, IoT et précision mécanique entrent au programme.</p>
+</div>
+<div class="gt-point">
+<h3>Flotte ou achat famille</h3>
+<p>Sur dix postes, ~700 € séparent les deux gammes : arbitrez entre densité capteurs Thymio et modularité Makeblock.</p>
+</div>
+<div class="gt-point">
+<h3>Délai de livraison</h3>
+<p>Thymio via revendeurs EN ; mBot2 souvent expédié en quelques jours sur Amazon.fr pour un cadeau ou un trimestre qui démarre vite.</p>
+</div>
+</div>
+</section>
 
 ## Ce qui change vraiment sur le Thymio 3
 
@@ -70,7 +66,7 @@ import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
 - **Autonomie** : batterie Li-ion **USB-C** (2–3 h de séance annoncées).
 - **2027** : premières **extensions matérielles** officielles (Mobsya).
 
-## Comparatif terrain : Thymio 3 (237 €) vs mBot2 (~149–169 €)
+## Comparatif terrain : Thymio 3 (237 €) vs mBot2 (~168 €)
 
 <div class="tableau empile">
 <table>
@@ -108,6 +104,43 @@ import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
 </table>
 </div>
 
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
+<article class="cmp-c">
+<div class="brand"><b>Mobsya</b> · Thymio 3</div>
+<div><h3 class="pname">Thymio 3</h3></div>
+<div class="cmp-body">
+<img src="/images/blog-thumbnails/thymio-3-nouveautes-prix-avis-comparatif-mbot2.webp" alt="Robot éducatif Thymio 3" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat">
+<div><h5><span>Pour qui ?</span></h5><p>Classes primaire, découverte capteurs, IA embarquée sans montage mécanique.</p></div>
+<div><h5><span>Points forts</span></h5><ul class="checks"><li>Capteurs très denses</li><li>VPL3 et MicroPython</li><li>Coque établissement</li></ul></div>
+<div><h5><span>Contre</span></h5><p>Prix unitaire plus élevé ; distribution hors Amazon.</p></div>
+<div><h5><span>Défaut principal</span></h5><p>Pas de Wi-Fi / écran type CyberPi.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<span class="price"><span><b>237 €</b><small>TTC sept. 2026</small></span></span>
+</div>
+</article>
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · mBot2</div>
+<div><h3 class="pname">mBot2</h3></div>
+<div class="cmp-body">
+<img src="/images/products/mbot2.webp" alt="Makeblock mBot2" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat">
+<div><h5><span>Pour qui ?</span></h5><p>Maison ou collège : Scratch → Python, projets Wi-Fi, plusieurs années d’usage.</p></div>
+<div><h5><span>Points forts</span></h5><ul class="checks"><li>~70 € de moins par unité</li><li>CyberPi et mBuild</li><li>Livraison Amazon.fr</li></ul></div>
+<div><h5><span>Contre</span></h5><p>Montage et mBlock à installer ; moins « plug and play » primaire.</p></div>
+<div><h5><span>Défaut principal</span></h5><p>IA embarquée moins centrée que sur Thymio 3.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<span class="price"><span><b>167,95 €</b><small>indicatif Amazon.fr</small></span></span>
+<a class="cta v" href="/go/az-fr-1aa86e758c/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Voir sur Amazon</span></a>
+</div>
+<p class="when rx-affl">Lien affilié</p>
+</article>
+</div></div>
+
 ### Budget flotte (TTC indicatif, oct. 2026)
 
 <div class="tableau empile">
@@ -119,19 +152,19 @@ import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
 </tr></thead><tbody>
 <tr>
 <td data-label="Pack"><span class="td-val"><strong>6 robots</strong></span></td>
-<td data-label="Thymio 3"><span class="td-val">~1 422 €</span></td>
-<td data-label="mBot2"><span class="td-val">~954–1 014 €</span></td>
+<td data-label="Thymio 3"><span class="td-val">~1 422 €</span></td>
+<td data-label="mBot2"><span class="td-val">~1 008 €</span></td>
 </tr>
 <tr>
 <td data-label="Pack"><span class="td-val"><strong>10 robots</strong></span></td>
-<td data-label="Thymio 3"><span class="td-val">~2 370 €</span></td>
-<td data-label="mBot2"><span class="td-val">~1 590–1 690 €</span></td>
+<td data-label="Thymio 3"><span class="td-val">~2 370 €</span></td>
+<td data-label="mBot2"><span class="td-val">~1 680 €</span></td>
 </tr>
 </tbody>
 </table>
 </div>
 
-Écart : **~70 € par unité** — sur 10 postes, cela représente **~700 €** à arbitrer contre la densité capteurs Thymio et les blocs **IA embarquée**.
+Écart : **~70 € par unité** — sur 10 postes, cela représente **~700 €** à arbitrer contre la densité capteurs Thymio et les blocs **IA embarquée**.
 
 ### Réparabilité et évolution
 
@@ -146,3 +179,40 @@ import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
 
 Maillage utile : [comparatif mBot vs mBot2](/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/), [calendrier robots 2026–2027](/robots-educatifs-2026-2027-nouveautes-calendrier-comparatif/).
 
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<div class="rx"><div class="cmp rx-one">
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · mBot2</div>
+<div><span class="pname">mBot2 pour la maison et le collège</span></div>
+<div class="cmp-body">
+<a href="/go/az-fr-1aa86e758c/" target="_blank" rel="sponsored nofollow noopener" data-go="amazon"><img src="/images/products/mbot2.webp" alt="Makeblock mBot2" width="300" height="300" loading="lazy" decoding="async" data-nozoom></a>
+<div class="feat">
+<div><h5><span>Pourquoi on le retient</span></h5><p>En établissement primaire pur, le <strong>Thymio 3</strong> reste fort. Pour un achat famille ou SNT avec livraison rapide, le <strong>mBot2</strong> offre le meilleur rapport documenté ici.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-fr-1aa86e758c/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Voir le mBot2 sur Amazon</span></a>
+</div>
+<p class="when rx-affl">Lien affilié</p>
+</article>
+</div></div>
+</section>
+
+<h2 id="faq">FAQ</h2>
+
+### Thymio II est-il encore pertinent face au Thymio 3 ?
+
+Le Thymio 3 apporte MicroPython natif, IA embarquée et capteurs revus : les achats neufs visent en priorité la nouvelle génération.
+
+### Le mBot2 suffit-il en CP / CE1 ?
+
+Possible avec un adulte, mais le montage et mBlock sont plus lourds qu’un Thymio ; voir le [guide sans écran](/robot-educatif-sans-ecran-guide/) pour plus jeune.
+
+### Faut-il une tablette pour le Thymio 3 ?
+
+Non pour VPL et comportements de base ; Scratch et MicroPython supposent un ordinateur selon l’activité choisie.
+
+### Où trouver des activités mBot2 en français ?
+
+[Dossier mBot2](/mbot2-de-makeblock-le-robot-educatif-pour-apprendre-la-robotique/) et [10 projets mBot gratuits](/10-projets-mbot-gratuits-classe-faciles/).

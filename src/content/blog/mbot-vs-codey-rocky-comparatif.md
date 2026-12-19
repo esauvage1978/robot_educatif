@@ -1,10 +1,19 @@
 ---
 title: "mBot vs Codey Rocky : quel robot Makeblock choisir ?"
-description: "Comparatif détaillé mBot et Codey Rocky : montage, public, capteurs, usage scolaire ou famille, limites. Schéma des deux form factors et liens tutoriels."
+description: "mBot ou Codey Rocky ? Comparatif montage, âge, capteurs, usage famille ou classe, limites Bluetooth et liens tutoriels Makeblock."
 pubDate: "2026-03-30"
-updatedDate: "2026-03-31"
-heroImage: "../../assets/blog-heroes/hero-mbot-vs.webp"
+updatedDate: "2026-11-09"
+heroImage: "/images/blog/guides-2026/mbot-vs-codey-schema.svg"
 amazonPreset: mbot
+faqSchema:
+  - question: "mBot ou Codey Rocky pour un enfant de 6 ans ?"
+    answer: "Codey Rocky est souvent plus adapté dès 6 ans : moins de montage mécanique, personnage à l’écran. Le mBot vise plutôt 8 ans et plus avec visserie et ateliers « terrain »."
+  - question: "Les deux robots utilisent-ils le même logiciel ?"
+    answer: "Oui : mBlock sur PC ou tablette, proche de Scratch. La connexion Bluetooth et la déclaration du bon appareil restent à prévoir au premier lancement."
+  - question: "Lequel est le meilleur pour un club ou une classe ?"
+    answer: "Le mBot pour des ateliers ligne/obstacle et un budget multi-postes. Codey Rocky pour motiver les plus jeunes ou des démos « narration » courtes."
+  - question: "Peut-on monter en Python avec mBot et Codey Rocky ?"
+    answer: "Les deux passent par mBlock ; le parcours Python est plus naturel sur le long terme avec le mBot (puis mBot2). Codey Rocky reste surtout blocs et interaction."
 categories:
   - "Comparatif"
   - "mBot"
@@ -22,6 +31,34 @@ relatedLinks:
 ---
 
 **mBot** et **Codey Rocky** partagent l’écosystème **[Makeblock](/marque-makeblock/)** et **mBlock**, mais ne répondent pas au même profil : l’un est un **robot « char »** classique (souvent associé au **montage** et aux ateliers type « parcours »), l’autre un duo **tête + base** très orienté **interaction**, **écran** et **personnage** sur la partie Codey.
+
+*Certains liens sont affiliés. Vérifiez le prix sur la fiche Amazon au moment de l’achat.*
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-reponse-en-30-secondes">La réponse en 30 secondes</h2>
+<p>Choisissez le <strong>mBot</strong> pour un <strong>kit à monter</strong>, des capteurs « terrain » (ligne, ultrason) et un profil <strong>atelier / club</strong> dès ~8 ans. Choisissez <strong>Codey Rocky</strong> pour une <strong>prise en main rapide</strong>, un <strong>écran expressif</strong> et des projets <strong>narration / démo</strong> dès ~6 ans, avec moins de temps sur la visserie.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/codey-rocky.webp" alt="Makeblock Codey Rocky, tête Codey sur base Rocky" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="les-points-a-verifier">Les points à vérifier</h2>
+<div class="gt-points__grid">
+<div class="gt-point">
+<h3>Envie de bricoler ou non</h3>
+<p>Le mBot suppose un montage mécanique (souvent une heure avec un adulte). Codey Rocky arrive presque prêt : l’enfant programme plus vite la première séance.</p>
+</div>
+<div class="gt-point">
+<h3>Type de restitution</h3>
+<p>Atelier technique et parcours au sol → mBot. Oral, émotions à l’écran, mini-jeux sur la « face » → Codey Rocky.</p>
+</div>
+<div class="gt-point">
+<h3>Première connexion mBlock</h3>
+<p>Bluetooth, pilotes et bon appareil dans mBlock : prévoyez un adulte la première soirée — voir le <a href="/mblock-bluetooth-erreurs-frequentes-depannage/">dépannage Bluetooth</a>.</p>
+</div>
+</div>
+</section>
 
 ![Deux silhouettes produit (schéma pédagogique)](/images/blog/guides-2026/mbot-vs-codey-schema.svg)
 
@@ -63,6 +100,43 @@ relatedLinks:
 </table>
 </div>
 
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
+<article class="cmp-c">
+<div class="brand"><b>Makeblock</b> · mBot</div>
+<div><h3 class="pname">mBot</h3></div>
+<div class="cmp-body">
+<img src="/images/products/mbot.webp" alt="Makeblock mBot" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat">
+<div><h5><span>Pour qui ?</span></h5><p>Clubs, collège, familles qui veulent un vrai kit char avec capteurs classiques.</p></div>
+<div><h5><span>Points forts</span></h5><ul class="checks"><li>Montage et robustesse</li><li>Ateliers ligne / obstacle</li><li>Communauté et tutos nombreux</li></ul></div>
+<div><h5><span>Contre</span></h5><p>Montage plus long ; moins « personnage » pour les plus jeunes.</p></div>
+<div><h5><span>Défaut principal</span></h5><p>Pas idéal sous 8 ans sans adulte patient sur la visserie.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-fr-1d10774f85/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Voir sur Amazon</span></a>
+</div>
+<p class="when rx-affl">Lien affilié</p>
+</article>
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · Codey Rocky</div>
+<div><h3 class="pname">Codey Rocky</h3></div>
+<div class="cmp-body">
+<img src="/images/products/codey-rocky.webp" alt="Makeblock Codey Rocky" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat">
+<div><h5><span>Pour qui ?</span></h5><p>6–10 ans, démos expressives, oral, projets courts sans long montage.</p></div>
+<div><h5><span>Points forts</span></h5><ul class="checks"><li>Écran et émotions</li><li>Démarrage rapide</li><li>mBlock / Scratch</li></ul></div>
+<div><h5><span>Contre</span></h5><p>Moins « atelier mécanique » ; plafond Python plus bas que mBot2.</p></div>
+<div><h5><span>Défaut principal</span></h5><p>Forme moins proche des robots de compétition type parcours.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-fr-8eda7036cb/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Voir sur Amazon</span></a>
+</div>
+<p class="when rx-affl">Lien affilié</p>
+</article>
+</div></div>
+
 ## 2. Choisir le mBot quand…
 
 - Vous voulez un **kit** proche de ce qu’on voit en **club** ou **collège** : visserie, capteurs « classiques », activités type [LED](/activite-mbot-faire-clignoter-les-leds/), [ultrason](/activite-mbot-mesurer-des-distances/), [détecteur](/activite-mbot-detecteur-dintrusion/).
@@ -84,14 +158,42 @@ Le détail des ressources officielles et exemples de blocs est dans notre **[gui
 
 Pas toujours : certains lieux utilisent un **mBot** pour la chaîne « mécanique / terrain » et un **Codey** pour motiver les plus jeunes ou pour des **projets narration**. Pour un **budget unique**, tranchez selon l’**âge**, l’appétit pour le **montage**, et le **type de restitution** (atelier technique vs démo expressive).
 
-## Liens Amazon (affiliation)
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<div class="rx"><div class="cmp rx-one">
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · mBot</div>
+<div><span class="pname">mBot pour l’atelier robotique classique</span></div>
+<div class="cmp-body">
+<a href="/go/az-fr-1d10774f85/" target="_blank" rel="sponsored nofollow noopener" data-go="amazon"><img src="/images/products/mbot.webp" alt="Makeblock mBot" width="300" height="300" loading="lazy" decoding="async" data-nozoom></a>
+<div class="feat">
+<div><h5><span>Pourquoi on le retient</span></h5><p>Si l’enfant aime monter et enchaîner ligne / obstacle / LED, le mBot reste le choix le plus documenté ici. <strong>Codey Rocky</strong> gagne quand l’écran et la narration passent avant la visserie.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-fr-1d10774f85/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Voir le mBot sur Amazon</span></a>
+</div>
+<p class="when rx-affl">Lien affilié</p>
+</article>
+</div></div>
+</section>
 
-- [mBot Makeblock](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21)
-- [Codey Rocky Makeblock](https://www.amazon.fr/dp/B07CGH8NZ7?tag=manuso06-21)
-- [Accessoires Makeblock mBot](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21)
+<h2 id="faq">FAQ</h2>
 
-*Partenaire Amazon — commission possible sur achats éligibles, sans surcoût pour vous.*
+### Codey Rocky remplace-t-il le mBot en primaire ?
 
----
+Non : il complète surtout les **6–8 ans** motivés par le personnage. Pour un **parcours long** vers Arduino ou Python, le mBot (puis mBot2) reste plus adapté.
+
+### Faut-il deux robots dans une classe ?
+
+Parfois : **mBot** pour la mécanique, **Codey** pour une entrée douce. Un seul budget → choisissez selon l’âge moyen et le type de projet affiché aux parents.
+
+### Les accessoires mBot vont-ils sur Codey Rocky ?
+
+Non : ce sont des gammes et des connectiques différentes. Achetez les extensions prévues pour **votre** modèle dans la doc Makeblock.
+
+### Où installer mBlock avant le cours ?
+
+Voir [premiers pas avec mBlock 5](/premier-pas-avec-mblock-5/) et [installer mBlock sous Windows](/installer-mblock-5-sous-windows-10/).
 
 **À retenir** : **mBot** = profil **atelier / kit / terrain** ; **Codey Rocky** = profil **interaction, écran, rapidité**. Les deux s’appuient sur **[mBlock](/premier-pas-avec-mblock-5/)** — votre choix dépend surtout du **public** et du **type de projet** mis en avant.
