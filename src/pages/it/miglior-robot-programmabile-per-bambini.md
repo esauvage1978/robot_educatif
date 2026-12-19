@@ -109,9 +109,9 @@ Guide per età: [5](/it/robot-programmabile-5-anni/), [8](/it/robot-programmabil
   </div>
   <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
     <p style="margin:0 0 0.35rem;font-size:0.85rem;font-weight:700;color:#0f766e;">Elettronica & Arduino</p>
-    <h3 style="margin:0 0 0.35rem;font-size:1.05rem;"><a href="/go/az-us-f030be64cd/" rel="sponsored nofollow noopener">ELEGOO Smart Robot Car V4.0</a></h3>
+    <h3 style="margin:0 0 0.35rem;font-size:1.05rem;"><a href="/go/az-it-85761b67ea/" rel="sponsored nofollow noopener">ELEGOO Smart Robot Car V4.0</a></h3>
     <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Moduli <strong>XH2.54</strong> (connettori standard), codice Arduino, camera <strong>FPV</strong> (vista in prima persona).</p>
-    <a href="/go/az-us-f030be64cd/" rel="sponsored nofollow noopener" style="display:inline-block;background:#ff9900;color:#111;font-weight:700;padding:0.55rem 0.9rem;border-radius:8px;text-decoration:none;font-size:0.9rem;">Verifica su Amazon.com</a>
+    <a href="/go/az-it-85761b67ea/" rel="sponsored nofollow noopener" style="display:inline-block;background:#ff9900;color:#111;font-weight:700;padding:0.55rem 0.9rem;border-radius:8px;text-decoration:none;font-size:0.9rem;">Verifica su Amazon.it</a>
   </div>
 </div>
 
@@ -206,7 +206,7 @@ Approfondimento: [mBot vs mBot2](/it/mbot-vs-mbot2/).
   </div>
   <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
     <h3 style="margin:0 0 0.35rem;font-size:1.1rem;">ELEGOO V4.0 — 13+</h3>
-    <a href="/go/az-us-f030be64cd/" rel="sponsored nofollow noopener" style="display:inline-block;background:#ff9900;color:#111;font-weight:700;padding:0.55rem 0.9rem;border-radius:8px;text-decoration:none;font-size:0.9rem;">Amazon.com</a>
+    <a href="/go/az-it-85761b67ea/" rel="sponsored nofollow noopener" style="display:inline-block;background:#ff9900;color:#111;font-weight:700;padding:0.55rem 0.9rem;border-radius:8px;text-decoration:none;font-size:0.9rem;">Amazon.it</a>
   </div>
 </div>
 
