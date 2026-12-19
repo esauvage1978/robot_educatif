@@ -1,23 +1,74 @@
 ---
 layout: ../../layouts/EsPost.astro
 title: "Funciones Arduino en C: crear, llamar y buenas prácticas"
-description: "Funciones en Arduino C: cómo crearlas y llamarlas, alcance, principio DRY y cómo evitar las variables globales. Veinte ejercicios con soluciones comentadas."
-updated: "31 de octubre de 2026"
+description: "Funciones Arduino: alcance, DRY, código legible, evitar globales. 20 ejercicios con /go/ — 19/12/2026."
+updated: "19 de diciembre de 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/products/mbot.webp"
+faqSchema:
+  - question: "¿Para qué sirve una función?"
+    answer: "Nombrar código reutilizable sin repetir bloques en <code>loop()</code>."
+  - question: "¿Muchas variables globales?"
+    answer: "Evítalas: usa parámetros y valor de retorno."
+  - question: "mBot o UNO?"
+    answer: "mBot o UNO — ambos valen; relevado el 19/12/2026."
 ---
 
-![Placa Arduino Uno vista en tres cuartos — la placa en la que corren estos ejercicios de funciones](/images/lot2/arduino-uno-perspective.webp)
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/es/arduino-c/">Arduino C</a> · Lección 5 — funciones</nav>
 
-*La placa Arduino Uno, la más habitual para este recorrido. Foto: Creative Tools — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) — [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arduino-uno-perspective.jpg) (redimensionada / WebP).*
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">La respuesta en 30 segundos</h2>
+<p>Para sketches legibles, divide **loop()** en **funciones** con **parámetros**, aplica **DRY** y limita **globales** — después del timing **millis()** en la [lección 4](/c-arduino-boucles-timing/).</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="mBot für Arduino-Übungen" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
 
-Cuando tu programa robótico crece, se vuelve difícil de leer: muchos `if`, muchas repeticiones y constantes por todas partes. Las **funciones** sirven para:
+<section class="gt-points">
+<h2 id="points">Puntos antes de programar</h2>
+<ul>
+<li><strong>DRY:</strong> Umbrales y mensajes una sola vez.</li>
+<li><strong>Scope:</strong> Variables locales y parámetros.</li>
+<li><strong>Requisitos:</strong> bucles, condiciones y <code>millis()</code> vistos.</li>
+<li><strong>Hardware:</strong> <a href="/go/az-es-3d4cce7de1/">Amazon.es</a> — Relevado el 19/12/2026.</li>
+</ul>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Material recomendado</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Makeblock</b></div>
+<div><h3 class="pname">mBot</h3></div>
+<div class="cmp-body">
+<a href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Placa compatible con Arduino</li><li>Sensores para ejercicios de funciones</li></ul><p><strong>−</strong></p><ul><li>Pilas a tener en cuenta</li></ul><p><strong>Principal inconveniente:</strong> Los ejercicios Serial bastan con una UNO.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>89,99 €</b></span><span class="when">Relevado el 19/12/2026</span><a class="cta v" href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener" target="_blank">Amazon</a></div>
+</article></div></div>
+</section>
+
+<div class="tableau empile">
+<table>
+<thead><tr><th scope="col">Enfoque</th><th scope="col">Legibilidad</th><th scope="col">Mantenimiento</th></tr></thead>
+<tbody>
+<tr><td><strong>Funciones + parámetros</strong></td><td>Alta</td><td>Un solo lugar a corregir</td></tr>
+<tr><td><strong>Todo en loop()</strong></td><td>Bien al inicio</td><td>Difícil desde ~80 líneas</td></tr>
+<tr><td><strong>Globales en todas partes</strong></td><td>Baja</td><td>Efectos laterales difíciles</td></tr>
+</tbody>
+</table>
+</div>
+
+![Arduino Uno / mBot para ejercicios de funciones](/images/lot2/arduino-uno-perspective.webp)
+
+Cuando tu programa robótico crece, se vuelve difícil de leer: muchos `if`, repeticiones y constantes dispersas. Las **funciones** sirven para:
 
 - agrupar una acción: `idleState()`, `raiseAlarm()`
-- evitar copiar código (principio **DRY**: no repetirte)
-- probar más fácilmente
+- evitar copiar código (principio **DRY**)
+- probar con más facilidad
 
-Esta es la lección **5** del [curso Arduino C](/es/arduino-c/). Lecciones anteriores: [estructura del sketch y Serial](/en/arduino-c-sketch-structure-serial/), [tipos y variables](/en/arduino-c-types-variables/), [condiciones y sensores](/en/arduino-c-conditions-sensors/), [bucles y timing](/c-arduino-boucles-timing/).
+Lección **5** del [curso Arduino C](/es/arduino-c/). Anteriores: [estructura del sketch](/en/arduino-c-sketch-structure-serial/), [tipos](/en/arduino-c-types-variables/), [condiciones](/en/arduino-c-conditions-sensors/), [bucles y timing](/c-arduino-boucles-timing/).
 
-Algunos enlaces de esta página son de afiliados: si compras a través de ellos, podemos recibir una comisión sin coste extra para ti. Para ejecutar los ejercicios en hardware real basta con un **kit de inicio Arduino Uno** (placa, cable USB, LED, resistencias, protoboard) — comprueba el precio del día en [Amazon.es](https://www.amazon.es/dp/B009UKZV0A?tag=roboteducat07-21). Libros sobre C para Arduino: [Amazon.es](https://www.amazon.es/dp/B009UKZV0A?tag=roboteducat07-21).
+Algunos enlaces son de afiliados. Hardware: **mBot** o kit UNO — precio del día en **Amazon.es** (enlaces `/go/` en esta página).
 
 ## 1) DRY (no repetirte)
 
@@ -332,7 +383,7 @@ void loop() {
 </div>
 </details>
 
-## FAQ
+## FAQ (guía extendida)
 
 ### ¿Para qué sirve una función en Arduino?
 
@@ -354,4 +405,18 @@ Lo menos posible. Pasa los datos como argumentos y devuelve un resultado: el có
 
 Dos o tres claros suelen bastar. Si la lista crece, agrupa datos en una estructura o divide la función en pasos más cortos.
 
-*Autor: Emmanuel Sauvage.*
+
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+<p>Termina los veinte ejercicios en Serial y lleva el mismo patrón a un <strong>mBot</strong> cuando <code>loop()</code> crezca — sigue el <a href="/es/arduino-c/">curso Arduino C</a>.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">Preguntas frecuentes</h2>
+<details class="gt-fold gt-fold--faq"><summary>¿Para qué sirve una función?</summary><p>Nombrar código reutilizable sin repetir bloques en <code>loop()</code>.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>¿Muchas variables globales?</summary><p>Evítalas: usa parámetros y valor de retorno.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>¿mBot o UNO?</summary><p>Ambos valen; el mBot prueba timing real. <a href="/go/az-es-3d4cce7de1/">mBot en Amazon.es</a>.</p></details>
+</section>
+
+*Emmanuel Sauvage*

@@ -1,9 +1,72 @@
 ---
 layout: ../../layouts/EsPost.astro
 title: "Kit de robot Arduino para niños: cómo elegirlo (2026)"
-description: "Coche ELEGOO V4.0 a 71,99 € y Penguin Bot a 69,99 € en Amazon.es (16 de noviembre de 2026): edad, contenido de la caja y primeros pasos con el Arduino IDE."
-updated: "16 de noviembre de 2026"
+description: "ELEGOO V4.0 y Penguin Bot: edad, caja, precios en Amazon.es con enlaces /go/ — relevado 19/12/2026."
+updated: "19 de diciembre de 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/products/elegoo-robot-car.webp"
+faqSchema:
+  - question: "Welches Arduino-Roboter-Kit?"
+    answer: "ELEGOO Auto ab 12 Jahren; Penguin Bot ab 8 mit Erwachsenem."
+  - question: "Arduino IDE kostenlos?"
+    answer: "Ja, Download von arduino.cc."
+  - question: "Arduino oder mBot?"
+    answer: "mBot Blöcke ab ~8; Arduino-Kit ab ~12 für Kabel und C."
 ---
+
+Einige Links sind Partnerlinks (/go/). Stand Preise: 19/12/2026.
+
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Start</a> · Arduino Kit</nav>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">La respuesta en 30 segundos</h2>
+<p>Primer coche en Arduino: **ELEGOO V4.0** (71,99 €, <a href="/go/az-es-a9cfd739c1/">Amazon.es</a>). **8–10 años**: **Penguin Bot** (69,99 €) con adulto. ¿Bloques antes? → <a href="/es/mejor-robot-programable-para-ninos/">robots programables</a>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/elegoo-robot-car.webp" alt="ELEGOO Robot Car" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Antes de comprar</h2>
+<ul>
+<li><strong>Alter:</strong> Auto 12+ (ELEGOO 13+); Penguin 8+ mit Erwachsenem.</li>
+<li><strong>Zeit:</strong> IDE, COM-Port, erste Compiler-Fehler einplanen.</li>
+<li><strong>Alternative:</strong> <a href="/go/az-es-3d4cce7de1/">mBot</a> in Blöcken vor reinem C.</li>
+</ul>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Dos kits ELEGOO a comparar</h2>
+<div class="rx"><div class="cmp">
+<article class="cmp-c v">
+<div class="brand"><b>ELEGOO</b></div><div><h3 class="pname">Smart Robot Car V4.0</h3></div>
+<div class="cmp-body">
+<a href="/go/az-es-a9cfd739c1/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/elegoo-robot-car.webp" alt="ELEGOO Car" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Ultrasonidos, línea, IR</li><li>UNO R3 + ejemplos</li></ul><p><strong>−</strong></p><ul><li>1–3 h de montaje</li></ul><p><strong>Principal inconveniente:</strong> Cámara/Wi-Fi según la ficha del día.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>71,99 €</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-es-a9cfd739c1/" rel="sponsored nofollow noopener" target="_blank">Amazon.es</a></div>
+</article>
+<article class="cmp-c v">
+<div class="brand"><b>ELEGOO</b></div><div><h3 class="pname">Penguin Bot</h3></div>
+<div class="cmp-body">
+<a href="/go/az-es-4020c1d43a/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/elegoo-penguin.webp" alt="Penguin Bot" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Biped, ~30 min Montage</li><li>Programa de ejemplo cargado</li></ul><p><strong>−</strong></p><ul><li>Menos sensores que el coche</li></ul><p><strong>Principal inconveniente:</strong> Pocas extensiones sin módulos extra.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>69,99 €</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-es-4020c1d43a/" rel="sponsored nofollow noopener" target="_blank">Amazon.es</a></div>
+</article>
+</div></div>
+</section>
+
+<div class="tableau empile">
+<table>
+<thead><tr><th scope="col">Produkt</th><th scope="col">Preis (19/12/2026)</th><th scope="col">Amazon.es</th></tr></thead>
+<tbody>
+<tr><td><strong>ELEGOO Car V4.0</strong></td><td>71,99 €</td><td><a href="/go/az-es-a9cfd739c1/">Ver precio →</a></td></tr>
+<tr><td><strong>Penguin Bot</strong></td><td>69,99 €</td><td><a href="/go/az-es-4020c1d43a/">Ver precio →</a></td></tr>
+<tr><td><strong>mBot (bloques)</strong></td><td>89,99 €</td><td><a href="/go/az-es-3d4cce7de1/">Ver precio →</a></td></tr>
+</tbody>
+</table>
+</div>
 
 Un kit de robot Arduino es una caja de piezas: placa de control, motores, sensores, chasis y cables. El niño lo monta y lo programa en C/C++ con el [Arduino IDE](https://www.arduino.cc/en/software), gratuito. Es un paso más allá de un robot de bloques como el mBot. Hay más cableado y más código que escribir, y son justo esas destrezas las que sirven para otros proyectos de electrónica.
 
@@ -132,3 +195,17 @@ Un robot que gira sobre sí mismo tiene un motor invertido, o dos motores que no
 Un sketch que no compila suele echar en falta una librería (AFMotor, Servo, NewPing) o un punto y coma o una llave. Las librerías se instalan desde el gestor del IDE.
 
 Después del coche, un adolescente puede pasar a una ESP32 y a sensores conectados a Home Assistant. Los puntos de partida son los [proyectos ESP32](/es/domotica/proyectos-esp32-domotica/) y el [sensor de temperatura ESPHome](/es/domotica/esp32-esphome-sensor-temperatura/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+<p>El **coche ELEGOO** lohnt für längere Arduino-C-Projekte; el **Penguin Bot** para más pequeños con menos cables. Instala el IDE antes de abrir la caja — <a href="/es/arduino-c/">Arduino-C-Kurs</a> nach dem ersten <code>Blink</code>.</p>
+</section>
+
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">Preguntas frecuentes</h2>
+<details class="gt-fold gt-fold--faq"><summary>Welcher Bausatz / kit?</summary><p>ELEGOO Auto ab ~12 Jahre; Penguin Bot ab ~8 mit Erwachsenem.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Arduino IDE kostenlos?</summary><p>Ja — von arduino.cc, Windows/Mac/Linux.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Fährt nicht?</summary><p>Batterien, Schalter, Motorpolung — USB allein reicht oft nicht für Motoren.</p></details>
+</section>
+

@@ -1,29 +1,74 @@
 ---
 layout: ../../layouts/ItPost.astro
 title: "Funzioni Arduino: creare e chiamare funzioni in C"
-description: "Funzioni Arduino: scope, DRY, codice leggibile, evitare le globali. 20 esercizi con soluzioni."
-updated: "31 ottobre 2026"
+description: "Funzioni Arduino: scope, DRY, codice leggibile, globali al minimo. 20 esercizi con link /go/ — 19/12/2026."
+updated: "19 dicembre 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/products/mbot.webp"
+faqSchema:
+  - question: "A cosa serve una funzione?"
+    answer: "Raggruppare azioni riutilizzabili senza copiare tutto in <code>loop()</code>."
+  - question: "Troppe variabili globali?"
+    answer: "Passa dati come argomenti; globali solo per stato condiviso."
+  - question: "mBot o UNO?"
+    answer: "mBot o UNO — entrambi vanno bene; verificato il 19/12/2026."
 ---
 
-![Scheda Arduino Uno vista di tre quarti — la scheda su cui girano questi esercizi sulle funzioni](/images/lot2/arduino-uno-perspective.webp)
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/it/arduino-c/">Arduino C</a> · Lezione 5 — funzioni</nav>
 
-*La scheda Arduino Uno, la più comune per questo percorso. Foto: Creative Tools — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) — [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arduino-uno-perspective.jpg) (ridimensionata / WebP).*
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">La risposta in 30 secondi</h2>
+<p>Per sketch leggibili, sudpdividi **loop()** in **funzioni** con **parametri**, **DRY** su soglie, poche **globali** — dopo **millis()** nella [lezione 4](/c-arduino-boucles-timing/).</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="mBot für Arduino-Übungen" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
 
-Quando il tuo programma robotico cresce, diventa difficile da leggere: tanti `if`, molte ripetizioni e costanti un po’ ovunque. Le **funzioni** servono a:
+<section class="gt-points">
+<h2 id="points">Punti da verificare</h2>
+<ul>
+<li><strong>DRY:</strong> Soglie e messaggi una sola volta.</li>
+<li><strong>Scope:</strong> Variabili locali e parametri.</li>
+<li><strong>Prerequisiti:</strong> cicli, condizioni e <code>millis()</code> visti.</li>
+<li><strong>Hardware:</strong> <a href="/go/az-it-2b788b17eb/">Amazon.it</a> — Verificato il 19/12/2026.</li>
+</ul>
+</section>
 
-- raggruppare un’azione: `idleState()`, `raiseAlarm()`
-- evitare di ricopiare codice (principio **DRY** = *Don't Repeat Yourself* / non ripetere te stesso)
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Materiale consigliato</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Makeblock</b></div>
+<div><h3 class="pname">mBot</h3></div>
+<div class="cmp-body">
+<a href="/go/az-it-2b788b17eb/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Scheda compatibile Arduino</li><li>Sensori per esercizi sulle funzioni</li></ul><p><strong>−</strong></p><ul><li>Batterie da prevedere</li></ul><p><strong>Svantaggio principale:</strong> Gli esercizi Serial bastano con una UNO.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>89,99 €</b></span><span class="when">Verificato il 19/12/2026</span><a class="cta v" href="/go/az-it-2b788b17eb/" rel="sponsored nofollow noopener" target="_blank">Amazon</a></div>
+</article></div></div>
+</section>
+
+<div class="tableau empile">
+<table>
+<thead><tr><th scope="col">Approccio</th><th scope="col">Leggibilità</th><th scope="col">Manutenzione</th></tr></thead>
+<tbody>
+<tr><td><strong>Funzioni + parametri</strong></td><td>Alta</td><td>Ein Ort zum Korrigieren</td></tr>
+<tr><td><strong>Tutto in loop()</strong></td><td>Buona all'inizio</td><td>Difficile oltre ~80 righe</td></tr>
+<tr><td><strong>Globali ovunque</strong></td><td>Bassa</td><td>Seiteneffekte schwer zu finden</td></tr>
+</tbody>
+</table>
+</div>
+
+![Arduino Uno / mBot per esercizi sulle funzioni](/images/lot2/arduino-uno-perspective.webp)
+
+Quando il programma robotico cresce, diventa difficile da leggere: tanti `if`, ripetizioni e costanti sparse. Le **funzioni** servono a:
+
+- raggruppare un'azione: `idleState()`, `raiseAlarm()`
+- evitare copie (principio **DRY**)
 - testare più facilmente
 
-Questa è la lezione **5** del [percorso Arduino C](/it/arduino-c/). Lezioni precedenti: [struttura dello sketch](/en/arduino-c-sketch-structure-serial/), [tipi e variabili](/en/arduino-c-types-variables/), [condizioni e sensori](/en/arduino-c-conditions-sensors/), [cicli e timing](/c-arduino-boucles-timing/).
+Lezione **5** del [percorso Arduino C](/it/arduino-c/). Precedenti: [struttura sketch](/en/arduino-c-sketch-structure-serial/), [tipi](/en/arduino-c-types-variables/), [condizioni](/en/arduino-c-conditions-sensors/), [cicli e timing](/c-arduino-boucles-timing/).
 
-Alcuni link di questa pagina sono di affiliazione: se acquisti tramite questi link possiamo ricevere una commissione, senza costi aggiuntivi per te. Per eseguire gli esercizi su hardware reale basta uno **starter kit Arduino Uno** (scheda, cavo USB, LED, resistenze, breadboard) — controlla il prezzo del giorno su [Amazon.it](https://www.amazon.it/dp/B009UKZV0A?tag=roboteducat0f-21). Libri sul C per Arduino: [Amazon.it](https://www.amazon.it/dp/B009UKZV0A?tag=roboteducat0f-21).
-
-## Sommario esercizi
-
-- [Livello semplice](#livello-semplice)
-- [Livello intermedio](#livello-intermedio)
-- [Livello avanzato](#livello-avanzato)
+Link di affiliazione possibili. Hardware: **mBot** o kit UNO — prezzo del giorno su **Amazon.it**.
 
 ## 1) DRY (Don’t Repeat Yourself)
 
@@ -338,4 +383,18 @@ void loop() {
 </div>
 </details>
 
-*Autore: Emmanuel Sauvage.*
+
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Completa i venti esercizi su Serial e applica le funzioni su un <strong>mBot</strong> quando <code>loop()</code> diventa lungo — prosegui nel <a href="/it/arduino-c/">percorso Arduino C</a>.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">Domande frequenti</h2>
+<details class="gt-fold gt-fold--faq"><summary>A cosa serve una funzione?</summary><p>Raggruppare azioni riutilizzabili senza copiare tutto in <code>loop()</code>.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Troppe variabili globali?</summary><p>Passa dati come argomenti; globali solo per stato condiviso.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>mBot o UNO?</summary><p>Entrambi; l'mBot mostra il timing sui motori. <a href="/go/az-it-2b788b17eb/">mBot su Amazon.it</a>.</p></details>
+</section>
+
+*Emmanuel Sauvage*

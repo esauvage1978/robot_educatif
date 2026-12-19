@@ -1,22 +1,69 @@
 ---
 layout: ../../layouts/DePost.astro
-title: "Programmierbarer Roboter Kind: Vergleich nach Alter (Weihnachten 2026)"
-description: "Botley, mBot, mBot2, ELEGOO nach Alter verglichen: Richtpreise Oktober 2026, Weihnachtstipps, Herstellerdaten und mBlock-Bluetooth-Hilfe für Eltern."
-updated: "31. Oktober 2026"
+title: "Programmierbarer Roboter Kind: Vergleich nach Alter (2026)"
+description: "Botley, mBot, mBot2, ELEGOO nach Alter: Richtpreise /go/ Amazon.de 19/12/2026, Scratch, Python und Kaufcheckliste."
+updated: "19. Dezember 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/products/mbot2.webp"
 faqSchema:
-  - question: "Welcher programmierbare Roboter nach Alter?"
-    answer: "Etwa 5 Jahre: ohne Bildschirm; 8 Jahre: mBot oder Blöcke-Äquivalent; 10 Jahre: mBot2; 12+: mBot2, Arduino-Kit oder Raspberry Pi je nach Projekt."
-  - question: "Python von Anfang an nötig?"
-    answer: "Nein. Scratch-Blöcke reichen zum Start. Python wird sinnvoll, wenn Schleifen und Bedingungen sitzen — oft 10–12 Jahre."
-  - question: "Realistisches Weihnachtsbudget?"
-    answer: "Robot und Zubehör (Batterien, Aufbewahrung) einplanen. Preise ändern sich — Händlerlisting prüfen (Stand Oktober 2026)."
-  - question: "mBot oder mBot2?"
-    answer: "mBot für erschwingliche Erst-Robotik; mBot2 für Python, Display und Langlebigkeit — siehe mBot vs mBot2 auf dieser Site."
+  - question: "Welcher Roboter nach Alter?"
+    answer: "5–7 Botley; 8–12 mBot; 10–14 mBot2; 12+ ELEGOO oder Pi je nach Projekt."
+  - question: "Python sofort?"
+    answer: "Nein — oft erst 10–12 Jahre sinnvoll."
+  - question: "Preis prüfen?"
+    answer: "Links /go/ auf dieser Seite — Stand 19/12/2026."
 ---
 
-> **Hinweis zu Partnerlinks** — Links mit „Amazon“ oder `/go/` können Provisionen auslösen, ohne Mehrkosten für Sie. **Preise: Oktober 2026** — vor dem Kauf auf Amazon.de prüfen.
+> **Partnerlinks** — `/go/` und Amazon.de: Provision möglich, ohne Mehrkosten.
 
-> **Direkte Antwort (Oktober 2026)** — Der **beste programmierbare Roboter** hängt vom **Alter**, der **Autonomie** (**Scratch**, visuelle Blöcke, vs **Python**) und der **Zeit der Erwachsenen** für **mBlock** (Makeblock-App) ab. Zwischen **8 und 10** bleibt der **Makeblock mBot** (etwa **85–109 €**, Preis prüfen) die am besten dokumentierte Referenz auf dieser Site; ab **10–14** ergänzt der **mBot2** (etwa **159–179 €**) Python und erweiterte Sensoren. Ein **programmierbarer** Roboter ist **kein KI-Spielzeug**: er führt **Ihr** Programm aus, ohne Chat-Assistenten.
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> · Roboter Vergleich</nav>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">Die Antwort in 30 Sekunden</h2>
+<p>**5–7**: <a href="/go/az-de-01e759713f/">Botley 2.0</a>. **8–12**: <a href="/go/az-de-cba2aade06/">mBot</a>. **10–14**: <a href="/go/az-de-4ea6c3bb28/">mBot2</a> (Python). **Arduino**: <a href="/go/az-de-9884d8cb8a/">ELEGOO V4.0</a>. Indikative Preise 19/12/2026.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/mbot2.webp" alt="mBot2" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Kauf-Checkliste</h2>
+<ul>
+<li><strong>Alter &amp; Geduld</strong> realistisch wählen.</li>
+<li><strong>Software</strong> (mBlock) vor dem Auspacken installieren.</li>
+<li><strong>Budget gesamt</strong>: Akkus, Aufbewahrung, Erwachsenen-Zeit.</li>
+</ul>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Drei Referenzen</h2>
+<div class="rx"><div class="cmp">
+<article class="cmp-c v"><div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot</h3></div>
+<div class="cmp-body"><a href="/go/az-de-cba2aade06/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Scratch/mBlock</li><li>Schneller Einstieg</li></ul><p><strong>−</strong></p><ul><li>Python limitiert</li></ul><p><strong>Hauptnachteil:</strong> mBot2 für Python.</p></div></div>
+<div class="cmp-foot"><span class="price"><b>89,99 €</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-de-cba2aade06/">Amazon.de</a></div></article>
+<article class="cmp-c v"><div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot2</h3></div>
+<div class="cmp-body"><a href="/go/az-de-4ea6c3bb28/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot2.webp" alt="mBot2" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>CyberPi, Python</li></ul><p><strong>−</strong></p><ul><li>Teurer</li></ul><p><strong>Hauptnachteil:</strong> mBuild statt RJ25.</p></div></div>
+<div class="cmp-foot"><span class="price"><b>158,90 €</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-de-4ea6c3bb28/">Amazon.de</a></div></article>
+<article class="cmp-c v"><div class="brand"><b>Learning Resources</b></div><div><h3 class="pname">Botley 2.0</h3></div>
+<div class="cmp-body"><a href="/go/az-de-01e759713f/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/botley-2.webp" alt="Botley" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Ohne Bildschirm 5–7</li></ul><p><strong>−</strong></p><ul><li>Weniger Code-Pfad</li></ul><p><strong>Hauptnachteil:</strong> Kaum Text-Code später.</p></div></div>
+<div class="cmp-foot"><span class="price"><b>78,94 €</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-de-01e759713f/">Amazon.de</a></div></article>
+</div></div>
+</section>
+
+<div class="tableau empile">
+<table>
+<thead><tr><th>Produkt</th><th>Preis (19/12/2026)</th><th>Shop</th></tr></thead>
+<tbody>
+<tr><td>Botley 2.0</td><td>78,94 €</td><td><a href="/go/az-de-01e759713f/">→</a></td></tr>
+<tr><td>mBot</td><td>89,99 €</td><td><a href="/go/az-de-cba2aade06/">→</a></td></tr>
+<tr><td>mBot2</td><td>158,90 €</td><td><a href="/go/az-de-4ea6c3bb28/">→</a></td></tr>
+</tbody>
+</table>
+</div>
+
 
 ## Ferngesteuert, programmierbar, autonom, Lernroboter oder „KI“?
 
@@ -165,7 +212,7 @@ Details: [mBot vs mBot2](/de/mbot-vs-mbot2/).
   </div>
 </div>
 
-**Fazit:** Der beste Roboter wird **benutzt** — mit klarer Software und ehrlichem Budget.
+ Der beste Roboter wird **benutzt** — mit klarer Software und ehrlichem Budget.
 
 ## FAQ
 
@@ -187,3 +234,14 @@ Guides [5](/de/lernroboter-5-jahre/) bis [12](/de/lernroboter-12-jahre/) Jahre, 
 ---
 
 *Emmanuel Sauvage*
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Fazit</h2>
+<p>Der genutzte Roboter schlägt die teuerste Box: klare Software, ehrliches Budget, Passung zum Alter — Preise am Kauftag auf <a href="/go/az-de-4ea6c3bb28/">Amazon.de</a> prüfen.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Roboter nach Alter?</summary><p>Botley 5–7, mBot 8–12, mBot2 10–14, ELEGOO 12+.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Python sofort?</summary><p>Nein — meist 10–12 Jahre.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>mBot oder mBot2?</summary><p>mBot budget &amp; Blöcke; mBot2 Python und CyberPi.</p></details>
+</section>
