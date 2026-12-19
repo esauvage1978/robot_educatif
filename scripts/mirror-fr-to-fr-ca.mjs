@@ -122,17 +122,55 @@ function frRelToPublicPath(rel) {
 	return dir ? `/${dir}/` : '/';
 }
 
+const SKIP_HREF_TOP = new Set([
+	'en',
+	'uk',
+	'ca',
+	'de',
+	'it',
+	'es',
+	'nl',
+	'us',
+	'go',
+	'pagefind',
+	'fr-ca',
+	'_astro',
+	'images',
+	'fonts',
+	'capture',
+	'programmes',
+	'cron',
+	'apercu',
+	'downloads',
+	'recherche',
+	'site_vitrine',
+]);
+
+/** href="/…" internes FR → /fr-ca/… sans toucher /en/, /go/, etc. */
+function rewriteFrRootHrefs(html) {
+	return html.replace(/href=(["'])\/([^"']*)\1/g, (m, q, rest) => {
+		if (rest === '') return `href=${q}/fr-ca/${q}`;
+		const top = rest.split('/')[0];
+		if (SKIP_HREF_TOP.has(top)) return m;
+		return `href=${q}/fr-ca/${rest}${q}`;
+	});
+}
+
 function patchHtml(html, publicFrPath) {
 	const frCaPath =
 		publicFrPath === '/' ? '/fr-ca/' : `/fr-ca${publicFrPath}`;
 	const site = 'https://robot-educatif.info';
 
 	let out = html;
-	out = out
-		.replaceAll(`${site}${publicFrPath}`, `${site}${frCaPath}`)
-		.replaceAll(`href="${publicFrPath}`, `href="${frCaPath}`)
-		.replaceAll(`href='${publicFrPath}`, `href='${frCaPath}`)
-		.replaceAll(`content="${publicFrPath}`, `content="${frCaPath}`);
+	out = out.replaceAll(`${site}${publicFrPath}`, `${site}${frCaPath}`);
+	if (publicFrPath === '/') {
+		out = rewriteFrRootHrefs(out);
+	} else {
+		out = out
+			.replaceAll(`href="${publicFrPath}`, `href="${frCaPath}`)
+			.replaceAll(`href='${publicFrPath}`, `href='${frCaPath}`);
+	}
+	out = out.replaceAll(`content="${publicFrPath}`, `content="${frCaPath}`);
 
 	out = out.replace(/<html\b([^>]*)\blang="fr"/i, `<html$1lang="${MARKET.lang}"`);
 	out = out.replace(/("inLanguage"\s*:\s*")fr"/g, `$1${MARKET.lang}"`);
