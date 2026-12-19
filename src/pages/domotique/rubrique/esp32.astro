@@ -139,7 +139,7 @@ const next = [
 
 	<section class="gt-answer">
 		<div class="gt-answer__body">
-			<h2 id="cat-answer">La réponse en 30 secondes</h2>
+			<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
 			<p>
 				Commencez par <strong>choisir une carte ESP32</strong>, réalisez un <strong>capteur de température ESPHome</strong>, puis un projet complet (garage, idées). ESPHome relie la carte à Home Assistant.
 			</p>
@@ -156,14 +156,25 @@ const next = [
 		</figure>
 	</section>
 
-	<section class="gt-points">
-		<h2 id="points">Les points à vérifier</h2>
-		<ul>
-			<li><strong>Carte DevKit</strong> — comparer ESP32, S3, C6, H2 avant achat.</li>
-			<li><strong>Capteur température</strong> — premier montage ESPHome avec YAML fourni.</li>
-			<li><strong>Projet garage</strong> — relais en contact sec + capteur d’ouverture.</li>
-			<li><strong>Hub projets</strong> — fiches détaillées sur l’index projets ESP32.</li>
-		</ul>
+	<section class="gt-points" aria-labelledby="gt-points-title">
+		<h2 id="gt-points-title" class="gt-h2">Les points à vérifier</h2>
+		<div class="gt-points__grid">
+			<div class="gt-point">
+				<span class="gt-point__icon" aria-hidden="true">✓</span>
+				<h3 class="gt-point__title">Carte DevKit</h3>
+				<p class="gt-point__text">Comparer ESP32, S3, C6 et H2 avant achat — pas toutes les puces ont le Wi-Fi ou le Thread.</p>
+			</div>
+			<div class="gt-point">
+				<span class="gt-point__icon" aria-hidden="true">⚠</span>
+				<h3 class="gt-point__title">Premier capteur</h3>
+				<p class="gt-point__text">Le tutoriel température fournit le YAML complet ; testez sur plaque avant fixation murale.</p>
+			</div>
+			<div class="gt-point">
+				<span class="gt-point__icon" aria-hidden="true">ℹ</span>
+				<h3 class="gt-point__title">Projet garage</h3>
+				<p class="gt-point__text">Relais en contact sec sur l’entrée « bouton » ; vérifiez la notice de la motorisation.</p>
+			</div>
+		</div>
 	</section>
 
 	<figure class="e32-hero-fig">
@@ -354,10 +365,10 @@ const next = [
 	</section>
 	<section class="gt-faq">
 		<h2 id="gt-faq-title">Questions fréquentes</h2>
-		{faqSchema.slice(0, 3).map((f) => (
+		{faqSchema.slice(0, 4).map((f) => (
 			<details class="gt-fold gt-fold--faq">
-				<summary>{f.question}</summary>
-				<p>{f.answer}</p>
+				<summary><span class="gt-fold__label">{f.question}</span></summary>
+				<div class="gt-fold__answer"><p>{f.answer}</p></div>
 			</details>
 		))}
 	</section>
