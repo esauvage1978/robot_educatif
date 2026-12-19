@@ -132,9 +132,40 @@ const next = [
 	articleSlug={articleSlug}
 	articlePath={articlePath}
 	domotiqueSubnavCategory="esp32"
+	rubriqueProseOnly={true}
 	proseExtraClass="gt-prose--rxm-host"
 >
 	<div class="esp32-rubrique-rxm">
+
+	<section class="gt-answer">
+		<div class="gt-answer__body">
+			<h2 id="cat-answer">La réponse en 30 secondes</h2>
+			<p>
+				Commencez par <strong>choisir une carte ESP32</strong>, réalisez un <strong>capteur de température ESPHome</strong>, puis un projet complet (garage, idées). ESPHome relie la carte à Home Assistant.
+			</p>
+		</div>
+		<figure class="gt-answer__media">
+			<img
+				src={withBase('/images/domotique/esp32-rubrique/hero-esp32-devkit-720.webp')}
+				alt="ESP32 DevKit pour projets ESPHome"
+				width="960"
+				height="540"
+				loading="eager"
+				decoding="async"
+			/>
+		</figure>
+	</section>
+
+	<section class="gt-points">
+		<h2 id="points">Les points à vérifier</h2>
+		<ul>
+			<li><strong>Carte DevKit</strong> — comparer ESP32, S3, C6, H2 avant achat.</li>
+			<li><strong>Capteur température</strong> — premier montage ESPHome avec YAML fourni.</li>
+			<li><strong>Projet garage</strong> — relais en contact sec + capteur d’ouverture.</li>
+			<li><strong>Hub projets</strong> — fiches détaillées sur l’index projets ESP32.</li>
+		</ul>
+	</section>
+
 	<figure class="e32-hero-fig">
 		<div class="e32-hero-pair">
 			<a href={withBase(L.carte)} class="e32-hero-img">
@@ -313,6 +344,22 @@ const next = [
 				<a href={withBase('/domotique/rubrique/robots-aspirateurs/')}>robots aspirateurs et Home Assistant</a>.
 			</p>
 		</div>
+	</section>
+
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+		<p>
+			Enchaînez carte → capteur → projet garage ; gardez le premier flash en USB, puis les mises à jour OTA une fois l’appareil adopté dans Home Assistant.
+		</p>
+	</section>
+	<section class="gt-faq">
+		<h2 id="gt-faq-title">Questions fréquentes</h2>
+		{faqSchema.slice(0, 3).map((f) => (
+			<details class="gt-fold gt-fold--faq">
+				<summary>{f.question}</summary>
+				<p>{f.answer}</p>
+			</details>
+		))}
 	</section>
 	</div>
 </GuideArticleLayout>

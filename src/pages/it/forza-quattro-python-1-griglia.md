@@ -5,6 +5,8 @@ description: "Capitolo 1: una lista di sei liste da sette numeri. 0 è vuoto, 1 
 updated: "11 November 2026"
 ---
 
+<section class="gt-answer"><div class="gt-answer__body"><h2 id="risposta-in-30-secondi">La risposta in 30 secondi</h2><p><strong>Capitolo 1</strong> Forza Quattro in <strong>Python</strong>: griglia <strong>6×7</strong> come liste, <code>nouvelle_grille()</code> e <code>grille_pleine()</code>; gravità al capitolo 2.</p></div><figure class="gt-answer__media"><img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="Terminale cap. 1" width="920" height="520" loading="eager" decoding="async" /></figure></section>
+
 Il file da scaricare è lo stesso della pagina francese, quindi i messaggi restano in francese.
 
 Un tavoliere di Forza Quattro ha 6 righe e 7 colonne. Questo capitolo costruisce solo la griglia. Non c’è ancora una stampa di gioco e niente cade: la gravità è il capitolo 2.
@@ -88,4 +90,8 @@ if __name__ == "__main__":
 ## Dopo
 
 [Capitolo 2 — mostrare il tavoliere e far cadere una pedina](/it/forza-quattro-python-2-visualizzazione/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><p>Validate griglia e <code>grille_pleine</code> prima del capitolo 2.</p></section>
+<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2><details class="gt-fold gt-fold--faq"><summary>Perché 6×7?</summary><p>Tabellone standard.</p></details><details class="gt-fold gt-fold--faq"><summary>0, 1, 2?</summary><p>Vuoto e due giocatori.</p></details><details class="gt-fold gt-fold--faq"><summary>Test?</summary><p><code>python puissance4_chapitre_01.py</code></p></details></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-title"><h2 id="gt-readalso-title">Da leggere anche</h2><ul class="gt-readalso__grid"><li><a class="gt-readalso__card" href="/it/forza-quattro-python-2-visualizzazione/"><img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Cap. 2</h3></a></li><li><a class="gt-readalso__card" href="/it/python-condizioni-if-else/"><img src="/images/lot2/python-plus-ou-moins-terminal.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Condizioni</h3></a></li><li><a class="gt-readalso__card" href="/programmation/puissance-4/"><img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Hub serie</h3></a></li></ul></section>
 

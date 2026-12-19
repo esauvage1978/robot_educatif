@@ -1,11 +1,19 @@
 ---
 import DomotiqueToolLayout from '../../../layouts/DomotiqueToolLayout.astro';
 import CompatMatrixContent from '../../../components/domotique-pages/CompatMatrixContent.astro';
-import { COMPAT_PAGE_META } from '../../../data/smartHomeCompat.mjs';
+import { COMPAT_PAGE_META, COMPAT_FAQ } from '../../../data/smartHomeCompat.mjs';
+import { withBase } from '../../../lib/siteUrl';
+import FollowBlock from '../../../components/FollowBlock.astro';
 
 const lang = 'it';
 const meta = COMPAT_PAGE_META[lang];
 const pubDate = new Date('2026-10-24T00:00:00Z');
+const faqThird = {
+	question: 'Un modulo Shelly Wi-Fi passa da Zigbee?',
+	answer:
+		'No: Shelly Gen3/Plus usano Wi-Fi locale; Zigbee riguarda Sonoff, Aqara e sensori su ZHA o Zigbee2MQTT.',
+};
+const faqSchema = [...COMPAT_FAQ[lang], faqThird];
 ---
 
 <DomotiqueToolLayout
@@ -13,8 +21,83 @@ const pubDate = new Date('2026-10-24T00:00:00Z');
 	description={meta.description}
 	lang={lang}
 	pubDate={pubDate}
+
 	articlePath="/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/"
 	hubLabel="Domotica"
+	guideTemplateStyle={true}
+	image={withBase('/images/products/homey-pro-mini.webp')}
+	faqSchema={faqSchema}
 >
+	<figure style="margin:0 0 1.25rem;">
+		<img
+			src={withBase('/images/products/homey-pro-mini.webp')}
+			alt="Homey Pro Mini"
+			width="1200"
+			height="900"
+			loading="eager"
+			decoding="async"
+			style="max-width:100%;height:auto;border-radius:12px;"
+		/>
+	</figure>
+	<section class="gt-answer">
+		<div class="gt-answer__body">
+			<h2 id="cat-answer">La risposta in 30 secondi</h2>
+			<p>
+				Questa <strong>matrice interattiva</strong> incrocia <strong>protocollo</strong> (Zigbee, Wi-Fi, Matter) e <strong>hub</strong> (ZHA, Zigbee2MQTT, Homey, Jeedom, Alexa/Apple Home) per Shelly, Sonoff, Aqara e Tuya.
+			</p>
+		</div>
+		<figure class="gt-answer__media">
+			<img
+				src={withBase('/images/products/homey-pro-mini.webp')}
+				alt="Homey Pro Mini"
+				width="1200"
+				height="900"
+				loading="eager"
+				decoding="async"
+			/>
+		</figure>
+	</section>
+	<p>{meta.intro}</p>
 	<CompatMatrixContent lang={lang} />
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+		<p>
+			Filtrate per l’hub che usate e verificate la scheda produttore; un modulo Shelly Wi-Fi non è Zigbee.
+		</p>
+	</section>
+	<section class="gt-faq">
+		<h2 id="gt-faq-title">FAQ</h2>
+		{faqSchema.map((item) => (
+			<details class="gt-fold gt-fold--faq">
+				<summary>{item.question}</summary>
+				<p>{item.answer}</p>
+			</details>
+		))}
+	</section>
+	<section class="gt-readalso" aria-labelledby="gt-readalso-title">
+		<h2 id="gt-readalso-title">Da leggere anche</h2>
+		<ul class="gt-readalso__grid">
+			<li>
+				<a class="gt-readalso__card" href={withBase('/it/domotica/codici-errore-risoluzione-zigbee-home-assistant-shelly/')}>
+					<img src={withBase('/images/products/sonoff-zbdongle-e.webp')} alt="" width="640" height="360" loading="lazy" decoding="async" />
+					<h3>Codici errore Zigbee</h3>
+				</a>
+			</li>
+			<li>
+				<a class="gt-readalso__card" href={withBase('/it/domotica/miglior-dongle-zigbee-home-assistant/')}>
+					<img src={withBase('/images/products/sonoff-zbdongle-e.webp')} alt="" width="640" height="360" loading="lazy" decoding="async" />
+					<h3>Miglior dongle Zigbee</h3>
+				</a>
+			</li>
+			<li>
+				<a class="gt-readalso__card" href={withBase('/it/domotica/come-iniziare/')}>
+					<img src={withBase('/images/illustrations/home-assistant-raspberry-pi-5-installation.webp')} alt="" width="640" height="360" loading="lazy" decoding="async" />
+					<h3>Come iniziare</h3>
+				</a>
+			</li>
+		</ul>
+	</section>
+	<aside class="rx-follow">
+		<FollowBlock lang="it" />
+	</aside>
 </DomotiqueToolLayout>

@@ -5,6 +5,8 @@ description: "mBot, mBot2 o Codey Rocky non si collegano in mBlock? Controlla US
 updated: "11 novembre 2026"
 ---
 
+<section class="gt-answer"><div class="gt-answer__body"><h2 id="risposta-in-30-secondi">La risposta in 30 secondi</h2><p>Se <strong>mBlock</strong> non collega in <strong>Bluetooth</strong>: <strong>USB</strong> prima, mBlock e <strong>firmware</strong> aggiornati, radio PC, nuova associazione, test a un metro.</p></div><figure class="gt-answer__media"><img src="/images/models/makeblock-mbot-mcore.webp" alt="mBot mCore" width="960" height="540" loading="eager" decoding="async" /></figure></section>
+
 Il **Bluetooth** tra **mBlock** e un robot (**mBot**, **mBot2**, **Codey Rocky**) è spesso il primo intoppo: con il cavo USB funziona, senza filo no. Le cause stanno in pochi gruppi: **software**, **radio del PC**, **associazione** e **ambiente**. L’ordine qui sotto evita di mescolare tutto.
 
 ## 1. L’ordine da seguire
@@ -91,3 +93,7 @@ Prova **vicino al computer** (circa 1 m), senza un muro metallico in mezzo. Allo
 </div>
 
 Prima l’**USB**, per vedere se il robot risponde. Poi il **Bluetooth**, con mBlock aggiornato e un’associazione pulita. Il passo successivo è il [primo programma mBot](/it/primo-programma-mbot/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><p><strong>USB prima</strong>, poi Bluetooth; al primo successo passate al <a href="/it/primo-programma-mbot/">primo programma</a>.</p></section>
+<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2><details class="gt-fold gt-fold--faq"><summary>USB o Bluetooth?</summary><p>USB per firmware e primo upload.</p></details><details class="gt-fold gt-fold--faq"><summary>Robot sbagliato in mBlock</summary><p>mBot2/CyberPi vs mCore.</p></details><details class="gt-fold gt-fold--faq"><summary>Bluetooth instabile</summary><p>Pile AA e <a href="/it/installare-mblock-5-windows/">mBlock 5</a> aggiornato.</p></details></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-title"><h2 id="gt-readalso-title">Da leggere anche</h2><ul class="gt-readalso__grid"><li><a class="gt-readalso__card" href="/it/primo-programma-mbot/"><img src="/images/products/mbot2.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Primo programma</h3></a></li><li><a class="gt-readalso__card" href="/it/installare-mblock-5-windows/"><img src="/images/illustrations/installer-mblock-5-sous-windows-10.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>mBlock 5</h3></a></li><li><a class="gt-readalso__card" href="/it/mbot-vs-mbot2/"><img src="/images/models/makeblock-mbot2.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>mBot vs mBot2</h3></a></li></ul></section>

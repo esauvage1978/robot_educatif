@@ -3,9 +3,24 @@ import RobotToolLayout from '../layouts/RobotToolLayout.astro';
 import MbotSensorCalibrationTable from '../components/MbotSensorCalibrationTable.astro';
 import { SENSOR_CALIB_PAGE } from '../data/mbotSensorCalibration.mjs';
 import { withBase } from '../lib/siteUrl';
+import FollowBlock from '../components/FollowBlock.astro';
 
 const pubDate = new Date('2026-10-24T00:00:00Z');
 const updatedDate = new Date('2026-11-17T00:00:00Z');
+const faqSchema = [
+	{
+		question: 'Faut-il recalibrer après chaque cours ?',
+		answer: 'Non si le tapis et l’éclairage sont stables ; recalibrez après changement de salle ou capteurs encrassés.',
+	},
+	{
+		question: 'mBot ou mBot2 : même réglages ?',
+		answer: 'Non : le gyro et la ligne Quad RGB sont propres au mBot2/CyberPi ; filtrez le tableau par robot.',
+	},
+	{
+		question: 'Le capteur reste bloqué malgré l’étalonnage ?',
+		answer: 'Vérifiez firmware mBlock, câble RJ25 et notre fiche code erreur ultrason avant de remplacer le module.',
+	},
+];
 ---
 
 <RobotToolLayout
@@ -16,7 +31,38 @@ const updatedDate = new Date('2026-11-17T00:00:00Z');
 	articlePath="/tableau-reglages-capteurs-mbot2-depannage/"
 	hubLabel="mBot & capteurs"
 	hubPath="/accessoires-mbot-par-ou-commencer/"
+	faqSchema={faqSchema}
+	heroImage={withBase('/images/products/mbot2.webp')}
 >
+	<figure style="margin:0 0 1.25rem;">
+		<img
+			src={withBase('/images/products/mbot2.webp')}
+			alt="Makeblock mBot2"
+			width="1200"
+			height="900"
+			loading="eager"
+			decoding="async"
+			style="max-width:100%;height:auto;border-radius:12px;"
+		/>
+	</figure>
+	<section class="gt-answer">
+		<div class="gt-answer__body">
+			<h2 id="cat-answer">La réponse en 30 secondes</h2>
+			<p>
+				Ce <strong>tableau interactif</strong> regroupe les réglages mBlock pour ligne Quad RGB, ultrason, gyro CyberPi et lumière quand un <strong>capteur mBot / mBot2</strong> ne répond plus — symptômes, valeurs types et dépannage.
+			</p>
+		</div>
+		<figure class="gt-answer__media">
+			<img
+				src={withBase('/images/products/mbot2.webp')}
+				alt="mBot2"
+				width="1200"
+				height="900"
+				loading="eager"
+				decoding="async"
+			/>
+		</figure>
+	</section>
 	<p>{SENSOR_CALIB_PAGE.intro}</p>
 	<p><small>Mis à jour le <time datetime="2026-11-17">17 novembre 2026</time>.</small></p>
 	<figure>
@@ -31,4 +77,46 @@ const updatedDate = new Date('2026-11-17T00:00:00Z');
 		· <a href={withBase('/compatibilite-makeblock/')}>compatibilité accessoires</a>
 		. Matériel : <a href={withBase('/go/az-fr-1d10774f85/')} rel="sponsored nofollow noopener">mBot Makeblock sur Amazon</a> (partenaire).
 	</p>
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+		<p>
+			Testez sur tapis propre et batterie chargée, appliquez la ligne du tableau, puis ouvrez la fiche code erreur ou la{' '}
+			<a href={withBase('/ressources-svg-schemas-mbot-capteurs/')}>bibliothèque SVG</a> pour documenter la séance.
+		</p>
+	</section>
+	<section class="gt-faq">
+		<h2 id="gt-faq-title">FAQ</h2>
+		{faqSchema.map((item) => (
+			<details class="gt-fold gt-fold--faq">
+				<summary>{item.question}</summary>
+				<p>{item.answer}</p>
+			</details>
+		))}
+	</section>
+	<section class="gt-readalso" aria-labelledby="gt-readalso-title">
+		<h2 id="gt-readalso-title">À lire aussi</h2>
+		<ul class="gt-readalso__grid">
+			<li>
+				<a class="gt-readalso__card" href={withBase('/ressources-svg-schemas-mbot-capteurs/')}>
+					<img src={withBase('/images/products/mbot2.webp')} alt="" width="640" height="360" loading="lazy" decoding="async" />
+					<h3>Schémas SVG capteurs</h3>
+				</a>
+			</li>
+			<li>
+				<a class="gt-readalso__card" href={withBase('/mblock-depannage-codes-erreurs-mbot-arduino/')}>
+					<img src={withBase('/images/models/makeblock-mbot2.webp')} alt="" width="640" height="360" loading="lazy" decoding="async" />
+					<h3>Dépannage mBlock</h3>
+				</a>
+			</li>
+			<li>
+				<a class="gt-readalso__card" href={withBase('/compatibilite-makeblock/')}>
+					<img src={withBase('/images/mascotte/b0t-idee.webp')} alt="" width="640" height="360" loading="lazy" decoding="async" />
+					<h3>Compatibilité Makeblock</h3>
+				</a>
+			</li>
+		</ul>
+	</section>
+	<aside class="rx-follow">
+		<FollowBlock lang="fr" />
+	</aside>
 </RobotToolLayout>
