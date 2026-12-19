@@ -3,7 +3,7 @@ layout: ../../../layouts/ItPost.astro
 title: "Prime automazioni domotica utili"
 description: "Dieci prime automazioni semplici per la vostra casa: luce, riscaldamento, lavatrice, assenza... spiegate per Home Assistant e per Homey, senza obbligo di programmare."
 heroImage: "/images/illustrations/home-assistant-raspberry-pi-5-installation.webp"
-updated: "30 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "Devo imparare YAML?"
     answer: "Non per cominciare. L'editor visivo di Home Assistant copre questi dieci casi. YAML diventa utile più avanti, per conservare una copia delle vostre regole o per esigenze avanzate."
@@ -183,5 +183,5 @@ Nei nostri [progetti ESP32](/it/domotica/progetti-esp32-domotica/) e nella [guid
 <h2 id="gt-faq-title">FAQ</h2>
 <details class="gt-fold gt-fold--faq"><summary>Do I need YAML?</summary><p>Not for these ten starters — use the visual editor first.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>Homey vs Home Assistant?</summary><p>Same ideas; pick the hub you already own.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Why intermittent triggers?</summary><p>Weak Zigbee link or tight conditions — check battery and RSSI.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Perché automazioni intermittenti?</summary><p>Segnale Zigbee debole o condizioni troppo strette — controllate batteria e RSSI.</p></details>
 </section>

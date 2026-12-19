@@ -3,7 +3,7 @@ layout: ../../layouts/ItPost.astro
 title: "A che età far iniziare i bambini a programmare? Guida 2026"
 description: "Programmazione per bambini per fasce d’età: Scratch, robot senza schermo, Python. Segnali di maturità, errori dei genitori, risoluzione problemi — ottobre 2026."
 heroImage: "/images/blog/guides-2026/mblock-online-wikimedia.png"
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
   - question: "A che età un bambino può iniziare a programmare?"
@@ -24,9 +24,8 @@ faqSchema:
 <figure class="gt-answer__media"><img src="/images/blog/guides-2026/mblock-online-wikimedia.png" alt="" width="1200" height="675" loading="lazy" decoding="async" /></figure>
 </section>
 
-Alcuni link sono affiliati. Verificate il prezzo su Amazon.it il giorno dell’acquisto.
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
 
-> **Risposta diretta (ottobre 2026)** — **Logica dai 4–6 anni** senza schermo. **Scratch** (MIT, blocchi) spesso **7–9** con **20–40 minuti** di concentrazione e voglia di **correggere**. **Python** spesso **10–12**.
 
 ![Interfaccia Scratch 3 in mBlock online.](/images/blog/guides-2026/mblock-online-wikimedia.png)
 

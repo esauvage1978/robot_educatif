@@ -14,7 +14,7 @@ faqSchema:
     answer: "Sì — Arduino C e Python, cosa che Scratch non fa."
 ---
 
-I link affiliati possono generare una commissione senza costi aggiuntivi per voi.
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/it/">Home</a> · mBlock vs Scratch</nav>
 

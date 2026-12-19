@@ -3,7 +3,7 @@ heroImage: "/images/illustrations/python-types-et-saisie.webp"
 layout: ../../layouts/ItPost.astro
 title: "Python 3 input: tipi e chiedere un valore (lezione 3)"
 description: "Python input e tipi: int, float, str, bool, conversioni, strip(). 20 esercizi con soluzioni per chiedere un valore da tastiera."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "Come chiedere un valore in Python 3?"
     answer: "Usa input(\"messaggio\"). Restituisce sempre una stringa (str). Poi converti con int() o float() se devi calcolare."

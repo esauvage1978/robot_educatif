@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Python pathlib: percorsi e file (Path, UTF-8, glob)"
 description: "Tutorial pathlib: Path, percorsi portabili, UTF-8, glob. 20 esercizi. Funziona con semplici file Python — nessun robot necessario."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 heroImage: "/images/illustrations/python-inter-pathlib.webp"
 faqSchema:
   - question: "pathlib o os.path?"

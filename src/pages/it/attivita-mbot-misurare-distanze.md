@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Attività mBot: misurare le distanze (sensore a ultrasuoni)"
 description: "Tutorial mBlock per principianti: sensore a ultrasuoni del mBot in Live, distanza sulla matrice LED con blocchi unisci. Upload, controlli e risoluzione problemi."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
   - question: "Come leggo la distanza del sensore a ultrasuoni del mBot in mBlock?"

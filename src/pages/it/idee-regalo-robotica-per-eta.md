@@ -14,7 +14,8 @@ faqSchema:
     answer: "Pile, cavo USB e una scatola per viti non sono quasi mai inclusi — prevedeteli nel budget."
 ---
 
-Alcuni link sono affiliati. Possiamo ricevere una commissione senza costi extra per te. I prezzi sotto provengono da un rilevamento datato su Amazon.it — verifica sempre prezzo del giorno, kit esatto e spedizione sullo shop.
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
+
 
 <section class="gt-answer">
 <div class="gt-answer__body">

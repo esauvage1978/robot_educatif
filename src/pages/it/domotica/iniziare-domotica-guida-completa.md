@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "Iniziare la domotica: guida completa"
 description: "Siete alle prime armi con la domotica? Questa guida spiega in ordine cosa decidere, comprare e configurare perché la casa reagisca da sola, con parole semplici."
-updated: "30 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "Da dove iniziare se ho solo un'ora?"
     answer: "Leggete i passi 1 e 2, scegliete un solo obiettivo, poi passate al percorso breve per iniziare. Soprattutto, non comprate cinque marche Wi-Fi diverse il primo giorno: vi ritrovereste con cinque app da gestire."

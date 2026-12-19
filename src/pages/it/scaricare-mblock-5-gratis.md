@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Scaricare mBlock 5 gratis: link ufficiale e IDE online"
 description: "Scarica mBlock 5 gratis dal sito ufficiale Makeblock (Windows, Mac) o usa ide.mblock.cc online senza installazione. Driver CH340 mBot, UAC e risoluzione problemi — guida ott. 2026."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
   - question: "Dove scaricare mBlock 5 gratuitamente?"
@@ -33,7 +33,7 @@ Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite essi, pot
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
-<p>Download mBlock 5 free from mblock.cc/en-us/download (Windows/Mac ~380 MB) or use ide.mblock.cc without install.</p>
+<p>Scaricate mBlock 5 gratis da mblock.cc (Windows/Mac ~380 MB) o usate ide.mblock.cc senza installazione.</p>
 </div><div class="ans-i"><img src="/images/blog/installer-mblock/ecran-01-page-makeblock.png" alt="Makeblock download page" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 

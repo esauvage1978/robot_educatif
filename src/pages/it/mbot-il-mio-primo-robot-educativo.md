@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Robot mBot Makeblock: il mio primo robot educativo"
 description: "L'mBot classico di Makeblock per iniziare: montaggio con un adulto, modalità precaricate, batterie e primi passi con mBlock (programmazione a blocchi in stile Scratch)."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "Come funziona il robot mBot?"
     answer: "L'mBot è una piccola piattaforma mobile. La scheda mCore esegue un programma (una modalità precaricata o uno script inviato da mBlock), comanda motori, LED e buzzer e legge i sensori (ultrasuoni per la distanza, sensore di linea sotto il telaio). Puoi provare in modalità diretta con il robot collegato al computer, oppure caricare il programma sulla scheda perché giri senza cavo."

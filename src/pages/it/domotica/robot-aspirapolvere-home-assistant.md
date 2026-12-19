@@ -3,7 +3,7 @@ layout: ../../../layouts/ItPost.astro
 title: "Robot aspirapolvere compatibile con Home Assistant: marche e integrazione"
 description: "Roborock, iRobot Roomba, Ecovacs, SwitchBot, Shark, Xiaomi, Dreame: integrazione ufficiale o community, locale o cloud secondo la documentazione Home Assistant. Tabella e consigli d’acquisto in Italia."
 heroImage: "/images/products/roborock-q7-m5.webp"
-updated: "24 ottobre 2026"
+updated: "19 dicembre 2026"
 ---
 
 <section id="cat-answer">

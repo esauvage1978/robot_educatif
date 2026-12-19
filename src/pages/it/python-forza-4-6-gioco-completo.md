@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Forza 4 in Python (6/6) — gioco completo e IA casuale"
 description: "Menu due giocatori o umano vs IA casuale, download puissance4_chapitre_06.py, test da terminale e risoluzione problemi — serie Forza 4, ottobre 2026."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
   - question: "Come avvio il Forza 4 completo?"
@@ -15,7 +15,8 @@ faqSchema:
 
 <section class="gt-answer"><div class="gt-answer__body"><h2 id="risposta-in-30-secondi">La risposta in 30 secondi</h2><p><strong>Capitolo 6/6</strong>: Forza 4 completo in terminale, menu due umani o vs <strong>IA</strong> (colonna casuale legale) — <code>puissance4_chapitre_06.py</code> dopo i capitoli 1–5.</p></div><figure class="gt-answer__media"><img src="/images/lot10/puissance4-ch6-terminal-session.webp" alt="Sessione completa" width="920" height="696" loading="eager" decoding="async" /></figure></section>
 
-Alcuni link sono affiliati (**Amazon.it**). Verifica prezzo e disponibilità il giorno dell’acquisto.
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
+
 
 **In sintesi (ottobre 2026)** — Ottieni **Forza 4** (quattro in fila su griglia **6×7**) nel **terminale** (finestra testo per `python …`): un **menu** propone **due umani** o **tu (X) vs IA (O)** con colonna **casuale ma legale**. Scarica **`puissance4_chapitre_06.py`**. Parti dal [capitolo 1 — griglia](/python-puissance-4-1-cahier-grille/). **Prerequisito:** [capitolo 5 — pareggio](/python-puissance-4-5-match-nul/).
 

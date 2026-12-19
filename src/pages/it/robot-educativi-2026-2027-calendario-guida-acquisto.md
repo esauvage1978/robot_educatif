@@ -14,7 +14,7 @@ faqSchema:
     answer: "Link Amazon.it /go/ e confermate il kit CyberPi sulla scheda."
 ---
 
-I link affiliati possono generare una commissione senza costi aggiuntivi per voi.
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/it/">Home</a> · Calendario robot 2026–2027</nav>
 

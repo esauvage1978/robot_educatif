@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Quale robot educativo scegliere nel 2026?"
 description: "Guida acquisto 2026: famiglie di robot, tabella età×budget, Scratch o Python. Criteri, prezzi Amazon.it e risoluzione problemi (ottobre 2026)."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
   - question: "Quale robot per un bambino che non ha mai programmato?"
@@ -34,8 +34,6 @@ heroImage: "/images/models/makeblock-mbot2.webp"
 <div class="gt-point"><h3>Budget</h3><p>Pile e accessori.</p></div>
 </div>
 </section>
-
-> **Risposta diretta (ottobre 2026)** — Nel 2026, decidi per **età**, **linguaggio** (blocchi vs Python) e **budget**: hub [miglior robot programmabile](/it/miglior-robot-programmabile-per-bambini/) + guide dai [5 anni](/it/robot-programmabile-5-anni/) ai [12 anni](/it/robot-programmabile-12-anni/).
 
 Scegliere un **robot educativo nel 2026** non è una questione di «la marca migliore sulla carta», ma di **allineare tre realtà**: l’**età reale** del bambino (motivazione inclusa), il **tempo** che puoi dedicarti ad avvii e aggiornamenti, e un **budget totale** che includa accessori e pile. **Scratch** indica qui un **linguaggio a blocchi** (incolli istruzioni visive invece di scrivere codice) — la porta d’ingresso più comune tra circa 7 e 12 anni. **Python** è un **linguaggio testuale**: si digita codice da tastiera; serve in genere **lettura fluida** e un po’ di **digitazione**, adatto spesso dai **10–11 anni** con accompagnamento.
 
@@ -133,7 +131,6 @@ Usa questa tabella come **filtro**, non come legge assoluta:
 - **LEGO**: evolvibilità «**mattoncini e gare**» (**FIRST LEGO League**, combinazione di set).
 - **Makeblock**: evolvibilità «**sensori + codice**» (**mBuild**, linea modulare di sensori Makeblock, accessori sul sito Makeblock).
 - **Raspberry / scheda**: evolvibilità «**sistema completo**», ma carico didattico adulto più pesante.
-
 
 
 <div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">

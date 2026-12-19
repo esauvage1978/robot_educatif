@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Programmare mBot in 1 ora: idee di sfide e metodo"
 description: "Programmazione mBot per una sessione di un’ora: piano minuto per minuto, 7 sfide (LED, ultrasuoni, percorso) e link ai tutorial passo passo per la classe."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "Quanto dura un workshop mBot?"
     answer: "45–60 min: 5 obiettivo, 30 codice, 10 robustezza, 5 demo."

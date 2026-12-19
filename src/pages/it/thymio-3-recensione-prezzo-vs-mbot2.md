@@ -9,7 +9,7 @@ faqSchema:
     answer: "mBot2 per Scratch e Python su CyberPi. Thymio 3 se la scuola usa VPL e volete molti sensori senza display sul bambino."
   - question: "Thymio 3 ha Python?"
     answer: "Non come mBot2 — VPL3 sul robot e Aseba Studio sul PC."
-updated: "28 ottobre 2026"
+updated: "19 dicembre 2026"
 ---
 
 *Informativa: i link Amazon in questa pagina possono generare una commissione senza costi aggiuntivi. I prezzi cambiano spesso—verificate prima dell'acquisto.*

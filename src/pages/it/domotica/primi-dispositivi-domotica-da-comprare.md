@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "Primi dispositivi domotica da comprare"
 description: "Cosa mettere nel primo carrello di domotica? Kit di partenza per obiettivo e per budget: sensori, prese, lampadine, valvole per termosifone, chiavetta Zigbee e piccoli accessori."
-updated: "30 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "Zigbee o Wi-Fi per il primo acquisto?"
     answer: "Il Wi-Fi permette di provare senza box, con un'app per marca. Zigbee diventa più interessante quando avete un box e volete sensori a pila e automazioni che restano in casa. I dettagli sono nella nostra pagina sui protocolli."

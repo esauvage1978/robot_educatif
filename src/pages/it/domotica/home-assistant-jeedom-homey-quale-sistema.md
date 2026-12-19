@@ -15,6 +15,8 @@ faqSchema:
     answer: "Sì, ma molti dispositivi cloud vanno ri-associati su Zigbee o API locali."
 ---
 
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
+
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="la-risposta-in-30-secondi">La risposta in 30 secondi</h2>

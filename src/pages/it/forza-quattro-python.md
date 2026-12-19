@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Forza Quattro in Python: sei capitoli nel terminale"
 description: "Forza Quattro nel terminale: griglia 6×7, gravità, turni, quattro in fila, pareggio, poi una partita contro un avversario casuale."
-updated: "11 November 2026"
+updated: "19 dicembre 2026"
 heroImage: "/images/lot10/puissance4-ch6-terminal-session.webp"
 faqSchema:
   - question: "Serve Pygame per questa serie Forza Quattro?"

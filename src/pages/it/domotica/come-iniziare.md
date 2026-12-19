@@ -10,7 +10,7 @@ faqSchema:
 layout: ../../../layouts/ItPost.astro
 title: "Domotica per principianti: da dove iniziare nel 2026?"
 description: "Un primo piano domotico concreto per appartamenti e case in Italia: Wi-Fi, Zigbee, Thread e Matter spiegati, cosa comprare per primo e quali regole elettriche rispettare."
-updated: "17 novembre 2026"
+updated: "19 dicembre 2026"
 ---
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">

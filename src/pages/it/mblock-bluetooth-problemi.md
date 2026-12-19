@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "mBlock Bluetooth: il mBot non si connette (soluzioni)"
 description: "mBot, mBot2 o Codey Rocky non si collegano in mBlock? Controlla USB, firmware, Bluetooth del PC, associazione, distanza e interferenze, in quest’ordine. Prima il cavo USB."
-updated: "11 novembre 2026"
+updated: "19 dicembre 2026"
 ---
 
 <section class="gt-answer"><div class="gt-answer__body"><h2 id="risposta-in-30-secondi">La risposta in 30 secondi</h2><p>Se <strong>mBlock</strong> non collega in <strong>Bluetooth</strong>: <strong>USB</strong> prima, mBlock e <strong>firmware</strong> aggiornati, radio PC, nuova associazione, test a un metro.</p></div><figure class="gt-answer__media"><img src="/images/models/makeblock-mbot-mcore.webp" alt="mBot mCore" width="960" height="540" loading="eager" decoding="async" /></figure></section>

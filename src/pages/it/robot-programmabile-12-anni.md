@@ -15,6 +15,8 @@ faqSchema:
     answer: "Uno dei due. Due piattaforme significano due configurazioni e un robot che non si finisce."
 ---
 
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
+
 Alcuni link sono di affiliazione. Se acquistate tramite questi link, possiamo ricevere una commissione senza costi aggiuntivi per voi. I prezzi sotto provengono da un relevé datato — controllate prezzo del giorno, nome del kit e spedizione su Amazon.it.
 
 <section class="gt-answer">

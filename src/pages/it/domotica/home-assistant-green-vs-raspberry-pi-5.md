@@ -3,7 +3,7 @@ layout: ../../../layouts/ItPost.astro
 title: "Home Assistant Green vs Raspberry Pi 5: quale scegliere (2026)?"
 description: "Home Assistant Green o Raspberry Pi 5 come centralina domotica? Dati ufficiali a confronto, cosa c'è nella confezione, cosa aggiungere e a chi conviene ciascuno."
 heroImage: "/images/products/home-assistant-green.webp"
-updated: "17 novembre 2026"
+updated: "19 dicembre 2026"
 schemaUpdated: "2026-11-17"
 faqSchema:
   - question: "Home Assistant Green o Raspberry Pi 5 per una prima centralina?"

@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "pyproject.toml: packaging Python moderno (guida)"
 description: "pyproject.toml (PEP 621): venv, python -m build, wheel, console_scripts e mini-progetto salutcli. 20 esercizi, ottobre 2026."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
   - question: "A cosa serve pyproject.toml?"

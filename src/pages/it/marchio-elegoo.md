@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "ELEGOO: il nostro parere sul marchio (Smart Robot Car V4.0)"
 description: "ELEGOO su Robot Éducatif: lo Smart Robot Car Kit V4.0 nelle nostre guide Arduino, punti di forza, limiti, garanzia."
-updated: "23 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "A chi serve questo tutorial?"
     answer: "A chi segue ELEGOO: il nostro parere sul marchio (Smart Robot Car V4.0) passo dopo passo su Robot Éducatif."

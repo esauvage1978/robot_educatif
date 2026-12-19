@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "Telecamera solare esterna ieGeek: guida acquisto (S7, ZY-C2…)"
 description: "Confronto telecamere solari ieGeek S7, ZY-C2, ZS-GX4S, ZY-G4: Wi-Fi o 4G, registrazione 24/7, batteria. Link verifica prezzo."
-updated: "2 novembre 2026"
+updated: "19 dicembre 2026"
 shareTitle: "Telecamera solare esterna ieGeek — quale modello?"
 shareDescription: "Wi-Fi o 4G, AOV 24/7 o solo movimento: tabella comparativa e link per verificare il prezzo."
 faqSchema:

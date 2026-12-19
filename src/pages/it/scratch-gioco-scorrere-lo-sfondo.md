@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Scratch: far scorrere uno sfondo con le frecce"
 description: "Parte 1: disegnare un suolo più largo del palco e spostarlo di 5 pixel con le frecce, tre variabili e un fine corsa."
-updated: "12 novembre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "A chi serve questo tutorial?"
     answer: "A chi segue Scratch: far scorrere uno sfondo con le frecce passo dopo passo su Robot Éducatif."

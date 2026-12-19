@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "LEGO Education: guida al marchio SPIKE, WeDo e BricQ"
 description: "LEGO Education: SPIKE Essential e Prime, WeDo, BricQ, app, età, scuola e casa, prezzi e alternative dopo la fine delle vendite dirette SPIKE nel giugno 2026."
-updated: "16 novembre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "Che cos'è LEGO Education per un bambino?"
     answer: "Kit Technic con hub programmabile: SPIKE per la scuola primaria e secondaria, WeDo per i più piccoli, BricQ per le scienze sperimentali."
@@ -33,8 +33,6 @@ faqSchema:
 </section>
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/it/">Robot educativi</a> · <a href="/it/marchi/">Marchi</a> · LEGO Education</nav>
-
-> **Risposta diretta (novembre 2026)** — **LEGO Education** resta il riferimento quando un bambino vuole **costruire con mattoncini Technic** e **programmare un hub**: **SPIKE**, **WeDo 2.0** e **BricQ**. Le vendite dirette di SPIKE sono terminate il **30 giugno 2026**.
 
 <p><em>Aggiornato il 16 novembre 2026.</em></p>
 

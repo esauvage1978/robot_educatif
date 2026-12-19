@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "Cablaggio ESP32: GPIO, 3,3 V, pull-up"
 description: "Cablare un ESP32-C6 senza danni: 3,3 V, pin da evitare, pull-up, resistenza LED, massa comune e test. Materiale, schema GPIO, YAML ESPHome e Home Assistant"
-updated: "30 ottobre 2026"
+updated: "19 dicembre 2026"
 heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
 faqSchema:
   - question: "Posso collegare 5 V direttamente a un GPIO?"

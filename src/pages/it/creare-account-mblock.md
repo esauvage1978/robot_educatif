@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Creare un account mBlock 5"
 description: "Creare account mBlock 5: lingua, profilo, e-mail, età, password e conferma. Schermate in francese, passi in italiano — novembre 2026."
-updated: "12 novembre 2026"
+updated: "19 dicembre 2026"
 heroImage: "/images/blog-thumbnails/sinscrire-sur-mblock.webp"
 schemaUpdated: "2026-11-12"
 faqSchema:

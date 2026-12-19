@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "Backup elettrico per Home Assistant: UPS o power station"
 description: "Tenere Home Assistant, router e Zigbee accesi in black-out: calcolo dell’autonomia, UPS o power station, NUT, alert e spegnimento sicuro del sistema."
-updated: "24 ottobre 2026"
+updated: "19 dicembre 2026"
 ---
 
 <section class="gt-answer">

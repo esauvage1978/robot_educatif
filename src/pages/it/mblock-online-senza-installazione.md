@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "mBlock online (ide.mblock.cc): programmare senza installare (tutorial)"
 description: "mBlock online su ide.mblock.cc: Scratch e Python in Chrome senza installazione, USB mBot e salvataggio .mblock locale."
-updated: "30 ottobre 2026"
+updated: "19 dicembre 2026"
 heroImage: "/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp"
 faqSchema:
   - question: "Lingua sbagliata?"
@@ -24,7 +24,6 @@ Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite questi li
   <li><strong>Preferisci l’app completa offline?</strong> Vedi <a href="/it/scaricare-mblock-5-gratis/">Scaricare mBlock 5 gratis</a>.</li>
 </ul>
 </div>
-
 
 
 <section id="cat-answer">

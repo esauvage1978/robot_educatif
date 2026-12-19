@@ -14,7 +14,8 @@ faqSchema:
     answer: "mBot a blocchi da circa 8 anni; kit Arduino da 12 anni se accettate cavi e sintassi C."
 ---
 
-Alcuni link sono affiliati. Possiamo ricevere una commissione senza costi extra per te. I prezzi sotto provengono da un rilevamento datato su Amazon.it — verifica sempre prezzo del giorno, kit esatto e spedizione sullo shop.
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
+
 
 <section class="gt-answer">
 <div class="gt-answer__body">

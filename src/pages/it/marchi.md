@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Le nostre pagine marchio: Makeblock, Matatalab, ELEGOO, Raspberry Pi"
 description: "I marchi presenti nelle nostre guide e nei nostri confronti: cosa ne scriviamo, punti di forza, limiti, garanzia e il nostro verdetto."
-updated: "23 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "Quale marchio per il primo robot?"
     answer: "Matatalab Tale-Bot Pro dai 3–5 anni; Makeblock mBot da ~8 anni con aiuto adulto."

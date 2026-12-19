@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Attività mBot: rilevatore di intrusione"
 description: "Rilevatore intrusione mBot: ultrasuoni, soglia, LED e buzzer, contatore — tutorial mBlock con FAQ e link /go/ Amazon.it."
-updated: "30 ottobre 2026"
+updated: "19 dicembre 2026"
 heroImage: "/images/models/makeblock-mbot-mcore.webp"
 schemaUpdated: "2026-10-30"
 faqSchema:
@@ -92,7 +92,6 @@ Il **÷2** viene dal fatto che `t` conta il **tragitto andata + ritorno**: l’o
 - Se l’ostacolo è **morbido** (tenda) o **inclinato**, la misura può «saltare».
 
 In questa attività non cerchiamo una misura perfetta al millimetro: vogliamo soprattutto rilevare un **cambiamento** (qualcosa è apparso / si è mosso).
-
 
 
 | Ruolo | Nome tipico nel codice | Nome consigliato IT | Nota |

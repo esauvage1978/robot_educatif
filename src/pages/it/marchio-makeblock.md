@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Makeblock: il nostro parere sul marchio (mBot, mBot2)"
 description: "Makeblock su Robot Éducatif: guide mBot e mBot2, punti di forza e limiti, garanzia UE e link /go/ su Amazon.it — aggiornato novembre 2026."
-updated: "23 ottobre 2026"
+updated: "19 dicembre 2026"
 schemaUpdated: "2026-10-23"
 heroImage: "/images/blog/robots-educatif-500-1000-euros-2026/makeblock-mbot2.jpg"
 faqSchema:

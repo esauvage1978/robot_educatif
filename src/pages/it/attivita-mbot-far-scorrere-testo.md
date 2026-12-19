@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Attività mBot: far scorrere un testo sulla matrice LED"
 description: "Attività mBot: testo scorrevole su matrice LED — variabile X, loop, regola lunghezza×5+15, FAQ e link Amazon.it /go/."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 heroImage: "/images/models/makeblock-mbot-mcore.webp"
 schemaUpdated: "2026-10-31"
 faqSchema:

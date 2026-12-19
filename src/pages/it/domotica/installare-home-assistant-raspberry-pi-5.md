@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "Installare Home Assistant su Raspberry Pi 5: guida completa 2026 (tutorial)"
 description: "Installare Home Assistant OS su Raspberry Pi 5: immagine ufficiale, SD o SSD, primo avvio e accesso homeassistant.local."
-updated: "24 ottobre 2026"
+updated: "19 dicembre 2026"
 heroImage: "/images/illustrations/home-assistant-raspberry-pi-5-installation.webp"
 faqSchema:
   - question: "homeassistant.local non risponde?"

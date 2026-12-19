@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "Sensore Zigbee temperatura: SNZB-02D, Aqara (Home Assistant)"
 description: "Confronto sensori temperatura e umidità Zigbee 2026: SONOFF SNZB-02D, Aqara T1, Tuya. Precisione, autonomia, posizionamento, automazioni riscaldamento in Home Assistant."
-updated: "2 novembre 2026"
+updated: "19 dicembre 2026"
 heroImage: "/images/products/sonoff-snzb-02d.webp"
 ---
 
@@ -201,4 +201,4 @@ Vedi anche [Zigbee2MQTT o ZHA](/it/domotica/zigbee2mqtt-o-zha-home-assistant/), 
 
 [Tutte le guide](/it/domotica/)
 
-<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">How many sensors?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>4–5 heated rooms.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee or ESP32?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Zigbee batteries; ESP32 USB DIY.</p></div></details></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Quanti sensori?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>4–5 stanze riscaldate.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee o ESP32?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Pile Zigbee; ESP32 USB fai-da-te.</p></div></details></div></section>

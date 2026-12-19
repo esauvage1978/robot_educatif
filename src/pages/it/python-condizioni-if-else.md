@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Condizioni Python: if, elif, else — lezione 4 (20 esercizi)"
 description: "Imparare if, elif, else in Python 3: confronti, and/or/not, menu e voti. 20 esercizi corretti, risoluzione problemi e prossimi passi del percorso terminale."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "A cosa serve if in Python?"
     answer: "if esegue un blocco solo se la condizione testata è vera. elif concatena altri test; else copre il caso restante. L'indentazione (4 spazi) delimita il blocco."

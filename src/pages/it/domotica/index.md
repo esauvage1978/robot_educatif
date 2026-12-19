@@ -17,7 +17,8 @@ faqSchema:
 updated: "19 dicembre 2026"
 ---
 
-Alcuni link sono affiliati (`/go/`). Verificate il prezzo il giorno dell’acquisto.
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
+
 
 <section class="gt-answer">
 <div class="gt-answer__body">

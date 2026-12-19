@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Raspberry Pi 3 kit: messa in funzione e installazione del sistema"
 description: "Raspberry Pi 3 Model B: hardware con micro-USB, Imager, Raspberry Pi OS a 32 bit, Wi‑Fi, SSH e risoluzione dei problemi. Tutorial per principianti."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "A chi serve questo tutorial?"
     answer: "A chi segue Raspberry Pi 3 kit: messa in funzione e installazione del sistema passo dopo passo su Robot Éducatif."

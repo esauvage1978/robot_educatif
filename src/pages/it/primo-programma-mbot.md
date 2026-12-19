@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Primo programma mBot in mBlock 5 (passo passo)"
 description: "Primo programma mBlock 5 per mBot: all'avvio attendere il pulsante della scheda, poi suonare una nota. Guida per principianti con screenshot e file .mblock."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
   - question: "Qual è il primo programma mBot consigliato?"
@@ -23,8 +23,6 @@ Alcuni link sono link di affiliazione **Amazon.it**: in caso di acquisto potremm
 </div>
 <figure class="gt-answer__media"><img src="/capture/premier_programme/04-jouer-note-c4.png" alt="primo programma mbot" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
-
-> **Risposta diretta (ottobre 2026)** — Apri **mBlock 5** (software a blocchi Makeblock, vicino a **Scratch**), aggiungi il dispositivo **mBot**, costruisci: **Quando il mBot si avvia** → **aspetta fino a** (pulsante scheda premuto) → **suona una nota**. Salva, collega via **USB**, **carica**. All'avvio, una pressione sul pulsante fa suonare la nota. Aiuto connessione: [primi passi mBlock](/it/primi-passi-mblock-5/).
 
 Questo tutorial ti guida **passo passo** dal primo blocco in mBlock 5 fino al **caricamento** (invio del programma nella memoria del robot). Il programma resta volutamente **semplice**: all'avvio il mBot attende che premi il **pulsante sulla scheda**; poi riproduce una **nota breve**. L'obiettivo è imparare il **flusso di lavoro** (aprire il software → impilare i blocchi → salvare → collegare → testare → caricare), non ancora algoritmi avanzati.
 

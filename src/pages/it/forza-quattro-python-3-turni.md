@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Forza Quattro in Python, capitolo 3: colonne e turni"
 description: "Leggere una colonna da 1 a 7, rifiutare un dato sbagliato e cambiare giocatore solo dopo una caduta riuscita."
-updated: "11 November 2026"
+updated: "19 dicembre 2026"
 heroImage: "/images/lot10/puissance4-ch1-terminal-output.webp"
 faqSchema:
   - question: "Perché messaggi in francese?"

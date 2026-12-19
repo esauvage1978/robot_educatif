@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "mBot ultrasuoni (4/4): rallentare davanti ostacolo"
 description: "Tutorial mBlock 4/4: il mBot avanza, rallenta e si ferma davanti a un ostacolo piatto — soglie in cm, velocità motori, upload USB e risoluzione problemi."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "Serve codice Arduino o blocchi mBlock?"
     answer: "Solo blocchi mBlock / mBot. Impilate eventi, sensore a ultrasuoni, condizioni e motori. Nessuno sketch Arduino necessario."
@@ -21,8 +21,6 @@ faqSchema:
 </section>
 
 Alcuni link di questa pagina sono di affiliazione. Se acquisti tramite questi link possiamo ricevere una commissione senza costi aggiuntivi per te.
-
-> **Risposta diretta (ottobre 2026)** — In **mBlock 5** (software a blocchi Makeblock, simile a **Scratch**) leggete la **distanza ultrasonica** in **cm** (centimetri), calcolate una **velocità** tra due soglie (es. stop a 15 cm, massima oltre 50 cm) e impostate **motore sinistro e destro** alla stessa velocità. Caricate via **USB** (cavo dati PC ↔ scheda), ostacolo **piatto** (libro): il robot **rallenta** poi **si ferma** senza urtare. Non serve codice **Arduino**.
 
 Chiudete la serie sul **sensore a ultrasuoni** del [mBot Makeblock](/it/mbot-il-mio-primo-robot-educativo/) — il modulo anteriore che misura in centimetri. Obiettivo: **avanzare**, **rallentare**, **fermarsi**. Tutto in **mBlock** con i **blocchi mBot**.
 

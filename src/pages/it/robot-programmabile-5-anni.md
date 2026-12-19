@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Robot programmabile a 5 anni: guida 2026"
 description: "A 5 anni: sequenze più lunghe senza schermo. Botley, Tale-Bot Pro o Code & Go in base a come gioca il bambino."
-updated: "18 dicembre 2026"
+updated: "19 dicembre 2026"
 heroImage: "/images/illustrations/robot-enfant-6-ans.webp"
 faqSchema:
   - question: "È obbligatorio un robot senza schermo?"
@@ -13,7 +13,8 @@ faqSchema:
     answer: "Quasi mai. Tenete AA o AAA pronte prima di aprire."
 ---
 
-Alcuni link sono affiliati. Possiamo ricevere una commissione senza costi extra per te. I prezzi sotto provengono da un rilevamento datato su Amazon — verifica sempre prezzo del giorno, kit esatto e spedizione sullo shop.
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
+
 
 <section class="gt-answer">
 <div class="gt-answer__body">

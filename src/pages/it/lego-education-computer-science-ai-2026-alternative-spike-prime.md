@@ -3,7 +3,7 @@ layout: ../../layouts/ItPost.astro
 title: "LEGO Education Computer Science & AI (2026): prezzo e alternative a Spike"
 description: "Kit LEGO CS & AI da aprile 2026 (~339,95 $): hub, sensori IA, Python. Alternative mBot2 e confronto con SPIKE Prime fuori catalogo (giugno 2026)."
 heroImage: "/images/products/lego-spike-essential.webp"
-updated: "17 novembre 2026"
+updated: "19 dicembre 2026"
 schemaUpdated: "2026-11-17"
 faqSchema:
   - question: "Cosa sostituisce SPIKE Prime in LEGO Education nel 2026?"

@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Come fare un quadrato su Scratch (attività facile)"
 description: "Come fare un quadrato su Scratch: posiziona lo sprite, pensa al percorso, poi programmalo con la penna e il ciclo «ripeti 4 volte». Attività passo passo per iniziare."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "Dove trovare i blocchi"
     answer: "I blocchi sono ordinati per categorie, nella colonna di sinistra dell’area di programmazione. Ogni categoria ha il suo colore: blu per Movimento, arancione per Controllo, giallo per Eventi, e così via. In fondo alla colonna, il pulsante estensione permette di aggiungere altre categorie."

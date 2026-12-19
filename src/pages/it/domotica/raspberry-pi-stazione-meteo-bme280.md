@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "Stazione meteo Raspberry Pi con BME280 e storico SQLite"
 description: "BME280 su Raspberry Pi 4/5: cablaggio I2C, script Python, database SQLite, riepilogo giornaliero ed export CSV — tutorial con FAQ e link /go/ Amazon.it."
-updated: "24 ottobre 2026"
+updated: "19 dicembre 2026"
 schemaUpdated: "2026-10-24"
 heroImage: "/images/illustrations/raspberry-pi-station-meteo-bme280-historique.webp"
 faqSchema:

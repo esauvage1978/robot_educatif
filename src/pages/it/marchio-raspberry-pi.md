@@ -1,136 +1,136 @@
 ---
 layout: ../../layouts/ItPost.astro
-title: "Raspberry Pi: our take on the brand (Pi 3, 4, 5)"
-description: "Raspberry Pi on Robot Éducatif: our Pi 3/4/5 comparisons, RAM guide, Home Assistant, strengths, limits, warranty and affiliate links to Amazon."
-updated: "19 December 2026"
+title: "Raspberry Pi: il nostro parere sul marchio (Pi 3, 4, 5)"
+description: "Raspberry Pi su Robot Éducatif: confronti Pi 3/4/5, guida RAM, Home Assistant, punti di forza e limiti, garanzia e link /go/ su Amazon.it."
+updated: "19 dicembre 2026"
 heroImage: "/images/products/raspberry-pi-5-4gb.webp"
 faqSchema:
-  - question: "What is a Raspberry Pi used for on this site?"
-    answer: "We use Pi boards for smart-home tutorials, sensor projects and teen guides—not as a toy robot replacement under 12."
-  - question: "Which Raspberry Pi should I buy in 2026?"
-    answer: "For new projects choose Pi 5; Pi 4 4 GB if budget is tight; avoid Pi 3 for Home Assistant."
-  - question: "How much RAM on a Pi 5?"
-    answer: "4 GB is our default for Home Assistant; 8 GB if you run heavy add-ons or a desktop alongside automations."
-  - question: "Do I need the official 27 W power supply?"
-    answer: "Yes for Pi 5 stability; under-voltage causes random crashes under USB load."
-  - question: "Where is the warranty handled?"
-    answer: "12 months from Raspberry Pi Ltd via your reseller; statutory rights apply in your country."
-  - question: "Pi 5 or an educational robot for a child?"
-    answer: "Under 12, a programmable robot is easier; from 12–14 the Pi opens Python, Linux and GPIO projects."
+  - question: "A cosa serve un Raspberry Pi su questo sito?"
+    answer: "Hub Home Assistant, sensori MQTT e progetti per ragazzi — non sostituisce un robot da pavimento sotto i 12 anni."
+  - question: "Quale Raspberry Pi comprare nel 2026?"
+    answer: "Pi 5 per progetti nuovi; Pi 4 4 GB se il budget è stretto; evitate Pi 3 per Home Assistant."
+  - question: "Quanta RAM sulla Pi 5?"
+    answer: "4 GB è la nostra impostazione predefinita per Home Assistant; 8 GB se avete add-on pesanti o un desktop sulla stessa scheda."
+  - question: "Serve l’alimentatore ufficiale da 27 W?"
+    answer: "Sì per la stabilità della Pi 5; sottotensione causa crash a caso con carico USB."
+  - question: "Dove si gestisce la garanzia?"
+    answer: "12 mesi da Raspberry Pi Ltd tramite il rivenditore; in Italia restano i diritti di garanzia legale."
+  - question: "Pi 5 o robot educativo per un bambino?"
+    answer: "Sotto i 12 anni conviene un robot programmabile; dai 12–14 anni la Pi apre Python, Linux e GPIO."
 ---
 
-Some links are affiliate links (`/go/`). If you buy through them, we may earn a commission at no extra cost to you. Prices below were checked on Amazon listings on 19 December 2026—verify today's price, exact SKU and delivery before you order.
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
 
 <section class="gt-answer">
 <div class="gt-answer__body">
-<h2 id="the-answer-in-30-seconds">La risposta in 30 secondi</h2>
-<p><strong>Raspberry Pi</strong> is the single-board computer we use in our <a href="/it/domotica/">smart-home guides</a> and teen projects: <strong>Pi 5 with 4 GB RAM</strong> is our best-value hub for Home Assistant in 2026; keep <strong>Pi 4</strong> only if you already own one; treat <strong>Pi 3</strong> as legacy for new automations.</p>
+<h2 id="risposta-30-secondi">La risposta in 30 secondi</h2>
+<p><strong>Raspberry Pi</strong> è il computer monocircuito che usiamo nelle <a href="/it/domotica/">guide domotica</a> e nei progetti per ragazzi: <strong>Pi 5 con 4 GB di RAM</strong> è il miglior rapporto qualità/prezzo come hub Home Assistant nel 2026; tenete la <strong>Pi 4</strong> solo se già in casa; trattate la <strong>Pi 3</strong> come legacy per nuove automazioni.</p>
 </div>
-<figure class="gt-answer__media"><img src="/images/products/raspberry-pi-5-4gb.webp" alt="Raspberry Pi 5 board with GPIO header" width="1200" height="900" /></figure>
+<figure class="gt-answer__media"><img src="/images/products/raspberry-pi-5-4gb.webp" alt="Scheda Raspberry Pi 5 con header GPIO" width="1200" height="900" /></figure>
 </section>
 
-Raspberry Pi boards power our smart-home tutorials and teen guides. Below you find our comparisons, starter projects, limits and what Raspberry Pi Ltd says about warranty.
+Le schede Raspberry Pi alimentano i nostri tutorial domotica e le guide per adolescenti. Sotto trovate confronti, primi progetti, limiti e cosa dice Raspberry Pi Ltd sulla garanzia.
 
 ## Guide Raspberry Pi
 
-| Guide | What we use it for |
+| Guida | Per cosa la usiamo |
 |---|---|
-| [Raspberry Pi 3 vs 4 vs 5](/it/raspberry-pi-3-vs-4-vs-5/) | When each generation still makes sense |
-| [Raspberry Pi 5: which RAM?](/it/raspberry-pi-5-which-ram/) | 4 GB vs 8 GB for Home Assistant and desktop use |
-| [Home Assistant Green vs Raspberry Pi 5](/it/domotica/home-assistant-green-vs-raspberry-pi-5/) | Official appliance vs DIY hub |
-| [Install Home Assistant on Raspberry Pi 5](/it/domotica/install-home-assistant-raspberry-pi-5/) | Condensed install path |
-| [Smart home: getting started](/it/domotica/getting-started/) | Protocols before you buy hardware |
+| [Raspberry Pi 3 vs 4 vs 5](/it/raspberry-pi-3-vs-4-vs-5/) | Quando ha ancora senso ogni generazione |
+| [Raspberry Pi 5: quale RAM?](/it/raspberry-pi-5-quale-ram/) | 4 GB vs 8 GB per Home Assistant e desktop |
+| [Home Assistant Green vs Raspberry Pi 5](/it/domotica/home-assistant-green-vs-raspberry-pi-5/) | Box ufficiale vs hub fai-da-te |
+| [Installare Home Assistant su Raspberry Pi 5](/it/domotica/installare-home-assistant-raspberry-pi-5/) | Percorso di installazione sintetico |
+| [Domotica: da dove iniziare](/it/domotica/come-iniziare/) | Protocolli prima di acquistare hardware |
 
-![Home Assistant on Raspberry Pi 5](/images/illustrations/home-assistant-raspberry-pi-5-installation.webp)
+![Home Assistant su Raspberry Pi 5](/images/illustrations/home-assistant-raspberry-pi-5-installation.webp)
 
-## Strengths we rely on
+## Punti di forza su cui contiamo
 
-- Huge community, forums and copy-paste YAML for Home Assistant.
-- 40-pin GPIO, PCIe on Pi 5 for NVMe HATs, camera and sensor HATs.
-- Buy only the board you need; reuse power supplies and cases when you upgrade.
-- Versatile: smart home, small server, computer vision, learning Python on a real Linux system.
+- Community enorme, forum e YAML copiabile per Home Assistant.
+- GPIO a 40 pin, PCIe sulla Pi 5 per HAT NVMe, telecamere e sensori.
+- Comprate solo la scheda che vi serve; riutilizzate alimentatori e casse al salto di generazione.
+- Versatile: domotica, piccolo server, visione artificiale, Python su Linux vero.
 
-## Limits to plan for
+## Limiti da pianificare
 
-- First setup (imaging the SD card or SSD, finding the IP) takes about **30 minutes** with a monitor or headless SSH.
-- Pi 5 needs the **official 27 W USB-C PSU** and active or passive cooling; fan noise without a passive case.
-- Pi 3: 1 GB RAM and no USB 3—too slow for a responsive Home Assistant instance in 2026.
-- Pi is not a classroom robot: younger children need tangible programming; see our [programmable robot guides](/it/best-programmable-robot-for-kids/).
+- Prima messa in servizio (immagine su SD o SSD, trovare l’IP) circa **30 minuti** con monitor o SSH headless.
+- Pi 5 richiede **alimentatore USB-C ufficiale 27 W** e raffreddamento attivo o passivo; ventola se il case non è passivo.
+- Pi 3: 1 GB RAM e niente USB 3 — troppo lenta per Home Assistant reattiva nel 2026.
+- La Pi non è un robot in classe: i più piccoli hanno bisogno di programmazione tangibile; vedi le [guide robot programmabile](/it/miglior-robot-programmabile-per-bambini/).
 
-## Comparison: which Pi for which job?
+## Confronto: quale Pi per quale uso?
 
 <div class="tableau empile">
 <table>
-<thead><tr><th scope="col">Board</th><th scope="col">RAM</th><th scope="col">Best for</th><th scope="col">Skip if</th></tr></thead>
+<thead><tr><th scope="col">Scheda</th><th scope="col">RAM</th><th scope="col">Ideale per</th><th scope="col">Saltate se</th></tr></thead>
 <tbody>
-<tr><td>Pi 3 B+</td><td>1 GB</td><td>Legacy GPIO scripts</td><td>You need Home Assistant as main hub</td></tr>
-<tr><td>Pi 4</td><td>2–8 GB</td><td>Budget NAS, light HA</td><td>You want PCIe and Pi 5 performance</td></tr>
-<tr><td>Pi 5</td><td>4–16 GB</td><td>Home Assistant, sensors, desktop</td><td>You only want a plug-and-play box (see Green)</td></tr>
+<tr><td>Pi 3 B+</td><td>1 GB</td><td>Script GPIO legacy</td><td>Volete Home Assistant come hub principale</td></tr>
+<tr><td>Pi 4</td><td>2–8 GB</td><td>NAS economico, HA leggero</td><td>Volete PCIe e prestazioni Pi 5</td></tr>
+<tr><td>Pi 5</td><td>4–16 GB</td><td>Home Assistant, sensori, desktop</td><td>Volete solo una scatola plug-and-play (vedi Green)</td></tr>
 </tbody>
 </table>
 </div>
 
-## Our Pi 5 pick for smart home
+## La nostra Pi 5 per la domotica
 
 <article class="product-box">
 <div class="product-badge">Raspberry Pi</div>
 <h3 class="product-title">Raspberry Pi 5 (4 GB)</h3>
-<p class="product-desc">Our default board for Home Assistant and MQTT sensor projects in our guides.</p>
+<p class="product-desc">Scheda predefinita per Home Assistant e progetti sensori MQTT nelle nostre guide.</p>
 <div class="product-stage"><a href="/go/az-it-387223dbae/" rel="sponsored nofollow noopener"><img src="/images/products/raspberry-pi-5-4gb.webp" alt="Raspberry Pi 5 4 GB" width="600" height="600" loading="lazy" decoding="async" /></a></div>
-<ul class="pros"><li>Fast enough for Zigbee stick + add-ons</li><li>PCIe for NVMe boot</li><li>Matches our install tutorials</li></ul>
+<ul class="pros"><li>Veloce con chiavetta Zigbee + add-on</li><li>PCIe per avvio da NVMe</li><li>Allineata ai tutorial di installazione</li></ul>
 <div class="product-price">
-<span class="product-price-kicker">Amazon — checked 19 December 2026</span>
-<span class="product-price-value">See listing</span>
+<span class="product-price-kicker">Amazon.it — rilevato il 19 dicembre 2026</span>
+<span class="product-price-value">Vedi annuncio</span>
 <span class="product-price-date">19/12/2026</span>
 </div>
 <div class="product-cta-group"><a class="cta amazon" href="/go/az-it-387223dbae/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.it</a></div>
 </article>
 
-## Sensor and automation projects on the site
+## Progetti sensori e automazioni sul sito
 
-- [CO₂ sensor SCD41 on Raspberry Pi](/it/domotica/raspberry-pi-co2-scd41-home-assistant/)
-- [PIR motion lighting](/it/domotica/raspberry-pi-pir-motion-lighting/)
-- [Weather station BME280](/it/domotica/raspberry-pi-weather-station-bme280/)
-- [Door sensor notifications](/it/domotica/raspberry-pi-door-sensor-notification/)
+- [Sensore CO₂ SCD41 su Raspberry Pi](/it/domotica/raspberry-pi-co2-scd41-home-assistant/)
+- [PIR e illuminazione](/it/domotica/raspberry-pi-sensore-movimento-luci/)
+- [Stazione meteo BME280](/it/domotica/raspberry-pi-stazione-meteo-bme280/)
+- [Notifica sensore porta](/it/domotica/raspberry-pi-sensore-porta-notifica/)
 
-## Warranty
+## Garanzia
 
-Raspberry Pi Ltd’s terms of sale (checked 19 December 2026): **12 months** from delivery against defects in materials, workmanship or design, with repair or replacement. Buy from an approved reseller and contact them first; your statutory consumer rights still apply. Source: [Raspberry Pi terms of sale](https://www.raspberrypi.com/terms-conditions-sale/).
+Condizioni di vendita Raspberry Pi Ltd (verificate il 19 dicembre 2026): **12 mesi** dalla consegna per difetti di materiali, lavorazione o progettazione, con riparazione o sostituzione. Acquistate da rivenditore autorizzato e contattatelo per primo; restano i diritti del consumatore. Fonte: [termini di vendita Raspberry Pi](https://www.raspberrypi.com/terms-conditions-sale/).
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Conclusione</h2>
-<p>For smart-home projects the <strong>Raspberry Pi 5 4 GB</strong> is our best-value pick in 2026. For a child under 12, start with a <a href="/it/best-programmable-robot-for-kids/">programmable robot</a>; the Pi becomes relevant when Python and Linux are the goal.</p>
+<p>Per la domotica la <strong>Raspberry Pi 5 4 GB</strong> è la scelta migliore nel 2026. Sotto i 12 anni partite da un <a href="/it/miglior-robot-programmabile-per-bambini/">robot programmabile</a>; la Pi ha senso quando Python e Linux sono l’obiettivo.</p>
 <p>Shop: <a href="/go/az-it-387223dbae/" rel="sponsored nofollow noopener">Raspberry Pi 5 4 GB (Amazon.it)</a></p>
 </section>
 
 ## FAQ
 
-### What is a Raspberry Pi used for on this site?
+### A cosa serve un Raspberry Pi su questo sito?
 
-Mainly Home Assistant hubs, MQTT sensors and teen Python projects—not as a substitute for a floor robot in primary school.
+Principalmente hub Home Assistant, sensori MQTT e progetti Python per ragazzi — non come sostituto di un robot da pavimento in primaria.
 
-### Which Raspberry Pi should I buy in 2026?
+### Quale Raspberry Pi comprare nel 2026?
 
-Pi 5 for new work; Pi 4 if you already have accessories; do not buy Pi 3 for a new automation hub.
+Pi 5 per lavoro nuovo; Pi 4 se avete già accessori; non acquistate Pi 3 per un nuovo hub domotica.
 
-### How much RAM on a Pi 5?
+### Quanta RAM sulla Pi 5?
 
-4 GB for most Home Assistant homes; 8 GB if you run heavy add-ons or a desktop session on the same board.
+4 GB per la maggior parte delle case con Home Assistant; 8 GB con add-on pesanti o sessione desktop sulla stessa scheda.
 
-### Do I need the official power supply?
+### Serve l’alimentatore ufficiale?
 
-For Pi 5, yes—the 27 W USB-C supply avoids brownouts when the USB bus is loaded.
+Per la Pi 5 sì — i 27 W USB-C evitano cali di tensione quando il bus USB è carico.
 
-### Where is the warranty handled?
+### Dove si gestisce la garanzia?
 
-Through your reseller under Raspberry Pi Ltd’s 12-month warranty; keep your invoice.
+Tramite il rivenditore, nei 12 mesi Raspberry Pi Ltd; conservate la fattura.
 
-### Pi 5 or an educational robot for a child?
+### Pi 5 o robot educativo per un bambino?
 
-Robot first under 12; Pi from about 12–14 when they want a full computer and GPIO.
+Robot prima dei 12 anni; Pi dai 12–14 anni quando vogliono un computer completo e GPIO.
 
-## See also
+## Vedi anche
 
-- [SONOFF: our take on the brand](/it/sonoff-brand/)
-- [All smart-home guides](/it/domotica/)
-- [All brand pages](/it/brands/)
+- [Tutte le guide domotica](/it/domotica/)
+- [Tutte le pagine marchio](/it/marchi/)
+- [Marchio Makeblock](/it/marchio-makeblock/)

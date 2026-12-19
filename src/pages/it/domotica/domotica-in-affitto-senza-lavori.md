@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "Domotica in affitto: cosa si può installare senza lavori?"
 description: "Inquilino o casa temporanea: prese smart, sensori a batteria, teste termostatiche, interruttori wireless e telecamere senza forare. Cosa installare, cosa chiedere al proprietario e come portare via tutto al trasloco."
-updated: "24 ottobre 2026"
+updated: "19 dicembre 2026"
 heroImage: "/images/products/tapo-p110.webp"
 faqSchema:
   - question: "Posso installare domotica in affitto senza il proprietario?"

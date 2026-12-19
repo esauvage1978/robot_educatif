@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "Sensore PIR su Raspberry Pi per accendere le luci con Home Assistant"
 description: "HC-SR501 su Raspberry Pi 4 o 5, presenza via MQTT e illuminazione automatica in Home Assistant. Codice gpiozero, compatibile Pi 5."
-updated: "2 novembre 2026"
+updated: "19 dicembre 2026"
 shareTitle: "PIR su Raspberry Pi con Home Assistant"
 shareDescription: "Cablaggio HC-SR501, script MQTT e automazione luci — tutorial completo in italiano."
 ---

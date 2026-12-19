@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "CyberPi Makeblock: recensione e tutorial Python per iniziare"
 description: "Recensione CyberPi Makeblock: scheda ESP32 con schermo, sensori, bus mBuild e Python in mBlock. Punti chiave, prezzo datato e primo tutorial per ragazzi."
-updated: "18 dicembre 2026"
+updated: "19 dicembre 2026"
 schemaUpdated: "2026-12-18"
 heroImage: "/images/products/cyberpi.webp"
 faqSchema:

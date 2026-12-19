@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "Glossario domotica: termini essenziali"
 description: "Glossario domotica: hub, Zigbee, Matter, MQTT, ESPHome, automazione — definizioni brevi con esempi e FAQ per principianti."
-updated: "30 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "Box, hub e gateway sono la stessa cosa?"
     answer: "Nel linguaggio comune, quasi. In dettaglio, il box (o hub) è il cervello della casa, mentre un gateway può essere solo un traduttore da un linguaggio radio a un altro."

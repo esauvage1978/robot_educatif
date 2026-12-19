@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Imparare Arduino C — percorso robotica per principianti"
 description: "Imparare Arduino C passo passo: setup e loop, tipi, condizioni, cicli e funzioni. Corso gratuito con esercizi per la robotica educativa."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "Cos’è Arduino C?"
     answer: "Arduino C indica il C/C++ semplificato usato per programmare una scheda Arduino. Ogni programma (sketch) ha setup() una volta, poi loop() all’infinito."

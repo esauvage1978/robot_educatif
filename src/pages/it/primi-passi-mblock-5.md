@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Primi passi con mBlock 5: guida all’interfaccia (mBot, Scratch)"
 description: "Scena, sprite e blocchi in mBlock 5: collegare mBot via USB o Bluetooth, modalità Live e Carica. Guida chiara per genitori e insegnanti."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 ---
 Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite essi, potremmo ricevere una commissione senza costi aggiuntivi. Controlla il prezzo del giorno su Amazon.it prima di acquistare.
 
@@ -13,8 +13,6 @@ Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite essi, pot
 </div>
 <figure class="gt-answer__media"><img src="/images/blog/premier-pas-mblock/mblock-vue-globale.png" alt="primi passi mblock 5" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
-
-> **Risposta diretta (ottobre 2026)** — **mBlock 5** è un ambiente simile a **Scratch** (programmazione con blocchi colorati) più i blocchi per i robot Makeblock. Dopo l’[installazione](/it/installare-mblock-5-windows/), aggiungi il tuo dispositivo (per esempio un **mBot**), collegalo via **USB** o **Bluetooth** (collegamento senza fili), poi scegli la **modalità Live** (prova immediata finché il cavo o il Bluetooth è attivo) oppure **Carica** (il programma viene salvato nel robot). Problemi frequenti: modalità sbagliata o **porta COM** sbagliata (il nome che Windows dà al cavo USB seriale); vedi la [risoluzione dei problemi Bluetooth](/it/mblock-bluetooth-problemi/).
 
 Hai appena aperto **mBlock 5** e la finestra sembra piena di zone misteriose? Questa guida ti mostra, con **screenshot reali** dell’interfaccia, dove si trovano la **scena**, gli **sprite**, le **palette di blocchi** e la **connessione** del robot, prima di comprare qualsiasi cosa e prima di scrivere un lungo programma.
 

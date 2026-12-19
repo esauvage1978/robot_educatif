@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "Home Assistant 2026.10 (7 ott. 2026): Matter, Reolink, Tuya locale e batterie"
 description: "Home Assistant 2026.10 del 7 ottobre 2026: correzioni Matter 1.6, integrazioni Reolink e Tuya locale, entità batteria più stabili. Hardware consigliato e…"
-updated: "28 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "Aggiornare subito a Home Assistant 2026.10?"
     answer: "Sì se usate Matter, Reolink locale o Tuya Local — snapshot prima."

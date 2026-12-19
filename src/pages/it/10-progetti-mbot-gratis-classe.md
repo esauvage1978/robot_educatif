@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "10 progetti mBot gratis per la classe (schede PDF + soluzioni)"
 description: "10 attività mBot progressive per primaria e inizio secondaria: durata, competenze e sfida per ogni sessione, schede alunni e soluzioni mBlock in PDF da scaricare gratis."
-updated: "30 ottobre 2026"
+updated: "19 dicembre 2026"
 heroImage: "/images/illustrations/10-projets-mbot-gratuits-classe-faciles.webp"
 faqSchema:
   - question: "Quanto tempo per tutti e 10?"

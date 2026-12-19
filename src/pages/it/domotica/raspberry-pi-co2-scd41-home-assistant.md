@@ -3,7 +3,7 @@ layout: ../../../layouts/ItPost.astro
 title: "Sensore CO2 SCD41 su Raspberry Pi + Home Assistant: tutorial con codice"
 description: "Misurare CO2, temperatura e umidità con SCD40/SCD41 su Raspberry Pi 4 o 5, pubblicazione MQTT verso Home Assistant, Python e systemd."
 heroImage: "/images/blog/raspberry-pi-comparatif-2026/gamme-pi-opt.jpg"
-updated: "24 ottobre 2026"
+updated: "19 dicembre 2026"
 ---
 
 <section id="cat-answer">

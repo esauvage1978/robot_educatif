@@ -3,7 +3,7 @@ layout: ../../../layouts/ItPost.astro
 title: "Prese smart per Home Assistant in Italia: guida 2026"
 description: "Come scegliere una presa smart per le case italiane (tipo L e Schuko, 230 V): Zigbee, Wi-Fi o Matter, misura dei consumi, marcatura e configurazione in Home Assistant."
 heroImage: "/images/products/nous-a1z.webp"
-updated: "24 ottobre 2026"
+updated: "19 dicembre 2026"
 ---
 
 <section id="cat-answer">

@@ -1,5 +1,5 @@
 ---
-layout: ../../../layouts/EnPost.astro
+layout: ../../../layouts/ItPost.astro
 title: "Casa intelligente 2027: confronto Home Assistant, Homey, Jeedom e Alexa"
 description: "Confronto 2027: Home Assistant, Homey Pro, Jeedom e Alexa/Google. Costo, dati in locale, protocolli e facilità per scegliere il hub giusto."
 updated: "19 dicembre 2026"

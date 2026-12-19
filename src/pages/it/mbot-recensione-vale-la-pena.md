@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Recensione mBot 2026: conviene comprarlo per un bambino?"
 description: "Recensione completa mBot 2026: fasce di prezzo, pro e contro. Vale la pena comprare l’mBot per un bambino? Il nostro verdetto."
-updated: "30 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "Da quale età?"
     answer: "Circa 8 anni con accompagnamento; mBot2 spesso più comodo da 10 per Python."
@@ -38,7 +38,7 @@ L’**mBot** è spesso il primo «vero» robot programmabile che si considera do
 <div><h3 class="pname">mBot</h3></div>
 <div class="cmp-body">
 <a href="/go/az-it-0ad7cc089e/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Scratch/mBlock</li><li>Sensori in dotazione</li><li>Molti tutorial</li></ul><p><strong>−</strong></p><ul><li>Montaggio e cavi</li><li>Prima connessione capricciosa</li><li>Niente Python nativo</li></ul><p><strong>Principal défaut :</strong> L'accoppiamento Bluetooth iniziale scoraggia senza un adulto paziente.</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Scratch/mBlock</li><li>Sensori in dotazione</li><li>Molti tutorial</li></ul><p><strong>−</strong></p><ul><li>Montaggio e cavi</li><li>Prima connessione capricciosa</li><li>Niente Python nativo</li></ul><p><strong>Svantaggio principale:</strong> L'accoppiamento Bluetooth iniziale scoraggia senza un adulto paziente.</p></div>
 </div>
 <div class="cmp-foot"><span class="price"><b>ca. 80–100 €</b></span><span class="when">Verificato il 30 ottobre 2026</span><a class="cta v" href="/go/az-it-0ad7cc089e/" rel="sponsored nofollow noopener" target="_blank">Vedi su Amazon</a> </div>
 </article></div></div>

@@ -384,7 +384,6 @@ void loop() {
 </details>
 
 
-
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
 <p>Completa i venti esercizi su Serial e applica le funzioni su un <strong>mBot</strong> quando <code>loop()</code> diventa lungo — prosegui nel <a href="/it/arduino-c/">percorso Arduino C</a>.</p>

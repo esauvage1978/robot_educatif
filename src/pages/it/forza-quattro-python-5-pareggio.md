@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Forza Quattro in Python, capitolo 5: il pareggio"
 description: "Chiudere la partita con quattro in fila o con il tavoliere pieno. Controllare la vittoria prima del pareggio."
-updated: "11 November 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "Prerequisiti?"
     answer: "Python 3.10+ e i capitoli collegati in testa."

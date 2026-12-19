@@ -16,6 +16,9 @@ faqSchema:
     answer: "C'è una curva di apprendimento, tra aggiornamenti e vocabolario. Il percorso breve e la guida completa vi accompagnano passo dopo passo, e Homey resta un'alternativa meno tecnica."
 heroImage: "/images/blog-thumbnails/domotique-hub.png"
 ---
+
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
+
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La risposta in 30 secondi</h2>

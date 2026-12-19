@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Scratch a scuola o a casa: da dove iniziare (2026)"
 description: "Organizzare l'apprendimento di Scratch: differenze scuola/casa, progressione per progetti, risorse per genitori e insegnanti."
-updated: "28 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "Prerequisiti?"
     answer: "Python 3.10+ e i capitoli collegati in testa."

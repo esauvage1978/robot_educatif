@@ -3,7 +3,7 @@ layout: ../../layouts/ItPost.astro
 title: "mBot vs mBot2: differenze, prezzi e quale scegliere"
 description: "Confronto mBot vs mBot2 2026: prezzi indicativi ottobre, CyberPi, Python, RJ25 e mBuild. Quale robot Makeblock per età, budget e accessori extra."
 heroImage: "/images/illustrations/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants.webp"
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
   - question: "Gli accessori RJ25 del mBot classico vanno sul mBot2?"
@@ -53,8 +53,6 @@ faqSchema:
 </div>
 
 > **Trasparenza affiliati** — Alcuni link portano ad Amazon.it (partner). Acquisti idonei possono generare una commissione per il sito, senza costi extra per te. **Prezzi indicativi: ottobre 2026** — controlla sempre il prezzo in annuncio.
-
-> **Risposta diretta (ottobre 2026)** — Scegli l’**mBot** (**89,99 €** su Amazon.it il 9 novembre 2026) per la prima robotica **Scratch** / **mBlock** (programmazione a blocchi): scheda **mCore**, pile **AA**, porte **RJ25** (connettore Makeblock a 4 pin del mBot classico). Scegli l’**mBot2** (**169,99 €** su Amazon.it il 9 novembre 2026) se punti a **Python**, schermo **CyberPi** (scheda con display a colori e **Wi‑Fi**), batteria **Li-ion** integrata (accumulatore al litio ricaricabile, come su uno smartphone) e sensori avanzati (giroscopio, microfono). Gli accessori **RJ25** del vecchio mBot **non** vanno **sul mBot2**: usa **mBuild** (bus magnetico modulare sulla CyberPi).
 
 Stai scegliendo tra l’**mBot** « classico » e l’**mBot2** : due generazioni dell’ecosistema [Makeblock](/it/marchio-makeblock/). Il primo usa la scheda **mCore**; il secondo la **CyberPi**, più recente e potente. Questa pagina confronta **prezzi**, **funzioni**, **accessori** e **risoluzione problemi** — verifica sempre la scheda ufficiale (revisione kit, Bluetooth incluso o meno, ecc.).
 
@@ -109,7 +107,6 @@ I dettagli possono variare leggermente per **revisione** del kit.
 </div>
 
 **In sintesi**: l’**mBot** copre **scoperta e prime sfide**; l’**mBot2** aggiunge **progetti ambiziosi** (precisione, schermo, suono) e **Scratch → Python**. Approfondimento: [CyberPi](/it/makeblock-cyberpi-panoramica/) e [mBot: il mio primo robot](/it/mbot-il-mio-primo-robot-educativo/).
-
 
 
 <div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">

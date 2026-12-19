@@ -29,9 +29,9 @@ faqSchema:
 <section class="gt-points">
 <h2 id="points">Checklist acquisto</h2>
 <ul>
-<li><strong>Età e pazienza</strong> realistisch wählen.</li>
-<li><strong>Software</strong> (mBlock) vor dem Auspacken installieren.</li>
-<li><strong>Budget gesamt</strong>: Akkus, Aufbewahrung, tempo adulto.</li>
+<li><strong>Età e pazienza</strong> realistiche per il bambino.</li>
+<li><strong>Software</strong> (mBlock) installato prima di aprire la scatola.</li>
+<li><strong>Budget totale</strong>: pile ricaricabili, contenitore, tempo di un adulto.</li>
 </ul>
 </section>
 
@@ -234,12 +234,12 @@ Guide [5](/it/robot-programmabile-5-anni/) … [12](/it/robot-programmabile-12-a
 *Emmanuel Sauvage*
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Conclusione</h2>
-<p>Il robot usato batte la scatola più cara: klare Software, ehrliches Budget, Passung zum Alter — Preise am Kauftag auf <a href="/go/az-it-9c79b7f2c0/">Amazon.it</a> prüfen.</p>
+<p>Un robot già testato batte la scatola più cara: software chiaro, budget onesto, età adatta — verificate i prezzi il giorno dell’acquisto su <a href="/go/az-it-9c79b7f2c0/">Amazon.it</a>.</p>
 </section>
 
 <section class="gt-faq">
 <h2 id="gt-faq-title">FAQ</h2>
-<details class="gt-fold gt-fold--faq"><summary>Roboter nach Alter?</summary><p>Botley 5–7, mBot 8–12, mBot2 10–14, ELEGOO 12+.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Robot per età?</summary><p>Botley 5–7, mBot 8–12, mBot2 10–14, ELEGOO 12+.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>Python sofort?</summary><p>Nein — meist 10–12 Jahre.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>mBot o mBot2?</summary><p>mBot per budget e blocchi; mBot2 per Python e CyberPi.</p></details>
 </section>

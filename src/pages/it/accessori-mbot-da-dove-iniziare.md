@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Accessori mBot: sensori mBuild, pack ed estensioni (guida 2026)"
 description: "Accessori mBot (RJ25) e mBot2 (mBuild): sensori a ultrasuoni, LED, pack ed estensioni Makeblock. Con cosa completare il kit base."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 ---
 Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite essi, potremmo ricevere una commissione senza costi aggiuntivi. Controlla il prezzo del giorno su Amazon.it prima di acquistare.
 
@@ -23,8 +23,6 @@ Sul **mBot classico** (spesso chiamato mBot v1), la scheda **mCore** (il «cerve
 *Schema didattico delle porte da 1 a 4 sulla mCore. Su **mBot2** e sul suo controller **CyberPi**, il bus si chiama **mBuild** (connettori magnetici): i moduli RJ25 del v1 non sono intercambiabili senza un adattatore adatto.*
 
 Prima di acquistare, leggi il titolo del prodotto e il tipo di connettore sulla scheda: **RJ25** per il mBot classico, **mBuild** per il mBot2. Le due generazioni non sono intercambiabili senza un adattatore adatto.
-
-> **Risposta diretta (ottobre 2026)** — Sul **mBot classico**, collega i sensori ufficiali **RJ25** alle porte **da 1 a 4** della **mCore**. Un ordine d’acquisto ragionevole: **pile ricaricabili** → **contenitore** → **un sensore legato a un progetto** (spesso a ultrasuoni) → pezzi di ricambio → estensioni meccaniche. Sul **mBot2**, scegli il bus **mBuild**, non i moduli RJ25 del v1.
 
 | Generazione | Connettore / bus | Dove si collega |
 |---|---|---|

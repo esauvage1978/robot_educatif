@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "Zigbee, Wi-Fi, Thread o Matter: quale protocollo scegliere?"
 description: "Protocolli domotici spiegati in modo semplice: frequenze, mesh, gateway, consumi e compatibilità con Home Assistant, con una tabella e consigli per l’Italia."
-updated: "4 dicembre 2026"
+updated: "19 dicembre 2026"
 ---
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">

@@ -3,7 +3,7 @@ layout: ../../../layouts/ItPost.astro
 title: "Sensore apertura porta (reed) su Raspberry Pi con notifica smartphone"
 description: "Contatto magnetico su Raspberry Pi 4 o 5: push gratuito con ntfy ed entità Home Assistant via MQTT. Codice gpiozero completo."
 heroImage: "/images/schemas/ha-aspirateur.svg"
-updated: "24 ottobre 2026"
+updated: "19 dicembre 2026"
 ---
 
 <section id="cat-answer">

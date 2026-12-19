@@ -3,15 +3,17 @@ layout: ../../layouts/GuideMdxPage.astro
 title: "mBlock 5, app o Python: quale software per mBot?"
 description: "PC, tablet o browser: quale software Makeblock per mBot e mBot2? Confronto chiaro per computer, diritti e modello."
 pubDate: "2026-03-30"
-updatedDate: "2026-12-02"
+updatedDate: "2026-12-19"
 guide: logiciel-mblock-makeblock-mbot-quel-choisir
 market: it
 lang: it
 homeHref: "/it/"
 minutesRead: 9
+updated: "19 dicembre 2026"
 ---
 
-Alcuni link sono affiliati. Controlla il prezzo del giorno sulla scheda prodotto.
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
+
 
 ![Interfaccia mBlock online](/images/blog/guides-2026/mblock-online-wikimedia.png)
 

@@ -3,7 +3,7 @@ layout: ../../../layouts/ItPost.astro
 title: "Robot lavapavimenti: mop e stazioni autopulenti"
 description: "Mop trascinato, vibrante o rotativo; stazioni svuotamento, lavaggio e asciugatura. Tabella comparativa, pavimenti, tappeti e Home Assistant."
 heroImage: "/images/illustrations/robot-aspirateur-moins-de-200-euros.webp"
-updated: "2 novembre 2026"
+updated: "19 dicembre 2026"
 shareTitle: "Robot aspirapolvere e lavapavimenti: come scegliere"
 shareDescription: "Tipi di mop, stazioni autopulenti, manutenzione e collegamento a Home Assistant."
 ---

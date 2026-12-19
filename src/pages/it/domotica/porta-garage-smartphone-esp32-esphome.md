@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "Aprire il garage dallo smartphone con ESP32, ESPHome e Home Assistant"
 description: "Tutorial sicuro: relè a contatto pulito sul pulsante della motorizzazione, sensore reed, entità cover in app mobile, YAML ESPHome completo."
-updated: "24 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "A chi serve questo tutorial?"
     answer: "A chi segue Aprire il garage dallo smartphone con ESP32, ESPHome e Home Assistant passo dopo passo su Robot Éducatif."

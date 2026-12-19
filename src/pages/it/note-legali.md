@@ -3,7 +3,7 @@ layout: ../../layouts/ItPost.astro
 title: "Note legali"
 description: "Note legali di Robot Éducatif: editore Sauvtek SARL, hosting, affiliazione, articoli sponsorizzati e responsabilità. Traduzione italiana delle mentions légales."
 heroImage: "/images/mascotte/b0t-idee.webp"
-updated: "4 dicembre 2026"
+updated: "19 dicembre 2026"
 ---
 
 <section class="gt-answer">

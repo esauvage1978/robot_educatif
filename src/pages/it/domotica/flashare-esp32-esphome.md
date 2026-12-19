@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: Flashare un ESP32 con ESPHome (USB)
 description: "Primo flash di un ESP32-C6: cavo USB, driver CP210x/CH340, ESPHome Web, modalità boot e errori comuni. Materiale, schema GPIO, YAML ESPHome e Home Assistan"
-updated: "30 ottobre 2026"
+updated: "19 dicembre 2026"
 heroImage: "/images/products/esp32-c6-devkitc.webp"
 ---
 

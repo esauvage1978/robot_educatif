@@ -10,7 +10,7 @@ faqSchema:
 layout: ../../layouts/ItPost.astro
 title: "Forza Quattro in Python, capitolo 6: la partita completa"
 description: "Forza Quattro nel terminale in due o contro un avversario che sceglie a caso una colonna libera."
-updated: "11 November 2026"
+updated: "19 dicembre 2026"
 ---
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">

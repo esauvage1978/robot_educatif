@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Forza 4 in Python (1/6) — griglia 6×7 e modello dati"
 description: "Griglia 6×7 come lista di liste, costanti VIDE/J1/J2, grille_pleine — puissance4_chapitre_01.py scaricabile, serie Forza 4, ottobre 2026."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
   - question: "Perché una griglia 6×7 nel Forza 4?"
@@ -15,7 +15,8 @@ faqSchema:
 
 <section class="gt-answer"><div class="gt-answer__body"><h2 id="risposta-in-30-secondi">La risposta in 30 secondi</h2><p><strong>Capitolo 1/6</strong>: tabellone <strong>6×7</strong>, costanti <code>VIDE</code>/<code>J1</code>/<code>J2</code>, <code>nouvelle_grille()</code> e <code>grille_pleine()</code> — scaricate <code>puissance4_chapitre_01.py</code>.</p></div><figure class="gt-answer__media"><img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="Output cap. 1" width="920" height="520" loading="eager" decoding="async" /></figure></section>
 
-Alcuni link sono affiliati. **Amazon.it** è il negozio predefinito. Controlla il prezzo del giorno — non inventiamo importi.
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
+
 
 **In sintesi (ottobre 2026)** — Poni le **basi** del **Forza 4** in **Python 3**: **griglia 6×7** come **lista di liste**, **costanti** (`VIDE`, `J1`, `J2`) e **`grille_pleine`** per un futuro **pareggio**. Nessuna grafica ancora: lavori nel **terminale** (finestra testo con `python file.py`). Scarica **`puissance4_chapitre_01.py`**; poi [capitolo 2 — visualizzazione e gravità](/python-puissance-4-2-affichage-gravite/).
 
@@ -102,7 +103,7 @@ if __name__ == "__main__":
                 break
     print("Derniere ligne (bas de la grille) :", g[-1])
     print("Grille pleine ?", grille_pleine(g))
-    print("OK — passe au chapitre 2 pour l'affichage et jouer_colonne.")
+    print("OK — passa al capitolo 2 per la visualizzazione e giocare_colonna.")
 ```
 
 ## 5. Eseguire e verificare

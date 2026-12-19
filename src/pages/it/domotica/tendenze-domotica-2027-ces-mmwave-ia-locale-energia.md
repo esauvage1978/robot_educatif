@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "Tendenze domotica 2027: CES, mmWave, IA locale ed energia senza abbonamento"
 description: "Tendenze post-CES 2027: sensori mmWave come Aqara FP300, IA on-device, monitoraggio energia senza SaaS. Matter 1.6, Thread e progetti Home Assistant per una…"
-updated: "28 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "mmWave o PIR?"
     answer: "mmWave per presenza fine; PIR più economico per iniziare."

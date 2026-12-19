@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Gioco Python al terminale: indovina il numero (mini-progetto)"
 description: "Creare un gioco Python « indovina il numero » nel terminale: random, while, input, try/except. Codice completo, test e varianti."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "Come creare un gioco Python semplice?"
     answer: "Indovina il numero: random, input, while, try/except nel terminale."

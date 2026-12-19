@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "mBot vs robot LEGO: quale è meglio?"
 description: "mBot vs LEGO SPIKE/Mindstorms: budget, età, costruzione, software, FIRST LEGO League (FLL). Link Amazon.it."
-updated: "30 ottobre 2026"
+updated: "19 dicembre 2026"
 heroImage: "/images/models/makeblock-mbot2.webp"
 schemaUpdated: "2026-12-19"
 faqSchema:

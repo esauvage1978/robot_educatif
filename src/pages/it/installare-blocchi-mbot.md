@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Installare i blocchi mBot in mBlock 5 (screenshot reali) (tutorial)"
 description: "Blocchi arancioni mBot in mBlock 5: aggiungere dispositivo mBot/mBot2, screenshot e aiuto senza USB."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 schemaUpdated: "2026-10-31"
 heroImage: "/images/blog/installer-blocs-mbot/etape-02-bibliotheque.webp"
 faqSchema:

@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Forza Quattro in Python, capitolo 1: la griglia 6×7"
 description: "Capitolo 1: una lista di sei liste da sette numeri. 0 è vuoto, 1 e 2 sono i giocatori."
-updated: "11 November 2026"
+updated: "19 dicembre 2026"
 ---
 
 <section class="gt-answer"><div class="gt-answer__body"><h2 id="risposta-in-30-secondi">La risposta in 30 secondi</h2><p><strong>Capitolo 1</strong> Forza Quattro in <strong>Python</strong>: griglia <strong>6×7</strong> come liste, <code>nouvelle_grille()</code> e <code>grille_pleine()</code>; gravità al capitolo 2.</p></div><figure class="gt-answer__media"><img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="Terminale cap. 1" width="920" height="520" loading="eager" decoding="async" /></figure></section>
@@ -80,7 +80,7 @@ if __name__ == "__main__":
 
     print("Derniere ligne (bas de la grille) :", g[-1])
     print("Grille pleine ?", grille_pleine(g))
-    print("OK — passe au chapitre 2 pour l'affichage et jouer_colonne.")
+    print("OK — passa al capitolo 2 per la visualizzazione e giocare_colonna.")
 ```
 
 ## Scarica

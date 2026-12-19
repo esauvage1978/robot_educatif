@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "10 progetti ESP32 per la domotica con ESPHome e Home Assistant"
 description: "Idee ESP32 + ESPHome: sensori, relè, LED, stazione meteo, assistente vocale, display. Da principiante ad avanzato. Integrazione Home Assistant."
-updated: "24 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "Prerequisiti?"
     answer: "Python 3.10+ e i capitoli collegati in testa."
@@ -23,7 +23,7 @@ heroImage: "/images/illustrations/projets-esp32-domotique.webp"
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La risposta in 30 secondi</h2>
-<p><strong>ESPHome + ESP32</strong> : commencez par un capteur USB (température), validez l’entité dans Home Assistant, puis seulement un relais ou la présence mmWave.</p>
+<p><strong>ESPHome + ESP32</strong>: partite da un sensore USB (temperatura), verificate l’entità in Home Assistant, poi solo relè o presenza mmWave.</p>
 </div><div class="ans-i"><img src="/images/illustrations/projets-esp32-domotique.webp" alt="10 progetti ESP32 per la domotica con ESPHome e Home Assistant" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 ## Hardware consigliato

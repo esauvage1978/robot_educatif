@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Sphero Blueprint Robotics (2026): recensione del robot modulare"
 description: "Sphero Blueprint Robotics fine 2026: kit modulare liceo, sensori e Python. Controlli, mBot2 con prezzo datato, confronto BOLT e verdetto per club scolastici."
-updated: "18 dicembre 2026"
+updated: "19 dicembre 2026"
 heroImage: "/images/blog-thumbnails/sphero-blueprint-robotics-presentation-avis-robot-modulaire.webp"
 faqSchema:
   - question: "Blueprint Robotics è già in vendita libera?"

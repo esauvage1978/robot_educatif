@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Robot educativo sotto 100 €: guida 2026"
 description: "Robot programmabili sotto 100 €: mBot, ELEGOO Car e Penguin — criteri, prezzi indicativi ottobre 2026, risoluzione problemi mBlock e Arduino."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
   - question: "Qual è il miglior robot educativo sotto 100 € nel 2026?"
@@ -14,7 +14,8 @@ faqSchema:
   - question: "Cosa controllare prima di Natale?"
     answer: "Compatibilità PC/tablet con mBlock o IDE Arduino, pile, recensioni recenti dell’app, data di consegna. Prevedete 30–60 minuti di setup adulto la prima sera."
 ---
-Alcuni link sono affiliati. **I prezzi sono fasce indicative UE (ottobre 2026)** — controllate sempre listino, SKU esatta e consegna sul negozio.
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
+
 
 <section class="gt-answer">
 <div class="gt-answer__body">
@@ -23,8 +24,6 @@ Alcuni link sono affiliati. **I prezzi sono fasce indicative UE (ottobre 2026)**
 </div>
 <figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="robot educativo sotto 100 euro" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
-
-> **Risposta diretta (ottobre 2026)** — Con **meno di 100 €**, per un bambino **8–12 anni** che scopre la robotica, il **Makeblock mBot** (circa **85–109 €** osservati) resta di solito la scelta più solida: montaggio breve, **Scratch** in **mBlock**, sensori utili e molti tutorial. Per un **12+** attratto da **elettronica** e **telecamera**: **ELEGOO Smart Robot Car V4.0** (~**75–95 €**). Il **Penguin Bot** (~**35–45 €**) serve a **testare** l’interesse o come secondo robot.
 
 ![Robot educativo Makeblock mBot con sensore a ultrasuoni.](/images/products/mbot.webp)
 

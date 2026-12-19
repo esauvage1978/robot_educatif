@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Attrezzatura robotica per inquilini, senza laboratorio"
 description: "Inquilini: quale robot o kit scegliere senza laboratorio né fori. Prezzi Amazon.it dell’8 novembre 2026: spazio, rumore, contratto, trasloco e budget."
-updated: "8 novembre 2026"
+updated: "19 dicembre 2026"
 ---
 
 <section class="gt-answer">

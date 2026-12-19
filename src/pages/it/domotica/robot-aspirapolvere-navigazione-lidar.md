@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "Robot aspirapolvere: LiDAR vs telecamera (2026)"
 description: "Navigazione casuale, giroscopio, telecamera vSLAM o LiDAR: confronto per mappa, stanze e Home Assistant. Esempi e FAQ."
-updated: "2 novembre 2026"
+updated: "19 dicembre 2026"
 ---
 
 <section class="gt-answer">

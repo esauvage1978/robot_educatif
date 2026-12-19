@@ -1,5 +1,5 @@
 ---
-layout: ../../../layouts/EnPost.astro
+layout: ../../../layouts/ItPost.astro
 title: "Matter, Thread, Zigbee o Wi-Fi nel 2027: differenze e quale protocollo scegliere"
 description: "Matter, Thread, Zigbee e Wi-Fi 2027: confronto, hardware /go/ e matrice compatibilità Home Assistant."
 updated: "19 dicembre 2026"

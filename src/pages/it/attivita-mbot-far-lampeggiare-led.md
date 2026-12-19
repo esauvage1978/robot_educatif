@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Programma mBot: far lampeggiare i LED (mBlock)"
 description: "Tre attività mBlock sui LED RGB del mBot: rosso alternato, ciclo RGB e dissolvenza con variabili. Modalità Carica, controlli e risoluzione problemi."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
   - question: "Come faccio lampeggiare i LED del mBot in mBlock?"
@@ -23,8 +23,6 @@ Alcuni link in questa pagina sono di affiliazione (Amazon.it). Se acquisti trami
 </div>
 <figure class="gt-answer__media"><img src="/images/lot1/mbot-premier-hero.webp" alt="attivita mbot far lampeggiare led" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
-
-> **Risposta diretta (ottobre 2026)** — In **mBlock 5** (software a blocchi Makeblock, simile a **Scratch**), impila **avvio**, **ciclo**, blocchi **LED RGB** e **attendi** sul **mBot classico**; **carica** in modalità **Carica (Upload)** se il robot deve lampeggiare **senza cavo USB**.
 
 Il [robot educativo mBot Makeblock](/it/mbot-il-mio-primo-robot-educativo/) ha **due LED RGB** sulla scheda **mCore** — la **scheda elettronica principale** del robot (microcontrollore, alimentazione, connettori). Ogni LED è un **diodo luminoso (LED)** che mescola **rosso, verde e blu** (**RGB**: *Red, Green, Blue*). Tre brevi programmi: lampeggio **rosso alternato**, ciclo **rosso/verde/blu**, poi **dissolvenza progressiva** con una **variabile**. Ideale dopo il [primo programma mBot](/it/primo-programma-mbot/) o le [idee progetto in un’ora](/it/progetti-mbot-un-ora/).
 

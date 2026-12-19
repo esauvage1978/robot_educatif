@@ -3,7 +3,7 @@ layout: ../../layouts/ItPost.astro
 title: "Eilik: un compagno da tavolo, non un kit di codice"
 description: "A cosa serve un robot da tavolo come Eilik in un laboratorio: tocco, reazioni, sessioni brevi. Non sostituisce un robot programmabile."
 heroImage: "/images/illustrations/robot-educatif-eilik-compagnon.webp"
-updated: "12 novembre 2026"
+updated: "19 dicembre 2026"
 ---
 
 <section class="gt-answer">
@@ -58,6 +58,6 @@ La programmazione aperta, un percorso pensato dagli alunni, o un trimestre di se
 <section class="gt-faq">
 <h2 id="gt-faq-title">FAQ</h2>
 <details class="gt-fold gt-fold--faq"><summary>Is Eilik a coding robot?</summary><p>No — it is a desktop companion for short reactive sessions.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>What age?</summary><p>Roughly 8–14 as a conversation starter, not a full-year coding course.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Per quale età?</summary><p>Circa 8–14 anni come spunto di conversazione, non come corso annuale di programmazione.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>Computer required?</summary><p>Often not for play; programming projects use a computer elsewhere.</p></details>
 </section>

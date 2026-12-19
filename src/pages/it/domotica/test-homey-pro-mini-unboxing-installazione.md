@@ -2,12 +2,12 @@
 layout: ../../../layouts/ItPost.astro
 title: "Test Homey Pro mini: unboxing e installazione (parte 1)"
 description: "Homey Pro mini provato da noi: contenuto scatola, connettività, Ethernet e installazione passo passo nell’app. Pronto in circa 15 minuti."
-updated: "24 ottobre 2026"
+updated: "19 dicembre 2026"
 ---
 
 *Test iniziato il 23 ottobre 2026.*
 
-<p><strong>Dove acquistare :</strong> <a href="/go/az-it-66f15db8e8/" rel="sponsored nofollow noopener">Homey Pro mini su Amazon</a>.</p>
+<p><strong>Dove acquistare:</strong> <a href="/go/az-it-66f15db8e8/" rel="sponsored nofollow noopener">Homey Pro mini su Amazon</a>.</p>
 
 
 Il **Homey Pro mini** di Athom è la versione compatta del Homey Pro: « cervello » con Zigbee, Matter, Thread, Z-Wave, 433 MHz e infrarossi senza chiavette aggiuntive. Prima di associare prese e sensori, ecco unboxing e installazione fino alla schermata « Tutto pronto! ».
@@ -24,9 +24,9 @@ Il **Homey Pro mini** di Athom è la versione compatta del Homey Pro: « cervell
 <h2 id="gt-points-title" class="gt-h2">Cosa controllare prima dell'acquisto</h2>
 <p class="gt-section-intro">Prima di acquistare o collegare, vale questi tre controlli.</p>
 <div class="gt-points__grid">
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">RJ45</h3><p class="gt-point__text">The mini already has Ethernet — skip the large Pro USB‑C adapter.</p></div>
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Placement</h3><p class="gt-point__text">Allow space near your router or switch.</p></div>
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Protocols</h3><p class="gt-point__text">Check target kit is Zigbee/Matter/Thread friendly.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">RJ45</h3><p class="gt-point__text">Il mini ha già Ethernet — non serve l’adattatore USB‑C del Pro grande.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Placement</h3><p class="gt-point__text">Lasciate spazio vicino al router o allo switch.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Protocols</h3><p class="gt-point__text">Verificate che i dispositivi da associare siano compatibili Zigbee/Matter/Thread.</p></div>
 </div>
 </section>
 
@@ -37,7 +37,7 @@ Il **Homey Pro mini** di Athom è la versione compatta del Homey Pro: « cervell
 <div><h3 class="pname">Homey Pro mini</h3></div>
 <div class="cmp-body">
 <a href="/go/az-it-66f15db8e8/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/domotique/homey/homey-pro-mini-boite-v2.webp" alt="Homey Pro mini" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Compact</li><li>Câble Ethernet inclus</li><li>Mêmes radios que la gamme Pro</li></ul><p><strong>−</strong></p><ul><li>Moins de marge CPU</li><li>Pas pour les très grosses maisons</li></ul><p><strong>Principal défaut :</strong> Less headroom than the large Pro in very big installs.</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Compact</li><li>Câble Ethernet inclus</li><li>Mêmes radios que la gamme Pro</li></ul><p><strong>−</strong></p><ul><li>Moins de marge CPU</li><li>Pas pour les très grosses maisons</li></ul><p><strong>Svantaggio principale:</strong> Less headroom than the large Pro in very big installs.</p></div>
 </div>
 <div class="cmp-foot"><span class="when">Verificato il 7 novembre 2026</span><a class="cta v" href="/go/az-it-66f15db8e8/" rel="sponsored nofollow noopener" target="_blank">Vedi su Amazon</a> </div>
 </article></div></div>
@@ -128,7 +128,7 @@ Intanto: [domotica per principianti](/it/domotica/come-iniziare/).
 <div class="gt-fold__answer"><p>Both; we kept the cable for stability.</p></div>
 </details>
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">When to pair devices?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<summary><span class="gt-fold__label">Quando associare i dispositivi?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
 <div class="gt-fold__answer"><p>After the “All set” screen — the series continues with Matter/Zigbee pairing.</p></div>
 </details>
 </div>

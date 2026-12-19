@@ -15,6 +15,8 @@ faqSchema:
     answer: "Solo se il bambino usa già Scratch con sicurezza e passerà a Python entro uno o due anni; altrimenti l'mBot copre gli stessi primi due anni a prezzo minore."
 ---
 
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
+
 Alcuni link sono di affiliazione Amazon.it (link `/go/`). Se acquistate tramite questi link, possiamo ricevere una commissione senza costi aggiuntivi per voi. I prezzi sotto provengono da un relevé datato — controllate sempre prezzo del giorno, nome del kit e spedizione sul negozio.
 
 <section class="gt-answer">

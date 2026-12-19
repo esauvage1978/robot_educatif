@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Installare mBlock 5 su Windows 10/11 (driver CH340) (tutorial)"
 description: "Installare mBlock 5 gratis su Windows 10/11: download ufficiale Makeblock, UAC, SmartScreen e driver CH340 per mBot."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 schemaUpdated: "2026-10-31"
 heroImage: "/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp"
 faqSchema:
@@ -17,7 +17,6 @@ faqSchema:
 <div class="callout-no-install" style="border:2px solid #0f766e;border-radius:12px;padding:1rem 1.2rem;margin:1rem 0 1.25rem;background:#f0fdfa;color:#134e4a;">
 <strong>Non vuoi installare nulla?</strong> Usa <a href="/it/mblock-online-senza-installazione/" style="font-weight:700;color:#0f766e;text-decoration:underline;">mBlock online nel browser (senza installazione)</a>.
 </div>
-
 
 
 <section id="cat-answer">

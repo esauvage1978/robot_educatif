@@ -13,6 +13,8 @@ faqSchema:
     answer: "Amazon.it via /go/az-it-29f91e5a8e/ — Verificato il 19/12/2026."
 ---
 
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
+
 <section class="gt-answer">
 <div class="gt-answer__body"><h2 id="cat-answer">La risposta in 30 secondi</h2><p><strong>Matatalab</strong> (MatataStudio) propone robot <strong>senza schermo</strong> per <strong>3–5 anni</strong>. Il <strong>Tale-Bot Pro</strong> nel nostro test: voce chiara, storie, uso autonomo — costumi delicati.</p></div>
 <figure class="gt-answer__media"><img src="/images/products/tale-bot-pro-kit.webp" alt="Tale-Bot Pro" width="1200" height="800" loading="eager" decoding="async" /></figure>

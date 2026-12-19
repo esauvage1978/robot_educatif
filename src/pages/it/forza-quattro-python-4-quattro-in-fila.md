@@ -10,7 +10,7 @@ faqSchema:
 layout: ../../layouts/ItPost.astro
 title: "Forza Quattro in Python, capitolo 4: quattro in fila"
 description: "Riconoscere una vittoria a partire dall’ultima pedina: orizzontale, verticale e le due diagonali."
-updated: "11 November 2026"
+updated: "19 dicembre 2026"
 ---
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">

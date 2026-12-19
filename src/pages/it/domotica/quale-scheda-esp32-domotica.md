@@ -10,7 +10,7 @@ faqSchema:
 layout: ../../../layouts/ItPost.astro
 title: "Quale scheda ESP32 per la domotica? Confronto chip 2026"
 description: "ESP32, S3, C3, C6 o H2: core, Wi-Fi, Bluetooth, Thread/Zigbee e GPIO per ESPHome. Quale DevKit comprare per sensori o telecamera."
-updated: "2 novembre 2026"
+updated: "19 dicembre 2026"
 ---
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
