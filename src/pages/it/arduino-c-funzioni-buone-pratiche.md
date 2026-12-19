@@ -21,7 +21,7 @@ faqSchema:
 <h2 id="cat-answer">La risposta in 30 secondi</h2>
 <p>Per sketch leggibili, sudpdividi **loop()** in **funzioni** con **parametri**, **DRY** su soglie, poche **globali** — dopo **millis()** nella [lezione 4](/c-arduino-boucles-timing/).</p>
 </div>
-<figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="mBot für Arduino-Übungen" width="1200" height="800" loading="eager" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="mBot per esercizi Arduino" width="1200" height="800" loading="eager" decoding="async" /></figure>
 </section>
 
 <section class="gt-points">

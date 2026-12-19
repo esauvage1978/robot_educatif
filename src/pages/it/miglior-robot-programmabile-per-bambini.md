@@ -241,5 +241,5 @@ Guide [5](/it/robot-programmabile-5-anni/) … [12](/it/robot-programmabile-12-a
 <h2 id="gt-faq-title">FAQ</h2>
 <details class="gt-fold gt-fold--faq"><summary>Roboter nach Alter?</summary><p>Botley 5–7, mBot 8–12, mBot2 10–14, ELEGOO 12+.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>Python sofort?</summary><p>Nein — meist 10–12 Jahre.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>mBot oder mBot2?</summary><p>mBot budget &amp; Blöcke; mBot2 Python und CyberPi.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>mBot o mBot2?</summary><p>mBot per budget e blocchi; mBot2 per Python e CyberPi.</p></details>
 </section>

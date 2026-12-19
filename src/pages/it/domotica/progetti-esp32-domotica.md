@@ -95,7 +95,7 @@ Altri progetti: [porta garage ESP32](/it/domotica/porta-garage-smartphone-esp32-
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Punti chiave</h2>
-<p class="gt-section-intro">Tre punti da tenere a mente in questo capitolo.</p>
+
 <div class="gt-points__grid">
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Alimentation USB</h3><p class="gt-point__text">Prototype sur 5 V USB avant tout travail sur le 230 V.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">YAML ESPHome</h3><p class="gt-point__text">Peu de C : configuration et flashing ESPHome.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Un projet à la fois</h3><p class="gt-point__text">Un nœud stable avant d’en empiler dix sur le Wi-Fi.</p></div>
 </div>

@@ -35,7 +35,7 @@ Guida completa in francese: [Scratch école ou maison](/scratch-ecole-maison-par
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Punti chiave</h2>
-<p class="gt-section-intro">Tre punti da tenere a mente in questo capitolo.</p>
+
 <div class="gt-points__grid">
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Obiettivo</h3><p class="gt-point__text">Eseguite lo script scaricabile prima di modificare.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Test subito</h3><p class="gt-point__text">Controllate l’output dopo ogni sezione.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Ordine</h3><p class="gt-point__text">Mantenete i nomi per il capitolo successivo.</p></div>
 </div>
