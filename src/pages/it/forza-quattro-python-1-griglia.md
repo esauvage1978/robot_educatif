@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Forza Quattro in Python, capitolo 1: la griglia 6×7"
 description: "Capitolo 1: una lista di sei liste da sette numeri. 0 è vuoto, 1 e 2 sono i giocatori."
-updated: "11 November 2026"
+updated: "19 dicembre 2026"
 ---
 
 <section class="gt-answer"><div class="gt-answer__body"><h2 id="risposta-in-30-secondi">La risposta in 30 secondi</h2><p><strong>Capitolo 1</strong> Forza Quattro in <strong>Python</strong>: griglia <strong>6×7</strong> come liste, <code>nouvelle_grille()</code> e <code>grille_pleine()</code>; gravità al capitolo 2.</p></div><figure class="gt-answer__media"><img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="Terminale cap. 1" width="920" height="520" loading="eager" decoding="async" /></figure></section>
@@ -13,7 +13,7 @@ Un tavoliere di Forza Quattro ha 6 righe e 7 colonne. Questo capitolo costruisce
 
 Una casella è un intero. `0` è vuota, `1` è il primo giocatore, `2` il secondo. I numeri si confrontano più facilmente dei testi `"X"` e `"O"`.
 
-`nouvelle_grille` restituisce una lista di 6 liste, ognuna con 7 zeri. L’indice esterno è la riga. **La riga 0 è in alto**, la riga 5 è in basso. Nel capitolo 2 la ricerca parte dal basso e si ferma alla prima casella vuota.
+`nouvelle_grille` restituisce una lista di 6 liste, ognuna con 7 zeri. L’indice esterno è la riga. <strong>La riga 0 è in alto</strong>, la riga 5 è in basso. Nel capitolo 2 la ricerca parte dal basso e si ferma alla prima casella vuota.
 
 `grille_pleine` è vera solo quando nella riga 0 non resta nessuno zero. Se la riga in alto è piena, ogni colonna è piena, perché le pedine cadono sempre il più in basso possibile. Il capitolo 5 userà la funzione per il pareggio.
 
@@ -80,18 +80,20 @@ if __name__ == "__main__":
 
     print("Derniere ligne (bas de la grille) :", g[-1])
     print("Grille pleine ?", grille_pleine(g))
-    print("OK — passe au chapitre 2 pour l'affichage et jouer_colonne.")
+    print("OK — passa al capitolo 2 per la visualizzazione e giocare_colonna.")
 ```
 
 ## Scarica
 
-**[puissance4_chapitre_01.py](/downloads/puissance4/puissance4_chapitre_01.py)**
+<strong>[puissance4_chapitre_01.py](/downloads/puissance4/puissance4_chapitre_01.py)</strong>
 
 ## Dopo
 
 [Capitolo 2 — mostrare il tavoliere e far cadere una pedina](/it/forza-quattro-python-2-visualizzazione/).
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><p>Validate griglia e <code>grille_pleine</code> prima del capitolo 2.</p></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><p>Validate griglia e <code>grille_pleine</code> prima del capitolo 2.</p>
+<p><strong>Consiglio pratico:</strong> Eseguite lo script da terminale nella cartella del capitolo; gli errori di indentazione sono quasi sempre spazi misti a tab.</p>
+</section>
 <section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2><details class="gt-fold gt-fold--faq"><summary>Perché 6×7?</summary><p>Tabellone standard.</p></details><details class="gt-fold gt-fold--faq"><summary>0, 1, 2?</summary><p>Vuoto e due giocatori.</p></details><details class="gt-fold gt-fold--faq"><summary>Test?</summary><p><code>python puissance4_chapitre_01.py</code></p></details></section>
 <section class="gt-readalso" aria-labelledby="gt-readalso-title"><h2 id="gt-readalso-title">Da leggere anche</h2><ul class="gt-readalso__grid"><li><a class="gt-readalso__card" href="/it/forza-quattro-python-2-visualizzazione/"><img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Cap. 2</h3></a></li><li><a class="gt-readalso__card" href="/it/python-condizioni-if-else/"><img src="/images/lot2/python-plus-ou-moins-terminal.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Condizioni</h3></a></li><li><a class="gt-readalso__card" href="/programmation/puissance-4/"><img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Hub serie</h3></a></li></ul></section>
 

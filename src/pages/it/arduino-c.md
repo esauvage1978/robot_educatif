@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Imparare Arduino C — percorso robotica per principianti"
 description: "Imparare Arduino C passo passo: setup e loop, tipi, condizioni, cicli e funzioni. Corso gratuito con esercizi per la robotica educativa."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "Cos’è Arduino C?"
     answer: "Arduino C indica il C/C++ semplificato usato per programmare una scheda Arduino. Ogni programma (sketch) ha setup() una volta, poi loop() all’infinito."
@@ -64,7 +64,7 @@ Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite questi li
 
 *La scheda Arduino Uno, il modello più comune per iniziare. Esegue il tuo programma `setup()` / `loop()`. Foto: Creative Tools — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) — [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arduino-uno-perspective.jpg) (ridimensionata / WebP).*
 
-> **In una frase.** Il cosiddetto «linguaggio Arduino» è **C/C++** semplificato per schede a microcontrollore: ogni programma (uno **sketch**, file `.ino`) contiene **`setup()`** (preparazione, una volta) e **`loop()`** (poi si ripete senza fermarsi). L’ambiente ufficiale compila con **avr-gcc** (il compilatore incluso nell’IDE Arduino) e invia il programma via USB. Prima lezione: [struttura dello sketch](/en/arduino-c-sketch-structure-serial/).
+> <strong>In una frase.</strong> Il cosiddetto «linguaggio Arduino» è <strong>C/C++</strong> semplificato per schede a microcontrollore: ogni programma (uno <strong>sketch</strong>, file `.ino`) contiene <strong>`setup()`</strong> (preparazione, una volta) e <strong>`loop()`</strong> (poi si ripete senza fermarsi). L’ambiente ufficiale compila con <strong>avr-gcc</strong> (il compilatore incluso nell’IDE Arduino) e invia il programma via USB. Prima lezione: [struttura dello sketch](/en/arduino-c-sketch-structure-serial/).
 
 Vuoi imparare Arduino per far lampeggiare un LED, leggere un sensore o guidare un piccolo robot, ma molti tutorial saltano troppo avanti. Questo percorso gratuito ti accompagna lezione dopo lezione: struttura dello sketch, tipi di variabili, condizioni, cicli, poi funzioni. Ogni pagina propone codice da digitare, esercizi e gli errori più frequenti.
 
@@ -72,7 +72,7 @@ Risorse di approfondimento su [Amazon.it](https://www.amazon.it/dp/B009UKZV0A?ta
 
 ## C standard vs linguaggio Arduino — quale differenza?
 
-Nel corso di C sul PC si scrive spesso una funzione **`main()`**. Su Arduino non scrivi **`main()`** tu: l’IDE ne genera una che chiama prima il tuo **`setup()`**, poi ripete **`loop()`**. Controlli i pin con **`pinMode`**, **`digitalWrite`**, **`digitalRead`** e **`analogRead`**.
+Nel corso di C sul PC si scrive spesso una funzione <strong>`main()`</strong>. Su Arduino non scrivi <strong>`main()`</strong> tu: l’IDE ne genera una che chiama prima il tuo <strong>`setup()`</strong>, poi ripete <strong>`loop()`</strong>. Controlli i pin con <strong>`pinMode`</strong>, <strong>`digitalWrite`</strong>, <strong>`digitalRead`</strong> e <strong>`analogRead`</strong>.
 
 ![Schema del ciclo Arduino: setup una volta, poi loop che legge i sensori e comanda le uscite](/images/lot2/arduino-setup-loop-cycle.svg)
 
@@ -81,9 +81,9 @@ Nel corso di C sul PC si scrive spesso una funzione **`main()`**. Su Arduino non
 ## Compilazione e caricamento (passi)
 
 1. Apri o crea uno sketch (`.ino`) nell’IDE Arduino.
-2. Seleziona la **scheda** (per esempio Uno) e la **porta seriale** (`COM` su Windows, `/dev/ttyUSB*` su Linux).
-3. Clicca **Verifica** per compilare. Correggi gli errori di sintassi (punto e virgola, tipi).
-4. Clicca **Carica** e attendi «Done uploading» / «Caricamento completato».
+2. Seleziona la <strong>scheda</strong> (per esempio Uno) e la <strong>porta seriale</strong> (`COM` su Windows, `/dev/ttyUSB*` su Linux).
+3. Clicca <strong>Verifica</strong> per compilare. Correggi gli errori di sintassi (punto e virgola, tipi).
+4. Clicca <strong>Carica</strong> e attendi «Done uploading» / «Caricamento completato».
 
 ## Errori frequenti di compilazione e caricamento
 
@@ -129,7 +129,7 @@ Dopo Arduino, casa connessa: [Domotica: come iniziare](/it/domotica/come-iniziar
 
 ## Perché imparare Arduino C per la robotica?
 
-I programmi robotici crescono in fretta: sensori, soglie, motori, timing. Partendo da una **struttura dello sketch** chiara, poi **tipi**, **condizioni**, **cicli** e **funzioni**, eviti il codice spaghetti e fai debug più in fretta con il Serial Monitor.
+I programmi robotici crescono in fretta: sensori, soglie, motori, timing. Partendo da una <strong>struttura dello sketch</strong> chiara, poi <strong>tipi</strong>, <strong>condizioni</strong>, <strong>cicli</strong> e <strong>funzioni</strong>, eviti il codice spaghetti e fai debug più in fretta con il Serial Monitor.
 
 Progressione tipica dopo l’esempio blink:
 
@@ -140,10 +140,10 @@ Progressione tipica dopo l’esempio blink:
 
 ## Checklist prima del primo caricamento
 
-- Cavo USB **dati** (non solo carica).
-- **Scheda** corretta selezionata nell’IDE (UNO, Mega, Nano…).
-- **Porta** corretta visibile dopo il collegamento.
-- Lo sketch compila con **Verifica** prima di Carica.
+- Cavo USB <strong>dati</strong> (non solo carica).
+- <strong>Scheda</strong> corretta selezionata nell’IDE (UNO, Mega, Nano…).
+- <strong>Porta</strong> corretta visibile dopo il collegamento.
+- Lo sketch compila con <strong>Verifica</strong> prima di Carica.
 - Il baud rate del Serial Monitor coincide con `Serial.begin(...)`.
 
 ## FAQ
@@ -168,7 +168,10 @@ No. Le basi utili (tipi, condizioni, cicli, funzioni) arrivano lungo il percorso
 
 *Autore: Emmanuel Sauvage.*
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Seguite i passaggi in ordine, testate ogni modifica e usate i link qui sotto per andare avanti.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Tenete l'IDE Arduino aperta mentre montate: compilare subito dopo ogni collegamento evita ore di debug a fine kit.</p>
+</section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">A chi serve questo tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>A chi segue Imparare Arduino C — percorso robotica per principianti passo dopo passo su Robot Éducatif.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Installare tutto insieme?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No: verificate ogni passaggio prima di andare avanti.</p></div></details>
@@ -184,3 +187,4 @@ No. Le basi utili (tipi, condizioni, cicli, funzioni) arrivano lungo il percorso
 </section>
 <aside class="rx-follow"><h3>Resta sul tema</h3><p>Tutorial di robotica educativa, Python e domotica su Robot Éducatif.</p></aside>
 
+<p><strong>Consiglio pratico:</strong> Tenete l'IDE Arduino aperta mentre montate: compilare subito dopo ogni collegamento evita ore di debug a fine kit.</p>

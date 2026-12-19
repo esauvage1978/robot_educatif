@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "Cablaggio ESP32: GPIO, 3,3 V, pull-up"
 description: "Cablare un ESP32-C6 senza danni: 3,3 V, pin da evitare, pull-up, resistenza LED, massa comune e test. Materiale, schema GPIO, YAML ESPHome e Home Assistant"
-updated: "30 ottobre 2026"
+updated: "19 dicembre 2026"
 heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
 faqSchema:
   - question: "Posso collegare 5 V direttamente a un GPIO?"
@@ -11,7 +11,7 @@ faqSchema:
     answer: "ESP32-C6-DevKitC-1 come riferimento; verificate i pin sulla vostra scheda."
 ---
 
-Cablare un ESP32, una piccola scheda elettronica con Wi-Fi, richiede il rispetto di poche regole semplici, ma ignorarne una sola basta a bruciare un pin o ad avere misure instabili. Questo tutorial raccoglie le basi utili ai [progetti ESP32 del sito](/it/domotica/progetti-esp32-domotica/), con la ESP32-C6-DevKitC-1 come scheda di riferimento. Imparerete cosa sono i GPIO, i pin metallici allineati sul bordo della scheda, come scegliere quello giusto e come collegare in sicurezza un pulsante e un LED.
+Cablare un ESP32 — scheda con Wi‑Fi e GPIO a 3,3 V — richiede poche regole semplici; ignorarne una sola può bruciare un pin o far oscillare le letture dei sensori. Questo tutorial raccoglie le basi utili ai [progetti ESP32 del sito](/it/domotica/progetti-esp32-domotica/), con la ESP32-C6-DevKitC-1 come scheda di riferimento. Imparerete cosa sono i GPIO, i pin metallici allineati sul bordo della scheda, come scegliere quello giusto e come collegare in sicurezza un pulsante e un LED.
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">

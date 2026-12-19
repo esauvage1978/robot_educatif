@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "10 progetti ESP32 per la domotica con ESPHome e Home Assistant"
 description: "Idee ESP32 + ESPHome: sensori, relè, LED, stazione meteo, assistente vocale, display. Da principiante ad avanzato. Integrazione Home Assistant."
-updated: "24 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "Prerequisiti?"
     answer: "Python 3.10+ e i capitoli collegati in testa."
@@ -23,7 +23,7 @@ heroImage: "/images/illustrations/projets-esp32-domotique.webp"
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La risposta in 30 secondi</h2>
-<p><strong>ESPHome + ESP32</strong> : commencez par un capteur USB (température), validez l’entité dans Home Assistant, puis seulement un relais ou la présence mmWave.</p>
+<p><strong>ESPHome + ESP32</strong>: partite da un sensore USB (temperatura), verificate l’entità in Home Assistant, poi solo relè o presenza mmWave.</p>
 </div><div class="ans-i"><img src="/images/illustrations/projets-esp32-domotique.webp" alt="10 progetti ESP32 per la domotica con ESPHome e Home Assistant" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 ## Hardware consigliato
@@ -95,13 +95,13 @@ Altri progetti: [porta garage ESP32](/it/domotica/porta-garage-smartphone-esp32-
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Punti chiave</h2>
-<p class="gt-section-intro">Tre punti da tenere a mente in questo capitolo.</p>
+
 <div class="gt-points__grid">
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Alimentation USB</h3><p class="gt-point__text">Prototype sur 5 V USB avant tout travail sur le 230 V.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">YAML ESPHome</h3><p class="gt-point__text">Peu de C : configuration et flashing ESPHome.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Un projet à la fois</h3><p class="gt-point__text">Un nœud stable avant d’en empiler dix sur le Wi-Fi.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Alimentazione USB</h3><p class="gt-point__text">Prototype a 5 V via USB prima di qualsiasi lavoro sul 230 V.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">YAML ESPHome</h3><p class="gt-point__text">Poco codice C: configurate e flashate con ESPHome.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Un progetto alla volta</h3><p class="gt-point__text">Un nodo stabile prima di affollarne dieci sul Wi‑Fi.</p></div>
 </div>
 </section>
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Capitolo ok</strong> quando lo script gira senza errori — passate al link successivo.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Scegliete un progetto dall’elenco, completate flash e integrazione HA, poi passate agli <a href="/it/domotica/aggiornamenti-ota-esphome/">aggiornamenti OTA</a> quando il nodo è montato.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2>
-<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Prerequisiti?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Python 3.10+ e i capitoli collegati in testa.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Quanto tempo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>30–45 minuti per leggere ed eseguire lo script.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">E dopo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Seguire il link al capitolo successivo in fondo.</p></div></details></div></section>
+<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Cosa serve prima?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESPHome installato, <a href="/it/domotica/flashare-esp32-esphome/">primo flash USB</a> e Home Assistant sulla stessa rete.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Quanto tempo per un progetto?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Da un pomeriggio (sensore temperatura) a un weekend (garage o moduli 230 V con elettricista).</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">ESP32 o Zigbee?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESP32 per personalizzare e imparare; Zigbee per sensori a pila pronti — vedi la sezione sopra.</p></div></details></div></section>
 

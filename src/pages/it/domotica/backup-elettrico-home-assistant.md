@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "Backup elettrico per Home Assistant: UPS o power station"
 description: "Tenere Home Assistant, router e Zigbee accesi in black-out: calcolo dell’autonomia, UPS o power station, NUT, alert e spegnimento sicuro del sistema."
-updated: "24 ottobre 2026"
+updated: "19 dicembre 2026"
 ---
 
 <section class="gt-answer">
@@ -21,7 +21,7 @@ Punto spesso dimenticato: la **mesh Zigbee** dipende da prese/lampade a rete —
 
 - Misurare i watt del « cuore » domotico  
 - Calcolare autonomia o capacità Wh necessaria  
-- Bascule secteur→batterie compatibile  
+- Commutazione rete → batteria compatibile con il carico  
 - Notifiche e `hassio.host_shutdown` sotto soglia
 
 ## Cosa tenere acceso
@@ -82,7 +82,7 @@ Il **router** pesa spesso più del server HA. Togliete dalla presa di backup tut
 <td data-label="Power station"><span class="td-val">riserva grande, anche portatile</span></td>
 </tr>
 <tr>
-<td><span class="td-val">Bascule</span></td>
+<td><span class="td-val">Commutazione rete/batteria</span></td>
 <td data-label="UPS"><span class="td-val">progettata per UPS</span></td>
 <td data-label="Power station"><span class="td-val">solo se funzione <strong>UPS/EPS</strong> in scheda</span></td>
 </tr>
@@ -135,7 +135,7 @@ Vedi [installare HA](/it/domotica/installare-home-assistant-raspberry-pi-5/), [C
 <p>Senza misura, le etichette ingannano. Testate uno stacco breve con NUT attivo e arrestate HA prima che la batteria sia vuota per salvare la microSD.</p>
 </section>
 
-## FAQ
+## Domande frequenti
 
 ### UPS o power station per Home Assistant?
 

@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/ItPost.astro
 title: "Glossario domotica: termini essenziali"
-description: "Glossario domotica: hub, Zigbee, Matter, MQTT, ESPHome, automazione — definizioni brevi con esempi e FAQ per principianti."
+description: "Glossario domotica: hub, Zigbee, Matter, MQTT, ESPHome, automazione — definizioni brevi con esempi e domande frequenti per principianti."
 updated: "30 ottobre 2026"
 faqSchema:
   - question: "Box, hub e gateway sono la stessa cosa?"
@@ -291,4 +291,4 @@ Nella [scelta del box](/it/domotica/quale-box-domotica-per-principianti/), nei [
 
 *Autore: Emmanuel Sauvage. Questo glossario spiega le parole per iniziare; per i dettagli tecnici completi, fanno fede le specifiche degli enti di normazione (CSA, Thread Group, Z-Wave Alliance) e le documentazioni dei produttori.*
 
-<aside class="rx-follow"><h3>Resta sul tema</h3><p>Percorso principiante domotica e guide Home Assistant su Robot Éducatif.</p></aside>
+**Da leggere anche:** [Come iniziare in domotica](/it/domotica/come-iniziare/) · [Protocolli Zigbee, Wi‑Fi, Matter](/it/domotica/protocolli-domotica-zigbee-wifi-thread-matter/) · [Prime automazioni](/it/domotica/prime-automazioni-domotica/).

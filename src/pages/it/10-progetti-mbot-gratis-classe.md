@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "10 progetti mBot gratis per la classe (schede PDF + soluzioni)"
 description: "10 attività mBot progressive per primaria e inizio secondaria: durata, competenze e sfida per ogni sessione, schede alunni e soluzioni mBlock in PDF da scaricare gratis."
-updated: "30 ottobre 2026"
+updated: "19 dicembre 2026"
 heroImage: "/images/illustrations/10-projets-mbot-gratuits-classe-faciles.webp"
 faqSchema:
   - question: "Quanto tempo per tutti e 10?"
@@ -13,12 +13,14 @@ faqSchema:
     answer: "Sì, 100 % gratis per download e stampa in classe."
 ---
 
+Alcuni link sono di affiliazione. Possiamo ricevere una commissione senza costi extra per te. Verificate prezzo e contenuto della scheda il giorno dell'ordine.
 
-**Makeblock mBot** — circa 8–12 anni · blocchi Scratch e Arduino · montaggio circa 15 minuti · ideale per la classe. [Amazon.it](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21)
 
-> **Glossario**: **Live** = anteprima collegata al PC; **Carica** = programma scritto nella memoria del robot.
+<strong>Makeblock mBot</strong> — circa 8–12 anni · blocchi Scratch e Arduino · montaggio circa 15 minuti · ideale per la classe. [Amazon.it](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21)
 
-Stai preparando una sequenza di robotica e cerchi **attività mBot pronte all’uso**? Ecco **10 progetti gratuiti e progressivi**, dal primissimo programma (far avanzare il robot) alle sfide con sensori (radar di retromarcia, seguilinea, rilevatore di intrusione). Ogni progetto indica **durata**, **competenze** e una **sfida** per i gruppi più veloci.
+> <strong>Glossario</strong>: <strong>Live</strong> = anteprima collegata al PC; <strong>Carica</strong> = programma scritto nella memoria del robot.
+
+Stai preparando una sequenza di robotica e cerchi <strong>attività mBot pronte all’uso</strong>? Ecco <strong>10 progetti gratuiti e progressivi</strong>, dal primissimo programma (far avanzare il robot) alle sfide con sensori (radar di retromarcia, seguilinea, rilevatore di intrusione). Ogni progetto indica <strong>durata</strong>, <strong>competenze</strong> e una <strong>sfida</strong> per i gruppi più veloci.
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
@@ -37,11 +39,11 @@ Stai preparando una sequenza di robotica e cerchi **attività mBot pronte all’
 </section>
 
 
-Le schede alunni e le soluzioni sono **scaricabili in PDF**, pronte da stampare o proiettare.
+Le schede alunni e le soluzioni sono <strong>scaricabili in PDF</strong>, pronte da stampare o proiettare.
 
 ## Sicurezza batterie in classe
 
-Usa pile **AA** o batterie ufficiali Makeblock. Le **LiPo** (litio-polimero) richiedono caricabatterie dedicato, supervisione adulta e niente gonfiaggio/danni — non lasciare in carica senza controllo.
+Usa pile <strong>AA</strong> o batterie ufficiali Makeblock. Le <strong>LiPo</strong> (litio-polimero) richiedono caricabatterie dedicato, supervisione adulta e niente gonfiaggio/danni — non lasciare in carica senza controllo.
 
 ## In sintesi
 
@@ -76,14 +78,14 @@ Prima della prima sessione, installa mBlock sui computer ([guida di installazion
 
 ## Perché questi 10 progetti?
 
-Le attività si rivolgono soprattutto ad alunni di **8–12 anni** (**scuola primaria** italiana e inizio **secondaria di I grado**). Seguono una **progressione**: ogni progetto introduce **una nuova nozione** riusando le precedenti, così puoi costruire una sequenza di 4–6 sessioni senza reinventare tutto.
+Le attività si rivolgono soprattutto ad alunni di <strong>8–12 anni</strong> (<strong>scuola primaria</strong> italiana e inizio <strong>secondaria di I grado</strong>). Seguono una <strong>progressione</strong>: ogni progetto introduce <strong>una nuova nozione</strong> riusando le precedenti, così puoi costruire una sequenza di 4–6 sessioni senza reinventare tutto.
 
 ### Legami con i programmi
 
-La sequenza copre ciò che si attende nell’avvio alla programmazione e in tecnologia: scrivere una **sequenza di istruzioni**, usare un **ciclo**, una **condizione** e dei **sensori**, poi **testare e correggere** il programma. I progetti 4 e 8 si prestano bene a un collegamento con matematica e scienze (misure, velocità, prove successive).
+La sequenza copre ciò che si attende nell’avvio alla programmazione e in tecnologia: scrivere una <strong>sequenza di istruzioni</strong>, usare un <strong>ciclo</strong>, una <strong>condizione</strong> e dei <strong>sensori</strong>, poi <strong>testare e correggere</strong> il programma. I progetti 4 e 8 si prestano bene a un collegamento con matematica e scienze (misure, velocità, prove successive).
 
-**Materiale necessario**:
-- Un robot **mBot** per gruppo (1–3 alunni)
+<strong>Materiale necessario</strong>:
+- Un robot <strong>mBot</strong> per gruppo (1–3 alunni)
 - Un computer con [mBlock 5 installato](/it/installare-mblock-5-windows/)
 - Il cavo USB in dotazione
 - Batterie ricaricabili (consigliato)
@@ -96,13 +98,13 @@ Non hai ancora i robot? Parti dal hub italiano [miglior robot programmabile per 
 
 ### Progetto 1: Far avanzare il robot
 
-**Livello**: principiante · **Durata**: 15–20 min · **Prerequisiti**: mBlock installato, mBot montato · **Materiale**: mBot, USB, 4× AA o LiPo
+<strong>Livello</strong>: principiante · <strong>Durata</strong>: 15–20 min · <strong>Prerequisiti</strong>: mBlock installato, mBot montato · <strong>Materiale</strong>: mBot, USB, 4× AA o LiPo
 
-**Obiettivo**: Capire i blocchi base dei motori  
-**Competenze**: Primo programma, caricamento USB  
-**Risultato atteso**: il robot avanza/indietreggia su comando caricato (non solo modalità Live).  
-**Risoluzione rapida**: robot fermo → modalità **Carica** vs Live; porta USB sbagliata → [primi passi mBlock](/it/primi-passi-mblock-5/).  
-**Guida dettagliata**: [primo programma mBot](/it/primo-programma-mbot/).
+<strong>Obiettivo</strong>: Capire i blocchi base dei motori  
+<strong>Competenze</strong>: Primo programma, caricamento USB  
+<strong>Risultato atteso</strong>: il robot avanza/indietreggia su comando caricato (non solo modalità Live).  
+<strong>Risoluzione rapida</strong>: robot fermo → modalità <strong>Carica</strong> vs Live; porta USB sbagliata → [primi passi mBlock](/it/primi-passi-mblock-5/).  
+<strong>Guida dettagliata</strong>: [primo programma mBot](/it/primo-programma-mbot/).
 
 Gli alunni imparano a:
 - Aprire mBlock e collegare il mBot
@@ -110,13 +112,13 @@ Gli alunni imparano a:
 - Caricare il programma nel robot
 - Osservare la differenza tra modalità Live e caricamento
 
-**Variante**: Fare quadrati o rettangoli aggiungendo le curve.
+<strong>Variante</strong>: Fare quadrati o rettangoli aggiungendo le curve.
 
 ### Progetto 2: Far lampeggiare i LED
 
-**Obiettivo**: Padroneggiare cicli e temporizzazioni  
-**Durata**: 20–25 minuti  
-**Competenze**: Cicli, attendere, LED RGB
+<strong>Obiettivo</strong>: Padroneggiare cicli e temporizzazioni  
+<strong>Durata</strong>: 20–25 minuti  
+<strong>Competenze</strong>: Cicli, attendere, LED RGB
 
 Guida completa: [Far lampeggiare i LED del mBot](/it/attivita-mbot-far-lampeggiare-led/).
 
@@ -126,13 +128,13 @@ Gli alunni scoprono:
 - Le temporizzazioni con «attendere»
 - I colori personalizzati
 
-**Sfida**: Creare un semaforo con le durate corrette.
+<strong>Sfida</strong>: Creare un semaforo con le durate corrette.
 
 ### Progetto 3: Avanzare e poi fermarsi
 
-**Obiettivo**: Sequenziare azioni nel tempo  
-**Durata**: 15–20 minuti  
-**Competenze**: Sequenze, arresto dei motori
+<strong>Obiettivo</strong>: Sequenziare azioni nel tempo  
+<strong>Durata</strong>: 15–20 minuti  
+<strong>Competenze</strong>: Sequenze, arresto dei motori
 
 Programma semplice ma essenziale:
 1. Avanzare per 2 secondi
@@ -140,26 +142,26 @@ Programma semplice ma essenziale:
 3. Indietreggiare per 1 secondo
 4. Fermarsi
 
-**Trappola didattica**: Molti dimenticano il blocco «ferma i motori» e il robot continua all’infinito.
+<strong>Trappola didattica</strong>: Molti dimenticano il blocco «ferma i motori» e il robot continua all’infinito.
 
 ### Progetto 4: Percorso cronometrato
 
-**Obiettivo**: Regolare velocità e tempo per raggiungere un traguardo  
-**Durata**: 30–40 minuti  
-**Competenze**: Velocità dei motori, misure, precisione
+<strong>Obiettivo</strong>: Regolare velocità e tempo per raggiungere un traguardo  
+<strong>Durata</strong>: 30–40 minuti  
+<strong>Competenze</strong>: Velocità dei motori, misure, precisione
 
 Traccia a terra una linea d’arrivo a 1 metro. Gli alunni devono:
 - Programmare il mBot perché si fermi esattamente sulla linea
 - Provare diverse velocità e durate
 - Annotare i risultati in una tabella
 
-**Apprendimento**: Collegamento tra fisica e programmazione, prova ed errore.
+<strong>Apprendimento</strong>: Collegamento tra fisica e programmazione, prova ed errore.
 
 ### Progetto 5: Rilevamento ostacolo di base
 
-**Obiettivo**: Scoprire il sensore a ultrasuoni  
-**Durata**: 25–30 minuti  
-**Competenze**: Sensore di distanza, condizione SE
+<strong>Obiettivo</strong>: Scoprire il sensore a ultrasuoni  
+<strong>Durata</strong>: 25–30 minuti  
+<strong>Competenze</strong>: Sensore di distanza, condizione SE
 
 Primo programma con sensore:
 ```
@@ -175,9 +177,9 @@ Articolo completo: [Misurare le distanze con il sensore a ultrasuoni](/it/attivi
 
 ### Progetto 6: Radar di retromarcia
 
-**Obiettivo**: Usare le condizioni per adattare il comportamento  
-**Durata**: 30–35 minuti  
-**Competenze**: Condizioni multiple, LED come indicatore
+<strong>Obiettivo</strong>: Usare le condizioni per adattare il comportamento  
+<strong>Durata</strong>: 30–35 minuti  
+<strong>Competenze</strong>: Condizioni multiple, LED come indicatore
 
 Programma ispirato alle auto:
 - Distanza > 30 cm: LED verdi, avanzare
@@ -188,9 +190,9 @@ Vedi la serie: [Sensore ultrasuoni mBot — radar di retromarcia](/serie-capteur
 
 ### Progetto 7: Evitamento ostacolo intelligente
 
-**Obiettivo**: Creare un comportamento autonomo  
-**Durata**: 35–40 minuti  
-**Competenze**: Logica, catena di azioni
+<strong>Obiettivo</strong>: Creare un comportamento autonomo  
+<strong>Durata</strong>: 35–40 minuti  
+<strong>Competenze</strong>: Logica, catena di azioni
 
 Il robot deve:
 1. Avanzare controllando la distanza
@@ -199,13 +201,13 @@ Il robot deve:
 4. Girare a destra
 5. Riprendere l’avanzata
 
-**Sfida avanzata**: Aggiungere una curva casuale (sinistra o destra) per variare i percorsi.
+<strong>Sfida avanzata</strong>: Aggiungere una curva casuale (sinistra o destra) per variare i percorsi.
 
 ### Progetto 8: Seguilinea di base
 
-**Obiettivo**: Capire il sensore di linea  
-**Durata**: 35–45 minuti  
-**Competenze**: Sensore di seguito linea, correzioni in tempo reale
+<strong>Obiettivo</strong>: Capire il sensore di linea  
+<strong>Durata</strong>: 35–45 minuti  
+<strong>Competenze</strong>: Sensore di seguito linea, correzioni in tempo reale
 
 Programma di base:
 ```
@@ -218,26 +220,26 @@ Ripeti per sempre
     avanza diritto
 ```
 
-**Materiale aggiuntivo**: Nastro adesivo nero su fondo bianco (o stampa una pista).
+<strong>Materiale aggiuntivo</strong>: Nastro adesivo nero su fondo bianco (o stampa una pista).
 
 ### Progetto 9: Mostrare un messaggio scorrevole
 
-**Obiettivo**: Usare lo schermo della matrice LED (se presente)  
-**Durata**: 20–25 minuti  
-**Competenze**: Display, testo scorrevole
+<strong>Obiettivo</strong>: Usare lo schermo della matrice LED (se presente)  
+<strong>Durata</strong>: 20–25 minuti  
+<strong>Competenze</strong>: Display, testo scorrevole
 
 Gli alunni programmano il mBot per:
 - Mostrare «CIAO» che scorre
 - Mostrare la distanza misurata in tempo reale
 - Creare animazioni semplici (cuore, smile)
 
-**Nota**: Serve un mBot con matrice LED (o pannello aggiuntivo).
+<strong>Nota</strong>: Serve un mBot con matrice LED (o pannello aggiuntivo).
 
 ### Progetto 10: Rilevatore di intrusione
 
-**Obiettivo**: Progetto finale che combina più sensori  
-**Durata**: 45–60 minuti  
-**Competenze**: Integrazione, più sensori, cicli, suoni
+<strong>Obiettivo</strong>: Progetto finale che combina più sensori  
+<strong>Durata</strong>: 45–60 minuti  
+<strong>Competenze</strong>: Integrazione, più sensori, cicli, suoni
 
 Il robot resta fermo e sorveglia:
 - Se qualcuno passa davanti (ultrasuoni < 20 cm)
@@ -250,10 +252,10 @@ Articolo completo: [Rilevatore di intrusione con mBot](/it/attivita-mbot-rilevat
 
 ### Organizzazione delle sessioni
 
-- **Gruppi di 2–3 alunni** per robot (favorisce la collaborazione)
-- Inizia **sempre con una dimostrazione** rapida
-- Lascia **10 minuti di prova libera** dopo ogni progetto
-- Prevedi **sfide bonus** per i più veloci
+- <strong>Gruppi di 2–3 alunni</strong> per robot (favorisce la collaborazione)
+- Inizia <strong>sempre con una dimostrazione</strong> rapida
+- Lascia <strong>10 minuti di prova libera</strong> dopo ogni progetto
+- Prevedi <strong>sfide bonus</strong> per i più veloci
 
 ### Gestione degli errori comuni
 
@@ -267,18 +269,18 @@ Articolo completo: [Rilevatore di intrusione con mBot](/it/attivita-mbot-rilevat
 ### Valutazione
 
 Piuttosto che un voto, privilegia:
-- Un **diario di bordo** con le scoperte
-- **Foto o video** dei robot in azione
-- Una **presentazione finale** di un progetto personalizzato
+- Un <strong>diario di bordo</strong> con le scoperte
+- <strong>Foto o video</strong> dei robot in azione
+- Una <strong>presentazione finale</strong> di un progetto personalizzato
 
 ## Andare oltre dopo i 10 progetti
 
 Una volta consolidate le basi, proponi:
 
-1. **Progetti liberi**: gli alunni scelgono la sfida (robot pulitore, fattorino, ballerino…)
-2. **Competizioni**: gara di velocità, labirinto, precisione
-3. **Estensioni**: [accessori mBot](/it/accessori-mbot-da-dove-iniziare/) (braccio, sensori aggiuntivi)
-4. **Programmazione avanzata**: passaggio ad [Arduino C](/it/arduino-c/) per i più motivati
+1. <strong>Progetti liberi</strong>: gli alunni scelgono la sfida (robot pulitore, fattorino, ballerino…)
+2. <strong>Competizioni</strong>: gara di velocità, labirinto, precisione
+3. <strong>Estensioni</strong>: [accessori mBot](/it/accessori-mbot-da-dove-iniziare/) (braccio, sensori aggiuntivi)
+4. <strong>Programmazione avanzata</strong>: passaggio ad [Arduino C](/it/arduino-c/) per i più motivati
 
 ### Per approfondire
 
@@ -287,7 +289,12 @@ Una volta consolidate le basi, proponi:
 - Confronto con Scratch: [mBlock o Scratch?](/it/mblock-vs-scratch/)
 - A casa: [miglior robot programmabile per bambini](/it/miglior-robot-programmabile-per-bambini/), per età
 
-**Da leggere anche**: [miglior robot programmabile](/it/miglior-robot-programmabile-per-bambini/) · [guida scuola (FR)](/robot-pedagogique-ecole/)
+<strong>Da leggere anche</strong>: [miglior robot programmabile](/it/miglior-robot-programmabile-per-bambini/) · [guida scuola (FR)](/robot-pedagogique-ecole/)
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Parti dal progetto 1 e segui la tabella in ordine.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Prima seduta: collegate in USB, caricate un esempio ufficiale Makeblock e solo dopo provate il Bluetooth.</p>
+</section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Quanto tempo per tutti e 10?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Tra 4 e 6 sessioni da 45 min; almeno 2 per i primi 3 progetti.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Un mBot per alunno?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — 1 mBot ogni 2–3 alunni; per 24 alunni bastano circa 8 robot.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">I PDF sono gratuiti?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sì, 100 % gratis per download e stampa in classe.</p></div></details></div></section>
+
+<p><strong>Consiglio pratico:</strong> Prima seduta: collegate in USB, caricate un esempio ufficiale Makeblock e solo dopo provate il Bluetooth.</p>

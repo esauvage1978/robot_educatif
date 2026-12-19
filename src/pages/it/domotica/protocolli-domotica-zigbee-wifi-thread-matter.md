@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "Zigbee, Wi-Fi, Thread o Matter: quale protocollo scegliere?"
 description: "Protocolli domotici spiegati in modo semplice: frequenze, mesh, gateway, consumi e compatibilità con Home Assistant, con una tabella e consigli per l’Italia."
-updated: "4 dicembre 2026"
+updated: "19 dicembre 2026"
 ---
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
@@ -27,12 +27,12 @@ updated: "4 dicembre 2026"
 </div>
 <div class="cmp-foot"><span class="price"><b>~20–45 €</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-it-93c0ac1f3b/" rel="sponsored nofollow noopener" target="_blank">Amazon.it</a></div>
 </article></div></div>
-<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
-<details class="gt-fold gt-fold--faq"><summary>Zigbee gateway?</summary><p>USB coordinator — compare sticks in our buying guide.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Matter vs Zigbee?</summary><p>Matter is an app layer; Zigbee catalog remains larger for sensors.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Hub matrix?</summary><p><a href="/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/">Interactive matrix</a>.</p></details>
+<section class="gt-faq"><h2 id="gt-faq-title">Domande frequenti</h2>
+<details class="gt-fold gt-fold--faq"><summary>Serve un gateway Zigbee?</summary><p>Con Home Assistant su PC o Pi: coordinatore USB (dongle) — vedi la <a href="/it/domotica/miglior-chiavetta-zigbee-home-assistant/">guida alle chiavette</a>.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Matter o Zigbee?</summary><p>Matter è il livello applicativo; il catalogo sensori Zigbee resta più ampio nel 2026.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Matrice hub?</summary><p><a href="/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/">Matrice interattiva HA / Homey / Matter</a>.</p></details>
 </section>
-<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusion</h2><p>Local HA → Zigbee first; multi-voice assistants → Matter devices.</p></section>
+<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><p>Home Assistant locale → Zigbee per i sensori; voce multi-ecosistema → dispositivi Matter quando la scheda prodotto è chiara.</p></section>
 
 
 Alcuni link sono di affiliazione (`/go/`): possono generare una commissione senza costi aggiuntivi.

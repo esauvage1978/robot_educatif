@@ -15,20 +15,20 @@ faqSchema:
 
 <section class="gt-answer"><div class="gt-answer__body"><h2 id="risposta-in-30-secondi">La risposta in 30 secondi</h2><p><strong>Capitolo 1/6</strong>: tabellone <strong>6×7</strong>, costanti <code>VIDE</code>/<code>J1</code>/<code>J2</code>, <code>nouvelle_grille()</code> e <code>grille_pleine()</code> — scaricate <code>puissance4_chapitre_01.py</code>.</p></div><figure class="gt-answer__media"><img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="Output cap. 1" width="920" height="520" loading="eager" decoding="async" /></figure></section>
 
-Alcuni link sono affiliati. **Amazon.it** è il negozio predefinito. Controlla il prezzo del giorno — non inventiamo importi.
+Alcuni link sono affiliati. <strong>Amazon.it</strong> è il negozio predefinito. Controlla il prezzo del giorno — non inventiamo importi.
 
-**In sintesi (ottobre 2026)** — Poni le **basi** del **Forza 4** in **Python 3**: **griglia 6×7** come **lista di liste**, **costanti** (`VIDE`, `J1`, `J2`) e **`grille_pleine`** per un futuro **pareggio**. Nessuna grafica ancora: lavori nel **terminale** (finestra testo con `python file.py`). Scarica **`puissance4_chapitre_01.py`**; poi [capitolo 2 — visualizzazione e gravità](/python-puissance-4-2-affichage-gravite/).
+<strong>In sintesi (ottobre 2026)</strong> — Poni le <strong>basi</strong> del <strong>Forza 4</strong> in <strong>Python 3</strong>: <strong>griglia 6×7</strong> come <strong>lista di liste</strong>, <strong>costanti</strong> (`VIDE`, `J1`, `J2`) e <strong>`grille_pleine`</strong> per un futuro <strong>pareggio</strong>. Nessuna grafica ancora: lavori nel <strong>terminale</strong> (finestra testo con `python file.py`). Scarica <strong>`puissance4_chapitre_01.py`</strong>; poi [capitolo 2 — visualizzazione e gravità](/python-puissance-4-2-affichage-gravite/).
 
-**Serie Forza 4 (6 parti)** — [Hub](/programmation/puissance-4/) · **1 — griglia (questa pagina)** · [2](/python-puissance-4-2-affichage-gravite/) · [3](/python-puissance-4-3-coup-alternance/) · [4](/python-puissance-4-4-quatre-alignes/) · [5](/python-puissance-4-5-match-nul/) · [6 — gioco completo](/it/python-forza-4-6-gioco-completo/)
+<strong>Serie Forza 4 (6 parti)</strong> — [Hub](/programmation/puissance-4/) · <strong>1 — griglia (questa pagina)</strong> · [2](/python-puissance-4-2-affichage-gravite/) · [3](/python-puissance-4-3-coup-alternance/) · [4](/python-puissance-4-4-quatre-alignes/) · [5](/python-puissance-4-5-match-nul/) · [6 — gioco completo](/it/python-forza-4-6-gioco-completo/)
 
 | Voce | Dettaglio |
 | --- | --- |
-| **Obiettivo** | Costanti, `nouvelle_grille()`, `grille_pleine()` |
-| **Livello** | Principiante (dopo liste e basi Python) |
-| **Tempo** | 30–45 min |
-| **Materiale** | PC con **Python 3** |
-| **Prerequisiti** | [Percorso Python](/programmation/python/), [liste e stringhe](/python-listes-et-chaines/), [if/else](/it/python-condizioni-if-else/) |
-| **Risultato** | Script che crea griglia, demo colonna, « non piena » |
+| <strong>Obiettivo</strong> | Costanti, `nouvelle_grille()`, `grille_pleine()` |
+| <strong>Livello</strong> | Principiante (dopo liste e basi Python) |
+| <strong>Tempo</strong> | 30–45 min |
+| <strong>Materiale</strong> | PC con <strong>Python 3</strong> |
+| <strong>Prerequisiti</strong> | [Percorso Python](/programmation/python/), [liste e stringhe](/python-listes-et-chaines/), [if/else](/it/python-condizioni-if-else/) |
+| <strong>Risultato</strong> | Script che crea griglia, demo colonna, « non piena » |
 
 <figure class="article-figure">
   <img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="Terminale: output di puissance4_chapitre_01.py, griglia creata, riga inferiore con valori 1." width="920" height="520" loading="eager" decoding="async" />
@@ -37,13 +37,13 @@ Alcuni link sono affiliati. **Amazon.it** è il negozio predefinito. Controlla i
 
 ## Il gioco che stai programmando
 
-**Forza 4** (Connect Four / **Puissance 4**): gettoni in **colonne**, **gravità**, **quattro in fila** per vincere; tabellone pieno senza vincitore = **pareggio**.
+<strong>Forza 4</strong> (Connect Four / <strong>Puissance 4</strong>): gettoni in <strong>colonne</strong>, <strong>gravità</strong>, <strong>quattro in fila</strong> per vincere; tabellone pieno senza vincitore = <strong>pareggio</strong>.
 
-Questo capitolo prepara solo la **struttura dati** (i capitoli 2–6 la estendono). Dal [mini-gioco terminale](/it/python-mini-gioco-terminale/) conosci già la console; qui aggiungi una **griglia 2D**.
+Questo capitolo prepara solo la <strong>struttura dati</strong> (i capitoli 2–6 la estendono). Dal [mini-gioco terminale](/it/python-mini-gioco-terminale/) conosci già la console; qui aggiungi una <strong>griglia 2D</strong>.
 
 ## Avviare il terminale
 
-Windows: PowerShell, eventualmente `py`. Mac/Linux: `python3`. **VS Code** / **Thonny**: terminale integrato.
+Windows: PowerShell, eventualmente `py`. Mac/Linux: `python3`. <strong>VS Code</strong> / <strong>Thonny</strong>: terminale integrato.
 
 ## 1. Dimensioni e simboli
 
@@ -54,7 +54,7 @@ Windows: PowerShell, eventualmente `py`. Mac/Linux: `python3`. **VS Code** / **T
 | `VIDE` | 0 | vuoto |
 | `J1` / `J2` | 1 / 2 | giocatore 1 (X) / 2 (O) |
 
-Riga **0** = **alto**, **5** = **basso**. Colonna **0** a sinistra. Demo: `col_demo = 3`.
+Riga <strong>0</strong> = <strong>alto</strong>, <strong>5</strong> = <strong>basso</strong>. Colonna <strong>0</strong> a sinistra. Demo: `col_demo = 3`.
 
 ## 2. `nouvelle_grille()`
 
@@ -76,7 +76,7 @@ Usata al [capitolo 5](/python-puissance-4-5-match-nul/).
 
 ## 4. Script completo
 
-Uguale a **[puissance4_chapitre_01.py](/downloads/puissance4/puissance4_chapitre_01.py)** (nomi funzione in francese per tutta la serie).
+Uguale a <strong>[puissance4_chapitre_01.py](/downloads/puissance4/puissance4_chapitre_01.py)</strong> (nomi funzione in francese per tutta la serie).
 
 ```python
 #!/usr/bin/env python3
@@ -120,21 +120,23 @@ Nessun traceback; messaggi come nello screenshot.
 
 ## 7. Esercizi
 
-1. `len(g)` e `len(g[0])` → **6** e **7**.  
-2. `grille_pleine(nouvelle_grille())` → **False**.  
-3. Due `J2` in colonna 0 dal basso → `g[5][0]` e `g[4][0]` valgono **2**.
+1. `len(g)` e `len(g[0])` → <strong>6</strong> e <strong>7</strong>.  
+2. `grille_pleine(nouvelle_grille())` → <strong>False</strong>.  
+3. Due `J2` in colonna 0 dal basso → `g[5][0]` e `g[4][0]` valgono <strong>2</strong>.
 
 Altre serie: [impiccato](/programmation/pendu/), [battaglia navale](/programmation/bataille-navale/), [capitolo 6](/it/python-forza-4-6-gioco-completo/).
 
 ## Download
 
-**[puissance4_chapitre_01.py](/downloads/puissance4/puissance4_chapitre_01.py)**
+<strong>[puissance4_chapitre_01.py](/downloads/puissance4/puissance4_chapitre_01.py)</strong>
 
 ## Prossimo passo
 
 [Capitolo 2 — visualizzazione e gravità](/python-puissance-4-2-affichage-gravite/)
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><p>Non passate al cap. 2 finché griglia e <code>grille_pleine</code> sono chiari.</p></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><p>Non passate al cap. 2 finché griglia e <code>grille_pleine</code> sono chiari.</p>
+<p><strong>Consiglio pratico:</strong> Eseguite lo script da terminale nella cartella del capitolo; gli errori di indentazione sono quasi sempre spazi misti a tab.</p>
+</section>
 <section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2><details class="gt-fold gt-fold--faq"><summary>Griglia 6×7?</summary><p>Standard Forza 4.</p></details><details class="gt-fold gt-fold--faq"><summary>VIDE/J1/J2?</summary><p>Costanti per celle e giocatori.</p></details><details class="gt-fold gt-fold--faq"><summary>Verifica?</summary><p><code>python puissance4_chapitre_01.py</code></p></details></section>
 <section class="gt-readalso" aria-labelledby="gt-readalso-title"><h2 id="gt-readalso-title">Da leggere anche</h2><ul class="gt-readalso__grid"><li><a class="gt-readalso__card" href="/python-puissance-4-2-affichage-gravite/"><img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Cap. 2</h3></a></li><li><a class="gt-readalso__card" href="/it/python-forza-4-6-gioco-completo/"><img src="/images/lot10/puissance4-ch6-terminal-session.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Cap. 6</h3></a></li><li><a class="gt-readalso__card" href="/it/python-condizioni-if-else/"><img src="/images/lot2/python-plus-ou-moins-terminal.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>if/else</h3></a></li></ul></section>
 

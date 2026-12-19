@@ -3,7 +3,7 @@ layout: ../../../layouts/ItPost.astro
 title: "Miglior chiavetta Zigbee per Home Assistant (2026): confronto"
 description: "SONOFF ZBDongle-E, Home Assistant Connect ZBT-2, SONOFF Dongle Lite MG21 o ConBee II? Chip, supporto Thread e compatibilità con ZHA e Zigbee2MQTT a confronto."
 heroImage: "/images/products/sonoff-zbdongle-e.webp"
-updated: "24 ottobre 2026"
+updated: "19 dicembre 2026"
 schemaUpdated: "2026-11-17"
 faqSchema:
   - question: "Quale chiavetta Zigbee per Home Assistant?"
@@ -36,7 +36,7 @@ Per comandare dispositivi Zigbee da **Home Assistant** serve un **coordinatore Z
 </section>
 
 <div class="article-toc" role="navigation" aria-label="TOC">
-<p class="article-toc-title">Contenuto</p><ul><li><a href="#tabella">Tabella</a></li><li><a href="#faq">FAQ</a></li></ul>
+<p class="article-toc-title">Contenuto</p><ul><li><a href="#tabella">Tabella</a></li><li><a href="#faq">Domande frequenti</a></li></ul>
 </div>
 
 ## 1. Tabella di confronto
@@ -149,7 +149,7 @@ L'hardware SONOFF e Home Assistant è venduto da rivenditori ufficiali e dai gra
 
 Cercate una centralina? Vedete [Home Assistant Green vs Raspberry Pi 5](/it/domotica/home-assistant-green-vs-raspberry-pi-5/).
 
-<h2 id="faq">FAQ</h2>
+<h2 id="faq">Domande frequenti</h2>
 
 ### Qual è la miglior chiavetta Zigbee per Home Assistant?
 Per la maggioranza **SONOFF ZBDongle-E**. Per Thread e supporto Nabu Casa, **ZBT-2**.

@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Robot programmabile a 4 anni: guida 2026"
 description: "A 4 anni: robot senza schermo con pulsanti grandi o carte. Code & Go, Tale-Bot Pro o Bee-Bot secondo il profilo del bambino."
-updated: "18 dicembre 2026"
+updated: "19 dicembre 2026"
 heroImage: "/images/illustrations/robot-enfant-4-ans.webp"
 faqSchema:
   - question: "Serve il tablet a 4 anni?"
@@ -13,7 +13,8 @@ faqSchema:
     answer: "Quasi mai. Tenete AA o AAA pronte prima di aprire."
 ---
 
-Alcuni link sono affiliati. Possiamo ricevere una commissione senza costi extra per te. I prezzi sotto provengono da un rilevamento datato su Amazon — verifica sempre prezzo del giorno, kit esatto e spedizione sullo shop.
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
+
 
 <section class="gt-answer">
 <div class="gt-answer__body">
@@ -105,6 +106,7 @@ Robot «serio» con app a 4 anni — l’app diventa compito degli adulti. Kit c
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
 <p><strong>Il nostro consiglio:</strong> Labirinto in casa → Code &amp; Go. Storie e carte → Tale-Bot Pro. Griglia robusta → Bee-Bot. Tutto senza schermo.</p>
+<p><strong>Consiglio pratico:</strong> Ordinate pile o ricaricabili prima del regalo: un robot fermo il primo giorno finisce in un cassetto.</p>
 </section>
 
 <section class="gt-faq">

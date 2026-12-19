@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Attività mBot: misurare le distanze (sensore a ultrasuoni)"
 description: "Tutorial mBlock per principianti: sensore a ultrasuoni del mBot in Live, distanza sulla matrice LED con blocchi unisci. Upload, controlli e risoluzione problemi."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
   - question: "Come leggo la distanza del sensore a ultrasuoni del mBot in mBlock?"
@@ -36,12 +36,12 @@ Alcuni link di questa pagina sono link di affiliazione (Amazon.it). Su acquisti 
 </article></div></div>
 </section>
 
-Questa attività in **due tempi** guida a:
+Questa attività in <strong>due tempi</strong> guida a:
 
-1. **Leggere la distanza** del **sensore a ultrasuoni** dell'<a href="/go/az-it-2b788b17eb/" rel="sponsored nofollow noopener" class="affiliate-link">mBot Makeblock</a> e vederla **sul computer** (variabile + **Live**);
-2. **Visualizzare la distanza sulla matrice LED** **senza cavo** (programma **integrato sul robot**), gestendo **numero → testo**.
+1. <strong>Leggere la distanza</strong> del <strong>sensore a ultrasuoni</strong> dell'<a href="/go/az-it-2b788b17eb/" rel="sponsored nofollow noopener" class="affiliate-link">mBot Makeblock</a> e vederla <strong>sul computer</strong> (variabile + <strong>Live</strong>);
+2. <strong>Visualizzare la distanza sulla matrice LED</strong> <strong>senza cavo</strong> (programma <strong>integrato sul robot</strong>), gestendo <strong>numero → testo</strong>.
 
-Le etichette dei blocchi possono variare; la **sequenza logica** resta la stessa.
+Le etichette dei blocchi possono variare; la <strong>sequenza logica</strong> resta la stessa.
 
 <figure class="article-figure">
   <img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="mBot Makeblock visto di fronte: sensore a ultrasuoni e matrice LED sulla scheda mCore." width="960" height="540" loading="eager" decoding="async" />
@@ -64,18 +64,18 @@ Le etichette dei blocchi possono variare; la **sequenza logica** resta la stessa
 
 | Criterio | Dettaglio |
 | --- | --- |
-| **Difficoltà** | Principiante (variabili, sensore); parte C opzionale: intermedio |
-| **Durata** | Circa 45–75 minuti |
-| **Materiale** | mBot carico, PC, cavo USB (Bluetooth opzionale) |
-| **Software** | <a href="/it/installare-mblock-5-windows/">mBlock 5</a>, <a href="/it/installare-blocchi-mbot/">blocchi mBot</a> |
-| **Risultato** | cm sul PC, poi circa **`42 cm`** sulla matrice |
+| <strong>Difficoltà</strong> | Principiante (variabili, sensore); parte C opzionale: intermedio |
+| <strong>Durata</strong> | Circa 45–75 minuti |
+| <strong>Materiale</strong> | mBot carico, PC, cavo USB (Bluetooth opzionale) |
+| <strong>Software</strong> | <a href="/it/installare-mblock-5-windows/">mBlock 5</a>, <a href="/it/installare-blocchi-mbot/">blocchi mBot</a> |
+| <strong>Risultato</strong> | cm sul PC, poi circa <strong>`42 cm`</strong> sulla matrice |
 
 <aside class="article-callout" role="note">
 <p><strong>In classe</strong></p>
 <p>In una lezione: <strong>misura reale</strong>, feedback su mBlock, poi lo stesso principio con un <strong>programma autonomo sul robot</strong> — sensore, variabile, tipi di dati, programma senza PC.</p>
 </aside>
 
-> **Video** — dimostrazione (audio in francese): [YouTube](https://www.youtube.com/watch?v=1smaSvnB7Aw). Attiva i **sottotitoli automatici** in italiano se disponibili.
+> <strong>Video</strong> — dimostrazione (audio in francese): [YouTube](https://www.youtube.com/watch?v=1smaSvnB7Aw). Attiva i <strong>sottotitoli automatici</strong> in italiano se disponibili.
 
 ## Materiale e software
 
@@ -86,28 +86,28 @@ Le etichette dei blocchi possono variare; la **sequenza logica** resta la stessa
 - [Robot educativo mBot](/it/mbot-il-mio-primo-robot-educativo/).
 - [mBlock 5](/it/installare-mblock-5-windows/) e [interfaccia](/it/primi-passi-mblock-5/).
 - [Blocchi mBot](/it/installare-blocchi-mbot/).
-- Sapere [caricare un primo programma](/it/primo-programma-mbot/) (**Upload**).
-- [Far scorrere un testo](/it/attivita-mbot-far-scorrere-testo/) sulla matrice (stessa logica per una **stringa**).
+- Sapere [caricare un primo programma](/it/primo-programma-mbot/) (<strong>Upload</strong>).
+- [Far scorrere un testo](/it/attivita-mbot-far-scorrere-testo/) sulla matrice (stessa logica per una <strong>stringa</strong>).
 
 ## 2. Il sensore a ultrasuoni
 
-Misura la **distanza** con onde sonore e tempo di ritorno dopo la riflessione. Sul mBot classico è **davanti**; punta il robot verso l'ostacolo.
+Misura la <strong>distanza</strong> con onde sonore e tempo di ritorno dopo la riflessione. Sul mBot classico è <strong>davanti</strong>; punta il robot verso l'ostacolo.
 
-- **Intervallo usuale**: spesso **circa 3–400 cm** — troppo vicino o lontano, lettura **poco affidabile**.
-- **Usi**: evitamento ostacoli, [rilevatore intrusione](/it/attivita-mbot-rilevatore-intrusione/), gioco « stop » a distanza fissa, ecc.
+- <strong>Intervallo usuale</strong>: spesso <strong>circa 3–400 cm</strong> — troppo vicino o lontano, lettura <strong>poco affidabile</strong>.
+- <strong>Usi</strong>: evitamento ostacoli, [rilevatore intrusione](/it/attivita-mbot-rilevatore-intrusione/), gioco « stop » a distanza fissa, ecc.
 
-Il valore del blocco è in **centimetri (cm)** — verifica l'unità in mBlock.
+Il valore del blocco è in <strong>centimetri (cm)</strong> — verifica l'unità in mBlock.
 
 ## 3. Prima parte: distanza sullo schermo (Live)
 
-**Obiettivo**: **variabile** aggiornata in ciclo, visibile **vicino allo sprite**.
+<strong>Obiettivo</strong>: <strong>variabile</strong> aggiornata in ciclo, visibile <strong>vicino allo sprite</strong>.
 
-1. Crea **variabile** con visualizzazione sulla scena.
-2. Collega mBot (USB o **Bluetooth** — senza fili; vedi [Bluetooth mBlock](/it/mblock-bluetooth-problemi/) se si disconnette) e modalità **Live** — **tempo reale**, senza caricare tutto a ogni clic.
-3. Ciclo **ripeti all'infinito** → lettura ultrasuoni → variabile (blocco « distanza / ultrasuoni » in **mBot** o **Sensori**).
-4. Breve **aspetta** (decine di ms) stabilizza la lettura.
+1. Crea <strong>variabile</strong> con visualizzazione sulla scena.
+2. Collega mBot (USB o <strong>Bluetooth</strong> — senza fili; vedi [Bluetooth mBlock](/it/mblock-bluetooth-problemi/) se si disconnette) e modalità <strong>Live</strong> — <strong>tempo reale</strong>, senza caricare tutto a ogni clic.
+3. Ciclo <strong>ripeti all'infinito</strong> → lettura ultrasuoni → variabile (blocco « distanza / ultrasuoni » in <strong>mBot</strong> o <strong>Sensori</strong>).
+4. Breve <strong>aspetta</strong> (decine di ms) stabilizza la lettura.
 
-Avviando lo script (bandiera verde o pulsante Live), la variabile si aggiorna in **cm** finché l'ostacolo resta nel range valido.
+Avviando lo script (bandiera verde o pulsante Live), la variabile si aggiorna in <strong>cm</strong> finché l'ostacolo resta nel range valido.
 
 <figure class="article-figure">
   <img src="/capture/capteur/mblock-capteur-ultrason-variable-lutin.png" alt="Screenshot mBlock: ciclo con sensore ultrasuoni e variabile." width="960" height="540" loading="lazy" decoding="async" />
@@ -116,11 +116,11 @@ Avviando lo script (bandiera verde o pulsante Live), la variabile si aggiorna in
 
 Progetto esempio: [distance_sans_affichage.mblock](/capture/capteur/distance_sans_affichage.mblock).
 
-**Controllo:** foglio a **40 cm** — valore vicino a **40**. A **42** pronuncia « quarantadue centimetri » — stessa stringa sulla matrice.
+<strong>Controllo:</strong> foglio a <strong>40 cm</strong> — valore vicino a <strong>40</strong>. A <strong>42</strong> pronuncia « quarantadue centimetri » — stessa stringa sulla matrice.
 
 ## 4. Seconda parte: distanza sulla matrice LED
 
-**Obiettivo**: robot **solo** con distanza sulla **matrice LED**, con **scorrimento** se serve — come [far scorrere un testo](/it/attivita-mbot-far-scorrere-testo/).
+<strong>Obiettivo</strong>: robot <strong>solo</strong> con distanza sulla <strong>matrice LED</strong>, con <strong>scorrimento</strong> se serve — come [far scorrere un testo](/it/attivita-mbot-far-scorrere-testo/).
 
 <figure class="article-figure">
   <img src="/capture/activite-mbot-faire-defiler-un-texte/2.1/photo_affichage_hel.webp" alt="Foto: parola sulla matrice LED dell'mBot." width="960" height="540" loading="lazy" decoding="async" />
@@ -129,39 +129,39 @@ Progetto esempio: [distance_sans_affichage.mblock](/capture/capteur/distance_san
 
 ### 4.1 Numero vs testo
 
-Il blocco **scorrimento testo** vuole una **stringa** (testo), es. `"42 cm"`. Il sensore restituisce un **numero**. In Scratch / mBlock serve **unire** testo.
+Il blocco <strong>scorrimento testo</strong> vuole una <strong>stringa</strong> (testo), es. `"42 cm"`. Il sensore restituisce un <strong>numero</strong>. In Scratch / mBlock serve <strong>unire</strong> testo.
 
 ### 4.2 Approccio A — Solo blocchi (consigliato)
 
-Resta nella **palette blocchi** — tab **Arduino** non obbligatoria.
+Resta nella <strong>palette blocchi</strong> — tab <strong>Arduino</strong> non obbligatoria.
 
 1. Leggi distanza in variabile.
-2. **Unisci** / combina: `unisci(distanza, " cm")`.
-3. Stesso blocco **scorrimento** dell'articolo testo.
-4. **Upload** — cavo staccato, display attivo; evento **quando mBot inizia** se proposto.
+2. <strong>Unisci</strong> / combina: `unisci(distanza, " cm")`.
+3. Stesso blocco <strong>scorrimento</strong> dell'articolo testo.
+4. <strong>Upload</strong> — cavo staccato, display attivo; evento <strong>quando mBot inizia</strong> se proposto.
 
-**Criterio di successo:** ~**42 cm** dal muro → **`42 cm`** sulla matrice.
+<strong>Criterio di successo:</strong> ~<strong>42 cm</strong> dal muro → <strong>`42 cm`</strong> sulla matrice.
 
-- **Vantaggio**: tutto in **blocchi** per gli studenti.
-- **Svantaggio**: due procedure se mescoli testo libero e distanza — nominali (`scorri_distanza`, `scorri_messaggio`).
+- <strong>Vantaggio</strong>: tutto in <strong>blocchi</strong> per gli studenti.
+- <strong>Svantaggio</strong>: due procedure se mescoli testo libero e distanza — nominali (`scorri_distanza`, `scorri_messaggio`).
 
 Salva `distanza_matrice.mblock` prima dell'approccio B.
 
 ### 4.3 Approccio B — Codice Arduino / C (opzionale)
 
-Dopo l'approccio A. mBlock **genera** codice; modifica **Arduino C** (tab **Codice** / `</>`).
+Dopo l'approccio A. mBlock <strong>genera</strong> codice; modifica <strong>Arduino C</strong> (tab <strong>Codice</strong> / `</>`).
 
-**Passi tipici**:
+<strong>Passi tipici</strong>:
 
-1. Programma **a blocchi** (ciclo, sensore, scroll).
-2. Vista **codice**, **copia tutto**.
-3. Tab **Arduino**, **incolla**, adatta la chiamata scroll — **numero + unità** in **stringa**.
+1. Programma <strong>a blocchi</strong> (ciclo, sensore, scroll).
+2. Vista <strong>codice</strong>, <strong>copia tutto</strong>.
+3. Tab <strong>Arduino</strong>, <strong>incolla</strong>, adatta la chiamata scroll — <strong>numero + unità</strong> in <strong>stringa</strong>.
 
 ```cpp
 scorri_testo_N_N(String(distanza) + String(" cm"), 1);
 ```
 
-**Sicurezza**: backup `.mblock`, ricarica, cavo e pile.
+<strong>Sicurezza</strong>: backup `.mblock`, ricarica, cavo e pile.
 
 ## 5. Estensioni
 
@@ -172,17 +172,17 @@ scorri_testo_N_N(String(distanza) + String(" cm"), 1);
 
 | Problema | Causa frequente | Cosa fare |
 |----------|-----------------|-----------|
-| Variabile ferma | Live disattivato o mBot scollegato | USB, **mBot**, riavvia Live |
-| **0** o valore assurdo | Fuori intervallo 3–400 cm | Superficie piatta 10–200 cm |
+| Variabile ferma | Live disattivato o mBot scollegato | USB, <strong>mBot</strong>, riavvia Live |
+| <strong>0</strong> o valore assurdo | Fuori intervallo 3–400 cm | Superficie piatta 10–200 cm |
 | Bluetooth instabile | Portata / pile | USB in classe; [Bluetooth mBlock](/it/mblock-bluetooth-problemi/) |
-| Matrice vuota senza cavo | Non caricato | **Upload**; **quando mBot inizia** |
+| Matrice vuota senza cavo | Non caricato | <strong>Upload</strong>; <strong>quando mBot inizia</strong> |
 | Blocchi assenti | Libreria mBot off | [Installare blocchi](/it/installare-blocchi-mbot/) |
-| Errore tipo | Numero invece di stringa | **Unisci** + `" cm"` |
+| Errore tipo | Numero invece di stringa | <strong>Unisci</strong> + `" cm"` |
 | Valore che salta | Superficie inclinata / mano nel fascio | Superficie piana; mani lontane |
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
-<div class="rx"><article class="cmp-c v"><div class="feat"><p>Convalida la variabile in Live con un libro piatto a 10–50 cm, poi carica una stringa <code>"N cm"</code> sulla matrice: base per ostacoli e rilevatori.</p></div></article></div>
+<p>Prima seduta: collegate in USB, caricate un esempio ufficiale Makeblock e solo dopo provate il Bluetooth.</p>
 </section>
 
 <section class="gt-faq" aria-labelledby="gt-faq-title">
@@ -209,12 +209,14 @@ scorri_testo_N_N(String(distanza) + String(" cm"), 1);
 
 ## 7. Andare oltre
 
-[Rilevatore intrusione](/it/attivita-mbot-rilevatore-intrusione/), [LED](/it/attivita-mbot-far-lampeggiare-led/), [primo programma](/it/primo-programma-mbot/), guide **mBlock** in sidebar.
+[Rilevatore intrusione](/it/attivita-mbot-rilevatore-intrusione/), [LED](/it/attivita-mbot-far-lampeggiare-led/), [primo programma](/it/primo-programma-mbot/), guide <strong>mBlock</strong> in sidebar.
 
-**Classe**: [10 progetti mBot gratis](/it/10-progetti-mbot-gratis-classe/).
+<strong>Classe</strong>: [10 progetti mBot gratis](/it/10-progetti-mbot-gratis-classe/).
 
 Hardware: <a href="/go/az-it-2b788b17eb/" rel="sponsored nofollow noopener" class="affiliate-link">mBot su Amazon.it</a> — verifica il prezzo del giorno.
 
 *Partner Amazon — commissione possibile, senza costi aggiuntivi.*
 
 *Emmanuel Sauvage — aggiornamento 31 ottobre 2026.*
+
+<p><strong>Consiglio pratico:</strong> Prima seduta: collegate in USB, caricate un esempio ufficiale Makeblock e solo dopo provate il Bluetooth.</p>

@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Robot programmabile a 5 anni: guida 2026"
 description: "A 5 anni: sequenze più lunghe senza schermo. Botley, Tale-Bot Pro o Code & Go in base a come gioca il bambino."
-updated: "18 dicembre 2026"
+updated: "19 dicembre 2026"
 heroImage: "/images/illustrations/robot-enfant-6-ans.webp"
 faqSchema:
   - question: "È obbligatorio un robot senza schermo?"
@@ -13,7 +13,8 @@ faqSchema:
     answer: "Quasi mai. Tenete AA o AAA pronte prima di aprire."
 ---
 
-Alcuni link sono affiliati. Possiamo ricevere una commissione senza costi extra per te. I prezzi sotto provengono da un rilevamento datato su Amazon — verifica sempre prezzo del giorno, kit esatto e spedizione sullo shop.
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
+
 
 <section class="gt-answer">
 <div class="gt-answer__body">
@@ -105,6 +106,7 @@ Robot con tablet «per crescere» — a 5 anni l’app è lavoro degli adulti. C
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
 <p><strong>Il nostro consiglio:</strong> Prime frecce → Botley. Carte e storia → Tale-Bot Pro. Budget → Code &amp; Go. Senza schermo lo stesso giorno.</p>
+<p><strong>Consiglio pratico:</strong> Ordinate pile o ricaricabili prima del regalo: un robot fermo il primo giorno finisce in un cassetto.</p>
 </section>
 
 <section class="gt-faq">

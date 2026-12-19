@@ -14,7 +14,7 @@ faqSchema:
     answer: "Sì — Arduino C e Python, cosa che Scratch non fa."
 ---
 
-I link affiliati possono generare una commissione senza costi aggiuntivi per voi.
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/it/">Home</a> · mBlock vs Scratch</nav>
 
@@ -45,15 +45,15 @@ Sono due ambienti di programmazione a blocchi, pensati per bambini e principiant
 
 | Criterio | Scratch | mBlock |
 |---------|---------|--------|
-| **Uso principale** | Videogiochi, animazioni, storie | Robotica, IoT (Internet delle cose), progetti elettronici |
-| **Hardware** | 100% software (solo computer) | Compatibile con robot (mBot, Arduino, micro:bit…) |
-| **Età target** | 6–14 anni | 8–16 anni |
-| **Community** | Molto ampia (progetti pubblici su scratch.mit.edu) | Media, legata ai robot Makeblock |
-| **Gratuito** | Sì, del tutto | Sì, account opzionale |
-| **Online** | Sì, scratch.mit.edu | Sì, ide.mblock.cc |
-| **App** | Sì: Windows, Mac, Linux, tablet | Sì: Windows, Mac, Linux, iOS, Android |
-| **Export codice** | No, solo blocchi | Sì: Arduino C e Python |
-| **Linguaggio successivo** | Python, JavaScript | Arduino C, Python |
+| <strong>Uso principale</strong> | Videogiochi, animazioni, storie | Robotica, IoT (Internet delle cose), progetti elettronici |
+| <strong>Hardware</strong> | 100% software (solo computer) | Compatibile con robot (mBot, Arduino, micro:bit…) |
+| <strong>Età target</strong> | 6–14 anni | 8–16 anni |
+| <strong>Community</strong> | Molto ampia (progetti pubblici su scratch.mit.edu) | Media, legata ai robot Makeblock |
+| <strong>Gratuito</strong> | Sì, del tutto | Sì, account opzionale |
+| <strong>Online</strong> | Sì, scratch.mit.edu | Sì, ide.mblock.cc |
+| <strong>App</strong> | Sì: Windows, Mac, Linux, tablet | Sì: Windows, Mac, Linux, iOS, Android |
+| <strong>Export codice</strong> | No, solo blocchi | Sì: Arduino C e Python |
+| <strong>Linguaggio successivo</strong> | Python, JavaScript | Arduino C, Python |
 
 In una frase: Scratch crea giochi e animazioni sul computer, mBlock programma robot e oggetti connessi.
 
@@ -246,13 +246,13 @@ No, lo completa. mBlock produce codice Arduino C che si può esportare e poi mod
 
 | Criterio | Scratch | mBlock |
 |---------|---------|--------|
-| **Facilità** | Imbattibile | Facile con un po’ di aiuto |
-| **Creatività** | Giochi e animazioni | Progetti robotici |
-| **Community** | Molto ampia, progetti pubblici su scratch.mit.edu | Media |
-| **Hardware** | Niente da comprare | mBot 89,99 € (Amazon.it, 6 novembre 2026). Arduino e micro:bit: controlla il prezzo |
-| **Evolvibilità** | Solo blocchi | Export Arduino C e Python |
-| **Età** | 6–14 anni | 8–16 anni |
-| **Contesto** | Scuola, casa, creatività | Robotica, tecnologia alle medie, IoT |
+| <strong>Facilità</strong> | Imbattibile | Facile con un po’ di aiuto |
+| <strong>Creatività</strong> | Giochi e animazioni | Progetti robotici |
+| <strong>Community</strong> | Molto ampia, progetti pubblici su scratch.mit.edu | Media |
+| <strong>Hardware</strong> | Niente da comprare | mBot 89,99 € (Amazon.it, 6 novembre 2026). Arduino e micro:bit: controlla il prezzo |
+| <strong>Evolvibilità</strong> | Solo blocchi | Export Arduino C e Python |
+| <strong>Età</strong> | 6–14 anni | 8–16 anni |
+| <strong>Contesto</strong> | Scuola, casa, creatività | Robotica, tecnologia alle medie, IoT |
 
 Dai 6 ai 10 anni, per un primo contatto, parti da Scratch. Dagli 8 ai 14 anni, con un robot o un progetto di robotica, prendi mBlock, anche tra i 10 e i 14 anni se il seguito previsto è Arduino. Una classe senza hardware resta su Scratch. Un club di robotica passa a mBlock.
 
@@ -274,6 +274,7 @@ Scratch e mBlock sono complementari. Scratch insegna a pensare un programma. mBl
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
 <p>Restate su <strong>Scratch</strong> per creatività e classi senza kit. Passate a <strong>mBlock</strong> la settimana in cui arriva il robot — tenete gli stessi blocchi e sbloccate motori, sensori e C/Python esportati.</p>
+<p><strong>Consiglio pratico:</strong> Salvate ogni progetto come file .mblock sul PC — recuperate in un attimo dopo un aggiornamento di mBlock.</p>
 </section>
 
 <section class="gt-faq">

@@ -3,7 +3,7 @@ layout: ../../layouts/ItPost.astro
 title: "Note legali"
 description: "Note legali di Robot Éducatif: editore Sauvtek SARL, hosting, affiliazione, articoli sponsorizzati e responsabilità. Traduzione italiana delle mentions légales."
 heroImage: "/images/mascotte/b0t-idee.webp"
-updated: "4 dicembre 2026"
+updated: "19 dicembre 2026"
 ---
 
 <section class="gt-answer">
@@ -18,19 +18,19 @@ Traduzione italiana delle [mentions légales francesi](/mentions-legales/) (vers
 
 ## 1. Editore
 
-Il sito ROBOT éducatif (di seguito "il sito") è pubblicato da **Sauvtek SARL**, SARL con capitale sociale di 1.000 € (Francia).
+Il sito ROBOT éducatif (di seguito "il sito") è pubblicato da <strong>Sauvtek SARL</strong>, SARL con capitale sociale di 1.000 € (Francia).
 
 Sede legale: 10 rue des Acacias, 59193 Erquinghem-Lys, France. SIRET: 133 473 710 00019. P. IVA: FR01133473710.
 
 Sito: [sauvtek.com](https://sauvtek.com) — e-mail: [contact@sauvtek.com](mailto:contact@sauvtek.com)
 
-Direttore della pubblicazione: **Emmanuel Sauvage**. Responsabile del trattamento ai sensi del GDPR: Sauvtek SARL, rappresentata da Emmanuel Sauvage.
+Direttore della pubblicazione: <strong>Emmanuel Sauvage</strong>. Responsabile del trattamento ai sensi del GDPR: Sauvtek SARL, rappresentata da Emmanuel Sauvage.
 
 Lo sviluppo tecnico e la manutenzione del sito sono curati anch'essi da Emmanuel Sauvage.
 
 ## 2. Hosting
 
-Il sito è ospitato da **o2switch**, 222-224 boulevard Gustave Flaubert, 63000 Clermont-Ferrand, Francia. Telefono: +33 4 44 44 60 40. Sito: [o2switch.fr](https://www.o2switch.fr/).
+Il sito è ospitato da <strong>o2switch</strong>, 222-224 boulevard Gustave Flaubert, 63000 Clermont-Ferrand, Francia. Telefono: +33 4 44 44 60 40. Sito: [o2switch.fr](https://www.o2switch.fr/).
 
 ## 3. Natura del sito e dei contenuti
 
@@ -44,7 +44,7 @@ Alcuni link del sito sono link di affiliazione: se effettuate un acquisto idoneo
 
 ## 5. Articoli sponsorizzati
 
-Il sito può pubblicare **articoli sponsorizzati** remunerati, distinti dai link di affiliazione sopra. I contenuti sono chiaramente identificati; i link a pagamento verso gli inserzionisti portano `rel="sponsored"`. Condizioni commerciali e carta editoriale: pagina [Pubblicità / partnership](/it/pubblicita/).
+Il sito può pubblicare <strong>articoli sponsorizzati</strong> remunerati, distinti dai link di affiliazione sopra. I contenuti sono chiaramente identificati; i link a pagamento verso gli inserzionisti portano `rel="sponsored"`. Condizioni commerciali e carta editoriale: pagina [Pubblicità / partnership](/it/pubblicita/).
 
 ## 6. Dati personali
 
@@ -69,7 +69,7 @@ L'editore si impegna a garantire l'esattezza delle informazioni pubblicate. Il s
 Le presenti note sono regolate dal diritto francese. In caso di controversia e in assenza di accordo amichevole, sono competenti i tribunali francesi, fatte salve le norme imperative a tutela dei consumatori.
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Conclusione</h2>
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
 <p>Per il testo vincolante consultare le <a href="/mentions-legales/">mentions légales</a> in francese.</p>
 </section>
 

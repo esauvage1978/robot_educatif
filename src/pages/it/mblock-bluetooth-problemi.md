@@ -2,12 +2,12 @@
 layout: ../../layouts/ItPost.astro
 title: "mBlock Bluetooth: il mBot non si connette (soluzioni)"
 description: "mBot, mBot2 o Codey Rocky non si collegano in mBlock? Controlla USB, firmware, Bluetooth del PC, associazione, distanza e interferenze, in quest’ordine. Prima il cavo USB."
-updated: "11 novembre 2026"
+updated: "19 dicembre 2026"
 ---
 
 <section class="gt-answer"><div class="gt-answer__body"><h2 id="risposta-in-30-secondi">La risposta in 30 secondi</h2><p>Se <strong>mBlock</strong> non collega in <strong>Bluetooth</strong>: <strong>USB</strong> prima, mBlock e <strong>firmware</strong> aggiornati, radio PC, nuova associazione, test a un metro.</p></div><figure class="gt-answer__media"><img src="/images/models/makeblock-mbot-mcore.webp" alt="mBot mCore" width="960" height="540" loading="eager" decoding="async" /></figure></section>
 
-Il **Bluetooth** tra **mBlock** e un robot (**mBot**, **mBot2**, **Codey Rocky**) è spesso il primo intoppo: con il cavo USB funziona, senza filo no. Le cause stanno in pochi gruppi: **software**, **radio del PC**, **associazione** e **ambiente**. L’ordine qui sotto evita di mescolare tutto.
+Il <strong>Bluetooth</strong> tra <strong>mBlock</strong> e un robot (<strong>mBot</strong>, <strong>mBot2</strong>, <strong>Codey Rocky</strong>) è spesso il primo intoppo: con il cavo USB funziona, senza filo no. Le cause stanno in pochi gruppi: <strong>software</strong>, <strong>radio del PC</strong>, <strong>associazione</strong> e <strong>ambiente</strong>. L’ordine qui sotto evita di mescolare tutto.
 
 ## 1. L’ordine da seguire
 
@@ -54,19 +54,19 @@ Il **Bluetooth** tra **mBlock** e un robot (**mBot**, **mBot2**, **Codey Rocky**
 
 ## 2. Software e firmware
 
-Installa mBlock dal sito ufficiale e leggi le note della versione del tuo modello: [installare mBlock 5](/it/installare-mblock-5-windows/). Aggiorna il firmware seguendo la documentazione Makeblock **del tuo** robot. Dopo un aggiornamento importante, riavvia il robot e il PC.
+Installa mBlock dal sito ufficiale e leggi le note della versione del tuo modello: [installare mBlock 5](/it/installare-mblock-5-windows/). Aggiorna il firmware seguendo la documentazione Makeblock <strong>del tuo</strong> robot. Dopo un aggiornamento importante, riavvia il robot e il PC.
 
 ## 3. Bluetooth sul computer
 
-Su un portatile, la **modalità aereo** o un **tasto Fn** può spegnere la radio senza un avviso chiaro. Se i tentativi restano vuoti, un adattatore USB Bluetooth recente può essere più stabile del chip integrato. Questa pagina non indica un modello.
+Su un portatile, la <strong>modalità aereo</strong> o un <strong>tasto Fn</strong> può spegnere la radio senza un avviso chiaro. Se i tentativi restano vuoti, un adattatore USB Bluetooth recente può essere più stabile del chip integrato. Questa pagina non indica un modello.
 
 ## 4. Associazione in Windows
 
-Se Windows è in italiano, apri **Impostazioni**, poi **Bluetooth e dispositivi**. Rimuovi il vecchio dispositivo e associa di nuovo. Chiudi le altre app che possono tenere il robot (telecomandi, una seconda finestra di mBlock). I nomi dei menu seguono la lingua di Windows.
+Se Windows è in italiano, apri <strong>Impostazioni</strong>, poi <strong>Bluetooth e dispositivi</strong>. Rimuovi il vecchio dispositivo e associa di nuovo. Chiudi le altre app che possono tenere il robot (telecomandi, una seconda finestra di mBlock). I nomi dei menu seguono la lingua di Windows.
 
 ## 5. Distanza e interferenze
 
-Prova **vicino al computer** (circa 1 m), senza un muro metallico in mezzo. Allontana i dispositivi **USB 3.0**: possono disturbare alcuni collegamenti a 2,4 GHz. Non è sistematico.
+Prova <strong>vicino al computer</strong> (circa 1 m), senza un muro metallico in mezzo. Allontana i dispositivi <strong>USB 3.0</strong>: possono disturbare alcuni collegamenti a 2,4 GHz. Non è sistematico.
 
 ## 6. USB o Bluetooth?
 
@@ -92,8 +92,10 @@ Prova **vicino al computer** (circa 1 m), senza un muro metallico in mezzo. Allo
 </table>
 </div>
 
-Prima l’**USB**, per vedere se il robot risponde. Poi il **Bluetooth**, con mBlock aggiornato e un’associazione pulita. Il passo successivo è il [primo programma mBot](/it/primo-programma-mbot/).
+Prima l’<strong>USB</strong>, per vedere se il robot risponde. Poi il <strong>Bluetooth</strong>, con mBlock aggiornato e un’associazione pulita. Il passo successivo è il [primo programma mBot](/it/primo-programma-mbot/).
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><p><strong>USB prima</strong>, poi Bluetooth; al primo successo passate al <a href="/it/primo-programma-mbot/">primo programma</a>.</p></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><p><strong>USB prima</strong>, poi Bluetooth; al primo successo passate al <a href="/it/primo-programma-mbot/">primo programma</a>.</p>
+<p><strong>Consiglio pratico:</strong> Salvate ogni progetto come file .mblock sul PC — recuperate in un attimo dopo un aggiornamento di mBlock.</p>
+</section>
 <section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2><details class="gt-fold gt-fold--faq"><summary>USB o Bluetooth?</summary><p>USB per firmware e primo upload.</p></details><details class="gt-fold gt-fold--faq"><summary>Robot sbagliato in mBlock</summary><p>mBot2/CyberPi vs mCore.</p></details><details class="gt-fold gt-fold--faq"><summary>Bluetooth instabile</summary><p>Pile AA e <a href="/it/installare-mblock-5-windows/">mBlock 5</a> aggiornato.</p></details></section>
 <section class="gt-readalso" aria-labelledby="gt-readalso-title"><h2 id="gt-readalso-title">Da leggere anche</h2><ul class="gt-readalso__grid"><li><a class="gt-readalso__card" href="/it/primo-programma-mbot/"><img src="/images/products/mbot2.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Primo programma</h3></a></li><li><a class="gt-readalso__card" href="/it/installare-mblock-5-windows/"><img src="/images/illustrations/installer-mblock-5-sous-windows-10.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>mBlock 5</h3></a></li><li><a class="gt-readalso__card" href="/it/mbot-vs-mbot2/"><img src="/images/models/makeblock-mbot2.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>mBot vs mBot2</h3></a></li></ul></section>

@@ -24,31 +24,31 @@ Alcuni link sono affiliati. Possiamo ricevere una commissione senza costi extra 
 </section>
 
 <section class="gt-points">
-<h2 id="points">Cosa controllare a 6 anni anni</h2>
+<h2 id="points">Cosa controllare a 6 anni</h2>
 <ul>
-<li><strong>Programmierung ohne Lesen:</strong> Pfeile, große Symbole oder wenige kurze Wörter — das Kind soll den Ablauf verstehen, nicht die Anleitung lesen.</li>
-<li><strong>Bildschirm oder nicht:</strong> Ohne Display übt das Kind den Plan im Kopf; mit Tablet kommen Sensoren und Töne, aber Sie fixieren klare Zeiten.</li>
-<li><strong>Montage:</strong> Fertig oder unter fünf Minuten; ein 20-Minuten-Schraubenprojekt ist ein Wochenend mit Ihnen, kein Geschenk vor dem Frühstück.</li>
-<li><strong>Fortschritt:</strong> Wiederholungen, dann einfache Schleifen; Modelle mit Scratch-Pfad halten länger als reine Tastenroboter.</li>
-<li><strong>Liste prüfen:</strong> Batterien im Karton, Tablet nötig ja/nein, Mindestalter des Herstellers.</li>
+<li><strong>Senza leggere:</strong> frecce, simboli grandi o poche parole — il bambino capisce l’ordine, non il manuale.</li>
+<li><strong>Schermo sì o no:</strong> senza display il piano resta in testa; con tablet arrivano sensori e suoni — fissate tempi chiari.</li>
+<li><strong>Montaggio:</strong> pronto o sotto cinque minuti; un progetto da venti minuti con le viti è per il weekend, non per la mattina di Natale.</li>
+<li><strong>Durata:</strong> ripetizioni poi semplici cicli; chi offre un percorso Scratch dura più dei soli pulsanti.</li>
+<li><strong>Scheda prodotto:</strong> pile nel pacco, tablet necessario sì/no, età minima del produttore.</li>
 </ul>
 </section>
 
 ## Perché conta l’età
 
-Mit 6 anni hält ein Kind oft zehn bis fünfzehn Minuten durch, wenn eine Aufgabe klappt. Es bemerkt falsche Drehungen und will « selbst drücken ». Arduino-Autos, Python und lange Teilelisten gehören in ältere Guides — hier zählt der erste Erfolg am gleichen Tag.
+A 6 anni molti bambini restano dieci-quindici minuti se il compito va bene. Notano le svolte sbagliate e vogliono « premere da soli ». Arduino, Python e liste lunghe di pezzi restano per guide più grandi — qui conta il primo successo lo stesso giorno.
 
-Wer fast 5 ist oder noch kaum liest: [Guide 5](/it/robot-programmabile-5-anni/). Wer kurz vor 7 liest und bauen will: [Guide 7](/it/robot-programmabile-7-anni/) mit optionalem mBot.
+Quasi 5 anni o lettura ancora difficile: [guida 5 anni](/it/robot-programmabile-5-anni/). Vicino ai 7 e voglia di montare: [guida 7 anni](/it/robot-programmabile-7-anni/) con mBot opzionale.
 
 ## Tre robot a confronto
 
 <article class="product-box">
 <div class="product-badge">Learning Resources</div>
 <h3 class="product-title">Botley 2.0</h3>
-<p class="product-desc">Arrow remote, obstacles, line follow — no screen.</p>
+<p class="product-desc">Telecomando a frecce, ostacoli, seguilinea — senza schermo.</p>
 <div class="product-stage"><a href="/go/az-it-5d683990bf/"><img src="/images/products/botley-2.webp" alt="Botley 2.0" width="600" height="600" loading="lazy" decoding="async" /></a></div>
-<ul class="pros"><li>Ohne Tablet</li><li>Sofort spielbar</li><li>Logik und Reihenfolgen</li></ul>
-<div class="cons"><h4>Limite principale</h4><ul><li>Packungsinhalt prüfen; Batterien oft separat.</li></ul></div>
+<ul class="pros"><li>Senza tablet</li><li>Giocabile subito</li><li>Logica e sequenze</li></ul>
+<div class="cons"><h4>Limite principale</h4><ul><li>Controllate il contenuto; le pile spesso sono a parte.</li></ul></div>
 <div class="product-price">
 <span class="product-price-value">107.94 €</span>
 <span class="product-price-kicker">Amazon.it</span>
@@ -60,10 +60,10 @@ Wer fast 5 ist oder noch kaum liest: [Guide 5](/it/robot-programmabile-5-anni/).
 <article class="product-box">
 <div class="product-badge">Makeblock</div>
 <h3 class="product-title">Codey Rocky</h3>
-<p class="product-desc">Scratch-like blocks, later Python — no screws.</p>
+<p class="product-desc">Blocchi tipo Scratch, poi Python — senza viti.</p>
 <div class="product-stage"><a href="/go/az-it-f92b5aaa48/"><img src="/images/products/codey-rocky.webp" alt="Codey Rocky" width="600" height="600" loading="lazy" decoding="async" /></a></div>
-<ul class="pros"><li>Sensoren Licht/Ton</li><li>Lange Laufzeit</li><li>mBlock-App</li></ul>
-<div class="cons"><h4>Limite principale</h4><ul><li>Erste Bluetooth-Kopplung mit Erwachsenen.</li></ul></div>
+<ul class="pros"><li>Sensori luce e suono</li><li>Uso pluriennale</li><li>Stessa app mBlock del mBot</li></ul>
+<div class="cons"><h4>Limite principale</h4><ul><li>Prima accoppiatura Bluetooth con un adulto.</li></ul></div>
 <div class="product-price">
 <span class="product-price-value">114.3 €</span>
 <span class="product-price-kicker">Amazon.it</span>
@@ -75,10 +75,10 @@ Wer fast 5 ist oder noch kaum liest: [Guide 5](/it/robot-programmabile-5-anni/).
 <article class="product-box">
 <div class="product-badge">Learning Resources</div>
 <h3 class="product-title">Code & Go Robot Mouse</h3>
-<p class="product-desc">Buttons on the back, modular maze plates.</p>
+<p class="product-desc">Pulsanti sul dorso, piastre labirinto modulari.</p>
 <div class="product-stage"><a href="/go/az-it-0a1e5ad4b1/"><img src="/images/products/code-and-go-souris.webp" alt="Code & Go" width="600" height="600" loading="lazy" decoding="async" /></a></div>
-<ul class="pros"><li>Sehr einfacher Einstieg</li><li>Gut zu zweit</li><li>Kein Bildschirm</li></ul>
-<div class="cons"><h4>Limite principale</h4><ul><li>Weniger Tiefe als Botley — schneller ausgereizt.</li></ul></div>
+<ul class="pros"><li>Ingresso semplicissimo</li><li>In due sul pavimento</li><li>Senza schermo</li></ul>
+<div class="cons"><h4>Limite principale</h4><ul><li>Meno profondità di Botley — si esaurisce prima.</li></ul></div>
 <div class="product-price">
 <span class="product-price-value">77.94 €</span>
 <span class="product-price-kicker">Amazon.it</span>
@@ -90,25 +90,25 @@ Wer fast 5 ist oder noch kaum liest: [Guide 5](/it/robot-programmabile-5-anni/).
 ## Tabella comparativa
 
 <div class="tableau empile"><table>
-<thead><tr><th scope="col">Modell</th><th scope="col">Alter</th><th scope="col">Bildschirm / Code</th><th scope="col">Stärke</th><th scope="col">Shop</th></tr></thead>
+<thead><tr><th scope="col">Modello</th><th scope="col">Età</th><th scope="col">Schermo / codice</th><th scope="col">Punto di forza</th><th scope="col">Shop</th></tr></thead>
 <tbody>
-<tr><td>Botley 2.0</td><td>5–7</td><td>Nein / Pfeile</td><td>Labyrinthe ohne Tablet</td><td><a href="/go/az-it-5d683990bf/" rel="sponsored nofollow">/go/</a></td></tr>
-<tr><td>Codey Rocky</td><td>6–12</td><td>Tablet / Blöcke → Python</td><td>Lange Nutzung</td><td><a href="/go/az-it-f92b5aaa48/" rel="sponsored nofollow">/go/</a></td></tr>
-<tr><td>Code &amp; Go</td><td>4–7</td><td>Nein / Tasten</td><td>Gemeinsam spielen</td><td><a href="/go/az-it-0a1e5ad4b1/" rel="sponsored nofollow">/go/</a></td></tr>
+<tr><td>Botley 2.0</td><td>5–7</td><td>No / frecce</td><td>Labirinti senza tablet</td><td><a href="/go/az-it-5d683990bf/" rel="sponsored nofollow">/go/</a></td></tr>
+<tr><td>Codey Rocky</td><td>6–12</td><td>Tablet / blocchi → Python</td><td>Uso lungo</td><td><a href="/go/az-it-f92b5aaa48/" rel="sponsored nofollow">/go/</a></td></tr>
+<tr><td>Code &amp; Go</td><td>4–7</td><td>No / pulsanti</td><td>Giocare insieme</td><td><a href="/go/az-it-0a1e5ad4b1/" rel="sponsored nofollow">/go/</a></td></tr>
 </tbody>
 </table></div>
 
 ## Errori comuni all’acquisto
 
-Ein « richtiger » Arduino-Bausatz wirkt seriös, ersetzt aber bei sechs den ersten Erfolg durch Kabelchaos. Einen Euro-Preis aus einem anderen Land kopieren — immer den Shop Ihrer Bestellung öffnen. Batterien als selbstverständlich annehmen.
+Un kit Arduino « serio » sembra adatto, ma a sei anni sostituisce il primo successo con cavi ovunque. Non copiate prezzi da shop esteri — aprite sempre la scheda del negozio dove ordinate. Le pile non sono mai scontate.
 
 ## Passi successivi
 
-[Makeblock](makeblock) · mBlock einrichten: [/it/marchio-makeblock/](mblock). Der Überblick aller Altersguides bleibt auf der Startseite der Kategorie.
+[Makeblock](/it/marchio-makeblock/) · [Primi passi mBlock](/it/primi-passi-mblock-5/) · [Panoramica per età](/it/miglior-robot-programmabile-per-bambini/).
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
-<p><strong>Unser Tipp:</strong> Kein Bildschirm und erste Logik → Botley. Bildschirm akzeptabel und ein Gerät für die Grundschule → Codey Rocky. Geteiltes Spiel unter Geschwistern → Code &amp; Go. Alles andere ist Bonus — kaufen Sie zuerst den Einstieg, der am gleichen Nachmittag läuft.</p>
+<p><strong>Il nostro consiglio:</strong> senza schermo e prime logiche → Botley. Tablet accettabile e uso per anni → Codey Rocky. Gioco condiviso tra fratelli → Code &amp; Go. Comprate prima l’ingresso che funziona lo stesso pomeriggio.</p>
 </section>
 
 <section class="gt-faq">
@@ -118,3 +118,4 @@ Ein « richtiger » Arduino-Bausatz wirkt seriös, ersetzt aber bei sechs den er
 <details class="gt-fold gt-fold--faq"><summary>Le pile sono incluse?</summary><p>Quasi mai. Tenete AA o AAA pronte prima di aprire.</p></details>
 </section>
 
+<p><strong>Consiglio pratico:</strong> Ordinate pile o ricaricabili prima del regalo: un robot fermo il primo giorno finisce in un cassetto.</p>

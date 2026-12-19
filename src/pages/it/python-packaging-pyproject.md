@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "pyproject.toml: packaging Python moderno (guida)"
 description: "pyproject.toml (PEP 621): venv, python -m build, wheel, console_scripts e mini-progetto salutcli. 20 esercizi, ottobre 2026."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
   - question: "A cosa serve pyproject.toml?"
@@ -38,11 +38,11 @@ heroImage: "/images/illustrations/python-av-packaging-pyproject.webp"
 </article>
 
 
-**In sintesi (ottobre 2026):** per rendere un progetto **installabile** con **`pip`** (gestore pacchetti Python), descrivetelo in **`pyproject.toml`** secondo la **PEP 621** — **PEP** significa *Python Enhancement Proposal* (proposta ufficiale di evoluzione del linguaggio). Costruite un **wheel** (`.whl`) con **`python -m build`**, poi testate con **`pip install -e .`**. Lezione del [percorso Python avanzato](/programmation/python-avance/) dopo il [typing avanzato](/python-av-typing-avance/) e collegata al [capitolo packaging (6/6) del journal CLI](/projet-av-journal-6-package-pyproject/).
+<strong>In sintesi (ottobre 2026):</strong> per rendere un progetto <strong>installabile</strong> con <strong>`pip`</strong> (gestore pacchetti Python), descrivetelo in <strong>`pyproject.toml`</strong> secondo la <strong>PEP 621</strong> — <strong>PEP</strong> significa *Python Enhancement Proposal* (proposta ufficiale di evoluzione del linguaggio). Costruite un <strong>wheel</strong> (`.whl`) con <strong>`python -m build`</strong>, poi testate con <strong>`pip install -e .`</strong>. Lezione del [percorso Python avanzato](/programmation/python-avance/) dopo il [typing avanzato](/python-av-typing-avance/) e collegata al [capitolo packaging (6/6) del journal CLI](/projet-av-journal-6-package-pyproject/).
 
-Distribuire una libreria o un’**app a riga di comando** usa la **CLI** (*Command Line Interface* — comandi nel **terminale**). Servono metadati, layout **`src/`**, **`console_scripts`** (comando shell dopo l’installazione, es. `salutcli`) e **wheel**. Un **build backend** (strumento che legge `pyproject.toml` e costruisce il pacchetto) si dichiara in **`[build-system]`** — **`setuptools`**, **`hatchling`**, **`flit`**, **`poetry`**; qui **setuptools**.
+Distribuire una libreria o un’<strong>app a riga di comando</strong> usa la <strong>CLI</strong> (*Command Line Interface* — comandi nel <strong>terminale</strong>). Servono metadati, layout <strong>`src/`</strong>, <strong>`console_scripts`</strong> (comando shell dopo l’installazione, es. `salutcli`) e <strong>wheel</strong>. Un <strong>build backend</strong> (strumento che legge `pyproject.toml` e costruisce il pacchetto) si dichiara in <strong>`[build-system]`</strong> — <strong>`setuptools`</strong>, <strong>`hatchling`</strong>, <strong>`flit`</strong>, <strong>`poetry`</strong>; qui <strong>setuptools</strong>.
 
-Solo **packaging Python** — nessun robot. Editor e [venv con pip](/python-inter-venv-pip/) (ambiente virtuale isolato) bastano.
+Solo <strong>packaging Python</strong> — nessun robot. Editor e [venv con pip](/python-inter-venv-pip/) (ambiente virtuale isolato) bastano.
 
 ![Terminale Python con comando pip](/images/lot2/python-plus-ou-moins-terminal.webp)
 
@@ -50,11 +50,11 @@ Solo **packaging Python** — nessun robot. Editor e [venv con pip](/python-inte
 
 | Info | Dettaglio |
 | --- | --- |
-| **Obiettivo** | `pyproject.toml` valido, wheel, comando CLI funzionante |
-| **Livello** | Intermedio → difficile (esercizi 15–20) |
-| **Tempo** | 45–90 minuti |
-| **Prerequisiti** | [venv e pip](/python-inter-venv-pip/), basi Python, [pathlib](/it/python-pathlib/) utile |
-| **Risultato** | Cartella `dist/` con `.whl` + comando `salutcli` |
+| <strong>Obiettivo</strong> | `pyproject.toml` valido, wheel, comando CLI funzionante |
+| <strong>Livello</strong> | Intermedio → difficile (esercizi 15–20) |
+| <strong>Tempo</strong> | 45–90 minuti |
+| <strong>Prerequisiti</strong> | [venv e pip](/python-inter-venv-pip/), basi Python, [pathlib](/it/python-pathlib/) utile |
+| <strong>Risultato</strong> | Cartella `dist/` con `.whl` + comando `salutcli` |
 
 <aside class="article-callout" role="note">
 <p><strong>Prima di iniziare</strong></p>
@@ -62,7 +62,7 @@ Solo **packaging Python** — nessun robot. Editor e [venv con pip](/python-inte
 <li><strong>Python 3.10+</strong> (<code>python --version</code>).</li>
 <li><code>python -m venv .venv</code> e attivazione.</li>
 <li><code>python -m pip install -U pip build</code>.</li>
-<li>Per **PyPI** (indice pubblico dei pacchetti Python): **2FA** attiva; mai token API nel repository; <code>twine</code> solo per pubblicare.</li>
+<li>Per <strong>PyPI</strong> (indice pubblico dei pacchetti Python): <strong>2FA</strong> attiva; mai token API nel repository; <code>twine</code> solo per pubblicare.</li>
 </ul>
 </aside>
 
@@ -84,24 +84,24 @@ dependencies = ["requests>=2.28"]
 mioutil = "mioutil.cli:main"
 ```
 
-- **`[build-system]`** — strumento che costruisce il wheel (qui **setuptools**).
-- **`[project]`** — nome, versione, dipendenze (visibili su **PyPI** se pubblicate).
-- **`[project.scripts]`** — registra un comando; **`mioutil.cli:main`** punta a **`main`** in **`cli.py`**.
+- <strong>`[build-system]`</strong> — strumento che costruisce il wheel (qui <strong>setuptools</strong>).
+- <strong>`[project]`</strong> — nome, versione, dipendenze (visibili su <strong>PyPI</strong> se pubblicate).
+- <strong>`[project.scripts]`</strong> — registra un comando; <strong>`mioutil.cli:main`</strong> punta a <strong>`main`</strong> in <strong>`cli.py`</strong>.
 
 ## 2. Installazione editabile
 
-**`pip install -e .`** = modalità **sviluppo** (**`-e`** = editable): modifiche visibili **senza** reinstallare. Il **`.`** è la cartella con **`pyproject.toml`**.
+<strong>`pip install -e .`</strong> = modalità <strong>sviluppo</strong> (<strong>`-e`</strong> = editable): modifiche visibili <strong>senza</strong> reinstallare. Il <strong>`.`</strong> è la cartella con <strong>`pyproject.toml`</strong>.
 
-**Controllo:** **`pip show mioutil`** mostra versione e percorso.
+<strong>Controllo:</strong> <strong>`pip show mioutil`</strong> mostra versione e percorso.
 
 ## 3. Wheel e sdist
 
-**`python -m build`** crea due file in **`dist/`**:
+<strong>`python -m build`</strong> crea due file in <strong>`dist/`</strong>:
 
-- **wheel** (`.whl`) — archivio precompilato, installazione rapida.
-- **sdist** (`.tar.gz`) — sorgente, ricostruito sulla macchina dell’utente (più lento).
+- <strong>wheel</strong> (`.whl`) — archivio precompilato, installazione rapida.
+- <strong>sdist</strong> (`.tar.gz`) — sorgente, ricostruito sulla macchina dell’utente (più lento).
 
-Per imparare bastano **wheel locale** e **`pip install -e .`** — nessun account **PyPI** obbligatorio.
+Per imparare bastano <strong>wheel locale</strong> e <strong>`pip install -e .`</strong> — nessun account <strong>PyPI</strong> obbligatorio.
 
 <figure>
 <img src="/images/illustrations/projet-av-journal-6-package-pyproject.webp" alt="Illustrazione didattica: progetto Python impacchettato con pyproject.toml e wheel in dist/" width="960" height="540" loading="lazy" decoding="async" />
@@ -110,11 +110,11 @@ Per imparare bastano **wheel locale** e **`pip install -e .`** — nessun accoun
 
 ## 4. Versioni e dipendenze
 
-**Semantic versioning** usa **`MAJOR.MINOR.PATCH`** (es. **`1.2.3`**). In **`dependencies`**, **`~=`**, **`>=`**, **`<`** guidano il **risolutore** di **`pip`**.
+<strong>Semantic versioning</strong> usa <strong>`MAJOR.MINOR.PATCH`</strong> (es. <strong>`1.2.3`</strong>). In <strong>`dependencies`</strong>, <strong>`~=`</strong>, <strong>`>=`</strong>, <strong>`<`</strong> guidano il <strong>risolutore</strong> di <strong>`pip`</strong>.
 
 ## Mini-progetto guidato: comando `salutcli`
 
-Obiettivo: pacchetto installabile che saluta per nome. Circa **30–40 minuti**.
+Obiettivo: pacchetto installabile che saluta per nome. Circa <strong>30–40 minuti</strong>.
 
 ### Struttura cartelle (`src/`)
 
@@ -128,7 +128,7 @@ salutcli/
         └── cli.py
 ```
 
-**`src/salutcli/cli.py`**:
+<strong>`src/salutcli/cli.py`</strong>:
 
 ```python
 import sys
@@ -141,7 +141,7 @@ if __name__ == "__main__":
     main()
 ```
 
-**`pyproject.toml`** (esempio completo):
+<strong>`pyproject.toml`</strong> (esempio completo):
 
 ```toml
 [build-system]
@@ -164,14 +164,14 @@ where = ["src"]
 ### Passi (nella cartella `salutcli/`)
 
 1. Create struttura e file.
-2. venv attivo → **`pip install -e .`**
-3. **`salutcli Ada`** → `Ciao, Ada!`
+2. venv attivo → <strong>`pip install -e .`</strong>
+3. <strong>`salutcli Ada`</strong> → `Ciao, Ada!`
 4. Modificate `cli.py` senza reinstallare.
-5. **`python -m build`** (prima **`pip install build`** se serve).
-6. Controllate **`dist/`** (`.whl` e `.tar.gz`).
-7. (Opzionale) In venv **nuovo**: **`pip install dist/salutcli-0.1.0-py3-none-any.whl`**.
+5. <strong>`python -m build`</strong> (prima <strong>`pip install build`</strong> se serve).
+6. Controllate <strong>`dist/`</strong> (`.whl` e `.tar.gz`).
+7. (Opzionale) In venv <strong>nuovo</strong>: <strong>`pip install dist/salutcli-0.1.0-py3-none-any.whl`</strong>.
 
-**Controllo:** **`pip show salutcli`**.
+<strong>Controllo:</strong> <strong>`pip show salutcli`</strong>.
 
 ## Risoluzione problemi
 
@@ -181,29 +181,29 @@ where = ["src"]
 | Comando assente | Riattivare il venv; Windows: nuovo terminale |
 | Build fallita | `pip install build`; sintassi TOML |
 | Versione sbagliata | Incrementare `version` o `pip uninstall salutcli` |
-| Import errato dalla cwd | Layout **`src/`** |
-| `ERROR: File "setup.py" not found` | Con solo **`pyproject.toml`**, usate **`python -m build`**, non **`setup.py`** |
-| `twine upload` rifiutato | Versione, TestPyPI vs produzione, **2FA** |
+| Import errato dalla cwd | Layout <strong>`src/`</strong> |
+| `ERROR: File "setup.py" not found` | Con solo <strong>`pyproject.toml`</strong>, usate <strong>`python -m build`</strong>, non <strong>`setup.py`</strong> |
+| `twine upload` rifiutato | Versione, TestPyPI vs produzione, <strong>2FA</strong> |
 
 ## Domande frequenti
 
-**Serve PyPI per imparare?** No. Wheel locale e **`pip install`** bastano.
+<strong>Serve PyPI per imparare?</strong> No. Wheel locale e <strong>`pip install`</strong> bastano.
 
-**Wheel o sdist?** Il **wheel** si installa così com’è; lo **sdist** si ricostruisce dal sorgente.
+<strong>Wheel o sdist?</strong> Il <strong>wheel</strong> si installa così com’è; lo <strong>sdist</strong> si ricostruisce dal sorgente.
 
-**Serve ancora `setup.py`?** Per progetti nuovi basta **`pyproject.toml`** con setuptools ≥ 61.
+<strong>Serve ancora `setup.py`?</strong> Per progetti nuovi basta <strong>`pyproject.toml`</strong> con setuptools ≥ 61.
 
 ## Risorse esterne
 
-- **[Packaging Python](https://packaging.python.org/)**
-- **[PEP 621](https://peps.python.org/pep-0621/)**
-- **[setuptools](https://setuptools.pypa.io/)**
+- <strong>[Packaging Python](https://packaging.python.org/)</strong>
+- <strong>[PEP 621](https://peps.python.org/pep-0621/)</strong>
+- <strong>[setuptools](https://setuptools.pypa.io/)</strong>
 
 ## Esercizi (20)
 
 ### Livello semplice
 
-**Esercizio 1** — I **due** artefatti di **`python -m build`**. <span class="exo-badge exo-badge--simple">Semplice</span>
+<strong>Esercizio 1</strong> — I <strong>due</strong> artefatti di <strong>`python -m build`</strong>. <span class="exo-badge exo-badge--simple">Semplice</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -212,7 +212,7 @@ where = ["src"]
 </div>
 </details>
 
-**Esercizio 2** — **`pip install -e .`**. <span class="exo-badge exo-badge--simple">Semplice</span>
+<strong>Esercizio 2</strong> — <strong>`pip install -e .`</strong>. <span class="exo-badge exo-badge--simple">Semplice</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -221,7 +221,7 @@ where = ["src"]
 </div>
 </details>
 
-**Esercizio 3** — CLI **`foo`** → **`pkg.cli:main`**. <span class="exo-badge exo-badge--simple">Semplice</span>
+<strong>Esercizio 3</strong> — CLI <strong>`foo`</strong> → <strong>`pkg.cli:main`</strong>. <span class="exo-badge exo-badge--simple">Semplice</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -231,7 +231,7 @@ foo = "pkg.cli:main"</code></pre>
 </div>
 </details>
 
-**Esercizio 4** — **`install_requires`** vs **`[project] dependencies`**. <span class="exo-badge exo-badge--simple">Semplice</span>
+<strong>Esercizio 4</strong> — <strong>`install_requires`</strong> vs <strong>`[project] dependencies`</strong>. <span class="exo-badge exo-badge--simple">Semplice</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -240,7 +240,7 @@ foo = "pkg.cli:main"</code></pre>
 </div>
 </details>
 
-**Esercizio 5** — Layout **`src/`**. <span class="exo-badge exo-badge--simple">Semplice</span>
+<strong>Esercizio 5</strong> — Layout <strong>`src/`</strong>. <span class="exo-badge exo-badge--simple">Semplice</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -249,7 +249,7 @@ foo = "pkg.cli:main"</code></pre>
 </div>
 </details>
 
-**Esercizio 6** — **`MANIFEST.in`**. <span class="exo-badge exo-badge--simple">Semplice</span>
+<strong>Esercizio 6</strong> — <strong>`MANIFEST.in`</strong>. <span class="exo-badge exo-badge--simple">Semplice</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -258,7 +258,7 @@ foo = "pkg.cli:main"</code></pre>
 </div>
 </details>
 
-**Esercizio 7** — **`optional-dependencies`** **`dev`**. <span class="exo-badge exo-badge--simple">Semplice</span>
+<strong>Esercizio 7</strong> — <strong>`optional-dependencies`</strong> <strong>`dev`</strong>. <span class="exo-badge exo-badge--simple">Semplice</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -270,7 +270,7 @@ dev = ["pytest>=7"]</code></pre>
 
 ### Livello intermedio
 
-**Esercizio 8** — **`pip install ".[dev]"`**. <span class="exo-badge exo-badge--inter">Intermedio</span>
+<strong>Esercizio 8</strong> — <strong>`pip install ".[dev]"`</strong>. <span class="exo-badge exo-badge--inter">Intermedio</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -279,7 +279,7 @@ dev = ["pytest>=7"]</code></pre>
 </div>
 </details>
 
-**Esercizio 9** — **`__version__`** vs **`importlib.metadata`**. <span class="exo-badge exo-badge--inter">Intermedio</span>
+<strong>Esercizio 9</strong> — <strong>`__version__`</strong> vs <strong>`importlib.metadata`</strong>. <span class="exo-badge exo-badge--inter">Intermedio</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -288,7 +288,7 @@ dev = ["pytest>=7"]</code></pre>
 </div>
 </details>
 
-**Esercizio 10** — **`requires-python = ">=3.10"`**. <span class="exo-badge exo-badge--inter">Intermedio</span>
+<strong>Esercizio 10</strong> — <strong>`requires-python = ">=3.10"`</strong>. <span class="exo-badge exo-badge--inter">Intermedio</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -297,9 +297,9 @@ dev = ["pytest>=7"]</code></pre>
 </div>
 </details>
 
-**Checkpoint (dopo esercizi 1–10):** mini-progetto, `[project.scripts]`, `python -m build`, `pip install -e .`.
+<strong>Checkpoint (dopo esercizi 1–10):</strong> mini-progetto, `[project.scripts]`, `python -m build`, `pip install -e .`.
 
-**Esercizio 11** — **`twine upload`** e PyPI. <span class="exo-badge exo-badge--inter">Intermedio</span>
+<strong>Esercizio 11</strong> — <strong>`twine upload`</strong> e PyPI. <span class="exo-badge exo-badge--inter">Intermedio</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -308,7 +308,7 @@ dev = ["pytest>=7"]</code></pre>
 </div>
 </details>
 
-**Esercizio 12** — **`packages`** vs **`find:`**. <span class="exo-badge exo-badge--inter">Intermedio</span>
+<strong>Esercizio 12</strong> — <strong>`packages`</strong> vs <strong>`find:`</strong>. <span class="exo-badge exo-badge--inter">Intermedio</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -317,7 +317,7 @@ dev = ["pytest>=7"]</code></pre>
 </div>
 </details>
 
-**Esercizio 13** — **Build backend** alternativo. <span class="exo-badge exo-badge--inter">Intermedio</span>
+<strong>Esercizio 13</strong> — <strong>Build backend</strong> alternativo. <span class="exo-badge exo-badge--inter">Intermedio</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -326,7 +326,7 @@ dev = ["pytest>=7"]</code></pre>
 </div>
 </details>
 
-**Esercizio 14** — **`LICENSE`**. <span class="exo-badge exo-badge--inter">Intermedio</span>
+<strong>Esercizio 14</strong> — <strong>`LICENSE`</strong>. <span class="exo-badge exo-badge--inter">Intermedio</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -337,7 +337,7 @@ dev = ["pytest>=7"]</code></pre>
 
 ### Livello difficile
 
-**Esercizio 15** — **`setuptools-scm`**. <span class="exo-badge exo-badge--hard">Difficile</span>
+<strong>Esercizio 15</strong> — <strong>`setuptools-scm`</strong>. <span class="exo-badge exo-badge--hard">Difficile</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -350,7 +350,7 @@ dynamic = ["version"]
 </div>
 </details>
 
-**Esercizio 16** — Risolutore **`pip`**. <span class="exo-badge exo-badge--hard">Difficile</span>
+<strong>Esercizio 16</strong> — Risolutore <strong>`pip`</strong>. <span class="exo-badge exo-badge--hard">Difficile</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -359,7 +359,7 @@ dynamic = ["version"]
 </div>
 </details>
 
-**Esercizio 17** — **`package-data`**. <span class="exo-badge exo-badge--hard">Difficile</span>
+<strong>Esercizio 17</strong> — <strong>`package-data`</strong>. <span class="exo-badge exo-badge--hard">Difficile</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -369,7 +369,7 @@ dynamic = ["version"]
 </div>
 </details>
 
-**Esercizio 18** — **`--no-deps`**. <span class="exo-badge exo-badge--hard">Difficile</span>
+<strong>Esercizio 18</strong> — <strong>`--no-deps`</strong>. <span class="exo-badge exo-badge--hard">Difficile</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -378,7 +378,7 @@ dynamic = ["version"]
 </div>
 </details>
 
-**Esercizio 19** — **`uv`** / **`pip-tools`**. <span class="exo-badge exo-badge--hard">Difficile</span>
+<strong>Esercizio 19</strong> — <strong>`uv`</strong> / <strong>`pip-tools`</strong>. <span class="exo-badge exo-badge--hard">Difficile</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -387,7 +387,7 @@ dynamic = ["version"]
 </div>
 </details>
 
-**Esercizio 20** — **Namespace packages**. <span class="exo-badge exo-badge--hard">Difficile</span>
+<strong>Esercizio 20</strong> — <strong>Namespace packages</strong>. <span class="exo-badge exo-badge--hard">Difficile</span>
 
 <details class="exercise-solution">
 <summary class="exercise-solution__summary">Mostra la soluzione</summary>
@@ -411,12 +411,15 @@ Progetto guidato: [hub journal CLI](/programmation/projet-python-avance-journal/
 
 ## Amazon (partner)
 
-Verificate titolo, edizione e **prezzo attuale** su Amazon.it. Link partner — commissione possibile senza costi aggiuntivi per te.
+Verificate titolo, edizione e <strong>prezzo attuale</strong> su Amazon.it. Link partner — commissione possibile senza costi aggiuntivi per te.
 
 - <a href="/go/az-it-37cd0256df" rel="sponsored nofollow noopener" class="affiliate-link">Libri Python packaging su Amazon.it</a> — controllate edizione prima dell’acquisto.
 *Emmanuel Sauvage — aggiornato il 31 ottobre 2026.*
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Segui i passaggi in ordine, prova ogni modifica e usa i link qui sotto.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Eseguite lo script da terminale nella cartella del capitolo; gli errori di indentazione sono quasi sempre spazi misti a tab.</p>
+</section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">A cosa serve pyproject.toml?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>File di configurazione moderno di un progetto Python: metadati, dipendenze, script CLI e build backend secondo la PEP 621.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Come installo un progetto in modalità sviluppo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nella root del progetto, con venv attivo: pip install -e . (installazione editabile). Le modifiche al codice sono visibili senza reinstallare.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Quale comando produce wheel e sdist?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Dopo pip install build, eseguire python -m build nella root: i file compaiono in dist/ (.whl e .tar.gz).</p></div></details>
 </div></section>
@@ -427,3 +430,5 @@ Verificate titolo, edizione e **prezzo attuale** su Amazon.it. Link partner — 
 </div>
 </section>
 <aside class="rx-follow"><h3>Resta in tema</h3><p>Tutorial robotica, Python e domotica su Robot Éducatif.</p></aside>
+
+<p><strong>Consiglio pratico:</strong> Eseguite lo script da terminale nella cartella del capitolo; gli errori di indentazione sono quasi sempre spazi misti a tab.</p>

@@ -14,18 +14,18 @@ faqSchema:
     answer: "No — ecosistemi diversi."
 ---
 
-Alcuni link di questa pagina sono di affiliazione. Se acquisti tramite questi link possiamo ricevere una commissione senza costi aggiuntivi per te. I prezzi sono **indicativi su Amazon.it / UE (ottobre 2026)**; verifica sempre prezzo e contenuto del pacco.
+Alcuni link di questa pagina sono di affiliazione. Se acquisti tramite questi link possiamo ricevere una commissione senza costi aggiuntivi per te. I prezzi sono <strong>indicativi su Amazon.it / UE (ottobre 2026)</strong>; verifica sempre prezzo e contenuto del pacco.
 
-> **Aggiornamento 23/10/2026**: LEGO Education ha ritirato SPIKE Essential e SPIKE Prime dalla vendita diretta dal 30 giugno 2026; restano solo scorte dei rivenditori. I prezzi SPIKE citati sotto (289 € e 379 €) sono gli **ultimi prezzi di catalogo LEGO**, non listini Amazon.it garantiti. In Italia: cerca scorte su Amazon.it o rivenditori school; dettagli sul [marchio LEGO](/marque-lego/) o [EN LEGO Education](/en/lego-education-brand/).
+> <strong>Aggiornamento 23/10/2026</strong>: LEGO Education ha ritirato SPIKE Essential e SPIKE Prime dalla vendita diretta dal 30 giugno 2026; restano solo scorte dei rivenditori. I prezzi SPIKE citati sotto (289 € e 379 €) sono gli <strong>ultimi prezzi di catalogo LEGO</strong>, non listini Amazon.it garantiti. In Italia: cerca scorte su Amazon.it o rivenditori school; dettagli sul [marchio LEGO](/marque-lego/) o [EN LEGO Education](/en/lego-education-brand/).
 
-«**Meglio un mBot o un robot LEGO?**» — la domanda torna di continuo nelle famiglie che vogliono **un solo grande acquisto** per la ripresa o Natale. Non c’è un vincitore universale: **LEGO Education** eccelle quando il bambino vive per la **costruzione** e l’ecosistema **mattoncini + curriculum**; **Makeblock (mBot / mBot2)** eccelle quando si vuole un **robot su ruote compatto**, un percorso **mBlock / Scratch** ben documentato e spesso un **prezzo d’ingresso** più basso.
+«<strong>Meglio un mBot o un robot LEGO?</strong>» — la domanda torna di continuo nelle famiglie che vogliono <strong>un solo grande acquisto</strong> per la ripresa o Natale. Non c’è un vincitore universale: <strong>LEGO Education</strong> eccelle quando il bambino vive per la <strong>costruzione</strong> e l’ecosistema <strong>mattoncini + curriculum</strong>; <strong>Makeblock (mBot / mBot2)</strong> eccelle quando si vuole un <strong>robot su ruote compatto</strong>, un percorso <strong>mBlock / Scratch</strong> ben documentato e spesso un <strong>prezzo d’ingresso</strong> più basso.
 
-Con «robot LEGO» intendiamo soprattutto **[LEGO Education](/marque-lego/) SPIKE Essential**, **SPIKE Prime** e il vecchio **LEGO Mindstorms Robot Inventor (51515)** — quest’ultimo **non è più venduto nuovo** da LEGO dalla fine del 2022, ma circola ancora **usato**. **Word Blocks** = programmazione a blocchi tipo Scratch 3 nell’app SPIKE.
+Con «robot LEGO» intendiamo soprattutto <strong>[LEGO Education](/marque-lego/) SPIKE Essential</strong>, <strong>SPIKE Prime</strong> e il vecchio <strong>LEGO Mindstorms Robot Inventor (51515)</strong> — quest’ultimo <strong>non è più venduto nuovo</strong> da LEGO dalla fine del 2022, ma circola ancora <strong>usato</strong>. <strong>Word Blocks</strong> = programmazione a blocchi tipo Scratch 3 nell’app SPIKE.
 
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="cat-answer">La risposta in 30 secondi</h2>
-<p><strong>mBot / mBot2</strong> for a rolling Scratch→Python robot on a tighter budget. <strong>LEGO SPIKE</strong> when building and FLL matter — Prime no longer sold new by LEGO since 30/06/2026.</p>
+<p><strong>mBot / mBot2</strong> per un robot su ruote Scratch → Python con budget contenuto. <strong>LEGO SPIKE</strong> se conta la costruzione Technic e la FLL — Prime non più venduto nuovo da LEGO dal 30/06/2026.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/models/makeblock-mbot2.webp" alt="Makeblock mBot2" width="1200" height="800" loading="eager" decoding="async" /></figure>
 </section>
@@ -34,9 +34,9 @@ Con «robot LEGO» intendiamo soprattutto **[LEGO Education](/marque-lego/) SPIK
 <h2 id="points">Cosa verificare prima dell’acquisto</h2>
 <p class="gt-section-intro">Tre controlli prima di scegliere tra mBot e LEGO SPIKE.</p>
 <div class="gt-points__grid">
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Age</h3><p class="gt-point__text">mBot from ~8 with an adult; SPIKE when rebuild time is a plus.</p></div>
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Stock</h3><p class="gt-point__text">SPIKE: reseller only in 2026 — verify pack and apps.</p></div>
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Software</h3><p class="gt-point__text">mBlock vs LEGO SPIKE app — install before unboxing.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Età</h3><p class="gt-point__text">mBot da ~8 anni con un adulto; SPIKE se piace ricostruire spesso.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Stock</h3><p class="gt-point__text">SPIKE: solo rivenditori nel 2026 — verificate confezione e app.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Software</h3><p class="gt-point__text">mBlock o app LEGO SPIKE — installate prima di aprire la scatola.</p></div>
 </div>
 </section>
 
@@ -45,15 +45,15 @@ Con «robot LEGO» intendiamo soprattutto **[LEGO Education](/marque-lego/) SPIK
 <div class="rx"><div class="cmp">
 <article class="cmp-c v"><div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot</h3></div>
 <div class="cmp-body"><a href="/go/az-it-2b788b17eb/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Scratch / mBlock</li></ul><p><strong>−</strong></p><ul><li>Limited Python</li></ul><p><strong>Main drawback:</strong> RJ25 not on mBot2.</p></div></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Scratch / mBlock</li></ul><p><strong>−</strong></p><ul><li>Python limitato</li></ul><p><strong>Limite principale:</strong> connettori RJ25 non su mBot2.</p></div></div>
 <div class="cmp-foot"><span class="price"><b>≈ 95 €</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-it-2b788b17eb/" rel="sponsored nofollow noopener" target="_blank">Amazon.it</a></div></article>
 <article class="cmp-c v"><div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot2</h3></div>
 <div class="cmp-body"><a href="/go/az-it-9c79b7f2c0/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot2.webp" alt="mBot2" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Python, CyberPi</li></ul><p><strong>−</strong></p><ul><li>Higher price</li></ul><p><strong>Main drawback:</strong> mBuild only.</p></div></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Python, CyberPi</li></ul><p><strong>−</strong></p><ul><li>Prezzo più alto</li></ul><p><strong>Limite principale:</strong> solo bus mBuild, non RJ25.</p></div></div>
 <div class="cmp-foot"><span class="price"><b>≈ 175 €</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-it-9c79b7f2c0/" rel="sponsored nofollow noopener" target="_blank">Amazon.it</a></div></article>
 <article class="cmp-c v"><div class="brand"><b>LEGO Education</b></div><div><h3 class="pname">SPIKE Essential</h3></div>
 <div class="cmp-body"><a href="/go/az-it-350009dc68/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/lego-spike-essential.webp" alt="SPIKE Essential" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Technic building</li></ul><p><strong>−</strong></p><ul><li>Reseller stock</li></ul><p><strong>Main drawback:</strong> Not sold direct by LEGO.</p></div></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Costruzione Technic</li></ul><p><strong>−</strong></p><ul><li>Solo scorte rivenditori</li></ul><p><strong>Limite principale:</strong> non più in vendita diretta LEGO.</p></div></div>
 <div class="cmp-foot"><span class="price"><b>Vedi scheda</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-it-350009dc68/" rel="sponsored nofollow noopener" target="_blank">Amazon.it</a></div></article>
 </div></div>
 </section>
@@ -73,65 +73,65 @@ Con «robot LEGO» intendiamo soprattutto **[LEGO Education](/marque-lego/) SPIK
 
 <h2 id="philosophies">1. Due filosofie di prodotto</h2>
 
-| | **mBot / mBot2 (Makeblock)** | **LEGO SPIKE (Essential / Prime)** |
+| | <strong>mBot / mBot2 (Makeblock)</strong> | <strong>LEGO SPIKE (Essential / Prime)</strong> |
 |--|------------------------------|-------------------------------------|
-| **Cuore del prodotto** | Telaio robot + elettronica [Makeblock](/it/marchio-makeblock/) | Hub programmabile + motori / sensori + mattoncini |
-| **Montaggio** | Kit «piccolo robot» (viti, porte dedicate) | **LEGO Technic** — ricostruzione continua |
-| **Software principale** | **mBlock** (stile Scratch); Python forte su **mBot2** | App **LEGO SPIKE**: **Word Blocks** poi **Python** |
-| **Community** | Molti tutorial su **mBot** | Risorse **FLL** (FIRST LEGO League — gara scolastica di robotica) e docenti |
-| **Prezzo d’ingresso indicativo** | **89,99 €** (mBot) e **169,99 €** (mBot2) su Amazon.it il 9 novembre 2026 | **Non più venduto diretto da LEGO dal 30/06/2026**: scorte rivenditori, prezzi variabili (ultimo catalogo: 289 € Essential, 379 € Prime) |
+| <strong>Cuore del prodotto</strong> | Telaio robot + elettronica [Makeblock](/it/marchio-makeblock/) | Hub programmabile + motori / sensori + mattoncini |
+| <strong>Montaggio</strong> | Kit «piccolo robot» (viti, porte dedicate) | <strong>LEGO Technic</strong> — ricostruzione continua |
+| <strong>Software principale</strong> | <strong>mBlock</strong> (stile Scratch); Python forte su <strong>mBot2</strong> | App <strong>LEGO SPIKE</strong>: <strong>Word Blocks</strong> poi <strong>Python</strong> |
+| <strong>Community</strong> | Molti tutorial su <strong>mBot</strong> | Risorse <strong>FLL</strong> (FIRST LEGO League — gara scolastica di robotica) e docenti |
+| <strong>Prezzo d’ingresso indicativo</strong> | <strong>89,99 €</strong> (mBot) e <strong>169,99 €</strong> (mBot2) su Amazon.it il 9 novembre 2026 | <strong>Non più venduto diretto da LEGO dal 30/06/2026</strong>: scorte rivenditori, prezzi variabili (ultimo catalogo: 289 € Essential, 379 € Prime) |
 
 <h2 id="ages">2. Fascia d’età e autonomia reale</h2>
 
 | Pubblico | Orientamento |
 |--------|-------------|
-| **6–8**, primo approccio «scuola + mattoncini» | **SPIKE Essential** se ancora disponibile; altrimenti [robot 5 anni / senza schermo](/it/robot-programmabile-5-anni/) + mini-progetti |
-| **8–10**, PC Windows disponibile, voglia di **Scratch robot** | **mBot**: ottimo rapporto tempo / euro; [recensione mBot](/it/mbot-recensione-vale-la-pena/) |
-| **10+**, ama **costruire** 1 h poi **programmare** 1 h | **SPIKE Prime** era eccellente, ma non è più in vendita diretta: **mBot2** è l’alternativa disponibile più vicina (Python, sensori) |
-| Genitore pronto a cercare **usato** | **Robot Inventor 51515** può valere se il prezzo è basso **e** accetti incertezza a lungo termine |
+| <strong>6–8</strong>, primo approccio «scuola + mattoncini» | <strong>SPIKE Essential</strong> se ancora disponibile; altrimenti [robot 5 anni / senza schermo](/it/robot-programmabile-5-anni/) + mini-progetti |
+| <strong>8–10</strong>, PC Windows disponibile, voglia di <strong>Scratch robot</strong> | <strong>mBot</strong>: ottimo rapporto tempo / euro; [recensione mBot](/it/mbot-recensione-vale-la-pena/) |
+| <strong>10+</strong>, ama <strong>costruire</strong> 1 h poi <strong>programmare</strong> 1 h | <strong>SPIKE Prime</strong> era eccellente, ma non è più in vendita diretta: <strong>mBot2</strong> è l’alternativa disponibile più vicina (Python, sensori) |
+| Genitore pronto a cercare <strong>usato</strong> | <strong>Robot Inventor 51515</strong> può valere se il prezzo è basso <strong>e</strong> accetti incertezza a lungo termine |
 
 Per l’età: [miglior robot programmabile per bambini](/it/miglior-robot-programmabile-per-bambini/). Guida età (in francese): [/programmation-enfant-a-quel-age-commencer/](/programmation-enfant-a-quel-age-commencer/).
 
-<h2 id="getting-started">3. Primi passi (bambini **e** adulti)</h2>
+<h2 id="getting-started">3. Primi passi (bambini <strong>e</strong> adulti)</h2>
 
 ### Makeblock mBot / mBot2
 
-- **Installazione**: **mBlock** sul computer; **USB** o **Bluetooth** — i primi passi su Windows a volte sono **capricciosi**; vedi [installare mBlock](/it/installare-mblock-5-windows/) e [problemi Bluetooth](/it/mblock-bluetooth-problemi/).
-- **Curva bambino**: una volta connesso, i **blocchi** ricordano Scratch; attività linea / ostacolo si prototipano in fretta.
+- <strong>Installazione</strong>: <strong>mBlock</strong> sul computer; <strong>USB</strong> o <strong>Bluetooth</strong> — i primi passi su Windows a volte sono <strong>capricciosi</strong>; vedi [installare mBlock](/it/installare-mblock-5-windows/) e [problemi Bluetooth](/it/mblock-bluetooth-problemi/).
+- <strong>Curva bambino</strong>: una volta connesso, i <strong>blocchi</strong> ricordano Scratch; attività linea / ostacolo si prototipano in fretta.
 
 ### LEGO SPIKE
 
-- **Installazione**: app LEGO **tablet / PC**; account e aggiornamenti dipendono dal dispositivo.
-- **Curva bambino**: la **parte costruzione** dura più di un mBot già a forma di auto; per alcuni è un **plus** (orgoglio del modello), per altri una **barriera** («voglio programmare subito»).
+- <strong>Installazione</strong>: app LEGO <strong>tablet / PC</strong>; account e aggiornamenti dipendono dal dispositivo.
+- <strong>Curva bambino</strong>: la <strong>parte costruzione</strong> dura più di un mBot già a forma di auto; per alcuni è un <strong>plus</strong> (orgoglio del modello), per altri una <strong>barriera</strong> («voglio programmare subito»).
 
 <h2 id="six-months">4. Evoluzione — cosa succede tra sei mesi?</h2>
 
 ### LEGO
 
-- **Ricostruzione**: lo stesso hub alimenta **decine** di modelli ufficiali e invenzioni personali.
-- **Gare**: **FLL** (FIRST LEGO League) e attività competitive allineate a **SPIKE Prime** (+ espansione Competition per club).
-- **Costo lungo termine**: set complementari, tavoli di gioco, accessori mattoncini.
+- <strong>Ricostruzione</strong>: lo stesso hub alimenta <strong>decine</strong> di modelli ufficiali e invenzioni personali.
+- <strong>Gare</strong>: <strong>FLL</strong> (FIRST LEGO League) e attività competitive allineate a <strong>SPIKE Prime</strong> (+ espansione Competition per club).
+- <strong>Costo lungo termine</strong>: set complementari, tavoli di gioco, accessori mattoncini.
 
 ### mBot
 
-- **Estensioni**: sensori e pack Makeblock (RJ25 storici sul mBot classico, **mBuild** su mBot2) — [accessori mBot](/it/accessori-mbot-da-dove-iniziare/).
-- **Codice**: passaggio naturale a **Python** su **mBot2** senza cambiare marca — [mBot vs mBot2](/it/mbot-vs-mbot2/).
-- **Costruzione**: non «ricostruisci un dinosauro Technic»; la crescita è piuttosto **sensore + algoritmo**.
+- <strong>Estensioni</strong>: sensori e pack Makeblock (RJ25 storici sul mBot classico, <strong>mBuild</strong> su mBot2) — [accessori mBot](/it/accessori-mbot-da-dove-iniziare/).
+- <strong>Codice</strong>: passaggio naturale a <strong>Python</strong> su <strong>mBot2</strong> senza cambiare marca — [mBot vs mBot2](/it/mbot-vs-mbot2/).
+- <strong>Costruzione</strong>: non «ricostruisci un dinosauro Technic»; la crescita è piuttosto <strong>sensore + algoritmo</strong>.
 
-<h2 id="recap">5. Riepilogo — quale è meglio **per me**?</h2>
+<h2 id="recap">5. Riepilogo — quale è meglio <strong>per me</strong>?</h2>
 
 | Priorizzi… | Inclina verso… |
 |-----------------|---------------|
-| **Budget** stretto, robot su ruote + sensori subito | **mBot** |
-| **Scratch → Python**, matrice LED / micro, **prezzo** moderato | **mBot2** |
-| **Costruzione LEGO**, progetti FLL o rebuild continuo | **SPIKE Prime** (o **Essential** se più piccolo), se trovi scorte; altrimenti **mBot2** |
-| Primo LEGO code senza budget Prime | **SPIKE Essential** (scorte); altrimenti **mBot** |
-| Usato / nostalgia Mindstorms | **Robot Inventor** (se prezzo e stato ok — **fuori produzione**) |
+| <strong>Budget</strong> stretto, robot su ruote + sensori subito | <strong>mBot</strong> |
+| <strong>Scratch → Python</strong>, matrice LED / micro, <strong>prezzo</strong> moderato | <strong>mBot2</strong> |
+| <strong>Costruzione LEGO</strong>, progetti FLL o rebuild continuo | <strong>SPIKE Prime</strong> (o <strong>Essential</strong> se più piccolo), se trovi scorte; altrimenti <strong>mBot2</strong> |
+| Primo LEGO code senza budget Prime | <strong>SPIKE Essential</strong> (scorte); altrimenti <strong>mBot</strong> |
+| Usato / nostalgia Mindstorms | <strong>Robot Inventor</strong> (se prezzo e stato ok — <strong>fuori produzione</strong>) |
 
 <h2 id="verdict">6. Nessun vincitore — una scelta di design</h2>
 
-- Il kit **migliore** è quello che **esce dalla scatola** regolarmente.
-- Se il bambino rifiuta «montare prima di programmare», un set **LEGO** pesante può frustrare; al contrario, un **fan dei mattoncini** può trovare il **mBot** «troppo fisso» visivamente.
+- Il kit <strong>migliore</strong> è quello che <strong>esce dalla scatola</strong> regolarmente.
+- Se il bambino rifiuta «montare prima di programmare», un set <strong>LEGO</strong> pesante può frustrare; al contrario, un <strong>fan dei mattoncini</strong> può trovare il <strong>mBot</strong> «troppo fisso» visivamente.
 
 Per un panorama più ampio: [quale robot educativo nel 2026](/it/miglior-robot-educativo-2026/).
 
@@ -148,13 +148,14 @@ Per un panorama più ampio: [quale robot educativo nel 2026](/it/miglior-robot-e
 
 ---
 
-**In sintesi**: **mBot** vince spesso su **prezzo, semplicità del robot su ruote e documentazione Scratch**; **LEGO SPIKE Prime** su **costruzione, curriculum e FLL**, ma LEGO non lo vende più in diretto dal 30/06/2026: per un acquisto nuovo in Italia, **mBot2** è l’alternativa più vicina. Alternative SPIKE (in francese): [/alternatives-lego-spike-comparatif-2026/](/alternatives-lego-spike-comparatif-2026/). Scegli ciò che **motiva tuo figlio**, non il logo sulla scatola.
+<strong>In sintesi</strong>: <strong>mBot</strong> vince spesso su <strong>prezzo, semplicità del robot su ruote e documentazione Scratch</strong>; <strong>LEGO SPIKE Prime</strong> su <strong>costruzione, curriculum e FLL</strong>, ma LEGO non lo vende più in diretto dal 30/06/2026: per un acquisto nuovo in Italia, <strong>mBot2</strong> è l’alternativa più vicina. Alternative SPIKE (in francese): [/alternatives-lego-spike-comparatif-2026/](/alternatives-lego-spike-comparatif-2026/). Scegli ciò che <strong>motiva tuo figlio</strong>, non il logo sulla scatola.
 
-**Scaricare mBlock e iniziare**: [scaricare mBlock 5](/it/scaricare-mblock-5-gratis/) · [primo programma mBot](/it/primo-programma-mbot/).
+<strong>Scaricare mBlock e iniziare</strong>: [scaricare mBlock 5](/it/scaricare-mblock-5-gratis/) · [primo programma mBot](/it/primo-programma-mbot/).
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Conclusione</h2>
-<p>Pick the kit that <strong>leaves the box</strong> regularly: mBot for budget Scratch, mBot2 for multi-year Python, LEGO SPIKE only with confirmed reseller stock.</p>
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Scegliete il kit che <strong>esce dalla scatola</strong> spesso: mBot per budget e Scratch, mBot2 per anni di Python, LEGO SPIKE solo con stock rivenditore verificato.</p>
+<p><strong>Consiglio pratico:</strong> Prima seduta: collegate in USB, caricate un esempio ufficiale Makeblock e solo dopo provate il Bluetooth.</p>
 </section>
 
 <section class="gt-faq" aria-labelledby="gt-faq-title">
