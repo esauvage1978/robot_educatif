@@ -1,9 +1,16 @@
 ---
 title: "Kit robot Arduino : lequel choisir pour débuter ? Comparatif 2026"
-description: "Voiture ELEGOO V4.0 à 79,99 € et Penguin Bot à 37,99 € (amazon.fr, 16 novembre 2026) : âge, contenu du kit et premier programme Arduino."
+description: "Kit robot Arduino 2026 : ELEGOO voiture V4.0 et Penguin Bot, prix relevés sur Amazon.fr, âge conseillé et premier sketch pour débuter."
 pubDate: "2026-02-18"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-19"
 heroImage: "../../assets/blog-heroes/hero-mbot-vs.webp"
+faqSchema:
+  - question: "Quel kit Arduino choisir pour un ado de 12 ans ?"
+    answer: "La voiture ELEGOO V4.0 convient en autonomie progressive ; le Penguin Bot reste plus doux vers 8–10 ans avec un adulte."
+  - question: "Faut-il déjà savoir programmer ?"
+    answer: "Non : les kits livrent des exemples .ino ; il faut accepter de lire la notice et l’IDE Arduino la première fois."
+  - question: "Arduino ou mBot pour débuter ?"
+    answer: "mBot vers 8 ans en blocs ; kit Arduino vers 12 ans quand l’enfant veut comprendre chaque fil et module."
 amazonPreset: "general"
 categories:
   - "Guide"
@@ -28,7 +35,76 @@ import ComparisonTable from '../../components/ComparisonTable.astro';
 
 <AffiliateDisclosure variant="compact" />
 
-Pour un premier robot Arduino qui roule, la voiture **ELEGOO V4.0** est le kit de cette page. Au relevé amazon.fr du 16 novembre 2026, 6 h 10, elle est à **79,99 €**. ELEGOO indique 13 ans et plus. Pour un budget plus bas, le **Penguin Bot** blanc V2.0 est à **37,99 €** le même jour : un bipède, à partir de 8 ans si un adulte reste à côté. Les montants viennent de ce relevé, les fonctions des fiches Amazon et de la page du fabricant. Ce guide ne repose pas sur un essai en atelier. Si vous préférez un robot **déjà assemblé** sur base Arduino (Nano ESP32), voyez notre [déballage Arduino Alvik](/deballage-arduino-alvik-mise-en-route/) — autre porte d’entrée que les kits voiture ou [OSOYOO Sport Car](/unboxing-osoyoo-sport-car-v1-arduino/).
+<nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/">Accueil</a> · <a href="/categorie/guide/">Guides</a> · Kit robot Arduino</nav>
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Pour un **premier robot qui roule en Arduino**, choisissez la **voiture ELEGOO V4.0** (**79,99 €** le 19 décembre 2026, <a href="/go/az-fr-501904de2c/">Amazon.fr</a>). Budget serré ou enfant **8–10 ans** : **Penguin Bot** (**37,99 €** le même jour, <a href="/go/az-fr-3aae765c74/">Amazon.fr</a>) avec un adulte au montage. Prévoyez une soirée pour installer l’IDE Arduino.</p>
+</div><div class="ans-i"><img src="/images/products/elegoo-robot-car.webp" alt="Voiture robot ELEGOO V4.0" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant d’acheter</h2>
+<p class="gt-section-intro">Kit robot Arduino : trois questions qui évitent un carton trop technique ou trop jouet pour l’âge visé.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Âge réel</h3><p class="gt-point__text">Penguin Bot dès 8 ans avec adulte ; voiture ELEGOO plutôt 12–14 ans pour le câblage seul.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Temps adulte</h3><p class="gt-point__text">IDE Arduino, port COM et premiers échecs de compilation : comptez quelqu’un la première fois.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Alternative fermée</h3><p class="gt-point__text">Pas prêt pour l’électronique ? Le <a href="/mbot-avis-faut-il-acheter-pour-un-enfant/">mBot</a> démarre en blocs avant le C pur.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Les deux kits ELEGOO de ce guide</h2>
+<div class="rx"><div class="cmp">
+<article class="cmp-c v">
+<div class="brand"><b>ELEGOO</b></div>
+<div><h3 class="pname">Smart Robot Car V4.0</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-501904de2c/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/elegoo-robot-car.webp" alt="ELEGOO voiture robot" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Ultrason, ligne, télécommande IR</li><li>Carte UNO R3 et exemples .ino</li><li>Projets longs pour le collège</li></ul><p><strong>−</strong></p><ul><li>Montage 1–3 h</li><li>Notice souvent en anglais</li></ul><p><strong>Principal défaut :</strong> Caméra ou Wi-Fi selon la fiche du jour — vérifiez la liste des pièces.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>79,99 €</b></span><span class="when">Relevé le 19 décembre 2026</span><a class="cta v" href="/go/az-fr-501904de2c/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a> </div>
+</article>
+<article class="cmp-c v">
+<div class="brand"><b>ELEGOO</b></div>
+<div><h3 class="pname">Penguin Bot V2.0</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-3aae765c74/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/elegoo-penguin.webp" alt="ELEGOO Penguin Bot" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Bipède ludique, montage ~30 min</li><li>Programme d’exemple dès l’assemblage</li><li>Prix d’entrée bas</li></ul><p><strong>−</strong></p><ul><li>Moins de capteurs que la voiture</li><li>Adulte recommandé avant 10 ans</li></ul><p><strong>Principal défaut :</strong> Peu d’extensions capteurs sans modules à part.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>37,99 €</b></span><span class="when">Relevé le 19 décembre 2026</span><a class="cta v" href="/go/az-fr-3aae765c74/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a> </div>
+</article>
+</div></div>
+</section>
+
+<div class="tableau empile">
+<table>
+<thead><tr>
+<th scope="col">Produit</th>
+<th scope="col">Prix (relevé 19/12/2026)</th>
+<th scope="col">Amazon</th>
+</tr></thead><tbody>
+<tr>
+<td data-label="Produit"><span class="td-val"><strong>ELEGOO Smart Robot Car V4.0</strong></span></td>
+<td data-label="Prix (relevé 19/12/2026)"><span class="td-val" data-amazon-price="1">79,99 €</span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-fr-501904de2c/" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Voir le prix du jour →</a></span></td>
+</tr>
+<tr>
+<td data-label="Produit"><span class="td-val"><strong>ELEGOO Penguin Bot V2.0</strong></span></td>
+<td data-label="Prix (relevé 19/12/2026)"><span class="td-val">37,99 €</span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-fr-3aae765c74/" rel="sponsored nofollow noopener" target="_blank">Voir le prix du jour →</a></span></td>
+</tr>
+<tr>
+<td data-label="Produit"><span class="td-val"><strong>Makeblock mBot (référence blocs)</strong></span></td>
+<td data-label="Prix (relevé 19/12/2026)"><span class="td-val">89,99 €</span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener" target="_blank">Voir le prix du jour →</a></span></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+Pour un premier robot Arduino qui roule, la voiture **ELEGOO V4.0** est le kit de cette page. Au relevé amazon.fr du **19 décembre 2026**, elle est à **79,99 €**. ELEGOO indique 13 ans et plus. Pour un budget plus bas, le **Penguin Bot** blanc V2.0 est à **37,99 €** le même jour : un bipède, à partir de 8 ans si un adulte reste à côté. Les montants viennent de ce relevé, les fonctions des fiches Amazon et de la page du fabricant. Ce guide ne repose pas sur un essai en atelier. Si vous préférez un robot **déjà assemblé** sur base Arduino (Nano ESP32), voyez notre [déballage Arduino Alvik](/deballage-arduino-alvik-mise-en-route/) — autre porte d’entrée que les kits voiture ou [OSOYOO Sport Car](/unboxing-osoyoo-sport-car-v1-arduino/).
 
 <ComparisonTable
   variant="cards"
@@ -57,7 +133,7 @@ Les prix de cette page viennent du relevé amazon.fr du 16 novembre 2026, 6 h 10
 
 ![Voiture robot ELEGOO V4.0 : châssis noir, capteur à ultrasons et module caméra sur le dessus](/images/products/elegoo-robot-car.webp)
 
-C'est le kit le plus complet de cette page pour un premier robot qui roule. La fiche [ELEGOO voiture 4.0](https://www.amazon.fr/dp/B078Y9RYM2?tag=manuso06-21) est à 79,99 €. Son titre nomme la carte UNO R3, le suivi de ligne, le capteur à ultrasons et la télécommande infrarouge. Il ne nomme ni caméra, ni module Wi-Fi, ni notice en français. Le kit du fabricant porte un module caméra sur le châssis. Si la caméra ou le Wi-Fi est la raison de l'achat, ouvrez la liste des pièces sur la fiche du jour. Une autre fiche V4.0 du même relevé n'avait pas de prix.
+C'est le kit le plus complet de cette page pour un premier robot qui roule. La fiche [ELEGOO voiture 4.0](/go/az-fr-501904de2c/) est à 79,99 €. Son titre nomme la carte UNO R3, le suivi de ligne, le capteur à ultrasons et la télécommande infrarouge. Il ne nomme ni caméra, ni module Wi-Fi, ni notice en français. Le kit du fabricant porte un module caméra sur le châssis. Si la caméra ou le Wi-Fi est la raison de l'achat, ouvrez la liste des pièces sur la fiche du jour. Une autre fiche V4.0 du même relevé n'avait pas de prix.
 
 Le châssis et les moteurs sont prévus pour un usage répété, et le [support ELEGOO](/marque-elegoo/) passe par des forums tenus à jour.
 
@@ -67,7 +143,7 @@ ELEGOO situe ce kit à partir de 13 ans. Sur cette page, 12 ans reste envisageab
 
 Le Penguin Bot est un bipède. Il marche, danse, joue de la musique et répond à la télécommande infrarouge. Le montage compte environ une demi-heure. Un programme est déjà chargé : le robot fonctionne dès qu'il est assemblé, puis le code se modifie. Les servomoteurs font découvrir une mécanique articulée, différente d'une voiture. La limite est nette : le capteur livré sert surtout à la télécommande infrarouge. Pour aller plus loin, il faudra d'autres modules.
 
-La fiche [Penguin Bot V2.0](https://www.amazon.fr/dp/B07GVD6GQH?tag=manuso06-21) est à 37,99 € au relevé du 16 novembre. Le titre la décrit comme le Penguin Bot blanc, avec un tutoriel d'assemblage. Il convient à partir de 8 ans si un adulte reste à côté, et vers 10 ans en autonomie partielle.
+La fiche [Penguin Bot V2.0](/go/az-fr-3aae765c74/) est à 37,99 € au relevé du 19 décembre 2026. Le titre la décrit comme le Penguin Bot blanc, avec un tutoriel d'assemblage. Il convient à partir de 8 ans si un adulte reste à côté, et vers 10 ans en autonomie partielle.
 
 ### Autre piste : OSOYOO Sport Car V1.0
 
@@ -251,34 +327,27 @@ Un robot qui tourne en rond a un moteur inversé, ou deux moteurs qui ne tournen
 
 Un code qui ne compile pas manque souvent d'une bibliothèque (AFMotor, Servo, NewPing) ou d'un point-virgule ou d'une accolade. Les bibliothèques s'installent par `Croquis > Inclure une bibliothèque > Gérer les bibliothèques`.
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Ce guide compare des **kits à monter**, pas des robots fermés : la **voiture ELEGOO** gagne sur la durée et les capteurs pour le collège ; le **Penguin Bot** reste le plus doux en famille avec moins de câblage. Installez l’IDE avant le déballage, et poursuivez avec le <a href="/programmation/arduino-c/">parcours Arduino C</a> du site une fois le premier <code>Blink</code> téléversé.</p>
+</section>
 
-### À partir de quel âge ?
-
-Huit ans, avec un adulte, pour le Penguin Bot. Dix ans si l'enfant lit déjà un peu de code avec quelqu'un à côté. Douze ans pour la voiture, et treize ans sur la boîte ELEGOO. En dessous de 8 ans, un robot à boutons ou à cartes est plus adapté. Le détail par âge est dans le tableau plus haut, avec le guide correspondant.
-
-### Faut-il déjà savoir programmer ?
-
-Non. Les kits livrent des exemples et des tutoriels. Il faut en revanche accepter de lire le code et la notice, et de recommencer. Le repère d'âge pour la programmation en général est dans [à quel âge commencer](/programmation-enfant-a-quel-age-commencer/).
-
-### Combien de temps pour s'en servir vraiment ?
-
-Les premières fonctions, écrire sur une broche, lire un capteur, faire une boucle et une condition, prennent un à deux mois à ce rythme d'ado. Un projet avec plusieurs capteurs, que l'enfant mène seul, se situe plutôt entre trois et six mois. Le Wi-Fi, plusieurs fichiers et des idées plus lourdes demandent souvent une année. Ce sont des ordres de grandeur, pas un calendrier garanti.
-
-### Les pièces d'un kit marchent-elles sur un autre ?
-
-Oui pour l'essentiel. La plupart des capteurs et modules prévus pour une UNO fonctionnent sur les cartes compatibles. On peut mélanger les composants de plusieurs kits.
-
-### À l'école ou au collège ?
-
-Arduino est très utilisé en technologie au collège et au lycée, y compris dans les programmes. Un kit voiture ELEGOO tient dans un travail pratique d'environ deux heures, si le montage n'est pas découvert le jour même.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">À partir de quel âge pour un kit Arduino ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>8 ans avec adulte (Penguin Bot), 12 ans pour la voiture ELEGOO en autonomie progressive — voir le tableau par âge plus haut.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Faut-il déjà savoir programmer ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Non : les exemples .ino suffisent pour débuter ; il faut lire la notice et accepter de recommencer après une erreur de compilation.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Arduino ou Raspberry Pi pour un premier robot ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Arduino pour capteurs et moteurs en temps réel ; Raspberry Pi pour caméra, serveur ou IA — voir <a href="/raspberry-pi-ou-kit-robot-ado-guide/">notre comparatif ado</a>.</p></div>
+</details>
+</div>
+</section>
 
 Après la voiture, un ado peut passer à l'ESP32 et à des capteurs reliés à Home Assistant : température, présence, qualité de l'air, petite station météo. Les pistes sont dans les [projets ESP32](/domotique/projets-esp32-domotique/) et le [capteur de température ESPHome](/domotique/esp32-esphome-capteur-temperature/).
-
-### Quel kit Arduino choisir pour un cadeau de Noël ?
-
-Pour un enfant de 8 à 10 ans, le Penguin Bot est le plus doux à prendre en main, avec un adulte pour le montage. Pour un ado de 12 ans et plus qui aime bricoler, la voiture ELEGOO offre plus de capteurs et de projets. Dans les deux cas, prévoyez quelqu'un pour installer l'IDE Arduino la première fois : c'est souvent l'étape qui bloque.
-
-### Arduino ou Raspberry Pi pour un premier robot ?
-
-Arduino convient pour un premier robot : la carte est simple, robuste et se programme en C depuis l'IDE Arduino. Le Raspberry Pi est un petit ordinateur complet, plus adapté à des projets avec caméra, écran ou serveur. Pour comparer les deux approches, voyez [Raspberry Pi ou kit robot ado ?](/raspberry-pi-ou-kit-robot-ado-guide/).
