@@ -1,89 +1,115 @@
 ---
 layout: ../../layouts/DePost.astro
-title: "Lernroboter mit 8 Jahren: Blöcke, Sensoren, kurzer Aufbau"
-description: "Mit 8 Jahren, oft in der 3. Klasse: von Pfeilfolgen zu Scratch-Blöcken, einem Sensor und einem Aufbau an einem Abend. mBot, Codey Rocky oder ELEGOO Penguin Bot: Kriterien, Budget, Einrichtung, Kontrolle."
-updated: "31. Oktober 2026"
+title: "Lernroboter mit 8 Jahren: mBot, Codey Rocky oder Penguin"
+description: "Mit 8 Jahren: Scratch-Blöcke, ein Sensor und ein Aufbau an einem Abend. mBot, Codey Rocky oder ELEGOO Penguin — Kriterien und Preise Amazon.de."
+updated: "18. Dezember 2026"
+heroImage: "/images/illustrations/robot-enfant-6-ans.webp"
 faqSchema:
-  - question: "Welcher Lernroboter passt zu einem Kind mit 8 Jahren?"
-    answer: "Der Makeblock mBot ist die übliche Referenz: kurzer Aufbau, Scratch-ähnliche Blöcke in mBlock, Ultraschallsensor und Linienfolger. Codey Rocky passt, wenn das Kind nicht schrauben will; der ELEGOO Penguin Bot ist ein kleinerer, spielerischer Aufbau mit kleinerem Budget."
+  - question: "Welcher Lernroboter passt zu 8 Jahren?"
+    answer: "Makeblock mBot: kurzer Aufbau, mBlock-Blöcke, Ultraschall und Linie. Codey Rocky ohne Schrauben; Penguin Bot als spielerischer Aufbau mit kleinerem Budget."
   - question: "Muss das Kind Scratch schon kennen?"
-    answer: "Nein. Scratch und mBlock arbeiten mit farbigen Blöcken, die man zusammensteckt. Das Kind lernt beim Machen; für die ersten zwei, drei Sitzungen sollte ein Erwachsener dabeisitzen."
-  - question: "Brauchen wir für mBlock einen Windows-PC?"
-    answer: "Nein. mBlock 5 läuft unter Windows, macOS und auf Tablets. Prüfen Sie vor dem Kauf die aktuellen Systemvoraussetzungen von Makeblock für das Gerät, das Sie wirklich benutzen."
+    answer: "Nein. Farbige Blöcke lernt man beim Machen; die ersten zwei, drei Sitzungen mit einem Erwachsenen planen."
+  - question: "Brauchen wir einen Windows-PC?"
+    answer: "Nein. mBlock 5 läuft unter Windows, macOS und auf Tablets — Systemvoraussetzungen vor dem Kauf prüfen."
 ---
 
-Einige Links auf dieser Seite sind Partnerlinks. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision, ohne Mehrkosten für Sie. Preise unterscheiden sich je nach Land und ändern sich oft, deshalb nennen wir hier keine Zahl: Öffnen Sie das Angebot bei Amazon.de und prüfen Sie Tagespreis, genauen Kit-Namen und Lieferdatum.
+Einige Links sind Partnerlinks. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision, ohne Mehrkosten für Sie. Preise unten stammen aus einem datierten Amazon-Releve — bitte Tagespreis, Kit-Name und Lieferung auf der Shop-Seite prüfen.
 
-**Mit 8 Jahren wählen Sie einen Roboter, den das Kind in Blöcken programmiert, mit mindestens einem Sensor, und den ein Erwachsener an einem Stück aufbaut.** Oft ist das die 3. Klasse. Ein Kind in diesem Alter bleibt bei einer Aufgabe, die es mag, eher 20 bis 40 Minuten, liest eine kurze Anleitung selbst und kann ein einfaches Programm Ihnen oder einem Freund erklären. Wer lieber bei der Pfeil-Fernbedienung bleibt und noch langsam liest, ist mit dem [Ratgeber für 7 Jahre](/de/lernroboter-7-jahre/) besser bedient.
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">Die Antwort in 30 Sekunden</h2>
+<p><strong>Bauen und Blöcke:</strong> <strong>Makeblock mBot</strong>. <strong>Heute programmieren, kein Schrauben:</strong> <strong>Codey Rocky</strong>. <strong>Spielerischer Aufbau, kleineres Budget:</strong> <strong>ELEGOO Penguin Bot</strong>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/lot1/mbot-premier-hero.webp" alt="Makeblock mBot mit Ultraschallsensor" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
 
-Jetzt geht es um kleine Projekte statt einzelner Befehlsfolgen: einer schwarzen Linie folgen, vor einer Wand stehen bleiben, ein Wort über eine LED-Matrix laufen lassen. Zwei Namen tauchen dabei ständig auf. **Scratch** ist eine kostenlose, visuelle Programmiersprache: Statt Text zu tippen, steckt man farbige Blöcke zusammen wie Bausteine. **mBlock** ist die Software von Makeblock, die auf Scratch aufbaut und die Blöcke ergänzt, mit denen man einen echten Roboter steuert. Ein Kind, das Scratch aus der Schule kennt, findet sich in mBlock sofort zurecht.
+<section class="gt-points">
+<h2 id="points">Worauf Sie mit 8 Jahren achten sollten</h2>
+<ul>
+<li><strong>Software zuerst:</strong> mBlock muss auf dem Gerät laufen, das Sie wirklich nutzen — vor der Bestellung prüfen.</li>
+<li><strong>Sensoren:</strong> Linie, Abstand oder LEDs machen aus Fahren ein Projekt mit Ziel.</li>
+<li><strong>Aufbauzeit:</strong> Etwa 15–30 Minuten mit Erwachsenen, nicht ein ganzer Feiertag mit Kleinteilen.</li>
+<li><strong>Fortschritt:</strong> Blöcke zuerst, Arduino- oder Python-Pfad später — ein Gerät soll mehrere Jahre halten.</li>
+<li><strong>Gesamtbudget:</strong> Wiederaufladbare AA-Akkus, Matte und eventuell ein Sensor extra einplanen.</li>
+</ul>
+</section>
 
-![Makeblock mBot, blaues Aluminium-Fahrgestell mit Ultraschallsensor vorne](/images/lot1/mbot-premier-hero.webp)
+## Warum das Alter zählt
 
-*Makeblock mBot (Bluetooth-Version). Die beiden „Augen“ vorne sind der Ultraschall-Abstandssensor, das Linienfolger-Modul sitzt darunter. Produktfoto.*
+Mit 8 Jahren bleiben viele Kinder 20 bis 40 Minuten bei einer Aufgabe, die sie interessiert. Fehlersuche (« es ging nicht, ich ändere einen Block ») wird normal. Nur noch Pfeiltasten und langsames Lesen? Dann passt der [Guide 7 Jahre](/de/lernroboter-7-jahre/) besser.
 
-## Was sich zwischen 6 und 8 ändert
+Gegenüber [6 Jahren](/de/lernroboter-6-jahre/) sind Bausatz, Blöcke und ein erster Sensor realistisch. Python und große Arduino-Kits warten auf [10 Jahre](/de/lernroboter-10-jahre/).
 
-Gegenüber dem [Ratgeber für 6 Jahre](/de/lernroboter-6-jahre/) werden drei Dinge realistisch. Blöcke funktionieren, weil das Kind Fehlersuche akzeptiert: „Geht nicht, ich ändere die Reihenfolge.“ Ein Bausatz mit Schrauben und bebilderter Anleitung ist möglich, wenn beim ersten Aufbau ein Erwachsener dabei ist. Rollenspiele bleiben wichtig: Ein Roboter, der „den Schatz bewacht“ oder „das Paket liefert“, macht aus einem abstrakten Programm etwas, das man fertig bekommen will.
+## Drei Roboter im Vergleich
 
-## Worauf es ankommt
+<article class="product-box">
+<div class="product-badge">Makeblock</div>
+<h3 class="product-title">mBot (Bluetooth, nicht mBot2)</h3>
+<p class="product-desc">Aluminium-Chassis, Ultraschall, Linie — Blöcke in mBlock, später Arduino.</p>
+<div class="product-stage"><a href="/go/az-de-cba2aade06/"><img src="/images/products/mbot.webp" alt="Makeblock mBot" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Referenz für den ersten « echten » Roboter</li><li>15–20 Min Aufbau mit Erwachsenen</li><li>Große Community</li></ul>
+<div class="cons"><h4>Hauptnachteil</h4><ul><li>Listing muss Bluetooth-mBot sein, nicht mBot2 oder Ersatzteil.</li></ul></div>
+<div class="product-price"><span class="when rxm-noprice">Amazon.de — Stand 18/12/2026 06:25</span></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-de-cba2aade06/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.de</a></div>
+</article>
 
-**Zuerst die Software.** Das Programm muss auf dem Computer oder Tablet laufen, das Sie tatsächlich besitzen. mBlock 5 gibt es für Windows, macOS und Tablets; prüfen Sie die aktuellen Systemvoraussetzungen von Makeblock vor der Bestellung, nicht danach. Planen Sie am ersten Tag etwa eine Stunde eigene Zeit für Installation und Bluetooth-Kopplung ein. Die Schritte stehen in [mBlock 5 unter Windows installieren](/de/mblock-5-installieren-windows/), der Bildschirmaufbau in [Erste Schritte mit mBlock 5](/de/erste-schritte-mblock-5/). Wer die Block-Umgebungen vergleichen möchte, liest [mBlock vs Scratch](/de/mblock-vs-scratch/).
+<article class="product-box">
+<div class="product-badge">Makeblock</div>
+<h3 class="product-title">Codey Rocky</h3>
+<p class="product-desc">Blöcke wie Scratch, später Python — kein Schrauben, eingebauter Akku.</p>
+<div class="product-stage"><a href="/go/az-de-555286575e/"><img src="/images/products/codey-rocky.webp" alt="Codey Rocky" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Ergebnis am selben Tag</li><li>LED-Matrix und Sensoren</li><li>Dieselbe mBlock-Welt wie mBot</li></ul>
+<div class="cons"><h4>Hauptnachteil</h4><ul><li>Erste Bluetooth-Kopplung mit Erwachsenen.</li></ul></div>
+<div class="product-price">
+<span class="product-price-value">108.35 €</span>
+<span class="product-price-kicker">Amazon.de</span>
+<span class="product-price-date">Stand 18/12/2026 06:25</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-de-555286575e/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.de</a></div>
+</article>
 
-**Sensoren erzeugen Projekte.** Ein Linienfolger, ein Ultraschall-Abstandssensor oder programmierbare LEDs machen aus dem Roboter eine Quelle von Herausforderungen: „schneller als beim letzten Mal“, „die Strecke ohne Wandberührung schaffen“. Ein Roboter, der nur geradeaus fährt und abbiegt, ist nach wenigen Wochen langweilig.
+<article class="product-box">
+<div class="product-badge">ELEGOO</div>
+<h3 class="product-title">Penguin Bot V2.0</h3>
+<p class="product-desc">Zweibeiniger Roboter zum Bauen — Modi zum Laufen und Tanzen, später Arduino.</p>
+<div class="product-stage"><a href="/go/az-de-20694a79fe/"><img src="/images/products/elegoo-penguin.webp" alt="ELEGOO Penguin Bot" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Spielerischer Familienaufbau</li><li>Kleineres Budget</li><li>Sofortige Preset-Modi</li></ul>
+<div class="cons"><h4>Hauptnachteil</h4><ul><li>Kein mBlock — kürzeres Block-Ökosystem als mBot.</li></ul></div>
+<div class="product-price">
+<span class="product-price-value">69.99 €</span>
+<span class="product-price-kicker">Amazon.de</span>
+<span class="product-price-date">Stand 18/12/2026 06:25</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-de-20694a79fe/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.de</a></div>
+</article>
 
-**Community und Dokumentation.** Ein weit verbreiteter Roboter bringt YouTube-Tutorials, Arbeitsblätter für Lehrkräfte und Foren mit, sodass Sie nicht jede Aktivität selbst erfinden müssen. Auf dieser Seite zeigen [Ihr erstes mBot-Programm](/de/erstes-mbot-programm/), [mBot-LEDs blinken lassen](/de/mbot-aktivitaet-leds-blinken/) und die [mBot-Projekte für eine Stunde](/de/mbot-ein-stunden-projekte/), wie ein Weg für die Familie aussehen kann.
+## Vergleichstabelle auf einen Blick
 
-**Gesamtbudget statt Kaufpreis.** Rechnen Sie wiederaufladbare AA-Akkus ein, manchmal eine Spielmatte und später vielleicht einen zusätzlichen Sensor. Ein einfacherer Roboter, den Sie mit Strom versorgen und erweitern können, ist besser als ein großes Kit, das halb aufgebaut liegen bleibt. Der [Ratgeber zum mBot-Zubehör](/de/mbot-zubehoer-einstieg/) zeigt, was sich lohnt und was nicht.
+<div class="tableau empile"><table>
+<thead><tr><th scope="col">Modell</th><th scope="col">Alter</th><th scope="col">Code</th><th scope="col">Stärke</th><th scope="col">Shop</th></tr></thead>
+<tbody>
+<tr><td>mBot</td><td>8–12</td><td>Tablet / Blöcke</td><td>Erster Bausatz mit Sensoren</td><td><a href="/go/az-de-cba2aade06/" rel="sponsored nofollow">/go/</a></td></tr>
+<tr><td>Codey Rocky</td><td>6–12</td><td>Tablet / Blöcke → Python</td><td>Ohne Aufbau</td><td><a href="/go/az-de-555286575e/" rel="sponsored nofollow">/go/</a></td></tr>
+<tr><td>Penguin Bot</td><td>8+</td><td>Presets / Arduino später</td><td>Spielerischer Aufbau</td><td><a href="/go/az-de-20694a79fe/" rel="sponsored nofollow">/go/</a></td></tr>
+</tbody>
+</table></div>
 
-## Drei Modelle, die passen
+## Typische Fehler beim Kauf
 
-| Roboter | Programmierung | Aufbau | Strom | Passend für |
-|---|---|---|---|---|
-| Makeblock mBot (Bluetooth) | mBlock-Blöcke, später Arduino-Modus | Etwa 15 Minuten mit einem Erwachsenen | 4 × AA oder optionaler Akkupack | Der übliche erste „richtige“ Roboter, zu Hause oder im Kurs |
-| Makeblock Codey Rocky | mBlock-Blöcke, dann Python | Keiner | Eingebauter Akku | Heute noch programmieren, keine Lust auf Schrauben |
-| ELEGOO Penguin Bot V2.0 | Voreingestellte Modi, später Arduino | Aufbau in der Familie | Batterietyp im Angebot prüfen | Spielerischer erster Aufbau mit kleinerem Budget |
+mBot2 « vorsorglich » kaufen, obwohl Blöcke noch neu sind — die Extra-Features kommen später. Software und Bluetooth dem Kind überlassen: Installation und Paarung bleiben Elternarbeit.
 
-**Makeblock mBot** ist die Referenz ab etwa 8 bis in die ersten Jahre der weiterführenden Schule, solange Sie bei Blöcken bleiben. Makeblock beschreibt aktuell ein Aluminium-Fahrgestell, einen Ultraschallsensor, ein Linienfolger-Modul, einen Lichtsensor, RGB-LEDs, Bluetooth, Blöcke in mBlock und einen Arduino-Modus für später. Der Aufbau braucht ein Kind, das die Bilder liest, und einen Erwachsenen, der den Schraubenzieher hält. Strom kommt aus vier AA-Zellen oder einem optionalen Akkupack; mit AA-Zellen liegt die Laufzeit grob bei einer Stunde, Akkus sind also Pflicht. Herstellerseite: [mBot](https://www.makeblock.com/products/buy-mbot). Unsicher beim Aufbau: [mBot vs Codey Rocky](/de/mbot-vs-codey-rocky/). Jemand drängt zum neueren Modell: [mBot vs mBot2](/de/mbot-vs-mbot2/). Für den längeren Blick: unser [mBot-Test](/de/mbot-test-kaufen/). [Bei Amazon.de ansehen](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21). Prüfen Sie, dass das Angebot den Bluetooth-mBot zeigt, nicht mBot2 und kein Ersatzboard.
+## Nächste Schritte
 
-**Makeblock Codey Rocky** kommt ohne Schraubenzieher aus. Codey ist der abnehmbare Controller mit LED-Matrix, Lautsprecher, Gyroskop sowie Licht- und Geräuschsensor; Rocky ist die Fahrbasis mit Farbsensor an der Unterseite. Dieselbe mBlock-Welt, später ein Schritt zu Python. Richtig, wenn das Kind am selben Tag ein Ergebnis will und keine Lust auf Aufbau hat. [Markenseite Makeblock](/de/marke-makeblock/) · [Bei Amazon.de ansehen](https://www.amazon.de/dp/B07CGH8NZ7?tag=roboteducat00-21).
+[Erstes mBot-Programm](/de/erstes-mbot-programm/) · [mBot vs Codey Rocky](/de/mbot-vs-codey-rocky/) · [Markenseite Makeblock](/de/marke-makeblock/).
 
-**ELEGOO Penguin Bot V2.0** ist ein kleiner zweibeiniger Roboter, der geht, tanzt und mit seinem eigenen Ultraschallsensor Hindernissen ausweicht. Der Aufbau dauert länger als beim mBot und ist am besten als Familiennachmittag geplant. Ab Werk läuft er mit voreingestellten Modi (gehen, tanzen, ausweichen); ELEGOO veröffentlicht den Arduino-Code, ein Elternteil, das programmiert, kann also weitergehen, aber eine Block-Umgebung wie mBlock gibt es nicht. Sehen Sie ihn als spielerischen ersten Aufbau, nicht als die Plattform, die das Kind mit 11 noch programmiert. ELEGOO verkauft mehrere Roboter: den genauen Kit-Namen im Angebot prüfen. [Markenseite ELEGOO](/de/marke-elegoo/) · [Bei Amazon.de ansehen](https://www.amazon.de/dp/B07GVD6GQH?tag=roboteducat00-21).
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p><strong>Unser Tipp:</strong> Bauen und Blöcke für die Grundschule → mBot. Sofort programmieren ohne Schrauben → Codey Rocky. Budget und spielerischer Aufbau → Penguin Bot. Kaufen Sie das Modell, das am ersten Abend wirklich läuft.</p>
+</section>
 
-## Eine einfache Entscheidung
-
-Baut gern, Sie haben einen Abend: mBot. Will sofort programmieren und mag keine Schrauben: Codey Rocky. Kleiner, spielerischer Aufbau zu einem niedrigeren Preis, kürzere Coding-Lebensdauer ist in Ordnung: Penguin Bot.
-
-mBot2 mit Farbdisplay, WLAN und Python lässt sich mit 10 leichter begründen, wenn das Budget da ist. Mit 8 nicht kaufen, nur um „voraus“ zu sein, solange Blöcke noch neu sind; die zusätzlichen Funktionen bleiben zwei Jahre ungenutzt. Siehe [Ratgeber für 10 Jahre](/de/lernroboter-10-jahre/).
-
-## Typische Fehler
-
-Die Selbstständigkeit überschätzen. Mit 8 sind Software installieren, Bluetooth koppeln und Firmware aktualisieren noch Elternarbeit. Die Arbeit des Kindes ist das Programm.
-
-Nach der Altersangabe auf der Schachtel kaufen. Gleichen Sie mit Bewertungen ab, die Verarbeitung, Verständlichkeit der Anleitung und Kundendienst erwähnen.
-
-Die Aufbewahrung vergessen. Eine Sortierbox für Schrauben und Kleinteile, die beim Roboter bleibt, verhindert die eine verlorene Schraube, an der ein Projekt scheitert.
-
-## Woran Sie merken, dass es läuft
-
-Nach dem Aufbau sollte das Kind den Roboter aus mBlock fahren lassen, dann einen Block ändern, etwa eine Geschwindigkeit oder eine Wartezeit, und sehen, dass sich das Verhalten ändert. Diese Schleife ist der ganze Sinn. Ein erstes Programm steht Schritt für Schritt im [ersten mBot-Programm](/de/erstes-mbot-programm/); die Aktivität [Entfernung messen](/de/mbot-aktivitaet-entfernung-messen/) ist eine gute zweite Sitzung, weil sich die Zahl auf dem Bildschirm bewegt, wenn sich eine Hand bewegt.
-
-Wenn Bluetooth nie verbindet, ist das ein Einrichtungsproblem, kein Zeichen, dass das Kind „noch nicht so weit“ ist. Gehen Sie [mBlock-Bluetooth-Probleme lösen](/de/mblock-bluetooth-probleme/) durch, bevor Sie dem Roboter die Schuld geben.
-
-## Danach
-
-Die Ratgeber für [6](/de/lernroboter-6-jahre/) und [7 Jahre](/de/lernroboter-7-jahre/) sind der Schritt zurück, falls Blöcke doch zu früh kommen. Wenn das Kind Textcode, Daten oder eine Kamera will, behandelt der [Ratgeber für 10 Jahre](/de/lernroboter-10-jahre/) den mBot2, danach der [Ratgeber für 12 Jahre](/de/lernroboter-12-jahre/) für Arduino und Raspberry Pi. Die [Übersicht der programmierbaren Roboter für Kinder](/de/bester-programmierbarer-roboter-fuer-kinder/) stellt alle Altersstufen nebeneinander, und [Scratch in Schule und Zuhause](/de/scratch-schule-zuhause-einstieg/) hilft, wenn die Klasse Scratch schon benutzt.
-
-## Fragen von Eltern
-
-### Ist Scratch dasselbe wie mBlock?
-
-Dieselbe Idee, dieselbe Geste: farbige Blöcke, die einrasten. mBlock ergänzt die Kategorien, die man zum Steuern eines Roboters braucht, und lädt das Programm auf die Platine. Eine Projektdatei lässt sich nicht immer unverändert zwischen beiden austauschen, aber ein Kind, das eines kennt, ist im anderen nach Minuten zu Hause.
-
-### Brauchen wir einen Windows-PC?
-
-Nein. mBlock 5 läuft auch unter macOS und auf Tablets. Prüfen Sie die aktuellen Systemvoraussetzungen von Makeblock für das Gerät, das Sie wirklich benutzen, und stellen Sie sicher, dass es Bluetooth hat.
-
-### Sollen wir gleich den mBot2 kaufen?
-
-Nur wenn das Kind Scratch schon flüssig benutzt und Sie wissen, dass es in ein, zwei Jahren zu Python wechselt. Sonst liefert der mBot dieselben ersten zwei Jahre Projekte zu einem niedrigeren Preis; [mBot vs mBot2](/de/mbot-vs-mbot2/) erklärt, wofür Sie den Aufpreis zahlen würden.
+<section class="gt-faq">
+<h2 id="gt-faq-title">Häufige Fragen</h2>
+<details class="gt-fold gt-fold--faq"><summary>Welcher Lernroboter passt zu 8 Jahren?</summary><p>Makeblock mBot: kurzer Aufbau, mBlock-Blöcke, Ultraschall und Linie. Codey Rocky ohne Schrauben; Penguin Bot als spielerischer Aufbau mit kleinerem Budget.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Muss das Kind Scratch schon kennen?</summary><p>Nein. Farbige Blöcke lernt man beim Machen; die ersten zwei, drei Sitzungen mit einem Erwachsenen planen.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Brauchen wir einen Windows-PC?</summary><p>Nein. mBlock 5 läuft unter Windows, macOS und auf Tablets — Systemvoraussetzungen vor dem Kauf prüfen.</p></details>
+</section>

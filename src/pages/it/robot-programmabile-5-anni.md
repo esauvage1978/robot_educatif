@@ -1,123 +1,115 @@
 ---
 layout: ../../layouts/ItPost.astro
-articleTheme: refonte
-title: "Robot a 5 anni senza schermo: Botley, Bee-Bot o Code & Go"
-description: "Robot a 5 anni senza schermo: Botley 2.0, Bee-Bot e Code & Go. Prezzi Amazon.it del 9 novembre 2026, criteri e problemi frequenti."
-updated: "9 novembre 2026"
+title: "Robot programmabile a 5 anni: guida 2026"
+description: "A 5 anni: sequenze più lunghe senza schermo. Botley, Tale-Bot Pro o Code & Go in base a come gioca il bambino."
+updated: "18 dicembre 2026"
+heroImage: "/images/illustrations/robot-enfant-6-ans.webp"
 faqSchema:
-  - question: "Qual è il miglior robot a 5 anni?"
-    answer: "Di solito un robot senza schermo con telecomando a frecce (Botley 2.0) o Tale-Bot Pro con carte. Bee-Bot per tappeti a griglia; Code & Go per budget contenuto."
-  - question: "Il robot senza schermo è obbligatorio?"
-    answer: "No, ma consigliato se il bambino non legge ancora o volete limitare lo schermo."
-  - question: "Da quando ha senso un mBot?"
-    answer: "Verso 7–8 anni. A 5 anni un mBot spesso resta in scatola — guida 8 anni."
-  - question: "Cosa controllare prima dell'acquisto?"
-    answer: "Età indicata, pile, spazio di gioco, app obbligatoria. Prezzo del giorno sul venditore."
+  - question: "È obbligatorio un robot senza schermo?"
+    answer: "No, ma consigliato se il bambino non legge ancora o volete limitare il tablet."
+  - question: "Botley o Code & Go?"
+    answer: "Botley per frecce, ostacoli e linea. Code & Go per il labirinto condiviso e budget minore."
+  - question: "Le pile sono incluse?"
+    answer: "Quasi mai. Tenete AA o AAA pronte prima di aprire."
 ---
 
-Alcuni link sono di affiliazione. Se acquistate tramite questi link, possiamo ricevere una commissione senza costi aggiuntivi. I prezzi della tabella sono il rilievo Amazon.it del 9 novembre 2026, ore 6:14 — controllate prezzo del giorno, nome del kit e spedizione in Italia.
+Alcuni link sono affiliati. Possiamo ricevere una commissione senza costi extra per te. I prezzi sotto provengono da un rilevamento datato su Amazon — verifica sempre prezzo del giorno, kit esatto e spedizione sullo shop.
 
-> **Risposta diretta (9 novembre 2026)** — A **5 anni** scegliete prima un robot **senza schermo**: **Botley 2.0** (telecomando a frecce, il 9 novembre 2026 **66,76 €**, [ASIN B083T5G5ZK](https://www.amazon.it/dp/B083T5G5ZK?tag=roboteducat0f-21)), **Bee-Bot** o **Tale-Bot Pro** (tasti/carte), oppure **Code & Go** (**77,94 €**, [ASIN B01A5YMCH4](https://www.amazon.it/dp/B01A5YMCH4?tag=roboteducat0f-21)). **Codey Rocky** solo se il bambino usa già volentieri il tablet e installerete **mBlock** (software Makeblock con blocchi simili a Scratch) insieme. Hub [miglior robot programmabile](/it/miglior-robot-programmabile-per-bambini/) con guide 8, 10 e 12 anni.
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">La risposta in 30 secondi</h2>
+<p><strong>Frecce e ostacoli:</strong> <strong>Botley 2.0</strong>. <strong>Storie con carte:</strong> <strong>Tale-Bot Pro</strong>. <strong>Budget contenuto:</strong> <strong>Code &amp; Go</strong>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/robot-enfant-6-ans.webp" alt="Bambino di cinque anni con robot educativo" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
 
-![Learning Resources Botley 2.0 — robot senza schermo](/images/products/botley-2.webp)
+<section class="gt-points">
+<h2 id="points">Cosa controllare a 5 anni</h2>
+<ul>
+<li><strong>Sequenze più lunghe:</strong> Cinque-otto passi con un adulto vicino.</li>
+<li><strong>Senza leggere:</strong> Icone, frecce o carte spesse.</li>
+<li><strong>Schermo:</strong> Le tre scelte sono senza display; il tablet conviene da 6 anni.</li>
+<li><strong>Correggere insieme:</strong> Giro sbagliato → cambiare un passo.</li>
+<li><strong>Scheda:</strong> Età minima, pile, spazio libero.</li>
+</ul>
+</section>
 
-*Botley 2.0 (Learning Resources).*
+## Perché conta l’età
 
-**A 5 anni la scelta abituale è un robot senza schermo, con un telecomando a frecce.** Codey Rocky (blocchi su tablet) solo se il bambino il tablet lo usa già volentieri e voi restate accanto. In Italia è spesso l'ultimo anno della scuola dell'infanzia. Comprate per il bambino che avete davanti.
+A 5 anni il bambino resta circa dieci minuti se il robot si muove. Vuole premere i pulsanti e nota errori nella sequenza. mBot e Arduino aspettano — qui la logica è sul tappeto.
 
-**Programmare** qui significa costruire una **sequenza** di ordini e farla eseguire al robot — senza codice testuale. Per il percorso didattico: [Scratch scuola o casa](/it/scratch-scuola-casa-inizio/).
+Più piccolo: [guida 4 anni](/it/robot-programmabile-4-anni/). Quasi 6 con tablet: [guida 6 anni](/it/robot-programmabile-6-anni/).
 
-## Cosa aspettarsi
+## Tre robot a confronto
 
-- **Logica**: prima/dopo, sequenze brevi, correggere con aiuto.
-- **Lettura**: spesso in corso — pittogrammi e tasti grandi.
-- **Attenzione**: 10–20 minuti a sessione.
-- **Sicurezza**: piccole parti e pile — età sulla scatola, ricarica supervisionata.
+<article class="product-box">
+<div class="product-badge">Learning Resources</div>
+<h3 class="product-title">Botley 2.0</h3>
+<p class="product-desc">Telecomando a frecce, ostacoli, linea — senza schermo.</p>
+<div class="product-stage"><a href="/go/az-it-a67c207b9c/"><img src="/images/products/botley-2.webp" alt="Botley 2.0" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Senza tablet</li><li>Più profondità del topo</li><li>Logica e sequenze</li></ul>
+<div class="cons"><h4>Limite principale</h4><ul><li>Controllare contenuto scatola e pile.</li></ul></div>
+<div class="product-price">
+<span class="product-price-value">107.94 €</span>
+<span class="product-price-kicker">Amazon.it</span>
+<span class="product-price-date">Rilevato il 18/12/2026 06:25</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-it-a67c207b9c/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.it</a></div>
+</article>
 
-## Dai 4 anni
+<article class="product-box">
+<div class="product-badge">Matatalab</div>
+<h3 class="product-title">Tale-Bot Pro</h3>
+<p class="product-desc">Carte in fila — il robot esegue la sequenza.</p>
+<div class="product-stage"><a href="/go/az-it-c307c9aa46/"><img src="/images/products/tale-bot-pro-kit.webp" alt="Tale-Bot Pro" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Storia al posto della griglia</li><li>Senza schermo</li><li>Ponte dai 4 anni</li></ul>
+<div class="cons"><h4>Limite principale</h4><ul><li>Verificare disponibilità su Amazon.it.</li></ul></div>
+<div class="product-price"><span class="when rxm-noprice">Amazon.it — Rilevato il 18/12/2026 06:25</span></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-it-c307c9aa46/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.it</a></div>
+</article>
 
-Ancora più semplice: [guida 4 anni](/it/robot-programmabile-4-anni/).
+<article class="product-box">
+<div class="product-badge">Learning Resources</div>
+<h3 class="product-title">Code & Go Robot Mouse</h3>
+<p class="product-desc">Pulsanti sul dorso, piastre labirinto modulari.</p>
+<div class="product-stage"><a href="/go/az-it-d2a2808279/"><img src="/images/products/code-and-go-souris.webp" alt="Code & Go" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Ingresso facile</li><li>In famiglia</li><li>Senza schermo</li></ul>
+<div class="cons"><h4>Limite principale</h4><ul><li>Meno profondità di Botley.</li></ul></div>
+<div class="product-price">
+<span class="product-price-value">77.94 €</span>
+<span class="product-price-kicker">Amazon.it</span>
+<span class="product-price-date">Rilevato il 18/12/2026 06:25</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-it-d2a2808279/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.it</a></div>
+</article>
 
-## Cosa cercare
+## Tabella comparativa
 
-Il bambino deve inserire un percorso e premere via senza tenere voi il telecomando per tutto il tempo. Risultato evidente: movimento, luci o suono.
+<div class="tableau empile"><table>
+<thead><tr><th scope="col">Modello</th><th scope="col">Età</th><th scope="col">Controllo</th><th scope="col">Punto di forza</th><th scope="col">Shop</th></tr></thead>
+<tbody>
+<tr><td>Botley 2.0</td><td>5–7</td><td>Frecce</td><td>Ostacoli</td><td><a href="/go/az-it-a67c207b9c/" rel="sponsored nofollow">/go/</a></td></tr>
+<tr><td>Tale-Bot Pro</td><td>3–5</td><td>Carte</td><td>Storia</td><td><a href="/go/az-it-c307c9aa46/" rel="sponsored nofollow">/go/</a></td></tr>
+<tr><td>Code &amp; Go</td><td>4–7</td><td>Pulsanti</td><td>Labirinto</td><td><a href="/go/az-it-d2a2808279/" rel="sponsored nofollow">/go/</a></td></tr>
+</tbody>
+</table></div>
 
-Meglio già montato. Pile (spesso a parte), età sulla scatola, tablet obbligatorio? Panoramica: [miglior robot educativo 2026](/it/miglior-robot-educativo-2026/).
+## Errori comuni all’acquisto
 
-## Cinque robot a confronto
+Robot con tablet «per crescere» — a 5 anni l’app è lavoro degli adulti. Copiare prezzi da altri paesi: usare Amazon.it.
 
-| Robot | Programmazione | Schermo | Prezzo indicativo (ott. 2026)* | Per chi |
-|---|---|---|---|---|
-| **Botley 2.0** | Telecomando a frecce | No | 66,76 € | Labirinti, linea |
-| **Bee-Bot** | Tasti sul dorso | No | 93,99 € | Tappeto a griglia |
-| **Tale-Bot Pro** | Tasti + carte | No (app opz.) | verificare | Storie |
-| **Code & Go** | Tasti sul mouse | No | 77,94 € | Budget |
-| **Codey Rocky** | Blocchi mBlock | Sì | 147,90 € | Tablet ok |
+## Passi successivi
 
-\*Range osservato online; confermare il giorno dell'acquisto.
+[Matatalab](/it/marchio-matatalab/) · [Panoramica per età](/it/miglior-robot-programmabile-bambini/).
 
-### Botley 2.0
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p><strong>Il nostro consiglio:</strong> Prime frecce → Botley. Carte e storia → Tale-Bot Pro. Budget → Code &amp; Go. Senza schermo lo stesso giorno.</p>
+</section>
 
-[Prezzo del giorno (Amazon.it)](/go/az-it-ed11bd6e70/).
-
-### Bee-Bot
-
-Robot da pavimento con griglia (~15 cm per passo).
-
-![Bee-Bot](/images/products/bee-bot-wikimedia.jpg)
-
-*Bee-Bot. Foto: [Wikimedia Commons — Bee - Bot.jpg](https://commons.wikimedia.org/wiki/File:Bee_-_Bot.jpg), CC BY-SA.*
-
-[Bee-Bot su Amazon.it](https://www.amazon.it/dp/B08BTJFYT3?tag=roboteducat0f-21), 93,99 € il 9 novembre 2026.
-
-### Tale-Bot Pro
-
-[Tale-Bot Matatalab](/it/matatalab-tale-bot-robot-educativo/) · [Marchio Matatalab](/it/marchio-matatalab/) · [Cerca Tale-Bot Pro](https://www.amazon.it/dp/B09LYTM5BC?tag=roboteducat0f-21).
-
-![Tale-Bot Pro](/images/illustrations/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab.webp)
-
-*Tale-Bot Pro, Matatalab.*
-
-### Code & Go
-
-[Amazon.it — Code & Go](/go/az-it-d2a2808279/).
-
-![Code & Go Colby](/images/products/code-and-go-souris.webp)
-
-*Code & Go, Learning Resources.*
-
-### Codey Rocky
-
-[Amazon.it](/go/az-it-f92b5aaa48/) · [Makeblock](/it/marchio-makeblock/).
-
-![Codey Rocky](/images/products/codey-rocky.webp)
-
-*Codey Rocky, Makeblock.*
-
-## Risoluzione problemi
-
-| Problema | Causa frequente | Cosa fare |
-|---|---|---|
-| Non si muove | Pile assenti | Controllare vano (spesso 3 × AAA) |
-| Percorso impreciso | Pavimento scivoloso | Superficie dura o tappeto a griglia |
-| Botley non segue la linea | Linea sottile o lucida | Nastro nero largo su bianco opaco |
-| Codey Rocky non si collega | mBlock/Bluetooth | Adulto installa — [Bluetooth mBlock](/it/mblock-bluetooth-problemi/) |
-| Si annoia in due sessioni | Troppo difficile | Massimo tre comandi; delimitare un percorso |
-
-## Decisione
-
-Mai programmato, tablet spento: **Botley**. Tablet gradito, robot che cresce: **Codey Rocky**. Carte e storie: **Tale-Bot**. **mBot** quando un adulto monta e le sequenze sono sicure — [7](/it/robot-programmabile-7-anni/) e [8 anni](/it/robot-programmabile-8-anni/).
-
-## Dopo
-
-A 6 anni sfide più lunghe. [Guida 6 anni](/it/robot-programmabile-6-anni/). [Panoramica robot programmabili](/it/miglior-robot-programmabile-per-bambini/).
-
-## Domande frequenti
-
-### Miglior robot a 5 anni?
-Di solito un robot **senza schermo** con telecomando a frecce (es. Botley 2.0).
-
-### mBot a 5 anni?
-Meglio **7–8** — [guida 8 anni](/it/robot-programmabile-8-anni/).
-
-*Redazione e aggiornamento: Emmanuel Sauvage — 9 novembre 2026.*
+<section class="gt-faq">
+<h2 id="gt-faq-title">Domande frequenti</h2>
+<details class="gt-fold gt-fold--faq"><summary>È obbligatorio un robot senza schermo?</summary><p>No, ma consigliato se il bambino non legge ancora o volete limitare il tablet.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Botley o Code & Go?</summary><p>Botley per frecce, ostacoli e linea. Code & Go per il labirinto condiviso e budget minore.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Le pile sono incluse?</summary><p>Quasi mai. Tenete AA o AAA pronte prima di aprire.</p></details>
+</section>
