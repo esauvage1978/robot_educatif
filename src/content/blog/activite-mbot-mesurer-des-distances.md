@@ -17,7 +17,39 @@ relatedLinks:
     href: "/installer-les-blocs-du-mbot/"
   - title: "Premiers pas avec mBlock 5"
     href: "/premier-pas-avec-mblock-5/"
+faqSchema:
+  - question: "Quelle est la portée du capteur à ultrasons du mBot ?"
+    answer: "Environ 3 cm à 4 m selon la fiche constructeur. Les surfaces molles, inclinées ou très fines renvoient mal l'écho et donnent des mesures instables."
+  - question: "Pourquoi la distance affichée change-t-elle tout le temps ?"
+    answer: "L'écho dépend de l'angle et du mouvement de l'obstacle. Placez un objet plat face au capteur et lisez plusieurs fois pour stabiliser."
+  - question: "Pourquoi convertir le nombre en texte pour la matrice LED ?"
+    answer: "Le bloc de défilement attend une chaîne de caractères ; le capteur renvoie un nombre. Utilisez un bloc personnalisé ou le code Arduino pour former par exemple « 42 cm »."
+  - question: "Cette activité convient-elle au collège ?"
+    answer: "Oui : mesure physique, variable, conversion de type et programme autonome, en une séance de technologie ou de maths."
+  - question: "Faut-il connaître Arduino avant cette activité ?"
+    answer: "Non. On commence en blocs mBlock ; le lien avec les types en C n'arrive qu'ensuite pour ceux qui veulent aller plus loin."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p>Dans mBlock, lisez l’ultrason en <strong>mode Live</strong> dans une variable (centimètres), puis formez une <strong>chaîne</strong> (nombre + « cm ») et <strong>téléversez</strong> pour afficher la distance sur la matrice LED sans câble USB.</p>
+</div>
+<figure class="gt-answer__media"><img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="mBot Makeblock de face avec capteur ultrason et matrice LED" width="960" height="540" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Le matériel pour cette activité</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Makeblock</b></div>
+<div><h3 class="pname">mBot</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="Robot éducatif Makeblock mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Capteur ultrason et matrice LED sur la carte mCore</li><li>Blocs mBlock proches de Scratch</li><li>Tutoriels et communauté fournis</li></ul><p><strong>−</strong></p><ul><li>Piles AA à prévoir</li><li>Bluetooth parfois moins stable qu’USB en classe</li></ul></div>
+</div>
+<div class="cmp-foot"><span class="when">Relevé le 6 novembre 2026 sur Amazon.fr · 89,99 €</span><a class="cta v" href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div>
+</article></div></div>
+</section>
 
 <aside class="article-callout" role="note">
 <p><strong>Côté cours (collège / lycée)</strong></p>
@@ -117,24 +149,33 @@ Pour prolonger avec le **mBot**, la **robotique** et l’**algorithmique**, pour
 
 **Pour la classe** : nos [10 projets mBot gratuits](/10-projets-mbot-gratuits-classe-faciles/) proposent une progression complète en 10 séances, avec fiches élèves et corrigés en PDF.
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Testez d’abord la variable en Live avec un livre à plat devant le capteur, puis téléversez une chaîne « N cm » sur la matrice : vous tenez la base pour évitement d’obstacles et détecteur d’intrusion.</p></div></article></div>
+</section>
 
-### Quelle est la portée du capteur à ultrasons du mBot ?
-
-Le capteur à ultrasons du mBot mesure des distances de quelques centimètres à environ 4 mètres, selon la fiche du constructeur. Les objets mous, inclinés ou très fins renvoient mal l'écho et donnent des mesures instables.
-
-### Pourquoi la distance affichée change-t-elle tout le temps ?
-
-Le capteur envoie des ultrasons et mesure le temps de retour de l'écho. Un objet qui bouge, une surface oblique ou un obstacle proche peuvent faire varier la mesure. Faites plusieurs lectures et gardez le robot bien en face de l'obstacle.
-
-### Pourquoi faut-il convertir le nombre en texte pour l'afficher ?
-
-L'affichage sur la matrice LED attend du texte, alors que le capteur renvoie un nombre. Les approches décrites plus haut (bloc personnalisé ou passage par le code Arduino) servent à faire cette conversion.
-
-### Cette activité convient-elle au collège ?
-
-Oui. Elle illustre une mesure physique, une variable et une conversion de type, et se prête à une séance de technologie ou de mathématiques.
-
-### Faut-il connaître Arduino avant cette activité ?
-
-Non. On commence en blocs mBlock, avec une lecture en centimètres et un affichage. Le lien avec les types en C n’arrive qu’ensuite, pour ceux qui veulent aller plus loin.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Quelle est la portée du capteur à ultrasons du mBot ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Environ 3 cm à 4 m selon la fiche constructeur. Les surfaces molles, inclinées ou très fines renvoient mal l’écho.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Pourquoi la distance affichée change-t-elle tout le temps ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>L’écho dépend de l’angle et du mouvement de l’obstacle. Un objet plat, face au capteur, stabilise la lecture.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Pourquoi convertir le nombre en texte pour la matrice LED ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Le bloc de défilement attend une chaîne ; le capteur renvoie un nombre. Formez « 42 cm » en blocs ou en Arduino C.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Cette activité convient-elle au collège ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Oui : mesure, variable, types de données et autonomie du robot, en une séance courte.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Faut-il connaître Arduino avant cette activité ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Non : les blocs suffisent pour la mesure et l’affichage ; le C n’est qu’une piste pour aller plus loin.</p></div>
+</details>
+</div>
+</section>

@@ -16,6 +16,25 @@ faqSchema:
     answer: "Yes. The ultrasonic sensor uses sound, not light, so a dark room does not change the reading. Soft or angled surfaces still give unstable values."
 ---
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Connect the mBot in mBlock, create a <code>distance_cm</code> variable and read the <strong>ultrasonic sensor in Live mode</strong> — the value should move when you slide a flat book closer. That is the base for episodes 2–4.</p>
+</div><div class="ans-i"><img src="/images/products/mbot.webp" alt="mBot with front ultrasonic sensor" width="1200" height="675" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Hardware for this series</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Makeblock</b></div>
+<div><h3 class="pname">mBot</h3></div>
+<div class="cmp-body">
+<a href="/go/az-us-0951de68b3/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="Makeblock mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
+</div>
+<div class="cmp-foot"><span class="when">Checked on 6 November 2026 on Amazon.com · around $95</span><a class="cta v" href="/go/az-us-0951de68b3/" rel="sponsored nofollow noopener" target="_blank">See on Amazon</a></div>
+</article></div></div>
+</section>
+
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/categorie/mbot/">mBot activities</a> · Ultrasonic sensor series (1/4)</nav>
 
 <aside class="article-callout" role="note">
@@ -136,21 +155,33 @@ In the next activity, you turn `distance_cm` into a **parking radar**: the close
 
 [Next episode →](/en/mbot-ultrasonic-2-distance-bands/)
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Once <code>distance_cm</code> reacts at 10–50 cm, open episode 2 (distance bands) — the whole series depends on this steady reading.</p></div></article></div>
+</section>
 
-**Why USB rather than Bluetooth at the start?**  
-**USB** (a cable) avoids radio problems while you learn to read the sensor. See [mBlock Bluetooth troubleshooting](/en/mblock-bluetooth-troubleshooting/) after that.
-
-**Which unit does mBlock use?**  
-Usually **centimeters (cm)** on the mBot ultrasonic block.
-
-**The reading jumps: what should I do?**  
-Test a **flat** obstacle, keep hands away from the sensor, and increase the `wait` in the loop.
-
-**Does this also work on the mBot2?**  
-The idea is the same (echo, centimetres, a variable), but you add the mBot2 / CyberPi device in mBlock, with its own ultrasonic blocks.
-
-**Can I measure in the dark?**  
-Yes. The ultrasonic sensor uses sound, not light, so a dark room does not change the reading. Soft or angled surfaces still give unstable values.
-
-![mBot2 view with sensors](/images/products/mbot2.webp)
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Why USB rather than Bluetooth at the start?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>USB avoids radio issues while learning the sensor. See <a href="/en/mblock-bluetooth-troubleshooting/">Bluetooth troubleshooting</a> later.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Which unit does mBlock use?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Usually centimeters (cm) on the mBot ultrasonic block.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">The reading jumps: what should I do?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Use a flat obstacle, keep hands away, increase the wait in the loop.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Does this also work on the mBot2?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Same idea, but pick the mBot2 device and mBuild ultrasonic blocks in mBlock.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Can I measure in the dark?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Yes — ultrasound uses sound. Soft or angled surfaces still fluctuate.</p></div>
+</details>
+</div>
+</section>

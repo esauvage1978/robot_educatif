@@ -19,7 +19,47 @@ relatedLinks:
     href: "/accessoires-mbot-par-ou-commencer/"
   - title: "Idées cadeaux robotique"
     href: "/idees-cadeaux-robotique-noel-rentree-anniversaire/"
+faqSchema:
+  - question: "Les marques génériques sont-elles toutes mauvaises ?"
+    answer: "Non, mais exigez une application à jour, des tutoriels récents et des pièces détachées encore disponibles."
+  - question: "Faut-il prendre le pack le plus complet ?"
+    answer: "Pas forcément : un kit simple et des projets guidés valent souvent mieux qu’un gros carton peu utilisé."
+  - question: "Comment choisir parmi les robots éducatifs du marché ?"
+    answer: "Vérifiez le logiciel, la communauté (enseignants, YouTube) et la possibilité d’évoluer avec des accessoires ou une carte."
+  - question: "Robot éducatif et robot educatif : même recherche ?"
+    answer: "Oui : les deux formulations désignent un robot à vocation pédagogique plutôt qu’un jouet fermé."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p>Un robot pas cher peut être un bon choix si l’<strong>application est tenue à jour</strong>, qu’il existe des <strong>tutoriels récents</strong> et des <strong>pièces</strong> : évitez le prix minimal sans communauté ni support, vous paierez en temps perdu.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="Makeblock mBot, entrée de gamme bien documentée" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant d’acheter</h2>
+<p class="gt-section-intro">À budget serré, ces trois contrôles évitent le kit à l’application abandonnée ou sans pièces.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Application et OS</h3><p class="gt-point__text">Notes récentes sur les stores, compatibilité Windows 11 et macOS actuel avant d’ouvrir la boîte.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Communauté</h3><p class="gt-point__text">Tutoriels tiers (enseignants, chaînes YouTube) : sans eux, vous serez seuls face aux bugs.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Évolution</h3><p class="gt-point__text">Batterie remplaçable et accessoires ou cartes disponibles pour ne pas racheter toute la gamme.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Un compromis documenté</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · rapport qualité-doc</div>
+<div><h3 class="pname">mBot</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="Makeblock mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Écosystème mBlock et tutoriels sur ce site</li><li>Capteurs inclus, accessoires en option</li><li>Reconditionné parfois disponible avec garantie</li></ul><p><strong>−</strong></p><ul><li>Plus cher qu’un clone sans support</li><li>Piles AA non fournies</li></ul></div>
+</div>
+<div class="cmp-foot"><span class="when">Relevé le 6 novembre 2026 sur Amazon.fr · 89,99 €</span><a class="cta v" href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div>
+</article></div></div>
+</section>
 
 Un **prix bas** n’est pas un problème en soi : le risque est d’acheter un produit **sans communauté**, **sans mises à jour**, ou avec une **application abandonnée**. Le bon compromis n’est pas « le moins cher du comparateur », c’est un **équilibre** entre **coût**, **documentation** et **vivier de tutoriels** — sinon vous payez en **temps** et en **frustration**.
 
@@ -51,28 +91,31 @@ Un **prix bas** n’est pas un problème en soi : le risque est d’acheter un p
 - Guides par âge : [5 ans](/quel-robot-acheter-enfant-5-ans-guide-achat/), [8 ans](/quel-robot-acheter-enfant-8-ans-guide-achat/), [10 ans](/quel-robot-acheter-enfant-10-ans-guide-achat/).
 - [mBot](/mbot-mon-premier-robot-educatif/) comme référence d’**écosystème documenté** (tutoriels, ateliers, communauté).
 
-## 5. Mini-FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Acceptez moins de capteurs au départ si le logiciel est clair et la communauté vivante ; refusez une application abandonnée ou une batterie scellée. Un mBot ou un équivalent documenté coûte souvent moins cher en temps qu’un clone « pas cher » sans tutoriels.</p></div></article></div>
+</section>
 
-**Les marques « génériques » sont-elles toutes mauvaises ?**  
-Non — mais exigez des **preuves** : appli à jour, chaîne YouTube ou forum actif, **pièces** disponibles.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Les marques génériques sont-elles toutes mauvaises ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Non — exigez une appli à jour, une chaîne ou un forum actif et des pièces encore en vente.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Faut-il prendre le pack le plus complet ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Pas forcément : un pack simple plus des projets guidés bat souvent un gros kit peu utilisé.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Comment choisir un robot éducatif sur le marché ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Logiciel documenté, communauté d’enseignants ou de tutoriels, et possibilité d’évoluer. Voir le <a href="/meilleur-robot-programmable-enfant-2026/">comparatif 2026</a> et la <a href="/mbot-mon-premier-robot-educatif/">présentation mBot</a>.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">« Robot éducatif » et « robot educatif » : même recherche ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Oui : les deux formulations désignent un robot à vocation pédagogique plutôt qu’un jouet fermé.</p></div>
+</details>
+</div>
+</section>
 
-**Faut-il prendre le pack le plus complet ?**  
-Pas forcément : un pack **simple** + **projets** guidés bat souvent un gros carton sous-utilisé.
-
-**Comment choisir un robot éducatif parmi « les robots éducatifs » du marché ?**  
-Regardez trois choses : **logiciel** à jour et documenté, **communauté** (tutos, enseignants), **possibilité d’évoluer** (accessoires ou cartes). Notre synthèse : [meilleur robot programmable enfant (2026)](/meilleur-robot-programmable-enfant-2026/) ; un modèle très documenté côté **robot mBot** : [présentation mBot](/mbot-mon-premier-robot-educatif/).
-
-**« Robot éducatif » et « robot educatif » (sans accent) : même recherche ?**  
-Oui — en français, les deux **formules** courantes désignent la même idée : un **robot à vocation pédagogique** plutôt qu’un simple jouet fermé.
-
-## Liens Amazon (affiliation)
-
-- [Robot éducatif programmable pas cher](https://www.amazon.fr/dp/B07CGH8NZ7?tag=manuso06-21)
-- [mBot Makeblock](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21)
-- [Kit robotique STEM enfant](https://www.amazon.fr/dp/B07474MMB5?tag=manuso06-21)
-
-*Partenaire Amazon — commission possible sur achats éligibles.*
-
----
-
-**Règle simple** : le **prix le plus bas** avec **zéro avis récents** et **zéro** tutoriel coûte souvent plus cher en **temps** qu’un kit un peu plus cher mais **documenté**.
+*Partenaire Amazon — commission possible sur achats éligibles, sans surcoût pour vous.*

@@ -17,7 +17,25 @@ faqSchema:
 
 Some links on this page are affiliate links (**Amazon.com** is the default shop for this `/en/` guide; **Amazon.com** is listed below for US readers). We may earn a commission on qualifying purchases, at no extra cost to you.
 
-> **Direct answer (October 2026)** — In **mBlock 5** (Makeblock’s block software, similar to **Scratch**), read the mBot **ultrasonic sensor** into a **variable** in **Live** mode (real time with the PC, without uploading on every click), then show the same distance on the **LED matrix** by turning the **number** into text (**join** + `" cm"`) and **uploading** the program for a cable-free robot.
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>In <strong>mBlock 5</strong>, read the mBot <strong>ultrasonic sensor</strong> into a <strong>variable</strong> in <strong>Live</strong> mode, then <strong>join</strong> the number with <code>" cm"</code> and <strong>upload</strong> so the <strong>LED matrix</strong> shows distance without the USB cable.</p>
+</div><div class="ans-i"><img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="Makeblock mBot with ultrasonic sensor and LED matrix" width="960" height="540" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Hardware for this activity</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Makeblock</b></div>
+<div><h3 class="pname">mBot</h3></div>
+<div class="cmp-body">
+<a href="/go/az-us-0951de68b3/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="Makeblock mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Ultrasonic sensor and LED matrix on mCore</li><li>mBlock blocks similar to Scratch</li><li>Large tutorial community</li></ul></div>
+</div>
+<div class="cmp-foot"><span class="when">Checked on 6 November 2026 on Amazon.com · around $95</span><a class="cta v" href="/go/az-us-0951de68b3/" rel="sponsored nofollow noopener" target="_blank">See on Amazon</a></div>
+</article></div></div>
+</section>
 
 This **two-part** activity guides you to:
 
@@ -172,19 +190,32 @@ Here, `distance` holds the centimetre reading; you form a **string** like `"37 c
 | Type error on scroll | Number instead of string | **Join** block + `" cm"` before matrix block |
 | Value jumps by several cm | Angled obstacle or hand in front of sensor | Flat surface; keep hands out of the beam |
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Validate the Live variable with a flat book at 10–50 cm, then upload a scrolling <code>"N cm"</code> string — the same sensor reading powers intrusion and obstacle projects later.</p></div></article></div>
+</section>
 
-### How do I read the ultrasonic distance in mBlock?
-
-Variable + loop + ultrasonic block in **Live** mode with the variable shown on the stage.
-
-### Why join `" cm"` before the LED matrix?
-
-Scrolling expects **text**; the sensor sends a **number**.
-
-### Live or Upload?
-
-**Live** to test with the PC; **Upload** for a cable-free demo.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">How do I read the ultrasonic distance in mBlock?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Variable plus loop plus ultrasonic block in <strong>Live</strong> mode with the variable shown on the stage.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Why join &quot; cm&quot; before the LED matrix?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Scrolling expects <strong>text</strong>; the sensor sends a <strong>number</strong>.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Live or Upload?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p><strong>Live</strong> to test with the PC; <strong>Upload</strong> for a cable-free demo.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">The reading shows 0 or jumps wildly — what should I check?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Flat obstacle about 10–200 cm away, USB or upload, mBot blocks installed, hands out of the beam.</p></div>
+</details>
+</div>
+</section>
 
 ## 7. Going further
 
