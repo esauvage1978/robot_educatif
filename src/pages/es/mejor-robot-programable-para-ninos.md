@@ -232,13 +232,15 @@ Guías [5](/es/robot-programable-5-anos/) … [12](/es/robot-programable-12-anos
 ---
 
 *Emmanuel Sauvage*
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <p>El robot que se usa gana a la caja más cara: software clara, presupuesto honesto, encaje con la edad — Precio del día en <a href="/go/az-es-995228ebcb/">Amazon.es</a> comprobar.</p>
 </section>
 
 <section class="gt-faq">
-<h2 id="gt-faq-title">FAQ</h2>
+<h2 id="gt-faq-title">Preguntas frecuentes</h2>
 <details class="gt-fold gt-fold--faq"><summary>Roboter nach Alter?</summary><p>Botley 5–7, mBot 8–12, mBot2 10–14, ELEGOO 12+.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>Python sofort?</summary><p>Nein — meist 10–12 Jahre.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>mBot oder mBot2?</summary><p>mBot budget &amp; Blöcke; mBot2 Python und CyberPi.</p></details>

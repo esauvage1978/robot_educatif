@@ -1,5 +1,5 @@
 ---
-layout: ../../../layouts/EnPost.astro
+layout: ../../../layouts/EsPost.astro
 title: "Matter, Thread, Zigbee o Wi-Fi en 2027: diferencias y qué protocolo elegir"
 description: "Matter, Thread, Zigbee y Wi-Fi 2027: roles, tabla comparativa, enlaces /go/ y matriz HA/Homey/Matter."
 updated: "19 de diciembre de 2026"
@@ -14,7 +14,7 @@ faqSchema:
     answer: "Sensores Zigbee y enchufes Wi-Fi locales; consulta la matriz antes de comprar."
 ---
 
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/es/domotica/">Smart Home</a> · Protocolos 2027</nav>
+<nav class="breadcrumb" aria-label="Miga de pan"><a href="/es/domotica/">Domótica</a> · Protocolos 2027</nav>
 
 <section class="gt-answer">
 <div class="gt-answer__body">
@@ -29,7 +29,7 @@ faqSchema:
 <ul>
 <li><strong>Capa vs radio:</strong> Matter ≠ Zigbee/Thread.</li>
 <li><strong>Local:</strong> Wi-Fi sin nube obligatoria o Zigbee/Thread vía HA.</li>
-<li><strong>Matrix:</strong> <a href="/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/">HA / Homey / Zigbee / Matter</a>.</li>
+<li><strong>Trampa:</strong> un enchufe « Matter » sin border router Thread puede obligarte a más hubs — consulta la <a href="/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/">matriz HA / Homey / Zigbee / Matter</a> antes de pagar.</li>
 </ul>
 </section>
 

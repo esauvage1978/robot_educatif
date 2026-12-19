@@ -207,6 +207,8 @@ Depende del vendedor. Lo imprescindible es la placa, una fuente **5 V / 2,5 A mi
 
 Aprender a programar (Python), proyectos **GPIO** (LED, botón, sensor), domótica ligera o un pequeño servidor web, NAS o VPN doméstica. Para multimedia 4K o un escritorio muy fluido, una Pi 4 o Pi 5 es más cómoda.
 
+
+**Trampa frecuente:** alimentar una Pi 3 con cargador de móvil de 5 V/1 A — el undervolt corrompe la tarjeta SD en el primer `apt upgrade`.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Siga los pasos en orden, pruebe cada cambio y use los enlaces de abajo para continuar.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Para quién es este tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Para quienes siguen Kit Raspberry Pi 3: puesta en marcha e instalación del sistema paso a paso en Robot Éducatif.</p></div></details>

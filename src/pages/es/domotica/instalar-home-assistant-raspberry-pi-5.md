@@ -6,7 +6,7 @@ updated: "24 de octubre de 2026"
 heroImage: "/images/illustrations/home-assistant-raspberry-pi-5-installation.webp"
 faqSchema:
   - question: "¿No responde homeassistant.local?"
-    answer: "Pruebe la IP del Pi en el router."
+    answer: "Prueba la IP del Pi en el router."
   - question: "¿Arranque largo?"
     answer: "10–20 min la primera vez es normal."
   - question: "¿Zigbee después?"
@@ -16,7 +16,7 @@ faqSchema:
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
-<p>Flashee <strong>Home Assistant OS</strong> para Pi 5, arranque, onboarding y luego Zigbee o ESPHome.</p>
+<p>Graba <strong>Home Assistant OS</strong> con Pi Imager (microSD A2 o SSD USB), primer arranque 10–20 min, onboarding y luego dongle Zigbee o ESPHome.</p>
 </div><div class="ans-i"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="Raspberry Pi 5 Home Assistant" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
@@ -29,7 +29,12 @@ faqSchema:
 </ul>
 </section>
 
-Instalar **Home Assistant en Raspberry Pi 5** en 2026 es sencillo con **Raspberry Pi Imager** y arranque directo desde SSD NVMe. De la compra del material a la primera automatización: red, copias, HACS, Zigbee y acceso remoto.
+En 2026, **Home Assistant en Raspberry Pi 5** se instala con **Raspberry Pi Imager** y arranque desde microSD **A2** o SSD USB. Esta guía cubre material, primer acceso, red, copias y el primer dongle Zigbee.
+
+<aside class="article-callout" role="note">
+<p><strong>Fallo típico</strong></p>
+<p>Un cargador de móvil o fuente genérica provoca reinicios al enchufar el dongle Zigbee: usa la <strong>fuente oficial 27 W</strong> (USB-C) y un SSD o tarjeta de calidad — no la SD barata del cajón.</p>
+</aside>
 
 ## Material recomendado
 

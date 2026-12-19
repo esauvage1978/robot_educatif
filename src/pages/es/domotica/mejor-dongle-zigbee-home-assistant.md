@@ -149,12 +149,18 @@ El hardware de SONOFF y de Home Assistant se vende en distribuidores oficiales y
 
 ¿Buscas una central? Mira [Home Assistant Green vs Raspberry Pi 5](/es/domotica/home-assistant-green-vs-raspberry-pi-5/).
 
-<h2 id="faq">FAQ</h2>
+<aside class="article-callout" role="note">
+<p><strong>Interferencias USB 3</strong></p>
+<p>Enchufar el stick en un puerto USB 3 junto al SSD suele degradar Zigbee (2,4 GHz). Usa un <strong>alargador USB ~1 m</strong> y, si puedes, un puerto USB 2.</p>
+</aside>
 
-### ¿Cuál es el mejor dongle Zigbee para Home Assistant?
-Para la mayoría, **SONOFF ZBDongle-E**. Para Thread y soporte Nabu Casa, **ZBT-2**.
-
-### ¿ZHA o Zigbee2MQTT?
-**ZHA** integrado para empezar. **Zigbee2MQTT** si necesitas más dispositivos y detalle.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Mejor dongle Zigbee para HA?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Para la mayoría, <strong>SONOFF ZBDongle-E</strong>. Si quieres Thread y soporte Nabu Casa, <strong>Home Assistant Connect ZBT-2</strong>.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿ZHA o Zigbee2MQTT?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><strong>ZHA</strong> integrado para empezar; <strong>Zigbee2MQTT</strong> si necesitas catálogo amplio y detalle MQTT.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Por qué un alargador USB?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Aleja la antena del chasis del PC y de puertos USB 3 que generan ruido en 2,4 GHz.</p></div></details>
+</div>
+</section>
 
 [Todas las guías de domótica](/es/domotica/)

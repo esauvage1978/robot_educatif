@@ -44,11 +44,11 @@ El tercero es un puñado de sensores y enchufes inteligentes, elegidos para un s
 
 ¿Prefieres no instalar nada tú mismo? Homey Pro mini es una caja ya preparada que reúne varias radios y se configura desde una app: mira nuestra [prueba con unboxing e instalación](/es/domotica/test-homey-pro-mini-unboxing-instalacion/). Y si vives de alquiler, empieza por el [recorrido sin obras](/es/domotica/domotica-alquiler-sin-obras/).
 
-Búsquedas de compra, para comprobar el precio actualizado y el modelo para tu país:
+Referencias de compra en España (enlaces `/go/`, precio del día en la ficha):
 
-- [Home Assistant Green en Amazon.es](https://www.amazon.es/dp/B0CXVKSG19?tag=roboteducat07-21)
-- [Homey Pro mini en Amazon.es](https://www.amazon.es/dp/B0D9Y5Y9YQ?tag=roboteducat07-21)
-- [SONOFF ZBDongle-E en Amazon.es](https://www.amazon.es/dp/B0B6P22YJC?tag=roboteducat07-21)
+- <a href="/go/az-es-1d841ba8de/" rel="sponsored nofollow noopener">Home Assistant Green en Amazon.es</a>
+- <a href="/go/az-es-27c47b19db/" rel="sponsored nofollow noopener">Homey Pro mini en Amazon.es</a>
+- <a href="/go/az-es-a772e10f6e/" rel="sponsored nofollow noopener">SONOFF ZBDongle-E en Amazon.es</a>
 
 ## Paso 1: saber qué quieres de verdad
 
@@ -86,7 +86,7 @@ Para cada objetivo, los rangos de presupuesto y las trampas que evitar (como una
 
 El Home Assistant Green es la forma más sencilla de empezar: Home Assistant viene preinstalado, funciona en local y no exige una suscripción obligatoria. Comprueba el precio actualizado con el vendedor antes de comprar.
 
-¿Prefieres una central lista para usar que se configura por completo desde una app? El Homey Pro mini de Athom es la alternativa más sencilla. Habla de serie Zigbee, Thread y Matter (los idiomas de radio que explica nuestro [glosario](/es/domotica/glosario-domotica/)) y funciona en local, incluso si se corta Internet. Z-Wave, Bluetooth e infrarrojos necesitan el Homey Bridge, que se vende aparte; el Homey Pro, más caro, los lleva integrados. Estamos probando el Homey Pro mini: mira nuestro [desembalaje e instalación paso a paso](/es/domotica/test-homey-pro-mini-unboxing-instalacion/). [Ver el precio del Homey Pro mini en Amazon.es](https://www.amazon.es/dp/B0D9Y5Y9YQ?tag=roboteducat07-21).
+¿Prefieres una central lista para usar que se configura por completo desde una app? El **Homey Pro mini** de Athom es la alternativa más sencilla: Zigbee, Thread y Matter de serie (véase el [glosario](/es/domotica/glosario-domotica/)), ejecución local aunque caiga Internet. Z-Wave, Bluetooth e infrarrojos requieren el Homey Bridge (aparte); el Homey Pro grande los integra. Guía práctica: [unboxing e instalación del mini](/es/domotica/test-homey-pro-mini-unboxing-instalacion/). Precio orientativo: <a href="/go/az-es-27c47b19db/" rel="sponsored nofollow noopener">Homey Pro mini en Amazon.es</a>.
 
 ## Paso 3: entender cómo se hablan tus dispositivos
 
@@ -128,20 +128,16 @@ Con la base asentada, aquí tienes dónde profundizar:
 - Elegir entre dos formas de conectar Zigbee a Home Assistant: [Zigbee2MQTT o ZHA](/es/domotica/zigbee2mqtt-o-zha-home-assistant/).
 - Recorrer todas nuestras guías para principiantes: el [resumen de guías de domótica](/es/domotica/).
 
-## Preguntas frecuentes
-
-**¿Por dónde empiezo si solo tengo una hora?**
-Lee los pasos 1 y 2, elige un único objetivo y pasa después al [recorrido corto](/es/domotica/como-empezar/). Sobre todo, no compres cinco marcas Wi-Fi distintas el primer día: acabarías con cinco aplicaciones que gestionar.
-
-**¿Es obligatorio usar Home Assistant?**
-No. Para dos enchufes y una bombilla pueden bastar la aplicación del fabricante o Matter (un lenguaje común que entienden muchas marcas). Home Assistant, u Homey, resulta útil cuando quieres que los dispositivos actúen juntos y sigan funcionando sin internet.
-
-**¿Funciona todo si se cae internet?**
-Lo que se gestiona en local sigue funcionando: sensores Zigbee, central local, automatizaciones. En cambio, todo lo que pasa por los servidores de un fabricante (la nube) se detiene, como el control por voz. Los detalles están en la página de [errores de principiante](/es/domotica/errores-principiante-domotica-faq/).
-
-**¿Dónde encuentro el significado de una palabra técnica que no entiendo?**
-En el [glosario de domótica](/es/domotica/glosario-domotica/). Cada término se explica en una o dos frases, con un ejemplo sacado de una casa real.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Por dónde empiezo si solo tengo una hora?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Pasos 1 y 2 de esta guía, un solo objetivo y el [recorrido corto](/es/domotica/como-empezar/). Evite cinco marcas Wi‑Fi el primer día — son cinco apps.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Es obligatorio Home Assistant?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No. Para dos enchufes basta la app del fabricante o Matter. HA u Homey compensan cuando quiere reglas entre varios aparatos y menos dependencia de la nube.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Y si se cae internet?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Local (Zigbee + central) sigue; nube del fabricante y voz se cortan. Detalle en [errores de principiante](/es/domotica/errores-principiante-domotica-faq/).</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Glosario?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>[Glosario de domótica](/es/domotica/glosario-domotica/) con ejemplos de casa real.</p></div></details>
+</div>
+</section>
 
 ---
 
-*Aviso de afiliación: los enlaces a Amazon.es llevan el identificador del sitio (roboteducat07-21). Si compras a través de ellos, puede recibirse una comisión, sin coste adicional para ti. Comprueba precios y disponibilidad con el vendedor. Autor: Emmanuel Sauvage.*
+*Algunos enlaces son de afiliación vía `/go/` (Amazon.es). Compruebe precio y disponibilidad el día de la compra. Autor: Emmanuel Sauvage.*

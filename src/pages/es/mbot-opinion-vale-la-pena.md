@@ -38,7 +38,7 @@ faqSchema:
 <div><h3 class="pname">mBot</h3></div>
 <div class="cmp-body">
 <a href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="Makeblock mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Scratch / mBlock y sensores clásicos</li><li>Precio de entrada más bajo</li><li>Ecosistema de tutoriales amplio</li></ul><p><strong>−</strong></p><ul><li>Sin pantalla CyberPi ni Python nativo cómodo</li></ul><p><strong>Principal defecto:</strong> la curva se queda corta si el niño pide Python enseguida — ahí entra el mBot2.</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Scratch / mBlock y sensores clásicos</li><li>Precio de entrada más bajo</li><li>Ecosistema de tutoriales amplio</li></ul><p><strong>−</strong></p><ul><li>Sin pantalla CyberPi ni Python nativo cómodo</li></ul><p><strong>Principal inconveniente: </strong> la curva se queda corta si el niño pide Python enseguida — ahí entra el mBot2.</p></div>
 </div>
 <div class="cmp-foot"><span class="when">Relevado el 18 de diciembre de 2026</span><a class="cta v" href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener" target="_blank">Ver mBot en Amazon</a></div>
 </article>
@@ -47,7 +47,7 @@ faqSchema:
 <div><h3 class="pname">mBot2</h3></div>
 <div class="cmp-body">
 <a href="/go/az-es-995228ebcb/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot2.webp" alt="Makeblock mBot2" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>CyberPi con pantalla, Wi‑Fi, Python</li><li>Motores con encoder para recorridos precisos</li></ul><p><strong>−</strong></p><ul><li>Más caro que el mBot clásico</li></ul><p><strong>Principal defecto:</strong> sobredimensionado si el niño solo quiere probar Scratch unas tardes.</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>CyberPi con pantalla, Wi‑Fi, Python</li><li>Motores con encoder para recorridos precisos</li></ul><p><strong>−</strong></p><ul><li>Más caro que el mBot clásico</li></ul><p><strong>Principal inconveniente: </strong> sobredimensionado si el niño solo quiere probar Scratch unas tardes.</p></div>
 </div>
 <div class="cmp-foot"><span class="price sm"><b>205,68&nbsp;€</b></span><span class="when">Relevado el 18 de diciembre de 2026</span><a class="cta v sm" href="/go/az-es-995228ebcb/" rel="sponsored nofollow noopener" target="_blank">Ver mBot2</a></div>
 </article></div></div>
@@ -120,6 +120,8 @@ Compras recomendadas: [mBot en /go/](/go/az-es-3d4cce7de1/) · [mBot2](/go/az-es
 
 *Socio Amazon — comisión posible sin coste adicional. Compare vendedor y modelo en la ficha.*
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestro veredicto</h2>
 <p>En <strong>2026</strong> el mBot sigue siendo apuesta segura con acompañamiento adulto y mini-proyectos regulares. El debate real es <strong>mBot vs mBot2</strong>, no un simple sí/no.</p>

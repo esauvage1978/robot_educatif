@@ -15,8 +15,8 @@ updated: "3 de noviembre de 2026"
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
-<p>Empiece con <strong>ESP32 DevKit</strong> clásica; <strong>S3</strong> para cámaras; <strong>C6</strong> para Wi-Fi 6 y Thread.</p>
-</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="que-placa-esp32-domotica.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+<p>Empieza con <strong>ESP32 DevKit</strong> clásica; <strong>S3</strong> para cámaras; <strong>C6</strong> para Wi-Fi 6 y Thread.</p>
+</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="Placa ESP32-C6 DevKit para domótica" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 <section class="gt-points"><h2 id="points">Puntos clave</h2><ul><li><strong>Cinco SoC</strong> en la tabla.</li><li><strong>GPIO y USB</strong> según chip.</li><li><strong>Compatibilidad ESPHome</strong>.</li><li><strong>3,3 V</strong> en GPIO.</li></ul></section>
 

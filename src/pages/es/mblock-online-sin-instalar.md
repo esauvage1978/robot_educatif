@@ -24,9 +24,9 @@ heroImage: "/images/blog/guides-2026/mblock-online-wikimedia.png"
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Puntos a comprobar antes de continuar</h2>
 <ul>
-<li>Releer los requisitos del tutorial</li>
-<li>Probar una versión mínima antes del proyecto completo</li>
-<li>Guardar copia de seguridad de los archivos</li>
+<li>Usa solo <strong>ide.mblock.cc</strong> o el dominio oficial Makeblock — evita instaladores de terceros.</li>
+<li>Prueba USB antes de depender del Bluetooth del portátil en clase.</li>
+<li><strong>Trampa:</strong> el modo web no expone todos los bloques del mBot2; instala mBlock 5 en PC si falta un sensor.</li>
 </ul>
 </section>
 

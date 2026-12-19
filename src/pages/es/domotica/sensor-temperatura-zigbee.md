@@ -142,6 +142,11 @@ Un **sensor de temperatura Zigbee** (red mesh 2,4 GHz de bajo consumo) vigila ca
 
 **Alcance Zigbee**: 10–15 m interior; más lejos, añade [enchufes repetidores](/es/domotica/enchufes-inteligentes/) o [dongle](/es/domotica/mejor-dongle-zigbee-home-assistant/).
 
+<aside class="article-callout" role="note">
+<p><strong>Temperatura falsa</strong></p>
+<p>Si el sensor toca radiador, ventana al sol o extractor de cocina, la lectura puede ir <strong>3–5 °C por encima</strong> y encender calefacción de más — reubica antes de afinar automatizaciones.</p>
+</aside>
+
 ## Emparejar con ZHA (paso a paso)
 
 1. **Ajustes → Dispositivos y servicios → Zigbee (ZHA) → Añadir dispositivo**  

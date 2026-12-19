@@ -5,7 +5,7 @@ description: "Tutorial seguro: relé en contacto seco en paralelo al pulsador, s
 updated: "24 de octubre de 2026"
 faqSchema:
   - question: "¿Para quién es este tutorial?"
-    answer: "Para quienes siguen Puerta de garaje con ESP32, ESPHome y Home Assistant paso a paso en Robot Éducatif."
+    answer: "Para quien monte apertura de garaje con ESP32, ESPHome y Home Assistant paso a paso."
   - question: "¿Instalar todo de golpe?"
     answer: "No: valide cada paso antes de continuar."
   - question: "¿Dónde pedir ayuda?"
@@ -228,7 +228,7 @@ Sí, una vez la entidad está en Home Assistant: una tarjeta con confirmación e
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Siga los pasos en orden, pruebe cada cambio y use los enlaces de abajo para continuar.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list">
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Para quién es este tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Para quienes siguen Puerta de garaje con ESP32, ESPHome y Home Assistant paso a paso en Robot Éducatif.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Para quién es este tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Intermedio en electricidad baja y YAML ESPHome: relé en paralelo al pulsador del motor, sin sustituir la seguridad del fabricante.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Instalar todo de golpe?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No: valide cada paso antes de continuar.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Dónde pedir ayuda?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Revise los tutoriales enlazados o use el formulario al final.</p></div></details>
 </div></section>
@@ -240,5 +240,5 @@ Sí, una vez la entidad está en Home Assistant: una tarjeta con confirmación e
 <a href="/es/domotica/"><img src="/images/products/tapo-p110.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Empezar</h3></a>
 </div>
 </section>
-<aside class="rx-follow"><h3>Siga el tema</h3><p>Tutoriales de robótica educativa, Python y domótica en Robot Éducatif.</p></aside>
+<aside class="rx-follow"><h3>Sigue el tema</h3><p>ESP32, ESPHome y domótica en robot-educatif.info.</p></aside>
 

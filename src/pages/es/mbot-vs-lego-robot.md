@@ -45,15 +45,15 @@ Bajo «robot LEGO» agrupamos sobre todo **[LEGO Education](/marque-lego/) SPIKE
 <div class="rx"><div class="cmp">
 <article class="cmp-c v"><div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot</h3></div>
 <div class="cmp-body"><a href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Scratch / mBlock</li></ul><p><strong>−</strong></p><ul><li>Limited Python</li></ul><p><strong>Main drawback:</strong> RJ25 not on mBot2.</p></div></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Scratch / mBlock</li></ul><p><strong>−</strong></p><ul><li>Limited Python</li></ul><p><strong>Principal inconveniente: </strong> RJ25 not on mBot2.</p></div></div>
 <div class="cmp-foot"><span class="price"><b>≈ 95 €</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener" target="_blank">Amazon.es</a></div></article>
 <article class="cmp-c v"><div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot2</h3></div>
 <div class="cmp-body"><a href="/go/az-es-d55cbf23a7/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot2.webp" alt="mBot2" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Python, CyberPi</li></ul><p><strong>−</strong></p><ul><li>Higher price</li></ul><p><strong>Main drawback:</strong> mBuild only.</p></div></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Python, CyberPi</li></ul><p><strong>−</strong></p><ul><li>Higher price</li></ul><p><strong>Principal inconveniente: </strong> mBuild only.</p></div></div>
 <div class="cmp-foot"><span class="price"><b>≈ 175 €</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-es-d55cbf23a7/" rel="sponsored nofollow noopener" target="_blank">Amazon.es</a></div></article>
 <article class="cmp-c v"><div class="brand"><b>LEGO Education</b></div><div><h3 class="pname">SPIKE Essential</h3></div>
 <div class="cmp-body"><a href="/go/az-es-afd02e1227/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/lego-spike-essential.webp" alt="SPIKE Essential" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Technic building</li></ul><p><strong>−</strong></p><ul><li>Reseller stock</li></ul><p><strong>Main drawback:</strong> Not sold direct by LEGO.</p></div></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Technic building</li></ul><p><strong>−</strong></p><ul><li>Reseller stock</li></ul><p><strong>Principal inconveniente: </strong> Not sold direct by LEGO.</p></div></div>
 <div class="cmp-foot"><span class="price"><b>Ver ficha</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-es-afd02e1227/" rel="sponsored nofollow noopener" target="_blank">Amazon.es</a></div></article>
 </div></div>
 </section>
@@ -150,6 +150,8 @@ Para un panorama más amplio: [qué robot educativo en 2026](/es/mejor-robot-edu
 
 **En síntesis**: **mBot** gana a menudo en **precio, sencillez del robot rodante y documentación Scratch**; **LEGO SPIKE Prime** en **construcción, currículos institucionales y robótica competitiva**, pero LEGO ya no lo vende en directo desde el 30/06/2026: para una compra nueva, **mBot2** es la alternativa disponible más cercana (ver también [alternativas a LEGO SPIKE CS AI 2026](/es/lego-education-computer-science-ai-2026-alternativas-spike-prime/) · [versión en francés](/alternatives-lego-spike-comparatif-2026/)). Elige según lo que **motive a tu hijo**, no según la marca de la caja.
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Conclusión</h2>
 <p>Pick the kit that <strong>leaves the box</strong> regularly: mBot for budget Scratch, mBot2 for multi-year Python, LEGO SPIKE only with confirmed reseller stock.</p>

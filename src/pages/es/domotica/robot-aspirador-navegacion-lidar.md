@@ -10,14 +10,14 @@ shareDescription: "Compara LiDAR, cámara, giroscopio y aleatorio: mapa, limpiez
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="respuesta-en-30-segundos">La respuesta en 30 segundos</h2>
-<p>La navegación importa más que los vatios: LiDAR hace mapa preciso y limpia por habitación, también a oscuras; cámara vSLAM depende de la luz; giroscopio sin mapa real. En pisos típicos, empiece por LiDAR asequible.</p>
+<p>La navegación importa más que los vatios: LiDAR hace mapa preciso y limpia por habitación, también a oscuras; cámara vSLAM depende de la luz; giroscopio sin mapa real. En pisos típicos, empieza por LiDAR asequible.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/blog-thumbnails/robot-aspirateur-navigation-lidar-camera-gyroscope.webp" alt="Navegación de robot aspirador — LiDAR, cámara, giroscopio" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
 <nav class="breadcrumb" aria-label="Miga de pan"><a href="/es/domotica/">Domótica</a> · Navegación aspirador</nav>
 
-**Respuesta directa (noviembre 2026)** — Si puede elegir, priorice **LiDAR** (*láser* que mide distancias en 360°): mapa fiable, funciona a oscuras y permite «limpia la cocina» en **Home Assistant** (software domótico libre). La **cámara (vSLAM)** también mapea, pero depende de la luz. **Giroscopio** y **aleatorio** dejan huecos en pisos con varias habitaciones.
+**Respuesta directa (noviembre 2026)** — Si puedes elegir, prioriza **LiDAR** (*láser* que mide distancias en 360°): mapa fiable, funciona a oscuras y permite «limpia la cocina» en **Home Assistant**. La **cámara (vSLAM)** también mapea, pero depende de la luz. **Giroscopio** y **aleatorio** dejan huecos en pisos con varias habitaciones.
 
 Esta guía forma parte del [hub domótica](/es/domotica/) junto a [robots bajo 200 €](/es/domotica/robot-aspirador-menos-200-euros/), [compatibilidad Home Assistant](/es/domotica/robot-aspirador-home-assistant/) y la [matriz compatibilidad HA / Homey](/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/).
 
@@ -92,11 +92,11 @@ Buen mapa y limpieza por habitaciones. Peor en habitación oscura y tema privaci
 
 ## LiDAR
 
-Torreta con láser: mapa preciso, relocalización rápida, oscuridad OK. Inconveniente: altura; mida bajo el sofá antes de comprar.
+Torreta con láser: mapa preciso, relocalización rápida, oscuridad OK. Inconveniente: altura; mide bajo el sofá antes de comprar.
 
 ## Evitación de obstáculos {#evitacion}
 
-La navegación es orientarse; la **evitación** evita cables o calcetines. En gama baja suele ser limitada: recoja cables y objetos pequeños.
+La navegación es orientarse; la **evitación** evita cables o calcetines. En gama baja suele ser limitada: recoge cables y objetos pequeños.
 
 ## Navegación y domótica {#domotica}
 
@@ -104,7 +104,7 @@ Mapa preciso permite «limpia la cocina» en Home Assistant. Depende de la marca
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
-<p>Elija primero la cartografía, luego la base y Home Assistant. Un LiDAR barato evita rebotes aleatorios: mida umbrales y muebles bajos antes de comprar.</p>
+<p>Elige primero la cartografía, luego la base y Home Assistant. Un LiDAR barato evita rebotes aleatorios: mide umbrales y muebles bajos antes de comprar.</p>
 </section>
 
 ## FAQ {#faq}
@@ -119,7 +119,7 @@ LiDAR sigue siendo más estable de noche; la cámara puede bastar si todas las e
 
 ### ¿Puedo integrarlo sin nube?
 
-Depende del modelo; consulte nuestra tabla [Home Assistant](/es/domotica/robot-aspirador-home-assistant/) y el [test Homey Pro mini](/es/domotica/test-homey-pro-mini-unboxing-instalacion/) si combina aspirador con otras radios.
+Depende del modelo; consulta [robots en Home Assistant](/es/domotica/robot-aspirador-home-assistant/) y la [matriz de compatibilidad](/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/) antes de comprar.
 
 ### ¿El LiDAR evita mejor los obstáculos?
 
@@ -129,6 +129,6 @@ Ayuda a mapear y a no perderse, pero la evitación fina de cables o calcetines d
 
 En un estudio despejado, a veces. En un piso con varias habitaciones, LiDAR o una cámara vSLAM dan un mapa mucho más útil para programar zonas y horarios.
 
-Búsqueda orientativa en Amazon.es: <a href="/go/az-es-2035357ee8/" rel="sponsored nofollow noopener">robots aspirador LiDAR</a> (verifique modelo y precio del día).
+Búsqueda orientativa en Amazon.es: <a href="/go/az-es-2035357ee8/" rel="sponsored nofollow noopener">robots aspirador LiDAR</a> (comprueba modelo y precio del día).
 
 [Todas las guías domótica](/es/domotica/)

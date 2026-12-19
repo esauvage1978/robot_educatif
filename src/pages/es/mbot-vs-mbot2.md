@@ -111,7 +111,6 @@ Los detalles pueden variar según la **revisión** del kit.
 **En resumen**: el **mBot** cubre **descubrimiento y primeros retos**; el **mBot2** añade **proyectos ambiciosos** (precisión, pantalla, sonido) y **Scratch → Python**. Contexto: [CyberPi](/es/makeblock-cyberpi-resumen/) y [mi primer robot mBot](/es/mbot-mi-primer-robot-educativo/).
 
 
-
 <div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
 <article class="cmp-c">
 <div class="brand"><b>Makeblock</b> · mBot</div>
@@ -151,6 +150,8 @@ Los detalles pueden variar según la **revisión** del kit.
 </article>
 </div></div>
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <div class="rx"><div class="cmp rx-one">
@@ -229,7 +230,7 @@ En la ESO, cuando importan el texto y Arduino, la [guía robot programable 12 a�
 - [Mejor robot programable](/es/mejor-robot-programable-para-ninos/)
 - [Thymio 3 vs mBot2](/es/thymio-3-opinion-precio-vs-mbot2/)
 
-<h2 id="faq">FAQ</h2>
+<h2 id="faq">Preguntas frecuentes</h2>
 
 ### ¿Los accesorios RJ25 v1 valen para el mBot2?
 

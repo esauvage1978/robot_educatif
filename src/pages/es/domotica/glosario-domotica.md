@@ -153,8 +153,8 @@ Un aparato o un programa que traduce un lenguaje a otro, por ejemplo de la radio
 
 ### GPIO
 
-Los pequeños pines metálicos de una placa como la Raspberry Pi, a los que se conectan directamente componentes electrónicos (un LED, un sensor).  
-**Ejemplo:** conectar un sensor de temperatura a los pines de una Raspberry Pi.
+Pines de entrada/salida de una placa (ESP32, Raspberry Pi) para cablear LED, pulsadores o sensores. En ESP32 trabajan a **3,3 V** — no alimente 5 V en un GPIO.  
+**Ejemplo:** [cablear un DHT22 en GPIO10](/es/domotica/esp32-esphome-sensor-temperatura/) siguiendo las [bases GPIO](/es/domotica/bases-cableado-esp32-gpio/).
 
 ## H
 
@@ -268,20 +268,14 @@ Una radio de bajo consumo, perfecta para sensores que funcionan meses con pilas.
 Otra forma de gestionar Zigbee en Home Assistant: traduce los mensajes Zigbee en mensajes MQTT. Es una alternativa a ZHA.  
 **Ejemplo:** el catálogo de dispositivos compatibles está muy documentado por la comunidad.
 
-## Preguntas frecuentes
-
-### ¿Box, hub y gateway son lo mismo?
-
-En el lenguaje corriente, casi. En detalle, la box (o hub) es el cerebro de la casa, mientras que una pasarela (gateway) puede ser solo un traductor de un lenguaje de radio a otro. Para retomar el hilo general, mira la [guía completa para empezar](/es/domotica/empezar-domotica-guia-completa/).
-
-### ¿Hace falta conocer MQTT para empezar?
-
-No. ZHA funciona sin MQTT. Este sistema de mensajes resulta útil si eliges Zigbee2MQTT o haces muchos proyectos de bricolaje.
-
-### ¿Dónde vuelvo a encontrar estas palabras?
-
-En la [elección de la caja](/es/domotica/que-box-domotica-elegir-principiante/), en los [protocolos](/es/domotica/protocolos-domotica-zigbee-wifi-thread-matter/) y en las [automatizaciones](/es/domotica/primeras-automatizaciones-domotica/).
-
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Box, hub y gateway?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Casi lo mismo en conversación; el hub centraliza, la pasarela solo traduce protocolos. [Guía para empezar](/es/domotica/empezar-domotica-guia-completa/).</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿MQTT obligatorio?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No con ZHA; sí si usa Zigbee2MQTT o automatiza MQTT a mano.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Dónde practico estos términos?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>[Elegir caja](/es/domotica/que-box-domotica-elegir-principiante/), [protocolos](/es/domotica/protocolos-domotica-zigbee-wifi-thread-matter/), [automatizaciones](/es/domotica/primeras-automatizaciones-domotica/).</p></div></details>
+</div>
+</section>
 
 <h2 id="conclusion">Conclusión</h2>
 <aside class="article-callout" role="note">

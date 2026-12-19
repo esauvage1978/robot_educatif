@@ -44,7 +44,7 @@ Algunos enlaces son de afiliado. Podemos percibir comisión sin coste extra.
 <div><h3 class="pname">Raspberry Pi 5 (8 GB)</h3></div>
 <div class="cmp-body">
 <a href="/go/az-es-f050c6af88/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/raspberry-pi-5-8gb.webp" alt="Raspberry Pi 5 8 GB" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Cortex-A76, PCIe</li><li>Home Assistant, escritorio, proyectos teen</li></ul><p><strong>−</strong></p><ul><li>Solo placa — fuente, caja y microSD aparte</li></ul><p><strong>Principal defecto:</strong> Presupuesto total mayor que Pi 4.</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Cortex-A76, PCIe</li><li>Home Assistant, escritorio, proyectos teen</li></ul><p><strong>−</strong></p><ul><li>Solo placa — fuente, caja y microSD aparte</li></ul><p><strong>Principal inconveniente: </strong> Presupuesto total mayor que Pi 4.</p></div>
 </div>
 <div class="cmp-foot"><span class="price"><b>Precio del día</b></span><span class="when">Relevé 19/12/2026</span><a class="cta v" href="/go/az-es-f050c6af88/" rel="sponsored nofollow noopener" target="_blank">Amazon.es</a></div>
 </article></div></div>
@@ -154,6 +154,8 @@ Raspberry Pi publica sus distribuidores autorizados país por país en la [pági
 
 **En resumen:** Pi 3 = la referencia histórica, hoy justa; Pi 4 = el mejor compromiso para red y USB; Pi 5 = máximo rendimiento y más RAM, a costa de calor y precio.
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <p><strong>Pi 5</strong> si necesitas margen para Home Assistant o contenedores. <strong>Pi 4</strong> para E/S y red con presupuesto ajustado. <strong>Pi 3</strong> solo para GPIO que ya tienes.</p>

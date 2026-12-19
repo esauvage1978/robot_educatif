@@ -15,16 +15,16 @@ heroImage: "/images/lot2/arduino-uno-perspective.webp"
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
-<p><strong>Aprender Arduino C — recorrido de robótica para principiantes</strong> — Aprender Arduino C paso a paso: setup y loop, tipos, condiciones, bucles y funciones. Curso gratuito con ejercicios para robótica educativa.</p>
+<p>Cinco lecciones en orden: <strong>setup</strong>/<strong>loop</strong>, tipos, sensores con <code>if</code>, <code>millis()</code> sin bloquear y <strong>funciones</strong> para sketches que no se enredan. Solo hace falta una placa compatible y cable USB de datos.</p>
 </div><div class="ans-i"><img src="/images/lot2/arduino-uno-perspective.webp" alt="Aprender Arduino C — recorrido de robótica para principiantes" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Puntos a comprobar antes de seguir</h2>
+<h2 id="gt-points-title" class="gt-h2">Antes de la lección 1</h2>
 <ul>
-<li>Lea los requisitos del tutorial</li>
-<li>Pruebe una versión mínima antes del proyecto completo</li>
-<li>Guarde una copia de sus archivos</li>
+<li><strong>IDE Arduino</strong> instalado y placa reconocida en un puerto serie.</li>
+<li><strong>Cable USB de datos</strong> (no solo carga); compilación OK con el ejemplo blink.</li>
+<li><strong>Serial Monitor</strong> a la misma velocidad que <code>Serial.begin(...)</code>.</li>
 </ul>
 </section>
 
@@ -68,7 +68,7 @@ Algunos enlaces de esta página son de afiliados. Si compras a través de ellos,
 
 Quieres aprender Arduino para hacer parpadear un LED, leer un sensor o pilotar un pequeño robot, pero muchos tutoriales saltan demasiado. Este recorrido gratuito te guía lección a lección: estructura del sketch, tipos de variables, condiciones, bucles y luego funciones. Cada página propone código para escribir, ejercicios y los errores más frecuentes.
 
-Recursos complementarios en [Amazon.es](https://www.amazon.es/dp/B009UKZV0A?tag=roboteducat07-21) (afiliado).
+Si aún no tienes placa, una **Arduino Uno** o un kit compatible suele bastar; comprueba siempre la ficha del vendedor y el precio del día.
 
 ## C estándar vs lenguaje Arduino — ¿cuál es la diferencia?
 
@@ -146,36 +146,16 @@ Progresión típica tras el ejemplo blink:
 - El sketch compila con **Verificar** antes de Cargar.
 - La velocidad del Monitor Serie coincide con `Serial.begin(...)`.
 
-## FAQ
-
-<details>
-<summary>¿Qué es Arduino C?</summary>
-
-Es el nombre habitual del C/C++ adaptado a las placas Arduino. Escribes un sketch con `setup()` y `loop()`; el IDE compila y lo carga en la placa.
-</details>
-
-<details>
-<summary>¿Cómo aprender Arduino desde cero?</summary>
-
-Sigue este recorrido en orden con una placa Uno (o compatible) y un cable USB de datos. Avanza solo cuando el ejemplo de la lección actual compile y funcione.
-</details>
-
-<details>
-<summary>¿Necesito saber ya el lenguaje C?</summary>
-
-No. Las bases útiles (tipos, condiciones, bucles, funciones) se introducen a lo largo del recorrido, con ejemplos de robótica concretos.
-</details>
-
 *Autor: Emmanuel Sauvage.*
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Siga los pasos en orden, pruebe cada cambio y use los enlaces de abajo para continuar.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Empieza por la <a href="/en/arduino-c-sketch-structure-serial/">lección 1</a>: cuando el blink compile sin errores, avanza al tipo y a los sensores sin saltar pasos.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list">
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Para quién es este tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Para quienes siguen Aprender Arduino C — recorrido de robótica para principiantes paso a paso en Robot Éducatif.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Instalar todo de golpe?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No: valide cada paso antes de continuar.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Dónde pedir ayuda?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Revise los tutoriales enlazados o use el formulario al final.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Qué es Arduino C?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>C/C++ simplificado para placas Arduino: cada sketch tiene <code>setup()</code> una vez y <code>loop()</code> en bucle.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Cómo aprender Arduino desde cero?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sigue las cinco lecciones de esta página en orden; no pases a la siguiente hasta que el ejemplo actual funcione en tu placa.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Necesito saber ya C?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No. Tipos, condiciones, bucles y funciones se introducen aquí con ejemplos de robótica.</p></div></details>
 </div></section>
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
-<h2 id="gt-readalso-boost" class="visually-hidden">Preguntas frecuentes</h2>
+<h2 id="gt-readalso-boost" class="visually-hidden">Leer también</h2>
 <div class="ac-grid">
 <a href="/es/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a>
 <a href="/es/domotica/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Domótica</h3></a>

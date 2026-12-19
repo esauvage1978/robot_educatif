@@ -26,7 +26,12 @@ Algunos enlaces son de afiliación (`/go/`). Comprueba el precio el día de la c
 </div>
 <figure class="gt-answer__media"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="Home Assistant en Raspberry Pi 5" width="960" height="540" /></figure>
 </section>
-Nuestras guías de domótica, reescritas para **hogares en España**: señalamos dónde el tipo de enchufe (Schuko tipo F), la tensión de red (230 V) y el marcado (CE) cambian lo que conviene comprar.
+Guías para **hogares en España**: enchufe **Schuko (tipo F)**, red **230 V** y marcado **CE** condicionan qué bombillas, enchufes y módulos encajan sin adaptadores.
+
+<aside class="article-callout" role="note">
+<p><strong>Error de principiante</strong></p>
+<p>Comprar hardware pensado en enchufes británicos o norteamericanos «porque sale en YouTube» — en España prioriza Schuko, carga en vatios en ficha y compatibilidad con tu central (ZHA, Zigbee2MQTT, Matter local).</p>
+</aside>
 
 ## Solución de problemas & referencia (nuevo)
 
@@ -34,7 +39,7 @@ Nuestras guías de domótica, reescritas para **hogares en España**: señalamos
 - [Matriz de compatibilidad](/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/)
 - [Repuestos y sensores: oficial vs económico](/es/domotica/repuestos-sensores-compatibles-baratos/)
 
-Aquí tienes las **26 guías** de esta sección, agrupadas por tema. Los datos técnicos proceden de las páginas oficiales de los fabricantes y están fechados. Los precios cambian a menudo: consulta el precio actual en la tienda.
+Las guías de abajo están agrupadas por tema; fechas y fichas técnicas apuntan a fuentes oficiales. Los precios en `/go/` se releen en la ficha — comprueba el día de la compra.
 
 ## Por dónde empezar
 

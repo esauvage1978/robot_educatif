@@ -17,8 +17,8 @@ faqSchema:
 
 <section class="gt-answer">
 <div class="gt-answer__body">
-<h2 id="cat-answer">The answer in 30 seconds</h2>
-<p>Start with <strong>one room</strong>: motion light, open-window heating pause, or washer-finished notification. Use the hub’s visual editor before YAML.</p>
+<h2 id="cat-answer">La respuesta en 30 segundos</h2>
+<p>Empieza por <strong>una habitación</strong>: luz con movimiento, pausa de calefacción si ventana abierta o aviso de lavadora terminada. Usa el editor visual del hub antes del YAML.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="" width="1200" height="675" loading="lazy" decoding="async" /></figure>
 </section>

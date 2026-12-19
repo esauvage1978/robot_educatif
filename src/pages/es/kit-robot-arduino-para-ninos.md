@@ -196,6 +196,8 @@ Un sketch que no compila suele echar en falta una librería (AFMotor, Servo, New
 
 Después del coche, un adolescente puede pasar a una ESP32 y a sensores conectados a Home Assistant. Los puntos de partida son los [proyectos ESP32](/es/domotica/proyectos-esp32-domotica/) y el [sensor de temperatura ESPHome](/es/domotica/esp32-esphome-sensor-temperatura/).
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <p>El **coche ELEGOO** lohnt für längere Arduino-C-Projekte; el **Penguin Bot** para más pequeños con menos cables. Instala el IDE antes de abrir la caja — <a href="/es/arduino-c/">Arduino-C-Kurs</a> nach dem ersten <code>Blink</code>.</p>

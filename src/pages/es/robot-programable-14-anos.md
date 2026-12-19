@@ -100,6 +100,8 @@ Zu kleines Spielzeug kaufen oder umgekehrt einen Lötkolben ohne Begleitung.
 
 Erste Skripte dokumentieren, ein Modul nach dem anderen testen, erst dann Zubehör nachkaufen.
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <p>ELEGOO wenn Schaltung zählt, Pi wenn der Computer das Ziel ist, mBot2 wenn der Tisch-Roboter motiviert.</p>

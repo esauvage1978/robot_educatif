@@ -167,6 +167,8 @@ La **interfaz** (escenario, bloques, zona de scripts) se parece entre **[mBlock 
 
 *Autor: Emmanuel Sauvage.*
 
+
+**Trampa frecuente:** quedarse en modo « en línea » cuando falta un bloque de sensores — cambia a mBlock 5 escritorio antes de la clase.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <p>Quédese con los pasos clave y compruebe el precio del día en la ficha del vendedor antes de comprar.</p>

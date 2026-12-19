@@ -70,8 +70,10 @@ Tienda oficial MatataStudio (consultado el 2 de noviembre de 2026): garantía li
 
 En Amazon.es: [Tale-Bot Pro](/go/az-es-4edce84095/) — verificado el 19/12/2026.
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusión</h2><p>Mejor primer robot <strong>sin pantalla</strong> de 3 a 5 años — comprueba el precio del día.</p></section>
-<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
+<section class="gt-faq"><h2 id="gt-faq-title">Preguntas frecuentes</h2>
 <details class="gt-fold gt-fold--faq"><summary>¿Edad?</summary><p>3–5 años en la ficha.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>¿Tablet?</summary><p>No obligatoria para el día a día.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>¿Enlace de compra?</summary><p><a href="/go/az-es-4edce84095/">Amazon.es</a>.</p></details>

@@ -8,15 +8,15 @@ updated: "12 de noviembre de 2026"
 
 <section class="gt-answer">
 <div class="gt-answer__body">
-<h2 id="cat-answer">The answer in 30 seconds</h2>
-<p><strong>Eilik</strong> is a <strong>desktop companion</strong> for touch reactions and short workshops — not a programmable robotics kit.</p>
+<h2 id="cat-answer">La respuesta en 30 segundos</h2>
+<p><strong>Eilik</strong> es un <strong>compañero de mesa</strong> para reacciones al tacto y talleres cortos — no un kit de robótica programable.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/illustrations/robot-educatif-eilik-compagnon.webp" alt="" width="1200" height="800" loading="lazy" decoding="async" /></figure>
 </section>
 
-**Eilik** está entre los compañeros pequeños de mesa: reacciona al tacto, muestra animaciones en una pantalla pequeña y propone juegos cortos o « estados de ánimo ». Esta página dice para qué sirve. No es un kit de robótica ni un curso de programación.
+**Eilik** está entre los compañeros pequeños de mesa: reacciona al tacto, muestra animaciones en una pantalla pequeña y propone juegos cortos o « estados de ánimo ». No sustituye un kit programable ni un curso anual de código.
 
-Esta página no tiene foto del producto ni precio de tienda. El precio se lee en la ficha del modelo exacto, el día en que se mira.
+Sin precio fijo aquí: releva la ficha del modelo el día de compra.
 
 ## Para qué sirve
 
@@ -50,14 +50,16 @@ La programación abierta, un recorrido pensado por el alumnado, o un trimestre d
 
 **¿En qué se diferencia de un robot de clase?** Eilik pone el peso en un personaje y en reacciones ya hechas. Un robot de aula lo pone en escribir el comportamiento. Los dos pueden estar en el mismo curso. No es el mismo trabajo.
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
-<p>See the guides linked above for your next step.</p>
+<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+<p>Use las guías enlazadas arriba para el siguiente paso (Scratch, mBlock o comparativa mBot).</p>
 </section>
 
 <section class="gt-faq">
-<h2 id="gt-faq-title">FAQ</h2>
-<details class="gt-fold gt-fold--faq"><summary>Is Eilik a coding robot?</summary><p>No — it is a desktop companion for short reactive sessions.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>What age?</summary><p>Roughly 8–14 as a conversation starter, not a full-year coding course.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Computer required?</summary><p>Often not for play; programming projects use a computer elsewhere.</p></details>
+<h2 id="gt-faq-title">Preguntas frecuentes</h2>
+<details class="gt-fold gt-fold--faq"><summary>¿Eilik es un robot de programación?</summary><p>No: es un compañero de mesa para sesiones cortas de reacción, no un kit de código.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>¿Qué edad?</summary><p>Aprox. 8–14 años como abridor de conversación, no como curso anual de programación.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>¿Hace falta ordenador?</summary><p>A menudo no para jugar; los proyectos de código usan PC en otro momento.</p></details>
 </section>

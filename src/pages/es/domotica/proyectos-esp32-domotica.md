@@ -6,12 +6,12 @@ updated: "3 de diciembre de 2026"
 shareTitle: "10 proyectos ESP32 domótica"
 shareDescription: "Hub de proyectos ESP32 con ESPHome: por dificultad y enlaces a guías paso a paso."
 faqSchema:
-  - question: "¿Requisitos?"
-    answer: "Python 3.10+ y los capítulos previos enlazados arriba."
-  - question: "¿Cuánto tiempo?"
-    answer: "30–45 minutos para leer y probar el script."
-  - question: "¿Siguiente paso?"
-    answer: "Siga el enlace al capítulo siguiente al final."
+  - question: "¿Qué necesito?"
+    answer: "Home Assistant, una placa ESP32 y ESPHome instalado — ver guía de instalación enlazada."
+  - question: "¿Por dónde empezar?"
+    answer: "Proyecto Principiante: sensor de temperatura USB antes de relés o mmWave."
+  - question: "¿Cuánto cuesta el material?"
+    answer: "Desde unos 10 € por placa; comprueba precio del día en la tienda."
 heroImage: "/images/illustrations/projets-esp32-domotique.webp"
 ---
 
@@ -20,7 +20,7 @@ heroImage: "/images/illustrations/projets-esp32-domotique.webp"
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
-<p><strong>ESPHome + ESP32</strong> : commencez par un capteur USB (température), validez l’entité dans Home Assistant, puis seulement un relais ou la présence mmWave.</p>
+<p><strong>ESPHome + ESP32</strong>: empieza por un sensor sencillo (temperatura), valida la entidad en Home Assistant y solo después un relé o presencia mmWave.</p>
 </div><div class="ans-i"><img src="/images/illustrations/projets-esp32-domotique.webp" alt="10 proyectos ESP32 para domótica con ESPHome y Home Assistant" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 <figure>

@@ -7,20 +7,18 @@ updated: "2 de noviembre de 2026"
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="la-respuesta-en-30-segundos">La respuesta en 30 segundos</h2>
-<p>> **Respuesta rápida (noviembre 2026)** — Un **PIR** (infrarrojo pasivo) en **GPIO** avisa a **Home Assistant (HA)**; HA enciende la luz conectada (Zigbee, Wi-Fi o cableada vía relé). El Pi **no conmuta 230 V** directamente.</p>
+<p>Un <strong>PIR</strong> (infrarrojo pasivo) en <strong>GPIO</strong> avisa a <strong>Home Assistant</strong>; HA enciende la luz (Zigbee, Wi-Fi o relé). El Pi <strong>no conmuta 230 V</strong> directamente.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/blog/joy-pi-note-2-unboxing/coffret-mousse-ouvert-joy-pi-note-2.webp" alt="raspberry pi sensor movimiento luces" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/es/domotica/">Domótica</a> · PIR y luces</nav>
-
-> **Respuesta rápida (noviembre 2026)** — Un **PIR** (infrarrojo pasivo) en **GPIO** avisa a **Home Assistant (HA)**; HA enciende la luz conectada (Zigbee, Wi-Fi o cableada vía relé). El Pi **no conmuta 230 V** directamente.
+<nav class="breadcrumb" aria-label="Miga de pan"><a href="/es/domotica/">Domótica</a> · PIR y luces</nav>
 
 Guía del [hub domótica](/es/domotica/). Encender el pasillo o el trastero al pasar, sin interruptor: solución sencilla antes de sensores Zigbee en pilas.
 
 ![Esquema típico: módulo PIR HC-SR501 cableado a Raspberry Pi](/images/blog-thumbnails/raspberry-pi-detecteur-presence-pir-eclairage.webp)
 
-*Ilustración: montaje PIR + Pi (consulte la tabla de pines abajo).*
+*Ilustración: montaje PIR + Pi (consulta la tabla de pines abajo).*
 
 ## Objetivo
 

@@ -19,25 +19,9 @@ heroImage: "/images/blog-thumbnails/domotique-hub.png"
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
-<p><strong>Errores de principiante en domótica (FAQ)</strong> — ¿Hay que saber programar? ¿Nube o local? ¿Y si se cae internet? Las preguntas que los principiantes no se atreven a hacer en domótica, con respuestas francas y consejos para evitar trampas.</p>
-</div><div class="ans-i"><img src="/images/blog-thumbnails/domotique-hub.png" alt="Errores de principiante en domótica (FAQ)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+<p><strong>No hace falta programar</strong> para las primeras reglas; <strong>sí conviene elegir local</strong> si la calefacción no puede depender de la nube. Defina un objetivo, evite cinco apps de fabricante y no exponga Home Assistant a Internet sin VPN.</p>
+</div><div class="ans-i"><img src="/images/blog-thumbnails/domotique-hub.png" alt="Central domótica y dispositivos conectados" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
-
-<section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Puntos a comprobar antes de seguir</h2>
-<ul>
-<li>Lea los requisitos del tutorial</li>
-<li>Pruebe una versión mínima antes del proyecto completo</li>
-<li>Guarde una copia de sus archivos</li>
-</ul>
-</section>
-
-<article class="cmp-c">
-<div class="price">Check today's price · updated 2026 · /go/</div>
-<h3>SONOFF ZBDongle-E</h3>
-<p><a href="/go/az-es-0f3c8e8b8e/" rel="sponsored nofollow noopener">ZBDongle-E en Amazon.es</a> — Zigbee coordinator for Home Assistant.</p>
-</article>
-
 
 Cuando se empieza en domótica surgen muchas preguntas que las guías técnicas no abordan con franqueza: ¿tendré que programar? ¿Qué pasa si se cae internet? ¿Cuánto cuesta de verdad? ¿Puedo hacerlo si vivo de alquiler?
 
@@ -60,7 +44,7 @@ Esta página responde sin rodeos. Encontrarás los errores que casi todos los pr
 6. **Olvidar que se vive de alquiler.** Taladrar o empotrar un módulo puede estar prohibido: lee nuestra página sobre [domótica de alquiler](/es/domotica/domotica-alquiler-sin-obras/).
 7. **Creer que Matter lo resuelve todo.** Matter es un lenguaje común prometedor, pero su catálogo hay que comprobarlo dispositivo por dispositivo: mira el artículo sobre los [protocolos en 2027](/es/domotica/matter-thread-zigbee-wifi-que-protocolo-2027/).
 
-## Preguntas frecuentes
+## Preguntas detalladas
 
 ### ¿Hay que saber programar para empezar?
 
@@ -127,14 +111,16 @@ Empieza por la documentación oficial de Home Assistant, de Homey o de Jeedom, y
 
 *Autor: Emmanuel Sauvage.*
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Siga los pasos en orden, pruebe cada cambio y use los enlaces de abajo para continuar.</p></div></article></div></section>
+<p>Kit Zigbee habitual con Home Assistant: coordinador <a href="/go/az-es-a772e10f6e/" rel="sponsored nofollow noopener">SONOFF ZBDongle-E</a> (precio del día en Amazon.es).</p>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Un objetivo escrito, dispositivos que hablen el mismo protocolo y copia de seguridad de la central antes de la primera actualización mayor.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list">
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Para quién es este tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Para quienes siguen Errores de principiante en domótica (FAQ) paso a paso en Robot Éducatif.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Instalar todo de golpe?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No: valide cada paso antes de continuar.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Dónde pedir ayuda?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Revise los tutoriales enlazados o use el formulario al final.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Hay que programar?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No al inicio: editor visual en HA y Flows en Homey.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Nube o local?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Local para calefacción y luces sin Internet; nube opcional para voz.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Cuánto cuesta empezar?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Decenas de € solo Wi‑Fi; varios cientos con Green, dongle y sensores — compruebe ficha el día del pedido.</p></div></details>
 </div></section>
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
-<h2 id="gt-readalso-boost" class="visually-hidden">Preguntas frecuentes</h2>
+<h2 id="gt-readalso-boost" class="visually-hidden">Seguir leyendo</h2>
 <div class="ac-grid">
 <a href="/es/domotica/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Domótica</h3></a>
 <a href="/es/domotica/glosario-domotica/"><img src="/images/products/sonoff-zbdongle-e.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Glosario</h3></a>

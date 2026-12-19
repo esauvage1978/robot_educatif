@@ -40,7 +40,7 @@ faqSchema:
 <div><h3 class="pname">mBot2</h3></div>
 <div class="cmp-body">
 <a href="/go/az-es-995228ebcb/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot2.webp" alt="Makeblock mBot2" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>mBlock (Scratch) y luego Python</li><li>Robot que se mueve tras el montaje</li><li>Muchos tutoriales en el sitio</li></ul><p><strong>−</strong></p><ul><li>Menos modularidad tipo competición que VEX/Blueprint</li></ul><p><strong>Principal defecto:</strong> la libertad mecánica es menor que en un trimestre de diseño con Blueprint.</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>mBlock (Scratch) y luego Python</li><li>Robot que se mueve tras el montaje</li><li>Muchos tutoriales en el sitio</li></ul><p><strong>−</strong></p><ul><li>Menos modularidad tipo competición que VEX/Blueprint</li></ul><p><strong>Principal inconveniente: </strong> la libertad mecánica es menor que en un trimestre de diseño con Blueprint.</p></div>
 </div>
 <div class="cmp-foot"><span class="price sm"><b>205,68&nbsp;€</b></span><span class="when">Relevado el 18 de diciembre de 2026</span><a class="cta v sm" href="/go/az-es-995228ebcb/" rel="sponsored nofollow noopener" target="_blank">Ver en Amazon</a></div>
 </article></div></div>
@@ -100,6 +100,8 @@ Sphero anuncia otro gran robot educativo para 2027. Aún no hemos probado Bluepr
 
 [Guía robot](/es/mejor-robot-programable-para-ninos/).
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestro veredicto</h2>
 <p><strong>Blueprint</strong> interesa a profes de tecnología que buscan <strong>Python</strong> y mecánica seria. Mientras el paquete Sphero se estabiliza en tienda, el <strong>mBot2</strong> a 205,68&nbsp;€ (18 de diciembre de 2026) sigue siendo nuestra recomendación para un primer robot programable.</p>

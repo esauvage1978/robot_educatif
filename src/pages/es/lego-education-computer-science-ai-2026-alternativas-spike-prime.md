@@ -87,6 +87,8 @@ faqSchema:
 </article>
 </div></div>
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <div class="rx"><div class="cmp rx-one">
@@ -118,7 +120,7 @@ Desde el **30 de junio de 2026** **LEGO Education** ya no vende **SPIKE** direct
 
 [mBot vs mBot2](/es/mbot-vs-mbot2/), [guía](/es/mejor-robot-programable-para-ninos/).
 
-<h2 id="faq">FAQ</h2>
+<h2 id="faq">Preguntas frecuentes</h2>
 
 ### ¿Qué sustituye a SPIKE Prime en 2026?
 El kit **Computer Science & AI** de LEGO Education.

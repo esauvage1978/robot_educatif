@@ -16,8 +16,6 @@ faqSchema:
 
 Enlaces de afiliado. Precios comprobados el **19 de diciembre de 2026** — confirme en la ficha del producto.
 
-*También en [Francés](/domotique/maison-connectee-2027-comparatif-home-assistant-homey-jeedom-alexa/).*
-
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/es/domotica/">Domótica</a> · Comparativa 2027</nav>
 
 <section class="gt-answer">
@@ -43,34 +41,34 @@ Enlaces de afiliado. Precios comprobados el **19 de diciembre de 2026** — conf
 <div class="rx"><div class="cmp">
 <article class="cmp-c v"><div class="brand"><b>Nabu Casa</b></div><div><h3 class="pname">Home Assistant Green</h3></div>
 <div class="cmp-body"><a href="/go/az-es-1d841ba8de/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/home-assistant-green.webp" alt="Green" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>HA OS listo</li></ul><p><strong>−</strong></p><ul><li>Dongle Zigbee aparte</li></ul><p><strong>Principal defecto:</strong> Curva de aprendizaje.</p></div></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>HA OS listo</li></ul><p><strong>−</strong></p><ul><li>Dongle Zigbee aparte</li></ul><p><strong>Principal inconveniente: </strong> Curva de aprendizaje.</p></div></div>
 <div class="cmp-foot"><span class="price"><b>Ver ficha</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-es-1d841ba8de/">Amazon.es</a></div></article>
 <article class="cmp-c v"><div class="brand"><b>SONOFF</b></div><div><h3 class="pname">ZBDongle-E</h3></div>
 <div class="cmp-body"><a href="/go/az-es-a772e10f6e/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/sonoff-zbdongle-e.webp" alt="ZBDongle-E" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>ZHA / Zigbee2MQTT</li></ul><p><strong>−</strong></p><ul><li>Un coordinador</li></ul><p><strong>Principal defecto:</strong> Cable USB alargado recomendado.</p></div></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>ZHA / Zigbee2MQTT</li></ul><p><strong>−</strong></p><ul><li>Un coordinador</li></ul><p><strong>Principal inconveniente: </strong> Cable USB alargado recomendado.</p></div></div>
 <div class="cmp-foot"><span class="price"><b>≈ 22 €</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-es-a772e10f6e/">Amazon.es</a></div></article>
 <article class="cmp-c v"><div class="brand"><b>TP-Link Tapo</b></div><div><h3 class="pname">P110M Matter</h3></div>
 <div class="cmp-body"><a href="/go/az-es-6e0f0c011a/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/tapo-p110.webp" alt="Tapo P110M" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Enchufe Matter con medición</li></ul><p><strong>−</strong></p><ul><li>No es sensor a pilas</li></ul><p><strong>Principal defecto:</strong> Integración HA según firmware.</p></div></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Enchufe Matter con medición</li></ul><p><strong>−</strong></p><ul><li>No es sensor a pilas</li></ul><p><strong>Principal inconveniente: </strong> Integración HA según firmware.</p></div></div>
 <div class="cmp-foot"><span class="price"><b>≈ 22–28 €</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-es-6e0f0c011a/">Amazon.es</a></div></article>
 </div></div>
 </section>
 
-Comparativa **2027**: **Home Assistant**, **Homey Pro**, **Jeedom**, **Alexa/Google**. Coste, localidad y protocolos antes de escalar automatizaciones.
+Comparativa orientada a **2027**: el objetivo no es «la mejor marca», sino **cuánto control local** quiere y **cuánto tiempo** dedicará a configurar.
 
 <div class="tableau empile">
 <table>
 <thead><tr><th>Plataforma</th><th>Suscripción</th><th>Radios</th><th>Curva</th><th>Ideal si…</th></tr></thead>
 <tbody>
-<tr><td><strong>Home Assistant</strong></td><td>opcional</td><td>Wi-Fi, Matter + dongles</td><td>media</td><td>control local total</td></tr>
-<tr><td><strong>Homey Pro</strong></td><td>no</td><td>Zigbee, Thread, Matter</td><td>baja</td><td>sin YAML</td></tr>
-<tr><td><strong>Jeedom</strong></td><td>plugins</td><td>vía plugins</td><td>media</td><td>ecosistema FR</td></tr>
-<tr><td><strong>Alexa/Google</strong></td><td>nube</td><td>Wi-Fi</td><td>muy baja</td><td>voz primero</td></tr>
+<tr><td><strong>Home Assistant</strong></td><td>opcional (Nabu Casa)</td><td>Wi‑Fi, Matter + dongles Zigbee/Z-Wave</td><td>media-alta</td><td>quiere integrar todo en local, ESPHome, YAML puntual</td></tr>
+<tr><td><strong>Homey Pro</strong></td><td>no en hardware</td><td>Zigbee, Thread, Matter integrados</td><td>baja</td><td>prefiere Advanced Flows visuales sin mantener un servidor</td></tr>
+<tr><td><strong>Jeedom</strong></td><td>plugins de pago posibles</td><td>según módulos instalados</td><td>media</td><td>ya conoce su catálogo de plugins o viene de instalaciones mixtas</td></tr>
+<tr><td><strong>Alexa / Google</strong></td><td>nube del asistente</td><td>Wi‑Fi sobre todo</td><td>muy baja</td><td>micrófono y voz; no como único cerebro de calefacción</td></tr>
 </tbody>
 </table>
 </div>
 
-[Protocolos](/es/domotica/matter-thread-zigbee-wifi-que-protocolo-2027/) · [Guías](/es/domotica/)
+**Combinación habitual:** central local (HA o Homey) + Alexa/Google solo como interfaz de voz. Antes de cada compra, cruce el dispositivo con la [matriz de compatibilidad](/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/). Más contexto en [protocolos 2027](/es/domotica/matter-thread-zigbee-wifi-que-protocolo-2027/) y [guía de inicio](/es/domotica/empezar-domotica-guia-completa/).
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Conclusión</h2>

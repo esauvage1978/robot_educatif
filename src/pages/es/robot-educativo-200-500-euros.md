@@ -23,6 +23,8 @@ Algunos enlaces de esta página son de afiliados. Si compra a través de ellos, 
 
 Para situar el catálogo: [mejor robot educativo 2026](/es/mejor-robot-educativo-2026/) y [mBot frente a mBot2](/es/mbot-vs-mbot2/). La edad: [a qué edad empezar](/programmation-enfant-a-quel-age-commencer/). Guía de entrada: [robots alrededor de 200 €](/quel-robot-educatif-autour-de-200-euros-guide-2026/) (mercado francés, otros precios).
 
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
+
 ## Cómo elegir en la franja
 
 De 8 a 10 años importan los bloques visuales y un robot que responde enseguida (luz, sonido, desplazamiento). De 10 a 14 años el proyecto aguanta varias sesiones: condiciones, varios sensores, un montaje estable. A partir de 14, Arduino, C o Python y kits de coche con módulos encajan con quien ya está motivado.

@@ -14,11 +14,11 @@ faqSchema:
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
 <p><code>input()</code> devuelve siempre <strong>str</strong>: convierta con <code>int()</code> o <code>float()</code> antes de calcular.</p>
-</div><div class="ans-i"><img src="/images/illustrations/python-types-et-saisie.webp" alt="python-tipos-y-entrada.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</div><div class="ans-i"><img src="/images/illustrations/python-types-et-saisie.webp" alt="Consola Python: input devuelve str y conversiones a int" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
-<section class="gt-points"><h2 id="points">Puntos clave</h2><ul><li><strong>int, float, str, bool</strong>.</li><li><strong>strip()</strong> en entradas.</li><li><strong>ValueError</strong> si falla la conversión.</li><li><strong>Ejercicios</strong> con soluciones.</li></ul></section>
+<section class="gt-points"><h2 id="points">Puntos clave</h2><ul><li><strong>int, float, str, bool</strong> — convierte justo después de <code>input()</code>.</li><li><strong>strip()</strong> en entradas.</li><li><strong>ValueError</strong> si falla la conversión.</li><li><strong>Ejercicios</strong> con soluciones.</li></ul></section>
 
-Ya sabes mostrar variables ([lección 2 — variables y print](/python-variables-affichage/)). Aquí el programa **reacciona** al teclado. En **Python 3**, todo pasa por **`input()`**: **pide un valor**, espera Intro y **siempre** devuelve una cadena (`str`). Convertir bien a `int` o `float` es indispensable antes de las [condiciones e if/else](/python-conditions-if-else/) y de proyectos como [mayor o menor](/es/python-mini-juego-terminal/).
+Ya sabes mostrar variables ([lección 2 — variables y print](/python-variables-affichage/)). Aquí el programa **reacciona** al teclado. En **Python 3**, todo pasa por **`input()`**: **pide un valor**, espera Intro y **siempre** devuelve una cadena (`str`). Convertir bien a `int` o `float` es indispensable antes de las [condiciones e if/else](/es/python-condiciones-if-else/) y de proyectos como [mayor o menor](/es/python-mini-juego-terminal/).
 
 **Lección 3** del recorrido Python. No hace falta un robot: basta la terminal o la consola del editor.
 
@@ -314,11 +314,13 @@ print(f"{nombre} mide unos {altura} m")</code></pre>
 
 ## Continuación del recorrido
 
-La [lección 4 — condiciones e if/else](/python-conditions-if-else/) usa estas conversiones para **probar** valores: par / impar, menús, notas, etc. Práctica: [mini-proyecto mayor o menor](/es/python-mini-juego-terminal/). Para los archivos: [pathlib: rutas y archivos](/es/python-pathlib/).
+La [lección 4 — condiciones e if/else](/es/python-condiciones-if-else/) usa estas conversiones para **probar** valores: par / impar, menús, notas, etc. Práctica: [mini-proyecto mayor o menor](/es/python-mini-juego-terminal/). Para los archivos: [pathlib: rutas y archivos](/es/python-pathlib/).
 
 ## Amazon (afiliado)
 
 - Ejercicios y problemas Python — consulta el precio actual en el anuncio.
+
+**Trampa frecuente:** sumar dos `input()` sin `int()` — Python concatena cadenas (`"3"+"5"` → `"35"`) en lugar de devolver 8.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Domine input e int() antes del mini-juego en terminal y las condiciones if/else.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Cómo pedir un valor en Python 3?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Usa input(\</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Por qué input() devuelve texto y no un número?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Porque el teclado envía caracteres. \</p></div></details></div></section>
 <aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>

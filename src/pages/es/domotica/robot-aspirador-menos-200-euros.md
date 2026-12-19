@@ -35,7 +35,7 @@ Algunos enlaces son de afiliado. Podemos percibir comisión sin coste extra.
 <li><strong>Succión:</strong> ~3000 Pa mínimo.</li>
 <li><strong>Home Assistant:</strong> Roborock oficial frente a Dreame comunidad.</li>
 <li><strong>Fregado:</strong> mopa básica, sin base carísima.</li>
-<li><strong>Precio:</strong> <a href="/go/az-es-580f2f2514/">ficha del día</a> — relevé 19/12/2026.</li>
+<li><strong>Precio:</strong> <a href="/go/az-es-580f2f2514/">ficha del día</a> — relevo 19/12/2026.</li>
 </ul>
 </section>
 
@@ -46,9 +46,9 @@ Algunos enlaces son de afiliado. Podemos percibir comisión sin coste extra.
 <div><h3 class="pname">Q7 M5</h3></div>
 <div class="cmp-body">
 <a href="/go/az-es-580f2f2514/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/roborock-q7-m5.webp" alt="Q7 M5" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>LiDAR, ~4200 Pa, fregado básico</li><li>Home Assistant oficial</li></ul><p><strong>−</strong></p><ul><li>Sin autovaciado</li></ul><p><strong>Principal defecto:</strong> Vaciar depósito a mano.</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>LiDAR, ~4200 Pa, fregado básico</li><li>Home Assistant oficial</li></ul><p><strong>−</strong></p><ul><li>Sin autovaciado</li></ul><p><strong>Principal inconveniente: </strong> Vaciar depósito a mano.</p></div>
 </div>
-<div class="cmp-foot"><span class="price"><b>140–190 €</b></span><span class="when">Relevé 19/12/2026</span><a class="cta v" href="/go/az-es-580f2f2514/" rel="sponsored nofollow noopener" target="_blank">Amazon.es</a></div>
+<div class="cmp-foot"><span class="price"><b>140–190 €</b></span><span class="when">Relevo 19/12/2026</span><a class="cta v" href="/go/az-es-580f2f2514/" rel="sponsored nofollow noopener" target="_blank">Amazon.es</a></div>
 </article></div></div>
 </section>
 

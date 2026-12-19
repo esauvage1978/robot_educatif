@@ -29,9 +29,9 @@ heroImage: "/images/illustrations/python-av-packaging-pyproject.webp"
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Puntos a comprobar antes de continuar</h2>
 <ul>
-<li>Releer los requisitos del tutorial</li>
-<li>Probar una versión mínima antes del proyecto completo</li>
-<li>Guardar copia de seguridad de los archivos</li>
+<li>Crea el <strong>venv</strong> y activa <code>pip install -e .</code> antes de empaquetar.</li>
+<li>Versiona en Git solo tras <code>python -m build</code> sin error.</li>
+<li><strong>Trampa:</strong> olvidar <code>where = ["src"]</code> en <code>pyproject.toml</code> deja el paquete vacío al instalar.</li>
 </ul>
 </section>
 

@@ -36,16 +36,11 @@ Algunos enlaces de esta página son de afiliados (Amazon.es). Podemos recibir un
 </article></div></div>
 </section>
 
-Esta actividad en **dos tiempos** guía para:
-
-1. **Leer la distancia** del **sensor de ultrasonidos** del <a href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener" class="affiliate-link">mBot Makeblock</a> y verla **en el ordenador** (variable + **Live**);
-2. **Mostrar esa distancia en la matriz LED** **sin cable** (programa **guardado en el robot**), gestionando **número → texto**.
-
-Las etiquetas de los bloques pueden variar; la **secuencia lógica** se mantiene.
+En **dos partes**: (1) distancia del ultrasonido del <a href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener" class="affiliate-link">mBot</a> en una **variable** con **Live**; (2) la misma medida en la **matriz LED** en **Upload**, convirtiendo **número → texto** (`unir`). Los nombres de bloques cambian según el idioma de mBlock; el orden lógico no.
 
 <figure class="article-figure">
   <img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="Vista frontal del mBot Makeblock: sensor ultrasónico y matriz LED en la placa mCore." width="960" height="540" loading="eager" decoding="async" />
-  <figcaption>En el mBot clásico el sensor suele ir delante; la matriz LED muestra mensajes o valores. Foto: Emmanuel Sauvage, Robot Éducatif — octubre de 2026.</figcaption>
+  <figcaption>Sensor delante, matriz LED para mensajes o valores. Foto: Emmanuel Sauvage — octubre de 2026.</figcaption>
 </figure>
 
 <aside class="article-callout" role="note">
@@ -91,9 +86,9 @@ Las etiquetas de los bloques pueden variar; la **secuencia lógica** se mantiene
 
 ## 2. El sensor de ultrasonidos
 
-Mide **distancia** con ondas sonoras y tiempo de retorno tras la reflexión. En el mBot clásico va **delante**; apunta el robot al obstáculo.
+Mide **distancia** por eco ultrasónico. En el mBot clásico va **delante**: el robot y el obstáculo deben formar un ángulo **casi frontal**; inclinaciones fuertes o superficies muy blandas (cortinas) distorsionan la lectura.
 
-- **Rango habitual**: a menudo **unos 3–400 cm** — demasiado cerca o lejos, lectura **poco fiable**.
+- **Rango habitual**: **~3–400 cm** — fuera de ese margen el valor **no es fiable**.
 - **Usos**: evitación, [detector de intrusión](/es/actividad-mbot-detector-intrusion/), juego « stop » a distancia fija, etc.
 
 Valor del bloque en **centímetros (cm)** — comprueba la unidad en mBlock.
@@ -165,8 +160,8 @@ desfile_texto_N_N(String(distancia) + String(" cm"), 1);
 
 ## 5. Ampliaciones
 
-- Filtrar valores anómalos; [detector de intrusión](/es/actividad-mbot-detector-intrusion/).
-- [Serie ultrasónico ep. 1 (página FR, misma lógica)](/serie-capteur-ultrason-mbot-1-mesurer-distance/), [proyectos en una hora](/es/proyectos-mbot-una-hora/) o [LED parpadeantes](/es/actividad-mbot-hacer-parpadear-leds/).
+- Filtrar lecturas fuera de rango (p. ej. ignorar &lt; 3 cm o &gt; 200 cm) antes de mostrar en la matriz.
+- Encadena con [detector de intrusión](/es/actividad-mbot-detector-intrusion/), [proyectos en una hora](/es/proyectos-mbot-una-hora/) o [LED parpadeantes](/es/actividad-mbot-hacer-parpadear-leds/).
 
 ## 6. Comprobaciones y solución de problemas
 

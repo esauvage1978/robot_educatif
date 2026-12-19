@@ -180,6 +180,8 @@ Antes de comprar un sensor de repuesto, comprobad el puerto **RJ25** delantero (
 
 ---
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <p>Quédese con los pasos clave y compruebe el precio del día en la ficha del vendedor antes de comprar.</p>

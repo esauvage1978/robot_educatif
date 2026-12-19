@@ -14,8 +14,6 @@ faqSchema:
 
 <section class="gt-answer"><div class="gt-answer__body"><h2 id="respuesta-en-30-segundos">La respuesta en 30 segundos</h2><p>En el <strong>capítulo 1</strong> de Conecta 4 en <strong>Python 3</strong> solo construye el <strong>tablero 6×7</strong> (listas de listas, <code>0</code>/<code>1</code>/<code>2</code>) con <code>nouvelle_grille()</code> y <code>grille_pleine()</code>; la gravedad es el capítulo 2.</p></div><figure class="gt-answer__media"><img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="Salida terminal capítulo 1 Conecta 4" width="920" height="520" loading="eager" decoding="async" /></figure></section>
 
-El archivo descargable es el mismo que en la página francesa, así que los mensajes siguen en francés.
-
 Un tablero de Conecta 4 tiene 6 filas y 7 columnas. Este capítulo solo construye el tablero. Todavía no hay una impresión de juego y nada cae: la gravedad es el capítulo 2.
 
 Una casilla es un entero. `0` está vacía, `1` es el primer jugador, `2` el segundo. Los números se comparan mejor que los textos `"X"` y `"O"`.
@@ -28,7 +26,7 @@ La demostración escribe un `1` en la fila 5, columna de índice 3. Para una per
 
 ![PowerShell después del capítulo 1: tablero creado, última fila [0, 0, 0, 1, 0, 0, 0], tablero no lleno.](/images/lot10/puissance4-ch1-terminal-output.webp)
 
-*Salida de `puissance4_chapitre_01.py`. Los mensajes están en francés porque es el archivo publicado con la serie. El `1` está en la última fila, cuarta columna.*
+*Salida de `puissance4_chapitre_01.py` (mensajes de consola del archivo publicado). El `1` está en la última fila, cuarta columna.*
 
 ## Cómo ejecutarlo
 

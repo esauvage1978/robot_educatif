@@ -62,6 +62,8 @@ Scratch basta sin robot. Con un mBot, mBlock retoma los mismos bloques de movimi
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Objetivo</h3><p class="gt-point__text">Ejecute el script descargable antes de cambiar su copia.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Probar pronto</h3><p class="gt-point__text">Compare la salida tras cada bloque.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Orden</h3><p class="gt-point__text">Mantenga nombres para el capítulo siguiente.</p></div>
 </div>
 </section>
+
+**Trampa frecuente:** crear cuenta Scratch en el navegador del colegio sin probar el inicio en casa — algunos filtros bloquean `scratch.mit.edu` los lunes.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Capítulo listo</strong> cuando el script corre sin error — abra el enlace del capítulo siguiente.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2>

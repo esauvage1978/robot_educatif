@@ -19,6 +19,8 @@ Algunos enlaces son de afiliados. Consulta el precio del día en la ficha del pr
 
 **Acceso rápido:** [ide.mblock.cc](https://ide.mblock.cc/) · [descarga](https://www.mblock.cc/en-us/download/) · [Windows](/es/instalar-mblock-5-windows/)
 
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
+
 ## Vista general: tres puertas
 
 | | **App escritorio** | **mBlock Web** | **Python** |

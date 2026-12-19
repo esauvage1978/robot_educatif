@@ -114,6 +114,8 @@ Presupuesto amplio y robot para años: **mBot2**. Quedarse en bloques: **mBot**.
 
 A los [12 años](/es/robot-programable-12-anos/) la Raspberry Pi y montajes más largos pasan a ser el tema. Primer programa: [primer programa mBot](/es/primer-programa-mbot/).
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <p>Para la mayoría de familias el <strong>mBot2</strong> aguanta hasta primeros cursos de la ESO. El <strong>mBot</strong> basta si Python puede esperar dos años. <strong>ELEGOO</strong> solo si vais a cablear juntos con calma.</p>

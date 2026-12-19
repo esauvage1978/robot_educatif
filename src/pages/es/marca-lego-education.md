@@ -137,7 +137,7 @@ faqSchema:
 <p><strong>LEGO Education</strong> para quien ama construir y para FLL; con presupuesto ajustado, <a href="/es/marca-makeblock/">Makeblock</a>.</p>
 </aside>
 
-<h2 id="faq">FAQ LEGO Education</h2>
+<h2 id="faq">Preguntas frecuentes LEGO Education</h2>
 <h3>¿Qué es LEGO Education para un niño?</h3>
 <p>Kits Technic programables: SPIKE, WeDo, BricQ.</p>
 <h3>¿Essential o Prime?</h3>
@@ -157,6 +157,8 @@ faqSchema:
 <li><a href="/es/marcas/">Todas las marcas</a></li>
 </ul>
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <p>LEGO Education sigue siendo referencia en ladrillos y FLL; tras el fin de ventas SPIKE en 2026, compare stock de revendedores y alternativas Makeblock.</p>

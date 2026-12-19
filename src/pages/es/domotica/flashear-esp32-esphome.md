@@ -16,7 +16,7 @@ updated: "30 de octubre de 2026"
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
 <p>Primer <strong>flasheo por USB</strong> con ESPHome Web: cable de datos, puerto COM y modo boot si hace falta.</p>
-</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="flashear-esp32-esphome.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="ESP32-C6 DevKitC con puertos USB y pines GPIO" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 <section class="gt-points"><h2 id="points">Puntos clave</h2><ul><li><strong>Cable USB datos</strong>, no solo carga.</li><li><strong>Chrome/Edge</strong> para Web Serial.</li><li><strong>Drivers</strong> CP210x/CH340 en Windows.</li><li><strong>Después OTA</strong> por Wi-Fi.</li></ul></section>
 
