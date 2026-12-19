@@ -2,10 +2,38 @@
 layout: ../../../layouts/EsPost.astro
 title: "Home Assistant Green vs Raspberry Pi 5: ¿cuál elegir (2026)?"
 description: "¿Home Assistant Green o Raspberry Pi 5 como central domótica? Datos oficiales cara a cara, qué trae la caja, qué hay que añadir y para quién es cada uno."
-updated: "24 de octubre de 2026"
+heroImage: "/images/products/home-assistant-green.webp"
+updated: "17 de noviembre de 2026"
+schemaUpdated: "2026-11-17"
+faqSchema:
+  - question: "¿Home Assistant Green o Raspberry Pi 5 para una primera central?"
+    answer: "Green si quieres caja, almacenamiento y alimentación incluidos; Pi 5 4 GB si aceptas flashear la tarjeta y comprar refrigeración y fuente para más margen y NVMe."
+  - question: "¿Bastan 4 GB en el Green?"
+    answer: "Sí en la mayoría de hogares con decenas de dispositivos Zigbee y pocas cámaras. Muchas cámaras o add-ons pesados pueden requerir Pi 5 8 GB."
+  - question: "¿Hace falta dongle Zigbee en ambos?"
+    answer: "Sí: ninguno trae coordinador integrado; presupuesta un stick USB con cable de extensión corto."
 ---
 
+<p><em>Última actualización: 17 de noviembre de 2026.</em></p>
+
 <p><strong>Dónde comprar (enlaces de afiliación):</strong> <a href="/go/az-es-1d841ba8de/" rel="sponsored nofollow noopener">Home Assistant Green en Amazon</a> · <a href="/go/az-es-18bd34bb34/" rel="sponsored nofollow noopener">Raspberry Pi 5 4 GB en Amazon</a>.</p>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="respuesta-en-30-segundos">La respuesta en 30 segundos</h2>
+<p>Elige <strong>Home Assistant Green</strong> para enchufar y abrir la interfaz (caja, eMMC, fuente). Elige <strong>Raspberry Pi 5</strong> si quieres más CPU/RAM, <strong>NVMe</strong> o GPIO, aceptando flashear el SO y comprar extras. En ambos añade un <strong>coordinador Zigbee USB</strong>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/home-assistant-green.webp" alt="Home Assistant Green" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="comprobar-antes">Qué comprobar antes de comprar</h2>
+<div class="gt-points__grid">
+<div class="gt-point"><h3>Cámaras</h3><p>Add-ons de vídeo pesados favorecen Pi 5 <strong>8 GB</strong>; Green basta para muchos dispositivos Zigbee.</p></div>
+<div class="gt-point"><h3>Dongle Zigbee</h3><p>Presupuesta un coordinador — <a href="/es/domotica/mejor-dongle-zigbee-home-assistant/">mejor dongle Zigbee</a>.</p></div>
+<div class="gt-point"><h3>Alimentación</h3><p>Green con fuente universal; Pi 5 con <strong>fuente oficial 27 W</strong>.</p></div>
+</div>
+</section>
 
 Los dos ejecutan **Home Assistant OS** y los dos son una central domótica local excelente. La diferencia está en **sencillez frente a flexibilidad**. Los datos proceden de las páginas oficiales: [Home Assistant Green](https://www.home-assistant.io/green/) y [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) (consultadas el 21 de octubre de 2026). No hemos hecho pruebas de rendimiento propias.
 
@@ -79,6 +107,42 @@ Los dos ejecutan **Home Assistant OS** y los dos son una central domótica local
 
 El precio de la Raspberry Pi 5 está en la [página oficial](https://www.raspberrypi.com/products/raspberry-pi-5/). La placa se completa con fuente, carcasa y almacenamiento.
 
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
+<article class="cmp-c v">
+<div class="brand"><b>Nabu Casa</b> · Green</div>
+<div><h3 class="pname">Home Assistant Green</h3></div>
+<div class="cmp-body">
+<img src="/images/products/home-assistant-green.webp" alt="Home Assistant Green" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+</div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-es-1d841ba8de/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Ver oferta</span></a></div>
+<p class="when rx-affl">enlace de afiliado</p>
+</article>
+<article class="cmp-c">
+<div class="brand"><b>Raspberry Pi</b> · Pi 5</div>
+<div><h3 class="pname">Raspberry Pi 5 4 GB</h3></div>
+<div class="cmp-body">
+<img src="/images/products/raspberry-pi-5-4gb.webp" alt="Raspberry Pi 5" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+</div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-es-18bd34bb34/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Ver oferta</span></a></div>
+<p class="when rx-affl">enlace de afiliado</p>
+</article>
+</div></div>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+<div class="rx"><div class="cmp rx-one">
+<article class="cmp-c v">
+<div class="brand"><b>Nabu Casa</b> · Green</div>
+<div><span class="pname">Green si quieres enchufar y listo</span></div>
+<div class="cmp-body">
+<a href="/go/az-es-1d841ba8de/" target="_blank" rel="sponsored nofollow noopener"><img src="/images/products/home-assistant-green.webp" alt="Green" width="300" height="300" loading="lazy" decoding="async" data-nozoom></a>
+</div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-es-1d841ba8de/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Ver Green en Amazon.es</span></a></div>
+<p class="when rx-affl">enlace de afiliado</p>
+</article>
+</div></div>
+</section>
+
 ## 2. ¿Para quién es el Green?
 
 - Quieres una **caja silenciosa que simplemente funcione**, con el soporte oficial de Nabu Casa.
@@ -103,5 +167,13 @@ El precio de la Raspberry Pi 5 está en la [página oficial](https://www.raspber
 Ninguno de los dos trae Zigbee integrado. Conecta un coordinador USB con un alargador corto para reducir interferencias: mira [el mejor dongle Zigbee para Home Assistant](/es/domotica/mejor-dongle-zigbee-home-assistant/).
 
 **En resumen:** Green para no complicarte; Pi 5 para potencia y flexibilidad.
+
+<h2 id="faq">FAQ</h2>
+
+### ¿Green o Pi 5 si soy nuevo en Home Assistant?
+Green: cable Ethernet y ya estás en la interfaz. Pi 5 si quieres NVMe o más RAM.
+
+### ¿Hace falta dongle Zigbee en ambos?
+Sí. Mira el [mejor dongle Zigbee](/es/domotica/mejor-dongle-zigbee-home-assistant/).
 
 [Todas las guías de domótica](/es/domotica/)

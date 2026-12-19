@@ -10,7 +10,22 @@ import { withBase } from '../../lib/siteUrl';
 const title = 'Educational robot Christmas gifts 2026: picks by age & budget';
 const description =
 	'Christmas 2026 gift guide for coding robots: mBot, mBot2, ELEGOO Penguin Bot and Raspberry Pi 5 with age tips for parents. Check today’s price on Amazon.com.';
+const heroImage = '/images/illustrations/noel-robot-sapin.webp';
 const updated = '17 November 2026';
+const faqSchema = [
+	{
+		question: 'Scratch or Python first?',
+		answer: 'Blocks until about 10–11, then Python on mBot2. Install mBlock on Windows before unboxing.',
+	},
+	{
+		question: 'Are table prices guaranteed?',
+		answer: 'No — Amazon prices move hourly. Confirm on the product page before checkout.',
+	},
+	{
+		question: 'Do schools use these robots?',
+		answer: 'Yes — mBot is common in STEM clubs. Align with the teacher before buying a second ecosystem.',
+	},
+];
 
 function goUk(key: string) {
 	const href = productAffiliateHref({
@@ -23,8 +38,50 @@ function goUk(key: string) {
 const cmp = NOEL_COMPARISON.en;
 ---
 
-<EnPost title={title} description={description} updated={updated}>
+<EnPost title={title} description={description} updated={updated} heroImage={heroImage} faqSchema={faqSchema}>
 	<AffiliateDisclosure locale="en" />
+
+	<section class="gt-answer">
+		<div class="gt-answer__body">
+			<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+			<p>
+				For <strong>Christmas 2026</strong> on <strong>Amazon.com</strong>: screen-free <strong>Code &amp; Go</strong> ages 4–6,{' '}
+				<strong>mBot</strong> ages 7–9, <strong>mBot2</strong> ages 10–13, <strong>ELEGOO Penguin</strong> or{' '}
+				<strong>Pi 5</strong> for teens. Match budget in the table, then confirm live stock before 24 December.
+			</p>
+		</div>
+		<figure class="gt-answer__media">
+			<img
+				src="/images/models/makeblock-mbot2.webp"
+				alt="Makeblock mBot2 coding robot gift idea"
+				width="1200"
+				height="800"
+				loading="eager"
+				decoding="async"
+			/>
+		</figure>
+	</section>
+
+	<section class="gt-points">
+		<h2 id="points-to-check">What to check before you buy</h2>
+		<div class="gt-points__grid">
+			<div class="gt-point">
+				<h3>mBlock install</h3>
+				<p>
+					Plan adult time for USB drivers and Bluetooth —{' '}
+					<a href="/en/install-mblock-5-windows/">mBlock on Windows</a> before wrapping.
+				</p>
+			</div>
+			<div class="gt-point">
+				<h3>Batteries</h3>
+				<p>Charge LiPo or pack AA cells before Christmas morning.</p>
+			</div>
+			<div class="gt-point">
+				<h3>School stack</h3>
+				<p>Ask the teacher if the club already standardises on Makeblock or LEGO.</p>
+			</div>
+		</div>
+	</section>
 
 	<nav class="breadcrumb" aria-label="Breadcrumb">
 		<a href="/en/">Home</a> · <a href="/en/buying-guides/">Buying guides</a> · <a href="/en/best-programmable-robot-for-kids/">Programmable robots</a> · Christmas gifts
@@ -239,8 +296,54 @@ const cmp = NOEL_COMPARISON.en;
 		<li>Forgetting a compatible laptop/tablet for mBlock — check OS requirements first.</li>
 	</ul>
 
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+		<div class="rx">
+			<div class="cmp rx-one">
+				<article class="cmp-c v">
+					<div class="brand">
+						<b>Makeblock</b> · mBot
+					</div>
+					<div>
+						<span class="pname">mBot for most first gifts under the tree</span>
+					</div>
+					<div class="cmp-body">
+						<a href={goUk('mbot')} target="_blank" rel="sponsored nofollow noopener">
+							<img
+								src="/images/products/mbot.webp"
+								alt="Makeblock mBot"
+								width="300"
+								height="300"
+								loading="lazy"
+								decoding="async"
+								data-nozoom
+							/>
+						</a>
+						<div class="feat">
+							<div>
+								<h5>
+									<span>Why we pick it</span>
+								</h5>
+								<p>
+									<strong>mBot</strong> balances price, teacher support and mBlock tutorials. Step up to{' '}
+									<strong>mBot2</strong> when Python is already on the wish list — <a href="/en/mbot-vs-mbot2/">compare</a>.
+								</p>
+							</div>
+						</div>
+					</div>
+					<div class="cmp-foot">
+						<a class="cta v" href={goUk('mbot')} data-go="amazon" target="_blank" rel="sponsored nofollow noopener">
+							<span>See mBot on Amazon.com</span>
+						</a>
+					</div>
+					<p class="when rx-affl">Affiliate link</p>
+				</article>
+			</div>
+		</div>
+	</section>
+
 	<p>
 		<strong>Bottom line:</strong> match the robot to <strong>age, setup time and coding goal</strong>. The comparison table
-		above highlights our four Christmas 2026 favourites with live UK pricing where available.
+		above highlights our four Christmas 2026 favourites with live pricing where available.
 	</p>
 </EnPost>

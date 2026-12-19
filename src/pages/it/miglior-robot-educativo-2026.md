@@ -15,7 +15,25 @@ faqSchema:
     answer: "Per Makeblock: mBlock 5. Per LEGO: app SPIKE indicata sulla confezione. Prova tutto una sera prima del regalo."
   - question: "Cosa significa STEM su Amazon?"
     answer: "STEM = Science, Technology, Engineering, Mathematics (discipline scientifiche e tecniche a scuola). Sulle schede prodotto è spesso marketing: controlla sensori, età e recensioni recenti."
+heroImage: "/images/models/makeblock-mbot2.webp"
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="risposta-in-30-secondi">La risposta in 30 secondi</h2>
+<p>Nel 2026 filtra per <strong>età</strong>, <strong>blocchi vs Python</strong> e <strong>budget</strong>. Molti bambini di 8 anni con PC: <strong>mBot</strong>. Python pluriennale: <strong>mBot2</strong>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/models/makeblock-mbot2.webp" alt="Makeblock mBot2" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="controlli-prima">Cosa controllare</h2>
+<div class="gt-points__grid">
+<div class="gt-point"><h3>Età</h3><p>5–7 senza schermo; 8–10 mBot; 10+ mBot2.</p></div>
+<div class="gt-point"><h3>Software</h3><p><a href="/it/installare-mblock-5-windows/">mBlock</a> prima del regalo.</p></div>
+<div class="gt-point"><h3>Budget</h3><p>Pile e accessori.</p></div>
+</div>
+</section>
 
 > **Risposta diretta (ottobre 2026)** — Nel 2026, decidi per **età**, **linguaggio** (blocchi vs Python) e **budget**: hub [miglior robot programmabile](/it/miglior-robot-programmabile-per-bambini/) + guide dai [5 anni](/it/robot-programmabile-5-anni/) ai [12 anni](/it/robot-programmabile-12-anni/).
 
@@ -98,12 +116,17 @@ Per famiglie in cui un **adulto** guida **Linux** o elettronica: [Raspberry Pi p
 
 Usa questa tabella come **filtro**, non come legge assoluta:
 
-| Età indicativa | Adulto poco disponibile | Adulto disponibile + PC Windows |
-|---------------|------------------|----------------------------------|
-| **5–6** | Giochi senza schermo, poche pezzi | Rinforzare con libri / attività guidate |
-| **7–8** | Robot semplice o laboratori brevi | **mBot** o SPIKE Essential se budget |
-| **9–10** | Modello confezionato con tutorial video | **mBot2** già pertinente |
-| **11–14** | Usato **FIRST LEGO League (FLL)** / Prime se club | **SPIKE Prime** o **mBot2** + Python |
+<div class="tableau empile">
+<table>
+<thead><tr><th scope="col">Età indicativa</th><th scope="col">Adulto poco disponibile</th><th scope="col">Adulto disponibile + PC Windows</th></tr></thead>
+<tbody>
+<tr><td data-label="Età indicativa"><span class="td-val"><strong>5–6</strong></span></td><td data-label="Adulto poco disponibile"><span class="td-val">Giochi senza schermo, poche pezzi</span></td><td data-label="Adulto disponibile + PC Windows"><span class="td-val">Rinforzare con libri / attività guidate</span></td></tr>
+<tr><td data-label="Età indicativa"><span class="td-val"><strong>7–8</strong></span></td><td data-label="Adulto poco disponibile"><span class="td-val">Robot semplice o laboratori brevi</span></td><td data-label="Adulto disponibile + PC Windows"><span class="td-val"><strong>mBot</strong> o SPIKE Essential se budget</span></td></tr>
+<tr><td data-label="Età indicativa"><span class="td-val"><strong>9–10</strong></span></td><td data-label="Adulto poco disponibile"><span class="td-val">Modello confezionato con tutorial video</span></td><td data-label="Adulto disponibile + PC Windows"><span class="td-val"><strong>mBot2</strong> già pertinente</span></td></tr>
+<tr><td data-label="Età indicativa"><span class="td-val"><strong>11–14</strong></span></td><td data-label="Adulto poco disponibile"><span class="td-val">Usato <strong>FLL</strong> / Prime se club</span></td><td data-label="Adulto disponibile + PC Windows"><span class="td-val"><strong>SPIKE Prime</strong> o <strong>mBot2</strong> + Python</span></td></tr>
+</tbody>
+</table>
+</div>
 
 **Evolvibilità (riepilogo)**:
 
@@ -111,23 +134,24 @@ Usa questa tabella come **filtro**, non come legge assoluta:
 - **Makeblock**: evolvibilità «**sensori + codice**» (**mBuild**, linea modulare di sensori Makeblock, accessori sul sito Makeblock).
 - **Raspberry / scheda**: evolvibilità «**sistema completo**», ma carico didattico adulto più pesante.
 
-<div class="merchant-cards-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1.25rem 0;">
-  <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot (8–10 anni)</a></h3>
-    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Primo robot Scratch/mBlock · montaggio ~15 min · coerente con la riga «mBot» della tabella.</p>
-    <a href="https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank" style="display:inline-block;background:#ff9900;color:#111;font-weight:700;padding:0.55rem 0.9rem;border-radius:8px;text-decoration:none;font-size:0.9rem;">Controlla il prezzo su Amazon</a>
-  </div>
-  <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 (10–14 anni)</a></h3>
-    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Scratch + Python · CyberPi · batteria integrata.</p>
-    <a href="https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank" style="display:inline-block;background:#ff9900;color:#111;font-weight:700;padding:0.55rem 0.9rem;border-radius:8px;text-decoration:none;font-size:0.9rem;">Controlla il prezzo su Amazon</a>
-  </div>
-  <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.it/dp/B09LMS9YXX?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">LEGO SPIKE Essential</a></h3>
-    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Mattoncini LEGO + hub · ingresso dolce ~7–9 anni (verifica disponibilità).</p>
-    <a href="https://www.amazon.it/dp/B09LMS9YXX?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Cerca su Amazon</a>
-  </div>
-</div>
+
+
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
+<article class="cmp-c"><div class="brand"><b>Makeblock</b> · mBot</div><div><h3 class="pname">mBot</h3></div>
+<div class="cmp-body"><img src="/images/products/mbot.webp" alt="mBot" width="300" height="300" loading="lazy" decoding="async" data-nozoom></div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-it-2b788b17eb/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Vedi offerta</span></a></div>
+<p class="when rx-affl">link affiliato</p></article>
+<article class="cmp-c v"><div class="brand"><b>Makeblock</b> · mBot2</div><div><h3 class="pname">mBot2</h3></div>
+<div class="cmp-body"><img src="/images/products/mbot2.webp" alt="mBot2" width="300" height="300" loading="lazy" decoding="async" data-nozoom></div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-it-9c79b7f2c0/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Vedi offerta</span></a></div>
+<p class="when rx-affl">link affiliato</p></article>
+</div></div>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<div class="rx"><div class="cmp rx-one"><article class="cmp-c v"><div class="brand"><b>Makeblock</b> · mBot</div>
+<div><span class="pname">mBot per iniziare</span></div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-it-2b788b17eb/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>mBot su Amazon.it</span></a></div>
+<p class="when rx-affl">link affiliato</p></article></div></div></section>
+
 
 ### Mini-caso: 8 anni, PC Windows, ~120 €
 
@@ -156,7 +180,7 @@ Incrociate sezione 1 e tabella: un **bambino di 8 anni** con adulto disponibile 
 - Recensione mirata: [conviene comprare l’mBot?](/it/mbot-recensione-vale-la-pena/)
 - Approfondimenti budget: [200–500 €](/it/robot-educativo-200-500-euro/), [500–1000 €](/quel-robot-educatif-entre-500-et-1000-euros-guide-2026/) (guida dettagliata solo in francese), [oltre 1000 €](/quel-robot-educatif-plus-de-1000-euros-guide-expert-2026/) (francese), [intorno a 200 €](/quel-robot-educatif-autour-de-200-euros-guide-2026/) (francese)
 
-## Domande frequenti
+<h2 id="faq">FAQ</h2>
 
 ### Quale robot per principianti?
 
@@ -174,14 +198,10 @@ Incrociate sezione 1 e tabella: un **bambino di 8 anni** con adulto disponibile 
 
 [mBot vs LEGO](/it/mbot-vs-lego-robot/).
 
-## Link Amazon (ricerca affiliata)
+## Dove comprare (link partner)
 
-- [Robot educativo programmabile bambini](https://www.amazon.it/dp/B01A5YMCH4?tag=roboteducat0f-21)
-- [mBot Makeblock](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21)
-- [mBot2 Makeblock](https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21)
-- [LEGO SPIKE Prime](https://www.amazon.it/dp/B07QN7ZJF9?tag=roboteducat0f-21)
-- [LEGO SPIKE Essential](https://www.amazon.it/dp/B09LMS9YXX?tag=roboteducat0f-21)
-- [Kit robotica STEM adolescenti](https://www.amazon.it/dp/B078Y9RYM2?tag=roboteducat0f-21) — **STEM**: scienze, tecnologia, ingegneria, matematica
+- <a href="/go/az-it-2b788b17eb/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot — Amazon.it</a>
+- <a href="/go/az-it-9c79b7f2c0/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 — Amazon.it</a>
 
 *Partner Amazon — commissione possibile sugli acquisti idonei, senza costi aggiuntivi per te.*
 
