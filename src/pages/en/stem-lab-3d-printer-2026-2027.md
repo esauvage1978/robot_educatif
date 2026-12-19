@@ -2,6 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "STEM lab and fablab: wait for the Creality K3 or the Bambu H3C?"
 description: "Teacher and club guide for 2026–2027: H3C, K3, Prusa INDX, and SPARKX i8 versus 3D printers you can order for a STEM lab before Christmas 2026."
+heroImage: "/images/blog-thumbnails/atelier-stem-imprimante-3d-neuheiten-2026-2027.webp"
 updated: "28 October 2026"
 faqSchema:
   - question: "Should a school fablab wait for the Creality K3 or the Bambu H3C?"
@@ -9,6 +10,14 @@ faqSchema:
   - question: "Which printer fits printed mBot mounts while you wait for the K3?"
     answer: "A useful volume of at least 220 mm and a closed enclosure cover PLA and PETG chassis mounts. An A1 Combo or a K1C covers that while you wait for the K3."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">The answer in 30 seconds</h2>
+<p>Need a fablab <strong>before Christmas 2026</strong>? Order <strong>in-stock CE printers</strong>; K3/H3C/INDX remain delivery bets.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog-thumbnails/atelier-stem-imprimante-3d-neuheiten-2026-2027.webp" alt="" width="1200" height="800" loading="lazy" decoding="async" /></figure>
+</section>
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
@@ -86,3 +95,14 @@ Beyond the FDM printer, a **small CNC** or **SainSmart** kits ([sainsmart.com](h
 - **Week 5 onward**: print the mounts; if the printer has not arrived yet, order open-source parts from [scan3dlab](https://scan3dlab.com/imprimantes-3d/choisir-imprimante-3d-2026/) and document the hardware choice in the project notebook.
 
 The scan3dlab links include **partner shops** (Creality, Qidi, Anycubic, Amazon) so you can check stock right away — essential when a regional grant pays out in October–November and requires an invoice before 27 November (Black Friday 2026).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>See the guides linked above for your next step.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Wait for K3 or buy now?</summary><p>If you need a printer before Christmas 2026, order in-stock CE models.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Volume for mBot mounts?</summary><p>At least ~220 mm build volume helps.</p></details>
+</section>

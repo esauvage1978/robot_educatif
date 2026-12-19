@@ -105,6 +105,7 @@ function srcToDistRel(src) {
 	}
 	if (src.startsWith('src/pages/')) {
 		let p = src.replace('src/pages/', '').replace(/\.(astro|mdx?|md)$/, '');
+		if (p.endsWith('/index')) p = p.slice(0, -'/index'.length);
 		return `${p}/index.html`;
 	}
 	throw new Error(`unknown src: ${src}`);

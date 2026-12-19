@@ -2,6 +2,7 @@
 layout: ../../../layouts/DePost.astro
 title: "Saugroboter Vinylboden: Wischstation und Selbstreinigung richtig wählen"
 description: "Saugroboter für Vinylboden und Parkett: gezogene, rotierende Pads und Rollen, Stationen zum Waschen und Trocknen. Tabellen, Modell mit Foto und FAQ für deutsche Haushalte."
+heroImage: "/images/illustrations/robot-aspirateur-moins-de-200-euros.webp"
 updated: "18. November 2026"
 schemaUpdated: "2026-11-18"
 faqSchema:
@@ -14,6 +15,14 @@ faqSchema:
   - question: "Kann Home Assistant den Roboter überwachen?"
     answer: "Bei unterstützten Marken ja — Verbrauchsmaterial und Status in HA, wenn die Integration es hergibt. Siehe unseren HA-Saugroboter-Guide."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">The answer in 30 seconds</h2>
+<p>Match the mop system to your floors: <strong>rotating discs</strong> for stuck dirt, <strong>lift on carpets</strong>, and a <strong>wash dock</strong> if you mop daily.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/robot-aspirateur-moins-de-200-euros.webp" alt="" width="1200" height="675" loading="lazy" decoding="async" /></figure>
+</section>
 
 <p><em>Zuletzt aktualisiert am 18. November 2026.</em></p>
 
@@ -132,3 +141,15 @@ faqSchema:
 Stationen erleichtern die Arbeit, ersetzen sie nicht: Beutel, Filter, Bürsten, Pads, Schmutzwasser. Verbrauchsmaterial in **Deutschland/Österreich/Schweiz** verfügbar und erreichbarer Support prüfen. Home Assistant kann Verschleiß melden, wenn die Integration es unterstützt: [Saugroboter in HA](/de/smart-home/saugroboter-home-assistant/). Navigation: [LiDAR vs. Kamera](/de/smart-home/saugroboter-navigation-lidar-kamera-gyro/).
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Prioritise lift-on-carpet and verified HA integration before spending on a premium dock.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Rotary mop on parquet?</summary><p>Yes with low water and a hidden test patch.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Is a self-empty base required?</summary><p>No, but it helps with pets and large homes.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Matter for vacuums?</summary><p>Check HA integration before buying — cloud APIs vary.</p></details>
+</section>

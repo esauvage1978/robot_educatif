@@ -2,8 +2,30 @@
 layout: ../../../layouts/DePost.astro
 title: "Smart-Home-Ratgeber für Deutschland, Österreich und die Schweiz"
 description: "Unabhängige Smart-Home-Ratgeber für D-A-CH: Einstieg, Home-Assistant-Zentralen, Zigbee-Sticks und smarte Steckdosen, mit Regeln zu Stecker und Spannung."
-updated: "24. Oktober 2026"
+updated: "19. Dezember 2026"
+heroImage: "/images/illustrations/home-assistant-raspberry-pi-5-installation.webp"
+faqSchema:
+  - question: "Womit soll ein D-A-CH-Einsteiger beginnen?"
+    answer: "Einstiegsratgeber lesen, dann Home Assistant Green oder Raspberry Pi 5 wählen."
+  - question: "Reicht die Hersteller-App?"
+    answer: "Für wenige Geräte ja; Home Assistant lohnt sich bei gemischten Marken und lokalen Automationen."
+  - question: "Welchen Zigbee-Stick zuerst?"
+    answer: "Einen gut unterstützten CC2652- oder Connect-ZBT-2-Stick — siehe unseren Vergleich."
+  - question: "Gelten US-Tipps in Deutschland?"
+    answer: "Konzepte ja; Stecker, Spannung und Shops unterscheiden sich — diesem Hub folgen."
+  - question: "ESP32 ohne Zentrale?"
+    answer: "Ja zum Testen; mehr Nutzen mit Home Assistant im Dashboard."
 ---
+
+Einige Links sind Partnerlinks (`/go/`). Preise am Bestelltag prüfen.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="die-antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p><strong>Eine Zentrale</strong> (Home Assistant Green oder Pi 5), <strong>ein Protokoll</strong> (oft Zigbee oder Matter) und <strong>ein Raum</strong> reichen zum Start. Dieser Hub listet alle Ratgeber mit D-A-CH-Hinweisen zu Steckern und 230 V.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="Home Assistant auf Raspberry Pi 5" width="960" height="540" /></figure>
+</section>
 
 Unsere Smart-Home-Ratgeber, überarbeitet für **Haushalte in Deutschland, Österreich und der Schweiz**: Wir weisen darauf hin, wo Steckertyp (Schuko Typ F, in der Schweiz Typ J), Netzspannung (230 V) und Kennzeichnung (CE) beeinflussen, was Sie kaufen sollten.
 
@@ -60,6 +82,22 @@ Hier finden Sie alle **26 Ratgeber** dieser Rubrik, nach Themen sortiert. Techni
 - [Solar-Außenkamera](/de/smart-home/solar-aussenkamera-iegeek/) — Kaufberatung ieGeek S7, ZY-C2, ZS-GX4S, ZY-G4
 
 **Unsere Empfehlung:** Neu im Smart Home? Beginnen Sie mit [Smart Home für Einsteiger](/de/smart-home/einstieg/) und wählen Sie dann Ihre Zentrale mit [Home Assistant Green vs Raspberry Pi 5](/de/smart-home/home-assistant-green-vs-raspberry-pi-5/).
+
+<div class="tableau empile">
+<table>
+<thead><tr><th scope="col">Thema</th><th scope="col">Erster Ratgeber</th><th scope="col">Warum</th></tr></thead>
+<tbody>
+<tr><td>Einstieg</td><td><a href="/de/smart-home/einstieg/">Einstieg</a></td><td>Protokolle und Wochenendplan</td></tr>
+<tr><td>Zentrale</td><td><a href="/de/smart-home/home-assistant-green-vs-raspberry-pi-5/">Green vs Pi 5</a></td><td>Hardwarewahl</td></tr>
+<tr><td>Funk</td><td><a href="/de/smart-home/bester-zigbee-stick-home-assistant/">Zigbee-Stick</a></td><td>Ein Stick für viele Sensoren</td></tr>
+</tbody>
+</table>
+</div>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Lesen Sie den <a href="/de/smart-home/einstieg/">Einstieg</a>, installieren Sie <strong>Home Assistant</strong> auf Green oder Pi 5, fügen Sie einen <a href="/de/smart-home/bester-zigbee-stick-home-assistant/">Zigbee-Stick</a> hinzu und automatisieren Sie ein echtes Szenario, bevor Sie erweitern.</p>
+</section>
 
 ## FAQ
 

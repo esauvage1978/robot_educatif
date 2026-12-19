@@ -2,6 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "mBot ultrasonic sensor (3/4): a better parking radar"
 description: "A better mBot parking radar: beep speed scales with distance. Calculate a wait from centimeters using variables, operators, and a forever loop in mBlock."
+heroImage: "/images/products/mbot2.webp"
 updated: "2 November 2026"
 faqSchema:
   - question: "Why force the distance up to 10 cm?"
@@ -9,6 +10,14 @@ faqSchema:
   - question: "The beeps are too slow or too fast. What do I change?"
     answer: "If it is too slow, lower the coefficient (for example 0.03 instead of 0.05). If it is too fast when you are close, raise the minimum distance from 10 cm to 15 cm."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">The answer in 30 seconds</h2>
+<p>Build a <strong>continuous parking radar</strong>: map ultrasonic distance to beep delay with a forever loop in mBlock.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/mbot2.webp" alt="" width="1200" height="800" loading="lazy" decoding="async" /></figure>
+</section>
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/categorie/mbot/">mBot activities</a> · Ultrasonic sensor series (3/4)</nav>
 
@@ -147,3 +156,14 @@ Why “force” the distance to 10?
 In activity 4, you keep the idea “closer = more alert,” but instead of only beeping, the robot will **drive forward**, then **slow down** gradually, then **stop** if an obstacle is detected.
 
 [← Previous episode](/en/mbot-ultrasonic-2-distance-bands/) · [Next episode →](/en/mbot-ultrasonic-4-slow-stop-obstacle/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>See the guides linked above for your next step.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Why cap distance at 10 cm?</summary><p>So the beep delay never becomes inaudibly fast.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Too slow beeps?</summary><p>Lower the coefficient in the wait formula.</p></details>
+</section>

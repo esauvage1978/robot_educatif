@@ -4,6 +4,7 @@ import SymptomDiagnosticTree from '../../components/SymptomDiagnosticTree.astro'
 import { SYMPTOM_DIAG_PAGE } from '../../data/smartHomeSymptomDiagnostic.mjs';
 import { withBase } from '../../lib/siteUrl';
 import { amazonDpUrl } from '../../lib/amazonMarket.mjs';
+import FollowBlock from '../../components/FollowBlock.astro';
 
 const lang = 'fr';
 const pubDate = new Date('2026-10-24T00:00:00Z');
@@ -20,7 +21,37 @@ const dongleUrl = amazonDpUrl('B0B6P22YJC', 'fr');
 	articlePath="/domotique/diagnostic-par-symptome/"
 	hubLabel="Domotique"
 	repairGuide={true}
+	image={withBase('/images/products/sonoff-zbdongle-e.webp')}
 >
+	<figure style="margin:0 0 1.25rem;">
+		<img
+			src={withBase('/images/products/sonoff-zbdongle-e.webp')}
+			alt="Clé USB Zigbee SONOFF ZBDongle-E"
+			width="1200"
+			height="900"
+			loading="eager"
+			decoding="async"
+			style="max-width:100%;height:auto;border-radius:12px;"
+		/>
+	</figure>
+	<section class="gt-answer">
+		<div class="gt-answer__body">
+			<h2 id="cat-answer">La réponse en 30 secondes</h2>
+			<p>
+				Choisissez un <strong>symptôme</strong> (appairage, capteur hors ligne, lumière qui clignote) : l’arbre propose les causes les plus fréquentes en <strong>Zigbee</strong>, <strong>Shelly</strong> et <strong>Home Assistant</strong>, avec liens vers nos fiches codes erreurs.
+			</p>
+		</div>
+		<figure class="gt-answer__media">
+			<img
+				src={withBase('/images/products/sonoff-zbdongle-e.webp')}
+				alt="Clé Zigbee SONOFF ZBDongle-E"
+				width="1200"
+				height="900"
+				loading="eager"
+				decoding="async"
+			/>
+		</figure>
+	</section>
 	<p>{SYMPTOM_DIAG_PAGE.intro}</p>
 	<figure style="margin:1rem 0 1.5rem;">
 		<img
@@ -45,4 +76,51 @@ const dongleUrl = amazonDpUrl('B0B6P22YJC', 'fr');
 		<a href={withBase('/domotique/codes-erreurs-depannage-zigbee-home-assistant-shelly/')}>codes erreurs Zigbee, Shelly, Home Assistant</a>
 		· <a href={withBase('/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/')}>matrice compatibilité</a>.
 	</p>
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+		<p>
+			Partez du symptôme visible, vérifiez l’alimentation et le coordinateur Zigbee, puis ouvrez la fiche code erreur correspondante avant de remplacer le matériel.
+		</p>
+	</section>
+	<section class="gt-faq">
+		<h2 id="gt-faq-title">FAQ</h2>
+		<details class="gt-fold gt-fold--faq">
+			<summary>Le diagnostic remplace-t-il le SAV ?</summary>
+			<p>Non — il oriente le dépannage ; la garantie passe par le revendeur.</p>
+		</details>
+		<details class="gt-fold gt-fold--faq">
+			<summary>Faut-il Home Assistant ?</summary>
+			<p>Non pour lire l’arbre ; oui pour appliquer la plupart des correctifs listés.</p>
+		</details>
+		<details class="gt-fold gt-fold--faq">
+			<summary>Et si le Zigbee est saturé ?</summary>
+			<p>Ajoutez un routeur alimenté et rapprochez le capteur du coordinateur.</p>
+		</details>
+	</section>
+	<section class="gt-readalso" aria-labelledby="gt-readalso-title">
+		<h2 id="gt-readalso-title">À lire aussi</h2>
+		<ul class="gt-readalso__grid">
+			<li>
+				<a class="gt-readalso__card" href={withBase('/domotique/codes-erreurs-depannage-zigbee-home-assistant-shelly/')}>
+					<img src={withBase('/images/products/sonoff-zbdongle-e.webp')} alt="" width="640" height="360" loading="lazy" decoding="async" />
+					<h3>Codes erreurs Zigbee et Home Assistant</h3>
+				</a>
+			</li>
+			<li>
+				<a class="gt-readalso__card" href={withBase('/domotique/meilleur-dongle-zigbee-home-assistant/')}>
+					<img src={withBase('/images/products/sonoff-zbdongle-e.webp')} alt="" width="640" height="360" loading="lazy" decoding="async" />
+					<h3>Meilleur dongle Zigbee</h3>
+				</a>
+			</li>
+			<li>
+				<a class="gt-readalso__card" href={withBase('/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/')}>
+					<img src={withBase('/images/illustrations/home-assistant-raspberry-pi-5-installation.webp')} alt="" width="640" height="360" loading="lazy" decoding="async" />
+					<h3>Matrice compatibilité</h3>
+				</a>
+			</li>
+		</ul>
+	</section>
+	<aside class="rx-follow">
+		<FollowBlock lang="fr" />
+	</aside>
 </DomotiqueToolLayout>

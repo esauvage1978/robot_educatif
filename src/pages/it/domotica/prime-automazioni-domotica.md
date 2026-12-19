@@ -2,6 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "Prime automazioni domotica utili"
 description: "Dieci prime automazioni semplici per la vostra casa: luce, riscaldamento, lavatrice, assenza... spiegate per Home Assistant e per Homey, senza obbligo di programmare."
+heroImage: "/images/illustrations/home-assistant-raspberry-pi-5-installation.webp"
 updated: "30 ottobre 2026"
 faqSchema:
   - question: "Devo imparare YAML?"
@@ -13,6 +14,14 @@ faqSchema:
   - question: "Dove trovo altre idee di progetto?"
     answer: "Nei nostri progetti ESP32 e nella guida completa per iniziare, che mostra l'intero percorso."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">The answer in 30 seconds</h2>
+<p>Start with <strong>one room</strong>: motion light, open-window heating pause, or washer-finished notification. Use the hub’s visual editor before YAML.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="" width="1200" height="675" loading="lazy" decoding="async" /></figure>
+</section>
 
 Il vostro box è collegato, i primi sensori sono riconosciuti, e adesso? È il momento in cui la domotica diventa davvero utile: quando la casa agisce da sola. Una buona automazione risponde a un bisogno reale («non voglio scaldare con le finestre aperte»), non alla voglia di un gadget.
 
@@ -164,3 +173,15 @@ Nei nostri [progetti ESP32](/it/domotica/progetti-esp32-domotica/) e nella [guid
 ---
 
 *Autore: Emmanuel Sauvage. Esempi didattici: adattate i nomi dei dispositivi e le soglie alla vostra installazione.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Ship one automation that saves daily friction, then add sensors.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Do I need YAML?</summary><p>Not for these ten starters — use the visual editor first.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Homey vs Home Assistant?</summary><p>Same ideas; pick the hub you already own.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Why intermittent triggers?</summary><p>Weak Zigbee link or tight conditions — check battery and RSSI.</p></details>
+</section>

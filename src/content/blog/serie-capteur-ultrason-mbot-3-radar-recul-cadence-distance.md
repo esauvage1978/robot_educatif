@@ -1,4 +1,6 @@
 ---
+
+
 title: "Capteur ultrason mBot (3/4) : radar de recul amélioré"
 description: "Radar de recul mBot amélioré : vitesse du bip proportionnelle à la distance. Variables, opérateurs, boucles avancées."
 pubDate: "2026-03-31"
@@ -20,6 +22,13 @@ relatedLinks:
   - title: "Mon premier programme mBot"
     href: "/mon-premier-programme-mbot/"
 ---
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">La réponse en 30 secondes</h2>
+<p>Épisode 3/4 : un <strong>radar de recul continu</strong> — la cadence du bip suit la distance mesurée par ultrason dans mBlock.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/mbot2.webp" alt="" width="1200" height="800" loading="lazy" decoding="async" /></figure>
+</section>
 
 <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/categorie/mbot/">Activités mBot</a> · Série capteur ultrason (3/4)</nav>
 
@@ -158,3 +167,12 @@ Pourquoi on “force” la distance à 10 ?
 Dans l’activité 4, on garde l’idée “plus proche = plus d’alerte”, mais au lieu de seulement biper, le robot va **avancer**, puis **ralentir** progressivement, puis **s’arrêter** si un obstacle est détecté.
 
 [← Épisode précédent](/serie-capteur-ultrason-mbot-2-radar-recul-paliers/) · [Épisode suivant →](/serie-capteur-ultrason-mbot-4-ralentir-sarreter-obstacle/)
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Voir les liens internes pour la suite du parcours.</p>
+</section>
+<section class="gt-faq">
+<h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Pourquoi plafonner à 10 cm ?</summary><p>Pour éviter des bips trop rapides.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Trop lent ?</summary><p>Baissez le coefficient dans le calcul.</p></details>
+</section>

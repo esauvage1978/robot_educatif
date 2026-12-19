@@ -2,8 +2,17 @@
 layout: ../../../layouts/EnPost.astro
 title: "Robot vacuum mops: pad types and self-cleaning docks explained"
 description: "Drag, vibrating, rotating or roller mops; auto-empty, wash and dry docks—what each does, which floors they suit, buying links, and upkeep to expect."
+heroImage: "/images/illustrations/robot-aspirateur-moins-de-200-euros.webp"
 updated: "3 November 2026"
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">The answer in 30 seconds</h2>
+<p>Match the mop system to your floors: <strong>rotating discs</strong> for stuck dirt, <strong>lift on carpets</strong>, and a <strong>wash dock</strong> if you mop daily.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/robot-aspirateur-moins-de-200-euros.webp" alt="" width="1200" height="675" loading="lazy" decoding="async" /></figure>
+</section>
 
 > **Quick answer (November 2026)** — For most homes with hard floors and rugs, choose **rotating mop pads with auto lift** plus a dock that **washes and dries** pads if budget allows. On a tight budget, a **drag pad** still helps daily—see [robots under $200](/en/smart-home/robot-vacuum-under-200/). This guide sits in our [smart home hub](/en/smart-home/).
 
@@ -116,3 +125,15 @@ It spreads light dirt; sticky kitchen stains still need a human pass occasionall
 [Getting started with smart home](/en/smart-home/getting-started/) → [under $200](/en/smart-home/robot-vacuum-under-200/) → this page → [Home Assistant integration](/en/smart-home/robot-vacuum-home-assistant/). This page does not link a shop search: the mop type comes first, and the price is read on the listing of a named model.
 
 [All smart-home guides](/en/smart-home/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Prioritise lift-on-carpet and verified HA integration before spending on a premium dock.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Rotary mop on parquet?</summary><p>Yes with low water and a hidden test patch.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Is a self-empty base required?</summary><p>No, but it helps with pets and large homes.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Matter for vacuums?</summary><p>Check HA integration before buying — cloud APIs vary.</p></details>
+</section>
