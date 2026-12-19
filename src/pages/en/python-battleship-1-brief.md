@@ -2,15 +2,40 @@
 layout: ../../layouts/EnPost.astro
 title: "Python Battleship (1/6): brief and data"
 description: "Set the rules for a terminal Battleship game: a 10×10 grid, five ships, defense and radar symbols, and the Python constants you will reuse later."
-updated: "13 October 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/illustrations/python-bataille-navale-1-cahier-des-charges.webp"
 faqSchema:
   - question: "Why does each player need two grids?"
     answer: "The defense grid stores your ships and the opponent's shots. The radar stores only what you know about the opponent: unknown, miss, or hit."
   - question: "Why store each ship as a list of coordinates?"
     answer: "A shot can mark the grid and also check whether every cell of that ship is hit. When they all are, the ship is sunk."
+  - question: "Why fix ship lengths 5, 4, 3, 3, 2 in chapter 1?"
+    answer: "They match classic Battleship sets and become Python constants every later chapter imports—changing them later is a one-line brief update."
+  - question: "Can I play without a robot?"
+    answer: "Yes. The six-part course is terminal-only; mBot or Pi links are optional stretch goals after the CLI game works."
 ---
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>Chapter 1 locks the <strong>Battleship brief</strong>: a 10×10 grid, five ship lengths, two boards per player (defense and radar), and Python constants you reuse in parts 2–6. Download <code>bataille_chapitre_01.py</code> to verify empty grids before you place ships or fire shots.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/python-bataille-navale-1-cahier-des-charges.webp" alt="Battleship project brief with 10 by 10 grid constants" width="960" height="540" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Data you freeze in part 1</h2>
+<ul>
+<li><strong>Size:</strong> <code>TAILLE = 10</code> rows and columns indexed 0–9.</li>
+<li><strong>Ships:</strong> lengths <code>5, 4, 3, 3, 2</code> as a list constant.</li>
+<li><strong>Two grids:</strong> defense (your ships) and radar (opponent intel only).</li>
+<li><strong>Symbols:</strong> water, ship, unknown, miss, hit—named before display code.</li>
+<li><strong>Series:</strong> hub at <a href="/programmation/bataille-navale/">Battleship course</a>, part 2 adds rendering.</li>
+</ul>
+</section>
 
 This project runs across **six articles**. You will code **Battleship** you can play in the **terminal**, reusing what you saw in the [Python track](/programmation/python/): lists, loops, `input`, functions, and conditions. Once the game runs, you can move it onto a Makeblock mBot2 or a Raspberry Pi 5 to show the grid on a screen or drive LEDs.
 
@@ -187,6 +212,19 @@ if __name__ == "__main__":
 ## Download this chapter
 
 **[bataille_chapitre_01.py](/downloads/bataille-navale/bataille_chapitre_01.py)** — the same content as the block above.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Run chapter 1 until defense and radar grids initialise with the right counts—once constants and empty boards pass their asserts, part 2 is display only; do not place ships in code until the brief matches what you want to play on paper.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">Questions readers ask</h2>
+<details class="gt-fold gt-fold--faq"><summary>Why two grids per player?</summary><p>Defense holds your ships; radar records only what you learn firing at the opponent.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Why lists of coordinates per ship?</summary><p>A hit checks whether every cell of that ship is marked—then you announce sunk.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Can I change grid size later?</summary><p>Yes, but update the brief here first—every chapter imports these constants.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Do I need hardware?</summary><p>No—the course is a terminal game; robot links are optional extras.</p></details>
+</section>
 
 ## Amazon
 

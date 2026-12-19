@@ -2,12 +2,40 @@
 layout: ../../layouts/DePost.astro
 title: "Arduino C Lektion 3: if/else-Bedingungen für Sensoren und Aktoren"
 description: "Vergleiche, UND/ODER/NICHT und else if: Regeln, mit denen ein Roboter bei einem Abstand anhält, bremst oder piept. Lektion 3, 12 Übungen mit Lösungen."
-updated: "23. Oktober 2026"
+updated: "19. Dezember 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/illustrations/c-arduino-conditions-capteurs-actionneurs.webp"
+faqSchema:
+  - question: "Warum Konstanten wie DIST_STOP in if-Bedingungen?"
+    answer: "Ein const int oben im Sketch dokumentiert den Schwellwert in Zentimetern und vermeidet Zahlen mitten in loop()."
+  - question: "Was ist der Unterschied zwischen == und = in Arduino C?"
+    answer: "= weist einen Wert zu; == vergleicht zwei Werte. Ein einzelnes = im if ist ein häufiger Fehler."
+  - question: "Wie verknüpfe ich Abstand und Motorgeschwindigkeit?"
+    answer: "Mit &&, z. B. distance <= 15 && speed > 0, bevor Sie die Motoren stoppen."
+  - question: "Geht Lektion 3 ohne verkabelten Sensor?"
+    answer: "Ja. Setzen Sie int distance_cm = 42 in setup() und geben Sie Entscheidungen auf Serial aus, bis der HC-SR04 passt."
 ---
 
-> **Kurzantwort** — Sie möchten **Arduino** mit einem **Roboter-Bausatz** lernen: wählen Sie zuerst ein Set mit Ultraschall und Motoren ([Bausatz-Ratgeber](/de/arduino-roboter-bausatz-fuer-kinder/)), installieren Sie die **Arduino IDE**, dann arbeiten Sie **Lektion 1 → 2 → 3** durch. **Arduino** ist eine Open-Source-Plattform (Board + IDE); **C** ist die Programmiersprache der Sketches. Hub: diese Seite · Makeblock-Vergleich: [mBot vs Codey Rocky](/de/mbot-vs-codey-rocky/) · Markenüberblick: [Makeblock](/de/marke-makeblock/).
-
 <nav class="breadcrumb" aria-label="Brotkrumen"><a href="/de/">Start</a> · <a href="/de/arduino/">Arduino-Kurs</a> · Lektion 3</nav>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="die-antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p>Lektion 3 macht aus Sensorwerten <strong>Regeln</strong>: <code>if</code>, <code>else if</code>, <code>else</code> mit <code>==</code>, <code>&lt;</code>, <code>&amp;&amp;</code> und <code>||</code>. Schwellen als <code>const</code> benennen, Abstand zuerst auf <strong>Serial</strong> simulieren, dann Ultraschall oder Taster am <strong>mBot</strong> oder Bausatz anschließen.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/c-arduino-conditions-capteurs-actionneurs.webp" alt="Arduino-Sketch mit if-Bedingungen für einen Abstandssensor" width="960" height="540" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Muster für Sensorlogik</h2>
+<ul>
+<li><strong>Konstanten:</strong> <code>const int DIST_STOP = 15;</code> — ein Ort zum Nachjustieren.</li>
+<li><strong>Verknüpfen:</strong> <code>&amp;&amp;</code> für UND, <code>||</code> für ODER, <code>!</code> für NICHT.</li>
+<li><strong>Lesbarkeit:</strong> Hilfsfunktionen wie <code>isNear()</code> statt tief verschachtelter if-Ketten.</li>
+<li><strong>Simulation:</strong> festes <code>distance_cm</code> in <code>setup()</code>, bis die Hardware stimmt.</li>
+<li><strong>Reihenfolge:</strong> nach <a href="/de/arduino-c-datentypen-variablen/">Lektion 2</a>, vor <a href="/en/arduino-c-loops-and-timing/">Lektion 4 Schleifen (EN)</a>.</li>
+</ul>
+</section>
 
 ← Vorherige Lektion: [Lektion 2 — Datentypen und Variablen](/de/arduino-c-datentypen-variablen/) · Übersicht: [Arduino-Hub](/de/arduino/) · Nächster Schritt nach dem Kurs: [Roboter-Bausatz-Ratgeber](/de/arduino-roboter-bausatz-fuer-kinder/) · [Lektion 1 — Sketch & Serial](/de/arduino-c-sketch-aufbau-serial/).
 
@@ -251,6 +279,19 @@ void loop() {}</code></pre>
 void loop() {}</code></pre>
 </div>
 </details>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Die zwölf Übungen zuerst mit simuliertem Abstand auf <strong>Serial</strong> abschließen, dann eine Regel auf den Roboter legen: Stopp bei <code>distance_cm &lt;= 15</code>. Wenn das sitzt, erlaubt Lektion 4 Timing, ohne jeden Sensorabruf zu blockieren.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">Häufige Fragen</h2>
+<details class="gt-fold gt-fold--faq"><summary>Warum benannte Konstanten wie DIST_STOP?</summary><p>Ein <code>const int</code> dokumentiert den Schwellwert und hält Feintuning aus der Mitte von <code>loop()</code>.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Unterschied == und = ?</summary><p><code>=</code> weist zu; <code>==</code> vergleicht. Ein <code>=</code> allein im <code>if</code> ist ein Klassiker im Unterricht.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Üben ohne Sensor?</summary><p>Ja — <code>int distance_cm = 42;</code> setzen und Stopp/Vorwärts auf Serial ausgeben.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Abstand und Motor zusammen prüfen?</summary><p><code>&amp;&amp;</code> nutzen, z. B. <code>distance_cm &lt;= DIST_STOP &amp;&amp; speed &gt; 0</code> vor dem Abschalten der Motoren.</p></details>
+</section>
 
 ---
 

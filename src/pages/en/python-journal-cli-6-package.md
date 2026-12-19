@@ -2,15 +2,40 @@
 layout: ../../layouts/EnPost.astro
 title: "CLI journal project (6/6): package, pyproject, and shipping"
 description: "Finish pyproject.toml, the journal-stats script entry, the README, tests, and a trial upload to TestPyPI. Twelve exercises before you ship the CLI."
-updated: "29 March 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/illustrations/projet-av-journal-6-package-pyproject.webp"
 faqSchema:
   - question: "What does twine check dist/* check?"
     answer: "It checks the long description from the README and the package metadata before you upload."
   - question: "Where should PyPI credentials live?"
     answer: "In ~/.pypirc outside the repository, or in CI secrets. Do not commit them."
+  - question: "Why use the src layout for journal-stats?"
+    answer: "It prevents importing the package from the repo root by mistake during tests—install editable or build from src/journal_stats."
+  - question: "Why upload to TestPyPI first?"
+    answer: "It validates metadata and install commands without claiming a real project name on production PyPI."
 ---
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>Chapter 6 ships the journal tool: complete <strong>pyproject.toml</strong>, <code>[project.scripts]</code> entry for <code>journal-stats</code>, README, tests, then <code>python -m build</code> and a <strong>TestPyPI</strong> trial with twine—credentials stay outside git.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/projet-av-journal-6-package-pyproject.webp" alt="pyproject.toml packaging for journal-stats CLI" width="960" height="540" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Shipping checklist</h2>
+<ul>
+<li><strong>Layout:</strong> <code>src/journal_stats/</code> package tree.</li>
+<li><strong>Console script:</strong> <code>journal-stats = "journal_stats.cli:main"</code>.</li>
+<li><strong>Build:</strong> <code>python -m build</code> → wheel + sdist in <code>dist/</code>.</li>
+<li><strong>Checks:</strong> <code>twine check dist/*</code> before upload.</li>
+<li><strong>Secrets:</strong> PyPI tokens in CI or <code>~/.pypirc</code>, never in the repo.</li>
+</ul>
+</section>
 
 Finish **`pyproject.toml`**: a **`[project]`** table with **`name = "journal-stats"`** (change the name if it is already taken on PyPI), **`version`**, **`requires-python`**, **`dependencies`**, and **`[project.scripts]`** so **`journal-stats = "journal_stats.cli:main"`**. Use a **`src/journal_stats/`** tree for the **src layout**.
 
@@ -137,6 +162,19 @@ Repository = "https://github.com/..."</code></pre>
 ## Wrap-up
 
 You now have the **through-line** for a complete **log tool**: **generators**, **decorators**, **asyncio** plus an executor, **typing**, and a **package**. Adapt the line format to your real files.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Install your wheel locally with <code>pip install dist/*.whl</code> and run <code>journal-stats --help</code> before any real PyPI upload—if TestPyPI accepts the metadata, you have a portfolio-ready CLI, not only homework scripts.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">Questions readers ask</h2>
+<details class="gt-fold gt-fold--faq"><summary>What does twine check do?</summary><p>Validates README rendering and package metadata before upload.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Where do PyPI tokens go?</summary><p>CI secrets or <code>~/.pypirc</code>—never commit them.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Why src layout?</summary><p>Forces installing the package so imports match what users get from pip.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>TestPyPI first?</summary><p>Yes—exercises a full publish flow without squatting a production name.</p></details>
+</section>
 
 ## Amazon
 

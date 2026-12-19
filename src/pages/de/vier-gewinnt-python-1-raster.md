@@ -1,9 +1,39 @@
 ---
 layout: ../../layouts/DePost.astro
 title: "Vier gewinnt in Python, Kapitel 1: das Raster 6×7"
-description: "Kapitel 1: eine Liste aus sechs Listen mit je sieben Zahlen. 0 ist leer, 1 und 2 sind die Spieler."
-updated: "11 November 2026"
+description: "Kapitel 1 baut das 6×7-Raster als Listenliste mit VIDE/J1/J2 und grille_pleine für Unentschieden — Skript puissance4_chapitre_01.py testen."
+updated: "19. Dezember 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/lot10/puissance4-ch1-terminal-output.webp"
+faqSchema:
+  - question: "Warum ein 6×7-Raster bei Vier gewinnt?"
+    answer: "Entspricht dem klassischen Spiel: Steine fallen in eine Spalte auf das tiefste freie Feld. Sechs Zeilen, sieben Spalten für taktische Vielfalt."
+  - question: "Was bedeuten VIDE = 0, J1 = 1 und J2 = 2?"
+    answer: "Zellzustände: leer, Spieler 1, Spieler 2. Zahlen erleichtern Logik in der Listenstruktur."
+  - question: "Woran erkenne ich, dass Kapitel 1 funktioniert?"
+    answer: "python puissance4_chapitre_01.py: Raster erzeugt, unterste Zeile mit 1 in Spalte 3, grille_pleine False."
+  - question: "Welche Zeile ist unten?"
+    answer: "Zeilenindex 5 (letzte Liste) — in Kapitel 2 ordnet Eingabe 1–7 den Indizes 0–6 zu."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="die-antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p>Kapitel 1 legt das <strong>6×7-Listenraster</strong> mit Konstanten <code>VIDE</code>, <code>J1</code>, <code>J2</code> und <code>grille_pleine()</code> für spätere Remis an. Zeile 0 ist oben; Steine stapeln sich in späteren Kapiteln von unten. <code>puissance4_chapitre_01.py</code> ausführen — danach Kapitel 2 für Anzeige und Gravitation.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="Terminalausgabe nach Vier-gewinnt-Kapitel-1-Skript" width="920" height="520" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Raster-Regeln in Kapitel 1</h2>
+<ul>
+<li><strong>Form:</strong> sechs Zeilen × sieben Spalten als verschachtelte Integer-Listen.</li>
+<li><strong>Zustände:</strong> <code>0</code> leer, <code>1</code> Spieler eins, <code>2</code> Spieler zwei — Logik vor ASCII.</li>
+<li><strong>Orientierung:</strong> Index <code>0</code> oben, <code>5</code> unten — Gravitation sucht von Zeile 5 nach oben.</li>
+<li><strong>Remis:</strong> voll, wenn die oberste Zeile kein <code>VIDE</code> mehr hat.</li>
+<li><strong>Reihe:</strong> <a href="/de/vier-gewinnt-python/">Sechs-Teile-Hub</a> → Kapitel 2 Anzeige.</li>
+</ul>
+</section>
 
 Die herunterladbare Datei ist dieselbe wie auf der französischen Seite, deshalb bleiben die Meldungen auf Französisch.
 
@@ -84,6 +114,19 @@ if __name__ == "__main__":
 ## Herunterladen
 
 **[puissance4_chapitre_01.py](/downloads/puissance4/puissance4_chapitre_01.py)**
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Keine hübsche Ausgabe jagen, bevor <code>nouvelle_grille()</code> und <code>grille_pleine()</code> auf einem leeren Brett stimmen — Kapitel 2 hängt nur Anzeige und Spaltenwurf an; falsche Zeilenreihenfolge in Kapitel 1 zerstört jede spätere Gewinnprüfung.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">Häufige Fragen</h2>
+<details class="gt-fold gt-fold--faq"><summary>Warum 6×7?</summary><p>Klassisches Vier-gewinnt — sechs Reihen fallender Steine, sieben Spalten für Taktik.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>VIDE, J1, J2?</summary><p>Integer-Zustände im Raster — einfacher zu testen als „X“/„O“-Strings in der Matrix.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Test Kapitel 1?</summary><p>Skript starten: Raster erzeugt, Demo-Spalte gefüllt, <code>grille_pleine</code> auf frischem Brett false.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Welche Zeile unten?</summary><p>Zeilenindex <code>5</code> — Spalteneingabe in Kapitel 2 mappt Mensch 1–7 auf 0–6.</p></details>
+</section>
 
 ## Weiter
 

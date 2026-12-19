@@ -2,8 +2,40 @@
 layout: ../../layouts/EnPost.astro
 title: "Arduino C lesson 3: if/else conditions for sensors and actuators"
 description: "Comparisons, AND/OR/NOT and else if: rules that make a robot stop, slow or beep from a distance. Lesson 3 of the course, 12 exercises with solutions, for class."
-updated: "23 October 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/illustrations/c-arduino-conditions-capteurs-actionneurs.webp"
+faqSchema:
+  - question: "Why use named constants like DIST_STOP in sensor if statements?"
+    answer: "A single const int at the top documents the threshold in centimetres and avoids magic numbers scattered through loop()."
+  - question: "What is the difference between == and = in Arduino C?"
+    answer: "= assigns a value; == compares two values. Using = inside if by mistake is a classic bug that always evaluates as true."
+  - question: "How do I combine a distance check with motor speed?"
+    answer: "Use && so both tests must pass, for example distance <= 15 && speed > 0 before you call stopMotors()."
+  - question: "Can I practice lesson 3 without hardware?"
+    answer: "Yes. Assign int distance_cm = 42 in setup() and print decisions on Serial until you wire an HC-SR04."
 ---
+
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/arduino-c/">Arduino C</a> · Lesson 3 — conditions and sensors</nav>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>Lesson 3 turns sensor readings into <strong>rules</strong>: <code>if</code>, <code>else if</code>, and <code>else</code> with <code>==</code>, <code>&lt;</code>, <code>&amp;&amp;</code>, and <code>||</code>. Name thresholds as <code>const</code> values, simulate distance on <strong>Serial</strong> first, then wire an ultrasonic or button on your <strong>mBot</strong> or car kit.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/c-arduino-conditions-capteurs-actionneurs.webp" alt="Arduino sketch with if conditions for a distance sensor" width="960" height="540" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Patterns for sensor logic</h2>
+<ul>
+<li><strong>Constants:</strong> <code>const int DIST_STOP = 15;</code> — one place to tune obstacle distance.</li>
+<li><strong>Combine:</strong> <code>&amp;&amp;</code> for AND, <code>||</code> for OR, <code>!</code> for NOT.</li>
+<li><strong>Readable tests:</strong> helpers like <code>isNear()</code> beat nested pyramids of <code>if</code>.</li>
+<li><strong>Simulate first:</strong> fixed <code>distance_cm</code> in <code>setup()</code> until hardware matches.</li>
+<li><strong>Course order:</strong> after <a href="/en/arduino-c-types-variables/">lesson 2</a>, before <a href="/en/arduino-c-loops-and-timing/">lesson 4 loops</a>.</li>
+</ul>
+</section>
 
 **Conditions** (`if`, `else if`, `else`) decide what to do based on the state of the world: measured distance, button pressed, low light. This is lesson 3 of our [Arduino course](/en/arduino/).
 
@@ -245,6 +277,19 @@ void loop() {}</code></pre>
 void loop() {}</code></pre>
 </div>
 </details>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Finish the twelve exercises on <strong>Serial</strong> with simulated distances, then move one rule onto the robot: stop when <code>distance_cm &lt;= 15</code>. If that works, lesson 4 timing will let you slow down without blocking every sensor read.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">Questions readers ask</h2>
+<details class="gt-fold gt-fold--faq"><summary>Why use named constants like DIST_STOP?</summary><p>One <code>const int</code> documents the threshold and keeps tuning out of the middle of <code>loop()</code>.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>What is the difference between == and = ?</summary><p><code>=</code> assigns; <code>==</code> compares. A lone <code>=</code> inside <code>if</code> is a frequent classroom bug.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Can I practice without a sensor wired yet?</summary><p>Yes — set <code>int distance_cm = 42;</code> and print stop/go on Serial until your HC-SR04 matches the logic.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>How do I combine distance and motor state?</summary><p>Use <code>&amp;&amp;</code>, for example <code>distance_cm &lt;= DIST_STOP &amp;&amp; speed &gt; 0</code> before you cut motor power.</p></details>
+</section>
 
 ---
 

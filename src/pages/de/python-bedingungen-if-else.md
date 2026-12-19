@@ -2,7 +2,9 @@
 layout: ../../layouts/DePost.astro
 title: "Python-Bedingungen: if, elif, else — Lektion 4 (20 Übungen)"
 description: "if, elif, else in Python 3 lernen: Vergleiche, and/or/not, Menüs und Noten. 20 korrigierte Übungen, Fehlersuche und nächste Schritte im Terminal-Kurs."
-updated: "31. Oktober 2026"
+updated: "19. Dezember 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/lot2/python-plus-ou-moins-terminal.webp"
 faqSchema:
   - question: "Wofür dient if in Python?"
     answer: "if führt einen Block nur aus, wenn die getestete Bedingung wahr ist. elif hängt weitere Tests an; else deckt den Restfall ab. Einrückung (4 Leerzeichen) markiert den Block."
@@ -10,9 +12,28 @@ faqSchema:
     answer: "Mit if / elif / else wird genau ein Block gewählt. Mehrere getrennte if können alle laufen, wenn ihre Bedingungen wahr sind."
   - question: "Warum passiert nach meinem if hinter input() nichts?"
     answer: "input() liefert Text (str). Für Zahlenvergleiche mit int() oder float() umwandeln wie in Lektion 3 — sonst kann 10 < \"2\" überraschen."
+  - question: "Wann elif statt eines zweiten if?"
+    answer: "elif, wenn nur ein Zweig laufen soll (Noten, Menüs). Getrennte if können alle ausgeführt werden, wenn jede Bedingung wahr ist."
 ---
 
-**Kurzantwort (Oktober 2026)** — In **Python 3** **wählt** eine **Bedingung** (`if`, `elif`, `else`), welche Anweisungen laufen, je nachdem ob ein Test **wahr** oder **falsch** ist. Werte vergleichst du mit `==`, `!=`, `<`, `>`, … und kombinierst Tests mit **`and`**, **`or`**, **`not`**. Kein Roboter nötig: ein **Terminal** (Fenster, in dem du `python` startest) reicht.
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="die-antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p>In <strong>Python 3</strong> wählen <code>if</code>, <code>elif</code> und <code>else</code> die Zeilen nach einem Wahr/Falsch-Test. Vergleiche mit <code>==</code>, <code>!=</code>, <code>&lt;</code>, kombiniere mit <code>and</code>/<code>or</code>/<code>not</code>, und wandle <code>input()</code> mit <code>int()</code> vor Zahlenvergleichen. Zwanzig Übungen — nur Terminal, kein Roboter.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/lot2/python-plus-ou-moins-terminal.webp" alt="Terminal-Spiel Zahlraten als Beispiel für Python-if-Bedingungen" width="960" height="540" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Bedingungen, die hängen bleiben</h2>
+<ul>
+<li><strong>Einrückung:</strong> vier Leerzeichen nach jedem <code>if:</code> / <code>elif:</code> / <code>else:</code> — Doppelpunkt Pflicht.</li>
+<li><strong>Zahlen aus input:</strong> <code>n = int(input(...))</code> vor dem Vergleich (Lektion 3).</li>
+<li><strong>Ein Gewinner:</strong> <code>elif</code>-Kette für Menüs und Notenstufen.</li>
+<li><strong>Bereiche:</strong> <code>0 &lt;= alter &lt;= 18</code> ist in Python üblich.</li>
+<li><strong>Weiter:</strong> <a href="/python-boucles-for-while/">Lektion 5 Schleifen</a> und <a href="/de/python-mini-terminalspiel/">Zahlraten</a>.</li>
+</ul>
+</section>
 
 **Lektion 4** des [Python-Kurses](/programmation/python/). Aufbau auf [Lektion 3 — Datentypen und Eingabe](/de/python-datentypen-eingabe/) (`int(input(...))` usw.). Danach: [Lektion 5 — Schleifen](/python-boucles-for-while/), dann das [Terminal-Miniprojekt Zahlraten](/de/python-mini-terminalspiel/) mit Bedingungen und Schleifen.
 
@@ -438,6 +459,19 @@ else:
 ## Weiter im Kurs — Lektion 5 und Miniprojekt
 
 Du beherrschst **Verzweigungen**; [Lektion 5 — for- und while-Schleifen](/python-boucles-for-while/) **wiederholt** Code (mehrere Versuche beim Zahlraten, Listen durchlaufen). Anschließend das [Terminal-Miniprojekt Zahlraten](/de/python-mini-terminalspiel/) mit `if`, `while` und `random`. Zur Serie: [Python-Hub](/programmation/python/), [Listen und Zeichenketten](/python-listes-et-chaines/) (Lektion 7), [Galgenmännchen](/programmation/pendu/) und [Schiffe versenken](/programmation/bataille-navale/). Eingabe auffrischen: [Lektion 3](/de/python-datentypen-eingabe/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Mindestens fünf Übungen pro Schwierigkeitsstufe, dann dieselben Vergleiche im <a href="/de/python-mini-terminalspiel/">Zahlraten</a>-Miniprojekt — wenn Menüs und Notenketten sitzen, sind <strong>Schleifen</strong> der nächste Schritt ohne Vergleiche neu zu lernen.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">Häufige Fragen</h2>
+<details class="gt-fold gt-fold--faq"><summary>Wofür dient if?</summary><p><code>if</code> führt einen eingerückten Block nur bei wahrer Bedingung aus; <code>elif</code> und <code>else</code> schließen die Kette ab.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>if oder elif?</summary><p><code>elif</code>, wenn genau ein Zweig gewinnen soll; getrennte <code>if</code>, wenn mehrere Tests unabhängig sein dürfen.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Warum greift mein Zahlen-if nicht?</summary><p><code>input()</code> liefert Text — vor Zahlenvergleichen <code>int()</code> oder <code>float()</code> nutzen.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>IndentationError?</summary><p>Jede Zeile im Block braucht dieselbe zusätzliche Einrückung (meist vier Leerzeichen) unter der Zeile mit <code>:</code>.</p></details>
+</section>
 
 ## Amazon (Partner)
 

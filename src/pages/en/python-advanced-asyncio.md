@@ -2,15 +2,40 @@
 layout: ../../layouts/EnPost.astro
 title: "Advanced Python: asyncio, concurrency, and non-blocking I/O"
 description: "The event loop, async and await, Task, gather, and sleep; how this differs from threads; GIL limits on CPU work; and 20 exercises with solutions."
-updated: "29 March 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/illustrations/python-av-asyncio.webp"
 faqSchema:
   - question: "Does asyncio spread pure CPU work across several cores?"
     answer: "No. The GIL still applies. For CPU parallelism, use multiprocessing or concurrent.futures.ProcessPoolExecutor."
   - question: "Why is time.sleep a poor fit inside async def?"
     answer: "It blocks the event-loop thread, so every other async task freezes until that sleep returns."
+  - question: "When should I use asyncio.gather?"
+    answer: "When several coroutines can wait on I/O together and you need all results before continuing—errors are collected unless you pass return_exceptions=True."
+  - question: "What does asyncio.run(main()) do?"
+    answer: "It creates the event loop, runs main() to completion, and shuts the loop down—use one top-level call from synchronous code."
 ---
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p><strong>asyncio</strong> runs many <code>async def</code> coroutines on one thread: they cooperate at <code>await</code> points, ideal for network and disk I/O. Use <code>asyncio.create_task</code> and <code>gather</code> for concurrency, <code>await asyncio.sleep</code> instead of <code>time.sleep</code>, and <strong>multiprocessing</strong> for CPU-bound work—the GIL does not parallelise pure Python loops.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/python-av-asyncio.webp" alt="Python asyncio event loop diagram" width="960" height="540" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">asyncio rules of thumb</h2>
+<ul>
+<li><strong>Entry:</strong> <code>asyncio.run(main())</code> once from synchronous <code>main</code>.</li>
+<li><strong>Concurrency:</strong> <code>create_task</code> + <code>await gather(...)</code> for parallel I/O waits.</li>
+<li><strong>Never block:</strong> no <code>time.sleep</code> or heavy CPU inside coroutines—use <code>run_in_executor</code> or threads.</li>
+<li><strong>CPU work:</strong> <code>ProcessPoolExecutor</code>, not more coroutines.</li>
+<li><strong>Track:</strong> continues with <a href="/en/python-advanced-typing/">advanced typing</a> after these twenty exercises.</li>
+</ul>
+</section>
 
 The **`asyncio`** module gives you an **event loop** that runs **coroutines**: functions declared with **`async def`** and called with **`await`**. Unlike operating-system **threads**, coroutines are **cooperative**. They yield control at **`await`** points, which suits **I/O** (the network, and disk access through async libraries) and **concurrency** across many connections **without** creating thousands of threads.
 
@@ -294,6 +319,19 @@ asyncio.run(main())</code></pre>
 ## Next in the track
 
 [Advanced static typing](/en/python-advanced-typing/): Protocol, generics, Literal.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Finish the exercises with <code>asyncio.run</code> and at least one <code>gather</code> example before you touch real sockets—once non-blocking sleeps feel natural, the <a href="/en/python-journal-cli-4-asyncio/">journal CLI asyncio chapter</a> pattern with <code>run_in_executor</code> will make sense.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">Questions readers ask</h2>
+<details class="gt-fold gt-fold--faq"><summary>Does asyncio use all CPU cores?</summary><p>No—the GIL keeps one thread; use <code>multiprocessing</code> for parallel CPU work.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Why avoid time.sleep in async def?</summary><p>It blocks the whole event loop; use <code>await asyncio.sleep</code> instead.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>When is gather the right tool?</summary><p>When several coroutines can wait together and you need every result (or explicit exception handling).</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Where do I start a program?</summary><p>One synchronous <code>main</code> that calls <code>asyncio.run(async_main())</code>—do not nest multiple runs.</p></details>
+</section>
 
 ## Amazon
 

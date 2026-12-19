@@ -2,8 +2,9 @@
 layout: ../../layouts/EnPost.astro
 title: "mBlock Bluetooth not connecting? A step-by-step fix for mBot"
 description: "mBot, mBot2 or Codey Rocky will not connect in mBlock? Check USB, firmware, PC Bluetooth, pairing, range and interference, in that order. Start with USB."
-updated: "17 November 2026"
-schemaUpdated: "2026-11-17"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/models/makeblock-mbot-mcore.webp"
 faqSchema:
   - question: "Should I use USB or Bluetooth first with mBlock?"
     answer: "Always validate the robot over USB before blaming Bluetooth. USB proves the firmware and mBlock device profile; Bluetooth only works reliably after that baseline."
@@ -20,12 +21,31 @@ faqSchema:
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "headline": "mBlock Bluetooth troubleshooting for mBot",
-  "dateModified": "2026-11-17",
+  "dateModified": "2026-12-19",
   "inLanguage": "en"
 }
 </script>
 
-<p><em>Last updated 17 November 2026.</em></p>
+<p><em>Last updated 19 December 2026.</em></p>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>When <strong>mBlock</strong> will not link over Bluetooth, follow a fixed order: prove the robot on <strong>USB</strong>, update mBlock and <strong>firmware</strong>, check the PC radio, re-pair cleanly, then test at one metre. Wrong device profile (mBot vs mBot2) and flat batteries cause most classroom failures—not a broken chassis.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/models/makeblock-mbot-mcore.webp" alt="Makeblock mBot mCore for Bluetooth troubleshooting" width="960" height="540" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Bluetooth checklist</h2>
+<ul>
+<li><strong>Step 1:</strong> USB upload must work before you debug wireless.</li>
+<li><strong>Device:</strong> pick mBot mCore, mBot2, or Codey Rocky to match hardware.</li>
+<li><strong>Firmware:</strong> refresh through mBlock after major app updates.</li>
+<li><strong>Windows:</strong> remove the old pairing, then pair again—close duplicate mBlock windows.</li>
+<li><strong>Classic mBot:</strong> fresh AA cells and stay within about one metre for the first test.</li>
+</ul>
+</section>
 
 <div class="article-toc" role="navigation" aria-label="Table of contents">
 <p class="article-toc-title">Contents</p>
@@ -145,20 +165,15 @@ Not sure which robot you own? Read [mBot vs mBot2](/en/mbot-vs-mbot2/) or [mBot 
 
 *Check today's price before ordering.*
 
-<h2 id="faq">FAQ</h2>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p><strong>USB first</strong> to validate firmware and the correct device profile, then Bluetooth with updated mBlock and a clean pairing. Once wireless works at one metre, open <a href="/en/first-mbot-program/">your first mBot program</a>; reserve dongles for laptops whose built-in radio still fails after the full checklist.</p>
+</section>
 
-### USB or Bluetooth first?
-
-**USB** every time for firmware and first upload.
-
-### mBlock shows the wrong robot
-
-Select **mBot2** or **CyberPi**, not mBot mCore, if you own the new generation.
-
-### Bluetooth drops on classic mBot
-
-Fresh **AA** cells, stay within **1 m**, [install mBlock 5](/en/install-mblock-5-windows/) current.
-
-### Try a Bluetooth dongle?
-
-Only after the six-step table above fails on the built-in radio.
+<section class="gt-faq">
+<h2 id="gt-faq-title">Questions readers ask</h2>
+<details class="gt-fold gt-fold--faq"><summary>USB or Bluetooth first?</summary><p><strong>USB</strong> every time for firmware and the first upload—wireless only after that baseline passes.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>mBlock shows the wrong robot</summary><p>Select <strong>mBot2</strong> or <strong>CyberPi</strong>, not mBot mCore, if you own the new generation.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Bluetooth drops on classic mBot</summary><p>Replace weak <strong>AA</strong> cells, stay within about <strong>1 m</strong>, and keep <a href="/en/install-mblock-5-windows/">mBlock 5</a> current.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>When should I try a Bluetooth dongle?</summary><p>Only after the six-step table fails on the built-in radio—a Bluetooth 5 adapter can beat an old laptop chip.</p></details>
+</section>
