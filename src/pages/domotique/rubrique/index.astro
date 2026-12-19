@@ -38,12 +38,11 @@ const faqSchema = [
 	image="/images/blog-thumbnails/domotique-hub.png"
 	faqSchema={faqSchema}
 >
-	<section class="gt-answer">
-		<div class="gt-answer__body">
-			<h2 id="cat-answer">La réponse en 30 secondes</h2>
+	<section id="cat-answer">
+		<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+			<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
 			<p>Cinq <strong>rubriques</strong> pour parcourir la domotique du site : débuter, Home Assistant, ESP32, guides d’achat et robots aspirateurs. Ouvrez la section qui correspond à votre étape — chaque lien mène au hub détaillé.</p>
-		</div>
-		<figure class="gt-answer__media"><img src="/images/blog-thumbnails/domotique-hub.png" alt="Rubriques domotique" width="1200" height="800" loading="eager" decoding="async" /></figure>
+		</div><div class="ans-i"><img src="/images/blog-thumbnails/domotique-hub.png" alt="Rubriques domotique sur Robot Éducatif" width="1200" height="800" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 	</section>
 	<section class="gt-points">
 		<h2 id="gt-points-title">Les points à vérifier</h2>
@@ -68,6 +67,14 @@ const faqSchema = [
 		<details class="gt-fold gt-fold--faq"><summary>Premier équipement ?</summary><p>Rubrique Débuter + dongle Zigbee comparé.</p></details>
 		<details class="gt-fold gt-fold--faq"><summary>Projets DIY ?</summary><p>ESP32 / ESPHome dans la rubrique dédiée.</p></details>
 		<details class="gt-fold gt-fold--faq"><summary>Aspirateur robot ?</summary><p>Rubrique robots aspirateurs — priorité LiDAR + Home Assistant.</p></details>
+	</section>
+	<section class="gt-readalso" aria-labelledby="gt-readalso-title">
+		<h2 id="gt-readalso-title">À lire aussi</h2>
+		<ul class="gt-readalso__grid">
+			<li><a class="gt-readalso__card" href={withBase('/domotique/debuter-domotique-par-ou-commencer/')}><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="1200" height="630" loading="lazy" decoding="async" /><h3>Débuter en domotique</h3></a></li>
+			<li><a class="gt-readalso__card" href={withBase('/domotique/protocoles-domotique-zigbee-wifi-thread-matter/')}><img src="/images/blog-thumbnails/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027.webp" alt="" width="1200" height="630" loading="lazy" decoding="async" /><h3>Protocoles Zigbee, Matter, Wi-Fi</h3></a></li>
+			<li><a class="gt-readalso__card" href={withBase('/domotique/meilleur-dongle-zigbee-home-assistant/')}><img src="/images/products/sonoff-zbdongle-e.webp" alt="" width="1200" height="630" loading="lazy" decoding="async" /><h3>Meilleur dongle Zigbee</h3></a></li>
+		</ul>
 	</section>
 </DomotiqueToolLayout>
 

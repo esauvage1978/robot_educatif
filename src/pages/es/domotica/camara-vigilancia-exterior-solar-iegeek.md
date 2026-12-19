@@ -3,20 +3,42 @@ layout: ../../../layouts/EsPost.astro
 title: "Cámara de vigilancia exterior solar: cómo elegir (ieGeek S7, ZY-C2, ZS-GX4S, ZY-G4)"
 description: "Cámara exterior sin cables: Wi-Fi o 4G, grabación 24/7 o por detección, batería y almacenamiento. Fichas ieGeek comparadas (octubre 2026)."
 updated: "3 de noviembre de 2026"
+faqSchema:
+  - question: "¿Wi-Fi o 4G?"
+    answer: "Wi-Fi si llega 2,4 GHz; ZY-G4 con SIM sin fibra."
+  - question: "¿Grabación continua o solo movimiento?"
+    answer: "S7 y ZY-G4 con 24/7 AOV; ZY-C2 solo detección."
+  - question: "¿Versión en francés?"
+    answer: "/domotique/camera-surveillance-exterieure-solaire-iegeek/"
 ---
-<section class="gt-answer">
-<h2 id="cat-answer">30s answer</h2>
-<p>Pick <strong>Wi-Fi vs 4G</strong> first, then <strong>24/7 vs motion-only</strong>. ieGeek <strong>S7</strong> for Wi-Fi AOV; <strong>ZY-G4</strong> without fixed Internet. Spec comparison — not hands-on test.</p>
-<img src="/images/domotique/camera-surveillance-exterieure-solaire.webp" alt="Solar camera" width="1200" height="800" loading="eager" decoding="async" />
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p>Primero <strong>Wi-Fi vs 4G</strong>, luego <strong>24/7 vs solo movimiento</strong>. ieGeek <strong>S7</strong> para AOV Wi-Fi; <strong>ZY-G4</strong> sin Internet fijo. Comparativa de fichas — sin prueba de laboratorio.</p>
+</div><div class="ans-i"><img src="/images/domotique/camera-surveillance-exterieure-solaire.webp" alt="Cámara solar exterior" width="1200" height="800" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
-<article class="cmp-c v">
-<a href="/go/aw-128847-ca3fdd7de1/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/domotique/camera-surveillance-exterieure-solaire.webp" alt="S7" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="cmp-foot"><span class="when">19/12/2026</span><a class="cta v" href="/go/aw-128847-ca3fdd7de1/">ieGeek S7</a></div>
-</article>
+
+<section class="gt-points">
+<h2 id="gt-points-title">Qué comprobar</h2>
+<div class="gt-points__grid">
+<div class="gt-point"><h3>Red</h3><p>Pruebe Wi-Fi en el punto de montaje.</p></div>
+<div class="gt-point"><h3>Almacenamiento</h3><p>microSD 128–256 GB según modelo.</p></div>
+<div class="gt-point"><h3>Legal</h3><p>Sin vía pública en imagen; zonas de privacidad.</p></div>
+</div>
+</section>
+
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>ieGeek</b></div><div><h3 class="pname">S7</h3></div>
+<div class="cmp-body">
+<a href="/go/aw-128847-ca3fdd7de1/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/domotique/camera-surveillance-exterieure-solaire.webp" alt="ieGeek S7" width="600" height="600" loading="lazy" decoding="async" /></a>
+</div>
+<div class="cmp-foot"><span class="price"><b>Precio del día</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/aw-128847-ca3fdd7de1/" rel="sponsored nofollow noopener" target="_blank">Amazon</a></div>
+</article></div></div>
+
 <section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
-<details class="gt-fold gt-fold--faq"><summary>Wi-Fi or 4G?</summary><p>Wi-Fi if router reaches the mount point; 4G ZY-G4 off-grid.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Continuous recording?</summary><p>S7 and ZY-G4 advertise 24/7 AOV; ZY-C2 motion-only.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Buy S7?</summary><p><a href="/go/aw-128847-ca3fdd7de1/">Partner link</a>.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>¿Wi-Fi o 4G?</summary><p>Wi-Fi si el router llega; ZY-G4 sin red fija.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>¿Grabación continua?</summary><p>S7 y ZY-G4 24/7 AOV; ZY-C2 solo movimiento.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>¿Comprar S7?</summary><p><a href="/go/aw-128847-ca3fdd7de1/">Enlace partner</a>.</p></details>
 </section>
 
 
@@ -165,5 +187,7 @@ Depende del modelo y del protocolo (RTSP / app). Para integrar alarmas, combine 
 **ZY-G4** con plan de datos 4G (LTE = Long Term Evolution, red móvil de banda ancha).
 
 *Fichas revisadas 21/10/2026; precios y stock en tienda, noviembre 2026.*
+
+<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusión</h2><p>Elija <strong>red</strong> y <strong>modo de grabación</strong> primero — compruebe el precio del día en Amazon antes de pedir la S7.</p></section>
 
 [Todas las guías](/es/domotica/)

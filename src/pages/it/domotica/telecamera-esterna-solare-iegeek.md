@@ -5,20 +5,42 @@ description: "Confronto telecamere solari ieGeek S7, ZY-C2, ZS-GX4S, ZY-G4: Wi-F
 updated: "2 novembre 2026"
 shareTitle: "Telecamera solare esterna ieGeek — quale modello?"
 shareDescription: "Wi-Fi o 4G, AOV 24/7 o solo movimento: tabella comparativa e link per verificare il prezzo."
+faqSchema:
+  - question: "Wi-Fi o 4G?"
+    answer: "Wi-Fi se il 2,4 GHz arriva al punto di montaggio; ZY-G4 con SIM senza fibra."
+  - question: "Registrazione continua o solo movimento?"
+    answer: "S7 e ZY-G4 con 24/7 AOV; ZY-C2 solo rilevamento."
+  - question: "Guida in francese?"
+    answer: "/domotique/camera-surveillance-exterieure-solaire-iegeek/"
 ---
-<section class="gt-answer">
-<h2 id="cat-answer">30s answer</h2>
-<p>Pick <strong>Wi-Fi vs 4G</strong> first, then <strong>24/7 vs motion-only</strong>. ieGeek <strong>S7</strong> for Wi-Fi AOV; <strong>ZY-G4</strong> without fixed Internet. Spec comparison — not hands-on test.</p>
-<img src="/images/domotique/camera-surveillance-exterieure-solaire.webp" alt="Solar camera" width="1200" height="800" loading="eager" decoding="async" />
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p>Prima <strong>Wi-Fi vs 4G</strong>, poi <strong>24/7 vs solo movimento</strong>. ieGeek <strong>S7</strong> per AOV Wi-Fi; <strong>ZY-G4</strong> senza Internet fisso. Confronto schede tecniche — non un test di laboratorio.</p>
+</div><div class="ans-i"><img src="/images/domotique/camera-surveillance-exterieure-solaire.webp" alt="Telecamera solare esterna" width="1200" height="800" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
-<article class="cmp-c v">
-<a href="/go/aw-128847-ca3fdd7de1/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/domotique/camera-surveillance-exterieure-solaire.webp" alt="S7" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="cmp-foot"><span class="when">19/12/2026</span><a class="cta v" href="/go/aw-128847-ca3fdd7de1/">ieGeek S7</a></div>
-</article>
+
+<section class="gt-points">
+<h2 id="gt-points-title">Punti da verificare</h2>
+<div class="gt-points__grid">
+<div class="gt-point"><h3>Rete</h3><p>Test Wi-Fi sul punto di montaggio.</p></div>
+<div class="gt-point"><h3>Archiviazione</h3><p>microSD 128–256 GB.</p></div>
+<div class="gt-point"><h3>Privacy</h3><p>Evitare strada pubblica; zone di mascheramento.</p></div>
+</div>
+</section>
+
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>ieGeek</b></div><div><h3 class="pname">S7</h3></div>
+<div class="cmp-body">
+<a href="/go/aw-128847-ca3fdd7de1/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/domotique/camera-surveillance-exterieure-solaire.webp" alt="ieGeek S7" width="600" height="600" loading="lazy" decoding="async" /></a>
+</div>
+<div class="cmp-foot"><span class="price"><b>Prezzo del giorno</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/aw-128847-ca3fdd7de1/" rel="sponsored nofollow noopener" target="_blank">Amazon</a></div>
+</article></div></div>
+
 <section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
-<details class="gt-fold gt-fold--faq"><summary>Wi-Fi or 4G?</summary><p>Wi-Fi if router reaches the mount point; 4G ZY-G4 off-grid.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Continuous recording?</summary><p>S7 and ZY-G4 advertise 24/7 AOV; ZY-C2 motion-only.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Buy S7?</summary><p><a href="/go/aw-128847-ca3fdd7de1/">Partner link</a>.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Wi-Fi o 4G?</summary><p>Wi-Fi se il router arriva; ZY-G4 off-grid.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Registrazione continua?</summary><p>S7 e ZY-G4 24/7 AOV; ZY-C2 solo movimento.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Comprare S7?</summary><p><a href="/go/aw-128847-ca3fdd7de1/">Link partner</a>.</p></details>
 </section>
 
 
@@ -169,5 +191,7 @@ Filmati solo sulla **vostra proprietà**; evitare strada pubblica e area del vic
 - [Backup elettrico con Home Assistant](/it/domotica/backup-elettrico-home-assistant/)
 
 *Ultimo controllo schede: 21 ottobre 2026. Link Amazon.it tag affiliato roboteducat0f-21.*
+
+<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusione</h2><p>Scegliete <strong>rete</strong> e <strong>modalità di registrazione</strong> — verificate il prezzo del giorno su Amazon prima di ordinare la S7.</p></section>
 
 [Tutte le guide](/it/domotica/)

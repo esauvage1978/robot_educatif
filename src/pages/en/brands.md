@@ -3,12 +3,30 @@ layout: ../../layouts/EnPost.astro
 title: "Brand pages: Makeblock, Matatalab, LEGO, Raspberry Pi, SONOFF"
 description: "Our brand hub: strengths, limits, warranty and buying links for educational robots and smart-home gear."
 updated: "5 November 2026"
+faqSchema:
+  - question: "Which brand for a first robot?"
+    answer: "Matatalab Tale-Bot Pro from ages 3–5; Makeblock mBot from about age 8 with adult help on setup."
+  - question: "Smart home vs educational robots?"
+    answer: "SONOFF and Raspberry Pi brand pages cover Home Assistant; robot pages focus on coding kits."
+  - question: "One brand for an entire school?"
+    answer: "Rarely — mix by age; primary often starts with Makeblock or Matatalab, secondary adds Arduino or Pi."
 ---
-<section class="gt-answer">
-<h2 id="cat-answer">The answer in 30 seconds</h2>
-<p>Pick a <strong>brand page</strong> after you know age and budget. Each hub entry links to strengths, limits, warranty and dated shop links.</p>
-<img src="/images/blog-thumbnails/domotique-hub.png" alt="Brand hub" width="1200" height="800" loading="eager" decoding="async" />
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Pick a <strong>brand page</strong> after you know age and budget. Each hub entry links to strengths, limits, warranty and dated Amazon <code>/go/</code> links.</p>
+</div><div class="ans-i"><img src="/images/blog-thumbnails/domotique-hub.png" alt="Educational robot and smart-home brand pages" width="1200" height="800" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title">Points to check</h2>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Age band</h3><p class="gt-point__text">Screen-free preschool vs Scratch/Python from 8.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Budget</h3><p class="gt-point__text">Compare dated prices before buying.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Warranty</h3><p class="gt-point__text">Each brand page states EU/UK seller duties.</p></div>
+</div>
+</section>
+
 <section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
 <details class="gt-fold gt-fold--faq"><summary>First robot?</summary><p>Matatalab 3–5; Makeblock mBot from ~8 with adult setup help.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>Smart home brands?</summary><p>SONOFF and Raspberry Pi pages cover Home Assistant gear.</p></details>
@@ -39,6 +57,7 @@ updated: "5 November 2026"
 <h2 id="how-we-review">How we review a brand</h2>
 <p>We list real products we mention in comparisons, cite official specs, and say when we have hands-on time (for example Tale-Bot Pro with a 4-year-old). We do not copy marketing slogans without checking them against classroom use.</p>
 
-<h2 id="faq">FAQ</h2>
-<p><strong>One brand for the whole school?</strong> Rarely — primary often starts with Makeblock or Matatalab; secondary may add Arduino or Raspberry Pi. See <a href="/en/educational-robots-2026-2027-calendar-buying-guide/">2026–2027 robot calendar</a>.</p>
-<p><strong>Smart home vs robots?</strong> SONOFF and Raspberry Pi pages cover Home Assistant; robot brand pages focus on coding kits.</p>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Choose the <strong>brand page</strong> that matches your child’s age, then compare dated offers on Amazon. For a first programmable robot from 8, start with <a href="/en/makeblock-brand/">Makeblock</a>; for ages 3–5 without a tablet, <a href="/en/matatalab-brand/">Matatalab</a>.</p>
+</section>

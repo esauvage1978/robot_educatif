@@ -39,20 +39,19 @@ const faqSchema = [
 	image="/images/blog-thumbnails/domotique-hub.png"
 	faqSchema={faqSchema}
 >
-	<section class="gt-answer">
-		<div class="gt-answer__body">
-			<h2 id="cat-answer">The answer in 30 seconds</h2>
+	<section id="cat-answer">
+		<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+			<h2 id="cat-answer-title">The answer in 30 seconds</h2>
 			<p>Five <strong>sections</strong> organise our smart-home guides. Pick the stage that fits.</p>
-		</div>
-		<figure class="gt-answer__media"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="1200" height="800" loading="eager" decoding="async" /></figure>
+		</div><div class="ans-i"><img src="/images/blog-thumbnails/domotique-hub.png" alt="Smart home topic sections" width="1200" height="800" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 	</section>
 	<section class="gt-points">
 		<h2 id="gt-points-title">Checklist</h2>
-		<ul>
-			<li><strong>Goal</strong> — security, comfort, energy.</li>
-			<li><strong>Hub</strong> — local Home Assistant vs cloud.</li>
-			<li><strong>Protocols</strong> — <a href={withBase('/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/')}>compatibility matrix</a>.</li>
-		</ul>
+		<div class="gt-points__grid">
+			<div class="gt-point"><h3>Goal</h3><p>Security, comfort, energy.</p></div>
+			<div class="gt-point"><h3>Hub</h3><p>Local Home Assistant vs cloud.</p></div>
+			<div class="gt-point"><h3>Protocols</h3><p><a href={withBase('/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/')}>Compatibility matrix</a>.</p></div>
+		</div>
 	</section>
 	<div class="prose">
 		<h1>{copy.title}</h1>
@@ -69,6 +68,14 @@ const faqSchema = [
 		<details class="gt-fold gt-fold--faq"><summary>{faqSchema[0].question}</summary><p>{faqSchema[0].answer}</p></details>
 		<details class="gt-fold gt-fold--faq"><summary>{faqSchema[1].question}</summary><p>{faqSchema[1].answer}</p></details>
 		<details class="gt-fold gt-fold--faq"><summary>{faqSchema[2].question}</summary><p>{faqSchema[2].answer}</p></details>
+	</section>
+	<section class="gt-readalso" aria-labelledby="gt-readalso-title">
+		<h2 id="gt-readalso-title">Read also</h2>
+		<ul class="gt-readalso__grid">
+			<li><a class="gt-readalso__card" href={withBase('/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/')}><img src="/images/blog-thumbnails/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027.webp" alt="" width="1200" height="630" loading="lazy" decoding="async" /><h3>Protocols</h3></a></li>
+			<li><a class="gt-readalso__card" href={withBase('/en/smart-home/best-zigbee-stick-home-assistant/')}><img src="/images/products/sonoff-zbdongle-e.webp" alt="" width="1200" height="630" loading="lazy" decoding="async" /><h3>Zigbee stick</h3></a></li>
+			<li><a class="gt-readalso__card" href={withBase('/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/')}><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="1200" height="630" loading="lazy" decoding="async" /><h3>Hub matrix</h3></a></li>
+		</ul>
 	</section>
 </DomotiqueToolLayout>
 

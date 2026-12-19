@@ -44,6 +44,19 @@ faqSchema:
 </ul>
 </section>
 
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title">Repère grand public (entrée de gamme)</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Makeblock</b></div>
+<div><h3 class="pname">mBot2</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-1aa86e758c/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot2.webp" alt="Makeblock mBot2" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Python et blocs mBlock</li><li>Carte CyberPi</li><li>Bien en dessous de 1 000 €</li></ul><p><strong>−</strong></p><ul><li>Pas une plateforme ROS</li></ul></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>167,95 €</b></span><span class="when">Relevé le 19 décembre 2026</span><a class="cta v" href="/go/az-fr-1aa86e758c/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div>
+</article></div></div>
+</section>
+
 
 Au-delà de 1 000 €, on quitte les kits de découverte. Bras, humanoïde, base mobile ou lot de classe : Python, parfois ROS, vision, capteurs plus lourds. Ces plateformes servent un projet long, une formation, ou un labo, pas une après-midi de déballage. Aucune d’elles n’est dans le relevé Amazon.fr du 6 novembre 2026, 11 h 23. Cette page n’affiche donc pas de prix actuel, et elle ne convertit pas un tarif en dollars vu sur une boutique étrangère. Consulter le prix sur la fiche du bundle exact (bras seul, kit vision, nombre de robots).
 
