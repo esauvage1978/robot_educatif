@@ -4,6 +4,13 @@ title: "Un agente de IA crea mis Advanced Flows de Homey con una clave API"
 description: "Experiencia práctica: una clave API de Homey Pro confiada a un agente de IA Grok, que crea un Advanced Flow con una frase y controla la casa por voz o con un prompt."
 updated: "25 de noviembre de 2026"
 heroImage: "/images/domotique/homey-agent-ia/conversation-agent-ia-homey.webp"
+faqSchema:
+  - question: "¿Puede el agente estropear mis flows existentes?"
+    answer: "Puede hacer lo que la clave permita. Limite los permisos, pida explícitamente no tocar otros flows y revise tras cada creación."
+  - question: "¿Hay que saber programar?"
+    answer: "No: basta una frase, pero hay que saber revisar un flow en la aplicación Homey."
+  - question: "¿Qué pasa si revoco la clave?"
+    answer: "El agente pierde el acceso; los flows ya creados siguen en la Homey y funcionando."
 ---
 
 import ProductBox from '../../../components/ProductBox.astro';
@@ -18,6 +25,24 @@ export const Shot = ({src, alt, caption, w, h, max}) => (
 *También disponible en [francés](/domotique/agent-ia-homey-cle-api-advanced-flow/).*
 
 *Probado en casa el 25 de noviembre de 2026.*
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La respuesta en 30 segundos</h2>
+<p>Una <strong>clave API de Homey Pro</strong> con permisos mínimos permite que un <strong>agente de IA</strong> lea las cartas Flow y <strong>cree un Advanced Flow</strong> con una frase — si <strong>revisa</strong> cada automatización en la app.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/domotique/homey-agent-ia/conversation-agent-ia-homey.webp" alt="Chat con el agente de IA Homey para crear un Advanced Flow" width="647" height="385" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Tres reglas antes de compartir una clave</h2>
+<p class="gt-section-intro">Así se reducen los errores cuando un agente actúa sobre tu hogar.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Mínimo privilegio</h3><p class="gt-point__text">Clave dedicada: leer/controlar dispositivos y crear Flows solo si hace falta.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Revisión</h3><p class="gt-point__text">Tras cada creación, abra la pestaña Flow: dispositivo, hora y estado activado.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Revocación</h3><p class="gt-point__text">Si duda, elimine la clave en Ajustes → Claves API.</p></div>
+</div>
+</section>
 
 Esta noche no abrí el editor de Flows. Escribí una frase a un agente de IA (en francés): «¿puedes crearme un advanced flow que encienda el enchufe exterior a las 18 h y lo apague a las 21 h?». Un minuto después, el Advanced Flow ya existía, activado, en mi **Homey Pro**. Así está conectado, esto es lo que comprobé después y por eso sigo siendo prudente.
 
@@ -136,19 +161,32 @@ Para un uso como el mío basta un enchufe exterior Zigbee resistente a la intemp
   cons={["No probado en mi Homey", "Tipo de clavija a comprobar"]}
 />
 
-## Preguntas frecuentes
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+<div class="rx"><article class="cmp-c v"><div class="brand"><b>Homey Pro</b> · clave API + agente IA</div><div><span class="pname">Advanced Flows bajo demanda</span></div><div class="cmp-body"><div class="feat"><p><strong>Útil para horarios sencillos</strong> (enchufes, luces) si revisa cada flow y mantiene una clave revocable con permisos mínimos.</p></div></div></article></div>
+</section>
 
-**¿Puede el agente estropear mis flows existentes?**
-Puede hacer lo que la clave permita. En mi caso no tocó «Garage ouvert >= 10 min», y se lo indico expresamente en mis prompts. Limita los permisos y revisa tras cada creación.
-
-**¿Hay que saber programar?**
-No. No escribí ni una línea de código: bastó una frase. Eso sí, hay que saber revisar un flow en la app.
-
-**¿Qué pasa si revoco la clave?**
-El agente pierde el acceso al Homey. Los flows ya creados siguen ahí y continúan funcionando.
-
-**¿Funciona en un Homey Pro antiguo (2019)?**
-Según un desarrollador de Athom en el foro oficial, las claves API solo están disponibles en la nueva generación de Homey Pro.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">¿Puede el agente estropear mis flows existentes?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Puede hacer lo que la clave permita. Limite permisos, pida no modificar otros flows y revise tras cada creación.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">¿Hay que saber programar?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>No: basta una frase, pero debe saber leer un flow en la app Homey.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">¿Qué pasa si revoco la clave?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>El agente pierde el acceso; los flows creados siguen en la box y funcionan.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">¿Homey Pro antiguo (2019)?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Según Athom en el foro, las claves API son de la nueva generación de Homey Pro.</p></div>
+</details>
+</div>
+</section>
 
 ## Fuentes
 

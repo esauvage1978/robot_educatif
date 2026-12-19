@@ -3,6 +3,7 @@ layout: ../../layouts/EnPost.astro
 title: "Advanced Python: decorators, functools, and closures"
 description: "Closures, simple decorators, functools.wraps, partial, and lru_cache in Python, plus the order they apply. Twenty exercises with fold-out solutions."
 updated: "2 November 2026"
+heroImage: "/images/illustrations/python-av-decorateurs-functools.webp"
 faqSchema:
   - question: "Can a decorator take arguments?"
     answer: "Yes. @retry(tries=3) usually needs three levels of functions: a factory, then the decorator, then the wrapper."
@@ -13,6 +14,24 @@ faqSchema:
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/programmation/python-avance/">Advanced Python</a> · Lesson 2 — decorators</nav>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">The answer in 30 seconds</h2>
+<p>A <strong>decorator</strong> wraps a function to add logging, caching, or validation. <strong>@decor</strong> above <strong>def</strong> is the same as <strong>f = decor(f)</strong>. Use <strong>functools.wraps</strong> to keep the original name and docstring.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/python-av-decorateurs-functools.webp" alt="Python decorators — wrapper around a function" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Three habits before you stack decorators</h2>
+<p class="gt-section-intro">These checks prevent surprises when you combine wrappers or cache results.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Use wraps</h3><p class="gt-point__text">Put <code>@functools.wraps(f)</code> on the wrapper so <code>__name__</code> and the docstring stay intact.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Order of @</h3><p class="gt-point__text">Decorators apply bottom-up: the one closest to <code>def</code> runs first.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">lru_cache</h3><p class="gt-point__text">Use it on pure functions only; watch unhashable arguments and memory use.</p></div>
+</div>
+</section>
 
 > **Direct answer (November 2026)** — A **decorator** is a function that **wraps** another function to add behavior (a trace, a cache, validation). The syntax **`@decor`** above **`def`** is the same as **`f = decor(f)`**. Use **`functools.wraps`** to keep the original function’s name and docstring.
 
@@ -354,14 +373,27 @@ fib.cache_clear()</code></pre>
 
 Check today's price on Amazon
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p><strong>Learn wraps, partial, and lru_cache first</strong>, then build parameterized decorators — that is the foundation for web frameworks and timing utilities in Python.</p>
+</section>
 
-**Can a decorator take arguments?** Yes: `@retry(tries=3)` often needs **three levels** of functions (factory → decorator → wrapper).
-
-**`lru_cache` on an instance method?** Not recommended: the cache lives on the function, not per object — prefer an explicit cache or **`functools.cached_property`**.
-
-**Order of several `@`?** Applied **from the bottom up**: `@a @b def f` → `f = a(b(f))`.
-
-**How is that different from a plain call `f()`?** The decorator runs **when the function is defined**, not on every call — ideal for registering `f` in a Flask/FastAPI router or for adding a wrapper only once.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Can a decorator take arguments?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Yes: <code>@retry(tries=3)</code> often needs three levels of functions (factory → decorator → wrapper).</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">lru_cache on an instance method?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Not recommended: the cache lives on the function, not per object — prefer <code>functools.cached_property</code> or an explicit cache.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Order of several @ signs?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Applied from the bottom up: <code>@a @b def f</code> means <code>f = a(b(f))</code>.</p></div>
+</details>
+</div>
+</section>
 
 **Next in the course** — [asyncio](/en/python-advanced-asyncio/) · [advanced typing](/en/python-advanced-typing/) · [decorators project journal](/en/python-journal-cli-3-decorators/) · [programming hub](/programmation/).

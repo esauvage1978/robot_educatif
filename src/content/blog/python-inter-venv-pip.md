@@ -17,7 +17,32 @@ categories:
   - "Programmation"
   - "Tutoriel"
   - "Intermédiaire"
+faqSchema:
+  - question: "Pourquoi venv plutôt que pip install --user ?"
+    answer: "--user installe dans un dossier partagé par tous vos scripts. Un venv isole un projet pour ne pas mélanger les versions."
+  - question: "Faut-il versionner le dossier .venv ?"
+    answer: "Non : ajoutez .venv/ au .gitignore et versionnez requirements.txt."
+  - question: "pip dit externally managed environment sous Linux"
+    answer: "Créez un venv (recommandé) ou utilisez le paquet système (apt install python3-xxx)."
 ---
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p>Sur Python 3, créez un environnement isolé avec <code>python -m venv .venv</code>, activez-le, puis installez avec <code>pip install</code> dans cet env — pas sur le Python système.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog-thumbnails/python-inter-venv-pip.webp" alt="Terminal Python avec environnement virtuel .venv activé" width="1200" height="630" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Trois habitudes qui sauvent les projets</h2>
+<p class="gt-section-intro">Avant d’installer le moindre paquet sur une machine partagée ou en classe.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Un venv par projet</h3><p class="gt-point__text">Le dossier <code>.venv</code> va dans <code>.gitignore</code> ; vous versionnez <code>requirements.txt</code>.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">python -m pip</h3><p class="gt-point__text">Préférez <code>python -m pip</code> à <code>pip</code> seul quand plusieurs Python coexistent.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Figez les versions</h3><p class="gt-point__text"><code>pip freeze &gt; requirements.txt</code> pour reproduire l’environnement sur une autre machine.</p></div>
+</div>
+</section>
+
 > **Réponse directe (novembre 2026)** — Sur Python 3, créez un environnement isolé avec `python -m venv .venv`, activez-le (`source .venv/bin/activate` ou `.venv\Scripts\activate` sous Windows), puis installez des paquets avec `pip install`. Ordre courant : **venv d’abord**, **pip ensuite** dans l’env activé.
 
 > **Parcours intermédiaire (2/6)** — [Hub Python intermédiaire](/programmation/python-intermediaire/) · [Leçon 1 — modules](/python-inter-modules-imports/) · [Leçon 3 — pathlib](/python-inter-pathlib/)
@@ -316,3 +341,26 @@ requests==2.31.0
 ## Amazon (partenaire)
 
 - Python professionnel déploiement
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p><strong>Créez un venv avant chaque nouveau projet</strong> et figez <code>requirements.txt</code> dès que les dépendances se stabilisent : c’est le socle pour les leçons pathlib, classes et pytest du parcours intermédiaire.</p>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Pourquoi venv plutôt que pip install --user ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p><code>--user</code> installe dans un dossier partagé ; un venv isole un projet pour ne pas mélanger les versions.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Faut-il versionner le dossier .venv ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Non : ajoutez <code>.venv/</code> au <code>.gitignore</code> et versionnez <code>requirements.txt</code>.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">pip dit externally managed environment sous Linux</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Créez un venv (recommandé) ou utilisez le paquet système (<code>apt install python3-xxx</code>).</p></div>
+</details>
+</div>
+</section>

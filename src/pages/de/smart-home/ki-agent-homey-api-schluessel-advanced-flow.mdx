@@ -4,6 +4,13 @@ title: "Ein KI-Agent erstellt meine Homey Advanced Flows per API-Schlüssel"
 description: "Praxistest: ein API-Schlüssel des Homey Pro für einen Grok-KI-Agenten, der aus einem Satz einen Advanced Flow erstellt und das Haus per Sprache oder Prompt steuert."
 updated: "25. November 2026"
 heroImage: "/images/domotique/homey-agent-ia/conversation-agent-ia-homey.webp"
+faqSchema:
+  - question: "Kann der Agent meine bestehenden Flows kaputt machen?"
+    answer: "Er kann alles, was der Schlüssel erlaubt. Rechte begrenzen, ausdrücklich andere Flows nicht ändern verlangen und nach jeder Erstellung gegenlesen."
+  - question: "Muss ich programmieren können?"
+    answer: "Nein: Ein Satz in normaler Sprache reicht, aber man muss einen Flow in der Homey-App lesen können."
+  - question: "Was passiert, wenn ich den Schlüssel widerrufe?"
+    answer: "Der Agent verliert den Zugriff; erstellte Flows bleiben auf dem Homey und laufen weiter."
 ---
 
 import ProductBox from '../../../components/ProductBox.astro';
@@ -18,6 +25,24 @@ export const Shot = ({src, alt, caption, w, h, max}) => (
 *Auch auf [Französisch](/domotique/agent-ia-homey-cle-api-advanced-flow/) verfügbar.*
 
 *Zu Hause getestet am 25. November 2026.*
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">Die Antwort in 30 Sekunden</h2>
+<p>Ein <strong>Homey-Pro-API-Schlüssel</strong> mit minimalen Rechten erlaubt einem <strong>KI-Agenten</strong>, Flow-Karten zu lesen und aus einem Satz einen <strong>Advanced Flow</strong> zu erstellen — wenn Sie jede Automation in der App <strong>gegenlesen</strong> haben.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/domotique/homey-agent-ia/conversation-agent-ia-homey.webp" alt="Chat mit dem KI-Agenten Homey zum Erstellen eines Advanced Flow" width="647" height="385" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Drei Regeln vor dem Teilen eines Schlüssels</h2>
+<p class="gt-section-intro">So vermeiden Sie Fehler, wenn ein Agent auf Ihr Zuhause zugreift.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Minimale Rechte</h3><p class="gt-point__text">Eigener Schlüssel: Geräte lesen/steuern und Flows nur erstellen, wenn nötig.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Gegenlesen</h3><p class="gt-point__text">Nach jeder Erstellung den Flow-Tab öffnen: richtiges Gerät, richtige Uhrzeit.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Widerruf</h3><p class="gt-point__text">Bei Zweifeln den Schlüssel unter Einstellungen → API-Schlüssel löschen.</p></div>
+</div>
+</section>
 
 Heute Abend habe ich den Flow-Editor nicht geöffnet. Ich habe einem KI-Agenten einen Satz geschrieben (auf Französisch): „Kannst du mir einen Advanced Flow erstellen, der die Außensteckdose um 18 Uhr einschaltet und um 21 Uhr ausschaltet?“ Eine Minute später war der Advanced Flow auf meinem **Homey Pro** angelegt und aktiviert. So ist es verbunden, das habe ich danach geprüft, und deshalb bleibe ich vorsichtig.
 
@@ -136,19 +161,32 @@ Für einen Einsatz wie meinen reicht eine wetterfeste Zigbee-Außensteckdose. Di
   cons={["Nicht an meinem Homey getestet", "Kompatibilität vor dem Kauf prüfen"]}
 />
 
-## Häufige Fragen
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<div class="rx"><article class="cmp-c v"><div class="brand"><b>Homey Pro</b> · API-Schlüssel + KI-Agent</div><div><span class="pname">Advanced Flows auf Anfrage</span></div><div class="cmp-body"><div class="feat"><p><strong>Praktisch für einfache Zeiten</strong> (Steckdosen, Licht), wenn Sie jeden Flow prüfen und einen widerrufbaren Schlüssel mit minimalen Rechten nutzen.</p></div></div></article></div>
+</section>
 
-**Kann der Agent meine bestehenden Flows kaputt machen?**
-Er kann alles, was der Schlüssel erlaubt. Bei mir hat er „Garage ouvert >= 10 min“ nicht angerührt, und ich schreibe das ausdrücklich in meine Prompts. Rechte begrenzen und nach jeder Erstellung gegenlesen.
-
-**Muss ich programmieren können?**
-Nein. Ich habe keine Zeile Code geschrieben: Ein Satz hat gereicht. Einen Flow in der App lesen sollte man aber können.
-
-**Was passiert, wenn ich den Schlüssel widerrufe?**
-Der Agent verliert den Zugriff auf den Homey. Bereits erstellte Flows bleiben bestehen und laufen weiter.
-
-**Geht das mit einem älteren Homey Pro (2019)?**
-Laut einem Athom-Entwickler im offiziellen Forum gibt es API-Schlüssel nur auf der neuen Homey-Pro-Generation.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Kann der Agent meine bestehenden Flows kaputt machen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Er kann alles, was der Schlüssel erlaubt. Rechte begrenzen, andere Flows ausdrücklich ausnehmen und nach jeder Erstellung gegenlesen.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Muss ich programmieren können?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Nein: Ein Satz reicht, aber Sie müssen Flows in der Homey-App lesen können.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Was passiert beim Widerruf des Schlüssels?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Der Agent verliert den Zugriff; bestehende Flows bleiben auf dem Homey aktiv.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Älterer Homey Pro (2019)?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Laut Athom im Forum sind API-Schlüssel der neuen Homey-Pro-Generation vorbehalten.</p></div>
+</details>
+</div>
+</section>
 
 ## Quellen
 
