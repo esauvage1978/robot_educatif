@@ -35,6 +35,7 @@ Some links are affiliate links. Prices below are from a dated Amazon check — a
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Local vs cloud</h3><p class="gt-point__text">Lights and heating should keep working when the Internet drops.</p></div>
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Radios you own</h3><p class="gt-point__text">Zigbee sensors, Matter plugs and Wi-Fi cameras do not all need the same hub.</p></div>
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Compatibility</h3><p class="gt-point__text">Use the <a href="/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/">compatibility matrix</a> per device.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">$</span><h3 class="gt-point__title">Total starter cost</h3><p class="gt-point__text">Green or Pi <strong>plus</strong> Zigbee dongle <strong>plus</strong> two sensors — budget all three before Black Friday bundles tempt you.</p></div>
 </div>
 </section>
 

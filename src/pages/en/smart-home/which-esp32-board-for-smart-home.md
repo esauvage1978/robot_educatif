@@ -10,7 +10,8 @@ faqSchema:
 layout: ../../../layouts/EnPost.astro
 title: "Which ESP32 board for smart home: classic, S3, C3, C6 or H2?"
 description: "Espressif ESP32 family compared: cores, Wi-Fi, Bluetooth, Thread/Zigbee, USB and GPIO. Pick the right board for ESPHome sensors, cameras or Thread experiments."
-updated: "2 November 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 ---
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
@@ -18,7 +19,7 @@ updated: "2 November 2026"
 <p>Start with a <strong>classic ESP32 DevKit</strong>; pick <strong>S3</strong> for cameras and <strong>C6</strong> for Wi-Fi 6 plus Thread.</p>
 </div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="which-esp32-board-for-smart-home.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
-<section class="gt-points"><h2 id="points">Key points</h2><ul><li><strong>Compare five SoCs</strong> in the table.</li><li><strong>GPIO and USB</strong> differ by chip.</li><li><strong>ESPHome</strong> board support.</li><li><strong>3.3 V logic</strong> only on pins.</li></ul></section>
+<section class="gt-points"><h2 id="points">Board habits</h2><ul><li><strong>First board:</strong> classic <strong>ESP32 DevKit</strong> — widest ESPHome examples.</li><li><strong>Camera:</strong> <strong>ESP32-S3</strong> with PSRAM; confirm lens module pinout.</li><li><strong>Thread experiments:</strong> <strong>C6</strong> or <strong>H2</strong> with 802.15.4 — not every devkit routes the radio cleanly.</li><li><strong>Wiring:</strong> <strong>3.3 V</strong> GPIO only; share ground with sensors.</li></ul></section>
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/smart-home/">Smart home guides</a> · Which ESP32 board?</nav>
 
@@ -26,9 +27,9 @@ updated: "2 November 2026"
 
 ![ESP32-C6 DevKit board on a desk](/images/products/esp32-c6-devkitc.webp)
 
-“**ESP32**” today means a whole family of **Espressif** chips (the company that designs them). For **[ESPHome](https://esphome.io/)** (open firmware that talks to **[Home Assistant](https://www.home-assistant.io/)**, a local smart-home hub), the chip you buy decides **Wi-Fi** (wireless internet at home), **Bluetooth**, **Thread** (a low-power mesh protocol), **USB** and how many **GPIO** pins (general-purpose wires on the board) you get. Below are the five **SoCs** (System-on-Chip: processor + radio on one silicon die) most often found on dev boards, with specs taken from [Espressif product pages](https://www.espressif.com/en/products/socs) (checked November 2026).
+“**ESP32**” is a family of **Espressif** SoCs. For **[ESPHome](https://esphome.io/)** and **[Home Assistant](https://www.home-assistant.io/)**, the chip fixes **Wi-Fi**, **Bluetooth**, **Thread/Zigbee** (802.15.4), **USB** and **GPIO** count. Specs below from [Espressif](https://www.espressif.com/en/products/socs) (checked 19 December 2026).
 
-**Short answer:** start with a **classic ESP32 DevKit** for tutorials; pick **ESP32-S3** for cameras; choose **ESP32-C6** only if you explicitly want **Wi-Fi 6** plus **802.15.4** (Thread/Zigbee radio). See also our [smart-home hub for beginners](/en/smart-home/).
+**Short answer:** **classic ESP32 DevKit** for first sensors; **ESP32-S3** for cameras; **ESP32-C6** when you need **Wi-Fi 6** plus **802.15.4**. Hub context: [smart home for beginners](/en/smart-home/getting-started/).
 
 ## At a glance
 

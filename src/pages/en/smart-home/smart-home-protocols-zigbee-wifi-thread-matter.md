@@ -2,29 +2,34 @@
 layout: ../../../layouts/EnPost.astro
 title: "Smart-home protocols: Zigbee, Wi-Fi, Thread, Matter"
 description: "Zigbee, Wi-Fi, Z-Wave, Thread and Matter explained: mesh, gateways, battery life and Home Assistant. Comparison table and beginner picks."
-updated: "2 November 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
+faqSchema:
+  - question: "Do I need a Zigbee gateway for Home Assistant?"
+    answer: "Yes — a USB coordinator (SONOFF ZBDongle-E is a common pick). Pair it with ZHA or Zigbee2MQTT, never both on the same stick."
+  - question: "Matter or Zigbee for battery sensors?"
+    answer: "Zigbee still has the larger sensor catalogue; Matter helps when you need Apple + Google + Alexa on one bulb or plug."
+  - question: "Where do I check hub compatibility?"
+    answer: "Use the interactive compatibility matrix for Home Assistant, Homey, Zigbee and Matter before you buy."
 ---
 <section class="gt-answer">
-<div class="gt-answer__body"><h2 id="cat-answer">The answer in 30 seconds</h2><p>Start with <strong>Zigbee</strong> + USB coordinator on Home Assistant for battery sensors. <strong>Wi-Fi</strong> for mains plugs. <strong>Matter</strong> spans ecosystems — smaller catalog than Zigbee. <a href="/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/">Matrice</a>.</p></div>
+<div class="gt-answer__body"><h2 id="cat-answer">The answer in 30 seconds</h2><p>Start with <strong>Zigbee</strong> + USB coordinator on Home Assistant for battery sensors. <strong>Wi-Fi</strong> for mains plugs. <strong>Matter</strong> spans ecosystems — smaller catalog than Zigbee. Cross-check devices in the <a href="/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/">compatibility matrix</a>.</p></div>
 <figure class="gt-answer__media"><img src="/images/products/sonoff-zbdongle-e.webp" alt="ZBDongle-E" width="1200" height="800" loading="eager" decoding="async" /></figure>
 </section>
-<div class="rx"><div class="cmp"><article class="cmp-c v">
-<a href="/go/az-us-bc91ba396f/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/sonoff-zbdongle-e.webp" alt="ZBDongle-E" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="cmp-foot"><span class="when">19/12/2026</span><a class="cta v" href="/go/az-us-bc91ba396f/" rel="sponsored nofollow noopener" target="_blank">Amazon</a></div>
-</article></div></div>
-<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
-<details class="gt-fold gt-fold--faq"><summary>Zigbee gateway?</summary><p>USB coordinator — compare sticks in our buying guide.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Matter vs Zigbee?</summary><p>Matter is an app layer; Zigbee catalog remains larger for sensors.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Hub matrix?</summary><p><a href="/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/">Interactive matrix</a>.</p></details>
-</section>
-<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusion</h2><p>Local HA → Zigbee first; multi-voice assistants → Matter devices.</p></section>
 
+<section class="gt-points">
+<h2 id="points">Protocol habits</h2>
+<ul>
+<li><strong>Zigbee coordinator:</strong> one USB stick, one stack (ZHA <em>or</em> Zigbee2MQTT).</li>
+<li><strong>2.4 GHz clash:</strong> extend the dongle away from the Wi-Fi router; pick non-overlapping channels.</li>
+<li><strong>Matter check:</strong> confirm logo and transport (Wi-Fi vs Thread) on the box — not every category is mature yet.</li>
+<li><strong>US starter dongle:</strong> <a href="/go/az-us-bc91ba396f/">SONOFF ZBDongle-E</a> — Checked on 19/12/2026.</li>
+</ul>
+</section>
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/smart-home/">Smart home</a> · Protocols</nav>
 
 *Also available in [French](/domotique/protocoles-domotique-zigbee-wifi-thread-matter/).*
-
-> **Quick answer (November 2026)** — For a **local Home Assistant** setup, start with **Zigbee** sensors (USB coordinator + ZHA or Zigbee2MQTT) and **Wi-Fi** only for mains-powered plugs or cameras. Choose **Matter** when you need Apple + Google + Alexa on the same device; **Thread** is the low-power radio Matter often rides on.
 
 This guide is part of our [smart home hub](/en/smart-home/) alongside dongle picks, beginner paths and error-code tools.
 
@@ -116,5 +121,13 @@ Z-Wave uses **868.4 MHz** in the UK and EU and **908.4 MHz** in the US—away fr
 - **DIY sensors:** an [ESP32 with ESPHome](/en/smart-home/esp32-esphome-temperature-sensor/) uses Wi-Fi; some newer boards add Thread ([which ESP32 board](/en/smart-home/which-esp32-board-for-smart-home/)).
 
 For the rest of the journey—budget, first kit, hub choice—see [Smart home for beginners](/en/smart-home/getting-started/), [Home Assistant, Jeedom, Homey or off-the-shelf hubs](/en/smart-home/home-assistant-jeedom-homey-which-hub/) and the [compatibility matrix (Zigbee, Matter, Homey)](/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><p>Run <strong>local Home Assistant</strong> → <strong>Zigbee</strong> for sensors and repeaters, <strong>Wi-Fi</strong> for mains plugs you can keep on LAN. Add <strong>Matter</strong> when you need one device on Apple, Google and Alexa — not as a full Zigbee replacement yet.</p></section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Zigbee gateway?</summary><p>USB coordinator — see <a href="/en/smart-home/best-zigbee-dongle-home-assistant/">best Zigbee dongle</a>.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Matter vs Zigbee?</summary><p>Matter is an app layer; Zigbee catalog remains larger for coin-cell sensors.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Hub matrix?</summary><p><a href="/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/">Interactive matrix</a>.</p></details>
+</section>
 
 [All smart-home guides](/en/smart-home/)

@@ -2,7 +2,8 @@
 layout: ../../layouts/EnPost.astro
 title: "SONOFF: our take on the brand (Zigbee for Home Assistant)"
 description: "SONOFF on Robot Éducatif: ZBDongle-E, SNZB-02D sensor, strengths, limits, warranty and EN buying links for Home Assistant."
-updated: "3 November 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 heroImage: "/images/products/sonoff-zbdongle-e.webp"
 faqSchema:
   - question: "ZHA or Zigbee2MQTT with SONOFF?"
@@ -32,7 +33,7 @@ faqSchema:
 </ul>
 </section>
 
-<p><em>Updated 3 November 2026.</em></p>
+<p><em>Updated 19 December 2026.</em></p>
 
 ![SONOFF ZBDongle-E USB Zigbee coordinator](/images/products/sonoff-zbdongle-e.webp)
 
@@ -88,23 +89,12 @@ faqSchema:
 </tbody>
 </table>
 
-## FAQ SONOFF
-
-### ZHA or Zigbee2MQTT with SONOFF?
-
-Both — see our [comparison](/en/smart-home/zigbee2mqtt-vs-zha-home-assistant/); only one stack per USB stick.
-
-### Need a French sensor article?
-
-Same SNZB-02D pick in French: <a hreflang="fr" href="/domotique/capteur-temperature-zigbee/">capteur température Zigbee (FR)</a>.
-
-### Cloud required?
-
-Zigbee devices run locally over ZHA or Zigbee2MQTT.
-
-### Raspberry Pi required?
-
-No — HA Green or a mini PC is enough; see [Raspberry Pi brand page](/en/raspberry-pi-brand/).
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>ZHA or Zigbee2MQTT?</summary><p>Both on ZBDongle-E — <a href="/en/smart-home/zigbee2mqtt-vs-zha-home-assistant/">pick one stack</a> per USB stick.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Cloud required?</summary><p>Zigbee over ZHA/Zigbee2MQTT stays local; check eWeLink Wi-Fi models separately.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Need a Raspberry Pi?</summary><p>No — <strong>Home Assistant Green</strong> or a mini PC works; see <a href="/en/raspberry-pi-brand/">Raspberry Pi brand page</a>.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>First purchases?</summary><p><a href="/go/az-us-bc91ba396f/">ZBDongle-E</a> coordinator, then <a href="/go/az-us-0a2269c1a8/">SNZB-02D</a> per heated room.</p></details>
+</section>
 
 <h2 id="see-also">See also</h2>
 <ul>
