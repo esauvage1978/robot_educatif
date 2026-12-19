@@ -168,8 +168,8 @@ Dans l’activité 4, on garde l’idée “plus proche = plus d’alerte”, ma
 
 [← Épisode précédent](/serie-capteur-ultrason-mbot-2-radar-recul-paliers/) · [Épisode suivant →](/serie-capteur-ultrason-mbot-4-ralentir-sarreter-obstacle/)
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
-<p>Voir les liens internes pour la suite du parcours.</p>
+<h2 id="gsc-intent-conclusion-title">Critère de réussite</h2>
+<p>En rapprochant une main du capteur, l’intervalle entre deux bips doit <strong>diminuer</strong> de façon visible (formule ou paliers). Téléversez, testez à au moins 50 cm puis à 15 cm, puis passez à l’<a href="/serie-capteur-ultrason-mbot-4-ralentir-sarreter-obstacle/">épisode 4</a> (ralentir et stopper).</p>
 </section>
 <section class="gt-faq">
 <h2 id="gt-faq-title">FAQ</h2>

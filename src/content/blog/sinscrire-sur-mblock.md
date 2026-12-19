@@ -182,5 +182,3 @@ Oui, pour programmer sans compte. Si un compte est exigé par l'établissement, 
 
 Certaines fonctions cloud restent limitées tant que le lien n'est pas cliqué ; le codage local reste possible. Validez le mail le jour de l'inscription pour éviter d'oublier.
 
-<h2 id="pour-conclure">Pour conclure</h2>
-<p>L'inscription mBlock prend quelques minutes si l'interface est déjà en français : profil, e-mail, âge, mot de passe, confirmation. Ensuite, enchaînez sur <a href="/mon-premier-programme-mbot/">le premier programme mBot</a> ou comparez <a href="/mblock-vs-scratch-lequel-choisir/">mBlock et Scratch</a>.</p>

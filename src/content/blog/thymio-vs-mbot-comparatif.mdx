@@ -11,32 +11,48 @@ categories:
   - "École"
 ---
 
-import ArticleMascotTip from '../../components/article/ArticleMascotTip.astro';
-
-<ArticleMascotTip variant="idee" lang="fr" label="Comment on a comparé">
-Nous avons croisé fiches produits du site (ASIN et prix relevés le 04/11/2026), documentation Makeblock et Sphero, retours d’ateliers robot et critères d’âge publiés sur robot-educatif.info — sans comparer des modèles absents de notre catalogue. Thymio n’est pas vendu sur Amazon dans notre catalogue : prix officiel thymio.org (237 € TTC, article Thymio 3).
-</ArticleMascotTip>
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-reponse-en-30-secondes">La réponse en 30 secondes</h2>
+<p><strong>Thymio III</strong> (237&nbsp;€, boutique officielle) : robot prêt à l’emploi, capteurs très denses, <strong>VPL</strong> et <strong>MicroPython</strong>, idéal primaire / cycle 2–3. <strong>mBot classique</strong> (~90&nbsp;€ sur <a href="/go/az-fr-0b15bc9655/" rel="sponsored nofollow">Amazon</a>) : kit aluminium à monter, mBlock type Scratch, bon rapport prix / écosystème Makeblock. Voir aussi <a href="/thymio-3-nouveautes-prix-avis-comparatif-mbot2/">Thymio 3 vs mBot2</a> si le budget monte.</p>
+</div>
+</section>
 
 <div class="tableau empile"><table>
 <thead><tr><th scope="col">Critère</th><th scope="col">Thymio III</th><th scope="col">mBot classique</th></tr></thead>
 <tbody>
 <tr><td data-label="Critère"><span class="td-val"><strong>Prix</strong></span></td><td data-label="Thymio"><span class="td-val">237 € TTC (thymio.org)</span></td><td data-label="mBot"><span class="td-val">89,99 € (<a href="/go/az-fr-0b15bc9655/" rel="sponsored nofollow">Amazon</a>)</span></td></tr>
-<tr><td data-label="Critère"><span class="td-val"><strong>Achat</strong></span></td><td data-label="Thymio"><span class="td-val">Boutique officielle</span></td><td data-label="mBot"><span class="td-val">Amazon / revendeurs</span></td></tr>
-<tr><td data-label="Critère"><span class="td-val"><strong>Logiciel</strong></span></td><td data-label="Thymio"><span class="td-val">Suite Thymio, VPL, MicroPython</span></td><td data-label="mBot"><span class="td-val">mBlock 5</span></td></tr>
-<tr><td data-label="Critère"><span class="td-val"><strong>Capteurs</strong></span></td><td data-label="Thymio"><span class="td-val">Très denses d’origine</span></td><td data-label="mBot"><span class="td-val">Ultrason, ligne</span></td></tr>
-<tr><td data-label="Critère"><span class="td-val"><strong>Montage</strong></span></td><td data-label="Thymio"><span class="td-val">Prêt à l’emploi</span></td><td data-label="mBot"><span class="td-val">Kit aluminium ~20 min</span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Achat</strong></span></td><td data-label="Thymio"><span class="td-val">Boutique officielle / revendeurs EN</span></td><td data-label="mBot"><span class="td-val">Amazon / revendeurs</span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Logiciel</strong></span></td><td data-label="Thymio"><span class="td-val">Suite Thymio, VPL3, Blockly, Scratch, MicroPython</span></td><td data-label="mBot"><span class="td-val">mBlock 5 (blocs + Arduino)</span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Capteurs intégrés</strong></span></td><td data-label="Thymio"><span class="td-val">Proximité (horizontal), sol, ligne, accéléromètre, micro, boutons</span></td><td data-label="mBot"><span class="td-val">Ultrason, suivi de ligne, lumière, infrarouge</span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Montage</strong></span></td><td data-label="Thymio"><span class="td-val">Prêt à l’emploi (charge USB-C)</span></td><td data-label="mBot"><span class="td-val">Kit aluminium ~15–20 min, 4× AA ou LiPo</span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Public typique</strong></span></td><td data-label="Thymio"><span class="td-val">Maternelle (avec adulte) → fin primaire / début collège</span></td><td data-label="mBot"><span class="td-val">Dès ~8 ans (montage assisté) → collège en blocs</span></td></tr>
 </tbody>
 </table></div>
 
-## Thymio pour le primaire exigeant
+## Quand privilégier Thymio
 
-Voir aussi [Thymio 3 vs mBot2](/thymio-3-nouveautes-prix-avis-comparatif-mbot2/) si vous hésitez avec la génération Makeblock récente.
+Choisissez **Thymio** si vous voulez un robot **sans phase de montage**, avec **beaucoup de capteurs d’origine** pour expliquer entrées / sorties dès le CP ou le CE1. Le **VPL** (langage visuel par pictogrammes) permet des comportements en quelques minutes sans lire du code. En classe, Thymio est souvent choisi pour des **séances courtes** (45 min) où l’élève teste une règle du type « si obstacle à gauche, tourne à droite ».
 
-## mBot pour le premier robot Amazon
+**Pièges à éviter** : le prix unitaire double celui du mBot — pour dix postes, comptez environ 2&nbsp;370&nbsp;€ contre ~900&nbsp;€ de mBot. La livraison passe rarement par Amazon ; anticipez le délai revendeur. Le châssis est moins modulaire que les rails mBuild : moins de variantes mécaniques « char / bras », plus de **comportements capteurs**.
 
-Le mBot classique reste l’entrée la moins chère dans l’écosystème [mBlock](/logiciel-mblock-makeblock-mbot-quel-choisir/).
+**SAV** : pièces et documentation orientés **éducation nationale** (Mobsya) ; utile pour un établissement, moins critique à la maison.
+
+## Quand privilégier le mBot classique
+
+Le **mBot** reste l’entrée la moins chère dans l’écosystème **[mBlock](/logiciel-mblock-makeblock-mbot-quel-choisir/)** : mêmes blocs que pour le **mBot2** ou **Codey Rocky** plus tard. Le montage (~20 min) montre roues, carte mCore et branchements RJ25 — bon support pour la technologie au collège. Les capteurs ultrason et ligne couvrent les projets classiques (évitement, suiveur).
+
+**Pièges à éviter** : à l’achat, prévoir **piles AA ou batterie LiPo** (souvent non incluses) et un **PC ou tablette** pour mBlock. Le Bluetooth demande parfois une manip parent / enseignant la première fois ([dépannage mBlock](/mblock-bluetooth-erreurs-frequentes-depannage/)). Ne pas confondre **mBot v1** et **mBot2** : seul le second embarque CyberPi et Python natif.
+
+## Verdict rapide
+
+| Profil | Choix |
+| --- | --- |
+| Primaire, budget labo, capteurs sans montage | **Thymio III** |
+| Famille, premier robot Makeblock, Amazon rapide | **mBot** |
+| Collège, Python, Wi-Fi CyberPi | **mBot2** (hors scope de ce duel — voir lien Thymio 3) |
 
 <section class="gsc-intent-conclusion">
-<h2>Notre conclusion</h2>
-<p><strong>Thymio</strong> si le budget suit et que vous visez capteurs + VPL en boutique officielle. <strong>mBot</strong> si vous voulez monter un robot Makeblock à prix contenu sur <a href="/go/az-fr-0b15bc9655/" rel="sponsored nofollow">Amazon</a>.</p>
+<h2>En résumé</h2>
+<p><strong>Thymio</strong> si le budget suit et que vous visez capteurs + VPL sans vis. <strong>mBot</strong> si vous acceptez un court montage pour un prix contenu et la suite mBlock sur <a href="/go/az-fr-0b15bc9655/" rel="sponsored nofollow">Amazon</a>.</p>
 </section>

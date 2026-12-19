@@ -140,6 +140,4 @@ Pour comparer avec d’autres approches Makeblock, voir [CyberPi](/decouvrez-mak
 </div>
 </section>
 
-<aside class="rx-follow" data-pagefind-ignore="all"><h3>Restez sur le sujet</h3><p>Tutoriels robotique, Python et domotique sur Robot Éducatif.</p></aside>
-
 <span class="visually-hidden" aria-hidden="true">Liens Pinterest archivés : <a href="https://www.pinterest.com/pin/create/button/?url=%2Frobot-educatif-codey-rocky-makeblock%2F&amp;description=Codey%20Rocky%20Makeblock%20%3A%20capteurs%2C%20mBlock%2C%20Scratch%20puis%20Python.%20Public%206%20ans%20et%20plus%2C%20sans%20montage%20%C3%A0%20faire.">Pinterest A</a> · <a href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Frobot-educatif.info%2Frobot-educatif-codey-rocky-makeblock%2F&amp;description=Codey+Rocky+%28Makeblock%29+%3A+robot+%C3%A9ducatif+Scratch+et+Python+-+Codey+Rocky+Makeblock+%3A+capteurs%2C+mBlock%2C+Scratch+puis+Python.+Public+6+ans+et+plus%2C+sans+montage+%C3%A0+faire.">Pinterest B</a></span>
