@@ -1,18 +1,42 @@
 ---
 layout: ../../../layouts/DePost.astro
 title: "10 ESP32-Projekte fürs Smart Home mit ESPHome"
-description: "Von Temperatur und Notfall-Taster bis CO₂, mmWave und lokalem Sprachassistent — ESP32-Ideen für Home Assistant, Preise beim Händler prüfen, 230-V-Regeln in DE beachten."
-updated: "3. Dezember 2026"
+description: "ESP32 Smart-Home-Projekte nach Schwierigkeit: Temperatur, Notfall-Taster, mmWave, CO₂ und mehr für Home Assistant. Übersicht Material, Kostenhinweis und FAQ."
+updated: "19. Dezember 2026"
 ---
+
+> **Kurzantwort** — Starten Sie mit **Projekt 1 (Temperatur BME280/DHT22)** : wenig Teile, ein bis zwei Stunden, sauberer Einstieg in ESPHome. Danach **Notfall-Taster** oder **Status-LED**; für Präsenz **LD2410 (mmWave)**. Board-Empfehlung: [Welche ESP32-Platine?](/de/smart-home/welche-esp32-platine-smart-home/). Flashen: [ESP32 mit ESPHome](/de/smart-home/esp32-esphome-flashen/), Einbindung: [ESPHome in Home Assistant](/de/smart-home/esphome-home-assistant-installieren/).
 
 <figure>
 <a href="/de/smart-home/electrohobby-esp32-kit-auspacken/"><img src="/images/domotique/electrohobby-unboxing/14-colis-ouvert-cartes-electrohobby.webp" alt="Geöffnetes Paket von ElectroHobby.es mit ESP32-Platinen und Merkkarten" width="1600" height="2133" /></a>
 <figcaption><a href="/de/smart-home/electrohobby-esp32-kit-auspacken/">Unboxing des von ElectroHobby.es geschenkten ESP32-Kits</a> — 2 ESP32-DevKit, ESP32-C3 Super Mini und Sensoren.</figcaption>
 </figure>
 
-**ESP32 + ESPHome** macht aus einem WLAN-Mikrocontroller Sensoren, Relais oder Displays für Home Assistant. Zehn Projekte nach Schwierigkeit — **Materialpreise variieren**, vor dem Kauf vergleichen (Amazon.de, Reichelt, Berrybase …).
+**ESP32 + ESPHome** macht aus einem WLAN-Mikrocontroller Sensoren, Relais oder Displays für Home Assistant. Zehn Projekte nach Schwierigkeit — **Materialpreise variieren**, vor dem Kauf vergleichen (Amazon.de, Reichelt, Berrybase …). Hub: [Smart Home](/de/smart-home/) · [Einstieg](/de/smart-home/einstieg/) · [ESP32-Projekte Übersicht](/de/smart-home/esp32-smart-home-projektideen/) · [Garagentor ESP32](/de/smart-home/garagentor-smartphone-esp32-esphome/).
 
 Board-Tipp: **ESP32-C6 DevKit** — [Welche Platine?](/de/smart-home/welche-esp32-platine-smart-home/). <a href="/go/az-de-a088cd7919/" rel="sponsored nofollow noopener">ESP32-C6-DevKitC-1 bei Amazon.de</a> (Preis beim Händler prüfen).
+
+## Übersicht: Projekt, Schwierigkeit, Material, Protokoll
+
+<div class="tableau empile">
+<table>
+<thead><tr>
+<th scope="col">#</th>
+<th scope="col">Projekt</th>
+<th scope="col">Level</th>
+<th scope="col">Typische Teile</th>
+<th scope="col">Protokoll / Stack</th>
+</tr></thead><tbody>
+<tr><td data-label="#"><span class="td-val">1</span></td><td data-label="Projekt"><span class="td-val">Temperatur DHT22 / BME280</span></td><td data-label="Level"><span class="td-val">Einsteiger</span></td><td data-label="Typische Teile"><span class="td-val">DevKit, Sensor, USB</span></td><td data-label="Protokoll / Stack"><span class="td-val">ESPHome → HA (MQTT/API)</span></td></tr>
+<tr><td data-label="#"><span class="td-val">2</span></td><td data-label="Projekt"><span class="td-val">Notfall-Taster</span></td><td data-label="Level"><span class="td-val">Einsteiger</span></td><td data-label="Typische Teile"><span class="td-val">Taster, Widerstand</span></td><td data-label="Protokoll / Stack"><span class="td-val">ESPHome → HA</span></td></tr>
+<tr><td data-label="#"><span class="td-val">3</span></td><td data-label="Projekt"><span class="td-val">Status-LED WS2812</span></td><td data-label="Level"><span class="td-val">Einsteiger</span></td><td data-label="Typische Teile"><span class="td-val">LED-Streifen / Pixel</span></td><td data-label="Protokoll / Stack"><span class="td-val">ESPHome → HA</span></td></tr>
+<tr><td data-label="#"><span class="td-val">4–6</span></td><td data-label="Projekt"><span class="td-val">Wetterstation, Relais, mmWave</span></td><td data-label="Level"><span class="td-val">Mittel</span></td><td data-label="Typische Teile"><span class="td-val">Mehrere I²C-Sensoren, Relais, LD2410</span></td><td data-label="Protokoll / Stack"><span class="td-val">ESPHome, lokal WLAN</span></td></tr>
+<tr><td data-label="#"><span class="td-val">7–10</span></td><td data-label="Projekt"><span class="td-val">E-Paper, CO₂, Voice, Impuls</span></td><td data-label="Level"><span class="td-val">Fortgeschritten</span></td><td data-label="Typische Teile"><span class="td-val">Display, MH-Z19, Atom Echo …</span></td><td data-label="Protokoll / Stack"><span class="td-val">ESPHome / HA Automationen</span></td></tr>
+</tbody>
+</table>
+</div>
+
+*Kosten: nur Richtwerte — Händlerpreise vor Bestellung prüfen; kein fester EUR-Betrag in dieser Tabelle.*
 
 ## Einsteiger (1–2 h)
 

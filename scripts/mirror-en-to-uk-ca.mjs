@@ -26,6 +26,8 @@ const KEEP_IF_PRESENT = new Set([
 	'educational-robot-christmas-gifts-2026/index.html',
 	'best-programmable-robot-for-kids/index.html',
 	'smart-home/esp32-smart-home-project-ideas/index.html',
+	'smart-home/robot-vacuum-under-200/index.html',
+	'mblock-online-no-install/index.html',
 	'smart-home/gmktec-m6-ultra-home-assistant-server/index.html',
 	'smart-home/heatzy-pilote-pro-review-pilot-wire-homey/index.html',
 	'joy-pi-note-2-raspberry-pi-5-unboxing/index.html',

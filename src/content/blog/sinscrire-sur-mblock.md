@@ -1,6 +1,7 @@
 ---
-title: "S’inscrire sur mBlock 5 : compte, e-mail et âge"
-description: "S’inscrire sur mBlock 5 : interface en français, e-mail, âge, mot de passe, confirmation par courriel et captures d’écran. Un guide gratuit, pas à pas."
+title: "Créer un compte mBlock 5 : inscription, e-mail et connexion"
+headline: "Créer un compte mBlock 5 : inscription et connexion"
+description: "Créer un compte mBlock 5 : e-mail, mot de passe, confirmation et connexion dans l’application. Guide gratuit avec captures. Pour programmer sans compte, utilisez ide.mblock.cc."
 pubDate: "2020-04-07"
 heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
 amazonPreset: scratch
@@ -21,7 +22,12 @@ relatedLinks:
     href: "/mblock-bluetooth-erreurs-frequentes-depannage/"
 ---
 
-Avant de créer un compte, il faut **avoir installé mBlock 5** sur l’ordinateur ; si ce n’est pas fait, suivez d’abord le guide [Installer mBlock 5 sous Windows 10](/installer-mblock-5-sous-windows-10/), puis [prenez en main l’interface](/premier-pas-avec-mblock-5/).
+Ce guide explique **comment créer un compte mBlock** et vous **connecter** dans l’application bureau — pas comment ouvrir mBlock dans le navigateur. Avant l’inscription, installez mBlock 5 : [Installer mBlock 5 sous Windows 10/11](/installer-mblock-5-sous-windows-10/), puis [premiers pas dans l’interface](/premier-pas-avec-mblock-5/).
+
+<div class="callout-quick" style="border:2px solid #0d9488;border-radius:12px;padding:1rem 1.15rem;margin:0 0 1.25rem;background:#f0fdfa;color:#134e4a;">
+<p style="margin:0 0 0.35rem;font-weight:700;">Vous voulez coder tout de suite sans créer de compte ?</p>
+<p style="margin:0;">Ouvrez l’éditeur officiel <a href="https://ide.mblock.cc/" rel="noopener noreferrer" target="_blank"><strong>ide.mblock.cc</strong></a> (gratuit, Chrome ou Edge). Procédure détaillée : <a href="/mblock-en-ligne-programmer-sans-installer/"><strong>mBlock en ligne sans installation</strong></a>.</p>
+</div>
 
 <aside class="article-callout" role="note">
 <p><strong>Pourquoi un compte ?</strong></p>
