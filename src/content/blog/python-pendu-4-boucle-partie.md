@@ -18,37 +18,30 @@ categories:
   - "Pendu"
   - "Projet"
 faqSchema:
-  - question: "À qui s’adresse ce tutoriel ?"
-    answer: "Ce guide s’adresse aux débutants ou intermédiaires qui suivent Le pendu en Python (4/6) — boucle de partie et validation étape par étape sur Robot Éducatif."
-  - question: "Faut-il tout installer d’un coup ?"
-    answer: "Non : validez chaque étape avant de passer à la suite."
-  - question: "Où trouver de l’aide ?"
-    answer: "Relisez les leçons liées ci-dessous ou utilisez le formulaire en bas d’article."
+  - question: "Pourquoi while True avec break au pendu ?"
+    answer: "Chaque tour lit une lettre jusqu’à victoire ou vies épuisées ; break sort sans imbriquer plusieurs while."
+  - question: "Compter une lettre déjà essayée comme essai ?"
+    answer: "Non : demander_lettre_valide ne retourne qu’une lettre nouvelle ; seuls ces tours comptent comme coups."
+  - question: "Rejouer sans redémarrer Python ?"
+    answer: "Encapsulez la partie dans jouer_une_partie() et bouclez sur Rejouer ? (o/n) après break."
 ---
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p><strong>Le pendu en Python (4/6) — boucle de partie et validation</strong> — while True avec conditions de sortie ; redemander une lettre invalide ; rejouer une partie sans redémarrer le script.</p>
+<p>Chaque partie tourne dans un <strong>while True</strong> avec <strong>break</strong> sur victoire ou vies à zéro ; <code>demander_lettre_valide()</code> filtre saisies invalides et doublons avant mise à jour du masque.</p>
 </div><div class="ans-i"><img src="/images/illustrations/python-pendu-4-boucle-partie.webp" alt="Le pendu en Python (4/6) — boucle de partie et validation" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Points à vérifier avant de continuer</h2>
 <ul>
-<li>Relire les prérequis du tutoriel</li>
-<li>Tester sur une petite version avant le projet complet</li>
-<li>Garder une sauvegarde de vos fichiers</li>
+<li>Parties 1–3 du <a href="/programmation/pendu/">pendu</a> : masque, fichier de mots, affichage</li>
+<li>Vérifier que <code>demander_lettre_valide</code> ne retourne jamais une lettre déjà dans <code>essayees</code></li>
+<li>Tester <code>abc</code> et une lettre en double : le programme doit boucler sans crasher</li>
 </ul>
 </section>
 
-<article class="cmp-c">
-<div class="price">Prix du jour · relevé novembre 2026</div>
-<h3>Makeblock mBot</h3>
-<p><a href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener">mBot sur Amazon.fr</a> — robot programmable pour pratiquer entre les séances du tutoriel.</p>
-</article>
-
-
-> **Réponse directe (novembre 2026)** — Enferme chaque partie dans une boucle `while True` avec `break` sur victoire ou défaite, et fais tourner `demander_lettre_valide()` jusqu’à obtenir **une seule lettre alphabétique jamais essayée**.
+> **Réponse directe** — Enfermez chaque partie dans une boucle `while True` avec `break` sur victoire ou défaite, et faites tourner `demander_lettre_valide()` jusqu’à obtenir **une seule lettre alphabétique jamais essayée**.
 
 <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/programmation/pendu/">Série Le pendu</a> · Partie 4/6 — boucle de partie</nav>
 
@@ -99,14 +92,9 @@ Après `break`, demande `Rejouer ? (o/n)` : si oui, recharge un nouveau mot, ré
 2. Limite la **longueur** du mot secret entre 4 et 8 lettres en filtrant la liste chargée.
 3. Mode **difficile** : seulement **5** vies — paramètre `vies_initiales` passé à `jouer_une_partie`.
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Suivez les étapes dans l’ordre, testez chaque modification, puis explorez les liens ci-dessous pour aller plus loin sans vous disperser.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>La boucle interne sur la saisie évite les plantages ; le <code>break</code> sur victoire ou défaite structure toute la partie. Enchaînez sur la <a href="/python-pendu-5-victoire-defaite/">partie 5</a> pour afficher les messages finaux et le score.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list">
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">À qui s’adresse ce tutoriel ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ce guide s’adresse aux débutants ou intermédiaires qui suivent Le pendu en Python (4/6) — boucle de partie et validation étape par étape sur Robot Éducatif.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Faut-il tout installer d’un coup ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Non : validez chaque étape avant de passer à la suite.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Où trouver de l’aide ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Relisez les leçons liées ci-dessous ou utilisez le formulaire en bas d’article.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pourquoi while True avec break au pendu ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Chaque tour lit une lettre jusqu’à fin de partie ; <code>break</code> sort proprement sans plusieurs <code>while</code> imbriqués.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Compter une lettre déjà essayée comme essai ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Non : seules les lettres nouvelles retournées par <code>demander_lettre_valide</code> comptent comme coups.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Rejouer sans redémarrer Python ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Placez la partie dans <code>jouer_une_partie()</code> et bouclez sur <code>Rejouer ? (o/n)</code>.</p></div></details>
 </div></section>
-<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
-<h2 id="gt-readalso-boost" class="visually-hidden">Questions fréquentes</h2>
-<div class="ac-grid">
-<a href="/programmation/python/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Parcours Python</h3></a><a href="/programmation/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/domotique/debuter-domotique-par-ou-commencer/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Débuter la domotique</h3></a>
-</div>
-</section>
-<aside class="rx-follow"><h3>Restez sur le sujet</h3><p>Tutoriels robotique, Python et domotique sur Robot Éducatif.</p></aside>

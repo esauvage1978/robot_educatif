@@ -34,7 +34,7 @@ En Python, une **boucle `for`** ne parcourt pas magiquement une liste : elle int
 <p>Une boucle <code>for</code> consomme un <strong>itérateur</strong> ; <strong>yield</strong> fabrique des générateurs paresseux et <strong>itertools</strong> enchaîne les flux sans grosses listes.</p>
 </div><div class="ans-i"><img src="/images/illustrations/robot-programmable-python.webp" alt="Générateurs et itérateurs Python" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
-<section class="gt-points"><h2 id="gt-points-title">Les points à vérifier</h2><ul><li>StopIteration en fin de flux</li><li>Générateur à usage unique</li><li>itertools après tri pour groupby</li></ul></section>
+<section class="gt-points"><h2 id="gt-points-title">Les points à vérifier</h2><ul><li><strong>StopIteration</strong> : <code>next()</code> hors flux → exception normale en fin de parcours</li><li>Générateur <strong>à usage unique</strong> : une deuxième boucle <code>for</code> sur le même objet est vide</li><li><code>itertools.groupby</code> ne regroupe que les éléments <strong>adjacents</strong> — triez d’abord la clé</li><li><code>islice</code> lit les N premiers éléments sans matérialiser toute la séquence</li></ul></section>
 
 
 ## 1. Itérables, itérateurs et la méthode `__iter__`

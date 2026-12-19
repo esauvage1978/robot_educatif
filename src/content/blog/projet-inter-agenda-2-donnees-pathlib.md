@@ -18,35 +18,28 @@ categories:
   - "Projet"
   - "Intermédiaire"
 faqSchema:
-  - question: "À qui s’adresse ce tutoriel ?"
-    answer: "Ce guide s’adresse aux débutants ou intermédiaires qui suivent Projet Agenda CLI (2/6) — données, pathlib et JSON étape par étape sur Robot Éducatif."
-  - question: "Faut-il tout installer d’un coup ?"
-    answer: "Non : validez chaque étape avant de passer à la suite."
-  - question: "Où trouver de l’aide ?"
-    answer: "Relisez les leçons liées ci-dessous ou utilisez le formulaire en bas d’article."
+  - question: "Où stocker agenda.json sur Linux ou Windows ?"
+    answer: "Path.home() / .agenda / agenda.json — répertoire utilisateur, pas le dossier du dépôt."
+  - question: "Pourquoi une écriture atomique replace ?"
+    answer: "Si le script meurt pendant json.dump, le fichier original reste intact ; le tmp est renommé seulement à la fin."
+  - question: "ensure_ascii=False sert à quoi ?"
+    answer: "Les accents et titres français restent lisibles dans le JSON au lieu d’échappements \\uXXXX."
 ---
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p><strong>Projet Agenda CLI (2/6) — données, pathlib et JSON</strong> — Chemin du fichier agenda, pathlib.Path, lecture et écriture atomique, encodage UTF-8 ; 12 exercices.</p>
+<p>Le module <strong>storage</strong> centralise <code>Path.home() / ".agenda" / "agenda.json"</code>, lecture UTF-8 et <strong>écriture atomique</strong> (fichier temporaire puis <code>replace</code>).</p>
 </div><div class="ans-i"><img src="/images/illustrations/projet-inter-agenda-2-donnees-pathlib.webp" alt="Projet Agenda CLI (2/6) — données, pathlib et JSON" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Points à vérifier avant de continuer</h2>
 <ul>
-<li>Relire les prérequis du tutoriel</li>
-<li>Tester sur une petite version avant le projet complet</li>
-<li>Garder une sauvegarde de vos fichiers</li>
+<li><a href="/projet-inter-agenda-1-cahier-des-charges/">Partie 1</a> : structure <code>{"events": []}</code> figée</li>
+<li><code>mkdir(parents=True, exist_ok=True)</code> avant la première écriture</li>
+<li>Tester <code>load_events</code> sur fichier absent → liste vide, pas d’exception</li>
 </ul>
 </section>
-
-<article class="cmp-c">
-<div class="price">Prix du jour · relevé novembre 2026</div>
-<h3>Makeblock mBot</h3>
-<p><a href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener">mBot sur Amazon.fr</a> — robot programmable pour pratiquer entre les séances du tutoriel.</p>
-</article>
-
 
 <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/programmation/projet-python-intermediaire-agenda/">Projet Agenda CLI</a> · Partie 2/6 — données et pathlib</nav>
 
@@ -188,14 +181,9 @@ def data_path() -> Path:
 </div>
 </details>
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Suivez les étapes dans l’ordre, testez chaque modification, puis explorez les liens ci-dessous pour aller plus loin sans vous disperser.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Un <code>storage</code> isolé avec écriture atomique protège l’agenda d’un crash en pleine sauvegarde. Validez le round-trip load/save avant la <a href="/projet-inter-agenda-3-modele-poo/">partie 3 — POO</a>.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list">
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">À qui s’adresse ce tutoriel ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ce guide s’adresse aux débutants ou intermédiaires qui suivent Projet Agenda CLI (2/6) — données, pathlib et JSON étape par étape sur Robot Éducatif.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Faut-il tout installer d’un coup ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Non : validez chaque étape avant de passer à la suite.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Où trouver de l’aide ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Relisez les leçons liées ci-dessous ou utilisez le formulaire en bas d’article.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Où stocker agenda.json ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><code>Path.home() / ".agenda" / "agenda.json"</code> — hors du dépôt Git.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pourquoi une écriture atomique ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Écrire dans un tmp puis <code>replace</code> évite un JSON tronqué si le processus s’arrête.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">ensure_ascii=False ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Conserve les accents lisibles dans le fichier pour édition manuelle.</p></div></details>
 </div></section>
-<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
-<h2 id="gt-readalso-boost" class="visually-hidden">Questions fréquentes</h2>
-<div class="ac-grid">
-<a href="/programmation/python/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Parcours Python</h3></a><a href="/programmation/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/domotique/debuter-domotique-par-ou-commencer/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Débuter la domotique</h3></a>
-</div>
-</section>
-<aside class="rx-follow"><h3>Restez sur le sujet</h3><p>Tutoriels robotique, Python et domotique sur Robot Éducatif.</p></aside>

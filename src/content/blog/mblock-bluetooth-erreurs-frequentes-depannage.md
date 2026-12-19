@@ -110,11 +110,9 @@ Le **Bluetooth** entre **mBlock** et un robot (**mBot**, **mBot2**, **Codey Rock
 
 La version **navigateur** de mBlock peut se heurter à des **limitations Bluetooth** selon le navigateur — voir [quel logiciel mBlock choisir](/logiciel-mblock-makeblock-mbot-quel-choisir/).
 
-## Liens Amazon (affiliation)
+## Kit concerné
 
-- [mBot Makeblock](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21) — 89,99 € sur Amazon.fr le 9 novembre 2026. Le dépannage ci-dessus se fait d'abord avec le câble USB déjà fourni dans le kit.
-
-*Partenaire Amazon — commission possible sur achats éligibles.*
+- <a href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener">Makeblock mBot sur Amazon.fr</a> — le dépannage ci-dessus utilise le **câble USB** fourni dans le kit avant toute tentative Bluetooth.
 
 ---
 

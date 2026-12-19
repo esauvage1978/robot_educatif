@@ -21,7 +21,7 @@ relatedLinks:
     href: "/meilleur-robot-programmable-enfant-2026/"
 ---
 
-L’âge **indiqué sur une boîte** n’est qu’un **filtre grossier** : ce qui compte, c’est la **motivation**, la capacité à **tenir une consigne**, la **frustration** face à l’échec — et la **disponibilité d’un adulte** pour les premiers pas logiciels (installation, mots de passe, sauvegarde).
+L’âge sur la boîte est un filtre marketing : regardez plutôt si l’enfant **tient 20–40 minutes** sur un bug, **explique** ce que le programme devrait faire, et si un adulte peut **installer mBlock ou Scratch** (mots de passe, sauvegarde projet).
 
 <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/categorie/guide/">Guides pratiques</a></nav>
 

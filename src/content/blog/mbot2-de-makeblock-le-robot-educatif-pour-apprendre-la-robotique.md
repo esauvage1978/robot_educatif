@@ -38,9 +38,9 @@ faqSchema:
 <figure class="gt-answer__media"><img src="/images/products/mbot2.webp" alt="Makeblock mBot2, robot éducatif avec écran CyberPi" width="960" height="540" loading="lazy" decoding="async" /></figure>
 </section>
 
-<p>Le mBot2 de <a href="/marque-makeblock/">Makeblock</a> est le robot à écran de la gamme, au-dessus du mBot. La fiche Amazon.fr du <strong>10 novembre 2026, 06:14</strong>, le décrit comme compatible Scratch et Python, avec Wi-Fi, pour les <strong>10 ans et plus</strong>. Cette page synthétise nos comparatifs : ce n'est pas un essai terrain en classe unique.</p>
+<p>Cette fiche synthétise nos <a href="/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/">comparatifs mBot / mBot2</a> : carte <strong>CyberPi</strong> (écran, Wi-Fi), programmation blocs puis <strong>Python</strong> dans mBlock, âge indicatif <strong>10 ans+</strong> sur la fiche revendeur.</p>
 
-<p><a href="/go/az-fr-1aa86e758c/" class="btn btn-action" rel="sponsored nofollow noopener" target="_blank">Consulter le prix du mBot2</a> (lien affilié — vérifier la fiche avant achat).</p>
+<p><a href="/go/az-fr-1aa86e758c/" class="btn btn-action" rel="sponsored nofollow noopener" target="_blank">Consulter le prix du mBot2</a> — vérifiez la fiche avant achat.</p>
 
 <h2 id="prix-releve">Prix relevé et où acheter</h2>
 

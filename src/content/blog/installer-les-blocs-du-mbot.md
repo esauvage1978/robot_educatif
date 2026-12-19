@@ -25,7 +25,7 @@ faqSchema:
   - question: "Tablette ?"
     answer: "App mBlock mobile — libellés différents."
 ---
-<nav class="breadcrumb"
+<nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/categorie/mbot/">Articles mBot</a></nav>
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
@@ -43,17 +43,13 @@ faqSchema:
 </ul>
 </section>
 
- aria-label="Fil d'Ariane"><a href="/categorie/mbot/">Articles mBot</a></nav>
-
-Pour programmer le [robot éducatif mBot](/go/az-fr-4f2f870ac3/) dans **mBlock 5**, il faut d’abord **charger les blocs spécifiques** au mBot : ce sont les blocs **orange** (moteurs, capteurs, buzzer, LED…). Sans cette étape, vous ne verrez que les blocs Scratch « classiques » et pas les commandes pour le robot.
-
-Cette procédure est rapide : elle consiste à **déclarer le mBot comme appareil** dans la bibliothèque Makeblock, puis à valider. L’interface mBlock peut varier légèrement selon la version (5.x, langue, thème), mais le principe reste le même.
+Pour programmer le [robot éducatif mBot](/go/az-fr-4f2f870ac3/) dans **mBlock 5**, chargez d’abord les blocs **orange** (moteurs, capteurs, buzzer, LED). Sans appareil déclaré, seule la palette Scratch standard est visible.
 
 ## Prérequis
 
 - **mBlock 5** installé sur l’ordinateur. Si besoin, suivez [Installer mBlock 5 sous Windows 10](/installer-mblock-5-sous-windows-10/).
 - Une idée de l’interface mBlock : [Premier pas avec mBlock 5](/premier-pas-avec-mblock-5/).
-- Le **câble USB** (ou le dongle Bluetooth) si vous branchez le mBot plus tard ; pour **ajouter seulement les blocs**, la connexion du robot n’est pas toujours nécessaire — l’important est de sélectionner le bon **modèle d’appareil** dans la liste.
+- Pour **ajouter les blocs**, le robot peut rester éteint : seul le bon **modèle** (mBot ou mBot2) compte dans la bibliothèque d’appareils.
 
 ## 1. Ouvrir la zone « Appareils »
 
