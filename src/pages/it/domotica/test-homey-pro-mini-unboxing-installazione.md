@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "Test Homey Pro mini: unboxing e installazione (parte 1)"
 description: "Homey Pro mini provato da noi: contenuto scatola, connettività, Ethernet e installazione passo passo nell’app. Pronto in circa 15 minuti."
-updated: "19 dicembre 2026"
+updated: "24 ottobre 2026"
 ---
 
 *Test iniziato il 23 ottobre 2026.*
@@ -24,9 +24,9 @@ Il **Homey Pro mini** di Athom è la versione compatta del Homey Pro: « cervell
 <h2 id="gt-points-title" class="gt-h2">Cosa controllare prima dell'acquisto</h2>
 <p class="gt-section-intro">Prima di acquistare o collegare, vale questi tre controlli.</p>
 <div class="gt-points__grid">
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">RJ45</h3><p class="gt-point__text">Il mini ha già Ethernet — non serve l’adattatore USB‑C del Pro grande.</p></div>
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Placement</h3><p class="gt-point__text">Lasciate spazio vicino al router o allo switch.</p></div>
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Protocols</h3><p class="gt-point__text">Verificate che i dispositivi da associare siano compatibili Zigbee/Matter/Thread.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">RJ45</h3><p class="gt-point__text">Il mini ha già Ethernet integrato — non serve l’adattatore USB‑C del Homey Pro grande.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Posizionamento</h3><p class="gt-point__text">Lasciate spazio vicino al router o allo switch di rete.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Protocolli</h3><p class="gt-point__text">Verificate che i dispositivi che volete associare siano Zigbee, Matter o Thread.</p></div>
 </div>
 </section>
 
@@ -37,7 +37,7 @@ Il **Homey Pro mini** di Athom è la versione compatta del Homey Pro: « cervell
 <div><h3 class="pname">Homey Pro mini</h3></div>
 <div class="cmp-body">
 <a href="/go/az-it-66f15db8e8/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/domotique/homey/homey-pro-mini-boite-v2.webp" alt="Homey Pro mini" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Compact</li><li>Câble Ethernet inclus</li><li>Mêmes radios que la gamme Pro</li></ul><p><strong>−</strong></p><ul><li>Moins de marge CPU</li><li>Pas pour les très grosses maisons</li></ul><p><strong>Svantaggio principale:</strong> Less headroom than the large Pro in very big installs.</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Compatto</li><li>Cavo Ethernet in scatola</li><li>Stesse radio della gamma Pro</li></ul><p><strong>−</strong></p><ul><li>Meno margine CPU</li><li>Non per case enormi</li></ul><p><strong>Svantaggio principale:</strong> Meno respiro del Pro grande su installazioni molto estese.</p></div>
 </div>
 <div class="cmp-foot"><span class="when">Verificato il 7 novembre 2026</span><a class="cta v" href="/go/az-it-66f15db8e8/" rel="sponsored nofollow noopener" target="_blank">Vedi su Amazon</a> </div>
 </article></div></div>
@@ -114,22 +114,22 @@ Intanto: [domotica per principianti](/it/domotica/come-iniziare/).
 [Tutte le guide](/it/domotica/)
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
-<div class="rx"><article class="cmp-c v"><div class="feat"><p>Quick, straightforward setup: the mini is ready, with free Ethernet in the box.</p></div></article></div>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Setup rapido e guidato: il mini è pronto in circa 15 minuti, con Ethernet già in scatola.</p></div></article></div>
 </section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2>
 <div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Does the USB Ethernet dongle work on the mini?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>No — the mini has RJ45 and a flat cable in the box.</p></div>
+<summary><span class="gt-fold__label">Serve il dongle Ethernet USB sul mini?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>No — il mini ha RJ45 e cavo piatto inclusi.</p></div>
 </details>
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Ethernet or Wi‑Fi?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Both; we kept the cable for stability.</p></div>
+<summary><span class="gt-fold__label">Ethernet o Wi‑Fi?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Entrambi; nel test abbiamo tenuto il cavo per stabilità.</p></div>
 </details>
 <details class="gt-fold gt-fold--faq">
 <summary><span class="gt-fold__label">Quando associare i dispositivi?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>After the “All set” screen — the series continues with Matter/Zigbee pairing.</p></div>
+<div class="gt-fold__answer"><p>Dopo la schermata « Tutto pronto! » — la serie continua con Matter e Zigbee.</p></div>
 </details>
 </div>
 </section>

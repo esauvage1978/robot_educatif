@@ -84,7 +84,7 @@ faqSchema:
 <td data-label=""><a href="https://www.amazon.it/dp/B0CDCLMC6W?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Vedi offerta →</a></td>
 </tr>
 </tbody></table></div>
-<p class="re-dom-gear-note">Verify price and stock · affiliate links.</p>
+<p class="re-dom-gear-note">Verificate prezzo e disponibilità il giorno dell’acquisto · link di affiliazione (`/go/`).</p>
 </section>
 
 *Disponibile anche in [francese](/domotique/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027/).*
@@ -110,7 +110,7 @@ faqSchema:
 2. **Apple e Google:** Matter over Thread + border router.
 3. **Prima di ogni acquisto:** <a href="/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/">matrice di compatibilità Home Assistant / Homey / Zigbee / Matter</a>.
 
-Altro: <a href="/it/domotica/miglior-dongle-zigbee-home-assistant/">dongle Zigbee</a> · <a href="/it/domotica/matter-1-6-novita-nfc-smart-home/">Matter 1.6</a> · <a href="/it/domotica/">Guide</a>
+Altro: <a href="/it/domotica/miglior-chiavetta-zigbee-home-assistant/">dongle Zigbee</a> · <a href="/it/domotica/matter-1-6-novita-nfc-smart-home/">Matter 1.6</a> · <a href="/it/domotica/">Guide</a>
 
 <div class="tableau empile">
 <table>

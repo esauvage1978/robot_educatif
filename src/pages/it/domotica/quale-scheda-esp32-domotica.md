@@ -20,7 +20,7 @@ updated: "19 dicembre 2026"
 </section>
 <section class="gt-points"><h2 id="points">Punti chiave</h2><ul><li><strong>Cinque SoC</strong> nella tabella.</li><li><strong>GPIO e USB</strong> a seconda del chip.</li><li><strong>Supporto ESPHome</strong>.</li><li><strong>Logica 3,3 V</strong> sulle GPIO.</li></ul></section>
 
-<nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/it/domotica/">Domotica</a> · Scheda ESP32</nav>
+<nav class="breadcrumb" aria-label="Percorso"><a href="/it/domotica/">Domotica</a> · Scheda ESP32</nav>
 
 > **Risposta diretta (novembre 2026)** — Per la maggior parte dei progetti [ESPHome](https://esphome.io/) in Home Assistant, partite da una **DevKit ESP32 classica** (Wi‑Fi + Bluetooth, documentazione ampia). Passate a **ESP32-S3** per telecamera o più GPIO, a **ESP32-C6** se volete **Thread/Zigbee** oltre al Wi‑Fi.
 
@@ -111,7 +111,7 @@ Il **C6** unisce **Wi‑Fi 6**, BLE 5 e radio **IEEE 802.15.4** (Thread e Zigbee
 ## Consigli d’acquisto in Italia
 
 - **DevKit** invece del modulo nudo: USB, regolatore e reset già presenti.
-- **Connettore** USB-C o micro-USB; chip USB-seriale se la puce non ha USB nativo.
+- **Connettore** USB-C o micro-USB; adattatore USB‑seriale se il chip non ha USB nativo.
 - **Flash**: 4 MB bastano per ESPHome; 8 MB+ e PSRAM per telecamera.
 - **Alimentazione**: 5 V via USB; per uso fisso, alimentatore di qualità.
 
@@ -119,7 +119,7 @@ Il **C6** unisce **Wi‑Fi 6**, BLE 5 e radio **IEEE 802.15.4** (Thread e Zigbee
 
 Scheda scelta? Seguite il [tutorial ESPHome temperatura](/it/domotica/esp32-esphome-sensore-temperatura/) e un’idea tra i [progetti ESP32](/it/domotica/progetti-esp32-domotica/). Confronto hub: [Home Assistant Green vs Raspberry Pi 5](/it/domotica/home-assistant-green-vs-raspberry-pi-5/).
 
-## FAQ
+## Domande frequenti
 
 - **ESPHome o firmware custom?** ESPHome per sensori e relè in pochi minuti; Arduino/PlatformIO se volete C++ su misura.
 - **Serve il neutro in scatola?** Questa pagina parla solo della **scheda**; per relè dietro interruttore vedete [Shelly Gen4](/it/shelly-gen4-quale-modulo-scegliere/).
@@ -128,5 +128,4 @@ Scheda scelta? Seguite il [tutorial ESPHome temperatura](/it/domotica/esp32-esph
 [Tutte le guide domotica](/it/domotica/). Abbiamo anche pubblicato l’[unboxing del kit ElectroHobby.es](/it/domotica/unboxing-kit-electrohobby-esp32/) (prodotto offerto dal marchio): 2 ESP32 DevKit, un ESP32-C3 Super Mini e sensori, per i progetti in arrivo.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Una DevKit ben documentata prima del primo sensore o esperimento Thread.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Prima scheda?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESP32 DevKit classica — più guide.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Thread?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESP32-C6 o H2 con 802.15.4.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Telecamera?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESP32-S3 con PSRAM.</p></div></details></div></section>
-<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
 

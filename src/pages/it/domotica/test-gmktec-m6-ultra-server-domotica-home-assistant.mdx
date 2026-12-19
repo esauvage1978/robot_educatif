@@ -6,11 +6,11 @@ updated: "19 dicembre 2026"
 heroImage: "/images/domotique/gmktec/gmktec-m6-ultra-en-marche.webp"
 faqSchema:
   - question: "A chi è rivolto questo tutorial?"
-    answer: "A principianti e livelli intermedi che seguono GMKtec M6 Ultra come server di domotica: Home Assistant, Homey e assistente vocale locale passo passo su Robot Éducatif."
+    answer: "A chi vuole usare un mini‑PC GMKtec M6 Ultra come server domotico: Home Assistant in VM, lettura locale del Homey Pro e assistente vocale Whisper + Piper."
   - question: "Installare tutto in una volta?"
     answer: "No — convalida ogni passaggio prima di andare avanti."
   - question: "Dove chiedere aiuto?"
-    answer: "Leggi le lezioni collegate sotto o il modulo in fondo all’articolo."
+    answer: "Guide collegate in fondo all’articolo e community Home Assistant / Homey per VM e API."
 ---
 
 export const Photo = ({src, alt, caption, portrait}) => (
@@ -30,9 +30,9 @@ export const Photo = ({src, alt, caption, portrait}) => (
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Punti da verificare prima di continuare</h2>
 <ul>
-<li>Rileggere i prerequisiti del tutorial</li>
-<li>Provare una versione minima prima del progetto completo</li>
-<li>Tenere una copia di backup dei file</li>
+<li>Verificare che il Pi/router non condivida la stessa presa senza UPS</li>
+<li>Installare Home Assistant in VM prima di collegare l’API Homey</li>
+<li>Annotare latenze voce e carico CPU dopo ogni modifica</li>
 </ul>
 </section>
 
@@ -41,7 +41,7 @@ export const Photo = ({src, alt, caption, portrait}) => (
 
 <div class="shelly-encart" style="margin-bottom:1.25rem;">
 <p><strong>Prodotto ricevuto gratuitamente per questa prova</strong></p>
-<p>GMKtec mi ha offerto questo mini-PC perché lo provassi a casa. Resto libero di scrivere ciò che ho constatato, e le misure sono mie. I link Amazon di questa pagina sono link di affiliazione: un acquisto può far percepire una commissione a Robot Éducatif, senza costi aggiuntivi per voi. In qualità di Affiliato Amazon, ricevo un guadagno dagli acquisti idonei.</p>
+<p>GMKtec mi ha offerto questo mini-PC perché lo provassi a casa. Resto libero di scrivere ciò che ho constatato, e le misure sono mie. I link Amazon di questa pagina sono link di affiliazione: un acquisto idoneo può generare una piccola commissione per il sito, senza costi aggiuntivi per voi. In qualità di Affiliato Amazon, ricevo un guadagno dagli acquisti idonei.</p>
 </div>
 
 *Prove svolte dal 22 al 25 novembre 2026.*
@@ -201,7 +201,7 @@ Per approfondire: [installare Home Assistant su Raspberry Pi 5](/it/domotica/ins
 <div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq">
 <summary><span class="gt-fold__label">A chi è rivolto questo tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>A principianti e livelli intermedi che seguono GMKtec M6 Ultra come server di domotica: Home Assistant, Homey e assistente vocale locale passo passo su Robot Éducatif.</p></div>
+<div class="gt-fold__answer"><p>A chi ha già una rete domestica stabile e vuole centralizzare Home Assistant, Homey e voce locale su un unico mini‑PC sempre acceso.</p></div>
 </details>
 <details class="gt-fold gt-fold--faq">
 <summary><span class="gt-fold__label">Installare tutto in una volta?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
@@ -215,9 +215,8 @@ Per approfondire: [installare Home Assistant su Raspberry Pi 5](/it/domotica/ins
 </section>
 
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
-<h2 id="gt-readalso-boost" class="visually-hidden">Domande frequenti</h2>
+<h2 id="gt-readalso-boost" class="gt-h2">Da leggere anche</h2>
 <div class="ac-grid">
-<a href="/it/corso-python/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Corso Python</h3></a><a href="/it/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/it/domotica/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Domotica</h3></a>
+<a href="/it/domotica/home-assistant-green-vs-raspberry-pi-5/"><img src="/images/models/home-assistant-green.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Home Assistant Green vs Pi 5</h3></a><a href="/it/domotica/test-homey-pro-unboxing-installazione/"><img src="/images/models/homey-pro-2026.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Prova Homey Pro</h3></a><a href="/it/domotica/agente-ia-homey-chiave-api-advanced-flow/"><img src="/images/domotique/homey-agent-ia/conversation-agent-ia-homey.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Agente IA e Advanced Flow Homey</h3></a>
 </div>
 </section>
-<aside class="rx-follow"><h3>Resta in tema</h3><p>Tutorial robotica, Python e domotica su Robot Éducatif.</p></aside>

@@ -185,7 +185,7 @@ Il pacco è stato **offerto da** <a href="https://www.electrohobby.es/" rel="spo
 
 Se cercate una scheda equivalente, sul sito esiste già una ricerca affiliata, senza un prezzo indicato qui: <a href="/go/az-it-95064ed9fa/" rel="sponsored nofollow noopener">ESP32 DevKit su Amazon.it</a> <small>(link affiliato)</small>. Controllate sempre la scheda del venditore (numero di pin, USB-C o micro-USB, memoria flash) prima di ordinare.
 
-## FAQ
+## Domande frequenti
 
 ### Come si alimentano le schede ESP32?
 

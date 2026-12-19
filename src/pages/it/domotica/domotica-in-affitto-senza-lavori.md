@@ -15,7 +15,7 @@ faqSchema:
     answer: "Iniziate con Zigbee su una box esistente o un Raspberry Pi 4 usato; il confronto Green vs Pi 5 aiuta sul budget."
 ---
 
-Essere in affitto non vi impedisce di avere una casa connessa. Regola pratica: **tutto ciò che si inserisce nella presa, si incolla o si avvita su un attacco esistente** si può montare e portare via. Ciò che tocca il quadro elettrico, gli interruttori incassati o la caldaia richiede l’ok del proprietario e, spesso, un elettricista abilitato (in Italia, lavori sull’impianto fissato vanno valutati con attenzione).
+Essere inquilini non vi impedisce di avere una casa connessa. Regola pratica: **tutto ciò che si inserisce nella presa, si incolla o si avvita su un attacco esistente** si può montare e portare via al cambio appartamento. Ciò che tocca il quadro elettrico, gli interruttori incassati o la caldaia richiede l’ok del proprietario e, spesso, un elettricista abilitato (in Italia, lavori sull’impianto fissato vanno valutati con attenzione).
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">

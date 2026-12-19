@@ -249,7 +249,7 @@ Il servizio `modemmanager` può intercettare la USB — disinstallarlo (doc ZHA)
 </table>
 </div>
 
-## FAQ
+## Domande frequenti
 
 **ZHA e Zigbee2MQTT insieme?**  
 Non sulla stessa chiavetta. Servirebbero due coordinatori = due reti separate — raro e scomodo in casa.

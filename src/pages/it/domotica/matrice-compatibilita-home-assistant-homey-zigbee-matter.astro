@@ -3,8 +3,6 @@ import DomotiqueToolLayout from '../../../layouts/DomotiqueToolLayout.astro';
 import CompatMatrixContent from '../../../components/domotique-pages/CompatMatrixContent.astro';
 import { COMPAT_PAGE_META, COMPAT_FAQ } from '../../../data/smartHomeCompat.mjs';
 import { withBase } from '../../../lib/siteUrl';
-import FollowBlock from '../../../components/FollowBlock.astro';
-
 const lang = 'it';
 const meta = COMPAT_PAGE_META[lang];
 const pubDate = new Date('2026-10-24T00:00:00Z');
@@ -66,7 +64,7 @@ const faqSchema = [...COMPAT_FAQ[lang], faqThird];
 		</p>
 	</section>
 	<section class="gt-faq">
-		<h2 id="gt-faq-title">FAQ</h2>
+		<h2 id="gt-faq-title">Domande frequenti</h2>
 		{faqSchema.map((item) => (
 			<details class="gt-fold gt-fold--faq">
 				<summary>{item.question}</summary>
@@ -84,7 +82,7 @@ const faqSchema = [...COMPAT_FAQ[lang], faqThird];
 				</a>
 			</li>
 			<li>
-				<a class="gt-readalso__card" href={withBase('/it/domotica/miglior-dongle-zigbee-home-assistant/')}>
+				<a class="gt-readalso__card" href={withBase('/it/domotica/miglior-chiavetta-zigbee-home-assistant/')}>
 					<img src={withBase('/images/products/sonoff-zbdongle-e.webp')} alt="" width="640" height="360" loading="lazy" decoding="async" />
 					<h3>Miglior dongle Zigbee</h3>
 				</a>
@@ -97,7 +95,4 @@ const faqSchema = [...COMPAT_FAQ[lang], faqThird];
 			</li>
 		</ul>
 	</section>
-	<aside class="rx-follow">
-		<FollowBlock lang="it" />
-	</aside>
 </DomotiqueToolLayout>

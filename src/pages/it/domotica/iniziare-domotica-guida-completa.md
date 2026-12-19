@@ -16,7 +16,7 @@ faqSchema:
 
 Vorreste che la casa si occupasse di piccole cose al posto vostro: abbassare il riscaldamento quando una finestra resta aperta, accendere il corridoio di notte, avvisarvi quando si apre la porta. È esattamente ciò che fa la domotica: oggetti connessi che reagiscono da soli, secondo regole che scegliete voi.
 
-Questa guida vi accompagna passo dopo passo. Alla fine saprete da cosa cominciare, cosa comprare per primo (e cosa lasciare sullo scaffale) e come creare la vostra prima regola automatica. Non serve conoscere il vocabolario: ogni parola tecnica è spiegata appena compare.
+Questa guida vi accompagna passo dopo passo. Alla fine saprete da cosa cominciare, cosa comprare per primo (e cosa lasciare sullo scaffale) e come creare la vostra prima regola automatica in locale. Non serve conoscere il vocabolario: ogni parola tecnica è spiegata appena compare o rimanda al [glossario](/it/domotica/glossario-domotica/).
 
 ![Una mano che tiene uno smartphone con l'app di una serratura smart montata su una porta bianca](/images/debutant/living-room-tech.webp)
 

@@ -36,9 +36,9 @@ Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — c
 </section>
 
 <article class="cmp-c">
-<div class="price">Check today's price · updated 2026 · /go/</div>
+<div class="price">Prezzo del giorno · aggiornato 2026 · /go/</div>
 <h3>SONOFF ZBDongle-E</h3>
-<p><a href="/go/az-it-93c0ac1f3b/" rel="sponsored nofollow noopener">ZBDongle-E su Amazon.it</a> — Zigbee coordinator for Home Assistant.</p>
+<p><a href="/go/az-it-93c0ac1f3b/" rel="sponsored nofollow noopener">ZBDongle-E su Amazon.it</a> — Coordinatore Zigbee per Home Assistant.</p>
 </article>
 
 
@@ -130,19 +130,18 @@ Cominciate dalla documentazione ufficiale di Home Assistant, Homey o Jeedom, poi
 
 *Autore: Emmanuel Sauvage.*
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Seguite i passaggi in ordine, testate ogni modifica e usate i link qui sotto per andare avanti.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Partite da un obiettivo chiaro, un solo box e dispositivi che funzionano in locale quando potete: queste risposte vi evitano gli acquisti a casaccio e le dipendenze dal cloud prima ancora di avere una regola utile.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list">
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">A chi serve questo tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>A chi segue Errori dei principianti in domotica (FAQ) passo dopo passo su Robot Éducatif.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Installare tutto insieme?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No: verificate ogni passaggio prima di andare avanti.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Dove chiedere aiuto?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Leggete i link correlati o usate il modulo in fondo alla pagina.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Serve saper programmare per iniziare?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No: Home Assistant e Homey permettono automazioni visive; YAML e ESPHome arrivano dopo, se vi interessano.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Meglio comprare tutto in una volta?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — provate una presa o un sensore, poi aggiungete il box e le regole quando capite cosa volete dalla casa.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Dove approfondire dopo questa FAQ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><a href="/it/domotica/come-iniziare/">Percorso breve</a>, <a href="/it/domotica/glossario-domotica/">glossario</a> e <a href="/it/domotica/codici-errore-risoluzione-zigbee-home-assistant-shelly/">risoluzione problemi Zigbee/HA</a>.</p></div></details>
 </div></section>
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
-<h2 id="gt-readalso-boost" class="visually-hidden">Domande frequenti</h2>
+<h2 id="gt-readalso-boost" class="visually-hidden">Da leggere anche</h2>
 <div class="ac-grid">
 <a href="/it/domotica/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Domotica</h3></a>
 <a href="/it/domotica/glossario-domotica/"><img src="/images/products/sonoff-zbdongle-e.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Glossario</h3></a>
 <a href="/it/domotica/"><img src="/images/products/tapo-p110.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Iniziare</h3></a>
 </div>
 </section>
-<aside class="rx-follow"><h3>Resta sul tema</h3><p>Tutorial di robotica educativa, Python e domotica su Robot Éducatif.</p></aside>
 

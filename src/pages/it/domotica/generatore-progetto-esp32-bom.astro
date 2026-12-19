@@ -1,5 +1,32 @@
 ---
-import Esp32ProjectBomToolPage from '../../../components/domotique-pages/Esp32ProjectBomToolPage.astro';
+import DomotiqueToolLayout from '../../../layouts/DomotiqueToolLayout.astro';
+import Esp32ProjectBomGeneratorContent from '../../../components/domotique-pages/Esp32ProjectBomGeneratorContent.astro';
+import { ESP32_BOM_PATHS, ESP32_BOM_PAGE, faqSchemaItems } from '../../../data/esp32ProjectGenerator.mjs';
+
+const lang = 'it';
+const hubLabel = 'Domotica';
+const articlePath = ESP32_BOM_PATHS[lang];
+const meta = ESP32_BOM_PAGE[lang] ?? ESP32_BOM_PAGE.fr;
+const pubDate = new Date('2026-12-19T00:00:00Z');
+const updatedDate = new Date('2026-12-19T12:00:00+01:00');
+const faqSchema = faqSchemaItems(lang);
 ---
 
-<Esp32ProjectBomToolPage lang="it" hubLabel="Domotica" />
+<DomotiqueToolLayout
+	title={meta.title}
+	description={meta.description}
+	{lang}
+	{pubDate}
+	{updatedDate}
+	{articlePath}
+	{hubLabel}
+	guideTemplateStyle={true}
+	image="/images/products/esp32-c6-devkitc.webp"
+	faqSchema={faqSchema}
+>
+	<p class="gt-section-intro">
+		Scegliete il progetto, la scheda e l’hub: il generatore aggiorna cablaggio GPIO, bozza YAML ESPHome e lista componenti con link
+		verificati. Utile prima di ordinare su Amazon o di flashare la prima DevKit.
+	</p>
+	<Esp32ProjectBomGeneratorContent {lang} />
+</DomotiqueToolLayout>

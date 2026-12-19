@@ -18,12 +18,12 @@ Link affiliati. Prezzi verificati il **19 dicembre 2026** — controllare la sch
 
 *Versione [francese](/domotique/maison-connectee-2027-comparatif-home-assistant-homey-jeedom-alexa/).*
 
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/it/domotica/">Domotica</a> · Confronto 2027</nav>
+<nav class="breadcrumb" aria-label="Percorso"><a href="/it/domotica/">Domotica</a> · Confronto 2027</nav>
 
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="cat-answer">La risposta in 30 secondi</h2>
-<p><strong>Home Assistant</strong> per il massimo controllo locale. <strong>Homey Pro</strong> per Flow visivi e radio integrate. <strong>Jeedom</strong> per l’ecosistema plugin FR. <strong>Alexa/Google</strong> solo come strato vocale. Controllate la <a href="/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/">matrice di compatibilità</a> prima dell’acquisto.</p>
+<p><strong>Home Assistant</strong> per il massimo controllo locale. <strong>Homey Pro</strong> per Flow visivi e radio integrate. <strong>Jeedom</strong> per chi preferisce l’ecosistema di plugin in francese. <strong>Alexa/Google</strong> solo come strato vocale. Controllate la <a href="/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/">matrice di compatibilità</a> prima dell’acquisto.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/products/home-assistant-green.webp" alt="Home Assistant Green" width="1200" height="800" loading="eager" decoding="async" /></figure>
 </section>

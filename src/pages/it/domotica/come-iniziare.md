@@ -126,7 +126,7 @@ Una casa smart non deve per forza cominciare con una grande centralina e un fine
 
 **Prossima lettura:** [Prese smart per l'Italia](/it/domotica/prese-smart/), [domotica in affitto](/it/domotica/domotica-affitto-senza-lavori/) e [protocolli Zigbee / Matter](/it/domotica/protocolli-domotica-zigbee-wifi-thread-matter/).
 
-## FAQ {#faq}
+## Domande frequenti {#faq}
 
 ### Serve un permesso in affitto?
 
@@ -143,5 +143,4 @@ DevKitC classico per ESPHome — vedi [quale scheda ESP32](/it/domotica/quale-sc
 [Tutte le guide alla domotica](/it/domotica/)
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Una presa smart e un’automazione battono dieci scatole mai configurate.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Hub subito?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Opzionale — il Wi-Fi parte con l’app del produttore.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Chiavetta Zigbee?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Quando aggiungete sensori a batteria o controllo locale.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Home Assistant?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ottimo per controllo locale — Green o Raspberry Pi 5.</p></div></details></div></section>
-<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
 

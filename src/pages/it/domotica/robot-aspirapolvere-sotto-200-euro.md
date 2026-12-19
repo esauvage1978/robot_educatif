@@ -16,7 +16,7 @@ faqSchema:
 
 Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
 
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/it/domotica/">Domotica</a> · Robot sotto 200 €</nav>
+<nav class="breadcrumb" aria-label="Percorso"><a href="/it/domotica/">Domotica</a> · Robot sotto 200 €</nav>
 
 *Versione francese: [robot aspirateur à moins de 200 €](/domotique/robot-aspirateur-moins-de-200-euros/).*
 

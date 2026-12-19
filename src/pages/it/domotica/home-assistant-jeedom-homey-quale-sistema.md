@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/ItPost.astro
 title: "Home Assistant, Jeedom, Homey o box commerciali: quale «cervello» per la domotica?"
-description: "Home Assistant, Jeedom, Homey Pro, Google Home, Alexa o Apple Casa: locale o cloud, protocolli, difficoltà e profilo. Tabella comparativa e FAQ per chi inizia."
+description: "Home Assistant, Jeedom, Homey Pro, Google Home, Alexa o Apple Casa: locale o cloud, protocolli, difficoltà e profilo. Tabella comparativa e domande frequenti per chi inizia."
 updated: "19 dicembre 2026"
 heroImage: "/images/models/home-assistant-green.webp"
 faqSchema:
