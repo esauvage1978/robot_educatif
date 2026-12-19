@@ -3,7 +3,7 @@
  * Duplique les pages FR (racine du dist) vers /fr-ca/ — contenu FR réutilisé, marché Amazon.ca.
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
-import { dirname, join, relative } from 'node:path';
+import { dirname, join, relative, resolve } from 'node:path';
 import {
 	buildSearchAsinIndex,
 	isGenericPythonBookQuery,
@@ -63,6 +63,44 @@ function readdirSafe(dir) {
 	} catch {
 		return [];
 	}
+}
+
+const ASSET_PREFIX = /^(?:(?:\.\.\/)+|\.\/)((?:images|_astro|fonts|capture|programmes)\/.*)$/;
+
+/** Préfixe relatif depuis dist/ vers la racine (ex. fr-ca/foo/ → ../../). */
+export function relBaseFromDistHtml(distRoot, htmlFile) {
+	const rel = relative(distRoot, htmlFile).replace(/\\/g, '/');
+	const dir = dirname(rel);
+	const depth = dir === '.' ? 0 : dir.split('/').filter(Boolean).length;
+	return depth === 0 ? './' : '../'.repeat(depth);
+}
+
+export function normalizeFrCaAssetUrl(url, relBase) {
+	const m = String(url).match(ASSET_PREFIX);
+	if (!m) return url;
+	return `${relBase}${m[1]}`;
+}
+
+/** Réécrit images/_astro/fonts vers le bon nombre de ../ depuis dist/fr-ca/… */
+export function normalizeFrCaAssetPaths(html, relBase) {
+	let out = html.replace(
+		/(["'(])((?:\.\.\/)+|\.\/)((?:images|_astro|fonts|capture|programmes)\/[^"'()]*)/g,
+		(full, q, _rel, assetPath) => `${q}${relBase}${assetPath}`,
+	);
+	out = out.replace(/\b(srcset|imagesrcset)=["']([^"']+)["']/gi, (full, attr, value) => {
+		const next = value
+			.split(',')
+			.map((part) => {
+				const t = part.trim();
+				const sp = t.lastIndexOf(' ');
+				const url = sp === -1 ? t : t.slice(0, sp).trim();
+				const rest = sp === -1 ? '' : t.slice(sp);
+				return `${normalizeFrCaAssetUrl(url, relBase)}${rest}`;
+			})
+			.join(', ');
+		return `${attr}="${next}"`;
+	});
+	return out;
 }
 
 function retargetAmazonAttrs(html) {
@@ -148,7 +186,10 @@ for (const { abs, rel } of walkFrHtml(dist)) {
 	if (/<meta[^>]+name=["']robots["'][^>]+noindex/i.test(html.split(/<\/head>/i)[0] || '')) {
 		continue;
 	}
-	const next = patchHtml(html, publicFrPath);
+	const distRoot = resolve(dist);
+	const relBase = relBaseFromDistHtml(distRoot, dest);
+	let next = patchHtml(html, publicFrPath);
+	next = normalizeFrCaAssetPaths(next, relBase);
 	writeFileSync(dest, next);
 	copied++;
 	if (next !== html) patched++;
