@@ -4,7 +4,7 @@ description: "CyberPi Makeblock : carte ESP32 avec écran, capteurs, Wi-Fi et Bl
 pubDate: "2023-04-09"
 heroImage: "../../assets/blog-heroes/hero-cyberpi.webp"
 amazonPreset: cyberpi
-updatedDate: "2026-12-18"
+updatedDate: "2026-12-19"
 categories:
   - "CyberPi"
   - "Makeblock"
@@ -46,7 +46,7 @@ faqSchema:
 <div><h3 class="pname">CyberPi</h3></div>
 <div class="cmp-body">
 <a href="/go/az-fr-051fc1178c/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/cyberpi.webp" alt="Makeblock CyberPi" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Écran 1,44″, joystick, LED RGB, micro et haut-parleur</li><li>mBlock : blocs puis Python sur le même matériel</li><li>Wi-Fi et Bluetooth pour des projets connectés</li></ul><p><strong>−</strong></p><ul><li>Ne roule pas seule (pas de moteurs dans la carte nue)</li><li>Extensions Makeblock mBuild, pas capteurs génériques RJ25</li><li>Prix variable selon pack (carte seule ou Go)</li></ul><p><strong>Principal défaut :</strong> sans châssis mBot2, il faut accepter des projets « sur table » avant de voir un robot se déplacer.</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Écran 1,44″ (128×128), joystick 5 directions, LED RGB, micro et haut-parleur</li><li>mBlock : blocs puis Python sur le même matériel</li><li>Wi-Fi et Bluetooth pour des projets connectés</li></ul><p><strong>−</strong></p><ul><li>Ne roule pas seule (pas de moteurs dans la carte nue)</li><li>Extensions Makeblock mBuild, pas capteurs génériques RJ25</li><li>Prix variable selon pack (carte seule ou Go)</li></ul><p><strong>Principal défaut :</strong> sans châssis mBot2, il faut accepter des projets « sur table » avant de voir un robot se déplacer.</p></div>
 </div>
 <div class="cmp-foot"><span class="price sm">Consulter le prix sur Amazon.fr</span><span class="when">Relevé le 18 décembre 2026</span><a class="cta v sm" href="/go/az-fr-051fc1178c/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div>
 </article></div></div>

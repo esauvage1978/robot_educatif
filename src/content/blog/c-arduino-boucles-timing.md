@@ -2,7 +2,7 @@
 title: "Arduino C : boucles et timing (delay vs millis)"
 description: "Boucles for/while, compteurs, et timing en robotique : delay, millis, cadence de capteurs/son, éviter les blocages. 20 exercices corrigés."
 pubDate: 2026-04-02
-updatedDate: "2026-11-02"
+updatedDate: "2026-12-19"
 series: "Arduino C"
 seriesOrder: 4
 tags: ["C", "Arduino", "Robotique", "Programmation"]
@@ -56,8 +56,6 @@ faqSchema:
 <div class="cmp-foot"><span class="price"><b>89,99 €</b></span><span class="when">Relevé le 6 novembre 2026</span><a class="cta v" href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a> </div>
 </article></div></div>
 </section>
-
-> **Réponse directe (novembre 2026)** — En robotique, une boucle **`while`** dans **`loop()`** relit les capteurs en continu ; **`delay()`** est simple mais **bloque** tout le programme ; **`millis()`** permet un clignotement ou un bip **sans** figer la lecture des boutons.
 
 ![Montage mBot / Arduino pour exercices de timing](/images/products/mbot.webp)
 

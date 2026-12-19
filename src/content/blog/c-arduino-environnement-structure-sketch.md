@@ -2,7 +2,7 @@
 title: "Arduino C : structure sketch, setup/loop, Serial Monitor"
 description: "Structure d’un sketch Arduino : setup une fois, loop en continu et Serial Monitor pour vérifier. Vingt exercices corrigés pour ce premier cours de robot."
 pubDate: 2026-04-02
-updatedDate: "2026-11-04"
+updatedDate: "2026-12-19"
 series: "Arduino C"
 seriesOrder: 1
 tags: ["C", "Arduino", "Robotique", "Programmation"]
@@ -28,16 +28,16 @@ faqSchema:
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p><strong>Arduino C : structure sketch, setup/loop, Serial Monitor</strong> — Structure d’un sketch Arduino : setup une fois, loop en continu et Serial Monitor pour vérifier. Vingt exercices corrigés pour ce premier cours de robot.</p>
+<p>Un sketch = fichier <code>.ino</code> avec <strong>setup()</strong> (une fois) et <strong>loop()</strong> (infini). Ouvrez le <strong>moniteur série</strong> à <strong>9600 bauds</strong> pour afficher du texte de débogage ; l’IDE génère le <code>main()</code> — vous ne l’écrivez pas. Vingt exercices corrigés dans cette leçon 1 du parcours.</p>
 </div><div class="ans-i"><img src="/images/illustrations/c-arduino-environnement-structure-sketch.webp" alt="Arduino C : structure sketch, setup/loop, Serial Monitor" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Points à vérifier avant de continuer</h2>
 <ul>
-<li>Relire les prérequis du tutoriel</li>
-<li>Tester sur une petite version avant le projet complet</li>
-<li>Garder une sauvegarde de vos fichiers</li>
+<li><a href="https://www.arduino.cc/en/software">Arduino IDE 2.x</a> installé ; carte UNO ou mBot reconnue en USB</li>
+<li>Moniteur série : même débit (<strong>9600</strong>) que <code>Serial.begin(9600)</code> dans <code>setup()</code></li>
+<li>Compilez après chaque exercice ; un <code>;</code> manquant bloque tout le sketch</li>
 </ul>
 </section>
 
@@ -47,8 +47,6 @@ faqSchema:
 <p><a href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener">mBot sur Amazon.fr</a> — robot programmable pour pratiquer entre les séances du tutoriel.</p>
 </article>
 
-
-> **Réponse directe (novembre 2026)** — Un sketch Arduino = fichier `.ino` avec **`setup()`** (une fois) et **`loop()`** (infini). L’IDE ajoute les `#include` Arduino et le `main()` caché ; vous ne l’écrivez pas à la main.
 
 Leçon **1** du [parcours Arduino C](/programmation/arduino-c/) : structure, compilation et **Serial** (moniteur série = fenêtre texte sur le PC pour déboguer).
 
@@ -471,7 +469,7 @@ void loop() {
 
 → [Leçon 2 — types, variables et constantes](/c-arduino-types-variables/) · [Leçon 4 — fonctions et modularité](/c-arduino-fonctions-modularite-bonnes-pratiques/) · [Hub Arduino C](/programmation/arduino-c/) · [Meilleur kit robot Arduino enfant](/meilleur-robot-educatif-arduino-kit-choisir/)
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Suivez les étapes dans l’ordre, testez chaque modification, puis explorez les liens ci-dessous pour aller plus loin sans vous disperser.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Tant que <code>setup()</code> initialise (broches, Serial) et <code>loop()</code> reste court, le sketch tient la route. Enchaînez sur les <a href="/c-arduino-types-variables/">types et variables</a> dès que les exercices 1–5 compilent sans aide.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Niveau simple</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercice 1 — Écris un sketch vide qui compile : `setup()` + `loop()` vides. <span class="exo-badge exo-badge--simple">Simple</span></p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Niveau intermédiaire</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercice 8 — Crée une variable globale `int compteur = 0;` et affiche-la toutes les secondes, puis incrémente-la. <span class="exo-badge exo-badge--intermediate">Intermédiaire</span></p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Niveau avancé (débutant + rigueur)</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercice 13 — Affiche `millis()` toutes les secondes (le nombre de millisecondes depuis le démarrage). <span class="exo-badge exo-badge--advanced">Avancé</span></p></div></details>
 </div></section>
