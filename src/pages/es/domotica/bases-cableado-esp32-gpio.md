@@ -4,6 +4,7 @@ title: "Cableado ESP32: GPIO, 3,3 V y pull-up"
 description: "Cablea un ESP32-C6 sin dañarlo: 3,3 V, pines a evitar, pull-up, resistencia LED, masa común y prueba. Material, esquema GPIO, YAML ESPHome y Home Assistant"
 updated: "17 de noviembre de 2026"
 schemaUpdated: "2026-11-17"
+heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
 faqSchema:
   - question: "¿Puedo conectar 5 V directamente a un GPIO del ESP32-C6?"
     answer: "No. Los GPIO trabajan a 3,3 V. Usa alimentación 3,3 V en el sensor, un convertidor de nivel o un divisor de tensión."
@@ -18,6 +19,13 @@ Algunos enlaces son de afiliación **Amazon.es** (etiqueta `roboteducat07-21` v�
 Cablear un ESP32, una pequeña placa electrónica con Wi-Fi, exige respetar unas pocas reglas sencillas, pero ignorar una sola basta para quemar un pin u obtener medidas inestables. Este tutorial reúne las bases útiles para los [proyectos ESP32 del sitio](/es/domotica/proyectos-esp32-domotica/), con la ESP32-C6-DevKitC-1 como placa de referencia. Aprenderás qué son los GPIO, los pines metálicos alineados en el borde de la placa, cómo elegir el adecuado y cómo conectar con seguridad un pulsador y un LED.
 
 **Resultado esperado:** saber elegir un pin, conectar un pulsador y un LED sin riesgo y probar el montaje con ESPHome. **Duración:** 30 minutos. **Dificultad:** principiante.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p>ESP32-C6 solo <strong>3,3 V</strong> en GPIO: pines libres para pulsador/LED, evita broches de arranque. Pull-up en ESPHome, ~330 Ω en el LED, masa común, prueba componente a componente.</p>
+</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="ESP32-C6 DevKitC" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 ![Placa ESP32-C6-DevKitC-1: módulo, USB y pines GPIO](/images/products/esp32-c6-devkitc.webp)
 
@@ -118,5 +126,8 @@ GPIO8 controla el LED RGB de la placa; GPIO9 es el botón BOOT — evítalos en 
 ### ¿Necesito resistencia pull-up externa?
 
 En cables cortos basta el pull-up interno de ESPHome; en cables de varios metros añade 10 kΩ hacia 3,3 V.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Prueba en breadboard, una GPIO cada vez, antes de cerrar la caja — evita quemar broches de configuración. Placa: <a href="/go/az-es-1bf9950098/" rel="sponsored nofollow noopener">ESP32-C6 DevKitC en Amazon.es</a>.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿5 V en GPIO?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — solo 3,3 V o adaptación de nivel.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Pines a evitar?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>GPIO4–5, 8–9, 15, 12–13, 16–17 en DevKitC-1.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Entrada flotante?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>INPUT_PULLUP y filtros de rebote en ESPHome.</p></div></details></div></section>
 
 <small>Actualizado el 17 de noviembre de 2026. Comprueba los números de pin de tu placa antes de cualquier cableado.</small>
