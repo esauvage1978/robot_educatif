@@ -1,7 +1,7 @@
 ---
-title: "mBlock en ligne gratuit : ouvrir ide.mblock.cc (Scratch, Python, sans install)"
+title: "mBlock en ligne gratuit : ide.mblock.cc sans installation (mBot, Scratch)"
 headline: "mBlock en ligne (ide.mblock.cc) : programmer sans rien installer"
-description: "mBlock en ligne sur ide.mblock.cc : Scratch et Python dans Chrome sans installation, connexion USB mBot et sauvegarde .mblock locale."
+description: "Ouvrez ide.mblock.cc dans Chrome ou Edge : blocs Scratch, Python, connexion USB au mBot avec mLink — sans télécharger mBlock sur le PC."
 pubDate: "2026-04-18"
 updatedDate: "2026-12-04"
 heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"

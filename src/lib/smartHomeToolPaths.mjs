@@ -41,6 +41,16 @@ export const SMART_HOME_TOOL_PATHS = {
 		es: '/es/domotica/matriz-protocolos-hubs-costo-instalacion/',
 		nl: '/nl/smart-home/protocollen-hubs-matrix-installatiekosten/',
 	},
+	esp32BomGenerator: {
+		fr: '/domotique/generateur-projet-esp32-bom/',
+		en: '/en/smart-home/esp32-project-bom-generator/',
+		uk: '/uk/smart-home/esp32-project-bom-generator/',
+		ca: '/ca/smart-home/esp32-project-bom-generator/',
+		de: '/de/smart-home/esp32-projekt-stueckliste-generator/',
+		it: '/it/domotica/generatore-progetto-esp32-bom/',
+		es: '/es/domotica/generador-proyecto-esp32-bom/',
+		nl: '/nl/domotica/esp32-project-bom-generator/',
+	},
 };
 
 export const SMART_HOME_TOOL_LANG_PAIRS = Object.keys(SMART_HOME_TOOL_PATHS).map((key) => {
