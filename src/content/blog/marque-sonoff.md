@@ -1,6 +1,6 @@
 ---
 title: "SONOFF : notre avis Zigbee pour Home Assistant"
-description: "SONOFF (ITEAD) pour Home Assistant : dongle Zigbee ZBDongle-E, capteur SNZB-02D, prises S26, points forts, limites, garantie en France et liens d'achat vérifiés."
+description: "SONOFF (ITEAD) pour Home Assistant : dongle Zigbee ZBDongle-E, capteur SNZB-02D, prises S26, points forts, limites, garantie en France et liens marchands contrôlés."
 pubDate: "2026-10-23"
 updatedDate: "2026-12-19"
 headline: "SONOFF : guide de la marque pour la domotique locale"
@@ -70,6 +70,10 @@ faqSchema:
 <tr><td><a href="/domotique/home-assistant-zigbee2mqtt-ou-zha/">Zigbee2MQTT ou ZHA ?</a></td><td>ZBDongle-E</td><td>Compatible les deux piles — une seule à la fois sur la clé USB.</td></tr>
 </tbody>
 </table>
+</div>
+
+<div class="affiliate-disclosure">
+<p><strong>Partenaire Amazon</strong> — En tant que Partenaire Amazon, Robot Éducatif peut percevoir une commission sur les achats éligibles réalisés via les liens de cette page, sans surcoût pour vous.</p>
 </div>
 
 <div class="merchant-cards-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1.25rem 0;">

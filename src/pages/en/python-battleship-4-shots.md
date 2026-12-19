@@ -16,7 +16,7 @@ heroImage: "/images/illustrations/python-bataille-navale-4-tirs-et-marques.webp"
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
 <p><strong>Python Battleship (4/6): shots and grid marks</strong> — Apply a shot to the opponent's defense grid, update radar and defense marks, and refuse a second shot on the same square in this Python chapter.</p>
-</div><div class="ans-i"><img src="/images/illustrations/python-battleship-4-shots.webp" alt="Python Battleship (4/6): shots and grid marks" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</div><div class="ans-i"><img src="/images/illustrations/python-bataille-navale-4-tirs-et-marques.webp" alt="Python Battleship (4/6): shots and grid marks" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">

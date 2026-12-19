@@ -3,7 +3,7 @@ layout: ../../layouts/EsPost.astro
 title: "Tale-Bot Pro de Matatalab: opinión, prueba y edad (5-9 años)"
 description: "Opinión Tale-Bot Pro Matatalab: robot sin pantalla para 5-9 años. Respuesta rápida, puntos clave, precio datado, prueba en familia y alternativas Botley o mBot."
 updated: "18 de diciembre de 2026"
-heroImage: "../../assets/tale-bot/tale-bot-pro-contenu.webp"
+heroImage: "/images/illustrations/le-robot-tale-bot-de-chez-matatalab-un-outil-educatif-pour-enfants.webp"
 faqSchema:
   - question: "¿El Tale-Bot Pro necesita una tableta, un smartphone o una cuenta?"
     answer: "No para jugar: bastan las teclas y las cartas. La aplicación de Matatalab sirve sobre todo para actualizar el software interno del robot."
@@ -24,7 +24,7 @@ faqSchema:
 <h2 id="cat-answer">La respuesta en 30 segundos</h2>
 <p>El <strong>Tale-Bot Pro</strong> de Matatalab enseña secuencias de órdenes <strong>sin pantalla</strong> (teclas y tapetes), ideal sobre todo entre <strong>5 y 7 años</strong>. A partir de 8–9 años, un <strong>mBot</strong> con bloques en el PC suele aportar más recorrido.</p>
 </div>
-<figure class="gt-answer__media"><img src="../../assets/tale-bot/tale-bot-pro-contenu.webp" alt="Contenido del kit Tale-Bot Pro Matatalab" width="1200" height="675" loading="eager" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/images/illustrations/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab.webp" alt="Contenido del kit Tale-Bot Pro Matatalab" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
@@ -43,7 +43,7 @@ faqSchema:
 <div class="brand"><b>Matatalab</b> · sin pantalla</div>
 <div><h3 class="pname">Tale-Bot Pro</h3></div>
 <div class="cmp-body">
-<a href="/go/az-es-ed0991f35b/" rel="sponsored nofollow noopener" target="_blank"><img src="../../assets/tale-bot/tale-bot-pro-deguisement-lapin.webp" alt="Tale-Bot Pro con disfraz" width="600" height="600" loading="lazy" decoding="async" /></a>
+<a href="/go/az-es-ed0991f35b/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/tale-bot-pro-kit.webp" alt="Tale-Bot Pro con disfraz" width="600" height="600" loading="lazy" decoding="async" /></a>
 <div class="feat"><p><strong>+</strong></p><ul><li>Listo al sacarlo de la caja (cargado)</li><li>Historias, conteo y secuencias en el tapete</li><li>Voz clara y actividades para varios niños</li></ul><p><strong>−</strong></p><ul><li>Disfraces frágiles en nuestra prueba</li><li>Sin sensores avanzados que programar</li><li>Interés que puede acortarse tras los 7–8 años</li></ul><p><strong>Principal defecto:</strong> el techo pedagógico llega pronto si el niño quiere bloques en pantalla o sensores «de verdad».</p></div>
 </div>
 <div class="cmp-foot"><span class="when">Relevado el 18 de diciembre de 2026 — consulte el precio del día</span><a class="cta v" href="/go/az-es-ed0991f35b/" rel="sponsored nofollow noopener" target="_blank">Ver en Amazon</a></div>
@@ -74,7 +74,7 @@ Esta franja de edad es la de nuestras etiquetas «A partir de 5 años»: desde a
 
 La foto de abajo, facilitada por Matatalab, muestra el contenido del kit: el robot arriba a la izquierda, luego sus accesorios, sus planos de historias ilustrados y sus cuadrículas de juego.
 
-![Contenido del kit Tale-Bot Pro: robot, brazos, soportes compatibles con bloques de construcción, rotuladores, cartas de mando, planos de historias, cuadrículas, cuadernillo de pegatinas y tres disfraces](../../assets/tale-bot/tale-bot-pro-contenu.webp)
+![Contenido del kit Tale-Bot Pro: robot, brazos, soportes compatibles con bloques de construcción, rotuladores, cartas de mando, planos de historias, cuadrículas, cuadernillo de pegatinas y tres disfraces](/images/products/tale-bot-pro-kit.webp)
 
 *Contenido del kit Tale-Bot Pro. Imagen: Matatalab.*
 
@@ -93,7 +93,7 @@ El contenido exacto puede variar según las tiendas y las ediciones. Antes de co
 
 El Tale-Bot Pro es un pequeño robot de dos motores, equipado con altavoz, luces, grandes ojos luminosos y un **sensor óptico**, es decir, un pequeño ojo capaz de leer marcas impresas. Así reconoce, por ejemplo, la bandera elegida en el tablero de idiomas.
 
-![El Tale-Bot Pro vestido con un disfraz de niño pequeño, colocado sobre un plano de historia, con sus teclas de colores en la parte superior](../../assets/tale-bot/tale-bot-pro-deguisement-lapin.webp)
+![El Tale-Bot Pro vestido con un disfraz de niño pequeño, colocado sobre un plano de historia, con sus teclas de colores en la parte superior](/images/products/tale-bot-pro-kit.webp)
 
 *El Tale-Bot Pro con un disfraz, colocado sobre un plano de historia. Las teclas de mando están en la parte superior del robot. Foto: Robot Éducatif.*
 

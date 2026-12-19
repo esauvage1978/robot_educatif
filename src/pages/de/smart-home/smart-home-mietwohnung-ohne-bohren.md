@@ -16,6 +16,10 @@ faqSchema:
 
 Einige Links sind Partnerlinks (`/go/`).
 
+<div class="affiliate-disclosure">
+<p><strong>Amazon-Partner</strong> — Als Amazon-Partner verdiene ich an qualifizierten Verkäufen. Ohne Mehrkosten für Sie kann Robot Éducatif eine Provision erhalten.</p>
+</div>
+
 <div class="article-toc" role="navigation" aria-label="Inhalt">
 <p class="article-toc-title">Inhalt</p>
 <ul>

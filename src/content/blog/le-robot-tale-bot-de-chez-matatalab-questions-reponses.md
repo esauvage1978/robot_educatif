@@ -35,7 +35,7 @@ faqSchema:
 <h2 id="la-reponse-en-30-secondes">La réponse en 30 secondes</h2>
 <p>Le <strong>Tale-Bot Pro</strong> de <a href="/marque-matatalab/">Matatalab</a> est un <strong>robot sans écran</strong> pour les <strong>3–6 ans</strong> environ : l'enfant appuie sur des <strong>boutons de direction</strong>, le robot joue des <strong>histoires</strong> et exécute la séquence. Ce n'est pas un mBot Makeblock. Langue : planche <strong>11 drapeaux</strong>. Mise à jour : app iOS Matatalab, batterie pleine avant de lancer.</p>
 </div>
-<figure class="gt-answer__media"><img src="../../assets/tale-bot/tale-bot-pro-hero.webp" alt="Robot Tale-Bot Pro Matatalab, jouet éducatif programmable" width="960" height="540" loading="lazy" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/images/illustrations/le-robot-tale-bot-de-chez-matatalab-questions-reponses.webp" alt="Robot Tale-Bot Pro Matatalab, jouet éducatif programmable" width="960" height="540" loading="lazy" decoding="async" /></figure>
 </section>
 
 <section class="gt-points">

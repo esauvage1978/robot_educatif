@@ -16,7 +16,7 @@ heroImage: "/images/illustrations/python-listes-et-chaines.webp"
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
 <p><strong>Python: lists and strings</strong> — Python lists and strings: indexes, slices, common methods, split and join. Twenty corrected exercises for working with text one step at a time.</p>
-</div><div class="ans-i"><img src="/images/illustrations/python-lists-and-strings.webp" alt="Python: lists and strings" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</div><div class="ans-i"><img src="/images/illustrations/python-listes-et-chaines.webp" alt="Python: lists and strings" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">

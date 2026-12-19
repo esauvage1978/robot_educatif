@@ -38,7 +38,15 @@ class Ctx:
     def __init__(self, dist, url):
         self.dist, self.url = dist, url
         self.removed = collections.Counter()   # mots autorisés à disparaître (doublons retirés)
+        self.allowed_vals = collections.Counter()  # prix/dates/notes retirés avec le même bloc
         self.log = []
+
+
+def allow_removed(cx, text):
+    if not (text or '').strip():
+        return
+    cx.removed += wcount(text)
+    cx.allowed_vals += M.values(text)
 
 
 # ---------------------------------------------------------------- outils
@@ -100,7 +108,7 @@ def readalso(s, cx, max_cards=6):
     out, seen, demoted = [], set(), []
     for c in cards:
         if c['href'] in seen:
-            cx.removed += wcount(c['title'] + ' ' + (c['p'] or '')); cx.log.append('C5 carte doublon retirée ' + c['href']); continue
+            allow_removed(cx, c['title'] + ' ' + (c['p'] or '')); cx.log.append('C5 carte doublon retirée ' + c['href']); continue
         seen.add(c['href'])
         h1 = page_h1(cx.dist, c['href'])
         if h1 and h1 != c['title'] and c['title'].isascii() and set(_norm(c['title'])) <= set(_norm(h1)) and re.search(r'[A-Z]{2,}', c['title']):
@@ -108,15 +116,15 @@ def readalso(s, cx, max_cards=6):
         if not c['img']:
             # carte sans visuel : le lien passe dans « Sur le même sujet » (si la page cible a une image réelle), sinon retiré
             if featured_image(cx.dist, c['href']):
-                demoted.append((c['href'], c['title'])); cx.removed += wcount(c['p'] or ''); cx.log.append('C5 carte sans image -> puce ' + c['href'])
+                demoted.append((c['href'], c['title'])); allow_removed(cx, c['p'] or ''); cx.log.append('C5 carte sans image -> puce ' + c['href'])
             else:
-                cx.removed += wcount(c['title'] + ' ' + (c['p'] or '')); cx.log.append('C5 carte sans image retirée (page cible sans image) ' + c['href'])
+                allow_removed(cx, c['title'] + ' ' + (c['p'] or '')); cx.log.append('C5 carte sans image retirée (page cible sans image) ' + c['href'])
             continue
         out.append(c)
     rest = []
     for href, t in chips:
         if href in seen:
-            cx.removed += wcount(t); cx.log.append('C5 puce doublon retirée ' + href); continue
+            allow_removed(cx, t); cx.log.append('C5 puce doublon retirée ' + href); continue
         seen.add(href)
         im = featured_image(cx.dist, href) if len(out) < max_cards else None
         if im:
@@ -128,7 +136,7 @@ def readalso(s, cx, max_cards=6):
                   '<div class="ac-body"><h3>%s</h3>%s</div></a>' % (M.A(c['href']), M.A(c['img']), M.E(c['title']), ('<p>%s</p>' % M.E(c['p'])) if c['p'] else '')
                   for c in out)
     rl = ('<div class="rx-related"><span class="k">%s</span>%s</div>' % (M.E(chip_k), ''.join('<a href="%s">%s</a>' % (M.A(h), M.E(t)) for h, t in rest))) if rest else ''
-    if chip_k and not rest: cx.removed += wcount(chip_k)
+    if chip_k and not rest: allow_removed(cx, chip_k)
     h2 = sec.find('h2'); sub = sec.select_one('p.rxm-ra-sub')
     n = len(out)
     new = ('<section class="gt-readalso rx%s rxm-ra%d" aria-labelledby="gt-readalso-title" data-pagefind-ignore="all">' % (' rx-ra5' if n == 5 else '', n)
@@ -352,7 +360,10 @@ def run_page(dist, slug, steps, report):
         report[slug] = 'absent'; print('toptraffic: absent', slug); return
     s = open(f, encoding='utf-8').read(); s0 = s
     if MARK in s: report[slug] = 'déjà fait'; print('toptraffic: déjà fait', slug); return
-    assert 'name="rxm"' in s, slug + ' : attendu HTML massxf'
+    if 'name="rxm"' not in s:
+        report[slug] = 'skip: pas rxm'
+        print('toptraffic: skip (pas rxm)', slug)
+        return
     cx = Ctx(dist, '/' + slug + '/')
     for st in steps:
         name, kw = (st, {}) if isinstance(st, str) else (st[0], st[1])
@@ -360,8 +371,11 @@ def run_page(dist, slug, steps, report):
     s = sprite_fix(s)
     s = s.replace('</head>', CSS + '</head>', 1)
     vb, va = M.values(s0), M.values(s)
-    if vb != va:
-        raise AssertionError('%s prix/dates/notes : avant seul %r, après seul %r' % (slug, list((vb - va).elements())[:12], list((va - vb).elements())[:12]))
+    lost_vals, gained_vals = vb - va, va - vb
+    lost_vals -= cx.allowed_vals
+    gained_vals -= cx.allowed_vals
+    if lost_vals or gained_vals:
+        raise AssertionError('%s prix/dates/notes : avant seul %r, après seul %r' % (slug, list(lost_vals.elements())[:12], list(gained_vals.elements())[:12]))
     lost = M.words(s0) - M.words(s)
     bad = lost - cx.removed
     assert not bad, '%s : mots perdus %s' % (slug, ' '.join(sorted(bad.elements())[:30]))

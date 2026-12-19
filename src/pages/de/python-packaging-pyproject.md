@@ -19,7 +19,7 @@ heroImage: "/images/illustrations/python-av-packaging-pyproject.webp"
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
 <p><strong>pyproject.toml: modernes Python-Packaging (Leitfaden)</strong> — pyproject.toml (PEP 621): venv, python -m build, Wheel, console_scripts und Miniprojekt salutcli. 20 Übungen, Oktober 2026.</p>
-</div><div class="ans-i"><img src="/images/illustrations/python-packaging-pyproject.webp" alt="pyproject.toml: modernes Python-Packaging (Leitfaden)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</div><div class="ans-i"><img src="/images/illustrations/python-av-packaging-pyproject.webp" alt="pyproject.toml: modernes Python-Packaging (Leitfaden)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">

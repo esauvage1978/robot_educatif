@@ -1,7 +1,7 @@
 {
  "site": "robot-educatif.info",
- "updated": "2026-12-19T13:07:47.287Z",
- "count": 2397,
+ "updated": "2026-12-19T16:45:29.544Z",
+ "count": 2398,
  "links": {
   "aw-100407-4c2e3e8a07": {
    "url": "https://www.awin1.com/awclick.php?mid=100407&id=3126073",
@@ -6393,6 +6393,12 @@
    "merchant": "amazon",
    "country": "CA",
    "tag": "roboteduca-20"
+  },
+  "az-ca-d5a070743f": {
+   "url": "https://www.amazon.ca/dp/B0FJDG5R8S?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20"
   },
   "az-ca-d5c47cb209": {
    "url": "https://www.amazon.ca/dp/B07GVD6GQH?tag=roboteduca-20",

@@ -18,7 +18,7 @@ heroImage: "/images/illustrations/python-inter-modules-imports.webp"
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
 <p><strong>Intermediate Python: modules, packages, and imports</strong> — Python modules and imports: import, from, the role of __main__, and the PEP 8 order. Twenty corrected exercises for a clear, structured program.</p>
-</div><div class="ans-i"><img src="/images/illustrations/python-intermediate-modules.webp" alt="Intermediate Python: modules, packages, and imports" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</div><div class="ans-i"><img src="/images/illustrations/python-inter-modules-imports.webp" alt="Intermediate Python: modules, packages, and imports" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">

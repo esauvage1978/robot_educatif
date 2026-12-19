@@ -23,7 +23,7 @@ heroImage: "/images/illustrations/python-av-packaging-pyproject.webp"
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
 <p><strong>pyproject.toml: empaquetado moderno en Python</strong> — Guía pyproject.toml (PEP 621): venv, python -m build, wheel, console_scripts y el mini-proyecto salutcli, con 20 ejercicios. Actualizado en octubre 2026.</p>
-</div><div class="ans-i"><img src="/images/illustrations/python-packaging-pyproject.webp" alt="pyproject.toml: empaquetado moderno en Python" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</div><div class="ans-i"><img src="/images/illustrations/python-av-packaging-pyproject.webp" alt="pyproject.toml: empaquetado moderno en Python" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
