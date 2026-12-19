@@ -4,6 +4,13 @@ title: "mBot accessories: mBuild sensors, packs and extensions (2026 guide)"
 description: "mBot (RJ25) and mBot2 (mBuild) accessories: ultrasonic sensors, LEDs, packs and Makeblock extensions. What to add after the base kit."
 updated: "31 October 2026"
 ---
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>On the classic mBot, plug the official RJ25 sensors into ports 1 to 4 of the mCore. A sensible buying order is: rechargeable batteries → storage → one sensor matched to a project (often ultrasonic) → spare parts → mechanical extensions. On mBot2, choose the mBuild bus, not the RJ25 modules of the v1.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/guides-2026/mbot-rj25-ports.svg" alt="mbot accessories where to start" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. Check today’s price on Amazon.com or Amazon.com before you buy.
 
@@ -81,3 +88,8 @@ Amazon.com first, then Amazon.com:
 **In practice**: a **new sensor** plus a **new goal** (a course, an alarm, a counter) restarts enthusiasm without multiplying purchases. For ideas for short sessions, see [mBot projects in one hour](/en/mbot-one-hour-project-ideas/).
 
 *Author: Emmanuel Sauvage.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Start with rechargeable batteries and one new learning goal before buying another sensor. The mBot kit already includes ultrasonics and line following.</p>
+</section>

@@ -14,6 +14,13 @@ faqSchema:
   - question: "I cannot find mBot LED blocks — what should I check?"
     answer: "Enable the mBot extension in mBlock (Device → mBot) and follow our install mBot blocks guide. Without the orange mBot blocks you cannot set the RGB LEDs."
 ---
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>In mBlock 5 (Makeblock’s block software, close to Scratch), stack a start event, a loop, RGB LED blocks and wait to alternate colours on the classic mBot; upload in Upload mode if the robot must blink without the USB cable.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/lot1/mbot-premier-hero.webp" alt="mbot activity blink leds" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 Some links on this page are affiliate links (Amazon.com for this English edition). If you buy through them, we may earn a commission at no extra cost to you.
 
@@ -173,6 +180,11 @@ To conclude: you **practised** RGB LEDs and used **loops**, **variables**, and o
 | Dull or wrong colours | RGB values out of range | Keep each component between **0 and 255** |
 
 If Bluetooth is unreliable in Live, use **USB** while learning — see [mBlock Bluetooth troubleshooting](/en/mblock-bluetooth-troubleshooting/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>The three LED activities cover loops, RGB values and Upload mode. Move on to distance sensing once blinking is reliable.</p>
+</section>
 
 ## FAQ
 

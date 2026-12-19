@@ -17,13 +17,20 @@ faqSchema:
   - question: "¿Alternativas a SPIKE?"
     answer: "Consulta nuestra comparativa de alternativas SPIKE con mBot2 y ELEGOO."
 ---
-
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Brand","name":"LEGO Education","url":"https://education.lego.com/","dateModified":"2026-11-16"}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ItemList","name":"Kits LEGO Education comparados","itemListElement":[{"@type":"ListItem","position":1,"name":"SPIKE Essential"},{"@type":"ListItem","position":2,"name":"SPIKE Prime"},{"@type":"ListItem","position":3,"name":"WeDo 2.0"},{"@type":"ListItem","position":4,"name":"BricQ Motion"}]}
 </script>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-respuesta-en-30-segundos">La respuesta en 30 segundos</h2>
+<p>LEGO Education sigue siendo la referencia cuando un niño quiere construir con Technic y programar un hub: SPIKE, WeDo 2.0 y BricQ. La venta directa de SPIKE terminó el 30 de junio de 2026.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/lego-spike-essential.webp" alt="marca lego education" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 <nav class="breadcrumb" aria-label="Migas de pan"><a href="/es/">Robots educativos</a> · <a href="/es/marcas/">Marcas</a> · LEGO Education</nav>
 
@@ -149,3 +156,8 @@ faqSchema:
 <li><a href="/es/marca-makeblock/">Makeblock</a></li>
 <li><a href="/es/marcas/">Todas las marcas</a></li>
 </ul>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+<p>LEGO Education sigue siendo referencia en ladrillos y FLL; tras el fin de ventas SPIKE en 2026, compare stock de revendedores y alternativas Makeblock.</p>
+</section>

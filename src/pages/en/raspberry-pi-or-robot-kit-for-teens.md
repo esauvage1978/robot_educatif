@@ -9,6 +9,13 @@ faqSchema:
   - question: "Does CyberPi replace a Raspberry Pi?"
     answer: "No. CyberPi is a Makeblock board with the mBlock ecosystem. It sits close to Makeblock robotics. It is not a general-purpose Linux server."
 ---
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>Some links on this page are affiliate links. The button opens Amazon so you can check today's price.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/joy-pi-note-2-unboxing/coffret-mousse-ouvert-joy-pi-note-2.webp" alt="raspberry pi or robot kit for teens" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
@@ -90,3 +97,8 @@ No. CyberPi is a **Makeblock board** with the mBlock ecosystem. It sits close to
 **In short**: a **Raspberry Pi** is a **broad platform**. An **educational robot** is a **product** focused on mechanics and on challenges that move. The two can sit side by side later, if the project lasts.
 
 **See also**: [weather station project](/domotique/raspberry-pi-station-meteo-bme280-historique/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Keep the key steps from this guide and check today’s price on the retailer page before you buy.</p>
+</section>

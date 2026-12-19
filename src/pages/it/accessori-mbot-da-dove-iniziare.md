@@ -4,12 +4,19 @@ title: "Accessori mBot: sensori mBuild, pack ed estensioni (guida 2026)"
 description: "Accessori mBot (RJ25) e mBot2 (mBuild): sensori a ultrasuoni, LED, pack ed estensioni Makeblock. Con cosa completare il kit base."
 updated: "31 ottobre 2026"
 ---
-
 Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite essi, potremmo ricevere una commissione senza costi aggiuntivi. Controlla il prezzo del giorno su Amazon.it prima di acquistare.
 
 Quando il tuo **mBot** è in funzione, gli **accessori** prolungano la vita del kit: nuove sfide, riparazioni o varianti meccaniche. L’errore classico è accumulare acquisti senza un obiettivo chiaro. Meglio **un sensore e un progetto** che un armadio pieno di scatole incompatibili.
 
 Sul **mBot classico** (spesso chiamato mBot v1), la scheda **mCore** (il «cervello» del robot) ha porte **RJ25**: sono piccoli connettori rettangolari, simili a una presa telefonica, numerati da **1 a 4**. Ogni sensore Makeblock RJ25 si collega alla porta indicata dal **proprio** foglietto illustrativo.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-risposta-in-30-secondi">La risposta in 30 secondi</h2>
+<p>Sul mBot classico, collega i sensori ufficiali RJ25 alle porte da 1 a 4 della mCore. Un ordine d’acquisto ragionevole: pile ricaricabili → contenitore → un sensore legato a un progetto (spesso a ultrasuoni) → pezzi di ricambio → estensioni meccaniche. Sul mBot2, scegli il bus mBuild, non i moduli RJ25 del v1.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/guides-2026/mbot-rj25-ports.svg" alt="accessori mbot da dove iniziare" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 ![Schema delle porte RJ25 numerate da 1 a 4 sulla scheda mCore del mBot classico](/images/blog/guides-2026/mbot-rj25-ports.svg)
 
@@ -79,3 +86,8 @@ Sì, se comprare i pezzi separatamente ti costerebbe di più **e** userai **ogni
 **In pratica**: un **nuovo sensore** più un **nuovo obiettivo** (percorso, allarme, contatore) rilanciano l’entusiasmo senza moltiplicare gli acquisti. Per idee di sessioni brevi, vedi [progetti mBot in un’ora](/it/progetti-mbot-un-ora/).
 
 *Autore: Emmanuel Sauvage.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Partite da batterie ricaricabili e un obiettivo didattico, poi eventuali sensori extra. Nel kit mBot ci sono già ultrasuoni e line follower.</p>
+</section>

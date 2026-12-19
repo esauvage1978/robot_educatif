@@ -4,6 +4,13 @@ title: "First steps with mBlock 5: understanding the environment"
 description: "mBlock 5 for beginners: stage, sprites, block palettes and robot connection. A step-by-step guide for children and parents opening their first program."
 updated: "31 October 2026"
 ---
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>mBlock 5 is an environment close to Scratch (programming with coloured blocks) plus blocks for Makeblock robots. After [installing it](/en/install-mblock-5-windows/), add your device (for example an mBot), connect it by USB or Bluetooth (a wireless link), then choose Live mode (instant testing as long as the cable or Bluetooth link is active) or Upload (the program is saved inside the robot). Common blockers: the wrong mode, or the wrong COM port (the name Windows gives to the USB serial cable); see [Bluetooth troubleshooting](/en/mblock-bluetooth-troubleshooting/).</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/premier-pas-mblock/mblock-vue-globale.png" alt="first steps mblock 5" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. Check today’s price on Amazon.com or Amazon.com before you buy.
 
@@ -159,3 +166,8 @@ The price is on the retailer’s page for the exact model. Dated UK prices for m
 **Also read**: [mBlock or Scratch?](/en/mblock-vs-scratch/)
 
 *Author: Emmanuel Sauvage.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Keep the key steps from this guide and check today’s price on the retailer page before you buy.</p>
+</section>

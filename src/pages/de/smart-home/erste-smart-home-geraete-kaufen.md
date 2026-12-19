@@ -13,10 +13,17 @@ faqSchema:
   - question: "Wo sehe ich Automatisierungen mit diesem Material?"
     answer: "In unserem Ratgeber zu den ersten Automatisierungen. Um den roten Faden wieder aufzunehmen, gehen Sie zurück zum kompletten Einsteiger-Leitfaden."
 ---
-
 „Ein bisschen von allem“ zu kaufen ist der schnellste Weg, entmutigt zu werden: Am Ende haben Sie fünf Apps, Geräte, die nicht miteinander sprechen, und keine wirklich nützliche Regel. Die richtige Methode ist, von dem auszugehen, was Sie erreichen wollen, und dann nur wenige Geräte zu wählen.
 
 Diese Seite bietet Starterkits nach Ziel (Komfort, Sparen, Sicherheit, Licht, Heizung) und nach Budget. Sie finden auch das Kleinmaterial, das alle vergessen: das USB-Verlängerungskabel, die Batterien, das richtige Netzteil. Am Ende wissen Sie, was in Ihren Warenkorb gehört und was Sie vorerst weglassen.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="die-antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p>„Ein bisschen von allem“ zu kaufen ist der schnellste Weg, entmutigt zu werden: Am Ende haben Sie fünf Apps, Geräte, die nicht miteinander sprechen, und keine wirklich nützliche Regel. Die richtige Methode ist, von dem auszugehen, was Sie erreichen wollen, und dann nur wenige Geräte zu wählen.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/domotique/smart-home-starter.webp" alt="erste smart home geraete kaufen" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 ![Eine smarte Steckdose, eine drehbare Kamera, ein Bewegungsmelder, eine Lampe und ein weiteres kleines weißes Gehäuse, zusammen auf hellem Hintergrund](/images/debutant/smart-home-devices.webp)
 
@@ -108,6 +115,11 @@ Nehmen Sie einen Homey Pro oder Pro mini (siehe unseren Artikel zum [Homey Pro m
 Fünf vernetzte Kameras vor einem einzigen nützlichen Sensor bringen Ihnen nichts. Vermeiden Sie auch Unterputzmodule, wenn Sie zur Miete wohnen oder sich mit Elektrik nicht wohlfühlen, sowie markeneigenes Steuerzubehör, wenn ein Zigbee-Stick und eine einzige Software oft genügen. Seien Sie ebenso vorsichtig mit 433-MHz-Geräten (alten Fernbedienungsfunks), bei denen Sie nicht wissen, ob Ihre Zentrale sie empfängt.
 
 Wenn Sie ein bestimmtes Projekt im Blick haben (Garage, Rollläden...), wählen Sie die Geräte anhand der [Protokoll-Übersicht](/de/smart-home/smart-home-protokolle-zigbee-wifi-thread-matter/). Und wenn Sie Lust haben, einige Sensoren selbst zu bauen, werfen Sie einen Blick auf die [ESP32-Projektideen](/de/smart-home/esp32-smart-home-projektideen/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Behalten Sie die Kernschritte im Kopf und prüfen Sie den Tagespreis beim Händler vor dem Kauf.</p>
+</section>
 
 ## Häufige Fragen
 

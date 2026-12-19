@@ -17,13 +17,20 @@ faqSchema:
   - question: "Welche Alternativen zu SPIKE?"
     answer: "Siehe unseren SPIKE-Alternativen-Vergleich mit mBot2 und Arduino-Kits wie ELEGOO."
 ---
-
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Brand","name":"LEGO Education","url":"https://education.lego.com/","dateModified":"2026-11-16"}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ItemList","name":"LEGO Education Kits","itemListElement":[{"@type":"ListItem","position":1,"name":"SPIKE Essential"},{"@type":"ListItem","position":2,"name":"SPIKE Prime"},{"@type":"ListItem","position":3,"name":"WeDo 2.0"},{"@type":"ListItem","position":4,"name":"BricQ Motion"}]}
 </script>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="die-antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p>{"@context":"https://schema.org","@type":"Brand","name":"LEGO Education","url":"https://education.lego.com/","dateModified":"2026-11-16"}</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/lego-spike-essential.webp" alt="marke lego education" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 <nav class="breadcrumb" aria-label="Brotkrümel"><a href="/de/">Lernroboter</a> · <a href="/de/marken/">Marken</a> · LEGO Education</nav>
 
@@ -150,3 +157,8 @@ faqSchema:
 <li><a href="/de/marken/">Alle Marken</a></li>
 <li><a href="/de/bester-programmierbarer-roboter-fuer-kinder/">Bester programmierbarer Roboter</a></li>
 </ul>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>LEGO Education bleibt stark bei Bausteinen und FLL; nach Ende des SPIKE-Direktvertriebs 2026 Revendeur-Lager und Makeblock-Alternativen prüfen.</p>
+</section>

@@ -39,6 +39,13 @@ faqSchema:
   - question: "mBlock 5 est-il gratuit ?"
     answer: "Oui. L’installateur officiel et la version en ligne (ide.mblock.cc) sont gratuits. Méfiez-vous des sites miroirs qui proposent des « crack » ou des liens douteux."
 ---
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p>Téléchargez mBlock 5 gratuitement sur la page officielle <a href="https://www.mblock.cc/en-us/download/">Makeblock Download</a>, installez sous <strong>Windows 10/11 (64 bits)</strong> ou <strong>Mac</strong>, acceptez le pilote <strong>CH340</strong>, ou utilisez <a href="https://ide.mblock.cc/" rel="noopener noreferrer" target="_blank">ide.mblock.cc</a> sans installation.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/lot3/mblock5-download-hero.webp" alt="Bannière installation mBlock 5 sur PC Windows" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 <div class="callout-no-install" style="border:2px solid #0f766e;border-radius:12px;padding:1rem 1.25rem;margin:0.75rem 0 1.5rem;background:#f0fdfa;color:#134e4a;font-size:1.03rem;">
 <strong>💡 Vous ne voulez rien installer ?</strong> Ouvrez l’<strong>IDE</strong> (environnement de développement intégré : la fenêtre où l’on assemble les blocs) officiel <a href="https://ide.mblock.cc/" rel="noopener noreferrer" target="_blank" style="font-weight:700;color:#0f766e;text-decoration:underline;">ide.mblock.cc</a> (mBlock en ligne), puis suivez notre guide <a href="/mblock-en-ligne-programmer-sans-installer/" style="font-weight:700;color:#0f766e;text-decoration:underline;">mBlock en ligne en français</a>. Cette page-ci sert uniquement à <strong>télécharger</strong> l’application bureau Windows/Mac.
@@ -185,6 +192,11 @@ Vous téléchargez mBlock 5 pour préparer un cadeau ou équiper un atelier ? Vo
 | mBot branché, aucun port **COM** | Pilote CH340 ignoré | Relancer **Setup_Driver_CH341** ou lire [dépannage mBlock Bluetooth/USB](/mblock-bluetooth-erreurs-frequentes-depannage/) |
 | Interface restée en anglais | Langue par défaut de l’installateur | Icône **globe → Français** ; voir [premiers pas mBlock 5](/premier-pas-avec-mblock-5/) |
 | Blocs mBot absents de la palette | Extensions non chargées | [Installer les blocs du mBot](/installer-les-blocs-du-mbot/) |
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Téléchargez mBlock uniquement sur <a href="https://www.mblock.cc/en-us/download/">mblock.cc</a> ou codez sur <a href="https://ide.mblock.cc/" rel="noopener noreferrer" target="_blank">ide.mblock.cc</a> si l’installation est bloquée. Validez le pilote CH340 une fois : c’est ce qui fait reconnaître le mBot en USB.</p>
+</section>
 
 <h2 id="faq">9. FAQ Téléchargement mBlock 5</h2>
 

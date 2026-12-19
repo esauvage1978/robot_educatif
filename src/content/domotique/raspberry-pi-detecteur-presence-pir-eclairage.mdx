@@ -5,7 +5,6 @@ pubDate: 2026-10-19T00:00:00Z
 category: "home-assistant"
 priority: 6
 ---
-
 Allumer le couloir ou le cellier quand quelqu'un passe, sans interrupteur : c'est l'usage le plus simple d'un **capteur PIR** (infrarouge passif). Ici le Raspberry Pi ne commande **aucun appareil en 230 V** : il signale la présence à Home Assistant, qui allume vos lampes connectées existantes. C'est plus sûr et plus souple. Les messages passent par **MQTT** (Message Queuing Telemetry Transport, messagerie légère entre le Pi et Home Assistant). Retrouvez d'autres idées dans la [rubrique domotique](/domotique/) et le guide [Zigbee2MQTT ou ZHA (Zigbee Home Automation)](/domotique/home-assistant-zigbee2mqtt-ou-zha/) si vos lampes sont Zigbee. Le lien matériel ci-dessous est un **lien partenaire Amazon** (prix à vérifier au moment de l'achat).
 
 ## Objectif
@@ -15,6 +14,14 @@ Allumer le couloir ou le cellier quand quelqu'un passe, sans interrupteur : c'es
 - Allumer une lumière à la détection et l'éteindre après 2 minutes sans mouvement.
 
 ## Durée, niveau et budget
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p>Allumer le couloir ou le cellier quand quelqu'un passe, sans interrupteur : c'est l'usage le plus simple d'un **capteur PIR** (infrarouge passif). Ici le Raspberry Pi ne commande **aucun appareil en 230 V** : il signale la présence à Home Assistant, qui allume vos lampes connectées existantes. C'est plus sûr et plus souple. Les messages passent par **MQTT** (Message Queuing Telemetry Transport, mes</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/joy-pi-note-2-unboxing/coffret-mousse-ouvert-joy-pi-note-2.webp" alt="raspberry pi detecteur presence pir eclairage" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 <div class="tableau empile">
 <table>
@@ -269,6 +276,11 @@ Pour ce mode nuit, mieux vaut une ampoule réellement dimmable, sinon elle passe
 - **Détections sans personne** : source de chaleur ou courant d'air chaud dans le champ (radiateur, fenêtre au soleil) ; baissez la sensibilité.
 - **`RuntimeError`/erreur de GPIO sur Pi 5** : n'utilisez pas RPi.GPIO ; vérifiez que `python3-lgpio` est installé et que le venv a été créé avec `--system-site-packages`.
 - **`GPIO busy`** : un autre programme utilise déjà GPIO4 (ex. 1-Wire activé) ; changez `PIR_GPIO`.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Retenez l’essentiel de ce guide et vérifiez le prix du jour sur la fiche marchand avant d’acheter.</p>
+</section>
 
 ## Questions fréquentes
 

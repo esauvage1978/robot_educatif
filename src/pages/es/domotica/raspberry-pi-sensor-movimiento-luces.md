@@ -4,6 +4,13 @@ title: "PIR en Raspberry Pi: luces con Home Assistant"
 description: "Sensor HC-SR501 en Raspberry Pi 4/5, MQTT y automatización de luz en pasillo. Cableado GPIO, script Python y FAQ."
 updated: "2 de noviembre de 2026"
 ---
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-respuesta-en-30-segundos">La respuesta en 30 segundos</h2>
+<p>> **Respuesta rápida (noviembre 2026)** — Un **PIR** (infrarrojo pasivo) en **GPIO** avisa a **Home Assistant (HA)**; HA enciende la luz conectada (Zigbee, Wi-Fi o cableada vía relé). El Pi **no conmuta 230 V** directamente.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/joy-pi-note-2-unboxing/coffret-mousse-ouvert-joy-pi-note-2.webp" alt="raspberry pi sensor movimiento luces" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/es/domotica/">Domótica</a> · PIR y luces</nav>
 
@@ -83,6 +90,11 @@ Entre 23:00 y 6:00, `brightness_pct: 15` en `light.turn_on` para no despertar a 
 - **Pi 5:** use gpiozero + lgpio, no RPi.GPIO legacy.  
 - **Falsos disparos:** ventana, radiador o corriente de aire en el cono del PIR.  
 - **230 V:** nunca soldar red eléctrica al GPIO; use enchufes inteligentes o relés en caja adecuada.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+<p>Quédese con los pasos clave y compruebe el precio del día en la ficha del vendedor antes de comprar.</p>
+</section>
 
 ## FAQ
 

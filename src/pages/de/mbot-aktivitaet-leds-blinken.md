@@ -14,8 +14,15 @@ faqSchema:
   - question: "Ich finde keine mBot-LED-Blöcke — was tun?"
     answer: "mBot-Erweiterung aktivieren (Gerät → mBot) und die Anleitung mBot-Blöcke installieren befolgen."
 ---
-
 Einige Links auf dieser Seite sind Affiliate-Links (Amazon.de). Bei einem Kauf können wir eine Provision erhalten — ohne Mehrkosten für Sie.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="die-antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p>Einige Links auf dieser Seite sind Affiliate-Links (Amazon.de). Bei einem Kauf können wir eine Provision erhalten — ohne Mehrkosten für Sie.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/lot1/mbot-premier-hero.webp" alt="mbot aktivitaet leds blinken" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 > **Direkte Antwort (Oktober 2026)** — In **mBlock 5** (Makeblock-Blocksoftware, nah an **Scratch**): **Start**-Ereignis, **Schleife**, **RGB-LED**-Blöcke und **warten** zum Farbwechsel am **klassischen mBot**; **hochladen** im Modus **Upload**, wenn der Roboter **ohne USB-Kabel** blinken soll.
 
@@ -170,6 +177,11 @@ Fazit: Sie haben RGB-LEDs genutzt und **Schleifen**, **Variablen** und optional 
 | Farben blass oder falsch | RGB außerhalb 0–255 | Jede Komponente **0 bis 255** |
 
 Bluetooth-Probleme im Live-Modus? Erst **USB** nutzen — siehe [mBlock Bluetooth](/de/mblock-bluetooth-probleme/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Die drei LED-Aktivitäten festigen Schleifen, RGB und Upload. Danach lohnt sich die Distanzmessung mit dem Ultraschallsensor.</p>
+</section>
 
 ## FAQ
 

@@ -14,8 +14,15 @@ faqSchema:
   - question: "Non trovo i blocchi LED mBot — cosa controllo?"
     answer: "Attiva l’estensione mBot (Dispositivo → mBot) e segui la guida installare blocchi mBot. Senza i blocchi arancioni non puoi regolare i LED RGB."
 ---
-
 Alcuni link in questa pagina sono di affiliazione (Amazon.it). Se acquisti tramite questi link, possiamo ricevere una commissione senza costi aggiuntivi.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-risposta-in-30-secondi">La risposta in 30 secondi</h2>
+<p>In mBlock 5 (software a blocchi Makeblock, simile a Scratch), impila avvio, ciclo, blocchi LED RGB e attendi sul mBot classico; carica in modalità Carica (Upload) se il robot deve lampeggiare senza cavo USB.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/lot1/mbot-premier-hero.webp" alt="attivita mbot far lampeggiare led" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 > **Risposta diretta (ottobre 2026)** — In **mBlock 5** (software a blocchi Makeblock, simile a **Scratch**), impila **avvio**, **ciclo**, blocchi **LED RGB** e **attendi** sul **mBot classico**; **carica** in modalità **Carica (Upload)** se il robot deve lampeggiare **senza cavo USB**.
 
@@ -170,6 +177,11 @@ Conclusione: hai **usato** i LED RGB e visto **cicli**, **variabili** e **blocch
 | Colori spenti o sbagliati | RGB fuori range | Ogni componente **0–255** |
 
 Problemi Bluetooth in Live? Usa l’**USB** e consulta [mBlock Bluetooth](/it/mblock-bluetooth-problemi/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Le tre attività LED coprono cicli, RGB e Upload. Passate alla misura delle distanze quando il lampeggio è stabile.</p>
+</section>
 
 ## FAQ
 

@@ -4,12 +4,19 @@ title: "mBot-Zubehör: mBuild-Sensoren, Packs und Erweiterungen (Ratgeber 2026)"
 description: "Zubehör für mBot (RJ25) und mBot2 (mBuild): Ultraschallsensoren, LEDs, Packs und Makeblock-Erweiterungen. Womit Sie das Basis-Kit ergänzen."
 updated: "31. Oktober 2026"
 ---
-
 Einige Links auf dieser Seite sind Affiliate-Links. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision — ohne Mehrkosten für Sie. Prüfen Sie den aktuellen Preis auf Amazon.de vor dem Kauf.
 
 Sobald Ihr **mBot** läuft, verlängert **Zubehör** die Lebensdauer des Kits: neue Aufgaben, Reparaturen oder mechanische Varianten. Der klassische Fehler ist, Käufe ohne klares Ziel anzuhäufen. Besser ist **ein Sensor mit einem Projekt** als ein Schrank voller inkompatibler Kartons.
 
 Auf dem **klassischen mBot** (oft mBot v1 genannt) hat die Platine **mCore** (das „Gehirn“ des Roboters) **RJ25**-Anschlüsse. Das sind kleine rechteckige Stecker, ähnlich einer Telefonbuchse, nummeriert von **1 bis 4**. Jeder Makeblock-RJ25-Sensor wird an den Anschluss gesteckt, den **seine eigene** Anleitung nennt.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="die-antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p>Einige Links auf dieser Seite sind Affiliate-Links. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision — ohne Mehrkosten für Sie. Prüfen Sie den aktuellen Preis auf Amazon.de vor dem Kauf.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/guides-2026/mbot-rj25-ports.svg" alt="mbot zubehoer einstieg" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 ![Schema der RJ25-Anschlüsse 1 bis 4 auf der mCore-Platine des klassischen mBot](/images/blog/guides-2026/mbot-rj25-ports.svg)
 
@@ -81,3 +88,8 @@ Suchen Sie getrennt nach Generation, damit RJ25- und mBuild-Teile nicht vermisch
 **In der Praxis**: Ein **neuer Sensor** plus ein **neues Ziel** (Parcours, Alarm, Zähler) wecken die Begeisterung neu, ohne die Käufe zu vervielfachen. Ideen für kurze Sitzungen finden Sie unter [mBot-Projekte in einer Stunde](/de/mbot-ein-stunden-projekte/).
 
 *Autor: Emmanuel Sauvage.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Zuerst wiederaufladbare Batterien und ein klares Lernziel — dann erst Zusatzsensoren. Im mBot-Karton sind Ultraschall und Linienfolger schon dabei.</p>
+</section>

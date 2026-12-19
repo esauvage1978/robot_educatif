@@ -6,8 +6,15 @@ updated: "2 November 2026"
 shareTitle: "Raspberry Pi PIR motion lighting with Home Assistant"
 shareDescription: "Wire HC-SR501 to GPIO4, publish MQTT occupancy, automate hall lights—no mains on the Pi."
 ---
-
 *Also available in [French](/domotique/raspberry-pi-detecteur-presence-pir-eclairage/).*
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>*Also available in [French](/domotique/raspberry-pi-detecteur-presence-pir-eclairage/).*</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/joy-pi-note-2-unboxing/coffret-mousse-ouvert-joy-pi-note-2.webp" alt="raspberry pi pir motion lighting" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/smart-home/">Smart home</a> · PIR motion lighting</nav>
 
@@ -141,6 +148,11 @@ data:
 ## systemd
 
 Run the script as a service with MQTT environment variables — same pattern as the [door sensor project](/en/smart-home/raspberry-pi-door-sensor-notification/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Keep the key steps from this guide and check today’s price on the retailer page before you buy.</p>
+</section>
 
 ## FAQ
 

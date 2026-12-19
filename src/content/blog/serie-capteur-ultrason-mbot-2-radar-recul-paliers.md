@@ -20,6 +20,13 @@ relatedLinks:
   - title: "Dépannage Bluetooth / mBlock"
     href: "/mblock-bluetooth-erreurs-frequentes-depannage/"
 ---
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p>Avec le capteur ultrason branché sur le port RJ25 du mBot, programme trois zones : au-delà de 70 cm silence, entre 35 et 70 cm un bip toutes les 1 s, en dessous de 35 cm un bip toutes les 0,25 s. Tu réutilises la variable `distance_cm` de la [partie 1](/serie-capteur-ultrason-mbot-1-mesurer-distance/) et tu ajoutes des blocs `attendre` pour respecter la cadence.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/serie-capteur-ultrason-mbot-2-radar-recul-paliers.webp" alt="serie capteur ultrason mbot 2 radar recul paliers" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/categorie/mbot/">Activités mBot</a> · Série capteur ultrason (2/4)</nav>
 
@@ -152,6 +159,11 @@ Blocs typiques nécessaires :
 ## Étape suivante
 
 Dans l’activité 3, on va garder l’idée du radar, mais au lieu de 2 cadences fixes (1 s / 0,25 s), on fera une **cadence qui dépend de la distance** : plus on est proche, plus ça bip vite.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Retenez l’essentiel de ce guide et vérifiez le prix du jour sur la fiche marchand avant d’acheter.</p>
+</section>
 
 ## FAQ rapide
 

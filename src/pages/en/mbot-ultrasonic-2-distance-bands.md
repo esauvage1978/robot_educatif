@@ -9,6 +9,13 @@ faqSchema:
   - question: "The beeps never change rhythm. Why?"
     answer: "Confirm you compare distance_cm with the thresholds 70 and 35, and that each beep branch contains a wait block. Without it, the loop runs too fast."
 ---
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>With the ultrasonic sensor plugged into the mBot RJ25 port, program three zones: beyond 70 cm, silence; between 35 and 70 cm, one beep every 1 s; below 35 cm, one beep every 0.25 s. You reuse the `distance_cm` variable from [part 1](/en/mbot-ultrasonic-1-measure-distance/) and add `wait` blocks so the rhythm holds.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/serie-capteur-ultrason-mbot-2-radar-recul-paliers.webp" alt="mbot ultrasonic 2 distance bands" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/categorie/mbot/">mBot activities</a> · Ultrasonic sensor series (2/4)</nav>
 
@@ -141,6 +148,11 @@ Typical blocks you need:
 ## Next step
 
 In activity 3, you keep the radar idea, but instead of 2 fixed rates (1 s / 0.25 s), you make a **rate that depends on the distance**: the closer you are, the faster it beeps.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Keep the key steps from this guide and check today’s price on the retailer page before you buy.</p>
+</section>
 
 ## Quick FAQ
 

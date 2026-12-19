@@ -17,7 +17,6 @@ faqSchema:
   - question: "What if SPIKE is sold out?"
     answer: "See our SPIKE alternatives guide: mBot2 and Arduino kits such as ELEGOO for STEM projects at a lower budget."
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,6 +40,14 @@ faqSchema:
   ]
 }
 </script>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>LEGO Education is still the benchmark when a child wants to build with Technic bricks and code a hub: SPIKE (Essential and Prime), WeDo 2.0 for early primary, and BricQ for science-first sessions. Direct SPIKE sales ended on 30 June 2026 — check reseller stock before you buy.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/lego-spike-essential.webp" alt="lego education brand" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/">Educational robots</a> · <a href="/en/brands/">Brand pages</a> · LEGO Education</nav>
 
@@ -186,3 +193,8 @@ faqSchema:
 <li><a href="/en/best-programmable-robot-for-kids/">Best programmable robot for kids</a></li>
 <li><a href="/en/brands/">All brand pages</a></li>
 </ul>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>LEGO Education still leads on bricks and FLL; after SPIKE direct sales ended in 2026, compare reseller stock with Makeblock or ELEGOO alternatives.</p>
+</section>
