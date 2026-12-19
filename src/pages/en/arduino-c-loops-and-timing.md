@@ -2,17 +2,40 @@
 layout: ../../layouts/EnPost.astro
 title: "Arduino C: loops and timing (delay vs millis)"
 description: "Arduino for and while loops, counters, and timing: delay blocks the robot, millis does not. Twenty corrected exercises on beeps, sensors and cadence."
-updated: "2 November 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/products/mbot.webp"
 faqSchema:
   - question: "Why is delay() a problem on a robot?"
     answer: "delay() is simple, but it blocks the whole program. A robot that runs delay(5000) cannot read its sensors for five seconds, so it cannot react to an obstacle. A while loop inside loop() can keep rereading sensors."
   - question: "How does millis() time an action without blocking?"
     answer: "Store last, the previous instant, and act when now - last is at least the period. loop() keeps running between ticks, so a blink or a beep can happen while buttons are still read."
+  - question: "Should I practice on an mBot or a bare Arduino UNO?"
+    answer: "Either works for this lesson. An mBot lets you hear motors and see motion while you fix timing; a UNO with Serial is enough for the exercises."
 ---
+
+Some links are affiliate links. We may earn a commission at no extra cost to you.
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/arduino-c/">Arduino C</a> · Lesson 4 — loops and timing</nav>
 
-> **Direct answer (November 2026)** — In robotics, a **`while`** loop inside **`loop()`** rereads the sensors continuously; **`delay()`** is simple but **blocks** the whole program; **`millis()`** lets a blink or a beep happen **without** freezing the reading of the buttons.
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">The answer in 30 seconds</h2>
+<p>Use a <strong><code>while</code></strong> loop inside <strong><code>loop()</code></strong> to reread sensors. <strong><code>delay()</code></strong> is fine for Serial demos but <strong>blocks</strong> the robot. Prefer <strong><code>millis()</code></strong> for beeps and blinks without freezing obstacle detection.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="mBot Arduino-compatible robot for timing exercises" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Timing patterns to remember</h2>
+<ul>
+<li><strong><code>for</code>:</strong> known repeat count (five beeps).</li>
+<li><strong><code>while</code>:</strong> wait for a button or keep polling a sensor.</li>
+<li><strong><code>delay()</code>:</strong> pauses everything — never inside reactive navigation.</li>
+<li><strong><code>millis()</code>:</strong> non-blocking ticks — compare <code>now - last</code> to your period.</li>
+<li><strong>Hardware:</strong> <a href="/go/az-us-d15f4ee758/">Makeblock mBot</a> or any Arduino UNO — Checked on 19/12/2026.</li>
+</ul>
+</section>
 
 ![mBot / Arduino setup for timing exercises](/images/products/mbot.webp)
 
@@ -29,6 +52,17 @@ In robotics, loops are used to:
 - produce a cadence (beeps, blinking).
 
 Be careful: a robot that runs `delay(5000)` can no longer react for 5 seconds. That is why `millis()` is useful for **non-blocking timing**.
+
+<div class="tableau empile">
+<table>
+<thead><tr><th scope="col">Technique</th><th scope="col">Robot keeps reading sensors?</th><th scope="col">Typical use</th></tr></thead>
+<tbody>
+<tr><td><code>delay()</code></td><td>No — frozen</td><td>Serial-only demos, one-off pauses</td></tr>
+<tr><td><code>while</code> in <code>loop()</code></td><td>Yes — if body stays short</td><td>Wait for button, tight poll loop</td></tr>
+<tr><td><code>millis()</code> cadence</td><td>Yes</td><td>Blink, beep, print distance every 500 ms</td></tr>
+</tbody>
+</table>
+</div>
 
 The logical next step in the Arduino C series: [lesson 5 — functions and modularity](/en/arduino-c-functions-best-practices/).
 
@@ -431,3 +465,28 @@ void loop() {
 }</code></pre>
 </div>
 </details>
+
+<article class="product-box">
+<div class="product-badge">Makeblock</div>
+<h3 class="product-title">mBot — practice loops on a real chassis</h3>
+<p class="product-desc">Upload the same sketches you run on a UNO; add motors once timing is solid.</p>
+<div class="product-stage"><a href="/go/az-us-d15f4ee758/"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<div class="product-price">
+<span class="product-price-value">$69.99</span>
+<span class="product-price-kicker">Amazon.com</span>
+<span class="product-price-date">Checked on 19/12/2026</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-us-d15f4ee758/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a></div>
+</article>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Finish the twenty exercises on Serial, then load the same <code>millis()</code> pattern on an <strong>mBot</strong> drive loop: if you can blink an LED without <code>delay</code>, you can schedule motor pulses without freezing the ultrasonic read.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">Questions readers ask</h2>
+<details class="gt-fold gt-fold--faq"><summary>Why is delay() a problem on a robot?</summary><p><code>delay()</code> blocks the whole program, so the robot cannot read sensors during the wait — use <code>millis()</code> for cadence instead.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>How does millis() time an action without blocking?</summary><p>Store <code>last</code> and act when <code>millis() - last</code> reaches your period; <code>loop()</code> keeps running between ticks.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Should I practice on an mBot or a bare Arduino UNO?</summary><p>Both work. The mBot proves timing on motors; a UNO with Serial is enough for these exercises. <a href="/go/az-us-d15f4ee758/">mBot on Amazon.com</a>.</p></details>
+</section>

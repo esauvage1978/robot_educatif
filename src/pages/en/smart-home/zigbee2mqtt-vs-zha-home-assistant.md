@@ -2,14 +2,42 @@
 layout: ../../../layouts/EnPost.astro
 title: "Zigbee2MQTT or ZHA for Home Assistant: which to choose"
 description: "ZHA vs Zigbee2MQTT: architecture, dongles, setup steps, migration traps and who each suits—based on official docs, November 2026."
-updated: "2 November 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/illustrations/home-assistant-zigbee2mqtt-ou-zha.webp"
 shareTitle: "ZHA or Zigbee2MQTT for Home Assistant?"
 shareDescription: "Pick ZHA for a fast start, Zigbee2MQTT for MQTT tinkerers—dongles, setup order, and common mistakes."
+faqSchema:
+  - question: "Should beginners start with ZHA or Zigbee2MQTT?"
+    answer: "Most families should start with ZHA — it is built into Home Assistant and needs no MQTT broker."
+  - question: "Can I run ZHA and Zigbee2MQTT on one USB stick?"
+    answer: "No. One coordinator, one stack. Running both on the same stick corrupts pairing."
+  - question: "Which SONOFF dongle for US readers?"
+    answer: "The ZBDongle-E is a common pick — use our Amazon.com /go/ link and match ember vs zstack to your model."
 ---
+
+Some links are affiliate links. We may earn a commission at no extra cost to you.
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/smart-home/">Smart home</a> · Zigbee2MQTT vs ZHA</nav>
 
-> **Quick answer (November 2026)** — For most homes, start with **ZHA** (Zigbee Home Automation—the built-in Home Assistant Zigbee integration). Choose **Zigbee2MQTT** if you already run an **MQTT** broker (Message Queuing Telemetry Transport, a lightweight publish/subscribe bus) for Node-RED or scripts outside Home Assistant. Full hub: [smart-home guides](/en/smart-home/).
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">The answer in 30 seconds</h2>
+<p><strong>Default:</strong> <strong>ZHA</strong> inside Home Assistant. <strong>MQTT tinkerer:</strong> <strong>Zigbee2MQTT</strong> with Mosquitto. <strong>Never</strong> run both on the same USB coordinator.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/home-assistant-zigbee2mqtt-ou-zha.webp" alt="Zigbee dongle and Home Assistant" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Before you pick a stack</h2>
+<ul>
+<li><strong>One stick, one stack:</strong> ZHA <em>or</em> Zigbee2MQTT — not both.</li>
+<li><strong>MQTT appetite:</strong> skip Zigbee2MQTT if you do not want a broker.</li>
+<li><strong>Device support:</strong> search your exact bulb or sensor in both compatibility lists first.</li>
+<li><strong>USB placement:</strong> short extension cable away from Wi-Fi noise.</li>
+<li><strong>US dongle:</strong> <a href="/go/az-us-bc91ba396f/">SONOFF ZBDongle-E</a> — Checked on 19/12/2026.</li>
+</ul>
+</section>
 
 *Also available in [French](/domotique/home-assistant-zigbee2mqtt-ou-zha/). Canadian readers: same content on `/ca/smart-home/` with [Amazon.ca buying links](/en/best-programmable-robot-for-kids/).*
 
@@ -165,22 +193,30 @@ If Zigbee2MQTT logs **ember** or **EZSP** adapter errors on a SONOFF stick, see 
 - **Maker publishing MQTT from Pi scripts** ([door sensor tutorial](/en/smart-home/raspberry-pi-door-sensor-notification/) · [PIR lighting project](/en/smart-home/raspberry-pi-pir-motion-sensor-lighting/)): **Zigbee2MQTT**  
 - **Specific model in mind:** search it in [Z2M supported devices](https://www.zigbee2mqtt.io/supported-devices/) and ZHA device compatibility **before** you buy
 
-## FAQ
+<article class="product-box">
+<div class="product-badge">SONOFF</div>
+<h3 class="product-title">ZBDongle-E — common ZHA / Zigbee2MQTT coordinator</h3>
+<p class="product-desc">USB Zigbee 3.0 stick — pick the correct firmware driver (ember on ZBDongle-E).</p>
+<div class="product-stage"><a href="/go/az-us-bc91ba396f/"><img src="/images/products/sonoff-zbdongle-e.webp" alt="SONOFF ZBDongle-E" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<div class="product-price">
+<span class="product-price-value">$29.99</span>
+<span class="product-price-kicker">Amazon.com</span>
+<span class="product-price-date">Checked on 19/12/2026</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-us-bc91ba396f/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a></div>
+</article>
 
-**Can I run ZHA and Zigbee2MQTT on one stick?**  
-No—one USB coordinator, one stack. Two sticks means two separate Zigbee networks (rare at home).
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Start with <strong>ZHA</strong> unless MQTT is already part of your hobby. Move to <strong>Zigbee2MQTT</strong> when you need topic-level control or a device ZHA handles poorly — after checking support lists, not before buying random plugs.</p>
+</section>
 
-**Is Zigbee2MQTT “more pro”?**  
-It exposes more detail and MQTT topics; that does not automatically mean better reliability for a family setup.
-
-**Does ZHA need Mosquitto?**  
-No. Zigbee2MQTT does.
-
-**Pi 3 enough for Zigbee2MQTT?**  
-Official docs recommend at least a **Raspberry Pi 4** for the add-on; ZHA on a Pi 3 can still work for small networks.
-
-**Where to buy dongles in Canada?**  
-Use **Amazon.ca** listings in our [best Zigbee dongle](/en/smart-home/best-zigbee-dongle-home-assistant/) table (ZBDongle-E and ZBT-2 rows include CA links).
+<section class="gt-faq">
+<h2 id="gt-faq-title">Questions readers ask</h2>
+<details class="gt-fold gt-fold--faq"><summary>Should beginners start with ZHA or Zigbee2MQTT?</summary><p><strong>ZHA</strong> — built in, no broker, faster first pairing.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Can I run ZHA and Zigbee2MQTT on one USB stick?</summary><p><strong>No.</strong> One coordinator, one stack.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Which SONOFF dongle for US readers?</summary><p><a href="/go/az-us-bc91ba396f/">ZBDongle-E on Amazon.com</a> — match <code>ember</code> vs <code>zstack</code> to your model.</p></details>
+</section>
 
 More: [Install Home Assistant on Pi 5](/en/smart-home/install-home-assistant-raspberry-pi-5/) · [Zigbee temperature sensor](/en/smart-home/zigbee-temperature-sensor/) · [best Zigbee dongle](/en/smart-home/best-zigbee-dongle-home-assistant/) · [smart-home protocols](/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/) · [SONOFF brand context](/en/sonoff-brand/).
 
