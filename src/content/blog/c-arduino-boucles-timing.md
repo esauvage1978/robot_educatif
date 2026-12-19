@@ -16,9 +16,46 @@ categories:
   - "Arduino"
   - "Programmation"
   - "Débutant"
+faqSchema:
+  - question: "Quand utiliser delay() sur un robot ?"
+    answer: "Pour un premier exercice ou un effet très simple ; dès qu’un capteur doit rester lu, préférez millis()."
+  - question: "millis() suffit-il pour plusieurs tâches ?"
+    answer: "Oui : un timer par cadence (lastA, lastB) évite de bloquer loop()."
+  - question: "Quel matériel pour ces exercices ?"
+    answer: "Une carte Arduino UNO ou un mBot (carte compatible) avec câble USB et Arduino IDE 2.x."
 ---
 
 <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/programmation/arduino-c/">Arduino C</a> · Leçon 4 — boucles et timing</nav>
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>En robotique, une boucle **while** dans **loop()** relit les capteurs en continu. **delay()** est simple mais bloque tout le programme pendant l’attente. **millis()** permet clignotement, bips ou lecture capteur **sans** figer les boutons ni l’ultrason — c’est la base du timing non bloquant sur mBot et Arduino.</p>
+</div><div class="ans-i"><img src="/images/products/mbot.webp" alt="Robot mBot pour exercices Arduino" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant de coder</h2>
+<p class="gt-section-intro">Boucles et timing sur un robot : trois habitudes qui évitent un programme qui ne réagit plus aux obstacles.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Prérequis</h3><p class="gt-point__text">Avoir vu conditions et structure de sketch (leçons 1 à 3 du parcours Arduino C).</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">delay()</h3><p class="gt-point__text">Chaque delay() fige toute la boucle : un obstacle pendant delay(5000) n’est pas vu.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">millis()</h3><p class="gt-point__text">Stockez le dernier instant (unsigned long) et comparez now - last au lieu d’attendre.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Matériel conseillé pour s’entraîner</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Makeblock</b></div>
+<div><h3 class="pname">mBot</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="mBot Makeblock" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Carte compatible Arduino</li><li>Capteurs pour tester timing réel</li><li>Guides mBlock et Arduino sur ce site</li></ul><p><strong>−</strong></p><ul><li>Piles à prévoir</li><li>mBlock sur ordinateur</li></ul><p><strong>Principal défaut :</strong> Les exercices de cette leçon marchent aussi sur une UNO seule au bureau.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>89,99 €</b></span><span class="when">Relevé le 6 novembre 2026</span><a class="cta v" href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a> </div>
+</article></div></div>
+</section>
 
 > **Réponse directe (novembre 2026)** — En robotique, une boucle **`while`** dans **`loop()`** relit les capteurs en continu ; **`delay()`** est simple mais **bloque** tout le programme ; **`millis()`** permet un clignotement ou un bip **sans** figer la lecture des boutons.
 
@@ -439,4 +476,27 @@ void loop() {
 }</code></pre>
 </div>
 </details>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Réservez delay() aux tout premiers essais sur le moniteur série. Dès qu’un robot doit lire un capteur en même temps qu’il clignote ou biper, passez à millis() et à un timer par tâche — c’est le même réflexe que sur un mBot ou une voiture Arduino en évitement d’obstacles.</p>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Quand utiliser delay() sur un robot ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Pour un exercice isolé ou une pause volontaire ; dès qu’un capteur doit rester lu, évitez les longs delay().</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">millis() suffit-il pour plusieurs tâches ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Oui : une variable last par cadence (bip, lecture ultrason, LED) dans la même loop().</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Que se passe-t-il après 49 jours avec millis() ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Le compteur déborde ; la soustraction unsigned now - last reste correcte si les périodes sont courtes.</p></div>
+</details>
+</div>
+</section>
 

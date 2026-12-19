@@ -19,7 +19,55 @@ relatedLinks:
     href: "/mise-en-route-raspberry-pi-3-modele-b/"
   - title: "Raspberry Pi ou kit robot pour ado"
     href: "/raspberry-pi-ou-kit-robot-ado-guide/"
+faqSchema:
+  - question: "Faut-il encore acheter un Raspberry Pi 3 en 2026 ?"
+    answer: "Seulement en réutilisation ou pour un script très léger ; un Pi 4 ou Pi 5 est plus raisonnable en neuf."
+  - question: "Pi 4 ou Pi 5 pour un premier projet ?"
+    answer: "Le Pi 4 reste un bon compromis ; le Pi 5 gagne en CPU, RAM et PCIe, avec alimentation 27 W et budget plus élevé."
+  - question: "4 Go ou 8 Go de RAM sur le Pi 5 ?"
+    answer: "4 Go pour serveur léger ou premier robot ; 8 Go dès qu’une caméra ou plusieurs services tournent en parallèle."
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Pour un achat neuf en 2026, visez le <strong>Raspberry Pi 5</strong> (USB 3, PCIe, jusqu’à 16 Go de RAM). Le <strong>Pi 4</strong> reste pertinent si le prix baisse. Le <strong>Pi 3</strong> ne se justifie que pour réutiliser du matériel ou des scripts GPIO très légers — sans USB 3 ni marge mémoire.</p>
+</div><div class="ans-i"><img src="/images/blog/raspberry-pi-comparatif-2026/gamme-pi-opt.jpg" alt="Plusieurs cartes Raspberry Pi côte à côte" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant d’acheter</h2>
+<p class="gt-section-intro">Pi 3, 4 ou 5 : trois critères qui changent la faisabilité réelle de vos projets, pas seulement le prix catalogue.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">RAM</h3><p class="gt-point__text">1 Go sur le Pi 3 limite navigateur et compilation ; 4 Go sur le Pi 5 couvre un usage bureau correct.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Alimentation</h3><p class="gt-point__text">Le Pi 5 demande une alimentation 27 W (5 A) ; une alim de Pi 4 peut démarrer puis baisser sous charge USB.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Stockage</h3><p class="gt-point__text">Le Pi 5 accélère la microSD ; le PCIe ouvre un SSD NVMe via HAT pour Home Assistant ou NAS.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Les cartes recommandées en un coup d’œil</h2>
+<div class="rx"><div class="cmp">
+<article class="cmp-c v">
+<div class="brand"><b>Raspberry Pi</b></div>
+<div><h3 class="pname">Raspberry Pi 5 (8 Go)</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-7dc730fd5d/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/blog/raspberry-pi-comparatif-2026/pi3-pi4-pi5-axes.svg" alt="Schéma comparatif Pi 3, 4 et 5" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Cortex-A76, PCIe, jusqu’à 16 Go selon variante</li><li>Idéal Home Assistant, caméra, dev</li><li>GPIO 40 broches</li></ul><p><strong>−</strong></p><ul><li>Carte nue : alim, boîtier, microSD en plus</li><li>Chauffe sans dissipateur</li></ul><p><strong>Principal défaut :</strong> Budget total plus élevé que l’ancienne génération.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>209,09 €</b></span><span class="when">Relevé le 9 novembre 2026</span><a class="cta v" href="/go/az-fr-7dc730fd5d/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a> </div>
+</article>
+<article class="cmp-c v">
+<div class="brand"><b>Raspberry Pi</b></div>
+<div><h3 class="pname">Raspberry Pi 5 (4 Go)</h3></div>
+<div class="cmp-body">
+<img src="/images/blog/raspberry-pi-comparatif-2026/pi3-pi4-pi5-axes.svg" alt="Raspberry Pi 5 quatre Go" width="600" height="600" loading="lazy" decoding="async" />
+<div class="feat"><p><strong>+</strong></p><ul><li>Même SoC que la version 8 Go</li><li>Entrée de gamme « neuf » courante</li><li>Serveur léger ou petit robot</li></ul><p><strong>−</strong></p><ul><li>Moins de marge multitâche</li><li>Accessoires obligatoires</li></ul><p><strong>Principal défaut :</strong> Limite plus vite dès qu’une caméra et un bureau tournent ensemble.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>140,82 €</b></span><span class="when">Relevé le 9 novembre 2026</span></div>
+</article>
+</div></div>
+</section>
 
 Entre le **[Raspberry Pi](/marque-raspberry-pi/) 3 Modèle B**, le **Pi 4 Modèle B** et le **Pi 5**, l’écart n’est pas qu’une question de **prix** : **USB 3**, **Ethernet véritablement gigabit**, **double sortie vidéo**, puis sur le Pi 5 **PCIe** et des **barrettes jusqu’à 16 Go**, changent la faisabilité de beaucoup de projets. Ce comparatif résume les **fiches techniques**, donne des **fourchettes de prix** indicatives et aide à **trancher** selon votre scénario.
 
@@ -204,24 +252,33 @@ Les prix des Raspberry Pi **bougent souvent** (ruptures, marges revendeur, TVA, 
 
 **En bref** : **Pi 3** = **référence historique** utile mais **serrée** ; **Pi 4** = un bon compromis réseau et USB pour beaucoup de projets ; **Pi 5** = **plafond performance et RAM**, au prix de la **complexité thermique** et du **coût**.
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>En neuf, partez sur un Pi 5 (4 Go pour un premier projet léger, 8 Go si Home Assistant, caméra ou compilation). Gardez le Pi 4 si le prix est nettement inférieur et que vous n’avez pas besoin du PCIe. N’achetez un Pi 3 qu’en occasion ou pour recycler une carte déjà là.</p>
+</section>
 
-### Faut-il encore acheter un Raspberry Pi 3 en 2026 ?
-
-Seulement si vous en avez déjà un, ou pour un usage très léger. Pour un achat neuf, le Pi 4 ou le Pi 5 restent plus raisonnables, surtout dès qu’il y a de l’USB 3 ou plusieurs programmes.
-
-### Pi 4 ou Pi 5 pour un premier projet ?
-
-Le Pi 4 reste un bon compromis réseau et USB. Le Pi 5 gagne en puissance et en RAM, mais demande l’alimentation 27 W, un peu plus d’attention à la chaleur, et un budget plus élevé.
-
-### Quelle alimentation pour le Pi 5 ?
-
-L’alimentation officielle 27 W, ou un chargeur USB-C de qualité qui fournit vraiment 5 V et 5 A. Une alim de Pi 4 peut démarrer la carte, puis montrer ses limites dès qu’un port USB tire du courant.
-
-### 4 Go ou 8 Go de RAM ?
-
-4 Go suffisent pour un premier robot ou un serveur léger. 8 Go (ou plus sur le Pi 5) deviennent utiles dès qu’une caméra ou plusieurs services tournent en même temps.
-
-### Le Pi 5 remplace-t-il un ordinateur ?
-
-Pour le web, le code et un peu de bureautique, oui, avec écran, clavier et une carte microSD correcte. Pour un jeu récent ou un montage vidéo lourd, non.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Faut-il encore acheter un Raspberry Pi 3 en 2026 ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Seulement en réutilisation ou pour un usage très léger. Pour un neuf, préférez Pi 4 ou Pi 5 dès qu’il faut USB 3 ou plus de RAM.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Pi 4 ou Pi 5 pour un premier projet ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Le Pi 4 reste un bon compromis. Le Pi 5 apporte CPU, RAM et PCIe, avec alimentation 27 W et dissipation à prévoir.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Quelle alimentation pour le Pi 5 ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>L’alimentation officielle 27 W (5 V / 5 A) ou un chargeur USB-C équivalent de qualité.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">4 Go ou 8 Go de RAM ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>4 Go pour serveur léger ou robot simple ; 8 Go si caméra, bureau et services tournent en parallèle.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Le Pi 5 remplace-t-il un ordinateur ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Pour le web, le code et un peu de bureautique, oui avec écran et bonne microSD. Pas pour jeu récent ou montage vidéo lourd.</p></div>
+</details>
+</div>
+</section>
