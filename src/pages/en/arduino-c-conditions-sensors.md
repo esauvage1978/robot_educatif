@@ -37,7 +37,7 @@ faqSchema:
 </ul>
 </section>
 
-**Conditions** (`if`, `else if`, `else`) decide what to do based on the state of the world: measured distance, button pressed, low light. This is lesson 3 of our [Arduino course](/en/arduino/).
+**Conditions** (`if`, `else if`, `else`) decide what to do based on the state of the world: measured distance, button pressed, low light. This is lesson 3 of the [Arduino C hub](/en/arduino-c/) ([intro hub](/en/arduino/) lists the same track with kit notes).
 
 In robotics you constantly write rules like:
 

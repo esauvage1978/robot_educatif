@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "LEGO Education brand guide: SPIKE, WeDo and BricQ"
 description: "LEGO Education guide: SPIKE Essential and Prime, WeDo, BricQ, apps, ages, school and home, prices and SPIKE alternatives after direct sales ended in June 2026."
-updated: "16 November 2026"
+updated: "19 December 2026"
 faqSchema:
   - question: "What is LEGO Education for a child?"
     answer: "LEGO Education sells Technic brick kits with a programmable hub: SPIKE for primary and middle school, WeDo for younger learners, and BricQ for hands-on science lessons."
@@ -24,7 +24,7 @@ faqSchema:
   "name": "LEGO Education",
   "url": "https://education.lego.com/",
   "description": "Educational robotics and STEM brick kits for schools and families.",
-  "dateModified": "2026-11-16"
+  "dateModified": "2026-12-19"
 }
 </script>
 <script type="application/ld+json">
@@ -46,14 +46,12 @@ faqSchema:
 <h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
 <p>LEGO Education is still the benchmark when a child wants to build with Technic bricks and code a hub: SPIKE (Essential and Prime), WeDo 2.0 for early primary, and BricQ for science-first sessions. Direct SPIKE sales ended on 30 June 2026 — check reseller stock before you buy.</p>
 </div>
-<figure class="gt-answer__media"><img src="/images/products/lego-spike-essential.webp" alt="lego education brand" width="1200" height="675" loading="eager" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/images/products/lego-spike-essential.webp" alt="LEGO Education SPIKE Essential kit with Technic hub" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/">Educational robots</a> · <a href="/en/brands/">Brand pages</a> · LEGO Education</nav>
 
-> **Direct answer (November 2026)** — **LEGO Education** is still the benchmark when a child wants to **build with Technic bricks** and **code a hub**: **SPIKE** (Essential and Prime), **WeDo 2.0** for early primary, and **BricQ** for science-first sessions. Direct SPIKE sales ended on **30 June 2026** — check **reseller stock** before you buy.
-
-<p><em>Last updated 16 November 2026.</em></p>
+<p><em>Last updated 19 December 2026.</em></p>
 
 <div class="article-toc" role="navigation" aria-label="Table of contents">
 <p class="article-toc-title">Contents</p>
@@ -196,5 +194,5 @@ faqSchema:
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
-<p>LEGO Education still leads on bricks and FLL; after SPIKE direct sales ended in 2026, compare reseller stock with Makeblock or ELEGOO alternatives.</p>
+<p><strong>Choose LEGO when Technic building and FLL rules are non‑negotiable.</strong> Since direct SPIKE sales ended 30 June 2026, read reseller listings carefully (set number, hub generation) or open our <a href="/en/lego-spike-alternatives-2026/">SPIKE alternatives</a> and <a href="/en/lego-education-computer-science-ai-2026-spike-prime-alternatives/">CS &amp; AI kit</a> pages before you commit classroom budget.</p>
 </section>

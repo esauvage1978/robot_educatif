@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "First steps with an ESP32 on ESPHome: wiring the Plant Monitor and adding it to the Homey Pro (tutorial)"
 description: "ESP32, ESPHome and Homey Pro: Plant Monitor UART wiring, YAML, Windows pitfalls and ESPhome app version — first-build walkthrough."
-updated: "11 December 2026"
+updated: "19 December 2026"
 shareTitle: "ESP32 + ESPHome + Homey Pro: my plant sensor, pitfalls included"
 shareDescription: "From a charge-only USB cable to a Homey app that does not support ESPHome 2025.10: everything you need to know for a first ESP32."
 heroImage: "/images/blog/plant-monitor-esp32/boitier-esp32-plant-monitor.webp"
@@ -49,6 +49,7 @@ To get the readings of the [MonkMakes Plant Monitor](/en/monkmakes-plant-monitor
 <li>Use a USB-C cable that carries <strong>data</strong></li>
 <li>ESPHome <strong>2025.9.3</strong> for the Homey ESPhome app</li>
 <li>Check pot temperature before radiator thresholds</li>
+<li>Broader smart-home context: <a href="/en/smart-home/getting-started/">getting started hub</a></li>
 </ul>
 </section>
 
@@ -266,7 +267,7 @@ Keep in mind that the temperature is measured right above the pot: check it for 
 <p style="margin:0">The Plant Monitor and the other two modules shown here were sent to us by <strong>Linda Monk</strong>, who co-founded <a href="https://monkmakes.com/" rel="noopener">MonkMakes</a> with Simon Monk. Thank you! MonkMakes sells its products through retailers, listed on its <a href="https://monkmakes.com/retailers" rel="noopener">Retailers</a> page.</p>
 </div>
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Validate YAML on the bench before closing the enclosure — rewiring a Plant Monitor is quick if you catch it early.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Flash ESPHome 2025.9.3, wire TX/RX once on the bench, then pair in Homey.</strong> The Homey community app lags newest ESPHome builds — plan the version pin before you screw the case shut. UART mistakes are cheaper to fix with the Plant Monitor still loose.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">ESP32 not detected on USB?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>CP2102 driver, different cable, rear USB port.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Homey does not see the device?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESPHome 2025.9.3 and updated ESPhome app.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Swapped TX and RX?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sensor TX goes to ESP32 RX (GPIO16) and vice versa.</p></div></details></div></section>

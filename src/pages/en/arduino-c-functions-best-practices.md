@@ -380,7 +380,7 @@ void loop() {
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
-<p>Split <strong>loop()</strong> into small functions with <strong>parameters</strong>, apply <strong>DRY</strong> on thresholds, and reserve <strong>globals</strong> for real shared state — that is how a robot sketch stays readable after <a href="/en/arduino-c-loops-and-timing/">lesson 4 timing</a>.</p>
+<p><strong>Graduate the course here:</strong> split <strong>loop()</strong> into named helpers with parameters, apply <strong>DRY</strong> on thresholds, and keep globals only for shared state. Next stops: mount the chassis from the <a href="/en/arduino-robot-kit-for-kids/">kit guide</a> or reuse logic in <a href="/en/10-free-mbot-classroom-projects/">mBlock classroom projects</a> while comparing generated C.</p>
 </section>
 
 <section class="gt-faq">

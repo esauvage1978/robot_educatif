@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "Arduino lesson 1: setup(), loop() and Serial Monitor"
 description: "How an Arduino sketch works: setup() runs once, loop() repeats, and Serial helps you debug. Lesson 1 of the Arduino C course, with 12 exercises and answers."
-updated: "2 November 2026"
+updated: "19 December 2026"
 shareTitle: "Arduino C lesson 1 — sketch structure"
 shareDescription: "setup(), loop(), compile and Serial.println — first steps on any UNO-class board."
 faqSchema:
@@ -19,16 +19,17 @@ heroImage: "/images/illustrations/c-arduino-environnement-structure-sketch.webp"
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
-<p><strong>Arduino lesson 1: setup(), loop() and Serial Monitor</strong> — How an Arduino sketch works: setup() runs once, loop() repeats, and Serial helps you debug. Lesson 1 of the Arduino C course, with 12 exercises and answers.</p>
+<p>Every sketch has <strong><code>setup()</code></strong> (runs once at boot) and <strong><code>loop()</code></strong> (repeats forever). Use <strong>Serial</strong> like <code>print()</code> in Python to see values on the PC — lesson 1 of the <a href="/en/arduino-c/">Arduino C course</a>, with 12 graded exercises.</p>
 </div><div class="ans-i"><img src="/images/illustrations/c-arduino-environnement-structure-sketch.webp" alt="Arduino lesson 1: setup(), loop() and Serial Monitor" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Things to check before you continue</h2>
+<h2 id="gt-points-title" class="gt-h2">Lesson 1 checklist</h2>
 <ul>
-<li>Read the prerequisites for this lesson</li>
-<li>Try a minimal version before the full project</li>
-<li>Keep a backup copy of your files</li>
+<li>Arduino IDE with board + <strong>COM port</strong> selected; <strong>Verify</strong> before <strong>Upload</strong></li>
+<li><code>Serial.begin(9600)</code> in <code>setup()</code> and the same baud in the Serial Monitor</li>
+<li>Save the sketch folder — the IDE creates a directory per <code>.ino</code> file</li>
+<li>Next: <a href="/en/arduino-c-types-variables/">lesson 2 — types and variables</a> after the blink example runs</li>
 </ul>
 </section>
 
@@ -39,11 +40,9 @@ heroImage: "/images/illustrations/c-arduino-environnement-structure-sketch.webp"
 </article>
 
 
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/arduino/">Arduino course</a> · Lesson 1</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/arduino-c/">Arduino C</a> · Lesson 1</nav>
 
-**Quick answer (November 2026)** — An Arduino **sketch** is a small C/C++ program with **`setup()`** (runs **once** at boot) and **`loop()`** (repeats forever). Use **`Serial`** (*UART text to your PC*) like `print()` in Python to see what the board is doing.
-
-This is lesson 1 of our [Arduino course](/en/arduino/); it works on any UNO-compatible board, including kits in our [Arduino robot kit guide](/en/arduino-robot-kit-for-kids/) and [best programmable robot](/en/best-programmable-robot-for-kids/).
+This is lesson 1 of the [Arduino C hub](/en/arduino-c/); it works on any UNO-compatible board, including kits in our [Arduino robot kit guide](/en/arduino-robot-kit-for-kids/) and [best programmable robot](/en/best-programmable-robot-for-kids/).
 
 ![Arduino IDE and Serial Monitor — structure of a sketch](/images/illustrations/c-arduino-environnement-structure-sketch.webp)
 
@@ -325,7 +324,7 @@ void loop() {}</code></pre>
 
 Next: [Lesson 2: types, variables and constants](/en/arduino-c-types-variables/) → · [Back to the course hub](/en/arduino/)
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Follow the steps in order, test each change, then use the links below to continue without skipping prerequisites.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Do not leave lesson 1 until Serial output matches your sketch.</strong> Baud rate mismatches look like “broken sensors” in lesson 3. Next: <a href="/en/arduino-c-types-variables/">lesson 2 types and variables</a>.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Easy</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercise 1: Write an empty sketch that compiles: empty `setup()` and `loop()`. <span class="exo-badge exo-badge--simple">Easy</span></p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Intermediate</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercise 5: Declare a constant `const int BAUD = 9600;` and use it. <span class="exo-badge exo-badge--intermediate">Intermediate</span></p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Advanced</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercise 9: Print `millis()` (milliseconds since start-up) every second. <span class="exo-badge exo-badge--advanced">Advanced</span></p></div></details>
 </div></section>
