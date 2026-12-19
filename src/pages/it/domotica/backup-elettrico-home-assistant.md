@@ -5,6 +5,14 @@ description: "Tenere Home Assistant, router e Zigbee accesi in black-out: calcol
 updated: "24 ottobre 2026"
 ---
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="risposta-in-30-secondi">La risposta in 30 secondi</h2>
+<p>Elencate HA, router e switch, misurate i watt reali e dividete Wh utili per la carica. Stazione 230 V o UPS USB con NUT a seconda del carico; automatizzate allarmi batteria e shutdown pulito del Pi.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/secours-electrique-home-assistant-onduleur-station.webp" alt="Backup elettrico per Home Assistant e rete" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
 Anche pochi secondi senza corrente riavviano Home Assistant, il router e parte dello Zigbee. In blackout più lunghi spariscono allarmi e notifiche proprio quando servirebbero. Guida per **dimensionare** il backup, scegliere **UPS o power station**, portare lo stato batteria in HA e **spegnere in sicurezza** prima dello scarico totale.
 
 Punto spesso dimenticato: la **mesh Zigbee** dipende da prese/lampade a rete — senza backup su di esse, sensori lontani possono cadere.
@@ -121,6 +129,11 @@ Dopo shutdown pulito, Pi/Green ripartono solo se **alimentazione viene tolta e r
 Dimensionare su etichetta alimentatore; dimenticare router; passthrough = UPS; carichi pesanti sulla presa di backup; integrazioni cloud batteria inutile se router morto.
 
 Vedi [installare HA](/it/domotica/installare-home-assistant-raspberry-pi-5/), [CO2 Pi](/it/domotica/raspberry-pi-co2-scd41-home-assistant/), [telecamera solare](/it/domotica/telecamera-esterna-solare-iegeek/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Senza misura, le etichette ingannano. Testate uno stacco breve con NUT attivo e arrestate HA prima che la batteria sia vuota per salvare la microSD.</p>
+</section>
 
 ## FAQ
 

@@ -3,7 +3,22 @@ layout: ../../../layouts/EnPost.astro
 title: "Backup power for Home Assistant: UPS vs power station, sizing and clean shutdown"
 description: "Keep your Pi, Green, router and Zigbee mesh alive through outages: measure loads, estimate runtime, NUT integration and automations."
 updated: "24 October 2026"
+faqSchema:
+  - question: "Is a 600 VA UPS enough for Home Assistant?"
+    answer: "Only if measured load on the backed-up strip stays modest—typically HA, router and switch, not printers or TVs. Measure each device at the plug before trusting the VA label."
+  - question: "What if my power station has no NUT USB port?"
+    answer: "Use a witness device on mains-only power so Home Assistant sees unavailable when the grid drops, then alert and shut down via automation."
+  - question: "Should I unplug the UPS from the wall to test?"
+    answer: "Yes, once the battery is full: pull the wall plug of the UPS or station, not only the device power button, and watch runtime and Zigbee for about 30 minutes."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>List HA, router, and PoE switch, measure real watts, then divide usable Wh by load for runtime. A 230 V station or USB UPS with NUT fits different setups—automate battery alerts and graceful HA shutdown before empty.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/secours-electrique-home-assistant-onduleur-station.webp" alt="Backup power for Home Assistant, router and Zigbee mesh" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 *Also available in [French](/domotique/secours-electrique-home-assistant-onduleur-station/).*
 
@@ -187,4 +202,24 @@ After **`hassio.host_shutdown`**, Pi/Green may need a **power cycle** on the bac
 
 Also: [Install Home Assistant](/en/smart-home/install-home-assistant-raspberry-pi-5/) · [CO₂ on Pi](/en/smart-home/raspberry-pi-co2-scd41-home-assistant/) · [solar outdoor camera](/en/smart-home/solar-outdoor-security-camera-iegeek/).
 
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Labels lie: only measured watts matter. Test a short unplug once NUT or MQTT works, and shut down the Pi before the battery is flat so the SD card survives the next outage.</p>
+</section>
+
+## FAQ
+
+### Is a 600 VA UPS enough for Home Assistant?
+
+Only if your **measured** load on the backed-up strip stays low—often HA plus router and switch, not printers or TVs. Use a plug-in meter on each device before you trust the VA label.
+
+### What if my power station has no NUT USB port?
+
+Use a **witness** device on mains-only power (ESP32 or a smart plug) so Home Assistant sees `unavailable` when the grid drops, then alert and shut down manually or via automation.
+
+### Should I unplug the UPS from the wall to test?
+
+Yes, once the battery is full: pull the **wall plug** of the UPS or station, not only the device power button, and watch runtime and Zigbee for 30 minutes.
+
 [All smart-home guides](/en/smart-home/)
+

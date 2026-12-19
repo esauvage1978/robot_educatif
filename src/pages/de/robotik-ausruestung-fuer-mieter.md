@@ -5,15 +5,19 @@ description: "Mieter: welchen Roboter oder Bausatz ohne Werkstatt und ohne Bohre
 updated: "8. November 2026"
 ---
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p>Als Mieter reichen Akku- oder USB-Roboter, die in eine Kiste passen: mBot oder Codey Rocky bei einem Meter Boden, sonst Tisch-Kits. Resin-Drucker, Laser und Bohrungen im Mietobjekt bleiben tabu—beim Auszug kommt alles mit.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/equipement-robotique-locataire/de.webp" alt="Tisch-Kit, Bodenroboter in einer Kiste, nichts an der Wand fixieren" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
 *Hinweis: Amazon.de-Links auf dieser Seite können uns eine Provision einbringen, ohne Mehrkosten für Sie. Die Preise stammen aus dem Amazon.de-Auszug vom 8. November 2026, 18:27 Uhr (Paris). Sie können sich ändern.*
 
 Wer zur Miete wohnt, lernt Robotik mit einem Roboter an Akku oder USB-Kabel. Er passt in eine Kiste und zieht mit um. Entscheidend ist die freie Bodenfläche, nicht die längste Datenliste. Fehlt ein freier Meter, bleibt [Codey Rocky](https://www.makeblock.com/products/buy-codey-rocky) auf dem Tisch. Den Tagespreis lesen Sie auf der Seite, die Sie öffnen. Mit einem freien Meter kostete der [mBot](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21) am selben Tag 89,99 €. Resin-Drucker, Laser, eine an die Wand geschraubte Achse und ein Unterputz-Modul bleiben draußen.
 
 Smarte Steckdosen ohne Bohren sind ein anderes Thema: [Smart Home in der Mietwohnung](/de/smart-home/smart-home-mietwohnung-ohne-bohren/). Das Alter, ohne die Mietfrage, steht im [Vergleich programmierbarer Roboter](/de/bester-programmierbarer-roboter-fuer-kinder/).
-
-![Drei Karten: Tischgerät, Bodenroboter für die Kiste, und was nicht an die Wand darf](/images/blog/equipement-robotique-locataire/de.webp)
-
-*Drei Familien für eine Mietwohnung. Schema: Robot Éducatif, November 2026.*
 
 ## Was darf ohne Zustimmung des Vermieters stehen?
 
@@ -181,6 +185,11 @@ Nach mehr als einem Schulquartal ist der kompakte Kauf oft der kleinere Betrag, 
 **Bei der Rückgabe liegt ein Karton mit Kabeln.** Ohne Loch und ohne Kleber zieht der Karton mit. Das Foto der leeren Ecke zeigt es.
 
 **Sie wollten eine Werkstatt.** Vertrag und Zimmer sind noch nicht so weit. CyberPi oder ein Arduino-Set auf dem Tisch üben Code und Sensoren, bis eine Wohnung Platz für eine Werkbank hat.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Kaufen Sie nach verfügbarem Platz und Lärm, nicht nach der längsten Feature-Liste. Eine feste Box mit Ladegerät und Schrauben verhindert Ärger beim Auszug; Testläufe am Nachmittag schonen die Nachbarn.</p>
+</section>
 
 ## FAQ
 

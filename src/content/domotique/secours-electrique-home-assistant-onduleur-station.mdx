@@ -6,6 +6,14 @@ category: "home-assistant"
 priority: 6
 ---
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p>Listez HA, box et switch PoE, mesurez les watts réels à la prise, puis calculez l’autonomie (Wh utiles ÷ watts). Une station 230 V ou une USV USB/NUT convient selon ce que vous devez alimenter ; automatisez l’alerte batterie et l’arrêt propre du Pi avant la décharge.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/secours-electrique-home-assistant-onduleur-station.webp" alt="Schéma onduleur ou station électrique pour Home Assistant et box internet" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
 Une coupure de courant de quelques secondes suffit à redémarrer Home Assistant, à couper la box internet et à faire tomber une partie du réseau Zigbee. Une coupure plus longue, c'est l'alarme, les capteurs de fuite et les notifications qui disparaissent justement au moment où l'on en aurait besoin. Ce tutoriel montre comment **dimensionner** un secours électrique pour votre installation, **choisir** entre un onduleur et une station électrique, **faire remonter l'état de la batterie** dans Home Assistant via **Network UPS Tools (NUT)** quand c'est possible, et **arrêter proprement** le serveur avant que la batterie soit vide. Il complète la [rubrique domotique](/domotique/) (autres tutoriels capteurs, ESP32 et guides d'achat) et s'appuie sur les montages déjà décrits ([ouverture de porte](/domotique/raspberry-pi-capteur-ouverture-porte-notification/), [CO2](/domotique/raspberry-pi-capteur-co2-scd41-home-assistant/), [PIR](/domotique/raspberry-pi-detecteur-presence-pir-eclairage/)). Les liens **partenaires** (ALLPOWERS, Amazon) sont signalés comme tels dans le corps de l'article.
 
 L'angle de ce tutoriel : on raisonne **appareil par appareil** (un « budget d'autonomie ») plutôt qu'en VA sur une étiquette, et on regarde un point souvent oublié : **le maillage Zigbee**, qui dépend des prises et ampoules secteur. Avant d'acheter, parcourez aussi le [guide pour débuter en domotique](/domotique/debuter-domotique-par-ou-commencer/) si vous ne savez pas encore quels capteurs prioriser pendant une coupure.
@@ -40,24 +48,6 @@ Avant d'acheter quoi que ce soit, notez sur une feuille trois colonnes — **app
 Aucun prix n'est indiqué ici car il varie trop. Les étapes 1 à 3 (mesure et calcul) ne demandent aucun achat et sont utiles même si vous ne vous équipez pas.
 
 > **Comment ce tutoriel a été vérifié** : nous n'avons pas réalisé ce montage sur un onduleur ou une station précise. Les formules sont des calculs d'énergie standard, les consommations du Home Assistant Green viennent de sa fiche officielle, et les automatisations reprennent la syntaxe de la documentation officielle de l'intégration NUT. Les chiffres de l'exemple sont des hypothèses à remplacer par vos mesures ; la fiche du fabricant de votre équipement fait foi pour le temps de bascule et l'usage permanent.
-
-## Questions fréquentes
-
-### Onduleur ou station électrique pour un Green ou un Pi 5 ?
-
-Un onduleur USB/NUT convient si vous avez déjà l'équipement et peu de watts à secourir ; une station avec sortie 230 V simplifie box + switch + chargeurs 12 V. Comparez [Home Assistant Green vs Raspberry Pi 5](/domotique/home-assistant-green-vs-raspberry-pi-5/) pour la consommation réelle visée.
-
-### Faut-il secourir les radiateurs ou gros appareils ?
-
-Non : limitez-vous au cœur réseau + domotique (HA, box, switch, routeurs Zigbee). Les tutoriels capteurs ([PIR](/domotique/raspberry-pi-detecteur-presence-pir-eclairage/), [météo BME280](/domotique/raspberry-pi-station-meteo-bme280-historique/)) restent utiles une fois le secteur revenu.
-
-### Comment tester sans risquer la panne ?
-
-Débranchez la prise murale de l'onduleur une fois la batterie pleine (comme à l'étape 5), sans couper le disjoncteur général : limitez la durée du test, notez l'autonomie réelle et ajustez l'automatisation d'arrêt. Pour le câblage des capteurs en amont, [débuter en domotique](/domotique/debuter-domotique-par-ou-commencer/) rappelle l'ordre des priorités.
-
-### Que signifient NUT, EPS et ONT dans ce tutoriel ?
-
-**NUT** (Network UPS Tools) est le protocole logiciel qui remonte l'état d'un onduleur USB vers Home Assistant. **EPS** (Emergency Power Supply) est la fonction « alimentation de secours » d'une station électrique, avec un temps de bascule annoncé par le fabricant. **ONT** (Optical Network Terminal) est la box fibre côté opérateur : sans la secourir, les notifications mobiles peuvent ne plus partir pendant la coupure. Pour le réseau Zigbee qui reste actif, voir aussi [meilleur dongle Zigbee pour Home Assistant](/domotique/meilleur-dongle-zigbee-home-assistant/) et [protocoles domotique (Zigbee, Wi-Fi, Thread, Matter)](/domotique/protocoles-domotique-zigbee-wifi-thread-matter/).
 
 ## Les étapes en un coup d'œil
 
@@ -318,5 +308,28 @@ Reprenons le point piège évoqué en tête de l'étape 7 : sans coupure brève 
 - Add-on Network UPS Tools pour Home Assistant : https://github.com/hassio-addons/addon-nut
 - Raspberry Pi, documentation (alimentation du Raspberry Pi 5) : https://www.raspberrypi.com/documentation/computers/raspberry-pi.html
 - Home Assistant, actions du Supervisor (`hassio.host_shutdown`) : https://www.home-assistant.io/integrations/hassio/
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Sans mesure, aucune étiquette VA ne suffit : additionnez uniquement les appareils indispensables et prévoyez une marge pour le switch et la box. Branchez NUT ou MQTT, testez une coupure courte, puis programmez l’arrêt HA avant que la batterie soit vide.</p>
+</section>
+
+## Questions fréquentes
+
+### Onduleur ou station électrique pour un Green ou un Pi 5 ?
+
+Un onduleur USB/NUT convient si vous avez déjà l'équipement et peu de watts à secourir ; une station avec sortie 230 V simplifie box + switch + chargeurs 12 V. Comparez [Home Assistant Green vs Raspberry Pi 5](/domotique/home-assistant-green-vs-raspberry-pi-5/) pour la consommation réelle visée.
+
+### Faut-il secourir les radiateurs ou gros appareils ?
+
+Non : limitez-vous au cœur réseau + domotique (HA, box, switch, routeurs Zigbee). Les tutoriels capteurs ([PIR](/domotique/raspberry-pi-detecteur-presence-pir-eclairage/), [météo BME280](/domotique/raspberry-pi-station-meteo-bme280-historique/)) restent utiles une fois le secteur revenu.
+
+### Comment tester sans risquer la panne ?
+
+Débranchez la prise murale de l'onduleur une fois la batterie pleine (comme à l'étape 5), sans couper le disjoncteur général : limitez la durée du test, notez l'autonomie réelle et ajustez l'automatisation d'arrêt. Pour le câblage des capteurs en amont, [débuter en domotique](/domotique/debuter-domotique-par-ou-commencer/) rappelle l'ordre des priorités.
+
+### Que signifient NUT, EPS et ONT dans ce tutoriel ?
+
+**NUT** (Network UPS Tools) est le protocole logiciel qui remonte l'état d'un onduleur USB vers Home Assistant. **EPS** (Emergency Power Supply) est la fonction « alimentation de secours » d'une station électrique, avec un temps de bascule annoncé par le fabricant. **ONT** (Optical Network Terminal) est la box fibre côté opérateur : sans la secourir, les notifications mobiles peuvent ne plus partir pendant la coupure. Pour le réseau Zigbee qui reste actif, voir aussi [meilleur dongle Zigbee pour Home Assistant](/domotique/meilleur-dongle-zigbee-home-assistant/) et [protocoles domotique (Zigbee, Wi-Fi, Thread, Matter)](/domotique/protocoles-domotique-zigbee-wifi-thread-matter/).
 
 À lire aussi : [débuter en domotique](/domotique/debuter-domotique-par-ou-commencer/), [capteur CO2 sur Raspberry Pi avec Home Assistant](/domotique/raspberry-pi-capteur-co2-scd41-home-assistant/), [capteur d'ouverture de porte et notification](/domotique/raspberry-pi-capteur-ouverture-porte-notification/), [projets ESP32 domotique](/domotique/projets-esp32-domotique/), [caméra solaire autonome](/domotique/camera-surveillance-exterieure-solaire-iegeek/) et [rubrique domotique](/domotique/).

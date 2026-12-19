@@ -16,6 +16,14 @@ faqSchema:
     answer: "On Amazon, search for 'mBot Makeblock', read the listing title (mBot or mBot2) and the photos carefully before ordering, and compare sellers."
 ---
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>The classic mBot is a small kit you build without soldering, then drive with mBlock blocks or built-in modes (line follow, obstacle avoid). Plan batteries, an adult for assembly, and USB for the first upload before trying Bluetooth.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="Assembled Makeblock mBot educational robot" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
 Are you looking for an **mBot robot** for a first taste of robotics? The **mBot** from **Makeblock** (sometimes written “m bot”) is a small robot that you build and then program. It is designed for beginners from about **8–10 years old**, with an adult helping with the assembly. By the end of this page you will know what is in the box, how to put it together without any soldering, which modes work without writing code, and how to move on to **mBlock**, Makeblock’s block-based programming software (very close to **Scratch**, the block language used in many schools).
 
 ![Assembled Makeblock mBot educational robot, three-quarter view](/images/products/mbot.webp)
@@ -114,6 +122,11 @@ At school or at home, the **USB** connection is often the simplest way to start;
 - The **RJ25** accessories of the classic mBot cannot be plugged as they are into the mBot2’s **mBuild** bus.
 
 This is not a numbered lab test: the opinion is based on Makeblock’s documentation, the kit’s common use in schools and consistency with the other mBot guides on this site. Prices shown by sellers change; check the listing on the day you buy.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Use factory modes to validate the build, then install mBlock and run your first script. Stay on the classic mBot unless you deliberately want CyberPi and the mBot2 bus—compare both in our mBot vs mBot2 guide before buying.</p>
+</section>
 
 ## Frequently asked questions
 

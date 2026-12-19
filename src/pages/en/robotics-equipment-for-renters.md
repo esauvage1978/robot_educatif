@@ -5,15 +5,19 @@ description: "Renters: which robot or kit to buy with no workshop and no drillin
 updated: "8 November 2026"
 ---
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>Renters can learn robotics with battery or USB kits that pack into one box: mBot or Codey Rocky if you have a clear metre of floor, desk kits otherwise. Skip resin printers, lasers, and anything that needs drilling—you take the gear with you when you leave.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/equipement-robotique-locataire/en.webp" alt="Desk kit, floor robot in a box, and gear you do not screw to the wall" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
 *Affiliate disclosure: Amazon affiliate links on this page may earn us a commission, at no extra cost to you. Prices are from our marketplace extract of 8 November 2026, 18:27 Paris time. They move. This page is in English for several countries: pound prices are UK listings, not a conversion, and not a US or Canadian price.*
 
 A renter can learn robotics with a battery or USB robot that lives in one box and leaves with you. The deciding fact is free floor, not the longest spec sheet. With less than a clear metre, [Codey Rocky](https://www.amazon.com/dp/B07CGH8NZ7?tag=roboteducatif-20) was £100 on 8 November 2026 and stays on a desk. With a clear metre, and AA cells bought separately, the [mBot](https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20) was £53 the same day. A teenager or adult who wants to see the wires starts from the [ELEGOO V4.0 page](https://www.elegoo.com/products/elegoo-smart-robot-car-kit-v-4-0) and checks that the UK listing title says V4.0 before paying. Resin, a laser, an arm screwed into the wall, and an in-wall electrical module stay out.
 
 Smart-home gear that plugs in without drilling is a different question: [smart home for renters](/en/smart-home/smart-home-renters-no-drilling/). Age, without the tenancy constraint, starts at [the best programmable robot for kids](/en/best-programmable-robot-for-kids/).
-
-![Three cards: desk kit, a floor robot that packs into a box, and equipment you do not fix to the wall](/images/blog/equipement-robotique-locataire/en.webp)
-
-*Three families for a rented home. Diagram: Robot Éducatif, November 2026.*
 
 ## What can you set down without asking the landlord?
 
@@ -188,6 +192,11 @@ Past one term, buying the compact robot and keeping it is often the smaller outl
 **Check-out shows a box of wires.** If there is no hole and no adhesive, the box leaves with you. The photo of the empty corner is what you show.
 
 **You wanted a workshop.** The tenancy and the room are not there yet. CyberPi, or a tabletop Arduino kit, teaches code and sensors until a home has room for a bench.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Match the robot to floor space, noise, and lease length. Keep one storage box with the charger and spare screws, test motors in your room before evening sessions, and never fix rails or modules to walls the landlord owns.</p>
+</section>
 
 ## FAQ
 

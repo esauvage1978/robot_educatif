@@ -12,6 +12,14 @@ faqSchema:
     answer: "Sì, con blocchi mBot attivi e sensore ultrasonico anteriore collegato. Le soglie in cm sono punti di partenza da adattare al vostro pavimento."
 ---
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="risposta-in-30-secondi">La risposta in 30 secondi</h2>
+<p>Oltre venti centimetri piena velocità, tra dieci e venti rallenta, sotto dieci stop e beep. Un ciclo infinito legge il sensore ultrasonico in centimetri e imposta entrambi i motori allo stesso valore.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/serie-capteur-ultrason-mbot-4-ralentir-sarreter-obstacle.webp" alt="Lezione ultrasuoni — rallentare e fermarsi davanti a un ostacolo" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
 Alcuni link di questa pagina sono di affiliazione. Se acquisti tramite questi link possiamo ricevere una commissione senza costi aggiuntivi per te.
 
 > **Risposta diretta (ottobre 2026)** — In **mBlock 5** (software a blocchi Makeblock, simile a **Scratch**) leggete la **distanza ultrasonica** in **cm** (centimetri), calcolate una **velocità** tra due soglie (es. stop a 15 cm, massima oltre 50 cm) e impostate **motore sinistro e destro** alla stessa velocità. Caricate via **USB** (cavo dati PC ↔ scheda), ostacolo **piatto** (libro): il robot **rallenta** poi **si ferma** senza urtare. Non serve codice **Arduino**.
@@ -179,6 +187,11 @@ Prima di comprare un sensore di ricambio, controllate la porta **RJ25** anterior
 - [mBlock vs Scratch](/it/mblock-vs-scratch/) per scegliere il software a scuola.
 
 ---
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Calibrate DIST_SLOW e DIST_STOP sul vostro pavimento, provate in USB e caricate solo quando il robot non trema. Riutilizzate questo blocco sicurezza prima di tornare al radar dell’episodio 3.</p>
+</section>
 
 ## FAQ
 
