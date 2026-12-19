@@ -1,8 +1,16 @@
 ---
 layout: ../../layouts/DePost.astro
 title: "OSOYOO Sport Car V1.0: Zusammenbau und Anschluss (Lektion 1, Montagetipps)"
-description: "Zusammenbau und Verkabelung des OSOYOO Sport Car V1.0: Emmanuel ist der OSOYOO-Lektion 1 gefolgt, mit einer extra Spurstange, einem richtigen Schraubendreher und etwas Spiel an den Vorderrädern."
+description: "OSOYOO Sport Car V1.0 zusammenbauen und verkabeln: Lektion 1, Servos am Shield, Batterie und Sensorkabel — Schritt-für-Schritt mit Fotos."
 updated: "12. November 2026"
+heroImage: "/images/blog/osoyoo-sport-car-v1-assemblage/voiture-cablee-osoyoo-sport-car-v1.webp"
+faqSchema:
+  - question: "Welche Anleitung für den Zusammenbau des OSOYOO Sport Car V1.0 ?"
+    answer: "Lektion 1 auf osoyoo.com (Hardware, Verkabelung, Servotest) — das offizielle Video nennt keine Teilenummern."
+  - question: "Dürfen die Vorderräder fest angezogen werden ?"
+    answer: "Nein: etwas Spiel an der Metallhülse lassen, damit die Räder frei drehen (Schritt 8 der Lektion 1)."
+  - question: "An welche Pins kommen Lenk- und Ultraschall-Servo ?"
+    answer: "Lektion 1: MG90S (orange) an D9, blauer Servo an D10 am Motor-Shield."
 shareTitle: "OSOYOO Sport Car V1.0: Zusammenbau und Anschluss"
 shareDescription: "Arduino-Bausatz nach Lektion 1: zuverlässige Anleitung, eine Spurstange extra, Spiel an der Metallhülse der Vorderräder, danach der Anschluss."
 ---
@@ -14,6 +22,13 @@ import ProductBox from '../../components/ProductBox.astro';
 **Serie OSOYOO Sport Car V1.0** — [Teil 1: Auspacken](/de/osoyoo-sport-car-v1-auspacken/) · Sie sind bei Teil 2 (Zusammenbau und Anschluss) · [Teil 3: Inbetriebnahme und Nutzung](/de/osoyoo-sport-car-v1-inbetriebnahme/).
 
 > **Kurzantwort** — Nach dem [Auspacken](/de/osoyoo-sport-car-v1-auspacken/) habe ich den **OSOYOO Sport Car V1.0 zusammengebaut und angeschlossen**. Ich habe mit dem offiziellen Video begonnen, aber es gibt die Teilenummern nicht an: deshalb bin ich zur [Lektion 1 auf osoyoo.com](https://osoyoo.com/fr/2021/02/20/sg90-servo-steering-robot-car-lesson-1-hardware-installation-and-servo-test/) gewechselt, die die Hardware-Installation, die Verkabelung und den Test des SG90-Servos beschreibt. Die Anleitung ist zuverlässig. [Teil 3 behandelt die Inbetriebnahme und die Nutzung](/de/osoyoo-sport-car-v1-inbetriebnahme/).
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p><strong>Lektion 1 OSOYOO</strong> folgen: Fahrgestell, Servos an <strong>D9/D10</strong>, Shield und Sensoren verkabeln, dann Arduino IDE und Servoausrichtung mit <code>steering.ino</code>.</p>
+</div><div class="ans-i"><img src="/images/blog/osoyoo-sport-car-v1-assemblage/voiture-cablee-osoyoo-sport-car-v1.webp" alt="OSOYOO Sport Car V1.0 verkabelt" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 Am 12. November 2026 zeigte das Angebot [OSOYOO Sport Car V1.0](https://www.amazon.de/dp/B098T6527G?tag=roboteducat00-21) bei Amazon.de **71,90 €** (Affiliate-Link). Maßgeblich ist der Preis auf der Produktseite am Kauftag. Das Kit ist auch im <a href="https://osoyoo.store/products/arduino-robot-smart-car-servo-steering-diy-kit" rel="sponsored noopener" target="_blank">offiziellen OSOYOO-Shop</a> erhältlich (direkter Link, kein Affiliate-Link).
 
@@ -90,6 +105,11 @@ Lektion 1 endet nicht bei der Verkabelung: sie geht weiter mit der **Arduino IDE
 Weiter mit [Teil 3: Inbetriebnahme und Nutzung](/de/osoyoo-sport-car-v1-inbetriebnahme/).
 
 Zum Lieferumfang und zum Programm der sechs Lektionen siehe das [Auspacken des OSOYOO Sport Car V1.0](/de/osoyoo-sport-car-v1-auspacken/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="brand"><b>OSOYOO</b></div><div><h3 class="pname">Sport Car V1.0</h3></div><a href="/go/az-de-710159de00/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/blog/osoyoo-sport-car-v1-assemblage/voiture-cablee-osoyoo-sport-car-v1.webp" alt="OSOYOO Sport Car" width="300" height="300" loading="lazy" decoding="async" data-nozoom /></a><div class="feat"><p>Lektion 1 online lohnt sich: Montage, Verkabelung und Servotest vor den sechs Fahrlektionen.</p></div><div class="cmp-foot"><a class="cta v" href="/go/az-de-710159de00/" rel="sponsored nofollow noopener" target="_blank">Kit bei Amazon.de</a></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Welche Anleitung ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Lektion 1 auf osoyoo.com — nicht nur das Video.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Spiel an Vorderrädern ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ja, etwas Spiel an der Metallhülse.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Servo-Pins ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>MG90S an D9, Ultraschall-Servo an D10.</p></div></details></div></section>
 
 <p style="margin:1rem 0;"><a href="https://www.amazon.de/dp/B098T6527G?tag=roboteducat00-21" rel="sponsored nofollow noopener" target="_blank" class="btn btn-action"><strong>OSOYOO Sport Car bei Amazon ansehen →</strong></a> <small>(Affiliate-Link)</small></p>
 <p style="margin:1rem 0;"><a href="https://osoyoo.store/products/arduino-robot-smart-car-servo-steering-diy-kit" rel="sponsored noopener" target="_blank" class="btn btn-action"><strong>Kit im offiziellen OSOYOO-Shop ansehen</strong></a> <small>(direkter Link, kein Affiliate-Link)</small></p>

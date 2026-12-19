@@ -1,8 +1,16 @@
 ---
 title: "mBlock & Arduino : codes erreurs, téléversement et dépannage mBot"
-description: "stk500_getsync(), port COM invisible, moteurs à l'envers, ultrason bloqué : répertoire des erreurs mBlock / Arduino pour mBot avec indicateurs difficulté, temps et coût."
+description: "stk500_getsync(), port COM absent, moteurs inversés ou ultrason figé : dépannage mBlock vers mBot et Arduino, avec difficulté, temps et coût par symptôme."
 pubDate: 2026-10-24T00:00:00Z
+heroImage: "/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp"
 amazonPreset: mbot
+faqSchema:
+  - question: "Que signifie stk500_getsync() not in sync avec un mBot ?"
+    answer: "Le PC ne dialogue pas avec la carte : mauvais port COM, câble charge seulement, moniteur série ouvert, robot éteint ou pile faible — rebranchez en USB direct et resélectionnez le port dans mBlock."
+  - question: "Pourquoi aucun port COM n'apparaît sous Windows 11 ?"
+    answer: "Installez le pilote CH340/CP2102, autorisez l'installateur, utilisez un port USB arrière du PC et vérifiez le Gestionnaire de périphériques après branchement."
+  - question: "Le mBot recule quand le programme demande d'avancer : que faire ?"
+    answer: "Inversez la vitesse (valeur négative) sur le bloc moteur ou permutez les connecteurs gauche/droite ; vérifiez M1/M2 selon la révision du mBot."
 categories:
   - "mBlock"
   - "mBot"
@@ -25,6 +33,13 @@ import RepairComplianceSections from '../../components/RepairComplianceSections.
 import TroubleshootingCatalog from '../../components/TroubleshootingCatalog.astro';
 
 Ce guide regroupe les **messages d’erreur** et **symptômes** les plus fréquents quand on téléverse un programme **mBlock** vers un **mBot** (ou une carte **Arduino** / **CyberPi**). Chaque section affiche **difficulté**, **temps**, **coût** et **outils** avant la marche à suivre.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p><strong>stk500_getsync</strong> ou port COM absent : câble données, pilote CH340 et bon port dans mBlock. Moteurs à l’envers : signe ou câbles. Ultrason figé : RJ25, firmware ou capteur.</p>
+</div><div class="ans-i"><img src="/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp" alt="Dépannage mBlock mBot" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 <RepairComplianceSections lang="fr" variant="makeblock-only" showSupport={false} />
 
@@ -89,6 +104,11 @@ Ce guide regroupe les **messages d’erreur** et **symptômes** les plus fréque
 Ajoutez l’utilisateur au groupe `dialout` (`sudo usermod -aG dialout $USER`), reconnectez-vous, puis réessayez. Évitez de lancer mBlock en root.
 
 <RepairComplianceSections lang="fr" variant="makeblock-only" showDisclaimer={false} showAssist={false} showSav={false} />
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot</h3></div><a href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="Makeblock mBot" width="300" height="300" loading="lazy" decoding="async" data-nozoom /></a><div class="feat"><p>En classe, gardez un câble USB données et le pilote CH340 installé : la plupart des blocages se résolvent sans ouvrir le châssis.</p></div><div class="cmp-foot"><a class="cta v" href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener" target="_blank">Voir le mBot sur Amazon</a></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">stk500_getsync() ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Port COM, câble données, fermez le moniteur série, rallumez le robot.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pas de port COM ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Pilote CH340/CP2102 sous Windows ; droits USB sur macOS ou mBlock desktop.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Moteur inversé ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Vitesse négative ou permutation des câbles moteur.</p></div></details></div></section>
 
 ---
 

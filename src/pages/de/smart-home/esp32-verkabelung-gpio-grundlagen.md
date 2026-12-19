@@ -1,13 +1,28 @@
 ---
 layout: ../../../layouts/DePost.astro
 title: "ESP32-Verkabelung: GPIO, 3,3 V, Pull-up"
-description: "ESP32-C6 sicher verkabeln: 3,3 V, kritische Pins, Pull-up, LED-Widerstand, gemeinsame Masse und Test. Material, GPIO-Plan, ESPHome-YAML und Home Assistant."
+description: "ESP32-C6 sicher verkabeln: 3,3 V, kritische Pins, Pull-up, LED-Widerstand, gemeinsame Masse und ESPHome-Test am DevKitC-1 für Smart Home."
 updated: "30. Oktober 2026"
+heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
+faqSchema:
+  - question: "Darf 5 V direkt an einen GPIO des ESP32-C6 ?"
+    answer: "Nein — die GPIO arbeiten mit 3,3 V. Sensor mit 3,3 V versorgen oder Pegelwandler / Spannungsteiler verwenden."
+  - question: "Welche Pins am DevKitC-1 beim Start meiden ?"
+    answer: "GPIO4, 5, 8, 9 und 15 (Boot/LED/BOOT); GPIO12/13 USB nativ; GPIO16/17 UART-Konsole."
+  - question: "Wie verhindert man ein schwebendes Eingangssignal in ESPHome ?"
+    answer: "INPUT_PULLUP auf dem Taster-Pin mit delayed_on/off zur Entprellung; extern 10 kΩ bei langen Kabeln."
 ---
 
 Eine ESP32-Platine, eine kleine Elektronikplatine mit WLAN, zu verdrahten, verlangt nur wenige einfache Regeln, doch das Ignorieren einer einzigen reicht, um einen Pin zu zerstören oder instabile Messwerte zu bekommen. Dieses Tutorial bündelt die Grundlagen für die [ESP32-Projekte dieser Seite](/de/smart-home/esp32-smart-home-projektideen/), mit dem ESP32-C6-DevKitC-1 als Referenzplatine. Sie lernen, was GPIOs sind, die metallenen Pins am Rand der Platine, wie Sie den richtigen auswählen und wie Sie einen Taster und eine LED gefahrlos anschließen.
 
 **Erwartetes Ergebnis:** einen Pin wählen, Taster und LED gefahrlos anschließen und den Aufbau mit ESPHome testen können. **Dauer:** 30 Minuten. **Schwierigkeit:** Einsteiger.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p>ESP32-C6 nur <strong>3,3 V</strong> an GPIO : freie Pins für Taster/LED, Boot-Pins meiden. Pull-up in ESPHome, ~330 Ω an der LED, gemeinsame Masse, Komponenten nacheinander testen.</p>
+</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="ESP32-C6 DevKitC" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 ## Regel 1: Die Pins arbeiten mit 3,3 V
 
@@ -92,5 +107,10 @@ Diese beiden Ausschnitte wurden für diesen Artikel nicht auf einer Platine ausg
 | Ein Bauteil ist heiß | Kurzschluss oder falsche Polung | Sofort abziehen und neu prüfen |
 
 Zum Weiterlesen: [Platine flashen](/de/smart-home/esp32-esphome-flashen/) und [ohne Kabel aktualisieren](/de/smart-home/esphome-ota-updates/). Offizielle Dokumentation: [ESP32-C6-DevKitC-1, Espressif](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/user_guide.html).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Erst auf der Breadboard prüfen, dann verkapseln — so vermeiden Sie defekte Konfigurationspins. Board-Tipp: <a href="/go/az-de-a088cd7919/" rel="sponsored nofollow noopener">ESP32-C6 DevKitC bei Amazon.de</a>.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">5 V an GPIO ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein — nur 3,3 V oder Pegelanpassung.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pins meiden ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>GPIO4–5, 8–9, 15, 12–13, 16–17 am DevKitC-1.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Schwebender Eingang ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>INPUT_PULLUP und Entprellfilter in ESPHome.</p></div></details></div></section>
 
 <small>Aktualisiert am 30. Oktober 2026. Pinnummern Ihrer Platine vor jeder Verdrahtung prüfen.</small>
