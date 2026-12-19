@@ -1,8 +1,8 @@
 ---
 title: "Homey Pro 2026 vs Homey Pro mini"
 description: "Grande ou petite box Athom ? Z-Wave, 433 MHz, prix Amazon et taille du parc : comparatif Homey Pro vs mini."
-pubDate: "2026-12-19"
-updatedDate: "2026-12-19"
+pubDate: 2026-12-19T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "debuter"
 articleTheme: refonte
 ---
@@ -10,29 +10,47 @@ articleTheme: refonte
 import ArticleMascotTip from '../../components/article/ArticleMascotTip.astro';
 
 <ArticleMascotTip variant="smart-home" lang="fr" label="Comment on a comparé">
-Comparaison basée sur nos tests Homey, la doc Home Assistant, les ASIN Amazon listés sur le site (Green B0CXVKSG19, Homey Pro B0G1ZJHG9Y, mini B0G1ZKHX1W) et nos guides domotique existants.
+Tests des deux modèles chez nous, fiches Athom et ASIN du site (Pro B0G1ZJHG9Y, mini B0G1ZKHX1W).
 </ArticleMascotTip>
 
 <div class="tableau empile"><table>
 <thead><tr><th scope="col">Critère</th><th scope="col">Homey Pro 2026</th><th scope="col">Homey Pro mini</th></tr></thead>
 <tbody>
 <tr><td data-label="Critère"><span class="td-val"><strong>ASIN Amazon FR</strong></span></td><td data-label="Pro"><span class="td-val"><a href="/go/az-fr-35b5bf2089/" rel="sponsored nofollow">B0G1ZJHG9Y</a></span></td><td data-label="mini"><span class="td-val"><a href="/go/az-fr-0c5f2e9151/" rel="sponsored nofollow">B0G1ZKHX1W</a></span></td></tr>
-<tr><td data-label="Critère"><span class="td-val"><strong>Z-Wave / 433 MHz</strong></span></td><td data-label="Pro"><span class="td-val">Oui</span></td><td data-label="mini"><span class="td-val">Non</span></td></tr>
-<tr><td data-label="Critère"><span class="td-val"><strong>Format</strong></span></td><td data-label="Pro"><span class="td-val">Hub salon</span></td><td data-label="mini"><span class="td-val">Compact</span></td></tr>
-<tr><td data-label="Critère"><span class="td-val"><strong>Flows</strong></span></td><td data-label="Pro"><span class="td-val">Avancés, gros parc</span></td><td data-label="mini"><span class="td-val">Même appli, parc modeste</span></td></tr>
-<tr><td data-label="Critère"><span class="td-val"><strong>Réseau</strong></span></td><td data-label="Pro"><span class="td-val">Ethernet (adaptateur souvent à part)</span></td><td data-label="mini"><span class="td-val">Wi-Fi intégré</span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Z-Wave / 433 MHz / IR</strong></span></td><td data-label="Pro"><span class="td-val">Oui</span></td><td data-label="mini"><span class="td-val">Non</span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Zigbee / Matter / Thread</strong></span></td><td data-label="Pro"><span class="td-val">Oui</span></td><td data-label="mini"><span class="td-val">Oui</span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Format</strong></span></td><td data-label="Pro"><span class="td-val">Hub salon</span></td><td data-label="mini"><span class="td-val">Boîtier compact</span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Réseau filaire</strong></span></td><td data-label="Pro"><span class="td-val">Ethernet via adaptateur (souvent à part)</span></td><td data-label="mini"><span class="td-val">Wi-Fi intégré</span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Flows</strong></span></td><td data-label="Pro"><span class="td-val">Même appli, parc plus lourd</span></td><td data-label="mini"><span class="td-val">Même appli, idéal &lt; ~40 appareils</span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Clés API / MCP</strong></span></td><td data-label="Pro"><span class="td-val">Oui (Advanced Flows distants)</span></td><td data-label="mini"><span class="td-val">Oui (même génération 2026)</span></td></tr>
 </tbody>
 </table></div>
 
-## Choisir la grande Pro
+## Quand prendre la grande Pro
 
-Indispensable si vous avez déjà du Z-Wave ou de l’IR 433 MHz. Tests : [Homey Pro](/domotique/test-homey-pro-deballage-installation/).
+- Parc **Z-Wave** (serrures, vannes) ou télécommandes **433 MHz** / **infrarouge** déjà en service.
+- Maison multi-étages avec **dizaines de Flows** et apps tierces (Aqara, Shelly, Heatzy, etc.).
+- Besoin d’**Ethernet** stable (adaptateur USB-C selon bundle Athom).
 
-## Choisir le mini
+Retour terrain : [test Homey Pro](/domotique/test-homey-pro-deballage-installation/).
 
-Parfait en appartement Zigbee/Matter : [test mini](/domotique/test-homey-pro-mini-deballage-installation/).
+## Quand le mini suffit
+
+Appartement **Zigbee + Matter** sans Z-Wave : capteurs à pile, prises routeurs, quelques ampoules. Le mini partage la même application Homey ; l’onboarding est identique, seule la liste des radios change.
+
+Limite pratique : au-delà d’environ **40–60 appareils** actifs et de Flows lourds (caméras, IA), surveillez la réactivité de l’appli — la Pro a plus de marge processeur et mémoire.
+
+Test : [Homey Pro mini, déballage](/domotique/test-homey-pro-mini-deballage-installation/).
+
+## Zigbee et Matter (commun aux deux)
+
+Les deux modèles font office de **coordinateur Zigbee** : placez des **prises sur secteur** pour le maillage (capteurs à pile seuls = réseau fragile). Matter et Thread suivent les mises à jour firmware Athom ; croisez chaque achat avec notre [matrice HA / Homey / Zigbee / Matter](/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/).
+
+## vs Home Assistant Green
+
+Si vous hésitez entre écosystèmes : [Home Assistant Green vs Homey Pro](/domotique/home-assistant-vs-homey-pro-comparatif/).
 
 <section class="gsc-intent-conclusion">
 <h2>Notre conclusion</h2>
-<p><strong>Pro 2026</strong> pour la maison complète et les protocoles exigeants. <strong>mini</strong> si le parc reste simple et le budget compte.</p>
+<p><strong>Pro 2026</strong> dès que Z-Wave, 433 MHz ou un gros parc entre en jeu. <strong>mini</strong> pour un premier appart Zigbee/Matter : même appli, budget plus bas — prévoyez la montée en gamme si vous récupérez du Z-Wave plus tard.</p>
 </section>

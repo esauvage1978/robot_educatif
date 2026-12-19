@@ -1,8 +1,8 @@
 ---
 title: "Home Assistant Green vs Homey Pro 2026"
 description: "HA Green ou Homey Pro ? Local, courbe d’apprentissage, Zigbee/Z-Wave et prix : comparatif hub domotique 2026."
-pubDate: "2026-12-19"
-updatedDate: "2026-12-19"
+pubDate: 2026-12-19T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "home-assistant"
 articleTheme: refonte
 ---
@@ -10,29 +10,59 @@ articleTheme: refonte
 import ArticleMascotTip from '../../components/article/ArticleMascotTip.astro';
 
 <ArticleMascotTip variant="smart-home" lang="fr" label="Comment on a comparé">
-Comparaison basée sur nos tests Homey, la doc Home Assistant, les ASIN Amazon listés sur le site (Green B0CXVKSG19, Homey Pro B0G1ZJHG9Y, mini B0G1ZKHX1W) et nos guides domotique existants.
+Comparaison basée sur nos tests Homey Pro 2026, la documentation Home Assistant / Nabu Casa et les ASIN listés sur le site (Green B0CXVKSG19, Homey Pro B0G1ZJHG9Y).
 </ArticleMascotTip>
 
 <div class="tableau empile"><table>
 <thead><tr><th scope="col">Critère</th><th scope="col">Home Assistant Green</th><th scope="col">Homey Pro 2026</th></tr></thead>
 <tbody>
-<tr><td data-label="Critère"><span class="td-val"><strong>Philosophie</strong></span></td><td data-label="HA"><span class="td-val">Open source, local</span></td><td data-label="Homey"><span class="td-val">Appli tout-en-un</span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Philosophie</strong></span></td><td data-label="HA"><span class="td-val">Open source, local</span></td><td data-label="Homey"><span class="td-val">Boîtier Athom, appli unique</span></td></tr>
 <tr><td data-label="Critère"><span class="td-val"><strong>Amazon FR</strong></span></td><td data-label="HA"><span class="td-val"><a href="/go/az-fr-c30d633af6/" rel="sponsored nofollow">B0CXVKSG19</a></span></td><td data-label="Homey"><span class="td-val"><a href="/go/az-fr-35b5bf2089/" rel="sponsored nofollow">B0G1ZJHG9Y</a></span></td></tr>
-<tr><td data-label="Critère"><span class="td-val"><strong>Configuration</strong></span></td><td data-label="HA"><span class="td-val">Intégrations, YAML/UI</span></td><td data-label="Homey"><span class="td-val">Flows visuels</span></td></tr>
-<tr><td data-label="Critère"><span class="td-val"><strong>Zigbee</strong></span></td><td data-label="HA"><span class="td-val">Dongle USB souvent</span></td><td data-label="Homey"><span class="td-val">Radio intégrée</span></td></tr>
-<tr><td data-label="Critère"><span class="td-val"><strong>Public</strong></span></td><td data-label="HA"><span class="td-val">Maker / admin maison</span></td><td data-label="Homey"><span class="td-val">Famille, débutant pressé</span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Configuration</strong></span></td><td data-label="HA"><span class="td-val">Intégrations, UI et YAML</span></td><td data-label="Homey"><span class="td-val">Flows / Advanced Flows</span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Zigbee</strong></span></td><td data-label="HA"><span class="td-val">Dongle USB (ZHA ou Z2M)</span></td><td data-label="Homey"><span class="td-val">Coordinateur intégré</span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Z-Wave / 433 MHz / IR</strong></span></td><td data-label="HA"><span class="td-val">Dongles ou ponts à part</span></td><td data-label="Homey"><span class="td-val">Intégrés</span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>ESPHome</strong></span></td><td data-label="HA"><span class="td-val">Natif (add-on + adoption API)</span></td><td data-label="Homey"><span class="td-val">Via apps / scripts limités</span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Public</strong></span></td><td data-label="HA"><span class="td-val">Admin maison, maker</span></td><td data-label="Homey"><span class="td-val">Famille, démarrage rapide</span></td></tr>
 </tbody>
 </table></div>
 
+## Zigbee et radios
+
+Le **Green** ne parle pas Zigbee sans matériel : branchez un [SONOFF ZBDongle-E](/domotique/meilleur-dongle-zigbee-home-assistant/) ou un **Connect ZBT-1 / ZBT-2**, puis choisissez **ZHA** (intégré) ou **Zigbee2MQTT** (Mosquitto + plus de diagnostics). Règle : **un seul coordinateur par clé USB**.
+
+**Homey Pro** intègre Zigbee 3.0, Z-Wave Plus, Thread/Matter, Wi-Fi, BLE, 433 MHz et infrarouge : utile si vous récupérez des volets 433 MHz ou du Z-Wave sans empiler trois dongles sur un Pi.
+
+## Automatisations
+
+Dans **Home Assistant** : éditeur visuel, blueprints communautaires, YAML, Node-RED, Assist et tableaux Lovelace. Idéal pour croiser capteurs Zigbee, ESPHome et énergie Linky.
+
+Dans **Homey** : Flows et **Advanced Flows** visuels ; les **clés API** permettent aussi de créer des flows à distance ([retour d’expérience agent IA](/domotique/agent-ia-homey-cle-api-advanced-flow/)). Moins flexible pour du code sur mesure, plus rapide pour une règle « si mouvement alors lumière ».
+
+## Matter, Thread et cloud
+
+Les deux agissent comme **contrôleur Matter** en 2026. Avec HA, ajoutez un border router Thread (ZBT-2, Nest Hub, HomePod mini) si vous ciblez **Matter over Thread**. Homey centralise souvent commission et flows sans fichier YAML.
+
+**Données** : HA tourne chez vous ; l’accès distant passe par VPN ou **Nabu Casa** (optionnel). Homey exécute les flows en local ; l’appli et les mises à jour passent par le compte Athom.
+
+## Coût matériel typique
+
+| Poste | Green + dongle | Homey Pro |
+|---|---|---|
+| Hub | ~100–120 € | ~300–350 € |
+| Zigbee | +35–45 € | inclus |
+| Z-Wave (si besoin) | +50–70 € | inclus |
+
+Les abonnements (Nabu Casa, stockage caméra) restent facultatifs des deux côtés pour le cœur domotique.
+
 ## Home Assistant Green
 
-Boîtier HA OS prêt à brancher — voir [Green vs Raspberry Pi 5](/domotique/home-assistant-green-vs-raspberry-pi-5/) pour le matériel.
+Boîtier **HA OS** prêt à brancher : mises à jour Supervisor, add-ons ESPHome, snapshot avant upgrade. Comparatif matériel : [Green vs Raspberry Pi 5](/domotique/home-assistant-green-vs-raspberry-pi-5/).
 
 ## Homey Pro 2026
 
-Centrale testée chez nous : [déballage Homey Pro](/domotique/test-homey-pro-deballage-installation/). Panorama : [HA, Jeedom ou Homey](/domotique/home-assistant-jeedom-homey-quel-systeme-choisir/).
+Testé sur site : [déballage et installation](/domotique/test-homey-pro-deballage-installation/). Panorama des hubs : [HA, Jeedom ou Homey](/domotique/home-assistant-jeedom-homey-quel-systeme-choisir/). Version compacte : [Homey Pro mini](/domotique/homey-pro-vs-homey-pro-mini-comparatif/).
 
 <section class="gsc-intent-conclusion">
 <h2>Notre conclusion</h2>
-<p><strong>Green</strong> pour la maîtrise locale et l’écosystème HA. <strong>Homey Pro</strong> pour installer vite et tout piloter dans une seule appli.</p>
+<p><strong>Green + ZBDongle-E</strong> si vous voulez ESPHome, Zigbee2MQTT et la matrice d’intégrations HA. <strong>Homey Pro</strong> si vous refusez les dongles et visez Z-Wave/433 en même temps que Zigbee — gardez une clé API à permissions minimales si vous automatisez via un agent externe.</p>
 </section>

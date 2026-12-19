@@ -2,6 +2,7 @@
 title: "Zigbee2MQTT ou ZHA : lequel choisir pour Home Assistant ?"
 description: "ZHA ou Zigbee2MQTT pour piloter vos appareils Zigbee dans Home Assistant : différences, installation pas à pas, dongles compatibles et pièges à éviter."
 pubDate: 2026-10-20T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "home-assistant"
 products: ["sonoff-zbdongle-e"]
 priority: 7
@@ -46,9 +47,7 @@ import ProductBox from '../../components/ProductBox.astro';
 </article></div></div>
 </section>
 
-Vous avez branché une **clé Zigbee** sur votre Raspberry Pi ou votre Home Assistant Green, et Home Assistant vous propose deux chemins : **ZHA** ou **Zigbee2MQTT**. Les deux font la même chose sur le fond (parler à vos capteurs, prises et ampoules Zigbee), mais pas de la même façon. Ce guide explique les différences en s'appuyant sur les documentations officielles des deux projets, puis donne la marche à suivre pour installer l'un ou l'autre.
-
-*Méthode : ce comparatif est rédigé à partir de la [documentation de l'intégration ZHA](https://www.home-assistant.io/integrations/zha/) et de la [documentation de Zigbee2MQTT](https://www.zigbee2mqtt.io/guide/getting-started/), consultées en octobre 2026. Nous n'avons pas mesuré de performances sur un banc de test : vous ne trouverez donc ici aucun chiffre de vitesse ou de portée inventé.*
+**ZHA** (intégration HA) ou **Zigbee2MQTT** (Mosquitto + MQTT) sur **une clé USB** : même réseau Zigbee 3.0, un seul coordinateur actif à la fois. Sources : [ZHA](https://www.home-assistant.io/integrations/zha/), [Zigbee2MQTT](https://www.zigbee2mqtt.io/guide/getting-started/) — pas de bench portée inventé ici.
 
 ## Comment ça marche, en deux phrases
 

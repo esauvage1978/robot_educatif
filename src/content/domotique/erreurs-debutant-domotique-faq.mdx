@@ -2,16 +2,16 @@
 title: "Erreurs de débutant en domotique (FAQ)"
 description: "Faut-il savoir coder ? Cloud ou local ? Et si Internet tombe ? Les questions que les débutants n'osent pas poser en domotique, avec des réponses franches et des conseils pour éviter les pièges."
 pubDate: 2026-10-30T00:00:00Z
-updatedDate: 2026-10-30T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "debuter"
 priority: 2
 faqSchema:
-  - question: "À qui s'adresse ce tutoriel ?"
-    answer: "Ce guide s'adresse aux débutants ou intermédiaires qui suivent Erreurs de débutant en domotique (FAQ) étape par étape sur le site Robot Éducatif."
-  - question: "Faut-il tout installer d'un coup ?"
-    answer: "Non : validez chaque étape (fichier de test, montage ou automatisation) avant de passer à la suite."
-  - question: "Où trouver de l'aide ?"
-    answer: "Relisez les leçons liées dans « À lire aussi », puis posez une question via le formulaire en bas d'article si un point bloque."
+  - question: "Faut-il savoir coder pour débuter en domotique ?"
+    answer: "Non : l’éditeur visuel Home Assistant et les Flows Homey suffisent ; YAML et ESPHome viennent plus tard."
+  - question: "Cloud ou local : que choisir ?"
+    answer: "Le local (HA, Homey, Zigbee) garde chauffage et lumières si Internet tombe ; le cloud reste pratique pour la voix."
+  - question: "Quelle erreur coûte le plus cher aux débutants ?"
+    answer: "Acheter sans objectif ni centrale : vous multipliez les apps fabricants et bloquez les automatisations croisées."
 heroImage: "/images/blog-thumbnails/domotique-hub.png"
 ---
 
@@ -22,28 +22,11 @@ import ParcoursDebutantNav from '../../components/ParcoursDebutantNav.astro';
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p><strong>Erreurs de débutant en domotique (FAQ)</strong> — Faut-il savoir coder ? Cloud ou local ? Et si Internet tombe ? Les questions que les débutants n'osent pas poser en domotique, avec des réponses franches et des conseils pour éviter les pièges.</p>
+<p>Non, le code n’est pas obligatoire pour démarrer. Choisissez du <strong>local</strong> (Zigbee + Home Assistant ou Homey) si vous voulez que chauffage et lumières survivent à une coupure Internet. Écrivez un objectif avant le panier et évitez les apps fabricants en cascade.</p>
 </div><div class="ans-i"><img src="/images/blog-thumbnails/domotique-hub.png" alt="Erreurs de débutant en domotique (FAQ)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
-<section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Points à vérifier avant de continuer</h2>
-<ul>
-<li>Relire les prérequis du tutoriel</li>
-<li>Tester sur une petite version avant le projet complet</li>
-<li>Garder une sauvegarde de vos fichiers</li>
-</ul>
-</section>
-
-<article class="cmp-c">
-<div class="price">Prix du jour · relevé 2026 · lien /go/</div>
-<h3>SONOFF ZBDongle-E</h3>
-<p><a href="/go/az-fr-06647672a3/" rel="sponsored nofollow noopener">ZBDongle-E sur Amazon.fr</a> — coordinateur Zigbee pour Home Assistant.</p>
-</article>
-
-Quand on débute en domotique, on se pose beaucoup de questions que les guides techniques n'abordent pas franchement : est-ce que je vais devoir coder ? Que se passe-t-il si Internet tombe ? Combien ça coûte vraiment ? Puis-je le faire si je suis locataire ?
-
-Cette page y répond sans détour. Vous y trouverez les erreurs que font presque tous les débutants, et comment les éviter avant d'avoir dépensé le moindre euro. Ces réponses ne remplacent ni les notices de sécurité des appareils, ni un électricien qualifié lorsqu'il s'agit de toucher à l'installation électrique.
+Quand on débute, les vraies questions sont souvent : faut-il coder, que fait Internet s’il tombe, combien ça coûte, et que peut-on faire en location. Cette FAQ répond franchement et liste les erreurs les plus fréquentes avant le premier achat. Ces réponses ne remplacent ni les notices de sécurité des appareils, ni un électricien qualifié dès que le 230 V est en jeu.
 
 <DomotiquePagesConnexes
   title="Pour aller plus loin"
@@ -134,15 +117,15 @@ Commencez par la documentation officielle de Home Assistant, de Homey ou de Jeed
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
-<div class="rx"><article class="cmp-c v"><div class="feat"><p>Suivez les étapes dans l’ordre, testez chaque modification, puis explorez les liens ci-dessous pour aller plus loin sans vous disperser.</p></div></article></div>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Fixez <strong>un objectif</strong>, une <strong>centrale locale</strong> (HA ou Homey) et des appareils <strong>Zigbee ou Matter</strong> avant d’empiler les apps Wi-Fi cloud — une <a href="/go/az-fr-06647672a3/" rel="sponsored nofollow noopener">clé Zigbee</a> + un capteur valent mieux qu’un panier de gadgets jamais reliés.</p></div></article></div>
 </section>
 
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
 <div class="gt-faq__list">
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">À qui s'adresse ce tutoriel ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ce guide s'adresse aux débutants ou intermédiaires qui suivent Erreurs de débutant en domotique (FAQ) étape par étape sur le site Robot Éducatif.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Faut-il tout installer d'un coup ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Non : validez chaque étape (fichier de test, montage ou automatisation) avant de passer à la suite.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Où trouver de l'aide ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Relisez les leçons liées dans « À lire aussi », puis posez une question via le formulaire en bas d'article si un point bloque.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Faut-il savoir coder ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Non pour les dix premières automatisations : éditeur HA ou Flows Homey. YAML et ESPHome viennent quand vous voulez bricoler.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Internet coupé : que reste actif ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Les automatisations Zigbee sur HA ou Homey locales continuent ; la voix et les prises cloud souvent non.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Par où commencer concrètement ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><a href="/domotique/debuter-domotique-par-ou-commencer/">Par où commencer</a> puis une automatisation test (lumière ou chauffage).</p></div></details>
 </div>
 </section>
 
@@ -155,5 +138,4 @@ Commencez par la documentation officielle de Home Assistant, de Homey ou de Jeed
 </div>
 </section>
 
-<aside class="rx-follow"><h3>Restez sur le sujet</h3><p>Tutoriels robotique, Python et domotique sur Robot Éducatif.</p></aside>
 

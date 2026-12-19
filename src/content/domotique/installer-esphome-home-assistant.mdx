@@ -2,7 +2,7 @@
 title: "Installer ESPHome dans Home Assistant : projet ESPHome pas à pas"
 description: "Installer le complément ESPHome dans Home Assistant : Device Builder, secrets.yaml, premier ESP32-C6, adoption, matériel, GPIO et fichier YAML, pas à pas."
 pubDate: 2026-10-30T00:00:00Z
-updatedDate: 2026-12-03
+updatedDate: 2026-12-19T00:00:00Z
 category: "esp32"
 products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 7
@@ -18,7 +18,7 @@ faqSchema:
 
 import ProductBox from '../../components/ProductBox.astro';
 
-Ce guide décrit un **projet ESPHome** complet dans **Home Assistant** : installer l’outil, sécuriser les secrets, préparer une carte **ESP32** et l’adopter dans HA.
+**ESPHome Device Builder** dans HA OS : add-on, `secrets.yaml`, YAML minimal ESP32-C6, puis [flash USB](/domotique/flasher-code-esp32-esphome/) et adoption API chiffrée.
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
@@ -28,9 +28,7 @@ Ce guide décrit un **projet ESPHome** complet dans **Home Assistant** : install
 </section>
 <section class="gt-points"><h2 id="gt-points-title">Les points à vérifier</h2><ul><li>Type d’installation HA (OS vs Container)</li><li>Clé api_encryption_key pour adoption</li><li>Premier flash par USB</li></ul></section>
 
-**ESPHome** est un logiciel qui transforme une carte ESP32, une petite carte électronique équipée du Wi-Fi, en appareil domotique : vous décrivez ce que la carte doit faire dans un simple fichier de configuration appelé YAML, et ESPHome en fait le programme de la carte, sans que vous ayez à écrire de code. Dans Home Assistant, le logiciel libre qui réunit vos appareils connectés, le module complémentaire **ESPHome Device Builder** fournit l'éditeur, le compilateur (l'outil qui fabrique le programme) et l'outil de mise à jour. Une fois installé, il sert à tous vos projets ESP32.
-
-**Résultat attendu :** ESPHome ouvert dans la barre latérale, un fichier `secrets.yaml` et un premier appareil prêt à être flashé. **Durée :** 20 minutes. **Difficulté :** débutant.
+Durée ~20 min, niveau débutant.
 
 ![ESP32-C6 DevKitC — carte de référence pour un projet ESPHome](/images/products/esp32-c6-devkitc.webp)
 
@@ -125,7 +123,7 @@ wifi:
 captive_portal:
 ```
 
-Cliquez sur **Validate** : le message « Configuration is valid » confirme la syntaxe. Ce fichier n'a pas été exécuté sur une carte pour cet article ; il reprend la structure standard de la documentation ESPHome.
+Cliquez sur **Validate** : ESPHome confirme que la configuration est valide. Ce fichier n'a pas été exécuté sur une carte pour cet article ; il reprend la structure standard de la documentation ESPHome.
 
 ## Flasher et adopter l'appareil dans Home Assistant
 
@@ -145,4 +143,4 @@ Suite : choisissez un [projet ESP32](/domotique/projets-esp32-domotique/) et vé
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Validez le tableau de bord ESPHome et un YAML avant le <a href="/domotique/flasher-code-esp32-esphome/">premier flash USB</a>.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Sans HA OS ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESPHome pip/Docker port 6052.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">secrets.yaml ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Wi-Fi et clés hors Git.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Quelle carte ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESP32-C6 DevKitC-1.</p></div></details></div></section>
-<small>Mis à jour le 3 décembre 2026. Sources : [documentation ESPHome](https://esphome.io/) et [documentation Home Assistant](https://www.home-assistant.io/). Vérifiez les noms de menus sur votre version.</small>
+<small>Mis à jour le 19 décembre 2026. Sources : [ESPHome](https://esphome.io/) et [Home Assistant](https://www.home-assistant.io/).</small>

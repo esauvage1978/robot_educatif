@@ -2,6 +2,7 @@
 title: "Capteur température Zigbee Home Assistant : comparatif SNZB-02D, Aqara"
 description: "Comparatif capteurs température et humidité Zigbee 2026 : SONOFF SNZB-02D, Aqara T1, Tuya. Précision, autonomie, placement, automatisations chauffage Home Assistant."
 pubDate: 2026-10-18T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "guides-achat"
 products: ["sonoff-snzb-02d"]
 priority: 7
@@ -10,7 +11,7 @@ heroImage: "/images/products/sonoff-snzb-02d.webp"
 
 import ProductBox from '../../components/ProductBox.astro';
 
-Un **capteur température Zigbee** surveille chaque pièce, automatise le chauffage et alerte si l'air est trop sec ou si ça gèle. Ce guide compare 5 capteurs Zigbee 3.0 populaires en 2026 pour Home Assistant, avec précision, autonomie et cas d'usage.
+Comparatif **cinq capteurs température/humidité Zigbee 3.0** pour **ZHA ou Zigbee2MQTT** : précision annoncée, piles, écran LCD, et exemples d’automatisations chauffage dans Home Assistant.
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
@@ -480,37 +481,7 @@ refresh_interval: 0
 **Limites** : pile + boîtier plastique (jaunissement après 5 ans exposition soleil)
 
 
-**À lire aussi** : [Zigbee2MQTT ou ZHA](/domotique/home-assistant-zigbee2mqtt-ou-zha/) · [détecteur de présence PIR](/domotique/raspberry-pi-detecteur-presence-pir-eclairage/)
-
-## FAQ
-
-**Quelle précision pour automatiser chauffage ?**
-±0,5 °C suffit largement. Même capteur Tuya ±0,5 °C permet "allumer radiateur si < 19 °C" sans problème. Précision ±0,2 °C (SNZB-02D) est un bonus confort.
-
-**Combien de capteurs pour une maison 100 m² ?**
-4–5 capteurs : salon, 2–3 chambres, bureau ou cave. Inutile dans WC, couloirs, dressing (température identique pièces adjacentes).
-
-**Capteur température suffit-il pour VMC ?**
-Non, VMC nécessite capteur **CO2** (qualité air). Température + humidité détectent surchauffe/humidité, mais pas pollution air. [Projet capteur CO2 ESP32](/domotique/projets-esp32-domotique/).
-
-**Différence entre Zigbee et capteur ESP32 DIY ?**
-**Zigbee** : pile, aucun câble, plug & play, autonomie 1–2 ans. **ESP32** : alimentation USB 5V, personnalisable, souvent moins cher (un ESP32 et un DHT22 suffisent). [Tuto ESP32 température](/domotique/esp32-esphome-capteur-temperature/).
-
-**Peut-on utiliser capteur en extérieur ?**
-Non (IP20 uniquement). Pour extérieur : capteur IP65 étanche (Aqara IP55, rare) ou ESP32 + DHT22 dans boîtier étanche DIY.
-
-**Faut-il calibrer tous les capteurs ?**
-Non si écart < 1 °C. Calibrer uniquement si écart > 1,5 °C vs thermomètre médical référence.
-
-## Pour aller plus loin
-
-- [Prise connectée Zigbee](/domotique/prise-connectee-zigbee-home-assistant/) : automatiser chauffage
-- [Meilleure clé Zigbee](/domotique/meilleur-dongle-zigbee-home-assistant/) : créer réseau
-- [Installer Home Assistant](/domotique/home-assistant-raspberry-pi-5-installation/)
-- [Projets ESP32 température DIY](/domotique/esp32-esphome-capteur-temperature/) : alternative personnalisable
-- [Hub domotique](/domotique/) : retour accueil
-
----
+**À lire aussi** : [Zigbee2MQTT ou ZHA](/domotique/home-assistant-zigbee2mqtt-ou-zha/) · [prise Zigbee chauffage](/domotique/prise-connectee-zigbee-home-assistant/) · [ESP32 température DIY](/domotique/esp32-esphome-capteur-temperature/)
 
 <section class="gt-points" aria-labelledby="gt-points-title"><h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant d'acheter</h2><div class="gt-points__grid"><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Zigbee 3.0</h3><p class="gt-point__text">Dongle ZHA ou Zigbee2MQTT requis.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Placement</h3><p class="gt-point__text">Hauteur poitrine, loin radiateur et soleil.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Pile</h3><p class="gt-point__text">CR2450 ou CR2032 — prévoir rechange annuel.</p></div></div></section>
 <div class="rx"><div class="cmp"><article class="cmp-c v"><div class="brand"><b>SONOFF</b></div><div><h3 class="pname">SNZB-02D</h3></div><div class="cmp-body"><a href="/go/az-fr-07b5baf038/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/sonoff-snzb-02d.webp" alt="SNZB-02D" width="600" height="600" loading="lazy" decoding="async" /></a><div class="feat"><p><strong>Principal défaut :</strong> Pas étanche — intérieur seulement.</p></div></div><div class="cmp-foot"><span class="when">Relevé le 19 décembre 2026</span><a class="cta v" href="/go/az-fr-07b5baf038/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div></article></div></div>
@@ -519,4 +490,4 @@ Non si écart < 1 °C. Calibrer uniquement si écart > 1,5 °C vs thermomètre m
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Combien de capteurs pour 100 m² ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>4–5 pièces chauffées principales.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Capteur Zigbee ou ESP32 DIY ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Zigbee = piles et plug & play ; ESP32 = USB et personnalisable.</p></div></details></div></section>
 
-*Affiliation : liens Amazon tag manuso06-21, ~3 % commission. Prix octobre 2026. Notre sélection basée sur recherche, sans tests.*
+*Affiliation Amazon (tag manuso06-21). Prix à vérifier chez le vendeur.*
