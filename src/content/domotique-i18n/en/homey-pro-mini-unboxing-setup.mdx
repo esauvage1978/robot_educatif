@@ -2,6 +2,7 @@
 title: "Homey Pro mini review: unboxing and setup (part 1)"
 description: "We tried the Homey Pro mini at home: what's in the box, the ports, the Ethernet connection and the step-by-step setup in the app. Ready in about 15 minutes."
 pubDate: 2026-10-23T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "guides-achat"
 heroImage: "/images/domotique/homey/homey-pro-mini-boite-v2.webp"
 products: ["homey-pro-mini"]
@@ -19,7 +20,7 @@ export const Photo = ({src, alt, caption, portrait}) => (
 
 *Review started on 23 October 2026.*
 
-The Homey Pro mini arrived this morning. It's the compact version of Athom's Homey Pro, a small hub that acts as the "brain" of a smart home: it speaks Zigbee 3.0, Thread and Matter out of the box and connects to your router with an Ethernet cable. For Z-Wave, 433 MHz, infrared and Bluetooth, you add the Homey Bridge, a small radio box sold separately. Before we hand it any plugs, bulbs or sensors, here's step one: what's in the box and how the setup goes, from the shipping carton to the "All set!" screen.
+**Homey Pro mini** (Athom): compact hub with **RJ45 Ethernet** (no Wi‑Fi radio — LAN only), onboard **Zigbee 3.0**, **Thread** border router setup and **Matter** commissioning. **Z-Wave**, **433 MHz**, IR and extra BLE need the separate **Homey Bridge**. Part 1 covers box contents and app onboarding to **All set!** (~15 min in our test, October 2026).
 
 ## At a glance
 
@@ -70,7 +71,7 @@ Along with the mini we'd received the "Homey Pro Ethernet Adapter", a USB-C to E
 
 ## Plugging it in
 
-We connected the Homey Pro mini by Ethernet to a Netgear GS108 switch, then plugged in the USB-C power. The LED lights up purple: the hub is ready to be set up. The cable is required: the mini has no built-in Wi-Fi. It still controls your Wi-Fi devices through your router.
+We connected the Homey Pro mini by Ethernet to a Netgear GS108 switch, then plugged in the USB-C power. The LED lights up purple: the hub is ready to be set up. Ethernet is required: there is **no Wi‑Fi client** on the mini. Wi‑Fi/Matter-over-Wi‑Fi devices still reach it via your router/LAN.
 
 ## Setting up in the app, step by step
 
@@ -105,26 +106,9 @@ All in all, allow **about 15 minutes** from plugging in to the end of the setup.
 
 To find out more about the hub: [the official Homey Pro mini page](https://homey.app/en-gb/homey-pro-mini/) (current price from the manufacturer).
 
-## FAQ
-
-**Do you need the Ethernet adapter for the Homey Pro mini?**
-No. The mini already has an RJ45 port and a flat Ethernet cable is included. The adapter is for the full-size Homey Pro.
-
-**How long does the setup take?**
-About 15 minutes for us, including 4 minutes of automatic software update.
-
-**How do you download the Homey app?**
-With the QR code on the leaflet, which takes you to setup.homey.app.
-
-**Which technologies show up when you add a device?**
-433 MHz, infrared, Matter, Z-Wave and Zigbee. A Thread network is set up during installation. On the mini, Zigbee, Thread and Matter are built in; Z-Wave, 433 MHz, infrared and Bluetooth need the Homey Bridge, sold separately.
-
-**Which protocol is best to start with?**
-It depends on the devices you have in mind: our guide [Zigbee, Wi-Fi, Thread or Matter](/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/) explains the differences.
-
 <div class="shelly-encart">
 <p id="whats-next"><strong>What comes next</strong></p>
 <p>The Homey Pro mini is set up, but it isn't controlling anything yet. In the next part we'll pair Matter-over-Thread and Zigbee devices with it, then build our first automations (a light that comes on when a door opens, alerts, scenes). Our full verdict will follow. See you soon on this page!</p>
 </div>
 
-In the meantime, take it further with [smart home for beginners: where to start](/en/smart-home/getting-started/) and all our [smart home guides](/en/smart-home/).
+Compare hubs: [Home Assistant vs Jeedom vs Homey](/en/smart-home/home-assistant-jeedom-homey-which-hub/). Protocol primer: [Zigbee, Thread, Matter](/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/).

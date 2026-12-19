@@ -2,6 +2,7 @@
 title: "Contact reed sur Raspberry Pi : ntfy, MQTT et Home Assistant"
 description: "Interrupteur reed sur Raspberry Pi 4 ou 5 : notification push gratuite avec ntfy et capteur binaire Home Assistant via MQTT, script gpiozero à l’appui."
 pubDate: 2026-10-19T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "home-assistant"
 priority: 6
 heroImage: "/images/schemas/ha-aspirateur.svg"
@@ -10,12 +11,12 @@ heroImage: "/images/schemas/ha-aspirateur.svg"
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p>Interrupteur reed sur Raspberry Pi : script Python envoie une notification ntfy à l’ouverture et peut publier l’état en MQTT pour Home Assistant.</p>
+<p><strong>Reed</strong> sur GPIO du Pi → <strong>ntfy</strong> sur le téléphone + publication <strong>MQTT</strong> (binary_sensor HA). Pas d’alimentation sur le contact magnétique.</p>
 </div><div class="ans-i"><img src="/images/schemas/ha-aspirateur.svg" alt="illustration" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 
-Être prévenu quand la porte d'entrée, l'abri de jardin ou un placard s'ouvre : un **contact magnétique (interrupteur reed)** suffit. Il ne consomme rien, n'a besoin d'aucune alimentation et se câble directement sur le Raspberry Pi. Le script envoie une notification sur votre téléphone via **ntfy** (service open source, applications Android et iOS) et peut aussi publier l'état dans **Home Assistant** via **MQTT** (Message Queuing Telemetry Transport, messagerie légère entre le Pi et votre broker). Ce montage s'inscrit dans la [rubrique domotique](/domotique/) du site, aux côtés d'autres tutoriels Raspberry Pi ([détecteur PIR](/domotique/raspberry-pi-detecteur-presence-pir-eclairage/), [station météo BME280](/domotique/raspberry-pi-station-meteo-bme280-historique/), [secours électrique pour Home Assistant](/domotique/secours-electrique-home-assistant-onduleur-station/)) et du guide [Zigbee2MQTT (passerelle Zigbee vers MQTT) ou ZHA (Zigbee Home Automation, intégration Zigbee native de Home Assistant)](/domotique/home-assistant-zigbee2mqtt-ou-zha/) si vous publiez aussi l'état du capteur.
+Alerte ouverture porte, abri ou placard : contact **reed** câblé sur le Pi, push **ntfy** et état optionnel en **MQTT** pour Home Assistant. Autres tutoriels Pi : [PIR](/domotique/raspberry-pi-detecteur-presence-pir-eclairage/), [BME280](/domotique/raspberry-pi-station-meteo-bme280-historique/).
 
 ## Objectif
 

@@ -2,27 +2,20 @@
 title: "Zigbee, Wi-Fi, Z-Wave, Thread or Matter: which smart home protocol to choose?"
 description: "What each radio language of the connected home is for: Wi-Fi, Zigbee, Z-Wave, Thread, Matter, Bluetooth and 433 MHz. A simple table to choose when you are starting out."
 pubDate: 2026-10-23T00:00:00Z
-updatedDate: 2026-10-30T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "debuter"
 priority: 3
 lang: "en"
 frSlug: "protocoles-domotique-zigbee-wifi-thread-matter"
 ---
 
-Before buying your first sensor, a simple question comes up: how will it talk to the rest of the house? Every connected device uses a radio language, which we call a protocol. A Wi-Fi plug, a Zigbee sensor (a low-power radio built for battery sensors) and a Matter bulb (Matter is a common language shared by many brands) do not connect in the same way, and that choice decides which stick or small box you may have to add.
+Each device speaks a **radio stack** (Wi‑Fi, **Zigbee 3.0** / 802.15.4, Z-Wave, **Thread**, BLE, 433 MHz) and sometimes a **Matter** application layer on top. That choice drives whether you need a USB **coordinator**, a **Thread border router**, or only your router.
 
-This page helps you see clearly. By the end you will know what each name you meet in the shop means, which one suits a first purchase, and why Zigbee is so often advised to start with. The information comes from the bodies that define these standards, listed at the bottom of the page.
+**Default for HA starters:** **Zigbee 3.0** sensors + mains-powered **routers** (plugs/bulbs), coordinator on **ZHA** or **Zigbee2MQTT** — see [dongle pick](/en/smart-home/best-zigbee-dongle-home-assistant/) and [ZHA vs Z2M](/en/smart-home/zigbee2mqtt-vs-zha-home-assistant/). Sources: CSA (Matter), Thread Group, Z-Wave Alliance, HA integrations.
 
 ![A white motion sensor on a bedside table, next to a lit lamp](/images/debutant/motion-sensor.webp)
 
 *A wireless motion sensor on a bedside table. This kind of device runs on a battery and sends its messages by radio: the choice of radio language decides whether it will last for months and how far it will be heard. Photo: Jakub Zerdzicki, Pexels, free licence.*
-
-## Go further
-
-- [Which protocol to choose in 2027?](/en/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/)
-- [Smart home glossary (coordinator, mesh and more)](/en/smart-home/smart-home-glossary/)
-- [Choosing a Zigbee stick](/en/smart-home/best-zigbee-dongle-home-assistant/)
-- [Device compatibility table](/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/)
 
 ## Star or mesh: two ways of linking devices
 
@@ -54,7 +47,7 @@ A Wi-Fi device connects to your internet router: no extra stick is needed. It is
 
 ## Zigbee: the language of battery sensors
 
-Zigbee uses the 2.4 GHz band, the same as Wi-Fi, and is based on the IEEE 802.15.4 radio standard. Mains-powered devices relay the messages: they are called Zigbee routers. You also need a coordinator, the USB stick that runs the network. In Home Assistant it is driven with ZHA (the built-in solution) or with [Zigbee2MQTT](/en/smart-home/zigbee2mqtt-vs-zha-home-assistant/) (a more open solution that goes through a messaging system called MQTT). For a concrete example, see our guide to the [Zigbee temperature sensor](/en/smart-home/zigbee-temperature-sensor/).
+**Zigbee 3.0** shares **2.4 GHz** with Wi‑Fi (IEEE **802.15.4**). Mains devices act as **mesh routers**; the USB stick is the **coordinator** (one active stack: **ZHA** *or* **Zigbee2MQTT** + Mosquitto). Pair with permit join, add routers before far sensors. Example device: [Zigbee temperature sensor](/en/smart-home/zigbee-temperature-sensor/).
 
 One tip: keep the stick away from your internet router, for example with a short USB extension cable. Both use the same frequency and can disturb each other.
 
@@ -78,7 +71,7 @@ Z-Wave works around 868 MHz in Europe. Be careful: the frequency is different in
 
 If you start with Home Assistant, combine Zigbee for sensors with local Wi-Fi for plugs and cameras. If you want your devices to be recognised by Apple, Google and Amazon at the same time, favour Matter when the device exists in that version. In a concrete house or over long distances, Z-Wave or a Zigbee network well supplied with relays does the job. And if you like making things yourself, an [ESP32 board with ESPHome](/en/smart-home/esp32-esphome-temperature-sensor/) on Wi-Fi is a good start (see also how to [choose an ESP32 board](/en/smart-home/which-esp32-board-for-smart-home/)). An ESP32 is a small programmable electronic board, and ESPHome is the software that lets you program it simply.
 
-To continue the path: the [complete guide](/en/smart-home/begin-smart-home-complete-guide/), the [choice of hub](/en/smart-home/which-smart-home-hub-for-beginners/), the [first devices](/en/smart-home/first-smart-home-devices-to-buy/) and the [glossary](/en/smart-home/smart-home-glossary/).
+**Also read:** [protocols in 2027](/en/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/), [glossary](/en/smart-home/smart-home-glossary/), [compatibility matrix](/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/).
 
 ## FAQ
 
@@ -94,6 +87,3 @@ Often not, for the radios already built in (it depends on the model). With a Hom
 **Is 433 MHz outdated?**
 Not for existing equipment. To fit out a new home, Zigbee, Matter or local Wi-Fi are generally healthier: documentation, security and availability are better.
 
----
-
-*Author: Emmanuel Sauvage. Sources: documentation from the [Connectivity Standards Alliance](https://csa-iot.org/all-solutions/matter/) (Matter), the [Thread Group](https://www.threadgroup.org/What-is-Thread/Overview), the [Z-Wave Alliance](https://z-wavealliance.org/) and the [Home Assistant integrations](https://www.home-assistant.io/integrations/).*

@@ -2,8 +2,15 @@
 title: "Test Heatzy Pilote Pro : installation sur fil pilote et pilotage avec Homey Pro"
 description: "Trois Heatzy Pilote Pro installés sur des radiateurs Blyss : montage avec des Wago, appairage en 60 s, appli, intégration Homey Pro et Advanced Flow créé par l'IA."
 pubDate: 2026-11-30T00:00:00Z
-updatedDate: 2026-11-30T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "debuter"
+faqSchema:
+  - question: "Le Heatzy Pilote Pro gère-t-il les six ordres fil pilote ?"
+    answer: "Oui : les modes Confort, Éco, Hors-gel, etc. sont pilotables depuis l’app et, via Homey, en Flow."
+  - question: "Faut-il un électricien pour le branchement ?"
+    answer: "Le module se place sur le fil pilote après coupure au disjoncteur ; les Wago simplifient le dérivé comme sur notre montage Blyss."
+  - question: "Homey voit-il la température intégrée du Pilote Pro ?"
+    answer: "Oui une fois l’appairage fait ; on peut créer un Advanced Flow avec l’assistant IA Homey pour baisser la consigne la nuit."
 heroImage: "/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-hero-1200.webp"
 priority: 2
 ---
@@ -21,6 +28,13 @@ export const Pair = ({children}) => (
 
 *Testé à la maison le 30 novembre 2026. Les trois modules m'ont été offerts par Heatzy.*
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Trois <strong>Heatzy Pilote Pro</strong> sur radiateurs Blyss à fil pilote : montage Wago, appairage ~60 s, intégration <strong>Homey Pro</strong> et Flow généré par l’IA pour la consigne nocturne.</p>
+</div><div class="ans-i"><img src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-hero-1200.webp" alt="Heatzy Pilote Pro sur fil pilote" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
 ## Ce que j'ai installé
 
 <p><strong>Où acheter :</strong> <a href="/go/az-fr-5ce2e26cc1/" rel="sponsored nofollow noopener">Voir le Heatzy Pilote Pro sur Amazon</a>.</p>
@@ -29,8 +43,6 @@ export const Pair = ({children}) => (
 Heatzy m'a envoyé **trois Heatzy Pilote Pro**. Je les ai installés le même jour sur trois radiateurs électriques **Blyss** à fil pilote : la chambre parents, la chambre de Gabin et une troisième pièce. Ensuite, je les ai ajoutés à ma **Homey Pro**, qui pilote déjà le reste de la maison.
 
 Le Pilote Pro se place entre l'arrivée électrique et le radiateur. Il donne ses ordres par le **fil pilote**, ce fil noir qui permet de commander un radiateur électrique sans toucher à son électronique. D'après Heatzy, il ajoute une sonde de température, un écran tactile et une détection de présence : on règle une vraie consigne en degrés, et plus seulement les modes Confort, Éco ou Hors-gel.
-
-Un grand merci à Heatzy pour sa confiance et pour l'envoi des trois modules Heatzy Pilote Pro qui ont rendu ce test possible : grâce à eux, trois chambres de la maison profitent maintenant d'un chauffage piloté pièce par pièce. Les modules m'ont été **offerts par Heatzy** : comme d'habitude sur ce site, je le signale par souci de transparence. Les produits ont été fournis gratuitement, mais l'avis reste libre et indépendant.
 
 ## Déballage : un module déjà câblé
 
@@ -137,21 +149,22 @@ Je n'ai **pas encore de recul**. Au moment du test, Homey affichait **0 W** pour
 
 ## Mon avis après l'installation
 
-**Ce qui m'a plu**
-
-- Une installation simple et rapide, sans compétence particulière, sur trois radiateurs dans la même journée.
-- Le câble déjà monté et le fil pilote étiqueté : pas d'hésitation au raccordement.
-- La mini-notice au dos du module.
-- L'intégration à Homey Pro, avec la consigne et la température dans la même appli que le reste de la maison.
-- Le diagnostic gratuit : l'installation m'a fait découvrir un fil pilote jamais raccordé.
-
-**À savoir**
-
-- Il faut un fil pilote. Sans fil pilote, Heatzy propose le Pilote Relais.
-- La fenêtre d'appairage de 60 secondes demande d'avoir le mot de passe Wi-Fi prêt.
-- Le renommage par double appui dans l'appli n'est pas évident à trouver.
-- Dans Homey, l'intégration dépend d'Internet et des serveurs Heatzy.
-- La note de l'appli sur Google Play est basse, même si je n'ai rencontré aucun problème.
+<p><strong>Ce qui m'a plu</strong></p>
+<ul>
+<li>Une installation simple et rapide, sans compétence particulière, sur trois radiateurs dans la même journée.</li>
+<li>Le câble déjà monté et le fil pilote étiqueté : pas d'hésitation au raccordement.</li>
+<li>La mini-notice au dos du module.</li>
+<li>L'intégration à Homey Pro, avec la consigne et la température dans la même appli que le reste de la maison.</li>
+<li>Le diagnostic gratuit : l'installation m'a fait découvrir un fil pilote jamais raccordé.</li>
+</ul>
+<p><strong>À savoir</strong></p>
+<ul>
+<li>Il faut un fil pilote. Sans fil pilote, Heatzy propose le Pilote Relais.</li>
+<li>La fenêtre d'appairage de 60 secondes demande d'avoir le mot de passe Wi-Fi prêt (réseau 2,4 GHz).</li>
+<li>Le renommage par double appui dans l'appli n'est pas évident à trouver.</li>
+<li>Dans Homey, l'intégration passe par l'API cloud Heatzy (pas de liaison locale).</li>
+<li>La note de l'appli sur Google Play est basse, même si je n'ai rencontré aucun problème.</li>
+</ul>
 
 ## Sources
 
@@ -161,3 +174,26 @@ Je n'ai **pas encore de recul**. Au moment du test, Homey affichait **0 W** pour
 - [App Heatzy pour Homey](https://homey.app/fr-fr/app/com.heatzy/) (App Store Homey) et [fil de discussion du développeur](https://community.homey.app/t/app-pro-heatzy/76406) (forum Homey, en anglais)
 
 Rubrique générale : [domotique](/domotique/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Pilote Pro + fil pilote : montage accessible (Wago, coupure disjoncteur) et intégration Homey utile pour la consigne pièce par pièce ; vérifiez que le fil noir pilote est bien raccordé. Alternative fil pilote DIY : [Shelly + Zigbee](/domotique/piloter-chauffage-electrique-fil-pilote-zigbee-shelly-home-assistant/).</p>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Le Pilote Pro gère-t-il les six ordres fil pilote ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Oui : Confort, Éco, Hors-gel, etc. depuis l’app Heatzy et via Flow Homey.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Faut-il un électricien ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Le module se pose sur le fil pilote après coupure au disjoncteur ; les Wago suffisent pour le dérivé comme sur nos Blyss.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Homey voit-il la température du module ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Oui après appairage : consigne et température ambiante remontent dans Homey Pro (app Heatzy cloud).</p></div>
+</details>
+</div>
+</section>
