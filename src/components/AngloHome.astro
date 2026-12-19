@@ -20,10 +20,10 @@ const isCa = market === 'ca';
 const isUk = market === 'uk';
 const catalogMarket = isCa ? 'ca' : market === 'us' ? 'us' : 'uk';
 const TITLE = isCa
-	? 'Coding robots & smart home — guides for Canada'
+	? 'Educational coding robots for kids in Canada — buying guides'
 	: 'Coding robots & smart home — guides for UK, US & Canada';
 const DESCRIPTION = isCa
-	? 'Independent guides for Canadian families and teachers: coding robots by age, Arduino kits, Raspberry Pi and mBlock. Shop links open Amazon.ca; the price is the one shown there.'
+	? 'Compare mBot, LEGO and Arduino kits by age. Independent guides with Amazon.ca prices checked on the day you shop — mBlock install help included.'
 	: 'Independent guides for parents and teachers: coding robots by age, Arduino kits, Raspberry Pi, mBlock tutorials, and smart home for UK, US and Canadian homes.';
 const card = (href) => {
 	const p = EN_PAGES.find((x) => x.href === href);

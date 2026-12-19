@@ -2,9 +2,9 @@ import { NOEL_PATHS } from './noelGuideI18n.mjs';
 
 export const HOME_FETES_COPY = {
 	fr: {
-		title: 'Black Friday et Noël 2026 : nos sélections par âge',
-		lead: 'Trouvez le bon cadeau robot avant les promos de fin novembre. Vérifiez le prix du jour chez le marchand.',
-		all: 'Voir le guide cadeaux Black Friday / Noël 2026 complet →',
+		title: 'Cadeaux robot Noël 2026 : sélections par âge',
+		lead: 'Trouvez le bon cadeau robot avant les fêtes. Vérifiez le prix du jour chez le marchand.',
+		all: 'Voir le guide cadeaux Noël 2026 complet →',
 		noelHref: NOEL_PATHS.fr,
 		ages: [
 			{ age: '6-8 ans', titre: 'Premiers robots à coder', texte: 'Blocs simples, montage rapide.', href: '/cadeau-robot-enfant-8-ans/' },
@@ -14,9 +14,9 @@ export const HOME_FETES_COPY = {
 		],
 	},
 	en: {
-		title: 'Black Friday & Christmas 2026: picks by age',
-		lead: 'Compare before late-November deals. Always confirm today’s price at the shop.',
-		all: 'See the full Black Friday / Christmas 2026 gift guide →',
+		title: 'Christmas 2026 robotics gifts by age',
+		lead: 'Compare picks before the holidays. Always confirm today’s price at the shop.',
+		all: 'See the full Christmas 2026 gift guide →',
 		noelHref: NOEL_PATHS.en,
 		ages: [
 			{ age: 'Ages 6–8', titre: 'First coding robots', texte: 'Simple blocks, quick builds.', href: '/en/robot-gift-for-an-8-year-old/' },
@@ -26,7 +26,7 @@ export const HOME_FETES_COPY = {
 		],
 	},
 	uk: {
-		title: 'Black Friday & Christmas 2026: UK picks by age',
+		title: 'Christmas 2026 UK robotics gifts by age',
 		lead: 'Indicative GBP prices on Amazon.co.uk — confirm before you order.',
 		all: 'Open the full UK Christmas gift guide →',
 		noelHref: NOEL_PATHS.uk,
@@ -38,7 +38,7 @@ export const HOME_FETES_COPY = {
 		],
 	},
 	ca: {
-		title: 'Black Friday & Christmas 2026: Canada picks by age',
+		title: 'Christmas 2026 Canada: coding robots by age',
 		lead: 'Shop links open Amazon.ca in CAD — check checkout total.',
 		all: 'See the full Canada Christmas gift guide →',
 		noelHref: NOEL_PATHS.ca,
@@ -50,7 +50,7 @@ export const HOME_FETES_COPY = {
 		],
 	},
 	de: {
-		title: 'Black Friday & Weihnachten 2026: nach Alter',
+		title: 'Weihnachtsgeschenke 2026: Lernroboter nach Alter',
 		lead: 'Preise auf Amazon.de ändern sich oft — Tagespreis prüfen.',
 		all: 'Zum vollständigen Weihnachtsgeschenke-Guide →',
 		noelHref: NOEL_PATHS.de,
@@ -62,7 +62,7 @@ export const HOME_FETES_COPY = {
 		],
 	},
 	it: {
-		title: 'Black Friday e Natale 2026: per età',
+		title: 'Regali Natale 2026: robot per età',
 		lead: 'Prezzi indicativi Amazon.it — controllare il giorno dell’ordine.',
 		all: 'Vedi la guida regali Natale 2026 completa →',
 		noelHref: NOEL_PATHS.it,
@@ -74,7 +74,7 @@ export const HOME_FETES_COPY = {
 		],
 	},
 	es: {
-		title: 'Black Friday y Navidad 2026: por edad',
+		title: 'Regalos Navidad 2026: robots por edad',
 		lead: 'Precios orientativos en Amazon.es — confirmar antes de comprar.',
 		all: 'Ver la guía completa de regalos Navidad 2026 →',
 		noelHref: NOEL_PATHS.es,
@@ -86,7 +86,7 @@ export const HOME_FETES_COPY = {
 		],
 	},
 	nl: {
-		title: 'Black Friday & Kerst 2026: per leeftijd',
+		title: 'Kerstcadeaus 2026: leerrobots per leeftijd',
 		lead: 'Richtprijzen op Amazon.nl (EUR) — controleer vóór bestellen.',
 		all: 'Bekijk de volledige kerstcadeaugids →',
 		noelHref: NOEL_PATHS.nl,

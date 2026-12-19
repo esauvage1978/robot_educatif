@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "Which educational robot to choose in 2026?"
-description: "2026 buying guide: robot families, age×budget table, blocks or Python. UK/US prices, troubleshooting and FAQs (October 2026)."
+title: "Best educational robot for kids in 2026 — compare by age & budget"
+description: "2026 buying guide: mBot, mBot2, LEGO and Arduino compared by age and budget. Blocks or Python, real Amazon prices, FAQs and setup tips."
 heroImage: "/images/models/makeblock-mbot2.webp"
 updated: "31 October 2026"
 schemaUpdated: "2026-10-31"
