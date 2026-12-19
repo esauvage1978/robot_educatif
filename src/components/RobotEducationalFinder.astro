@@ -1,0 +1,276 @@
+---
+import { FINDER_UI, buildFinderRobotsForLang } from '../data/robotFinder.mjs';
+import { BUDGET_LIMITS } from '../lib/robotFinderCore.mjs';
+import { withBase } from '../lib/siteUrl';
+
+type Lang = keyof typeof FINDER_UI;
+
+interface Props {
+	lang: Lang;
+}
+
+const { lang } = Astro.props;
+const ui = FINDER_UI[lang] || FINDER_UI.fr;
+const limits = BUDGET_LIMITS[lang] || BUDGET_LIMITS.fr;
+const robots = buildFinderRobotsForLang(lang);
+const robotsJson = JSON.stringify(robots);
+const uiJson = JSON.stringify({
+	age: ui.age,
+	budget: ui.budget,
+	screen: ui.screen,
+	screenAny: ui.screenAny,
+	screenNo: ui.screenNo,
+	screenOk: ui.screenOk,
+	screenRequired: ui.screenRequired,
+	coding: ui.coding,
+	codingAny: ui.codingAny,
+	codingNoCode: ui.codingNoCode,
+	codingButtons: ui.codingButtons,
+	codingScratch: ui.codingScratch,
+	codingPython: ui.codingPython,
+	codingArduino: ui.codingArduino,
+	context: ui.context,
+	contextAny: ui.contextAny,
+	contextHome: ui.contextHome,
+	contextSchool: ui.contextSchool,
+	noResults: ui.noResults,
+	score: ui.compat || ui.score,
+	ages: ui.ages,
+	price: ui.price,
+	codingLabel: ui.codingLabel,
+	screenLabel: ui.screenLabel,
+	seeGuide: ui.seeGuide,
+	amazon: ui.amazon,
+	partner: ui.partner,
+	top3Title: ui.top3Title,
+	compareTitle: ui.compareTitle,
+	compat: ui.compat,
+	longevity: ui.longevity,
+	copyLink: ui.copyLink,
+	copyOk: ui.copyOk,
+	print: ui.print,
+	modelCol: ui.modelCol,
+	strengthCol: ui.strengthCol,
+	forWhoCol: ui.forWhoCol,
+	hint: ui.hint,
+});
+---
+
+<div
+	class="rf"
+	data-rf
+	data-lang={lang}
+	data-base={import.meta.env.BASE_URL}
+	data-robots={robotsJson}
+	data-ui={uiJson}
+>
+	<p class="rf-hint">{ui.hint}</p>
+	<div class="rf-controls">
+		<label class="rf-field">
+			<span>{ui.age}</span>
+			<input type="range" data-rf-age min="3" max="16" value="8" />
+			<output class="rf-range-out" data-rf-age-out>8</output>
+		</label>
+		<label class="rf-field">
+			<span>{ui.budget}</span>
+			<input type="range" data-rf-budget min={limits.min} max={limits.max} step="5" value="200" />
+			<output class="rf-range-out" data-rf-budget-out>200</output>
+			<span class="rf-range-sym">{limits.sym}</span>
+		</label>
+		<label class="rf-field">
+			<span>{ui.screen}</span>
+			<select data-rf-screen>
+				<option value="any">{ui.screenAny}</option>
+				<option value="none">{ui.screenNo}</option>
+				<option value="device">{ui.screenOk}</option>
+			</select>
+		</label>
+		<label class="rf-field">
+			<span>{ui.coding}</span>
+			<select data-rf-lang>
+				<option value="any">{ui.codingAny}</option>
+				<option value="nocode">{ui.codingNoCode || ui.codingButtons}</option>
+				<option value="blocks">{ui.codingScratch}</option>
+				<option value="python">{ui.codingPython}</option>
+				<option value="arduino">{ui.codingArduino}</option>
+			</select>
+		</label>
+		<label class="rf-field">
+			<span>{ui.context}</span>
+			<select data-rf-use>
+				<option value="any">{ui.contextAny}</option>
+				<option value="home">{ui.contextHome}</option>
+				<option value="school">{ui.contextSchool}</option>
+			</select>
+		</label>
+	</div>
+	<div class="rf-share">
+		<button type="button" class="rf-btn rf-btn--ghost" data-rf-copy>{ui.copyLink || 'Copier le lien'}</button>
+		<button type="button" class="rf-btn rf-btn--ghost" data-rf-print>{ui.print || 'Imprimer'}</button>
+	</div>
+	<p class="rf-empty" data-rf-empty hidden>{ui.noResults}</p>
+	<h3 class="rf-subtitle">{ui.top3Title || 'Top 3 pour vous'}</h3>
+	<div class="rf-top3" data-rf-top3></div>
+	<h3 class="rf-subtitle">{ui.compareTitle || 'Tableau comparatif'}</h3>
+	<div class="rf-table-wrap">
+		<table class="rf-compare" data-rf-compare>
+			<thead>
+				<tr>
+					<th scope="col">{ui.modelCol || 'Robot'}</th>
+					<th scope="col">{ui.ages}</th>
+					<th scope="col">{ui.screenLabel}</th>
+					<th scope="col">{ui.codingLabel}</th>
+					<th scope="col">{ui.price}</th>
+					<th scope="col">{ui.strengthCol || 'Atout'}</th>
+					<th scope="col">{ui.forWhoCol || 'Pour qui'}</th>
+				</tr>
+			</thead>
+			<tbody></tbody>
+		</table>
+	</div>
+</div>
+
+<script>
+	import { initRobotFinder } from '../lib/robotFinderClient.mjs';
+	document.querySelectorAll('[data-rf]').forEach((root) => {
+		const age = root.querySelector('[data-rf-age]');
+		const ageOut = root.querySelector('[data-rf-age-out]');
+		age?.addEventListener('input', () => {
+			if (ageOut) ageOut.textContent = age.value === '16' ? '16+' : age.value;
+		});
+		initRobotFinder(root);
+	});
+</script>
+
+<style>
+	.rf {
+		margin: 1.25rem 0 2rem;
+		padding: 1rem 1.1rem 1.25rem;
+		border-radius: 14px;
+		border: 1px solid rgba(15, 118, 110, 0.25);
+		background: linear-gradient(180deg, rgba(15, 118, 110, 0.05), rgba(255, 255, 255, 0.92));
+	}
+	.rf-hint {
+		font-size: 0.92rem;
+		color: rgb(var(--gray-dark));
+		margin: 0 0 1rem;
+		line-height: 1.5;
+	}
+	.rf-controls {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+		gap: 0.75rem 1rem;
+		margin-bottom: 0.75rem;
+	}
+	.rf-field {
+		display: flex;
+		flex-direction: column;
+		gap: 0.35rem;
+		font-size: 0.88rem;
+	}
+	.rf-field span {
+		font-weight: 600;
+	}
+	.rf-range-out {
+		font-variant-numeric: tabular-nums;
+		font-weight: 700;
+		color: #0f766e;
+	}
+	.rf-range-sym {
+		font-size: 0.82rem;
+		opacity: 0.85;
+	}
+	.rf-share {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		margin: 0.5rem 0 1rem;
+	}
+	.rf-btn {
+		padding: 0.45rem 0.9rem;
+		border-radius: 8px;
+		border: 0;
+		background: #0f766e;
+		color: #fff;
+		font-weight: 600;
+		cursor: pointer;
+		font-size: 0.88rem;
+	}
+	.rf-btn--ghost {
+		background: transparent;
+		color: #0f766e;
+		border: 1px solid rgba(15, 118, 110, 0.45);
+	}
+	.rf-subtitle {
+		font-size: 1.05rem;
+		margin: 1.25rem 0 0.65rem;
+	}
+	.rf-top3 {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+		gap: 0.75rem;
+	}
+	:global(.rf-pick) {
+		border: 1px solid rgba(15, 118, 110, 0.2);
+		border-radius: 12px;
+		padding: 0.85rem 0.95rem;
+		background: #fff;
+	}
+	:global(.rf-pick__badge) {
+		display: inline-block;
+		font-size: 0.78rem;
+		font-weight: 700;
+		padding: 0.2rem 0.5rem;
+		border-radius: 999px;
+		background: rgba(15, 118, 110, 0.12);
+		color: #0f766e;
+		margin-bottom: 0.4rem;
+	}
+	:global(.rf-pick__title) {
+		margin: 0 0 0.35rem;
+		font-size: 1rem;
+	}
+	:global(.rf-pick__meta),
+	:global(.rf-pick__price),
+	:global(.rf-pick__hi) {
+		margin: 0.25rem 0;
+		font-size: 0.86rem;
+		color: rgb(var(--gray-dark));
+	}
+	:global(.rf-pick__actions) {
+		margin: 0.5rem 0 0;
+		font-size: 0.86rem;
+	}
+	:global(.rf-go--primary) {
+		font-weight: 700;
+	}
+	.rf-table-wrap {
+		overflow-x: auto;
+	}
+	.rf-compare {
+		width: 100%;
+		border-collapse: collapse;
+		font-size: 0.86rem;
+	}
+	.rf-compare th,
+	.rf-compare td {
+		border: 1px solid rgba(15, 118, 110, 0.18);
+		padding: 0.45rem 0.55rem;
+		text-align: left;
+		vertical-align: top;
+	}
+	.rf-compare thead th {
+		background: rgba(15, 118, 110, 0.08);
+	}
+	@media print {
+		.rf-share,
+		.rf-controls,
+		.rf-hint {
+			display: none !important;
+		}
+		.rf {
+			border: 0;
+			box-shadow: none;
+		}
+	}
+</style>

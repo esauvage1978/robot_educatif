@@ -45,6 +45,12 @@ const HUB_SEGMENT_IMAGES = [
 
 const ROBOT_TOOL_IMAGES = {
 	'outil-quel-robot-enfant': '/images/models/makeblock-mbot2.webp',
+	'quel-robot-educatif-choisir': '/images/models/makeblock-mbot2.webp',
+	'educational-robot-finder': '/images/models/makeblock-mbot2.webp',
+	'lernroboter-finder': '/images/models/makeblock-mbot2.webp',
+	'buscador-robot-educativo': '/images/models/makeblock-mbot2.webp',
+	'trova-robot-educativo': '/images/models/makeblock-mbot2.webp',
+	'educatieve-robot-kiezer': '/images/models/makeblock-mbot2.webp',
 	'calculateur-budget-robot-classe': '/images/models/makeblock-mbot-mcore.webp',
 	'configurateur-kit-robotique-classe': '/images/models/makeblock-mbot2.webp',
 	'compatibilite-makeblock': '/images/models/makeblock-mbot2.webp',

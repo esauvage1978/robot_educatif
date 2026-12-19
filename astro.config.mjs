@@ -80,7 +80,9 @@ export default defineConfig({
 	redirects: {
 		'/domotique/codes-erreurs-domotique/': '/domotique/codes-erreurs-depannage-zigbee-home-assistant-shelly/',
 		'/domotique/pieces-detachees-sav-domotique/': '/domotique/pieces-detachees-capteurs-compatibles-moins-cher/',
-		'/outils/quel-robot-educatif-choisir/': '/outil-quel-robot-enfant/',
+		'/outils/quel-robot-educatif-choisir/': '/quel-robot-educatif-choisir/',
+		'/de/lernroboter-finden/': '/de/lernroboter-finder/',
+		'/nl/educatieve-robot-kiezen/': '/nl/educatieve-robot-kiezer/',
 		'/domotique/100-projets-domotique-utiles-2026/': '/domotique/configurateur-projet-domotique/',
 		'/domotique/maison-connectee-sans-cloud-100-pourcent-locale/': '/domotique/debuter-en-domotique-guide-complet/',
 		'/domotique/automatiser-porte-garage-homey/': '/domotique/ouvrir-porte-garage-smartphone-esp32-esphome/',
