@@ -104,12 +104,6 @@ If the budget is really limited: first read [cheap educational robot: the trade-
 
 The article [mBot overview](/en/mbot-my-first-educational-robot/) complements this page with kit vocabulary and first possible activities.
 
-## Amazon links (affiliate search)
-
-- [mBot Makeblock on Amazon.com](/go/az-us-eada3cacef/)
-- Scratch / kids robotics book
-
-*Amazon partner — a commission may be earned on qualifying purchases at **no extra cost** to you. Links may open product or search pages: compare sellers, reviews and terms before adding to basket.*
 
 ## Price and where to buy
 

@@ -77,8 +77,6 @@ Some links on this page are affiliate links. **Amazon.com** is the default shop 
 </article></div></div>
 </section>
 
-You have heard about the **CyberPi** from [Makeblock](/en/makeblock-brand/), and you are wondering what you can really do with this small transparent board with a screen? It interests curious middle-schoolers, technology teachers and parents who want to go a little further than simple video games. In this article we tell you who it suits, what it does well, what it does not do, and then we guide you step by step to write your first program in **Python**, a very widely used programming language that you write as text, as opposed to the coloured blocks you assemble with a mouse.
-
 <h2 id="what-is">What is the CyberPi?</h2>
 
 The CyberPi is a **development board**: a small electronic board that you program so that it reacts to what it senses and to what you ask of it. You can think of it as the brain of a project, to which you then add motors, lights or sensors. This is the brain that Makeblock also puts inside the [mBot2](/en/mbot-vs-mbot2/) robot, but the board also exists on its own, without wheels, for projects that stay on the table.

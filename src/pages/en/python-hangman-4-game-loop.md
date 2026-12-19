@@ -19,14 +19,6 @@ heroImage: "/images/illustrations/python-pendu-4-boucle-partie.webp"
 </div><div class="ans-i"><img src="/images/illustrations/python-pendu-4-boucle-partie.webp" alt="Hangman in Python (4/6): game loop and input checks" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
-<section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Things to check before you continue</h2>
-<ul>
-<li>Read the prerequisites for this lesson</li>
-<li>Try a minimal version before the full project</li>
-<li>Keep a backup copy of your files</li>
-</ul>
-</section>
 
 <article class="cmp-c">
 <div class="price">Check today’s price · updated November 2026</div>
@@ -88,7 +80,6 @@ After `break`, ask `Play again? (y/n)`. If the answer is yes, load a new word, r
 2. Limit the secret word **length** to between 4 and 8 letters by filtering the loaded list.
 3. **Hard mode**: only **5** lives — a `vies_initiales` parameter passed to `jouer_une_partie`.
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Follow the steps in order, test each change, then use the links below to continue without skipping prerequisites.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Who is this tutorial for?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Beginners and improvers working through Hangman in Python (4/6): game loop and input checks step by step on Robot Éducatif.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Install everything at once?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — validate each step before moving on.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where to get help?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Read the linked lessons below or use the question form at the end of the article.</p></div></details>
 </div></section>

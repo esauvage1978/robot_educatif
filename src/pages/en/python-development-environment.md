@@ -17,15 +17,6 @@ heroImage: "/images/illustrations/python-environnement-developpement.webp"
 </div><div class="ans-i"><img src="/images/illustrations/python-environnement-developpement.webp" alt="Python: a development environment (Windows, Mac, Linux)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
-<section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Things to check before you continue</h2>
-<ul>
-<li>Read the prerequisites for this lesson</li>
-<li>Try a minimal version before the full project</li>
-<li>Keep a backup copy of your files</li>
-</ul>
-</section>
-
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
@@ -117,7 +108,6 @@ These links are **searches** on Amazon. The button opens Amazon so you can check
 
 Go on to lesson 2: **variables and printing** — [Python variables and printing](/python-variables-affichage/).
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Follow the steps in order, test each change, then use the links below to continue without skipping prerequisites.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Who is this tutorial for?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Beginners and improvers working through Python: a development environment (Windows, Mac, Linux) step by step on Robot Éducatif.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Install everything at once?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — validate each step before moving on.</p></div></details>

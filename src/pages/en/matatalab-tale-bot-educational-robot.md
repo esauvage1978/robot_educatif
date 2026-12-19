@@ -49,8 +49,6 @@ Are you looking for a first robot for your child, but you do not want to put a t
 <div class="cmp-foot"><span class="when">Checked on 3 November 2026</span><a class="cta v" href="/go/az-us-07dacd9f37/" rel="sponsored nofollow noopener" target="_blank">See on Amazon</a> </div>
 </article></div></div>
 </section>
-In this article we explain what “coding without a screen” means, what is in the box, how a child makes the robot move, what we liked and what convinced us less. By the end you will know whether this robot suits your child, and what to look at if it does not.
-
 ## Coding without a screen: what does it mean?
 
 **Coding**, or programming, means giving a machine a series of precise orders, in the right order, so that it carries out a task. Such a series of orders is called a **sequence**: “move forward one square, turn right, move forward again”.

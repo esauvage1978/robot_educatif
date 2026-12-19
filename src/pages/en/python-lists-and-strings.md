@@ -19,14 +19,6 @@ heroImage: "/images/illustrations/python-listes-et-chaines.webp"
 </div><div class="ans-i"><img src="/images/illustrations/python-listes-et-chaines.webp" alt="Python: lists and strings" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
-<section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Things to check before you continue</h2>
-<ul>
-<li>Read the prerequisites for this lesson</li>
-<li>Try a minimal version before the full project</li>
-<li>Keep a backup copy of your files</li>
-</ul>
-</section>
 
 <article class="cmp-c">
 <div class="price">Check today’s price · updated November 2026</div>
@@ -341,7 +333,6 @@ else:
 </div>
 </details>
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Follow the steps in order, test each change, then use the links below to continue without skipping prerequisites.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Easy</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercise 1 — Create `nombres = [3, 7, 1]` and print its length with `len`. <span class="exo-badge exo-badge--simple">Easy</span></p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Intermediate</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercise 8 — For `lettres = ["a", "b", "c", "d", "e"]`, print the slice from index 1 to 3 exclusive (expected result: `b` and `c`). <span class="exo-badge exo-badge--inter">Intermediate</span></p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Hard</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercise 15 — From `"pomme,poire,banane"`, get a list of three fruits, then print them again on one line, separated by ` | `, with `join`. <span class="exo-badge exo-badge--hard">Hard</span></p></div></details>
 </div></section>
