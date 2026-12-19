@@ -67,24 +67,12 @@ You can add `date_creation` or `priorite` later, as an extension.
 2. Name three **other** serialization formats you know or have heard of (CSV, XML, and so on).
 3. Think about this: why does each task have an **`id`** instead of only a line number?
 
-<section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Key takeaways</h2>
-<p class="gt-section-intro">Three checkpoints for this lesson.</p>
-<div class="gt-points__grid">
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Chapter goal</h3><p class="gt-point__text">Run the downloadable script at the bottom before refactoring your copy.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Test early</h3><p class="gt-point__text">Execute after each section and compare terminal output.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Series order</h3><p class="gt-point__text">Keep variable names aligned with the next chapter.</p></div>
-</div>
-</section>
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Chapter done</strong> when the script runs cleanly — open the next link in the series.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
-<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Why store the todo notebook as JSON?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>You can open the file in a text editor, edit it by hand, and reuse the same file later in a web or mobile app. Python reads it with the built-in json module.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Why does each task have an id instead of a line number?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>An id stays put when you delete or reorder tasks. A line number would shift and point at the wrong task. prochain_id hands out the next unused integer.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">FAQ 3</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>You can open the file in a text editor, edit it by hand, and reuse the same file later in a web or mobile app. Python reads it with the built-in json module.</p></div></details></div></section>
-
+<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Why store the todo notebook as JSON?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>You can open the file in a text editor, edit it by hand, and reuse the same file later in a web or mobile app. Python reads it with the built-in json module.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Why does each task have an id instead of a line number?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>An id stays put when you delete or reorder tasks. A line number would shift and point at the wrong task. prochain_id hands out the next unused integer.</p></div></details></div></section>
 
 
 ## Next
 
 [Part 2 — Load and save the file with the json module](/en/python-todo-notebook-2-read-write-json/).
 
-## On Amazon
-
-A book search for Python, data and JSON: Check today's price on Amazon.

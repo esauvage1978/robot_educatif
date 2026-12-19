@@ -29,21 +29,21 @@ Some links are affiliate links (`/go/`). We may earn a commission at no extra co
 
 *Also available in [French](/domotique/matter-1-6-nouveautes-nfc-maison-connectee/).*
 
-On **17 June 2026** the Connectivity Standards Alliance released **Matter 1.6**. If you aim for a [local smart home](/en/smart-home/getting-started/) without mandatory cloud accounts, these changes matter when you commission new devices and when several ecosystems must share the same plug or sensor.
+The Connectivity Standards Alliance released **Matter 1.6** on **17 June 2026**. For a [local smart home](/en/smart-home/getting-started/) with no mandatory cloud account, it matters in two cases: when you commission new devices, and when several ecosystems must share one plug or sensor.
 
 ## What Matter 1.6 changes
 
 ### NFC commissioning (Tap-to-Pair)
 
-Matter 1.6 lets you pair by tapping an **NFC tag** on the product instead of scanning a tiny QR code behind a breaker or ceiling bulb. You can sometimes pre-configure a device **off-power**, then finish commissioning once mains is back.
+Tap an **NFC tag** on the product instead of squinting at a QR code printed on a recessed bulb or a wired-in switch. Some devices can be pre-configured **unpowered** (the tag is read by your phone), with commissioning finishing once mains returns. You need an NFC-capable phone and a device that actually ships a tag; check the box or the spec sheet.
 
 ### Enhanced multi-admin (multi-fabric)
 
-**Enhanced multi-fabric** sharing keeps **Apple Home**, **Google Home**, **Alexa** and **Home Assistant** on the same Matter device without wiping automations each time you add an ecosystem — when the manufacturer implemented 1.6 properly.
+A Matter device can belong to several "fabrics" at once. In practice, **Apple Home**, **Google Home**, **Alexa** and **Home Assistant** can all control the same plug without a factory reset each time you add an ecosystem. Most devices cap this at around five fabrics, and it only works if the manufacturer implemented 1.6 properly.
 
 ### HVAC, energy and new device classes
 
-Thermostats and energy devices expose **time-of-use** and **load-shed** signals in a more standard way. Camera and lock clusters matured in 1.6 previews — always read the exact SKU sheet before checkout.
+Thermostats and energy devices expose **time-of-use** and **load-shed** signals in a more standard way, which helps if you run a heat pump on off-peak tariffs. Camera and lock support is still uneven: read the exact SKU sheet before checkout.
 
 ## Thread border routers and coordinators
 
@@ -51,23 +51,24 @@ Thermostats and energy devices expose **time-of-use** and **load-shed** signals 
 <table>
 <thead><tr><th scope="col">Gear</th><th scope="col">Role</th><th scope="col">Notes</th></tr></thead>
 <tbody>
-<tr><td>Home Assistant Connect ZBT-2</td><td>Thread + Zigbee on HA</td><td>Our default when HA is the brain</td></tr>
-<tr><td>Apple TV 4K (3rd gen)</td><td>Thread border router</td><td>Strong in Apple households</td></tr>
-<tr><td>HomePod mini</td><td>Thread border router</td><td>Same network as Thread end-devices</td></tr>
-<tr><td>SONOFF ZBDongle-E</td><td>Zigbee coordinator USB</td><td>Keeps legacy sensors on ZHA or Zigbee2MQTT</td></tr>
+<tr><td>Home Assistant Connect ZBT-2</td><td>Thread + Zigbee on HA (USB-C)</td><td>Our default when HA is the brain; runs one radio mode at a time per firmware</td></tr>
+<tr><td>Apple TV 4K (3rd gen)</td><td>Thread border router</td><td>Wired Ethernet option; strong in Apple households</td></tr>
+<tr><td>HomePod mini</td><td>Thread border router</td><td>Cheap add-on if you already own one; keep it on the same LAN/VLAN as Home Assistant</td></tr>
+<tr><td>SONOFF ZBDongle-E</td><td>Zigbee coordinator USB</td><td>EFR32MG21 chip, Zigbee 3.0 only; keeps legacy sensors on ZHA or Zigbee2MQTT</td></tr>
 </tbody>
 </table>
 </div>
 
 ## Home Assistant impact
 
-Install **Home Assistant 2026.10** (7 October 2026) or newer for Matter fixes tied to 1.6: stabler commissions, better battery entities, and improved Reolink/Tuya paths (see our [2026.10 release notes](/en/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/)). Matter does **not** replace your whole Zigbee sensor fleet — keep the [Zigbee dongle guide](/en/smart-home/best-zigbee-dongle-home-assistant/) handy.
+Update to **Home Assistant 2026.10** (7 October 2026) or newer for the Matter 1.6 fixes: steadier commissioning, better battery entities, improved Reolink/Tuya paths (see our [2026.10 release notes](/en/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/)). Matter does **not** replace a Zigbee sensor fleet; see the [Zigbee dongle guide](/en/smart-home/best-zigbee-dongle-home-assistant/).
 
 ## Before you buy: checklist
 
-1. Does the listing show **Matter over Thread** or Wi-Fi, and **Matter 1.6** support?
-2. Do you already have a **Thread border router** on the same LAN?
-3. Does Home Assistant control the device **locally**, not only through a cloud bridge?
+1. Does the listing say **Matter over Thread** or Wi-Fi, and name **Matter 1.6**? "Matter-ready" alone is not enough.
+2. Do you already have a **Thread border router** on the same LAN? Thread devices need one; Wi-Fi Matter devices do not.
+3. Does Home Assistant control the device **locally**, not through a cloud bridge?
+4. Is it mains-powered? Thread routers (plugs, bulbs) strengthen the mesh; battery sensors do not.
 
 ## Gear we link in our guides
 
@@ -78,7 +79,7 @@ Install **Home Assistant 2026.10** (7 October 2026) or newer for Matter fixes ti
 <div><h3 class="pname">Home Assistant Green</h3></div>
 <div class="cmp-body">
 <a href="/go/az-us-8ba6d0fd8d/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/home-assistant-green.webp" alt="Home Assistant Green hub" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Ready-made local hub</li><li>Matter controller built in</li><li>Matches our install guides</li></ul></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>4 GB RAM, 32 GB eMMC, Gigabit Ethernet</li><li>Matter controller built in</li><li>No SD card to wear out</li></ul></div>
 </div>
 <div class="cmp-foot"><span class="price"><b>See listing</b></span><span class="when">Checked on 19/12/2026</span><a class="cta v" href="/go/az-us-8ba6d0fd8d/" rel="sponsored nofollow noopener" target="_blank">Amazon US</a></div>
 </article><article class="cmp-c v">
@@ -86,7 +87,7 @@ Install **Home Assistant 2026.10** (7 October 2026) or newer for Matter fixes ti
 <div><h3 class="pname">ZBDongle-E</h3></div>
 <div class="cmp-body">
 <a href="/go/az-us-1d41f4ef62/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/sonoff-zbdongle-e.webp" alt="SONOFF ZBDongle-E" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>ZHA and Zigbee2MQTT</li><li>Keeps Zigbee sensors</li><li>USB to Pi or Green</li></ul></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Works with ZHA and Zigbee2MQTT</li><li>Zigbee 3.0, +20 dBm radio</li><li>Use a USB extension cable</li></ul></div>
 </div>
 <div class="cmp-foot"><span class="price"><b>≈ $35</b></span><span class="when">Checked on 19/12/2026</span><a class="cta v" href="/go/az-us-1d41f4ef62/" rel="sponsored nofollow noopener" target="_blank">Amazon US</a></div>
 </article><article class="cmp-c v">
@@ -94,7 +95,7 @@ Install **Home Assistant 2026.10** (7 October 2026) or newer for Matter fixes ti
 <div><h3 class="pname">P110M Matter plug</h3></div>
 <div class="cmp-body">
 <a href="/go/az-us-65799323b9/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/tapo-p110.webp" alt="Tapo P110M smart plug" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Matter + energy metering</li><li>Good first commission test</li><li>Works beside Zigbee mesh</li></ul></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Matter over Wi-Fi (2.4 GHz)</li><li>Energy metering, 15 A US plug</li><li>Good first commissioning test</li></ul></div>
 </div>
 <div class="cmp-foot"><span class="price"><b>≈ $25</b></span><span class="when">Checked on 19/12/2026</span><a class="cta v" href="/go/az-us-65799323b9/" rel="sponsored nofollow noopener" target="_blank">Amazon US</a></div>
 </article></div></div>
@@ -102,11 +103,11 @@ Install **Home Assistant 2026.10** (7 October 2026) or newer for Matter fixes ti
 
 ## Protocol context for 2027
 
-Read [Matter, Thread and Zigbee in 2027](/en/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/) before you rip out working gear. NFC and multi-admin reduce friction; they do not cancel the value of a stable Zigbee sensor network you already own.
+Read [Matter, Thread and Zigbee in 2027](/en/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/) before replacing working gear. NFC and multi-admin remove friction; they do not make a stable Zigbee sensor network obsolete.
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
-<p>Update <strong>Home Assistant</strong>, add a <strong>Thread border router</strong> if you buy Matter over Thread, and keep a <a href="/go/az-us-1d41f4ef62/" rel="sponsored nofollow noopener">Zigbee stick</a> for sensors. Commission one Matter plug locally before expanding — see our <a href="/en/smart-home/">smart-home hub</a> for the full path.</p>
+<p>Update <strong>Home Assistant</strong>, add a <strong>Thread border router</strong> if you buy Matter over Thread, and keep a <a href="/go/az-us-1d41f4ef62/" rel="sponsored nofollow noopener">Zigbee stick</a> for sensors. Commission one Matter plug locally before you expand; the <a href="/en/smart-home/">smart-home hub</a> has the full path.</p>
 </section>
 
 <section class="gt-faq">

@@ -3,8 +3,8 @@ layout: ../../layouts/EnPost.astro
 title: "Thymio 3 (2026): features, price and mBot2 comparison"
 description: "Thymio 3 launches September 2026 around $253–$275 list: sensors, VPL, battery. Should you pick it over Makeblock mBot2 (around $176–$198)? Review, classroom use, and comparison."
 heroImage: "/images/models/makeblock-mbot2.webp"
-updated: "28 October 2026"
-schemaUpdated: "2026-10-28"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 faqSchema:
   - question: "Thymio 3 or mBot2 for a first home robot?"
     answer: "mBot2 for Scratch and Python on CyberPi with Wi-Fi. Thymio 3 if the school already teaches VPL and you want dense on-robot sensors without a child screen."
@@ -21,14 +21,14 @@ faqSchema:
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "headline": "Thymio 3 (2026): features, price and mBot2 comparison",
-  "dateModified": "2026-10-28",
+  "dateModified": "2026-12-19",
   "inLanguage": "en"
 }
 </script>
 
 Some links on this page are affiliate links. Check today’s price on the product page.
 
-<p><em>Last updated 28 October 2026.</em></p>
+<p><em>Last updated 19 December 2026.</em></p>
 
 <section class="gt-answer">
 <div class="gt-answer__body">
@@ -152,6 +152,8 @@ mBot2 fits when the learning goal is **block code that becomes Python**, competi
 
 For a **first home robot** at younger ages, start with the [best programmable robot guide](/en/best-programmable-robot-for-kids/) rather than jumping straight to Thymio 3 list pricing.
 
+**Buying tip:** if the school does **not** already run **Thymio / VPL**, list-price **Thymio 3** is hard to justify versus **mBot2** on total class cost — order Thymio only when the district curriculum or support contract requires it; families comparing pocket robots should read [Thymio vs classic mBot](/en/thymio-vs-mbot/) first.
+
 <h2 id="buy">Where to buy</h2>
 
 - <a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 — Amazon.com</a>
@@ -178,20 +180,9 @@ For a **first home robot** at younger ages, start with the [best programmable ro
 </div></div>
 </section>
 
-<h2 id="faq">FAQ</h2>
-
-### Thymio 3 or mBot2 for a first home robot?
-
-**mBot2** for Scratch/Python and Wi-Fi. **Thymio 3** only if you already align with **VPL** teaching.
-
-### Does Thymio 3 run Python?
-
-No — **VPL3** on the robot, **Aseba Studio** on PC. Compare [mBot vs mBot2](/en/mbot-vs-mbot2/) for Python.
-
-### Is Thymio 3 worth the extra cost?
-
-For multi-year **Thymio** districts, yes. For ad-hoc gifts, the gap is hard to justify without teacher buy-in.
-
-### Same accessories as mBot2?
-
-No — different bus and software stacks.
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Thymio 3 or mBot2 at home?</summary><p><strong>mBot2</strong> for Scratch/Python and Wi-Fi; <strong>Thymio 3</strong> only with existing <strong>VPL</strong> teaching.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Python on Thymio 3?</summary><p>No native Python like mBot2 — <strong>VPL3</strong> on robot, <strong>Aseba Studio</strong> on PC.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Worth the extra cost?</summary><p>Yes for multi-year <strong>Thymio</strong> districts; harder for one-off gifts without teacher buy-in.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Shared accessories?</summary><p>No — Thymio vs <strong>mBuild</strong> on CyberPi are separate ecosystems.</p></details>
+</section>

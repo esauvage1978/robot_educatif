@@ -2,7 +2,8 @@
 layout: ../../layouts/EnPost.astro
 title: "Intermediate Python: virtual environments and pip"
 description: "Python virtual environments: create a venv, activate it, install with pip, and freeze a requirements file. Twenty corrected exercises, step by step."
-updated: "2 November 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 heroImage: "/images/blog-thumbnails/python-inter-venv-pip.webp"
 faqSchema:
   - question: "Why use venv instead of pip install --user?"
@@ -33,15 +34,11 @@ Some links on this page are affiliate links. The button opens Amazon so you can 
 </div>
 </section>
 
-> **Direct answer (November 2026)** — On Python 3, create an isolated environment with `python -m venv .venv`, activate it (`source .venv/bin/activate`, or `.venv\Scripts\activate` on Windows), then install packages with `pip install`. The usual order is **venv first**, **pip next**, inside the activated environment.
-
 > **Intermediate track (2/6)** — [Intermediate Python hub](/programmation/python-intermediaire/) · [Lesson 1 — modules](/python-inter-modules-imports/) · [Lesson 3 — pathlib](/en/python-pathlib/)
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/programmation/python-intermediaire/">Intermediate Python</a> · venv and pip</nav>
 
-If you install libraries with **`pip`** straight onto the **system Python** or onto **one shared interpreter**, several projects end up **depending on the same packages** at the **same version numbers**. A project that requires **`requests` 2.28** and another that assumes **`requests` 2.32** cannot live cleanly in a single global `site-packages`. The typical result is **“it worked yesterday”** after an update, or **conflicts** with packages managed by the operating system (especially on Linux, where **`sudo pip install`** can **break** distribution tools).
-
-A **virtual environment** (`venv`, a standard-library module since Python 3.3) creates a **self-contained folder** that holds a **copy** (or links) of the Python interpreter, the **`pip`** and **`python`** scripts, and above all a **`site-packages`** directory **dedicated** to that project. You can have **one venv per project**, each with its own version graph, **without touching** the rest of the machine.
+Installing with **`pip`** on **system Python** mixes every project’s dependencies in one `site-packages` folder—classic “it worked yesterday” after an upgrade. **`python -m venv .venv`** gives each project its own interpreter and **`site-packages`** without touching the OS Python (never **`sudo pip install`** on Linux).
 
 ## 1. Create a venv
 

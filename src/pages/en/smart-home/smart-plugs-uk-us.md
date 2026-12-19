@@ -3,7 +3,8 @@ layout: ../../../layouts/EnPost.astro
 title: "Smart plugs for Home Assistant in the UK and US (2026 guide)"
 description: "Home Assistant smart plugs for UK (Type G, 230V, 13A) and US (Type A/B, 120V, 15A): Zigbee vs Wi-Fi vs Matter, energy monitoring and set-up with ZHA or Z2M."
 heroImage: "/images/products/nous-a1z.webp"
-updated: "21 October 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 ---
 
 <section id="cat-answer">
@@ -13,8 +14,17 @@ updated: "21 October 2026"
 </div><div class="ans-i"><img src="/images/products/nous-a1z.webp" alt="Smart plug" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
+<section class="gt-points">
+<h2 id="gt-points-title">Plug checklist</h2>
+<ul>
+<li><strong>Socket type:</strong> UK Type G 230 V / US Type A–B 120 V — never mix regions.</li>
+<li><strong>Rated load:</strong> 13 A UK / ~15 A US — read the label before heaters or kettles.</li>
+<li><strong>Stack:</strong> Zigbee + dongle for mesh repeaters; Matter when you need multi-ecosystem voice.</li>
+<li><strong>Energy:</strong> confirm W/kWh entities exist in your Home Assistant integration before buying for automations.</li>
+</ul>
+</section>
 
-The smart plug is the easiest first smart home device, but it is also the one where **the country matters most**. A plug designed for French or German sockets (Type E/F) is the wrong product for a UK or US home. This guide explains what to check.
+The smart plug is the easiest first smart home device — and the one where **country socket type and voltage** matter most. This guide covers UK and US specs only.
 
 ## 1. UK vs US: the electrical basics
 
@@ -107,24 +117,7 @@ Shelly sells its plugs in **local versions** (UK Type G, US Type A/B, EU), with 
 
 Getting started from scratch? Read [smart home for beginners](/en/smart-home/getting-started/).
 
-[All smart-home guides](/en/smart-home/)
-## FAQ
-
-### What are the best smart plugs for Home Assistant?
-
-A **Zigbee** plug if you already run Home Assistant with a [Zigbee dongle](/en/smart-home/best-zigbee-dongle-home-assistant/): it works locally and acts as a mesh repeater. A **Matter** plug (Wi-Fi or Thread) if you want to avoid lock-in, since it also works with Apple Home, Google Home, Alexa and SmartThings.
-
-### How do I add a smart plug to Home Assistant?
-
-For a Zigbee plug, open the ZHA or Zigbee2MQTT integration, choose *Add device*, then hold the plug's button until its LED flashes. For a Wi-Fi plug, set it up with the maker's app first (Shelly is discovered automatically on the local network). For a Matter plug, scan the Matter QR code from the Home Assistant companion app.
-
-### Can I use the same smart plug in the UK and the US?
-
-No. UK plugs are Type G, 230 V, 13 A; US plugs are Type A/B, 120 V, 15 A. Buy the version made for your country's socket and voltage.
-
-### What can a smart plug with energy monitoring do?
-
-It can tell when an appliance has finished: for example, when the washing machine's power drops below a few watts for two minutes, Home Assistant sends a phone notification. It can also cut standby power at night on a schedule.
-
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Match plug type to socket and verify energy monitoring in HA.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><p>Match <strong>socket type</strong> to your country, buy <strong>Zigbee</strong> when you already run a coordinator, and confirm <strong>energy monitoring</strong> entities in Home Assistant before you automate “appliance finished” alerts.</p></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee or Wi‑Fi?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Zigbee meshes; Wi‑Fi simpler but often cloud.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Energy monitoring?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Check W/kWh in integration.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Leave plug on?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Yes for Zigbee repeater role.</p></div></details></div></section>
+
+[All smart-home guides](/en/smart-home/)

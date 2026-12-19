@@ -32,17 +32,23 @@ faqSchema:
 
 Related courses: [Hangman](/en/python-hangman-course/), [todo notebook](/en/python-todo-course/), [the beginner Python path](/en/python-course/).
 
-## Pedagogy: why a game hub exists
+## What you practise
 
-Games motivate debugging. A misplaced ship in chapter 3 shows up as illegal overlap errors pupils must read. Chapter 4 practices indexing without NumPy—pure nested lists. Chapter 5 introduces boolean state per ship segment, preparing for small class projects in later years.
+- **Chapter 3**: a misplaced ship produces overlap and out-of-bounds errors the pupil must read and fix.
+- **Chapter 4**: indexing on a 10×10 nested list (`grid[row][col]`) with no NumPy.
+- **Chapter 5**: per-ship state (hit segments, sunk flag), which prepares for classes later.
+- Compared with the [todo notebook](/en/python-todo-course/), Battleship stresses coordinates and turn loops instead of JSON files.
 
-Compared to the [todo notebook](/en/python-todo-course/), Battleship stresses grid coordinates and turn loops instead of JSON files.
+## Level and time
+
+Beginner Python 3.10+ is enough (loops, functions, lists). Count roughly 1 hour per chapter for 12–14 year olds, 6–8 hours in total.
 
 ## Classroom tips
 
-Print blank 10×10 grids for pupils who struggle to visualise nested lists. For assessments, ask only for chapters 1–4 working against a fixed random seed. Chapter 6 optional bonus checks two-player input sanitisation.
-
-Keep one reference implementation private until after chapter 5—copy-paste complete games skips the sunk-detection exercise entirely.
+- Print blank 10×10 grids for pupils who struggle to picture nested lists.
+- For assessment, ask for chapters 1–4 only, run against a fixed `random.seed()` so results are reproducible.
+- Chapter 6 offers an optional bonus: validating two-player input (`A1`–`J10`).
+- Keep one reference implementation private until after chapter 5; copying a finished game skips the sunk-detection exercise.
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Our conclusion</h2>

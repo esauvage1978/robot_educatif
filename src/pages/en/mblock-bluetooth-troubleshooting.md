@@ -159,9 +159,9 @@ Not sure which robot you own? Read [mBot vs mBot2](/en/mbot-vs-mbot2/) or [mBot 
 
 <h2 id="buy">Hardware links (affiliate)</h2>
 
-- <a href="https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot — Amazon.com</a>
-- <a href="https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 — Amazon.com</a>
-- <a href="https://www.amazon.com/dp/B09LYTM5BC?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Programmable educational robots — UK search</a>
+- <a href="/go/az-us-eada3cacef/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot — Amazon.com</a>
+- <a href="/go/az-us-ec1bc8bab3/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 — Amazon.com</a>
+- <a href="/go/az-us-fdb3bb50c3/" rel="sponsored nofollow noopener" target="_blank">Programmable educational robots — UK search</a>
 
 *Check today's price before ordering.*
 

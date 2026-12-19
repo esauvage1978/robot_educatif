@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "mBlock and Arduino: upload errors and mBot fixes"
 description: "Fix mBlock and Arduino upload errors on mBot: stk500_getsync(), missing COM port, reversed motors, stuck ultrasonic sensor and Linux permission denied — step by step."
-updated: "24 October 2026"
+updated: "19 December 2026"
 heroImage: "/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp"
 faqSchema:
   - question: "What does stk500_getsync() not in sync mean?"
@@ -13,7 +13,7 @@ faqSchema:
     answer: "Flip the motor speed sign on the mBlock motor block or swap the left/right motor connectors; confirm M1/M2 wiring for your mBot revision."
 ---
 
-This guide collects the **error messages** and **symptoms** you see most often when you **upload** an **mBlock** program to an **mBot** (or to an **Arduino** board / **CyberPi**). Each section shows **difficulty**, **time**, **cost** and **tools** before the steps.
+These fixes target **mBlock 5** uploads to **classic mBot** (mCore / **CH340** USB), **CyberPi / mBot2**, and occasional **Arduino Uno** boards. In class, keep one known-good **data USB cable** and the driver installed on the presenter PC — most **`stk500_getsync`** and missing-COM issues clear without opening the chassis. Each section lists **difficulty**, **time**, and **tools** first.
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
@@ -36,8 +36,6 @@ Software setup, swapping a USB cable or an add-on sensor can be done at home. Fo
 
 ## Error catalog
 
-A filterable catalog sits on this page (device category, brand, product or model, error code or symptom, and a free-text search). It opens on **educational robots**. The five cases in the sections below are the main mBot and Arduino cards. Three further cards in that same robot category are written out here as well.
-
 ### CyberPi / mBot2 — OSError [Errno 28] ENOSPC (mBlock 5)
 
 - **Difficulty:** Easy (2/5)
@@ -49,8 +47,6 @@ A filterable catalog sits on this page (device category, brand, product or model
 **Symptom:** the firmware update is stuck. On the Makeblock forum, the usual cause is a full CyberPi storage.
 
 **What to do:** delete unused CyberPi projects in mBlock, restore the factory firmware, then flash it again. Free disk space on the PC if the mBlock cache is full.
-
-If in doubt, contact Makeblock official support (support.makeblock.com) or the brand warranty service — do not open the main board (mCore, CyberPi) yourself.
 
 ### Arduino Uno R4 WiFi — DFU / bossac upload error
 
@@ -70,8 +66,6 @@ If in doubt, contact Makeblock official support (support.makeblock.com) or the b
 4. Update the **arduino:renesas_uno** core in the board manager.
 5. Use a USB **data** cable (not a charge-only cable). Official notes: [Arduino Uno R4 WiFi](https://docs.arduino.cc/hardware/uno-r4-wifi).
 
-If in doubt, contact Makeblock official support (support.makeblock.com) or the brand warranty service — do not open the main board (mCore, CyberPi) yourself.
-
 ### Arduino Uno R3 — avrdude stk500_getsync(): not in sync
 
 - **Difficulty:** Easy (2/5)
@@ -83,8 +77,6 @@ If in doubt, contact Makeblock official support (support.makeblock.com) or the b
 **Symptom:** the IDE upload reports `stk500_getsync(): not in sync, resp=0x00`.
 
 **What to do:** close the serial monitor. Pick the correct COM port, and install the CH340 driver if the board is a clone. Press reset just before the upload. Try another cable or a rear USB port.
-
-If in doubt, contact Makeblock official support (support.makeblock.com) or the brand warranty service — do not open the main board (mCore, CyberPi) yourself.
 
 ## stk500_getsync() — not in sync
 
@@ -171,5 +163,3 @@ Add your user to the `dialout` group (`sudo usermod -aG dialout $USER`), log in 
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot</h3></div><a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="Makeblock mBot" width="300" height="300" loading="lazy" decoding="async" data-nozoom /></a><div class="feat"><p>In class, keep one <strong>data USB cable</strong> and the CH340 driver installed — most upload failures clear without opening the chassis.</p></div><div class="cmp-foot"><a class="cta v" href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener" target="_blank">See mBot on Amazon.com</a></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">stk500_getsync()?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>COM port, data cable, close serial monitor, power-cycle the robot.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">No COM port?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>CH340/CP2102 driver on Windows; USB rights on macOS; desktop mBlock on Chromebooks.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Motor reversed?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Negative speed in blocks or swap motor connectors.</p></div></details></div></section>
-
-**Go further:** [first steps in mBlock](/en/first-steps-mblock-5/), [10 free mBot projects](/en/10-free-mbot-classroom-projects/), [mBot vs mBot2](/en/mbot-vs-mbot2/).

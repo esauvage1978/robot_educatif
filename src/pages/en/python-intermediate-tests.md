@@ -36,7 +36,7 @@ Some links on this page are affiliate links. The button opens Amazon so you can 
 <div><h3 class="pname">Tests & quality</h3></div>
 <div class="cmp-body">
 <a href="https://docs.pytest.org/" rel="noopener" target="_blank"><img src="/images/blog-heroes/hero-scratch-mblock.webp" alt="Tests & quality" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Simple pytest</li><li>stdlib unittest</li><li>Fast Ruff</li></ul><p><strong>−</strong></p><ul><li>Fixture learning curve</li><li>assert stripped with -O</li><li>CI setup needed</li></ul><p><strong>Principal défaut :</strong> Without a test habit, regressions return quickly on agenda-style projects.</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Simple pytest</li><li>stdlib unittest</li><li>Fast Ruff</li></ul><p><strong>−</strong></p><ul><li>Fixture learning curve</li><li>assert stripped with -O</li><li>CI setup needed</li></ul><p><strong>Main drawback:</strong> Without a test habit, regressions return quickly on agenda-style projects.</p></div>
 </div>
 <div class="cmp-foot"><span class="when">Checked on 29 March 2026</span><a class="cta v" href="https://docs.pytest.org/" rel="noopener" target="_blank">Official site</a> </div>
 </article></div></div>

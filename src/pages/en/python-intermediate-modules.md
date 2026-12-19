@@ -21,14 +21,6 @@ heroImage: "/images/illustrations/python-inter-modules-imports.webp"
 </div><div class="ans-i"><img src="/images/illustrations/python-inter-modules-imports.webp" alt="Intermediate Python: modules, packages, and imports" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
-<section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Things to check before you continue</h2>
-<ul>
-<li>Read the prerequisites for this lesson</li>
-<li>Try a minimal version before the full project</li>
-<li>Keep a backup copy of your files</li>
-</ul>
-</section>
 
 <article class="cmp-c">
 <div class="price">Check today’s price · updated November 2026</div>
@@ -379,7 +371,6 @@ print(TAILLE_MAX)</code></pre>
 </div>
 </details>
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Follow the steps in order, test each change, then use the links below to continue without skipping prerequisites.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">What is the difference between import math and from math import sqrt?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>import math keeps the math. prefix, which is more explicit. from math import sqrt brings one name into the current namespace, which is shorter when you use that name a lot.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Why avoid from module import *?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>You do not control the list of imported names, you can overwrite variables, and linters lose track of where each name came from.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where do imports go?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>At the top of the file, after the module docstring, grouped as the standard library, then third-party packages, then your project, following PEP 8.</p></div></details>
 </div></section>

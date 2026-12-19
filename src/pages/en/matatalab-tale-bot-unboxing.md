@@ -38,7 +38,7 @@ Some links on this page are affiliate links. The button opens Amazon so you can 
 <div><h3 class="pname">Tale-Bot Pro</h3></div>
 <div class="cmp-body">
 <a href="/go/az-us-07dacd9f37/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/blog-thumbnails/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab.webp" alt="Tale-Bot Pro" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Screen-free</li><li>Stories and voice</li><li>Ready after charge</li></ul><p><strong>−</strong></p><ul><li>Fragile costumes</li><li>Android app missing</li><li>Price varies</li></ul><p><strong>Principal défaut :</strong> Dress-up accessories wear quickly with heavy play.</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Screen-free</li><li>Stories and voice</li><li>Ready after charge</li></ul><p><strong>−</strong></p><ul><li>Fragile costumes</li><li>Android app missing</li><li>Price varies</li></ul><p><strong>Main drawback:</strong> Dress-up accessories wear quickly with heavy play.</p></div>
 </div>
 <div class="cmp-foot"><span class="when">Checked on 3 November 2026</span><a class="cta v" href="/go/az-us-07dacd9f37/" rel="sponsored nofollow noopener" target="_blank">See on Amazon</a> </div>
 </article></div></div>
@@ -56,7 +56,7 @@ The Tale-Bot robot from [Matatalab](/en/matatalab-brand/) is a fun, interactive 
 3. Press **Program**, then chain **Forward × 2**, **Back × 1**, **Dance** — confirm with **Play**.
 4. Try **Story** mode (for example, a walk at the zoo). See the [Tale-Bot FAQ](/en/matatalab-tale-bot-faq/) if the voice stays in English.
 
-<p style="margin:1rem 0;"><a href="https://www.amazon.com/dp/B09LYTM5BC?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank"><strong>Check today's price on Amazon</strong></a> · <a href="https://www.matatalab.com/" target="_blank" rel="noopener">Matatalab site</a></p>
+<p style="margin:1rem 0;"><a href="/go/az-us-fdb3bb50c3/" rel="sponsored nofollow noopener" target="_blank"><strong>Check today's price on Amazon</strong></a> · <a href="https://www.matatalab.com/" target="_blank" rel="noopener">Matatalab site</a></p>
 
 To see what the Tale-Bot Pro is in detail: [The Matatalab Tale-Bot: an educational robot for children](/en/matatalab-tale-bot-educational-robot/).
 
@@ -131,7 +131,7 @@ To read more: the [official Matatalab site](https://www.matatalab.com/).
 
 Matatalab online shop, Tale-Bot Pro
 
-or on Amazon: [Check today's price on Amazon](https://www.amazon.com/dp/B09LYTM5BC?tag=roboteducatif-20) (Tale-Bot Pro)
+or on Amazon: [Check today's price on Amazon](/go/az-us-fdb3bb50c3/) (Tale-Bot Pro)
 
 ## Conclusion
 

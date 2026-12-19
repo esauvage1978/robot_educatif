@@ -3,7 +3,7 @@ layout: ../../layouts/EnPost.astro
 title: "mBot vs mBot2: differences and which one to choose"
 description: "Makeblock mBot vs mBot2 compared: mCore vs CyberPi board, sensors, encoder motors, Wi-Fi, Python, chassis and accessories. A clear table and a recommendation by age and project."
 heroImage: "/images/models/makeblock-mbot2.webp"
-updated: "17 November 2026"
+updated: "19 December 2026"
 schemaUpdated: "2026-11-17"
 faqSchema:
   - question: "Do RJ25 mBot accessories fit mBot2?"
@@ -28,7 +28,7 @@ faqSchema:
 
 Some links on this page are affiliate links. Check today’s price on the product page.
 
-<p><em>Last updated 17 November 2026.</em></p>
+<p><em>Last updated 19 December 2026.</em></p>
 
 <section class="gt-answer">
 <div class="gt-answer__body">
@@ -210,6 +210,8 @@ Bluetooth issues? [mBlock Bluetooth troubleshooting](/en/mblock-bluetooth-troubl
 
 - **Choose the mBot** for a solid first robot, a huge library of activities, a tighter budget, and line/obstacle/LED workshops.
 - **Choose the mBot2** for multi-year use, sound and light projects, precise movement, and serious Python later on.
+
+**Buying tip:** if the child is **8** and an adult can run mBlock on a Windows PC, **mBot** is enough for two years of blocks. Choose **mBot2** at **9–10** when **Python** or **Wi-Fi** is on the syllabus within a year — you avoid buying twice. Never mix **RJ25** packs with an mBot2 fleet; budget **mBuild** sensors instead.
 
 Still comparing brands? See our [programmable robot guide](/en/best-programmable-robot-for-kids/) and [mBot vs Codey Rocky](/en/mbot-vs-codey-rocky/). All our comparisons are in the [Comparisons](/en/comparisons/) section. At secondary school, when text code and Arduino matter, the [best robot for a 12-year-old](/en/best-robot-for-a-12-year-old/) lines up mBot2, ELEGOO and Raspberry Pi 5 by profile.
 

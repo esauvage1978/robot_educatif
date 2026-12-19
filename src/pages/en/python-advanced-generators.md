@@ -2,7 +2,8 @@
 layout: ../../layouts/EnPost.astro
 title: "Advanced Python: iterators, generators, and itertools"
 description: "The iterator protocol, yield, generators, itertools.chain and islice, plus lazy streams and memory. Twenty corrected exercises with fold-out solutions."
-updated: "29 March 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 heroImage: "/images/illustrations/robot-programmable-python.webp"
 faqSchema:
   - question: "What is the difference between an iterable and an iterator?"
@@ -13,15 +14,25 @@ faqSchema:
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
-In Python, a **`for` loop** does not magically walk a list: it asks an **iterator** — an object that knows how to produce items **one by one** according to the **iterator protocol**. Once you understand that mechanism, you can write **lazy** code that does not load everything into memory, **compose** data pipelines, and use **generators** (`yield`), which sit at the base of many modern APIs.
-
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
 <p>A <code>for</code> loop walks an <strong>iterator</strong>; <strong>yield</strong> builds lazy generators and <strong>itertools</strong> chains streams without huge lists.</p>
 </div><div class="ans-i"><img src="/images/illustrations/robot-programmable-python.webp" alt="Python iterators and generators" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
-<section class="gt-points"><h2 id="gt-points-title">Things to check</h2><ul><li>StopIteration at end of stream</li><li>Generators are single-use</li><li>Sort before itertools.groupby</li></ul></section>
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Iterator habits</h2>
+<ul>
+<li><strong>Protocol:</strong> <code>iter(x)</code> then <code>next(...)</code> until <code>StopIteration</code>.</li>
+<li><strong>Generators:</strong> one-shot—walk again only by calling the function anew.</li>
+<li><strong>Lazy I/O:</strong> <code>yield</code> lines from a file instead of <code>readlines()</code> on huge logs.</li>
+<li><strong>itertools:</strong> <code>chain</code> / <code>islice</code> without copying whole lists.</li>
+<li><strong>groupby:</strong> sort the stream first, or groups will split incorrectly.</li>
+<li><strong>Next:</strong> <a href="/en/python-advanced-decorators/">decorators and functools</a>.</li>
+</ul>
+</section>
+
+A **`for` loop** asks an **iterator** for items one by one. **Generators** (<code>yield</code>) build those iterators without holding the full sequence in RAM.
 
 ## 1. Iterables, iterators, and the `__iter__` method
 
@@ -338,5 +349,5 @@ list(chain.from_iterable([[1], [2], [3]]))</code></pre>
 
 [Decorators, wrappers, and functools](/en/python-advanced-decorators/): add behavior without duplicating code.
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Try a generator on a text file before moving on to <a href="/en/python-advanced-decorators-functools/">decorators</a>.</p></div></article></div></section>
-<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Iterable vs iterator?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>__iter__ vs consumed __next__.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">When yield?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Large or unknown data size.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">itertools?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>chain and islice without copies.</p></div></details></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><p>Write one <code>yield</code> loop over a text file, then open <a href="/en/python-advanced-decorators/">decorators</a>—the journal CLI project assumes you already stream lines instead of loading them into a list.</p></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Iterable vs iterator?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>An iterable exposes <code>__iter__</code> and can start a new walk. An iterator exposes <code>__next__</code> and is exhausted after <code>StopIteration</code>.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">When should you use yield?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>When data is large or unbounded—log files, infinite sequences—so you produce one item at a time.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Why itertools.chain?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>It flattens iterables lazily; prefer it over <code>sum(..., [])</code> on nested lists, which copies repeatedly.</p></div></details></div></section>

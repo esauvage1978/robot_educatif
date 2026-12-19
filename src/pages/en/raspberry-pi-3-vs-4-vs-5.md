@@ -33,6 +33,7 @@ Some links are affiliate links. We may earn a commission at no extra cost to you
 <li><strong>RAM ceiling:</strong> Pi 3 stops at 1GB; Pi 5 can reach 16GB for heavier services.</li>
 <li><strong>PCIe:</strong> Pi 5 only — fast NVMe hats need cooling and a proper PSU.</li>
 <li><strong>Heat and power:</strong> Pi 5 needs active cooling; budget the official 27W USB-C supply.</li>
+<li><strong>SD wear:</strong> for 24/7 services, prefer USB 3 SSD on Pi 4/5 or NVMe on Pi 5 over endless microSD rewrites.</li>
 <li><strong>US buy link:</strong> <a href="/go/az-us-38fbd0ce47/">Pi 5 8GB on Amazon.com</a> — Checked on 19/12/2026.</li>
 </ul>
 </section>

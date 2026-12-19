@@ -2,7 +2,8 @@
 layout: ../../layouts/EnPost.astro
 title: "Python todo notebook (4/6): the command-line menu"
 description: "A while-loop menu for the todo notebook: list, add, toggle and delete by id, and turn a typed id into an int without crashing when the input is letters."
-updated: "29 March 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 heroImage: "/images/illustrations/python-carnet-todo-4-menu-cli.webp"
 faqSchema:
   - question: "What happens if you type letters where an id is expected?"
@@ -21,7 +22,7 @@ The [model](/en/python-todo-notebook-3-data-model/) is ready. You need a clear t
 <p>A <strong>while</strong> loop drives choices <strong>1–5</strong>: list, add, toggle or delete by <code>id</code>, with <code>int(input)</code> wrapped in <code>try/except</code>.</p>
 </div><div class="ans-i"><img src="/images/illustrations/python-carnet-todo-4-menu-cli.webp" alt="Python todo notebook command-line menu" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
-<section class="gt-points"><h2 id="gt-points-title">Things to check</h2><ul><li>Catch ValueError on bad ids</li><li>Quit with option 5 without crashing</li><li>Wire chapter 3 helpers from the menu</li></ul></section>
+<section class="gt-points"><h2 id="gt-points-title">Menu habits</h2><ul><li><strong>Ids:</strong> wrap <code>int(input(...))</code> in <code>try/except ValueError</code> on options 3 and 4.</li><li><strong>Quit:</strong> option 5 calls <code>return</code> from <code>boucle</code>—no <code>sys.exit</code> in exercises.</li><li><strong>No save yet:</strong> chapter 5 adds persistence; here only in-memory <code>data</code> changes.</li><li><strong>Display:</strong> <code>afficher_liste</code> uses <code>[x]</code> / <code>[ ]</code> and a fixed-width id column.</li></ul></section>
 
 ## 1. Show the list
 

@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "mBot activity: intrusion detector"
 description: "Intrusion detector with mBot: ultrasonic watches a threshold; LEDs and buzzer alert. Variables and conditions."
-updated: "30 October 2026"
+updated: "19 December 2026"
 heroImage: "/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png"
 faqSchema:
   - question: "What threshold for intrusion?"
@@ -32,7 +32,7 @@ faqSchema:
 </ul>
 </section>
 
-<p><em>Updated 30 October 2026.</em></p>
+<p><em>Updated 19 December 2026.</em></p>
 
 Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you.
 
@@ -290,33 +290,7 @@ If you want to progress, here is an easy path:
 - add an “orange” LED when the obstacle is “in between”,
 - then move on to other mBot activities on the site (sensors, motors, small challenges).
 
-And if you want to go further in programming, Scratch/mBlock are a very good doorway: the key is understanding **variables + conditions + loops**.
-
-**For the classroom**: our [10 free mBot classroom projects](/en/10-free-mbot-classroom-projects/) offer a full 10-session progression, with pupil sheets and answer keys in PDF.
-
-<h2 id="conclusion">Conclusion</h2>
-<aside class="article-callout" role="note">
-<p><strong>In short</strong></p>
-<p>Strong session for <strong>variables, conditions and loops</strong> with the ultrasonic sensor — next: <a href="/en/mbot-activity-measure-distance/">measure distances</a> or <a href="/en/mbot-activity-scroll-text/">scroll text</a>.</p>
-</aside>
-
-## FAQ intrusion detector
-
-### What threshold?
-
-About 3 cm from the starting reference.
-
-### Why 3 seconds at the start?
-
-To place the robot without disturbing the reading.
-
-### USB or Bluetooth?
-
-USB is recommended in class.
-
-### Counting intrusions twice?
-
-Add a 1 second wait after the alert.
+**Classroom tip:** default threshold **3 cm** works on a hard floor; on carpet, try **5 cm** and a **1 s** cooldown after each alert so jitter does not flood the buzzer. Next activities: [scroll text](/en/mbot-activity-scroll-text/) · [10 free classroom projects](/en/10-free-mbot-classroom-projects/) (PDF progression).
 
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
 <h2 id="gt-readalso-boost" class="visually-hidden">Read also</h2>
@@ -326,4 +300,3 @@ Add a 1 second wait after the alert.
 <a href="/en/first-mbot-program/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>First program</h3></a>
 </div>
 </section>
-<aside class="rx-follow"><h3>Stay on topic</h3><p>More mBot classroom activities.</p></aside>

@@ -3,7 +3,7 @@ layout: ../../layouts/GuideMdxPage.astro
 title: "mBlock 5, app or Python: which software for mBot?"
 description: "PC, tablet, or browser: which Makeblock software fits mBot and mBot2? Compare desktop app, web IDE, and Python by setup, admin rights, and classroom vs home use."
 pubDate: "2026-03-30"
-updatedDate: "2026-12-04"
+updatedDate: "2026-12-19"
 guide: logiciel-mblock-makeblock-mbot-quel-choisir
 market: us
 lang: en
@@ -32,9 +32,7 @@ Some links on this page are affiliate links. If you buy through them, we may ear
 | **Ideal if…** | you **connect** a robot (USB / Bluetooth), update **firmware**, you want **maximum reliability**. | the school **forbids** installations, a **one-off** workshop, a quick demo. | learners already **master** blocks and move on to **syntax** (secondary school). |
 | **Limits** | needs a **download** and sometimes **admin** rights (Windows). | **Bluetooth** is sometimes **unstable** depending on browser and machine. | depends on **model** (mBot2, CyberPi, etc.) and **version**; use when block **logic** is understood. |
 
-This is **not** a choice for life: many people use the **app** at home and the **Web** on locked computers.
-
-For compatible hardware, see the product cards above, [best robot for an 8-year-old](/en/best-robot-for-an-8-year-old/), [10-year-old guide](/en/best-robot-for-a-10-year-old/) and [mBot vs mBot2](/en/mbot-vs-mbot2/).
+**mBot** and **mBot2** need the **desktop app** for reliable **USB upload** and **firmware** (CyberPi on mBot2). **ide.mblock.cc** in Chrome works for block demos when IT blocks installs; pair hardware from the browser only with **mLink** (Makeblock’s bridge). **Python mode** on mBot2 needs a tested **mBlock 5** build on your OS — verify on one robot before a class set. Hardware picks: [8-year-old](/en/best-robot-for-an-8-year-old/) · [10-year-old](/en/best-robot-for-a-10-year-old/) · [mBot vs mBot2](/en/mbot-vs-mbot2/).
 
 ## 1. The mBlock application (Windows / macOS / Chromebook / mobile)
 
@@ -74,18 +72,12 @@ Motor and sensor blocks appear only after you **add the device** in mBlock. Step
 
 For a **Makeblock robot** workshop, start from **mBlock**, not Scratch alone.
 
-## Summary
-
-Install the **desktop app** on your main robot machine; keep the **web IDE** on locked PCs; open **Python** only when **block logic** is solid. Still unsure about Scratch? Read [mBlock or Scratch?](/en/mblock-vs-scratch/).
-
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
 <div class="rx"><div class="cmp"><article class="cmp-c v">
 <div class="brand"><b>Makeblock</b> · mBlock software</div>
 <div><span class="pname">Desktop app + web IDE</span></div>
-<div class="cmp-body"><div class="feat"><p><strong>Install the desktop app</strong> on the machine that talks to your robot; keep <strong>ide.mblock.cc</strong> for locked school PCs; open <strong>Python</strong> only after block logic is solid.</p></div></div>
+<div class="cmp-body"><div class="feat"><p>Robot at home or club: <strong>download mBlock 5</strong> on the USB machine. Locked school PC: bookmark <strong>ide.mblock.cc</strong>. Open <strong>Python</strong> only after loops and variables work in blocks — see <a href="/en/mblock-vs-scratch/">mBlock vs Scratch</a>.</p></div></div>
 <div class="cmp-foot"><a class="cta v" href="/en/install-mblock-5-windows/">Install mBlock on Windows</a></div>
 </article></div></div>
 </section>
-
-<aside class="rx-follow" data-pagefind-ignore="all"><h3>Stay on topic</h3><p>Educational robotics, mBlock and Makeblock guides on Robot Éducatif.</p></aside>

@@ -26,14 +26,6 @@ heroImage: "/images/illustrations/python-av-packaging-pyproject.webp"
 </div><div class="ans-i"><img src="/images/illustrations/python-av-packaging-pyproject.webp" alt="pyproject.toml: modern Python packaging (guide)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
-<section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Things to check before you continue</h2>
-<ul>
-<li>Read the prerequisites for this lesson</li>
-<li>Try a minimal version before the full project</li>
-<li>Keep a backup copy of your files</li>
-</ul>
-</section>
 
 <article class="cmp-c">
 <div class="price">Check today’s price · updated November 2026</div>
@@ -191,7 +183,6 @@ where = ["src"]
 | `ERROR: File "setup.py" not found` | Expected with **`pyproject.toml` only** — install **`build`** and run **`python -m build`**, not **`python setup.py`** |
 | `twine upload` rejected | Check version (not already on PyPI), TestPyPI vs production, and **2FA** |
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Follow the steps in order, test each change, then use the links below to continue without skipping prerequisites.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">What is pyproject.toml for?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>It is the modern configuration file for a Python project: metadata (name, version), dependencies, CLI scripts and build backend choice, as defined by PEP 621.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">How do I install a project in development mode?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>From the project root with an active venv, run pip install -e . (editable install). Source changes are picked up without reinstalling each time.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Which command builds a wheel and an sdist?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>After pip install build, run python -m build at the project root. Output files appear in dist/ (.whl and .tar.gz).</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">What does [project.scripts] do?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>It creates a command (for example salutcli) after pip install. You then run the tool without calling python on the file.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Can I keep a src/ layout?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Yes. Point setuptools at src in [tool.setuptools.packages.find] so tests and the package stay clearly separated.</p></div></details>
 </div></section>

@@ -37,11 +37,7 @@ Some links on this page are affiliate links. The button opens Amazon so you can 
 </ul>
 </section>
 
-When you analyze **several large files**, you can **run the work in parallel**: **`asyncio.gather`** starts tasks that **wait** on I/O. **Careful**: reading a file with synchronous **`open()`** **blocks** the loop. A common pattern is **`await loop.run_in_executor(None, parse_file_sync, path)`**, where **`parse_file_sync`** reads and aggregates in a **thread** (disk I/O often releases the GIL).
-
-A minimal alternative is to stay **fully synchronous** with **`concurrent.futures.ThreadPoolExecutor`** for this project — but **document** the choice: the **advanced course** asks you to illustrate **`asyncio`**.
-
-Previous chapter: [decorators and metrics](/en/python-journal-cli-3-decorators/).
+**Several large logs:** schedule per-file work with **`gather`**, but synchronous **`open()`** blocks the loop—wrap parsing in **`run_in_executor`** (or **`asyncio.to_thread`** on 3.9+). Keep a documented **`--no-async`** sequential path for debugging. Previous: [decorators and metrics](/en/python-journal-cli-3-decorators/).
 
 ## Recommended sketch
 

@@ -2,7 +2,8 @@
 layout: ../../layouts/EnPost.astro
 title: "Python Battleship (6/6): the complete terminal game"
 description: "Build the full two-player Python Battleship game in the terminal: a readable main loop, hiding the screen between turns, and a random-AI variant."
-updated: "2 November 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 faqSchema:
   - question: "How do two players share one computer?"
     answer: "Each player places a fleet in turn. The loop then shows only the current player's radar, applies the shot to the opponent's defense grid, and switches players."
@@ -22,7 +23,7 @@ You have all the **pieces**: the [grid](/en/python-battleship-2-grid-display/), 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
-<p>Build the full two-player Python Battleship game in the terminal: a readable main loop, hiding the screen between turns, and a random-AI variant.</p>
+<p>Wire parts 1–5 into <code>main_deux_humains()</code>: alternate players with <code>joueur = 3 - joueur</code>, hide defense between turns, and optionally swap in a random-AI shooter.</p>
 </div><div class="ans-i"><img src="/images/illustrations/python-bataille-navale-6-jeu-complet.webp" alt="Python Battleship (6/6): the complete terminal game" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 The **complete** script below and the file **[bataille_chapitre_06.py](/downloads/bataille-navale/bataille_chapitre_06.py)** are the same: you can copy and paste or download, then run `python bataille_chapitre_06.py`.
@@ -372,16 +373,18 @@ if __name__ == "__main__":
 **[bataille_chapitre_06.py](/downloads/bataille-navale/bataille_chapitre_06.py)** — also download the earlier chapters if you want to compare how the project grows.
 
 <section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Key takeaways</h2>
-<p class="gt-section-intro">Three checkpoints for this lesson.</p>
-<div class="gt-points__grid">
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Chapter goal</h3><p class="gt-point__text">Run the downloadable script at the bottom before refactoring your copy.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Test early</h3><p class="gt-point__text">Execute after each section and compare terminal output.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Series order</h3><p class="gt-point__text">Keep variable names aligned with the next chapter.</p></div>
-</div>
+<h2 id="gt-points-title" class="gt-h2">Finishing the game loop</h2>
+<ul>
+<li><strong>Turn order:</strong> flip active player with <code>joueur = 3 - joueur</code> after each valid shot.</li>
+<li><strong>Privacy:</strong> prompt “press Enter when the other player looks away” before placement or defense view.</li>
+<li><strong>Win test:</strong> reuse <code>tous_coules(defense_adv, flotte_adv)</code> from part 5.</li>
+<li><strong>Refactor:</strong> split into <code>grille.py</code> / <code>tirs.py</code> only after the one-file script plays end-to-end.</li>
+</ul>
 </section>
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Chapter done</strong> when the script runs cleanly — open the next link in the series.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><p>Play one full two-human match on the downloaded <code>bataille_chapitre_06.py</code> before renaming functions—if placement and sunk detection already work from parts 3–5, assembly is mostly loop wiring.</p></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
-<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">How do two players share one computer?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Each player places a fleet in turn. The loop then shows only the current player's radar, applies the shot to the opponent's defense grid, and switches players.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">How do you hide the grid between turns?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Print many blank lines, or call os.system(\"cls\") on Windows and os.system(\"clear\") on macOS and Linux. Use that sparingly, because it is less portable.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">FAQ 3</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Each player places a fleet in turn. The loop then shows only the current player's radar, applies the shot to the opponent's defense grid, and switches players.</p></div></details></div></section>
+<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">How do two players share one computer?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Each player places a fleet in turn. The loop then shows only the current player's radar, applies the shot to the opponent's defense grid, and switches players.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">How do you hide the grid between turns?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Print many blank lines, or call os.system(\"cls\") on Windows and os.system(\"clear\") on macOS and Linux. Use that sparingly, because it is less portable.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where does the random AI plug in?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Replace the human <code>input</code> for one player with <code>random.choice</code> on remaining unknown radar cells—keep the same <code>executer_tir</code> path so rules stay identical.</p></div></details></div></section>
 
 
 

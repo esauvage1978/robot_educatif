@@ -38,7 +38,7 @@ The **mBot** is often the first “real” programmable robot families consider 
 <div><h3 class="pname">mBot</h3></div>
 <div class="cmp-body">
 <a href="/go/az-us-0951de68b3/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Scratch/mBlock</li><li>Sensors in the box</li><li>Large tutorial base</li></ul><p><strong>−</strong></p><ul><li>Wiring build</li><li>Quirky first connection</li><li>No native Python</li></ul><p><strong>Principal défaut :</strong> First Bluetooth pairing can frustrate without a patient adult.</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Scratch/mBlock</li><li>Sensors in the box</li><li>Large tutorial base</li></ul><p><strong>−</strong></p><ul><li>Wiring build</li><li>Quirky first connection</li><li>No native Python</li></ul><p><strong>Main drawback:</strong> First Bluetooth pairing can frustrate without a patient adult.</p></div>
 </div>
 <div class="cmp-foot"><span class="price"><b>around £80–100</b></span><span class="when">Checked on 30 October 2026</span><a class="cta v" href="/go/az-us-0951de68b3/" rel="sponsored nofollow noopener" target="_blank">See on Amazon</a> </div>
 </article></div></div>
@@ -104,12 +104,6 @@ If the budget is really limited: first read [cheap educational robot: the trade-
 
 The article [mBot overview](/en/mbot-my-first-educational-robot/) complements this page with kit vocabulary and first possible activities.
 
-## Amazon links (affiliate search)
-
-- [mBot Makeblock on Amazon.com](https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20)
-- Scratch / kids robotics book
-
-*Amazon partner — a commission may be earned on qualifying purchases at **no extra cost** to you. Links may open product or search pages: compare sellers, reviews and terms before adding to basket.*
 
 ## Price and where to buy
 
@@ -121,7 +115,7 @@ The article [mBot overview](/en/mbot-my-first-educational-robot/) complements th
 - Pros: easy to assemble in about 15 minutes; intuitive block programming; Scratch and Arduino compatible; many sensors included
 - Badge: Best choice for age 8
 
-[Amazon.com](https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20)
+[Amazon.com](/go/az-us-eada3cacef/)
 
 **Makeblock mBot2**
 - Ages: about 10–14 years
@@ -129,7 +123,7 @@ The article [mBot overview](/en/mbot-my-first-educational-robot/) complements th
 - Pros: CyberPi board with colour screen; Python and Scratch compatible; built-in Wi-Fi and IoT (Internet of Things); highly expandable with mBuild extensions
 - Badge: Python evolution
 
-[Amazon.com](https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20)
+[Amazon.com](/go/az-us-ec1bc8bab3/)
 - [mBot accessories](/en/mbot-accessories-where-to-start/)
 - [First steps with mBlock 5](/en/first-steps-mblock-5/)
 

@@ -2,7 +2,8 @@
 layout: ../../layouts/EnPost.astro
 title: "Python todo notebook (2/6): read and write JSON"
 description: "Todo notebook chapter 2: load and save tasks.json with json.load and json.dump, UTF-8, indent 2, and an empty notebook when the file is missing."
-updated: "29 March 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 heroImage: "/images/illustrations/python-carnet-todo-2-lire-ecrire-json.webp"
 faqSchema:
   - question: "What happens if taches.json does not exist?"
@@ -23,6 +24,7 @@ The **`json`** module converts between **JSON text** and **Python objects** (`di
 <p><strong>json.load</strong> reads <code>taches.json</code> in UTF-8; if the file is missing, return an empty structure. <strong>json.dump</strong> saves with <code>ensure_ascii=False</code> and <code>indent=2</code>.</p>
 </div><div class="ans-i"><img src="/images/illustrations/python-carnet-todo-2-lire-ecrire-json.webp" alt="Python todo notebook JSON read and write" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
+<section class="gt-points"><h2 id="gt-points-title">JSON notebook habits</h2><ul><li><strong>Missing file:</strong> return <code>prochain_id: 1</code> and <code>taches: []</code>—do not crash.</li><li><strong>Dump:</strong> <code>ensure_ascii=False</code> keeps accents; <code>indent=2</code> keeps git diffs readable.</li><li><strong>Corrupt file:</strong> catch <code>JSONDecodeError</code> and restart empty or warn the user.</li></ul></section>
 
 ## 1. Load
 
@@ -68,10 +70,6 @@ def sauvegarder(chemin: Path, data):
 ## Next
 
 [Part 3 — Data model: add a task and increment the id](/en/python-todo-notebook-3-data-model/).
-
-## On Amazon
-
-A book search for Python, files and data: Check today's price on Amazon.
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Two functions <code>charger</code> and <code>sauvegarder</code> power the whole todo series — test them before adding the menu in chapter 4.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Missing file?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Return prochain_id 1 and an empty taches list.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">ensure_ascii and indent?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Keep accents and human-readable JSON.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Bad JSON?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Catch JSONDecodeError and restart empty.</p></div></details></div></section>

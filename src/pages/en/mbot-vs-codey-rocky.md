@@ -3,7 +3,7 @@ layout: ../../layouts/EnPost.astro
 title: "mBot vs Codey Rocky: which Makeblock robot to choose?"
 description: "mBot vs Codey Rocky: assembly, age, sensors, classroom or family use, and limits. A side-by-side table to choose between Makeblock's kit robot and its expressive companion robot."
 heroImage: "/images/illustrations/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants.webp"
-updated: "17 November 2026"
+updated: "19 December 2026"
 schemaUpdated: "2026-11-17"
 faqSchema:
   - question: "mBot or Codey Rocky for a 7-year-old?"
@@ -28,7 +28,7 @@ faqSchema:
 
 Some links on this page are affiliate links. Check today’s price on the product page.
 
-<p><em>Last updated 17 November 2026.</em></p>
+<p><em>Last updated 19 December 2026.</em></p>
 
 <section class="gt-answer">
 <div class="gt-answer__body">
@@ -183,7 +183,7 @@ Age hub: [best programmable robot for kids](/en/best-programmable-robot-for-kids
 
 <h2 id="both">5. Do you have to choose?</h2>
 
-Not always: some schools use an mBot for the mechanics and terrain side and a Codey Rocky to motivate younger pupils or for storytelling projects. With a single budget, decide on **age**, appetite for **assembly** and the kind of **result** you want (technical workshop vs expressive demo).
+Not always: some schools use an mBot for the mechanics and terrain side and a Codey Rocky to motivate younger pupils or for storytelling projects. With a single budget: **Codey Rocky** for **ages 6–8** (pre-assembled, character LED face, no chassis screws); **classic mBot** from **8** when they want a **rolling** robot and RJ25 sensors. Neither path includes **Python on Wi-Fi** — that is **mBot2 / CyberPi** ([comparison](/en/mbot-vs-mbot2/)).
 
 If Python and Wi-Fi matter within three years, skip straight to [mBot2](/en/mbot-vs-mbot2/) or [CyberPi overview](/en/makeblock-cyberpi-overview/). Compare brands in [Comparisons](/en/comparisons/).
 

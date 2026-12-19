@@ -23,7 +23,7 @@ Some links are affiliate links. We may earn a commission at no extra cost to you
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="cat-answer">The answer in 30 seconds</h2>
-<p><strong>Default:</strong> <strong>ZHA</strong> inside Home Assistant. <strong>MQTT tinkerer:</strong> <strong>Zigbee2MQTT</strong> with Mosquitto. <strong>Never</strong> run both on the same USB coordinator.</p>
+<p><strong>Default:</strong> <strong>ZHA</strong> inside Home Assistant. <strong>MQTT tinkerer:</strong> <strong>Zigbee2MQTT</strong> with Mosquitto. <strong>Never</strong> run both on the same USB coordinator — flashing firmware means re-pairing every Zigbee device.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/illustrations/home-assistant-zigbee2mqtt-ou-zha.webp" alt="Zigbee dongle and Home Assistant" width="1200" height="800" loading="eager" decoding="async" /></figure>
 </section>
