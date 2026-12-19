@@ -2,7 +2,7 @@
 title: "Carnet Todo en Python (6/6) — projet complet et extensions"
 description: "Carnet Todo Python (6/6) : fonction main, chemin taches.json par défaut ou en argument, extensions priorité, dates ISO et export CSV pour finir le projet."
 pubDate: 2026-03-29
-heroImage: "/images/illustrations/python-carnet-todo-1-cahier-json.webp"
+heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
 faqSchema:
   - question: "Comment lancer le carnet Todo complet en ligne de commande ?"
     answer: "python todo.py utilise taches.json dans le dossier courant ; python todo.py autre.json permet de choisir un autre fichier."

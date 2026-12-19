@@ -2,7 +2,7 @@
 title: "Carnet Todo en Python (2/6) — lire et écrire du JSON"
 description: "Carnet Todo Python (2/6) : lire et écrire taches.json avec json.load et json.dump, UTF-8, indent 2 et structure vide si le fichier manque."
 pubDate: 2026-03-29
-heroImage: "/images/illustrations/python-carnet-todo-1-cahier-json.webp"
+heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
 faqSchema:
   - question: "Que faire si taches.json n'existe pas encore ?"
     answer: "La fonction charger retourne une structure vide : prochain_id à 1 et liste taches vide, prête à recevoir des tâches."
