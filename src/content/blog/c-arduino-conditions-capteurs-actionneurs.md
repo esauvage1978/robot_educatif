@@ -14,7 +14,36 @@ categories:
   - "Arduino"
   - "Programmation"
   - "Débutant"
+heroImage: "../../assets/lot2/arduino-uno-perspective.webp"
+faqSchema:
+  - question: "Pourquoi utiliser == et pas = dans un if Arduino ?"
+    answer: "Le simple = affecte une variable ; == compare deux valeurs. Confondre les deux est l’erreur la plus fréquente sur les premiers seuils capteur."
+  - question: "Comment tester sans capteur branché ?"
+    answer: "Déclarez int distance_cm = 42; dans setup() ou loop(), changez la valeur et lisez le moniteur série avant de brancher l’ultrason."
+  - question: "elseif ou else if en Arduino C ?"
+    answer: "Écrivez else if sur deux mots ; enchaînez les paliers distance → couleur LED sans imbriquer dix if les uns dans les autres."
+  - question: "Quelle suite après les conditions ?"
+    answer: "Passez à la leçon 4 sur les boucles et millis() pour relire les capteurs sans bloquer le robot avec delay()."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p>Les <strong>if</strong> et <strong>else</strong> traduisent des règles robot : obstacle proche → stop, bouton pressé → action. Comparez avec <code>==</code>, nommez vos seuils en <code>const</code>, et testez d’abord avec des valeurs simulées sur le moniteur série.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/c-arduino-conditions-capteurs-actionneurs.webp" alt="Conditions if/else Arduino — capteurs et seuils sur robot" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant de coder</h2>
+<p class="gt-section-intro">Vingt exercices sur les seuils : trois réflexes qui évitent un robot qui ne réagit pas au bon moment.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Prérequis</h3><p class="gt-point__text">Avoir vu types et variables (leçon 2) et savoir ouvrir le moniteur série à 9600 bauds.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Comparaisons</h3><p class="gt-point__text">Un seul = dans un if compile parfois mais ne teste pas l’égalité — relisez chaque == à voix haute.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Seuils nommés</h3><p class="gt-point__text">const int DIST_STOP = 15; documente l’intention et évite de chercher le 15 partout dans le sketch.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Simulation</h3><p class="gt-point__text">Validez la logique avec int distance_cm fictif avant de brancher ultrason ou bouton sur la carte.</p></div>
+</div>
+</section>
 
 Les **conditions** (`if`, `else if`, `else`) décident quoi faire selon l’état du monde : distance mesurée, bouton pressé, lumière faible, etc.
 
@@ -375,4 +404,31 @@ void loop() {}</code></pre>
 void loop() {}</code></pre>
 </div>
 </details>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Maîtriser les conditions, c’est poser des règles lisibles pour le robot : un seuil par constante, des else if pour les paliers, et des tests série avant le terrain. Une fois les vingt exercices faits, enchaînez sur les boucles et le timing non bloquant pour relire capteurs et boutons en continu.</p>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Pourquoi utiliser == et pas = dans un if Arduino ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Le simple = affecte une variable ; == compare deux valeurs. Confondre les deux est l’erreur la plus fréquente sur les premiers seuils capteur.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Comment tester sans capteur branché ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Déclarez une variable distance_cm de test dans setup(), changez la valeur et lisez le moniteur série avant de brancher l’ultrason.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">elseif ou else if en Arduino C ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Écrivez else if sur deux mots ; enchaînez les paliers distance ou LED sans imbriquer trop de if.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Quelle suite après les conditions ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Leçon 4 : boucles et millis() pour relire les capteurs sans bloquer le programme avec delay().</p></div>
+</details>
+</div>
+</section>
 

@@ -1,9 +1,18 @@
 ---
 title: "Projet Agenda CLI (1/6) — cahier des charges et arborescence"
-description: "Objectifs fonctionnels, structure de dossiers src/, format JSON des événements, critères de réussite ; 12 exercices."
+description: "Projet Agenda CLI (1/6) : objectifs, arborescence src/, format JSON des événements et critères de réussite — douze exercices pour cadrer le projet."
 pubDate: 2026-03-29
 updatedDate: 2026-03-29
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
+heroImage: "../../assets/lot2/python-input-console.webp"
+faqSchema:
+  - question: "Quel format de date pour les événements de l’agenda CLI ?"
+    answer: "ISO 8601 (2026-03-29T14:00:00) ou un format court documenté dans le README — l’important est la cohérence et la validation en partie 3."
+  - question: "Où stocker agenda.json par défaut ?"
+    answer: "Choisissez ~/.agenda/agenda.json ou ./data/agenda.json et documentez le choix ; pathlib gère le chemin en partie 2."
+  - question: "Faut-il une base de données pour ce projet intermédiaire ?"
+    answer: "Non : un fichier JSON unique suffit pour apprendre CRUD, validation et CLI sans surcharger l’installation."
+  - question: "Quelles commandes minimum au cahier des charges ?"
+    answer: "Ajouter un événement, lister par plage de dates, supprimer par id — les sous-commandes argparse viennent en partie 5."
 series: Projet Python intermédiaire — Agenda CLI
 seriesOrder: 1
 tags: ["Python", "Projet", "CLI"]
@@ -18,6 +27,26 @@ categories:
   - "Projet"
   - "Intermédiaire"
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p>Avant de coder l’<strong>agenda CLI</strong>, on fixe les <strong>commandes</strong>, le <strong>JSON</strong> des événements, l’arborescence <strong>src/</strong> et les <strong>critères de réussite</strong> — pour six articles cohérents de la saisie au pytest.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/projet-inter-agenda-1-cahier-des-charges.webp" alt="Projet Agenda CLI — cahier des charges et structure" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant de coder</h2>
+<p class="gt-section-intro">Épisode 1 Agenda CLI : quatre décisions à figer avant les douze exercices.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Prérequis</h3><p class="gt-point__text">Parcours Python intermédiaire : fonctions, dict, fichiers JSON de base.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Périmètre</h3><p class="gt-point__text">Pas d’interface graphique ni sync cloud — un CLI texte suffit pour l’apprentissage.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Identifiants</h3><p class="gt-point__text">Prévoyez un id unique par événement (entier ou UUID string) dès le JSON exemple.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">README</h3><p class="gt-point__text">Listez les commandes futures même si le code n’existe pas encore — le fil rouge du projet.</p></div>
+</div>
+</section>
+
 Avant d’écrire du code, on **fixe le périmètre** : quoi faire, pour qui, avec quelles **données** et quels **fichiers**. Ce premier article pose le **cahier des charges** de l’**agenda CLI** : gestion d’**événements** (titre, date-heure début, durée optionnelle, note), stockage dans un **fichier JSON** unique par utilisateur (chemin par défaut `~/.agenda/agenda.json` ou `./data/agenda.json` selon ton choix documenté), et **commandes** : ajouter, lister par plage de dates, supprimer par identifiant.
 
 ## Objectifs fonctionnels
@@ -178,6 +207,33 @@ agenda add … / python -m agenda_cli …
 ## Suite
 
 [Données, pathlib et chargement JSON](/projet-inter-agenda-2-donnees-pathlib/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Un cahier des charges clair évite de recoder trois fois le format JSON : objectifs, arborescence et critères de test guident les cinq épisodes suivants. Une fois le squelette et l’exemple agenda.json validés, enchaînez pathlib et chargement en partie 2.</p>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Quel format de date pour les événements de l’agenda CLI ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>ISO 8601 ou format court documenté — la validation datetime arrive en partie 3.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Où stocker agenda.json par défaut ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>~/.agenda/agenda.json ou ./data/agenda.json : choisissez et documentez dans le README.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Faut-il une base de données pour ce projet intermédiaire ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Non : un fichier JSON unique suffit pour CRUD, validation et CLI.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Quelles commandes minimum au cahier des charges ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Ajouter, lister par dates, supprimer par id — argparse en partie 5.</p></div>
+</details>
+</div>
+</section>
 
 ## Amazon (partenaire)
 

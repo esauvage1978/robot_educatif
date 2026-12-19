@@ -3,7 +3,16 @@ title: "Python — conditions (if, elif, else)"
 description: "Conditions Python : if, elif et else, opérateurs and, or et not, pour un menu ou une note. Vingt exercices corrigés, avec les solutions, prêtes à recopier."
 pubDate: 2026-03-28
 updatedDate: "2026-11-02"
-heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
+heroImage: "../../assets/lot2/python-plus-ou-moins-terminal.webp"
+faqSchema:
+  - question: "Pourquoi l’indentation compte-t-elle après un if en Python ?"
+    answer: "Sans accolades, Python détecte le bloc par l’indentation (souvent 4 espaces). Un mauvais retrait provoque IndentationError ou une branche qui ne s’exécute jamais."
+  - question: "Comment tester plusieurs intervalles sans if imbriqués ?"
+    answer: "Enchaînez elif ou utilisez la forme 10 <= age <= 18 pour une borne min et max sur une seule ligne."
+  - question: "and et or : quelle priorité en Python ?"
+    answer: "not lie plus fort que and, puis or. Ajoutez des parenthèses si la condition mélange plusieurs tests sur note, âge ou saisie."
+  - question: "Que faire après cette leçon sur les conditions ?"
+    answer: "Passez aux boucles for et while pour répéter un menu ou un jeu qui réutilise if et elif à chaque tour."
 series: Python
 seriesOrder: 4
 tags: ["Python", "Programmation"]
@@ -18,6 +27,26 @@ categories:
   - "Tutoriel"
   - "Débutant"
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p>En Python, <strong>if</strong>, <strong>elif</strong> et <strong>else</strong> choisissent quelle branche s’exécute selon une comparaison ou un test logique. Indentez le bloc (4 espaces), combinez avec <strong>and</strong> / <strong>or</strong>, puis enchaînez sur les boucles pour des menus répétés.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/python-conditions-if-else.webp" alt="Leçon Python — conditions if, elif et else" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant de coder</h2>
+<p class="gt-section-intro">Parcours Python (4/6) : quatre réflexes avant les vingt exercices corrigés.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Prérequis</h3><p class="gt-point__text">Savoir convertir une saisie avec int(input(...)) comme en leçon 3 types et saisie.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">== vs =</h3><p class="gt-point__text">== compare ; = affecte. Un if note = 10 provoque une SyntaxError en Python 3.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">elif</h3><p class="gt-point__text">Un seul branchement s’exécute : ordonnez du cas le plus spécifique au plus général.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Tests</h3><p class="gt-point__text">Essayez note 9, 10 et 20 après chaque exercice pour vérifier chaque branche elif.</p></div>
+</div>
+</section>
+
 Les **conditions** choisissent quelle partie du programme s’exécute. En Python, un bloc qui dépend d’un `if` est reconnaissable à **l’indentation** (généralement **4 espaces**) : pas d’accolades `{}` comme en C ou Java.
 
 > **Parcours Python (4/6)** — [Sommaire du parcours](/programmation/python/) · [Leçon 3 — types et saisie](/python-types-et-saisie/) · [Leçon 5 — boucles](/python-boucles-for-while/)
@@ -416,6 +445,33 @@ else:
 ## Suite du parcours
 
 Les [boucles](/python-boucles-for-while/) répètent des actions : par exemple plusieurs essais au « plus ou moins » ou parcourir une liste de notes.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Les conditions structurent presque tout programme interactif : note, menu, jeu. Avec des comparaisons claires, des elif bien ordonnés et une indentation régulière, les vingt exercices de cette leçon préparent directement les boucles et le mini-jeu du parcours Python.</p>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Pourquoi l’indentation compte-t-elle après un if en Python ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Sans accolades, Python détecte le bloc par l’indentation (souvent 4 espaces). Un mauvais retrait provoque IndentationError ou une branche ignorée.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Comment tester plusieurs intervalles sans if imbriqués ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Enchaînez elif ou utilisez la forme 10 &lt;= age &lt;= 18 pour borner min et max sur une ligne.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">and et or : quelle priorité en Python ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>not, puis and, puis or. Mettez des parenthèses si vous mélangez plusieurs tests sur la même condition.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Que faire après cette leçon sur les conditions ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Leçon 5 : boucles for et while pour répéter un menu ou un jeu qui réutilise if et elif.</p></div>
+</details>
+</div>
+</section>
 
 ## Amazon (partenaire)
 
