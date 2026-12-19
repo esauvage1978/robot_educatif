@@ -21,6 +21,16 @@ export const SMART_HOME_TOOL_PATHS = {
 		it: '/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/',
 		es: '/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/',
 	},
+	coverageSimulator: {
+		fr: '/domotique/simulateur-couverture-zigbee/',
+		en: '/en/smart-home/zigbee-coverage-simulator/',
+		uk: '/uk/smart-home/zigbee-coverage-simulator/',
+		ca: '/ca/smart-home/zigbee-coverage-simulator/',
+		de: '/de/smart-home/zigbee-reichweiten-simulator/',
+		it: '/it/domotica/simulatore-copertura-zigbee/',
+		es: '/es/domotica/simulador-cobertura-zigbee/',
+		nl: '/nl/domotica/zigbee-bereik-simulator/',
+	},
 	protocolHub: {
 		fr: '/domotique/matrice-protocoles-hubs-domotique/',
 		en: '/en/smart-home/protocols-hubs-matrix-installation-cost/',
@@ -35,6 +45,14 @@ export const SMART_HOME_TOOL_PATHS = {
 
 export const SMART_HOME_TOOL_LANG_PAIRS = Object.keys(SMART_HOME_TOOL_PATHS).map((key) => {
 	const p = SMART_HOME_TOOL_PATHS[key];
-	if (key === 'protocolHub') return { ...p };
-	return { fr: p.fr, en: p.en, de: p.de, it: p.it, es: p.es };
+	return {
+		fr: p.fr,
+		en: p.en,
+		de: p.de,
+		it: p.it,
+		es: p.es,
+		...(p.uk ? { uk: p.uk } : {}),
+		...(p.ca ? { ca: p.ca } : {}),
+		...(p.nl ? { nl: p.nl } : {}),
+	};
 });

@@ -1,0 +1,234 @@
+{
+ "10-projets-mbot-gratuits-classe-faciles": {
+  "etapes": [
+   "A12 boutons icône + 2 lignes : 1",
+   "B1 tableau #en-un-coup-doeil (10 lignes × 3 colonnes)",
+   "B1 tableau #conseils-classe (4 lignes × 2 colonnes)",
+   "C5 carte sans image -> puce /domotique/code-erreur/mbot-motor-reverse/",
+   "C5 puce -> carte /idees-projets-mbot-rapides-une-heure/ (/images/blog-thumbnails/idees-projets-mbot-rapides-une-heure.webp?v=c1131b09)",
+   "C5 puce -> carte /mon-premier-programme-mbot/ (/images/blog-thumbnails/mon-premier-programme-mbot.webp?v=bb8cc1b1)",
+   "C5 puce -> carte /activite-mbot-faire-clignoter-les-leds/ (/_astro/mbot-premier-hero.Dt750EHF_Z242NQ9.webp)",
+   "C5 puce -> carte /robot-pedagogique-ecole/ (/images/illustrations/robot-pedagogique-ecole.webp?v=e158b281)"
+  ],
+  "valeurs": 12,
+  "mots_retires": []
+ },
+ "cadeau-geek-ado-programmation": {
+  "etapes": [
+   "A12 boutons icône + 2 lignes : 4",
+   "B1 tableau #les-trois-côte-à-côte (7 lignes × 4 colonnes)",
+   "C5 carte sans image -> puce /domotique/code-erreur/arduino-permission-denied-linux/",
+   "C5 carte sans image -> puce /domotique/code-erreur/tapo-c220-rtsp-401/",
+   "C5 puce -> carte /robot-educatif-cadeau-noel-2026/ (/images/illustrations/robot-educatif-cadeau-noel-2026.webp?v=8fedab6c)",
+   "C5 puce -> carte /cadeau-robot-enfant-10-ans/ (/images/illustrations/cadeau-robot-enfant-10-ans.webp?v=e3642683)",
+   "C5 puce -> carte /robot-moins-de-100-euros/ (/images/illustrations/robot-moins-de-100-euros.webp?v=efd7273a)"
+  ],
+  "valeurs": 73,
+  "mots_retires": []
+ },
+ "domotique/projets-esp32/detecteur-fuite-eau": {
+  "etapes": [
+   "unlink_go: aucun lien /go/ pour az-fr-264976a28e",
+   "texte reformulé : 'Composant principal : rechercher « module capteur niveau eau analogique Arduino » chez le vendeur (lien affilié, prix et disponibilité à vérifier).' -> 'Composant principal : module capteur niveau eau analogique Arduino.'"
+  ],
+  "valeurs": 12,
+  "mots_retires": [
+   "affilié",
+   "chez",
+   "disponibilité",
+   "et",
+   "le",
+   "lien",
+   "prix",
+   "rechercher",
+   "vendeur",
+   "vérifier",
+   "à"
+  ]
+ },
+ "installer-mblock-5-sous-windows-10": {
+  "etapes": [
+   "B1 tableau #dépannage-rapide (5 lignes × 2 colonnes)",
+   "C5 carte sans image -> puce /programmation/carnet-todo/",
+   "C5 puce -> carte /telecharger-mblock-5-gratuit-guide-2026/ (/_astro/mblock5-download-hero.Clrg5rCd_aE7vK.webp)",
+   "C5 puce -> carte /mblock-en-ligne-programmer-sans-installer/ (/images/blog-thumbnails/mblock-en-ligne-programmer-sans-installer.webp?v=c0fc1990)",
+   "C5 puce -> carte /logiciel-mblock-makeblock-mbot-quel-choisir/ (/images/illustrations/logiciel-mblock-illustration-1200.webp)",
+   "C5 puce -> carte /premier-pas-avec-mblock-5/ (/images/blog-thumbnails/premier-pas-avec-mblock-5.webp?v=b7832862)"
+  ],
+  "valeurs": 11,
+  "mots_retires": []
+ },
+ "kit-robotique-adulte-debutant": {
+  "etapes": [
+   "B1 tableau #les-trois-familles-de-kits-robotiques (3 lignes × 4 colonnes)",
+   "A1/A17 FAQ (4 questions)",
+   "C5 carte sans image -> puce /calculateur-budget-robot-classe/",
+   "C5 carte sans image -> puce /programmation/puissance-4/",
+   "C5 puce doublon retirée /meilleur-robot-educatif-arduino-kit-choisir/",
+   "C5 puce doublon retirée /raspberry-pi-ou-kit-robot-ado-guide/",
+   "C5 puce -> carte /robot-programmable-python/ (/images/illustrations/robot-programmable-python.webp?v=507d5452)",
+   "C5 puce -> carte /programmation/arduino-c/ (/images/products/arduino-starter-kit.webp)"
+  ],
+  "valeurs": 24,
+  "mots_retires": [
+   "Arduino",
+   "Kit",
+   "Pi",
+   "Raspberry",
+   "ado",
+   "comparatif",
+   "kit",
+   "le",
+   "ou",
+   "pour",
+   "robot",
+   "robot",
+   "un"
+  ]
+ },
+ "mbot-avis-faut-il-acheter-pour-un-enfant": {
+  "etapes": [
+   "A12 boutons icône + 2 lignes : 2",
+   "B1 tableau #2-mbot--classique--ou-mbot2--lerreur-à-éviter (5 lignes × 3 colonnes)",
+   "B1 tableau #3-tranche-dâge--quand-dire-oui-quand-attendre (4 lignes × 2 colonnes)",
+   "C5 carte sans image -> puce /accessoires/",
+   "C5 carte sans image -> puce /codes-promo/soldes-noel-elegoo-2026/",
+   "C5 carte sans image -> puce /parcours-scratch-python-6-semaines/",
+   "C5 puce -> carte /mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/ (/images/blog-thumbnails/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants.webp?v=bf5ddcc2)",
+   "C5 puce -> carte /mbot-mon-premier-robot-educatif/ (/images/blog-thumbnails/mbot-mon-premier-robot-educatif.webp?v=de193d3e)",
+   "C5 puce -> carte /programmation-enfant-a-quel-age-commencer/ (/images/illustrations/programmation-enfant-a-quel-age-commencer.webp?v=59c8ee9a)",
+   "C5 puce -> carte /accessoires-mbot-par-ou-commencer/ (/images/blog-thumbnails/accessoires-mbot-par-ou-commencer.webp?v=97df4ff1)"
+  ],
+  "valeurs": 32,
+  "mots_retires": []
+ },
+ "meilleur-robot-educatif-arduino-kit-choisir": {
+  "etapes": [
+   "B1 tableau #selon-lâge (4 lignes × 2 colonnes)",
+   "B1 tableau #arduino-mbot-raspberry-pi-lego (5 lignes × 3 colonnes)",
+   "B1 tableau #arduino-mbot-raspberry-pi-lego (4 lignes × 3 colonnes)",
+   "B1 tableau #arduino-mbot-raspberry-pi-lego (3 lignes × 3 colonnes)",
+   "C5 carte sans image -> puce /domotique/code-erreur/switchbot-hub2-matter-sync/",
+   "C5 puce doublon retirée /quel-robot-acheter-enfant-12-ans-guide-achat/",
+   "C5 puce -> carte /programmation/arduino-c/ (/images/products/arduino-starter-kit.webp)",
+   "C5 puce -> carte /raspberry-pi-ou-kit-robot-ado-guide/ (/images/illustrations/raspberry-pi-ou-kit-robot-ado-guide.webp?v=ab9933fc)",
+   "C5 puce -> carte /robot-programmable-python/ (/images/illustrations/robot-programmable-python.webp?v=507d5452)",
+   "C5 puce -> carte /unboxing-osoyoo-sport-car-v1-arduino/ (/_astro/boite-osoyoo-sport-car-v1.ClUOMPkI_22kMp6.webp)"
+  ],
+  "valeurs": 34,
+  "mots_retires": [
+   "12",
+   "Quel",
+   "ans",
+   "pour",
+   "robot"
+  ]
+ },
+ "meilleur-robot-programmable-enfant-2026": {
+  "etapes": [
+   "B1 tableau #manufacturer-specs (5 lignes × 4 colonnes)",
+   "B1 tableau #age-guides (7 lignes × 3 colonnes)",
+   "C5 carte sans image retirée (page cible sans image) /domotique/rubrique/",
+   "C5 puce -> carte /idees-cadeaux-robotique-noel-rentree-anniversaire/ (/images/illustrations/idees-cadeaux-robotique-noel-rentree-anniversaire.webp?v=644b94f6)",
+   "C5 puce -> carte /programmation-enfant-a-quel-age-commencer/ (/images/illustrations/programmation-enfant-a-quel-age-commencer.webp?v=59c8ee9a)",
+   "C5 puce -> carte /quel-robot-acheter-enfant-8-ans-guide-achat/ (/images/illustrations/quel-robot-acheter-enfant-8-ans-guide-achat.webp)",
+   "C5 puce -> carte /mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/ (/images/blog-thumbnails/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants.webp?v=bf5ddcc2)"
+  ],
+  "valeurs": 38,
+  "mots_retires": [
+   "Rubrique"
+  ]
+ },
+ "quel-robot-acheter-enfant-10-ans-guide-achat": {
+  "etapes": [
+   "A12 boutons icône + 2 lignes : 2",
+   "B1 comparatif rapide avec offres (2 produits)",
+   "B1 tableau #fiches-techniques-comparées-données-fabricant (5 lignes × 4 colonnes)",
+   "A1/A17 FAQ (3 questions)",
+   "C5 titre 'Diagnostic PAR Symptome' -> h1 'Diagnostic domotique par symptôme'",
+   "C5 carte sans image -> puce /domotique/diagnostic-par-symptome/",
+   "C5 puce doublon retirée /cadeau-robot-enfant-10-ans/",
+   "C5 puce -> carte /robot-educatif-cadeau-noel-2026/ (/images/illustrations/robot-educatif-cadeau-noel-2026.webp?v=8fedab6c)",
+   "C5 puce doublon retirée /quel-robot-acheter-enfant-8-ans-guide-achat/",
+   "C5 puce doublon retirée /quel-robot-acheter-enfant-12-ans-guide-achat/",
+   "C3 sommaire + 2"
+  ],
+  "valeurs": 28,
+  "mots_retires": [
+   "10",
+   "12",
+   "8",
+   "Cadeau",
+   "Noël",
+   "PAR",
+   "Quel",
+   "Quel",
+   "Symptome",
+   "ans",
+   "enfant",
+   "pour",
+   "pour",
+   "robot",
+   "robot",
+   "robot"
+  ]
+ },
+ "quel-robot-acheter-enfant-5-ans-guide-achat": {
+  "etapes": [
+   "thème natif refonte retiré (cartes A14 blanches comme les autres guides)",
+   "encadré Astuce -> chapeau de section A14",
+   "Notre choix rapide -> A1 + cartes A14 (3)",
+   "bandeau mascotte -> carte de texte",
+   "A12 boutons icône + 2 lignes : 2",
+   "A1/A17 FAQ (5 questions)"
+  ],
+  "valeurs": 28,
+  "mots_retires": [
+   "Astuce"
+  ]
+ },
+ "robot-moins-de-100-euros": {
+  "etapes": [
+   "A12 boutons icône + 2 lignes : 3",
+   "B1 tableau #les-trois-kits-côte-à-côte (5 lignes × 4 colonnes)",
+   "B1 tableau #ce-qui-nentre-pas-dans-les-100 (10 lignes × 3 colonnes)",
+   "C5 puce -> carte /robot-educatif-cadeau-noel-2026/ (/images/illustrations/robot-educatif-cadeau-noel-2026.webp?v=8fedab6c)",
+   "C5 puce -> carte /robot-moins-de-50-euros/ (/images/illustrations/robot-moins-de-50-euros.webp?v=403a47cc)",
+   "C5 puce -> carte /cadeau-robot-enfant-8-ans/ (/images/illustrations/cadeau-robot-enfant-8-ans.webp?v=81ddf641)"
+  ],
+  "valeurs": 131,
+  "mots_retires": [
+   "Sur",
+   "le",
+   "même",
+   "sujet"
+  ]
+ },
+ "robot-moins-de-50-euros": {
+  "etapes": [
+   "A12 boutons icône + 2 lignes : 1",
+   "B1 tableau #ce-qui-dépasse-50 (11 lignes × 3 colonnes)",
+   "C5 carte sans image -> puce /domotique/code-erreur/arduino-permission-denied-linux/",
+   "C5 puce -> carte /robot-educatif-cadeau-noel-2026/ (/images/illustrations/robot-educatif-cadeau-noel-2026.webp?v=8fedab6c)",
+   "C5 puce -> carte /robot-moins-de-100-euros/ (/images/illustrations/robot-moins-de-100-euros.webp?v=efd7273a)",
+   "C5 puce -> carte /cadeau-robot-enfant-8-ans/ (/images/illustrations/cadeau-robot-enfant-8-ans.webp?v=81ddf641)"
+  ],
+  "valeurs": 138,
+  "mots_retires": []
+ },
+ "robot-programmable-14-ans-ado": {
+  "etapes": [
+   "A12 boutons icône + 2 lignes : 2",
+   "A1/A17 FAQ (3 questions)",
+   "C5 puce doublon retirée /quel-robot-acheter-enfant-12-ans-guide-achat/"
+  ],
+  "valeurs": 45,
+  "mots_retires": [
+   "12",
+   "Quel",
+   "ans",
+   "pour",
+   "robot"
+  ]
+ }
+}

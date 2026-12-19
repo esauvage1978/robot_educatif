@@ -1,0 +1,258 @@
+---
+import { COVERAGE_UI } from '../data/radioCoverageSimulator.mjs';
+
+interface Props {
+	lang: keyof typeof COVERAGE_UI;
+}
+
+const { lang } = Astro.props;
+const ui = COVERAGE_UI[lang] || COVERAGE_UI.fr;
+const uiJson = JSON.stringify(ui);
+---
+
+<div class="rcs" data-rcs data-ui={uiJson}>
+	<p class="rcs-hint">{ui.hint}</p>
+
+	<div class="rcs-toolbar">
+		<label class="rcs-field">
+			<span>{ui.protocol}</span>
+			<select data-rcs-proto>
+				<option value="zigbee">Zigbee (2,4 GHz)</option>
+				<option value="thread">Thread (2,4 GHz)</option>
+				<option value="wifi24">Wi-Fi 2,4 GHz</option>
+				<option value="wifi5">Wi-Fi 5 GHz</option>
+				<option value="zwave">Z-Wave (868 MHz)</option>
+			</select>
+		</label>
+		<label class="rcs-field">
+			<span>{ui.preset}</span>
+			<select data-rcs-preset>
+				<option value="apt65">{ui.presetApt}</option>
+				<option value="house110">{ui.presetHouse}</option>
+				<option value="house140">{ui.presetHouse2}</option>
+				<option value="custom">{ui.presetCustom}</option>
+			</select>
+		</label>
+		<div class="rcs-field" data-rcs-floor-wrap hidden>
+			<label>
+				<span>{ui.floor}</span>
+				<select data-rcs-floor>
+					<option value="0">{ui.floor0}</option>
+					<option value="1">{ui.floor1}</option>
+				</select>
+			</label>
+		</div>
+		<div class="rcs-field rcs-custom-dims" data-rcs-custom-dims hidden>
+			<label>
+				<span>{ui.width}</span>
+				<input type="number" data-rcs-width min="4" max="25" step="0.1" value="10" />
+			</label>
+			<label>
+				<span>{ui.height}</span>
+				<input type="number" data-rcs-height min="4" max="25" step="0.1" value="8" />
+			</label>
+		</div>
+	</div>
+
+	<div class="rcs-tools" role="toolbar" aria-label={ui.preset}>
+		<button type="button" class="rcs-tool is-active" data-rcs-tool="select">{ui.toolSelect}</button>
+		<button type="button" class="rcs-tool" data-rcs-tool="wall">{ui.toolWall}</button>
+		<button type="button" class="rcs-tool" data-rcs-tool="repeater">{ui.toolRepeater}</button>
+		<label class="rcs-field rcs-field--inline">
+			<span>{ui.wallMaterial}</span>
+			<select data-rcs-material>
+				<option value="drywall">{ui.materials.drywall}</option>
+				<option value="brick">{ui.materials.brick}</option>
+				<option value="stone">{ui.materials.stone}</option>
+				<option value="concrete">{ui.materials.concrete}</option>
+				<option value="glass">{ui.materials.glass}</option>
+			</select>
+		</label>
+		<button type="button" class="rcs-tool rcs-tool--danger" data-rcs-delete>{ui.delete}</button>
+	</div>
+
+	<div class="rcs-canvas-wrap">
+		<canvas aria-label={ui.preset} role="img"></canvas>
+	</div>
+
+	<div class="rcs-legend" aria-hidden="false">
+		<span class="rcs-legend-title">{ui.legend}</span>
+		<span class="rcs-legend-item"><i style="background:#0f766e"></i> {ui.statusLabels.excellent}</span>
+		<span class="rcs-legend-item"><i style="background:#22c55e"></i> {ui.statusLabels.good}</span>
+		<span class="rcs-legend-item"><i style="background:#f59e0b"></i> {ui.statusLabels.marginal}</span>
+		<span class="rcs-legend-item"><i style="background:#ef4444"></i> {ui.statusLabels.dead}</span>
+	</div>
+
+	<div class="rcs-stats" data-rcs-stats></div>
+
+	<div class="rcs-suggest">
+		<button type="button" class="rcs-btn" data-rcs-suggest>{ui.suggest}</button>
+		<button type="button" class="rcs-btn rcs-btn--secondary" data-rcs-apply-suggest hidden>{ui.applySuggest}</button>
+	</div>
+
+	<div class="rcs-probe" data-rcs-probe></div>
+
+	<p class="rcs-keys">
+		<span>{ui.coord} · {ui.repeater}</span>
+	</p>
+</div>
+
+<style>
+	.rcs {
+		margin: 1.25rem 0 2rem;
+		padding: 1rem 1.1rem 1.25rem;
+		border-radius: 14px;
+		border: 1px solid rgba(15, 118, 110, 0.25);
+		background: linear-gradient(180deg, rgba(15, 118, 110, 0.05), rgba(255, 255, 255, 0.9));
+	}
+	.rcs-hint {
+		font-size: 0.92rem;
+		color: rgb(var(--gray-dark));
+		margin: 0 0 1rem;
+		line-height: 1.5;
+	}
+	.rcs-toolbar,
+	.rcs-tools {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.65rem 1rem;
+		align-items: flex-end;
+		margin-bottom: 0.85rem;
+	}
+	.rcs-field {
+		display: flex;
+		flex-direction: column;
+		gap: 0.25rem;
+		font-size: 0.85rem;
+		font-weight: 600;
+	}
+	.rcs-field--inline {
+		flex-direction: row;
+		align-items: center;
+		flex-wrap: wrap;
+	}
+	.rcs-field select,
+	.rcs-field input {
+		font: inherit;
+		padding: 0.35rem 0.5rem;
+		border-radius: 8px;
+		border: 1px solid var(--surface-border, #cbd5e1);
+		min-width: 8rem;
+	}
+	.rcs-custom-dims {
+		display: flex;
+		gap: 0.75rem;
+	}
+	.rcs-tool {
+		font: inherit;
+		padding: 0.45rem 0.75rem;
+		border-radius: 999px;
+		border: 1px solid rgba(15, 118, 110, 0.35);
+		background: #fff;
+		cursor: pointer;
+		font-weight: 600;
+		font-size: 0.85rem;
+	}
+	.rcs-tool.is-active {
+		background: var(--re-teal, #0f766e);
+		color: #fff;
+		border-color: transparent;
+	}
+	.rcs-tool--danger {
+		border-color: rgba(239, 68, 68, 0.45);
+		color: #b91c1c;
+	}
+	.rcs-canvas-wrap {
+		width: 100%;
+		overflow: hidden;
+		border-radius: 12px;
+		border: 1px solid #e2e8f0;
+		background: #fff;
+		touch-action: none;
+	}
+	.rcs-canvas-wrap canvas {
+		display: block;
+		width: 100%;
+		cursor: crosshair;
+	}
+	.rcs-legend {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem 1rem;
+		margin: 0.75rem 0 0.35rem;
+		font-size: 0.82rem;
+		align-items: center;
+	}
+	.rcs-legend-title {
+		font-weight: 700;
+	}
+	.rcs-legend-item i {
+		display: inline-block;
+		width: 0.85rem;
+		height: 0.85rem;
+		border-radius: 3px;
+		vertical-align: middle;
+		margin-right: 0.2rem;
+	}
+	.rcs-stats {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem 1rem;
+		font-size: 0.9rem;
+		margin: 0.5rem 0 0.75rem;
+	}
+	:global(.rcs-stat strong) {
+		font-weight: 800;
+	}
+	.rcs-suggest {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		margin-bottom: 0.75rem;
+	}
+	.rcs-btn {
+		font: inherit;
+		font-weight: 700;
+		padding: 0.55rem 1rem;
+		border: none;
+		border-radius: 10px;
+		background: var(--accent, #2b7de9);
+		color: #fff;
+		cursor: pointer;
+	}
+	.rcs-btn--secondary {
+		background: #7c3aed;
+	}
+	.rcs-probe {
+		font-size: 0.88rem;
+		padding: 0.65rem 0.85rem;
+		border-radius: 10px;
+		background: rgba(43, 125, 233, 0.07);
+		border: 1px solid rgba(43, 125, 233, 0.2);
+		min-height: 2.5rem;
+	}
+	.rcs-probe ul {
+		margin: 0.35rem 0 0;
+		padding-left: 1.1rem;
+	}
+	.rcs-keys {
+		font-size: 0.8rem;
+		color: rgb(var(--gray-dark));
+		margin: 0.5rem 0 0;
+	}
+	@media (max-width: 640px) {
+		.rcs-tools {
+			flex-direction: column;
+			align-items: stretch;
+		}
+		.rcs-tool {
+			width: 100%;
+			text-align: center;
+		}
+	}
+</style>
+
+<script>
+	import { initRadioCoverageSimulator } from '../lib/radioCoverageSimulatorClient.mjs';
+	document.querySelectorAll('[data-rcs]').forEach((root) => initRadioCoverageSimulator(root));
+</script>

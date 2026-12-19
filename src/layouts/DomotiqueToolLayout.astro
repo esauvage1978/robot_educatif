@@ -64,27 +64,28 @@ const {
 const toolOgImage = imageProp ?? resolveDomotiqueToolOgImage(articlePath);
 const articleSlug = articlePath.replace(/^\/(fr\/)?/, '').replace(/\/$/, '');
 const formLang: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl' =
-	lang === 'fr' ? 'fr' : lang === 'de' ? 'de' : lang === 'it' ? 'it' : lang === 'es' ? 'es' : lang === 'nl' ? 'nl' : 'en';
+	lang === 'uk' || lang === 'ca' ? 'en' : lang === 'fr' ? 'fr' : lang;
 const followLang = formLang;
 const htmlLang =
 	lang === 'fr' ? 'fr' : lang === 'uk' ? 'en-GB' : lang === 'ca' ? 'en-CA' : lang === 'nl' ? 'nl' : lang;
 const hubPath =
 	lang === 'fr'
 		? '/domotique/'
-		: lang === 'nl'
-			? '/nl/smart-home/'
+		: lang === 'en'
+			? '/en/smart-home/'
 			: lang === 'uk'
 				? '/uk/smart-home/'
 				: lang === 'ca'
 					? '/ca/smart-home/'
-					: lang === 'en'
-						? '/en/smart-home/'
-						: lang === 'de'
-							? '/de/smart-home/'
-							: lang === 'it'
-								? '/it/domotica/'
+					: lang === 'de'
+						? '/de/smart-home/'
+						: lang === 'it'
+							? '/it/domotica/'
+							: lang === 'nl'
+								? '/nl/domotica/'
 								: '/es/domotica/';
-const homeCrumb = lang === 'fr' ? 'Accueil' : lang === 'de' ? 'Startseite' : lang === 'it' ? 'Home' : lang === 'es' ? 'Inicio' : lang === 'nl' ? 'Home' : 'Home';
+const homeCrumb =
+	lang === 'fr' ? 'Accueil' : lang === 'de' ? 'Startseite' : lang === 'it' ? 'Home' : lang === 'es' ? 'Inicio' : 'Home';
 const homeHref = lang === 'fr' ? '/' : lang === 'uk' ? '/uk/' : lang === 'ca' ? '/ca/' : lang === 'nl' ? '/nl/' : `/${lang}/`;
 const updatedLabel =
 	lang === 'fr'
