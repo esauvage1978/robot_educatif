@@ -46,11 +46,6 @@ Some links below are affiliate links. **Amazon.com** is the default shop; an **A
 | **Prerequisites** | [Python course](/programmation/python/), especially [lists & strings](/python-listes-et-chaines/) and [if/else](/en/python-conditions-if-else/) |
 | **Success check** | Script creates an empty grid, stacks three tokens in one column, reports not full |
 
-<figure class="article-figure">
-  <img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="Terminal output after running puissance4_chapitre_01.py: grid created, bottom row with 1s, grid not full." width="920" height="520" loading="eager" decoding="async" />
-  <figcaption>Output rebuilt from chapter 1 script (French messages in the file — normal). Credit: Emmanuel Sauvage, Educational Robotics — October 2026.</figcaption>
-</figure>
-
 ## The game you are coding
 
 **Connect Four** ( **Puissance 4** in French) uses a **vertical** board: two players drop tokens into **columns**; each token **falls** to the lowest free slot. First to align **four** tokens (**horizontal**, **vertical** or **diagonal**) wins. A full board with no winner is a **draw**.
@@ -59,13 +54,7 @@ This chapter only prepares the **data structure** reused in parts 2–6. If you 
 
 ## Where to run the script
 
-Open a **terminal** in your project folder:
-
-- **Windows**: PowerShell or Command Prompt; try `py puissance4_chapitre_01.py` if `python` fails.
-- **Mac / Linux**: Terminal; `python3` if needed.
-- **VS Code** or **Thonny**: integrated terminal, same commands.
-
-**Python 3** runs your file; `print()` shows text. No robot or electronics — keyboard and code only.
+Project folder terminal: `python puissance4_chapitre_01.py` (or `py` / `python3` on your machine). VS Code and Thonny use the same command in the integrated shell.
 
 ## 1. Size and internal symbols
 
@@ -196,5 +185,3 @@ Other text games: [Hangman hub](/programmation/pendu/), [Battleship hub](/progra
 Books on **Python game projects** may inspire follow-ups — verify edition and level before buying.
 
 - Python game project books on Amazon.com
-
-*Emmanuel Sauvage — updated 19 December 2026.*

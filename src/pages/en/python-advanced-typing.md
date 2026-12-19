@@ -2,7 +2,8 @@
 layout: ../../layouts/EnPost.astro
 title: "Advanced Python: static typing (typing, Protocol)"
 description: "Go beyond int and str in Python: Optional, Union, generics, Protocol, TypedDict, and Literal, a short note on mypy, and 20 exercises with solutions."
-updated: "29 March 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 faqSchema:
   - question: "Does Python check type annotations while the program runs?"
     answer: "No. Python stays dynamically typed at runtime. Annotations are for static checkers such as mypy, Pyright, and PyCharm."
@@ -16,10 +17,22 @@ Some links on this page are affiliate links. The button opens Amazon so you can 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
-<p>Go beyond int and str in Python: Optional, Union, generics, Protocol, TypedDict, and Literal, a short note on mypy, and 20 exercises with solutions.</p>
+<p>Annotations guide <strong>mypy</strong> and Pyright—<code>Protocol</code> for duck typing, <code>TypedDict</code> for JSON-shaped dicts, <code>Literal</code> for fixed strings, and <code>X | None</code> instead of bare <code>None</code> defaults.</p>
 </div><div class="ans-i"><img src="/images/illustrations/python-av-typing-avance.webp" alt="Advanced Python: static typing (typing, Protocol)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
-Python stays **dynamically typed** at runtime, but **annotations** (`def f(x: int) -> str`) let you run **static checks** with **mypy**, **Pyright**, **PyCharm**, and similar tools. Beyond **`int`** and **`str`**, the **`typing`** module (and, from 3.9 onward, often the lowercase **builtins** for collections) gives you **`Protocol`** (structural subtyping), **generics** (`TypeVar`), **`TypedDict`** for structured JSON, **`Literal`** for constants, and more.
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Typing habits</h2>
+<ul>
+<li><strong>Runtime:</strong> Python ignores most annotations—checkers enforce them at edit/CI time.</li>
+<li><strong>Modern syntax:</strong> <code>list[str]</code>, <code>dict[str, int]</code>, <code>str | None</code> (3.10+).</li>
+<li><strong>Protocol:</strong> structural interfaces without inheritance—great for test fakes.</li>
+<li><strong>mypy:</strong> start loose, tighten <code>disallow_untyped_defs</code> once tests pass.</li>
+<li><strong>Project:</strong> journal CLI chapter 5 wires these patterns into a real CLI.</li>
+</ul>
+</section>
+
+Python stays **dynamically typed** at runtime; **annotations** (`def f(x: int) -> str`) feed **mypy**, **Pyright**, and IDEs. The **`typing`** module adds **Protocol**, **generics**, **TypedDict**, and **Literal** beyond plain <code>int</code> / <code>str</code>.
 
 ## 1. Union and Optional
 
@@ -293,17 +306,10 @@ def is_str_list(x: list[object]) -> TypeGuard[list[str]]:
 
 [Packaging and pyproject.toml](/en/python-packaging-pyproject/): make a project installable.
 
-<section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Key takeaways</h2>
-<p class="gt-section-intro">Three checkpoints for this lesson.</p>
-<div class="gt-points__grid">
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Chapter goal</h3><p class="gt-point__text">Run the downloadable script at the bottom before refactoring your copy.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Test early</h3><p class="gt-point__text">Execute after each section and compare terminal output.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Series order</h3><p class="gt-point__text">Keep variable names aligned with the next chapter.</p></div>
-</div>
-</section>
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Chapter done</strong> when the script runs cleanly — open the next link in the series.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><p>Run <code>mypy</code> on one module after exercises 1–5, then continue to <a href="/en/python-packaging-pyproject/">packaging</a> or <a href="/en/python-journal-cli-5-typing-mypy/">journal CLI typing</a> with the same <code>TypedDict</code> patterns.</p></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
-<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Does Python check type annotations while the program runs?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No. Python stays dynamically typed at runtime. Annotations are for static checkers such as mypy, Pyright, and PyCharm.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">What is a Protocol in typing?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>A Protocol describes structural subtyping. Any class with a compatible method or attribute satisfies it, with no explicit inheritance.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">FAQ 3</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No. Python stays dynamically typed at runtime. Annotations are for static checkers such as mypy, Pyright, and PyCharm.</p></div></details></div></section>
+<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Does Python check type annotations while the program runs?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No. Python stays dynamically typed at runtime. Annotations are for static checkers such as mypy, Pyright, and PyCharm.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">What is a Protocol in typing?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>A Protocol describes structural subtyping. Any class with a compatible method or attribute satisfies it, with no explicit inheritance.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">TypedDict vs dataclass?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><code>TypedDict</code> types dict-shaped JSON; <code>@dataclass</code> gives objects with methods and clearer validation at construction time.</p></div></details></div></section>
 
 
 

@@ -48,10 +48,6 @@ Some links below are affiliate links. **Amazon.com** is the default shop; an **A
 | **Prerequisites** | [Lesson 2 — variables](/python-variables-affichage/), [lesson 3 — input](/en/python-types-and-input/) |
 | **Expected result** | Scripts that print even/odd, validate a grade, react to a menu |
 
-![Terminal: too low / too high / won in a higher-or-lower game](/images/lot2/python-plus-ou-moins-terminal.webp)
-
-*Reconstructed session: the same comparison idea powers higher-or-lower (exercise 4) and the [terminal mini-project](/en/python-mini-terminal-game/). Credit: Emmanuel Sauvage, Educational Robotics — October 2026.*
-
 **Conditions** decide which part of the program runs. In Python, a block that depends on an `if` is marked by **indentation** (usually **4 spaces**): no curly braces `{}` as in **C** or **Java**.
 
 ## 1. Comparisons and logical operators
@@ -480,5 +476,3 @@ You now control **branches**; [lesson 5 — for and while loops](/python-boucles
 Prices on Amazon change; check the listing and edition before buying.
 
 - Python project and game books on Amazon.com
-
-*Emmanuel Sauvage — updated 31 October 2026.*

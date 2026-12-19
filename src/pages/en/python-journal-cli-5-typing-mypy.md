@@ -37,11 +37,7 @@ Some links on this page are affiliate links. The button opens Amazon so you can 
 </ul>
 </section>
 
-Define a **`TypedDict`** for the final **JSON report**: **`{"total": int, "by_level": dict[str, int], ...}`**. Use **`Literal["INFO", "ERROR", "WARN"]`** for the level on **`LogLine`**. A **`Protocol`** named **`SupportsReadLines`** can describe **testable** sources without depending on **`Path`** alone.
-
-Run **`mypy`** on the **`src/`** folder: start with **`disallow_untyped_defs = False`**, then tighten. Put **`mypy`** in **CI** (GitHub Actions or the equivalent) so type regressions **fail the build**.
-
-Previous chapter: [asyncio and batch reads](/en/python-journal-cli-4-asyncio/).
+Annotate **`merge_reports`**, **`Report` TypedDict**, and log levels as **`Literal["INFO", "WARN", "ERROR"]`**. Use a **`Protocol`** for fake readers in tests. Run **`mypy src`** with loose settings first, then enable **`disallow_untyped_defs`** in CI. Previous: [asyncio and batch reads](/en/python-journal-cli-4-asyncio/).
 
 ## Exercises (12)
 

@@ -37,7 +37,7 @@ Some links on this page are affiliate links. The button opens Amazon so you can 
 </ul>
 </section>
 
-The **`with`** statement guarantees that a **resource** (a file, a lock, a connection) is **released** cleanly, even if a **block** raises an exception. That is the **context manager protocol**. You can implement it as a **class** (`__enter__` / `__exit__`) or in a **functional** style with **`contextlib.contextmanager`** and **`yield`**.
+The **`with`** statement calls **`__enter__`** / **`__exit__`** so files and locks release even when the block raises. Implement that protocol as a **class** or with **`@contextmanager`** and **`yield`**.
 
 ## 1. `with` and files
 

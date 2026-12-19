@@ -2,7 +2,8 @@
 layout: ../../layouts/EnPost.astro
 title: "Hangman in Python (3/6): display, letters and ASCII hangman"
 description: "Hangman chapter 3: present the masked word, remaining lives, sorted guessed letters and step-by-step ASCII hangman art in the terminal."
-updated: "28 March 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 heroImage: "/images/illustrations/python-pendu-3-affichage-lettres.webp"
 faqSchema:
   - question: "How do the ASCII stages line up with remaining lives?"
@@ -18,11 +19,11 @@ faqSchema:
 <p>Show the <strong>masked word</strong>, sorted guessed letters and optional <strong>ASCII hangman</strong> stages.</p>
 </div><div class="ans-i"><img src="/images/illustrations/python-pendu-3-affichage-lettres.webp" alt="python-hangman-3-display.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
-<section class="gt-points"><h2 id="points">Key points</h2><ul><li><strong>afficher_etat</strong> before each guess.</li><li><strong>sorted(essayees)</strong> for display.</li><li><strong>PENDU_ETAPES</strong> tied to lives.</li><li><strong>Chapter 4</strong> adds the game loop.</li></ul></section>
+<section class="gt-points"><h2 id="points">Display rules</h2><ul><li><strong>Call <code>afficher_etat</code></strong> before every guess in later chapters.</li><li><strong><code>sorted(essayees)</code></strong> — sets are unordered.</li><li><strong>Drawing index:</strong> <code>erreurs = VIES_MAX - vies</code>, clamp with <code>min(..., len(PENDU_ETAPES)-1)</code>.</li><li><strong>Chapter 4</strong> adds the infinite loop; this file is display-only.</li></ul></section>
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
-A readable **terminal** interface changes everything: the player sees the **masked word**, their **lives**, and the letters **already played** at a glance. This short article also adds a progressive **ASCII hangman** (optional, but motivating).
+This chapter is **presentation only**: masked word, lives, guessed letters, and optional **ASCII hangman** stages—no full game loop yet.
 
 ## 1. Turn header
 

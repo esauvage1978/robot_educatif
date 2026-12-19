@@ -3,7 +3,8 @@ heroImage: "/images/illustrations/projet-av-journal-1-architecture.webp"
 layout: ../../layouts/EnPost.astro
 title: "CLI journal project (1/6): architecture and scope"
 description: "A CLI that reads log files line by line. This chapter sets the parser, stats, and CLI modules, the line format, memory limits, and what done looks like."
-updated: "29 March 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 faqSchema:
   - question: "Why an Iterator instead of a list for a 1 GB log?"
     answer: "An iterator keeps memory roughly constant and processes the file as a stream. A list would hold every line in memory at once."
@@ -13,10 +14,10 @@ faqSchema:
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
-<p><strong>journal-stats</strong> splits <code>parser</code>, <code>stats</code> and <code>cli</code> for line-by-line log analysis.</p>
+<p><strong>journal-stats</strong> splits <code>parser</code> → <code>stats</code> → <code>cli</code>: stream lines with an <code>Iterator</code>, aggregate counts, expose argparse—twelve exercises set scope before code.</p>
 </div><div class="ans-i"><img src="/images/illustrations/projet-av-journal-1-architecture.webp" alt="python-journal-cli-1-architecture.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
-<section class="gt-points"><h2 id="points">Key points</h2><ul><li><strong>Iterator</strong> for large files.</li><li><strong>Log line format</strong> documented.</li><li><strong>12 exercises</strong> with solutions.</li><li><strong>Part 2</strong> builds the parser generator.</li></ul></section>
+<section class="gt-points"><h2 id="points">Architecture spec</h2><ul><li><strong>Line format:</strong> <code>YYYY-MM-DD HH:MM:SS LEVEL message</code> (see exercise 1).</li><li><strong>Memory:</strong> <code>Iterator[LogLine]</code>—never <code>read().splitlines()</code> on gigabyte logs.</li><li><strong>Modules:</strong> <code>parser.py</code>, <code>stats.py</code>, <code>cli.py</code>; packaging in part 6.</li><li><strong>Filter dates</strong> inside parser/generator, not in <code>print</code> debugging.</li><li><strong>Hub:</strong> <a href="/programmation/projet-python-avance-journal/">journal CLI course</a>.</li></ul></section>
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 

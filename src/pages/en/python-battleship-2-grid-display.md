@@ -2,7 +2,8 @@
 layout: ../../layouts/EnPost.astro
 title: "Python Battleship (2/6): grid and display"
 description: "Battleship in Python, part 2: a 10×10 grid, a terminal display with headers, and converting squares A1 through J10 into Python indexes for ship placement."
-updated: "2 November 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 faqSchema:
   - question: "Why are internal columns 0–9 when the player sees 1–10?"
     answer: "Python lists are 0-based. Keep one convention: store 0–9, and show columns as 1–10 (and rows as A–J) only when you print or read input."
@@ -16,14 +17,24 @@ Some links on this page are affiliate links. The button opens Amazon so you can 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
-<p>Battleship in Python, part 2: a 10×10 grid, a terminal display with headers, and converting squares A1 through J10 into Python indexes for ship placement.</p>
+<p>Build <strong>10×10</strong> defense/radar grids, print <strong>A–J / 1–10</strong> headers, and parse squares like <code>B7</code> into internal indexes <code>0–9</code> with <code>parser_case</code>.</p>
 </div><div class="ans-i"><img src="/images/illustrations/python-bataille-navale-2-grille-et-affichage.webp" alt="Python Battleship (2/6): grid and display" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
-**In short** — This lesson adds a **10×10 grid** and **terminal display** to the [Battleship project](/programmation/bataille-navale/) (the track hub). You convert squares **A1–J10** into Python indexes **0–9**.
 
-You continue after [part 1](/en/python-battleship-1-brief/): this time, the smallest “display engine” so you can **see** the grids in the terminal.
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/programmation/bataille-navale/">Battleship series</a> · Part 2/6</nav>
 
-![Battleship grid shown in a Python terminal](/images/illustrations/python-bataille-navale-2-grille-et-affichage.webp)
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Grid conventions</h2>
+<ul>
+<li><strong>Storage:</strong> lists use row/col <code>0–9</code>; players type <code>A1–J10</code>.</li>
+<li><strong>Symbols:</strong> <code>.</code> water on defense, <code>?</code> unknown on radar.</li>
+<li><strong>Parser:</strong> <code>parser_case</code> returns <code>(ligne, colonne)</code> or raises <code>ValueError</code>.</li>
+<li><strong>Smoke test:</strong> run <code>bataille_chapitre_02.py</code> and aim at <code>D5</code> before part 3 ships.</li>
+<li><strong>Prior:</strong> <a href="/en/python-battleship-1-brief/">part 1 brief</a>.</li>
+</ul>
+</section>
+
+Part 2 of the [Battleship track](/programmation/bataille-navale/): a terminal **display engine** after [part 1](/en/python-battleship-1-brief/).
 
 ## 1. Create an empty grid
 
@@ -184,17 +195,10 @@ if __name__ == "__main__":
 
 **[bataille_chapitre_02.py](/downloads/bataille-navale/bataille_chapitre_02.py)**
 
-<section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Key takeaways</h2>
-<p class="gt-section-intro">Three checkpoints for this lesson.</p>
-<div class="gt-points__grid">
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Chapter goal</h3><p class="gt-point__text">Run the downloadable script at the bottom before refactoring your copy.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Test early</h3><p class="gt-point__text">Execute after each section and compare terminal output.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Series order</h3><p class="gt-point__text">Keep variable names aligned with the next chapter.</p></div>
-</div>
-</section>
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Chapter done</strong> when the script runs cleanly — open the next link in the series.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><p>When <code>parser_case("J10")</code> prints row 9, column 9, open <a href="/python-bataille-navale-3-placement-bateaux/">part 3 — ship placement</a>; a mixed 0/1-based grid is the usual cause of “ships floating off the board”.</p></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
-<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Why are internal columns 0–9 when the player sees 1–10?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Python lists are 0-based. Keep one convention: store 0–9, and show columns as 1–10 (and rows as A–J) only when you print or read input.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">What if the grid is not 10×10?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Change the letter range. The last row letter is A plus TAILLE minus 1, and the column check uses TAILLE instead of a hard-coded 10.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">FAQ 3</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Python lists are 0-based. Keep one convention: store 0–9, and show columns as 1–10 (and rows as A–J) only when you print or read input.</p></div></details></div></section>
+<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Why are internal columns 0–9 when the player sees 1–10?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Python lists are 0-based. Keep one convention: store 0–9, and show columns as 1–10 (and rows as A–J) only when you print or read input.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">What if the grid is not 10×10?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Change the letter range. The last row letter is A plus TAILLE minus 1, and the column check uses TAILLE instead of a hard-coded 10.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Radar vs defense grid?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Defense holds hidden <code>#</code> ships; radar shows only <code>?</code>, <code>O</code>, and <code>X</code> for the shooter—reuse the same display functions with different cell symbols.</p></div></details></div></section>
 
 
 

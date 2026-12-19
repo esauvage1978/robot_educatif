@@ -3,7 +3,8 @@ heroImage: "/images/illustrations/projet-av-journal-2-parse-generateurs.webp"
 layout: ../../layouts/EnPost.astro
 title: "CLI journal project (2/6): parsing with generators"
 description: "Read a log line by line with yield and a precompiled regex. Decide how to treat lines that do not match, without loading the whole file. Twelve exercises."
-updated: "29 March 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 faqSchema:
   - question: "Why compile the regex once at module level?"
     answer: "A pattern stored in a module constant is compiled once. Recompiling it on every line wastes time on a large file."
@@ -16,7 +17,7 @@ faqSchema:
 <p><strong>parse_lines</strong> yields <code>LogLine</code> records without loading the whole file.</p>
 </div><div class="ans-i"><img src="/images/illustrations/projet-av-journal-2-parse-generateurs.webp" alt="python-journal-cli-2-generators.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
-<section class="gt-points"><h2 id="points">Key points</h2><ul><li><strong>Regex or split</strong> for timestamps.</li><li><strong>yield</strong> per valid line.</li><li><strong>UTF-8</strong> open with errors handling.</li><li><strong>Unit tests</strong> on sample logs.</li></ul></section>
+<section class="gt-points"><h2 id="points">Parser habits</h2><ul><li><strong>Compile once:</strong> <code>LINE = re.compile(...)</code> at module scope.</li><li><strong>Open:</strong> <code>encoding="utf-8"</code>, <code>errors="replace"</code> or <code>strict</code>—document which.</li><li><strong>Yield:</strong> one <code>LogLine</code> per match; skip or count bad lines explicitly.</li><li><strong>Replay:</strong> calling <code>list(parse_lines)</code> twice re-reads disk.</li><li><strong>Prior:</strong> <a href="/en/python-journal-cli-1-architecture/">chapter 1 scope</a>.</li></ul></section>
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 

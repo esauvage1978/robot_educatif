@@ -2,7 +2,8 @@
 layout: ../../layouts/EnPost.astro
 title: "Hangman in Python (5/6): winning, losing and polish"
 description: "Write clear win and loss messages, reveal the secret word only on a loss, track simple session statistics, and load optional themes from several files."
-updated: "28 March 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 faqSchema:
   - question: "When should you reveal the secret word?"
     answer: "Only on a loss. Showing it during the game removes the tension the player is working through."
@@ -16,10 +17,10 @@ Some links on this page are affiliate links. The button opens Amazon so you can 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
-<p>Write clear win and loss messages, reveal the secret word only on a loss, track simple session statistics, and load optional themes from several files.</p>
+<p>Reveal <code>secret</code> only on loss, increment <code>stats["gagnees"]</code>, guard <code>pct = (100*g/p) if p else 0</code>, and optional theme files via the same <code>charger_mots(path)</code>.</p>
 </div><div class="ans-i"><img src="/images/illustrations/python-pendu-5-victoire-defaite.webp" alt="Hangman in Python (5/6): winning, losing and polish" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
-The [loop](/en/python-hangman-4-game-loop/) works. You can **polish** the player experience and add small **statistics** so the game feels more satisfying.
+With the [main loop](/en/python-hangman-4-game-loop/) working, polish end messages and **session stats** (<code>parties</code>, <code>gagnees</code>).
 
 ![Sample output in a Python terminal](/images/blog/lot15/pendu-console-exemple.png)
 
@@ -166,16 +167,18 @@ if __name__ == "__main__":
 ```
 
 <section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Key takeaways</h2>
-<p class="gt-section-intro">Three checkpoints for this lesson.</p>
-<div class="gt-points__grid">
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Chapter goal</h3><p class="gt-point__text">Run the downloadable script at the bottom before refactoring your copy.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Test early</h3><p class="gt-point__text">Execute after each section and compare terminal output.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Series order</h3><p class="gt-point__text">Keep variable names aligned with the next chapter.</p></div>
-</div>
+<h2 id="gt-points-title" class="gt-h2">Polish checklist</h2>
+<ul>
+<li><strong>Loss only:</strong> <code>print(f"The word was: {secret}")</code> inside the loss branch.</li>
+<li><strong>Stats dict:</strong> bump <code>parties</code> at game start, <code>gagnees</code> on win.</li>
+<li><strong>Themes:</strong> pass different paths to <code>charger_mots</code> from a numeric menu.</li>
+<li><strong>Next:</strong> <a href="/en/python-hangman-6-complete/">chapter 6 — file layout</a>.</li>
+</ul>
 </section>
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Chapter done</strong> when the script runs cleanly — open the next link in the series.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><p>Play three rounds with stats printing at quit—then assemble modules in <a href="/en/python-hangman-6-complete/">part 6</a> without renaming <code>jouer_une_partie</code>.</p></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
-<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">When should you reveal the secret word?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Only on a loss. Showing it during the game removes the tension the player is working through.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">How do you avoid dividing by zero in the win percentage?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Guard the division. If parties is 0, report 0.0 instead of dividing gagnees by parties.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">FAQ 3</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Only on a loss. Showing it during the game removes the tension the player is working through.</p></div></details></div></section>
+<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">When should you reveal the secret word?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Only on a loss. Showing it during the game removes the tension the player is working through.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">How do you avoid dividing by zero in the win percentage?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Guard the division. If parties is 0, report 0.0 instead of dividing gagnees by parties.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Play-again input?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Accept <code>y</code>, <code>yes</code>, <code>o</code>, and <code>oui</code> as in the chapter script—document the tuple so testers know what works.</p></div></details></div></section>
 
 
 

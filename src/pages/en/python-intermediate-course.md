@@ -3,6 +3,7 @@ layout: ../../layouts/EnPost.astro
 title: "Intermediate Python: six lessons"
 description: "Modules, virtual environments, pathlib, classes, pytest and regular expressions—six lessons after the beginner path, before large CLI projects."
 updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 heroImage: "/images/illustrations/python-inter-modules-imports.webp"
 faqSchema:
   - question: "Do I need the beginner lessons first?"
@@ -36,7 +37,7 @@ Project: [planner CLI](/en/python-planner-course/). After this, [advanced Python
 
 **Modules** stop copy-paste across homework files. **venv** keeps school laptops from polluting system Python. **pathlib** is the style used in every project course on this site. **Classes** model real tasks (events, journal entries) without dict soup. **pytest** catches regressions when teachers ask for “one change, nothing else breaks”. **Regex** parses log lines in the advanced journal project.
 
-Skipping venv because “it worked without” stores up pain when `pip install` conflicts with a preinstalled library on Windows.
+Skip lesson 2 (<code>venv</code>) only if you enjoy debugging `pip` conflicts on shared school laptops.
 
 ## Study rhythm
 
