@@ -4,7 +4,7 @@ shareDescription: "Tale-Bot Matatalab : robot éducatif pour enfants, découvert
 title: "Déballage Tale-Bot Pro Matatalab : photos et premiers pas"
 description: "Déballage du Tale-Bot Pro Matatalab : ce que contient la boîte, les premiers pas avec l’enfant, et les activités possibles dès 4 ans, sans notice compliquée."
 pubDate: "2023-05-01"
-updatedDate: "2026-11-03"
+updatedDate: "2026-12-19"
 heroImage: "../../assets/tale-bot/tale-bot-pro-hero.webp"
 categories:
   - "Matatalab"

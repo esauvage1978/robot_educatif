@@ -3,7 +3,7 @@ title: "Programme mBot : faire clignoter les LED (mBlock)"
 description: "Trois activités mBlock sur les LED RGB du mBot : clignotement rouge, cycle RVB et fondu avec variables. Mode Upload, vérifications et dépannage."
 pubDate: "2020-04-18"
 heroImage: "../../assets/lot1/mbot-premier-hero.webp"
-updatedDate: "2026-10-31"
+updatedDate: "2026-12-19"
 amazonPreset: mbot
 categories:
   - "Activité"
@@ -38,8 +38,6 @@ faqSchema:
 </div>
 <figure class="gt-answer__media"><img src="/images/lot1/mbot-premier-hero.webp" alt="activite mbot faire clignoter les leds" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
-
-> **Réponse directe (octobre 2026)** — Dans **mBlock 5** (logiciel Makeblock en blocs, proche de **Scratch**), empilez un **démarrage**, une **boucle**, des blocs **LED RGB** et **attendre** pour alterner les couleurs sur le **mBot classique** ; **téléversez** en mode **Upload** si le robot doit clignoter **sans câble USB**.
 
 Le [robot éducatif mBot (Makeblock)](/mbot-mon-premier-robot-educatif/) possède **deux LED RGB** sur la carte **mCore** — la **carte électronique principale** du robot, qui héberge le microcontrôleur, l’alimentation et les connecteurs moteurs/capteurs. Chaque LED est une **diode** (**DEL** : composant qui émet de la lumière) capable de mélanger **rouge, vert et bleu** (système **RGB** : *Red, Green, Blue*). Cette séance propose **trois programmes courts** : clignotement rouge alterné, cycle rouge / vert / bleu, puis **fondu progressif** avec une **variable** (valeur mémorisée dans le programme). Idéal après [mon premier programme mBot](/mon-premier-programme-mbot/) ou en complément des [idées de projets en une heure](/idees-projets-mbot-rapides-une-heure/).
 
