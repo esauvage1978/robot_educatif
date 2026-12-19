@@ -2,7 +2,7 @@
 layout: ../../../layouts/EsPost.astro
 title: "10 proyectos ESP32 para domótica con ESPHome y Home Assistant"
 description: "Proyectos ESP32 + ESPHome: sensores, relés, LED, estación meteo, voz local y pantalla e-paper. Del principiante al avanzado, con enlaces a tutoriales."
-updated: "3 de diciembre de 2026"
+updated: "19 de diciembre de 2026"
 shareTitle: "10 proyectos ESP32 domótica"
 shareDescription: "Hub de proyectos ESP32 con ESPHome: por dificultad y enlaces a guías paso a paso."
 faqSchema:
@@ -14,6 +14,8 @@ faqSchema:
     answer: "Desde unos 10 € por placa; comprueba precio del día en la tienda."
 heroImage: "/images/illustrations/projets-esp32-domotique.webp"
 ---
+
+> **Respuesta rápida (diciembre 2026)** — Empiece por **temperatura (BME280 o DHT22)**: pocas piezas, 1–2 h, entidad visible en Home Assistant. Después **botón de emergencia** o **presencia mmWave (LD2410)**. Placa recomendada: [qué ESP32 elegir](/es/domotica/que-placa-esp32-domotica/). Flasheo: [ESP32 + ESPHome](/es/domotica/flashear-esp32-esphome/).
 
 <nav class="breadcrumb" aria-label="Miga de pan"><a href="/es/domotica/">Domótica</a> · Proyectos ESP32</nav>
 
@@ -195,13 +197,10 @@ Recursos: [esphome.io](https://esphome.io), [community.home-assistant.io](https:
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Puntos clave</h2>
-<p class="gt-section-intro">Tres ideas clave para este capítulo.</p>
+<p class="gt-section-intro">Tres reglas antes del primer relé o trabajo en 230 V.</p>
 <div class="gt-points__grid">
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Alimentation USB</h3><p class="gt-point__text">Prototype sur 5 V USB avant tout travail sur le 230 V.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">YAML ESPHome</h3><p class="gt-point__text">Peu de C : configuration et flashing ESPHome.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Un projet à la fois</h3><p class="gt-point__text">Un nœud stable avant d’en empiler dix sur le Wi-Fi.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">USB 5 V primero</h3><p class="gt-point__text">Pruebe sensores con alimentación USB; 230 V solo con electricista (Shelly u otro módulo homologado detrás del interruptor).</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">YAML, no C</h3><p class="gt-point__text">ESPHome se configura en YAML; guía de flasheo en <a href="/es/domotica/flashear-esp32-esphome/">ESP32 + ESPHome</a>.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Un nodo estable</h3><p class="gt-point__text">Valide temperatura en Home Assistant antes de añadir un segundo ESP32 en la misma red Wi-Fi.</p></div>
 </div>
 </section>
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Capítulo listo</strong> cuando el script corre sin error — abra el enlace del capítulo siguiente.</p></div></article></div></section>
-<section class="gt-faq" aria-labelledby="gt-faq-title">
-<h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2>
-<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Requisitos?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Python 3.10+ y los capítulos previos enlazados arriba.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Cuánto tiempo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>30–45 minutos para leer y probar el script.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Siguiente paso?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Siga el enlace al capítulo siguiente al final.</p></div></details></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Orden recomendado:</strong> sensor de temperatura → botón o mmWave → relé. Para sensores a pilas, compare <a href="/es/domotica/protocolos-domotica-zigbee-wifi-thread-matter/">Zigbee frente a Wi-Fi</a> y <a href="/es/shelly-gen4-que-modulo-elegir/">Shelly Gen4</a> si no quiere soldar.</p></div></article></div></section>
 
