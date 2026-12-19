@@ -3,7 +3,31 @@ layout: ../../layouts/EsPost.astro
 title: "Kit Raspberry Pi 3: puesta en marcha e instalación del sistema"
 description: "Raspberry Pi 3 Model B: hardware con micro-USB, Imager, Raspberry Pi OS de 32 bits, Wi‑Fi, SSH y solución de problemas. Tutorial para principiantes."
 updated: "31 de octubre de 2026"
+faqSchema:
+  - question: "¿Para quién es este tutorial?"
+    answer: "Para quienes siguen Kit Raspberry Pi 3: puesta en marcha e instalación del sistema paso a paso en Robot Éducatif."
+  - question: "¿Instalar todo de golpe?"
+    answer: "No: valide cada paso antes de continuar."
+  - question: "¿Dónde pedir ayuda?"
+    answer: "Revise los tutoriales enlazados o use el formulario al final."
+heroImage: "/images/blog-thumbnails/raspberry-pi-3-vs-4-vs-5-comparatif-2026.webp"
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p><strong>Kit Raspberry Pi 3: puesta en marcha e instalación del sistema</strong> — Raspberry Pi 3 Model B: hardware con micro-USB, Imager, Raspberry Pi OS de 32 bits, Wi‑Fi, SSH y solución de problemas. Tutorial para principiantes.</p>
+</div><div class="ans-i"><img src="/images/blog-thumbnails/raspberry-pi-3-vs-4-vs-5-comparatif-2026.webp" alt="Kit Raspberry Pi 3: puesta en marcha e instalación del sistema" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Puntos a comprobar antes de seguir</h2>
+<ul>
+<li>Lea los requisitos del tutorial</li>
+<li>Pruebe una versión mínima antes del proyecto completo</li>
+<li>Guarde una copia de sus archivos</li>
+</ul>
+</section>
+
 
 Algunos enlaces de esta página son de afiliados. Si compras a través de ellos, podemos recibir una comisión sin coste adicional. Comprueba el precio del día en la ficha de la tienda.
 
@@ -182,3 +206,20 @@ Depende del vendedor. Lo imprescindible es la placa, una fuente **5 V / 2,5 A mi
 ### ¿Qué hacer con una Raspberry Pi 3?
 
 Aprender a programar (Python), proyectos **GPIO** (LED, botón, sensor), domótica ligera o un pequeño servidor web, NAS o VPN doméstica. Para multimedia 4K o un escritorio muy fluido, una Pi 4 o Pi 5 es más cómoda.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Siga los pasos en orden, pruebe cada cambio y use los enlaces de abajo para continuar.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Para quién es este tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Para quienes siguen Kit Raspberry Pi 3: puesta en marcha e instalación del sistema paso a paso en Robot Éducatif.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Instalar todo de golpe?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No: valide cada paso antes de continuar.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Dónde pedir ayuda?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Revise los tutoriales enlazados o use el formulario al final.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Preguntas frecuentes</h2>
+<div class="ac-grid">
+<a href="/es/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a>
+<a href="/es/domotica/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Domótica</h3></a>
+<a href="/es/marca-makeblock/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Makeblock</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Siga el tema</h3><p>Tutoriales de robótica educativa, Python y domótica en Robot Éducatif.</p></aside>
+

@@ -8,11 +8,29 @@ faqSchema:
     answer: "re.search scans the whole string and returns the first match. re.match only tests the start of the string. If the text you want can appear anywhere, use search. If the string must begin with the pattern, use match, or fullmatch when the entire string must match."
   - question: "Why do regex patterns use raw strings?"
     answer: "A raw string such as r\"\\d+\" stops Python from treating backslashes as its own escapes before the re engine sees them. That keeps digit classes, word characters, and literal dots easier to read than a doubled backslash."
+heroImage: "/images/illustrations/python-environnement-developpement.webp"
 ---
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/programmation/python-intermediaire/">Intermediate Python</a> · Lesson 6 — regular expressions</nav>
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p><strong>Python intermediate: regular expressions (the re module)</strong> — Python re: search, match, findall, groups, and sub. Raw strings, when a regex is the wrong tool, official docs, and 20 exercises.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-environnement-developpement.webp" alt="Python intermediate: regular expressions (the re module)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Things to check before you continue</h2>
+<ul>
+<li>Read the prerequisites for this lesson</li>
+<li>Try a minimal version before the full project</li>
+<li>Keep a backup copy of your files</li>
+</ul>
+</section>
 
 > **Direct answer (November 2026)** — Use the **`re`** module with **raw strings** (`r"..."`) to search (`search`), anchor at the start (`match`), list matches (`findall`), or replace (`sub`). Keep patterns **simple**, and write the intent in a comment.
 
@@ -297,3 +315,20 @@ Back to the [intermediate Python hub](/programmation/python-intermediaire/) · [
 Python text-processing books:
 
 Check today's price on Amazon
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Follow the steps in order, test each change, then use the links below to continue without skipping prerequisites.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Who is this tutorial for?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Beginners and improvers working through Python intermediate: regular expressions (the re module) step by step on Robot Éducatif.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Install everything at once?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — validate each step before moving on.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where to get help?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Read the linked lessons below or use the question form at the end of the article.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Frequently asked questions</h2>
+<div class="ac-grid">
+<a href="/en/python-course/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Python course</h3></a>
+<a href="/en/python-variables-and-print/"><img src="/images/blog-thumbnails/python-variables-affichage.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Variables and print</h3></a>
+<a href="/en/python-errors-and-debugging/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Errors and debugging</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Stay on topic</h3><p>Educational robotics, Python and smart-home guides on Robot Éducatif.</p></aside>
+
