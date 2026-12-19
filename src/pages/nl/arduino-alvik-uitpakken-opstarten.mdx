@@ -7,6 +7,13 @@ updated: "17 december 2026"
 shareTitle: "Arduino Alvik: uitpakken, chassis-rondleiding en opstarten"
 shareDescription: "Doos openen, capacitieve knoppen (pieptonen en LEDs), geïntegreerde batterij en Qwiic/Grove-poorten: ons deel 1 in echte foto's."
 heroImage: "/images/blog/arduino-alvik/arduino-alvik-dessus-usb-c-tactile.webp"
+faqSchema:
+  - question: "Is assembly required?"
+    answer: "Not for the base robot — chassis, battery and sensors ship assembled."
+  - question: "Can we start without a PC?"
+    answer: "Yes — the touch pad records a short sequence before the IDE."
+  - question: "Which board inside?"
+    answer: "An Arduino Nano ESP32 (u-blox NORA-W106 module)."
 ---
 
 import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
@@ -36,6 +43,36 @@ export const Fig = ({ n, alt, cap }) => (
 
 <AffiliateDisclosure variant="compact" locale="nl" />
 
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Het antwoord in 30 seconden</h2>
+<p>De Arduino Alvik is een rijklaar leerplatform met Nano ESP32, oplaadbare 18650 en touchpad voor korte sequenties zonder scherm — ideaal voor middelbare scholieren vóór diepere code.</p>
+</div><div class="ans-i"><img src="/images/blog/arduino-alvik/arduino-alvik-dessus-usb-c-tactile.webp" alt="Alvik" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Wat te controleren vóór aankoop</h2>
+<p class="gt-section-intro">Vóór u bestelt of de kit uit deze test aansluit, voorkomen deze drie checks verrassingen.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Age and level</h3><p class="gt-point__text">Middle school+; plan MicroPython or Arduino IDE next.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Battery</h3><p class="gt-point__text">Charge the 18650 under the hatch or stay on USB-C.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Expansion</h3><p class="gt-point__text">Qwiic, Grove, servos and LEGO Technic holes.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Het geteste product in het kort</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Arduino</b></div>
+<div><h3 class="pname">Alvik</h3></div>
+<div class="cmp-body">
+<a href="/go/az-nl-a9ac42ec93/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/blog/arduino-alvik/arduino-alvik-dessus-usb-c-tactile.webp" alt="Alvik" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Ready out of the box</li><li>Battery and touch pad built in</li><li>ToF and line sensors</li></ul><p><strong>−</strong></p><ul><li>Premium price</li><li>Software ramp ahead</li><li>Not a build kit</li></ul><p><strong>Principal défaut :</strong> Cost stays well above a DIY Arduino car kit.</p></div>
+</div>
+<div class="cmp-foot"><span class="when">Gecontroleerd op 17 december 2026</span><a class="cta v" href="/go/az-nl-a9ac42ec93/" rel="sponsored nofollow noopener" target="_blank">Bekijk op Amazon</a> </div>
+</article></div></div>
+</section>
 *Ook beschikbaar in het [Frans](/deballage-arduino-alvik-mise-en-route/), [Engels](/en/arduino-alvik-unboxing-setup/), [Duits](/de/arduino-alvik-auspacken-einrichtung/), [Italiaans](/it/unboxing-arduino-alvik-messa-in-servizio/) en [Spaans](/es/unboxing-arduino-alvik-puesta-en-marcha/).*
 
 > **Direct antwoord** — De **Arduino Alvik** (ref. **AKX00066**) is een kant-en-klaar rijdende educatieve robot rond een **Arduino Nano ESP32** (module **u-blox NORA-W106**). Bij het openen oogt de afwerking verzorgd; een **oplaadbare 18650** zit ingebouwd; en de **capacitieve toetsen** bovenop maken een eerste test **zonder scherm** mogelijk (pieptonen, rode LEDs, daarna een opgeslagen bewegingsreeks). Dit artikel is **deel 1** (uitpakken, eigenaarsrondleiding, opstarten). Een **vervolgartikel** behandelt MicroPython, de Arduino IDE, geavanceerde sensoren en projectideeën.
@@ -58,14 +95,6 @@ De **Arduino Alvik** is Arduinos officiële programmeerbare robot voor onderwijs
     'Veel sensoren plus Qwiic, Grove, servo en LEGO Technic',
   ]}
 />
-
-<section class="gt-answer">
-<div class="gt-answer__body">
-<h2 id="het-antwoord-in-30-seconden">Het antwoord in 30 seconden</h2>
-<p>De doos oogt netjes; de oranje kaart « START WITH THE LINK — arduino.cc/alvik » stuurt u meteen naar de officiële documentatie. De binnenverpakking zet de Nano ESP32 in de kijker. De **18650** bereikt u via een **geschroefde klep** onder het chassis (**zwarte lip**): **laad eerst op** of blijf op **USB-C** voor eerste tests. Bovenop volstaat het touchpad (richtingskruis, middentoets, vinkje en kruis) om een korte reeks op te nemen: elke pijl piept en knippert met een rode LED; de middentoets voert de routine uit (vooruit ×2, draaien rechts, draaien links, achteruit).</p>
-</div>
-<figure class="gt-answer__media"><img src="/images/blog/arduino-alvik/arduino-alvik-dessus-usb-c-tactile.webp" alt="Arduino Alvik aangesloten via USB-C, LEDs van de Nano ESP32 en capacitief touchpad bovenop" width="1200" height="900" /></figure>
-</section>
 
 ## Doos openen: premium gevoel bij de eerste blik
 
@@ -149,5 +178,29 @@ In een **volgend artikel** gaan we verder met **MicroPython**, de **Arduino IDE*
 - [Arduino C: sketch-structuur en Serial](/en/arduino-c-sketch-structure-serial/) (Engels) — basis vóór u de Alvik aan de IDE koppelt.
 - [OSOYOO Sport Car V1.0-unboxing](/en/osoyoo-sport-car-v1-unboxing/) (Engels) — andere Arduino-instap met montage.
 - [Beste programmeerbare robot voor kinderen](/nl/beste-programmeerbare-robot-voor-kinderen/) — kiezen op leeftijd.
+
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Onze conclusie</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Part 1 delivers premium packaging and a tactile wow moment; full value comes with MicroPython and sensors in part 2.</p></div></article></div>
+</section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Veelgestelde vragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Is assembly required?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Not for the base robot — chassis, battery and sensors ship assembled.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Can we start without a PC?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Yes — the touch pad records a short sequence before the IDE.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Which board inside?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>An Arduino Nano ESP32 (u-blox NORA-W106 module).</p></div>
+</details>
+</div>
+</section>
+
 
 <p style={{ fontSize: "0.9rem", opacity: 0.85 }}>Test en foto's: 17 december 2026. Officiële documentatie: <a href="https://www.arduino.cc/alvik">arduino.cc/alvik</a> · Productpagina: <a href="https://store.arduino.cc/products/alvik">store.arduino.cc/products/alvik</a>.</p>

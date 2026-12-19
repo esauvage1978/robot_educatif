@@ -3,10 +3,46 @@ layout: ../../../layouts/DePost.astro
 title: "ElectroHobby.es-Kit ausgepackt: 2 ESP32-DevKit, ESP32-C3 Super Mini und Sensoren (Geschenk der Marke)"
 description: "Unboxing des von ElectroHobby.es geschenkten Kits: 2 ESP32-DevKit WROOM-32 USB-C, ESP32-C3 Super Mini, Relais, Sensoren und Jumper-Kabel sowie die geplanten ESP32-Projekte."
 updated: "20. November 2026"
+faqSchema:
+  - question: "How many ESP32 boards?"
+    answer: "Two WROOM USB-C plus one C3 Super Mini in our parcel."
+  - question: "Where to buy?"
+    answer: "ElectroHobby.es store (direct link, not Amazon)."
+  - question: "Home Assistant friendly?"
+    answer: "Yes via ESPHome or Arduino firmware depending on project."
 ---
 
 <nav class="breadcrumb" aria-label="Brotkrumen"><a href="/de/smart-home/">Smart Home</a> · ElectroHobby ausgepackt</nav>
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p>The ElectroHobby ESP32 parcel bundles two USB-C WROOM DevKits, a C3 Super Mini, relays, sensors and Dupont leads — a solid start for ESPHome, sent by the shop for this unboxing.</p>
+</div><div class="ans-i"><img src="/images/domotique/electrohobby-unboxing/14-colis-ouvert-cartes-electrohobby.webp" alt="ESP32 kit" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Worauf Sie vor dem Kauf achten sollten</h2>
+<p class="gt-section-intro">Bevor Sie bestellen oder das hier getestete Kit verkabeln, vermeiden diese drei Checks böse Überraschungen.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Hardware</h3><p class="gt-point__text">Plan a breadboard or C3 extension for tidy wiring.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">ESPHome</h3><p class="gt-point__text">C3 and WROOM boards suit first nodes.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Purchase</h3><p class="gt-point__text">No Amazon listing — order at electrohobby.es.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Das getestete Produkt im Überblick</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>ElectroHobby</b></div>
+<div><h3 class="pname">ESP32 kit</h3></div>
+<div class="cmp-body">
+<a href="https://www.electrohobby.es/" rel="noopener" target="_blank"><img src="/images/domotique/electrohobby-unboxing/14-colis-ouvert-cartes-electrohobby.webp" alt="ESP32 kit" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Mixed ESP32 boards</li><li>I2C sensors and relay</li><li>EU shipping</li></ul><p><strong>−</strong></p><ul><li>No single build guide</li><li>Docs on product pages</li><li>No Amazon shortcut</li></ul><p><strong>Principal défaut :</strong> You pick the first project yourself — no one bundled tutorial.</p></div>
+</div>
+<div class="cmp-foot"><span class="when">Stand December 2026</span><a class="cta v" href="https://www.electrohobby.es/" rel="noopener" target="_blank">Offizielle Website</a> </div>
+</article></div></div>
+</section>
 > **Kurzantwort** — Am 19. November 2026 haben wir ein Paket erhalten, das **von ElectroHobby.es geschenkt** wurde, einem Shop für Bildungselektronik in Murcia (Spanien). Dieser Text ist ein **Unboxing**: er beschreibt den tatsächlichen Inhalt und die Projekte, die wir auf robot-educatif.info dazu planen. **Es wurde noch nichts getestet**, deshalb gibt es hier keine Messwerte und kein Testurteil.
 
 Amazon-Links sind **Partnerlinks** (`/go/`): sie können eine Provision ohne Aufpreis auslösen. Der Link zu ElectroHobby.es ist ein **direkter, nicht affiliierter** Link.
@@ -184,3 +220,26 @@ Nein. Die **ESP32**-Boards in diesem Kit (die beiden DevKit WROOM-32 und der ESP
 Ja. Bei einem typischen **ESP32-DevKit** ist der Pin **VIN** (häufig auch mit **5 V** beschriftet) der Versorgungseingang: Sie können dort eine geregelte **5-V**-Spannung einspeisen (zum Beispiel von einem USB-Netzteil oder einem Regler), die Masse kommt an **GND**. Es ist derselbe Pin, den Sie nutzen, wenn das Board bereits per USB versorgt wird, um dem Relaismodul 5 V bereitzustellen.
 
 Legen Sie **kein** 5 V an den **3,3-V**-Pin (dieser Pin ist ein geregelter Ausgang, kein 5-V-Eingang). Vermeiden Sie außerdem, USB-Versorgung und eine weitere 5-V-Quelle an VIN unbedacht zu kombinieren. Diesen Anschluss haben wir an unserem Kit noch nicht ausprobiert: er wird bei den kommenden Aufbauten bestätigt.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Clear unboxing to feed an ESP32/ESPHome series; value comes from the projects you wire next.</p></div></article></div>
+</section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">How many ESP32 boards?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Two WROOM USB-C plus one C3 Super Mini in our parcel.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Where to buy?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>ElectroHobby.es store (direct link, not Amazon).</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Home Assistant friendly?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Yes via ESPHome or Arduino firmware depending on project.</p></div>
+</details>
+</div>
+</section>
+

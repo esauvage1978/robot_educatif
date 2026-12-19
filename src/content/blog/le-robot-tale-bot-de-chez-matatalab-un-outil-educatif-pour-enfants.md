@@ -20,10 +20,46 @@ relatedLinks:
     href: "/quel-robot-acheter-enfant-5-ans-guide-achat/"
   - title: "La marque Matatalab"
     href: "/marque-matatalab/"
+faqSchema:
+  - question: "À partir de quel âge ?"
+    answer: "Dès 4 ans avec aide ; 5–7 ans en autonomie progressive."
+  - question: "Faut-il une tablette ?"
+    answer: "Non : programmation sur le robot ; l'app est optionnelle."
+  - question: "Comment passer en français ?"
+    answer: "Grille langue sous le châssis : position FR et pas 10 ou 15 cm."
 ---
 
 Le **Tale-Bot Pro** de [Matatalab](/marque-matatalab/) est un petit robot à roues que l’enfant commande avec des **boutons** et des **cartes**, sans tablette et sans ordinateur. Il sert à enchaîner des ordres simples (avancer, tourner, danser) et à suivre des histoires posées sur une grille.
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Le Tale-Bot Pro (robot éducatif sans écran, commandes sur le robot) se programme par cartes et boutons ; idéal dès 4–5 ans avec un adulte pour la langue. Après le déballage : charger, choisir le français sur la grille, puis enchaîner avancer / reculer / danser. Hub marque : [Matatalab](/marque-matatalab/).</p>
+</div><div class="ans-i"><img src="/images/blog-thumbnails/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab.webp" alt="Tale-Bot Pro" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant d'acheter</h2>
+<p class="gt-section-intro">Avant de commander ou de brancher le kit testé ici, ces trois contrôles évitent les mauvaises surprises.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Âge</h3><p class="gt-point__text">4–7 ans avec accompagnement ; pas de tablette obligatoire.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Langue</h3><p class="gt-point__text">Choisir FR sur la grille sous le robot.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Accessoires</h3><p class="gt-point__text">Les déguisements sont fragiles — manipuler avec soin.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Le produit testé en un coup d'œil</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Matatalab</b></div>
+<div><h3 class="pname">Tale-Bot Pro</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-27156032d5/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/blog-thumbnails/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab.webp" alt="Tale-Bot Pro" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Sans écran</li><li>Voix et histoires</li><li>Prêt après charge</li></ul><p><strong>−</strong></p><ul><li>Déguisements fragiles</li><li>App Android absente</li><li>Prix variable</li></ul><p><strong>Principal défaut :</strong> Les accessoires costume s'usent vite avec un usage intensif.</p></div>
+</div>
+<div class="cmp-foot"><span class="when">Relevé le 3 novembre 2026</span><a class="cta v" href="/go/az-fr-27156032d5/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a> </div>
+</article></div></div>
+</section>
 ## À quel âge
 
 La fiche Amazon.fr relevée le **10 novembre 2026** titre le produit pour les **3 à 5 ans** (ASIN **B0CZ6R182M**). Ce n’est pas la même chose qu’une programmation autonome.
@@ -82,3 +118,26 @@ Ce n’est pas le prix de demain. Le bouton ouvre la même fiche pour voir le mo
 **Le prix de 121,99 € est-il celui d’aujourd’hui ?** C’est le montant du relevé Amazon.fr du 10 novembre 2026 à 06:14. Le bouton ouvre la fiche pour le prix du moment.
 
 Le Tale-Bot Pro convient pour un premier robot sans écran, entre 4 et 5 ans, avec un adulte pour la langue et les premières séquences. Il ne remplace pas un robot à capteurs dès que l’enfant veut programmer sur un ordinateur.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Un excellent premier robot narratif pour la petite enfance si l'adulte accepte de configurer la langue et la charge.</p></div></article></div>
+</section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">À partir de quel âge ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Dès 4 ans avec aide ; 5–7 ans en autonomie progressive.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Faut-il une tablette ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Non : programmation sur le robot ; l'app est optionnelle.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Comment passer en français ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Grille langue sous le châssis : position FR et pas 10 ou 15 cm.</p></div>
+</details>
+</div>
+</section>
+
