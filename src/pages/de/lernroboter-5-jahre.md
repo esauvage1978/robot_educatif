@@ -13,7 +13,7 @@ faqSchema:
     answer: "Meist nicht. AA- oder AAA-Packs vor dem Auspacken bereitlegen."
 ---
 
-Einige Links sind Partnerlinks. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision, ohne Mehrkosten für Sie. Preise unten stammen aus einem datierten Amazon-Releve — bitte Tagespreis, Kit-Name und Lieferung auf der Shop-Seite prüfen.
+Einige Links sind Partnerlinks. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision, ohne Mehrkosten für Sie. Preise unten stammen aus einer datierten Amazon-Abfrage — Tagespreis, Kit-Name und Lieferung auf der Shop-Seite prüfen.
 
 <section class="gt-answer">
 <div class="gt-answer__body">

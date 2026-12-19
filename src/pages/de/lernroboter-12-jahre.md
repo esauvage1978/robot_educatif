@@ -15,7 +15,7 @@ faqSchema:
     answer: "Eines von beiden. Zwei Plattformen bedeuten zwei Einrichtungen und einen Roboter, der nicht fertig wird."
 ---
 
-Einige Links sind Partnerlinks. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision, ohne Mehrkosten für Sie. Preise unten stammen aus einem datierten Amazon-Releve — bitte Tagespreis, Kit-Name und Lieferung auf Amazon.de prüfen.
+Einige Links sind Partnerlinks. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision, ohne Mehrkosten für Sie. Preise unten stammen aus einer datierten Amazon-Abfrage — Tagespreis, Kit-Name und Lieferung auf Amazon.de prüfen.
 
 <section class="gt-answer">
 <div class="gt-answer__body">

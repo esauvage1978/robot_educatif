@@ -149,17 +149,15 @@ Navigation = Orientierung; **Hindernisse** = Kabel, Socken. Einstiegsmodelle oft
 
 Präzise Karte ermöglicht „nur Küche“ statt „alles“. Hängt von Marke und Integration ab: [Saugroboter in HA](/de/smart-home/saugroboter-home-assistant/). Matter/Thread: [Protokolle 2027](/de/smart-home/matter-thread-zigbee-wifi-protokoll-wahl-2027/).
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p>Wählen Sie zuerst die Kartierung, dann Station und Home-Assistant-Tauglichkeit. Günstiges LiDAR vermeidet Zufallsfahrten—messen Sie Türschwellen und Möbelhöhe vor dem Kauf.</p>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Reicht Gyro für 80 m²?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Oft unscharfe Karten — LiDAR lohnt ab mittlerer Wohnung.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">LiDAR + HA ohne Cloud?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Bei Roborock und ausgewählten Modellen laut Integration — vor Kauf Doku lesen.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Kamera-Navi im dunklen Flur?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Gyro-Budgetbots brauchen Licht; LiDAR oder beleuchteter Gang stabiler.</p></div></details>
 </section>
 
-## FAQ
-
-**Reicht Gyro für 80 m²?** Oft unscharf — LiDAR lohnt sich ab mittlerer Wohnung.
-
-**LiDAR + HA ohne Cloud?** Möglich bei unterstützten Modellen (Roborock, Dreame, Vacuum …) — Integration vor Kauf prüfen.
-
-**Kamera-Navi in dunklen Fluren?** Rein gyro-basierte oder zufällige Bots brauchen Licht; LiDAR oder vSLAM mit Beleuchtung im Gang sind stabiler.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Kartierung vor Station:</strong> LiDAR unter 250 € schlägt Gyro, wenn Räume und HA-Automationen sauber getrennt werden sollen — Türschwellen und Möbelhöhe vor Bestellung messen.</p></div></article></div>
+</section>
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)

@@ -164,7 +164,7 @@ Weitere Saugroboter [bei Amazon.de suchen](/go/az-de-c2e6c306b6/) (Werbelink).
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p><strong>Roborock Q7 M5</strong> bei LiDAR, App und offiziellem Home Assistant. Dreame oder Xiaomi nur nach Prüfung von Integration und SKU.</p>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Unter 200 €: <strong>Roborock Q7 M5</strong> wenn LiDAR, App und offizielle HA-Integration zählen — Dreame/Xiaomi nur nach SKU- und Integrationscheck.</p></div></article></div>
 </section>
 
 <section class="gt-faq">

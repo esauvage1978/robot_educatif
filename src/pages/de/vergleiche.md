@@ -91,7 +91,7 @@ Neu bei Robotern? Zuerst <a href="/de/bester-programmierbarer-roboter-fuer-kinde
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p>Bleiben Sie auf diesem Hub, um <em>welchen</em> Vergleich Sie öffnen; im verlinkten Artikel stehen Tabelle und datierte /go/ Links. Bei gleichen Daten wählen Sie das Kit, das Ihr Kind am gleichen Wochenende auspackt.</p>
+<p>Hub nur zur Auswahl des <em>richtigen</em> Vergleichs — Tabelle und datierte <code>/go/</code>-Preise stehen im verlinkten Artikel. Bei gleichem Alter und Budget: Kit, das ohne Zusatzteile am Wochenende lauffähig ist.</p>
 </section>
 
 <section class="gt-faq">

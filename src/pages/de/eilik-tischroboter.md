@@ -8,8 +8,8 @@ updated: "12. November 2026"
 
 <section class="gt-answer">
 <div class="gt-answer__body">
-<h2 id="cat-answer">The answer in 30 seconds</h2>
-<p><strong>Eilik</strong> is a <strong>desktop companion</strong> for touch reactions and short workshops — not a programmable robotics kit.</p>
+<h2 id="cat-answer">Die Antwort in 30 Sekunden</h2>
+<p><strong>Eilik</strong> ist ein <strong>Tischbegleiter</strong> für Berührung, kurze Reaktionen und Workshop-Stationen — kein programmierbarer Robotik-Bausatz und kein Ersatz für mBlock oder Scratch.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/illustrations/robot-educatif-eilik-compagnon.webp" alt="" width="1200" height="800" loading="lazy" decoding="async" /></figure>
 </section>
@@ -51,13 +51,15 @@ Offenes Programmieren, einen Parcours, den die Schüler entwerfen, oder ein Halb
 **Unterschied zu einem Schulroboter?** Eilik legt das Gewicht auf eine Figur und fertige Reaktionen. Ein Unterrichtsroboter legt es darauf, das Verhalten selbst zu schreiben. Beides kann im selben Jahr stehen. Es ist nicht dieselbe Aufgabe.
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
-<p>See the guides linked above for your next step.</p>
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Eilik eignet sich als <strong>Einstieg in 15–20 Minuten</strong>, um Eingabe, Ausgabe und Regeln zu benennen — danach braucht die Gruppe etwas Programmierbares (<a href="/de/erstes-mbot-programm/">mBot</a> oder <a href="/de/scratch-aktivitaet-quadrat/">Scratch</a>). Kaufen Sie ihn nicht als einziges „Robotik-Jahresprojekt“.</p></div></article></div>
 </section>
 
-<section class="gt-faq">
-<h2 id="gt-faq-title">FAQ</h2>
-<details class="gt-fold gt-fold--faq"><summary>Is Eilik a coding robot?</summary><p>No — it is a desktop companion for short reactive sessions.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>What age?</summary><p>Roughly 8–14 as a conversation starter, not a full-year coding course.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Computer required?</summary><p>Often not for play; programming projects use a computer elsewhere.</p></details>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Ist Eilik ein Programmierroboter?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein — vorgegebene Reaktionen, kein offener Code. Für Programmieren: Lernroboter mit mBlock oder Scratch.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Ab welchem Alter?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ungefähr 8–14 als Gesprächsstarter; kein Ersatz für ein Halbjahr Coding-Unterricht.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Computer nötig?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Oft nicht zum Spielen. Jedes Jahr-Projekt mit eigenem Code läuft an anderer Hardware mit IDE.</p></div></details>
+</div>
 </section>

@@ -133,7 +133,7 @@ Fenster **Gerätebibliothek**: **mBot**, **mBot2**, **Ranger**, **CyberPi** …
 
 *Stand 31. Oktober 2026 — Emmanuel Sauvage.*
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Modell vor dem Unterricht prüfen — falsche Palette kostet Zeit.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Vor der ersten Stunde: Reiter <strong>Gerät</strong> → <strong>mBot</strong> → OK — sonst fehlen die orangen Blöcke trotz installiertem mBlock. mBot2 braucht <strong>CyberPi</strong>, nicht mCore.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Nur Scratch-Blöcke?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Geräte → Hinzufügen → mBot → OK.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Kein mBot in der Liste?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>mBlock von mblock.cc aktualisieren.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Tablet?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>mBlock-App nutzen.</p></div></details></div></section>

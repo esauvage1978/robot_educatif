@@ -102,7 +102,7 @@ Sphero kündigt für 2027 einen weiteren großen Bildungsroboter an — Blueprin
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p><strong>Blueprint</strong> lohnt den Blick für Technik-Lehrkräfte mit <strong>Python</strong> und Mechanik-Fokus. Solange der Schulpreis offen bleibt, empfehlen wir den <strong>mBot2</strong> zu 125,43&nbsp;€ (18. Dezember 2026) als erprobten Einstieg.</p>
+<p><strong>Blueprint</strong> für Lehrkräfte mit Modulbau und Sphero-Python; fehlt der Schulpreis, bleibt der <strong>mBot2</strong> (Tagespreis über <a href="/go/az-de-4ea6c3bb28/" rel="sponsored nofollow noopener">Amazon.de</a>) der schnellere Heim-Einstieg mit mBlock.</p>
 </section>
 
 <section class="gt-faq" aria-labelledby="gt-faq-title">

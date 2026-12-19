@@ -5,12 +5,12 @@ description: "Homey Pro bei mir zu Hause: Inhalt der Schachtel, Ethernet-Adapter
 updated: "7. November 2026"
 articleTheme: refonte
 faqSchema:
-  - question: "Do I need the Ethernet adapter?"
-    answer: "Only for wired on the full Homey Pro; Wi‑Fi is enough to start."
-  - question: "Why can Wi‑Fi fail?"
-    answer: "Some routers refused the password until WPA2 mode; rebooting router and hub helped here."
-  - question: "How long for setup?"
-    answer: "Budget about an hour: account, network and first home in the app."
+  - question: "Brauche ich den Ethernet-Adapter?"
+    answer: "Nur für Kabelbetrieb an der großen Homey Pro; WLAN reicht zum Start."
+  - question: "Warum scheitert WLAN manchmal?"
+    answer: "Manche Router akzeptieren das Passwort erst im WPA2-Modus nach Neustart von Router und Hub."
+  - question: "Wie lange dauert die Einrichtung?"
+    answer: "Etwa eine Stunde: Konto, Netzwerk und erstes Haus in der App."
 ---
 
 import ProductBox from '../../../components/ProductBox.astro';
@@ -206,24 +206,25 @@ Der große Homey Pro braucht den extra USB-C-Ethernet-Adapter fürs Kabel. Beim 
 - [Matter, Thread, Zigbee: welches Protokoll 2027](/de/smart-home/matter-thread-zigbee-wifi-protokoll-wahl-2027/)
 
 Zur Rubrik: [Smart Home](/de/smart-home/).
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<div class="rx"><article class="cmp-c v"><div class="feat"><p>Part 1 done: the Homey Pro is running; remember Wi‑Fi vs cable and the official dongle if you want wired.</p></div></article></div>
-</section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
 <div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Do I need the Ethernet adapter?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Only for wired on the full Homey Pro; Wi‑Fi is enough to start.</p></div>
+<summary><span class="gt-fold__label">Ethernet-Adapter nötig?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Nur für Kabel an der großen Pro (HOMEY-ETH-01). WLAN genügt für Teil 1.</p></div>
 </details>
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Why can Wi‑Fi fail?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Some routers refused the password until WPA2 mode; rebooting router and hub helped here.</p></div>
+<summary><span class="gt-fold__label">WLAN-Passwort wird abgelehnt?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Router und Homey neu starten; WPA2/WPA3 prüfen — bei mir half das nach einer Freebox-Meldung.</p></div>
 </details>
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">How long for setup?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Budget about an hour: account, network and first home in the app.</p></div>
+<summary><span class="gt-fold__label">Dauer der Ersteinrichtung?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Rechnen Sie mit etwa einer Stunde inklusive Raumstruktur in der App.</p></div>
 </details>
 </div>
+</section>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Teil 1 erledigt: Homey Pro läuft, Haus und Räume sind in der App angelegt. Kabel wollen Sie später — dann den offiziellen USB-C-Ethernet-Adapter einplanen; nächster Praxisschritt: [Garagentor mit NodOn](/de/smart-home/garagentor-nodon-relais-homey/).</p>
 </section>

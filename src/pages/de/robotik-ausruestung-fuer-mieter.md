@@ -186,6 +186,13 @@ Nach mehr als einem Schulquartal ist der kompakte Kauf oft der kleinere Betrag, 
 
 **Sie wollten eine Werkstatt.** Vertrag und Zimmer sind noch nicht so weit. CyberPi oder ein Arduino-Set auf dem Tisch üben Code und Sensoren, bis eine Wohnung Platz für eine Werkbank hat.
 
+## Quellen
+
+- [BMJ, Wohnraummietrecht – Kleiner Leitfaden](https://www.bmjv.de/SharedDocs/Publikationen/DE/Broschueren/Mietrecht.pdf?__blob=publicationFile&v=14), Abschnitt 2.3.
+- [Makeblock mBot](https://www.makeblock.com/products/buy-mbot), [mBot2](https://www.makeblock.com/products/buy-mbot2), [Codey Rocky](https://www.makeblock.com/products/buy-codey-rocky) und das [mBot-Hilfe-Center](https://support.makeblock.com/hc/en-us/articles/1500004081921-FAQs-on-mBot). Maße des Codey Rocky nach [Plan Lab](https://planlab.eu/en/products/makeblock-codey-rocky) und [Pakronics](https://www.pakronics.com.au/products/codey-rocky-mbp1030024).
+- [ELEGOO Smart Robot Car Kit V4.0](https://www.elegoo.com/products/elegoo-smart-robot-car-kit-v-4-0).
+- Amazon.de-Preise vom 8. November 2026, 18:27 Uhr, für die Modelle der Tabelle. [KIBO-Kurs](https://kinderlabrobotics.com/sign-up-for-the-kibo-home-robotics-course/), Preis auf der Seite von KinderLab.
+
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
 <p>Kaufen Sie nach verfügbarem Platz und Lärm, nicht nach der längsten Feature-Liste. Eine feste Box mit Ladegerät und Schrauben verhindert Ärger beim Auszug; Testläufe am Nachmittag schonen die Nachbarn.</p>
@@ -216,10 +223,3 @@ AA-Zellen kommen heraus. Ein Lithium-Akku folgt dem Datenblatt und reist mit Ihn
 ### Stoppt ein Captive Portal das Programmieren?
 
 Nein, solange Sie per USB programmieren. Das ist der Grundweg des mBot und existiert auch bei mBot2, Codey Rocky und CyberPi. Das WLAN der Wohnung wird später wichtig, für ein verbundenes Projekt, nicht für die erste Bewegung.
-
-## Quellen
-
-- [BMJ, Wohnraummietrecht – Kleiner Leitfaden](https://www.bmjv.de/SharedDocs/Publikationen/DE/Broschueren/Mietrecht.pdf?__blob=publicationFile&v=14), Abschnitt 2.3.
-- [Makeblock mBot](https://www.makeblock.com/products/buy-mbot), [mBot2](https://www.makeblock.com/products/buy-mbot2), [Codey Rocky](https://www.makeblock.com/products/buy-codey-rocky) und das [mBot-Hilfe-Center](https://support.makeblock.com/hc/en-us/articles/1500004081921-FAQs-on-mBot). Maße des Codey Rocky nach [Plan Lab](https://planlab.eu/en/products/makeblock-codey-rocky) und [Pakronics](https://www.pakronics.com.au/products/codey-rocky-mbp1030024).
-- [ELEGOO Smart Robot Car Kit V4.0](https://www.elegoo.com/products/elegoo-smart-robot-car-kit-v-4-0).
-- Amazon.de-Preise vom 8. November 2026, 18:27 Uhr, für die Modelle der Tabelle. [KIBO-Kurs](https://kinderlabrobotics.com/sign-up-for-the-kibo-home-robotics-course/), Preis auf der Seite von KinderLab.

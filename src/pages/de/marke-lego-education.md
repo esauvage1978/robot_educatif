@@ -131,13 +131,13 @@ faqSchema:
 <h2 id="preise-detail">Preise und Verfügbarkeit 2026</h2>
 <p>Seit dem Auslaufen der Direktverkäufe schwanken Händlerpreise stark. Ein Essential-Bundle kann unter dem alten Katalog liegen (Ausverkauf) oder darüber (Knappheit). Prüfen Sie, ob Akku, Ladegerät und Softwarelizenz im Karton sind — bei SPIKE Prime war die Batterie früher manchmal separat. Unsere /go/-Links führen zu Amazon-Suchergebnissen; der konkrete Preis steht erst auf der Produktseite am Tag des Kaufs. Wer nicht an FLL teilnimmt, vergleicht lohnend mit <a href="/de/marke-elegoo/">ELEGOO</a> und <a href="/de/lernroboter-8-jahre/">Lernroboter 8 Jahre</a>.</p>
 
-<h2 id="fazit">Fazit</h2>
+<h2 id="fazit">Unser Fazit (Kurz)</h2>
 <aside class="article-callout" role="note">
 <p><strong>Kurz</strong></p>
 <p><strong>LEGO Education</strong> für Baufans und FLL; bei knappem Budget <a href="/de/marke-makeblock/">Makeblock</a> oder SPIKE-Alternativen.</p>
 </aside>
 
-<h2 id="faq">FAQ LEGO Education</h2>
+<h2 id="faq-lego">Weitere Fragen zu LEGO Education</h2>
 <h3>Was ist LEGO Education für ein Kind?</h3>
 <p>Programmierbare Technic-Sets: SPIKE, WeDo, BricQ.</p>
 <h3>SPIKE Essential oder Prime?</h3>
@@ -160,5 +160,14 @@ faqSchema:
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p>LEGO Education bleibt stark bei Bausteinen und FLL; nach Ende des SPIKE-Direktvertriebs 2026 Revendeur-Lager und Makeblock-Alternativen prüfen.</p>
+<p>LEGO Education bleibt stark bei Bausteinen und FLL; nach Ende des SPIKE-Direktvertriebs 2026 Händlerreste und <a href="/de/lego-education-computer-science-ai-2026-spike-prime-alternativen/">Makeblock-Alternativen</a> prüfen.</p>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">SPIKE Essential oder Prime?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Essential jünger; Prime mit Python und FLL bis 2027–28.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Noch neu erhältlich?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Direktvertrieb endete 30.06.2026 — nur noch Händler.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Klasse: LEGO oder Makeblock?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>LEGO für Bau/FLL; Makeblock für schnelle Klassensets — <a href="/de/marke-makeblock/">Marke Makeblock</a>.</p></div></details>
+</div>
 </section>

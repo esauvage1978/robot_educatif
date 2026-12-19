@@ -156,7 +156,7 @@ Raspberry Pi führt seine zugelassenen Händler Land für Land auf der [offiziel
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p><strong>Pi 5</strong> bei Headroom für Home Assistant, Container oder Teen-Workstation. <strong>Pi 4</strong> wenn I/O und Netzwerk im Vordergrund stehen. <strong>Pi 3</strong> nur für GPIO, das Sie schon besitzen.</p>
+<p>Neukauf 2026: <strong>Pi&nbsp;5</strong> (4–8&nbsp;GB) für Desktop, Home Assistant oder Teen-Projekte. <strong>Pi&nbsp;4</strong> wenn der Bestand reicht und USB/Netz reichen. <strong>Pi&nbsp;3</strong> nur weiterverwenden, nicht neu kaufen — Details: [RAM Pi&nbsp;5](/de/raspberry-pi-5-welcher-ram/).</p>
 </section>
 
 <section class="gt-faq">

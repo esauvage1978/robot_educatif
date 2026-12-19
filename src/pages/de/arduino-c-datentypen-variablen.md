@@ -70,7 +70,7 @@ Wähle Namen, die sagen, **warum** es diese Zahl gibt.
 - `int n = 3; float f = n;` funktioniert (aus 3 wird 3.0).
 - `float f = 3.7; int n = (int)f;` schneidet ab (aus 3.7 wird 3).
 
-Für Textausgaben behältst du Zahlen als `int` und gibst sie mit `Serial.print` aus, statt globale `String`-Objekte zu bauen.
+Für Textausgaben behältst du Zahlen als `int` und gibst sie mit `Serial.print` aus, statt globale `String`-Objekte zu bauen — auf einem UNO fragmentiert `String` den begrenzten RAM schnell (oft nur 2 KB frei neben der Laufzeit).
 
 ## Übungen (12)
 
@@ -137,8 +137,8 @@ void loop() {}</code></pre>
 <summary class="exercise-solution__summary">Lösung anzeigen</summary>
 <div class="exercise-solution__body">
 <pre class="exercise-solution__pre"><code class="language-cpp">void setup() {
-  // x does not exist here if it is declared in loop()
-  // Scope: a local variable is only visible inside its block.
+  // x gibt es hier nicht, wenn x nur in loop() deklariert wurde
+  // Gültigkeitsbereich: lokale Variablen gelten nur im Block ihrer Deklaration.
 }
 void loop() {
   int x = 0;
@@ -251,8 +251,8 @@ void loop() {}</code></pre>
 
 ← Zurück: [Lektion 1: Aufbau eines Sketches und Serial](/de/arduino-c-sketch-aufbau-serial/) · Weiter: [Lektion 3: Bedingungen, Sensoren und Aktoren](/de/arduino-c-bedingungen-sensoren/) → · [Zur Kursübersicht](/de/arduino/)
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Deklarationen vor dem Upload prüfen — die meisten Fehler sind Tippfehler.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Lektion bestanden, wenn Pin-Nummern als <code>const int</code> stehen und <code>millis()</code> in einem <code>unsigned long</code> landet — bevor Sie Sensorwerte in Variablen mischen, den Sketch einmal nur mit <code>Serial.println</code> testen.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Variable ungültig?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Global deklarieren oder Parameter.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">float ungenau?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Fürs Display runden.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">float ungenau?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Am Display runden oder mit <code>Serial.print(f, 1)</code> eine Nachkommastelle ausgeben — intern bleibt der Speicherfehler.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">const oder #define?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><code>const</code> bevorzugen.</p></div></details></div></section>
 

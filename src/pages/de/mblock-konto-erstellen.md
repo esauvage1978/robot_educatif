@@ -32,11 +32,9 @@ faqSchema:
 </ul>
 </section>
 
-<p><em>Aktualisiert am 12. November 2026.</em></p>
+Zuerst [mBlock 5 unter Windows installieren](/de/mblock-5-installieren-windows/), dann die [Oberfläche](/de/erste-schritte-mblock-5/) ansehen. Die Screenshots zeigen die französische mBlock-Oberfläche; Menütexte folgen der in der App gewählten Sprache.
 
-Zuerst [mBlock 5 unter Windows installieren](/de/mblock-5-installieren-windows/), dann die [Oberfläche](/de/erste-schritte-mblock-5/) ansehen. Die Bilder dieser Seite sind die französischen Fenster von mBlock 5. Die Beschriftungen folgen der Sprache, die Sie in der App gewählt haben.
-
-Ein Konto speichert Projekte in der Makeblock-Cloud, wenn diese Option angezeigt wird, und öffnet dieselbe Arbeit an einem anderen Rechner. Ohne Konto lässt sich oft lokal weiterarbeiten. Die Dateien bleiben nur, wenn Sie sie selbst exportieren.
+**Ohne Konto** reichen USB oder Bluetooth zum Hochladen auf den mBot — Projekte liegen lokal im Export (`.sb3` / Makeblock-Format). **Mit Konto** synchronisiert Makeblock optional Cloud-Projekte zwischen zwei PCs; ohne Bestätigungsmail sind Cloud-Funktionen oft gesperrt.
 
 ## 1. Sprache
 
@@ -132,11 +130,11 @@ Spam prüfen; Link aus der Makeblock-Mail öffnen.
 <li><a hreflang="fr" href="/sinscrire-compte-mblock/">Anleitung auf Französisch</a></li>
 </ul>
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
-<h2 id="gt-readalso-boost" class="visually-hidden">Read also</h2>
+<h2 id="gt-readalso-boost" class="visually-hidden">Mehr lesen</h2>
 <div class="ac-grid">
 <a href="/de/mblock-5-installieren-windows/"><img src="/images/blog-thumbnails/premier-pas-avec-mblock-5.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>mBlock installieren</h3></a>
 <a href="/de/erstes-mbot-programm/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Erstes mBot-Programm</h3></a>
 <a href="/de/marke-makeblock/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Makeblock Marke</h3></a>
 </div>
 </section>
-<aside class="rx-follow"><h3>Stay on topic</h3><p>mBlock-Anleitungen und mBot-Aktivitäten auf Robot Éducatif.</p></aside>
+<aside class="rx-follow"><h3>Mehr zum Thema</h3><p>mBlock-Anleitungen und mBot-Aktivitäten im deutschsprachigen Ratgeber.</p></aside>

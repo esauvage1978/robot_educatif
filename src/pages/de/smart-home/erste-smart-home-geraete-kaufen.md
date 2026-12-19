@@ -116,24 +116,20 @@ Fünf vernetzte Kameras vor einem einzigen nützlichen Sensor bringen Ihnen nich
 
 Wenn Sie ein bestimmtes Projekt im Blick haben (Garage, Rollläden...), wählen Sie die Geräte anhand der [Protokoll-Übersicht](/de/smart-home/smart-home-protokolle-zigbee-wifi-thread-matter/). Und wenn Sie Lust haben, einige Sensoren selbst zu bauen, werfen Sie einen Blick auf die [ESP32-Projektideen](/de/smart-home/esp32-smart-home-projektideen/).
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p>Behalten Sie die Kernschritte im Kopf und prüfen Sie den Tagespreis beim Händler vor dem Kauf.</p>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="faq" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee oder WLAN zuerst?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>WLAN ohne Zentrale; Zigbee mit HA/Homey für Batterie-Sensoren und lokale Regeln — [Protokolle](/de/smart-home/smart-home-protokolle-zigbee-wifi-thread-matter/).</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wie viele Zigbee-Repeater?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Oft eine netzbetriebene Steckdose alle 8–10 m; RSSI in ZHA/Z2M messen statt raten.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Marken mischen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Unter Zigbee meist ja — [Kompatibilitätsmatrix](/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/) und ZHA-Listen prüfen.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Erste Automationen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>[Zehn Einstiege](/de/smart-home/erste-smart-home-automatisierungen/) und [Leitfaden](/de/smart-home/smart-home-einstieg-kompletter-leitfaden/).</p></div></details>
+</div>
 </section>
 
-## Häufige Fragen
-
-**Zigbee oder WLAN für meinen ersten Kauf?**
-Mit WLAN testen Sie ohne Zentrale, mit einer App pro Marke. Zigbee wird interessanter, sobald Sie eine Zentrale haben und Batteriesensoren sowie Automatisierungen wollen, die bei Ihnen zu Hause bleiben. Die Einzelheiten stehen auf unserer [Protokoll-Seite](/de/smart-home/smart-home-protokolle-zigbee-wifi-thread-matter/).
-
-**Wie viele Zigbee-Repeater sollte ich einplanen?**
-Als Anhaltspunkt hilft oft eine netzbetriebene Zigbee-Steckdose oder -Lampe alle acht bis zehn Meter, bei dicken Wänden braucht es mehr. Statt einer fertigen Regel messen Sie die Qualität der Funkverbindung in Ihrer App (ZHA oder Zigbee2MQTT, die beiden Werkzeuge, die Zigbee in Home Assistant verwalten).
-
-**Kann ich Sonoff, Aqara und IKEA mischen?**
-Bei Zigbee mit Home Assistant oft ja, aber jedes Gerät hat seine kleinen Eigenheiten (Kopplungsweise, Batterie, besonderes Verhalten). Die [Kompatibilitätstabelle](/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/) und die Gerätelisten von ZHA und Zigbee2MQTT helfen beim Prüfen.
-
-**Wo sehe ich Automatisierungen mit diesem Material?**
-In unseren [ersten Automatisierungen](/de/smart-home/erste-smart-home-automatisierungen/). Um den roten Faden wieder aufzunehmen, gehen Sie zurück zum [kompletten Einsteiger-Leitfaden](/de/smart-home/smart-home-einstieg-kompletter-leitfaden/).
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p><strong>Ein Paket:</strong> Zentrale (Green/Pi oder Homey mini), ein Funk (Zigbee empfohlen), Stick, Steckdose-Repeater, Temperatursensor — erst dann Kameras und Unterputz. Kein Gerät ohne klares Szenario kaufen.</p>
+</section>
 
 ---
 

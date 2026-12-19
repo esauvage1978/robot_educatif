@@ -44,7 +44,7 @@ Du suchst einen ersten Roboter für dein Kind, möchtest ihm aber kein Tablet in
 <div><h3 class="pname">Tale-Bot Pro</h3></div>
 <div class="cmp-body">
 <a href="/go/az-de-0e4056541f/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/blog-thumbnails/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab.webp" alt="Tale-Bot Pro" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Ohne Bildschirm</li><li>Geschichten und Stimme</li><li>Nach Ladung startklar</li></ul><p><strong>−</strong></p><ul><li>Empfindliche Kostüme</li><li>Android-App fehlt</li><li>Preis variiert</li></ul><p><strong>Principal défaut :</strong> Verkleidungsteile verschleißen bei intensivem Spiel.</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Ohne Bildschirm</li><li>Geschichten und Stimme</li><li>Nach Ladung startklar</li></ul><p><strong>−</strong></p><ul><li>Empfindliche Kostüme</li><li>Android-App fehlt</li><li>Preis variiert</li></ul><p><strong>Hauptnachteil:</strong> Verkleidungsteile verschleißen bei intensivem Spiel.</p></div>
 </div>
 <div class="cmp-foot"><span class="when">Stand 3. November 2026</span><a class="cta v" href="/go/az-de-0e4056541f/" rel="sponsored nofollow noopener" target="_blank">Bei Amazon ansehen</a> </div>
 </article></div></div>
@@ -104,7 +104,7 @@ So läuft eine typische Sitzung ab, nach der Anleitung und nach dem, was wir beo
 
 Für die Kleinsten übernehmen geführte Aktivitäten. Es gibt vom Roboter erzählte Geschichten (der Spaziergang im Zoo, der Frosch und der Sonnenblumenkern), das Zählen, zum Beispiel sechs Erdbeeren wiederfinden, und Formenspiele. Bei der Zählaufgabe muss man daran denken, die Starttaste zu drücken, um seine Antwort zu prüfen: Unser Sohn brauchte etwas Zeit, um diese Geste zu verstehen.
 
-## Unser Fazit: was uns gefallen hat, was weniger
+## Testergebnis: was uns gefallen hat, was weniger
 
 Wir haben den Tale-Bot Pro kostenlos von Matatalab erhalten, ohne Bedingungen an den Inhalt dieses Artikels. Er wurde mehrere Tage lang mit einem 4-jährigen Kind getestet. Mit 8- oder 9-jährigen Kindern haben wir nicht getestet: Für diesen Teil der Altersspanne stützt sich unsere Einschätzung auf die Herstellerdokumentation und die Art der Aktivitäten.
 
@@ -138,37 +138,11 @@ Der Tale-Bot Pro ist nicht der einzige Roboter, mit dem man ohne Bildschirm prog
 
 Wähle den Tale-Bot Pro, wenn dein Kind Geschichten und Figuren mag, Botley, wenn du logischere Herausforderungen willst, und die Maus Code & Go, wenn du ein Geschenk mit kleinem Budget suchst, das sich Geschwister teilen können. Wenn dein Kind am Bildschirm mit bunten Blöcken programmieren möchte, ist der [mBot](/de/mbot-mein-erster-lernroboter/) ein natürlicher nächster Schritt, etwa mit 8 oder 9 Jahren.
 
-## Häufige Fragen
-
-### Braucht der Tale-Bot Pro ein Tablet, ein Smartphone oder ein Konto?
-
-Zum Spielen nicht: Tasten und Karten genügen. Die Matatalab-App dient vor allem dazu, die interne Software des Roboters zu aktualisieren.
-
-### Wie ändere ich die Sprache des Tale-Bot Pro?
-
-Schalte den Roboter ein, stelle ihn auf die Flagge der gewünschten Sprache auf dem mitgelieferten Plan und warte, bis er in dieser Sprache seinen Gruß sagt. Der Plan bietet elf Sprachen, und die Einstellung bleibt beim Ausschalten erhalten.
-
-### Ab welchem Alter kann man anfangen?
-
-Unser Sohn hat mit 4 Jahren allein mit den Geschichten und dem Zählen gespielt. Um wirklich eine Sequenz zu programmieren, empfehlen wir eher 5 bis 9 Jahre. Bei den ersten Sitzungen hilft ein Erwachsener, besonders bei den Jüngsten.
-
-### Was ist der Unterschied zu einem Roboter wie dem mBot?
-
-Der Tale-Bot Pro wird mit Tasten und Karten ohne Bildschirm gesteuert und nicht mit einer Software programmiert. Der mBot wird mit Blöcken am Computer programmiert und hat Sensoren, was ab etwa 8 bis 10 Jahren besser passt.
-
-### Ist der Tale-Bot Pro robust?
-
-Der Roboter wirkte für die Nutzung durch ein 4-jähriges Kind gut gebaut, die Verkleidungen sind aber empfindlich. Langzeiterfahrung über mehrere Monate haben wir nicht. Räume sie nach jeder Sitzung weg.
-
-### Wie viel kostet der Tale-Bot Pro?
-
-Der Preis ändert sich je nach Händler und Zeitraum. Prüfe ihn im [Amazon.de-Angebot zum Tale-Bot Pro](https://www.amazon.de/dp/B09LYTM5BC?tag=roboteducat00-21) oder im offiziellen Shop, bevor du bestellst.
-
 *Amazon-Partner — bei qualifizierten Käufen kann eine Provision anfallen, ohne Mehrkosten für dich.*
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<div class="rx"><article class="cmp-c v"><div class="feat"><p>Starker erster Erzähler-Roboter für Kleinkinder, wenn Erwachsene Sprache und Laden übernehmen.</p></div></article></div>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Ideal für 4–7 Jahre ohne Bildschirm: elf Sprachen auf dem Plan, Geschichten und Sequenzen am Roboter. Ab ~8 eher <a href="/de/mbot-mein-erster-lernroboter/">mBot</a> — Verkleidungen nach dem Spiel wegräumen.</p></div></article></div>
 </section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
@@ -183,7 +157,7 @@ Der Preis ändert sich je nach Händler und Zeitraum. Prüfe ihn im [Amazon.de-A
 </details>
 <details class="gt-fold gt-fold--faq">
 <summary><span class="gt-fold__label">Sprache umstellen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Sprachmatte unter dem Chassis — Flagge und Schrittweite wählen.</p></div>
+<div class="gt-fold__answer"><p>Roboter auf die Flagge des Plans stellen — der Gruß in der Sprache bestätigt die Wahl (bleibt nach Ausschalten gespeichert).</p></div>
 </details>
 </div>
 </section>

@@ -168,7 +168,7 @@ Nein. Nützliche Grundlagen (Typen, Bedingungen, Schleifen, Funktionen) kommen n
 
 *Autor: Emmanuel Sauvage.*
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Arbeiten Sie die Schritte der Reihe nach ab, testen Sie jede Änderung und nutzen Sie die Links unten für den nächsten Schritt.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Lektion 1 bis 3 der Reihe nach</strong> — erst weiter, wenn Blink und Serial Monitor mit <strong>9600 Baud</strong> stimmen. Ohne Daten-USB-Kabel und korrekten COM-Port scheitern 80 % der Erstbesuche in der Klasse, nicht die C-Syntax.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Für wen ist dieses Tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Für Einsteiger und Fortgeschrittene, die Arduino C lernen — Einsteigerkurs Robotik Schritt für Schritt nacharbeiten.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Alles auf einmal installieren?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein — testen Sie jeden Schritt einzeln, bevor Sie weitermachen.</p></div></details>

@@ -153,19 +153,17 @@ automation:
 </table>
 </div>
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p>Behalten Sie die Kernschritte im Kopf und prüfen Sie den Tagespreis beim Händler vor dem Kauf.</p>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="faq" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">PIR oder mmWave?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>PIR reicht im Flur; mmWave für feinere Präsenz — [Protokoll-Übersicht](/de/smart-home/smart-home-protokolle-zigbee-wifi-thread-matter/).</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee2MQTT Pflicht?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein — ZHA oder Z2M; nur ein Stack pro USB-Stick.</p></div></details>
+</div>
 </section>
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p><strong>HC-SR501</strong> am Pi plus HA-Automation („Licht an, 2 Min nach letzter Bewegung aus“) ist ein schneller Flur-Win — GPIO-Gruppe und Trace bei Fehlern zuerst prüfen.</p>
+</section>
 
-**PIR oder mmWave?** PIR ist günstig und reicht im Flur; mmWave erkennt feinere Präsenz — siehe [Smart-Home-Protokolle](/de/smart-home/smart-home-protokolle-zigbee-wifi-thread-matter/).
-
-**Brauche ich Zigbee2MQTT?** Nein — ZHA oder Z2M reicht für Zigbee-Lampen; nur **eine** Stack-Instanz pro USB-Stick.
-
-## Weiterlesen
-
-- [PIR-Beleuchtung](/de/smart-home/raspberry-pi-bewegungsmelder-beleuchtung/) (diese Seite)  
-- [Türsensor](/de/smart-home/raspberry-pi-tuersensor-benachrichtigung/)  
-- [Alle Smart-Home-Ratgeber](/de/smart-home/)
+Weiter: [Türsensor](/de/smart-home/raspberry-pi-tuersensor-benachrichtigung/), [Smart-Home-Hub](/de/smart-home/).

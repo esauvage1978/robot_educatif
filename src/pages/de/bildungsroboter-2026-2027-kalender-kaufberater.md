@@ -91,7 +91,7 @@ Einige Links sind Partnerlinks. Wir können eine Provision erhalten, ohne Mehrko
 
 **Bildungsroboter-Neuheiten** von **Oktober 2026** bis **Schulstart 2027**: Preisanker und Kaufreihenfolge.
 
-![Panorama robots éducatifs 2026–2027 — vignette article](/images/blog-thumbnails/robots-educatifs-2026-2027-nouveautes-calendrier-comparatif.webp)
+![Kalender Bildungsroboter 2026–2027](/images/blog-thumbnails/robots-educatifs-2026-2027-nouveautes-calendrier-comparatif.webp)
 
 
 ## Kalender
@@ -126,7 +126,7 @@ Einige Links sind Partnerlinks. Wir können eine Provision erhalten, ohne Mehrko
 <tr>
 <td data-label="Zeitraum"><span class="td-val">nicht angekündigt</span></td>
 <td data-label="Produkt"><span class="td-val">mBot3</span></td>
-<td data-label="Preis"><span class="td-val" data-amazon-price="1">89,99 €</span></td>
+<td data-label="Preis"><span class="td-val">— (nicht angekündigt)</span></td>
 </tr>
 </tbody>
 </table>
@@ -142,7 +142,7 @@ Einige Links sind Partnerlinks. Wir können eine Provision erhalten, ohne Mehrko
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p>Diese Seite sagt <em>wann</em> kaufen, nicht welcher Roboter zuerst aus der Box kommt. Familien mit Geschenk-Frist: früh bestellen; Schulen mit Thymio 3 oder Blueprint: Herbst 2026 einplanen und <strong>mBot2</strong> als Zwischenstandard.</p>
+<p>Kalender heißt: Geschenke vor Dezember-Deadline bestellen; <strong>Thymio 3</strong> (Sept. 2026, ~237 €) für Sensoren in der Sekundarstufe; ohne Launch-Risiko bleibt <strong>mBot2</strong> (158,90 € Stand 19.12.2026) der Scratch→Python-Anker.</p>
 </section>
 
 <section class="gt-faq">

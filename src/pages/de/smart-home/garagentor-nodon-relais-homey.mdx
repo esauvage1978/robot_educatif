@@ -25,16 +25,16 @@ export const Photo = ({src, alt, caption, portrait}) => (
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
-<p><strong>Vernetztes Garagentor: NodOn-Relais und Homey Pro</strong> — Praxistest: ein Zigbee-Relais NodOn SIN-4-1-20 parallel zur Originaltaste eines Tubauto-Tors, gesteuert über Homey Pro, mit einem Aqara-Sensor.</p>
+<p><strong>NodOn SIN-4-1-20</strong> parallel zur Tubauto-Taste, <strong>Homey Pro</strong> für Flows, <strong>Aqara</strong> meldet offen/geschlossen — Fernöffnung ohne Schlüsselbund.</p>
 </div><div class="ans-i"><img src="/images/domotique/porte-garage-nodon-homey/boitier-plafond.webp" alt="Vernetztes Garagentor: NodOn-Relais und Homey Pro" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Drei Punkte vor dem Start</h2>
 <ul>
-<li>Voraussetzungen noch einmal lesen</li>
-<li>Zuerst eine Mini-Version testen</li>
-<li>Sicherungskopie der Dateien behalten</li>
+<li>230-V-Arbeiten nur spannungsfrei; Elektrofachkraft, wenn unsicher</li>
+<li>Relais zuerst am Tisch in Homey koppeln, dann ans Tor</li>
+<li>Aqara-Sensor für offen/geschlossen nicht vergessen</li>
 </ul>
 </section>
 
@@ -164,29 +164,31 @@ Eine Falle, die man kennen sollte: eine Bedingung, die **am Eingang nicht verbun
 Kein automatisches Schließen ohne Sicht, aus den schon genannten Gründen.
 
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Schritt für Schritt vorgehen, jede Änderung testen, dann die Links unten nutzen.</p></div></article></div>
-</section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
 <div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Für wen ist dieses Tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Für Einsteiger und Fortgeschrittene, die Vernetztes Garagentor: NodOn-Relais und Homey Pro Schritt für Schritt auf Robot Éducatif durchgehen.</p></div>
+<summary><span class="gt-fold__label">230 V oder nur Taster?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>NodOn braucht 230 V Versorgung; der Torimpuls bleibt am potenzialfreien Kontakt parallel zur Originaltaste.</p></div>
 </details>
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Alles auf einmal installieren?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Nein — jede Etappe einzeln prüfen.</p></div>
+<summary><span class="gt-fold__label">ESP32 statt Homey?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Ja — [Garagentor ESP32 + ESPHome](/de/smart-home/garagentor-smartphone-esp32-esphome/) ohne Zigbee-Relais.</p></div>
 </details>
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Wo Hilfe finden?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Verlinkte Lektionen unten oder das Formular am Artikelende.</p></div>
+<summary><span class="gt-fold__label">Automatisch schließen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Aus Sicherheitsgründen nicht empfohlen — Warn-Flow bei „offen“ und Batterie reicht.</p></div>
 </details>
 </div>
 </section>
 
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p><strong>NodOn SIN-4-1-20</strong> + <strong>Aqara</strong> am Tubauto-Tor: zuverlässige Fernbedienung in Homey, ohne die Wandtaste zu ersetzen — 230-V-Phase nur mit Sicherheit oder Elektriker.</p>
+</section>
+
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
-<h2 id="gt-readalso-boost" class="visually-hidden">Häufige Fragen</h2>
+<h2 id="gt-readalso-boost" class="visually-hidden">Lesen Sie auch</h2>
 <div class="ac-grid">
 <a href="/de/python-kurs/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Python-Kurs</h3></a><a href="/de/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/de/smart-home/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Smart Home</h3></a>
 </div>

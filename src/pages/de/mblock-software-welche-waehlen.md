@@ -24,7 +24,7 @@ Einige Links auf dieser Seite sind Affiliate-Links. Prüfen Sie den Tagespreis a
 | | **Desktop-App** | **mBlock Web** | **Python** |
 | --- | --- | --- | --- |
 | **Ideal** | Roboter **anschließen**, **Firmware**, **Hochladen** | keine Installation erlaubt, Demo | Blöcke beherrscht, Sekundarstufe |
-| **Grenzen** | Download, **Admin**-Rechte | **Bluetooth** oft instabil | Modellabhängig (mBot2, CyberPi) |
+| **Grenzen** | Download, **Admin**-Rechte | **Bluetooth** oft instabil; **mLink** für USB aus dem Browser | **mBot (Arduino)** nur über «Upload mode» / C-Blöcke; **mBot2/CyberPi** mit MicroPython-API |
 
 Altersratgeber: [8 Jahre](/de/lernroboter-8-jahre/), [10 Jahre](/de/lernroboter-10-jahre/), [mBot vs mBot2](/de/mbot-vs-mbot2/). Preise: Produktkarten oben auf dieser Seite.
 
@@ -50,4 +50,4 @@ Gerät in mBlock wählen: [mBot-Blöcke installieren](/de/mbot-bloecke-installie
 
 ## Fazit
 
-**App** auf dem Haupt-PC, **Web** auf gesperrten Rechnern, **Python** wenn Blöcke sitzen. [mBlock vs Scratch](/de/mblock-vs-scratch/).
+**Desktop-App** auf dem Rechner, der am Roboter hängt (Firmware, Treiber, stabiles USB). **Web-IDE** nur, wenn Installation blockiert ist — dann Verbindung und mLink vor dem Unterricht testen. **Python** lohnt sich ab Klasse 7–8, wenn Bedingungen und Variablen sitzen; beim klassischen mBot zuerst die Arduino/C-Schicht in mBlock, beim mBot2 die CyberPi-Dokumentation. [mBlock vs Scratch](/de/mblock-vs-scratch/).

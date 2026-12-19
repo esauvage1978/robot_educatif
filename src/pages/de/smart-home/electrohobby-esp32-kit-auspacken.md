@@ -221,10 +221,6 @@ Ja. Bei einem typischen **ESP32-DevKit** ist der Pin **VIN** (häufig auch mit *
 
 Legen Sie **kein** 5 V an den **3,3-V**-Pin (dieser Pin ist ein geregelter Ausgang, kein 5-V-Eingang). Vermeiden Sie außerdem, USB-Versorgung und eine weitere 5-V-Quelle an VIN unbedacht zu kombinieren. Diesen Anschluss haben wir an unserem Kit noch nicht ausprobiert: er wird bei den kommenden Aufbauten bestätigt.
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<div class="rx"><article class="cmp-c v"><div class="feat"><p>Klares Unboxing für eine ESP32/ESPHome-Serie; der Nutzen kommt aus den Projekten, die Sie als Nächstes verkabeln.</p></div></article></div>
-</section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
 <div class="gt-faq__list">
@@ -242,4 +238,10 @@ Legen Sie **kein** 5 V an den **3,3-V**-Pin (dieser Pin ist ein geregelter Ausga
 </details>
 </div>
 </section>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Drei Boards (2× WROOM, 1× C3 Super Mini) reichen für die ESPHome-Serie — als Nächstes [GPIO-Grundlagen](/de/smart-home/esp32-verkabelung-gpio-grundlagen/) und [erster Flash](/de/smart-home/esp32-esphome-flashen/).</p></div></article></div>
+</section>
+
 

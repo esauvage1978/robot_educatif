@@ -79,23 +79,15 @@ Bei Python-Hausaufgaben pro Kind ein eigenes Projektverzeichnis anlegen; ab Kapi
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p><strong>Erst mBlock installieren und ein Upload auf den mBot schaffen.</strong> Damit ist Kette aus Kabel, Akku und Software bewiesen. Danach Arduino C, ein Python-Projekt ohne Hardware oder Smart-Home-Guides — je nach Interesse.</p>
+<p><strong>Erst mBlock installieren und ein Upload auf den mBot schaffen</strong> — dabei den funktionierenden USB-Port notieren (billige Hubs brechen serielle Verbindungen unter Windows). Danach Arduino C in drei Lektionen, ein reines Laptop-Python-Projekt oder Smart Home; nicht alles parallel starten.</p>
 </section>
 
-## Häufige Fragen
-
-### Wo fange ich mit einem mBot an?
-
-mBlock 5 installieren, mBot-Blöcke laden, per USB oder Bluetooth verbinden, dann [erstes Programm](/de/erstes-mbot-programm/). Die Installationsanleitung nicht überspringen.
-
-### Brauche ich ein mBlock-Abo?
-
-Unsere Reihe nutzt die kostenlosen Workflows aus [Welche mBlock-Software wählen](/de/mblock-software-welche-waehlen/). Abos sind optional.
-
-### Der Roboter verbindet sich, fährt aber nicht — was tun?
-
-Upload-Schritt im Erstprogramm prüfen, dann [Bluetooth-Probleme](/de/mblock-bluetooth-probleme/). Richtigen COM-Port und Blinken der Onboard-LED nach Upload kontrollieren.
-
-### Sind die Smart-Home-Artikel auch für Erwachsene?
-
-Ja. Sie richten sich an Hausbesitzer, nicht nur an Schulklassen.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wo fange ich mit einem mBot an?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>mBlock 5 installieren, mBot-Blöcke laden, verbinden, dann <a href="/de/erstes-mbot-programm/">erstes Programm</a>. Installationsanleitung und CH340-Treiber nicht überspringen.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Brauche ich ein mBlock-Abo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein für lokale Uploads — siehe <a href="/de/mblock-software-welche-waehlen/">Software-Wahl</a>. Cloud-Projekte können ein Konto verlangen.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Roboter verbindet sich, fährt aber nicht?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Live-Modus vs. Upload prüfen, dann <a href="/de/mblock-bluetooth-probleme/">Bluetooth-Anleitung</a> oder USB-COM-Port wechseln.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Smart-Home-Artikel nur für Schulen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein — Zielgruppe sind Hausbesitzer mit Home Assistant oder Homey; Roboter-Verkabelung wird dort nicht behandelt.</p></div></details>
+</div>
+</section>

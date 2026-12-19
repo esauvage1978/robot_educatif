@@ -73,7 +73,7 @@ heroImage: "/images/products/elegoo-robot-car.webp"
 <p>ELEGOO ist der günstigste Weg, ab 12–13 Jahren Arduino zu lernen. Jüngere Kinder starten besser mit einem Blockroboter wie dem mBot.</p>
 </aside>
 
-<h2 id="faq">FAQ</h2>
+<h2 id="faq">Häufige Fragen</h2>
 <p><strong>Löten nötig?</strong> Beim Robot Car V4.0 in der Regel nein — Stecker und Schrauben.</p>
 <p><strong>Alternative unter 50 €?</strong> Penguin Bot — Verfügbarkeit auf Amazon.de prüfen.</p>
 
@@ -84,11 +84,11 @@ heroImage: "/images/products/elegoo-robot-car.webp"
 </ul>
 <p>Alle Marken: <a href="/de/marken/">unsere Markenseiten</a>.</p>
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Arbeiten Sie die Schritte der Reihe nach ab, testen Sie jede Änderung und nutzen Sie die Links unten für den nächsten Schritt.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>ELEGOO</strong> lohnt sich ab ~12 Jahren mit Erwachsenen beim Stecken und ersten C-Sketches — der Robot Car V4.0 kommt meist ohne Löten. Jüngere Kinder starten mit <a href="/de/marke-makeblock/">Makeblock</a>; Preise und Lieferumfang am Kauftag auf Amazon prüfen.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list">
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Für wen ist dieses Tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Für Einsteiger und Fortgeschrittene, die ELEGOO: unsere Einschätzung der Marke (Arduino-Roboter) Schritt für Schritt nacharbeiten.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Alles auf einmal installieren?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein — testen Sie jeden Schritt einzeln, bevor Sie weitermachen.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wo Hilfe finden?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Verlinkte Lektionen lesen oder unten auf der Seite eine Frage stellen.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Löten nötig?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Beim Robot Car V4.0 in der Regel nein — Stecker und Schrauben; Arduino-Starterkits können Lötübungen enthalten.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Alternative unter 50 €?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Penguin Bot spielerischer; Verfügbarkeit und Akkus auf Amazon.de prüfen.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">ELEGOO oder Makeblock?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Makeblock mBot für Blöcke ab 8; ELEGOO für echte Arduino-IDE und Motor-Shields ab ~12.</p></div></details>
 </div></section>
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
 <h2 id="gt-readalso-boost" class="visually-hidden">Häufige Fragen</h2>

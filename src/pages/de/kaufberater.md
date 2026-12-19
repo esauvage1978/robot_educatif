@@ -96,7 +96,7 @@ Erster Programmierroboter, Arduino-Bausatz, Raspberry Pi oder Smart-Home-Zubehö
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p>Diese Hub-Seite ordnet Kaufentscheidungen: <strong>Roboter nach Alter</strong> zuerst, dann Arduino oder Pi, Smart Home nur mit <a href="/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/">Kompatibilitätsmatrix</a> — keine Impulskäufe ohne HA-Check.</p>
+<p>Reihenfolge: <strong>Alter</strong> (Guides 5–14), dann <strong>mBlock/IDE</strong> testen, danach Arduino oder Pi. Smart Home erst nach <a href="/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/">Zigbee/Matter-Check</a> — ein falscher Funkstick blockiert oft das ganze Projekt.</p>
 </section>
 
 <section class="gt-faq">

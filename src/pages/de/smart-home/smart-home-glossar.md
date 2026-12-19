@@ -266,12 +266,6 @@ Ein netzbetriebenes Gerät, das die Zigbee-Nachrichten der anderen weiterleitet:
 Eine andere Art, Zigbee in Home Assistant zu verwalten: Es übersetzt Zigbee-Nachrichten in MQTT-Nachrichten. Es ist eine Alternative zu ZHA.  
 **Beispiel:** Der Katalog kompatibler Geräte ist von der Community sehr gut dokumentiert.
 
-<h2 id="fazit">Fazit</h2>
-<aside class="article-callout" role="note">
-<p><strong>Kurz</strong></p>
-<p>Lesen Sie das Glossar parallel zum <a href="/de/smart-home/smart-home-protokolle-zigbee-wifi-thread-matter/">Protokoll-Ratgeber</a> und zu den <a href="/de/smart-home/erste-smart-home-automatisierungen/">ersten Automatisierungen</a>.</p>
-</aside>
-
 ## Häufige Fragen
 
 ### Sind Box, Hub und Gateway dasselbe?
@@ -290,12 +284,14 @@ Bei der [Zentralenwahl](/de/smart-home/welche-smart-home-zentrale-fuer-einsteige
 
 Matter ist eine gemeinsame Schicht; Zigbee bleibt ein eigenes Funknetz — beides kann im selben Haus koexistieren.
 
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Begriffe beim Lesen von <a href="/de/smart-home/smart-home-protokolle-zigbee-wifi-thread-matter/">Protokollen</a> und <a href="/de/smart-home/erste-smart-home-automatisierungen/">Automatisierungen</a> nachschlagen — erst Hub/ZHA verstehen, dann Gerätekauf.</p></div></article></div></section>
+
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
-<h2 id="gt-readalso-boost" class="visually-hidden">Read also</h2>
+<h2 id="gt-readalso-boost" class="visually-hidden">Lesen Sie auch</h2>
 <div class="ac-grid">
 <a href="/de/smart-home/smart-home-protokolle-zigbee-wifi-thread-matter/"><img src="/images/blog-thumbnails/smart-home-protocoles.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Protokolle</h3></a>
 <a href="/de/smart-home/erste-smart-home-automatisierungen/"><img src="/images/blog-thumbnails/prime-automatisations-domotique.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Automatisierungen</h3></a>
 <a href="/de/smart-home/welche-smart-home-zentrale-fuer-einsteiger/"><img src="/images/products/home-assistant-green.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Zentrale</h3></a>
 </div>
 </section>
-<aside class="rx-follow"><h3>Stay on topic</h3><p>Smart-Home-Einstieg und Protokoll-Ratgeber.</p></aside>
+<aside class="rx-follow"><h3>Thema vertiefen</h3><p>Einstieg und Protokolle im Smart-Home-Hub.</p></aside>

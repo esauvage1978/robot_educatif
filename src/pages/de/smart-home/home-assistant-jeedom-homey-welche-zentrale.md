@@ -123,27 +123,19 @@ Cloud-only-Lampen vor der Zentrale-Wahl erzeugen mehrere Herstellerkonten. Zigbe
 
 Von Alexa zu Home Assistant werden Geräte selten automatisch migriert: erneutes Pairing auf Zigbee oder lokale APIs ist üblich. Homey kann parallel laufen (z. B. 433 MHz auf Homey, Rest auf HA). Zwei Server (Jeedom + HA) über MQTT sind möglich, aber wartungsintensiv.
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p><strong>Home Assistant auf Green oder Pi 5</strong> bleibt unsere Empfehlung für Lernen und Datenhoheit. Homey Pro gewinnt bei Setup-Zeit. Sprachassistenten sind Fernbedienung, nicht das Gehirn einer ambitionierten Installation.</p>
+[Alle Smart-Home-Ratgeber](/de/smart-home/)
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="faq" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">HA wirklich kostenlos?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Software ja. Hardware und optional Nabu Casa für Fernzugriff kosten extra — lokal ohne Abo nutzbar.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Homey oder HA?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Homey für Geschwindigkeit; HA für Flexibilität und unsere Tutorial-Linie.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Sprache offline?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Teilweise; Cloud-Abhängigkeit der Assistenten bleibt ein Risiko.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wechsel von FHEM?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Viele gehen zu HA wegen Integrationen; Logik muss neu — Planungszeit einrechnen.</p></div></details>
+</div>
 </section>
 
-## Häufige Fragen {#faq}
-
-### Ist Home Assistant wirklich kostenlos?
-
-Die Software ja. Hardware und optional Nabu Casa für Fernzugriff kosten extra — lokal ohne Abo nutzbar.
-
-### Homey oder Home Assistant?
-
-Homey für Geschwindigkeit; HA für Flexibilität und unsere Tutorial-Linie.
-
-### Funktionieren Sprachassistenten offline?
-
-Teilweise; volle Abhängigkeit von Hersteller-Clouds bleibt ein Risiko.
-
-### FHEM-Nutzer: lohnt der Wechsel?
-
-Viele wechseln zu HA wegen Community und Integrationen; FHEM-Logik muss neu aufgebaut werden — Planungszeit einrechnen.
-
-[Alle Smart-Home-Ratgeber](/de/smart-home/)
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p><strong>Home Assistant auf Green oder Pi 5</strong> für Lernen und Datenhoheit; <strong>Homey Pro</strong>, wenn Setup-Zeit zählt. Sprachassistenten steuern — sie ersetzen keine lokale Zentrale.</p>
+</section>

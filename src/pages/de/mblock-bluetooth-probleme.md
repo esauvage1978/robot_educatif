@@ -35,7 +35,7 @@ faqSchema:
 </ul>
 </section>
 
-Die **Bluetooth**-Verbindung zwischen **mBlock** und einem Roboter (**mBot**, **mBot2**, **Codey Rocky**) sorgt oft für den ersten Frust: Per USB klappt alles, kabellos nicht. Die Ursachen lassen sich in wenige Gruppen einteilen: **Software**, **Funk am PC**, **Kopplung** und **Umgebung**. Diese Prüfreihenfolge verhindert, dass man alles durcheinanderbringt.
+**Bluetooth** zwischen **mBlock** und **mBot** / **mBot2** / **Codey Rocky** scheitert oft, obwohl USB funktioniert. Ursachen: falsches Geräteprofil, veraltete Firmware, PC-Funk, Kopplung, Reichweite. Die Checkliste unten in fester Reihenfolge abarbeiten.
 
 ## 1. Die Reihenfolge (keinen Schritt überspringen)
 

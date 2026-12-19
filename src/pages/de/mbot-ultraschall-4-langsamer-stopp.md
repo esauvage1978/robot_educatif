@@ -182,37 +182,26 @@ Vor dem Kauf eines Ersatzsensors den vorderen **RJ25**-Anschluss prüfen (farbig
 - „Einparkhilfe“: langsam rückwärts, dann Stopp.
 - [mBlock vs Scratch](/de/mblock-vs-scratch/) für Softwarewahl im Unterricht.
 
----
-
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p>Justieren Sie DIST_SLOW und DIST_STOP auf Ihrem Boden, testen Sie per USB und laden Sie erst hoch, wenn nichts zittert. Diese Sicherheitsschleife können Sie später für Park-Assistenten wiederverwenden.</p>
-</section>
-
-## FAQ
-
-### Arduino oder mBlock?
-
-**Nur mBlock-Blöcke** — kein Arduino-Sketch nötig.
-
-### Was misst der Sensor?
-
-**Abstand in cm** vor dem Roboter → **Motorgeschwindigkeit** mit Ihren Schwellen.
-
-### mBot2?
-
-Ja, mit Ultraschallmodul und mBot-Blöcken. Schwellen auf Ihrem Boden feinjustieren.
-
----
-
 ## Material (Hinweise)
 
-<a href="/go/az-de-cba2aade06/" rel="sponsored nofollow noopener">Makeblock mBot auf Amazon.de</a> — Preis am Tag der Bestellung prüfen. Amazon-Partner — Provision möglich, ohne Mehrkosten für Sie.
-
----
+<a href="/go/az-de-cba2aade06/" rel="sponsored nofollow noopener">Makeblock mBot auf Amazon.de</a> — Preis am Tag der Bestellung prüfen.
 
 ## Reihe
 
-[← Episode 3 — Piep-Radar (Französisch)](/serie-capteur-ultrason-mbot-3-radar-recul-cadence-distance/) · [Entfernung messen](/de/mbot-aktivitaet-entfernung-messen/) · [Erstes Programm](/de/erstes-mbot-programm/) · [Bluetooth-Hilfe](/de/mblock-bluetooth-probleme/)
+[Entfernung messen](/de/mbot-aktivitaet-entfernung-messen/) · [Erstes Programm](/de/erstes-mbot-programm/) · [Bluetooth-Hilfe](/de/mblock-bluetooth-probleme/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p><strong>DIST_SLOW</strong> und <strong>DIST_STOP</strong> am echten Boden kalibrieren, per USB testen, erst hochladen wenn der Stopp sauber ist — dieselbe Logik trägt später zu Parkhilfe-Projekten.</p>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Arduino oder mBlock?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nur mBlock-Blöcke — kein Arduino-Sketch nötig.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Was misst der Sensor?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Abstand in cm vor dem Roboter → Motorgeschwindigkeit per Schwellen.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">mBot2?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ja mit Ultraschallmodul; Schwellen am Boden feinjustieren.</p></div></details>
+</div>
+</section>
 
 *Emmanuel Sauvage — aktualisiert am 31. Oktober 2026.*

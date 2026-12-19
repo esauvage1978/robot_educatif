@@ -160,14 +160,13 @@ Weiter: [Home Assistant Pi 5](/de/smart-home/home-assistant-raspberry-pi-5-insta
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)
 
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">ZHA oder Zigbee2MQTT für Einsteiger?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><strong>ZHA</strong> — eingebaut, kein MQTT-Broker nötig.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Beides auf einem Stick?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><strong>Nein</strong> — ein Koordinator, ein Stack gleichzeitig.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">SONOFF-Dongle bei Amazon.de?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><a href="/go/az-de-cb0f773ca9/">ZBDongle-E</a> — Firmware <code>ember</code> vs. <code>zstack</code> je nach Modell.</p></div></details>
+</section>
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p>Start mit <strong>ZHA</strong>, solange MQTT kein Hobby ist. Zu <strong>Zigbee2MQTT</strong> wechseln, wenn Topics oder Geräteunterstützung es verlangen — nach der Kompatibilitätsliste, nicht blind.</p>
-</section>
-
-<section class="gt-faq">
-<h2 id="gt-faq-title">Häufige Fragen</h2>
-<details class="gt-fold gt-fold--faq"><summary>ZHA oder Zigbee2MQTT für Einsteiger?</summary><p><strong>ZHA</strong> — eingebaut, kein Broker.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Beides auf einem Stick?</summary><p><strong>Nein.</strong> Ein Koordinator, ein Stack.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>SONOFF-Dongle Amazon.de?</summary><p><a href="/go/az-de-cb0f773ca9/">ZBDongle-E</a> — <code>ember</code> vs <code>zstack</code>.</p></details>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Mit <strong>ZHA</strong> starten, solange kein MQTT-Workflow geplant ist. Zu <strong>Zigbee2MQTT</strong> wechseln, wenn ein konkretes Gerät nur dort läuft — vorher Z2M-Liste prüfen, Neu-Pairing einkalkulieren.</p></div></article></div>
 </section>

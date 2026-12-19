@@ -21,9 +21,6 @@ Ein Saugroboter wird richtig nützlich, wenn er **von selbst startet** — wenn 
 <figcaption>Grüner Pfeil: der Roboter spricht im lokalen Netz mit Home Assistant. Oranger Pfeil: die Befehle laufen über die Cloud des Herstellers. Die Tabelle nennt den Weg, den die Home-Assistant-Dokumentation für jede Marke beschreibt.</figcaption>
 </figure>
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Unser HA-Tipp: Roborock mit lokaler Steuerung.</p></div></article></div></section>
-<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Marque locale ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Roborock et Roomba selon doc HA.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Dreame ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>HACS communautaire.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pièce par pièce ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>LiDAR recommandé.</p></div></details></div></section>
-
 ## Übersicht
 
 <div class="tableau empile">
@@ -123,3 +120,10 @@ Entitäts-ID anpassen.
 Noch keine Zentrale? [Home Assistant auf Raspberry Pi 5](/de/smart-home/home-assistant-raspberry-pi-5-installation/).
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Vor dem Kauf Integrationsseite und <strong>Local</strong> in der HA-Doku prüfen — <strong>Roborock</strong> und Roomba sind hier die verlässlichsten lokalen Kandidaten; Dreame nur mit HACS-Risiko.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Welche Marke lokal?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Roborock und Roomba laut HA-Doku — Modell exakt abgleichen.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Dreame in HA?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Keine offizielle Integration; Community über HACS, abhängig von Firmware.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Raumweise reinigen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>LiDAR-Kartierung — siehe <a href="/de/smart-home/saugroboter-navigation-lidar-kamera-gyro/">Navigation</a>.</p></div></details>
+</div></section>

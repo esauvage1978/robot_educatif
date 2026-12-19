@@ -32,11 +32,9 @@ faqSchema:
 </ul>
 </section>
 
-<p><em>Aktualisiert am 30. Oktober 2026.</em></p>
-
 Einige Links auf dieser Seite sind Affiliate-Links. Beim Kauf darüber kann eine Provision anfallen — ohne Mehrkosten für Sie.
 
-Du verwandelst deinen **mBot** in einen kleinen „Wächter“:
+Der **mBot** wird zum kleinen „Wächter“:
 
 - Er **überwacht**, was vor ihm liegt (mit dem **Ultraschallsensor**).
 - Wenn sich etwas bewegt und in die Zone „eindringt“, löst er einen **Alarm** aus:
@@ -322,11 +320,11 @@ USB für den Unterricht empfohlen.
 1 Sekunde Pause nach dem Alarm einbauen.
 
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
-<h2 id="gt-readalso-boost" class="visually-hidden">Read also</h2>
+<h2 id="gt-readalso-boost" class="visually-hidden">Mehr lesen</h2>
 <div class="ac-grid">
 <a href="/de/mbot-aktivitaet-entfernung-messen/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Entfernung messen</h3></a>
 <a href="/de/10-kostenlose-mbot-klassenprojekte/"><img src="/images/blog-thumbnails/10-projets-mbot-gratuits-classe-faciles.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>10 Klassenprojekte</h3></a>
 <a href="/de/erstes-mbot-programm/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Erstes Programm</h3></a>
 </div>
 </section>
-<aside class="rx-follow"><h3>Stay on topic</h3><p>Weitere mBot-Aktivitäten und Klassenreihen.</p></aside>
+<aside class="rx-follow"><h3>Mehr zum Thema</h3><p>Weitere mBot-Aktivitäten und Klassenreihen.</p></aside>

@@ -150,7 +150,7 @@ Die beiden mBot-Generationen vergleicht [mBot vs mBot2](/de/mbot-vs-mbot2/); all
 <div class="rx"><div class="cmp rx-one">
 <article class="cmp-c v">
 <div class="brand"><b>Makeblock</b> · Codey Rocky</div>
-<div><span class="pname">Codey Rocky für schnellen Start 6–8</span></div>
+<div><span class="pname">Codey Rocky: sofort fahren, 6–10 Jahre</span></div>
 <div class="cmp-body">
 <a href="/go/az-de-555286575e/" target="_blank" rel="sponsored nofollow noopener"><img src="/images/products/codey-rocky.webp" alt="Codey Rocky" width="300" height="300" loading="lazy" decoding="async" data-nozoom></a>
 </div>

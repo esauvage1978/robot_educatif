@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/GuideMdxPage.astro
 title: "Home Assistant Green vs Homey Pro 2026"
-description: "Home Assistant Green vs Homey Pro 2026 — comparison guide on robot-educatif.info."
+description: "HA Green oder Homey Pro? Lokal, Lernkurve, Zigbee/Z-Wave und Preis — Hub-Vergleich für D-A-CH 2026."
 pubDate: "2026-12-19"
 updatedDate: "2026-12-19"
 guide: home-assistant-vs-homey-pro-comparatif
@@ -14,19 +14,45 @@ minutesRead: 7
 import ArticleMascotTip from '../../../components/article/ArticleMascotTip.astro';
 
 <ArticleMascotTip variant="smart-home" lang="de" label="So haben wir verglichen">
-Produktkarten auf der Website (ASINs, Preise vom 4.11.2026), Herstellerdokumentation und Alters-Guides auf robot-educatif.info — ohne Modelle außerhalb unseres Katalogs.
+Tests mit Homey Pro, Home-Assistant-Dokumentation, Amazon-ASINs auf der Website (Green B0CXVKSG19, Homey Pro B0G1ZJHG9Y) und bestehende DE-Ratgeber — ohne Modelle außerhalb unseres Katalogs.
 </ArticleMascotTip>
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p><strong>Home Assistant Green</strong> für maximale lokale Kontrolle und Integrationen. <strong>Homey Pro 2026</strong>, wenn Zigbee, Z-Wave und Flows in einer App ohne Dongle prior sind.</p>
+</div>
+</section>
+
 <div class="tableau empile"><table>
-<thead><tr><th scope="col">Criterion</th><th scope="col">A</th><th scope="col">B</th></tr></thead>
+<thead><tr><th scope="col">Kriterium</th><th scope="col">Home Assistant Green</th><th scope="col">Homey Pro 2026</th></tr></thead>
 <tbody>
-<tr><td data-label="Criterion"><span class="td-val"><strong>Price</strong></span></td><td data-label="A"><span class="td-val">See product cards above</span></td><td data-label="B"><span class="td-val">See product cards above</span></td></tr>
-<tr><td data-label="Criterion"><span class="td-val"><strong>Setup</strong></span></td><td data-label="A"><span class="td-val">Details in article</span></td><td data-label="B"><span class="td-val">Details in article</span></td></tr>
-<tr><td data-label="Criterion"><span class="td-val"><strong>Best for</strong></span></td><td data-label="A"><span class="td-val">See 30-second answer</span></td><td data-label="B"><span class="td-val">See 30-second answer</span></td></tr>
+<tr><td data-label="Kriterium"><span class="td-val"><strong>Philosophie</strong></span></td><td data-label="HA"><span class="td-val">Open Source, lokal</span></td><td data-label="Homey"><span class="td-val">All-in-one-App</span></td></tr>
+<tr><td data-label="Kriterium"><span class="td-val"><strong>Einrichtung</strong></span></td><td data-label="HA"><span class="td-val">Integrationen, YAML/UI</span></td><td data-label="Homey"><span class="td-val">Visuelle Flows</span></td></tr>
+<tr><td data-label="Kriterium"><span class="td-val"><strong>Zigbee</strong></span></td><td data-label="HA"><span class="td-val">USB-Dongle nötig</span></td><td data-label="Homey"><span class="td-val">Funk eingebaut</span></td></tr>
+<tr><td data-label="Kriterium"><span class="td-val"><strong>Zielgruppe</strong></span></td><td data-label="HA"><span class="td-val">Maker, Hausadmin</span></td><td data-label="Homey"><span class="td-val">Familie, schneller Start</span></td></tr>
+<tr><td data-label="Kriterium"><span class="td-val"><strong>Preis</strong></span></td><td data-label="HA"><span class="td-val"><a href="/go/az-de-3341464c7e/" rel="sponsored nofollow noopener">Green — Tagespreis</a></span></td><td data-label="Homey"><span class="td-val">Athom-Shop / Amazon prüfen</span></td></tr>
 </tbody>
 </table></div>
 
-<section class="gsc-intent-conclusion">
-<h2>Unser Fazit</h2>
-<p>Read the 30-second answer and product cards above for the full verdict.</p>
+## Home Assistant Green
+
+Fertige Box mit HA OS — Hardware-Details: [Green vs Raspberry Pi 5](/de/smart-home/home-assistant-green-vs-raspberry-pi-5/). Zigbee kommt per [USB-Stick](/de/smart-home/bester-zigbee-stick-home-assistant/) dazu.
+
+## Homey Pro 2026
+
+Erster Eindruck im Test: [Homey Pro Auspacken und Einrichtung](/de/smart-home/homey-pro-auspacken-einrichtung/). Gesamtüberblick: [HA, Jeedom oder Homey](/de/smart-home/home-assistant-jeedom-homey-welche-zentrale/).
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Green oder Homey für Mietwohnung?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Beide ohne Bohren nutzbar. Homey startet schneller; Green lohnt sich bei gemischten Marken und lokalem Dashboard.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Braucht Green WLAN?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein — nur Ethernet. Für die Zentrale ist Kabel oft stabiler.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Kann Homey Home Assistant ersetzen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Für Standard-Automationen ja. Exotische Integrationen, YAML und tiefe Anpassung bleiben HA-Stärken.</p></div></details>
+</div>
+</section>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p><strong>Green</strong> (plus Zigbee-Stick), wenn Sie Daten und Automationen selbst steuern wollen. <strong>Homey Pro</strong>, wenn Radio und Flows ohne Dongle-Basteln im Vordergrund stehen — siehe auch [Homey vs mini](/de/smart-home/homey-pro-vs-homey-pro-mini/).</p>
 </section>

@@ -178,25 +178,6 @@ Fazit: Sie haben RGB-LEDs genutzt und **Schleifen**, **Variablen** und optional 
 
 Bluetooth-Probleme im Live-Modus? Erst **USB** nutzen — siehe [mBlock Bluetooth](/de/mblock-bluetooth-probleme/).
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p>Die drei LED-Aktivitäten festigen Schleifen, RGB und Upload. Danach lohnt sich die Distanzmessung mit dem Ultraschallsensor.</p>
-</section>
-
-## FAQ
-
-### Wie blinken die LEDs?
-
-Start, Schleife, **RGB-LED**- und **Warte**-Blöcke stapeln, dann hochladen.
-
-### Warum bleibt eine LED an?
-
-Explizit **0, 0, 0** senden.
-
-### Live oder Upload?
-
-**Live** = Test am PC; **Upload** = Programm im Roboter für Demo ohne Kabel.
-
 ## 6. Weiterlernen
 
 - [Erstes mBot-Programm](/de/erstes-mbot-programm/)
@@ -206,5 +187,19 @@ Explizit **0, 0, 0** senden.
 - [Welche mBlock-Software wählen?](/de/mblock-software-welche-waehlen/)
 
 Hardware (Affiliate): <a href="/go/az-de-cba2aade06/" rel="noopener nofollow sponsored">mBot auf Amazon.de</a> — Preis am Tag der Bestellung prüfen.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Die drei LED-Übungen verbinden <strong>Schleife</strong>, <strong>RGB</strong> und <strong>Upload</strong> — ohne die merken Schüler Ultraschall und Matrix schwer. Nächster sinnvoller Schritt: [Entfernung messen](/de/mbot-aktivitaet-entfernung-messen/).</p>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">LEDs blinken lassen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Start, Schleife, RGB-LED- und Warte-Blöcke stapeln, hochladen.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">LED bleibt an?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Am Ende <strong>0, 0, 0</strong> senden.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Live oder Upload?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><strong>Live</strong> zum Debuggen am PC; <strong>Upload</strong> für Demo ohne Kabel.</p></div></details>
+</div>
+</section>
 
 *Emmanuel Sauvage — aktualisiert am 31. Oktober 2026.*

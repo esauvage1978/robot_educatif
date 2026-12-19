@@ -35,7 +35,7 @@ Genannte Marken, Logos und Produkte bleiben Eigentum ihrer jeweiligen Inhaber. I
 
 ## 4. Affiliate-Links
 
-Einige Links auf der Website sind Affiliate-Links: Wenn Sie darüber einen berechtigten Kauf tätigen, kann der Herausgeber eine Provision erhalten, ohne Mehrkosten für Sie. Diese Einnahmen tragen zur Finanzierung der Website bei. Affiliate-Links sind in den deutschen Ratgebern als solche gekennzeichnet. Für die französischen Seiten nimmt die Website am Amazon-Partnerprogramm (amazon.fr) teil; die Einzelheiten stehen in den französischen Mentions légales.
+Einige Links auf der Website sind Affiliate-Links: Wenn Sie darüber einen berechtigten Kauf tätigen, kann der Herausgeber eine Provision erhalten, ohne Mehrkosten für Sie. Diese Einnahmen tragen zur Finanzierung der Website bei. Affiliate-Links sind in den deutschen Ratgebern als solche gekennzeichnet (z. B. `rel="sponsored"` und Hinweise im Fließtext). Deutsche Kaufempfehlungen verweisen auf **Amazon.de** über gekennzeichnete `/go/`-Weiterleitungen; Provision ohne Mehrkosten für Sie. Für die französischen Seiten gilt das Amazon-Partnerprogramm **amazon.fr** — Details in den französischen Mentions légales.
 
 ## 5. Gesponserte Artikel
 

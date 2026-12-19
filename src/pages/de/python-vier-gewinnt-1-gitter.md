@@ -10,7 +10,7 @@ faqSchema:
   - question: "Was bedeuten VIDE = 0, J1 = 1 und J2 = 2?"
     answer: "Konstanten für leer, Spieler 1 (später X), Spieler 2 (O). Zahlen halten die Logik in der Liste einfach."
   - question: "Wie prüfe ich Kapitel 1?"
-    answer: "python puissance4_chapitre_01.py ausführen: Grille 6 x 7 creee, untere Zeile mit einer 1 an Index 3 (drei Steine in derselben Spalte), Grille pleine ? False, OK-Hinweis auf Kapitel 2."
+    answer: "python puissance4_chapitre_01.py: 6×7-Gitter erzeugt, Testzeile mit Steinen in einer Spalte, volles Brett False, Hinweis auf Kapitel 2."
 heroImage: "/images/lot10/puissance4-ch1-terminal-output.webp"
 ---
 

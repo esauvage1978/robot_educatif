@@ -89,12 +89,6 @@ faqSchema:
 <div class="cmp-foot"><a class="cta v" href="/go/az-de-cba2aade06/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Angebot ansehen</span></a></div>
 <p class="when rx-affl">Partnerlink</p></article>
 </div></div>
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<div class="rx"><div class="cmp rx-one"><article class="cmp-c v"><div class="brand"><b>Makeblock</b> · mBot2</div>
-<div><span class="pname">mBot2 statt LEGO CS & AI</span></div>
-<div class="cmp-foot"><a class="cta v" href="/go/az-de-4ea6c3bb28/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>mBot2 auf Amazon.de</span></a></div>
-<p class="when rx-affl">Partnerlink</p></article></div></div></section>
-
 
 ## Was sich bei LEGO Education ändert
 
@@ -139,20 +133,22 @@ Vergleich SPIKE mit anderen Marken (FR, ausführlicher): [/alternatives-lego-spi
 | Offizielles LEGO-Curriculum | **Computer Science & AI** (Reseller / LEGO Education) |
 | FLL-Wettbewerb | SPIKE noch bis 2027–28; danach Regelwerk prüfen |
 
-<h2 id="faq">FAQ</h2>
-
-### Ist SPIKE Prime 2026 noch kaufbar?
-
-Nur über Händler mit Restbestand oder gebraucht. LEGO Education selbst verkauft es nicht mehr direkt.
-
-### Reicht mBot2 für den Informatikunterricht?
-
-Für **Algorithmen, Sensoren, Python** ja — viele Schulen nutzen mBlock statt der SPIKE-App. Curriculum-Mappen liegen bei Makeblock und auf dieser Site ([mBot-Stundenprojekte](/de/mbot-ein-stunden-projekte/)).
-
-### LEGO CS & AI oder mBot2?
-
-**LEGO**, wenn Steine und fertige Lernmodule Priorität haben. **mBot2**, wenn Budget und offene Software (mBlock, Python) zählen.
-
 [SPIKE-Vergleich (FR)](/alternatives-lego-spike-comparatif-2026/) · [mBot vs LEGO](/de/mbot-vs-lego-roboter/) · [mBot vs mBot2](/de/mbot-vs-mbot2/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<div class="rx"><div class="cmp rx-one"><article class="cmp-c v"><div class="brand"><b>Makeblock</b> · mBot2</div>
+<div><span class="pname">mBot2 statt LEGO CS &amp; AI</span></div>
+<div class="feat"><p><strong>LEGO CS &amp; AI</strong> (~340&nbsp;$) wenn Steine und offizielles Curriculum zählen; <strong>mBot2</strong> (~160&nbsp;€) wenn Python, WLAN und ein fahrender Roboter ohne Brick-Budget Priorität haben — SPIKE Prime nur noch über Händlerreste.</p></div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-de-4ea6c3bb28/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>mBot2 auf Amazon.de</span></a></div>
+<p class="when rx-affl">Partnerlink</p></article></div></div></section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">SPIKE Prime 2026 noch kaufbar?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nur Händlerreste oder Gebraucht — LEGO Education verkauft nicht mehr direkt.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Reicht mBot2 für Informatik?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Für Algorithmen, Sensoren und Python ja — siehe <a href="/de/mbot-ein-stunden-projekte/">Stundenprojekte</a>.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">LEGO CS &amp; AI oder mBot2?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>LEGO für Technic und FLL-nahe Mechanik; mBot2 für Budget und offene mBlock-Python-Pfade.</p></div></details>
+</div>
+</section>
 
 *Emmanuel Sauvage — Aktualisiert am 17. November 2026.*
