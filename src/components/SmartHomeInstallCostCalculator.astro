@@ -1,0 +1,174 @@
+---
+import {
+	HUB_CALC_OPTIONS,
+	DEVICE_UNIT_EUR,
+	PROTOCOL_UI,
+	copyLang,
+	marketFromLang,
+} from '../data/smartHomeProtocolHub.mjs';
+
+interface Props {
+	lang: string;
+}
+
+const { lang } = Astro.props;
+const copy = copyLang(lang);
+const ui = PROTOCOL_UI[copy] ?? PROTOCOL_UI.en;
+const market = marketFromLang(lang);
+const currency = ui.calc.currency;
+
+const payload = {
+	hubs: HUB_CALC_OPTIONS.map((h) => ({
+		id: h.id,
+		label: ui.hubOpts[h.id],
+		subscriptionEur: h.subscriptionEur,
+		hardwareEur: h.hardwareEur[market] ?? h.hardwareEur.us,
+	})),
+	devices: DEVICE_UNIT_EUR,
+	labels: ui.calc,
+	currency,
+};
+---
+
+<div class="shicc" data-shicc="" data-payload={JSON.stringify(payload)}>
+	<div class="shicc-grid">
+		<label>
+			{ui.calc.hub}
+			<select data-shicc-hub="">
+				{HUB_CALC_OPTIONS.map((h) => (
+					<option value={h.id}>{ui.hubOpts[h.id]}</option>
+				))}
+			</select>
+		</label>
+		{(
+			[
+				['door', 'door'],
+				['temp', 'temp'],
+				['motion', 'motion'],
+				['plug', 'plug'],
+				['light', 'light'],
+				['trv', 'trv'],
+			] as const
+		).map(([key, field]) => (
+			<label>
+				{ui.calc[key]}
+				<input type="number" min="0" max="99" value={key === 'door' ? 4 : key === 'temp' ? 2 : 0} data-shicc-field={field} />
+			</label>
+		))}
+	</div>
+	<div class="shicc-totals" aria-live="polite">
+		<p>
+			<strong data-shicc-out="hardware">{ui.calc.total}</strong>
+			<span data-shicc-val="hardware">—</span>
+		</p>
+		<p>
+			<strong data-shicc-out="sub">{ui.calc.sub}</strong>
+			<span data-shicc-val="sub">0 {currency}</span>
+		</p>
+		<p class="shicc-grand">
+			<strong data-shicc-out="grand">{ui.calc.grand}</strong>
+			<span data-shicc-val="grand">—</span>
+		</p>
+	</div>
+	<div class="shicc-tips">
+		<p><strong>{ui.calc.tips}</strong></p>
+		<ul>
+			<li>{ui.calc.tipMesh}</li>
+			<li>{ui.calc.tipLocal}</li>
+		</ul>
+	</div>
+</div>
+<style>
+	.shicc {
+		border: 1px solid rgba(43, 125, 233, 0.25);
+		border-radius: 14px;
+		padding: 1rem 1.1rem;
+		background: linear-gradient(135deg, rgba(43, 125, 233, 0.06), rgba(43, 125, 233, 0.02));
+		margin: 1.25rem 0 2rem;
+	}
+	.shicc-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+		gap: 0.75rem 1rem;
+	}
+	.shicc-grid label {
+		display: flex;
+		flex-direction: column;
+		gap: 0.35rem;
+		font-size: 0.88rem;
+		font-weight: 600;
+	}
+	.shicc-grid input,
+	.shicc-grid select {
+		font: inherit;
+		padding: 0.45rem 0.55rem;
+		border-radius: 8px;
+		border: 1px solid var(--surface-border);
+		min-height: 44px;
+	}
+	.shicc-totals {
+		margin-top: 1rem;
+		padding-top: 0.75rem;
+		border-top: 1px solid rgba(0, 0, 0, 0.08);
+	}
+	.shicc-totals p {
+		display: flex;
+		justify-content: space-between;
+		gap: 1rem;
+		margin: 0.35rem 0;
+	}
+	.shicc-grand {
+		font-size: 1.05rem;
+	}
+	.shicc-tips {
+		margin-top: 0.85rem;
+		font-size: 0.9rem;
+		color: rgb(var(--gray-dark));
+	}
+	.shicc-tips ul {
+		margin: 0.35rem 0 0;
+		padding-left: 1.15rem;
+	}
+</style>
+<script>
+	function initShicc(root) {
+		let data;
+		try {
+			data = JSON.parse(root.getAttribute('data-payload') || '{}');
+		} catch {
+			return;
+		}
+		const hubSel = root.querySelector('[data-shicc-hub]');
+		const fields = root.querySelectorAll('[data-shicc-field]');
+		const vals = {
+			hardware: root.querySelector('[data-shicc-val="hardware"]'),
+			sub: root.querySelector('[data-shicc-val="sub"]'),
+			grand: root.querySelector('[data-shicc-val="grand"]'),
+		};
+		const hubMap = Object.fromEntries((data.hubs || []).map((h) => [h.id, h]));
+		const dev = data.devices || {};
+		const cur = data.currency ?? data.labels?.currency ?? '$';
+
+		function recalc() {
+			const hub = hubMap[hubSel?.value || 'ha-green'];
+			if (!hub) return;
+			let devices = 0;
+			fields.forEach((input) => {
+				const k = input.getAttribute('data-shicc-field');
+				const n = Math.max(0, Number(input.value) || 0);
+				devices += n * (dev[k] || 0);
+			});
+			const hw = hub.hardwareEur + devices;
+			const sub = hub.subscriptionEur || 0;
+			const grand = hw + sub;
+			const fmt = (n) => `${Math.round(n)} ${cur}`;
+			if (vals.hardware) vals.hardware.textContent = fmt(hw);
+			if (vals.sub) vals.sub.textContent = fmt(sub);
+			if (vals.grand) vals.grand.textContent = fmt(grand);
+		}
+		hubSel?.addEventListener('change', recalc);
+		fields.forEach((f) => f.addEventListener('input', recalc));
+		recalc();
+	}
+	document.querySelectorAll('[data-shicc]').forEach(initShicc);
+</script>

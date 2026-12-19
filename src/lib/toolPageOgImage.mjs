@@ -28,6 +28,10 @@ const HUB_SEGMENT_IMAGES = [
 	{ test: /configurateur-projet-domotique|smart-home-project-catalog|proyecto-domotico|configuratore-progetto-domotica/i, image: '/images/products/home-assistant-green.webp' },
 	{ test: /diagnostic-par-symptome|symptom-diagnostic|diagnostico-sintoma|diagnostica-sintomo|stoerungssuche-symptom/i, image: '/images/products/sonoff-zbdongle-e.webp' },
 	{ test: /matrice-compatibilite|compatibility-matrix|kompatibilitaetsmatrix|matriz-compatibilidad|matrice-compatibilita/i, image: '/images/products/homey-pro-mini.webp' },
+	{
+		test: /matrice-protocoles-hubs|protocols-hubs-matrix|protokolle-hubs-matrix|matrice-protocolli-hub|matriz-protocolos-hubs|protocollen-hubs-matrix/i,
+		image: '/images/products/home-assistant-green.webp',
+	},
 	{ test: /pieces-detachees|spare-parts|ersatzteile|ricambi|repuestos/i, image: '/images/products/sonoff-snzb-02d.webp' },
 	{ test: /codes-erreurs|error-codes-troubleshooting|fehlercodes-stoerungen|codici-errore-risoluzione|codigos-error-solucion/i, image: '/images/products/sonoff-zbdongle-e.webp' },
 	{ test: /tableau-raspberry-hat|raspberry-hat/i, image: '/images/products/raspberry-pi-5-4gb.webp' },

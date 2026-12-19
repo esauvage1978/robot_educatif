@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-08T09:42:17.658Z",
-  "pageCount": 1150,
+  "pageCount": 1156,
   "outbound": {
     "/about/": [
       {
@@ -612,12 +612,12 @@
         "title": "Tale-Bot Pro von Matatalab: Test, Erfahrungen und Alter (5–9 Jahre)"
       },
       {
-        "href": "/de/smart-home/esp32-verkabelung-gpio-grundlagen/",
-        "title": "ESP32-Verkabelung: GPIO, 3,3 V, Pull-up"
+        "href": "/de/smart-home/protokolle-hubs-matrix-installationskosten/",
+        "title": "Protokolle Hubs Matrix Installationskosten"
       },
       {
-        "href": "/de/smart-home/heatzy-pilote-pro-test-steuerdraht-homey/",
-        "title": "Heatzy Pilote Pro im Test: Montage am Steuerdraht und Steuerung mit Homey Pro"
+        "href": "/de/smart-home/esp32-verkabelung-gpio-grundlagen/",
+        "title": "ESP32-Verkabelung: GPIO, 3,3 V, Pull-up"
       }
     ],
     "/de/bildungsroboter-2026-2027-kalender-kaufberater/": [
@@ -1984,12 +1984,12 @@
         "title": "Welche Smart-Home-Zentrale für Einsteiger?"
       },
       {
-        "href": "/de/smart-home/saugroboter-home-assistant/",
-        "title": "Saugroboter mit Home Assistant: Marken, Integration und lokale Steuerung"
+        "href": "/de/smart-home/protokolle-hubs-matrix-installationskosten/",
+        "title": "Protokolle Hubs Matrix Installationskosten"
       },
       {
-        "href": "/de/smart-home/smart-home-2027-home-assistant-homey-jeedom-alexa/",
-        "title": "Smart Home 2027: Home Assistant, Homey, Jeedom oder Alexa im Vergleich"
+        "href": "/de/smart-home/saugroboter-home-assistant/",
+        "title": "Saugroboter mit Home Assistant: Marken, Integration und lokale Steuerung"
       }
     ],
     "/de/smart-home/home-assistant-2026-10-matter-reolink-tuya-batterien/": [
@@ -2002,8 +2002,8 @@
         "title": "Homey Pro im Test: Auspacken und Einrichtung (Teil 1)"
       },
       {
-        "href": "/de/smart-home/garagentor-smartphone-esp32-esphome/",
-        "title": "Garagentor per Smartphone: ESP32, ESPHome und Home Assistant"
+        "href": "/de/smart-home/protokolle-hubs-matrix-installationskosten/",
+        "title": "Protokolle Hubs Matrix Installationskosten"
       }
     ],
     "/de/smart-home/home-assistant-green-vs-raspberry-pi-5/": [
@@ -2172,6 +2172,20 @@
       {
         "href": "/de/smart-home/smart-home-protokolle-zigbee-wifi-thread-matter/",
         "title": "Smart-Home-Protokolle: Zigbee, WLAN, Z-Wave, Thread und Matter erklärt"
+      }
+    ],
+    "/de/smart-home/protokolle-hubs-matrix-installationskosten/": [
+      {
+        "href": "/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/",
+        "title": "Kompatibilitaetsmatrix Home Assistant Homey Zigbee Matter"
+      },
+      {
+        "href": "/de/smart-home/smart-home-glossar/",
+        "title": "Smart-Home-Glossar: wichtige Begriffe"
+      },
+      {
+        "href": "/de/smart-home/",
+        "title": "Smart-Home-Ratgeber für Deutschland, Österreich und die Schweiz"
       }
     ],
     "/de/smart-home/raspberry-pi-bewegungsmelder-beleuchtung/": [
@@ -2748,6 +2762,20 @@
       {
         "href": "/domotique/",
         "title": "Domotique — guides et projets"
+      }
+    ],
+    "/domotique/matrice-protocoles-hubs-domotique/": [
+      {
+        "href": "/domotique/diagnostic-par-symptome/",
+        "title": "Diagnostic PAR Symptome"
+      },
+      {
+        "href": "/domotique/raspberry-pi-station-meteo-bme280-historique/",
+        "title": "Station météo Raspberry Pi avec BME280 et historique SQLite : tuto + code"
+      },
+      {
+        "href": "/domotique/erreurs-debutant-domotique-faq/",
+        "title": "Erreurs de débutant en domotique (FAQ)"
       }
     ],
     "/domotique/pieces-detachees-capteurs-compatibles-moins-cher/": [
@@ -4804,16 +4832,16 @@
     ],
     "/en/python-journal-cli-1-architecture/": [
       {
+        "href": "/en/smart-home/protocols-hubs-matrix-installation-cost/",
+        "title": "Protocols Hubs Matrix Installation Cost"
+      },
+      {
         "href": "/en/scratch-activity-square/",
         "title": "How to draw a square in Scratch (easy activity)"
       },
       {
         "href": "/en/programming-gifts-for-teens/",
         "title": "Programming gifts for teens: Christmas 2026 shortlist"
-      },
-      {
-        "href": "/en/arduino-c-sketch-structure-serial/",
-        "title": "Arduino lesson 1: setup(), loop() and Serial Monitor"
       }
     ],
     "/en/python-journal-cli-2-generators/": [
@@ -5656,12 +5684,12 @@
         "title": "Sphero Blueprint Robotics (2026): modular high-school robot review"
       },
       {
-        "href": "/en/smart-home/robot-vacuum-under-200/",
-        "title": "Best robot vacuums under £200 / $200 in 2026"
+        "href": "/en/smart-home/error/ha-usb-probe-yellow/",
+        "title": "Home Assistant Yellow — Failed to probe (/dev/ttyAMA1)"
       },
       {
-        "href": "/en/smart-home/raspberry-pi-pir-motion-sensor-lighting/",
-        "title": "Raspberry Pi PIR motion sensor for Home Assistant lighting"
+        "href": "/en/smart-home/robot-vacuum-under-200/",
+        "title": "Best robot vacuums under £200 / $200 in 2026"
       }
     ],
     "/en/smart-home/esp32-smart-home-project-ideas/": [
@@ -5684,12 +5712,12 @@
         "title": "Getting started in home automation: beginner guides hub"
       },
       {
-        "href": "/en/smart-home/homey-pro-mini-unboxing-setup/",
-        "title": "Homey Pro mini: unboxing and setup (part 1)"
+        "href": "/en/smart-home/protocols-hubs-matrix-installation-cost/",
+        "title": "Protocols Hubs Matrix Installation Cost"
       },
       {
-        "href": "/en/smart-home/best-zigbee-dongle-home-assistant/",
-        "title": "Best Zigbee dongle for Home Assistant (2026): compared"
+        "href": "/en/smart-home/homey-pro-mini-unboxing-setup/",
+        "title": "Homey Pro mini: unboxing and setup (part 1)"
       }
     ],
     "/en/smart-home/esp32-wiring-gpio-basics/": [
@@ -5768,8 +5796,8 @@
         "title": "Robot Vacuums"
       },
       {
-        "href": "/en/smart-home/error/tapo-p110-klap-1002/",
-        "title": "Tapo P110 — erreur 1002 / KLAP handshake failed (HA)"
+        "href": "/en/smart-home/error/homey-matter-mdns-ipv6/",
+        "title": "Homey — Matter pairing failed (0x000005 / mDNS IPv6)"
       },
       {
         "href": "/en/smart-home/error/shelly-mdns-coiot-lost/",
@@ -5974,16 +6002,16 @@
     ],
     "/en/smart-home/install-home-assistant-raspberry-pi-5/": [
       {
+        "href": "/en/smart-home/protocols-hubs-matrix-installation-cost/",
+        "title": "Protocols Hubs Matrix Installation Cost"
+      },
+      {
         "href": "/en/smart-home/error/sonoff-zigbee-bridge-pro-offline/",
         "title": "Sonoff Bridge Pro — coordinateur offline (eWeLink)"
       },
       {
         "href": "/en/smart-home/error/tapo-p110-klap-1002/",
         "title": "Tapo P110 — erreur 1002 / KLAP handshake failed (HA)"
-      },
-      {
-        "href": "/en/smart-home/raspberry-pi-pir-motion-lighting/",
-        "title": "Raspberry Pi PIR motion sensor for Home Assistant lighting"
       }
     ],
     "/en/smart-home/matter-1-6-new-features-nfc-setup/": [
@@ -6012,6 +6040,20 @@
       {
         "href": "/en/smart-home/error/arduino-permission-denied-linux/",
         "title": "Arduino / mBlock — permission denied sur le port série (Linux)"
+      }
+    ],
+    "/en/smart-home/protocols-hubs-matrix-installation-cost/": [
+      {
+        "href": "/en/smart-home/error/aqara-hub-m3-matter-migration/",
+        "title": "Aqara Hub M3 — erreur migration Matter / perte capteurs Zigbee"
+      },
+      {
+        "href": "/en/smart-home/raspberry-pi-co2-scd41-home-assistant/",
+        "title": "Raspberry Pi CO₂ sensor (SCD41) with Home Assistant and MQTT"
+      },
+      {
+        "href": "/en/smart-home/error/homey-matter-failed/",
+        "title": "Homey — « Matter pairing failed »"
       }
     ],
     "/en/smart-home/raspberry-pi-co2-scd41-home-assistant/": [
@@ -6412,12 +6454,12 @@
         "title": "Robotics kit for adult beginners: what to choose in 2026"
       },
       {
-        "href": "/en/smart-home/first-smart-home-automations/",
-        "title": "First useful smart home automations"
+        "href": "/en/smart-home/protocols-hubs-matrix-installation-cost/",
+        "title": "Protocols Hubs Matrix Installation Cost"
       },
       {
-        "href": "/en/smart-home/smart-home-trends-2027-ces-mmwave-local-ai-energy/",
-        "title": "Smart home trends 2027: CES, mmWave, local AI and energy without subscriptions"
+        "href": "/en/smart-home/first-smart-home-automations/",
+        "title": "First useful smart home automations"
       }
     ],
     "/en/when-to-start-coding-with-kids/": [
@@ -6616,12 +6658,12 @@
         "title": "Sensor de apertura de puerta (reed) en Raspberry Pi con notificación al móvil"
       },
       {
-        "href": "/es/domotica/sensor-temperatura-zigbee/",
-        "title": "Sensor temperatura Zigbee Home Assistant: comparativa 2026"
+        "href": "/es/domotica/matriz-protocolos-hubs-costo-instalacion/",
+        "title": "Matriz Protocolos Hubs Costo Instalacion"
       },
       {
-        "href": "/es/domotica/hogar-inteligente-2027-home-assistant-homey-jeedom-alexa/",
-        "title": "Hogar inteligente 2027: comparativa Home Assistant, Homey, Jeedom y Alexa"
+        "href": "/es/domotica/sensor-temperatura-zigbee/",
+        "title": "Sensor temperatura Zigbee Home Assistant: comparativa 2026"
       }
     ],
     "/es/aviso-legal/": [
@@ -6682,16 +6724,16 @@
     ],
     "/es/colaboracion/": [
       {
-        "href": "/es/mbot-opinion-vale-la-pena/",
-        "title": "Opinión mBot 2026: ¿merece la pena comprarlo para un niño?"
-      },
-      {
         "href": "/es/domotica/instalar-esphome-home-assistant/",
         "title": "Instalar ESPHome en Home Assistant"
       },
       {
         "href": "/es/domotica/home-assistant-green-vs-raspberry-pi-5/",
         "title": "Home Assistant Green vs Raspberry Pi 5: ¿cuál elegir (2026)?"
+      },
+      {
+        "href": "/es/domotica/sensor-temperatura-zigbee/",
+        "title": "Sensor temperatura Zigbee Home Assistant: comparativa 2026"
       }
     ],
     "/es/conecta-4-python-1-tablero/": [
@@ -7128,6 +7170,20 @@
         "title": "Home Assistant Green vs Raspberry Pi 5: ¿cuál elegir (2026)?"
       }
     ],
+    "/es/domotica/matriz-protocolos-hubs-costo-instalacion/": [
+      {
+        "href": "/es/domotica/proyectos/",
+        "title": "Proyectos"
+      },
+      {
+        "href": "/es/domotica/primeros-dispositivos-domotica-comprar/",
+        "title": "Primeros dispositivos de domótica a comprar"
+      },
+      {
+        "href": "/es/domotica/proyectos/porton-electrico-desde-el-telefono/",
+        "title": "Abrir un portón eléctrico desde el teléfono"
+      }
+    ],
     "/es/domotica/matter-1-6-novedades-nfc-casa-inteligente/": [
       {
         "href": "/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/",
@@ -7138,8 +7194,8 @@
         "title": "Sensor CO2 SCD41 en Raspberry Pi y Home Assistant"
       },
       {
-        "href": "/es/domotica/instalar-home-assistant-raspberry-pi-5/",
-        "title": "Instalar Home Assistant en Raspberry Pi 5: guía completa 2026"
+        "href": "/es/domotica/matriz-protocolos-hubs-costo-instalacion/",
+        "title": "Matriz Protocolos Hubs Costo Instalacion"
       }
     ],
     "/es/domotica/matter-thread-zigbee-wifi-que-protocolo-2027/": [
@@ -7852,8 +7908,8 @@
         "title": "Robot aspirador por menos de 200 €: selección 2026"
       },
       {
-        "href": "/es/mbot-vs-lego-robot/",
-        "title": "mBot vs robot LEGO: ¿cuál es mejor?"
+        "href": "/es/mbot-opinion-vale-la-pena/",
+        "title": "Opinión mBot 2026: ¿merece la pena comprarlo para un niño?"
       }
     ],
     "/es/mbot-opinion-vale-la-pena/": [
@@ -8338,12 +8394,12 @@
         "title": "Home Assistant 2026.10 (7 oct 2026): Matter, Reolink, Tuya local y baterías"
       },
       {
-        "href": "/es/domotica/respaldo-electrico-home-assistant/",
-        "title": "Respaldo eléctrico Home Assistant: SAI, estación y NUT"
+        "href": "/es/mbot-mi-primer-robot-educativo/",
+        "title": "Robot mBot Makeblock: mi primer robot educativo"
       },
       {
-        "href": "/es/domotica/como-empezar/",
-        "title": "Domótica para principiantes: ¿por dónde empezar en 2026?"
+        "href": "/es/domotica/respaldo-electrico-home-assistant/",
+        "title": "Respaldo eléctrico Home Assistant: SAI, estación y NUT"
       }
     ],
     "/es/robot-programable-8-anos/": [
@@ -9124,6 +9180,20 @@
         "title": "Progetti"
       }
     ],
+    "/it/domotica/matrice-protocolli-hub-costo-installazione/": [
+      {
+        "href": "/it/domotica/codici-errore-risoluzione-zigbee-home-assistant-shelly/",
+        "title": "Codici Errore Risoluzione Zigbee Home Assistant Shelly"
+      },
+      {
+        "href": "/it/domotica/porta-garage-rele-nodon-homey/",
+        "title": "Porta del garage connessa: relè NodOn e Homey Pro"
+      },
+      {
+        "href": "/it/domotica/raspberry-pi-sensore-porta-notifica/",
+        "title": "Sensore apertura porta (reed) su Raspberry Pi con notifica smartphone"
+      }
+    ],
     "/it/domotica/matter-1-6-novita-nfc-smart-home/": [
       {
         "href": "/it/domotica/sensore-temperatura-zigbee/",
@@ -9190,8 +9260,8 @@
         "title": "Tendenze domotica 2027: CES, mmWave, IA locale ed energia senza abbonamento"
       },
       {
-        "href": "/it/domotica/domotica-in-affitto-senza-lavori/",
-        "title": "Domotica in affitto: cosa si può installare senza lavori?"
+        "href": "/it/domotica/matrice-protocolli-hub-costo-installazione/",
+        "title": "Matrice Protocolli HUB Costo Installazione"
       }
     ],
     "/it/domotica/porta-garage-smartphone-esp32-esphome/": [
@@ -9326,12 +9396,12 @@
         "title": "Sensore apertura porta (reed) su Raspberry Pi con notifica smartphone"
       },
       {
-        "href": "/it/domotica/prime-automazioni-domotica/",
-        "title": "Prime automazioni domotica utili"
+        "href": "/it/domotica/matrice-protocolli-hub-costo-installazione/",
+        "title": "Matrice Protocolli HUB Costo Installazione"
       },
       {
-        "href": "/it/domotica/home-assistant-jeedom-homey-quale-sistema/",
-        "title": "Home Assistant, Jeedom, Homey o box commerciali: quale « cervello » per la domotica?"
+        "href": "/it/domotica/prime-automazioni-domotica/",
+        "title": "Prime automazioni domotica utili"
       }
     ],
     "/it/domotica/raspberry-pi-sensore-movimento-luci/": [
@@ -9424,12 +9494,12 @@
         "title": "Sensore apertura porta (reed) su Raspberry Pi con notifica smartphone"
       },
       {
-        "href": "/it/domotica/agente-ia-homey-chiave-api-advanced-flow/",
-        "title": "Un agente IA crea i miei Advanced Flow Homey con una chiave API"
+        "href": "/it/domotica/matrice-protocolli-hub-costo-installazione/",
+        "title": "Matrice Protocolli HUB Costo Installazione"
       },
       {
-        "href": "/it/domotica/progetti/cancello-elettrico-dal-telefono/",
-        "title": "Aprire un cancello elettrico dal telefono"
+        "href": "/it/domotica/agente-ia-homey-chiave-api-advanced-flow/",
+        "title": "Un agente IA crea i miei Advanced Flow Homey con una chiave API"
       }
     ],
     "/it/domotica/robot-lavapavimenti-stazione-autopulente/": [
@@ -9624,8 +9694,8 @@
         "title": "ELEGOO: il nostro parere sul marchio (Smart Robot Car V4.0)"
       },
       {
-        "href": "/it/miglior-robot-educativo-2026/",
-        "title": "Quale robot educativo scegliere nel 2026?"
+        "href": "/it/attivita-mbot-far-lampeggiare-led/",
+        "title": "Programma mBot: far lampeggiare i LED (mBlock)"
       }
     ],
     "/it/forza-quattro-python-3-turni/": [
@@ -9658,16 +9728,16 @@
     ],
     "/it/forza-quattro-python-5-pareggio/": [
       {
-        "href": "/it/miglior-robot-educativo-2026/",
-        "title": "Quale robot educativo scegliere nel 2026?"
-      },
-      {
         "href": "/it/installare-mblock-5-windows/",
         "title": "Installare mBlock 5 su Windows 10/11 (driver CH340)"
       },
       {
         "href": "/it/forza-quattro-python-3-turni/",
         "title": "Forza Quattro in Python, capitolo 3: colonne e turni"
+      },
+      {
+        "href": "/it/robot-programmabile-12-anni/",
+        "title": "Robot programmabile 12 anni: mBot2, ELEGOO o Raspberry Pi 5"
       }
     ],
     "/it/forza-quattro-python-6-partita-completa/": [
@@ -10106,16 +10176,16 @@
     ],
     "/it/partner/": [
       {
+        "href": "/it/mbot3-data-uscita-voci-mbot2-rover-alternative/",
+        "title": "mBot3: data di uscita, voci e alternative (mBot2 Rover, 2026)"
+      },
+      {
         "href": "/it/unboxing-osoyoo-sport-car-v1/",
         "title": "Unboxing OSOYOO Sport Car V1.0: tutto nella confezione, batteria ricaricabile inclusa, 6 lezioni gratuite (Wi-Fi, ostacoli, seguito linea)"
       },
       {
         "href": "/it/mblock-bluetooth-problemi/",
         "title": "mBlock Bluetooth: il mBot non si connette (soluzioni)"
-      },
-      {
-        "href": "/it/robot-programmabile-5-anni/",
-        "title": "Robot a 5 anni senza schermo: Botley, Bee-Bot o Code & Go"
       }
     ],
     "/it/partnership/": [
@@ -10506,8 +10576,8 @@
         "title": "Robot aspirapolvere sotto 200 euro: la nostra selezione 2026"
       },
       {
-        "href": "/it/mbot3-data-uscita-voci-mbot2-rover-alternative/",
-        "title": "mBot3: data di uscita, voci e alternative (mBot2 Rover, 2026)"
+        "href": "/it/domotica/home-assistant-jeedom-homey-quale-sistema/",
+        "title": "Home Assistant, Jeedom, Homey o box commerciali: quale « cervello » per la domotica?"
       }
     ],
     "/it/robot-programmabile-6-anni/": [
@@ -10722,16 +10792,16 @@
     ],
     "/it/unboxing-osoyoo-sport-car-v1/": [
       {
-        "href": "/it/mbot3-data-uscita-voci-mbot2-rover-alternative/",
-        "title": "mBot3: data di uscita, voci e alternative (mBot2 Rover, 2026)"
-      },
-      {
         "href": "/it/lego-education-computer-science-ai-2026-alternative-spike-prime/",
         "title": "LEGO Education Computer Science & AI (2026): prezzo e alternative a Spike"
       },
       {
         "href": "/it/domotica/home-assistant-jeedom-homey-quale-sistema/",
         "title": "Home Assistant, Jeedom, Homey o box commerciali: quale « cervello » per la domotica?"
+      },
+      {
+        "href": "/it/shelly-gen4-quale-modulo-scegliere/",
+        "title": "Shelly Gen4: quale modulo scegliere per la domotica (1, 1PM, 2PM, i4, 1L)"
       }
     ],
     "/it/utilizzo-osoyoo-sport-car-v1/": [
@@ -10804,12 +10874,12 @@
         "title": "LEGO Education: merkgids SPIKE, WeDo en BricQ"
       },
       {
-        "href": "/nl/smart-home/error/",
-        "title": "Error"
+        "href": "/nl/smart-home/protocollen-hubs-matrix-installatiekosten/",
+        "title": "Protocollen Hubs Matrix Installatiekosten"
       },
       {
-        "href": "/nl/unboxing-joy-pi-note-2-raspberry-pi-5/",
-        "title": "Unboxing Joy-Pi Note II: de Raspberry Pi 5-werkplaatskoffer (8 GB) van Joy-IT, zeer compleet en uitstekend afgewerkt"
+        "href": "/nl/smart-home/error/",
+        "title": "Error"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -11028,8 +11098,8 @@
         "title": "Beste Programmeerbare Robot Voor Kinderen"
       },
       {
-        "href": "/nl/adverteren/",
-        "title": "Adverteren"
+        "href": "/nl/smart-home/protocollen-hubs-matrix-installatiekosten/",
+        "title": "Protocollen Hubs Matrix Installatiekosten"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -11050,8 +11120,8 @@
         "title": "Elegoo Kerst Sale 2026"
       },
       {
-        "href": "/nl/mblock-software-welke-kiezen/",
-        "title": "mBlock 5, app of Python: welke software voor de mBot?"
+        "href": "/nl/smart-home/protocollen-hubs-matrix-installatiekosten/",
+        "title": "Protocollen Hubs Matrix Installatiekosten"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -11064,16 +11134,16 @@
     ],
     "/nl/mblock-software-welke-kiezen/": [
       {
-        "href": "/nl/lego-education-merk/",
-        "title": "LEGO Education: merkgids SPIKE, WeDo en BricQ"
-      },
-      {
         "href": "/nl/beste-programmeerbare-robot-voor-kinderen/",
         "title": "Beste Programmeerbare Robot Voor Kinderen"
       },
       {
         "href": "/nl/prijsdalingen/",
         "title": "Prijsdalingen bij partners"
+      },
+      {
+        "href": "/nl/partnership/",
+        "title": "Partnership"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -11182,8 +11252,8 @@
         "title": "Een AI-agent maakt mijn Homey Advanced Flows met een API-sleutel"
       },
       {
-        "href": "/nl/mbot-vs-lego-robot/",
-        "title": "mBot vs LEGO-robot: welke is beter?"
+        "href": "/nl/smart-home/protocollen-hubs-matrix-installatiekosten/",
+        "title": "Protocollen Hubs Matrix Installatiekosten"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -11244,12 +11314,12 @@
         "title": "mBlock 5, app of Python: welke software voor de mBot?"
       },
       {
-        "href": "/nl/gmktec-m6-ultra-home-assistant-server/",
-        "title": "GMKtec M6 Ultra als domoticaserver: Home Assistant, Homey en lokale spraakassistent"
+        "href": "/nl/smart-home/protocollen-hubs-matrix-installatiekosten/",
+        "title": "Protocollen Hubs Matrix Installatiekosten"
       },
       {
-        "href": "/nl/eerste-stappen-esp32-esphome-homey-pro/",
-        "title": "Eerste stappen met een ESP32 op ESPHome: de Plant Monitor aansluiten en toevoegen aan de Homey Pro"
+        "href": "/nl/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra als domoticaserver: Home Assistant, Homey en lokale spraakassistent"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -11326,6 +11396,28 @@
         "title": "Elegoo Kerst Sale 2026"
       }
     ],
+    "/nl/smart-home/protocollen-hubs-matrix-installatiekosten/": [
+      {
+        "href": "/nl/lego-education-merk/",
+        "title": "LEGO Education: merkgids SPIKE, WeDo en BricQ"
+      },
+      {
+        "href": "/nl/smart-home/error/",
+        "title": "Error"
+      },
+      {
+        "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
+        "title": "Ecovacs Kerstactie 2026"
+      },
+      {
+        "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
+        "title": "Elegoo Kerst Sale 2026"
+      },
+      {
+        "href": "/nl/adverteren/",
+        "title": "Adverteren"
+      }
+    ],
     "/nl/smart-home/topics/": [
       {
         "href": "/nl/heatzy-pilote-pro-test-stuurdraad-homey/",
@@ -11336,8 +11428,8 @@
         "title": "Unboxing Joy-Pi Note II: de Raspberry Pi 5-werkplaatskoffer (8 GB) van Joy-IT, zeer compleet en uitstekend afgewerkt"
       },
       {
-        "href": "/nl/unboxing-monkmakes-plant-monitor/",
-        "title": "Unboxing MonkMakes Plant Monitor: de plantsensor en twee MonkMakes-luidsprekers in foto's"
+        "href": "/nl/smart-home/protocollen-hubs-matrix-installatiekosten/",
+        "title": "Protocollen Hubs Matrix Installatiekosten"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12030,12 +12122,12 @@
         "title": "Robot pédagogique pour l'école : guide enseignants 2026"
       },
       {
-        "href": "/mbot-mon-premier-robot-educatif/",
-        "title": "mBot, mon premier robot éducatif : avis et prise en main"
-      },
-      {
         "href": "/domotique/configurateur-projet-domotique/",
         "title": "Configurateur Projet Domotique"
+      },
+      {
+        "href": "/domotique/test-heatzy-pilote-pro-fil-pilote-homey/",
+        "title": "Test Heatzy Pilote Pro : installation sur fil pilote et pilotage avec Homey Pro"
       }
     ],
     "/c-arduino-conditions-capteurs-actionneurs/": [
@@ -12496,8 +12588,8 @@
         "title": "Meilleur robot pour enfant de 4 ans : guide complet 2026"
       },
       {
-        "href": "/accessoires-mbot-par-ou-commencer/",
-        "title": "Accessoires mBot : capteurs, packs et pièces à acheter"
+        "href": "/domotique/matrice-protocoles-hubs-domotique/",
+        "title": "Matrice Protocoles Hubs Domotique"
       }
     ],
     "/mblock-en-ligne-programmer-sans-installer/": [
@@ -12538,8 +12630,8 @@
         "title": "Soldes Noel Elegoo 2026"
       },
       {
-        "href": "/mbot-mon-premier-robot-educatif/",
-        "title": "mBot, mon premier robot éducatif : avis et prise en main"
+        "href": "/parcours-scratch-python-6-semaines/",
+        "title": "Parcours Scratch Python 6 Semaines"
       }
     ],
     "/mbot-mon-premier-robot-educatif/": [
@@ -12730,12 +12822,12 @@
         "title": "Glossaire de la domotique : termes essentiels"
       },
       {
-        "href": "/mbot-avis-faut-il-acheter-pour-un-enfant/",
-        "title": "mBot avis et prix 2026 : faut-il l'acheter pour enfant ?"
-      },
-      {
         "href": "/mblock-bluetooth-erreurs-frequentes-depannage/",
         "title": "mBlock Bluetooth : mBot ne se connecte pas ? Solutions"
+      },
+      {
+        "href": "/domotique/code-erreur/shelly-pro-3em-negative-power/",
+        "title": "Shelly Pro 3EM — puissance négative (CT)"
       }
     ],
     "/programmation-enfant-a-quel-age-commencer/": [
@@ -14070,16 +14162,16 @@
     ],
     "/sphero-blueprint-robotics-presentation-avis-robot-modulaire/": [
       {
+        "href": "/mbot-avis-faut-il-acheter-pour-un-enfant/",
+        "title": "mBot avis et prix 2026 : faut-il l'acheter pour enfant ?"
+      },
+      {
         "href": "/utilisation-osoyoo-sport-car-v1-arduino/",
         "title": "OSOYOO Sport Car V1.0 : prise en main, premier programme Arduino et test de la direction"
       },
       {
         "href": "/quel-robot-acheter-enfant-8-ans-guide-achat/",
         "title": "Robot enfant 8 ans : quel robot programmable offrir en 2026 ?"
-      },
-      {
-        "href": "/python-conditions-if-else/",
-        "title": "Python — conditions (if, elif, else)"
       }
     ],
     "/telecharger-mblock-5-gratuit-guide-2026/": [
@@ -14232,8 +14324,8 @@
         "title": "ZHA — « Failed to probe » / appairage impossible"
       },
       {
-        "href": "/domotique/code-erreur/ha-yellow-poe-cm4/",
-        "title": "Home Assistant Yellow — PoE / CM4 ne démarre pas (LED jaune)"
+        "href": "/domotique/diagnostic-par-symptome/",
+        "title": "Diagnostic PAR Symptome"
       }
     ],
     "/domotique/debuter-domotique-par-ou-commencer/": [
@@ -14274,8 +14366,8 @@
         "title": "Tendances domotique 2027 : CES, mmWave, IA locale et énergie sans abonnement"
       },
       {
-        "href": "/domotique/projets-esp32/",
-        "title": "Projets Esp32"
+        "href": "/domotique/rubrique/esp32/",
+        "title": "Esp32"
       }
     ],
     "/domotique/erreurs-debutant-domotique-faq/": [
@@ -14316,8 +14408,8 @@
         "title": "Quelle box domotique choisir quand on débute ?"
       },
       {
-        "href": "/domotique/code-erreur/ha-yellow-poe-cm4/",
-        "title": "Home Assistant Yellow — PoE / CM4 ne démarre pas (LED jaune)"
+        "href": "/domotique/code-erreur/",
+        "title": "Code Erreur"
       }
     ],
     "/domotique/glossaire-domotique/": [
@@ -14386,8 +14478,8 @@
         "title": "Piloter un radiateur électrique (fil pilote ou contacteur) avec Shelly et Zigbee sous Home Assistant ou Homey : schéma diode, délestage et économies"
       },
       {
-        "href": "/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/",
-        "title": "Matrice Compatibilite Home Assistant Homey Zigbee Matter"
+        "href": "/domotique/code-erreur/ha-yellow-poe-cm4/",
+        "title": "Home Assistant Yellow — PoE / CM4 ne démarre pas (LED jaune)"
       }
     ],
     "/domotique/home-assistant-zigbee2mqtt-ou-zha/": [
@@ -14456,8 +14548,8 @@
         "title": "Configurateur Projet Domotique"
       },
       {
-        "href": "/domotique/rubrique/esp32/",
-        "title": "Esp32"
+        "href": "/domotique/code-erreur/",
+        "title": "Code Erreur"
       }
     ],
     "/domotique/meilleur-dongle-zigbee-home-assistant/": [
@@ -14596,8 +14688,8 @@
         "title": "Erreurs de débutant en domotique (FAQ)"
       },
       {
-        "href": "/domotique/code-erreur/ha-yellow-poe-cm4/",
-        "title": "Home Assistant Yellow — PoE / CM4 ne démarre pas (LED jaune)"
+        "href": "/domotique/esp32-esphome-capteur-temperature/",
+        "title": "Capteur température ESP32 + ESPHome (tuto Home Assistant)"
       }
     ],
     "/domotique/quelle-box-domotique-choisir-debutant/": [
@@ -14798,12 +14890,12 @@
     ],
     "/domotique/test-heatzy-pilote-pro-fil-pilote-homey/": [
       {
-        "href": "/domotique/code-erreur/ha-yellow-poe-cm4/",
-        "title": "Home Assistant Yellow — PoE / CM4 ne démarre pas (LED jaune)"
-      },
-      {
         "href": "/domotique/",
         "title": "Domotique — guides et projets"
+      },
+      {
+        "href": "/domotique/code-erreur/ha-yellow-poe-cm4/",
+        "title": "Home Assistant Yellow — PoE / CM4 ne démarre pas (LED jaune)"
       },
       {
         "href": "/domotique/quelle-carte-esp32-choisir-domotique/",
@@ -20580,19 +20672,23 @@
     ],
     "/uk/python-journal-cli-1-architecture/": [
       {
+        "href": "/uk/smart-home/protocols-hubs-matrix-installation-cost/",
+        "title": "Protocols Hubs Matrix Installation Cost"
+      },
+      {
         "href": "/uk/scratch-activity-square/",
         "title": "Scratch Activity Square"
       },
       {
         "href": "/uk/programming-gifts-for-teens/",
         "title": "Programming Gifts FOR Teens"
-      },
-      {
-        "href": "/uk/arduino-c-sketch-structure-serial/",
-        "title": "Arduino C Sketch Structure Serial"
       }
     ],
     "/ca/python-journal-cli-1-architecture/": [
+      {
+        "href": "/ca/smart-home/protocols-hubs-matrix-installation-cost/",
+        "title": "Protocols Hubs Matrix Installation Cost"
+      },
       {
         "href": "/ca/scratch-activity-square/",
         "title": "Scratch Activity Square"
@@ -20600,10 +20696,6 @@
       {
         "href": "/ca/programming-gifts-for-teens/",
         "title": "Programming Gifts FOR Teens"
-      },
-      {
-        "href": "/ca/arduino-c-sketch-structure-serial/",
-        "title": "Arduino C Sketch Structure Serial"
       }
     ],
     "/uk/python-journal-cli-2-generators/": [
@@ -22280,12 +22372,12 @@
         "title": "Sphero Blueprint Robotics Review Modular Robot"
       },
       {
-        "href": "/uk/smart-home/robot-vacuum-under-200/",
-        "title": "Robot Vacuum Under 200"
+        "href": "/uk/smart-home/error/ha-usb-probe-yellow/",
+        "title": "HA USB Probe Yellow"
       },
       {
-        "href": "/uk/smart-home/raspberry-pi-pir-motion-sensor-lighting/",
-        "title": "Raspberry PI PIR Motion Sensor Lighting"
+        "href": "/uk/smart-home/robot-vacuum-under-200/",
+        "title": "Robot Vacuum Under 200"
       }
     ],
     "/ca/smart-home/esp32-projects/": [
@@ -22294,12 +22386,12 @@
         "title": "Sphero Blueprint Robotics Review Modular Robot"
       },
       {
-        "href": "/ca/smart-home/robot-vacuum-under-200/",
-        "title": "Robot Vacuum Under 200"
+        "href": "/ca/smart-home/error/ha-usb-probe-yellow/",
+        "title": "HA USB Probe Yellow"
       },
       {
-        "href": "/ca/smart-home/raspberry-pi-pir-motion-sensor-lighting/",
-        "title": "Raspberry PI PIR Motion Sensor Lighting"
+        "href": "/ca/smart-home/robot-vacuum-under-200/",
+        "title": "Robot Vacuum Under 200"
       }
     ],
     "/uk/smart-home/esp32-smart-home-projects/": [
@@ -22308,12 +22400,12 @@
         "title": "Getting Started Guides"
       },
       {
-        "href": "/uk/smart-home/homey-pro-mini-unboxing-setup/",
-        "title": "Homey PRO Mini Unboxing Setup"
+        "href": "/uk/smart-home/protocols-hubs-matrix-installation-cost/",
+        "title": "Protocols Hubs Matrix Installation Cost"
       },
       {
-        "href": "/uk/smart-home/best-zigbee-dongle-home-assistant/",
-        "title": "Best Zigbee Dongle Home Assistant"
+        "href": "/uk/smart-home/homey-pro-mini-unboxing-setup/",
+        "title": "Homey PRO Mini Unboxing Setup"
       }
     ],
     "/ca/smart-home/esp32-smart-home-projects/": [
@@ -22322,12 +22414,12 @@
         "title": "Getting Started Guides"
       },
       {
-        "href": "/ca/smart-home/homey-pro-mini-unboxing-setup/",
-        "title": "Homey PRO Mini Unboxing Setup"
+        "href": "/ca/smart-home/protocols-hubs-matrix-installation-cost/",
+        "title": "Protocols Hubs Matrix Installation Cost"
       },
       {
-        "href": "/ca/smart-home/best-zigbee-dongle-home-assistant/",
-        "title": "Best Zigbee Dongle Home Assistant"
+        "href": "/ca/smart-home/homey-pro-mini-unboxing-setup/",
+        "title": "Homey PRO Mini Unboxing Setup"
       }
     ],
     "/uk/smart-home/esp32-wiring-gpio-basics/": [
@@ -22476,8 +22568,8 @@
         "title": "Robot Vacuums"
       },
       {
-        "href": "/uk/smart-home/error/tapo-p110-klap-1002/",
-        "title": "Tapo P110 Klap 1002"
+        "href": "/uk/smart-home/error/homey-matter-mdns-ipv6/",
+        "title": "Homey Matter Mdns Ipv6"
       },
       {
         "href": "/uk/smart-home/error/shelly-mdns-coiot-lost/",
@@ -22490,8 +22582,8 @@
         "title": "Robot Vacuums"
       },
       {
-        "href": "/ca/smart-home/error/tapo-p110-klap-1002/",
-        "title": "Tapo P110 Klap 1002"
+        "href": "/ca/smart-home/error/homey-matter-mdns-ipv6/",
+        "title": "Homey Matter Mdns Ipv6"
       },
       {
         "href": "/ca/smart-home/error/shelly-mdns-coiot-lost/",
@@ -22836,19 +22928,23 @@
     ],
     "/uk/smart-home/install-home-assistant-raspberry-pi-5/": [
       {
+        "href": "/uk/smart-home/protocols-hubs-matrix-installation-cost/",
+        "title": "Protocols Hubs Matrix Installation Cost"
+      },
+      {
         "href": "/uk/smart-home/error/sonoff-zigbee-bridge-pro-offline/",
         "title": "Sonoff Zigbee Bridge PRO Offline"
       },
       {
         "href": "/uk/smart-home/error/tapo-p110-klap-1002/",
         "title": "Tapo P110 Klap 1002"
-      },
-      {
-        "href": "/uk/smart-home/raspberry-pi-pir-motion-lighting/",
-        "title": "Raspberry PI PIR Motion Lighting"
       }
     ],
     "/ca/smart-home/install-home-assistant-raspberry-pi-5/": [
+      {
+        "href": "/ca/smart-home/protocols-hubs-matrix-installation-cost/",
+        "title": "Protocols Hubs Matrix Installation Cost"
+      },
       {
         "href": "/ca/smart-home/error/sonoff-zigbee-bridge-pro-offline/",
         "title": "Sonoff Zigbee Bridge PRO Offline"
@@ -22856,10 +22952,6 @@
       {
         "href": "/ca/smart-home/error/tapo-p110-klap-1002/",
         "title": "Tapo P110 Klap 1002"
-      },
-      {
-        "href": "/ca/smart-home/raspberry-pi-pir-motion-lighting/",
-        "title": "Raspberry PI PIR Motion Lighting"
       }
     ],
     "/uk/smart-home/matter-1-6-new-features-nfc-setup/": [
@@ -22916,6 +23008,34 @@
       {
         "href": "/ca/smart-home/error/arduino-permission-denied-linux/",
         "title": "Arduino Permission Denied Linux"
+      }
+    ],
+    "/uk/smart-home/protocols-hubs-matrix-installation-cost/": [
+      {
+        "href": "/uk/smart-home/error/aqara-hub-m3-matter-migration/",
+        "title": "Aqara HUB M3 Matter Migration"
+      },
+      {
+        "href": "/uk/smart-home/raspberry-pi-co2-scd41-home-assistant/",
+        "title": "Raspberry PI CO2 Scd41 Home Assistant"
+      },
+      {
+        "href": "/uk/smart-home/error/homey-matter-failed/",
+        "title": "Homey Matter Failed"
+      }
+    ],
+    "/ca/smart-home/protocols-hubs-matrix-installation-cost/": [
+      {
+        "href": "/ca/smart-home/error/aqara-hub-m3-matter-migration/",
+        "title": "Aqara HUB M3 Matter Migration"
+      },
+      {
+        "href": "/ca/smart-home/raspberry-pi-co2-scd41-home-assistant/",
+        "title": "Raspberry PI CO2 Scd41 Home Assistant"
+      },
+      {
+        "href": "/ca/smart-home/error/homey-matter-failed/",
+        "title": "Homey Matter Failed"
       }
     ],
     "/uk/smart-home/raspberry-pi-co2-scd41-home-assistant/": [
@@ -23700,12 +23820,12 @@
         "title": "Robotics KIT FOR Adult Beginners"
       },
       {
-        "href": "/uk/smart-home/first-smart-home-automations/",
-        "title": "First Smart Home Automations"
+        "href": "/uk/smart-home/protocols-hubs-matrix-installation-cost/",
+        "title": "Protocols Hubs Matrix Installation Cost"
       },
       {
-        "href": "/uk/smart-home/smart-home-trends-2027-ces-mmwave-local-ai-energy/",
-        "title": "Smart Home Trends 2027 CES Mmwave Local AI Energy"
+        "href": "/uk/smart-home/first-smart-home-automations/",
+        "title": "First Smart Home Automations"
       }
     ],
     "/ca/tutorials/": [
@@ -23714,12 +23834,12 @@
         "title": "Robotics KIT FOR Adult Beginners"
       },
       {
-        "href": "/ca/smart-home/first-smart-home-automations/",
-        "title": "First Smart Home Automations"
+        "href": "/ca/smart-home/protocols-hubs-matrix-installation-cost/",
+        "title": "Protocols Hubs Matrix Installation Cost"
       },
       {
-        "href": "/ca/smart-home/smart-home-trends-2027-ces-mmwave-local-ai-energy/",
-        "title": "Smart Home Trends 2027 CES Mmwave Local AI Energy"
+        "href": "/ca/smart-home/first-smart-home-automations/",
+        "title": "First Smart Home Automations"
       }
     ],
     "/uk/when-to-start-coding-with-kids/": [
@@ -25936,7 +26056,7 @@
     ]
   },
   "stats": {
-    "pagesWithSupplement": 1718,
+    "pagesWithSupplement": 1726,
     "b09InKnown": 61
   }
 }

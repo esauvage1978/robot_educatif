@@ -1,0 +1,184 @@
+---
+import '../../styles/guide-template.css';
+import AffiliateDisclosure from '../AffiliateDisclosure.astro';
+import GuideIcon from '../guide-template/GuideIcon.astro';
+import SmartHomeProtocolFilterMatrix from '../SmartHomeProtocolFilterMatrix.astro';
+import SmartHomeInstallCostCalculator from '../SmartHomeInstallCostCalculator.astro';
+import {
+	PROTOCOL_HUB_META,
+	PROTOCOL_UI,
+	ECOSYSTEM_HUB_ROWS,
+	copyLang,
+	faqFor,
+	readAlsoLinks,
+	hubGoLinks,
+} from '../../data/smartHomeProtocolHub.mjs';
+import EditorialReadAlso from '../EditorialReadAlso.astro';
+import { PROTOCOL_HUB_PATHS } from '../../data/smartHomeProtocolHub.mjs';
+import { withBase } from '../../lib/siteUrl';
+
+interface Props {
+	lang: string;
+}
+
+const { lang } = Astro.props;
+const articlePath = PROTOCOL_HUB_PATHS[lang] ?? PROTOCOL_HUB_PATHS.fr;
+const copy = copyLang(lang);
+const meta = PROTOCOL_HUB_META[copy] ?? PROTOCOL_HUB_META.en;
+const ui = PROTOCOL_UI[copy] ?? PROTOCOL_UI.en;
+const faq = faqFor(lang);
+const also = readAlsoLinks(lang);
+const go = hubGoLinks(lang);
+const affLocale = copy === 'fr' ? 'fr' : copy === 'de' ? 'de' : copy === 'it' ? 'it' : copy === 'es' ? 'es' : copy === 'nl' ? 'nl' : 'en';
+
+function hubName(id) {
+	return ui.hubNames[id] ?? id;
+}
+function ecoCell(row, key) {
+	return row[key][copy] ?? row[key].en;
+}
+---
+
+<nav class="phh-toc" aria-label="Sommaire">
+	<ul>
+		<li><a href="#cat-answer">{meta.shortAnswerTitle}</a></li>
+		<li><a href="#phh-hubs">{meta.hubTableTitle}</a></li>
+		<li><a href="#phh-proto">{meta.protocolTitle}</a></li>
+		<li><a href="#phh-calc">{meta.calcTitle}</a></li>
+		<li><a href="#phh-faq">{meta.faqTitle}</a></li>
+	</ul>
+</nav>
+
+<section id="cat-answer" class="gt-answer gt-answer--refonte" aria-labelledby="cat-answer-title">
+	<div class="gt-answer__copy">
+		<div class="gt-answer__head">
+			<div class="gt-answer__icon"><GuideIcon name="clock" size={26} /></div>
+			<h2 id="cat-answer-title" class="gt-answer__title">{meta.shortAnswerTitle}</h2>
+		</div>
+		<div class="gt-answer__body">
+			<p set:html={meta.catAnswer} />
+		</div>
+	</div>
+</section>
+
+<section id="phh-hubs">
+	<h2>{meta.hubTableTitle}</h2>
+	<div class="tableau empile">
+		<table>
+			<thead>
+				<tr>
+					<th scope="col">{ui.hubCols.system}</th>
+					<th scope="col">{ui.hubCols.price}</th>
+					<th scope="col">{ui.hubCols.local}</th>
+					<th scope="col">{ui.hubCols.cloud}</th>
+					<th scope="col">{ui.hubCols.forWho}</th>
+				</tr>
+			</thead>
+			<tbody>
+				{ECOSYSTEM_HUB_ROWS.map((row) => (
+					<tr>
+						<td data-label={ui.hubCols.system}><strong>{hubName(row.id)}</strong></td>
+						<td data-label={ui.hubCols.price}>{ecoCell(row, 'priceHint')}</td>
+						<td data-label={ui.hubCols.local}>{ecoCell(row, 'local')}</td>
+						<td data-label={ui.hubCols.cloud}>{ecoCell(row, 'cloud')}</td>
+						<td data-label={ui.hubCols.forWho}>{ecoCell(row, 'forWho')}</td>
+					</tr>
+				))}
+			</tbody>
+		</table>
+	</div>
+</section>
+
+<section id="phh-proto">
+	<h2>{meta.protocolTitle}</h2>
+	<SmartHomeProtocolFilterMatrix lang={lang} />
+</section>
+
+<section id="phh-calc">
+	<h2>{meta.calcTitle}</h2>
+	<AffiliateDisclosure variant="compact" locale={affLocale} />
+	<SmartHomeInstallCostCalculator lang={lang} />
+	{(go.green || go.dongle || go.homeyMini) && (
+		<p class="phh-aff">
+			{go.green && (
+				<a href={withBase(go.green)} rel="sponsored nofollow noopener" target="_blank">
+					Home Assistant Green
+				</a>
+			)}
+			{go.green && go.dongle ? ' · ' : ''}
+			{go.dongle && (
+				<a href={withBase(go.dongle)} rel="sponsored nofollow noopener" target="_blank">
+					SONOFF ZBDongle-E
+				</a>
+			)}
+			{(go.green || go.dongle) && go.homeyMini ? ' · ' : ''}
+			{go.homeyMini && (
+				<a href={withBase(go.homeyMini)} rel="sponsored nofollow noopener" target="_blank">
+					Homey Pro mini
+				</a>
+			)}
+		</p>
+	)}
+</section>
+
+<section id="phh-method">
+	<h2>{meta.methodTitle}</h2>
+	<p>{meta.methodBody}</p>
+	<p set:html={meta.sources} />
+</section>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+	<h2 id="gsc-intent-conclusion-title">{meta.conclusionTitle}</h2>
+	<p set:html={meta.conclusionHtml} />
+</section>
+
+<section id="phh-faq" class="gt-faq" aria-labelledby="phh-faq-title">
+	<h2 id="phh-faq-title" class="gt-h2">{meta.faqTitle}</h2>
+	<div class="gt-faq__list">
+		{faq.map((item) => (
+			<details class="gt-fold gt-fold--faq">
+				<summary>
+					<span class="gt-fold__label">{item.q}</span>
+					<span class="gt-fold__chev"><GuideIcon name="chevron" size={20} /></span>
+				</summary>
+				<div class="gt-fold__answer"><p set:html={item.a} /></div>
+			</details>
+		))}
+	</div>
+</section>
+
+<section class="gt-readalso" aria-labelledby="phh-readalso-title">
+	<h2 id="phh-readalso-title" class="gt-h2">{meta.readAlsoTitle}</h2>
+	<ul class="gt-readalso__grid">
+		{also.map((link) => (
+			<li>
+				<a class="gt-readalso__card" href={withBase(link.href)}>
+					<span class="gt-readalso__title">{link.title}</span>
+				</a>
+			</li>
+		))}
+	</ul>
+	<EditorialReadAlso pathname={articlePath} />
+</section>
+
+<style>
+	.phh-toc {
+		margin: 0 0 1rem;
+		padding: 0.65rem 1rem;
+		border-radius: 10px;
+		background: rgba(43, 125, 233, 0.06);
+		border: 1px solid rgba(43, 125, 233, 0.2);
+	}
+	.phh-toc ul {
+		margin: 0;
+		padding-left: 1.2rem;
+	}
+	.phh-aff {
+		font-size: 0.92rem;
+	}
+	.gsc-intent-conclusion {
+		border-top: 1px solid rgb(var(--gray-light));
+		margin: 2rem 0 1rem;
+		padding-top: 0.75rem;
+	}
+</style>

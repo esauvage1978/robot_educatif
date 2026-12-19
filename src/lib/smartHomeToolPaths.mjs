@@ -21,9 +21,20 @@ export const SMART_HOME_TOOL_PATHS = {
 		it: '/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/',
 		es: '/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/',
 	},
+	protocolHub: {
+		fr: '/domotique/matrice-protocoles-hubs-domotique/',
+		en: '/en/smart-home/protocols-hubs-matrix-installation-cost/',
+		uk: '/uk/smart-home/protocols-hubs-matrix-installation-cost/',
+		ca: '/ca/smart-home/protocols-hubs-matrix-installation-cost/',
+		de: '/de/smart-home/protokolle-hubs-matrix-installationskosten/',
+		it: '/it/domotica/matrice-protocolli-hub-costo-installazione/',
+		es: '/es/domotica/matriz-protocolos-hubs-costo-instalacion/',
+		nl: '/nl/smart-home/protocollen-hubs-matrix-installatiekosten/',
+	},
 };
 
 export const SMART_HOME_TOOL_LANG_PAIRS = Object.keys(SMART_HOME_TOOL_PATHS).map((key) => {
 	const p = SMART_HOME_TOOL_PATHS[key];
+	if (key === 'protocolHub') return { ...p };
 	return { fr: p.fr, en: p.en, de: p.de, it: p.it, es: p.es };
 });
