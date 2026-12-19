@@ -17,7 +17,24 @@ faqSchema:
 
 Einige Links auf dieser Seite sind Affiliate-Links (Amazon.de). Bei Käufen über diese Links können wir eine Provision erhalten, ohne Mehrkosten für Sie.
 
-> **Direkte Antwort (Oktober 2026)** — In **mBlock 5** (Makeblock-Blocksoftware, ähnlich **Scratch**) lesen Sie den **Ultraschallsensor** des mBot in eine **Variable** im **Live**-Modus (Echtzeit mit dem PC, ohne bei jedem Klick hochzuladen) aus und zeigen dieselbe Entfernung auf der **LED-Matrix**, indem Sie die **Zahl** in Text umwandeln (**verbinden** + `" cm"`) und das Programm **hochladen**.
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p>In <strong>mBlock 5</strong> lesen Sie den <strong>Ultraschallsensor</strong> im <strong>Live</strong>-Modus in eine <strong>Variable</strong>, verbinden die Zahl mit <code>" cm"</code> und <strong>laden hoch</strong>, damit die <strong>LED-Matrix</strong> die Entfernung ohne USB-Kabel anzeigt.</p>
+</div><div class="ans-i"><img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="Makeblock mBot mit Ultraschallsensor und LED-Matrix" width="960" height="540" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Material für diese Aktivität</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Makeblock</b></div>
+<div><h3 class="pname">mBot</h3></div>
+<div class="cmp-body">
+<a href="/go/az-de-cba2aade06/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="Makeblock mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
+</div>
+<div class="cmp-foot"><span class="when">Stand 6. November 2026 auf Amazon.de</span><a class="cta v" href="/go/az-de-cba2aade06/" rel="sponsored nofollow noopener" target="_blank">Bei Amazon ansehen</a></div>
+</article></div></div>
+</section>
 
 Diese Aktivität in **zwei Teilen** führt Sie dazu:
 
@@ -163,19 +180,32 @@ defilement_texte_N_N(String(data) + String(" cm"), 1);
 | Typfehler Scroll | Zahl statt Text | **Verbinden** + `" cm"` |
 | Wert springt stark | Schräge Fläche / Hand im Strahl | Ebene Fläche; Hände weg |
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Testen Sie die Variable zuerst in Live mit einem flachen Buch vor dem Sensor, laden Sie dann einen scrollenden <code>"N cm"</code>-Text hoch — dieselbe Messung nutzen Sie später für Hindernis- und Alarmprojekte.</p></div></article></div>
+</section>
 
-### Wie lese ich die Entfernung aus?
-
-Variable + Schleife + Ultraschall in **Live** mit Bühnenanzeige.
-
-### Warum `" cm"` verbinden?
-
-Scroll erwartet **Text**, Sensor liefert **Zahl**.
-
-### Live oder Upload?
-
-**Live** am PC testen; **Upload** für Demo ohne Kabel.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Wie lese ich die Entfernung aus?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Variable, Schleife und Ultraschallblock im <strong>Live</strong>-Modus mit Bühnenanzeige.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Warum &quot; cm&quot; verbinden?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Scroll erwartet <strong>Text</strong>, der Sensor liefert eine <strong>Zahl</strong>.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Live oder Upload?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p><strong>Live</strong> am PC testen; <strong>Upload</strong> für die Demo ohne Kabel.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Anzeige 0 oder springende Werte?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Flaches Hindernis etwa 10–200 cm, USB/Upload prüfen, mBot-Blöcke installiert, Hände aus dem Strahl.</p></div>
+</details>
+</div>
+</section>
 
 ## 7. Weitergehen
 

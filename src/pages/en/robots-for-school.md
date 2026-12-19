@@ -16,6 +16,25 @@ faqSchema:
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Pick <strong>durable</strong> robots in one <strong>ecosystem</strong> (blocks then text), with <strong>dated unit prices</strong> on the listing: often <strong>mBot</strong> for elementary and <strong>mBot2</strong> for collège — do not add mats, batteries or cases into the robot line in your case file.</p>
+</div><div class="ans-i"><img src="/images/products/mbot2.webp" alt="Makeblock mBot2 for middle school" width="1200" height="675" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Robots cited (dated prices)</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · elementary / CM</div>
+<div><h3 class="pname">mBot</h3></div>
+<div class="cmp-body">
+<a href="/go/az-us-0951de68b3/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="Makeblock mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
+</div>
+<div class="cmp-foot"><span class="when">Checked on 6 November 2026 on Amazon.com · around $95</span><a class="cta v" href="/go/az-us-0951de68b3/" rel="sponsored nofollow noopener" target="_blank">See on Amazon</a></div>
+</article></div></div>
+</section>
+
 Euro amounts below are Amazon.com readings of 6 November 2026. They are not converted. French grade names are kept, with a short age note, because the curriculum references (Éduscol, NSI, SNT) are the French ones.
 
 ## Robots recommended for school
@@ -122,22 +141,29 @@ Spread across twenty-four students, roughly $1188 is 1,079.88 ÷ 24, a little un
 
 Here too there is no class total. A one-day training course on the mBot is often found in the academy plan, through the digital education officer. That is not a guaranteed free place: ask about the course before you write it as zero euros in the case.
 
-## Frequently asked questions
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Plan chargers and storage as carefully as the model: twelve mBots at about $95 each on 6 November 2026 are roughly $1140 of robots alone — batteries, mats and training stay separate lines in the purchase case.</p></div></article></div>
+</section>
 
-### How many robots for thirty students?
-
-Ten to fifteen robots allow pairs or groups of three. Six robots force groups of about five, and a lot of waiting. The price follows the model: six mBots are 6 × around $95, or roughly $594 of robots alone in the 6 November 2026 reading. Fifteen mBot2s are not deduced from a ready-made range. Calculate number × unit price, then price the storage separately.
-
-### Do you need one computer per robot?
-
-Not for mBlock. You write the program on one machine, then send it to the robot, often wirelessly. You need enough computers so groups are not queuing all period, not a computer bolted to each robot.
-
-### Do brands mix?
-
-Rarely. A Makeblock sensor does not screw onto an Arduino kit as if nothing were different. Choose one ecosystem, Makeblock, Arduino, or another range, and keep it for the length of the cycle. The [alternatives to LEGO Spike](/alternatives-lego-spike-comparatif-2026/) compare other fleets if the school is starting from there.
-
-### How long does a robot last in class?
-
-The warranty length is on the listing. After that, a fleet that is looked after (batteries charged, falls avoided, parts in stock) lasts several years in many rooms, without the manufacturer promising it. Batteries are the first part you replace.
-
-For an elementary class or the start of collège, twelve mBots are roughly $1188 of robots at the unit price of 6 November 2026. For a class moving into Python, twelve mBot2s are roughly $2200 still excluding accessories. The full quote adds what this page cannot price.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">How many robots for thirty students?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Ten to fifteen robots for pairs or threes. Six robots mean groups of about five. Six mBots at about $95 are roughly $570 of robots alone in the 6 November 2026 reading.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Do you need one computer per robot?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Not for mBlock: program on one PC, send to the robot. You need enough PCs to avoid queues, not one per chassis.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Do brands mix?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Rarely. Keep one ecosystem for the cycle. Compare other fleets in <a href="/alternatives-lego-spike-comparatif-2026/">alternatives to LEGO Spike</a>.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">How long does a robot last in class?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Warranty on the listing; a maintained fleet often lasts several years. Batteries are the first replaceable part.</p></div>
+</details>
+</div>
+</section>

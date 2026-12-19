@@ -17,7 +17,24 @@ faqSchema:
 
 Alcuni link di questa pagina sono link di affiliazione (Amazon.it). Su acquisti idonei possiamo ricevere una commissione, senza costi aggiuntivi per te.
 
-> **Risposta diretta (ottobre 2026)** — In **mBlock 5** (software a blocchi Makeblock, simile a **Scratch**), leggi il **sensore a ultrasuoni** dell'mBot in una **variabile** in **Live** (tempo reale con il PC, senza caricare a ogni clic), poi mostra la stessa distanza sulla **matrice LED** convertendo il **numero** in testo (**unisci** + `" cm"`) e **caricando** il programma sul robot.
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p>In <strong>mBlock 5</strong>, leggi l’<strong>ultrasuoni</strong> in una <strong>variabile</strong> in <strong>Live</strong>, <strong>unisci</strong> il numero con <code>" cm"</code> e <strong>carica</strong> il programma per mostrare la distanza sulla <strong>matrice LED</strong> senza cavo USB.</p>
+</div><div class="ans-i"><img src="/capture/activite-mbot-detecteur-dintrusion/robot-mbot-detectant-intrusion.png" alt="mBot Makeblock con sensore a ultrasuoni e matrice LED" width="960" height="540" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Materiale per questa attività</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Makeblock</b></div>
+<div><h3 class="pname">mBot</h3></div>
+<div class="cmp-body">
+<a href="/go/az-it-2b788b17eb/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="Makeblock mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
+</div>
+<div class="cmp-foot"><span class="when">Verificato il 6 novembre 2026 su Amazon.it</span><a class="cta v" href="/go/az-it-2b788b17eb/" rel="sponsored nofollow noopener" target="_blank">Vedi su Amazon</a></div>
+</article></div></div>
+</section>
 
 Questa attività in **due tempi** guida a:
 
@@ -163,19 +180,32 @@ scorri_testo_N_N(String(distanza) + String(" cm"), 1);
 | Errore tipo | Numero invece di stringa | **Unisci** + `" cm"` |
 | Valore che salta | Superficie inclinata / mano nel fascio | Superficie piana; mani lontane |
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Convalida la variabile in Live con un libro piatto a 10–50 cm, poi carica una stringa <code>"N cm"</code> sulla matrice: base per ostacoli e rilevatori.</p></div></article></div>
+</section>
 
-### Come leggo la distanza?
-
-Variabile + ciclo + ultrasuoni in **Live** con variabile sulla scena.
-
-### Perché `" cm"`?
-
-Lo scroll vuole **testo**; il sensore invia un **numero**.
-
-### Live o Upload?
-
-**Live** al PC; **Upload** senza cavo.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Come leggo la distanza del sensore a ultrasuoni in mBlock?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Variabile, ciclo e blocco ultrasuoni in <strong>Live</strong> con la variabile visibile sulla scena.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Perché unire &quot; cm&quot; prima della matrice LED?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Lo scroll vuole <strong>testo</strong>; il sensore invia un <strong>numero</strong>.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Live o Upload?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p><strong>Live</strong> al PC; <strong>Upload</strong> senza cavo.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">La misura resta a 0 o salta — cosa controllare?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Ostacolo piatto a 10–200 cm, USB o upload, blocchi mBot installati, mani fuori dal fascio.</p></div>
+</details>
+</div>
+</section>
 
 ## 7. Andare oltre
 

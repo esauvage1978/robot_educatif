@@ -17,7 +17,24 @@ faqSchema:
 
 Algunos enlaces son de afiliación **Amazon.es**: si compras, podemos recibir una comisión sin coste adicional para ti.
 
-> **Respuesta directa (octubre 2026)** — Abre **mBlock 5** (software de bloques Makeblock, cercano a **Scratch**), añade el dispositivo **mBot**, construye: **Cuando el mBot arranca** → **esperar hasta** (botón de la placa pulsado) → **tocar una nota**. Guarda, conecta por **USB**, **carga**. Al arranque, una pulsación del botón hace sonar la nota. Ayuda: [primeros pasos mBlock](/es/primeros-pasos-mblock-5/).
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p>En <strong>mBlock 5</strong>, apila <strong>Cuando el mBot arranca</strong> → <strong>esperar hasta</strong> (botón de la placa) → <strong>tocar una nota</strong>, conecta por <strong>USB</strong> y <strong>carga</strong>: así validas bloques y envío al robot.</p>
+</div><div class="ans-i"><img src="/capture/premier_programme/04-jouer-note-c4.png" alt="Programa mBot en mBlock 5 con nota C4" width="960" height="540" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Robot para este tutorial</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Makeblock</b></div>
+<div><h3 class="pname">mBot (mCore)</h3></div>
+<div class="cmp-body">
+<a href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="Makeblock mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
+</div>
+<div class="cmp-foot"><span class="when">Revisado el 6 de noviembre de 2026 en Amazon.es</span><a class="cta v" href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener" target="_blank">Ver en Amazon</a></div>
+</article></div></div>
+</section>
 
 Este tutorial te guía **paso a paso** desde el primer bloque en mBlock 5 hasta la **carga** (envío del programa a la memoria del robot). El programa se mantiene a propósito **simple**: al arrancar, el mBot espera a que pulses el **botón de la placa**; entonces reproduce una **nota breve**. El objetivo es aprender el **flujo de trabajo** (abrir el software → apilar bloques → guardar → conectar → probar → cargar), no todavía algoritmos avanzados.
 
@@ -192,22 +209,31 @@ Para ir más allá: haz **repetir** la melodía con **repetir** / **por siempre*
 
 Libros generales sobre Scratch y robótica pueden complementar estos tutoriales; empieza por las actividades mBot anteriores, acordes a tu hardware.
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Tres bloques bastan para la primera carga fiable; cuando el botón hace sonar la nota, pasa a LED o ultrasonidos con la misma rutina guardar–conectar–cargar.</p></div></article></div>
+</section>
 
-### ¿Primer programa recomendado?
-
-Esperar el **botón de placa**, luego **tocar una nota** — validas conexión, bloques y carga.
-
-### ¿USB o Bluetooth?
-
-**USB** para carga y firmware; **Bluetooth** para Live. Ver [primeros pasos](/es/primeros-pasos-mblock-5/).
-
-### ¿mBot2?
-
-Guía para **mCore**; en **mBot2** elige el dispositivo correcto — [mBot vs mBot2](/es/mbot-vs-mbot2/).
-
-### ¿Archivo .mblock?
-
-**[premier_programme.mblock](/programmes/premier_programme.mblock)** y **[primer_programa.mblock](/programmes/primer_programa.mblock)**
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">¿Cuál es el primer programa mBot recomendado?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Al arrancar, esperar el <strong>botón de la placa</strong> y tocar una <strong>nota</strong> — valida conexión, bloques y carga.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">¿Hace falta USB o Bluetooth?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p><strong>USB</strong> para la primera carga y firmware; <strong>Bluetooth</strong> para Live. Ver <a href="/es/primeros-pasos-mblock-5/">primeros pasos mBlock</a>.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">¿Este tutorial sirve para mBot2?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>La guía apunta al <strong>mCore</strong>; en mBot2 elige el dispositivo correcto — <a href="/es/mbot-vs-mbot2/">mBot vs mBot2</a>.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">¿Dónde descargar el archivo .mblock?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p><a href="/programmes/primer_programa.mblock">primer_programa.mblock</a> o <a href="/programmes/premier_programme.mblock">premier_programme.mblock</a>.</p></div>
+</details>
+</div>
+</section>
 
 *Emmanuel Sauvage — actualizado el 31 de octubre de 2026.*

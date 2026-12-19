@@ -19,7 +19,39 @@ relatedLinks:
     href: "/premier-pas-avec-mblock-5/"
   - title: "Capteur ultrason mBot (2/4) : radar de recul (paliers)"
     href: "/serie-capteur-ultrason-mbot-2-radar-recul-paliers/"
+faqSchema:
+  - question: "Pourquoi USB plutôt que Bluetooth au début ?"
+    answer: "L’USB évite les problèmes de radio pendant l’apprentissage du capteur. Le dépannage Bluetooth vient ensuite."
+  - question: "Quelle unité utilise mBlock ?"
+    answer: "En général des centimètres (cm) sur le bloc ultrason du mBot classique."
+  - question: "La mesure saute : que faire ?"
+    answer: "Obstacle plat, mains éloignées du faisceau, petit délai d’attente dans la boucle."
+  - question: "Cela fonctionne-t-il sur le mBot2 ?"
+    answer: "Même principe (écho, variable) mais appareil mBot2 et blocs mBuild dans mBlock."
+  - question: "Peut-on mesurer dans le noir ?"
+    answer: "Oui : l’ultrason utilise le son, pas la lumière. Les surfaces molles ou inclinées restent instables."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p>Branchez le mBot dans mBlock, créez une variable <code>distance_cm</code> et lisez l’<strong>ultrason en mode Live</strong> : la valeur doit bouger quand vous approchez un livre à plat — base des trois épisodes suivants de la série.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="mBot avec capteur ultrason avant" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Matériel pour la série ultrason</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Makeblock</b></div>
+<div><h3 class="pname">mBot</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="Makeblock mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Capteur ultrason RJ25 à l’avant</li><li>Mode Live pour calibrer la variable</li><li>Suite : radar, cadence, freinage</li></ul></div>
+</div>
+<div class="cmp-foot"><span class="when">Relevé le 6 novembre 2026 sur Amazon.fr · 89,99 €</span><a class="cta v" href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div>
+</article></div></div>
+</section>
 
 <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/categorie/mbot/">Activités mBot</a> · Série capteur ultrason (1/4)</nav>
 
@@ -141,15 +173,33 @@ Dans l’activité suivante, tu vas transformer `distance_cm` en un **radar de r
 
 [Épisode suivant →](/serie-capteur-ultrason-mbot-2-radar-recul-paliers/)
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Quand <code>distance_cm</code> réagit à un livre à 10–50 cm, enchaînez sur l’épisode 2 (radar à paliers) : toute la série repose sur cette lecture fiable.</p></div></article></div>
+</section>
 
-**Pourquoi USB plutôt que Bluetooth au début ?**  
-L’**USB** (câble) évite les problèmes de radio pendant que tu apprends à lire le capteur. Voir [dépannage Bluetooth mBlock](/mblock-bluetooth-erreurs-frequentes-depannage/) ensuite.
-
-**Quelle unité utilise mBlock ?**  
-En général des **centimètres (cm)** sur le bloc ultrason mBot.
-
-**La mesure saute : que faire ?**  
-Teste un obstacle **plat**, éloigne les mains du capteur, augmente le `attendre` dans la boucle.
-
-![Vue du mBot2 avec capteurs](/images/products/mbot2.webp)
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Pourquoi USB plutôt que Bluetooth au début ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>L’USB évite les soucis de radio pendant l’apprentissage. Voir ensuite le <a href="/mblock-bluetooth-erreurs-frequentes-depannage/">dépannage Bluetooth mBlock</a>.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Quelle unité utilise mBlock ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>En général des centimètres (cm) sur le bloc ultrason du mBot.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">La mesure saute : que faire ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Obstacle plat, mains éloignées, augmentez le <code>attendre</code> dans la boucle.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Cela fonctionne-t-il sur le mBot2 ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Même idée (écho, variable) avec l’appareil mBot2 et les blocs mBuild dans mBlock.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Peut-on mesurer dans le noir ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Oui : le capteur utilise le son. Les surfaces molles ou inclinées restent peu fiables.</p></div>
+</details>
+</div>
+</section>
