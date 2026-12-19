@@ -90,6 +90,7 @@ const isNl = _p === '/nl/' || _p.startsWith('/nl/');
 <link rel="icon" type="image/png" href={withBase('/favicon-a-512.png')} sizes="512x512" />
 <link rel="manifest" href={withBase('/site.webmanifest')} />
 <link rel="sitemap" href={withBase('/sitemap-index.xml')} />
+<link rel="alternate" type="text/plain" href={new URL(withBase('/llms.txt'), Astro.site).toString()} title="LLMs.txt — index pour crawlers IA" />
 <link
 	rel="alternate"
 	type="application/rss+xml"

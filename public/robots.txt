@@ -72,3 +72,7 @@ Allow: /
 User-agent: Applebot-Extended
 Disallow: /go/
 Allow: /
+
+# Index GEO (llmstxt.org) — résumé et liens canoniques pour crawlers IA
+# https://robot-educatif.info/llms.txt
+# https://robot-educatif.info/llms-full.txt

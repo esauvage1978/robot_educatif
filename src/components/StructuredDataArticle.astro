@@ -1,6 +1,12 @@
 ---
 import { SITE_TITLE } from '../consts';
 import type { ImageMetadata } from 'astro';
+import {
+	buildArticlePublisherJsonLd,
+	inLanguageFromPathname,
+	schemaArticleTypeForPath,
+	SITE_ORIGIN,
+} from '../lib/schemaOrgGeo.mjs';
 
 interface Props {
 	title: string;
@@ -13,35 +19,38 @@ interface Props {
 }
 
 const { title, description, pubDate, updatedDate, heroImage, articleSlug } = Astro.props;
-const canonicalURL = new URL(Astro.url.pathname, Astro.site).toString();
+const pathname = Astro.url.pathname;
+const canonicalURL = new URL(pathname, Astro.site).toString();
 const imageSrc = typeof heroImage === 'string' ? heroImage : heroImage?.src;
 const imageUrl = imageSrc ? new URL(imageSrc, Astro.site).toString() : '';
+const inLanguage = inLanguageFromPathname(pathname);
+const articleType = schemaArticleTypeForPath(pathname);
 
 const articleJsonLd = {
 	'@context': 'https://schema.org',
-	'@type': 'BlogPosting',
+	'@type': articleType,
 	headline: title,
 	description: description,
+	inLanguage,
+	isAccessibleForFree: true,
 	...(imageUrl && { image: imageUrl }),
 	datePublished: pubDate.toISOString(),
-	// dateModified : date de mise à jour du frontmatter, sinon la date de publication (article non modifié)
 	dateModified: (updatedDate ?? pubDate).toISOString(),
 	author: {
 		'@type': 'Person',
 		name: 'Emmanuel Sauvage',
+		url: SITE_ORIGIN,
 	},
-	publisher: {
-		'@type': 'Organization',
-		name: SITE_TITLE,
-		url: new URL('/', Astro.site).toString(),
-		logo: {
-			'@type': 'ImageObject',
-			url: new URL('/favicon.png', Astro.site).toString(),
-		},
-	},
+	publisher: buildArticlePublisherJsonLd(Astro.site),
 	mainEntityOfPage: {
 		'@type': 'WebPage',
 		'@id': canonicalURL,
+	},
+	isPartOf: {
+		'@type': 'WebSite',
+		'@id': `${SITE_ORIGIN}/#website`,
+		name: SITE_TITLE,
+		url: `${SITE_ORIGIN}/`,
 	},
 };
 ---
