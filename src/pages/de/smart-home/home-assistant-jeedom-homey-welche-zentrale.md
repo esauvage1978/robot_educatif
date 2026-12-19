@@ -2,8 +2,9 @@
 layout: ../../../layouts/DePost.astro
 title: "Home Assistant, Jeedom, Homey: FHEM-Alternative und welche Smart-Home-Zentrale?"
 description: "Home Assistant als FHEM-Alternative: Vergleich mit Jeedom, Homey Pro, Google, Alexa und Apple. Lokal, Protokolle, Schwierigkeit — Tabelle und FAQ für Einsteiger in DE, AT und CH."
-updated: "18. November 2026"
+updated: "19. Dezember 2026"
 schemaUpdated: "2026-11-18"
+heroImage: "/images/models/home-assistant-green.webp"
 faqSchema:
   - question: "Ist Home Assistant eine FHEM-Alternative?"
     answer: "Ja, wenn Sie eine lokale Open-Source-Zentrale ohne Cloud-Pflicht suchen. Home Assistant deckt Zigbee, Matter, WLAN und tausende Integrationen ab — ähnliche Zielgruppe wie FHEM, mit anderem Bedienkonzept und starker Community."
@@ -15,7 +16,15 @@ faqSchema:
     answer: "Die Software ist kostenlos. Hardware (Green, Raspberry Pi 5, Zigbee-Stick) kostet extra. Optional Nabu Casa für Fernzugriff — kein Muss für lokale Nutzung."
 ---
 
-<p><em>Zuletzt aktualisiert am 18. November 2026.</em></p>
+<p><em>Zuletzt aktualisiert am 19. Dezember 2026.</em></p>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="die-antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p>Für <strong>lokale Kontrolle ohne Abo</strong> empfehlen wir <strong>Home Assistant</strong> (Green oder Raspberry Pi 5). <strong>Homey Pro</strong> passt, wenn Sie alle Funkprotokolle in einer Box ohne Tüfteln wollen. <strong>Jeedom</strong> spricht Plugin-Fans an. Sprachassistenten reichen für wenige Lampen, nicht für komplexe Offline-Automatisierung.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/models/home-assistant-green.webp" alt="Home Assistant Green als lokale Smart-Home-Zentrale" width="960" height="540" /></figure>
+</section>
 
 <div class="article-toc" role="navigation" aria-label="Inhalt">
 <p><strong>Auf dieser Seite</strong></p>
@@ -30,12 +39,6 @@ faqSchema:
 </div>
 
 Ein vernetztes Zuhause braucht ein **Gehirn**: Software oder Box, die Sensordaten empfängt und Automatisierungen auslöst. Wer bisher **FHEM** oder eine andere **FHEM-Alternative** sucht, landet oft bei **Home Assistant**, **Jeedom** oder **Homey Pro**. Die Wahl bestimmt Protokolle, Betrieb ohne Internet und Aufwand im Alltag. Kurzüberblick nach offiziellen Dokumentationen ([Home Assistant](https://www.home-assistant.io/installation/), [Jeedom](https://doc.jeedom.com/), [Homey Pro](https://homey.app/de-de/homey-pro/)).
-
-![Home Assistant Green, fertiges Gateway für lokale Heimautomatisierung](/images/models/home-assistant-green.webp)
-
-*Home Assistant Green — festes Gateway für lokale Steuerung. Startgerät für Einsteiger ohne Raspberry-Pi-Montage.*
-
-**Unser Einstieg mit Affiliate-Link:** Zigbee-Koordinator für Home Assistant — <a href="/go/az-de-268943419b/" rel="sponsored nofollow noopener">SONOFF ZBDongle-E bei Amazon.de</a> (Werbelink). Dazu: [bester Zigbee-Stick](/de/smart-home/bester-zigbee-stick-home-assistant/) und [Home Assistant auf Raspberry Pi 5](/de/smart-home/home-assistant-raspberry-pi-5-installation/).
 
 ## Vergleichstabelle {#vergleichstabelle}
 
@@ -111,5 +114,36 @@ Praktisch für wenige Geräte und Sprache; öffnen sich schrittweise für **Matt
 4. **Plugins im französischen Ökosystem** → Jeedom.
 
 Weiter: [Einstieg](/de/smart-home/einstieg/), [Mietwohnung](/de/smart-home/smart-home-mietwohnung-ohne-bohren/).
+
+## Typische Fehler vor dem Kauf {#fehler}
+
+Cloud-only-Lampen vor der Zentrale-Wahl erzeugen mehrere Herstellerkonten. Zigbee-Sensoren ohne passenden USB-Stick bleiben ungenutzt. Die Router-App des Providers ersetzt keine lokale Logik, wenn Internet ausfällt — gerade für Heizungs- und Lichtszenen lohnt sich ein lokaler Server.
+
+## Umstieg später {#umstieg}
+
+Von Alexa zu Home Assistant werden Geräte selten automatisch migriert: erneutes Pairing auf Zigbee oder lokale APIs ist üblich. Homey kann parallel laufen (z. B. 433 MHz auf Homey, Rest auf HA). Zwei Server (Jeedom + HA) über MQTT sind möglich, aber wartungsintensiv.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p><strong>Home Assistant auf Green oder Pi 5</strong> bleibt unsere Empfehlung für Lernen und Datenhoheit. Homey Pro gewinnt bei Setup-Zeit. Sprachassistenten sind Fernbedienung, nicht das Gehirn einer ambitionierten Installation.</p>
+</section>
+
+## Häufige Fragen {#faq}
+
+### Ist Home Assistant wirklich kostenlos?
+
+Die Software ja. Hardware und optional Nabu Casa für Fernzugriff kosten extra — lokal ohne Abo nutzbar.
+
+### Homey oder Home Assistant?
+
+Homey für Geschwindigkeit; HA für Flexibilität und unsere Tutorial-Linie.
+
+### Funktionieren Sprachassistenten offline?
+
+Teilweise; volle Abhängigkeit von Hersteller-Clouds bleibt ein Risiko.
+
+### FHEM-Nutzer: lohnt der Wechsel?
+
+Viele wechseln zu HA wegen Community und Integrationen; FHEM-Logik muss neu aufgebaut werden — Planungszeit einrechnen.
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)

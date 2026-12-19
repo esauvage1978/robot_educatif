@@ -11,6 +11,7 @@ faqSchema:
     answer: "Konstanten für leer, Spieler 1 (später X), Spieler 2 (O). Zahlen halten die Logik in der Liste einfach."
   - question: "Wie prüfe ich Kapitel 1?"
     answer: "python puissance4_chapitre_01.py ausführen: Grille 6 x 7 creee, untere Zeile mit einer 1 an Index 3 (drei Steine in derselben Spalte), Grille pleine ? False, OK-Hinweis auf Kapitel 2."
+heroImage: "/images/lot10/puissance4-ch1-terminal-output.webp"
 ---
 
 Einige Links sind Partnerlinks. **Amazon.de** ist der Standardshop. Preis am Tag des Kaufs prüfen — wir erfinden keine Beträge.
@@ -18,6 +19,13 @@ Einige Links sind Partnerlinks. **Amazon.de** ist der Standardshop. Preis am Tag
 **Kurzantwort (Oktober 2026)** — Du legst das **Fundament** für **Vier gewinnt** in **Python 3**: ein **6×7-Gitter** als **Liste von Listen**, **Konstanten** (`VIDE`, `J1`, `J2`) und **`grille_pleine`** für ein späteres **Remis**. Noch ohne schöne Anzeige — du arbeitest im **Terminal** (Textfenster mit `python datei.py`). **`puissance4_chapitre_01.py`** ist unten **downloadbar**; weiter mit [Kapitel 2 — Anzeige und Schwerkraft](/python-puissance-4-2-affichage-gravite/).
 
 **Serie Vier gewinnt (6 Teile)** — [Übersicht](/programmation/puissance-4/) · **1 — Gitter (diese Seite)** · [2](/python-puissance-4-2-affichage-gravite/) · [3](/python-puissance-4-3-coup-alternance/) · [4](/python-puissance-4-4-quatre-alignes/) · [5](/python-puissance-4-5-match-nul/) · [6 — Komplettspiel](/de/python-vier-gewinnt-6-komplettspiel/)
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p><strong>6×7-Gitter</strong> als Liste von Listen, Konstanten <code>VIDE</code>/<code>J1</code>/<code>J2</code> und <code>grille_pleine()</code> — Fundament für Schwerkraft und Sieg in den Kapiteln 2–6.</p>
+</div><div class="ans-i"><img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="Terminal Vier gewinnt Kapitel 1" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 | Kriterium | Angabe |
 | --- | --- |
@@ -131,6 +139,11 @@ Weitere Projekte: [Galgenmännchen](/programmation/pendu/), [Schiffe versenken](
 ## Weiter
 
 [Kapitel 2 — Anzeige und Schwerkraft](/python-puissance-4-2-affichage-gravite/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Wenn <code>puissance4_chapitre_01.py</code> ein leeres 6×7-Gitter meldet, können Sie Kapitel 2 (Anzeige) ohne Überraschung weitermachen.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Warum 6×7 ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Klassisches Vier-gewinnt-Brett mit Schwerkraft in den Spalten.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">VIDE, J1, J2 ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Leer, Spieler 1 und 2 als Zahlen in der Liste.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Kapitel 1 testen ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Skript ausführen: Gitter erzeugt, Demo-Stapel, nicht voll.</p></div></details></div></section>
 
 ## Amazon (Partner)
 

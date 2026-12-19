@@ -5,6 +5,7 @@ pubDate: 2026-10-26T00:00:00Z
 updatedDate: 2026-10-26T00:00:00Z
 category: "home-assistant"
 priority: 1
+heroImage: "/images/blog-thumbnails/piloter-chauffage-electrique-fil-pilote-zigbee-shelly-home-assistant.webp"
 faqSchema:
   - question: "Pourquoi ne faut-il jamais piloter un radiateur électrique récent en coupant directement son alimentation 230 V ?"
     answer: "Les radiateurs à inertie modernes intègrent une carte électronique à régulation PID et un écran. Couper brutalement leur alimentation 230 V plusieurs fois par heure use prématurément les relais et condensateurs, réinitialise le thermostat interne et annule l'effet d'inertie douce. Il faut utiliser le fil pilote (fil noir)."
@@ -19,6 +20,13 @@ faqSchema:
 En hiver, le chauffage électrique représente **60 à 70 % de la facture d'électricité** d'un logement équipé de radiateurs à inertie ou de panneaux rayonnants. Pourtant, la plupart des radiateurs restent bloqués en mode **Confort** toute la journée parce que leurs menus intégrés sont fastidieux à programmer pièce par pièce.
 
 Dans ce tutoriel complet, nous voyons comment piloter proprement chaque radiateur sous **Home Assistant** ou **Homey Pro / Homey Pro mini** : différence cruciale entre **commande par fil pilote** et **coupure par contacteur**, **schéma de câblage avec diode `1N4007`** sur module **Shelly** ou module **Zigbee fil pilote natif**, couplage avec un **capteur de température déporté** et un **capteur d'ouverture de fenêtre**, délestage automatique et calcul réel du retour sur investissement.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Ne coupez pas le <strong>230 V</strong> d’un radiateur à carte : commandez le <strong>fil pilote noir</strong> avec un module Zigbee fil pilote ou un <strong>Shelly + diode 1N4007</strong>, capteur de température et fenêtre ouverte, sous disjoncteur coupé.</p>
+</div><div class="ans-i"><img src="/images/blog-thumbnails/piloter-chauffage-electrique-fil-pilote-zigbee-shelly-home-assistant.webp" alt="Pilotage chauffage fil pilote Shelly Zigbee" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 ## Objectif
 
@@ -437,3 +445,9 @@ Prenons un logement équipé de **4 radiateurs de 1 500 W** (salon, bureau, 2 ch
 - [Secours électrique domotique : calculer l'autonomie réelle et automatiser sur coupure avec Shelly et EcoFlow](/domotique/secours-electrique-home-assistant-onduleur-station-ecoflow-shelly/)
 - [Suivre sa consommation électrique en temps réel avec une prise Shelly ou Zigbee](/domotique/projets/suivi-consommation-electrique/)
 - [Codes erreurs et dépannage Zigbee, Home Assistant et Shelly](/domotique/codes-erreurs-depannage-zigbee-home-assistant-shelly/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="brand"><b>Shelly</b></div><div><h3 class="pname">1 Mini Gen3 + 1N4007</h3></div><div class="feat"><p>Pour Confort/Arrêt sur fil pilote : <a href="/go/aw-121790-a76690bb1c/" rel="sponsored nofollow noopener">Shelly 1 Mini Gen4</a> et diode <strong>1N4007</strong> sur le fil noir uniquement — radiateur en mode Fil pilote / Auto.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Coupure 230 V directe ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>À éviter sur radiateurs récents — utilisez le fil pilote.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Sens de la 1N4007 ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Anneau gris vers le fil pilote pour l’ordre Arrêt ; inverser pour Hors-gel.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee natif ou Shelly ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>NodOn pour 6 ordres et maillage ; Shelly + diode si budget serré et 2 ordres.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Économie réelle ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Baisse auto Confort→Éco : jusqu’à ~20–28 % sur l’hiver selon ADEME.</p></div></details></div></section>

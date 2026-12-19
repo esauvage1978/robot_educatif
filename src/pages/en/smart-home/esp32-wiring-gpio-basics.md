@@ -1,12 +1,27 @@
 ---
 layout: ../../../layouts/EnPost.astro
 title: "ESP32 wiring: GPIO, 3.3 V and pull-ups"
-description: "Wire an ESP32-C6 safely: 3.3 V logic, pins to avoid, pull-ups, LED resistor, common ground and a quick test."
+description: "Wire an ESP32-C6 safely for smart home: 3.3 V GPIO, boot pins to avoid, pull-ups, LED resistor, common ground and ESPHome test on DevKitC-1."
 updated: "30 October 2026"
+heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
+faqSchema:
+  - question: "Can I connect 5 V directly to an ESP32-C6 GPIO?"
+    answer: "No. GPIOs are 3.3 V logic. Power the sensor at 3.3 V, or use a level shifter or voltage divider."
+  - question: "Which pin should I use for a button in ESPHome?"
+    answer: "GPIO10 or another boot-free pin with mode INPUT_PULLUP and inverted: true if the switch goes between the pin and GND."
+  - question: "Which resistor for a test LED?"
+    answer: "About 330 Ω between the GPIO and the LED anode; cathode to GND."
 ---
 Wiring an ESP32, a small electronic board with Wi-Fi, means following a few simple rules, but ignoring just one is enough to burn out a pin or get unstable readings. This tutorial gathers the basics used by the [site’s ESP32 projects](/en/smart-home/esp32-smart-home-project-ideas/), with the ESP32-C6-DevKitC-1 as the reference board. You will learn what GPIOs are, the metal pins lined up along the edge of the board, how to pick the right one, and how to connect a button and an LED safely.
 
 **Expected result:** knowing how to pick a pin, wire a button and an LED safely, and test the build with ESPHome. **Time:** 30 minutes. **Difficulty:** beginner.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>ESP32-C6 GPIO at <strong>3.3 V only</strong>: pick boot-free pins, <strong>INPUT_PULLUP</strong> for buttons, ~330 Ω on the LED, shared GND, test one component at a time in ESPHome.</p>
+</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="ESP32-C6 DevKitC" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 ![Espressif ESP32-C6-DevKitC-1 board: ESP32-C6-WROOM-1 module, UART and USB ports, BOOT and RESET buttons](/images/products/esp32-c6-devkitc.webp)
 
@@ -96,5 +111,8 @@ These two snippets were not run on a board for this article; they follow the sta
 | A component is hot | Short circuit or wrong polarity | Unplug immediately and recheck |
 
 To go further: [flash a board](/en/smart-home/flash-esp32-esphome/) and [update without a cable](/en/smart-home/esphome-ota-updates/). Official documentation: [ESP32-C6-DevKitC-1, Espressif](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/user_guide.html).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Prototype on a breadboard and test one GPIO at a time before enclosing the board — that avoids cooked boot pins. Board: <a href="/go/az-us-26890b07eb/" rel="sponsored nofollow noopener">ESP32-C6 DevKitC on Amazon.com</a>.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">5 V on GPIO?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — 3.3 V or level shifting only.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pins to avoid?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>GPIO4–5, 8–9, 15, 12–13, 16–17 on DevKitC-1.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Floating input?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>INPUT_PULLUP plus debounce filters in ESPHome.</p></div></details></div></section>
 
 <small>Updated on 30 October 2026. Check your board’s pin numbers before any wiring.</small>

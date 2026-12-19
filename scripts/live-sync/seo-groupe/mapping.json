@@ -78,8 +78,8 @@
   "description": "Matatalab Tale-Bot Pro: our hands-on test with a 4-year-old, story mode, strengths, limits and warranty — full English summary of our test and verdict."
  },
  "https://robot-educatif.info/ca/mblock-online-no-install/": {
-  "title": "mBlock Online: Open ide.mblock.cc and Code Your mBot",
-  "description": "Use mBlock online at ide.mblock.cc with no install: open it in Chrome or Edge, connect your mBot over USB or Bluetooth with mLink, and save your file."
+  "title": "mBlock online (Canada): open ide.mblock.cc free, no install",
+  "description": "Use mBlock online at ide.mblock.cc with no install: open in Chrome or Edge, free Scratch/Python in the browser, connect mBot over USB. Official link at the top."
  },
  "https://robot-educatif.info/ca/mblock-vs-scratch/": {
   "title": "mBlock vs Scratch: Which to Choose for Beginners",
@@ -224,8 +224,8 @@
   "description": "Random bounce, gyro, vSLAM camera or LiDAR: mapping, room cleans, dark rooms and smart-home control. Comparison and buying tips for robot vacuums."
  },
  "https://robot-educatif.info/ca/smart-home/robot-vacuum-under-200/": {
-  "title": "Best Robot Vacuums Under CA$200: 2026 Comparison",
-  "description": "Compare affordable LiDAR robot vacuums under CA$200: Roborock Q7 M5, Dreame D9 Max Gen 2 and Xiaomi S40C, by navigation, suction and Home Assistant."
+  "title": "Best robot vacuums under CA$200: 2026 price comparison",
+  "description": "Compare LiDAR robot vacuums under about CA$200 on amazon.ca: Roborock Q7 M5, Dreame D9 Max Gen 2, Xiaomi S40C — navigation, suction and Home Assistant. Confirm today's price on the listing."
  },
  "https://robot-educatif.info/ca/smart-home/robot-vacuums/": {
   "description": "Choose a robot vacuum cleaner: models under 200, Home Assistant compatible brands, LiDAR or camera navigation, mop and stations. Our best choice explained."
@@ -448,7 +448,8 @@
   "description": "Erstes Flashen eines ESP32-C6: USB, CP210x/CH340-Treiber, ESPHome Web, Boot-Modus und Verbindungsfehler. Was Sie vorab brauchen, Schritt für Schritt."
  },
  "https://robot-educatif.info/de/smart-home/esp32-smart-home-projektideen/": {
-  "description": "Von Temperatur und Notfall-Taster bis CO₂, mmWave und lokalem Sprachassistent: ESP32-Ideen für Home Assistant, Preise beim Händler prüfen, 230-V-Regeln."
+  "title": "10 ESP32-Projekte fürs Smart Home mit ESPHome",
+  "description": "ESP32 Smart-Home-Projekte nach Schwierigkeit: Temperatur, Notfall-Taster, mmWave, CO₂ und mehr für Home Assistant. Übersicht Material, Kostenhinweis und FAQ."
  },
  "https://robot-educatif.info/de/smart-home/esphome-home-assistant-installieren/": {
   "description": "ESPHome Device Builder: Add-on, secrets.yaml, Schlüssel, erstes ESP32-C6 und Einbindung in Home Assistant. Welche Installationsmethode passt, erklärt."
@@ -1529,8 +1530,8 @@
   "description": "stk500_getsync(), port COM invisible, moteurs à l'envers, ultrason bloqué : répertoire des erreurs mBlock / Arduino pour mBot, avec difficulté et temps."
  },
  "https://robot-educatif.info/mblock-en-ligne-programmer-sans-installer/": {
-  "title": "mBlock en ligne : ouvrir ide.mblock.cc et programmer mBot",
-  "description": "Utilisez mBlock en ligne sur ide.mblock.cc, en français et sans rien installer : ouvrez-le dans Chrome ou Edge, connectez votre mBot en USB ou Bluetooth."
+  "title": "mBlock en ligne gratuit : ouvrir ide.mblock.cc (Scratch, Python, sans install)",
+  "description": "Accès direct à ide.mblock.cc : mBlock en ligne gratuit en français, blocs Scratch et Python dans Chrome ou Edge, sans téléchargement ni compte obligatoire. Lien officiel + connexion mBot USB."
  },
  "https://robot-educatif.info/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/": {
   "description": "mBot vs mBot2 : tableau comparatif, différences de prix, CyberPi, Python. Lequel choisir en 2026 selon l'âge et le budget ? Ce qui les rapproche et sépare."
@@ -1722,7 +1723,8 @@
   "description": "Types Python : int, float, str, bool, type(), conversions, input() et strip(), pièges courants et 20 exercices avec solutions repliables pour débuter."
  },
  "https://robot-educatif.info/quel-robot-acheter-enfant-10-ans-guide-achat/": {
-  "description": "Quel robot offrir à un enfant de 10 ans ? mBot2, kit ELEGOO ou Codey Rocky : âge réel, capteurs, Scratch et Python, avec fiches Amazon et pièges à éviter."
+  "title": "Robot jouet 10 ans : quel robot programmable offrir en 2026 ?",
+  "description": "Robot enfant 10 ans : mBot2, kit ELEGOO ou Codey Rocky — capteurs, Scratch et Python, prix Amazon du jour et pièges à éviter avant d’acheter."
  },
  "https://robot-educatif.info/quel-robot-acheter-enfant-5-ans-guide-achat/": {
   "description": "Quel robot offrir à un enfant de 5 ans pour Noël 2026 ? Robots sans écran, robustesse, autonomie réelle à cet âge et idées de premiers robots pour jouer."

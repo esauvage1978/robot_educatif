@@ -2,8 +2,17 @@
 layout: ../../../layouts/DePost.astro
 title: "Smarte Steckdosen (Schuko) für Home Assistant: Ratgeber 2026"
 description: "So wählen Sie eine smarte Steckdose für Deutschland, Österreich (Schuko Typ F, 230 V) oder die Schweiz (Typ J): Zigbee vs WLAN vs Matter, Energiemessung, Kennzeichnung und Einrichtung in Home Assistant."
+heroImage: "/images/products/nous-a1z.webp"
 updated: "22. Oktober 2026"
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p>Smarte Steckdosen für HA: Zigbee braucht Coordinator; Tapo Wi‑Fi ohne Dongle — Integration prüfen.</p>
+</div><div class="ans-i"><img src="/images/products/nous-a1z.webp" alt="Smart plug" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
 
 Die smarte Steckdose ist das einfachste erste Smart-Home-Gerät, aber auch das, bei dem **das Land am meisten zählt**. Ein Modell für britische (Typ G) oder US-Steckdosen (Typ A/B) ist für einen deutschen Haushalt das falsche Produkt. Dieser Ratgeber erklärt, worauf Sie achten sollten.
 
@@ -99,3 +108,6 @@ Shelly verkauft seine Steckdosen in **Länderversionen** (EU-Schuko, UK, US), mi
 Ganz am Anfang? Lesen Sie [Smart Home für Einsteiger](/de/smart-home/einstieg/).
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Schuko-Typ und Messfunktion in ZHA prüfen.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee or Wi‑Fi?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Zigbee meshes; Wi‑Fi simpler but often cloud.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Energy monitoring?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Check W/kWh in integration.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Leave plug on?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Yes for Zigbee repeater role.</p></div></details></div></section>

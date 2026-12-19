@@ -2,8 +2,55 @@
 layout: ../../../layouts/EsPost.astro
 title: "Zigbee2MQTT o ZHA: cuál elegir para Home Assistant"
 description: "ZHA o Zigbee2MQTT en Home Assistant: diferencias, instalación paso a paso, dongles compatibles y errores habituales."
-updated: "24 de octubre de 2026"
+updated: "19 de diciembre de 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/illustrations/home-assistant-zigbee2mqtt-ou-zha.webp"
+faqSchema:
+  - question: "¿ZHA o Zigbee2MQTT para principiantes?"
+    answer: "La mayoría empieza con ZHA — integrado en Home Assistant, sin broker MQTT."
+  - question: "¿ZHA y Zigbee2MQTT en el mismo dongle?"
+    answer: "No. Un coordinador, un stack."
+  - question: "¿Qué dongle SONOFF en Amazon.es?"
+    answer: "ZBDongle-E — enlace /go/, ember vs zstack según modelo."
 ---
+
+
+
+Algunos enlaces son de afiliado. Podemos percibir comisión sin coste extra.
+
+<nav class="breadcrumb" aria-label="Miga de pan"><a href="/es/domotica/">Domótica</a> · Zigbee2MQTT vs ZHA</nav>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">La respuesta en 30 segundos</h2>
+<p><strong>Por defecto:</strong> <strong>ZHA</strong> en Home Assistant. <strong>MQTT avanzado:</strong> <strong>Zigbee2MQTT</strong> con Mosquitto. <strong>Nunca</strong> los dos en el mismo coordinador USB.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/home-assistant-zigbee2mqtt-ou-zha.webp" alt="Dongle Zigbee y Home Assistant" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Antes de elegir stack</h2>
+<ul>
+<li><strong>Un dongle, un stack.</strong></li>
+<li><strong>MQTT:</strong> Zigbee2MQTT implica broker.</li>
+<li><strong>Dispositivos:</strong> busca tu modelo en las listas.</li>
+<li><strong>USB:</strong> cable extensor lejos del Wi-Fi.</li>
+<li><strong>Dongle:</strong> <a href="/go/az-es-a772e10f6e/">SONOFF ZBDongle-E</a> — relevé 19/12/2026.</li>
+</ul>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Coordinador de un vistazo</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>SONOFF</b></div>
+<div><h3 class="pname">ZBDongle-E</h3></div>
+<div class="cmp-body">
+<a href="/go/az-es-a772e10f6e/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/sonoff-zbdongle-e.webp" alt="ZBDongle-E" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>ZHA y Zigbee2MQTT</li><li>Antena externa</li></ul><p><strong>−</strong></p><ul><li>Emparejar firmware ember/zstack</li></ul><p><strong>Principal defecto:</strong> Driver incorrecto = frustración.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>Precio del día</b></span><span class="when">Relevé 19/12/2026</span><a class="cta v" href="/go/az-es-a772e10f6e/" rel="sponsored nofollow noopener" target="_blank">Amazon.es</a></div>
+</article></div></div>
+</section>
 
 Has conectado un **dongle Zigbee** al Raspberry Pi o al Home Assistant Green y Home Assistant ofrece **ZHA** o **Zigbee2MQTT**. Ambos hablan con tus sensores, enchufes y bombillas Zigbee, pero de forma distinta. Guía basada en documentación oficial de [ZHA](https://www.home-assistant.io/integrations/zha/) y [Zigbee2MQTT](https://www.zigbee2mqtt.io/guide/getting-started/) (octubre 2026). Sin cifras de alcance inventadas.
 
@@ -135,25 +182,14 @@ Migración sin reemparejar solo **entre claves dentro de ZHA**. Cambiar ZHA ↔ 
 - **Maker + MQTT/Python**: **Zigbee2MQTT**.  
 - **Modelo concreto**: búscalo en listas de soporte de ambos antes de elegir.
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+<p>Empieza con <strong>ZHA</strong> salvo que MQTT ya sea parte de tu hobby. Pasa a <strong>Zigbee2MQTT</strong> cuando necesites temas o dispositivos concretos — tras consultar las listas, no al azar.</p>
+</section>
 
-**¿Dos dongles, ZHA y Z2M a la vez?** Sí con dos redes separadas; poco útil en casa.
-
-**¿Z2M más «pro»?** Más detalle, no necesariamente mejor para ti.
-
-**¿MQTT para ZHA?** No.
-
-**¿ConBee II?** ZHA (deCONZ) y Z2M (`deconz`); prioridad TI/Silicon Labs en Z2M.
-
-**¿Pi 3?** Z2M pide Pi 4+. Hardware HA: [Green vs Pi 5](/es/domotica/home-assistant-green-vs-raspberry-pi-5/).
-
-## Más lectura
-
-- [Instalar Home Assistant en Pi 5](/es/domotica/instalar-home-assistant-raspberry-pi-5/)  
-- [Sensor temperatura Zigbee](/es/domotica/sensor-temperatura-zigbee/)  
-- [Enchufes inteligentes](/es/domotica/enchufes-inteligentes/)  
-- [PIR Raspberry Pi](/es/domotica/raspberry-pi-sensor-movimiento-luces/)
-
-*Enlaces Amazon.es tag roboteducat07-21. Comparativa documental, sin prueba física.*
-
-[Todas las guías](/es/domotica/)
+<section class="gt-faq">
+<h2 id="gt-faq-title">Preguntas frecuentes</h2>
+<details class="gt-fold gt-fold--faq"><summary>¿ZHA o Zigbee2MQTT para empezar?</summary><p><strong>ZHA</strong> integrado, sin broker.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>¿Los dos en un dongle?</summary><p><strong>No.</strong> Un coordinador, un stack.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>¿Dongle SONOFF Amazon.es?</summary><p><a href="/go/az-es-a772e10f6e/">ZBDongle-E</a> — <code>ember</code> vs <code>zstack</code>.</p></details>
+</section>

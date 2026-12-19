@@ -6,6 +6,7 @@ updatedDate: 2026-11-17
 category: "debuter"
 products: ["tapo-p110", "sonoff-snzb-02d"]
 priority: 5
+heroImage: "/images/products/tapo-p110.webp"
 faqSchema:
   - question: "Peut-on installer une domotique en location sans accord du propriétaire ?"
     answer: "Oui pour ce qui se branche, se colle ou se visse sans modifier l'installation fixe : prises connectées, capteurs à pile, ampoules connectées, boutons sans fil."
@@ -13,11 +14,22 @@ faqSchema:
     answer: "Une prise connectée ou Zigbee et un capteur température/humidité à pile, puis une mini box Home Assistant Green ou Raspberry Pi 5 transportable."
   - question: "Faut-il laisser les appareils au départ ?"
     answer: "Prises, capteurs et hub partent avec vous. Remettez les ampoules d'origine et les têtes thermostatiques d'origine si vous les avez remplacées."
+  - question: "Box trop coûteuse pour un locataire ?"
+    answer: "Commencez par Zigbee sur une box existante ou un Raspberry Pi 4 d'occasion ; le comparatif Green vs Pi 5 aide à arbitrer le budget."
+  - question: "Peut-on poser une caméra sans perçage en location ?"
+    answer: "Oui sur étagère, en orientant la caméra uniquement vers votre logement — pas de parties communes filmées (voir CNIL)."
 ---
 
 import ProductBox from '../../components/ProductBox.astro';
 
 Être locataire n'empêche pas d'avoir une maison connectée. La règle est simple : **tout ce qui se branche, se colle ou se visse sur un embout existant** peut s'installer puis repartir avec vous. Ce qui touche au tableau électrique, aux interrupteurs encastrés ou à la chaudière demande l'accord du propriétaire et, souvent, un électricien.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>En location : <strong>prises connectées</strong>, <strong>capteurs à pile</strong>, ampoules et <strong>boutons Zigbee</strong> sans travaux ; hub transportable (Green ou Pi 5 + clé Zigbee). Pas de module encastré sans accord écrit.</p>
+</div><div class="ans-i"><img src="/images/products/tapo-p110.webp" alt="Prise connectée pour logement en location" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 ## L'essentiel en un tableau
 
@@ -158,5 +170,12 @@ Un robot éducatif dans le même logement se choisit sur la place au sol, le bru
 **Box trop chère pour un locataire ?** Commencez par **Zigbee** sur une box existante, ou un **Raspberry Pi 4** d'occasion ; le [Green vs Pi 5](/domotique/home-assistant-green-vs-raspberry-pi-5/) aide à arbitrer.
 
 **Caméra sans perçage ?** Oui, posée sur étagère ; respectez la [CNIL](https://www.cnil.fr/fr/la-videosurveillance-videoprotection-chez-soi) (pas de parties communes filmées).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="brand"><b>Location</b></div><div><h3 class="pname">Zigbee + prise mesure</h3></div><div class="feat"><p>Une <a href="/go/az-fr-06647672a3/" rel="sponsored nofollow noopener">clé Zigbee</a>, une prise type <a href="/go/az-fr-1541850916/" rel="sponsored nofollow noopener">NOUS A1Z</a> et un capteur <a href="/go/az-fr-07b5baf038/" rel="sponsored nofollow noopener">SNZB-02D</a> suffisent pour démarrer sans percer — tout repart dans un carton.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Sans accord du propriétaire ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Oui pour prises, capteurs à pile, ampoules et boutons sans fil.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Par quoi commencer ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Prise connectée ou Zigbee et capteur température/humidité à pile.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Au départ ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Emportez hub, prises et capteurs ; remettez ampoules et têtes thermostatiques d’origine.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Budget box ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Zigbee sur box existante ou Pi d’occasion — voir Green vs Pi 5.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Caméra ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Posée sans perçage ; respect CNIL sur la vie privée.</p></div></details></div></section>
 
 <small>**Mis à jour le 17 novembre 2026.** Liens partenaires Amazon possibles sur les fiches produit ci-dessus.</small>

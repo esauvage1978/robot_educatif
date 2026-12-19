@@ -4,11 +4,28 @@ title: "Smart home for renters: what you can install without drilling"
 description: "Renting or short-term lets: smart plugs, battery sensors, TRVs, wireless switches and no-drill cameras. What is allowed, when to ask the landlord, and how to take everything with you when you move."
 updated: "17 November 2026"
 schemaUpdated: "2026-11-17"
+heroImage: "/images/products/tapo-p110.webp"
+faqSchema:
+  - question: "Can I install smart home kit as a renter without the landlord's permission?"
+    answer: "Yes for gear that plugs in, sticks on or screws onto an existing fitting without altering fixed wiring: smart plugs, battery sensors, smart bulbs and wireless buttons."
+  - question: "What should a renter buy first for smart home?"
+    answer: "A Zigbee USB stick on Home Assistant plus one or two plugs and battery temperature sensors — nothing fixed to the wall."
+  - question: "Do I leave devices behind when I move out?"
+    answer: "Plugs, sensors and the hub move with you. Put original bulbs and TRV heads back if you swapped them."
+  - question: "Can the landlord ban smart plugs?"
+    answer: "Usually not if fixed wiring is untouched and you avoid overloaded extension leads — ask in writing if the lease is unclear."
 ---
 
 *Also available in [French](/domotique/domotique-location-sans-travaux/).*
 
 Renting does not stop you having a connected home. The rule is simple: **anything that plugs in, sticks on or screws into an existing fitting** can go in and come out with you. Anything that touches the consumer unit, built-in switches or the boiler usually needs the landlord’s written OK—and often a qualified electrician.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>As a renter: <strong>smart plugs</strong>, <strong>battery sensors</strong>, smart bulbs and <strong>Zigbee buttons</strong> without drilling; a portable hub (Green or Pi 5 + dongle). No in-wall modules without written permission.</p>
+</div><div class="ans-i"><img src="/images/products/tapo-p110.webp" alt="Smart plug for renters" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 ## At a glance
 
@@ -113,5 +130,8 @@ In-wall modules, motorised blinds wired into the house, consumer unit work, hard
 A [Home Assistant Green or Raspberry Pi 5](/en/smart-home/home-assistant-green-vs-raspberry-pi-5/) plugs into your router with Ethernet. When you move, plug it in at the new address—automations and history come with you. Hub comparison: [Home Assistant, Jeedom, Homey](/en/smart-home/home-assistant-jeedom-homey-which-hub/). Full path: [getting started](/en/smart-home/getting-started/).
 
 A learning robot in the same home is chosen on floor space, motor noise and one box on moving day: [robotics equipment for renters](/en/robotics-equipment-for-renters/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><a href="/go/az-us-bc91ba396f/" rel="sponsored nofollow noopener">Zigbee dongle</a> plus a smart plug and a battery sensor — on moving day it all fits in one box, with no holes in the wall.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Without landlord OK?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Plug-in, adhesive and bulb swaps — not consumer-unit work.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">First purchase?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Dongle, plug and temperature sensor.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Moving out?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Take plugs and hub; restore original bulbs and TRV heads.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Plugs banned?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Rare if wiring is untouched — check the lease.</p></div></details></div></section>
 
 [All smart-home guides](/en/smart-home/)

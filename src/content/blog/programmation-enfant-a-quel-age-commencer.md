@@ -25,11 +25,18 @@ L’âge **indiqué sur une boîte** n’est qu’un **filtre grossier** : ce qu
 
 <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/categorie/guide/">Guides pratiques</a></nav>
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p>Avant l’âge sur la boîte, regardez l’attention et la frustration : 4–6 ans, logique débranchée ; 7–9 ans, Scratch ou mBlock ; 10–12 ans, robots capteurs ; 12 ans et plus, Python ou cartes. Un adulte reste utile pour installer le logiciel et sauvegarder les projets.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/guides-2026/mblock-online-wikimedia.png" alt="Programmation par blocs pour enfant, interface proche de Scratch" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
+
 **Scratch**, au sens de ce guide, désigne **Scratch 3** (langage par blocs gratuit sur [scratch.mit.edu](https://scratch.mit.edu)) : l’enfant assemble des instructions visuelles sans taper de syntaxe. **mBlock** reprend la même logique de blocs pour piloter des robots Makeblock.
 
-![Interface de programmation par blocs (mBlock en ligne, proche de Scratch)](/images/blog/guides-2026/mblock-online-wikimedia.png)
-
-*Crédit : capture [mBlock en ligne](https://ide.mblock.cc/) — Matteo Ruffoni, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MblockOnline.png), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+*Crédit illustration : capture [mBlock en ligne](https://ide.mblock.cc/) — Matteo Ruffoni, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MblockOnline.png), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
 
 ## 1. Quatre phases (indicatif, pas des barrières fixes)
 
@@ -71,6 +78,25 @@ Un enfant peut être **rapide sur YouTube ou un jeu** sans être prêt pour **d�
 - [Quel robot à 5 ans](/quel-robot-acheter-enfant-5-ans-guide-achat/)
 - [Quel robot à 8 ans](/quel-robot-acheter-enfant-8-ans-guide-achat/)
 - [Scratch à l’école ou à la maison](/scratch-ecole-maison-par-ou-commencer/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Avancez par paliers : robot sans écran ou Scratch d’abord, mBot quand l’enfant tient vingt minutes sur un bug, Python seulement après les boucles comprises. Le bon âge est celui où l’enfant demande à recommencer le lendemain.</p>
+</section>
+
+## Questions fréquentes
+
+### Six ans, peu de lecture : par où commencer ?
+
+Jeux débranchés, parcours au sol et [robots sans écran](/robot-educatif-sans-ecran-guide/) ; ScratchJr ou tablette tactile seulement si l’enfant tient dix minutes sur une consigne.
+
+### Faut-il attendre que l’école commence Scratch ?
+
+Non : de courts projets maison préparent la logique, à condition de rester alignés avec [Scratch école ou maison](/scratch-ecole-maison-par-ou-commencer/) pour éviter de tout faire à la place de l’enfant.
+
+### Robot dès le premier jour ?
+
+Souvent non : Scratch seul pendant plusieurs mois suffit ; ajoutez un mBot quand boucles et événements sont compris sur l’écran, puis comparez [mBlock et Scratch](/mblock-vs-scratch/).
 
 ---
 

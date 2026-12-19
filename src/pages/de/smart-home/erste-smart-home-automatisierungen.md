@@ -2,6 +2,7 @@
 layout: ../../../layouts/DePost.astro
 title: "Heimautomatisierung: erste Smart-Home-Automatisierungen"
 description: "Heimautomatisierung ohne Programmieren: zehn erste Regeln für Licht, Heizung, Waschmaschine und Abwesenheit — Schritt für Schritt in Home Assistant und Homey erklärt."
+heroImage: "/images/illustrations/home-assistant-raspberry-pi-5-installation.webp"
 updated: "18. November 2026"
 schemaUpdated: "2026-11-18"
 faqSchema:
@@ -14,6 +15,14 @@ faqSchema:
   - question: "Wo finde ich weitere Projektideen?"
     answer: "In unseren ESP32-Projektideen und im kompletten Einsteiger-Leitfaden, der den ganzen Weg aufzeigt."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">The answer in 30 seconds</h2>
+<p>Start with <strong>one room</strong>: motion light, open-window heating pause, or washer-finished notification. Use the hub’s visual editor before YAML.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="" width="1200" height="675" loading="lazy" decoding="async" /></figure>
+</section>
 
 <p><em>Zuletzt aktualisiert am 18. November 2026.</em></p>
 
@@ -177,3 +186,15 @@ In unseren [ESP32-Projektideen](/de/smart-home/esp32-smart-home-projektideen/) u
 ---
 
 *Autor: Emmanuel Sauvage. Lehrbeispiele: Passen Sie Gerätenamen und Schwellenwerte an Ihre eigene Installation an.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Ship one automation that saves daily friction, then add sensors.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Do I need YAML?</summary><p>Not for these ten starters — use the visual editor first.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Homey vs Home Assistant?</summary><p>Same ideas; pick the hub you already own.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Why intermittent triggers?</summary><p>Weak Zigbee link or tight conditions — check battery and RSSI.</p></details>
+</section>

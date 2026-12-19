@@ -1,4 +1,5 @@
 ---
+
 title: "Raspberry Pi 4 : quelle version RAM choisir ?"
 description: "Pi 4 : 2, 4 ou 8 Go de RAM selon le projet, accessoires, dépannage. Pas de prix Pi 4 dans le relevé Amazon.fr du 10 novembre 2026."
 pubDate: "2026-03-30"
@@ -29,6 +30,21 @@ faqSchema:
 ---
 
 import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Pour un premier Pi 4 en 2026 : visez 4 Go pour bureau ou Python ; 8 Go si Docker ou compilation lourde ; 2 Go pour serveur headless. La RAM est soudée — choisissez la variante à l’achat.</p>
+</div><div class="ans-i"><img src="/images/blog/raspberry-pi-comparatif-2026/gamme-pi-opt.jpg" alt="Cartes Raspberry Pi alignées" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant d'acheter</h2>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">RAM soudée</h3><p class="gt-point__text">1, 2, 4 ou 8 Go : impossible d’upgrader après — anticipez Docker et navigateur.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Alimentation</h3><p class="gt-point__text">USB-C 5 V, 3 A recommandés ; un chargeur faible provoque bridage et icône éclair.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Refroidissement</h3><p class="gt-point__text">Boîtier ventilé ou dissipateurs pour compilation et serveur 24/7.</p></div>
+</div>
+</section>
 
 <AffiliateDisclosure variant="compact" />
 
@@ -119,16 +135,27 @@ La procédure est la même que pour les autres Pi récents : **Raspberry Pi Imag
 
 Sous Raspberry Pi OS, ouvrez un terminal et tapez `free -h` : la colonne **available** indique la marge réelle de **RAM**.
 
-## Questions fréquentes
-
-**2 Go ou 4 Go pour débuter ?**  
-En 2026, **4 Go** pour un bureau ou l’apprentissage ; **2 Go** si vous savez que la machine restera **sans écran** et légère.
-
-**Le ventilateur est-il obligatoire ?**  
-Pas pour un script capteur ponctuel ; **oui en pratique** pour compilation, serveur 24/7 ou bureau chargé.
-
-**Peut-on agrandir la RAM plus tard ?**  
-Non — mémoire **soudée**. Choisissez la variante à l’achat.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Notre choix :</strong> 4 Go pour démarrer ou usage mixte ; 8 Go pour Docker et compilation ; 2 Go pour réseau headless. Comparez aussi un Pi 5 si le budget le permet.</p></div></article></div>
+</section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">2 Go ou 4 Go pour débuter ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>En 2026, 4 Go pour bureau ou apprentissage ; 2 Go si la machine reste headless et légère.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Le ventilateur est-il obligatoire ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Pas pour un script capteur ponctuel ; oui en pratique pour compilation ou serveur 24/7.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Peut-on agrandir la RAM plus tard ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Non — mémoire soudée. Choisissez la variante à l’achat.</p></div>
+</details>
+</div>
+</section>
 
 ## Où vérifier le prix
 

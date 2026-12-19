@@ -1,133 +1,203 @@
 ---
 layout: ../../layouts/DePost.astro
 title: "Raspberry Pi 5: 4, 8 oder 16 GB? Die richtige Wahl (2026)"
-description: "Welcher RAM für den Raspberry Pi 5? Wofür 4, 8 oder 16 GB taugen, plus Kühlung und 27-W-Netzteil. Der Preis steht beim Händler."
-updated: "17. November 2026"
-schemaUpdated: "2026-11-17"
+description: "Raspberry Pi 5 RAM: 4, 8 oder 16 GB für Robotik, Home Assistant oder Desktop — Kühlung und 27-W-Netzteil nicht vergessen, mit /go/-Links Amazon.de."
+updated: "19. Dezember 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/products/raspberry-pi-5-4gb.webp"
 faqSchema:
   - question: "4 GB oder 8 GB für den ersten Raspberry Pi 5?"
     answer: "Für die meisten Familien, Schulen und Python-Robotik reichen 4 GB. Wählen Sie 8 GB bei mehreren parallelen Diensten (Docker, Datenbanken) oder einem sehr ausgelasteten Linux-Desktop."
   - question: "Braucht der Pi 5 zwingend einen Lüfter?"
-    answer: "Bei längeren Lasten (Kompilieren, Server, Desktop) ist ein aktiver Kühler oder ein seriöses Lüftergehäuse dringend empfohlen. Ohne Kühlung drosselt der Prozessor wegen Hitze."
+    answer: "Bei längeren Lasten (Kompilieren, Server, Desktop) ist ein aktiver Kühler dringend empfohlen. Ohne Kühlung drosselt der Prozessor wegen Hitze."
   - question: "Welches Netzteil für den Raspberry Pi 5?"
-    answer: "Raspberry Pi empfiehlt ein offizielles oder dokumentiertes USB-C-Netzteil 5 V / 5 A (27 W). Schwache Handy-Ladegeräte führen zu Warnungen oder Drosselung."
+    answer: "Raspberry Pi empfiehlt USB-C 5 V / 5 A (27 W). Schwache Handy-Ladegeräte führen zu Warnungen oder Drosselung."
   - question: "Lohnt sich das 16-GB-Modell?"
-    answer: "Nur wenn Sie wissen, dass 8 GB nicht reichen (große Builds, viele Container, leichte lokale KI-Modelle). Für Home Assistant oder Lernen bleibt 4 GB die häufigste Wahl."
+    answer: "Nur wenn Sie wissen, dass 8 GB nicht reichen (große Builds, viele Container, leichte lokale KI). Für Lernen und bescheidenes Home Assistant bleibt 4 GB die häufigste Wahl."
 ---
 
+import ProductBox from '../../components/ProductBox.astro';
 import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
 
 <AffiliateDisclosure variant="compact" lang="de" />
 
-> **Kurzantwort (17. November 2026)** — Für einen **ersten Pi 5** zu Hause, in der Schule oder für **Python**-Robotik reichen in der Regel **4 GB**. Nehmen Sie **8 GB**, wenn mehrere **Dienste** parallel laufen — z. B. **Docker** (Software, die Anwendungen in isolierten „Containern“ startet), Datenbanken oder ein sehr voller Linux-Desktop. **16 GB** nur, wenn Sie Ihren **RAM**-Bedarf (Arbeitsspeicher des Prozessors, getrennt von SD- oder SSD-Speicher) bereits kennen.
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">Die Antwort in 30 Sekunden</h2>
+<p>Für einen <strong>ersten Pi 5</strong> zu Hause, in der Schule oder für <strong>Python-Robotik</strong> reichen in der Regel <strong>4 GB</strong>. Nehmen Sie <strong>8 GB</strong>, wenn mehrere <strong>Dienste</strong> parallel laufen — z. B. <strong>Docker</strong>, Datenbanken oder ein voller Linux-Desktop. <strong>16 GB</strong> nur bei nachgewiesenem Bedarf. Planen Sie immer <strong>aktive Kühlung</strong> und eine <strong>5 V / 5 A (27 W)</strong>-Versorgung.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/raspberry-pi-5-4gb.webp" alt="Raspberry Pi 5 Platine mit USB- und HDMI-Anschlüssen." width="1200" height="900" loading="eager" decoding="async" /></figure>
+</section>
 
-**Kurzüberblick:**
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Was zuerst prüfen</h2>
+<p class="gt-section-intro">Bevor Sie bestellen, zählen drei technische Punkte fast so viel wie die Gigabyte-Zahl.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">🧠</span><h3 class="gt-point__title">RAM-Menge</h3><p class="gt-point__text"><strong>4 GB</strong>: vielseitig. <strong>8 GB</strong>: Container und Compilation. <strong>16 GB</strong>: nur wenn 8 GB wirklich voll laufen — Speicher ist verlötet.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">🌡️</span><h3 class="gt-point__title">Kühlung</h3><p class="gt-point__text">Der Pi 5 wird schnell warm. Ein officieller Active Cooler (oder gleichwertiges Gehäuse) verhindert Drosselung ab der zweiten Arbeitssitzung.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">🔌</span><h3 class="gt-point__title">Stromversorgung</h3><p class="gt-point__text">USB-C <strong>5 V / 5 A</strong> empfohlen. Schwache Ladegeräte limitieren USB und lösen Unterspannungswarnungen aus.</p></div>
+</div>
+</section>
 
-| Variante | Typische Projekte |
-| --- | --- |
-| **Pi 5 4 GB** | Robotik, Sensoren, Home Assistant, Python lernen |
-| **Pi 5 8 GB** | Flüssiger Linux-Desktop, mehrere Dienste parallel, Computer Vision |
-| **Pi 5 16 GB** | Lokale KI-Modelle, viele Container, große Projekte |
+<div class="tableau empile">
+<table>
+<thead><tr>
+<th scope="col">Variante</th>
+<th scope="col">Typische Projekte</th>
+<th scope="col">Für wen?</th>
+</tr></thead><tbody>
+<tr>
+<td data-label="Variante"><span class="td-val"><strong>Pi 5 4 GB</strong></span></td>
+<td data-label="Projekte"><span class="td-val">Robotik, Sensoren, Home Assistant, Python lernen</span></td>
+<td data-label="Zielgruppe"><span class="td-val">Erster Pi, Schule, Maker</span></td>
+</tr>
+<tr>
+<td data-label="Variante"><span class="td-val"><strong>Pi 5 8 GB</strong></span></td>
+<td data-label="Projekte"><span class="td-val">Desktop mit vielen Tabs, Docker, Computer Vision</span></td>
+<td data-label="Zielgruppe"><span class="td-val">Home lab, ambitionierte Nutzer</span></td>
+</tr>
+<tr>
+<td data-label="Variante"><span class="td-val"><strong>Pi 5 16 GB</strong></span></td>
+<td data-label="Projekte"><span class="td-val">Viele Container, große Builds, leichte lokale Modelle</span></td>
+<td data-label="Zielgruppe"><span class="td-val">Wer 8 GB bereits saturiert</span></td>
+</tr>
+</tbody>
+</table>
+</div>
 
-Der Preis hängt vom Händler, vom Arbeitsspeicher und vom Lieferumfang ab (Platine allein, oder mit Netzteil und Kühler). Händlerliste: [raspberrypi.com/resellers](https://www.raspberrypi.com/resellers/). Vergleich: [Pi 3 vs 4 vs 5](/de/raspberry-pi-3-vs-4-vs-5/).
+Der **[Raspberry Pi](/de/marke-raspberry-pi/) 5** nutzt den **BCM2712** mit vier **Cortex-A76**-Kernen bei **2,4 GHz**, **VideoCore VII** und dem **RP1** für USB/Ethernet. Er ist der erste Pi in Standardgröße mit **PCIe 2.0 ×1** für **NVMe**-Erweiterungen. Vergleich: [Pi 3 vs 4 vs 5](/de/raspberry-pi-3-vs-4-vs-5/). Smart Home: [Home Assistant auf Pi 5](/de/smart-home/home-assistant-raspberry-pi-5-installation/).
 
-Der **[Raspberry Pi](/de/marke-raspberry-pi/) 5** (Ende 2023, Speicher-SKUs 2024–2025 erweitert) ist ein **Einplatinencomputer (SBC)** — ein vollständiger PC in Kreditkartengröße. Er nutzt den **BCM2712** mit vier **Cortex-A76**-Kernen bei **2,4 GHz**, eine **VideoCore VII**-GPU (Grafikprozessor) und den **RP1**, der **Ein-/Ausgänge (E/A)** wie USB und Ethernet übernimmt, damit der **SoC** (System-on-Chip — Hauptprozessor und Peripherie auf einem Chip) Ihre Programme ausführt. **GPIO** (General Purpose Input/Output — Pins für Sensoren und Erweiterungen) bleiben mit den meisten Pi-3/4-Projekten kompatibel.
+<ProductBox
+  productId="raspberry-pi-5-4gb"
+  name="Raspberry Pi 5 (4 GB)"
+  asin="B0CK3L9WD3"
+  image="/images/products/raspberry-pi-5-4gb.webp"
+  ages="12+"
+  languages={['Python', 'C++', 'JavaScript']}
+  pros={[
+    'ARM Cortex-A76 2,4 GHz',
+    'Referenz für Robotik und bescheidenes Home Assistant',
+    'Doppel-Ausgabe 4K'
+  ]}
+  cons={[
+    'Hauptnachteil: nur die Platine — 27-W-Netzteil, Kühler und microSD extra budgetieren'
+  ]}
+  badge="Empfohlen"
+  lang="de"
+/>
 
-Er ist außerdem der erste Raspberry Pi in Standardgröße mit **PCIe** (schneller Erweiterungsbus) **2.0 ×1**, über den sich ein schneller **NVMe-SSD** (Flash-Speicher über ein zertifiziertes **HAT**-Erweiterungsboard) neben der üblichen **microSD** anschließen lässt.
-
-Dieser Ratgeber listet die **fünf Speichervarianten** (Verfügbarkeit je nach Land), Budget für **Kühlung** und **Stromversorgung**, die RAM-Wahl und **Fehlerbehebung**. Generationen vergleichen: [Raspberry Pi 3 vs 4 vs 5](/de/raspberry-pi-3-vs-4-vs-5/); Smart Home: [Home Assistant Green vs Raspberry Pi 5](/de/smart-home/home-assistant-green-vs-raspberry-pi-5/) und [Home Assistant auf Pi 5 installieren](/de/smart-home/home-assistant-raspberry-pi-5-installation/).
+<ProductBox
+  productId="raspberry-pi-5-8gb"
+  name="Raspberry Pi 5 (8 GB)"
+  asin="B0CK2FCG1K"
+  image="/images/products/raspberry-pi-5-8gb.webp"
+  ages="12+"
+  languages={['Python', 'Docker', 'Linux']}
+  pros={[
+    'Reserve für mehrere Container',
+    'Flüssigerer Desktop',
+    'Moderate Computer-Vision-Projekte'
+  ]}
+  cons={[
+    'Höherer Plattenpreis als 4 GB',
+    'Gleiche Pflicht: Kühlung und 5-A-Netzteil'
+  ]}
+  badge="Desktop und Docker"
+  lang="de"
+  position={2}
+/>
 
 <figure>
   <img src="/images/blog/raspberry-pi-comparatif-2026/pi-5-sbc-opt.jpg" alt="Raspberry Pi 5 — Platine mit USB- und HDMI-Anschlüssen" width="1200" height="675" loading="lazy" />
   <figcaption>Foto: <a href="https://commons.wikimedia.org/wiki/File:Raspberry_Pi_5_SBC.jpg">SimonWaldherr</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-![Raspberry Pi 5 (4 GB) — Produktfoto](/images/products/raspberry-pi-5-4gb.webp)
-
-*Produktfoto: Emmanuel Sauvage, November 2026 — Variante 4 GB.*
-
-## 1. RAM-Varianten des Raspberry Pi 5
+## RAM-Varianten des Raspberry Pi 5
 
 | RAM | Typischer Einsatz |
 |---|---|
-| **1 GB** | Sehr günstiges **Edge** (Rechenleistung am Netzwerkrand): leichte Skripte, kleines Gateway; wenig Reserve für Browser oder **IDE** (integrierte Entwicklungsumgebung). |
-| **2 GB** | Minimale Server, Anzeigen, Bots; nicht ideal als Familien-Desktop mit vielen Tabs. |
-| **4 GB** | **Standardwahl** 2026: Raspberry-Pi-OS-Desktop, Programmieren, kleine Web-Stacks, [Home Assistant](/de/smart-home/home-assistant-raspberry-pi-5-installation/) komfortabel. |
-| **8 GB** | Mehrere **Docker**-Container, Datenbanken, ernsthaftes Kompilieren, Desktop mit vielen Hintergrunddiensten. |
-| **16 GB** | Auf einem SBC selten nötig: kleine lokale KI-Modelle, große Builds, sehr begrenzte **VMs** (virtuelle Maschinen); nur kaufen, wenn Sie den Grund kennen. |
+| **1 GB** | Sehr günstiges Edge: leichte Skripte, wenig Browser. |
+| **2 GB** | Minimale Server, Anzeigen; nicht ideal als Familien-Desktop. |
+| **4 GB** | **Standardwahl** 2026: Raspberry Pi OS, Programmieren, Home Assistant. |
+| **8 GB** | Mehrere Docker-Container, Compilation, viele Hintergrunddienste. |
+| **16 GB** | Selten nötig auf einem SBC; nur mit klarem Grund kaufen. |
 
-Der Speicher ist **LPDDR4X-4267** am Pi 5 (**LPDDR4-3200** am Pi 4) — verlöteter **RAM**. Noch zwischen Pi 4 und Pi 5? Siehe [Raspberry Pi 4: welcher RAM](/de/raspberry-pi-4-welcher-ram/).
+Speicher ist **LPDDR4X-4267**, **verlötet** — kein Aufrüsten später. Pi 4: [welcher RAM](/de/raspberry-pi-4-welcher-ram/).
 
-## 2. Was sich gegenüber dem Pi 4 wirklich ändert
+## Was sich gegenüber dem Pi 4 ändert
 
-- **CPU**: in den meisten Kompilier- und Video-Benchmarks deutlich schneller.
-- **PCIe / NVMe**: schnellerer Speicher als nur microSD — mit kompatiblem HAT, korrektem Anschluss und ausreichender Stromversorgung.
-- **Video**: modernisierte **HDMI**-Ausgabe — **Raspberry Pi OS** aktuell halten.
-- **Wärme**: Der Pi 5 wird schnell warm; der offizielle **Active Cooler** ist bei Dauerlast nahezu Pflicht.
-- **Strom**: **5 V / 5 A** (27 W) empfohlen; schwache Ladegeräte führen zu **Drosselung** (automatische Verlangsamung wegen Hitze).
+- **CPU**: deutlich schneller bei Compilation und Video.
+- **PCIe / NVMe**: schnellerer Speicher mit kompatiblem HAT und ausreichender Stromversorgung.
+- **Wärme**: Active Cooler bei Dauerlast nahezu Pflicht.
+- **Strom**: **5 V / 5 A** (27 W) für volle USB-Leistung.
 
-## 3. Welche Variante wählen?
+## Welche Variante wählen?
 
-1. **Knappes Budget, kein Desktop**: **2 GB** (oder **1 GB** mit gemessenem RAM-Bedarf).
-2. **Erster Pi für Familie, Schule oder Basteln**: **4 GB** — bei Fokus Robotik ohne PC-Aufbau: [Lernroboter für Kinder](/de/lernroboter-12-jahre/) und [Pi vs Roboter](/de/lernroboter-14-jahre/).
-3. **Heimlabor mit Docker** oder mehreren Stacks: **8 GB**.
-4. **Große Builds, speicherhungrige Modelle**: **16 GB**, nach Prüfung von NVMe/SD und Kühlung.
+1. **Knappes Budget, kein Desktop**: **2 GB** (oder **1 GB** mit gemessenem Bedarf).
+2. **Erster Pi für Familie, Schule, Basteln**: **4 GB**.
+3. **Home lab mit Docker**: **8 GB**.
+4. **Große Builds, speicherhungrige Workloads**: **16 GB**, nach Prüfung von NVMe und Kühlung.
 
-Preisunterschiede: [Vergleich Pi 3 / 4 / 5](/de/raspberry-pi-3-vs-4-vs-5/) — zwischen **4 GB** und **16 GB** kann sich der Plattenpreis **verdoppeln oder verdreifachen**.
+Für Robotik statt Bare Board: [Lernroboter](/de/lernroboter-12-jahre/) und [Pi vs Roboter](/de/lernroboter-14-jahre/).
 
-## 4. Zubehör, das Sie nicht vergessen sollten
+## Zubehör, das Sie nicht vergessen sollten
 
 - **Aktive Kühlung** (offizieller Active Cooler oder Lüftergehäuse).
 - **Netzteil** **5 V / 5 A** (27 W) offiziell oder dokumentiert gleichwertig.
-- **Schnelle microSD**: Klasse **A2** (Norm für hohe Lese-/Schreibgeschwindigkeit für System und Temp-Dateien) oder **NVMe** mit PCIe-Platine — <a href="/go/az-de-e2f66b1c1f/" rel="sponsored nofollow noopener">A2-microSD für Pi</a>.
+- **Schnelle microSD** Klasse **A2** oder **NVMe** mit PCIe-Platine — <a href="/go/az-de-e2f66b1c1f/" rel="sponsored nofollow noopener">A2-microSD für Pi</a>.
 - **Micro-HDMI-Kabel** für einen oder zwei Bildschirme.
 
-## 5. Software und erste Installation
+## Software und erste Schritte
 
-**Raspberry Pi OS** mit **Raspberry Pi Imager** aufspielen — gleiche erweiterte Optionen (SSH, WLAN, Benutzer). Schritt für Schritt: [Raspberry Pi 3 — erste Schritte](/de/raspberry-pi-3-erste-schritte/) (gleiche Imager-Schritte auf Pi 4 und Pi 5).
+**Raspberry Pi OS** mit **Raspberry Pi Imager** — Schritt für Schritt: [Raspberry Pi 3 — erste Schritte](/de/raspberry-pi-3-erste-schritte/) (gleiche Imager-Schritte auf Pi 4 und Pi 5).
 
-## 6. Fehlerbehebung: RAM, Strom, Langsamkeit
+## Fehlerbehebung
 
 | Symptom | Wahrscheinliche Ursache | Maßnahme |
 | --- | --- | --- |
-| Sehr langsam, Tabs schließen sich | **RAM** voll (oft 2 oder 4 GB mit zu vielen Diensten) | Apps schließen; beim nächsten Kauf **8 GB** (RAM **nicht** erweiterbar); dauerhaften Swap auf langsamer SD vermeiden |
-| Thermometer-Symbol, gedrosselte CPU | **Kühlung** unzureichend | **Active Cooler** oder Lüftergehäuse montieren |
-| Gelbes Blitz-Symbol | Netzteil **&lt; 5 A** oder schlechtes USB-C-Kabel | **5 V / 5 A**-Netzteil für Pi 5 verwenden |
-| Bootet nach Update nicht | Abgenutzte oder defekte microSD | Mit **Imager** neu flashen; **A2**-Karte testen; **NVMe** nutzen |
-| „Out of memory“ bei Docker/Kompilieren | Workload zu groß für die Variante | Weniger Container, woanders bauen, **8 GB** / **16 GB** wählen |
+| Sehr langsam, Tabs schließen sich | **RAM** voll | Apps schließen; beim nächsten Kauf **8 GB** |
+| Thermometer-Symbol | **Kühlung** unzureichend | Active Cooler montieren |
+| Gelbes Blitz-Symbol | Netzteil **&lt; 5 A** | **5 V / 5 A** verwenden |
 
-Unter Raspberry Pi OS: `free -h` im Terminal — Spalte **available** zeigt freien Arbeitsspeicher.
+## Wo kaufen (Affiliate)
 
-## Häufige Fragen
-
-**4 GB oder 8 GB für den ersten Pi 5?**  
-Stand **17. November 2026**: **4 GB** decken Robotik, Sensoren, bescheidenes Home Assistant und einen vernünftigen Desktop ab. **8 GB** bei Containern, schwerem Kompilieren oder vielen Diensten.
-
-**Ist ein Lüfter Pflicht?**  
-Bei Last über wenige Minuten praktisch ja — ohne aktive Kühlung **drosselt** der Pi 5.
-
-**RAM später aufrüsten?**  
-Nein, Speicher ist **verlötet**. Bei Unsicherheit: **4 GB** oder **8 GB**.
-
-**Was bedeutet „schneller NVMe-Swap“?**  
-**Swap** ist Festplattenplatz als Not-RAM. Schnelles **NVMe** mildert das, ersetzt aber keine ausreichende RAM-Menge.
-
-## Wo kaufen
-
-Die Platine, das 27-W-Netzteil und der Active Cooler stehen bei den [zugelassenen Händlern](https://www.raspberrypi.com/resellers/), Land für Land.
-
-## Amazon-Links (Affiliate)
-
-Speichermenge in der Angebotsliste prüfen:
+Speichermenge auf der Angebotsliste prüfen:
 
 - <a href="/go/az-de-cc60938bbc/" rel="sponsored nofollow noopener">Raspberry Pi 5 4 GB — Amazon.de</a>
 - <a href="/go/az-de-eac07b1bad/" rel="sponsored nofollow noopener">Raspberry Pi 5 8 GB — Amazon.de</a>
 - <a href="/go/az-de-e2f66b1c1f/" rel="sponsored nofollow noopener">A2-microSD für Pi</a>
 
-*Amazon-Partner — Provision auf qualifizierte Käufe möglich. Preisrahmen zuletzt geprüft: 17. November 2026.*
+Händlerliste: [raspberrypi.com/resellers](https://www.raspberrypi.com/resellers/).
 
----
+*Amazon-Partner — Provision auf qualifizierte Käufe möglich.*
+
+<section aria-labelledby="gsc-intent-conclusion-title" class="gsc-intent-conclusion">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<ProductBox
+  productId="raspberry-pi-5-4gb"
+  name="Raspberry Pi 5 (4 GB)"
+  asin="B0CK3L9WD3"
+  image="/images/products/raspberry-pi-5-4gb.webp"
+  ages="12+"
+  languages={['Python', 'Linux']}
+  description="Die Variante, die wir den meisten Haushalten, Schulen und Robotik-Projekten 2026 empfehlen."
+  pros={[
+    'Genug RAM für Raspberry Pi OS und Python',
+    'Gutes Verhältnis Nutzen und Preis für Einsteiger'
+  ]}
+  cons={[
+    'Hauptnachteil: Active Cooler und 27-W-Netzteil separat einplanen'
+  ]}
+  badge="Standardwahl"
+  lang="de"
+/>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary><h3 class="gt-fold__label">4 GB oder 8 GB zum Start?</h3><span aria-hidden="true" class="gt-fold__chev"><svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="m6 9 6 6 6-6"></path></svg></span></summary><div class="gt-fold__answer"><p><strong>4 GB</strong> für Lernen, Sensoren und bescheidenes Home Assistant. <strong>8 GB</strong> wenn Docker, Compilation oder viele Dienste parallel laufen.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><h3 class="gt-fold__label">Ist ein Lüfter Pflicht?</h3><span aria-hidden="true" class="gt-fold__chev"><svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="m6 9 6 6 6-6"></path></svg></span></summary><div class="gt-fold__answer"><p>Für kurze Demos reicht manchmal passiv. Bei Desktop, Server oder Compile-Sessions über wenige Minuten ist <strong>aktive Kühlung</strong> praktisch obligatorisch.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><h3 class="gt-fold__label">Lernroboter oder Raspberry Pi 5?</h3><span aria-hidden="true" class="gt-fold__chev"><svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="m6 9 6 6 6-6"></path></svg></span></summary><div class="gt-fold__answer"><p>Der Pi 5 ist ein Mini-PC zum Einrichten; ein Kit wie mBot ist schneller zum Programmieren. Siehe [Lernroboter 200–500 €](/de/lernroboter-200-500-euro/) zur Einordnung des Budgets.</p></div></details>
+</section>
 
 **Wichtigste Erkenntnis:** Den Pi 5 zuerst nach **RAM** wählen (4 GB oder 8 GB für die meisten), dann **5-A-Netzteil und aktive Kühlung**; **16 GB** nur bei nachgewiesenem Speicherbedarf.
-
-*Emmanuel Sauvage*

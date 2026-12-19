@@ -2,9 +2,30 @@
 layout: ../../../layouts/ItPost.astro
 title: "Guide alla domotica per la casa in Italia"
 description: "Guide indipendenti alla domotica per le case italiane: come iniziare, centraline Home Assistant, chiavette Zigbee, prese smart e moduli Shelly, con le regole su spine, tensione e marcatura."
-updated: "24 ottobre 2026"
+heroImage: "/images/illustrations/home-assistant-raspberry-pi-5-installation.webp"
+faqSchema:
+  - question: "Da dove inizio in Italia?"
+    answer: "Guida principianti, poi Home Assistant Green o Raspberry Pi 5."
+  - question: "Basta l’app del marchio?"
+    answer: "Per pochi dispositivi sì; Home Assistant unisce i marchi in locale."
+  - question: "Quale dongle Zigbee prima?"
+    answer: "Stick CC2652 o Connect ZBT-2 — vedi confronto."
+  - question: "Le guide USA valgono?"
+    answer: "I concetti sì; spine e negozi differiscono."
+  - question: "ESP32 senza centralina?"
+    answer: "Sì per test; Home Assistant dà il cruscotto."
+updated: "19 dicembre 2026"
 ---
 
+Alcuni link sono affiliati (`/go/`). Verificate il prezzo il giorno dell’acquisto.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">La risposta in 30 secondi</h2>
+<p><strong>Una centralina</strong> (Home Assistant Green o Pi 5), <strong>un protocollo</strong> (Zigbee o Matter) e <strong>una stanza</strong> bastano all’inizio. Questo hub elenca le guide con regole su spine Schuko e 230 V in Italia.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="Home Assistant su Raspberry Pi 5" width="960" height="540" /></figure>
+</section>
 Le nostre guide alla domotica, riscritte per **le case italiane**: segnaliamo dove il tipo di presa (tipo L e Schuko tipo F), la tensione di rete (230 V) e la marcatura (CE) cambiano ciò che conviene comprare.
 
 ## Risoluzione problemi & riferimento (nuovo)
@@ -60,3 +81,9 @@ Di seguito trovate tutte le **26 guide** di questa sezione, raggruppate per argo
 - [Telecamera esterna solare](/it/domotica/telecamera-esterna-solare-iegeek/) — ieGeek S7, ZY-C2, ZS-GX4S, ZY-G4
 
 **Il nostro consiglio:** siete agli inizi? Partite da [Domotica per principianti](/it/domotica/come-iniziare/), poi scegliete la centralina con [Home Assistant Green vs Raspberry Pi 5](/it/domotica/home-assistant-green-vs-raspberry-pi-5/).
+
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Conclusione</h2>
+<p>Leggi <a href="/it/domotica/come-iniziare/">come iniziare</a>, installa <strong>Home Assistant</strong> su Green o Pi 5, aggiungi un <a href="/it/domotica/miglior-dongle-zigbee-home-assistant/">dongle Zigbee</a> e automatizza uno scenario reale prima di espandere.</p>
+</section>

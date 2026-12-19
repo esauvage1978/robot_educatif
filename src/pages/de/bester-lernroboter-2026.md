@@ -2,6 +2,7 @@
 layout: ../../layouts/DePost.astro
 title: "Welchen Lernroboter wählen — 2026?"
 description: "Kaufberater 2026: Lernroboter-Familien, Alter×Budget, Scratch oder Python. Tabelle, Preise Amazon.de und Fehlerbehebung (Oktober 2026)."
+heroImage: "/images/models/makeblock-mbot2.webp"
 updated: "31. Oktober 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
@@ -18,6 +19,33 @@ faqSchema:
 ---
 
 > **Direkte Antwort (Oktober 2026)** — 2026 entscheiden Sie nach **Alter**, **Sprache** (Blöcke vs. Python) und **Budget**: Hub [bester programmierbarer Roboter](/de/bester-programmierbarer-roboter-fuer-kinder/) + Leitfäden von [5 Jahren](/de/lernroboter-5-jahre/) bis [12 Jahren](/de/lernroboter-12-jahre/).
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p>2026 nach <strong>Alter</strong>, <strong>Blöcke vs. Python</strong> und <strong>Budget</strong> filtern: Hub <a href="/de/bester-programmierbarer-roboter-fuer-kinder/">programmierbare Roboter</a>. Viele 8-Jährige mit PC: <strong>mBot</strong>. Python und mehrjährige Projekte: <strong>mBot2</strong>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/models/makeblock-mbot2.webp" alt="Makeblock mBot2" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="kaufkriterien">Kaufkriterien</h2>
+<div class="gt-points__grid">
+<div class="gt-point"><h3>Alter</h3><p>5–7 oft bildschirmfrei; 8–10 mBot oder SPIKE Essential; 10+ mBot2 oder Prime.</p></div>
+<div class="gt-point"><h3>Software</h3><p>mBlock oder LEGO-App vor dem Geschenk testen — <a href="/de/mblock-5-installieren-windows/">mBlock installieren</a>.</p></div>
+<div class="gt-point"><h3>Gesamtbudget</h3><p>Batterien, Zubehör und Erwachsenenzeit für Setup einplanen.</p></div>
+</div>
+</section>
+
+<div class="article-toc" role="navigation" aria-label="Inhaltsverzeichnis">
+<p class="article-toc-title">Inhalt</p>
+<ul>
+<li><a href="#antwort-in-30-sekunden">30-Sekunden-Antwort</a></li>
+<li><a href="#kaufkriterien">Kaufkriterien</a></li>
+<li><a href="#entscheidung">Entscheidungstabelle</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ul>
+</div>
 
 Einen **Lernroboter 2026** zu wählen ist keine Frage der „besten Marke auf dem Papier“, sondern drei Realitäten **in Einklang** zu bringen: das **echte Alter** des Kindes (Motivation inklusive), die **Zeit**, die Sie für Starts und Updates haben, und ein **Gesamtbudget** inklusive Zubehör und Batterien. **Scratch** bezeichnet hier eine **Block-Programmiersprache** (Bausteine statt getippter Syntax) — der übliche Einstieg zwischen etwa 7 und 12 Jahren. **Python** ist eine **Textsprache**: Code wird getippt; sinnvoll meist ab **10–11 Jahren** mit Begleitung, oder früher, wenn Blöcke schon sitzen.
 
@@ -96,12 +124,17 @@ Raspberry Pi (kleiner **Linux**-Rechner), Mikrocontroller und Sensorkits: für F
 
 Nutzen Sie diese Tabelle als **Filter**, nicht als absolute Regel:
 
-| Richtalter | Erwachsener wenig verfügbar | Erwachsener verfügbar + Windows-PC |
-|---------------|------------------|----------------------------------|
-| **5–6** | Spiele ohne Bildschirm, wenige Teile | Mit Büchern / geführten Aktivitäten verstärken |
-| **7–8** | Einfacher Roboter oder kurze Workshops | **mBot** oder SPIKE Essential bei Budget |
-| **9–10** | Fertigpaket mit Video-Tutorials | **mBot2** schon relevant |
-| **11–14** | Gebraucht **FIRST LEGO League (FLL)** / Prime bei AG | **SPIKE Prime** oder **mBot2** + Python |
+<div class="tableau empile" id="entscheidung">
+<table>
+<thead><tr><th scope="col">Richtalter</th><th scope="col">Erwachsener wenig verfügbar</th><th scope="col">Erwachsener verfügbar + Windows-PC</th></tr></thead>
+<tbody>
+<tr><td data-label="Richtalter"><span class="td-val"><strong>5–6</strong></span></td><td data-label="Erwachsener wenig verfügbar"><span class="td-val">Spiele ohne Bildschirm, wenige Teile</span></td><td data-label="Erwachsener verfügbar + Windows-PC"><span class="td-val">Mit Büchern / geführten Aktivitäten verstärken</span></td></tr>
+<tr><td data-label="Richtalter"><span class="td-val"><strong>7–8</strong></span></td><td data-label="Erwachsener wenig verfügbar"><span class="td-val">Einfacher Roboter oder kurze Workshops</span></td><td data-label="Erwachsener verfügbar + Windows-PC"><span class="td-val"><strong>mBot</strong> oder SPIKE Essential bei Budget</span></td></tr>
+<tr><td data-label="Richtalter"><span class="td-val"><strong>9–10</strong></span></td><td data-label="Erwachsener wenig verfügbar"><span class="td-val">Fertigpaket mit Video-Tutorials</span></td><td data-label="Erwachsener verfügbar + Windows-PC"><span class="td-val"><strong>mBot2</strong> schon relevant</span></td></tr>
+<tr><td data-label="Richtalter"><span class="td-val"><strong>11–14</strong></span></td><td data-label="Erwachsener wenig verfügbar"><span class="td-val">Gebraucht <strong>FLL</strong> / Prime bei AG</span></td><td data-label="Erwachsener verfügbar + Windows-PC"><span class="td-val"><strong>SPIKE Prime</strong> oder <strong>mBot2</strong> + Python</span></td></tr>
+</tbody>
+</table>
+</div>
 
 **Erweiterbarkeit (Kurz)**:
 
@@ -109,24 +142,61 @@ Nutzen Sie diese Tabelle als **Filter**, nicht als absolute Regel:
 - **Makeblock**: Erweiterbarkeit „**Sensoren + Code**“ (**mBuild**, modulare Makeblock-Sensoren, Zubehör auf der Makeblock-Website).
 - **Raspberry / Board**: Erweiterbarkeit „**komplettes System**“, aber höhere pädagogische Last für Erwachsene.
 
-<div class="merchant-cards-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1.25rem 0;">
-  <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot (8–10 Jahre)</a></h3>
-    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Erster Scratch/mBlock-Roboter · Montage ~15 Min. · passt zu „Erwachsener verfügbar + PC“ in der Tabelle.</p>
-    <a href="https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21" rel="sponsored nofollow noopener" target="_blank" style="display:inline-block;background:#ff9900;color:#111;font-weight:700;padding:0.55rem 0.9rem;border-radius:8px;text-decoration:none;font-size:0.9rem;">Preis auf Amazon prüfen</a>
-  </div>
-  <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.de/dp/B0919F9CKS?tag=roboteducat00-21" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 (10–14 Jahre)</a></h3>
-    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Scratch + Python · CyberPi · Akku integriert · für die Zeile „mBot2 schon relevant“.</p>
-    <a href="https://www.amazon.de/dp/B0919F9CKS?tag=roboteducat00-21" rel="sponsored nofollow noopener" target="_blank" style="display:inline-block;background:#ff9900;color:#111;font-weight:700;padding:0.55rem 0.9rem;border-radius:8px;text-decoration:none;font-size:0.9rem;">Preis auf Amazon prüfen</a>
-  </div>
-  <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.de/dp/B09LMS9YXX?tag=roboteducat00-21" rel="sponsored nofollow noopener" target="_blank">LEGO SPIKE Essential</a></h3>
-    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">LEGO-Blöcke + Hub · sanfter Einstieg ~7–9 Jahre, wenn Budget reicht (Verfügbarkeit prüfen).</p>
-    <a href="https://www.amazon.de/dp/B09LMS9YXX?tag=roboteducat00-21" rel="sponsored nofollow noopener" target="_blank">Bei Amazon suchen</a>
-  </div>
-</div>
 
+
+
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
+<article class="cmp-c">
+<div class="brand"><b>Makeblock</b> · mBot</div>
+<div><h3 class="pname">mBot (klassisch)</h3></div>
+<div class="cmp-body">
+<img src="/images/products/mbot.webp" alt="Makeblock mBot" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat">
+<div><h5><span>Für wen?</span></h5><p>Erster Scratch/mBlock-Roboter · Montage ~15 Min.</p></div>
+<div><h5><span>Stärken</span></h5><p>Passt zur Zeile „mBot“ in der Entscheidungstabelle.</p></div>
+<div><h5><span>Schwäche</span></h5><p>Kein Python-Pfad wie beim mBot2.</p></div>
+<div><h5><span>Hauptnachteil</span></h5><p>RJ25-Zubehör nicht auf mBot2 übertragbar.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-de-cba2aade06/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Angebot ansehen</span></a>
+</div>
+<p class="when rx-affl">Partnerlink</p>
+</article>
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · mBot2</div>
+<div><h3 class="pname">mBot2</h3></div>
+<div class="cmp-body">
+<img src="/images/products/mbot2.webp" alt="Makeblock mBot2" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat">
+<div><h5><span>Für wen?</span></h5><p>Scratch + Python · CyberPi · Akku integriert.</p></div>
+<div><h5><span>Stärken</span></h5><p>Für 9–10+ und Python in der Sekundarstufe.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-de-4ea6c3bb28/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Angebot ansehen</span></a>
+</div>
+<p class="when rx-affl">Partnerlink</p>
+</article>
+</div></div>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<div class="rx"><div class="cmp rx-one">
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · mBot</div>
+<div><span class="pname">Makeblock mBot für den Einstieg</span></div>
+<div class="cmp-body">
+<a href="/go/az-de-cba2aade06/" target="_blank" rel="sponsored nofollow noopener"><img src="/images/products/mbot.webp" alt="Makeblock mBot" width="300" height="300" loading="lazy" decoding="async" data-nozoom></a>
+<div class="feat"><div><h5><span>Warum unsere Wahl</span></h5><p>Für die meisten 8-Jährigen mit PC zu Hause: klassischer mBot. Springen Sie zum mBot2, wenn Python und mehrjährige Projekte schon feststehen.</p></div></div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-de-cba2aade06/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Makeblock mBot für den Einstieg — Angebot ansehen</span></a>
+</div>
+<p class="when rx-affl">Partnerlink</p>
+</article>
+</div></div>
+</section>
 ### Mini-Fall: 8 Jahre, Windows-PC, ~120 €
 
 Kombinieren Sie Abschnitt 1 und die Entscheidungstabelle: Ein **8-Jähriger** mit verfügbarem Erwachsenen für Setup und **~120 €** Budget landet meist beim **klassischen mBot**-Pack, nicht bei SPIKE Prime oder einem nackten Raspberry Pi. Listing prüfen (Roboter im Karton, nicht nur Ersatzteile), [mBlock](/de/mblock-5-installieren-windows/) vor dem ersten Termin installieren, Ersatzbatterien bereithalten.
@@ -154,7 +224,7 @@ Kombinieren Sie Abschnitt 1 und die Entscheidungstabelle: Ein **8-Jähriger** mi
 - Gezielter Test: [lohnt sich der mBot?](/de/mbot-test-kaufen/)
 - Budget-Vertiefungen: [200–500 €](/de/lernroboter-200-500-euro/), [500–1000 €](/quel-robot-educatif-entre-500-et-1000-euros-guide-2026/) (ausführlicher Leitfaden nur auf Französisch), [über 1000 €](/quel-robot-educatif-plus-de-1000-euros-guide-expert-2026/) (Französisch), [rund 200 €](/quel-robot-educatif-autour-de-200-euros-guide-2026/) (Französisch)
 
-## Häufige Fragen
+<h2 id="faq">FAQ</h2>
 
 ### Welcher Roboter ohne Programmiererfahrung?
 
@@ -172,13 +242,10 @@ Siehe [mBot vs mBot2](/de/mbot-vs-mbot2/).
 
 Siehe [mBot vs LEGO](/de/mbot-vs-lego-roboter/).
 
-## Amazon-Links (Affiliate-Suche)
+## Wo kaufen (Partnerlinks)
 
-- [Programmierbarer Lernroboter Kind](https://www.amazon.de/dp/B07474MMB5?tag=roboteducat00-21)
-- [mBot Makeblock](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21)
-- [mBot2 Makeblock](https://www.amazon.de/dp/B0919F9CKS?tag=roboteducat00-21)
-- [LEGO SPIKE Prime](https://www.amazon.de/dp/B07QN7ZJF9?tag=roboteducat00-21)
-- [LEGO SPIKE Essential](https://www.amazon.de/dp/B09LMS9YXX?tag=roboteducat00-21)
+- <a href="/go/az-de-cba2aade06/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot — Amazon.de</a>
+- <a href="/go/az-de-4ea6c3bb28/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 — Amazon.de</a>
 - STEM-Robotik-Kit Teenager — **STEM**: Science, Technology, Engineering, Mathematics (MINT)
 
 *Amazon-Partner — Provision auf qualifizierte Käufe möglich, ohne Mehrkosten für Sie.*

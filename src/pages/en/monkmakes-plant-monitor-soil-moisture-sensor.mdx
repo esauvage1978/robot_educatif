@@ -6,6 +6,13 @@ updated: "11 December 2026"
 shareTitle: "MonkMakes Plant Monitor: soil moisture goes from 21% to 100% when watered"
 shareDescription: "How the Plant Monitor talks over serial, and what it really measures in a dragon tree's pot."
 heroImage: "/images/blog/plant-monitor-esp32/sonde-plant-monitor-dans-le-pot.webp"
+faqSchema:
+  - question: "Do I need a host board for the Plant Monitor?"
+    answer: "Yes — readings leave via UART to an ESP32, micro:bit or similar host."
+  - question: "Where to buy the Plant Monitor?"
+    answer: "MonkMakes sells through retailers on monkmakes.com/retailers; price depends on channel."
+  - question: "Is 100% soil moisture right after watering normal?"
+    answer: "Yes on a capacitive probe — watch how fast it drops to pick an alert threshold."
 ---
 
 import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
@@ -28,12 +35,11 @@ export const Fig = ({ n, alt, cap }) => (
 
 After [unboxing the MonkMakes modules](/en/monkmakes-plant-monitor-unboxing/), time for the test: I pushed the **Plant Monitor** into the pot of my office dragon tree to know when to water it. Here is how it communicates and what it measured on 11 December 2026.
 
-<section class="gt-answer">
-<div class="gt-answer__body">
-<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
-<p>The Plant Monitor measures three values: soil moisture (0 to 100%), air humidity and temperature. It answers one-letter commands sent over a 9600 baud serial link; the j command returns all three readings as JSON. In my dragon tree, soil moisture went from 21-22% before watering to 100% right after: the probe reacts clearly. Temperature and air humidity are measured right above the pot.</p>
-</div>
-<figure class="gt-answer__media"><img src="/images/blog/plant-monitor-esp32/sonde-plant-monitor-dans-le-pot.webp" alt="Plant Monitor probe in the dragon tree's pot" width="1200" height="900" /></figure>
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>The Plant Monitor measures soil moisture, air humidity and temperature over UART (j command = JSON). In my dragon tree: 21–22% before watering, 100% right after — the probe reacts clearly.</p>
+</div><div class="ans-i"><img src="/images/blog/plant-monitor-esp32/sonde-plant-monitor-dans-le-pot.webp" alt="Plant Monitor probe in pot" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 ## Where to put the probe
@@ -84,6 +90,28 @@ To receive these readings on my **Homey Pro**, I connected the Plant Monitor to 
 - [Unboxing the three MonkMakes modules](/en/monkmakes-plant-monitor-unboxing/), including the Plant Monitor.
 - [First steps with an ESP32 on ESPHome, connected to the Homey Pro](/en/esp32-esphome-homey-pro-getting-started/), with the full configuration.
 - [Heatzy Pilote Pro review](/en/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/), later controlled with the sensor's temperature.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>The Plant Monitor delivers clear UART readings and reacts sharply to watering — value comes once wired to ESPHome or Homey with a tuned threshold.</p></div></article></div>
+</section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">FAQ</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Do I need a host board for the Plant Monitor?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Yes — readings leave via UART to an ESP32, micro:bit or similar host.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Where to buy the Plant Monitor?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>MonkMakes sells through retailers on monkmakes.com/retailers; price depends on channel.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Is 100% soil moisture right after watering normal?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Yes on a capacitive probe — watch how fast it drops to pick an alert threshold.</p></div>
+</details>
+</div>
+</section>
 
 <p style={{ fontSize: "0.9rem", opacity: 0.85 }}>Sources: <a href="https://monkmakes.com/pmon">Plant Monitor product page</a> and <a href="https://monkmakes.com/downloads/datasheet_plant_monitor.pdf">datasheet</a> (MonkMakes).</p>
 

@@ -2,8 +2,17 @@
 layout: ../../../layouts/ItPost.astro
 title: "Sensore CO2 SCD41 su Raspberry Pi + Home Assistant: tutorial con codice"
 description: "Misurare CO2, temperatura e umidità con SCD40/SCD41 su Raspberry Pi 4 o 5, pubblicazione MQTT verso Home Assistant, Python e systemd."
+heroImage: "/images/blog/raspberry-pi-comparatif-2026/gamme-pi-opt.jpg"
 updated: "24 ottobre 2026"
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Wire SCD41 on Raspberry Pi I2C and publish MQTT to Home Assistant for CO₂ alerts.</p>
+</div><div class="ans-i"><img src="/images/blog/raspberry-pi-comparatif-2026/gamme-pi-opt.jpg" alt="illustration" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
 
 CO2 alto = aria poco rinnovata (camera, ufficio). Con **SCD40/SCD41** (fotoacustico, non stima) e Raspberry Pi inviate ppm, temperatura e umidità a **Home Assistant** e automate « aerate ».
 
@@ -96,3 +105,6 @@ Sensore **Derivative** su ppm/h per alert su **salita rapida** prima del soglio 
 Vedi [installare HA](/it/domotica/installare-home-assistant-raspberry-pi-5/), [stazione BME280](/it/domotica/raspberry-pi-stazione-meteo-bme280/).
 
 [Tutte le guide](/it/domotica/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>SCD41 on Pi with MQTT into Home Assistant is a solid CO₂ path for ventilation alerts.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">SCD40 or SCD41?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>SCD41 for living rooms.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pi 4 or 5?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Both on I2C.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Calibration?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Follow Sensirion guidance.</p></div></details></div></section>

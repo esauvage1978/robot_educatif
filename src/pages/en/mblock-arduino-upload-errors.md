@@ -1,16 +1,26 @@
 ---
 layout: ../../layouts/EnPost.astro
 title: "mBlock and Arduino: upload errors and mBot fixes"
-description: "Fix mBlock and Arduino upload errors on mBot: stk500_getsync(), a missing COM port, a reversed motor, a stuck ultrasonic sensor, and Linux permission denied."
+description: "Fix mBlock and Arduino upload errors on mBot: stk500_getsync(), missing COM port, reversed motors, stuck ultrasonic sensor and Linux permission denied — step by step."
 updated: "24 October 2026"
+heroImage: "/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp"
 faqSchema:
   - question: "What does stk500_getsync() not in sync mean?"
     answer: "The upload finished without a reply from the board. Check the COM port, use a data USB cable rather than a charge-only cable, close the serial monitor, and power-cycle the mBot."
   - question: "What if mBlock shows no COM port?"
     answer: "On Windows, install the CH340 or CP2102 driver for your board and try a rear USB port. On macOS, allow USB access. On a Chromebook, mBlock Web is not supported on every model, so a Windows or macOS app is the safer choice for class."
+  - question: "The mBot runs backward when the program says forward — what now?"
+    answer: "Flip the motor speed sign on the mBlock motor block or swap the left/right motor connectors; confirm M1/M2 wiring for your mBot revision."
 ---
 
 This guide collects the **error messages** and **symptoms** you see most often when you **upload** an **mBlock** program to an **mBot** (or to an **Arduino** board / **CyberPi**). Each section shows **difficulty**, **time**, **cost** and **tools** before the steps.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p><strong>stk500_getsync</strong> or no COM port: data USB cable, CH340 driver, correct port in mBlock. Motors reversed: sign or swap wires. Frozen ultrasonic: RJ25 cable, firmware or replacement sensor.</p>
+</div><div class="ans-i"><img src="/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp" alt="mBlock upload troubleshooting for mBot" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 Costs below stay in US dollars, as listed in this guide on 24 October 2026.
 
@@ -158,5 +168,8 @@ Add your user to the `dialout` group (`sudo usermod -aG dialout $USER`), log in 
 - Phone: [+86 755 2639 2228](tel:+8675526392228)
 
 ---
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot</h3></div><a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="Makeblock mBot" width="300" height="300" loading="lazy" decoding="async" data-nozoom /></a><div class="feat"><p>In class, keep one <strong>data USB cable</strong> and the CH340 driver installed — most upload failures clear without opening the chassis.</p></div><div class="cmp-foot"><a class="cta v" href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener" target="_blank">See mBot on Amazon.com</a></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">stk500_getsync()?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>COM port, data cable, close serial monitor, power-cycle the robot.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">No COM port?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>CH340/CP2102 driver on Windows; USB rights on macOS; desktop mBlock on Chromebooks.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Motor reversed?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Negative speed in blocks or swap motor connectors.</p></div></details></div></section>
 
 **Go further:** [first steps in mBlock](/en/first-steps-mblock-5/), [10 free mBot projects](/en/10-free-mbot-classroom-projects/), [mBot vs mBot2](/en/mbot-vs-mbot2/).

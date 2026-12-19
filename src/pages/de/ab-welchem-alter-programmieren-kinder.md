@@ -2,6 +2,7 @@
 layout: ../../layouts/DePost.astro
 title: "Ab welchem Alter programmieren Kinder? Leitfaden 2026"
 description: "Programmieren lernen nach Alter: Scratch, Roboter ohne Bildschirm, Python. Reifezeichen, Elternfehler, Fehlerbehebung — Oktober 2026."
+heroImage: "/images/blog/guides-2026/mblock-online-wikimedia.png"
 updated: "31. Oktober 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
@@ -14,6 +15,14 @@ faqSchema:
   - question: "Scratch oder Roboter zuerst?"
     answer: "Oft Scratch zuerst (kostenlos). Roboter, wenn Schleifen und Ereignisse sitzen."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">Die Antwort in 30 Sekunden</h2>
+<p><strong>4–6:</strong> Logik ohne Bildschirm. <strong>7–9:</strong> Scratch/mBlock. <strong>10–12:</strong> Sensoren und Python.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/guides-2026/mblock-online-wikimedia.png" alt="" width="1200" height="800" loading="lazy" decoding="async" /></figure>
+</section>
 
 Einige Links auf dieser Seite sind Affiliate-Links. Preise auf Amazon.de am Tag des Kaufs prüfen.
 
@@ -71,3 +80,15 @@ Hypothese ändern nach Fehlschlag; Programm vor Start erklären; Updates aushalt
 **Kurz:** starten, wenn das Kind verstehen will, warum es nicht klappt — nicht wegen „ab X Jahren“ auf der Box.
 
 *Emmanuel Sauvage — Oktober 2026.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>See the guides linked above for your next step.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Ab welchem Alter?</summary><p>4–6 ohne Bildschirm, 7–9 Scratch, 10–12 Python.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Lesen nötig?</summary><p>ScratchJr früher; Scratch 3 mit Hilfe.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Scratch oder Roboter zuerst?</summary><p>Oft Scratch, dann Roboter.</p></details>
+</section>

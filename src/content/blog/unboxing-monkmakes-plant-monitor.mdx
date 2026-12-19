@@ -1,3 +1,4 @@
+
 ---
 title: "Unboxing MonkMakes Plant Monitor : le capteur de plante et deux haut-parleurs MonkMakes en photos"
 description: "Déballage de trois modules MonkMakes : le Plant Monitor (humidité du sol, humidité de l'air, température), le Speaker for micro:bit et l'Amplified Speaker 2, avec leurs caractéristiques officielles."
@@ -42,6 +43,7 @@ export const Fig = ({ n, alt, cap }) => (
 
 <AffiliateDisclosure variant="compact" />
 
+
 J'ai reçu trois modules **MonkMakes**, une marque britannique qui conçoit de petites cartes électroniques pour apprendre avec le micro:bit, le Raspberry Pi ou un microcontrôleur. La vedette du colis est le **Plant Monitor**, un capteur que j'ai ensuite planté dans le pot de mon dragonnier de bureau. Voici le déballage, carte par carte.
 
 
@@ -50,13 +52,35 @@ J'ai reçu trois modules **MonkMakes**, une marque britannique qui conçoit de p
 <p style="margin:0">Le Plant Monitor et les deux autres modules présentés ici nous ont été envoyés par <strong>Linda Monk</strong>, cofondatrice de <a href="https://monkmakes.com/" rel="noopener">MonkMakes</a> avec Simon Monk. Merci à elle ! MonkMakes vend ses produits par l'intermédiaire de revendeurs, dont la liste figure sur sa page <a href="https://monkmakes.com/retailers" rel="noopener">Retailers</a>.</p>
 </div>
 
-<section class="gt-answer">
-<div class="gt-answer__body">
-<h2 id="la-reponse-en-30-secondes">La réponse en 30 secondes</h2>
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
 <p>Le colis contient trois cartes MonkMakes, chacune dans son sachet antistatique : le Plant Monitor, qui mesure l'humidité du sol, l'humidité de l'air et la température et les transmet par liaison série (UART), le Speaker for micro:bit, un petit haut-parleur amplifié qui se branche avec des pinces crocodile, et l'Amplified Speaker 2, un haut-parleur amplifié avec prise jack 3,5 mm alimenté entre 3,3 et 6 V. Un QR code sur chaque sachet renvoie vers la notice en ligne.</p>
-</div>
-<figure class="gt-answer__media"><img src="/images/blog/plant-monitor-esp32/sachets-monkmakes-plant-monitor-speaker-amplified-speaker.webp" alt="Les trois modules MonkMakes dans leurs sachets antistatiques" width="1200" height="1600" /></figure>
+</div><div class="ans-i"><img src="/images/blog/plant-monitor-esp32/sachets-monkmakes-plant-monitor-speaker-amplified-speaker.webp" alt="Les trois modules MonkMakes dans leurs sachets antistatiques" width="1200" height="1600" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant d'acheter</h2>
+<p class="gt-section-intro">Avant de commander ou de brancher le kit testé ici, ces trois contrôles évitent les mauvaises surprises.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Sonde et UART</h3><p class="gt-point__text">Vérifiez que vous avez une carte maîtresse (ESP32, micro:bit, Pi…) et les broches 3V/GND/TX/RX pour lire les mesures.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Revendeurs</h3><p class="gt-point__text">Le Plant Monitor n’est pas toujours sur Amazon : consultez la page Retailers de MonkMakes pour un canal local fiable.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Hors ligne</h3><p class="gt-point__text">Pas de notice papier : le QR code sur le sachet doit pointer vers une fiche toujours accessible.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Le produit testé en un coup d'œil</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>MonkMakes</b></div>
+<div><h3 class="pname">Plant Monitor</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-10868e4457/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/blog/plant-monitor-esp32/monkmakes-plant-monitor-face-avant.webp" alt="MonkMakes Plant Monitor" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Humidité du sol, air et température sur une carte</li><li>Sonde à planter et sortie série UART</li><li>Format compact pour bureau ou pot</li></ul><p><strong>−</strong></p><ul><li>Pas de Wi-Fi intégré</li><li>Câblage maître obligatoire</li><li>Prix variable selon revendeur</li></ul><p><strong>Principal défaut :</strong> Il faut une carte maître et un peu de câblage pour exploiter les mesures.</p></div>
+</div>
+<div class="cmp-foot"><span class="when">Relevé le 11 décembre 2026</span><a class="cta v" href="/go/az-fr-10868e4457/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a> <a class="cta v" href="https://monkmakes.com/retailers" rel="noopener" target="_blank">Liste des revendeurs</a> </div>
+</article></div></div>
+</section>
+
 
 ## Trois sachets antistatiques et des notices en ligne
 
@@ -104,6 +128,28 @@ L'**Amplified Speaker 2** est un haut-parleur amplifié sur circuit imprimé. Mo
 ## La suite : le Plant Monitor au travail
 
 Le Plant Monitor est déjà en service : sa sonde est plantée dans le pot de mon dragonnier et il envoie ses mesures à mon Homey Pro par l'intermédiaire d'un ESP32. Je raconte ses premières mesures dans [le test du capteur d'humidité du sol](/capteur-humidite-sol-monkmakes-plant-monitor/), puis le câblage, la configuration ESPHome et les Flows Homey dans [mes premiers pas avec l'ESP32](/premiers-pas-esp32-esphome-homey-pro/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Ce déballage confirme un Plant Monitor bien emballé et documenté en ligne ; la vraie valeur arrive une fois câblé vers votre maison connectée.</p></div></article></div>
+</section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Faut-il une carte maître pour le Plant Monitor ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Oui : les mesures sortent en UART vers un ESP32, micro:bit ou autre carte maîtresse.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Où acheter le Plant Monitor ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>MonkMakes vend via des revendeurs listés sur monkmakes.com/retailers ; le prix dépend du canal.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Les deux haut-parleurs sont-ils inclus dans le même test ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Ici nous déballons aussi le Speaker for micro:bit et l’Amplified Speaker 2 ; le suivi Plant Monitor est dans d’autres articles.</p></div>
+</details>
+</div>
+</section>
 
 ## Pour aller plus loin
 

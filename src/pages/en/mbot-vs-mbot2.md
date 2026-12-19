@@ -2,6 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "mBot vs mBot2: differences and which one to choose"
 description: "Makeblock mBot vs mBot2 compared: mCore vs CyberPi board, sensors, encoder motors, Wi-Fi, Python, chassis and accessories. A clear table and a recommendation by age and project."
+heroImage: "/images/models/makeblock-mbot2.webp"
 updated: "17 November 2026"
 schemaUpdated: "2026-11-17"
 faqSchema:
@@ -29,17 +30,44 @@ Some links on this page are affiliate links. Check today’s price on the produc
 
 <p><em>Last updated 17 November 2026.</em></p>
 
-> **Direct answer (November 2026)** — Choose **mBot** for a first **Scratch / mBlock** robot on a tighter budget (**mCore**, AA batteries, **RJ25** sensors). Choose **mBot2** if you want **Python**, the **CyberPi** screen, **Wi-Fi**, a **Li-ion** battery and **encoder** motors. **RJ25** accessories from the classic mBot **do not** plug into mBot2 — use **mBuild** modules instead.
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>Choose <strong>mBot</strong> for a first <strong>Scratch / mBlock</strong> robot on a tighter budget (<strong>mCore</strong>, AA batteries, <strong>RJ25</strong> sensors). Choose <strong>mBot2</strong> if you want <strong>Python</strong>, the <strong>CyberPi</strong> screen, <strong>Wi-Fi</strong>, a Li-ion battery and <strong>encoder</strong> motors. <strong>RJ25</strong> accessories from the classic mBot <strong>do not</strong> plug into mBot2 — use <strong>mBuild</strong> modules instead.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/models/makeblock-mbot2.webp" alt="Makeblock mBot2 with CyberPi on the chassis" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points-to-check">What to check before you buy</h2>
+<div class="gt-points__grid">
+<div class="gt-point">
+<h3>Child’s age and patience</h3>
+<p>mBot fits many first-timer workshops from about 8 with an adult for setup. mBot2 usually makes more sense from 9–10 when you want longer projects and text code.</p>
+</div>
+<div class="gt-point">
+<h3>Accessory generation</h3>
+<p>Confirm whether add-ons are <strong>RJ25</strong> (classic mBot) or <strong>mBuild</strong> (mBot2). Mixing without checking Makeblock’s sheet is the most common expensive mistake.</p>
+</div>
+<div class="gt-point">
+<h3>Computer at home</h3>
+<p>Both need <strong>mBlock</strong> on a PC or tablet for real programming. Plan software install before unboxing — see our <a href="/en/install-mblock-5-windows/">mBlock 5 guide</a>.</p>
+</div>
+</div>
+</section>
 
 <div class="article-toc" role="navigation" aria-label="Table of contents">
 <p class="article-toc-title">Contents</p>
 <ul>
+<li><a href="#the-answer-in-30-seconds">30-second answer</a></li>
+<li><a href="#points-to-check">What to check</a></li>
 <li><a href="#photos">Product photos</a></li>
 <li><a href="#table">Comparison table</a></li>
 <li><a href="#common">What they share</a></li>
 <li><a href="#accessories">Accessories</a></li>
 <li><a href="#pick">Which to choose</a></li>
 <li><a href="#buy">Where to buy</a></li>
+<li><a href="#faq">FAQ</a></li>
 </ul>
 </div>
 
@@ -117,20 +145,44 @@ The **mBot** and the **mBot2** are two generations of [Makeblock](/en/makeblock-
 
 **Our pick:** the **mBot** as a first robot on a budget; the **mBot2** if you want several years of use and a smooth move from blocks to Python without buying another robot.
 
-<div class="merchant-cards-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1.25rem 0;">
-  <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot</a></h3>
-    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Entry · AA batteries · RJ25 ports.</p>
-    <a href="https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check price — Amazon.com</a>
-    <a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener" style="display:inline-block;background:#ff9900;color:#111;font-weight:700;padding:0.55rem 0.9rem;border-radius:8px;text-decoration:none;font-size:0.9rem;margin-left:0.35rem;">Amazon.com</a>
-  </div>
-  <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2</a></h3>
-    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">CyberPi · Python · Li-ion battery.</p>
-    <a href="https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check price — Amazon.com</a>
-    <a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener" style="display:inline-block;background:#ff9900;color:#111;font-weight:700;padding:0.55rem 0.9rem;border-radius:8px;text-decoration:none;font-size:0.9rem;margin-left:0.35rem;">Amazon.com</a>
-  </div>
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
+<article class="cmp-c">
+<div class="brand"><b>Makeblock</b> · mBot</div>
+<div><h3 class="pname">mBot (classic)</h3></div>
+<div class="cmp-body">
+<img src="/images/products/mbot.webp" alt="Makeblock mBot educational robot" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat">
+<div><h5><span>For who?</span></h5><p>First robot workshops, clubs, tight budget, block programming from about 8 years.</p></div>
+<div><h5><span>Strengths</span></h5><ul class="checks"><li>mBlock / Scratch path</li><li>RJ25 sensor ecosystem</li><li>Lower entry price</li></ul></div>
+<div><h5><span>Downside</span></h5><p>No built-in colour screen; AA battery pack; limited Python path.</p></div>
+<div><h5><span>Main flaw</span></h5><p>Old-generation RJ25 add-ons <strong>do not</strong> transfer to mBot2.</p></div>
 </div>
+</div>
+<div class="cmp-foot">
+<span class="price"><span><b>See Amazon.com</b><small>on Amazon.com</small></span></span>
+<a class="cta v" href="/go/az-us-d15f4ee758/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See offer</span></a>
+</div>
+<p class="when rx-affl">Affiliate link</p>
+</article>
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · mBot2</div>
+<div><h3 class="pname">mBot2</h3></div>
+<div class="cmp-body">
+<img src="/images/products/mbot2.webp" alt="Makeblock mBot2 with CyberPi" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat">
+<div><h5><span>For who?</span></h5><p>Ages 10+ and families who want Python, Wi-Fi and multi-year projects without buying again.</p></div>
+<div><h5><span>Strengths</span></h5><ul class="checks"><li>CyberPi screen and Python</li><li>Encoder motors and gyro</li><li>USB-C Li-ion battery</li></ul></div>
+<div><h5><span>Downside</span></h5><p>Higher price; mBuild accessories only; steeper first setup.</p></div>
+<div><h5><span>Main flaw</span></h5><p>Not backward-compatible with classic mBot RJ25 packs without checking adapters.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<span class="price"><span><b>See Amazon.com</b><small>on Amazon.com</small></span></span>
+<a class="cta v" href="/go/az-us-aa0fb23b7b/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See offer</span></a>
+</div>
+<p class="when rx-affl">Affiliate link</p>
+</article>
+</div></div>
 
 <h2 id="common">2. What they have in common</h2>
 
@@ -163,11 +215,30 @@ Still comparing brands? See our [programmable robot guide](/en/best-programmable
 
 <h2 id="buy">5. Where to buy</h2>
 
-- <a href="https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot — Amazon.com</a>
-- <a href="https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 — Amazon.com</a>
-- <a href="https://www.amazon.com/dp/B09LYTM5BC?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Programmable educational robots — UK search</a>
+- <a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot — Amazon.com</a>
+- <a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 — Amazon.com</a>
 
 *Amazon partner — commission possible on eligible purchases.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<div class="rx"><div class="cmp rx-one">
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · mBot2</div>
+<div><span class="pname">mBot2 if you want several years of use</span></div>
+<div class="cmp-body">
+<a href="/go/az-us-aa0fb23b7b/" target="_blank" rel="sponsored nofollow noopener"><img src="/images/products/mbot2.webp" alt="Makeblock mBot2" width="300" height="300" loading="lazy" decoding="async" data-nozoom></a>
+<div class="feat">
+<div><h5><span>Why we pick it</span></h5><p>Python, screen, battery and encoder motors justify the gap when the child will keep the kit for years. Stay on <strong>mBot</strong> if the budget is tight and blocks are enough for now.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-us-aa0fb23b7b/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See mBot2 on Amazon.com</span></a>
+</div>
+<p class="when rx-affl">Affiliate link</p>
+</article>
+</div></div>
+</section>
 
 <h2 id="faq">FAQ</h2>
 

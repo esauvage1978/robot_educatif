@@ -3,11 +3,26 @@ layout: ../../layouts/ItPost.astro
 title: "Forza Quattro in Python: sei capitoli nel terminale"
 description: "Forza Quattro nel terminale: griglia 6×7, gravità, turni, quattro in fila, pareggio, poi una partita contro un avversario casuale."
 updated: "11 November 2026"
+heroImage: "/images/lot10/puissance4-ch6-terminal-session.webp"
+faqSchema:
+  - question: "Serve Pygame per questa serie Forza Quattro?"
+    answer: "No. Tutto gira nel terminale con liste, cicli e if — solo Python 3."
+  - question: "In che lingua sono i messaggi negli script?"
+    answer: "Francese (Grille, Colonne) — il codice Python è neutro; le pagine IT spiegano i passi in italiano."
+  - question: "Quanto dura l'intera serie?"
+    answer: "Contate 20–40 minuti per capitolo, sei capitoli in totale."
 ---
 
 Il file da scaricare è lo stesso della pagina francese, quindi i messaggi restano in francese.
 
 Due giocatori fanno cadere le pedine nelle colonne. Il primo che ne allinea quattro vince. Il gioco si scrive in Python 3, nel terminale, senza Pygame e senza librerie aggiuntive.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p><strong>Sei capitoli</strong> costruiscono Forza Quattro nel terminale: griglia 6×7, visualizzazione, turni, vittoria, pareggio, poi menu con <strong>IA casuale</strong> — uno script eseguibile per passo.</p>
+</div><div class="ans-i"><img src="/images/lot10/puissance4-ch6-terminal-session.webp" alt="Serie Forza Quattro Python" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 Servono le liste, i cicli `for` e `while`, e `if`. La serie ha sei capitoli. Ognuno finisce con uno script eseguibile e il capitolo successivo riparte da lì.
 
@@ -27,4 +42,9 @@ Conta da 20 a 40 minuti per capitolo. Alla fine del capitolo 6 si gioca in due, 
 ## Controllo
 
 `python puissance4_chapitre_01.py` deve segnalare una griglia 6×7, l’ultima riga `[0, 0, 0, 1, 0, 0, 0]` e `False` per la griglia piena. Una riga diversa significa che la pedina di prova non è nella colonna di indice 3.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Partite dal <a href="/it/forza-quattro-python-1-griglia/">capitolo 1</a> e proseguite fino al <a href="/it/forza-quattro-python-6-partita-completa/">capitolo 6</a> — ogni script è un traguardo.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Serve Pygame?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — solo terminale e Python 3.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Lingua dell'output?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Francese nei file; spiegazione qui in italiano.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Durata?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Circa 20–40 minuti per capitolo.</p></div></details></div></section>
 

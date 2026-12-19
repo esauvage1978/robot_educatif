@@ -19,7 +19,19 @@ import { withBase } from '../../lib/siteUrl';
 			answer: 'Scratch blocks from about age 8. Written Python is more realistic from 10 or 11, with an adult nearby at the start.',
 		},
 	]}
+	heroImage="/images/models/makeblock-mbot2.webp"
 >
+	<section class="gt-answer">
+		<div class="gt-answer__body">
+			<h2 id="cat-answer">The answer in 30 seconds</h2>
+			<p>
+				Use the <strong>quiz</strong> for a first pick, then open the <strong>age guide</strong> that matches: screen-free under 7, Scratch around 8–9, mBot2 near 10–13, Arduino or Pi from 14.
+			</p>
+		</div>
+		<figure class="gt-answer__media">
+			<img src={withBase('/images/models/makeblock-mbot2.webp')} alt="mBot2" width="1200" height="900" loading="eager" decoding="async" />
+		</figure>
+	</section>
 	<p set:html={QUIZ_PAGE_EN.intro.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>')} />
 	<RobotAgeQuiz />
 	<h2>Match each age band to a longer guide</h2>
@@ -88,4 +100,23 @@ import { withBase } from '../../lib/siteUrl';
 		· <a href={withBase('/en/best-robot-for-a-12-year-old/')}>age 12</a>.
 	</p>
 	<p>Some links on this page are affiliate links. The button opens Amazon so you can check today’s price.</p>
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+		<p>Run the quiz, then read the detailed guide for that age band before you buy — listing age on the box is only a hint.</p>
+	</section>
+	<section class="gt-faq">
+		<h2 id="gt-faq-title">FAQ</h2>
+		<details class="gt-fold gt-fold--faq">
+			<summary>Does a young child need a screen?</summary>
+			<p>Not before about 6 or 7 if you want logic without a tablet.</p>
+		</details>
+		<details class="gt-fold gt-fold--faq">
+			<summary>Scratch or Python?</summary>
+			<p>Scratch blocks from about age 8; Python from 10–11 with support.</p>
+		</details>
+		<details class="gt-fold gt-fold--faq">
+			<summary>Is the quiz enough to choose?</summary>
+			<p>It narrows the field — read the linked guide for budget and software.</p>
+		</details>
+	</section>
 </EnPost>

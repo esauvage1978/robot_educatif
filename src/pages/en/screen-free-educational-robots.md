@@ -2,7 +2,9 @@
 layout: ../../layouts/EnPost.astro
 title: "Screen-free educational robots: which to choose by age?"
 description: "Screen-free robots by age: Tale-Bot Pro around $130, Code & Go around $75, Bee-Bot around $95, Botley 2.0 around $110. Check today's price on Amazon."
+heroImage: "/images/products/tale-bot-pro-kit.webp"
 updated: "9 November 2026"
+schemaUpdated: "2026-11-09"
 faqSchema:
   - question: "Which screen-free robots were in stock on Amazon.com?"
     answer: "At 6:14 a.m. four listings were available: Tale-Bot Pro (ASIN B0CZ6R182M) at around $130, ages 3 to 5 on the listing; the Code & Go kit (B01A5YMCH4) at around $75, ages 4 and up; Bee-Bot (B08BTJFYT3) at around $95, with no age in the title; Botley 2.0 (B083T58PKM) at around $110, ages 5 and up, described as screen-free. Another Tale-Bot Pro listing, B09LYTM5BC, had neither price nor stock that morning."
@@ -11,6 +13,32 @@ faqSchema:
 ---
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>For ages <strong>3–5</strong>, prioritise <strong>Tale-Bot Pro</strong> (stories on the robot) or <strong>Code &amp; Go</strong> (maze buttons). At <strong>5–7</strong>, add <strong>Botley 2.0</strong> for longer arrow-remote sequences. <strong>Bee-Bot</strong> fits when you already use a floor grid. None need a tablet to succeed once — upgrade to <strong>mBot</strong> when Scratch on a PC is ready.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/code-and-go-souris.webp" alt="Learning Resources Code and Go mouse on a maze" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points-to-check">What to check before you buy</h2>
+<div class="gt-points__grid">
+<div class="gt-point">
+<h3>Floor space</h3>
+<p>Botley and Bee-Bot need clear floor; Code &amp; Go uses a table maze — match your play room.</p>
+</div>
+<div class="gt-point">
+<h3>Loose parts</h3>
+<p>Walls, cards and mats disappear fast — plan a box with compartments before session one.</p>
+</div>
+<div class="gt-point">
+<h3>Ceiling around age 7</h3>
+<p>When children want to <strong>edit</strong> sequences on screen, read the <a href="/en/best-robot-for-a-7-year-old/">age-7 guide</a> and <a href="/en/mbot-my-first-educational-robot/">mBot</a>.</p>
+</div>
+</div>
+</section>
 
 At home, a screen-free robot is programmed with buttons, cards or an arrow remote. Four references we often compare are the Tale-Bot Pro (ASIN B0CZ6R182M) at around $130, listing marked 3 to 5 years ([Check today's price on Amazon.](https://www.amazon.com/dp/B09LYTM5BC?tag=roboteducatif-20)); the Code & Go kit (ASIN B01A5YMCH4) at around $75, ages 4 and up ([Check today's price on Amazon.](https://www.amazon.com/dp/B01A5YMCH4?tag=roboteducatif-20)); the Bee-Bot (ASIN B08BTJFYT3) at around $95 ([Check today's price on Amazon.](https://www.amazon.com/dp/B08BTJFYT3?tag=roboteducatif-20)); and the Botley 2.0 (ASIN B083T58PKM) at around $110, ages 5 and up, described as screen-free on the listing ([Check today's price on Amazon.](https://www.amazon.com/dp/B083T5G5ZK?tag=roboteducatif-20)). Prices move: the button opens today's listing.
 
@@ -28,6 +56,38 @@ These models share the same idea: the child sets a sequence of actions, the robo
 | Botley 2.0, ASIN B083T58PKM. [Check today's price on Amazon.](https://www.amazon.com/dp/B083T5G5ZK?tag=roboteducatif-20) | An arrow remote, no screen | 5 years and up | around $110 |
 
 Amazon.com reading of 9 November 2026, 6:14 a.m. Another Tale-Bot Pro listing (ASIN B09LYTM5BC) had neither price nor stock that morning: the links on this page open the available listing, B0CZ6R182M.
+
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
+<article class="cmp-c v">
+<div class="brand"><b>Learning Resources</b> · Botley 2.0</div>
+<div><h3 class="pname">Botley 2.0</h3></div>
+<div class="cmp-body">
+<img src="/images/products/botley-2.webp" alt="Botley 2.0 with arrow remote" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat">
+<div><h5><span>For who?</span></h5><p>Ages 5–7 when sequences get longer and the listing promises screen-free play.</p></div>
+<div><h5><span>Strengths</span></h5><ul class="checks"><li>Arrow remote</li><li>Obstacle courses</li><li>No app for first win</li></ul></div>
+<div><h5><span>Downside</span></h5><p>Needs floor space; batteries not always in the box.</p></div>
+<div><h5><span>Main flaw</span></h5><p>Outgrown once the child wants on-screen debugging.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-us-03f801e971/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See Botley 2.0 on Amazon.com</span></a>
+</div>
+<p class="when rx-affl">Affiliate link</p>
+</article>
+<article class="cmp-c">
+<div class="brand"><b>Matatalab</b> · Tale-Bot Pro</div>
+<div><h3 class="pname">Tale-Bot Pro</h3></div>
+<div class="cmp-body">
+<img src="/images/products/tale-bot-pro-kit.webp" alt="Tale-Bot Pro kit" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat">
+<div><h5><span>For who?</span></h5><p>Ages 3–5 when story cards make the path tangible.</p></div>
+<div><h5><span>Strengths</span></h5><ul class="checks"><li>Buttons on robot</li><li>Story mats</li><li>No tablet start</li></ul></div>
+<div><h5><span>Downside</span></h5><p>Most expensive of the four; verify ASIN B0CZ6R182M stock.</p></div>
+<div><h5><span>Main flaw</span></h5><p>No US /go/ entry in our catalogue — confirm listing on Amazon.com.</p></div>
+</div>
+</div>
+</div></div>
 
 <section class="noel26-selection" aria-label="Screen-free robots available on Amazon.com">
   <h2 class="noel26-title">The listings to open</h2>
@@ -66,7 +126,7 @@ Amazon.com reading of 9 November 2026, 6:14 a.m. Another Tale-Bot Pro listing (A
     <p class="noel26-desc">The listing describes it as screen-free: an arrow remote, obstacles and courses. Useful once the child can already hold a sequence of several steps.</p>
     <p class="noel26-price">Around $110 — check today's price</p>
     <div class="noel26-btns">
-      <a href="https://www.amazon.com/dp/B083T5G5ZK?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon.</a>
+      <a href="/go/az-us-03f801e971/" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon.</a>
     </div>
   </article>
   </div>
@@ -120,7 +180,7 @@ Around 7, many children read a simple instruction and last twenty to thirty minu
 
 None of these four robots needs an account, a Bluetooth pairing or an update to play the first time. The sequence is in the room: you see it, you say it, you change a press or a card. It is the same breakdown as later in Scratch ("first this, then that"), on another medium. If the session starts only once the tablet is on, the robot no longer answers the original request.
 
-The mBot (ASIN B07XR98YYQ, around $95, [Check today's price on Amazon.](https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20)) and Codey Rocky (ASIN B07CGH8NZ7, around $165, listing 6 years and up, Scratch and Python, [Check today's price on Amazon.](https://www.amazon.com/dp/B07CGH8NZ7?tag=roboteducatif-20)) are not in this choice: they are programmed on a screen, in mBlock. They become relevant when reading and the computer are already accepted. The comparison is in [a programmable robot with Scratch](/en/scratch-programmable-robot/) and getting started is in [mBot, a first robot](/en/mbot-my-first-educational-robot/).
+The mBot (around $95, <a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener">Amazon.com</a>) and Codey Rocky (listing 6 years and up, Scratch and Python) are not in this choice: they are programmed on a screen, in mBlock. They become relevant when reading and the computer are already accepted. The comparison is in [a programmable robot with Scratch](/en/scratch-programmable-robot/) and getting started is in [mBot, a first robot](/en/mbot-my-first-educational-robot/).
 
 ## Before you buy
 
@@ -131,3 +191,41 @@ Cards and walls get lost faster than the robot. A box with compartments avoids t
 In class or in a club, the robot can be the character that has to deliver a message. You agree the order of the cards before you start. Later, the same sequence is rewritten as blocks on the board: the link with Scratch is then explicit. The landmark [Scratch at school or at home](/en/scratch-school-home-getting-started/) is for that moment, not for unboxing day.
 
 The map by families, beyond screen-free, is in [which educational robot to choose in 2026](/en/best-educational-robot-2026/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<div class="rx"><div class="cmp rx-one">
+<article class="cmp-c v">
+<div class="brand"><b>Learning Resources</b> · Botley 2.0</div>
+<div><span class="pname">Botley 2.0 from 5; Tale-Bot or Code &amp; Go younger</span></div>
+<div class="cmp-body">
+<a href="/go/az-us-03f801e971/" target="_blank" rel="sponsored nofollow noopener"><img src="/images/products/botley-2.webp" alt="Botley 2.0" width="300" height="300" loading="lazy" decoding="async" data-nozoom></a>
+<div class="feat">
+<div><h5><span>Why we pick it</span></h5><p><strong>Botley 2.0</strong> is the best screen-free stretch past preschool on this US page (with a live <strong>/go/</strong> link). Under 5, favour <strong>Tale-Bot Pro</strong> or <strong>Code &amp; Go</strong>; move to <strong>mBot</strong> when Scratch on a computer is welcomed.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-us-03f801e971/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See Botley 2.0 on Amazon.com</span></a>
+</div>
+<p class="when rx-affl">Affiliate link</p>
+</article>
+</div></div>
+</section>
+
+<h2 id="faq">FAQ</h2>
+
+### Which screen-free robots were in stock on Amazon.com?
+
+At our **9 November 2026** reading: Tale-Bot Pro (B0CZ6R182M), Code &amp; Go (B01A5YMCH4), Bee-Bot (B08BTJFYT3) and Botley 2.0 (B083T58PKM). Always confirm today’s listing.
+
+### When does a screen-free robot get too short?
+
+Around **7**, many children want to reread and edit programs on screen — see the [age-7 guide](/en/best-robot-for-a-7-year-old/).
+
+### Tale-Bot or Code &amp; Go at 4?
+
+**Code &amp; Go** on a tighter budget; **Tale-Bot** when story cards matter.
+
+### Ready for Scratch?
+
+See [mBot, a first robot](/en/mbot-my-first-educational-robot/) and <a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener">mBot on Amazon.com</a>.

@@ -1,13 +1,28 @@
 ---
 layout: ../../../../layouts/EnPost.astro
 title: "WS2812 LED lighting on ESP32 with ESPHome"
-description: "Addressable WS2812B strip on ESP32-C6 with ESPHome: 5 V supply, data resistor, YAML and Home Assistant light effects."
+description: "WS2812B addressable LED strip on ESP32-C6 with ESPHome: size the 5 V supply, data resistor, neopixelbus YAML and Home Assistant light effects."
 updated: "30 October 2026"
+heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
+faqSchema:
+  - question: "Which voltage for WS2812B strips with ESP32?"
+    answer: "Use 5 V WS2812B strips, share GND with the ESP32 and PSU, and size current at roughly 60 mA per LED at full white."
+  - question: "Which GPIO and resistor on the data line?"
+    answer: "A free pin such as GPIO18 with neopixelbus in ESPHome, plus about 330 Ω in series on DIN near the first pixel."
+  - question: "Why do only the first LEDs light white?"
+    answer: "Usually an undersized 5 V supply — add headroom or inject power at both ends on long runs."
 ---
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/smart-home/">Smart home guides</a> · <a href="/en/smart-home/esp32-smart-home-project-ideas/">ESP32 projects</a></nav>
 
 **Goal:** drive a **WS2812B** addressable LED strip from **Home Assistant** using an **ESP32** board and **ESPHome**. This tutorial covers supply sizing, common ground, a **330 Ω** data resistor, and a reliable YAML configuration.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p><strong>5 V WS2812B</strong> strip, sized PSU (~60 mA/LED), common GND, <strong>330 Ω</strong> on DIN, <code>neopixelbus</code> on GPIO18 in ESPHome, then adopt the light in Home Assistant.</p>
+</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="ESP32 driving WS2812 strip" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 Also in French: [WS2812 lighting (FR)](/domotique/projets-esp32-domotique/) (overview hub).
 
@@ -75,5 +90,8 @@ Adopt the device in Home Assistant, then add the light entity to dashboards and 
 - [ESPHome temperature sensor](/en/smart-home/esp32-esphome-temperature-sensor/) (same ESP32 series)
 - [Which ESP32 board?](/en/smart-home/which-esp32-board-for-smart-home/)
 - [Smart plugs as Zigbee routers](/en/smart-home/smart-plugs-uk-us/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Size the <strong>5 V supply before</strong> counting effects in Home Assistant — brownouts look like bad pixels, not bad YAML.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Strip voltage?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>5 V WS2812B, not 12 V or 24 V.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Data pin?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>GPIO18 + 330 Ω on DIN in the examples.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Half strip white?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Heavier PSU or power injection.</p></div></details></div></section>
 
 [← All smart-home guides](/en/smart-home/)

@@ -1,41 +1,73 @@
 ---
 layout: ../../layouts/ItPost.astro
 title: "Robot educativi 200–500 €: quali valgono il prezzo?"
-description: "Tra 200 e 500 € il 6 novembre 2026: Ranger 189,99 €, mBot2 169,99 €, ELEGOO 75,99 € e Codey Rocky 147,90 € sono sotto la fascia. Ultimate, fischertechnik e Ohbot: consultare il prezzo."
-updated: "6 novembre 2026"
+description: "Robot educativi tra 200 e 500 €: prezzo del giorno, età e tipo di kit — rilevamento Amazon.it del 6 novembre 2026 e link /go/."
+updated: "19 dicembre 2026"
+heroImage: "/images/illustrations/quel-robot-educatif-entre-200-et-500-euros-guide-2026.webp"
+faqSchema:
+  - question: "C'è un robot educativo tra 200 e 500 € il 6 novembre 2026 su Amazon.it?"
+    answer: "Ranger (189,99 €), mBot2 (169,99 €), Codey Rocky (147,90 €) ed ELEGOO (75,99 €) erano sotto i 200 €. Ultimate, fischertechnik e Ohbot non avevano prezzo nel rilevamento — tenerli solo se la scheda del giorno è nella fascia."
+  - question: "Il mBot Ranger conviene per questo budget?"
+    answer: "A 189,99 € era il mobile Makeblock datato più vicino a 200 €, ma resta sotto la fascia. Adatto a circa 8–14 anni con blocchi poi Arduino."
+  - question: "Ultimate o fischertechnik Robo Mission?"
+    answer: "Aprite Amazon il giorno dell'acquisto. L'Ultimate per grandi montaggi Makeblock; fischertechnik per percorsi tipo club se il prezzo è tra 200 e 500 €."
 ---
 
-Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite essi, possiamo ricevere una commissione senza costi aggiuntivi. I prezzi vengono dal rilevamento Amazon.it del 6 novembre 2026, ore 11:23. Un prezzo in euro letto in Francia non viene ricopiato come prezzo italiano. Se il modello manca dal rilevamento: consultare il prezzo.
+<section class="gt-answer"><div class="gt-answer__body"><h2 id="gt-answer-title">La risposta in 30 secondi</h2><p>Tra <strong>200 e 500 €</strong> cercate un kit che duri anni: montaggio solido, sensori utili, software documentato. Nel rilevamento Amazon.it del <strong>6 novembre 2026</strong>, <strong>mBot Ranger</strong> (189,99 €), <strong>mBot2</strong> (169,99 €), <strong>Codey Rocky</strong> (147,90 €) e <strong>ELEGOO</strong> (75,99 €) stavano <strong>sotto i 200 €</strong>. Tenete <strong>Ultimate</strong>, <strong>fischertechnik Robo Mission</strong> e <strong>Ohbot</strong> solo se la scheda del giorno conferma la fascia.</p></div><figure class="gt-answer__media"><img src="/images/illustrations/quel-robot-educatif-entre-200-et-500-euros-guide-2026.webp" alt="Genitore e bambino montano un robot educativo programmabile con un portatile." width="1200" height="904" loading="eager" decoding="async" /></figure></section>
 
-Quella mattina il [mBot Ranger](https://www.amazon.it/dp/B07KG4JHBH?tag=roboteducat0f-21) era a **189,99 €**, il [mBot2](https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21) a **169,99 €**, Codey Rocky a **147,90 €** e la [macchina ELEGOO](https://www.amazon.it/dp/B078Y9RYM2?tag=roboteducat0f-21) a **75,99 €**. Tutti e quattro stanno sotto i 200 € ed escono dalla selezione principale di questa fascia. Ultimate, fischertechnik e Ohbot non hanno un prezzo nel file.
+<section class="gt-points" aria-labelledby="gt-points-title"><h2 id="gt-points-title" class="gt-h2">Cosa verificare per prima</h2><p class="gt-section-intro">Tre controlli contano più del marchio in questa fascia di prezzo.</p><div class="gt-points__grid"><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">🎯</span><h3 class="gt-point__title">Prezzo del giorno sulla scheda giusta</h3><p class="gt-point__text">Verificate che l'annuncio sia il <strong>kit completo</strong>, non un accessorio. Senza importo nel rilevamento, aprite Amazon e confermate 200–500 €.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">👤</span><h3 class="gt-point__title">Età e tempo con un adulto</h3><p class="gt-point__text">8–10 anni: blocchi visivi e successi rapidi. 10–14: progetti su più sessioni. Kit con cavi: dai 12 anni con accompagnamento.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">🔧</span><h3 class="gt-point__title">Tipo di robot</h3><p class="gt-point__text">Mobile, kit da costruire o testa interattiva — in base all'obiettivo: scoperta, percorso strutturato o hobby tecnico.</p></div></div></section>
 
-Per orientarsi: [miglior robot educativo 2026](/it/miglior-robot-educativo-2026/), [mBot vs mBot2](/it/mbot-vs-mbot2/) e [robot programmabile per bambini](/it/miglior-robot-programmabile-per-bambini/). La guida sull’età, in francese: [a che età iniziare](/programmation-enfant-a-quel-age-commencer/). La pagina intorno ai 200 €, anch’essa in francese e con prezzi francesi: [guida intorno ai 200 €](/quel-robot-educatif-autour-de-200-euros-guide-2026/).
+Alcuni link in questa pagina sono di affiliazione. I prezzi provengono dal rilevamento Amazon.it del 6 novembre 2026, ore 11:23, salvo diversa indicazione.
 
-## Come leggere la fascia
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2"><article class="cmp-c v rx-pick rxm-prod"><div class="brand"><b>Makeblock · mBot2</b></div><div><h3 class="pname">mBot2</h3></div><a class="rx-pick-img" href="/go/az-it-9c79b7f2c0/" target="_blank" rel="nofollow sponsored noopener"><img src="/images/products/mbot2.webp" alt="Makeblock mBot2" width="176" height="176" loading="lazy" decoding="async" data-nozoom></a><p class="rx-desc">CyberPi, Wi-Fi, blocchi e Python — 169,99 € nel rilevamento, sotto la fascia.</p><ul class="checks"><li>Punto di forza: piattaforma Makeblock recente</li><li>Attenzione: prezzo chiaramente sotto 200 €</li><li>Svantaggio principale: non è il cuore di questa pagina finché il tag resta basso</li></ul><div class="cmp-foot"><a class="cta v sm" href="/go/az-it-9c79b7f2c0/" target="_blank" rel="nofollow sponsored noopener">Prezzo del giorno su Amazon</a></div></article><article class="cmp-c rx-pick rxm-prod"><div class="brand"><b>Makeblock · Ranger</b></div><div><h3 class="pname">mBot Ranger</h3></div><a class="rx-pick-img" href="/go/az-it-2277f68154/" target="_blank" rel="nofollow sponsored noopener"><img src="/images/products/mbot-ranger.webp" alt="Makeblock mBot Ranger" width="176" height="176" loading="lazy" decoding="async" data-nozoom></a><p class="rx-desc">Tre forme, blocchi e Arduino — 189,99 €, appena sotto i 200 €.</p><ul class="checks"><li>Punto di forza: progetti di guida visibili</li><li>Attenzione: spesso leggermente sotto 200 €</li><li>Svantaggio principale: montaggio iniziale più lungo del mBot base</li></ul><div class="cmp-foot"><a class="cta v sm" href="/go/az-it-2277f68154/" target="_blank" rel="nofollow sponsored noopener">Prezzo del giorno su Amazon</a></div></article></div></div>
 
-Tra 8 e 10 anni contano i blocchi visivi e un robot che risponde subito, con luce, suono o un movimento. Tra 10 e 14 anni il progetto dura più sedute: condizioni, più sensori, un montaggio che regge. Dai 14 anni Arduino, un po’ di C o Python, e i kit «auto e moduli», parlano a chi è già motivato.
+Orientamento: [miglior robot educativo 2026](/it/miglior-robot-educativo-2026/), [mBot vs mBot2](/it/mbot-vs-mbot2/). Età: [a che età iniziare](/programmation-enfant-a-quel-age-commencer/). Guida intorno ai 200 €: [pagina francese](/quel-robot-educatif-autour-de-200-euros-guide-2026/) (altro mercato).
 
-| Tipo | Che cosa fa chi lo usa |
-|------|------------------------|
-| **Robot mobile** | Un percorso, un ostacolo, un risultato nella stanza |
-| **Kit da costruire** | Meccanica, pazienza, più modelli con gli stessi pezzi |
-| **Robot interattivo** | Voce, volto, dialogo, non una gara |
+## Come scegliere nella fascia
 
-La scoperta deve riuscire senza attrito. L’apprendimento chiede schede e un percorso. La passione accetta una documentazione fitta e meno guida quotidiana.
+Tra 8 e 10 anni contano i blocchi visivi e un robot che risponde subito. Tra 10 e 14 il progetto dura più sedute: condizioni, più sensori, montaggio che regge. Dai 14 anni Arduino, C o Python e kit auto-moduli per chi è motivato.
+
+<div class="tableau empile">
+<table>
+<thead><tr>
+<th scope="col">Tipo</th>
+<th scope="col">Età indicativa</th>
+<th scope="col">Cosa fa chi lo usa</th>
+</tr></thead><tbody>
+<tr>
+<td data-label="Tipo"><span class="td-val"><strong>Robot mobile</strong></span></td>
+<td data-label="Età"><span class="td-val">8–14 anni</span></td>
+<td data-label="Attività"><span class="td-val">Percorso, ostacolo, risultato in stanza</span></td>
+</tr>
+<tr>
+<td data-label="Tipo"><span class="td-val"><strong>Kit da costruire</strong></span></td>
+<td data-label="Età"><span class="td-val">10–16 anni</span></td>
+<td data-label="Attività"><span class="td-val">Meccanica, pazienza, più modelli</span></td>
+</tr>
+<tr>
+<td data-label="Tipo"><span class="td-val"><strong>Robot interattivo</strong></span></td>
+<td data-label="Età"><span class="td-val">9–15 anni</span></td>
+<td data-label="Attività"><span class="td-val">Voce, volto, dialogo</span></td>
+</tr>
+</tbody>
+</table>
+</div>
 
 ## Appena sotto i 200 €: mBot Ranger
 
 ![Makeblock mBot Ranger](/images/blog/robots-educatif-200-euros-2026/makeblock-mbot-ranger.jpg)
 
-Il Ranger era a **189,99 €** il 6 novembre 2026. Esce quindi, di poco, da questa pagina. Makeblock lo indica circa dagli 8 ai 14 anni. La stessa scatola si monta in più forme, spesso descritte come tre robot: cingoli, auto, un altro schema secondo il manuale. Si programma a blocchi, poi in Arduino. Il primo montaggio, con un adulto, dura spesso una o due ore. Ha meno pezzi di un Ultimate o di un set da gara, ed è il kit mobile di questa pagina con un prezzo datato su Amazon.it.
+Il Ranger era a **189,99 €** il 6 novembre 2026 — il kit mobile datato più vicino a questa pagina, ma fuori fascia. Circa 8–14 anni: tre forme, blocchi poi Arduino, primo montaggio spesso 1–2 ore con un adulto.
 
-## Sotto la fascia: mBot2, Codey Rocky, ELEGOO
+<article class="cmp-c v"><div class="brand"><b>Makeblock · Codey Rocky</b></div><div><h3 class="pname">Codey Rocky</h3></div><a href="/go/az-it-f92b5aaa48/" target="_blank" rel="nofollow sponsored noopener"><img src="/images/products/codey-rocky.webp" alt="Makeblock Codey Rocky" width="176" height="176" loading="lazy" decoding="async" data-nozoom></a><ul class="checks"><li>Punto di forza: compatto e ludico</li><li>Attenzione: 147,90 €, sotto la fascia</li><li>Svantaggio principale: meno meccanica lunga del Ranger</li></ul><div class="cmp-foot"><a class="cta v sm" href="/go/az-it-f92b5aaa48/" target="_blank" rel="nofollow sponsored noopener">Prezzo del giorno su Amazon</a></div></article>
 
-Il mBot2 a **169,99 €** è la via Makeblock verso Python e Wi-Fi. Codey Rocky a **147,90 €** è il robot compatto e più ludico. Nessuno dei due è il cuore di un budget 200–500 €. Il confronto tra i due telai più citati è in [mBot vs mBot2](/it/mbot-vs-mbot2/).
+## Sotto la fascia: mBot2 ed ELEGOO
+
+Il mBot2 a **169,99 €** è la strada verso Python e Wi-Fi. La [macchina ELEGOO](/go/az-it-85761b67ea/) era a **75,99 €**: Arduino vero, più tecnico, dai 12 anni con adulto.
 
 ![ELEGOO Smart Robot Car Kit V4](/images/blog/robots-educatif-200-500-euros-2026/elegoo-smart-robot-car-kit-v4.jpg)
 
-La macchina ELEGOO (kit auto intelligente 4.0, scheda tipo UNO) era a **75,99 €**. Esce dalla fascia. Resta un kit Arduino vero: linea, ostacolo, telecomando, moduli da collegare, in genere dai 12 anni e con un adulto se l’elettronica è nuova. È meno pronta di un mBot, e il prezzo rilevato appartiene a una guida più bassa. Link: [ELEGOO Smart Robot Car Kit V4](https://www.amazon.it/dp/B078Y9RYM2?tag=roboteducat0f-21).
+<article class="cmp-c"><div class="brand"><b>ELEGOO</b></div><div><h3 class="pname">Smart Robot Car Kit V4</h3></div><a href="/go/az-it-85761b67ea/" target="_blank" rel="nofollow sponsored noopener"><img src="/images/blog/robots-educatif-200-500-euros-2026/elegoo-smart-robot-car-kit-v4.jpg" alt="ELEGOO Smart Robot Car Kit V4" width="176" height="176" loading="lazy" decoding="async" data-nozoom></a><ul class="checks"><li>Punto di forza: sensori e C su un'auto</li><li>Attenzione: cablaggio da imparare</li><li>Svantaggio principale: 75,99 €, ben sotto 200–500 €</li></ul><div class="cmp-foot"><a class="cta v sm" href="/go/az-it-85761b67ea/" target="_blank" rel="nofollow sponsored noopener">Prezzo del giorno su Amazon</a></div></article>
 
 ## Senza prezzo nel rilevamento
 
@@ -43,21 +75,19 @@ La macchina ELEGOO (kit auto intelligente 4.0, scheda tipo UNO) era a **75,99 �
 
 ![Makeblock mBot Ultimate](/images/blog/robots-educatif-200-euros-2026/makeblock-mbot-ultimate.jpg)
 
-L’Ultimate è la cassa grande Makeblock, spesso presentata come 10-in-1: molti pezzi meccanici ed elettronici, blocchi e Arduino, circa 10–16 anni. Non è un regalo montato in dieci minuti. Non c’è un prezzo nel rilevamento del 6 novembre 2026. Consultare il prezzo su [mBot Ultimate](https://www.amazon.it/dp/B07KG4JHBH?tag=roboteducat0f-21) e verificare che l’annuncio sia il kit. Entra in questa selezione solo se il prezzo del giorno sta tra 200 e 500 €. Le vecchie fasce di prezzo in euro non vengono riproposte come prezzo attuale.
+Grande kit Makeblock 10-in-1, circa 10–16 anni. Nessun prezzo nel rilevamento: tenerlo solo se il giorno dell'acquisto è tra 200 e 500 €.
 
 ### fischertechnik STEM Coding Robo Mission
 
 ![fischertechnik STEM Coding Robo Mission](/images/blog/robots-educatif-200-500-euros-2026/fischertechnik-stem-coding-robomission.jpg)
 
-Lo STEM Coding Robo Mission (fischertechnik, rif. 576109) è pensato per lezioni e progetti lunghi, circa 10–16 anni, anche in un club. Controllore TXT 4.0, sensori di colore e di linea, software ROBO Pro Coding (blocchi o testo) per missioni su percorso. Il marchio è molto presente nella scuola in Germania. Il primo impatto è più serio che spettacolare. In club il montaggio si spalma su più incontri.
-
-Nessun prezzo nel rilevamento. Consultare il prezzo: [fischertechnik STEM Coding Robo Mission](https://www.amazon.it/dp/B084H9R8QZ?tag=roboteducat0f-21). Controllare il riferimento, non un accessorio isolato.
+<article class="cmp-c"><div class="brand"><b>fischertechnik</b></div><div><h3 class="pname">STEM Coding Robo Mission</h3></div><a href="/go/az-it-ae456e5ad6/" target="_blank" rel="nofollow sponsored noopener"><img src="/images/blog/robots-educatif-200-500-euros-2026/fischertechnik-stem-coding-robomission.jpg" alt="fischertechnik STEM Coding Robo Mission" width="176" height="176" loading="lazy" decoding="async" data-nozoom></a><ul class="checks"><li>Punto di forza: missioni per club e scuola</li><li>Attenzione: aspetto serio</li><li>Svantaggio principale: prezzo da verificare il giorno J</li></ul><div class="cmp-foot"><a class="cta v sm" href="/go/az-it-ae456e5ad6/" target="_blank" rel="nofollow sponsored noopener">Prezzo del giorno su Amazon</a></div></article>
 
 ### Ohbot v2.1
 
 ![Ohbot testa robot educativa](/images/blog/robots-educatif-200-euros-2026/ohbot-robot-educatif.jpg)
 
-Ohbot è una testa: espressioni, voce, reazioni, blocchi e a volte Python secondo la versione. Non attraversa la stanza. L’interesse è il dialogo, circa 9–15 anni. Compatibilità PC, Mac o Chromebook: sulla scheda Ohbot 2.1. Nessun prezzo nel rilevamento. Consultare il prezzo: [Ohbot robot educativo](https://www.amazon.it/dp/B07HH4SLZN?tag=roboteducat0f-21).
+<article class="cmp-c"><div class="brand"><b>Ohbot</b></div><div><h3 class="pname">Ohbot v2.1</h3></div><a href="/go/az-it-da738166a5/" target="_blank" rel="nofollow sponsored noopener"><img src="/images/blog/robots-educatif-200-euros-2026/ohbot-robot-educatif.jpg" alt="Ohbot testa educativa" width="176" height="176" loading="lazy" decoding="async" data-nozoom></a><ul class="checks"><li>Punto di forza: dialogo e mimica</li><li>Attenzione: scheda PC/Mac/Chromebook</li><li>Svantaggio principale: non attraversa la stanza</li></ul><div class="cmp-foot"><a class="cta v sm" href="/go/az-it-da738166a5/" target="_blank" rel="nofollow sponsored noopener">Prezzo del giorno su Amazon</a></div></article>
 
 ## Confronto
 
@@ -73,6 +103,8 @@ Ohbot è una testa: espressioni, voce, reazioni, blocchi e a volte Python second
 
 ## In base al profilo
 
-Tra 8 e 10 anni il Ranger a 189,99 € è il robot serio più vicino a questa pagina, anche se resta appena sotto. Tra 10 e 14 anni l’Ultimate si consiglia solo il giorno in cui il suo prezzo è noto e sta tra 200 e 500 €. Chi vuole capire i fili ha la macchina ELEGOO, a 75,99 €, quindi fuori da qui. Una famiglia o un club che vuole un percorso molto guidato guarda fischertechnik dopo aver letto il prezzo. Ohbot risponde a un interesse per la voce, non a una gara in corridoio.
+Tra 8 e 10 anni il Ranger a 189,99 € è il mobile serio più vicino. Tra 10 e 14 l'Ultimate solo se il prezzo del giorno è nella fascia. ELEGOO per chi vuole i fili, fuori budget. fischertechnik per percorsi guidati. Ohbot per voce e volto.
 
-Tra 200 e 500 € il rilevamento Amazon.it del 6 novembre 2026 non indica un vincitore. I prezzi datati sono sotto la fascia. Ultimate, fischertechnik e Ohbot restano in gioco solo se la scheda del giorno conferma l’importo.
+<section aria-labelledby="gsc-intent-conclusion-title" class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx rxm-prods"><div class="cmp rx-one"><article class="cmp-c v"><div class="brand"><b>Prezzo datato più vicino</b></div><div><h3 class="pname">mBot Ranger</h3></div><a href="/go/az-it-2277f68154/" target="_blank" rel="nofollow sponsored noopener"><img src="/images/products/mbot-ranger.webp" alt="Makeblock mBot Ranger" width="600" height="600" loading="lazy" decoding="async" data-nozoom></a><div class="feat"><div><p><strong>Per chi?</strong></p><p>Circa 8–14 anni, robot mobile Makeblock con blocchi poi Arduino.</p></div><div><h5><span>Svantaggio principale</span></h5><p>189,99 € nel rilevamento — appena sotto 200 €; confermare la fascia su Amazon oggi.</p></div></div><div class="cmp-foot"><a class="cta v" href="/go/az-it-2277f68154/" target="_blank" rel="nofollow sponsored noopener">Prezzo del giorno su Amazon</a></div></article></div></div></section>
+
+<section class="gt-faq"><h2 id="gt-faq-title">Domande frequenti</h2><details class="gt-fold gt-fold--faq"><summary><h3 class="gt-fold__label">Un robot è davvero tra 200 e 500 €?</h3><span aria-hidden="true" class="gt-fold__chev"><svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="m6 9 6 6 6-6"></path></svg></span></summary><div class="gt-fold__answer"><p>Il 6 novembre 2026 i prezzi datati su Amazon.it erano sotto i 200 €. Ultimate, fischertechnik e Ohbot entrano solo se verificate la fascia il giorno dell'acquisto.</p></div></details><details class="gt-fold gt-fold--faq"><summary><h3 class="gt-fold__label">Ranger o mBot2 in questa fascia?</h3><span aria-hidden="true" class="gt-fold__chev"><svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="m6 9 6 6 6-6"></path></svg></span></summary><div class="gt-fold__answer"><p>Ranger: meccanica e Arduino; mBot2: CyberPi e Python. Dettagli in <a href="/it/mbot-vs-mbot2/">mBot vs mBot2</a>.</p></div></details><details class="gt-fold gt-fold--faq"><summary><h3 class="gt-fold__label">L'ELEGOO appartiene a questa guida?</h3><span aria-hidden="true" class="gt-fold__chev"><svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="m6 9 6 6 6-6"></path></svg></span></summary><div class="gt-fold__answer"><p>Kit Arduino reale a 75,99 € — molto sotto la fascia, con un adulto per il cablaggio.</p></div></details></section>

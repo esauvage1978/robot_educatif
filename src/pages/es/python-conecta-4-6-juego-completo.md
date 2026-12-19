@@ -11,6 +11,7 @@ faqSchema:
     answer: "No: elige una columna legal al azar con random.choice. Es una base didáctica; luego puedes bloquear amenazas de tres fichas."
   - question: "¿Necesito los capítulos 1 a 5?"
     answer: "Sí para entender el código. El capítulo 6 reúne todas las funciones; los capítulos 1–5 construyen cuadrícula, gravedad, victoria y empate."
+heroImage: "/images/lot10/puissance4-ch6-terminal-session.webp"
 ---
 
 Algunos enlaces son de afiliado (**Amazon.es**). Comprueba precio y disponibilidad el día de la compra.
@@ -18,6 +19,13 @@ Algunos enlaces son de afiliado (**Amazon.es**). Comprueba precio y disponibilid
 **Respuesta directa (octubre de 2026)** — Obtienes **Conecta 4** (cuatro en línea en cuadrícula **6×7**) en la **terminal** (ventana de texto donde escribes `python …`): un **menú** ofrece **dos humanos** o **tú (X) contra IA (O)** con columna **aleatoria pero válida**. Descarga **`puissance4_chapitre_06.py`**. Empieza por el [capítulo 1 — cuadrícula](/python-puissance-4-1-cahier-grille/). **Prerrequisito:** [capítulo 5 — empate](/python-puissance-4-5-match-nul/).
 
 **Serie Conecta 4 (6 partes)** — [Índice](/programmation/puissance-4/) · [1](/python-puissance-4-1-cahier-grille/) · [2](/python-puissance-4-2-affichage-gravite/) · [3](/python-puissance-4-3-coup-alternance/) · [4](/python-puissance-4-4-quatre-alignes/) · [5](/python-puissance-4-5-match-nul/) · **6 (esta página)**
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p>Menú en terminal: <strong>dos humanos</strong> o tú (X) contra <strong>IA aleatoria</strong> (O); descarga <code>puissance4_chapitre_06.py</code> tras los capítulos 1–5.</p>
+</div><div class="ans-i"><img src="/images/lot10/puissance4-ch6-terminal-session.webp" alt="Conecta 4 capítulo 6 en terminal" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 | Criterio | Detalle |
 | --- | --- |
@@ -79,6 +87,11 @@ Prueba modos **1** y **2**, **`q`** para salir. Bases: [listas](/python-listes-e
 - [Serie Todo](/programmation/carnet-todo/).
 
 [Hub de la serie](/programmation/puissance-4/) · [mini-juego terminal](/es/python-mini-juego-terminal/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>La IA aleatoria basta para practicar — el siguiente paso: bloquear triples rivales o añadir deshacer con una pila.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Ejecutar el script?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><code>python puissance4_chapitre_06.py</code>, modo 1 o 2.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿IA fuerte?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No: columna libre al azar con <code>random</code>.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Capítulos 1–5?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Necesarios para entender; el 6 reúne todo.</p></div></details></div></section>
 
 ## Amazon (socio)
 

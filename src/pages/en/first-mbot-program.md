@@ -31,6 +31,14 @@ Some links on this page are affiliate links. Check today’s price on the shop p
 
 <p><em>Last updated 4 December 2026.</em></p>
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>Stack three ideas in mBlock: when mBot starts, wait until the on-board button is pressed, then play one note. USB connection, device added, save, test live, upload—those steps matter more than the melody itself.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/models/makeblock-mbot-mcore.webp" alt="Makeblock mBot with mCore board for a first button-triggered program" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
 <div class="article-toc" role="navigation" aria-label="Table of contents">
 <p class="article-toc-title">Contents</p>
 <ul>
@@ -135,7 +143,12 @@ Next, make the tune repeat while the button is held, or forever, with **repeat**
 
 *Amazon partner — commission possible on qualifying purchases.*
 
-<h2 id="faq">FAQ</h2>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>When the note plays on button press, your toolchain is trusted. Download the sample .mblock from this page as a reset point, fix USB before Bluetooth, and only then open the ultrasonic tutorial series.</p>
+</section>
+
+## FAQ
 
 ### What blocks for a first mBot program?
 
@@ -156,3 +169,4 @@ Add **mBot (mCore)** in Devices, use a data USB cable, and read [mBlock Bluetoot
 ### Do I need an mBlock account?
 
 No. You can write and upload this first program offline. An account is only useful later for cloud saving and sharing.
+

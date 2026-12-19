@@ -2,10 +2,40 @@
 layout: ../../../layouts/DePost.astro
 title: "Bester Zigbee-Stick für Home Assistant (2026) im Vergleich"
 description: "SONOFF ZBDongle-E, Home Assistant Connect ZBT-2, SONOFF Dongle Lite MG21 oder ConBee II? Chips, Thread-Unterstützung, Kompatibilität mit ZHA und Zigbee2MQTT im Vergleich."
+heroImage: "/images/products/sonoff-zbdongle-e.webp"
 updated: "22. Oktober 2026"
+schemaUpdated: "2026-11-17"
+faqSchema:
+  - question: "Welcher Zigbee-Stick für Home Assistant?"
+    answer: "Für die meisten der SONOFF ZBDongle-E. Für Thread und offiziellen Nabu-Casa-Support der Home Assistant Connect ZBT-2."
+  - question: "ZHA oder Zigbee2MQTT?"
+    answer: "ZHA ist in Home Assistant eingebaut. Zigbee2MQTT bietet mehr Gerätedetails, braucht aber einen MQTT-Broker."
+  - question: "Warum ein USB-Verlängerungskabel?"
+    answer: "Hält den Stick vom PC und USB-3-Ports fern und reduziert Störungen auf 2,4 GHz."
 ---
 
 Um Zigbee-Geräte aus **Home Assistant** zu steuern, brauchen Sie einen **Zigbee-Koordinator**: einen USB-Stick mit Funkchip. Zigbee funkt **weltweit auf 2,4 GHz**, dieselben Sticks funktionieren also in Deutschland, Österreich und der Schweiz; nur Händler und Lagerbestand ändern sich. Die Tabelle listet Chips und Funktionen laut Herstellerseiten; wir haben die Reichweite nicht selbst gemessen und nennen daher keine Reichweitenwerte.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p>Für die meisten: <strong>SONOFF ZBDongle-E</strong> mit externer Antenne. Wer offiziellen Nabu-Casa-Support und <strong>Thread</strong> will, nimmt den <strong>Home Assistant Connect ZBT-2</strong>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/sonoff-zbdongle-e.webp" alt="SONOFF ZBDongle-E" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="kaufkriterien">Was vor dem Kauf prüfen</h2>
+<div class="gt-points__grid">
+<div class="gt-point"><h3>ZHA oder MQTT</h3><p><strong>ZHA</strong> ist integriert; <strong>Zigbee2MQTT</strong> braucht einen Broker, unterstützt aber sehr viele Geräte.</p></div>
+<div class="gt-point"><h3>USB-Verlängerung</h3><p>~1 m Abstand zum PC und von USB-3-Anschlüssen — weniger 2,4-GHz-Störung.</p></div>
+<div class="gt-point"><h3>Mesh verstärken</h3><p>Früh netzbetriebene Zigbee-Steckdosen als Repeater einplanen.</p></div>
+</div>
+</section>
+
+<div class="article-toc" role="navigation" aria-label="TOC">
+<p class="article-toc-title">Inhalt</p><ul><li><a href="#tabelle">Tabelle</a></li><li><a href="#faq">FAQ</a></li></ul>
+</div>
 
 ## 1. Vergleichstabelle
 
@@ -60,7 +90,43 @@ Um Zigbee-Geräte aus **Home Assistant** zu steuern, brauchen Sie einen **Zigbee
 </table>
 </div>
 
-Offizielle Seiten: [SONOFF ZBDongle-E](https://sonoff.tech/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e), [Home Assistant Connect ZBT-2](https://www.home-assistant.io/connect/zbt-2/), [ConBee II](https://phoscon.de/en/conbee2) (dresden elektronik ist ein Hersteller aus Dresden). Preise ändern sich oft: Preis prüfen beim Händler. Aktuelle Angebote: [SONOFF ZBDongle-E bei Amazon.de](https://www.amazon.de/dp/B0B6P22YJC?tag=roboteducat00-21) und ConBee II bei Amazon.de (Werbelinks).
+Offizielle Seiten: [SONOFF ZBDongle-E](https://sonoff.tech/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e), [Home Assistant Connect ZBT-2](https://www.home-assistant.io/connect/zbt-2/), [ConBee II](https://phoscon.de/en/conbee2) (dresden elektronik ist ein Hersteller aus Dresden). Preise ändern sich oft: Preis prüfen beim Händler. Aktuelle Angebote: [SONOFF ZBDongle-E bei Amazon.de](/go/az-de-cb0f773ca9/).
+
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
+<article class="cmp-c v">
+<div class="brand"><b>SONOFF</b> · ZBDongle-E</div>
+<div><h3 class="pname">ZBDongle-E</h3></div>
+<div class="cmp-body">
+<img src="/images/products/sonoff-zbdongle-e.webp" alt="SONOFF ZBDongle-E" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+</div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-de-cb0f773ca9/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Angebot ansehen</span></a></div>
+<p class="when rx-affl">Partnerlink</p>
+</article>
+<article class="cmp-c">
+<div class="brand"><b>Nabu Casa</b> · ZBT-2</div>
+<div><h3 class="pname">Home Assistant Connect ZBT-2</h3></div>
+<div class="cmp-body">
+<img src="/images/products/sonoff-zbdongle-e.webp" alt="Home Assistant Connect ZBT-2" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat"><div><h5><span>·</span></h5><p>Thread-fähig, offizieller Nabu-Casa-Support — Verfügbarkeit beim Händler prüfen.</p></div></div>
+</div>
+<div class="cmp-foot"><a class="cta" href="https://www.home-assistant.io/connect/zbt-2/" target="_blank" rel="noopener"><span>Offizielle Seite</span></a></div>
+</article>
+</div></div>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<div class="rx"><div class="cmp rx-one">
+<article class="cmp-c v">
+<div class="brand"><b>SONOFF</b> · ZBDongle-E</div>
+<div><span class="pname">ZBDongle-E für die meisten Haushalte</span></div>
+<div class="cmp-body">
+<a href="/go/az-de-cb0f773ca9/" target="_blank" rel="sponsored nofollow noopener"><img src="/images/products/sonoff-zbdongle-e.webp" alt="ZBDongle-E" width="300" height="300" loading="lazy" decoding="async" data-nozoom></a>
+</div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-de-cb0f773ca9/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>ZBDongle-E auf Amazon.de</span></a></div>
+<p class="when rx-affl">Partnerlink</p>
+</article>
+</div></div>
+</section>
 
 ## 2. ZHA oder Zigbee2MQTT?
 
@@ -82,7 +148,7 @@ Hardware von SONOFF und Home Assistant wird über offizielle Händler und große
 Sie suchen eine Zentrale? Siehe [Home Assistant Green vs Raspberry Pi 5](/de/smart-home/home-assistant-green-vs-raspberry-pi-5/).
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)
-## FAQ
+<h2 id="faq">FAQ</h2>
 
 ### Welcher ist der beste Zigbee-Stick für Home Assistant?
 

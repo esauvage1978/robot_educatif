@@ -2,12 +2,20 @@
 layout: ../../../layouts/ItPost.astro
 title: "Robot lavapavimenti: mop e stazioni autopulenti"
 description: "Mop trascinato, vibrante o rotativo; stazioni svuotamento, lavaggio e asciugatura. Tabella comparativa, pavimenti, tappeti e Home Assistant."
+heroImage: "/images/illustrations/robot-aspirateur-moins-de-200-euros.webp"
 updated: "2 novembre 2026"
 shareTitle: "Robot aspirapolvere e lavapavimenti: come scegliere"
 shareDescription: "Tipi di mop, stazioni autopulenti, manutenzione e collegamento a Home Assistant."
 ---
 
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/it/domotica/">Domotica</a> · Robot lavapavimenti</nav>
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">La risposta in 30 secondi</h2>
+<p><strong>Scegli mopa rotativa con sollevamento sui tappeti e base con lavaggio se passi ogni giorno.</strong> Hub: <a href="/it/domotica/">domótica</a>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/robot-aspirateur-moins-de-200-euros.webp" alt="Robot aspirador" width="1200" height="800" loading="lazy" decoding="async" /></figure>
+</section>
+
 
 « Aspirazione e lavaggio » compare su quasi tutti i robot recenti, ma indica sistemi molto diversi. Un panno umido trascinato non ha nulla a che fare con due dischi rotanti premuti sul pavimento. Questa guida fa parte del nostro [hub domotica](/it/domotica/) e si collega ai [robot sotto 200 €](/it/domotica/robot-aspirapolvere-sotto-200-euro/) e alla [compatibilità Home Assistant](/it/domotica/robot-aspirapolvere-home-assistant/).
 

@@ -2,8 +2,17 @@
 layout: ../../layouts/ItPost.astro
 title: "Note legali"
 description: "Note legali di Robot Éducatif: editore Sauvtek SARL, hosting, affiliazione, articoli sponsorizzati e responsabilità. Traduzione italiana delle mentions légales."
+heroImage: "/images/mascotte/b0t-idee.webp"
 updated: "4 dicembre 2026"
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">La risposta in 30 secondi</h2>
+<p>Queste note legali italiane riassumono editore <strong>Sauvtek SARL</strong>, hosting, affiliazione Amazon EU — senza annunci prodotto su questa pagina.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/mascotte/b0t-idee.webp" alt="" width="1200" height="675" loading="lazy" decoding="async" /></figure>
+</section>
 
 Traduzione italiana delle [mentions légales francesi](/mentions-legales/) (versione originale del 4 dicembre 2026). In caso di differenze prevale la versione francese.
 
@@ -58,3 +67,15 @@ L'editore si impegna a garantire l'esattezza delle informazioni pubblicate. Il s
 ## 10. Legge applicabile
 
 Le presenti note sono regolate dal diritto francese. In caso di controversia e in assenza di accordo amichevole, sono competenti i tribunali francesi, fatte salve le norme imperative a tutela dei consumatori.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Conclusione</h2>
+<p>Per il testo vincolante consultare le <a href="/mentions-legales/">mentions légales</a> in francese.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Chi è l'editore?</summary><p>Sauvtek SARL, sede a Erquinghem-Lys, Francia.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Ci sono annunci prodotto qui?</summary><p>No — solo testo legale.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Link affiliati?</summary><p>Descritti in sezione 4.</p></details>
+</section>

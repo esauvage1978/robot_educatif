@@ -2,6 +2,7 @@
 layout: ../../layouts/EsPost.astro
 title: "mBot vs mBot2: diferencias, precios y cuál elegir"
 description: "Comparativa mBot vs mBot2 2026: precios de octubre, CyberPi, Python, RJ25 y mBuild. Qué robot Makeblock elegir por edad, presupuesto y accesorios reales."
+heroImage: "/images/illustrations/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants.webp"
 updated: "31 de octubre de 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
@@ -18,6 +19,42 @@ faqSchema:
 > **Transparencia de afiliación** — Algunos enlaces son de socio (Amazon.es). Compras elegibles pueden generar comisión para el sitio, sin coste extra. **Precios orientativos: octubre de 2026** — confirma el precio en la tienda.
 
 > **Respuesta directa (octubre de 2026)** — Elige el **mBot** (**89,99 €** en Amazon.es el 9 de noviembre de 2026) para una primera robótica **Scratch** / **mBlock** (programación por bloques): placa **mCore**, pilas **AA**, puertos **RJ25** (conector Makeblock de 4 vías del mBot clásico). Elige el **mBot2** (**205,68 €** en Amazon.es el 9 de noviembre de 2026) si apuntas a **Python**, pantalla **CyberPi** (placa con pantalla a color y **Wi‑Fi**), batería **Li-ion** integrada (acumulador de litio recargable, como en un móvil) y sensores avanzados (giroscopio, micrófono). Los accesorios **RJ25** del mBot antiguo **no** van en el mBot2: usa **mBuild** (bus magnético modular en la CyberPi).
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="respuesta-en-30-segundos">La respuesta en 30 segundos</h2>
+<p>Elige el <strong>mBot</strong> para un primer robot <strong>Scratch / mBlock</strong> con presupuesto ajustado (<strong>mCore</strong>, pilas AA, sensores <strong>RJ25</strong>). Elige el <strong>mBot2</strong> si quieres <strong>Python</strong>, pantalla <strong>CyberPi</strong>, <strong>Wi‑Fi</strong>, batería Li-ion y motores con <strong>encoder</strong>. El accesorio <strong>RJ25</strong> del mBot clásico <strong>no</strong> encaja en el mBot2: usa módulos <strong>mBuild</strong>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/models/makeblock-mbot2.webp" alt="Makeblock mBot2 con CyberPi" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="comprobar-antes">Qué comprobar antes de comprar</h2>
+<div class="gt-points__grid">
+<div class="gt-point">
+<h3>Edad y paciencia</h3>
+<p>mBot encaja en muchos talleres desde unos 8 años con un adulto. mBot2 suele tener sentido desde 9–10 años con proyectos largos y código escrito.</p>
+</div>
+<div class="gt-point">
+<h3>Generación de accesorios</h3>
+<p>Confirma si los extras son <strong>RJ25</strong> (mBot clásico) o <strong>mBuild</strong> (mBot2). Mezclar sin leer la ficha Makeblock es el error caro más habitual.</p>
+</div>
+<div class="gt-point">
+<h3>Ordenador en casa</h3>
+<p>Ambos necesitan <strong>mBlock</strong> en PC o tablet — <a href="/es/instalar-mblock-5-windows/">guía mBlock 5</a>.</p>
+</div>
+</div>
+</section>
+
+<div class="article-toc" role="navigation" aria-label="Índice">
+<p class="article-toc-title">Contenido</p>
+<ul>
+<li><a href="#respuesta-en-30-segundos">Respuesta en 30 s</a></li>
+<li><a href="#comprobar-antes">Qué comprobar</a></li>
+<li><a href="#table">Tabla comparativa</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ul>
+</div>
 
 Eliges entre el **mBot** « clásico » y el **mBot2** : dos generaciones del ecosistema [Makeblock](/es/marca-makeblock/). El primero usa la placa **mCore**; el segundo la **CyberPi**, más reciente y potente. Esta página compara **precios**, **funciones**, **accesorios** y **solución de problemas** — comprueba siempre la ficha oficial (revisión del kit, Bluetooth incluido o no, etc.).
 
@@ -58,36 +95,81 @@ Consulta también [mejor robot programable para niños](/es/mejor-robot-programa
 
 Los detalles pueden variar según la **revisión** del kit.
 
-| Criterio | mBot (clásico) | mBot2 |
-|--------|-------------------|--------|
-| **MCU** (microcontrolador = « cerebro » del robot) | **ATmega328P** en mCore (16 MHz, compatible **Arduino**) | **ESP32** (CyberPi, dual-core 240 MHz) |
-| **Alimentación** | 4× pilas **AA** (~1 h) o **LiPo** opcional | Batería **Li-ion 2500 mAh** integrada (~5 h) |
-| **Placa** | **mCore** | **CyberPi** (Wi‑Fi, **Python** avanzado) |
-| **Programación** | Bloques **mBlock** | **mBlock** + **Python** |
-| **Bus de sensores** | **RJ25** (puertos 1–4) | **mBuild** (CyberPi) |
-| **Motores** | Dos motores | Motores con **encoders** (movimientos más precisos) |
-| **Sensores habituales** | **Línea**, **ultrasonidos**, **IR** (infrarrojos, mando según kit) | Ultrasonidos, línea, **luz**, **giroscopio** |
-| **Retorno visual / sonido** | LED RGB, **zumbador** | **Pantalla 1,44"**, **altavoz**, **micrófono** |
-| **Conectividad** | A menudo **Bluetooth** (verifica ficha) | **Bluetooth** y **Wi‑Fi** |
-| **Chasis** | Aleación de aluminio | Aleación de aluminio, batería integrada |
-| **Público aconsejado** | Descubrimiento, clubes, **precio controlado** | Secundaria, proyectos largos, **Python** |
+<div class="tableau empile" id="table">
+<table>
+<thead><tr><th scope="col">Criterio</th><th scope="col"><strong>mBot (clásico)</strong></th><th scope="col"><strong>mBot2</strong></th></tr></thead>
+<tbody>
+<tr><td><span class="td-val">Placa</span></td><td data-label="mBot (clásico)"><span class="td-val"><strong>mCore</strong> (compatible Arduino)</span></td><td data-label="mBot2"><span class="td-val"><strong>CyberPi</strong> (Wi‑Fi)</span></td></tr>
+<tr><td><span class="td-val">Programación</span></td><td data-label="mBot (clásico)"><span class="td-val">Bloques <strong>mBlock</strong></span></td><td data-label="mBot2"><span class="td-val"><strong>mBlock</strong> + <strong>Python</strong></span></td></tr>
+<tr><td><span class="td-val">Motores</span></td><td data-label="mBot (clásico)"><span class="td-val">Dos motores DC</span></td><td data-label="mBot2"><span class="td-val"><strong>Encoders</strong></span></td></tr>
+<tr><td><span class="td-val">Conectividad</span></td><td data-label="mBot (clásico)"><span class="td-val">Bluetooth (según pack)</span></td><td data-label="mBot2"><span class="td-val"><strong>Bluetooth y Wi‑Fi</strong></span></td></tr>
+<tr><td><span class="td-val">Ideal para</span></td><td data-label="mBot (clásico)"><span class="td-val">Primer robot, presupuesto</span></td><td data-label="mBot2"><span class="td-val">Secundaria, <strong>Python</strong></span></td></tr>
+</tbody>
+</table>
+</div>
 
 **En resumen**: el **mBot** cubre **descubrimiento y primeros retos**; el **mBot2** añade **proyectos ambiciosos** (precisión, pantalla, sonido) y **Scratch → Python**. Contexto: [CyberPi](/es/makeblock-cyberpi-resumen/) y [mi primer robot mBot](/es/mbot-mi-primer-robot-educativo/).
 
-<div class="merchant-cards-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1.25rem 0;">
-  <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot</a></h3>
-    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Entrada de gama · pilas AA · puertos RJ25.</p>
-    <p style="margin:0 0 0.75rem;font-weight:700;"><a href="https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">89,99 € el 9 de noviembre de 2026 — consulta el precio del día</a></p>
-    <a href="https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank" style="display:inline-block;background:#ff9900;color:#111;font-weight:700;padding:0.55rem 0.9rem;border-radius:8px;text-decoration:none;font-size:0.9rem;">Consultar precio en Amazon</a>
-  </div>
-  <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.es/dp/B0919F9CKS?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2</a></h3>
-    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">CyberPi · Python · batería Li-ion.</p>
-    <p style="margin:0 0 0.75rem;font-weight:700;"><a href="https://www.amazon.es/dp/B0919F9CKS?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">205,68 € el 9 de noviembre de 2026 — consulta el precio del día</a></p>
-    <a href="https://www.amazon.es/dp/B0919F9CKS?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank" style="display:inline-block;background:#ff9900;color:#111;font-weight:700;padding:0.55rem 0.9rem;border-radius:8px;text-decoration:none;font-size:0.9rem;">Consultar precio en Amazon</a>
-  </div>
+
+
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
+<article class="cmp-c">
+<div class="brand"><b>Makeblock</b> · mBot</div>
+<div><h3 class="pname">mBot (klassisch)</h3></div>
+<div class="cmp-body">
+<img src="/images/products/mbot.webp" alt="Makeblock mBot" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat">
+<div><h5><span>¿Para quién?</span></h5><p>Primeras aulas de robótica, presupuesto ajustado, bloques desde unos 8 años.</p></div>
+<div><h5><span>Fortalezas</span></h5><ul class="checks"><li>Camino mBlock / Scratch</li><li>Ecosistema RJ25</li><li>Precio de entrada más bajo</li></ul></div>
+<div><h5><span>Debilidad</span></h5><p>Sin pantalla a color; pilas AA; camino Python limitado.</p></div>
+<div><h5><span>Fallo principal</span></h5><p>Los accesorios RJ25 antiguos <strong>no</strong> encajan en el mBot2.</p></div>
 </div>
+</div>
+<div class="cmp-foot">
+<span class="price"><span><b>Ver en Amazon.es</b><small>en Amazon.es</small></span></span>
+<a class="cta v" href="/go/az-es-3d4cce7de1/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Ver oferta</span></a>
+</div>
+<p class="when rx-affl">enlace de afiliado</p>
+</article>
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · mBot2</div>
+<div><h3 class="pname">mBot2</h3></div>
+<div class="cmp-body">
+<img src="/images/products/mbot2.webp" alt="Makeblock mBot2" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat">
+<div><h5><span>¿Para quién?</span></h5><p>Desde 10 años si buscas Python, Wi‑Fi y proyectos de varios años.</p></div>
+<div><h5><span>Fortalezas</span></h5><ul class="checks"><li>Pantalla CyberPi y Python</li><li>Encoders y giroscopio</li><li>Batería Li-ion USB-C</li></ul></div>
+<div><h5><span>Debilidad</span></h5><p>Precio mayor; solo accesorios mBuild; montaje más exigente.</p></div>
+<div><h5><span>Fallo principal</span></h5><p>Sin compatibilidad RJ25 del mBot clásico sin comprobar adaptadores.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<span class="price"><span><b>Ver en Amazon.es</b><small>en Amazon.es</small></span></span>
+<a class="cta v" href="/go/az-es-995228ebcb/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Ver oferta</span></a>
+</div>
+<p class="when rx-affl">enlace de afiliado</p>
+</article>
+</div></div>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+<div class="rx"><div class="cmp rx-one">
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · mBot2</div>
+<div><span class="pname">mBot2 si quieres varios años de uso</span></div>
+<div class="cmp-body">
+<a href="/go/az-es-995228ebcb/" target="_blank" rel="sponsored nofollow noopener"><img src="/images/products/mbot2.webp" alt="Makeblock mBot2" width="300" height="300" loading="lazy" decoding="async" data-nozoom></a>
+<div class="feat">
+<div><h5><span>Por qué lo elegimos</span></h5><p>Python, pantalla, batería y encoders compensan el salto si el niño usará el kit años. Quédate en el <strong>mBot</strong> si el presupuesto es justo y los bloques bastan.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-es-995228ebcb/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>mBot2 en Amazon.es</span></a>
+</div>
+<p class="when rx-affl">enlace de afiliado</p>
+</article>
+</div></div>
+</section>
 
 ## Accesorios y evolución
 
@@ -135,8 +217,8 @@ En la ESO, cuando importan el texto y Arduino, la [guía robot programable 12 a�
 
 ## Comprar en Amazon.es (afiliados)
 
-- [mBot Makeblock en Amazon.es](https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21)
-- [mBot2 Makeblock en Amazon.es](https://www.amazon.es/dp/B0919F9CKS?tag=roboteducat07-21)
+- [mBot Makeblock en Amazon.es](/go/az-es-3d4cce7de1/
+- [mBot2 Makeblock en Amazon.es](/go/az-es-995228ebcb/
 
 *Enlaces de afiliados — comisión posible en compras elegibles, sin coste extra.*
 
@@ -147,7 +229,7 @@ En la ESO, cuando importan el texto y Arduino, la [guía robot programable 12 a�
 - [Mejor robot programable](/es/mejor-robot-programable-para-ninos/)
 - [Thymio 3 vs mBot2](/es/thymio-3-opinion-precio-vs-mbot2/)
 
-## FAQ
+<h2 id="faq">FAQ</h2>
 
 ### ¿Los accesorios RJ25 v1 valen para el mBot2?
 

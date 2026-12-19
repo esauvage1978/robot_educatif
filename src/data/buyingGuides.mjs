@@ -7,6 +7,10 @@ const fr = {
 		{
 			title: 'Par âge',
 			links: [
+				{ href: '/robots-educatifs-4-7-ans/', label: '4–7 ans', hint: 'Hub STEM' },
+				{ href: '/robots-educatifs-6-9-ans/', label: '6–9 ans', hint: 'Hub STEM' },
+				{ href: '/robots-educatifs-8-12-ans/', label: '8–12 ans', hint: 'Hub STEM' },
+				{ href: '/robots-educatifs-10-14-ans/', label: '10–14 ans', hint: 'Hub STEM' },
 				{ href: '/robot-enfant-4-ans/', label: '4 ans', hint: 'Sans écran' },
 				{ href: '/quel-robot-acheter-enfant-5-ans-guide-achat/', label: '5 ans', hint: 'Premiers robots' },
 				{ href: '/quel-robot-acheter-enfant-6-ans-guide-achat/', label: '6 ans', hint: 'CP' },
@@ -46,6 +50,10 @@ const en = {
 		{
 			title: 'By age',
 			links: [
+				{ href: '/en/educational-robots-ages-4-7/', label: 'Ages 4–7', hint: 'STEM hub' },
+				{ href: '/en/educational-robots-ages-6-9/', label: 'Ages 6–9', hint: 'STEM hub' },
+				{ href: '/en/educational-robots-ages-8-12/', label: 'Ages 8–12', hint: 'STEM hub' },
+				{ href: '/en/educational-robots-ages-10-14/', label: 'Ages 10–14', hint: 'STEM hub' },
 				{ href: '/en/best-robot-for-a-4-year-old/', label: 'Age 4', hint: 'Screen-free' },
 				{ href: '/en/best-robot-for-a-5-year-old/', label: 'Age 5', hint: 'First robots' },
 				{ href: '/en/best-robot-for-a-6-year-old/', label: 'Age 6', hint: 'Arrow robots' },
@@ -88,6 +96,10 @@ const de = {
 		{
 			title: 'Nach Alter',
 			links: [
+				{ href: '/de/bildungsroboter-4-7-jahre/', label: '4–7 Jahre', hint: 'STEM-Hub' },
+				{ href: '/de/bildungsroboter-6-9-jahre/', label: '6–9 Jahre', hint: 'STEM-Hub' },
+				{ href: '/de/bildungsroboter-8-12-jahre/', label: '8–12 Jahre', hint: 'STEM-Hub' },
+				{ href: '/de/bildungsroboter-10-14-jahre/', label: '10–14 Jahre', hint: 'STEM-Hub' },
 				{ href: '/de/lernroboter-4-jahre/', label: '4 Jahre', hint: 'Ohne Bildschirm' },
 				{ href: '/de/lernroboter-5-jahre/', label: '5 Jahre', hint: 'Erste Roboter' },
 				{ href: '/de/lernroboter-6-jahre/', label: '6 Jahre', hint: 'Pfeiltasten' },
@@ -130,6 +142,10 @@ const it = {
 		{
 			title: 'Per età',
 			links: [
+				{ href: '/it/robot-educativi-4-7-anni/', label: '4–7 anni', hint: 'Hub STEM' },
+				{ href: '/it/robot-educativi-6-9-anni/', label: '6–9 anni', hint: 'Hub STEM' },
+				{ href: '/it/robot-educativi-8-12-anni/', label: '8–12 anni', hint: 'Hub STEM' },
+				{ href: '/it/robot-educativi-10-14-anni/', label: '10–14 anni', hint: 'Hub STEM' },
 				{ href: '/it/robot-programmabile-4-anni/', label: '4 anni', hint: 'Senza schermo' },
 				{ href: '/it/robot-programmabile-5-anni/', label: '5 anni', hint: 'Primi robot' },
 				{ href: '/it/robot-programmabile-6-anni/', label: '6 anni', hint: 'Frecce' },
@@ -161,6 +177,10 @@ const es = {
 		{
 			title: 'Por edad',
 			links: [
+				{ href: '/es/robots-educativos-4-7-anos/', label: '4–7 años', hint: 'Hub STEM' },
+				{ href: '/es/robots-educativos-6-9-anos/', label: '6–9 años', hint: 'Hub STEM' },
+				{ href: '/es/robots-educativos-8-12-anos/', label: '8–12 años', hint: 'Hub STEM' },
+				{ href: '/es/robots-educativos-10-14-anos/', label: '10–14 años', hint: 'Hub STEM' },
 				{ href: '/es/robot-programable-4-anos/', label: '4 años', hint: 'Sin pantalla' },
 				{ href: '/es/robot-programable-5-anos/', label: '5 años', hint: 'Primeros robots' },
 				{ href: '/es/robot-programable-6-anos/', label: '6 años', hint: 'Flechas' },

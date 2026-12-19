@@ -1,60 +1,120 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "Best coding robot for a 6-year-old"
-description: "At 6, choose between an arrow remote with no screen, a maze mouse, or a ready-built robot programmed in blocks. A practical buying guide."
-updated: "29 October 2026"
+title: "Best coding robot for a 6-year-old (2026)"
+description: "At six, pick a robot the child can start without reading a manual: arrow keys with no screen, Scratch-style blocks with you nearby, or a simple maze kit. Quick pick: Botley, Codey Rocky or Code & Go."
+updated: "18 December 2026"
+heroImage: "/images/illustrations/robot-enfant-6-ans.webp"
+faqSchema:
+  - question: "Does a 6-year-old need a tablet?"
+    answer: "No for Botley and the Code & Go mouse. Only if you choose Codey Rocky, with short fixed sessions."
+  - question: "Will they still use it next year?"
+    answer: "Arrow robots: often one or two more years. Blocks: several years if screen time is acceptable."
+  - question: "Are batteries included?"
+    answer: "Usually not. Have AA or AAA packs ready before unboxing."
 ---
 
-Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. No price is shown: offers change, and a figure copied from a French shop would not be a checked price in the UK, the US or Canada. Open the link for your shop, then confirm today's price, the exact kit name and delivery.
+Some links are affiliate links. We may earn a commission at no extra cost to you. Prices below come from a dated Amazon check — always confirm today’s price, exact kit name and delivery in your shop.
 
-**At 6, buy a robot the child can start without reading a manual.** In England that is often Year 1; in the US, 1st grade. The real split is whether you want arrows and no screen, or Scratch-style blocks on a tablet with you beside them.
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">The answer in 30 seconds</h2>
+<p><strong>No screen, first robot:</strong> <strong>Botley 2.0</strong>. <strong>Tablet OK, years of use:</strong> <strong>Codey Rocky</strong>. <strong>Siblings, smaller step:</strong> <strong>Code &amp; Go mouse</strong>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/robot-enfant-6-ans.webp" alt="Child programming a floor robot at age six" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
 
-Six is the bridge. At 5, two or three commands with an adult are enough. Around 7 or 8, blocks and simple sensors become realistic. At 6 the child can hold a longer path, notice a wrong turn, and stay with a game for about ten to fifteen minutes. They still need you for batteries, the first connection, and anything that looks like a construction set.
+<section class="gt-points">
+<h2 id="points">What to check at age 6</h2>
+<ul>
+<li><strong>Coding without reading:</strong> Arrows, big icons or a few short words — the child should grasp the sequence, not read the manual for you.</li>
+<li><strong>Screen or not:</strong> Without a display they plan in their head; with a tablet come sensors and sounds, but keep sessions short and fixed.</li>
+<li><strong>Assembly:</strong> Ready to go or under five minutes; a twenty-minute screw build is a weekend with you, not a Christmas-morning toy.</li>
+<li><strong>Room to grow:</strong> Repeats, then simple loops; Scratch-style paths last longer than button-only toys.</li>
+<li><strong>Check the listing:</strong> Batteries in the box, tablet required or not, maker’s minimum age.</li>
+</ul>
+</section>
 
-## What to look for
+## Why age matters here
 
-Already built, or a maze that snaps together in a few minutes. A 15-minute screwdriver build can be a weekend activity with you. It is a poor Christmas-morning toy if you wanted them to play before breakfast.
+At six, many children stick with a task for ten to fifteen minutes when it works. They notice wrong turns and want to press the buttons themselves. Arduino cars, Python and long parts lists belong in older guides — here the win is success on the same day.
 
-Skip Python, Arduino wiring and long parts lists. Those belong in the [10-year guide](/en/best-robot-for-a-10-year-old/) and the [12-year guide](/en/best-robot-for-a-12-year-old/).
+Wer fast 5 ist oder noch kaum liest: [Guide 5](/en/best-robot-for-a-5-year-old/). Wer kurz vor 7 liest und bauen will: [Guide 7](/en/best-robot-for-a-7-year-old/) mit optionalem mBot.
 
-On the listing, check three things: batteries in the box or not, whether a tablet is required, and the maker's age.
+## Three robots compared
 
-## Three robots that fit
+<article class="product-box">
+<div class="product-badge">Learning Resources</div>
+<h3 class="product-title">Botley 2.0</h3>
+<p class="product-desc">Arrow remote, obstacles, line follow — no screen.</p>
+<div class="product-stage"><a href="/go/az-gb-22af2d7032/"><img src="/images/products/botley-2.webp" alt="Botley 2.0" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>No tablet</li><li>Ready to play</li><li>Logic and sequences</li></ul>
+<div class="cons"><h4>Main drawback</h4><ul><li>Check box contents; batteries often extra.</li></ul></div>
+<div class="product-price">
+<span class="product-price-value">85.97 £</span>
+<span class="product-price-kicker">Amazon</span>
+<span class="product-price-date">Checked on 18/12/2026 06:25</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-gb-22af2d7032/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a><a class="cta amazon" href="/go/az-us-32d7a25440/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a><a class="cta amazon" href="/go/az-ca-bb07f85854/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
+</article>
 
-| Robot | How the child programs it | Screen | Who it suits |
-|---|---|---|---|
-| Learning Resources Botley 2.0 | Arrow remote, then go | No | Mazes, obstacles, black-line following |
-| Makeblock Codey Rocky | Blocks in mBlock, later Python | Tablet or computer | Likes a tablet, and you want a robot that lasts past 8 |
-| Learning Resources Code & Go Robot Mouse | Buttons on the mouse, maze plates | No | A first robot, several children, a smaller step |
+<article class="product-box">
+<div class="product-badge">Makeblock</div>
+<h3 class="product-title">Codey Rocky</h3>
+<p class="product-desc">Scratch-like blocks, later Python — no screws.</p>
+<div class="product-stage"><a href="/go/az-gb-0d9298762a/"><img src="/images/products/codey-rocky.webp" alt="Codey Rocky" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Light and sound sensors</li><li>Years of use</li><li>mBlock app</li></ul>
+<div class="cons"><h4>Main drawback</h4><ul><li>First Bluetooth pairing needs an adult.</li></ul></div>
+<div class="product-price">
+<span class="product-price-value">115 £</span>
+<span class="product-price-kicker">Amazon</span>
+<span class="product-price-date">Checked on 18/12/2026 06:25</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-gb-0d9298762a/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a><a class="cta amazon" href="/go/az-us-fa58a49c77/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a><a class="cta amazon" href="/go/az-ca-e50f04cb77/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
+</article>
 
-**Botley 2.0** is the choice when the child has never coded and you want the tablet away. They enter arrows, press go, and watch. Current sets add obstacle detection and line following. Kit contents vary by box, so read the listing rather than an older review. Batteries are often not included. [Search on Amazon.com](https://www.amazon.com/dp/B083T5G5ZK?tag=roboteducatif-20).
+<article class="product-box">
+<div class="product-badge">Learning Resources</div>
+<h3 class="product-title">Code & Go Robot Mouse</h3>
+<p class="product-desc">Buttons on the back, modular maze plates.</p>
+<div class="product-stage"><a href="/go/az-gb-ba59fceb98/"><img src="/images/products/code-and-go-souris.webp" alt="Code & Go" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<ul class="pros"><li>Easiest start</li><li>Good for siblings</li><li>No screen</li></ul>
+<div class="cons"><h4>Main drawback</h4><ul><li>Less depth than Botley — outgrown sooner.</li></ul></div>
+<div class="product-price">
+<span class="product-price-value">55.1 £</span>
+<span class="product-price-kicker">Amazon</span>
+<span class="product-price-date">Checked on 18/12/2026 06:25</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-gb-ba59fceb98/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a><a class="cta amazon" href="/go/az-us-d393969fa1/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a><a class="cta amazon" href="/go/az-ca-2b68e245c7/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
+</article>
 
-**Codey Rocky** is ready to run. mBlock uses blocks close to Scratch, and the same robot can later touch Python, which is why it still makes sense at 10 or 12. You need a tablet or a computer, and the first pairing is an adult job. [Makeblock](/en/makeblock-brand/) · [mBot vs Codey Rocky](/en/mbot-vs-codey-rocky/) · [Amazon.com](https://www.amazon.com/dp/B07CGH8NZ7?tag=roboteducatif-20) · [Amazon.com](https://www.amazon.com/dp/B07CGH8NZ7?tag=roboteducatif-20) · [Amazon.ca](https://www.amazon.ca/dp/B07CGH8NZ7?tag=roboteducat03-20).
+## Comparison table at a glance
 
-**Code & Go Robot Mouse** uses buttons on its back and maze plates. The maker sells it from about age 4. The challenges run out sooner than with Botley. It is a good shared toy, not the robot you expect them to program at 10. [Amazon.com](https://www.amazon.com/dp/B01A5YMCH4?tag=roboteducatif-20) · [Amazon.com](https://www.amazon.com/dp/B01A5YMCH4?tag=roboteducatif-20) · [Amazon.ca](https://www.amazon.ca/dp/B01A5YMCH4?tag=roboteducat03-20).
+<div class="tableau empile"><table>
+<thead><tr><th scope="col">Modell</th><th scope="col">Alter</th><th scope="col">Bildschirm / Code</th><th scope="col">Stärke</th><th scope="col">Shop</th></tr></thead>
+<tbody>
+<tr><td>Botley 2.0</td><td>5–7</td><td>Nein / Pfeile</td><td>Labyrinthe ohne Tablet</td><td><a href="/go/az-gb-22af2d7032/" rel="sponsored nofollow">/go/</a></td></tr>
+<tr><td>Codey Rocky</td><td>6–12</td><td>Tablet / Blöcke → Python</td><td>Lange Nutzung</td><td><a href="/go/az-gb-0d9298762a/" rel="sponsored nofollow">/go/</a></td></tr>
+<tr><td>Code &amp; Go</td><td>4–7</td><td>Nein / Tasten</td><td>Gemeinsam spielen</td><td><a href="/go/az-gb-ba59fceb98/" rel="sponsored nofollow">/go/</a></td></tr>
+</tbody>
+</table></div>
 
-## A simple decision
+## Common buying mistakes
 
-No coding yet, no screen: Botley. They like tablets and you want one robot for several years: Codey Rocky. Several children and a lighter toy: the mouse. If they are nearly 7 and read short instructions, also read the [7-year guide](/en/best-robot-for-a-7-year-old/): an mBot, built with you in about 15 to 20 minutes, becomes reasonable.
-
-## Mistakes
-
-Buying an Arduino car because it looks serious. At 6 the wiring replaces the first success.
-
-Assuming batteries are in the box.
-
-Copying a euro price from another page of this site. Use the shop for your country.
+A “serious” Arduino kit looks grown-up but swaps the first win for wiring chaos at six. Do not copy a euro price from another country — open the shop you will order from. Assume batteries are not in the box.
 
 ## What comes next
 
-The step before is the [5-year guide](/en/best-robot-for-a-5-year-old/). The step after is [7](/en/best-robot-for-a-7-year-old/). When you install mBlock: [mBlock 5 on Windows](/en/install-mblock-5-windows/). The [overview](/en/best-programmable-robot-for-kids/) compares the robots used later.
+[Makeblock](makeblock) · mBlock einrichten: [/en/makeblock-brand/](mblock). Der Überblick aller Altersguides bleibt auf der Startseite der Kategorie.
 
-## Questions parents ask
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p><strong>Our pick:</strong> No screen and first logic → Botley. Screen OK and one robot through primary school → Codey Rocky. Shared play between siblings → Code &amp; Go. Buy the starter that runs the same afternoon.</p>
+</section>
 
-### Does a 6-year-old need a tablet?
+<section class="gt-faq">
+<h2 id="gt-faq-title">Questions parents ask</h2>
+<details class="gt-fold gt-fold--faq"><summary>Does a 6-year-old need a tablet?</summary><p>No for Botley and the Code & Go mouse. Only if you choose Codey Rocky, with short fixed sessions.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Will they still use it next year?</summary><p>Arrow robots: often one or two more years. Blocks: several years if screen time is acceptable.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Are batteries included?</summary><p>Usually not. Have AA or AAA packs ready before unboxing.</p></details>
+</section>
 
-No. Botley and the Code & Go mouse work with buttons. A tablet only matters if you choose Codey Rocky.
-
-### Will they still use it next year?
-
-An arrow robot usually offers one or two more years of new paths. A block robot such as Codey Rocky can continue if you accept the screen.

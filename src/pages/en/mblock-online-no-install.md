@@ -1,13 +1,14 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "mBlock online (ide.mblock.cc): program without installing"
-description: "Program an mBot online at ide.mblock.cc with no install: Chrome or Edge, USB or Bluetooth via mLink, and save your .mblock file locally. A free 2026 guide."
+title: "mBlock online free: open ide.mblock.cc (no install, browser)"
+description: "Direct access to ide.mblock.cc: program Scratch blocks and Python in Chrome or Edge, free with no download. Official link, USB mBot connection, save .mblock locally."
 updated: "4 December 2026"
 ---
 
 Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. Check today’s price on the shop page — we do not invent prices.
 
 <div class="callout-quick" style="border:2px solid #2563eb;border-radius:12px;padding:1rem 1.25rem;margin:0.75rem 0 1.5rem;background:#eff6ff;color:#1e293b;">
+<p style="margin:0 0 0.75rem;"><a href="https://ide.mblock.cc/" rel="noopener noreferrer" target="_blank" style="display:inline-block;font-weight:700;font-size:1.08rem;padding:0.55rem 1.1rem;border-radius:10px;background:#1d4ed8;color:#fff;text-decoration:none;">Open ide.mblock.cc (official mBlock online)</a></p>
 <p style="margin:0 0 0.5rem;font-weight:700;font-size:1.05rem;">Direct access to mBlock online (free, no account required)</p>
 <ul style="margin:0 0 0.75rem;padding-left:1.2rem;">
   <li><strong>Official web editor:</strong> <a href="https://ide.mblock.cc/" rel="noopener noreferrer" target="_blank" style="font-weight:700;color:#1d4ed8;">Open ide.mblock.cc in your browser</a> (prefer <strong>Google Chrome</strong> or <strong>Microsoft Edge</strong>).</li>

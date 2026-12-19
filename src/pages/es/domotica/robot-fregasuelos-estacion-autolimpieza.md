@@ -2,10 +2,18 @@
 layout: ../../../layouts/EsPost.astro
 title: "Robot fregasuelos y estación de autolimpieza: mopas y bases comparadas"
 description: "Mopa arrastrada, vibrante, rotativa o rodillo; estación de vaciado, lavado y secado. Tablas, mantenimiento y enlaces domótica HA."
+heroImage: "/images/illustrations/robot-aspirateur-moins-de-200-euros.webp"
 updated: "4 de noviembre de 2026"
 ---
 
-<nav class="breadcrumb" aria-label="Miga de pan"><a href="/es/">Inicio</a> · <a href="/es/domotica/">Domótica</a> · Robots fregasuelos</nav>
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">La respuesta en 30 segundos</h2>
+<p><strong>Elija mopa rotativa con elevación en alfombras y estación con lavado si frega a diario.</strong> Hub: <a href="/es/domotica/">domótica</a>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/robot-aspirateur-moins-de-200-euros.webp" alt="Robot aspirador" width="1200" height="800" loading="lazy" decoding="async" /></figure>
+</section>
+
 
 > **Respuesta directa** — Un robot **fregasuelos** no es un solo producto: la **mopa arrastrada** sirve para mantenimiento ligero; las **discos rotativos** o el **rodillo** limpian manchas secas; la **estación** vacía el polvo, enjuaga la mopa y a veces seca. Para muchos hogares con suelo duro y alguna alfombra, busque **mopa rotativa con elevación automática** y base con **lavado + secado**. Hub: [domótica](/es/domotica/) · [por dónde empezar](/es/domotica/como-empezar/) · [guía completa](/es/domotica/empezar-domotica-guia-completa/) · robots en HA: [aspirador compatible Home Assistant](/es/domotica/robot-aspirador-home-assistant/) · presupuesto: [robots &lt; 200 €](/es/domotica/robot-aspirador-menos-200-euros/).
 
@@ -139,6 +147,12 @@ Comparativa de navegación (LiDAR vs cámara): [LiDAR, cámara o giroscopio](/es
 </div>
 
 La estación reduce trabajo pero no lo elimina. Comprueba **consumibles en España** y SAV. **Home Assistant** (**HA** — automatización local) puede seguir desgaste si la integración lo permite: [robots compatibles con HA](/es/domotica/robot-aspirador-home-assistant/).
+
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Conclusión</h2>
+<p>Para suelos duros con poca alfombra, priorice disco rotativo y estación con lavado; revise integración HA antes de comprar.</p>
+</section>
 
 ## FAQ
 

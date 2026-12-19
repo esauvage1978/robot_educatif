@@ -2,6 +2,7 @@
 layout: ../../../layouts/EnPost.astro
 title: "Home Assistant Green vs Raspberry Pi 5: which to choose (2026)"
 description: "Home Assistant Green or a Raspberry Pi 5 for your smart home hub? Official specs side by side, what's in the box, what you must add, and who each one suits."
+heroImage: "/images/products/home-assistant-green.webp"
 updated: "17 November 2026"
 schemaUpdated: "2026-11-17"
 faqSchema:
@@ -14,7 +15,32 @@ faqSchema:
 ---
 
 <p><em>Last updated 17 November 2026.</em></p>
-<p><strong>Where to buy (partner links):</strong> <a href="/go/az-us-7004ee669b/" rel="sponsored nofollow noopener">Home Assistant Green on Amazon</a> · <a href="/go/az-us-19d260b107/" rel="sponsored nofollow noopener">Raspberry Pi 5 4 GB on Amazon</a>.</p>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>Choose <strong>Home Assistant Green</strong> for plug-and-play Home Assistant (case, eMMC, PSU in the box). Choose <strong>Raspberry Pi 5</strong> if you want more CPU/RAM, <strong>NVMe</strong> or GPIO — and accept flashing the OS plus cooling and power extras. Both still need a <strong>Zigbee USB coordinator</strong>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/home-assistant-green.webp" alt="Home Assistant Green hub" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points-to-check">What to check before you buy</h2>
+<div class="gt-points__grid">
+<div class="gt-point">
+<h3>Camera load</h3>
+<p>Heavy <strong>camera</strong> or ML add-ons favour Pi 5 <strong>8 GB</strong> — Green stays fine for dozens of Zigbee devices.</p>
+</div>
+<div class="gt-point">
+<h3>Zigbee dongle</h3>
+<p>Budget a coordinator on a USB extension — see <a href="/en/smart-home/best-zigbee-dongle-home-assistant/">best Zigbee dongle</a>.</p>
+</div>
+<div class="gt-point">
+<h3>Plug type</h3>
+<p>Green ships a universal PSU; Pi 5 needs the <strong>official 27 W supply</strong> with your local plug.</p>
+</div>
+</div>
+</section>
 
 Both run **Home Assistant OS** and both make an excellent local smart home hub. The difference is **set-up time versus flexibility**. Specs below come from the official pages: [Home Assistant Green](https://www.home-assistant.io/green/) and [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) (checked 21 October 2026). We have not benchmarked them ourselves.
 
@@ -109,22 +135,77 @@ Not sure which Pi 5 memory size? Read [Raspberry Pi 5: which RAM to buy](/en/ras
 
 Neither device has Zigbee built in. Plug in a USB coordinator on a short extension cable to reduce interference: see [the best Zigbee dongle for Home Assistant](/en/smart-home/best-zigbee-dongle-home-assistant/).
 
-**Verdict:** Green for zero-hassle; Pi 5 for power and flexibility.
-
-![Home Assistant Green smart home hub in its enclosure](/images/products/home-assistant-green.webp)
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
+<article class="cmp-c v">
+<div class="brand"><b>Nabu Casa</b> · Home Assistant Green</div>
+<div><h3 class="pname">Home Assistant Green</h3></div>
+<div class="cmp-body">
+<img src="/images/products/home-assistant-green.webp" alt="Home Assistant Green" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat">
+<div><h5><span>For who?</span></h5><p>First hub with official support and fanless silence.</p></div>
+<div><h5><span>Strengths</span></h5><ul class="checks"><li>Complete in the box</li><li>32 GB eMMC</li><li>Plug and open UI</li></ul></div>
+<div><h5><span>Downside</span></h5><p>No Wi-Fi on board; fixed 4 GB RAM.</p></div>
+<div><h5><span>Main flaw</span></h5><p>Less headroom than Pi 5 8 GB for heavy add-ons.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-us-7004ee669b/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See Green on Amazon.com</span></a>
+</div>
+<p class="when rx-affl">Affiliate link</p>
+</article>
+<article class="cmp-c">
+<div class="brand"><b>Raspberry Pi</b> · Pi 5</div>
+<div><h3 class="pname">Raspberry Pi 5 (8 GB)</h3></div>
+<div class="cmp-body">
+<img src="/images/products/raspberry-pi-5-8gb.webp" alt="Raspberry Pi 5 8GB board" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat">
+<div><h5><span>For who?</span></h5><p>Tinkerers who want NVMe, GPIO and upgradeable RAM.</p></div>
+<div><h5><span>Strengths</span></h5><ul class="checks"><li>Faster CPU</li><li>USB 3 ports</li><li>Reuse for other projects</li></ul></div>
+<div><h5><span>Downside</span></h5><p>Board-only — PSU, case, cooler, storage extra.</p></div>
+<div><h5><span>Main flaw</span></h5><p>More ways to misconfigure storage or thermals without a checklist.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-us-38fbd0ce47/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See Pi 5 8 GB on Amazon.com</span></a>
+</div>
+<p class="when rx-affl">Affiliate link</p>
+</article>
+</div></div>
 
 ## Where to buy
 
-- <a href="https://www.amazon.com/dp/B0CXVKSG19?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Home Assistant Green — Amazon.com</a>
-- <a href="https://www.amazon.com/dp/B0CK3L9WD3?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Raspberry Pi 5 4GB — Amazon.com</a> · see [which Pi 5 RAM to buy](/en/raspberry-pi-5-which-ram/)
+- <a href="/go/az-us-7004ee669b/" rel="sponsored nofollow noopener" target="_blank">Home Assistant Green — Amazon.com</a>
+- <a href="/go/az-us-38fbd0ce47/" rel="sponsored nofollow noopener" target="_blank">Raspberry Pi 5 8 GB — Amazon.com</a> · see [which Pi 5 RAM to buy](/en/raspberry-pi-5-which-ram/)
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<div class="rx"><div class="cmp rx-one">
+<article class="cmp-c v">
+<div class="brand"><b>Nabu Casa</b> · Home Assistant Green</div>
+<div><span class="pname">Green for most first hubs</span></div>
+<div class="cmp-body">
+<a href="/go/az-us-7004ee669b/" target="_blank" rel="sponsored nofollow noopener"><img src="/images/products/home-assistant-green.webp" alt="Home Assistant Green" width="300" height="300" loading="lazy" decoding="async" data-nozoom></a>
+<div class="feat">
+<div><h5><span>Why we pick it</span></h5><p><strong>Green</strong> wins when you want Home Assistant running tonight. Pick <strong>Pi 5 8 GB</strong> when cameras, NVMe or GPIO are already part of the plan.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-us-7004ee669b/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See Green on Amazon.com</span></a>
+</div>
+<p class="when rx-affl">Affiliate link</p>
+</article>
+</div></div>
+</section>
 
-**Green or Pi 5 if I am new to Home Assistant?**  
-Green — one cable and you are in the UI. Pi 5 rewards you later if you want NVMe, GPIO or more RAM.
+<h2 id="faq">FAQ</h2>
 
-**Can I move my setup when I rent?**  
-Both are small boxes that unplug from the router; see [smart home for renters without drilling](/en/smart-home/smart-home-renters-no-drilling/).
+### Green or Pi 5 if I am new to Home Assistant?
+
+**Green** — one cable and you are in the UI. **Pi 5** later if you want NVMe, GPIO or more RAM.
+
+### Can I move my setup when I rent?
+
+Both unplug from the router; see [smart home for renters](/en/smart-home/smart-home-renters-no-drilling/).
 
 *Amazon Associates — commission possible on eligible purchases.*
 

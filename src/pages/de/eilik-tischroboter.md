@@ -2,8 +2,17 @@
 layout: ../../layouts/DePost.astro
 title: "Eilik: ein Tischroboter, kein Programmierkasten"
 description: "Wofür ein Desktop-Roboter wie Eilik in einer Stunde taugt: Berührung, Reaktionen, kurze Stationen. Er ersetzt keinen programmierbaren Roboter."
+heroImage: "/images/illustrations/robot-educatif-eilik-compagnon.webp"
 updated: "12. November 2026"
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">The answer in 30 seconds</h2>
+<p><strong>Eilik</strong> is a <strong>desktop companion</strong> for touch reactions and short workshops — not a programmable robotics kit.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/robot-educatif-eilik-compagnon.webp" alt="" width="1200" height="800" loading="lazy" decoding="async" /></figure>
+</section>
 
 **Eilik** gehört zu den kleinen Tischbegleitern: er reagiert auf Berührung, zeigt Animationen auf einem kleinen Bildschirm und bietet kurze Spiele oder „Stimmungen“. Diese Seite sagt, wofür das gut ist. Es ist kein Robotik-Baukasten und kein Programmierkurs.
 
@@ -40,3 +49,15 @@ Offenes Programmieren, einen Parcours, den die Schüler entwerfen, oder ein Halb
 **Reicht er für den Code-Unterricht?** Nicht als einziges Werkzeug. Er kann der Grund sein anzufangen.
 
 **Unterschied zu einem Schulroboter?** Eilik legt das Gewicht auf eine Figur und fertige Reaktionen. Ein Unterrichtsroboter legt es darauf, das Verhalten selbst zu schreiben. Beides kann im selben Jahr stehen. Es ist nicht dieselbe Aufgabe.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>See the guides linked above for your next step.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Is Eilik a coding robot?</summary><p>No — it is a desktop companion for short reactive sessions.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>What age?</summary><p>Roughly 8–14 as a conversation starter, not a full-year coding course.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Computer required?</summary><p>Often not for play; programming projects use a computer elsewhere.</p></details>
+</section>

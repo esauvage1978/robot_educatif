@@ -5,19 +5,50 @@ pubDate: 2026-10-20T00:00:00Z
 category: "home-assistant"
 products: ["sonoff-zbdongle-e"]
 priority: 7
+faqSchema:
+  - question: "Peut-on utiliser ZHA et Zigbee2MQTT en même temps ?"
+    answer: "Pas sur la même clé USB : un seul coordinateur par réseau Zigbee."
+  - question: "Faut-il un serveur MQTT pour ZHA ?"
+    answer: "Non. Seul Zigbee2MQTT exige Mosquitto ou équivalent."
+  - question: "Quelle clé Zigbee pour débuter ?"
+    answer: "SONOFF ZBDongle-E ou Home Assistant Connect ZBT-2 : compatibles ZHA et Zigbee2MQTT selon la doc."
 ---
 
 import ProductBox from '../../components/ProductBox.astro';
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p><strong>ZHA</strong> : intégration incluse dans Home Assistant, sans MQTT, idéale pour démarrer vite. <strong>Zigbee2MQTT</strong> : app à part, messages MQTT, catalogue d’appareils détaillé et capteurs réutilisables hors HA. <strong>Un seul des deux</strong> par clé USB — jamais les deux en même temps sur le même coordinateur.</p>
+</div><div class="ans-i"><img src="/images/products/sonoff-zbdongle-e.webp" alt="Clé Zigbee SONOFF ZBDongle-E" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant de choisir</h2>
+<p class="gt-section-intro">ZHA ou Zigbee2MQTT : trois décisions à prendre avant d’appairer la dizaine de capteurs.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Simplicité</h3><p class="gt-point__text">Famille, 5–20 appareils courants → ZHA en quelques clics.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">MQTT</h3><p class="gt-point__text">Zigbee2MQTT exige Mosquitto et une app de plus à maintenir.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Migration</h3><p class="gt-point__text">Changer de stack implique souvent de réappairer — choisissez avant la masse de capteurs.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Clé Zigbee compatible des deux stacks</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>SONOFF</b></div>
+<div><h3 class="pname">ZBDongle-E</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-06647672a3/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/sonoff-zbdongle-e.webp" alt="SONOFF ZBDongle-E" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>ZHA et Zigbee2MQTT (Ember)</li><li>Antenne externe</li><li>Prix contenu</li></ul><p><strong>−</strong></p><ul><li>Rallonge USB recommandée</li></ul><p><strong>Principal défaut :</strong> Sans rallonge, les interférences USB du Pi peuvent faire tomber le maillage.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>Prix sur fiche</b></span><span class="when">Relevé octobre 2026</span><a class="cta v" href="/go/az-fr-06647672a3/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a> </div>
+</article></div></div>
+</section>
+
 Vous avez branché une **clé Zigbee** sur votre Raspberry Pi ou votre Home Assistant Green, et Home Assistant vous propose deux chemins : **ZHA** ou **Zigbee2MQTT**. Les deux font la même chose sur le fond (parler à vos capteurs, prises et ampoules Zigbee), mais pas de la même façon. Ce guide explique les différences en s'appuyant sur les documentations officielles des deux projets, puis donne la marche à suivre pour installer l'un ou l'autre.
 
 *Méthode : ce comparatif est rédigé à partir de la [documentation de l'intégration ZHA](https://www.home-assistant.io/integrations/zha/) et de la [documentation de Zigbee2MQTT](https://www.zigbee2mqtt.io/guide/getting-started/), consultées en octobre 2026. Nous n'avons pas mesuré de performances sur un banc de test : vous ne trouverez donc ici aucun chiffre de vitesse ou de portée inventé.*
-
-## La réponse courte
-
-- **Vous débutez et voulez que ça marche vite ?** Prenez **ZHA**. C'est une intégration livrée avec Home Assistant : pas de logiciel à ajouter, pas de serveur MQTT, tout se règle dans l'interface habituelle.
-- **Vous aimez bricoler, avez des appareils exotiques ou voulez réutiliser vos capteurs ailleurs que dans Home Assistant ?** Prenez **Zigbee2MQTT**. Il tourne à côté de Home Assistant, publie tout sur un serveur MQTT et offre sa propre interface web, très détaillée.
-- **Dans tous les cas : un seul des deux à la fois sur une même clé.** Un réseau Zigbee n'a qu'un seul coordinateur, et la clé ne peut être utilisée que par un seul logiciel.
 
 ## Comment ça marche, en deux phrases
 
@@ -209,22 +240,32 @@ Sur une installation Home Assistant en conteneur sous Debian ou Ubuntu, le servi
 - **Maker ou ado bricoleur** qui veut aussi lire ses capteurs depuis un script Python, comme dans nos [tutoriels capteurs sur Raspberry Pi](/domotique/raspberry-pi-capteur-ouverture-porte-notification/) : **Zigbee2MQTT**. Les messages MQTT sont exactement ce que ces scripts savent déjà lire et écrire.
 - **Vous avez un appareil précis en tête** : cherchez son modèle dans la liste des appareils pris en charge de Zigbee2MQTT et dans la base de compatibilité de ZHA **avant** de choisir.
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Prenez ZHA pour une maison familiale et une vingtaine de capteurs courants. Passez à Zigbee2MQTT si vous voulez MQTT, Node-RED ou un catalogue d’appareils exotiques avant achat. Dans les deux cas : une clé sur rallonge USB et une sauvegarde HA avant de changer de stack.</p>
+</section>
 
-**Peut-on utiliser ZHA et Zigbee2MQTT en même temps ?**
-Pas sur la même clé. Il faudrait deux clés, donc deux réseaux Zigbee séparés, ce qui complique l'installation sans réel intérêt pour une maison.
-
-**Zigbee2MQTT est-il plus « pro » que ZHA ?**
-Il est plus détaillé et plus ouvert, mais pas forcément meilleur pour vous. ZHA est l'intégration mise en avant par Home Assistant et convient très bien à une maison familiale.
-
-**Faut-il un serveur MQTT pour ZHA ?**
-Non. Seul Zigbee2MQTT en a besoin.
-
-**Ma clé est une ancienne Conbee II : ça marche ?**
-Elle est prise en charge par ZHA (protocole deCONZ) et par Zigbee2MQTT (pilote `deconz`), mais Zigbee2MQTT recommande en priorité les clés Texas Instruments et Silicon Labs.
-
-**Un Raspberry Pi 3 suffit-il ?**
-Pour Zigbee2MQTT, les développeurs conseillent au moins un Raspberry Pi 4. Pour choisir le matériel de Home Assistant, voyez notre [comparatif Home Assistant Green ou Raspberry Pi 5](/domotique/home-assistant-green-vs-raspberry-pi-5/).
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">ZHA et Zigbee2MQTT en même temps ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Pas sur la même clé. Deux clés = deux réseaux Zigbee séparés, rarement utile à la maison.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Faut-il MQTT pour ZHA ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Non. Mosquitto n’est requis que pour Zigbee2MQTT.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">ConBee II : compatible ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Oui via deCONZ sur ZHA et Zigbee2MQTT ; les clés Silicon Labs ou TI sont toutefois recommandées aujourd’hui.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Raspberry Pi 3 pour Zigbee2MQTT ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Les développeurs conseillent au minimum un Pi 4. Voir Home Assistant Green vs Pi 5 sur ce site.</p></div>
+</details>
+</div>
+</section>
 
 ## Pour aller plus loin
 

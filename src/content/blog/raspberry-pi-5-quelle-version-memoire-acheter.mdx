@@ -1,10 +1,17 @@
 ---
 title: "Raspberry Pi 5 : 4 Go, 8 Go ou 16 Go, lequel choisir en 2026 ?"
-description: "Raspberry Pi 5 en 4 Go, 8 Go ou 16 Go : quelle quantité de RAM pour Home Assistant, robotique, bureautique ou IA ? Tableau récapitulatif, usages et kits pour bien démarrer."
+description: "Raspberry Pi 5 en 4, 8 ou 16 Go : arbre de décision pour robotique, Home Assistant ou bureau Linux — refroidissement et alimentation 27 W indispensables."
 pubDate: "2026-03-30"
-updatedDate: "2026-10-13"
+updatedDate: "2026-12-19"
 heroImage: "../../assets/blog-heroes/hero-raspberry.webp"
 amazonPreset: raspberry
+faqSchema:
+  - question: "4 Go ou 8 Go pour un premier Raspberry Pi 5 en 2026 ?"
+    answer: "4 Go suffit pour Raspberry Pi OS, l’apprentissage Python, la robotique et un Home Assistant modeste. Choisissez 8 Go si vous empilez des conteneurs Docker, compilez souvent ou gardez beaucoup d’onglets ouverts."
+  - question: "Un ventilateur est-il obligatoire sur le Pi 5 ?"
+    answer: "Pour des sessions de plus de quelques minutes sous charge, oui : le Pi 5 monte vite en température et ralentit sans refroidissement actif."
+  - question: "Peut-on augmenter la RAM du Raspberry Pi 5 plus tard ?"
+    answer: "Non, la mémoire est soudée. Achetez 4 ou 8 Go à la commande ; le 16 Go n’a de sens que si vous savez déjà saturer 8 Go."
 categories:
   - "Raspberry Pi"
   - "Linux"
@@ -23,6 +30,27 @@ relatedLinks:
 
 
 import ProductBox from '../../components/ProductBox.astro';
+import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
+
+<AffiliateDisclosure variant="compact" />
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p>Pour un <strong>premier Pi 5</strong> à la maison, à l’école ou en <strong>robotique Python</strong>, choisissez en général <strong>4 Go</strong>. Passez à <strong>8 Go</strong> si vous empilez <strong>Docker</strong>, compilez souvent ou voulez un bureau Linux très chargé. Le <strong>16 Go</strong> seulement si vous mesurez le besoin. Prévoyez toujours un <strong>refroidissement actif</strong> et une alimentation <strong>5 V / 5 A (27 W)</strong>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/raspberry-pi-5-4gb.webp" alt="Carte Raspberry Pi 5 vue de dessus, ports USB et HDMI visibles." width="1200" height="900" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier</h2>
+<p class="gt-section-intro">Avant de cliquer sur « acheter », trois détails techniques comptent autant que le nombre de gigaoctets.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">🧠</span><h3 class="gt-point__title">Quantité de RAM</h3><p class="gt-point__text"><strong>4 Go</strong> : polyvalent. <strong>8 Go</strong> : multi-conteneurs et compilation. <strong>16 Go</strong> : rare sur une carte seule — uniquement si vous saturez réellement 8 Go.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">🌡️</span><h3 class="gt-point__title">Refroidissement</h3><p class="gt-point__text">Le Pi 5 chauffe vite. Un dissipateur actif officiel (ou équivalent sérieux) évite le ralentissement dès la deuxième séance de travail.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">🔌</span><h3 class="gt-point__title">Alimentation</h3><p class="gt-point__text">USB-C <strong>5 V / 5 A</strong> recommandé. Un chargeur de téléphone faible déclenche des alertes et limite le courant USB.</p></div>
+</div>
+</section>
 
 **En bref :**
 
@@ -52,18 +80,40 @@ Voir les prix du moment : Raspberry Pi 5 4 Go, 8 Go, 16 Go et les kits Raspberry
 
 <ProductBox
   productId="raspberry-pi-5-4gb"
-  name="Raspberry Pi 5 (4GB)"
+  name="Raspberry Pi 5 (4 Go)"
   asin="B0CK3L9WD3"
   ages="12+ ans"
   languages={['Python', 'C++', 'JavaScript']}
   pros={[
-    'Processeur ARM Cortex-A76 2.4GHz',
-    'Performance 2-3× supérieure au Pi 4',
+    'Processeur ARM Cortex-A76 2,4 GHz',
+    'Performance 2–3× supérieure au Pi 4',
     'Double sortie 4K',
-    'Idéal pour projets avancés'
+    'Choix de référence robotique et Home Assistant modeste'
+  ]}
+  cons={[
+    'Défaut principal à connaître : carte seule — alim 27 W, refroidisseur et microSD à budgétiser à part'
   ]}
   badge="Recommandé"
   position={1}
+/>
+
+<ProductBox
+  productId="raspberry-pi-5-8gb"
+  name="Raspberry Pi 5 (8 Go)"
+  asin="B0CK2FCG1K"
+  ages="12+ ans"
+  languages={['Python', 'Docker', 'Linux']}
+  pros={[
+    'Marge pour plusieurs conteneurs',
+    'Bureau Linux confortable',
+    'Vision par ordinateur modérée'
+  ]}
+  cons={[
+    'Surcoût net par rapport au 4 Go',
+    'Même obligation de refroidissement et d’alim 5 A'
+  ]}
+  badge="Bureau et Docker"
+  position={2}
 />
 
 
@@ -139,11 +189,40 @@ Vous flashez **Raspberry Pi OS** avec **Imager** comme pour les générations pr
 
 ## Liens Amazon (affiliation)
 
-- [Raspberry Pi 5, 4 Go](https://www.amazon.fr/dp/B0CK3L9WD3?tag=manuso06-21), 140,82 € le 9 novembre 2026
-- [Raspberry Pi 5, 8 Go](https://www.amazon.fr/dp/B0CK2FCG1K?tag=manuso06-21), 209,09 € le même jour
+Vérifiez la capacité mémoire sur la fiche avant achat :
+
+- <a href="/go/az-fr-03bbe7f3f8/" rel="sponsored nofollow noopener">Raspberry Pi 5 4 Go</a> — 140,82 € le 9 novembre 2026
+- <a href="/go/az-fr-7dc730fd5d/" rel="sponsored nofollow noopener">Raspberry Pi 5 8 Go</a> — 209,09 € le même jour
 - Alimentation 27 W : [page officielle](https://www.raspberrypi.com/products/27w-power-supply/). Le refroidisseur est décrit sur [la page du Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/). Ces deux accessoires n'ont pas de fiche dans le relevé Amazon.fr du 9 novembre 2026.
 
 *Partenaire Amazon — commission possible sur achats éligibles.*
+
+<section aria-labelledby="gsc-intent-conclusion-title" class="gsc-intent-conclusion">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<ProductBox
+  productId="raspberry-pi-5-4gb"
+  name="Raspberry Pi 5 (4 Go)"
+  asin="B0CK3L9WD3"
+  ages="12+ ans"
+  languages={['Python', 'Linux']}
+  description="La variante que nous conseillons pour la majorité des foyers, écoles et projets robotique en 2026."
+  pros={[
+    'Assez de RAM pour Raspberry Pi OS et Python',
+    'Bon rapport utilité / prix au relevé du 9 nov. 2026'
+  ]}
+  cons={[
+    'Défaut principal : prévoir refroidisseur actif et alimentation 27 W en plus de la carte'
+  ]}
+  badge="Choix par défaut"
+/>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">FAQ : questions fréquentes</h2>
+<details class="gt-fold gt-fold--faq"><summary><h3 class="gt-fold__label" id="faq-4-ou-8">4 Go ou 8 Go pour débuter ?</h3><span aria-hidden="true" class="gt-fold__chev"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="m6 9 6 6 6-6"></path></svg></span></summary><div class="gt-fold__answer"><p>Choisissez <strong>4 Go</strong> pour un premier Pi dédié à l’apprentissage, aux capteurs ou à un Home Assistant léger. Prenez <strong>8 Go</strong> si plusieurs services tournent en parallèle ou si le bureau reste ouvert avec beaucoup d’onglets.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><h3 class="gt-fold__label" id="faq-ventilateur">Le ventilateur est-il vraiment nécessaire ?</h3><span aria-hidden="true" class="gt-fold__chev"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="m6 9 6 6 6-6"></path></svg></span></summary><div class="gt-fold__answer"><p>Pour une courte démo, un script de capteur peut suffire avec un simple dissipateur. Dès que vous compilez, servez un bureau ou laissez Home Assistant tourner des heures, le <strong>refroidissement actif</strong> devient quasi obligatoire.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><h3 class="gt-fold__label" id="faq-robot-ou-pi">Robot éducatif ou Raspberry Pi 5 ?</h3><span aria-hidden="true" class="gt-fold__chev"><svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="m6 9 6 6 6-6"></path></svg></span></summary><div class="gt-fold__answer"><p>Le Pi 5 est un mini-ordinateur à configurer ; un kit robot (mBot, etc.) est prêt à programmer plus vite. Notre guide <a href="/raspberry-pi-ou-kit-robot-ado-guide/">Raspberry Pi ou kit robot pour ado</a> aide à trancher selon l’âge et le temps adulte disponible.</p></div></details>
+</section>
 
 ---
 

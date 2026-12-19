@@ -1,10 +1,19 @@
 ---
 title: "Home Assistant, Jeedom, Homey ou box du commerce : quel cerveau pour sa domotique ?"
-description: "Home Assistant, Jeedom, Homey Pro, Google Home, Alexa ou Apple Maison : fonctionnement local ou cloud, protocoles pris en charge, difficulté et profil conseillé. Tableau comparatif pour débuter."
+description: "Home Assistant, Jeedom, Homey Pro, Google Home, Alexa ou Apple Maison : local ou cloud, protocoles, difficulté et profil conseillé. Tableau comparatif pour bien choisir sa centrale domotique."
 pubDate: 2026-10-23T00:00:00Z
 category: "debuter"
 priority: 4
+heroImage: "/images/models/home-assistant-green.webp"
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-reponse-en-30-secondes">La réponse en 30 secondes</h2>
+<p>Pour une maison <strong>locale et ouverte</strong>, nous recommandons <strong>Home Assistant</strong> (Green ou Raspberry Pi 5). <strong>Homey Pro</strong> convient si vous refusez toute configuration. <strong>Jeedom</strong> plaît à ceux qui veulent des plugins en français. Les assistants vocaux suffisent pour quelques lampes, mais limitent les automatisations avancées.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/models/home-assistant-green.webp" alt="Boîtier Home Assistant Green pour domotique locale" width="960" height="540" /></figure>
+</section>
 
 Une maison connectée a besoin d'un **cerveau** : le logiciel ou le boîtier qui reçoit les informations des capteurs et déclenche les automatisations. Le choix conditionne tout le reste : les protocoles utilisables, le fonctionnement sans Internet, la difficulté au quotidien. Voici les principales options, d'après leurs documentations officielles ([Home Assistant](https://www.home-assistant.io/installation/), [Jeedom](https://doc.jeedom.com/fr_FR/), [Homey Pro](https://homey.app/fr-fr/homey-pro/)).
 
@@ -86,3 +95,34 @@ Les assistants vocaux gèrent très bien quelques prises, ampoules et thermostat
 4. **Je préfère une communauté et des plugins en français** : Jeedom.
 
 Pour la suite, notre guide [Débuter en domotique](/domotique/debuter-domotique-par-ou-commencer/) propose un premier équipement, et [Domotique en location](/domotique/domotique-location-sans-travaux/) liste ce qu'on peut installer sans percer.
+
+## Erreurs fréquentes avant d'acheter
+
+Acheter des ampoules Wi-Fi cloud avant d'avoir choisi la centrale oblige souvent à créer plusieurs comptes fabricants. Mélanger Zigbee sans clé USB compatible avec la stack retenue (ZHA ou Zigbee2MQTT) bloque des capteurs neufs dans un tiroir. Enfin, compter sur une box opérateur « connectée » comme seul cerveau limite les scénarios quand Internet tombe — d'où l'intérêt d'une solution locale pour les automatisations vitales (éclairage, chauffage d'appoint surveillé).
+
+## Changer plus tard : est-ce possible ?
+
+Passer de Google Home à Home Assistant ne migre pas magiquement les appareils propriétaires : il faut parfois les ré-appairer sur Zigbee local ou acheter des modèles compatibles. Homey peut coexister en phase de transition : certaines installations gardent Homey pour le RF 433 MHz et HA pour le reste. Jeedom et HA peuvent synchroniser des états via MQTT si vous acceptez de maintenir deux serveurs — rare pour un premier appartement.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p><strong>Home Assistant sur Green ou Pi 5</strong> reste notre choix pour apprendre et garder la maîtrise des données. Homey Pro mérite l'examen si le temps de configuration est nul. Les assistants vocaux restent une brique vocale, pas le cœur d'une installation ambitieuse.</p>
+</section>
+
+## Questions fréquentes
+
+### Home Assistant est-il vraiment gratuit ?
+
+Le logiciel oui. Vous payez le matériel (Green, Pi, clé Zigbee) et éventuellement l'abonnement Nabu Casa pour l'accès distant simplifié — jamais obligatoire en local.
+
+### Jeedom ou Home Assistant pour un francophone ?
+
+Les deux ont des communautés actives. Jeedom pousse les plugins ; HA pousse les intégrations intégrées et YAML/assist. Lisez le tableau si vous hésitez sur le modèle économique des plugins payants.
+
+### Homey Pro sans Internet ?
+
+Les automatisations sur appareils locaux continuent ; les services cloud (certaines voix, mises à jour applicatives) peuvent être perturbés.
+
+### Puis-je commencer avec Alexa puis passer à HA ?
+
+Oui, en ajoutant HA et en exposant progressivement les entités à la voix — beaucoup de foyers gardent l'enceinte comme télécommande seulement.

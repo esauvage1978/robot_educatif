@@ -1,0 +1,98 @@
+---
+import { PROTOCOL_ROWS, PROTOCOL_UI, copyLang } from '../data/smartHomeProtocolHub.mjs';
+
+interface Props {
+	lang: string;
+}
+
+const { lang } = Astro.props;
+const copy = copyLang(lang);
+const ui = PROTOCOL_UI[copy] ?? PROTOCOL_UI.en;
+
+function cell(row, key) {
+	return row.cells[key][copy] ?? row.cells[key].en;
+}
+---
+
+<div class="phm" data-phm="">
+	<div class="phm-filters">
+		<label>
+			{ui.filterNeed}
+			<select data-phm-need="">
+				<option value="all">{ui.all}</option>
+				{Object.entries(ui.filters).map(([k, label]) => (
+					<option value={k}>{label}</option>
+				))}
+			</select>
+		</label>
+	</div>
+	<div class="phm-table-wrap">
+		<table class="phm-table tableau empile">
+			<thead>
+				<tr>
+					<th scope="col">{ui.filterNeed}</th>
+					<th scope="col">{ui.colLocal}</th>
+					<th scope="col">{ui.colMesh}</th>
+					<th scope="col">{ui.colBattery}</th>
+					<th scope="col">{ui.colMax}</th>
+					<th scope="col">{ui.colBridge}</th>
+				</tr>
+			</thead>
+			<tbody>
+				{PROTOCOL_ROWS.map((row) => (
+					<tr data-phm-row="" data-needs={row.filters.join(' ')}>
+						<td data-label={ui.filterNeed}>
+							<strong>{ui.proto[row.id]}</strong>
+						</td>
+						<td data-label={ui.colLocal}>{cell(row, 'local')}</td>
+						<td data-label={ui.colMesh}>{cell(row, 'mesh')}</td>
+						<td data-label={ui.colBattery}>{cell(row, 'battery')}</td>
+						<td data-label={ui.colMax}>{cell(row, 'max')}</td>
+						<td data-label={ui.colBridge}>{cell(row, 'bridge')}</td>
+					</tr>
+				))}
+			</tbody>
+		</table>
+	</div>
+</div>
+<style>
+	.phm-filters {
+		margin: 1rem 0;
+	}
+	.phm-filters label {
+		display: flex;
+		flex-direction: column;
+		gap: 0.35rem;
+		font-weight: 600;
+		font-size: 0.9rem;
+	}
+	.phm-filters select {
+		padding: 0.45rem 0.65rem;
+		border-radius: 8px;
+		border: 1px solid var(--surface-border);
+		min-width: 220px;
+	}
+	.phm-table-wrap {
+		overflow-x: auto;
+	}
+	.phm-table tr[data-phm-hidden='true'] {
+		display: none;
+	}
+</style>
+<script>
+	function initPhm(root) {
+		const sel = root.querySelector('[data-phm-need]');
+		const rows = root.querySelectorAll('[data-phm-row]');
+		function apply() {
+			const need = sel?.value || 'all';
+			rows.forEach((row) => {
+				const needs = row.getAttribute('data-needs') || '';
+				const hide = need !== 'all' && !needs.split(/\s+/).includes(need);
+				row.setAttribute('data-phm-hidden', hide ? 'true' : 'false');
+			});
+		}
+		sel?.addEventListener('change', apply);
+		apply();
+	}
+	document.querySelectorAll('[data-phm]').forEach(initPhm);
+</script>

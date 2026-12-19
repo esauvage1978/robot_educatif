@@ -2,6 +2,7 @@
  * Gabarit d'article RRI-17 (opt-in) — seuls les pilotes listés utilisent les composants src/components/article/.
  */
 import { DOMOTIQUE_SLUGS } from './domotiqueI18n.mjs';
+import { ALL_STEM_HUB_PATHS } from '../data/stemAgeHubs/paths.mjs';
 
 /** Slugs FR canoniques des articles pilotes passe 3. */
 export const ARTICLE_REFONTE_FR_SLUGS = new Set([
@@ -79,6 +80,8 @@ const REFONTE_PATHS = new Set([
 export function isArticleRefonte({ slug, pathname, frontmatter } = {}) {
 	if (frontmatter?.articleTheme === 'refonte') return true;
 	const norm = normalizePath(pathname || '');
+	const normSlash = norm === '/' ? norm : `${norm}/`;
+	if (ALL_STEM_HUB_PATHS.has(normSlash)) return true;
 	if (REFONTE_PATHS.has(norm)) return true;
 	if (slug && ARTICLE_REFONTE_FR_SLUGS.has(slug)) return true;
 	const tail = slug || slugFromPagePath(pathname || '');
