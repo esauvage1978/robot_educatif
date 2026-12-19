@@ -1,5 +1,6 @@
 import { TROUBLE_ENTRIES } from './smartHomeTroubleshooting.mjs';
 import { FORUM_ERROR_ENTRIES } from './forumErrorEntries.mjs';
+import { ESSENTIAL_ERROR_ENTRIES } from './essentialErrorEntries.mjs';
 
 /** @typedef {{ slug: string, category_slug: string, brand_slug: string, product_slug: string|null, applicable_products?: string[], error_code: string, difficulty: number, time: string, cost: string, tools: Record<string,string>, ecosystem: string[], title: Record<string,string>, symptoms: Record<string,string>, fix: Record<string,string>, caution?: Record<string,string>, savNote?: Record<string,string> }} CatalogErrorEntry */
 
@@ -128,6 +129,50 @@ export const BRANDS = [
 		support_email: null,
 		support_phone: null,
 		affiliate_default_url: 'https://www.nabucasa.com',
+	},
+	{
+		slug: 'esphome',
+		name: 'ESPHome',
+		is_affiliate_partner: 0,
+		priority_rank: 25,
+		official_site_url: 'https://esphome.io',
+		support_url: 'https://esphome.io/guides/getting_started.html',
+		support_email: null,
+		support_phone: null,
+		affiliate_default_url: null,
+	},
+	{
+		slug: 'tuya',
+		name: 'Tuya / Smart Life',
+		is_affiliate_partner: 0,
+		priority_rank: 35,
+		official_site_url: 'https://www.tuya.com',
+		support_url: 'https://developer.tuya.com',
+		support_email: null,
+		support_phone: null,
+		affiliate_default_url: null,
+	},
+	{
+		slug: 'heatzy',
+		name: 'Heatzy',
+		is_affiliate_partner: 0,
+		priority_rank: 42,
+		official_site_url: 'https://heatzy.com',
+		support_url: 'https://heatzy.com',
+		support_email: null,
+		support_phone: null,
+		affiliate_default_url: null,
+	},
+	{
+		slug: 'roborock',
+		name: 'Roborock / Dreame',
+		is_affiliate_partner: 0,
+		priority_rank: 45,
+		official_site_url: 'https://www.roborock.com',
+		support_url: 'https://support.roborock.com',
+		support_email: null,
+		support_phone: null,
+		affiliate_default_url: null,
 	},
 	{
 		slug: 'arduino',
@@ -337,36 +382,44 @@ const TOOLS_FR_EN = {
 
 const COST_FR_EN = {
 	'0 €': 'No extra parts cost',
+	'0–8 €': 'about $0–10',
 	'0–12 €': 'about $0–15',
 	'0–15 €': 'about $0–20',
 	'0–25 €': 'about $0–30',
+	'0–40 €': 'about $0–45',
 	'0–25 € (prise routeur)': 'about $0–30 (mains-powered Zigbee plug)',
 	'0–5 €': 'about $0–8',
 };
 
 const COST_FR_EURO = {
 	'0 €': 'Keine Zusatzkosten',
+	'0–8 €': 'ca. 0–10 €',
 	'0–12 €': 'ca. 0–15 €',
 	'0–15 €': 'ca. 0–20 €',
 	'0–25 €': 'ca. 0–30 €',
+	'0–40 €': 'ca. 0–45 €',
 	'0–25 € (prise routeur)': 'ca. 0–30 € (Zigbee-Steckdose als Router)',
 	'0–5 €': 'ca. 0–8 €',
 };
 
 const COST_FR_EURO_IT = {
 	'0 €': 'Nessun costo extra',
+	'0–8 €': 'circa 0–10 €',
 	'0–12 €': 'circa 0–15 €',
 	'0–15 €': 'circa 0–20 €',
 	'0–25 €': 'circa 0–30 €',
+	'0–40 €': 'circa 0–45 €',
 	'0–25 € (prise routeur)': 'circa 0–30 € (presa Zigbee)',
 	'0–5 €': 'circa 0–8 €',
 };
 
 const COST_FR_EURO_ES = {
 	'0 €': 'Sin coste extra',
+	'0–8 €': 'unos 0–10 €',
 	'0–12 €': 'unos 0–15 €',
 	'0–15 €': 'unos 0–20 €',
 	'0–25 €': 'unos 0–30 €',
+	'0–40 €': 'unos 0–45 €',
 	'0–25 € (prise routeur)': 'unos 0–30 € (enchufe Zigbee)',
 	'0–5 €': 'unos 0–8 €',
 };
@@ -388,10 +441,18 @@ const ERROR_CODE_FR_EN = {
 export function pickLocalized(value, lang) {
 	if (value == null) return '';
 	if (typeof value === 'object') {
-		const v = value[lang] ?? value.en ?? value.fr;
+		const v =
+			value[lang] ??
+			(lang === 'uk' || lang === 'ca' ? value.en : undefined) ??
+			value.nl ??
+			value.en ??
+			value.fr;
 		return v ?? '';
 	}
 	if (lang === 'fr') return String(value);
+	if (lang === 'uk' || lang === 'ca' || lang === 'nl') {
+		return ERROR_CODE_FR_EN[value] ?? TOOLS_FR_EN[value] ?? COST_FR_EN[value] ?? String(value);
+	}
 	if (lang === 'en') {
 		return ERROR_CODE_FR_EN[value] ?? TOOLS_FR_EN[value] ?? COST_FR_EN[value] ?? String(value);
 	}
@@ -409,7 +470,7 @@ export function pickLocalized(value, lang) {
 
 const toolI18n = (fr) => {
 	const en = TOOLS_FR_EN[fr] ?? fr;
-	return { fr, en, de: en, it: en, es: en };
+	return { fr, en, de: en, it: en, es: en, nl: en };
 };
 
 const costI18n = (fr) => ({
@@ -420,7 +481,7 @@ const costI18n = (fr) => ({
 	es: COST_FR_EURO_ES[fr] ?? COST_FR_EN[fr] ?? fr,
 });
 
-function errorCodeForLang(code, lang) {
+export function errorCodeForLang(code, lang) {
 	if (lang === 'fr') return code;
 	return ERROR_CODE_FR_EN[code] ?? code;
 }
@@ -820,8 +881,33 @@ export function getAllCatalogEntries() {
 /** Toutes les fiches pour rendu Astro + API fallback */
 export function buildCatalogErrors() {
 	const fromTrouble = TROUBLE_ENTRIES.map(troubleEntryToCatalog);
-	const extras = [...MBLOCK_ERROR_ENTRIES, ...EXTRA_DOMOTIC_ERRORS, ...FORUM_ERROR_ENTRIES].map(normalizeExtra);
+	const extras = [
+		...MBLOCK_ERROR_ENTRIES,
+		...EXTRA_DOMOTIC_ERRORS,
+		...FORUM_ERROR_ENTRIES,
+		...ESSENTIAL_ERROR_ENTRIES,
+	].map(normalizeExtra);
 	return [...fromTrouble, ...extras];
+}
+
+/** Paires hreflang pour chaque fiche code erreur (8 langues + UK/CA dérivés). */
+export function buildErrorCatalogLangPairs() {
+	const langs = {
+		fr: (slug) => `/domotique/code-erreur/${slug}/`,
+		en: (slug) => `/en/smart-home/error/${slug}/`,
+		de: (slug) => `/de/smart-home/error/${slug}/`,
+		it: (slug) => `/it/domotica/error/${slug}/`,
+		es: (slug) => `/es/domotica/error/${slug}/`,
+		nl: (slug) => `/nl/smart-home/error/${slug}/`,
+	};
+	return buildCatalogErrors().map((entry) => {
+		const pair = { fr: langs.fr(entry.slug), en: langs.en(entry.slug) };
+		pair.de = langs.de(entry.slug);
+		pair.it = langs.it(entry.slug);
+		pair.es = langs.es(entry.slug);
+		pair.nl = langs.nl(entry.slug);
+		return pair;
+	});
 }
 
 /** Entrées pour TroubleshootingCatalog.astro (compatibilité affichage) */
@@ -912,7 +998,7 @@ export const ERROR_PAGE_LOCALES = {
 		homeHref: '/de/',
 		hubHref: '/de/smart-home/',
 		hubLabel: 'Smart Home',
-		errorHubHref: '/de/smart-home/fehlercodes-zigbee-home-assistant-shelly/',
+		errorHubHref: '/de/smart-home/fehlercodes-stoerungen-zigbee-home-assistant-shelly/',
 		errorHubLabel: 'Fehlercodes',
 		articlePrefix: '/de/smart-home/error/',
 		homeName: 'Startseite',
@@ -987,9 +1073,63 @@ export const ERROR_PAGE_LOCALES = {
 			progHub: 'Hub programmazione',
 		},
 	},
+	uk: {
+		lang: 'uk',
+		layoutLang: 'en',
+		homeHref: '/uk/',
+		hubHref: '/uk/smart-home/',
+		hubLabel: 'Smart home',
+		errorHubHref: '/uk/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/',
+		errorHubLabel: 'Error codes',
+		articlePrefix: '/uk/smart-home/error/',
+		homeName: 'Home',
+		ui: {
+			answer30: 'The answer in 30 seconds',
+			causes: 'Common causes',
+			steps: 'Step-by-step troubleshooting',
+			prevention: 'Prevention and long-term stability',
+			conclusionTitle: 'Bottom line',
+			faqTitle: 'Frequently asked questions',
+			readAlso: 'Read also',
+			related: 'Other error codes',
+			firstTry: 'First thing to try',
+			metaUpdated: 'Updated',
+			hubCross: 'Error codes hub',
+			dongleGuide: 'Best Zigbee USB sticks for Home Assistant',
+			beginnerGuide: 'Smart home beginner guide',
+			progHub: 'Programming hub (robots)',
+		},
+	},
+	ca: {
+		lang: 'ca',
+		layoutLang: 'en',
+		homeHref: '/ca/',
+		hubHref: '/ca/smart-home/',
+		hubLabel: 'Smart home',
+		errorHubHref: '/ca/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/',
+		errorHubLabel: 'Error codes',
+		articlePrefix: '/ca/smart-home/error/',
+		homeName: 'Home',
+		ui: {
+			answer30: 'The answer in 30 seconds',
+			causes: 'Common causes',
+			steps: 'Step-by-step troubleshooting',
+			prevention: 'Prevention and long-term stability',
+			conclusionTitle: 'Bottom line',
+			faqTitle: 'Frequently asked questions',
+			readAlso: 'Read also',
+			related: 'Other error codes',
+			firstTry: 'First thing to try',
+			metaUpdated: 'Updated',
+			hubCross: 'Error codes hub',
+			dongleGuide: 'Best Zigbee USB sticks for Home Assistant',
+			beginnerGuide: 'Smart home beginner guide',
+			progHub: 'Programming hub (robots)',
+		},
+	},
 	nl: {
 		lang: 'nl',
-		layoutLang: 'en',
+		layoutLang: 'nl',
 		homeHref: '/nl/',
 		hubHref: '/nl/smart-home/',
 		hubLabel: 'Smart home',
