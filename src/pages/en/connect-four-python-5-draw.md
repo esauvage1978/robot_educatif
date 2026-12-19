@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "Connect Four in Python, chapter 5: a draw"
 description: "End a Connect Four game on a win or on a full board, and test the win before the draw."
-updated: "11 November 2026"
+updated: "19 December 2026"
 faqSchema:
   - question: "Prerequisites?"
     answer: "Python 3.10+ and the linked earlier lessons on this site."
@@ -165,16 +165,9 @@ if __name__ == "__main__":
 <h2 id="gt-points-title" class="gt-h2">Key takeaways</h2>
 <p class="gt-section-intro">Three checkpoints for this lesson.</p>
 <div class="gt-points__grid">
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Check order</h3><p class="gt-point__text">Win test before full-board test — the last token can win.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">42 cases</h3><p class="gt-point__text">Un plateau plein sans quatre alignés = nul.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Messages FR</h3><p class="gt-point__text">Le fichier téléchargeable garde les textes français ; la logique reste la même.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Check order</h3><p class="gt-point__text">Win test before full-board test — the last token can win.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">42 cells</h3><p class="gt-point__text">A full 6×7 board with no line of four is a draw.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">French prompts</h3><p class="gt-point__text">The download keeps French strings; the win/draw order rule is the same.</p></div>
 </div>
 </section>
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Chapter done</strong> when the script runs cleanly — open the next link in the series.</p></div></article></div></section>
-<section class="gt-faq" aria-labelledby="gt-faq-title">
-<h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
-<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Prerequisites?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Python 3.10+ and the linked earlier lessons on this site.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">How long?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Allow 30–45 minutes to read and run the chapter script.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">What is next?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Follow the next-chapter link at the bottom — order matters.</p></div></details></div></section>
-
-
-
 ## Download
 
 **[puissance4_chapitre_05.py](/downloads/puissance4/puissance4_chapitre_05.py)**
@@ -182,4 +175,9 @@ if __name__ == "__main__":
 ## Next
 
 [Chapter 6 — the full game and a random opponent](/en/connect-four-python-6-full-game/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Run until a win stops the loop and a filled board prints one draw message — then open <a href="/en/connect-four-python-6-full-game/">chapter 6</a>.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
+<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Prerequisites?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Chapters 1–4 (grid, gravity, turns, four-in-a-row detection).</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">How long?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>About 30–45 minutes to read, test a win, and force a draw.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">What is next?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><a href="/en/connect-four-python-6-full-game/">Chapter 6</a> adds a menu and a random opponent.</p></div></details></div></section>
 

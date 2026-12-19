@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "Educational robots around $200: 2026 guide"
 description: "Amazon.com, 10 November 2026, 6:14 a.m.: mBot Ranger around $150, mBot2 around $140, Codey Rocky $125. Ozobot, Ultimate and Ohbot had no price in that reading."
-updated: "10 November 2026"
+updated: "19 December 2026"
 faqSchema:
   - question: "Which of these robots were around $200 on Amazon.com?"
     answer: "None of the three priced robots sat in the middle of that band. At 6:14 a.m. the mBot Ranger (ASIN B07KG4JHBH) was around $150, the mBot2 (B0919F9CKS) was around $140 and Codey Rocky (B07CGH8NZ7) was $125. On 6 November the same listings were around $210, around $185 and around $165."
@@ -22,31 +22,11 @@ faqSchema:
 <section class="gt-points">
 <h2 id="gt-points-title">Check before you buy</h2>
 <ul>
-<li><strong>Today's price</strong> — promotions move robots out of the title band overnight</li>
-<li><strong>Age</strong> — match motor skills and screen time.</li>
-<li><strong>Software</strong> — mBlock blocks vs Python on mBot2.</li>
+<li><strong>Title vs listing:</strong> “around $200” means confirm the ASIN — November 2026 put Ranger ~$150, mBot2 ~$140.</li>
+<li><strong>Build time:</strong> Ranger is a 1–2 h first build; mBot2 ships assembled.</li>
+<li><strong>Path:</strong> Ranger → Arduino C; mBot2 → Python on CyberPi.</li>
 </ul>
 </section>
-
-<div class="rx"><div class="cmp"><article class="cmp-c v">
-<div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot</h3></div>
-<div class="cmp-body"><a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a></div>
-<div class="cmp-foot"><span class="price"><b>~$95</b></span><span class="when">Checked on 19 December 2026</span><a class="cta v" href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener" target="_blank">Amazon.com</a></div>
-</article>
-<article class="cmp-c v">
-<div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot2</h3></div>
-<div class="cmp-body"><a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot2.webp" alt="mBot2" width="600" height="600" loading="lazy" decoding="async" /></a></div>
-<div class="cmp-foot"><span class="price"><b>~$140–190</b></span><span class="when">Checked on 19 December 2026</span><a class="cta v" href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener" target="_blank">Amazon.com</a></div>
-</article></div></div>
-
-<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusion</h2><p>Always open Amazon for <strong>today's price</strong> before checkout. See <a href="/en/mbot-vs-mbot2/">mBot vs mBot2</a> if torn between chassis.</p></section>
-<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
-<details class="gt-fold gt-fold--faq"><summary>Do prices move?</summary><p>Yes — we date each snapshot; affiliate /go/ links open the live listing.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>mBot or mBot2?</summary><p>mBot to start; mBot2 for Python and CyberPi screen.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>mBot Ranger?</summary><p><a href="/go/az-us-106cc10313/">Ranger on Amazon.com</a> — checked 19 December 2026.</p></details>
-</section>
-
-
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
@@ -72,7 +52,7 @@ The kind of learning changes the right box. A playful kit has to succeed quickly
 
 ![Makeblock mBot Ranger, a 3-in-1 educational robot](/images/blog/robots-educatif-200-euros-2026/makeblock-mbot-ranger.jpg)
 
-The mBot Ranger (ASIN B07KG4JHBH) is **around $150** on Amazon.com.m. On 6 November the same listing was around $210. It is no longer in the middle of the "around $200" band. [Check today's price on Amazon.](https://www.amazon.com/dp/B07KG4JHBH?tag=roboteducatif-20)
+The mBot Ranger (ASIN B07KG4JHBH) was **around $150** on Amazon.com on 10 November 2026. On 6 November the same listing was around $210. It is no longer in the middle of the "around $200" band. [Check today's price on Amazon.](https://www.amazon.com/dp/B07KG4JHBH?tag=roboteducatif-20)
 
 Makeblock aims it at a child of about 8 to 14. A realistic start is closer to 8 or 9, with an adult for the first build, the batteries or the battery pack depending on the version, mBlock or the app, and Bluetooth.
 
@@ -126,3 +106,10 @@ No Ohbot price is in the reading. Check the price. The Amazon button formerly sh
 From 6 to 8, the Ozobot Evo is the gentlest way in if today's price stays reasonable: you start on the table, not in a screw manual. From 8 to 12, with a little help at the start, the Ranger is around $150 on 10 November 2026. That is no longer a price close to $200. A teen who is already comfortable building will aim at the Ultimate only after seeing its price, or will stay with the Ranger. A talking head, the Ohbot, answers an interest in voice and reactions, not the wish for a race down the hall. Other landmarks, outside this band, are in [which robot to choose in 2026](/en/best-educational-robot-2026/) and in the [2026 overview](/en/best-programmable-robot-for-kids/).
 
 If you buy only one robot around $200, and the child is at least 8, the Ranger is the compromise whose price is verified. If the child is younger, or if a build stops them, look first at today's Ozobot Evo price before you conclude.
+
+<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusion</h2><p>Re-check Amazon before gift day — November 2026 prices sat **below** the “around $200” headline. Default comparison: <a href="/go/az-us-106cc10313/">Ranger</a> vs <a href="/go/az-us-aa0fb23b7b/">mBot2</a> in <a href="/en/mbot-vs-mbot2/">mBot vs mBot2</a>.</p></section>
+<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Which robot was near $200?</summary><p>On 10 Nov 2026 none of the three priced kits did; Ranger was ~$150.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>mBot or mBot2 here?</summary><p>mBot if blocks-only under ~$100 matters; mBot2 for CyberPi screen and Python.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Higher band?</summary><p>See <a href="/en/educational-robot-200-500-guide/">$200–500</a> when listings actually land there.</p></details>
+</section>

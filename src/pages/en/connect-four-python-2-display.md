@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "Connect Four in Python, chapter 2: display and gravity"
 description: "Connect Four in Python (2/6): print the board with . X O, apply gravity and jouer_colonne — script puissance4_chapitre_02.py to download."
-updated: "11 November 2026"
+updated: "19 December 2026"
 faqSchema:
   - question: "Token on top row?"
     answer: "Loop order wrong — scan from bottom row upward."
@@ -111,5 +111,4 @@ if __name__ == "__main__":
 [Chapter 3 — read a column and take turns](/en/connect-four-python-3-turns/). [Chapter 1](/en/python-connect-four-1-grid-setup/).
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Run puissance4_chapitre_02.py and stack three tokens in column 4 before chapter 3.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Token on top row?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Loop order wrong — scan from bottom row upward.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">French messages?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Same script as the French tutorial — intentional.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Download?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>puissance4_chapitre_02.py under /downloads/puissance4/.</p></div></details></div></section>
-<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
 

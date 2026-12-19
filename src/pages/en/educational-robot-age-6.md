@@ -40,36 +40,9 @@ Some links on this page are affiliate links. Prices checked **19 December 2026**
 <div class="cmp-foot"><span class="price"><b>≈ $55–69</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-us-4236525763/">Amazon.com</a></div></article>
 </div></div></section>
 
-## Christmas 2026 shortlist: educational robots for age 6
+**At 6, the best robot is one the child can program alone in under ten minutes, without reading well.** In U.S. first grade, reading is just starting, the “do it myself” impulse is strong, and patience is still short. Too simple bores them in a week; too technical sits in the cupboard. Aim between the two.
 
-### Best screen-free (ages 5–7): Learning Resources Botley 2.0 (46-piece kit)
-
-Immediate programming with an arrow remote, obstacle detection, and black-line following, with no tablet.
-
-**around $110 euros on Amazon.com.**
-
-<a href="https://www.amazon.com/dp/B083T5G5ZK?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a>
-
-
-
-### Grows into Scratch (ages 6–12): Makeblock Codey Rocky
-
-An expressive robot that arrives assembled, with an LED matrix, color and sound sensors, and a USB battery. You program it in mBlock blocks, then in Python.
-
-**Indicative range: about 139–159 euros (check today's price).**
-
-<a href="https://www.amazon.com/dp/B07CGH8NZ7?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a>
-
-
-
-### Small logic budget (ages 4–7): Learning Resources Code & Go (Colby the robot mouse)
-
-A modular board game with a maze, tunnels, challenge cards, and direct programming from colored buttons on the mouse's back.
-
-**Indicative range: about 55–69 euros (check today's price).**
-
-<a href="https://www.amazon.com/dp/B01A5YMCH4?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a>
-**At 6, the best robot is the one the child can program alone in under ten minutes, without reading well.** In France this is CP, the first year of elementary school: reading is just starting, the wish to “do it myself” surges, and patience is still short. A robot that is too simple bores them in a week. A robot that is too technical ends up in the cupboard. This guide helps you aim between the two.
+Quick picks (checked 19 Dec 2026): **Botley 2.0** screen-free — <a href="/go/az-us-03f801e971/">Amazon.com</a> (~$110). **Codey Rocky** for mBlock blocks → Python — <a href="/go/az-us-33100d4517/">Amazon.com</a> (~$165). **Code &amp; Go** floor maze on a budget — <a href="/go/az-us-4236525763/">Amazon.com</a> (~$55–69).
 
 ## What changes between 5 and 7
 
@@ -123,9 +96,9 @@ You program Botley with an **arrow remote**: the child enters a sequence of move
 - Line following and obstacle detection for going further
 - Progressive challenges, from short paths to long sequences
 
-<a href="https://www.amazon.com/dp/B083T5G5ZK?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a>
+<a href="/go/az-us-03f801e971/" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon.com</a>
 
-**Good to know**: there are several Botley 2.0 boxes. The one we keep (46 pieces) includes the robot, the remote, removable arms, coding cards, and path accessories. A fuller version adds game boards, for about 40 euros more. Batteries are not included: plan rechargeable cells.
+**Good to know:** several Botley 2.0 bundles exist. The **46-piece** kit includes the robot, remote, arms, coding cards and path tiles. Larger sets add game boards (~$40 more). Batteries are not always included — plan rechargeable AA cells.
 
 ### 2. Makeblock Codey Rocky: moving on to Scratch blocks
 
@@ -138,7 +111,7 @@ Codey Rocky is a small robot that arrives assembled, with an **LED screen**, col
 - Programmable with mBlock, then in Python later
 - USB rechargeable battery
 
-<a href="https://www.amazon.com/dp/B07CGH8NZ7?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a>
+<a href="/go/az-us-33100d4517/" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon.com</a>
 
 ### 3. Code & Go, the robot mouse (Learning Resources): the smart small budget
 
@@ -151,7 +124,7 @@ Colby, the robot mouse, is programmed with **the buttons on its back**. The acti
 - Challenge cards sorted by difficulty
 - Plays well with two or three children
 
-<a href="https://www.amazon.com/dp/B01A5YMCH4?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a>
+<a href="/go/az-us-4236525763/" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon.com</a>
 
 ## Which robot fits your child?
 

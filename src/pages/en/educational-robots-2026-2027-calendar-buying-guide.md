@@ -44,7 +44,7 @@ Some links are affiliate links. We may earn a commission at no extra cost to you
 <tbody>
 <tr>
 <td data-label="Product"><span class="td-val"><strong>Makeblock mBot2</strong></span></td>
-<td data-label="Indicative price (Oct 2026)"><span class="td-val" data-amazon-price="1">around £130</span></td>
+<td data-label="Indicative price (Oct 2026)"><span class="td-val" data-amazon-price="1">~$140–190</span></td>
 <td data-label="Amazon"><span class="td-val"><a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener" target="_blank">Check price →</a> <span class="product-price-date">Checked on 19/12/2026</span></span></td>
 </tr><tr>
 <td data-label="Product"><span class="td-val"><strong>Makeblock mBot2 Rover</strong></span></td>
@@ -53,7 +53,7 @@ Some links are affiliate links. We may earn a commission at no extra cost to you
 </tr><tr>
 <td data-label="Product"><span class="td-val"><strong>Makeblock mBot Ranger</strong></span></td>
 <td data-label="Indicative price (Oct 2026)"><span class="td-val">~$159–$189</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.com/dp/B07KG4JHBH?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check price →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-us-106cc10313/" rel="sponsored nofollow noopener" target="_blank">Check price →</a></span></td>
 </tr><tr>
 <td data-label="Product"><span class="td-val"><strong>Sphero BOLT / Mini</strong></span></td>
 <td data-label="Indicative price (Oct 2026)"><span class="td-val">~$49–$149</span></td>
@@ -76,9 +76,6 @@ Some links are affiliate links. We may earn a commission at no extra cost to you
 
 
 This page tracks **educational robot launches** from **October 2026** through **2027 back-to-school**: price anchors, audience, and a sane buy order for families or labs.
-
-![Panorama robots éducatifs 2026–2027 — vignette article](/images/blog-thumbnails/robots-educatifs-2026-2027-nouveautes-calendrier-comparatif.webp)
-
 
 ## Calendar (announced dates)
 
@@ -112,7 +109,7 @@ This page tracks **educational robot launches** from **October 2026** through **
 <tr>
 <td data-label="Window"><span class="td-val">Not announced</span></td>
 <td data-label="Product"><span class="td-val">mBot3</span></td>
-<td data-label="Price anchor"><span class="td-val" data-amazon-price="1">£53</span></td>
+<td data-label="Price anchor"><span class="td-val" data-amazon-price="1">Not announced</span></td>
 </tr>
 </tbody>
 </table>
@@ -127,7 +124,7 @@ This page tracks **educational robot launches** from **October 2026** through **
 
 Full hub: [best programmable robot 2026](/en/best-programmable-robot-for-kids/).
 
-When a launch window says “fall 2026,” assume marketing slides arrive before classroom stock. Sphero Blueprint and Thymio 3 announcements are useful for **procurement planning**, not for telling an eight-year-old to wait six months without a concrete project — keep interim kits programming meanwhile. Track regional availability separately: a US Amazon row in our table is not a promise of EU distributor stock. Reserve budget lines early, but do not delay a whole lab refresh if students still need programmable chassis this semester — **mBot2** and Thymio 2 remain teachable while you wait. District buyers should align grant wording with **total cost of ownership** (batteries, tablets, spare motors), not board price alone. Families reading this calendar for Christmas should cross-check delivery dates on Amazon.com and keep a non-robot backup gift if a Pi or Thymio slips into January. Micro:bit rows in the price table are useful reference points for clubs that mix bare boards with recycled robot chassis — they are not interchangeable with mBot wiring but help anchor grant math.
+**Procurement:** “Fall 2026” launch windows often mean press kits before school stock — budget Thymio 3 and Sphero Blueprint early, but keep students on **mBot2** or Thymio 2 until hardware ships. **Grants:** quote robots + tablets + spare motors, not board price alone. **Gifts:** confirm Amazon.com delivery before December checkout; micro:bit rows are reference math for clubs, not mBot replacements.
 
 <article class="product-box">
 <div class="product-badge">Makeblock</div>

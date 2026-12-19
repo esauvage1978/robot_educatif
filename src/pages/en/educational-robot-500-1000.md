@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "Educational robots from 500 to 1,000 euros (2026)"
 description: "On 6 November 2026 the mBot2 at around $185 is outside the 500–1,000 euro band. fischertechnik, Ultimate, Unitree, HuskyLens: see each listing."
-updated: "6 November 2026"
+updated: "19 December 2026"
 faqSchema:
   - question: "What did the mBot2 and the CyberPi learning kit cost on Amazon.com?"
     answer: "In the Amazon.com reading of 6 November 2026, 11:23, the mBot2 (ASIN B0919F9CKS) was around $185 and the CyberPi learning kit (ASIN B0BBZY9L59) was around $65. Those figures are not converted into dollars. The around $65 figure is the learning kit, not an accessory to add to the mBot2."
@@ -22,31 +22,11 @@ faqSchema:
 <section class="gt-points">
 <h2 id="gt-points-title">Check before you buy</h2>
 <ul>
-<li><strong>Today's price</strong> — verify kit subtotal on the merchant page</li>
-<li><strong>Age</strong> — match motor skills and screen time.</li>
-<li><strong>Software</strong> — mBlock blocks vs Python on mBot2.</li>
+<li><strong>Band honesty:</strong> do not stack accessories to fake $500 — quote the kit ASIN subtotal only.</li>
+<li><strong>Vision kits:</strong> HuskyLens + chassis is a parts list, not one Amazon “classroom robot.”</li>
+<li><strong>Support:</strong> fischertechnik and Unitree assume teacher time and English documentation.</li>
 </ul>
 </section>
-
-<div class="rx"><div class="cmp"><article class="cmp-c v">
-<div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot</h3></div>
-<div class="cmp-body"><a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a></div>
-<div class="cmp-foot"><span class="price"><b>~$95</b></span><span class="when">Checked on 19 December 2026</span><a class="cta v" href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener" target="_blank">Amazon.com</a></div>
-</article>
-<article class="cmp-c v">
-<div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot2</h3></div>
-<div class="cmp-body"><a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot2.webp" alt="mBot2" width="600" height="600" loading="lazy" decoding="async" /></a></div>
-<div class="cmp-foot"><span class="price"><b>~$140–190</b></span><span class="when">Checked on 19 December 2026</span><a class="cta v" href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener" target="_blank">Amazon.com</a></div>
-</article></div></div>
-
-<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusion</h2><p>Always open Amazon for <strong>today's price</strong> before checkout. See <a href="/en/mbot-vs-mbot2/">mBot vs mBot2</a> if torn between chassis.</p></section>
-<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
-<details class="gt-fold gt-fold--faq"><summary>Do prices move?</summary><p>Yes — we date each snapshot; affiliate /go/ links open the live listing.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>mBot or mBot2?</summary><p>mBot to start; mBot2 for Python and CyberPi screen.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>mBot Ranger?</summary><p><a href="/go/az-us-106cc10313/">Ranger on Amazon.com</a> — checked 19 December 2026.</p></details>
-</section>
-
-
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
@@ -125,4 +105,11 @@ The Amazon.com reading does not give the price of this cart, and this page does 
 
 A parent who wants a broad, documented educational robot takes the mBot2, knowing that it costs around $185, not 500. A middle school, a high school, or a club that wants a course line looks at the TXT 4.0, after the price that day. A construction enthusiast looks at the Ultimate or a DFRobot build, each at its real price, without adding them up in your head. A Unitree quadruped is a choice only when the reference, support, and that day’s price are acceptable, and often that is no longer this page.
 
-Between 500 and 1,000 euros, the reading of 6 November 2026 names no winning robot. It sets aside the mBot2 and the CyberPi, too low to be the heart of the band, and it leaves the others as “check the price.”
+Between $500 and $1,000, the reading of 6 November 2026 names no winning robot. It sets aside the mBot2 and the CyberPi, too low to be the heart of the band, and it leaves the others as “check the price.”
+
+<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusion</h2><p>Open Amazon for <strong>today’s kit price</strong> before you budget this band. Need a documented robot under $200 instead? See <a href="/en/educational-robot-around-200/">around $200</a> or <a href="/en/mbot-vs-mbot2/">mBot vs mBot2</a>.</p></section>
+<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Why no default pick?</summary><p>Dated US readings put mBot2 near $185; TXT 4.0 and Ultimate vary too much day to day.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>CyberPi kit with mBot2?</summary><p>The ~$65 learning board is not an accessory to inflate a $500 line item.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Above this band?</summary><p>See <a href="/en/educational-robot-over-1000/">robots over $1,000</a> for arms and quadrupeds.</p></details>
+</section>

@@ -2,16 +2,16 @@
 layout: ../../layouts/EnPost.astro
 title: "ELEGOO: our take on the brand (Arduino robot kits)"
 description: "ELEGOO Smart Robot Car V4.0 in our English guides: strengths, limits, warranty (info@elegoo.com), and where to buy — our verdict without hands-on testing yet."
-updated: "2 November 2026"
+updated: "19 December 2026"
 shareTitle: "ELEGOO Smart Robot Car — our brand take"
 shareDescription: "Arduino robot car kit in our comparisons: value, Wi-Fi FPV, C++ coding from 12–13, warranty and Amazon US/UK links."
 faqSchema:
-  - question: "Who is this tutorial for?"
-    answer: "Beginners and improvers working through ELEGOO: our take on the brand (Arduino robot kits) step by step on Robot Éducatif."
-  - question: "Install everything at once?"
-    answer: "No — validate each step before moving on."
-  - question: "Where to get help?"
-    answer: "Read the linked lessons below or use the question form at the end of the article."
+  - question: "Which ELEGOO kit do you recommend first?"
+    answer: "Smart Robot Car Kit V4.0 from about 12–13: UNO R3, line follow, ultrasonic, Wi-Fi/FPV on many boxes — Arduino IDE in C/C++."
+  - question: "ELEGOO or Makeblock mBot for a 10-year-old?"
+    answer: "mBot for blocks-first learners; ELEGOO when the child already reads and wants wires, compile errors and Arduino."
+  - question: "How long is ELEGOO warranty?"
+    answer: "12 months on boards and robot kits from receipt; contact info@elegoo.com with proof of purchase."
 heroImage: "/images/products/elegoo-robot-car.webp"
 ---
 
@@ -21,16 +21,16 @@ heroImage: "/images/products/elegoo-robot-car.webp"
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
-<p><strong>ELEGOO: our take on the brand (Arduino robot kits)</strong> — ELEGOO Smart Robot Car V4.0 in our English guides: strengths, limits, warranty (info@elegoo.com), and where to buy — our verdict without hands-on testing yet.</p>
+<p><strong>ELEGOO</strong> = budget **Arduino robot cars** (V4.0: UNO, sensors, often camera/Wi-Fi) for teens ready for the IDE — not a blocks-first toy brand.</p>
 </div><div class="ans-i"><img src="/images/products/elegoo-robot-car.webp" alt="ELEGOO: our take on the brand (Arduino robot kits)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Things to check before you continue</h2>
+<h2 id="gt-points-title" class="gt-h2">Before you buy ELEGOO</h2>
 <ul>
-<li>Read the prerequisites for this lesson</li>
-<li>Try a minimal version before the full project</li>
-<li>Keep a backup copy of your files</li>
+<li><strong>Age:</strong> manufacturer lists 13+; many Amazon titles say 8+ — read the box you order.</li>
+<li><strong>Camera:</strong> confirm FPV module is in the SKU; some listings omit it.</li>
+<li><strong>Time:</strong> plan 1–2 h first build + Arduino IDE + CH340 driver on Windows.</li>
 </ul>
 </section>
 
@@ -70,7 +70,7 @@ ELEGOO official policy (checked 2 November 2026): **12 months** on Arduino board
 <p>ELEGOO is our **best-value path to real Arduino** from the early teens. Younger children should start with a block robot such as the mBot — see our <a href="/en/best-programmable-robot-for-kids/">programmable robot guide</a>.</p>
 </aside>
 
-Shop: [Robot Car V4.0 (Amazon US)](https://www.amazon.com/dp/B07474MMB5?tag=roboteducatif-20) · [Robot Car V4.0 (Amazon.com)](https://www.amazon.com/dp/B07474MMB5?tag=roboteducatif-20) (affiliate links).
+Shop: <a href="/go/az-us-f030be64cd/" rel="sponsored nofollow noopener" target="_blank">Robot Car V4.0 on Amazon.com</a> (affiliate).
 
 ## See also
 
@@ -80,11 +80,11 @@ Shop: [Robot Car V4.0 (Amazon US)](https://www.amazon.com/dp/B07474MMB5?tag=robo
 - [Arduino robot kit for kids](/en/arduino-robot-kit-for-kids/)  
 - [All brand pages](/en/brands/) on our [English hub](/en/).
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Follow the steps in order, test each change, then use the links below to continue without skipping prerequisites.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Pick ELEGOO when the goal is <strong>real Arduino</strong> at a lower price; pick <a href="/en/makeblock-brand/">Makeblock</a> when blocks must come first.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list">
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Who is this tutorial for?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Beginners and improvers working through ELEGOO: our take on the brand (Arduino robot kits) step by step on Robot Éducatif.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Install everything at once?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — validate each step before moving on.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where to get help?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Read the linked lessons below or use the question form at the end of the article.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">First ELEGOO kit?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Smart Robot Car V4.0 — see <a href="/en/arduino-robot-kit-for-kids/">Arduino robot kit guide</a>.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">ELEGOO vs mBot?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>mBot for ages 8–12 blocks; ELEGOO for teens wiring an UNO.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Warranty?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>12 months via info@elegoo.com with invoice.</p></div></details>
 </div></section>
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
 <h2 id="gt-readalso-boost" class="visually-hidden">Frequently asked questions</h2>

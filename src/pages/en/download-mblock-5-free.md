@@ -2,8 +2,8 @@
 layout: ../../layouts/EnPost.astro
 title: "Download mBlock 5 free: official link and online IDE"
 description: "Download mBlock 5 free from the official Makeblock site (Windows, Mac) or code on ide.mblock.cc with no install. CH340 mBot driver, UAC tips and troubleshooting — Oct 2026 guide."
-updated: "31 October 2026"
-schemaUpdated: "2026-10-31"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 faqSchema:
   - question: "Where can I download mBlock 5 for free?"
     answer: "Use only the official Makeblock page mblock.cc/en-us/download, download the Windows 64-bit .exe (about 380 MB) or macOS .dmg, then run the installer. Switch the interface language with the globe icon at the top left."
@@ -20,7 +20,7 @@ faqSchema:
 heroImage: "/images/blog/installer-mblock/ecran-01-page-makeblock.png"
 ---
 
-Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. **Amazon.com** is the default shop below for UK readers; **Amazon.com** buttons are for US buyers. Check today’s listing — we do not invent local prices.
+Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. **Amazon.com** is the default shop below. Check today’s listing — we do not invent prices.
 
 <div class="callout-no-install" style="border:2px solid #0f766e;border-radius:12px;padding:1rem 1.25rem;margin:0.75rem 0 1.5rem;background:#f0fdfa;color:#134e4a;font-size:1.03rem;">
 <strong>Prefer not to install anything?</strong> Open the official <strong>IDE</strong> (integrated development environment: the window where you snap blocks together) at <a href="https://ide.mblock.cc/" rel="noopener noreferrer" target="_blank" style="font-weight:700;color:#0f766e;text-decoration:underline;">ide.mblock.cc</a> (mBlock online), then follow our guide <a href="/en/mblock-online-no-install/" style="font-weight:700;color:#0f766e;text-decoration:underline;">mBlock online with no install</a>. This page is only for <strong>downloading</strong> the Windows/Mac desktop app.
@@ -123,28 +123,20 @@ And if you are still unsure between the desktop PC/Mac version, the mobile/table
 
 <h2 id="which-robot">7. Which robot to use with mBlock 5?</h2>
 
-The product box at the bottom of this page summarises mBot / mBot2 links for this tutorial. **The cards below** list popular models with **indicative** UK/US prices (verify on Amazon before you buy).
-
-Downloading mBlock 5 to prepare a gift or equip a workshop? Here are Makeblock robots officially supported:
+Downloading mBlock to pair with a robot? These two kits are the usual match (verify SKU on Amazon.com):
 
 <div class="merchant-cards-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1.25rem 0;">
   <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot (v1.1 Bluetooth)</a></h3>
-    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Ideal from age 8 (mBlock blocks) · About 15 min build</p>
-    <p style="margin:0 0 0.75rem;font-weight:700;"><a href="https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Indicative: ~£75–95 (check today’s price)</a></p>
-    <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
-      <a href="https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon.com</a>
-      <a href="https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon.com</a>
-    </div>
+    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot (v1.1)</a></h3>
+    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Ages 8+ · ~15 min build · blocks then Arduino path</p>
+    <p style="margin:0 0 0.75rem;font-weight:700;">Indicative: ~$85–110 (checked 19 Dec 2026)</p>
+    <a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener" target="_blank">Amazon.com</a>
   </div>
   <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 (with CyberPi Wi-Fi)</a></h3>
-    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Ideal ages 10–14 (mBlock blocks + Python) · Built-in battery about 5 h</p>
-    <p style="margin:0 0 0.75rem;font-weight:700;"><a href="https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Indicative: ~£140–165 (check today’s price)</a></p>
-    <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
-      <a href="https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon.com</a>
-      <a href="https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon.com</a>
-    </div>
+    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 (CyberPi)</a></h3>
+    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Ages 10–14 · Wi-Fi · blocks + Python · rechargeable pack ~5 h</p>
+    <p style="margin:0 0 0.75rem;font-weight:700;">Indicative: ~$140–190 (checked 19 Dec 2026)</p>
+    <a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener" target="_blank">Amazon.com</a>
   </div>
 </div>
 
@@ -163,5 +155,3 @@ Downloading mBlock 5 to prepare a gift or equip a workshop? Here are Makeblock r
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where to download?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Official mblock.cc/en-us/download only.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Need an account?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No for offline and USB.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">No install rights?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Use ide.mblock.cc online.</p></div></details></div></section>
-
-<p style="margin-top:1.5rem
