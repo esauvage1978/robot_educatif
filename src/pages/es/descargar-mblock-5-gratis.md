@@ -17,6 +17,7 @@ faqSchema:
     answer: "mblock.cc/download sirve para descargar la app de escritorio mBlock 5 (Windows/Mac). ide.mblock.cc es el IDE en línea: programas en el navegador sin instalar la app de escritorio."
   - question: "¿mBlock 5 es realmente gratis?"
     answer: "Sí. El instalador oficial Makeblock y la versión del navegador son gratuitos. Evita sitios espejo y enlaces crack."
+heroImage: "/images/blog/installer-mblock/ecran-01-page-makeblock.png"
 ---
 
 Algunos enlaces de esta página son de afiliados. Si compras a través de ellos, podemos recibir una comisión sin coste extra. Consulta el precio del día en Amazon.es; no inventamos precios locales.
@@ -28,6 +29,13 @@ Algunos enlaces de esta página son de afiliados. Si compras a través de ellos,
 <div class="callout-quick" style="border:2px solid #2b7de9;border-radius:12px;padding:1rem 1.2rem;margin:0 0 1.25rem;background:#f2f7ff;color:#1f2430;">
 <strong>Respuesta directa (octubre 2026)</strong> — Para <strong>descargar mBlock 5 gratis</strong>, abre la página oficial <a href="https://www.mblock.cc/en-us/download/">Makeblock Download</a>, descarga el instalador de <strong>Windows 10/11 (64 bits)</strong> o <strong>Mac</strong> (~380&nbsp;MB), valida el control <strong>UAC</strong> de Windows (<strong>Control de cuentas de usuario</strong>) con <strong>Sí</strong>, termina la instalación, luego instala el <strong>controlador CH340</strong> para conectar un <a href="/es/mbot-mi-primer-robot-educativo/">mBot</a> por USB. Sin derechos de administrador: <a href="/es/mblock-online-sin-instalar/">mBlock en línea</a>.
 </div>
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Download mBlock 5 free from mblock.cc/en-us/download (Windows/Mac ~380 MB) or use ide.mblock.cc without install.</p>
+</div><div class="ans-i"><img src="/images/blog/installer-mblock/ecran-01-page-makeblock.png" alt="Makeblock download page" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 <p><strong>Descargar mBlock 5 gratis</strong> suele llevar **menos de 3 minutos** para la descarga, el UAC y el controlador USB — copiar archivos depende del disco. Tanto si equipas un PC con <strong>Windows 10 o 11</strong>, un <strong>Mac (Intel o Apple Silicon M1/M2/M3)</strong> o un aula, encontrarás abajo los <strong>enlaces oficiales verificados</strong>, <strong>capturas reales</strong>, el procedimiento para el <strong>controlador USB CH340 para mBot</strong> (chip serie en puerto <code>COM</code>) y el cambio de idioma <strong>sin registro obligatorio</strong>.</p>
 
@@ -145,30 +153,9 @@ El recuadro de productos al final resume los enlaces mBot/mBot2. **Las tarjetas 
 | Interfaz en inglés | Idioma por defecto | **Globo → Español** · [Primeros pasos](/es/primeros-pasos-mblock-5/) |
 | Bloques mBot ausentes | Extensiones faltantes | [Instalar bloques mBot](/es/instalar-bloques-mbot/) |
 
-<h2 id="faq">9. FAQ — Descargar mBlock 5</h2>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Use only the official Makeblock installer or ide.mblock.cc; install the CH340 driver for USB mBot.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where to download?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Official mblock.cc/en-us/download only.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Need an account?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No for offline and USB.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">No install rights?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Use ide.mblock.cc online.</p></div></details></div></section>
 
-### ¿Dónde descargar mBlock 5 gratis?
-
-**mblock.cc/en-us/download**, **mBlock PC version**, ejecuta el instalador. Idioma con el icono del globo.
-
-### ¿Hay que crear una cuenta?
-
-**No.** Uso sin conexión, guardado local y carga USB sin cuenta.
-
-### ¿Controlador CH340 en 3 minutos?
-
-Confirma **Setup_Driver_CH341**, clic **Install**.
-
-### ¿No puedo instalar nada?
-
-**[ide.mblock.cc](https://ide.mblock.cc/)** o <a href="/es/mblock-online-sin-instalar/">mBlock en línea sin instalar</a>.
-
-### ¿mblock.cc vs ide.mblock.cc?
-
-**mblock.cc/download** = descarga de escritorio. **ide.mblock.cc** = **IDE** en línea.
-
-### ¿Realmente gratis?
-
-Sí — [Makeblock Download](https://www.mblock.cc/en-us/download/) o [ide.mblock.cc](https://ide.mblock.cc/).
-
-<p style="margin-top:1.5rem;font-size:0.92rem;color:#64748b;">Guía actualizada el 31 de octubre de 2026 — <strong>Emmanuel Sauvage</strong>, Robot Éducatif.</p>
+<p style="margin-top:1.5rem

@@ -2,8 +2,17 @@
 layout: ../../../layouts/DePost.astro
 title: "Türsensor am Raspberry Pi: Reed-Kontakt und Push-Benachrichtigung"
 description: "Magnetkontakt an GPIO17, Push über ntfy (selbst hostbar, DSGVO-freundlich) und optional MQTT für Home Assistant — Pi 4/5, Bookworm, systemd-Unit inklusive."
+heroImage: "/images/schemas/ha-aspirateur.svg"
 updated: "3. November 2026"
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Reed switch on Raspberry Pi sends ntfy push on open and optional MQTT to Home Assistant.</p>
+</div><div class="ans-i"><img src="/images/schemas/ha-aspirateur.svg" alt="illustration" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
 
 > **Kurzantwort (November 2026)** — Ein **Reed-Kontakt** (Magnetkontakt ohne Batterie) an **GPIO17** meldet Tür auf/zu. Ein Python-Skript auf dem **Raspberry Pi** (Einplatinencomputer) sendet Push über **ntfy** (Notification-Dienst per HTTPS) und kann optional **MQTT** (Message Queuing Telemetry Transport, Nachrichtenprotokoll für Smart Home) an **Home Assistant** (Open-Source-Smart-Home-Zentrale) publizieren.
 
@@ -114,3 +123,6 @@ Kontakt ist „normally closed“ — tauschen Sie `when_pressed` / `when_releas
 Weiter: [PIR-Beleuchtung](/de/smart-home/raspberry-pi-bewegungsmelder-beleuchtung/), [HA auf Pi 5 installieren](/de/smart-home/home-assistant-raspberry-pi-5-installation/), [Notstrom-USV](/de/smart-home/home-assistant-notstrom-usv/).
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Reed contact on Pi with ntfy is a cheap local alert; add MQTT for Home Assistant state.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Is ntfy free?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Yes with mobile apps.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee instead?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>If you cannot wire to the Pi.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Which GPIO?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>See tutorial pin choice.</p></div></details></div></section>

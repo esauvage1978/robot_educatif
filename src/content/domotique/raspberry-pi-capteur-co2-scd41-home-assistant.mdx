@@ -4,7 +4,16 @@ description: "Mesurer le CO2, la température et l'humidité avec un SCD40/SCD41
 pubDate: 2026-10-19T00:00:00Z
 category: "home-assistant"
 priority: 6
+heroImage: "/images/blog/raspberry-pi-comparatif-2026/gamme-pi-opt.jpg"
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Capteur CO₂ SCD41 sur Raspberry Pi : câblage I2C, script Python, publication MQTT vers Home Assistant pour alertes VMC.</p>
+</div><div class="ans-i"><img src="/images/blog/raspberry-pi-comparatif-2026/gamme-pi-opt.jpg" alt="illustration" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
 
 Un taux de CO2 élevé dans une pièce est le signe le plus simple d'un air mal renouvelé : chambre fermée, bureau, salle de classe. Ce tutoriel transforme un Raspberry Pi et un capteur **SCD40 ou SCD41** (un vrai capteur de CO2 à technologie photoacoustique, pas une estimation) en sonde qui envoie CO2, température et humidité à **Home Assistant**, pour par exemple recevoir une alerte « aérez ».
 
@@ -311,3 +320,6 @@ Puis déclenchez l'alerte quand la montée dépasse une valeur que vous choisiss
 - Home Assistant, MQTT discovery : https://www.home-assistant.io/integrations/mqtt/
 
 À lire aussi : [installer Home Assistant sur Raspberry Pi 5](/domotique/home-assistant-raspberry-pi-5-installation/) et [station météo BME280 avec historique](/domotique/raspberry-pi-station-meteo-bme280-historique/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Le SCD41 sur Pi + Home Assistant via MQTT reste un bon capteur CO₂ pour VMC ou alertes ; prévoyez I2C propre et ventilation du boîtier.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">SCD40 ou SCD41 ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>SCD41 plus précis pour pièce de vie.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pi 4 ou Pi 5 ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Les deux sur I2C.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Faut-il calibrer ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Auto-calibration Sensirion — aérez régulièrement.</p></div></details></div></section>

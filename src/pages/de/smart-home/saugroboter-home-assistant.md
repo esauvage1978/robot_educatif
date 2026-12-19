@@ -2,8 +2,17 @@
 layout: ../../../layouts/DePost.astro
 title: "Saugroboter mit Home Assistant: Marken, Integration und lokale Steuerung"
 description: "Roborock, iRobot, Ecovacs, SwitchBot, Shark, Xiaomi, Dreame und Matter: offizielle und Community-Integrationen in Home Assistant — Stand Oktober 2026, für den deutschsprachigen Raum."
+heroImage: "/images/products/roborock-q7-m5.webp"
 updated: "24. Oktober 2026"
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p>Für Home Assistant: Roborock (offiziell, lokal) oder Roomba — Modell in der HA-Doku prüfen.</p>
+</div><div class="ans-i"><img src="/images/schemas/ha-aspirateur.svg" alt="HA vacuum" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
 
 Ein Saugroboter wird richtig nützlich, wenn er **von selbst startet** — wenn niemand zu Hause ist oder nur die Küche gereinigt werden soll. Dafür muss er in Home Assistant erscheinen. Nicht jede Marke integriert sich gleich: lokal, über die Cloud oder nur per Community. Die Tabelle folgt der [Home-Assistant-Dokumentation](https://www.home-assistant.io/integrations/#vacuum) (IoT-Klasse pro Integration, Oktober 2026).
 
@@ -11,6 +20,9 @@ Ein Saugroboter wird richtig nützlich, wenn er **von selbst startet** — wenn 
 <img src="/images/schemas/ha-aspirateur.svg" alt="Zwei Wege: der Roboter erreicht Home Assistant im lokalen Netz oder über die Hersteller-Cloud" width="780" height="672" />
 <figcaption>Grüner Pfeil: der Roboter spricht im lokalen Netz mit Home Assistant. Oranger Pfeil: die Befehle laufen über die Cloud des Herstellers. Die Tabelle nennt den Weg, den die Home-Assistant-Dokumentation für jede Marke beschreibt.</figcaption>
 </figure>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Unser HA-Tipp: Roborock mit lokaler Steuerung.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Marque locale ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Roborock et Roomba selon doc HA.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Dreame ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>HACS communautaire.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pièce par pièce ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>LiDAR recommandé.</p></div></details></div></section>
 
 ## Übersicht
 

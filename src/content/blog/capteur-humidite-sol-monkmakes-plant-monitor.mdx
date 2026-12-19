@@ -24,6 +24,13 @@ relatedLinks:
     href: "/premiers-pas-esp32-esphome-homey-pro/"
   - title: "Test du Heatzy Pilote Pro"
     href: "/domotique/test-heatzy-pilote-pro-fil-pilote-homey/"
+faqSchema:
+  - question: "Faut-il une carte maîtresse pour le Plant Monitor ?"
+    answer: "Oui : les mesures sortent en UART vers un ESP32, micro:bit ou autre carte maîtresse."
+  - question: "Où acheter le Plant Monitor ?"
+    answer: "MonkMakes vend via des revendeurs listés sur monkmakes.com/retailers ; le prix dépend du canal."
+  - question: "L'humidité du sol à 100 % après arrosage, est-ce normal ?"
+    answer: "Oui sur une sonde capacitive : suivez la descente sur plusieurs jours pour fixer le seuil d'alerte."
 ---
 
 import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
@@ -44,12 +51,33 @@ export const Fig = ({ n, alt, cap }) => (
 
 Après [le déballage des modules MonkMakes](/unboxing-monkmakes-plant-monitor/), place à l'essai : j'ai planté le **Plant Monitor** dans le pot de mon dragonnier de bureau pour savoir quand l'arroser. Voici comment il communique et ce qu'il a mesuré le 11 décembre 2026.
 
-<section class="gt-answer">
-<div class="gt-answer__body">
-<h2 id="la-reponse-en-30-secondes">La réponse en 30 secondes</h2>
-<p>Le Plant Monitor mesure trois valeurs : l'humidité du sol (0 à 100 %), l'humidité de l'air et la température. Il répond à des commandes d'une lettre envoyées par liaison série à 9600 bauds ; la commande j renvoie les trois mesures en JSON. Dans mon dragonnier, l'humidité du sol est passée de 21-22 % avant arrosage à 100 % juste après : la sonde réagit nettement. La température et l'humidité de l'air sont mesurées au ras du pot.</p>
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Le Plant Monitor mesure humidité du sol, air et température et répond en UART (commande j = JSON). Dans mon dragonnier : 21–22 % avant arrosage, 100 % juste après — la sonde réagit nettement.</p>
+</div><div class="ans-i"><img src="/images/blog/plant-monitor-esp32/sonde-plant-monitor-dans-le-pot.webp" alt="Sonde Plant Monitor dans un pot" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant d'acheter</h2>
+<p class="gt-section-intro">Avant de commander ou de brancher le capteur testé ici, ces trois contrôles évitent les mauvaises surprises.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Carte maîtresse</h3><p class="gt-point__text">Prévoir ESP32, micro:bit ou Pi et le câblage 3V/GND/TX/RX pour lire les mesures UART.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Revendeurs</h3><p class="gt-point__text">Le Plant Monitor n’est pas toujours sur Amazon : consultez la page Retailers de MonkMakes.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Seuils d’alerte</h3><p class="gt-point__text">Mesurez la descente d’humidité sur une semaine avant de fixer une alerte Homey ou Home Assistant.</p></div>
 </div>
-<figure class="gt-answer__media"><img src="/images/blog/plant-monitor-esp32/sonde-plant-monitor-dans-le-pot.webp" alt="Sonde du Plant Monitor plantée dans le pot du dragonnier" width="1200" height="900" /></figure>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Le produit testé en un coup d'œil</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>MonkMakes</b></div>
+<div><h3 class="pname">Plant Monitor</h3></div>
+<div class="cmp-body">
+<a href="/go/az-fr-10868e4457/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/blog/plant-monitor-esp32/monkmakes-plant-monitor-face-avant.webp" alt="Plant Monitor" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Sol, air et température sur une carte</li><li>Sortie UART lisible</li><li>Sonde à planter</li></ul><p><strong>−</strong></p><ul><li>Pas de Wi‑Fi intégré</li><li>Câblage maître obligatoire</li><li>Prix variable selon revendeur</li></ul><p><strong>Principal défaut :</strong> Il faut une carte maître pour remonter les mesures dans la domotique.</p></div>
+</div>
+<div class="cmp-foot"><span class="when">Relevé le 19 décembre 2026</span><a class="cta v" href="/go/az-fr-10868e4457/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a> <a class="cta v" href="https://monkmakes.com/retailers" rel="noopener" target="_blank">Liste des revendeurs</a></div>
+</article></div></div>
 </section>
 
 ## Où placer la sonde
@@ -100,6 +128,28 @@ Pour recevoir ces mesures sur mon **Homey Pro**, j'ai branché le Plant Monitor 
 - [Le déballage des trois modules MonkMakes](/unboxing-monkmakes-plant-monitor/), dont le Plant Monitor.
 - [Premiers pas avec un ESP32 sous ESPHome, relié au Homey Pro](/premiers-pas-esp32-esphome-homey-pro/), avec la configuration complète.
 - [Test du Heatzy Pilote Pro](/domotique/test-heatzy-pilote-pro-fil-pilote-homey/), piloté ensuite avec la température du capteur.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Le Plant Monitor répond bien en UART et réagit franchement à l’arrosage ; sa vraie valeur arrive une fois câblé vers ESPHome ou Homey avec un seuil calibré sur votre plante.</p></div></article></div>
+</section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Faut-il une carte maîtresse pour le Plant Monitor ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Oui : les mesures sortent en UART vers un ESP32, micro:bit ou autre carte maîtresse.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Où acheter le Plant Monitor ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>MonkMakes vend via des revendeurs listés sur monkmakes.com/retailers ; le prix dépend du canal.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">L'humidité du sol à 100 % après arrosage, est-ce normal ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Oui sur une sonde capacitive : suivez la descente sur plusieurs jours pour fixer le seuil d'alerte.</p></div>
+</details>
+</div>
+</section>
 
 <p style={{ fontSize: "0.9rem", opacity: 0.85 }}>Sources : <a href="https://monkmakes.com/pmon">fiche produit Plant Monitor</a> et <a href="https://monkmakes.com/downloads/datasheet_plant_monitor.pdf">fiche technique</a> (MonkMakes).</p>
 

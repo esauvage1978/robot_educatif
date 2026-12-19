@@ -2,10 +2,19 @@
 layout: ../../../layouts/EnPost.astro
 title: "Door reed sensor on Raspberry Pi with phone notifications"
 description: "Wire a magnetic door contact to a Raspberry Pi GPIO pin, then push phone alerts via ntfy and optional Home Assistant MQTT discovery, with a systemd unit."
+heroImage: "/images/schemas/ha-aspirateur.svg"
 updated: "2 November 2026"
 shareTitle: "Raspberry Pi door reed sensor + ntfy"
 shareDescription: "gpiozero on Pi 4/5, free push alerts, optional MQTT discovery in Home Assistant."
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Reed switch on Raspberry Pi sends ntfy push on open and optional MQTT to Home Assistant.</p>
+</div><div class="ans-i"><img src="/images/schemas/ha-aspirateur.svg" alt="illustration" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
 
 *Also available in [French](/domotique/raspberry-pi-capteur-ouverture-porte-notification/).*
 
@@ -253,3 +262,6 @@ Add a short debounce (around 0.3 s) and, if needed, a cooldown so a bouncing mag
 Yes for the “open / closed” state, as long as the reed switch is mounted reliably. For a motorised door, a dry-contact relay is a different project: see the [ESP32 garage door guide](/en/smart-home/garage-door-smartphone-esp32-esphome/).
 
 [All smart-home guides](/en/smart-home/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Reed contact on Pi with ntfy is a cheap local alert; add MQTT for Home Assistant state.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Is ntfy free?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Yes with mobile apps.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee instead?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>If you cannot wire to the Pi.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Which GPIO?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>See tutorial pin choice.</p></div></details></div></section>
