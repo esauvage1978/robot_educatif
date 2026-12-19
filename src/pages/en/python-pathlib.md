@@ -2,7 +2,8 @@
 layout: ../../layouts/EnPost.astro
 title: "Python pathlib: paths and files (Path, UTF-8, glob)"
 description: "pathlib tutorial: Path, portable paths, UTF-8 read/write, existence, glob. 20 exercises. Works with plain Python files — no robot required."
-updated: "31 October 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 heroImage: "/images/illustrations/python-inter-pathlib.webp"
 faqSchema:
   - question: "Why prefer pathlib over os.path.join?"
@@ -15,9 +16,7 @@ faqSchema:
 
 Some book links below are affiliate links. Check today’s price. This lesson works with plain Python files on your computer — no robot required.
 
-Treating paths as **plain strings** (`"folder" + "\\" + "file.txt"`) quickly leads to bugs: **Windows** separators (`\`) vs **POSIX** (`/`), double slashes, ambiguous **relative** paths depending on the current directory, and forgotten **encoding** on read. The **`pathlib`** module (standard library, stable since Python 3.4+) provides **`Path`** objects that **represent** a path abstractly, then **render** it correctly for the system when needed.
-
-A **`Path`** can be **composed** with the **`/`** operator (overloaded), list a directory, test **file** vs **folder**, and read or write **text** in one line. It has become the **recommended** approach for **new code**; the older **`os.path`** module remains readable in legacy code, but **`pathlib`** unifies the API and improves **readability**.
+String paths (`"folder" + "\\" + "file.txt"`) break across Windows vs POSIX and forget **encoding**. **`pathlib.Path`** (stdlib since 3.4+) composes with **`/`**, checks file vs folder, and reads/writes UTF-8 text in one line — the default for new Python code.
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
@@ -26,6 +25,7 @@ A **`Path`** can be **composed** with the **`/`** operator (overloaded), list a 
 </div><div class="ans-i"><img src="/images/illustrations/python-inter-pathlib.webp" alt="Python pathlib paths and files" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 <section class="gt-points"><h2 id="gt-points-title">Things to check</h2><ul><li>encoding=utf-8 on read_text/write_text</li><li>exists/is_file before reading</li><li>Prefer / over string joins</li></ul></section>
+<section class="gt-points"><h2 id="gt-path-habits">Path habits</h2><ul><li><strong>Large files:</strong> use <code>Path.open()</code> and read chunks; <code>read_text</code> loads everything into RAM.</li><li><strong>User paths:</strong> never <code>eval(read_text())</code> — treat file content as data, not code.</li><li><strong>Patterns:</strong> <code>rglob("*.py")</code> beats hand-rolled <code>os.walk</code> for project scripts.</li><li><strong>Next project:</strong> same paths feed the <a href="/en/python-todo-notebook-2-read-write-json/">todo JSON</a> and <a href="/en/python-packaging-pyproject/">pyproject</a> lessons.</li></ul></section>
 
 | Task | `pathlib` | `os.path` (older OS path helpers) |
 |------|-----------|-----------|
@@ -322,7 +322,5 @@ Practice books (affiliate links):
 
 - Python pathlib / files — Amazon.com · Amazon.com
 
-*Author: Emmanuel Sauvage · updated 31 October 2026.*
-
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Keep UTF-8 and Path / composition as habits.</p></div></article></div></section>
-<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">pathlib vs os.path?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Path and /.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">read_text?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Small files.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">UTF-8?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Always.</p></div></details></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Keep UTF-8 and <code>Path / "part"</code> composition as habits before you touch JSON or packaging.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">pathlib vs os.path?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><code>Path("a") / "b"</code> replaces <code>os.path.join</code> and adds <code>read_text</code>/<code>glob</code> on the same object.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">read_text?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Fine for configs and exports; stream with <code>open()</code> for multi-GB logs.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">UTF-8?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Always on text files—Windows defaults are not portable.</p></div></details></div></section>

@@ -3,6 +3,7 @@ layout: ../../layouts/EnPost.astro
 title: "A log journal CLI in Python, six chapters"
 description: "Advanced six-chapter journal CLI: architecture, generators, decorators, asyncio, mypy typing and pyproject packaging—after intermediate and planner work."
 updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 heroImage: "/images/illustrations/python-av-packaging-pyproject.webp"
 faqSchema:
   - question: "Is this a beginner project?"
@@ -21,6 +22,16 @@ faqSchema:
 <p>An <strong>advanced journal CLI</strong> in six chapters: modular architecture, generators for parsing, decorators for metrics, asyncio for file batches, strict typing with mypy, then a `pyproject.toml` package. Not a first Python project—complete the [advanced course hub](/en/python-advanced-course/) lessons alongside these chapters.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/illustrations/python-av-packaging-pyproject.webp" alt="Python pyproject.toml packaging layout on screen" width="960" height="540" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="gt-points-title">Journal capstone habits</h2>
+<ul>
+<li><strong>Planner first:</strong> finish the <a href="/en/python-planner-course/">planner CLI</a> so pytest and argparse are not new here.</li>
+<li><strong>Streaming reads:</strong> chapter 2 uses generators so multi-megabyte log folders do not load whole files into RAM.</li>
+<li><strong>Credentials:</strong> TestPyPI tokens via env vars or CI—never commit <code>.pypirc</code>.</li>
+<li><strong>Strict typing:</strong> chapter 5 mypy should fail on sloppy optional <code>None</code> returns.</li>
+</ul>
 </section>
 
 1. [Architecture and scope](/en/python-journal-cli-1-architecture/)
@@ -48,21 +59,3 @@ Learners still fighting indent errors should return to the [beginner path](/en/p
 <h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
 <p><strong>Finish the planner, then treat the journal as a capstone engineering project.</strong> Generators, asyncio and packaging in one repo beat disconnected syntax drills.</p>
 </section>
-
-## Frequently asked questions
-
-### Is this a beginner project?
-
-No. Expect stack traces, virtual environments and pytest already familiar.
-
-### Do I publish to PyPI?
-
-Only TestPyPI in the lesson; production PyPI is out of scope.
-
-### Can mypy be skipped?
-
-You lose much of chapter 5’s point; at least run it on the model module.
-
-### Linux only?
-
-asyncio and packaging steps were tested on Linux and Windows with Python 3.10+.

@@ -71,11 +71,7 @@ Some links are affiliate links. We may earn a commission at no extra cost to you
 </div></div>
 </section>
 
-**Matter**, **Thread**, **Zigbee** and **Wi-Fi** do not play the same part in 2027. Matter is an application layer; Thread and Zigbee are mesh radios; **Wi-Fi** still wins on bandwidth for cameras and mains plugs.
-
-![Homey app — Thread network setup](/images/domotique/homey/homey-app-reseau-thread.webp)
-
-*Example Thread setup screen (local asset) — see our [Homey Pro Mini review](/domotique/test-homey-pro-mini-deballage-installation/) (French).*
+**Matter** is the app layer; **Thread** and **Zigbee** are mesh radios; **Wi-Fi** still carries cameras and high-bandwidth mains gear. One USB Zigbee coordinator (ZHA or Zigbee2MQTT)—never two stacks on the same stick.
 
 ## One-line reminder
 

@@ -2,7 +2,8 @@
 layout: ../../layouts/EnPost.astro
 title: "Python todo notebook (6/6): the complete project"
 description: "Todo notebook finale: main(), default taches.json or CLI path, checklist and extensions — priority, ISO due dates and CSV export after the six-chapter series."
-updated: "29 March 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 heroImage: "/images/illustrations/python-carnet-todo-6-projet-complet.webp"
 faqSchema:
   - question: "How do you choose which JSON file to open?"
@@ -21,6 +22,7 @@ Some links on this page are affiliate links. The button opens Amazon so you can 
 <p>Last step of the <strong>todo notebook</strong>: a <code>main()</code>, default <code>taches.json</code> (or CLI path), menu loop plus save, then extensions (priority, dates, CSV).</p>
 </div><div class="ans-i"><img src="/images/illustrations/python-carnet-todo-6-projet-complet.webp" alt="Complete Python todo notebook project" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
+<section class="gt-points"><h2 id="gt-points-title">Ship checklist</h2><ul><li><strong>Path:</strong> <code>sys.argv[1]</code> or default <code>taches.json</code> via <code>pathlib.Path</code>.</li><li><strong>UTF-8</strong> on load and dump; <code>ensure_ascii=False</code>.</li><li><strong>finally:</strong> optional if you already save after each menu action.</li><li><strong>One extension:</strong> priority 1–3, ISO due date, or CSV export—not all three at once.</li></ul></section>
 
 ## 1. Entry point
 
@@ -67,10 +69,6 @@ Do not forget `import json` in the file that defines `charger_securise`.
 - **Sync**: out of scope for a first project. JSON still makes a later API easier.
 
 [Todo notebook contents](/programmation/carnet-todo/) — other series: [Hangman](/programmation/pendu/), [Connect Four](/en/connect-four-python/), [Battleship](/programmation/bataille-navale/).
-
-## On Amazon
-
-A book search for learning Python 3 through projects: Check today's price on Amazon.
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Run the checklist, then pick <strong>one</strong> extension (priority or CSV) — a finished CLI beats half-implemented sync code.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Which JSON file?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>First CLI arg or default taches.json.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">After it works?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Priority 1–3, ISO dates, CSV rows.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">finally block?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Optional if you save on every action.</p></div></details></div></section>

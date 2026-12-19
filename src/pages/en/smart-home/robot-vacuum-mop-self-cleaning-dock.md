@@ -3,7 +3,15 @@ layout: ../../../layouts/EnPost.astro
 title: "Robot vacuum mops: pad types and self-cleaning docks explained"
 description: "Drag, vibrating, rotating or roller mops; auto-empty, wash and dry docks—what each does, which floors they suit, buying links, and upkeep to expect."
 heroImage: "/images/illustrations/robot-aspirateur-moins-de-200-euros.webp"
-updated: "3 November 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
+faqSchema:
+  - question: "Are rotating pads worth the price?"
+    answer: "Yes on tile or vinyl if you mop weekly; skip a wash dock if you mainly vacuum carpet."
+  - question: "Will a drag mop replace manual mopping?"
+    answer: "It handles light dirt; sticky kitchen marks still need an occasional human pass."
+  - question: "Matter for robot vacuums?"
+    answer: "Vacuum type exists in Matter 1.2—still verify Home Assistant integration for the exact model before buying."
 ---
 
 <section class="gt-answer">
@@ -14,7 +22,14 @@ updated: "3 November 2026"
 <figure class="gt-answer__media"><img src="/images/illustrations/robot-aspirateur-moins-de-200-euros.webp" alt="" width="1200" height="675" loading="lazy" decoding="async" /></figure>
 </section>
 
-> **Quick answer (November 2026)** — For most homes with hard floors and rugs, choose **rotating mop pads with auto lift** plus a dock that **washes and dries** pads if budget allows. On a tight budget, a **drag pad** still helps daily—see [robots under $200](/en/smart-home/robot-vacuum-under-200/). This guide sits in our [smart home hub](/en/smart-home/).
+<section class="gt-points">
+<h2 id="gt-points-title">Mop buying habits</h2>
+<ul>
+<li><strong>Floors:</strong> rotating pads + <strong>lift on carpet</strong> for mixed homes; drag pad for light hard-floor upkeep.</li>
+<li><strong>Dock:</strong> wash + dry cuts pad smell but needs a tap and consumable budget.</li>
+<li><strong>HA:</strong> confirm vacuum/mop entities on the integration page before spending on a premium dock.</li>
+</ul>
+</section>
 
 *Also available in [French](/domotique/robot-aspirateur-laveur-serpilliere-station/).*
 
@@ -113,16 +128,7 @@ updated: "3 November 2026"
 
 A dock cuts work but does not remove it: bags, filters, brushes, pads and dirty tanks need care. Before buying, check **consumables availability** in your country and reachable support. **Home Assistant** (open-source smart home) can track wear when the integration exposes it: [robot vacuums in Home Assistant](/en/smart-home/robot-vacuum-home-assistant/). Navigation tech (**LiDAR** = laser mapping, **SLAM** = simultaneous localization and mapping): [LiDAR, camera or gyro](/en/smart-home/robot-vacuum-navigation-lidar-camera-gyro/).
 
-## FAQ
-
-**Are rotating pads worth the price?**  
-Yes if you mop weekly on tile or vinyl; skip the wash dock if you only need vacuum on mostly carpet—see [navigation guide](/en/smart-home/robot-vacuum-navigation-lidar-camera-gyro/).
-
-**Will a drag mop replace manual mopping?**  
-It spreads light dirt; sticky kitchen stains still need a human pass occasionally.
-
-**Where to compare models?**  
-[Getting started with smart home](/en/smart-home/getting-started/) → [under $200](/en/smart-home/robot-vacuum-under-200/) → this page → [Home Assistant integration](/en/smart-home/robot-vacuum-home-assistant/). This page does not link a shop search: the mop type comes first, and the price is read on the listing of a named model.
+Compare models in order: [getting started](/en/smart-home/getting-started/) → [under $200](/en/smart-home/robot-vacuum-under-200/) → this page → [Home Assistant integration](/en/smart-home/robot-vacuum-home-assistant/).
 
 [All smart-home guides](/en/smart-home/)
 

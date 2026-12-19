@@ -2,7 +2,15 @@
 layout: ../../../layouts/EnPost.astro
 title: "Robot vacuum navigation: LiDAR, camera or gyro—what actually changes"
 description: "Random bounce, gyro, vSLAM camera or LiDAR: mapping, room cleans, dark rooms and smart-home control. Comparison and buying tips."
-updated: "2 November 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
+faqSchema:
+  - question: "Does LiDAR need light?"
+    answer: "No—the spinning laser works in darkness; camera vSLAM usually needs lighting."
+  - question: "Can I start with gyro and upgrade later?"
+    answer: "You will likely replace the whole unit when you want accurate maps and room cleans."
+  - question: "Which navigation for pets?"
+    answer: "LiDAR or camera with good obstacle detection; random bots revisit the same hair clumps."
 shareTitle: "Robot vacuum navigation: LiDAR vs camera vs gyro"
 shareDescription: "Which navigation type maps your home, cleans by room, and works with Home Assistant?"
 ---
@@ -15,17 +23,23 @@ shareDescription: "Which navigation type maps your home, cleans by room, and wor
 <figure class="gt-answer__media"><img src="/images/blog-thumbnails/robot-aspirateur-navigation-lidar-camera-gyroscope.webp" alt="Robot vacuum navigation — LiDAR, camera, gyro" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
+<section class="gt-points">
+<h2 id="gt-points-title">Navigation habits</h2>
+<ul>
+<li><strong>Default pick:</strong> LiDAR for maps, room cleans and dark-room runs.</li>
+<li><strong>Clearance:</strong> measure sofa and bed height—LiDAR turrets add stack height.</li>
+<li><strong>Smart home:</strong> room cleans need a map plus HA integration—see <a href="/en/smart-home/robot-vacuum-home-assistant/">brand table</a>.</li>
+<li><strong>Obstacles:</strong> navigation ≠ cable avoidance—tidy floors on entry models.</li>
+</ul>
+</section>
+
 *Also available in [French](/domotique/robot-aspirateur-navigation-lidar-camera-gyroscope/).*
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/smart-home/">Smart home</a> · Vacuum navigation</nav>
 
-**Quick answer (November 2026)** — For most homes, choose **LiDAR** (*Light Detection and Ranging*: a spinning laser that measures distance). You get a reliable floor map, **room-by-room** cleans, and good behaviour in the dark. **Random** and **gyro** bots are cheaper but often miss corners; **camera (vSLAM)** maps well in daylight but can struggle in very dark rooms.
-
 This guide sits in the [smart home hub](/en/smart-home/) next to [robot vacuums in Home Assistant](/en/smart-home/robot-vacuum-home-assistant/), [budget models under £200 / $200](/en/smart-home/robot-vacuum-under-200/), and [getting started with smart home](/en/smart-home/getting-started/).
 
-![Robot vacuum with LiDAR turret — navigation comparison context](/images/blog-thumbnails/robot-aspirateur-navigation-lidar-camera-gyroscope.webp)
-
-*Photo context: a LiDAR turret adds height—measure sofa clearance before you buy.*
+*LiDAR turrets add height—measure sofa clearance before you buy.*
 
 Suction watts sell robots on the box. **Navigation** decides whether the whole room gets cleaned or the same strip gets three passes while the hall is skipped. Four technologies you will meet—and what they enable.
 
@@ -104,21 +118,15 @@ A reliable map is what lets Home Assistant say “clean the kitchen” instead o
 <p>Pick mapping tech first, then docking and Home Assistant support. Budget LiDAR models already avoid random bouncing—check door thresholds and low furniture clearance before you buy.</p>
 </section>
 
-## FAQ
-
-**Does LiDAR need light?**  
-No—the laser works in darkness; cameras often do not.
-
-**Can I start with gyro and upgrade later?**  
-Yes, but you will likely replace the whole unit when you want maps and room cleans.
-
-**Which navigation for pets?**  
-LiDAR or camera with good obstacle detection; random bots struggle with hair clumps in the same spots.
-
-**Buying in the UK or US?**  
-See the [buying guides index](/en/buying-guides/) for robots, Pi, and Zigbee gear in one place.
-
-Sources: [iRobot navigation overview](https://www.irobot.com/) (vendor docs vary by model).
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">FAQ</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">LiDAR and light?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No light required—the laser range-finds in the dark.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Upgrade from gyro?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Expect to replace the robot when you need persistent maps.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pets?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>LiDAR or camera with obstacle sensing; random bots miss the same tufts.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">UK or US buying?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>See the <a href="/en/buying-guides/">buying guides index</a> for robots and Zigbee gear.</p></div></details>
+</div>
+</section>
 
 Also: [Matter and protocols in 2027](/en/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/) · [Zigbee temperature sensor](/en/smart-home/zigbee-temperature-sensor/).
 
