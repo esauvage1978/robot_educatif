@@ -1,19 +1,34 @@
 ---
 layout: ../../layouts/ItPost.astro
-title: "Installare i blocchi mBot in mBlock 5 (screenshot reali)"
-description: "Aggiungere mBot o mBot2 come dispositivo in mBlock 5: catture reali, palette arancione, scelta del modello e risoluzione problemi — ottobre 2026."
+title: "Installare i blocchi mBot in mBlock 5 (screenshot reali) (tutorial)"
+description: "Blocchi arancioni mBot in mBlock 5: aggiungere dispositivo mBot/mBot2, screenshot e aiuto senza USB."
 updated: "31 ottobre 2026"
 schemaUpdated: "2026-10-31"
+heroImage: "/images/blog/installer-blocs-mbot/etape-02-bibliotheque.webp"
 faqSchema:
-  - question: "Serve l’USB per installare i blocchi mBot?"
-    answer: "No. Aggiungere il dispositivo mBot carica i blocchi arancioni senza cavo. USB o Bluetooth servono dopo per collegare e caricare il programma."
-  - question: "Vedo solo blocchi Scratch, non mBot"
-    answer: "Apri Dispositivi, clic Aggiungi (+), scegli mBot o mBot2, OK, poi clicca mBot nell’elenco per tenerlo attivo."
-  - question: "mBot o mBot2 nella libreria?"
-    answer: "Kit blu classico con scheda mCore → mBot. CyberPi o mBot2 → mBot2. In dubbio: mBot vs mBot2 sul sito."
-  - question: "I blocchi mBot sono spariti dopo un altro progetto"
-    answer: "È selezionato un altro dispositivo (CyberPi, Ranger…). Clicca di nuovo su mBot in Dispositivi."
+  - question: "Solo blocchi Scratch?"
+    answer: "Ripetere Aggiungi → mBot → OK."
+  - question: "mBot assente?"
+    answer: "Aggiornare mBlock da mblock.cc."
+  - question: "Tablet?"
+    answer: "App mBlock."
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p>In mBlock 5: <strong>Dispositivi → Aggiungi → mBot</strong>. Compaiono blocchi motori e sensori senza upload.</p>
+</div><div class="ans-i"><img src="/capture/mblock_add_mbot.webp" alt="mBot in mBlock" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Punti chiave</h2>
+<ul>
+<li>mBot classico = <strong>mCore</strong>; mBot2 = <strong>CyberPi</strong></li>
+<li>USB opzionale per questo passo</li>
+<li>Ricliccare mBot se altro dispositivo attivo</li>
+</ul>
+</section>
 
 Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite essi, possiamo ricevere una commissione senza costi aggiuntivi per te. Verifica il prezzo su [Amazon.it](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21) — non inventiamo prezzi del giorno.
 
@@ -107,13 +122,6 @@ Seleziona **mBot** (o **mBot2**) → **OK**.
 
 **Estensioni:** **Extension** / **+ Extension** — [support.makeblock.com](https://support.makeblock.com).
 
-## FAQ
-
-**I blocchi bastano per muovere il robot?**  
-No — poi **collega** e **carica**: [Primi passi mBlock 5](/it/primi-passi-mblock-5/).
-
-**Scratch ufficiale al posto di mBlock?**  
-Scratch da solo non comanda l’hardware Makeblock — [mBlock vs Scratch](/it/mblock-vs-scratch/).
 
 ## Prezzi indicativi (ottobre 2026)
 
@@ -124,3 +132,9 @@ Scratch da solo non comanda l’hardware Makeblock — [mBlock vs Scratch](/it/m
 **Passo successivo:** [Primo programma mBot](/it/primo-programma-mbot/).
 
 *Revisione 31 ottobre 2026 — Emmanuel Sauvage.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Verificate mBot vs mBot2 prima della lezione.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Solo blocchi Scratch?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ripetere Aggiungi → mBot → OK.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">mBot assente?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Aggiornare mBlock da mblock.cc.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Tablet?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>App mBlock.</p></div></details></div></section>
+

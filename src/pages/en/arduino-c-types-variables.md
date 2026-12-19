@@ -1,9 +1,33 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "Arduino C lesson 2: types, variables and constants"
-description: "int, unsigned long, float, bool and const char*: which Arduino type fits speed, distance, time and state. Lesson 2 of the course, 12 solved exercises."
+title: "Arduino C lesson 2: types, variables and constants (tutorial)"
+description: "Arduino C types and variables: int, float, bool, const and scope — lesson 2 to structure mBot or sensor sketches cleanly."
 updated: "4 November 2026"
+heroImage: "/images/illustrations/c-arduino-types-variables.webp"
+faqSchema:
+  - question: "Variable out of scope?"
+    answer: "Use global scope or pass parameters."
+  - question: "float looks wrong?"
+    answer: "Rounding for display is normal."
+  - question: "const vs #define?"
+    answer: "Prefer <code>const</code> in modern C++."
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Declare <strong>int</strong>, <strong>float</strong> and <strong>bool</strong> before <code>setup()</code>; use <code>const</code> for pin numbers and clear names.</p>
+</div><div class="ans-i"><img src="/images/illustrations/c-arduino-types-variables.webp" alt="Arduino C variables" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Key points to remember</h2>
+<ul>
+<li>Globals for shared sensor values</li>
+<li><code>const int</code> for pin constants</li>
+<li>Avoid single-letter names outside tiny loops</li>
+</ul>
+</section>
 
 > **Quick answer (November 2026)** — Use **`int`** for counters and motor speeds (whole numbers), **`unsigned long`** for anything from **`millis()`** (milliseconds since the board booted), **`float`** only when you need decimals, and **`bool`** for on/off states. If a robot drives backward, you often fix it with a **negative speed**—that is a sign issue, not a new type.
 
@@ -237,13 +261,8 @@ void loop() {}</code></pre>
 
 ← Previous: [Lesson 1: sketch structure and Serial](/en/arduino-c-sketch-structure-serial/) · Next: [Lesson 3: conditions, sensors and actuators](/en/arduino-c-conditions-sensors/) → · [Back to the course](/en/arduino/)
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Re-read declarations before upload — most compile errors are a type or name typo.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Variable out of scope?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Use global scope or pass parameters.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">float looks wrong?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Rounding for display is normal.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">const vs #define?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Prefer <code>const</code> in modern C++.</p></div></details></div></section>
 
-**What type for an ultrasonic distance in cm?**  
-Usually **`int distance_cm`** — ultrasonic modules return whole centimetres in most classroom sketches.
-
-**Why not store everything in `float`?**  
-It works for small programs, but **`int`** is clearer for counters and saves RAM on an **UNO** (the common Arduino board with 2 KB SRAM).
-
-**Where does this fit in the full course?**  
-After [lesson 1](/en/arduino-c-sketch-structure-serial/) (Serial monitor) and before [lesson 3](/en/arduino-c-conditions-sensors/) (if/else and sensors). See also [Arduino robot kit for kids](/en/arduino-robot-kit-for-kids/) for hardware that matches these lessons.

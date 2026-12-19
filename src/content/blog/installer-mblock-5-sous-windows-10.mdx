@@ -1,7 +1,7 @@
 ---
 title: "Installer mBlock 5 sous Windows 10/11 : téléchargement officiel gratuit"
 headline: "Installer mBlock 5 sous Windows 10/11 : téléchargement officiel gratuit"
-description: "Installer mBlock 5 gratuitement sur Windows 10 ou 11 : téléchargement officiel Makeblock, installation pas à pas, pilote USB CH340 et lien vers ide.mblock.cc sans installer."
+description: "Installer mBlock 5 gratuit sur Windows 10/11 : téléchargement officiel Makeblock, UAC, SmartScreen et pilote CH340 pour mBot."
 pubDate: "2020-04-07"
 heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
 updatedDate: "2026-11-05"
@@ -23,6 +23,13 @@ relatedLinks:
     href: "/installer-les-blocs-du-mbot/"
   - title: "10 projets mBot gratuits pour la classe"
     href: "/10-projets-mbot-gratuits-classe-faciles/"
+faqSchema:
+  - question: "SmartScreen bloque l’installateur ?"
+    answer: "Cliquez Plus d’infos puis Exécuter quand même si le fichier vient de mblock.cc."
+  - question: "Pas de port COM après branchement ?"
+    answer: "Installez le pilote CH340 et utilisez un câble USB données."
+  - question: "Sans droits admin ?"
+    answer: "Utilisez <a href=\"/mblock-en-ligne-programmer-sans-installer/\">mBlock en ligne</a> dans Chrome."
 ---
 
 import ProductBox from '../../components/ProductBox.astro';
@@ -38,6 +45,24 @@ import ProductBox from '../../components/ProductBox.astro';
 **Le robot le plus simple à piloter avec mBlock :** le [Makeblock mBot2 avec sa carte CyberPi](https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21) (lien affilié Amazon), programmable en blocs puis en Python. Pour choisir selon l'âge : [robot pour 8 ans](/quel-robot-acheter-enfant-8-ans-guide-achat/), [robot pour 10 ans](/quel-robot-acheter-enfant-10-ans-guide-achat/), [kits robot Arduino](/meilleur-robot-educatif-arduino-kit-choisir/).
 
 </div>
+
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Téléchargez sur <strong>mblock.cc</strong>, acceptez l’UAC, installez le pilote CH340, puis ouvrez mBlock et ajoutez votre robot.</p>
+</div><div class="ans-i"><img src="/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp" alt="mBlock 5 sur Windows" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points clés à retenir</h2>
+<ul>
+<li>Source officielle <strong>mblock.cc</strong> uniquement</li>
+<li>Compte admin pour l’installateur ~380 Mo</li>
+<li>Pilote <strong>CH340</strong> après la première connexion USB</li>
+</ul>
+</section>
 
 **mBlock 5 se télécharge gratuitement** sur le site officiel **[mblock.cc](https://www.mblock.cc/en-us/download/)** (installateur Windows d’environ 380 Mo). Ce guide vous accompagne **de A à Z** pour **installer mBlock 5.6** (programmation par blocs Makeblock) sur **Windows 10** ou **Windows 11**. Le numéro exact de version peut évoluer (**5.6.x**) selon le site officiel. Depuis les versions récentes de l’installateur, **après l’acceptation du Contrôle de compte d’utilisateur (UAC)**, l’installation **démarre tout de suite** : il n’y a **plus d’écran** pour la langue par défaut, le dossier d’installation, le menu Démarrer, le raccourci bureau ou un résumé avant la copie des fichiers.
 
@@ -241,66 +266,8 @@ Les **logos** et visuels de marque relèvent du **site Makeblock** et de leurs *
 
 ---
 
-## FAQ — Quand l’installation ne fonctionne pas
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Une fois mBlock installé, chargez les blocs mBot avant le premier téléversement — cela évite la palette Scratch seule.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">SmartScreen bloque l’installateur ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Cliquez Plus d’infos puis Exécuter quand même si le fichier vient de mblock.cc.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pas de port COM après branchement ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Installez le pilote CH340 et utilisez un câble USB données.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Sans droits admin ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Utilisez <a href="/mblock-en-ligne-programmer-sans-installer/">mBlock en ligne</a> dans Chrome.</p></div></details></div></section>
 
-Les causes les plus fréquentes viennent de **Windows Defender / SmartScreen**, d’un **antivirus tiers**, de **droits insuffisants** ou d’un **fichier téléchargé incomplet**. La documentation Makeblock indique notamment que certains **logiciels de sécurité** (antivirus, suites « tout-en-un ») peuvent **bloquer** l’installation ou l’exécution : il faut alors **autoriser** l’application ou l’**ajouter aux exceptions** après vérification que le fichier provient du **site officiel**.
-
-### Windows affiche « Windows a protégé votre PC » ou SmartScreen bloque l’installateur
-
-C’est courant pour des fichiers **récemment téléchargés** ou peu « connus » de SmartScreen, même pour des logiciels légitimes.
-
-1. Vérifiez que le `.exe` vient bien de **[mblock.cc](https://www.mblock.cc/en-us/download/)** ou, en secours, du **lien d’installateur** fourni plus haut dans cet article (pas d’un site inconnu).
-2. Sur l’avertissement, cliquez sur **Informations complémentaires** (ou **More info**), puis **Exécuter quand même** / **Run anyway**.
-3. Si l’option n’apparaît pas : clic droit sur le fichier → **Propriétés** → cochez **Débloquer** en bas si la case existe → **OK**, puis relancez l’installateur.
-
-### L’antivirus ou le pare-feu bloque l’installation (échec, fichier supprimé, quarantaine)
-
-Plusieurs suites de sécurité **interceptent** les installateurs pendant la copie des fichiers. La doc Makeblock recommande notamment de **fermer temporairement** certains logiciels de protection **le temps de l’installation** (puis de les rouvrir), ou d’**ajouter une exception** pour l’installateur / le dossier d’installation.
-
-- Ouvrez votre antivirus et regardez la section **Quarantaine**, **Menaces bloquées** ou **Historique**.
-- Si **mblock** ou l’**installateur** y figure : restaurez le fichier **uniquement** s’il provient du téléchargement officiel, puis ajoutez une **exclusion** pour le dossier d’installation (souvent sous `Program Files`) ou pour l’exécutable.
-- Pour le **pare-feu Windows** : en cas de blocage rare à l’ouverture de mBlock, autorisez l’application quand Windows le propose, ou créez une règle autorisant **mBlock** (voir *Pare-feu Windows Defender* dans les paramètres).
-
-### Rien ne se passe quand je double-clique sur le `.exe`
-
-1. **Clic droit** sur le fichier → **Exécuter en tant qu’administrateur**.
-2. **Propriétés** → onglet **Général** → cochez **Débloquer** si présent.
-3. **Retéléchargez** l’installateur (fichier incomplet ou corrompu : coupure réseau, navigateur qui a interrompu le téléchargement). Comparez la **taille** du fichier avec ce qu’indique le site si une taille est affichée ; supprimez l’ancienne copie avant de retélécharger.
-4. Vérifiez que vous n’êtes pas sur une session **sans droits d’administration** sur un PC d’école ou d’entreprise : dans ce cas, contactez le **service informatique**.
-
-### Message du type « Accès refusé » ou erreur d’écriture dans un dossier
-
-- L’installateur **récent** pose en principe mBlock sous **`Program Files\…`** sans demander le chemin ; en cas d’échec, vérifiez les **droits** sur le disque **C:** et l’absence de **politique** qui bloque l’écriture.
-- Évitez tout scénario où un **logiciel tiers** redirige l’installation vers un dossier personnel **restreint** ou des chemins avec **caractères spéciaux**.
-- Assurez-vous d’avoir confirmé **Oui** à l’**UAC** quand Windows le demande.
-
-### J’ai téléchargé la mauvaise architecture (32 / 64 bits)
-
-Si le PC est en **64 bits** (cas le plus courant), prenez la version **64 bits** sur la page de téléchargement. Une version incompatible peut refuser de s’installer ou mal fonctionner. Vérifiez dans **Paramètres → Système → À propos** le **Type du système d’exploitation**.
-
-### Une ancienne version de mBlock est déjà installée et ça pose problème
-
-1. **Paramètres → Applications → Applications et fonctionnalités** (ou **Panneau de configuration → Programmes**).
-2. Désinstallez **mBlock** (ou **Makeblock mBlock** selon le libellé).
-3. Redémarrez le PC si l’assistant le propose, puis retéléchargez et réinstallez la **dernière version** depuis **mblock.cc**.
-
-### Confusion entre mBlock et mLink
-
-**mBlock** est l’application de programmation par blocs. **mLink** est un **outil séparé** (connexion / usage avec certaines configurations, notamment le web). Si vous installez **mLink** et voyez une erreur liée au **.NET Framework**, suivez les messages à l’écran ou la **[documentation mLink](https://support.makeblock.com/)** : mettre à jour **Windows** et les **composants optionnels .NET** via *Paramètres → Applications → Fonctionnalités facultatives* peut aider selon la version de Windows.
-
-### L’installation semble réussie mais mBlock ne démarre pas
-
-- Même logique qu’au-dessus : **antivirus** qui bloque l’exécutable au premier lancement → exception pour `mblock.exe` (ou nom affiché dans le dossier d’installation).
-- Lancez mBlock en **administrateur** une fois pour tester (clic droit sur le raccourci). Si ça fonctionne, le problème venait souvent des **droits** ou du **blocage temps réel** de l’antivirus.
-- Réinstallez **par-dessus** ou après **désinstallation propre** si le programme est listé mais cassé.
-
-### Espace disque insuffisant
-
-Libérez de la place sur le disque **C:** (vidage de la corbeille, fichiers temporaires, *Paramètres → Stockage*). Prévoyez **au moins ~1,5 à 2 Go** libres : installateur **~380 Mo** + programme installé **~1,05 Go** + marge pour les mises à jour.
-
-### Où demander de l’aide si rien ne fonctionne ?
-
-- **[Centre d’aide Makeblock](https://support.makeblock.com/)** (articles, tickets).
-- **E-mail** souvent indiqué sur le site officiel : **service@makeblock.com** — joignez la **version de Windows**, le **message d’erreur exact** (capture d’écran) et la **version** du fichier téléchargé.
-
-*Les libellés d’erreur et les écrans peuvent varier selon la version de mBlock et de Windows ; les principes ci-dessus correspondent aux cas les plus signalés par les utilisateurs et aux recommandations des éditeurs de logiciels sur Windows.*

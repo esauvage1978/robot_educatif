@@ -1,19 +1,34 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "Install mBot blocks in mBlock 5 (real screenshots)"
-description: "Add mBot or mBot2 as a device in mBlock 5: real interface captures, the orange block palette, model choice and troubleshooting, updated October 2026."
+title: "Install mBot blocks in mBlock 5 (real screenshots) (tutorial)"
+description: "Show orange mBot blocks in mBlock 5: add mBot or mBot2 device, real screenshots and fixes without USB cable."
 updated: "31 October 2026"
 schemaUpdated: "2026-10-31"
+heroImage: "/images/blog/installer-blocs-mbot/etape-02-bibliotheque.webp"
 faqSchema:
-  - question: "Do I need USB to install mBot blocks?"
-    answer: "No. Adding the mBot device in mBlock loads the orange block palette without a cable. USB or Bluetooth is for connecting and uploading your program later."
-  - question: "I only see Scratch blocks, not mBot blocks"
-    answer: "Open Devices, click Add (+), pick mBot or mBot2 for your kit, confirm OK, then click mBot in the list to keep it active."
-  - question: "mBot or mBot2 in the library?"
-    answer: "Classic blue two-motor kit with mCore board → mBot. CyberPi or mBot2 chassis → mBot2. See our mBot vs mBot2 page if unsure."
-  - question: "mBot blocks disappeared after opening another project"
-    answer: "Another device (CyberPi, Ranger…) may be selected under Devices. Click mBot again to restore its block category."
+  - question: "Only Scratch blocks?"
+    answer: "Repeat Devices → Add → mBot → OK."
+  - question: "No mBot in the list?"
+    answer: "Update mBlock from mblock.cc."
+  - question: "Tablet?"
+    answer: "Use the mBlock mobile app."
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>In mBlock 5: <strong>Devices → Add → mBot</strong> (or mBot2). Motor and sensor blocks appear before any upload.</p>
+</div><div class="ans-i"><img src="/capture/mblock_add_mbot.webp" alt="mBlock mBot library" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Key points to remember</h2>
+<ul>
+<li>Classic mBot = <strong>mCore</strong>; mBot2 = <strong>CyberPi</strong></li>
+<li>USB not required for this step</li>
+<li>Click mBot again if another device is active</li>
+</ul>
+</section>
 
 Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. **Amazon.com** is the default shop below; **Amazon.com** links are for US buyers. Check today’s listing — we do not invent local prices.
 
@@ -114,22 +129,6 @@ After confirmation, **mBot** appears under **Devices**. Click it so it stays the
 
 **Extensions** (optional sensors): use **Extension** or **+ Extension** at the bottom of the palette — see [Makeblock support](https://support.makeblock.com) for your part number.
 
-## FAQ
-
-**Are blocks enough to move the robot?**  
-No. Blocks let you **write** the program; you still **connect** the mBot (**USB** recommended at first) and **upload** or test in **Live** mode — see [First steps in mBlock 5](/en/first-steps-mblock-5/).
-
-**Can I use official Scratch instead?**  
-Scratch alone does not drive Makeblock hardware. For mBot, use **mBlock** — compare in [mBlock vs Scratch](/en/mblock-vs-scratch/).
-
-**Do I need a Makeblock account?**  
-Often not to add the device locally; sign-in may be required for cloud projects — not for this step.
-
-**mBot and mBot2: same blocks?**  
-No. mBot2 uses CyberPi and a different palette. Add the exact device that matches the robot on the desk.
-
-**Can I add the blocks in the browser IDE?**  
-Yes, at ide.mblock.cc. Add the mBot device there too; uploading still needs USB or the browser extension.
 
 ## Indicative prices (October 2026)
 
@@ -145,3 +144,9 @@ Verify model (mBot vs mBot2) on the product page before ordering.
 **Next step:** [First mBot program](/en/first-mbot-program/) — upload, board button and a short beep.
 
 *Reviewed 31 October 2026 — Emmanuel Sauvage.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Match the desk hardware (mBot vs mBot2) before class — wrong palette wastes the first 10 minutes.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Only Scratch blocks?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Repeat Devices → Add → mBot → OK.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">No mBot in the list?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Update mBlock from mblock.cc.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Tablet?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Use the mBlock mobile app.</p></div></details></div></section>
+

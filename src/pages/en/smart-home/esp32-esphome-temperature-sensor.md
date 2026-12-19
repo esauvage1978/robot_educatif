@@ -1,9 +1,33 @@
 ---
 layout: ../../../layouts/EnPost.astro
-title: "ESP32 + ESPHome: room temperature sensor for Home Assistant"
-description: "Build a room temperature and humidity sensor with ESP32, DHT22 or BME280 and ESPHome: wiring sketch, a minimal YAML file, and links to the official docs."
+title: "ESP32 + ESPHome: room temperature sensor for Home Assistant (tutorial)"
+description: "DHT22 or BME280 temperature sensor on ESP32 with ESPHome and Home Assistant: 3.3 V wiring, YAML and first automations."
 updated: "2 November 2026"
+heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
+faqSchema:
+  - question: "Unstable readings?"
+    answer: "Shorter cable, solid USB power, pull-ups."
+  - question: "Sensor not found?"
+    answer: "Check I²C address and SDA/SCL pins in YAML."
+  - question: "Where to mount?"
+    answer: "Away from sun and heat sources."
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Wire the sensor at <strong>3.3 V</strong> on safe GPIOs, flash ESPHome, add to Home Assistant, then test a threshold automation.</p>
+</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="ESP32 DevKitC" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Key points to remember</h2>
+<ul>
+<li>Never feed <strong>5 V</strong> into ESP32 GPIO</li>
+<li>BME280 on I²C is often steadier than DHT22</li>
+<li>Test one entity at a time in ESPHome logs</li>
+</ul>
+</section>
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/smart-home/">Smart home guides</a></nav>
 
@@ -97,26 +121,8 @@ Example: turn on radiator plug when below 19 °C between 06:00–22:00—same pa
 
 Prefer no soldering and battery life? Use [Zigbee temperature sensors](/en/smart-home/zigbee-temperature-sensor/) instead.
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Confirm entities in Home Assistant before writing heating automations.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Unstable readings?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Shorter cable, solid USB power, pull-ups.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Sensor not found?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Check I²C address and SDA/SCL pins in YAML.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where to mount?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Away from sun and heat sources.</p></div></details></div></section>
 
-### DHT22 or BME280 for a first sensor?
-
-The DHT22 is cheaper and fine for a room. The BME280 is more stable and also reports pressure. Wiring changes, but the ESPHome idea stays the same.
-
-### Why are the readings too high?
-
-The sensor often sits too close to the ESP32, which warms up. Use 20–30 cm wires and, if needed, an `offset` filter in YAML.
-
-### The DHT22 shows NaN. What now?
-
-Check the wiring, the GPIO pin in the YAML, and set `update_interval` to at least 2 seconds. A loose jumper is a common cause.
-
-### Can I skip soldering?
-
-Yes, with a breadboard and Dupont wires for a first test. For a permanent node, soldered joints or a JST connector last longer. Battery Zigbee sensors remain an alternative.
-
-### Does this work on Wi-Fi 5 GHz?
-
-No. ESP32 boards join 2.4 GHz networks. Guest isolation or a charge-only USB cable also prevent flashing or Wi-Fi.
-
-More DIY paths: [ESP32 smart home project ideas](/en/smart-home/esp32-smart-home-project-ideas/) · [Getting started with smart home](/en/smart-home/getting-started/) · [All smart-home guides](/en/smart-home/)

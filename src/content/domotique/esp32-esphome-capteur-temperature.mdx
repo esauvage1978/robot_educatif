@@ -1,12 +1,36 @@
 ---
-title: "Capteur température ESP32 + ESPHome (tuto Home Assistant)"
-description: "Tutoriel pas à pas : capteur température DHT22 ou BME280 avec ESP32 et ESPHome, câblage, YAML, automatisations et dépannage. Projet DIY pour débutants."
+title: "Capteur température ESP32 + ESPHome (tuto Home Assistant) (tutoriel)"
+description: "Capteur température DHT22 ou BME280 sur ESP32 avec ESPHome et Home Assistant : câblage 3,3 V, YAML et premières automatisations."
 pubDate: 2026-10-18T00:00:00Z
 updatedDate: 2026-11-02
 category: "esp32"
 products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 8
+heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
+faqSchema:
+  - question: "Mesures instables ?"
+    answer: "Pull-up, câble court, alimentation USB fiable."
+  - question: "Capteur non détecté ?"
+    answer: "Adresse I²C et broches SDA/SCL dans le YAML."
+  - question: "Où placer le capteur ?"
+    answer: "À l’ombre, loin du boîtier chauffant."
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Branchez le capteur en <strong>3,3 V</strong> sur GPIO sûres, flashez ESPHome, intégrez dans Home Assistant puis testez une automatisation seuil.</p>
+</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="ESP32 DevKitC" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points clés à retenir</h2>
+<ul>
+<li>Jamais de <strong>5 V</strong> direct sur GPIO ESP32</li>
+<li>BME280 en I²C souvent plus stable que DHT22</li>
+<li>Une entité à la fois dans les logs ESPHome</li>
+</ul>
+</section>
 
 import ProductBox from '../../components/ProductBox.astro';
 
@@ -623,30 +647,6 @@ sensor:
 - BME280 : -40 à +85 °C
 - ESP32-C6 : -40 à +105 °C (puce résistante)
 
-## FAQ
-
-**Quelle différence entre ESP32-C6, S3 et original ESP32 ?**
-**ESP32-C6** : puce RISC-V, WiFi 6, Zigbee/Thread, 20 mA en veille (2026, meilleur). **ESP32-S3** : dual-core Xtensa, pas Zigbee, 40 mA en veille, plus de GPIO (2022). **ESP32 original** : 2016, WiFi 4, 80 mA en veille (obsolète). Pour domotique 2026 : **C6 recommandé**.
-
-**DHT22 ou BME280, lequel choisir ?**
-**DHT22** : facile (1-wire), précision OK (±0,5 °C). **BME280** : I2C, précision +++ (±0,2 °C avec oversampling), bonus pression atmosphérique. Pour projet sérieux : **BME280**. Pour tester : **DHT22**.
-
-**L'ESP32 consomme-t-il beaucoup en veille ?**
-**ESP32-C6 WiFi actif** : 80 mA × 3,3V = 260 mW. Sur batterie 3000 mAh : 37h. **Avec deep sleep** : 0,01 mA → 3 mois. Sur secteur USB : négligeable (2 kWh/an = 0,40 €). Zigbee pur débutants : batterie < 1 an.
-
-**Peut-on utiliser plusieurs capteurs ESP32 dans la même maison ?**
-Oui, créer un appareil ESPHome par ESP32 (noms différents : `capteur-salon`, `capteur-chambre`, etc.). Limite : WiFi (50 clients sur routeur classique). Astuce : 1 ESP32 avec **plusieurs capteurs Dallas DS18B20** (1-wire bus) = 10 capteurs sur 1 ESP32.
-
-**ESPHome fonctionne-t-il sans Home Assistant ?**
-Oui (API standalone), mais **recommandé avec HA** pour dashboard et automatisations. Alternative : MQTT → Node-RED / Domoticz. ESPHome = firmware ESP32, HA = interface.
-
-**Comment sécuriser l'API ESPHome (empêcher accès externe) ?**
-L'**`encryption: key`** chiffre déjà les communications HA ↔ ESP32. Pour bloquer accès LAN : ajouter **`password: "secret"`** dans section `api:`. Pare-feu routeur : bloquer port 6053 externe (ne pas exposer à Internet, pas de port-forwarding).
-
-<div class="shelly-encart">
-<p><strong>En complément de vos montages</strong> — Pour commander un éclairage depuis une boîte d'encastrement : <a href="https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-1-mini-gen4" rel="sponsored nofollow" target="_blank" data-merchant="Shelly" data-product="Shelly 1 Mini Gen4" data-placement="encart_esphome">Shelly 1 Mini Gen4, petit module relais</a> ; avec mesure de puissance : <a href="https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-1pm-mini-gen4" rel="sponsored nofollow" target="_blank" data-merchant="Shelly" data-product="Shelly 1PM Mini Gen4" data-placement="encart_esphome">Shelly 1PM Mini Gen4</a>.</p>
-<p class="shelly-encart-note">Lien affilié : si vous achetez via ce lien, le site peut percevoir une commission, sans surcoût pour vous.</p>
-</div>
 
 ## Pour aller plus loin
 
@@ -662,3 +662,9 @@ L'**`encryption: key`** chiffre déjà les communications HA ↔ ESP32. Pour blo
 
 - [Ouvrir sa porte de garage depuis son smartphone avec un ESP32 et ESPHome](/domotique/ouvrir-porte-garage-smartphone-esp32-esphome/)
 - [Station météo BME280 sur Raspberry Pi avec historique](/domotique/raspberry-pi-station-meteo-bme280-historique/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Validez température et humidité dans HA avant d’écrire des automatisations chauffage.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Mesures instables ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Pull-up, câble court, alimentation USB fiable.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Capteur non détecté ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Adresse I²C et broches SDA/SCL dans le YAML.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Où placer le capteur ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>À l’ombre, loin du boîtier chauffant.</p></div></details></div></section>
+

@@ -1,11 +1,35 @@
 ---
 layout: ../../../layouts/ItPost.astro
-title: "ESP32 e ESPHome: sensore temperatura in Home Assistant"
-description: "Tutorial ESP32 + ESPHome con DHT22 o BME280: cablaggio, YAML, flash, automazioni riscaldamento e FAQ. Progetto DIY per principianti."
+title: "ESP32 e ESPHome: sensore temperatura in Home Assistant (tutorial)"
+description: "Sensore temperatura DHT22 o BME280 su ESP32 con ESPHome e Home Assistant: cablaggio 3,3 V, YAML e automazioni."
 updated: "2 novembre 2026"
 shareTitle: "Sensore temp ESP32 ESPHome"
 shareDescription: "Costruire un sensore temperatura Wi-Fi con ESP32 e ESPHome."
+heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
+faqSchema:
+  - question: "Letture instabili?"
+    answer: "Cavo corto e alimentazione USB stabile."
+  - question: "Sensore assente?"
+    answer: "Indirizzo I²C e pin nel YAML."
+  - question: "Dove montarlo?"
+    answer: "Ombra, lontano da fonti di calore."
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p>Cablare a <strong>3,3 V</strong>, flash ESPHome, integrare in Home Assistant e testare una soglia.</p>
+</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="ESP32 DevKitC" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Punti chiave</h2>
+<ul>
+<li>Mai <strong>5 V</strong> diretto su GPIO ESP32</li>
+<li>BME280 su I²C spesso più stabile del DHT22</li>
+<li>Un’entità alla volta nei log ESPHome</li>
+</ul>
+</section>
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/it/domotica/">Domotica</a> · ESP32 temperatura ESPHome</nav>
 
@@ -320,22 +344,6 @@ automation:
 </table>
 </div>
 
-## FAQ
-
-**ESPHome senza Home Assistant?**  
-Possibile in teoria, ma questo tutorial assume HA — è l’integrazione più semplice per automazioni.
-
-**DHT22 o BME280?**  
-**DHT22** per imparare; **BME280** se volete pressione e stabilità I2C.
-
-**ESP32 alimentato a batteria?**  
-Sì con deep sleep — progetto più avanzato; per salone usate USB 5 V.
-
-**Meglio Zigbee?**  
-Zigbee: pile, mesh, nessun cablaggio. ESP32: controllo totale, cablato, ideale per maker — [confronto sensori](/it/domotica/sensore-temperatura-zigbee/).
-
-**Quale centralina?**  
-Qualsiasi HA con add-on ESPHome; [Green vs Pi 5](/it/domotica/home-assistant-green-vs-raspberry-pi-5/) se dovete ancora scegliere l’hardware.
 
 ## Per approfondire
 
@@ -348,3 +356,9 @@ Qualsiasi HA con add-on ESPHome; [Green vs Pi 5](/it/domotica/home-assistant-gre
 ---
 
 *Affiliazione Amazon.it: tag **roboteducat0f-21**. Componenti generici: verificate compatibilità ESPHome prima dell’acquisto.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Confermate le entità in Home Assistant prima delle automazioni riscaldamento.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Letture instabili?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Cavo corto e alimentazione USB stabile.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Sensore assente?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Indirizzo I²C e pin nel YAML.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Dove montarlo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ombra, lontano da fonti di calore.</p></div></details></div></section>
+

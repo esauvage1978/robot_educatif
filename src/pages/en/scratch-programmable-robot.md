@@ -1,14 +1,33 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "Which programmable robot for Scratch in 2026?"
-description: "Which robot to program with Scratch or Scratch-like blocks (mBlock, MakeCode)? mBot, Codey Rocky, mBot2, CyberPi, and micro:bit by age."
+title: "Which programmable robot for Scratch in 2026? (tutorial)"
+description: "Scratch programmable robot choice: Tale-Bot, mBot, Spike — age, blocks vs text and budget for home or classroom."
 updated: "26 October 2026"
+heroImage: "/images/blog-thumbnails/robot-programmable-scratch-lequel-choisir.webp"
 faqSchema:
-  - question: "Does Scratch compatible mean the official Scratch editor?"
-    answer: "Not always. Official Scratch at scratch.mit.edu has hardware extensions for a few devices, including micro:bit and some older LEGO Education ranges. mBlock is built on Scratch 3, so the blocks look familiar and it can drive Makeblock robots, then move to Python. MakeCode and many manufacturer apps use snap-together blocks with a different interface."
-  - question: "Which block robot fits a child who already uses Scratch at school?"
-    answer: "For continuity with school, prefer official Scratch or mBlock. Ages 6–8 starting Scratch: Codey Rocky, already assembled. Ages 8–12 who like to build: mBot. Age 10 and up, aiming at Python: mBot2. A child who already builds games with variables and clones will be bored by an arrow-only robot; start with mBot or mBot2. This page does not print a dated price: each button opens Amazon so you can check today's price."
+  - question: "Scratch.org with mBot?"
+    answer: "You need mBlock for Makeblock robots."
+  - question: "mBot minimum age?"
+    answer: "Often 8+ with teacher or parent help."
+  - question: "No computer?"
+    answer: "Tale-Bot or screen-free kits."
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Ages 4–6: <strong>Tale-Bot</strong>; 8–12: <strong>mBot</strong> with mBlock; teens: Arduino or Python tracks.</p>
+</div><div class="ans-i"><img src="/images/blog-thumbnails/robot-programmable-scratch-lequel-choisir.webp" alt="Scratch educational robot" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Key points to remember</h2>
+<ul>
+<li>Plain Scratch does not drive Makeblock hardware</li>
+<li>Check batteries, Bluetooth and tablet support</li>
+<li>Read <a href="/en/mbot-vs-mbot2/">mBot vs mBot2</a> before buying</li>
+</ul>
+</section>
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
@@ -141,3 +160,9 @@ The **micro:bit** is a small programmable board widely used in middle school: 25
 - [Scratch activity: draw a square](/en/scratch-activity-square/)
 - [A robot for a 7-year-old: which one?](/en/best-robot-for-a-7-year-old/)
 - [Best programmable robot for a child in 2026](/en/best-programmable-robot-for-kids/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Match software to the robot on the desk — switching brands mid-year wastes class time.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Scratch.org with mBot?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>You need mBlock for Makeblock robots.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">mBot minimum age?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Often 8+ with teacher or parent help.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">No computer?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Tale-Bot or screen-free kits.</p></div></details></div></section>
+

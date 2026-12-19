@@ -1,7 +1,7 @@
 ---
 title: "mBlock en ligne gratuit : ouvrir ide.mblock.cc (Scratch, Python, sans install)"
 headline: "mBlock en ligne (ide.mblock.cc) : programmer sans rien installer"
-description: "Accès direct à ide.mblock.cc : mBlock en ligne gratuit en français, blocs Scratch et Python dans Chrome ou Edge, sans téléchargement ni compte obligatoire. Lien officiel + connexion mBot USB."
+description: "mBlock en ligne sur ide.mblock.cc : Scratch et Python dans Chrome sans installation, connexion USB mBot et sauvegarde .mblock locale."
 pubDate: "2026-04-18"
 updatedDate: "2026-12-04"
 heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
@@ -24,16 +24,12 @@ relatedLinks:
   - title: "Premiers pas dans mBlock 5"
     href: "/premier-pas-avec-mblock-5/"
 faqSchema:
-  - question: "Comment ouvrir mBlock en ligne en français gratuitement ?"
-    answer: "Ouvrez directement https://ide.mblock.cc dans Google Chrome ou Microsoft Edge. Si l'interface s'affiche en anglais, cliquez sur l'icône en forme de globe en haut à gauche et sélectionnez Français. Aucun téléchargement ni compte n'est requis pour coder."
-  - question: "Peut-on programmer un vrai robot mBot ou mBot2 avec mBlock en ligne ?"
-    answer: "Oui : dans Chrome ou Edge, mBlock en ligne utilise WebSerial / WebUSB ou le petit utilitaire mLink pour dialoguer avec le port USB (CH340) ou le Bluetooth du mBot, mBot2 (CyberPi), Codey Rocky et Arduino."
-  - question: "Comment sauvegarder son projet sur mBlock en ligne sans créer de compte ?"
-    answer: "Cliquez sur Fichier → Enregistrer sur votre ordinateur. Votre navigateur télécharge immédiatement un fichier .mblock que vous pourrez rouvrir plus tard via Fichier → Ouvrir depuis votre ordinateur."
-  - question: "Quand faut-il préférer mBlock 5 installé sur PC plutôt que mBlock en ligne ?"
-    answer: "Si votre connexion Internet est coupée en classe, ou si vous téléversez fréquemment des programmes hors ligne et mettez à jour le firmware USB du mBot, l'application complète mBlock 5 sur PC/Mac reste plus confortable."
-  - question: "Firefox ou Safari suffisent-ils pour un mBot ?"
-    answer: "Non pour toutes les fonctions matérielles Makeblock. Copiez https://ide.mblock.cc/ dans Google Chrome ou Microsoft Edge, seuls navigateurs pleinement compatibles."
+  - question: "Interface en anglais ?"
+    answer: "Globe en haut à gauche → Français."
+  - question: "mBot sans USB ?"
+    answer: "Blocs visibles sans câble ; upload nécessite USB/mLink."
+  - question: "Firefox suffit ?"
+    answer: "Non pour WebSerial — utilisez Chrome."
 ---
 
 <div class="callout-quick" style="border:2px solid #2563eb;border-radius:12px;padding:1rem 1.25rem;margin:0.75rem 0 1.5rem;background:#eff6ff;color:#1e293b;">
@@ -46,6 +42,24 @@ faqSchema:
   <li><strong>Vous préférez l'application complète hors ligne ?</strong> Consultez notre guide <a href="/telecharger-mblock-5-gratuit-guide-2026/">Télécharger mBlock 5 Gratuit (PC Windows 10/11, Mac)</a>.</li>
 </ul>
 </div>
+
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Ouvrez <strong>ide.mblock.cc</strong> dans Chrome ou Edge, choisissez le robot, branchez l’USB si besoin ; sauvegardez en .mblock sur le disque.</p>
+</div><div class="ans-i"><img src="/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp" alt="mBlock en ligne" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points clés à retenir</h2>
+<ul>
+<li>Chrome ou Edge obligatoire pour le matériel Makeblock</li>
+<li>Fichier → Enregistrer sur votre ordinateur pour le .mblock</li>
+<li>App PC si la classe est hors ligne souvent</li>
+</ul>
+</section>
 
 <p><strong>mBlock en ligne</strong> (accessible gratuitement sur <strong><a href="https://ide.mblock.cc/" rel="noopener noreferrer" target="_blank">ide.mblock.cc</a></strong>) permet de programmer en blocs (type Scratch 3) et en Python <strong>directement dans votre navigateur web</strong>, sans installer le logiciel complet de 1 Go. C'est la solution idéale sur un <strong>Chromebook</strong>, sur un <strong>PC d'école ou de collège sans droits administrateur</strong>, ou pour démarrer un atelier en moins de 30 secondes. Si vous <strong>pouvez installer</strong> mBlock sur le poste (firmware, USB stable, travail hors ligne), préférez plutôt [Télécharger mBlock 5 Gratuit](/telecharger-mblock-5-gratuit-guide-2026/) puis [Installer mBlock 5 sous Windows 10/11](/installer-mblock-5-sous-windows-10/) — ou consultez [quel logiciel mBlock choisir](/logiciel-mblock-makeblock-mbot-quel-choisir/) pour comparer les options.</p>
 
@@ -193,4 +207,9 @@ Dès que vous travaillez hors connexion ou que vous devez mettre à jour le firm
 ### Firefox ou Safari suffisent-ils pour un mBot ?
 
 Non pour toutes les fonctions matérielles Makeblock. Copiez `https://ide.mblock.cc/` dans **Google Chrome** ou **Microsoft Edge**, seuls navigateurs pleinement compatibles.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Gardez un raccourci vers ide.mblock.cc sur les postes verrouillés : c’est la solution la plus rapide sans droits admin.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Interface en anglais ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Globe en haut à gauche → Français.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">mBot sans USB ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Blocs visibles sans câble ; upload nécessite USB/mLink.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Firefox suffit ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Non pour WebSerial — utilisez Chrome.</p></div></details></div></section>
 

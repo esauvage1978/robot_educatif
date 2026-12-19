@@ -1,11 +1,35 @@
 ---
 layout: ../../../layouts/DePost.astro
-title: "ESP32-Temperatursensor mit ESPHome für Home Assistant"
-description: "Schritt für Schritt: DHT22 oder BME280 am ESP32-C6, Verdrahtung, YAML, OTA und Heiz-Automatisierung — 2,4-GHz-WLAN, ohne Schuko-Eingriff."
+title: "ESP32-Temperatursensor mit ESPHome für Home Assistant (Tutorial)"
+description: "DHT22 oder BME280 Temperatursensor am ESP32 mit ESPHome und Home Assistant: 3,3-V-Verdrahtung, YAML und Automationen."
 updated: "2. November 2026"
 shareTitle: "ESP32-Temperatursensor mit ESPHome"
 shareDescription: "DHT22 oder BME280 verdrahten, in Home Assistant einbinden, typische Fehler vermeiden."
+heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
+faqSchema:
+  - question: "Werte springen?"
+    answer: "Kurzes Kabel, gute USB-Versorgung."
+  - question: "Sensor fehlt?"
+    answer: "I²C-Adresse und Pins im YAML."
+  - question: "Montageort?"
+    answer: "Schatten, weg von Wärme."
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p>Sensor an <strong>3,3 V</strong> und freie GPIO, ESPHome flashen, in Home Assistant einbinden, Schwellwert testen.</p>
+</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="ESP32 DevKitC" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Die wichtigsten Punkte</h2>
+<ul>
+<li>Kein <strong>5 V</strong> direkt an GPIO</li>
+<li>BME280 per I²C oft stabiler als DHT22</li>
+<li>Entitäten nacheinander in Logs prüfen</li>
+</ul>
+</section>
 
 <nav class="breadcrumb" aria-label="Brotkrumen"><a href="/de/smart-home/">Smart Home</a> · ESP32-Temperatursensor</nav>
 
@@ -120,14 +144,8 @@ Heizung oder [Zigbee-Steckdose](/de/smart-home/smarte-steckdosen/) bei &lt; 19 �
 </table>
 </div>
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Messwerte in Home Assistant bestätigen, dann Heiz-Automationen.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Werte springen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Kurzes Kabel, gute USB-Versorgung.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Sensor fehlt?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>I²C-Adresse und Pins im YAML.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Montageort?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Schatten, weg von Wärme.</p></div></details></div></section>
 
-**ESP32 oder fertiger Zigbee-Sensor?**  
-**ESP32**: günstig, flexibel, USB-Strom. **Zigbee**: batteriebetrieben, weniger Kabel — [Vergleich Zigbee-Temperatur](/de/smart-home/zigbee-temperatursensor/).
-
-**Brauche ich ESPHome als Add-on?**  
-Am einfachsten ja, auf dem gleichen Host wie Home Assistant; alternativ ESPHome CLI auf dem PC.
-
-Plug-and-play ohne Basteln: [Zigbee-Temperatursensor](/de/smart-home/zigbee-temperatursensor/). Mehr Ideen: [ESP32-Projekte](/de/smart-home/esp32-smart-home-projektideen/).
-
-[Alle Smart-Home-Ratgeber](/de/smart-home/)

@@ -1,6 +1,6 @@
 ---
-title: "Arduino C — types, variables et constantes (20 exercices)"
-description: "Types Arduino utiles au robot : int, unsigned long, float, bool et constantes. Vingt exercices corrigés pour choisir la variable qui convient au robot."
+title: "Arduino C — types, variables et constantes (20 exercices) (tutoriel)"
+description: "Types et variables en Arduino C : int, float, bool, const et portée — leçon 2 pour structurer un sketch mBot ou capteur sans erreurs."
 pubDate: 2026-04-02
 updatedDate: 2026-11-04
 series: "Arduino C"
@@ -16,8 +16,32 @@ categories:
   - "Arduino"
   - "Programmation"
   - "Débutant"
+heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
+faqSchema:
+  - question: "Variable hors de portée ?"
+    answer: "Déclarez en global ou passez en paramètre."
+  - question: "float imprécis ?"
+    answer: "Normal — arrondir pour l’affichage."
+  - question: "const ou #define ?"
+    answer: "<code>const</code> est préféré en moderne C++."
 ---
 <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/programmation/arduino-c/">Arduino C</a> · Types et variables</nav>
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Déclarez <strong>int</strong>, <strong>float</strong> et <strong>bool</strong> avant <code>setup()</code> ; utilisez <code>const</code> pour les broches et noms explicites.</p>
+</div><div class="ans-i"><img src="/images/illustrations/c-arduino-types-variables.webp" alt="Arduino C variables" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points clés à retenir</h2>
+<ul>
+<li>Variables globales pour capteurs partagés</li>
+<li><code>const int</code> pour les numéros de broches</li>
+<li>Éviter les noms d’une seule lettre hors boucles</li>
+</ul>
+</section>
 
 > **Réponse directe (novembre 2026)** — Sur Arduino, déclarez le **type** (`int`, `float`, `bool`, `char[]`) avant usage ; `const` pour les broches ; `unsigned long` pour **`millis()`** (millisecondes depuis le démarrage). Les noms sont sensibles à la casse ; un `;` manquant bloque toute la compilation.
 
@@ -378,17 +402,8 @@ void loop() {}</code></pre>
 
 → [Leçon 3 — conditions, capteurs et actionneurs](/c-arduino-conditions-capteurs-actionneurs/) · [Leçon 4 — fonctions et modularité](/c-arduino-fonctions-modularite-bonnes-pratiques/) · [Hub Arduino C](/programmation/arduino-c/)
 
-## FAQ
-
-**Quelle différence entre `int` et `unsigned long` ?**  
-`int` pour compteurs et vitesses entières ; `unsigned long` pour stocker le résultat de **`millis()`** sans débordement prématuré.
-
-**Puis-je utiliser `String` partout ?**  
-Sur Arduino UNO (2 Ko de RAM), préférez **`Serial.print`** avec des `int` plutôt que des objets **`String`** globaux qui fragmentent la mémoire.
-
-**Et sur mBot / mBlock ?**  
-Même logique en mode Arduino C — voir [mon premier programme mBot](/mon-premier-programme-mbot/).
-
-**`const int` ou `#define` pour une broche ?**  
-Préférez **`const int LED_PIN = 13;`** : le compilateur vérifie le type, contrairement à **`#define`** qui fait un simple remplacement texte sans contrôle.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Relisez vos déclarations avant le premier upload : la moitié des erreurs de compilation viennent d’un typo de type.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Variable hors de portée ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Déclarez en global ou passez en paramètre.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">float imprécis ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Normal — arrondir pour l’affichage.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">const ou #define ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><code>const</code> est préféré en moderne C++.</p></div></details></div></section>
 
