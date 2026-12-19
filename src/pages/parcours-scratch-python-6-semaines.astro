@@ -1,11 +1,23 @@
 ---
 import RobotToolLayout from '../layouts/RobotToolLayout.astro';
 import ScratchPythonChecklist from '../components/ScratchPythonChecklist.astro';
-import { PARCOURS_PAGE, PARCOURS_FAQ } from '../data/scratchPython6Weeks.mjs';
+import { PARCOURS_PAGE, PARCOURS_FAQ, PARCOURS_WEEKS } from '../data/scratchPython6Weeks.mjs';
 import { withBase } from '../lib/siteUrl';
 
 const pubDate = new Date('2026-10-24T00:00:00Z');
 const updatedDate = new Date('2026-11-19T03:00:00+01:00');
+
+const extendedFaq = [
+	...PARCOURS_FAQ,
+	{
+		question: 'Combien de temps par séance ?',
+		answer: 'Comptez environ 1 h par case de la checklist ; les semaines 4 à 6 peuvent s’étaler si la classe découvre Python au terminal pour la première fois.',
+	},
+	{
+		question: 'Peut-on suivre le parcours sans imprimante ?',
+		answer: 'Oui : la progression est mémorisée dans le navigateur sur cette page ; la checklist reste cochable depuis un poste ou une tablette.',
+	},
+];
 ---
 
 <RobotToolLayout
@@ -16,10 +28,36 @@ const updatedDate = new Date('2026-11-19T03:00:00+01:00');
 	articlePath="/parcours-scratch-python-6-semaines/"
 	hubLabel="Programmation"
 	hubPath="/programmation/"
-	faqSchema={PARCOURS_FAQ}
+	faqSchema={extendedFaq}
 	heroImage={withBase('/images/models/makeblock-mbot-mcore.webp')}
 >
 	<p>{PARCOURS_PAGE.intro}</p>
+
+	<section id="cat-answer">
+		<div class="rx">
+			<div class="ans rx-ans">
+				<div class="ans-t">
+					<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+					<p>
+						<strong>Six semaines</strong> : Scratch (S1), mBot en mBlock (S2–3), pont Python dans mBlock (S4), Python au
+						terminal (S5), projet libre (S6) — une checklist à cocher, ~1 h par séance, robot en binôme dès la S2.
+					</p>
+				</div>
+				<div class="ans-i">
+					<img
+						src={withBase('/images/models/makeblock-mbot-mcore.webp')}
+						alt="mBot Makeblock pour le parcours Scratch vers Python"
+						width="1200"
+						height="900"
+						loading="eager"
+						decoding="async"
+						data-pagefind-meta="image"
+					/>
+				</div>
+			</div>
+		</div>
+	</section>
+
 	<figure>
 		<img
 			src={withBase('/images/models/makeblock-mbot-mcore.webp')}
@@ -35,9 +73,75 @@ const updatedDate = new Date('2026-11-19T03:00:00+01:00');
 		<a href={withBase('/go/az-fr-1aa86e758c/')} rel="sponsored nofollow noopener" target="_blank">mBot2</a>
 		· <a href={withBase('/calculateur-budget-robot-classe/')}>calculateur budget classe</a>.
 	</p>
+
+	<h2 id="tutoriel">Tutoriel : déroulé semaine par semaine</h2>
+	<p>
+		Chaque bloc ci-dessous reprend l’objectif pédagogique et les liens du site à traiter dans l’ordre. La{' '}
+		<strong>checklist interactive</strong> plus bas enregistre vos cases cochées localement.
+	</p>
+
+	{
+		PARCOURS_WEEKS.map((w) => (
+			<section>
+				<h3>
+					Semaine {w.week} — {w.title}
+				</h3>
+				<p>
+					<strong>Objectif :</strong> {w.goal}
+				</p>
+				<ul>
+					{w.items.map((item) => (
+						<li>
+							<a href={withBase(item.href)}>{item.label}</a>
+						</li>
+					))}
+				</ul>
+			</section>
+		))
+	}
+
+	<h2 id="checklist">Checklist imprimable</h2>
 	<ScratchPythonChecklist />
 	<p>
 		Installer l’environnement : <a href={withBase('/installer-mblock-5-sous-windows-10/')}>mBlock 5</a> ·{' '}
 		<a href={withBase('/programmation/python/')}>parcours Python du site</a>.
 	</p>
+
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+		<div class="rx">
+			<article class="cmp-c v">
+				<div class="brand">
+					<b>Parcours classe</b>
+				</div>
+				<div>
+					<h3 class="pname">Scratch → Python (6 sem.)</h3>
+				</div>
+				<div class="feat">
+					<p>
+						Commencez sans robot en semaine 1, ajoutez un <a href={withBase('/go/az-fr-1d10774f85/')} rel="sponsored nofollow noopener">mBot</a> par
+						binôme en semaine 2, et terminez par un projet au choix (pendu ou capteurs mBot) après la semaine 5.
+					</p>
+				</div>
+			</article>
+		</div>
+	</section>
+	<section class="gt-faq" aria-labelledby="gt-faq-title">
+		<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+		<div class="gt-faq__list">
+			{
+				extendedFaq.map((item) => (
+					<details class="gt-fold gt-fold--faq">
+						<summary>
+							<span class="gt-fold__label">{item.question}</span>
+							<span class="gt-fold__chev" aria-hidden="true" />
+						</summary>
+						<div class="gt-fold__answer">
+							<p>{item.answer}</p>
+						</div>
+					</details>
+				))
+			}
+		</div>
+	</section>
 </RobotToolLayout>

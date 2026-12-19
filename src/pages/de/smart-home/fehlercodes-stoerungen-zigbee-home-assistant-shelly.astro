@@ -16,6 +16,62 @@ const pubDate = new Date('2026-10-24T00:00:00Z');
 	articlePath="/de/smart-home/fehlercodes-stoerungen-zigbee-home-assistant-shelly/"
 	hubLabel="Smart Home"
 	repairGuide={true}
+	image="/images/products/sonoff-zbdongle-e.webp"
 >
+	<section id="cat-answer">
+		<div class="rx">
+			<div class="ans rx-ans">
+				<div class="ans-t">
+					<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+					<p>
+						<strong>Error 205</strong>, No network route, Interview failed oder Shelly offline: nach Stack filtern
+						(Zigbee2MQTT, ZHA, Shelly, Homey) — jeder Eintrag nennt Dauer, Werkzeug und Lösung vor den Logs.
+					</p>
+				</div>
+				<div class="ans-i">
+					<img
+						src="/images/products/sonoff-zbdongle-e.webp"
+						alt="Zigbee-Stick für Smart-Home-Fehlersuche"
+						width="1200"
+						height="900"
+						loading="eager"
+						decoding="async"
+						data-pagefind-meta="image"
+					/>
+				</div>
+			</div>
+		</div>
+	</section>
 	<TroubleshootingHubContent lang={lang} />
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+		<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+		<div class="rx">
+			<article class="cmp-c v">
+				<div class="feat">
+					<p>
+						Bei hängender Kopplung Gerät an den Coordinator halten und Zigbee-Kanal fixieren — ein aktueller
+						<a href="/go/az-de-268943419b/" rel="sponsored nofollow noopener">ZBDongle-E</a> behebt die meisten
+						Error-205-Fälle in Mietwohnung und Eigenheim.
+					</p>
+				</div>
+			</article>
+		</div>
+	</section>
+	<section class="gt-faq" aria-labelledby="gt-faq-title">
+		<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+		<div class="gt-faq__list">
+			<details class="gt-fold gt-fold--faq">
+				<summary><span class="gt-fold__label">Error 205 Z2M?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+				<div class="gt-fold__answer"><p>Unter 1 m Abstand, Kopplung am Gerät, fester Kanal, Z2M neu starten.</p></div>
+			</details>
+			<details class="gt-fold gt-fold--faq">
+				<summary><span class="gt-fold__label">No network route?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+				<div class="gt-fold__answer"><p>Stromversorgte Zigbee-Steckdose als Router dazwischen.</p></div>
+			</details>
+			<details class="gt-fold gt-fold--faq">
+				<summary><span class="gt-fold__label">Shelly offline?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+				<div class="gt-fold__answer"><p>2,4-GHz-WLAN, DHCP-Reservierung, Strom aus/ein testen.</p></div>
+			</details>
+		</div>
+	</section>
 </DomotiqueToolLayout>

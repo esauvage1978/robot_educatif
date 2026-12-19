@@ -11,6 +11,7 @@ faqSchema:
     answer: "Constantes para casilla vacía, jugador 1 (luego X), jugador 2 (O). Los números simplifican la lógica en la lista."
   - question: "¿Cómo compruebo el capítulo 1?"
     answer: "Ejecuta python puissance4_chapitre_01.py: verás Grille 6 x 7 creee, última fila con un 1 en el índice 3 (tres fichas en la misma columna), Grille pleine ? False y el OK hacia el capítulo 2."
+heroImage: "/images/lot10/puissance4-ch1-terminal-output.webp"
 ---
 
 Algunos enlaces son de afiliado. **Amazon.es** es la tienda por defecto. Comprueba el precio del día — no inventamos importes.
@@ -18,6 +19,13 @@ Algunos enlaces son de afiliado. **Amazon.es** es la tienda por defecto. Comprue
 **Respuesta directa (octubre de 2026)** — Colocas la **base** de **Conecta 4** en **Python 3**: **cuadrícula 6×7** como **lista de listas**, **constantes** (`VIDE`, `J1`, `J2`) y **`grille_pleine`** para un futuro **empate**. Aún sin gráficos: trabajas en la **terminal** (ventana de texto con `python archivo.py`). Descarga **`puissance4_chapitre_01.py`**; sigue el [capítulo 2 — visualización y gravedad](/python-puissance-4-2-affichage-gravite/).
 
 **Serie Conecta 4 (6 partes)** — [Índice](/programmation/puissance-4/) · **1 — cuadrícula (esta página)** · [2](/python-puissance-4-2-affichage-gravite/) · [3](/python-puissance-4-3-coup-alternance/) · [4](/python-puissance-4-4-quatre-alignes/) · [5](/python-puissance-4-5-match-nul/) · [6 — juego completo](/es/python-conecta-4-6-juego-completo/)
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p><strong>Cuadrícula 6×7</strong> como lista de listas, constantes <code>VIDE</code>/<code>J1</code>/<code>J2</code> y <code>grille_pleine()</code> — base para gravedad y victoria en los capítulos 2–6.</p>
+</div><div class="ans-i"><img src="/images/lot10/puissance4-ch1-terminal-output.webp" alt="Terminal Conecta 4 capítulo 1" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 | Dato | Detalle |
 | --- | --- |
@@ -131,6 +139,11 @@ Otras series: [ahorcado](/programmation/pendu/), [batalla naval](/programmation/
 ## Siguiente
 
 [Capítulo 2 — visualización y gravedad](/python-puissance-4-2-affichage-gravite/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Si <code>puissance4_chapitre_01.py</code> muestra una cuadrícula 6×7 vacía, puedes seguir al <a href="/python-puissance-4-2-affichage-gravite/">capítulo 2</a> sin sorpresas.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Por qué 6×7?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Tablero clásico de Conecta 4 con gravedad en las columnas.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿VIDE, J1, J2?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Constantes para vacío y jugadores 1 y 2 en la lista.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Comprobar capítulo 1?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><code>python puissance4_chapitre_01.py</code> en la carpeta de descarga.</p></div></details></div></section>
 
 ## Amazon (socio)
 

@@ -3,9 +3,22 @@ layout: ../../../layouts/ItPost.astro
 title: "Cablaggio ESP32: GPIO, 3,3 V, pull-up"
 description: "Cablare un ESP32-C6 senza danni: 3,3 V, pin da evitare, pull-up, resistenza LED, massa comune e test. Materiale, schema GPIO, YAML ESPHome e Home Assistant"
 updated: "30 ottobre 2026"
+heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
+faqSchema:
+  - question: "Posso collegare 5 V direttamente a un GPIO?"
+    answer: "No — solo 3,3 V o adattamento di livello."
+  - question: "Quale scheda usa questo tutorial?"
+    answer: "ESP32-C6-DevKitC-1 come riferimento; verificate i pin sulla vostra scheda."
 ---
 
 Cablare un ESP32, una piccola scheda elettronica con Wi-Fi, richiede il rispetto di poche regole semplici, ma ignorarne una sola basta a bruciare un pin o ad avere misure instabili. Questo tutorial raccoglie le basi utili ai [progetti ESP32 del sito](/it/domotica/progetti-esp32-domotica/), con la ESP32-C6-DevKitC-1 come scheda di riferimento. Imparerete cosa sono i GPIO, i pin metallici allineati sul bordo della scheda, come scegliere quello giusto e come collegare in sicurezza un pulsante e un LED.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p>Su ESP32: <strong>3,3 V</strong> sui GPIO, evitare pin di boot, <strong>pull-up</strong> su ingressi, resistenza sul LED — provate su breadboard prima di chiudere la scheda.</p>
+</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="ESP32-C6 DevKitC cablaggio" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
 
 **Risultato atteso:** saper scegliere un pin, collegare un pulsante e un LED senza rischi e provare il montaggio con ESPHome. **Durata:** 30 minuti. **Difficoltà:** principiante.
 
@@ -92,5 +105,10 @@ Questi due estratti non sono stati eseguiti su una scheda per questo articolo; s
 | Un componente è caldo | Cortocircuito o polarità errata | Scollegate subito e ricontrollate |
 
 Per andare oltre: [flashare una scheda](/it/domotica/flashare-esp32-esphome/) e [aggiornare senza cavo](/it/domotica/aggiornamenti-ota-esphome/). Documentazione ufficiale: [ESP32-C6-DevKitC-1, Espressif](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/user_guide.html).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Testate su breadboard, un GPIO alla volta, prima di chiudere la scheda: è la migliore protezione contro un pin di configurazione bruciato. Scheda consigliata: <a href="/go/az-it-0f514360b9/" rel="sponsored nofollow noopener">ESP32 DevKit su Amazon.it</a>.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">5 V su GPIO?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — solo 3,3 V o adattatore di livello.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pull-up?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Interno in ESPHome o resistenza esterna su pulsanti.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pin da evitare?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>GPIO di boot e USB seriale sulla DevKitC-1.</p></div></details></div></section>
 
 <small>Aggiornato il 30 ottobre 2026. Verificate i numeri dei pin della vostra scheda prima di ogni cablaggio.</small>
