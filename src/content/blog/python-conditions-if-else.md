@@ -473,6 +473,3 @@ Les [boucles](/python-boucles-for-while/) répètent des actions : par exemple p
 </div>
 </section>
 
-## Amazon (partenaire)
-
-- Algorithmique et Python débutant

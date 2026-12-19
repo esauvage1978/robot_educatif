@@ -215,6 +215,3 @@ a.update(Counter({"INFO": 2, "ERROR": 1}))</code></pre>
 </div>
 </section>
 
-## Amazon (partenaire)
-
-- Python asyncio livre

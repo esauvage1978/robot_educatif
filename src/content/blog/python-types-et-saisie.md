@@ -2,7 +2,7 @@
 title: "Python — types de base et saisie clavier (input)"
 description: "int, float, str, bool ; type(), conversions, input() et strip() ; pièges et 20 exercices avec solutions repliables."
 pubDate: 2026-03-28
-updatedDate: 2026-03-29
+updatedDate: "2026-12-19"
 heroImage: "../../../public/images/illustrations/python-types-et-saisie.webp"
 series: Python
 seriesOrder: 3

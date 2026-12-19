@@ -63,8 +63,6 @@ faqSchema:
 
 <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/marques/">Marques</a> · LEGO Education</nav>
 
-> **Réponse directe (novembre 2026)** — **LEGO Education** reste la référence quand un enfant veut **construire avec des briques Technic** puis **programmer** un hub : gammes **SPIKE** (Essential et Prime), **WeDo 2.0** pour le cycle 2, et **BricQ** pour des séances sciences sans toujours coder. Depuis le **30 juin 2026**, SPIKE n'est plus vendu en direct par LEGO : vérifiez les **stocks revendeurs** avant d'acheter.
-
 <p><em>Mis à jour le 16 novembre 2026.</em></p>
 
 <div class="article-toc" role="navigation" aria-label="Sommaire">

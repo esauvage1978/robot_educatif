@@ -30,25 +30,20 @@ faqSchema:
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p><strong>Python avancé — packaging moderne avec pyproject.toml</strong> — Packaging Python moderne : pyproject.toml, métadonnées PEP 621, wheel et commande console. Vingt exercices pour livrer un petit outil utilisable en console.</p>
+<p>Le fichier <strong>pyproject.toml</strong> (PEP 621) décrit nom, version et dépendances ; un <strong>build backend</strong> produit un <strong>wheel</strong> et un point d’entrée <code>console_scripts</code> pour installer votre CLI avec <code>pip install .</code>.</p>
 </div><div class="ans-i"><img src="/images/illustrations/python-av-packaging-pyproject.webp" alt="Python avancé — packaging moderne avec pyproject.toml" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Points à vérifier avant de continuer</h2>
-<ul>
-<li>Relire les prérequis du tutoriel</li>
-<li>Tester sur une petite version avant le projet complet</li>
-<li>Garder une sauvegarde de vos fichiers</li>
-</ul>
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant d’emballer</h2>
+<p class="gt-section-intro">Python avancé — packaging : quatre pièges fréquents sur un premier pyproject.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Arborescence</h3><p class="gt-point__text">Préférez <code>src/mon_pkg/</code> pour éviter d’importer le dossier courant par accident.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Entry point</h3><p class="gt-point__text">La clé <code>[project.scripts]</code> doit pointer vers une fonction <code>main()</code> testée.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">venv</h3><p class="gt-point__text">Construisez et installez dans un environnement virtuel dédié.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Version</h3><p class="gt-point__text">Incrémentez <code>version</code> à chaque wheel publiée — pip ne « devine » pas le contenu.</p></div>
+</div>
 </section>
-
-<article class="cmp-c">
-<div class="price">Prix du jour · relevé novembre 2026</div>
-<h3>Makeblock mBot</h3>
-<p><a href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener">mBot sur Amazon.fr</a> — robot programmable pour pratiquer entre les séances du tutoriel.</p>
-</article>
-
 
 Distribuer une bibliothèque ou une **application en ligne de commande** suppose de **empaqueter** le code Python de façon **standard** : métadonnées (nom, version, dépendances), arborescence **`src/`** ou plate, point d’entrée **`console_scripts`**, construction de **wheels** (`.whl`) pour installation rapide. Le fichier **`pyproject.toml`** (PEP 621) centralise aujourd’hui cette configuration ; **`setuptools`**, **`hatchling`**, **`flit`**, **`poetry`** sont des **build backends** possibles.
 
@@ -282,7 +277,7 @@ dev = ["pytest>=7"]</code></pre>
 
 Projet guidé : [Analyseur de journal CLI](/programmation/projet-python-avance-journal) — met en œuvre packaging, typage et modules avancés.
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Suivez les étapes dans l’ordre, testez chaque modification, puis explorez les liens ci-dessous pour aller plus loin sans vous disperser.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><p>Un <code>pyproject.toml</code> cohérent et un wheel testé en venv préparent le Journal CLI et tout outil console : reliez cette leçon au <a href="/projet-av-journal-6-package-pyproject/">packaging du projet journal</a>.</p></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Niveau simple</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercice 1 — Nomme les deux fichiers d’artefacts courants produits par `python -m build`. <span class="exo-badge exo-badge--simple">Simple</span></p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Niveau intermédiaire</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercice 8 — Commande `pip install` avec extra `dev`. <span class="exo-badge exo-badge--inter">Intermédiaire</span></p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Niveau difficile</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercice 15 — `dynamic = ["version"]` avec `setuptools-scm` — idée. <span class="exo-badge exo-badge--hard">Difficile</span></p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pourquoi passer à pyproject.toml ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>C’est le fichier unique reconnu par les outils modernes (pip, build, setuptools, hatch, uv) pour les métadonnées et la compilation. Un `setup.py` seul ne suffit plus pour un paquet propre.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Comment déclarer une commande console ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Dans `[project.scripts]` (PEP 621) : `mon-outil = "monpkg.cli:main"`. Après `pip install .`, la commande est disponible dans l’environnement.</p></div></details>
 </div></section>

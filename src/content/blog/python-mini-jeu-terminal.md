@@ -25,7 +25,7 @@ categories:
   - "Mini-projet"
   - "Terminal"
 ---
-Ce mini-projet **recapitule** le parcours : saisie avec **`input`**, conversion **`int`**, boucle **`while`**, comparaisons **`if` / `elif` / `else`**, module **`random`**, et gestion d’une saisie incorrecte avec **`try` / `except`** ([leçon 9](/python-erreurs-debogage/)). Tu peux le coder dans le même dossier que tes autres scripts et le lancer avec `python plus_ou_moins.py`.
+Mini-projet de synthèse : **`random.randint`**, boucle **`while`**, **`if` / `elif`**, et **`try/except`** sur `int(input())` ([leçon 9](/python-erreurs-debogage/)). Fichier suggéré : `plus_ou_moins.py` lancé au terminal.
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">

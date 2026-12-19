@@ -29,9 +29,19 @@ Cette série comporte **six articles** ; celui-ci pose les règles et le **noyau
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p>Règles du jeu, choisir un mot en dur, construire la chaîne affichée avec des tirets et mettre à jour quand une lettre est trouvée.</p>
+<p>On fixe un <strong>mot secret</strong> en majuscules, on affiche une chaîne de <code>_</code>, et on révèle les lettres trouvées — <strong>7 erreurs</strong> max avant défaite. Ce chapitre codifie le noyau sans fichier externe.</p>
 </div><div class="ans-i"><img src="/images/illustrations/python-pendu-1-cahier-mot-masque.webp" alt="Le pendu en Python (1/6) — cahier des charges et mot masqué" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier</h2>
+<ul>
+<li>Lettres déjà proposées : ignorez ou refusez sans pénalité — choisissez une règle</li>
+<li>Mot masqué : une liste de caractères ou une chaîne reconstruite</li>
+<li>Suite : chapitre 2 charge les mots depuis un fichier texte</li>
+</ul>
+</section>
+
 Tu travailles dans un **terminal** (PowerShell, invite de commandes, ou terminal intégré de VS Code / Thonny) : tu lances chaque script avec `python nom_du_fichier.py`.
 
 Exemple après une lettre trouvée :
@@ -154,7 +164,7 @@ if __name__ == "__main__":
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Objectif du chapitre</h3><p class="gt-point__text">Lisez le script complet en fin d’article avant de modifier votre copie.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Tester tôt</h3><p class="gt-point__text">Exécutez le fichier après chaque section pour voir la sortie console.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Série</h3><p class="gt-point__text">Gardez les noms de variables identiques au chapitre suivant.</p></div>
 </div>
 </section>
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Le pendu en Python (1/6) </strong> — validez le script du chapitre, puis enchaînez avec la partie suivante du parcours.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><p>Le mot masqué et la mise à jour par lettre sont le cœur du pendu : validez ce script en console avant d’introduire un fichier de mots en <a href="/python-pendu-2-mots-depuis-fichier/">partie 2</a>.</p></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
 <div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Prérequis ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Python 3.10+ et les leçons du parcours indiquées en tête d’article.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Combien de temps ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Comptez 30 à 45 minutes pour lire, coder et tester le script du chapitre.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Et la suite ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Suivez le lien « Suite » ou « Next » en fin d’article — chaque chapitre s’appuie sur le précédent.</p></div></details></div></section>

@@ -382,7 +382,7 @@ fib.cache_clear()</code></pre>
 
 ## Amazon (partenaire)
 
-- Livres Python design patterns
+Les ouvrages sur les **design patterns** ou la bibliothèque standard Python aident pour `wraps`, `partial` et `lru_cache`, mais les 20 exercices ci-dessus couvrent l’essentiel. Pour appliquer les décorateurs à un vrai projet, enchaînez le [Journal CLI (partie 3)](/projet-av-journal-3-decorateurs/) puis les [classes Python](/python-inter-poo-classes/).
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>

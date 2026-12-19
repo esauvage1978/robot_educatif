@@ -59,6 +59,8 @@ On se donne des règles **claires** (tu pourras les modifier ensuite) :
 
 - Grille **10 × 10** (lignes `0` à `9`, colonnes `0` à `9`).
 - Cinq navires, longueurs **5, 4, 3, 3, 2** cases (comme dans beaucoup de boîtes classiques).
+
+Pourquoi **10×10** plutôt qu’une mer 8×8 ou 12×12 ? C’est le format des jeux de société les plus répandus : assez grand pour placer cinq navires sans les coller tous au centre, assez petit pour que la console reste lisible et qu’une partie à deux humains tienne en **20–30 minutes**. Une grille plus petite rend les tirs aléatoires trop meurtriers ; une plus grande rallonge les boucles `for` à chaque affichage sans apprendre davantage sur les listes 2D.
 - Les bateaux sont **en ligne droite**, **horizontaux** ou **verticaux**, sans chevauchement, **sans** coller par le côté si tu veux la règle « case d’eau entre deux bateaux » — pour commencer, on autorise le **contact côte à côte** (plus simple à coder) ; tu pourras ajouter une condition « une case d’écart » plus tard.
 - À chaque tour, un joueur annonce une case : **touché** ou **manqué** ; si **toutes** les cases d’un navire sont touchées, on annonce **coulé**.
 - La partie s’arrête quand **tous** les navires d’un camp sont coulés.
@@ -248,4 +250,4 @@ if __name__ == "__main__":
 
 ## Amazon (partenaire)
 
-- Python — projets et jeux
+Des recueils « jeux en Python » ou le [livre structures de données](/go/az-fr-7228657cbb/) peuvent inspirer des variantes, mais la série [Bataille navale](/programmation/bataille-navale/) sur ce site suffit pour aller jusqu’au jeu complet en six chapitres. Pour relier le terminal au monde physique après la série, voir [robots programmables en Python](/robot-programmable-python/).

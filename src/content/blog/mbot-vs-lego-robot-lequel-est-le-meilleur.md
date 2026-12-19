@@ -37,6 +37,7 @@ Sous « Lego robot », on regroupe ici principalement **[LEGO Education](/marque
 <ul>
 <li><a href="#philosophies">Deux philosophies</a></li>
 <li><a href="#ages">Tranche d’âge</a></li>
+<li><a href="#classe-et-licences">Classe et licences</a></li>
 <li><a href="#getting-started">Prise en main</a></li>
 <li><a href="#six-months">Évolutivité</a></li>
 <li><a href="#recap">Tableau récapitulatif</a></li>
@@ -112,7 +113,11 @@ Sous « Lego robot », on regroupe ici principalement **[LEGO Education](/marque
 
 Pour l’âge côté code : [programmation enfant : à quel âge](/programmation-enfant-a-quel-age-commencer/).
 
-<h2 id="getting-started">3. Prise en main (enfants **et** adultes)</h2>
+<h2 id="classe-et-licences">3. Classe, licences et usage à la maison</h2>
+
+<p>À la <strong>maison</strong>, un seul kit suffit souvent : l’enfant ouvre mBlock ou l’app LEGO, branche le hub, et le robot reste sur la table du salon. En <strong>classe</strong>, la facture change : plusieurs postes identiques, mise à jour des tablettes ou PC, parfois <strong>comptes élèves</strong> (SPIKE / LEGO Education) et droits d’installation Windows pour mBlock. Makeblock vend surtout des robots **à l’unité** avec une doc grand public francophone — pratique pour un labo sans contrat éditeur, mais sans catalogue d’examens type institution. LEGO visait des **cursus** et la <strong>FIRST LEGO League</strong> : puissant pour un établissement qui a déjà des sets, plus lourd à renouveler depuis le retrait des SPIKE du catalogue direct (voir <a href="/marque-lego/">notre page LEGO Education</a>). Pour une classe sans budget SPIKE : plusieurs <strong>mBot</strong> ou un mix mBot + un <strong>mBot2</strong> démo, plus nos <a href="/10-projets-mbot-gratuits-classe-faciles/">10 projets mBot PDF</a>. Pour l’établissement qui doit justifier l’achat : comparez coût total (hubs, piles LEGO, batteries CyberPi) sur <a href="/robot-pedagogique-ecole/">robot pédagogique école</a>.</p>
+
+<h2 id="getting-started">4. Prise en main (enfants **et** adultes)</h2>
 
 ### Makeblock mBot / mBot2
 
@@ -124,7 +129,7 @@ Pour l’âge côté code : [programmation enfant : à quel âge](/programmation
 - **Installation** : application **tablette / PC** LEGO ; comptes et mises à jour selon appareil.
 - **Courbe enfant** : la **partie construction** est plus longue qu’un mBot **déjà typé voiture** ; pour certains enfants c’est un **plus** (fierté du modèle), pour d’autres une **barrière** (« je veux coder tout de suite »).
 
-<h2 id="six-months">4. Évolutivité et « que fait-on dans six mois ? »</h2>
+<h2 id="six-months">5. Évolutivité et « que fait-on dans six mois ? »</h2>
 
 ### LEGO
 
@@ -138,7 +143,7 @@ Pour l’âge côté code : [programmation enfant : à quel âge](/programmation
 - **Code** : passage naturel vers **Python** sur **mBot2** sans changer de marque — [mBot vs mBot2](/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/).
 - **Construction** : on ne « reconstruit pas un dinosaure Technic » ; l’évolutivité est plutôt **Capteur + Algo**.
 
-<h2 id="recap">5. Tableau récapitulatif « lequel est le meilleur **pour moi** »</h2>
+<h2 id="recap">6. Tableau récapitulatif « lequel est le meilleur **pour moi** »</h2>
 
 <div class="tableau empile">
 <table>
@@ -170,7 +175,7 @@ Pour l’âge côté code : [programmation enfant : à quel âge](/programmation
 </table>
 </div>
 
-<h2 id="verdict">6. Pas de « vainqueur », un choix de design</h2>
+<h2 id="verdict">7. Pas de « vainqueur », un choix de design</h2>
 
 - Le **meilleur** kit est celui qui **sera sorti de la boîte** régulièrement.
 - Si votre enfant refuse le mode **« je monte avant de coder »**, un set **LEGO lourd** peut frustrer ; inversement, un enfant **fan de briques** peut trouver le **mBot** « trop figé » visuellement.

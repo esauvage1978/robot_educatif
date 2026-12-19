@@ -29,7 +29,7 @@ faqSchema:
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p><code>puissance4_chapitre_06.py</code> : menu deux joueurs ou <strong>humain vs KI aléatoire</strong>, victoire, nul et <code>q</code> pour quitter.</p>
+<p><code>puissance4_chapitre_06.py</code> : menu deux joueurs ou <strong>humain vs IA aléatoire</strong>, détection victoire et nul, touche <code>q</code> pour quitter.</p>
 </div><div class="ans-i"><img src="/images/illustrations/python-puissance-4-6-jeu-complet.webp" alt="python-puissance-4-6-jeu-complet" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 <section class="gt-points">

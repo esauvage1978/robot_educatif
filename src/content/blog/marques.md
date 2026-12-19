@@ -2,7 +2,7 @@
 title: "Nos pages Marque : Makeblock, Matatalab, ELEGOO, LEGO, Raspberry Pi, SONOFF"
 description: "Les marques présentes dans nos tests et comparatifs : ce que nous en disons, points forts, limites, garantie et SAV en France, notre verdict."
 pubDate: "2026-10-23"
-updatedDate: "2026-10-23"
+updatedDate: "2026-12-19"
 categories:
   - "Marques"
   - "Guide"
@@ -30,7 +30,6 @@ faqSchema:
 </div>
 </section>
 
-<p>Makeblock, LEGO Education, ELEGOO, Raspberry Pi… Voici les marques que vous croiserez le plus souvent sur Robot Éducatif. Pour chacune, vous trouverez nos articles, ce qu’elle fait bien, ses limites, la garantie et le SAV en France, et notre avis. Quand nous avons eu le produit entre les mains, nous le précisons.</p>
 <ul>
 <li><a href="/marque-makeblock/">Makeblock</a> : mBot, mBot2, Codey Rocky, CyberPi : la marque la plus présente sur le site.</li>
 <li><a href="/marque-matatalab/">Matatalab</a> : Tale-Bot Pro, notre test maison pour les 4-7 ans, sans écran.</li>

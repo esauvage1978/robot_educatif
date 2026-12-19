@@ -33,6 +33,8 @@ def grille_pleine(grille):
     return all(grille[0][c] != VIDE for c in range(COLONNES))
 ```
 
+Avec la gravité du jeu, **la ligne 0 (en haut)** est la dernière à se remplir : dès qu’une case du haut n’est plus `VIDE`, toutes les colonnes sont pleines — inutile de parcourir les 42 cases à chaque tour. Une variante pédagogique consiste à compter les coups ; sur un plateau 6×7, **42 pions** sans victoire confirment le nul. Pensez au cas limite où le **42e pion** complète justement quatre alignés : c’est pourquoi `victoire` précède toujours `grille_pleine` dans la boucle principale.
+
 ## 2. Messages et ordre des tests
 
 - Si `victoire(...)` : affiche la grille puis `Joueur X` ou `O` a gagné, puis `return`.
@@ -174,7 +176,7 @@ if __name__ == "__main__":
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Ordre des tests</h3><p class="gt-point__text">victoire puis grille_pleine — le 42e pion peut gagner.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">42 cases</h3><p class="gt-point__text">Un plateau plein sans quatre alignés = nul.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Messages FR</h3><p class="gt-point__text">Le fichier téléchargeable garde les textes français ; la logique reste la même.</p></div>
 </div>
 </section>
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Puissance 4 en Python (5/6) </strong> — validez le script du chapitre, puis enchaînez avec la partie suivante du parcours.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Jouez une partie à deux sur le script du chapitre 5 en vérifiant trois fins possibles : victoire horizontale, match nul volontaire (colonnes remplies sans aligner), et le 42e jeton gagnant. Ensuite, branchez l’adversaire aléatoire en <a href="/python-puissance-4-6-jeu-complet/">partie 6</a>.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
 <div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Victoire avant nul ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Le 42e pion peut compléter une ligne — testez toujours la victoire avant la grille pleine.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Combien de cases ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>6×7 = 42 cases. Plateau plein sans quatre alignés = match nul.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Messages du fichier ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Le .py téléchargeable garde les textes français ; la logique est identique sur toutes les langues du site.</p></div></details></div></section>

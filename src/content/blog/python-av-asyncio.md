@@ -2,7 +2,7 @@
 title: "Python avancé — asyncio : concurrence et I/O non bloquants"
 description: "Event loop, async/await, Task, gather, sleep ; différences avec threads ; limites du GIL côté CPU ; ressources ; 20 exercices avec solutions repliables."
 pubDate: 2026-03-29
-updatedDate: 2026-03-29
+updatedDate: "2026-12-19"
 series: Python avancé
 seriesOrder: 4
 tags: ["Python", "Programmation", "Avancé"]
@@ -46,6 +46,8 @@ faqSchema:
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Point d’entrée</h3><p class="gt-point__text">asyncio.run(main()) une seule fois au lancement du script.</p></div>
 </div>
 </section>
+
+Ce chapitre complète le <a href="/projet-av-journal-4-asyncio-batch/">batch asyncio du Journal CLI</a> et toute tâche où l’on attend surtout le réseau ou le disque.
 
 Le module **`asyncio`** fournit une **boucle d’événements** (event loop) pour exécuter des **coroutines** — fonctions déclarées avec **`async def`** et invoquées avec **`await`**. Contrairement aux **threads** du système d’exploitation, les coroutines sont **coopératives** : elles cèdent le contrôle aux points **`await`**, ce qui convient surtout à l’**I/O** (réseau, disque avec libs async) et à la **concurrence** de nombreuses connexions **sans** créer des milliers de threads.
 

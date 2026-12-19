@@ -338,31 +338,7 @@ requests==2.31.0
 
 [pathlib](/python-inter-pathlib/) : manipuler chemins et fichiers sans concaténer des chaînes à la main.
 
-## Amazon (partenaire)
-
-- Python professionnel déploiement
-
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
 <p><strong>Créez un venv avant chaque nouveau projet</strong> et figez <code>requirements.txt</code> dès que les dépendances se stabilisent : c’est le socle pour les leçons pathlib, classes et pytest du parcours intermédiaire.</p>
 </section>
-
-<section class="gt-faq" aria-labelledby="gt-faq-title">
-<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
-<div class="gt-faq__list">
-<details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Pourquoi venv plutôt que pip install --user ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p><code>--user</code> installe dans un dossier partagé ; un venv isole un projet pour ne pas mélanger les versions.</p></div>
-</details>
-<details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Faut-il versionner le dossier .venv ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Non : ajoutez <code>.venv/</code> au <code>.gitignore</code> et versionnez <code>requirements.txt</code>.</p></div>
-</details>
-<details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">pip dit externally managed environment sous Linux</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Créez un venv (recommandé) ou utilisez le paquet système (<code>apt install python3-xxx</code>).</p></div>
-</details>
-</div>
-</section>
-
-<aside class="rx-follow" data-pagefind-ignore="all"><h3>Restez sur le sujet</h3><p>Tutoriels robotique, Python et domotique sur Robot Éducatif.</p></aside>

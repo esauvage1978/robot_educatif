@@ -85,7 +85,7 @@ faqSchema:
 <p><strong>En bref</strong></p>
 <p>ELEGOO offre le meilleur rapport qualité/prix pour apprendre l’Arduino à partir de 12 ans : le Robot Car V4.0 pour un projet complet avec caméra, le Penguin Bot pour un petit budget. Pour débuter plus tôt, préférez <a href="/marque-makeblock/">Makeblock</a>.</p>
 </aside>
-<p>Voir les produits : <a href="https://www.amazon.fr/dp/B07474MMB5?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank">Robot Car V4.0</a> · <a href="https://www.amazon.fr/dp/B07GVD6GQH?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank">Penguin Bot</a> (liens affiliés Amazon).</p>
+<p>Voir les produits : <a href="/go/az-fr-501904de2c/" rel="sponsored nofollow noopener">Robot Car V4.0 sur Amazon.fr</a> · <a href="/go/az-fr-5ef41d9121/" rel="sponsored nofollow noopener">Penguin Bot sur Amazon.fr</a>.</p>
 <h2 id="a-lire-aussi">À lire aussi</h2>
 <ul>
 <li><a href="/programmation/arduino-c/">Cours de C pour Arduino</a></li>
@@ -107,5 +107,4 @@ faqSchema:
 <a href="/meilleur-robot-educatif-arduino-kit-choisir/"><img src="/images/products/elegoo-robot-car.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Kit Arduino</h3></a>
 </div>
 </section>
-<aside class="rx-follow"><h3>Restez sur le sujet</h3><p>Tutoriels robotique, Python et domotique sur Robot Éducatif.</p></aside>
 

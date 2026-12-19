@@ -181,9 +181,9 @@ def timer(name):
 
 ## Amazon (partenaire)
 
-- Python patterns
+Un ouvrage sur les **design patterns** ou la stdlib Python (`functools`, logging) complète la série, mais le cœur du chapitre est dans le code et les 12 exercices : le [parcours Python](/programmation/python/) et la leçon [décorateurs avec functools](/python-av-decorateurs-functools/) suffisent pour avancer sans achat obligatoire.
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Suivez les étapes dans l’ordre, testez chaque modification, puis explorez les liens ci-dessous pour aller plus loin sans vous disperser.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Quand <code>@timed</code> et <code>functools.wraps</code> affichent des durées cohérentes sur <code>aggregate</code> (et pas sur le générateur non consommé), passez à l’I/O asynchrone : [partie 4 — asyncio et batch](/projet-av-journal-4-asyncio-batch/). Gardez le flag <code>--verbose</code> documenté dans le README pour la démo en classe.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">À qui s'adresse ce tutoriel ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ce guide s'adresse aux débutants ou intermédiaires qui suivent Projet Journal CLI (3/6) : décorateurs et métriques étape par étape sur le site Robot Éducatif.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Faut-il tout installer d'un coup ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Non : validez chaque étape (fichier de test, montage ou automatisation) avant de passer à la suite.</p></div></details>

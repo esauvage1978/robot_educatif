@@ -23,7 +23,7 @@ Le **projet est livré** quand un tiers peut **cloner**, créer un venv, **`pip 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p>requirements.txt ou pyproject, entrée console, README, idées d’extensions (export ICS, rappels) ; 12 exercices.</p>
+<p>Livraison : <code>pyproject.toml</code> avec entrée console <code>agenda</code>, README d’installation, checklist release ; extensions possibles export <strong>.ics</strong> ou sortie <code>--json</code>.</p>
 </div><div class="ans-i"><img src="/images/illustrations/projet-inter-agenda-6-livraison-extensions.webp" alt="Projet Agenda CLI (6/6) — livraison, qualité et extensions" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 ## Extensions possibles
@@ -148,19 +148,14 @@ agenda = "agenda_cli.cli:main"</code></pre>
 [Analyseur de journal — projet avancé](/programmation/projet-python-avance-journal/)
 
 <section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Points clés</h2>
-<p class="gt-section-intro">Trois repères avant de passer à la suite.</p>
-<div class="gt-points__grid">
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Objectif du chapitre</h3><p class="gt-point__text">Lisez le script complet en fin d’article avant de modifier votre copie.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Tester tôt</h3><p class="gt-point__text">Exécutez le fichier après chaque section pour voir la sortie console.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Série</h3><p class="gt-point__text">Gardez les noms de variables identiques au chapitre suivant.</p></div>
-</div>
+<h2 id="gt-points-title" class="gt-h2">Checklist livraison</h2>
+<ul>
+<li>Un tiers clone, <code>pip install -e .</code> et lance <code>agenda</code> sans vous appeler</li>
+<li><code>.gitignore</code> : <code>.venv</code>, <code>__pycache__</code>, fichiers de test locaux</li>
+<li>README : Python minimal, commandes install et exemple <code>agenda list</code></li>
+</ul>
 </section>
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Projet Agenda CLI (6/6) </strong> — validez le script du chapitre, puis enchaînez avec la partie suivante du parcours.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Le projet est terminé quand l’installation est reproductible et le README suffit. Pour aller plus loin : <a href="/programmation/projet-python-avance-journal/">Journal CLI avancé</a> (asyncio, typage).</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
-<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Prérequis ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Python 3.10+ et les leçons du parcours indiquées en tête d’article.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Combien de temps ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Comptez 30 à 45 minutes pour lire, coder et tester le script du chapitre.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Et la suite ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Suivez le lien « Suite » ou « Next » en fin d’article — chaque chapitre s’appuie sur le précédent.</p></div></details></div></section>
-
-
-
-## Amazon (partenaire)
-
-- Python bonnes pratiques
+<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">pip install -e . ou requirements.txt ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><code>-e .</code> installe le package en mode éditable pour le dev ; <code>requirements.txt</code> fige les versions pour une prod simple.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Quelle extension en premier ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Export <code>.ics</code> minimal ou flag <code>--json</code> — pas de sync cloud dans le périmètre de base.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Suite pédagogique ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Série <a href="/programmation/projet-python-avance-journal/">Journal CLI avancé</a> pour logs, asyncio et packaging.</p></div></details></div></section>

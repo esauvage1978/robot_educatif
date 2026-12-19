@@ -237,4 +237,4 @@ agenda add … / python -m agenda_cli …
 
 ## Amazon (partenaire)
 
-- Python projets
+Les manuels « projets Python » ou guides CLI sont utiles en bibliothèque, mais ce cahier des charges se complète surtout avec le [hub Agenda CLI](/programmation/projet-python-intermediaire-agenda/) et les bases [fichiers JSON](/python-fichiers-texte/) du parcours. Aucun matériel robotique n’est requis : un PC avec Python 3.10+ suffit.

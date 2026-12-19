@@ -38,7 +38,7 @@ relatedLinks:
 <div class="product-price"><span class="product-price-kicker">Amazon.fr — 19/12/2026</span><span class="product-price-value">Voir fiche</span></div>
 <div class="product-cta-group"><a class="cta amazon" href="/go/az-fr-7dc730fd5d/" rel="nofollow sponsored noopener">Amazon.fr</a></div>
 </article>
-<p>Raspberry Pi est la carte que nous utilisons dans nos tutoriels domotique et nos guides pour ados. Vous trouverez ici nos comparatifs, nos projets et ce qu’il faut savoir sur la garantie.</p>
+<p>Nos tutos domotique (Home Assistant, capteurs I2C/SPI) s’appuient surtout sur le <strong>Pi 4/5</strong> ; le Pi 3 reste cité pour l’héritage mais peu pertinent en kit neuf 2026.</p>
 <h2 id="nos-comparatifs">Nos comparatifs Raspberry Pi</h2>
 <table>
 <thead><tr><th>Comparatif</th><th>Ce que nous retenons</th></tr></thead>

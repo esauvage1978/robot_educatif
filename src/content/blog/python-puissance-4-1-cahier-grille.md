@@ -76,6 +76,8 @@ Exemple de grille vide affichée en console :
 - Indices : `ligne` **0** en **haut**, **5** en bas ; `colonne` **0** à gauche, **6** à droite.
 - On note **0** = case vide, **1** = joueur 1 (affiché `X` plus tard), **2** = joueur 2 (`O`).
 
+Les constantes **`LIGNES = 6`** et **`COLONNES = 7`** (équivalent ROWS/COLS dans d’autres tutos) ne sont pas là pour décorer : un seul endroit à modifier si vous testez une variante 5×6, des boucles `for _ in range(LIGNES)` lisibles, et des `assert len(g) == LIGNES` qui attrapent une grille mal construite avant le chapitre 2. Le standard **6×7** correspond au plateau physique du Puissance 4 — vos fonctions `jouer_colonne` et `grille_pleine` supposent exactement ces valeurs sur les six chapitres.
+
 ### Script complet à l’issue de cette partie
 
 ```python

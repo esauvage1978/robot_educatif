@@ -18,12 +18,12 @@ categories:
   - "Tutoriel"
   - "Intermédiaire"
 faqSchema:
-  - question: "À qui s'adresse ce tutoriel ?"
-    answer: "Ce guide s'adresse aux débutants ou intermédiaires qui suivent Python intermédiaire — expressions régulières (module re) étape par étape sur le site Robot Éducatif."
-  - question: "Faut-il tout installer d'un coup ?"
-    answer: "Non : validez chaque étape (fichier de test, montage ou automatisation) avant de passer à la suite."
-  - question: "Où trouver de l'aide ?"
-    answer: "Relisez les leçons liées dans « À lire aussi », puis posez une question via le formulaire en bas d'article si un point bloque."
+  - question: "Pourquoi utiliser des chaînes brutes r\"...\" avec re ?"
+    answer: "Les backslashes du motif ne sont pas interprétés par Python : r\"\\d+\" reste lisible, contrairement à \"\\\\d+\"."
+  - question: "search, match ou fullmatch ?"
+    answer: "match ancre au début de la chaîne ; search cherche n’importe où ; fullmatch exige que tout le texte corresponde."
+  - question: "Quand éviter les regex ?"
+    answer: "HTML, JSON et CSV structurés : préférez html.parser, json ou csv pour rester maintenables."
 ---
 <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/programmation/python-intermediaire/">Python intermédiaire</a> · Leçon 6 — expressions régulières</nav>
 
@@ -31,16 +31,16 @@ faqSchema:
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p><strong>Python intermédiaire — expressions régulières (module re)</strong> — Module re : search, match, findall, groupes, sub ; raw strings ; limites des regex ; ressources officielles ; 20 exercices avec solutions repliables.</p>
+<p>Le module <strong>re</strong> avec des chaînes <strong>r"..."</strong> sert à chercher (<code>search</code>), lister (<code>findall</code>) ou remplacer (<code>sub</code>) — gardez les motifs courts et documentez l’intention.</p>
 </div><div class="ans-i"><img src="/images/illustrations/python-environnement-developpement.webp" alt="Python intermédiaire — expressions régulières (module re)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Points à vérifier avant de continuer</h2>
 <ul>
-<li>Relire les prérequis du tutoriel</li>
-<li>Tester sur une petite version avant le projet complet</li>
-<li>Garder une sauvegarde de vos fichiers</li>
+<li>Maîtriser les <a href="/python-listes-et-chaines/">chaînes</a> et le slicing</li>
+<li>Tester chaque motif sur 2–3 exemples réels (e-mail, date, log)</li>
+<li>Préférer un parseur dédié dès que le format est riche (JSON, HTML)</li>
 </ul>
 </section>
 
@@ -322,28 +322,10 @@ Retour au [hub Python intermédiaire](/programmation/python-intermediaire/) · [
 - [Documentation officielle `re`](https://docs.python.org/fr/3/library/re.html) (FR)
 - [HOWTO regex Python](https://docs.python.org/fr/3/howto/regex.html)
 
-## Amazon (partenaire, optionnel)
-
-- Python traitement de texte
-</think>
-
-
-<｜tool▁calls▁begin｜><｜tool▁call▁begin｜>
-StrReplace
-
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Suivez les étapes dans l’ordre, testez chaque modification, puis explorez les liens ci-dessous pour aller plus loin sans vous disperser.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Les regex brillent sur les logs et les exports texte ; dès que le format est structuré, passez aux modules standard. Les vingt exercices de cette leçon couvrent l’essentiel avant les tests en <a href="/python-inter-tests-qualite/">leçon 5</a>.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list">
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">À qui s'adresse ce tutoriel ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ce guide s'adresse aux débutants ou intermédiaires qui suivent Python intermédiaire — expressions régulières (module re) étape par étape sur le site Robot Éducatif.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Faut-il tout installer d'un coup ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Non : validez chaque étape (fichier de test, montage ou automatisation) avant de passer à la suite.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Où trouver de l'aide ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Relisez les leçons liées dans « À lire aussi », puis posez une question via le formulaire en bas d'article si un point bloque.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pourquoi utiliser des chaînes brutes r"..." avec re ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Les antislashs du motif ne sont pas mangés par Python : <code>r"\d+"</code> reste lisible.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">search, match ou fullmatch ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><code>match</code> au début ; <code>search</code> n’importe où ; <code>fullmatch</code> sur toute la chaîne.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Quand éviter les regex ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>HTML, JSON, CSV : utilisez les parseurs dédiés pour éviter des motifs fragiles.</p></div></details>
 </div></section>
-<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
-<h2 id="gt-readalso-boost" class="visually-hidden">Questions fréquentes</h2>
-<div class="ac-grid">
-<a href="/programmation/python/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Parcours Python</h3></a>
-<a href="/python-variables-affichage/"><img src="/images/blog-thumbnails/python-variables-affichage.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Variables Python</h3></a>
-<a href="/python-erreurs-debogage/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Erreurs et débogage</h3></a>
-</div>
-</section>
-<aside class="rx-follow"><h3>Restez sur le sujet</h3><p>Tutoriels robotique, Python et domotique sur Robot Éducatif.</p></aside>
 

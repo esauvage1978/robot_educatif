@@ -20,23 +20,9 @@ categories:
 <figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="Robot éducatif Makeblock mBot assemblé, vue trois quarts" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
-Le [mBot](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21) est le kit Makeblock d'entrée de gamme : un châssis à visser, des blocs dans mBlock, et un prix de 89,99 € sur Amazon.fr le 9 novembre 2026. Ce texte décrit le kit. Ce n'est pas un essai en atelier. Pour le situer face aux autres marques et tranches d’âge, le [comparatif robots programmables 2026](/meilleur-robot-programmable-enfant-2026/) complète cette présentation.
+Le [mBot](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21) est le kit Makeblock d’entrée de gamme : châssis à visser sans soudure, programmation dans **mBlock** (blocs proches de [Scratch](https://fr.wikipedia.org/wiki/Scratch_\(langage\))), et **89,99 €** sur Amazon.fr au relevé du 9 novembre 2026. Ce texte décrit le kit — ce n’est pas un essai en atelier. Pour le situer face aux autres marques, voir le [comparatif robots programmables 2026](/meilleur-robot-programmable-enfant-2026/).
 
-[mBot](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21) est un robot éducatif à construire et à programmer. Il peut être donné à un enfant de 10 ans mais pas que. Il est également destiné à tous ceux qui veulent se plonger dans le robotique et la programmation.
-
-Ce robot est également évolutif, on peut facilement acquérir de nouveaux accessoires comme le le bras ou les chenilles
-
-Petite cerise pour ceux qui hésitent encore, [mBot](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21) se programme à l’aide de l’application [Scratch](https://fr.wikipedia.org/wiki/Scratch_\(langage\)) qui est utilisée depuis quelques années dans le milieu scolaire. Donc c’est une autre façon de joindre l’utile à l’agréable et éveiller les passions voir des vocations des plus jeunes.
-
-Le robot mBot possède plusieurs qualités intéressantes, notamment:
-
-1.  Facilité d’utilisation: le robot mBot est facile à utiliser et à programmer, même pour les débutants. Il est équipé d’un système de programmation graphique intuitif qui permet à l’utilisateur de programmer facilement les comportements du robot sans avoir besoin de compétences en programmation.
-2.  Polyvalence: le [mBot](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21) est un robot polyvalent qui peut être utilisé pour une variété d’applications éducatives. Il peut être utilisé pour enseigner les concepts de base de la programmation, de la robotique, de l’électronique et de la mécanique.
-3.  Composants de qualité: le robot mBot est équipé de composants de qualité, tels que des moteurs de haute qualité et des capteurs précis. Ces composants permettent au robot de fonctionner de manière fiable et précise.
-4.  Personnalisation: le robot [mBot](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21) peut être personnalisé pour répondre aux besoins spécifiques des utilisateurs. Il est équipé d’un ensemble d’accessoires modulaires qui permettent aux utilisateurs de personnaliser leur robot selon leurs préférences.
-5.  Prix : le [mBot](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21) était à 89,99 € sur Amazon.fr le 9 novembre 2026.
-
-Dans l’ensemble, le robot mBot est un outil éducatif polyvalent, fiable et facile à utiliser qui offre aux utilisateurs une expérience d’apprentissage amusante et enrichissante dans les domaines de la robotique et de la programmation.
+Des accessoires (bras, chenilles, capteurs) font évoluer le robot une fois les bases acquises. Cible habituelle : **enfant d’environ 8–12 ans** avec un adulte au premier montage et au couplage USB.
 
 ## 1\. Assemblage du mBot
 
