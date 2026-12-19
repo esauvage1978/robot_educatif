@@ -19,15 +19,6 @@ heroImage: "/images/blog/lot11/scratch-3-interface.webp"
 </div><div class="ans-i"><img src="/images/blog/lot11/scratch-3-interface.webp" alt="Scratch: scroll a backdrop with the arrow keys" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
-<section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Things to check before you continue</h2>
-<ul>
-<li>Read the prerequisites for this lesson</li>
-<li>Try a minimal version before the full project</li>
-<li>Keep a backup copy of your files</li>
-</ul>
-</section>
-
 
 This is the first part of a series. It builds the floor of a game and scrolls it with the arrow keys. The character, the platforms and the jump are not on this page.
 
@@ -82,12 +73,6 @@ Check: green flag, the floor is on the left. Right arrow shifts it, then it stop
 
 Open examples on [Scratch](https://scratch.mit.edu/). On this site: [the square](/en/scratch-activity-square/), [install mBlock 5](/en/install-mblock-5-windows/), [first mBot program](/en/first-mbot-program/).
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Follow the steps in order, test each change, then use the links below to continue without skipping prerequisites.</p></div></article></div></section>
-<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list">
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Who is this tutorial for?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Beginners and improvers working through Scratch: scroll a backdrop with the arrow keys step by step on Robot Éducatif.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Install everything at once?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — validate each step before moving on.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where to get help?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Read the linked lessons below or use the question form at the end of the article.</p></div></details>
-</div></section>
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
 <h2 id="gt-readalso-boost" class="visually-hidden">Frequently asked questions</h2>
 <div class="ac-grid">
@@ -97,4 +82,3 @@ Open examples on [Scratch](https://scratch.mit.edu/). On this site: [the square]
 </div>
 </section>
 <aside class="rx-follow"><h3>Stay on topic</h3><p>Educational robotics, Python and smart-home guides on Robot Éducatif.</p></aside>
-

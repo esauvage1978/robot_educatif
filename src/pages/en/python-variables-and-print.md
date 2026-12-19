@@ -375,15 +375,6 @@ print(f"Demo total: {total}")</code></pre>
 
 - An introductory Python book: Check today's price on Amazon
 
-<section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Key takeaways</h2>
-<p class="gt-section-intro">Three checkpoints for this lesson.</p>
-<div class="gt-points__grid">
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Chapter goal</h3><p class="gt-point__text">Run the downloadable script at the bottom before refactoring your copy.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Test early</h3><p class="gt-point__text">Execute after each section and compare terminal output.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Series order</h3><p class="gt-point__text">Keep variable names aligned with the next chapter.</p></div>
-</div>
-</section>
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Chapter done</strong> when the script runs cleanly — open the next link in the series.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
-<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">How do you display a variable in Python?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Call print(). A variable stores a value (name = 12). print() sends that value to the console.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">What is an f-string?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>A string prefixed with f. Expressions between { and } are evaluated and inserted into the text. You need Python 3.6 or newer.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">FAQ 3</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Call print(). A variable stores a value (name = 12). print() sends that value to the console.</p></div></details></div></section>
-
+<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">How do you display a variable in Python?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Call print(). A variable stores a value (name = 12). print() sends that value to the console.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">What is an f-string?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>A string prefixed with f. Expressions between { and } are evaluated and inserted into the text. You need Python 3.6 or newer.</p></div></details></div></section>

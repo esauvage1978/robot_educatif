@@ -97,8 +97,3 @@ No. CyberPi is a **Makeblock board** with the mBlock ecosystem. It sits close to
 **In short**: a **Raspberry Pi** is a **broad platform**. An **educational robot** is a **product** focused on mechanics and on challenges that move. The two can sit side by side later, if the project lasts.
 
 **See also**: [weather station project](/domotique/raspberry-pi-station-meteo-bme280-historique/)
-
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
-<p>Keep the key steps from this guide and check today’s price on the retailer page before you buy.</p>
-</section>
