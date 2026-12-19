@@ -1,0 +1,189 @@
+---
+layout: ../../../layouts/EnPost.astro
+lang: nl
+title: "Heatzy Pilote installeren: onder de 6 minuten op de stopwatch"
+description: "Praktijkinstallatie van een Heatzy Pilote op een elektrische radiator met stuurdraad (fil pilote): 5 min 49 s geklokt, echte foto’s, Heatzy-app en Homey Klimaat."
+updated: "19 december 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/domotique/heatzy-pilote/heatzy-pilote-a10.webp"
+faqSchema:
+  - question: "Blijft de radiator handmatig instelbaar?"
+    answer: "Ja, volgens Heatzy blokkeert de Pilote nooit de handmatige bediening op de radiator."
+  - question: "Kan één Heatzy Pilote meerdere radiatoren aansturen?"
+    answer: "Heatzy adviseert één module per radiator. In de groepenkast kan één module tot 3 radiatoren aansturen als hun stuurdraden daar samenkomen (max. 4.500 W totaal en eigen 2 A-automaat)."
+  - question: "Welke wifi-band is nodig?"
+    answer: "Een 2,4 GHz wifi-netwerk is verplicht; 5 GHz wordt niet ondersteund."
+  - question: "Wat als het apparaat grijs is in de Heatzy-app?"
+    answer: "Grijs betekent offline. Controleer de wifi-led: knippert hij of is hij uit, herstart de voeding of koppel de module opnieuw via de app."
+---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Het antwoord in 30 seconden</h2>
+<p>De <strong>Heatzy Pilote</strong> is een wifi-stuurdraadmodule voor elektrische radiatoren. Ik heb hem zelf in <strong>5 min 49 s</strong> op de stopwatch naast de radiator aan de muur gemonteerd. De Heatzy-app vindt de module via Bluetooth, koppelt hem aan 2,4 GHz wifi en schakelt OFF, Comfort, Eco en Vorstbeveiliging — ook in Homey.</p>
+</div><div class="ans-i"><img src="/images/domotique/heatzy-pilote/heatzy-pilote-a10.webp" alt="Heatzy Pilote installeren: onder de 6 minuten op de stopwatch" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">4 punten om te controleren vóór installatie</h2>
+<ul>
+<li>Je elektrische radiator heeft een stuurdraad (meestal zwart) en een stand Stuurdraad / PROG / AUTO.</li>
+<li>Je router zendt 2,4 GHz wifi uit (5 GHz wordt niet ondersteund door Heatzy Pilote).</li>
+<li>De verwarmingsgroep is uitgeschakeld in de meterkast en spanningsvrij gecontroleerd vóór je draden aanraakt.</li>
+<li>Plaats de module naast de radiator en nooit erachter (risico op > 45 °C en metaal dempt het wifi-signaal).</li>
+</ul>
+</section>
+
+## In de doos van de Heatzy Pilote
+
+De doos toont een stuurdraadprogrammeur voor elektrische radiatoren met drie pictogrammen: stuurdraadaansluiting, wifi en energiebesparing, plus het logo La French Tech linksonder.
+
+<figure style={{margin: '1.5rem auto', maxWidth: '640px'}}>
+  <img src="/images/domotique/heatzy-pilote/heatzy-pilote-boite.webp" alt="Verpakking van de Heatzy Pilote met pictogrammen voor stuurdraad, wifi en besparing." loading="lazy" decoding="async" width="1200" height="900" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+  <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Verpakking van de Heatzy Pilote met pictogrammen voor stuurdraad, wifi en besparing.</figcaption>
+</figure>
+
+<div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1rem', margin: '1.5rem 0'}}>
+  <figure style={{margin: 0}}>
+    <img src="/images/domotique/heatzy-pilote/heatzy-pilote-boitier-emballage.webp" alt="Witte behuizing in beschermfolie met voorbedrade witte kabel." loading="lazy" decoding="async" width="900" height="1200" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Witte behuizing in beschermfolie met voorbedrade witte kabel.</figcaption>
+  </figure>
+  <figure style={{margin: 0}}>
+    <img src="/images/domotique/heatzy-pilote/heatzy-pilote-notice.webp" alt="Meegeleverde papieren handleiding." loading="lazy" decoding="async" width="900" height="1200" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Meegeleverde papieren handleiding.</figcaption>
+  </figure>
+</div>
+
+De witte behuizing met afgeronde hoeken meet volgens Heatzy 7,8 × 7,8 × 2 cm en weegt 110 g. De handleiding behandelt installatie, configuratie, gebruik, probleemoplossing en specificaties.
+
+*Bron: Heatzy Pilote handleiding (PDF, versie r20250512).*
+
+## Voordat je begint: officiële regels van Heatzy
+
+Deze vier voorwaarden komen rechtstreeks uit de handleiding, installatiegids en supportwiki van Heatzy:
+
+- **Radiator met stuurdraad vereist.** De Heatzy Pilote stuurt commando’s via de stuurdraad; zet de radiator zelf op stand Stuurdraad / PROG / AUTO.
+- **Alleen 2,4 GHz wifi.** Geen ondersteuning voor 5 GHz. Schakel 2,4 GHz tijdelijk in tijdens het koppelen als je router beide banden combineert.
+- **Stroom uitschakelen in de groepenkast.** Schakel de verwarmingsgroep uit en controleer op spanningsloosheid. Raadpleeg bij twijfel over 230 V een erkend elektricien.
+- **Naast, nooit achter de radiator.** Achter een radiator kan het warmer worden dan 45 °C en belemmert het metaal de wifi-ontvangst.
+
+## Mijn echte installatie in beeld (5 min 49 s)
+
+Eerst heb ik de radiator van zijn metalen muurbeugel getild om bij de wanduitlaatdoos te komen.
+
+<figure style={{margin: '1.5rem auto', maxWidth: '640px'}}>
+  <img src="/images/domotique/heatzy-pilote/heatzy-pilote-radiateur-decroche.webp" alt="Radiator van de muur: beugel, wanduitlaat en achterzijde van de radiator." loading="lazy" decoding="async" width="1200" height="900" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+  <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Radiator van de muur: beugel, wanduitlaat en achterzijde van de radiator.</figcaption>
+</figure>
+
+Na het aansluiten en testen hing de radiator weer op zijn plek, met de Heatzy Pilote linksboven op de muur gemonteerd.
+
+<div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1rem', margin: '1.5rem 0'}}>
+  <figure style={{margin: 0}}>
+    <img src="/images/domotique/heatzy-pilote/heatzy-pilote-boitier-fixe-au-mur.webp" alt="Heatzy Pilote aan de muur gemonteerd, linksboven naast de radiator." loading="lazy" decoding="async" width="900" height="1200" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Heatzy Pilote aan de muur gemonteerd, linksboven naast de radiator.</figcaption>
+  </figure>
+  <figure style={{margin: 0}}>
+    <img src="/images/domotique/heatzy-pilote/heatzy-pilote-chronometre.webp" alt="Echte stopwatchtijd van de installatie: 00:05:49,68." loading="lazy" decoding="async" width="900" height="1200" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Echte stopwatchtijd van de installatie: 00:05:49,68.</figcaption>
+  </figure>
+</div>
+
+<p>Op de stopwatch duurde de volledige montage precies <strong>5 min 49 s</strong> (00:05:49,68).</p>
+
+## De 4 stappen uit de Heatzy-handleiding
+
+1. **Stroom uitschakelen.** Zet de verwarmingsgroep uit, controleer spanningsloosheid en volg het snoer naar de wanddoos.
+2. **Draden herkennen.** Open de wanduitlaat en identificeer fase (rood of bruin), nul (blauw of grijs) en stuurdraad (zwart).
+3. **Heatzy Pilote aansluiten.** Sluit elke draad van de Heatzy kleur-op-kleur aan bij de radiatordraden. Zit er al een centrale stuurdraad uit de muur, koppel die dan aan de muurzijde los.
+4. **Testen en bevestigen.** Zet de stroom weer aan, schakel de radiator op stuurdraadstand (thermostaat maximaal) en druk op de knop van de module: elke druk wisselt de stand. Schakel de stroom opnieuw uit, bevestig de module (schroeven of tape meegeleverd) en zet de stroom weer aan.
+
+*Bron: Heatzy Pilote handleiding, hoofdstuk Installatie. Schakel bij twijfel over 230 V een erkend elektricien in.*
+
+## Heatzy-app: toevoegen en bedienen
+
+In de Heatzy-app scant het scherm «Product toevoegen» enkele seconden automatisch naar apparaten in de ruimte.
+
+<div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1rem', margin: '1.5rem 0'}}>
+  <figure style={{margin: 0}}>
+    <img src="/images/domotique/heatzy-pilote/heatzy-pilote-appli-ajouter-produit.webp" alt="Scherm «Product toevoegen» tijdens het scannen naar de module." loading="lazy" decoding="async" width="720" height="1280" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Scherm «Product toevoegen» tijdens het scannen naar de module.</figcaption>
+  </figure>
+  <figure style={{margin: 0}}>
+    <img src="/images/domotique/heatzy-pilote/heatzy-pilote-appli-liste.webp" alt="Lijst met vier radiatoren in de Heatzy-app (twee kindernamen vervaagd)." loading="lazy" decoding="async" width="720" height="1280" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Lijst met vier radiatoren in de Heatzy-app (twee kindernamen vervaagd).</figcaption>
+  </figure>
+</div>
+
+De eerste koppeling gebruikt Bluetooth: zet Bluetooth en GPS aan en blijf binnen 1 meter van de module. Houd de knop minstens 3 seconden ingedrukt tot de linker led groen knippert (je hebt dan één minuut om te koppelen).
+
+Elke regel toont OFF en drie pictogrammen: zon (Comfort), maan (Eco) en sneeuwvlok (Vorstbeveiliging). Op mijn screenshot staat «parents» op Eco.
+
+*Bron: Heatzy Pilote handleiding, hoofdstukken Configuratie en Gebruik.*
+
+## Verwarmingsstanden van de Heatzy Pilote
+
+De fysieke knop schakelt door vier basisstanden; de mobiele app ondersteunt tot zes standen op geschikte radiatoren.
+
+<div class="tableau empile"><table>
+<thead><tr><th scope="col">Stand</th><th scope="col">OFF</th><th scope="col">Comfort</th><th scope="col">Eco</th><th scope="col">Vorstbeveiliging</th></tr></thead>
+<tbody>
+<tr><td data-label="Stand"><span class="td-val"><strong>App-icoon</strong></span></td><td data-label="OFF"><span class="td-val">OFF</span></td><td data-label="Comfort"><span class="td-val">Zon</span></td><td data-label="Eco"><span class="td-val">Maan</span></td><td data-label="Vorstbeveiliging"><span class="td-val">Sneeuwvlok</span></td></tr>
+<tr><td data-label="Stand"><span class="td-val"><strong>Led op module</strong></span></td><td data-label="OFF"><span class="td-val">Uit</span></td><td data-label="Comfort"><span class="td-val">Vast rood</span></td><td data-label="Eco"><span class="td-val">Rood knipperend (1 s)</span></td><td data-label="Vorstbeveiliging"><span class="td-val">Rood knipperend (2 s)</span></td></tr>
+<tr><td data-label="Stand"><span class="td-val"><strong>Effect radiator</strong></span></td><td data-label="OFF"><span class="td-val">Stand-by / uit</span></td><td data-label="Comfort"><span class="td-val">Verwarmt tot radiator-instelling</span></td><td data-label="Eco"><span class="td-val">Verlaagde temperatuur (~-3,5 °C)</span></td><td data-label="Vorstbeveiliging"><span class="td-val">Minimum ca. 7 °C vorstvrij</span></td></tr>
+<tr><td data-label="Stand"><span class="td-val"><strong>Wanneer gebruiken</strong></span></td><td data-label="OFF"><span class="td-val">Lange vakantie of zomer</span></td><td data-label="Comfort"><span class="td-val">Kamer in gebruik</span></td><td data-label="Eco"><span class="td-val">Nacht of lege kamer</span></td><td data-label="Vorstbeveiliging"><span class="td-val">Langere afwezigheid in winter</span></td></tr>
+</tbody>
+</table></div>
+
+*Bron: Heatzy Pilote handleiding, verwarmingsstanden en led-indicator.*
+
+## Heatzy in Homey (scherm Klimaat)
+
+Thuis verschijnen de Heatzy-radiatoren rechtstreeks in het Klimaat-scherm van Homey. Elke tegel toont kamertemperatuur, pijl en doeltemperatuur plus het huisoverzicht (17,4 °C en 56% luchtvochtigheid).
+
+<figure style={{margin: '1.5rem auto', maxWidth: '420px'}}>
+  <img src="/images/domotique/heatzy-pilote/heatzy-pilote-homey-climat.webp" alt="Homey Klimaat-scherm met de Heatzy-radiatoren (twee kindernamen vervaagd)." loading="lazy" decoding="async" width="720" height="1400" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+  <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Homey Klimaat-scherm met de Heatzy-radiatoren (twee kindernamen vervaagd).</figcaption>
+</figure>
+
+<p>Voor Advanced Flows en onze praktijktest van het model met scherm en sensor: lees de <a href="/nl/heatzy-pilote-pro-test-stuurdraad-homey/">Heatzy Pilote Pro test</a> en de <a href="/nl/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/">vergelijking Heatzy Pilote vs Heatzy Pilote Pro</a>.</p>
+
+## Waar de Heatzy Pilote kopen
+
+<div class="rx">
+<article class="cmp-c">
+<div class="feat">
+<h3>Heatzy Pilote</h3>
+<p class="kicker">Heatzy · wifi-stuurdraadprogrammeur (zonder scherm)</p>
+<p>Compacte behuizing 7,8 × 7,8 × 2 cm (110 g), 2,4 GHz wifi, 4 standen via knop en 6 via gratis app zonder abonnement. Geïnstalleerd in 5 min 49 s.</p>
+<p class="price">Actuele prijs op Amazon.nl (circa 49 €) · Bijgewerkt op 19/12/2026</p>
+<p><a class="btn" href="https://www.amazon.nl/dp/B01M7QRJQJ?tag=manuso0607-21" rel="sponsored nofollow noopener">Bekijk Heatzy Pilote op Amazon.nl</a> · <a href="https://heatzy.com/products/heatzy-pilote" rel="noopener">Officiële productpagina op heatzy.com</a></p>
+<p class="affiliate-disclosure"><small>Als Amazon-partner (Amazon Associate) verdien ik aan in aanmerking komende aankopen, zonder extra kosten voor jou.</small></p>
+</div>
+</article>
+</div>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Onze conclusie</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Hebben je elektrische radiatoren al een stuurdraad en wil je een snelle, abonnementsvrije wifi-oplossing (onder de 6 minuten bij mij thuis), dan doet de Heatzy Pilote precies wat nodig is. Wil je een touchscreen, temperatuursensor en aanwezigheidsdetectie, vergelijk hem dan met de Heatzy Pilote Pro.</p></div></article></div>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Veelgestelde vragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Blijft de radiator handmatig instelbaar?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ja, volgens Heatzy blokkeert de Pilote nooit de handmatige bediening op de radiator.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Kan één Heatzy Pilote meerdere radiatoren aansturen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Heatzy adviseert één module per radiator. In de groepenkast kan één module tot 3 radiatoren aansturen als hun stuurdraden daar samenkomen (max. 4.500 W totaal en eigen 2 A-automaat).</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Welke wifi-band is nodig?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Een 2,4 GHz wifi-netwerk is verplicht; 5 GHz wordt niet ondersteund.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wat als het apparaat grijs is in de Heatzy-app?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Grijs betekent offline. Controleer de wifi-led: knippert hij of is hij uit, herstart de voeding of koppel de module opnieuw via de app.</p></div></details>
+</div>
+</section>
+
+<section class="gt-readalso" aria-labelledby="gt-readalso-title">
+<h2 id="gt-readalso-title" class="gt-h2">Lees ook over slim verwarmen</h2>
+<div class="ac-grid"><a href="/nl/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/"><img src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-hero-1200.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Heatzy Pilote vs Pilote Pro: welke kiezen?</h3></a><a href="/nl/heatzy-pilote-pro-test-stuurdraad-homey/"><img src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-produit.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Praktijktest Heatzy Pilote Pro met Homey Pro</h3></a><a href="/nl/home-assistant-vs-homey-pro/"><img src="/images/models/homey-pro-2026.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Home Assistant Green vs Homey Pro 2026</h3></a></div>
+</section>
+
+<aside class="rx-follow">
+<h3>Blijf bij het onderwerp</h3>
+<p>Twijfel je tussen de compacte module en de Pro-versie met scherm en sensor? <a href="/nl/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/">Lees de vergelijking Heatzy Pilote vs Pilote Pro</a>.</p>
+</aside>
