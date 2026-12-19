@@ -1,6 +1,7 @@
 ---
 title: "LEGO Education : guide de la marque (SPIKE, WeDo, BricQ)"
 description: "Guide LEGO Education sur Robot Éducatif : SPIKE Essential et Prime, WeDo, BricQ, logiciels, âges, école, maison, prix et alternatives après fin des ventes 2026."
+heroImage: "../../assets/blog-heroes/hero-mbot-vs.webp"
 pubDate: "2026-10-23"
 updatedDate: "2026-11-16"
 headline: "LEGO Education : guide de la marque (SPIKE, WeDo, BricQ)"
@@ -28,7 +29,6 @@ faqSchema:
   - question: "Quelles alternatives si SPIKE n'est plus disponible ?"
     answer: "Consultez notre comparatif alternatives à SPIKE : mBot, mBot2 et kits Arduino comme ELEGOO pour des projets STEM à budget maîtrisé."
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -52,6 +52,14 @@ faqSchema:
   ]
 }
 </script>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p>LEGO Education reste la référence quand un enfant veut construire avec des briques Technic puis programmer un hub : gammes SPIKE (Essential et Prime), WeDo 2.0 pour le cycle 2, et BricQ pour des séances sciences sans toujours coder. Depuis le 30 juin 2026, SPIKE n'est plus vendu en direct par LEGO : vérifiez les stocks revendeurs avant d'acheter.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/lego-spike-essential.webp" alt="marque lego" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/marques/">Marques</a> · LEGO Education</nav>
 
@@ -173,7 +181,12 @@ faqSchema:
 <p><strong>LEGO Education</strong> reste imbattable pour un enfant passionné de briques, une équipe FLL ou une école déjà équipée. Pour un premier robot programmable avec budget serré ou objectif Python rapide, <a href="/marque-makeblock/">Makeblock</a> ou nos <a href="/alternatives-lego-spike-comparatif-2026/">alternatives SPIKE</a> sont plus réalistes en 2026.</p>
 </aside>
 
-<h2 id="faq-lego-education">FAQ LEGO Education</h2>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>LEGO Education reste la référence briques et FLL ; après fin des ventes SPIKE en 2026, comparez stocks revendeurs et alternatives Makeblock ou ELEGOO.</p>
+</section>
+
+<h2 id="faq-lego-education">FAQ</h2>
 
 <h3>Qu'est-ce que LEGO Education pour un enfant ?</h3>
 <p>Des kits Technic avec hub programmable : SPIKE pour primaire/collège, WeDo pour les plus jeunes, BricQ pour les sciences.</p>

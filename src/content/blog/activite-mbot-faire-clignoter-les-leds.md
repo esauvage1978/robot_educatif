@@ -29,8 +29,15 @@ faqSchema:
   - question: "Je ne vois pas les blocs LED du mBot, que faire ?"
     answer: "Installez ou réactivez la bibliothèque mBot dans mBlock (Appareil → mBot) et suivez le tutoriel Installer les blocs du mBot. Sans ces blocs orange, vous ne pourrez pas régler les LED RGB."
 ---
-
 *Lien affilié Amazon — commission possible sur des achats éligibles, sans surcoût pour vous.*
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p>Dans mBlock 5 (logiciel Makeblock en blocs, proche de Scratch), empilez un démarrage, une boucle, des blocs LED RGB et attendre pour alterner les couleurs sur le mBot classique ; téléversez en mode Upload si le robot doit clignoter sans câble USB.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/lot1/mbot-premier-hero.webp" alt="activite mbot faire clignoter les leds" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 > **Réponse directe (octobre 2026)** — Dans **mBlock 5** (logiciel Makeblock en blocs, proche de **Scratch**), empilez un **démarrage**, une **boucle**, des blocs **LED RGB** et **attendre** pour alterner les couleurs sur le **mBot classique** ; **téléversez** en mode **Upload** si le robot doit clignoter **sans câble USB**.
 
@@ -188,6 +195,11 @@ Pour conclure : vous avez **manipulé** les LED RGB et vu **boucles**, **variabl
 | Couleurs ternes ou incorrectes | Valeurs RGB hors plage | Restez entre **0 et 255** par composante |
 
 Si le Bluetooth pose problème en Live, repassez en **USB** le temps d’apprendre — voir le guide [mBlock et Bluetooth](/mblock-bluetooth-erreurs-frequentes-depannage/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Les trois activités LED suffisent pour maîtriser boucles, couleurs RGB et mode Upload. Enchaînez sur la mesure de distances une fois les LED stables.</p>
+</section>
 
 ## FAQ
 

@@ -4,8 +4,15 @@ title: "Primi passi con mBlock 5: capire l’ambiente"
 description: "mBlock 5 per iniziare: scena, sprite, palette di blocchi e connessione del robot. Guida passo passo per bambini e genitori che aprono il primo programma."
 updated: "31 ottobre 2026"
 ---
-
 Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite essi, potremmo ricevere una commissione senza costi aggiuntivi. Controlla il prezzo del giorno su Amazon.it prima di acquistare.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-risposta-in-30-secondi">La risposta in 30 secondi</h2>
+<p>mBlock 5 è un ambiente simile a Scratch (programmazione con blocchi colorati) più i blocchi per i robot Makeblock. Dopo l’[installazione](/it/installare-mblock-5-windows/), aggiungi il tuo dispositivo (per esempio un mBot), collegalo via USB o Bluetooth (collegamento senza fili), poi scegli la modalità Live (prova immediata finché il cavo o il Bluetooth è attivo) oppure Carica (il programma viene salvato nel robot). Problemi frequenti: modalità sbagliata o porta COM sbagliata (il nome che Windows dà al cavo USB seriale); vedi la [risoluzione dei problemi Bluetooth](/it/mblock-bluetooth-problemi/).</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/premier-pas-mblock/mblock-vue-globale.png" alt="primi passi mblock 5" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 > **Risposta diretta (ottobre 2026)** — **mBlock 5** è un ambiente simile a **Scratch** (programmazione con blocchi colorati) più i blocchi per i robot Makeblock. Dopo l’[installazione](/it/installare-mblock-5-windows/), aggiungi il tuo dispositivo (per esempio un **mBot**), collegalo via **USB** o **Bluetooth** (collegamento senza fili), poi scegli la **modalità Live** (prova immediata finché il cavo o il Bluetooth è attivo) oppure **Carica** (il programma viene salvato nel robot). Problemi frequenti: modalità sbagliata o **porta COM** sbagliata (il nome che Windows dà al cavo USB seriale); vedi la [risoluzione dei problemi Bluetooth](/it/mblock-bluetooth-problemi/).
 
@@ -159,3 +166,8 @@ L’**interfaccia** (scena, blocchi, area script) è simile tra **[mBlock online
 **Da leggere anche**: [mBlock o Scratch?](/it/mblock-vs-scratch/)
 
 *Autore: Emmanuel Sauvage.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Tenete i passaggi essenziali e controllate il prezzo del giorno sulla scheda rivenditore prima di acquistare.</p>
+</section>

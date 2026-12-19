@@ -15,8 +15,15 @@ faqSchema:
   - question: "¿Hace falta Bluetooth para esta actividad?"
     answer: "No: en esta serie se trabaja en USB para evitar los problemas de radio al ajustar los umbrales. El Bluetooth se puede añadir después, una vez el programa es fiable."
 ---
-
 Algunos enlaces de esta página son de afiliados. Si compras a través de ellos, podemos recibir una comisión sin coste extra para ti.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-respuesta-en-30-segundos">La respuesta en 30 segundos</h2>
+<p>En mBlock 5 (software de bloques Makeblock, parecido a Scratch) leed la distancia ultrasónica en cm (centímetros), calculáis una velocidad entre dos umbrales (p. ej. parada a 15 cm, máxima a partir de 50 cm) y ponéis motor izquierdo y derecho a la misma velocidad. Subid el programa por USB (cable de datos PC ↔ placa), obstáculo plano (libro): el robot ralentiza y se detiene sin golpe. No hace falta código Arduino.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/serie-capteur-ultrason-mbot-2-radar-recul-paliers.webp" alt="mbot ultrasonidos 4 ralentizar obstaculo" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 > **Respuesta directa (octubre de 2026)** — En **mBlock 5** (software de bloques Makeblock, parecido a **Scratch**) leed la **distancia ultrasónica** en **cm** (centímetros), calculáis una **velocidad** entre dos umbrales (p. ej. parada a 15 cm, máxima a partir de 50 cm) y ponéis **motor izquierdo y derecho** a la misma velocidad. Subid el programa por **USB** (cable de datos PC ↔ placa), obstáculo **plano** (libro): el robot **ralentiza** y **se detiene** sin golpe. No hace falta código **Arduino**.
 
@@ -172,6 +179,11 @@ Antes de comprar un sensor de repuesto, comprobad el puerto **RJ25** delantero (
 - [mBlock vs Scratch](/es/mblock-vs-scratch/) para elegir software en clase.
 
 ---
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+<p>Quédese con los pasos clave y compruebe el precio del día en la ficha del vendedor antes de comprar.</p>
+</section>
 
 ## FAQ
 

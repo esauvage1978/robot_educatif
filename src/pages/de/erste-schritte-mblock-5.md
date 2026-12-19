@@ -4,8 +4,15 @@ title: "Erste Schritte mit mBlock 5: die Umgebung verstehen"
 description: "mBlock 5 für Einsteiger: Bühne, Figuren, Blockpaletten und Roboterverbindung. Ein Schritt-für-Schritt-Leitfaden für Kinder und Eltern beim ersten Programm."
 updated: "31. Oktober 2026"
 ---
-
 Einige Links auf dieser Seite sind Affiliate-Links. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision — ohne Mehrkosten für Sie. Prüfen Sie den aktuellen Preis auf Amazon.de vor dem Kauf.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="die-antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p>Einige Links auf dieser Seite sind Affiliate-Links. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision — ohne Mehrkosten für Sie. Prüfen Sie den aktuellen Preis auf Amazon.de vor dem Kauf.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/premier-pas-mblock/mblock-vue-globale.png" alt="erste schritte mblock 5" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 > **Direkte Antwort (Oktober 2026)** — **mBlock 5** ist eine Umgebung, die **Scratch** ähnelt (Programmieren mit farbigen Blöcken), plus Blöcke für Makeblock-Roboter. Nach der [Installation](/de/mblock-5-installieren-windows/) fügen Sie Ihr Gerät hinzu (zum Beispiel einen **mBot**), verbinden es per **USB** oder **Bluetooth** (Funkverbindung) und wählen dann den **Live-Modus** (sofortiges Testen, solange das Kabel oder die Bluetooth-Verbindung aktiv ist) oder **Hochladen** (das Programm wird im Roboter gespeichert). Häufige Stolpersteine: der falsche Modus oder der falsche **COM-Port** (der Name, den Windows dem USB-Seriellkabel gibt); siehe [Bluetooth-Fehlerbehebung](/de/mblock-bluetooth-probleme/).
 
@@ -159,3 +166,8 @@ Die **Oberfläche** (Bühne, Blöcke, Skriptbereich) ähnelt sich bei **[mBlock 
 **Auch lesenswert**: [mBlock oder Scratch?](/de/mblock-vs-scratch/)
 
 *Autor: Emmanuel Sauvage.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Behalten Sie die Kernschritte im Kopf und prüfen Sie den Tagespreis beim Händler vor dem Kauf.</p>
+</section>

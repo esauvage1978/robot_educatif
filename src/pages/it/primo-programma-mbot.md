@@ -14,8 +14,15 @@ faqSchema:
   - question: "Dove scaricare il file .mblock dell'articolo?"
     answer: "In fondo all'articolo: link diretto a premier_programme.mblock. Aprilo in mBlock 5 (File → Apri) per confrontarlo con il tuo script."
 ---
-
 Alcuni link sono link di affiliazione **Amazon.it**: in caso di acquisto potremmo ricevere una commissione, senza costi aggiuntivi per te.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-risposta-in-30-secondi">La risposta in 30 secondi</h2>
+<p>Apri mBlock 5 (software a blocchi Makeblock, vicino a Scratch), aggiungi il dispositivo mBot, costruisci: Quando il mBot si avvia → aspetta fino a (pulsante scheda premuto) → suona una nota. Salva, collega via USB, carica. All'avvio, una pressione sul pulsante fa suonare la nota. Aiuto connessione: [primi passi mBlock](/it/primi-passi-mblock-5/).</p>
+</div>
+<figure class="gt-answer__media"><img src="/capture/premier_programme/04-jouer-note-c4.png" alt="primo programma mbot" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 > **Risposta diretta (ottobre 2026)** — Apri **mBlock 5** (software a blocchi Makeblock, vicino a **Scratch**), aggiungi il dispositivo **mBot**, costruisci: **Quando il mBot si avvia** → **aspetta fino a** (pulsante scheda premuto) → **suona una nota**. Salva, collega via **USB**, **carica**. All'avvio, una pressione sul pulsante fa suonare la nota. Aiuto connessione: [primi passi mBlock](/it/primi-passi-mblock-5/).
 
@@ -190,6 +197,11 @@ Per andare oltre: fai **ripetere** la melodia con **ripeti** / **per sempre** �
 - [Progetti in un'ora](/it/progetti-mbot-un-ora/) — brevi follow-up dopo questo caricamento.
 
 Libri generali su Scratch e robotica possono integrare questi tutorial del sito; inizia dalle attività mBot sopra, allineate al tuo hardware.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Tenete i passaggi essenziali e controllate il prezzo del giorno sulla scheda rivenditore prima di acquistare.</p>
+</section>
 
 ## FAQ
 

@@ -13,10 +13,17 @@ faqSchema:
   - question: "Dove vedo le automazioni con questo materiale?"
     answer: "Nelle nostre prime automazioni. Per riprendere il filo generale, tornate alla guida completa per iniziare."
 ---
-
 Comprare «un po' di tutto» è il modo più rapido per scoraggiarsi: ci si ritrova con cinque app, dispositivi che non si parlano e nessuna regola davvero utile. Il metodo giusto è partire da ciò che volete ottenere, poi scegliere pochi oggetti.
 
 Questa pagina propone kit di partenza per obiettivo (comfort, risparmio, sicurezza, luce, riscaldamento) e per budget. Troverete anche i piccoli accessori che tutti dimenticano: la prolunga USB, le pile, l'alimentatore giusto. Alla fine saprete cosa mettere nel carrello e cosa lasciare da parte per ora.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-risposta-in-30-secondi">La risposta in 30 secondi</h2>
+<p>Comprare «un po' di tutto» è il modo più rapido per scoraggiarsi: ci si ritrova con cinque app, dispositivi che non si parlano e nessuna regola davvero utile. Il metodo giusto è partire da ciò che volete ottenere, poi scegliere pochi oggetti.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/domotique/smart-home-starter.webp" alt="primi dispositivi domotica da comprare" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 ![Una presa smart, una telecamera girevole, un rilevatore di movimento, una lampadina e un altro piccolo box bianco appoggiati insieme su fondo chiaro](/images/debutant/smart-home-devices.webp)
 
@@ -108,6 +115,11 @@ Prendete un Homey Pro o Pro mini (vedete il nostro articolo su [Homey Pro mini](
 Cinque telecamere connesse prima di un solo sensore utile non vi daranno nulla. Evitate anche i moduli da incasso se siete in affitto o poco a vostro agio con l'elettricità, e gli accessori di comando propri di ogni marca quando una chiavetta Zigbee e un solo software spesso bastano. Stessa prudenza con i dispositivi a 433 MHz (vecchie radio da telecomando) quando non sapete se il vostro box li riceve.
 
 Se avete un progetto preciso (garage, tapparelle...), scegliete il materiale in base alla [guida ai protocolli](/it/domotica/protocolli-domotica-zigbee-wifi-thread-matter/). E se avete voglia di costruire voi stessi alcuni sensori, guardate i [progetti ESP32](/it/domotica/progetti-esp32-domotica/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Tenete i passaggi essenziali e controllate il prezzo del giorno sulla scheda rivenditore prima di acquistare.</p>
+</section>
 
 ## Domande frequenti
 

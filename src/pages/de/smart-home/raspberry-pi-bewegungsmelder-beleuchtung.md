@@ -4,6 +4,13 @@ title: "PIR-Bewegungsmelder am Raspberry Pi: Licht über Home Assistant"
 description: "HC-SR501 an GPIO, MQTT-Occupancy, Automatisierung für Zigbee-Lampen — ohne 230 V am Pi. Voraussetzungen, Schaltplan, FAQ."
 updated: "3. November 2026"
 ---
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="die-antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p>> **Kurzantwort (November 2026)** — Ein **PIR-Sensor HC-SR501** (passiver Infrarot-Bewegungsmelder) am **Raspberry Pi** meldet Anwesenheit per **MQTT** (Message Queuing Telemetry Transport — leichtes Nachrichtenprotokoll für IoT). **Home Assistant** (**HA**, lokale Smart-Home-Software) schaltet Ihre **Zigbee-** oder **WLAN-Lampen**. **Kein 230 V am Pi** — nur 5 V an GPIO. Dauer ca. 45 Min. mit Pi b</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/joy-pi-note-2-unboxing/coffret-mousse-ouvert-joy-pi-note-2.webp" alt="raspberry pi bewegungsmelder beleuchtung" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 <nav class="breadcrumb" aria-label="Brotkrumen"><a href="/de/smart-home/">Smart Home</a> · PIR + Beleuchtung</nav>
 
@@ -145,6 +152,11 @@ automation:
 </tbody>
 </table>
 </div>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Behalten Sie die Kernschritte im Kopf und prüfen Sie den Tagespreis beim Händler vor dem Kauf.</p>
+</section>
 
 ## FAQ
 

@@ -14,8 +14,15 @@ faqSchema:
   - question: "No encuentro los bloques LED mBot — ¿qué reviso?"
     answer: "Activa la extensión mBot (Dispositivo → mBot) y sigue la guía instalar bloques mBot. Sin los bloques naranjas no puedes ajustar los LED RGB."
 ---
-
 Algunos enlaces de esta página son de afiliados (Amazon.es). Si compras a través de ellos, podemos recibir una comisión sin coste adicional.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-respuesta-en-30-segundos">La respuesta en 30 segundos</h2>
+<p>En mBlock 5 (software por bloques de Makeblock, cercano a Scratch), apila inicio, bucle, bloques LED RGB y esperar en el mBot clásico; sube en modo Carga (Upload) si el robot debe parpadear sin cable USB.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/lot1/mbot-premier-hero.webp" alt="actividad mbot hacer parpadear leds" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 > **Respuesta directa (octubre 2026)** — En **mBlock 5** (software por bloques de Makeblock, cercano a **Scratch**), apila **inicio**, **bucle**, bloques **LED RGB** y **esperar** en el **mBot clásico**; **sube** en modo **Carga (Upload)** si el robot debe parpadear **sin cable USB**.
 
@@ -170,6 +177,11 @@ Conclusión: has **trabajado** con LED RGB y visto **bucles**, **variables** y *
 | Colores apagados o incorrectos | RGB fuera de rango | Cada componente **0–255** |
 
 ¿Problemas con Bluetooth en Live? Usa **USB** y consulta [mBlock Bluetooth](/es/mblock-bluetooth-solucion/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+<p>Las tres actividades LED cubren bucles, RGB y modo Upload. Pase a medir distancias cuando el parpadeo sea estable.</p>
+</section>
 
 ## FAQ
 

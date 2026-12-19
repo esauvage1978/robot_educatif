@@ -6,6 +6,13 @@ updated: "2 novembre 2026"
 shareTitle: "PIR su Raspberry Pi con Home Assistant"
 shareDescription: "Cablaggio HC-SR501, script MQTT e automazione luci — tutorial completo in italiano."
 ---
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-risposta-in-30-secondi">La risposta in 30 secondi</h2>
+<p>Un modulo PIR (*passive infrared*: rileva il calore corporeo) collegato al GPIO del Raspberry Pi invia presenza via MQTT (*Message Queuing Telemetry Transport*: protocollo leggero per messaggi) a Home Assistant (automazione domestica open source), che accende e spegne le lampade smart — nessun 230 V sul Pi.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/joy-pi-note-2-unboxing/coffret-mousse-ouvert-joy-pi-note-2.webp" alt="raspberry pi sensore movimento luci" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/it/domotica/">Domotica</a> · PIR e luci</nav>
 
@@ -179,6 +186,11 @@ Crea `/etc/systemd/system/pir-mqtt.service` con `Environment=MQTT_HOST=...` e `E
 sudo systemctl enable --now pir-mqtt.service
 
 Stesso schema degli altri sensori in `~/capteurs` — vedi [CO2 SCD41](/it/domotica/raspberry-pi-co2-scd41-home-assistant/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Tenete i passaggi essenziali e controllate il prezzo del giorno sulla scheda rivenditore prima di acquistare.</p>
+</section>
 
 ## FAQ
 

@@ -13,10 +13,17 @@ faqSchema:
   - question: "Where can I see automations using this equipment?"
     answer: "In our first automations guide. To pick up the general thread again, go back to the complete beginner guide."
 ---
-
 Buying "a bit of everything" is the quickest way to get discouraged: you end up with five apps, devices that do not talk to each other, and no truly useful rule. The right method is to start from what you want to achieve, then choose only a few objects.
 
 This page offers starter kits by goal (comfort, savings, security, light, heating) and by budget. You will also find the small extras everyone forgets: the USB extension cable, the batteries, the right power supply. By the end, you will know what to put in your basket, and what to leave aside for now.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>Buying "a bit of everything" is the quickest way to get discouraged: you end up with five apps, devices that do not talk to each other, and no truly useful rule. The right method is to start from what you want to achieve, then choose only a few objects.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/domotique/smart-home-starter.webp" alt="first smart home devices to buy" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 ![A smart plug, a rotating camera, a motion detector, a bulb and another small white box placed together on a light background](/images/debutant/smart-home-devices.webp)
 
@@ -126,3 +133,8 @@ In our [first automations](/en/smart-home/first-smart-home-automations/). To pic
 ---
 
 *Affiliate disclosure: Amazon.com links carry the site's tag (roboteducatif-20). If you buy through them, a commission may be paid at no extra cost to you. Check prices with the seller. Author: Emmanuel Sauvage.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Keep the key steps from this guide and check today’s price on the retailer page before you buy.</p>
+</section>

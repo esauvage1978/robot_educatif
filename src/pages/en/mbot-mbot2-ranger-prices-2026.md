@@ -9,6 +9,24 @@ faqSchema:
   - question: "Does the mBot2 replace the Ranger?"
     answer: "No. The Ranger has a chassis and a gyroscope meant for balancing and for changing shape. The mBot2 does not become that robot if you only change the program. You pick the Ranger when mechanics come first, and the mBot2 when Python and Wi-Fi come first."
 ---
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>Some links on this page are affiliate links. The button opens Amazon so you can check today's price.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="mbot mbot2 ranger prices 2026" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">What to check before you buy</h2>
+<p class="gt-section-intro">These quick checks help you avoid the wrong kit or duplicate accessories.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">€</span><h3 class="gt-point__title">Dated price</h3><p class="gt-point__text">Check the price on purchase day — our tables show a snapshot date, not a permanent offer.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Box contents</h3><p class="gt-point__text">Compare what ships in the box (battery, cables, sensors) before stacking extras.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Age and software</h3><p class="gt-point__text">Match Scratch, Python or mBlock to your child — an overly advanced kit kills motivation.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Upgrade path</h3><p class="gt-point__text">Pick a robot with tutorials on this site before buying modules you may never use.</p></div>
+</div>
+</section>
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
@@ -131,3 +149,8 @@ Not fully. You can look at a CyberPi board, but the around $65 kit in the readin
 No, unless you are collecting or running a club. One model matched to the age and the language you are aiming at, then a second later if the interest holds.
 
 The mBot at around $95 remains the lowest ratio in the reading for a start. The mBot2 at around $185 makes sense as soon as Python is the goal. The Ranger at around $210 is for someone who wants three machines in the same box.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Keep the key steps from this guide and check today’s price on the retailer page before you buy.</p>
+</section>

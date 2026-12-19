@@ -18,13 +18,20 @@ faqSchema:
   - question: "Alternatieven voor SPIKE?"
     answer: "Zie onze SPIKE-alternatieven-vergelijking met mBot2 en ELEGOO (Franse hub-pagina)."
 ---
-
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Brand","name":"LEGO Education","url":"https://education.lego.com/","dateModified":"2026-11-16"}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ItemList","name":"LEGO Education kits vergeleken","itemListElement":[{"@type":"ListItem","position":1,"name":"SPIKE Essential"},{"@type":"ListItem","position":2,"name":"SPIKE Prime"},{"@type":"ListItem","position":3,"name":"WeDo 2.0"},{"@type":"ListItem","position":4,"name":"BricQ Motion"}]}
 </script>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="het-antwoord-in-30-seconden">Het antwoord in 30 seconden</h2>
+<p>{"@context":"https://schema.org","@type":"Brand","name":"LEGO Education","url":"https://education.lego.com/","dateModified":"2026-11-16"}</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/lego-spike-essential.webp" alt="lego education merk" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 <nav class="breadcrumb" aria-label="Kruimelpad"><a href="/nl/">Educatieve robots</a> · LEGO Education</nav>
 
@@ -147,3 +154,8 @@ faqSchema:
 <p>LEGO voor bouw/FLL; Makeblock voor snelheid en kosten.</p>
 <h3>Alternatieven?</h3>
 <p><a hreflang="fr" href="/alternatives-lego-spike-comparatif-2026/">Vergelijking (FR)</a>.</p>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Onze conclusie</h2>
+<p>LEGO Education blijft sterk in bouwen en FLL; na het einde van directe SPIKE-verkoop in 2026 reseller-voorraad en Makeblock-alternatieven vergelijken.</p>
+</section>

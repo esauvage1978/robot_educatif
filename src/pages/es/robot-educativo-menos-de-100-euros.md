@@ -14,8 +14,15 @@ faqSchema:
   - question: "¿Qué comprobar antes de Navidad?"
     answer: "Compatibilidad PC/tablet con mBlock o IDE Arduino, pilas, reseñas recientes de la app, fecha de entrega. Reserve 30–60 minutos de adulto la primera noche."
 ---
-
 Algunos enlaces son de afiliado. **Los precios son bandas orientativas UE (octubre 2026)** — confirme siempre el precio, la referencia exacta y la entrega en la tienda.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="la-respuesta-en-30-segundos">La respuesta en 30 segundos</h2>
+<p>Con menos de 100 €, para un niño de 8–12 años que descubre la robótica, el Makeblock mBot (observado ~85–109 €) suele ser la opción más sólida: montaje corto, Scratch en mBlock, sensores útiles y muchos tutoriales. Para 12+ atraídos por electrónica y cámara: ELEGOO Smart Robot Car V4.0 (~75–95 €). El Penguin Bot (~35–45 €) sirve para probar interés o como segundo robot.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="robot educativo menos de 100 euros" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 > **Respuesta directa (octubre 2026)** — Con **menos de 100 €**, para un niño de **8–12 años** que descubre la robótica, el **Makeblock mBot** (observado **~85–109 €**) suele ser la opción más sólida: montaje corto, **Scratch** en **mBlock**, sensores útiles y muchos tutoriales. Para **12+** atraídos por **electrónica** y **cámara**: **ELEGOO Smart Robot Car V4.0** (~**75–95 €**). El **Penguin Bot** (~**35–45 €**) sirve para **probar** interés o como segundo robot.
 
@@ -120,6 +127,11 @@ Con **~90 €** elija **mBot** antes que solo Penguin.
 - [Penguin Bot — Amazon.es](/go/az-es-4020c1d43a)
 - [Robots educativos programables — Amazon.es](/go/az-es-602c3f86c5)
 - [Robots programables niños — Amazon.es](/go/az-es-6c06d3a44d)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+<p>Quédese con los pasos clave y compruebe el precio del día en la ficha del vendedor antes de comprar.</p>
+</section>
 
 ## FAQ
 
