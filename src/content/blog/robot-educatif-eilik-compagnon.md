@@ -78,7 +78,7 @@ Ce tableau parle d’**Eilik** ; les liens du site vers d’autres articles serv
 - **Parcours code long** : pour un trimestre dédié au **code** et aux **capteurs** avec briefs précis, il faudra d’autres ressources (ateliers [Scratch](/scratch-creer-un-jeu-video-premiere-partie/), [mBlock](/premier-pas-avec-mblock-5/), robots éducatifs que **tu** choisis pour ta classe, etc.).
 - **Budget club** : un seul Eilik peut servir en **démonstration** ou en **tour de table** ; complète avec du matériel **reproductible** (fiches, vidéos, ordinateurs).
 
-## FAQ (générique)
+## FAQ
 
 **Faut-il un ordinateur pour « apprendre avec » Eilik ?**  
 Souvent **non** pour jouer ou présenter le robot ; pour un **projet codé** sur l’année, le numérique revient ailleurs dans ton dispositif.

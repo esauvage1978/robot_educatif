@@ -25,7 +25,7 @@ Vers **12–15 ans**, deux chemins se croisent souvent : la **carte programmable
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="gt-answer-title">La réponse en 30 secondes</h2>
-<p>Vers **12–15 ans**, deux chemins se croisent souvent : la **carte programmable** type **[Raspberry Pi](/marque-raspberry-pi/)** (projets variés, Linux, Python « pur ») et le **robot éducatif** (motivation immédiate, mouvement, capteurs). Ce n’est pas le même investissement en **temps adulte** ni le même **niveau d’autonomie** — et ce n’est pas non plus « l’un mieux que l’autre » : ça dépend de ce q</p>
+<p>Vers **12–15 ans**, deux chemins se croisent souvent : la **carte programmable** type **[Raspberry Pi](/marque-raspberry-pi/)** (projets variés, Linux, Python « pur ») et le **robot éducatif** (motivation immédiate, mouvement, capteurs). Ce n’est pas le même investissement en **temps adulte** ni le même **niveau d’autonomie** — et ce n’est pas non plus « l’un mieux que l’autre » : ça dépend de ce que l’ado veut montrer en premier.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/blog/joy-pi-note-2-unboxing/coffret-mousse-ouvert-joy-pi-note-2.webp" alt="raspberry pi ou kit robot ado guide" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
@@ -105,8 +105,3 @@ Non : la CyberPi est une **carte Makeblock** avec écosystème mBlock — proche
 **En résumé** : **Raspberry Pi** = **plateforme** large ; **robot éducatif** = **produit** focalisé sur la mécanique et les défis mobiles. Les deux peuvent cohabiter plus tard si le projet dure.
 
 **À lire aussi** : [projet station météo](/domotique/raspberry-pi-station-meteo-bme280-historique/) · [guide robot programmable 12-14 ans](/quel-robot-acheter-enfant-12-ans-guide-achat/) (mBot2, kit ELEGOO et Raspberry Pi 5 côte à côte)
-
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
-<p>Retenez l’essentiel de ce guide et vérifiez le prix du jour sur la fiche marchand avant d’acheter.</p>
-</section>

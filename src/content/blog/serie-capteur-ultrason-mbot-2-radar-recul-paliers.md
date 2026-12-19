@@ -161,8 +161,8 @@ Blocs typiques nécessaires :
 Dans l’activité 3, on va garder l’idée du radar, mais au lieu de 2 cadences fixes (1 s / 0,25 s), on fera une **cadence qui dépend de la distance** : plus on est proche, plus ça bip vite.
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
-<p>Retenez l’essentiel de ce guide et vérifiez le prix du jour sur la fiche marchand avant d’acheter.</p>
+<h2 id="gsc-intent-conclusion-title">Critère de réussite</h2>
+<p>Le buzzer ralentit à <strong>1 s</strong> entre 35 et 70 cm, accélère à <strong>0,25 s</strong> en dessous de 35 cm, et se tait au-dessus de 70 cm. Si ce n’est pas le cas, vérifiez les seuils dans le bloc <code>si … alors</code> et la présence d’un <code>attendre</code> après chaque note.</p>
 </section>
 
 ## FAQ rapide
