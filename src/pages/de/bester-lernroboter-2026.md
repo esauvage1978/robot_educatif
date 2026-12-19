@@ -124,12 +124,17 @@ Raspberry Pi (kleiner **Linux**-Rechner), Mikrocontroller und Sensorkits: für F
 
 Nutzen Sie diese Tabelle als **Filter**, nicht als absolute Regel:
 
-| Richtalter | Erwachsener wenig verfügbar | Erwachsener verfügbar + Windows-PC |
-|---------------|------------------|----------------------------------|
-| **5–6** | Spiele ohne Bildschirm, wenige Teile | Mit Büchern / geführten Aktivitäten verstärken |
-| **7–8** | Einfacher Roboter oder kurze Workshops | **mBot** oder SPIKE Essential bei Budget |
-| **9–10** | Fertigpaket mit Video-Tutorials | **mBot2** schon relevant |
-| **11–14** | Gebraucht **FIRST LEGO League (FLL)** / Prime bei AG | **SPIKE Prime** oder **mBot2** + Python |
+<div class="tableau empile" id="entscheidung">
+<table>
+<thead><tr><th scope="col">Richtalter</th><th scope="col">Erwachsener wenig verfügbar</th><th scope="col">Erwachsener verfügbar + Windows-PC</th></tr></thead>
+<tbody>
+<tr><td data-label="Richtalter"><span class="td-val"><strong>5–6</strong></span></td><td data-label="Erwachsener wenig verfügbar"><span class="td-val">Spiele ohne Bildschirm, wenige Teile</span></td><td data-label="Erwachsener verfügbar + Windows-PC"><span class="td-val">Mit Büchern / geführten Aktivitäten verstärken</span></td></tr>
+<tr><td data-label="Richtalter"><span class="td-val"><strong>7–8</strong></span></td><td data-label="Erwachsener wenig verfügbar"><span class="td-val">Einfacher Roboter oder kurze Workshops</span></td><td data-label="Erwachsener verfügbar + Windows-PC"><span class="td-val"><strong>mBot</strong> oder SPIKE Essential bei Budget</span></td></tr>
+<tr><td data-label="Richtalter"><span class="td-val"><strong>9–10</strong></span></td><td data-label="Erwachsener wenig verfügbar"><span class="td-val">Fertigpaket mit Video-Tutorials</span></td><td data-label="Erwachsener verfügbar + Windows-PC"><span class="td-val"><strong>mBot2</strong> schon relevant</span></td></tr>
+<tr><td data-label="Richtalter"><span class="td-val"><strong>11–14</strong></span></td><td data-label="Erwachsener wenig verfügbar"><span class="td-val">Gebraucht <strong>FLL</strong> / Prime bei AG</span></td><td data-label="Erwachsener verfügbar + Windows-PC"><span class="td-val"><strong>SPIKE Prime</strong> oder <strong>mBot2</strong> + Python</span></td></tr>
+</tbody>
+</table>
+</div>
 
 **Erweiterbarkeit (Kurz)**:
 

@@ -134,18 +134,18 @@ Usa questa tabella come **filtro**, non come legge assoluta:
 <div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
 <article class="cmp-c"><div class="brand"><b>Makeblock</b> · mBot</div><div><h3 class="pname">mBot</h3></div>
 <div class="cmp-body"><img src="/images/products/mbot.webp" alt="mBot" width="300" height="300" loading="lazy" decoding="async" data-nozoom></div>
-<div class="cmp-foot"><a class="cta v" href="/go/az-es-3d4cce7de1/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Ver oferta</span></a></div>
-<p class="when rx-affl">enlace de afiliado</p></article>
+<div class="cmp-foot"><a class="cta v" href="/go/az-it-2b788b17eb/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Vedi offerta</span></a></div>
+<p class="when rx-affl">link affiliato</p></article>
 <article class="cmp-c v"><div class="brand"><b>Makeblock</b> · mBot2</div><div><h3 class="pname">mBot2</h3></div>
 <div class="cmp-body"><img src="/images/products/mbot2.webp" alt="mBot2" width="300" height="300" loading="lazy" decoding="async" data-nozoom></div>
-<div class="cmp-foot"><a class="cta v" href="/go/az-es-995228ebcb/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Ver oferta</span></a></div>
-<p class="when rx-affl">enlace de afiliado</p></article>
+<div class="cmp-foot"><a class="cta v" href="/go/az-it-9c79b7f2c0/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Vedi offerta</span></a></div>
+<p class="when rx-affl">link affiliato</p></article>
 </div></div>
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
 <div class="rx"><div class="cmp rx-one"><article class="cmp-c v"><div class="brand"><b>Makeblock</b> · mBot</div>
-<div><span class="pname">mBot para empezar</span></div>
-<div class="cmp-foot"><a class="cta v" href="/go/az-es-3d4cce7de1/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>mBot en Amazon.es</span></a></div>
-<p class="when rx-affl">enlace de afiliado</p></article></div></div></section>
+<div><span class="pname">mBot per iniziare</span></div>
+<div class="cmp-foot"><a class="cta v" href="/go/az-it-2b788b17eb/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>mBot su Amazon.it</span></a></div>
+<p class="when rx-affl">link affiliato</p></article></div></div></section>
 
 
 ### Mini-caso: 8 anni, PC Windows, ~120 €
@@ -193,14 +193,10 @@ Incrociate sezione 1 e tabella: un **bambino di 8 anni** con adulto disponibile 
 
 [mBot vs LEGO](/it/mbot-vs-lego-robot/).
 
-## Link Amazon (ricerca affiliata)
+## Dove comprare (link partner)
 
-- [Robot educativo programmabile bambini](https://www.amazon.it/dp/B01A5YMCH4?tag=roboteducat0f-21)
-- [mBot Makeblock](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21)
-- [mBot2 Makeblock](https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21)
-- [LEGO SPIKE Prime](https://www.amazon.it/dp/B07QN7ZJF9?tag=roboteducat0f-21)
-- [LEGO SPIKE Essential](https://www.amazon.it/dp/B09LMS9YXX?tag=roboteducat0f-21)
-- [Kit robotica STEM adolescenti](https://www.amazon.it/dp/B078Y9RYM2?tag=roboteducat0f-21) — **STEM**: scienze, tecnologia, ingegneria, matematica
+- <a href="/go/az-it-2b788b17eb/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot — Amazon.it</a>
+- <a href="/go/az-it-9c79b7f2c0/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 — Amazon.it</a>
 
 *Partner Amazon — commissione possibile sugli acquisti idonei, senza costi aggiuntivi per te.*
 

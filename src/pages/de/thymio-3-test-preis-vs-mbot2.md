@@ -49,23 +49,23 @@ Der **mBot2** oben ist der Roboter dieser Gegenüberstellung: Amazon.de nannte i
 </tr><tr>
 <td data-label="Produkt"><span class="td-val"><strong>Makeblock mBot Ranger</strong></span></td>
 <td data-label="Richtpreis (Okt. 2026)"><span class="td-val">~159–189 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.de/dp/B07KG4JHBH?tag=roboteducat00-21" rel="sponsored nofollow noopener" target="_blank">Preis prüfen →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-de-377c2918c5/" rel="sponsored nofollow noopener" target="_blank">Preis prüfen →</a></span></td>
 </tr><tr>
 <td data-label="Produkt"><span class="td-val"><strong>Sphero BOLT / Mini</strong></span></td>
 <td data-label="Richtpreis (Okt. 2026)"><span class="td-val">~49–149 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.de/dp/B08FJ7G1TG?tag=roboteducat00-21" rel="sponsored nofollow noopener" target="_blank">Preis prüfen →</a></span></td>
+<td data-label="Amazon"><span class="td-val">Händler vergleichen</span></td>
 </tr><tr>
 <td data-label="Produkt"><span class="td-val"><strong>LEGO Education STEM kit</strong></span></td>
 <td data-label="Richtpreis (Okt. 2026)"><span class="td-val">~200–350 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.de/dp/B07CGH8NZ7?tag=roboteducat00-21" rel="sponsored nofollow noopener" target="_blank">Preis prüfen →</a></span></td>
+<td data-label="Amazon"><span class="td-val">Händler vergleichen</span></td>
 </tr><tr>
 <td data-label="Produkt"><span class="td-val"><strong>BBC micro:bit V2 Go</strong></span></td>
 <td data-label="Richtpreis (Okt. 2026)"><span class="td-val">~25–35 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.de/dp/B0BB949JCP?tag=roboteducat00-21" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Preis prüfen →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-de-e0bf3fad7e/" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Preis prüfen →</a></span></td>
 </tr><tr>
 <td data-label="Produkt"><span class="td-val"><strong>Raspberry Pi 5 (4 GB)</strong></span></td>
 <td data-label="Richtpreis (Okt. 2026)"><span class="td-val" data-amazon-price="1">142,84 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.de/dp/B0CK3L9WD3?tag=roboteducat00-21" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Preis prüfen →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-de-524be900b3/" data-amazon-query="Raspberry Pi 5 (4 GB)" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Preis prüfen →</a></span></td>
 </tr>
 </tbody>
 </table></div>
