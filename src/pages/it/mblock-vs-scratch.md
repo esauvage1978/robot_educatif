@@ -2,8 +2,40 @@
 layout: ../../layouts/ItPost.astro
 title: "mBlock o Scratch: quale scegliere per iniziare?"
 description: "Solo Scratch o mBlock con un robot Makeblock? Differenze, età consigliata e quando passare dall’uno all’altro."
-updated: "2026-11-06"
+updated: "19 dicembre 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/logos/scratch-logo.svg"
+faqSchema:
+  - question: "Scratch o mBlock per il primo robot?"
+    answer: "Scratch da solo se non c’è hardware. mBlock quando avete o comprate un robot Makeblock come mBot."
+  - question: "mBlock è gratuito come Scratch?"
+    answer: "Sì per uso personale ed educativo — Makeblock vende robot, non l’IDE."
+  - question: "mBlock esporta codice vero?"
+    answer: "Sì — Arduino C e Python, cosa che Scratch non fa."
 ---
+
+I link affiliati possono generare una commissione senza costi aggiuntivi per voi.
+
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/it/">Home</a> · mBlock vs Scratch</nav>
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">La risposta in 30 secondi</h2>
+<p><strong>Niente robot?</strong> <strong>Scratch</strong>. <strong>mBot o scheda sul tavolo?</strong> <strong>mBlock</strong> — stessi blocchi, upload sul firmware, poi export Python o Arduino C.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/logos/scratch-logo.svg" alt="Logo Scratch" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Checklist decisionale</h2>
+<ul>
+<li><strong>Hardware:</strong> Scratch resta sullo schermo; mBlock richiede scheda o robot compatibile.</li>
+<li><strong>Età:</strong> Scratch da ~6 anni; mBlock da ~8 con aiuto su USB/Bluetooth.</li>
+<li><strong>Linguaggio dopo:</strong> mBlock esporta Arduino C e Python — Scratch no.</li>
+<li><strong>Community:</strong> Scratch ha la galleria pubblica più vasta; mBlock è legato a Makeblock.</li>
+<li><strong>Robot IT:</strong> <a href="/go/az-it-2b788b17eb/">Makeblock mBot</a> — Verificato il 19/12/2026.</li>
+</ul>
+</section>
 
 Questa pagina confronta Scratch e mBlock come linguaggi e ambienti. Non è la pagina per scaricare o aprire l’IDE. Per quello usa [mBlock online](/it/mblock-online-senza-installazione/), [scaricare mBlock 5](/it/scaricare-mblock-5-gratis/) o [quale software Makeblock scegliere](/it/software-mblock-quale-scegliere/). Scratch online basta se non c’è un robot. mBlock aggiunge i blocchi Makeblock, compreso il mBot.
 
@@ -178,9 +210,7 @@ mBlock riconosce il mBot (robot su ruote Makeblock), il mBot2 (versione avanzata
 
 Il Makeblock mBot è il primo robot abituale per mBlock, circa dagli 8 ai 12 anni. Si programma a blocchi, sullo stile di Scratch, e in Arduino. I blocchi restano accessibili e nel kit ci sono già diversi sensori. Su Amazon.it costa 89,99 €, rilevamento del 6 novembre 2026.
 
-[mBot su Amazon.it](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21) — verifica prezzo e scheda del giorno.
-
-*Partner Amazon — può essere versata una commissione sugli acquisti idonei, senza costi aggiuntivi per te.*
+[mBot su Amazon.it](/go/az-it-2b788b17eb/) — verifica prezzo e scheda del giorno. Verificato il 19/12/2026.
 
 ## FAQ — mBlock vs Scratch
 
@@ -227,3 +257,28 @@ No, lo completa. mBlock produce codice Arduino C che si può esportare e poi mod
 Dai 6 ai 10 anni, per un primo contatto, parti da Scratch. Dagli 8 ai 14 anni, con un robot o un progetto di robotica, prendi mBlock, anche tra i 10 e i 14 anni se il seguito previsto è Arduino. Una classe senza hardware resta su Scratch. Un club di robotica passa a mBlock.
 
 Scratch e mBlock sono complementari. Scratch insegna a pensare un programma. mBlock applica quel pensiero a oggetti reali. A seconda che lo scopo sia creativo o tecnico, uno dei due porta più lontano. Si può cominciare da Scratch e passare a mBlock quando la robotica diventa il tema. Con mBlock pronto, la [guida robot 12 anni](/it/robot-programmabile-12-anni/) confronta mBot2, ELEGOO e Raspberry Pi 5 per profilo.
+
+<article class="product-box">
+<div class="product-badge">Makeblock</div>
+<h3 class="product-title">mBot — hardware di default per mBlock</h3>
+<p class="product-desc">Il kit che le scuole abbinano ai blocchi mBlock prima dell’export Arduino.</p>
+<div class="product-stage"><a href="/go/az-it-2b788b17eb/"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<div class="product-price">
+<span class="product-price-value">89,99 €</span>
+<span class="product-price-kicker">Amazon.it</span>
+<span class="product-price-date">Verificato il 19/12/2026</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-it-2b788b17eb/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.it</a></div>
+</article>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Restate su <strong>Scratch</strong> per creatività e classi senza kit. Passate a <strong>mBlock</strong> la settimana in cui arriva il robot — tenete gli stessi blocchi e sbloccate motori, sensori e C/Python esportati.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">Domande frequenti</h2>
+<details class="gt-fold gt-fold--faq"><summary>Scratch o mBlock per il primo robot?</summary><p>Scratch senza hardware; mBlock con mBot o scheda compatibile.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>mBlock è gratuito come Scratch?</summary><p>Sì per scuola e casa.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>mBlock esporta codice vero?</summary><p>Sì — percorsi Arduino C e Python, a differenza dei soli blocchi Scratch.</p></details>
+</section>

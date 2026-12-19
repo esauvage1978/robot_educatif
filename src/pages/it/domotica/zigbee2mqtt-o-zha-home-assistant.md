@@ -2,16 +2,46 @@
 layout: ../../../layouts/ItPost.astro
 title: "Zigbee2MQTT o ZHA: quale stack per Home Assistant?"
 description: "ZHA o Zigbee2MQTT per dispositivi Zigbee in Home Assistant: differenze, installazione passo passo, chiavette compatibili ed errori frequenti — guida aggiornata."
-updated: "2 novembre 2026"
+updated: "19 dicembre 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/illustrations/home-assistant-zigbee2mqtt-ou-zha.webp"
 shareTitle: "ZHA vs Zigbee2MQTT"
 shareDescription: "Confronto ZHA e Zigbee2MQTT per Home Assistant in italiano."
+faqSchema:
+  - question: "I principianti dovrebbero partire con ZHA o Zigbee2MQTT?"
+    answer: "La maggior parte delle famiglie parte con ZHA — è integrato in Home Assistant e non richiede un broker MQTT."
+  - question: "Posso usare ZHA e Zigbee2MQTT sulla stessa chiavetta USB?"
+    answer: "No. Un coordinatore, un solo stack. Entrambi sulla stessa USB rovinano l’appairing."
+  - question: "Quale dongle SONOFF per l’Italia?"
+    answer: "La ZBDongle-E è molto usata — link Amazon.it /go/ e driver ember vs zstack secondo il modello."
 ---
+
+I link affiliati possono generare una commissione senza costi aggiuntivi per voi.
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/it/domotica/">Domotica</a> · ZHA o Zigbee2MQTT</nav>
 
-> **Risposta diretta (novembre 2026)** — Per iniziare in pochi clic: **ZHA** (*Zigbee Home Automation*, integrazione Zigbee inclusa in **Home Assistant**, la centralina domotica open source). Per catalogo dispositivi ampio, interfaccia dedicata e dati anche fuori da Home Assistant via **MQTT** (*Message Queuing Telemetry Transport*, messaggistica leggera tra servizi): **Zigbee2MQTT**. **Una sola chiavetta USB = un solo stack** (ZHA **oppure** Zigbee2MQTT). Tutto il percorso è nel nostro [hub domotica](/it/domotica/).
+*Versione francese: [Zigbee2MQTT ou ZHA](/domotique/home-assistant-zigbee2mqtt-ou-zha/).*
 
-Avete collegato una **chiavetta Zigbee** al [Raspberry Pi 5](/it/domotica/installare-home-assistant-raspberry-pi-5/) o al **Home Assistant Green** ([confronto hardware](/it/domotica/home-assistant-green-vs-raspberry-pi-5/)) e Home Assistant vi propone due strade. Entrambe fanno parlare sensori, [prese smart](/it/domotica/prese-smart/) e lampadine **Zigbee** (rete mesh a basso consumo su **2,4 GHz**, come il Wi‑Fi ma con protocollo diverso), ma l’architettura cambia.
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">La risposta in 30 secondi</h2>
+<p><strong>Default:</strong> <strong>ZHA</strong> dentro Home Assistant. <strong>Maker MQTT:</strong> <strong>Zigbee2MQTT</strong> con Mosquitto. <strong>Mai</strong> entrambi sulla stessa chiavetta USB.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/home-assistant-zigbee2mqtt-ou-zha.webp" alt="Chiavetta Zigbee e Home Assistant" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Prima di scegliere lo stack</h2>
+<ul>
+<li><strong>Una chiavetta, uno stack:</strong> ZHA <em>oppure</em> Zigbee2MQTT — non entrambi.</li>
+<li><strong>MQTT:</strong> evitate Zigbee2MQTT se non volete un broker.</li>
+<li><strong>Compatibilità:</strong> cercate lampada o sensore esatto in entrambe le liste prima dell’acquisto.</li>
+<li><strong>USB:</strong> prolunga corta lontano dal Wi‑Fi 2,4 GHz.</li>
+<li><strong>Dongle IT:</strong> <a href="/go/az-it-93c0ac1f3b/">SONOFF ZBDongle-E</a> — Verificato il 19/12/2026.</li>
+</ul>
+</section>
+
+Avete collegato una **chiavetta Zigbee** al [Raspberry Pi 5](/it/domotica/installare-home-assistant-raspberry-pi-5/) o al **Home Assistant Green** ([confronto hardware](/it/domotica/home-assistant-green-vs-raspberry-pi-5/)) e Home Assistant vi propone due strade. Entrambe fanno parlare sensori, [prese smart](/it/domotica/prese-smart/) e lampadine **Zigbee** (rete mesh a basso consumo su **2,4 GHz**, come il Wi‑Fi ma con protocollo diverso), ma l’architettura cambia. Indice: [hub domotica](/it/domotica/).
 
 *Metodo: questo confronto segue la [documentazione ufficiale ZHA](https://www.home-assistant.io/integrations/zha/) e la [guida Zigbee2MQTT](https://www.zigbee2mqtt.io/guide/getting-started/) (consultate a ottobre 2026). Non abbiamo misurato velocità o portata su banco prova: nessun numero inventato.*
 
@@ -243,6 +273,31 @@ Per Zigbee2MQTT: meglio **Pi 4+**. Per la centralina: [Home Assistant Green vs R
 - [Prese smart Zigbee](/it/domotica/prese-smart/) — consumo e ripetitori mesh
 - [Hub domotica](/it/domotica/) — indice guide in italiano
 
+<article class="product-box">
+<div class="product-badge">SONOFF</div>
+<h3 class="product-title">ZBDongle-E — coordinatore ZHA / Zigbee2MQTT</h3>
+<p class="product-desc">Chiavetta Zigbee 3.0 USB — driver corretto (ember su ZBDongle-E).</p>
+<div class="product-stage"><a href="/go/az-it-93c0ac1f3b/"><img src="/images/products/sonoff-zbdongle-e.webp" alt="SONOFF ZBDongle-E" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<div class="product-price">
+<span class="product-price-value">Vedi prezzo del giorno</span>
+<span class="product-price-kicker">Amazon.it</span>
+<span class="product-price-date">Verificato il 19/12/2026</span>
+</div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-it-93c0ac1f3b/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.it</a></div>
+</article>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Partite da <strong>ZHA</strong> salvo che MQTT faccia già parte del vostro hobby. Passate a <strong>Zigbee2MQTT</strong> quando servono topic o un dispositivo che ZHA gestisce male — dopo aver consultato le liste di supporto, non dopo aver comprato prese a caso.</p>
+</section>
+
+<section class="gt-faq">
+<h2 id="gt-faq-title">Domande frequenti</h2>
+<details class="gt-fold gt-fold--faq"><summary>I principianti dovrebbero partire con ZHA o Zigbee2MQTT?</summary><p><strong>ZHA</strong> — integrato, senza broker, appairing più rapido.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Posso usare ZHA e Zigbee2MQTT sulla stessa chiavetta USB?</summary><p><strong>No.</strong> Un coordinatore, un solo stack.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Quale dongle SONOFF per l’Italia?</summary><p><a href="/go/az-it-93c0ac1f3b/">ZBDongle-E su Amazon.it</a> — abbinare <code>ember</code> vs <code>zstack</code> al modello.</p></details>
+</section>
+
 ---
 
-*Affiliazione: i link Amazon.it usano il tag **roboteducat0f-21**; un acquisto può generare una commissione senza costi extra. Confronto basato sulle documentazioni ufficiali, senza test fisici sul banco.*
+*Confronto basato sulle documentazioni ufficiali ZHA e Zigbee2MQTT, senza test fisici sul banco.*
