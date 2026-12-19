@@ -36,7 +36,7 @@ const faqSchema = [
 <!doctype html>
 <html lang={htmlLang}>
   <head>
-    <BaseHead title={meta.titre} description={meta.description} ogType="article" pubDate={pubDate} updatedDate={updatedDate} />
+    <BaseHead title={meta.titre} description={meta.description} ogType="article" pubDate={pubDate} updatedDate={updatedDate} noIndexFollow />
     <StructuredDataArticle title={meta.titre} description={meta.description} pubDate={pubDate} updatedDate={updatedDate} articleSlug={articleSlug} />
     <StructuredDataFaq items={faqSchema} />
   </head>
