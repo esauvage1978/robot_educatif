@@ -83,7 +83,7 @@ Algunos enlaces son de afiliado. Podemos percibir comisión sin coste extra para
 </tr><tr>
 <td data-label="Producto"><span class="td-val"><strong>Raspberry Pi 5 (4 GB)</strong></span></td>
 <td data-label="Precio orientativo (oct. 2026)"><span class="td-val" data-amazon-price="1">141,17 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="/go/az-es-f050c6af88/" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Ver precio →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-es-18bd34bb34/" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Ver precio →</a></span></td>
 </tr>
 </tbody>
 </table></div>

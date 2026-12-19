@@ -76,14 +76,14 @@ Raspberry Pi boards power our smart-home tutorials and teen guides. Below you fi
 <div class="product-badge">Raspberry Pi</div>
 <h3 class="product-title">Raspberry Pi 5 (4 GB)</h3>
 <p class="product-desc">Our default board for Home Assistant and MQTT sensor projects in our guides.</p>
-<div class="product-stage"><a href="/go/az-es-f050c6af88/" rel="sponsored nofollow noopener"><img src="/images/products/raspberry-pi-5-4gb.webp" alt="Raspberry Pi 5 4 GB" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<div class="product-stage"><a href="/go/az-es-18bd34bb34/" rel="sponsored nofollow noopener"><img src="/images/products/raspberry-pi-5-4gb.webp" alt="Raspberry Pi 5 4 GB" width="600" height="600" loading="lazy" decoding="async" /></a></div>
 <ul class="pros"><li>Fast enough for Zigbee stick + add-ons</li><li>PCIe for NVMe boot</li><li>Matches our install tutorials</li></ul>
 <div class="product-price">
 <span class="product-price-kicker">Amazon — checked 19 December 2026</span>
 <span class="product-price-value">See listing</span>
 <span class="product-price-date">19/12/2026</span>
 </div>
-<div class="product-cta-group"><a class="cta amazon" href="/go/az-es-f050c6af88/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.es</a></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-es-18bd34bb34/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.es</a></div>
 </article>
 
 ## Sensor and automation projects on the site
@@ -100,7 +100,7 @@ Raspberry Pi Ltd’s terms of sale (checked 19 December 2026): **12 months** fro
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Conclusión</h2>
 <p>For smart-home projects the <strong>Raspberry Pi 5 4 GB</strong> is our best-value pick in 2026. For a child under 12, start with a <a href="/es/best-programmable-robot-for-kids/">programmable robot</a>; the Pi becomes relevant when Python and Linux are the goal.</p>
-<p>Shop: <a href="/go/az-es-f050c6af88/" rel="sponsored nofollow noopener">Raspberry Pi 5 4 GB (Amazon.es)</a></p>
+<p>Shop: <a href="/go/az-es-18bd34bb34/" rel="sponsored nofollow noopener">Raspberry Pi 5 4 GB (Amazon.es)</a></p>
 </section>
 
 ## FAQ

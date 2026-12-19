@@ -462,7 +462,7 @@ const webPageJson = {
 <!doctype html>
 <html lang={c.html}>
 	<head>
-		<BaseHead title={c.title} description={c.description} updatedDate={new Date(updatedIso)} ogType="article" />
+		<BaseHead title={c.title} description={c.description} updatedDate={new Date(updatedIso)} ogType="article" noIndexFollow />
 		<script type="application/ld+json" set:html={JSON.stringify(webPageJson)} />
 		<script type="application/ld+json" set:html={JSON.stringify(faqJson)} />
 		<style>

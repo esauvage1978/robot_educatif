@@ -4,8 +4,8 @@ import { ROBOT_TOOL_LANG_PAIRS } from './robotToolPaths.mjs';
 import { PAIRES_PARTENAIRES } from '../data/partenaires/registre.mjs';
 import { SECTION_INDEX_LANG_PAIRS, SECTION_INDEX_PATHS } from '../data/domotiqueSectionIndexes.mjs';
 
-/** Tant que /us/ n’est pas entièrement en ligne : pas de hreflang en-US (évite 404 juge TRUITE). */
-export const OMIT_US_HREFLANG = true;
+/** en-US pointe vers la même URL que en (/en/) — déclaré dans le head et le sitemap. */
+export const OMIT_US_HREFLANG = false;
 
 const DOMOTIQUE_LANG_PAIRS = Object.entries(DOMOTIQUE_SLUGS).map(([frSlug]) => ({
 	fr: frDomotiquePath(frSlug),
@@ -503,6 +503,26 @@ const EN_RATTACHEES = [
 		it: '/it/domotica/test-gmktec-m6-ultra-server-domotica-home-assistant/',
 		es: '/es/domotica/test-gmktec-m6-ultra-servidor-domotica-home-assistant/',
 		nl: '/nl/gmktec-m6-ultra-home-assistant-server/',
+	},
+	{
+		fr: '/domotique/installer-heatzy-pilote-radiateur-fil-pilote/',
+		en: '/en/smart-home/install-heatzy-pilote-pilot-wire-radiator/',
+		uk: '/uk/smart-home/install-heatzy-pilote-pilot-wire-radiator/',
+		ca: '/ca/smart-home/install-heatzy-pilote-pilot-wire-radiator/',
+		de: '/de/smart-home/heatzy-pilote-installieren-steuerdraht-heizkoerper/',
+		it: '/it/domotica/installare-heatzy-pilote-radiatore-filo-pilota/',
+		es: '/es/domotica/instalar-heatzy-pilote-radiador-hilo-piloto/',
+		nl: '/nl/smart-home/heatzy-pilote-installeren-stuurdraad-radiator/',
+	},
+	{
+		fr: '/domotique/heatzy-pilote-vs-heatzy-pilote-pro-comparatif/',
+		en: '/en/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/',
+		uk: '/uk/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/',
+		ca: '/ca/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/',
+		de: '/de/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/',
+		it: '/it/domotica/heatzy-pilote-vs-heatzy-pilote-pro/',
+		es: '/es/domotica/heatzy-pilote-vs-heatzy-pilote-pro/',
+		nl: '/nl/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/',
 	},
 	{
 		fr: '/domotique/test-heatzy-pilote-pro-fil-pilote-homey/',
@@ -1095,6 +1115,7 @@ export const LANG_PAIRS = fusionnerPaires(
 );
 
 export const langOf = (p) => {
+	if (p === '/fr-ca' || p === '/fr-ca/' || p.startsWith('/fr-ca/')) return 'frCa';
 	for (const l of ['uk', 'ca', 'us', 'en', 'de', 'it', 'es', 'nl']) {
 		if (p === `/${l}` || p.startsWith(`/${l}/`)) return l;
 	}
@@ -1104,12 +1125,19 @@ export const slugOf = (p) => p.replace(/\/$/, '').split('/').pop();
 const norm = (p) => (p.endsWith('/') ? p : p + '/');
 
 /** Ajoute les chemins UK/CA dérivés de la version EN quand ils existent en production. */
+export function frPathToFrCa(frPath) {
+	if (!frPath) return null;
+	if (frPath === '/') return '/fr-ca/';
+	return frPath.startsWith('/') ? `/fr-ca${frPath}` : `/fr-ca/${frPath}`;
+}
+
 export function expandLangPair(pair) {
 	if (!pair) return null;
 	const x = { ...pair };
 	if (x.en && !x.uk) x.uk = x.en.replace(/^\/en\//, '/uk/');
 	if (x.en && !x.ca) x.ca = x.en.replace(/^\/en\//, '/ca/');
-	if (!OMIT_US_HREFLANG && x.en && !x.us) x.us = x.en.replace(/^\/en\//, '/us/');
+	if (!OMIT_US_HREFLANG && x.en && !x.us) x.us = x.en;
+	if (x.fr && !x.frCa) x.frCa = frPathToFrCa(x.fr);
 	return x;
 }
 
@@ -1130,7 +1158,8 @@ export function findPair(pathname) {
 			x.nl === p ||
 			x.uk === p ||
 			x.ca === p ||
-			x.us === p,
+			x.us === p ||
+			x.frCa === p,
 	);
 	if (direct) return direct;
 	if (p.startsWith('/uk/') || p === '/uk/') {
@@ -1147,6 +1176,16 @@ export function findPair(pathname) {
 		const enP = p.replace(/^\/us(\/|$)/, '/en$1');
 		const found = LANG_PAIRS.find((x) => x.en === enP);
 		if (found) return expandLangPair(found);
+	}
+	if (p.startsWith('/fr-ca/') || p === '/fr-ca/') {
+		const frP = p === '/fr-ca/' ? '/' : p.replace(/^\/fr-ca/, '') || '/';
+		const found = LANG_PAIRS.find((x) => x.fr === frP);
+		if (found) return expandLangPair(found);
+	}
+	const top = p.split('/').filter(Boolean)[0];
+	const localeRoots = new Set(['en', 'de', 'it', 'es', 'nl', 'uk', 'ca', 'us', 'fr-ca']);
+	if (!top || !localeRoots.has(top)) {
+		return expandLangPair({ fr: p });
 	}
 	return null;
 }

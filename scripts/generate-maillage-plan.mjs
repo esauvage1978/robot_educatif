@@ -8,6 +8,7 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import matter from 'gray-matter';
 import { MAILLAGE_EXCLUDE_PATHS, detectContentLang, isSameContentLang } from '../src/lib/maillageLocales.mjs';
+import { isMaillageLinkExcluded, excludeFromSitemap } from '../src/lib/sitemapExclude.mjs';
 import {
 	titleFromSource,
 	titleFromDistHtml,
@@ -235,6 +236,7 @@ for (const file of walkFiles(path.join(root, 'src/pages'))) {
 	// Pages d'aperçu (noindex) : jamais proposées dans le maillage interne
 	if (urlPath.startsWith('/apercu/')) continue;
 	if (urlPath.startsWith('/partenaires/') && urlPath !== '/partenaires/') continue;
+	if (excludeFromSitemap(urlPath)) continue;
 	const raw = fs.readFileSync(file, 'utf8');
 	let body = raw;
 	let title = urlPath;
@@ -388,6 +390,7 @@ function ensureOutbound(pagePath, targets) {
 			t.title = titleForPath(t.href);
 		}
 		if (t.href === pagePath) continue;
+		if (isMaillageLinkExcluded(t.href)) continue;
 		if (!knownPaths.has(t.href)) continue;
 		if (existing.has(t.href)) continue;
 		if (outbound[pagePath].length >= MAX_BLOCK_LINKS) break;
