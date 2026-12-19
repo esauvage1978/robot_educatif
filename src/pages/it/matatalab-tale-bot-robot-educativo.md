@@ -29,7 +29,7 @@ Cerchi un primo robot per tuo figlio, ma non vuoi mettergli in mano un tablet? I
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Cosa verificare prima dell'acquisto</h2>
-<p class="gt-section-intro">Prima di ordinare o cablare il kit testato qui, questi tre controlli evitano sorprese.</p>
+<p class="gt-section-intro">Prima di ordinare il Tale-Bot Pro, questi tre controlli evitano sorprese.</p>
 <div class="gt-points__grid">
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Età</h3><p class="gt-point__text">4–7 con accompagnamento; niente tablet obbligatorio.</p></div>
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Lingua</h3><p class="gt-point__text">Scegli la lingua sul tappetino sotto il robot.</p></div>

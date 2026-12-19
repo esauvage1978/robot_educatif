@@ -30,7 +30,7 @@ faqSchema:
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant d'acheter</h2>
-<p class="gt-section-intro">Avant de commander ou de brancher le kit testé ici, ces trois contrôles évitent les mauvaises surprises.</p>
+<p class="gt-section-intro">Avant de commander le Tale-Bot Pro, ces trois contrôles évitent les mauvaises surprises.</p>
 <div class="gt-points__grid">
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Âge</h3><p class="gt-point__text">4–7 ans avec accompagnement ; pas de tablette obligatoire.</p></div>
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Langue</h3><p class="gt-point__text">Choisir FR sur la grille sous le robot.</p></div>

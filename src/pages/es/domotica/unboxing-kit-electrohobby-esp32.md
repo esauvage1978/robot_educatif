@@ -4,12 +4,12 @@ title: "Unboxing del kit ElectroHobby.es: 2 ESP32 DevKit, ESP32-C3 Super Mini y 
 description: "Unboxing del kit cedido por ElectroHobby.es: 2 ESP32 DevKit WROOM-32 USB-C, ESP32-C3 Super Mini, relés, sensores y cables Dupont, y los proyectos ESP32 previstos en el sitio."
 updated: "20 de noviembre de 2026"
 faqSchema:
-  - question: "How many ESP32 boards?"
-    answer: "Two WROOM USB-C plus one C3 Super Mini in our parcel."
-  - question: "Where to buy?"
-    answer: "ElectroHobby.es store (direct link, not Amazon)."
-  - question: "Home Assistant friendly?"
-    answer: "Yes via ESPHome or Arduino firmware depending on project."
+  - question: "¿Cuántas placas ESP32?"
+    answer: "Dos WROOM USB-C y un C3 Super Mini en nuestro paquete."
+  - question: "¿Dónde comprar?"
+    answer: "Tienda ElectroHobby.es (enlace directo, sin Amazon)."
+  - question: "¿Compatible con Home Assistant?"
+    answer: "Sí vía ESPHome o firmware Arduino según el proyecto."
 ---
 
 <nav class="breadcrumb" aria-label="Miga de pan"><a href="/es/domotica/">Domótica</a> · Unboxing ElectroHobby</nav>
@@ -17,17 +17,17 @@ faqSchema:
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
-<p>The ElectroHobby ESP32 parcel bundles two USB-C WROOM DevKits, a C3 Super Mini, relays, sensors and Dupont leads — a solid start for ESPHome, sent by the shop for this unboxing.</p>
+<p>El 19 de noviembre de 2026 recibimos un paquete regalado por ElectroHobby.es, tienda española de electrónica educativa en Murcia. Este texto es un unboxing del contenido real y de los usos previstos en el sitio; sin prueba ni veredicto aún.</p>
 </div><div class="ans-i"><img src="/images/domotique/electrohobby-unboxing/14-colis-ouvert-cartes-electrohobby.webp" alt="ESP32 kit" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Qué comprobar antes de comprar</h2>
-<p class="gt-section-intro">Antes de pedir o cablear el kit de esta prueba, estos tres puntos evitan sorpresas.</p>
+<p class="gt-section-intro">Antes de pedir en ElectroHobby o cablear su primer proyecto ESP32, estos tres puntos evitan sorpresas.</p>
 <div class="gt-points__grid">
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Hardware</h3><p class="gt-point__text">Plan a breadboard or C3 extension for tidy wiring.</p></div>
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">ESPHome</h3><p class="gt-point__text">C3 and WROOM boards suit first nodes.</p></div>
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Purchase</h3><p class="gt-point__text">No Amazon listing — order at electrohobby.es.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Compatibilidad</h3><p class="gt-point__text">Prever breadboard o placa de extensión para el C3.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">ESPHome</h3><p class="gt-point__text">C3 y WROOM convienen a los primeros nodos.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Compra</h3><p class="gt-point__text">Sin Amazon: pedido directo en electrohobby.es.</p></div>
 </div>
 </section>
 
@@ -38,7 +38,7 @@ faqSchema:
 <div><h3 class="pname">ESP32 kit</h3></div>
 <div class="cmp-body">
 <a href="https://www.electrohobby.es/" rel="noopener" target="_blank"><img src="/images/domotique/electrohobby-unboxing/14-colis-ouvert-cartes-electrohobby.webp" alt="ESP32 kit" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Mixed ESP32 boards</li><li>I2C sensors and relay</li><li>EU shipping</li></ul><p><strong>−</strong></p><ul><li>No single build guide</li><li>Docs on product pages</li><li>No Amazon shortcut</li></ul><p><strong>Principal défaut :</strong> You pick the first project yourself — no one bundled tutorial.</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Variedad de placas</li><li>Sensores I2C y relé</li><li>Envío UE</li></ul><p><strong>−</strong></p><ul><li>Sin montaje guiado</li><li>Docs en fichas web</li><li>Sin enlace Amazon</li></ul><p><strong>Principal défaut :</strong> Hay que elegir el primer proyecto (sin tutorial único en la caja).</p></div>
 </div>
 <div class="cmp-foot"><span class="when">Comprobado el December 2026</span><a class="cta v" href="https://www.electrohobby.es/" rel="noopener" target="_blank">Sitio oficial</a> </div>
 </article></div></div>
@@ -223,22 +223,22 @@ No hay que aplicar 5 V al pin de **3,3 V** (ese pin es una salida regulada, no u
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
-<div class="rx"><article class="cmp-c v"><div class="feat"><p>Clear unboxing to feed an ESP32/ESPHome series; value comes from the projects you wire next.</p></div></article></div>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Unboxing claro para alimentar una serie ESP32/ESPHome; el valor viene de los proyectos que cableéis después.</p></div></article></div>
 </section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2>
 <div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">How many ESP32 boards?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Two WROOM USB-C plus one C3 Super Mini in our parcel.</p></div>
+<summary><span class="gt-fold__label">¿Cuántas placas ESP32?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Dos WROOM USB-C y un C3 Super Mini en nuestro paquete.</p></div>
 </details>
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Where to buy?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>ElectroHobby.es store (direct link, not Amazon).</p></div>
+<summary><span class="gt-fold__label">¿Dónde comprar?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Tienda ElectroHobby.es (enlace directo, sin Amazon).</p></div>
 </details>
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Home Assistant friendly?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Yes via ESPHome or Arduino firmware depending on project.</p></div>
+<summary><span class="gt-fold__label">¿Compatible con Home Assistant?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Sí vía ESPHome o firmware Arduino según el proyecto.</p></div>
 </details>
 </div>
 </section>

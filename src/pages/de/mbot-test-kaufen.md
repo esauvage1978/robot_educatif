@@ -23,7 +23,7 @@ Der **mBot** ist oft der erste „richtige“ programmierbare Roboter, den Famil
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Worauf Sie vor dem Kauf achten sollten</h2>
-<p class="gt-section-intro">Bevor Sie bestellen oder das hier getestete Kit verkabeln, vermeiden diese drei Checks böse Überraschungen.</p>
+<p class="gt-section-intro">Bevor Sie den mBot für Ihr Kind bestellen, vermeiden diese drei Checks böse Überraschungen.</p>
 <div class="gt-points__grid">
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Alter</h3><p class="gt-point__text">Ab 8 mit Hilfe beim Aufbau und bei der Kopplung.</p></div>
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Zeit Erwachsene</h3><p class="gt-point__text">30–90 Minuten für erste Bluetooth-/Treiber-Einrichtung einplanen.</p></div>
@@ -133,22 +133,22 @@ Tagespreis und Packungsinhalt immer auf der Angebotsseite prüfen.
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<div class="rx"><article class="cmp-c v"><div class="feat"><p>Worth buying for a serious first programmable robot if you accept setup time and small weekly projects.</p></div></article></div>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Kauf lohnt sich für einen ernsthaften ersten programmierbaren Roboter, wenn Sie Setup-Zeit und kleine wöchentliche Projekte einplanen.</p></div></article></div>
 </section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
 <div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Minimum age?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Around 8 with guidance; mBot2 often nicer from 10 for Python.</p></div>
+<summary><span class="gt-fold__label">Ab welchem Alter?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Ab etwa 8 Jahren mit Begleitung; mBot2 oft ab 10 für Python.</p></div>
 </details>
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Need a computer?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Yes for mBlock; tablets can be limited by model.</p></div>
+<summary><span class="gt-fold__label">PC nötig?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Ja für mBlock; Tablets sind je nach Modell eingeschränkt.</p></div>
 </details>
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">mBot or mBot2?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>mBot on a budget for blocks; mBot2 for multi-year Python.</p></div>
+<summary><span class="gt-fold__label">mBot oder mBot2?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>mBot für Scratch und Budget; mBot2 für mehrjähriges Python-Projekt.</p></div>
 </details>
 </div>
 </section>

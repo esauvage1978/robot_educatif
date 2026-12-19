@@ -29,7 +29,7 @@ Du suchst einen ersten Roboter für dein Kind, möchtest ihm aber kein Tablet in
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Worauf Sie vor dem Kauf achten sollten</h2>
-<p class="gt-section-intro">Bevor Sie bestellen oder das hier getestete Kit verkabeln, vermeiden diese drei Checks böse Überraschungen.</p>
+<p class="gt-section-intro">Bevor Sie den Tale-Bot Pro bestellen, helfen diese drei Checks, böse Überraschungen zu vermeiden.</p>
 <div class="gt-points__grid">
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Alter</h3><p class="gt-point__text">4–7 mit Begleitung; kein Tablet nötig.</p></div>
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Sprache</h3><p class="gt-point__text">Sprache auf der Matte unter dem Roboter wählen.</p></div>
