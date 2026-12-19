@@ -6,6 +6,13 @@ updated: "17 dicembre 2026"
 shareTitle: "Arduino Alvik: unboxing, giro del telaio e messa in servizio"
 shareDescription: "Apertura scatola, tasti capacitivi (bip e LED), batteria integrata e porte Qwiic/Grove: la nostra parte 1 in foto reali."
 heroImage: "/images/blog/arduino-alvik/arduino-alvik-dessus-usb-c-tactile.webp"
+faqSchema:
+  - question: "Serve montare l'Alvik?"
+    answer: "No per il robot base: telaio, batteria e sensori già assemblati."
+  - question: "Si può iniziare senza PC?"
+    answer: "Sì: il touchpad registra una breve sequenza prima dell'IDE."
+  - question: "Quale scheda c'è dentro?"
+    answer: "Una Arduino Nano ESP32 (modulo u-blox NORA-W106)."
 ---
 
 import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
@@ -35,6 +42,36 @@ export const Fig = ({ n, alt, cap }) => (
 
 <AffiliateDisclosure variant="compact" locale="it" />
 
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p>L'Arduino Alvik è un robot pronto a muoversi con Nano ESP32, batteria 18650 ricaricabile e touchpad per una prima sequenza senza schermo — ideale alla scuola secondaria prima del codice.</p>
+</div><div class="ans-i"><img src="/images/blog/arduino-alvik/arduino-alvik-dessus-usb-c-tactile.webp" alt="Alvik" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Cosa verificare prima dell'acquisto</h2>
+<p class="gt-section-intro">Prima di ordinare o accendere l'Alvik di questa prova, questi tre controlli evitano sorprese.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Età e livello</h3><p class="gt-point__text">Scuola secondaria; poi MicroPython o Arduino IDE.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Batteria</h3><p class="gt-point__text">Caricare la 18650 sotto lo sportello o restare su USB-C.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Estensioni</h3><p class="gt-point__text">Qwiic, Grove, servi e fori LEGO Technic.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Il prodotto testato in sintesi</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Arduino</b></div>
+<div><h3 class="pname">Alvik</h3></div>
+<div class="cmp-body">
+<a href="/go/az-it-6eb6f817e4/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/blog/arduino-alvik/arduino-alvik-dessus-usb-c-tactile.webp" alt="Alvik" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Pronto all'uso</li><li>Batteria e touchpad integrati</li><li>Sensori ToF e linea</li></ul><p><strong>−</strong></p><ul><li>Prezzo premium</li><li>Ramp software da affrontare</li><li>Non è un kit da montare</li></ul><p><strong>Principal défaut :</strong> Il costo resta ben sopra un kit Arduino fai-da-te.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>around $140</b></span><span class="when">Verificato il 17 December 2026</span><a class="cta v" href="/go/az-it-6eb6f817e4/" rel="sponsored nofollow noopener" target="_blank">Vedi su Amazon</a> </div>
+</article></div></div>
+</section>
 *Disponibile anche in [francese](/deballage-arduino-alvik-mise-en-route/), [inglese](/en/arduino-alvik-unboxing-setup/), [tedesco](/de/arduino-alvik-auspacken-einrichtung/), [spagnolo](/es/unboxing-arduino-alvik-puesta-en-marcha/) e [olandese](/nl/arduino-alvik-uitpakken-opstarten/).*
 
 > **Risposta diretta** — L'**Arduino Alvik** (rif. **AKX00066**) è un robot educativo pronto a muoversi, basato su **Arduino Nano ESP32** (modulo **u-blox NORA-W106**). Appena aperta la scatola, la finitura è curata; una **batteria 18650 ricaricabile** è integrata; i **tasti touch capacitivi** in alto permettono un primo test **senza schermo** (bip, LED rosse, poi esecuzione di una sequenza di movimento). Questo articolo è la **parte 1** (unboxing, tour del proprietario, messa in servizio). Un **secondo articolo** approfondirà MicroPython, l'Arduino IDE, i sensori avanzati e idee di progetto.
@@ -57,14 +94,6 @@ L'**Arduino Alvik** è il robot programmabile ufficiale di Arduino per la didatt
     'Sensori vari e espansioni Qwiic, Grove, servi e LEGO Technic',
   ]}
 />
-
-<section class="gt-answer">
-<div class="gt-answer__body">
-<h2 id="la-risposta-in-30-secondi">La risposta in 30 secondi</h2>
-<p>All'apertura, il cartone è ordinato e la scheda arancione « START WITH THE LINK — arduino.cc/alvik » punta subito alla documentazione ufficiale. Il calaggio interno mette in risalto la Nano ESP32. La batteria **18650** si raggiunge con uno **sportello avvitato** sotto il telaio (**linguetta nera**): **caricatela prima** o restate su **USB-C** per le prime prove. In alto, il pad (croce direzionale, tasto centrale, spunta e croce) basta per memorizzare una sequenza: ogni freccia emette un bip e fa lampeggiare una LED rossa; il tasto centrale esegue la routine (avanti ×2, rotazione a destra, rotazione a sinistra, indietro).</p>
-</div>
-<figure class="gt-answer__media"><img src="/images/blog/arduino-alvik/arduino-alvik-dessus-usb-c-tactile.webp" alt="Arduino Alvik collegato in USB-C, LED della Nano ESP32 e pad touch capacitivo sul piano superiore" width="1200" height="900" /></figure>
-</section>
 
 ## Apertura scatola: qualità visiva al primo sguardo
 
@@ -148,5 +177,29 @@ In un **prossimo articolo** approfondiremo **MicroPython**, l'**Arduino IDE**, l
 - [C per Arduino](/it/arduino-c/) — basi prima di collegare l'Alvik all'IDE.
 - [Unboxing OSOYOO Sport Car V1.0](/it/unboxing-osoyoo-sport-car-v1/) — altro ingresso Arduino, orientato al montaggio.
 - [Miglior robot programmabile per bambini](/it/miglior-robot-programmabile-per-bambini/) — scegliere per età.
+
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>La parte 1 convince: finitura premium e forte effetto wow sul touchpad; il valore completo arriva nella parte 2 con MicroPython e sensori.</p></div></article></div>
+</section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Serve montare l'Alvik?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>No per il robot base: telaio, batteria e sensori già assemblati.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Si può iniziare senza PC?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Sì: il touchpad registra una breve sequenza prima dell'IDE.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Quale scheda c'è dentro?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Una Arduino Nano ESP32 (modulo u-blox NORA-W106).</p></div>
+</details>
+</div>
+</section>
+
 
 <p style={{ fontSize: "0.9rem", opacity: 0.85 }}>Test e foto: 17 dicembre 2026. Documentazione ufficiale: <a href="https://www.arduino.cc/alvik">arduino.cc/alvik</a> · Scheda prodotto: <a href="https://store.arduino.cc/products/alvik">store.arduino.cc/products/alvik</a>.</p>

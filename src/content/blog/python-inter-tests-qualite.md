@@ -17,9 +17,45 @@ categories:
   - "Programmation"
   - "Tutoriel"
   - "Intermédiaire"
+faqSchema:
+  - question: "pytest ou unittest ?"
+    answer: "pytest pour les projets neufs ; unittest reste standard bibliothèque."
+  - question: "Les assert en production ?"
+    answer: "Non — ils sont retirés avec python -O ; utilisez des tests."
+  - question: "Quel linter ?"
+    answer: "Ruff couvre la plupart des besoins flake8/isort sur ce dépôt."
 ---
 Écrire des **tests automatisés**, c’est capturer **le comportement attendu** sous forme de code qui peut être **relancé** à volonté (localement, en **CI** avant fusion). Quand tu modifies une fonction, les tests signalent **régressions** : soit le comportement a changé par erreur, soit il faut **mettre à jour** le test pour refléter une nouvelle règle métier. Sans filet de tests, une « petite correction » peut **casser un autre module** sans que tu t’en rendes compte avant la mise en production.
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Les tests automatisés (assert, unittest, pytest) et l'analyse statique (ruff) sécurisent vos scripts Python intermédiaires — pas un produit hardware, mais une pratique indispensable avant la CI.</p>
+</div><div class="ans-i"><img src="/images/blog-heroes/hero-scratch-mblock.webp" alt="Tests & qualité" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant d'acheter</h2>
+<p class="gt-section-intro">Avant d'ajouter des tests à votre projet Python, ces trois contrôles évitent les mauvaises surprises.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">pytest</h3><p class="gt-point__text">Installer pytest dans un venv dédié au projet.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">CI</h3><p class="gt-point__text">Relancer les tests avant chaque fusion.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Lint</h3><p class="gt-point__text">Coupler tests et ruff/flake8 sur les mêmes fichiers.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Le produit testé en un coup d'œil</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Python</b></div>
+<div><h3 class="pname">Tests & qualité</h3></div>
+<div class="cmp-body">
+<a href="https://docs.pytest.org/" rel="noopener" target="_blank"><img src="/images/blog-heroes/hero-scratch-mblock.webp" alt="Tests & qualité" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>pytest simple</li><li>unittest intégré</li><li>Ruff rapide</li></ul><p><strong>−</strong></p><ul><li>Courbe pytest fixtures</li><li>assert désactivé avec -O</li><li>CI à configurer</li></ul><p><strong>Principal défaut :</strong> Sans habitude de tests, les régressions reviennent vite sur les projets agenda.</p></div>
+</div>
+<div class="cmp-foot"><span class="when">Relevé le 29 mars 2026</span><a class="cta v" href="https://docs.pytest.org/" rel="noopener" target="_blank">Site officiel</a> </div>
+</article></div></div>
+</section>
 On distingue souvent les **tests unitaires** (une unité isolée, souvent une fonction ou une classe avec dépendances simulées), les **tests d’intégration** (plusieurs composants ensemble), et les **tests bout-en-bout** (application réelle). Ce cours se concentre sur les **bases** des tests unitaires et sur l’**analyse statique** (linters), complémentaire : le linter trouve du code **suspect** sans l’exécuter ; les tests vérifient la **logique** avec des exemples.
 
 ## 1. `assert` : garde-fou rapide
@@ -307,3 +343,26 @@ assert 0.1 + 0.2 == pytest.approx(0.3)</code></pre>
 ## Amazon (partenaire)
 
 - Tests logiciels Python
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Adoptez pytest tôt dans la série Python intermédiaire : le temps investi se rentabilise dès la leçon POO.</p></div></article></div>
+</section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">pytest ou unittest ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>pytest pour les projets neufs ; unittest reste standard bibliothèque.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Les assert en production ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Non — ils sont retirés avec python -O ; utilisez des tests.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Quel linter ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Ruff couvre la plupart des besoins flake8/isort sur ce dépôt.</p></div>
+</details>
+</div>
+</section>
+

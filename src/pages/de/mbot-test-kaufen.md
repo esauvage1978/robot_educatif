@@ -3,10 +3,46 @@ layout: ../../layouts/DePost.astro
 title: "mBot Test 2026: lohnt sich der Kauf für ein Kind?"
 description: "Vollständiger mBot-Test 2026: Preisrahmen, Vor- und Nachteile. Soll man den mBot für ein Kind kaufen? Unser Urteil."
 updated: "30. Oktober 2026"
+faqSchema:
+  - question: "Ab welchem Alter?"
+    answer: "Ab etwa 8 Jahren mit Begleitung; mBot2 oft ab 10 für Python."
+  - question: "PC nötig?"
+    answer: "Ja für mBlock; Tablets sind je nach Modell eingeschränkt."
+  - question: "mBot oder mBot2?"
+    answer: "mBot für Scratch und Budget; mBot2 für mehrjähriges Python-Projekt."
 ---
 
 Der **mBot** ist oft der erste „richtige“ programmierbare Roboter, den Familien nach einem Coding-Spielzeug ohne Bildschirm in Betracht ziehen. Die Frage **„soll man ihn kaufen?“** beantwortet sich nicht mit Ja/Nein: sie hängt vom **Alter**, der verfügbaren **Erwachsenenzeit**, der **Ausstattung** (Windows-PC; Tablets manchmal begrenzt) und dem Ziel ab — **kurze Entdeckung** oder **mehrjähriges Projekt**.
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p>Der Makeblock mBot bleibt 2026 ein starker erster Scratch-Roboter mit echten Sensoren — ab etwa 8 Jahren mit Erwachsenen beim Aufbau und Bluetooth, oder mBot2 für Python auf lange Sicht.</p>
+</div><div class="ans-i"><img src="/images/products/mbot.webp" alt="mBot" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Worauf Sie vor dem Kauf achten sollten</h2>
+<p class="gt-section-intro">Bevor Sie den mBot für Ihr Kind bestellen, vermeiden diese drei Checks böse Überraschungen.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Alter</h3><p class="gt-point__text">Ab 8 mit Hilfe beim Aufbau und bei der Kopplung.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Zeit Erwachsene</h3><p class="gt-point__text">30–90 Minuten für erste Bluetooth-/Treiber-Einrichtung einplanen.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">mBot vs mBot2</h3><p class="gt-point__text">mBot für Budget; mBot2 für mehrjähriges Python.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Das getestete Produkt im Überblick</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Makeblock</b></div>
+<div><h3 class="pname">mBot</h3></div>
+<div class="cmp-body">
+<a href="/go/az-de-022942ee9b/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Scratch/mBlock</li><li>Sensoren in der Box</li><li>Viele Tutorials</li></ul><p><strong>−</strong></p><ul><li>Montage und Kabel</li><li>Zickige Erstverbindung</li><li>Kein natives Python</li></ul><p><strong>Principal défaut :</strong> Die erste Bluetooth-Kopplung frustriert ohne geduldigen Erwachsenen.</p></div>
+</div>
+<div class="cmp-foot"><span class="price"><b>ca. 80–100 €</b></span><span class="when">Stand 30. Oktober 2026</span><a class="cta v" href="/go/az-de-022942ee9b/" rel="sponsored nofollow noopener" target="_blank">Bei Amazon ansehen</a> </div>
+</article></div></div>
+</section>
 Dieser Test stützt sich auf typische Nutzung in **Familie / AG**, gängige **mBlock**-Abläufe und den Unterschied zwischen **klassischem mBot** und **mBot2**. Bei Preisen nennen wir **Richtwerte**; prüfen Sie immer die **Produktseite** und den **Tagespreis** vor dem Kauf.
 
 ## 1. Was der mBot wirklich bringt (und was er nicht ersetzt)
@@ -94,4 +130,26 @@ Der Artikel [mBot-Vorstellung](/de/mbot-mein-erster-lernroboter/) ergänzt diese
 | Amazon.de | [mBot](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21) | [mBot2](https://www.amazon.de/dp/B0919F9CKS?tag=roboteducat00-21) |
 
 Tagespreis und Packungsinhalt immer auf der Angebotsseite prüfen.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Kauf lohnt sich für einen ernsthaften ersten programmierbaren Roboter, wenn Sie Setup-Zeit und kleine wöchentliche Projekte einplanen.</p></div></article></div>
+</section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Ab welchem Alter?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Ab etwa 8 Jahren mit Begleitung; mBot2 oft ab 10 für Python.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">PC nötig?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Ja für mBlock; Tablets sind je nach Modell eingeschränkt.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">mBot oder mBot2?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>mBot für Scratch und Budget; mBot2 für mehrjähriges Python-Projekt.</p></div>
+</details>
+</div>
+</section>
 

@@ -12,6 +12,35 @@ faqSchema:
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Automated tests (assert, unittest, pytest) plus static analysis (ruff) protect intermediate Python projects — not hardware, but essential before you trust CI.</p>
+</div><div class="ans-i"><img src="/images/blog-heroes/hero-scratch-mblock.webp" alt="Tests & quality" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">What to check before you buy</h2>
+<p class="gt-section-intro">Before you order or wire the kit from this review, these three checks avoid surprises.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">pytest</h3><p class="gt-point__text">Install pytest inside a dedicated venv.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">CI</h3><p class="gt-point__text">Re-run tests before every merge.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Lint</h3><p class="gt-point__text">Pair tests with ruff/flake8 on the same modules.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">The product tested at a glance</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Python</b></div>
+<div><h3 class="pname">Tests & quality</h3></div>
+<div class="cmp-body">
+<a href="https://docs.pytest.org/" rel="noopener" target="_blank"><img src="/images/blog-heroes/hero-scratch-mblock.webp" alt="Tests & quality" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Simple pytest</li><li>stdlib unittest</li><li>Fast Ruff</li></ul><p><strong>−</strong></p><ul><li>Fixture learning curve</li><li>assert stripped with -O</li><li>CI setup needed</li></ul><p><strong>Principal défaut :</strong> Without a test habit, regressions return quickly on agenda-style projects.</p></div>
+</div>
+<div class="cmp-foot"><span class="when">Checked on 29 March 2026</span><a class="cta v" href="https://docs.pytest.org/" rel="noopener" target="_blank">Official site</a> </div>
+</article></div></div>
+</section>
 Writing **automated tests** means capturing the **expected behavior** as code you can **run again** whenever you want (locally, or in **CI** before a merge). When you change a function, the tests report **regressions**: either the behavior changed by mistake, or you need to **update** the test so it matches a new business rule. Without that net, a “small fix” can **break another module** before you notice, sometimes only after release.
 
 People usually separate **unit tests** (one isolated unit, often a function or a class with stand-in dependencies), **integration tests** (several components together), and **end-to-end tests** (the real application). This lesson focuses on the **basics** of unit tests and on **static analysis** (linters). The two complement each other: a linter finds **suspicious** code without running it; tests check the **logic** with examples.
@@ -303,3 +332,26 @@ assert 0.1 + 0.2 == pytest.approx(0.3)</code></pre>
 Python software-testing books:
 
 Check today's price on Amazon
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Adopt pytest early in the intermediate Python track — it pays off once you reach the OOP lesson.</p></div></article></div>
+</section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">pytest or unittest?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>pytest for new work; unittest stays in the standard library.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">assert in production?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>No — removed with python -O; use real tests.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Which linter?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Ruff covers most flake8/isort needs on this site's examples.</p></div>
+</details>
+</div>
+</section>
+

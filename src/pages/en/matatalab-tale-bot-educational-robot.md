@@ -20,6 +20,35 @@ faqSchema:
 
 Are you looking for a first robot for your child, but you do not want to put a tablet in their hands? The **Tale-Bot Pro**, made by [Matatalab](/en/matatalab-brand/), answers that wish. It is a small wheeled robot that you control directly with keys and cards, with no screen, and that accompanies illustrated stories laid out on the table or on a mat.
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Matatalab Tale-Bot Pro is a screen-free preschool robot programmed with cards and buttons — great from 4–5 with an adult for language and charging.</p>
+</div><div class="ans-i"><img src="/images/blog-thumbnails/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab.webp" alt="Tale-Bot Pro" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">What to check before you buy</h2>
+<p class="gt-section-intro">Before you order or wire the kit from this review, these three checks avoid surprises.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Age</h3><p class="gt-point__text">4–7 with guidance; no tablet required.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Language</h3><p class="gt-point__text">Pick your language on the mat under the robot.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Costumes</h3><p class="gt-point__text">Dress-up parts are fragile — handle gently.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">The product tested at a glance</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Matatalab</b></div>
+<div><h3 class="pname">Tale-Bot Pro</h3></div>
+<div class="cmp-body">
+<a href="/go/az-us-07dacd9f37/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/blog-thumbnails/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab.webp" alt="Tale-Bot Pro" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Screen-free</li><li>Stories and voice</li><li>Ready after charge</li></ul><p><strong>−</strong></p><ul><li>Fragile costumes</li><li>Android app missing</li><li>Price varies</li></ul><p><strong>Principal défaut :</strong> Dress-up accessories wear quickly with heavy play.</p></div>
+</div>
+<div class="cmp-foot"><span class="when">Checked on 3 November 2026</span><a class="cta v" href="/go/az-us-07dacd9f37/" rel="sponsored nofollow noopener" target="_blank">See on Amazon</a> </div>
+</article></div></div>
+</section>
 In this article we explain what “coding without a screen” means, what is in the box, how a child makes the robot move, what we liked and what convinced us less. By the end you will know whether this robot suits your child, and what to look at if it does not.
 
 ## Coding without a screen: what does it mean?
@@ -134,3 +163,26 @@ The robot seemed well built for a 4-year-old’s use, but the costumes are fragi
 The price changes between sellers and over time. Check it on the [Amazon.com product page for the Tale-Bot Pro](https://www.amazon.com/dp/B09LYTM5BC?tag=roboteducatif-20) or on the official shop before ordering.
 
 *Amazon Associates — a commission may be earned on eligible purchases, at no extra cost to you.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>A strong first storytelling robot for young kids when an adult handles language setup and charging.</p></div></article></div>
+</section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Minimum age?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>From 4 with help; 5–7 with growing independence.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Need a tablet?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>No — programs on the robot; app is optional.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">How to change language?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Language mat under the chassis — select your flag and step size.</p></div>
+</details>
+</div>
+</section>
+

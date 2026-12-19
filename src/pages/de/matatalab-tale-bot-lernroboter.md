@@ -20,6 +20,35 @@ faqSchema:
 
 Du suchst einen ersten Roboter für dein Kind, möchtest ihm aber kein Tablet in die Hand geben? Der **Tale-Bot Pro** von [Matatalab](/de/marke-matatalab/) erfüllt genau diesen Wunsch. Es ist ein kleiner Roboter auf Rädern, den man direkt mit Tasten und Karten steuert, ganz ohne Bildschirm, und der illustrierte Geschichten begleitet, die auf dem Tisch oder auf einer Matte liegen.
 
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p>Der Matatalab Tale-Bot Pro ist ein bildschirmfreier Lernroboter für Vorschulkinder — Steuerung per Karten und Tasten, ab 4–5 Jahren mit Erwachsenen beim Laden und bei der Sprache.</p>
+</div><div class="ans-i"><img src="/images/blog-thumbnails/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab.webp" alt="Tale-Bot Pro" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Worauf Sie vor dem Kauf achten sollten</h2>
+<p class="gt-section-intro">Bevor Sie den Tale-Bot Pro bestellen, helfen diese drei Checks, böse Überraschungen zu vermeiden.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Alter</h3><p class="gt-point__text">4–7 mit Begleitung; kein Tablet nötig.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Sprache</h3><p class="gt-point__text">Sprache auf der Matte unter dem Roboter wählen.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Kostüme</h3><p class="gt-point__text">Verkleidungen sind empfindlich.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Das getestete Produkt im Überblick</h2>
+<div class="rx"><div class="cmp"><article class="cmp-c v">
+<div class="brand"><b>Matatalab</b></div>
+<div><h3 class="pname">Tale-Bot Pro</h3></div>
+<div class="cmp-body">
+<a href="/go/az-de-0e4056541f/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/blog-thumbnails/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab.webp" alt="Tale-Bot Pro" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Ohne Bildschirm</li><li>Geschichten und Stimme</li><li>Nach Ladung startklar</li></ul><p><strong>−</strong></p><ul><li>Empfindliche Kostüme</li><li>Android-App fehlt</li><li>Preis variiert</li></ul><p><strong>Principal défaut :</strong> Verkleidungsteile verschleißen bei intensivem Spiel.</p></div>
+</div>
+<div class="cmp-foot"><span class="when">Stand 3. November 2026</span><a class="cta v" href="/go/az-de-0e4056541f/" rel="sponsored nofollow noopener" target="_blank">Bei Amazon ansehen</a> </div>
+</article></div></div>
+</section>
 In diesem Artikel erklären wir, was „Programmieren ohne Bildschirm“ bedeutet, was in der Box steckt, wie ein Kind seinen Roboter fahren lässt, was uns gefallen hat und was uns weniger überzeugt hat. Am Ende weißt du, ob dieser Roboter zu deinem Kind passt – und wohin du schauen kannst, wenn nicht.
 
 ## Programmieren ohne Bildschirm: worum geht es?
@@ -136,3 +165,26 @@ Der Roboter wirkte für die Nutzung durch ein 4-jähriges Kind gut gebaut, die V
 Der Preis ändert sich je nach Händler und Zeitraum. Prüfe ihn im [Amazon.de-Angebot zum Tale-Bot Pro](https://www.amazon.de/dp/B09LYTM5BC?tag=roboteducat00-21) oder im offiziellen Shop, bevor du bestellst.
 
 *Amazon-Partner — bei qualifizierten Käufen kann eine Provision anfallen, ohne Mehrkosten für dich.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Starker erster Erzähler-Roboter für Kleinkinder, wenn Erwachsene Sprache und Laden übernehmen.</p></div></article></div>
+</section>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Ab welchem Alter?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Ab 4 mit Hilfe; 5–7 mit mehr Selbstständigkeit.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Tablet nötig?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Nein — Programmierung am Roboter; App optional.</p></div>
+</details>
+<details class="gt-fold gt-fold--faq">
+<summary><span class="gt-fold__label">Sprache umstellen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Sprachmatte unter dem Chassis — Flagge und Schrittweite wählen.</p></div>
+</details>
+</div>
+</section>
+
