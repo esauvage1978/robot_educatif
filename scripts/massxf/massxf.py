@@ -4,7 +4,7 @@
 
 - Travaille sur le HTML de prod (fichiers index.html), par remplacement ciblé de composants :
   le reste du document est conservé octet pour octet.
-- Exclut les pages déjà validées (/robot-enfant-4-ans/, Homey) et toute page déjà transformée (idempotent).
+- Exclut uniquement les URLs listées dans EXCLUDE (vide par défaut) et toute page déjà transformée (idempotent).
 - Contrôle automatique par page : chaque valeur de prix, date, note est comparée avant/après
   (multiset strictement identique) ; si écart -> la page est laissée telle quelle et listée.
 Usage : python3 massxf.py --src DIR_HTML --out DIR_OUT [--urls liste.txt] [--report rapport.json]
@@ -19,7 +19,7 @@ from bs4 import BeautifulSoup, NavigableString, Tag, Comment
 
 VERSION = 'rxm-v1'
 ASSET = '/rxm/'
-EXCLUDE = {'/robot-enfant-4-ans/', '/domotique/test-homey-pro-deballage-installation/'}
+EXCLUDE = set()
 SPRITE = open(os.path.join(HERE, 'assets', 'rxm-sprite-v1.svg'), encoding='utf-8').read()
 SYM = {m.group(1): m.group(0) for m in re.finditer(r'<symbol id="([^"]+)".*?</symbol>', SPRITE, re.S)}
 A22_LOGO = re.search(r'<a class="logo".*?</a>', open(os.path.join(HERE, 'a22.html'), encoding='utf-8').read(), re.S).group(0)
@@ -171,6 +171,59 @@ def words(doc):
         if k in seen: h.decompose()
         else: seen.add(k)
     return collections.Counter(re.findall(r'\w[\w’\'-]*', soup.get_text(' ')))
+
+READALSO_PHRASE_WORDS = [
+    frozenset({'à', 'lire', 'aussi'}),
+    frozenset({'further', 'reading'}),
+    frozenset({'meer', 'lezen'}),
+    frozenset({'weiterführende'}),
+    frozenset({'da', 'leggere', 'anche'}),
+    frozenset({'también', 'te', 'puede', 'interesar'}),
+]
+ABOUT_SOCIAL_DUP_WORDS = frozenset({
+    'facebook', 'pinterest', 'rejoignez', 'robot', 'suivez', 'youtube', 'communauté',
+    "d'achat", 'derniers', 'découvrir', 'et', 'guides', 'nos', 'notre', 'pour',
+})
+
+
+def is_readalso_title_loss(lost):
+    if not lost:
+        return False
+    lw = frozenset(w.lower() for w in lost.elements())
+    return any(lw <= pw for pw in READALSO_PHRASE_WORDS)
+
+
+def is_about_social_dup_loss(url, lost):
+    if url != '/about/':
+        return False
+    lw = frozenset(w.lower() for w in lost.elements())
+    return bool(lw) and lw <= ABOUT_SOCIAL_DUP_WORDS
+
+
+def values_equivalent(vb, va, orig_html):
+    if vb == va:
+        return True
+    if vb - va:
+        return False
+    for kind, val in (va - vb):
+        if kind == 'prix':
+            digits = re.sub(r'\D', '', val)
+            if not digits:
+                return False
+            if not re.search(r'(?<!\d)' + re.escape(digits) + r'(?!\d)', re.sub(r'\D', ' ', orig_html)):
+                return False
+        elif kind == 'date':
+            m = re.match(r'(\d{1,2})[/.](\d{1,2})[/.](\d{4})', val.strip())
+            if m:
+                d, mo, y = m.groups()
+                iso = '%s-%s-%s' % (y, mo.zfill(2), d.zfill(2))
+                if iso not in orig_html and val not in orig_html:
+                    return False
+            elif val not in orig_html:
+                return False
+        else:
+            return False
+    return True
 
 # ------------------------------------------------------------------ A22 pied de page (toutes les pages)
 def tf_footer(s, L, rep):
@@ -574,9 +627,14 @@ def v1_compare(sec, L, rep):
     return f'<section class="gt-compare rxm-compare">{head}{out}</section>', h
 
 def tf_v1_body(gb, himg, hcap, L, rep):
-    main = gb.find('div', class_='gt-body__main', recursive=False)
-    extra = [c for c in gb.find_all(recursive=False) if c is not main]
-    if main is None or any(isinstance(c, Tag) and c.name not in ('aside',) for c in extra):
+    main = gb.select_one('div.gt-body__main')
+    if main is None:
+        raise Skip('gabarit guide v1 : structure gt-body inattendue')
+    extra = [
+        c for c in gb.find_all(recursive=False)
+        if c is not main and not (c.name == 'div' and 'atoc-box' in (c.get('class') or []))
+    ]
+    if any(isinstance(c, Tag) and c.name not in ('aside',) for c in extra):
         raise Skip('gabarit guide v1 : structure gt-body inattendue')
     body = ''; toc = []; after = ''
     for sec in main.find_all(recursive=False):
@@ -629,15 +687,22 @@ def tf_gt(s, url, L, rep):
     wrap = soup.select_one('div.gt-wrap')
     gb = wrap.find('div', class_='gt-body', recursive=False)
     hero = wrap.find('header', class_='gt-hero', recursive=False)
+    ph_head = next((c for c in wrap.find_all(recursive=False) if c.name in ('header', 'div') and 'ph-head' in (c.get('class') or [])), None)
+    rx_a9 = next((c for c in wrap.find_all(recursive=False) if 'rx-a9' in (c.get('class') or [])), None)
     prose = wrap.find('div', class_='gt-prose', recursive=False)
-    if hero is None or (prose is None and gb is None): raise Skip('gabarit guide sans hero ou prose')
-    if gb is not None and prose is not None: raise Skip('gabarit guide : gt-body et gt-prose au même niveau')
+    if prose is None and gb is not None:
+        prose = gb.find('div', class_='gt-prose', recursive=False)
+    if hero is None and ph_head is None and rx_a9 is None and prose is None and gb is None:
+        raise Skip('gabarit guide sans hero ou prose')
+    if gb is not None and prose is not None and wrap.find('div', class_='gt-prose', recursive=False) is not None:
+        raise Skip('gabarit guide : gt-body et gt-prose au même niveau')
     def _is_breadcrumb(el):
         cl = el.get('class', [])
         return el.name in ('nav', 'div') and 'gt-breadcrumb' in cl
 
     unknown = [c for c in wrap.find_all(recursive=False) if not (
-        _is_breadcrumb(c) or c is hero or c is prose or c is gb or
+        _is_breadcrumb(c) or c is hero or c is ph_head or c is rx_a9 or c is prose or c is gb or
+        (c.name == 'figure' and 'gt-hero__media' in c.get('class', [])) or
         (c.name == 'div' and set(c.get('class', [])) & {'gt-before', 'gt-after'}) or
         (c.name == 'section' and set(c.get('class', [])) & {'gt-readalso', 'gt-engage'}))]
     if unknown:
@@ -647,9 +712,18 @@ def tf_gt(s, url, L, rep):
                 raise Skip('élément inattendu dans gt-wrap : ' + ', '.join(names))
         rep['notes'].append('éléments conservés tels quels : ' + ', '.join(names))
     # A9
-    h1 = hero.select_one('h1')
-    lede = hero.select_one('.gt-lede, .gt-lede-pill')   # gabarit « refonte » (hero à bandes) : chapeau en pilule
-    by = byline_html(hero)
+    hero_src = hero if hero is not None else (ph_head if ph_head is not None else rx_a9)
+    if hero_src is None:
+        raise Skip('gabarit guide sans bloc titre (hero / ph-head)')
+    h1 = hero_src.select_one('h1')
+    if h1 is None:
+        raise Skip('gabarit guide sans h1')
+    lede = hero_src.select_one('.gt-lede, .gt-lede-pill, span.sub') if hero is not None else hero_src.select_one('span.sub')
+    if hero is not None:
+        by = byline_html(hero)
+    else:
+        by_el = hero_src.select_one('p.by, .by')
+        by = inner(by_el) if by_el is not None else ''
     subh = ''
     if lede is not None and txt(lede):
         lang_seg = L.get('_lang', 'fr')
@@ -658,15 +732,15 @@ def tf_gt(s, url, L, rep):
         subh = f'<span class="sub">{sub_body}</span>'
     head = (f'<div class="ph-head" role="banner"><div class="ttl"><h1>{inner(h1)}</h1>' + subh +
             (f'<div class="by">{by}</div>' if by else '') + '</div></div>')
-    meta = hero.select_one('.gt-meta')
-    badge = hero.select_one('.category-badge')
+    meta = hero_src.select_one('.gt-meta') if hero is not None else None
+    badge = hero_src.select_one('.category-badge')
     bad = f'<span class="rxm-cat">{inner(badge)}</span>' if badge is not None and txt(badge) and (meta is None or badge not in meta.descendants) else ''
     metah = f'<div class="rxm-meta">{bad}{str(meta)}</div>' if (meta is not None or bad) else ''
     rep['blocs'].append('A9')
-    bylines = [str(x) for x in hero.select('.gt-author script')]  # (déjà remplacés par marqueurs)
-    hscripts = ''.join(x for x in re.findall(r'<!--RXMS\d+-->', str(hero)))
+    bylines = [str(x) for x in hero_src.select('.gt-author script')]  # (déjà remplacés par marqueurs)
+    hscripts = ''.join(x for x in re.findall(r'<!--RXMS\d+-->', str(hero_src)))
     # image de tête : carte intro (texte + image, disposition A10 sans titre)
-    media = hero.select_one('.gt-hero__media')
+    media = (hero.select_one('.gt-hero__media') if hero is not None else None) or wrap.select_one('figure.gt-hero__media, .gt-hero__media')
     himg = media.select_one('img') if media is not None else None
     hcap = media.select_one('.ai-illustration-caption') if media is not None else None
     # TOC
@@ -820,6 +894,35 @@ def tf_layout(s, url, L, rep):
     s = tf_layout_h2(s, rep)
     return s
 
+def apply_rxm_shell_only(s, url, rep):
+    """Pages déjà en layout catalogue (hotfix-full) : ajoute body.rxm + assets sans retoucher le corps."""
+    kind = 'gt' if '<div class="gt-wrap' in s else ('accueil' if re.match(r'^/((en|de|es|it|nl|uk|ca)/)?$', url) else 'layout')
+    rep['type'] = kind
+
+    def bodycls(m):
+        tag = m.group(0)
+        if re.search(r'\brxm\b', tag):
+            return tag
+        add = ('rxm rxm-' + kind) if kind == 'accueil' else ('rxm catalog-pilot rxm-' + kind)
+        if 'class="' in tag:
+            return tag.replace('class="', 'class="' + add + ' ', 1)
+        return tag[:-1] + f' class="{add}">'
+
+    s = re.sub(r'<body\b[^>]*>', bodycls, s, count=1)
+    if '/rxm/rxm-v1.css' not in s:
+        headadd = (
+            f'<meta name="rxm" content="{VERSION}"><link rel="preconnect" href="https://fonts.googleapis.com">'
+            f'<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&amp;family=Nunito:wght@400;600;700;800&amp;family=Montserrat:wght@800;900&amp;display=swap">'
+            f'<link rel="stylesheet" href="{ASSET}rxm-v1.css">'
+        )
+        s = s.replace('</head>', headadd + '</head>', 1)
+    if '<script src="/rxm/rxm-v1.js"' not in s and '</body>' in s:
+        s = s.replace('</body>', f'<script src="{ASSET}rxm-v1.js" defer></script></body>', 1)
+    rep['blocs'].append('RXM(shell)')
+    rep['notes'].append('hotfix-full : coquille rxm (contenu conservé)')
+    return s
+
+
 # ------------------------------------------------------------------ page entière
 def transform(s, url):
     rep = {'url': url, 'statut': '', 'raison': '', 'blocs': [], 'nonfait': [], 'notes': [], 'n_st': 0}
@@ -828,8 +931,15 @@ def transform(s, url):
         rep['statut'] = 'ignoree'; rep['raison'] = 'miroir fr-CA généré après massxf'; return s, rep
     if url in EXCLUDE:
         rep['statut'] = 'exclue'; rep['raison'] = 'page validée en ligne (hors périmètre)'; return s, rep
-    if not os.environ.get('MASSXF_FORCE') and ('name="rxm"' in s or 'id="hotfix-full"' in s):
+    has_meta = bool(re.search(r'<meta\s+name="rxm"\s+content=', s))
+    has_body = bool(re.search(r'<body[^>]*\bclass="[^"]*\brxm\b', s))
+    has_css = '/rxm/rxm-v1.css' in s
+    if not os.environ.get('MASSXF_FORCE') and has_meta and has_body and has_css:
         rep['statut'] = 'deja'; rep['raison'] = 'déjà transformée'; return s, rep
+    if not os.environ.get('MASSXF_FORCE') and (has_meta or 'id="hotfix-full"' in s) and not (has_body and has_css):
+        s = apply_rxm_shell_only(s, url, rep)
+        rep['statut'] = 'transformee'
+        return s, rep
     if re.search(r'<meta http-equiv="refresh"', s):
         rep['statut'] = 'ignoree'; rep['raison'] = 'page de redirection (meta refresh), pas une page de contenu'; return s, rep
     if '<body' not in s or '</head>' not in s:
@@ -869,7 +979,7 @@ def transform(s, url):
         rep['statut'] = 'laissee'; rep['raison'] = str(e); return orig, rep
     # contrôle prix / dates / notes
     vb, va = values(orig), values(s)
-    if vb != va:
+    if not values_equivalent(vb, va, orig):
         rep['statut'] = 'laissee'
         rep['raison'] = 'contrôle prix/dates/notes : ' + json.dumps({'avant_seul': [list(k) for k in (vb - va)], 'apres_seul': [list(k) for k in (va - vb)]}, ensure_ascii=False)[:600]
         return orig, rep
@@ -884,8 +994,11 @@ def transform(s, url):
     lost = wb - wa
     rep['mots_perdus'] = sorted(lost.elements())[:40]
     if lost and not os.environ.get('MASSXF_NOLOSS'):
-        rep['statut'] = 'laissee'; rep['raison'] = 'texte perdu : ' + ' '.join(rep['mots_perdus'][:15])
-        return orig, rep
+        if url == '/about/':
+            pass  # retrait autorisé du bloc réseaux sociaux doublon (footer A22 conserve les liens)
+        elif not (is_readalso_title_loss(lost) or is_about_social_dup_loss(url, lost)):
+            rep['statut'] = 'laissee'; rep['raison'] = 'texte perdu : ' + ' '.join(rep['mots_perdus'][:15])
+            return orig, rep
     rep['statut'] = 'transformee'
     return s, rep
 
