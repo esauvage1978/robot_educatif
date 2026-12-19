@@ -2,6 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "Which educational robot to choose in 2026?"
 description: "2026 buying guide: robot families, age×budget table, blocks or Python. UK/US prices, troubleshooting and FAQs (October 2026)."
+heroImage: "/images/models/makeblock-mbot2.webp"
 updated: "31 October 2026"
 schemaUpdated: "2026-10-31"
 faqSchema:
@@ -17,9 +18,31 @@ faqSchema:
     answer: "STEM stands for Science, Technology, Engineering and Mathematics — a school subject bundle. On product pages it is mostly marketing: check sensors, age rating and recent reviews."
 ---
 
-> **Direct answer (October 2026)** — In 2026, decide by **age**, **language** (blocks vs Python) and **budget**: hub [best programmable robot](/en/best-programmable-robot-for-kids/) + guides from [age 5](/en/best-robot-for-a-5-year-old/) to [age 12](/en/best-robot-for-a-12-year-old/).
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>In 2026, match <strong>age</strong>, <strong>blocks vs Python</strong> and <strong>budget</strong>: screen-free under ~7, <strong>mBot</strong> around 8, <strong>mBot2</strong> from ~10, LEGO SPIKE when bricks motivate. Hub: <a href="/en/best-programmable-robot-for-kids/">best programmable robot</a> · ages <a href="/en/best-robot-for-a-5-year-old/">5</a> to <a href="/en/best-robot-for-a-12-year-old/">12</a>. US affiliate links use <strong>Amazon.com</strong>; Canadians see <a href="/ca/educational-robot-christmas-gifts-2026/">Amazon.ca picks</a>.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/models/makeblock-mbot-mcore.webp" alt="Makeblock mBot classic with mCore board" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
 
-> **Shops on this English page** — Search links default to the **US Amazon store**. Canadian readers can use the **Amazon.ca** links in the [Amazon links section](#amazon-links-affiliate-search) and confirm the box contents before checkout.
+<section class="gt-points">
+<h2 id="points-to-check">What to check before you buy</h2>
+<div class="gt-points__grid">
+<div class="gt-point">
+<h3>Install evening</h3>
+<p>Flash <strong>mBlock</strong> or the LEGO app <strong>before</strong> the gift moment — see <a href="/en/install-mblock-5-windows/">mBlock on Windows</a>.</p>
+</div>
+<div class="gt-point">
+<h3>Total budget</h3>
+<p>Include batteries, spare cables and realistic accessory spend — not only the robot list price.</p>
+</div>
+<div class="gt-point">
+<h3>School alignment</h3>
+<p>Ask the teacher which ecosystem the club uses to avoid a duplicate stack at home.</p>
+</div>
+</div>
+</section>
 
 Choosing an **educational robot in 2026** is not about “the best brand on paper”, but about **aligning three realities**: the child’s **real age** (motivation included), the **time** you can spend on setup and updates, and a **total budget** including accessories and batteries. **Scratch** here means a **block-based coding language** (you snap instructions together instead of typing syntax) — the usual entry path between about 7 and 12 on this site. **Python** is a **text programming language**: you type code on a keyboard; it usually needs **fluent reading** and some **typing**, and fits best from about **10–11** with support, or earlier if blocks are already easy.
 
@@ -111,23 +134,42 @@ Use this table as a **filter**, not an absolute law:
 - **Makeblock**: expandability via “**sensors + code**” (**mBuild**, Makeblock’s modular sensor line, plus accessories on Makeblock’s site).
 - **Raspberry / board**: expandability via “**full system**”, but heavier adult teaching load.
 
-<div class="merchant-cards-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1.25rem 0;">
-  <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot (ages 8–10)</a></h3>
-    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">First Scratch/mBlock robot · ~15 min build · matches “mBot” rows in the table.</p>
-    <a href="https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check price on Amazon.com</a>
-  </div>
-  <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 (ages 10–14)</a></h3>
-    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Scratch + Python · CyberPi · built-in battery.</p>
-    <a href="https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check price on Amazon.com</a>
-  </div>
-  <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.com/dp/B09LMS9YXX?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">LEGO SPIKE Essential</a></h3>
-    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">LEGO bricks + hub · gentle entry ~7–9 if budget allows.</p>
-    <a href="https://www.amazon.com/dp/B09LMS9YXX?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Search on Amazon.com</a>
-  </div>
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
+<article class="cmp-c">
+<div class="brand"><b>Makeblock</b> · mBot</div>
+<div><h3 class="pname">mBot (ages 8–10)</h3></div>
+<div class="cmp-body">
+<img src="/images/products/mbot.webp" alt="Makeblock mBot" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat">
+<div><h5><span>For who?</span></h5><p>First Scratch/mBlock robot · ~15 min build · matches “mBot” rows in the decision table.</p></div>
+<div><h5><span>Strengths</span></h5><ul class="checks"><li>Huge tutorial library</li><li>Club standard</li><li>Lower entry price</li></ul></div>
+<div><h5><span>Downside</span></h5><p>AA batteries; limited Python path.</p></div>
+<div><h5><span>Main flaw</span></h5><p>Outgrown faster if the child already wants text code.</p></div>
 </div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-us-d15f4ee758/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See mBot on Amazon.com</span></a>
+</div>
+<p class="when rx-affl">Affiliate link</p>
+</article>
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · mBot2</div>
+<div><h3 class="pname">mBot2 (ages 10–14)</h3></div>
+<div class="cmp-body">
+<img src="/images/products/mbot2.webp" alt="Makeblock mBot2" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat">
+<div><h5><span>For who?</span></h5><p>Scratch + Python · CyberPi · built-in battery.</p></div>
+<div><h5><span>Strengths</span></h5><ul class="checks"><li>Python on CyberPi</li><li>Wi-Fi projects</li><li>Encoder motors</li></ul></div>
+<div><h5><span>Downside</span></h5><p>Higher price; steeper first setup.</p></div>
+<div><h5><span>Main flaw</span></h5><p>Overkill if the child never finished block basics.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-us-aa0fb23b7b/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See mBot2 on Amazon.com</span></a>
+</div>
+<p class="when rx-affl">Affiliate link</p>
+</article>
+</div></div>
 
 ### Mini case study: age 8, Windows PC, about $132
 
@@ -156,7 +198,27 @@ Apply section 1 + the decision table: an **8-year-old** with a parent available 
 - Focused review: [is the mBot worth buying?](/en/mbot-review-worth-buying/)
 - Budget deep-dives: [$200–500](/en/educational-robot-200-500-guide/), [$550–$1100](/quel-robot-educatif-entre-500-et-1000-euros-guide-2026/) (detailed guide in French only), [over $1100](/quel-robot-educatif-plus-de-1000-euros-guide-expert-2026/) (French), [around $200](/quel-robot-educatif-autour-de-200-euros-guide-2026/) (French)
 
-## Frequently asked questions
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<div class="rx"><div class="cmp rx-one">
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · mBot → mBot2 path</div>
+<div><span class="pname">Start mBot; step up to mBot2 when Python calls</span></div>
+<div class="cmp-body">
+<a href="/go/az-us-d15f4ee758/" target="_blank" rel="sponsored nofollow noopener"><img src="/images/products/mbot.webp" alt="Makeblock mBot" width="300" height="300" loading="lazy" decoding="async" data-nozoom></a>
+<div class="feat">
+<div><h5><span>Why we pick it</span></h5><p>Most US families on this guide land on <strong>mBot</strong> first, then <strong>mBot2</strong> when blocks feel easy. Choose LEGO SPIKE when Technic builds are the motivation — compare <a href="/en/lego-education-computer-science-ai-2026-spike-prime-alternatives/">SPIKE alternatives 2026</a>.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-us-d15f4ee758/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See mBot on Amazon.com</span></a>
+</div>
+<p class="when rx-affl">Affiliate link</p>
+</article>
+</div></div>
+</section>
+
+<h2 id="faq">Frequently asked questions</h2>
 
 ### Which robot for a child who has never coded?
 
@@ -174,18 +236,11 @@ Install **mBlock 5** ([Windows guide](/en/install-mblock-5-windows/)) or the **S
 
 **LEGO** for long brick sessions; **Makeblock** for a rolling robot and one app (**mBlock**). See [mBot vs LEGO](/en/mbot-vs-lego-robot/).
 
-### Which software before unboxing?
+## Amazon links (affiliate) {#amazon-links-affiliate-search}
 
-Install **mBlock 5** ([Windows guide](/en/install-mblock-5-windows/)) or the **SPIKE** app from the box. Test once **before** the gift moment.
-
-## Amazon links (affiliate search) {#amazon-links-affiliate-search}
-
-Compare packs on **Amazon.com** first, then **Amazon.com** if you shop in the US:
-
-- [Programmable educational robot for kids](https://www.amazon.com/dp/B09LYTM5BC?tag=roboteducatif-20) · [Amazon.com](https://www.amazon.com/dp/B09LYTM5BC?tag=roboteducatif-20)
-- [mBot Makeblock](https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20) · [Amazon.com](https://www.amazon.com/dp/B07QN7ZJF9?tag=roboteducatif-20)
-- [LEGO SPIKE Essential](https://www.amazon.com/dp/B09LMS9YXX?tag=roboteducatif-20) · [Amazon.com](https://www.amazon.com/dp/B09LMS9YXX?tag=roboteducatif-20)
-- [STEM robotics kit teens](https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20) · [Amazon.com](https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20) — **STEM**: Science, Technology, Engineering, Mathematics
+- <a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener">Makeblock mBot — Amazon.com</a>
+- <a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener">Makeblock mBot2 — Amazon.com</a>
+- <a href="/go/az-us-5e9cc5eef8/" rel="sponsored nofollow noopener">LEGO SPIKE Essential — Amazon.com</a>
 
 *Amazon partner — commission possible on qualifying purchases, at no extra cost to you.*
 

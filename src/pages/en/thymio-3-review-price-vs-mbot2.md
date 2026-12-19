@@ -1,66 +1,71 @@
 ---
 layout: ../../layouts/EnPost.astro
 title: "Thymio 3 (2026): features, price and mBot2 comparison"
-description: "Thymio 3 launches September 2026around $253–$275 list: sensors, VPL, battery. Should you pick it over Makeblock mBot2 (around $176–$198)? Review, classroom use, and comparison."
+description: "Thymio 3 launches September 2026 around $253–$275 list: sensors, VPL, battery. Should you pick it over Makeblock mBot2 (around $176–$198)? Review, classroom use, and comparison."
+heroImage: "/images/models/makeblock-mbot2.webp"
 updated: "28 October 2026"
+schemaUpdated: "2026-10-28"
+faqSchema:
+  - question: "Thymio 3 or mBot2 for a first home robot?"
+    answer: "mBot2 for Scratch and Python on CyberPi with Wi-Fi. Thymio 3 if the school already teaches VPL and you want dense on-robot sensors without a child screen."
+  - question: "Does Thymio 3 run Python?"
+    answer: "No native Python like mBot2. You program with VPL3 on the robot and can export to Aseba Studio for text workflows on a PC."
+  - question: "Is Thymio 3 worth the higher list price?"
+    answer: "It can be for Swiss and EU classrooms standardized on Thymio. For most families on this site, mBot2 is easier to document and costs less per unit."
+  - question: "Can Thymio accessories fit mBot2?"
+    answer: "No — different ecosystems. mBot2 uses mBuild on CyberPi; Thymio uses the Thymio / Aseba world only."
 ---
 
-*Affiliate disclosure: Amazon links on this page may earn us a commission at no extra cost to you. Prices change often—check the retailer before buying.*
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Thymio 3 (2026): features, price and mBot2 comparison",
+  "dateModified": "2026-10-28",
+  "inLanguage": "en"
+}
+</script>
 
-> **Direct answer (October 2026)** — **Thymio 3** (Sept 2026, **around $264** list) targets **middle school** with **VPL** and **39 sensors**; **mBot2** (**around £130 / $176–$198** on typical listings) fits better if you want **Python**, **CyberPi**, and the **Makeblock/mBlock** path we cover elsewhere.
+Some links on this page are affiliate links. Check today’s price on the product page.
 
-![Makeblock mBot2: blue aluminium chassis, two wheels and front sensors](/images/models/makeblock-mbot2.webp)
+<p><em>Last updated 28 October 2026.</em></p>
 
-The **mBot2** above is the robot in this comparison: **check the current price on Amazon**, against a **around $264** list price band for **Thymio 3** (September 2026).
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p><strong>Thymio 3</strong> (Sept 2026, ~<strong>$264</strong> list) suits <strong>middle school</strong> classrooms built around <strong>VPL</strong> and dense <strong>sensors</strong>. <strong>mBot2</strong> (~<strong>$176–$198</strong> on typical US listings) is the better home pick when you want <strong>Python</strong>, <strong>CyberPi</strong>, <strong>Wi-Fi</strong> and the Makeblock path we document on this site.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/models/makeblock-mbot2.webp" alt="Makeblock mBot2 with CyberPi on the chassis" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
 
-## ⚡ Compare prices and immediate availability (2026 edition)
+<section class="gt-points">
+<h2 id="points-to-check">What to check before you buy</h2>
+<div class="gt-points__grid">
+<div class="gt-point">
+<h3>School software stack</h3>
+<p>If teachers already use <strong>Thymio / VPL</strong>, staying in-brand avoids retraining. If the club runs <strong>mBlock</strong>, mBot2 fits faster.</p>
+</div>
+<div class="gt-point">
+<h3>Python goal</h3>
+<p>For secondary-school <strong>Python</strong>, mBot2 is the documented route here — Thymio stays VPL / Aseba first.</p>
+</div>
+<div class="gt-point">
+<h3>Total class budget</h3>
+<p>Thymio’s higher list price multiplies by station count — compare ten-unit totals before choosing on specs alone.</p>
+</div>
+</div>
+</section>
 
-<div class="tableau empile"><table>
-<thead><tr><th scope="col">Product</th><th scope="col">Indicative price (Oct 2026)</th><th scope="col">Amazon</th></tr></thead>
-<tbody>
-<tr>
-<td data-label="Product"><span class="td-val"><strong>Makeblock mBot2</strong></span></td>
-<td data-label="Indicative price (Oct 2026)"><span class="td-val" data-amazon-price="1">Around £130</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check price →</a></span></td>
-</tr><tr>
-<td data-label="Product"><span class="td-val"><strong>Makeblock mBot2 Rover</strong></span></td>
-<td data-label="Indicative price (Oct 2026)"><span class="td-val" data-amazon-price="1">See today's price</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check price →</a></span></td>
-</tr><tr>
-<td data-label="Product"><span class="td-val"><strong>Makeblock mBot Ranger</strong></span></td>
-<td data-label="Indicative price (Oct 2026)"><span class="td-val">~$159–$189</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.com/dp/B07KG4JHBH?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check price →</a></span></td>
-</tr><tr>
-<td data-label="Product"><span class="td-val"><strong>Sphero BOLT / Mini</strong></span></td>
-<td data-label="Indicative price (Oct 2026)"><span class="td-val">~$49–$149</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.com/dp/B08FJ7G1TG?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check price →</a></span></td>
-</tr><tr>
-<td data-label="Product"><span class="td-val"><strong>LEGO Education STEM kit</strong></span></td>
-<td data-label="Indicative price (Oct 2026)"><span class="td-val">~$200–$350</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.com/dp/B07CGH8NZ7?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check price →</a></span></td>
-</tr><tr>
-<td data-label="Product"><span class="td-val"><strong>BBC micro:bit V2 Go</strong></span></td>
-<td data-label="Indicative price (Oct 2026)"><span class="td-val">~$25–$35</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.com/dp/B0BB949JCP?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check price →</a></span></td>
-</tr><tr>
-<td data-label="Product"><span class="td-val"><strong>Raspberry Pi 5 (4 GB)</strong></span></td>
-<td data-label="Indicative price (Oct 2026)"><span class="td-val" data-amazon-price="1">See today's price</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.com/dp/B0CK3L9WD3?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check price →</a></span></td>
-</tr>
-</tbody>
-</table></div>
+**Mobsya** shipped **Thymio 3** in **September 2026** at a **around $264** list price (EU). The Swiss robot keeps Thymio’s hallmarks — many sensors, **VPL** and **Aseba** — with better battery life and a tougher shell for middle school. In the same classroom slot sits **[Makeblock mBot2](/en/makeblock-brand/)** on typical listings, covered in our [mBot vs mBot2](/en/mbot-vs-mbot2/) guide.
 
+<h2 id="thymio-changes">What changed on Thymio 3</h2>
 
-**Mobsya** shipped **Thymio 3** in **September 2026** at a **around $264** list price (EU). The Swiss robot keeps Thymio's hallmarks—many sensors, **VPL** and **Aseba**—with better battery life and a tougher shell for middle school. In the same classroom slot sits **[Makeblock mBot2](/en/makeblock-brand/)** (**around $176–$198** on typical EU listings), covered in our [mBot vs mBot2](/en/mbot-vs-mbot2/) guide.
-
-## What actually changed on Thymio 3
-
-- **Sensors**: horizontal proximity, ground, accelerometer, microphone—about **39 sensor behaviors** in VPL.
+- **Sensors**: horizontal proximity, ground, accelerometer, microphone — about **39 sensor behaviors** in VPL.
 - **Runtime**: USB-C Li-ion pack (manufacturer cites **2–3 h** class sessions).
 - **Coding**: **VPL3** on the robot (no kid screen required), export to **Aseba Studio**; no native Python like CyberPi.
 - **Ecosystem**: Thymio II activities carry over; no Makeblock **mBuild** rails.
 
-## Thymio 3 or mBot2: which to buy?
+<h2 id="table">Thymio 3 vs mBot2 comparison</h2>
 
 <div class="tableau empile">
 <table>
@@ -80,6 +85,11 @@ The **mBot2** above is the robot in this comparison: **check the current price o
 <td data-label="mBot2 (~$187)"><span class="td-val">mBlock / Python</span></td>
 </tr>
 <tr>
+<td data-label="Factor"><span class="td-val">Display</span></td>
+<td data-label="Thymio 3 (~$264)"><span class="td-val">LED patterns on body</span></td>
+<td data-label="mBot2 (~$187)"><span class="td-val"><strong>1.44″ colour screen</strong> on CyberPi</span></td>
+</tr>
+<tr>
 <td data-label="Factor"><span class="td-val">IoT / Wi-Fi</span></td>
 <td data-label="Thymio 3 (~$264)"><span class="td-val">No</span></td>
 <td data-label="mBot2 (~$187)"><span class="td-val">Yes (CyberPi)</span></td>
@@ -89,8 +99,99 @@ The **mBot2** above is the robot in this comparison: **check the current price o
 <td data-label="Thymio 3 (~$264)"><span class="td-val">Roughly $77 more per unit</span></td>
 <td data-label="mBot2 (~$187)"><span class="td-val">Better documented value here</span></td>
 </tr>
+<tr>
+<td data-label="Factor"><span class="td-val">Buy (US)</span></td>
+<td data-label="Thymio 3 (~$264)"><span class="td-val">Official / school distributors</span></td>
+<td data-label="mBot2 (~$187)"><span class="td-val"><a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener">Amazon.com</a></span></td>
+</tr>
 </tbody>
 </table>
 </div>
 
-For a **first home robot**, see our [best programmable robot guide](/en/best-programmable-robot-for-kids/).
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
+<article class="cmp-c">
+<div class="brand"><b>Mobsya</b> · Thymio 3</div>
+<div><h3 class="pname">Thymio 3</h3></div>
+<div class="cmp-body">
+<img src="/images/models/makeblock-mbot2.webp" alt="Educational robot comparison placeholder — Thymio 3 product photo via Mobsya" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat">
+<div><h5><span>For who?</span></h5><p>Middle-school labs that prioritize sensor discovery and VPL without a tablet per child.</p></div>
+<div><h5><span>Strengths</span></h5><ul class="checks"><li>39 sensor behaviours in VPL</li><li>USB-C battery</li><li>Carries Thymio II lessons</li></ul></div>
+<div><h5><span>Downside</span></h5><p>Higher list price; no Wi-Fi; weaker Python story for home.</p></div>
+<div><h5><span>Main flaw</span></h5><p>Outside the Makeblock / mBlock ecosystem this site documents day to day.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<span class="price"><span><b>Official channels</b><small>not in our US /go/ catalogue</small></span></span>
+</div>
+</article>
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · mBot2</div>
+<div><h3 class="pname">mBot2</h3></div>
+<div class="cmp-body">
+<img src="/images/products/mbot2.webp" alt="Makeblock mBot2" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat">
+<div><h5><span>For who?</span></h5><p>Families and clubs who want Scratch, then Python, with encoder motors and a colour screen.</p></div>
+<div><h5><span>Strengths</span></h5><ul class="checks"><li>mBlock + Python</li><li>Wi-Fi on CyberPi</li><li>Large accessory line (mBuild)</li></ul></div>
+<div><h5><span>Downside</span></h5><p>Fewer bundled sensors than Thymio; needs a PC for serious sessions.</p></div>
+<div><h5><span>Main flaw</span></h5><p>Not the right tool if your district standardized on VPL-only Thymio labs.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-us-aa0fb23b7b/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See mBot2 on Amazon.com</span></a>
+</div>
+<p class="when rx-affl">Affiliate link</p>
+</article>
+</div></div>
+
+<h2 id="classroom">Classroom and home use</h2>
+
+Thymio shines when children **explore sensors** in short cycles: proximity lights, line follow, sound reactions — all visible on the shell. Teachers in Switzerland and neighbouring countries often already own Thymio II content; Thymio 3 is the generational refresh.
+
+mBot2 fits when the learning goal is **block code that becomes Python**, competition-style line tracks, and projects that reuse our [first mBot program](/en/first-mbot-program/) and [CyberPi overview](/en/makeblock-cyberpi-overview/) articles. Install [mBlock 5](/en/install-mblock-5-windows/) before the first session.
+
+For a **first home robot** at younger ages, start with the [best programmable robot guide](/en/best-programmable-robot-for-kids/) rather than jumping straight to Thymio 3 list pricing.
+
+<h2 id="buy">Where to buy</h2>
+
+- <a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 — Amazon.com</a>
+
+*Thymio 3 is sold through Mobsya and education distributors — not via our US Amazon /go/ map.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<div class="rx"><div class="cmp rx-one">
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · mBot2</div>
+<div><span class="pname">mBot2 for most families on this site</span></div>
+<div class="cmp-body">
+<a href="/go/az-us-aa0fb23b7b/" target="_blank" rel="sponsored nofollow noopener"><img src="/images/products/mbot2.webp" alt="Makeblock mBot2" width="300" height="300" loading="lazy" decoding="async" data-nozoom></a>
+<div class="feat">
+<div><h5><span>Why we pick it</span></h5><p>Unless your school mandates <strong>Thymio / VPL</strong>, <strong>mBot2</strong> delivers Python, Wi-Fi and years of documented projects for less per kit. Choose <strong>Thymio 3</strong> when sensor-first pedagogy and existing Thymio curricula lock the decision.</p></div>
+</div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-us-aa0fb23b7b/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See mBot2 on Amazon.com</span></a>
+</div>
+<p class="when rx-affl">Affiliate link</p>
+</article>
+</div></div>
+</section>
+
+<h2 id="faq">FAQ</h2>
+
+### Thymio 3 or mBot2 for a first home robot?
+
+**mBot2** for Scratch/Python and Wi-Fi. **Thymio 3** only if you already align with **VPL** teaching.
+
+### Does Thymio 3 run Python?
+
+No — **VPL3** on the robot, **Aseba Studio** on PC. Compare [mBot vs mBot2](/en/mbot-vs-mbot2/) for Python.
+
+### Is Thymio 3 worth the extra cost?
+
+For multi-year **Thymio** districts, yes. For ad-hoc gifts, the gap is hard to justify without teacher buy-in.
+
+### Same accessories as mBot2?
+
+No — different bus and software stacks.

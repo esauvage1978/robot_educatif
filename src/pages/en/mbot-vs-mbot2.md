@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "mBot vs mBot2: differences and which one to choose"
 description: "Makeblock mBot vs mBot2 compared: mCore vs CyberPi board, sensors, encoder motors, Wi-Fi, Python, chassis and accessories. A clear table and a recommendation by age and project."
-heroImage: "/images/illustrations/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants.webp"
+heroImage: "/images/models/makeblock-mbot2.webp"
 updated: "17 November 2026"
 schemaUpdated: "2026-11-17"
 faqSchema:
