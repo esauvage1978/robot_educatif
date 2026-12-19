@@ -1,9 +1,33 @@
 ---
 layout: ../../../layouts/EsPost.astro
 title: "Sensor de temperatura ESP32 + ESPHome para Home Assistant: tutorial completo"
-description: "Crear sensor DHT22 o BME280 con ESP32 y ESPHome: cableado, YAML, automatizaciones y solución de problemas. Paso a paso."
+description: "Sensor de temperatura DHT22 o BME280 con ESP32, ESPHome y Home Assistant: cableado 3,3 V, YAML y automatizaciones."
 updated: "24 de octubre de 2026"
+heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
+faqSchema:
+  - question: "¿Lecturas inestables?"
+    answer: "Cable corto y alimentación USB estable."
+  - question: "¿Sensor no detectado?"
+    answer: "Dirección I²C y pines en YAML."
+  - question: "¿Dónde colocarlo?"
+    answer: "Lejos del sol y fuentes de calor."
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p>Cablee a <strong>3,3 V</strong>, flashee ESPHome, integre en Home Assistant y pruebe un umbral.</p>
+</div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="ESP32 DevKitC" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Puntos clave</h2>
+<ul>
+<li>Sin <strong>5 V</strong> directo en GPIO</li>
+<li>BME280 por I²C suele ser más estable</li>
+<li>Probar una entidad cada vez en logs</li>
+</ul>
+</section>
 
 Montar tu **sensor de temperatura ESP32 + ESPHome** cuesta poco y se integra solo en Home Assistant. Del cableado a la primera automatización, con explicaciones para personalizar.
 
@@ -135,11 +159,6 @@ Entidades automáticas: temperatura, humedad, señal WiFi. Añade tarjeta *Entid
 
 Carcasa impresa PETG, batería 18650 + deep sleep (meses de autonomía), uso exterior con Stevenson screen (DHT22 no es IP65).
 
-## FAQ
-
-**C6 vs S3 vs ESP32 clásico**: C6 recomendado en 2026 (Wi-Fi 6, bajo consumo).  
-**DHT22 vs BME280**: DHT para probar; BME280 para proyecto serio.  
-**Varios ESP32**: un firmware por placa; límite ~50 clientes Wi-Fi del router.
 
 ## Más lectura
 
@@ -151,3 +170,9 @@ Carcasa impresa PETG, batería 18650 + deep sleep (meses de autonomía), uso ext
 *Amazon.es tag roboteducat07-21, octubre 2026.*
 
 [Todas las guías](/es/domotica/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Confirme entidades en Home Assistant antes de automatizar calefacción.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Lecturas inestables?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Cable corto y alimentación USB estable.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Sensor no detectado?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Dirección I²C y pines en YAML.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Dónde colocarlo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Lejos del sol y fuentes de calor.</p></div></details></div></section>
+

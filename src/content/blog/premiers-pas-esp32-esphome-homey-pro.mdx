@@ -1,6 +1,6 @@
 ---
-title: "Premiers pas avec un ESP32 sous ESPHome : brancher le Plant Monitor et l'ajouter au Homey Pro"
-description: "ESP32 DevKit (CP2102), ESPHome et Homey Pro : câblage du Plant Monitor MonkMakes en UART, configuration YAML complète, pièges réels sous Windows, compatibilité de l'app ESPhome et Flows d'arrosage et de chauffage."
+title: "Premiers pas avec un ESP32 sous ESPHome : brancher le Plant Monitor et l'ajouter au Homey Pro (tutoriel)"
+description: "ESP32, ESPHome et Homey Pro : câblage Plant Monitor, YAML, pièges USB et app ESPhome — tutoriel premier montage pas à pas."
 shareTitle: "ESP32 + ESPHome + Homey Pro : mon capteur de plante, pièges compris"
 shareDescription: "Du câble USB qui ne fait que charger à l'app Homey incompatible avec ESPHome 2025.10 : tout ce qu'il faut savoir pour un premier ESP32."
 pubDate: "2026-12-11"
@@ -24,6 +24,13 @@ relatedLinks:
     href: "/capteur-humidite-sol-monkmakes-plant-monitor/"
   - title: "Test du Heatzy Pilote Pro"
     href: "/domotique/test-heatzy-pilote-pro-fil-pilote-homey/"
+faqSchema:
+  - question: "USB ne détecte pas l’ESP32 ?"
+    answer: "Pilote CP2102, autre câble, port USB arrière du PC."
+  - question: "Homey ne voit pas l’appareil ?"
+    answer: "Version ESPHome 2025.9.3 et app ESPhome à jour."
+  - question: "TX et RX inversés ?"
+    answer: "TX du capteur sur RX ESP32 (GPIO16) et inversement."
 ---
 
 import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
@@ -51,6 +58,16 @@ Pour faire remonter les mesures du [Plant Monitor de MonkMakes](/capteur-humidit
 </div>
 <figure class="gt-answer__media"><img src="/images/blog/plant-monitor-esp32/boitier-esp32-plant-monitor.webp" alt="ESP32 et Plant Monitor câblés, à côté du boîtier" width="1200" height="1600" /></figure>
 </section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points clés à retenir</h2>
+<ul>
+<li>Câble USB-C <strong>données</strong>, pas charge seule</li>
+<li>Flash ESPHome <strong>2025.9.3</strong> pour Homey (pas 2025.10+)</li>
+<li>Vérifier température pot avant seuils radiateur</li>
+</ul>
+</section>
+
 
 ## Le matériel
 
@@ -270,3 +287,9 @@ Pour reproduire ce montage, il faut une carte ESP32 de type DevKit avec puce USB
 <p style="margin:0 0 0.5rem;font-weight:700;font-size:1.05rem;">Merci à Linda Monk</p>
 <p style="margin:0">Le Plant Monitor et les deux autres modules présentés ici nous ont été envoyés par <strong>Linda Monk</strong>, cofondatrice de <a href="https://monkmakes.com/" rel="noopener">MonkMakes</a> avec Simon Monk. Merci à elle ! MonkMakes vend ses produits par l'intermédiaire de revendeurs, dont la liste figure sur sa page <a href="https://monkmakes.com/retailers" rel="noopener">Retailers</a>.</p>
 </div>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Testez le YAML en local avant le boîtier fermé : un Plant Monitor mal câblé ne coûte qu’un quart d’heure à corriger.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">USB ne détecte pas l’ESP32 ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Pilote CP2102, autre câble, port USB arrière du PC.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Homey ne voit pas l’appareil ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Version ESPHome 2025.9.3 et app ESPhome à jour.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">TX et RX inversés ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>TX du capteur sur RX ESP32 (GPIO16) et inversement.</p></div></details></div></section>
+

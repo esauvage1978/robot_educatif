@@ -1,20 +1,33 @@
 ---
 layout: ../../../layouts/EnPost.astro
-title: "Install Home Assistant on Raspberry Pi 5 (2026 condensed guide)"
-description: "Flash Home Assistant OS on a Raspberry Pi 5 with Raspberry Pi Imager: first login, updates, ZHA, backups and the official documentation, written for 2026."
+title: "Install Home Assistant on Raspberry Pi 5 (2026 condensed guide) (tutorial)"
+description: "Install Home Assistant OS on Raspberry Pi 5: official image, SD or SSD, first boot and http://homeassistant.local:8123 access."
 updated: "24 October 2026"
+heroImage: "/images/illustrations/home-assistant-raspberry-pi-5-installation.webp"
 faqSchema:
-  - question: "microSD or NVMe SSD for Home Assistant on a Pi 5?"
-    answer: "Both work. A microSD card is the simplest way to start. Direct boot from an NVMe SSD is faster and lasts longer, and it avoids SD cards wearing out after months of writes."
-  - question: "homeassistant.local will not open. What now?"
-    answer: "Try the Raspberry Pi IP address, shown in your router. Check that the Pi and the computer are on the same network, and use Ethernet if Wi-Fi is unreliable."
-  - question: "Why is the Zigbee dongle missing in ZHA?"
-    answer: "Try another USB port, change the cable, then reboot the Pi. In Settings, System, Hardware, check that the serial port appears."
-  - question: "Which remote-access option should I pick?"
-    answer: "Nabu Casa is the officially supported, paid option. DuckDNS with Let's Encrypt is free. Tailscale builds a free VPN without opening a port on the router."
-  - question: "Do I need the official Raspberry Pi power supply?"
-    answer: "Yes, a proper 27 W USB-C supply avoids brownouts, especially with an SSD, a dongle and peripherals. A random phone charger is a common cause of random reboots."
+  - question: "homeassistant.local missing?"
+    answer: "Try the Pi IP from your router."
+  - question: "Long first boot?"
+    answer: "10–20 minutes on first install is normal."
+  - question: "Zigbee next?"
+    answer: "Powered USB port for the dongle."
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Flash <strong>Home Assistant OS</strong> for Pi 5, boot, complete onboarding, then add Zigbee or ESPHome.</p>
+</div><div class="ans-i"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="Raspberry Pi 5 Home Assistant" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Key points to remember</h2>
+<ul>
+<li>USB SSD or <strong>A2</strong> card recommended</li>
+<li>Phone on same LAN for pairing</li>
+<li>Backup before major changes</li>
+</ul>
+</section>
 
 *Also available in [French](/domotique/home-assistant-raspberry-pi-5-installation/).*
 
@@ -104,27 +117,8 @@ When living-room temperature drops below 19 °C between 06:00 and 22:00, turn on
 - [PIR motion lighting](/en/smart-home/raspberry-pi-pir-motion-lighting/)  
 - [Backup power for Home Assistant](/en/smart-home/home-assistant-backup-power-ups/)
 
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>A dedicated Pi 5 HA box is easy to move — good lab before a Green appliance.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">homeassistant.local missing?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Try the Pi IP from your router.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Long first boot?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>10–20 minutes on first install is normal.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee next?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Powered USB port for the dongle.</p></div></details></div></section>
 
-## FAQ
-
-### microSD or NVMe SSD for Home Assistant on a Pi 5?
-
-Both work. A microSD card is the simplest way to start. Direct boot from an NVMe SSD is faster and lasts longer, and it avoids SD cards wearing out after months of writes.
-
-### homeassistant.local will not open. What now?
-
-Try the Raspberry Pi’s IP address, shown in your router. Check that the Pi and the computer are on the same network, and use Ethernet if Wi-Fi is unreliable.
-
-### Why is the Zigbee dongle missing in ZHA?
-
-Try another USB port, change the cable, then reboot the Pi. In Settings → System → Hardware, check that the serial port (`/dev/ttyUSB0` or `/dev/ttyACM0`) appears.
-
-### Which remote-access option should I pick?
-
-Nabu Casa is the officially supported, paid option. DuckDNS with Let’s Encrypt is free. Tailscale builds a free VPN without opening a port on the router.
-
-### Do I need the official Raspberry Pi power supply?
-
-Yes, a proper 27 W USB-C supply avoids brownouts, especially with an SSD, a dongle and peripherals. A random phone charger is a common cause of random reboots.
-
-[All smart-home guides](/en/smart-home/)

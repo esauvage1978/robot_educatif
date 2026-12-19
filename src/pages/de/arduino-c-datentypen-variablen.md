@@ -1,9 +1,33 @@
 ---
 layout: ../../layouts/DePost.astro
-title: "Arduino C Lektion 2: Datentypen, Variablen und Konstanten"
-description: "int, unsigned long, float, bool und const char*: welcher Arduino-Typ für Tempo, Abstand, Zeit und Zustand. Lektion 2, 12 Übungen mit Lösungen zum Nachbauen."
+title: "Arduino C Lektion 2: Datentypen, Variablen und Konstanten (Tutorial)"
+description: "Arduino-C-Datentypen und Variablen: int, float, bool, const und Gültigkeit — Lektion 2 für übersichtliche Sketches."
 updated: "23. Oktober 2026"
+heroImage: "/images/illustrations/c-arduino-types-variables.webp"
+faqSchema:
+  - question: "Variable ungültig?"
+    answer: "Global deklarieren oder Parameter."
+  - question: "float ungenau?"
+    answer: "Fürs Display runden."
+  - question: "const oder #define?"
+    answer: "<code>const</code> bevorzugen."
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p><strong>int</strong>, <strong>float</strong>, <strong>bool</strong> vor <code>setup()</code> deklarieren; <code>const</code> für Pins.</p>
+</div><div class="ans-i"><img src="/images/illustrations/c-arduino-types-variables.webp" alt="Arduino C Variablen" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Die wichtigsten Punkte</h2>
+<ul>
+<li>Globale Variablen für gemeinsame Sensoren</li>
+<li><code>const int</code> für Pin-Nummern</li>
+<li>Keine Ein-Buchstaben-Namen außer in kurzen Schleifen</li>
+</ul>
+</section>
 
 In der Robotik arbeitest du mit vielen **Zahlen** (Geschwindigkeit, Abstand, Zeit) und **Zuständen** (an/aus). In Arduino C macht der richtige **Datentyp** das Programm klarer und vermeidet Fehler. Dies ist Lektion 2 unseres [Arduino-Kurses](/de/arduino/).
 
@@ -226,3 +250,9 @@ void loop() {}</code></pre>
 ---
 
 ← Zurück: [Lektion 1: Aufbau eines Sketches und Serial](/de/arduino-c-sketch-aufbau-serial/) · Weiter: [Lektion 3: Bedingungen, Sensoren und Aktoren](/de/arduino-c-bedingungen-sensoren/) → · [Zur Kursübersicht](/de/arduino/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Deklarationen vor dem Upload prüfen — die meisten Fehler sind Tippfehler.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Variable ungültig?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Global deklarieren oder Parameter.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">float ungenau?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Fürs Display runden.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">const oder #define?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><code>const</code> bevorzugen.</p></div></details></div></section>
+

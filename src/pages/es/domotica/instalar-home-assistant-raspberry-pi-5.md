@@ -1,9 +1,33 @@
 ---
 layout: ../../../layouts/EsPost.astro
-title: "Instalar Home Assistant en Raspberry Pi 5: guía completa 2026"
-description: "Paso a paso: Home Assistant OS en Raspberry Pi 5, arranque NVMe, red, HACS, copias de seguridad, dongle Zigbee y acceso remoto seguro."
+title: "Instalar Home Assistant en Raspberry Pi 5: guía completa 2026 (tutorial)"
+description: "Instalar Home Assistant OS en Raspberry Pi 5: imagen oficial, SD o SSD, primer arranque y acceso homeassistant.local."
 updated: "24 de octubre de 2026"
+heroImage: "/images/illustrations/home-assistant-raspberry-pi-5-installation.webp"
+faqSchema:
+  - question: "¿No responde homeassistant.local?"
+    answer: "Pruebe la IP del Pi en el router."
+  - question: "¿Arranque largo?"
+    answer: "10–20 min la primera vez es normal."
+  - question: "¿Zigbee después?"
+    answer: "Puerto USB con buena alimentación."
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
+<p>Flashee <strong>Home Assistant OS</strong> para Pi 5, arranque, onboarding y luego Zigbee o ESPHome.</p>
+</div><div class="ans-i"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="Raspberry Pi 5 Home Assistant" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Puntos clave</h2>
+<ul>
+<li>SSD USB o tarjeta <strong>A2</strong> recomendada</li>
+<li>Móvil en la misma red para emparejar</li>
+<li>Copia de seguridad antes de cambios grandes</li>
+</ul>
+</section>
 
 Instalar **Home Assistant en Raspberry Pi 5** en 2026 es sencillo con **Raspberry Pi Imager** y arranque directo desde SSD NVMe. De la compra del material a la primera automatización: red, copias, HACS, Zigbee y acceso remoto.
 
@@ -172,3 +196,9 @@ Respaldo en apagones: [SAI o estación](/es/domotica/respaldo-electrico-home-ass
 *Enlaces Amazon.es tag roboteducat07-21. Guía documental, octubre 2026.*
 
 [Todas las guías](/es/domotica/)
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Un Pi 5 dedicado a HA es portable — ideal para probar antes de una Green.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿No responde homeassistant.local?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Pruebe la IP del Pi en el router.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Arranque largo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>10–20 min la primera vez es normal.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Zigbee después?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Puerto USB con buena alimentación.</p></div></details></div></section>
+

@@ -1,11 +1,35 @@
 ---
 title: "Installer Home Assistant sur Raspberry Pi 5 : guide complet 2026"
-description: "Tutoriel : installer Home Assistant OS sur Raspberry Pi 5, boot NVMe, réseau, HACS, sauvegardes, dongle Zigbee et accès distant sécurisé (octobre 2026)."
+description: "Installer Home Assistant OS sur Raspberry Pi 5 : image officielle, carte SD ou SSD, premier démarrage et accès http://homeassistant.local:8123."
 pubDate: 2026-10-18T00:00:00Z
 category: "home-assistant"
 products: ["raspberry-pi-5", "sonoff-zbdongle-e"]
 priority: 3
+heroImage: "/images/illustrations/home-assistant-raspberry-pi-5-installation.webp"
+faqSchema:
+  - question: "homeassistant.local ne répond pas ?"
+    answer: "Essayez l’IP du Pi via votre box."
+  - question: "Boot très long ?"
+    answer: "Première installation 10–20 min — normal."
+  - question: "Zigbee ensuite ?"
+    answer: "Clé USB sur port avec alimentation suffisante."
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Flashez l’image <strong>Home Assistant OS</strong> pour Pi 5, bootez, attendez l’onboarding puis ajoutez Zigbee ou ESPHome.</p>
+</div><div class="ans-i"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="Raspberry Pi 5 Home Assistant" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points clés à retenir</h2>
+<ul>
+<li>SSD USB ou carte <strong>A2</strong> recommandée</li>
+<li>Même réseau LAN pour le téléphone d’appairage</li>
+<li>Sauvegarde avant gros changements</li>
+</ul>
+</section>
 
 import ProductBox from '../../components/ProductBox.astro';
 
@@ -755,24 +779,8 @@ Créer automatisation inverse :
 
 Pour garder la domotique en marche pendant une coupure de courant : [secours électrique pour Home Assistant](/domotique/secours-electrique-home-assistant-onduleur-station/).
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Un Pi 5 dédié à HA reste portable : parfait pour tester avant une box Green.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">homeassistant.local ne répond pas ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Essayez l’IP du Pi via votre box.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Boot très long ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Première installation 10–20 min — normal.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee ensuite ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Clé USB sur port avec alimentation suffisante.</p></div></details></div></section>
 
-### Faut-il une carte microSD ou un SSD NVMe pour Home Assistant sur Raspberry Pi 5 ?
-
-Les deux fonctionnent. La microSD est l'option la plus simple pour débuter. Le boot direct sur SSD NVMe est plus rapide et plus durable, et évite l'usure d'une carte SD, qui peut se corrompre après 6 à 12 mois d'écritures.
-
-### homeassistant.local ne s'ouvre pas, que faire ?
-
-Essayez l'adresse IP du Raspberry Pi, visible dans l'interface de votre box. Vérifiez aussi que le Pi et l'ordinateur sont sur le même réseau, et que le câble Ethernet est bien branché si vous n'utilisez pas le Wi-Fi.
-
-### Le dongle Zigbee n'est pas détecté par ZHA, pourquoi ?
-
-Essayez un autre port USB, changez de câble, puis redémarrez le Pi. Vérifiez ensuite dans *Paramètres → Système → Matériel* que le port série du dongle (`/dev/ttyUSB0` ou `/dev/ttyACM0`) apparaît.
-
-### Quelle solution d'accès distant choisir ?
-
-Nabu Casa est la méthode recommandée, mais payante. DuckDNS avec Let's Encrypt est gratuite. Tailscale crée un VPN gratuit et sécurisé, sans ouvrir de port sur la box.
-
-### Faut-il l’alimentation officielle du Raspberry Pi 5 ?
-
-Oui, une alimentation USB-C 27 W adaptée évite les redémarrages quand un SSD, un dongle et d’autres périphériques sont branchés. Un chargeur de téléphone est une cause fréquente d’instabilité.

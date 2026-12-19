@@ -1,11 +1,18 @@
 ---
 layout: ../../layouts/ItPost.astro
-title: "Primi passi con un ESP32 su ESPHome: collegare il Plant Monitor e aggiungerlo all'Homey Pro"
-description: "ESP32 DevKit (CP2102), ESPHome e Homey Pro: cablaggio del Plant Monitor MonkMakes via UART, configurazione YAML completa, insidie reali su Windows, compatibilità dell'app ESPhome e Flow per irrigazione e riscaldamento."
+title: "Primi passi con un ESP32 su ESPHome: collegare il Plant Monitor e aggiungerlo all'Homey Pro (tutorial)"
+description: "ESP32, ESPHome e Homey Pro: cablaggio Plant Monitor, YAML, trappole USB e versione app ESPhome — tutorial passo passo."
 updated: "11 dicembre 2026"
 shareTitle: "ESP32 + ESPHome + Homey Pro: il mio sensore per piante, insidie comprese"
 shareDescription: "Dal cavo USB che fa solo ricarica all'app Homey incompatibile con ESPHome 2025.10: tutto quello che serve per un primo ESP32."
 heroImage: "/images/blog/plant-monitor-esp32/boitier-esp32-plant-monitor.webp"
+faqSchema:
+  - question: "ESP32 non rilevato su USB?"
+    answer: "Driver CP2102, altro cavo, porta USB posteriore."
+  - question: "Homey non vede il dispositivo?"
+    answer: "ESPHome 2025.9.3 e app ESPhome aggiornata."
+  - question: "TX e RX invertiti?"
+    answer: "TX sensore su RX ESP32 (GPIO16) e viceversa."
 ---
 
 import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
@@ -35,6 +42,16 @@ Per portare le misure del [Plant Monitor di MonkMakes](/it/sensore-umidita-terre
 </div>
 <figure class="gt-answer__media"><img src="/images/blog/plant-monitor-esp32/boitier-esp32-plant-monitor.webp" alt="ESP32 e Plant Monitor cablati, accanto alla scatola" width="1200" height="1600" /></figure>
 </section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Punti chiave</h2>
+<ul>
+<li>Cavo USB-C con <strong>dati</strong>, non solo ricarica</li>
+<li>ESPHome <strong>2025.9.3</strong> per l’app ESPhome su Homey</li>
+<li>Verificare temperatura vaso prima delle soglie</li>
+</ul>
+</section>
+
 
 ## Il materiale
 
@@ -248,3 +265,9 @@ Tieni presente che la temperatura è misurata a filo del vaso: confrontala per q
 <p style="margin:0 0 0.5rem;font-weight:700;font-size:1.05rem;">Grazie a Linda Monk</p>
 <p style="margin:0">Il Plant Monitor e gli altri due moduli presentati qui ci sono stati inviati da <strong>Linda Monk</strong>, cofondatrice di <a href="https://monkmakes.com/" rel="noopener">MonkMakes</a> insieme a Simon Monk. Grazie! MonkMakes vende i suoi prodotti tramite rivenditori, elencati nella sua pagina <a href="https://monkmakes.com/retailers" rel="noopener">Retailers</a>.</p>
 </div>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Testate lo YAML sul banco prima di chiudere il box: un Plant Monitor cablato male si sistema in pochi minuti.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">ESP32 non rilevato su USB?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Driver CP2102, altro cavo, porta USB posteriore.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Homey non vede il dispositivo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESPHome 2025.9.3 e app ESPhome aggiornata.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">TX e RX invertiti?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>TX sensore su RX ESP32 (GPIO16) e viceversa.</p></div></details></div></section>
+

@@ -1,8 +1,16 @@
 ---
 layout: ../../layouts/ItPost.astro
-title: "mBlock online (ide.mblock.cc): programmare senza installare"
-description: "Programmare mBot online su ide.mblock.cc senza installazione: connessione, mLink, salvataggio .mblock locale. Guida gratuita 2026 per Chrome ed Edge."
+title: "mBlock online (ide.mblock.cc): programmare senza installare (tutorial)"
+description: "mBlock online su ide.mblock.cc: Scratch e Python in Chrome senza installazione, USB mBot e salvataggio .mblock locale."
 updated: "30 ottobre 2026"
+heroImage: "/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp"
+faqSchema:
+  - question: "Lingua sbagliata?"
+    answer: "Icona globo per cambiare lingua."
+  - question: "Senza USB?"
+    answer: "Blocchi visibili; upload richiede USB/mLink."
+  - question: "Firefox basta?"
+    answer: "No per WebSerial."
 ---
 
 Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite questi link, possiamo ricevere una commissione senza costi aggiuntivi. Controlla il prezzo del giorno sulla scheda del negozio.
@@ -16,6 +24,24 @@ Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite questi li
   <li><strong>Preferisci l’app completa offline?</strong> Vedi <a href="/it/scaricare-mblock-5-gratis/">Scaricare mBlock 5 gratis</a>.</li>
 </ul>
 </div>
+
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p>Aprite <strong>ide.mblock.cc</strong> in Chrome, scegliete il robot, USB per caricare; salvate come .mblock sul PC.</p>
+</div><div class="ans-i"><img src="/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp" alt="mBlock online" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Punti chiave</h2>
+<ul>
+<li>Chrome o Edge per hardware Makeblock</li>
+<li>File → Salva sul computer per backup .mblock</li>
+<li>App desktop se spesso offline</li>
+</ul>
+</section>
 
 **mBlock online** (gratuito su **[ide.mblock.cc](https://ide.mblock.cc/)**) permette di programmare con **blocchi in stile Scratch 3** e **Python** (sui dispositivi supportati) **direttamente nel browser**, senza installare il software desktop completo (~1 GB). È la soluzione ideale su un **Chromebook**, su un **PC scolastico senza diritti amministratore**, o per avviare un laboratorio in meno di 30 secondi.
 
@@ -172,3 +198,9 @@ Così eviti l’app desktop da ~1 GB sui dispositivi gestiti.
 Quando Live funziona, prova un test a un blocco: entrambi i LED RGB rossi per un secondo. Poi [Primi passi in mBlock 5](/it/primi-passi-mblock-5/) o [Installare blocchi mBot](/it/installare-blocchi-mbot/) se mancano estensioni. Per solo Bluetooth, leggi [Problemi Bluetooth](/it/mblock-bluetooth-problemi/) prima di cambiare l’associazione Windows.
 
 *Autore: Emmanuel Sauvage.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Segnalibro ide.mblock.cc sui PC bloccati: niente diritti admin.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Lingua sbagliata?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Icona globo per cambiare lingua.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Senza USB?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Blocchi visibili; upload richiede USB/mLink.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Firefox basta?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No per WebSerial.</p></div></details></div></section>
+

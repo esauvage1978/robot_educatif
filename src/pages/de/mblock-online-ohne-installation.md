@@ -1,8 +1,16 @@
 ---
 layout: ../../layouts/DePost.astro
-title: "mBlock online (ide.mblock.cc): programmieren ohne Installation"
-description: "mBot online auf ide.mblock.cc ohne Installation: Verbindung, mLink, .mblock lokal speichern. Kostenloser Leitfaden 2026 für Chrome und Edge."
+title: "mBlock online (ide.mblock.cc): programmieren ohne Installation (Tutorial)"
+description: "mBlock online unter ide.mblock.cc: Scratch und Python in Chrome ohne Installation, mBot per USB und lokale .mblock-Datei."
 updated: "30. Oktober 2026"
+heroImage: "/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp"
+faqSchema:
+  - question: "Falsche Sprache?"
+    answer: "Globus-Symbol zum Wechseln."
+  - question: "Ohne USB?"
+    answer: "Blöcke sichtbar; Upload braucht USB/mLink."
+  - question: "Firefox reicht?"
+    answer: "Nein für WebSerial."
 ---
 
 Einige Links auf dieser Seite sind Affiliate-Links. Bei einem Kauf können wir eine Provision erhalten — ohne Mehrkosten für Sie. Preise bitte auf der Shop-Seite prüfen.
@@ -16,6 +24,24 @@ Einige Links auf dieser Seite sind Affiliate-Links. Bei einem Kauf können wir e
   <li><strong>Lieber die volle Offline-App?</strong> Siehe <a href="/de/mblock-5-kostenlos-herunterladen/">mBlock 5 kostenlos herunterladen</a>.</li>
 </ul>
 </div>
+
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p><strong>ide.mblock.cc</strong> in Chrome öffnen, Roboter wählen, USB zum Upload; Projekte als .mblock speichern.</p>
+</div><div class="ans-i"><img src="/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp" alt="mBlock online" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Die wichtigsten Punkte</h2>
+<ul>
+<li>Chrome oder Edge für Makeblock-Hardware</li>
+<li>Datei → Auf Computer speichern für .mblock</li>
+<li>Desktop-App bei häufig offline</li>
+</ul>
+</section>
 
 **mBlock online** (kostenlos unter **[ide.mblock.cc](https://ide.mblock.cc/)**) ermöglicht Programmieren mit **Scratch-3-ähnlichen Blöcken** und **Python** (auf unterstützten Geräten) **direkt im Browser**, ohne die vollständige Desktop-Software (~1 GB) zu installieren. Ideal auf einem **Chromebook**, auf einem **Schul-PC ohne Administratorrechte** oder wenn ein Workshop in unter 30 Sekunden starten soll.
 
@@ -176,3 +202,9 @@ Wenn Live funktioniert, testen Sie einen Ein-Block-Check: beide RGB-LEDs eine Se
 Weitere Hilfe: [mBlock 5 unter Windows installieren](/de/mblock-5-installieren-windows/) bei fehlendem CH340-Treiber.
 
 *Autor: Emmanuel Sauvage.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Lesezeichen ide.mblock.cc auf gesperrten Schul-PCs spart Admin-Anfragen.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Falsche Sprache?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Globus-Symbol zum Wechseln.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Ohne USB?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Blöcke sichtbar; Upload braucht USB/mLink.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Firefox reicht?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein für WebSerial.</p></div></details></div></section>
+

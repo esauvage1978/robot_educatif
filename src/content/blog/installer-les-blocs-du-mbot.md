@@ -1,6 +1,6 @@
 ---
 title: "Installer les blocs mBot dans mBlock 5 : guide pas à pas"
-description: "Ajouter le robot mBot comme appareil dans mBlock 5 pour afficher les blocs orange : moteurs, capteurs et LED. Guide pas à pas, avec captures d’écran."
+description: "Afficher les blocs orange mBot dans mBlock 5 : ajouter l’appareil mBot ou mBot2, captures réelles et dépannage sans câble USB."
 pubDate: "2020-04-08"
 heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
 updatedDate: "2026-10-28"
@@ -17,10 +17,33 @@ relatedLinks:
     href: "/installer-mblock-5-sous-windows-10/"
   - title: "Mon premier programme mBot"
     href: "/mon-premier-programme-mbot/"
+faqSchema:
+  - question: "Blocs Scratch seulement ?"
+    answer: "Refaites Ajouter → mBot → OK."
+  - question: "mBot absent de la liste ?"
+    answer: "Mettez mBlock à jour depuis mblock.cc."
+  - question: "Tablette ?"
+    answer: "App mBlock mobile — libellés différents."
 ---
-> **Réponse directe (octobre 2026)** — Dans mBlock 5 : **+ Appareil** → choisissez **mBot** ou **mBot2** → les blocs capteurs/moteurs apparaissent. Sans cette étape, seuls les blocs Scratch standard sont visibles.
+<nav class="breadcrumb"
 
-<nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/categorie/mbot/">Articles mBot</a></nav>
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p>Dans mBlock 5 : <strong>Appareils → Ajouter → mBot</strong> (ou mBot2). Les blocs moteurs et capteurs apparaissent sans téléverser de code.</p>
+</div><div class="ans-i"><img src="/images/blog/installer-blocs-mbot/etape-02-bibliotheque.webp" alt="Bibliothèque mBot mBlock" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points clés à retenir</h2>
+<ul>
+<li>mBot classique = carte <strong>mCore</strong> ; mBot2 = <strong>CyberPi</strong></li>
+<li>USB optionnel pour cette étape</li>
+<li>Recliquez mBot si un autre appareil est sélectionné</li>
+</ul>
+</section>
+
+ aria-label="Fil d'Ariane"><a href="/categorie/mbot/">Articles mBot</a></nav>
 
 Pour programmer le [robot éducatif mBot](/go/az-fr-4f2f870ac3/) dans **mBlock 5**, il faut d’abord **charger les blocs spécifiques** au mBot : ce sont les blocs **orange** (moteurs, capteurs, buzzer, LED…). Sans cette étape, vous ne verrez que les blocs Scratch « classiques » et pas les commandes pour le robot.
 
@@ -75,24 +98,8 @@ Ensuite, vous pouvez enchaîner avec [Mon premier programme mBot](/mon-premier-p
 
 Pour aller plus loin sur le robot, voir aussi la présentation [mBot, mon premier robot éducatif](/mbot-mon-premier-robot-educatif/).
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Vérifiez le modèle (mBot vs mBot2) avant la séance : la mauvaise palette bloque toute la classe.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Blocs Scratch seulement ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Refaites Ajouter → mBot → OK.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">mBot absent de la liste ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Mettez mBlock à jour depuis mblock.cc.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Tablette ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>App mBlock mobile — libellés différents.</p></div></details></div></section>
 
-### Où sont les blocs du mBot dans mBlock ?
-
-Les blocs propres au mBot (moteurs, capteurs, LED, buzzer) apparaissent dans la palette une fois l'appareil **mBot** ajouté dans la zone **Appareils**. Sans cet ajout, seules les catégories de blocs générales sont visibles.
-
-### Les blocs du mBot sont-ils les mêmes pour le mBot2 ?
-
-Non. Le mBot2 utilise une autre carte (CyberPi) et d'autres blocs. Ajoutez le bon appareil dans mBlock selon le robot que vous avez.
-
-### Faut-il connecter le robot pour ajouter les blocs ?
-
-Non. L'ajout de l'appareil dans mBlock suffit pour voir les blocs. La connexion USB ou Bluetooth n'est nécessaire que pour tester ou envoyer le programme au robot.
-
-### Les blocs orange n’apparaissent pas, que vérifier ?
-
-Vérifiez que l’appareil ajouté est bien **mBot** (et non mBot2 ou un autre modèle), puis rouvrez le projet. Sur certains PC, un redémarrage de mBlock 5 affiche la palette.
-
-### Peut-on ajouter les blocs mBot dans le navigateur ?
-
-Oui, sur l’IDE en ligne ide.mblock.cc. Il faut aussi y ajouter l’appareil mBot ; le téléversement se fait ensuite en USB ou via l’extension du navigateur.

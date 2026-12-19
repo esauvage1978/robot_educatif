@@ -1,12 +1,19 @@
 ---
 layout: ../../layouts/EnPost.astro
 lang: nl
-title: "Eerste stappen met een ESP32 op ESPHome: de Plant Monitor aansluiten en toevoegen aan de Homey Pro"
-description: "ESP32 DevKit (CP2102), ESPHome en Homey Pro: bedrading van de MonkMakes Plant Monitor via UART, volledige YAML-configuratie, echte valkuilen onder Windows, compatibiliteit van de ESPhome-app en Flows voor water geven en verwarming."
+title: "Eerste stappen met een ESP32 op ESPHome: de Plant Monitor aansluiten en toevoegen aan de Homey Pro (tutorial)"
+description: "ESP32, ESPHome en Homey Pro: Plant Monitor bedrading, YAML, USB-valkuilen en ESPhome-appversie — stap-voor-stap tutorial."
 updated: "11 december 2026"
 shareTitle: "ESP32 + ESPHome + Homey Pro: mijn plantsensor, valkuilen inbegrepen"
 shareDescription: "Van een USB-kabel die alleen laadt tot een Homey-app die ESPHome 2025.10 niet ondersteunt: alles wat je moet weten voor een eerste ESP32."
 heroImage: "/images/blog/plant-monitor-esp32/boitier-esp32-plant-monitor.webp"
+faqSchema:
+  - question: "ESP32 niet herkend via USB?"
+    answer: "CP2102-driver, andere kabel, achterste USB-poort."
+  - question: "Homey ziet apparaat niet?"
+    answer: "ESPHome 2025.9.3 en bijgewerkte ESPhome-app."
+  - question: "TX en RX verwisseld?"
+    answer: "Sensor-TX naar ESP32-RX (GPIO16) en omgekeerd."
 ---
 
 import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
@@ -36,6 +43,16 @@ Om de metingen van de [MonkMakes Plant Monitor](/nl/monkmakes-plant-monitor-bode
 </div>
 <figure class="gt-answer__media"><img src="/images/blog/plant-monitor-esp32/boitier-esp32-plant-monitor.webp" alt="ESP32 en Plant Monitor bedraad, naast de behuizing" width="1200" height="1600" /></figure>
 </section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Belangrijkste punten</h2>
+<ul>
+<li>USB-C-kabel met <strong>data</strong>, niet alleen laden</li>
+<li>ESPHome <strong>2025.9.3</strong> voor de Homey ESPhome-app</li>
+<li>Pot temperatuur controleren vóór drempels radiator</li>
+</ul>
+</section>
+
 
 ## De hardware
 
@@ -249,3 +266,9 @@ Houd er rekening mee dat de temperatuur vlak boven de pot wordt gemeten: vergeli
 <p style="margin:0 0 0.5rem;font-weight:700;font-size:1.05rem;">Dank aan Linda Monk</p>
 <p style="margin:0">De Plant Monitor en de twee andere modules die hier worden getoond, zijn ons toegestuurd door <strong>Linda Monk</strong>, die <a href="https://monkmakes.com/" rel="noopener">MonkMakes</a> samen met Simon Monk heeft opgericht. Dank je wel! MonkMakes verkoopt zijn producten via wederverkopers, die je vindt op de pagina <a href="https://monkmakes.com/retailers" rel="noopener">Retailers</a>.</p>
 </div>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Onze conclusie</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Test YAML op de werkbank vóór u de behuizing sluit — verkeerd bedrade Plant Monitor is snel hersteld.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Veelgestelde vragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">ESP32 niet herkend via USB?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>CP2102-driver, andere kabel, achterste USB-poort.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Homey ziet apparaat niet?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>ESPHome 2025.9.3 en bijgewerkte ESPhome-app.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">TX en RX verwisseld?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sensor-TX naar ESP32-RX (GPIO16) en omgekeerd.</p></div></details></div></section>
+

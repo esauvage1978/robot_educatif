@@ -1,9 +1,33 @@
 ---
 layout: ../../../layouts/DePost.astro
-title: "Home Assistant auf Raspberry Pi 5: Installation 2026"
-description: "Home Assistant OS auf dem Raspberry Pi 5: Imager, NVMe-Boot, Netzwerk, Backups, HACS, ZHA mit Zigbee-Stick und sicherer Fernzugriff, Schritt für Schritt."
+title: "Home Assistant auf Raspberry Pi 5: Installation 2026 (Tutorial)"
+description: "Home Assistant OS auf Raspberry Pi 5 installieren: offizielles Image, SD oder SSD, Erststart und Zugriff über homeassistant.local."
 updated: "24. Oktober 2026"
+heroImage: "/images/illustrations/home-assistant-raspberry-pi-5-installation.webp"
+faqSchema:
+  - question: "homeassistant.local fehlt?"
+    answer: "IP des Pi im Router prüfen."
+  - question: "Langer Erststart?"
+    answer: "10–20 Minuten sind normal."
+  - question: "Zigbee danach?"
+    answer: "USB-Port mit ausreichender Leistung."
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p><strong>Home Assistant OS</strong> für Pi 5 flashen, booten, Onboarding, dann Zigbee oder ESPHome.</p>
+</div><div class="ans-i"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="Raspberry Pi 5 Home Assistant" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Die wichtigsten Punkte</h2>
+<ul>
+<li>USB-SSD oder <strong>A2</strong>-Karte empfohlen</li>
+<li>Handy im gleichen WLAN zum Pairing</li>
+<li>Backup vor großen Änderungen</li>
+</ul>
+</section>
 
 **Home Assistant auf dem Raspberry Pi 5** einzurichten ist 2026 mit dem **Raspberry Pi Imager** und optionalem **NVMe-Boot** gut machbar. Diese Anleitung führt von der Hardware bis zur ersten Automatisierung — **ohne feste Preisangaben** (beim Händler prüfen).
 
@@ -145,26 +169,8 @@ Kein ungeschütztes Port-Forwarding auf Port 8123.
 
 Erste WLAN-Geräte ohne Tüfteln: die [Shelly Plug S Gen3 (EU/Schuko)](https://www.shelly.com/de/products/shelly-plug-s-gen3).
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Pi 5 nur für HA bleibt transportabel — gut zum Testen vor einer Green-Box.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">homeassistant.local fehlt?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>IP des Pi im Router prüfen.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Langer Erststart?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>10–20 Minuten sind normal.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee danach?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>USB-Port mit ausreichender Leistung.</p></div></details></div></section>
 
-### Reicht eine microSD-Karte, oder braucht man NVMe?
-
-Eine gute microSD reicht zum Start. NVMe ist schneller und haltbarer, sobald das System dauerhaft läuft und viele Integrationen dazukommen. Der Pi 5 braucht dafür den passenden Adapter.
-
-### Welche Stromversorgung?
-
-Die offizielle 27-W-USB-C-Versorgung, oder ein hochwertiges Netzteil, das wirklich 5 V und 5 A liefert. Eine ältere Pi-4-Versorgung startet die Karte oft, wird aber knapp, sobald USB-Geräte Strom ziehen.
-
-### Wann den Zigbee-Stick anschließen?
-
-Erst wenn Home Assistant OS läuft und das Onboarding fertig ist. Dann ZHA oder Zigbee2MQTT einrichten und den Stick an einen kurzen USB-Verlängerungskabel setzen, nicht direkt hinter dem Gehäuse.
-
-### Braucht man HACS sofort?
-
-Nein. Installieren Sie HACS, wenn eine Integration oder eine Karte fehlt, die nicht im Kern steckt. Vorher ein Backup machen, und nur bekannte Repositories nutzen.
-
-### Wie greift man sicher von unterwegs zu?
-
-Nicht die Instanz einfach ins offene Internet legen. Nutzen Sie einen sicheren Fernzugriff (VPN oder die offizielle Cloud, wenn Sie sie akzeptieren) und halten Sie Backups bereit.
-
-[Alle Smart-Home-Ratgeber](/de/smart-home/)

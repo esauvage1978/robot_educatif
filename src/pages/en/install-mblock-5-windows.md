@@ -1,9 +1,33 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "How to install mBlock 5 on Windows 10 and 11 (step by step)"
-description: "Download and install mBlock 5, Makeblock’s free block-coding app, on Windows 10 or 11: official download, SmartScreen and UAC prompts, and quick fixes."
+title: "How to install mBlock 5 on Windows 10 and 11 (step by step) (tutorial)"
+description: "Install free mBlock 5 on Windows 10/11: official Makeblock download, UAC, SmartScreen and CH340 driver for mBot USB."
 updated: "3 December 2026"
+heroImage: "/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp"
+faqSchema:
+  - question: "SmartScreen blocks the installer?"
+    answer: "Click More info then Run anyway when the file is from mblock.cc."
+  - question: "No COM port after plugging in?"
+    answer: "Install the CH340 driver and use a data USB cable."
+  - question: "No admin rights?"
+    answer: "Use <a href=\"/en/mblock-online-no-install/\">mBlock online</a> in Chrome."
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Download from <strong>mblock.cc</strong>, accept UAC, install the CH340 driver, then open mBlock and add your robot device.</p>
+</div><div class="ans-i"><img src="/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp" alt="mBlock 5 on Windows" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Key points to remember</h2>
+<ul>
+<li>Official <strong>mblock.cc</strong> download only</li>
+<li>Administrator account for the ~380 MB installer</li>
+<li><strong>CH340</strong> driver after first USB plug-in</li>
+</ul>
+</section>
 
 **mBlock 5 is free** to download from the official site, [mblock.cc](https://www.mblock.cc/en-us/download/). It is [Makeblock](/en/makeblock-brand/)'s Scratch-based app for coding robots such as the **mBot** and **mBot2**, and it can also switch to Python. This guide takes you through installing it on Windows 10 or 11.
 
@@ -93,18 +117,8 @@ No account is required to code offline; signing in only adds cloud saving.
 </table>
 </div>
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>After setup, add the mBot device before the first upload — otherwise you only see generic Scratch blocks.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">SmartScreen blocks the installer?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Click More info then Run anyway when the file is from mblock.cc.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">No COM port after plugging in?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Install the CH340 driver and use a data USB cable.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">No admin rights?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Use <a href="/en/mblock-online-no-install/">mBlock online</a> in Chrome.</p></div></details></div></section>
 
-**Is mBlock 5 free?** Yes, the app and the browser version are free from Makeblock.
-
-**Which Windows versions are supported?** Windows 10 and Windows 11, 64-bit, according to the official download page. Older versions are not covered by this guide.
-
-**Do I need an account to use mBlock 5?** No. You can code and upload programs offline without signing in; an account only adds cloud saving and sharing.
-
-**Why doesn't my mBot show up as a COM port?** The CH340 USB driver is missing or the cable only charges. Reinstall the driver from the installer window or the official Makeblock page, then try another USB port and cable.
-
-**Does it work on a Mac or a Chromebook?** There is a macOS version on the same download page; on a Chromebook, use the browser version.
-
-**Which robot should I buy to go with it?** See our [guide to programmable robots for kids](/en/best-programmable-robot-for-kids/).
-
-**Next steps:** build [your first mBot program](/en/first-mbot-program/), and if the wireless link fails, see [mBlock Bluetooth troubleshooting](/en/mblock-bluetooth-troubleshooting/).

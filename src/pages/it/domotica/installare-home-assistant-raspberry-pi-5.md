@@ -1,9 +1,33 @@
 ---
 layout: ../../../layouts/ItPost.astro
-title: "Installare Home Assistant su Raspberry Pi 5: guida completa 2026"
-description: "Passo passo: Home Assistant OS su Raspberry Pi 5, boot NVMe, rete, HACS, backup, chiavetta Zigbee, accesso remoto sicuro. Aggiornato ottobre 2026, contesto Italia."
+title: "Installare Home Assistant su Raspberry Pi 5: guida completa 2026 (tutorial)"
+description: "Installare Home Assistant OS su Raspberry Pi 5: immagine ufficiale, SD o SSD, primo avvio e accesso homeassistant.local."
 updated: "24 ottobre 2026"
+heroImage: "/images/illustrations/home-assistant-raspberry-pi-5-installation.webp"
+faqSchema:
+  - question: "homeassistant.local non risponde?"
+    answer: "Provate l’IP del Pi dal router."
+  - question: "Primo boot lungo?"
+    answer: "10–20 minuti la prima volta sono normali."
+  - question: "Zigbee dopo?"
+    answer: "Porta USB alimentata per la chiavetta."
 ---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p>Flash <strong>Home Assistant OS</strong> per Pi 5, avvio, onboarding, poi Zigbee o ESPHome.</p>
+</div><div class="ans-i"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="Raspberry Pi 5 Home Assistant" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Punti chiave</h2>
+<ul>
+<li>SSD USB o scheda <strong>A2</strong> consigliata</li>
+<li>Telefono sulla stessa LAN per l’abbinamento</li>
+<li>Backup prima di modifiche importanti</li>
+</ul>
+</section>
 
 **Home Assistant su Raspberry Pi 5** nel 2026 è semplice con **Raspberry Pi Imager** e boot su SSD NVMe. Da hardware al primo sensore Zigbee: rete, backup, HACS e accesso remoto. In Italia usate alimentazione **27 W ufficiale**, cavo Ethernet al router (Wi-Fi sconsigliato con Zigbee 2,4 GHz) e fuseau **Europe/Rome**.
 
@@ -128,20 +152,9 @@ Backup elettrico: [UPS e stazione](/it/domotica/backup-elettrico-home-assistant/
 *Affiliazione Amazon.it tag roboteducat0f-21.*
 
 [Tutte le guide](/it/domotica/)
-## FAQ
 
-### Come scaricare Home Assistant OS per Raspberry Pi 5?
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Un Pi 5 dedicato ad HA resta portatile — ottimo per test prima di una Green.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">homeassistant.local non risponde?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Provate l’IP del Pi dal router.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Primo boot lungo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>10–20 minuti la prima volta sono normali.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee dopo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Porta USB alimentata per la chiavetta.</p></div></details></div></section>
 
-Con **Raspberry Pi Imager**: scegliete Raspberry Pi 5, poi *Other specific-purpose OS → Home Assistants and home automation → Home Assistant*, e scrivete l'immagine sulla scheda microSD o sull'SSD NVMe. Il passo 1 della guida descrive la procedura.
-
-### Meglio microSD o SSD NVMe per Home Assistant su Raspberry Pi 5?
-
-Funzionano entrambi. La microSD è la soluzione più semplice per iniziare. L'avvio diretto da SSD NVMe è più rapido ed evita l'usura di una scheda SD, che dopo mesi di scritture può corrompersi (vedi la tabella Troubleshooting).
-
-### homeassistant.local non si apre, cosa fare?
-
-Provate l'indirizzo IP del Raspberry Pi, visibile nell'interfaccia del router. Controllate anche che il Pi e il computer siano sulla stessa rete e che il cavo Ethernet sia collegato.
-
-### Il dongle Zigbee non viene rilevato da ZHA, perché?
-
-Provate un'altra porta USB, cambiate cavo e riavviate il Pi. Poi verificate in *Impostazioni → Sistema → Hardware* che compaia la porta seriale del dongle.

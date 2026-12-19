@@ -1,8 +1,16 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "mBlock online free: open ide.mblock.cc (no install, browser)"
-description: "Direct access to ide.mblock.cc: program Scratch blocks and Python in Chrome or Edge, free with no download. Official link, USB mBot connection, save .mblock locally."
+title: "mBlock online free: open ide.mblock.cc (no install, browser) (tutorial)"
+description: "mBlock online at ide.mblock.cc: Scratch and Python in Chrome with no install, mBot USB link and local .mblock save."
 updated: "4 December 2026"
+heroImage: "/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp"
+faqSchema:
+  - question: "Wrong language?"
+    answer: "Use the globe icon to switch language."
+  - question: "Robot without USB?"
+    answer: "Blocks show offline; upload needs USB/mLink."
+  - question: "Firefox enough?"
+    answer: "No for WebSerial — use Chrome."
 ---
 
 Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. Check today’s price on the shop page — we do not invent prices.
@@ -17,6 +25,24 @@ Some links on this page are affiliate links. If you buy through them, we may ear
   <li><strong>Prefer the full offline app?</strong> See <a href="/en/download-mblock-5-free/">Download mBlock 5 free (Windows / Mac)</a>.</li>
 </ul>
 </div>
+
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>Open <strong>ide.mblock.cc</strong> in Chrome or Edge, pick your robot, plug USB to upload; save projects as .mblock locally.</p>
+</div><div class="ans-i"><img src="/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp" alt="mBlock online" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Key points to remember</h2>
+<ul>
+<li>Chrome or Edge for Makeblock hardware</li>
+<li>File → Save to your computer for .mblock backups</li>
+<li>Desktop app if you often work offline</li>
+</ul>
+</section>
 
 **mBlock online** (free at **[ide.mblock.cc](https://ide.mblock.cc/)**) lets you program with **Scratch 3–style blocks** and **Python** (on supported devices) **directly in the browser**, without installing the full ~1 GB desktop software. It is ideal on a **Chromebook**, on a **school PC without administrator rights**, or when you need a workshop to start in under 30 seconds.
 
@@ -94,28 +120,6 @@ Makeblock’s educational robots can be programmed from `ide.mblock.cc`. Check t
 - **[Makeblock mBot2 CyberPi (ages ~10–14)](https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20)** — colour screen, Wi‑Fi, rechargeable battery · blocks & Python
 - **[Makeblock Codey Rocky (ages ~6–12)](https://www.amazon.com/dp/B07CGH8NZ7?tag=roboteducatif-20)** — ready to play, expressive LED matrix · Scratch & Python
 
-## FAQ
-
-### How do I open mBlock online for free?
-
-Open **https://ide.mblock.cc** in Chrome or Edge, then click the **globe** icon at the top left and choose your language.
-
-### Can I program a real mBot with mBlock online?
-
-Yes: connect the mBot over USB, click **Connect** at the bottom left of `ide.mblock.cc`, and use the **mLink** bridge (or the Chromebook extension) to upload your code.
-
-### How do I save a project without an account?
-
-Use **File → Save to your computer** to download your `.mblock` file locally.
-
-### When should I prefer the PC/Mac download?
-
-Whenever you work offline or need to update the mBot’s USB firmware: follow [Download mBlock 5 free](/en/download-mblock-5-free/).
-
-### Will Firefox or Safari work with a real mBot?
-
-Not for every Makeblock hardware feature. Copy `https://ide.mblock.cc/` into **Google Chrome** or **Microsoft Edge**, the browsers fully supported for USB and Bluetooth.
-
 
 ## Classroom tips for ide.mblock.cc
 
@@ -178,3 +182,9 @@ This workflow avoids installing the ~1 GB desktop app on managed devices.
 Once Live mode works, try a one-block test: set both RGB LEDs to red for one second. Then open [First steps in mBlock 5](/en/first-steps-mblock-5/) or [Install mBot blocks](/en/install-mbot-blocks/) if extensions are missing. For Bluetooth-only setups, read [Bluetooth troubleshooting](/en/mblock-bluetooth-troubleshooting/) before changing Windows pairing settings.
 
 *Author: Emmanuel Sauvage.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Bookmark ide.mblock.cc on locked school PCs — fastest path without admin rights.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wrong language?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Use the globe icon to switch language.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Robot without USB?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Blocks show offline; upload needs USB/mLink.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Firefox enough?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No for WebSerial — use Chrome.</p></div></details></div></section>
+
