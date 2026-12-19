@@ -19,7 +19,7 @@ import { resolveDomotiqueToolOgImage } from '../lib/toolPageOgImage.mjs';
 interface Props {
 	title: string;
 	description: string;
-	lang: 'fr' | 'en' | 'de' | 'it' | 'es';
+	lang: 'fr' | 'en' | 'uk' | 'ca' | 'de' | 'it' | 'es' | 'nl';
 	pubDate: Date;
 	updatedDate?: Date;
 	articlePath: string;
@@ -52,17 +52,23 @@ const {
 } = Astro.props;
 const toolOgImage = imageProp ?? resolveDomotiqueToolOgImage(articlePath);
 const articleSlug = articlePath.replace(/^\/(fr\/)?/, '').replace(/\/$/, '');
-const formLang = lang === 'fr' ? 'fr' : lang;
+const formLang = lang === 'uk' || lang === 'ca' ? 'en' : lang;
 const hubPath =
 	lang === 'fr'
 		? '/domotique/'
 		: lang === 'en'
 			? '/en/smart-home/'
-			: lang === 'de'
-				? '/de/smart-home/'
-				: lang === 'it'
-					? '/it/domotica/'
-					: '/es/domotica/';
+			: lang === 'uk'
+				? '/uk/smart-home/'
+				: lang === 'ca'
+					? '/ca/smart-home/'
+					: lang === 'de'
+						? '/de/smart-home/'
+						: lang === 'it'
+							? '/it/domotica/'
+							: lang === 'nl'
+								? '/nl/domotica/'
+								: '/es/domotica/';
 
 const breadcrumbJsonLd =
 	breadcrumbItems ??
