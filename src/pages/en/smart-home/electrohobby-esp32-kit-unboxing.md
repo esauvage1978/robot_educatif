@@ -2,7 +2,7 @@
 layout: ../../../layouts/EnPost.astro
 title: "ElectroHobby.es kit unboxing: 2 ESP32 DevKit boards, ESP32-C3 Super Mini and sensors (gifted)"
 description: "Unboxing of the kit gifted by ElectroHobby.es: 2 ESP32 DevKit WROOM-32 USB-C boards, an ESP32-C3 Super Mini, relays, sensors and jumper wires, plus the ESP32 projects planned on this site."
-updated: "20 November 2026"
+updated: "19 December 2026"
 faqSchema:
   - question: "How many ESP32 boards?"
     answer: "Two WROOM USB-C plus one C3 Super Mini in our parcel."
@@ -17,7 +17,7 @@ faqSchema:
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
-<p>The ElectroHobby ESP32 parcel bundles two USB-C WROOM DevKits, a C3 Super Mini, relays, sensors and Dupont leads — a solid start for ESPHome, sent by the shop for this unboxing.</p>
+<p>The ElectroHobby ESP32 parcel bundles two USB-C WROOM DevKits, a **C3 Super Mini**, relays, DHT/BME breakouts and Dupont leads — enough for our [ESPHome temperature](/en/smart-home/esp32-esphome-temperature-sensor/) and [GPIO wiring](/en/smart-home/esp32-wiring-gpio-basics/) tutorials (kit gifted by the shop).</p>
 </div><div class="ans-i"><img src="/images/domotique/electrohobby-unboxing/14-colis-ouvert-cartes-electrohobby.webp" alt="ESP32 kit" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 

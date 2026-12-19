@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "Arduino C lesson 2: types, variables and constants (tutorial)"
 description: "Arduino C types and variables: int, float, bool, const and scope — lesson 2 to structure mBot or sensor sketches cleanly."
-updated: "4 November 2026"
+updated: "19 December 2026"
 heroImage: "/images/illustrations/c-arduino-types-variables.webp"
 faqSchema:
   - question: "Variable out of scope?"
@@ -29,9 +29,9 @@ faqSchema:
 </ul>
 </section>
 
-> **Quick answer (November 2026)** — Use **`int`** for counters and motor speeds (whole numbers), **`unsigned long`** for anything from **`millis()`** (milliseconds since the board booted), **`float`** only when you need decimals, and **`bool`** for on/off states. If a robot drives backward, you often fix it with a **negative speed**—that is a sign issue, not a new type.
+This lesson is part of the [Arduino C hub](/en/arduino-c/) (lesson 2 of 5). **Prerequisite:** [Lesson 1 — sketch structure and Serial](/en/arduino-c-sketch-structure-serial/). Parents and teachers: pair it with [programmable robots for kids](/en/best-programmable-robot-for-kids/) once block coding is comfortable.
 
-This lesson is part of our [Arduino C course hub](/en/arduino/) (lesson 2 of 14). **Prerequisite:** [Lesson 1 — sketch structure and Serial](/en/arduino-c-sketch-structure-serial/). Parents and teachers: pair it with [programmable robots for kids](/en/best-programmable-robot-for-kids/) once block coding is comfortable.
+Use **`int`** for counters and motor speeds, **`unsigned long`** for **`millis()`** timestamps, **`float`** when you need decimals, and **`bool`** for on/off flags. A robot driving backward is usually a **sign** on the speed value, not a missing type.
 
 ![Arduino Starter Kit product photo](/images/products/arduino-starter-kit.webp)
 

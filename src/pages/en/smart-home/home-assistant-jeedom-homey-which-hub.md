@@ -23,7 +23,7 @@ faqSchema:
 <figure class="gt-answer__media"><img src="/images/models/home-assistant-green.webp" alt="Home Assistant Green hub for local smart home control" width="960" height="540" /></figure>
 </section>
 
-*Also available in [French](/domotique/home-assistant-jeedom-homey-quel-systeme-choisir/).*
+*French edition: [Home Assistant, Jeedom ou Homey](/domotique/home-assistant-jeedom-homey-quel-systeme-choisir/). Hub shootout: [Home Assistant Green vs Homey Pro](/en/smart-home/home-assistant-vs-homey-pro/).*
 
 A connected home needs a **brain**—software or a box that reads sensors and runs automations. That choice fixes protocols, offline behaviour and day-to-day effort. Options below follow official docs ([Home Assistant](https://www.home-assistant.io/installation/), [Jeedom](https://doc.jeedom.com/), [Homey Pro](https://homey.app/homey-pro/)).
 

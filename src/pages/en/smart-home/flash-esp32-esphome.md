@@ -12,9 +12,7 @@ faqSchema:
   - question: "Why will it not join Wi-Fi?"
     answer: "ESP32 needs 2.4 GHz Wi-Fi; check SSID and password in secrets.yaml."
 ---
-**Flashing** an ESP32 board means writing its program into its memory for the first time. This first write must go through a USB cable, because a brand-new board knows neither your Wi-Fi network nor ESPHome, the software that prepares that program from a configuration file called YAML (a plain text that describes what the board must do). After that, every update goes over the network without a cable, which is called an [OTA update](/en/smart-home/esphome-ota-updates/). This tutorial walks you step by step through that first flash with an ESP32-C6 DevKitC-1, a small electronic board with Wi-Fi, from a Windows, macOS or Linux computer.
-
-**Expected result:** the board boots with your configuration, joins your 2.4 GHz Wi-Fi and shows up in Home Assistant. **Time:** 15 to 30 minutes. **Difficulty:** beginner.
+**First flash = USB only.** A new ESP32 has no Wi-Fi credentials yet; you push ESPHome firmware from **ESPHome Web** (Chrome/Edge) over a **data** USB cable. Later updates are [OTA](/en/smart-home/esphome-ota-updates/) over Wi-Fi. This walkthrough uses the **ESP32-C6-DevKitC-1** — budget **15–30 minutes**, beginner difficulty. Board: <a href="/go/az-us-26890b07eb/" rel="sponsored nofollow">Amazon.com</a>.
 
 ![Espressif ESP32-C6-DevKitC-1 board: ESP32-C6-WROOM-1 module, UART and USB ports, BOOT and RESET buttons](/images/products/esp32-c6-devkitc.webp)
 

@@ -3,7 +3,7 @@ layout: ../../layouts/EnPost.astro
 title: "Eilik: a desktop companion, not a coding kit"
 description: "What an Eilik-type desktop robot is for in a workshop: touch, reactions and short sessions. It does not replace a programmable robot."
 heroImage: "/images/illustrations/robot-educatif-eilik-compagnon.webp"
-updated: "12 November 2026"
+updated: "19 December 2026"
 ---
 
 <section class="gt-answer">
@@ -14,9 +14,9 @@ updated: "12 November 2026"
 <figure class="gt-answer__media"><img src="/images/illustrations/robot-educatif-eilik-compagnon.webp" alt="" width="1200" height="800" loading="lazy" decoding="async" /></figure>
 </section>
 
-**Eilik** belongs with the small desktop companions: it reacts to touch, shows animations on a small screen and offers short games or “mood” behaviours. This page says what that is for. It is not a robotics kit and it is not a programming course.
+**Eilik** belongs with small **desktop companions**: touch sensors, face animations on a built-in screen, and scripted “mood” reactions out of the box. There is **no student-facing SDK** like mBlock or Scratch on the device — workshops use it to name inputs/outputs before opening an IDE.
 
-This page has no product photo and no shop price. The price is read on the listing of the exact model, on the day you look.
+Typical specs on companion-class devices: mains USB power, a few hours of continuous play per session, and firmware updates through a phone app. Confirm the exact model on the seller listing; we do not keep a live price file here.
 
 ## What it is useful for
 
@@ -52,7 +52,7 @@ Open programming, an obstacle course designed by the pupils, or a term of sensor
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
-<p>See the guides linked above for your next step.</p>
+<p>Use Eilik as a **15-minute conversation starter**, then move the class to something programmable — [mBot vs Codey Rocky](/en/mbot-vs-codey-rocky/) or [first steps in mBlock](/en/first-steps-mblock-5/).</p>
 </section>
 
 <section class="gt-faq">

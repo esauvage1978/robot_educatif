@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "Connect Four in Python, chapter 6: the full game"
 description: "A terminal Connect Four you can play as two humans or against an opponent that picks a random legal column."
-updated: "11 November 2026"
+updated: "19 December 2026"
 faqSchema:
   - question: "Strong AI?"
     answer: "No — random column only; minimax is extra credit."
@@ -240,5 +240,4 @@ if __name__ == "__main__":
 [All six chapters](/en/connect-four-python/). [Chapter 5 — a draw](/en/connect-four-python-5-draw/).
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Play mode 2 until you win once — that validates the whole Connect Four series.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Strong AI?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — random column only; minimax is extra credit.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">French prompts?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Yes in the downloadable file.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Need chapters 1–5?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Recommended to understand; ch. 6 bundles functions.</p></div></details></div></section>
-<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
 

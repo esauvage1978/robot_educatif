@@ -35,7 +35,7 @@ Our smart home guides, rewritten for **UK and US homes**: we flag where plugs (T
 - [Compatibility matrix](/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/) — protocol × hub × device
 - [Spare parts & sensors: official vs budget](/en/smart-home/spare-parts-sensors-compatible-budget/) — Pi 5 PSU, Zigbee dongles, DS18B20, mBot cables
 
-Below are all **26 guides** in this section, grouped by topic. Specifications come from manufacturers' official pages and are dated. Prices change often, so check the current price at the retailer.
+Guides below are grouped by topic (hub install, Zigbee, ESP32, vacuums, Heatzy, comparisons). Specs cite manufacturer pages; confirm **Amazon.com** SKUs and prices via `/go/` links the day you order.
 
 ## Getting your bearings
 

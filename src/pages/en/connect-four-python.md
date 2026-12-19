@@ -3,6 +3,7 @@ layout: ../../layouts/EnPost.astro
 title: "Connect Four in Python: a six-chapter terminal game"
 description: "Build Connect Four in the terminal: six Python chapters from a 6×7 grid and gravity to wins, draws and a full game with a random opponent — no Pygame."
 updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 heroImage: "/images/illustrations/python-puissance-4-6-jeu-complet.webp"
 faqSchema:
   - question: "Do I need Pygame for this Connect Four series?"

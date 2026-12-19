@@ -32,12 +32,12 @@ faqSchema:
 </ul>
 </section>
 
-<p><em>Updated
+<p><em>Updated 11 November 2026.</em></p>
+
 <div class="cmp-offers" style="margin:1.25rem 0">
-<article class="cmp-c"><div class="price">around $45 · relevé Nov. 2026</div><h3>ELEGOO Penguin Bot</h3><a href="/go/az-us-01ce197c3b/" rel="sponsored nofollow noopener">Amazon.com</a></article>
+<article class="cmp-c"><div class="price">around $45 · Nov. 2026 snapshot</div><h3>ELEGOO Penguin Bot</h3><a href="/go/az-us-01ce197c3b/" rel="sponsored nofollow noopener">Amazon.com</a></article>
 <article class="cmp-c"><div class="price">around $75</div><h3>Makeblock mBot</h3><a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener">Amazon.com</a></article>
 </div>
- 11 November 2026.</em></p>
 
 <p>French twin: <a hreflang="fr" href="/robot-moins-de-50-euros/">robot moins de 50 euros (FR)</a>.</p>
 

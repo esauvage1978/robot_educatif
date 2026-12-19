@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "Learn Arduino C — beginner robotics course hub"
 description: "Learn Arduino C step by step: setup and loop, types, conditions, loops and functions. Free course with exercises for educational robotics."
-updated: "31 October 2026"
+updated: "19 December 2026"
 faqSchema:
   - question: "What is Arduino C?"
     answer: "Arduino C means the simplified C/C++ used to program an Arduino board. Every program (sketch) has setup() once, then loop() forever."
@@ -15,16 +15,17 @@ heroImage: "/images/lot2/arduino-uno-perspective.webp"
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
-<p><strong>Learn Arduino C — beginner robotics course hub</strong> — Learn Arduino C step by step: setup and loop, types, conditions, loops and functions. Free course with exercises for educational robotics.</p>
+<p>Arduino C is everyday <strong>C/C++</strong> on a microcontroller: every sketch has <strong><code>setup()</code></strong> once, then <strong><code>loop()</code></strong> forever. This free hub links <strong>five lessons</strong> — structure, types, sensors, timing, functions — each with code and exercises before you mount a chassis.</p>
 </div><div class="ans-i"><img src="/images/lot2/arduino-uno-perspective.webp" alt="Learn Arduino C — beginner robotics course hub" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Things to check before you continue</h2>
+<h2 id="gt-points-title" class="gt-h2">Before lesson 1</h2>
 <ul>
-<li>Read the prerequisites for this lesson</li>
-<li>Try a minimal version before the full project</li>
-<li>Keep a backup copy of your files</li>
+<li><strong>USB data cable</strong> — not charge-only — plus an UNO-class board or kit from the <a href="/en/arduino-robot-kit-for-kids/">robot kit guide</a></li>
+<li><strong>Arduino IDE 2.x</strong> with the correct board and COM port selected</li>
+<li><strong>Serial Monitor</strong> baud rate must match <code>Serial.begin(...)</code> in every lesson</li>
+<li>Finish lessons <strong>in order</strong>; lesson 3 assumes you already read buttons in lesson 2</li>
 </ul>
 </section>
 
@@ -54,7 +55,7 @@ Some links on this page are affiliate links. If you buy through them, we may ear
     { "@type": "ListItem", "position": 1, "name": "Sketch structure, setup/loop, Serial", "url": "https://robot-educatif.info/en/arduino-c-sketch-structure-serial/" },
     { "@type": "ListItem", "position": 2, "name": "Types and variables", "url": "https://robot-educatif.info/en/arduino-c-types-variables/" },
     { "@type": "ListItem", "position": 3, "name": "Conditions, sensors and actuators", "url": "https://robot-educatif.info/en/arduino-c-conditions-sensors/" },
-    { "@type": "ListItem", "position": 4, "name": "Loops and timing", "url": "https://robot-educatif.info/c-arduino-boucles-timing/" },
+    { "@type": "ListItem", "position": 4, "name": "Loops and timing", "url": "https://robot-educatif.info/en/arduino-c-loops-and-timing/" },
     { "@type": "ListItem", "position": 5, "name": "Functions, modularity, good practices", "url": "https://robot-educatif.info/en/arduino-c-functions-best-practices/" }
   ]
 }
@@ -67,8 +68,6 @@ Some links on this page are affiliate links. If you buy through them, we may ear
 > **In one sentence.** The so-called “Arduino language” is **C/C++** simplified for microcontroller boards: every program (a **sketch**, `.ino` file) contains **`setup()`** (runs once for preparation) and **`loop()`** (repeats forever). The official editor compiles with **avr-gcc** (the compiler bundled in the Arduino IDE) and uploads the program over USB. First lesson: [sketch structure](/en/arduino-c-sketch-structure-serial/).
 
 You want to learn Arduino so you can blink an LED, read a sensor or drive a small robot, but many tutorials jump ahead too fast. This free course walks you lesson by lesson: sketch structure, variable types, conditions, loops, then functions. Each page has code to type, exercises and the mistakes beginners hit most often.
-
-Prefer **Amazon.com** first, then **Amazon.com**: Amazon.com learning resources · Amazon.com (affiliate).
 
 ## Standard C vs Arduino language — what is the difference?
 
@@ -122,10 +121,10 @@ Follow the track in order: each lesson builds on the previous one.
 | 1 | [Sketch structure, setup/loop, Serial](/en/arduino-c-sketch-structure-serial/) | How a sketch runs, Serial Monitor, first habits |
 | 2 | [Types and variables](/en/arduino-c-types-variables/) | `int`, `float`, `bool`, `const`, scope |
 | 3 | [Conditions, sensors and actuators](/en/arduino-c-conditions-sensors/) | `if`/`else`, thresholds, `digitalRead` / `analogRead` |
-| 4 | [Loops and timing](/c-arduino-boucles-timing/) | `for`/`while`, `delay` vs `millis()` |
+| 4 | [Loops and timing](/en/arduino-c-loops-and-timing/) | `for`/`while`, `delay` vs `millis()` |
 | 5 | [Functions, modularity, good practices](/en/arduino-c-functions-best-practices/) | DRY (Don’t Repeat Yourself), parameters, reusable helpers |
 
-Related hardware guide: [Arduino robot kit for kids](/en/arduino-robot-kit-for-kids/). After Arduino, ESP32 and Home Assistant: [smart home getting started](/en/smart-home/getting-started/). All programming tracks on this site: [Programming hub](/programmation/).
+Related hardware guide: [Arduino robot kit for kids](/en/arduino-robot-kit-for-kids/). After motors work, optional smart-home path: [ESP32 + ESPHome on Homey Pro](/en/esp32-esphome-homey-pro-getting-started/). All tracks on this site: [Learn to code hub](/en/learn-to-code/).
 
 ## Why learn Arduino C for robotics?
 
@@ -168,11 +167,11 @@ No. Useful basics (types, conditions, loops, functions) are introduced along the
 
 *Author: Emmanuel Sauvage.*
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Follow the steps in order, test each change, then use the links below to continue without skipping prerequisites.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Blink the onboard LED, then run lessons 1–5 in order.</strong> Do not skip Serial — it is how you debug every sensor exercise. mBlock graduates should compare generated C to lesson 3 before bolting on a full chassis.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list">
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Who is this tutorial for?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Beginners and improvers working through Learn Arduino C — beginner robotics course hub step by step on Robot Éducatif.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Install everything at once?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — validate each step before moving on.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where to get help?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Read the linked lessons below or use the question form at the end of the article.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Arduino C or Python first?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Python on a laptop if the goal is games and data. Arduino C when a microcontroller kit is already on the desk.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">One lesson per week?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Reasonable for homework. Finish every exercise in a lesson before opening the next — especially Serial habits in lesson 1.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where to get hardware?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><a href="/en/arduino-robot-kit-for-kids/">Arduino robot kit guide</a> — pick once, then reuse the board across all five lessons.</p></div></details>
 </div></section>
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
 <h2 id="gt-readalso-boost" class="visually-hidden">Frequently asked questions</h2>

@@ -2,8 +2,8 @@
 layout: ../../layouts/EnPost.astro
 title: "Install mBot blocks in mBlock 5 (real screenshots) (tutorial)"
 description: "Show orange mBot blocks in mBlock 5: add mBot or mBot2 device, real screenshots and fixes without USB cable."
-updated: "31 October 2026"
-schemaUpdated: "2026-10-31"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 heroImage: "/images/blog/installer-blocs-mbot/etape-02-bibliotheque.webp"
 faqSchema:
   - question: "Only Scratch blocks?"
@@ -30,9 +30,7 @@ faqSchema:
 </ul>
 </section>
 
-Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. **Amazon.com** is the default shop below; **Amazon.com** links are for US buyers. Check today’s listing — we do not invent local prices.
-
-> **Direct answer (October 2026)** — In **mBlock 5** (Makeblock’s **Scratch**-like block editor), open **Devices** → **Add (+)** → choose **mBot** (classic **mCore** kit) or **mBot2** (**CyberPi** board) → **OK**. The palette then shows **orange** robot blocks (motors, sensors, LEDs, buzzer). Without this step, only standard on-screen Scratch blocks appear. Install the app first: [Install mBlock 5 on Windows](/en/install-mblock-5-windows/) or [Download mBlock 5 free](/en/download-mblock-5-free/). Next: [First steps in mBlock 5](/en/first-steps-mblock-5/) and [First mBot program](/en/first-mbot-program/).
+Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. Check today’s listing on the retailer page — we do not invent local prices.
 
 <figure class="article-figure">
   <img src="/capture/mblock_add_mbot.webp" alt="Screenshot: mBlock 5 device library with the mBot tile in the Makeblock grid." width="960" height="540" loading="eager" decoding="async" />
@@ -130,22 +128,21 @@ After confirmation, **mBot** appears under **Devices**. Click it so it stays the
 **Extensions** (optional sensors): use **Extension** or **+ Extension** at the bottom of the palette — see [Makeblock support](https://support.makeblock.com) for your part number.
 
 
-## Indicative prices (October 2026)
+## Where to check the price
 
-| Product | Where to check |
+| Kit | Listing |
 | --- | --- |
-| [Makeblock mBot](https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20) | Amazon.com (affiliate) |
-| [Makeblock mBot](https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20) | Amazon.com (affiliate) |
+| Classic **mBot** (mCore) | <a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener">mBot on Amazon.com</a> |
 
-Verify model (mBot vs mBot2) on the product page before ordering.
+Verify **mBot vs mBot2** on the product page before ordering — the wrong tile in mBlock is the most common setup bug.
 
 ---
 
 **Next step:** [First mBot program](/en/first-mbot-program/) — upload, board button and a short beep.
 
-*Reviewed 31 October 2026 — Emmanuel Sauvage.*
+*Reviewed 19 December 2026 — Emmanuel Sauvage.*
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Match the desk hardware (mBot vs mBot2) before class — wrong palette wastes the first 10 minutes.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Devices → Add → mBot → OK</strong> takes two minutes and unlocks every class tutorial on this site. Match the physical kit (mCore vs CyberPi) before pupils sit down — wrong palette costs the whole first period.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Only Scratch blocks?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Repeat Devices → Add → mBot → OK.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">No mBot in the list?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Update mBlock from mblock.cc.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Tablet?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Use the mBlock mobile app.</p></div></details></div></section>

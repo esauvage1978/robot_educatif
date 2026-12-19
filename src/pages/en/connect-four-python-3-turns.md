@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "Connect Four in Python, chapter 3: columns and turns"
 description: "Read a column from 1 to 7, reject a bad entry, and switch player only after a token really drops."
-updated: "11 November 2026"
+updated: "19 December 2026"
 heroImage: "/images/illustrations/python-puissance-4-3-coup-alternance.webp"
 faqSchema:
   - question: "Why not switch player when the column is full?"

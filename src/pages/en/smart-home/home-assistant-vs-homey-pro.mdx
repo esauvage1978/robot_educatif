@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/GuideMdxPage.astro
 title: "Home Assistant Green vs Homey Pro 2026"
-description: "Home Assistant Green vs Homey Pro 2026 — comparison guide on robot-educatif.info."
+description: "Home Assistant Green vs Homey Pro 2026: local control, setup time, Zigbee/Z-Wave radios and who each hub suits in a US home."
 pubDate: "2026-12-19"
 updatedDate: "2026-12-19"
 guide: home-assistant-vs-homey-pro-comparatif
@@ -14,19 +14,30 @@ minutesRead: 7
 import ArticleMascotTip from '../../../components/article/ArticleMascotTip.astro';
 
 <ArticleMascotTip variant="smart-home" lang="en" label="How we compared">
-We matched on-site product cards (ASINs and prices checked 4 Nov 2026), Makeblock and Sphero docs, workshop feedback and age guides on robot-educatif.info — without scoring models outside our catalogue.
+We matched Home Assistant Green (ASIN B0CXVKSG19) and Homey Pro 2026 (B0G1ZJHG9Y) against on-site price checks (Nov 2026), official HA and Athom docs, and our <a href="/en/smart-home/homey-pro-unboxing-setup/">Homey Pro unboxing</a> — without scoring gear we do not list.
 </ArticleMascotTip>
 
 <div class="tableau empile"><table>
-<thead><tr><th scope="col">Criterion</th><th scope="col">A</th><th scope="col">B</th></tr></thead>
+<thead><tr><th scope="col">Criterion</th><th scope="col">Home Assistant Green</th><th scope="col">Homey Pro 2026</th></tr></thead>
 <tbody>
-<tr><td data-label="Criterion"><span class="td-val"><strong>Price</strong></span></td><td data-label="A"><span class="td-val">See product cards above</span></td><td data-label="B"><span class="td-val">See product cards above</span></td></tr>
-<tr><td data-label="Criterion"><span class="td-val"><strong>Setup</strong></span></td><td data-label="A"><span class="td-val">Details in article</span></td><td data-label="B"><span class="td-val">Details in article</span></td></tr>
-<tr><td data-label="Criterion"><span class="td-val"><strong>Best for</strong></span></td><td data-label="A"><span class="td-val">See 30-second answer</span></td><td data-label="B"><span class="td-val">See 30-second answer</span></td></tr>
+<tr><td data-label="Criterion"><span class="td-val"><strong>Philosophy</strong></span></td><td data-label="HA"><span class="td-val">Open source, local-first</span></td><td data-label="Homey"><span class="td-val">All-in-one app + radios</span></td></tr>
+<tr><td data-label="Criterion"><span class="td-val"><strong>Amazon.com</strong></span></td><td data-label="HA"><span class="td-val"><a href="/go/az-us-7004ee669b/" rel="sponsored nofollow">B0CXVKSG19</a></span></td><td data-label="Homey"><span class="td-val"><a href="/go/az-us-4f078a2730/" rel="sponsored nofollow">B0G1ZJHG9Y</a></span></td></tr>
+<tr><td data-label="Criterion"><span class="td-val"><strong>Setup</strong></span></td><td data-label="HA"><span class="td-val">Integrations, UI or YAML</span></td><td data-label="Homey"><span class="td-val">Visual Advanced Flows</span></td></tr>
+<tr><td data-label="Criterion"><span class="td-val"><strong>Zigbee</strong></span></td><td data-label="HA"><span class="td-val">USB dongle common (e.g. <a href="/en/smart-home/best-zigbee-dongle-home-assistant/">SONOFF ZBDongle-E</a>)</span></td><td data-label="Homey"><span class="td-val">Built-in coordinator</span></td></tr>
+<tr><td data-label="Criterion"><span class="td-val"><strong>Z-Wave / 433 MHz IR</strong></span></td><td data-label="HA"><span class="td-val">Via USB stick or add-on</span></td><td data-label="Homey"><span class="td-val">Built in on Pro 2026</span></td></tr>
+<tr><td data-label="Criterion"><span class="td-val"><strong>Best for</strong></span></td><td data-label="HA"><span class="td-val">Tinkerers, mixed brands, long-term control</span></td><td data-label="Homey"><span class="td-val">Families who want fast setup in one app</span></td></tr>
 </tbody>
 </table></div>
 
+## Home Assistant Green
+
+HA OS ships on the Green box: plug Ethernet, finish onboarding, then add integrations for Wi-Fi bulbs, Matter devices or a **Zigbee USB coordinator**. You own backups, updates and automations — including when the internet drops. Compare hardware options in [Home Assistant Green vs Raspberry Pi 5](/en/smart-home/home-assistant-green-vs-raspberry-pi-5/) and follow [install Home Assistant on Pi 5](/en/smart-home/install-home-assistant-raspberry-pi-5/) if you prefer to assemble the board yourself.
+
+## Homey Pro 2026
+
+Athom’s Pro bundles **Zigbee, Z-Wave, 433 MHz and Bluetooth** so you rarely buy separate radios on day one. Pairing and **Advanced Flows** stay inside the Homey app — our hands-on path is in the [Homey Pro unboxing and setup](/en/smart-home/homey-pro-unboxing-setup/). For a wider hub picture (Jeedom, voice-only stacks), see [Home Assistant, Jeedom or Homey](/en/smart-home/home-assistant-jeedom-homey-which-hub/).
+
 <section class="gsc-intent-conclusion">
 <h2>Our conclusion</h2>
-<p>Read the 30-second answer and product cards above for the full verdict.</p>
+<p><strong>Green</strong> when you want maximum local control and do not mind learning Home Assistant. <strong>Homey Pro 2026</strong> when you want radios in one enclosure and automations running within an evening.</p>
 </section>
