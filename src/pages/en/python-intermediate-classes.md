@@ -8,11 +8,29 @@ faqSchema:
     answer: "Calling Point(3, 4) creates an empty instance, then runs __init__(self, 3, 4) to set attributes on self. __init__ is not a C++ constructor: it does not return the object. It configures the instance that was already allocated."
   - question: "Is self a reserved word?"
     answer: "No. It is the conventional name of the first parameter of an instance method, the instance the call is made on. Everyone uses self so the code stays readable. Without that first parameter, Python would not know which object to work on."
+heroImage: "/images/illustrations/python-environnement-developpement.webp"
 ---
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/programmation/python/">Intermediate Python track</a> · Lesson 4 — classes and OOP</nav>
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p><strong>Intermediate Python: classes and OOP</strong> — Python classes and OOP: __init__, self, methods, a soft underscore, and CapWords (PEP 8). Dataclasses come later. Twenty exercises with solutions.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-environnement-developpement.webp" alt="Intermediate Python: classes and OOP" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Things to check before you continue</h2>
+<ul>
+<li>Read the prerequisites for this lesson</li>
+<li>Try a minimal version before the full project</li>
+<li>Keep a backup copy of your files</li>
+</ul>
+</section>
 
 > **Direct answer (November 2026)** — A **class** describes a type of object; **`__init__`** initializes each instance; **methods** take **`self`** as their first argument so they can reach the attributes. Start with a simple class (`Point`, `Compteur`) before **dataclasses**.
 
@@ -382,3 +400,20 @@ class Carte:
 ## Amazon (affiliate)
 
 Object-oriented Python books: Check today's price on Amazon.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Follow the steps in order, test each change, then use the links below to continue without skipping prerequisites.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Who is this tutorial for?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Beginners and improvers working through Intermediate Python: classes and OOP step by step on Robot Éducatif.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Install everything at once?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — validate each step before moving on.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where to get help?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Read the linked lessons below or use the question form at the end of the article.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Frequently asked questions</h2>
+<div class="ac-grid">
+<a href="/en/python-course/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Python course</h3></a>
+<a href="/en/python-variables-and-print/"><img src="/images/blog-thumbnails/python-variables-affichage.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Variables and print</h3></a>
+<a href="/en/python-errors-and-debugging/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Errors and debugging</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Stay on topic</h3><p>Educational robotics, Python and smart-home guides on Robot Éducatif.</p></aside>
+

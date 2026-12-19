@@ -8,7 +8,26 @@ faqSchema:
     answer: "return sends a value back to the caller. If you do not write a return, Python gives back None, which means there is no useful result."
   - question: "Where can a variable created inside a function be used?"
     answer: "A name created inside a function is local, so you mainly see it inside that function. Pass arguments in and return a result rather than using global at the start."
+  - question: "Can default parameters come before required ones?"
+    answer: "No. In a def line, parameters with a default must come after parameters without a default."
+heroImage: "/images/illustrations/python-fonctions.webp"
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>A <strong>function</strong> groups code under one name: you call it with <strong>arguments</strong>, it can <strong>return</strong> a value. This lesson covers <code>def</code>, parameters (including defaults), and local scope, with twenty exercises.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-fonctions.webp" alt="Python functions lesson on screen" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Things to check before you code functions</h2>
+<ul>
+<li>You have finished <a href="/en/python-loops-for-while/">loops</a> and <a href="/en/python-conditions-if-else/">conditions</a>.</li>
+<li>Each exercise defines a small function and tests it with <code>print(...)</code> before moving on.</li>
+<li>Prefer passing arguments and <code>return</code> over <code>global</code> at this stage.</li>
+</ul>
+</section>
+
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
@@ -326,3 +345,20 @@ Each exercise uses the **functions** from this lesson (`def`, `return`, paramete
 ## Amazon
 
 Check today's price on Amazon
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Once <code>def</code>, <code>return</code>, and default parameters feel natural, continue with <a href="/en/python-lists-and-strings/">lists and strings</a> so your functions can work on real data.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">What does return do in a Python function?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>return sends a value back to the caller. If you do not write a return, Python gives back None, which means there is no useful result.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where can a variable created inside a function be used?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>A name created inside a function is local, so you mainly see it inside that function. Pass arguments in and return a result rather than using global at the start.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Can default parameters come before required ones?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No. In a def line, parameters with a default must come after parameters without a default.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Read also</h2>
+<div class="ac-grid">
+<a href="/en/python-course/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Python course</h3></a>
+<a href="/en/python-variables-and-print/"><img src="/images/blog-thumbnails/python-variables-affichage.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Variables and print</h3></a>
+<a href="/en/python-errors-and-debugging/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Errors and debugging</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Stay on topic</h3><p>Educational robotics, Python and smart-home guides on Robot Éducatif.</p></aside>
+

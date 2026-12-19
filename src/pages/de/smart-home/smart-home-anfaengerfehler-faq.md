@@ -14,7 +14,30 @@ faqSchema:
     answer: "Zigbee-Sensoren mit einer lokalen Zentrale (Home Assistant oder Homey) führen ihre Automatisierungen weiter aus. Steckdosen, die von den Servern des Herstellers abhängen, reagieren oft nicht mehr, und die Sprachsteuerung ist nicht verfügbar oder stark eingeschränkt. Der Fernzugriff ist unterbrochen, aber alles bleibt von zu Hause aus nutzbar."
   - question: "Ist Home Assistant zu schwer für mich?"
     answer: "Es gibt eine Lernkurve: Updates, Vokabular. Der kurze Einstieg und der komplette Leitfaden führen Sie Schritt für Schritt. Homey bleibt eine weniger technische Alternative."
+heroImage: "/images/blog-thumbnails/domotique-hub.png"
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p><strong>Smart-Home-Anfängerfehler (FAQ)</strong> — Muss ich programmieren? Cloud oder lokal? Und wenn das Internet ausfällt? Die Fragen, die Einsteiger sich nicht zu stellen trauen, mit ehrlichen Antworten und Tipps gegen die Fallen.</p>
+</div><div class="ans-i"><img src="/images/blog-thumbnails/domotique-hub.png" alt="Smart-Home-Anfängerfehler (FAQ)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Was Sie vorher prüfen sollten</h2>
+<ul>
+<li>Voraussetzungen des Tutorials lesen</li>
+<li>Zuerst eine Mini-Version testen</li>
+<li>Sicherungskopie der Dateien behalten</li>
+</ul>
+</section>
+
+<article class="cmp-c">
+<div class="price">Check today's price · updated 2026 · /go/</div>
+<h3>SONOFF ZBDongle-E</h3>
+<p><a href="/go/az-de-8f0e7e0b0a/" rel="sponsored nofollow noopener">ZBDongle-E auf Amazon.de</a> — Zigbee coordinator for Home Assistant.</p>
+</article>
+
 
 Wenn man im Smart Home anfängt, stellt man sich viele Fragen, die technische Ratgeber nicht offen ansprechen: Muss ich programmieren? Was passiert, wenn das Internet ausfällt? Was kostet es wirklich? Kann ich es auch zur Miete?
 
@@ -103,3 +126,20 @@ Beginnen Sie mit der offiziellen Dokumentation von Home Assistant, Homey oder Je
 ---
 
 *Autor: Emmanuel Sauvage.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Arbeiten Sie die Schritte der Reihe nach ab, testen Sie jede Änderung und nutzen Sie die Links unten für den nächsten Schritt.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Für wen ist dieses Tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Für Einsteiger und Fortgeschrittene, die Smart-Home-Anfängerfehler (FAQ) Schritt für Schritt nacharbeiten.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Alles auf einmal installieren?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein — testen Sie jeden Schritt einzeln, bevor Sie weitermachen.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wo Hilfe finden?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Verlinkte Lektionen lesen oder unten auf der Seite eine Frage stellen.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Häufige Fragen</h2>
+<div class="ac-grid">
+<a href="/de/smart-home/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Smart Home</h3></a>
+<a href="/de/smart-home/smart-home-glossar/"><img src="/images/products/sonoff-zbdongle-e.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Glossar</h3></a>
+<a href="/de/smart-home/smart-home-mietwohnung-ohne-bohren/"><img src="/images/products/tapo-p110.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Mietwohnung</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Bleiben Sie dran</h3><p>Lernroboter-, Python- und Smart-Home-Tutorials auf Robot Éducatif.</p></aside>
+

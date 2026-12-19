@@ -3,7 +3,31 @@ layout: ../../layouts/ItPost.astro
 title: "Raspberry Pi 3 kit: messa in funzione e installazione del sistema"
 description: "Raspberry Pi 3 Model B: hardware con micro-USB, Imager, Raspberry Pi OS a 32 bit, Wi‑Fi, SSH e risoluzione dei problemi. Tutorial per principianti."
 updated: "31 ottobre 2026"
+faqSchema:
+  - question: "A chi serve questo tutorial?"
+    answer: "A chi segue Raspberry Pi 3 kit: messa in funzione e installazione del sistema passo dopo passo su Robot Éducatif."
+  - question: "Installare tutto insieme?"
+    answer: "No: verificate ogni passaggio prima di andare avanti."
+  - question: "Dove chiedere aiuto?"
+    answer: "Leggete i link correlati o usate il modulo in fondo alla pagina."
+heroImage: "/images/blog-thumbnails/raspberry-pi-3-vs-4-vs-5-comparatif-2026.webp"
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p><strong>Raspberry Pi 3 kit: messa in funzione e installazione del sistema</strong> — Raspberry Pi 3 Model B: hardware con micro-USB, Imager, Raspberry Pi OS a 32 bit, Wi‑Fi, SSH e risoluzione dei problemi. Tutorial per principianti.</p>
+</div><div class="ans-i"><img src="/images/blog-thumbnails/raspberry-pi-3-vs-4-vs-5-comparatif-2026.webp" alt="Raspberry Pi 3 kit: messa in funzione e installazione del sistema" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Punti da verificare prima di continuare</h2>
+<ul>
+<li>Leggere i prerequisiti del tutorial</li>
+<li>Provare una versione minimale prima del progetto completo</li>
+<li>Tenere un backup dei file</li>
+</ul>
+</section>
+
 
 Alcuni link in questa pagina sono di affiliazione. Se acquisti tramite questi link, possiamo ricevere una commissione senza costi aggiuntivi. Controlla il prezzo del giorno sulla scheda del negozio.
 
@@ -158,3 +182,20 @@ Per una scheda più recente (USB-C), consulta il [confronto Pi 3 vs 4 vs 5](/it/
 **In sintesi**: **Raspberry Pi Imager** + **Raspberry Pi OS**, **opzioni avanzate** per SSH/Wi‑Fi, **aggiornamenti** `apt`, poi **SSH** e **VNC** secondo le esigenze — hai una base sana per tutto ciò che segue su un **Raspberry Pi 3 Model B**.
 
 *Autore: Emmanuel Sauvage.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Seguite i passaggi in ordine, testate ogni modifica e usate i link qui sotto per andare avanti.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">A chi serve questo tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>A chi segue Raspberry Pi 3 kit: messa in funzione e installazione del sistema passo dopo passo su Robot Éducatif.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Installare tutto insieme?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No: verificate ogni passaggio prima di andare avanti.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Dove chiedere aiuto?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Leggete i link correlati o usate il modulo in fondo alla pagina.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Domande frequenti</h2>
+<div class="ac-grid">
+<a href="/it/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a>
+<a href="/it/domotica/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Domotica</h3></a>
+<a href="/it/marchio-makeblock/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Makeblock</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Resta sul tema</h3><p>Tutorial di robotica educativa, Python e domotica su Robot Éducatif.</p></aside>
+

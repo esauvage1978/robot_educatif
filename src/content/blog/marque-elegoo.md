@@ -1,8 +1,9 @@
 ---
 title: "ELEGOO : notre avis sur la marque (kits robots Arduino)"
-description: "ELEGOO vue par Robot Éducatif : Smart Robot Car V4.0 et Penguin Bot dans nos comparatifs Arduino, points forts, limites, garantie et SAV."
+description: "ELEGOO vue par Robot Éducatif : Smart Robot Car V4.0 et Penguin Bot dans nos comparatifs Arduino, points forts, limites, garantie et SAV en France."
 pubDate: "2026-10-23"
-updatedDate: "2026-10-23"
+updatedDate: "2026-12-19"
+headline: "ELEGOO : guide de la marque (Arduino, Robot Car V4.0)"
 categories:
   - "ELEGOO"
   - "Marques"
@@ -13,7 +14,40 @@ tags:
 relatedLinks:
   - title: "Toutes nos pages Marque"
     href: "/marques/"
+heroImage: "../../assets/blog-heroes/hero-mbot-vs.webp"
+faqSchema:
+  - question: "À partir de quel âge pour un kit ELEGOO ?"
+    answer: "Plutôt à partir de 12 ans avec accompagnement : programmation en C/C++ et montage à vis."
+  - question: "Robot Car V4.0 ou Penguin Bot ?"
+    answer: "Robot Car V4.0 pour un projet voiture complet avec caméra ; Penguin Bot pour un petit budget bipède."
+  - question: "ELEGOO ou Makeblock mBot pour débuter ?"
+    answer: "mBot dès 8 ans en blocs ; ELEGOO quand l'ado passe à l'Arduino texte."
 ---
+
+<nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/marques/">Marques</a> · ELEGOO</nav>
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p><strong>ELEGOO</strong> est notre marque Arduino la plus citée pour les ados : le <strong>Robot Car V4.0</strong> (voiture complète, Wi-Fi, caméra FPV) et le <strong>Penguin Bot</strong> (budget serré). Attendez-vous à du <strong>C/C++</strong> dans l’IDE Arduino et à un montage à vis, pas à des briques LEGO.</p>
+</div><div class="ans-i"><img src="/images/products/elegoo-robot-car.webp" alt="Kit robot ELEGOO Smart Robot Car V4.0" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Points à vérifier avant l'achat</h2>
+<ul>
+<li>Âge réaliste : 12 ans et plus avec aide adulte pour le premier flash USB</li>
+<li>Robot Car V4.0 si vous voulez caméra et télécommande ; Penguin Bot sous 50 €</li>
+<li>Vérifier le prix du jour sur Amazon avant paiement</li>
+</ul>
+</section>
+
+<article class="cmp-c">
+<div class="price">79,99 € · relevé novembre 2026</div>
+<h3>ELEGOO Smart Robot Car V4.0</h3>
+<p><a href="/go/az-fr-501904de2c/" rel="sponsored nofollow noopener">Robot Car V4.0 sur Amazon.fr</a> — kit Arduino le plus cité dans nos comparatifs.</p>
+</article>
+
 <p>ELEGOO est la marque de kits Arduino que nous recommandons le plus souvent pour les ados : le <strong>Kit Voiture Robot Intelligent V4.0</strong> et le <strong>Penguin Bot</strong> apparaissent dans nos comparatifs Arduino, petits budgets et alternatives à LEGO Spike. Nous ne les avons pas encore eus entre les mains : notre avis s’appuie sur leurs fiches techniques et sur nos comparatifs.</p>
 <h2 id="dans-nos-comparatifs">ELEGOO dans nos comparatifs</h2>
 <table>
@@ -58,3 +92,20 @@ relatedLinks:
 <li><a href="/marque-raspberry-pi/">Raspberry Pi : notre avis sur la marque</a></li>
 <li><a href="/marque-lego/">LEGO : notre avis sur la marque</a></li>
 </ul>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>ELEGOO offre le meilleur rapport qualité/prix pour passer à l’Arduino au collège ou au lycée : Robot Car V4.0 pour un projet long, Penguin Bot pour tester sans se ruiner. Pour plus jeune, commencez par <a href="/marque-makeblock/">Makeblock</a> puis revenez ici.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">À partir de quel âge pour un kit ELEGOO ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Plutôt à partir de 12 ans avec accompagnement : programmation en C/C++ et montage à vis.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Robot Car V4.0 ou Penguin Bot ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Robot Car V4.0 pour un projet voiture complet avec caméra ; Penguin Bot pour un petit budget bipède.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">ELEGOO ou Makeblock mBot pour débuter ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>mBot dès 8 ans en blocs ; ELEGOO quand l'ado passe à l'Arduino texte.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">À lire aussi</h2>
+<div class="ac-grid">
+<a href="/marque-makeblock/"><img src="/images/products/mbot.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Makeblock</h3></a>
+<a href="/programmation/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a>
+<a href="/meilleur-robot-educatif-arduino-kit-choisir/"><img src="/images/products/elegoo-robot-car.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Kit Arduino</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Restez sur le sujet</h3><p>Tutoriels robotique, Python et domotique sur Robot Éducatif.</p></aside>
+

@@ -8,7 +8,24 @@ faqSchema:
     answer: "Open a terminal and run py --version or python --version. On a Mac the command is often python3 --version. You should see a Python 3 version number."
   - question: "Can I practice Python on an Android phone?"
     answer: "Yes, for short scripts. Pydroid 3 gives you an editor and a Python 3 interpreter. Termux plus the python package is another option if you are comfortable on the command line. A PC is easier for longer lessons."
+heroImage: "/images/illustrations/python-environnement-developpement.webp"
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p><strong>Python: a development environment (Windows, Mac, Linux)</strong> — Install free Python 3 on Windows, Mac and Linux, then pick an editor you can live with: VS Code, Thonny, or Pydroid 3 when you practice on a phone.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-environnement-developpement.webp" alt="Python: a development environment (Windows, Mac, Linux)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Things to check before you continue</h2>
+<ul>
+<li>Read the prerequisites for this lesson</li>
+<li>Try a minimal version before the full project</li>
+<li>Keep a backup copy of your files</li>
+</ul>
+</section>
+
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
@@ -99,3 +116,20 @@ These links are **searches** on Amazon. The button opens Amazon so you can check
 ## What comes next
 
 Go on to lesson 2: **variables and printing** — [Python variables and printing](/python-variables-affichage/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Follow the steps in order, test each change, then use the links below to continue without skipping prerequisites.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Who is this tutorial for?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Beginners and improvers working through Python: a development environment (Windows, Mac, Linux) step by step on Robot Éducatif.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Install everything at once?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — validate each step before moving on.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where to get help?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Read the linked lessons below or use the question form at the end of the article.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Frequently asked questions</h2>
+<div class="ac-grid">
+<a href="/en/python-course/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Python course</h3></a>
+<a href="/en/python-variables-and-print/"><img src="/images/blog-thumbnails/python-variables-affichage.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Variables and print</h3></a>
+<a href="/en/python-errors-and-debugging/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Errors and debugging</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Stay on topic</h3><p>Educational robotics, Python and smart-home guides on Robot Éducatif.</p></aside>
+

@@ -4,7 +4,31 @@ description: "Tuto complet et sécurisé : relais en contact sec sur l'entrée b
 pubDate: 2026-10-19T00:00:00Z
 category: "esp32"
 priority: 6
+heroImage: "/images/blog-thumbnails/domotique-hub.png"
+faqSchema:
+  - question: "Faut-il une entrée contact sec sur la motorisation ?"
+    answer: "Oui : le relais se câble en parallèle du bouton mural basse tension. Sans cette entrée, n'allez pas plus loin."
+  - question: "Pourquoi une impulsion courte sur le relais ?"
+    answer: "La motorisation attend un appui bouton, pas un contact maintenu. ESPHome envoie une impulsion brève."
+  - question: "Comment commander à distance en sécurité ?"
+    answer: "Utilisez VPN ou Nabu Casa avec double authentification ; n'exposez jamais Home Assistant nu sur Internet."
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p><strong>Ouvrir sa porte de garage depuis son smartphone avec un ESP32, ESPHome et Home Assistant</strong> — Tuto complet et sécurisé : relais en contact sec sur l'entrée bouton poussoir de la motorisation, capteur reed ouvert/fermé, cover Home Assistant sur mobile, YAML ESPHome complet.</p>
+</div><div class="ans-i"><img src="/images/blog-thumbnails/domotique-hub.png" alt="Ouvrir sa porte de garage depuis son smartphone avec un ESP32, ESPHome et Home Assistant" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Points à vérifier avant de continuer</h2>
+<ul>
+<li>Relire les prérequis du tutoriel</li>
+<li>Tester sur une petite version avant le projet complet</li>
+<li>Garder une sauvegarde de vos fichiers</li>
+</ul>
+</section>
+
 
 Ouvrir le garage depuis le téléphone, en plus de la télécommande, et surtout **savoir s'il est resté ouvert** : c'est l'un des projets domotiques les plus utiles. Le principe est simple et ne modifie pas la motorisation : un **relais** branché **en parallèle du bouton poussoir mural** donne une courte impulsion, exactement comme un appui sur ce bouton. Un **capteur reed** indique si la porte est fermée, et Home Assistant affiche une porte de garage dans son application mobile.
 
@@ -311,3 +335,29 @@ Il indique si la porte est fermée (aimant en face du capteur). Home Assistant p
 ### Faut-il un accès à distance pour commander la porte depuis l'extérieur ?
 
 Pour commander depuis l'extérieur du réseau local, il faut un accès à distance à Home Assistant (service officiel ou solution équivalente). Sur place, le réseau local suffit.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Testez le montage sur table avec LED avant de câbler le bornier poussoir ; une fois le reed fiable, activez la confirmation mobile dans Home Assistant.</p></div></article></div>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Contact sec obligatoire ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Oui : le relais se câble en parallèle du bouton mural basse tension, jamais sur le 230 V.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Impulsion ou relais maintenu ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Une impulsion courte, comme un appui sur le bouton — le YAML ESPHome du tuto le fait pour vous.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Accès depuis l'extérieur ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sur le Wi-Fi local non ; à distance il faut VPN ou Nabu Casa, jamais un port HA ouvert sans protection.</p></div></details>
+</div>
+</section>
+
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">À lire aussi</h2>
+<div class="ac-grid">
+<a href="/domotique/projets-esp32-domotique/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Projets ESP32</h3></a>
+<a href="/domotique/esp32-esphome-capteur-temperature/"><img src="/images/products/sonoff-snzb-02d.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Capteur ESPHome</h3></a>
+<a href="/domotique/raspberry-pi-capteur-ouverture-porte-notification/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Capteur ouverture Pi</h3></a>
+</div>
+</section>
+
+<aside class="rx-follow"><h3>Restez sur le sujet</h3><p>Tutoriels robotique, Python et domotique sur Robot Éducatif.</p></aside>
+

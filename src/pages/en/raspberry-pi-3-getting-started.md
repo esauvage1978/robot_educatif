@@ -3,7 +3,31 @@ layout: ../../layouts/EnPost.astro
 title: "Raspberry Pi 3 kit: getting started and OS installation"
 description: "Raspberry Pi 3 Model B: micro-USB hardware, Imager, 32-bit Raspberry Pi OS, Wi‑Fi, SSH and troubleshooting. A beginner tutorial."
 updated: "31 October 2026"
+faqSchema:
+  - question: "Who is this tutorial for?"
+    answer: "Beginners and improvers working through Raspberry Pi 3 kit: getting started and OS installation step by step on Robot Éducatif."
+  - question: "Install everything at once?"
+    answer: "No — validate each step before moving on."
+  - question: "Where to get help?"
+    answer: "Read the linked lessons below or use the question form at the end of the article."
+heroImage: "/images/blog-thumbnails/raspberry-pi-3-vs-4-vs-5-comparatif-2026.webp"
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p><strong>Raspberry Pi 3 kit: getting started and OS installation</strong> — Raspberry Pi 3 Model B: micro-USB hardware, Imager, 32-bit Raspberry Pi OS, Wi‑Fi, SSH and troubleshooting. A beginner tutorial.</p>
+</div><div class="ans-i"><img src="/images/blog-thumbnails/raspberry-pi-3-vs-4-vs-5-comparatif-2026.webp" alt="Raspberry Pi 3 kit: getting started and OS installation" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Things to check before you continue</h2>
+<ul>
+<li>Read the prerequisites for this lesson</li>
+<li>Try a minimal version before the full project</li>
+<li>Keep a backup copy of your files</li>
+</ul>
+</section>
+
 
 Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. Check today’s price on the shop page — we do not invent prices.
 
@@ -162,3 +186,20 @@ For a more recent board (USB-C), see the [Pi 3 vs 4 vs 5 comparison](/en/raspber
 **In short**: **Raspberry Pi Imager** + **Raspberry Pi OS**, **advanced options** for SSH/Wi‑Fi, `apt` **updates**, then **SSH** and **VNC** as needed — you have a solid base for everything that follows on a **Raspberry Pi 3 Model B**.
 
 *Author: Emmanuel Sauvage.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Follow the steps in order, test each change, then use the links below to continue without skipping prerequisites.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Who is this tutorial for?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Beginners and improvers working through Raspberry Pi 3 kit: getting started and OS installation step by step on Robot Éducatif.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Install everything at once?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — validate each step before moving on.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where to get help?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Read the linked lessons below or use the question form at the end of the article.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Frequently asked questions</h2>
+<div class="ac-grid">
+<a href="/en/python-course/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Python course</h3></a>
+<a href="/en/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a>
+<a href="/en/smart-home/getting-started/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Smart home start</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Stay on topic</h3><p>Educational robotics, Python and smart-home guides on Robot Éducatif.</p></aside>
+

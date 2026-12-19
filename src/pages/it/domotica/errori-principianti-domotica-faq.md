@@ -14,7 +14,30 @@ faqSchema:
     answer: "I sensori Zigbee con un box locale continuano a funzionare. Le prese che dipendono dai server del produttore spesso smettono di rispondere, e la voce cloud non è disponibile."
   - question: "Home Assistant è troppo difficile per me?"
     answer: "C'è una curva di apprendimento, tra aggiornamenti e vocabolario. Il percorso breve e la guida completa vi accompagnano passo dopo passo, e Homey resta un'alternativa meno tecnica."
+heroImage: "/images/blog-thumbnails/domotique-hub.png"
 ---
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p><strong>Errori dei principianti in domotica (FAQ)</strong> — Serve saper programmare? Cloud o locale? E se cade internet? Le domande che i principianti non osano fare in domotica, con risposte franche e consigli per evitare le trappole.</p>
+</div><div class="ans-i"><img src="/images/blog-thumbnails/domotique-hub.png" alt="Errori dei principianti in domotica (FAQ)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Punti da verificare prima di continuare</h2>
+<ul>
+<li>Leggere i prerequisiti del tutorial</li>
+<li>Provare una versione minimale prima del progetto completo</li>
+<li>Tenere un backup dei file</li>
+</ul>
+</section>
+
+<article class="cmp-c">
+<div class="price">Check today's price · updated 2026 · /go/</div>
+<h3>SONOFF ZBDongle-E</h3>
+<p><a href="/go/az-it-93c0ac1f3b/" rel="sponsored nofollow noopener">ZBDongle-E su Amazon.it</a> — Zigbee coordinator for Home Assistant.</p>
+</article>
+
 
 Quando si comincia con la domotica ci si pone molte domande che le guide tecniche non affrontano con franchezza: dovrò programmare? Cosa succede se cade internet? Quanto costa davvero? Posso farlo se sono in affitto?
 
@@ -103,3 +126,20 @@ Cominciate dalla documentazione ufficiale di Home Assistant, Homey o Jeedom, poi
 ---
 
 *Autore: Emmanuel Sauvage.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Seguite i passaggi in ordine, testate ogni modifica e usate i link qui sotto per andare avanti.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">A chi serve questo tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>A chi segue Errori dei principianti in domotica (FAQ) passo dopo passo su Robot Éducatif.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Installare tutto insieme?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No: verificate ogni passaggio prima di andare avanti.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Dove chiedere aiuto?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Leggete i link correlati o usate il modulo in fondo alla pagina.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Domande frequenti</h2>
+<div class="ac-grid">
+<a href="/it/domotica/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Domotica</h3></a>
+<a href="/it/domotica/glossario-domotica/"><img src="/images/products/sonoff-zbdongle-e.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Glossario</h3></a>
+<a href="/it/domotica/"><img src="/images/products/tapo-p110.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Iniziare</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Resta sul tema</h3><p>Tutorial di robotica educativa, Python e domotica su Robot Éducatif.</p></aside>
+

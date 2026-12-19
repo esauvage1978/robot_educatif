@@ -17,8 +17,32 @@ categories:
   - "Programmation"
   - "Tutoriel"
   - "Intermédiaire"
+faqSchema:
+  - question: "À qui s'adresse ce tutoriel ?"
+    answer: "Ce guide s'adresse aux débutants ou intermédiaires qui suivent Python intermédiaire : classes et POO étape par étape sur le site Robot Éducatif."
+  - question: "Faut-il tout installer d'un coup ?"
+    answer: "Non : validez chaque étape (fichier de test, montage ou automatisation) avant de passer à la suite."
+  - question: "Où trouver de l'aide ?"
+    answer: "Relisez les leçons liées dans « À lire aussi », puis posez une question via le formulaire en bas d'article si un point bloque."
 ---
 <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/programmation/python/">Parcours Python intermédiaire</a> · Leçon 4 — classes et POO</nav>
+
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
+<p><strong>Python intermédiaire : classes et POO</strong> — POO en Python : classes, __init__, self, méthodes, encapsulation par convention ; CapWords (PEP 8) ; dataclasses évoquées ; ressources ; 20 exercices.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-environnement-developpement.webp" alt="Python intermédiaire : classes et POO" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Points à vérifier avant de continuer</h2>
+<ul>
+<li>Relire les prérequis du tutoriel</li>
+<li>Tester sur une petite version avant le projet complet</li>
+<li>Garder une sauvegarde de vos fichiers</li>
+</ul>
+</section>
 
 > **Réponse directe (novembre 2026)** — Une **classe** décrit un type d’objet ; **`__init__`** initialise chaque instance ; les **méthodes** prennent **`self`** en premier argument pour accéder aux attributs. Commencez par une classe simple (`Point`, `Compteur`) avant les **dataclasses**.
 
@@ -388,3 +412,20 @@ class Carte:
 ## Amazon (partenaire)
 
 - Python orienté objet
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Suivez les étapes dans l’ordre, testez chaque modification, puis explorez les liens ci-dessous pour aller plus loin sans vous disperser.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">À qui s'adresse ce tutoriel ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ce guide s'adresse aux débutants ou intermédiaires qui suivent Python intermédiaire : classes et POO étape par étape sur le site Robot Éducatif.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Faut-il tout installer d'un coup ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Non : validez chaque étape (fichier de test, montage ou automatisation) avant de passer à la suite.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Où trouver de l'aide ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Relisez les leçons liées dans « À lire aussi », puis posez une question via le formulaire en bas d'article si un point bloque.</p></div></details>
+</div></section>
+<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
+<h2 id="gt-readalso-boost" class="visually-hidden">Questions fréquentes</h2>
+<div class="ac-grid">
+<a href="/programmation/python/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Parcours Python</h3></a>
+<a href="/python-variables-affichage/"><img src="/images/blog-thumbnails/python-variables-affichage.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Variables Python</h3></a>
+<a href="/python-erreurs-debogage/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Erreurs et débogage</h3></a>
+</div>
+</section>
+<aside class="rx-follow"><h3>Restez sur le sujet</h3><p>Tutoriels robotique, Python et domotique sur Robot Éducatif.</p></aside>
+
