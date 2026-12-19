@@ -19,7 +19,22 @@ relatedLinks:
     href: "/activite-mbot-detecteur-dintrusion/"
   - title: "Installer les blocs du mBot"
     href: "/installer-les-blocs-du-mbot/"
+faqSchema:
+  - question: "Le robot tremble entre marche et arrêt : que faire ?"
+    answer: "Augmentez DIST_STOP de quelques centimètres, montez VITESSE_MIN vers 30–40, ou ajoutez 0,05 s d’attente après la lecture ultrason. Un obstacle plat (livre) donne une mesure plus stable qu’une jambe de chaise."
+  - question: "Faut-il téléverser à chaque changement de seuil ?"
+    answer: "En mode live USB, non : testez les seuils à la volée. Téléversez une fois les valeurs validées pour que le robot garde le comportement sans câble."
+  - question: "Quelle suite après cet épisode ?"
+    answer: "Repassez sur l’épisode 3 pour le radar à recul, ou ajoutez une LED couleur selon la distance avant de composer un mini stationnement assisté."
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p>Cet épisode ajoute une vitesse qui diminue quand l’ultrason lit moins de vingt centimètres, puis un arrêt net sous dix centimètres avec un bip. La boucle « pour toujours » lit la distance, recalcule la vitesse, et pilote les deux moteurs à la même valeur.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/serie-capteur-ultrason-mbot-4-ralentir-sarreter-obstacle.webp" alt="Série ultrason mBot — ralentir puis s’arrêter devant un obstacle" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
 
 <aside class="article-callout" role="note">
 <p><strong>Objectif pédagogique</strong></p>
@@ -182,4 +197,24 @@ Blocs nécessaires (forme générale) :
 - Ajouter une LED (vert/orange/rouge) selon la distance.
 - En faire un “parking assist” complet : si obstacle détecté, reculer lentement puis stop.
 
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Une fois le palier marche, vous tenez un comportement de sécurité réutilisable sur d’autres défis. Calibrez DIST_SLOW et DIST_STOP sur votre sol, testez en USB, puis enregistrez les réglages qui évitent les à-coups avant de passer au radar de l’épisode 3.</p>
+</section>
+
+## Questions fréquentes
+
+### Le robot tremble entre marche et arrêt : que faire ?
+
+Augmentez DIST_STOP de quelques centimètres, montez VITESSE_MIN vers 30–40, ou ajoutez 0,05 s d’attente après la lecture ultrason. Un obstacle plat (livre) donne une mesure plus stable qu’une jambe de chaise.
+
+### Faut-il téléverser à chaque changement de seuil ?
+
+En mode live USB, non : testez les seuils à la volée. Téléversez une fois les valeurs validées pour que le robot garde le comportement sans câble.
+
+### Quelle suite après cet épisode ?
+
+Repassez sur l’épisode 3 pour le radar à recul, ou ajoutez une LED couleur selon la distance avant de composer un mini stationnement assisté.
+
 [← Épisode précédent](/serie-capteur-ultrason-mbot-3-radar-recul-cadence-distance/)
+

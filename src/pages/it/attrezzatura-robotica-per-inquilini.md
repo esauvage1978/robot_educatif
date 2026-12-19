@@ -5,15 +5,19 @@ description: "Inquilini: quale robot o kit scegliere senza laboratorio né fori.
 updated: "8 novembre 2026"
 ---
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="risposta-in-30-secondi">La risposta in 30 secondi</h2>
+<p>In affitto bastano robot a batteria o USB che stanno in una scatola: mBot o Codey Rocky se avete un metro di pavimento libero, altrimenti kit da tavolo. Stampanti a resina, laser e fori nel muro restano esclusi: tutto riparte con voi al trasloco.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog/equipement-robotique-locataire/it.webp" alt="Kit da tavolo, robot da terra in una scatola, niente viti nel muro" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
 *Informativa: i link Amazon.it di questa pagina possono farci percepire una commissione, senza costi aggiuntivi. I prezzi vengono dall’estratto Amazon.it dell’8 novembre 2026, ore 18:27 (Parigi). Cambiano.*
 
 Chi vive in affitto impara la robotica con un robot a batteria o cavo USB, che sta in una sola scatola e se ne va il giorno del trasloco. Conta lo spazio libero a terra, non la scheda più lunga. Con meno di un metro libero, il [Codey Rocky](https://www.amazon.it/dp/B07CGH8NZ7?tag=roboteducat0f-21) stava a 147,90 € l’8 novembre 2026 e resta sul tavolo. Con un metro libero, e pile da comprare a parte, l’[mBot](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21) era a 89,99 €. Un ragazzo o un adulto che vuole vedere i fili passa all’[auto ELEGOO V4](https://www.amazon.it/dp/B078Y9RYM2?tag=roboteducat0f-21), 75,99 €: il titolo italiano di quel giorno cita anche l’FPV. Resina, laser, un braccio avvitato al muro e un modulo elettrico a incasso restano fuori.
 
 Le prese connesse senza lavori sono un’altra domanda: [domotica in affitto](/it/domotica/domotica-in-affitto-senza-lavori/). L’età, senza il vincolo del contratto, è nel [confronto dei robot programmabili](/it/miglior-robot-programmabile-per-bambini/).
-
-![Tre schede: materiale da tavolo, robot da terra da riporre, e ciò che non si fissa al muro](/images/blog/equipement-robotique-locataire/it.webp)
-
-*Tre famiglie per una casa in affitto. Schema: Robot Éducatif, novembre 2026.*
 
 ## Che cosa si può appoggiare senza il consenso scritto?
 
@@ -188,6 +192,11 @@ Oltre un trimestre, comprare il robot compatto e tenerlo costa spesso meno di un
 **La riconsegna mostra una scatola di fili.** Se non ci sono fori né adesivo, la scatola parte con voi. La foto dell’angolo vuoto serve a dirlo con calma.
 
 **Volevate un laboratorio.** Contratto e stanza non ci sono ancora. La CyberPi o il kit Arduino da tavolo insegnano codice e sensori finché un alloggio ha posto per un banco.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Scegliete in base a spazio, rumore e durata del contratto. Una scatola unica con caricatore e viti evita sorprese alla fine del locazione; provate i motori nel pomeriggio per rispettare i vicini.</p>
+</section>
 
 ## FAQ
 

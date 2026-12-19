@@ -5,6 +5,14 @@ description: "LiDAR, vSLAM-Kamera oder Gyroskop: Karte, Raumreinigung und Home A
 updated: "3. November 2026"
 ---
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p>Die Navigation schlägt Watt-Angaben: LiDAR kartiert präzise und putzt raumweise, auch im Dunkeln; Kamera-vSLAM braucht Licht; Gyro fährt Linien ohne echte Karte. Für die meisten Wohnungen reicht Einstiegs-LiDAR.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog-thumbnails/robot-aspirateur-navigation-lidar-camera-gyroscope.webp" alt="Saugroboter-Navigation — LiDAR, Kamera, Gyro" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
 > **Kurzantwort** — Für die meisten Wohnungen lohnt sich **LiDAR** (Laser-Karte, funktioniert im Dunkeln). **Gyro** reicht für kleine, rechteckige Räume. **Kamera (vSLAM)** ist gut bei Tageslicht, empfindlich bei wenig Licht.
 
 Einsteiger-Hub: [Smart Home Einstieg](/de/smart-home/einstieg/) · Saugroboter in HA: [Integration](/de/smart-home/saugroboter-home-assistant/) · Budget: [unter 200 €](/de/smart-home/saugroboter-unter-200-euro/).
@@ -141,10 +149,17 @@ Navigation = Orientierung; **Hindernisse** = Kabel, Socken. Einstiegsmodelle oft
 
 Präzise Karte ermöglicht „nur Küche“ statt „alles“. Hängt von Marke und Integration ab: [Saugroboter in HA](/de/smart-home/saugroboter-home-assistant/). Matter/Thread: [Protokolle 2027](/de/smart-home/matter-thread-zigbee-wifi-protokoll-wahl-2027/).
 
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Wählen Sie zuerst die Kartierung, dann Station und Home-Assistant-Tauglichkeit. Günstiges LiDAR vermeidet Zufallsfahrten—messen Sie Türschwellen und Möbelhöhe vor dem Kauf.</p>
+</section>
+
 ## FAQ
 
 **Reicht Gyro für 80 m²?** Oft unscharf — LiDAR lohnt sich ab mittlerer Wohnung.
 
 **LiDAR + HA ohne Cloud?** Möglich bei unterstützten Modellen (Roborock, Dreame, Vacuum …) — Integration vor Kauf prüfen.
+
+**Kamera-Navi in dunklen Fluren?** Rein gyro-basierte oder zufällige Bots brauchen Licht; LiDAR oder vSLAM mit Beleuchtung im Gang sind stabiler.
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)

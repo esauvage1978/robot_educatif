@@ -11,6 +11,15 @@ categories:
   - "Makeblock"
   - "À partir de 8 ans"
 ---
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="gt-answer-title">La réponse en 30 secondes</h2>
+<p>Le mBot Makeblock est un kit à monter sans soudure, puis à programmer dans mBlock : modes tout prêts (ligne, obstacles) dès l’assemblage, puis blocs type Scratch. Prévoyez piles ou batterie, 30 à 60 minutes de montage avec un adulte, et une table ou un mètre de sol libre.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="Robot éducatif Makeblock mBot assemblé, vue trois quarts" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
 Le [mBot](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21) est le kit Makeblock d'entrée de gamme : un châssis à visser, des blocs dans mBlock, et un prix de 89,99 € sur Amazon.fr le 9 novembre 2026. Ce texte décrit le kit. Ce n'est pas un essai en atelier. Pour le situer face aux autres marques et tranches d’âge, le [comparatif robots programmables 2026](/meilleur-robot-programmable-enfant-2026/) complète cette présentation.
 
 [mBot](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21) est un robot éducatif à construire et à programmer. Il peut être donné à un enfant de 10 ans mais pas que. Il est également destiné à tous ceux qui veulent se plonger dans le robotique et la programmation.
@@ -77,6 +86,11 @@ On entre là dans la section la plus intéressante à mon goût car les possibil
 La première étape consiste à [installer l’environnement de développement, à savoir mBlock](/installer-mblock-5-sous-windows-10/) basé sur Scratch.
 
 La seconde consiste à prendre en main [l’application mBlock](/premier-pas-avec-mblock-5/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Le mBot reste notre référence pour un premier robot qui roule vraiment : assemblage accessible, logiciel proche de l’école, et évolution par accessoires. Commencez par les modes intégrés, puis enchaînez sur mBlock avant d’acheter des capteurs supplémentaires.</p>
+</section>
 
 ## FAQ
 

@@ -12,6 +12,14 @@ faqSchema:
     answer: "Ja, wenn mBot-Blöcke aktiv sind und das Ultraschallmodul vorne angeschlossen ist. Die cm-Schwellen sind Startwerte — auf Ihrem Boden nachjustieren."
 ---
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p>Über zwanzig Zentimeter volle Geschwindigkeit, zwischen zehn und zwanzig abbremsen, unter zehn Stop und Piepton. Eine Endlosschleife liest den Ultraschallsensor in Zentimetern und setzt beide Motoren gleich.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/illustrations/serie-capteur-ultrason-mbot-4-ralentir-sarreter-obstacle.webp" alt="Ultraschall-Lektion — langsamer werden und vor Hindernis stoppen" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
 Einige Links auf dieser Seite sind Affiliate-Links. Beim Kauf darüber kann eine Provision anfallen — ohne Mehrkosten für Sie.
 
 > **Kurzantwort (Oktober 2026)** — In **mBlock 5** (Makeblock-Blocksoftware, nah an **Scratch**) lesen Sie die **Ultraschall-Distanz** in **cm** (Zentimeter), berechnen eine **Motorgeschwindigkeit** zwischen zwei Schwellen (z. B. Stopp bei 15 cm, Volllauf ab 50 cm) und setzen **linken und rechten Motor** gleich. Programm per **USB** (Datenkabel PC ↔ Platine) **hochladen**, **flaches Buch** als Hindernis: der Roboter **bremst ab** und **stoppt** ohne Anstoß. Kein **Arduino**-Textcode nötig.
@@ -175,6 +183,11 @@ Vor dem Kauf eines Ersatzsensors den vorderen **RJ25**-Anschluss prüfen (farbig
 - [mBlock vs Scratch](/de/mblock-vs-scratch/) für Softwarewahl im Unterricht.
 
 ---
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Justieren Sie DIST_SLOW und DIST_STOP auf Ihrem Boden, testen Sie per USB und laden Sie erst hoch, wenn nichts zittert. Diese Sicherheitsschleife können Sie später für Park-Assistenten wiederverwenden.</p>
+</section>
 
 ## FAQ
 

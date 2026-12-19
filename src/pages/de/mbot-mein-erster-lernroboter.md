@@ -16,6 +16,14 @@ faqSchema:
     answer: "Suche bei Amazon nach „mBot Makeblock“, lies vor der Bestellung den Titel des Angebots (mBot oder mBot2) und die Fotos genau und vergleiche die Händler."
 ---
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
+<p>Der klassische mBot wird ohne Löten montiert und mit mBlock programmiert—oder sofort mit eingebauten Modi (Linie, Hindernis) getestet. Planen Sie Batterien, eine erwachsene Hilfe beim Aufbau und USB fürs erste Hochladen.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="Zusammengebauter Makeblock mBot Lernroboter" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
 Du suchst einen **mBot-Roboter** für den ersten Kontakt mit der Robotik? Der **mBot** von **Makeblock** (manchmal „m bot“ geschrieben) ist ein kleiner Roboter, den man zusammenbaut und anschließend programmiert. Er richtet sich an Einsteiger ab etwa **8–10 Jahren**, wobei ein Erwachsener beim Aufbau hilft. Am Ende dieser Seite weißt du, was in der Box steckt, wie du ihn ohne Löten zusammenbaust, welche Modi ohne Code funktionieren und wie du zu **mBlock** wechselst – der Block-Programmiersoftware von Makeblock, die **Scratch** sehr ähnlich ist (der Blocksprache, die in vielen Schulen verwendet wird).
 
 ![Zusammengebauter Lernroboter Makeblock mBot, Schrägansicht](/images/products/mbot.webp)
@@ -123,6 +131,11 @@ In der Klasse oder zu Hause ist die **USB**-Verbindung oft der einfachste Start;
 - Das **RJ25**-Zubehör des klassischen mBot passt nicht unverändert an den **mBuild**-Bus des mBot2.
 
 Das ist kein Labortest mit Messwerten: Die Einschätzung stützt sich auf die Makeblock-Dokumentation, den üblichen Schuleinsatz des Bausatzes und die Stimmigkeit mit den anderen mBot-Anleitungen dieser Seite. Die Preise der Händler ändern sich; prüfe das Angebot am Kauftag.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Prüfen Sie den Roboter zuerst mit den Werkmodi, dann installieren Sie mBlock und ein kurzes Skript. Wer bewusst Wi-Fi und CyberPi will, greift zum mBot2—sonst bleibt der klassische mBot der schnellere Einstieg.</p>
+</section>
 
 ## Häufige Fragen
 

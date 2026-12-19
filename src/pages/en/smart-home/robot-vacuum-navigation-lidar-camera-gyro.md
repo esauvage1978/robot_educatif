@@ -7,6 +7,14 @@ shareTitle: "Robot vacuum navigation: LiDAR vs camera vs gyro"
 shareDescription: "Which navigation type maps your home, cleans by room, and works with Home Assistant?"
 ---
 
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
+<p>Navigation beats suction specs: LiDAR builds an accurate map and cleans room by room, even in the dark; camera vSLAM needs light; gyro draws lines without a real map. Most flats should start at LiDAR entry models.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/blog-thumbnails/robot-aspirateur-navigation-lidar-camera-gyroscope.webp" alt="Robot vacuum navigation — LiDAR, camera, gyro" width="1200" height="675" loading="eager" decoding="async" /></figure>
+</section>
+
 *Also available in [French](/domotique/robot-aspirateur-navigation-lidar-camera-gyroscope/).*
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/smart-home/">Smart home</a> · Vacuum navigation</nav>
@@ -90,6 +98,11 @@ Navigation is **where am I**; avoidance is **do not eat the cable**. Entry model
 ## Smart home
 
 A reliable map is what lets Home Assistant say “clean the kitchen” instead of “clean everything”. Room cleans depend on brand integration: [robot vacuums in Home Assistant](/en/smart-home/robot-vacuum-home-assistant/). Mops and docks: [mop and station guide](/en/smart-home/robot-vacuum-mop-self-cleaning-dock/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>Pick mapping tech first, then docking and Home Assistant support. Budget LiDAR models already avoid random bouncing—check door thresholds and low furniture clearance before you buy.</p>
+</section>
 
 ## FAQ
 
