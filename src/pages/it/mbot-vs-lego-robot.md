@@ -3,6 +3,15 @@ layout: ../../layouts/ItPost.astro
 title: "mBot vs robot LEGO: quale è meglio?"
 description: "mBot vs LEGO SPIKE/Mindstorms: budget, età, costruzione, software, FIRST LEGO League (FLL). Link Amazon.it."
 updated: "30 ottobre 2026"
+heroImage: "/images/models/makeblock-mbot2.webp"
+schemaUpdated: "2026-12-19"
+faqSchema:
+  - question: "mBot o LEGO a 8 anni?"
+    answer: "Spesso mBot per Scratch; SPIKE Essential se disponibile e ama Technic."
+  - question: "SPIKE Prime ancora nuovo?"
+    answer: "Non più in vendita diretta LEGO dal 30/06/2026; mBot2 come alternativa."
+  - question: "Accessori RJ25 su SPIKE?"
+    answer: "No — ecosistemi diversi."
 ---
 
 Alcuni link di questa pagina sono di affiliazione. Se acquisti tramite questi link possiamo ricevere una commissione senza costi aggiuntivi per te. I prezzi sono **indicativi su Amazon.it / UE (ottobre 2026)**; verifica sempre prezzo e contenuto del pacco.
@@ -12,6 +21,43 @@ Alcuni link di questa pagina sono di affiliazione. Se acquisti tramite questi li
 «**Meglio un mBot o un robot LEGO?**» — la domanda torna di continuo nelle famiglie che vogliono **un solo grande acquisto** per la ripresa o Natale. Non c’è un vincitore universale: **LEGO Education** eccelle quando il bambino vive per la **costruzione** e l’ecosistema **mattoncini + curriculum**; **Makeblock (mBot / mBot2)** eccelle quando si vuole un **robot su ruote compatto**, un percorso **mBlock / Scratch** ben documentato e spesso un **prezzo d’ingresso** più basso.
 
 Con «robot LEGO» intendiamo soprattutto **[LEGO Education](/marque-lego/) SPIKE Essential**, **SPIKE Prime** e il vecchio **LEGO Mindstorms Robot Inventor (51515)** — quest’ultimo **non è più venduto nuovo** da LEGO dalla fine del 2022, ma circola ancora **usato**. **Word Blocks** = programmazione a blocchi tipo Scratch 3 nell’app SPIKE.
+
+<section class="gt-answer">
+<div class="gt-answer__body">
+<h2 id="cat-answer">La risposta in 30 secondi</h2>
+<p><strong>mBot / mBot2</strong> for a rolling Scratch→Python robot on a tighter budget. <strong>LEGO SPIKE</strong> when building and FLL matter — Prime no longer sold new by LEGO since 30/06/2026.</p>
+</div>
+<figure class="gt-answer__media"><img src="/images/models/makeblock-mbot2.webp" alt="Makeblock mBot2" width="1200" height="800" loading="eager" decoding="async" /></figure>
+</section>
+
+<section class="gt-points">
+<h2 id="points">Cosa verificare prima dell’acquisto</h2>
+<p class="gt-section-intro">Tre controlli prima di scegliere tra mBot e LEGO SPIKE.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Age</h3><p class="gt-point__text">mBot from ~8 with an adult; SPIKE when rebuild time is a plus.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Stock</h3><p class="gt-point__text">SPIKE: reseller only in 2026 — verify pack and apps.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Software</h3><p class="gt-point__text">mBlock vs LEGO SPIKE app — install before unboxing.</p></div>
+</div>
+</section>
+
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Tre kit a confronto</h2>
+<div class="rx"><div class="cmp">
+<article class="cmp-c v"><div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot</h3></div>
+<div class="cmp-body"><a href="/go/az-it-2b788b17eb/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Scratch / mBlock</li></ul><p><strong>−</strong></p><ul><li>Limited Python</li></ul><p><strong>Main drawback:</strong> RJ25 not on mBot2.</p></div></div>
+<div class="cmp-foot"><span class="price"><b>≈ 95 €</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-it-2b788b17eb/" rel="sponsored nofollow noopener" target="_blank">Amazon.it</a></div></article>
+<article class="cmp-c v"><div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot2</h3></div>
+<div class="cmp-body"><a href="/go/az-it-9c79b7f2c0/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot2.webp" alt="mBot2" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Python, CyberPi</li></ul><p><strong>−</strong></p><ul><li>Higher price</li></ul><p><strong>Main drawback:</strong> mBuild only.</p></div></div>
+<div class="cmp-foot"><span class="price"><b>≈ 175 €</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-it-9c79b7f2c0/" rel="sponsored nofollow noopener" target="_blank">Amazon.it</a></div></article>
+<article class="cmp-c v"><div class="brand"><b>LEGO Education</b></div><div><h3 class="pname">SPIKE Essential</h3></div>
+<div class="cmp-body"><a href="/go/az-it-350009dc68/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/lego-spike-essential.webp" alt="SPIKE Essential" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Technic building</li></ul><p><strong>−</strong></p><ul><li>Reseller stock</li></ul><p><strong>Main drawback:</strong> Not sold direct by LEGO.</p></div></div>
+<div class="cmp-foot"><span class="price"><b>Vedi scheda</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-it-350009dc68/" rel="sponsored nofollow noopener" target="_blank">Amazon.it</a></div></article>
+</div></div>
+</section>
+
 
 <div class="article-toc" role="navigation" aria-label="Sommario">
 <p class="article-toc-title">Sommario</p>
@@ -105,3 +151,18 @@ Per un panorama più ampio: [quale robot educativo nel 2026](/it/miglior-robot-e
 **In sintesi**: **mBot** vince spesso su **prezzo, semplicità del robot su ruote e documentazione Scratch**; **LEGO SPIKE Prime** su **costruzione, curriculum e FLL**, ma LEGO non lo vende più in diretto dal 30/06/2026: per un acquisto nuovo in Italia, **mBot2** è l’alternativa più vicina. Alternative SPIKE (in francese): [/alternatives-lego-spike-comparatif-2026/](/alternatives-lego-spike-comparatif-2026/). Scegli ciò che **motiva tuo figlio**, non il logo sulla scatola.
 
 **Scaricare mBlock e iniziare**: [scaricare mBlock 5](/it/scaricare-mblock-5-gratis/) · [primo programma mBot](/it/primo-programma-mbot/).
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Conclusione</h2>
+<p>Pick the kit that <strong>leaves the box</strong> regularly: mBot for budget Scratch, mBot2 for multi-year Python, LEGO SPIKE only with confirmed reseller stock.</p>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">mBot o LEGO a 8 anni?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Spesso mBot per Scratch; SPIKE Essential se disponibile e ama Technic.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">SPIKE Prime ancora nuovo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Non più in vendita diretta LEGO dal 30/06/2026; mBot2 come alternativa.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Accessori RJ25 su SPIKE?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — ecosistemi diversi.</p></div></details>
+</div>
+</section>
+

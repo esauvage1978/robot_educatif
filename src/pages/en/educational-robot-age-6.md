@@ -2,7 +2,9 @@
 layout: ../../layouts/EnPost.astro
 title: "Educational robot at age 6: what to choose in 2026"
 description: "Which robot for a 6-year-old? Reading, screen, and assembly criteria, a 2026 shortlist from screen-free kits to a first Scratch, and mistakes to avoid."
-updated: "9 November 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/products/botley-2.webp"
 faqSchema:
   - question: "From what age can a child program a robot?"
     answer: "From 4 or 5 with button or card robots, with no reading required. At 6 a child can chain longer sequences and understand repetition. Scratch-style blocks become comfortable around 7 or 8."
@@ -12,13 +14,33 @@ faqSchema:
     answer: "Not at 6. Building with a screwdriver becomes interesting around 8, with an adult. At this age the point is to program quickly and often."
 ---
 
-Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
+Some links on this page are affiliate links. Prices checked **19 December 2026**.
 
-Euro amounts below are Amazon.com readings. They are not converted. Cultura is a French shop named in the shortlist where a product page is available.
+<section class="gt-answer"><div class="gt-answer__body"><h2 id="cat-answer">The answer in 30 seconds</h2>
+<p>At **6**, pick a robot programmed in **under ten minutes** without reading: **Botley 2.0** screen-free (<a href="/go/az-us-03f801e971/">Amazon</a>), **Codey Rocky** for Scratch later (<a href="/go/az-us-33100d4517/">Amazon</a>), or **Code & Go** on a budget (<a href="/go/az-us-4236525763/">Amazon</a>).</p>
+</div><figure class="gt-answer__media"><img src="/images/products/botley-2.webp" alt="Bot age 6" width="1200" height="800" loading="eager" decoding="async" /></figure></section>
 
-## Christmas 2026 shortlist: educational robots for age 6 (Amazon and Cultura)
+<section class="gt-points"><h2 id="points">What to check at age 6</h2><p class="gt-section-intro">Bridge between toddler buttons and Scratch at 8.</p>
+<div class="gt-points__grid"><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">No reading</h3><p class="gt-point__text">Arrows, cards or pictograms first.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Assembly</h3><p class="gt-point__text">Ready-to-play beats screw kits.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Sessions</h3><p class="gt-point__text">15–25 minutes, stop on a win.</p></div></div></section>
 
-Compare Christmas 2026 availability and prices on Amazon and, for the Code & Go mouse, at Cultura in France:
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Three shortlist picks</h2>
+<div class="rx"><div class="cmp">
+<article class="cmp-c v"><div class="brand"><b>Learning Resources</b></div><div><h3 class="pname">Botley 2.0</h3></div>
+<div class="cmp-body"><a href="/go/az-us-03f801e971/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/botley-2.webp" alt="Botley" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>No tablet</li></ul><p><strong>−</strong></p><ul><li>Batteries</li></ul><p><strong>Main drawback:</strong> Limited text-code path.</p></div></div>
+<div class="cmp-foot"><span class="price"><b>≈ $110</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-us-03f801e971/">Amazon.com</a></div></article>
+<article class="cmp-c v"><div class="brand"><b>Makeblock</b></div><div><h3 class="pname">Codey Rocky</h3></div>
+<div class="cmp-body"><a href="/go/az-us-33100d4517/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/codey-rocky.webp" alt="Codey Rocky" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Scratch → Python</li></ul><p><strong>−</strong></p><ul><li>Adult at first</li></ul><p><strong>Main drawback:</strong> Screen time to manage.</p></div></div>
+<div class="cmp-foot"><span class="price"><b>≈ $165</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-us-33100d4517/">Amazon.com</a></div></article>
+<article class="cmp-c v"><div class="brand"><b>Learning Resources</b></div><div><h3 class="pname">Code &amp; Go mouse</h3></div>
+<div class="cmp-body"><a href="/go/az-us-4236525763/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/code-and-go-souris.webp" alt="Code and Go" width="600" height="600" loading="lazy" decoding="async" /></a>
+<div class="feat"><p><strong>+</strong></p><ul><li>Floor game</li></ul><p><strong>−</strong></p><ul><li>Younger ceiling</li></ul><p><strong>Main drawback:</strong> Less “robot” feel than Botley.</p></div></div>
+<div class="cmp-foot"><span class="price"><b>≈ $55–69</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-us-4236525763/">Amazon.com</a></div></article>
+</div></div></section>
+
+## Christmas 2026 shortlist: educational robots for age 6
 
 ### Best screen-free (ages 5–7): Learning Resources Botley 2.0 (46-piece kit)
 
@@ -47,9 +69,6 @@ A modular board game with a maze, tunnels, challenge cards, and direct programmi
 **Indicative range: about 55–69 euros (check today's price).**
 
 <a href="https://www.amazon.com/dp/B01A5YMCH4?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a>
-<a href="https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fp-robot-souris-code-go-10951811.html" target="_blank" rel="nofollow sponsored noopener">See it at Cultura</a>
-
-
 **At 6, the best robot is the one the child can program alone in under ten minutes, without reading well.** In France this is CP, the first year of elementary school: reading is just starting, the wish to “do it myself” surges, and patience is still short. A robot that is too simple bores them in a week. A robot that is too technical ends up in the cupboard. This guide helps you aim between the two.
 
 ## What changes between 5 and 7
@@ -154,25 +173,12 @@ Colby, the robot mouse, is programmed with **the buttons on its back**. The acti
 - **The dancing robot**: a sequence of quarter turns, forward, and back, repeated to music. It is a playful way to introduce the **loop**.
 - **The mistake game**: you program a path with a deliberate error. The child has to find it and fix it. It is the best **debugging** exercise at this age.
 
-## FAQ
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><p>**Botley 2.0** for screen-free play, **Codey Rocky** for the longest Scratch path, **Code & Go** for a tight budget — always with short sessions and an adult the first weeks.</p></section>
 
-### From what age can a child program a robot?
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">From what age to program a robot?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>From 4–5 with buttons/cards; at 6 longer sequences work; Scratch around 7–8.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Too much screen at 6?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Robot coding on a tablet is making — cap slots at ~20 minutes.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Need assembly?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Not at 6 — screw kits fit better from ~8 with an adult.</p></div></details>
+</div></section>
 
-From 4 or 5 with button or card robots, with no reading required. At 6 a child can chain longer sequences and understand repetition. Scratch-style blocks become comfortable around 7 or 8.
-
-### Is a robot with an app too much screen time at 6?
-
-Not always. Programming a robot on a tablet is a making activity, very different from a cartoon. Set short slots (20 minutes) and alternate with screen-free robots or games.
-
-### Does a 6-year-old need a robot they assemble themselves?
-
-Not at 6. Building with a screwdriver becomes interesting around 8, with an adult. At this age the point is to program quickly and often.
-
-## In short
-
-For a 6-year-old, **Botley 2.0** is the safest choice if you want to avoid screens, **Codey Rocky** is the one that will stay with them the longest, and the **Code & Go mouse** is the right low-price way in. Whatever you choose, bet on short sessions, concrete challenges, and an adult who plays along the first few times. For the next step, our [7–8-year guide](/en/best-robot-for-an-8-year-old/) takes over.
-
-<a href="https://www.amazon.com/dp/B083T5G5ZK?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a> (Botley 2.0)
-<a href="https://www.amazon.com/dp/B07CGH8NZ7?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Check today's price on Amazon</a> (Codey Rocky)
-
-*Prices and availability checked on amazon.com on 19 October 2026. They can change. The Botley 2.0 figure of around $110 euros is the Amazon.com snapshot.*
+For the next step: [robot for ages 7–8](/en/best-robot-for-an-8-year-old/). Shop: <a href="/go/az-us-03f801e971/" rel="sponsored nofollow noopener">Botley on Amazon.com</a> · <a href="/go/az-us-33100d4517/" rel="sponsored nofollow noopener">Codey Rocky on Amazon.com</a> — checked **19/12/2026**.

@@ -6,6 +6,12 @@ import { SPARE_PARTS_META } from '../../../data/smartHomeSpareParts.mjs';
 const lang = 'en';
 const meta = SPARE_PARTS_META[lang];
 const pubDate = new Date('2026-10-24T00:00:00Z');
+const updatedDate = new Date('2026-12-19T00:00:00Z');
+const faqSchema = [
+  { question: 'Compatible Zigbee dongle?', answer: 'Often yes with ZHA or Zigbee2MQTT — one coordinator per home.' },
+  { question: 'Pi 5 PSU?', answer: '27 W USB-C certified — not an 18 W phone charger.' },
+  { question: 'BME280 vs DS18B20?', answer: 'BME280 for humidity; DS18B20 for a simple waterproof probe.' },
+];
 ---
 
 <DomotiqueToolLayout
@@ -13,9 +19,31 @@ const pubDate = new Date('2026-10-24T00:00:00Z');
 	description={meta.description}
 	lang={lang}
 	pubDate={pubDate}
+	updatedDate={updatedDate}
 	articlePath="/en/smart-home/spare-parts-sensors-compatible-budget/"
 	hubLabel="Smart home"
 	repairGuide={true}
+	faqSchema={faqSchema}
+	image="/images/products/sonoff-zbdongle-e.webp"
+	guideTemplateStyle={true}
 >
+	<section id="cat-answer"><div class="rx"><div class="ans rx-ans"><div class="ans-t"><h2 id="cat-answer-title">The answer in 30 seconds</h2><p>Use <strong>compatible</strong> Zigbee dongles, Pi 27 W PSUs and I2C sensors to save money — check the <a href="/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/">compatibility matrix</a> first.</p></div><div class="ans-i"><img src="/images/products/sonoff-zbdongle-e.webp" alt="ZBDongle-E" width="900" height="600" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div></section>
+	<section class="gt-points"><h2 class="gt-h2">Points to check</h2><p class="gt-section-intro">Three spare-part pitfalls.</p><div class="gt-points__grid"><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Power</h3><p class="gt-point__text">Pi 5 needs 27 W.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Radio</h3><p class="gt-point__text">One Zigbee coordinator.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Matrix</h3><p class="gt-point__text"><a href="/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/">Compatibility</a>.</p></div></div></section>
+	<section class="gt-products" aria-labelledby="gt-products-title"><h2 id="gt-products-title" class="gt-h2">Three typical buys</h2><div class="rx"><div class="cmp">
+	<article class="cmp-c v"><div class="brand"><b>SONOFF</b></div><div><h3 class="pname">ZBDongle-E</h3></div><div class="cmp-body"><a href="/go/az-us-bc91ba396f/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/sonoff-zbdongle-e.webp" alt="Dongle" width="600" height="600" loading="lazy" decoding="async" /></a><div class="feat"><p><strong>+</strong></p><ul><li>Zigbee 3.0</li></ul><p><strong>−</strong></p><ul><li>USB extension</li></ul><p><strong>Main drawback:</strong> Single coordinator.</p></div></div><div class="cmp-foot"><span class="price"><b>≈ $35</b></span><span class="when">Checked on 19/12/2026</span><a class="cta v" href="/go/az-us-bc91ba396f/">Amazon</a></div></article>
+	<article class="cmp-c v"><div class="brand"><b>Raspberry Pi</b></div><div><h3 class="pname">Pi 5 PSU 27 W</h3></div><div class="cmp-body"><a href="/go/az-us-38fbd0ce47/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/raspberry-pi-5-4gb.webp" alt="Pi PSU" width="600" height="600" loading="lazy" decoding="async" /></a><div class="feat"><p><strong>+</strong></p><ul><li>Stable HA</li></ul><p><strong>−</strong></p><ul><li>Verify 5 A</li></ul><p><strong>Main drawback:</strong> Phone chargers fail.</p></div></div><div class="cmp-foot"><span class="price"><b>See listing</b></span><span class="when">Checked on 19/12/2026</span><a class="cta v" href="/go/az-us-38fbd0ce47/">Amazon</a></div></article>
+	<article class="cmp-c v"><div class="brand"><b>Sensor</b></div><div><h3 class="pname">Module / plug</h3></div><div class="cmp-body"><a href="/go/az-us-6cee9cdd78/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/xiao-esp32c6.webp" alt="Sensor" width="600" height="600" loading="lazy" decoding="async" /></a><div class="feat"><p><strong>+</strong></p><ul><li>Budget I2C/Matter</li></ul><p><strong>−</strong></p><ul><li>Wiring</li></ul><p><strong>Main drawback:</strong> Check HA integration.</p></div></div><div class="cmp-foot"><span class="price"><b>≈ $10–25</b></span><span class="when">Checked on 19/12/2026</span><a class="cta v" href="/go/az-us-6cee9cdd78/">Amazon</a></div></article>
+	</div></div></section>
+	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Conclusion</h2><p>Compatible parts work if power, one dongle and the <a href="/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/">matrix</a> are respected. Full table below.</p></section>
+	<section class="gt-readalso" aria-labelledby="gt-readalso-title">
+		<h2 id="gt-readalso-title">Read also</h2>
+		<ul class="gt-readalso__grid">
+			<li><a class="gt-readalso__card" href="/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/"><img src="/images/products/sonoff-zbdongle-e.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Compatibility matrix</h3></a></li>
+			<li><a class="gt-readalso__card" href="/en/smart-home/best-zigbee-dongle-home-assistant/"><img src="/images/products/home-assistant-green.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Best Zigbee dongle</h3></a></li>
+			<li><a class="gt-readalso__card" href="/en/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/"><img src="/images/products/tapo-p110.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Error codes</h3></a></li>
+		</ul>
+	</section>
+
+	<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Third-party dongle?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Often yes with ZHA/Z2M.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pi PSU?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>27 W USB-C.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Sensor choice?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>BME280 vs DS18B20 by use case.</p></div></details></div></section>
 	<SparePartsContent lang={lang} />
 </DomotiqueToolLayout>
