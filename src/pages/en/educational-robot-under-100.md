@@ -90,7 +90,6 @@ Below **~$55**, kits are often **limited** or toy-like. **Around $90–110**, yo
 
 ![ELEGOO Smart Robot Car kit V4.0.](/images/products/elegoo-robot-car.webp)
 
-*ELEGOO Smart Robot Car product photo — Emmanuel Sauvage — October 2026.*
 
 | | |
 |---|---|
@@ -110,7 +109,6 @@ Below **~$55**, kits are often **limited** or toy-like. **Around $90–110**, yo
 
 ![ELEGOO Penguin Bot assembled.](/images/products/elegoo-penguin.webp)
 
-*ELEGOO Penguin Bot — Emmanuel Sauvage — October 2026.*
 
 | | |
 |---|---|
