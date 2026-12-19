@@ -9,7 +9,7 @@ faqSchema:
   - question: "Passen RJ25-mBot-Zubehörteile auf den mBot2?"
     answer: "Nein. Der klassische mBot nutzt RJ25-Anschlüsse auf der mCore; der mBot2 den mBuild-Bus auf der CyberPi. Makeblock-Kompatibilität vor dem Kauf von Erweiterungen prüfen."
   - question: "Für welches Alter eignen sich mBot vs mBot2?"
-    answer: "Der mBot passt oft ab 8 Jahren mit Erwachsenen beim Setup. Der mBot2 lohnt sich meist ab 9–10 Jahren bei Python, Display und längeren Projekten."
+    answer: "Der mBot passt oft ab 8 Jahren mit Erwachsenen bei der Einrichtung. Der mBot2 lohnt sich meist ab 9–10 Jahren bei Python, Display und längeren Projekten."
   - question: "Braucht man den mBot2 für Python?"
     answer: "Der mBot2 macht Python mit CyberPi und mBlock einfach. Der klassische mBot bleibt blockorientiert; für ernsthaftes Python ohne Neukauf ist mBot2 meist die bessere Wahl."
   - question: "Welches Preis-Leistungs-Verhältnis 2026?"
@@ -43,7 +43,7 @@ Einige Links auf dieser Seite sind Partnerlinks. Prüfen Sie den aktuellen Preis
 <div class="gt-points__grid">
 <div class="gt-point">
 <h3>Alter und Geduld</h3>
-<p>Der mBot passt in viele Erstkurse ab etwa 8 Jahren mit Erwachsenen beim Setup. Der mBot2 lohnt sich meist ab 9–10 Jahren bei längeren Projekten und Textcode.</p>
+<p>Der mBot passt in viele Erstkurse ab etwa 8 Jahren mit Erwachsenen bei der Einrichtung. Der mBot2 lohnt sich meist ab 9–10 Jahren bei längeren Projekten und Textcode.</p>
 </div>
 <div class="gt-point">
 <h3>Zubehör-Generation</h3>

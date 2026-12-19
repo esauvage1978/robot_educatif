@@ -91,5 +91,5 @@ Suchen Sie getrennt nach Generation, damit RJ25- und mBuild-Teile nicht vermisch
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p>Zuerst wiederaufladbare Batterien und ein klares Lernziel — dann erst Zusatzsensoren. Im mBot-Karton sind Ultraschall und Linienfolger schon dabei.</p>
+<p>AA-Akkus und beschriftetes USB-Kabel zuerst; Zusatzsensoren erst nach Ultraschall- und Linien-Übungen — beides steckt schon im mBot-Karton.</p>
 </section>

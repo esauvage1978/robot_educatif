@@ -183,7 +183,7 @@ Für ein neueres Board (USB-C) lesen Sie den [Vergleich Pi 3 vs 4 vs 5](/de/rasp
 
 *Autor: Emmanuel Sauvage.*
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Arbeiten Sie die Schritte der Reihe nach ab, testen Sie jede Änderung und nutzen Sie die Links unten für den nächsten Schritt.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Mit <strong>Raspberry Pi Imager</strong>, stabiler SD-Karte und erstem Login über SSH oder Monitor steht der Pi&nbsp;3 — für Neukäufe lohnt der Vergleich <a href="/de/raspberry-pi-3-vs-4-vs-5/">Pi 3/4/5</a> und passendes Netzteil.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Für wen ist dieses Tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Für Einsteiger und Fortgeschrittene, die Raspberry Pi 3 Kit: Inbetriebnahme und Betriebssystem installieren Schritt für Schritt nacharbeiten.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Alles auf einmal installieren?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein — testen Sie jeden Schritt einzeln, bevor Sie weitermachen.</p></div></details>

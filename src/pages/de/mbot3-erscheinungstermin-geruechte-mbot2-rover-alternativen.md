@@ -34,19 +34,19 @@ faqSchema:
 <div class="rx"><div class="cmp">
 <article class="cmp-c v"><div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot2</h3></div>
 <div class="cmp-body"><a href="/go/az-de-4ea6c3bb28/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot2.webp" alt="mBot2" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>CyberPi, Python</li></ul><p><strong>−</strong></p><ul><li>No confirmed mBot3</li></ul><p><strong>Main drawback:</strong> Buy now vs waiting on rumors.</p></div></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>CyberPi, Python</li></ul><p><strong>−</strong></p><ul><li>Kein bestätigter mBot3</li></ul><p><strong>Hauptnachteil:</strong> Jetzt kaufen statt auf Gerüchte warten.</p></div></div>
 <div class="cmp-foot"><span class="price"><b>158,90 €</b></span><span class="when">19.12.2026</span><a class="cta v" href="/go/az-de-4ea6c3bb28/" rel="sponsored nofollow noopener" target="_blank">Amazon.de</a></div></article>
 <article class="cmp-c v"><div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot Ranger</h3></div>
 <div class="cmp-body"><a href="/go/az-de-cba2aade06/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot-ranger.webp" alt="Ranger" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>3-in-1 chassis</li></ul><p><strong>−</strong></p><ul><li>Older RJ25 line</li></ul><p><strong>Main drawback:</strong> Not mBot2 CyberPi bus.</p></div></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>3-in-1-Chassis</li></ul><p><strong>−</strong></p><ul><li>Ältere RJ25-Linie</li></ul><p><strong>Hauptnachteil:</strong> Kein mBot2-CyberPi-Bus.</p></div></div>
 <div class="cmp-foot"><span class="price"><b>≈ 180 €</b></span><span class="when">19.12.2026</span><a class="cta v" href="/go/az-de-cba2aade06/" rel="sponsored nofollow noopener" target="_blank">Amazon.de</a></div></article>
 <article class="cmp-c v"><div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot2 Rover</h3></div>
 <div class="cmp-body"><a href="/go/az-de-4ea6c3bb28/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/models/makeblock-mbot2.webp" alt="Rover add-on" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Off-road upgrade</li></ul><p><strong>−</strong></p><ul><li>Needs mBot2 base</li></ul><p><strong>Main drawback:</strong> Extension, not standalone robot.</p></div></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Gelände-Upgrade</li></ul><p><strong>−</strong></p><ul><li>Braucht mBot2-Basis</li></ul><p><strong>Hauptnachteil:</strong> Erweiterung, kein Solo-Roboter.</p></div></div>
 <div class="cmp-foot"><span class="price"><b>158,90 €</b></span><span class="when">19.12.2026</span><a class="cta v" href="/go/az-de-4ea6c3bb28/" rel="sponsored nofollow noopener" target="_blank">Amazon.de</a></div></article>
 </div></div></section>
 
-<div class="tableau empile"><table><thead><tr><th>Product</th><th>Price (19.12.2026)</th><th>Shop</th></tr></thead><tbody>
+<div class="tableau empile"><table><thead><tr><th>Produkt</th><th>Preis (19.12.2026)</th><th>Shop</th></tr></thead><tbody>
 <tr><td>mBot2</td><td>158,90 €</td><td><a href="/go/az-de-4ea6c3bb28/">→</a></td></tr>
 <tr><td>mBot Ranger</td><td>≈ 180 €</td><td><a href="/go/az-de-cba2aade06/">→</a></td></tr>
 <tr><td>mBot classic</td><td>89,99 €</td><td><a href="/go/az-de-cba2aade06/">→</a></td></tr>

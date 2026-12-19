@@ -45,15 +45,15 @@ Unter „LEGO-Roboter“ meinen wir vor allem **[LEGO Education](/de/marke-lego-
 <div class="rx"><div class="cmp">
 <article class="cmp-c v"><div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot</h3></div>
 <div class="cmp-body"><a href="/go/az-de-cba2aade06/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Scratch / mBlock</li></ul><p><strong>−</strong></p><ul><li>Limited Python</li></ul><p><strong>Main drawback:</strong> RJ25 not on mBot2.</p></div></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Scratch / mBlock</li></ul><p><strong>−</strong></p><ul><li>Wenig Python</li></ul><p><strong>Hauptnachteil:</strong> RJ25 nicht auf mBot2.</p></div></div>
 <div class="cmp-foot"><span class="price"><b>89,99 €</b></span><span class="when">19.12.2026</span><a class="cta v" href="/go/az-de-cba2aade06/" rel="sponsored nofollow noopener" target="_blank">Amazon.de</a></div></article>
 <article class="cmp-c v"><div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot2</h3></div>
 <div class="cmp-body"><a href="/go/az-de-4ea6c3bb28/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot2.webp" alt="mBot2" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Python, CyberPi</li></ul><p><strong>−</strong></p><ul><li>Higher price</li></ul><p><strong>Main drawback:</strong> mBuild only.</p></div></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Python, CyberPi</li></ul><p><strong>−</strong></p><ul><li>Höherer Preis</li></ul><p><strong>Hauptnachteil:</strong> Nur mBuild-Erweiterungen.</p></div></div>
 <div class="cmp-foot"><span class="price"><b>158,90 €</b></span><span class="when">19.12.2026</span><a class="cta v" href="/go/az-de-4ea6c3bb28/" rel="sponsored nofollow noopener" target="_blank">Amazon.de</a></div></article>
 <article class="cmp-c v"><div class="brand"><b>LEGO Education</b></div><div><h3 class="pname">SPIKE Essential</h3></div>
 <div class="cmp-body"><a href="/go/az-de-b6f9fd4c97/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/lego-spike-essential.webp" alt="SPIKE Essential" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Technic building</li></ul><p><strong>−</strong></p><ul><li>Reseller stock</li></ul><p><strong>Main drawback:</strong> Not sold direct by LEGO.</p></div></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Technic-Bauweise</li></ul><p><strong>−</strong></p><ul><li>Händlerabhängig</li></ul><p><strong>Hauptnachteil:</strong> Nicht direkt von LEGO.</p></div></div>
 <div class="cmp-foot"><span class="price"><b>Händler prüfen</b></span><span class="when">19.12.2026</span><a class="cta v" href="/go/az-de-b6f9fd4c97/" rel="sponsored nofollow noopener" target="_blank">Amazon.de</a></div></article>
 </div></div>
 </section>

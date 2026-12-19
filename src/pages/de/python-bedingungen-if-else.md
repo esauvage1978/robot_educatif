@@ -460,6 +460,12 @@ else:
 
 Du beherrschst **Verzweigungen**; [Lektion 5 — for- und while-Schleifen](/python-boucles-for-while/) **wiederholt** Code (mehrere Versuche beim Zahlraten, Listen durchlaufen). Anschließend das [Terminal-Miniprojekt Zahlraten](/de/python-mini-terminalspiel/) mit `if`, `while` und `random`. Zur Serie: [Python-Hub](/programmation/python/), [Listen und Zeichenketten](/python-listes-et-chaines/) (Lektion 7), [Galgenmännchen](/programmation/pendu/) und [Schiffe versenken](/programmation/bataille-navale/). Eingabe auffrischen: [Lektion 3](/de/python-datentypen-eingabe/).
 
+## Amazon (Partner)
+
+Preise bei Amazon ändern sich — Edition und Angebot vor dem Kauf prüfen.
+
+- <a href="/go/az-de-06cde53fe7" rel="sponsored nofollow noopener" class="affiliate-link">Python-Projekt- und Spielebücher bei Amazon.de</a>
+
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
 <p>Mindestens fünf Übungen pro Schwierigkeitsstufe, dann dieselben Vergleiche im <a href="/de/python-mini-terminalspiel/">Zahlraten</a>-Miniprojekt — wenn Menüs und Notenketten sitzen, sind <strong>Schleifen</strong> der nächste Schritt ohne Vergleiche neu zu lernen.</p>
@@ -472,11 +478,5 @@ Du beherrschst **Verzweigungen**; [Lektion 5 — for- und while-Schleifen](/pyth
 <details class="gt-fold gt-fold--faq"><summary>Warum greift mein Zahlen-if nicht?</summary><p><code>input()</code> liefert Text — vor Zahlenvergleichen <code>int()</code> oder <code>float()</code> nutzen.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>IndentationError?</summary><p>Jede Zeile im Block braucht dieselbe zusätzliche Einrückung (meist vier Leerzeichen) unter der Zeile mit <code>:</code>.</p></details>
 </section>
-
-## Amazon (Partner)
-
-Preise bei Amazon ändern sich — Edition und Angebot vor dem Kauf prüfen.
-
-- <a href="/go/az-de-06cde53fe7" rel="sponsored nofollow noopener" class="affiliate-link">Python-Projekt- und Spielebücher bei Amazon.de</a>
 
 *Emmanuel Sauvage — aktualisiert am 31. Oktober 2026.*

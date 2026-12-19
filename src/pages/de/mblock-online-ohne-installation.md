@@ -119,25 +119,7 @@ Die Makeblock-Bildungsroboter lassen sich von `ide.mblock.cc` aus programmieren.
 - **[Makeblock mBot2 CyberPi (ca. 10–14 Jahre)](https://www.amazon.de/dp/B0919F9CKS?tag=roboteducat00-21)** — Farbdisplay, Wi‑Fi, Akku · Blöcke & Python
 - **[Makeblock Codey Rocky (ca. 6–12 Jahre)](https://www.amazon.de/dp/B07CGH8NZ7?tag=roboteducat00-21)** — sofort spielbereit, LED-Matrix · Scratch & Python
 
-<h2 id="faq">7. FAQ — mBlock online</h2>
-
-### Wie öffne ich mBlock online kostenlos?
-
-Öffnen Sie **https://ide.mblock.cc** in Chrome oder Edge, klicken Sie oben links auf das **Globus**-Symbol und wählen Sie Ihre Sprache.
-
-### Kann ich einen echten mBot mit mBlock online programmieren?
-
-Ja: mBot per USB anschließen, unten links auf **Verbinden** klicken und die **mLink**-Bridge (oder die Chromebook-Erweiterung) zum Hochladen nutzen.
-
-### Wie speichere ich ein Projekt ohne Konto?
-
-**Datei → Auf dem Computer speichern**, um die lokale `.mblock`-Datei zu erhalten.
-
-### Wann ist die PC/Mac-Version besser?
-
-Immer wenn Sie offline arbeiten oder die USB-Firmware des mBot aktualisieren müssen: siehe [mBlock 5 kostenlos herunterladen](/de/mblock-5-kostenlos-herunterladen/).
-
-## Tipps für den Unterricht mit ide.mblock.cc
+<h2 id="unterricht">7. Tipps für den Unterricht mit ide.mblock.cc</h2>
 
 Auf gesperrten Schul-PCs: **https://ide.mblock.cc/** als Lesezeichen und nur die **mLink**-Chromebook-Erweiterung bzw. die leichte Windows/Mac-Bridge installieren, wenn USB nötig ist. Schüler sollen am Sitzungsende eine .mblock-Kopie auf USB oder in die Cloud speichern — der Browser-Cache allein ist kein Backup.
 
@@ -203,8 +185,12 @@ Weitere Hilfe: [mBlock 5 unter Windows installieren](/de/mblock-5-installieren-w
 
 *Autor: Emmanuel Sauvage.*
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Lesezeichen ide.mblock.cc auf gesperrten Schul-PCs spart Admin-Anfragen.</p></div></article></div></section>
-<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Falsche Sprache?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Globus-Symbol zum Wechseln.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Ohne USB?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Blöcke sichtbar; Upload braucht USB/mLink.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Firefox reicht?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein für WebSerial.</p></div></details></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>ide.mblock.cc</strong> als Lesezeichen auf gesperrten Schul-PCs ersetzt oft eine 1-GB-Installation — Chrome/Edge, <strong>Datei → Auf dem Computer speichern</strong> und nur <strong>mLink</strong> für USB. Firmware-Updates und CH340: <a href="/de/mblock-5-kostenlos-herunterladen/">Desktop mBlock 5</a>.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">mBlock online kostenlos öffnen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><strong>https://ide.mblock.cc</strong> in Chrome oder Edge, Globus → Sprache.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Echten mBot online programmieren?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>USB, <strong>Verbinden</strong>, <strong>mLink</strong> oder Chromebook-Erweiterung zum Upload.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Ohne Konto speichern?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><strong>Datei → Auf dem Computer speichern</strong> (.mblock lokal).</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Falsche Sprache?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Globus oben links.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Ohne USB?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Blöcke ja; Hochladen braucht USB/mLink.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Firefox reicht?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein für WebSerial — Chrome oder Edge.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wann Desktop-App?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Offline, Firmware, CH340 — <a href="/de/mblock-5-kostenlos-herunterladen/">mBlock 5 Download</a>.</p></div></details></div></section>
 
