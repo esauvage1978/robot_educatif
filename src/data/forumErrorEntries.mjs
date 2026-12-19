@@ -1,7 +1,7 @@
 /** Fiches codes erreurs / forums communautaires (complément doc officielle) */
 
 function t(fr, en = fr) {
-	return { fr, en, de: en, it: en, es: en };
+	return { fr, en, de: en, it: en, es: en, nl: en };
 }
 
 function tools(label) {

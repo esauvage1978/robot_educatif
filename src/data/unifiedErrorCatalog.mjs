@@ -847,3 +847,492 @@ export function buildRenderEntries(lang = 'fr') {
 		error_code_key: e.error_code,
 	}));
 }
+
+/** @typedef {'fr'|'en'|'de'|'it'|'es'|'nl'} ErrorPageLang */
+
+/** Routes et libellés UI des pages code erreur par langue de publication */
+export const ERROR_PAGE_LOCALES = {
+	fr: {
+		lang: 'fr',
+		layoutLang: 'fr',
+		homeHref: '/',
+		hubHref: '/domotique/',
+		hubLabel: 'Domotique',
+		errorHubHref: '/domotique/codes-erreurs-depannage-zigbee-home-assistant-shelly/',
+		errorHubLabel: 'Codes erreurs & dépannage',
+		articlePrefix: '/domotique/code-erreur/',
+		homeName: 'Accueil',
+		ui: {
+			answer30: 'La réponse en 30 secondes',
+			causes: 'Causes fréquentes',
+			steps: 'Étapes de dépannage pas à pas',
+			prevention: 'Prévention et stabilité à long terme',
+			conclusionTitle: 'En résumé',
+			faqTitle: 'Questions fréquentes',
+			readAlso: 'À lire aussi',
+			related: 'Autres codes erreur',
+			firstTry: 'Première action à tenter',
+			metaUpdated: 'Mis à jour le',
+			hubCross: 'Répertoire codes erreurs',
+			dongleGuide: 'Comparatif dongles Zigbee',
+			beginnerGuide: 'Guide débuter en domotique',
+			progHub: 'Hub programmation robots',
+		},
+	},
+	en: {
+		lang: 'en',
+		layoutLang: 'en',
+		homeHref: '/en/',
+		hubHref: '/en/smart-home/',
+		hubLabel: 'Smart home',
+		errorHubHref: '/en/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/',
+		errorHubLabel: 'Error codes',
+		articlePrefix: '/en/smart-home/error/',
+		homeName: 'Home',
+		ui: {
+			answer30: 'The answer in 30 seconds',
+			causes: 'Common causes',
+			steps: 'Step-by-step troubleshooting',
+			prevention: 'Prevention and long-term stability',
+			conclusionTitle: 'Bottom line',
+			faqTitle: 'Frequently asked questions',
+			readAlso: 'Read also',
+			related: 'Other error codes',
+			firstTry: 'First thing to try',
+			metaUpdated: 'Updated',
+			hubCross: 'Error codes hub',
+			dongleGuide: 'Best Zigbee USB sticks for Home Assistant',
+			beginnerGuide: 'Smart home beginner guide',
+			progHub: 'Programming hub (robots)',
+		},
+	},
+	de: {
+		lang: 'de',
+		layoutLang: 'de',
+		homeHref: '/de/',
+		hubHref: '/de/smart-home/',
+		hubLabel: 'Smart Home',
+		errorHubHref: '/de/smart-home/fehlercodes-zigbee-home-assistant-shelly/',
+		errorHubLabel: 'Fehlercodes',
+		articlePrefix: '/de/smart-home/error/',
+		homeName: 'Startseite',
+		ui: {
+			answer30: 'Die Antwort in 30 Sekunden',
+			causes: 'Häufige Ursachen',
+			steps: 'Schritt-für-Schritt-Anleitung',
+			prevention: 'Vorbeugung und dauerhafte Stabilität',
+			conclusionTitle: 'Kurz zusammengefasst',
+			faqTitle: 'Häufige Fragen',
+			readAlso: 'Weiterführende Artikel',
+			related: 'Weitere Fehlercodes',
+			firstTry: 'Erster Versuch',
+			metaUpdated: 'Aktualisiert am',
+			hubCross: 'Fehlercode-Übersicht',
+			dongleGuide: 'Zigbee-Sticks für Home Assistant',
+			beginnerGuide: 'Smart-Home-Einstieg',
+			progHub: 'Programmierung (Roboter)',
+		},
+	},
+	es: {
+		lang: 'es',
+		layoutLang: 'es',
+		homeHref: '/es/',
+		hubHref: '/es/domotica/',
+		hubLabel: 'Domótica',
+		errorHubHref: '/es/domotica/codigos-error-solucion-zigbee-home-assistant-shelly/',
+		errorHubLabel: 'Códigos de error',
+		articlePrefix: '/es/domotica/error/',
+		homeName: 'Inicio',
+		ui: {
+			answer30: 'La respuesta en 30 segundos',
+			causes: 'Causas frecuentes',
+			steps: 'Pasos de diagnóstico',
+			prevention: 'Prevención y estabilidad',
+			conclusionTitle: 'En resumen',
+			faqTitle: 'Preguntas frecuentes',
+			readAlso: 'También te puede interesar',
+			related: 'Otros códigos de error',
+			firstTry: 'Primer paso a probar',
+			metaUpdated: 'Actualizado el',
+			hubCross: 'Índice de códigos de error',
+			dongleGuide: 'Mejores dongles Zigbee',
+			beginnerGuide: 'Guía para empezar en domótica',
+			progHub: 'Hub de programación',
+		},
+	},
+	it: {
+		lang: 'it',
+		layoutLang: 'it',
+		homeHref: '/it/',
+		hubHref: '/it/domotica/',
+		hubLabel: 'Domotica',
+		errorHubHref: '/it/domotica/codici-errore-risoluzione-zigbee-home-assistant-shelly/',
+		errorHubLabel: 'Codici errore',
+		articlePrefix: '/it/domotica/error/',
+		homeName: 'Home',
+		ui: {
+			answer30: 'La risposta in 30 secondi',
+			causes: 'Cause frequenti',
+			steps: 'Passi di risoluzione',
+			prevention: 'Prevenzione e stabilità',
+			conclusionTitle: 'In sintesi',
+			faqTitle: 'Domande frequenti',
+			readAlso: 'Articoli correlati',
+			related: 'Altri codici errore',
+			firstTry: 'Prima azione da provare',
+			metaUpdated: 'Aggiornato il',
+			hubCross: 'Indice codici errore',
+			dongleGuide: 'Migliori chiavette Zigbee',
+			beginnerGuide: 'Guida domotica per principianti',
+			progHub: 'Hub programmazione',
+		},
+	},
+	nl: {
+		lang: 'nl',
+		layoutLang: 'en',
+		homeHref: '/nl/',
+		hubHref: '/nl/smart-home/',
+		hubLabel: 'Smart home',
+		errorHubHref: '/nl/smart-home/foutcodes-zigbee-home-assistant-shelly/',
+		errorHubLabel: 'Foutcodes',
+		articlePrefix: '/nl/smart-home/error/',
+		homeName: 'Home',
+		ui: {
+			answer30: 'Het antwoord in 30 seconden',
+			causes: 'Veelvoorkomende oorzaken',
+			steps: 'Stap-voor-stap oplossen',
+			prevention: 'Voorkomen en stabiliteit',
+			conclusionTitle: 'Samengevat',
+			faqTitle: 'Veelgestelde vragen',
+			readAlso: 'Lees ook',
+			related: 'Andere foutcodes',
+			firstTry: 'Eerste stap om te proberen',
+			metaUpdated: 'Bijgewerkt op',
+			hubCross: 'Overzicht foutcodes',
+			dongleGuide: 'Beste Zigbee-dongles',
+			beginnerGuide: 'Smart-home startersgids',
+			progHub: 'Programmeerhub',
+		},
+	},
+};
+
+/** @param {ErrorPageLang} lang */
+export function getErrorPageLocale(lang) {
+	return ERROR_PAGE_LOCALES[lang] ?? ERROR_PAGE_LOCALES.en;
+}
+
+function stripMdBold(text) {
+	return String(text || '').replace(/\*\*/g, '');
+}
+
+function pickEntryField(entry, field, lang) {
+	const raw = entry[field];
+	if (raw == null) return '';
+	if (typeof raw === 'string') return raw;
+	return pickLocalized(raw, lang);
+}
+
+function firstSentence(text) {
+	const t = stripMdBold(text).trim();
+	const m = t.match(/^[^.!?]+[.!?]/);
+	return m ? m[0].trim() : t.slice(0, 160);
+}
+
+function splitFixSteps(fixText) {
+	const plain = stripMdBold(fixText);
+	const parts = plain
+		.split(/(?:\d+\)\s*|\d+\.\s+|(?:^|\n)\s*[-•]\s+)/)
+		.map((s) => s.trim())
+		.filter((s) => s.length > 12);
+	if (parts.length >= 2) return parts;
+	return plain
+		.split(/(?<=[.!?])\s+/)
+		.map((s) => s.trim())
+		.filter((s) => s.length > 20)
+		.slice(0, 8);
+}
+
+function ecosystemLabel(stack, lang) {
+	const map = {
+		fr: { zigbee2mqtt: 'Zigbee2MQTT', zha: 'ZHA', shelly: 'Shelly', sonoff: 'Sonoff', homey: 'Homey', 'home-assistant': 'Home Assistant', wifi: 'Wi-Fi', matter: 'Matter', makeblock: 'mBlock', arduino: 'Arduino' },
+		en: { zigbee2mqtt: 'Zigbee2MQTT', zha: 'ZHA', shelly: 'Shelly', sonoff: 'Sonoff', homey: 'Homey', 'home-assistant': 'Home Assistant', wifi: 'Wi-Fi', matter: 'Matter', makeblock: 'mBlock', arduino: 'Arduino' },
+		de: { zigbee2mqtt: 'Zigbee2MQTT', zha: 'ZHA', shelly: 'Shelly', sonoff: 'Sonoff', homey: 'Homey', 'home-assistant': 'Home Assistant', wifi: 'WLAN', matter: 'Matter', makeblock: 'mBlock', arduino: 'Arduino' },
+		it: { zigbee2mqtt: 'Zigbee2MQTT', zha: 'ZHA', shelly: 'Shelly', sonoff: 'Sonoff', homey: 'Homey', 'home-assistant': 'Home Assistant', wifi: 'Wi-Fi', matter: 'Matter', makeblock: 'mBlock', arduino: 'Arduino' },
+		es: { zigbee2mqtt: 'Zigbee2MQTT', zha: 'ZHA', shelly: 'Shelly', sonoff: 'Sonoff', homey: 'Homey', 'home-assistant': 'Home Assistant', wifi: 'Wi-Fi', matter: 'Matter', makeblock: 'mBlock', arduino: 'Arduino' },
+		nl: { zigbee2mqtt: 'Zigbee2MQTT', zha: 'ZHA', shelly: 'Shelly', sonoff: 'Sonoff', homey: 'Homey', 'home-assistant': 'Home Assistant', wifi: 'Wi-Fi', matter: 'Matter', makeblock: 'mBlock', arduino: 'Arduino' },
+	}[lang] ?? {
+		zigbee2mqtt: 'Zigbee2MQTT',
+		zha: 'ZHA',
+		shelly: 'Shelly',
+		sonoff: 'Sonoff',
+		homey: 'Homey',
+		'home-assistant': 'Home Assistant',
+		wifi: 'Wi-Fi',
+		matter: 'Matter',
+		makeblock: 'mBlock',
+		arduino: 'Arduino',
+	};
+	const labels = map;
+	return (entryEcosystems) =>
+		(entryEcosystems || [])
+			.map((k) => labels[k] ?? k)
+			.filter(Boolean)
+			.join(', ');
+}
+
+function autoSubheadline(entry, lang, ctx) {
+	const { code, productLabel, brandName } = ctx;
+	const diff = entry.difficulty;
+	const time = pickLocalized(entry.time, lang) || entry.time;
+	const templates = {
+		fr: `Guide pour le code « ${code} » (${productLabel || brandName}) : symptômes concrets, diagnostic rapide et correctifs vérifiés — difficulté ${diff}/5, environ ${time} avec ${pickLocalized(entry.tools, lang) || 'les outils listés'}.`,
+		en: `Guide to « ${code} » on ${productLabel || brandName}: what you see, how to diagnose it, and fixes that work in real setups — difficulty ${diff}/5, about ${time}.`,
+		de: `Hilfe bei « ${code} » (${productLabel || brandName}): Symptome, Diagnose und erprobte Schritte — Schwierigkeit ${diff}/5, etwa ${time}.`,
+		it: `Scheda per « ${code} » su ${productLabel || brandName}: sintomi, diagnosi e correzioni testate — difficoltà ${diff}/5, circa ${time}.`,
+		es: `Guía para « ${code} » en ${productLabel || brandName}: síntomas, diagnóstico y soluciones comprobadas — dificultad ${diff}/5, unos ${time}.`,
+		nl: `Gids voor « ${code} » op ${productLabel || brandName}: symptomen, diagnose en bewezen stappen — moeilijkheid ${diff}/5, ongeveer ${time}.`,
+	};
+	return templates[lang] ?? templates.en;
+}
+
+function autoAnswer30(entry, lang, ctx) {
+	const symptoms = stripMdBold(pickEntryField(entry, 'symptoms', lang));
+	const fix = stripMdBold(pickEntryField(entry, 'fix', lang));
+	const symShort = firstSentence(symptoms);
+	const firstStep = splitFixSteps(fix)[0] || firstSentence(fix);
+	const stacks = ecosystemLabel(lang)(entry.ecosystem);
+	const templates = {
+		fr: `**Diagnostic express :** ${symShort} **Première action :** ${firstStep}${stacks ? ` (contexte : ${stacks}).` : '.'}`,
+		en: `**Quick read:** ${symShort} **First step:** ${firstStep}${stacks ? ` (stack: ${stacks}).` : '.'}`,
+		de: `**Kurzdiagnose:** ${symShort} **Erster Schritt:** ${firstStep}${stacks ? ` (System: ${stacks}).` : '.'}`,
+		it: `**Diagnosi rapida:** ${symShort} **Primo passo:** ${firstStep}${stacks ? ` (stack: ${stacks}).` : '.'}`,
+		es: `**Diagnóstico rápido:** ${symShort} **Primer paso:** ${firstStep}${stacks ? ` (stack: ${stacks}).` : '.'}`,
+		nl: `**Snelle diagnose:** ${symShort} **Eerste stap:** ${firstStep}${stacks ? ` (stack: ${stacks}).` : '.'}`,
+	};
+	return templates[lang] ?? templates.en;
+}
+
+function buildCauseParagraphs(entry, lang, ctx) {
+	const symptoms = pickEntryField(entry, 'symptoms', lang);
+	const stacks = ecosystemLabel(lang)(entry.ecosystem);
+	const cat = entry.category_slug;
+	const mains = cat === 'micromodules-relais';
+	const robot = cat === 'robots-educatifs';
+	const textByLang = {
+		fr: [
+			`Sur ${ctx.productLabel || ctx.brandName}, le message « ${ctx.code} » apparaît le plus souvent lorsque la configuration (réseau, alimentation ou paramétrage logiciel) ne correspond plus à ce que l’appareil attend. Les symptômes décrits ici : ${firstSentence(symptoms)}`,
+			`Avant d’ouvrir le boîtier ou de réinitialiser l’appareil, notez le contexte : mise à jour récente, changement de box Wi-Fi, migration Zigbee2MQTT ↔ ZHA, ou coupure secteur. Ces événements expliquent une grande partie des retours communautaires pour la marque ${ctx.brandName}.`,
+			mains
+				? `Les micromodules sur secteur 230 V ajoutent une cause matérielle fréquente : charge LED trop faible, neutre absent, ou conducteurs serrés au bornier. Ne travaillez jamais sous tension ; coupez le disjoncteur du circuit et vérifiez l’absence de tension.`
+				: robot
+					? `En classe ou à la maison, les robots éducatifs partagent les mêmes pièges : mauvais port USB, câble charge seule, moniteur série ouvert pendant le téléversement, ou polarité moteur inversée dans mBlock.`
+					: `Pour la domotique radio (${stacks || 'Zigbee / Wi-Fi'}), les causes classiques restent la portée radio (LQI bas), un coordinateur saturé, un firmware ou un convertisseur obsolète, ou un appareil « fantôme » encore listé dans l’interface.`,
+			`Comparez toujours l’heure indiquée dans les journaux avec l’instant où l’erreur se produit (appairage, automatisation, réveil sur pile). Cela évite de confondre un timeout Zigbee avec une coupure secteur ou une panne cloud temporaire.`,
+			`Si le message réapparaît après une coupure électrique, inspectez d’abord alimentation et routeurs radio avant de réinitialiser ${ctx.productLabel || ctx.brandName} : une réinitialisation usine efface parfois des calibrages utiles (Shelly cover, vanne Aqara, offset Hue).`,
+			`Croisez cette fiche avec le répertoire des codes erreurs du site : un libellé proche sur une autre marque (Sonoff, Shelly, Homey, Arduino/mBot) oriente souvent vers la même classe de panne réseau ou d’alimentation.`,
+		],
+		en: [
+			`On ${ctx.productLabel || ctx.brandName}, « ${ctx.code} » usually means something in the stack no longer matches how the device was installed: network, power, or app settings. Typical pattern: ${firstSentence(symptoms)}`,
+			`Before factory resets, write down recent changes: router swap, VLAN rules, Zigbee channel edits, or moving from Zigbee2MQTT to ZHA (or the reverse). Those migrations trigger many ${ctx.brandName} support threads.`,
+			mains
+				? `Mains-powered modules often fail because of marginal LED loads, missing neutral, or loose terminations. Switch the breaker off and prove the circuit is dead before opening the wall box.`
+				: robot
+					? `Educational robots usually fail for mundane reasons: wrong COM port, charge-only USB cable, serial monitor left open, or inverted motor polarity in mBlock.`
+					: `For wireless gear (${stacks || 'Zigbee / Wi-Fi'}), check radio range (low LQI), overloaded coordinators, outdated firmware/converters, and ghost devices still paired in the UI.`,
+			`Line up log timestamps with what you were doing (pairing, automation, battery wake-up). It separates Zigbee timeouts from cloud outages or Wi-Fi drops.`,
+			`If the fault returns after a power cut, check supplies and radio routers before factory-resetting ${ctx.productLabel || ctx.brandName}—resets can wipe useful calibrations.`,
+			`Cross-check the site’s error-code index: similar wording on another brand (Sonoff, Shelly, Homey, Arduino/mBot) often points to the same network or power issue class.`,
+		],
+	};
+	const pack = textByLang[lang] ?? textByLang.en;
+	if (lang !== 'fr' && lang !== 'en') {
+		return pack;
+	}
+	return pack;
+}
+
+function buildPreventionParagraphs(entry, lang, ctx) {
+	const fix = pickEntryField(entry, 'fix', lang);
+	const templates = {
+		fr: [
+			`Après résolution, documentez la version firmware, le canal Zigbee ou le VLAN utilisé, et la position des routeurs alimentés (prises ou ampoules sur secteur). Une capture d’écran de l’app ou de Home Assistant accélère le prochain diagnostic.`,
+			`Planifiez une vérification légère chaque trimestre : pile des capteurs, disque du serveur Home Assistant, sauvegardes, et suppression des appareils retirés physiquement. Cela limite la réapparition de « ${ctx.code} » sur ${ctx.productLabel || ctx.brandName}.`,
+			`Conservez le lien vers cette fiche et le hub de codes erreurs ; en cas de doute sur le câblage 230 V ou la garantie constructeur, arrêtez-vous et utilisez le SAV officiel plutôt qu’une manipulation risquée.`,
+			`Pour les installations Home Assistant auto-hébergées, surveillez aussi l’espace disque du Recorder et la charge CPU lors des mises à jour : une base SQLite saturée peut provoquer des timeouts qui ressemblent à une panne d’appareil Zigbee ou Wi-Fi.`,
+			firstSentence(fix),
+		],
+		en: [
+			`After it works again, note firmware versions, Zigbee channel, VLAN layout, and where mains-powered routers sit. Screenshots from the vendor app or Home Assistant save time next incident.`,
+			`Quarterly housekeeping helps: sensor batteries, HA disk space, backups, and deleting hardware you removed. That keeps « ${ctx.code} » from returning on ${ctx.productLabel || ctx.brandName}.`,
+			`Bookmark this article and the error-code hub. If wiring or warranty is unclear, stop and use official support instead of risky guesses.`,
+			`On self-hosted Home Assistant, watch Recorder disk use and CPU during updates—a full SQLite database can cause timeouts that mimic flaky Zigbee or Wi-Fi gear.`,
+			firstSentence(fix),
+		],
+	};
+	return templates[lang] ?? templates.en;
+}
+
+function buildAutoConclusion(entry, lang, ctx) {
+	const templates = {
+		fr: `Le code « ${ctx.code} » sur ${ctx.productLabel || ctx.brandName} se résout en suivant d’abord la piste la plus simple (alimentation, réseau, proximité radio ou port USB), puis les étapes détaillées ci-dessus. Si le symptôme persiste après deux tentatives documentées, orientez-vous vers le SAV constructeur en conservant les journaux et photos du câblage.`,
+		en: `For « ${ctx.code} » on ${ctx.productLabel || ctx.brandName}, start with the boring fixes—power, network, radio range, or the correct USB port—then work through the steps above. If it still fails after two logged attempts, contact the manufacturer with screenshots and logs.`,
+		de: `Bei « ${ctx.code} » auf ${ctx.productLabel || ctx.brandName} zuerst Strom, Netz und Funkreichweite prüfen, dann die Schritte oben. Bleibt der Fehler nach zwei protokollierten Versuchen, den Hersteller-Support mit Logs kontaktieren.`,
+		it: `Per « ${ctx.code} » su ${ctx.productLabel || ctx.brandName}, partite da alimentazione, rete e portata radio, poi seguite i passi sopra. Se persiste dopo due tentativi documentati, contattate l’assistenza con log e screenshot.`,
+		es: `Con « ${ctx.code} » en ${ctx.productLabel || ctx.brandName}, empiece por alimentación, red y alcance radio; luego los pasos anteriores. Si sigue tras dos intentos registrados, contacte con soporte con capturas y registros.`,
+		nl: `Bij « ${ctx.code} » op ${ctx.productLabel || ctx.brandName}: begin met stroom, netwerk en bereik, volg daarna de stappen hierboven. Blijft het na twee pogingen, neem contact op met support met logs.`,
+	};
+	return templates[lang] ?? templates.en;
+}
+
+function buildDefaultFaq(entry, lang, ctx) {
+	const symptoms = pickEntryField(entry, 'symptoms', lang);
+	const fix = pickEntryField(entry, 'fix', lang);
+	const caution = pickEntryField(entry, 'caution', lang);
+	const sav = pickEntryField(entry, 'savNote', lang);
+	const q = {
+		fr: [
+			{ question: `Que signifie « ${ctx.code} » sur ${ctx.productLabel || ctx.brandName} ?`, answer: symptoms },
+			{ question: `Quelle est la première chose à essayer ?`, answer: splitFixSteps(fix)[0] || fix },
+			{
+				question: `Faut-il contacter le SAV constructeur ?`,
+				answer:
+					sav ||
+					(caution
+						? `${caution} Si l’appareil est sous garantie, privilégiez le support officiel avant d’ouvrir le boîtier.`
+						: `Si les étapes ci-dessus échouent deux fois, contactez le support ${ctx.brandName} avec photos et version firmware.`),
+			},
+			{
+				question: `Combien de temps prend la réparation ?`,
+				answer: `Comptez environ ${pickLocalized(entry.time, lang) || entry.time} pour un diagnostic méthodique (difficulté ${entry.difficulty}/5).`,
+			},
+		],
+		en: [
+			{ question: `What does « ${ctx.code} » mean on ${ctx.productLabel || ctx.brandName}?`, answer: symptoms },
+			{ question: `What should I try first?`, answer: splitFixSteps(fix)[0] || fix },
+			{
+				question: `Should I contact manufacturer support?`,
+				answer:
+					sav ||
+					(caution
+						? `${caution} If the device is in warranty, use official support before opening the enclosure.`
+						: `If the steps above fail twice, contact ${ctx.brandName} support with photos and firmware version.`),
+			},
+			{
+				question: `How long does troubleshooting take?`,
+				answer: `Plan roughly ${pickLocalized(entry.time, lang) || entry.time} for a careful pass (difficulty ${entry.difficulty}/5).`,
+			},
+		],
+	};
+	const pack = q[lang] ?? q.en;
+	return pack.map((item) => ({ question: item.question, answer: stripMdBold(item.answer) }));
+}
+
+function buildReadAlsoLinks(locale) {
+	const { lang, ui, errorHubHref, hubHref } = locale;
+	const dongle = {
+		fr: '/domotique/meilleur-dongle-zigbee-home-assistant/',
+		en: '/en/smart-home/best-zigbee-usb-stick-home-assistant/',
+		de: '/de/smart-home/bester-zigbee-stick-home-assistant/',
+		es: '/es/domotica/mejor-dongle-zigbee-home-assistant/',
+		it: '/it/domotica/miglior-dongle-zigbee-home-assistant/',
+		nl: '/nl/smart-home/beste-zigbee-dongle-home-assistant/',
+	}[lang];
+	const beginner = {
+		fr: '/domotique/debuter-en-domotique-guide-complet/',
+		en: '/en/smart-home/smart-home-beginner-guide/',
+		de: '/de/smart-home/smart-home-einstieg/',
+		es: '/es/domotica/empezar-domotica-guia-completa/',
+		it: '/it/domotica/iniziare-domotica-guida-completa/',
+		nl: '/nl/smart-home/smart-home-beginnen/',
+	}[lang];
+	const prog = {
+		fr: '/programmation/',
+		en: '/en/programming/',
+		de: '/de/programmierung/',
+		es: '/es/programacion/',
+		it: '/it/programmazione/',
+		nl: '/nl/programmeren/',
+	}[lang];
+	return [
+		{
+			href: errorHubHref,
+			title: ui.hubCross,
+			img: '/images/blog-thumbnails/mblock-depannage-codes-erreurs-mbot-arduino.webp',
+		},
+		{
+			href: dongle || hubHref,
+			title: ui.dongleGuide,
+			img: '/images/models/sonoff-zbdongle-e.webp',
+		},
+		{
+			href: beginner || hubHref,
+			title: ui.beginnerGuide,
+			img: '/images/blog-thumbnails/erreurs-debutant-domotique-faq.webp',
+		},
+		{
+			href: prog,
+			title: ui.progHub,
+			img: '/images/products/mbot.webp',
+		},
+	].slice(0, 3);
+}
+
+/**
+ * Contenu éditorial structuré pour les pages /code-erreur/ et /error/ (toutes langues).
+ * @param {CatalogErrorEntry} entry
+ * @param {ErrorPageLang} lang
+ * @param {{ productLabel: string, brandName: string, heroImage: string }} ctx
+ */
+export function buildErrorPageModel(entry, lang, ctx) {
+	const locale = getErrorPageLocale(lang);
+	const code = errorCodeForLang(entry.error_code, lang);
+	const context = { ...ctx, code, brandName: ctx.brandName, productLabel: ctx.productLabel };
+	const sub =
+		pickEntryField(entry, 'subheadline', lang).trim() || autoSubheadline(entry, lang, context);
+	const answer30 =
+		pickEntryField(entry, 'answer30', lang).trim() || autoAnswer30(entry, lang, context);
+	const fixText = pickEntryField(entry, 'fix', lang);
+	const steps = splitFixSteps(fixText);
+	const sections = [
+		{ id: 'causes', title: locale.ui.causes, paragraphs: buildCauseParagraphs(entry, lang, context) },
+		{
+			id: 'steps',
+			title: locale.ui.steps,
+			paragraphs: [
+				lang === 'fr'
+					? `Prévoyez ${pickLocalized(entry.time, lang) || entry.time} et ${pickLocalized(entry.tools, lang) || 'les outils adaptés'}. Cochez chaque étape avant de passer à la suivante pour éviter les régressions (surtout sur Zigbee où un appairage partiel crée des doublons).`
+					: `Allow about ${pickLocalized(entry.time, lang) || entry.time} and gather ${pickLocalized(entry.tools, lang) || 'the right tools'}. Check off each step—partial Zigbee interviews create ghost devices.`,
+			],
+			steps,
+		},
+		{
+			id: 'prevention',
+			title: locale.ui.prevention,
+			paragraphs: buildPreventionParagraphs(entry, lang, context),
+		},
+	];
+	const conclusion =
+		pickEntryField(entry, 'conclusion', lang).trim() || buildAutoConclusion(entry, lang, context);
+	const customFaq = Array.isArray(entry.faq)
+		? entry.faq.map((item) => ({
+				question: pickLocalized(item.question, lang),
+				answer: stripMdBold(pickLocalized(item.answer, lang)),
+			}))
+		: [];
+	const faq = (customFaq.length >= 3 ? customFaq : buildDefaultFaq(entry, lang, context)).slice(0, 6);
+	const readAlso = buildReadAlsoLinks(locale);
+	const pageTitle = pickEntryField(entry, 'title', lang);
+	return {
+		locale,
+		code,
+		pageTitle,
+		sub,
+		answer30: stripMdBold(answer30),
+		sections,
+		conclusion,
+		faq,
+		readAlso,
+		symptoms: stripMdBold(pickEntryField(entry, 'symptoms', lang)),
+		fixPlain: stripMdBold(fixText),
+	};
+}
