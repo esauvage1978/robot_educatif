@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-08T09:42:17.658Z",
-  "pageCount": 1150,
+  "pageCount": 1152,
   "outbound": {
     "/about/": [
       {
@@ -110,12 +110,12 @@
     ],
     "/ca/accessories/": [
       {
-        "href": "/ca/joy-pi-note-2-raspberry-pi-5-unboxing/",
-        "title": "Joy-Pi Note II unboxing: Joy-IT's Raspberry Pi 5 8 GB laptop workshop, very complete and very well made"
-      },
-      {
         "href": "/ca/price-drops/",
         "title": "Price Drops"
+      },
+      {
+        "href": "/ca/joy-pi-note-2-raspberry-pi-5-unboxing/",
+        "title": "Joy-Pi Note II unboxing: Joy-IT's Raspberry Pi 5 8 GB laptop workshop, very complete and very well made"
       },
       {
         "href": "/ca/educational-robot-christmas-gifts-2026/",
@@ -146,16 +146,16 @@
     ],
     "/ca/black-friday/": [
       {
+        "href": "/ca/mblock-online-no-install/",
+        "title": "mBlock online (Canada): open ide.mblock.cc free, no install"
+      },
+      {
         "href": "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/",
         "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
         "href": "/ca/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
         "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
-      },
-      {
-        "href": "/ca/monkmakes-plant-monitor-unboxing/",
-        "title": "MonkMakes Plant Monitor unboxing: the plant sensor and two MonkMakes speakers in photos"
       }
     ],
     "/ca/educational-robot-christmas-gifts-2026/": [
@@ -182,8 +182,8 @@
         "title": "MonkMakes Plant Monitor unboxing: the plant sensor and two MonkMakes speakers in photos"
       },
       {
-        "href": "/ca/price-drops/",
-        "title": "Price Drops"
+        "href": "/ca/accessories/",
+        "title": "Accessories for the boards and robots already covered"
       }
     ],
     "/ca/": [
@@ -214,6 +214,20 @@
         "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       }
     ],
+    "/ca/mblock-online-no-install/": [
+      {
+        "href": "/ca/black-friday/",
+        "title": "Black Friday 2026 — educational robots and smart home"
+      },
+      {
+        "href": "/ca/monkmakes-plant-monitor-unboxing/",
+        "title": "MonkMakes Plant Monitor unboxing: the plant sensor and two MonkMakes speakers in photos"
+      },
+      {
+        "href": "/ca/smart-home/robot-vacuum-under-200/",
+        "title": "Best robot vacuums under CA$200: 2026 price comparison"
+      }
+    ],
     "/ca/monkmakes-plant-monitor-soil-moisture-sensor/": [
       {
         "href": "/ca/black-friday/",
@@ -224,22 +238,22 @@
         "title": "First steps with an ESP32 on ESPHome: wiring the Plant Monitor and adding it to the Homey Pro"
       },
       {
-        "href": "/ca/price-drops/",
-        "title": "Price Drops"
+        "href": "/ca/best-programmable-robot-for-kids/",
+        "title": "Best Programmable Robot FOR Kids"
       }
     ],
     "/ca/monkmakes-plant-monitor-unboxing/": [
-      {
-        "href": "/ca/black-friday/",
-        "title": "Black Friday 2026 — educational robots and smart home"
-      },
       {
         "href": "/ca/best-programmable-robot-for-kids/",
         "title": "Best Programmable Robot FOR Kids"
       },
       {
-        "href": "/ca/smart-home/esp32-smart-home-project-ideas/",
-        "title": "Esp32 Smart Home Project Ideas"
+        "href": "/ca/mblock-online-no-install/",
+        "title": "mBlock online (Canada): open ide.mblock.cc free, no install"
+      },
+      {
+        "href": "/ca/price-drops/how-we-measure/",
+        "title": "HOW WE Measure"
       }
     ],
     "/ca/price-drops/how-we-measure/": [
@@ -262,26 +276,26 @@
         "title": "Accessories for the boards and robots already covered"
       },
       {
-        "href": "/ca/best-programmable-robot-for-kids/",
-        "title": "Best Programmable Robot FOR Kids"
+        "href": "/ca/mblock-online-no-install/",
+        "title": "mBlock online (Canada): open ide.mblock.cc free, no install"
       },
       {
-        "href": "/ca/joy-pi-note-2-raspberry-pi-5-unboxing/",
-        "title": "Joy-Pi Note II unboxing: Joy-IT's Raspberry Pi 5 8 GB laptop workshop, very complete and very well made"
+        "href": "/ca/best-programmable-robot-for-kids/",
+        "title": "Best Programmable Robot FOR Kids"
       }
     ],
     "/ca/smart-home/esp32-smart-home-project-ideas/": [
       {
-        "href": "/ca/price-drops/how-we-measure/",
-        "title": "HOW WE Measure"
+        "href": "/ca/mblock-online-no-install/",
+        "title": "mBlock online (Canada): open ide.mblock.cc free, no install"
       },
       {
         "href": "/ca/monkmakes-plant-monitor-unboxing/",
         "title": "MonkMakes Plant Monitor unboxing: the plant sensor and two MonkMakes speakers in photos"
       },
       {
-        "href": "/ca/accessories/",
-        "title": "Accessories for the boards and robots already covered"
+        "href": "/ca/price-drops/how-we-measure/",
+        "title": "HOW WE Measure"
       }
     ],
     "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/": [
@@ -294,8 +308,8 @@
         "title": "Esp32 Smart Home Project Ideas"
       },
       {
-        "href": "/ca/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
-        "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
+        "href": "/ca/educational-robot-christmas-gifts-2026/",
+        "title": "Educational Robot Christmas Gifts 2026"
       }
     ],
     "/ca/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/": [
@@ -310,6 +324,20 @@
       {
         "href": "/ca/smart-home/esp32-smart-home-project-ideas/",
         "title": "Esp32 Smart Home Project Ideas"
+      }
+    ],
+    "/ca/smart-home/robot-vacuum-under-200/": [
+      {
+        "href": "/ca/smart-home/esp32-smart-home-project-ideas/",
+        "title": "Esp32 Smart Home Project Ideas"
+      },
+      {
+        "href": "/ca/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
+        "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
+      },
+      {
+        "href": "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       }
     ],
     "/calculateur-budget-robot-classe/": [
@@ -3181,7 +3209,7 @@
     "/en/best-robot-for-a-7-year-old/": [
       {
         "href": "/en/smart-home/robot-vacuum-under-200/",
-        "title": "Best robot vacuums under £200 / $200 in 2026"
+        "title": "Best robot vacuums under £200 / $200 in 2026: LiDAR compared"
       },
       {
         "href": "/en/python-intermediate-classes/",
@@ -5299,7 +5327,7 @@
       },
       {
         "href": "/en/smart-home/robot-vacuum-under-200/",
-        "title": "Best robot vacuums under £200 / $200 in 2026"
+        "title": "Best robot vacuums under £200 / $200 in 2026: LiDAR compared"
       },
       {
         "href": "/en/smart-home/error/mbot-stk500-getsync/",
@@ -5561,7 +5589,7 @@
     "/en/smart-home/connected-garage-door/": [
       {
         "href": "/en/smart-home/robot-vacuum-under-200/",
-        "title": "Best robot vacuums under £200 / $200 in 2026"
+        "title": "Best robot vacuums under £200 / $200 in 2026: LiDAR compared"
       },
       {
         "href": "/en/smart-home/which-smart-home-hub-for-beginners/",
@@ -5657,7 +5685,7 @@
       },
       {
         "href": "/en/smart-home/robot-vacuum-under-200/",
-        "title": "Best robot vacuums under £200 / $200 in 2026"
+        "title": "Best robot vacuums under £200 / $200 in 2026: LiDAR compared"
       },
       {
         "href": "/en/smart-home/raspberry-pi-pir-motion-sensor-lighting/",
@@ -5941,7 +5969,7 @@
       },
       {
         "href": "/en/smart-home/robot-vacuum-under-200/",
-        "title": "Best robot vacuums under £200 / $200 in 2026"
+        "title": "Best robot vacuums under £200 / $200 in 2026: LiDAR compared"
       }
     ],
     "/en/smart-home/": [
@@ -6283,7 +6311,7 @@
     "/en/smart-home/topics/": [
       {
         "href": "/en/smart-home/robot-vacuum-under-200/",
-        "title": "Best robot vacuums under £200 / $200 in 2026"
+        "title": "Best robot vacuums under £200 / $200 in 2026: LiDAR compared"
       },
       {
         "href": "/en/smart-home/error/aqara-interview-sleep/",
@@ -6339,7 +6367,7 @@
     "/en/smart-home/zigbee2mqtt-vs-zha-home-assistant/": [
       {
         "href": "/en/smart-home/robot-vacuum-under-200/",
-        "title": "Best robot vacuums under £200 / $200 in 2026"
+        "title": "Best robot vacuums under £200 / $200 in 2026: LiDAR compared"
       },
       {
         "href": "/en/smart-home/which-smart-home-hub-for-beginners/",
@@ -11435,7 +11463,7 @@
       },
       {
         "href": "/sinscrire-sur-mblock/",
-        "title": "S’inscrire sur mBlock 5 : compte, e-mail et âge"
+        "title": "Créer un compte mBlock 5 : inscription, e-mail et connexion"
       },
       {
         "href": "/python-pendu-4-boucle-partie/",
@@ -11649,7 +11677,7 @@
       },
       {
         "href": "/sinscrire-sur-mblock/",
-        "title": "S’inscrire sur mBlock 5 : compte, e-mail et âge"
+        "title": "Créer un compte mBlock 5 : inscription, e-mail et connexion"
       }
     ],
     "/suisse/": [
@@ -12367,7 +12395,7 @@
       },
       {
         "href": "/sinscrire-sur-mblock/",
-        "title": "S’inscrire sur mBlock 5 : compte, e-mail et âge"
+        "title": "Créer un compte mBlock 5 : inscription, e-mail et connexion"
       },
       {
         "href": "/domotique/debuter-domotique-par-ou-commencer/",
@@ -12461,7 +12489,7 @@
     "/matatalab-une-entreprise-innovante/": [
       {
         "href": "/quel-robot-acheter-enfant-10-ans-guide-achat/",
-        "title": "Robot enfant 10 ans : quel robot programmable offrir à Noël 2026 ?"
+        "title": "Robot jouet 10 ans : quel robot programmable offrir en 2026 ?"
       },
       {
         "href": "/domotique/code-erreur/tapo-p110-klap-1002/",
@@ -12871,7 +12899,7 @@
       },
       {
         "href": "/mblock-en-ligne-programmer-sans-installer/",
-        "title": "mBlock en ligne : programmer mBot sans installer"
+        "title": "mBlock en ligne gratuit : ouvrir ide.mblock.cc (Scratch, Python, sans install)"
       },
       {
         "href": "/robot-moins-de-100-euros/",
@@ -13343,7 +13371,7 @@
     "/python-listes-et-chaines/": [
       {
         "href": "/mblock-en-ligne-programmer-sans-installer/",
-        "title": "mBlock en ligne : programmer mBot sans installer"
+        "title": "mBlock en ligne gratuit : ouvrir ide.mblock.cc (Scratch, Python, sans install)"
       },
       {
         "href": "/domotique/code-erreur/ha-usb-probe-yellow/",
@@ -13735,7 +13763,7 @@
     "/raspberry-pi-4-quelle-version-memoire-acheter/": [
       {
         "href": "/quel-robot-acheter-enfant-10-ans-guide-achat/",
-        "title": "Robot enfant 10 ans : quel robot programmable offrir à Noël 2026 ?"
+        "title": "Robot jouet 10 ans : quel robot programmable offrir en 2026 ?"
       },
       {
         "href": "/blog/",
@@ -13847,7 +13875,7 @@
     "/robot-enfant-4-ans/": [
       {
         "href": "/meilleur-robot-programmable-enfant-2026/",
-        "title": "Meilleur robot programmable enfant (2026) : comparatif par âge de 5 à 14 ans"
+        "title": "Meilleur robot programmable enfant 2026 : comparatif par âge (5–14 ans)"
       },
       {
         "href": "/domotique/maison-connectee-2027-comparatif-home-assistant-homey-jeedom-alexa/",
@@ -13889,7 +13917,7 @@
     "/robot-pedagogique-ecole/": [
       {
         "href": "/meilleur-robot-programmable-enfant-2026/",
-        "title": "Meilleur robot programmable enfant (2026) : comparatif par âge de 5 à 14 ans"
+        "title": "Meilleur robot programmable enfant 2026 : comparatif par âge (5–14 ans)"
       },
       {
         "href": "/python-pendu-1-cahier-mot-masque/",
@@ -17615,7 +17643,7 @@
     "/ca/best-robot-for-a-7-year-old/": [
       {
         "href": "/ca/smart-home/robot-vacuum-under-200/",
-        "title": "Robot Vacuum Under 200"
+        "title": "Best robot vacuums under CA$200: 2026 price comparison"
       },
       {
         "href": "/ca/python-intermediate-classes/",
@@ -18897,20 +18925,6 @@
       },
       {
         "href": "/uk/smart-home/topics/",
-        "title": "Topics"
-      }
-    ],
-    "/ca/mblock-online-no-install/": [
-      {
-        "href": "/ca/robots-for-school/",
-        "title": "Robots FOR School"
-      },
-      {
-        "href": "/ca/brands/",
-        "title": "Brands"
-      },
-      {
-        "href": "/ca/smart-home/topics/",
         "title": "Topics"
       }
     ],
@@ -21579,7 +21593,7 @@
       },
       {
         "href": "/ca/smart-home/robot-vacuum-under-200/",
-        "title": "Robot Vacuum Under 200"
+        "title": "Best robot vacuums under CA$200: 2026 price comparison"
       },
       {
         "href": "/ca/smart-home/error/mbot-stk500-getsync/",
@@ -22107,7 +22121,7 @@
     "/ca/smart-home/connected-garage-door/": [
       {
         "href": "/ca/smart-home/robot-vacuum-under-200/",
-        "title": "Robot Vacuum Under 200"
+        "title": "Best robot vacuums under CA$200: 2026 price comparison"
       },
       {
         "href": "/ca/smart-home/which-smart-home-hub-for-beginners/",
@@ -22295,7 +22309,7 @@
       },
       {
         "href": "/ca/smart-home/robot-vacuum-under-200/",
-        "title": "Robot Vacuum Under 200"
+        "title": "Best robot vacuums under CA$200: 2026 price comparison"
       },
       {
         "href": "/ca/smart-home/raspberry-pi-pir-motion-sensor-lighting/",
@@ -22775,7 +22789,7 @@
       },
       {
         "href": "/ca/smart-home/robot-vacuum-under-200/",
-        "title": "Robot Vacuum Under 200"
+        "title": "Best robot vacuums under CA$200: 2026 price comparison"
       }
     ],
     "/uk/smart-home/": [
@@ -23156,20 +23170,6 @@
         "title": "Homey PRO RED Ring Recovery"
       }
     ],
-    "/ca/smart-home/robot-vacuum-under-200/": [
-      {
-        "href": "/ca/smart-home/connected-garage-door/",
-        "title": "Connected Garage Door"
-      },
-      {
-        "href": "/ca/smart-home/error/shelly-pro-3em-negative-power/",
-        "title": "Shelly PRO 3EM Negative Power"
-      },
-      {
-        "href": "/ca/smart-home/error/homey-pro-red-ring-recovery/",
-        "title": "Homey PRO RED Ring Recovery"
-      }
-    ],
     "/uk/smart-home/robot-vacuums/": [
       {
         "href": "/uk/mbot3-release-date-rumors-mbot2-rover-alternatives/",
@@ -23467,7 +23467,7 @@
     "/ca/smart-home/topics/": [
       {
         "href": "/ca/smart-home/robot-vacuum-under-200/",
-        "title": "Robot Vacuum Under 200"
+        "title": "Best robot vacuums under CA$200: 2026 price comparison"
       },
       {
         "href": "/ca/smart-home/error/aqara-interview-sleep/",
@@ -23579,7 +23579,7 @@
     "/ca/smart-home/zigbee2mqtt-vs-zha-home-assistant/": [
       {
         "href": "/ca/smart-home/robot-vacuum-under-200/",
-        "title": "Robot Vacuum Under 200"
+        "title": "Best robot vacuums under CA$200: 2026 price comparison"
       },
       {
         "href": "/ca/smart-home/which-smart-home-hub-for-beginners/",

@@ -1,13 +1,13 @@
 ---
 layout: ../../../layouts/EnPost.astro
-title: "Best robot vacuums under £200 / $200 in 2026"
-description: "Affordable LiDAR robots: Roborock Q7 M5, Dreame D9 Max Gen 2, Xiaomi S40C. Navigation, suction, Home Assistant integration—without made-up prices."
-updated: "24 October 2026"
+title: "Best robot vacuums under £200 / $200 in 2026: LiDAR compared"
+description: "Price comparison of LiDAR robot vacuums under about £200 or $200: Roborock Q7 M5, Dreame D9 Max Gen 2, Xiaomi S40C — navigation, suction and Home Assistant. Check listing price before you buy."
+updated: "19 December 2026"
 ---
 
-*Also available in [French](/domotique/robot-aspirateur-moins-de-200-euros/).*
+*Also available in [French](/domotique/robot-aspirateur-moins-de-200-euros/) and [Canada (CAD bands)](/ca/smart-home/robot-vacuum-under-200/).*
 
-A **capable robot under £200 or about $200** is realistic in 2026 if you insist on **LiDAR** and a proper app. We do not quote street prices here—they change daily; check retailers before you order.
+**Price comparison, not a live quote.** A solid **LiDAR robot under roughly £200 / $200 (US or UK listings)** is realistic in 2026 if you keep **LiDAR mapping** and a decent app. Street prices move daily — confirm the amount on the retailer page before you order; we do not invent “last checked” amounts here.
 
 ## Quick picks
 

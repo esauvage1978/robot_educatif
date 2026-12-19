@@ -1,7 +1,7 @@
 ---
-title: "mBlock en ligne : programmer mBot sans installer"
-headline: "mBlock en ligne (ide.mblock.cc) : programmer mBot sans rien installer"
-description: "mBlock en ligne gratuit sur ide.mblock.cc, en français : Chrome ou Edge, USB ou Bluetooth du mBot avec mLink, blocs Scratch et Python, sans rien installer."
+title: "mBlock en ligne gratuit : ouvrir ide.mblock.cc (Scratch, Python, sans install)"
+headline: "mBlock en ligne (ide.mblock.cc) : programmer sans rien installer"
+description: "Accès direct à ide.mblock.cc : mBlock en ligne gratuit en français, blocs Scratch et Python dans Chrome ou Edge, sans téléchargement ni compte obligatoire. Lien officiel + connexion mBot USB."
 pubDate: "2026-04-18"
 updatedDate: "2026-12-04"
 heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
@@ -37,9 +37,10 @@ faqSchema:
 ---
 
 <div class="callout-quick" style="border:2px solid #2563eb;border-radius:12px;padding:1rem 1.25rem;margin:0.75rem 0 1.5rem;background:#eff6ff;color:#1e293b;">
-<p style="margin:0 0 0.5rem;font-weight:700;font-size:1.05rem;">🚀 Accès direct à mBlock en ligne (gratuit, en français, sans compte obligatoire)</p>
+<p style="margin:0 0 0.75rem;font-size:1.05rem;margin-bottom:0.75rem;"><a href="https://ide.mblock.cc/" rel="noopener noreferrer" target="_blank" style="display:inline-block;font-weight:700;font-size:1.08rem;padding:0.55rem 1.1rem;border-radius:10px;background:#1d4ed8;color:#fff;text-decoration:none;">Ouvrir ide.mblock.cc (mBlock en ligne, gratuit)</a></p>
+<p style="margin:0 0 0.5rem;font-weight:700;font-size:1.05rem;">Accès direct sans installation</p>
 <ul style="margin:0 0 0.75rem;padding-left:1.2rem;">
-  <li><strong>Adresse officielle de l'éditeur Web :</strong> <a href="https://ide.mblock.cc/" rel="noopener noreferrer" target="_blank" style="font-weight:700;color:#1d4ed8;">Ouvrir ide.mblock.cc dans votre navigateur</a> (privilégiez <strong>Google Chrome</strong> ou <strong>Microsoft Edge</strong>).</li>
+  <li><strong>Éditeur Web officiel Makeblock :</strong> <a href="https://ide.mblock.cc/" rel="noopener noreferrer" target="_blank" style="font-weight:700;color:#1d4ed8;">ide.mblock.cc</a> dans <strong>Chrome</strong> ou <strong>Edge</strong> (Scratch 3 + Python sur appareils compatibles).</li>
   <li><strong>Langue française :</strong> cliquez sur l'icône <strong>🌐 Globe</strong> en haut à gauche → <strong>Français</strong>.</li>
   <li><strong>Sauvegarde sans inscription :</strong> menu <strong>Fichier → Enregistrer sur votre ordinateur</strong> (fichier <code>.mblock</code> local).</li>
   <li><strong>Vous préférez l'application complète hors ligne ?</strong> Consultez notre guide <a href="/telecharger-mblock-5-gratuit-guide-2026/">Télécharger mBlock 5 Gratuit (PC Windows 10/11, Mac)</a>.</li>
