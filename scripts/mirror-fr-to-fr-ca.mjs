@@ -183,9 +183,9 @@ function patchHtml(html, publicFrPath) {
 	);
 	out = out.replace(/<meta\b[^>]*property=["']og:url["'][^>]*>/i, `<meta property="og:url" content="${canonSelf}" />`);
 
-	// Prix EUR FR → pas de prix inventé ; garder CAD seulement si déjà tagué marché CA
+	// Prix EUR FR → pas de prix inventé (même balise uniquement — ne pas traverser le DOM)
 	out = out.replace(
-		/<(p|span|td|b)\b([^>]*\sdata-amazon-price="1"[^>]*)>[\s\S]*?€[\d.,\s–-]+[\s\S]*?<\/\1>/gi,
+		/<(p|span|td|b)\b([^>]*\sdata-amazon-price="1"[^>]*)>((?:(?!<\/\1>)[\s\S])*?)€[\d.,\s–-]+((?:(?!<\/\1>)[\s\S])*?)<\/\1>/gi,
 		'<$1$2>Voir le prix du jour</$1>',
 	);
 
