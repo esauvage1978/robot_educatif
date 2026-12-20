@@ -19,6 +19,12 @@ const BAD_PATTERNS = [
 	{ re: /\/images\/blog-placeholder\.|blog-placeholder\.(jpg|png|webp)/i, label: 'blog-placeholder' },
 ];
 
+/** Pages BF dédiées : le slug dans l’URL est attendu. */
+function isBlackFridayPage(file) {
+	const rel = path.relative(dist, path.dirname(file)).replace(/\\/g, '/');
+	return rel === 'black-friday' || /\/black-friday$/.test(rel);
+}
+
 function walkHtml(dir, out = []) {
 	for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
 		const p = path.join(dir, ent.name);
@@ -65,6 +71,17 @@ for (const f of files) {
 	for (const { re, label } of BAD_PATTERNS) {
 		if (re.test(body)) badHits.push({ file: f, issue: label });
 	}
+	if (!isBlackFridayPage(f) && body.includes('/black-friday/')) {
+		badHits.push({ file: f, issue: 'lien /black-friday/' });
+	}
+}
+
+let blackFridayLinkPages = 0;
+for (const f of files) {
+	if (isBlackFridayPage(f)) continue;
+	const html = fs.readFileSync(f, 'utf8');
+	if (META_REFRESH.test(html)) continue;
+	if (visibleHtml(html).includes('/black-friday/')) blackFridayLinkPages++;
 }
 
 const guide10 = path.join(dist, 'quel-robot-acheter-enfant-10-ans-guide-achat/index.html');
@@ -89,11 +106,13 @@ const report = {
 	contentPages,
 	missingBodyRxm: missingRxm,
 	missingRxmCss: missingCss,
+	blackFridayLinkPages,
 	guide10: guide10Report,
 	sampleIssues: badHits.slice(0, 30),
 	ok:
 		missingRxm === 0 &&
 		missingCss === 0 &&
+		blackFridayLinkPages === 0 &&
 		badHits.length === 0 &&
 		(guide10Report?.bodyRxm ?? false) &&
 		(guide10Report?.rxmCss ?? false) &&
