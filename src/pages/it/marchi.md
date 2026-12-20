@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Le nostre pagine marchio: Makeblock, Matatalab, ELEGOO, Raspberry Pi"
 description: "I marchi presenti nelle nostre guide e nei nostri confronti: cosa ne scriviamo, punti di forza, limiti, garanzia e il nostro verdetto."
-updated: "23 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "Quale marchio per il primo robot?"
     answer: "Matatalab Tale-Bot Pro dai 3–5 anni; Makeblock mBot da ~8 anni con aiuto adulto."
@@ -11,6 +11,8 @@ faqSchema:
   - question: "Un solo marchio per tutta la scuola?"
     answer: "Raro — meglio mixare per età."
 ---
+
+Alcuni link sono di affiliazione. Possiamo ricevere una commissione senza costi extra per te. Verificate prezzo e contenuto della scheda il giorno dell'ordine.
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">Risposta in 30 secondi</h2>
@@ -33,6 +35,7 @@ faqSchema:
 </ul>
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Conclusione</h2>
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
 <p>Scegliete il <strong>marchio</strong> adatto all’età: <a href="/it/marchio-matatalab/">Matatalab</a> 3–5 anni, <a href="/it/marchio-makeblock/">Makeblock</a> da ~8. Verificate il prezzo del giorno su Amazon.</p>
+<p><strong>Consiglio pratico:</strong> Rileggete la pagina il giorno dell'acquisto: titoli Amazon e bundle cambiano spesso senza preavviso.</p>
 </section>

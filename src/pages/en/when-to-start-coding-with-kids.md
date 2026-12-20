@@ -138,16 +138,3 @@ No: short home tasks can prepare; align with [Scratch school/home](/en/scratch-s
 **Robot on day one?**  
 No: Scratch alone often works **6–12 months**; robots after loops/events — [mBlock vs Scratch](/en/mblock-vs-scratch/).
 
-## Amazon links (affiliate)
-
-- <a href="https://www.amazon.com/dp/B09LYTM5BC?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Programmable educational robots — Amazon.com</a>
-- Scratch books for beginners — Amazon.com
-- <a href="https://www.amazon.com/dp/B0BB949JCP?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Kids coding starter kits — Amazon.com</a>
-
-*Amazon Associates — commission possible on eligible purchases. Check today’s price on the listing.*
-
----
-
-**In short**: start when the child wants to **understand** why “it doesn’t work” — not when the box says “ages X+” alone.
-
-*Emmanuel Sauvage — updated October 2026.*

@@ -1,7 +1,7 @@
 ---
-title: "mBlock en ligne gratuit : ouvrir ide.mblock.cc (Scratch, Python, sans install)"
+title: "mBlock en ligne gratuit : ide.mblock.cc sans installation (mBot, Scratch)"
 headline: "mBlock en ligne (ide.mblock.cc) : programmer sans rien installer"
-description: "mBlock en ligne sur ide.mblock.cc : Scratch et Python dans Chrome sans installation, connexion USB mBot et sauvegarde .mblock locale."
+description: "Ouvrez ide.mblock.cc dans Chrome ou Edge : blocs Scratch, Python, connexion USB au mBot avec mLink — sans télécharger mBlock sur le PC."
 pubDate: "2026-04-18"
 updatedDate: "2026-12-04"
 heroImage: "../../assets/blog-heroes/hero-scratch-mblock.webp"
@@ -209,7 +209,3 @@ Dès que vous travaillez hors connexion ou que vous devez mettre à jour le firm
 Non pour toutes les fonctions matérielles Makeblock. Copiez `https://ide.mblock.cc/` dans **Google Chrome** ou **Microsoft Edge**, seuls navigateurs pleinement compatibles.
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Gardez un raccourci vers ide.mblock.cc sur les postes verrouillés : c’est la solution la plus rapide sans droits admin.</p></div></article></div></section>
-<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Interface en anglais ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Globe en haut à gauche → Français.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">mBot sans USB ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Blocs visibles sans câble ; upload nécessite USB/mLink.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Firefox suffit ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Non pour WebSerial — utilisez Chrome.</p></div></details></div></section>
-

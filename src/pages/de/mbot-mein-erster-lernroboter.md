@@ -130,11 +130,15 @@ In der Klasse oder zu Hause ist die **USB**-Verbindung oft der einfachste Start;
 - Der **mBot2** ist neuer (Display, stärkerer Fokus auf Python): Wenn du schwankst, lies den [Vergleich mBot / mBot2](/de/mbot-vs-mbot2/).
 - Das **RJ25**-Zubehör des klassischen mBot passt nicht unverändert an den **mBuild**-Bus des mBot2.
 
-Das ist kein Labortest mit Messwerten: Die Einschätzung stützt sich auf die Makeblock-Dokumentation, den üblichen Schuleinsatz des Bausatzes und die Stimmigkeit mit den anderen mBot-Anleitungen dieser Seite. Die Preise der Händler ändern sich; prüfe das Angebot am Kauftag.
+## Weiterführend
+
+- [mBot-Zubehör: womit anfangen?](/de/mbot-zubehoer-einstieg/)
+- [mBot-Projektideen für eine Unterrichtsstunde](/de/mbot-ein-stunden-projekte/)
+- [Lernroboter für 10-Jährige](/de/lernroboter-10-jahre/)
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p>Prüfen Sie den Roboter zuerst mit den Werkmodi, dann installieren Sie mBlock und ein kurzes Skript. Wer bewusst Wi-Fi und CyberPi will, greift zum mBot2—sonst bleibt der klassische mBot der schnellere Einstieg.</p>
+<p>Werkmodi testen, dann <a href="/de/mblock-5-kostenlos-herunterladen/">mBlock</a> und ein Kurzskript — ohne das vergeht die erste Stunde mit Treibern. <strong>mBot2</strong> nur bei CyberPi/Python-Ziel; sonst <a href="/go/az-de-cba2aade06/">klassischer mBot</a> (Preis am Kauftag prüfen).</p>
 </section>
 
 ## Häufige Fragen
@@ -159,10 +163,4 @@ Prüfe das **richtige Gerät** in mBlock und die **Verbindung** (USB zum Testen)
 
 Der Produktlink für den **klassischen mBot** ist dieser: [mBot Makeblock auf Amazon.de](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21). Lies vor der Bestellung den **Titel des Angebots** (mBot / mBot2) und die Fotos und vergleiche die Händler.
 
-## Weiterführend
-
-- [mBot-Zubehör: womit anfangen?](/de/mbot-zubehoer-einstieg/)
-- [mBot-Projektideen für eine Unterrichtsstunde](/de/mbot-ein-stunden-projekte/)
-- [Lernroboter für 10-Jährige: welchen kaufen?](/de/lernroboter-10-jahre/)
-
-*Amazon-Partner — bei qualifizierten Käufen kann eine Provision anfallen, ohne Mehrkosten für dich.*
+*Amazon-Partner — bei qualifizierten Käufen kann eine Provision anfallen, ohne Mehrkosten für Sie.*

@@ -144,8 +144,10 @@ Heizung oder [Zigbee-Steckdose](/de/smart-home/smarte-steckdosen/) bei &lt; 19 �
 </table>
 </div>
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Messwerte in Home Assistant bestätigen, dann Heiz-Automationen.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Werte springen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Kurzes Kabel, gute USB-Versorgung.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Sensor fehlt?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>I²C-Adresse und Pins im YAML.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Montageort?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Schatten, weg von Wärme.</p></div></details></div></section>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Messwerte in Home Assistant bestätigen, dann Heiz-Automationen.</p></div></article></div></section>
+
 

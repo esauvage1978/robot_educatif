@@ -3,7 +3,7 @@ title: "Activité mBot : faire défiler un texte sur la matrice LED"
 description: "Faire défiler un message sur la matrice LED du mBot : position X, boucles, règle longueur×5+15. Schémas du programme."
 pubDate: "2020-04-20"
 heroImage: "../../assets/mbot/mbot-hero.png"
-updatedDate: "2026-04-01"
+updatedDate: "2026-12-19"
 amazonPreset: mbot
 categories:
   - "Activité"
@@ -446,9 +446,10 @@ Tu peux maintenant utiliser ce “moteur de défilement” dans tes projets (aff
 - Varier la **vitesse** (`attendre 0,05` vs `0,2`) et observer la **lisibilité**.
 - Discuter en classe : **combien de colonnes** par caractère si on mesure sur une capture d’écran ? (lien avec **pixel** et **typographie**).
 
-<h2 id="notre-avis">Notre avis pédagogique</h2>
-
-<p>Le défilement sur matrice est un excellent pont entre <strong>arts visuels et algo</strong> : l'élève comprend qu'une animation, c'est une boucle rapide, pas de la magie. Gardez les messages courts au début, imposez la règle DRY (une variable texte), puis seulement le passage en Arduino C pour corriger le type. Suite logique : <a href="/activite-mbot-mesurer-des-distances/">afficher une distance mesurée</a> ou le <a href="/activite-mbot-detecteur-dintrusion/">détecteur d'intrusion</a>.</p>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Démarrez à <strong>X = 15</strong>, pas d’attente &lt; 0,05 s (illisible). Une seule variable <code>texte</code> évite les recopier-coller. Suite : <a href="/activite-mbot-mesurer-des-distances/">distance mesurée</a> ou <a href="/activite-mbot-detecteur-dintrusion/">détecteur d’intrusion</a>.</p>
+</section>
 
 ## Questions fréquentes
 

@@ -17,8 +17,8 @@ faqSchema:
 
 <section class="gt-answer">
 <div class="gt-answer__body">
-<h2 id="cat-answer">The answer in 30 seconds</h2>
-<p>Start with <strong>one room</strong>: motion light, open-window heating pause, or washer-finished notification. Use the hub’s visual editor before YAML.</p>
+<h2 id="cat-answer">La risposta in 30 secondi</h2>
+<p>Partite da <strong>una stanza</strong>: luce al movimento, pausa riscaldamento con finestra aperta o notifica lavatrice finita. Usate l’editor visivo del box prima dello YAML.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="" width="1200" height="675" loading="lazy" decoding="async" /></figure>
 </section>
@@ -175,13 +175,13 @@ Nei nostri [progetti ESP32](/it/domotica/progetti-esp32-domotica/) e nella [guid
 *Autore: Emmanuel Sauvage. Esempi didattici: adattate i nomi dei dispositivi e le soglie alla vostra installazione.*
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
-<p>Ship one automation that saves daily friction, then add sensors.</p>
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Mettete in produzione un’automazione che toglie un fastidio quotidiano, poi aggiungete sensori e regole una alla volta.</p>
 </section>
 
 <section class="gt-faq">
-<h2 id="gt-faq-title">FAQ</h2>
-<details class="gt-fold gt-fold--faq"><summary>Do I need YAML?</summary><p>Not for these ten starters — use the visual editor first.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Homey vs Home Assistant?</summary><p>Same ideas; pick the hub you already own.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Why intermittent triggers?</summary><p>Weak Zigbee link or tight conditions — check battery and RSSI.</p></details>
+<h2 id="gt-faq-title">Domande frequenti</h2>
+<details class="gt-fold gt-fold--faq"><summary>Serve lo YAML?</summary><p>Non per questi dieci esempi — partite dall’editor visivo di Home Assistant o dai Flow di Homey.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Homey o Home Assistant?</summary><p>Stesse idee; usate il box che avete già in casa.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Perché scatta a intermittenza?</summary><p>Collegamento Zigbee debole, pila scarica o condizioni troppo rigide — controllate batteria e qualità del segnale.</p></details>
 </section>

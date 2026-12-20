@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "mBot ultrasonic sensor (1/4): measure a distance"
 description: "mBot ultrasonic sensor, part 1: how the echo measures distance, a Live-mode reading in centimeters, and a reliable variable for the later activity projects."
-updated: "2 November 2026"
+updated: "19 December 2026"
 faqSchema:
   - question: "Why USB rather than Bluetooth at the start?"
     answer: "USB (a cable) avoids radio problems while you learn to read the sensor. Use the mBlock Bluetooth troubleshooting guide after that."
@@ -44,7 +44,7 @@ faqSchema:
 
 ![mBot robot with a front ultrasonic sensor](/images/products/mbot.webp)
 
-This series is part of the [coding for kids](/en/when-to-start-coding-with-kids/) track and the guide [My first mBot robot](/en/mbot-my-first-educational-robot/).
+Classic **mBot**: ultrasonic on the front **RJ25** port (cable in the kit). In mBlock, pick device **mBot**, use **Live mode** + USB for this lesson — Bluetooth can wait until [episode 2](/en/mbot-ultrasonic-2-distance-bands/). Part of [My first mBot](/en/mbot-my-first-educational-robot/) and ages [8+ coding](/en/when-to-start-coding-with-kids/).
 
 ## What you will do
 

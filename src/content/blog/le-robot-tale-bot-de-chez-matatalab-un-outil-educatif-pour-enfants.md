@@ -60,6 +60,22 @@ Le **Tale-Bot Pro** de [Matatalab](/marque-matatalab/) est un petit robot à rou
 <div class="cmp-foot"><span class="when">Relevé le 3 novembre 2026</span><a class="cta v" href="/go/az-fr-27156032d5/" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a> </div>
 </article></div></div>
 </section>
+
+## Modes, cartes et programmation (sans écran)
+
+Le Tale-Bot Pro **n’a pas d’écran tactile** : toute la programmation se fait sur le **dessus du robot** (boutons) ou avec des **cartes** physiques à scanner ou placer selon l’activité. Matatalab distingue en pratique :
+
+| Mode | Ce que l’enfant fait | Ce que ça apprend |
+| --- | --- | --- |
+| **Commandes directes** | Touches Avancer / Reculer / Tourner / Danser puis **Lecture** | Une instruction = une action ; valider une séquence courte |
+| **Programme par boutons** | Touche **Programmer**, enchaîner plusieurs mouvements, **Lecture** | Séquence, ordre, correction si le robot ne part pas assez loin |
+| **Histoires / activités** | Livret de cartes ou parcours « zoo », grenouille, etc. | Suivre une consigne, compter des pas (10 ou 15 cm) |
+| **Création libre** | Grille au sol, feutres pour tracer un parcours | Géométrie élémentaire, estimation de distance |
+
+Les **cartes** fournies servent surtout aux **thèmes guidés** (histoire audio, déplacements imposés). On n’écrit pas du code texte : l’algorithme est **matérialisé** par les boutons ou la disposition des cartes. Pas d’application obligatoire au quotidien : l’**app** (iOS, pas d’APK Android officielle à ce jour sur la fiche) sert surtout aux **mises à jour firmware** et à des activités bonus — voir la [FAQ Tale-Bot](/le-robot-tale-bot-de-chez-matatalab-questions-reponses/).
+
+**Pas d’écran** = pas de tube YouTube sur le robot ; l’enfant regarde le sol et le personnage qui bouge. À garder en tête : choisir **FR** et **10 cm ou 15 cm** sur la grille sous le châssis avant la première histoire, sinon la voix ou les distances ne correspondent pas au livret français.
+
 ## À quel âge
 
 La fiche Amazon.fr relevée le **10 novembre 2026** titre le produit pour les **3 à 5 ans** (ASIN **B0CZ6R182M**). Ce n’est pas la même chose qu’une programmation autonome.
@@ -123,21 +139,3 @@ Le Tale-Bot Pro convient pour un premier robot sans écran, entre 4 et 5 ans, av
 <h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
 <div class="rx"><article class="cmp-c v"><div class="feat"><p>Un excellent premier robot narratif pour la petite enfance si l'adulte accepte de configurer la langue et la charge.</p></div></article></div>
 </section>
-<section class="gt-faq" aria-labelledby="gt-faq-title">
-<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
-<div class="gt-faq__list">
-<details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">À partir de quel âge ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Dès 4 ans avec aide ; 5–7 ans en autonomie progressive.</p></div>
-</details>
-<details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Faut-il une tablette ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Non : programmation sur le robot ; l'app est optionnelle.</p></div>
-</details>
-<details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Comment passer en français ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Grille langue sous le châssis : position FR et pas 10 ou 15 cm.</p></div>
-</details>
-</div>
-</section>
-

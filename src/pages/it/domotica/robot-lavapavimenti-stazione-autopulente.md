@@ -3,7 +3,7 @@ layout: ../../../layouts/ItPost.astro
 title: "Robot lavapavimenti: mop e stazioni autopulenti"
 description: "Mop trascinato, vibrante o rotativo; stazioni svuotamento, lavaggio e asciugatura. Tabella comparativa, pavimenti, tappeti e Home Assistant."
 heroImage: "/images/illustrations/robot-aspirateur-moins-de-200-euros.webp"
-updated: "2 novembre 2026"
+updated: "19 dicembre 2026"
 shareTitle: "Robot aspirapolvere e lavapavimenti: come scegliere"
 shareDescription: "Tipi di mop, stazioni autopulenti, manutenzione e collegamento a Home Assistant."
 ---
@@ -11,9 +11,9 @@ shareDescription: "Tipi di mop, stazioni autopulenti, manutenzione e collegament
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="cat-answer">La risposta in 30 secondi</h2>
-<p><strong>Scegli mopa rotativa con sollevamento sui tappeti e base con lavaggio se passi ogni giorno.</strong> Hub: <a href="/it/domotica/">domótica</a>.</p>
+<p><strong>Scegliete un mop rotativo con sollevamento sui tappeti e una base che lava i panni se passate il robot ogni giorno.</strong> Tutte le guide: <a href="/it/domotica/">hub domotica</a>.</p>
 </div>
-<figure class="gt-answer__media"><img src="/images/illustrations/robot-aspirateur-moins-de-200-euros.webp" alt="Robot aspirador" width="1200" height="800" loading="lazy" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/images/illustrations/robot-aspirateur-moins-de-200-euros.webp" alt="Robot lavapavimenti con stazione di ricarica" width="1200" height="800" loading="lazy" decoding="async" /></figure>
 </section>
 
 

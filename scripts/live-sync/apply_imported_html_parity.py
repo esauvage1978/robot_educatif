@@ -14,6 +14,12 @@ BASE = "https://robot-educatif.info"
 
 META_RE = re.compile(r"<meta\b[^>]*>", re.I)
 MAIN_RE = re.compile(r"<main\b[^>]*class=\"[^\"]*guide-tpl[^\"]*\"", re.I)
+BODY_RXM_RE = re.compile(r'<body[^>]*\bclass="[^"]*\brxm\b', re.I)
+RXM_CSS_RE = re.compile(r"/rxm/rxm-v1\.css", re.I)
+
+
+def has_full_rxm(html_doc):
+    return bool(BODY_RXM_RE.search(html_doc)) and bool(RXM_CSS_RE.search(html_doc))
 
 
 def attr(tag, name):
@@ -107,6 +113,7 @@ def main():
     full_changed = created = 0
     head_changed = guide_changed = 0
     skipped = 0
+    full_skipped_rxm_guard = 0
 
     for p in sorted(full_paths):
         fl = flat_path(p)
@@ -118,6 +125,14 @@ def main():
             os.makedirs(os.path.dirname(f), exist_ok=True)
             created += 1
         loc = open(f, encoding="utf-8", errors="surrogateescape").read() if os.path.isfile(f) else ""
+        if loc and has_full_rxm(loc) and not has_full_rxm(full_doc):
+            print(
+                "WARN apply_imported_html_parity: skip full overwrite for %s "
+                "(dist has body.rxm+rxm-v1.css, snapshot does not)" % p,
+                file=sys.stderr,
+            )
+            full_skipped_rxm_guard += 1
+            continue
         if full_doc != loc:
             open(f, "w", encoding="utf-8", errors="surrogateescape", newline="").write(full_doc)
             full_changed += 1
@@ -168,6 +183,7 @@ def main():
                 "head_applied": head_changed,
                 "guide_suffix_applied": guide_changed,
                 "skipped_partial": skipped,
+                "full_skipped_rxm_guard": full_skipped_rxm_guard,
             },
             ensure_ascii=False,
         )

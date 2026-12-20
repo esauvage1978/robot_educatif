@@ -10,12 +10,12 @@ categories:
   - "Jeu vidéo"
   - "À partir de 10 ans"
 faqSchema:
-  - question: "À qui s'adresse ce tutoriel ?"
-    answer: "Ce guide s'adresse aux débutants ou intermédiaires qui suivent Créer un jeu sur Scratch : faire défiler un décor étape par étape sur le site Robot Éducatif."
-  - question: "Faut-il tout installer d'un coup ?"
-    answer: "Non : validez chaque étape (fichier de test, montage ou automatisation) avant de passer à la suite."
-  - question: "Où trouver de l'aide ?"
-    answer: "Relisez les leçons liées dans « À lire aussi », puis posez une question via le formulaire en bas d'article si un point bloque."
+  - question: "Pourquoi le sol est-il un lutin et non un arrière-plan ?"
+    answer: "L’arrière-plan Scratch ne peut pas changer de position x ; un lutin en Mouvement simule le défilement du décor."
+  - question: "Quelle largeur pour le sol ?"
+    answer: "Au moins 7 000 pixels dans ce tutoriel, avec des variables decor_debut et decor_fin pour borner le déplacement."
+  - question: "Scratch ou mBlock ?"
+    answer: "Les mêmes blocs (Mouvement, Variables, Contrôle) ; les étapes sont identiques sur scratch.mit.edu ou mBlock 5."
 ---
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
@@ -25,11 +25,11 @@ faqSchema:
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Points à vérifier avant de continuer</h2>
+<h2 id="gt-points-title" class="gt-h2">Prérequis</h2>
 <ul>
-<li>Relire les prérequis du tutoriel</li>
-<li>Tester sur une petite version avant le projet complet</li>
-<li>Garder une sauvegarde de vos fichiers</li>
+<li>Compte sur <a href="https://scratch.mit.edu/">scratch.mit.edu</a> ou mBlock 5 installé (<a href="/installer-mblock-5-sous-windows-10/">guide Windows</a>)</li>
+<li>Savoir créer un lutin et lui attribuer un costume (pas encore besoin du personnage joueur)</li>
+<li>Réserver un sol d’au moins <strong>7&nbsp;000 px</strong> de large — la scène Scratch fait 480 px</li>
 </ul>
 </section>
 
@@ -105,19 +105,5 @@ Avec deux bornes calculées à partir de la largeur du sol : `decor_debut` pour 
 
 Les deux conviennent : mBlock reprend les blocs de Scratch, et l’activité utilise les mêmes catégories (Mouvement, Variables, Contrôle, Capteurs). Vous pouvez suivre les étapes dans [mBlock 5](/installer-mblock-5-sous-windows-10/) ou sur [Scratch](https://scratch.mit.edu/).
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Suivez les étapes dans l’ordre, testez chaque modification, puis explorez les liens ci-dessous pour aller plus loin sans vous disperser.</p></div></article></div></section>
-<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list">
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">À qui s'adresse ce tutoriel ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ce guide s'adresse aux débutants ou intermédiaires qui suivent Créer un jeu sur Scratch : faire défiler un décor étape par étape sur le site Robot Éducatif.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Faut-il tout installer d'un coup ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Non : validez chaque étape (fichier de test, montage ou automatisation) avant de passer à la suite.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Où trouver de l'aide ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Relisez les leçons liées dans « À lire aussi », puis posez une question via le formulaire en bas d'article si un point bloque.</p></div></details>
-</div></section>
-<section class="gt-readalso" aria-labelledby="gt-readalso-boost">
-<h2 id="gt-readalso-boost" class="visually-hidden">Questions fréquentes</h2>
-<div class="ac-grid">
-<a href="/programmation/python/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Parcours Python</h3></a>
-<a href="/programmation/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a>
-<a href="/domotique/debuter-domotique-par-ou-commencer/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Débuter en domotique</h3></a>
-</div>
-</section>
-<aside class="rx-follow"><h3>Restez sur le sujet</h3><p>Tutoriels robotique, Python et domotique sur Robot Éducatif.</p></aside>
+**Suite** : quand `decor_debut` et `decor_fin` bornent bien le sol, enchaînez avec la partie 2 (personnage, plateformes et saut) du même parcours jeu vidéo Scratch.
 

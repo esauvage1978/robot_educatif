@@ -2,9 +2,20 @@
 title: "Secours électrique Home Assistant : onduleur, station, autonomie et arrêt propre"
 description: "Garder Home Assistant (Raspberry Pi 5 ou Green), la box internet et le réseau Zigbee en marche pendant une coupure : mesurer les watts, calculer l'autonomie, choisir onduleur ou station électrique (UPS/EPS), intégration NUT, alertes et arrêt propre automatique."
 pubDate: 2026-10-20T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "home-assistant"
 priority: 6
+faqSchema:
+  - question: "Ce contenu cible-t-il Home Assistant en local ?"
+    answer: "Oui pour nos réglages ; Homey et Jeedom selon protocole et apps."
+  - question: "Faut-il un abonnement cloud ?"
+    answer: "Non pour le cœur local décrit ici ; évitez les intégrations cloud-only."
+  - question: "Quel budget indicatif ?"
+    answer: "Souvent 80–200 € pour un premier hub documenté plus capteur ou prise."
 ---
+
+
+> **Réponse directe (décembre 2026)** — Listez HA, box et switch PoE, mesurez les watts réels à la prise, puis calculez l’autonomie (Wh utiles ÷ watts). Une station 230 V ou une USV USB/NUT convient selon ce que vous devez alimenter ; automatisez l’alerte batterie et l’arrêt propre du Pi avant la décharge.
 
 <section class="gt-answer">
 <div class="gt-answer__body">
@@ -14,11 +25,9 @@ priority: 6
 <figure class="gt-answer__media"><img src="/images/illustrations/secours-electrique-home-assistant-onduleur-station.webp" alt="Schéma onduleur ou station électrique pour Home Assistant et box internet" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
-Une coupure de courant de quelques secondes suffit à redémarrer Home Assistant, à couper la box internet et à faire tomber une partie du réseau Zigbee. Une coupure plus longue, c'est l'alarme, les capteurs de fuite et les notifications qui disparaissent justement au moment où l'on en aurait besoin. Ce tutoriel montre comment **dimensionner** un secours électrique pour votre installation, **choisir** entre un onduleur et une station électrique, **faire remonter l'état de la batterie** dans Home Assistant via **Network UPS Tools (NUT)** quand c'est possible, et **arrêter proprement** le serveur avant que la batterie soit vide. Il complète la [rubrique domotique](/domotique/) (autres tutoriels capteurs, ESP32 et guides d'achat) et s'appuie sur les montages déjà décrits ([ouverture de porte](/domotique/raspberry-pi-capteur-ouverture-porte-notification/), [CO2](/domotique/raspberry-pi-capteur-co2-scd41-home-assistant/), [PIR](/domotique/raspberry-pi-detecteur-presence-pir-eclairage/)). Les liens **partenaires** (ALLPOWERS, Amazon) sont signalés comme tels dans le corps de l'article.
+Une coupure coupe HA, la box et les routeurs Zigbee sur secteur — donc alertes et notifications au pire moment. Ce tutoriel : **mesurer les watts réels**, dimensionner onduleur ou station 230 V, remonter l’état batterie via **NUT**, automatiser l’**arrêt propre** du Pi/Green. Pensez au maillage Zigbee : les prises relais doivent rester alimentées. Variante EcoFlow + Shelly : [article dédié](/domotique/secours-electrique-home-assistant-onduleur-station-ecoflow-shelly/).
 
-L'angle de ce tutoriel : on raisonne **appareil par appareil** (un « budget d'autonomie ») plutôt qu'en VA sur une étiquette, et on regarde un point souvent oublié : **le maillage Zigbee**, qui dépend des prises et ampoules secteur. Avant d'acheter, parcourez aussi le [guide pour débuter en domotique](/domotique/debuter-domotique-par-ou-commencer/) si vous ne savez pas encore quels capteurs prioriser pendant une coupure.
-
-Avant d'acheter quoi que ce soit, notez sur une feuille trois colonnes — **appareil**, **watts mesurés**, **indispensable oui/non** — puis additionnez uniquement la colonne « oui ». Un Home Assistant Green tourne souvent autour de 5 à 8 W mesurés à la prise ; une box fibre peut monter à 15–25 W ; un switch PoE de 8 ports peut dépasser 30 W si plusieurs caméras alimentées. Cette addition vous donne un **ordre de grandeur honnête**, bien plus fiable qu'une étiquette « 600 VA » sur un onduleur grand public. Si vous hésitez entre onduleur USB et station 230 V, relisez aussi [Home Assistant Green vs Raspberry Pi 5](/domotique/home-assistant-green-vs-raspberry-pi-5/) pour calibrer la consommation du serveur, puis [prise connectée Zigbee](/domotique/prise-connectee-zigbee-home-assistant/) pour comprendre quels routeurs Zigbee restent alimentés pendant la coupure.
+Avant d’acheter : tableau **appareil / watts mesurés / indispensable**. Green ~5–8 W à la prise ; box fibre 15–25 W ; switch PoE souvent 30 W+. C’est plus fiable qu’une étiquette « 600 VA ».
 
 ## Objectif
 

@@ -37,6 +37,7 @@ export const NAV_GUIDES_FR = {
 				{ href: '/robot-educatif-cadeau-noel-2026/', label: 'Guide cadeaux Noël', hint: '' },
 				{ href: '/robot-educatif-sans-ecran-guide/', label: 'Robots sans écran', hint: '' },
 				{ href: '/robot-programmable-scratch-lequel-choisir/', label: 'Robots Scratch', hint: '' },
+				{ href: '/quel-robot-educatif-choisir/', label: 'Comparateur robots', hint: 'Filtres' },
 				{ href: '/outil-quel-robot-enfant/', label: 'Quiz : quel robot ?', hint: '' },
 			],
 		},
@@ -64,6 +65,7 @@ export const NAV_GUIDES_EN = {
 			title: 'To compare',
 			links: [
 				{ href: '/en/best-programmable-robot-for-kids/', label: 'Compare the main robots', hint: '' },
+				{ href: '/en/educational-robot-finder/', label: 'Robot finder (filters)', hint: '' },
 				{ href: '/en/robotics-equipment-for-renters/', label: 'For renters', hint: 'No workshop' },
 				{ href: '/en/educational-robot-christmas-gifts-2026/', label: 'Christmas gifts 2026', hint: '' },
 				{ href: '/en/mbot-vs-mbot2/', label: 'mBot vs mBot2', hint: '' },
@@ -260,65 +262,34 @@ export const NAV_GUIDES_ES = {
 	],
 };
 
-export function blackFridayPromo(pathname) {
+/** Mise en avant saison Noël (remplace l’ancien bandeau Black Friday). */
+export function noelSeasonalPromo(pathname) {
 	const p = pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
-	const isUk = p === '/uk' || p.startsWith('/uk/');
-	const isCa = p === '/ca' || p.startsWith('/ca/');
-	const isUs = p === '/us' || p.startsWith('/us/');
-	const isEn = p === '/en' || p.startsWith('/en/');
 	if (p === '/de' || p.startsWith('/de/')) {
-		return {
-			href: '/de/black-friday/',
-			title: 'Black Friday 2026',
-			text: 'Lernroboter, Smart Home und geprüfte Aktionen',
-		};
+		return { href: '/de/lernroboter-weihnachtsgeschenke-2026/', title: 'Weihnachtsgeschenke 2026', text: 'Lernroboter nach Alter und Budget' };
 	}
 	if (p === '/it' || p.startsWith('/it/')) {
-		return {
-			href: '/it/black-friday/',
-			title: 'Black Friday 2026',
-			text: 'Robot educativi, domotica e offerte verificate',
-		};
+		return { href: '/it/regalo-natale-robot-educativo-2026/', title: 'Regali Natale 2026', text: 'Robot educativi per età e budget' };
 	}
 	if (p === '/es' || p.startsWith('/es/')) {
-		return {
-			href: '/es/black-friday/',
-			title: 'Black Friday 2026',
-			text: 'Robots educativos, domótica y ofertas comprobadas',
-		};
+		return { href: '/es/regalo-navidad-robot-educativo-2026/', title: 'Regalos Navidad 2026', text: 'Robots educativos por edad' };
 	}
 	if (p === '/nl' || p.startsWith('/nl/')) {
-		return {
-			href: '/en/black-friday/',
-			title: 'Black Friday 2026',
-			text: 'Educatieve robots, slim huis en gecontroleerde aanbiedingen',
-		};
+		return { href: '/nl/kerstcadeau-leerrobot-2026/', title: 'Kerstcadeaus 2026', text: 'Leerrobots per leeftijd' };
 	}
-	if (isCa) {
-		return {
-			href: '/ca/black-friday/',
-			title: 'Black Friday 2026',
-			text: 'Educational robots and smart home, with today’s Amazon.ca price',
-		};
+	if (p === '/ca' || p.startsWith('/ca/')) {
+		return { href: '/ca/educational-robot-christmas-gifts-2026/', title: 'Christmas gifts 2026', text: 'Robots by age — Canada guide' };
 	}
-	if (isUk) {
-		return {
-			href: '/uk/black-friday/',
-			title: 'Black Friday 2026',
-			text: 'Educational robots, smart home and checked UK offers',
-		};
+	if (p === '/uk' || p.startsWith('/uk/')) {
+		return { href: '/uk/educational-robot-christmas-gifts-2026/', title: 'Christmas gifts 2026', text: 'UK robotics gift guide' };
 	}
-	if (isEn || isUs) {
-		return {
-			href: '/en/black-friday/',
-			title: 'Black Friday 2026',
-			text: 'Educational robots, smart home and checked UK offers',
-		};
+	if (p === '/en' || p.startsWith('/en/') || p === '/us' || p.startsWith('/us/')) {
+		return { href: '/en/educational-robot-christmas-gifts-2026/', title: 'Christmas gifts 2026', text: 'Robots by age and budget' };
 	}
 	return {
-		href: '/black-friday/',
-		title: 'Black Friday 2026',
-		text: 'Robots éducatifs, domotique et codes promo vérifiés',
+		href: '/robot-educatif-cadeau-noel-2026/',
+		title: 'Cadeaux Noël 2026',
+		text: 'Robots éducatifs par âge et budget',
 	};
 }
 

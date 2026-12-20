@@ -27,13 +27,6 @@ updated: "24. Oktober 2026"
 </div>
 <div class="cmp-foot"><span class="price"><b>~20–45 €</b></span><span class="when">Stand 19. Dezember 2026</span><a class="cta v" href="/go/az-de-cb0f773ca9/" rel="sponsored nofollow noopener" target="_blank">Amazon.de</a></div>
 </article></div></div>
-<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
-<details class="gt-fold gt-fold--faq"><summary>Zigbee gateway?</summary><p>USB coordinator — compare sticks in our buying guide.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Matter vs Zigbee?</summary><p>Matter is an app layer; Zigbee catalog remains larger for sensors.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Hub matrix?</summary><p><a href="/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/">Interactive matrix</a>.</p></details>
-</section>
-<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusion</h2><p>Local HA → Zigbee first; multi-voice assistants → Matter devices.</p></section>
-
 
 Bevor Sie den ersten Sensor kaufen, entscheiden Sie, **welche Sprache Ihre Geräte sprechen**. Eine WLAN-Steckdose (Schuko), ein Zigbee-Sensor und eine Matter-Lampe lassen sich nicht gleich anschließen — und diese Wahl bestimmt, welche Zentrale Sie brauchen. Diese Seite fasst die fünf Protokolle zusammen, die Sie im Handel sehen, anhand der offiziellen Dokumentationen ([Connectivity Standards Alliance](https://csa-iot.org/all-solutions/matter/), [Thread Group](https://www.threadgroup.org/What-is-Thread/Overview), [Z-Wave Alliance](https://z-wavealliance.org/), [Home-Assistant-Integrationen](https://www.home-assistant.io/integrations/)).
 
@@ -125,3 +118,10 @@ Z-Wave sendet bei **868,4 MHz** in Europa — weg vom WLAN. Das Netz ist gemisch
 Weiter: [Smart Home für Einsteiger](/de/smart-home/einstieg/), [Home Assistant, Jeedom, Homey](/de/smart-home/home-assistant-jeedom-homey-welche-zentrale/), [Smart Home in der Mietwohnung](/de/smart-home/smart-home-mietwohnung-ohne-bohren/).
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)
+
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Brauche ich ein Zigbee-Gateway?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ja — USB-Koordinator am Pi oder Green; Stick-Vergleich im <a href="/de/smart-home/bester-zigbee-stick-home-assistant/">Kaufbericht</a>.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Matter statt Zigbee?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Matter ist die App-Schicht; der Zigbee-Katalog für Sensoren ist 2026 noch breiter.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zentrale und Protokolle?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><a href="/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/">Kompatibilitätsmatrix</a> nach Hub und Funk.</p></div></details>
+</section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Mit <strong>Home Assistant</strong> zuerst <strong>Zigbee</strong> für Batterie-Sensoren und lokales WLAN für Steckdosen — Matter lohnt, wenn Alexa, Google und Apple dieselben Geräte steuern sollen.</p></div></article></div></section>

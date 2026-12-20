@@ -46,7 +46,7 @@ faqSchema:
 <div><h3 class="pname">Homey Pro mini</h3></div>
 <div class="cmp-body">
 <a href="/go/az-es-27c47b19db/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/domotique/homey/homey-pro-mini-boite-v2.webp" alt="Homey Pro mini" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Compact</li><li>Câble Ethernet inclus</li><li>Mêmes radios que la gamme Pro</li></ul><p><strong>−</strong></p><ul><li>Moins de marge CPU</li><li>Pas pour les très grosses maisons</li></ul><p><strong>Principal défaut :</strong> Less headroom than the large Pro in very big installs.</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Compact</li><li>Câble Ethernet inclus</li><li>Mêmes radios que la gamme Pro</li></ul><p><strong>−</strong></p><ul><li>Moins de marge CPU</li><li>Pas pour les très grosses maisons</li></ul><p><strong>Principal inconveniente: </strong> Less headroom than the large Pro in very big installs.</p></div>
 </div>
 <div class="cmp-foot"><span class="when">Consultado el 7 de noviembre de 2026</span><a class="cta v" href="/go/az-es-27c47b19db/" rel="sponsored nofollow noopener" target="_blank">Ver en Amazon</a> </div>
 </article></div></div>
@@ -143,6 +143,8 @@ Búsqueda orientativa: <a href="/go/az-es-27c47b19db/" rel="sponsored nofollow n
 Mientras tanto: [Domótica para principiantes](/es/domotica/como-empezar/).
 
 [Todas las guías](/es/domotica/)
+
+**Trampa frecuente:** asumir que el Mini cubre las mismas apps que el Pro sin comprobar la ficha — algunos integradores sólo existen en el modelo grande.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <div class="rx"><article class="cmp-c v"><div class="feat"><p>Quick, straightforward setup: the mini is ready, with free Ethernet in the box.</p></div></article></div>

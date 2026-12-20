@@ -182,7 +182,7 @@ defilement_texte_N_N(String(data) + String(" cm"), 1);
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<div class="rx"><article class="cmp-c v"><div class="feat"><p>Testen Sie die Variable zuerst in Live mit einem flachen Buch vor dem Sensor, laden Sie dann einen scrollenden <code>"N cm"</code>-Text hoch — dieselbe Messung nutzen Sie später für Hindernis- und Alarmprojekte.</p></div></article></div>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Live mit flachem Objekt kalibrieren, dann Matrix-Text <code>N cm</code> hochladen — dieselbe Variable trägt [Ultraschall-Stopp](/de/mbot-ultraschall-4-langsamer-stopp/) und Einbruchmelder.</p></div></article></div>
 </section>
 
 <section class="gt-faq" aria-labelledby="gt-faq-title">

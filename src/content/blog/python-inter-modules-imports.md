@@ -28,29 +28,22 @@ faqSchema:
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p><strong>Python intermédiaire — modules, packages et imports</strong> — Modules et imports Python : import, from, le rôle de __main__ et l’ordre conseillé par PEP 8. Vingt exercices corrigés pour structurer un programme clair.</p>
+<p>Découpez le code en <strong>fichiers et packages</strong> : <code>import module</code>, <code>from package import symbole</code>, et isolez le lancement sous <code>if __name__ == "__main__":</code> — c’est la base pour des projets agenda ou journal lisibles.</p>
 </div><div class="ans-i"><img src="/images/illustrations/python-inter-modules-imports.webp" alt="Python intermédiaire — modules, packages et imports" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Points à vérifier avant de continuer</h2>
-<ul>
-<li>Relire les prérequis du tutoriel</li>
-<li>Tester sur une petite version avant le projet complet</li>
-<li>Garder une sauvegarde de vos fichiers</li>
-</ul>
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant de découper</h2>
+<p class="gt-section-intro">Python intermédiaire (1/N) : quatre habitudes PEP 8 utiles dès le premier package.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">__init__.py</h3><p class="gt-point__text">Un dossier package contient <code>__init__.py</code> (même vide) pour les imports relatifs.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">from *</h3><p class="gt-point__text">Évitez <code>from module import *</code> : noms flous et collisions silencieuses.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">__main__</h3><p class="gt-point__text">Le code de démo ou CLI vit sous le garde <code>__main__</code>, pas au top-level du module importé.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Ordre</h3><p class="gt-point__text">stdlib, puis tiers, puis modules locaux — une ligne vide entre chaque bloc.</p></div>
+</div>
 </section>
 
-<article class="cmp-c">
-<div class="price">Prix du jour · relevé novembre 2026</div>
-<h3>Makeblock mBot</h3>
-<p><a href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener">mBot sur Amazon.fr</a> — robot programmable pour pratiquer entre les séances du tutoriel.</p>
-</article>
-
-
 <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/programmation/python-intermediaire/">Python intermédiaire</a> · Leçon 1 — modules et imports</nav>
-
-> **Réponse directe (novembre 2026)** — Découpez votre code en **fichiers `.py`**, importez avec **`import module`** ou **`from module import symbole`**, et placez le code « lancé seulement en script » sous **`if __name__ == "__main__":`**.
 
 Cette leçon ouvre le parcours [Python intermédiaire](/programmation/python-intermediaire/) : après les bases, vous structurez un vrai petit projet avant [venv et pip](/python-inter-venv-pip/) et les leçons suivantes ([regex](/python-inter-regex-re/), [tests](/python-inter-tests-qualite/)).
 
@@ -386,7 +379,7 @@ print(TAILLE_MAX)</code></pre>
 </div>
 </details>
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Suivez les étapes dans l’ordre, testez chaque modification, puis explorez les liens ci-dessous pour aller plus loin sans vous disperser.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><p>Des imports propres et un garde <code>__main__</code> rendent le projet testable : enchaînez sur la <a href="/python-inter-poo-classes/">POO</a> ou le <a href="/projet-inter-agenda-1-cahier-des-charges/">projet agenda</a> en appliquant la même découpe fichiers.</p></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Niveau simple</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercice 1 — Importe `math` et affiche `math.pi` arrondi à 2 décimales avec `round(math.pi, 2)`. <span class="exo-badge exo-badge--simple">Simple</span></p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Niveau intermédiaire</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercice 8 — Explique pourquoi `from monmod import *` est déconseillé (deux raisons en une phrase chacune, dans un commentaire en tête de fichier). <span class="exo-badge exo-badge--inter">Intermédiaire</span></p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Niveau difficile</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Exercice 15 — Package minimal : dossier `pkg/` avec `__init__.py` vide et `pkg/aide.py` contenant `def hint(): return "aide"`. Depuis la racine, `from pkg.aide import hint` puis `print(hint())`. <span class="exo-badge exo-badge--hard">Difficile</span></p></div></details>
 </div></section>

@@ -2,6 +2,7 @@
 title: Flasher un ESP32 avec ESPHome (USB, boot)
 description: "Premier flash d’un ESP32-C6 avec ESPHome : USB, pilotes CP210x/CH340, ESPHome Web, mode boot et dépannage. Matériel, schéma GPIO, YAML ESPHome et Home Assi"
 pubDate: 2026-10-30T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "esp32"
 products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 7
@@ -16,14 +17,15 @@ faqSchema:
 ---
 
 
-**Flasher** une carte ESP32, c'est écrire pour la première fois son programme dans sa mémoire. Cette première écriture passe obligatoirement par un câble USB, parce qu'une carte neuve ne connaît encore ni votre réseau Wi-Fi ni ESPHome, le logiciel qui prépare ce programme à partir d'un fichier de configuration appelé YAML (un simple texte qui décrit ce que la carte doit faire). Ensuite, toutes les mises à jour se font par le réseau, sans câble : on parle de [mises à jour OTA](/domotique/mises-a-jour-ota-esphome/). Ce tutoriel vous guide pas à pas dans ce premier flash avec une carte ESP32-C6 DevKitC-1, une petite carte électronique équipée du Wi-Fi, depuis un ordinateur Windows, macOS ou Linux.
 
-**Résultat attendu :** la carte démarre avec votre configuration, se connecte au Wi-Fi 2,4 GHz et apparaît dans Home Assistant. **Durée :** 15 à 30 minutes. **Difficulté :** débutant.
+> **Réponse directe (décembre 2026)** — Premier **flash USB** d’un ESP32-C6 avec **ESPHome Web** (Chrome/Edge), fichier `.bin` Factory, port UART et mode BOOT si besoin, puis adoption dans **Home Assistant**. Protocole **Wi-Fi** + **ESPHome** ; matériel ESP32 et capteurs. **Homey**/**Jeedom** en pont limité. Budget ~20–60 €. **Verdict** : image usine avant toute OTA.
+
+**Premier flash USB** obligatoire : la carte neuve ne connaît ni le Wi-Fi ni ESPHome. Ensuite, les mises à jour passent en [OTA](/domotique/mises-a-jour-ota-esphome/). Carte de référence : **ESP32-C6 DevKitC-1**, port **UART**, **ESPHome Web** (Chrome/Edge). Durée ~15–30 min, niveau débutant.
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p>Premier <strong>flash USB</strong> d’un ESP32-C6 avec <strong>ESPHome Web</strong> (Chrome/Edge), fichier <code>.bin</code> Factory, port UART et mode BOOT si besoin.</p>
+<p>Premier <strong>flash USB</strong> d’un ESP32-C6 avec <strong>ESPHome Web</strong> (Chrome/Edge), fichier <code>.bin</code> Factory, port UART et mode BOOT si besoin, puis adoption dans <strong>Home Assistant</strong>. Protocole <strong>Wi-Fi</strong> + <strong>ESPHome</strong> ; matériel ESP32 et capteurs. <strong>Homey</strong>/<strong>Jeedom</strong> en pont limité. Budget ~20–60 €. <strong>Verdict</strong> : image usine avant toute OTA.</p>
 </div><div class="ans-i"><img src="/images/products/esp32-c6-devkitc.webp" alt="Flasher un ESP32 avec ESPHome" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 <section class="gt-points"><h2 id="gt-points-title">Les points à vérifier</h2><ul><li>Câble données, pas charge seule</li><li>Port UART sur DevKitC-1</li><li>Wi-Fi 2,4 GHz dans secrets</li></ul></section>
@@ -50,13 +52,13 @@ Sous Windows 10 et 11, le pilote s'installe en général tout seul. Sinon, insta
 
 Dans ESPHome Device Builder, sur la carte de votre appareil, ouvrez le menu **⋮ → Install**, puis **Manual download**. Une fois la compilation terminée (quelques minutes la première fois), choisissez le format **Factory format** et enregistrez le fichier `.bin`.
 
-Si Home Assistant est ouvert en HTTPS et si la carte est branchée à l'ordinateur qui affiche la page, l'option **Plug into the computer running ESPHome Dashboard** évite le téléchargement. Elle ne fonctionne pas sur une adresse locale en HTTP simple.
+Si Home Assistant est en HTTPS et la carte branchée sur le PC qui affiche le tableau de bord, l’option d’installation **directement sur l’ordinateur qui exécute ESPHome** évite le téléchargement du `.bin`. Incompatible avec une adresse locale en HTTP seul.
 
 ## Étape 3 : flasher avec ESPHome Web
 
 1. Ouvrez [web.esphome.io](https://web.esphome.io/) dans Chrome ou Edge.
-2. Cliquez sur **Connect**, puis choisissez le port de la carte (par exemple « USB JTAG/serial » ou « CP210x »).
-3. Cliquez sur **Install**, sélectionnez le fichier `.bin` téléchargé et confirmez.
+2. **Connect** → choisissez le port (**UART**, **CP210x** ou **USB JTAG série**).
+3. **Install** → fichier `.bin` au format usine (Factory) téléchargé depuis ESPHome.
 4. Attendez la fin de l'écriture : la page affiche une progression, puis un message de réussite.
 
 **Si la connexion échoue :** passez la carte en mode téléchargement. Maintenez le bouton **BOOT**, appuyez brièvement sur **RESET** (ou EN), puis relâchez BOOT, et recommencez.
@@ -81,4 +83,4 @@ Mettez en pratique avec un [projet ESP32 pas à pas](/domotique/projets-esp32-do
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Après un flash réussi, adoptez l’appareil dans Home Assistant puis passez au <a href="/domotique/esp32-esphome-capteur-temperature/">capteur température</a>.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pas de port COM ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Câble données + pilote.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Mode BOOT ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>BOOT + RESET au besoin.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wi-Fi absent ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Réseau 2,4 GHz et secrets.</p></div></details></div></section>
-<small>Mis à jour le 30 octobre 2026. Les noms de menus d'ESPHome et de Home Assistant évoluent : vérifiez-les sur votre version.</small>
+<small>Mis à jour le 19 décembre 2026. Libellés des menus ESPHome selon votre version.</small>

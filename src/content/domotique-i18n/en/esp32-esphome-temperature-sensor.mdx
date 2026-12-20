@@ -2,16 +2,35 @@
 title: "Temperature sensor ESP32 + ESPHome for Home Assistant: complete tutorial"
 description: "Complete tutorial: create a temperature sensor DHT22 or BME280 with ESP32 and ESPHome. Wiring, YAML code, automations, troubleshooting. DIY project step by step."
 pubDate: 2026-10-18T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "esp32"
 products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 8
 lang: "en"
 frSlug: "esp32-esphome-capteur-temperature"
+faqSchema:
+  - question: "Is this aimed at local Home Assistant?"
+    answer: "Yes for our steps; Homey and Jeedom depend on protocol and apps."
+  - question: "Do I need a cloud subscription?"
+    answer: "Not for the local core described here."
+  - question: "Typical budget?"
+    answer: "Often €80–200 for a documented hub plus sensor or plug."
 ---
+
+
+> **Direct answer (December 2026)** — Wire the sensor at **3.3 V** on safe GPIO, flash **ESPHome**, adopt in **Home Assistant**, then test a threshold automation. **Wi-Fi** protocol; ESP32 + BME280/DHT hardware. **Homey**/**Jeedom** via limited bridges. Budget ~€20–60. **Verdict**: best local DIY sensor.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans rxm-noimg"><div class="ans-t">
+<h2 id="cat-answer-title">Direct answer</h2>
+<p>Wire the sensor at <strong>3.3 V</strong> on safe GPIO, flash <strong>ESPHome</strong>, adopt in <strong>Home Assistant</strong>, then test a threshold automation. <strong>Wi-Fi</strong> protocol; ESP32 + BME280/DHT hardware. <strong>Homey</strong>/<strong>Jeedom</strong> via limited bridges. Budget ~€20–60. <strong>Verdict</strong>: best local DIY sensor.</p>
+</div></div></div>
+</section>
+
 
 import ProductBox from '../../../components/ProductBox.astro';
 
-Create your own **temperature sensor ESP32 + ESPHome** This step-by-step tutorial guides you from the wiring to the first automation, with explanations to understand each step and customize your sensor.
+Build a **Wi‑Fi temperature/humidity node** with **ESP32-C6 + ESPHome** (**YAML**, **3.3 V** GPIO, DHT22 or **BME280** I²C): wiring, full config, Home Assistant entities and heating automations. Alternative to **Zigbee 3.0** battery sensors ([comparison](/en/smart-home/zigbee-temperature-sensor/)).
 
 ## Equipment required
 
@@ -643,26 +662,13 @@ Yes, create an ESPHome device by ESP32 (different names: `capteur-salon`, `capte
 Yes (API standalone), but **Recommended with HA** for dashboard and automation. Alternative: MQTT Node-RED / Domoticz. ESPHome firmware ESP32, HA interface.
 
 **How to secure the ESPHome API (prevent external access)?**
-L'**`encryption: key`** already encrypts HA communications ESP32. To block LAN access: add **`password: "secret"`** in Section `api:`. Router firewall: block external port 6053 (do not expose to the Internet, no port-forwarding).
+The **`api.encryption.key`** encrypts HA ↔ ESP32 traffic. Optional **`api.password`** adds another layer on the LAN. Never port-forward **6053** to the Internet.
 
 <div class="shelly-encart">
 <p><strong>In addition to your montages</strong> To control lighting from an undercarriage box: <a href="https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Fproducts%2Fshelly-1-mini-gen4" rel="sponsored nofollow" target="_blank" data-merchant="Shelly" data-product="Shelly 1 Mini Gen4" data-placement="encart_esphome">Shelly 1 Mini Gen4, small relay module</a> ; with power measurement: <a href="https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Fproducts%2Fshelly-1pm-mini-gen4" rel="sponsored nofollow" target="_blank" data-merchant="Shelly" data-product="Shelly 1PM Mini Gen4" data-placement="encart_esphome">Shelly 1PM Mini Gen4</a>.</p>
 <p class="shelly-encart-note">Affiliate link: if you buy via this link, the site may collect a commission, at no extra cost to you.</p>
 </div>
 
-## To go further
+**Next:** [ESP32 project hub](/en/smart-home/esp32-smart-home-projects/), [Zigbee temperature sensors](/en/smart-home/zigbee-temperature-sensor/), [garage door ESPHome](/en/smart-home/garage-door-smartphone-esp32-esphome/), [HA on Pi 5](/en/smart-home/install-home-assistant-raspberry-pi-5/), [BME280 weather station on Pi](/en/smart-home/raspberry-pi-weather-station-bme280/).
 
-- [10 projects ESP32 smart home](/en/smart-home/esp32-smart-home-projects/): relay, RGB LED, OLED screen, PIR
-- [Zigbee temperature sensor](/en/smart-home/zigbee-temperature-sensor/): alternative without wiring (battery, plug & play)
-- [Install Home Assistant on Raspberry Pi 5](/en/smart-home/install-home-assistant-raspberry-pi-5/): create the smart home controller
-- [Connected plug Zigbee](/en/smart-home/smart-plugs-uk-us/): automate radiator with this sensor
-- [Home automation hub](/en/smart-home/): back home section
-
----
-
-*Affiliation: Amazon links with tag manuso06-21, commission 3% category Electronics. Price October 2026, indicative. Our selection based on research, without physical tests.*
-
-## To go further
-
-- [Open your garage door from your smartphone with an ESP32 and ESPHome](/en/smart-home/garage-door-smartphone-esp32-esphome/)
-- [BME280 weather station on Raspberry Pi with history](/en/smart-home/raspberry-pi-weather-station-bme280/)
+Amazon links may use affiliate tags. Prices indicative (October 2026); configs follow ESPHome docs, not every board was bench-tested for this article.

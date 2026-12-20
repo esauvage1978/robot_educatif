@@ -16,7 +16,7 @@ heroImage: "/images/lot10/puissance4-ch6-terminal-session.webp"
 
 Einige Links sind Partnerlinks (**Amazon.de**). Preise am Tag des Kaufs prüfen — wir erfinden keine lokalen Beträge.
 
-**Kurzantwort (Oktober 2026)** — Du erhältst **Vier gewinnt** (vier in einer Reihe auf **6×7 Feldern**) im **Terminal** (Textfenster für `python …`): Ein **Menü** bietet **zwei Menschen** oder **du (X) gegen KI (O)** mit **zufälliger Spaltenwahl**. Lade **`puissance4_chapitre_06.py`** herunter. Einstieg: [Kapitel 1 — Gitter](/python-puissance-4-1-cahier-grille/). **Voraussetzung:** [Kapitel 5 — Remis](/python-puissance-4-5-match-nul/).
+**Kurzantwort (Oktober 2026)** — **Vier gewinnt** im Terminal: Menü für zwei Menschen oder **Mensch (X) vs Zufalls-KI (O)** auf dem 6×7-Gitter. Datei **`puissance4_chapitre_06.py`** (Dateiname der Serie). Einstieg: [Kapitel 1](/de/python-vier-gewinnt-1-gitter/) · Voraussetzung: [Kapitel 5 Remis](/python-puissance-4-5-match-nul/).
 
 **Serie Vier gewinnt (6 Teile)** — [Übersicht](/programmation/puissance-4/) · [1](/python-puissance-4-1-cahier-grille/) · [2](/python-puissance-4-2-affichage-gravite/) · [3](/python-puissance-4-3-coup-alternance/) · [4](/python-puissance-4-4-quatre-alignes/) · [5](/python-puissance-4-5-match-nul/) · **6 (diese Seite)**
 

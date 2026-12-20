@@ -4,12 +4,12 @@ title: "10 ESP32-Projekte fürs Smart Home mit ESPHome"
 description: "ESP32 Smart-Home-Projekte nach Schwierigkeit: Temperatur, Notfall-Taster, mmWave, CO₂ und mehr für Home Assistant. Übersicht Material, Kostenhinweis und FAQ."
 updated: "19. Dezember 2026"
 faqSchema:
-  - question: "Voraussetzungen?"
-    answer: "Python 3.10+ und die genannten Grundlagen-Kapitel."
-  - question: "Wie lange?"
-    answer: "Etwa 30–45 Minuten zum Lesen und Ausführen des Skripts."
-  - question: "Weiter?"
-    answer: "Dem Link zum nächsten Kapitel am Seitenende folgen."
+  - question: "Welches ESP32-Projekt eignet sich für den Einstieg?"
+    answer: "Temperatur mit DHT22 oder BME280: wenig Teile, ein bis zwei Stunden, sauberer Einstieg in ESPHome und Home Assistant."
+  - question: "Brauche ich Programmierkenntnisse für ESPHome?"
+    answer: "Nein. ESPHome wird per YAML konfiguriert; der Code wird automatisch erzeugt und geflasht."
+  - question: "ESP32 oder fertiger Zigbee-Sensor?"
+    answer: "ESP32: flexibel und oft günstiger pro Funktion, aber USB-Strom nötig. Zigbee: Batterie, Mesh, kein Kabel — dafür Koordinator in Home Assistant."
 heroImage: "/images/illustrations/projets-esp32-domotique.webp"
 ---
 
@@ -40,12 +40,13 @@ Board-Tipp: **ESP32-C6 DevKit** — [Welche Platine?](/de/smart-home/welche-esp3
 <th scope="col">Level</th>
 <th scope="col">Typische Teile</th>
 <th scope="col">Protokoll / Stack</th>
+<th scope="col">Richtwert Material (EUR)*</th>
 </tr></thead><tbody>
-<tr><td data-label="#"><span class="td-val">1</span></td><td data-label="Projekt"><span class="td-val">Temperatur DHT22 / BME280</span></td><td data-label="Level"><span class="td-val">Einsteiger</span></td><td data-label="Typische Teile"><span class="td-val">DevKit, Sensor, USB</span></td><td data-label="Protokoll / Stack"><span class="td-val">ESPHome → HA (MQTT/API)</span></td></tr>
-<tr><td data-label="#"><span class="td-val">2</span></td><td data-label="Projekt"><span class="td-val">Notfall-Taster</span></td><td data-label="Level"><span class="td-val">Einsteiger</span></td><td data-label="Typische Teile"><span class="td-val">Taster, Widerstand</span></td><td data-label="Protokoll / Stack"><span class="td-val">ESPHome → HA</span></td></tr>
-<tr><td data-label="#"><span class="td-val">3</span></td><td data-label="Projekt"><span class="td-val">Status-LED WS2812</span></td><td data-label="Level"><span class="td-val">Einsteiger</span></td><td data-label="Typische Teile"><span class="td-val">LED-Streifen / Pixel</span></td><td data-label="Protokoll / Stack"><span class="td-val">ESPHome → HA</span></td></tr>
-<tr><td data-label="#"><span class="td-val">4–6</span></td><td data-label="Projekt"><span class="td-val">Wetterstation, Relais, mmWave</span></td><td data-label="Level"><span class="td-val">Mittel</span></td><td data-label="Typische Teile"><span class="td-val">Mehrere I²C-Sensoren, Relais, LD2410</span></td><td data-label="Protokoll / Stack"><span class="td-val">ESPHome, lokal WLAN</span></td></tr>
-<tr><td data-label="#"><span class="td-val">7–10</span></td><td data-label="Projekt"><span class="td-val">E-Paper, CO₂, Voice, Impuls</span></td><td data-label="Level"><span class="td-val">Fortgeschritten</span></td><td data-label="Typische Teile"><span class="td-val">Display, MH-Z19, Atom Echo …</span></td><td data-label="Protokoll / Stack"><span class="td-val">ESPHome / HA Automationen</span></td></tr>
+<tr><td data-label="#"><span class="td-val">1</span></td><td data-label="Projekt"><span class="td-val">Temperatur DHT22 / BME280</span></td><td data-label="Level"><span class="td-val">Einsteiger</span></td><td data-label="Typische Teile"><span class="td-val">DevKit, Sensor, USB</span></td><td data-label="Protokoll / Stack"><span class="td-val">ESPHome → HA (MQTT/API)</span></td><td data-label="Richtwert Material (EUR)*"><span class="td-val">ca. 12–28 €</span></td></tr>
+<tr><td data-label="#"><span class="td-val">2</span></td><td data-label="Projekt"><span class="td-val">Notfall-Taster</span></td><td data-label="Level"><span class="td-val">Einsteiger</span></td><td data-label="Typische Teile"><span class="td-val">Taster, Widerstand</span></td><td data-label="Protokoll / Stack"><span class="td-val">ESPHome → HA</span></td><td data-label="Richtwert Material (EUR)*"><span class="td-val">ca. 8–15 €</span></td></tr>
+<tr><td data-label="#"><span class="td-val">3</span></td><td data-label="Projekt"><span class="td-val">Status-LED WS2812</span></td><td data-label="Level"><span class="td-val">Einsteiger</span></td><td data-label="Typische Teile"><span class="td-val">LED-Streifen / Pixel</span></td><td data-label="Protokoll / Stack"><span class="td-val">ESPHome → HA</span></td><td data-label="Richtwert Material (EUR)*"><span class="td-val">ca. 10–22 €</span></td></tr>
+<tr><td data-label="#"><span class="td-val">4–6</span></td><td data-label="Projekt"><span class="td-val">Wetterstation, Relais, mmWave</span></td><td data-label="Level"><span class="td-val">Mittel</span></td><td data-label="Typische Teile"><span class="td-val">Mehrere I²C-Sensoren, Relais, LD2410</span></td><td data-label="Protokoll / Stack"><span class="td-val">ESPHome, lokal WLAN</span></td><td data-label="Richtwert Material (EUR)*"><span class="td-val">ca. 25–55 €</span></td></tr>
+<tr><td data-label="#"><span class="td-val">7–10</span></td><td data-label="Projekt"><span class="td-val">E-Paper, CO₂, Voice, Impuls</span></td><td data-label="Level"><span class="td-val">Fortgeschritten</span></td><td data-label="Typische Teile"><span class="td-val">Display, MH-Z19, Atom Echo …</span></td><td data-label="Protokoll / Stack"><span class="td-val">ESPHome / HA Automationen</span></td><td data-label="Richtwert Material (EUR)*"><span class="td-val">ca. 35–90 €</span></td></tr>
 </tbody>
 </table>
 </div>
@@ -150,13 +151,12 @@ Nein. Der ESP32 spricht im lokalen Netz mit Home Assistant. Internet wird nur f�
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Das Wichtigste</h2>
-<p class="gt-section-intro">Drei Punkte für dieses Kapitel.</p>
+<p class="gt-section-intro">Drei Punkte vor dem ersten Relais oder 230-V-Anschluss.</p>
 <div class="gt-points__grid">
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Alimentation USB</h3><p class="gt-point__text">Prototype sur 5 V USB avant tout travail sur le 230 V.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">YAML ESPHome</h3><p class="gt-point__text">Peu de C : configuration et flashing ESPHome.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Un projet à la fois</h3><p class="gt-point__text">Un nœud stable avant d’en empiler dix sur le Wi-Fi.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">5-V-USB zuerst</h3><p class="gt-point__text">Sensoren und Prototypen nur mit USB-Netzteil testen — 230 V nur durch eine Elektrofachkraft (z. B. Shelly hinter dem Schalter).</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">YAML statt C</h3><p class="gt-point__text">ESPHome beschreibt Board, WLAN und Sensoren deklarativ; flashen mit <a href="/de/smart-home/esp32-esphome-flashen/">Web-Flasher oder Home Assistant</a>.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Ein Knoten stabil</h3><p class="gt-point__text">Erst Temperatur in Home Assistant prüfen, dann den nächsten ESP32 — so vermeiden Sie WLAN-Chaos mit zehn halbfertigen Nodes.</p></div>
 </div>
 </section>
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Dieses Kapitel</strong> ist bestanden, wenn das Skript ohne Traceback läuft — dann das nächste Kapitel öffnen.</p></div></article></div></section>
-<section class="gt-faq" aria-labelledby="gt-faq-title">
-<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
-<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Voraussetzungen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Python 3.10+ und die genannten Grundlagen-Kapitel.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wie lange?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Etwa 30–45 Minuten zum Lesen und Ausführen des Skripts.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Weiter?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Dem Link zum nächsten Kapitel am Seitenende folgen.</p></div></details></div></section>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Start:</strong> Projekt 1 (Temperatur) — danach Notfall-Taster oder mmWave. Board-Tipp <a href="/de/smart-home/welche-esp32-platine-smart-home/">ESP32-C6 DevKit</a>; Zigbee für Batterie-Sensoren: <a href="/de/smart-home/zigbee-temperatursensor/">Temperatur Zigbee</a>.</p></div></article></div></section>
+
 

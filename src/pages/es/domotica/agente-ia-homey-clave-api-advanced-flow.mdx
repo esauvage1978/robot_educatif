@@ -22,8 +22,6 @@ export const Shot = ({src, alt, caption, w, h, max}) => (
   </figure>
 );
 
-*También disponible en [francés](/domotique/agent-ia-homey-cle-api-advanced-flow/).*
-
 *Probado en casa el 25 de noviembre de 2026.*
 
 <section id="cat-answer" class="gt-answer">
@@ -44,17 +42,17 @@ export const Shot = ({src, alt, caption, w, h, max}) => (
 </div>
 </section>
 
-Esta noche no abrí el editor de Flows. Escribí una frase a un agente de IA (en francés): «¿puedes crearme un advanced flow que encienda el enchufe exterior a las 18 h y lo apague a las 21 h?». Un minuto después, el Advanced Flow ya existía, activado, en mi **Homey Pro**. Así está conectado, esto es lo que comprobé después y por eso sigo siendo prudente.
+Esta noche no abrí el editor de Flows. Escribí al agente: «Crea un Advanced Flow que encienda el enchufe del jardín a las 18:00 y lo apague a las 21:00, todos los días, sin tocar otros flows». Un minuto después el Advanced Flow estaba creado y activado en mi **Homey Pro**. Aquí cómo conecté la clave API, qué revisé en la app y por qué sigo limitando permisos.
 
 ## Lo que hice, en resumen
 
 - En la app Homey creé una **clave API** (Ajustes y luego Claves API).
 - Se la di a un **agente de IA Grok** (un asistente Grok Bot al que llamé «Homey»).
 - Le pedí, en lenguaje natural, un Advanced Flow para el enchufe exterior del jardín.
-- El agente leyó primero la descripción de las tarjetas Flow de mi Homey y después creó y activó el Advanced Flow **«Prise extérieure 18h-21h»** (enchufe exterior 18-21 h).
-- No tocó mi otro flow, **«Garage ouvert >= 10 min»**, el de mi [puerta de garaje conectada con un relé NodOn](/es/domotica/puerta-garaje-rele-nodon-homey/).
+- El agente leyó las tarjetas Flow disponibles y creó el Advanced Flow **«Enchufe jardín 18h-21h»**.
+- No modificó mi flow **«Garaje abierto ≥ 10 min»** de la [puerta de garaje con relé NodOn](/es/domotica/puerta-garaje-rele-nodon-homey/).
 
-<Shot src="/images/domotique/homey-agent-ia/conversation-agent-ia-homey.webp" alt="Chat en francés con el agente de IA Homey: petición de un Advanced Flow para el enchufe exterior y confirmación de su creación" caption="Mi petición y la respuesta del agente tras crear el flow (en francés)." w={647} h={385} max="647px" />
+<Shot src="/images/domotique/homey-agent-ia/conversation-agent-ia-homey.webp" alt="Chat con el agente de IA: petición de un Advanced Flow para el enchufe exterior y confirmación" caption="La petición en lenguaje natural y la confirmación del agente tras crear el flow." w={647} h={385} max="647px" />
 
 El mismo agente controla también los aparatos de la casa: en mi Homey son las apps **Aqara, NodOn, Tapo, Tuya y HomeyScript**. Le hablo por voz (el micrófono de la app) o escribo un prompt.
 
@@ -71,7 +69,7 @@ Según la documentación de Athom, las claves API se crean en los modelos recien
 3. Marca **solo los permisos necesarios**: en mi caso, leer y controlar aparatos, leer y crear Flows. Nada más «por si acaso».
 4. Copia la clave enseguida y guárdala en un lugar seguro (un gestor de contraseñas): Homey no volverá a mostrarla.
 
-<Shot src="/images/domotique/homey-agent-ia/parametres-homey-cles-api.webp" alt="Menú Ajustes de la app Homey en francés con la entrada Claves API, las integraciones Claude y ChatGPT y las apps Aqara, HomeyScript, NodOn, Tapo y Tuya" caption="Los ajustes de mi Homey (interfaz en francés): claves API, integraciones y apps instaladas." w={364} h={880} max="320px" />
+<Shot src="/images/domotique/homey-agent-ia/parametres-homey-cles-api.webp" alt="Ajustes Homey: Claves API, integraciones Claude y ChatGPT, apps Aqara, NodOn, Tapo y Tuya" caption="Claves API, integraciones oficiales y apps instaladas en mi Homey." w={364} h={880} max="320px" />
 
 Tres reglas que sigo:
 
@@ -83,12 +81,12 @@ Tres reglas que sigo:
 
 El agente no adivina las tarjetas. Empezó **leyendo la descripción de las tarjetas Flow** disponibles en mi Homey (disparadores, condiciones y acciones de cada app). Después montó el Advanced Flow:
 
-- **Fecha y hora: son las 18:00** → **Prise extérieure - Jardin: Encender**;
-- **Fecha y hora: son las 21:00** → **Prise extérieure - Jardin: Apagar**.
+- **Fecha y hora: son las 18:00** → **Enchufe jardín: encender**;
+- **Fecha y hora: son las 21:00** → **Enchufe jardín: apagar**.
 
-Lo guardó como «Prise extérieure 18h-21h», lo activó y me indicó la zona horaria usada (hora de París). En la pestaña Flow se ven exactamente esas cuatro tarjetas.
+Lo activó con la zona horaria de la central (Europa/Madrid en mi caso). En la pestaña Flow aparecen las cuatro tarjetas enlazadas.
 
-<Shot src="/images/domotique/homey-agent-ia/advanced-flow-prise-exterieure.webp" alt="Advanced Flow de Homey Prise extérieure 18h-21h: tarjeta Fecha y hora 18:00 unida a Encender, tarjeta 21:00 unida a Apagar" caption="El Advanced Flow creado por el agente, tal como aparece en la pestaña Flow." w={1443} h={417} />
+<Shot src="/images/domotique/homey-agent-ia/advanced-flow-prise-exterieure.webp" alt="Advanced Flow Homey: disparadores 18:00 y 21:00 unidos a encender y apagar el enchufe exterior" caption="El Advanced Flow generado por el agente en la pestaña Flow." w={1443} h={417} />
 
 ## Ejemplos de prompts
 
@@ -122,7 +120,7 @@ Una IA que actúa sobre la casa no es poca cosa. Esto es lo que tengo presente:
 
 ## Usos concretos en familia
 
-- **Luces exteriores y luces de Navidad** a horas fijas, sin programador mecánico.
+- **Luces exteriores o tiras LED** a horas fijas, sin programador mecánico.
 - **Rutina nocturna de los niños**: «apaga la luz quitamiedos del dormitorio a las 21 h los días de colegio».
 - **Salir de casa**: «apaga todos los enchufes del salón», dicho en voz alta mientras te pones el abrigo.
 - **Avisos**: una notificación si el garaje se queda abierto, como mi flow actual.
@@ -179,7 +177,7 @@ Para un uso como el mío basta un enchufe exterior Zigbee resistente a la intemp
 </details>
 <details class="gt-fold gt-fold--faq">
 <summary><span class="gt-fold__label">¿Qué pasa si revoco la clave?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>El agente pierde el acceso; los flows creados siguen en la box y funcionan.</p></div>
+<div class="gt-fold__answer"><p>El agente pierde el acceso; los flows creados siguen en la Homey y funcionan.</p></div>
 </details>
 <details class="gt-fold gt-fold--faq">
 <summary><span class="gt-fold__label">¿Homey Pro antiguo (2019)?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>

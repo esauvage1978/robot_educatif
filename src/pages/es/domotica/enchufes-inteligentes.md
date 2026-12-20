@@ -9,8 +9,8 @@ updated: "24 de octubre de 2026"
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
-<p>Enchufes para HA: Zigbee requiere coordinador; Tapo Wi‑Fi sin dongle — comprueba integración.</p>
-</div><div class="ans-i"><img src="/images/products/nous-a1z.webp" alt="Smart plug" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+<p>En España (Schuko): <strong>Zigbee</strong> si ya tiene dongle y quiere repetidor en malla; <strong>Wi‑Fi/Matter</strong> para empezar sin central — compruebe medición en vatios y si la integración HA es local.</p>
+</div><div class="ans-i"><img src="/images/products/nous-a1z.webp" alt="Enchufe inteligente Zigbee Schuko" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 
@@ -104,5 +104,5 @@ Shelly vende sus enchufes en **versiones por país** (europea Schuko, UK, EE. UU
 
 [Todas las guías de domótica](/es/domotica/)
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Tipo de enchufe y medición en HA.</p></div></article></div></section>
-<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee or Wi‑Fi?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Zigbee meshes; Wi‑Fi simpler but often cloud.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Energy monitoring?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Check W/kWh in integration.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Leave plug on?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Yes for Zigbee repeater role.</p></div></details></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Confirme <strong>tipo F Schuko</strong>, <strong>16 A</strong> reales en ficha y entidad de potencia en HA antes de automatizar calefactor o lavadora.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Zigbee o Wi‑Fi?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Zigbee: malla y local con coordinador. Wi‑Fi: más rápido de emparejar, a menudo más nube.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Medición de consumo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Busque entidades de potencia (W) y energía (kWh); sin ellas no detectará «lavadora terminada».</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Dejar el enchufe siempre encendido?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sí en Zigbee: hace de repetidor. No corte corriente al NAS ni al router con un enchufe «inteligente».</p></div></details></div></section>

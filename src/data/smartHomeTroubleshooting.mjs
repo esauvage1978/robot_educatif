@@ -18,8 +18,8 @@ export const TROUBLE_ENTRIES = [
 			es: 'Zigbee2MQTT — Error 205 (timeout respuesta ZDO)',
 		},
 		symptoms: {
-			fr: 'Appairage bloqué, message « Error 205 » ou timeout ZDO dans les journaux Zigbee2MQTT.',
-			en: 'Pairing stalls; « Error 205 » or ZDO timeout in Zigbee2MQTT logs.',
+			fr: 'Journal Zigbee2MQTT : « Error 205 » ou « ZDO response after 10000ms » / AREQ timeout pendant l’interview ; l’appareil reste sur « Interviewing » puis disparaît.',
+			en: 'Zigbee2MQTT log: « Error 205 » or « ZDO response after 10000ms » / AREQ timeout during interview; device stuck on « Interviewing » then vanishes.',
 			de: 'Kopplung hängt; « Error 205 » oder ZDO-Timeout in den Zigbee2MQTT-Logs.',
 			it: 'Associazione bloccata; « Error 205 » o timeout ZDO nei log.',
 			es: 'Emparejamiento bloqueado; « Error 205 » o timeout ZDO en los logs.',
@@ -385,6 +385,24 @@ export const TROUBLE_UI = {
 			wifi: 'Wi-Fi',
 		},
 	},
+	nl: {
+		filterEcosystem: 'Stack',
+		filterSearch: 'Zoek foutcode of symptoom',
+		all: 'Alles',
+		symptoms: 'Symptomen',
+		fix: 'Oplossing',
+		savNote: 'Garantie / support',
+		ecosystems: {
+			zigbee2mqtt: 'Zigbee2MQTT',
+			zha: 'ZHA',
+			shelly: 'Shelly',
+			sonoff: 'Sonoff',
+			homey: 'Homey',
+			'home-assistant': 'Home Assistant',
+			wifi: 'Wi-Fi',
+			matter: 'Matter',
+		},
+	},
 	es: {
 		filterEcosystem: 'Sistema',
 		filterSearch: 'Buscar error o síntoma',
@@ -432,6 +450,13 @@ export const TROUBLE_PAGE_META = {
 			'Elenco filtrabile: Error 205, No network route, Interview failed, Shelly offline, dongle Sonoff, rete Zigbee piena Homey, Matter.',
 		intro:
 			'Ogni scheda indica difficoltà, tempo, costo e attrezzi. Filtrate per stack o cercate il messaggio di errore.',
+	},
+	nl: {
+		title: 'Smart-home foutcodes & oplossen (Zigbee2MQTT, ZHA, Shelly, Sonoff, Homey)',
+		description:
+			'Filterbare fixes voor Error 205, geen route, interview failed, Shelly offline, Sonoff-dongle, Homey Zigbee vol, Matter, ESPHome en meer.',
+		intro:
+			'Elke fiche toont moeilijkheid, tijd, kosten en gereedschap vóór de stappen. Filter op stack of zoek een foutmelding.',
 	},
 	es: {
 		title: 'Códigos de error domótica & solución (Zigbee2MQTT, ZHA, Shelly, Sonoff, Homey)',

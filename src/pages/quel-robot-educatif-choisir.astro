@@ -1,0 +1,22 @@
+---
+import RobotToolLayoutI18n from '../layouts/RobotToolLayoutI18n.astro';
+import RobotFinderContent from '../components/robot-pages/RobotFinderContent.astro';
+import { FINDER_PAGE, FINDER_PAGE_PATHS } from '../data/robotFinder.mjs';
+
+const lang = 'fr';
+const meta = FINDER_PAGE[lang];
+const pubDate = new Date('2026-12-19T00:00:00Z');
+---
+
+<RobotToolLayoutI18n
+	title={meta.title}
+	description={meta.description}
+	lang={lang}
+	pubDate={pubDate}
+	articlePath={FINDER_PAGE_PATHS[lang]}
+	hubLabel={meta.hubLabel}
+	heroImage="/images/models/makeblock-mbot2.webp"
+	faqSchema={meta.faq}
+>
+	<RobotFinderContent lang={lang} />
+</RobotToolLayoutI18n>

@@ -35,7 +35,7 @@ Do not buy an **mBuild-only** module expecting it to plug into a classic mBot v1
 
 ### Recommended first purchase after the kit
 
-When the robot already works, the most useful pair is often **rechargeable batteries** plus an **ultrasonic rangefinder** (a sensor that measures distance with sound waves), to [measure distances](/en/mbot-activity-measure-distance/). The classic mBot kit already includes the ultrasonic sensor, the line follower and the infrared remote. A second sensor is only for another robot or a spare, and only if the listing says **RJ25**. [mBot on Amazon.com](https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20) around £90 on 9 November 2026.
+When the robot already works, the most useful pair is often **rechargeable batteries** plus an **ultrasonic rangefinder** (a sensor that measures distance with sound waves), to [measure distances](/en/mbot-activity-measure-distance/). The classic mBot kit already includes the ultrasonic sensor, the line follower and the infrared remote. A second sensor is only for another robot or a spare, and only if the listing says **RJ25**. [mBot on Amazon.com](/go/az-us-eada3cacef/) around £90 on 9 November 2026.
 
 ## 1. A sensible priority order
 
@@ -75,19 +75,6 @@ Yes, if buying the pieces separately would cost you more **and** you will use **
 **Should I get a second battery?**  
 It is useful in a **club** or on a **project day**; at home, good rechargeable batteries are often enough.
 
-## Amazon links (affiliate)
-
-Amazon.com first, then Amazon.com:
-
-- [Makeblock mBot on Amazon.com](https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20) — around £90 on 9 November 2026. The kit already includes the ultrasonic sensor.
-
-*Amazon partner — commission possible on eligible purchases.*
-
----
-
-**In practice**: a **new sensor** plus a **new goal** (a course, an alarm, a counter) restarts enthusiasm without multiplying purchases. For ideas for short sessions, see [mBot projects in one hour](/en/mbot-one-hour-project-ideas/).
-
-*Author: Emmanuel Sauvage.*
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Our conclusion</h2>

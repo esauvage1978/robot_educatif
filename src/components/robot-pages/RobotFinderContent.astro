@@ -1,0 +1,130 @@
+---
+import RobotEducationalFinder from '../RobotEducationalFinder.astro';
+import { FINDER_PAGE, FINDER_PAGE_PATHS, finderHubPath } from '../../data/robotFinder.mjs';
+import { withBase } from '../../lib/siteUrl';
+
+type Lang = keyof typeof FINDER_PAGE;
+
+interface Props {
+	lang: Lang;
+}
+
+const { lang } = Astro.props;
+const page = FINDER_PAGE[lang] || FINDER_PAGE.fr;
+const links = page.guideLinks(lang);
+const articlePath = FINDER_PAGE_PATHS[lang];
+const localeDate =
+	lang === 'fr'
+		? 'fr-FR'
+		: lang === 'de'
+			? 'de-DE'
+			: lang === 'it'
+				? 'it-IT'
+				: lang === 'es'
+					? 'es-ES'
+					: lang === 'nl'
+						? 'nl-NL'
+						: 'en-GB';
+---
+
+<nav aria-label="Sommaire" class="rfp-toc">
+	<ul>
+		<li><a href="#rfp-finder">{page.tocFinder}</a></li>
+		<li><a href="#rfp-how">{page.tocHow}</a></li>
+		<li><a href="#rfp-guides">{page.tocGuides}</a></li>
+		<li><a href="#rfp-faq">{page.tocFaq}</a></li>
+	</ul>
+</nav>
+
+<p>{page.intro}</p>
+
+<section id="rfp-finder">
+	<h2>{page.tocFinder}</h2>
+	<RobotEducationalFinder lang={lang} />
+</section>
+
+<section id="rfp-how">
+	<h2>{page.howTitle}</h2>
+	{page.howBlocks.map((block) => (
+		<div class="rfp-how-block">
+			<h3>{block.title}</h3>
+			<p>{block.body}</p>
+		</div>
+	))}
+</section>
+
+<section id="rfp-guides">
+	<h2>{page.guidesTitle}</h2>
+	<p>{page.guidesIntro}</p>
+	<ul class="rfp-guides">
+		{links.map((l) => (
+			<li>
+				<a href={withBase(l.href)}>{l.label}</a>
+			</li>
+		))}
+		<li>
+			<a href={withBase(finderHubPath(lang))}>{page.hubLabel}</a>
+		</li>
+	</ul>
+</section>
+
+<section id="rfp-faq" class="gt-prose">
+	<h2>{page.tocFaq}</h2>
+	{page.faq.map((item) => (
+		<details class="gt-fold gt-fold--faq">
+			<summary>
+				<span class="gt-fold__label">{item.question}</span>
+				<span class="gt-fold__chev" aria-hidden="true">▾</span>
+			</summary>
+			<div class="gt-fold__answer">
+				<p>{item.answer}</p>
+			</div>
+		</details>
+	))}
+</section>
+
+<script type="application/ld+json" set:html={JSON.stringify({
+	'@context': 'https://schema.org',
+	'@graph': [
+		{
+			'@type': 'WebApplication',
+			name: page.title,
+			description: page.description,
+			url: new URL(withBase(articlePath), Astro.site).toString(),
+			applicationCategory: 'EducationalApplication',
+			operatingSystem: 'Any',
+			offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+			inLanguage: localeDate.split('-')[0],
+		},
+		{
+			'@type': 'FAQPage',
+			mainEntity: page.faq.map((item) => ({
+				'@type': 'Question',
+				name: item.question,
+				acceptedAnswer: { '@type': 'Answer', text: item.answer },
+			})),
+		},
+	],
+})} />
+
+<style>
+	.rfp-toc {
+		margin: 1rem 0 1.25rem;
+		padding: 0.65rem 1rem;
+		border-radius: 10px;
+		background: rgba(20, 184, 166, 0.06);
+		border: 1px solid rgba(20, 184, 166, 0.22);
+	}
+	.rfp-toc ul {
+		margin: 0;
+		padding-left: 1.2rem;
+	}
+	.rfp-how-block h3 {
+		margin-top: 1.25rem;
+		font-size: 1.05rem;
+	}
+	.rfp-guides {
+		margin: 0.5rem 0 0;
+		padding-left: 1.2rem;
+	}
+</style>

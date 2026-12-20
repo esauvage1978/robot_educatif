@@ -2,7 +2,7 @@
 title: "Secours électrique domotique (Home Assistant, Homey, box Internet) : calculer l'autonomie réelle et automatiser sur coupure avec Shelly et station EcoFlow / ALLPOWERS"
 description: "Protéger Home Assistant (Raspberry Pi 5, Green), Homey Pro mini et la box fibre contre les coupures de courant : consommation réelle (18–25 W), formule d'autonomie DC vs 230 V, mode EPS EcoFlow / ALLPOWERS et alerte Shelly."
 pubDate: 2026-10-26T00:00:00Z
-updatedDate: 2026-10-26T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "home-assistant"
 priority: 1
 heroImage: "/images/illustrations/secours-electrique-home-assistant-onduleur-station.webp"
@@ -17,6 +17,9 @@ faqSchema:
     answer: "En plaçant un module Shelly (Shelly Plug S Gen3 ou Shelly 1PM Mini Gen3) sur une prise murale non secourue en amont de l'onduleur, ou en lisant l'état d'entrée secteur (AC Input) de la station EcoFlow ou du serveur NUT."
 ---
 
+
+> **Réponse directe (décembre 2026)** — Le cœur domotique + box ne consomme que **18–25 W** : privilégiez le **DC/USB-C**, une station EcoFlow en EPS, et une **Shelly Plug S** sur une prise non secourue pour détecter la coupure et arrêter proprement HA. Hub **Home Assistant**, **Homey** ou **Jeedom** selon protocole. Budget ~120–450 €. **Verdict** : tableau ci-dessous.
+
 Lors d'une coupure de courant ou de la disjonction d'un différentiel en plein hiver, une maison connectée non secourue devient aveugle au pire moment : plus d'alerte smartphone car la **box fibre et son boîtier ONT** sont éteints, risque de **corruption de la base SQLite** sur le Raspberry Pi ou la box domotique, et perte du réseau **Zigbee / Thread**. Pourtant, l'ensemble du cœur domotique et réseau ne consomme que **18 à 25 W**.
 
 Dans ce tutoriel pas à pas, nous mesurons la consommation réelle de chaque équipement, nous calculons **l'autonomie réelle** (en tenant compte des pertes de conversion 230 V vs 12 V DC / USB-C PD), et nous mettons en place une **détection de coupure secteur avec un module Shelly** pour alerter votre téléphone et déclencher une **extinction propre** de Home Assistant ou Homey avant que la batterie ne soit vide.
@@ -24,7 +27,7 @@ Dans ce tutoriel pas à pas, nous mesurons la consommation réelle de chaque éq
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p>Le cœur domotique + box ne consomme que <strong>18–25 W</strong> : privilégiez le <strong>DC/USB-C</strong>, une station EcoFlow en EPS, et une <strong>Shelly Plug S</strong> sur une prise non secourue pour détecter la coupure et arrêter proprement HA.</p>
+<p>Le cœur domotique + box ne consomme que <strong>18–25 W</strong> : privilégiez le <strong>DC/USB-C</strong>, une station EcoFlow en EPS, et une <strong>Shelly Plug S</strong> sur une prise non secourue pour détecter la coupure et arrêter proprement HA. Hub <strong>Home Assistant</strong>, <strong>Homey</strong> ou <strong>Jeedom</strong> selon protocole. Budget ~120–450 €. <strong>Verdict</strong> : tableau ci-dessous.</p>
 </div><div class="ans-i"><img src="/images/illustrations/secours-electrique-home-assistant-onduleur-station.webp" alt="Secours électrique domotique Home Assistant" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 

@@ -43,7 +43,7 @@ faqSchema:
 <li><a href="#antwort-in-30-sekunden">30-Sekunden-Antwort</a></li>
 <li><a href="#kaufkriterien">Kaufkriterien</a></li>
 <li><a href="#entscheidung">Entscheidungstabelle</a></li>
-<li><a href="#faq">FAQ</a></li>
+<li><a href="#gt-faq-title">Häufige Fragen</a></li>
 </ul>
 </div>
 
@@ -180,23 +180,6 @@ Nutzen Sie diese Tabelle als **Filter**, nicht als absolute Regel:
 </article>
 </div></div>
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<div class="rx"><div class="cmp rx-one">
-<article class="cmp-c v">
-<div class="brand"><b>Makeblock</b> · mBot</div>
-<div><span class="pname">Makeblock mBot für den Einstieg</span></div>
-<div class="cmp-body">
-<a href="/go/az-de-cba2aade06/" target="_blank" rel="sponsored nofollow noopener"><img src="/images/products/mbot.webp" alt="Makeblock mBot" width="300" height="300" loading="lazy" decoding="async" data-nozoom></a>
-<div class="feat"><div><h5><span>Warum unsere Wahl</span></h5><p>Für die meisten 8-Jährigen mit PC zu Hause: klassischer mBot. Springen Sie zum mBot2, wenn Python und mehrjährige Projekte schon feststehen.</p></div></div>
-</div>
-<div class="cmp-foot">
-<a class="cta v" href="/go/az-de-cba2aade06/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Makeblock mBot für den Einstieg — Angebot ansehen</span></a>
-</div>
-<p class="when rx-affl">Partnerlink</p>
-</article>
-</div></div>
-</section>
 ### Mini-Fall: 8 Jahre, Windows-PC, ~120 €
 
 Kombinieren Sie Abschnitt 1 und die Entscheidungstabelle: Ein **8-Jähriger** mit verfügbarem Erwachsenen für Setup und **~120 €** Budget landet meist beim **klassischen mBot**-Pack, nicht bei SPIKE Prime oder einem nackten Raspberry Pi. Listing prüfen (Roboter im Karton, nicht nur Ersatzteile), [mBlock](/de/mblock-5-installieren-windows/) vor dem ersten Termin installieren, Ersatzbatterien bereithalten.
@@ -224,34 +207,43 @@ Kombinieren Sie Abschnitt 1 und die Entscheidungstabelle: Ein **8-Jähriger** mi
 - Gezielter Test: [lohnt sich der mBot?](/de/mbot-test-kaufen/)
 - Budget-Vertiefungen: [200–500 €](/de/lernroboter-200-500-euro/), [500–1000 €](/quel-robot-educatif-entre-500-et-1000-euros-guide-2026/) (ausführlicher Leitfaden nur auf Französisch), [über 1000 €](/quel-robot-educatif-plus-de-1000-euros-guide-expert-2026/) (Französisch), [rund 200 €](/quel-robot-educatif-autour-de-200-euros-guide-2026/) (Französisch)
 
-<h2 id="faq">FAQ</h2>
-
-### Welcher Roboter ohne Programmiererfahrung?
-
-**5–7 Jahre**: [Lernroboter ab 5](/de/lernroboter-5-jahre/). **Ab 8** mit PC: **mBot** — siehe [mBot Test](/de/mbot-test-kaufen/).
-
-### Welche Software vor dem Auspacken?
-
-**mBlock 5** ([Windows-Anleitung](/de/mblock-5-installieren-windows/)) oder die **SPIKE**-App laut Karton. Einmal testen, **bevor** das Kind das Geschenk öffnet.
-
-### mBot oder mBot2?
-
-Siehe [mBot vs mBot2](/de/mbot-vs-mbot2/).
-
-### LEGO oder Makeblock?
-
-Siehe [mBot vs LEGO](/de/mbot-vs-lego-roboter/).
-
 ## Wo kaufen (Partnerlinks)
 
 - <a href="/go/az-de-cba2aade06/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot — Amazon.de</a>
 - <a href="/go/az-de-4ea6c3bb28/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 — Amazon.de</a>
-- STEM-Robotik-Kit Teenager — **STEM**: Science, Technology, Engineering, Mathematics (MINT)
+- <a href="/go/az-de-2ff9b9baba/" rel="sponsored nofollow noopener" target="_blank">STEM-Robotik-Kits (MINT) — Amazon.de</a>
 
 *Amazon-Partner — Provision auf qualifizierte Käufe möglich, ohne Mehrkosten für Sie.*
 
 ---
 
 **Kurz gesagt**: 2026 ist der richtige Roboter der, der **oft angeschlossen** wird. Beginnen Sie mit dem **Familienprofil** (Abschnitt 1), kreuzen Sie mit der **Entscheidungstabelle**, und nutzen Sie die Vergleiche der Site sowie Amazon-Links, um **Preis, Packs und Bewertungen** genau im Kaufmoment zu prüfen.
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<div class="rx"><div class="cmp rx-one">
+<article class="cmp-c v">
+<div class="brand"><b>Makeblock</b> · mBot</div>
+<div><span class="pname">Makeblock mBot für den Einstieg</span></div>
+<div class="cmp-body">
+<a href="/go/az-de-cba2aade06/" target="_blank" rel="sponsored nofollow noopener"><img src="/images/products/mbot.webp" alt="Makeblock mBot" width="300" height="300" loading="lazy" decoding="async" data-nozoom></a>
+<div class="feat"><div><h5><span>Warum unsere Wahl</span></h5><p>Für die meisten 8-Jährigen mit PC: klassischer mBot (~90 €). Zum <strong>mBot2</strong> wechseln, wenn Python und WLAN auf dem Roboter schon geplant sind — nicht umgekehrt.</p></div></div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-de-cba2aade06/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Makeblock mBot — Angebot ansehen</span></a>
+</div>
+<p class="when rx-affl">Partnerlink</p>
+</article>
+</div></div>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Welcher Roboter ohne Programmiererfahrung?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>5–7: <a href="/de/lernroboter-5-jahre/">Lernroboter ab 5</a>. Ab 8 mit PC: <strong>mBot</strong>.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">mBot oder mBot2?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Siehe <a href="/de/mbot-vs-mbot2/">mBot vs mBot2</a> — Budget und Python-Ziel entscheiden.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Welche Software vor dem Auspacken?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><a href="/de/mblock-5-installieren-windows/">mBlock 5</a> oder SPIKE-App laut Karton einmal testen.</p></div></details>
+</div>
+</section>
 
 *Emmanuel Sauvage*

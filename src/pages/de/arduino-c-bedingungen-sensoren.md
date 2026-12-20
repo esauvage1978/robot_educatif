@@ -33,7 +33,7 @@ faqSchema:
 <li><strong>Verknüpfen:</strong> <code>&amp;&amp;</code> für UND, <code>||</code> für ODER, <code>!</code> für NICHT.</li>
 <li><strong>Lesbarkeit:</strong> Hilfsfunktionen wie <code>isNear()</code> statt tief verschachtelter if-Ketten.</li>
 <li><strong>Simulation:</strong> festes <code>distance_cm</code> in <code>setup()</code>, bis die Hardware stimmt.</li>
-<li><strong>Reihenfolge:</strong> nach <a href="/de/arduino-c-datentypen-variablen/">Lektion 2</a>, vor <a href="/en/arduino-c-loops-and-timing/">Lektion 4 Schleifen (EN)</a>.</li>
+<li><strong>Reihenfolge:</strong> nach <a href="/de/arduino-c-datentypen-variablen/">Lektion 2</a>; als Nächstes Schleifen und <code>millis()</code> — fortgeschrittene Lektion nur auf Englisch, sobald <code>if</code> und <code>analogRead</code> stabil laufen.</li>
 </ul>
 </section>
 

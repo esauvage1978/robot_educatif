@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "Iniziare la domotica: guida completa"
 description: "Siete alle prime armi con la domotica? Questa guida spiega in ordine cosa decidere, comprare e configurare perché la casa reagisca da sola, con parole semplici."
-updated: "30 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "Da dove iniziare se ho solo un'ora?"
     answer: "Leggete i passi 1 e 2, scegliete un solo obiettivo, poi passate al percorso breve per iniziare. Soprattutto, non comprate cinque marche Wi-Fi diverse il primo giorno: vi ritrovereste con cinque app da gestire."
@@ -16,7 +16,7 @@ faqSchema:
 
 Vorreste che la casa si occupasse di piccole cose al posto vostro: abbassare il riscaldamento quando una finestra resta aperta, accendere il corridoio di notte, avvisarvi quando si apre la porta. È esattamente ciò che fa la domotica: oggetti connessi che reagiscono da soli, secondo regole che scegliete voi.
 
-Questa guida vi accompagna passo dopo passo. Alla fine saprete da cosa cominciare, cosa comprare per primo (e cosa lasciare sullo scaffale) e come creare la vostra prima regola automatica. Non serve conoscere il vocabolario: ogni parola tecnica è spiegata appena compare.
+Questa guida vi accompagna passo dopo passo. Alla fine saprete da cosa cominciare, cosa comprare per primo (e cosa lasciare sullo scaffale) e come creare la vostra prima regola automatica in locale. Non serve conoscere il vocabolario: ogni parola tecnica è spiegata appena compare o rimanda al [glossario](/it/domotica/glossario-domotica/).
 
 ![Una mano che tiene uno smartphone con l'app di una serratura smart montata su una porta bianca](/images/debutant/living-room-tech.webp)
 

@@ -2,8 +2,10 @@
 layout: ../../layouts/ItPost.astro
 title: "Attrezzatura robotica per inquilini, senza laboratorio"
 description: "Inquilini: quale robot o kit scegliere senza laboratorio né fori. Prezzi Amazon.it dell’8 novembre 2026: spazio, rumore, contratto, trasloco e budget."
-updated: "8 novembre 2026"
+updated: "19 dicembre 2026"
 ---
+
+Alcuni link sono di affiliazione. Possiamo ricevere una commissione senza costi extra per te. Verificate prezzo e contenuto della scheda il giorno dell'ordine.
 
 <section class="gt-answer">
 <div class="gt-answer__body">
@@ -46,13 +48,13 @@ Il metro è spazio di lavoro perché un robot che cammina possa girare senza urt
 
 Quattro domande, in quest’ordine.
 
-**Chi programma?** Un bambino ha bisogno di un risultato entro un’ora: il robot cammina, una luce cambia. Chi vuole capire un filo accetta una sera di montaggio. Il [kit Arduino](/it/kit-robot-arduino-per-bambini/) prosegue quando lo spazio è chiarito.
+<strong>Chi programma?</strong> Un bambino ha bisogno di un risultato entro un’ora: il robot cammina, una luce cambia. Chi vuole capire un filo accetta una sera di montaggio. Il [kit Arduino](/it/kit-robot-arduino-per-bambini/) prosegue quando lo spazio è chiarito.
 
-**Quanto pavimento è davvero libero?** Sotto il metro: Codey Rocky o Penguin Bot. Un metro che la sera restituite: mBot o mBot2. Un corridoio condiviso non conta. Il robot resta nella vostra stanza.
+<strong>Quanto pavimento è davvero libero?</strong> Sotto il metro: Codey Rocky o Penguin Bot. Un metro che la sera restituite: mBot o mBot2. Un corridoio condiviso non conta. Il robot resta nella vostra stanza.
 
-**Quanto restate?** Sotto i sei mesi conta il prezzo d’ingresso. Il Penguin Bot era a 49,99 €. Oltre un anno, l’mBot2 vale il salto, perché lo portate con voi.
+<strong>Quanto restate?</strong> Sotto i sei mesi conta il prezzo d’ingresso. Il Penguin Bot era a 49,99 €. Oltre un anno, l’mBot2 vale il salto, perché lo portate con voi.
 
-**Di chi è la rete?** L’mBot classico usa USB, Bluetooth e 2,4 GHz. La [scheda Makeblock](https://www.makeblock.com/products/buy-mbot) non elenca il Wi-Fi. Dietro un portale captive, o su un router che non è vostro, il cavo USB è la via affidabile. L’mBot2 aggiunge un Wi-Fi 2,4 GHz opzionale. Per i primi programmi potete farne a meno. Un hotspot dal telefono evita di aprire una porta sul router del proprietario.
+<strong>Di chi è la rete?</strong> L’mBot classico usa USB, Bluetooth e 2,4 GHz. La [scheda Makeblock](https://www.makeblock.com/products/buy-mbot) non elenca il Wi-Fi. Dietro un portale captive, o su un router che non è vostro, il cavo USB è la via affidabile. L’mBot2 aggiunge un Wi-Fi 2,4 GHz opzionale. Per i primi programmi potete farne a meno. Un hotspot dal telefono evita di aprire una porta sul router del proprietario.
 
 Il confronto tra mBot e mBot2 è nella [scheda dedicata](/it/mbot-vs-mbot2/). Qui la differenza con Codey Rocky è lo spazio: tavolo contro pavimento.
 
@@ -115,17 +117,17 @@ Gli importi sono prezzi Amazon.it dell’8 novembre 2026, ore 18:27. Non abbiamo
 </table>
 </div>
 
-**Codey Rocky.** Makeblock descrive una batteria al litio 3,7 V da 950 mAh, circa 1–2 ore d’uso, circa un’ora e mezza di carica, USB, Bluetooth e Wi-Fi, blocchi e Python. Le schede dei rivenditori della configurazione standard (Plan Lab, Pakronics) danno 102 × 95,4 × 103 mm e 290,5 g, e un corpo da posare sul telaio. La pagina d’acquisto Makeblock non ripete quei millimetri. Il titolo Amazon.it parla di 6 anni e più. Il robot entra in un cassetto. Marchio: [Makeblock](/it/marchio-makeblock/).
+<strong>Codey Rocky.</strong> Makeblock descrive una batteria al litio 3,7 V da 950 mAh, circa 1–2 ore d’uso, circa un’ora e mezza di carica, USB, Bluetooth e Wi-Fi, blocchi e Python. Le schede dei rivenditori della configurazione standard (Plan Lab, Pakronics) danno 102 × 95,4 × 103 mm e 290,5 g, e un corpo da posare sul telaio. La pagina d’acquisto Makeblock non ripete quei millimetri. Il titolo Amazon.it parla di 6 anni e più. Il robot entra in un cassetto. Marchio: [Makeblock](/it/marchio-makeblock/).
 
-**mBot.** Makeblock annuncia circa 15 minuti di montaggio, blocchi poi Arduino, e l’alimentazione con 4 stilo AA non fornite oppure con una batteria opzionale 3,7 V da 1 800 mAh. La pagina d’acquisto indica circa un’ora d’uso e 3–4 ore di carica. Il centro assistenza parla di circa 10 ore in pattuglia a carica piena, e la scheda della batteria opzionale di 2–5 ore offline. Le tre cifre non coincidono: prevedete una ricarica o pile nuove la sera stessa. Il manuale avverte che i pezzi piccoli riservano il prodotto ad almeno 8 anni, mentre la riga commerciale dice dai 6 anni. Leggete l’età sulla scatola che comprate. La carica USB della batteria opzionale non deve superare 5 V e 1 A, secondo il centro assistenza.
+<strong>mBot.</strong> Makeblock annuncia circa 15 minuti di montaggio, blocchi poi Arduino, e l’alimentazione con 4 stilo AA non fornite oppure con una batteria opzionale 3,7 V da 1 800 mAh. La pagina d’acquisto indica circa un’ora d’uso e 3–4 ore di carica. Il centro assistenza parla di circa 10 ore in pattuglia a carica piena, e la scheda della batteria opzionale di 2–5 ore offline. Le tre cifre non coincidono: prevedete una ricarica o pile nuove la sera stessa. Il manuale avverte che i pezzi piccoli riservano il prodotto ad almeno 8 anni, mentre la riga commerciale dice dai 6 anni. Leggete l’età sulla scatola che comprate. La carica USB della batteria opzionale non deve superare 5 V e 1 A, secondo il centro assistenza.
 
-**mBot2.** Makeblock indica 90 × 180 × 130 mm (altezza × larghezza × lunghezza), una batteria da 2 500 mAh inclusa, circa 5 ore d’uso, circa un’ora di carica via USB, una velocità massima di 20 cm/s, blocchi e Python. A 20 cm/s un metro chiede circa cinque secondi. Se il vostro impiega molto di più, guardate prima la carica e la velocità scritta nel programma. L’USB basta per iniziare. Wi-Fi e Bluetooth sono opzioni della scheda. Nel confronto con l’mBot, Makeblock colloca l’mBot2 dagli 8 anni. La scatola può ancora dire mBot Neo: Makeblock precisa che è lo stesso apparecchio. Scheda: [mBot e mBot2](/it/mbot-vs-mbot2/).
+<strong>mBot2.</strong> Makeblock indica 90 × 180 × 130 mm (altezza × larghezza × lunghezza), una batteria da 2 500 mAh inclusa, circa 5 ore d’uso, circa un’ora di carica via USB, una velocità massima di 20 cm/s, blocchi e Python. A 20 cm/s un metro chiede circa cinque secondi. Se il vostro impiega molto di più, guardate prima la carica e la velocità scritta nel programma. L’USB basta per iniziare. Wi-Fi e Bluetooth sono opzioni della scheda. Nel confronto con l’mBot, Makeblock colloca l’mBot2 dagli 8 anni. La scatola può ancora dire mBot Neo: Makeblock precisa che è lo stesso apparecchio. Scheda: [mBot e mBot2](/it/mbot-vs-mbot2/).
 
-**ELEGOO Smart Robot Car V4.** La [pagina ufficiale](https://www.elegoo.com/products/elegoo-smart-robot-car-kit-v-4-0) intitola il kit « With Camera », lo colloca dai 13 anni e descrive connettori XH2.54, seguito linea, ultrasuoni, telecomando a infrarossi e controllo da telefono. Non descrive una saldatura. Non abbiamo aperto la scatola. Il titolo Amazon.it a 75,99 € nomina la V4, il seguito linea, l’ultrasuono, l’infrarosso e l’FPV. Se la camera è il motivo dell’acquisto, controllatela sul titolo del giorno: non tutti i titoli la nominano. Contesto: [kit Arduino](/it/kit-robot-arduino-per-bambini/) e [ELEGOO](/it/marchio-elegoo/).
+<strong>ELEGOO Smart Robot Car V4.</strong> La [pagina ufficiale](https://www.elegoo.com/products/elegoo-smart-robot-car-kit-v-4-0) intitola il kit « With Camera », lo colloca dai 13 anni e descrive connettori XH2.54, seguito linea, ultrasuoni, telecomando a infrarossi e controllo da telefono. Non descrive una saldatura. Non abbiamo aperto la scatola. Il titolo Amazon.it a 75,99 € nomina la V4, il seguito linea, l’ultrasuono, l’infrarosso e l’FPV. Se la camera è il motivo dell’acquisto, controllatela sul titolo del giorno: non tutti i titoli la nominano. Contesto: [kit Arduino](/it/kit-robot-arduino-per-bambini/) e [ELEGOO](/it/marchio-elegoo/).
 
-**Penguin Bot.** 49,99 € per la versione bianca nel titolo dell’8 novembre. Resta sul tavolo. È il biglietto d’ingresso quando il soggiorno è breve. Non ha i sensori di un’auto.
+<strong>Penguin Bot.</strong> 49,99 € per la versione bianca nel titolo dell’8 novembre. Resta sul tavolo. È il biglietto d’ingresso quando il soggiorno è breve. Non ha i sensori di un’auto.
 
-**CyberPi.** 59,99 €. È una scheda con schermo, non un robot che cammina. Entra in una borsa quando il pavimento è pieno.
+<strong>CyberPi.</strong> 59,99 €. È una scheda con schermo, non un robot che cammina. Entra in una borsa quando il pavimento è pieno.
 
 Due altre righe dello stesso estratto servono per l’elettronica sul tavolo. Il [kit ufficiale Arduino K000007](https://www.amazon.it/dp/B009UKZV0A?tag=roboteducat0f-21) era a 81,90 €. Il titolo precisa un manuale in inglese. Il [Super Starter ELEGOO](https://www.amazon.it/dp/B01JD2Z5XW?tag=roboteducat0f-21) era a 49,99 €. Sono sacchetti di pezzi piccoli: un sacchetto chiuso, dalla prima sera, evita di perderli al trasloco.
 
@@ -181,21 +183,22 @@ Oltre un trimestre, comprare il robot compatto e tenerlo costa spesso meno di un
 
 ## Quando si inceppa
 
-**Non cammina il giorno dell’apertura.** In un mBot le pile non sono nella scatola. Compratele prima della sessione, o la batteria opzionale, e rispettate i 5 V / 1 A se caricate via USB. Su Codey Rocky o mBot2, caricate prima di giudicare il motore.
+<strong>Non cammina il giorno dell’apertura.</strong> In un mBot le pile non sono nella scatola. Compratele prima della sessione, o la batteria opzionale, e rispettate i 5 V / 1 A se caricate via USB. Su Codey Rocky o mBot2, caricate prima di giudicare il motore.
 
-**Il vicino sente le ruote.** Spostate la sessione prima. Appoggiate il robot su un tappeto vostro. Se si sente ancora a porta chiusa, passate a un robot da tavolo.
+<strong>Il vicino sente le ruote.</strong> Spostate la sessione prima. Appoggiate il robot su un tappeto vostro. Se si sente ancora a porta chiusa, passate a un robot da tavolo.
 
-**Il Wi-Fi della residenza blocca l’app.** Tornate al cavo USB. Il Bluetooth di mBot e Codey Rocky non chiede il router. Un hotspot dal telefono copre una prova Wi-Fi senza toccare quel router.
+<strong>Il Wi-Fi della residenza blocca l’app.</strong> Tornate al cavo USB. Il Bluetooth di mBot e Codey Rocky non chiede il router. Un hotspot dal telefono copre una prova Wi-Fi senza toccare quel router.
 
-**Manca una vite al trasloco successivo.** Il sacchetto della prima sera è il rimedio, più una sola scatola chiusa con il cavo dentro.
+<strong>Manca una vite al trasloco successivo.</strong> Il sacchetto della prima sera è il rimedio, più una sola scatola chiusa con il cavo dentro.
 
-**La riconsegna mostra una scatola di fili.** Se non ci sono fori né adesivo, la scatola parte con voi. La foto dell’angolo vuoto serve a dirlo con calma.
+<strong>La riconsegna mostra una scatola di fili.</strong> Se non ci sono fori né adesivo, la scatola parte con voi. La foto dell’angolo vuoto serve a dirlo con calma.
 
-**Volevate un laboratorio.** Contratto e stanza non ci sono ancora. La CyberPi o il kit Arduino da tavolo insegnano codice e sensori finché un alloggio ha posto per un banco.
+<strong>Volevate un laboratorio.</strong> Contratto e stanza non ci sono ancora. La CyberPi o il kit Arduino da tavolo insegnano codice e sensori finché un alloggio ha posto per un banco.
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
 <p>Scegliete in base a spazio, rumore e durata del contratto. Una scatola unica con caricatore e viti evita sorprese alla fine del locazione; provate i motori nel pomeriggio per rispettare i vicini.</p>
+<p><strong>Consiglio pratico:</strong> Rileggete la pagina il giorno dell'acquisto: titoli Amazon e bundle cambiano spesso senza preavviso.</p>
 </section>
 
 ## FAQ

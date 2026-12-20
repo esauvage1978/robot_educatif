@@ -21,7 +21,7 @@ Some links are affiliate links. We may earn a commission at no extra cost to you
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="cat-answer">The answer in 30 seconds</h2>
-<p><strong>Reuse only:</strong> Pi 3. <strong>Best value server/desktop:</strong> Pi 4 (4GB+). <strong>CPU, PCIe, 16GB:</strong> Pi 5 with active cooling and a 27W supply.</p>
+<p><strong>Reuse only:</strong> keep a Pi 3 for light GPIO scripts. <strong>Best value in 2026:</strong> Pi 4 with 4GB for USB 3, Gigabit and Home Assistant on SSD. <strong>Max CPU, PCIe and up to 16GB RAM:</strong> Pi 5 with active cooling and a 27W USB-C supply — typical new-board band on Amazon.com is roughly $60–230 depending on RAM.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/illustrations/raspberry-pi-3-vs-4-vs-5-comparatif-2026.webp" alt="Raspberry Pi boards compared" width="1200" height="800" loading="eager" decoding="async" /></figure>
 </section>
@@ -33,6 +33,7 @@ Some links are affiliate links. We may earn a commission at no extra cost to you
 <li><strong>RAM ceiling:</strong> Pi 3 stops at 1GB; Pi 5 can reach 16GB for heavier services.</li>
 <li><strong>PCIe:</strong> Pi 5 only — fast NVMe hats need cooling and a proper PSU.</li>
 <li><strong>Heat and power:</strong> Pi 5 needs active cooling; budget the official 27W USB-C supply.</li>
+<li><strong>SD wear:</strong> for 24/7 services, prefer USB 3 SSD on Pi 4/5 or NVMe on Pi 5 over endless microSD rewrites.</li>
 <li><strong>US buy link:</strong> <a href="/go/az-us-38fbd0ce47/">Pi 5 8GB on Amazon.com</a> — Checked on 19/12/2026.</li>
 </ul>
 </section>
@@ -108,6 +109,18 @@ Between the **[Raspberry Pi](/en/raspberry-pi-brand/) 3 Model B**, the **Pi 4 Mo
 <td data-label="**Pi 3 Model B**"><span class="td-val">40 pins</span></td>
 <td data-label="**Pi 4 Model B**"><span class="td-val">40 pins</span></td>
 <td data-label="**Raspberry Pi 5**"><span class="td-val">40 pins</span></td>
+</tr>
+<tr>
+<td><span class="td-val">Typical board-only US band (check listing)</span></td>
+<td data-label="**Pi 3 Model B**"><span class="td-val">Reuse / used only</span></td>
+<td data-label="**Pi 4 Model B**"><span class="td-val">~$55–90 (RAM variant)</span></td>
+<td data-label="**Raspberry Pi 5**"><span class="td-val">~$60–231 (1–16GB)</span></td>
+</tr>
+<tr>
+<td><span class="td-val">Best fit</span></td>
+<td data-label="**Pi 3 Model B**"><span class="td-val">Legacy GPIO reuse</span></td>
+<td data-label="**Pi 4 Model B**"><span class="td-val">NAS, HA on USB SSD, desktop</span></td>
+<td data-label="**Raspberry Pi 5**"><span class="td-val">HA + cameras, NVMe, teen Linux</span></td>
 </tr>
 </tbody>
 </table>

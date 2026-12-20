@@ -2,20 +2,31 @@
 title: "Prise connectée Zigbee Home Assistant : comparatif 2026 et guide"
 description: "Comparatif complet prises connectées Zigbee pour Home Assistant : NOUS A1Z, SONOFF S26R2ZB, Aqara, Tapo P110. Mesure consommation, répéteurs, automatisations, compatibilité ZHA."
 pubDate: 2026-10-18T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "guides-achat"
 products: ["nous-a1z", "tapo-p110"]
 priority: 6
 heroImage: "/images/products/nous-a1z.webp"
+faqSchema:
+  - question: "Ce contenu cible-t-il Home Assistant en local ?"
+    answer: "Oui pour nos réglages ; Homey et Jeedom selon protocole et apps."
+  - question: "Faut-il un abonnement cloud ?"
+    answer: "Non pour le cœur local décrit ici ; évitez les intégrations cloud-only."
+  - question: "Quel budget indicatif ?"
+    answer: "Souvent 80–200 € pour un premier hub documenté plus capteur ou prise."
 ---
 
 import ProductBox from '../../components/ProductBox.astro';
 
-Les **prises connectées Zigbee** sont essentielles dans Home Assistant : elles mesurent la consommation, automatisent les appareils et **font répéteur** pour étendre le réseau Zigbee. Ce guide compare 6 modèles populaires en 2026 pour vous aider à choisir selon votre installation.
+
+> **Réponse directe (décembre 2026)** — Pour Home Assistant : prise Zigbee NOUS A1Z en repère (mesure W/kWh, 16 A, répéteur). SONOFF S26R2ZB en alternative ; Tapo P110 si vous voulez du Wi‑Fi sans dongle. **Zigbee 3.0** + coordinateur USB sur HA (**ZHA**/**Zigbee2MQTT**) ou radio **Homey** ; plugins **Jeedom**. Budget dès ~50 €. **Verdict** : capteurs à pile en local.
+
+Prises **Zigbee** pour Home Assistant : mesure W/kWh, automatisations et **répéteur** maillage. Comparatif de six modèles courants (ZHA / Zigbee2MQTT).
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p>Pour Home Assistant : prise Zigbee NOUS A1Z en repère (mesure W/kWh, 16 A, répéteur). SONOFF S26R2ZB en alternative ; Tapo P110 si vous voulez du Wi‑Fi sans dongle.</p>
+<p>Pour Home Assistant : prise Zigbee NOUS A1Z en repère (mesure W/kWh, 16 A, répéteur). SONOFF S26R2ZB en alternative ; Tapo P110 si vous voulez du Wi‑Fi sans dongle. <strong>Zigbee 3.0</strong> + coordinateur USB sur HA (<strong>ZHA</strong>/<strong>Zigbee2MQTT</strong>) ou radio <strong>Homey</strong> ; plugins <strong>Jeedom</strong>. Budget dès ~50 €. <strong>Verdict</strong> : capteurs à pile en local.</p>
 </div><div class="ans-i"><img src="/images/products/nous-a1z.webp" alt="Prise NOUS A1Z" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 

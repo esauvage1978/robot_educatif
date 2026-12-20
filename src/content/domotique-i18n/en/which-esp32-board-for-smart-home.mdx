@@ -2,23 +2,42 @@
 title: "Which ESP32 card to choose for smart home: ESP32, S3, C3, C6 or H2?"
 description: "The ESP32 chips compared according to the Espressive plugs: core, frequency, Wi-Fi, Bluetooth, Thread/Zigbee, USB and GPIO. Which one to choose for an ESPHome sensor, a camera or a Thread device."
 pubDate: 2026-10-23T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "esp32"
 priority: 4
 lang: "en"
 frSlug: "quelle-carte-esp32-choisir-domotique"
+faqSchema:
+  - question: "Is this aimed at local Home Assistant?"
+    answer: "Yes for our steps; Homey and Jeedom depend on protocol and apps."
+  - question: "Do I need a cloud subscription?"
+    answer: "Not for the local core described here."
+  - question: "Typical budget?"
+    answer: "Often €80–200 for a documented hub plus sensor or plug."
 ---
 
-"ESP32" means today a whole family of Espressive chips. For a project [ESPHome](https://esphome.io/) in Home Assistant, the choice changes what the card can do: Bluetooth or not, Thread or not, USB native or not. Here are the five chips that can be found on the development cards, with the data of the [Espressif product pages](https://www.espressif.com/en/products/socs).
+
+> **Direct answer (December 2026)** — For **ESPHome** starters, pick a classic **ESP32 DevKitC**; **S3** for camera; **C6** for **Wi-Fi 6 + Thread**. **Wi-Fi** protocol with ESP32 board and sensors; native **Home Assistant**; **Homey**/**Jeedom** via bridges. Budget ~€20–60. **Verdict**: match the board to your project.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans rxm-noimg"><div class="ans-t">
+<h2 id="cat-answer-title">Direct answer</h2>
+<p>For <strong>ESPHome</strong> starters, pick a classic <strong>ESP32 DevKitC</strong>; <strong>S3</strong> for camera; <strong>C6</strong> for <strong>Wi-Fi 6 + Thread</strong>. <strong>Wi-Fi</strong> protocol with ESP32 board and sensors; native <strong>Home Assistant</strong>; <strong>Homey</strong>/<strong>Jeedom</strong> via bridges. Budget ~€20–60. <strong>Verdict</strong>: match the board to your project.</p>
+</div></div></div>
+</section>
+
+
+**ESP32** is a family of Espressif SoCs. For **[ESPHome](https://esphome.io/)** on Home Assistant, the chip sets Wi‑Fi generation, BLE, **IEEE 802.15.4** (Thread / **Zigbee 3.0** when supported), native USB and GPIO count. Comparison from [Espressif product pages](https://www.espressif.com/en/products/socs), October 2026.
 
 ## The essentials in a picture
 
 | Chip | Hearts / Max Frequency | Wi - Fi | Bluetooth | IEEE 802.15.4 (Thread, Zigbee) | Native USB | SRAM |
 |---|---|---|---|---|---|---|
-| **ESP32** (classic) | 2  Xtensa LX6, 240 MHz | Wi-Fi 4, 2.4 GHz | Classic + BLE 4.2 | No | No | 520 Ko |
-| **ESP32-S3** | 2  Xtensa LX7, 240 MHz | Wi-Fi 4, 2.4 GHz | BLE 5 | No | Yes (OTG) | 512 Ko |
-| **ESP32-C3** | 1  RISC-V, 160 MHz | Wi-Fi 4, 2.4 GHz | BLE 5 | No | Series/JTAG | 400 KB |
-| **ESP32-C6** | 1  RISC-V 160 MHz + low-core conso | **Wi - Fi 6**2.4 GHz | BLE 5 | **yes** | Series/JTAG | 512 Ko |
-| **ESP32-H2** | 1  RISC-V, 96 MHz | **No** | BLE 5 | **yes** | Series/JTAG | 320 KB |
+| **ESP32** (classic) | 2× Xtensa LX6, 240 MHz | Wi‑Fi 4, 2.4 GHz | Classic + BLE 4.2 | No | No | 520 KB |
+| **ESP32-S3** | 2× Xtensa LX7, 240 MHz | Wi‑Fi 4, 2.4 GHz | BLE 5 | No | Yes (OTG) | 512 KB |
+| **ESP32-C3** | 1× RISC-V, 160 MHz | Wi‑Fi 4, 2.4 GHz | BLE 5 | No | Serial/JTAG | 400 KB |
+| **ESP32-C6** | 1× RISC-V 160 MHz + ULP | **Wi‑Fi 6**, 2.4 GHz | BLE 5 | **Yes** | Serial/JTAG | 512 KB |
+| **ESP32-H2** | 1× RISC-V, 96 MHz | **No** | BLE 5 | **Yes** | Serial/JTAG | 320 KB |
 
 **Our best choice to get started: a classic ESP32 card (DevKitC type).** This is the best documented in ESPHome and in the forums, and it is enough for almost all the projects on our page [10 ESP32 projects](/en/smart-home/esp32-smart-home-projects/). Take one **ESP32-S3** if you want a camera or more pins, a **ESP32-C6** if you want to prepare Thread.
 
@@ -36,7 +55,7 @@ A single RISC-V core at 160 MHz, Wi-Fi and BLE 5: enough for a sensor or a relay
 
 ## ESP32-C6 and H2: Thread and Zigbee radio
 
-The **C6** is the first chip in the family to be reunited **Wi - Fi 6**, BLE 5 and a radio **IEEE 802.15.4**, that of Thread and Zigbee. The **H2** does not have Wi-Fi: it is designed for Thread or Zigbee battery powered devices. The support of these radios in ESPHome is still evolving: check the [ESPHome documentation](https://esphome.io/components/esp32/) of your chip before you start. To understand Thread and Zigbee, see our page [Home Automation Protocols](/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/).
+The **C6** combines **Wi‑Fi 6**, BLE 5 and **802.15.4** (Thread border router or Zigbee coordinator roles are still maturing in ESPHome). The **H2** is 802.15.4 + BLE only (battery Thread/Zigbee end devices). Before buying for radio use, read the current [ESPHome ESP32 docs](https://esphome.io/components/esp32/) and [protocol comparison](/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/) (Zigbee 3.0 mesh vs Matter over Thread).
 
 ## Buying advice
 

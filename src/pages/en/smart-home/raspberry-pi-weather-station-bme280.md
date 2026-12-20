@@ -2,7 +2,8 @@
 layout: ../../../layouts/EnPost.astro
 title: "Raspberry Pi weather station with BME280 and SQLite history (step-by-step)"
 description: "Build an indoor or sheltered outdoor weather logger on Pi 4/5: enable I2C, wire the BME280, Python script, SQLite every 5 min, daily min/max, CSV export."
-updated: "4 November 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 heroImage: "/images/illustrations/raspberry-pi-station-meteo-bme280-historique.webp"
 faqSchema:
   - question: "BME280 or BMP280?"
@@ -28,17 +29,12 @@ faqSchema:
 <section class="gt-points">
 <h2 id="zu-pruefen">Things to check</h2>
 <ul>
-<li>3.3 V only on BME280</li>
-<li>Not BMP280 if you need humidity</li>
-<li>Keep sensor away from Pi heat</li>
+<li><strong>Voltage:</strong> BME280 at <strong>3.3 V</strong> only—not 5 V on the module.</li>
+<li><strong>Part:</strong> BMP280 has no humidity; this script needs BME280.</li>
+<li><strong>Placement:</strong> keep the chip off the Pi’s exhaust; use a short I2C lead.</li>
+<li><strong>Address:</strong> confirm <code>0x76</code> or <code>0x77</code> with <code>i2cdetect -y 1</code> before Python.</li>
 </ul>
 </section>
-
-<p><em>Updated 4 November 2026.</em></p>
-
-![Raspberry Pi with sensors — illustration of a home weather logging setup](/images/illustrations/raspberry-pi-station-meteo-bme280-historique.webp)
-
-*Photo-style illustration: Pi + I2C sensor; keep the chip away from the board’s heat.*
 
 ## What you will build
 
@@ -201,29 +197,20 @@ A **negative** value means falling pressure locally — a hint only, not a profe
 </table>
 </div>
 
-<h2 id="conclusion">Conclusion</h2>
-<aside class="article-callout" role="note">
-<p><strong>In short</strong></p>
-<p>A Pi + BME280 is a <strong>local, subscription-free</strong> weather history — ideal before wiring the same readings into Home Assistant.</p>
-</aside>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<p>A Pi + BME280 gives a <strong>local, subscription-free</strong> history in SQLite—ideal before piping the same readings into Home Assistant via MQTT or export.</p>
+</section>
 
-## FAQ BME280 station
-
-### BME280 vs DHT22?
-
-BME280 adds <strong>barometric pressure</strong> and stable I2C reads; DHT22 is one-wire and slower.
-
-### Can I feed Home Assistant?
-
-Yes — MQTT or REST after export; see [Green vs Pi 5](/en/smart-home/home-assistant-green-vs-raspberry-pi-5/).
-
-### Outdoor mounting?
-
-Use a <strong>Stevenson screen</strong> or ventilated shade; never expose the chip to direct sun or rain.
-
-### BMP280 instead?
-
-Wrong part — no humidity channel for this script.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">FAQ</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">BME280 vs DHT22?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>BME280 adds barometric pressure and stable I2C; DHT22 is one-wire and slower.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Home Assistant?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>MQTT or REST after export—or use ESPHome instead of this Pi script.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Outdoor?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Stevenson screen or ventilated shade—never direct sun or rain on the chip.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">BMP280?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Wrong part: no humidity channel for this tutorial.</p></div></details>
+</div>
+</section>
 
 <h2 id="next-reads">Next reads</h2>
 

@@ -17,7 +17,8 @@ faqSchema:
 updated: "19 dicembre 2026"
 ---
 
-Alcuni link sono affiliati (`/go/`). Verificate il prezzo il giorno dell’acquisto.
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
+
 
 <section class="gt-answer">
 <div class="gt-answer__body">
@@ -85,5 +86,5 @@ Di seguito trovate tutte le **26 guide** di questa sezione, raggruppate per argo
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Conclusione</h2>
-<p>Leggi <a href="/it/domotica/come-iniziare/">come iniziare</a>, installa <strong>Home Assistant</strong> su Green o Pi 5, aggiungi un <a href="/it/domotica/miglior-dongle-zigbee-home-assistant/">dongle Zigbee</a> e automatizza uno scenario reale prima di espandere.</p>
+<p>Partite da <a href="/it/domotica/come-iniziare/">come iniziare</a>, installate <strong>Home Assistant</strong> su Green o Pi 5, aggiungete un <a href="/it/domotica/miglior-chiavetta-zigbee-home-assistant/">dongle Zigbee</a> e automatizzate uno scenario reale prima di espandere.</p>
 </section>

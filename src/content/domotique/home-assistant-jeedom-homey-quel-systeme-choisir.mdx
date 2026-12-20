@@ -2,20 +2,31 @@
 title: "Home Assistant, Jeedom, Homey ou box du commerce : quel cerveau pour sa domotique ?"
 description: "Home Assistant, Jeedom, Homey Pro, Google Home, Alexa ou Apple Maison : local ou cloud, protocoles, difficulté et profil conseillé. Tableau comparatif pour bien choisir sa centrale domotique."
 pubDate: 2026-10-23T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "debuter"
 priority: 4
 heroImage: "/images/models/home-assistant-green.webp"
+faqSchema:
+  - question: "Ce contenu cible-t-il Home Assistant en local ?"
+    answer: "Oui pour nos réglages ; Homey et Jeedom selon protocole et apps."
+  - question: "Faut-il un abonnement cloud ?"
+    answer: "Non pour le cœur local décrit ici ; évitez les intégrations cloud-only."
+  - question: "Quel budget indicatif ?"
+    answer: "Souvent 80–200 € pour un premier hub documenté plus capteur ou prise."
 ---
+
+
+> **Réponse directe (décembre 2026)** — Maison **locale** : **Home Assistant** (Green ou Pi 5) + clé **Zigbee** (ZHA ou **Zigbee2MQTT**). **Homey Pro** intègre radios sans YAML ; **Jeedom** en plugins FR. Budget hub ~120–450 €. **Verdict** : HA pour l’ouverture, Homey pour le plug-and-play, vocaux en complément.
 
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="la-reponse-en-30-secondes">La réponse en 30 secondes</h2>
-<p>Pour une maison <strong>locale et ouverte</strong>, nous recommandons <strong>Home Assistant</strong> (Green ou Raspberry Pi 5). <strong>Homey Pro</strong> convient si vous refusez toute configuration. <strong>Jeedom</strong> plaît à ceux qui veulent des plugins en français. Les assistants vocaux suffisent pour quelques lampes, mais limitent les automatisations avancées.</p>
+<p>Maison <strong>locale</strong> : <strong>Home Assistant</strong> (Green ou Pi 5) + clé <strong>Zigbee</strong> (ZHA ou <strong>Zigbee2MQTT</strong>). <strong>Homey Pro</strong> intègre radios sans YAML ; <strong>Jeedom</strong> en plugins FR. Budget hub ~120–450 €. <strong>Verdict</strong> : HA pour l’ouverture, Homey pour le plug-and-play, vocaux en complément.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/models/home-assistant-green.webp" alt="Boîtier Home Assistant Green pour domotique locale" width="960" height="540" /></figure>
 </section>
 
-Une maison connectée a besoin d'un **cerveau** : le logiciel ou le boîtier qui reçoit les informations des capteurs et déclenche les automatisations. Le choix conditionne tout le reste : les protocoles utilisables, le fonctionnement sans Internet, la difficulté au quotidien. Voici les principales options, d'après leurs documentations officielles ([Home Assistant](https://www.home-assistant.io/installation/), [Jeedom](https://doc.jeedom.com/fr_FR/), [Homey Pro](https://homey.app/fr-fr/homey-pro/)).
+Tableau comparatif **Home Assistant, Jeedom, Homey Pro, assistants vocaux** : local, protocoles natifs, difficulté. Sources : documentations officielles ([HA](https://www.home-assistant.io/installation/), [Jeedom](https://doc.jeedom.com/fr_FR/), [Homey](https://homey.app/fr-fr/homey-pro/)).
 
 ## L'essentiel en un tableau
 

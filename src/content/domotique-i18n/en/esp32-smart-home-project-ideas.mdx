@@ -2,20 +2,38 @@
 title: ESP32 smart home projects (ESPHome)
 description: "ESP32 + ESPHome projects for Home Assistant: temperature, garage, mmWave, energy, leak, weather, irrigation, doorbell, openings, LEDs, softener salt level."
 pubDate: 2026-10-18T00:00:00Z
-updatedDate: 2026-10-31T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "esp32"
 products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 9
 lang: "en"
 frSlug: "projets-esp32-domotique"
+faqSchema:
+  - question: "Is this aimed at local Home Assistant?"
+    answer: "Yes for our steps; Homey and Jeedom depend on protocol and apps."
+  - question: "Do I need a cloud subscription?"
+    answer: "Not for the local core described here."
+  - question: "Typical budget?"
+    answer: "Often €80–200 for a documented hub plus sensor or plug."
 ---
+
+
+> **Direct answer (December 2026)** — Start with **ESPHome + ESP32**: one USB-flashed temperature sensor, confirm the entity in **Home Assistant**, then add a relay or mmWave presence. **Wi-Fi** stack; ESP32 + sensors. **Homey**/**Jeedom** bridges only. Budget ~€20–60. **Verdict**: validate one node before scaling.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans rxm-noimg"><div class="ans-t">
+<h2 id="cat-answer-title">Direct answer</h2>
+<p>Start with <strong>ESPHome + ESP32</strong>: one USB-flashed temperature sensor, confirm the entity in <strong>Home Assistant</strong>, then add a relay or mmWave presence. <strong>Wi-Fi</strong> stack; ESP32 + sensors. <strong>Homey</strong>/<strong>Jeedom</strong> bridges only. Budget ~€20–60. <strong>Verdict</strong>: validate one node before scaling.</p>
+</div></div></div>
+</section>
+
 
 import ProductBox from '../../../components/ProductBox.astro';
 import Esp32ProjectsHubGrid from '../../../components/Esp32ProjectsHubGrid.astro';
 
-An **ESP32 flashed with ESPHome** is a small electronic board with Wi-Fi (the ESP32) to which ESPHome, software that prepares its program from a simple configuration file, gives a precise role. Depending on what you wire to it, it becomes a sensor, a relay, a detector or a light visible in Home Assistant, the free software that gathers your connected devices. Each of the projects below has its own page: parts with quantities, wiring diagram, complete YAML file, steps with checks, Home Assistant integration and troubleshooting. If you are a beginner, start with a Beginner-level project and read the four basic guides first, which explain the words and gestures common to every build.
+**ESP32 + ESPHome** = Wi‑Fi (or future **802.15.4** on C6) nodes with full **YAML** control in Home Assistant. Each linked project includes BOM, wiring, complete config and HA adoption. Beginners: start at Beginner level after [GPIO basics](/en/smart-home/esp32-wiring-gpio-basics/), [install ESPHome](/en/smart-home/install-esphome-home-assistant/) and [first flash](/en/smart-home/flash-esp32-esphome/).
 
-Hardware prices change often: the budgets shown are **estimates to check with the seller**, never observed prices.
+Budgets are **indicative — check seller prices**.
 
 ## Which project for which need?
 
@@ -58,7 +76,7 @@ All projects use the same control board. Choosing it is covered in [which ESP32 
 
 ## Before you start: ESP32 or Zigbee?
 
-It depends on what you are after. An ESP32 sensor can be customised endlessly (any I²C, SPI or GPIO sensor) and connects straight to Wi-Fi with no coordinator. A Zigbee sensor runs on a battery and goes anywhere, provided you own a coordinator. For a battery sensor stuck on a window, Zigbee is often handier; for a tailor-made USB-powered project, the ESP32 is more flexible. Price comparison depends on the seller: check it when you buy.
+**ESP32:** mains/USB, any I²C/GPIO sensor, Wi‑Fi load on the router — no **Zigbee 3.0** coordinator. **Zigbee:** battery mesh nodes (months of life) via **ZHA** or **Zigbee2MQTT** + USB stick. Window sensor on battery → Zigbee; custom desk gauge with OLED → ESP32.
 
 ## Safety: 230 V mains is not a DIY project
 
@@ -78,23 +96,13 @@ These projects do not have a detailed page yet:
 - **Local voice assistant:** M5Stack Atom Echo or Home Assistant Voice Preview Edition, with local voice processing.
 - **Full air quality:** BME680 for volatile organic compounds and a PMS5003 particle sensor.
 
-## Resources
-
-- [ESPHome documentation](https://esphome.io/)
-- [Home Assistant community](https://community.home-assistant.io/)
-
 <div class="shelly-encart">
 <p><strong>Measurement on the electrical panel</strong> — To track consumption directly on the board, without a build: <a href="https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Fproducts%2Fshelly-pro-3em-v2" rel="sponsored nofollow" target="_blank" data-merchant="Shelly" data-product="Shelly Pro 3EM" data-placement="encart_esp32_mesure">Shelly Pro 3EM, consumption monitoring on the electrical panel</a>. To control a shutter or two lighting circuits: <a href="https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Fproducts%2Fshelly-2pm-gen4" rel="sponsored nofollow" target="_blank" data-merchant="Shelly" data-product="Shelly 2PM Gen4" data-placement="encart_esp32_mesure">Shelly 2PM Gen4</a>.</p>
 <p class="shelly-encart-note">Affiliate link: if you buy via this link, the site may collect a commission, at no extra cost to you.</p>
 </div>
 
-## To go further
+**Next steps:** [ESPHome temperature tutorial](/en/smart-home/esp32-esphome-temperature-sensor/), [garage door over ESPHome](/en/smart-home/garage-door-smartphone-esp32-esphome/), [Home Assistant on Pi 5](/en/smart-home/install-home-assistant-raspberry-pi-5/). Docs: [ESPHome](https://esphome.io/), [HA community](https://community.home-assistant.io/).
 
-- [Complete tutorial: ESP32 + ESPHome temperature sensor](/en/smart-home/esp32-esphome-temperature-sensor/)
-- [Open your garage door from your smartphone (ESP32 + ESPHome)](/en/smart-home/garage-door-smartphone-esp32-esphome/)
-- [Install Home Assistant](/en/smart-home/install-home-assistant-raspberry-pi-5/)
-- [Getting started in smart home](/en/smart-home/getting-started/)
+Amazon and Shelly links on this page are affiliate links.
 
-Amazon and Shelly links on this page are affiliate links: the site may earn a commission at no extra cost to you.
-
-<small>Updated on 31 October 2026.</small>
+<small>Updated 19 December 2026.</small>

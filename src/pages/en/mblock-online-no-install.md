@@ -2,7 +2,8 @@
 layout: ../../layouts/EnPost.astro
 title: "mBlock online free: open ide.mblock.cc (no install, browser) (tutorial)"
 description: "mBlock online at ide.mblock.cc: Scratch and Python in Chrome with no install, mBot USB link and local .mblock save."
-updated: "4 December 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 heroImage: "/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp"
 faqSchema:
   - question: "Wrong language?"
@@ -116,9 +117,9 @@ To compare also with the tablet app **mBlock Blockly** and the **Python** editor
 
 Makeblock’s educational robots can be programmed from `ide.mblock.cc`. Check the listing name and today’s price before buying:
 
-- **[Makeblock mBot (ages ~8–12)](https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20)** — school classic · Scratch blocks & Arduino
-- **[Makeblock mBot2 CyberPi (ages ~10–14)](https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20)** — colour screen, Wi‑Fi, rechargeable battery · blocks & Python
-- **[Makeblock Codey Rocky (ages ~6–12)](https://www.amazon.com/dp/B07CGH8NZ7?tag=roboteducatif-20)** — ready to play, expressive LED matrix · Scratch & Python
+- **[Makeblock mBot (ages ~8–12)](/go/az-us-eada3cacef/)** — school classic · Scratch blocks & Arduino
+- **[Makeblock mBot2 CyberPi (ages ~10–14)](/go/az-us-ec1bc8bab3/)** — colour screen, Wi‑Fi, rechargeable battery · blocks & Python
+- **[Makeblock Codey Rocky (ages ~6–12)](/go/az-us-fa58a49c77/)** — ready to play, expressive LED matrix · Scratch & Python
 
 
 ## Classroom tips for ide.mblock.cc
@@ -146,19 +147,19 @@ Live mode is ideal for the first lesson of the day. Upload is the goal once the 
 
 School classic · Scratch blocks and Arduino path later. Confirm the listing is the Bluetooth/USB educational kit, not a spare board only.
 
-- [Amazon.com — check price](https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20)
+- [Amazon.com — check price](/go/az-us-eada3cacef/)
 
 ### Makeblock mBot2 CyberPi (~10–14 years)
 
 Colour screen, Wi‑Fi, rechargeable battery · blocks and Python. Ideal when you want one robot that grows with the learner.
 
-- [Amazon.com — check price](https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20)
+- [Amazon.com — check price](/go/az-us-ec1bc8bab3/)
 
 ### Makeblock Codey Rocky (~6–12 years)
 
 Ready to play with little or no build · expressive LED matrix · Scratch and Python.
 
-- [Codey Rocky on Amazon.com — check today's price](https://www.amazon.com/dp/B07CGH8NZ7?tag=roboteducatif-20)
+- [Codey Rocky on Amazon.com — check today's price](/go/az-us-fa58a49c77/)
 
 Related guides: [Which mBlock software](/en/mblock-software-which-to-choose/), [First steps in mBlock 5](/en/first-steps-mblock-5/), [Bluetooth troubleshooting](/en/mblock-bluetooth-troubleshooting/).
 

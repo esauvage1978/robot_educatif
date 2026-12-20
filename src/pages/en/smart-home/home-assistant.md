@@ -26,7 +26,7 @@ faqSchema:
 <figure class="gt-answer__media"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="Home Assistant on Raspberry Pi 5 setup" width="960" height="540" /></figure>
 </section>
 
-Everything you need to install Home Assistant, connect devices and pair it with Raspberry Pi sensor projects. Tutorials include wiring when hardware is involved.
+Install paths, Zigbee choices and Pi sensor builds are grouped below — open **one row per weekend** (Green vs Pi 5, then dongle, then your first sensor).
 
 ## The essentials in a picture
 

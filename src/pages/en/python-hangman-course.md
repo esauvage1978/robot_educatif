@@ -22,8 +22,6 @@ faqSchema:
 </div><div class="ans-i"><img src="/images/illustrations/python-pendu-6-projet-complet.webp" alt="Hangman Python tutorial series" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
-Six short lessons, each with exercises. The game stays in the terminal.
-
 1. [Brief and masked word](/en/python-hangman-1-masked-word/)
 2. [Words from a file](/en/python-hangman-2-word-list/)
 3. [Display and letters](/en/python-hangman-3-display/)
@@ -33,9 +31,12 @@ Six short lessons, each with exercises. The game stays in the terminal.
 
 Start with the [development environment](/en/python-development-environment/) if Python is not installed yet. Other projects: [Battleship](/en/python-battleship-course/), [todo notebook](/en/python-todo-course/), [Connect Four](/en/connect-four-python/).
 
-## Classroom notes
+## Level, time and classroom notes
 
-Chapter 2 is the first file I/O many pupils see — use a short word list you control (no offensive entries). Chapter 4 is ideal for a live demo: wrong letters update the mask immediately. Keep chapter 5’s win test strict so pupils cannot “win” with duplicate guesses alone.
+- **Level**: beginner Python 3.10+ (variables, `if`, loops, text files). **Time**: about 45–60 minutes per chapter, 5–6 hours total, ages 11–14.
+- **Chapter 2** is the first file I/O many pupils meet. Use a short UTF-8 word list you control (about 20–50 words, no offensive entries).
+- **Chapter 4** suits a live demo: each wrong letter updates the mask immediately.
+- **Chapter 5**: keep the win test strict (`set(word) <= guessed`) so repeated guesses cannot count as progress.
 
 Compared to [Connect Four](/en/connect-four-python/), Hangman stresses strings and sets rather than 2D grids.
 

@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/ItPost.astro
 title: "Stazione meteo Raspberry Pi con BME280 e storico SQLite"
-description: "BME280 su Raspberry Pi 4/5: cablaggio I2C, script Python, database SQLite, riepilogo giornaliero ed export CSV — tutorial con FAQ e link /go/ Amazon.it."
+description: "BME280 su Raspberry Pi 4/5: cablaggio I2C, script Python, database SQLite, riepilogo giornaliero ed esportazione CSV — tutorial con domande frequenti e link /go/ Amazon.it."
 updated: "24 ottobre 2026"
 schemaUpdated: "2026-10-24"
 heroImage: "/images/illustrations/raspberry-pi-station-meteo-bme280-historique.webp"
@@ -99,7 +99,7 @@ No per lo storico locale; SQLite e CSV restano sul Pi.
 <h2 id="conclusione">Conclusione</h2>
 <aside class="article-callout" role="note">
 <p><strong>In breve</strong></p>
-<p>Hai una mini stazione locale senza abbonamento cloud: cablaggio 3,3 V, script Python, cron o systemd. Estendi con MQTT o Home Assistant quando sei pronto.</p>
+<p>Avete una mini stazione locale senza abbonamento cloud: cablaggio 3,3 V, script Python, cron o systemd. Estendetela con MQTT o Home Assistant quando volete centralizzare i dati.</p>
 </aside>
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
 <h2 id="gt-readalso-boost" class="visually-hidden">Leggi anche</h2>
@@ -109,4 +109,3 @@ No per lo storico locale; SQLite e CSV restano sul Pi.
 <a href="/it/marchio-raspberry-pi/"><img src="/images/blog-thumbnails/raspberry-pi-3-vs-4-vs-5-comparatif-2026.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Raspberry Pi</h3></a>
 </div>
 </section>
-<aside class="rx-follow"><h3>Resta sul tema</h3><p>Sensori, Raspberry Pi e domotica su Robot Éducatif.</p></aside>

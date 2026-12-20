@@ -29,9 +29,7 @@ relatedLinks:
   - title: "Quel logiciel mBlock choisir"
     href: "/logiciel-mblock-makeblock-mbot-quel-choisir/"
 ---
-La robotique et la programmation sont des compétences de plus en plus utiles pour les enfants curieux de technologie. Les **robots éducatifs** permettent d’apprendre en manipulant : capteurs, moteurs, petits défis sur la table. Si vous tapez **« mbot vs mbot 2 »** ou **« robot mbot »** pour comparer les générations, vous tombez souvent sur cette paire : le **mBot** (« classique ») et le **mBot2**, plus récent et centré sur une carte **CyberPi** plus puissante — ce que développe cet article.
-
-Cette page compare **prix**, **fonctionnalités** et **accessoires** pour vous aider à trancher — sans remplacer la fiche technique officielle du fabricant, que vous devriez toujours vérifier avant d’acheter (révision de kit, couleur du châssis, présence ou non du module Bluetooth, etc.).
+Cette page oppose le **mBot** (carte **mCore**, piles AA, extensions **RJ25**) au **mBot2** (**CyberPi**, batterie Li-ion, **mBuild**, Wi-Fi). Objectif : trancher sur le **prix**, les **capteurs** et la **pérennité** du parcours Scratch → Python — en vérifiant la fiche Makeblock (version Bluetooth, contenu du kit).
 
 *Certains liens de cette page sont affiliés. Le prix affiché peut varier : vérifiez la fiche au moment de l’achat.*
 

@@ -8,12 +8,15 @@ updated: "3 de noviembre de 2026"
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="respuesta-en-30-segundos">La respuesta en 30 segundos</h2>
-<p>Liste HA, router y switch, mida vatios reales y calcule horas con Wh útiles. Estación 230 V o SAI USB con NUT según la carga; automatice avisos de batería y apagado limpio del Pi antes de vaciar.</p>
+<p>Lista servidor HA, router y switch; mide <strong>vatios reales</strong> y calcula horas con Wh útiles. Estación 230 V o SAI USB con <strong>NUT</strong> según carga; avisa de batería baja y apaga el Pi antes de vaciar.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/illustrations/secours-electrique-home-assistant-onduleur-station.webp" alt="Respaldo eléctrico para Home Assistant y red" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
-> **Respuesta rápida** — Mide **vatios reales** (Pi + router + dongle Zigbee). Un **SAI USB (NUT)** basta para cortes cortos; una **estación** (>300 Wh) para muchas horas. Prueba desenchufando la toma del respaldo, no solo el botón.
+<aside class="article-callout" role="note">
+<p><strong>Error de prueba</strong></p>
+<p>Simular un corte solo con el botón del SAI no revela si el <strong>dongle Zigbee</strong> y el router siguen alimentados: desenchufa la <strong>toma del respaldo</strong> y comprueba que HA, Zigbee y notificaciones siguen vivos el tiempo previsto.</p>
+</aside>
 
 Hub: [domótica](/es/domotica/) · [instalar HA en Pi 5](/es/domotica/instalar-home-assistant-raspberry-pi-5/) · [comparativa hubs](/es/domotica/home-assistant-jeedom-homey-que-sistema/) · [Zigbee](/es/domotica/mejor-dongle-zigbee-home-assistant/).
 

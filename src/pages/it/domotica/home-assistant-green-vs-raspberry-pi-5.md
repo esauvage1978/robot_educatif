@@ -3,7 +3,7 @@ layout: ../../../layouts/ItPost.astro
 title: "Home Assistant Green vs Raspberry Pi 5: quale scegliere (2026)?"
 description: "Home Assistant Green o Raspberry Pi 5 come centralina domotica? Dati ufficiali a confronto, cosa c'è nella confezione, cosa aggiungere e a chi conviene ciascuno."
 heroImage: "/images/products/home-assistant-green.webp"
-updated: "17 novembre 2026"
+updated: "19 dicembre 2026"
 schemaUpdated: "2026-11-17"
 faqSchema:
   - question: "Home Assistant Green o Raspberry Pi 5 per una prima centralina?"
@@ -168,7 +168,7 @@ Nessuno dei due ha lo Zigbee integrato. Collegate un coordinatore USB tramite un
 
 **In sintesi:** Green per zero sbattimenti; Pi 5 per potenza e flessibilità.
 
-<h2 id="faq">FAQ</h2>
+<h2 id="faq">Domande frequenti</h2>
 
 ### Green o Pi 5 per chi inizia con Home Assistant?
 Il Green: cavo Ethernet e si apre l'interfaccia. Il Pi 5 se vuoi NVMe o più RAM.

@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: Flashare un ESP32 con ESPHome (USB)
 description: "Primo flash di un ESP32-C6: cavo USB, driver CP210x/CH340, ESPHome Web, modalità boot e errori comuni. Materiale, schema GPIO, YAML ESPHome e Home Assistan"
-updated: "30 ottobre 2026"
+updated: "19 dicembre 2026"
 heroImage: "/images/products/esp32-c6-devkitc.webp"
 ---
 
@@ -34,7 +34,7 @@ Su Windows 10 e 11 il driver di solito si installa da solo. Altrimenti installat
 
 In ESPHome Device Builder, sulla scheda del vostro dispositivo, aprite il menu **⋮ → Install** e poi **Manual download**. A compilazione finita (qualche minuto la prima volta), scegliete **Factory format** e salvate il file `.bin`.
 
-Se Home Assistant è aperto in HTTPS e la scheda è collegata al computer che mostra la pagina, l’opzione **Plug into the computer running ESPHome Dashboard** evita il download. Non funziona su un indirizzo locale in semplice HTTP.
+Se Home Assistant è aperto in **HTTPS** e la scheda è collegata allo **stesso computer** che mostra la dashboard ESPHome, scegliete **Collega al computer che esegue ESPHome Dashboard** (voce in inglese «Plug into the computer running ESPHome Dashboard»): il flash parte senza scaricare il `.bin`. Non funziona su un indirizzo locale in semplice HTTP.
 
 ## Passaggio 3: flashare con ESPHome Web
 
@@ -66,5 +66,5 @@ Mettete in pratica con un [progetto ESP32 passo dopo passo](/it/domotica/progett
 <small>Aggiornato il 30 ottobre 2026. I nomi dei menu di ESPHome e Home Assistant cambiano: verificateli sulla vostra versione.</small>
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><p>Completate un flash USB sulla scrivania prima di fissare la scheda; tenete <code>ota:</code> nello YAML.</p></section>
-<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2><details class="gt-fold gt-fold--faq"><summary>Serve sempre il cavo?</summary><p>No dopo il primo flash con OTA configurato.</p></details><details class="gt-fold gt-fold--faq"><summary>Nessuna porta seriale?</summary><p>Cavo dati, UART, driver CH340/CP210x, modalità BOOT.</p></details><details class="gt-fold gt-fold--faq"><summary>Chrome o Edge?</summary><p>Sì per ESPHome Web nel browser.</p></details></section>
+<section class="gt-faq"><h2 id="gt-faq-title">Domande frequenti</h2><details class="gt-fold gt-fold--faq"><summary>Serve sempre il cavo USB?</summary><p>No dopo il primo flash se <code>ota:</code> e il Wi‑Fi funzionano — gli aggiornamenti passano via rete.</p></details><details class="gt-fold gt-fold--faq"><summary>Il computer non vede la porta seriale?</summary><p>Cavo dati (non solo ricarica), porta UART corretta, driver CH340/CP210x e, se serve, pulsante BOOT in modalità download.</p></details><details class="gt-fold gt-fold--faq"><summary>Devo usare Chrome o Edge?</summary><p>Sì per <a href="https://web.esphome.io/">ESPHome Web</a> nel browser; Firefox e Safari non espongono la seriale USB.</p></details></section>
 <section class="gt-readalso" aria-labelledby="gt-readalso-title"><h2 id="gt-readalso-title">Da leggere anche</h2><ul class="gt-readalso__grid"><li><a class="gt-readalso__card" href="/it/domotica/aggiornamenti-ota-esphome/"><img src="/images/illustrations/esp32-esphome-capteur-temperature.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>OTA</h3></a></li><li><a class="gt-readalso__card" href="/it/domotica/esp32-esphome-sensore-temperatura/"><img src="/images/illustrations/esp32-esphome-capteur-temperature.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>Sensore temperatura</h3></a></li><li><a class="gt-readalso__card" href="/it/domotica/installare-esphome-home-assistant/"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="" width="640" height="360" loading="lazy" decoding="async" /><h3>ESPHome in HA</h3></a></li></ul></section>

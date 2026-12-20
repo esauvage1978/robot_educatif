@@ -172,7 +172,7 @@ You need the kit, a Windows, Mac or Linux computer, the USB A-B cable that comes
 4. Build the robot from the kit guide. Do not force a part. Check battery and LED polarity. Try each stage before the next. Plan on one to three hours.
 5. Open the kit's first example sketch and upload it. ELEGOO examples are often named `01-Forward`, `02-Obstacle_Avoidance` and `03-Line_Tracking`. Turn the battery switch on before you decide the robot is dead.
 
-Our free [Arduino C course](/en/arduino/) starts with [sketch structure and Serial](/en/arduino-c-sketch-structure-serial/), then [types and variables](/en/arduino-c-types-variables/), [conditions and sensors](/en/arduino-c-conditions-sensors/) and [functions](/en/arduino-c-functions-best-practices/).
+Our free [Arduino C track](/en/arduino/) runs five lessons on a desk UNO before you bolt on this chassis: [sketch structure](/en/arduino-c-sketch-structure-serial/), [types](/en/arduino-c-types-variables/), [conditions](/en/arduino-c-conditions-sensors/), [loops and timing](/en/arduino-c-loops-and-timing/), then [functions](/en/arduino-c-functions-best-practices/). The [full hub](/en/arduino-c/) lists compile tips and FAQs beside the same map.
 
 ## When it does not move
 
@@ -188,7 +188,7 @@ After the car, a teenager can move to an ESP32 and sensors that talk to Home Ass
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
-<p><strong>Our pick:</strong> first rolling Arduino project → <strong>ELEGOO car</strong> with an adult for wiring. Younger or desk-sized → <strong>Penguin Bot</strong>. Not ready for the IDE? Start with the <a href="/en/best-programmable-robot-for-kids/">programmable robot hub</a> (blocks) and return to Arduino around 12.</p>
+<p><strong>Our pick:</strong> first rolling Arduino project → <strong>ELEGOO car</strong> with an adult for wiring and lesson 1–3 on the bench first. Younger or desk-sized → <strong>Penguin Bot</strong>. Not ready for the IDE? Start with the <a href="/en/best-programmable-robot-for-kids/">programmable robot hub</a> (blocks) or <a href="/en/10-free-mbot-classroom-projects/">mBot classroom PDFs</a>, then return to Arduino around 12.</p>
 </section>
 
 ## FAQ

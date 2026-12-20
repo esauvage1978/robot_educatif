@@ -84,37 +84,23 @@ Skript: <a href="/code/raspberry-pi/meteo_bme280_sqlite.py">meteo_bme280_sqlite.
 
 Nur mit **Strahlungsschutz** (Stevenson-Häuschen) und ohne direkte Sonne — sonst zu warm. Alternativ Werte nur in HA: <a href="/de/smart-home/esp32-esphome-temperatursensor/">ESP32 + BME280</a> oder <a href="/de/smart-home/zigbee-temperatursensor/">Zigbee</a>.
 
-<h2 id="fazit">Fazit</h2>
-<aside class="article-callout" role="note">
-<p><strong>Kurz</strong></p>
-<p>Pi + BME280 = <strong>lokale Wetterhistorie</strong> ohne Abo — gut als Einstieg vor MQTT in Home Assistant.</p>
-</aside>
-
-## FAQ Wetterstation
-
-### BME280 oder BMP280?
-
-Nur BME280 für Feuchte in diesem Skript.
-
-### Home Assistant?
-
-Möglich per MQTT-Erweiterung oder [HA auf dem Pi](/de/smart-home/home-assistant-raspberry-pi-5-installation/).
-
-### Außenmontage?
-
-Stevenson-Häuschen oder nur überdachter Platz.
-
-### Chip zu warm?
-
-Sensor ≥10 cm vom Pi-Board entfernt halten.
-
 Weiter: <a href="/de/smart-home/raspberry-pi-co2-scd41-home-assistant/">CO₂ SCD41</a> · <a href="/de/smart-home/">Alle Smart-Home-Ratgeber</a>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Pi + BME280 liefert <strong>lokale Historie</strong> in SQLite — erst Messrhythmus und I2C-Adresse stabilisieren, dann MQTT oder HA anbinden.</p></div></article></div></section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">BME280 oder BMP280?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nur BME280 — BMP280 misst keine Luftfeuchte, das Skript erwartet Feuchte.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Home Assistant?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Per MQTT-Erweiterung oder nach <a href="/de/smart-home/home-assistant-raspberry-pi-5-installation/">HA auf dem Pi</a>.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Außenmontage?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Stevenson-Häuschen oder überdachter Platz — direkte Sonne verfälscht Temperatur.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Chip zu warm?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sensor mindestens 10 cm vom Pi-Board — Wärme des SoCs drückt Innenwerte.</p></div></details>
+</div></section>
+
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
-<h2 id="gt-readalso-boost" class="visually-hidden">Read also</h2>
+<h2 id="gt-readalso-boost" class="visually-hidden">Lesen Sie auch</h2>
 <div class="ac-grid">
 <a href="/de/smart-home/home-assistant-raspberry-pi-5-installation/"><img src="/images/blog-thumbnails/home-assistant-raspberry-pi-5-installation.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Home Assistant Pi</h3></a>
 <a href="/de/smart-home/esp32-esphome-temperatursensor/"><img src="/images/blog/plant-monitor-esp32/boitier-esp32-plant-monitor.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>ESPHome Sensor</h3></a>
 <a href="/de/marke-raspberry-pi/"><img src="/images/blog-thumbnails/raspberry-pi-3-vs-4-vs-5-comparatif-2026.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Raspberry Pi</h3></a>
 </div>
 </section>
-<aside class="rx-follow"><h3>Stay on topic</h3><p>Weitere Pi- und Smart-Home-Projekte.</p></aside>
+<aside class="rx-follow"><h3>Thema vertiefen</h3><p>Pi- und Smart-Home-Projekte im Hub.</p></aside>

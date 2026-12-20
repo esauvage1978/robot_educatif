@@ -2,7 +2,7 @@
 title: "Quel robot éducatif choisir en 2026 ?"
 description: "Guide 2026 : familles de robots (sans écran, Scratch, Python, kits avancés). Âge, temps adulte et prix relevés le 9 novembre 2026."
 pubDate: "2026-04-02"
-updatedDate: "2026-11-06"
+updatedDate: "2026-12-19"
 heroImage: "../../assets/blog-heroes/hero-mbot-vs.webp"
 amazonPreset: general
 faqSchema:
@@ -42,7 +42,9 @@ tags:
   - "STEM"
 ---
 
-Choisir un robot éducatif en 2026, c’est faire tenir ensemble l’âge réel de l’enfant, le temps qu’un adulte peut passer au premier branchement, et un budget qui ne s’arrête pas au prix du carton. Ce guide classe les familles de produits. Les montants cités viennent du relevé Amazon.fr du 9 novembre 2026, 6 h 14. Un modèle absent de ce relevé n’a pas de prix affiché : il faut ouvrir la fiche.
+> **Réponse directe (19 décembre 2026)** — **5–7 ans** : robots sans écran (Botley ~103 €, Code & Go ~68 €). **8–10 ans** avec PC : **mBot** à **89,99 €**. **10–14 ans** sur la durée : **mBot2** à **167,95 €**. **Ado** autonome : Raspberry Pi ou kit Arduino. Vérifiez chaque prix sur la fiche Amazon du jour.
+
+Ce guide classe les familles de produits selon l’âge réel, le temps adulte au premier branchement et le budget hors piles et accessoires. Montants indicatifs : relevé Amazon.fr du **19 décembre 2026** (aligné sur le [comparatif robots programmables](/meilleur-robot-programmable-enfant-2026/)).
 
 *Certains liens sont affiliés. Vérifiez le prix sur la fiche au moment de l’achat.*
 

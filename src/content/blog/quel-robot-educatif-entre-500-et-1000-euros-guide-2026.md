@@ -195,7 +195,7 @@ Entre 500 et 1 000 €, le relevé du 6 novembre 2026 ne désigne pas de robot g
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
-<p>Recalculez le <strong>prix du jour</strong> sur Amazon avant d’acheter : les promotions déplacent souvent un robot hors de la fourchette annoncée. En cas de doute, le <a href="/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/">comparatif mBot vs mBot2</a> tranche.</p>
+<p>Entre <strong>500 et 1&nbsp;000&nbsp;€</strong>, ne prenez pas un kit « catalogue » sans projet : fischertechnik TXT, Ultimate ou vision HuskyLens ont du sens pour un <strong>trimestre ou un club</strong>, pas comme premier robot à la maison. Si le budget reste domestique, la tranche <a href="/quel-robot-educatif-entre-200-et-500-euros-guide-2026/">200–500&nbsp;€</a> ou un <a href="/mbot2-de-makeblock-le-robot-educatif-pour-apprendre-la-robotique/">mBot2</a> seul couvre la plupart des besoins collège.</p>
 </section>
 
 <section class="gt-faq">

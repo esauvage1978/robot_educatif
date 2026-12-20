@@ -1,0 +1,251 @@
+---
+import { buildClientPayload } from '../data/esp32ProjectGenerator.mjs';
+
+interface Props {
+	lang: string;
+}
+
+const { lang } = Astro.props;
+const payload = buildClientPayload(lang);
+---
+
+<div class="epb" data-epb data-payload={JSON.stringify(payload)}>
+	<p class="epb-hint">{payload.ui.hint}</p>
+
+	<div class="epb-section">
+		<h3 class="epb-label">{payload.ui.project}</h3>
+		<div class="epb-cards" data-epb-projects></div>
+	</div>
+
+	<div class="epb-toolbar">
+		<label class="epb-field">
+			<span>{payload.ui.board}</span>
+			<select data-epb-board></select>
+		</label>
+		<label class="epb-field">
+			<span>{payload.ui.hub}</span>
+			<select data-epb-hub></select>
+		</label>
+		<label class="epb-field">
+			<span>{payload.ui.power}</span>
+			<select data-epb-power></select>
+		</label>
+	</div>
+
+	<div class="epb-meta" data-epb-meta></div>
+
+	<div class="epb-actions epb-no-print">
+		<button type="button" class="epb-btn" data-epb-copy-link>{payload.ui.copyLink}</button>
+		<button type="button" class="epb-btn epb-btn--ghost" onclick="window.print()">{payload.ui.print}</button>
+		<a class="epb-btn epb-btn--link" data-epb-tutorial hidden href="#">{payload.ui.tutorial}</a>
+	</div>
+
+	<p class="epb-safety" data-epb-safety hidden></p>
+
+	<h3 class="epb-sub">{payload.ui.wiringTitle}</h3>
+	<div class="tableau empile">
+		<table>
+			<thead>
+				<tr>
+					<th scope="col">{payload.ui.colSignal}</th>
+					<th scope="col">{payload.ui.colGpio}</th>
+					<th scope="col">{payload.ui.colVolt}</th>
+					<th scope="col">{payload.ui.colNote}</th>
+				</tr>
+			</thead>
+			<tbody data-epb-wiring></tbody>
+		</table>
+	</div>
+
+	<h3 class="epb-sub">{payload.ui.yamlTitle}</h3>
+	<div class="epb-yaml-wrap">
+		<pre class="epb-yaml"><code data-epb-yaml></code></pre>
+		<button type="button" class="epb-btn epb-no-print" data-epb-copy-yaml>{payload.ui.copyYaml}</button>
+	</div>
+
+	<h3 class="epb-sub">{payload.ui.bomTitle}</h3>
+	<p class="epb-muted epb-no-print">{payload.ui.bomOwned}</p>
+	<div class="tableau empile">
+		<table class="epb-bom-table">
+			<thead>
+				<tr>
+					<th scope="col">{payload.ui.bomTitle}</th>
+					<th scope="col">{payload.currency.symbol}</th>
+					<th scope="col"></th>
+				</tr>
+			</thead>
+			<tbody data-epb-bom></tbody>
+		</table>
+	</div>
+	<p class="epb-total">
+		<strong>{payload.ui.bomTotal}:</strong> <span data-epb-total>—</span>
+	</p>
+</div>
+
+<style>
+	.epb {
+		margin: 1.25rem 0 2rem;
+		padding: 1rem 1.1rem 1.25rem;
+		border-radius: 14px;
+		border: 1px solid rgba(15, 118, 110, 0.25);
+		background: linear-gradient(180deg, rgba(15, 118, 110, 0.05), rgba(255, 255, 255, 0.92));
+	}
+	.epb-hint {
+		font-size: 0.92rem;
+		color: rgb(var(--gray-dark));
+		margin: 0 0 1rem;
+		line-height: 1.5;
+	}
+	.epb-label {
+		margin: 0 0 0.5rem;
+		font-size: 0.95rem;
+	}
+	.epb-cards {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(min(100%, 11.5rem), 1fr));
+		gap: 0.55rem;
+		margin-bottom: 1rem;
+	}
+	.epb-card {
+		text-align: left;
+		font: inherit;
+		padding: 0.65rem 0.75rem;
+		border-radius: 12px;
+		border: 1px solid rgba(15, 118, 110, 0.35);
+		background: #fff;
+		cursor: pointer;
+		display: flex;
+		flex-direction: column;
+		gap: 0.35rem;
+		min-height: 44px;
+	}
+	.epb-card.is-active {
+		border-color: #0f766e;
+		box-shadow: 0 0 0 2px rgba(15, 118, 110, 0.2);
+		background: rgba(15, 118, 110, 0.06);
+	}
+	.epb-card span {
+		font-size: 0.78rem;
+		color: rgb(var(--gray-dark));
+		font-weight: 500;
+	}
+	.epb-toolbar {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.65rem 1rem;
+		margin-bottom: 0.75rem;
+	}
+	.epb-field {
+		display: flex;
+		flex-direction: column;
+		gap: 0.25rem;
+		font-size: 0.85rem;
+		font-weight: 600;
+		min-width: min(100%, 12rem);
+	}
+	.epb-field select {
+		font: inherit;
+		padding: 0.4rem 0.5rem;
+		border-radius: 8px;
+		border: 1px solid var(--surface-border, #cbd5e1);
+		min-height: 44px;
+	}
+	.epb-meta {
+		margin: 0.5rem 0 0.75rem;
+		font-size: 0.9rem;
+	}
+	.epb-muted {
+		color: rgb(var(--gray-dark));
+		font-size: 0.88rem;
+	}
+	.epb-actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		margin: 0.75rem 0;
+	}
+	.epb-btn {
+		font: inherit;
+		padding: 0.45rem 0.85rem;
+		border-radius: 999px;
+		border: 1px solid #0f766e;
+		background: #0f766e;
+		color: #fff;
+		cursor: pointer;
+		font-weight: 600;
+		font-size: 0.85rem;
+		text-decoration: none;
+		display: inline-flex;
+		align-items: center;
+		min-height: 44px;
+	}
+	.epb-btn--ghost {
+		background: transparent;
+		color: #0f766e;
+	}
+	.epb-btn--link {
+		background: transparent;
+		color: #0f766e;
+		border-style: dashed;
+	}
+	.epb-safety {
+		padding: 0.65rem 0.85rem;
+		border-radius: 10px;
+		background: rgba(239, 68, 68, 0.08);
+		border: 1px solid rgba(239, 68, 68, 0.35);
+		font-size: 0.88rem;
+		margin: 0.5rem 0 1rem;
+	}
+	.epb-sub {
+		margin: 1.25rem 0 0.5rem;
+		font-size: 1.05rem;
+	}
+	.epb-yaml-wrap {
+		position: relative;
+	}
+	.epb-yaml {
+		background: #0f172a;
+		color: #e2e8f0;
+		padding: 1rem;
+		border-radius: 10px;
+		overflow-x: auto;
+		font-size: 0.78rem;
+		line-height: 1.45;
+		max-height: 22rem;
+	}
+	.epb-yaml-wrap .epb-btn {
+		margin-top: 0.5rem;
+	}
+	.epb-total {
+		margin-top: 0.75rem;
+		font-size: 1.05rem;
+	}
+	.epb-bom-table td {
+		vertical-align: middle;
+	}
+	.epb-bom-buy {
+		text-align: right;
+		white-space: nowrap;
+	}
+	.epb-buy {
+		font-size: 0.82rem;
+		font-weight: 600;
+	}
+	@media print {
+		.epb-no-print {
+			display: none !important;
+		}
+		.epb {
+			border: none;
+			padding: 0;
+		}
+		.epb-yaml {
+			max-height: none;
+		}
+	}
+</style>
+
+<script>
+	import { initEsp32ProjectGenerator } from '../lib/esp32ProjectGeneratorClient.mjs';
+	document.querySelectorAll('[data-epb]').forEach((root) => initEsp32ProjectGenerator(root));
+</script>

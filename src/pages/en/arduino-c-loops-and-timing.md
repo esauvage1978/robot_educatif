@@ -481,7 +481,7 @@ void loop() {
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
-<p>Finish the twenty exercises on Serial, then load the same <code>millis()</code> pattern on an <strong>mBot</strong> drive loop: if you can blink an LED without <code>delay</code>, you can schedule motor pulses without freezing the ultrasonic read.</p>
+<p><strong>Finish the Serial exercises, then test on wheels.</strong> The same <code>millis()</code> pattern that blinks an LED keeps an ultrasonic read alive while motors pulse — that is the bridge to <a href="/en/arduino-c-functions-best-practices/">lesson 5 functions</a> and to obstacle-stop code in <a href="/en/arduino-c-conditions-sensors/">lesson 3</a> on a real chassis.</p>
 </section>
 
 <section class="gt-faq">

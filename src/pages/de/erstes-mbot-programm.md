@@ -120,21 +120,16 @@ Hardware (Affiliate): <a href="/go/az-de-cba2aade06/" rel="sponsored nofollow no
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p>Klingt die Note nach dem Tastendruck, ist die Kette software → Board → Motoren in Ordnung. Nutzen Sie die Beispiel-.mblock-Datei als Reset, beheben Sie USB-Probleme vor Bluetooth und gehen Sie dann zur Ultraschall-Serie.</p>
+<p>Klingt die Note nach dem Tastendruck, stimmt die Kette Software → mCore → Summer. Die Beispiel-<code>.mblock</code>-Datei dient als Reset; USB-Probleme vor Bluetooth lösen, dann zur Ultraschall-Serie.</p>
 </section>
 
-## Häufige Fragen
-
-### Welches erste Programm?
-
-**Taster abwarten**, dann **eine Note** — so validieren Sie Verbindung, Blöcke und Hochladen.
-
-### USB oder Bluetooth?
-
-**USB** für Hochladen und Firmware; **Bluetooth** für Live-Tests. Siehe [mBlock-Bluetooth-Probleme](/de/mblock-bluetooth-probleme/).
-
-### mBot2?
-
-Guide für **mCore**; bei **mBot2** das passende Gerät wählen — [mBot vs mBot2](/de/mbot-vs-mbot2/).
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Welches erste Programm?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><strong>Taster abwarten</strong>, dann <strong>eine Note</strong> — validiert Verbindung, Blöcke und Hochladen.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">USB oder Bluetooth?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><strong>USB</strong> für Hochladen und Firmware; Bluetooth für Live-Tests — <a href="/de/mblock-bluetooth-probleme/">Hilfe</a>.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">mBot2?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Diese Anleitung gilt für <strong>mCore</strong>; bei mBot2 Gerät in mBlock anpassen — <a href="/de/mbot-vs-mbot2/">Vergleich</a>.</p></div></details>
+</div>
+</section>
 
 *Emmanuel Sauvage — Aktualisiert am 17. November 2026.*

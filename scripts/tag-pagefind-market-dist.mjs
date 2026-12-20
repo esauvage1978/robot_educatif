@@ -11,6 +11,7 @@ const PREFIXES = [
 	{ prefix: 'fr-ca', market: 'fr-ca' },
 	{ prefix: 'uk', market: 'uk' },
 	{ prefix: 'ca', market: 'ca' },
+	{ prefix: 'fr-ca', market: 'fr-ca' },
 	{ prefix: 'en', market: 'en' },
 ];
 

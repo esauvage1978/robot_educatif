@@ -16,7 +16,7 @@ faqSchema:
 
 > **Enlaces de afiliados** — `/go/` y Amazon.es: comisión posible sin coste extra.
 
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> · Roboter Vergleich</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Inicio</a> · Comparativa robots</nav>
 
 <section class="gt-answer">
 <div class="gt-answer__body">
@@ -55,7 +55,7 @@ faqSchema:
 
 <div class="tableau empile">
 <table>
-<thead><tr><th>Produkt</th><th>Preis (19/12/2026)</th><th>Shop</th></tr></thead>
+<thead><tr><th>Producto</th><th>Precio (19/12/2026)</th><th>Tienda</th></tr></thead>
 <tbody>
 <tr><td>Botley 2.0</td><td>81,79 €</td><td><a href="/go/az-es-03435518a0/">→</a></td></tr>
 <tr><td>mBot</td><td>89,99 €</td><td><a href="/go/az-es-3d4cce7de1/">→</a></td></tr>
@@ -232,14 +232,16 @@ Guías [5](/es/robot-programable-5-anos/) … [12](/es/robot-programable-12-anos
 ---
 
 *Emmanuel Sauvage*
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
-<p>El robot que se usa gana a la caja más cara: software clara, presupuesto honesto, encaje con la edad — Precio del día en <a href="/go/az-es-995228ebcb/">Amazon.es</a> comprobar.</p>
+<p>El robot que se usa gana a la caja más cara: software claro, presupuesto honesto y encaje con la edad — compruebe el precio del día en <a href="/go/az-es-995228ebcb/">Amazon.es</a>.</p>
 </section>
 
 <section class="gt-faq">
-<h2 id="gt-faq-title">FAQ</h2>
-<details class="gt-fold gt-fold--faq"><summary>Roboter nach Alter?</summary><p>Botley 5–7, mBot 8–12, mBot2 10–14, ELEGOO 12+.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Python sofort?</summary><p>Nein — meist 10–12 Jahre.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>mBot oder mBot2?</summary><p>mBot budget &amp; Blöcke; mBot2 Python und CyberPi.</p></details>
+<h2 id="gt-faq-title">Preguntas frecuentes</h2>
+<details class="gt-fold gt-fold--faq"><summary>¿Qué robot según la edad?</summary><p>Botley 5–7, mBot 8–12, mBot2 10–14, ELEGOO 12+.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>¿Python desde el principio?</summary><p>No — suele encajar entre 10 y 12 años.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>¿mBot o mBot2?</summary><p>mBot para presupuesto y bloques; mBot2 para Python y CyberPi.</p></details>
 </section>

@@ -2,6 +2,7 @@
 title: "Ouvrir sa porte de garage depuis son smartphone avec un ESP32, ESPHome et Home Assistant"
 description: "Tuto complet et sécurisé : relais en contact sec sur l'entrée bouton poussoir de la motorisation, capteur reed ouvert/fermé, cover Home Assistant sur mobile, YAML ESPHome complet."
 pubDate: 2026-10-19T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "esp32"
 priority: 6
 heroImage: "/images/blog-thumbnails/domotique-hub.png"
@@ -13,22 +14,15 @@ faqSchema:
   - question: "Comment commander à distance en sécurité ?"
     answer: "Utilisez VPN ou Nabu Casa avec double authentification ; n'exposez jamais Home Assistant nu sur Internet."
 ---
+
+> **Réponse directe (décembre 2026)** — **ESP32 + ESPHome** : relais en **contact sec** en parallèle du bouton mural (impulsion courte), capteur reed pour l’état, entité **cover** dans Home Assistant ; accès distant via VPN ou Nabu Casa uniquement. Protocole **Wi-Fi** + **ESPHome** ; matériel ESP32 et capteurs. **Home Assistant** natif ; **Homey**/**Jeedom** en pont. Budget ~20–60 €. **Verdict** : DIY local.
+
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p><strong>Ouvrir sa porte de garage depuis son smartphone avec un ESP32, ESPHome et Home Assistant</strong> — Tuto complet et sécurisé : relais en contact sec sur l'entrée bouton poussoir de la motorisation, capteur reed ouvert/fermé, cover Home Assistant sur mobile, YAML ESPHome complet.</p>
+<p><strong>ESP32 + ESPHome</strong> : relais en <strong>contact sec</strong> en parallèle du bouton mural (impulsion courte), capteur reed pour l’état, entité <strong>cover</strong> dans Home Assistant ; accès distant via VPN ou Nabu Casa uniquement. Protocole <strong>Wi-Fi</strong> + <strong>ESPHome</strong> ; matériel ESP32 et capteurs. <strong>Home Assistant</strong> natif ; <strong>Homey</strong>/<strong>Jeedom</strong> en pont. Budget ~20–60 €. <strong>Verdict</strong> : DIY local.</p>
 </div><div class="ans-i"><img src="/images/blog-thumbnails/domotique-hub.png" alt="Ouvrir sa porte de garage depuis son smartphone avec un ESP32, ESPHome et Home Assistant" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
-
-<section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Points à vérifier avant de continuer</h2>
-<ul>
-<li>Relire les prérequis du tutoriel</li>
-<li>Tester sur une petite version avant le projet complet</li>
-<li>Garder une sauvegarde de vos fichiers</li>
-</ul>
-</section>
-
 
 Ouvrir le garage depuis le téléphone, en plus de la télécommande, et surtout **savoir s'il est resté ouvert** : c'est l'un des projets domotiques les plus utiles. Le principe est simple et ne modifie pas la motorisation : un **relais** branché **en parallèle du bouton poussoir mural** donne une courte impulsion, exactement comme un appui sur ce bouton. Un **capteur reed** indique si la porte est fermée, et Home Assistant affiche une porte de garage dans son application mobile.
 

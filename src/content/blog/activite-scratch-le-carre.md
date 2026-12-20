@@ -3,7 +3,7 @@ title: "Activité Scratch : dessiner un carré, première leçon"
 description: "Première activité Scratch : faire le tour d’un carré avec le lutin (avancer et tourner de 90°). Idéal pour découvrir les blocs de mouvement en 2026."
 pubDate: "2020-04-10"
 heroImage: "../../assets/lot1/scratch-carre-hero.png"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-19"
 categories:
   - "Activité"
   - "Scratch"
@@ -20,21 +20,21 @@ faqSchema:
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p><strong>Activité Scratch : dessiner un carré, première leçon</strong> — Première activité Scratch : faire le tour d’un carré avec le lutin (avancer et tourner de 90°). Idéal pour découvrir les blocs de mouvement en 2026.</p>
+<p>Placer le lutin en <strong>(−100, 100)</strong>, puis lui faire parcourir un carré de <strong>200 pas</strong> avec <strong>avancer</strong> + <strong>tourner de 90°</strong> (ou une boucle <em>répéter 4 fois</em>). Extension <strong>Stylo</strong> pour voir le tracé ; fichier modèle <a href="/capture/carre/carre.mblock">carre.mblock</a> fourni.</p>
 </div><div class="ans-i"><img src="/images/illustrations/activite-scratch-le-carre.webp" alt="Activité Scratch : dessiner un carré, première leçon" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Points à vérifier avant de continuer</h2>
 <ul>
-<li>Relire les prérequis du tutoriel</li>
-<li>Tester sur une petite version avant le projet complet</li>
-<li>Garder une sauvegarde de vos fichiers</li>
+<li><a href="/installer-mblock-5-sous-windows-10/">mBlock 5</a> ou Scratch en ligne ; extension <strong>Stylo</strong> activée</li>
+<li>Lutin au départ en <strong>direction 90°</strong> (regard vers la droite) pour la solution en boucle</li>
+<li>Scène 480×360 : garder <strong>x</strong> entre −240 et +240, <strong>y</strong> entre −180 et +180</li>
 </ul>
 </section>
 
 
-Dans cet article, je vous propose de faire votre première activité très facile pour découvrir [scratch](https://scratch.mit.edu/). Le but sera de déplacer notre petit lutin autour d’un carré de 200 pas de côté.
+Première activité sur [Scratch](https://scratch.mit.edu/) / mBlock : déplacer le lutin autour d’un carré de **200 pas** de côté, d’abord avec des blocs « glisser à », puis avec une boucle.
 
 ## 1\. Prérequis
 
@@ -44,9 +44,7 @@ S’être familiarisé avec l’[interface graphique de mBlock 5](/premier-pas-a
 
 ## 2\. La scène en détail
 
-En premier lieu, pour effectuer cette activité, nous allons tout d’abord voir la scène en détail pour comprendre le placement des lutins sur celle-ci.
-
-Dans la scène, la position de chaque lutin est définie sur un **plan à deux dimensions** : un **repère orthonormé** avec deux axes, **X** (horizontal) et **Y** (vertical).
+La scène utilise un **plan à deux dimensions** : un **repère orthonormé** avec deux axes, **X** (horizontal) et **Y** (vertical).
 
 Les coordonnées d’un point s’écrivent **(x, y)** : d’abord l’abscisse **x**, puis l’ordonnée **y**.
 
@@ -139,7 +137,7 @@ Changez la longueur du côté, par exemple 100 ou 150 pas. Pour un triangle équ
 
 La suite sur un robot est le [premier programme mBot](/mon-premier-programme-mbot/). Pour choisir entre les deux logiciels, lisez [mBlock ou Scratch](/mblock-vs-scratch-lequel-choisir/).
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Suivez les étapes dans l’ordre, testez chaque modification, puis explorez les liens ci-dessous pour aller plus loin sans vous disperser.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Validez d’abord la solution « glisser aux quatre coins », puis passez à <strong>répéter 4 fois</strong> (200 pas, 90°). Si le trait ne ferme pas le carré, contrôlez le sens de rotation (↻ 90°) et que l’extension Stylo est baissée avant la boucle.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Pourquoi mon lutin ne dessine-t-il pas de carré ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Vérifiez l'angle de rotation : pour un carré, le lutin doit tourner de 90° à chaque coin. Un angle de 60° ou de 120° donne un autre polygone. Vérifiez aussi que la distance parcourue est la même sur les quatre côtés.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Comment dessiner un carré avec une boucle ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Utilisez le bloc répéter 4 fois avec, à l'intérieur, « avancer de … pas » puis « tourner de 90° ». La boucle évite de recopier quatre fois les mêmes blocs.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Cette activité fonctionne-t-elle dans mBlock ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Oui. mBlock reprend les blocs de mouvement de Scratch ; on peut ensuite programmer le mBot pour tracer le carré.</p></div></details>
 </div></section>

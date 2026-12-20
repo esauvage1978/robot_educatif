@@ -28,17 +28,19 @@ faqSchema:
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p><strong>Python : boucles for et while, range et break (cours)</strong> — range(début, fin, pas), parcourir une chaîne, while avec compteur, break et continue ; quand choisir for ou while ; 20 exercices avec solutions repliables.</p>
-</div><div class="ans-i"><img src="/images/illustrations/python-environnement-developpement.webp" alt="Python : boucles for et while, range et break (cours)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+<p>Le <strong>for</strong> parcourt une séquence (<code>range</code>, chaîne, liste) ; le <strong>while</strong> répète tant qu’une condition est vraie. Utilisez <code>break</code> pour sortir et <code>continue</code> pour passer au tour suivant — après les <a href="/python-conditions-if-else/">conditions</a>, c’est l’outil pour les menus et les jeux en boucle.</p>
+</div><div class="ans-i"><img src="/images/illustrations/python-boucles-for-while.webp" alt="Python : boucles for et while" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Points à vérifier avant de continuer</h2>
-<ul>
-<li>Relire les prérequis du tutoriel</li>
-<li>Tester sur une petite version avant le projet complet</li>
-<li>Garder une sauvegarde de vos fichiers</li>
-</ul>
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier avant de coder</h2>
+<p class="gt-section-intro">Parcours Python (5/6) : quatre réflexes avant les vingt exercices corrigés.</p>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Prérequis</h3><p class="gt-point__text">Maîtriser <code>if</code> / <code>elif</code> et l’indentation à 4 espaces (leçon 4).</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">while</h3><p class="gt-point__text">Modifiez le compteur dans le bloc, sinon boucle infinie involontaire.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">range</h3><p class="gt-point__text"><code>range(1, 11)</code> produit 1…10 : la borne de fin est exclue.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Tests</h3><p class="gt-point__text">Essayez un <code>for</code> sur une chaîne courte avant les exercices à rallonge.</p></div>
+</div>
 </section>
 
 Les **boucles** répètent un bloc de code. Après les [conditions](/python-conditions-if-else/), c’est l’outil pour traiter **plusieurs** valeurs, **compter**, ou **réessayer** jusqu’à un bon résultat.

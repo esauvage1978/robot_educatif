@@ -326,5 +326,7 @@ Crea una carpeta `sensor_logs/`, escribe tres archivos `.txt` con `Path.write_te
 
 *Autor: Emmanuel Sauvage · actualizado el 31 de octubre de 2026.*
 
+
+**Trampa frecuente:** usar `Path` con rutas relativas desde otro directorio de trabajo — lanza el script siempre desde la carpeta del proyecto o usa rutas absolutas.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Los veinte ejercicios fijan Path antes del cuaderno todo o logs.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿pathlib u os.path?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Path une ruta y operaciones — más claro en Windows y Linux.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿UTF-8?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Siempre encoding=utf-8 en read_text y write_text.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Hace falta robot?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — solo Python 3 y archivos de texto.</p></div></details></div></section>

@@ -2,8 +2,8 @@
 layout: ../../../layouts/EnPost.astro
 title: "Smart home for renters: what you can install without drilling"
 description: "Renting or short-term lets: smart plugs, battery sensors, TRVs, wireless switches and no-drill cameras. What is allowed, when to ask the landlord, and how to take everything with you when you move."
-updated: "17 November 2026"
-schemaUpdated: "2026-11-17"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 heroImage: "/images/products/tapo-p110.webp"
 faqSchema:
   - question: "Can I install smart home kit as a renter without the landlord's permission?"
@@ -25,6 +25,16 @@ Renting does not stop you having a connected home. The rule is simple: **anythin
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
 <p>As a renter: <strong>smart plugs</strong>, <strong>battery sensors</strong>, smart bulbs and <strong>Zigbee buttons</strong> without drilling; a portable hub (Green or Pi 5 + dongle). No in-wall modules without written permission.</p>
 </div><div class="ans-i"><img src="/images/products/tapo-p110.webp" alt="Smart plug for renters" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points">
+<h2 id="gt-points-title">Renter checklist</h2>
+<ul>
+<li><strong>No holes:</strong> plugs, adhesive sensors, bulb swaps and wireless buttons only unless you have written OK.</li>
+<li><strong>First kit:</strong> Zigbee USB stick + one smart plug + one temperature sensor — moves in a shoebox.</li>
+<li><strong>Move-out:</strong> keep original TRV heads and bulbs; photograph rooms before hand-back.</li>
+<li><strong>US dongle:</strong> <a href="/go/az-us-bc91ba396f/">SONOFF ZBDongle-E</a> on Home Assistant Green or Pi 5.</li>
+</ul>
 </section>
 
 ## At a glance
@@ -105,7 +115,7 @@ Renting does not stop you having a connected home. The rule is simple: **anythin
 </table>
 </div>
 
-**Our starter pick for renters: a Zigbee USB stick on Home Assistant, plus Zigbee plugs and sensors.** Nothing is fixed to the wall; on moving day the whole system fits in a box. Dongle details: [best Zigbee dongle for Home Assistant](/en/smart-home/best-zigbee-dongle-home-assistant/).
+**Our starter pick for renters: a Zigbee USB stick on Home Assistant, plus Zigbee plugs and sensors.** Nothing is fixed to the wall; on moving day the whole system fits in a box. Label plugs and sensors with room names before you unplug — re-pairing Zigbee devices is faster when you already know which entity lived in which room. Dongle details: [best Zigbee dongle for Home Assistant](/en/smart-home/best-zigbee-dongle-home-assistant/).
 
 ## Low-risk kit
 

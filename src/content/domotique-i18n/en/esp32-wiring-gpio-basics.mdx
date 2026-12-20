@@ -2,16 +2,35 @@
 title: "ESP32 wiring: GPIO, 3.3 V and pull-ups"
 description: "Wire an ESP32-C6 safely: 3.3 V logic, pins to avoid, pull-ups, LED resistor, common ground and a quick test. Parts list, GPIO wiring, ESPHome YAML and Home"
 pubDate: 2026-10-30T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "esp32"
 products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 7
 lang: "en"
 frSlug: "bases-cablage-esp32-gpio"
+faqSchema:
+  - question: "Is this aimed at local Home Assistant?"
+    answer: "Yes for our steps; Homey and Jeedom depend on protocol and apps."
+  - question: "Do I need a cloud subscription?"
+    answer: "Not for the local core described here."
+  - question: "Typical budget?"
+    answer: "Often €80–200 for a documented hub plus sensor or plug."
 ---
 
-Wiring an ESP32, a small electronic board with Wi-Fi, means following a few simple rules, but ignoring just one is enough to burn out a pin or get unstable readings. This tutorial gathers the basics used by the [site’s ESP32 projects](/en/smart-home/esp32-smart-home-project-ideas/), with the ESP32-C6-DevKitC-1 as the reference board. You will learn what GPIOs are, the metal pins lined up along the edge of the board, how to pick the right one, and how to connect a button and an LED safely.
 
-**Expected result:** knowing how to pick a pin, wire a button and an LED safely, and test the build with ESPHome. **Time:** 30 minutes. **Difficulty:** beginner.
+> **Direct answer (December 2026)** — ESP32-C6 is **3.3 V** only: use free GPIO for buttons/LEDs, avoid boot strapping pins. Internal pull-up in ESPHome, ~330 Ω on LEDs, common ground, test one block at a time. **Wi-Fi** + **ESPHome**; native **Home Assistant**. Budget ~€15–40. **Verdict**: safe wiring before any relay.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans rxm-noimg"><div class="ans-t">
+<h2 id="cat-answer-title">Direct answer</h2>
+<p>ESP32-C6 is <strong>3.3 V</strong> only: use free GPIO for buttons/LEDs, avoid boot strapping pins. Internal pull-up in ESPHome, ~330 Ω on LEDs, common ground, test one block at a time. <strong>Wi-Fi</strong> + <strong>ESPHome</strong>; native <strong>Home Assistant</strong>. Budget ~€15–40. <strong>Verdict</strong>: safe wiring before any relay.</p>
+</div></div></div>
+</section>
+
+
+Wiring rules for [ESP32 smart home projects](/en/smart-home/esp32-smart-home-project-ideas/) on the **ESP32-C6-DevKitC-1**: **3.3 V GPIO only**, boot straps to avoid, **INPUT_PULLUP** / debounce in **ESPHome YAML**, LED series resistor, common ground. **~30 min**, beginner level.
+
+**In 30 seconds:** ESP32-C6 inputs are **3.3 V** (not 5 V). Use free GPIOs for button/LED; leave boot/USB/UART pins free. Enable internal pull-ups in YAML, ~**330 Ω** on the LED, shared **GND**, test one part at a time in Home Assistant.
 
 ## Rule 1: pins run at 3.3 V
 
@@ -97,4 +116,4 @@ These two snippets were not run on a board for this article; they follow the sta
 
 To go further: [flash a board](/en/smart-home/flash-esp32-esphome/) and [update without a cable](/en/smart-home/esphome-ota-updates/). Official documentation: [ESP32-C6-DevKitC-1, Espressif](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/user_guide.html).
 
-<small>Updated on 30 October 2026. Check your board’s pin numbers before any wiring.</small>
+<small>Updated 19 December 2026. Check your board’s pin numbers before any wiring.</small>

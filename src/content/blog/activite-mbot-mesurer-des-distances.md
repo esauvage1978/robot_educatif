@@ -4,7 +4,7 @@ description: "Activité mBot : mesurer une distance avec le capteur ultrason et 
 pubDate: "2020-04-21"
 heroImage: "../../assets/mbot/mbot-hero.png"
 amazonPreset: mbot
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-19"
 categories:
   - "Activité"
   - "mBot"

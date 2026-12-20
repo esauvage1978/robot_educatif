@@ -279,7 +279,7 @@ Si prefieres reconstruirlo a mano, también puedes seguir:
 - luego las adiciones de las secciones **3.2** y **3.3**,
 - ayudándote con las capturas.
 
-Ver también: [Programas mBlock](/programmes/) (índice francés).
+Más actividades enlazadas en [10 proyectos mBot para el aula](/es/10-proyectos-mbot-gratis-clase/) y en [medir distancias](/es/actividad-mbot-medir-distancias/).
 
 ## 4. Aprender a desarrollar
 
@@ -295,19 +295,14 @@ Y si quieres ir más lejos en programación, Scratch/mBlock son una muy buena pu
 
 [mBot — Amazon.es](/go/az-es-3d4cce7de1/)
 
-## Preguntas frecuentes
-
-### ¿Qué sensor usa el detector?
-
-El sensor ultrasónico mide la distancia delante del robot.
-
-### ¿USB o Bluetooth?
-
-USB recomendado en la primera prueba; Bluetooth opcional pero más delicado.
-
-### ¿Cómo ajustar el umbral?
-
-Cambia los centímetros en el bloque condición; 3–5 cm suelen ir bien en clase.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Qué sensor usa el detector?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>El <strong>ultrasonido</strong> delantero del mBot; comparas la distancia actual con una <strong>referencia</strong> tomada tras 3 s de calma.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿USB o Bluetooth?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><strong>USB</strong> en el primer taller; Bluetooth después, cuando el programa ya funciona en modo <strong>Carga</strong>.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Cómo ajustar el umbral?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Prueba <strong>3–5 cm</strong> de diferencia respecto a la referencia; en un pasillo estrecho sube un poco el umbral para evitar falsas alarmas por el eco.</p></div></details>
+</div>
+</section>
 
 <h2 id="conclusion">Conclusión</h2>
 <aside class="article-callout" role="note">
@@ -322,4 +317,4 @@ Cambia los centímetros en el bloque condición; 3–5 cm suelen ir bien en clas
 <a href="/es/marca-makeblock/"><img src="/images/products/mbot2.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Marca Makeblock</h3></a>
 </div>
 </section>
-<aside class="rx-follow"><h3>Sigue el tema</h3><p>Actividades mBot y guías Makeblock en Robot Éducatif.</p></aside>
+<aside class="rx-follow"><h3>Sigue el tema</h3><p>Actividades mBot y guías Makeblock en robot-educatif.info.</p></aside>

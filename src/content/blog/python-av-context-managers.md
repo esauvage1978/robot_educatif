@@ -361,29 +361,3 @@ def atomic_write(path: Path):
 <h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
 <p>Les context managers garantissent la libération des ressources : maîtrisez with et contextmanager avant asyncio et le projet Journal CLI.</p>
 </section>
-
-<section class="gt-faq" aria-labelledby="gt-faq-title">
-<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
-<div class="gt-faq__list">
-<details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Pourquoi préférer with open() à open() puis close() ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>with appelle close() même si une exception survient dans le bloc.</p></div>
-</details>
-<details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Que doit retourner __enter__ et que faire dans __exit__ ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>__enter__ fournit la ressource ; __exit__ libère et gère l’exception.</p></div>
-</details>
-<details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">À quoi sert contextlib.contextmanager ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Transforme une fonction avec yield en gestionnaire sans classe.</p></div>
-</details>
-<details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">ExitStack ou plusieurs with imbriqués ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>ExitStack pour ressources dynamiques ; with imbriqués pour peu de fichiers.</p></div>
-</details>
-</div>
-</section>
-
-## Amazon (partenaire)
-
-- Python concurrent programming

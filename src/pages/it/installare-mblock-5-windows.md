@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Installare mBlock 5 su Windows 10/11 (driver CH340) (tutorial)"
 description: "Installare mBlock 5 gratis su Windows 10/11: download ufficiale Makeblock, UAC, SmartScreen e driver CH340 per mBot."
-updated: "31 ottobre 2026"
+updated: "19 dicembre 2026"
 schemaUpdated: "2026-10-31"
 heroImage: "/images/illustrations/mblock-bluetooth-erreurs-frequentes-depannage.webp"
 faqSchema:
@@ -17,7 +17,6 @@ faqSchema:
 <div class="callout-no-install" style="border:2px solid #0f766e;border-radius:12px;padding:1rem 1.2rem;margin:1rem 0 1.25rem;background:#f0fdfa;color:#134e4a;">
 <strong>Non vuoi installare nulla?</strong> Usa <a href="/it/mblock-online-senza-installazione/" style="font-weight:700;color:#0f766e;text-decoration:underline;">mBlock online nel browser (senza installazione)</a>.
 </div>
-
 
 
 <section id="cat-answer">
@@ -38,25 +37,25 @@ faqSchema:
 
 <div class="callout-quick" style="border:2px solid #2b7de9;border-radius:12px;padding:1rem 1.2rem;margin:1rem 0 1.5rem;background:#f2f7ff;color:#1f2430;">
 
-**Risposta diretta (ottobre 2026)** — Su **Windows 10/11**: scarica **mBlock 5 PC** da [mblock.cc](https://www.mblock.cc/en-us/download/) (vedi [scaricare mBlock 5 gratis](/it/scaricare-mblock-5-gratis/)), avvia l’installer, clicca **Sì** sul **UAC** (**Controllo account utente**), attendi la copia, poi conferma **Setup_Driver_CH341** per il driver **CH340**. Sblocca **SmartScreen** solo per **Makeblock**. Poi: [primi passi mBlock](/it/primi-passi-mblock-5/) e [blocchi mBot](/it/installare-blocchi-mbot/). Guida software: [quale mBlock scegliere](/it/software-mblock-quale-scegliere/).
+<strong>Risposta diretta (ottobre 2026)</strong> — Su <strong>Windows 10/11</strong>: scarica <strong>mBlock 5 PC</strong> da [mblock.cc](https://www.mblock.cc/en-us/download/) (vedi [scaricare mBlock 5 gratis](/it/scaricare-mblock-5-gratis/)), avvia l’installer, clicca <strong>Sì</strong> sul <strong>UAC</strong> (<strong>Controllo account utente</strong>), attendi la copia, poi conferma <strong>Setup_Driver_CH341</strong> per il driver <strong>CH340</strong>. Sblocca <strong>SmartScreen</strong> solo per <strong>Makeblock</strong>. Poi: [primi passi mBlock](/it/primi-passi-mblock-5/) e [blocchi mBot](/it/installare-blocchi-mbot/). Guida software: [quale mBlock scegliere](/it/software-mblock-quale-scegliere/).
 
-> **Registro**: questa guida usa il **tu** (come le altre guide mBlock in italiano).
+> <strong>Registro</strong>: questa guida usa il <strong>tu</strong> (come le altre guide mBlock in italiano).
 
 ### Quando installare mLink?
 
 | Situazione | Cosa installare |
 |------------|-----------------|
-| Robot via **USB** + app desktop | **mBlock 5** basta per iniziare |
-| Uso **web** / certi bridge Makeblock | **mLink** in più (vedi FAQ sotto) |
+| Robot via <strong>USB</strong> + app desktop | <strong>mBlock 5</strong> basta per iniziare |
+| Uso <strong>web</strong> / certi bridge Makeblock | <strong>mLink</strong> in più (vedi FAQ sotto) |
 | Solo prova senza robot | [mBlock online](https://ide.mblock.cc/) senza installer |
 
-**Accesso rapido a mBlock 5**
+<strong>Accesso rapido a mBlock 5</strong>
 
-- **Online, senza installazione:** apri [ide.mblock.cc](https://ide.mblock.cc/) in Chrome o Edge e iniziate subito a programmare.
-- **Su PC:** scarica gratis l’applicazione su [mblock.cc](https://www.mblock.cc/en-us/download/), poi segui questa guida per Windows 10 o 11.
-- **Primo progetto in 2 minuti:** scegliete il Panda, trascinate «quando si clicca la bandiera verde» poi «dire Ciao!», e cliccate la bandiera verde.
+- <strong>Online, senza installazione:</strong> apri [ide.mblock.cc](https://ide.mblock.cc/) in Chrome o Edge e iniziate subito a programmare.
+- <strong>Su PC:</strong> scarica gratis l’applicazione su [mblock.cc](https://www.mblock.cc/en-us/download/), poi segui questa guida per Windows 10 o 11.
+- <strong>Primo progetto in 2 minuti:</strong> scegliete il Panda, trascinate «quando si clicca la bandiera verde» poi «dire Ciao!», e cliccate la bandiera verde.
 
-**Il robot più semplice da pilotare con mBlock:** il [Makeblock mBot2 con scheda CyberPi](https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21) (link affiliato Amazon.it), programmabile a blocchi e poi in Python. Per scegliere secondo l’età: [robot per 8 anni](/it/robot-programmabile-8-anni/), [robot per 10 anni](/it/robot-programmabile-10-anni/), [kit robot Arduino](/it/kit-robot-arduino-per-bambini/).
+<strong>Il robot più semplice da pilotare con mBlock:</strong> il [Makeblock mBot2 con scheda CyberPi](https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21) (link affiliato Amazon.it), programmabile a blocchi e poi in Python. Per scegliere secondo l’età: [robot per 8 anni](/it/robot-programmabile-8-anni/), [robot per 10 anni](/it/robot-programmabile-10-anni/), [kit robot Arduino](/it/kit-robot-arduino-per-bambini/).
 
 </div>
 
@@ -65,20 +64,20 @@ faqSchema:
   <figcaption>Pagina di download ufficiale Makeblock (mblock.cc). Screenshot — Emmanuel Sauvage, Robot Éducatif — ottobre 2026.</figcaption>
 </figure>
 
-**mBlock 5 si scarica gratuitamente** dal sito ufficiale **[mblock.cc](https://www.mblock.cc/en-us/download/)** (installer Windows di circa 380 MB). Questa guida ti accompagna **dalla A alla Z** per **installare mBlock 5.6** (programmazione a blocchi Makeblock) su **Windows 10** o **Windows 11**. Il numero esatto di versione può evolvere (**5.6.x**) secondo il sito ufficiale. Nelle versioni recenti dell’installer, **dopo l’accettazione del Controllo account utente (UAC)**, l’installazione **parte subito**: non c’è **più una schermata** per la lingua predefinita, la cartella di installazione, il menu Start, il collegamento sul desktop o un riepilogo prima della copia dei file.
+<strong>mBlock 5 si scarica gratuitamente</strong> dal sito ufficiale <strong>[mblock.cc](https://www.mblock.cc/en-us/download/)</strong> (installer Windows di circa 380 MB). Questa guida ti accompagna <strong>dalla A alla Z</strong> per <strong>installare mBlock 5.6</strong> (programmazione a blocchi Makeblock) su <strong>Windows 10</strong> o <strong>Windows 11</strong>. Il numero esatto di versione può evolvere (<strong>5.6.x</strong>) secondo il sito ufficiale. Nelle versioni recenti dell’installer, <strong>dopo l’accettazione del Controllo account utente (UAC)</strong>, l’installazione <strong>parte subito</strong>: non c’è <strong>più una schermata</strong> per la lingua predefinita, la cartella di installazione, il menu Start, il collegamento sul desktop o un riepilogo prima della copia dei file.
 
-**Illustrazioni:** catture reali dell’installazione; le etichette possono variare secondo Windows o la versione di mBlock.
+<strong>Illustrazioni:</strong> catture reali dell’installazione; le etichette possono variare secondo Windows o la versione di mBlock.
 
-mBlock esiste anche per **macOS**, **iOS**, **Android**, **Linux** e **Chromebook** — qui trattiamo solo **Windows**. Impossibile installare software sulla macchina? **mBlock online** funziona nel browser: vedi la guida per [programmare con mBlock online senza installare nulla](/it/mblock-online-senza-installazione/).
+mBlock esiste anche per <strong>macOS</strong>, <strong>iOS</strong>, <strong>Android</strong>, <strong>Linux</strong> e <strong>Chromebook</strong> — qui trattiamo solo <strong>Windows</strong>. Impossibile installare software sulla macchina? <strong>mBlock online</strong> funziona nel browser: vedi la guida per [programmare con mBlock online senza installare nulla](/it/mblock-online-senza-installazione/).
 
-Una volta fatta l’installazione, potrai programmare un robot come l’**[mBot](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21)** (link Amazon affiliato).
+Una volta fatta l’installazione, potrai programmare un robot come l’<strong>[mBot](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21)</strong> (link Amazon affiliato).
 
 ## Prima di iniziare (prerequisiti)
 
-- **Account amministratore** (o password amministratore): Windows mostrerà spesso una finestra **Controllo account utente**; occorre poter cliccare su **Sì**.
-- **Connessione Internet** solo per **scaricare** l’installer; l’uso di mBlock in locale può poi avvenire senza rete secondo l’uso.
-- **Spazio su disco**: il file di installazione pesa **circa 380 MB**; **una volta installato**, il programma occupa **circa 1,05 GB** sul disco (cartella sotto `Program Files`, valore che può variare leggermente secondo la versione). Prevedi **almeno 1,5–2 GB** liberi sul disco di sistema per l’installazione, i file distribuiti e gli aggiornamenti (margine confortevole).
-- **Antivirus / firewall**: in caso di blocco raro del file `.exe`, verifica che la fonte sia davvero **mblock.cc** (sito ufficiale) prima di autorizzare l’eccezione.
+- <strong>Account amministratore</strong> (o password amministratore): Windows mostrerà spesso una finestra <strong>Controllo account utente</strong>; occorre poter cliccare su <strong>Sì</strong>.
+- <strong>Connessione Internet</strong> solo per <strong>scaricare</strong> l’installer; l’uso di mBlock in locale può poi avvenire senza rete secondo l’uso.
+- <strong>Spazio su disco</strong>: il file di installazione pesa <strong>circa 380 MB</strong>; <strong>una volta installato</strong>, il programma occupa <strong>circa 1,05 GB</strong> sul disco (cartella sotto `Program Files`, valore che può variare leggermente secondo la versione). Prevedi <strong>almeno 1,5–2 GB</strong> liberi sul disco di sistema per l’installazione, i file distribuiti e gli aggiornamenti (margine confortevole).
+- <strong>Antivirus / firewall</strong>: in caso di blocco raro del file `.exe`, verifica che la fonte sia davvero <strong>mblock.cc</strong> (sito ufficiale) prima di autorizzare l’eccezione.
 
 ---
 
@@ -88,34 +87,34 @@ Una volta fatta l’installazione, potrai programmare un robot come l’**[mBot]
 
 Vai alla pagina di download Makeblock:
 
-**[mblock.cc — Download (Windows)](https://www.mblock.cc/en-us/download/)**
+<strong>[mblock.cc — Download (Windows)](https://www.mblock.cc/en-us/download/)</strong>
 
-Usa di preferenza **Chrome**, **Edge** o **Firefox** aggiornati. Evita link «mirror» o siti terzi: scarica **solo** dal dominio ufficiale.
+Usa di preferenza <strong>Chrome</strong>, <strong>Edge</strong> o <strong>Firefox</strong> aggiornati. Evita link «mirror» o siti terzi: scarica <strong>solo</strong> dal dominio ufficiale.
 
 ### 1.2 Scegliere Windows e la variante giusta
 
 Sulla pagina:
 
-- Seleziona la sezione **Windows**.
-- Privilegia la versione **64 bit** se il PC è recente (caso più frequente). Se non sapete: in Windows, **Impostazioni → Sistema → Informazioni** indica il tipo di sistema (**64 bit** o **32 bit**).
+- Seleziona la sezione <strong>Windows</strong>.
+- Privilegia la versione <strong>64 bit</strong> se il PC è recente (caso più frequente). Se non sapete: in Windows, <strong>Impostazioni → Sistema → Informazioni</strong> indica il tipo di sistema (<strong>64 bit</strong> o <strong>32 bit</strong>).
 
-Il file scaricato assomiglia in genere a un nome del tipo **`mblock5-win32-….exe`**, **`mblock5-win64-….exe`** o **`V5.6.0.exe`** — il nome esatto può variare secondo la versione pubblicata.
+Il file scaricato assomiglia in genere a un nome del tipo <strong>`mblock5-win32-….exe`</strong>, <strong>`mblock5-win64-….exe`</strong> o <strong>`V5.6.0.exe`</strong> — il nome esatto può variare secondo la versione pubblicata.
 
-Preferisci sempre **[mblock.cc](https://www.mblock.cc/en-us/download/)** quando è di nuovo accessibile, per avere l’**ultima** versione e le **impronte** attese.
+Preferisci sempre <strong>[mblock.cc](https://www.mblock.cc/en-us/download/)</strong> quando è di nuovo accessibile, per avere l’<strong>ultima</strong> versione e le <strong>impronte</strong> attese.
 
 ![Cattura schermo: pagina di download Makeblock — mBlock 5 per Windows](/images/blog/installer-mblock/ecran-01-page-makeblock.png)
 
-*Individuate la sezione **mBlock 5** e il pulsante **Download** per **Windows** (etichette che possono variare secondo la versione del sito).*
+*Individuate la sezione <strong>mBlock 5</strong> e il pulsante <strong>Download</strong> per <strong>Windows</strong> (etichette che possono variare secondo la versione del sito).*
 
 ### 1.3 Dove viene salvato il file?
 
-Dopo il clic su **Download**:
+Dopo il clic su <strong>Download</strong>:
 
-- Il file arriva spesso in **`Questo PC → Download`**.
-- In **Edge** o **Chrome**, una barra in basso nella finestra può mostrare il download: puoi cliccare su **Apri file** o **Mostra nella cartella**.
-- Scorciatoia utile: **`Ctrl + J`** apre l’elenco dei download in diversi browser.
+- Il file arriva spesso in <strong>`Questo PC → Download`</strong>.
+- In <strong>Edge</strong> o <strong>Chrome</strong>, una barra in basso nella finestra può mostrare il download: puoi cliccare su <strong>Apri file</strong> o <strong>Mostra nella cartella</strong>.
+- Scorciatoia utile: <strong>`Ctrl + J`</strong> apre l’elenco dei download in diversi browser.
 
-**A proposito di mLink:** lo strumento **mLink** serve soprattutto alla connessione hardware / alcuni usi. Per lavorare **con l’applicazione installata** come in questa guida, concentrati su **mBlock 5** per Windows. Puoi anche usare **[mBlock online](https://ide.mblock.cc/)** se preferisci non installare nulla.
+<strong>A proposito di mLink:</strong> lo strumento <strong>mLink</strong> serve soprattutto alla connessione hardware / alcuni usi. Per lavorare <strong>con l’applicazione installata</strong> come in questa guida, concentrati su <strong>mBlock 5</strong> per Windows. Puoi anche usare <strong>[mBlock online](https://ide.mblock.cc/)</strong> se preferisci non installare nulla.
 
 ---
 
@@ -123,39 +122,39 @@ Dopo il clic su **Download**:
 
 ### 2.1 Aprire il file `.exe`
 
-1. Apri **Esplora file** (`Windows + E`).
-2. Andate in **Download**.
-3. Individuate il file **`.exe`** scaricato (icona di applicazione o di installer).
-4. **Doppio clic** su questo file per avviare l’installazione.
+1. Apri <strong>Esplora file</strong> (`Windows + E`).
+2. Andate in <strong>Download</strong>.
+3. Individuate il file <strong>`.exe`</strong> scaricato (icona di applicazione o di installer).
+4. <strong>Doppio clic</strong> su questo file per avviare l’installazione.
 
 ![Cattura schermo: Esplora risorse Windows — file installer mBlock in Download](/capture/installer-mblock-5-sous-windows-10/explorateur_telechargement.png)
 
-*Il **nome esatto** del file dipende dalla versione; l’importante è avviare il **giusto** `.exe` che avete appena scaricato.*
+*Il <strong>nome esatto</strong> del file dipende dalla versione; l’importante è avviare il <strong>giusto</strong> `.exe` che avete appena scaricato.*
 
 ### 2.2 Controllo account utente (UAC)
 
-Windows può mostrare una finestra **«Consentire a questa app di apportare modifiche…»** con i pulsanti **No** e **Sì**.
+Windows può mostrare una finestra <strong>«Consentire a questa app di apportare modifiche…»</strong> con i pulsanti <strong>No</strong> e <strong>Sì</strong>.
 
-- Clicca su **Sì** per autorizzare l’installer a modificare il computer (comportamento normale per un software installato in `Program Files`).
+- Clicca su <strong>Sì</strong> per autorizzare l’installer a modificare il computer (comportamento normale per un software installato in `Program Files`).
 
-Finestra **UAC** (**Controllo account utente**): Windows chiede se l’app può apportare modifiche — serve **Sì** per installare in `Program Files`.
+Finestra <strong>UAC</strong> (<strong>Controllo account utente</strong>): Windows chiede se l’app può apportare modifiche — serve <strong>Sì</strong> per installare in `Program Files`.
 
 *Se non siete amministratori, chiedete a una persona che ha i diritti sulla macchina.*
 
 ### 2.3 Installazione automatica (senza assistente «passo per passo»)
 
-Dopo **Sì** sull’**UAC**, l’installer **recente** non propone **più**:
+Dopo <strong>Sì</strong> sull’<strong>UAC</strong>, l’installer <strong>recente</strong> non propone <strong>più</strong>:
 
-- una **lingua** di installazione;
-- una **cartella** di destinazione da scegliere manualmente;
-- opzioni **menu Start** / **collegamento desktop**;
-- una schermata **Riepilogo** con un pulsante **Installa** separato.
+- una <strong>lingua</strong> di installazione;
+- una <strong>cartella</strong> di destinazione da scegliere manualmente;
+- opzioni <strong>menu Start</strong> / <strong>collegamento desktop</strong>;
+- una schermata <strong>Riepilogo</strong> con un pulsante <strong>Installa</strong> separato.
 
-La **copia dei file** inizia **subito** (posizione abituale: sotto **`Program Files`**, gestita dall’installer). Attendi fino alla schermata finale.
+La <strong>copia dei file</strong> inizia <strong>subito</strong> (posizione abituale: sotto <strong>`Program Files`</strong>, gestita dall’installer). Attendi fino alla schermata finale.
 
 ### 2.4 Barra di avanzamento
 
-Durante la **copia dei file**, può comparire una finestra con una **barra di avanzamento**. **Non chiudere** la finestra finché l’installer non lo indica.
+Durante la <strong>copia dei file</strong>, può comparire una finestra con una <strong>barra di avanzamento</strong>. <strong>Non chiudere</strong> la finestra finché l’installer non lo indica.
 
 ![Screenshot: progresso installazione mBlock 5 su Windows](/images/blog/installer-mblock/ecran-09-progression.png)
 
@@ -163,13 +162,13 @@ Durante la **copia dei file**, può comparire una finestra con una **barra di av
 
 ### 2.5 Fine dell’installazione
 
-Alla fine, compare una schermata del tipo **«Install Finished»** / installazione **completata**. In genere **non c’è più una casella** tipo «Avvia mBlock»: clicca su **Finish** / **Fine** per chiudere l’assistente.
+Alla fine, compare una schermata del tipo <strong>«Install Finished»</strong> / installazione <strong>completata</strong>. In genere <strong>non c’è più una casella</strong> tipo «Avvia mBlock»: clicca su <strong>Finish</strong> / <strong>Fine</strong> per chiudere l’assistente.
 
 ![Cattura schermo: fine dell’installazione mBlock — pulsante Fine / Finish](/capture/installer-mblock-5-sous-windows-10/installation_fin.png)
 
 ### 2.6 Dimensione sul disco dopo l’installazione
 
-Dopo l’installazione, la cartella **mBlock** (spesso **`Program Files\mBlock5`**) mostra circa **1,05 GB** nelle **proprietà** Windows (**Dimensioni** / **Dimensioni su disco**) — la cifra esatta può variare un po’ secondo la **versione** di mBlock e il **file system**.
+Dopo l’installazione, la cartella <strong>mBlock</strong> (spesso <strong>`Program Files\mBlock5`</strong>) mostra circa <strong>1,05 GB</strong> nelle <strong>proprietà</strong> Windows (<strong>Dimensioni</strong> / <strong>Dimensioni su disco</strong>) — la cifra esatta può variare un po’ secondo la <strong>versione</strong> di mBlock e il <strong>file system</strong>.
 
 ![Cattura schermo: proprietà della cartella mBlock — dimensione sul disco dopo l’installazione](/capture/installer-mblock-5-sous-windows-10/taille-dossier-mblock-apres-install.png)
 
@@ -177,25 +176,25 @@ Dopo l’installazione, la cartella **mBlock** (spesso **`Program Files\mBlock5`
 
 Poi apri mBlock tramite:
 
-1. il **collegamento sul desktop**, oppure  
-2. il **menu Start**: digita **mBlock** e apri l’applicazione.
+1. il <strong>collegamento sul desktop</strong>, oppure  
+2. il <strong>menu Start</strong>: digita <strong>mBlock</strong> e apri l’applicazione.
 
-Poi segui **[Primi passi con mBlock 5](/it/primi-passi-mblock-5/)** per orientarti nell’interfaccia.
+Poi segui <strong>[Primi passi con mBlock 5](/it/primi-passi-mblock-5/)</strong> per orientarti nell’interfaccia.
 
 ---
 
 ## Passo 3 — Driver CH340 e porta COM
 
-Molti mBot usano un chip USB-seriale **CH340/CH341**. Alla **fine** dell’installazione di mBlock compare spesso **Setup_Driver_CH341**: clicca **Install** e attendi *Driver install success*.
+Molti mBot usano un chip USB-seriale <strong>CH340/CH341</strong>. Alla <strong>fine</strong> dell’installazione di mBlock compare spesso <strong>Setup_Driver_CH341</strong>: clicca <strong>Install</strong> e attendi *Driver install success*.
 
-Se Windows non crea una porta **COM** quando colleghi il cavo:
+Se Windows non crea una porta <strong>COM</strong> quando colleghi il cavo:
 
-1. Collega l’mBot in **USB**, accendi il robot (ON).
-2. Apri **Gestione dispositivi** → **Porte (COM e LPT)** oppure **Altri dispositivi** (punto esclamativo).
-3. Se manca il driver: scarica il **CH340** dal sito del produttore del chip o dalla doc Makeblock, installa, **riavvia** se richiesto.
-4. In mBlock → **Connetti** → scegli la porta **COMx** elencata.
+1. Collega l’mBot in <strong>USB</strong>, accendi il robot (ON).
+2. Apri <strong>Gestione dispositivi</strong> → <strong>Porte (COM e LPT)</strong> oppure <strong>Altri dispositivi</strong> (punto esclamativo).
+3. Se manca il driver: scarica il <strong>CH340</strong> dal sito del produttore del chip o dalla doc Makeblock, installa, <strong>riavvia</strong> se richiesto.
+4. In mBlock → <strong>Connetti</strong> → scegli la porta <strong>COMx</strong> elencata.
 
-**Test riuscito**: mBlock mostra il robot connesso e puoi usare **Carica**. Se fallisce: [problemi Bluetooth/USB mBlock](/it/mblock-bluetooth-problemi/), [primo programma mBot](/it/primo-programma-mbot/), cavo **dati**.
+<strong>Test riuscito</strong>: mBlock mostra il robot connesso e puoi usare <strong>Carica</strong>. Se fallisce: [problemi Bluetooth/USB mBlock](/it/mblock-bluetooth-problemi/), [primo programma mBot](/it/primo-programma-mbot/), cavo <strong>dati</strong>.
 
 ![Screenshot: installazione mBlock 5 completata su Windows](/images/blog/installer-mblock/ecran-10-termine.png)
 
@@ -207,12 +206,12 @@ Se Windows non crea una porta **COM** quando colleghi il cavo:
 
 | Problema | Pista |
 |----------|--------|
-| Il file `.exe` non si avvia | **Proprietà** → **Sblocca** se visibile; **Esegui come amministratore**; riscarica il file; vedi la FAQ sotto. |
-| Messaggio **Windows ha protetto il PC** (SmartScreen) | **Ulteriori informazioni** → **Esegui comunque** — solo se il file proviene davvero da **mblock.cc** o dal **link di riserva** proposto più sopra su **questo sito**. |
-| Installazione interrotta / schermata di errore | Antivirus o firewall: autorizza l’installer o disattiva **temporaneamente** la protezione per il tempo dell’installazione (poi riattivala). |
+| Il file `.exe` non si avvia | <strong>Proprietà</strong> → <strong>Sblocca</strong> se visibile; <strong>Esegui come amministratore</strong>; riscarica il file; vedi la FAQ sotto. |
+| Messaggio <strong>Windows ha protetto il PC</strong> (SmartScreen) | <strong>Ulteriori informazioni</strong> → <strong>Esegui comunque</strong> — solo se il file proviene davvero da <strong>mblock.cc</strong> o dal <strong>link di riserva</strong> proposto più sopra su <strong>questo sito</strong>. |
+| Installazione interrotta / schermata di errore | Antivirus o firewall: autorizza l’installer o disattiva <strong>temporaneamente</strong> la protezione per il tempo dell’installazione (poi riattivala). |
 | UAC bloccato / niente diritti admin | Account amministratore o aiuto di un adulto / del servizio informatico. |
-| Robot assente in **Connetti** | Driver **CH340** mancante o cavo solo ricarica — **Setup_Driver_CH341**, cavo dati, [Bluetooth/USB](/it/mblock-bluetooth-problemi/) |
-| Schermate dell’installer in inglese | Le etichette **Finish**, **Install Finished**, ecc. sono comuni; la **lingua dell’interfaccia** di mBlock si regola nell’**applicazione** dopo l’apertura. |
+| Robot assente in <strong>Connetti</strong> | Driver <strong>CH340</strong> mancante o cavo solo ricarica — <strong>Setup_Driver_CH341</strong>, cavo dati, [Bluetooth/USB](/it/mblock-bluetooth-problemi/) |
+| Schermate dell’installer in inglese | Le etichette <strong>Finish</strong>, <strong>Install Finished</strong>, ecc. sono comuni; la <strong>lingua dell’interfaccia</strong> di mBlock si regola nell’<strong>applicazione</strong> dopo l’apertura. |
 
 ---
 
@@ -220,68 +219,72 @@ Se Windows non crea una porta **COM** quando colleghi il cavo:
 
 ### Cos’è mBlock 5?
 
-**mBlock 5** (a volte scritto **mblock 5**) è l’ambiente di programmazione a blocchi sviluppato da **Makeblock**, vicino a **Scratch**, usato soprattutto per i robot **mBot** e il resto dell’ecosistema Makeblock.
+<strong>mBlock 5</strong> (a volte scritto <strong>mblock 5</strong>) è l’ambiente di programmazione a blocchi sviluppato da <strong>Makeblock</strong>, vicino a <strong>Scratch</strong>, usato soprattutto per i robot <strong>mBot</strong> e il resto dell’ecosistema Makeblock.
 
 ### Dove scaricare mBlock 5.6 gratis?
 
-Pagina ufficiale: **[mblock.cc — download](https://www.mblock.cc/en-us/download/)**. Seleziona **Windows** e la variante adatta (**64 bit** in priorità). Evitate gli installer su siti terzi non ufficiali.
+Pagina ufficiale: <strong>[mblock.cc — download](https://www.mblock.cc/en-us/download/)</strong>. Seleziona <strong>Windows</strong> e la variante adatta (<strong>64 bit</strong> in priorità). Evitate gli installer su siti terzi non ufficiali.
 
 ### mBlock 5 è gratis e disponibile in italiano?
 
-Sì: il download standard è **gratuito**. L’installer **non chiede più** la lingua all’inizio: l’interfaccia di **mBlock** può seguire **Windows** o regolarsi nei **parametri / lingua** del software dopo l’installazione.
+Sì: il download standard è <strong>gratuito</strong>. L’installer <strong>non chiede più</strong> la lingua all’inizio: l’interfaccia di <strong>mBlock</strong> può seguire <strong>Windows</strong> o regolarsi nei <strong>parametri / lingua</strong> del software dopo l’installazione.
 
 ### Windows 11: stessa procedura?
 
-Sì. I passi descritti per **Windows 10** si applicano in genere tali e quali sotto **Windows 11** (UAC, copia diretta dei file, cartella sotto `Program Files`).
+Sì. I passi descritti per <strong>Windows 10</strong> si applicano in genere tali e quali sotto <strong>Windows 11</strong> (UAC, copia diretta dei file, cartella sotto `Program Files`).
 
 ### Devo installare esattamente la 5.6?
 
-Installate l’**ultima versione stabile** proposta sul sito ufficiale (spesso **5.6.x** o più recente): l’installer può **andare diretto alla copia** dei file dopo l’**UAC**, senza le vecchie schermate «Avanti» intermedie.
+Installate l’<strong>ultima versione stabile</strong> proposta sul sito ufficiale (spesso <strong>5.6.x</strong> o più recente): l’installer può <strong>andare diretto alla copia</strong> dei file dopo l’<strong>UAC</strong>, senza le vecchie schermate «Avanti» intermedie.
 
 ### «Scaricare mblock» e «scaricare mblock 5» sono la stessa cosa?
 
-Nella maggior parte dei casi, sì: si tratta di **mBlock 5** per PC. Verificate che la fonte sia **Makeblock** / **mblock.cc**.
+Nella maggior parte dei casi, sì: si tratta di <strong>mBlock 5</strong> per PC. Verificate che la fonte sia <strong>Makeblock</strong> / <strong>mblock.cc</strong>.
 
 ### Ricerche tipo «mblock 5 download», «scaricare mblock», «mblock download», «mblock5 download»
 
-Tutte rimandano allo **stesso software** (mBlock **5** per Windows). La **pagina ufficiale** resta **[mblock.cc — Download](https://www.mblock.cc/en-us/download/)**; per il **PC Windows**, scegliete la sezione **Windows** (spesso **64 bit**). Gli equivalenti in inglese (**mblock download**, **mblock 5 download**, **download mblock 5**) puntano alla stessa installazione.
+Tutte rimandano allo <strong>stesso software</strong> (mBlock <strong>5</strong> per Windows). La <strong>pagina ufficiale</strong> resta <strong>[mblock.cc — Download](https://www.mblock.cc/en-us/download/)</strong>; per il <strong>PC Windows</strong>, scegliete la sezione <strong>Windows</strong> (spesso <strong>64 bit</strong>). Gli equivalenti in inglese (<strong>mblock download</strong>, <strong>mblock 5 download</strong>, <strong>download mblock 5</strong>) puntano alla stessa installazione.
 
 ### «mblock5», «mblock v5», «m block 5», «mbloc 5» (errore), «mblcok»: è proprio mBlock?
 
-Sì: in pratica è lo **stesso programma** (**mBlock 5**, ambiente Makeblock vicino a Scratch). Se una ricerca non trova nulla, digitate **mBlock 5 Makeblock** o andate direttamente su **mblock.cc**.
+Sì: in pratica è lo <strong>stesso programma</strong> (<strong>mBlock 5</strong>, ambiente Makeblock vicino a Scratch). Se una ricerca non trova nulla, digitate <strong>mBlock 5 Makeblock</strong> o andate direttamente su <strong>mblock.cc</strong>.
 
 ### Vecchie versioni (5.3, 5.4.3, «scaricare mblock 5.4 3»): bisogna installarle?
 
-I tutorial o i video possono citare **5.3** o **5.4.3**: sono **riferimenti antichi**. Per un PC **nuovo**, installa piuttosto l’**ultima versione stabile** mostrata sul sito ufficiale (spesso **5.6.x** o più recente). Una versione vecchia è utile solo in un caso **molto specifico** (compatibilità hardware segnalata dal produttore).
+I tutorial o i video possono citare <strong>5.3</strong> o <strong>5.4.3</strong>: sono <strong>riferimenti antichi</strong>. Per un PC <strong>nuovo</strong>, installa piuttosto l’<strong>ultima versione stabile</strong> mostrata sul sito ufficiale (spesso <strong>5.6.x</strong> o più recente). Una versione vecchia è utile solo in un caso <strong>molto specifico</strong> (compatibilità hardware segnalata dal produttore).
 
 ### «mblock PC», «mblock download pc», «scaricare mblock per windows»
 
-Su **mblock.cc**, la sezione **Windows** fornisce l’installer **per PC** (fisso o portatile). La procedura di questa guida si applica a **Windows 10** e **Windows 11**.
+Su <strong>mblock.cc</strong>, la sezione <strong>Windows</strong> fornisce l’installer <strong>per PC</strong> (fisso o portatile). La procedura di questa guida si applica a <strong>Windows 10</strong> e <strong>Windows 11</strong>.
 
 ### «Installare mblock» dopo il download: nient’altro da cercare?
 
-Una volta recuperato il **.exe**, basta **avviare** il file (vedi la sezione **«Passo 2 — Avviare l’installer»** più sopra); in genere **non** c’è un assistente «Avanti» multiplo sugli installer recenti — la copia parte dopo l’**UAC**.
+Una volta recuperato il <strong>.exe</strong>, basta <strong>avviare</strong> il file (vedi la sezione <strong>«Passo 2 — Avviare l’installer»</strong> più sopra); in genere <strong>non</strong> c’è un assistente «Avanti» multiplo sugli installer recenti — la copia parte dopo l’<strong>UAC</strong>.
 
 ### mBlock online, «mblock 5 web», o installazione: cosa scegliere?
 
-**[mBlock online](https://ide.mblock.cc/)** (browser) conviene quando **non si può** installare software. Per **firmware**, **USB** stabile e **caricamento** verso il robot, l’**applicazione desktop** è in generale preferibile — vedi [Quale software mBlock: app, Web, Python](/it/software-mblock-quale-scegliere/).
+<strong>[mBlock online](https://ide.mblock.cc/)</strong> (browser) conviene quando <strong>non si può</strong> installare software. Per <strong>firmware</strong>, <strong>USB</strong> stabile e <strong>caricamento</strong> verso il robot, l’<strong>applicazione desktop</strong> è in generale preferibile — vedi [Quale software mBlock: app, Web, Python](/it/software-mblock-quale-scegliere/).
 
 ### Cos’è «mblock planet»?
 
-Spesso si tratta dello **spazio account / cloud** storico intorno a mBlock (indirizzo tipo **planet.mblock.cc**). Per **creare un account** e la procedura nel software, vedi la guida [Iscriversi su mBlock 5](/sinscrire-sur-mblock/) (procedura identica nell’app).
+Spesso si tratta dello <strong>spazio account / cloud</strong> storico intorno a mBlock (indirizzo tipo <strong>planet.mblock.cc</strong>). Per <strong>creare un account</strong> e la procedura nel software, vedi la guida [Iscriversi su mBlock 5](/sinscrire-sur-mblock/) (procedura identica nell’app).
 
 ### Logo mBlock, «immagine mblock»: dove trovare un’illustrazione ufficiale?
 
-I **loghi** e i visual di marca spettano al **sito Makeblock** e alle loro **condizioni d’uso**. Per imparare il software, le **catture schermo** dell’interfaccia nei tutorial del sito mostrano l’app come appare sul desktop.
+I <strong>loghi</strong> e i visual di marca spettano al <strong>sito Makeblock</strong> e alle loro <strong>condizioni d’uso</strong>. Per imparare il software, le <strong>catture schermo</strong> dell’interfaccia nei tutorial del sito mostrano l’app come appare sul desktop.
 
 ### mBlock e Minecraft: confusione?
 
-**No**: **mBlock** (Makeblock, robot come l’**mBot**) **non è** il gioco **Minecraft**. Se la ricerca mescola i due, precisate **Makeblock** o **mBot**.
+<strong>No</strong>: <strong>mBlock</strong> (Makeblock, robot come l’<strong>mBot</strong>) <strong>non è</strong> il gioco <strong>Minecraft</strong>. Se la ricerca mescola i due, precisate <strong>Makeblock</strong> o <strong>mBot</strong>.
 
 ---
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Dopo l’installazione aggiungete il dispositivo mBot prima del primo upload.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Salvate ogni progetto come file .mblock sul PC — recuperate in un attimo dopo un aggiornamento di mBlock.</p>
+</section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">SmartScreen blocca?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Altre informazioni → Esegui comunque se il file è da mblock.cc.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Nessuna porta COM?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Driver CH340 e cavo USB dati.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Senza admin?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><a href="/it/mblock-online-senza-installazione/">mBlock online</a> in Chrome.</p></div></details></div></section>
 
+<p><strong>Consiglio pratico:</strong> Salvate ogni progetto come file .mblock sul PC — recuperate in un attimo dopo un aggiornamento di mBlock.</p>

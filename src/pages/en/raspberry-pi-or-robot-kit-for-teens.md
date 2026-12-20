@@ -88,17 +88,12 @@ No. CyberPi is a **Makeblock board** with the mBlock ecosystem. It sits close to
 
 ## Amazon links
 
-- [Check today's price on Amazon](https://www.amazon.com/dp/B0CK3L9WD3?tag=roboteducatif-20) (Raspberry Pi beginner kit)
-- [Check today's price on Amazon](https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20) (programmable Python robot kit for teens)
-- [Check today's price on Amazon](https://www.amazon.com/dp/B0CK3L9WD3?tag=roboteducatif-20) (Raspberry Pi microSD card)
+- [Check today's price on Amazon](/go/az-us-e62ca2a0e8/) (Raspberry Pi beginner kit)
+- [Check today's price on Amazon](/go/az-us-ec1bc8bab3/) (programmable Python robot kit for teens)
+- [Check today's price on Amazon](/go/az-us-e62ca2a0e8/) (Raspberry Pi microSD card)
 
 ---
 
 **In short**: a **Raspberry Pi** is a **broad platform**. An **educational robot** is a **product** focused on mechanics and on challenges that move. The two can sit side by side later, if the project lasts.
 
 **See also**: [weather station project](/domotique/raspberry-pi-station-meteo-bme280-historique/)
-
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
-<p>Keep the key steps from this guide and check today’s price on the retailer page before you buy.</p>
-</section>

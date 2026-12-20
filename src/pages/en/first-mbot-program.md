@@ -2,8 +2,8 @@
 layout: ../../layouts/EnPost.astro
 title: "Your first mBot program in mBlock 5 (step by step)"
 description: "A first mBot program in mBlock 5: start-up event, wait until the on-board button is pressed, play a note, then upload over USB. Includes the project file."
-updated: "4 December 2026"
-schemaUpdated: "2026-12-04"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 faqSchema:
   - question: "What blocks do I need for a first mBot program?"
     answer: "Use the mBot start-up event, a wait-until block with the on-board button sensing block, then a play-note block. That is enough to prove connect, test and upload in mBlock 5."
@@ -22,14 +22,14 @@ faqSchema:
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "headline": "Your first mBot program in mBlock 5 (step by step)",
-  "dateModified": "2026-12-04",
+  "dateModified": "2026-12-19",
   "inLanguage": "en"
 }
 </script>
 
 Some links on this page are affiliate links. Check today’s price on the shop page before you order.
 
-<p><em>Last updated 4 December 2026.</em></p>
+<p><em>Last updated 19 December 2026.</em></p>
 
 <section class="gt-answer">
 <div class="gt-answer__body">
@@ -138,8 +138,7 @@ Next, make the tune repeat while the button is held, or forever, with **repeat**
 
 <h2 id="buy">Where to buy an mBot (affiliate)</h2>
 
-- <a href="https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot — Amazon.com</a>
-- <a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener">Makeblock mBot — Amazon.com</a>
+- <a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot on Amazon.com</a>
 
 *Amazon partner — commission possible on qualifying purchases.*
 

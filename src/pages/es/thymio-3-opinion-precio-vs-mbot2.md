@@ -119,6 +119,8 @@ El **mBot2** de arriba es el robot de esta comparativa: unos **168 €**, frente
 <div class="cmp-body"><img src="/images/products/mbot2.webp" alt="mBot2" width="300" height="300" loading="lazy" decoding="async" data-nozoom></div>
 <div class="cmp-foot"><a class="cta v" href="/go/az-es-995228ebcb/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>Ver oferta</span></a></div><p class="when rx-affl">enlace de afiliado</p></article>
 </div></div>
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <div class="rx"><div class="cmp rx-one"><article class="cmp-c v"><div class="brand"><b>Makeblock</b> · mBot2</div>
 <div><span class="pname">mBot2 para la mayoría de familias</span></div>
@@ -127,7 +129,7 @@ El **mBot2** de arriba es el robot de esta comparativa: unos **168 €**, frente
 
 Para el **primer robot en casa**: [mejor robot programable](/es/mejor-robot-programable-para-ninos/).
 
-<h2 id="faq">FAQ</h2>
+<h2 id="faq">Preguntas frecuentes</h2>
 
 ### ¿Thymio 3 o mBot2 en casa?
 **mBot2** para Python y Makeblock. **Thymio 3** si el cole impone VPL.

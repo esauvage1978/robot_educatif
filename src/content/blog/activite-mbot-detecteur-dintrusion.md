@@ -3,7 +3,7 @@ title: "Activité mBot : Détecteur d’intrusion"
 description: "Activité mBot détecteur d’intrusion : le capteur ultrason du mBot surveille une distance seuil, LED rouges et buzzer alertent. Programme pas à pas et variables."
 pubDate: "2020-04-28"
 heroImage: "../../assets/mbot/mbot-hero.png"
-updatedDate: "2026-03-31"
+updatedDate: "2026-12-19"
 categories:
   - "Activité"
   - "mBot"
@@ -302,21 +302,16 @@ Si tu préfères le reconstruire à la main, tu peux aussi suivre :
 
 Voir aussi : [Programmes mBlock](/programmes/).
 
-## 4\. Apprendre le développement
+## 4\. Prolongements courts
 
-Si tu veux progresser, voici une progression “facile” :
+- Seuil **3 cm → 5 cm** sans toucher au reste du script.
+- LED orange pour une zone « intermédiaire » entre calme et alerte.
+- Série en classe : [10 projets mBot gratuits](/10-projets-mbot-gratuits-classe-faciles/) (PDF élèves + corrigés).
 
-- refaire cette activité en changeant un seul paramètre (seuil 3 cm → 5 cm),
-- ajouter une LED “orange” quand l’obstacle est “entre deux”,
-- puis passer à d’autres activités mBot du site (capteurs, moteurs, petits défis).
-
-Et si tu veux aller plus loin en programmation, Scratch/mBlock sont une très bonne porte d’entrée : le plus important, c’est de comprendre **variables + conditions + boucles**.
-
-**Pour la classe** : nos [10 projets mBot gratuits](/10-projets-mbot-gratuits-classe-faciles/) proposent une progression complète en 10 séances, avec fiches élèves et corrigés en PDF.
-
-<h2 id="notre-avis">Notre avis pédagogique</h2>
-
-<p>Cette activité est l'une des plus parlantes pour comprendre <strong>variable + condition + boucle</strong> sur mBot : l'élève voit tout de suite si son seuil est trop sensible. En classe, fixez un couloir de test et imposez le test « mains hors champ » pendant la prise de référence. Pour enchaîner : <a href="/activite-mbot-mesurer-des-distances/">mesurer des distances</a> ou le <a href="/activite-mbot-faire-defiler-un-texte/">défilement sur la matrice LED</a>.</p>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
+<p>Pendant la prise de référence ultrason, gardez les mains hors du faisceau ; un seuil de **3–5 cm** d’écart suffit en atelier. En classe, un couloir de test évite les fausses alertes. Suite logique : <a href="/activite-mbot-mesurer-des-distances/">afficher la distance</a> ou <a href="/serie-capteur-ultrason-mbot-1-mesurer-distance/">série radar</a>.</p>
+</section>
 
 ## Questions fréquentes
 

@@ -144,20 +144,8 @@ agenda = "agenda_cli.cli:main"</code></pre>
 
 [Journal analyzer — advanced project](/programmation/projet-python-avance-journal/)
 
-<section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Key takeaways</h2>
-<p class="gt-section-intro">Three checkpoints for this lesson.</p>
-<div class="gt-points__grid">
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Chapter goal</h3><p class="gt-point__text">Run the downloadable script at the bottom before refactoring your copy.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Test early</h3><p class="gt-point__text">Execute after each section and compare terminal output.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Series order</h3><p class="gt-point__text">Keep variable names aligned with the next chapter.</p></div>
-</div>
-</section>
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Chapter done</strong> when the script runs cleanly — open the next link in the series.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
-<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">When is the planner project delivered?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>When someone else can clone it, create a venv, pip install -e . or pip install -r requirements.txt, run python -m agenda_cli or the agenda command, and follow the README without asking you questions.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Why does this planner stay synchronous?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Local file I/O is fast. This scope does not need async.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">FAQ 3</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>When someone else can clone it, create a venv, pip install -e . or pip install -r requirements.txt, run python -m agenda_cli or the agenda command, and follow the README without asking you questions.</p></div></details></div></section>
+<div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">When is the planner project delivered?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>When someone else can clone it, create a venv, pip install -e . or pip install -r requirements.txt, run python -m agenda_cli or the agenda command, and follow the README without asking you questions.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Why does this planner stay synchronous?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Local file I/O is fast. This scope does not need async.</p></div></details></div></section>
 
 
-
-## Amazon
-
-Check today's price on Amazon

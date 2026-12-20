@@ -2,7 +2,7 @@
 title: "Capteur température ESP32 + ESPHome (tuto Home Assistant) (tutoriel)"
 description: "Capteur température DHT22 ou BME280 sur ESP32 avec ESPHome et Home Assistant : câblage 3,3 V, YAML et premières automatisations."
 pubDate: 2026-10-18T00:00:00Z
-updatedDate: 2026-11-02
+updatedDate: 2026-12-19T00:00:00Z
 category: "esp32"
 products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 8
@@ -16,10 +16,13 @@ faqSchema:
     answer: "À l’ombre, loin du boîtier chauffant."
 ---
 
+
+> **Réponse directe (décembre 2026)** — Branchez le capteur en **3,3 V** sur GPIO sûres, flashez ESPHome, intégrez dans Home Assistant puis testez une automatisation seuil. Protocole **Wi-Fi** + **ESPHome** ; matériel ESP32 et capteurs. **Home Assistant** natif ; **Homey**/**Jeedom** en pont. Budget ~20–60 €. **Verdict** : DIY local.
+
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p>Branchez le capteur en <strong>3,3 V</strong> sur GPIO sûres, flashez ESPHome, intégrez dans Home Assistant puis testez une automatisation seuil.</p>
+<p>Branchez le capteur en <strong>3,3 V</strong> sur GPIO sûres, flashez ESPHome, intégrez dans Home Assistant puis testez une automatisation seuil. Protocole <strong>Wi-Fi</strong> + <strong>ESPHome</strong> ; matériel ESP32 et capteurs. <strong>Home Assistant</strong> natif ; <strong>Homey</strong>/<strong>Jeedom</strong> en pont. Budget ~20–60 €. <strong>Verdict</strong> : DIY local.</p>
 </div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="ESP32 DevKitC" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
@@ -36,9 +39,7 @@ import ProductBox from '../../components/ProductBox.astro';
 
 <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/domotique/">Domotique</a> · Capteur température ESP32</nav>
 
-Créer son propre **capteur température ESP32 + ESPHome** demande peu de matériel et s'intègre automatiquement dans **Home Assistant** (logiciel libre pour piloter sa maison connectée). Ce tutoriel vous guide du câblage à la première automatisation, avec des explications pour comprendre chaque étape. Pour d'autres idées de montages, voir [10 projets ESP32 domotique](/domotique/projets-esp32-domotique/) et le [hub domotique](/domotique/).
-
-**ESPHome** (acronyme de *ESP* + *Home*) est un firmware qui transforme un fichier **YAML** (texte structuré, facile à lire) en programme pour la puce **ESP32**. **Home Assistant** reçoit ensuite température et humidité sans cloud obligatoire. Si vous débutez en domotique, lisez d'abord [par où commencer](/domotique/debuter-domotique-par-ou-commencer/) et le [guide complet débuter en domotique](/domotique/debuter-en-domotique-guide-complet/).
+Montage **ESP32 + BME280 ou DHT22** fléché dans **ESPHome**, adoption dans **Home Assistant**, puis automatisation seuil. Prérequis : [installer ESPHome](/domotique/installer-esphome-home-assistant/) et [câblage GPIO 3,3 V](/domotique/bases-cablage-esp32-gpio/). Autres idées : [projets ESP32](/domotique/projets-esp32-domotique/).
 
 ## Matériel requis
 

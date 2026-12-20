@@ -14,14 +14,14 @@ faqSchema:
     answer: "Link /go/ su questa pagina — verificato il 19/12/2026."
 ---
 
-> **Link di affiliazione** — `/go/` e Amazon.it: commissione possibile senza costi extra.
+> <strong>Link di affiliazione</strong> — `/go/` e Amazon.it: commissione possibile senza costi extra.
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> · Confronto robot</nav>
 
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="cat-answer">La risposta in 30 secondi</h2>
-<p>**5–7**: <a href="/go/az-it-a67c207b9c/">Botley 2.0</a>. **8–12**: <a href="/go/az-it-2b788b17eb/">mBot</a>. **10–14**: <a href="/go/az-it-9c79b7f2c0/">mBot2</a>. **Arduino**: <a href="/go/az-it-85761b67ea/">ELEGOO V4.0</a>. Prezzi 19/12/2026.</p>
+<p><strong>5–7</strong>: <a href="/go/az-it-a67c207b9c/">Botley 2.0</a>. <strong>8–12</strong>: <a href="/go/az-it-2b788b17eb/">mBot</a>. <strong>10–14</strong>: <a href="/go/az-it-9c79b7f2c0/">mBot2</a>. <strong>Arduino</strong>: <a href="/go/az-it-85761b67ea/">ELEGOO V4.0</a>. Prezzi 19/12/2026.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/products/mbot2.webp" alt="mBot2" width="1200" height="800" loading="eager" decoding="async" /></figure>
 </section>
@@ -29,9 +29,9 @@ faqSchema:
 <section class="gt-points">
 <h2 id="points">Checklist acquisto</h2>
 <ul>
-<li><strong>Età e pazienza</strong> realistisch wählen.</li>
-<li><strong>Software</strong> (mBlock) vor dem Auspacken installieren.</li>
-<li><strong>Budget gesamt</strong>: Akkus, Aufbewahrung, tempo adulto.</li>
+<li><strong>Età e pazienza</strong> realistiche per il bambino che avete in casa.</li>
+<li><strong>Software</strong>: installate mBlock prima di aprire la scatola.</li>
+<li><strong>Budget totale</strong>: pile, contenitore e tempo adulto il primo weekend.</li>
 </ul>
 </section>
 
@@ -40,22 +40,22 @@ faqSchema:
 <div class="rx"><div class="cmp">
 <article class="cmp-c v"><div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot</h3></div>
 <div class="cmp-body"><a href="/go/az-it-2b788b17eb/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Scratch/mBlock</li><li>Inicio rápido</li></ul><p><strong>−</strong></p><ul><li>Python limitado</li></ul><p><strong>Principal inconveniente:</strong> mBot2 para Python.</p></div></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Scratch/mBlock</li><li>Avvio rapido</li></ul><p><strong>−</strong></p><ul><li>Python limitato</li></ul><p><strong>Limite principale:</strong> per Python serve mBot2.</p></div></div>
 <div class="cmp-foot"><span class="price"><b>89,99 €</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-it-2b788b17eb/">Amazon.it</a></div></article>
 <article class="cmp-c v"><div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot2</h3></div>
 <div class="cmp-body"><a href="/go/az-it-9c79b7f2c0/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot2.webp" alt="mBot2" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>CyberPi, Python</li></ul><p><strong>−</strong></p><ul><li>Más caro</li></ul><p><strong>Principal inconveniente:</strong> mBuild, no RJ25 del mBot.</p></div></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>CyberPi, Python</li></ul><p><strong>−</strong></p><ul><li>Più caro</li></ul><p><strong>Limite principale:</strong> bus mBuild, non RJ25 dell’mBot classico.</p></div></div>
 <div class="cmp-foot"><span class="price"><b>169,99 €</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-it-9c79b7f2c0/">Amazon.it</a></div></article>
 <article class="cmp-c v"><div class="brand"><b>Learning Resources</b></div><div><h3 class="pname">Botley 2.0</h3></div>
 <div class="cmp-body"><a href="/go/az-it-a67c207b9c/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/botley-2.webp" alt="Botley" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Sin pantalla 5–7</li></ul><p><strong>−</strong></p><ul><li>Menos puente al código</li></ul><p><strong>Principal inconveniente:</strong> Poco código de texto a largo plazo.</p></div></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Senza schermo 5–7</li></ul><p><strong>−</strong></p><ul><li>Menzione verso codice testuale</li></ul><p><strong>Limite principale:</strong> poco percorso verso Python o C.</p></div></div>
 <div class="cmp-foot"><span class="price"><b>66,76 €</b></span><span class="when">19/12/2026</span><a class="cta v" href="/go/az-it-a67c207b9c/">Amazon.it</a></div></article>
 </div></div>
 </section>
 
 <div class="tableau empile">
 <table>
-<thead><tr><th>Produkt</th><th>Preis (19/12/2026)</th><th>Shop</th></tr></thead>
+<thead><tr><th>Prodotto</th><th>Prezzo (19/12/2026)</th><th>Shop</th></tr></thead>
 <tbody>
 <tr><td>Botley 2.0</td><td>66,76 €</td><td><a href="/go/az-it-a67c207b9c/">→</a></td></tr>
 <tr><td>mBot</td><td>89,99 €</td><td><a href="/go/az-it-2b788b17eb/">→</a></td></tr>
@@ -69,22 +69,22 @@ faqSchema:
 
 | Tipo | Cosa fa il bambino | Esempio | Trappola |
 |------|-------------------|---------|----------|
-| **Telecomandato** | Guida in tempo reale | Auto RC | Poca programmazione |
-| **Programmabile** | Scrive una sequenza (blocchi o codice) | mBot, Botley 2.0, LEGO SPIKE | Serve software + spesso un adulto |
-| **Autonomo (sensori)** | Il programma reagisce da solo | Evitamento ostacoli mBot | Confuso con « intelligenza » |
-| **Robot educativo** | Kit didattico + risorse | Makeblock, LEGO Education | Qualità variabile tra cloni |
-| **Marketing « IA »** | App o cloud « smart » | Giocattoli connessi | Spesso **≠** programmazione strutturata |
+| <strong>Telecomandato</strong> | Guida in tempo reale | Auto RC | Poca programmazione |
+| <strong>Programmabile</strong> | Scrive una sequenza (blocchi o codice) | mBot, Botley 2.0, LEGO SPIKE | Serve software + spesso un adulto |
+| <strong>Autonomo (sensori)</strong> | Il programma reagisce da solo | Evitamento ostacoli mBot | Confuso con « intelligenza » |
+| <strong>Robot educativo</strong> | Kit didattico + risorse | Makeblock, LEGO Education | Qualità variabile tra cloni |
+| <strong>Marketing « IA »</strong> | App o cloud « smart » | Giocattoli connessi | Spesso <strong>≠</strong> programmazione strutturata |
 
 Guide per età: [5](/it/robot-programmabile-5-anni/), [8](/it/robot-programmabile-8-anni/), [10](/it/robot-programmabile-10-anni/), [12](/it/robot-programmabile-12-anni/) anni.
 
-| Fascia d'età | Autonomia | Linguaggi | Software (**IDE** = ambiente di sviluppo integrato; spesso **mBlock**) | Avvio | Evoluzione | Amazon.it, 9 nov. 2026 |
+| Fascia d'età | Autonomia | Linguaggi | Software (<strong>IDE</strong> = ambiente di sviluppo integrato; spesso <strong>mBlock</strong>) | Avvio | Evoluzione | Amazon.it, 9 nov. 2026 |
 |--------------|-----------|-----------|---------------------------------------------------------------------|-------|------------|----------------------------------|
-| **5–7** | bassa | blocchi / senza schermo | iPad, Android, Windows | immediato | limitata | 66,76 € (Botley 2.0, 9 nov.) |
-| **8–10** | media con guida | Scratch, mBlock | Windows, macOS, Chromebook | ~1–2 h setup | buona (mBot) | 89,99 € (mBot, 9 nov.) |
-| **10–12** | buona | Scratch → Python | Windows, macOS | ~1 h | forte (mBot2) | 169,99 € (mBot2, 9 nov.) |
-| **12+** | alta | **Arduino C** (linguaggio simile al C per schede Arduino), Python | Windows, macOS, Linux | 2–4 h montaggio | molto forte | 75,99 € (ELEGOO V4.0, 9 nov.) |
+| <strong>5–7</strong> | bassa | blocchi / senza schermo | iPad, Android, Windows | immediato | limitata | 66,76 € (Botley 2.0, 9 nov.) |
+| <strong>8–10</strong> | media con guida | Scratch, mBlock | Windows, macOS, Chromebook | ~1–2 h setup | buona (mBot) | 89,99 € (mBot, 9 nov.) |
+| <strong>10–12</strong> | buona | Scratch → Python | Windows, macOS | ~1 h | forte (mBot2) | 169,99 € (mBot2, 9 nov.) |
+| <strong>12+</strong> | alta | <strong>Arduino C</strong> (linguaggio simile al C per schede Arduino), Python | Windows, macOS, Linux | 2–4 h montaggio | molto forte | 75,99 € (ELEGOO V4.0, 9 nov.) |
 
-\*Fasce osservate online — **verificare il prezzo**.
+\*Fasce osservate online — <strong>verificare il prezzo</strong>.
 
 ## Natale 2026: quattro kit a confronto
 
@@ -104,14 +104,14 @@ Guide per età: [5](/it/robot-programmabile-5-anni/), [8](/it/robot-programmabil
   <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
     <p style="margin:0 0 0.35rem;font-size:0.85rem;font-weight:700;color:#0f766e;">Scelta n.1 (10–14)</p>
     <h3 style="margin:0 0 0.35rem;font-size:1.05rem;"><a href="/go/az-it-9c79b7f2c0/" rel="sponsored nofollow noopener">Makeblock mBot2 (CyberPi Wi-Fi)</a></h3>
-    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Display a colori, batteria, Scratch → Python, **IoT** (internet delle cose in rete locale).</p>
+    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Display a colori, batteria, Scratch → Python, <strong>IoT</strong> (internet delle cose in rete locale).</p>
     <a href="/go/az-it-9c79b7f2c0/" rel="sponsored nofollow noopener" style="display:inline-block;background:#ff9900;color:#111;font-weight:700;padding:0.55rem 0.9rem;border-radius:8px;text-decoration:none;font-size:0.9rem;">Prezzo su Amazon.it</a>
   </div>
   <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
     <p style="margin:0 0 0.35rem;font-size:0.85rem;font-weight:700;color:#0f766e;">Elettronica & Arduino</p>
-    <h3 style="margin:0 0 0.35rem;font-size:1.05rem;"><a href="/go/az-us-f030be64cd/" rel="sponsored nofollow noopener">ELEGOO Smart Robot Car V4.0</a></h3>
-    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Moduli **XH2.54** (connettori standard), codice Arduino, camera **FPV** (vista in prima persona).</p>
-    <a href="/go/az-us-f030be64cd/" rel="sponsored nofollow noopener" style="display:inline-block;background:#ff9900;color:#111;font-weight:700;padding:0.55rem 0.9rem;border-radius:8px;text-decoration:none;font-size:0.9rem;">Verifica su Amazon.com</a>
+    <h3 style="margin:0 0 0.35rem;font-size:1.05rem;"><a href="/go/az-it-85761b67ea/" rel="sponsored nofollow noopener">ELEGOO Smart Robot Car V4.0</a></h3>
+    <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Moduli <strong>XH2.54</strong> (connettori standard), codice Arduino, camera <strong>FPV</strong> (vista in prima persona).</p>
+    <a href="/go/az-it-85761b67ea/" rel="sponsored nofollow noopener" style="display:inline-block;background:#ff9900;color:#111;font-weight:700;padding:0.55rem 0.9rem;border-radius:8px;text-decoration:none;font-size:0.9rem;">Verifica su Amazon.it</a>
   </div>
 </div>
 
@@ -123,15 +123,15 @@ Guide per età: [5](/it/robot-programmabile-5-anni/), [8](/it/robot-programmabil
 
 *Foto prodotto ELEGOO Smart Robot Car V4.0. Credit: Emmanuel Sauvage — ottobre 2026.*
 
-*Articolo aggiornato il **31 ottobre 2026**.*
+*Articolo aggiornato il <strong>31 ottobre 2026</strong>.*
 
-Cercate un **robot programmabile sotto l'albero**? Confrontiamo mBot, mBot2 ed ELEGOO con le **schede ufficiali**, più Botley per i più piccoli. Vedi [guida robot educativi 2026](/it/miglior-robot-educativo-2026/) e [installare mBlock](/it/installare-mblock-5-windows/).
+Cercate un <strong>robot programmabile sotto l'albero</strong>? Confrontiamo mBot, mBot2 ed ELEGOO con le <strong>schede ufficiali</strong>, più Botley per i più piccoli. Vedi [guida robot educativi 2026](/it/miglior-robot-educativo-2026/) e [installare mBlock](/it/installare-mblock-5-windows/).
 
 ## Consigli per Natale
 
 - Età e pazienza reali — guide [5](/it/robot-programmabile-5-anni/), [8](/it/robot-programmabile-8-anni/), [10](/it/robot-programmabile-10-anni/).
-- Batterie cariche, **mBlock installato** prima del regalo.
-- Ordinate presto; <a href="/go/az-it-9c79b7f2c0/" rel="sponsored nofollow noopener">mBot2 su Amazon.it</a> — **prezzo del giorno**.
+- Batterie cariche, <strong>mBlock installato</strong> prima del regalo.
+- Ordinate presto; <a href="/go/az-it-9c79b7f2c0/" rel="sponsored nofollow noopener">mBot2 su Amazon.it</a> — <strong>prezzo del giorno</strong>.
 - Sfida pronta: [10 progetti mBot gratis](/it/10-progetti-mbot-gratis-classe/).
 
 ![Makeblock mBot — telaio e mCore](/images/models/makeblock-mbot-mcore.webp)
@@ -144,29 +144,29 @@ Cercate un **robot programmabile sotto l'albero**? Confrontiamo mBot, mBot2 ed E
 
 ## 1. Prima l'obiettivo, poi la marca
 
-- **Scoperta (5–7)**: poco schermo — [robot 5 anni](/it/robot-programmabile-5-anni/).
-- **Primaria (7–10)**: blocchi Scratch — [mBot presentazione](/it/mbot-il-mio-primo-robot-educativo/).
-- **Progetti lunghi (10+)**: Python — [mBot vs mBot2](/it/mbot-vs-mbot2/), [CyberPi](/it/makeblock-cyberpi-panoramica/), [Raspberry Pi](/it/raspberry-pi-3-primi-passi/).
+- <strong>Scoperta (5–7)</strong>: poco schermo — [robot 5 anni](/it/robot-programmabile-5-anni/).
+- <strong>Primaria (7–10)</strong>: blocchi Scratch — [mBot presentazione](/it/mbot-il-mio-primo-robot-educativo/).
+- <strong>Progetti lunghi (10+)</strong>: Python — [mBot vs mBot2](/it/mbot-vs-mbot2/), [CyberPi](/it/makeblock-cyberpi-panoramica/), [Raspberry Pi](/it/raspberry-pi-3-primi-passi/).
 
 ## 2. Tre criteri
 
-**Software.** Guide aggiornate — [mBlock Windows](/it/installare-mblock-5-windows/), [primi passi mBlock](/it/primi-passi-mblock-5/), [Bluetooth mBlock](/it/mblock-bluetooth-problemi/).
+<strong>Software.</strong> Guide aggiornate — [mBlock Windows](/it/installare-mblock-5-windows/), [primi passi mBlock](/it/primi-passi-mblock-5/), [Bluetooth mBlock](/it/mblock-bluetooth-problemi/).
 
-**Sensori.** Almeno due tipi di sfida — [accessori mBot](/it/accessori-mbot-da-dove-iniziare/).
+<strong>Sensori.</strong> Almeno due tipi di sfida — [accessori mBot](/it/accessori-mbot-da-dove-iniziare/).
 
-**Costo totale.** Batterie, contenitore — [robot educativi 2026](/it/miglior-robot-educativo-2026/).
+<strong>Costo totale.</strong> Batterie, contenitore — [robot educativi 2026](/it/miglior-robot-educativo-2026/).
 
 ## Dati produttori a confronto
 
-Dati del **21 ottobre 2026** (prezzi/stock: ricontrollare il **31 ottobre 2026**): [mBot](https://www.makeblock.com/products/buy-mbot), [mBot2](https://www.makeblock.com/pages/mbot2-coding-robot), [ELEGOO V4.0](https://www.elegoo.com/products/elegoo-smart-robot-car-kit-v-4-0).
+Dati del <strong>21 ottobre 2026</strong> (prezzi/stock: ricontrollare il <strong>31 ottobre 2026</strong>): [mBot](https://www.makeblock.com/products/buy-mbot), [mBot2](https://www.makeblock.com/pages/mbot2-coding-robot), [ELEGOO V4.0](https://www.elegoo.com/products/elegoo-smart-robot-car-kit-v-4-0).
 
 | Criterio | mBot | mBot2 | ELEGOO Robot Car V4.0 |
 |----------|------|-------|------------------------|
-| Età indicata | 6+ | primaria–superiori (**K-12**: percorso scolastico USA usato da Makeblock) | 13+ con adulto |
+| Età indicata | 6+ | primaria–superiori (<strong>K-12</strong>: percorso scolastico USA usato da Makeblock) | 13+ con adulto |
 | Scheda | mCore, 16 MHz | CyberPi, dual-core, display | compatibile Arduino UNO |
-| Linguaggi | blocchi (mBlock), Arduino | blocchi, Python, **Arduino IDE** per CyberPi | Arduino C/C++ |
+| Linguaggi | blocchi (mBlock), Arduino | blocchi, Python, <strong>Arduino IDE</strong> per CyberPi | Arduino C/C++ |
 | Sensori | ultrasuoni, linea, luce, IR | ultrasuoni, Quad RGB, luce, micro, giroscopio, accelerometro | ostacoli, linea, IR, fotocamera |
-| Montaggio | ~15 min | ~30 min | moduli **XH2.54**, istruzioni incluse |
+| Montaggio | ~15 min | ~30 min | moduli <strong>XH2.54</strong>, istruzioni incluse |
 | Alimentazione | 4×AA o LiPo, ~1 h | integrata, ~5 h | vedi ELEGOO |
 
 ## 3. Confronti utili
@@ -178,18 +178,18 @@ Dati del **21 ottobre 2026** (prezzi/stock: ricontrollare il **31 ottobre 2026**
 ## 4. Errori frequenti
 
 - Solo prezzo del giorno, senza recensioni recenti.
-- Sottovalutare il **tempo adulto** per installazione e Bluetooth.
+- Sottovalutare il <strong>tempo adulto</strong> per installazione e Bluetooth.
 - Primo robot troppo complesso.
 
 ## 6. Risoluzione problemi dopo l'acquisto (mBot / mBot2)
 
 | Sintomo | Causa probabile | Cosa fare |
 |---------|-----------------|-----------|
-| Il robot non si muove | Programma non caricato, pile scariche, Bluetooth perso | Controllare LED, ricaricare/sostituire pile, **Connetti** in mBlock |
+| Il robot non si muove | Programma non caricato, pile scariche, Bluetooth perso | Controllare LED, ricaricare/sostituire pile, <strong>Connetti</strong> in mBlock |
 | mBlock non vede il robot | Driver mancante, modalità USB/Bluetooth errata | [Installare mBlock](/it/installare-mblock-5-windows/), prima USB, poi [Bluetooth](/it/mblock-bluetooth-problemi/) |
 | Il robot va all'indietro | Cavi motore invertiti | Ricontrollare il montaggio Makeblock |
 | Botley non segue la linea | Pavimento troppo lucido | Pulire la base, linea nera larga su bianco opaco |
-| ELEGOO non compila | Scheda o porta COM errata in **Arduino IDE** | Selezionare UNO e porta corretta |
+| ELEGOO non compila | Scheda o porta COM errata in <strong>Arduino IDE</strong> | Selezionare UNO e porta corretta |
 
 Approfondimento: [mBot vs mBot2](/it/mbot-vs-mbot2/).
 
@@ -206,11 +206,11 @@ Approfondimento: [mBot vs mBot2](/it/mbot-vs-mbot2/).
   </div>
   <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
     <h3 style="margin:0 0 0.35rem;font-size:1.1rem;">ELEGOO V4.0 — 13+</h3>
-    <a href="/go/az-us-f030be64cd/" rel="sponsored nofollow noopener" style="display:inline-block;background:#ff9900;color:#111;font-weight:700;padding:0.55rem 0.9rem;border-radius:8px;text-decoration:none;font-size:0.9rem;">Amazon.com</a>
+    <a href="/go/az-it-85761b67ea/" rel="sponsored nofollow noopener" style="display:inline-block;background:#ff9900;color:#111;font-weight:700;padding:0.55rem 0.9rem;border-radius:8px;text-decoration:none;font-size:0.9rem;">Amazon.it</a>
   </div>
 </div>
 
-**In sintesi:** il robot migliore è quello **usato**, con software chiaro e budget onesto.
+<strong>In sintesi:</strong> il robot migliore è quello <strong>usato</strong>, con software chiaro e budget onesto.
 
 ## FAQ
 
@@ -218,7 +218,7 @@ Approfondimento: [mBot vs mBot2](/it/mbot-vs-mbot2/).
 Apri la guida dell'età: [5](/it/robot-programmabile-5-anni/) … [12](/it/robot-programmabile-12-anni/) anni.
 
 ### Serve Python subito?
-No — spesso utile **10–12** anni.
+No — spesso utile <strong>10–12</strong> anni.
 
 ### mBot o mBot2?
 [mBot vs mBot2](/it/mbot-vs-mbot2/).
@@ -233,13 +233,14 @@ Guide [5](/it/robot-programmabile-5-anni/) … [12](/it/robot-programmabile-12-a
 
 *Emmanuel Sauvage*
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Conclusione</h2>
-<p>Il robot usato batte la scatola più cara: klare Software, ehrliches Budget, Passung zum Alter — Preise am Kauftag auf <a href="/go/az-it-9c79b7f2c0/">Amazon.it</a> prüfen.</p>
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Il robot usato batte la scatola più cara: software chiaro, budget onesto e fascia d’età realistica — verificate i prezzi il giorno dell’ordine su <a href="/go/az-it-9c79b7f2c0/">Amazon.it</a>.</p>
+<p><strong>Consiglio pratico:</strong> Ordinate pile o ricaricabili prima del regalo: un robot fermo il primo giorno finisce in un cassetto.</p>
 </section>
 
 <section class="gt-faq">
 <h2 id="gt-faq-title">FAQ</h2>
-<details class="gt-fold gt-fold--faq"><summary>Roboter nach Alter?</summary><p>Botley 5–7, mBot 8–12, mBot2 10–14, ELEGOO 12+.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Python sofort?</summary><p>Nein — meist 10–12 Jahre.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>mBot oder mBot2?</summary><p>mBot budget &amp; Blöcke; mBot2 Python und CyberPi.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Robot per età?</summary><p>Botley 5–7, mBot 8–12, mBot2 10–14, ELEGOO 12+.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Serve Python subito?</summary><p>No — spesso tra 10 e 12 anni.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>mBot o mBot2?</summary><p>mBot per budget e blocchi; mBot2 per Python e CyberPi.</p></details>
 </section>

@@ -6,17 +6,16 @@ updated: "2. November 2026"
 heroImage: "/images/products/sonoff-snzb-02d.webp"
 ---
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Standard: SNZB-02D mit LCD.</p></div></article></div></section>
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/de/smart-home/">Smart Home</a> · Zigbee-Temperatursensor</nav>
-
-> **Kurzantwort
+<nav class="breadcrumb" aria-label="Brotkrümel"><a href="/de/smart-home/">Smart Home</a> · Zigbee-Temperatursensor</nav>
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
 <p>Zigbee Temperatur: SONOFF SNZB-02D als Standard; Aqara T1 mit Druck; Tuya TS0201 günstig ohne Display.</p>
 </div><div class="ans-i"><img src="/images/products/sonoff-snzb-02d.webp" alt="illustration" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
-</section> (November 2026)** — Für die meisten Wohnungen: **SONOFF SNZB-02D** (LCD, ±0,2 °C laut Hersteller, CR2450 ~2 Jahre). Luftdruck oder E-Ink? **Aqara T1**. Mindestbudget ohne Display: **Tuya TS0201**.
+</section>
+
+**Kurzantwort (November 2026):** Für die meisten Wohnungen **SONOFF SNZB-02D** (LCD, ±0,2 °C laut Hersteller, CR2450 ~2 Jahre). Luftdruck oder E-Ink: **Aqara T1**. Mindestbudget ohne Display: **Tuya TS0201**.
 
 Diese Seite gehört zum [Smart-Home-Hub](/de/smart-home/). **Zigbee** = Funk-Mesh 2,4 GHz mit geringem Stromverbrauch; **Home Assistant (HA)** = lokale Automatisierung; **ZHA** = Zigbee-Integration in HA.
 
@@ -144,4 +143,9 @@ Weitere Sensoren: [PIR-Beleuchtung](/de/smart-home/raspberry-pi-bewegungsmelder-
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)
 
-<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">How many sensors?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>4–5 heated rooms.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee or ESP32?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Zigbee batteries; ESP32 USB DIY.</p></div></details></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>SNZB-02D</strong> deckt Anzeige, Genauigkeit und ZHA ab — vor dem Bulk-Kauf Stick-Kanal und mindestens eine netzbetriebene Steckdose als Repeater einplanen.</p></div></article></div></section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Wie viele Sensoren?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Grob ein Stück pro beheiztem Raum — Flur und WC meist ohne.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee oder ESP32?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Zigbee: Knopfzelle und Mesh. ESP32: günstiger DIY mit USB und Kabel — siehe <a href="/de/smart-home/esp32-esphome-temperatursensor/">ESPHome-Sensor</a>.</p></div></details>
+</div></section>

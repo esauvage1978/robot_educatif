@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "Create an mBlock 5 account"
 description: "Set the language, then create an mBlock account: profile menu, email, age, password and the confirmation email. The screenshots show the French interface."
-updated: "12 November 2026"
+updated: "19 December 2026"
 heroImage: "/images/blog/sinscrire-mblock-compte/02-menu-compte.png"
 faqSchema:
   - question: "Do I need an mBlock account for the mBot?"
@@ -24,15 +24,13 @@ faqSchema:
 <figure class="gt-answer__media"><img src="/images/blog/sinscrire-mblock-compte/03-formulaire-email.png" alt="mBlock 5 email step in the account form" width="960" height="540" loading="lazy" decoding="async" /></figure>
 </section>
 <section class="gt-points">
-<h2 id="zu-pruefen">Things to check</h2>
+<h2 id="points">Things to check</h2>
 <ul>
-<li>Set language before screenshots</li>
-<li>Inbox for confirmation mail</li>
-<li>Account optional for local use</li>
+<li><strong>Language first:</strong> globe icon in the top bar — restart mBlock if labels stay in English.</li>
+<li><strong>Confirmation email:</strong> cloud sync and some community features stay limited until you click Makeblock’s link (check spam).</li>
+<li><strong>Local work:</strong> USB/Bluetooth upload and saving <code>.mblock</code> files on disk work without signing in.</li>
 </ul>
 </section>
-
-<p><em>Updated 12 November 2026.</em></p>
 
 Install [mBlock 5 on Windows](/en/install-mblock-5-windows/) first, then look at the [interface](/en/first-steps-mblock-5/). The pictures on this page are the French screens of mBlock 5. The labels you see follow the language you chose in the app.
 

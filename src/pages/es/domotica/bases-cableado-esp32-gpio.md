@@ -115,19 +115,13 @@ Estos dos extractos no se han ejecutado en una placa para este artículo; siguen
 
 **Material:** placa de referencia — <a href="/go/az-es-1bf9950098/" rel="sponsored nofollow noopener">ESP32-C6-DevKitC-1 en Amazon.es</a> (precio del día).
 
-Para seguir: [flashear una placa](/es/domotica/flashear-esp32-esphome/) y [actualizar sin cable](/es/domotica/actualizaciones-ota-esphome/). Documentación oficial: [ESP32-C6-DevKitC-1, Espressif](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/user_guide.html).
+En alimentación por **USB de portátil**, un consumo repentino (relé, varios LED) puede hacer caer el 3,3 V: si el montaje es definitivo, fuente 5 V con regulador en la placa o alimentación dedicada y **cables cortos** a GND.
 
-## Preguntas frecuentes
-
-### ¿GPIO8 y GPIO9 están libres?
-
-GPIO8 controla el LED RGB de la placa; GPIO9 es el botón BOOT — evítalos en un cableado permanente.
-
-### ¿Necesito resistencia pull-up externa?
-
-En cables cortos basta el pull-up interno de ESPHome; en cables de varios metros añade 10 kΩ hacia 3,3 V.
+Para seguir: [flashear una placa](/es/domotica/flashear-esp32-esphome/) y [actualizar sin cable](/es/domotica/actualizaciones-ota-esphome/). Documentación: [ESP32-C6-DevKitC-1 (Espressif)](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/user_guide.html).
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Prueba en breadboard, una GPIO cada vez, antes de cerrar la caja — evita quemar broches de configuración. Placa: <a href="/go/az-es-1bf9950098/" rel="sponsored nofollow noopener">ESP32-C6 DevKitC en Amazon.es</a>.</p></div></article></div></section>
-<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿5 V en GPIO?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — solo 3,3 V o adaptación de nivel.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Pines a evitar?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>GPIO4–5, 8–9, 15, 12–13, 16–17 en DevKitC-1.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Entrada flotante?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>INPUT_PULLUP y filtros de rebote en ESPHome.</p></div></details></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿5 V en GPIO?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — solo 3,3 V o adaptación de nivel.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿GPIO8 y GPIO9?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>GPIO8 es el LED RGB de la placa; GPIO9 es BOOT — evítelos en cableado fijo.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Pull-up externa?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Cables cortos: pull-up interno en ESPHome; varios metros: 10 kΩ a 3,3 V.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Pines a evitar?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>GPIO4–5, 8–9, 15, 12–13, 16–17 en DevKitC-1.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Entrada flotante?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>INPUT_PULLUP y filtros de rebote en ESPHome.</p></div></details></div></section>
 
 <small>Actualizado el 17 de noviembre de 2026. Comprueba los números de pin de tu placa antes de cualquier cableado.</small>

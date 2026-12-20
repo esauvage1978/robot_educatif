@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "Which educational robot to choose in 2026?"
-description: "2026 buying guide: robot families, age×budget table, blocks or Python. UK/US prices, troubleshooting and FAQs (October 2026)."
+title: "Best educational robot for kids in 2026 — compare by age & budget"
+description: "2026 buying guide: mBot, mBot2, LEGO and Arduino compared by age and budget. Blocks or Python, real Amazon prices, FAQs and setup tips."
 heroImage: "/images/models/makeblock-mbot2.webp"
 updated: "31 October 2026"
 schemaUpdated: "2026-10-31"
@@ -44,9 +44,7 @@ faqSchema:
 </div>
 </section>
 
-Choosing an **educational robot in 2026** is not about “the best brand on paper”, but about **aligning three realities**: the child’s **real age** (motivation included), the **time** you can spend on setup and updates, and a **total budget** including accessories and batteries. **Scratch** here means a **block-based coding language** (you snap instructions together instead of typing syntax) — the usual entry path between about 7 and 12 on this site. **Python** is a **text programming language**: you type code on a keyboard; it usually needs **fluent reading** and some **typing**, and fits best from about **10–11** with support, or earlier if blocks are already easy.
-
-This guide is deliberately **structured by product families**: you identify your profile, then refine with our detailed articles and **Amazon searches** to compare prices and availability today.
+Pick a **2026 educational robot** by **age**, **blocks vs Python**, and **total budget** (batteries and spare cables included). **Scratch-style blocks** suit most kids **7–12**; **Python** needs comfortable reading and typing — plan **from ~10–11** with an adult for the first syntax errors. Match your profile below, then confirm **today’s Amazon.com SKU and price** before checkout.
 
 > **Price guidance** — Ranges are indicative only. On **Amazon.com**, check **today’s price** (often roughly **$80–110** for a classic mBot pack, **$140–190** for mBot2). Use the **Amazon.com** links below and verify the box contents before paying.
 
@@ -61,15 +59,9 @@ This guide is deliberately **structured by product families**: you identify your
 
 ![Makeblock mBot — chassis and mCore board](/images/models/makeblock-mbot-mcore.webp)
 
-*Makeblock mBot product photo (editorial comparison). Credit: Emmanuel Sauvage, Robot Éducatif — October 2026.*
-
 ![Makeblock mBot2 — complete robot](/images/models/makeblock-mbot2.webp)
 
-*Makeblock mBot2 product photo (editorial comparison). Credit: Emmanuel Sauvage, Robot Éducatif — October 2026.*
-
 ![LEGO Education SPIKE Essential — hub and bricks](/images/products/lego-spike-essential.webp)
-
-*LEGO SPIKE Essential product photo (editorial comparison). Credit: Emmanuel Sauvage, Robot Éducatif — October 2026.*
 
 ## 1. Four family profiles (start here)
 
@@ -196,7 +188,7 @@ Apply section 1 + the decision table: an **8-year-old** with a parent available 
 - General guidance (without artificial ranking): [best programmable robot 2026](/en/best-programmable-robot-for-kids/)
 - Guides by age: [age 5](/en/best-robot-for-a-5-year-old/), [age 8](/en/best-robot-for-an-8-year-old/), [age 10](/en/best-robot-for-a-10-year-old/), [age 12](/en/best-robot-for-a-12-year-old/)
 - Focused review: [is the mBot worth buying?](/en/mbot-review-worth-buying/)
-- Budget deep-dives: [$200–500](/en/educational-robot-200-500-guide/), [$550–$1100](/quel-robot-educatif-entre-500-et-1000-euros-guide-2026/) (detailed guide in French only), [over $1100](/quel-robot-educatif-plus-de-1000-euros-guide-expert-2026/) (French), [around $200](/quel-robot-educatif-autour-de-200-euros-guide-2026/) (French)
+- Budget deep-dives: [$200–500](/en/educational-robot-200-500-guide/), [$550–$1100](/en/educational-robot-500-1000/), [over $1100](/en/educational-robot-over-1000/), [around $200](/en/educational-robot-around-200/)
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
@@ -244,8 +236,3 @@ Install **mBlock 5** ([Windows guide](/en/install-mblock-5-windows/)) or the **S
 
 *Amazon partner — commission possible on qualifying purchases, at no extra cost to you.*
 
----
-
-**In short**: in **2026**, the right robot is the one that **gets plugged in often**. Start with the **family profile** (section 1), cross-check with the **decision table**, then use the site’s comparisons and Amazon.com / Amazon.com links to **validate price, packs and reviews** at the exact moment you buy.
-
-*Emmanuel Sauvage*

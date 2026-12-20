@@ -55,8 +55,6 @@ faqSchema:
 </article></div></div>
 </section>
 
-> **Réponse directe (décembre 2026)** — Découpez **loop()** en **fonctions** avec **paramètres**, appliquez **DRY** sur les seuils, et limitez les **globales** : c’est la base d’un sketch robot qui reste compréhensible après la [leçon timing](/c-arduino-boucles-timing/).
-
 ![Montage mBot / Arduino pour exercices de fonctions](/images/products/mbot.webp)
 
 <div class="tableau empile">

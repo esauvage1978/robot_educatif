@@ -3,7 +3,7 @@ layout: ../../../layouts/DomotiqueHub.astro
 title: "Getting started in home automation: beginner guides hub"
 description: "Start smart home the right way: hub choice, Zigbee vs Wi-Fi, Home Assistant vs Homey, and renter-friendly gear. Step-by-step guides with photos — updated November 2026."
 pubDate: 2026-10-23
-updatedDate: 2026-11-18T12:00:00+01:00
+updatedDate: 2026-12-19T12:00:00+00:00
 category: debuter
 lang: "en"
 frSlug: "rub:debuter"
@@ -17,12 +17,12 @@ faqSchema:
     answer: "Yes: battery sensors, smart plugs, wireless switches and radiator heads that clip on without wall work."
 ---
 
-<p><em>Last updated 18 November 2026.</em></p>
+<p><em>Last updated 19 December 2026.</em></p>
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">The answer in 30 seconds</h2>
-<p>Start smart home with <strong>Home Assistant</strong> (Green or Pi 5), a <strong>Zigbee dongle</strong>, then sensors and plugs — all local. This hub indexes four guides for protocol, system choice and renter-friendly kit.</p>
+<p>Start with <strong>Home Assistant Green</strong> (<a href="/go/az-us-7004ee669b/" rel="sponsored nofollow">Amazon.com</a>) or a <strong>Pi 5</strong>, a <strong>Zigbee dongle</strong> (<a href="/go/az-us-bc91ba396f/" rel="sponsored nofollow">SONOFF ZBDongle-E</a>), then battery sensors — automations stay local. This hub lists protocol, hub and renter guides in order.</p>
 </div><div class="ans-i"><img src="/images/models/home-assistant-green.webp" alt="Home Assistant Green hub" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 

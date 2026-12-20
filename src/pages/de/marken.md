@@ -17,12 +17,6 @@ faqSchema:
 <p>Wählen Sie eine <strong>Markenseite</strong>, sobald Alter und Budget klar sind. Jede verlinkt Stärken, Grenzen, Garantie und datierte Amazon-<code>/go/</code>-Links.</p>
 </div><div class="ans-i"><img src="/images/blog-thumbnails/domotique-hub.png" alt="Markenübersicht Lernroboter und Smart Home" width="1200" height="800" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
-<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
-<details class="gt-fold gt-fold--faq"><summary>Erster Roboter?</summary><p>Matatalab 3–5; Makeblock mBot ab ~8 mit Erwachsenenhilfe.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Smart-Home-Marken?</summary><p>SONOFF und Raspberry Pi — Home Assistant.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Eine Marke für alle Klassen?</summary><p>Selten — nach Alter mischen.</p></details>
-</section>
-
 <p>Makeblock, LEGO Education, ELEGOO, Raspberry Pi … Diese Marken begegnen Ihnen in unseren Ratgebern am häufigsten. Zu jeder finden Sie unsere Artikel, ihre Stärken und Grenzen, Garantie und Kundendienst sowie unser Fazit. Wenn wir ein Produkt selbst in der Hand hatten, sagen wir es dazu.</p>
 <ul>
 <li><a href="/de/marke-makeblock/">Makeblock</a>: mBot und mBot2: die Marke, die wir am häufigsten behandeln.</li>
@@ -35,5 +29,14 @@ faqSchema:
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p>Öffnen Sie die <strong>Markenseite</strong>, die zum Alter passt — für 3–5 Jahre <a href="/de/marke-matatalab/">Matatalab</a>, ab ~8 Jahren <a href="/de/marke-makeblock/">Makeblock</a>. Preise immer auf Amazon mit Datum prüfen.</p>
+<p>Öffnen Sie die <strong>Markenseite</strong>, die zum Alter passt — für 3–5 Jahre <a href="/de/marke-matatalab/">Matatalab</a>, ab ~8 Jahren <a href="/de/marke-makeblock/">Makeblock</a>, ab ~12 mit Lötkolben-Interesse <a href="/de/marke-elegoo/">ELEGOO</a>. Smart-Home-Projekte: <a href="/de/marke-sonoff/">SONOFF</a> oder <a href="/de/marke-raspberry-pi/">Raspberry Pi</a> — nicht mit dem Grundschul-Roboter verwechseln.</p>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Welche Marke für den ersten Roboter?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Matatalab Tale-Bot Pro ab 3–5 Jahren; Makeblock mBot ab etwa 8 Jahren mit Erwachsenen beim Aufbau und Treiber-Check.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Smart Home oder Lernroboter?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>SONOFF und Raspberry Pi für Home Assistant; Makeblock/Matatalab für Programmierkits — getrennte Budgets und Ziele.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Eine Marke für die ganze Schule?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Selten sinnvoll: Kita braucht bildschirmfrei, Sekundarstufe Python — mischen Sie nach Jahrgang.</p></div></details>
+</div>
 </section>

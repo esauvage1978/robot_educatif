@@ -15,6 +15,8 @@ faqSchema:
     answer: "Solo se il bambino usa già Scratch con sicurezza e passerà a Python entro uno o due anni; altrimenti l'mBot copre gli stessi primi due anni a prezzo minore."
 ---
 
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
+
 Alcuni link sono di affiliazione Amazon.it (link `/go/`). Se acquistate tramite questi link, possiamo ricevere una commissione senza costi aggiuntivi per voi. I prezzi sotto provengono da un relevé datato — controllate sempre prezzo del giorno, nome del kit e spedizione sul negozio.
 
 <section class="gt-answer">
@@ -36,7 +38,7 @@ Alcuni link sono di affiliazione Amazon.it (link `/go/`). Se acquistate tramite 
 </ul>
 </section>
 
-**A 10 anni comprate un robot che inizia a blocchi e può passare a Python, se volete un solo acquisto che duri.** Spesso è la quinta elementare. Prima della prima sessione prevedete circa un'ora per installare mBlock 5 e provare il collegamento. Il bambino non deve incontrare un errore di driver come prima esperienza.
+<strong>A 10 anni comprate un robot che inizia a blocchi e può passare a Python, se volete un solo acquisto che duri.</strong> Spesso è la quinta elementare. Prima della prima sessione prevedete circa un'ora per installare mBlock 5 e provare il collegamento. Il bambino non deve incontrare un errore di driver come prima esperienza.
 
 Sensori e autonomia qui sotto vengono dalle schede Makeblock ed ELEGOO, controllate il 21 ottobre 2026 per il nostro confronto. Se un'inserzione dice altro, vale la pagina del produttore.
 
@@ -100,11 +102,11 @@ Il bambino sa dire quale blocco è sbagliato e tiene un progetto su più sedute.
 <div class="product-cta-group"><a class="cta amazon" href="/go/az-it-85761b67ea/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.it</a></div>
 </article>
 
-**mBot2** se il budget permette un robot per i prossimi anni. Scheda: [mBot2](https://www.makeblock.com/pages/mbot2-coding-robot). [mBot vs mBot2](/it/mbot-vs-mbot2/).
+<strong>mBot2</strong> se il budget permette un robot per i prossimi anni. Scheda: [mBot2](https://www.makeblock.com/pages/mbot2-coding-robot). [mBot vs mBot2](/it/mbot-vs-mbot2/).
 
-**mBot** per restare sui blocchi con budget più stretto. [mBot](https://www.makeblock.com/products/buy-mbot).
+<strong>mBot</strong> per restare sui blocchi con budget più stretto. [mBot](https://www.makeblock.com/products/buy-mbot).
 
-**ELEGOO**: [guida kit Arduino](/it/kit-robot-arduino-per-bambini/).
+<strong>ELEGOO</strong>: [guida kit Arduino](/it/kit-robot-arduino-per-bambini/).
 
 Codey Rocky funziona ancora a 10 anni senza montaggio: [guida 8 anni](/it/robot-programmabile-8-anni/).
 
@@ -119,6 +121,7 @@ A [12 anni](/it/robot-programmabile-12-anni/) Raspberry Pi e un montaggio Arduin
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
 <p>Per la maggior parte delle famiglie l'<strong>mBot2</strong> regge fino alla prima media. L'<strong>mBot</strong> basta se Python può aspettare due anni. <strong>ELEGOO</strong> solo se cablerete insieme con calma.</p>
+<p><strong>Consiglio pratico:</strong> Ordinate pile o ricaricabili prima del regalo: un robot fermo il primo giorno finisce in un cassetto.</p>
 </section>
 
 <section class="gt-faq">

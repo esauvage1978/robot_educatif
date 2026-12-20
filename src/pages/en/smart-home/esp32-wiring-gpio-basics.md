@@ -2,7 +2,7 @@
 layout: ../../../layouts/EnPost.astro
 title: "ESP32 wiring: GPIO, 3.3 V and pull-ups"
 description: "Wire an ESP32-C6 safely for smart home: 3.3 V GPIO, boot pins to avoid, pull-ups, LED resistor, common ground and ESPHome test on DevKitC-1."
-updated: "30 October 2026"
+updated: "19 December 2026"
 heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
 faqSchema:
   - question: "Can I connect 5 V directly to an ESP32-C6 GPIO?"
@@ -12,9 +12,7 @@ faqSchema:
   - question: "Which resistor for a test LED?"
     answer: "About 330 Ω between the GPIO and the LED anode; cathode to GND."
 ---
-Wiring an ESP32, a small electronic board with Wi-Fi, means following a few simple rules, but ignoring just one is enough to burn out a pin or get unstable readings. This tutorial gathers the basics used by the [site’s ESP32 projects](/en/smart-home/esp32-smart-home-project-ideas/), with the ESP32-C6-DevKitC-1 as the reference board. You will learn what GPIOs are, the metal pins lined up along the edge of the board, how to pick the right one, and how to connect a button and an LED safely.
-
-**Expected result:** knowing how to pick a pin, wire a button and an LED safely, and test the build with ESPHome. **Time:** 30 minutes. **Difficulty:** beginner.
+ESP32 GPIOs are **3.3 V logic** — 5 V on a pin can kill the chip. This page collects the rules our [ESP32 smart-home projects](/en/smart-home/esp32-smart-home-project-ideas/) use on the **C6-DevKitC-1**: boot-safe pins, **INPUT_PULLUP** buttons, **~330 Ω** LED resistors, shared ground. Plan **~30 minutes** to wire and verify one input and one output in ESPHome.
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">

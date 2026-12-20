@@ -2,7 +2,7 @@
 title: "Arduino C — types, variables et constantes (20 exercices) (tutoriel)"
 description: "Types et variables en Arduino C : int, float, bool, const et portée — leçon 2 pour structurer un sketch mBot ou capteur sans erreurs."
 pubDate: 2026-04-02
-updatedDate: 2026-11-04
+updatedDate: "2026-12-19"
 series: "Arduino C"
 seriesOrder: 2
 tags: ["C", "Arduino", "Robotique", "Programmation"]
@@ -30,7 +30,7 @@ faqSchema:
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p>Déclarez <strong>int</strong>, <strong>float</strong> et <strong>bool</strong> avant <code>setup()</code> ; utilisez <code>const</code> pour les broches et noms explicites.</p>
+<p>Déclarez <strong>int</strong>, <strong>float</strong>, <strong>bool</strong> et <code>char[]</code> avant usage ; <code>const</code> pour les broches ; <code>unsigned long</code> pour <code>millis()</code>. Noms sensibles à la casse — un <code>;</code> manquant bloque toute la compilation.</p>
 </div><div class="ans-i"><img src="/images/illustrations/c-arduino-types-variables.webp" alt="Arduino C variables" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
@@ -42,8 +42,6 @@ faqSchema:
 <li>Éviter les noms d’une seule lettre hors boucles</li>
 </ul>
 </section>
-
-> **Réponse directe (novembre 2026)** — Sur Arduino, déclarez le **type** (`int`, `float`, `bool`, `char[]`) avant usage ; `const` pour les broches ; `unsigned long` pour **`millis()`** (millisecondes depuis le démarrage). Les noms sont sensibles à la casse ; un `;` manquant bloque toute la compilation.
 
 Cette leçon est la **partie 2** du [parcours Arduino C](/programmation/arduino-c/) (robotique et capteurs). Après [la leçon 1 — structure du sketch et Serial](/c-arduino-environnement-structure-sketch/), vous manipulez les **variables** qui stockent vitesses, distances et états.
 

@@ -45,7 +45,7 @@ Algunos enlaces son de afiliado. Podemos percibir comisión sin coste extra para
 <div><h3 class="pname">mBot2</h3></div>
 <div class="cmp-body">
 <a href="/go/az-es-995228ebcb/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot2.webp" alt="mBot2" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Scratch a Python</li><li>Wi-Fi y CyberPi</li></ul><p><strong>−</strong></p><ul><li>Más caro que el mBot clásico</li></ul><p><strong>Principal defecto:</strong> No merece la pena esperar un mBot3 no anunciado.</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Scratch a Python</li><li>Wi-Fi y CyberPi</li></ul><p><strong>−</strong></p><ul><li>Más caro que el mBot clásico</li></ul><p><strong>Principal inconveniente: </strong> No merece la pena esperar un mBot3 no anunciado.</p></div>
 </div>
 <div class="cmp-foot"><span class="price"><b>~205 €</b></span><span class="when">Relevé 19/12/2026</span><a class="cta v" href="/go/az-es-995228ebcb/" rel="sponsored nofollow noopener" target="_blank">Amazon.es</a></div>
 </article></div></div>
@@ -83,7 +83,7 @@ Algunos enlaces son de afiliado. Podemos percibir comisión sin coste extra para
 </tr><tr>
 <td data-label="Producto"><span class="td-val"><strong>Raspberry Pi 5 (4 GB)</strong></span></td>
 <td data-label="Precio orientativo (oct. 2026)"><span class="td-val" data-amazon-price="1">141,17 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="/go/az-es-f050c6af88/" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Ver precio →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-es-18bd34bb34/" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Ver precio →</a></span></td>
 </tr>
 </tbody>
 </table></div>
@@ -140,6 +140,8 @@ Algunos enlaces son de afiliado. Podemos percibir comisión sin coste extra para
 
 [Guía](/es/mejor-robot-programable-para-ninos/).
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <p>Usa esta página para <em>cuándo</em> comprar, no para elegir el primer unboxing. Familias con fecha de regalo: pide pronto; centros que esperan Thymio 3 o Blueprint: presupuesta otoño 2026 y mantén <strong>mBot2</strong> como estándar interino.</p>

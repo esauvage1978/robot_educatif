@@ -2,18 +2,37 @@
 title: "Zigbee2MQTT or ZHA: which one to choose for Home Assistant?"
 description: "ZHA or Zigbee2MQTT to control your Zigbee devices in Home Assistant: differences, step-by-step installation, compatible dongles and traps to avoid."
 pubDate: 2026-10-20T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "home-assistant"
 products: ["sonoff-zbdongle-e"]
 priority: 7
 lang: "en"
 frSlug: "home-assistant-zigbee2mqtt-ou-zha"
+faqSchema:
+  - question: "Is this aimed at local Home Assistant?"
+    answer: "Yes for our steps; Homey and Jeedom depend on protocol and apps."
+  - question: "Do I need a cloud subscription?"
+    answer: "Not for the local core described here."
+  - question: "Typical budget?"
+    answer: "Often €80–200 for a documented hub plus sensor or plug."
 ---
+
+
+> **Direct answer (December 2026)** — On **Home Assistant**, **ZHA** is simpler; **Zigbee2MQTT** exposes MQTT topics and wider Tuya support. Hardware: one USB coordinator (**Zigbee 3.0**). **Homey** has its own stack; **Jeedom** via plugins. Budget dongle ~€35–45. **Verdict**: ZHA to start, Z2M if you need diagnostics.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans rxm-noimg"><div class="ans-t">
+<h2 id="cat-answer-title">Direct answer</h2>
+<p>On <strong>Home Assistant</strong>, <strong>ZHA</strong> is simpler; <strong>Zigbee2MQTT</strong> exposes MQTT topics and wider Tuya support. Hardware: one USB coordinator (<strong>Zigbee 3.0</strong>). <strong>Homey</strong> has its own stack; <strong>Jeedom</strong> via plugins. Budget dongle ~€35–45. <strong>Verdict</strong>: ZHA to start, Z2M if you need diagnostics.</p>
+</div></div></div>
+</section>
+
 
 import ProductBox from '../../../components/ProductBox.astro';
 
-You have connected an **Zigbee Dongle** on your Raspberry Pi or your Home Assistant Green, and Home Assistant offers you two paths: **ZHA** or **Zigbee2MQTT**. Both do the same thing on the bottom (talk to your sensors, plugs and Zigbee bulbs), but not in the same way. This guide explains the differences based on the official documentation of the two projects, and then gives the procedure to install one or the other.
+One USB **Zigbee 3.0 coordinator** → either **ZHA** (native HA integration) or **Zigbee2MQTT** (add-on → **Mosquitto** → MQTT discovery). Same mesh, **one stack at a time** on the stick.
 
-*Method: This comparison is based on the [ZHA integration documentation](https://www.home-assistant.io/integrations/zha/) and [Zigbee2MQTT documentation](https://www.zigbee2mqtt.io/guide/getting-started/), consulted in October 2026. We did not measure performance on a test bench, so you will not find any invented speed or range figures here.*
+Sources: [ZHA](https://www.home-assistant.io/integrations/zha/), [Zigbee2MQTT getting started](https://www.zigbee2mqtt.io/guide/getting-started/) (October 2026). No invented range figures.
 
 ## The short answer
 
@@ -23,11 +42,11 @@ You have connected an **Zigbee Dongle** on your Raspberry Pi or your Home Assist
 
 ## How it works, in two sentences
 
-A Zigbee network needs a **coordinator**: this is your USB dongle (SONOFF ZBdongle-E, Home Assistant Connect ZBT-2...). The software that drives this coordinator is either **ZHA**, directly in Home Assistant, or **Zigbee2**MQTT****, a separate program that translates Zigbee messages into MQTT messages (a very lightweight messaging protocol) that Home Assistant then reads.
+The **coordinator** firmware runs **ZHA** or **Zigbee2MQTT**, not both. Zigbee2MQTT publishes JSON topics Home Assistant subscribes to via MQTT.
 
 ```
-ZHA :          capteur Zigbee → clé USB → Home Assistant (intégration ZHA)
-Zigbee2MQTT :  capteur Zigbee → clé USB → Zigbee2MQTT → serveur MQTT (Mosquitto) → Home Assistant
+ZHA:           Zigbee device → USB coordinator → Home Assistant (ZHA integration)
+Zigbee2MQTT:   Zigbee device → USB coordinator → Zigbee2MQTT → Mosquitto → Home Assistant (MQTT)
 ```
 
 ## Comparative table
@@ -167,30 +186,14 @@ On a containerized Home Assistant installation running Debian or Ubuntu, the `mo
 
 ## FAQ
 
-**Can ZHA and Zigbee2MQTT be used at the same time?**
-Not on the same key. It would take two keys, so two separate Zigbee networks, which complicates the installation without real interest for a house.
+**ZHA and Zigbee2MQTT together?** Only with **two coordinators** and two meshes — rarely worth it.
 
-**Is Zigbee2MQTT more "pro" than ZHA?**
-It is more detailed and open, but not necessarily better for you. ZHA is the integration put forward by Home Assistant and is very suitable for a family home.
+**MQTT for ZHA?** No. Zigbee2MQTT requires **Mosquitto** (or another broker).
 
-**Do I need an MQTT server for ZHA?**
-No, only Zigbee2MQTT needs it.
+**ConBee II?** ZHA (`deconz`) and Z2M (`deconz` adapter); Silicon Labs / TI sticks are the current default.
 
-**My key is an old Conbee II: does it work?**
-It is supported by ZHA (CONZ protocol) and Zigbee2MQTT (`deconz` driver), but Zigbee2MQTT recommends Texas Instruments and Silicon Labs as a priority.
+**Pi 3 for Z2M?** Project docs recommend **Pi 4+**; see [Green vs Pi 5](/en/smart-home/home-assistant-green-vs-raspberry-pi-5/).
 
-**Is a Raspberry Pi 3 enough?**
-For Zigbee2MQTT, developers advise at least a Raspberry Pi 4. To choose the hardware of Home Assistant, see our comparison [Home Assistant Green or Raspberry Pi 5](/en/smart-home/home-assistant-green-vs-raspberry-pi-5/).
+**Next:** [Install HA on Pi 5](/en/smart-home/install-home-assistant-raspberry-pi-5/), [best Zigbee dongle](/en/smart-home/best-zigbee-dongle-home-assistant/), [first temperature sensor](/en/smart-home/zigbee-temperature-sensor/), [Zigbee smart plugs](/en/smart-home/smart-plugs-uk-us/) (mesh routers).
 
-## To go further
-
-- [Install Home Assistant on Raspberry Pi 5](/en/smart-home/install-home-assistant-raspberry-pi-5/)
-- [What Zigbee dongle for Home Assistant?](/en/smart-home/best-zigbee-dongle-home-assistant/)
-- [Zigbee temperature sensor](/en/smart-home/zigbee-temperature-sensor/): the first device to pair
-- [Connected plug Zigbee](/en/smart-home/smart-plugs-uk-us/): measuring consumption and strengthening the mesh
-- [PIR presence detector on Raspberry Pi](/en/smart-home/raspberry-pi-pir-motion-sensor-lighting/), a tutorial that already publishes its data in MQTT
-- [Welcome to the smart home section](/en/smart-home/)
-
----
-
-*Affiliation: Amazon links on this page contain our identifier (manuso06-21); a purchase can earn us a commission, at no extra cost to you. Comparison written from official documentation, without physical testing.*
+Amazon links may use affiliate tags. Comparison from official docs, not a lab benchmark.

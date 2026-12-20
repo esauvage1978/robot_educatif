@@ -51,6 +51,7 @@ faqSchema:
 </section>
 
 <p>Matatalab (boutique officielle aujourd’hui sous le nom MatataStudio) fabrique des robots de codage sans écran pour les plus jeunes. Nous avons testé chez nous son <strong>Tale-Bot Pro</strong> pendant plusieurs jours avec notre fils de 4 ans.</p>
+<p>Pour le contexte marque (gamme, Pro Set, garantie), voir aussi <a href="/matatalab-une-entreprise-innovante/">Matatalab, une entreprise innovante</a>. Vers 6–7 ans, <a href="/robot-educatif-codey-rocky-makeblock/">Codey Rocky</a> ouvre les blocs sur tablette ; vers 8–10 ans, le passage naturel vers un <a href="/mbot-mon-premier-robot-educatif/">mBot</a> et <a href="/marque-makeblock/">mBlock</a> reprend la même logique « une consigne, le robot bouge », avec plus de capteurs.</p>
 <h2 id="notre-test">Notre test</h2>
 <ul>
 <li><a href="/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab/">Déballage et premiers pas du Tale-Bot Pro</a> : test réel à la maison (mode histoire, dénombrement, formes, enregistrement de sons, déguisements).</li>

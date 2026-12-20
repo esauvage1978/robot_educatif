@@ -19,9 +19,9 @@ faqSchema:
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="cat-answer">La respuesta en 30 segundos</h2>
-<p>Para sketches legibles, divide **loop()** en **funciones** con **parámetros**, aplica **DRY** y limita **globales** — después del timing **millis()** en la [lección 4](/c-arduino-boucles-timing/).</p>
+<p>Para sketches legibles, divide <code>loop()</code> en <strong>funciones</strong> con <strong>parámetros</strong>, aplica <strong>DRY</strong> y limita las <strong>globales</strong> — después del timing <code>millis()</code> en la <a href="/c-arduino-boucles-timing/">lección 4</a>.</p>
 </div>
-<figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="mBot für Arduino-Übungen" width="1200" height="800" loading="eager" decoding="async" /></figure>
+<figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="mBot Makeblock para practicar funciones en Arduino" width="1200" height="800" loading="eager" decoding="async" /></figure>
 </section>
 
 <section class="gt-points">
@@ -30,7 +30,7 @@ faqSchema:
 <li><strong>DRY:</strong> Umbrales y mensajes una sola vez.</li>
 <li><strong>Scope:</strong> Variables locales y parámetros.</li>
 <li><strong>Requisitos:</strong> bucles, condiciones y <code>millis()</code> vistos.</li>
-<li><strong>Hardware:</strong> <a href="/go/az-es-3d4cce7de1/">Amazon.es</a> — Relevado el 19/12/2026.</li>
+<li><strong>Hardware:</strong> ejercicios en Serial con UNO; opcional <a href="/go/az-es-3d4cce7de1/">mBot</a> (relevado el 19/12/2026).</li>
 </ul>
 </section>
 
@@ -43,7 +43,7 @@ faqSchema:
 <a href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a>
 <div class="feat"><p><strong>+</strong></p><ul><li>Placa compatible con Arduino</li><li>Sensores para ejercicios de funciones</li></ul><p><strong>−</strong></p><ul><li>Pilas a tener en cuenta</li></ul><p><strong>Principal inconveniente:</strong> Los ejercicios Serial bastan con una UNO.</p></div>
 </div>
-<div class="cmp-foot"><span class="price"><b>89,99 €</b></span><span class="when">Relevado el 19/12/2026</span><a class="cta v" href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener" target="_blank">Amazon</a></div>
+<div class="cmp-foot"><span class="price"><b>89,99 €</b></span><span class="when">Relevado el 19/12/2026</span><a class="cta v" href="/go/az-es-3d4cce7de1/" rel="sponsored nofollow noopener" target="_blank">Ver mBot en Amazon</a></div>
 </article></div></div>
 </section>
 
@@ -68,7 +68,7 @@ Cuando tu programa robótico crece, se vuelve difícil de leer: muchos `if`, rep
 
 Lección **5** del [curso Arduino C](/es/arduino-c/). Anteriores: [estructura del sketch](/en/arduino-c-sketch-structure-serial/), [tipos](/en/arduino-c-types-variables/), [condiciones](/en/arduino-c-conditions-sensors/), [bucles y timing](/c-arduino-boucles-timing/).
 
-Algunos enlaces son de afiliados. Hardware: **mBot** o kit UNO — precio del día en **Amazon.es** (enlaces `/go/` en esta página).
+Algunos enlaces son de afiliados. El hardware no es obligatorio para los ejercicios en Serial; un **mBot** o una **UNO** sirven para llevar el mismo patrón a sensores reales (precio del día en la ficha del producto).
 
 ## 1) DRY (no repetirte)
 
@@ -383,30 +383,6 @@ void loop() {
 </div>
 </details>
 
-## FAQ (guía extendida)
-
-### ¿Para qué sirve una función en Arduino?
-
-Para nombrar un trozo de código reutilizable: leer un sensor, mover un motor o esperar un tiempo, sin copiar las mismas líneas en `loop()`.
-
-### ¿Dónde debo declarar las funciones?
-
-Encima de `setup()` y `loop()`, o declara el prototipo arriba y escribe el cuerpo más abajo. Así el compilador conoce la función antes de la llamada.
-
-### ¿Puedo usar variables globales?
-
-Lo menos posible. Pasa los datos como argumentos y devuelve un resultado: el código se lee mejor y se evitan efectos laterales difíciles de depurar.
-
-### ¿Qué es el principio DRY?
-
-«Don't Repeat Yourself»: si un bloque se copia tres veces, conviértelo en una función. Un único cambio basta para las tres llamadas.
-
-### ¿Cuántos argumentos tiene sentido pasar?
-
-Dos o tres claros suelen bastar. Si la lista crece, agrupa datos en una estructura o divide la función en pasos más cortos.
-
-
-
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <p>Termina los veinte ejercicios en Serial y lleva el mismo patrón a un <strong>mBot</strong> cuando <code>loop()</code> crezca — sigue el <a href="/es/arduino-c/">curso Arduino C</a>.</p>
@@ -416,7 +392,7 @@ Dos o tres claros suelen bastar. Si la lista crece, agrupa datos en una estructu
 <h2 id="gt-faq-title">Preguntas frecuentes</h2>
 <details class="gt-fold gt-fold--faq"><summary>¿Para qué sirve una función?</summary><p>Nombrar código reutilizable sin repetir bloques en <code>loop()</code>.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>¿Muchas variables globales?</summary><p>Evítalas: usa parámetros y valor de retorno.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>¿mBot o UNO?</summary><p>Ambos valen; el mBot prueba timing real. <a href="/go/az-es-3d4cce7de1/">mBot en Amazon.es</a>.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>¿mBot o UNO?</summary><p>Ambos valen; el mBot añade sensores y motores reales. <a href="/go/az-es-3d4cce7de1/">Ver mBot</a>.</p></details>
 </section>
 
 *Emmanuel Sauvage*

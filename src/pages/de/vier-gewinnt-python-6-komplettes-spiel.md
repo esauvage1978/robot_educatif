@@ -57,7 +57,7 @@ Es speichert keine Punkte, färbt die Steine nicht und hindert Sie nicht daran, 
 # -*- coding: utf-8 -*-
 """
 Puissance 4 — Chapitre 6/6 : menu, deux humains ou Humain (X) vs IA aleatoire (O).
-Lancer : python puissance4_chapitre_06.py
+Starten: python puissance4_chapitre_06.py
 """
 
 import random
@@ -230,5 +230,5 @@ if __name__ == "__main__":
 
 [Alle sechs Kapitel](/de/vier-gewinnt-python/). [Kapitel 5 — Unentschieden](/de/vier-gewinnt-python-5-unentschieden/).
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Spielen Sie Modus 2 einmal bis zum Sieg — dann ist die Serie geschafft.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Modus 2 (Mensch vs. Zufall) einmal bis Sieg oder Remis — damit sind Raster, Sieg, Remis und Schleife in einem Skript belegt.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Französische Meldungen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ja — dieselbe Datei wie im französischen Tutorial.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Skript-Download?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>puissance4_chapitre_06.py unter /downloads/puissance4/.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Vorherige Kapitel?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Kapitel 1–5 erklären die Bausteine; Kapitel 6 bündelt die ganze Partie.</p></div></details></div></section>

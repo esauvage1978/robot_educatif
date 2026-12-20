@@ -17,6 +17,8 @@ faqSchema:
   - question: "Alternative a SPIKE?"
     answer: "Vedi il nostro confronto alternative SPIKE con mBot2 ed ELEGOO."
 ---
+
+Alcuni link sono di affiliazione. Possiamo ricevere una commissione senza costi extra per te. Verificate prezzo e contenuto della scheda il giorno dell'ordine.
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Brand","name":"LEGO Education","url":"https://education.lego.com/","dateModified":"2026-11-16"}
 </script>
@@ -34,7 +36,7 @@ faqSchema:
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/it/">Robot educativi</a> · <a href="/it/marchi/">Marchi</a> · LEGO Education</nav>
 
-> **Risposta diretta (novembre 2026)** — **LEGO Education** resta il riferimento quando un bambino vuole **costruire con mattoncini Technic** e **programmare un hub**: **SPIKE**, **WeDo 2.0** e **BricQ**. Le vendite dirette di SPIKE sono terminate il **30 giugno 2026**.
+> <strong>Risposta diretta (novembre 2026)</strong> — <strong>LEGO Education</strong> resta il riferimento quando un bambino vuole <strong>costruire con mattoncini Technic</strong> e <strong>programmare un hub</strong>: <strong>SPIKE</strong>, <strong>WeDo 2.0</strong> e <strong>BricQ</strong>. Le vendite dirette di SPIKE sono terminate il <strong>30 giugno 2026</strong>.
 
 <p><em>Aggiornato il 16 novembre 2026.</em></p>
 
@@ -52,7 +54,7 @@ faqSchema:
 </ul>
 </div>
 
-<p><strong>LEGO Education</strong> è il marchio con cui confrontiamo la maggior parte dei robot didattici. Non abbiamo testato SPIKE in laboratorio; questa guida **LEGO Education** riassume <a href="/it/mbot-vs-lego-robot/">mBot vs LEGO</a>, <a hreflang="fr" href="/alternatives-lego-spike-comparatif-2026/">alternative SPIKE (FR)</a> e <a href="/it/miglior-robot-educativo-2026/">miglior robot educativo 2026</a>.</p>
+<p><strong>LEGO Education</strong> è il marchio con cui confrontiamo la maggior parte dei robot didattici. Non abbiamo testato SPIKE in laboratorio; questa guida <strong>LEGO Education</strong> riassume <a href="/it/mbot-vs-lego-robot/">mBot vs LEGO</a>, <a hreflang="fr" href="/alternatives-lego-spike-comparatif-2026/">alternative SPIKE (FR)</a> e <a href="/it/miglior-robot-educativo-2026/">miglior robot educativo 2026</a>.</p>
 
 <aside class="article-callout" role="note">
 <p><strong>Fine vendite dirette SPIKE</strong></p>
@@ -160,4 +162,5 @@ faqSchema:
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
 <p>LEGO Education resta un punto di riferimento per mattoni e FLL; dopo la fine delle vendite SPIKE nel 2026, confrontate rivenditori e alternative Makeblock.</p>
+<p><strong>Consiglio pratico:</strong> Prima dell'acquisto SPIKE verificate app aggiornata e stock del rivenditore: LEGO non vende più Prime in diretta dal 2026.</p>
 </section>

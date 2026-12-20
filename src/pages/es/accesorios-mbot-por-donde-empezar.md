@@ -18,13 +18,7 @@ En el **mBot clásico** (a menudo llamado mBot v1), la placa **mCore** (el «cer
 <figure class="gt-answer__media"><img src="/images/blog/guides-2026/mbot-rj25-ports.svg" alt="accesorios mbot por donde empezar" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
-![Esquema de los puertos RJ25 numerados del 1 al 4 en la placa mCore del mBot clásico](/images/blog/guides-2026/mbot-rj25-ports.svg)
-
-*Esquema didáctico de los puertos 1 a 4 de la mCore. En el **mBot2** y su controlador **CyberPi**, el bus se llama **mBuild** (conectores magnéticos): los módulos RJ25 del v1 no son intercambiables con él sin un adaptador adecuado.*
-
 Antes de comprar, lee el título del producto y el tipo de conector en la ficha: **RJ25** para el mBot clásico, **mBuild** para el mBot2. Las dos generaciones no son intercambiables sin un adaptador adecuado. Consulta también la [matriz de compatibilidad Makeblock](/compatibilite-makeblock/) para comprobar que el módulo corresponde a **tu** generación de robot.
-
-> **Respuesta directa (octubre 2026)** — En el **mBot clásico**, conecta los sensores oficiales **RJ25** a los puertos **1 a 4** de la **mCore**. Un orden de compra razonable: **pilas recargables** → **almacenamiento** → **un sensor ligado a un proyecto** (a menudo ultrasónico) → piezas de recambio → extensiones mecánicas. En el **mBot2**, elige el bus **mBuild**, no los módulos RJ25 del v1.
 
 | Generación | Conector / bus | Dónde se conecta |
 |---|---|---|
@@ -35,7 +29,7 @@ No compres un módulo **solo mBuild** esperando que encaje en un puerto RJ25 del
 
 ### Primera compra recomendada tras el kit
 
-Cuando el robot ya funciona, la pareja más útil suele ser **pilas recargables** más un **telémetro ultrasónico** (un sensor que mide distancias con ondas sonoras), para [medir distancias](/es/actividad-mbot-medir-distancias/). El kit mBot clásico ya incluye ultrasonidos, siguelíneas y mando de infrarrojos. Un segundo sensor solo sirve para otro robot o un recambio, y solo si la ficha indica **RJ25**. [mBot en Amazon.es](https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21), 89,99 € el 9 de noviembre de 2026.
+Cuando el robot ya funciona, la pareja más útil suele ser **pilas recargables** más un **telémetro ultrasónico** (un sensor que mide distancias con ondas sonoras), para [medir distancias](/es/actividad-mbot-medir-distancias/). El kit mBot clásico ya incluye ultrasonidos, siguelíneas y mando de infrarrojos. Un segundo sensor ultrasónico RJ25 solo compensa como **recambio** o para un **segundo robot**; el kit de serie ya trae uno. Referencia de kit: [mBot en Amazon.es](/go/az-es-3d4cce7de1/) — comprueba precio y modelo (Bluetooth vs mBot2) en la ficha.
 
 ## 1. Un orden de prioridad razonable
 
@@ -68,19 +62,9 @@ Brazos, **orugas** y otras estructuras resultan interesantes cuando el niño ha 
 - Pedir un accesorio **para otra generación** de mBot (consulta la tabla de compatibilidad de Makeblock).
 - Un ejemplo **no compatible**: un **sensor mBuild** en un **mBot v1** (RJ25). No funciona, porque el bus no es el mismo.
 
-## 6. Mini-FAQ
+**Pack «todo en uno»:** merece la pena si usáis **cada** pieza del lote; si no, comprad **un accesorio + un proyecto concreto** (alarma, contador, carrera).
 
-**¿Merece la pena un pack «todo en uno»?**  
-Sí, si comprar las piezas por separado te saldría más caro **y** vas a usar **cada** elemento. Si no, compra **sobre la marcha**.
-
-**¿Debo coger una segunda batería?**  
-Es útil en un **club** o en una **jornada de proyecto**; en casa, unas buenas pilas recargables suelen bastar.
-
-## Enlaces Amazon.es (afiliación)
-
-- [Makeblock mBot en Amazon.es](https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21) — 89,99 € el 9 de noviembre de 2026. Los ultrasonidos ya van en el kit.
-
-*Enlaces de afiliados Amazon.es — comisión posible en compras elegibles.*
+**Segunda batería:** útil en **club** o jornada larga; en casa bastan pilas recargables de buena calidad y un cargador con indicador de fin de carga.
 
 ---
 

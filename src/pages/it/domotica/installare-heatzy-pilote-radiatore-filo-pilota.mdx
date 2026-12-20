@@ -1,0 +1,187 @@
+---
+layout: ../../../layouts/ItPost.astro
+title: "Installare Heatzy Pilote: meno di 6 minuti al cronometro"
+description: "Installazione reale di un Heatzy Pilote su un radiatore elettrico con filo pilota: 5 min 49 s al cronometro, foto reali, app Heatzy e schermata Clima Homey."
+updated: "19 dicembre 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/domotique/heatzy-pilote/heatzy-pilote-a10.webp"
+faqSchema:
+  - question: "Il radiatore resta regolabile manualmente?"
+    answer: "Sì, secondo Heatzy il Pilote non blocca mai i comandi manuali del radiatore."
+  - question: "Un solo Heatzy Pilote può comandare più radiatori?"
+    answer: "Heatzy consiglia un modulo per radiatore. Dal quadro elettrico un modulo può comandare fino a 3 radiatori se i loro fili pilota confluiscono lì (4.500 W max cumulati e interruttore dedicato da 2 A)."
+  - question: "Quale rete Wi-Fi serve?"
+    answer: "Serve una rete Wi-Fi 2,4 GHz; i 5 GHz non sono supportati."
+  - question: "Cosa fare se il modulo appare in grigio nell’app?"
+    answer: "Un dispositivo in grigio è offline. Controlla il LED Wi-Fi: se lampeggia o è spento, togli e ridai alimentazione o ricollegalo dall’app."
+---
+
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p><strong>Heatzy Pilote</strong> è un programmatore Wi-Fi per radiatori elettrici con filo pilota. L’ho installato da solo in <strong>5 min 49 s</strong> al cronometro, fissato a parete accanto al radiatore. L’app Heatzy rileva il modulo via Bluetooth, lo collega al Wi-Fi 2,4 GHz e gestisce OFF, Comfort, Eco e Antigelo, anche dentro Homey.</p>
+</div><div class="ans-i"><img src="/images/domotique/heatzy-pilote/heatzy-pilote-a10.webp" alt="Installare Heatzy Pilote: meno di 6 minuti al cronometro" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">4 punti da verificare prima di iniziare</h2>
+<ul>
+<li>Il radiatore elettrico dispone di un filo pilota (di solito nero) e della modalità Filo Pilota / PROG / AUTO.</li>
+<li>Il router trasmette una rete Wi-Fi 2,4 GHz (Heatzy Pilote non supporta i 5 GHz).</li>
+<li>L’interruttore del circuito riscaldamento è staccato e l’assenza di tensione è verificata prima di toccare i fili.</li>
+<li>Il modulo va fissato accanto al radiatore e mai dietro (rischio surriscaldamento oltre 45 °C e segnale Wi-Fi schermato dal metallo).</li>
+</ul>
+</section>
+
+## Contenuto della confezione Heatzy Pilote
+
+La scatola presenta un programmatore filo pilota per radiatore elettrico con tre icone: collegamento filo pilota, Wi-Fi e risparmio energetico, oltre al logo La French Tech in basso a sinistra.
+
+<figure style={{margin: '1.5rem auto', maxWidth: '640px'}}>
+  <img src="/images/domotique/heatzy-pilote/heatzy-pilote-boite.webp" alt="Confezione Heatzy Pilote con icone filo pilota, Wi-Fi e risparmio." loading="lazy" decoding="async" width="1200" height="900" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+  <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Confezione Heatzy Pilote con icone filo pilota, Wi-Fi e risparmio.</figcaption>
+</figure>
+
+<div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1rem', margin: '1.5rem 0'}}>
+  <figure style={{margin: 0}}>
+    <img src="/images/domotique/heatzy-pilote/heatzy-pilote-boitier-emballage.webp" alt="Modulo bianco nella custodia protettiva con cavo bianco precablato." loading="lazy" decoding="async" width="900" height="1200" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Modulo bianco nella custodia protettiva con cavo bianco precablato.</figcaption>
+  </figure>
+  <figure style={{margin: 0}}>
+    <img src="/images/domotique/heatzy-pilote/heatzy-pilote-notice.webp" alt="Manuale cartaceo incluso nella scatola." loading="lazy" decoding="async" width="900" height="1200" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Manuale cartaceo incluso nella scatola.</figcaption>
+  </figure>
+</div>
+
+Il modulo bianco quadrato con angoli arrotondati misura 7,8 × 7,8 × 2 cm per 110 g secondo Heatzy. Il manuale copre installazione, configurazione, utilizzo, risoluzione dei problemi e specifiche.
+
+*Fonte: manuale Heatzy Pilote (PDF, versione r20250512).*
+
+## Prima di cominciare: indicazioni ufficiali Heatzy
+
+Queste quattro regole provengono dal manuale, dalla guida di installazione e dal wiki di supporto Heatzy:
+
+- **Radiatore con filo pilota obbligatorio.** Heatzy Pilote invia gli ordini sul filo pilota; attiva la modalità filo pilota / PROG / AUTO sul radiatore.
+- **Solo Wi-Fi 2,4 GHz.** Il modulo non supporta i 5 GHz. Se il router unifica le bande, attiva i 2,4 GHz durante l’abbinamento.
+- **Corrente staccata al quadro.** Stacca l’interruttore del riscaldamento e verifica l’assenza di tensione. In caso di dubbi sul 230 V, rivolgiti a un elettricista qualificato.
+- **Accanto al radiatore, mai dietro.** Dietro il radiatore la temperatura può superare 45 °C e il metallo riduce il segnale Wi-Fi.
+
+## La mia installazione reale in foto (5 min 49 s)
+
+Per prima cosa ho sganciato il radiatore dalla staffa metallica a muro per accedere alla scatola di uscita cavi.
+
+<figure style={{margin: '1.5rem auto', maxWidth: '640px'}}>
+  <img src="/images/domotique/heatzy-pilote/heatzy-pilote-radiateur-decroche.webp" alt="Radiatore sganciato: staffa a muro, uscita cavo e retro del radiatore." loading="lazy" decoding="async" width="1200" height="900" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+  <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Radiatore sganciato: staffa a muro, uscita cavo e retro del radiatore.</figcaption>
+</figure>
+
+Dopo collegamento e test ho riagganciato il radiatore e fissato il modulo Heatzy in alto a sinistra a parete.
+
+<div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1rem', margin: '1.5rem 0'}}>
+  <figure style={{margin: 0}}>
+    <img src="/images/domotique/heatzy-pilote/heatzy-pilote-boitier-fixe-au-mur.webp" alt="Modulo Heatzy Pilote fissato a parete in alto a sinistra del radiatore." loading="lazy" decoding="async" width="900" height="1200" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Modulo Heatzy Pilote fissato a parete in alto a sinistra del radiatore.</figcaption>
+  </figure>
+  <figure style={{margin: 0}}>
+    <img src="/images/domotique/heatzy-pilote/heatzy-pilote-chronometre.webp" alt="Cronometro reale dell’installazione: 00:05:49,68." loading="lazy" decoding="async" width="900" height="1200" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Cronometro reale dell’installazione: 00:05:49,68.</figcaption>
+  </figure>
+</div>
+
+<p>Cronometro alla mano, l’installazione completa del modulo ha richiesto <strong>5 min 49 s</strong> (00:05:49,68).</p>
+
+## I 4 passaggi del manuale Heatzy
+
+1. **Staccare la corrente.** Spegni l’interruttore del circuito radiatori, verifica l’assenza di tensione e segui il cavo fino alla scatola a muro.
+2. **Identificare i conduttori.** Apri l’uscita cavo e individua il morsetto: fase (rosso o marrone), neutro (blu o grigio) e filo pilota (nero).
+3. **Collegare Heatzy Pilote.** Inserisci i fili del modulo negli stessi morsetti di quelli del radiatore rispettando i colori. Se è presente un filo pilota centralizzato lato muro, scollegalo lato muro.
+4. **Testare e fissare a parete.** Ridai corrente, attiva la modalità filo pilota sul radiatore (termostato al massimo) e premi il pulsante del modulo: l’andatura cambia a ogni pressione. Stacca di nuovo corrente, fissa il modulo (viti o biadesivo inclusi), poi ripristina l’alimentazione.
+
+*Fonte: manuale Heatzy Pilote, sezione Installazione. In caso di dubbi sul 230 V, affidati a un elettricista qualificato.*
+
+## App Heatzy: abbinamento e controllo quotidiano
+
+Nell’app Heatzy, la schermata «Aggiungi un prodotto» scansiona automaticamente i dispositivi presenti nella stanza per alcuni secondi.
+
+<div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1rem', margin: '1.5rem 0'}}>
+  <figure style={{margin: 0}}>
+    <img src="/images/domotique/heatzy-pilote/heatzy-pilote-appli-ajouter-produit.webp" alt="Schermata «Aggiungi un prodotto» durante la scansione." loading="lazy" decoding="async" width="720" height="1280" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Schermata «Aggiungi un prodotto» durante la scansione.</figcaption>
+  </figure>
+  <figure style={{margin: 0}}>
+    <img src="/images/domotique/heatzy-pilote/heatzy-pilote-appli-liste.webp" alt="Elenco di quattro radiatori nell’app Heatzy (due nomi di bambini sfocati)." loading="lazy" decoding="async" width="720" height="1280" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Elenco di quattro radiatori nell’app Heatzy (due nomi di bambini sfocati).</figcaption>
+  </figure>
+</div>
+
+La prima connessione usa il Bluetooth: attiva Bluetooth e GPS sullo smartphone e resta a meno di un metro dal modulo. Premi il pulsante per almeno 3 secondi finché il LED sinistro lampeggia in verde (hai un minuto per abbinarlo).
+
+Ogni riga mostra OFF seguito da sole (Comfort), luna (Eco) e fiocco di neve (Antigelo). Nello screenshot la riga «parents» è su Eco.
+
+*Fonte: manuale Heatzy Pilote, sezioni Configurazione e Utilizzo.*
+
+## Le modalità di riscaldamento di Heatzy Pilote
+
+Ogni pressione sul pulsante scorre quattro modalità principali; l’app gestisce fino a sei modalità sui radiatori compatibili.
+
+<div class="tableau empile"><table>
+<thead><tr><th scope="col">Modalità</th><th scope="col">OFF</th><th scope="col">Comfort</th><th scope="col">Eco</th><th scope="col">Antigelo</th></tr></thead>
+<tbody>
+<tr><td data-label="Modalità"><span class="td-val"><strong>Icona app</strong></span></td><td data-label="OFF"><span class="td-val">OFF</span></td><td data-label="Comfort"><span class="td-val">Sole</span></td><td data-label="Eco"><span class="td-val">Luna</span></td><td data-label="Antigelo"><span class="td-val">Fiocco</span></td></tr>
+<tr><td data-label="Modalità"><span class="td-val"><strong>LED modulo</strong></span></td><td data-label="OFF"><span class="td-val">Spento</span></td><td data-label="Comfort"><span class="td-val">Rosso fisso</span></td><td data-label="Eco"><span class="td-val">Rosso lampeggiante (1 s)</span></td><td data-label="Antigelo"><span class="td-val">Rosso lampeggiante (2 s)</span></td></tr>
+<tr><td data-label="Modalità"><span class="td-val"><strong>Effetto radiatore</strong></span></td><td data-label="OFF"><span class="td-val">Standby / spento</span></td><td data-label="Comfort"><span class="td-val">Riscalda alla temperatura impostata</span></td><td data-label="Eco"><span class="td-val">Temperatura ridotta (~-3,5 °C)</span></td><td data-label="Antigelo"><span class="td-val">Minimo ~7 °C antigelo</span></td></tr>
+<tr><td data-label="Modalità"><span class="td-val"><strong>Quando usarla</strong></span></td><td data-label="OFF"><span class="td-val">Vacanze lunghe o estate</span></td><td data-label="Comfort"><span class="td-val">Stanza occupata</span></td><td data-label="Eco"><span class="td-val">Notte o stanza vuota</span></td><td data-label="Antigelo"><span class="td-val">Assenza prolungata in inverno</span></td></tr>
+</tbody>
+</table></div>
+
+*Fonte: manuale Heatzy Pilote, modalità e spia luminosa.*
+
+## Integrazione in Homey (schermata Clima)
+
+A casa i radiatori Heatzy compaiono nella schermata Clima dell’app Homey. Ogni riquadro mostra temperatura ambiente, freccia e temperatura target regolabile con le frecce, più il riepilogo casa (17,4 °C e 56 % di umidità).
+
+<figure style={{margin: '1.5rem auto', maxWidth: '420px'}}>
+  <img src="/images/domotique/heatzy-pilote/heatzy-pilote-homey-climat.webp" alt="Schermata Clima di Homey con i radiatori Heatzy (due nomi di bambini sfocati)." loading="lazy" decoding="async" width="720" height="1400" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+  <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Schermata Clima di Homey con i radiatori Heatzy (due nomi di bambini sfocati).</figcaption>
+</figure>
+
+<p>Per gli Advanced Flow e il test sul campo del modello con display e sensore, leggi il nostro <a href="/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/">test di Heatzy Pilote Pro</a> e il <a href="/it/domotica/heatzy-pilote-vs-heatzy-pilote-pro/">confronto Heatzy Pilote vs Heatzy Pilote Pro</a>.</p>
+
+## Dove acquistare Heatzy Pilote
+
+<div class="rx">
+<article class="cmp-c">
+<div class="feat">
+<h3>Heatzy Pilote</h3>
+<p class="kicker">Heatzy · programmatore Wi-Fi filo pilota (senza schermo)</p>
+<p>Modulo compatto 7,8 × 7,8 × 2 cm (110 g), Wi-Fi 2,4 GHz, 4 modalità da pulsante e 6 da app gratuita senza abbonamento. Installato in 5 min 49 s.</p>
+<p class="price">Prezzo del giorno su Amazon.it (circa 49 €) · Aggiornato al 19/12/2026</p>
+<p><a class="btn" href="https://www.amazon.it/dp/B01M7QRJQJ?tag=roboteducat0f-21" rel="sponsored nofollow noopener">Vedi Heatzy Pilote su Amazon.it</a> · <a href="https://heatzy.com/products/heatzy-pilote" rel="noopener">Scheda ufficiale su heatzy.com</a></p>
+<p class="affiliate-disclosure"><small>In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei, senza costi aggiuntivi per te.</small></p>
+</div>
+</article>
+</div>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Se i tuoi radiatori elettrici hanno già il filo pilota e cerchi una gestione Wi-Fi rapida e senza abbonamento (meno di 6 minuti a casa mia), Heatzy Pilote è diretto ed efficace. Se desideri schermo touch, sensore di temperatura e rilevamento presenza, confrontalo con Heatzy Pilote Pro.</p></div></article></div>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Il radiatore resta regolabile manualmente?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sì, secondo Heatzy il Pilote non blocca mai i comandi manuali del radiatore.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Un solo Heatzy Pilote può comandare più radiatori?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Heatzy consiglia un modulo per radiatore. Dal quadro elettrico un modulo può comandare fino a 3 radiatori se i loro fili pilota confluiscono lì (4.500 W max cumulati e interruttore dedicato da 2 A).</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Quale rete Wi-Fi serve?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Serve una rete Wi-Fi 2,4 GHz; i 5 GHz non sono supportati.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Cosa fare se il modulo appare in grigio nell’app?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Un dispositivo in grigio è offline. Controlla il LED Wi-Fi: se lampeggia o è spento, togli e ridai alimentazione o ricollegalo dall’app.</p></div></details>
+</div>
+</section>
+
+<section class="gt-readalso" aria-labelledby="gt-readalso-title">
+<h2 id="gt-readalso-title" class="gt-h2">Leggi anche sul riscaldamento smart</h2>
+<div class="ac-grid"><a href="/it/domotica/heatzy-pilote-vs-heatzy-pilote-pro/"><img src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-hero-1200.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Heatzy Pilote vs Pilote Pro: quale scegliere?</h3></a><a href="/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/"><img src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-produit.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Test sul campo di Heatzy Pilote Pro con Homey Pro</h3></a><a href="/it/domotica/home-assistant-vs-homey-pro/"><img src="/images/models/homey-pro-2026.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Home Assistant Green vs Homey Pro 2026</h3></a></div>
+</section>
+
+<p><strong>Prossimo passo:</strong> indeciso tra modulo compatto e versione Pro con sensore integrato? Vedi il <a href="/it/domotica/heatzy-pilote-vs-heatzy-pilote-pro/">confronto Heatzy Pilote vs Pilote Pro</a>.</p>

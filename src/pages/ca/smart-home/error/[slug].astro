@@ -1,0 +1,15 @@
+---
+import ErrorCodeDetailPage from '../../../../components/ErrorCodeDetailPage.astro';
+import { getAllCatalogEntries } from '../../../../data/unifiedErrorCatalog.mjs';
+
+export function getStaticPaths() {
+	return getAllCatalogEntries().map((entry) => ({
+		params: { slug: entry.slug },
+		props: { entry },
+	}));
+}
+
+const { entry } = Astro.props;
+---
+
+<ErrorCodeDetailPage pageLang="ca" entry={entry} />

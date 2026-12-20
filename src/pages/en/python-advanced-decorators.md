@@ -2,7 +2,8 @@
 layout: ../../layouts/EnPost.astro
 title: "Advanced Python: decorators, functools, and closures"
 description: "Closures, simple decorators, functools.wraps, partial, and lru_cache in Python, plus the order they apply. Twenty exercises with fold-out solutions."
-updated: "2 November 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 heroImage: "/images/illustrations/python-av-decorateurs-functools.webp"
 faqSchema:
   - question: "Can a decorator take arguments?"
@@ -33,13 +34,9 @@ Some links on this page are affiliate links. The button opens Amazon so you can 
 </div>
 </section>
 
-> **Direct answer (November 2026)** — A **decorator** is a function that **wraps** another function to add behavior (a trace, a cache, validation). The syntax **`@decor`** above **`def`** is the same as **`f = decor(f)`**. Use **`functools.wraps`** to keep the original function’s name and docstring.
+This lesson follows the [advanced Python course](/programmation/python-avance/) after [generators](/en/python-advanced-generators/) and before [context managers](/en/python-advanced-context-managers/).
 
-This lesson follows the [advanced Python course](/programmation/python-avance/) after [generators](/en/python-advanced-generators/) and before [context managers](/en/python-advanced-context-managers/). Hub: [programming](/programmation/).
-
-![Python decorators illustration — a wrapper around a function](/images/illustrations/python-av-decorateurs-functools.webp)
-
-A **decorator** is a **function that takes a function** (or a class) and returns an enriched **stand-in**: logging, timing, argument validation, caching, and so on. It is **syntactic sugar**: `@decor` above `def f` is the same as **`f = decor(f)`** (as a first approximation). Combined with the **`functools`** module (Python’s standard library), you get **reusable** patterns without copying and pasting.
+A **decorator** takes a function and returns a **wrapper**—logging, timing, caching, validation. **`@decor`** above **`def f`** means **`f = decor(f)`**. Use **`functools.wraps`** on the inner function so **`help(f)`** still shows the original name and docstring.
 
 ## 1. Closures
 

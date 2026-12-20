@@ -199,7 +199,7 @@ Blocs nécessaires (forme générale) :
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
-<p>Une fois le palier marche, vous tenez un comportement de sécurité réutilisable sur d’autres défis. Calibrez DIST_SLOW et DIST_STOP sur votre sol, testez en USB, puis enregistrez les réglages qui évitent les à-coups avant de passer au radar de l’épisode 3.</p>
+<p>Quand le robot ralentit puis s’arrête sans trembler, notez vos valeurs <code>DIST_SLOW</code> et <code>DIST_STOP</code> pour ce sol. Réutilisez ce schéma sur d’autres parcours, ou enchaînez avec les <a href="/idees-projets-mbot-rapides-une-heure/">défis mBot d’une heure</a>.</p>
 </section>
 
 ## Questions fréquentes

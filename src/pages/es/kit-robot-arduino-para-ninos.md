@@ -6,17 +6,17 @@ updated: "19 de diciembre de 2026"
 schemaUpdated: "2026-12-19"
 heroImage: "/images/products/elegoo-robot-car.webp"
 faqSchema:
-  - question: "Welches Arduino-Roboter-Kit?"
-    answer: "ELEGOO Auto ab 12 Jahren; Penguin Bot ab 8 mit Erwachsenem."
-  - question: "Arduino IDE kostenlos?"
-    answer: "Ja, Download von arduino.cc."
-  - question: "Arduino oder mBot?"
-    answer: "mBot Blöcke ab ~8; Arduino-Kit ab ~12 für Kabel und C."
+  - question: "¿Qué kit robot Arduino?"
+    answer: "ELEGOO coche desde 12 años; Penguin Bot desde 8 con adulto."
+  - question: "¿Arduino IDE es gratis?"
+    answer: "Sí, descarga en arduino.cc."
+  - question: "¿Arduino o mBot?"
+    answer: "mBot en bloques desde ~8 años; kit Arduino desde ~12 para cableado y C."
 ---
 
-Einige Links sind Partnerlinks (/go/). Stand Preise: 19/12/2026.
+Algunos enlaces son de afiliación (`/go/`). Precios relevados el 19/12/2026.
 
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Start</a> · Arduino Kit</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Inicio</a> · Kit Arduino</nav>
 
 <section class="gt-answer">
 <div class="gt-answer__body">
@@ -29,9 +29,9 @@ Einige Links sind Partnerlinks (/go/). Stand Preise: 19/12/2026.
 <section class="gt-points">
 <h2 id="points">Antes de comprar</h2>
 <ul>
-<li><strong>Alter:</strong> Auto 12+ (ELEGOO 13+); Penguin 8+ mit Erwachsenem.</li>
-<li><strong>Zeit:</strong> IDE, COM-Port, erste Compiler-Fehler einplanen.</li>
-<li><strong>Alternative:</strong> <a href="/go/az-es-3d4cce7de1/">mBot</a> in Blöcken vor reinem C.</li>
+<li><strong>Edad:</strong> coche 12+ (ELEGOO 13+); Penguin 8+ con adulto.</li>
+<li><strong>Tiempo:</strong> prevea IDE, puerto COM y primeros errores de compilación.</li>
+<li><strong>Alternativa:</strong> <a href="/go/az-es-3d4cce7de1/">mBot</a> en bloques antes del C puro.</li>
 </ul>
 </section>
 
@@ -196,6 +196,8 @@ Un sketch que no compila suele echar en falta una librería (AFMotor, Servo, New
 
 Después del coche, un adolescente puede pasar a una ESP32 y a sensores conectados a Home Assistant. Los puntos de partida son los [proyectos ESP32](/es/domotica/proyectos-esp32-domotica/) y el [sensor de temperatura ESPHome](/es/domotica/esp32-esphome-sensor-temperatura/).
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <p>El **coche ELEGOO** lohnt für längere Arduino-C-Projekte; el **Penguin Bot** para más pequeños con menos cables. Instala el IDE antes de abrir la caja — <a href="/es/arduino-c/">Arduino-C-Kurs</a> nach dem ersten <code>Blink</code>.</p>

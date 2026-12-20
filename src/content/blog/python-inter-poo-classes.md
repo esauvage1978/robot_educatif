@@ -411,9 +411,9 @@ class Carte:
 
 ## Amazon (partenaire)
 
-- Python orienté objet
+Un manuel POO Python reste optionnel : l’application concrète sur ce site est le [projet Agenda CLI](/programmation/projet-python-intermediaire-agenda/), où vous modéliserez les événements en classes dans les parties 2 à 4. Commencez par le [cahier des charges Agenda](/projet-inter-agenda-1-cahier-des-charges/) si vous n’avez pas encore de fichier `model.py`.
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Suivez les étapes dans l’ordre, testez chaque modification, puis explorez les liens ci-dessous pour aller plus loin sans vous disperser.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Gardez les classes petites : attributs dans <code>__init__</code>, comportement dans des méthodes testables, pas de print dispersés. Dès qu’un dictionnaire « événement » devient pénible à maintenir, reportez-vous à l’[Agenda CLI](/projet-inter-agenda-2-donnees-pathlib/) puis aux [tests pytest](/python-inter-tests-qualite/).</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">À qui s'adresse ce tutoriel ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ce guide s'adresse aux débutants ou intermédiaires qui suivent Python intermédiaire : classes et POO étape par étape sur le site Robot Éducatif.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Faut-il tout installer d'un coup ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Non : validez chaque étape (fichier de test, montage ou automatisation) avant de passer à la suite.</p></div></details>

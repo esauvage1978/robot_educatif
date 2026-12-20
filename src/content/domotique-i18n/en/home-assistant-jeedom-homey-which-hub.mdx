@@ -2,19 +2,40 @@
 title: "Home Assistant, Jeedom, Homey or box of the trade: what brain for its smart home?"
 description: "Home Assistant, Jeedom, Homey Pro, Google Home, Alexa or Apple Home: local or cloud operation, supported protocols, difficulty and recommended profile."
 pubDate: 2026-10-23T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "debuter"
 priority: 4
 lang: "en"
 frSlug: "home-assistant-jeedom-homey-quel-systeme-choisir"
+faqSchema:
+  - question: "Is this aimed at local Home Assistant?"
+    answer: "Yes for our steps; Homey and Jeedom depend on protocol and apps."
+  - question: "Do I need a cloud subscription?"
+    answer: "Not for the local core described here."
+  - question: "Typical budget?"
+    answer: "Often €80–200 for a documented hub plus sensor or plug."
 ---
 
-A smart home needs a **brain**: the software or device that receives information from sensors and triggers automations. The choice determines everything else: the usable protocols, the operation without the Internet, the daily difficulty. Here are the main options, according to their official documentation ([Home Assistant](https://www.home-assistant.io/installation/), [Jeedom](https://doc.jeedom.com/fr_FR/), [Homey Pro](https://homey.app/fr-fr/homey-pro/)).
+
+> **Direct answer (December 2026)** — For a **local** home: **Home Assistant** (Green or Pi 5) + **Zigbee** USB (**ZHA** or **Zigbee2MQTT**). **Homey Pro** bundles radios without YAML; **Jeedom** via French plugins. Hub budget ~€120–450. **Verdict**: HA for openness, Homey for ease, voice as add-on only.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans rxm-noimg"><div class="ans-t">
+<h2 id="cat-answer-title">Direct answer</h2>
+<p>For a <strong>local</strong> home: <strong>Home Assistant</strong> (Green or Pi 5) + <strong>Zigbee</strong> USB (<strong>ZHA</strong> or <strong>Zigbee2MQTT</strong>). <strong>Homey Pro</strong> bundles radios without YAML; <strong>Jeedom</strong> via French plugins. Hub budget ~€120–450. <strong>Verdict</strong>: HA for openness, Homey for ease, voice as add-on only.</p>
+</div></div></div>
+</section>
+
+
+**Hub choice** fixes protocols (**Zigbee 3.0**, **Matter**/Thread, Z-Wave), cloud dependency and setup effort. Comparison from official docs ([Home Assistant](https://www.home-assistant.io/installation/), [Jeedom](https://doc.jeedom.com/fr_FR/), [Homey Pro](https://homey.app/fr-fr/homey-pro/)).
+
+**Quick pick:** **Home Assistant** on [Green or Pi 5](/en/smart-home/home-assistant-green-vs-raspberry-pi-5/) for local control + **ZHA** or **Zigbee2MQTT** with a USB coordinator. **Homey Pro** if you want Zigbee/Thread/Matter in one box without YAML. **Jeedom** for a French plugin ecosystem. Voice assistants only for a few Wi‑Fi/Matter devices.
 
 ## The essentials in a picture
 
 | System | Type | Works without the Internet | Protocols in native | Difficulty | For whom |
 |---|---|---|---|---|---|
-| **Home Assistant** | free software (Apache 2.0 license) on Raspberry Pi, mini-PC or official case | yes | Wi-Fi, Matter; Zigbee, Z-Wave, Thread with radio key | Average | Someone who wants to drive everything locally. |
+| **Home Assistant** | free software (Apache 2.0) on Pi, mini-PC or Green | yes | Wi‑Fi, Matter; **Zigbee 3.0** (**ZHA** / **Z2M**), Z-Wave, Thread via USB coordinator | Average | Local control, integrations, DIY |
 | **Jeedom** | French software, GPL licensed core, official enclosures | yes | via plugins (including paid plugins) | Average | French-speaking user, ecosystem of plugins |
 | **Homey Pro** | All-in-One Box | Yes, for local appliances | Zigbee, Z-Wave, Thread, Matter, Wi-Fi, Bluetooth, 433 MHz, Infrared | Low | who wants a ready-to-use case |
 | **Google Home / Alexa / Apple Home** | Voice Assistant Ecosystem | Partly | Wi-Fi, Matter, Thread according to speaker or box | very low | some sockets and bulbs, voice control |

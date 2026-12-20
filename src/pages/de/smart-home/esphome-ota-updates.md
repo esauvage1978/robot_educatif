@@ -82,14 +82,16 @@ Weiter: [ESP32-Projekte Schritt für Schritt](/de/smart-home/esp32-smart-home-pr
 
 <small>Aktualisiert am 30. Oktober 2026. Quelle: [ESPHome-Dokumentation, OTA-Plattform](https://esphome.io/components/ota/esphome/). Standardwerte können sich zwischen Versionen ändern.</small>
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
-<p>Enable OTA on every ESPHome node you mount out of reach; test once on the bench.</p>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">OTA ohne erneutes USB?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ja, wenn der Erst-Flash <code>ota:</code> und WLAN enthielt — Safe Mode aktiv lassen.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">OTA schlägt fehl?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>USB-Seriell und letztes funktionierendes YAML erneut flashen.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Löst HA den Upload aus?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Das ESPHome-Add-on oder Dashboard kompiliert und pusht über das LAN.</p></div></details>
+</div>
 </section>
 
-<section class="gt-faq">
-<h2 id="gt-faq-title">FAQ</h2>
-<details class="gt-fold gt-fold--faq"><summary>Is OTA safe without USB?</summary><p>Yes if the first flash included `ota:` and Wi‑Fi works — keep safe mode enabled.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>What if OTA fails?</summary><p>Use USB serial fallback and re-flash the last known good YAML.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Does Home Assistant trigger OTA?</summary><p>ESPHome dashboard or add-on compiles and pushes builds over the LAN.</p></details>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p><code>ota:</code> und feste IP gleich beim ersten Flash einbauen — jede ESPHome-Platine an schwer erreichbarer Stelle spart später Leiter und USB-Kabel.</p>
 </section>

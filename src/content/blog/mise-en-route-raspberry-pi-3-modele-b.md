@@ -37,9 +37,9 @@ faqSchema:
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Points à vérifier avant de continuer</h2>
 <ul>
-<li>Relire les prérequis du tutoriel</li>
-<li>Tester sur une petite version avant le projet complet</li>
-<li>Garder une sauvegarde de vos fichiers</li>
+<li>Carte microSD fiable (16 Go minimum) et alimentation 5 V / 2,5 A</li>
+<li>Préparer Wi‑Fi et SSH dans Raspberry Pi Imager si vous démarrez sans écran</li>
+<li>Pour un <strong>projet robot</strong> neuf en 2026, comparer Pi 3B+ déjà en main vs <a href="/raspberry-pi-3-vs-4-vs-5-comparatif-2026/">Pi 4 / Pi 5</a> (USB 3, RAM)</li>
 </ul>
 </section>
 
@@ -88,7 +88,7 @@ Ce tutoriel vous guide **pas à pas** ; il met à jour l’ancienne dénominatio
 </table>
 </div>
 
-*En pratique* : pour du **multimédia 4K**, du **desktop** très fluide ou du **USB 3**, un **Pi 4** ou **Pi 5** est plus confortable ; pour **apprendre**, **domotique légère**, **serveur** modeste ou **robotique** à petite échelle, un Pi 3 peut encore suffire — surtout si vous l’avez déjà sous la main.
+*En pratique* : pour du **multimédia 4K**, du **desktop** très fluide ou du **USB 3**, un **Pi 4** ou **Pi 5** est plus confortable ; pour **apprendre**, **domotique légère**, **serveur** modeste ou **robotique** à petite échelle, un Pi 3 peut encore suffire — surtout si vous l’avez déjà sous la main. Si vous montez un **châssis robot neuf** (caméra, plusieurs moteurs, vision OpenCV), un [Raspberry Pi 5](/raspberry-pi-5-quelle-version-memoire-acheter/) ou au minimum un [Pi 4](/raspberry-pi-4-quelle-version-memoire-acheter/) évite les goulots RAM et USB du Pi 3 ; le [comparatif Pi 3 / 4 / 5](/raspberry-pi-3-vs-4-vs-5-comparatif-2026/) résume les écarts. Pour « robot tout-en-un sans Linux », voir [Raspberry Pi ou kit robot pour ado](/raspberry-pi-ou-kit-robot-ado-guide/).
 
 **Illustration (carte réelle)** — Raspberry Pi 3 Modèle B :
 
@@ -257,7 +257,7 @@ Vérifiez l'alimentation (chargeur adapté au Pi 3), réécrivez la carte SD ave
 
 Oui pour apprendre Linux, le GPIO et des petits serveurs. Pour Home Assistant chargé, un NAS ou de la vision, un Pi 4 ou un Pi 5 est nettement plus confortable. Le Pi 3 reste un excellent laboratoire.
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Suivez les étapes dans l’ordre, testez chaque modification, puis explorez les liens ci-dessous pour aller plus loin sans vous disperser.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Sur un <strong>Pi 3 Modèle B</strong>, enchaînez Imager (SSH/Wi‑Fi si besoin), <code>apt full-upgrade</code>, puis SSH ou VNC : une fois le réseau stable, vous pouvez attaquer GPIO ou Python sans réécrire la carte SD chaque semaine. Gardez ce tutoriel comme référence d’installation ; pour un nouvel achat robotique, croisez avec le <a href="/raspberry-pi-3-vs-4-vs-5-comparatif-2026/">comparatif des cartes Pi</a>.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">À qui s'adresse ce tutoriel ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ce guide s'adresse aux débutants ou intermédiaires qui suivent Mise en route Raspberry Pi 3 : installation complète étape par étape sur le site Robot Éducatif.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Faut-il tout installer d'un coup ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Non : validez chaque étape (fichier de test, montage ou automatisation) avant de passer à la suite.</p></div></details>

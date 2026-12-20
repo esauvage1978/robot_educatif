@@ -186,7 +186,3 @@ You now have the **through-line** for a complete **log tool**: **generators**, *
 <details class="gt-fold gt-fold--faq"><summary>Why src layout?</summary><p>Forces installing the package so imports match what users get from pip.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>TestPyPI first?</summary><p>Yes—exercises a full publish flow without squatting a production name.</p></details>
 </section>
-
-## Amazon
-
-Check today's price on Amazon

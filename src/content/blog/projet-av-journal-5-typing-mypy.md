@@ -2,7 +2,7 @@
 title: "Projet Journal CLI (5/6) — typage et vérification mypy"
 description: "Projet Journal CLI (5/6) : TypedDict, Protocol, Literal pour les lignes de log ; montée en mypy strict — douze exercices corrigés pas à pas."
 pubDate: 2026-03-29
-updatedDate: 2026-03-29
+updatedDate: "2026-12-19"
 heroImage: "../../assets/lot2/python-input-console.webp"
 faqSchema:
   - question: "Quand utiliser TypedDict plutôt qu’un dataclass pour le rapport JSON ?"

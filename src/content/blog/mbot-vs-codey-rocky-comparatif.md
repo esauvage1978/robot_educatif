@@ -151,7 +151,9 @@ Le détail des ressources officielles et exemples de blocs est dans notre **[gui
 
 ## 4. Limites communes (à anticiper)
 
-- **Bluetooth** et **mises à jour** : prévoir un adulte pour les **premières connexions** — voir [dépannage mBlock](/mblock-bluetooth-erreurs-frequentes-depannage/).
+- **Bluetooth** et **mises à jour** : prévoir un adulte pour les **premières connexions** — voir [dépannage mBlock](/mblock-bluetooth-erreurs-frequentes-depannage/). Sur Windows, testez **USB** une fois avant de tout miser sur le sans-fil en classe.
+- **Alimentation** : le mBot tourne souvent sur **piles AA** ou un bloc dédié selon le pack ; Codey Rocky est plus compact mais la base doit tenir la charge entre deux séances — étiqueter le câble micro-USB/USB-C de chaque robot évite les disputes.
+- **Surface de jeu** : le mBot a besoin d’un **sol dégagé** (ligne, ultrason) ; Codey Rocky passe sur une table mais ses roues motrices patinent sur moquette épaisse.
 - **Plusieurs applis** ou modes selon les versions : lire la doc du **modèle** précis que vous achetez.
 
 ## 5. Faut-il les opposer ?

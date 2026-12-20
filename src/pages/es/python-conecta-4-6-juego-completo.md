@@ -64,7 +64,7 @@ Tú **J1** (`X`), IA **J2** (`O`). Tras cada jugada de la IA se imprime la colum
 python puissance4_chapitre_06.py
 ```
 
-Prueba modos **1** y **2**, **`q`** para salir. Bases: [listas](/python-listes-et-chaines/), [bucles](/python-boucles-for-while/), [if/else](/python-conditions-if-else/). Más juegos texto: [ahorcado](/programmation/pendu/), [batalla naval](/programmation/bataille-navale/), [curso Python](/programmation/python/).
+Prueba modos **1** y **2**, **`q`** para salir. Bases: [listas](/python-listes-et-chaines/), [bucles](/python-boucles-for-while/), [if/else](/es/python-condiciones-if-else/). Más juegos texto: [ahorcado](/programmation/pendu/), [batalla naval](/programmation/bataille-navale/), [curso Python](/programmation/python/).
 
 ## 4. Descarga
 
@@ -88,6 +88,8 @@ Prueba modos **1** y **2**, **`q`** para salir. Bases: [listas](/python-listes-e
 
 [Hub de la serie](/programmation/puissance-4/) · [mini-juego terminal](/es/python-mini-juego-terminal/).
 
+
+**Trampa frecuente:** olvidar comprobar empates en diagonal antes de declarar victoria — el juego «cuelga» o acepta una línea incompleta.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>La IA aleatoria basta para practicar — el siguiente paso: bloquear triples rivales o añadir deshacer con una pila.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Ejecutar el script?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><code>python puissance4_chapitre_06.py</code>, modo 1 o 2.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿IA fuerte?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No: columna libre al azar con <code>random</code>.</p></div></details>

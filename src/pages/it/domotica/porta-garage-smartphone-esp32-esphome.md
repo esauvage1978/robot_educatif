@@ -2,14 +2,14 @@
 layout: ../../../layouts/ItPost.astro
 title: "Aprire il garage dallo smartphone con ESP32, ESPHome e Home Assistant"
 description: "Tutorial sicuro: relè a contatto pulito sul pulsante della motorizzazione, sensore reed, entità cover in app mobile, YAML ESPHome completo."
-updated: "24 ottobre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
-  - question: "A chi serve questo tutorial?"
-    answer: "A chi segue Aprire il garage dallo smartphone con ESP32, ESPHome e Home Assistant passo dopo passo su Robot Éducatif."
-  - question: "Installare tutto insieme?"
-    answer: "No: verificate ogni passaggio prima di andare avanti."
-  - question: "Dove chiedere aiuto?"
-    answer: "Leggete i link correlati o usate il modulo in fondo alla pagina."
+  - question: "Serve un contatto pulito sul relè?"
+    answer: "Sì: il relè va in parallelo al pulsante a muro a bassa tensione, mai sul 230 V."
+  - question: "Impulso o relè tenuto acceso?"
+    answer: "Un impulso breve, come un clic sul pulsante — lo YAML ESPHome del tutorial lo gestisce."
+  - question: "Come comandare da fuori casa in sicurezza?"
+    answer: "In LAN basta il Wi‑Fi locale; da remoto usate VPN o Nabu Casa, mai la porta di HA esposta senza protezione."
 heroImage: "/images/blog-thumbnails/domotique-hub.png"
 ---
 <section id="cat-answer">
@@ -115,19 +115,18 @@ Documentazione verificata con `esphome config` / compile; cablaggio segue **vost
 
 [Tutte le guide](/it/domotica/)
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Seguite i passaggi in ordine, testate ogni modifica e usate i link qui sotto per andare avanti.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Provate il montaggio su banco con LED prima del bornier del motorizzatore; con il reed affidabile, aggiungete la conferma nell’app Home Assistant e non esponete l’interfaccia di HA su Internet senza VPN.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list">
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">A chi serve questo tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>A chi segue Aprire il garage dallo smartphone con ESP32, ESPHome e Home Assistant passo dopo passo su Robot Éducatif.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Installare tutto insieme?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No: verificate ogni passaggio prima di andare avanti.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Dove chiedere aiuto?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Leggete i link correlati o usate il modulo in fondo alla pagina.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Contatto pulito obbligatorio?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sì: il relè si cabla in parallelo al pulsante a muro a bassa tensione, mai sulla linea 230 V del motore.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Impulso o relè tenuto?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Un impulso corto (~700 ms), come un press sul pulsante — lo YAML ESPHome del tutorial lo fa per voi.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Comando da fuori casa?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sul Wi‑Fi di casa no serve altro; da remoto usate VPN o Nabu Casa — mai port forwarding della porta di HA senza protezione.</p></div></details>
 </div></section>
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
-<h2 id="gt-readalso-boost" class="visually-hidden">Domande frequenti</h2>
+<h2 id="gt-readalso-boost" class="visually-hidden">Da leggere anche</h2>
 <div class="ac-grid">
 <a href="/it/domotica/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Domotica</h3></a>
 <a href="/it/domotica/glossario-domotica/"><img src="/images/products/sonoff-zbdongle-e.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Glossario</h3></a>
 <a href="/it/domotica/"><img src="/images/products/tapo-p110.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Iniziare</h3></a>
 </div>
 </section>
-<aside class="rx-follow"><h3>Resta sul tema</h3><p>Tutorial di robotica educativa, Python e domotica su Robot Éducatif.</p></aside>
 

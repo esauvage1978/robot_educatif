@@ -227,36 +227,6 @@ Der Makeblock mBot ist der übliche erste Roboter für mBlock, etwa für 8 bis 1
 
 *Amazon-Partner — bei qualifizierten Käufen kann eine Provision anfallen, ohne Mehrkosten für Sie.*
 
-## FAQ — mBlock vs Scratch
-
-### Ist mBlock schwieriger als Scratch?
-
-Nicht wirklich. Die Oberfläche ist fast dieselbe. Die zusätzliche Schwierigkeit liegt in der Verbindung zum Roboter (USB, Bluetooth, Treiber) und im Lesen der Hardware: Sensoren und Motoren. Sobald die Verbindung steht, ist Programmieren von derselben Art.
-
-### Kann man leicht von Scratch zu mBlock wechseln?
-
-Ja. Wer Scratch beherrscht, findet sich in etwa 30 Minuten zurecht. Die Blöcke sind dieselben. Nur der Hardware-Teil ändert sich.
-
-### Braucht man zwingend einen Roboter für mBlock?
-
-Nein. Der Modus „Scratch“ funktioniert ohne Roboter, genau wie Scratch. Der Hauptgrund für mBlock bleibt trotzdem, Hardware zu programmieren.
-
-### Funktioniert mBlock mit LEGO-Robotern?
-
-Nein. Mindstorms und SPIKE haben eigene Software. Für LEGO nutzen Sie LEGO Education oder eine Alternative wie EV3 Classroom.
-
-### Ist Scratch wirklich kostenlos? Und mBlock?
-
-Ja. Beide sind vollständig kostenlos. Scratch ist ein Projekt des MIT, bildungsorientiert und ohne Werbung. mBlock ist für private und schulische Nutzung kostenlos: Makeblock verdient an den Robotern, nicht an der Software.
-
-### Kann man mBlock offline nutzen?
-
-Ja. Nach der Installation läuft die App ohne Verbindung. Programmieren und Hochladen auf den Roboter gehen auch ohne WLAN.
-
-### Ersetzt mBlock die Arduino IDE?
-
-Nein. Es ergänzt sie. mBlock erzeugt Arduino-C, das sich exportieren und in der Arduino IDE bearbeiten lässt. Es ist eine Brücke, kein Ersatz.
-
 ## Abschließende Übersichtstabelle
 
 | Kriterium | Scratch | mBlock |
@@ -281,6 +251,12 @@ Scratch und mBlock ergänzen sich. Scratch übt, ein Programm zu durchdenken. mB
 <section class="gt-faq">
 <h2 id="gt-faq-title">Häufige Fragen</h2>
 <details class="gt-fold gt-fold--faq"><summary>Scratch oder mBlock für den ersten Roboter?</summary><p>Scratch ohne Hardware; mBlock mit mBot oder kompatibler Platine.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Ist mBlock schwieriger als Scratch?</summary><p>Oberfläche fast gleich — Schwierigkeit liegt bei USB/Bluetooth/Treibern, nicht bei den Blöcken.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Von Scratch zu mBlock wechseln?</summary><p>Etwa 30 Minuten, wenn Scratch sitzt; nur der Hardware-Teil ist neu.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Roboter Pflicht für mBlock?</summary><p>Nein im Scratch-Modus — sinnvoll wird mBlock erst mit Hardware.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>mBlock mit LEGO?</summary><p>Nein — SPIKE/Mindstorms haben eigene Apps.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>Ist mBlock kostenlos wie Scratch?</summary><p>Ja für Bildung und Zuhause.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Exportiert mBlock echten Code?</summary><p>Ja — Arduino C und Python, anders als reine Scratch-Projekte.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>mBlock offline?</summary><p>Ja nach Installation der Desktop-App.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Exportiert mBlock echten Code?</summary><p>Ja — Arduino C und Python.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Ersetzt mBlock die Arduino IDE?</summary><p>Nein — ergänzt sie; exportiertes C lässt sich dort bearbeiten.</p></details>
 </section>

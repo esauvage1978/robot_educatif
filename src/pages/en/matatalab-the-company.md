@@ -50,7 +50,7 @@ You can look it up on the company's own shop.
 
 Matatalab online shop, where you can buy the Matatalab Pro Set
 
-Or on Amazon: [Check today's price on Amazon](https://www.amazon.com/dp/B07HH4SLZN?tag=roboteducatif-20) (Matatalab Pro Set).
+Or on Amazon: [Check today's price on Amazon](/go/az-us-e701b5b396/) (Matatalab Pro Set).
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Our conclusion</h2>

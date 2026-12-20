@@ -49,6 +49,8 @@ def apply(html_path: str) -> None:
     before = s
     if 'name="rxm"' not in s and 'id="hotfix-full"' not in s:
         raise AssertionError('page 12 ans : attendu HTML déjà transformé par massxf')
+    if 'id="p12-fix"' in s and 'rxm-concl-card' in s:
+        return
 
     # ---- 1. Creality : /go/ cassé → Amazon (tolérant si déjà corrigé)
     if CREALITY_GO in s:
@@ -98,7 +100,7 @@ def apply(html_path: str) -> None:
 
     # ---- 2. Conclusion → carte catalogue + titre st
     m = re.search(
-        r'<section aria-labelledby="gsc-intent-conclusion-title" class="gsc-intent-conclusion"[^>]*>.*?</section>',
+        r'<section[^>]*class="[^"]*gsc-intent-conclusion[^"]*"[^>]*>.*?</section>',
         s,
         re.S,
     )

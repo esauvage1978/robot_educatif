@@ -14,7 +14,7 @@ faqSchema:
     answer: "Link Amazon.it /go/ e confermate il kit CyberPi sulla scheda."
 ---
 
-I link affiliati possono generare una commissione senza costi aggiuntivi per voi.
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/it/">Home</a> · Calendario robot 2026–2027</nav>
 
@@ -75,7 +75,7 @@ I link affiliati possono generare una commissione senza costi aggiuntivi per voi
 </table></div>
 
 
-**Novità robot educativi** da **ottobre 2026** alla **rentrée 2027**: calendario e ordine d'acquisto.
+<strong>Novità robot educativi</strong> da <strong>ottobre 2026</strong> alla <strong>rentrée 2027</strong>: calendario e ordine d'acquisto.
 
 ![Panorama robots éducatifs 2026–2027 — vignette article](/images/blog-thumbnails/robots-educatifs-2026-2027-nouveautes-calendrier-comparatif.webp)
 
@@ -120,13 +120,13 @@ I link affiliati possono generare una commissione senza costi aggiuntivi per voi
 
 ## Ordine consigliato
 
-1. **8–10 anni** → mBot/mBot2 ([confronto](/en/mbot-vs-mbot2/)).
-2. **Sensori** → Thymio 3.
-3. **Liceo modulare** → Blueprint.
+1. <strong>8–10 anni</strong> → mBot/mBot2 ([confronto](/en/mbot-vs-mbot2/)).
+2. <strong>Sensori</strong> → Thymio 3.
+3. <strong>Liceo modulare</strong> → Blueprint.
 
 [Guida](/it/miglior-robot-programmabile-per-bambini/).
 
-Quando una finestra dice «autunno 2026», le slide marketing arrivano prima dello stock scolastico. Thymio 3 e Sphero Blueprint servono alla **programmazione acquisti**, non a far aspettare un bambino di otto anni senza alternativa — tenete un kit intermedio (mBot2) nel frattempo. Le righe Amazon.it in tabella non garantiscono stock distributore UE: ordinate presto per i regali, ma non ritardate un intero laboratorio se servono chassis programmabili questo semestre.
+Quando una finestra dice «autunno 2026», le slide marketing arrivano prima dello stock scolastico. Thymio 3 e Sphero Blueprint servono alla <strong>programmazione acquisti</strong>, non a far aspettare un bambino di otto anni senza alternativa — tenete un kit intermedio (mBot2) nel frattempo. Le righe Amazon.it in tabella non garantiscono stock distributore UE: ordinate presto per i regali, ma non ritardate un intero laboratorio se servono chassis programmabili questo semestre.
 
 <article class="product-box">
 <div class="product-badge">Makeblock</div>

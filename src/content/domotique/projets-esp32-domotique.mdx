@@ -2,26 +2,34 @@
 title: Projets ESP32 pour la domotique avec ESPHome (2026)
 description: "Projets ESP32 + ESPHome pour Home Assistant : température, garage, présence, compteur, fuite, météo, arrosage, sonnette, ouvertures, LED, niveau de sel adoucisseur."
 pubDate: 2026-10-18T00:00:00Z
-updatedDate: 2026-12-04T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "esp32"
 products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 9
 heroImage: "/images/illustrations/projets-esp32-domotique.webp"
+faqSchema:
+  - question: "Ce contenu cible-t-il Home Assistant en local ?"
+    answer: "Oui pour nos réglages ; Homey et Jeedom selon protocole et apps."
+  - question: "Faut-il un abonnement cloud ?"
+    answer: "Non pour le cœur local décrit ici ; évitez les intégrations cloud-only."
+  - question: "Quel budget indicatif ?"
+    answer: "Souvent 80–200 € pour un premier hub documenté plus capteur ou prise."
 ---
 
 import ProductBox from '../../components/ProductBox.astro';
 import Esp32ProjectsHubGrid from '../../components/Esp32ProjectsHubGrid.astro';
 
+
+> **Réponse directe (décembre 2026)** — **ESPHome + ESP32** : commencez par un capteur USB (température), validez l’entité dans Home Assistant, puis seulement un relais ou la présence mmWave. Protocole **Wi-Fi** + **ESPHome** ; matériel ESP32 et capteurs. **Home Assistant** natif ; **Homey**/**Jeedom** en pont. Budget ~20–60 €. **Verdict** : DIY local.
+
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p><strong>ESPHome + ESP32</strong> : commencez par un capteur USB (température), validez l’entité dans Home Assistant, puis seulement un relais ou la présence mmWave.</p>
+<p><strong>ESPHome + ESP32</strong> : commencez par un capteur USB (température), validez l’entité dans Home Assistant, puis seulement un relais ou la présence mmWave. Protocole <strong>Wi-Fi</strong> + <strong>ESPHome</strong> ; matériel ESP32 et capteurs. <strong>Home Assistant</strong> natif ; <strong>Homey</strong>/<strong>Jeedom</strong> en pont. Budget ~20–60 €. <strong>Verdict</strong> : DIY local.</p>
 </div><div class="ans-i"><img src="/images/illustrations/projets-esp32-domotique.webp" alt="Projets ESP32 pour la domotique avec ESPHome (2026)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
-Un **ESP32 flashé avec ESPHome** est une petite carte électronique équipée du Wi-Fi (l'ESP32) à laquelle ESPHome, un logiciel qui prépare son programme à partir d'un simple fichier de configuration, donne un rôle précis. Selon ce que vous lui branchez, elle devient un capteur, un relais, un détecteur ou une lumière visible dans Home Assistant, le logiciel libre qui réunit vos appareils connectés. Chacun des projets ci-dessous a sa propre page : matériel avec quantités, schéma de câblage, fichier YAML complet, étapes avec vérification, intégration Home Assistant et dépannage. Si vous débutez, commencez par un projet de niveau Débutant et lisez d'abord les quatre guides de base, qui expliquent les mots et les gestes communs à tous les montages.
-
-Les prix du matériel changent souvent : les budgets indiqués sont des **estimations à vérifier chez le vendeur**, jamais des prix constatés.
+Hub de **12+ projets ESP32 + ESPHome** : chaque fiche inclut BOM, schéma, YAML et dépannage. Commencez par le [capteur température](/domotique/esp32-esphome-capteur-temperature/) puis relais ou garage. Budgets = estimations à vérifier chez le vendeur.
 
 ## Quel projet pour quel besoin ?
 

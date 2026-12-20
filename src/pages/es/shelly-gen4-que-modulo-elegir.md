@@ -125,6 +125,8 @@ Fuentes: fichas KB [Shelly 1 Gen4](https://kb.shelly.cloud/knowledge-base/shelly
 <div class="cmp-foot"><a class="cta v" href="https://www.shelly.com/es/products/shelly-2pm-gen4" target="_blank" rel="noopener noreferrer"><span>Tienda Shelly</span></a></div><p class="when">enlace oficial Shelly</p></article>
 </div></div>
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <div class="rx"><div class="cmp rx-one"><article class="cmp-c v"><div class="brand"><b>Shelly</b> · 1PM Gen4</div>
@@ -151,7 +153,7 @@ Todos los modelos se venden en la tienda oficial Shelly España, que el 23 de oc
 
 **En resumen:** 1 Gen4 para mandar, 1PM Gen4 para mandar y medir, 2PM para dos canales o persianas, i4 para pulsadores, 1L si no hay neutro.
 
-<h2 id="faq">FAQ</h2>
+<h2 id="faq">Preguntas frecuentes</h2>
 
 ### ¿Puedo usar solo Zigbee sin Wi‑Fi?
 Sí: los Gen4 exponen Zigbee 3.0 y Matter; en Home Assistant añádelos como Zigbee o vía integración Shelly Wi‑Fi.

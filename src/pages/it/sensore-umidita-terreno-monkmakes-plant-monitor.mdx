@@ -2,7 +2,7 @@
 layout: ../../layouts/ItPost.astro
 title: "Sensore di umidità del terreno MonkMakes Plant Monitor: misure reali prima e dopo l'irrigazione"
 description: "Il Plant Monitor di MonkMakes misura umidità del terreno, umidità dell'aria e temperatura e risponde via UART. Le mie misure su una dracena: 21 % prima dell'irrigazione, 100 % subito dopo."
-updated: "11 dicembre 2026"
+updated: "19 dicembre 2026"
 shareTitle: "Plant Monitor MonkMakes: l'umidità del terreno passa dal 21 % al 100 % con l'irrigazione"
 shareDescription: "Come dialoga il Plant Monitor in seriale e cosa misura davvero nel vaso di una dracena."
 heroImage: "/images/blog/plant-monitor-esp32/sonde-plant-monitor-dans-le-pot.webp"
@@ -33,7 +33,7 @@ export const Fig = ({ n, alt, cap }) => (
 
 *Disponibile anche in [francese](/capteur-humidite-sol-monkmakes-plant-monitor/) e in [inglese](/en/monkmakes-plant-monitor-soil-moisture-sensor/).*
 
-Dopo [l'unboxing dei moduli MonkMakes](/it/unboxing-monkmakes-plant-monitor/), passiamo alla prova: ho piantato il **Plant Monitor** nel vaso della dracena del mio ufficio per sapere quando annaffiarla. Ecco come comunica e cosa ha misurato l'11 dicembre 2026.
+Dopo [l'unboxing dei moduli MonkMakes](/it/unboxing-monkmakes-plant-monitor/), passiamo alla prova: ho piantato il <strong>Plant Monitor</strong> nel vaso della dracena del mio ufficio per sapere quando annaffiarla. Ecco come comunica e cosa ha misurato l'11 dicembre 2026.
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
@@ -49,11 +49,11 @@ Dopo [l'unboxing dei moduli MonkMakes](/it/unboxing-monkmakes-plant-monitor/), p
 <Fig n="sonde-plant-monitor-dans-le-pot" alt="Sonda del Plant Monitor infilata nel terriccio della dracena, con l'elettronica fuori dalla terra" cap="La sonda piantata, l'elettronica sopra il terriccio." />
 </Grid>
 
-Ho infilato la sonda nel terriccio lasciando tutta l'elettronica all'aria, poi ho pressato un po' la terra intorno perché facesse un buon contatto. Il sensore di temperatura e umidità dell'aria si trova sulla scheda, quindi **a filo del vaso**: i suoi valori descrivono l'aria intorno alla pianta, non necessariamente quella di tutta la stanza.
+Ho infilato la sonda nel terriccio lasciando tutta l'elettronica all'aria, poi ho pressato un po' la terra intorno perché facesse un buon contatto. Il sensore di temperatura e umidità dell'aria si trova sulla scheda, quindi <strong>a filo del vaso</strong>: i suoi valori descrivono l'aria intorno alla pianta, non necessariamente quella di tutta la stanza.
 
 ## Un dialogo seriale molto semplice
 
-Il Plant Monitor si comanda via **seriale (UART) a 9600 baud, 8N1**. Secondo il datasheet di MonkMakes, ogni comando è una sola lettera, senza a capo:
+Il Plant Monitor si comanda via <strong>seriale (UART) a 9600 baud, 8N1</strong>. Secondo il datasheet di MonkMakes, ogni comando è una sola lettera, senza a capo:
 
 - `w` restituisce l'umidità del terreno, da 0 a 100 %;
 - `t` restituisce la temperatura in °C;
@@ -77,13 +77,13 @@ Qui la sonda non era ancora piantata: per questo l'umidità del terreno è a 0. 
 <Fig n="homey-apres-arrosage" alt="Scheda Dragonnier bureau nell'app Homey dopo l'irrigazione: umidità dell'aria 71,4 %, umidità del terreno 100 %, temperatura 22,1 °C" cap="Subito dopo l'irrigazione: 100 %." />
 </Grid>
 
-Con la sonda in posizione, il Plant Monitor ha indicato **dal 21 al 22 % di umidità del terreno**, con **24,3 °C** e **63,6 % di umidità dell'aria** a filo del vaso. Dopo l'irrigazione, l'umidità del terreno è salita al **100 %** in pochi secondi. La sonda reagisce in modo netto: resta da osservare, giorno dopo giorno, con che velocità scende il valore per scegliere la giusta soglia di allerta.
+Con la sonda in posizione, il Plant Monitor ha indicato <strong>dal 21 al 22 % di umidità del terreno</strong>, con <strong>24,3 °C</strong> e <strong>63,6 % di umidità dell'aria</strong> a filo del vaso. Dopo l'irrigazione, l'umidità del terreno è salita al <strong>100 %</strong> in pochi secondi. La sonda reagisce in modo netto: resta da osservare, giorno dopo giorno, con che velocità scende il valore per scegliere la giusta soglia di allerta.
 
 Anche l'umidità dell'aria è salita dopo l'irrigazione: è logico, perché il sensore si trova proprio sopra la terra bagnata. Per comandare un riscaldamento con la temperatura, conviene confrontarla per qualche giorno con un termometro posto nella stanza.
 
 ## Collegare il sensore alla domotica
 
-Per ricevere queste misure sul mio **Homey Pro**, ho collegato il Plant Monitor a un ESP32 con ESPHome, che lo interroga ogni 10 secondi. Tutto è spiegato nei [miei primi passi con l'ESP32 ed ESPHome](/it/primi-passi-esp32-esphome-homey-pro/), fino al Flow Homey che mi invia una notifica quando l'umidità del terreno scende sotto il 15 %.
+Per ricevere queste misure sul mio <strong>Homey Pro</strong>, ho collegato il Plant Monitor a un ESP32 con ESPHome, che lo interroga ogni 10 secondi. Tutto è spiegato nei [miei primi passi con l'ESP32 ed ESPHome](/it/primi-passi-esp32-esphome-homey-pro/), fino al Flow Homey che mi invia una notifica quando l'umidità del terreno scende sotto il 15 %.
 
 ## Per approfondire
 
@@ -93,7 +93,7 @@ Per ricevere queste misure sul mio **Homey Pro**, ho collegato il Plant Monitor 
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
-<div class="rx"><article class="cmp-c v"><div class="feat"><p>Il Plant Monitor risponde bene in UART e reagisce all’irrigazione; il valore arriva collegandolo a ESPHome o Homey con una soglia calibrata.</p></div></article></div>
+<p>Rileggete la pagina il giorno dell'acquisto: titoli Amazon e bundle cambiano spesso senza preavviso.</p>
 </section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">FAQ</h2>

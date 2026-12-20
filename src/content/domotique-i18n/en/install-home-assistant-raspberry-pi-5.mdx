@@ -2,16 +2,35 @@
 title: "Install Home Assistant on Raspberry Pi 5: Complete Guide 2026"
 description: "Step-by-step tutorial: Install Home Assistant OS on Raspberry Pi 5, boot NVMe, network configuration, HACS, backups, Zigbee dongles, secure remote access. Updated October 2026."
 pubDate: 2026-10-18T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "home-assistant"
 products: ["raspberry-pi-5", "sonoff-zbdongle-e"]
 priority: 3
 lang: "en"
 frSlug: "home-assistant-raspberry-pi-5-installation"
+faqSchema:
+  - question: "Is this aimed at local Home Assistant?"
+    answer: "Yes for our steps; Homey and Jeedom depend on protocol and apps."
+  - question: "Do I need a cloud subscription?"
+    answer: "Not for the local core described here."
+  - question: "Typical budget?"
+    answer: "Often €80–200 for a documented hub plus sensor or plug."
 ---
+
+
+> **Direct answer (December 2026)** — Flash **Home Assistant OS** for **Raspberry Pi 5** (SD or NVMe), finish onboarding, then add a **Zigbee** USB key (**ZHA** or **Zigbee2MQTT**) or **ESPHome** nodes. Hardware: Pi 5, PSU, storage. Native **Home Assistant** hub. Budget ~€100–150. **Verdict**: best open local hub on Pi 5.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans rxm-noimg"><div class="ans-t">
+<h2 id="cat-answer-title">Direct answer</h2>
+<p>Flash <strong>Home Assistant OS</strong> for <strong>Raspberry Pi 5</strong> (SD or NVMe), finish onboarding, then add a <strong>Zigbee</strong> USB key (<strong>ZHA</strong> or <strong>Zigbee2MQTT</strong>) or <strong>ESPHome</strong> nodes. Hardware: Pi 5, PSU, storage. Native <strong>Home Assistant</strong> hub. Budget ~€100–150. <strong>Verdict</strong>: best open local hub on Pi 5.</p>
+</div></div></div>
+</section>
+
 
 import ProductBox from '../../../components/ProductBox.astro';
 
-Install **Home Assistant on [Raspberry Pi](/en/raspberry-pi-brand/) 5** became very simple in 2026 thanks to the **Raspberry Pi Imager** and direct boot on NVMe SSD. This complete guide accompanies you from the purchase of hardware to the first automation, with network configuration, backups, HACS, Zigbee dongles and secure remote access.
+**Home Assistant OS** on **[Raspberry Pi 5](/en/raspberry-pi-brand/)** via **Raspberry Pi Imager** (microSD or **NVMe** boot): onboarding, backups, **HACS**, adding **Zigbee 3.0** with **ZHA** or **Zigbee2MQTT** (+ USB extension), and safe remote access (no raw port 8123 on the Internet).
 
 ## Recommended equipment
 
@@ -728,24 +747,8 @@ Creating Reverse Automation:
 <p class="shelly-encart-note">Affiliate link: if you buy via this link, the site may collect a commission, at no extra cost to you.</p>
 </div>
 
-## To go further
+**Next:** [Green vs Pi 5](/en/smart-home/home-assistant-green-vs-raspberry-pi-5/), [Zigbee dongle](/en/smart-home/best-zigbee-dongle-home-assistant/), [ZHA vs Zigbee2MQTT](/en/smart-home/zigbee2mqtt-vs-zha-home-assistant/), [first Zigbee sensor](/en/smart-home/zigbee-temperature-sensor/), [ESP32 temperature DIY](/en/smart-home/esp32-esphome-temperature-sensor/).
 
-- [Compare Home Assistant Green vs Raspberry Pi 5](/en/smart-home/home-assistant-green-vs-raspberry-pi-5/) : choose the right material according to profile
-- [Best Zigbee dongle for Home Assistant](/en/smart-home/best-zigbee-dongle-home-assistant/): ZBDongle-E, ZBT-2, ConBee II
-- [Zigbee temperature sensor](/en/smart-home/zigbee-temperature-sensor/): first devices to pair
-- [Connected plug Zigbee](/en/smart-home/smart-plugs-uk-us/): create repeater mesh
-- [ESP32 + ESPHome temperature sensor](/en/smart-home/esp32-esphome-temperature-sensor/): alternative DIY
-- [Home automation hub](/en/smart-home/): back home section
+**Pi sensor tutorials:** [SCD41 CO₂](/en/smart-home/raspberry-pi-co2-scd41-home-assistant/), [BME280 weather](/en/smart-home/raspberry-pi-weather-station-bme280/), [PIR lighting](/en/smart-home/raspberry-pi-pir-motion-sensor-lighting/), [door notification](/en/smart-home/raspberry-pi-door-sensor-notification/). Power outage: [UPS / backup power](/en/smart-home/home-assistant-backup-power-ups/).
 
----
-
-*Affiliation: Amazon links with tag manuso06-21, commission 3% category Electronics. Price October 2026, indicative. Our selection based on research, without physical tests.*
-
-## Sensor tutorials on Raspberry Pi
-
-- [CO2 sensor SCD41 + Home Assistant](/en/smart-home/raspberry-pi-co2-scd41-home-assistant/)
-- [BME280 weather station with history](/en/smart-home/raspberry-pi-weather-station-bme280/)
-- [PIR presence detector for lighting](/en/smart-home/raspberry-pi-pir-motion-sensor-lighting/)
-- [Door opening sensor with notification](/en/smart-home/raspberry-pi-door-sensor-notification/)
-
-To keep the smart home running during a power outage: [Electric Emergency for Home Assistant](/en/smart-home/home-assistant-backup-power-ups/).
+Amazon links may use affiliate tags. Hardware notes from docs and community practice (October 2026).

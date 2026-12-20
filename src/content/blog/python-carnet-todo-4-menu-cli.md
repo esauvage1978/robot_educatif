@@ -32,7 +32,14 @@ Le [modèle](/python-carnet-todo-3-modele-donnees/) est prêt : il faut une **in
 <p><strong>Boucle while</strong> autour d’un menu 1–5 : lister, ajouter, basculer ou supprimer par <code>id</code>, avec <code>int(input)</code> protégé par <code>try/except</code>.</p>
 </div><div class="ans-i"><img src="/images/illustrations/python-carnet-todo-4-menu-cli.webp" alt="Menu Todo Python en ligne de commande" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
-<section class="gt-points"><h2 id="gt-points-title">Les points à vérifier</h2><ul><li>ValueError sur les id invalides</li><li>Quitter sans planter la boucle</li><li>Appeler les fonctions du chapitre 3</li></ul></section>
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Les points à vérifier</h2>
+<div class="gt-points__grid">
+<div class="gt-point"><h3>Ids</h3><p><code>try/except ValueError</code> sur chaque <code>int(input)</code> d’id.</p></div>
+<div class="gt-point"><h3>Boucle</h3><p>Option 5 quitte avec <code>break</code> sans laisser une exception remonter.</p></div>
+<div class="gt-point"><h3>Modèle</h3><p>Réutilisez les fonctions du <a href="/python-carnet-todo-3-modele-donnees/">chapitre 3</a> sans dupliquer la logique JSON.</p></div>
+</div>
+</section>
 
 ## 1. Afficher la liste
 

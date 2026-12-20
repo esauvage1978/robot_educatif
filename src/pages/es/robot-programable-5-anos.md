@@ -102,6 +102,8 @@ Elegir robot con tablet «para crecer» — a los 5 la app es su tarea. Copiar u
 
 [Matatalab](/es/marca-matatalab/) · [Resumen por edad](/es/mejor-robot-programable-para-ninos/).
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <p><strong>Nuestra elección:</strong> Primeras flechas → Botley. Tarjetas e historia → Tale-Bot Pro. Presupuesto → Code &amp; Go. Sin pantalla el mismo día.</p>

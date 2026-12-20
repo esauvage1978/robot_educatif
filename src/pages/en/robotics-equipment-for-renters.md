@@ -15,7 +15,7 @@ updated: "8 November 2026"
 
 *Affiliate disclosure: Amazon affiliate links on this page may earn us a commission, at no extra cost to you. Prices are from our marketplace extract of 8 November 2026, 18:27 Paris time. They move. This page is in English for several countries: pound prices are UK listings, not a conversion, and not a US or Canadian price.*
 
-A renter can learn robotics with a battery or USB robot that lives in one box and leaves with you. The deciding fact is free floor, not the longest spec sheet. With less than a clear metre, [Codey Rocky](https://www.amazon.com/dp/B07CGH8NZ7?tag=roboteducatif-20) was £100 on 8 November 2026 and stays on a desk. With a clear metre, and AA cells bought separately, the [mBot](https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20) was £53 the same day. A teenager or adult who wants to see the wires starts from the [ELEGOO V4.0 page](https://www.elegoo.com/products/elegoo-smart-robot-car-kit-v-4-0) and checks that the UK listing title says V4.0 before paying. Resin, a laser, an arm screwed into the wall, and an in-wall electrical module stay out.
+A renter can learn robotics with a battery or USB robot that lives in one box and leaves with you. The deciding fact is free floor, not the longest spec sheet. With less than a clear metre, [Codey Rocky](/go/az-us-fa58a49c77/) was £100 on 8 November 2026 and stays on a desk. With a clear metre, and AA cells bought separately, the [mBot](/go/az-us-eada3cacef/) was £53 the same day. A teenager or adult who wants to see the wires starts from the [ELEGOO V4.0 page](https://www.elegoo.com/products/elegoo-smart-robot-car-kit-v-4-0) and checks that the UK listing title says V4.0 before paying. Resin, a laser, an arm screwed into the wall, and an in-wall electrical module stay out.
 
 Smart-home gear that plugs in without drilling is a different question: [smart home for renters](/en/smart-home/smart-home-renters-no-drilling/). Age, without the tenancy constraint, starts at [the best programmable robot for kids](/en/best-programmable-robot-for-kids/).
 
@@ -70,21 +70,21 @@ Figures are amazon.com prices on 8 November 2026, 18:27 Paris time. We did not a
 <th scope="col">Who it suits</th>
 </tr></thead><tbody>
 <tr>
-<td data-label="Model"><span class="td-val"><a href="https://www.amazon.com/dp/B07CGH8NZ7?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Codey Rocky</a></span></td>
+<td data-label="Model"><span class="td-val"><a href="/go/az-us-fa58a49c77/" rel="sponsored nofollow noopener" target="_blank">Codey Rocky</a></span></td>
 <td data-label="Where it lives"><span class="td-val">Desk. About 10 cm on a side</span></td>
 <td data-label="Power"><span class="td-val">950 mAh battery included</span></td>
 <td data-label="Price"><span class="td-val">£100</span></td>
 <td data-label="Who it suits"><span class="td-val">A child, little floor</span></td>
 </tr>
 <tr>
-<td data-label="Model"><span class="td-val"><a href="https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">mBot</a></span></td>
+<td data-label="Model"><span class="td-val"><a href="/go/az-us-eada3cacef/" rel="sponsored nofollow noopener" target="_blank">mBot</a></span></td>
 <td data-label="Where it lives"><span class="td-val">Floor, then a box</span></td>
 <td data-label="Power"><span class="td-val">4 AA cells not included, or an optional pack</span></td>
 <td data-label="Price"><span class="td-val">£53</span></td>
 <td data-label="Who it suits"><span class="td-val">A child, a clear metre</span></td>
 </tr>
 <tr>
-<td data-label="Model"><span class="td-val"><a href="https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">mBot2</a></span></td>
+<td data-label="Model"><span class="td-val"><a href="/go/az-us-ec1bc8bab3/" rel="sponsored nofollow noopener" target="_blank">mBot2</a></span></td>
 <td data-label="Where it lives"><span class="td-val">Floor. 9 × 18 × 13 cm</span></td>
 <td data-label="Power"><span class="td-val">2,500 mAh battery included</span></td>
 <td data-label="Price"><span class="td-val">Around £130 — check today's price</span></td>
@@ -98,14 +98,14 @@ Figures are amazon.com prices on 8 November 2026, 18:27 Paris time. We did not a
 <td data-label="Who it suits"><span class="td-val">Teen or adult, wiring</span></td>
 </tr>
 <tr>
-<td data-label="Model"><span class="td-val"><a href="https://www.amazon.com/dp/B07GVD6GQH?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">Penguin Bot V2.0</a></span></td>
+<td data-label="Model"><span class="td-val"><a href="/go/az-us-f281ebc0fb/" rel="sponsored nofollow noopener" target="_blank">Penguin Bot V2.0</a></span></td>
 <td data-label="Where it lives"><span class="td-val">Desk</span></td>
 <td data-label="Power"><span class="td-val">USB</span></td>
-<td data-label="Price"><span class="td-val"><a href="https://www.amazon.com/dp/B07GVD6GQH?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">See today's price</a></span></td>
+<td data-label="Price"><span class="td-val"><a href="/go/az-us-f281ebc0fb/" rel="sponsored nofollow noopener" target="_blank">See today's price</a></span></td>
 <td data-label="Who it suits"><span class="td-val">A short stay, a small budget</span></td>
 </tr>
 <tr>
-<td data-label="Model"><span class="td-val"><a href="https://www.amazon.com/dp/B0BBZY9L59?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">CyberPi</a></span></td>
+<td data-label="Model"><span class="td-val"><a href="/go/az-us-b5314845bf/" rel="sponsored nofollow noopener" target="_blank">CyberPi</a></span></td>
 <td data-label="Where it lives"><span class="td-val">A pocket. No chassis</span></td>
 <td data-label="Power"><span class="td-val">USB</span></td>
 <td data-label="Price"><span class="td-val">Around £45–50 — check today's price</span></td>
@@ -123,15 +123,15 @@ Figures are amazon.com prices on 8 November 2026, 18:27 Paris time. We did not a
 
 **ELEGOO Smart Robot Car V4.0.** The [official page](https://www.elegoo.com/products/elegoo-smart-robot-car-kit-v-4-0) titles the kit “With Camera”, rates it 13+, and describes XH2.54 connectors, line tracking, an ultrasonic sensor, an infrared remote and phone control. It does not describe a soldering step. We have not opened a box. Confirm the camera on the listing you actually buy, because the official title mentions one and some marketplace titles do not. Arduino context: [Arduino robot kit for kids](/en/arduino-robot-kit-for-kids/) and [ELEGOO](/en/elegoo-brand/).
 
-**Penguin Bot.** The UK listing title matches the white V2.0 biped. [See today's price](https://www.amazon.com/dp/B07GVD6GQH?tag=roboteducatif-20) It stays on the desk. It does not carry the sensors of a car.
+**Penguin Bot.** The UK listing title matches the white V2.0 biped. [See today's price](/go/az-us-f281ebc0fb/) It stays on the desk. It does not carry the sensors of a car.
 
 **CyberPi.** Around £45–50 — check today's price on Amazon. A board with a screen, not a driving robot. It goes in a bag when the floor is already full. Overview: [CyberPi](/en/makeblock-cyberpi-overview/).
 
-Two more lines from the same extract are for tabletop electronics, not a driving robot. The [official Arduino Starter Kit K000007](https://www.amazon.com/dp/B009UKZV0A?tag=roboteducatif-20) is typically around £70 — check today's price — with an English project book named in the title. Loose parts belong in a closed bag from the first evening, or they vanish on moving day.
+Two more lines from the same extract are for tabletop electronics, not a driving robot. The [official Arduino Starter Kit K000007](/go/az-us-b599587efb/) is typically around £70 — check today's price — with an English project book named in the title. Loose parts belong in a closed bag from the first evening, or they vanish on moving day.
 
-The [Freenove 4WD ESP32 car](https://www.amazon.com/dp/B08X6PTQFM?tag=roboteducatif-20) is usually around £55 — check today's price on Amazon. The title says the ESP32-CAM board is in the box, with line tracking and obstacle avoidance. We have not built it. The title is in English, and the board’s Wi-Fi brings you back to whose router it is.
+The [Freenove 4WD ESP32 car](/go/az-us-6e29e4e95b/) is usually around £55 — check today's price on Amazon. The title says the ESP32-CAM board is in the box, with line tracking and obstacle avoidance. We have not built it. The title is in English, and the board’s Wi-Fi brings you back to whose router it is.
 
-The Raspberry Pi 5 4 GB is the board on its own. [See today's price](https://www.amazon.com/dp/B0CK3L9WD3?tag=roboteducatif-20) The [Freenove 4WD kit for Pi](https://www.amazon.com/dp/B07YD2LT9D?tag=roboteducatif-20) is typically around £60 — check today's price — and the title says the Pi is not included. Add the power supply and the microSD on the day you buy. Those lines are not a finished robot. Memory sizes: [Pi 5, which RAM](/en/raspberry-pi-5-which-ram/).
+The Raspberry Pi 5 4 GB is the board on its own. [See today's price](/go/az-us-e62ca2a0e8/) The [Freenove 4WD kit for Pi](/go/az-us-ffbfb6b3a1/) is typically around £60 — check today's price — and the title says the Pi is not included. Add the power supply and the microSD on the day you buy. Those lines are not a finished robot. Memory sizes: [Pi 5, which RAM](/en/raspberry-pi-5-which-ram/).
 
 ### Two stays, in pounds
 

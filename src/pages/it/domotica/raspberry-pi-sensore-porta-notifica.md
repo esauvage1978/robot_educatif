@@ -3,13 +3,13 @@ layout: ../../../layouts/ItPost.astro
 title: "Sensore apertura porta (reed) su Raspberry Pi con notifica smartphone"
 description: "Contatto magnetico su Raspberry Pi 4 o 5: push gratuito con ntfy ed entità Home Assistant via MQTT. Codice gpiozero completo."
 heroImage: "/images/schemas/ha-aspirateur.svg"
-updated: "24 ottobre 2026"
+updated: "19 dicembre 2026"
 ---
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
-<h2 id="cat-answer-title">The answer in 30 seconds</h2>
-<p>Reed switch on Raspberry Pi sends ntfy push on open and optional MQTT to Home Assistant.</p>
+<h2 id="cat-answer-title">La risposta in 30 secondi</h2>
+<p>Contatto reed sul <strong>Raspberry Pi</strong>, notifica push <strong>ntfy</strong> all’apertura e, opzionale, entità MQTT in Home Assistant.</p>
 </div><div class="ans-i"><img src="/images/schemas/ha-aspirateur.svg" alt="illustration" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
@@ -82,5 +82,5 @@ Vedi [PIR e luci](/it/domotica/raspberry-pi-sensore-movimento-luci/), [Zigbee2MQ
 
 [Tutte le guide](/it/domotica/)
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Reed contact on Pi with ntfy is a cheap local alert; add MQTT for Home Assistant state.</p></div></article></div></section>
-<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Is ntfy free?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Yes with mobile apps.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee instead?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>If you cannot wire to the Pi.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Which GPIO?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>See tutorial pin choice.</p></div></details></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Reed sul Pi con ntfy è un avviso locale economico; aggiungete MQTT se volete lo stato in Home Assistant.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">ntfy è gratuito?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sì, con app mobili e server self-hosted opzionale.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Meglio Zigbee?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Se non potete portare un filo fino al Pi — altrimenti il reed cablato è più diretto.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Quale GPIO?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Seguite il pin indicato nel tutorial e verificate con <code>gpiozero</code> prima del servizio systemd.</p></div></details></div></section>

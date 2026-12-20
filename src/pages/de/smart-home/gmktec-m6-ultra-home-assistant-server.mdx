@@ -25,16 +25,16 @@ export const Photo = ({src, alt, caption, portrait}) => (
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
-<p><strong>GMKtec M6 Ultra als Smart-Home-Server: Home Assistant, Homey und lokaler Sprachassistent</strong> — Ich habe den Mini-PC GMKtec M6 Ultra zu meinem Smart-Home-Server gemacht: Home Assistant in einer VM (2 Kerne, 2 GB, nach 59 s bereit), Auslesen des Homey Pro über die lokale API und ein Sprachassistent mit Whisper + Piper, der in 1,1 bis 1,3 s antwortet. Messwerte, Verarbeitung und Grenzen.</p>
+<p><strong>GMKtec M6 Ultra</strong> dauerhaft als Server: HA-VM in <strong>59 s</strong> bereit, Homey-Pro-API lokal, Sprachantwort mit Whisper+Piper in <strong>1,1–1,3 s</strong> — Messwerte und Grenzen aus dem Test.</p>
 </div><div class="ans-i"><img src="/images/domotique/gmktec/gmktec-m6-ultra-en-marche.webp" alt="GMKtec M6 Ultra als Smart-Home-Server: Home Assistant, Homey und lokaler Sprachassistent" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Drei Punkte vor dem Start</h2>
 <ul>
-<li>Voraussetzungen noch einmal lesen</li>
-<li>Zuerst eine Mini-Version testen</li>
-<li>Sicherungskopie der Dateien behalten</li>
+<li>Windows-Host bleibt an — VM-Ressourcen (2 Kerne/2 GB) nicht unterschätzen</li>
+<li>Homey-API-Schlüssel lokal speichern, nicht in öffentliche Flows</li>
+<li>USV sinnvoll, wenn HA und Homey von diesem PC abhängen</li>
 </ul>
 </section>
 
@@ -220,29 +220,31 @@ Und für schwerere Aufgaben, als es der M6 Ultra mit 16 GB zulässt:
 - ein Server, der alles zugleich macht (große KI-Modelle, Kameras mit Erkennung, mehrere VMs): der [GMKtec EVO-X2 (Ryzen AI Max+ 395, 64 GB)](/go/az-de-f90494ae3e/), in einer anderen Preisklasse.
 
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Schritt für Schritt vorgehen, jede Änderung testen, dann die Links unten nutzen.</p></div></article></div>
-</section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
 <div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Für wen ist dieses Tutorial?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Für Einsteiger und Fortgeschrittene, die GMKtec M6 Ultra als Smart-Home-Server: Home Assistant, Homey und lokaler Sprachassistent Schritt für Schritt auf Robot Éducatif durchgehen.</p></div>
+<summary><span class="gt-fold__label">HA und Homey parallel?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>Ja — VM für HA, Homey Pro per API; der M6 Ultra kann beides dauerhaft hosten.</p></div>
 </details>
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Alles auf einmal installieren?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Nein — jede Etappe einzeln prüfen.</p></div>
+<summary><span class="gt-fold__label">RAM aufrüsten?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>16 GB reicht für HA-VM + Whisper; 32 GB-Kit siehe Upgrade-Abschnitt oben.</p></div>
 </details>
 <details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Wo Hilfe finden?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Verlinkte Lektionen unten oder das Formular am Artikelende.</p></div>
+<summary><span class="gt-fold__label">Stromausfall?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
+<div class="gt-fold__answer"><p>USV empfohlen — [Notstrom für HA](/de/smart-home/home-assistant-notstrom-usv/).</p></div>
 </details>
 </div>
 </section>
 
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Wer HA, Homey-Auslesen und lokale Sprache in einem Gerät will, bekommt mit dem <strong>M6 Ultra</strong> messbare Latenzen (59 s HA-Start, ~1,2 s Sprache) — kein Ersatz für eine dedizierte Green-Box, aber stark als Zweit-Server oder KI-Host.</p>
+</section>
+
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
-<h2 id="gt-readalso-boost" class="visually-hidden">Häufige Fragen</h2>
+<h2 id="gt-readalso-boost" class="visually-hidden">Lesen Sie auch</h2>
 <div class="ac-grid">
 <a href="/de/python-kurs/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Python-Kurs</h3></a><a href="/de/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/de/smart-home/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Smart Home</h3></a>
 </div>

@@ -129,22 +129,17 @@ Weiter: [Einstieg](/de/smart-home/einstieg/), [Solar-Außenkamera](/de/smart-hom
 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p>Ohne Messung täuschen VA-Angaben. Kurztest nach NUT/MQTT-Einrichtung, dann automatisches Herunterfahren bevor die Zelle leer ist—so überlebt die SD-Karte den nächsten Ausfall.</p>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="faq" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee braucht Netzstrom an Steckdosen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Router-Steckdosen halten das Mesh — ohne sie fallen entfernte Batterie-Sensoren aus. Karte in ZHA/Z2M prüfen.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">USV oder Powerstation?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>USV + NUT für Pi/Green; Powerstation für Fritzbox/Switch mit 230 V. Verbrauch zuerst messen.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Test ohne Risiko?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>USV-Stecker bei voller Ladung kurz ziehen (nicht den FI), Autonomie notieren, Shutdown-Automation feintunen.</p></div></details>
+</div>
 </section>
 
-## FAQ
-
-### Braucht Zigbee wirklich Strom auf Steckdosen?
-
-Ja für Router-Steckdosen: entfernte Batterie-Sensoren fallen aus, wenn keine powered Router da sind. Karte in ZHA/Z2M prüfen.
-
-### USV oder Powerstation?
-
-USV mit NUT passt bei wenigen Watt am Pi; Powerstation liefert 230 V für Fritzbox und Switch. Messen Sie zuerst.
-
-### Wie testen ohne Risiko?
-
-Stecker der USV/Station ziehen wenn voll geladen, nicht den FI—kurz halten, Autonomie notieren, Shutdown-Automation anpassen.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>VA-Werte allein täuschen. Nach NUT/MQTT einmal Last abziehen und Shutdown automatisieren — SD/NVMe und Kohle-Backup überleben so den nächsten Stromausfall.</p>
+</section>
 

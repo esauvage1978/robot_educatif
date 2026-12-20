@@ -2,16 +2,35 @@
 title: Flash an ESP32 with ESPHome (USB, boot)
 description: "First ESP32-C6 flash with ESPHome: USB cable, CP210x/CH340 drivers, ESPHome Web, boot mode and fixes. Parts list, GPIO wiring, ESPHome YAML and Home Assist"
 pubDate: 2026-10-30T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "esp32"
 products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 7
 lang: "en"
 frSlug: "flasher-code-esp32-esphome"
+faqSchema:
+  - question: "Is this aimed at local Home Assistant?"
+    answer: "Yes for our steps; Homey and Jeedom depend on protocol and apps."
+  - question: "Do I need a cloud subscription?"
+    answer: "Not for the local core described here."
+  - question: "Typical budget?"
+    answer: "Often €80–200 for a documented hub plus sensor or plug."
 ---
 
-**Flashing** an ESP32 board means writing its program into its memory for the first time. This first write must go through a USB cable, because a brand-new board knows neither your Wi-Fi network nor ESPHome, the software that prepares that program from a configuration file called YAML (a plain text that describes what the board must do). After that, every update goes over the network without a cable, which is called an [OTA update](/en/smart-home/esphome-ota-updates/). This tutorial walks you step by step through that first flash with an ESP32-C6 DevKitC-1, a small electronic board with Wi-Fi, from a Windows, macOS or Linux computer.
 
-**Expected result:** the board boots with your configuration, joins your 2.4 GHz Wi-Fi and shows up in Home Assistant. **Time:** 15 to 30 minutes. **Difficulty:** beginner.
+> **Direct answer (December 2026)** — First **USB flash** of an ESP32-C6 with **ESPHome Web** (Chrome/Edge), Factory `.bin`, UART cable and BOOT if needed, then adopt in **Home Assistant**. **Wi-Fi** + **ESPHome** protocol; ESP32 hardware. **Homey**/**Jeedom** via bridges. Budget ~€20–50. **Verdict**: factory image before OTA.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans rxm-noimg"><div class="ans-t">
+<h2 id="cat-answer-title">Direct answer</h2>
+<p>First <strong>USB flash</strong> of an ESP32-C6 with <strong>ESPHome Web</strong> (Chrome/Edge), Factory <code>.bin</code>, UART cable and BOOT if needed, then adopt in <strong>Home Assistant</strong>. <strong>Wi-Fi</strong> + <strong>ESPHome</strong> protocol; ESP32 hardware. <strong>Homey</strong>/<strong>Jeedom</strong> via bridges. Budget ~€20–50. <strong>Verdict</strong>: factory image before OTA.</p>
+</div></div></div>
+</section>
+
+
+**First flash** writes ESPHome firmware over **USB** (UART port, data-capable cable). The board has no Wi‑Fi/API until your **YAML** (2.4 GHz `wifi:`, `api:`, `ota:`) is compiled and installed. Later updates use [OTA](/en/smart-home/esphome-ota-updates/) on the LAN.
+
+**Outcome:** ESP32-C6 DevKitC-1 online in Home Assistant. **15–30 min**, beginner. Framework on C6: **`esp-idf`** in ESPHome (not Arduino).
 
 ## What you need first
 
@@ -60,4 +79,4 @@ In ESPHome Web, open **Logs** after installing: the startup lines should show th
 
 Put it into practice with a [step-by-step ESP32 project](/en/smart-home/esp32-smart-home-project-ideas/) or the complete [temperature sensor guide](/en/smart-home/esp32-esphome-temperature-sensor/). Official documentation: [ESPHome Web](https://web.esphome.io/) and the [ESPHome getting-started guide](https://esphome.io/guides/getting_started_hassio/).
 
-<small>Updated on 30 October 2026. ESPHome and Home Assistant menu names change: check them on your version.</small>
+<small>Updated 19 December 2026. ESPHome and Home Assistant menu names change: check them on your version.</small>

@@ -12,9 +12,7 @@ faqSchema:
   - question: "Which board for a first ESPHome project?"
     answer: "ESP32-C6 DevKitC-1: 2.4 GHz Wi-Fi, USB-C, well documented in ESPHome."
 ---
-**ESPHome** is software that turns an ESP32 board, a small electronic board with Wi-Fi, into a smart home device: you describe what the board must do in a simple configuration file called YAML, and ESPHome turns it into the board’s program, without you writing any code. In Home Assistant, the free software that gathers your connected devices, the **ESPHome Device Builder** add-on provides the editor, the compiler (the tool that builds the program) and the update tool. Once installed, it serves all your ESP32 projects.
-
-**Expected result:** ESPHome open in the sidebar, a `secrets.yaml` file and a first device ready to flash. **Time:** 20 minutes. **Difficulty:** beginner.
+**ESPHome** turns YAML device files into firmware for ESP32 boards — no C++ required. On **Home Assistant OS**, install the **ESPHome Device Builder** add-on for edit, compile and USB/OTA flash. Target state: sidebar entry, `secrets.yaml` for Wi-Fi/API keys, one ESP32-C6 ready to flash — **~20 minutes**, beginner.
 
 ![Espressif ESP32-C6-DevKitC-1 board: ESP32-C6-WROOM-1 module, UART and USB ports, BOOT and RESET buttons](/images/products/esp32-c6-devkitc.webp)
 

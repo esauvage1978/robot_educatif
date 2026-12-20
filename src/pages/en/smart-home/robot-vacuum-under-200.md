@@ -43,6 +43,8 @@ Some links are affiliate links. We may earn a commission at no extra cost to you
 
 ## Quick picks
 
+**Buying tip:** at this tier, prioritise **LiDAR + official HA integration** over extra mop gimmicks — drag pads are fine; auto-wash docks belong to higher price bands.
+
 **Top choice — Roborock Q7 M5** (<a href="/go/az-us-4112b3ef12/" rel="sponsored nofollow noopener" target="_blank">Amazon.com</a> — Checked on 19/12/2026)
 - Strong suction for the class (maker spec ~4200 Pa)
 - Long runtime on paper (~180 min in manufacturer materials)

@@ -35,7 +35,12 @@ faqSchema:
 </div>
 </section>
 
-Los dos ejecutan **Home Assistant OS** y los dos son una central domótica local excelente. La diferencia está en **sencillez frente a flexibilidad**. Los datos proceden de las páginas oficiales: [Home Assistant Green](https://www.home-assistant.io/green/) y [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) (consultadas el 21 de octubre de 2026). No hemos hecho pruebas de rendimiento propias.
+Ambos corren **Home Assistant OS** y sirven como central local. Elige **Green** por «enchufar y olvidar»; **Pi 5** si quieres NVMe, más RAM o GPIO. Datos: [Green](https://www.home-assistant.io/green/) y [Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) (21 oct 2026); sin benchmarks propios.
+
+<aside class="article-callout" role="note">
+<p><strong>Ojo con los USB</strong></p>
+<p>El Green solo trae <strong>USB 2.0</strong>: el dongle Zigbee va bien, pero cámaras USB o SSD externos saturan antes que en un Pi 5 con USB 3. Presupuesta un <strong>alargador USB</strong> para alejar el coordinador del chasis.</p>
+</aside>
 
 ## 1. Los datos cara a cara
 
@@ -168,12 +173,13 @@ Ninguno de los dos trae Zigbee integrado. Conecta un coordinador USB con un alar
 
 **En resumen:** Green para no complicarte; Pi 5 para potencia y flexibilidad.
 
-<h2 id="faq">FAQ</h2>
-
-### ¿Green o Pi 5 si soy nuevo en Home Assistant?
-Green: cable Ethernet y ya estás en la interfaz. Pi 5 si quieres NVMe o más RAM.
-
-### ¿Hace falta dongle Zigbee en ambos?
-Sí. Mira el [mejor dongle Zigbee](/es/domotica/mejor-dongle-zigbee-home-assistant/).
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Green o Pi 5 si empiezo en HA?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><strong>Green</strong>: Ethernet + corriente → interfaz web. <strong>Pi 5</strong> si quieres NVMe, 8 GB de RAM o ampliaciones pesadas.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Dongle Zigbee en ambos?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sí — ninguno integra coordinador. Comparativa: <a href="/es/domotica/mejor-dongle-zigbee-home-assistant/">mejor dongle Zigbee</a>.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Bastan 4 GB en el Green?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>En la mayoría de hogares con decenas de Zigbee y pocas cámaras. Muchas cámaras o add-ons de vídeo empujan hacia Pi 5 <strong>8 GB</strong>.</p></div></details>
+</div>
+</section>
 
 [Todas las guías de domótica](/es/domotica/)

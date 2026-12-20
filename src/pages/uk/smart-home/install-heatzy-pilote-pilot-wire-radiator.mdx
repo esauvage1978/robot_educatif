@@ -1,0 +1,188 @@
+---
+layout: ../../../layouts/EnPost.astro
+title: "Installing Heatzy Pilote: under 6 minutes on the stopwatch"
+description: "Real installation of a Heatzy Pilote Wi-Fi pilot-wire module on an electric radiator: 5 min 49 s timed, real photos, Heatzy app pairing and Homey Climate screen."
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/domotique/heatzy-pilote/heatzy-pilote-a10.webp"
+faqSchema:
+  - question: "Can I still adjust the radiator manually?"
+    answer: "Yes. According to Heatzy, the Pilote never locks out manual controls on the radiator, which remain usable at any time."
+  - question: "Can one Heatzy Pilote control multiple radiators?"
+    answer: "Heatzy recommends one module per radiator for room-by-room control. One module can drive up to 3 radiators from the breaker panel if their pilot wires meet there (4,500 W max total load and a dedicated 2 A breaker)."
+  - question: "Which Wi-Fi band is required?"
+    answer: "A 2.4 GHz Wi-Fi network is required. 5 GHz is not supported; enable 2.4 GHz during setup if your router merges both bands."
+  - question: "What if the device looks greyed out in the Heatzy app?"
+    answer: "A greyed-out entry means the module is offline. Check its Wi-Fi LED: if flashing or off, power-cycle the circuit or reconnect the module in the app."
+---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">The answer in 30 seconds</h2>
+<p>The <strong>Heatzy Pilote</strong> is a Wi-Fi pilot-wire controller for electric radiators. I installed it myself in <strong>5 min 49 s</strong> on the stopwatch, wall-mounted next to the radiator. The Heatzy app discovers the module over Bluetooth, connects it to 2.4 GHz Wi-Fi and exposes OFF, Comfort, Eco and Frost Protection modes—including inside Homey.</p>
+</div><div class="ans-i"><img src="/images/domotique/heatzy-pilote/heatzy-pilote-a10.webp" alt="Installing Heatzy Pilote: under 6 minutes on the stopwatch" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">4 things to check before installing</h2>
+<ul>
+<li>Your electric radiator has a pilot wire (usually black) and a Pilot Wire / PROG / AUTO mode.</li>
+<li>Your router broadcasts a 2.4 GHz Wi-Fi network (5 GHz is not supported by Heatzy Pilote).</li>
+<li>The heating circuit breaker is switched off and zero voltage is verified before touching any wires.</li>
+<li>Mount the module beside the radiator, never behind it (Heatzy warns against temperatures above 45 °C and metal shielding Wi-Fi).</li>
+</ul>
+</section>
+
+## Inside the Heatzy Pilote box
+
+The box describes a pilot-wire programmer for electric radiators with three icons: pilot-wire wiring, Wi-Fi connectivity and energy savings, plus the La French Tech logo in the bottom-left corner.
+
+<figure style={{margin: '1.5rem auto', maxWidth: '640px'}}>
+  <img src="/images/domotique/heatzy-pilote/heatzy-pilote-boite.webp" alt="Heatzy Pilote retail box with pilot-wire, Wi-Fi and energy-saving icons." loading="lazy" decoding="async" width="1200" height="900" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+  <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Heatzy Pilote retail box with pilot-wire, Wi-Fi and energy-saving icons.</figcaption>
+</figure>
+
+<div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1rem', margin: '1.5rem 0'}}>
+  <figure style={{margin: 0}}>
+    <img src="/images/domotique/heatzy-pilote/heatzy-pilote-boitier-emballage.webp" alt="White Heatzy Pilote housing in its protective sleeve with pre-wired white cable." loading="lazy" decoding="async" width="900" height="1200" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>White Heatzy Pilote housing in its protective sleeve with pre-wired white cable.</figcaption>
+  </figure>
+  <figure style={{margin: 0}}>
+    <img src="/images/domotique/heatzy-pilote/heatzy-pilote-notice.webp" alt="Printed user manual included in the box." loading="lazy" decoding="async" width="900" height="1200" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Printed user manual included in the box.</figcaption>
+  </figure>
+</div>
+
+The housing is a rounded white square with an embossed Heatzy logo, measuring 7.8 × 7.8 × 2 cm and weighing 110 g according to Heatzy. The paper manual opens with “Control your electric heating remotely”; the PDF edition covers installation, setup, daily use, troubleshooting and technical specs.
+
+*Source: Heatzy Pilote manual (PDF, revision r20250512).*
+
+## Before you start: Heatzy’s official requirements
+
+These four rules come straight from Heatzy’s official manual, installation guide and support wiki:
+
+- **A pilot-wire radiator is required.** Heatzy Pilote sends commands over the pilot wire; remember to switch the radiator itself to Pilot Wire / PROG / AUTO mode (clock or house icon).
+- **2.4 GHz Wi-Fi only.** The module does not support 5 GHz networks. If your router combines both bands, enable 2.4 GHz during pairing.
+- **Power off at the breaker panel.** Switch off the heating breaker and verify zero voltage before opening the wall outlet. If unsure about 230 V wiring, hire a qualified electrician.
+- **Mount beside, never behind the radiator.** Heatzy advises against placing the module behind the radiator due to overheating above 45 °C and Wi-Fi attenuation from the metal body.
+
+## My real installation in photos (5 min 49 s)
+
+I first lifted the electric radiator off its metal wall bracket to access the recessed wall cable outlet.
+
+<figure style={{margin: '1.5rem auto', maxWidth: '640px'}}>
+  <img src="/images/domotique/heatzy-pilote/heatzy-pilote-radiateur-decroche.webp" alt="Radiator lifted off the wall: metal bracket, wall cable outlet and back of the radiator." loading="lazy" decoding="async" width="1200" height="900" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+  <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Radiator lifted off the wall: metal bracket, wall cable outlet and back of the radiator.</figcaption>
+</figure>
+
+Once wired and tested, I hung the radiator back and mounted the Heatzy module on the wall at the top left, with its white cable running cleanly down toward the outlet.
+
+<div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1rem', margin: '1.5rem 0'}}>
+  <figure style={{margin: 0}}>
+    <img src="/images/domotique/heatzy-pilote/heatzy-pilote-boitier-fixe-au-mur.webp" alt="Heatzy Pilote mounted on the wall at the top left of the radiator." loading="lazy" decoding="async" width="900" height="1200" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Heatzy Pilote mounted on the wall at the top left of the radiator.</figcaption>
+  </figure>
+  <figure style={{margin: 0}}>
+    <img src="/images/domotique/heatzy-pilote/heatzy-pilote-chronometre.webp" alt="Actual installation stopwatch reading: 00:05:49.68." loading="lazy" decoding="async" width="900" height="1200" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Actual installation stopwatch reading: 00:05:49.68.</figcaption>
+  </figure>
+</div>
+
+<p>Timed on my phone, the complete module installation took <strong>5 min 49 s</strong> (00:05:49.68).</p>
+
+## The 4 steps from Heatzy’s manual
+
+1. **Switch off the power.** Turn off the heating circuit breaker, confirm zero voltage and trace the radiator cable to the wall outlet box.
+2. **Identify the conductors.** Unscrew the wall outlet plate and locate the terminal block: live (red or brown), neutral (blue or grey) and pilot wire (black).
+3. **Wire the Heatzy Pilote.** Connect each Heatzy wire into the matching terminal alongside the radiator’s wires. If the wall has an existing central pilot wire, disconnect the wall-side pilot wire.
+4. **Test, then mount to the wall.** Restore power, switch the radiator to pilot-wire mode (thermostat at max) and press the button on the module: the mode changes on each press. Switch power off again, mount the housing (screws or double-sided tape included), then restore power.
+
+*Source: Heatzy Pilote manual, Installation section. When in doubt with mains wiring, call a qualified electrician.*
+
+## Heatzy app: pairing and daily control
+
+In the Heatzy app, the “Add a product” screen automatically scans for nearby devices in the room for a few seconds.
+
+<div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1rem', margin: '1.5rem 0'}}>
+  <figure style={{margin: 0}}>
+    <img src="/images/domotique/heatzy-pilote/heatzy-pilote-appli-ajouter-produit.webp" alt="Heatzy app “Add a product” screen scanning for the module." loading="lazy" decoding="async" width="720" height="1280" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Heatzy app “Add a product” screen scanning for the module.</figcaption>
+  </figure>
+  <figure style={{margin: 0}}>
+    <img src="/images/domotique/heatzy-pilote/heatzy-pilote-appli-liste.webp" alt="Device list in the Heatzy app showing four radiators (two children’s names blurred)." loading="lazy" decoding="async" width="720" height="1280" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Device list in the Heatzy app showing four radiators (two children’s names blurred).</figcaption>
+  </figure>
+</div>
+
+First-time setup uses Bluetooth: keep Bluetooth and GPS location enabled and stay within 1 metre of the module. Hold the control button for at least 3 seconds until the left LED flashes green—you then have one minute to pair.
+
+Once added, each line displays OFF followed by three icons: sun (Comfort), moon (Eco) and snowflake (Frost Protection). In my screenshot, the “parents” radiator is set to Eco.
+
+*Source: Heatzy Pilote manual, Configuration and Usage sections.*
+
+## Heating modes on the Heatzy Pilote
+
+Each press on the physical button cycles through four core modes; the mobile app supports six modes on compatible radiators.
+
+<div class="tableau empile"><table>
+<thead><tr><th scope="col">Mode</th><th scope="col">OFF</th><th scope="col">Comfort</th><th scope="col">Eco</th><th scope="col">Frost Protection</th></tr></thead>
+<tbody>
+<tr><td data-label="Mode"><span class="td-val"><strong>App icon</strong></span></td><td data-label="OFF"><span class="td-val">OFF</span></td><td data-label="Comfort"><span class="td-val">Sun</span></td><td data-label="Eco"><span class="td-val">Moon</span></td><td data-label="Frost Protection"><span class="td-val">Snowflake</span></td></tr>
+<tr><td data-label="Mode"><span class="td-val"><strong>Module LED</strong></span></td><td data-label="OFF"><span class="td-val">Off</span></td><td data-label="Comfort"><span class="td-val">Solid red</span></td><td data-label="Eco"><span class="td-val">Flashing red (1 s)</span></td><td data-label="Frost Protection"><span class="td-val">Flashing red (2 s)</span></td></tr>
+<tr><td data-label="Mode"><span class="td-val"><strong>Radiator effect</strong></span></td><td data-label="OFF"><span class="td-val">Standby / off</span></td><td data-label="Comfort"><span class="td-val">Heats to the radiator’s setpoint</span></td><td data-label="Eco"><span class="td-val">Reduced setpoint (approx. -3.5 °C)</span></td><td data-label="Frost Protection"><span class="td-val">Minimum ~7 °C anti-frost</span></td></tr>
+<tr><td data-label="Mode"><span class="td-val"><strong>When to use</strong></span></td><td data-label="OFF"><span class="td-val">Long trips or summer</span></td><td data-label="Comfort"><span class="td-val">Room in use</span></td><td data-label="Eco"><span class="td-val">Night or unoccupied room</span></td><td data-label="Frost Protection"><span class="td-val">Extended winter absence</span></td></tr>
+</tbody>
+</table></div>
+
+*Source: Heatzy Pilote manual, heating modes and status LED table.*
+
+## Using Heatzy inside Homey (Climate tab)
+
+At home, my Heatzy radiators appear directly in Homey’s Climate screen. Each tile shows the current room temperature, an arrow and the target temperature adjustable with the chevrons, alongside the whole-home summary (17.4 °C and 56% humidity in my screenshot).
+
+<figure style={{margin: '1.5rem auto', maxWidth: '420px'}}>
+  <img src="/images/domotique/heatzy-pilote/heatzy-pilote-homey-climat.webp" alt="Homey Climate screen displaying the Heatzy radiators (two children’s names blurred)." loading="lazy" decoding="async" width="720" height="1400" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+  <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Homey Climate screen displaying the Heatzy radiators (two children’s names blurred).</figcaption>
+</figure>
+
+<p>For Advanced Flow automation and my field review of the screen-and-sensor model, see my <a href="/uk/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/">Heatzy Pilote Pro review</a> and our <a href="/uk/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/">Heatzy Pilote vs Heatzy Pilote Pro comparison</a>.</p>
+
+## Where to buy the Heatzy Pilote
+
+<div class="rx">
+<article class="cmp-c">
+<div class="feat">
+<h3>Heatzy Pilote</h3>
+<p class="kicker">Heatzy · Wi-Fi pilot-wire programmer (screenless)</p>
+<p>Compact 7.8 × 7.8 × 2 cm housing (110 g), 2.4 GHz Wi-Fi, 4 button modes and 6 app modes with zero subscription fee. Installed in 5 min 49 s.</p>
+<p class="price">Current price on Amazon.co.uk (around £45) · Updated 19/12/2026</p>
+<p><a class="btn" href="https://www.amazon.co.uk/dp/B01M7QRJQJ?tag=roboteducatif-21" rel="sponsored nofollow noopener">Check Heatzy Pilote on Amazon.co.uk</a> · <a href="https://heatzy.com/products/heatzy-pilote" rel="noopener">Official product page on heatzy.com</a></p>
+<p class="affiliate-disclosure"><small>As an Amazon Associate I earn from qualifying purchases, at no extra cost to you.</small></p>
+</div>
+</article>
+</div>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>If your electric radiators already have a pilot wire and you want a quick, subscription-free Wi-Fi upgrade (under 6 minutes in my home), the Heatzy Pilote is straightforward and reliable. If you want a built-in temperature sensor, touch display and presence detection, compare it with the Heatzy Pilote Pro.</p></div></article></div>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Can I still adjust the radiator manually?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Yes. According to Heatzy, the Pilote never locks out manual controls on the radiator, which remain usable at any time.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Can one Heatzy Pilote control multiple radiators?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Heatzy recommends one module per radiator for room-by-room control. One module can drive up to 3 radiators from the breaker panel if their pilot wires meet there (4,500 W max total load and a dedicated 2 A breaker).</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Which Wi-Fi band is required?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>A 2.4 GHz Wi-Fi network is required. 5 GHz is not supported; enable 2.4 GHz during setup if your router merges both bands.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">What if the device looks greyed out in the Heatzy app?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>A greyed-out entry means the module is offline. Check its Wi-Fi LED: if flashing or off, power-cycle the circuit or reconnect the module in the app.</p></div></details>
+</div>
+</section>
+
+<section class="gt-readalso" aria-labelledby="gt-readalso-title">
+<h2 id="gt-readalso-title" class="gt-h2">Read also on smart heating</h2>
+<div class="ac-grid"><a href="/uk/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/"><img src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-hero-1200.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Heatzy Pilote vs Pilote Pro: which one to choose?</h3></a><a href="/uk/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/"><img src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-produit.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Heatzy Pilote Pro field review with Homey Pro</h3></a><a href="/uk/smart-home/home-assistant-vs-homey-pro/"><img src="/images/models/homey-pro-2026.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Home Assistant Green vs Homey Pro 2026</h3></a></div>
+</section>
+
+<aside class="rx-follow">
+<h3>Keep exploring</h3>
+<p>Deciding between the compact module and the screen-and-sensor Pro version? <a href="/uk/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/">Read Heatzy Pilote vs Pilote Pro comparison</a>.</p>
+</aside>

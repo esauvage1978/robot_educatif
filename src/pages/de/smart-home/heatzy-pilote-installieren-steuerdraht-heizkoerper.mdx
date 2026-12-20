@@ -1,0 +1,190 @@
+---
+layout: ../../../layouts/DePost.astro
+title: "Heatzy Pilote installieren: unter 6 Minuten laut Stoppuhr"
+description: "Praxis-Installation des Heatzy Pilote an einem Elektroheizkörper mit Steuerdraht (Fil Pilote): 5 Min. 49 Sek. gestoppt, echte Fotos, Heatzy-App und Homey-Klima."
+updated: "19. Dezember 2026"
+schemaUpdated: "2026-12-19"
+heroImage: "/images/domotique/heatzy-pilote/heatzy-pilote-a10.webp"
+faqSchema:
+  - question: "Bleibt der Heizkörper manuell bedienbar?"
+    answer: "Ja, laut Heatzy blockiert der Pilote niemals die manuellen Bedienelemente am Heizkörper."
+  - question: "Kann ein Heatzy Pilote mehrere Heizkörper steuern?"
+    answer: "Heatzy empfiehlt ein Modul pro Heizkörper. Im Verteilerkasten kann ein Modul bis zu 3 Heizkörper gemeinsam steuern, sofern alle Steuerdrähte dort zusammenlaufen (max. 4.500 W gesamt, eigener 2-A-Schutzschalter)."
+  - question: "Welches WLAN wird benötigt?"
+    answer: "Ein 2,4-GHz-WLAN ist Pflicht; 5 GHz wird nicht unterstützt."
+  - question: "Was tun, wenn das Gerät in der App ausgegraut ist?"
+    answer: "Ausgegraut bedeutet offline. WLAN-LED prüfen: Blinkt sie oder ist sie aus, Strom kurz trennen oder Modul in der App neu verbinden."
+---
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans"><div class="ans-t">
+<h2 id="cat-answer-title">Die Antwort in 30 Sekunden</h2>
+<p>Der <strong>Heatzy Pilote</strong> ist ein WLAN-Steuerdraht-Modul für Elektroheizkörper mit Fil Pilote. Ich habe das Modul selbst in <strong>5 Min. 49 Sek.</strong> laut Stoppuhr neben dem Heizkörper an der Wand montiert. Die Heatzy-App erkennt das Gerät per Bluetooth, verbindet es mit 2,4-GHz-WLAN und steuert OFF, Komfort, Eco und Frostschutz – auch direkt in Homey.</p>
+</div><div class="ans-i"><img src="/images/domotique/heatzy-pilote/heatzy-pilote-a10.webp" alt="Heatzy Pilote installieren: unter 6 Minuten laut Stoppuhr" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</section>
+
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">4 Punkte vor der Installation zu prüfen</h2>
+<ul>
+<li>Der Elektroheizkörper verfügt über einen Steuerdraht (Fil Pilote, meist schwarz) und einen Steuerdraht-/PROG-/AUTO-Modus.</li>
+<li>Ihr Router sendet ein 2,4-GHz-WLAN (5 GHz wird vom Heatzy Pilote nicht unterstützt).</li>
+<li>Die Heizungssicherung ist abgeschaltet und die Spannungsfreiheit geprüft, bevor Leitungen berührt werden.</li>
+<li>Das Gehäuse wird neben dem Heizkörper montiert, niemals dahinter (Überhitzung über 45 °C und WLAN-Abschirmung durch Metall).</li>
+</ul>
+</section>
+
+## Lieferumfang des Heatzy Pilote
+
+Die Verpackung beschreibt einen Steuerdraht-Programmierer für Elektroheizkörper mit drei Symbolen: Steuerdraht-Anschluss, WLAN-Verbindung und Energiesparen, plus das Logo „La French Tech“ unten links.
+
+<figure style={{margin: '1.5rem auto', maxWidth: '640px'}}>
+  <img src="/images/domotique/heatzy-pilote/heatzy-pilote-boite.webp" alt="Verpackung des Heatzy Pilote mit Symbolen für Steuerdraht, WLAN und Ersparnis." loading="lazy" decoding="async" width="1200" height="900" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+  <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Verpackung des Heatzy Pilote mit Symbolen für Steuerdraht, WLAN und Ersparnis.</figcaption>
+</figure>
+
+<div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1rem', margin: '1.5rem 0'}}>
+  <figure style={{margin: 0}}>
+    <img src="/images/domotique/heatzy-pilote/heatzy-pilote-boitier-emballage.webp" alt="Weißes Heatzy-Gehäuse in der Schutzfolie mit vorkonfektioniertem Kabel." loading="lazy" decoding="async" width="900" height="1200" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Weißes Heatzy-Gehäuse in der Schutzfolie mit vorkonfektioniertem Kabel.</figcaption>
+  </figure>
+  <figure style={{margin: 0}}>
+    <img src="/images/domotique/heatzy-pilote/heatzy-pilote-notice.webp" alt="Beiliegende Kurzanleitung des Heatzy Pilote." loading="lazy" decoding="async" width="900" height="1200" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Beiliegende Kurzanleitung des Heatzy Pilote.</figcaption>
+  </figure>
+</div>
+
+Das weiße Gehäuse mit abgerundeten Ecken und eingeprägtem Heatzy-Logo misst laut Hersteller 7,8 × 7,8 × 2 cm und wiegt 110 g. Die gedruckte Anleitung behandelt zusammen mit dem PDF-Handbuch fünf Abschnitte: Installation, Einrichtung, Bedienung, Fehlerbehebung und technische Daten.
+
+*Quelle: Heatzy Pilote Handbuch (PDF, Version r20250512).*
+
+## Vor dem Start: offizielle Hinweise von Heatzy
+
+Diese vier Vorgaben stammen direkt aus dem Heatzy-Handbuch, der Installationsanleitung und dem Support-Wiki:
+
+- **Heizkörper mit Steuerdraht erforderlich.** Der Heatzy Pilote sendet Befehle über den Steuerdraht; aktivieren Sie am Heizkörper den Modus Steuerdraht / PROG / AUTO.
+- **Nur 2,4-GHz-WLAN.** 5-GHz-Netze werden nicht unterstützt. Bei kombiniertem Router-Netz 2,4 GHz für die Kopplung aktivieren.
+- **Strom am Sicherungskasten abschalten.** Vor jeder Arbeit an 230-V-Leitungen Sicherung ausschalten und Spannungsfreiheit prüfen. Im Zweifel eine Elektrofachkraft hinzuziehen.
+- **Neben, nicht hinter dem Heizkörper montieren.** Hinter dem Heizkörper drohen über 45 °C und schlechter WLAN-Empfang durch das Metallgehäuse.
+
+## Meine echte Installation in Bildern (5 Min. 49 Sek.)
+
+Zuerst habe ich den Elektroheizkörper aus seiner Wandhalterung gehoben, um die Unterputz-Kabelauslassdose freizulegen.
+
+<figure style={{margin: '1.5rem auto', maxWidth: '640px'}}>
+  <img src="/images/domotique/heatzy-pilote/heatzy-pilote-radiateur-decroche.webp" alt="Abgenommener Heizkörper: Wandhalterung, Kabelauslassdose und Rückseite." loading="lazy" decoding="async" width="1200" height="900" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+  <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Abgenommener Heizkörper: Wandhalterung, Kabelauslassdose und Rückseite.</figcaption>
+</figure>
+
+Nach dem Anschluss und Funktionstest hängt der Heizkörper wieder an der Wand; der Heatzy Pilote sitzt oben links daneben, das weiße Kabel führt sauber nach unten.
+
+<div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1rem', margin: '1.5rem 0'}}>
+  <figure style={{margin: 0}}>
+    <img src="/images/domotique/heatzy-pilote/heatzy-pilote-boitier-fixe-au-mur.webp" alt="Heatzy Pilote oben links neben dem wieder eingehängten Heizkörper." loading="lazy" decoding="async" width="900" height="1200" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Heatzy Pilote oben links neben dem wieder eingehängten Heizkörper.</figcaption>
+  </figure>
+  <figure style={{margin: 0}}>
+    <img src="/images/domotique/heatzy-pilote/heatzy-pilote-chronometre.webp" alt="Gestoppte Montagezeit: 00:05:49,68." loading="lazy" decoding="async" width="900" height="1200" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Gestoppte Montagezeit: 00:05:49,68.</figcaption>
+  </figure>
+</div>
+
+<p>Die Stoppuhr zeigt für die komplette Montage exakt <strong>5 Min. 49 Sek.</strong> (00:05:49,68).</p>
+
+## Die 4 Schritte aus dem Heatzy-Handbuch
+
+1. **Strom abschalten.** Heizungssicherung ausschalten, Spannungsfreiheit prüfen und das Heizkörperkabel bis zur Wanddose verfolgen.
+2. **Adern zuordnen.** Wandauslass öffnen und Klemmen identifizieren: Phase (rot oder braun), Neutralleiter (blau oder grau) und Steuerdraht (schwarz).
+3. **Heatzy Pilote anklemmen.** Die Adern des Heatzy Pilote farbgleich zu denen des Heizkörpers klemmen. Falls ein zentraler Steuerdraht aus der Wand kommt, diesen wandseitig abklemmen.
+4. **Testen und an der Wand befestigen.** Strom einschalten, Heizkörper auf Steuerdraht-Modus (Thermostat auf Maximum) stellen und Taste am Modul drücken: Der Modus wechselt bei jedem Druck. Strom wieder abschalten, Gehäuse mit Schrauben oder Klebestreifen befestigen und Strom wieder einschalten.
+
+*Quelle: Heatzy Pilote Handbuch, Abschnitt Installation. Bei Unsicherheit mit 230 V eine Elektrofachkraft beauftragen.*
+
+## Heatzy-App: koppeln und steuern
+
+In der Heatzy-App sucht der Bildschirm „Produkt hinzufügen“ wenige Sekunden lang automatisch nach Geräten im Raum.
+
+<div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1rem', margin: '1.5rem 0'}}>
+  <figure style={{margin: 0}}>
+    <img src="/images/domotique/heatzy-pilote/heatzy-pilote-appli-ajouter-produit.webp" alt="Heatzy-App: Suche nach dem neuen Modul läuft." loading="lazy" decoding="async" width="720" height="1280" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Heatzy-App: Suche nach dem neuen Modul läuft.</figcaption>
+  </figure>
+  <figure style={{margin: 0}}>
+    <img src="/images/domotique/heatzy-pilote/heatzy-pilote-appli-liste.webp" alt="Geräteliste mit vier Heizkörpern in der Heatzy-App (zwei Kindernamen unkenntlich gemacht)." loading="lazy" decoding="async" width="720" height="1280" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+    <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Geräteliste mit vier Heizkörpern in der Heatzy-App (zwei Kindernamen unkenntlich gemacht).</figcaption>
+  </figure>
+</div>
+
+Die Ersteinrichtung nutzt Bluetooth: Bluetooth und GPS-Standort aktivieren und mit dem Smartphone unter einem Meter am Modul bleiben. Taste mindestens 3 Sekunden drücken, bis die linke LED grün blinkt – dann bleibt eine Minute zur Kopplung.
+
+Jede Zeile zeigt OFF sowie Sonne (Komfort), Mond (Eco) und Schneeflocke (Frostschutz). Auf meinem Screenshot steht „parents“ auf Eco.
+
+*Quelle: Heatzy Pilote Handbuch, Abschnitte Konfiguration und Bedienung.*
+
+## Die Heizmodi des Heatzy Pilote
+
+Über die Taste am Gehäuse wechseln vier Grundmodi; die App unterstützt auf kompatiblen Heizkörpern sechs Modi.
+
+<div class="tableau empile"><table>
+<thead><tr><th scope="col">Modus</th><th scope="col">OFF</th><th scope="col">Komfort</th><th scope="col">Eco</th><th scope="col">Frostschutz</th></tr></thead>
+<tbody>
+<tr><td data-label="Modus"><span class="td-val"><strong>App-Symbol</strong></span></td><td data-label="OFF"><span class="td-val">OFF</span></td><td data-label="Komfort"><span class="td-val">Sonne</span></td><td data-label="Eco"><span class="td-val">Mond</span></td><td data-label="Frostschutz"><span class="td-val">Schneeflocke</span></td></tr>
+<tr><td data-label="Modus"><span class="td-val"><strong>LED am Modul</strong></span></td><td data-label="OFF"><span class="td-val">Aus</span></td><td data-label="Komfort"><span class="td-val">Rot dauerhaft</span></td><td data-label="Eco"><span class="td-val">Rot blinkend (1 s)</span></td><td data-label="Frostschutz"><span class="td-val">Rot blinkend (2 s)</span></td></tr>
+<tr><td data-label="Modus"><span class="td-val"><strong>Wirkung</strong></span></td><td data-label="OFF"><span class="td-val">Standby / Aus</span></td><td data-label="Komfort"><span class="td-val">Heizt auf Heizkörper-Sollwert</span></td><td data-label="Eco"><span class="td-val">Abgesenkter Sollwert (ca. -3,5 °C)</span></td><td data-label="Frostschutz"><span class="td-val">Mindesttemperatur ca. 7 °C</span></td></tr>
+<tr><td data-label="Modus"><span class="td-val"><strong>Einsatz</strong></span></td><td data-label="OFF"><span class="td-val">Langer Urlaub / Sommer</span></td><td data-label="Komfort"><span class="td-val">Raum belegt</span></td><td data-label="Eco"><span class="td-val">Nacht oder abwesend</span></td><td data-label="Frostschutz"><span class="td-val">Längere Abwesenheit im Winter</span></td></tr>
+</tbody>
+</table></div>
+
+*Quelle: Heatzy Pilote Handbuch, Heizmodi und LED-Anzeige.*
+
+## Integration in Homey (Klima-Ansicht)
+
+Bei mir erscheinen die Heatzy-Heizkörper direkt in der Klima-Ansicht der Homey-App. Jede Kachel zeigt Raumtemperatur, Pfeil und Zieltemperatur sowie die Hausübersicht (17,4 °C und 56 % Luftfeuchtigkeit auf dem Screenshot).
+
+<figure style={{margin: '1.5rem auto', maxWidth: '420px'}}>
+  <img src="/images/domotique/heatzy-pilote/heatzy-pilote-homey-climat.webp" alt="Homey-Klima-Ansicht mit den Heatzy-Heizkörpern (zwei Kindernamen unkenntlich gemacht)." loading="lazy" decoding="async" width="720" height="1400" style={{width: '100%', height: 'auto', borderRadius: '10px'}} />
+  <figcaption style={{fontSize: '0.9rem', opacity: 0.8, textAlign: 'center', marginTop: '0.4rem'}}>Homey-Klima-Ansicht mit den Heatzy-Heizkörpern (zwei Kindernamen unkenntlich gemacht).</figcaption>
+</figure>
+
+<p>Für Advanced Flows und den Praxistest der Version mit Display und Temperatursensor siehe unseren <a href="/de/smart-home/heatzy-pilote-pro-test-steuerdraht-homey/">Heatzy Pilote Pro Test</a> und den <a href="/de/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/">Vergleich Heatzy Pilote vs. Pilote Pro</a>.</p>
+
+## Wo man den Heatzy Pilote kaufen kann
+
+<div class="rx">
+<article class="cmp-c">
+<div class="feat">
+<h3>Heatzy Pilote</h3>
+<p class="kicker">Heatzy · WLAN-Steuerdraht-Programmierer (ohne Display)</p>
+<p>Kompaktes Gehäuse 7,8 × 7,8 × 2 cm (110 g), 2,4-GHz-WLAN, 4 Modi am Taster und 6 per kostenloser App ohne Abo. In 5 Min. 49 Sek. installiert.</p>
+<p class="price">Tagespreis auf Amazon.de (ca. 49 €) · Stand: 19.12.2026</p>
+<p><a class="btn" href="https://www.amazon.de/dp/B01M7QRJQJ?tag=roboteducat00-21" rel="sponsored nofollow noopener">Heatzy Pilote auf Amazon.de ansehen</a> · <a href="https://heatzy.com/products/heatzy-pilote" rel="noopener">Offizielle Produktseite auf heatzy.com</a></p>
+<p class="affiliate-disclosure"><small>Als Amazon-Partner verdiene ich an qualifizierten Verkäufen, ohne Mehrkosten für Sie.</small></p>
+</div>
+</article>
+</div>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Bleibt der Heizkörper manuell bedienbar?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ja, laut Heatzy blockiert der Pilote niemals die manuellen Bedienelemente am Heizkörper.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Kann ein Heatzy Pilote mehrere Heizkörper steuern?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Heatzy empfiehlt ein Modul pro Heizkörper. Im Verteilerkasten kann ein Modul bis zu 3 Heizkörper gemeinsam steuern, sofern alle Steuerdrähte dort zusammenlaufen (max. 4.500 W gesamt, eigener 2-A-Schutzschalter).</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Welches WLAN wird benötigt?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ein 2,4-GHz-WLAN ist Pflicht; 5 GHz wird nicht unterstützt.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Was tun, wenn das Gerät in der App ausgegraut ist?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ausgegraut bedeutet offline. WLAN-LED prüfen: Blinkt sie oder ist sie aus, Strom kurz trennen oder Modul in der App neu verbinden.</p></div></details>
+</div>
+</section>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Für Elektroheizkörper mit Steuerdraht bietet der Heatzy Pilote eine schnelle, abofreie Nachrüstung (unter 6 Minuten in meinem Praxistest). Wer zusätzlich Display, Temperatursensor und Anwesenheitserkennung wünscht, findet den direkten Vergleich beim Heatzy Pilote Pro.</p></div></article></div>
+</section>
+
+
+
+<section class="gt-readalso" aria-labelledby="gt-readalso-title">
+<h2 id="gt-readalso-title" class="gt-h2">Weiterlesen zum smarten Heizen</h2>
+<div class="ac-grid"><a href="/de/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/"><img src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-hero-1200.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Heatzy Pilote vs. Pilote Pro im Vergleich</h3></a><a href="/de/smart-home/heatzy-pilote-pro-test-steuerdraht-homey/"><img src="/images/domotique/heatzy-pilote-pro/heatzy-pilote-pro-produit.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Heatzy Pilote Pro Praxistest mit Homey Pro</h3></a><a href="/de/smart-home/home-assistant-vs-homey-pro/"><img src="/images/models/homey-pro-2026.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Home Assistant Green vs. Homey Pro 2026</h3></a></div>
+</section>
+
+<aside class="rx-follow">
+<h3>Dranbleiben</h3>
+<p>Unsicher zwischen dem kompakten Pilote und dem Pilote Pro mit Display? <a href="/de/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/">Zum Vergleich Heatzy Pilote vs. Pilote Pro</a>.</p>
+</aside>

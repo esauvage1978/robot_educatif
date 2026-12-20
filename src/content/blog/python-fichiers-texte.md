@@ -326,12 +326,12 @@ with open("resume.txt", "w", encoding="utf-8") as f:
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Points clés</h2>
-<p class="gt-section-intro">Trois repères avant de passer à la suite.</p>
+<p class="gt-section-intro">Trois habitudes pour ne pas corrompre vos fichiers sur disque.</p>
 <div class="gt-points__grid">
-<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Objectif du chapitre</h3><p class="gt-point__text">Lisez le script complet en fin d’article avant de modifier votre copie.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Tester tôt</h3><p class="gt-point__text">Exécutez le fichier après chaque section pour voir la sortie console.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Série</h3><p class="gt-point__text">Gardez les noms de variables identiques au chapitre suivant.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">encoding=utf-8</h3><p class="gt-point__text">Toujours à l’ouverture en lecture et écriture pour les accents français.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">with open</h3><p class="gt-point__text">Ferme le fichier même si une exception est levée au milieu du bloc.</p></div><div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Modes</h3><p class="gt-point__text"><code>"w"</code> écrase ; <code>"a"</code> ajoute en fin ; <code>"r"</code> lecture seule.</p></div>
 </div>
 </section>
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Python </strong> — validez le script du chapitre, puis enchaînez avec la partie suivante du parcours.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Maîtrisez <strong>lecture ligne à ligne</strong>, <code>read()</code> / <code>splitlines()</code> et <code>write</code> avec UTF-8 : c’est la base des projets [Carnet Todo](/programmation/carnet-todo/) et [Pendu](/programmation/pendu/) (fichier de mots). Enchaînez avec [erreurs et débogage](/python-erreurs-debogage/) quand <code>int(ligne)</code> ou un chemin manquant fait planter le script.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
 <div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Prérequis ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Python 3.10+ et les leçons du parcours indiquées en tête d’article.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Combien de temps ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Comptez 30 à 45 minutes pour lire, coder et tester le script du chapitre.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Et la suite ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Suivez le lien « Suite » ou « Next » en fin d’article — chaque chapitre s’appuie sur le précédent.</p></div></details></div></section>
@@ -344,4 +344,4 @@ Gérer proprement les **erreurs** ([leçon 9](/python-erreurs-debogage/)) évite
 
 ## Ressource livre (partenaire)
 
-- Livres Python données et fichiers sur Amazon.fr
+Les guides « Python et fichiers » ou introduction au traitement de données sur Amazon.fr peuvent compléter la pratique, mais les exercices ci-dessus et le [parcours Python](/programmation/python/) suffisent pour les projets du site. Référence utile côté structures : [structures de données Python](/go/az-fr-7228657cbb/) (lien affilié).

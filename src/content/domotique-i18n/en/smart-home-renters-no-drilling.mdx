@@ -2,13 +2,34 @@
 title: "Home automation in rental: what can be installed without work?"
 description: "Tenant or temporary dwelling: connected sockets, battery sensors, thermostatic heads, wireless switches and cameras without drilling. What can be installed, what to ask the owner, and how to recover everything at the start."
 pubDate: 2026-10-23T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "debuter"
 priority: 5
 lang: "en"
 frSlug: "domotique-location-sans-travaux"
+faqSchema:
+  - question: "Is this aimed at local Home Assistant?"
+    answer: "Yes for our steps; Homey and Jeedom depend on protocol and apps."
+  - question: "Do I need a cloud subscription?"
+    answer: "Not for the local core described here."
+  - question: "Typical budget?"
+    answer: "Often €80–200 for a documented hub plus sensor or plug."
 ---
 
-Being a tenant does not prevent you from having a smart home. The rule is simple: **anything that plugs, sticks or screws on an existing tip** can be installed and left with you. What concerns the electrical panel, the built-in switches or the boiler requires the agreement of the owner and, often, an electrician.
+
+> **Direct answer (December 2026)** — As a renter, use **smart plugs**, **battery sensors**, smart bulbs and **Zigbee** buttons—no drilling. Coordinate with **Home Assistant** (**ZHA**/**Zigbee2MQTT**) or **Homey**; **Jeedom** via plugins. Budget ~€80–180. **Verdict**: reversible gear before wall modules.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans rxm-noimg"><div class="ans-t">
+<h2 id="cat-answer-title">Direct answer</h2>
+<p>As a renter, use <strong>smart plugs</strong>, <strong>battery sensors</strong>, smart bulbs and <strong>Zigbee</strong> buttons—no drilling. Coordinate with <strong>Home Assistant</strong> (<strong>ZHA</strong>/<strong>Zigbee2MQTT</strong>) or <strong>Homey</strong>; <strong>Jeedom</strong> via plugins. Budget ~€80–180. <strong>Verdict</strong>: reversible gear before wall modules.</p>
+</div></div></div>
+</section>
+
+
+Renting still allows a **reversible** smart home: gear that **plugs in, sticks or swaps** (bulb, thermostatic head) moves with you. Panel work, in-wall modules and boiler wiring need the landlord and usually an electrician.
+
+**Starter stack:** **Zigbee 3.0** coordinator on Home Assistant ([dongle guide](/en/smart-home/best-zigbee-dongle-home-assistant/)) + battery sensors and smart plugs — no holes, no cloud lock-in for automations.
 
 ## The essentials in a picture
 

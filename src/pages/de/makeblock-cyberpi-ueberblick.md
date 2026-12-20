@@ -184,7 +184,7 @@ Und danach? Du kannst eine zweite Taste hinzufügen, den Wert des Lichtsensors a
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p>Die <strong>CyberPi</strong> ist ein starkes „Schreibtisch-Gehirn“ fürs Programmieren mit sichtbarem Feedback. Wer vor allem einen <strong>fahrenden Lernroboter</strong> sucht, startet oft schneller mit dem <strong>mBot2</strong>.</p>
+<p>Die <strong>CyberPi</strong> (ESP32, 1,44″-Display, WLAN) lohnt sich solo für Tisch-Projekte mit sichtbarem Feedback — Listenpreis oft unter dem mBot2-Komplettset. Fahren soll der Roboter: <strong>mBot2</strong> mit Akku und Chassis im Karton.</p>
 </section>
 
 <section class="gt-faq" aria-labelledby="gt-faq-title">

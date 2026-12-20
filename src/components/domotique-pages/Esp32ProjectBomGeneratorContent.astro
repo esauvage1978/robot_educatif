@@ -1,0 +1,114 @@
+---
+import '../../styles/guide-template.css';
+import AffiliateDisclosure from '../AffiliateDisclosure.astro';
+import Esp32ProjectBomGenerator from '../Esp32ProjectBomGenerator.astro';
+import {
+	ESP32_BOM_PAGE,
+	ESP32_BOM_PATHS,
+	webApplicationJsonLd,
+} from '../../data/esp32ProjectGenerator.mjs';
+import { withBase } from '../../lib/siteUrl';
+
+interface Props {
+	lang: keyof typeof ESP32_BOM_PAGE;
+}
+
+const { lang } = Astro.props;
+const page = ESP32_BOM_PAGE[lang] || ESP32_BOM_PAGE.fr;
+const articlePath = ESP32_BOM_PATHS[lang];
+const affLocale =
+	lang === 'fr' ? 'fr' : lang === 'de' ? 'de' : lang === 'it' ? 'it' : lang === 'es' ? 'es' : lang === 'nl' ? 'nl' : 'en';
+const readAlso = page.readAlso.map((l) => {
+	if (lang === 'uk') return { ...l, href: l.href.replace(/^\/en\//, '/uk/') };
+	if (lang === 'ca') return { ...l, href: l.href.replace(/^\/en\//, '/ca/') };
+	return l;
+});
+---
+
+<nav aria-label="Sommaire" class="epbc-toc">
+	<ul>
+		<li><a href="#epbc-tool">{page.tocTool}</a></li>
+		<li><a href="#epbc-learn">{page.tocLearn}</a></li>
+		<li><a href="#epbc-read">{lang === 'fr' ? 'Guides liés' : lang === 'de' ? 'Weiterlesen' : lang === 'it' ? 'Guide correlati' : lang === 'es' ? 'Guías relacionadas' : lang === 'nl' ? 'Gerelateerde guides' : 'Related guides'}</a></li>
+		<li><a href="#epbc-faq">{page.tocFaq}</a></li>
+	</ul>
+</nav>
+
+<p>{page.intro}</p>
+
+<section id="epbc-tool">
+	<h2>{page.tocTool}</h2>
+	<AffiliateDisclosure variant="compact" locale={affLocale} />
+	<Esp32ProjectBomGenerator lang={lang} />
+</section>
+
+<section id="epbc-learn">
+	<h2>{page.learnTitle}</h2>
+	{page.learnBlocks.map((block) => (
+		<div class="epbc-learn-block">
+			<h3>{block.title}</h3>
+			<p>{block.body}</p>
+		</div>
+	))}
+</section>
+
+<section id="epbc-read" class="gt-prose">
+	<h2>{lang === 'fr' ? 'À lire aussi' : lang === 'de' ? 'Weiterlesen' : lang === 'it' ? 'Da leggere' : lang === 'es' ? 'También te puede interesar' : lang === 'nl' ? 'Lees ook' : 'Read also'}</h2>
+	<ul class="epbc-readalso">
+		{readAlso.map((l) => (
+			<li><a href={withBase(l.href)}>{l.title}</a></li>
+		))}
+	</ul>
+</section>
+
+<section id="epbc-faq" class="gt-prose">
+	<h2>{page.tocFaq}</h2>
+	{page.faq.map((item) => (
+		<details class="gt-fold gt-fold--faq">
+			<summary>
+				<span class="gt-fold__label">{item.question}</span>
+				<span class="gt-fold__chev" aria-hidden="true">▾</span>
+			</summary>
+			<div class="gt-fold__answer">
+				<p>{item.answer}</p>
+			</div>
+		</details>
+	))}
+</section>
+
+<script type="application/ld+json" set:html={JSON.stringify({
+	'@context': 'https://schema.org',
+	'@graph': [
+		webApplicationJsonLd(lang, new URL(withBase(articlePath), Astro.site).origin),
+		{
+			'@type': 'FAQPage',
+			mainEntity: page.faq.map((item) => ({
+				'@type': 'Question',
+				name: item.question,
+				acceptedAnswer: { '@type': 'Answer', text: item.answer },
+			})),
+		},
+	],
+})} />
+
+<style>
+	.epbc-toc {
+		margin: 1rem 0 1.25rem;
+		padding: 0.65rem 1rem;
+		border-radius: 10px;
+		background: rgba(15, 118, 110, 0.06);
+		border: 1px solid rgba(15, 118, 110, 0.22);
+	}
+	.epbc-toc ul {
+		margin: 0;
+		padding-left: 1.2rem;
+	}
+	.epbc-learn-block h3 {
+		margin-top: 1.25rem;
+		font-size: 1.05rem;
+	}
+	.epbc-readalso {
+		margin: 0.5rem 0 0;
+		padding-left: 1.2rem;
+	}
+</style>

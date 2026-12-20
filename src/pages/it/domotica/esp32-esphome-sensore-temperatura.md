@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "ESP32 e ESPHome: sensore temperatura in Home Assistant (tutorial)"
 description: "Sensore temperatura DHT22 o BME280 su ESP32 con ESPHome e Home Assistant: cablaggio 3,3 V, YAML e automazioni."
-updated: "2 novembre 2026"
+updated: "19 dicembre 2026"
 shareTitle: "Sensore temp ESP32 ESPHome"
 shareDescription: "Costruire un sensore temperatura Wi-Fi con ESP32 e ESPHome."
 heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
@@ -31,7 +31,7 @@ faqSchema:
 </ul>
 </section>
 
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/it/domotica/">Domotica</a> · ESP32 temperatura ESPHome</nav>
+<nav class="breadcrumb" aria-label="Percorso"><a href="/it/domotica/">Domotica</a> · ESP32 temperatura ESPHome</nav>
 
 > **Risposta diretta (novembre 2026)** — Con una scheda **ESP32** (microcontrollore Wi‑Fi), un sensore **DHT22** o **BME280** e l’add-on **ESPHome** (firmware che si configura con file **YAML**, testo strutturato) create un sensore temperatura/umidità che **Home Assistant** rileva in automatico, senza cloud obbligatorio. Alternativa pronta all’uso: [sensore temperatura Zigbee](/it/domotica/sensore-temperatura-zigbee/). Tutte le guide: [hub domotica](/it/domotica/).
 

@@ -2,7 +2,8 @@
 layout: ../../../layouts/EnPost.astro
 title: "Smart home glossary: essential terms"
 description: "Smart home words explained simply: hub, Zigbee, Matter, MQTT, ESPHome, automation, Flow, OTA, mesh... each with a concrete example."
-updated: "30 October 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 heroImage: "/images/blog-thumbnails/glossaire-domotique.webp"
 faqSchema:
   - question: "Are box, hub and gateway the same thing?"
@@ -30,7 +31,7 @@ faqSchema:
 </ul>
 </section>
 
-<p><em>Updated 30 October 2026.</em></p>
+<p><em>Updated 19 December 2026.</em></p>
 
 <p>French: <a hreflang="fr" href="/domotique/glossaire-domotique/">glossaire domotique (FR)</a>.</p>
 
@@ -269,29 +270,14 @@ A mains-powered device that relays the Zigbee messages of the others: a plug, a 
 Another way of managing Zigbee in Home Assistant: it translates Zigbee messages into MQTT messages. It is an alternative to ZHA.  
 **Example:** the catalogue of compatible devices is very well documented by the community.
 
-<h2 id="conclusion">Conclusion</h2>
-<aside class="article-callout" role="note">
-<p><strong>In short</strong></p>
-<p>Read this glossary alongside the <a href="/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/">protocols guide</a> and <a href="/en/smart-home/first-smart-home-automations/">first automations</a>.</p>
-</aside>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><p>Skim this glossary once, then read the <a href="/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/">protocols guide</a> and build two <a href="/en/smart-home/first-smart-home-automations/">first automations</a> — vocabulary sticks faster when names match entities in Home Assistant.</p></section>
 
-## Frequently asked questions
-
-### Are box, hub and gateway the same thing?
-
-In everyday language, almost — the box is the brain; a gateway often only translates radio protocols.
-
-### Do I need to know MQTT to start?
-
-No — ZHA works without MQTT; MQTT matters for Zigbee2MQTT and many DIY stacks.
-
-### Where do these words show up along the path?
-
-When choosing a [hub](/en/smart-home/which-smart-home-hub-for-beginners/), reading [protocols](/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/) and writing [automations](/en/smart-home/first-smart-home-automations/).
-
-### Matter and Zigbee together?
-
-Matter is a common application layer; Zigbee remains its own mesh — both can coexist in one home.
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Box, hub and gateway?</summary><p>In everyday language, almost — the hub is the brain; a gateway often only translates radio protocols.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Need MQTT to start?</summary><p>No — ZHA works without MQTT; MQTT matters for Zigbee2MQTT and many DIY stacks.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Where along the beginner path?</summary><p>When choosing a <a href="/en/smart-home/which-smart-home-hub-for-beginners/">hub</a>, reading <a href="/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/">protocols</a> and writing automations.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Matter and Zigbee together?</summary><p>Matter is an application layer; Zigbee remains its own mesh — both can coexist in one home.</p></details>
+</section>
 
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
 <h2 id="gt-readalso-boost" class="visually-hidden">Read also</h2>

@@ -186,29 +186,3 @@ Tu disposes du **fil conducteur** pour un **outil de log** complet : **générat
 <h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
 <p>Le Journal CLI est un parcours bout en bout : du parseur ligne à ligne jusqu’à une commande journal-stats installable. Un pyproject.toml soigné, un README exécutable et des tests automatisés transforment l’exercice en outil réutilisable sur vos propres fichiers log.</p>
 </section>
-
-<section class="gt-faq" aria-labelledby="gt-faq-title">
-<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
-<div class="gt-faq__list">
-<details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Pourquoi préférer le src layout pour journal-stats ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>src/ évite les imports accidentels depuis le répertoire de travail — les tests imitent une vraie install pip.</p></div>
-</details>
-<details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Où déclarer journal-stats dans pyproject.toml ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Dans [project.scripts] : journal-stats pointe vers journal_stats.cli:main.</p></div>
-</details>
-<details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">pip install -e . ou build wheel pour tester ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Editable pour le quotidien ; wheel pour valider le packaging avant publication.</p></div>
-</details>
-<details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Quels fichiers minimum dans le README final ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Installation, exemple CLI sur un .log, format JSON de sortie, pytest et mypy documentés.</p></div>
-</details>
-</div>
-</section>
-
-## Amazon (partenaire)
-
-- Python packaging professionnel

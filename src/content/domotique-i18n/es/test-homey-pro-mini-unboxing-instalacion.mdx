@@ -2,13 +2,32 @@
 title: "Prueba del Homey Pro mini: unboxing e instalación (parte 1)"
 description: "Hemos probado en casa el Homey Pro mini: contenido de la caja, conexiones, conexión Ethernet e instalación paso a paso en la app. Listo en unos 15 minutos."
 pubDate: 2026-10-23T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "guides-achat"
 heroImage: "/images/domotique/homey/homey-pro-mini-boite-v2.webp"
 products: ["homey-pro-mini"]
 priority: 3
 lang: "es"
 frSlug: "test-homey-pro-mini-deballage-installation"
+faqSchema:
+  - question: "¿Apunta a Home Assistant local?"
+    answer: "Sí en nuestra guía; Homey/Jeedom según protocolo."
+  - question: "¿Suscripción cloud?"
+    answer: "No para el núcleo local descrito."
+  - question: "¿Presupuesto?"
+    answer: "A menudo 150–250 € hub y accesorios."
 ---
+
+
+> **Respuesta directa (diciembre 2026)** — El **Homey Pro mini** incluye cable Ethernet plano y alimentación USB‑C: ~15 minutos hasta « Todo listo » en la app. Radios **Zigbee**, **Matter** y **Thread**. Compatible con **Homey**; puente a **Home Assistant** posible. Presupuesto ~150–220 €. **Veredicto**: hub compacto Zigbee/Matter.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans rxm-noimg"><div class="ans-t">
+<h2 id="cat-answer-title">Respuesta directa</h2>
+<p>El <strong>Homey Pro mini</strong> incluye cable Ethernet plano y alimentación USB‑C: ~15 minutos hasta « Todo listo » en la app. Radios <strong>Zigbee</strong>, <strong>Matter</strong> y <strong>Thread</strong>. Compatible con <strong>Homey</strong>; puente a <strong>Home Assistant</strong> posible. Presupuesto ~150–220 €. <strong>Veredicto</strong>: hub compacto Zigbee/Matter.</p>
+</div></div></div>
+</section>
+
 
 export const Photo = ({src, alt, caption, portrait}) => (
   <figure style={{margin: '1.5rem auto', maxWidth: portrait ? '420px' : '760px'}}>
@@ -19,7 +38,7 @@ export const Photo = ({src, alt, caption, portrait}) => (
 
 *Prueba iniciada el 23 de octubre de 2026.*
 
-El Homey Pro mini llegó a casa esta mañana. Es la versión compacta del Homey Pro de Athom, un pequeño hub que hace de "cerebro" del hogar conectado: habla de serie Zigbee 3.0, Thread y Matter y se conecta al router con un cable Ethernet. Para Z-Wave, 433 MHz, infrarrojos y Bluetooth hace falta el Homey Bridge, un pequeño módulo de radio que se vende aparte. Antes de confiarle enchufes, bombillas o sensores, este es el primer paso: qué trae la caja y cómo va la instalación, desde el paquete hasta la pantalla "¡Todo listo!".
+**Homey Pro mini** (Athom): hub compacto con **Ethernet RJ45** (sin Wi‑Fi en el aparato), **Zigbee 3.0**, red **Thread** y **Matter** de serie. **Z-Wave**, **433 MHz**, IR y BLE extra requieren el **Homey Bridge**. Parte 1: contenido de la caja e instalación en la app hasta «¡Todo listo!» (~15 min en nuestra prueba, octubre 2026).
 
 ## En resumen
 
@@ -105,26 +124,9 @@ En total, hay que contar con **unos 15 minutos** desde que lo enchufas hasta el 
 
 Para saber más sobre el aparato: [la página oficial del Homey Pro mini](https://homey.app/es-es/homey-pro-mini/) (precio actual en la web del fabricante).
 
-## FAQ
-
-**¿Hace falta el adaptador Ethernet para el Homey Pro mini?**
-No. El mini ya tiene un puerto RJ45 y se incluye un cable Ethernet plano. El adaptador es para el Homey Pro grande.
-
-**¿Cuánto tarda la instalación?**
-Unos 15 minutos en nuestro caso, de los que 4 fueron de actualización automática del software.
-
-**¿Cómo se descarga la app de Homey?**
-Con el código QR del folleto, que lleva a setup.homey.app.
-
-**¿Qué tecnologías aparecen al añadir un dispositivo?**
-433 MHz, infrarrojos, Matter, Z-Wave y Zigbee. Durante la instalación se configura una red Thread. En el mini, Zigbee, Thread y Matter vienen integrados; Z-Wave, 433 MHz, infrarrojos y Bluetooth necesitan el Homey Bridge, que se vende aparte.
-
-**¿Cuál es el mejor protocolo para empezar?**
-Depende de los dispositivos que tengas en mente: nuestra guía [Zigbee, Wi-Fi, Thread o Matter](/es/domotica/protocolos-domotica-zigbee-wifi-thread-matter/) lo explica.
-
 <div class="shelly-encart">
 <p id="whats-next"><strong>La continuación de la prueba</strong></p>
 <p>El Homey Pro mini ya está instalado, pero todavía no controla nada. En la próxima parte vincularemos dispositivos Matter sobre Thread y Zigbee, y después crearemos nuestras primeras automatizaciones (luz al abrir una puerta, avisos, escenas). Después llegará nuestra opinión completa. ¡Hasta muy pronto en esta página!</p>
 </div>
 
-Para seguir aprendiendo mientras tanto: [empezar con la domótica, por dónde empezar](/es/domotica/como-empezar/) y toda la [sección de domótica](/es/domotica/).
+Comparativa de centrales: [Home Assistant, Jeedom, Homey](/es/domotica/home-assistant-jeedom-homey-cual-elegir/). Protocolos: [Zigbee, Thread, Matter](/es/domotica/protocolos-domotica-zigbee-wifi-thread-matter/).

@@ -44,7 +44,7 @@ faqSchema:
 
 Christmas night, the first week of term and a birthday do not ask for the same present. A box that takes too long to open on the 24th ends in frustration. At the start of term the robot is used only if it is already set up and within reach. For a birthday the age is precise: a taste (a vehicle, building, with or without a screen) beats a shop label that says “8–12”.
 
-The figures below are an Amazon.com reading on 6 November 2026 at 11:23, in US dollars. They are not a UK or US price, and this English page does not link those listings as if the ASIN were the same product abroad. An accessory that was not on that reading is not given a number.
+The figures below are an Amazon.com reading on **19 December 2026**, in US dollars. They are not a UK or US price, and this English page does not link those listings as if the ASIN were the same product abroad. An accessory that was not on that reading is not given a number.
 <p><strong>Partner links (Amazon):</strong> <a href="/go/az-us-bc91ba396f/" rel="sponsored nofollow noopener">Makeblock mBot</a> · <a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener">mBot2</a> · <a href="/go/az-us-38fbd0ce47/" rel="sponsored nofollow noopener">Raspberry Pi 5 (8 GB)</a>.</p>
 
 ## What makes the gift get used
@@ -80,7 +80,7 @@ The kit stops if the batteries are empty or a screw has rolled under the sofa. P
 
 A card in the parcel that offers one hour of setup together is the part that keeps the robot out of the cupboard.
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><p>Match the gift to **occasion and adult time**, not only age on the box. **mBot** for first Scratch Christmas, **mBot2** when Python is on the horizon, **Botley** for screen-free floor play at 5–7.</p></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><p>Match the gift to <strong>occasion and adult time</strong>, not only age on the box. <strong>mBot</strong> for first Scratch Christmas, <strong>mBot2</strong> when Python is on the horizon, <strong>Botley</strong> for screen-free floor play at 5–7.</p></section>
 
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Best gift for age 8?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Usually <a href="/go/az-us-d15f4ee758/">mBot</a> with an adult for mBlock and Bluetooth.</p></div></details>

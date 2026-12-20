@@ -19,9 +19,9 @@ categories:
 <figure class="gt-answer__media"><img src="/images/illustrations/mon-premier-programme-mbot.webp" alt="Premier programme mBot dans mBlock — blocs et connexion USB" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
-> **Réponse directe (octobre 2026)** — Ouvrez mBlock, ajoutez **mBot**, connectez USB, glissez « avancer » sous « drapeau vert », **téléversez**, débranchez : le robot doit avancer. Sinon : port COM / mode Upload — [premiers pas](/premier-pas-avec-mblock-5/).
+> **Réponse directe** — Ajoutez l’appareil **mBot**, branchez l’**USB**, empilez <em>démarrage mCore</em> → <em>attendre jusqu’à</em> bouton carte → <em>jouer note</em>, puis **téléversez** (mode Upload si besoin — voir [premiers pas mBlock](/premier-pas-avec-mblock-5/)).
 
-Ce tutoriel vous guide **pas à pas** : du premier bloc dans mBlock 5 jusqu’au **téléversement** dans le robot. Le programme reste volontairement **simple** : au démarrage, le mBot attend que vous appuyiez sur le **bouton de la carte** ; il joue alors une **note (mélodie courte)**. L’objectif est surtout de comprendre le **enchaînement** (ouvrir le logiciel → empiler les blocs → enregistrer → connecter → tester → envoyer dans le robot), pas encore d’algorithmique avancée. Si vous hésitez encore sur le kit à acheter, notre [comparatif robots programmables 2026](/meilleur-robot-programmable-enfant-2026/) résume mBot, mBot2 et alternatives par âge.
+Programme volontairement minimal : au boot, le robot attend l’**appui sur le bouton mCore**, puis joue une **note**. Le but est la chaîne logiciel → blocs → téléversement, pas encore les boucles complexes.
 
 ## Prérequis
 

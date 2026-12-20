@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "Makeblock: our take on the brand (mBot, mBot2, Codey Rocky)"
 description: "Makeblock on Robot Éducatif: mBot, mBot2, Codey Rocky and CyberPi in our guides, strengths, limits, warranty and /go/ shop links."
-updated: "17 November 2026"
+updated: "19 December 2026"
 heroImage: "/images/products/mbot.webp"
 faqSchema:
   - question: "Is Makeblock a good first brand for a child?"
@@ -37,9 +37,9 @@ faqSchema:
 </ul>
 </section>
 
-<p><em>Updated 17 November 2026.</em></p>
+<p><em>Updated 19 December 2026.</em></p>
 
-<p>Makeblock (mBot, mBot2, Codey Rocky, CyberPi) is the brand we cover most. Hub: <a href="/en/mbot-my-first-educational-robot/">my first mBot</a> · <a href="/en/brands/">all brand pages</a> · French depth: <a hreflang="fr" href="/marque-makeblock/">marque Makeblock (FR)</a>.</p>
+<p>Makeblock is a Shenzhen-based maker of educational robotics founded in 2012. Its classroom line shares one software, <strong>mBlock</strong>, across three generations of hardware: the Arduino-based <strong>mBot</strong> (mCore board), the ESP32-based <strong>mBot2</strong> (CyberPi board) and the pre-assembled <strong>Codey Rocky</strong>. Hub: <a href="/en/mbot-my-first-educational-robot/">my first mBot</a> · <a href="/en/brands/">all brand pages</a> · French depth: <a hreflang="fr" href="/marque-makeblock/">marque Makeblock (FR)</a>.</p>
 
 <h2 id="our-guides">Our Makeblock guides</h2>
 <ul>
@@ -62,12 +62,12 @@ faqSchema:
 
 <h2 id="kits">Kits at a glance</h2>
 <table>
-<thead><tr><th scope="col">Kit</th><th scope="col">Age</th><th scope="col">Coding</th><th scope="col">Best for</th></tr></thead>
+<thead><tr><th scope="col">Kit</th><th scope="col">Age</th><th scope="col">Brain and power</th><th scope="col">Coding</th><th scope="col">Best for</th></tr></thead>
 <tbody>
-<tr><td>mBot</td><td>8+</td><td>mBlock, Arduino</td><td>First rolling robot, classroom</td></tr>
-<tr><td>mBot2</td><td>10+</td><td>mBlock, Python</td><td>Longer projects, CyberPi</td></tr>
-<tr><td>Codey Rocky</td><td>6+</td><td>mBlock</td><td>No assembly, tablet</td></tr>
-<tr><td>CyberPi board</td><td>8+</td><td>Python</td><td>No wheels</td></tr>
+<tr><td>mBot</td><td>8+</td><td>mCore (Arduino Uno compatible), 4 AA batteries, RJ25 ports</td><td>mBlock, Arduino C</td><td>First rolling robot, classroom sets</td></tr>
+<tr><td>mBot2</td><td>10+</td><td>CyberPi (ESP32, Wi-Fi/Bluetooth, colour screen), rechargeable Li-ion, mBuild bus</td><td>mBlock, Python</td><td>Longer projects, sensors on a bus</td></tr>
+<tr><td>Codey Rocky</td><td>6+</td><td>Codey main board with built-in sensors, rechargeable</td><td>mBlock (blocks, Python)</td><td>No assembly, tablet use</td></tr>
+<tr><td>CyberPi board</td><td>8+</td><td>Stand-alone ESP32 board</td><td>Python</td><td>Wearables, sensor projects without wheels</td></tr>
 </tbody>
 </table>
 
@@ -85,7 +85,7 @@ faqSchema:
 
 <h2 id="strengths">Strengths</h2>
 <ul>
-<li>Complete robot: ultrasonic, line follower, lights and buzzer.</li>
+<li>Complete robot out of the box: ultrasonic sensor, line follower, lights and buzzer (mBot); ultrasonic, quad RGB colour sensor, encoder motors and screen (mBot2 kit).</li>
 <li><strong>mBlock</strong>, close to Scratch, with plenty of tutorials.</li>
 <li>Good value; repairable and expandable.</li>
 <li>Path from blocks to Python on mBot2 without changing brand.</li>
@@ -96,15 +96,24 @@ faqSchema:
 <li>Screws and cables — not snap-together like LEGO.</li>
 <li>First Bluetooth and driver setup can take 30–90 minutes on some PCs.</li>
 <li>Children 6–8 usually need an adult for updates and pairing.</li>
+<li>Accessory ecosystems do not mix: mBot uses RJ25 sensors, mBot2 uses mBuild modules.</li>
+</ul>
+
+<h2 id="buying-tips">Buying tips</h2>
+<ul>
+<li>Check the kit variant: classic mBot sells in Bluetooth and 2.4 GHz wireless versions, and the dongle or module is not interchangeable.</li>
+<li>Budget a spare set of AA batteries for mBot, or a USB cable and charger for mBot2 and Codey Rocky; a flat battery is the most common &ldquo;it does not connect&rdquo; cause.</li>
+<li>Buy add-ons for the generation you own before you buy a second robot; a sensor pack is cheaper than a new kit.</li>
+<li>For classroom sets, buy the same variant for every robot so pairing instructions are identical.</li>
 </ul>
 
 <h2 id="warranty">Warranty and after-sales service</h2>
 <p>Makeblock official warranty (checked 23 October 2026): 12 months on electronic modules, 6 months on batteries, 3 months on motors; cables and mechanical parts excluded unless received damaged. Support: <strong>service@makeblock.com</strong>. Source: <a href="https://www.makeblock.com/pages/makeblock-warranty" target="_blank" rel="noopener">Makeblock warranty</a>.</p>
 
-<h2 id="verdict">Our verdict</h2>
+<h2 id="verdict">Which Makeblock robot</h2>
 <aside class="article-callout" role="note">
-<p><strong>In short</strong></p>
-<p>Makeblock is our default pick from around age 8: <strong>mBot</strong> for a tight budget, <strong>mBot2</strong> for Python. For brick building first, see <a href="/en/lego-education-brand/">LEGO Education</a>.</p>
+<p><strong>Decision rule</strong></p>
+<p>Pick by the first screen the child will use: no coding screen and a tight budget points to <strong>mBot</strong>; a tablet-first six-year-old points to <strong>Codey Rocky</strong>; text code within a year points to <strong>mBot2</strong>. For brick building first, see <a href="/en/lego-education-brand/">LEGO Education</a>.</p>
 </aside>
 
 ## FAQ Makeblock

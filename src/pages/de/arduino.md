@@ -69,23 +69,15 @@ Typische Fehler: Seriellen Monitor nicht auf 9600 Baud, `delay()` blockiert alle
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p><strong>Kit wählen, dann Lektion 1 bis 3 ohne Umwege.</strong> Erst wenn Serial-Zeilen im Monitor erscheinen, lohnt der Roboter-Chassis-Einsatz. mBlock-Kenner können parallel einen Block-Vergleich ziehen — der C-Code bleibt die Referenz für Prüfungen und spätere ESP32-Projekte.</p>
+<p><strong>Kit laut <a href="/de/arduino-roboter-bausatz-fuer-kinder/">Bausatz-Ratgeber</a> bestellen, dann Lektion 1–3 in Reihenfolge.</strong> Kriterium für Lektion 3: Serieller Monitor zeigt Sensorwerte bei 9600 Baud, bevor der Motor am Chassis hängt. UNO-Klon reicht am Schreibtisch; am Roboter braucht es ein Motor-Shield mit ausreichend Stromreserve.</p>
 </section>
 
-## Häufige Fragen
-
-### Brauche ich zuerst mBlock?
-
-Nein, aber es erleichtert Lektion 1. Wer nur C will, startet direkt mit Sketch-Aufbau.
-
-### Reicht ein billiger UNO-Klon?
-
-Für Lektionen 1–2 ja. Für Motor-Shields den Ratgeber lesen — schwache Regler überhitzen.
-
-### Welche Altersgruppe?
-
-Ab etwa 10 Jahren mit Begleitung, ab 12 selbstständig typisch — abhängig von Lesen auf Englisch in Fehlermeldungen.
-
-### Gibt es Musterlösungen?
-
-Ja, in den Einzellektionen verlinkt; trotzdem zuerst selbst versuchen.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Brauche ich zuerst mBlock?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Hilfreich für `setup()`/`loop()`, aber nicht Pflicht. Direktstart mit Lektion 1 möglich.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Reicht ein billiger UNO-Klon?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Für Lektionen 1–2 ja. Mit Motoren: Shield und Treiber im Ratgeber prüfen — Überhitzung vermeidet Ausfälle in der ersten Stunde.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Welches Alter?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ab ~10 mit Begleitung, ab ~12 selbstständig — Arduino-IDE-Fehlertexte sind oft Englisch.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Musterlösungen?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>In den Einzellektionen verlinkt; zuerst selbst debuggen trainiert mehr als sofortiges Kopieren.</p></div></details>
+</div>
+</section>

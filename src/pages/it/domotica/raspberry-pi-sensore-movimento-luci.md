@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "Sensore PIR su Raspberry Pi per accendere le luci con Home Assistant"
 description: "HC-SR501 su Raspberry Pi 4 o 5, presenza via MQTT e illuminazione automatica in Home Assistant. Codice gpiozero, compatibile Pi 5."
-updated: "2 novembre 2026"
+updated: "19 dicembre 2026"
 shareTitle: "PIR su Raspberry Pi con Home Assistant"
 shareDescription: "Cablaggio HC-SR501, script MQTT e automazione luci — tutorial completo in italiano."
 ---
@@ -185,23 +185,23 @@ Crea `/etc/systemd/system/pir-mqtt.service` con `Environment=MQTT_HOST=...` e `E
 
 sudo systemctl enable --now pir-mqtt.service
 
-Stesso schema degli altri sensori in `~/capteurs` — vedi [CO2 SCD41](/it/domotica/raspberry-pi-co2-scd41-home-assistant/).
+Stesso schema degli altri sensori in `~/sensori` — vedi [CO2 SCD41](/it/domotica/raspberry-pi-co2-scd41-home-assistant/).
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
 <p>Tenete i passaggi essenziali e controllate il prezzo del giorno sulla scheda rivenditore prima di acquistare.</p>
 </section>
 
-## FAQ
+## Domande frequenti
 
 **La luce lampeggia?**  
-Usa `mode: restart` e regola i 2 minuti di attesa dopo `off`.
+Usate `mode: restart` e regolate i 2 minuti di attesa dopo `off`.
 
 **Falsi trigger all’accensione?**  
-Attendi ~60 s di warm-up del PIR dopo l’alimentazione.
+Attendete circa 60 secondi di stabilizzazione del PIR dopo l’alimentazione.
 
 **Errori GPIO su Pi 5?**  
-Installa `python3-lgpio` e venv con `--system-site-packages`.
+Installate `python3-lgpio` e un venv con `--system-site-packages`.
 
 ## Risoluzione problemi
 

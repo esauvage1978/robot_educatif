@@ -14,7 +14,7 @@ categories:
 import ArticleMascotTip from '../../components/article/ArticleMascotTip.astro';
 
 <ArticleMascotTip variant="idee" lang="fr" label="Comment on a comparé">
-Nous avons croisé fiches produits du site (ASIN et prix relevés le 04/11/2026), documentation Makeblock et Sphero, retours d’ateliers robot et critères d’âge publiés sur robot-educatif.info — sans comparer des modèles absents de notre catalogue.
+Fiches Amazon du site (mBot2 relevé à 167,95 € le 04/11/2026, ASIN B0919F9CKS ; famille BOLT via <a href="/go/az-fr-e2d9647136/" rel="sponsored nofollow">/go/</a>), documentation Makeblock (mBlock, CyberPi) et Sphero Edu (BOLT+), plus nos retours d’ateliers sur connexion Bluetooth et autonomie réelle.
 </ArticleMascotTip>
 
 ## Tableau comparatif rapide
@@ -23,22 +23,61 @@ Nous avons croisé fiches produits du site (ASIN et prix relevés le 04/11/2026)
 <thead><tr><th scope="col">Critère</th><th scope="col">mBot2</th><th scope="col">Sphero BOLT+</th></tr></thead>
 <tbody>
 <tr><td data-label="Critère"><span class="td-val"><strong>Prix repère</strong></span></td><td data-label="mBot2"><span class="td-val">167,95 € (<a href="/go/az-fr-16fead80c0/" rel="sponsored nofollow">Amazon</a>)</span></td><td data-label="Sphero"><span class="td-val">Famille BOLT (<a href="/go/az-fr-e2d9647136/" rel="sponsored nofollow">Amazon</a>)</span></td></tr>
-<tr><td data-label="Critère"><span class="td-val"><strong>Âge conseillé</strong></span></td><td data-label="mBot2"><span class="td-val">9–14 ans</span></td><td data-label="Sphero"><span class="td-val">8 ans et +</span></td></tr>
-<tr><td data-label="Critère"><span class="td-val"><strong>Montage</strong></span></td><td data-label="mBot2"><span class="td-val">Châssis à assembler</span></td><td data-label="Sphero"><span class="td-val">Prêt à rouler</span></td></tr>
-<tr><td data-label="Critère"><span class="td-val"><strong>Programmation</strong></span></td><td data-label="mBot2"><span class="td-val">mBlock, Scratch, Python</span></td><td data-label="Sphero"><span class="td-val">Blocs Sphero Edu</span></td></tr>
-<tr><td data-label="Critère"><span class="td-val"><strong>Forme</strong></span></td><td data-label="mBot2"><span class="td-val">Robot au sol modulaire</span></td><td data-label="Sphero"><span class="td-val">Sphère étanche</span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Âge conseillé</strong></span></td><td data-label="mBot2"><span class="td-val">9–14 ans (fiche 10+)</span></td><td data-label="Sphero"><span class="td-val">8 ans et +</span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Montage</strong></span></td><td data-label="mBot2"><span class="td-val">Châssis aluminium ~45–60 min</span></td><td data-label="Sphero"><span class="td-val">Prêt à rouler</span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Programmation</strong></span></td><td data-label="mBot2"><span class="td-val">mBlock : Scratch, puis Python sur CyberPi</span></td><td data-label="Sphero"><span class="td-val">Sphero Edu : blocs, puis JavaScript (selon activité)</span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Capteurs embarqués</strong></span></td><td data-label="mBot2"><span class="td-val">Ultrason, suivi de ligne, lumière, gyro ; extensions mBuild</span></td><td data-label="Sphero"><span class="td-val">IMU, capteur lumière, collision ; matrice LED 8×8</span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Autonomie typique</strong></span></td><td data-label="mBot2"><span class="td-val">1–2 h selon piles / bloc batterie mBot2</span></td><td data-label="Sphero"><span class="td-val">~2 h annoncées ; charge sur base inductrice</span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Connexion</strong></span></td><td data-label="mBot2"><span class="td-val">USB-C, Bluetooth, Wi-Fi (CyberPi)</span></td><td data-label="Sphero"><span class="td-val">Bluetooth LE uniquement (téléphone / tablette / Chromebook)</span></td></tr>
+<tr><td data-label="Critère"><span class="td-val"><strong>Forme</strong></span></td><td data-label="mBot2"><span class="td-val">Robot au sol modulaire</span></td><td data-label="Sphero"><span class="td-val">Sphère étanche (usage sol / tapis)</span></td></tr>
 </tbody>
 </table></div>
 
+## Capteurs et « physique » du robot
+
+Le **mBot2** expose une robotique **visible** : le char roule, un ultrason mesure la distance, un capteur de ligne lit le sol. La carte **CyberPi** ajoute gyroscope, boutons et écran couleur pour afficher vitesses, scores ou messages d’erreur. Les extensions **mBuild** (servo, autre ultrason, encodeur…) se branchent sur les ports du robot : intéressant si l’enfant veut **monter** un bras ou un second capteur. Piège courant : un câble capteur mal enfoncé après une chute — le programme « marche » mais les lectures restent figées ; vérifier les ports avant de chercher un bug logiciel.
+
+La **BOLT+** est une **sphère fermée** : pas de vis ni de câble côté enfant. La détection repose sur l’**IMU** (accélération, rotation), un capteur de **lumière ambiante** et des collisions déduites des mouvements. La **matrice LED** sert à afficher des icônes, des scores ou des pixels animés pendant l’exécution du programme. C’est très efficace pour des ateliers « spectacle » (parcours coloré, messages sur la sphère), moins pour enseigner le câblage. La coque annoncée **résistante à l’eau** autorise un essai sur sol lisse mouillé ; en classe, prévoyez tout de même un tapis ou un sol dégagé : la boule roule vite et part sous les pieds.
+
+## Autonomie, charge et rangement
+
+**mBot2** : alimentation classique par **pile ou batterie** selon le pack (souvent bloc rechargeable sur la version récente). Une séance d’une heure avec moteurs en continu vide souvent la batterie ; gardez le câble USB-C pour recharger entre deux groupes. En classe, étiqueter chaque robot (« mBot2 #3 ») et ranger les piles hors de portée des plus jeunes.
+
+**BOLT+** : recharge sur **socle inductif** (quelques heures pour un plein selon la doc Sphero). L’autonomie annoncée tourne autour de **deux heures** de jeu actif ; les programmes avec LED à fond et vitesses maxées consomment plus. Oublier la base dans un tiroir = robot inutilisable le lendemain ; laisser la sphère sur le chargeur après chaque atelier évite les mauvaises surprises.
+
+## mBlock (mBot2) vs Sphero Edu (BOLT+)
+
+| Besoin | mBot2 + mBlock 5 | BOLT+ + Sphero Edu |
+| --- | --- | --- |
+| Installer un logiciel PC | Oui ([mBlock](/telecharger-mblock-5-gratuit-guide-2026/) ou [ide.mblock.cc](/mblock-en-ligne-programmer-sans-installer/) en Chrome) | App mobile ou **Sphero Edu** sur Chromebook / navigateur Chromium |
+| Mode hors ligne | Oui avec l’app mBlock | Limité : prévoir de **télécharger** les activités si la classe est sans Wi-Fi |
+| Langage texte | **Python** natif sur CyberPi | **JavaScript** sur certaines leçons avancées ; reste surtout blocs au collège |
+| Connexion au robot | USB stable pour upload ; Bluetooth pour live — voir [dépannage Bluetooth mBlock](/mblock-bluetooth-erreurs-frequentes-depannage/) | **Bluetooth LE** : un téléphone/tablette par sphère ; pas de pilote Windows à gérer |
+| Partage de programme | Fichier `.mblock` ou lien cloud Makeblock | Compte Sphero Edu, activités partagées par enseignant |
+
+Pour un enfant qui a déjà fait **Scratch** à l’école, mBlock est familier. Sphero Edu reprend des blocs proches, mais l’**écosystème d’activités** est centré sur la vitesse, les parcours et les défis « sphère » — pas sur un capteur ultrason vissé sur un châssis.
+
+## Bluetooth : ce qui bloque en pratique
+
+**mBot2** : sur Windows, la première connexion passe souvent par **USB** pour flasher ou reconnaître la carte, puis Bluetooth pour le mode « live ». Erreurs fréquentes : mauvais appareil sélectionné dans mBlock (mBot vs mBot2), antivirus qui bloque **mLink**, ou tablette trop ancienne pour le Bluetooth LE du CyberPi. Prévoir **30 à 90 minutes** la première soirée, surtout si plusieurs PC partagent une salle.
+
+**BOLT+** : couplage plus simple **téléphone ↔ sphère**, mais **un appareil Bluetooth à la fois** par robot dans la majorité des salles. Dix sphères = dix tablettes ou Chromebooks appairés ; éviter les partages « à tour de rôle » sans se déconnecter proprement. Portée Bluetooth : rester dans la même pièce ; un mur épais ou une salle sur deux étages coupe le lien.
+
+## Classe vs maison
+
+**En classe (cycle 3 / collège)** : le **mBot2** convient à un **projet sur plusieurs semaines** (ligne, obstacle, data Wi-Fi, mini Python). Montage initial en binôme, puis programmation. Budget multi-robots : comparer [prix mBot / mBot2](/prix-mbot-mbot2-ranger-comparatif-2026/). Le **BOLT+** brille pour un **module court** (1–3 séances) : prise en main immédiate, défis de vitesse, travail en petits groupes avec une sphère chacun.
+
+**À la maison** : **mBot2** si un adulte accepte le montage et peut aider au [premier programme](/premier-pas-avec-mblock-5/). **BOLT+** si l’objectif est un **cadeau ludique** pour animer un couloir ou un tapis de salon sans établi. Pour un enfant qui demande déjà « du vrai Python », mBot2 reste plus cohérent long terme ; la sphère sera vite un jouet si le programme ne monte pas en complexité.
+
 ## Quand le mBot2 l’emporte
 
-Le [mBot2](/mbot2-de-makeblock-le-robot-educatif-pour-apprendre-la-robotique/) reste notre référence collège : CyberPi, capteurs, extensions mBuild et montée vers Python. Idéal si vous acceptez le montage initial et cherchez un robot qui « grandit » avec l’enfant.
+Le [mBot2](/mbot2-de-makeblock-le-robot-educatif-pour-apprendre-la-robotique/) reste notre référence collège : **CyberPi**, capteurs au sol, extensions **mBuild** et montée vers **Python** dans le même logiciel. Idéal si vous acceptez le montage initial et cherchez un robot qui tient **2–3 ans** de progression (Scratch → capteurs → Python → mini IoT).
 
 ## Quand le Sphero BOLT+ l’emporte
 
-La sphère Sphero convient aux ateliers courts, aux enfants qui aiment la vitesse et aux activités sur tapis sans vis. Moins de personnalisation mécanique, mais une prise en main immédiate.
+La sphère Sphero convient aux **ateliers courts**, aux enfants qui aiment la **vitesse** et aux activités sur **tapis** sans vis ni outil. Moins de personnalisation mécanique, mais une **prise en main en quelques minutes** et une coque robuste pour des groupes nombreux. Voir aussi [Sphero Blueprint](/sphero-blueprint-robotics-presentation-avis-robot-modulaire/) si vous visez le lycée modulaire plutôt qu’une sphère.
 
 <section class="gsc-intent-conclusion">
 <h2>Notre conclusion</h2>
-<p>Pour un <strong>parcours long Scratch → Python</strong> avec capteurs sur le robot, prenez le <strong>mBot2</strong>. Pour un <strong>cadeau ludique</strong> et une sphère robuste sans montage, le <strong>Sphero BOLT+</strong> est plus cohérent.</p>
+<p>Pour un <strong>parcours long Scratch → Python</strong> avec capteurs vissés sur le robot et projets de terrain, prenez le <strong>mBot2</strong>. Pour un <strong>cadeau ou un module court</strong>, une sphère robuste sans montage et une app Sphero Edu sur tablette, le <strong>Sphero BOLT+</strong> est plus cohérent — à condition de prévoir une tablette par robot en classe.</p>
 </section>

@@ -39,7 +39,7 @@ faqSchema:
 <div><h3 class="pname">ESP32 kit</h3></div>
 <div class="cmp-body">
 <a href="https://www.electrohobby.es/" rel="noopener" target="_blank"><img src="/images/domotique/electrohobby-unboxing/14-colis-ouvert-cartes-electrohobby.webp" alt="ESP32 kit" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Variatie aan borden</li><li>I2C-sensoren en relais</li><li>EU-verzending</li></ul><p><strong>−</strong></p><ul><li>Geen geleid bouwproject</li><li>Docs op productpagina's</li><li>Geen Amazon-link</li></ul><p><strong>Principal défaut :</strong> Eerste project zelf kiezen — geen enkele tutorial in de doos.</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Variatie aan borden</li><li>I2C-sensoren en relais</li><li>EU-verzending</li></ul><p><strong>−</strong></p><ul><li>Geen geleid bouwproject</li><li>Docs op productpagina's</li><li>Geen Amazon-link</li></ul><p><strong>Hoofdnadeel:</strong> Eerste project zelf kiezen — geen enkele tutorial in de doos.</p></div>
 </div>
 <div class="cmp-foot"><span class="when">Gecontroleerd op December 2026</span><a class="cta v" href="https://www.electrohobby.es/" rel="noopener" target="_blank">Officiële site</a> </div>
 </article></div></div>

@@ -25,6 +25,18 @@ export const ROBOT_TOOL_PATHS = {
 	whichRobot: {
 		fr: '/outil-quel-robot-enfant/',
 		en: '/en/which-educational-robot-by-age/',
+		uk: '/uk/which-educational-robot-by-age/',
+		ca: '/ca/which-educational-robot-by-age/',
+	},
+	robotFinder: {
+		fr: '/quel-robot-educatif-choisir/',
+		en: '/en/educational-robot-finder/',
+		uk: '/uk/educational-robot-finder/',
+		ca: '/ca/educational-robot-finder/',
+		de: '/de/lernroboter-finder/',
+		es: '/es/buscador-robot-educativo/',
+		it: '/it/trova-robot-educativo/',
+		nl: '/nl/educatieve-robot-kiezer/',
 	},
 };
 

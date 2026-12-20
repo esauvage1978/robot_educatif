@@ -213,6 +213,3 @@ agenda add … / python -m agenda_cli …
 <details class="gt-fold gt-fold--faq"><summary>Definition of done for part 1?</summary><p>Folder tree created, sample JSON checked, README lists planned commands (exercise 12).</p></details>
 </section>
 
-## Amazon
-
-Check today's price on Amazon

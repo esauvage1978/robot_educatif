@@ -23,6 +23,16 @@ faqSchema:
 <figure class="gt-answer__media"><img src="/images/lot1/mbot-premier-hero.webp" alt="Educational mBot robot ready for a first mBlock program" width="960" height="540" /></figure>
 </section>
 
+<section class="gt-points">
+<h2 id="gt-points-title">Hub habits</h2>
+<ul>
+<li><strong>mBot path:</strong> install mBlock → first upload → Bluetooth fixes — in that order.</li>
+<li><strong>Python path:</strong> skip forcing mBlock text mode; open <a href="/en/python-course/">beginner Python</a> on a laptop.</li>
+<li><strong>Smart home path:</strong> independent of robots — start at <a href="/en/smart-home/getting-started/">getting started</a>.</li>
+<li><strong>Classrooms:</strong> document which USB port worked; hubs sharing power with disks often drop serial on Windows.</li>
+</ul>
+</section>
+
 Pick one column below according to what you already own: **robot kit**, **Arduino board** or **smart-home hub**. Every guide assumes you can copy files to the robot or server yourself; we do not host your code.
 
 ## How to use this tutorial index
@@ -82,20 +92,9 @@ For Python homework, create a folder per child and version it with git when they
 <p><strong>Start with mBlock installation and one working mBot upload.</strong> That proves the cable, battery and software chain before you spend on extra sensors. Then follow curiosity: Arduino C on the same kit, a Python project course without hardware, or smart-home guides if automation matters more than wheels.</p>
 </section>
 
-## Frequently asked questions
-
-### Where should I start if I own an mBot?
-
-Install mBlock 5, add the mBot blocks, connect via USB or Bluetooth, then open [your first mBot program](/en/first-mbot-program/). Do not skip the install article even if mBlock already runs Scratch projects.
-
-### Do I need the paid mBlock tier?
-
-The tutorials here use the free desktop or web workflows described in [which mBlock software to choose](/en/which-mblock-software/). Paid tiers are optional for our lesson sequence.
-
-### My robot connects but does not move—what next?
-
-Re-read the upload step in the first program guide, then [Bluetooth troubleshooting](/en/mblock-bluetooth-troubleshooting/). Verify the correct port and that the onboard LED blinks after upload.
-
-### Can adults use the smart-home tutorials without kids?
-
-Yes. They target homeowners, not classrooms. Robotics and domotics only share the site navigation.
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Start with an mBot?</summary><p>Install <a href="/en/install-mblock-5-windows/">mBlock 5</a>, add mBot blocks, then <a href="/en/first-mbot-program/">first program</a> — do not skip install.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Paid mBlock tier?</summary><p>Free desktop/web workflows in <a href="/en/which-mblock-software/">which software</a> — paid optional here.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Connects but does not move?</summary><p>Re-check upload step, then <a href="/en/mblock-bluetooth-troubleshooting/">Bluetooth troubleshooting</a> and correct COM port.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Smart home without kids?</summary><p>Yes — domotics guides target homeowners; robotics is separate navigation.</p></details>
+</section>

@@ -11,8 +11,6 @@ homeHref: "/nl/"
 minutesRead: 9
 ---
 
-<section id="cat-answer" hidden aria-hidden="true"></section>
-
 Sommige links zijn affiliate-links. Bekijk de dagprijs op de productkaart.
 
 ![mBlock online: podium, blokken en scriptgebied](/images/blog/guides-2026/mblock-online-wikimedia.png)
@@ -77,6 +75,13 @@ Voor een Makeblock-robot-workshop start u bijna altijd vanuit **mBlock**, niet a
 ## Kort
 
 **App** op de hoofd-pc met robot, **web** op vergrendelde machines, **Python** als bloklogica duidelijk is. Twijfelt u over Scratch? [mBlock vs Scratch (EN)](/en/mblock-vs-scratch/).
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title">Veelgestelde vragen</h2>
+<details class="gt-fold gt-fold--faq"><summary>Desktop-app of ide.mblock.cc voor de mBot van mijn kind?</summary><p>Gebruik de <strong>desktop-app</strong> op de pc met de USB-kabel — betrouwbare upload en firmware. Open <strong>ide.mblock.cc</strong> als de school geen installaties toelaat of voor een snelle demo met blokken.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Werkt Bluetooth in mBlock online met mBot2?</summary><p>Bluetooth in de browser is onbetrouwbaar. Test eerst op <strong>USB</strong>, daarna draadloos — zie <a href="/en/mblock-bluetooth-troubleshooting/">Bluetooth-hulp (EN)</a>.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Wanneer Python-modus in mBlock?</summary><p>Pas als lussen, variabelen en sensoren in blokken duidelijk zijn — vaak 10–12 jaar op <strong>mBot2</strong> of <strong>CyberPi</strong>. Test op één robot vóór een hele klas.</p></details>
+</section>
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Onze conclusie</h2>

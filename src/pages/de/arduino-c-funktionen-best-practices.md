@@ -7,7 +7,7 @@ schemaUpdated: "2026-12-19"
 heroImage: "/images/products/mbot.webp"
 faqSchema:
   - question: "Wozu dienen Funktionen in Arduino C?"
-    answer: "Aktionen benennen (`lireCapteur()`, `drive()`) ohne Code in loop() zu kopieren."
+    answer: "Aktionen benennen (`sensorLesen()`, `drive()`) ohne Code in loop() zu kopieren."
   - question: "Viele globale Variablen?"
     answer: "So wenig wie möglich — Daten als Parameter übergeben."
   - question: "mBot oder UNO?"
@@ -387,12 +387,12 @@ void loop() {
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p>Wernt die zwanzig Serial-Übungen, dann dieselben Funktionsmuster auf einem <strong>mBot</strong>: wenn <code>loop()</code> zu lang wird, lohnt sich ein Extrakt — weiter im <a href="/de/arduino-c/">Arduino-C-Kurs</a>.</p>
+<p>Wer die zwanzig Serial-Übungen durch hat, überträgt dieselben Muster auf einen <strong>mBot</strong>: ab etwa 80 Zeilen in <code>loop()</code> eine Extraktion in benannte Funktionen — Fortsetzung im <a href="/de/arduino-c/">Arduino-C-Kurs</a>.</p>
 </section>
 
 <section class="gt-faq">
 <h2 id="gt-faq-title">Häufige Fragen</h2>
-<details class="gt-fold gt-fold--faq"><summary>Wozu dienen Funktionen in Arduino C?</summary><p>Aktionen benennen (`lireCapteur()`, `drive()`) ohne Code in loop() zu kopieren.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Wozu dienen Funktionen in Arduino C?</summary><p>Aktionen benennen (<code>sensorLesen()</code>, <code>drive()</code>) statt denselben Code in <code>loop()</code> zu kopieren.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>Viele globale Variablen?</summary><p>So wenig wie möglich — Daten als Parameter übergeben.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>mBot oder UNO?</summary><p>Beides für Serial-Übungen; mBot zeigt Timing auf Motoren. <a href="/go/az-de-cba2aade06/">mBot auf Amazon.de</a>.</p></details>
 </section>

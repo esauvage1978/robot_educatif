@@ -2,7 +2,7 @@
 title: "Programmation enfant : à quel âge commencer ?"
 description: "Programmation enfants par âge : jeu débranché, Scratch, robots, Python. Signes maturité, erreurs parents."
 pubDate: "2026-03-30"
-updatedDate: "2026-03-31"
+updatedDate: "2026-12-19"
 heroImage: "../../assets/tale-bot/tale-bot-pro-hero.webp"
 amazonPreset: matatalab
 categories:
@@ -19,20 +19,68 @@ relatedLinks:
     href: "/quel-robot-acheter-enfant-10-ans-guide-achat/"
   - title: "Meilleur robot programmable (2026)"
     href: "/meilleur-robot-programmable-enfant-2026/"
+faqSchema:
+  - question: "À quel âge commencer la programmation enfant ?"
+    answer: "Dès 4–6 ans en logique débranchée ; Scratch/mBlock vers 7–9 ans si l’enfant tient 20 minutes sur un bug ; Python vers 10–12 ans avec robot ou projet guidé."
+  - question: "Scratch à 5 ans, trop tôt ?"
+    answer: "ScratchJr ou robots sans écran d’abord ; Scratch 3 quand l’enfant lit les consignes des blocs."
+  - question: "Faut-il un robot dès le premier jour ?"
+    answer: "Non : Scratch seul plusieurs mois suffit ; ajoutez un mBot quand boucles et conditions sont comprises à l’écran."
 ---
-
-L’âge **indiqué sur une boîte** n’est qu’un **filtre grossier** : ce qui compte, c’est la **motivation**, la capacité à **tenir une consigne**, la **frustration** face à l’échec — et la **disponibilité d’un adulte** pour les premiers pas logiciels (installation, mots de passe, sauvegarde).
 
 <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/categorie/guide/">Guides pratiques</a></nav>
 
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="gt-answer-title">La réponse en 30 secondes</h2>
-<p>Avant l’âge sur la boîte, regardez l’attention et la frustration : 4–6 ans, logique débranchée ; 7–9 ans, Scratch ou mBlock ; 10–12 ans, robots capteurs ; 12 ans et plus, Python ou cartes. Un adulte reste utile pour installer le logiciel et sauvegarder les projets.</p>
+<p><strong>4–6 ans</strong> : jeux débranchés et <a href="/robot-educatif-sans-ecran-guide/">robots sans écran</a> (~<strong>68–103 €</strong>). <strong>7–9 ans</strong> : Scratch ou mBlock si l’enfant tient <strong>20–40 min</strong> sur un bug. <strong>10–12 ans</strong> : robot capteurs (<strong>mBot2</strong> ~<strong>168 €</strong>). <strong>12 ans+</strong> : Python ou cartes. Un adulte installe le logiciel et sauvegarde les projets.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/blog/guides-2026/mblock-online-wikimedia.png" alt="Programmation par blocs pour enfant, interface proche de Scratch" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
+
+L’âge sur la boîte est un filtre marketing : regardez plutôt l’attention, la frustration face au bug, et si un adulte peut installer mBlock ou Scratch.
+
+<div class="tableau empile">
+<table>
+<thead><tr>
+<th scope="col">Tranche d’âge</th>
+<th scope="col">Outil type</th>
+<th scope="col">Écran</th>
+<th scope="col">Robot indicatif</th>
+<th scope="col">Signe « prêt »</th>
+</tr></thead><tbody>
+<tr>
+<td data-label="Tranche"><span class="td-val"><strong>4–6 ans</strong></span></td>
+<td data-label="Outil"><span class="td-val">Tuiles, boutons, cartes</span></td>
+<td data-label="Écran"><span class="td-val">Non ou ScratchJr court</span></td>
+<td data-label="Robot"><span class="td-val"><a href="/go/az-fr-94d8e0dcf5/" rel="sponsored nofollow noopener" target="_blank">Code &amp; Go</a>, Botley</span></td>
+<td data-label="Signe"><span class="td-val">Séquence 3–4 ordres, débogage verbal</span></td>
+</tr>
+<tr>
+<td data-label="Tranche"><span class="td-val"><strong>7–9 ans</strong></span></td>
+<td data-label="Outil"><span class="td-val">Scratch 3, mBlock</span></td>
+<td data-label="Écran"><span class="td-val">Oui (PC/tablette)</span></td>
+<td data-label="Robot"><span class="td-val"><a href="/go/az-fr-1d10774f85/" rel="sponsored nofollow noopener" target="_blank">mBot</a>, Codey Rocky</span></td>
+<td data-label="Signe"><span class="td-val">Explique le bug, 20–40 min sur une tâche</span></td>
+</tr>
+<tr>
+<td data-label="Tranche"><span class="td-val"><strong>10–12 ans</strong></span></td>
+<td data-label="Outil"><span class="td-val">Blocs + début Python</span></td>
+<td data-label="Écran"><span class="td-val">Oui</span></td>
+<td data-label="Robot"><span class="td-val"><a href="/go/az-fr-1aa86e758c/" rel="sponsored nofollow noopener" target="_blank">mBot2</a></span></td>
+<td data-label="Signe"><span class="td-val">Projet sur plusieurs séances</span></td>
+</tr>
+<tr>
+<td data-label="Tranche"><span class="td-val"><strong>12 ans+</strong></span></td>
+<td data-label="Outil"><span class="td-val">Python, Arduino, Linux</span></td>
+<td data-label="Écran"><span class="td-val">Oui</span></td>
+<td data-label="Robot"><span class="td-val">Pi 5, ELEGOO, CyberPi</span></td>
+<td data-label="Signe"><span class="td-val">Lit les messages d’erreur avec repères</span></td>
+</tr>
+</tbody>
+</table>
+</div>
 
 **Scratch**, au sens de ce guide, désigne **Scratch 3** (langage par blocs gratuit sur [scratch.mit.edu](https://scratch.mit.edu)) : l’enfant assemble des instructions visuelles sans taper de syntaxe. **mBlock** reprend la même logique de blocs pour piloter des robots Makeblock.
 

@@ -2,20 +2,29 @@
 title: Mises à jour OTA ESPHome sans câble
 description: "Mettez à jour un ESP32 ESPHome en Wi-Fi : OTA, mot de passe, Home Assistant, récupération et erreurs courantes. Matériel, schéma GPIO, YAML ESPHome et Home"
 pubDate: 2026-10-30T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "esp32"
 products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 7
 heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
+faqSchema:
+  - question: "Ce contenu cible-t-il Home Assistant en local ?"
+    answer: "Oui pour nos réglages ; Homey et Jeedom selon protocole et apps."
+  - question: "Faut-il un abonnement cloud ?"
+    answer: "Non pour le cœur local décrit ici ; évitez les intégrations cloud-only."
+  - question: "Quel budget indicatif ?"
+    answer: "Souvent 80–200 € pour un premier hub documenté plus capteur ou prise."
 ---
 
-**OTA** signifie « Over The Air », littéralement « par les airs » : mettre à jour le programme d'un ESP32, une petite carte électronique équipée du Wi-Fi, par le réseau sans fil, sans la débrancher du mur ni la rapporter à l'ordinateur pour y brancher un câble USB. Pour un capteur fixé dans un faux plafond, une tablette murale ou une électrovanne dans le jardin, c'est ce qui rend la maintenance praticable : vous modifiez votre fichier de configuration (le YAML) depuis votre fauteuil, et la carte se met à jour toute seule.
 
-**Résultat attendu :** une nouvelle version du YAML installée sans câble, et une procédure de récupération si quelque chose tourne mal. **Durée :** 10 minutes.
+> **Réponse directe (décembre 2026)** — L’OTA ESPHome met à jour le firmware d’un ESP32 en Wi‑Fi après un premier flash USB : bloc `ota:` dans le YAML, Install → Wirelessly, mot de passe et mode safe en secours. Protocole **Wi-Fi** + **ESPHome** ; matériel ESP32 et capteurs. **Home Assistant** natif ; **Homey**/**Jeedom** en pont. Budget ~20–60 €. **Verdict** : DIY local.
+
+**OTA** (mise à jour **sans fil** du firmware ESPHome) évite de démonter une carte murale ou un faux plafond : vous compilez le YAML depuis ESPHome, puis **Install → Wirelessly**. Nécessite un [premier flash USB](/domotique/flasher-code-esp32-esphome/) avec bloc `ota:` dans le YAML. Durée ~10 min.
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p>L’OTA ESPHome met à jour le firmware d’un ESP32 en Wi‑Fi après un premier flash USB : bloc `ota:` dans le YAML, Install → Wirelessly, mot de passe et mode safe en secours.</p>
+<p>L’OTA ESPHome met à jour le firmware d’un ESP32 en Wi‑Fi après un premier flash USB : bloc `ota:` dans le YAML, Install → Wirelessly, mot de passe et mode safe en secours. Protocole <strong>Wi-Fi</strong> + <strong>ESPHome</strong> ; matériel ESP32 et capteurs. <strong>Home Assistant</strong> natif ; <strong>Homey</strong>/<strong>Jeedom</strong> en pont. Budget ~20–60 €. <strong>Verdict</strong> : DIY local.</p>
 </div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="ESP32" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
@@ -52,7 +61,7 @@ Le mot de passe empêche toute autre machine du réseau d'envoyer un programme �
 
 1. Modifiez le fichier YAML de l'appareil, par exemple en changeant un intervalle de mesure.
 2. Cliquez sur **Install** (ou sur **⋮ → Install**).
-3. Choisissez **Wirelessly**.
+3. Choisissez l’installation **sans fil** (*Wirelessly* dans l’interface ESPHome).
 4. Attendez la compilation, puis le téléversement : une barre de progression apparaît, puis la carte redémarre.
 
 En ligne de commande, `esphome run mon-appareil.yaml` propose le même choix et détecte l'appareil sur le réseau.
@@ -88,4 +97,4 @@ Pour la suite : [projets ESP32 pas à pas](/domotique/projets-esp32-domotique/) 
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Que faire si l’OTA échoue ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Safe mode, réseau Fallback ou reflash USB.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Le port 3232 doit-il être exposé ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Non — jamais rediriger OTA depuis la box Internet.</p></div></details></div></section>
 
-<small>Mis à jour le 30 octobre 2026. Source : [documentation ESPHome, plateforme OTA](https://esphome.io/components/ota/esphome/). Les paramètres par défaut peuvent évoluer d'une version à l'autre.</small>
+<small>Mis à jour le 19 décembre 2026. Source : [documentation ESPHome OTA](https://esphome.io/components/ota/esphome/). Port 3232 : ne jamais l’exposer sur Internet.</small>

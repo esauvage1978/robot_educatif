@@ -2,16 +2,35 @@
 title: "Temperature sensor Zigbee Home Assistant: comparative SNZB-02D, Aqara"
 description: "Comparison of temperature and humidity sensors Zigbee 2026: SONOFF SNZB-02D, Aqara T1, Tuya. Precision, autonomy, placement, automations heating Home Assistant."
 pubDate: 2026-10-18T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "guides-achat"
 products: ["sonoff-snzb-02d"]
 priority: 7
 lang: "en"
 frSlug: "capteur-temperature-zigbee"
+faqSchema:
+  - question: "Is this aimed at local Home Assistant?"
+    answer: "Yes for our steps; Homey and Jeedom depend on protocol and apps."
+  - question: "Do I need a cloud subscription?"
+    answer: "Not for the local core described here."
+  - question: "Typical budget?"
+    answer: "Often €80–200 for a documented hub plus sensor or plug."
 ---
+
+
+> **Direct answer (December 2026)** — **Zigbee 3.0** temp/humidity: our reference is SONOFF SNZB-02D (LCD, ~2-year battery); Aqara T1 if you need pressure. Pair on **Home Assistant** (**ZHA**/**Zigbee2MQTT**) or **Homey**; **Jeedom** plugins. Budget ~€15–25 per sensor plus dongle. **Verdict**: mesh with mains-powered routers.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans rxm-noimg"><div class="ans-t">
+<h2 id="cat-answer-title">Direct answer</h2>
+<p><strong>Zigbee 3.0</strong> temp/humidity: our reference is SONOFF SNZB-02D (LCD, ~2-year battery); Aqara T1 if you need pressure. Pair on <strong>Home Assistant</strong> (<strong>ZHA</strong>/<strong>Zigbee2MQTT</strong>) or <strong>Homey</strong>; <strong>Jeedom</strong> plugins. Budget ~€15–25 per sensor plus dongle. <strong>Verdict</strong>: mesh with mains-powered routers.</p>
+</div></div></div>
+</section>
+
 
 import ProductBox from '../../../components/ProductBox.astro';
 
-A **Zigbee Temperature Sensor** This guide compares 5 popular Zigbee 3.0 sensors in 2026 for Home Assistant, with precision, autonomy and use cases.
+**Zigbee 3.0** temperature/humidity sensors for Home Assistant (**ZHA** or **Zigbee2MQTT**): five 2026 models compared on accuracy, battery (CR2450/CR2032/AAA), placement and heating automations.
 
 ## Our quick selection
 
@@ -401,16 +420,8 @@ No, VMC requires sensor **CO2** (air quality). Temperature + humidity detect ove
 No (IP20 only). For outdoor use: waterproof IP65 sensor (Aqara IP55, rare) or ESP32 + DHT22 in DIY waterproof housing.
 
 **Do we need to calibrate all the sensors?**
-Not if spread < 1 °C. Calibrer uniquement si écart > 1.5 °C vs medical thermometer reference.
+Not if spread is under 1 °C. Calibrate only if error exceeds **1.5 °C** vs a reference thermometer.
 
-## To go further
+**Next:** [Zigbee smart plugs](/en/smart-home/smart-plugs-uk-us/) (mesh routers + heating), [coordinator choice](/en/smart-home/best-zigbee-dongle-home-assistant/), [ZHA vs Z2M](/en/smart-home/zigbee2mqtt-vs-zha-home-assistant/), [DIY ESP32 sensor](/en/smart-home/esp32-esphome-temperature-sensor/).
 
-- [Connected plug Zigbee](/en/smart-home/smart-plugs-uk-us/): automate heating
-- [Best Zigbee dongle](/en/smart-home/best-zigbee-dongle-home-assistant/): create a network
-- [Install Home Assistant](/en/smart-home/install-home-assistant-raspberry-pi-5/)
-- [Projects ESP32 temperature DIY](/en/smart-home/esp32-esphome-temperature-sensor/): customizable alternative
-- [Home automation hub](/en/smart-home/): return home
-
----
-
-*Affiliation: Amazon links tag manuso06-21, 3% commission. Price October 2026. Our selection based on search, without tests.*
+Amazon links may use affiliate tags. Selection from specs and docs, not lab tests (October 2026).

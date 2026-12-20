@@ -14,7 +14,7 @@ faqSchema:
   - question: "Cosa controllare prima di Natale?"
     answer: "Compatibilità PC/tablet con mBlock o IDE Arduino, pile, recensioni recenti dell’app, data di consegna. Prevedete 30–60 minuti di setup adulto la prima sera."
 ---
-Alcuni link sono affiliati. **I prezzi sono fasce indicative UE (ottobre 2026)** — controllate sempre listino, SKU esatta e consegna sul negozio.
+Alcuni link sono affiliati. <strong>I prezzi sono fasce indicative UE (ottobre 2026)</strong> — controllate sempre listino, SKU esatta e consegna sul negozio.
 
 <section class="gt-answer">
 <div class="gt-answer__body">
@@ -24,44 +24,44 @@ Alcuni link sono affiliati. **I prezzi sono fasce indicative UE (ottobre 2026)**
 <figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="robot educativo sotto 100 euro" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
-> **Risposta diretta (ottobre 2026)** — Con **meno di 100 €**, per un bambino **8–12 anni** che scopre la robotica, il **Makeblock mBot** (circa **85–109 €** osservati) resta di solito la scelta più solida: montaggio breve, **Scratch** in **mBlock**, sensori utili e molti tutorial. Per un **12+** attratto da **elettronica** e **telecamera**: **ELEGOO Smart Robot Car V4.0** (~**75–95 €**). Il **Penguin Bot** (~**35–45 €**) serve a **testare** l’interesse o come secondo robot.
+> <strong>Risposta diretta (ottobre 2026)</strong> — Con <strong>meno di 100 €</strong>, per un bambino <strong>8–12 anni</strong> che scopre la robotica, il <strong>Makeblock mBot</strong> (circa <strong>85–109 €</strong> osservati) resta di solito la scelta più solida: montaggio breve, <strong>Scratch</strong> in <strong>mBlock</strong>, sensori utili e molti tutorial. Per un <strong>12+</strong> attratto da <strong>elettronica</strong> e <strong>telecamera</strong>: <strong>ELEGOO Smart Robot Car V4.0</strong> (~<strong>75–95 €</strong>). Il <strong>Penguin Bot</strong> (~<strong>35–45 €</strong>) serve a <strong>testare</strong> l’interesse o come secondo robot.
 
 ![Robot educativo Makeblock mBot con sensore a ultrasuoni.](/images/products/mbot.webp)
 
-*Foto prodotto Makeblock mBot — **Emmanuel Sauvage**, Robot Éducatif — ottobre 2026.*
+*Foto prodotto Makeblock mBot — <strong>Emmanuel Sauvage</strong>, Robot Éducatif — ottobre 2026.*
 
-**Metodo:** non affermiamo test di laboratorio su ogni kit. Incrociamo **documentazione**, **community**, **tutorial** (anche su questo sito) e **prezzi osservati a ottobre 2026**.
+<strong>Metodo:</strong> non affermiamo test di laboratorio su ogni kit. Incrociamo <strong>documentazione</strong>, <strong>community</strong>, <strong>tutorial</strong> (anche su questo sito) e <strong>prezzi osservati a ottobre 2026</strong>.
 
-Contesto: [miglior robot programmabile per bambini](/it/miglior-robot-programmabile-per-bambini/) (hub). Sotto 50 €: guida francese [robot moins de 50 euros](/robot-moins-de-50-euros/) se leggete il francese. In novembre, confrontate i prezzi anche sulla pagina [Black Friday 2026](/it/black-friday/).
+Contesto: [miglior robot programmabile per bambini](/it/miglior-robot-programmabile-per-bambini/) (hub). Sotto 50 €: guida francese [robot moins de 50 euros](/robot-moins-de-50-euros/) se leggete il francese. Per i regali di Natale, vedi la [guida Natale 2026](/it/regalo-natale-robot-educativo-2026/).
 
 ## Perché la fascia ~100 € conta
 
-Sotto **~50 €** spesso kit limitati. **~85–100 €** → robot usati a **scuola e casa**, **sensori multipli**, software **aggiornato**, passaggio possibile ad **Arduino**. Sopra **~150 €** l’**mBot2** aggiunge funzioni non sempre necessarie all’inizio.
+Sotto <strong>~50 €</strong> spesso kit limitati. <strong>~85–100 €</strong> → robot usati a <strong>scuola e casa</strong>, <strong>sensori multipli</strong>, software <strong>aggiornato</strong>, passaggio possibile ad <strong>Arduino</strong>. Sopra <strong>~150 €</strong> l’<strong>mBot2</strong> aggiunge funzioni non sempre necessarie all’inizio.
 
-**Scratch** = linguaggio a **blocchi** gratuito del **MIT**. **Arduino** = ecosistema di schede programmabili; **Arduino C** = codice testuale. **IR** = infrarossi (telecomando, linea).
+<strong>Scratch</strong> = linguaggio a <strong>blocchi</strong> gratuito del <strong>MIT</strong>. <strong>Arduino</strong> = ecosistema di schede programmabili; <strong>Arduino C</strong> = codice testuale. <strong>IR</strong> = infrarossi (telecomando, linea).
 
 ## Checklist d’acquisto
 
-1. **Marca** — [Marchio Makeblock](/it/marchio-makeblock/), [Marchio ELEGOO](/it/marchio-elegoo/).
-2. **Sensori** — ultrasuoni, linea, LED RGB, buzzer.
-3. **Evoluzione** — blocchi poi Arduino (mBot).
-4. **Costo totale** — pile ricaricabili **~12–15 €**, tappeto linea opzionale **~20–25 €**.
+1. <strong>Marca</strong> — [Marchio Makeblock](/it/marchio-makeblock/), [Marchio ELEGOO](/it/marchio-elegoo/).
+2. <strong>Sensori</strong> — ultrasuoni, linea, LED RGB, buzzer.
+3. <strong>Evoluzione</strong> — blocchi poi Arduino (mBot).
+4. <strong>Costo totale</strong> — pile ricaricabili <strong>~12–15 €</strong>, tappeto linea opzionale <strong>~20–25 €</strong>.
 
 ## 1. Makeblock mBot
 
 | | |
 |---|---|
-| **Prezzo indicativo** | **~85–109 €** (ott. 2026) |
-| **Età** | **8–12** con adulto all’inizio |
-| **Codice** | Blocchi mBlock, poi Arduino C |
+| <strong>Prezzo indicativo</strong> | <strong>~85–109 €</strong> (ott. 2026) |
+| <strong>Età</strong> | <strong>8–12</strong> con adulto all’inizio |
+| <strong>Codice</strong> | Blocchi mBlock, poi Arduino C |
 
 Tutorial: [il mio primo robot mBot](/it/mbot-il-mio-primo-robot-educativo/), [primo programma](/it/primo-programma-mbot/), [progetti in un’ora](/it/progetti-mbot-un-ora/), [installare blocchi mBot](/it/installare-blocchi-mbot/).
 
-Limiti: Bluetooth instabile a volte — **USB** prima; 4 pile AA; nessuna telecamera.
+Limiti: Bluetooth instabile a volte — <strong>USB</strong> prima; 4 pile AA; nessuna telecamera.
 
-**Acquisto:** [mBot su Amazon.it](/go/az-it-2b788b17eb)
+<strong>Acquisto:</strong> [mBot su Amazon.it](/go/az-it-2b788b17eb)
 
-Verifica: movimento con **bandiera verde** in mBlock. Problemi: [Bluetooth mBlock](/it/mblock-bluetooth-problemi/), [installare mBlock 5](/it/installare-mblock-5-windows/).
+Verifica: movimento con <strong>bandiera verde</strong> in mBlock. Problemi: [Bluetooth mBlock](/it/mblock-bluetooth-problemi/), [installare mBlock 5](/it/installare-mblock-5-windows/).
 
 ![Kit ELEGOO Smart Robot Car V4.0.](/images/products/elegoo-robot-car.webp)
 
@@ -71,13 +71,13 @@ Verifica: movimento con **bandiera verde** in mBlock. Problemi: [Bluetooth mBloc
 
 | | |
 |---|---|
-| **Prezzo indicativo** | **~75–95 €** |
-| **Età** | **12+** |
-| **Codice** | **Arduino C** |
+| <strong>Prezzo indicativo</strong> | <strong>~75–95 €</strong> |
+| <strong>Età</strong> | <strong>12+</strong> |
+| <strong>Codice</strong> | <strong>Arduino C</strong> |
 
-Scheda Arduino UNO, motori, sensori, **camera FPV**, modulo **ESP8266**. Montaggio **1–2 h**, documentazione soprattutto in inglese.
+Scheda Arduino UNO, motori, sensori, <strong>camera FPV</strong>, modulo <strong>ESP8266</strong>. Montaggio <strong>1–2 h</strong>, documentazione soprattutto in inglese.
 
-**Acquisto:** [cerca ELEGOO Robot Car su Amazon.it](https://www.amazon.it/dp/B07474MMB5?tag=roboteducat0f-21) · [robot programmabili — Amazon.it](/go/az-it-0671e9bd00)
+<strong>Acquisto:</strong> [cerca ELEGOO Robot Car su Amazon.it](https://www.amazon.it/dp/B07474MMB5?tag=roboteducat0f-21) · [robot programmabili — Amazon.it](/go/az-it-0671e9bd00)
 
 Per adolescenti: [robot 12 anni](/it/robot-programmabile-12-anni/). Principianti: [8 anni](/it/robot-programmabile-8-anni/).
 
@@ -85,12 +85,12 @@ Per adolescenti: [robot 12 anni](/it/robot-programmabile-12-anni/). Principianti
 
 | | |
 |---|---|
-| **Prezzo indicativo** | **~35–45 €** |
-| **Ruolo** | Test o secondo robot |
+| <strong>Prezzo indicativo</strong> | <strong>~35–45 €</strong> |
+| <strong>Ruolo</strong> | Test o secondo robot |
 
-**Acquisto:** [Penguin Bot Amazon.it](/go/az-it-cd661586b2)
+<strong>Acquisto:</strong> [Penguin Bot Amazon.it](/go/az-it-cd661586b2)
 
-Con **~90 €** preferite il **mBot** al Penguin da solo.
+Con <strong>~90 €</strong> preferite il <strong>mBot</strong> al Penguin da solo.
 
 ![ELEGOO Penguin Bot assemblato.](/images/products/elegoo-penguin.webp)
 
@@ -100,9 +100,9 @@ Con **~90 €** preferite il **mBot** al Penguin da solo.
 
 | Robot | Prezzo indicativo* | Età | Linguaggio | Telecamera |
 | --- | --- | --- | --- | --- |
-| **mBot** | ~85–109 € | 8–12 | Blocchi + Arduino | No |
-| **ELEGOO Car** | ~75–95 € | 12+ | Arduino C | Sì |
-| **Penguin** | ~35–45 € | 8+ | Preset / Arduino | No |
+| <strong>mBot</strong> | ~85–109 € | 8–12 | Blocchi + Arduino | No |
+| <strong>ELEGOO Car</strong> | ~75–95 € | 12+ | Arduino C | Sì |
+| <strong>Penguin</strong> | ~35–45 € | 8+ | Preset / Arduino | No |
 
 ## Errori frequenti
 
@@ -116,7 +116,7 @@ Con **~90 €** preferite il **mBot** al Penguin da solo.
 
 | Sintomo | Azione |
 | --- | --- |
-| Nessun movimento | Manca **quando bandiera verde cliccata** |
+| Nessun movimento | Manca <strong>quando bandiera verde cliccata</strong> |
 | Porta seriale assente | USB, driver CH340 |
 | Bluetooth | Modalità USB; [guida Bluetooth](/it/mblock-bluetooth-problemi/) |
 | Ultrasuoni a 0 | Connettore, mano davanti al sensore |
@@ -131,13 +131,14 @@ Con **~90 €** preferite il **mBot** al Penguin da solo.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
 <p>Tenete i passaggi essenziali e controllate il prezzo del giorno sulla scheda rivenditore prima di acquistare.</p>
+<p><strong>Consiglio pratico:</strong> Rileggete la pagina il giorno dell'acquisto: titoli Amazon e bundle cambiano spesso senza preavviso.</p>
 </section>
 
 ## FAQ
 
 ### Imparare senza robot?
 
-Sì — [Scratch scuola e casa](/it/scratch-scuola-casa-inizio/) costa **0 €**. Il robot ha senso quando **cicli** ed **eventi** sono chiari.
+Sì — [Scratch scuola e casa](/it/scratch-scuola-casa-inizio/) costa <strong>0 €</strong>. Il robot ha senso quando <strong>cicli</strong> ed <strong>eventi</strong> sono chiari.
 
 ### A che età iniziare?
 
@@ -145,6 +146,6 @@ Sì — [Scratch scuola e casa](/it/scratch-scuola-casa-inizio/) costa **0 €**
 
 ---
 
-**Seguite con:** [confronto per età](/it/miglior-robot-programmabile-per-bambini/) · [10 anni](/it/robot-programmabile-10-anni/) · [software mBlock](/it/software-mblock-quale-scegliere/) · [accessori mBot](/it/accessori-mbot-da-dove-iniziare/)
+<strong>Seguite con:</strong> [confronto per età](/it/miglior-robot-programmabile-per-bambini/) · [10 anni](/it/robot-programmabile-10-anni/) · [software mBlock](/it/software-mblock-quale-scegliere/) · [accessori mBot](/it/accessori-mbot-da-dove-iniziare/)
 
 *Ultimo aggiornamento sostanziale: 31 ottobre 2026 — Emmanuel Sauvage.*

@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "Educational robots over 1,000 euros: an expert guide (2026)"
 description: "Over 1,000 euros: myCobot, Bioloid Premium, UGOT, myAGV, and Sphero. None are in the Amazon.com snapshot. No converted prices."
-updated: "6 November 2026"
+updated: "19 December 2026"
 faqSchema:
   - question: "Does this page list a current price for myCobot, Bioloid, UGOT, myAGV, or Sphero?"
     answer: "No. None of those platforms are in the Amazon.com snapshot. The page does not print a current price and does not convert a dollar price from a shop abroad. Check the exact bundle: arm alone, vision kit, or a count of robots."
@@ -22,31 +22,11 @@ faqSchema:
 <section class="gt-points">
 <h2 id="gt-points-title">Check before you buy</h2>
 <ul>
-<li><strong>Today's price</strong> — expert buyers need a written project goal</li>
-<li><strong>Age</strong> — match motor skills and screen time.</li>
-<li><strong>Software</strong> — mBlock blocks vs Python on mBot2.</li>
+<li><strong>Bundle clarity:</strong> myCobot “AI kit” is not the arm — read the cart line by line.</li>
+<li><strong>Safety:</strong> desktop arms need clear zones; humanoids need servo torque limits.</li>
+<li><strong>Stack:</strong> expect Python, Linux or ROS documentation in English, not mBlock.</li>
 </ul>
 </section>
-
-<div class="rx"><div class="cmp"><article class="cmp-c v">
-<div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot</h3></div>
-<div class="cmp-body"><a href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot.webp" alt="mBot" width="600" height="600" loading="lazy" decoding="async" /></a></div>
-<div class="cmp-foot"><span class="price"><b>~$95</b></span><span class="when">Checked on 19 December 2026</span><a class="cta v" href="/go/az-us-d15f4ee758/" rel="sponsored nofollow noopener" target="_blank">Amazon.com</a></div>
-</article>
-<article class="cmp-c v">
-<div class="brand"><b>Makeblock</b></div><div><h3 class="pname">mBot2</h3></div>
-<div class="cmp-body"><a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/products/mbot2.webp" alt="mBot2" width="600" height="600" loading="lazy" decoding="async" /></a></div>
-<div class="cmp-foot"><span class="price"><b>~$140–190</b></span><span class="when">Checked on 19 December 2026</span><a class="cta v" href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener" target="_blank">Amazon.com</a></div>
-</article></div></div>
-
-<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusion</h2><p>Always open Amazon for <strong>today's price</strong> before checkout. See <a href="/en/mbot-vs-mbot2/">mBot vs mBot2</a> if torn between chassis.</p></section>
-<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
-<details class="gt-fold gt-fold--faq"><summary>Do prices move?</summary><p>Yes — we date each snapshot; affiliate /go/ links open the live listing.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>mBot or mBot2?</summary><p>mBot to start; mBot2 for Python and CyberPi screen.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>mBot Ranger?</summary><p><a href="/go/az-us-106cc10313/">Ranger on Amazon.com</a> — checked 19 December 2026.</p></details>
-</section>
-
-
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
@@ -125,4 +105,11 @@ Sphero is first an ecosystem: robots including the BOLT+, activities, and the Sp
 
 A student who wants to link a camera and a gripper looks at the myCobot with the AI kit, after checking that the arm is in the cart. A humanoid project looks at the Bioloid Premium, with time set aside for calibration. A visual effect in class looks at the UGOT, after a quote. A base that drives and that talks ROS looks at the myAGV. A school that wants the same software in several rooms looks at a Sphero lot, not a single listing treated as a research system.
 
-Above 1,000 euros, you choose by the type of machine and by the bundle written on the invoice. This page does not name a winning price: the reading of 6 November 2026 contains none of these references. The consumer landmarks stay in [the 2026 overview](/en/best-programmable-robot-for-kids/).
+Above $1,000, you choose by machine type and the exact bundle on the invoice. This page does not print a live price — verify the cart before grant paperwork. For family robots, start with [best programmable robot for kids](/en/best-programmable-robot-for-kids/).
+
+<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusion</h2><p>Match the invoice to the project (arm vs humanoid vs mobile base). Consumer kits live in lower guides; this band is for semester-long builds with mentor time.</p></section>
+<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Any price on this page?</summary><p>No — confirm listings; we do not convert foreign shop currencies.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>myCobot vs AI kit?</summary><p>They are different SKUs; buy the arm if motion is the goal.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Below $1,000?</summary><p>See <a href="/en/educational-robot-500-1000/">$500–1,000 guide</a>.</p></details>
+</section>

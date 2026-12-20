@@ -2,7 +2,7 @@
 title: "Accessoires mBot : capteurs, packs et pièces à acheter"
 description: "Quels accessoires mBot acheter ? Capteurs, extensions, packs mBuild, pièces détachées. Guide composants 2026."
 pubDate: "2026-03-30"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-19"
 heroImage: "../../assets/mbot/mbot-hero.png"
 amazonPreset: mbot
 categories:
@@ -38,7 +38,7 @@ faqSchema:
 <figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="Robot Makeblock mBot avec capteurs fournis dans le kit" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
-Une fois le **mBot** en route, les **accessoires** prolongent la durée de vie du kit : nouveaux **défis**, **réparations**, ou **variantes mécaniques**. L’erreur classique est d’**empiler** les achats sans **objectif pédagogique**. Le kit classique (fiche Amazon.fr B07XR98YYQ, **89,99 €** le 9 novembre 2026) contient déjà le télémètre ultrason, le suiveur de ligne et la télécommande infrarouge. Un second capteur ne sert qu’à un autre robot ou à un module de rechange, et seulement si la fiche indique le port **RJ25** de votre révision.
+Une fois le **mBot** en route, les **accessoires** prolongent la durée de vie du kit : nouveaux **défis**, **réparations**, ou **variantes mécaniques**. L’erreur classique est d’**empiler** les achats sans **objectif pédagogique**. Le kit classique (fiche Amazon.fr B07XR98YYQ, **89,99 €** le 9 novembre 2026) contient déjà le télémètre ultrason (portée utile environ **2–400 cm** selon surface et angle), le suiveur de ligne et la télécommande infrarouge. Un second capteur ne sert qu’à un autre robot ou à un module de rechange, et seulement si la fiche indique le port **RJ25** de votre révision.
 
 ![mBot Makeblock, le kit qui contient déjà l'ultrason et le suiveur de ligne](/images/products/mbot.webp)
 

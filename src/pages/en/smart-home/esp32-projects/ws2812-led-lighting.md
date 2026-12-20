@@ -2,7 +2,8 @@
 layout: ../../../../layouts/EnPost.astro
 title: "WS2812 LED lighting on ESP32 with ESPHome"
 description: "WS2812B addressable LED strip on ESP32-C6 with ESPHome: size the 5 V supply, data resistor, neopixelbus YAML and Home Assistant light effects."
-updated: "30 October 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 heroImage: "/images/domotique/esp32/esp32-c6-devkitc.webp"
 faqSchema:
   - question: "Which voltage for WS2812B strips with ESP32?"
@@ -23,6 +24,7 @@ faqSchema:
 <p><strong>5 V WS2812B</strong> strip, sized PSU (~60 mA/LED), common GND, <strong>330 Ω</strong> on DIN, <code>neopixelbus</code> on GPIO18 in ESPHome, then adopt the light in Home Assistant.</p>
 </div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="ESP32 driving WS2812 strip" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
+<section class="gt-points"><h2 id="gt-points-title">Wiring habits</h2><ul><li><strong>Current:</strong> ~60 mA × LED count at full white; add 20 % PSU headroom.</li><li><strong>Ground:</strong> tie ESP32 GND, strip GND and PSU − together.</li><li><strong>Data:</strong> GPIO18 + 330 Ω on DIN; level shifter on long cables.</li><li><strong>YAML:</strong> set <code>num_leds</code> to your real count before effects in Home Assistant.</li></ul></section>
 
 Also in French: [WS2812 lighting (FR)](/domotique/projets-esp32-domotique/) (overview hub).
 
@@ -37,6 +39,7 @@ Prep guides: [ESPHome temperature sensor](/en/smart-home/esp32-esphome-temperatu
 
 ## Minimal ESPHome YAML (excerpt)
 
+```yaml
 light:
   - platform: neopixelbus
     type: GRB
@@ -48,6 +51,7 @@ light:
       - random:
       - strobe:
       - flicker:
+```
 
 Adopt the device in Home Assistant, then add the light entity to dashboards and automations (sunrise wake-up, movie scene, alert colour).
 

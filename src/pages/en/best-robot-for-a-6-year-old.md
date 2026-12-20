@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "Best coding robot for a 6-year-old (2026)"
 description: "At six, pick a robot the child can start without reading a manual: arrow keys with no screen, Scratch-style blocks with you nearby, or a simple maze kit. Quick pick: Botley, Codey Rocky or Code & Go."
-updated: "18 December 2026"
+updated: "19 December 2026"
 heroImage: "/images/illustrations/robot-enfant-6-ans.webp"
 faqSchema:
   - question: "Does a 6-year-old need a tablet?"
@@ -38,7 +38,7 @@ Some links are affiliate links. We may earn a commission at no extra cost to you
 
 At six, many children stick with a task for ten to fifteen minutes when it works. They notice wrong turns and want to press the buttons themselves. Arduino cars, Python and long parts lists belong in older guides — here the win is success on the same day.
 
-Wer fast 5 ist oder noch kaum liest: [Guide 5](/en/best-robot-for-a-5-year-old/). Wer kurz vor 7 liest und bauen will: [Guide 7](/en/best-robot-for-a-7-year-old/) mit optionalem mBot.
+Almost five or still slow to read: [age 5 guide](/en/best-robot-for-a-5-year-old/). Close to seven and keen to screw a chassis: [age 7 guide](/en/best-robot-for-a-7-year-old/) with an optional mBot.
 
 ## Three robots compared
 
@@ -54,7 +54,7 @@ Wer fast 5 ist oder noch kaum liest: [Guide 5](/en/best-robot-for-a-5-year-old/)
 <span class="product-price-kicker">Amazon</span>
 <span class="product-price-date">Checked on 18/12/2026 06:25</span>
 </div>
-<div class="product-cta-group"><a class="cta amazon" href="/go/az-gb-22af2d7032/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a><a class="cta amazon" href="/go/az-us-32d7a25440/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a><a class="cta amazon" href="/go/az-ca-bb07f85854/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-us-32d7a25440/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a><a class="cta amazon" href="/go/az-gb-22af2d7032/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a><a class="cta amazon" href="/go/az-ca-bb07f85854/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
 </article>
 
 <article class="product-box">
@@ -69,7 +69,7 @@ Wer fast 5 ist oder noch kaum liest: [Guide 5](/en/best-robot-for-a-5-year-old/)
 <span class="product-price-kicker">Amazon</span>
 <span class="product-price-date">Checked on 18/12/2026 06:25</span>
 </div>
-<div class="product-cta-group"><a class="cta amazon" href="/go/az-gb-0d9298762a/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a><a class="cta amazon" href="/go/az-us-fa58a49c77/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a><a class="cta amazon" href="/go/az-ca-e50f04cb77/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-us-fa58a49c77/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a><a class="cta amazon" href="/go/az-gb-0d9298762a/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a><a class="cta amazon" href="/go/az-ca-e50f04cb77/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
 </article>
 
 <article class="product-box">
@@ -84,17 +84,17 @@ Wer fast 5 ist oder noch kaum liest: [Guide 5](/en/best-robot-for-a-5-year-old/)
 <span class="product-price-kicker">Amazon</span>
 <span class="product-price-date">Checked on 18/12/2026 06:25</span>
 </div>
-<div class="product-cta-group"><a class="cta amazon" href="/go/az-gb-ba59fceb98/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a><a class="cta amazon" href="/go/az-us-d393969fa1/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a><a class="cta amazon" href="/go/az-ca-2b68e245c7/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
+<div class="product-cta-group"><a class="cta amazon" href="/go/az-us-d393969fa1/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.com</a><a class="cta amazon" href="/go/az-gb-ba59fceb98/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon UK</a><a class="cta amazon" href="/go/az-ca-2b68e245c7/" data-go="amazon" target="_blank" rel="nofollow sponsored noopener">Amazon.ca</a></div>
 </article>
 
 ## Comparison table at a glance
 
 <div class="tableau empile"><table>
-<thead><tr><th scope="col">Modell</th><th scope="col">Alter</th><th scope="col">Bildschirm / Code</th><th scope="col">Stärke</th><th scope="col">Shop</th></tr></thead>
+<thead><tr><th scope="col">Model</th><th scope="col">Age</th><th scope="col">Screen / code</th><th scope="col">Strength</th><th scope="col">Shop</th></tr></thead>
 <tbody>
-<tr><td>Botley 2.0</td><td>5–7</td><td>Nein / Pfeile</td><td>Labyrinthe ohne Tablet</td><td><a href="/go/az-gb-22af2d7032/" rel="sponsored nofollow">/go/</a></td></tr>
-<tr><td>Codey Rocky</td><td>6–12</td><td>Tablet / Blöcke → Python</td><td>Lange Nutzung</td><td><a href="/go/az-gb-0d9298762a/" rel="sponsored nofollow">/go/</a></td></tr>
-<tr><td>Code &amp; Go</td><td>4–7</td><td>Nein / Tasten</td><td>Gemeinsam spielen</td><td><a href="/go/az-gb-ba59fceb98/" rel="sponsored nofollow">/go/</a></td></tr>
+<tr><td>Botley 2.0</td><td>5–7</td><td>No / arrows</td><td>Mazes without a tablet</td><td><a href="/go/az-us-32d7a25440/" rel="sponsored nofollow">/go/</a></td></tr>
+<tr><td>Codey Rocky</td><td>6–12</td><td>Tablet / blocks → Python</td><td>Longer runway</td><td><a href="/go/az-us-fa58a49c77/" rel="sponsored nofollow">/go/</a></td></tr>
+<tr><td>Code &amp; Go</td><td>4–7</td><td>No / buttons</td><td>Shared play</td><td><a href="/go/az-us-d393969fa1/" rel="sponsored nofollow">/go/</a></td></tr>
 </tbody>
 </table></div>
 
@@ -104,7 +104,7 @@ A “serious” Arduino kit looks grown-up but swaps the first win for wiring ch
 
 ## What comes next
 
-[Makeblock](makeblock) · mBlock einrichten: [/en/makeblock-brand/](mblock). Der Überblick aller Altersguides bleibt auf der Startseite der Kategorie.
+[Makeblock brand](/en/makeblock-brand/) · [Install mBlock 5](/en/install-mblock-5-windows/) · [Overview by age](/en/best-programmable-robot-for-kids/). Next step: [7-year guide](/en/best-robot-for-a-7-year-old/).
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Our conclusion</h2>

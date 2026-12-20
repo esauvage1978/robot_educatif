@@ -16,11 +16,9 @@ updated: "11 November 2026"
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La respuesta en 30 segundos</h2>
 <p><code>puissance4_chapitre_06.py</code>: menú a dos jugadores o <strong>humano vs IA aleatoria</strong>.</p>
-</div><div class="ans-i"><img src="/images/lot10/puissance4-ch6-terminal-session.webp" alt="conecta-4-python-6-partida-completa.md" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
+</div><div class="ans-i"><img src="/images/lot10/puissance4-ch6-terminal-session.webp" alt="Sesión de terminal del capítulo 6 de Conecta 4 en Python" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
-<section class="gt-points"><h2 id="points">Puntos clave</h2><ul><li><strong>Menú</strong> 1 = dos humanos.</li><li><strong>IA</strong> elige columna legal al azar.</li><li><strong>q</strong> sale.</li><li><strong>Victoria</strong> antes de empate.</li></ul></section>
-
-El archivo descargable es el mismo que en la página francesa, así que los mensajes siguen en francés.
+<section class="gt-points"><h2 id="points">Puntos clave</h2><ul><li><strong>Menú</strong>: <code>1</code> dos humanos, <code>2</code> humano (X) vs columna aleatoria (O).</li><li>La <strong>IA</strong> solo elige entre columnas que aún aceptan fichas.</li><li><strong>q</strong> abandona la partida en tu turno.</li><li>Mismo orden que el cap. 5: <strong>victoria</strong>, luego <strong>tablas</strong>, luego turno.</li></ul></section>
 
 Este capítulo es la partida que puedes pasar a otra persona. Reutiliza el tablero, la gravedad, la victoria y las tablas. Añade un menú y un rival.
 
@@ -30,7 +28,7 @@ En tu turno, `q` abandona la partida. Una columna llena se rechaza y la pregunta
 
 ![Capítulo 6: modo 2, la persona juega la columna 4 y el rival aleatorio también juega la columna 4.](/images/lot10/puissance4-ch6-terminal-session.webp)
 
-*Una ejecución real de `puissance4_chapitre_06.py`. Las preguntas están en francés, como en el archivo. La columna del rival será otra en tu máquina, porque es aleatoria.*
+*Ejecución real de `puissance4_chapitre_06.py`. La columna del rival cambia en cada partida (elección aleatoria).*
 
 ## Cómo ejecutarlo
 
@@ -230,6 +228,5 @@ if __name__ == "__main__":
 
 [Los seis capítulos](/es/conecta-4-python/). [Capítulo 5 — tablas](/es/conecta-4-python-5-tablas/).
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Juegue el modo 2 hasta ganar una vez para validar la serie.</p></div></article></div></section>
-<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Textos en francés?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sí en el archivo descargable, igual que la versión francesa.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Descarga?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>puissance4_chapitre_06.py en /downloads/puissance4/.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Capítulos previos?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Recomendados para entender; el cap. 6 reúne todo.</p></div></details></div></section>
-<aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Textos en francés?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>El <code>.py</code> descargable conserva literales de consola en francés; la lógica coincide con esta guía.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Descarga?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>puissance4_chapitre_06.py en /downloads/puissance4/.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Capítulos previos?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Recomendados para entender; el cap. 6 reúne todo.</p></div></details></div></section>
 

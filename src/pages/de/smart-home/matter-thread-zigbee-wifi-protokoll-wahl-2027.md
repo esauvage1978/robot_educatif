@@ -123,14 +123,16 @@ Weiter: <a href="/de/smart-home/bester-zigbee-stick-home-assistant/">Zigbee-Dong
 </table>
 </div>
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Fazit</h2>
-<p>2027 hängt die Wahl vom <strong>Gerätetyp</strong> ab: Pille-Sensoren → Zigbee (oder Thread/Matter); Steckdosen/Kameras → Wi-Fi oder zertifiziertes Matter. Die <a href="/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/">Kompatibilitätsmatrix</a> vermeidet Fehlkäufe in Home Assistant.</p>
-</section>
-
 <section class="gt-faq">
 <h2 id="gt-faq-title">FAQ</h2>
 <details class="gt-fold gt-fold--faq"><summary>Matter statt Zigbee?</summary><p>Nein — beides parallel; Zigbee bleibt riesiges Sensor-Ökosystem.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>Border Router nötig?</summary><p>Für Matter over Thread ja — Nest Hub, HomePod mini oder HA-Thread.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>ZHA oder Zigbee2MQTT?</summary><p>ZHA reicht oft; ein Dongle, ein Stack.</p></details>
 </section>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Fazit</h2>
+<p>2027 hängt die Wahl vom <strong>Gerätetyp</strong> ab: Pille-Sensoren → Zigbee (oder Thread/Matter); Steckdosen/Kameras → Wi-Fi oder zertifiziertes Matter. Die <a href="/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/">Kompatibilitätsmatrix</a> vermeidet Fehlkäufe in Home Assistant.</p>
+</section>
+
+

@@ -38,7 +38,7 @@ faqSchema:
 <div><h3 class="pname">ESP32 kit</h3></div>
 <div class="cmp-body">
 <a href="https://www.electrohobby.es/" rel="noopener" target="_blank"><img src="/images/domotique/electrohobby-unboxing/14-colis-ouvert-cartes-electrohobby.webp" alt="ESP32 kit" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Variedad de placas</li><li>Sensores I2C y relé</li><li>Envío UE</li></ul><p><strong>−</strong></p><ul><li>Sin montaje guiado</li><li>Docs en fichas web</li><li>Sin enlace Amazon</li></ul><p><strong>Principal défaut :</strong> Hay que elegir el primer proyecto (sin tutorial único en la caja).</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Variedad de placas</li><li>Sensores I2C y relé</li><li>Envío UE</li></ul><p><strong>−</strong></p><ul><li>Sin montaje guiado</li><li>Docs en fichas web</li><li>Sin enlace Amazon</li></ul><p><strong>Principal inconveniente: </strong> Hay que elegir el primer proyecto (sin tutorial único en la caja).</p></div>
 </div>
 <div class="cmp-foot"><span class="when">Comprobado el December 2026</span><a class="cta v" href="https://www.electrohobby.es/" rel="noopener" target="_blank">Sitio oficial</a> </div>
 </article></div></div>
@@ -221,6 +221,8 @@ Sí. En un **ESP32 DevKit** típico, el pin **VIN** (a menudo marcado también c
 
 No hay que aplicar 5 V al pin de **3,3 V** (ese pin es una salida regulada, no una entrada de 5 V). Evite también combinar sin cuidado la alimentación USB y otra fuente de 5 V en VIN. Esta conexión aún no se ha probado en nuestro kit: se confirmará en los montajes posteriores.
 
+
+**Trampa frecuente:** flashear la primera placa con 5 V por USB de portátil bajo carga — el brownout reinicia el ESP32 a mitad de escritura.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <div class="rx"><article class="cmp-c v"><div class="feat"><p>Unboxing claro para alimentar una serie ESP32/ESPHome; el valor viene de los proyectos que cableéis después.</p></div></article></div>

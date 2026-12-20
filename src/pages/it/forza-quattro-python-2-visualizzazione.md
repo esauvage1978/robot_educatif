@@ -10,7 +10,7 @@ faqSchema:
 layout: ../../layouts/ItPost.astro
 title: "Forza Quattro in Python, capitolo 2: visualizzazione e gravità"
 description: "Stampare il tavoliere con . X O e far cadere una pedina nella casella libera più bassa di una colonna."
-updated: "11 November 2026"
+updated: "19 dicembre 2026"
 ---
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
@@ -95,12 +95,16 @@ if __name__ == "__main__":
 
 ## Scarica
 
-**[puissance4_chapitre_02.py](/downloads/puissance4/puissance4_chapitre_02.py)**
+<strong>[puissance4_chapitre_02.py](/downloads/puissance4/puissance4_chapitre_02.py)</strong>
 
 ## Dopo
 
 [Capitolo 3 — leggere una colonna e alternare i turni](/it/forza-quattro-python-3-turni/). [Capitolo 1](/it/forza-quattro-python-1-griglia/).
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Eseguite puissance4_chapitre_02.py con tre gettoni nella colonna 4.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
+<p>Eseguite lo script da terminale nella cartella del capitolo; gli errori di indentazione sono quasi sempre spazi misti a tab.</p>
+</section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Messaggi in francese?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sì nel file scaricabile, come il tutorial francese.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Download?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>puissance4_chapitre_02.py in /downloads/puissance4/.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Capitoli precedenti?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Consigliati; il cap. 6 riunisce le funzioni.</p></div></details></div></section>
 <aside class="rx-follow" data-pagefind-ignore="all"><p></p></aside>
 
+<p><strong>Consiglio pratico:</strong> Eseguite lo script da terminale nella cartella del capitolo; gli errori di indentazione sono quasi sempre spazi misti a tab.</p>

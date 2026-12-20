@@ -24,8 +24,6 @@ Algunos enlaces de esta página son de afiliados (Amazon.es). Si compras a trav�
 <figure class="gt-answer__media"><img src="/images/lot1/mbot-premier-hero.webp" alt="actividad mbot hacer parpadear leds" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
-> **Respuesta directa (octubre 2026)** — En **mBlock 5** (software por bloques de Makeblock, cercano a **Scratch**), apila **inicio**, **bucle**, bloques **LED RGB** y **esperar** en el **mBot clásico**; **sube** en modo **Carga (Upload)** si el robot debe parpadear **sin cable USB**.
-
 El [robot educativo mBot Makeblock](/es/mbot-mi-primer-robot-educativo/) tiene **dos LED RGB** en la placa **mCore** — la **placa electrónica principal** del robot (microcontrolador, alimentación, conectores). Cada LED es un **diodo emisor de luz (LED)** que mezcla **rojo, verde y azul** (**RGB**: *Red, Green, Blue*). Tres programas breves: parpadeo **rojo alternado**, ciclo **rojo/verde/azul** y **fundido progresivo** con una **variable**. Ideal tras el [primer programa mBot](/es/primer-programa-mbot/) o las [ideas de proyecto en una hora](/es/proyectos-mbot-una-hora/).
 
 <figure class="article-figure">
@@ -180,28 +178,24 @@ Conclusión: has **trabajado** con LED RGB y visto **bucles**, **variables** y *
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
-<p>Las tres actividades LED cubren bucles, RGB y modo Upload. Pase a medir distancias cuando el parpadeo sea estable.</p>
+<p>Las tres actividades cubren bucles, RGB y modo <strong>Carga</strong>. Cuando el parpadeo vaya solo sin USB, pasa a <a href="/es/actividad-mbot-medir-distancias/">medir distancias</a>.</p>
 </section>
 
-## FAQ
-
-### ¿Cómo parpadear los LED?
-
-Apila inicio, bucle, bloques **LED RGB** y **esperar**, luego sube el programa.
-
-### ¿Por qué sigue encendido?
-
-Envía **0, 0, 0** explícitamente.
-
-### ¿Live o Carga?
-
-**Live** = prueba con PC; **Carga** = programa en el robot sin cable.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Cómo hago parpadear los LED del mBot en mBlock?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Evento de inicio, bucle, bloques <strong>LED RGB</strong> (0–255) y <strong>esperar</strong>; usa <strong>Carga</strong> si quieres demo sin cable.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Por qué un LED sigue encendido tras el programa?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Un LED encendido no se apaga solo: envía <strong>0, 0, 0</strong> antes de encender el otro lado (actividad 1).</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Modo Live o Carga para parpadear?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><strong>Live</strong> para probar con el PC; <strong>Carga</strong> para que el robot parpadee solo — evento «cuando el mBot inicia».</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">No encuentro los bloques LED mBot — ¿qué reviso?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Dispositivo → <strong>mBot</strong> y extensión instalada: <a href="/es/instalar-bloques-mbot/">instalar bloques mBot</a>.</p></div></details>
+</div>
+</section>
 
 ## 6. Seguir aprendiendo
 
 - [Primer programa mBot](/es/primer-programa-mbot/)
 - [Medir distancias](/es/actividad-mbot-medir-distancias/)
-- [Tutoriales mBlock](/en/tutorials/)
+- [Primeros pasos mBlock 5](/es/primeros-pasos-mblock-5/)
 - [Detector de intrusión](/es/actividad-mbot-detector-intrusion/)
 - [¿Qué software mBlock elegir?](/es/software-mblock-cual-elegir/)
 

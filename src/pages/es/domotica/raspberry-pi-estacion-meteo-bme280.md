@@ -82,19 +82,19 @@ python meteo_bme280_sqlite.py --csv &gt; meteo.csv</code></pre>
 <h2 id="compra">Compra</h2>
 <p><a href="/go/az-es-28d1845f8b/" rel="sponsored nofollow noopener">Módulo BME280 — Amazon.es</a> (precio del día).</p>
 
-## Preguntas frecuentes
+<aside class="article-callout" role="note">
+<p><strong>5 V en VIN = módulo frito</strong></p>
+<p>El BME280 va a <strong>3,3 V</strong> en el Pi. Un error de cableado a 5 V da lecturas absurdas o daña el sensor.</p>
+</aside>
 
-### ¿BME280 o BMP280?
-
-Solo el BME280 mide humedad; no uses BMP280 con este script.
-
-### ¿Qué dirección I2C?
-
-A menudo 0x76 u 0x77 — comprueba con i2cdetect.
-
-### ¿Hace falta internet?
-
-No para el historial local; SQLite y CSV quedan en el Pi.
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿BME280 o BMP280?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Solo el <strong>BME280</strong> mide humedad; el BMP280 no sirve con este script.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Qué dirección I2C?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Suele ser <strong>0x76</strong> u <strong>0x77</strong> — confírmalo con <code>i2cdetect -y 1</code>.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Hace falta internet?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No para el historial: SQLite y CSV quedan en el Pi.</p></div></details>
+</div>
+</section>
 
 <h2 id="conclusion">Conclusión</h2>
 <aside class="article-callout" role="note">
@@ -109,4 +109,4 @@ No para el historial local; SQLite y CSV quedan en el Pi.
 <a href="/es/marca-raspberry-pi/"><img src="/images/blog-thumbnails/raspberry-pi-3-vs-4-vs-5-comparatif-2026.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Raspberry Pi</h3></a>
 </div>
 </section>
-<aside class="rx-follow"><h3>Sigue el tema</h3><p>Sensores, Raspberry Pi y domótica en Robot Éducatif.</p></aside>
+<aside class="rx-follow"><h3>Sigue el tema</h3><p>Sensores, Raspberry Pi y domótica en robot-educatif.info.</p></aside>

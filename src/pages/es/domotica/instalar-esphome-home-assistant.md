@@ -13,7 +13,7 @@ faqSchema:
     answer: "Sí — luego OTA sin cable."
 ---
 
-**ESPHome** es un software que convierte una placa ESP32, una pequeña placa electrónica con Wi-Fi, en un dispositivo domótico: describes lo que debe hacer la placa en un sencillo archivo de configuración llamado YAML, y ESPHome lo convierte en el programa de la placa, sin que escribas código. En Home Assistant, el software libre que reúne tus dispositivos conectados, el complemento **ESPHome Device Builder** aporta el editor, el compilador (la herramienta que fabrica el programa) y la herramienta de actualización. Una vez instalado, sirve para todos tus proyectos ESP32.
+**ESPHome** convierte un **ESP32** en periférico domótico mediante un YAML: compilas, flasheas y adoptas en Home Assistant. El complemento **ESPHome Device Builder** (solo en HA OS / Supervised) aporta editor, compilador y OTA; una vez instalado sirve para todos tus nodos ESP.
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
@@ -32,7 +32,12 @@ faqSchema:
 </section>
 
 
-**Resultado esperado:** ESPHome abierto en la barra lateral, un archivo `secrets.yaml` y un primer dispositivo listo para flashear. **Duración:** 20 minutos. **Dificultad:** principiante.
+**Objetivo:** ESPHome en la barra lateral, `secrets.yaml` relleno y un primer nodo listo para flashear (~20 min, principiante).
+
+<aside class="article-callout" role="note">
+<p><strong>Trampa Wi-Fi</strong></p>
+<p>El ESP32 solo usa **2,4 GHz**. Una red «solo 5 GHz» o un invitado aislado impide adopción aunque el YAML sea correcto — pon el nodo en la misma LAN que Home Assistant y activa mDNS.</p>
+</aside>
 
 ## ¿Qué método de instalación?
 

@@ -27,7 +27,7 @@ Einige Links sind Partnerlinks (`/go/`). Preise am Bestelltag prüfen.
 <figure class="gt-answer__media"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="Home Assistant auf Raspberry Pi 5" width="960" height="540" /></figure>
 </section>
 
-Unsere Smart-Home-Ratgeber, überarbeitet für **Haushalte in Deutschland, Österreich und der Schweiz**: Wir weisen darauf hin, wo Steckertyp (Schuko Typ F, in der Schweiz Typ J), Netzspannung (230 V) und Kennzeichnung (CE) beeinflussen, was Sie kaufen sollten.
+Ratgeber für **DE, AT und CH**: Stecker (Schuko **Typ F**, CH **Typ J**), **230 V**, **CE** — und wo Festinstallation nur durch Elektrofachkräfte geht.
 
 ## Störungen & Referenz (neu)
 
@@ -35,7 +35,7 @@ Unsere Smart-Home-Ratgeber, überarbeitet für **Haushalte in Deutschland, Öste
 - [Kompatibilitätsmatrix](/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/)
 - [Ersatzteile & Sensoren: Original vs günstig](/de/smart-home/ersatzteile-sensoren-kompatible-guenstiger/)
 
-Hier finden Sie alle **26 Ratgeber** dieser Rubrik, nach Themen sortiert. Technische Daten stammen von den offiziellen Herstellerseiten und sind datiert. Preise ändern sich oft — prüfen Sie den aktuellen Preis beim Händler.
+**26+ Ratgeber** nach Thema. Technik laut Hersteller, datiert; Preise am Bestelltag beim Händler prüfen.
 
 ## Orientierung
 
@@ -94,30 +94,19 @@ Hier finden Sie alle **26 Ratgeber** dieser Rubrik, nach Themen sortiert. Techni
 </table>
 </div>
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p>Lesen Sie den <a href="/de/smart-home/einstieg/">Einstieg</a>, installieren Sie <strong>Home Assistant</strong> auf Green oder Pi 5, fügen Sie einen <a href="/de/smart-home/bester-zigbee-stick-home-assistant/">Zigbee-Stick</a> hinzu und automatisieren Sie ein echtes Szenario, bevor Sie erweitern.</p>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="faq" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Einstieg womit?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><a href="/de/smart-home/einstieg/">Einstiegsratgeber</a>, dann <a href="/de/smart-home/home-assistant-green-vs-raspberry-pi-5/">Green vs Pi 5</a>.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Nur Hersteller-App?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Für wenige Geräte ja. HA lohnt bei gemischten Marken und lokalen Automationen.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Erster Zigbee-Stick?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>CC2652/EFR32 oder Connect ZBT-2 — <a href="/de/smart-home/bester-zigbee-stick-home-assistant/">Vergleich</a>.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">AT/CH gleiche Tipps?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Protokolle ja; Stecker und Shops lokal prüfen (Typ J in der CH).</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">ESP32 ohne Zentrale?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ja zum Testen; mehr Nutzen mit Home Assistant im Dashboard.</p></div></details>
+</div>
 </section>
 
-## FAQ
-
-### Womit soll ich als Einsteiger beginnen?
-
-Lesen Sie den [Einstiegsratgeber](/de/smart-home/einstieg/) und wählen Sie dann die Zentrale mit [Home Assistant Green vs Raspberry Pi 5](/de/smart-home/home-assistant-green-vs-raspberry-pi-5/).
-
-### Brauche ich Home Assistant oder reicht die App der Marke?
-
-Für ein paar Lampen oder Steckdosen reicht die Hersteller-App. Home Assistant lohnt sich, wenn Marken gemischt, Automationen lokal oder mehrere Abos vermieden werden sollen.
-
-### Welchen Zigbee-Stick zuerst kaufen?
-
-Ein gut unterstützter Stick (etwa Home Assistant Connect ZBT-2 oder ein vergleichbarer CC2652/EFR32-Dongle) reicht zum Start. Siehe unseren [Zigbee-Stick-Vergleich](/de/smart-home/bester-zigbee-stick-home-assistant/).
-
-### Gelten die Tipps auch in Österreich oder der Schweiz?
-
-Ja für Konzepte und Protokolle. Stecker, Spannung und Shops prüfen Sie bitte lokal; dieser Hub ist auf D-A-CH ausgelegt.
-
-### Kann ich ohne Zentrale mit ESP32 starten?
-
-Ja, ein erster ESPHome-Sensor läuft auf dem Schreibtisch. Mehr Nutzen entsteht, sobald Home Assistant das Gerät übernimmt und im Dashboard zeigt.
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p><a href="/de/smart-home/einstieg/">Einstieg</a> lesen, <strong>Home Assistant</strong> auf Green oder Pi 5, <a href="/de/smart-home/bester-zigbee-stick-home-assistant/">Zigbee-Stick</a>, dann ein echtes Szenario automatisieren — erst danach den Gerätepark erweitern.</p>
+</section>
 

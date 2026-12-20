@@ -143,13 +143,13 @@ Stationen erleichtern die Arbeit, ersetzen sie nicht: Beutel, Filter, Bürsten, 
 [Alle Smart-Home-Ratgeber](/de/smart-home/)
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
-<h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
-<p>Prioritise lift-on-carpet and verified HA integration before spending on a premium dock.</p>
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Vor Premium-Station: <strong>Pad-Anhebung auf Teppich</strong> und dokumentierte HA-Integration testen — teure Docks ersetzen keine schlechte Kartenführung.</p></div></article></div>
 </section>
 
-<section class="gt-faq">
-<h2 id="gt-faq-title">FAQ</h2>
-<details class="gt-fold gt-fold--faq"><summary>Rotary mop on parquet?</summary><p>Yes with low water and a hidden test patch.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Is a self-empty base required?</summary><p>No, but it helps with pets and large homes.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Matter for vacuums?</summary><p>Check HA integration before buying — cloud APIs vary.</p></details>
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Rotierender Wischer auf Parkett?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Ja mit wenig Wasser — zuerst versteckte Testfläche.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Selbstentleerende Station Pflicht?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein — bei Haustieren und großen Flächen aber deutlicher Komfort.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Matter-Saugroboter?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>HA-Integration vor Kauf prüfen — Cloud-APIs unterscheiden sich stark.</p></div></details>
 </section>

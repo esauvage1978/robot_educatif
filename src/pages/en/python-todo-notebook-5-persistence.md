@@ -98,6 +98,3 @@ Before you write, copy `taches.json` to `taches.json.bak` with `shutil.copy2`. T
 <details class="gt-fold gt-fold--faq"><summary>Why .bak?</summary><p>One-line backup before overwrite catches rare interrupted writes.</p></details>
 </section>
 
-## On Amazon
-
-A book search for Python and JSON data: Check today's price on Amazon.

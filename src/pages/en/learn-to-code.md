@@ -24,6 +24,15 @@ faqSchema:
 
 Pick one main track and finish its first milestone before hopping tracks — mixing robot assembly and chapter 4 of three games at once rarely works in a term.
 
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">How to use this hub</h2>
+<ul>
+<li><strong>One track per term</strong> — Python games, Arduino C, or mBot/mBlock, not all three in parallel week one</li>
+<li><strong>Hardware optional</strong> for Python and the first Arduino lessons on a desk UNO</li>
+<li><strong>Teachers:</strong> beginner Python half-term, one six-chapter game hub second half, optional robot club with <a href="/en/install-mblock-5-windows/">mBlock</a> on the side</li>
+</ul>
+</section>
+
 ## Python
 
 - [Beginner, 10 lessons](/en/python-course/)

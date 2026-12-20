@@ -61,7 +61,9 @@ const homeHref = isNl
 				? '/it/'
 				: isEs
 					? '/es/'
-					: '/';
+					: isFrCa
+						? '/fr-ca/'
+						: '/';
 
 const navMainFr: [string, string][] = [
 	['/programmation/', 'Python'],

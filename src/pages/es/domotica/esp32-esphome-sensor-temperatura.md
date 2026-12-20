@@ -29,17 +29,13 @@ faqSchema:
 </ul>
 </section>
 
-Montar tu **sensor de temperatura ESP32 + ESPHome** cuesta poco y se integra solo en Home Assistant. Del cableado a la primera automatización, con explicaciones para personalizar.
+Un **sensor ESP32 + ESPHome** cuesta pocos euros, publica temperatura (y humedad) en Home Assistant sin nube de terceros y admite [OTA](/es/domotica/actualizaciones-ota-esphome/) una vez montado en la pared.
 
 ## Material
 
-**ESP32-C6 DevKitC** (recomendado): Wi-Fi 6, Thread/Zigbee nativos, USB-C (<a href="/go/az-es-1bf9950098/" rel="sponsored nofollow noopener">Amazon.es</a>).
-
-**Sensor**:
-- **DHT22**: ±0,5 °C, sencillo, 1 cable datos  
-- **BME280**: I2C, presión atmosférica, mejor precisión con oversampling ([Amazon.es DHT22](https://www.amazon.es/dp/B08SFH6C6W?tag=roboteducat07-21), BME280)
-
-Breadboard, cables Dupont, resistencia 4,7 kΩ opcional (DHT22), USB 5 V.
+- **ESP32-C6-DevKitC-1** (recomendado): Wi‑Fi 2,4 GHz, USB-C — <a href="/go/az-es-1bf9950098/" rel="sponsored nofollow noopener">placa en Amazon.es</a> (confirme referencia DevKitC).
+- **Sensor:** **DHT22** (±0,5 °C, un cable de datos, sensible al cable largo) o **BME280** por I²C (más estable, añade presión) — <a href="/go/az-es-28d1845f8b/" rel="sponsored nofollow noopener">módulo BME280</a>.
+- Breadboard, Dupont hembra-hembra, cable USB **con datos**, fuente 5 V estable.
 
 ## Paso 1: ESPHome en Home Assistant
 
@@ -47,9 +43,9 @@ Breadboard, cables Dupont, resistencia 4,7 kΩ opcional (DHT22), USB 5 V.
 
 ## Paso 2: Cableado
 
-**DHT22** → ESP32-C6: VCC 3,3 V, DATA **GPIO4**, GND.
+**DHT22** → ESP32-C6: VCC **3,3 V**, DATA **GPIO10**, GND (GPIO10 admite pull-up; evite GPIO4/8/9 por [pines de arranque](/es/domotica/bases-cableado-esp32-gpio/)).
 
-**BME280** I2C: VCC 3,3 V, GND, SDA **GPIO6**, SCL **GPIO7** (comprueba pinout de tu placa).
+**BME280** I²C: VCC 3,3 V, GND, SDA **GPIO6**, SCL **GPIO7** (revise el silkscreen de su placa).
 
 ## Paso 3: Nuevo dispositivo ESPHome
 
@@ -61,35 +57,10 @@ Nombre `sensor-salon`, tipo **ESP32-C6**, Wi-Fi **2,4 GHz** (no 5 GHz), clave AP
 
 ## Paso 5: YAML DHT22 (extracto)
 
-esphome:
-  name: sensor-salon
-  friendly_name: Sensor salón
-
-esp32:
-  board: esp32-c6-devkitc-1
-  variant: ESP32C6
-  framework:
-    type: esp-idf
-
-wifi:
-  ssid: "TuSSID"
-  password: "TuClave"
-  ap:
-    ssid: "Sensor-Salon-Respaldo"
-    password: "12345678"
-
-api:
-  encryption:
-    key: "clave-generada"
-
-ota:
-  - platform: esphome
-
-logger:
-
+```yaml
 sensor:
   - platform: dht
-    pin: GPIO4
+    pin: GPIO10
     model: DHT22
     temperature:
       name: "Temperatura salón"
@@ -99,15 +70,9 @@ sensor:
     humidity:
       name: "Humedad salón"
     update_interval: 60s
-  - platform: wifi_signal
-    name: "Señal WiFi sensor salón"
-    update_interval: 120s
+```
 
-button:
-  - platform: restart
-    name: "Reiniciar sensor salón"
-
-Guardar → *Instalar → Inalámbricamente* (OTA).
+Incluya siempre bloques `wifi:`, `api:`, `ota:` y `logger:` (ver [flasheo USB](/es/domotica/flashear-esp32-esphome/)). Tras el primer éxito: *Instalar → Inalámbricamente* (OTA).
 
 ## Paso 6: BME280
 
@@ -167,7 +132,7 @@ Carcasa impresa PETG, batería 18650 + deep sleep (meses de autonomía), uso ext
 - [Instalar Home Assistant](/es/domotica/instalar-home-assistant-raspberry-pi-5/)  
 - [Puerta garaje ESP32](/es/domotica/puerta-garaje-smartphone-esp32-esphome/)
 
-*Amazon.es tag roboteducat07-21, octubre 2026.*
+*Algunos enlaces son de afiliación vía `/go/` (octubre 2026).*
 
 [Todas las guías](/es/domotica/)
 

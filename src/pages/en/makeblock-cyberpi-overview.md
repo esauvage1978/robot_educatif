@@ -77,8 +77,6 @@ Some links on this page are affiliate links. **Amazon.com** is the default shop 
 </article></div></div>
 </section>
 
-You have heard about the **CyberPi** from [Makeblock](/en/makeblock-brand/), and you are wondering what you can really do with this small transparent board with a screen? It interests curious middle-schoolers, technology teachers and parents who want to go a little further than simple video games. In this article we tell you who it suits, what it does well, what it does not do, and then we guide you step by step to write your first program in **Python**, a very widely used programming language that you write as text, as opposed to the coloured blocks you assemble with a mouse.
-
 <h2 id="what-is">What is the CyberPi?</h2>
 
 The CyberPi is a **development board**: a small electronic board that you program so that it reacts to what it senses and to what you ask of it. You can think of it as the brain of a project, to which you then add motors, lights or sensors. This is the brain that Makeblock also puts inside the [mBot2](/en/mbot-vs-mbot2/) robot, but the board also exists on its own, without wheels, for projects that stay on the table.
@@ -159,7 +157,7 @@ This opinion is based on Makeblock’s documentation, on the board’s published
 
 If you are hesitating for a 10-year-old, our guide to the [best robot for a 10-year-old](/en/best-robot-for-a-10-year-old/) compares the options by profile.
 
-The price changes depending on the offers and kits. For a **CyberPi inside a rolling robot**, confirm the listing is **mBot2** (not classic mBot): <a href="https://www.amazon.com/dp/B0919F9CKS?tag=roboteducatif-20" rel="sponsored nofollow noopener" target="_blank">mBot2 — Amazon.com</a>. See [mBot vs mBot2](/en/mbot-vs-mbot2/) before you order.
+The price changes depending on the offers and kits. For a **CyberPi inside a rolling robot**, confirm the listing is **mBot2** (not classic mBot): <a href="/go/az-us-ec1bc8bab3/" rel="sponsored nofollow noopener" target="_blank">mBot2 — Amazon.com</a>. See [mBot vs mBot2](/en/mbot-vs-mbot2/) before you order.
 
 <h2 id="tutorial">Tutorial: display a message and react to button A in Python</h2>
 

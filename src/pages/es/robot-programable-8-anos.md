@@ -102,6 +102,8 @@ Comprar mBot2 demasiado pronto. Dejar instalación y Bluetooth al niño — sigu
 
 [Primer programa mBot](/es/primer-programa-mbot/) · [Makeblock](/es/marca-makeblock/).
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <p><strong>Nuestra elección:</strong> Montaje y bloques → mBot. Sin tornillos → Codey Rocky. Presupuesto → Penguin Bot. Que funcione la primera noche.</p>

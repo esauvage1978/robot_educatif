@@ -14,7 +14,7 @@ faqSchema:
     answer: "Rivenditori autorizzati o Amazon.it tramite link /go/ — confermate revisione scheda e alimentatore incluso."
 ---
 
-I link affiliati possono generare una commissione senza costi aggiuntivi per voi.
+Alcuni link sono affiliati (`/go/`). Prezzi verificati il 19 dicembre 2026 — controllate annuncio e spedizione il giorno dell’acquisto.
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/it/">Home</a> · Raspberry Pi 3 vs 4 vs 5</nav>
 
@@ -37,7 +37,7 @@ I link affiliati possono generare una commissione senza costi aggiuntivi per voi
 </ul>
 </section>
 
-Tra **Raspberry Pi 3 Model B**, **Pi 4 Model B** e **Pi 5** non cambia solo il prezzo: **USB 3**, **vero Gigabit Ethernet**, **due uscite video**, poi **PCIe** e fino a **16 GB di RAM** sul Pi 5 cambiano ciò che un progetto può fare. I dati provengono dalle pagine prodotto ufficiali di Raspberry Pi ([Pi 3 B](https://www.raspberrypi.com/products/raspberry-pi-3-model-b/), [Pi 4 B](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/), [Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/)). Il nostro parere sul marchio: [Raspberry Pi](/it/marchio-raspberry-pi/).
+Tra <strong>Raspberry Pi 3 Model B</strong>, <strong>Pi 4 Model B</strong> e <strong>Pi 5</strong> non cambia solo il prezzo: <strong>USB 3</strong>, <strong>vero Gigabit Ethernet</strong>, <strong>due uscite video</strong>, poi <strong>PCIe</strong> e fino a <strong>16 GB di RAM</strong> sul Pi 5 cambiano ciò che un progetto può fare. I dati provengono dalle pagine prodotto ufficiali di Raspberry Pi ([Pi 3 B](https://www.raspberrypi.com/products/raspberry-pi-3-model-b/), [Pi 4 B](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/), [Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/)). Il nostro parere sul marchio: [Raspberry Pi](/it/marchio-raspberry-pi/).
 
 ## 1. Tabella dei dati
 
@@ -51,63 +51,63 @@ Tra **Raspberry Pi 3 Model B**, **Pi 4 Model B** e **Pi 5** non cambia solo il p
 </tr></thead><tbody>
 <tr>
 <td><span class="td-val">SoC</span></td>
-<td data-label="**Pi 3 Model B**"><span class="td-val">Broadcom BCM2837</span></td>
-<td data-label="**Pi 4 Model B**"><span class="td-val">Broadcom BCM2711</span></td>
-<td data-label="**Raspberry Pi 5**"><span class="td-val">Broadcom BCM2712</span></td>
+<td data-label="<strong>Pi 3 Model B</strong>"><span class="td-val">Broadcom BCM2837</span></td>
+<td data-label="<strong>Pi 4 Model B</strong>"><span class="td-val">Broadcom BCM2711</span></td>
+<td data-label="<strong>Raspberry Pi 5</strong>"><span class="td-val">Broadcom BCM2712</span></td>
 </tr>
 <tr>
 <td><span class="td-val">CPU</span></td>
-<td data-label="**Pi 3 Model B**"><span class="td-val">4 × Cortex-A53, 1,2 GHz</span></td>
-<td data-label="**Pi 4 Model B**"><span class="td-val">4 × Cortex-A72, 1,8 GHz</span></td>
-<td data-label="**Raspberry Pi 5**"><span class="td-val">4 × Cortex-A76, 2,4 GHz</span></td>
+<td data-label="<strong>Pi 3 Model B</strong>"><span class="td-val">4 × Cortex-A53, 1,2 GHz</span></td>
+<td data-label="<strong>Pi 4 Model B</strong>"><span class="td-val">4 × Cortex-A72, 1,8 GHz</span></td>
+<td data-label="<strong>Raspberry Pi 5</strong>"><span class="td-val">4 × Cortex-A76, 2,4 GHz</span></td>
 </tr>
 <tr>
 <td><span class="td-val">GPU / video</span></td>
-<td data-label="**Pi 3 Model B**"><span class="td-val">VideoCore IV, 1 × HDMI standard</span></td>
-<td data-label="**Pi 4 Model B**"><span class="td-val">VideoCore VI, 2 × micro-HDMI (4K)</span></td>
-<td data-label="**Raspberry Pi 5**"><span class="td-val">VideoCore VII, 2 × micro-HDMI (4Kp60)</span></td>
+<td data-label="<strong>Pi 3 Model B</strong>"><span class="td-val">VideoCore IV, 1 × HDMI standard</span></td>
+<td data-label="<strong>Pi 4 Model B</strong>"><span class="td-val">VideoCore VI, 2 × micro-HDMI (4K)</span></td>
+<td data-label="<strong>Raspberry Pi 5</strong>"><span class="td-val">VideoCore VII, 2 × micro-HDMI (4Kp60)</span></td>
 </tr>
 <tr>
 <td><span class="td-val">RAM</span></td>
-<td data-label="**Pi 3 Model B**"><span class="td-val">1 GB LPDDR2</span></td>
-<td data-label="**Pi 4 Model B**"><span class="td-val">1 / 2 / 4 / 8 GB LPDDR4-3200</span></td>
-<td data-label="**Raspberry Pi 5**"><span class="td-val">1 / 2 / 4 / 8 / 16 GB LPDDR4X-4267</span></td>
+<td data-label="<strong>Pi 3 Model B</strong>"><span class="td-val">1 GB LPDDR2</span></td>
+<td data-label="<strong>Pi 4 Model B</strong>"><span class="td-val">1 / 2 / 4 / 8 GB LPDDR4-3200</span></td>
+<td data-label="<strong>Raspberry Pi 5</strong>"><span class="td-val">1 / 2 / 4 / 8 / 16 GB LPDDR4X-4267</span></td>
 </tr>
 <tr>
 <td><span class="td-val">Ethernet</span></td>
-<td data-label="**Pi 3 Model B**"><span class="td-val">100 Mbit/s</span></td>
-<td data-label="**Pi 4 Model B**"><span class="td-val">Gigabit</span></td>
-<td data-label="**Raspberry Pi 5**"><span class="td-val">Gigabit</span></td>
+<td data-label="<strong>Pi 3 Model B</strong>"><span class="td-val">100 Mbit/s</span></td>
+<td data-label="<strong>Pi 4 Model B</strong>"><span class="td-val">Gigabit</span></td>
+<td data-label="<strong>Raspberry Pi 5</strong>"><span class="td-val">Gigabit</span></td>
 </tr>
 <tr>
 <td><span class="td-val">Wi-Fi / Bluetooth</span></td>
-<td data-label="**Pi 3 Model B**"><span class="td-val">802.11n, BT 4.1</span></td>
-<td data-label="**Pi 4 Model B**"><span class="td-val">802.11ac, BT 5.0</span></td>
-<td data-label="**Raspberry Pi 5**"><span class="td-val">802.11ac, BT 5.0</span></td>
+<td data-label="<strong>Pi 3 Model B</strong>"><span class="td-val">802.11n, BT 4.1</span></td>
+<td data-label="<strong>Pi 4 Model B</strong>"><span class="td-val">802.11ac, BT 5.0</span></td>
+<td data-label="<strong>Raspberry Pi 5</strong>"><span class="td-val">802.11ac, BT 5.0</span></td>
 </tr>
 <tr>
 <td><span class="td-val">USB</span></td>
-<td data-label="**Pi 3 Model B**"><span class="td-val">4 × USB 2.0</span></td>
-<td data-label="**Pi 4 Model B**"><span class="td-val">2 × USB 3.0 + 2 × USB 2.0</span></td>
-<td data-label="**Raspberry Pi 5**"><span class="td-val">2 × USB 3.0 + 2 × USB 2.0</span></td>
+<td data-label="<strong>Pi 3 Model B</strong>"><span class="td-val">4 × USB 2.0</span></td>
+<td data-label="<strong>Pi 4 Model B</strong>"><span class="td-val">2 × USB 3.0 + 2 × USB 2.0</span></td>
+<td data-label="<strong>Raspberry Pi 5</strong>"><span class="td-val">2 × USB 3.0 + 2 × USB 2.0</span></td>
 </tr>
 <tr>
 <td><span class="td-val">PCIe</span></td>
-<td data-label="**Pi 3 Model B**"><span class="td-val">no</span></td>
-<td data-label="**Pi 4 Model B**"><span class="td-val">no</span></td>
-<td data-label="**Raspberry Pi 5**"><span class="td-val">PCIe 2.0 ×1</span></td>
+<td data-label="<strong>Pi 3 Model B</strong>"><span class="td-val">no</span></td>
+<td data-label="<strong>Pi 4 Model B</strong>"><span class="td-val">no</span></td>
+<td data-label="<strong>Raspberry Pi 5</strong>"><span class="td-val">PCIe 2.0 ×1</span></td>
 </tr>
 <tr>
 <td><span class="td-val">Alimentazione</span></td>
-<td data-label="**Pi 3 Model B**"><span class="td-val">micro-USB 5 V, 2,5 A</span></td>
-<td data-label="**Pi 4 Model B**"><span class="td-val">USB-C 5 V, 3 A</span></td>
-<td data-label="**Raspberry Pi 5**"><span class="td-val">USB-C 5 V, 5 A consigliati</span></td>
+<td data-label="<strong>Pi 3 Model B</strong>"><span class="td-val">micro-USB 5 V, 2,5 A</span></td>
+<td data-label="<strong>Pi 4 Model B</strong>"><span class="td-val">USB-C 5 V, 3 A</span></td>
+<td data-label="<strong>Raspberry Pi 5</strong>"><span class="td-val">USB-C 5 V, 5 A consigliati</span></td>
 </tr>
 <tr>
 <td><span class="td-val">GPIO</span></td>
-<td data-label="**Pi 3 Model B**"><span class="td-val">40 pin</span></td>
-<td data-label="**Pi 4 Model B**"><span class="td-val">40 pin</span></td>
-<td data-label="**Raspberry Pi 5**"><span class="td-val">40 pin</span></td>
+<td data-label="<strong>Pi 3 Model B</strong>"><span class="td-val">40 pin</span></td>
+<td data-label="<strong>Pi 4 Model B</strong>"><span class="td-val">40 pin</span></td>
+<td data-label="<strong>Raspberry Pi 5</strong>"><span class="td-val">40 pin</span></td>
 </tr>
 </tbody>
 </table>
@@ -115,33 +115,33 @@ Tra **Raspberry Pi 3 Model B**, **Pi 4 Model B** e **Pi 5** non cambia solo il p
 
 ## 2. Cosa cambia nell'uso quotidiano
 
-- **Pi 3**: facile da trovare usato e documentatissimo, ma **1 GB di RAM** e **niente USB 3** rallentano navigazione, compilazione e trasferimento dati.
-- **Pi 4**: **USB 3 + vero Gigabit** lo rendono, da 4 GB in su, un discreto piccolo NAS, server o desktop Linux.
-- **Pi 5**: CPU più recente, fino a **16 GB**, **PCIe** per archiviazione veloce, ma più esigente su **raffreddamento** e **alimentazione**.
+- <strong>Pi 3</strong>: facile da trovare usato e documentatissimo, ma <strong>1 GB di RAM</strong> e <strong>niente USB 3</strong> rallentano navigazione, compilazione e trasferimento dati.
+- <strong>Pi 4</strong>: <strong>USB 3 + vero Gigabit</strong> lo rendono, da 4 GB in su, un discreto piccolo NAS, server o desktop Linux.
+- <strong>Pi 5</strong>: CPU più recente, fino a <strong>16 GB</strong>, <strong>PCIe</strong> per archiviazione veloce, ma più esigente su <strong>raffreddamento</strong> e <strong>alimentazione</strong>.
 
 ## 3. Prezzi
 
-I prezzi dei Raspberry Pi cambiano spesso (scorte, margini dei rivenditori, IVA). **Verificate il prezzo attuale** presso un [rivenditore autorizzato](https://www.raspberrypi.com/resellers/). Gli ASIN del rilevamento francese del 10 novembre 2026 non sono riusati qui come schede Amazon.it. Controllate sempre la revisione della scheda e il contenuto della confezione (alimentatore, dissipatore).
+I prezzi dei Raspberry Pi cambiano spesso (scorte, margini dei rivenditori, IVA). <strong>Verificate il prezzo attuale</strong> presso un [rivenditore autorizzato](https://www.raspberrypi.com/resellers/). Gli ASIN del rilevamento francese del 10 novembre 2026 non sono riusati qui come schede Amazon.it. Controllate sempre la revisione della scheda e il contenuto della confezione (alimentatore, dissipatore).
 
 ## 4. Quale Raspberry Pi per quale uso?
 
-**Restate sul Pi 3** se riutilizzate hardware che avete già o per un progetto molto leggero (GPIO, un sensore, un piccolo script).
+<strong>Restate sul Pi 3</strong> se riutilizzate hardware che avete già o per un progetto molto leggero (GPIO, un sensore, un piccolo script).
 
-**Scegliete il Pi 4** per un piccolo NAS fai-da-te, un server con esigenze di banda, dischi USB 3 o un desktop Linux economico per tutti i giorni.
+<strong>Scegliete il Pi 4</strong> per un piccolo NAS fai-da-te, un server con esigenze di banda, dischi USB 3 o un desktop Linux economico per tutti i giorni.
 
-**Prendete il Pi 5** se vi servono margine di CPU, 8 GB o più o il bus PCIe. Prevedete un raffreddamento attivo e l'alimentatore ufficiale da 27 W.
+<strong>Prendete il Pi 5</strong> se vi servono margine di CPU, 8 GB o più o il bus PCIe. Prevedete un raffreddamento attivo e l'alimentatore ufficiale da 27 W.
 
-**Per Home Assistant** un Pi 5 da 4 GB con una chiavetta Zigbee funziona bene; l'alternativa pronta all'uso è Home Assistant Green.
+<strong>Per Home Assistant</strong> un Pi 5 da 4 GB con una chiavetta Zigbee funziona bene; l'alternativa pronta all'uso è Home Assistant Green.
 
-**Per ragazzi a metà strada tra scheda nuda e robot**, un kit basato su Pi come il [SunFounder PiCar-X](https://www.sunfounder.com/products/picar-x?ref=tpytgtyp) (link di affiliazione, Pi non incluso) unisce le due cose. Altri robot sono confrontati nella guida [miglior robot programmabile per bambini](/it/miglior-robot-programmabile-per-bambini/).
+<strong>Per ragazzi a metà strada tra scheda nuda e robot</strong>, un kit basato su Pi come il [SunFounder PiCar-X](https://www.sunfounder.com/products/picar-x?ref=tpytgtyp) (link di affiliazione, Pi non incluso) unisce le due cose. Altri robot sono confrontati nella guida [miglior robot programmabile per bambini](/it/miglior-robot-programmabile-per-bambini/).
 
 ## 5. Dove comprare in Italia?
 
-Raspberry Pi elenca i rivenditori autorizzati paese per paese sulla [pagina ufficiale dei rivenditori](https://www.raspberrypi.com/resellers/). Per l'alimentatore ufficiale scegliete la versione con **spina europea**.
+Raspberry Pi elenca i rivenditori autorizzati paese per paese sulla [pagina ufficiale dei rivenditori](https://www.raspberrypi.com/resellers/). Per l'alimentatore ufficiale scegliete la versione con <strong>spina europea</strong>.
 
-**In breve:** Pi 3 = il riferimento storico, oggi limitato; Pi 4 = il miglior compromesso per rete e USB; Pi 5 = massime prestazioni e più RAM, a scapito di calore e prezzo.
+<strong>In breve:</strong> Pi 3 = il riferimento storico, oggi limitato; Pi 4 = il miglior compromesso per rete e USB; Pi 5 = massime prestazioni e più RAM, a scapito di calore e prezzo.
 
-Se comprate oggi, abbinate la scheda al **software che eseguirete davvero**: un Pi 3 con un singolo script Python va bene; un Pi 5 con Home Assistant, Zigbee e telecamere vuole raffreddamento, PSU di qualità e storage affidabile (SSD su USB 3 o NVMe sul Pi 5). I prezzi Amazon.it oscillano — il link <a href="/go/az-it-387223dbae/">Pi 5 8 GB</a> è uno snapshot, non un prezzo garantito.
+Se comprate oggi, abbinate la scheda al <strong>software che eseguirete davvero</strong>: un Pi 3 con un singolo script Python va bene; un Pi 5 con Home Assistant, Zigbee e telecamere vuole raffreddamento, PSU di qualità e storage affidabile (SSD su USB 3 o NVMe sul Pi 5). I prezzi Amazon.it oscillano — il link <a href="/go/az-it-387223dbae/">Pi 5 8 GB</a> è uno snapshot, non un prezzo garantito.
 
 <article class="product-box">
 <div class="product-badge">Raspberry Pi</div>
@@ -159,6 +159,7 @@ Se comprate oggi, abbinate la scheda al **software che eseguirete davvero**: un 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>
 <p>Comprate un <strong>Pi 5</strong> quando servono margine per Home Assistant, container o postazione teen. Scegliete <strong>Pi 4</strong> per progetti soprattutto I/O e rete a budget. Tenete un <strong>Pi 3</strong> solo per GPIO che avete già.</p>
+<p><strong>Consiglio pratico:</strong> Per domotica seria prevedete microSD di qualità e alimentatore dedicato — risparmiare qui costa riavvii random.</p>
 </section>
 
 <section class="gt-faq">

@@ -22,8 +22,6 @@ faqSchema:
 </div><div class="ans-i"><img src="/images/illustrations/python-environnement-developpement.webp" alt="Python beginner course setup" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
-**Direct answer** — Ten free lessons. Install Python, then follow them in order. Each one has examples to type and exercises with hidden solutions.
-
 1. [Set up the editor](/en/python-development-environment/)
 2. [Variables and print](/en/python-variables-and-print/)
 3. [Types and input](/en/python-types-and-input/)
@@ -43,9 +41,13 @@ All of the courses sit on the [learn to code](/en/learn-to-code/) page.
 
 ## Study rhythm
 
-Allow one or two evenings per lesson for a motivated 12–14 year old. Typing every example matters more than reading: lesson 9 only clicks after a real traceback. Lesson 10 is the gate — if the guessing game runs, you are ready for a six-chapter game hub.
+- **Age**: designed for 12–14 year olds; works from about 10 with an adult beside them.
+- **Time**: one or two evenings (45–60 minutes) per lesson, so roughly 3–4 weeks for all ten.
+- **Hardware**: any computer able to run Python 3.10+; no robot or board needed.
+- Type every example by hand. Lesson 9 only clicks after a real traceback.
+- Lesson 10 is the gate: if the guessing game runs unaided, you are ready for a six-chapter game project.
 
-Parents: keep solutions hidden until the child has attempted the exercise. The site deliberately does not autograde; conversation about wrong answers is the teaching moment.
+Parents: keep solutions hidden until the child has attempted the exercise. The site does not autograde; talking through a wrong answer is the teaching moment.
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>Install Python once, then finish all ten lessons before picking a game project.</strong> Skipping to Battleship without lesson 7 (lists) creates frustration that looks like “Python is too hard”.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Python version?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>3.10 or newer with Thonny or VS Code.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">After lesson 10?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Intermediate course or a six-chapter game.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Skip lessons?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Only if exercises still pass — lesson 10 integrates earlier topics.</p></div></details></div></section>

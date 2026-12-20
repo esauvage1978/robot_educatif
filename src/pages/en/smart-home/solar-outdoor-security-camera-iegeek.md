@@ -2,7 +2,8 @@
 layout: ../../../layouts/EnPost.astro
 title: "Solar outdoor security camera: ieGeek S7, ZY-C2, ZS-GX4S, ZY-G4"
 description: "Wire-free outdoor cameras: Wi-Fi vs 4G, 24/7 vs motion, battery and SD specs from ieGeek datasheets (Nov 2026)—comparison guide."
-updated: "2 November 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 shareTitle: "Solar outdoor security cameras — ieGeek comparison"
 shareDescription: "Spec comparison from manufacturer pages; UK/US privacy notes and shop links."
 faqSchema:
@@ -28,20 +29,6 @@ faqSchema:
 <div class="gt-point"><h3>Privacy</h3><p>Avoid filming public roads; use privacy zones.</p></div>
 </div>
 </section>
-
-<div class="rx"><div class="cmp"><article class="cmp-c v">
-<div class="brand"><b>ieGeek</b></div><div><h3 class="pname">S7</h3></div>
-<div class="cmp-body">
-<a href="/go/aw-128847-ca3fdd7de1/" rel="sponsored nofollow noopener" target="_blank"><img src="/images/domotique/camera-surveillance-exterieure-solaire.webp" alt="ieGeek S7" width="600" height="600" loading="lazy" decoding="async" /></a>
-</div>
-<div class="cmp-foot"><span class="price"><b>Check price</b></span><span class="when">19 December 2026</span><a class="cta v" href="/go/aw-128847-ca3fdd7de1/" rel="sponsored nofollow noopener" target="_blank">Amazon</a></div>
-</article></div></div>
-<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
-<details class="gt-fold gt-fold--faq"><summary>Wi-Fi or 4G?</summary><p>Wi-Fi if router reaches the mount point; 4G ZY-G4 off-grid.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Continuous recording?</summary><p>S7 and ZY-G4 advertise 24/7 AOV; ZY-C2 motion-only.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Buy S7?</summary><p><a href="/go/aw-128847-ca3fdd7de1/">Partner link</a>.</p></details>
-</section>
-
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/smart-home/">Smart home hub</a> · Outdoor solar cameras</nav>
 
@@ -224,5 +211,11 @@ These cameras are primarily **vendor-app/cloud** products. Local RTSP or officia
 </div>
 
 <section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusion</h2><p>Match <strong>network</strong> and <strong>recording mode</strong> to your gate — verify today’s price on Amazon before ordering the S7.</p></section>
+
+<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
+<details class="gt-fold gt-fold--faq"><summary>Wi-Fi or 4G?</summary><p>Wi-Fi if router reaches the mount point; 4G ZY-G4 off-grid.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Continuous recording?</summary><p>S7 and ZY-G4 advertise 24/7 AOV; ZY-C2 motion-only.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Buy S7?</summary><p><a href="/go/aw-128847-ca3fdd7de1/">Partner link</a> — Checked on 19/12/2026.</p></details>
+</section>
 
 [All smart-home guides](/en/smart-home/)

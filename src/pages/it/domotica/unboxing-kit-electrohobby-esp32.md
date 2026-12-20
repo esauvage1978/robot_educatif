@@ -2,7 +2,7 @@
 layout: ../../../layouts/ItPost.astro
 title: "Unboxing del kit ElectroHobby.es: 2 ESP32 DevKit, ESP32-C3 Super Mini e sensori (prodotto offerto)"
 description: "Unboxing del kit offerto da ElectroHobby.es: 2 ESP32 DevKit WROOM-32 USB-C, ESP32-C3 Super Mini, relè, sensori e cavi Dupont, con i progetti ESP32 previsti sul sito."
-updated: "20 novembre 2026"
+updated: "19 dicembre 2026"
 faqSchema:
   - question: "Quante schede ESP32?"
     answer: "Due WROOM USB-C e un C3 Super Mini nel nostro pacco."
@@ -38,7 +38,7 @@ faqSchema:
 <div><h3 class="pname">ESP32 kit</h3></div>
 <div class="cmp-body">
 <a href="https://www.electrohobby.es/" rel="noopener" target="_blank"><img src="/images/domotique/electrohobby-unboxing/14-colis-ouvert-cartes-electrohobby.webp" alt="ESP32 kit" width="600" height="600" loading="lazy" decoding="async" /></a>
-<div class="feat"><p><strong>+</strong></p><ul><li>Varietà di schede</li><li>Sensori I2C e relè</li><li>Spedizione UE</li></ul><p><strong>−</strong></p><ul><li>Nessun montaggio guidato</li><li>Doc sulle schede prodotto</li><li>Nessun link Amazon</li></ul><p><strong>Principal défaut :</strong> Primo progetto da scegliere — nessun tutorial unico in scatola.</p></div>
+<div class="feat"><p><strong>+</strong></p><ul><li>Varietà di schede</li><li>Sensori I2C e relè</li><li>Spedizione UE</li></ul><p><strong>−</strong></p><ul><li>Nessun montaggio guidato</li><li>Doc sulle schede prodotto</li><li>Nessun link Amazon</li></ul><p><strong>Svantaggio principale:</strong> Primo progetto da scegliere — nessun tutorial unico in scatola.</p></div>
 </div>
 <div class="cmp-foot"><span class="when">Verificato il December 2026</span><a class="cta v" href="https://www.electrohobby.es/" rel="noopener" target="_blank">Sito ufficiale</a> </div>
 </article></div></div>
@@ -185,7 +185,7 @@ Il pacco è stato **offerto da** <a href="https://www.electrohobby.es/" rel="spo
 
 Se cercate una scheda equivalente, sul sito esiste già una ricerca affiliata, senza un prezzo indicato qui: <a href="/go/az-it-95064ed9fa/" rel="sponsored nofollow noopener">ESP32 DevKit su Amazon.it</a> <small>(link affiliato)</small>. Controllate sempre la scheda del venditore (numero di pin, USB-C o micro-USB, memoria flash) prima di ordinare.
 
-## FAQ
+## Domande frequenti
 
 ### Come si alimentano le schede ESP32?
 

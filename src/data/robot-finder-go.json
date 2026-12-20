@@ -1,0 +1,229 @@
+{
+  "robots": {
+    "code-and-go": {
+      "de": "/go/az-de-894620472c/",
+      "es": "/go/az-es-eadf95779f/",
+      "fr": "/go/az-fr-94d8e0dcf5/",
+      "uk": "/go/az-gb-577a67bb9d/",
+      "it": "/go/az-it-d2a2808279/",
+      "ca": "/go/az-ca-1744c15109/",
+      "us": "/go/az-us-4236525763/",
+      "nl": "/go/az-nl-9d4459b0ba/"
+    },
+    "botley-2": {
+      "de": "/go/az-de-01e759713f/",
+      "es": "/go/az-es-03435518a0/",
+      "fr": "/go/az-fr-a7f91aab25/",
+      "uk": "/go/az-gb-85ba07832a/",
+      "it": "/go/az-it-a67c207b9c/",
+      "ca": "/go/az-ca-0f47d48594/",
+      "us": "/go/az-us-03f801e971/",
+      "nl": "/go/az-nl-6f9dc9a730/"
+    },
+    "bee-bot": {
+      "ca": "/go/az-ca-3b5fd1fb54/",
+      "de": "/go/az-de-092f266c02/",
+      "es": "/go/az-es-91669bbf76/",
+      "fr": "/go/az-fr-3e59444d8c/",
+      "uk": "/go/az-gb-3c70b8b431/",
+      "it": "/go/az-it-74ffb508dd/",
+      "us": "/go/az-us-69d2b177fc/"
+    },
+    "tale-bot": {
+      "ca": "/go/az-ca-379fc1a96f/",
+      "de": "/go/az-de-0e4056541f/",
+      "es": "/go/az-es-4edce84095/",
+      "fr": "/go/az-fr-0dbac98d92/",
+      "uk": "/go/az-gb-29c25c9a4d/",
+      "it": "/go/az-it-29f91e5a8e/",
+      "us": "/go/az-us-4a46fed10c/"
+    },
+    "codey-rocky": {
+      "de": "/go/az-de-555286575e/",
+      "es": "/go/az-es-2d1866e64e/",
+      "fr": "/go/az-fr-8eda7036cb/",
+      "uk": "/go/az-gb-1afc302769/",
+      "it": "/go/az-it-f92b5aaa48/",
+      "ca": "/go/az-ca-1bd4d5cef5/",
+      "us": "/go/az-us-33100d4517/",
+      "nl": "/go/az-nl-f07a918ec8/"
+    },
+    "mbot": {
+      "de": "/go/az-de-cba2aade06/",
+      "es": "/go/az-es-3d4cce7de1/",
+      "fr": "/go/az-fr-1d10774f85/",
+      "uk": "/go/az-gb-b5d4d0b7cd/",
+      "it": "/go/az-it-2b788b17eb/",
+      "us": "/go/az-us-d15f4ee758/",
+      "ca": "/go/az-ca-69a314920e/",
+      "nl": "/go/az-nl-b3a60197ff/"
+    },
+    "mbot2": {
+      "de": "/go/az-de-4ea6c3bb28/",
+      "es": "/go/az-es-995228ebcb/",
+      "fr": "/go/az-fr-1aa86e758c/",
+      "uk": "/go/az-gb-a34aebc7e6/",
+      "it": "/go/az-it-9c79b7f2c0/",
+      "us": "/go/az-us-aa0fb23b7b/",
+      "ca": "/go/az-ca-03678a1e5d/",
+      "nl": "/go/az-nl-0dd3b05ed2/"
+    },
+    "mbot-ranger": {
+      "ca": "/go/az-ca-000721e37d/",
+      "de": "/go/az-de-051916c655/",
+      "es": "/go/az-es-0e861d03f6/",
+      "fr": "/go/az-fr-56025dcab5/",
+      "uk": "/go/az-gb-54178b6ae5/",
+      "it": "/go/az-it-2277f68154/",
+      "nl": "/go/az-nl-62223c646f/",
+      "us": "/go/az-us-106cc10313/"
+    },
+    "cyberpi": {
+      "de": "/go/az-de-6cf37824d2/",
+      "es": "/go/az-es-2bf324ef3f/",
+      "fr": "/go/az-fr-051fc1178c/",
+      "uk": "/go/az-gb-e6b407b624/",
+      "it": "/go/az-it-63c3ef6ddc/",
+      "ca": "/go/az-ca-25e6ee491c/",
+      "nl": "/go/az-nl-dc8ea1b583/",
+      "us": "/go/az-us-769c74eb84/"
+    },
+    "arduino-alvik": {
+      "ca": "/go/az-ca-47767fd835/",
+      "de": "/go/az-de-25d6f81172/",
+      "es": "/go/az-es-934d20a371/",
+      "fr": "/go/az-fr-9c746eee09/",
+      "uk": "/go/az-gb-0bb9798f4a/",
+      "it": "/go/az-it-6eb6f817e4/",
+      "nl": "/go/az-nl-a9ac42ec93/",
+      "us": "/go/az-us-691a8d8018/"
+    },
+    "lego-spike-essential": {
+      "ca": "/go/az-ca-60364717d4/",
+      "de": "/go/az-de-b6f9fd4c97/",
+      "es": "/go/az-es-3b4162632a/",
+      "fr": "/go/az-fr-672ed11c73/",
+      "uk": "/go/az-gb-4e329fc9ee/",
+      "it": "/go/az-it-0f6c69aed5/",
+      "nl": "/go/az-nl-c8f4e2a1b6/",
+      "us": "/go/az-us-199c9f09c5/"
+    },
+    "lego-spike-prime": {
+      "ca": "/go/az-ca-37881526dc/",
+      "de": "/go/az-de-ba79062085/",
+      "es": "/go/az-es-2d93e734c6/",
+      "fr": "/go/az-fr-248ff96510/",
+      "uk": "/go/az-gb-dd8d098a50/",
+      "it": "/go/az-it-2a7165d0c2/",
+      "nl": "/go/az-nl-f1d3e7b492/",
+      "us": "/go/az-us-b021a31b71/"
+    },
+    "sphero-bolt": {
+      "ca": "/go/az-ca-2c7b0c2564/",
+      "de": "/go/az-de-57a77f6464/",
+      "es": "/go/az-es-798d64cc43/",
+      "fr": "/go/az-fr-92bd1bb49c/",
+      "uk": "/go/az-gb-11ffa780eb/",
+      "it": "/go/az-it-7f50aeb801/",
+      "nl": "/go/az-nl-dbf9aaa692/",
+      "us": "/go/az-us-0616f73861/"
+    },
+    "elegoo-car": {
+      "de": "/go/az-de-9884d8cb8a/",
+      "es": "/go/az-es-a9cfd739c1/",
+      "fr": "/go/az-fr-501904de2c/",
+      "uk": "/go/az-gb-9c43754e8c/",
+      "it": "/go/az-it-85761b67ea/",
+      "ca": "/go/az-ca-d82d8c8350/",
+      "us": "/go/az-us-f030be64cd/",
+      "nl": "/go/az-nl-abd2f5377c/"
+    },
+    "elegoo-penguin": {
+      "de": "/go/az-de-20694a79fe/",
+      "es": "/go/az-es-4020c1d43a/",
+      "fr": "/go/az-fr-869e52eddd/",
+      "uk": "/go/az-gb-591f4137f4/",
+      "it": "/go/az-it-cd661586b2/",
+      "ca": "/go/az-ca-10999519f9/",
+      "us": "/go/az-us-01ce197c3b/",
+      "nl": "/go/az-nl-0dc6605c70/"
+    },
+    "elegoo-uno": {
+      "ca": "/go/az-ca-0663abd029/",
+      "de": "/go/az-de-6af3e3a482/",
+      "es": "/go/az-es-295092e2fb/",
+      "fr": "/go/az-fr-2bc0749f47/",
+      "uk": "/go/az-gb-7d8c9c28bf/",
+      "it": "/go/az-it-05ac9bfb5c/",
+      "nl": "/go/az-nl-ec7f312834/",
+      "us": "/go/az-us-0ea36bf56e/"
+    },
+    "freenove-esp32": {
+      "ca": "/go/az-ca-092cc2e82e/",
+      "de": "/go/az-de-1248fa42bf/",
+      "es": "/go/az-es-96feaabc79/",
+      "fr": "/go/az-fr-146beb1c26/",
+      "uk": "/go/az-gb-378b4919c1/",
+      "it": "/go/az-it-14c3ebe29d/",
+      "nl": "/go/az-nl-cee0a39de0/",
+      "us": "/go/az-us-5bc000004d/"
+    },
+    "freenove-pi-car": {
+      "ca": "/go/az-ca-40f4db158f/",
+      "de": "/go/az-de-854e2c1c7a/",
+      "es": "/go/az-es-33c2a10215/",
+      "fr": "/go/az-fr-313e81ac01/",
+      "uk": "/go/az-gb-4c2b166f1b/",
+      "it": "/go/az-it-3c8b86c67e/",
+      "nl": "/go/az-nl-c3b44a3a77/",
+      "us": "/go/az-us-ed51a26a8e/"
+    },
+    "sunfounder-picar": {
+      "ca": "/go/az-ca-5e68de934f/",
+      "de": "/go/az-de-8a29346371/",
+      "es": "/go/az-es-4ed23aa399/",
+      "fr": "/go/az-fr-4a24e445d0/",
+      "uk": "/go/az-gb-564350f83a/",
+      "it": "/go/az-it-8d7764e078/",
+      "nl": "/go/az-nl-aa1091e9fa/",
+      "us": "/go/az-us-5d0ef9ff1c/"
+    },
+    "raspberry-pi-5-4gb": {
+      "ca": "/go/az-ca-0e3e7b567d/",
+      "de": "/go/az-de-524be900b3/",
+      "es": "/go/az-es-18bd34bb34/",
+      "fr": "/go/az-fr-03bbe7f3f8/",
+      "uk": "/go/az-gb-02b633bd53/",
+      "it": "/go/az-it-36560c425d/",
+      "nl": "/go/az-nl-455fc0e82a/",
+      "us": "/go/az-us-19d260b107/"
+    },
+    "raspberry-pi-5-8gb": {
+      "de": "/go/az-de-eac07b1bad/",
+      "es": "/go/az-es-f050c6af88/",
+      "fr": "/go/az-fr-7dc730fd5d/",
+      "uk": "/go/az-gb-c1b8f8eba6/",
+      "it": "/go/az-it-387223dbae/",
+      "ca": "/go/az-ca-1ddce59165/",
+      "us": "/go/az-us-38fbd0ce47/",
+      "nl": "/go/az-nl-392c2d8bac/"
+    },
+    "fischertechnik-stem": {
+      "ca": "/go/az-ca-0184012e58/",
+      "de": "/go/az-de-1bf30069e2/",
+      "es": "/go/az-es-041b55d781/",
+      "fr": "/go/az-fr-561cf00453/",
+      "uk": "/go/az-gb-0f26660777/",
+      "it": "/go/az-it-abaa6d9ed2/",
+      "us": "/go/az-us-139f94e598/"
+    },
+    "mbot-neo": {
+      "ca": "/go/az-ca-2ebd092a09/",
+      "de": "/go/az-de-71a68b7f1f/",
+      "es": "/go/az-es-72047ffd34/",
+      "fr": "/go/az-fr-ed79283b84/",
+      "uk": "/go/az-gb-63044430eb/",
+      "it": "/go/az-it-4502d10855/"
+    }
+  }
+}

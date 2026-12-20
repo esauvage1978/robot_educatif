@@ -3,7 +3,7 @@ layout: ../../../layouts/ItPost.astro
 title: "Prese smart per Home Assistant in Italia: guida 2026"
 description: "Come scegliere una presa smart per le case italiane (tipo L e Schuko, 230 V): Zigbee, Wi-Fi o Matter, misura dei consumi, marcatura e configurazione in Home Assistant."
 heroImage: "/images/products/nous-a1z.webp"
-updated: "24 ottobre 2026"
+updated: "19 dicembre 2026"
 ---
 
 <section id="cat-answer">
@@ -105,4 +105,4 @@ Siete proprio all'inizio? Leggete [Domotica per principianti](/it/domotica/come-
 [Tutte le guide alla domotica](/it/domotica/)
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Tipo presa e misura consumi in HA.</p></div></article></div></section>
-<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee or Wi‑Fi?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Zigbee meshes; Wi‑Fi simpler but often cloud.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Energy monitoring?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Check W/kWh in integration.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Leave plug on?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Yes for Zigbee repeater role.</p></div></details></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Domande frequenti</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee o Wi‑Fi?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Zigbee fa mesh e ripete i sensori; Wi‑Fi è più semplice ma spesso dipende dal cloud del produttore.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Misura dei consumi?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Controllate watt e kWh nell’integrazione Home Assistant prima di automatizzare la lavatrice.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Lasciare la presa sempre accesa?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sì se fa da ripetitore Zigbee; evitate di spegnerla se altri sensori dipendono da quel nodo.</p></div></details></div></section>

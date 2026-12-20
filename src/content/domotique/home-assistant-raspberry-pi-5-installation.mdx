@@ -2,6 +2,7 @@
 title: "Installer Home Assistant sur Raspberry Pi 5 : guide complet 2026"
 description: "Installer Home Assistant OS sur Raspberry Pi 5 : image officielle, carte SD ou SSD, premier démarrage et accès http://homeassistant.local:8123."
 pubDate: 2026-10-18T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "home-assistant"
 products: ["raspberry-pi-5", "sonoff-zbdongle-e"]
 priority: 3
@@ -15,10 +16,13 @@ faqSchema:
     answer: "Clé USB sur port avec alimentation suffisante."
 ---
 
+
+> **Réponse directe (décembre 2026)** — Flashez **Home Assistant OS** pour **Raspberry Pi 5** (SD ou NVMe), terminez l’onboarding, puis ajoutez une clé **Zigbee** (ZHA ou **Zigbee2MQTT**) ou des nœuds **ESPHome**. Matériel : Pi 5, alimentation, stockage. Hub **Home Assistant** natif ; **Homey**/**Jeedom** restent des alternatives. Budget ~100–150 €. **Verdict** : meilleure voie open source locale sur Pi 5.
+
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p>Flashez l’image <strong>Home Assistant OS</strong> pour Pi 5, bootez, attendez l’onboarding puis ajoutez Zigbee ou ESPHome.</p>
+<p>Flashez <strong>Home Assistant OS</strong> pour <strong>Raspberry Pi 5</strong> (SD ou NVMe), terminez l’onboarding, puis ajoutez une clé <strong>Zigbee</strong> (ZHA ou <strong>Zigbee2MQTT</strong>) ou des nœuds <strong>ESPHome</strong>. Matériel : Pi 5, alimentation, stockage. Hub <strong>Home Assistant</strong> natif ; <strong>Homey</strong>/<strong>Jeedom</strong> restent des alternatives. Budget ~100–150 €. <strong>Verdict</strong> : meilleure voie open source locale sur Pi 5.</p>
 </div><div class="ans-i"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="Raspberry Pi 5 Home Assistant" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
@@ -33,9 +37,7 @@ faqSchema:
 
 import ProductBox from '../../components/ProductBox.astro';
 
-Installer **Home Assistant sur [Raspberry Pi](/marque-raspberry-pi/) 5** est devenu très simple en 2026 grâce au **Raspberry Pi Imager** et au boot direct sur SSD NVMe. Ce guide complet vous accompagne de l'achat du matériel à la première automatisation, avec configuration réseau, sauvegardes, HACS, dongles Zigbee et accès distant sécurisé.
-
-Avant d’empiler des cartes (**HAT**) ou un dongle Zigbee, vérifiez la compatibilité mécanique et électrique dans notre [tableau Pi × HAT / Zigbee / alimentation](/domotique/tableau-raspberry-hat/).
+**Home Assistant OS** sur [Raspberry Pi 5](/marque-raspberry-pi/) : flash via **Pi Imager**, SSD NVMe recommandé, onboarding `homeassistant.local:8123`, puis **ZHA** ou **Zigbee2MQTT** et sauvegardes Supervisor. HAT et dongle : [tableau Pi × alimentation](/domotique/tableau-raspberry-hat/).
 
 ## Matériel recommandé
 

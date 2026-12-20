@@ -2,7 +2,7 @@
 title: "Arduino C : conditions (if/else) capteurs et actionneurs"
 description: "Conditions if et else en Arduino : seuils, capteurs et actionneurs simulés, avec les pièges à éviter. Vingt exercices corrigés, pas à pas, sur un petit robot."
 pubDate: 2026-04-02
-updatedDate: 2026-04-02
+updatedDate: "2026-12-19"
 series: "Arduino C"
 seriesOrder: 3
 tags: ["C", "Arduino", "Robotique", "Programmation"]

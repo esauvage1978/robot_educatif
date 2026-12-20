@@ -145,3 +145,9 @@ Im [Smart-Home-Glossar](/de/smart-home/smart-home-glossar/). Dort wird jeder Beg
 ---
 
 *Hinweis zu Affiliate-Links: Die Amazon.de-Links tragen die Kennung der Website (roboteducat00-21). Wenn Sie darüber kaufen, kann eine Provision gezahlt werden, ohne Mehrkosten für Sie. Aktuelle Preise und Verfügbarkeit beim Händler prüfen. Autor: Emmanuel Sauvage.*
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Ein Ziel (Komfort, Energie oder Sicherheit), dann <strong>Green oder Pi + Zigbee-Stick</strong> — nicht fünf WLAN-Marken am ersten Tag. Erst wenn Automatisierungen lokal laufen, Sprachassistenten ergänzen.</p></div></article></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Kurz-FAQ</h2><div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Nur eine Stunde Zeit?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Schritte 1–2 lesen, ein Ziel wählen, <a href="/de/smart-home/einstieg/">Kurz-Einstieg</a> — kein Gerätesammeln.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Home Assistant Pflicht?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein für zwei Steckdosen; ja sobald Geräte ohne Cloud zusammenarbeiten sollen.</p></div></details>
+</div></section>

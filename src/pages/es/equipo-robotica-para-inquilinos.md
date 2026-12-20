@@ -193,6 +193,8 @@ Pasado un trimestre, comprar el robot compacto y quedártelo suele costar menos 
 
 **Querías un taller.** El contrato y la habitación aún no dan para eso. La CyberPi o un kit Arduino de mesa enseñan código y sensores hasta que una vivienda tenga sitio para un banco.
 
+
+**Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2>
 <p>Priorice espacio, ruido y duración del contrato. Guarde cargador y tornillos en la misma caja desde el primer día y pruebe el robot en su habitación antes de las horas silenciosas.</p>

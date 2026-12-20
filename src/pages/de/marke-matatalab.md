@@ -14,14 +14,6 @@ updated: "3. November 2026"
 <div class="product-price"><span class="product-price-date">19. Dezember 2026</span></div>
 <div class="product-cta-group"><a class="cta amazon" href="/go/az-de-0e4056541f/" rel="nofollow sponsored noopener" target="_blank">Amazon.de</a></div>
 </article>
-<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusion</h2><p>Best <strong>first screen-free</strong> robot for preschool — verify today's price on Amazon.</p></section>
-<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
-<details class="gt-fold gt-fold--faq"><summary>Age?</summary><p>3–5 on listing; our test at 4 years.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Tablet required?</summary><p>No for daily use — cards and buttons on the bot.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Buy link?</summary><p><a href="/go/az-de-0e4056541f/">Amazon.de</a> — 19. Dezember 2026.</p></details>
-</section>
-
-
 > **Kurzantwort (November 2026)** — **Matatalab** (heute oft **MatataStudio** im Shop) baut **bildschirmfreie** Programmierroboter für **3–7 Jahre**. Wir haben den **Tale-Bot Pro** mehrere Tage mit unserem 4-jährigen Sohn getestet: starker Einstieg ohne Tablet-Zwang, aber empfindliche Verkleidungen.
 
 Diese Markenseite gehört zu [unseren Marken](/de/marken/) und ergänzt [Makeblock](/de/marke-makeblock/) für ältere Kinder.
@@ -67,7 +59,7 @@ Diese Markenseite gehört zu [unseren Marken](/de/marken/) und ergänzt [Makeblo
 <p>Der Tale-Bot Pro ist ein hervorragender erster Roboter für 3- bis 5-Jährige: Kinder spielen allein und lange damit. Nur die Verkleidungen schonen.</p>
 </aside>
 
-<h2 id="faq">FAQ</h2>
+<h2 id="faq">Häufige Fragen</h2>
 <p><strong>Ab welchem Alter sinnvoll?</strong> Ab 3 mit Begleitung; allein eher ab 4–5 je nach Kind.</p>
 <p><strong>Alternative mit Schrauben &amp; Sensoren?</strong> <a href="/de/marke-makeblock/">Makeblock mBot</a> ab ca. 8 Jahren.</p>
 
@@ -78,3 +70,17 @@ Diese Markenseite gehört zu [unseren Marken](/de/marken/) und ergänzt [Makeblo
 <li><a href="/de/vergleiche/">Vergleiche (mBot vs Codey Rocky)</a></li>
 </ul>
 <p>Alle Marken: <a href="/de/marken/">unsere Markenseiten</a>.</p>
+
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<div class="rx"><article class="cmp-c v"><div class="feat"><p>Der Tale-Bot Pro bleibt unser stärkster <strong>bildschirmfreier</strong> Einstieg für 3–5 Jahre — ohne WLAN-Zwang, mit klarer Stimme. Schwachpunkt: Kostüme schonen. Ab 7–8 Jahren wechseln Sie zu <a href="/de/marke-makeblock/">Makeblock</a> oder Scratch; Preis am Kauftag über <a href="/go/az-de-0e4056541f/">Amazon.de</a> prüfen.</p></div></article></div>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Ab welchem Alter?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Hersteller nennt 3–5; unser Test mit 4 Jahren im Geschichtenmodus ohne ständige Hilfe.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Tablet nötig?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Für den Alltag nein — Blöcke und Tasten am Roboter reichen. Die Android-App war beim Test nicht im Play Store.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Kauf in Deutschland?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><a href="/go/az-de-0e4056541f/">Amazon.de</a> oder MatataStudio-Shop; Preisstand auf der Markenseite datieren.</p></div></details>
+</div>
+</section>

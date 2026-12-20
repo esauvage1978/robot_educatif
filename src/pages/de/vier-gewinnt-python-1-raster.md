@@ -74,7 +74,7 @@ Sie sollten `Grille 6 x 7 creee.` lesen, dann die unterste Zeile `[0, 0, 0, 1, 0
 # -*- coding: utf-8 -*-
 """
 Puissance 4 — Chapitre 1/6 : constantes, grille 6x7, demo pile dans une colonne.
-Lancer : python puissance4_chapitre_01.py
+Starten: python puissance4_chapitre_01.py
 """
 
 VIDE = 0
@@ -117,7 +117,7 @@ if __name__ == "__main__":
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
-<p>Keine hübsche Ausgabe jagen, bevor <code>nouvelle_grille()</code> und <code>grille_pleine()</code> auf einem leeren Brett stimmen — Kapitel 2 hängt nur Anzeige und Spaltenwurf an; falsche Zeilenreihenfolge in Kapitel 1 zerstört jede spätere Gewinnprüfung.</p>
+<p>Erst <code>nouvelle_grille()</code> und <code>grille_pleine()</code> auf leerem Brett verifizieren — Zeile 0 oben, Index 5 unten; sonst scheitern Schwerkraft und Sieg in Kapitel 2–6.</p>
 </section>
 
 <section class="gt-faq">

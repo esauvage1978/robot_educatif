@@ -37,10 +37,20 @@ const HUB_SEGMENT_IMAGES = [
 	{ test: /tableau-raspberry-hat|raspberry-hat/i, image: '/images/products/raspberry-pi-5-4gb.webp' },
 	{ test: /porte-garage|garage-door|garagentor|puerta-garaje|porta-garage/i, image: '/images/domotique/porte-garage-nodon-homey/nodon-sin-4-1-20-produit.webp' },
 	{ test: /projets-esp32-domotique|esp32-smart-home-project|esp32-smart-home-projekt|progetti-esp32|proyectos-esp32/i, image: '/images/products/esp32-c6-devkitc.webp' },
+	{
+		test: /generateur-projet-esp32-bom|esp32-project-bom-generator|esp32-projekt-stueckliste|generador-proyecto-esp32-bom|generatore-progetto-esp32-bom/i,
+		image: '/images/products/esp32-c6-devkitc.webp',
+	},
 ];
 
 const ROBOT_TOOL_IMAGES = {
 	'outil-quel-robot-enfant': '/images/models/makeblock-mbot2.webp',
+	'quel-robot-educatif-choisir': '/images/models/makeblock-mbot2.webp',
+	'educational-robot-finder': '/images/models/makeblock-mbot2.webp',
+	'lernroboter-finder': '/images/models/makeblock-mbot2.webp',
+	'buscador-robot-educativo': '/images/models/makeblock-mbot2.webp',
+	'trova-robot-educativo': '/images/models/makeblock-mbot2.webp',
+	'educatieve-robot-kiezer': '/images/models/makeblock-mbot2.webp',
 	'calculateur-budget-robot-classe': '/images/models/makeblock-mbot-mcore.webp',
 	'configurateur-kit-robotique-classe': '/images/models/makeblock-mbot2.webp',
 	'compatibilite-makeblock': '/images/models/makeblock-mbot2.webp',

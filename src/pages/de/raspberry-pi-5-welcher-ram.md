@@ -72,6 +72,18 @@ Der Pi 5 wird über die [zugelassenen Händler](https://www.raspberrypi.com/rese
 
 **Raspberry Pi OS** spielen Sie mit dem **Raspberry Pi Imager** auf, genau wie bei früheren Modellen.
 
-**Wichtigste Erkenntnis:** Den Pi 5 zuerst nach **RAM** auswählen (4 GB oder 8 GB für die meisten), dann auf **gutes Netzteil und Kühlung** achten.
+Siehe auch: [Raspberry Pi 3 vs 4 vs 5](/de/raspberry-pi-3-vs-4-vs-5/), [Pi 5 RAM im Detail (mdx)](/de/raspberry-pi-5-welcher-ram/).
 
-Siehe auch: [Raspberry Pi 3 vs 4 vs 5](/de/raspberry-pi-3-vs-4-vs-5/).
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
+<h2 id="gsc-intent-conclusion-title">Unser Fazit</h2>
+<p>Für die meisten Haushalte und Schulprojekte reicht der Pi&nbsp;5 mit <strong>4&nbsp;GB</strong>; <strong>8&nbsp;GB</strong> bei Docker oder vielen Diensten. Netzteil <strong>5&nbsp;V/5&nbsp;A</strong> und <strong>aktive Kühlung</strong> gleich mitplanen — schwache Ladegeräte drosseln USB und CPU.</p>
+</section>
+
+<section class="gt-faq" aria-labelledby="gt-faq-title">
+<h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<div class="gt-faq__list">
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">4&nbsp;GB oder 8&nbsp;GB zum Start?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><strong>4&nbsp;GB</strong> für Desktop und Python; <strong>8&nbsp;GB</strong> bei Containern oder schweren Builds.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Lüfter Pflicht?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Bei Dauerlast praktisch ja — Pi&nbsp;5 wird schnell warm.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">RAM aufrüsten?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Nein — beim Pi&nbsp;5 verlötet; Variante vor dem Kauf wählen.</p></div></details>
+</div>
+</section>

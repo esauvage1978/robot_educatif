@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "Makeblock mBot2: price and what it teaches (2026)"
 description: "Makeblock mBot2: Scratch and Python, Wi-Fi, for ages 10 and up. Amazon.com showed around $140 on 10 November 2026. We do not invent a dollar price."
-updated: "10 November 2026"
+updated: "19 December 2026"
 heroImage: "/images/products/mbot2.webp"
 faqSchema:
   - question: "What did the Amazon.com listing say the mBot2 cost on 10 November 2026?"
@@ -32,11 +32,11 @@ faqSchema:
 </ul>
 </section>
 
-<p><em>Updated 10 November 2026.</em></p>
+<p><em>Updated 19 December 2026.</em></p>
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
-The mBot2 from [Makeblock](/en/makeblock-brand/) is the robot with a screen in the range, a step above the mBot. French depth: <a hreflang="fr" href="/mbot2-de-makeblock-le-robot-educatif-pour-apprendre-la-robotique/">mBot2 Makeblock (FR)</a>.
+**mBot2** ships with **CyberPi** (ESP32, **1.44″** colour screen, Wi-Fi/Bluetooth), **encoder motors**, a **quad RGB line-follower**, **ultrasonic** ranging, and a rechargeable battery — programmed in **mBlock 5** (Scratch-like blocks, then **Python** on the same board). Typical classroom age on listings: **10+**. It does **not** use classic mBot **RJ25** ports; add-ons are **mBuild** modules. French depth: <a hreflang="fr" href="/mbot2-de-makeblock-le-robot-educatif-pour-apprendre-la-robotique/">mBot2 Makeblock (FR)</a>.
 
 ## Reading snapshot
 
@@ -58,19 +58,13 @@ That figure is the Amazon.com listing on that date. We do not invent a dollar or
 | Topic | With mBot2 |
 | --- | --- |
 | Algorithms | Sequences, loops, conditions in blocks |
-| Sensors | Ultrasonic, line, light — same family as mBot |
-| Text code | Python on CyberPi in mBlock |
+| Sensors | Ultrasonic, quad colour line sensor, onboard light and motion on CyberPi |
+| Text code | Python on CyberPi in mBlock (after a blocks phase) |
 | Networking | Wi-Fi projects when the class is ready |
 
-The listing title says ages 10 and up. Accessories are not interchangeable with those of the mBot unless you check that on the [comparison page](/en/mbot-vs-mbot2/). A book titled "robotics Python" is not the mBot2 manual.
+Plan **30–60 minutes** for first USB pairing and device setup in mBlock — same order of pain as classic mBot, but firmware lives on **CyberPi**, not mCore. Accessories are **mBuild-only**; RJ25 packs from mBot v1 do not plug in — see [mBot vs mBot2](/en/mbot-vs-mbot2/) before ordering sensors.
 
 <p><a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener">mBot2 on Amazon.com</a> — check today's price.</p>
-
-<h2 id="conclusion">Conclusion</h2>
-<aside class="article-callout" role="note">
-<p><strong>In short</strong></p>
-<p>Choose <strong>mBot2</strong> when you already know the child will stay on Makeblock for <strong>Python and Wi-Fi</strong>; keep the <strong>mBot</strong> for a tighter budget and simpler classroom fleet.</p>
-</aside>
 
 ## FAQ mBot2
 
@@ -104,4 +98,3 @@ Check compatibility before ordering.
 <a href="/en/best-robot-for-a-10-year-old/"><img src="/images/products/mbot2.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Robot for age 10</h3></a>
 </div>
 </section>
-<aside class="rx-follow"><h3>Stay on topic</h3><p>mBot2 pricing and classroom guides.</p></aside>

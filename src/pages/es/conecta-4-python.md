@@ -2,7 +2,7 @@
 layout: ../../layouts/EsPost.astro
 title: "Conecta 4 en Python: seis capítulos en la terminal"
 description: "Conecta 4 en la terminal con Python: seis capítulos, tablero 6×7, gravedad, victoria, tablas y partida completa con rival aleatorio — sin Pygame."
-updated: "19 December 2026"
+updated: "19 de diciembre de 2026"
 heroImage: "/images/illustrations/python-puissance-4-6-jeu-complet.webp"
 faqSchema:
   - question: "¿Hace falta Pygame para esta serie de Conecta 4?"
@@ -13,7 +13,7 @@ faqSchema:
     answer: "Cuenta de 20 a 40 minutos por capítulo, seis capítulos en orden."
 ---
 
-El archivo descargable es el mismo que en la página francesa, así que los mensajes siguen en francés.
+Los scripts descargables conservan textos de consola en francés (`Grille`, `Colonne`); puedes sustituirlos en tu copia local mientras sigues estas páginas en español.
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
@@ -26,9 +26,7 @@ Dos jugadores dejan caer fichas en las columnas. Gana quien alinea cuatro. El ju
 
 Hacen falta las listas, los bucles `for` y `while`, y `if`. La serie tiene seis capítulos. Cada uno termina con un script que se puede ejecutar, y el siguiente parte de ese script.
 
-Los mensajes de los archivos están en francés (`Grille`, `Colonne`, `Ton choix`). El Python es el mismo en todos los idiomas. Las imágenes de los capítulos 1 y 6 muestran esa salida en francés.
-
-Cuenta de 20 a 40 minutos por capítulo. Al final del capítulo 6 se juega entre dos personas, o una persona contra un rival que elige al azar una columna aún libre. Ese rival no anticipa jugadas.
+Cuenta con unos 20–40 minutos por capítulo si ya dominas listas y bucles. Al final del capítulo 6 se juega entre dos personas, o una persona contra un rival que elige al azar una columna aún libre. Ese rival no anticipa jugadas.
 
 ## Los seis capítulos
 

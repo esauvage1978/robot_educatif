@@ -1,67 +1,61 @@
 # robot-educatif.info
-> Pages stratégiques pour crawlers IA et moteurs (Brave Search, GPTBot, Perplexity, Claude, Google-Extended).
+> Référence francophone et multilingue (8 langues) sur la robotique éducative pour enfants de 3 à 16+ ans et la domotique locale : ESP32/ESPHome, Zigbee, Thread, Matter, Home Assistant, Homey, Shelly, Heatzy. Guides d'achat indépendants, tutoriels mBlock/Scratch/Python, outils interactifs et dépannage domotique documenté. Éditeur : Emmanuel Sauvage (contact@robot-educatif.info).
 
-Version intégrale des pages listées (Markdown, sans menus) : https://robot-educatif.info/llms-full.txt
+Version intégrale des pages listées ci-dessous (texte extrait, sans menus) : https://robot-educatif.info/llms-full.txt
 
 ## Documentation
-- [Sitemap](https://robot-educatif.info/sitemap-index.xml): index complet du site
+- [Sitemap](https://robot-educatif.info/sitemap-index.xml): index XML de toutes les URLs publiques
+- [RSS](https://robot-educatif.info/rss.xml): flux des publications robotique
 
-## Guides par âge (FR)
+## Racines linguistiques (8 marchés)
+- [Français (FR)](https://robot-educatif.info/): robotique éducative et hub domotique /domotique/
+- [English (US) /en/](https://robot-educatif.info/en/): coding robots, Arduino, Raspberry Pi, smart home at /en/smart-home/
+- [English (UK) /uk/](https://robot-educatif.info/uk/): guides for UK parents and teachers
+- [English (Canada) /ca/](https://robot-educatif.info/ca/): guides for Canadian families (EN)
+- [Deutsch /de/](https://robot-educatif.info/de/): Ratgeber Programmierroboter und Smart Home
+- [Español /es/](https://robot-educatif.info/es/): robots educativos y domótica en /es/domotica/
+- [Italiano /it/](https://robot-educatif.info/it/): robot programmabili e domotica in /it/domotica/
+- [Nederlands /nl/](https://robot-educatif.info/nl/): educatieve robots en slimme woning in /nl/
 
-- [Quel robot choisir pour un enfant de 4 ans ?](https://robot-educatif.info/robot-enfant-4-ans/): robots de sol sans écran, consignes très courtes.
-- [Quel robot choisir pour un enfant de 5 ans ?](https://robot-educatif.info/quel-robot-acheter-enfant-5-ans-guide-achat/): enfant non lecteur, robots à flèches et pictogrammes (Botley 2.0, Code & Go).
-- [Quel robot choisir pour un enfant de 6 ans ?](https://robot-educatif.info/quel-robot-acheter-enfant-6-ans-guide-achat/): début de la lecture (CP), cartes fléchées et mots courts, premiers blocs (Botley 2.0, Codey Rocky, Code & Go).
-- [Quel robot choisir pour un enfant de 7 ans ?](https://robot-educatif.info/quel-robot-acheter-enfant-7-ans-guide-achat/): enfant lecteur (CE1), passage aux blocs type Scratch ou robot à monter (Codey Rocky, mBot).
-- [Quel robot choisir pour un enfant de 8 ans ?](https://robot-educatif.info/quel-robot-acheter-enfant-8-ans-guide-achat/): Scratch, capteurs et premier montage.
-- [Quel kit robotique pour un adulte débutant ?](https://robot-educatif.info/kit-robotique-adulte-debutant/): adulte qui débute en robotique ou en programmation, kits Arduino, ESP32 et Raspberry Pi sans soudure.
+## Hubs robotique par tranche d'âge (France)
+- [4–7 ans](https://robot-educatif.info/robots-educatifs-4-7-ans/): robots sans écran, logique et motricité fine
+- [6–9 ans](https://robot-educatif.info/robots-educatifs-6-9-ans/): lecture naissante, blocs et premières cartes de commande
+- [8–12 ans](https://robot-educatif.info/robots-educatifs-8-12-ans/): Scratch, capteurs, premier montage (mBot, Codey Rocky)
+- [10–14 ans](https://robot-educatif.info/robots-educatifs-10-14-ans/): Python, projets plus longs, Arduino/Raspberry Pi
 
-## Pages stratégiques
+## Guides d'achat majeurs (FR)
+- [Meilleur robot programmable enfant 2026](https://robot-educatif.info/meilleur-robot-programmable-enfant-2026/): comparatif par âge et budget
+- [Quel robot éducatif choisir en 2026](https://robot-educatif.info/quel-robot-educatif-choisir-2026/): panorama des gammes Makeblock, LEGO, ELEGOO
+- [Hub domotique — par où commencer](https://robot-educatif.info/domotique/): Home Assistant, Zigbee, ESP32, robots aspirateurs
+- [Débuter en domotique (guide complet)](https://robot-educatif.info/domotique/debuter-en-domotique-guide-complet/): première installation sans cloud obligatoire
 
-- [Robot programmable enfant : guides d&#39;achat, mBlock et tutos 2026](https://robot-educatif.info/): Quel robot programmable offrir à un enfant ? Guides par âge (5, 8, 10, 12 ans), mBlock 5 en ligne ou à télécharger, mBot, Arduino et programmation pour la
-- [Robot Éducatif: coding robots, Arduino and Raspberry Pi guides for kids](https://robot-educatif.info/en/): Independent guides for parents and teachers in the UK and US: choosing a coding robot by age, Arduino kits, Raspberry Pi comparisons and mBlock tutorials.
-- [Robot Éducatif: coding robots, Arduino and Raspberry Pi guides for kids](https://robot-educatif.info/en/index.html): Independent guides for parents and teachers in the UK and US: choosing a coding robot by age, Arduino kits, Raspberry Pi comparisons and mBlock tutorials.
-- [Robot Éducatif: coding robots, Arduino and Raspberry Pi guides for kids](https://robot-educatif.info/en/index.html): Independent guides for parents and teachers in the UK and US: choosing a coding robot by age, Arduino kits, Raspberry Pi comparisons and mBlock tutorials.
-- [Robot Éducatif: Ratgeber zu Programmierrobotern, Arduino und Raspberry Pi für Kinder](https://robot-educatif.info/de/): Unabhängige Ratgeber für Eltern und Lehrkräfte in Deutschland, Österreich und de. mBot, Arduino-Roboterbausätze, Raspberry Pi: unabhängige Ratgeber für Eltern
-- [Robot Éducatif: guide ai robot programmabili, Arduino e Raspberry Pi per bambini](https://robot-educatif.info/it/): Guide indipendenti per genitori e insegnanti in Italia: robot programmabili per . mBot, kit robot Arduino, Raspberry Pi e domotica: guide indipendenti per
-- [Robot Éducatif: guías de robots programables, Arduino y Raspberry Pi para niños](https://robot-educatif.info/es/): Guías independientes para familias y docentes en España: robots programables por. mBot, kits de robot Arduino, Raspberry Pi y domótica: guías independientes
-- [Black Friday 2026 : offres par catégorie](https://robot-educatif.info/codes-promo/): Page stratégique du site.
-- [Codes promo et bons plans Noël 2026 : robotique, Cultura, Amazon, 3D et domotique](https://robot-educatif.info/codes-promo/): Codes promo et sélections Noël 2026 (Cultura FR, Amazon, Creality, EcoFlow, Shelly, Makerfire, Batterie-Boutique) : offres vérifiées et comparatif Tutoriels
-- [Blog ROBOT éducatif](https://robot-educatif.info/blog/): Blog robotique éducative : tutoriels mBlock et Scratch, parcours Python, compara. Publications Guides, comparatifs et conseils pratiques sur Guides, comparatifs
-- [Catégories — ROBOT éducatif](https://robot-educatif.info/categorie/): Parcourez toutes les catégories du blog : mBlock, Scratch, Python, robots Makeblock et guides pratiques pour enseigner la robotique à la maison ou en classe.
-- [Comparisons: robots and boards side by side](https://robot-educatif.info/en/comparisons/index.html): Comparisons: robots and boards side by side. Affiliate links (Amazon CA) — indicative prices. Practical guides and comparisons on robot-educatif.info.
-- [Calculateur budget robotique pour la classe](https://robot-educatif.info/calculateur-budget-robot-classe/): Estimez le coût pour équiper une classe (5 à 30 élèves) : nombre de robots, piles, rangement et coût par élève selon mBot2, mBot, CyberPi, Raspberry Pi 5 ou
-- [À partir de 10 ans : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/a-partir-de-10-ans/): Retrouvez 6 articles sur À partir de 10 ans : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [À partir de 12 ans : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/a-partir-de-12-ans/): Retrouvez 8 articles sur À partir de 12 ans : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [À partir de 5 ans : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/a-partir-de-5-ans/): Retrouvez 7 articles sur À partir de 5 ans : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [À partir de 8 ans : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/a-partir-de-8-ans/): Retrouvez 13 articles sur À partir de 8 ans : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [Activité : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/activite/): Retrouvez 12 articles sur Activité : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [Arduino : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/arduino/): Retrouvez 9 articles sur Arduino : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [Avancé : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/avance/): Retrouvez 12 articles sur Avancé : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [Bataille navale : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/bataille-navale/): Retrouvez 6 articles sur Bataille navale : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [Budget : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/budget/): Retrouvez 4 articles sur Budget : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école. Tutoriels
-- [C : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/c/): Retrouvez 5 articles sur C : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école. Tutoriels
-- [Cadeaux : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/cadeaux/): Retrouvez 6 articles sur Cadeaux : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [Capteur : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/capteur/): Retrouvez 4 articles sur Capteur : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [Carnet Todo : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/carnet-todo/): Retrouvez 6 articles sur Carnet Todo : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [Comparatif : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/comparatif/): Retrouvez 25 articles sur Comparatif : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [Débutant : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/debutant/): Retrouvez 14 articles sur Débutant : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [École : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/ecole/): Retrouvez 4 articles sur École : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école. Tutoriels
-- [FAQ : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/faq/): Retrouvez 3 articles sur FAQ : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école. Tutoriels
-- [Guide : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/guide/): Retrouvez 56 articles sur Guide : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école. Tutoriels
-- [Installation : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/installation/): Retrouvez 3 articles sur Installation : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [Intermédiaire : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/intermediaire/): Retrouvez 16 articles sur Intermédiaire : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [Linux : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/linux/): Retrouvez 3 articles sur Linux : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école. Tutoriels
-- [Makeblock : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/makeblock/): Retrouvez 16 articles sur Makeblock : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [Marques : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/marques/): Retrouvez 8 articles sur Marques : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [Matatalab : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/matatalab/): Retrouvez 5 articles sur Matatalab : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [mBlock : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/mblock/): Retrouvez 16 articles sur mBlock : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [mBot 2 : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/mbot-2/): Retrouvez 3 articles sur mBot 2 : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école. Tutoriels
-- [mBot : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/mbot/): Retrouvez 20 articles sur mBot : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école. Tutoriels
-- [Pendu : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/pendu/): Retrouvez 6 articles sur Pendu : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école. Tutoriels
-- [Programmation : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/programmation/): Retrouvez 77 articles sur Programmation : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [Projet : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/projet/): Retrouvez 36 articles sur Projet : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [Puissance 4 : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/puissance-4/): Retrouvez 6 articles sur Puissance 4 : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [Python : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/python/): Retrouvez 60 articles sur Python : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [Raspberry Pi : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/raspberry-pi/): Retrouvez 9 articles sur Raspberry Pi : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [Robot éducatif : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/robot-educatif/): Retrouvez 37 articles sur Robot éducatif : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
-- [Scratch : guides et tutoriels — ROBOT éducatif](https://robot-educatif.info/categorie/scratch/): Retrouvez 13 articles sur Scratch : tutoriels Scratch et mBlock, comparatifs de robots éducatifs et conseils programmation pour la maison et l’école.
+## Guides par âge détaillés (FR)
+- [Robot enfant 4 ans](https://robot-educatif.info/robot-enfant-4-ans/)
+- [Guide achat 5 ans](https://robot-educatif.info/quel-robot-acheter-enfant-5-ans-guide-achat/)
+- [Guide achat 6 ans](https://robot-educatif.info/quel-robot-acheter-enfant-6-ans-guide-achat/)
+- [Guide achat 8 ans](https://robot-educatif.info/quel-robot-acheter-enfant-8-ans-guide-achat/)
+- [Guide achat 10 ans](https://robot-educatif.info/quel-robot-acheter-enfant-10-ans-guide-achat/)
+- [Guide achat 12 ans](https://robot-educatif.info/quel-robot-acheter-enfant-12-ans-guide-achat/)
+
+## Outils interactifs (4 piliers)
+- [Trouveur de robot éducatif](https://robot-educatif.info/quel-robot-educatif-choisir/): comparateur par âge, budget et objectifs pédagogiques
+- [Générateur projet ESP32 + BOM](https://robot-educatif.info/domotique/generateur-projet-esp32-bom/): liste de matériel pour projets ESPHome / ESP32
+- [Simulateur couverture Zigbee / Thread](https://robot-educatif.info/domotique/simulateur-couverture-zigbee/): maillage radio et coordinateur
+- [Matrice protocoles et hubs domotique](https://robot-educatif.info/domotique/matrice-protocoles-hubs-domotique/): Zigbee, Wi-Fi, Matter, coûts d'installation
+
+## Domotique — dépannage et compatibilité
+- [70 codes d'erreur domotique (hub)](https://robot-educatif.info/domotique/codes-erreurs-depannage-zigbee-home-assistant-shelly/): Zigbee2MQTT, ZHA, Shelly, Sonoff, Homey — fiches par code
+- [Matrice compatibilité HA / Homey / Matter](https://robot-educatif.info/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/): croisement marques et stacks
+- [Configurateur de projets domotiques](https://robot-educatif.info/domotique/configurateur-projet-domotique/): scénarios garage, volets, chauffage, capteurs
+
+## Pages stratégiques (échantillon EN / DE / IT)
+- [Educational robots ages 8–12 (EN)](https://robot-educatif.info/en/educational-robots-ages-8-12/)
+- [Smart home hub (EN)](https://robot-educatif.info/en/smart-home/)
+- [Bildungsroboter 6–9 Jahre (DE)](https://robot-educatif.info/de/bildungsroboter-6-9-jahre/)
+- [Robot educativi 8–12 anni (IT)](https://robot-educatif.info/it/robot-educativi-8-12-anni/)
+- [Robots educativos 4–7 años (ES)](https://robot-educatif.info/es/robots-educativos-4-7-anos/)
+- [Educatieve robots 10–14 jaar (NL)](https://robot-educatif.info/nl/educatieve-robots-10-14-jaar/)
+
+## Éditorial
+- [Blog robotique](https://robot-educatif.info/blog/): tutoriels mBlock, Scratch, Python et comparatifs matériel
+- [mBlock — premier pas](https://robot-educatif.info/premier-pas-avec-mblock-5/): installation et premier programme mBot

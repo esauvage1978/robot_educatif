@@ -163,7 +163,7 @@ for p,d in IDX.items():
 print('pages hreflang modifiees',len(CHG),'groupes ignores',len(skipped))
 # ---- 6. reecriture
 BLK=re.compile(r'(?:<link rel="alternate" hreflang="[^"]*" href="[^"]*">)+')
-SW=re.compile(r'<a href="([^"]*)" hreflang="(fr|en|en-us|en-gb|en-ca|de|it|es|nl)"')
+SW=re.compile(r'<a href="([^"]*)" hreflang="(fr|fr-ca|en|en-us|en-gb|en-ca|de|it|es|nl)"')
 OUTF={}
 for p,hl in CHG.items():
     s=src(p); i=s.find('</head>')

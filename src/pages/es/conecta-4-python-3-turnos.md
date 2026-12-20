@@ -2,18 +2,16 @@
 layout: ../../layouts/EsPost.astro
 title: "Conecta 4 en Python, capítulo 3: columnas y turnos"
 description: "Leer una columna del 1 al 7, rechazar un dato malo y cambiar de jugador solo después de una caída real."
-updated: "11 November 2026"
+updated: "11 de noviembre de 2026"
 heroImage: "/images/lot10/puissance4-ch1-terminal-output.webp"
 faqSchema:
-  - question: "¿Por qué mensajes en francés?"
-    answer: "Mismo script que la página FR — explicación aquí en español."
+  - question: "¿Por qué algunos nombres de función siguen en francés en el código?"
+    answer: "El tutorial reutiliza el mismo script base que el hub; los comentarios y la consola de este capítulo están en español."
   - question: "¿Cuándo cambia el jugador?"
-    answer: "Solo si jouer_colonne devuelve True."
+    answer: "Solo si la función de jugar en columna devuelve True (ficha aceptada y ficha colocada)."
   - question: "¿Victoria en este capítulo?"
     answer: "No — llega en el capítulo 4."
 ---
-
-El archivo descargable es el mismo que en la página francesa, así que los mensajes siguen en francés.
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
@@ -141,4 +139,4 @@ if __name__ == "__main__":
 [Capítulo 4 — detectar cuatro en línea](/es/conecta-4-python-4-cuatro-en-linea/).
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Pasa al capítulo 4 cuando columnas y turnos sean estables.</p></div></article></div></section>
-<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Por qué mensajes en francés?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Mismo script que la página FR — explicación aquí en español.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Cuándo cambia el jugador?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Solo si jouer_colonne devuelve True.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Victoria en este capítulo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — llega en el capítulo 4.</p></div></details></div></section>
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Por qué mensajes en francés?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Es el mismo archivo <code>puissance4_chapitre_03.py</code> que en el resto del sitio; las cadenas de <code>print</code> puedes traducirlas en tu copia.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Cuándo cambia el jugador?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Solo si jouer_colonne devuelve True.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Victoria en este capítulo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No — llega en el capítulo 4.</p></div></details></div></section>

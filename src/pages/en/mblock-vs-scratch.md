@@ -37,9 +37,7 @@ Some links are affiliate links. We may earn a commission at no extra cost to you
 </ul>
 </section>
 
-This page compares Scratch and mBlock as languages and environments. It is not the page for downloading or opening the IDE. For that, use [mBlock online (ide.mblock.cc)](/en/mblock-online-no-install/), [download mBlock 5](/en/download-mblock-5-free/), or the [Makeblock software comparison](/en/mblock-software-which-to-choose/). Scratch online is enough when there is no robot. mBlock adds the Makeblock blocks, including the mBot.
-
-Both are block-based environments for children and beginners. Scratch is for games, animations and stories on a computer. mBlock sends the same kind of blocks to a robot or a board. The useful difference is the setting: school, home, or robotics.
+Scratch runs at [scratch.mit.edu](https://scratch.mit.edu/) with no hardware. mBlock adds Makeblock device profiles (mBot, mBot2, CyberPi, micro:bit) and **upload** / **Python** modes — install paths: [mBlock online](/en/mblock-online-no-install/), [download mBlock 5](/en/download-mblock-5-free/), [which software](/en/mblock-software-which-to-choose/).
 
 ## Quick summary: mBlock vs Scratch
 
@@ -54,8 +52,6 @@ Both are block-based environments for children and beginners. Scratch is for gam
 | **App** | Yes: Windows, Mac, Linux, tablets | Yes: Windows, Mac, Linux, iOS, Android |
 | **Code export** | No, blocks only | Yes: Arduino C and Python |
 | **Next language** | Python, JavaScript | Arduino C, Python |
-
-In one sentence: Scratch creates games and animations on a computer, and mBlock programs robots and connected objects.
 
 ## What is Scratch?
 

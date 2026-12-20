@@ -1,3 +1,5 @@
+import { isMaillageLinkExcluded } from './sitemapExclude.mjs';
+
 /** Titres du bloc de maillage éditorial en fin d’article (contenu principal). */
 export const READ_ALSO_HEADING = {
 	fr: 'À lire aussi',
@@ -44,7 +46,7 @@ export function isSameContentLang(linkPath, pagePath) {
 	return pageLang === linkLang;
 }
 
-/** Hubs promo : exclus des pilules « sur le même sujet » (gt-related → rx-related). */
+/** Hubs promo / fiches partenaires fines : exclus des pilules « sur le même sujet ». */
 export function isHubRelatedSidebarExcluded(href) {
-	return /\/black-friday\//.test(href);
+	return isMaillageLinkExcluded(href);
 }

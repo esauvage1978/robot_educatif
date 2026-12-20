@@ -21,15 +21,6 @@ heroImage: "/images/illustrations/activite-scratch-le-carre.webp"
 </div><div class="ans-i"><img src="/images/illustrations/activite-scratch-le-carre.webp" alt="How to draw a square in Scratch (easy activity)" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
-<section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Things to check before you continue</h2>
-<ul>
-<li>Read the prerequisites for this lesson</li>
-<li>Try a minimal version before the full project</li>
-<li>Keep a backup copy of your files</li>
-</ul>
-</section>
-
 
 Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you.
 
@@ -188,7 +179,6 @@ You have just discovered a useful rule: for a regular shape with n sides, you re
 
 If this first program was fun, the next step on a real robot is the [first mBot program](/en/first-mbot-program/). And if you hesitate between the two programs, read [mBlock or Scratch: which one should you choose?](/en/mblock-vs-scratch/).
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Follow the steps in order, test each change, then use the links below to continue without skipping prerequisites.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where to find the blocks</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>The blocks are sorted into categories, in the left-hand column of the programming area. Each category has its own colour: blue for Motion, orange for Control, yellow for Events, and so on. At the bottom of the column, the extension button lets you add more categories.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">A hint to get there: the pen and the loop</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>You can make the sprite draw a line behind it with the pen. Here are the ingredients of the method that uses the fewest blocks, without telling you in which order to place them:</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">How to check your work</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Press the space bar on your keyboard. You have succeeded if:</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">The coordinates of the four corners</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>The square is 200 steps on each side and the starting point is (−100, 100). Clockwise, the four corners are therefore:</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Solution with coordinates</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>This is the script contained in the project file: when space is pressed, the sprite glides for 1 second to each of the next three corners, then returns to the start.</p></div></details>
 </div></section>

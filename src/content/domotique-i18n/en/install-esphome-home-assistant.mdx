@@ -2,16 +2,35 @@
 title: Install ESPHome in Home Assistant
 description: "Install ESPHome Device Builder: add-on, secrets.yaml, encryption key, first ESP32-C6 and HA adoption. Parts list, GPIO wiring, ESPHome YAML and Home Assist"
 pubDate: 2026-10-30T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "esp32"
 products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 7
 lang: "en"
 frSlug: "installer-esphome-home-assistant"
+faqSchema:
+  - question: "Is this aimed at local Home Assistant?"
+    answer: "Yes for our steps; Homey and Jeedom depend on protocol and apps."
+  - question: "Do I need a cloud subscription?"
+    answer: "Not for the local core described here."
+  - question: "Typical budget?"
+    answer: "Often €80–200 for a documented hub plus sensor or plug."
 ---
 
-**ESPHome** is software that turns an ESP32 board, a small electronic board with Wi-Fi, into a smart home device: you describe what the board must do in a simple configuration file called YAML, and ESPHome turns it into the board’s program, without you writing any code. In Home Assistant, the free software that gathers your connected devices, the **ESPHome Device Builder** add-on provides the editor, the compiler (the tool that builds the program) and the update tool. Once installed, it serves all your ESP32 projects.
 
-**Expected result:** ESPHome open in the sidebar, a `secrets.yaml` file and a first device ready to flash. **Time:** 20 minutes. **Difficulty:** beginner.
+> **Direct answer (December 2026)** — Install the **ESPHome Device Builder** add-on in **Home Assistant**, create `secrets.yaml`, then add a first ESP32 ready for USB flash. **Wi-Fi** + **ESPHome** protocol. **Homey**/**Jeedom** via limited bridges. Budget ~€20–60. **Verdict**: add-on before buying more boards.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans rxm-noimg"><div class="ans-t">
+<h2 id="cat-answer-title">Direct answer</h2>
+<p>Install the <strong>ESPHome Device Builder</strong> add-on in <strong>Home Assistant</strong>, create <code>secrets.yaml</code>, then add a first ESP32 ready for USB flash. <strong>Wi-Fi</strong> + <strong>ESPHome</strong> protocol. <strong>Homey</strong>/<strong>Jeedom</strong> via limited bridges. Budget ~€20–60. <strong>Verdict</strong>: add-on before buying more boards.</p>
+</div></div></div>
+</section>
+
+
+**ESPHome** compiles **YAML** into ESP32 firmware (sensors, relays, lights) and exposes entities to Home Assistant via the **encrypted Native API** — no custom C++ and no MQTT unless you add it. On **Home Assistant OS**, install the **ESPHome Device Builder** add-on (editor + compiler + OTA).
+
+**Outcome:** sidebar dashboard, `secrets.yaml` (`wifi_*`, `api_encryption_key`, `ota_password`) and a valid C6 stub ready for [USB flash](/en/smart-home/flash-esp32-esphome/). **~20 min**, beginner.
 
 ## Which installation method?
 
@@ -105,4 +124,4 @@ The first flash goes over a USB cable: follow [flash an ESP32 with ESPHome](/en/
 
 Next: pick an [ESP32 project](/en/smart-home/esp32-smart-home-project-ideas/) and review [GPIO wiring basics](/en/smart-home/esp32-wiring-gpio-basics/).
 
-<small>Updated on 30 October 2026. Sources: [ESPHome documentation](https://esphome.io/) and [Home Assistant documentation](https://www.home-assistant.io/). Check menu names on your version.</small>
+<small>Updated 19 December 2026. Sources: [ESPHome](https://esphome.io/) and [Home Assistant](https://www.home-assistant.io/). Check menu names on your version.</small>

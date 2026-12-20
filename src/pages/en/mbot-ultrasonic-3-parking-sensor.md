@@ -3,7 +3,7 @@ layout: ../../layouts/EnPost.astro
 title: "mBot ultrasonic sensor (3/4): a better parking radar"
 description: "A better mBot parking radar: beep speed scales with distance. Calculate a wait from centimeters using variables, operators, and a forever loop in mBlock."
 heroImage: "/images/products/mbot2.webp"
-updated: "2 November 2026"
+updated: "19 December 2026"
 faqSchema:
   - question: "Why force the distance up to 10 cm?"
     answer: "So the delay cannot get tiny. At 2 cm, 0.05 times the distance is 0.1 s, which quickly becomes hard to hear as separate beeps and stressful."
@@ -21,7 +21,7 @@ faqSchema:
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/categorie/mbot/">mBot activities</a> · Ultrasonic sensor series (3/4)</nav>
 
-This lesson belongs to the [mBot activities](/categorie/mbot/) and continues the [ultrasonic sensor series](/en/mbot-ultrasonic-1-measure-distance/) (part 3 of 4). If you just finished [part 2 — radar in bands](/en/mbot-ultrasonic-2-distance-bands/), you can reuse the same mBlock blocks.
+Episode **3/4** after [fixed bands](/en/mbot-ultrasonic-2-distance-bands/): compute **`delai_s`** from `distance_cm` (typical formula uses a coefficient like **0.05**, with distance floored at **10 cm** so delays never go sub-audible). Same **classic mBot** RJ25 ultrasonic; upload with **when mBot starts** for a cable-free demo.
 
 <aside class="article-callout" role="note">
 <p><strong>Learning goal</strong></p>
@@ -159,7 +159,7 @@ In activity 4, you keep the idea “closer = more alert,” but instead of only 
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
-<p>See the guides linked above for your next step.</p>
+<p>Tune the formula coefficient (often <strong>0.05</strong>) so beeps are audible at 50 cm but not a buzz at 10 cm — then <a href="/en/mbot-ultrasonic-4-slow-stop-obstacle/">episode 4</a> adds motor braking.</p>
 </section>
 
 <section class="gt-faq">

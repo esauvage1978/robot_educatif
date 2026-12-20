@@ -99,29 +99,3 @@ Avant d’écrire, copie `taches.json` vers `taches.json.bak` avec `shutil.copy2
 <h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
 <p>Sauvegarde fréquente, utf-8 et reprise sur JSON invalide transforment le Todo en carnet utilisable. Branchez sauvegarder sur chaque action du menu, puis assemblez main() en partie 6.</p>
 </section>
-
-<section class="gt-faq" aria-labelledby="gt-faq-title">
-<h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2>
-<div class="gt-faq__list">
-<details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Sauvegarder à chaque modification ou seulement à la sortie du menu ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Après chaque changement pour ne rien perdre si le terminal se ferme.</p></div>
-</details>
-<details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Comment gérer un fichier todo.json tronqué ou invalide ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>JSONDecodeError → message clair ; liste vide ou .bak.</p></div>
-</details>
-<details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">Pourquoi écrire une copie de secours .bak ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Garde la version précédente en cas d’échec d’écriture.</p></div>
-</details>
-<details class="gt-fold gt-fold--faq">
-<summary><span class="gt-fold__label">utf-8 est-il obligatoire pour le carnet Todo ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary>
-<div class="gt-fold__answer"><p>Oui pour les accents dans les titres de tâches.</p></div>
-</details>
-</div>
-</section>
-
-## Amazon (partenaire)
-
-- Python données

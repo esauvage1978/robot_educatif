@@ -16,6 +16,7 @@ import { normalizeAstroBase } from './src/lib/astroBase.mjs';
 import { vitePluginDevWampUrlMirror } from './src/vite/dev-wamp-url-mirror.mjs';
 import { buildSitemapMetadata } from './src/lib/sitemapMetadata.mjs';
 import { isSearchPagePath } from './src/lib/siteSearch.mjs';
+import { excludeFromSitemap } from './src/lib/sitemapExclude.mjs';
 
 // Build metadata synchronously at config time
 const { articleDates, latestDate, domotiqueLatest } = buildSitemapMetadata();
@@ -79,7 +80,9 @@ export default defineConfig({
 	redirects: {
 		'/domotique/codes-erreurs-domotique/': '/domotique/codes-erreurs-depannage-zigbee-home-assistant-shelly/',
 		'/domotique/pieces-detachees-sav-domotique/': '/domotique/pieces-detachees-capteurs-compatibles-moins-cher/',
-		'/outils/quel-robot-educatif-choisir/': '/outil-quel-robot-enfant/',
+		'/outils/quel-robot-educatif-choisir/': '/quel-robot-educatif-choisir/',
+		'/de/lernroboter-finden/': '/de/lernroboter-finder/',
+		'/nl/educatieve-robot-kiezen/': '/nl/educatieve-robot-kiezer/',
 		'/domotique/100-projets-domotique-utiles-2026/': '/domotique/configurateur-projet-domotique/',
 		'/domotique/maison-connectee-sans-cloud-100-pourcent-locale/': '/domotique/debuter-en-domotique-guide-complet/',
 		'/domotique/automatiser-porte-garage-homey/': '/domotique/ouvrir-porte-garage-smartphone-esp32-esphome/',
@@ -124,8 +127,12 @@ export default defineConfig({
 				if (path.includes('/stats-articles-interne') || path.endsWith('/404') || isSearchPagePath(path)) {
 					return false;
 				}
-				
-return true;
+
+				if (excludeFromSitemap(path)) {
+					return false;
+				}
+
+				return true;
 			},
 			serialize: (item) => {
 				const url = new URL(item.url);

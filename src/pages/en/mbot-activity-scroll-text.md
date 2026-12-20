@@ -2,7 +2,7 @@
 layout: ../../layouts/EnPost.astro
 title: "mBot activity: scroll text on the LED matrix"
 description: "Scroll a message on the mBot LED matrix: X position, loops, length×5+15 rule. Program diagrams included."
-updated: "31 October 2026"
+updated: "19 December 2026"
 heroImage: "/capture/activite-mbot-faire-defiler-un-texte/2.1/photo_affichage_hel.webp"
 faqSchema:
   - question: "What starting X for scrolling?"
@@ -32,13 +32,11 @@ faqSchema:
 </ul>
 </section>
 
-<p><em>Updated 31 October 2026.</em></p>
+<p><em>Updated 19 December 2026.</em></p>
 
 Some links on this page are affiliate links. If you buy through them, we may earn a commission at no extra cost to you.
 
-On the **mBot**, the **LED matrix** (often **5 columns × 8 rows**) can show letters and symbols. To create the illusion of a **scrolling banner**, you do not “rotate pixels” by hand: you **display the same text** several times per second, but each time you change its **horizontal position** (often called **`X`** in mBlock).
-
-By the end of this activity, you will have a **reusable pattern** to show any message, several times, in other projects.
+The classic **mBot** **mCore** LED matrix is **5×8** pixels (one character at a time in mBlock’s “show” blocks). Scrolling works by redrawing the same string with **`X`** moving left each loop — typically start **`X = 15`** (off-screen right) and **`wait 0.1 s`** per step. Inner loop length ≈ **`text_length × 5 + 15`** keeps one full pass visible before the outer loop repeats.
 
 ---
 
@@ -449,30 +447,6 @@ You can now reuse this “scroll engine” in your projects (show a score, an in
 - Vary the **speed** (`wait 0.05` vs `0.2`) and observe **readability**.
 - Discuss in class: **how many columns** per character if you measure on a screenshot? (link with **pixel** and **typography**).
 
-<h2 id="conclusion">Conclusion</h2>
-<aside class="article-callout" role="note">
-<p><strong>In short</strong></p>
-<p>Scrolling ties <strong>variables, loops and nesting</strong> — reuse the pattern for scores and instructions in class.</p>
-</aside>
-
-## FAQ scrolling text
-
-### Starting X?
-
-Typically 15 — adjust for message length.
-
-### Steps per pass?
-
-length×5+15 as a rule of thumb.
-
-### Accents?
-
-Test without accents first.
-
-### Upload error with text?
-
-Fix the string type in the Arduino C tab.
-
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
 <h2 id="gt-readalso-boost" class="visually-hidden">Read also</h2>
 <div class="ac-grid">
@@ -481,4 +455,3 @@ Fix the string type in the Arduino C tab.
 <a href="/en/arduino-c-types-variables/"><img src="/images/blog-thumbnails/python-listes-et-boucles-for.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Types and variables</h3></a>
 </div>
 </section>
-<aside class="rx-follow"><h3>Stay on topic</h3><p>LED matrix and mBot tutorials.</p></aside>

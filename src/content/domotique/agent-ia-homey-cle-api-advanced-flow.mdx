@@ -2,7 +2,7 @@
 title: "Un agent IA crée mes Advanced Flows Homey avec une clé API"
 description: "Retour d'expérience : une clé API Homey Pro confiée à un agent IA Grok, qui crée un Advanced Flow sur simple demande et pilote la maison à la voix ou par écrit."
 pubDate: 2026-11-25T00:00:00Z
-updatedDate: 2026-11-30T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "debuter"
 heroImage: "/images/domotique/homey-agent-ia/conversation-agent-ia-homey.webp"
 priority: 2
@@ -24,19 +24,21 @@ export const Shot = ({src, alt, caption, w, h, max}) => (
   </figure>
 );
 
+
+> **Réponse directe (décembre 2026)** — Une **clé API Homey Pro** avec droits minimaux permet à un **agent IA** de lire les cartes Flow et de **créer un Advanced Flow** sur simple demande — à condition de **relire** chaque automatisation dans l’app. Hub **Home Assistant**, **Homey** ou **Jeedom** selon protocole. Budget ~120–450 €. **Verdict** : tableau ci-dessous.
+
 *Testé à la maison le 25 novembre 2026.*
 
 <section id="cat-answer" class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="gt-answer-title">La réponse en 30 secondes</h2>
-<p>Une <strong>clé API Homey Pro</strong> avec droits minimaux permet à un <strong>agent IA</strong> de lire les cartes Flow et de <strong>créer un Advanced Flow</strong> sur simple demande — à condition de <strong>relire</strong> chaque automatisation dans l’app.</p>
+<p>Une <strong>clé API Homey Pro</strong> avec droits minimaux permet à un <strong>agent IA</strong> de lire les cartes Flow et de <strong>créer un Advanced Flow</strong> sur simple demande — à condition de <strong>relire</strong> chaque automatisation dans l’app. Hub <strong>Home Assistant</strong>, <strong>Homey</strong> ou <strong>Jeedom</strong> selon protocole. Budget ~120–450 €. <strong>Verdict</strong> : tableau ci-dessous.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/domotique/homey-agent-ia/conversation-agent-ia-homey.webp" alt="Conversation avec l'agent IA Homey pour créer un Advanced Flow" width="647" height="385" loading="eager" decoding="async" /></figure>
 </section>
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Trois règles avant de confier une clé</h2>
-<p class="gt-section-intro">Ces réflexes limitent les erreurs quand l’agent agit sur votre maison.</p>
 <div class="gt-points__grid">
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Moindre privilège</h3><p class="gt-point__text">Une clé dédiée, uniquement lire/contrôler les appareils et créer des Flows si besoin.</p></div>
 <div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Relecture</h3><p class="gt-point__text">Ouvrez l’onglet Flow après chaque création : bon appareil, bonne heure, flow activé.</p></div>
@@ -72,12 +74,6 @@ D'après la documentation d'Athom, les clés API se créent sur les Homey Pro r�
 4. Copiez la clé tout de suite et rangez-la dans un endroit sûr (un gestionnaire de mots de passe) : Homey ne la réaffichera pas.
 
 <Shot src="/images/domotique/homey-agent-ia/parametres-homey-cles-api.webp" alt="Menu Paramètres de l'application Homey avec l'entrée Clés d'API, les intégrations Claude et ChatGPT, et les apps Aqara, HomeyScript, NodOn, Tapo et Tuya" caption="Paramètres de ma Homey : l'entrée « Clés d'API », les intégrations et les apps installées." w={364} h={880} max="320px" />
-
-Trois règles que je m'impose :
-
-- **Moindre privilège** : une clé par usage, avec le minimum de droits. Si l'agent n'a besoin que de lire, il n'a pas besoin de supprimer.
-- **Révocation** : si un doute existe (fuite, outil abandonné), je supprime la clé dans les paramètres, et l'accès s'arrête.
-- **Ne jamais la publier** : pas de clé dans une capture d'écran, un forum, un dépôt GitHub ou un message partagé. Une clé API, c'est comme une clé de la maison.
 
 ## Ce que l'agent a fait
 
@@ -163,7 +159,7 @@ Pour un usage comme le mien, une prise extérieure Zigbee étanche suffit. Celle
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Notre conclusion</h2>
-<div class="rx"><article class="cmp-c v"><div class="brand"><b>Homey Pro</b> · clé API + agent IA</div><div><span class="pname">Advanced Flows sur demande</span></div><div class="cmp-body"><div class="feat"><p><strong>Utile pour des horaires simples</strong> (prises, lumières) si vous relisez chaque flow et gardez une clé révocable à permissions minimales.</p></div></div></article></div>
+<div class="rx"><article class="cmp-c v"><div class="brand"><b>Homey Pro</b> · clé API + agent IA</div><div><span class="pname">Advanced Flows sur demande</span></div><div class="cmp-body"><div class="feat"><p>Les droits de <strong>création de Flow</strong> ne passent pas par OAuth : seule une <strong>clé API créée sur la box</strong> les autorise. Limitez-les, demandez « ne modifie aucun autre flow » dans le prompt, et relisez l’onglet Flow après chaque création.</p></div></div></article></div>
 </section>
 
 <section class="gt-faq" aria-labelledby="gt-faq-title">
@@ -187,8 +183,6 @@ Pour un usage comme le mien, une prise extérieure Zigbee étanche suffit. Celle
 </details>
 </div>
 </section>
-
-<aside class="rx-follow" data-pagefind-ignore="all"><h3>Restez sur le sujet</h3><p>Domotique, robotique éducative et tutoriels Python sur Robot Éducatif.</p></aside>
 
 ## Sources
 

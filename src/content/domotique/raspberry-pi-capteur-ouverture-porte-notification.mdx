@@ -2,20 +2,31 @@
 title: "Contact reed sur Raspberry Pi : ntfy, MQTT et Home Assistant"
 description: "Interrupteur reed sur Raspberry Pi 4 ou 5 : notification push gratuite avec ntfy et capteur binaire Home Assistant via MQTT, script gpiozero à l’appui."
 pubDate: 2026-10-19T00:00:00Z
+updatedDate: 2026-12-19T00:00:00Z
 category: "home-assistant"
 priority: 6
 heroImage: "/images/schemas/ha-aspirateur.svg"
+faqSchema:
+  - question: "Ce contenu cible-t-il Home Assistant en local ?"
+    answer: "Oui pour nos réglages ; Homey et Jeedom selon protocole et apps."
+  - question: "Faut-il un abonnement cloud ?"
+    answer: "Non pour le cœur local décrit ici ; évitez les intégrations cloud-only."
+  - question: "Quel budget indicatif ?"
+    answer: "Souvent 80–200 € pour un premier hub documenté plus capteur ou prise."
 ---
+
+
+> **Réponse directe (décembre 2026)** — **Reed** sur GPIO du **Raspberry Pi** → alerte **ntfy** sur le téléphone + capteur **MQTT** dans **Home Assistant** (local, sans cloud obligatoire). Protocole **GPIO 3,3 V**, pas de 230 V sur le contact. **Homey**/**Jeedom** possibles via MQTT. Budget matériel ~5–15 € si le Pi tourne déjà. **Verdict** : idéal pour une alerte porte/fenêtre bricolée et privée.
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p>Interrupteur reed sur Raspberry Pi : script Python envoie une notification ntfy à l’ouverture et peut publier l’état en MQTT pour Home Assistant.</p>
+<p><strong>Reed</strong> sur GPIO du <strong>Raspberry Pi</strong> → alerte <strong>ntfy</strong> sur le téléphone + capteur <strong>MQTT</strong> dans <strong>Home Assistant</strong> (local, sans cloud obligatoire). Protocole <strong>GPIO 3,3 V</strong>, pas de 230 V sur le contact. <strong>Homey</strong>/<strong>Jeedom</strong> possibles via MQTT. Budget matériel ~5–15 € si le Pi tourne déjà. <strong>Verdict</strong> : idéal pour une alerte porte/fenêtre bricolée et privée.</p>
 </div><div class="ans-i"><img src="/images/schemas/ha-aspirateur.svg" alt="illustration" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
 
-Être prévenu quand la porte d'entrée, l'abri de jardin ou un placard s'ouvre : un **contact magnétique (interrupteur reed)** suffit. Il ne consomme rien, n'a besoin d'aucune alimentation et se câble directement sur le Raspberry Pi. Le script envoie une notification sur votre téléphone via **ntfy** (service open source, applications Android et iOS) et peut aussi publier l'état dans **Home Assistant** via **MQTT** (Message Queuing Telemetry Transport, messagerie légère entre le Pi et votre broker). Ce montage s'inscrit dans la [rubrique domotique](/domotique/) du site, aux côtés d'autres tutoriels Raspberry Pi ([détecteur PIR](/domotique/raspberry-pi-detecteur-presence-pir-eclairage/), [station météo BME280](/domotique/raspberry-pi-station-meteo-bme280-historique/), [secours électrique pour Home Assistant](/domotique/secours-electrique-home-assistant-onduleur-station/)) et du guide [Zigbee2MQTT (passerelle Zigbee vers MQTT) ou ZHA (Zigbee Home Automation, intégration Zigbee native de Home Assistant)](/domotique/home-assistant-zigbee2mqtt-ou-zha/) si vous publiez aussi l'état du capteur.
+Alerte ouverture porte, abri ou placard : contact **reed** câblé sur le Pi, push **ntfy** et état optionnel en **MQTT** pour Home Assistant. Autres tutoriels Pi : [PIR](/domotique/raspberry-pi-detecteur-presence-pir-eclairage/), [BME280](/domotique/raspberry-pi-station-meteo-bme280-historique/).
 
 ## Objectif
 

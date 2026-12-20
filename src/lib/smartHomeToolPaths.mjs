@@ -3,9 +3,12 @@ export const SMART_HOME_TOOL_PATHS = {
 	troubleshooting: {
 		fr: '/domotique/codes-erreurs-depannage-zigbee-home-assistant-shelly/',
 		en: '/en/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/',
+		uk: '/uk/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/',
+		ca: '/ca/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/',
 		de: '/de/smart-home/fehlercodes-stoerungen-zigbee-home-assistant-shelly/',
 		it: '/it/domotica/codici-errore-risoluzione-zigbee-home-assistant-shelly/',
 		es: '/es/domotica/codigos-error-solucion-zigbee-home-assistant-shelly/',
+		nl: '/nl/smart-home/foutcodes-zigbee-home-assistant-shelly/',
 	},
 	spareParts: {
 		fr: '/domotique/pieces-detachees-capteurs-compatibles-moins-cher/',
@@ -40,6 +43,16 @@ export const SMART_HOME_TOOL_PATHS = {
 		it: '/it/domotica/matrice-protocolli-hub-costo-installazione/',
 		es: '/es/domotica/matriz-protocolos-hubs-costo-instalacion/',
 		nl: '/nl/smart-home/protocollen-hubs-matrix-installatiekosten/',
+	},
+	esp32BomGenerator: {
+		fr: '/domotique/generateur-projet-esp32-bom/',
+		en: '/en/smart-home/esp32-project-bom-generator/',
+		uk: '/uk/smart-home/esp32-project-bom-generator/',
+		ca: '/ca/smart-home/esp32-project-bom-generator/',
+		de: '/de/smart-home/esp32-projekt-stueckliste-generator/',
+		it: '/it/domotica/generatore-progetto-esp32-bom/',
+		es: '/es/domotica/generador-proyecto-esp32-bom/',
+		nl: '/nl/domotica/esp32-project-bom-generator/',
 	},
 };
 

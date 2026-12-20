@@ -52,11 +52,11 @@ faqSchema:
 </ul>
 </div>
 
-> **Trasparenza affiliati** — Alcuni link portano ad Amazon.it (partner). Acquisti idonei possono generare una commissione per il sito, senza costi extra per te. **Prezzi indicativi: ottobre 2026** — controlla sempre il prezzo in annuncio.
+> <strong>Trasparenza affiliati</strong> — Alcuni link portano ad Amazon.it (partner). Acquisti idonei possono generare una commissione per il sito, senza costi extra per te. <strong>Prezzi indicativi: ottobre 2026</strong> — controlla sempre il prezzo in annuncio.
 
-> **Risposta diretta (ottobre 2026)** — Scegli l’**mBot** (**89,99 €** su Amazon.it il 9 novembre 2026) per la prima robotica **Scratch** / **mBlock** (programmazione a blocchi): scheda **mCore**, pile **AA**, porte **RJ25** (connettore Makeblock a 4 pin del mBot classico). Scegli l’**mBot2** (**169,99 €** su Amazon.it il 9 novembre 2026) se punti a **Python**, schermo **CyberPi** (scheda con display a colori e **Wi‑Fi**), batteria **Li-ion** integrata (accumulatore al litio ricaricabile, come su uno smartphone) e sensori avanzati (giroscopio, microfono). Gli accessori **RJ25** del vecchio mBot **non** vanno **sul mBot2**: usa **mBuild** (bus magnetico modulare sulla CyberPi).
+> <strong>Risposta diretta (ottobre 2026)</strong> — Scegli l’<strong>mBot</strong> (<strong>89,99 €</strong> su Amazon.it il 9 novembre 2026) per la prima robotica <strong>Scratch</strong> / <strong>mBlock</strong> (programmazione a blocchi): scheda <strong>mCore</strong>, pile <strong>AA</strong>, porte <strong>RJ25</strong> (connettore Makeblock a 4 pin del mBot classico). Scegli l’<strong>mBot2</strong> (<strong>169,99 €</strong> su Amazon.it il 9 novembre 2026) se punti a <strong>Python</strong>, schermo <strong>CyberPi</strong> (scheda con display a colori e <strong>Wi‑Fi</strong>), batteria <strong>Li-ion</strong> integrata (accumulatore al litio ricaricabile, come su uno smartphone) e sensori avanzati (giroscopio, microfono). Gli accessori <strong>RJ25</strong> del vecchio mBot <strong>non</strong> vanno <strong>sul mBot2</strong>: usa <strong>mBuild</strong> (bus magnetico modulare sulla CyberPi).
 
-Stai scegliendo tra l’**mBot** « classico » e l’**mBot2** : due generazioni dell’ecosistema [Makeblock](/it/marchio-makeblock/). Il primo usa la scheda **mCore**; il secondo la **CyberPi**, più recente e potente. Questa pagina confronta **prezzi**, **funzioni**, **accessori** e **risoluzione problemi** — verifica sempre la scheda ufficiale (revisione kit, Bluetooth incluso o meno, ecc.).
+Stai scegliendo tra l’<strong>mBot</strong> « classico » e l’<strong>mBot2</strong> : due generazioni dell’ecosistema [Makeblock](/it/marchio-makeblock/). Il primo usa la scheda <strong>mCore</strong>; il secondo la <strong>CyberPi</strong>, più recente e potente. Questa pagina confronta <strong>prezzi</strong>, <strong>funzioni</strong>, <strong>accessori</strong> e <strong>risoluzione problemi</strong> — verifica sempre la scheda ufficiale (revisione kit, Bluetooth incluso o meno, ecc.).
 
 <figure class="article-figure">
   <img src="/images/models/makeblock-mbot-mcore.webp" alt="Makeblock mBot classico con scheda mCore — foto prodotto per confronto mBot vs mBot2" width="1200" height="800" loading="eager" decoding="async" />
@@ -70,30 +70,30 @@ Stai scegliendo tra l’**mBot** « classico » e l’**mBot2** : due generazion
 
 ## Prezzi indicativi (Italia, ottobre 2026)
 
-**Indicativamente ad ottobre 2026** su offerte comuni (Amazon.it e altri venditori):
+<strong>Indicativamente ad ottobre 2026</strong> su offerte comuni (Amazon.it e altri venditori):
 
 | Modello | Prezzo indicativo* |
 |--------|------------------|
-| **mBot** (kit base) | **89,99 €** il 9 novembre 2026 |
-| **mBot2** | **169,99 €** il 9 novembre 2026 |
+| <strong>mBot</strong> (kit base) | <strong>89,99 €</strong> il 9 novembre 2026 |
+| <strong>mBot2</strong> | <strong>169,99 €</strong> il 9 novembre 2026 |
 
-\*Importi **variabili** per promozioni, stock e IVA. Verifica il **prezzo al momento dell’acquisto**.
+\*Importi <strong>variabili</strong> per promozioni, stock e IVA. Verifica il <strong>prezzo al momento dell’acquisto</strong>.
 
-**Scarto di budget**: l’mBot2 costa spesso **quasi il doppio** dell’mBot in ingresso. La domanda è **cosa prioritizzi**: un primo robot accessibile o una piattaforma più ricca per **Python** e **Wi‑Fi**.
+<strong>Scarto di budget</strong>: l’mBot2 costa spesso <strong>quasi il doppio</strong> dell’mBot in ingresso. La domanda è <strong>cosa prioritizzi</strong>: un primo robot accessibile o una piattaforma più ricca per <strong>Python</strong> e <strong>Wi‑Fi</strong>.
 
 Vedi anche [miglior robot programmabile per bambini](/it/miglior-robot-programmabile-per-bambini/) e [recensione mBot: conviene comprarlo?](/it/mbot-recensione-vale-la-pena/).
 
 ## Cosa li avvicina
 
-- **Stesso software**: **mBlock** (vicino a Scratch), tutorial e community — [installare mBlock 5](/it/installare-mblock-5-windows/).
-- **Stessa idea pedagogica**: montare il telaio, collegare sensori, fare percorsi.
-- **Stesso ecosistema Makeblock**, ma accessori **non sempre compatibili** tra generazioni.
+- <strong>Stesso software</strong>: <strong>mBlock</strong> (vicino a Scratch), tutorial e community — [installare mBlock 5](/it/installare-mblock-5-windows/).
+- <strong>Stessa idea pedagogica</strong>: montare il telaio, collegare sensori, fare percorsi.
+- <strong>Stesso ecosistema Makeblock</strong>, ma accessori <strong>non sempre compatibili</strong> tra generazioni.
 
 ## Tabella comparativa
 
-**Arduino** è una famiglia di schede elettroniche molto usata a scuola; l’mBot classico monta un chip **ATmega328P** compatibile con quell’ecosistema. **ESP32** è un chip più recente e veloce, al centro della **CyberPi** dell’mBot2 (Wi‑Fi, più spazio per **Python**).
+<strong>Arduino</strong> è una famiglia di schede elettroniche molto usata a scuola; l’mBot classico monta un chip <strong>ATmega328P</strong> compatibile con quell’ecosistema. <strong>ESP32</strong> è un chip più recente e veloce, al centro della <strong>CyberPi</strong> dell’mBot2 (Wi‑Fi, più spazio per <strong>Python</strong>).
 
-I dettagli possono variare leggermente per **revisione** del kit.
+I dettagli possono variare leggermente per <strong>revisione</strong> del kit.
 
 <div class="tableau empile" id="table">
 <table>
@@ -108,7 +108,7 @@ I dettagli possono variare leggermente per **revisione** del kit.
 </table>
 </div>
 
-**In sintesi**: l’**mBot** copre **scoperta e prime sfide**; l’**mBot2** aggiunge **progetti ambiziosi** (precisione, schermo, suono) e **Scratch → Python**. Approfondimento: [CyberPi](/it/makeblock-cyberpi-panoramica/) e [mBot: il mio primo robot](/it/mbot-il-mio-primo-robot-educativo/).
+<strong>In sintesi</strong>: l’<strong>mBot</strong> copre <strong>scoperta e prime sfide</strong>; l’<strong>mBot2</strong> aggiunge <strong>progetti ambiziosi</strong> (precisione, schermo, suono) e <strong>Scratch → Python</strong>. Approfondimento: [CyberPi](/it/makeblock-cyberpi-panoramica/) e [mBot: il mio primo robot](/it/mbot-il-mio-primo-robot-educativo/).
 
 
 
@@ -175,13 +175,13 @@ I dettagli possono variare leggermente per **revisione** del kit.
 
 ### mBot classico
 
-- Porte **RJ25** ed estensioni storiche Makeblock.
+- Porte <strong>RJ25</strong> ed estensioni storiche Makeblock.
 - Prima dell’acquisto: [Accessori mBot: da dove iniziare](/it/accessori-mbot-da-dove-iniziare/).
-- **Errore frequente**: comprare un modulo senza verificare la **tua** revisione di mBot.
+- <strong>Errore frequente</strong>: comprare un modulo senza verificare la <strong>tua</strong> revisione di mBot.
 
 ### mBot2
 
-- **mBuild** sulla **CyberPi**. Accessori **RJ25** del vecchio mBot **non** si collegano direttamente — [supporto Makeblock](https://support.makeblock.com) prima dell’ordine.
+- <strong>mBuild</strong> sulla <strong>CyberPi</strong>. Accessori <strong>RJ25</strong> del vecchio mBot <strong>non</strong> si collegano direttamente — [supporto Makeblock](https://support.makeblock.com) prima dell’ordine.
 
 ### Compatibilità accessori (RJ25 vs mBuild)
 
@@ -191,27 +191,27 @@ I dettagli possono variare leggermente per **revisione** del kit.
 | Moduli mBuild magnetici | No | Sì |
 | Bracci, cingoli, pack explorer | Verificare scheda Makeblock (spesso linea mBot v1) | Kit mBot2 / mBuild dedicati |
 
-Per una **matrice completa** (interfaccia in francese, ID prodotto universali), apri anche la [matrice compatibilità Makeblock](/compatibilite-makeblock/) insieme alla documentazione ufficiale.
+Per una <strong>matrice completa</strong> (interfaccia in francese, ID prodotto universali), apri anche la [matrice compatibilità Makeblock](/compatibilite-makeblock/) insieme alla documentazione ufficiale.
 
 Altre letture: [mBot vs Codey Rocky](/en/mbot-vs-codey-rocky/) (articolo in inglese sul sito), [Thymio 3 vs mBot2](/it/thymio-3-recensione-prezzo-vs-mbot2/) o [miglior robot educativo 2026](/it/miglior-robot-educativo-2026/).
 
 ## Software e avvio
 
-Entrambi si pilotano con **mBlock** su computer. Sull’mBot2 puoi **concatenare** blocchi e **Python**. Dubbi sul software? [Quale mBlock](/it/software-mblock-quale-scegliere/). Blocchi robot: [Installare i blocchi mBot](/it/installare-blocchi-mbot/). Primo programma: [Primo programma mBot](/it/primo-programma-mbot/).
+Entrambi si pilotano con <strong>mBlock</strong> su computer. Sull’mBot2 puoi <strong>concatenare</strong> blocchi e <strong>Python</strong>. Dubbi sul software? [Quale mBlock](/it/software-mblock-quale-scegliere/). Blocchi robot: [Installare i blocchi mBot](/it/installare-blocchi-mbot/). Primo programma: [Primo programma mBot](/it/primo-programma-mbot/).
 
 ## Risoluzione problemi (Bluetooth, mBlock, modulo sbagliato)
 
 | Sintomo | Causa frequente | Cosa fare |
 |---------|-----------------|-----------|
-| mBlock non vede il robot | Dispositivo sbagliato (mBot vs mBot2), driver USB mancante | Scegli **mBot (mCore)** o **mBot2**; prima sessione in **USB**; [Scaricare mBlock 5](/it/scaricare-mblock-5-gratis/) |
+| mBlock non vede il robot | Dispositivo sbagliato (mBot vs mBot2), driver USB mancante | Scegli <strong>mBot (mCore)</strong> o <strong>mBot2</strong>; prima sessione in <strong>USB</strong>; [Scaricare mBlock 5](/it/scaricare-mblock-5-gratis/) |
 | Bluetooth instabile | Pile scariche (mBot AA), distanza, mBlock datato | Cambia pile; avvicina il PC; [Bluetooth mBlock](/it/mblock-bluetooth-problemi/) |
 | Blocchi diversi dai tutorial | Hai l’altra generazione | Rileggi questa pagina; [Installare blocchi mBot](/it/installare-blocchi-mbot/) |
 | Accessorio non si collega | RJ25 comprato per mBot2 (o viceversa) | Tabella sopra + [matrice accessori](/compatibilite-makeblock/) |
 
 ## Quale robot scegliere?
 
-- **mBot**: primo robot solido, community ampia, **budget** più stretto, laboratori linea/ostacolo/LED.
-- **mBot2**: più anni d’uso, progetti audio/luce, **precisione**, **Python** senza ricomprare subito.
+- <strong>mBot</strong>: primo robot solido, community ampia, <strong>budget</strong> più stretto, laboratori linea/ostacolo/LED.
+- <strong>mBot2</strong>: più anni d’uso, progetti audio/luce, <strong>precisione</strong>, <strong>Python</strong> senza ricomprare subito.
 
 Al college, quando contano il testo e Arduino, la [guida robot programmabile 12 anni](/it/robot-programmabile-12-anni/) mette mBot2, ELEGOO e Raspberry Pi 5 fianco a fianco.
 
@@ -233,15 +233,15 @@ Al college, quando contano il testo e Arduino, la [guida robot programmabile 12 
 
 ### Gli accessori RJ25 v1 vanno sul mBot2?
 
-No, salvo adattatori dedicati. L’mBot2 usa moduli **mBuild**. Consulta il riepilogo sopra o la [matrice accessori](/compatibilite-makeblock/).
+No, salvo adattatori dedicati. L’mBot2 usa moduli <strong>mBuild</strong>. Consulta il riepilogo sopra o la [matrice accessori](/compatibilite-makeblock/).
 
 ### Quale robot a 8 anni?
 
-Spesso l’**mBot**. L’**mBot2** se punti già a **Python** — [robot programmabile 10 anni](/it/robot-programmabile-10-anni/).
+Spesso l’<strong>mBot</strong>. L’<strong>mBot2</strong> se punti già a <strong>Python</strong> — [robot programmabile 10 anni](/it/robot-programmabile-10-anni/).
 
 ### L’mBot2 vale quasi il doppio?
 
-Se usi solo blocchi base, la differenza sembra piccola all’inizio. Conviene soprattutto per **Python**, **schermo**, **giroscopio**, **batteria** e **encoder**.
+Se usi solo blocchi base, la differenza sembra piccola all’inizio. Conviene soprattutto per <strong>Python</strong>, <strong>schermo</strong>, <strong>giroscopio</strong>, <strong>batteria</strong> e <strong>encoder</strong>.
 
 ### Altri marchi?
 
@@ -250,3 +250,5 @@ Se usi solo blocchi base, la differenza sembra piccola all’inizio. Conviene so
 ---
 
 *Emmanuel Sauvage — aggiornato il 31 ottobre 2026.*
+
+<p><strong>Consiglio pratico:</strong> Prima seduta: collegate in USB, caricate un esempio ufficiale Makeblock e solo dopo provate il Bluetooth.</p>

@@ -74,7 +74,7 @@ Chain the LED sequence with a distance threshold if the group moves fast: the li
 
 Once the method and ideas are clear, here is the most common kit for these workshops. Amazon prices change: check the listing on the day you buy.
 
-**Makeblock mBot** — ages about 8–12 · Scratch and Arduino · quick build for a workshop · LEDs and ultrasonic sensor suited to 1-hour challenges · [Amazon.com](https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20) — ages about 8–14 · Arduino C · an original two-legged robot for a different kind of workshop · [Amazon.com](https://www.amazon.com/dp/B07GVD6GQH?tag=roboteducatif-20) · [Amazon.com](https://www.amazon.com/dp/B07GVD6GQH?tag=roboteducatif-20)
+**Makeblock mBot** — ages about 8–12 · Scratch and Arduino · quick build for a workshop · LEDs and ultrasonic sensor suited to 1-hour challenges · [Amazon.com](/go/az-us-eada3cacef/) — ages about 8–14 · Arduino C · an original two-legged robot for a different kind of workshop · [Amazon.com](/go/az-us-f281ebc0fb/) · [Amazon.com](/go/az-us-f281ebc0fb/)
 
 ## 3. Next steps
 
@@ -88,11 +88,6 @@ Once the method and ideas are clear, here is the most common kit for these works
 - Forgetting the **final demo**: that is what anchors the learning.
 - Spending 40 minutes on a USB cable or Bluetooth: test the connection **before** the session ([mBlock Bluetooth troubleshooting](/en/mblock-bluetooth-troubleshooting/) if needed).
 
-## Amazon links (affiliate)
-
-- [Makeblock mBot — Amazon.com](https://www.amazon.com/dp/B07XR98YYQ?tag=roboteducatif-20).
-
-*Author: Emmanuel Sauvage · updated 31 October 2026.*
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Pick a single challenge, announce the success rule, and end with a demo — see also <a href="/en/10-free-mbot-classroom-projects/">10 classroom PDF projects</a>.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">First session?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>LED traffic light — no sensor tuning.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Split the hour?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>5 + 30 + 15 + 10 minutes.</p></div></details><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Extra sensor?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Kit LEDs, ultrasonic and line follower are enough.</p></div></details></div></section>

@@ -2,7 +2,8 @@
 layout: ../../layouts/EnPost.astro
 title: "Python functions: def, return, and parameters"
 description: "Define Python functions with def, return, parameters, and local scope. Twenty corrected exercises so you can write your first useful subprograms."
-updated: "29 March 2026"
+updated: "19 December 2026"
+schemaUpdated: "2026-12-19"
 faqSchema:
   - question: "What does return do in a Python function?"
     answer: "return sends a value back to the caller. If you do not write a return, Python gives back None, which means there is no useful result."
@@ -28,10 +29,20 @@ heroImage: "/images/illustrations/python-fonctions.webp"
 </ul>
 </section>
 
+<section class="gt-points" aria-labelledby="gt-points-title">
+<h2 id="gt-points-title" class="gt-h2">Function habits</h2>
+<ul>
+<li><strong>Return vs print:</strong> use <code>return</code> when the caller needs a value; <code>print</code> only for user output.</li>
+<li><strong>Defaults last:</strong> parameters with <code>=</code> must follow parameters without.</li>
+<li><strong>Locals:</strong> names assigned inside <code>def</code> stay local—pass data in, return results out.</li>
+<li><strong>Smoke test:</strong> after each exercise, call the function from <code>print(...)</code> with one known input.</li>
+<li><strong>Next:</strong> <a href="/en/python-lists-and-strings/">lists and strings</a> feed real data into functions.</li>
+</ul>
+</section>
 
 Some links on this page are affiliate links. The button opens Amazon so you can check today's price.
 
-A **function** groups statements under a **name**. You **call** it when you need it, with **arguments** if necessary. That is how you stop **copying and pasting** the same code, and how you test small pieces on their own.
+A **function** groups code under one name: you **call** it with **arguments** and use **return** when the result matters for the rest of the program.
 
 ## 1. A minimal definition with `return`
 
@@ -346,7 +357,7 @@ Each exercise uses the **functions** from this lesson (`def`, `return`, paramete
 
 Check today's price on Amazon
 
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Once <code>def</code>, <code>return</code>, and default parameters feel natural, continue with <a href="/en/python-lists-and-strings/">lists and strings</a> so your functions can work on real data.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Our conclusion</h2><p>Complete at least five exercises per difficulty band, then pass a <strong>list</strong> into your next function—if <code>return</code> and default parameters are solid, lesson 7 is mostly new data shapes, not new syntax.</p></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Frequently asked questions</h2><div class="gt-faq__list">
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">What does return do in a Python function?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>return sends a value back to the caller. If you do not write a return, Python gives back None, which means there is no useful result.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Where can a variable created inside a function be used?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>A name created inside a function is local, so you mainly see it inside that function. Pass arguments in and return a result rather than using global at the start.</p></div></details>

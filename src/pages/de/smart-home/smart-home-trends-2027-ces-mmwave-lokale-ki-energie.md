@@ -35,16 +35,15 @@ faqSchema:
 <div class="cmp-foot"><span class="price"><b>~20–45 €</b></span><span class="when">Stand 19. Dezember 2026</span><a class="cta v" href="/go/az-de-cb0f773ca9/" rel="sponsored nofollow noopener" target="_blank">Amazon.de</a></div>
 </article></div></div>
 
-<section class="gt-faq"><h2 id="gt-faq-title">FAQ</h2>
-<details class="gt-fold gt-fold--faq"><summary>mmWave vs PIR?</summary><p>mmWave erkennt feine Präsenz; PIR günstiger.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Abos?</summary><p>Lokales HA + SD/NAS vermeidet Kamera-Cloud.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Hub-Wahl?</summary><p><a href="/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/">Matrix</a>.</p></details>
-</section>
-
-<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Fazit</h2><p>mmWave und lokale KI lohnen sich mit stabilem HA-Setup — Preise täglich auf Amazon prüfen.</p></section>
-
 *Auch auf [Französisch](/domotique/tendances-domotique-2027-ces-mmwave-ia-locale-energie-sans-abonnement/).*
 
 **CES 2027**: **mmWave** (z. B. **Aqara FP300**), **lokale KI**, **Energie** ohne Abo — passend zu [lokalem Smart Home](/domotique/debuter-en-domotique-guide-complet/) und [100 Projekten](/domotique/configurateur-projet-domotique/).
 
 [HA 2026.10](/de/smart-home/home-assistant-2026-10-matter-reolink-tuya-batterien/) · [Vergleich 2027](/de/smart-home/smart-home-2027-home-assistant-homey-jeedom-alexa/)
+
+<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Häufige Fragen</h2>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">mmWave oder PIR?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>mmWave für feine Präsenz (z. B. Schreibtisch); PIR günstiger für Licht beim Betreten.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Ohne Cloud-Abo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Lokales HA, Zigbee/Matter und SD- oder NAS-Aufzeichnung statt Kamera-SaaS.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Hub-Vergleich?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><a href="/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/">Kompatibilitätsmatrix</a>.</p></div></details>
+</section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Unser Fazit</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p><strong>mmWave</strong> und lokale KI zahlen sich aus, wenn HA und Zigbee/Thread schon stabil laufen — Hype-Geräte erst nach Matrix-Check und Tagespreis auf Amazon.de.</p></div></article></div></section>
