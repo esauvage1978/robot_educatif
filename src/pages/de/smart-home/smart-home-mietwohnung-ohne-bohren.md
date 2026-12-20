@@ -13,6 +13,7 @@ faqSchema:
     answer: "In der Regel nicht, solange die feste Installation unberührt bleibt — bei Unsicherheit schriftlich fragen."
   - question: "Zigbee oder WLAN in der Mietwohnung ?"
     answer: "WLAN-Steckdosen am schnellsten; Zigbee mit Home Assistant spart Strom bei Sensoren und bleibt lokal."
+---
 
 Einige Links sind Partnerlinks (`/go/`).
 

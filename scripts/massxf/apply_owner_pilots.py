@@ -2,12 +2,18 @@
 """Remplace les pages pilotes validées par le HTML owner exact (hors massxf)."""
 import os
 import shutil
+import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(HERE))
 CAT = os.path.join(REPO, "src", "catalog-owner")
 DIST = sys.argv[1] if len(sys.argv) > 1 else os.path.join(REPO, "dist")
+
+subprocess.run(
+    [sys.executable, os.path.join(HERE, "sanitize_owner_pilots.py")],
+    check=True,
+)
 
 PILOTS = [
     ("full6-index.html", "robot-enfant-4-ans"),
