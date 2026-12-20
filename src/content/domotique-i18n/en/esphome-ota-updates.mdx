@@ -8,7 +8,25 @@ products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 7
 lang: "en"
 frSlug: "mises-a-jour-ota-esphome"
+faqSchema:
+  - question: "Is this aimed at local Home Assistant?"
+    answer: "Yes for our steps; Homey and Jeedom depend on protocol and apps."
+  - question: "Do I need a cloud subscription?"
+    answer: "Not for the local core described here."
+  - question: "Typical budget?"
+    answer: "Often €80–200 for a documented hub plus sensor or plug."
 ---
+
+
+> **Direct answer (December 2026)** — **ESPHome OTA** updates ESP32 firmware over **Wi-Fi** after the first USB flash: add an `ota:` block, use Install → Wirelessly, set a password and safe-mode fallback. Native **Home Assistant**; **Homey**/**Jeedom** limited. Budget ~€0 beyond hardware. **Verdict**: always keep one USB recovery path.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans rxm-noimg"><div class="ans-t">
+<h2 id="cat-answer-title">Direct answer</h2>
+<p><strong>ESPHome OTA</strong> updates ESP32 firmware over <strong>Wi-Fi</strong> after the first USB flash: add an <code>ota:</code> block, use Install → Wirelessly, set a password and safe-mode fallback. Native <strong>Home Assistant</strong>; <strong>Homey</strong>/<strong>Jeedom</strong> limited. Budget ~€0 beyond hardware. <strong>Verdict</strong>: always keep one USB recovery path.</p>
+</div></div></div>
+</section>
+
 
 **OTA** (Over-The-Air) re-flashes ESPHome firmware over **Wi‑Fi** after the initial USB install — essential for ceiling sensors, garage modules or garden valves. You edit YAML, click **Install → Wirelessly**; the `ota:` password blocks stray uploads on the LAN (never port-forward **3232**).
 

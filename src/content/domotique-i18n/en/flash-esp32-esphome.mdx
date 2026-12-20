@@ -8,7 +8,25 @@ products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 7
 lang: "en"
 frSlug: "flasher-code-esp32-esphome"
+faqSchema:
+  - question: "Is this aimed at local Home Assistant?"
+    answer: "Yes for our steps; Homey and Jeedom depend on protocol and apps."
+  - question: "Do I need a cloud subscription?"
+    answer: "Not for the local core described here."
+  - question: "Typical budget?"
+    answer: "Often €80–200 for a documented hub plus sensor or plug."
 ---
+
+
+> **Direct answer (December 2026)** — First **USB flash** of an ESP32-C6 with **ESPHome Web** (Chrome/Edge), Factory `.bin`, UART cable and BOOT if needed, then adopt in **Home Assistant**. **Wi-Fi** + **ESPHome** protocol; ESP32 hardware. **Homey**/**Jeedom** via bridges. Budget ~€20–50. **Verdict**: factory image before OTA.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans rxm-noimg"><div class="ans-t">
+<h2 id="cat-answer-title">Direct answer</h2>
+<p>First <strong>USB flash</strong> of an ESP32-C6 with <strong>ESPHome Web</strong> (Chrome/Edge), Factory <code>.bin</code>, UART cable and BOOT if needed, then adopt in <strong>Home Assistant</strong>. <strong>Wi-Fi</strong> + <strong>ESPHome</strong> protocol; ESP32 hardware. <strong>Homey</strong>/<strong>Jeedom</strong> via bridges. Budget ~€20–50. <strong>Verdict</strong>: factory image before OTA.</p>
+</div></div></div>
+</section>
+
 
 **First flash** writes ESPHome firmware over **USB** (UART port, data-capable cable). The board has no Wi‑Fi/API until your **YAML** (2.4 GHz `wifi:`, `api:`, `ota:`) is compiled and installed. Later updates use [OTA](/en/smart-home/esphome-ota-updates/) on the LAN.
 

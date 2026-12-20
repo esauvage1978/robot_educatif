@@ -16,12 +16,15 @@ faqSchema:
     answer: "Activez INPUT_PULLUP sur la broche du bouton, avec antirebond delayed_on/off ; ajoutez un pull-up externe 10 kΩ si le câble est long."
 ---
 
+
+> **Réponse directe (décembre 2026)** — ESP32-C6 en **3,3 V** seulement : GPIO libres pour bouton/LED, évitez les broches de boot. Pull-up interne dans ESPHome, résistance ~330 Ω sur la LED, masse commune, test une brique à la fois. Protocole **Wi-Fi** + **ESPHome** ; matériel ESP32 et capteurs. **Home Assistant** natif ; **Homey**/**Jeedom** en pont. Budget ~20–60 €. **Verdict** : DIY local.
+
 Règles de câblage pour [projets ESP32](/domotique/projets-esp32-domotique/) : **3,3 V uniquement**, broches de boot à éviter sur le **DevKitC-1**, pull-up et test ESPHome bouton/LED. **Durée ~30 min**, niveau débutant.
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p>ESP32-C6 en <strong>3,3 V</strong> seulement : GPIO libres pour bouton/LED, évitez les broches de boot. Pull-up interne dans ESPHome, résistance ~330 Ω sur la LED, masse commune, test une brique à la fois.</p>
+<p>ESP32-C6 en <strong>3,3 V</strong> seulement : GPIO libres pour bouton/LED, évitez les broches de boot. Pull-up interne dans ESPHome, résistance ~330 Ω sur la LED, masse commune, test une brique à la fois. Protocole <strong>Wi-Fi</strong> + <strong>ESPHome</strong> ; matériel ESP32 et capteurs. <strong>Home Assistant</strong> natif ; <strong>Homey</strong>/<strong>Jeedom</strong> en pont. Budget ~20–60 €. <strong>Verdict</strong> : DIY local.</p>
 </div><div class="ans-i"><img src="/images/domotique/esp32/esp32-c6-devkitc.webp" alt="ESP32-C6 DevKitC" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 

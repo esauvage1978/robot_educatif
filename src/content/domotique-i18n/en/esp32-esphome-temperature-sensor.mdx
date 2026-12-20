@@ -8,7 +8,25 @@ products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 8
 lang: "en"
 frSlug: "esp32-esphome-capteur-temperature"
+faqSchema:
+  - question: "Is this aimed at local Home Assistant?"
+    answer: "Yes for our steps; Homey and Jeedom depend on protocol and apps."
+  - question: "Do I need a cloud subscription?"
+    answer: "Not for the local core described here."
+  - question: "Typical budget?"
+    answer: "Often €80–200 for a documented hub plus sensor or plug."
 ---
+
+
+> **Direct answer (December 2026)** — Wire the sensor at **3.3 V** on safe GPIO, flash **ESPHome**, adopt in **Home Assistant**, then test a threshold automation. **Wi-Fi** protocol; ESP32 + BME280/DHT hardware. **Homey**/**Jeedom** via limited bridges. Budget ~€20–60. **Verdict**: best local DIY sensor.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans rxm-noimg"><div class="ans-t">
+<h2 id="cat-answer-title">Direct answer</h2>
+<p>Wire the sensor at <strong>3.3 V</strong> on safe GPIO, flash <strong>ESPHome</strong>, adopt in <strong>Home Assistant</strong>, then test a threshold automation. <strong>Wi-Fi</strong> protocol; ESP32 + BME280/DHT hardware. <strong>Homey</strong>/<strong>Jeedom</strong> via limited bridges. Budget ~€20–60. <strong>Verdict</strong>: best local DIY sensor.</p>
+</div></div></div>
+</section>
+
 
 import ProductBox from '../../../components/ProductBox.astro';
 

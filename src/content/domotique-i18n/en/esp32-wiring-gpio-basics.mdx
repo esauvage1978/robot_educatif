@@ -8,7 +8,25 @@ products: ["esp32-c6-devkitc", "xiao-esp32c6"]
 priority: 7
 lang: "en"
 frSlug: "bases-cablage-esp32-gpio"
+faqSchema:
+  - question: "Is this aimed at local Home Assistant?"
+    answer: "Yes for our steps; Homey and Jeedom depend on protocol and apps."
+  - question: "Do I need a cloud subscription?"
+    answer: "Not for the local core described here."
+  - question: "Typical budget?"
+    answer: "Often €80–200 for a documented hub plus sensor or plug."
 ---
+
+
+> **Direct answer (December 2026)** — ESP32-C6 is **3.3 V** only: use free GPIO for buttons/LEDs, avoid boot strapping pins. Internal pull-up in ESPHome, ~330 Ω on LEDs, common ground, test one block at a time. **Wi-Fi** + **ESPHome**; native **Home Assistant**. Budget ~€15–40. **Verdict**: safe wiring before any relay.
+
+<section id="cat-answer">
+<div class="rx"><div class="ans rx-ans rxm-noimg"><div class="ans-t">
+<h2 id="cat-answer-title">Direct answer</h2>
+<p>ESP32-C6 is <strong>3.3 V</strong> only: use free GPIO for buttons/LEDs, avoid boot strapping pins. Internal pull-up in ESPHome, ~330 Ω on LEDs, common ground, test one block at a time. <strong>Wi-Fi</strong> + <strong>ESPHome</strong>; native <strong>Home Assistant</strong>. Budget ~€15–40. <strong>Verdict</strong>: safe wiring before any relay.</p>
+</div></div></div>
+</section>
+
 
 Wiring rules for [ESP32 smart home projects](/en/smart-home/esp32-smart-home-project-ideas/) on the **ESP32-C6-DevKitC-1**: **3.3 V GPIO only**, boot straps to avoid, **INPUT_PULLUP** / debounce in **ESPHome YAML**, LED series resistor, common ground. **~30 min**, beginner level.
 

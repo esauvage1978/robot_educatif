@@ -7,16 +7,26 @@ category: "guides-achat"
 products: ["sonoff-snzb-02d"]
 priority: 7
 heroImage: "/images/products/sonoff-snzb-02d.webp"
+faqSchema:
+  - question: "Ce contenu cible-t-il Home Assistant en local ?"
+    answer: "Oui pour nos réglages ; Homey et Jeedom selon protocole et apps."
+  - question: "Faut-il un abonnement cloud ?"
+    answer: "Non pour le cœur local décrit ici ; évitez les intégrations cloud-only."
+  - question: "Quel budget indicatif ?"
+    answer: "Souvent 80–200 € pour un premier hub documenté plus capteur ou prise."
 ---
 
 import ProductBox from '../../components/ProductBox.astro';
+
+
+> **Réponse directe (décembre 2026)** — Capteur Zigbee température/humidité : notre repère est le SONOFF SNZB-02D (LCD, ~2 ans pile) ; Aqara T1 si pression ou e-ink ; Tuya TS0201 en budget sans écran. **Zigbee 3.0** + coordinateur USB sur HA (**ZHA**/**Zigbee2MQTT**) ou radio **Homey** ; plugins **Jeedom**. Budget dès ~50 €. **Verdict** : capteurs à pile en local.
 
 Comparatif **cinq capteurs température/humidité Zigbee 3.0** pour **ZHA ou Zigbee2MQTT** : précision annoncée, piles, écran LCD, et exemples d’automatisations chauffage dans Home Assistant.
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
 <h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p>Capteur Zigbee température/humidité : notre repère est le SONOFF SNZB-02D (LCD, ~2 ans pile) ; Aqara T1 si pression ou e-ink ; Tuya TS0201 en budget sans écran.</p>
+<p>Capteur Zigbee température/humidité : notre repère est le SONOFF SNZB-02D (LCD, ~2 ans pile) ; Aqara T1 si pression ou e-ink ; Tuya TS0201 en budget sans écran. <strong>Zigbee 3.0</strong> + coordinateur USB sur HA (<strong>ZHA</strong>/<strong>Zigbee2MQTT</strong>) ou radio <strong>Homey</strong> ; plugins <strong>Jeedom</strong>. Budget dès ~50 €. <strong>Verdict</strong> : capteurs à pile en local.</p>
 </div><div class="ans-i"><img src="/images/products/sonoff-snzb-02d.webp" alt="SONOFF SNZB-02D" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
 </section>
 
