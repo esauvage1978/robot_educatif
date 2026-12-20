@@ -5,7 +5,7 @@ import HeaderLink from './HeaderLink.astro';
 import NavGuides from './NavGuides.astro';
 import Drapeau from './Drapeau.astro';
 import { christmasGiftHref, christmasNavLabelFr } from '../lib/navSeason.mjs';
-import { findPair, OMIT_US_HREFLANG } from '../lib/i18n.mjs';
+import { findPair, frPathToFrCa, OMIT_US_HREFLANG } from '../lib/i18n.mjs';
 import { SMART_HOME_TOOL_PATHS } from '../lib/smartHomeToolPaths.mjs';
 import {
 	URL_CODES_ERREURS_DOMOTIQUE,
@@ -42,7 +42,9 @@ const itHref = pair && pair.it ? pair.it : '/it/';
 const esHref = pair && pair.es ? pair.es : '/es/';
 const isNl = _p === '/nl/' || _p.startsWith('/nl/');
 const nlHref = pair && pair.nl ? pair.nl : '/nl/';
-const isFr = !isAnglo && !isDe && !isIt && !isEs && !isNl;
+const isFrCa = _p === '/fr-ca' || _p.startsWith('/fr-ca/');
+const frCaHref = pair && pair.frCa ? pair.frCa : frPathToFrCa(frHref) || '/fr-ca/';
+const isFr = !isAnglo && !isDe && !isIt && !isEs && !isNl && !isFrCa;
 const homeHref = isNl
 	? '/nl/'
 	: isAnglo
@@ -249,6 +251,7 @@ type LangOption = {
 };
 const langOptions: LangOption[] = [
 	{ code: 'FR', href: frHref, hreflang: 'fr', lang: 'fr', label: 'Français', current: isFr },
+	{ code: 'FR-CA', href: frCaHref, hreflang: 'fr-CA', lang: 'fr-CA', label: 'Français (Canada)', current: isFrCa },
 	{ code: 'EN', href: enHref, hreflang: 'en', lang: 'en', label: 'English', current: isEn },
 	{ code: 'US', href: usHref, hreflang: 'en-us', lang: 'en-US', label: 'English (US)', current: isUs },
 	{ code: 'UK', href: ukHref, hreflang: 'en-gb', lang: 'en-GB', label: 'English (UK)', current: isUk },

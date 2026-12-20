@@ -8,6 +8,7 @@ import { join } from 'node:path';
 const dist = process.argv[2] || 'dist';
 
 const PREFIXES = [
+	{ prefix: 'fr-ca', market: 'fr-ca' },
 	{ prefix: 'uk', market: 'uk' },
 	{ prefix: 'ca', market: 'ca' },
 	{ prefix: 'en', market: 'en' },
