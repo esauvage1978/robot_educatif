@@ -114,8 +114,10 @@ function absolutizeSharedAssets(html) {
 			/(\bhref=["'])(?:\.\.\/)+sitemap/gi,
 			'$1/sitemap',
 		)
+		.replace(/\/fr-ca\/(favicon[^/"']*)/gi, '/$1')
+		.replace(/\/fr-ca\/(sitemap[^/"']*|rss\.xml)/gi, '/$1')
 		.replace(
-			/\/fr-ca\/(favicon|images|_astro|fonts|rxm|capture|downloads|pagefind|go|sitemap|cron|apercu)\b/gi,
+			/\/fr-ca\/(images|_astro|fonts|rxm|capture|downloads|pagefind|go|cron|apercu)\b/gi,
 			'/$1',
 		)
 		.replace(
