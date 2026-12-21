@@ -249,21 +249,30 @@ import PageColumns from '../components/PageColumns.astro';
 						btn.setAttribute('role', 'listitem');
 						btn.setAttribute('data-market', market);
 						btn.setAttribute('aria-pressed', activeLang === market ? 'true' : 'false');
+						btn.setAttribute(
+							'aria-label',
+							langBadgeLabel(market) +
+								', ' +
+								formatFrNumber(views) +
+								' vues, ' +
+								pct +
+								' %'
+						);
 						btn.innerHTML =
 							'<span class="stats-interne__market-badge">' +
 							escapeHtml(langBadgeLabel(market)) +
-							'</span>' +
+							'</span> ' +
 							'<span class="stats-interne__market-bar-wrap" aria-hidden="true">' +
 							'<span class="stats-interne__market-bar" style="width:' +
 							barWidthPct(views, maxMarket) +
 							'%"></span>' +
-							'</span>' +
+							'</span> ' +
 							'<span class="stats-interne__market-count">' +
 							formatFrNumber(views) +
-							'</span>' +
+							'</span> ' +
 							'<span class="stats-interne__market-pct">' +
 							pct +
-							'%</span>';
+							' %</span>';
 						btn.addEventListener('click', function (ev) {
 							var m = ev.currentTarget.getAttribute('data-market');
 							if (!langEl) return;
@@ -344,15 +353,15 @@ import PageColumns from '../components/PageColumns.astro';
 						'</div>' +
 						'</div>' +
 						'<div class="stats-interne__page-card-bottom">' +
-						'<span class="stats-interne__chip"><span class="stats-interne__chip-lbl">Total</span> ' +
+						'<span class="stats-interne__chip"><span class="stats-interne__chip-lbl">Total</span> <span class="stats-interne__chip-val">' +
 						formatFrNumber(r.views) +
-						'</span>' +
-						'<span class="stats-interne__chip"><span class="stats-interne__chip-lbl">7 j</span> ' +
+						'</span></span> ' +
+						'<span class="stats-interne__chip"><span class="stats-interne__chip-lbl">7 j</span> <span class="stats-interne__chip-val">' +
 						formatFrNumber(r.views_7d) +
-						'</span>' +
-						'<span class="stats-interne__chip"><span class="stats-interne__chip-lbl">30 j</span> ' +
+						'</span></span> ' +
+						'<span class="stats-interne__chip"><span class="stats-interne__chip-lbl">30 j</span> <span class="stats-interne__chip-val">' +
 						formatFrNumber(r.views_30d) +
-						'</span>' +
+						'</span></span> ' +
 						'<time class="stats-interne__last" datetime="' +
 						escapeHtml(r.updated_at || '') +
 						'">' +
@@ -487,8 +496,8 @@ import PageColumns from '../components/PageColumns.astro';
 				loadData();
 			})();
 		</script>
-<style>
-			.visually-hidden {
+<style is:global>
+			.stats-interne .visually-hidden {
 				position: absolute;
 				width: 1px;
 				height: 1px;
@@ -506,13 +515,13 @@ import PageColumns from '../components/PageColumns.astro';
 				padding: 1.25rem 0 2.5rem;
 			}
 
-			.stats-interne__article h1 {
+			.stats-interne .stats-interne__article h1 {
 				margin: 0 0 0.75rem;
 				font-size: clamp(1.35rem, 4vw, 1.85rem);
 				line-height: 1.2;
 			}
 
-			.stats-interne__section-title {
+			.stats-interne .stats-interne__section-title {
 				margin: 0 0 0.5rem;
 				font-size: 1rem;
 				font-weight: 700;
