@@ -9,6 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { stripHtmlBodyPageOverflow } from './strip-html-body-overflow.mjs';
+import { patchDistHtmlDir } from './fix-internal-links-nav-overflow.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, '..');
@@ -348,6 +349,12 @@ async function main() {
 	}
 
 	console.log(`[css-parity] ${patched} fichier(s) corrigé(s), ${skipped} ignoré(s), dist=${distDir}`);
+
+	const navFix = patchDistHtmlDir(distDir);
+	console.log(
+		`[css-parity] nav overflow fix: ${navFix.patched}/${navFix.files} HTML file(s) in ${distDir}`,
+	);
+
 	if (patched === 0) {
 		const probe = path.join(distDir, 'de/smart-home/bester-zigbee-stick-home-assistant/index.html');
 		if (fs.existsSync(probe)) {
