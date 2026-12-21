@@ -96,7 +96,7 @@ console.log("live-sync: prune category hubs 404 on live…");
 console.log("live-sync: pin rxm CSS (points-mobile-v1)…");
 for (const [rel, sha] of [
 	["rxm/rxm-v1.css", "6f76555144dffc375f2199d8820d3ab6b6650307e2252afd8c5bf0d70344b7be"],
-	["rxm/rxm-hd-v1.css", "1601ab0561f7967432f5630965c142adc8e4189c33f708e47084832039bfa7e0"],
+	["rxm/rxm-hd-v1.css", "d89a73c1e1c18c753645cb5783f495f404b6a1558003d01fb53939b88d55ed7b"],
 ]) {
 	const src = path.join(ref, path.basename(rel));
 	const got = sha256File(src);

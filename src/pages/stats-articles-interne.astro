@@ -28,32 +28,46 @@ import PageColumns from '../components/PageColumns.astro';
 					sitemap, porte <code>noindex</code> et n’est liée nulle part sur le site. Conservez l’URL confidentielle.
 				</p>
 <p aria-live="polite" class="stats-interne__status" id="stats-status">Chargement des données…</p>
-<div aria-label="Indicateurs agrégés" class="stats-interne__tiles">
-<div class="stats-interne__tile">
-<span class="stats-interne__tile-label">Total des vues</span>
-<p class="stats-interne__tile-value" id="stats-total-views">—</p>
+
+<section aria-label="Indicateurs agrégés" class="stats-interne__kpi">
+<div class="stats-interne__kpi-card">
+<span class="stats-interne__kpi-label">Total des vues</span>
+<p class="stats-interne__kpi-value" id="stats-total-views">—</p>
 </div>
-<div class="stats-interne__tile">
-<span class="stats-interne__tile-label">Vues (7 jours)</span>
-<p class="stats-interne__tile-value" id="stats-views-7d">—</p>
+<div class="stats-interne__kpi-card">
+<span class="stats-interne__kpi-label">7 derniers jours</span>
+<p class="stats-interne__kpi-value" id="stats-views-7d">—</p>
 </div>
-<div class="stats-interne__tile">
-<span class="stats-interne__tile-label">Vues (30 jours)</span>
-<p class="stats-interne__tile-value" id="stats-views-30d">—</p>
+<div class="stats-interne__kpi-card">
+<span class="stats-interne__kpi-label">30 derniers jours</span>
+<p class="stats-interne__kpi-value" id="stats-views-30d">—</p>
 </div>
-<div class="stats-interne__tile">
-<span class="stats-interne__tile-label">Pages vues</span>
-<p class="stats-interne__tile-value" id="stats-page-count">—</p>
+<div class="stats-interne__kpi-card">
+<span class="stats-interne__kpi-label">Pages actives</span>
+<p class="stats-interne__kpi-value" id="stats-page-count">—</p>
 </div>
-</div>
-<div class="stats-interne__filters">
-<label class="stats-interne__filter">
-<span class="stats-interne__filter-label">Rechercher un chemin</span>
-<input autocomplete="off" class="stats-interne__search" id="stats-path-search" placeholder="ex. /domotique/ ou /en/smart-home/" type="search" />
+</section>
+
+<section aria-label="Répartition par marché" class="stats-interne__markets">
+<h2 class="stats-interne__section-title">Vues par marché</h2>
+<p class="stats-interne__markets-hint">Cliquez sur une barre pour filtrer la liste des pages.</p>
+<div class="stats-interne__markets-list" id="stats-markets-list" role="list"></div>
+</section>
+
+<div class="stats-interne__controls">
+<label class="stats-interne__control stats-interne__control--grow">
+<span class="visually-hidden">Rechercher un chemin</span>
+<input
+					autocomplete="off"
+					class="stats-interne__search"
+					id="stats-path-search"
+					placeholder="Rechercher un chemin…"
+					type="search"
+				/>
 </label>
-<label class="stats-interne__filter">
-<span class="stats-interne__filter-label">Langue / marché</span>
-<select class="stats-interne__lang" id="stats-lang-filter">
+<label class="stats-interne__control">
+<span class="stats-interne__control-label">Langue</span>
+<select class="stats-interne__select" id="stats-lang-filter">
 <option value="">Toutes</option>
 <option value="fr">fr</option>
 <option value="fr-ca">fr-ca</option>
@@ -66,25 +80,40 @@ import PageColumns from '../components/PageColumns.astro';
 <option value="nl">nl</option>
 </select>
 </label>
+<label class="stats-interne__control">
+<span class="stats-interne__control-label">Trier</span>
+<select class="stats-interne__select" id="stats-sort">
+<option value="views-desc">Total (décroissant)</option>
+<option value="views_7d-desc">7 jours</option>
+<option value="views_30d-desc">30 jours</option>
+<option value="updated-desc">Dernière visite</option>
+</select>
+</label>
+<button class="stats-interne__refresh" id="stats-refresh" type="button">Actualiser</button>
 </div>
-<div class="stats-interne__table-wrap">
-<div class="tableau empile"><table class="stats-interne__table">
+
+<section aria-label="Liste des pages" class="stats-interne__pages">
+<h2 class="stats-interne__section-title">Pages</h2>
+<div class="stats-interne__pages-mobile" id="stats-pages-mobile"></div>
+<div class="stats-interne__pages-desktop">
+<table class="stats-interne__desk-table">
 <thead>
 <tr>
-<th scope="col">Chemin</th>
-<th class="stats-interne__col-num" scope="col">Total</th>
-<th class="stats-interne__col-num" scope="col">7 j</th>
-<th class="stats-interne__col-num" scope="col">30 j</th>
-<th class="stats-interne__col-nowrap" scope="col">Dernière visite</th>
+<th scope="col">Page</th>
+<th class="stats-interne__num" scope="col">Total</th>
+<th class="stats-interne__num" scope="col">7 j</th>
+<th class="stats-interne__num" scope="col">30 j</th>
+<th scope="col">Dernière visite</th>
 </tr>
 </thead>
 <tbody id="stats-pages-tbody">
 <tr>
-<td colspan="5"><span class="td-val">—</span></td>
+<td colspan="5" class="stats-interne__empty">—</td>
 </tr>
 </tbody>
-</table></div>
+</table>
 </div>
+</section>
 </article>
 </PageColumns>
 </main>
@@ -92,7 +121,9 @@ import PageColumns from '../components/PageColumns.astro';
 <script>
 			(function () {
 				var LANG_PREFIXES = ['fr-ca', 'en', 'uk', 'ca', 'de', 'es', 'it', 'nl'];
+				var MARKET_ORDER = ['fr', 'en', 'de', 'es', 'it', 'nl', 'uk', 'ca', 'fr-ca'];
 				var allPages = [];
+				var summaryTotalViews = 0;
 
 				function formatFrNumber(n) {
 					return new Intl.NumberFormat('fr-FR').format(Number(n) || 0);
@@ -105,84 +136,318 @@ import PageColumns from '../components/PageColumns.astro';
 					return 'fr';
 				}
 
-				function formatTs(iso) {
+				function langBadgeLabel(lang) {
+					if (lang === 'fr-ca') return 'FR-CA';
+					return (lang || 'fr').toUpperCase();
+				}
+
+				function formatTs(iso, compact) {
 					if (!iso) return '—';
 					try {
 						var d = new Date(iso);
 						if (isNaN(d.getTime())) return '—';
+						if (compact) {
+							var dd = String(d.getDate()).padStart(2, '0');
+							var mm = String(d.getMonth() + 1).padStart(2, '0');
+							var hh = String(d.getHours()).padStart(2, '0');
+							var min = String(d.getMinutes()).padStart(2, '0');
+							return dd + '/' + mm + ' ' + hh + ':' + min;
+						}
 						return d.toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' });
 					} catch (e) {
 						return '—';
 					}
 				}
 
-				function renderTable() {
-					var tbody = document.getElementById('stats-pages-tbody');
+				function sortRows(rows, sortKey) {
+					var copy = rows.slice();
+					copy.sort(function (a, b) {
+						if (sortKey === 'updated-desc') {
+							var ta = a.updated_at ? new Date(a.updated_at).getTime() : 0;
+							var tb = b.updated_at ? new Date(b.updated_at).getTime() : 0;
+							return tb - ta;
+						}
+						var field =
+							sortKey === 'views_7d-desc'
+								? 'views_7d'
+								: sortKey === 'views_30d-desc'
+									? 'views_30d'
+									: 'views';
+						return (Number(b[field]) || 0) - (Number(a[field]) || 0);
+					});
+					return copy;
+				}
+
+				function filteredRows() {
 					var searchEl = document.getElementById('stats-path-search');
 					var langEl = document.getElementById('stats-lang-filter');
-					if (!tbody) return;
-
+					var sortEl = document.getElementById('stats-sort');
 					var q = (searchEl && searchEl.value ? searchEl.value : '').trim().toLowerCase();
 					var lang = langEl ? langEl.value : '';
+					var sortKey = sortEl ? sortEl.value : 'views-desc';
 
 					var rows = allPages.filter(function (row) {
 						if (lang && pathLang(row.path) !== lang) return false;
 						if (q && row.path.toLowerCase().indexOf(q) < 0) return false;
 						return true;
 					});
+					return sortRows(rows, sortKey);
+				}
 
+				function maxViews(rows) {
+					var m = 0;
+					for (var i = 0; i < rows.length; i++) {
+						m = Math.max(m, Number(rows[i].views) || 0);
+					}
+					return m || 1;
+				}
+
+				function barWidthPct(value, max) {
+					var v = Number(value) || 0;
+					var m = max > 0 ? max : 1;
+					return Math.max(2, Math.round((v / m) * 100));
+				}
+
+				function renderMarkets() {
+					var listEl = document.getElementById('stats-markets-list');
+					var langEl = document.getElementById('stats-lang-filter');
+					if (!listEl) return;
+
+					var totals = {};
+					var i;
+					for (i = 0; i < MARKET_ORDER.length; i++) totals[MARKET_ORDER[i]] = 0;
+					for (i = 0; i < allPages.length; i++) {
+						var lg = pathLang(allPages[i].path);
+						totals[lg] = (totals[lg] || 0) + (Number(allPages[i].views) || 0);
+					}
+
+					var grand = summaryTotalViews > 0 ? summaryTotalViews : 0;
+					if (!grand) {
+						for (var k in totals) grand += totals[k];
+					}
+					if (!grand) grand = 1;
+
+					var maxMarket = 0;
+					for (i = 0; i < MARKET_ORDER.length; i++) {
+						maxMarket = Math.max(maxMarket, totals[MARKET_ORDER[i]] || 0);
+					}
+					if (!maxMarket) maxMarket = 1;
+
+					var activeLang = langEl ? langEl.value : '';
+					listEl.innerHTML = '';
+
+					for (i = 0; i < MARKET_ORDER.length; i++) {
+						var market = MARKET_ORDER[i];
+						var views = totals[market] || 0;
+						if (views === 0 && allPages.length > 20) continue;
+						var pct = ((views / grand) * 100).toFixed(views > 0 && pctTiny(views, grand) ? 1 : 0);
+						var btn = document.createElement('button');
+						btn.type = 'button';
+						btn.className =
+							'stats-interne__market-row' +
+							(activeLang === market ? ' stats-interne__market-row--active' : '');
+						btn.setAttribute('role', 'listitem');
+						btn.setAttribute('data-market', market);
+						btn.setAttribute('aria-pressed', activeLang === market ? 'true' : 'false');
+						btn.setAttribute(
+							'aria-label',
+							langBadgeLabel(market) +
+								', ' +
+								formatFrNumber(views) +
+								' vues, ' +
+								pct +
+								' %'
+						);
+						btn.innerHTML =
+							'<span class="stats-interne__market-badge">' +
+							escapeHtml(langBadgeLabel(market)) +
+							'</span> ' +
+							'<span class="stats-interne__market-bar-wrap" aria-hidden="true">' +
+							'<span class="stats-interne__market-bar" style="width:' +
+							barWidthPct(views, maxMarket) +
+							'%"></span>' +
+							'</span> ' +
+							'<span class="stats-interne__market-count">' +
+							formatFrNumber(views) +
+							'</span> ' +
+							'<span class="stats-interne__market-pct">' +
+							pct +
+							' %</span>';
+						btn.addEventListener('click', function (ev) {
+							var m = ev.currentTarget.getAttribute('data-market');
+							if (!langEl) return;
+							if (langEl.value === m) langEl.value = '';
+							else langEl.value = m;
+							renderAll();
+						});
+						listEl.appendChild(btn);
+					}
+				}
+
+				function pctTiny(views, grand) {
+					return views > 0 && views / grand < 0.1;
+				}
+
+				function escapeHtml(s) {
+					return String(s)
+						.replace(/&/g, '&amp;')
+						.replace(/</g, '&lt;')
+						.replace(/>/g, '&gt;')
+						.replace(/"/g, '&quot;');
+				}
+
+				function renderPageLists() {
+					var mobileEl = document.getElementById('stats-pages-mobile');
+					var tbody = document.getElementById('stats-pages-tbody');
+					var rows = filteredRows();
+					var top = maxViews(rows);
+
+					if (mobileEl) {
+						mobileEl.innerHTML = '';
+						if (!rows.length) {
+							mobileEl.innerHTML =
+								'<p class="stats-interne__empty">Aucune page ne correspond aux filtres.</p>';
+						} else {
+							for (var i = 0; i < rows.length; i++) {
+								mobileEl.appendChild(buildMobileCard(rows[i], top));
+							}
+						}
+					}
+
+					if (!tbody) return;
 					tbody.innerHTML = '';
 					if (!rows.length) {
 						var tr0 = document.createElement('tr');
-						tr0.innerHTML = '<td colspan="5">Aucune page ne correspond aux filtres.</td>';
+						tr0.innerHTML =
+							'<td colspan="5" class="stats-interne__empty">Aucune page ne correspond aux filtres.</td>';
 						tbody.appendChild(tr0);
 						return;
 					}
 
-					for (var i = 0; i < rows.length; i++) {
-						var r = rows[i];
-						var tr = document.createElement('tr');
-						var tdPath = document.createElement('td');
-						var a = document.createElement('a');
-						a.href = r.path;
-						a.textContent = r.path;
-						a.target = '_blank';
-						a.rel = 'noopener noreferrer';
-						tdPath.appendChild(a);
-
-						var tdT = document.createElement('td');
-						tdT.className = 'stats-interne__col-num';
-						tdT.textContent = formatFrNumber(r.views);
-
-						var td7 = document.createElement('td');
-						td7.className = 'stats-interne__col-num';
-						td7.textContent = formatFrNumber(r.views_7d);
-
-						var td30 = document.createElement('td');
-						td30.className = 'stats-interne__col-num';
-						td30.textContent = formatFrNumber(r.views_30d);
-
-						var tdU = document.createElement('td');
-						tdU.className = 'stats-interne__col-nowrap';
-						tdU.textContent = formatTs(r.updated_at);
-
-						tr.appendChild(tdPath);
-						tr.appendChild(tdT);
-						tr.appendChild(td7);
-						tr.appendChild(td30);
-						tr.appendChild(tdU);
-						tbody.appendChild(tr);
+					for (var j = 0; j < rows.length; j++) {
+						tbody.appendChild(buildDeskRow(rows[j], top));
 					}
 				}
 
-				async function run() {
+				function buildMobileCard(r, top) {
+					var lang = pathLang(r.path);
+					var card = document.createElement('article');
+					card.className = 'stats-interne__page-card';
+					var share = barWidthPct(r.views, top);
+					card.innerHTML =
+						'<div class="stats-interne__page-card-top">' +
+						'<span class="stats-interne__pill">' +
+						escapeHtml(langBadgeLabel(lang)) +
+						'</span>' +
+						'<div class="stats-interne__page-path-wrap">' +
+						'<a class="stats-interne__page-link" href="' +
+						escapeHtml(r.path) +
+						'" target="_blank" rel="noopener noreferrer">' +
+						escapeHtml(r.path) +
+						'</a>' +
+						'<span class="stats-interne__inline-bar" aria-hidden="true">' +
+						'<span class="stats-interne__inline-bar-fill" style="width:' +
+						share +
+						'%"></span>' +
+						'</span>' +
+						'</div>' +
+						'</div>' +
+						'<div class="stats-interne__page-card-bottom">' +
+						'<span class="stats-interne__chip"><span class="stats-interne__chip-lbl">Total</span> <span class="stats-interne__chip-val">' +
+						formatFrNumber(r.views) +
+						'</span></span> ' +
+						'<span class="stats-interne__chip"><span class="stats-interne__chip-lbl">7 j</span> <span class="stats-interne__chip-val">' +
+						formatFrNumber(r.views_7d) +
+						'</span></span> ' +
+						'<span class="stats-interne__chip"><span class="stats-interne__chip-lbl">30 j</span> <span class="stats-interne__chip-val">' +
+						formatFrNumber(r.views_30d) +
+						'</span></span> ' +
+						'<time class="stats-interne__last" datetime="' +
+						escapeHtml(r.updated_at || '') +
+						'">' +
+						formatTs(r.updated_at, true) +
+						'</time>' +
+						'</div>';
+					return card;
+				}
+
+				function buildDeskRow(r, top) {
+					var lang = pathLang(r.path);
+					var tr = document.createElement('tr');
+					var share = barWidthPct(r.views, top);
+
+					var tdPage = document.createElement('td');
+					tdPage.className = 'stats-interne__col-page';
+					tdPage.innerHTML =
+						'<div class="stats-interne__desk-page">' +
+						'<span class="stats-interne__pill">' +
+						escapeHtml(langBadgeLabel(lang)) +
+						'</span>' +
+						'<a class="stats-interne__page-link" href="' +
+						escapeHtml(r.path) +
+						'" target="_blank" rel="noopener noreferrer">' +
+						escapeHtml(r.path) +
+						'</a>' +
+						'</div>' +
+						'<span class="stats-interne__inline-bar stats-interne__inline-bar--desk" aria-hidden="true">' +
+						'<span class="stats-interne__inline-bar-fill" style="width:' +
+						share +
+						'%"></span>' +
+						'</span>';
+
+					var tdT = document.createElement('td');
+					tdT.className = 'stats-interne__num stats-interne__num--bold';
+					tdT.textContent = formatFrNumber(r.views);
+
+					var td7 = document.createElement('td');
+					td7.className = 'stats-interne__num';
+					td7.textContent = formatFrNumber(r.views_7d);
+
+					var td30 = document.createElement('td');
+					td30.className = 'stats-interne__num';
+					td30.textContent = formatFrNumber(r.views_30d);
+
+					var tdU = document.createElement('td');
+					tdU.className = 'stats-interne__last-desk';
+					tdU.textContent = formatTs(r.updated_at, false);
+
+					tr.appendChild(tdPage);
+					tr.appendChild(tdT);
+					tr.appendChild(td7);
+					tr.appendChild(td30);
+					tr.appendChild(tdU);
+					return tr;
+				}
+
+				function renderAll() {
+					renderMarkets();
+					renderPageLists();
+				}
+
+				function setError(message) {
+					var statusEl = document.getElementById('stats-status');
+					if (statusEl) statusEl.textContent = message;
+					var mobileEl = document.getElementById('stats-pages-mobile');
+					if (mobileEl) {
+						mobileEl.innerHTML = '<p class="stats-interne__empty">Erreur réseau ou API indisponible.</p>';
+					}
+					var tbody = document.getElementById('stats-pages-tbody');
+					if (tbody) {
+						tbody.innerHTML =
+							'<tr><td colspan="5" class="stats-interne__empty">Erreur réseau ou API indisponible.</td></tr>';
+					}
+					var markets = document.getElementById('stats-markets-list');
+					if (markets) markets.innerHTML = '';
+				}
+
+				async function loadData() {
 					var statusEl = document.getElementById('stats-status');
 					var totalEl = document.getElementById('stats-total-views');
 					var v7El = document.getElementById('stats-views-7d');
 					var v30El = document.getElementById('stats-views-30d');
 					var countEl = document.getElementById('stats-page-count');
-					var searchEl = document.getElementById('stats-path-search');
-					var langEl = document.getElementById('stats-lang-filter');
+
+					if (statusEl) statusEl.textContent = 'Chargement des données…';
 
 					try {
 						var res = await fetch('/api/visits.php?action=summary', { cache: 'no-store' });
@@ -191,6 +456,7 @@ import PageColumns from '../components/PageColumns.astro';
 						if (!data || !data.ok) throw new Error('invalid_response');
 
 						allPages = Array.isArray(data.pages) ? data.pages : [];
+						summaryTotalViews = Number(data.total_views) || 0;
 
 						if (totalEl) totalEl.textContent = formatFrNumber(data.total_views);
 						if (v7El) v7El.textContent = formatFrNumber(data.views_7d);
@@ -206,148 +472,455 @@ import PageColumns from '../components/PageColumns.astro';
 								' page(s) listée(s).';
 						}
 
-						renderTable();
-						if (searchEl) searchEl.addEventListener('input', renderTable);
-						if (langEl) langEl.addEventListener('change', renderTable);
+						renderAll();
 					} catch (e) {
-						if (statusEl) {
-							statusEl.textContent =
-								'Impossible de charger /api/visits.php (serveur PHP requis en production).';
-						}
-						var tbody = document.getElementById('stats-pages-tbody');
-						if (tbody) {
-							tbody.innerHTML =
-								'<tr><td colspan="5">Erreur réseau ou API indisponible.</td></tr>';
-						}
+						setError(
+							'Impossible de charger /api/visits.php (serveur PHP requis en production).'
+						);
 					}
 				}
 
-				run();
+				function bindUi() {
+					var searchEl = document.getElementById('stats-path-search');
+					var langEl = document.getElementById('stats-lang-filter');
+					var sortEl = document.getElementById('stats-sort');
+					var refreshEl = document.getElementById('stats-refresh');
+
+					if (searchEl) searchEl.addEventListener('input', renderAll);
+					if (langEl) langEl.addEventListener('change', renderAll);
+					if (sortEl) sortEl.addEventListener('change', renderAll);
+					if (refreshEl) refreshEl.addEventListener('click', loadData);
+				}
+
+				bindUi();
+				loadData();
 			})();
 		</script>
-<style>
+<style is:global>
+			.stats-interne .visually-hidden {
+				position: absolute;
+				width: 1px;
+				height: 1px;
+				padding: 0;
+				margin: -1px;
+				overflow: hidden;
+				clip: rect(0, 0, 0, 0);
+				white-space: nowrap;
+				border: 0;
+			}
+
 			.stats-interne {
-				width: min(1100px, calc(100% - 2rem));
+				width: min(1100px, calc(100% - 1.25rem));
 				margin: 0 auto;
-				padding: 2rem 0 3rem;
+				padding: 1.25rem 0 2.5rem;
 			}
-			.stats-interne__article h1 {
-				margin: 0 0 1rem 0;
-				font-size: clamp(1.5rem, 3vw, 2rem);
+
+			.stats-interne .stats-interne__article h1 {
+				margin: 0 0 0.75rem;
+				font-size: clamp(1.35rem, 4vw, 1.85rem);
+				line-height: 1.2;
 			}
+
+			.stats-interne .stats-interne__section-title {
+				margin: 0 0 0.5rem;
+				font-size: 1rem;
+				font-weight: 700;
+			}
+
 			.stats-interne__warn {
-				padding: 1rem 1.1rem;
+				padding: 0.85rem 1rem;
 				border-radius: 10px;
 				border: 1px solid var(--surface-border);
 				background: color-mix(in oklab, #c62828 12%, var(--surface));
-				font-size: 0.95rem;
-				line-height: 1.5;
-				margin: 0 0 1rem 0;
+				font-size: 0.88rem;
+				line-height: 1.45;
+				margin: 0 0 0.85rem;
 			}
-			.stats-interne__warn code {
-				font-size: 0.88em;
-			}
+
 			.stats-interne__status {
-				margin: 0 0 1rem 0;
+				margin: 0 0 1rem;
 				color: rgb(var(--gray));
-				font-size: 0.92rem;
+				font-size: 0.85rem;
 			}
-			.stats-interne__tiles {
+
+			/* KPI 2×2 mobile, 4 cols desktop */
+			.stats-interne__kpi {
 				display: grid;
-				grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-				gap: 1rem;
-				margin: 0 0 1.75rem 0;
+				grid-template-columns: repeat(2, minmax(0, 1fr));
+				gap: 0.65rem;
+				margin: 0 0 1.25rem;
 			}
-			.stats-interne__tile {
-				padding: 1.15rem 1.25rem;
+
+			@media (min-width: 720px) {
+				.stats-interne__kpi {
+					grid-template-columns: repeat(4, minmax(0, 1fr));
+					gap: 0.75rem;
+				}
+			}
+
+			.stats-interne__kpi-card {
+				padding: 0.75rem 0.85rem;
+				border-radius: 12px;
+				border: 1px solid var(--surface-border);
+				background: color-mix(in oklab, var(--accent) 6%, var(--surface));
+				box-shadow: 0 1px 0 rgba(255, 255, 255, 0.05);
+			}
+
+			.stats-interne__kpi-label {
+				display: block;
+				font-size: 0.68rem;
+				font-weight: 800;
+				text-transform: uppercase;
+				letter-spacing: 0.05em;
+				color: rgb(var(--gray-dark));
+				line-height: 1.25;
+				margin-bottom: 0.25rem;
+			}
+
+			.stats-interne__kpi-value {
+				margin: 0;
+				font-size: clamp(1.35rem, 5vw, 1.75rem);
+				font-weight: 800;
+				font-variant-numeric: tabular-nums;
+				color: var(--accent);
+				line-height: 1.05;
+			}
+
+			/* Markets */
+			.stats-interne__markets {
+				margin: 0 0 1.15rem;
+				padding: 0.85rem 0.9rem;
 				border-radius: 12px;
 				border: 1px solid var(--surface-border);
 				background: var(--surface);
-				box-shadow: 0 1px 0 rgba(255, 255, 255, 0.04);
 			}
-			.stats-interne__tile-label {
-				display: block;
-				font-size: 0.82rem;
-				font-weight: 700;
-				text-transform: uppercase;
-				letter-spacing: 0.06em;
+
+			.stats-interne__markets-hint {
+				margin: 0 0 0.65rem;
+				font-size: 0.78rem;
 				color: rgb(var(--gray));
-				margin-bottom: 0.35rem;
 			}
-			.stats-interne__tile-value {
-				margin: 0;
-				font-size: clamp(1.75rem, 4vw, 2.25rem);
-				font-weight: 700;
-				font-variant-numeric: tabular-nums;
-				color: var(--accent);
-				line-height: 1.1;
-			}
-			.stats-interne__filters {
-				display: flex;
-				flex-wrap: wrap;
-				gap: 1rem 1.5rem;
-				margin: 0 0 1rem 0;
-				align-items: flex-end;
-			}
-			.stats-interne__filter {
+
+			.stats-interne__markets-list {
 				display: flex;
 				flex-direction: column;
-				gap: 0.35rem;
-				min-width: min(100%, 280px);
+				gap: 0.4rem;
 			}
-			.stats-interne__filter-label {
+
+			.stats-interne__market-row {
+				display: grid;
+				grid-template-columns: auto 1fr auto auto;
+				align-items: center;
+				gap: 0.45rem 0.55rem;
+				width: 100%;
+				padding: 0.4rem 0.45rem;
+				border: 1px solid transparent;
+				border-radius: 8px;
+				background: transparent;
+				color: inherit;
+				font: inherit;
+				text-align: left;
+				cursor: pointer;
+			}
+
+			.stats-interne__market-row:hover {
+				background: color-mix(in oklab, var(--accent) 6%, var(--surface));
+			}
+
+			.stats-interne__market-row--active {
+				border-color: var(--accent);
+				background: color-mix(in oklab, var(--accent) 12%, var(--surface));
+			}
+
+			.stats-interne__market-badge {
+				font-size: 0.65rem;
+				font-weight: 800;
+				letter-spacing: 0.04em;
+				padding: 0.2rem 0.4rem;
+				border-radius: 6px;
+				background: color-mix(in oklab, var(--accent) 18%, var(--surface));
+				color: var(--accent);
+				min-width: 2.1rem;
+				text-align: center;
+			}
+
+			.stats-interne__market-bar-wrap {
+				height: 0.45rem;
+				border-radius: 999px;
+				background: color-mix(in oklab, var(--accent) 8%, transparent);
+				overflow: hidden;
+				min-width: 0;
+			}
+
+			.stats-interne__market-bar {
+				display: block;
+				height: 100%;
+				border-radius: 999px;
+				background: linear-gradient(
+					90deg,
+					color-mix(in oklab, var(--accent) 85%, #000),
+					var(--accent)
+				);
+			}
+
+			.stats-interne__market-count {
 				font-size: 0.82rem;
-				font-weight: 600;
+				font-weight: 700;
+				font-variant-numeric: tabular-nums;
+				min-width: 2.5rem;
+				text-align: right;
+			}
+
+			.stats-interne__market-pct {
+				font-size: 0.75rem;
+				font-variant-numeric: tabular-nums;
+				color: rgb(var(--gray));
+				min-width: 2.2rem;
+				text-align: right;
+			}
+
+			/* Controls */
+			.stats-interne__controls {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 0.5rem 0.65rem;
+				align-items: flex-end;
+				margin: 0 0 1rem;
+			}
+
+			.stats-interne__control {
+				display: flex;
+				flex-direction: column;
+				gap: 0.2rem;
+				min-width: 0;
+			}
+
+			.stats-interne__control--grow {
+				flex: 1 1 100%;
+			}
+
+			@media (min-width: 720px) {
+				.stats-interne__control--grow {
+					flex: 1 1 220px;
+				}
+			}
+
+			.stats-interne__control-label {
+				font-size: 0.72rem;
+				font-weight: 700;
 				color: rgb(var(--gray-dark));
 			}
+
 			.stats-interne__search,
-			.stats-interne__lang {
+			.stats-interne__select {
 				font: inherit;
-				padding: 0.5rem 0.65rem;
+				font-size: 0.9rem;
+				padding: 0.5rem 0.6rem;
 				border-radius: 8px;
 				border: 1px solid var(--surface-border);
 				background: var(--surface);
 				color: inherit;
+				min-width: 0;
 			}
-			.stats-interne__table-wrap {
-				overflow-x: auto;
+
+			.stats-interne__refresh {
+				font: inherit;
+				font-size: 0.85rem;
+				font-weight: 700;
+				padding: 0.5rem 0.85rem;
+				border-radius: 8px;
 				border: 1px solid var(--surface-border);
-				border-radius: 10px;
+				background: color-mix(in oklab, var(--accent) 14%, var(--surface));
+				color: var(--accent);
+				cursor: pointer;
+				align-self: flex-end;
+			}
+
+			.stats-interne__refresh:hover {
+				background: color-mix(in oklab, var(--accent) 22%, var(--surface));
+			}
+
+			/* Page list: mobile cards */
+			.stats-interne__pages-desktop {
+				display: none;
+			}
+
+			.stats-interne__pages-mobile {
+				display: flex;
+				flex-direction: column;
+				gap: 0.55rem;
+			}
+
+			@media (min-width: 720px) {
+				.stats-interne__pages-mobile {
+					display: none;
+				}
+				.stats-interne__pages-desktop {
+					display: block;
+					border: 1px solid var(--surface-border);
+					border-radius: 12px;
+					overflow: hidden;
+					background: var(--surface);
+				}
+			}
+
+			.stats-interne__page-card {
+				padding: 0.65rem 0.7rem;
+				border-radius: 12px;
+				border: 1px solid var(--surface-border);
 				background: var(--surface);
 			}
-			.stats-interne__table {
+
+			.stats-interne__page-card-top {
+				display: flex;
+				align-items: flex-start;
+				gap: 0.45rem;
+				margin-bottom: 0.45rem;
+			}
+
+			.stats-interne__pill {
+				flex: 0 0 auto;
+				font-size: 0.62rem;
+				font-weight: 800;
+				letter-spacing: 0.03em;
+				padding: 0.18rem 0.35rem;
+				border-radius: 5px;
+				background: color-mix(in oklab, var(--accent) 16%, var(--surface));
+				color: var(--accent);
+				line-height: 1.2;
+			}
+
+			.stats-interne__page-path-wrap {
+				flex: 1 1 auto;
+				min-width: 0;
+			}
+
+			.stats-interne__page-link {
+				display: block;
+				font-weight: 600;
+				font-size: 0.82rem;
+				line-height: 1.35;
+				color: var(--accent);
+				word-break: break-word;
+				overflow-wrap: anywhere;
+				margin-bottom: 0.3rem;
+			}
+
+			.stats-interne__inline-bar {
+				display: block;
+				height: 4px;
+				border-radius: 999px;
+				background: color-mix(in oklab, var(--accent) 10%, transparent);
+				overflow: hidden;
+			}
+
+			.stats-interne__inline-bar--desk {
+				margin-top: 0.35rem;
+				max-width: 100%;
+			}
+
+			.stats-interne__inline-bar-fill {
+				display: block;
+				height: 100%;
+				border-radius: 999px;
+				background: color-mix(in oklab, var(--accent) 70%, transparent);
+			}
+
+			.stats-interne__page-card-bottom {
+				display: flex;
+				flex-wrap: wrap;
+				align-items: center;
+				gap: 0.35rem 0.5rem;
+			}
+
+			.stats-interne__chip {
+				font-size: 0.78rem;
+				font-weight: 700;
+				font-variant-numeric: tabular-nums;
+				padding: 0.2rem 0.45rem;
+				border-radius: 6px;
+				background: color-mix(in oklab, rgb(var(--gray)) 12%, var(--surface));
+			}
+
+			.stats-interne__chip-lbl {
+				font-weight: 600;
+				font-size: 0.68rem;
+				text-transform: uppercase;
+				letter-spacing: 0.03em;
+				color: rgb(var(--gray));
+				margin-right: 0.15rem;
+			}
+
+			.stats-interne__last {
+				margin-left: auto;
+				font-size: 0.75rem;
+				font-variant-numeric: tabular-nums;
+				color: rgb(var(--gray-dark));
+			}
+
+			/* Desktop table */
+			.stats-interne__desk-table {
 				width: 100%;
 				border-collapse: collapse;
-				font-family: var(--font-body, system-ui);
-				font-size: 0.92rem;
+				font-size: 0.88rem;
 			}
-			.stats-interne__table th,
-			.stats-interne__table td {
-				padding: 0.65rem 0.85rem;
+
+			.stats-interne__desk-table th,
+			.stats-interne__desk-table td {
+				padding: 0.6rem 0.75rem;
 				text-align: left;
 				border-bottom: 1px solid var(--surface-border);
 				vertical-align: top;
 			}
-			.stats-interne__table thead th {
-				font-weight: 700;
+
+			.stats-interne__desk-table thead th {
+				font-size: 0.75rem;
+				font-weight: 800;
+				text-transform: uppercase;
+				letter-spacing: 0.04em;
 				background: color-mix(in oklab, var(--accent) 8%, var(--surface));
 			}
-			.stats-interne__table tbody tr:last-child td {
+
+			.stats-interne__desk-table tbody tr:last-child td {
 				border-bottom: none;
 			}
-			.stats-interne__col-num {
+
+			.stats-interne__col-page {
+				min-width: 0;
+				max-width: 52%;
+			}
+
+			.stats-interne__desk-page {
+				display: flex;
+				align-items: flex-start;
+				gap: 0.4rem;
+			}
+
+			.stats-interne__desk-page .stats-interne__page-link {
+				margin-bottom: 0;
+				font-size: 0.86rem;
+			}
+
+			.stats-interne__num {
 				text-align: right;
 				font-variant-numeric: tabular-nums;
 				white-space: nowrap;
 			}
-			.stats-interne__col-nowrap {
-				white-space: nowrap;
-				font-size: 0.88rem;
+
+			.stats-interne__num--bold {
+				font-weight: 800;
 			}
-			.stats-interne__table a {
-				font-weight: 600;
-				color: var(--accent);
-				word-break: break-all;
+
+			.stats-interne__last-desk {
+				font-size: 0.82rem;
+				font-variant-numeric: tabular-nums;
+				white-space: nowrap;
+			}
+
+			.stats-interne__empty {
+				padding: 1rem;
+				text-align: center;
+				color: rgb(var(--gray));
 			}
 		</style>
 </body>
