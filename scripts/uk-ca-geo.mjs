@@ -3,7 +3,7 @@
  * uk-ca-geo v1 (13/11/2026) : etape postbuild commune aux sites affilies (apres les miroirs /uk/ /ca/, avant go-links).
  * Usage : node scripts/uk-ca-geo.mjs dist --site https://exemple.fr
  *
- * 1. Charge /geo-amazon.js (boutique Amazon selon le pays du visiteur) sur chaque page HTML.
+ * 1. Charge /geo-amazon.js et /visit-counter.js (defer) sur chaque page HTML.
  * 2. hreflang du <head> : casse normalisee (en-gb -> en-GB), doublons retires,
  *    en-US ajoute a cote de "en" (et "en" a cote de en-US) vers la meme page /en/,
  *    en-GB / en-CA ajoutes vers /uk/X et /ca/X quand ces pages existent.
@@ -22,6 +22,7 @@ const ORIGIN = new URL(SITE).origin;
 if (!existsSync(DIST)) { console.error('[uk-ca-geo] dossier introuvable : ' + DIST); process.exit(1); }
 
 const SCRIPT_TAG = '<script src="/geo-amazon.js" defer></script>';
+const VISIT_COUNTER_TAG = '<script src="/visit-counter.js" defer></script>';
 const LINK_RE = /<link\b[^>]*>/gi;
 
 function walk(dir, out = []) {
@@ -56,7 +57,7 @@ function publicPath(file) {
 const withCode = (tag, code) => tag.replace(/(\shreflang\s*=\s*)(["'])[^"']*\2/i, `$1"${code}"`);
 const withHref = (tag, href) => tag.replace(/(\shref\s*=\s*)(["'])[^"']*\2/i, `$1"${href}"`);
 
-const stats = { pages: 0, script: 0, hreflangPages: 0, casing: 0, dupRemoved: 0, enUS: 0, en: 0, enGB: 0, enCA: 0, canonicalFixed: 0 };
+const stats = { pages: 0, script: 0, visitCounter: 0, hreflangPages: 0, casing: 0, dupRemoved: 0, enUS: 0, en: 0, enGB: 0, enCA: 0, canonicalFixed: 0 };
 const issues = { ukCaCanonicalOther: [], noXDefault: 0, noSelfCanonical: 0 };
 
 for (const file of walk(DIST)) {
@@ -122,8 +123,9 @@ for (const file of walk(DIST)) {
     }
   } else if (!/noindex/i.test(head)) issues.noSelfCanonical++;
 
-  // 1. script geo
+  // 1. scripts geo + compteur de vues
   if (!head.includes('/geo-amazon.js')) { head += SCRIPT_TAG; stats.script++; }
+  if (!head.includes('/visit-counter.js')) { head += VISIT_COUNTER_TAG; stats.visitCounter++; }
 
   const next = head + raw.slice(end);
   if (next !== raw) writeFileSync(file, next);
@@ -198,4 +200,4 @@ issues.altRemovedExamples = removedEx;
 
 const report = { site: SITE, generated: new Date().toISOString(), stats, issues };
 writeFileSync(join(dirname(DIST), 'uk-ca-geo-report.json'), JSON.stringify(report, null, 1));
-console.log(`[uk-ca-geo] ${SITE} : ${stats.pages} pages, script ajoute sur ${stats.script}, hreflang completes sur ${stats.hreflangPages} (en-US ${stats.enUS}, en ${stats.en}, en-GB ${stats.enGB}, en-CA ${stats.enCA}), casse ${stats.casing}, doublons ${stats.dupRemoved}, canonical UK/CA corriges ${stats.canonicalFixed}, groupes hreflang adoptes ${stats.adoptedCluster}, hreflang non reciproques retires ${stats.altRemoved}, sans x-default ${issues.noXDefault}`);
+console.log(`[uk-ca-geo] ${SITE} : ${stats.pages} pages, geo-amazon ajoute sur ${stats.script}, visit-counter ajoute sur ${stats.visitCounter}, hreflang completes sur ${stats.hreflangPages} (en-US ${stats.enUS}, en ${stats.en}, en-GB ${stats.enGB}, en-CA ${stats.enCA}), casse ${stats.casing}, doublons ${stats.dupRemoved}, canonical UK/CA corriges ${stats.canonicalFixed}, groupes hreflang adoptes ${stats.adoptedCluster}, hreflang non reciproques retires ${stats.altRemoved}, sans x-default ${issues.noXDefault}`);
