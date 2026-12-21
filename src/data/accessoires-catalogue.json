@@ -1,5 +1,5 @@
 {
-  "releve": "2026-11-08",
+  "releve": "2026-12-18",
   "items": [
     {
       "id": "rpi5-alim",
@@ -28,6 +28,32 @@
       }
     },
     {
+      "id": "rpi5-ssd",
+      "cat": "stockage",
+      "produit": "raspberry-pi-5",
+      "asin": "B0DGH2FH7T",
+      "nom": {
+        "fr": "Samsung 990 EVO Plus 1 To NVMe (Pi 5, mini-PC)",
+        "en": "Samsung 990 EVO Plus 1 TB NVMe (Pi 5, mini PC)",
+        "de": "Samsung 990 EVO Plus 1 TB NVMe (Pi 5, Mini-PC)",
+        "it": "Samsung 990 EVO Plus 1 TB NVMe (Pi 5, mini PC)",
+        "es": "Samsung 990 EVO Plus 1 TB NVMe (Pi 5, mini PC)"
+      }
+    },
+    {
+      "id": "rpi3-alim",
+      "cat": "alimentation",
+      "produit": "raspberry-pi-3",
+      "asin": "B01CO1HZJ6",
+      "nom": {
+        "fr": "Alimentation officielle 5 V 2,5 A pour Raspberry Pi 3",
+        "en": "Official 5 V 2.5 A power supply for Raspberry Pi 3",
+        "de": "Offizielles 5-V-2,5-A-Netzteil für Raspberry Pi 3",
+        "it": "Alimentatore ufficiale 5 V 2,5 A per Raspberry Pi 3",
+        "es": "Fuente oficial 5 V 2,5 A para Raspberry Pi 3"
+      }
+    },
+    {
       "id": "uno-alim",
       "cat": "alimentation",
       "produit": "elegoo-uno",
@@ -51,6 +77,84 @@
         "de": "Makeblock-Bluetooth-Adapter für Codey Rocky",
         "it": "Adattatore Bluetooth Makeblock per Codey Rocky",
         "es": "Adaptador Bluetooth Makeblock para Codey Rocky"
+      }
+    },
+    {
+      "id": "esp32-kit",
+      "cat": "carte-developpement",
+      "produit": "esp32",
+      "asin": "B074RGW2VQ",
+      "nom": {
+        "fr": "AZDelivery 3 × ESP32 NodeMCU Dev Kit C (CP2102)",
+        "en": "AZDelivery 3-pack ESP32 NodeMCU Dev Kit C (CP2102)",
+        "de": "AZDelivery 3× ESP32 NodeMCU Dev Kit C (CP2102)",
+        "it": "AZDelivery 3× ESP32 NodeMCU Dev Kit C (CP2102)",
+        "es": "AZDelivery 3× ESP32 NodeMCU Dev Kit C (CP2102)"
+      }
+    },
+    {
+      "id": "ha-zbt2",
+      "cat": "dongle",
+      "produit": "home-assistant",
+      "asin": "B0G34ZTW51",
+      "nom": {
+        "fr": "Home Assistant Connect ZBT-2 (dongle Zigbee / Thread)",
+        "en": "Home Assistant Connect ZBT-2 (Zigbee / Thread dongle)",
+        "de": "Home Assistant Connect ZBT-2 (Zigbee-/Thread-Dongle)",
+        "it": "Home Assistant Connect ZBT-2 (dongle Zigbee / Thread)",
+        "es": "Home Assistant Connect ZBT-2 (dongle Zigbee / Thread)"
+      }
+    },
+    {
+      "id": "sonoff-dongle",
+      "cat": "dongle",
+      "produit": "home-assistant",
+      "asin": "B0B6P22YJC",
+      "nom": {
+        "fr": "SONOFF Zigbee USB Dongle Plus (ZBDongle-E)",
+        "en": "SONOFF Zigbee USB Dongle Plus (ZBDongle-E)",
+        "de": "SONOFF Zigbee USB Dongle Plus (ZBDongle-E)",
+        "it": "SONOFF Zigbee USB Dongle Plus (ZBDongle-E)",
+        "es": "SONOFF Zigbee USB Dongle Plus (ZBDongle-E)"
+      }
+    },
+    {
+      "id": "sonoff-capteur",
+      "cat": "capteur",
+      "produit": "home-assistant",
+      "asin": "B0BYZP8NK2",
+      "nom": {
+        "fr": "SONOFF SNZB-02D capteur Zigbee température et humidité",
+        "en": "SONOFF SNZB-02D Zigbee temperature and humidity sensor",
+        "de": "SONOFF SNZB-02D Zigbee Temperatur- und Feuchtigkeitssensor",
+        "it": "SONOFF SNZB-02D sensore Zigbee temperatura e umidità",
+        "es": "SONOFF SNZB-02D sensor Zigbee de temperatura y humedad"
+      }
+    },
+    {
+      "id": "homey-eth",
+      "cat": "reseau",
+      "produit": "homey-pro",
+      "asin": "B0CDY2962D",
+      "nom": {
+        "fr": "Homey Pro Ethernet Adapter",
+        "en": "Homey Pro Ethernet Adapter",
+        "de": "Homey Pro Ethernet-Adapter",
+        "it": "Homey Pro Ethernet Adapter",
+        "es": "Homey Pro Ethernet Adapter"
+      }
+    },
+    {
+      "id": "minipc-ram",
+      "cat": "memoire",
+      "produit": "mini-pc",
+      "asin": "B09S2PNYTY",
+      "nom": {
+        "fr": "Crucial DDR5 32 Go SO-DIMM (mini-PC)",
+        "en": "Crucial DDR5 32 GB SO-DIMM (mini PC)",
+        "de": "Crucial DDR5 32 GB SO-DIMM (Mini-PC)",
+        "it": "Crucial DDR5 32 GB SO-DIMM (mini PC)",
+        "es": "Crucial DDR5 32 GB SO-DIMM (mini PC)"
       }
     }
   ]

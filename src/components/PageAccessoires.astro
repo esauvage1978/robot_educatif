@@ -13,76 +13,91 @@ const htmlLang = lang === 'uk' ? 'en-GB' : lang === 'ca' ? 'en-CA' : lang === 'e
 const marcheId = lang === 'ca' ? 'ca' : lang === 'en' ? 'us' : lang === 'uk' ? 'uk' : lang;
 
 const CAT = {
-  alimentation: { fr: 'Alimentation', en: 'Power', de: 'Stromversorgung', it: 'Alimentazione', es: 'Alimentación' },
-  boitier: { fr: 'Boîtier', en: 'Case', de: 'Gehäuse', it: 'Case', es: 'Caja' },
-  connectique: { fr: 'Connectique', en: 'Connectivity', de: 'Verbindung', it: 'Connettività', es: 'Conectividad' },
+  alimentation: { fr: 'Alimentation', en: 'Power', de: 'Stromversorgung', it: 'Alimentazione', es: 'Alimentación', nl: 'Voeding' },
+  boitier: { fr: 'Boîtier', en: 'Case', de: 'Gehäuse', it: 'Case', es: 'Caja', nl: 'Behuizing' },
+  connectique: { fr: 'Connectique', en: 'Connectivity', de: 'Verbindung', it: 'Connettività', es: 'Conectividad', nl: 'Connectiviteit' },
+  dongle: { fr: 'Dongle Zigbee / Thread', en: 'Zigbee / Thread dongle', de: 'Zigbee-/Thread-Dongle', it: 'Dongle Zigbee / Thread', es: 'Dongle Zigbee / Thread', nl: 'Zigbee-/Thread-dongle' },
+  capteur: { fr: 'Capteur', en: 'Sensor', de: 'Sensor', it: 'Sensore', es: 'Sensor', nl: 'Sensor' },
+  'carte-developpement': { fr: 'Carte de développement', en: 'Development board', de: 'Entwicklungsboard', it: 'Scheda di sviluppo', es: 'Placa de desarrollo', nl: 'Ontwikkelbord' },
+  stockage: { fr: 'Stockage', en: 'Storage', de: 'Speicher', it: 'Archiviazione', es: 'Almacenamiento', nl: 'Opslag' },
+  memoire: { fr: 'Mémoire', en: 'Memory', de: 'Arbeitsspeicher', it: 'Memoria', es: 'Memoria', nl: 'Geheugen' },
+  reseau: { fr: 'Réseau', en: 'Networking', de: 'Netzwerk', it: 'Rete', es: 'Red', nl: 'Netwerk' },
 };
 const PROD = {
-  'raspberry-pi-5': { fr: 'Raspberry Pi 5', en: 'Raspberry Pi 5', de: 'Raspberry Pi 5', it: 'Raspberry Pi 5', es: 'Raspberry Pi 5' },
-  'elegoo-uno': { fr: 'Elegoo UNO', en: 'Elegoo UNO', de: 'Elegoo UNO', it: 'Elegoo UNO', es: 'Elegoo UNO' },
-  'codey-rocky': { fr: 'Codey Rocky', en: 'Codey Rocky', de: 'Codey Rocky', it: 'Codey Rocky', es: 'Codey Rocky' },
+  'raspberry-pi-5': { fr: 'Raspberry Pi 5', en: 'Raspberry Pi 5', de: 'Raspberry Pi 5', it: 'Raspberry Pi 5', es: 'Raspberry Pi 5', nl: 'Raspberry Pi 5' },
+  'raspberry-pi-3': { fr: 'Raspberry Pi 3', en: 'Raspberry Pi 3', de: 'Raspberry Pi 3', it: 'Raspberry Pi 3', es: 'Raspberry Pi 3', nl: 'Raspberry Pi 3' },
+  'elegoo-uno': { fr: 'Elegoo UNO', en: 'Elegoo UNO', de: 'Elegoo UNO', it: 'Elegoo UNO', es: 'Elegoo UNO', nl: 'Elegoo UNO' },
+  'codey-rocky': { fr: 'Codey Rocky', en: 'Codey Rocky', de: 'Codey Rocky', it: 'Codey Rocky', es: 'Codey Rocky', nl: 'Codey Rocky' },
+  esp32: { fr: 'ESP32', en: 'ESP32', de: 'ESP32', it: 'ESP32', es: 'ESP32', nl: 'ESP32' },
+  'home-assistant': { fr: 'Home Assistant', en: 'Home Assistant', de: 'Home Assistant', it: 'Home Assistant', es: 'Home Assistant', nl: 'Home Assistant' },
+  'homey-pro': { fr: 'Homey Pro', en: 'Homey Pro', de: 'Homey Pro', it: 'Homey Pro', es: 'Homey Pro', nl: 'Homey Pro' },
+  'mini-pc': { fr: 'Mini-PC', en: 'Mini PC', de: 'Mini-PC', it: 'Mini PC', es: 'Mini PC', nl: 'Mini-pc' },
 };
 const UI = {
   fr: {
     title: 'Accessoires des robots et cartes déjà présentés',
-    description: 'Alimentation 27 W et boîtier du Raspberry Pi 5, adaptateur 9 V pour Elegoo UNO R3, dongle Bluetooth Makeblock : ASIN et prix Amazon.fr du 8 novembre 2026.',
+    description: 'Alimentation Raspberry Pi, boîtiers, ESP32, dongles Zigbee Home Assistant, capteurs, SSD NVMe et RAM DDR5 : fiches Amazon vérifiées.',
     home: 'Accueil', homeUrl: '/', crumb: 'Accessoires', cat: 'Catégorie', produit: 'Produit', tous: 'Toutes les catégories', tousP: 'Tous les produits',
     prix: 'Consulter le prix', chercher: 'Chercher cette pièce', photo: 'Photo : Amazon',
     note: 'Prix Amazon relevé le {date} pour cette fiche. Le stock peut avoir changé.',
     noteFiche: 'Le bouton ouvre la fiche Amazon.',
     noteRecherche: 'Le bouton ouvre une recherche au nom de la pièce.',
-    intro: 'Ces pièces accompagnent le Raspberry Pi 5, la carte Elegoo UNO et le Codey Rocky déjà présentés. Le montant est celui d’Amazon.fr à la date indiquée. Le titre de l’annonce est recopié sous le prix.',
+    intro: 'Ces pièces accompagnent les cartes et robots déjà présentés (Raspberry Pi, Elegoo UNO, Codey Rocky, ESP32, Home Assistant, mini-PC…). Le bouton ouvre la fiche Amazon ; un montant n’apparaît que si un relevé du jour est encore affiché.',
     compte: '{n} pièces',
   },
   en: {
     title: 'Accessories for the boards and robots already covered',
-    description: 'Raspberry Pi 5 27 W supply and case, 9 V adapter for the Elegoo UNO R3, Makeblock Bluetooth dongle: ASIN and the Amazon price when a listing exists.',
+    description: 'Power supplies, cases, ESP32 boards, Home Assistant Zigbee dongles, sensors, NVMe SSD and DDR5 RAM: verified Amazon listings.',
     home: 'Home', homeUrl: '/en/', crumb: 'Accessories', cat: 'Category', produit: 'Product', tous: 'All categories', tousP: 'All products',
     prix: 'Check the price', chercher: 'Search this part', photo: 'Photo: Amazon',
     note: 'Amazon price read on {date} for this listing. Stock may have changed.',
     noteFiche: 'The button opens the Amazon listing.',
     noteRecherche: 'The button opens a search in the part’s name.',
-    intro: 'These parts go with the Raspberry Pi 5, the Elegoo UNO board and the Codey Rocky already covered. The amount is the Amazon.co.uk reading on the date shown.',
+    intro: 'These parts go with the boards and robots already covered on the site. The button opens the Amazon listing; a price appears only when a same-day reading is still shown.',
     compte: '{n} parts',
   },
   de: {
     title: 'Zubehör für die bereits vorgestellten Roboter und Boards',
-    description: '27-W-Netzteil und Gehäuse für den Raspberry Pi 5, 9-V-Netzteil für das Elegoo UNO R3, Makeblock-Bluetooth-Dongle: ASIN und Amazon.de-Preis.',
+    description: 'Netzteile, Gehäuse, ESP32, Zigbee-Dongles für Home Assistant, Sensoren, NVMe-SSD und DDR5-RAM: verifizierte Amazon-Angebote.',
     home: 'Start', homeUrl: '/de/', crumb: 'Zubehör', cat: 'Kategorie', produit: 'Produkt', tous: 'Alle Kategorien', tousP: 'Alle Produkte',
     prix: 'Preis ansehen', chercher: 'Dieses Teil suchen', photo: 'Foto: Amazon',
     note: 'Amazon-Preis vom {date} für dieses Angebot. Der Bestand kann sich geändert haben.',
     noteFiche: 'Der Button öffnet das Amazon-Angebot.',
     noteRecherche: 'Der Button öffnet eine Suche mit dem Namen des Teils.',
-    intro: 'Diese Teile gehören zum Raspberry Pi 5, zum Elegoo-UNO-Board und zum Codey Rocky. Der Betrag ist der Amazon.de-Preis am genannten Datum.',
+    intro: 'Diese Teile gehören zu den bereits vorgestellten Boards und Robotern. Der Button öffnet das Amazon-Angebot; ein Preis erscheint nur bei einem noch gültigen Tagesreleve.',
     compte: '{n} Teile',
   },
   it: {
     title: 'Accessori per i robot e le schede già presentati',
-    description: 'Alimentatore da 27 W e case per Raspberry Pi 5, adattatore da 9 V per Elegoo UNO R3, dongle Bluetooth Makeblock: ASIN e prezzo Amazon.it.',
+    description: 'Alimentatori, case, ESP32, dongle Zigbee per Home Assistant, sensori, SSD NVMe e RAM DDR5: schede Amazon verificate.',
     home: 'Home', homeUrl: '/it/', crumb: 'Accessori', cat: 'Categoria', produit: 'Prodotto', tous: 'Tutte le categorie', tousP: 'Tutti i prodotti',
     prix: 'Vedi il prezzo', chercher: 'Cerca questo pezzo', photo: 'Foto: Amazon',
     note: 'Prezzo Amazon del {date} per questa scheda. La disponibilità può essere cambiata.',
     noteFiche: 'Il pulsante apre la scheda Amazon.',
     noteRecherche: 'Il pulsante apre una ricerca con il nome del pezzo.',
-    intro: 'Questi pezzi accompagnano il Raspberry Pi 5, la scheda Elegoo UNO e il Codey Rocky. L’importo è il prezzo Amazon.it alla data indicata.',
+    intro: 'Questi pezzi accompagnano schede e robot già presentati sul sito. Il pulsante apre la scheda Amazon; un prezzo compare solo se il relevé del giorno è ancora valido.',
     compte: '{n} pezzi',
   },
   es: {
     title: 'Accesorios de los robots y placas ya presentados',
-    description: 'Fuente de 27 W y caja para Raspberry Pi 5, adaptador de 9 V para Elegoo UNO R3, adaptador Bluetooth Makeblock: ASIN y precio de Amazon.es.',
+    description: 'Fuentes, cajas, ESP32, dongles Zigbee para Home Assistant, sensores, SSD NVMe y RAM DDR5: fichas de Amazon verificadas.',
     home: 'Inicio', homeUrl: '/es/', crumb: 'Accesorios', cat: 'Categoría', produit: 'Producto', tous: 'Todas las categorías', tousP: 'Todos los productos',
     prix: 'Consultar el precio', chercher: 'Buscar esta pieza', photo: 'Foto: Amazon',
     note: 'Precio de Amazon del {date} para este anuncio. El stock puede haber cambiado.',
     noteFiche: 'El botón abre la ficha de Amazon.',
     noteRecherche: 'El botón abre una búsqueda con el nombre de la pieza.',
-    intro: 'Estas piezas acompañan a la Raspberry Pi 5, a la placa Elegoo UNO y al Codey Rocky. El importe es el precio de Amazon.es en la fecha indicada.',
+    intro: 'Estas piezas acompañan placas y robots ya presentados en el sitio. El botón abre la ficha de Amazon; un precio solo aparece si el relevé del día sigue vigente.',
     compte: '{n} piezas',
   },
 } as const;
 const t = UI[ui];
 const intro = lang === 'ca'
-  ? 'These parts go with the Raspberry Pi 5, the Elegoo UNO board and the Codey Rocky already covered. The button searches Amazon.ca in the part’s name.'
-  : t.intro;
+  ? 'These parts go with the boards and robots already covered on the site. The button opens the Amazon.ca listing for each part.'
+  : lang === 'en'
+    ? 'These parts go with the boards and robots already covered on the site. The button opens the Amazon.com listing; a price appears only when a same-day reading is still shown.'
+    : lang === 'uk'
+      ? 'These parts go with the boards and robots already covered on the site. The button opens the Amazon.co.uk listing; a price appears only when a same-day reading is still shown.'
+      : t.intro;
 const homeUrl = lang === 'uk' ? '/uk/' : lang === 'ca' ? '/ca/' : t.homeUrl;
 const LIENS = {
   fr: [
@@ -178,7 +193,7 @@ const produits = [...new Set(cartes.map((c) => c.produit))];
                   {c.fiche?.image && ficheLien && (
                     <figure>
                       <img src={c.fiche.image} alt={c.nomAffiche} width={c.fiche.w || 500} height={c.fiche.h || 500} loading="lazy" decoding="async" />
-                      <figcaption>{t.photo} — ASIN {c.asin}</figcaption>
+                      <figcaption>{t.photo}</figcaption>
                     </figure>
                   )}
                   <h2>{c.nomAffiche}</h2>

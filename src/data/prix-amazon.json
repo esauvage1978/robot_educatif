@@ -188,6 +188,403 @@
           "prix": "€ 19,99"
         }
       }
+    },
+    "B074RGW2VQ": {
+      "image": "/images/amazon/B074RGW2VQ.jpg",
+      "w": 500,
+      "h": 500,
+      "marches": {
+        "fr": {
+          "url": "https://www.amazon.fr/dp/B074RGW2VQ?tag=robotedu-21",
+          "titre": "AZDelivery 3 x ESP32 NodeMCU Module WLAN WiFi Dev Kit C Development Board avec CP2102 (successeur de ESP8266) Compatible avec Arduino incluant Un E-Book!",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "31,64 €"
+        },
+        "uk": {
+          "url": "https://www.amazon.co.uk/dp/B074RGW2VQ?tag=roboteduuk-21",
+          "titre": "AZDelivery 3 x ESP32-DevKitC NodeMCU WiFi WLAN CP2102 ESP32-WROOM-32D IoT 2-In-1 Microcontroller Bluetooth Module Development Board compatible with Arduino including E-Book!",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z"
+        },
+        "de": {
+          "url": "https://www.amazon.de/dp/B074RGW2VQ?tag=robotedude-21",
+          "titre": "AZDelivery 3 x ESP32 NodeMCU Module WLAN WiFi Dev Kit C Development Board mit CP2102 (Nachfolgermodell zum ESP8266) kompatibel mit Arduino und inklusive E-Book!…",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "24,99 €"
+        },
+        "it": {
+          "url": "https://www.amazon.it/dp/B074RGW2VQ?tag=roboteduit-21",
+          "titre": "AZDelivery 3x Scheda Di Sviluppo ESP32 NodeMCU WiFi CP2102 - Compatibile Con Arduino - ESP32 WROOM - WiFi Dual-Mode A 2,4 GHz E Bluetooth - eBook Incluso",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "32,94 €"
+        },
+        "es": {
+          "url": "https://www.amazon.es/dp/B074RGW2VQ?tag=robotedues-21",
+          "titre": "AZDelivery 3 x ESP32 ESP-WROOM-32 NodeMCU Modulo Wifi + Bluetooth Dev Kit C Placa de Desarrollo 2.4 GHz Dual Core con Chip CP2102 (sucesor del ESP8266) compatible con Arduino con E-Book incluido!",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "33,82 €"
+        },
+        "nl": {
+          "url": "https://www.amazon.nl/dp/B074RGW2VQ?tag=robotedunl-21",
+          "titre": "AZDelivery 3 x ESP32 NodeMCU Module WLAN WiFi Dev Kit C Development Board avec CP2102 (successeur de ESP8266) Compatible avec Arduino incluant Un E-Book!",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "€ 31,64"
+        }
+      }
+    },
+    "B01CO1HZJ6": {
+      "image": "/images/amazon/B01CO1HZJ6.jpg",
+      "w": 500,
+      "h": 500,
+      "marches": {
+        "fr": {
+          "url": "https://www.amazon.fr/dp/B01CO1HZJ6?tag=robotedu-21",
+          "titre": "Official 5V 2.5A Power Adapter for The Raspberry Pi 3 (White)",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "18,99 €"
+        },
+        "uk": {
+          "url": "https://www.amazon.co.uk/dp/B01CO1HZJ6?tag=roboteduuk-21",
+          "titre": "Official 5V 2.5A Power Adapter for the Raspberry Pi 3 (White)",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "£25.14"
+        },
+        "de": {
+          "url": "https://www.amazon.de/dp/B01CO1HZJ6?tag=robotedude-21",
+          "titre": "Raspberry Pi Offizielles Netzteil für Pi 3, 5 V, 2,5 A, Weiß - Schlichtes Ladegerät für Computer mit USB-Anschluss",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "25,43 €"
+        },
+        "it": {
+          "url": "https://www.amazon.it/dp/B01CO1HZJ6?tag=roboteduit-21",
+          "titre": "Ufficiale 5 V 2,5 A Power Adapter for the Raspberry Pi 3 (bianco)",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "19,99 €"
+        },
+        "es": {
+          "url": "https://www.amazon.es/dp/B01CO1HZJ6?tag=robotedues-21",
+          "titre": "Adaptador de alimentación Oficial de 5 V 2,5 A para Raspberry Pi 3 (White)",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "19,99 €"
+        },
+        "nl": {
+          "url": "https://www.amazon.nl/dp/B01CO1HZJ6?tag=robotedunl-21",
+          "titre": "Official 5V 2.5A Power Adapter for The Raspberry Pi 3 (White)",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "€ 18,99"
+        }
+      }
+    },
+    "B0B6P22YJC": {
+      "image": "/images/amazon/B0B6P22YJC.jpg",
+      "w": 500,
+      "h": 500,
+      "marches": {
+        "fr": {
+          "url": "https://www.amazon.fr/dp/B0B6P22YJC?tag=robotedu-21",
+          "titre": "SONOFF Zigbee USB Dongle Plus (ZBDongle-E) | Coordinateur/Routeur EFR32MG21 Adaptateur ZigBee pour Home Assistant, Zigbee2MQTT et Autres Plateformes Open Source",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "16,99 €"
+        },
+        "uk": {
+          "url": "https://www.amazon.co.uk/dp/B0B6P22YJC?tag=roboteduuk-21",
+          "titre": "SONOFF Zigbee USB Dongle Plus (ZBDongle-E) | External Antenna Interface USB Stick, Zigbee Coordinator Based on EZNet for Home Assistant or Zigbee2MQTT",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "£15.78"
+        },
+        "de": {
+          "url": "https://www.amazon.de/dp/B0B6P22YJC?tag=robotedude-21",
+          "titre": "SONOFF Zigbee USB Dongle Plus (ZBDongle-E) | EFR32MG21 + CP2102N Zigbee USB-Stick Coordinator/Router für ZHA in Home Assistant or Zigbee2MQTT, OpenHAB",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "18,00 €"
+        },
+        "it": {
+          "url": "https://www.amazon.it/dp/B0B6P22YJC?tag=roboteduit-21",
+          "titre": "SONOFF Zigbee USB Dongle Plus (ZBDongle-E) | Chiavetta USB con interfaccia per antenna esterna, Coordinator Zigbee basato su EZNet per Home Assistant o Zigbee2MQTT",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "21,70 €"
+        },
+        "es": {
+          "url": "https://www.amazon.es/dp/B0B6P22YJC?tag=robotedues-21",
+          "titre": "SONOFF Zigbee USB Dongle Plus (ZBDongle-E) | Coordinador/Router Zigbee EFR32MG21, Dispositivo USB Universal para Home Assistant o Zigbee2MQTT",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "16,04 €"
+        },
+        "us": {
+          "url": "https://www.amazon.com/dp/B0B6P22YJC?tag=roboteduus-20",
+          "titre": "SONOFF Zigbee USB Dongle Plus (ZBDongle-E) | External Antenna Interface USB Stick, Zigbee Coordinator Based on EZNet for Home Assistant or Zigbee2MQTT",
+          "releve": "2026-12-16",
+          "releveIso": "2026-12-16T05:26:08.316Z",
+          "prix": "$24.90"
+        },
+        "nl": {
+          "url": "https://www.amazon.nl/dp/B0B6P22YJC?tag=robotedunl-21",
+          "titre": "SONOFF Zigbee USB Dongle Plus (ZBDongle-E) | Coordinateur/Routeur EFR32MG21 Adaptateur ZigBee pour Home Assistant, Zigbee2MQTT et Autres Plateformes Open Source",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "€ 16,99"
+        }
+      }
+    },
+    "B0G34ZTW51": {
+      "image": "/images/amazon/B0G34ZTW51.jpg",
+      "w": 500,
+      "h": 500,
+      "marches": {
+        "fr": {
+          "url": "https://www.amazon.fr/dp/B0G34ZTW51?tag=robotedu-21",
+          "titre": "Assistant domotique Connecter ZBT-2 | Connectez des appareils Zigbee, filaires ou Matter aux assistants domestiques | Matériel officiel",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "90,05 €"
+        },
+        "uk": {
+          "url": "https://www.amazon.co.uk/dp/B0G34ZTW51?tag=roboteduuk-21",
+          "titre": "Home Assistant Connect ZBT-2 | Connect Zigbee, Thread, or Matter Devices to Home Assistant | Official Hardware",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "£79.90"
+        },
+        "de": {
+          "url": "https://www.amazon.de/dp/B0G34ZTW51?tag=robotedude-21",
+          "titre": "Home Assistant Connect ZBT-2 | Verbinden Sie Zigbee-, Thread- oder Matter-Geräte mit Home Assistant | Offizielle Hardware",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "98,24 €"
+        },
+        "it": {
+          "url": "https://www.amazon.it/dp/B0G34ZTW51?tag=roboteduit-21",
+          "titre": "Home Assistant Connect ZBT-2 | Collega dispositivi Zigbee, Thread o Matter a Home Assistant | Hardware ufficiale",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z"
+        },
+        "es": {
+          "url": "https://www.amazon.es/dp/B0G34ZTW51?tag=robotedues-21",
+          "titre": "Asistente de hogar Connect ZBT-2 | Conecta dispositivos Zigbee, Thread o Matter a Asistente de hogar | Hardware oficial",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "90,02 €"
+        },
+        "us": {
+          "url": "https://www.amazon.com/dp/B0G34ZTW51?tag=roboteduus-20",
+          "titre": "Home Assistant Connect ZBT-2 | Connect Zigbee, Thread, or Matter Devices to Home Assistant | Official Hardware",
+          "releve": "2026-12-16",
+          "releveIso": "2026-12-16T05:26:08.316Z"
+        },
+        "nl": {
+          "url": "https://www.amazon.nl/dp/B0G34ZTW51?tag=robotedunl-21",
+          "titre": "Assistant domotique Connecter ZBT-2 | Connectez des appareils Zigbee, filaires ou Matter aux assistants domestiques | Matériel officiel",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "€ 90,05"
+        }
+      }
+    },
+    "B0BYZP8NK2": {
+      "image": "/images/amazon/B0BYZP8NK2.jpg",
+      "w": 500,
+      "h": 500,
+      "marches": {
+        "fr": {
+          "url": "https://www.amazon.fr/dp/B0BYZP8NK2?tag=robotedu-21",
+          "titre": "SONOFF SNZB-02D Mini Capteur ZigBee de Température et d'humidité Intelligent, Thermomètre Hygrometre Intérieur, écran LCD, Actualisation 5S, Compatible avec Alexa/Google Home/Home Assistant",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "12,08 €"
+        },
+        "uk": {
+          "url": "https://www.amazon.co.uk/dp/B0BYZP8NK2?tag=roboteduuk-21",
+          "titre": "SONOFF SNZB-02D Zigbee LCD Smart Temperature Humidity Sensor,Works with Alexa/Google Home, SONOFF ZigBee Bridge Is Required, Battery Is Included",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "£11.59"
+        },
+        "de": {
+          "url": "https://www.amazon.de/dp/B0BYZP8NK2?tag=robotedude-21",
+          "titre": "SONOFF SNZB-02D Zigbee Temperatur- und Feuchtigkeitssensor,Zigbee LCD Smart Thermometer Hygrometer,Zigbee Hub Erforderlich,Temperature Humidity Sensor Kompatibel mit Alexa/Google Home/Home Assistant",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "10,71 €"
+        },
+        "es": {
+          "url": "https://www.amazon.es/dp/B0BYZP8NK2?tag=robotedues-21",
+          "titre": "SONOFF SNZB-02D Zigbee LCD Sensor Inteligente de Temperatura y Humedad,Termómetro Higrometro Digital para Interior,Compatible Alexa/Google Home,SONOFF ZigBee Hub Requerido (1PCS)",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "9,90 €"
+        },
+        "us": {
+          "url": "https://www.amazon.com/dp/B0BYZP8NK2?tag=roboteduus-20",
+          "titre": "SONOFF Zigbee Indoor Temperature Humidity Sensor, SNZB-02D LCD Zigbee Thermometer Hygrometer, Works with Alexa & Google Home for Remote Monitoring and Home Automation, ZigBee 3.0 Hub Required, 1-Pack",
+          "releve": "2026-12-16",
+          "releveIso": "2026-12-16T05:26:08.316Z",
+          "prix": "$15.90"
+        },
+        "nl": {
+          "url": "https://www.amazon.nl/dp/B0BYZP8NK2?tag=robotedunl-21",
+          "titre": "SONOFF SNZB-02D Mini Capteur ZigBee de Température et d'humidité Intelligent, Thermomètre Hygrometre Intérieur, écran LCD, Actualisation 5S, Compatible avec Alexa/Google Home/Home Assistant",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "€ 12,08"
+        }
+      }
+    },
+    "B0CDY2962D": {
+      "image": "/images/amazon/B0CDY2962D.jpg",
+      "w": 500,
+      "h": 500,
+      "marches": {
+        "fr": {
+          "url": "https://www.amazon.fr/dp/B0CDY2962D?tag=robotedu-21",
+          "titre": "Homey - Pro Ethernet Adapter",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "29,00 €"
+        },
+        "uk": {
+          "url": "https://www.amazon.co.uk/dp/B0CDY2962D?tag=roboteduuk-21",
+          "titre": "Homey Pro USB-C to Ethernet Adapter",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "£15.36"
+        },
+        "it": {
+          "url": "https://www.amazon.it/dp/B0CDY2962D?tag=roboteduit-21",
+          "titre": "Homey Adattatore da USB-C a Ethernet Pro",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "29,00 €"
+        },
+        "es": {
+          "url": "https://www.amazon.es/dp/B0CDY2962D?tag=robotedues-21",
+          "titre": "Homey - Pro Ethernet Adapter",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z"
+        },
+        "nl": {
+          "url": "https://www.amazon.nl/dp/B0CDY2962D?tag=robotedunl-21",
+          "titre": "Homey - Pro Ethernet Adapter",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "€ 29,00"
+        }
+      }
+    },
+    "B09S2PNYTY": {
+      "image": "/images/amazon/B09S2PNYTY.jpg",
+      "w": 500,
+      "h": 500,
+      "marches": {
+        "fr": {
+          "url": "https://www.amazon.fr/dp/B09S2PNYTY?tag=robotedu-21",
+          "titre": "Crucial RAM DDR5 32Go Kit (2x16Go) 4800MHz SODIMM, Mémoire pour Ordinateur Portable, Mini PC, Memoire Haute Performance, CL40 - CT2K16G48C40S5",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "611,59 €"
+        },
+        "uk": {
+          "url": "https://www.amazon.co.uk/dp/B09S2PNYTY?tag=roboteduuk-21",
+          "titre": "Crucial DDR5 RAM 32GB Kit (2x16GB) 4800MHz SODIMM, Laptop Computer Memory, Mini PC, CL40 - CT2K16G48C40S5",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "£499"
+        },
+        "de": {
+          "url": "https://www.amazon.de/dp/B09S2PNYTY?tag=robotedude-21",
+          "titre": "Crucial DDR5 RAM 32GB Kit (2x16GB) 4800MHz SODIMM, Arbeitsspeicher für Laptop/Notebook, Mini PC, CL40 - CT2K16G48C40S5",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "564,99 €"
+        },
+        "it": {
+          "url": "https://www.amazon.it/dp/B09S2PNYTY?tag=roboteduit-21",
+          "titre": "Crucial RAM DDR5 32GB Kit (2x16GB) 4800MHz SODIMM, Memoria per PC Laptop/Notebook, Mini PC, CL40 - CT2K16G48C40S5",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "563,74 €"
+        },
+        "es": {
+          "url": "https://www.amazon.es/dp/B09S2PNYTY?tag=robotedues-21",
+          "titre": "Crucial RAM DDR5 32GB Kit (2x16GB) 4800MHz SODIMM, Memoria para Ordenador Portátil/Laptop, Mini PC, CL40 - CT2K16G48C40S5",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "699,89 €"
+        },
+        "nl": {
+          "url": "https://www.amazon.nl/dp/B09S2PNYTY?tag=robotedunl-21",
+          "titre": "Crucial RAM DDR5 32Go Kit (2x16Go) 4800MHz SODIMM, Mémoire pour Ordinateur Portable, Mini PC, Memoire Haute Performance, CL40 - CT2K16G48C40S5",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "€ 611,59"
+        }
+      }
+    },
+    "B0DGH2FH7T": {
+      "image": "/images/amazon/B0DGH2FH7T.jpg",
+      "w": 500,
+      "h": 500,
+      "marches": {
+        "fr": {
+          "url": "https://www.amazon.fr/dp/B0DGH2FH7T?tag=robotedu-21",
+          "titre": "Samsung SSD Interne 990 Evo Plus MZ-V9S1T0BW, NVMe 2.0 PCIe 4.0 x 4/5.0x2, 1 to, Vitesse de Lecture jusqu'à 7150 Mo/s, Idéal pour Le Gaming et la bureautique",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z"
+        },
+        "uk": {
+          "url": "https://www.amazon.co.uk/dp/B0DGH2FH7T?tag=roboteduuk-21",
+          "titre": "Samsung 990 EVO Plus, 1TB, PCIe 4.0 x4 / 5.0 x2, NVMe2.0 (up to 7150 MB/s), NVMe M.2 (2280), Internal Solid State Drive (SSD), MZ-V9S1T0BW",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "£214.98"
+        },
+        "de": {
+          "url": "https://www.amazon.de/dp/B0DGH2FH7T?tag=robotedude-21",
+          "titre": "Samsung 990 EVO Plus NVMe M.2 SSD, 1 TB, MZ-V9S1T0BW | PCIe 4.0 x4 / PCIe 5.0 x2, 7.150 MB/s Lesen, 6.300 MB/s Schreiben, Interne Festplatte für Gaming, Grafikbearbeitung",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z",
+          "prix": "257,34 €"
+        },
+        "it": {
+          "url": "https://www.amazon.it/dp/B0DGH2FH7T?tag=roboteduit-21",
+          "titre": "Samsung Memorie MZ-V9S1T0BW 990 EVO Plus SSD Interno da 1TB PCIe Gen 4.0 x4 / 5.0 x2 NVMe 2.0, memoria progettata per professionisti e giocatori occasionali, compatibile con PC",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z"
+        },
+        "es": {
+          "url": "https://www.amazon.es/dp/B0DGH2FH7T?tag=robotedues-21",
+          "titre": "SAMSUNG 990 EVO Plus 1TB hasta 7,150 MB/s PCIe 4.0 x4/ 5.0 x2 NVMe M.2(2280) Disco Duro Interno (SSD) (MZ-V9S1T0BW)",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z"
+        },
+        "us": {
+          "url": "https://www.amazon.com/dp/B0DGH2FH7T?tag=roboteduus-20",
+          "titre": "Samsung Internal SSD 990 Evo Plus NVMe M.2 PCIe 4.0 x 4/5.0x2, 1 TB, Read Speed up to 7150MB/s, Intelligent Turbo Write 2.0, Perfect for Gaming and Working, MZ-V9S1T0BW",
+          "releve": "2026-12-16",
+          "releveIso": "2026-12-16T05:26:08.316Z"
+        },
+        "nl": {
+          "url": "https://www.amazon.nl/dp/B0DGH2FH7T?tag=robotedunl-21",
+          "titre": "Samsung SSD Interne 990 Evo Plus MZ-V9S1T0BW, NVMe 2.0 PCIe 4.0 x 4/5.0x2, 1 to, Vitesse de Lecture jusqu'à 7150 Mo/s, Idéal pour Le Gaming et la bureautique",
+          "releve": "2026-12-18",
+          "releveIso": "2026-12-18T05:25:49.086Z"
+        }
+      }
     }
   }
 }
