@@ -824,7 +824,9 @@ def tf_layout_hero(s, rep):
     r = find_el(s, '<header class="baisses-entete"')
     if r:
         so = BeautifulSoup(s[r[0]:r[1]], 'html.parser')
-        s = s[:r[0]] + ph_head(inner(so.h1), inner(so.select_one('.baisses-chapo')), inner(so.select_one('.baisses-maj'))) + s[r[1]:]
+        maj = inner(so.select_one('.baisses-maj'))
+        by = f'<span data-baisses-date>{maj}</span>' if maj else ''
+        s = s[:r[0]] + ph_head(inner(so.h1), inner(so.select_one('.baisses-chapo')), by) + s[r[1]:]
         rep['blocs'].append('A9'); return s
     m = re.search(r'(<div class="pp"[^>]*>(?:<p class="pp-fil"[^>]*>.*?</p>)?)(<h1[^>]*>(.*?)</h1>)(\s*<p class="pp-chapo"[^>]*>(.*?)</p>)?', s, re.S)
     if m:
