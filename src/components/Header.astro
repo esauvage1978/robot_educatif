@@ -475,7 +475,7 @@ const menuCloseLabel = isNl
 				navMorePanel.insertBefore(last, navMorePanel.firstChild);
 				navMore.hidden = false;
 			}
-			navMain.style.overflow = 'hidden';
+			navMain.style.overflow = 'visible';
 			navMore.hidden = navMorePanel.childElementCount === 0;
 		}
 		function schedule() {
@@ -579,7 +579,7 @@ const menuCloseLabel = isNl
 		flex: 1 1 auto;
 		margin-left: 0.35rem;
 		flex-wrap: nowrap;
-		overflow: hidden;
+		overflow: visible;
 	}
 
 	.internal-links :global(a),
