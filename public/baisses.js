@@ -144,6 +144,13 @@
     });
     sel.value = noms.indexOf(courant) !== -1 ? courant : '';
   }
+  function majDateAffichee(genereLe) {
+    var noeud = document.getElementById('baisses-maj-date');
+    if (!noeud || !genereLe || !/^\d{4}-\d{2}-\d{2}$/.test(genereLe)) return;
+    noeud.textContent = dateLongue(genereLe);
+    noeud.hidden = false;
+    noeud.setAttribute('data-genere', genereLe);
+  }
   function majFlux(data) {
     document.querySelectorAll('[data-flux-mid]').forEach(function (cell) {
       var mid = cell.getAttribute('data-flux-mid');
@@ -159,6 +166,7 @@
     var grille = document.getElementById('grille-baisses');
     var form = document.getElementById('filtres-baisses');
     majFlux(data);
+    if (data && data.genereLe) majDateAffichee(data.genereLe);
     if (!grille) return;
     produits = produits.slice().sort(function (a, b) { return b.ratio - a.ratio || b.ecart - a.ecart || String(a.nom).localeCompare(b.nom, lang); });
     grille.replaceChildren();
@@ -178,7 +186,7 @@
       var pct = document.createElement('p');
       pct.className = 'baisse-pct';
       var badge = document.createElement('span');
-      badge.textContent = '−' + pourcent(p.ratio) + ' %';
+      badge.textContent = '−' + pourcent(p.ratio) + '\u00a0%';
       pct.appendChild(badge);
       li.appendChild(pct);
       if (imageOk(p.image)) {
@@ -186,10 +194,15 @@
         img.className = 'photo-baisse';
         img.src = p.image;
         img.alt = p.nom;
-        img.width = 480;
-        img.height = 360;
+        img.width = 640;
+        img.height = 480;
         img.loading = 'lazy';
         li.appendChild(img);
+      } else {
+        var vide = document.createElement('div');
+        vide.className = 'photo-baisse photo-baisse-vide';
+        vide.setAttribute('aria-hidden', 'true');
+        li.appendChild(vide);
       }
       var marque = document.createElement('p');
       marque.className = 'baisse-marque';
@@ -201,21 +214,32 @@
       li.appendChild(h);
       var prix = document.createElement('p');
       prix.className = 'baisse-prix';
-      prix.textContent = montant(p.prix, p.devise) + (p.stock === '1' ? ' · ' + T.stock : '');
+      var strong = document.createElement('strong');
+      strong.textContent = montant(p.prix, p.devise);
+      prix.appendChild(strong);
+      var ref = document.createElement('s');
+      ref.textContent = montant(p.reference, p.devise);
+      prix.appendChild(ref);
       li.appendChild(prix);
-      var compare = document.createElement('p');
-      compare.className = 'baisse-comparaison';
-      compare.textContent = montant(p.reference, p.devise) + ' — ' + base(p) + '. ' + T.ecart.replace('{montant}', montant(p.ecart, p.devise)).replace('{pct}', pourcent(p.ratio));
-      li.appendChild(compare);
+      var ecart = document.createElement('p');
+      ecart.className = 'baisse-ecart';
+      ecart.textContent = T.ecart.replace('{montant}', montant(p.ecart, p.devise)).replace('{pct}', pourcent(p.ratio));
+      li.appendChild(ecart);
+      var baseLigne = document.createElement('p');
+      baseLigne.className = 'baisse-base';
+      baseLigne.textContent = base(p) + (p.stock === '1' ? ' · ' + T.stock : '');
+      li.appendChild(baseLigne);
       if (p.marche === 'us' && geo === 'en') {
         var note = document.createElement('p');
-        note.className = 'baisse-marche';
+        note.className = 'baisse-base';
         note.textContent = T.us;
         li.appendChild(note);
       }
+      var lienBloc = document.createElement('p');
+      lienBloc.className = 'baisse-lien';
       var a = document.createElement('a');
       a.href = p.href;
-      a.rel = 'sponsored noopener';
+      a.rel = 'sponsored nofollow noopener';
       a.target = '_blank';
       a.className = 'lien-baisse';
       a.setAttribute('data-affilie', 'oui');
@@ -224,8 +248,12 @@
       a.setAttribute('data-product-category', 'baisse-prix');
       a.setAttribute('data-page-type', 'baisses');
       a.setAttribute('data-cta-placement', 'carte');
-      a.textContent = T.voir.replace('{nom}', nom) + ' · ' + T.lienAff;
-      li.appendChild(a);
+      a.textContent = T.voir.replace('{nom}', nom);
+      lienBloc.appendChild(a);
+      var aff = document.createElement('span');
+      aff.textContent = ' · ' + T.lienAff;
+      lienBloc.appendChild(aff);
+      li.appendChild(lienBloc);
       grille.appendChild(li);
     });
     syncMarques();
@@ -251,12 +279,25 @@
     .then(function (data) {
       if (!data || data.version !== 1 || data.amazonExclu !== true) return;
       var produits = (data.produits || []).filter(function (p) { return frais(p.releve, auj) && visible(p) && hrefOk(p.href); });
-      if ((data.genereLe || '') === (el.getAttribute('data-genere') || '') && el.getAttribute('data-genere')) {
+      var grille = document.getElementById('grille-baisses');
+      var grillePrete = grille && grille.querySelector('.carte-baisse');
+      if (
+        (data.genereLe || '') === (el.getAttribute('data-genere') || '') &&
+        el.getAttribute('data-genere') &&
+        grillePrete
+      ) {
         majFlux(data);
+        majDateAffichee(data.genereLe);
         return;
       }
       rendre(data, produits);
       if (data.genereLe) el.setAttribute('data-genere', data.genereLe);
     })
-    .catch(function () {});
+    .catch(function () {
+      var etat = document.getElementById('baisses-etat');
+      var grille = document.getElementById('grille-baisses');
+      if (etat && grille && !grille.querySelector('.carte-baisse') && !etat.textContent) {
+        etat.textContent = T.majVide || T.vide;
+      }
+    });
 })();
