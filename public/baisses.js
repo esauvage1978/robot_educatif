@@ -80,11 +80,41 @@
     if (geo === 'ca') return devise === 'CAD' ? 'en-US' : 'en-CA';
     return { fr: 'fr-FR', en: 'en-US', de: 'de-DE', it: 'it-IT', es: 'es-ES', nl: 'nl-NL' }[lang] || 'fr-FR';
   }
+  function marchePage() {
+    var seg = (location.pathname.split('/')[1] || '').toLowerCase();
+    if (['fr-ca', 'en', 'uk', 'ca', 'de', 'es', 'it', 'nl'].indexOf(seg) !== -1) return seg;
+    var htmlLang = '';
+    try {
+      htmlLang = (document.documentElement.getAttribute('lang') || '').toLowerCase().replace('_', '-');
+    } catch (e) {}
+    if (htmlLang === 'fr-ca' || htmlLang.indexOf('fr-ca') === 0) return 'fr-ca';
+    if (htmlLang.indexOf('fr') === 0) return 'fr';
+    if (htmlLang === 'en-gb') return 'uk';
+    if (htmlLang.indexOf('en') === 0) return geo === 'ca' ? 'ca' : geo === 'uk' ? 'uk' : 'en';
+    if (htmlLang.indexOf('de') === 0) return 'de';
+    if (htmlLang.indexOf('es') === 0) return 'es';
+    if (htmlLang.indexOf('it') === 0) return 'it';
+    if (htmlLang.indexOf('nl') === 0) return 'nl';
+    return geo;
+  }
+  function localePourDate() {
+    var m = marchePage();
+    if (m === 'fr') return 'fr-FR';
+    if (m === 'fr-ca') return 'fr-CA';
+    if (m === 'uk') return 'en-GB';
+    if (m === 'ca') return 'en-CA';
+    if (m === 'en') return 'en-US';
+    if (m === 'de') return 'de-DE';
+    if (m === 'es') return 'es-ES';
+    if (m === 'it') return 'it-IT';
+    if (m === 'nl') return 'nl-NL';
+    return locale();
+  }
   function montant(n, devise) {
     return new Intl.NumberFormat(locale(devise), { style: 'currency', currency: devise }).format(n);
   }
   function dateLongue(iso) {
-    return new Intl.DateTimeFormat(locale(), { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(iso + 'T00:00:00Z'));
+    return new Intl.DateTimeFormat(localePourDate(), { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(iso + 'T00:00:00Z'));
   }
   function pourcent(ratio) {
     var pct = Math.round(ratio * 1000) / 10;
@@ -145,11 +175,23 @@
     sel.value = noms.indexOf(courant) !== -1 ? courant : '';
   }
   function majDateAffichee(genereLe) {
-    var noeud = document.getElementById('baisses-maj-date');
-    if (!noeud || !genereLe || !/^\d{4}-\d{2}-\d{2}$/.test(genereLe)) return;
-    noeud.textContent = dateLongue(genereLe);
-    noeud.hidden = false;
-    noeud.setAttribute('data-genere', genereLe);
+    if (!genereLe || !/^\d{4}-\d{2}-\d{2}$/.test(genereLe)) return;
+    var texte = dateLongue(genereLe);
+    var vus = [];
+    function touch(noeud) {
+      if (!noeud || vus.indexOf(noeud) !== -1) return;
+      vus.push(noeud);
+      noeud.textContent = texte;
+      noeud.hidden = false;
+      noeud.setAttribute('data-genere', genereLe);
+    }
+    touch(document.getElementById('baisses-maj-date'));
+    document.querySelectorAll('.baisses-maj, [data-baisses-date]').forEach(touch);
+    var heroBy = document.querySelector('main .ph-head.rxm-ph .by');
+    if (heroBy) {
+      var cible = heroBy.querySelector('[data-baisses-date]') || heroBy;
+      touch(cible);
+    }
   }
   function majFlux(data) {
     document.querySelectorAll('[data-flux-mid]').forEach(function (cell) {

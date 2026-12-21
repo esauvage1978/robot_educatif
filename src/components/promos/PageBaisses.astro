@@ -64,9 +64,9 @@ const chapo = explication ? T.chapoExplication : T.chapo;
     <h1>{h1}</h1>
     <p class="baisses-chapo">{chapo}</p>
     {genereLe && !explication && (
-      <p class="baisses-maj" id="baisses-maj-date" data-genere={genereLe}>{formaterDate(genereLe, lang)}</p>
+      <p class="baisses-maj" id="baisses-maj-date" data-baisses-date data-genere={genereLe}>{formaterDate(genereLe, lang)}</p>
     )}
-    {!genereLe && !explication && <p class="baisses-maj" id="baisses-maj-date" hidden></p>}
+    {!genereLe && !explication && <p class="baisses-maj" id="baisses-maj-date" data-baisses-date hidden></p>}
   </header>
 
   {!explication && (
