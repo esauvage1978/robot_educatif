@@ -36,6 +36,9 @@ public/cron/historique.json
 public/cron/*.tmp
 prive/
 
+# SQLite compteur de vues (fallback local sous public/api)
+public/api/.data/
+
 # Sauvegardes locales
 *.bak-*
 
