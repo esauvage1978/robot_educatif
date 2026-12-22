@@ -26,6 +26,8 @@ interface Props {
 	faqSchema?: { question: string; answer: string }[];
 	/** Chemin image produit (public/) pour JSON-LD et illustration */
 	heroImage?: string;
+	/** Masquer le bandeau diagnostic domotique (outils robot). */
+	hideResolutionBanner?: boolean;
 }
 
 const {
@@ -38,6 +40,7 @@ const {
 	hubPath = '/meilleur-robot-programmable-enfant-2026/',
 	faqSchema = [],
 	heroImage,
+	hideResolutionBanner = false,
 } = Astro.props;
 const displayDate = updatedDate ?? pubDate;
 const articleSlug = articlePath.replace(/^\/(fr\/)?/, '').replace(/\/$/, '');
@@ -123,7 +126,7 @@ const breadcrumbJsonLd = [
 					</p>
 				</header>
 				<div class="article-content prose">
-					<ToolResolutionBanner variant="to-troubleshooting" />
+					{!hideResolutionBanner && <ToolResolutionBanner variant="to-troubleshooting" />}
 					<slot />
 					<EditorialReadAlso pathname={articlePath} />
 				</div>
