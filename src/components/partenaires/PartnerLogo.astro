@@ -13,22 +13,40 @@ interface Props {
 const { slug, nom, groupe, class: className, hub = false } = Astro.props;
 const logo = resolvePartnerLogo({ slug, nom, groupe });
 const alt = `${nom}`;
-
-const mark = logo.src ? (
-	<img
-		class:list={['pp-logo', className]}
-		src={logo.src}
-		alt={alt}
-		width="112"
-		height="56"
-		loading="lazy"
-		decoding="async"
-	/>
-) : (
-	<span class:list={['pp-logo', 'pp-monogram', className]} role="img" aria-label={alt}>
-		{logo.initials}
-	</span>
-);
 ---
 
-{hub ? <span class="pp-logo-box">{mark}</span> : mark}
+{
+	hub ? (
+		<span class="pp-logo-box">
+			{logo.src ? (
+				<img
+					class:list={['pp-logo', className]}
+					src={logo.src}
+					alt={alt}
+					width="112"
+					height="56"
+					loading="lazy"
+					decoding="async"
+				/>
+			) : (
+				<span class:list={['pp-logo', 'pp-monogram', className]} role="img" aria-label={alt}>
+					{logo.initials}
+				</span>
+			)}
+		</span>
+	) : logo.src ? (
+		<img
+			class:list={['pp-logo', className]}
+			src={logo.src}
+			alt={alt}
+			width="112"
+			height="56"
+			loading="lazy"
+			decoding="async"
+		/>
+	) : (
+		<span class:list={['pp-logo', 'pp-monogram', className]} role="img" aria-label={alt}>
+			{logo.initials}
+		</span>
+	)
+}
