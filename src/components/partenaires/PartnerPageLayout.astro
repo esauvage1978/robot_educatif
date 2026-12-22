@@ -1,0 +1,92 @@
+---
+import '../../styles/global.css';
+import '../../styles/dark-mobile-surfaces-fix.css';
+import BaseHead from '../BaseHead.astro';
+import Footer from '../Footer.astro';
+import Header from '../Header.astro';
+import PageColumns from '../PageColumns.astro';
+import FormattedDate from '../FormattedDate.astro';
+import StructuredDataArticle from '../StructuredDataArticle.astro';
+import StructuredDataFaq from '../StructuredDataFaq.astro';
+import RxmAssets from './RxmAssets.astro';
+import { ARTICLE_AUTHOR } from '../../consts';
+
+interface Props {
+	lang: string;
+	title: string;
+	description: string;
+	articleSlug: string;
+	pubDate: Date;
+	updatedDate: Date;
+	faqSchema: { question: string; answer: string }[];
+	noIndexFollow?: boolean;
+}
+
+const { lang, title, description, articleSlug, pubDate, updatedDate, faqSchema, noIndexFollow = false } = Astro.props;
+const htmlLang = ({ fr: 'fr', en: 'en', de: 'de', it: 'it', es: 'es', nl: 'nl' } as Record<string, string>)[lang] || 'fr';
+const dateLabel =
+	lang === 'fr'
+		? 'Mis à jour le'
+		: lang === 'de'
+			? 'Aktualisiert am'
+			: lang === 'en'
+				? 'Updated'
+				: lang === 'es'
+					? 'Actualizado el'
+					: lang === 'it'
+						? 'Aggiornato il'
+						: 'Bijgewerkt op';
+const dateLocale =
+	htmlLang === 'en' ? 'en-GB' : htmlLang === 'nl' ? 'nl-NL' : `${htmlLang}-${htmlLang === 'de' ? 'DE' : htmlLang === 'it' ? 'IT' : htmlLang === 'es' ? 'ES' : 'FR'}`;
+---
+
+<!doctype html>
+<html lang={htmlLang}>
+	<head>
+		<BaseHead
+			title={title}
+			description={description}
+			ogType="article"
+			pubDate={pubDate}
+			updatedDate={updatedDate}
+			noIndexFollow={noIndexFollow}
+		/>
+		<RxmAssets />
+		<StructuredDataArticle
+			title={title}
+			description={description}
+			pubDate={pubDate}
+			updatedDate={updatedDate}
+			articleSlug={articleSlug}
+		/>
+		<StructuredDataFaq items={faqSchema} />
+	</head>
+	<body class="rxm catalog-pilot rxm-layout">
+		<Header />
+		<main>
+			<PageColumns sommaire={false}>
+				<p class="pp-meta">
+					{dateLabel}{' '}
+					<FormattedDate date={updatedDate} locale={dateLocale} /> · {ARTICLE_AUTHOR}
+				</p>
+				<slot />
+			</PageColumns>
+		</main>
+		<Footer />
+		<script src="/rxm/rxm-v1.js" defer></script>
+	</body>
+</html>
+
+<style is:global>
+	.rxm-layout .page-layout--sans-sommaire {
+		display: block;
+		width: min(1180px, 100%);
+		margin-inline: auto;
+	}
+	.rxm-layout .pp-meta {
+		font-size: 0.9rem;
+		color: rgb(var(--gray-dark));
+		margin: 0 0 1rem;
+		max-width: 760px;
+	}
+</style>

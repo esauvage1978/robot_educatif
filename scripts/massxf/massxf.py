@@ -281,7 +281,7 @@ def tf_footer(s, L, rep):
 # ------------------------------------------------------------------ C5 À lire aussi
 def readalso_html(seg, L, rep):
     soup = BeautifulSoup(seg, 'html.parser')
-    era = soup.select_one('section.editorial-read-also')
+    era = soup.select_one('section.editorial-read-also') or soup.select_one('div.editorial-read-also')
     h2o = soup.select_one('#gt-readalso-title') or soup.select_one('section.gt-readalso > h2')
     h2i = soup.select_one('#editorial-read-also-title') or (era.h2 if era else None)
     h = h2o or h2i
@@ -871,9 +871,25 @@ def tf_layout(s, url, L, rep):
     s = tf_layout_hero(s, rep)
     # C5
     r = find_el(s, '<section class="editorial-read-also"')
+    if not r:
+        r = find_el(s, '<div class="editorial-read-also"')
     if r:
         h = readalso_html(s[r[0]:r[1]], L, rep)
         if h: s = s[:r[0]] + h + s[r[1]:]
+    while True:
+        extra = find_el(s, '<section class="editorial-read-also"') or find_el(s, '<div class="editorial-read-also"')
+        if not extra:
+            break
+        rep['notes'].append('C5 doublon editorial-read-also retiré')
+        s = s[:extra[0]] + s[extra[1]:]
+    first_gt = s.find('<section class="gt-readalso rx')
+    if first_gt >= 0:
+        while True:
+            dup = find_el(s, '<section class="gt-readalso rx', first_gt + 1)
+            if not dup:
+                break
+            rep['notes'].append('C5 doublon gt-readalso retiré')
+            s = s[:dup[0]] + s[dup[1]:]
     # C2 / C1 isolés
     r = find_el(s, '<section id="pr-widget"')
     if r:

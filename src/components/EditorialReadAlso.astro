@@ -76,7 +76,7 @@ let cards = resolveRelatedThumbs(merged.slice(0, MAX_CARDS), path, allPosts, dom
 }));
 ---
 
-<div class="editorial-read-also" data-pagefind-ignore="all" aria-labelledby="gt-readalso-title">
+<section class="editorial-read-also" data-pagefind-ignore="all" aria-labelledby="gt-readalso-title">
 	<h2 id="gt-readalso-title" class="gt-h2">{heading}</h2>
 	<ul class="gt-readalso__grid">
 		{cards.map((link) => (
@@ -95,7 +95,7 @@ let cards = resolveRelatedThumbs(merged.slice(0, MAX_CARDS), path, allPosts, dom
 			</li>
 		))}
 	</ul>
-</div>
+</section>
 
 <style>
 	.editorial-read-also {
