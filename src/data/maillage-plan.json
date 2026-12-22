@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-19T13:52:32.682Z",
-  "pageCount": 1301,
+  "pageCount": 1299,
   "outbound": {
     "/about/": [
       {
@@ -3120,12 +3120,12 @@
         "title": "Pieces Detachees Capteurs Compatibles Moins Cher"
       },
       {
-        "href": "/domotique/rubrique/esp32/",
-        "title": "Esp32"
-      },
-      {
         "href": "/domotique/tendances-domotique-2027-ces-mmwave-ia-locale-energie-sans-abonnement/",
         "title": "Tendances domotique 2027 : CES, mmWave, IA locale et énergie sans abonnement"
+      },
+      {
+        "href": "/domotique/rubrique/esp32/",
+        "title": "Esp32"
       }
     ],
     "/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/": [
@@ -3168,34 +3168,6 @@
       {
         "href": "/domotique/code-erreur/arduino-uno-r3-getsync/",
         "title": "Arduino Uno R3 — avrdude stk500_getsync(): not in sync"
-      }
-    ],
-    "/domotique/projets-esp32/_Esp32ProjectDetail/": [
-      {
-        "href": "/domotique/raspberry-pi-detecteur-presence-pir-eclairage/",
-        "title": "Capteur PIR HC-SR501 sur Raspberry Pi : éclairage via MQTT"
-      },
-      {
-        "href": "/domotique/diagnostic-par-symptome/",
-        "title": "Diagnostic PAR Symptome"
-      },
-      {
-        "href": "/domotique/meilleur-dongle-zigbee-home-assistant/",
-        "title": "Meilleure clé Zigbee pour Home Assistant 2026 : comparatif"
-      }
-    ],
-    "/domotique/projets-esp32/_Esp32ProjectGuideLayout/": [
-      {
-        "href": "/domotique/rubrique/guides-achat/",
-        "title": "Guides d'achat domotique : clés Zigbee, prises, capteurs, caméras"
-      },
-      {
-        "href": "/domotique/code-erreur/aqara-p2-matter-pase-timeout/",
-        "title": "Aqara P2 — échec Matter (timeout PASE / Thread)"
-      },
-      {
-        "href": "/domotique/test-gmktec-m6-ultra-serveur-domotique-home-assistant/",
-        "title": "Test GMKtec M6 Ultra en serveur domotique : Home Assistant, Homey et assistant vocal local"
       }
     ],
     "/domotique/projets-esp32/": [
@@ -12790,8 +12762,8 @@
         "title": "Robot aspirateur compatible Home Assistant : quelles marques s'intègrent, et comment"
       },
       {
-        "href": "/marques/",
-        "title": "Nos pages Marque : Makeblock, Matatalab, ELEGOO, LEGO, Raspberry Pi, SONOFF"
+        "href": "/domotique/matter-1-6-nouveautes-nfc-maison-connectee/",
+        "title": "Matter 1.6 (17 juin 2026) : NFC, multi-admin et impact sur votre maison connectée"
       }
     ],
     "/programmation/arduino-c/": [
@@ -13498,8 +13470,8 @@
         "title": "Quel Robot Educatif Choisir"
       },
       {
-        "href": "/marque-sonoff/",
-        "title": "SONOFF : notre avis Zigbee pour Home Assistant"
+        "href": "/logiciel-mblock-makeblock-mbot-quel-choisir/",
+        "title": "mBlock 5, app ou Python : quel logiciel pour mBot ?"
       }
     ],
     "/activite-mbot-faire-clignoter-les-leds/": [
@@ -13596,8 +13568,8 @@
         "title": "Carnet Todo en Python (4/6) — menu en ligne de commande"
       },
       {
-        "href": "/quel-robot-acheter-enfant-5-ans-guide-achat/",
-        "title": "Robot enfant 5 ans sans écran : Botley, Bee-Bot ou Code & Go"
+        "href": "/marques/",
+        "title": "Nos pages Marque : Makeblock, Matatalab, ELEGOO, LEGO, Raspberry Pi, SONOFF"
       }
     ],
     "/c-arduino-boucles-timing/": [
@@ -13630,16 +13602,16 @@
     ],
     "/c-arduino-environnement-structure-sketch/": [
       {
-        "href": "/marque-sonoff/",
-        "title": "SONOFF : notre avis Zigbee pour Home Assistant"
-      },
-      {
         "href": "/python-pendu-4-boucle-partie/",
         "title": "Le pendu en Python (4/6) — boucle de partie et validation"
       },
       {
         "href": "/python-pendu-1-cahier-mot-masque/",
         "title": "Le pendu en Python (1/6) — cahier des charges et mot masqué"
+      },
+      {
+        "href": "/python-fichiers-texte/",
+        "title": "Python — lire et écrire des fichiers texte"
       }
     ],
     "/c-arduino-fonctions-modularite-bonnes-pratiques/": [
@@ -13798,16 +13770,16 @@
     ],
     "/idees-cadeaux-robotique-noel-rentree-anniversaire/": [
       {
-        "href": "/domotique/projets-esp32/_Esp32ProjectGuideLayout/",
-        "title": "_Esp32ProjectGuideLayout"
-      },
-      {
         "href": "/domotique/code-erreur/switchbot-curtain-timeout/",
         "title": "SwitchBot Curtain — timeout moteur"
       },
       {
         "href": "/mise-en-route-raspberry-pi-3-modele-b/",
         "title": "Mise en route Raspberry Pi 3 : installation complète"
+      },
+      {
+        "href": "/generateur-fiche-seance-robotique-pdf/",
+        "title": "Generateur Fiche Seance Robotique PDF"
       }
     ],
     "/idees-projets-mbot-rapides-une-heure/": [
@@ -13862,8 +13834,8 @@
         "title": "ESPHome — API noise handshake failed"
       },
       {
-        "href": "/marques/",
-        "title": "Nos pages Marque : Makeblock, Matatalab, ELEGOO, LEGO, Raspberry Pi, SONOFF"
+        "href": "/outil-quel-robot-enfant/",
+        "title": "Outil Quel Robot Enfant"
       }
     ],
     "/kit-robotique-adulte-debutant/": [
@@ -14096,12 +14068,12 @@
         "title": "Caméra de surveillance extérieure solaire : bien choisir (ieGeek S7, ZY-C2, ZS-GX4S, ZY-G4)"
       },
       {
-        "href": "/activite-scratch-le-carre/",
-        "title": "Activité Scratch : dessiner un carré, première leçon"
+        "href": "/marque-sonoff/",
+        "title": "SONOFF : notre avis Zigbee pour Home Assistant"
       },
       {
-        "href": "/domotique/code-erreur/arduino-uno-r3-getsync/",
-        "title": "Arduino Uno R3 — avrdude stk500_getsync(): not in sync"
+        "href": "/activite-scratch-le-carre/",
+        "title": "Activité Scratch : dessiner un carré, première leçon"
       }
     ],
     "/mbot-avis-faut-il-acheter-pour-un-enfant/": [
@@ -14992,12 +14964,12 @@
         "title": "Python — variables et affichage (print)"
       },
       {
-        "href": "/domotique/code-erreur/homey-mini-cloud-bridge-timeout/",
-        "title": "Homey — Cloud Bridge disconnected / ETIMEDOUT"
+        "href": "/marque-sonoff/",
+        "title": "SONOFF : notre avis Zigbee pour Home Assistant"
       },
       {
-        "href": "/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/",
-        "title": "Matrice Compatibilite Home Assistant Homey Zigbee Matter"
+        "href": "/domotique/code-erreur/homey-mini-cloud-bridge-timeout/",
+        "title": "Homey — Cloud Bridge disconnected / ETIMEDOUT"
       }
     ],
     "/python-pendu-3-affichage-lettres/": [
@@ -15052,8 +15024,8 @@
         "title": "Déballage Arduino Alvik (partie 1) : boîte, tour du propriétaire et premiers pas sans écran"
       },
       {
-        "href": "/domotique/code-erreur/homey-matter-failed/",
-        "title": "Homey — « Matter pairing failed »"
+        "href": "/marque-sonoff/",
+        "title": "SONOFF : notre avis Zigbee pour Home Assistant"
       }
     ],
     "/python-puissance-4-1-cahier-grille/": [
@@ -15272,12 +15244,12 @@
         "title": "Programmation — Python, Arduino et projets"
       },
       {
-        "href": "/domotique/projets-esp32/_Esp32ProjectGuideLayout/",
-        "title": "_Esp32ProjectGuideLayout"
-      },
-      {
         "href": "/domotique/code-erreur/tapo-c220-rtsp-401/",
         "title": "Tapo C220 — flux RTSP/ONVIF coupé (Error 401)"
+      },
+      {
+        "href": "/tableau-reglages-capteurs-mbot2-depannage/",
+        "title": "Tableau Reglages Capteurs Mbot2 Depannage"
       }
     ],
     "/quel-robot-educatif-entre-200-et-500-euros-guide-2026/": [
@@ -15388,8 +15360,8 @@
         "title": "Robots Aspirateurs"
       },
       {
-        "href": "/domotique/projets-esp32/_Esp32ProjectDetail/",
-        "title": "_Esp32ProjectDetail"
+        "href": "/domotique/code-erreur/shelly-pro-3em-negative-power/",
+        "title": "Shelly Pro 3EM — puissance négative (CT)"
       }
     ],
     "/robot-educatif-codey-rocky-makeblock/": [
@@ -15800,16 +15772,16 @@
     ],
     "/domotique/agent-ia-homey-cle-api-advanced-flow/": [
       {
+        "href": "/domotique/projets-esp32/",
+        "title": "Projets Esp32"
+      },
+      {
         "href": "/domotique/ouvrir-porte-garage-smartphone-esp32-esphome/",
         "title": "Ouvrir sa porte de garage depuis son smartphone avec un ESP32, ESPHome et Home Assistant"
       },
       {
         "href": "/domotique/code-erreur/sonoff-zbdongle-ezsp-ember-zbdongle-e/",
         "title": "Sonoff ZBDongle-E — EZSP / pilote Ember (firmware 7.4+)"
-      },
-      {
-        "href": "/domotique/code-erreur/homey-pro-red-ring-recovery/",
-        "title": "Homey Pro : recovery eMMC (anneau rouge)"
       }
     ],
     "/domotique/bases-cablage-esp32-gpio/": [
@@ -15902,12 +15874,12 @@
         "title": "Pieces Detachees Capteurs Compatibles Moins Cher"
       },
       {
-        "href": "/domotique/code-erreur/sonoff-zbmini-l2-led-blink/",
-        "title": "Sonoff ZBMini-L2 — clignotement LED (sans neutre / charge < 3 W)"
-      },
-      {
         "href": "/domotique/projets-esp32-domotique/",
         "title": "Projets ESP32 pour la domotique avec ESPHome (2026)"
+      },
+      {
+        "href": "/domotique/code-erreur/aqara-thermostat-calibration/",
+        "title": "Aqara T1 — écart de température / vanne qui claque"
       }
     ],
     "/domotique/esp32-esphome-capteur-temperature/": [
@@ -16108,16 +16080,16 @@
     ],
     "/domotique/matter-1-6-nouveautes-nfc-maison-connectee/": [
       {
+        "href": "/domotique/projets-esp32/",
+        "title": "Projets Esp32"
+      },
+      {
         "href": "/domotique/code-erreur/mbot-com-port-missing/",
         "title": "mBlock — port COM invisible (Windows / macOS)"
       },
       {
         "href": "/domotique/configurateur-projet-domotique/",
         "title": "Configurateur Projet Domotique"
-      },
-      {
-        "href": "/domotique/code-erreur/hue-motion-red-led-zigbee/",
-        "title": "Hue Motion — LED rouge au passage (Zigbee / pile)"
       }
     ],
     "/domotique/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027/": [
@@ -16224,12 +16196,12 @@
         "title": "Pieces Detachees Capteurs Compatibles Moins Cher"
       },
       {
-        "href": "/domotique/code-erreur/sonoff-zbmini-l2-led-blink/",
-        "title": "Sonoff ZBMini-L2 — clignotement LED (sans neutre / charge < 3 W)"
-      },
-      {
         "href": "/domotique/code-erreur/shelly-plus-2pm-cover-calibration/",
         "title": "Shelly Plus 2PM — erreur calibration volet (fins de course)"
+      },
+      {
+        "href": "/domotique/code-erreur/mbot-motor-reverse/",
+        "title": "mBot — moteur qui tourne à l’envers"
       }
     ],
     "/domotique/prise-connectee-zigbee-home-assistant/": [
@@ -16294,12 +16266,12 @@
         "title": "Pieces Detachees Capteurs Compatibles Moins Cher"
       },
       {
-        "href": "/domotique/projets-esp32/",
-        "title": "Projets Esp32"
+        "href": "/domotique/domotique-location-sans-travaux/",
+        "title": "Domotique en location : que peut-on installer sans travaux ?"
       },
       {
-        "href": "/domotique/projets-esp32/_Esp32ProjectDetail/",
-        "title": "_Esp32ProjectDetail"
+        "href": "/domotique/home-assistant-zigbee2mqtt-ou-zha/",
+        "title": "Zigbee2MQTT ou ZHA : lequel choisir pour Home Assistant ?"
       }
     ],
     "/domotique/raspberry-pi-capteur-co2-scd41-home-assistant/": [
@@ -16354,8 +16326,8 @@
         "title": "Tendances domotique 2027 : CES, mmWave, IA locale et énergie sans abonnement"
       },
       {
-        "href": "/domotique/code-erreur/aqara-hub-m3-matter-migration/",
-        "title": "Aqara Hub M3 — erreur migration Matter / perte capteurs Zigbee"
+        "href": "/domotique/projets-esp32/",
+        "title": "Projets Esp32"
       }
     ],
     "/domotique/robot-aspirateur-compatible-home-assistant/": [
@@ -16434,12 +16406,12 @@
         "title": "Home Assistant Green vs Raspberry Pi 5 : lequel choisir en 2026 ?"
       },
       {
-        "href": "/domotique/code-erreur/shelly-mdns-coiot-lost/",
-        "title": "Shelly — Device offline (mDNS CoIoT & RPC WebSocket)"
-      },
-      {
         "href": "/domotique/code-erreur/aqara-interview-sleep/",
         "title": "Aqara — interview failed (capteur endormi)"
+      },
+      {
+        "href": "/domotique/rubrique/robots-aspirateurs/",
+        "title": "Robots Aspirateurs"
       }
     ],
     "/domotique/tendances-domotique-2027-ces-mmwave-ia-locale-energie-sans-abonnement/": [
@@ -29534,7 +29506,7 @@
     ]
   },
   "stats": {
-    "pagesWithSupplement": 1915,
+    "pagesWithSupplement": 1913,
     "b09InKnown": 55
   }
 }
