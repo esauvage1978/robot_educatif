@@ -297,8 +297,9 @@ def readalso_html(seg, L, rep):
         t = txt(t_el)
         x = a.select_one('.gt-readalso__text')
         img_ok = im is not None and im.get('src') and not BAD_READALSO_IMG.search(im['src'])
-        cover = (f'<div class="ac-cover"><img src="{A(im["src"])}" alt="" width="1200" height="630" loading="lazy" decoding="async" data-nozoom></div>' if img_ok
-                 else f'<div class="ac-cover"><img src="/images/mascotte/b0t-idee.webp" alt="" width="1200" height="630" loading="lazy" decoding="async" data-nozoom></div>')
+        alt_t = E(t) if t else 'Illustration de l’article lié'
+        cover = (f'<div class="ac-cover"><img src="{A(im["src"])}" alt="{alt_t}" width="1200" height="630" loading="lazy" decoding="async" data-nozoom></div>' if img_ok
+                 else f'<div class="ac-cover"><img src="/images/mascotte/b0t-idee.webp" alt="Mascotte ROBOT éducatif, idée ou conseil" width="1200" height="630" loading="lazy" decoding="async" data-nozoom></div>')
         acs += (f'<a class="ac" href="{A(a["href"])}">{cover}<div class="ac-body"><h3>{E(t)}</h3>' + (f'<p>{E(txt(x))}</p>' if x is not None else '') + '</div></a>')
     rel = soup.select_one('.gt-related')
     rl = ''
@@ -363,7 +364,7 @@ def aqf_html(aqf, L):
         return t or dflt
     chk = aqf.select_one('.aqf-check span'); btn = aqf.select_one('.aqf-btn')
     return (f'<section class="aqf" aria-labelledby="aqf-t" {attrs}>' + st(E(L['ask']), 'ti-mail', 'y', 'aqf-t') +
-            f'<div class="cf"><div class="cf-mascot"><img src="https://robot-educatif.info/images/mascotte/b0t-idee.webp" alt="" width="160" height="160" loading="lazy" data-nozoom><p><b>{E(h)}</b><br>{E(sub)}</p></div>'
+            f'<div class="cf"><div class="cf-mascot"><img src="https://robot-educatif.info/images/mascotte/b0t-idee.webp" alt="Mascotte ROBOT éducatif pour poser une question" width="160" height="160" loading="lazy" data-nozoom><p><b>{E(h)}</b><br>{E(sub)}</p></div>'
             f'<form class="aqf-form cf-form" novalidate><div class="cf-row"><div class="cf-field"><label for="aqf-name">{E(lab("name", L["name"]))}</label><input id="aqf-name" name="name" type="text" required autocomplete="name" maxlength="120"></div>'
             f'<div class="cf-field"><label for="aqf-email">{E(lab("email", L["email"]))}</label><input id="aqf-email" name="email" type="email" required autocomplete="email" maxlength="200"></div></div>'
             f'<div class="cf-field"><label for="aqf-msg">{E(lab("message", L["q"]))}</label><textarea id="aqf-msg" name="message" rows="4" required maxlength="4000"></textarea></div>'

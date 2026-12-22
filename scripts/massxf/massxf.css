@@ -83,6 +83,8 @@
 @media (min-width:1280px){.rxm-layout main > .page-layout.page-layout--with-sidebar{display:grid!important;grid-template-columns:260px minmax(0,1fr)!important;align-items:start}.rxm-layout main > .page-layout.page-layout--with-sidebar > aside{order:-1;position:sticky;top:120px;width:auto!important;max-width:none!important}}
 .rxm-layout main > .page-layout > article{max-width:none!important;width:100%!important;min-width:0}
 .rxm-layout main > .page-layout .prose{max-width:none!important}
+.rxm-layout main > .page-layout .article-content,.rxm-layout main > .guide-tpl .page-layout .article-content{max-width:none!important}
+.catalog-pilot .esp32-project-guide .article-content,.catalog-pilot .esp32-project-guide .esp32-project-prose{max-width:none!important}
 .rxm-layout main .prose p,.rxm-layout main .prose li{font-family:"Nunito",system-ui,sans-serif}
 .rxm-layout main .prose > p,.rxm-layout main .prose section > p,.rxm-layout main .pp p{max-width:760px}
 .rxm-layout main .rxm-h{margin:2.4rem 0 1rem;max-width:none}
