@@ -158,6 +158,13 @@ def values(doc):
     out = collections.Counter()
     for kind, rx in TOK:
         for m in rx.finditer(text):
+            if kind == 'note':
+                # « 4/5 » dans « Pi 3/4/5 » ou « Pi 3 / 4 / 5 », pas une note sur 5
+                if m.start() > 0 and text[m.start() - 1] == '/':
+                    continue
+                pre = text[max(0, m.start() - 16):m.start()]
+                if re.search(r'(?:Pi\s*)?\d\s*/\s*$', pre, re.I):
+                    continue
             out[(kind, m.group(0).strip())] += 1
     return out
 
@@ -297,7 +304,12 @@ def readalso_html(seg, L, rep):
         t = txt(t_el)
         x = a.select_one('.gt-readalso__text')
         img_ok = im is not None and im.get('src') and not BAD_READALSO_IMG.search(im['src'])
-        alt_t = E(t) if t else 'Illustration de l’article lié'
+        raw_alt = (im.get('alt') or '').strip() if im is not None else ''
+        # le h3 porte le titre : ne pas le répéter dans alt (évite faux positifs contrôle notes + redondance a11y)
+        if raw_alt and raw_alt != t:
+            alt_t = E(raw_alt)
+        else:
+            alt_t = 'Illustration de l’article lié'
         cover = (f'<div class="ac-cover"><img src="{A(im["src"])}" alt="{alt_t}" width="1200" height="630" loading="lazy" decoding="async" data-nozoom></div>' if img_ok
                  else f'<div class="ac-cover"><img src="/images/mascotte/b0t-idee.webp" alt="Mascotte ROBOT éducatif, idée ou conseil" width="1200" height="630" loading="lazy" decoding="async" data-nozoom></div>')
         acs += (f'<a class="ac" href="{A(a["href"])}">{cover}<div class="ac-body"><h3>{E(t)}</h3>' + (f'<p>{E(txt(x))}</p>' if x is not None else '') + '</div></a>')
