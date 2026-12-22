@@ -37,6 +37,16 @@ const STATIC_LANG_PAIRS = [
 		nl: '/nl/beste-programmeerbare-robot-voor-kinderen/',
 	},
 	{
+		fr: '/meilleur-robot-programmable-enfant-2027/',
+		en: '/en/best-programmable-robot-for-kids-2027/',
+		uk: '/uk/best-programmable-robot-for-kids-2027/',
+		ca: '/ca/best-programmable-robot-for-kids-2027/',
+		de: '/de/bester-programmierbarer-roboter-fuer-kinder-2027/',
+		it: '/it/miglior-robot-programmabile-per-bambini-2027/',
+		es: '/es/mejor-robot-programable-para-ninos-2027/',
+		nl: '/nl/beste-programmeerbare-robot-voor-kinderen-2027/',
+	},
+	{
 		fr: '/black-friday/',
 		en: '/en/black-friday/',
 		uk: '/uk/black-friday/',

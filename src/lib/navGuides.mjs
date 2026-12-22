@@ -32,7 +32,8 @@ export const NAV_GUIDES_FR = {
 		{
 			title: 'Pour comparer',
 			links: [
-				{ href: '/meilleur-robot-programmable-enfant-2026/', label: 'Comparatif 5 à 14 ans', hint: '' },
+				{ href: '/meilleur-robot-programmable-enfant-2027/', label: 'Comparatif 2027 (4–14 ans+)', hint: 'Guide phare' },
+				{ href: '/meilleur-robot-programmable-enfant-2026/', label: 'Comparatif 2026 (archive)', hint: '' },
 				{ href: '/equipement-robotique-locataire/', label: 'Locataire', hint: 'Sans atelier' },
 				{ href: '/robot-educatif-cadeau-noel-2026/', label: 'Guide cadeaux Noël', hint: '' },
 				{ href: '/robot-educatif-sans-ecran-guide/', label: 'Robots sans écran', hint: '' },
@@ -64,7 +65,8 @@ export const NAV_GUIDES_EN = {
 		{
 			title: 'To compare',
 			links: [
-				{ href: '/en/best-programmable-robot-for-kids/', label: 'Compare the main robots', hint: '' },
+				{ href: '/en/best-programmable-robot-for-kids-2027/', label: '2027 flagship guide (ages 4–14+)', hint: '' },
+				{ href: '/en/best-programmable-robot-for-kids/', label: 'Compare robots (2026 hub)', hint: '' },
 				{ href: '/en/educational-robot-finder/', label: 'Robot finder (filters)', hint: '' },
 				{ href: '/en/robotics-equipment-for-renters/', label: 'For renters', hint: 'No workshop' },
 				{ href: '/en/educational-robot-christmas-gifts-2026/', label: 'Christmas gifts 2026', hint: '' },
@@ -113,7 +115,8 @@ export const NAV_GUIDES_DE = {
 		{
 			title: 'Vergleichen',
 			links: [
-				{ href: '/de/bester-programmierbarer-roboter-fuer-kinder/', label: 'Die wichtigsten Roboter', hint: '' },
+				{ href: '/de/bester-programmierbarer-roboter-fuer-kinder-2027/', label: 'Kaufberater 2027', hint: '' },
+				{ href: '/de/bester-programmierbarer-roboter-fuer-kinder/', label: 'Roboter-Vergleich 2026', hint: '' },
 				{ href: '/de/robotik-ausruestung-fuer-mieter/', label: 'Für Mieter', hint: 'Ohne Werkstatt' },
 				{ href: '/de/lernroboter-weihnachtsgeschenke-2026/', label: 'Weihnachtsgeschenke 2026', hint: '' },
 				{ href: '/de/mbot-vs-mbot2/', label: 'mBot vs mBot2', hint: '' },
@@ -169,7 +172,8 @@ export const NAV_GUIDES_IT = {
 		{
 			title: 'Confrontare',
 			links: [
-				{ href: '/it/miglior-robot-programmabile-per-bambini/', label: 'I robot principali', hint: '' },
+				{ href: '/it/miglior-robot-programmabile-per-bambini-2027/', label: 'Guida 2027', hint: '' },
+				{ href: '/it/miglior-robot-programmabile-per-bambini/', label: 'Hub robot 2026', hint: '' },
 				{ href: '/it/attrezzatura-robotica-per-inquilini/', label: 'Per inquilini', hint: 'Senza laboratorio' },
 				{ href: '/it/regalo-natale-robot-educativo-2026/', label: 'Regali Natale 2026', hint: '' },
 				{
@@ -214,7 +218,8 @@ export const NAV_GUIDES_NL = {
 			title: 'Vergelijken',
 			links: [
 				{ href: '/nl/lego-education-merk/', label: 'LEGO Education merkgids', hint: '' },
-				{ href: '/en/best-programmable-robot-for-kids/', label: 'Programmeerbare robots', hint: '' },
+				{ href: '/nl/beste-programmeerbare-robot-voor-kinderen-2027/', label: 'Gids 2027', hint: '' },
+				{ href: '/nl/beste-programmeerbare-robot-voor-kinderen/', label: 'Robots 2026', hint: '' },
 				{ href: '/en/robotics-equipment-for-renters/', label: 'Voor huurders', hint: 'Zonder werkplaats' },
 				{ href: '/en/educational-robot-christmas-gifts-2026/', label: 'Kerstcadeaus 2026', hint: '' },
 				{ href: '/en/mbot-vs-mbot2/', label: 'mBot vs mBot2', hint: '' },
@@ -246,7 +251,8 @@ export const NAV_GUIDES_ES = {
 		{
 			title: 'Comparar',
 			links: [
-				{ href: '/es/mejor-robot-programable-para-ninos/', label: 'Robots programables', hint: '' },
+				{ href: '/es/mejor-robot-programable-para-ninos-2027/', label: 'Guía 2027', hint: '' },
+				{ href: '/es/mejor-robot-programable-para-ninos/', label: 'Robots 2026', hint: '' },
 				{ href: '/es/equipo-robotica-para-inquilinos/', label: 'Para inquilinos', hint: 'Sin taller' },
 				{ href: '/es/regalo-navidad-robot-educativo-2026/', label: 'Regalos Navidad 2026', hint: '' },
 				{ href: '/en/mbot-vs-mbot2/', label: 'mBot vs mBot2 (EN)', hint: '' },

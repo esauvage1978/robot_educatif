@@ -1,0 +1,12 @@
+---
+import EsPost from '../../layouts/EsPost.astro';
+import FlagshipEducationalRobots2027 from '../../components/FlagshipEducationalRobots2027.astro';
+import { flagshipCopy, flagshipFaq } from '../../data/flagshipEducationalRobots2027I18n.mjs';
+
+const c = flagshipCopy('es');
+const faqSchema = flagshipFaq('es');
+---
+
+<EsPost title={c.title} description={c.description} updated={c.updated} faqSchema={faqSchema}>
+	<FlagshipEducationalRobots2027 locale="es" />
+</EsPost>

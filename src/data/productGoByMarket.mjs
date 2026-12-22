@@ -76,6 +76,16 @@ export const PRODUCT_GO_BY_MARKET = {
     "us": "/go/az-us-f030be64cd/",
     "nl": "/go/az-nl-abd2f5377c/"
   },
+  "sunfounder-picar-x": {
+    "ca": "/go/az-ca-5e68de934f/",
+    "de": "/go/az-de-8a29346371/",
+    "es": "/go/az-es-4ed23aa399/",
+    "fr": "/go/az-fr-4a24e445d0/",
+    "uk": "/go/az-gb-564350f83a/",
+    "it": "/go/az-it-8d7764e078/",
+    "nl": "/go/az-nl-aa1091e9fa/",
+    "us": "/go/az-us-5d0ef9ff1c/"
+  },
   "mbot": {
     "de": "/go/az-de-cba2aade06/",
     "es": "/go/az-es-3d4cce7de1/",

@@ -1,0 +1,12 @@
+---
+import EnPost from '../../layouts/EnPost.astro';
+import FlagshipEducationalRobots2027 from '../../components/FlagshipEducationalRobots2027.astro';
+import { flagshipCopy, flagshipFaq } from '../../data/flagshipEducationalRobots2027I18n.mjs';
+
+const c = flagshipCopy('uk');
+const faqSchema = flagshipFaq('en');
+---
+
+<EnPost title={c.title} description={c.description} updated={c.updated} lang={c.htmlLang} heroImage="/images/products/mbot2.webp" faqSchema={faqSchema}>
+	<FlagshipEducationalRobots2027 locale="uk" />
+</EnPost>

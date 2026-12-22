@@ -1,0 +1,12 @@
+---
+import ItPost from '../../layouts/ItPost.astro';
+import FlagshipEducationalRobots2027 from '../../components/FlagshipEducationalRobots2027.astro';
+import { flagshipCopy, flagshipFaq } from '../../data/flagshipEducationalRobots2027I18n.mjs';
+
+const c = flagshipCopy('it');
+const faqSchema = flagshipFaq('it');
+---
+
+<ItPost title={c.title} description={c.description} updated={c.updated} faqSchema={faqSchema}>
+	<FlagshipEducationalRobots2027 locale="it" />
+</ItPost>

@@ -323,7 +323,8 @@
     "partnerLabel": "Voir chez SunFounder",
     "partnerUrl": "https://www.sunfounder.com/?ref=acxklqal",
     "prixReleveLe": "04/11/2026 14:02",
-    "imageAmazon": "https://m.media-amazon.com/images/I/41ptc+fHxaL._SL500_.jpg"
+    "imageAmazon": "https://m.media-amazon.com/images/I/41ptc+fHxaL._SL500_.jpg",
+    "modelGo": "/go/az-fr-4a24e445d0/"
   },
   "roborock-q7-m5": {
     "id": "roborock-q7-m5",
@@ -407,5 +408,20 @@
     "name": "GMKtec EVO-X2 (Ryzen AI Max+ 395, 64 Go)",
     "asin": "B0FRMQKTG7",
     "description": "Mini-PC plus puissant, pour des usages plus lourds que le M6 Ultra en 16 Go (gros modèles d'IA, plusieurs VM)."
+  },
+  "tale-bot-pro": {
+    "id": "tale-bot-pro",
+    "name": "Matatalab Tale-Bot Pro",
+    "asin": "B0CZ6R182M",
+    "ages": "3-5 ans",
+    "languages": [
+      "Boutons",
+      "Cartes"
+    ],
+    "image": "/images/products/tale-bot-pro-kit.webp",
+    "description": "Robot sans écran avec histoires et cartes de commande",
+    "badge": "Top 4–6 ans",
+    "priceRange": "121,99 €",
+    "modelGo": "/go/az-fr-5baf9d0011/"
   }
 }
