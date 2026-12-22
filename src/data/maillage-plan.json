@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-19T13:52:32.682Z",
-  "pageCount": 1301,
+  "pageCount": 1303,
   "outbound": {
     "/about/": [
       {
@@ -532,8 +532,8 @@
         "title": "Esp32 Smart Home Project Ideas"
       },
       {
-        "href": "/ca/monkmakes-plant-monitor-unboxing/",
-        "title": "Monkmakes Plant Monitor Unboxing"
+        "href": "/ca/partners/",
+        "title": "Partners"
       }
     ],
     "/calculateur-budget-robot-classe/": [
