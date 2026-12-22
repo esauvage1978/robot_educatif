@@ -231,6 +231,7 @@ const knownPaths = new Set();
 
 for (const file of walkFiles(path.join(root, 'src/pages'))) {
 	if (file.includes('[...') || file.includes('[slug]') || file.includes('[partenaire]')) continue;
+	if (path.basename(file).startsWith('_')) continue;
 	const urlPath = urlPathFromSource(file);
 	if (MAILLAGE_EXCLUDE_PATHS.has(urlPath)) continue;
 	// Pages d'aperçu (noindex) : jamais proposées dans le maillage interne
