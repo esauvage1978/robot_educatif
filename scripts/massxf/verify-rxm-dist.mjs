@@ -49,8 +49,13 @@ function auditHub2027(html) {
 	for (const { re, label } of HUB_2027_DEPRECATED) {
 		if (re.test(vis)) issues.push(label);
 	}
-	const tables = (vis.match(/class="tableau empile/g) || []).length;
-	if (tables !== 1) issues.push(`tableau empile count ${tables} (expected 1)`);
+	const legacyTables = (vis.match(/class="tableau empile/g) || []).length;
+	if (legacyTables !== 0) {
+		issues.push(`tableau empile count ${legacyTables} (expected 0 after B1 conversion)`);
+	}
+	if (!/\brxm-b1\b/.test(vis) || !/\bcomparatif-hub-2027\b/.test(vis) || !/\brtable rx-t2\b/.test(vis)) {
+		issues.push('missing RXM B1 comparison (#comparatif-hub-2027 + rtable rx-t2)');
+	}
 	const rxmProds = (vis.match(/\brxm-prods\b/g) || []).length;
 	if (rxmProds !== 1) issues.push(`rxm-prods count ${rxmProds} (expected 1)`);
 	const fiches = new Set([...vis.matchAll(/\bid="fiche-[^"]+"/g)].map((m) => m[0]));

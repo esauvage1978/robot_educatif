@@ -99,6 +99,7 @@ Sommige links zijn affiliate-links (Amazon.nl). Prijzen zijn richtprijzen — co
 </div>
 <div class="cmp-foot">
 <a class="cta v" href="/go/az-nl-abd2f5377c/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>ELEGOO op Amazon.nl</span></a>
+<a class="cta" data-go="awin" href="/go/aw-61127-d52f44b4d5/" target="_blank" rel="sponsored nofollow noopener"><span>ELEGOO shop</span></a>
 </div>
 <p class="when rx-affl">Affiliatelink</p>
 </article>

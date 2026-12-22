@@ -117,6 +117,7 @@ Alcuni link sono di affiliazione (Amazon.it). I prezzi sono indicativi — contr
 </div>
 <div class="cmp-foot">
 <a class="cta v" href="/go/az-it-85761b67ea/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>ELEGOO su Amazon.it</span></a>
+<a class="cta" data-go="awin" href="/go/aw-61127-d52f44b4d5/" target="_blank" rel="sponsored nofollow noopener"><span>Store ELEGOO</span></a>
 </div>
 <p class="when rx-affl">Link affiliato</p>
 </article>

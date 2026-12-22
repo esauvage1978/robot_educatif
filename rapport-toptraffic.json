@@ -70,17 +70,188 @@
    "sujet"
   ]
  },
+ "de/bester-lernroboter-2027": {
+  "etapes": [
+   "B1 tableau #comparatif-hub-2027 (8 lignes × 5 colonnes)",
+   "C5 puce doublon retirée /de/lernroboter-weihnachtsgeschenke-2026/",
+   "C5 puce doublon retirée /de/bester-programmierbarer-roboter-fuer-kinder/",
+   "C5 puce doublon retirée /de/robotik-ausruestung-fuer-mieter/",
+   "C5 puce doublon retirée /de/arduino-roboter-bausatz-fuer-kinder/",
+   "C5 puce doublon retirée /de/osoyoo-sport-car-v1-auspacken/"
+  ],
+  "valeurs": 19,
+  "mots_retires": [
+   "0",
+   "2026",
+   "6",
+   "Akku",
+   "Alter",
+   "Arduino-Roboterbausatz",
+   "Auswahl",
+   "Bester",
+   "Car",
+   "Geschenk-Tipps",
+   "Kinder",
+   "Kinder",
+   "Lektionen",
+   "Lernroboter",
+   "Mieter",
+   "OSOYOO",
+   "Roboter",
+   "Robotik-Ausrüstung",
+   "Sie",
+   "Sport",
+   "Thema",
+   "V1",
+   "Weihnachten",
+   "Werkstatt",
+   "Zum",
+   "ausgepackt",
+   "für",
+   "für",
+   "für",
+   "inklusive",
+   "kostenlose",
+   "nach",
+   "ohne",
+   "programmierbarer",
+   "selben",
+   "so",
+   "und",
+   "wählen",
+   "zu"
+  ]
+ },
  "domotique/home-assistant-vs-homey-pro-comparatif": {
   "etapes": [],
-  "valeurs": 11,
+  "valeurs": 20,
   "mots_retires": []
  },
  "domotique/homey-pro-vs-homey-pro-mini-comparatif": {
   "etapes": [],
-  "valeurs": 11,
+  "valeurs": 16,
   "mots_retires": []
  },
- "domotique/projets-esp32/detecteur-fuite-eau": "skip: pas rxm",
+ "domotique/projets-esp32/detecteur-fuite-eau": {
+  "etapes": [
+   "unlink_go: aucun lien /go/ pour az-fr-264976a28e",
+   "texte reformulé : 'Composant principal : rechercher « module capteur niveau eau analogique Arduino » chez le vendeur (lien affilié, prix et disponibilité à vérifier).' -> 'Composant principal : module capteur niveau eau analogique Arduino.'"
+  ],
+  "valeurs": 14,
+  "mots_retires": [
+   "affilié",
+   "chez",
+   "disponibilité",
+   "et",
+   "le",
+   "lien",
+   "prix",
+   "rechercher",
+   "vendeur",
+   "vérifier",
+   "à"
+  ]
+ },
+ "en/best-educational-robot-2027": {
+  "etapes": [
+   "B1 tableau #comparatif-hub-2027 (11 lignes × 5 colonnes)",
+   "C5 puce doublon retirée /en/10-free-mbot-classroom-projects/",
+   "C5 puce doublon retirée /en/arduino-c-functions-best-practices/",
+   "C5 puce doublon retirée /en/arduino-c/",
+   "C5 puce doublon retirée /en/arduino-robot-kit-for-kids/",
+   "C5 puce doublon retirée /en/arduino/"
+  ],
+  "valeurs": 23,
+  "mots_retires": [
+   "10",
+   "Arduino",
+   "Arduino",
+   "Arduino",
+   "Arduino",
+   "C",
+   "C",
+   "On",
+   "and",
+   "best",
+   "classroom",
+   "course",
+   "for",
+   "free",
+   "functions",
+   "hub",
+   "kids",
+   "kit",
+   "mBot",
+   "practices",
+   "projects",
+   "robot",
+   "same",
+   "the",
+   "topic"
+  ]
+ },
+ "es/mejor-robot-educativo-2027": {
+  "etapes": [
+   "B1 tableau #comparatif-hub-2027 (8 lignes × 5 colonnes)",
+   "C5 puce doublon retirée /es/regalo-navidad-robot-educativo-2026/",
+   "C5 puce doublon retirée /es/mejor-robot-programable-para-ninos/",
+   "C5 puce doublon retirée /es/equipo-robotica-para-inquilinos/",
+   "C5 puce doublon retirée /es/kit-robot-arduino-para-ninos/",
+   "C5 puce doublon retirée /es/unboxing-osoyoo-sport-car-v1/"
+  ],
+  "valeurs": 19,
+  "mots_retires": [
+   "0",
+   "2026",
+   "6",
+   "Arduino",
+   "Car",
+   "Equipo",
+   "Kit",
+   "Mejor",
+   "Navidad",
+   "OSOYOO",
+   "Regalo",
+   "Sobre",
+   "Sport",
+   "Unboxing",
+   "V1",
+   "batería",
+   "cómo",
+   "cómo",
+   "de",
+   "de",
+   "edad",
+   "educativos",
+   "el",
+   "elegir",
+   "elegir",
+   "elegirlo",
+   "gratis",
+   "incluida",
+   "inquilinos",
+   "la",
+   "lecciones",
+   "mismo",
+   "niños",
+   "niños",
+   "para",
+   "para",
+   "para",
+   "programable",
+   "programables",
+   "qué",
+   "robot",
+   "robot",
+   "robots",
+   "robótica",
+   "según",
+   "sin",
+   "taller",
+   "tema",
+   "y"
+  ]
+ },
  "installer-mblock-5-sous-windows-10": {
   "etapes": [
    "B1 tableau #dépannage-rapide (5 lignes × 2 colonnes)",
@@ -129,6 +300,62 @@
    "sujet"
   ]
  },
+ "it/miglior-robot-educativo-2027": {
+  "etapes": [
+   "B1 tableau #comparatif-hub-2027 (8 lignes × 5 colonnes)",
+   "C5 puce doublon retirée /it/regalo-natale-robot-educativo-2026/",
+   "C5 puce doublon retirée /it/miglior-robot-programmabile-per-bambini/",
+   "C5 puce doublon retirée /it/attrezzatura-robotica-per-inquilini/",
+   "C5 puce doublon retirée /it/kit-robot-arduino-per-bambini/",
+   "C5 puce doublon retirée /it/unboxing-osoyoo-sport-car-v1/"
+  ],
+  "valeurs": 20,
+  "mots_retires": [
+   "0",
+   "2026",
+   "6",
+   "Arduino",
+   "Attrezzatura",
+   "Car",
+   "Kit",
+   "Miglior",
+   "Natale",
+   "OSOYOO",
+   "Regalo",
+   "Sport",
+   "Sullo",
+   "Unboxing",
+   "V1",
+   "argomento",
+   "bambini",
+   "bambini",
+   "batteria",
+   "come",
+   "come",
+   "e",
+   "educativi",
+   "età",
+   "gratuite",
+   "inclusa",
+   "inquilini",
+   "laboratorio",
+   "lezioni",
+   "per",
+   "per",
+   "per",
+   "per",
+   "programmabile",
+   "programmabili",
+   "robot",
+   "robot",
+   "robot",
+   "robotica",
+   "scegliere",
+   "sceglierlo",
+   "senza",
+   "stesso"
+  ]
+ },
  "kit-robotique-adulte-debutant": {
   "etapes": [
    "B1 tableau #les-trois-familles-de-kits-robotiques (3 lignes × 4 colonnes)",
@@ -136,7 +363,7 @@
    "C5 puce doublon retirée /meilleur-robot-educatif-arduino-kit-choisir/",
    "C5 puce doublon retirée /raspberry-pi-ou-kit-robot-ado-guide/"
   ],
-  "valeurs": 24,
+  "valeurs": 27,
   "mots_retires": [
    "Arduino",
    "Kit",
@@ -163,7 +390,7 @@
    "C5 puce doublon retirée /programmation-enfant-a-quel-age-commencer/",
    "C5 puce doublon retirée /accessoires-mbot-par-ou-commencer/"
   ],
-  "valeurs": 34,
+  "valeurs": 35,
   "mots_retires": [
    "Accessoires",
    "Mon",
@@ -194,7 +421,7 @@
  },
  "mbot2-vs-sphero-bolt-plus-comparatif": {
   "etapes": [],
-  "valeurs": 17,
+  "valeurs": 18,
   "mots_retires": []
  },
  "meilleur-robot-educatif-arduino-kit-choisir": {
@@ -289,6 +516,50 @@
    "éducatif"
   ]
  },
+ "meilleur-robot-programmable-enfant-2027": {
+  "etapes": [
+   "B1 tableau #comparatif-hub-2027 (11 lignes × 5 colonnes)",
+   "C5 puce doublon retirée /meilleur-robot-programmable-enfant-2026/",
+   "C5 puce doublon retirée /lego-education-computer-science-ai-2026-alternatives-spike-prime/",
+   "C5 puce doublon retirée /robots-educatifs-2026-2027-nouveautes-calendrier-comparatif/",
+   "C5 puce doublon retirée /robot-educatif-sans-ecran-guide/",
+   "C5 puce doublon retirée /mbot2-de-makeblock-le-robot-educatif-pour-apprendre-la-robotique/"
+  ],
+  "valeurs": 42,
+  "mots_retires": [
+   "2026",
+   "2026",
+   "2027",
+   "AI",
+   "CS",
+   "Comparatif",
+   "Guide",
+   "LEGO",
+   "Neo",
+   "Nouveautés",
+   "Robot",
+   "SPIKE",
+   "Sur",
+   "alternatives",
+   "le",
+   "mBot2",
+   "même",
+   "précédente",
+   "robots",
+   "robots",
+   "sans",
+   "sujet",
+   "écran",
+   "édition"
+  ]
+ },
+ "nl/beste-educatieve-robot-2027": {
+  "etapes": [
+   "B1 tableau #comparatif-hub-2027 (7 lignes × 5 colonnes)"
+  ],
+  "valeurs": 18,
+  "mots_retires": []
+ },
  "quel-robot-acheter-enfant-10-ans-guide-achat": {
   "etapes": [
    "A12 boutons icône + 2 lignes : 2",
@@ -301,7 +572,7 @@
    "C5 puce doublon retirée /quel-robot-acheter-enfant-12-ans-guide-achat/",
    "C3 sommaire + 2"
   ],
-  "valeurs": 28,
+  "valeurs": 38,
   "mots_retires": [
    "10",
    "12",
@@ -328,11 +599,35 @@
    "Notre choix rapide -> A1 + cartes A14 (3)",
    "bandeau mascotte -> carte de texte",
    "A12 boutons icône + 2 lignes : 2",
-   "A1/A17 FAQ (5 questions)"
+   "B1 tableau #comparatif-chiffré-relevé-19-décembre-2026 (4 lignes × 7 colonnes)",
+   "A1/A17 FAQ (5 questions)",
+   "C5 puce doublon retirée /robot-enfant-4-ans/",
+   "C5 puce doublon retirée /quel-robot-acheter-enfant-6-ans-guide-achat/",
+   "C5 puce doublon retirée /robot-educatif-sans-ecran-guide/"
   ],
-  "valeurs": 28,
+  "valeurs": 37,
   "mots_retires": [
-   "Astuce"
+   "4",
+   "6",
+   "Astuce",
+   "Quel",
+   "Quel",
+   "Robots",
+   "ans",
+   "ans",
+   "de",
+   "de",
+   "enfant",
+   "enfant",
+   "pour",
+   "pour",
+   "robot",
+   "robot",
+   "sans",
+   "un",
+   "un",
+   "écran",
+   "éducatifs"
   ]
  },
  "robot-moins-de-100-euros": {
@@ -344,7 +639,7 @@
    "C5 puce doublon retirée /robot-moins-de-50-euros/",
    "C5 puce doublon retirée /cadeau-robot-enfant-8-ans/"
   ],
-  "valeurs": 157,
+  "valeurs": 158,
   "mots_retires": [
    "2026",
    "50",
@@ -374,7 +669,7 @@
    "C5 puce doublon retirée /robot-moins-de-100-euros/",
    "C5 puce doublon retirée /cadeau-robot-enfant-8-ans/"
   ],
-  "valeurs": 158,
+  "valeurs": 155,
   "mots_retires": [
    "100",
    "2026",
@@ -397,10 +692,11 @@
  "robot-programmable-14-ans-ado": {
   "etapes": [
    "A12 boutons icône + 2 lignes : 2",
+   "B1 tableau #tableau-comparatif-relevé-novembre-2026 (4 lignes × 4 colonnes)",
    "A1/A17 FAQ (3 questions)",
    "C5 puce doublon retirée /quel-robot-acheter-enfant-12-ans-guide-achat/"
   ],
-  "valeurs": 45,
+  "valeurs": 51,
   "mots_retires": [
    "12",
    "Quel",
@@ -411,7 +707,7 @@
  },
  "thymio-vs-mbot-comparatif": {
   "etapes": [],
-  "valeurs": 32,
+  "valeurs": 34,
   "mots_retires": []
  }
 }

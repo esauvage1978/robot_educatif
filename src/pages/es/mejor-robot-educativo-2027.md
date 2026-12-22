@@ -117,6 +117,7 @@ Algunos enlaces son de afiliado (Amazon.es). Los precios son orientativos — co
 </div>
 <div class="cmp-foot">
 <a class="cta v" href="/go/az-es-a9cfd739c1/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>ELEGOO en Amazon.es</span></a>
+<a class="cta" data-go="awin" href="/go/aw-61127-d52f44b4d5/" target="_blank" rel="sponsored nofollow noopener"><span>Tienda ELEGOO</span></a>
 </div>
 <p class="when rx-affl">Enlace de afiliado</p>
 </article>
