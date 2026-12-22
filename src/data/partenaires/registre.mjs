@@ -3,6 +3,7 @@ import path from 'node:path';
 import { racineProjet } from '../../lib/racine-projet.mjs';
 import { lireRegistre, partenairesPublies } from '../../../public/cron/partenaires-md.mjs';
 import { LANGS, PREFIX } from './site.mjs';
+import { srcLogoPartenaire } from './partnerLogo.mjs';
 
 export { LANGS, PREFIX };
 
@@ -197,11 +198,8 @@ export function dateAffichee(valeur, lang) {
 }
 
 export function logoDe(slug) {
-  const dir = path.join(root, 'public', 'images', 'partenaires');
-  for (const ext of ['svg', 'png', 'webp']) {
-    if (fs.existsSync(path.join(dir, `${slug}.${ext}`))) return `/images/partenaires/${slug}.${ext}`;
-  }
-  return '';
+  const p = PUBLIES.find((x) => x.slug === slug);
+  return srcLogoPartenaire(slug, p?.groupe);
 }
 
 export function metaPage(lang, slug) {

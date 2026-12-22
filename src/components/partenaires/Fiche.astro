@@ -2,7 +2,8 @@
 interface Props { lang: string; slug: string }
 const { lang, slug } = Astro.props;
 import './partenaires.css';
-import { PUBLIES, PREFIX, textes, logoDe, articlesPour, editorialPour, liensUtiles, dateAffichee, paysDe } from '../../data/partenaires/registre.mjs';
+import PartnerLogo from './PartnerLogo.astro';
+import { PUBLIES, PREFIX, textes, articlesPour, editorialPour, liensUtiles, dateAffichee, paysDe } from '../../data/partenaires/registre.mjs';
 import { FICHE_COPY, FICHE_GO_LINKS } from '../../data/partenaires/ficheEditorial.mjs';
 import { withBase } from '../../lib/siteUrl';
 
@@ -15,7 +16,6 @@ if (!p) throw new Error(`partenaire inconnu : ${slug}`);
 const articles = [...articlesPour(p, lang), ...editorialPour(p, lang)];
 const utiles = liensUtiles(lang);
 const voisins = PUBLIES.filter((x) => x.groupe === p.groupe && x.slug !== p.slug);
-const logo = logoDe(p.slug);
 const quand = dateAffichee(p.date, lang);
 const accueil = lang === 'fr' ? '/' : `/${lang}/`;
 const goHref = FICHE_GO_LINKS[p.slug];
@@ -116,7 +116,7 @@ const familleLabel = p.famille === 'revendeur' ? t.revendeurs : t.marques;
   </section>
 
   <div class="pp-identite">
-    {logo && <img class="pp-logo" src={logo} alt="" width="72" height="48" />}
+    <PartnerLogo slug={p.slug} nom={p.nom} groupe={p.groupe} class="pp-logo--fiche" />
   </div>
 
   {articles.length > 0 && (

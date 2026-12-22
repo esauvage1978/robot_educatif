@@ -2,9 +2,9 @@
 interface Props { lang: string }
 const { lang } = Astro.props;
 import './partenaires.css';
-import PartnerHubRail from './PartnerHubRail.astro';
 import PartnerHubFaq from './PartnerHubFaq.astro';
-import { PUBLIES, PREFIX, textes, defautMarche, logoDe, paysDe } from '../../data/partenaires/registre.mjs';
+import PartnerLogo from './PartnerLogo.astro';
+import { PUBLIES, PREFIX, textes, defautMarche, paysDe } from '../../data/partenaires/registre.mjs';
 const t = textes(lang);
 const langue = (lang in PREFIX ? lang : 'fr') as keyof typeof PREFIX;
 const base = PREFIX[langue];
@@ -20,7 +20,6 @@ const accueil = lang === 'fr' ? '/' : `/${lang}/`;
   <p class="pp-fil"><a href={accueil}>{t.accueil}</a></p>
   <h1>{t.titreIndex}</h1>
   <p class="pp-intro">{t.intro}</p>
-  <PartnerHubRail lang={lang} />
   {lang === 'es' && (
     <p class="pp-intro" style="margin-top:0.75rem;">
       Contenido del sitio que puede cruzarse con revendedores internacionales (p. ej. <a href="/es/socios/cambuy-de/">cambuy DE</a>) :{' '}
@@ -46,15 +45,12 @@ const accueil = lang === 'fr' ? '/' : `/${lang}/`;
         </label>
       </div>
       <div class="pp-grille">
-        {liste.map((p) => {
-          const logo = logoDe(p.slug);
-          return (
+        {liste.map((p) => (
             <a class="pp-carte" href={`${base}${p.slug}/`} data-marche={p.marche} data-famille={p.famille} hidden={!visible(p.marche)}>
-              {logo && <img class="pp-logo" src={logo} alt="" width="72" height="48" />}
+              <PartnerLogo slug={p.slug} nom={p.nom} groupe={p.groupe} />
               <span class="pp-nom"><strong>{p.nom}</strong><small>{paysDe(lang, p.marche)}</small></span>
             </a>
-          );
-        })}
+          ))}
       </div>
     </>
   )}

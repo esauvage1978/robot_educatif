@@ -30,6 +30,18 @@
 .pp-nom { display: flex; flex-direction: column; min-width: 0; }
 .pp-nom small { font-size: 0.85rem; opacity: 0.75; }
 .pp-logo { width: 72px; height: 48px; object-fit: contain; flex: none; }
+.pp-monogram {
+  display: inline-grid;
+  place-items: center;
+  border-radius: 10px;
+  background: linear-gradient(145deg, #eefbf8 0%, #d9f5ee 100%);
+  border: 1px solid #8ddbcf;
+  color: #0f5e55;
+  font: 800 0.95rem/1 "Nunito", system-ui, sans-serif;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+.pp-logo--fiche { width: 96px; height: 64px; font-size: 1.1rem; }
 .pp-identite {
   display: flex;
   flex-direction: column;

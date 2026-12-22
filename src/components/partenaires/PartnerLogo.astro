@@ -1,0 +1,30 @@
+---
+import { resolvePartnerLogo } from '../../data/partenaires/partnerLogo.mjs';
+
+interface Props {
+	slug: string;
+	nom: string;
+	groupe?: string;
+	class?: string;
+}
+
+const { slug, nom, groupe, class: className } = Astro.props;
+const logo = resolvePartnerLogo({ slug, nom, groupe });
+const alt = `${nom}`;
+---
+
+{logo.src ? (
+	<img
+		class:list={['pp-logo', className]}
+		src={logo.src}
+		alt={alt}
+		width="72"
+		height="48"
+		loading="lazy"
+		decoding="async"
+	/>
+) : (
+	<span class:list={['pp-logo', 'pp-monogram', className]} role="img" aria-label={alt}>
+		{logo.initials}
+	</span>
+)}
