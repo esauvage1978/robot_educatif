@@ -99,7 +99,7 @@ Op **Amazon.nl** verwijzen we naar de Makeblock **mBot2**-listing (`/go/az-nl-0d
 <article class="cmp-c">
 <div class="brand"><b>Sphero</b> · BOLT+</div>
 <div class="cmp-body">
-<img src="/images/products/sphero-bolt-plus-mat.jpg" alt="Sphero BOLT+" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<img src="/images/blog/robots-educatif-plus-de-1000-euros-2026/sphero-bolt-plus-mat.jpg" alt="Sphero BOLT+" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
 </div>
 <div class="cmp-foot">
 <a class="cta v" href="/go/az-nl-dbf9aaa692/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>BOLT+ op Amazon.nl</span></a>

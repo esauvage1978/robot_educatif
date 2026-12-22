@@ -131,7 +131,7 @@ LEGO-Familien: [SPIKE-Alternativen &amp; CS/KI](/de/lego-education-computer-scie
 <div class="brand"><b>Sphero</b> · BOLT+</div>
 <div><h3 class="pname">Sphero BOLT+</h3></div>
 <div class="cmp-body">
-<img src="/images/products/sphero-bolt-plus-mat.jpg" alt="Sphero BOLT+" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<img src="/images/blog/robots-educatif-plus-de-1000-euros-2026/sphero-bolt-plus-mat.jpg" alt="Sphero BOLT+" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
 </div>
 <div class="cmp-foot">
 <a class="cta v" href="/go/az-de-57a77f6464/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>BOLT+ bei Amazon.de</span></a>

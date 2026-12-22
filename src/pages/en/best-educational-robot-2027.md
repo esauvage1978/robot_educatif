@@ -168,7 +168,7 @@ LEGO families: read [LEGO CS &amp; AI vs SPIKE alternatives](/en/lego-education-
 <div class="brand"><b>Sphero</b> · BOLT+</div>
 <div><h3 class="pname">Sphero BOLT+ (8–12)</h3></div>
 <div class="cmp-body">
-<img src="/images/products/sphero-bolt-plus-mat.jpg" alt="Sphero BOLT+" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<img src="/images/blog/robots-educatif-plus-de-1000-euros-2026/sphero-bolt-plus-mat.jpg" alt="Sphero BOLT+" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
 <div class="feat">
 <div><h5><span>Strengths</span></h5><ul class="checks"><li>LED matrix &amp; sensors</li><li>Scratch-like app</li></ul></div>
 <div><h5><span>Downside</span></h5><p>Less mechanical tinkering than mBot chassis.</p></div>

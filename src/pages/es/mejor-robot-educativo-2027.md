@@ -121,7 +121,7 @@ Antes de pagar SPIKE Prime a revendedor: [alternativas CS e IA](/es/lego-educati
 <article class="cmp-c v">
 <div class="brand"><b>Sphero</b> · BOLT+</div>
 <div class="cmp-body">
-<img src="/images/products/sphero-bolt-plus-mat.jpg" alt="Sphero BOLT+" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<img src="/images/blog/robots-educatif-plus-de-1000-euros-2026/sphero-bolt-plus-mat.jpg" alt="Sphero BOLT+" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
 </div>
 <div class="cmp-foot">
 <a class="cta v" href="/go/az-es-798d64cc43/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>BOLT+ en Amazon.es</span></a>
