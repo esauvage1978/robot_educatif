@@ -83,6 +83,11 @@ const LEAK_RESIDUE = [
 
 const CULTURA_BANNER_RE = /\.cultura-banner\b|class=["'][^"']*cultura-banner/i;
 
+const BODY_RXM_RE = /<body[^>]*\bclass="[^"]*\brxm\b/i;
+const RXM_CSS_RE = /\/rxm\/rxm-v1\.css/i;
+/** Marqueur posé par massxf postbuild : RXM shell exigé seulement si présent (évite faux positifs avant postbuild). */
+const META_RXM_RE = /<meta\s+name=["']rxm["']/i;
+
 function visibleHtml(html) {
 	return html
 		.replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, '')
@@ -121,6 +126,12 @@ function checkPage(rel, html) {
 	const visible = visibleHtml(html);
 	if (CULTURA_BANNER_RE.test(visible)) reasons.push('cultura_banner');
 	if (!isBlackFridayDistPage(rel) && visible.includes('/black-friday/')) reasons.push('black_friday');
+
+	const expectsRxm = META_RXM_RE.test(html);
+	if (expectsRxm) {
+		if (!BODY_RXM_RE.test(html)) reasons.push('missing_body_rxm');
+		if (!RXM_CSS_RE.test(html)) reasons.push('missing_rxm_v1_css');
+	}
 
 	const trimmed = html.trimEnd();
 	if (!/<\/html>\s*$/i.test(trimmed)) reasons.push('missing_closing_html');
