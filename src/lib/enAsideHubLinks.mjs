@@ -5,6 +5,7 @@ export const EN_ASIDE_HUB_LINKS = [
 	{ href: '/en/arduino-c/', title: 'Arduino C course' },
 	{ href: '/en/arduino-robot-kit-for-kids/', title: 'Arduino robot kit for kids' },
 	{ href: '/en/arduino/', title: 'Arduino hub' },
+	{ href: '/en/best-educational-robot-2027/', title: 'Best educational robot 2027' },
 	{ href: '/en/best-educational-robot-2026/', title: 'Best educational robot 2026' },
 	{ href: '/en/best-programmable-robot-for-kids/', title: 'Best programmable robot for kids' },
 	{ href: '/en/best-robot-for-a-10-year-old/', title: 'Best robot for a 10-year-old' },
