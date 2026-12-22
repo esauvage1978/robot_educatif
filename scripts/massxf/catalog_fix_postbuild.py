@@ -195,6 +195,8 @@ def fx_table(s, rep):
                         c += '<span class="when rx-tdate">%s</span>' % E(d)
                     elif v and re.search(r'\d', v):   # la carte porte un tarif que la table ne montre pas : on le garde
                         c += '<span class="when rx-tdate">%s %s<br>%s</span>' % (E(kk), E(v), E(d))
+                    elif d:   # indispo / « voir prix » : la date de relevé de la carte reste affichée
+                        c += '<span class="when rx-tdate">%s</span>' % E(d)
                 cells.append(c)
             cols.append((th, cells))
         body = ''
