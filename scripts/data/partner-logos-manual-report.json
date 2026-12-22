@@ -1,0 +1,101 @@
+{
+  "at": "2026-12-22T19:23:19.413Z",
+  "ok": [
+    {
+      "groupe": "aosu-life",
+      "source": "copy:aosu"
+    },
+    {
+      "groupe": "acer",
+      "url": "https://images.acer.com/is/content/acer/acer-4",
+      "bytes": 1094
+    },
+    {
+      "groupe": "acer-ch",
+      "url": "https://images.acer.com/is/content/acer/acer-4",
+      "bytes": 1094
+    },
+    {
+      "groupe": "acer-ie",
+      "url": "https://images.acer.com/is/content/acer/acer-4",
+      "bytes": 1094
+    },
+    {
+      "groupe": "aliexpress",
+      "url": "https://img.alicdn.com/imgextra/i1/O1CN01l7hh2B1cx4uznEYC2_!!6000000003666-49-tps-458-54.webp",
+      "bytes": 5210
+    },
+    {
+      "groupe": "mediamarkt-ch",
+      "url": "https://cms-images.mmst.eu/nzwrdbjwhn3t/4iNaWYrh7RWWrFlg2cO92s/a0e6c8936d26438929f5ecca8c23b2b0/MM_logo_red.svg?q=80",
+      "bytes": 5398
+    },
+    {
+      "groupe": "stormforce-gaming",
+      "url": "https://www.cyberpowersystem.co.uk/media/wysiwyg/Stormforce_Gaming_Logo.png",
+      "bytes": 2100
+    }
+  ],
+  "failed": [
+    {
+      "groupe": "bissell",
+      "url": "https://www.bissell.co.uk/cdn/shop/files/bissell-logo_285x.png?v=1678887308",
+      "reason": "HTTP 404"
+    },
+    {
+      "groupe": "cultura",
+      "url": "https://static.cultureg.fr/images/footer/logo_cultura_carre.png",
+      "reason": "fetch failed"
+    },
+    {
+      "groupe": "euronics",
+      "url": "https://www.euronics.it/media/logo/default/logo-euronics_1.png",
+      "reason": "HTTP 404"
+    },
+    {
+      "groupe": "comet",
+      "url": "https://www.comet.it/static/frontend/Comet/default/it_IT/images/logo-comet.png",
+      "reason": "HTTP 403"
+    },
+    {
+      "groupe": "azurefilm-technologies-am",
+      "url": "https://azurefilm.com/cdn/shop/files/AzureFilm_logo_black_360x.png?v=1692894012",
+      "reason": "HTTP 404"
+    },
+    {
+      "groupe": "av-access",
+      "url": "https://www.avaccess.com/cdn/shop/files/AV_ACCESS_logo_x320.png?v=1684921784",
+      "reason": "HTTP 403"
+    },
+    {
+      "groupe": "druckerpatronenexpress",
+      "url": "https://www.druckerpatronenexpress.de/media/logo.png",
+      "reason": "HTTP 403"
+    },
+    {
+      "groupe": "stecker-express",
+      "url": "https://stex24.com/media/logo/stex-logo.png",
+      "reason": "HTTP 403"
+    },
+    {
+      "groupe": "thephonelab",
+      "url": "https://thephonelab.nl/skin/frontend/sm_autostore/thephonelab/images/logo.svg",
+      "reason": "HTTP 404"
+    },
+    {
+      "groupe": "ubuy",
+      "url": "https://d2ati23fc66y9j.cloudfront.net/ubuycom/assets/v5/images/home/ubuy_logo.svg",
+      "reason": "HTTP 403"
+    },
+    {
+      "groupe": "ubuy-be",
+      "url": "https://d2ati23fc66y9j.cloudfront.net/ubuycom/assets/v5/images/home/ubuy_logo.svg",
+      "reason": "HTTP 403"
+    },
+    {
+      "groupe": "mondo-robotics-beni",
+      "url": "https://www.mondorobotics.com/wp-content/uploads/2023/06/Logo-Mondo-Robotics.png",
+      "reason": "HTTP 400"
+    }
+  ]
+}
