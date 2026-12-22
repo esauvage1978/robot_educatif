@@ -3,8 +3,17 @@ interface Props { lang: string; slug: string }
 const { lang, slug } = Astro.props;
 import './partenaires.css';
 import PartnerLogo from './PartnerLogo.astro';
-import { PUBLIES, PREFIX, textes, articlesPour, editorialPour, liensUtiles, dateAffichee, paysDe } from '../../data/partenaires/registre.mjs';
+import {
+	PUBLIES,
+	PREFIX,
+	textes,
+	articlesPour,
+	paysDe,
+	cheminFichePartenaire,
+	partenairePourLocale,
+} from '../../data/partenaires/registre.mjs';
 import { FICHE_COPY, FICHE_GO_LINKS } from '../../data/partenaires/ficheEditorial.mjs';
+import { enrichirFiche } from '../../data/partenaires/ficheDonnees.mjs';
 import { withBase } from '../../lib/siteUrl';
 
 const t = textes(lang);
@@ -13,116 +22,96 @@ const langue = (lang in PREFIX ? lang : 'fr') as keyof typeof PREFIX;
 const index = PREFIX[langue];
 const p = PUBLIES.find((x) => x.slug === slug);
 if (!p) throw new Error(`partenaire inconnu : ${slug}`);
-const articles = [...articlesPour(p, lang), ...editorialPour(p, lang)];
-const utiles = liensUtiles(lang);
+if (!partenairePourLocale(p, lang)) {
+  throw new Error(`partenaire ${slug} hors marché pour la locale ${lang}`);
+}
+const articles = articlesPour(p, lang);
 const voisins = PUBLIES.filter((x) => x.groupe === p.groupe && x.slug !== p.slug);
-const quand = dateAffichee(p.date, lang);
-const accueil = lang === 'fr' ? '/' : `/${lang}/`;
-const goHref = FICHE_GO_LINKS[p.slug];
-const shopHref = goHref ? withBase(goHref) : p.bouton;
-const showNoPriceFaq = !shopHref;
+const filAccueil = lang === 'fr' ? '/' : `/${lang}/`;
+
+const fiche = enrichirFiche(p, lang, paysDe(lang, p.marche));
+const goHref = FICHE_GO_LINKS[p.slug] || fiche.boutiqueGoHref;
+const shopHref = goHref ? withBase(goHref) : p.bouton ? withBase(p.bouton) : '';
 const shopLabel =
 	p.slug === 'outin-germany' ? c.goOutin : p.slug === 'wirkaufens-de' ? c.goWirkaufens : p.amazon ? t.prix : t.voir(p.nom);
-const familleLabel = p.famille === 'revendeur' ? t.revendeurs : t.marques;
+const siteOfficiel = p.officiel || '';
 ---
 
 <div class="pp">
-  <p class="pp-fil"><a href={accueil}>{t.accueil}</a> · <a href={index}>{t.titreIndex}</a></p>
-  <h1>{p.nom}</h1>
-  <p class="pp-chapo">{t.chapo(p.nom, p.marche)}</p>
+  <p class="pp-fil"><a href={filAccueil}>{t.accueil}</a> · <a href={index}>{t.titreIndex}</a></p>
 
-  <nav class="pp-sommaire" aria-label={c.tocAria}>
-    <ul>
-      <li><a href="#pp-role">{c.roleTitle}</a></li>
-      <li><a href="#pp-table">{c.tableTitle}</a></li>
-      {articles.length > 0 && <li><a href="#pp-articles">{t.articles}</a></li>}
-      <li><a href="#pp-faq">{c.faqTitle}</a></li>
-    </ul>
-  </nav>
-
-  <section id="pp-role">
-    <h2>{c.roleTitle}</h2>
-    <p>{c.roleBody}</p>
-    <figure class="pp-journey-fig">
-      <svg
-        xmlns="http://www.w3.org/2000/svg"
-        role="img"
-        aria-label={c.journeyFigAria}
-        viewBox="0 0 920 188"
-        width="920"
-        height="188"
-        focusable="false"
-      >
-        <title>{c.journeyFigCaption}</title>
-        <defs>
-          <marker id="pp-arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
-            <path d="M0 0 L8 4 L0 8 Z" fill="currentColor" />
-          </marker>
-        </defs>
-        <rect x="8" y="36" width="248" height="116" rx="12" fill="none" stroke="currentColor" stroke-width="2" opacity="0.85" />
-        <rect x="336" y="36" width="248" height="116" rx="12" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4" opacity="0.85" />
-        <rect x="664" y="36" width="248" height="116" rx="12" fill="none" stroke="currentColor" stroke-width="2" opacity="0.85" />
-        <text x="132" y="88" text-anchor="middle" font-size="15" font-family="system-ui, sans-serif" fill="currentColor">{c.journeySite}</text>
-        <text x="460" y="82" text-anchor="middle" font-size="14" font-family="system-ui, sans-serif" fill="currentColor">{c.journeySponsored}</text>
-        <text x="460" y="108" text-anchor="middle" font-size="12" font-family="system-ui, sans-serif" fill="currentColor" opacity="0.75">rel="sponsored"</text>
-        <text x="788" y="88" text-anchor="middle" font-size="15" font-family="system-ui, sans-serif" fill="currentColor">{c.journeyShop}</text>
-        <line x1="256" y1="94" x2="328" y2="94" stroke="currentColor" stroke-width="2" marker-end="url(#pp-arr)" />
-        <line x1="584" y1="94" x2="656" y2="94" stroke="currentColor" stroke-width="2" marker-end="url(#pp-arr)" />
-      </svg>
-      <figcaption>{c.journeyFigCaption}</figcaption>
-    </figure>
-  </section>
-
-  <section id="pp-table">
-    <h2>{c.tableTitle}</h2>
-    <table class="pp-table">
-      <tbody>
-        <tr>
-          <th scope="row">{c.tablePartner}</th>
-          <td>{p.nom}</td>
-        </tr>
-        <tr>
-          <th scope="row">{c.tableMarket}</th>
-          <td>{paysDe(lang, p.marche)}</td>
-        </tr>
-        <tr>
-          <th scope="row">{c.tableFamily}</th>
-          <td>{familleLabel}</td>
-        </tr>
-        {quand && (
-          <tr>
-            <th scope="row">{c.tableSince}</th>
-            <td>{quand}</td>
-          </tr>
-        )}
-        <tr>
-          <th scope="row">{c.tableLink}</th>
-          <td>
-            {shopHref ? (
-              <a class="pp-bouton" href={shopHref} rel="sponsored nofollow noopener" target="_blank">{shopLabel}</a>
-            ) : (
-              <span>—</span>
-            )}
-            {p.officiel && (
-              <>
-                {' '}
-                · <a href={p.officiel} rel="noopener" target="_blank">{t.site}</a>
-              </>
-            )}
-          </td>
-        </tr>
-      </tbody>
-    </table>
-  </section>
-
-  <div class="pp-identite">
+  <header class="pp-hero">
     <PartnerLogo slug={p.slug} nom={p.nom} groupe={p.groupe} class="pp-logo--fiche" />
-  </div>
+    <div class="pp-hero__text">
+      <h1>{p.nom}</h1>
+      <p class="pp-chapo">{fiche.description}</p>
+      <div class="pp-actions">
+        {shopHref ? (
+          <a class="pp-bouton" href={shopHref} rel="sponsored nofollow noopener" target="_blank">{shopLabel}</a>
+        ) : (
+          <span class="pp-muted">{c.boutiqueIndisponible}</span>
+        )}
+        {siteOfficiel && (
+          <a class="pp-lien-site" href={siteOfficiel} rel="noopener" target="_blank">
+            {t.site}
+            <span class="pp-lien-site__url">{siteOfficiel.replace(/^https?:\/\//, '').replace(/\/$/, '')}</span>
+          </a>
+        )}
+      </div>
+    </div>
+  </header>
+
+  <section id="pp-promos" class="pp-bloc">
+    <h2>{c.promosTitle}</h2>
+    {fiche.promos.length > 0 ? (
+      <ul class="pp-promos">
+        {fiche.promos.map((promo) => (
+          <li class="pp-promo">
+            <p class="pp-promo__titre">{promo.titre}</p>
+            {promo.code ? (
+              <p class="pp-promo__code">
+                {c.codeLabel} : <strong>{promo.code}</strong>
+              </p>
+            ) : (
+              <p class="pp-muted">{c.promoSansCode}</p>
+            )}
+            {(promo.go || promo.url) && (
+              <a href={withBase(promo.go || promo.url)} rel="sponsored nofollow noopener" target="_blank">
+                {c.voirOffre}
+              </a>
+            )}
+          </li>
+        ))}
+      </ul>
+    ) : (
+      <p class="pp-muted">{c.promosVides}</p>
+    )}
+  </section>
+
+  <section id="pp-produits" class="pp-bloc">
+    <h2>{c.produitsTitle}</h2>
+    {fiche.produits.length > 0 ? (
+      <ul class="pp-produits">
+        {fiche.produits.map((prod) => (
+          <li class="pp-produit">
+            {prod.image ? <img src={prod.image} alt="" width="96" height="96" loading="lazy" decoding="async" /> : null}
+            <div>
+              <p class="pp-produit__titre">{prod.titre}</p>
+              <a class="pp-bouton pp-bouton--petit" href={withBase(prod.go)} rel="sponsored nofollow noopener" target="_blank">
+                {c.voirProduit}
+              </a>
+            </div>
+          </li>
+        ))}
+      </ul>
+    ) : (
+      <p class="pp-muted">{shopHref ? c.produitsVidesAvecShop : c.produitsVides}</p>
+    )}
+  </section>
 
   {articles.length > 0 && (
-    <section id="pp-articles">
+    <section id="pp-articles" class="pp-bloc">
       <h2>{t.articles}</h2>
-      <p>{c.findBody}</p>
       <ul class="pp-liste">
         {articles.map((a: { href: string; titre: string }) => (
           <li><a href={a.href}>{a.titre}</a></li>
@@ -132,82 +121,64 @@ const familleLabel = p.famille === 'revendeur' ? t.revendeurs : t.marques;
   )}
 
   {voisins.length > 0 && (
-    <section>
+    <section class="pp-bloc">
       <h2>{t.autres}</h2>
       <ul class="pp-liste">
         {voisins.map((v) => (
           <li>
-            <a href={`${index}${v.slug}/`}>{v.nom}</a> — {paysDe(lang, v.marche)}
+            <a href={cheminFichePartenaire(v)}>{v.nom}</a> — {paysDe(lang, v.marche)}
           </li>
         ))}
       </ul>
     </section>
   )}
-
-  {utiles.length > 0 && (
-    <section>
-      <h2>{c.tableEditorial}</h2>
-      <ul class="pp-liste">
-        {utiles.map((u) => (
-          <li><a href={u.href}>{u.titre}</a></li>
-        ))}
-      </ul>
-    </section>
-  )}
-
-  <section id="pp-faq">
-    <h2>{c.faqTitle}</h2>
-    <h3>{t.affiliation}</h3>
-    <p>{c.faqAff}</p>
-    {showNoPriceFaq && (
-      <>
-        <h3>{c.faqNoPriceQ}</h3>
-        <p>{c.faqNoPrice}</p>
-      </>
-    )}
-    <h3>{c.faqMultiQ}</h3>
-    <p>{c.faqMulti}</p>
-  </section>
 </div>
 
 <style>
-  .pp-sommaire {
-    margin: 1rem 0 1.5rem;
-    padding: 0.75rem 1rem;
-    border-radius: 10px;
-    background: rgba(43, 125, 233, 0.06);
-    border: 1px solid rgba(43, 125, 233, 0.2);
+  .pp-hero {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1.25rem 1.5rem;
+    align-items: start;
+    margin: 0 0 2rem;
+    padding: 1.25rem 1.35rem;
+    border: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+    border-radius: 16px;
+    background: color-mix(in srgb, currentColor 4%, transparent);
   }
-  .pp-sommaire ul { margin: 0; padding-left: 1.2rem; }
-  .pp-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 0.5rem 0 1rem;
-    font-size: 0.95rem;
+  .pp-hero__text h1 { margin: 0 0 0.5rem; }
+  .pp-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+    align-items: center;
+    margin-top: 1rem;
   }
-  .pp-table th,
-  .pp-table td {
-    border: 1px solid var(--surface-border, #e2e8f0);
-    padding: 0.5rem 0.65rem;
-    text-align: left;
-    vertical-align: top;
+  .pp-lien-site {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.92rem;
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 2px;
   }
-  .pp-table th { width: 38%; background: rgba(15, 23, 42, 0.04); font-weight: 600; }
-  .pp-journey-fig {
-    margin: 1.1rem 0 0;
-    max-width: 100%;
+  .pp-lien-site__url { font-size: 0.82rem; opacity: 0.8; text-decoration: none; }
+  .pp-muted { opacity: 0.82; margin: 0.35rem 0 0; font-size: 0.95rem; }
+  .pp-bloc { margin: 0 0 2rem; }
+  .pp-bloc h2 { margin: 0 0 0.75rem; }
+  .pp-promos, .pp-produits { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.85rem; }
+  .pp-promo, .pp-produit {
+    padding: 0.85rem 1rem;
+    border: 1px solid color-mix(in srgb, currentColor 14%, transparent);
+    border-radius: 12px;
+    background: color-mix(in srgb, currentColor 3%, transparent);
   }
-  .pp-journey-fig svg {
-    display: block;
-    width: 100%;
-    height: auto;
-    max-width: 920px;
-    color: rgb(var(--gray-dark, 55, 65, 81));
-  }
-  .pp-journey-fig figcaption {
-    margin-top: 0.5rem;
-    font-size: 0.88rem;
-    color: rgb(var(--gray, 107, 114, 128));
-    max-width: 68ch;
+  .pp-produit { display: flex; gap: 1rem; align-items: flex-start; }
+  .pp-produit img { width: 96px; height: 96px; object-fit: contain; border-radius: 8px; flex: none; }
+  .pp-produit__titre, .pp-promo__titre { margin: 0 0 0.5rem; font-weight: 600; }
+  .pp-promo__code { margin: 0.25rem 0 0.5rem; }
+  .pp-bouton--petit { padding: 0.4rem 0.85rem; font-size: 0.9rem; margin-top: 0.35rem; }
+  @media (max-width: 640px) {
+    .pp-hero { grid-template-columns: 1fr; }
   }
 </style>

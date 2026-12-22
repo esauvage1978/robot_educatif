@@ -1,8 +1,7 @@
 ---
 import Fiche from './Fiche.astro';
 import PartnerPageLayout from './PartnerPageLayout.astro';
-import { metaPage, PREFIX, textes, PUBLIES } from '../../data/partenaires/registre.mjs';
-import { FICHE_COPY, FICHE_GO_LINKS } from '../../data/partenaires/ficheEditorial.mjs';
+import { metaPage } from '../../data/partenaires/registre.mjs';
 
 interface Props {
 	lang: string;
@@ -10,18 +9,8 @@ interface Props {
 }
 const { lang, slug } = Astro.props;
 const meta = metaPage(lang, slug);
-const t = textes(lang);
-const c = FICHE_COPY[lang] || FICHE_COPY.en;
 const pubDate = new Date('2026-10-24T00:00:00Z');
-const updatedDate = new Date('2026-11-19T03:00:00+01:00');
-const langue = lang in PREFIX ? lang : 'fr';
-const partner = PUBLIES.find((x) => x.slug === slug);
-const hasShopLink = Boolean(partner && (FICHE_GO_LINKS[slug] || partner.bouton));
-const faqSchema = [
-	{ question: t.affiliation, answer: c.faqAff },
-	...(hasShopLink ? [] : [{ question: c.faqNoPriceQ, answer: c.faqNoPrice }]),
-	{ question: c.faqMultiQ, answer: c.faqMulti },
-];
+const updatedDate = new Date('2026-12-22T12:00:00+01:00');
 ---
 
 <PartnerPageLayout
@@ -31,8 +20,8 @@ const faqSchema = [
 	articleSlug={`partners/${slug}`}
 	pubDate={pubDate}
 	updatedDate={updatedDate}
-	faqSchema={faqSchema}
+	faqSchema={[]}
 	noIndexFollow
 >
-	<Fiche lang={langue} slug={slug} />
+	<Fiche lang={lang} slug={slug} />
 </PartnerPageLayout>
