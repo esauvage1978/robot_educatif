@@ -33,4 +33,15 @@ export const KEEP_SEARCH_IDS = new Set([
 	'az-it-6c698728b6',
 	'az-nl-ca6792aace',
 	'az-us-78edf23d5b',
+	// Configurateur kit classe (recherches Amazon Makeblock / consommables)
+	'az-fr-030f5ab636',
+	'az-fr-18bfe832cb',
+	'az-fr-3c7a52e402',
+	'az-fr-9ae03c9c6f',
+	'az-fr-a3263ea38a',
+	'az-fr-a911cf30d9',
+	'az-fr-b826bc7566',
+	'az-fr-f65a12f6f9',
+	// Abacus ES (Awin) — pages robot programmable ES
+	'aw-34819-e454838830',
 ]);
