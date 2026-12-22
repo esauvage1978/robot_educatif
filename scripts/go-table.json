@@ -7306,6 +7306,12 @@
    "country": "DE",
    "tag": "robotedude-21"
   },
+  "az-de-8f0e7e0b0a": {
+   "url": "https://www.amazon.de/dp/B0B6P22YJC?tag=robotedude-21",
+   "merchant": "amazon",
+   "country": "DE",
+   "tag": "robotedude-21"
+  },
   "az-de-9294c46e84": {
    "url": "https://www.amazon.de/dp/B0CT4P893Q?tag=robotedude-21",
    "merchant": "amazon",
@@ -12976,6 +12982,12 @@
    "country": "IT",
    "tag": "roboteduit-21"
   },
+  "az-it-0f514360b9": {
+   "url": "https://www.amazon.it/dp/B0B3Z7Z24M?tag=roboteduit-21",
+   "merchant": "amazon",
+   "country": "IT",
+   "tag": "roboteduit-21"
+  },
   "az-it-0f6c69aed5": {
    "url": "https://www.amazon.it/dp/B09LMS9YXX?tag=roboteducat0f-21",
    "merchant": "amazon",
@@ -13563,6 +13575,12 @@
    "merchant": "amazon",
    "country": "IT",
    "tag": "roboteduit-21"
+  },
+  "az-it-9e8c8e5f2a": {
+   "url": "https://www.amazon.it/dp/B0D3Q9HX48?tag=roboteducat0f-21",
+   "merchant": "amazon",
+   "country": "IT",
+   "tag": "roboteducat0f-21"
   },
   "az-it-9e9361d066": {
    "url": "https://www.amazon.it/dp/B07CGH8NZ7?tag=roboteduit-21",

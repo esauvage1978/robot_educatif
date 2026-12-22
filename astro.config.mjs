@@ -17,52 +17,12 @@ import { vitePluginDevWampUrlMirror } from './src/vite/dev-wamp-url-mirror.mjs';
 import { buildSitemapMetadata } from './src/lib/sitemapMetadata.mjs';
 import { isSearchPagePath } from './src/lib/siteSearch.mjs';
 import { excludeFromSitemap } from './src/lib/sitemapExclude.mjs';
+import { SITEMAP_REDIRECTED_PATHS } from './src/lib/sitemapRedirectedPaths.mjs';
 
 // Build metadata synchronously at config time
 const { articleDates, latestDate, domotiqueLatest } = buildSitemapMetadata();
 
-// URLs redirected via .htaccess (301) — exclude from sitemap
-const redirectedPaths = new Set([
-	'/activite-mbot-mesure-des-distances/',
-	'/meilleur-robot-programmable-enfants-2026/',
-	'/installer-mblock-windows-11-guide-facile/',
-	'/projets-mbot-classe/',
-	'/robot-par-age/',
-	'/robots-budget/',
-	'/10-projets-mbot-classe-faciles/',
-	'/meilleur-robot-programmable-2026/',
-	'/quel-acheter-enfant-5-ans-guide-achat/',
-	'/quel-acheter-enfant-10-ans-guide-achat/',
-	'/mbot-vs-mbot2-comparaison-des-robots-educatifs-for-enfants/',
-	'/activite-mbot-faire-colignoter-les-leds/',
-	'/kit-robot-arduino-enfant/',
-	'/domotique/codes-erreurs-domotique/',
-	'/domotique/pieces-detachees-sav-domotique/',
-	'/outils/quel-robot-educatif-choisir/',
-	'/domotique/100-projets-domotique-utiles-2026/',
-	'/domotique/maison-connectee-sans-cloud-100-pourcent-locale/',
-	'/domotique/automatiser-porte-garage-homey/',
-	'/domotique/suivre-consommation-electrique-prise-connectee/',
-	'/domotique/volet-roulant-sans-neutral/',
-	'/python-listes-et-boucles-for/',
-	'/meilleur-robot-educatif-6-ans/',
-	'/robot-enfant-6-ans/',
-	'/en/robot-for-8-year-old/',
-	'/en/robot-for-10-year-old/',
-	'/en/robot-for-12-year-old/',
-	'/en/best-screen-free-coding-toys/',
-	'/en/smart-home/esp32-smart-home-projects/',
-	'/uk/smart-home/esp32-smart-home-projects/',
-	'/ca/smart-home/esp32-smart-home-projects/',
-	'/partenaires/gotodirect/',
-	'/en/partners/gotodirect/',
-	'/uk/partners/gotodirect/',
-	'/ca/partners/gotodirect/',
-	'/de/partner/gotodirect/',
-	'/it/partner/gotodirect/',
-	'/es/socios/gotodirect/',
-	'/nl/partners/gotodirect/',
-]);
+const redirectedPaths = SITEMAP_REDIRECTED_PATHS;
 
 // https://astro.build/config
 // ASTRO_BASE : sous-dossier WAMP uniquement (npm run dev:wamp / build:wamp).
