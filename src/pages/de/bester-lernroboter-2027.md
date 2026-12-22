@@ -118,6 +118,7 @@ Einige Links sind Werbelinks (Amazon.de). Preise sind Richtwerte — vor der Bes
 </div>
 <div class="cmp-foot">
 <a class="cta v" href="/go/az-de-9884d8cb8a/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>ELEGOO bei Amazon.de</span></a>
+<a class="cta" data-go="awin" href="/go/aw-61127-a7eeaab8af/" target="_blank" rel="sponsored nofollow noopener"><span>ELEGOO Shop</span></a>
 </div>
 <p class="when rx-affl">Werbelink</p>
 </article>

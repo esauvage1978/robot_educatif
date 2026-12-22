@@ -138,6 +138,7 @@ Some links are affiliate links. We may earn commission at no extra cost to you. 
 </div>
 <div class="cmp-foot">
 <a class="cta v" href="/go/az-us-f030be64cd/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See on Amazon.com</span></a>
+<a class="cta" data-go="awin" href="/go/aw-61127-1e8516ac27/" target="_blank" rel="sponsored nofollow noopener"><span>ELEGOO store</span></a>
 </div>
 <p class="when rx-affl">Affiliate link</p>
 </article>
