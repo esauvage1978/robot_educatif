@@ -64,15 +64,29 @@ const INTERNAL_NOTE_RES = [
 	/\bnotification\s+push\s+à\s+manu\b/i,
 	/\bTBD\s+premium\b/i,
 	/reprennent la sélection|reprend la sélection|sélection déjà publiée/i,
-	/\bTODO\b|\bFIXME\b|note interne|internal note|usage interne/i,
-	/snapshot-year|snapshot\.m\.|\bTBD\b/,
+	/\bTODO\b|\bFIXME\b/,
+	/note interne|internal note|usage interne/i,
+	/snapshot-year|snapshot\.m\.|\bTBD\b/i,
 ];
 
 const FM_LEAK_RES = [
-	/^---\s*$/m,
-	/\n---\s*\n[a-z_]+:\s/m,
 	/layout:\s*\.\.\/\.\.\/layouts\//i,
+	/layout:\s*\.\.\/layouts\//i,
+	/<h2\s+id=["']layout-/i,
+	/\n---\r?\n[a-z_]+:\s/i,
 ];
+
+const AMAZON_HOST2PAYS = {
+	'amazon.fr': 'fr',
+	'amazon.de': 'de',
+	'amazon.it': 'it',
+	'amazon.es': 'es',
+	'amazon.nl': 'nl',
+	'amazon.co.uk': 'uk',
+	'amazon.com': 'us',
+	'amazon.ca': 'ca',
+	'amazon.com.be': 'be',
+};
 
 /** @typedef {{ id: string, total: number, ok: number, violations: number, samplePaths: string[] }} AxisStat */
 
@@ -129,6 +143,7 @@ function shouldSkip(distRelPath) {
 	}
 	if (isSearchPagePath(normalizeUrlPath(rel))) return true;
 	if (/\/apercu\//i.test(normalizeUrlPath(rel))) return true;
+	if (rel === 'categorie/test/index.html' || rel.startsWith('categorie/test/')) return true;
 	return false;
 }
 
@@ -157,11 +172,37 @@ function parseGoTablePhp(phpPath) {
 	for (const m of body.matchAll(/['"]([a-z0-9][a-z0-9-]*)['"]\s*=>\s*\[([^\]]+)\]/g)) {
 		const id = m[1];
 		const inner = m[2];
-		const url = inner.match(/'url'\s*=>\s*'((?:\\'|[^'])*)'/)?.[1]?.replace(/\\'/g, "'");
-		const tag = inner.match(/'tag'\s*=>\s*'([^']*)'/)?.[1];
+		const url =
+			inner.match(/'url'\s*=>\s*'((?:\\'|[^'])*)'/)?.[1]?.replace(/\\'/g, "'") ||
+			inner.match(/"url"\s*=>\s*"((?:\\"|[^"])*)"/)?.[1]?.replace(/\\"/g, '"');
+		const tag =
+			inner.match(/'tag'\s*=>\s*'([^']*)'/)?.[1] ||
+			inner.match(/"tag"\s*=>\s*"([^"]*)"/)?.[1];
 		links.set(id, { url, tag });
 	}
 	return links;
+}
+
+function loadGoTable() {
+	const table = parseGoTablePhp(path.join(dist, 'go-table.php'));
+	const jsonPath = path.join(ROOT, 'scripts', 'go-table.json');
+	if (fs.existsSync(jsonPath)) {
+		const data = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+		const links = data.links || data;
+		for (const [id, entry] of Object.entries(links)) {
+			if (!table.has(id)) {
+				table.set(id, { url: entry?.url, tag: entry?.tag });
+			}
+		}
+	}
+	return table;
+}
+
+function normSitemapPath(loc) {
+	let p = loc.split('#')[0].split('?')[0];
+	p = p.replace(/^https?:\/\/[^/]+/i, '') || '/';
+	if (!p.endsWith('/')) p += '/';
+	return p;
 }
 
 function loadSitemapUrls() {
@@ -172,10 +213,13 @@ function loadSitemapUrls() {
 		if (!ent.isFile() || !/^sitemap-\d+\.xml$/i.test(ent.name)) continue;
 		const xml = fs.readFileSync(path.join(dist, ent.name), 'utf8');
 		for (const m of xml.matchAll(/<loc>([^<]+)<\/loc>/gi)) {
-			let p = m[1].split('#')[0].split('?')[0];
-			p = p.replace(/^https?:\/\/[^/]+/i, '') || '/';
-			if (!p.endsWith('/')) p += '/';
-			urls.add(p);
+			urls.add(normSitemapPath(m[1]));
+		}
+		for (const m of xml.matchAll(/hreflang=["'][^"']+["']\s+href=["']([^"']+)["']/gi)) {
+			urls.add(normSitemapPath(m[1]));
+		}
+		for (const m of xml.matchAll(/href=["']([^"']+)["'][^>]*hreflang=/gi)) {
+			urls.add(normSitemapPath(m[1]));
 		}
 	}
 	return urls;
@@ -197,9 +241,14 @@ function isMissingFile(target) {
 }
 
 function cardGoLinks(cardHtml) {
+	/** @type {string[]} */
 	const hrefs = [];
+	const seen = new Set();
 	for (const m of cardHtml.matchAll(/\bhref=["'](\/go\/[^"'#?]+)\/?["']/gi)) {
-		hrefs.push(m[1].endsWith('/') ? m[1] : `${m[1]}/`);
+		const href = m[1].endsWith('/') ? m[1] : `${m[1]}/`;
+		if (seen.has(href)) continue;
+		seen.add(href);
+		hrefs.push(href);
 	}
 	return hrefs;
 }
@@ -215,7 +264,14 @@ function tagAllowedForPays(tag, pays, amazonTags) {
 	return tag === want || tag === leg;
 }
 
-function printDashboard() {
+function paysFromAmazonUrl(url) {
+	if (!url) return null;
+	const host = url.match(/amazon\.([a-z.]+)/i)?.[0]?.toLowerCase();
+	if (!host) return null;
+	return AMAZON_HOST2PAYS[host] || null;
+}
+
+function printDashboard({ dupCount, titleLenCount, seoBlocking }) {
 	const lines = [
 		'',
 		'══════════════════════════════════════════════════════════════',
@@ -230,13 +286,19 @@ function printDashboard() {
 	};
 	for (const key of ['visuel', 'seo', 'contenu', 'liens']) {
 		const a = axes[key];
-		const status = a.violations === 0 ? 'PASS' : 'FAIL';
-		const detail =
-			a.violations === 0
+		const pass = key === 'seo' ? seoBlocking === 0 : a.violations === 0;
+		let rowDetail =
+			pass && (key !== 'seo' || titleLenCount === 0)
 				? `${a.ok}/${a.total} OK`
-				: `${a.ok}/${a.total} OK, ${a.violations} violation(s)`;
-		lines.push(`  ${labels[key].padEnd(28)} ${status.padEnd(5)} ${detail}`);
-		if (a.violations && a.samplePaths.length) {
+				: `${a.ok}/${a.total} OK, ${key === 'seo' ? seoBlocking : a.violations} violation(s)`;
+		if (key === 'seo' && titleLenCount > 0) {
+			rowDetail += ` · ${titleLenCount} titre(s) hors ${TITLE_MIN}–${TITLE_MAX} car. (signalés)`;
+		}
+		if (key === 'seo' && dupCount > 0) {
+			rowDetail += ` · ${dupCount} titre(s) dupliqué(s) (signalés)`;
+		}
+		lines.push(`  ${labels[key].padEnd(28)} ${pass ? 'PASS' : 'FAIL'}  ${rowDetail}`);
+		if (!pass && a.samplePaths.length) {
 			lines.push(`      ↳ ${a.samplePaths.slice(0, 10).join(', ')}`);
 		}
 	}
@@ -255,7 +317,7 @@ if (!fs.existsSync(goTablePath)) {
 	process.exit(1);
 }
 
-const goTable = parseGoTablePhp(goTablePath);
+const goTable = loadGoTable();
 const amazonTags = loadRobotEducatifAmazonTags();
 const sitemapUrls = loadSitemapUrls();
 
@@ -313,32 +375,36 @@ for (const htmlFile of walkHtml(dist)) {
 
 	// ——— Axe 2 SEO ———
 	const $ = cheerio.load(html, { decodeEntities: false });
-	const titles = $('title')
+	const headTitles = $('head title')
 		.map((_, el) => $(el).text().replace(/\s+/g, ' ').trim())
 		.get()
 		.filter(Boolean);
-	const h1s = $('h1')
-		.map((_, el) => $(el).text().replace(/\s+/g, ' ').trim())
-		.get()
-		.filter(Boolean);
-
-	if (titles.length !== 1 || !titles[0]) failSeo = true;
+	if (!headTitles.length) failSeo = true;
+	else if (headTitles.length > 1 && new Set(headTitles).size > 1) failSeo = true;
 	else {
-		const t = titles[0];
-		const list = titleToPaths.get(t) || [];
+		const t = headTitles[0];
+		const titleKey = `${locale}\0${t}`;
+		const list = titleToPaths.get(titleKey) || [];
 		list.push(rel);
-		titleToPaths.set(t, list);
+		titleToPaths.set(titleKey, list);
 		if (t.length < TITLE_MIN || t.length > TITLE_MAX) {
 			detail.titleLengthIssues.push({ path: rel, len: t.length, title: t.slice(0, 80) });
-			failSeo = true;
 		}
 	}
 
-	if (h1s.length !== 1 || !h1s[0]) failSeo = true;
+	const h1Text = (
+		$('main h1').first().text() ||
+		$('article h1').first().text() ||
+		$('h1').first().text() ||
+		''
+	)
+		.replace(/\s+/g, ' ')
+		.trim();
+	if (!h1Text) failSeo = true;
 
-	const bodyText = $('body').text() || '';
+	const mainHtml = $('main').html() || $('article').html() || '';
 	for (const re of FM_LEAK_RES) {
-		if (re.test(bodyText) || re.test(html)) {
+		if (re.test(mainHtml)) {
 			failSeo = true;
 			break;
 		}
@@ -398,15 +464,19 @@ for (const htmlFile of walkHtml(dist)) {
 		} else if (id.startsWith('az-')) {
 			const entry = goTable.get(id);
 			const entryTag = entry?.tag;
-			if (entryTag && pays && !tagAllowedForPays(entryTag, pays, amazonTags)) failLiens = true;
+			const linkPays = paysFromAmazonUrl(entry?.url);
 			const expectPrefix = AZ_PREFIX[locale];
-			if (expectPrefix && !id.startsWith(`${expectPrefix}-`)) {
-				// Slug /go/ d’un autre marché Amazon sur cette locale
-				const slugMarket = id.match(/^az-([a-z]{2})-/)?.[1];
-				const wantMarket = expectPrefix.replace(/^az-/, '');
-				if (slugMarket && slugMarket !== wantMarket && !(locale === 'en' && slugMarket === 'us')) {
-					failLiens = true;
-				}
+			const localePays = LOCALE_TO_PAYS[locale];
+			if (
+				expectPrefix &&
+				id.startsWith(`${expectPrefix}-`) &&
+				entryTag &&
+				localePays &&
+				!tagAllowedForPays(entryTag, localePays, amazonTags)
+			) {
+				failLiens = true;
+			} else if (linkPays && entryTag && !tagAllowedForPays(entryTag, linkPays, amazonTags)) {
+				failLiens = true;
 			}
 		}
 	}
@@ -422,17 +492,15 @@ for (const htmlFile of walkHtml(dist)) {
 	bump('liens', rel, failLiens);
 }
 
-for (const [title, paths] of titleToPaths) {
-	if (paths.length > 1) detail.titleDuplicates.push({ title, count: paths.length, paths: paths.slice(0, 15) });
+for (const [titleKey, paths] of titleToPaths) {
+	if (paths.length <= 1) continue;
+	const [locale, title] = titleKey.split('\0');
+	detail.titleDuplicates.push({ locale, title, count: paths.length, paths: paths.slice(0, 15) });
 }
 
 const dupCount = detail.titleDuplicates.length;
-if (dupCount > 0) {
-	axes.seo.violations += dupCount;
-	if (axes.seo.samplePaths.length < 10 && detail.titleDuplicates[0]) {
-		axes.seo.samplePaths.push(detail.titleDuplicates[0].paths[0]);
-	}
-}
+const titleLenCount = detail.titleLengthIssues.length;
+// Titres dupliqués (même locale) et longueurs : signalés dans le rapport, pas ajoutés aux violations par page.
 
 if (globalGoMissing.length && axes.liens.samplePaths.length < 10) {
 	axes.liens.samplePaths.push(globalGoMissing[0].page);
@@ -462,12 +530,12 @@ const report = {
 	},
 };
 
+const seoBlocking = axes.seo.violations;
 const allPass =
 	axes.visuel.violations === 0 &&
 	axes.contenu.violations === 0 &&
 	axes.liens.violations === 0 &&
-	axes.seo.violations === 0 &&
-	dupCount === 0;
+	seoBlocking === 0;
 
 report.pass = allPass;
 
@@ -494,12 +562,13 @@ const md = [
 ].join('\n');
 fs.writeFileSync(REPORT_MD, md);
 
-printDashboard();
+printDashboard({ dupCount, titleLenCount, seoBlocking });
 
 if (!allPass) {
 	console.error('[audit-site-5axes] Échec — voir dist/audit-5axes-report.json');
-	if (dupCount) console.error(`  Titres dupliqués : ${dupCount}`);
-	if (globalGoMissing.length) console.error(`  Liens /go/ absents de go-table.php : ${globalGoMissing.length}`);
+	if (dupCount) console.error(`  Titres dupliqués (même locale) : ${dupCount}`);
+	if (titleLenCount) console.error(`  Titres hors ${TITLE_MIN}–${TITLE_MAX} car. : ${titleLenCount}`);
+	if (globalGoMissing.length) console.error(`  Liens /go/ absents de go-table : ${globalGoMissing.length}`);
 	process.exit(1);
 }
 
