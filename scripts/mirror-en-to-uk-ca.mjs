@@ -52,12 +52,16 @@ function walkHtml(dir, out = []) {
 	return out;
 }
 
+/** Ne pas écraser les hubs/fiches partenaires UK/CA (marchés distincts de EN). */
+const SKIP_MIRROR_DIRS = new Set(['partners']);
+
 function copyEn(src, dest) {
 	mkdirSync(dest, { recursive: true });
 	for (const name of readdirSync(src)) {
 		const from = join(src, name);
 		const to = join(dest, name);
 		if (statSync(from).isDirectory()) {
+			if (SKIP_MIRROR_DIRS.has(name) && /[/\\](uk|ca)$/.test(dest)) continue;
 			copyEn(from, to);
 			continue;
 		}

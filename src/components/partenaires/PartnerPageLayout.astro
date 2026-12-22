@@ -23,7 +23,12 @@ interface Props {
 }
 
 const { lang, title, description, articleSlug, pubDate, updatedDate, faqSchema, noIndexFollow = false } = Astro.props;
-const htmlLang = ({ fr: 'fr', en: 'en', de: 'de', it: 'it', es: 'es', nl: 'nl' } as Record<string, string>)[lang] || 'fr';
+const htmlLang =
+	({ fr: 'fr', en: 'en', de: 'de', it: 'it', es: 'es', nl: 'nl', uk: 'en-GB', ca: 'en-CA' } as Record<string, string>)[lang] ||
+	'fr';
+const dateLocale =
+	({ fr: 'fr-FR', en: 'en-GB', uk: 'en-GB', ca: 'en-CA', de: 'de-DE', it: 'it-IT', es: 'es-ES', nl: 'nl-NL' } as Record<string, string>)[lang] ||
+	'en-GB';
 const dateLabel =
 	lang === 'fr'
 		? 'Mis à jour le'
@@ -36,8 +41,6 @@ const dateLabel =
 					: lang === 'it'
 						? 'Aggiornato il'
 						: 'Bijgewerkt op';
-const dateLocale =
-	htmlLang === 'en' ? 'en-GB' : htmlLang === 'nl' ? 'nl-NL' : `${htmlLang}-${htmlLang === 'de' ? 'DE' : htmlLang === 'it' ? 'IT' : htmlLang === 'es' ? 'ES' : 'FR'}`;
 ---
 
 <!doctype html>
@@ -87,6 +90,6 @@ const dateLocale =
 		font-size: 0.9rem;
 		color: rgb(var(--gray-dark));
 		margin: 0 0 1rem;
-		max-width: 760px;
+		max-width: 1180px;
 	}
 </style>

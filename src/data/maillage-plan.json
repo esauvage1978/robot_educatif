@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-19T13:52:32.682Z",
-  "pageCount": 1299,
+  "pageCount": 1301,
   "outbound": {
     "/about/": [
       {
@@ -96,6 +96,10 @@
     ],
     "/ca/accessories/": [
       {
+        "href": "/ca/partners/",
+        "title": "Partners"
+      },
+      {
         "href": "/ca/educational-robot-finder/",
         "title": "Educational Robot Finder"
       },
@@ -110,10 +114,6 @@
       {
         "href": "/ca/educational-robot-christmas-gifts-2026/",
         "title": "Educational Robot Christmas Gifts 2026"
-      },
-      {
-        "href": "/ca/price-drops/how-we-measure/",
-        "title": "HOW WE Measure"
       }
     ],
     "/ca/best-programmable-robot-for-kids/": [
@@ -216,16 +216,16 @@
     ],
     "/ca/esp32-esphome-homey-pro-getting-started/": [
       {
+        "href": "/ca/partners/",
+        "title": "Partners"
+      },
+      {
         "href": "/ca/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
         "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
       },
       {
         "href": "/ca/smart-home/install-heatzy-pilote-pilot-wire-radiator/",
         "title": "Installing Heatzy Pilote: under 6 minutes on the stopwatch"
-      },
-      {
-        "href": "/ca/educational-robots-ages-8-12/",
-        "title": "Educational Robots Ages 8 12"
       }
     ],
     "/ca/": [
@@ -244,16 +244,16 @@
     ],
     "/ca/joy-pi-note-2-raspberry-pi-5-unboxing/": [
       {
-        "href": "/ca/accessories/",
-        "title": "Accessories for the boards and robots already covered"
-      },
-      {
         "href": "/ca/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
         "title": "Heatzy Pilote vs Heatzy Pilote Pro: which pilot-wire module to choose?"
       },
       {
         "href": "/ca/educational-robots-ages-10-14/",
         "title": "Educational Robots Ages 10 14"
+      },
+      {
+        "href": "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       }
     ],
     "/ca/mblock-online-no-install/": [
@@ -272,19 +272,23 @@
     ],
     "/ca/mbot2-vs-sphero-bolt-plus/": [
       {
+        "href": "/ca/partners/",
+        "title": "Partners"
+      },
+      {
         "href": "/ca/educational-robots-ages-10-14/",
         "title": "Educational Robots Ages 10 14"
       },
       {
         "href": "/ca/educational-robots-ages-4-7/",
         "title": "Educational Robots Ages 4 7"
-      },
-      {
-        "href": "/ca/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
-        "title": "Heatzy Pilote vs Heatzy Pilote Pro: which pilot-wire module to choose?"
       }
     ],
     "/ca/monkmakes-plant-monitor-soil-moisture-sensor/": [
+      {
+        "href": "/ca/partners/",
+        "title": "Partners"
+      },
       {
         "href": "/ca/educational-robots-ages-10-14/",
         "title": "Educational Robots Ages 10 14"
@@ -292,10 +296,6 @@
       {
         "href": "/ca/smart-home/home-assistant-vs-homey-pro/",
         "title": "Home Assistant Green vs Homey Pro 2026"
-      },
-      {
-        "href": "/ca/smart-home/homey-pro-vs-homey-pro-mini/",
-        "title": "Homey Pro 2026 vs Homey Pro mini"
       }
     ],
     "/ca/monkmakes-plant-monitor-unboxing/": [
@@ -312,7 +312,25 @@
         "title": "Esp32 Project BOM Generator"
       }
     ],
+    "/ca/partners/": [
+      {
+        "href": "/ca/accessories/",
+        "title": "Accessories for the boards and robots already covered"
+      },
+      {
+        "href": "/ca/price-drops/",
+        "title": "Price Drops"
+      },
+      {
+        "href": "/ca/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
+        "title": "Heatzy Pilote vs Heatzy Pilote Pro: which pilot-wire module to choose?"
+      }
+    ],
     "/ca/price-drops/how-we-measure/": [
+      {
+        "href": "/ca/partners/",
+        "title": "Partners"
+      },
       {
         "href": "/ca/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
         "title": "Heatzy Pilote vs Heatzy Pilote Pro: which pilot-wire module to choose?"
@@ -320,10 +338,6 @@
       {
         "href": "/ca/mblock-online-no-install/",
         "title": "mBlock online free (Canada): ide.mblock.cc — no download"
-      },
-      {
-        "href": "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/",
-        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       }
     ],
     "/ca/price-drops/": [
@@ -13242,12 +13256,26 @@
         "title": "Thymio vs mBot: educational robot duel"
       },
       {
+        "href": "/uk/partners/",
+        "title": "Partners"
+      },
+      {
         "href": "/uk/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/",
         "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
-      },
+      }
+    ],
+    "/uk/partners/": [
       {
         "href": "/uk/educational-robots-ages-10-14/",
         "title": "Educational Robots Ages 10 14"
+      },
+      {
+        "href": "/uk/smart-home/gmktec-m6-ultra-home-assistant-server/",
+        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
+      },
+      {
+        "href": "/uk/best-programmable-robot-for-kids/",
+        "title": "Best Programmable Robot FOR Kids"
       }
     ],
     "/uk/price-drops/how-we-measure/": [
@@ -13420,16 +13448,16 @@
     ],
     "/uk/thymio-vs-mbot/": [
       {
+        "href": "/uk/partners/",
+        "title": "Partners"
+      },
+      {
         "href": "/uk/smart-home/esp32-project-bom-generator/",
         "title": "Esp32 Project BOM Generator"
       },
       {
         "href": "/uk/smart-home/zigbee-coverage-simulator/",
         "title": "Zigbee Coverage Simulator"
-      },
-      {
-        "href": "/uk/smart-home/esp32-smart-home-project-ideas/",
-        "title": "Esp32 Smart Home Project Ideas"
       }
     ],
     "/10-projets-mbot-gratuits-classe-faciles/": [
@@ -22220,34 +22248,6 @@
       {
         "href": "/ca/python-intermediate-modules/",
         "title": "Python Intermediate Modules"
-      }
-    ],
-    "/uk/partners/": [
-      {
-        "href": "/uk/robot-gift-for-a-10-year-old/",
-        "title": "Robot Gift FOR A 10 Year OLD"
-      },
-      {
-        "href": "/uk/elegoo-brand/",
-        "title": "Elegoo Brand"
-      },
-      {
-        "href": "/uk/programming-gifts-for-teens/",
-        "title": "Programming Gifts FOR Teens"
-      }
-    ],
-    "/ca/partners/": [
-      {
-        "href": "/ca/robot-gift-for-a-10-year-old/",
-        "title": "Robot Gift FOR A 10 Year OLD"
-      },
-      {
-        "href": "/ca/elegoo-brand/",
-        "title": "Elegoo Brand"
-      },
-      {
-        "href": "/ca/programming-gifts-for-teens/",
-        "title": "Programming Gifts FOR Teens"
       }
     ],
     "/uk/partnership/": [

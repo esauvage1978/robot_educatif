@@ -4,16 +4,18 @@ const { lang } = Astro.props;
 import './partenaires.css';
 import PartnerHubFaq from './PartnerHubFaq.astro';
 import PartnerLogo from './PartnerLogo.astro';
-import { PUBLIES, PREFIX, textes, defautMarche, paysDe } from '../../data/partenaires/registre.mjs';
+import { PUBLIES, PREFIX, textes, defautMarche, paysDe, partenairePourLocale } from '../../data/partenaires/registre.mjs';
 const t = textes(lang);
 const langue = (lang in PREFIX ? lang : 'fr') as keyof typeof PREFIX;
 const base = PREFIX[langue];
-const liste = [...PUBLIES].sort((a, b) => a.nom.localeCompare(b.nom, lang === 'en' ? 'en' : 'fr'));
+const liste = [...PUBLIES]
+  .filter((p) => partenairePourLocale(p, lang))
+  .sort((a, b) => a.nom.localeCompare(b.nom, lang === 'en' || lang === 'uk' || lang === 'ca' ? 'en' : 'fr'));
 const ordre = ['fr', 'de', 'it', 'es', 'nl', 'uk', 'us', 'ca', 'eu', 'international'];
 const presents = ordre.filter((m) => liste.some((p) => p.marche === m));
 const familles = [...new Set(liste.map((p) => p.famille))];
 const defaut = defautMarche(lang);
-const visible = (m: string) => !defaut || m === defaut || m === 'eu' || m === 'international';
+const visible = (m: string) => !defaut || m === defaut;
 const accueil = lang === 'fr' ? '/' : `/${lang}/`;
 ---
 <div class="pp">
@@ -47,7 +49,7 @@ const accueil = lang === 'fr' ? '/' : `/${lang}/`;
       <div class="pp-grille">
         {liste.map((p) => (
             <a class="pp-carte" href={`${base}${p.slug}/`} data-marche={p.marche} data-famille={p.famille} hidden={!visible(p.marche)}>
-              <PartnerLogo slug={p.slug} nom={p.nom} groupe={p.groupe} />
+              <PartnerLogo slug={p.slug} nom={p.nom} groupe={p.groupe} hub />
               <span class="pp-nom"><strong>{p.nom}</strong><small>{paysDe(lang, p.marche)}</small></span>
             </a>
           ))}
@@ -65,8 +67,7 @@ const accueil = lang === 'fr' ? '/' : `/${lang}/`;
     var cartes = document.querySelectorAll('.pp-carte');
     function ouvert(m, choix) {
       if (!choix) return true;
-      if (choix === 'eu' || choix === 'international') return m === choix;
-      return m === choix || m === 'eu' || m === 'international';
+      return m === choix;
     }
     function appliquer() {
       var c = marche.value;
