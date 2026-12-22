@@ -9,7 +9,7 @@ import { withBase } from '../lib/siteUrl';
 import GoogleConsentDefault from './GoogleConsentDefault.astro';
 import { alternateLinksForPath } from '../lib/hreflangAlternates.mjs';
 import { ensureMetaDescription } from '../lib/metaDescription';
-import { fitPageTitle } from '../lib/pageTitle';
+import { disambiguateMarketTitle, enrichShortPageTitle, fitPageTitle } from '../lib/pageTitle';
 import { resolvePageOgImageFromPath } from '../lib/pageOgImageFromPath.mjs';
 
 interface Props {
@@ -44,7 +44,14 @@ const {
 } = Astro.props;
 const FALLBACK_OG_IMAGE = '/mbot2-hero-v2.webp';
 const _p = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
-const title = fitPageTitle(rawTitle);
+const isFrCa = _p === '/fr-ca' || _p.startsWith('/fr-ca/');
+const isUk = _p === '/uk' || _p.startsWith('/uk/');
+const isCa = _p === '/ca' || _p.startsWith('/ca/');
+const marketForTitle = isUk ? 'uk' : isCa ? 'ca' : isFrCa ? 'fr-ca' : null;
+const title = enrichShortPageTitle(
+	disambiguateMarketTitle(fitPageTitle(rawTitle), marketForTitle),
+	{ description: rawDescription },
+);
 const description = ensureMetaDescription(rawDescription, { title: rawTitle, pathname: Astro.url.pathname });
 const hasExplicitImage =
 	imageProp != null &&
@@ -60,9 +67,6 @@ const isIllustration = imagePath.includes('/images/illustrations/');
 const ogW = isIllustration ? '960' : '1200';
 const ogH = isIllustration ? '540' : '630';
 const hreflangAlternates = alternateLinksForPath(_p, { site: Astro.site?.toString() });
-const isFrCa = _p === '/fr-ca' || _p.startsWith('/fr-ca/');
-const isUk = _p === '/uk' || _p.startsWith('/uk/');
-const isCa = _p === '/ca' || _p.startsWith('/ca/');
 const isUs = _p === '/us' || _p.startsWith('/us/');
 const isEn = (_p === '/en' || _p.startsWith('/en/')) && !isUk && !isCa && !isUs;
 const isDe = _p === '/de' || _p.startsWith('/de/');
