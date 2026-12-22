@@ -76,16 +76,6 @@ export const PRODUCT_GO_BY_MARKET = {
     "us": "/go/az-us-f030be64cd/",
     "nl": "/go/az-nl-abd2f5377c/"
   },
-  "sunfounder-picar-x": {
-    "ca": "/go/az-ca-5e68de934f/",
-    "de": "/go/az-de-8a29346371/",
-    "es": "/go/az-es-4ed23aa399/",
-    "fr": "/go/az-fr-4a24e445d0/",
-    "uk": "/go/az-gb-564350f83a/",
-    "it": "/go/az-it-8d7764e078/",
-    "nl": "/go/az-nl-aa1091e9fa/",
-    "us": "/go/az-us-5d0ef9ff1c/"
-  },
   "mbot": {
     "de": "/go/az-de-cba2aade06/",
     "es": "/go/az-es-3d4cce7de1/",
@@ -172,5 +162,43 @@ export const PRODUCT_GO_BY_MARKET = {
     "us": "/go/az-us-bc91ba396f/",
     "ca": "/go/az-ca-62b8ee6449/",
     "nl": "/go/az-nl-7843b72a21/"
+  },
+  "mbot-neo": {
+    "ca": "/go/az-ca-2ebd092a09/",
+    "de": "/go/az-de-71a68b7f1f/",
+    "es": "/go/az-es-72047ffd34/",
+    "fr": "/go/az-fr-ed79283b84/",
+    "uk": "/go/az-gb-63044430eb/",
+    "it": "/go/az-it-4502d10855/",
+    "us": "/go/az-us-aa0fb23b7b/"
+  },
+  "sphero-bolt": {
+    "ca": "/go/az-ca-2c7b0c2564/",
+    "de": "/go/az-de-57a77f6464/",
+    "es": "/go/az-es-798d64cc43/",
+    "fr": "/go/az-fr-92bd1bb49c/",
+    "uk": "/go/az-gb-11ffa780eb/",
+    "it": "/go/az-it-7f50aeb801/",
+    "nl": "/go/az-nl-dbf9aaa692/",
+    "us": "/go/az-us-0616f73861/"
+  },
+  "microbit-v2-go": {
+    "fr": "/go/az-fr-1aa909e841/",
+    "de": "/go/az-de-e0bf3fad7e/",
+    "es": "/go/az-es-6265387a66/",
+    "it": "/go/az-it-2dee97cc6e/",
+    "uk": "/go/az-gb-2d97a15d1a/",
+    "ca": "/go/az-ca-6712c2724f/",
+    "us": "/go/az-us-ed6d69c5d8/"
+  },
+  "sunfounder-picar-x": {
+    "fr": "/go/az-fr-4a24e445d0/",
+    "de": "/go/az-de-8a29346371/",
+    "es": "/go/az-es-4ed23aa399/",
+    "it": "/go/az-it-8d7764e078/",
+    "uk": "/go/az-gb-564350f83a/",
+    "ca": "/go/az-ca-5e68de934f/",
+    "us": "/go/az-us-5d0ef9ff1c/",
+    "nl": "/go/az-nl-aa1091e9fa/"
   }
 };

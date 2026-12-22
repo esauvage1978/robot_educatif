@@ -323,8 +323,7 @@
     "partnerLabel": "Voir chez SunFounder",
     "partnerUrl": "https://www.sunfounder.com/?ref=acxklqal",
     "prixReleveLe": "04/11/2026 14:02",
-    "imageAmazon": "https://m.media-amazon.com/images/I/41ptc+fHxaL._SL500_.jpg",
-    "modelGo": "/go/az-fr-4a24e445d0/"
+    "imageAmazon": "https://m.media-amazon.com/images/I/41ptc+fHxaL._SL500_.jpg"
   },
   "roborock-q7-m5": {
     "id": "roborock-q7-m5",
@@ -412,16 +411,81 @@
   "tale-bot-pro": {
     "id": "tale-bot-pro",
     "name": "Matatalab Tale-Bot Pro",
-    "asin": "B0CZ6R182M",
+    "asin": "B09LYTM5BC",
     "ages": "3-5 ans",
     "languages": [
       "Boutons",
       "Cartes"
     ],
     "image": "/images/products/tale-bot-pro-kit.webp",
-    "description": "Robot sans écran avec histoires et cartes de commande",
-    "badge": "Top 4–6 ans",
+    "pros": [
+      "Sans tablette obligatoire",
+      "Histoires et séquences courtes",
+      "Robuste en maternelle"
+    ],
+    "description": "Robot sans écran avec cartes et narration",
+    "badge": "Top 4-6 ans 2027",
     "priceRange": "121,99 €",
-    "modelGo": "/go/az-fr-5baf9d0011/"
+    "prixReleveLe": "19/12/2026 06:14"
+  },
+  "mbot-neo": {
+    "id": "mbot-neo",
+    "name": "Makeblock mBot2 Neo",
+    "asin": "B0CQXKX64J",
+    "ages": "8-14 ans",
+    "languages": [
+      "Scratch",
+      "Python"
+    ],
+    "image": "/images/products/mbot-neo.webp",
+    "pros": [
+      "CyberPi, Wi-Fi et écran",
+      "Remplace le mBot v1 fin de cycle",
+      "mBlock + Python"
+    ],
+    "description": "Robot Makeblock actuel (mBot2 / Neo) pour Scratch et Python",
+    "badge": "Top 8-12 ans 2027",
+    "priceRange": "",
+    "prixReleveLe": "19/12/2026"
+  },
+  "sphero-bolt": {
+    "id": "sphero-bolt",
+    "name": "Sphero BOLT+",
+    "asin": "B07R7L98K1",
+    "ages": "8-14 ans",
+    "languages": [
+      "Blocs",
+      "JavaScript"
+    ],
+    "image": "/images/blog/robots-educatif-plus-de-1000-euros-2026/sphero-bolt-plus-mat.jpg",
+    "pros": [
+      "Châssis étanche",
+      "Matrice LED et capteurs",
+      "Projets longs en classe"
+    ],
+    "description": "Boule programmable résistante pour ateliers capteurs",
+    "badge": "Résistance / capteurs",
+    "priceRange": "",
+    "prixReleveLe": "19/12/2026"
+  },
+  "microbit-v2-go": {
+    "id": "microbit-v2-go",
+    "name": "BBC micro:bit V2 Go",
+    "asin": "B0BB949JCP",
+    "ages": "8-14 ans",
+    "languages": [
+      "MakeCode",
+      "Python"
+    ],
+    "pros": [
+      "Modulaire avec châssis Maqueen",
+      "Capteurs intégrés",
+      "Évolution par étapes"
+    ],
+    "description": "Carte puis robot avec châssis (Maqueen Plus, etc.)",
+    "badge": "Approche modulaire",
+    "priceRange": "",
+    "prixReleveLe": "19/12/2026",
+    "amazonIndispo": true
   }
 }
