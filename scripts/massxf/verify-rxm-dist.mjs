@@ -6,6 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { GSC_INTENT_PATHS } from '../../src/data/gscIntentPageConfig.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const dist = path.resolve(process.argv[2] || path.join(ROOT, 'dist'));
@@ -18,6 +19,45 @@ const BAD_PATTERNS = [
 	{ re: /black-friday-banner|blackfriday-banner|promo-black-friday/i, label: 'Black Friday' },
 	{ re: /\/images\/blog-placeholder\.|blog-placeholder\.(jpg|png|webp)/i, label: 'blog-placeholder' },
 ];
+
+/** Chemins dist des 9 marchés du hub « meilleur robot 2027 » (dont miroir fr-ca). */
+function hub2027DistRels() {
+	const rels = new Set();
+	for (const [urlPath, key] of Object.entries(GSC_INTENT_PATHS)) {
+		if (key !== 'hub-best-robot-2027') continue;
+		const slug = urlPath.replace(/^\/|\/$/g, '');
+		rels.add(`${slug}/index.html`);
+		if (urlPath === '/meilleur-robot-programmable-enfant-2027/') {
+			rels.add('fr-ca/meilleur-robot-programmable-enfant-2027/index.html');
+		}
+	}
+	return [...rels].sort();
+}
+
+const HUB_2027_DEPRECATED = [
+	{ re: /\bgsc-pick-compact\b/i, label: 'gsc-pick-compact' },
+	{ re: /\bgsc-intent-pick-grid\b/i, label: 'gsc-intent-pick-grid (doublon pick)' },
+	{ re: /<(?:section|div|article|header)[^>]*\bclass=["'][^"']*hero-article\b/i, label: 'hero-article (bandeau)' },
+];
+
+/** @param {string} html */
+function auditHub2027(html) {
+	const issues = [];
+	const vis = visibleHtml(html);
+	if (!BODY_RXM.test(html)) issues.push('no body.rxm');
+	if (!RXM_CSS.test(html)) issues.push('no rxm-v1.css');
+	for (const { re, label } of HUB_2027_DEPRECATED) {
+		if (re.test(vis)) issues.push(label);
+	}
+	const tables = (vis.match(/class="tableau empile/g) || []).length;
+	if (tables !== 1) issues.push(`tableau empile count ${tables} (expected 1)`);
+	const rxmProds = (vis.match(/\brxm-prods\b/g) || []).length;
+	if (rxmProds !== 1) issues.push(`rxm-prods count ${rxmProds} (expected 1)`);
+	const fiches = new Set([...vis.matchAll(/\bid="fiche-[^"]+"/g)].map((m) => m[0]));
+	if (fiches.size < 5 || fiches.size > 7) issues.push(`fiche count ${fiches.size} (expected 5–7)`);
+	if (/\bmnz-choix\b/.test(vis)) issues.push('mnz-choix');
+	return issues;
+}
 
 /** Pages BF dédiées : le slug dans l’URL est attendu. */
 function isBlackFridayPage(file) {
@@ -84,6 +124,17 @@ for (const f of files) {
 	if (visibleHtml(html).includes('/black-friday/')) blackFridayLinkPages++;
 }
 
+const hub2027Report = { expected: hub2027DistRels(), missing: [], issues: [] };
+for (const rel of hub2027Report.expected) {
+	const fp = path.join(dist, rel);
+	if (!fs.existsSync(fp)) {
+		hub2027Report.missing.push(rel);
+		continue;
+	}
+	const iss = auditHub2027(fs.readFileSync(fp, 'utf8'));
+	if (iss.length) hub2027Report.issues.push({ rel, issues: iss });
+}
+
 const guide10 = path.join(dist, 'quel-robot-acheter-enfant-10-ans-guide-achat/index.html');
 let guide10Report = null;
 if (fs.existsSync(guide10)) {
@@ -107,6 +158,7 @@ const report = {
 	missingBodyRxm: missingRxm,
 	missingRxmCss: missingCss,
 	blackFridayLinkPages,
+	hub2027: hub2027Report,
 	guide10: guide10Report,
 	sampleIssues: badHits.slice(0, 30),
 	ok:
@@ -114,6 +166,8 @@ const report = {
 		missingCss === 0 &&
 		blackFridayLinkPages === 0 &&
 		badHits.length === 0 &&
+		hub2027Report.missing.length === 0 &&
+		hub2027Report.issues.length === 0 &&
 		(guide10Report?.bodyRxm ?? false) &&
 		(guide10Report?.rxmCss ?? false) &&
 		(guide10Report?.notreChoixCount ?? 99) <= 3 &&

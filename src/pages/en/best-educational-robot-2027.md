@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/EnPost.astro
-title: "Best educational robot for kids in 2027 — age picks after SPIKE & mBot changes"
-description: "December 2026 buying guide: Tale-Bot, mBot2 Neo, micro:bit, ELEGOO and PiCar-X compared by age. SPIKE end-of-sale, LEGO CS & AI, traps to avoid, FAQs."
+title: "Best Educational Robot 2027: Comparison by Age"
+description: "December 2026 buying guide: Tale-Bot, mBot2 Neo, micro:bit, ELEGOO and PiCar-X by age. SPIKE and mBot v1 context, traps to avoid, one comparison table and product cards."
 heroImage: "/images/products/mbot-neo.webp"
 updated: "22 December 2026"
 schemaUpdated: "2026-12-22"
@@ -22,12 +22,10 @@ faqSchema:
 
 Some links are affiliate links. We may earn commission at no extra cost to you. Prices are indicative — confirm the Amazon.com listing on the day you order.
 
-> **Direct answer (December 2026 research)** — The **2027 landscape** shifted in three ways: **LEGO Education** stopped selling **SPIKE Essential & Prime** on **30 June 2026** (successor: [**Computer Science & AI**](/en/lego-education-computer-science-ai-2026-spike-prime-alternatives/)); **Makeblock mBot v1** is **end-of-cycle**, replaced by **mBot2 Neo** (CyberPi, Wi-Fi, **mBlock + Python**); avoid mistaking **cloud AI companions** (Vector 2.0, Miko 3) for real coding kits. The French distributor **Lextronic** is closing in **late December 2026** — we do not link to them; order from **Amazon** or the brand when possible.
-
 <section class="gt-answer">
 <div class="gt-answer__body">
-<h2 id="the-answer-in-30-seconds">The answer in 30 seconds</h2>
-<p><strong>4–6, screen-free:</strong> <strong>Tale-Bot Pro</strong> first, <strong>Botley 2.0</strong> on a budget, <strong>Sphero indi</strong> for colour routes (see <a href="/en/best-robot-for-a-4-year-old/">ages 4–5</a>). <strong>6–8:</strong> <strong>Matatalab VinciBot</strong> (<a href="/en/matatalab-brand/">Matatalab brand</a>), <strong>Edison V3</strong> (USB-C), <strong>Thymio II Wireless</strong> or <strong>Ozobot Evo</strong> — check our <a href="/en/educational-robot-around-200/">~$200 guide</a>. <strong>8–12:</strong> <strong>mBot2 Neo</strong> (top), <strong>micro:bit V2 + Maqueen</strong>, <strong>Sphero BOLT+</strong>. <strong>12–14+:</strong> <strong>ELEGOO Smart Robot Car V4</strong>, <strong>SunFounder PiCar-X</strong> (Pi not included), <strong>Petoi Bittle X</strong> via our <a href="/en/educational-robot-200-500-guide/">$200–500 guide</a>. Hub: <a href="/en/best-programmable-robot-for-kids/">best programmable robot</a> · <a href="/en/best-educational-robot-2026/">2026 edition</a> · <a href="/en/educational-robots-2026-2027-calendar-buying-guide/">2026–2027 calendar</a>.</p>
+<h2 id="the-answer-in-30-seconds">Our quick verdict (December 2026)</h2>
+<p>In <strong>2027</strong>, match real stock: <strong>SPIKE</strong> direct sales ended, <strong>mBot v1</strong> is legacy — default to <strong>mBot2 Neo</strong> for rolling robots — and skip cloud AI toys for real coding. First buys: <strong>Tale-Bot Pro</strong> (ages 4–6), <strong>mBot2 Neo</strong> (8–12), <strong>ELEGOO V4</strong> (teen Arduino). One comparison table and one product card each below.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/products/mbot-neo.webp" alt="Makeblock mBot2 Neo educational robot" width="1200" height="800" loading="eager" decoding="async" /></figure>
 </section>
@@ -37,192 +35,146 @@ Some links are affiliate links. We may earn commission at no extra cost to you. 
 <div class="gt-points__grid">
 <div class="gt-point">
 <h3>LEGO SPIKE → CS &amp; AI</h3>
-<p>Direct **SPIKE** sales ended **30/06/2026**. Plan **reseller due diligence** or the new **CS &amp; AI** kit — not a 1:1 SPIKE Prime drop-in.</p>
+<p>Direct <strong>SPIKE</strong> sales ended <strong>30/06/2026</strong>. See <a href="/en/lego-education-computer-science-ai-2026-spike-prime-alternatives/">CS &amp; AI alternatives</a> before reseller SPIKE Prime prices.</p>
 </div>
 <div class="gt-point">
 <h3>mBot v1 → mBot2 Neo</h3>
-<p>Do **not** default to leftover **mBot v1**; **mBot2 Neo** is the current Makeblock entry for blocks → Python on **CyberPi**.</p>
+<p><strong>mBot2 Neo</strong> is the current Makeblock entry for blocks → Python on <strong>CyberPi</strong>.</p>
 </div>
 <div class="gt-point">
 <h3>Traps</h3>
-<p>**Vector 2.0** / **Miko 3**: subscription AI, thin coding. **Lextronic** closing Dec 2026 — use **Amazon /go/** links below, not Lextronic.</p>
+<p><strong>Vector 2.0</strong> / <strong>Miko 3</strong>: subscription AI. <strong>Lextronic</strong> (France) closing Dec 2026 — use verified <strong>Amazon /go/</strong> links below.</p>
 </div>
 </div>
 </section>
 
-## Master comparison (editorial picks, December 2026)
+<h2 id="comparatif-hub-2027">Master comparison (editorial picks)</h2>
 
-| Age | Robot | Languages / interface | Price band (indicative) | Strength | 2027 status |
-|-----|--------|----------------------|-------------------------|----------|-------------|
-| **4–6** | **Tale-Bot Pro** | Buttons, story cards | ~$120–140 | Best screen-free narrative coding | Current Matatalab flagship |
-| **4–6** | **Botley 2.0** | Remote, sequences | ~$60–90 | Budget screen-free | Still widely stocked |
-| **4–6** | **Sphero indi** | Colour tiles, app optional | ~$100–130 | Classroom routes | No /go/ on this site — see age guides |
-| **6–8** | **VinciBot** | Blocks + screen stage | ~$150–220 | Top 6–8 STEAM board | Link: [Matatalab brand](/en/matatalab-brand/) |
-| **6–8** | **Edison V3** | Barcodes, blocks, Python path | ~$50–80 | USB-C, good club robot | Mention in [~$200 guide](/en/educational-robot-around-200/) |
-| **6–8** | **Ozobot Evo** | Colour lines + blocks | ~$80–120 | Compact desk robot | Check Amazon listing (no /go/ here) |
-| **8–12** | **mBot2 Neo** | mBlock, Python | ~$165–210 | **Top pick** rolling robot | Replaces mBot v1 |
-| **8–12** | **micro:bit V2 Go + Maqueen** | MakeCode, Python | ~$40–90 (+ kit) | Modular, school-friendly | Board + chassis bundles vary |
-| **8–12** | **Sphero BOLT+** | Blocks app, sensors | ~$150–200 | Strong sensors &amp; light | Successor line to BOLT |
-| **12–14+** | **ELEGOO Robot Car V4** | Arduino C, tutorials | ~$70–100 | Best value Arduino car | Documented teen path |
-| **12–14+** | **SunFounder PiCar-X** | Python, Scratch (Pi) | ~$90 + Pi | Camera, AI projects | Raspberry Pi **not** included |
-| **12–14+** | **Petoi Bittle X** | Desktop pet, coding | ~$250–350 | Quadruped motivation | See [200–500 guide](/en/educational-robot-200-500-guide/) |
+<div class="tableau empile">
+<table>
+<thead><tr><th scope="col">Age</th><th scope="col">Robot</th><th scope="col">Languages</th><th scope="col">Price band</th><th scope="col">Strength</th></tr></thead>
+<tbody>
+<tr><td data-label="Age"><span class="td-val">4–6</span></td><td data-label="Robot"><span class="td-val"><strong>Tale-Bot Pro</strong></span></td><td data-label="Languages"><span class="td-val">Buttons, cards</span></td><td data-label="Price"><span class="td-val">~$120–140</span></td><td data-label="Strength"><span class="td-val">Screen-free stories</span></td></tr>
+<tr><td data-label="Age"><span class="td-val">4–6</span></td><td data-label="Robot"><span class="td-val">Botley 2.0</span></td><td data-label="Languages"><span class="td-val">Remote</span></td><td data-label="Price"><span class="td-val">~$60–90</span></td><td data-label="Strength"><span class="td-val">Budget</span></td></tr>
+<tr><td data-label="Age"><span class="td-val">4–6</span></td><td data-label="Robot"><span class="td-val">Sphero indi</span></td><td data-label="Languages"><span class="td-val">Colour tiles</span></td><td data-label="Price"><span class="td-val">~$100–130</span></td><td data-label="Strength"><span class="td-val">No /go/ here — <a href="/en/best-robot-for-a-4-year-old/">age 4 guide</a></span></td></tr>
+<tr><td data-label="Age"><span class="td-val">6–8</span></td><td data-label="Robot"><span class="td-val">VinciBot</span></td><td data-label="Languages"><span class="td-val">Blocks</span></td><td data-label="Price"><span class="td-val">~$150–220</span></td><td data-label="Strength"><span class="td-val"><a href="/en/matatalab-brand/">Matatalab</a></span></td></tr>
+<tr><td data-label="Age"><span class="td-val">6–8</span></td><td data-label="Robot"><span class="td-val">Edison V3 / Ozobot</span></td><td data-label="Languages"><span class="td-val">Blocks, lines</span></td><td data-label="Price"><span class="td-val">~$50–120</span></td><td data-label="Strength"><span class="td-val"><a href="/en/educational-robot-around-200/">~$200 guide</a></span></td></tr>
+<tr><td data-label="Age"><span class="td-val">8–12</span></td><td data-label="Robot"><span class="td-val"><strong>mBot2 Neo</strong></span></td><td data-label="Languages"><span class="td-val">mBlock, Python</span></td><td data-label="Price"><span class="td-val">~$165–210</span></td><td data-label="Strength"><span class="td-val"><strong>Top pick</strong></span></td></tr>
+<tr><td data-label="Age"><span class="td-val">8–12</span></td><td data-label="Robot"><span class="td-val">micro:bit V2 + Maqueen</span></td><td data-label="Languages"><span class="td-val">MakeCode, Python</span></td><td data-label="Price"><span class="td-val">~$40–90</span></td><td data-label="Strength"><span class="td-val">Modular</span></td></tr>
+<tr><td data-label="Age"><span class="td-val">8–12</span></td><td data-label="Robot"><span class="td-val">Sphero BOLT+</span></td><td data-label="Languages"><span class="td-val">Blocks app</span></td><td data-label="Price"><span class="td-val">~$150–200</span></td><td data-label="Strength"><span class="td-val">Sensors</span></td></tr>
+<tr><td data-label="Age"><span class="td-val">12–14+</span></td><td data-label="Robot"><span class="td-val">ELEGOO Car V4</span></td><td data-label="Languages"><span class="td-val">Arduino C</span></td><td data-label="Price"><span class="td-val">~$70–100</span></td><td data-label="Strength"><span class="td-val">Teen car kit</span></td></tr>
+<tr><td data-label="Age"><span class="td-val">12–14+</span></td><td data-label="Robot"><span class="td-val">SunFounder PiCar-X</span></td><td data-label="Languages"><span class="td-val">Python</span></td><td data-label="Price"><span class="td-val">~$90 + Pi</span></td><td data-label="Strength"><span class="td-val">Pi not included</span></td></tr>
+<tr><td data-label="Age"><span class="td-val">12–14+</span></td><td data-label="Robot"><span class="td-val">Petoi Bittle X</span></td><td data-label="Languages"><span class="td-val">Python</span></td><td data-label="Price"><span class="td-val">~$250–350</span></td><td data-label="Strength"><span class="td-val"><a href="/en/educational-robot-200-500-guide/">$200–500 guide</a></span></td></tr>
+</tbody>
+</table>
+</div>
 
-![Tale-Bot Pro kit](/images/products/tale-bot-pro-kit.webp)
+<h2 id="fiches-produits">Product cards (one per robot — Amazon first)</h2>
 
-## Ages 4–6 — screen-free first
-
-- **Top pick: Tale-Bot Pro** — buttons, cards and stories without a daily tablet. Deeper on [Matatalab brand](/en/matatalab-brand/).
-- **Budget: Botley 2.0** — robust floor robot, fewer frills than Tale-Bot.
-- **Sphero indi** — colour-driven routes; we have **no Amazon /go/** for indi in the repo — start from [best robot for a 4-year-old](/en/best-robot-for-a-4-year-old/) or [age 5](/en/best-robot-for-a-5-year-old/).
-
-<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
-<article class="cmp-c v">
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n7">
+<article class="cmp-c v" id="fiche-tale-bot-pro">
 <div class="brand"><b>Matatalab</b> · Tale-Bot Pro</div>
-<div><h3 class="pname">Tale-Bot Pro (4–6)</h3></div>
+<div><h3 class="pname">Ages 4–6</h3></div>
 <div class="cmp-body">
 <img src="/images/products/tale-bot-pro-kit.webp" alt="Tale-Bot Pro" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
-<div class="feat">
-<div><h5><span>For who?</span></h5><p>Preschool and early primary — sequences without Scratch yet.</p></div>
-<div><h5><span>Strengths</span></h5><ul class="checks"><li>No daily screen</li><li>Story-led missions</li><li>Sturdy for classroom</li></ul></div>
-<div><h5><span>Downside</span></h5><p>Higher price than Botley; ceiling around 7–8 for code-curious kids.</p></div>
-</div>
+<div class="feat"><p>Screen-free stories and sequences.</p></div>
 </div>
 <div class="cmp-foot">
-<a class="cta v" href="/go/az-us-4a46fed10c/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See Tale-Bot Pro on Amazon.com</span></a>
+<a class="cta v" href="/go/az-us-4a46fed10c/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See on Amazon.com</span></a>
 </div>
 <p class="when rx-affl">Affiliate link</p>
 </article>
-<article class="cmp-c">
+<article class="cmp-c" id="fiche-botley">
 <div class="brand"><b>Learning Resources</b> · Botley 2.0</div>
-<div><h3 class="pname">Botley 2.0 (budget)</h3></div>
+<div><h3 class="pname">Budget 4–6</h3></div>
 <div class="cmp-body">
 <img src="/images/products/botley-2.webp" alt="Botley 2.0" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
-<div class="feat">
-<div><h5><span>For who?</span></h5><p>Gift under ~$90 with minimal setup.</p></div>
-<div><h5><span>Strengths</span></h5><ul class="checks"><li>Screen-free remote coding</li><li>Object detection tricks</li></ul></div>
-<div><h5><span>Downside</span></h5><p>Less narrative depth than Tale-Bot.</p></div>
-</div>
 </div>
 <div class="cmp-foot">
-<a class="cta v" href="/go/az-us-03f801e971/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See Botley 2.0 on Amazon.com</span></a>
+<a class="cta v" href="/go/az-us-03f801e971/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See on Amazon.com</span></a>
+</div>
+<p class="when rx-affl">Affiliate link</p>
+</article>
+<article class="cmp-c v" id="fiche-mbot-neo">
+<div class="brand"><b>Makeblock</b> · mBot2 Neo</div>
+<div><h3 class="pname">Top 8–12</h3></div>
+<div class="cmp-body">
+<img src="/images/products/mbot-neo.webp" alt="mBot2 Neo" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<div class="feat"><p>CyberPi, Wi-Fi, mBlock → Python.</p></div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-us-aa0fb23b7b/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See on Amazon.com</span></a>
+<a class="cta" href="/en/install-mblock-5-windows/"><span>Install mBlock</span></a>
+</div>
+<p class="when rx-affl">Affiliate link</p>
+</article>
+<article class="cmp-c" id="fiche-microbit">
+<div class="brand"><b>BBC micro:bit</b> · V2 Go</div>
+<div><h3 class="pname">Modular 8–12</h3></div>
+<div class="cmp-body">
+<img src="/images/products/mbot2.webp" alt="micro:bit stack — illustrative" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-us-ed6d69c5d8/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See on Amazon.com</span></a>
+</div>
+<p class="when rx-affl">Affiliate link</p>
+</article>
+<article class="cmp-c v" id="fiche-bolt">
+<div class="brand"><b>Sphero</b> · BOLT+</div>
+<div><h3 class="pname">Sensors 8–12</h3></div>
+<div class="cmp-body">
+<img src="/images/blog/robots-educatif-plus-de-1000-euros-2026/sphero-bolt-plus-mat.jpg" alt="Sphero BOLT+" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-us-0616f73861/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See on Amazon.com</span></a>
+</div>
+<p class="when rx-affl">Affiliate link</p>
+</article>
+<article class="cmp-c v" id="fiche-elegoo">
+<div class="brand"><b>ELEGOO</b> · Robot Car V4</div>
+<div><h3 class="pname">Teen Arduino</h3></div>
+<div class="cmp-body">
+<img src="/images/products/elegoo-robot-car.webp" alt="ELEGOO Smart Robot Car V4" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-us-f030be64cd/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See on Amazon.com</span></a>
+</div>
+<p class="when rx-affl">Affiliate link</p>
+</article>
+<article class="cmp-c" id="fiche-picar">
+<div class="brand"><b>SunFounder</b> · PiCar-X</div>
+<div><h3 class="pname">Python + camera</h3></div>
+<div class="cmp-body">
+<div class="feat"><p>Raspberry Pi sold separately — <a href="/en/raspberry-pi-3-vs-4-vs-5/">which Pi?</a></p></div>
+</div>
+<div class="cmp-foot">
+<a class="cta v" href="/go/az-us-5d0ef9ff1c/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See on Amazon.com</span></a>
 </div>
 <p class="when rx-affl">Affiliate link</p>
 </article>
 </div></div>
 
-## Ages 6–8 — bridge to real blocks
+<h2 id="age-4-6">Ages 4–6 — screen-free</h2>
 
-- **Top: Matatalab VinciBot** — screen stage + physical tiles; brand hub: [/en/matatalab-brand/](/en/matatalab-brand/) (no dedicated ASIN /go/ in our catalog).
-- **Edison V3 (USB-C)** — durable class robot; we cite it in the [educational robot around $200](/en/educational-robot-around-200/) roundup.
-- **Thymio II Wireless** — rich sensors, Thymio Suite blocks; budget similar to mid-tier screen robots.
-- **Ozobot Evo** — draw lines, then block app; verify the **Entry Kit** SKU on Amazon (illustration below — **no /go/** slug in repo).
+- **Top:** [Tale-Bot Pro card](#fiche-tale-bot-pro) · [Matatalab brand](/en/matatalab-brand/).
+- **Budget:** [Botley 2.0](#fiche-botley) · [ages 4–5](/en/best-robot-for-a-4-year-old/).
+- **Sphero indi:** no /go/ — start from age guides above.
+
+<h2 id="age-6-8">Ages 6–8 — bridge to blocks</h2>
+
+- **VinciBot:** [Matatalab brand](/en/matatalab-brand/) · **Edison / Ozobot:** [~$200 guide](/en/educational-robot-around-200/).
 
 ![Ozobot Evo Entry Kit](/images/blog/robots-educatif-200-euros-2026/ozobot-evo-entry-kit.jpg)
 
-## Ages 8–12 — mBot2 Neo leads
+<h2 id="age-8-12">Ages 8–12</h2>
 
-LEGO families: read [LEGO CS &amp; AI vs SPIKE alternatives](/en/lego-education-computer-science-ai-2026-spike-prime-alternatives/) before paying reseller SPIKE Prime prices. For a **rolling robot + one software stack**, **mBot2 Neo** is our **2027 default**.
+- **Default rolling robot:** [mBot2 Neo](#fiche-mbot-neo) · **Modular:** [micro:bit](#fiche-microbit) · **Ball + sensors:** [BOLT+](#fiche-bolt).
 
-- **mBot2 Neo** — CyberPi, Wi-Fi, mBlock blocks → Python ([install mBlock](/en/install-mblock-5-windows/)).
-- **micro:bit V2 Go + Maqueen** — split board and chassis; great when school already uses micro:bit.
-- **Sphero BOLT+** — app-led blocks, strong sensors; compare to Neo if you want a ball form factor.
+<h2 id="age-12-14">Ages 12–14+</h2>
 
-<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
-<article class="cmp-c v">
-<div class="brand"><b>Makeblock</b> · mBot2 Neo</div>
-<div><h3 class="pname">mBot2 Neo (8–12)</h3></div>
-<div class="cmp-body">
-<img src="/images/products/mbot-neo.webp" alt="mBot2 Neo" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
-<div class="feat">
-<div><h5><span>For who?</span></h5><p>First **current** Makeblock robot — not legacy mBot v1.</p></div>
-<div><h5><span>Strengths</span></h5><ul class="checks"><li>CyberPi + Wi-Fi</li><li>Python path</li><li>Huge mBlock library</li></ul></div>
-<div><h5><span>Downside</span></h5><p>Adult help for first Bluetooth/USB session.</p></div>
-</div>
-</div>
-<div class="cmp-foot">
-<a class="cta v" href="/go/az-us-aa0fb23b7b/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See mBot2 Neo on Amazon.com</span></a>
-</div>
-<p class="when rx-affl">Affiliate link</p>
-</article>
-<article class="cmp-c">
-<div class="brand"><b>BBC micro:bit</b> · V2 Go</div>
-<div><h3 class="pname">micro:bit V2 Go (+ Maqueen)</h3></div>
-<div class="cmp-body">
-<img src="/images/products/mbot2.webp" alt="micro:bit robot stack — illustrative" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
-<div class="feat">
-<div><h5><span>For who?</span></h5><p>School micro:bit clubs; add a Maqueen or similar chassis.</p></div>
-<div><h5><span>Strengths</span></h5><ul class="checks"><li>MakeCode &amp; Python</li><li>Cheap entry board</li></ul></div>
-<div><h5><span>Downside</span></h5><p>Robot is two purchases + assembly.</p></div>
-</div>
-</div>
-<div class="cmp-foot">
-<a class="cta v" href="/go/az-us-ed6d69c5d8/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See micro:bit V2 Go on Amazon.com</span></a>
-<a class="cta" href="/en/mbot-vs-mbot2/"><span>mBot2 Neo vs micro:bit path</span></a>
-</div>
-<p class="when rx-affl">Affiliate link on Amazon</p>
-</article>
-</div></div>
+- [ELEGOO V4](#fiche-elegoo) · [PiCar-X](#fiche-picar) · Petoi Bittle X in [$200–500 guide](/en/educational-robot-200-500-guide/).
 
-<div class="rx rxm-prods"><div class="cmp rx-one">
-<article class="cmp-c v">
-<div class="brand"><b>Sphero</b> · BOLT+</div>
-<div><h3 class="pname">Sphero BOLT+ (8–12)</h3></div>
-<div class="cmp-body">
-<img src="/images/blog/robots-educatif-plus-de-1000-euros-2026/sphero-bolt-plus-mat.jpg" alt="Sphero BOLT+" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
-<div class="feat">
-<div><h5><span>Strengths</span></h5><ul class="checks"><li>LED matrix &amp; sensors</li><li>Scratch-like app</li></ul></div>
-<div><h5><span>Downside</span></h5><p>Less mechanical tinkering than mBot chassis.</p></div>
-</div>
-</div>
-<div class="cmp-foot">
-<a class="cta v" href="/go/az-us-0616f73861/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See Sphero BOLT+ on Amazon.com</span></a>
-</div>
-<p class="when rx-affl">Affiliate link</p>
-</article>
-</div></div>
-
-## Ages 12–14+ — Arduino, Pi and quadrupeds
-
-- **ELEGOO Smart Robot Car V4** — wired Arduino car, strong tutorials; teen budget pick.
-- **SunFounder PiCar-X** — camera car for **Raspberry Pi** (board **not** in box); Python/Scratch on Pi.
-- **Petoi Bittle X** — motivational quadruped; **no /go/** in repo — budget band in [educational robot $200–500](/en/educational-robot-200-500-guide/).
-
-<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
-<article class="cmp-c v">
-<div class="brand"><b>ELEGOO</b> · Smart Robot Car V4</div>
-<div><h3 class="pname">ELEGOO Robot Car V4</h3></div>
-<div class="cmp-body">
-<img src="/images/products/elegoo-robot-car.webp" alt="ELEGOO Smart Robot Car V4" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
-<div class="feat">
-<div><h5><span>For who?</span></h5><p>Teen first Arduino mobile robot.</p></div>
-<div><h5><span>Strengths</span></h5><ul class="checks"><li>Complete car kit</li><li>Line follow &amp; ultrasonic</li></ul></div>
-</div>
-</div>
-<div class="cmp-foot">
-<a class="cta v" href="/go/az-us-f030be64cd/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See ELEGOO car on Amazon.com</span></a>
-</div>
-<p class="when rx-affl">Affiliate link</p>
-</article>
-<article class="cmp-c">
-<div class="brand"><b>SunFounder</b> · PiCar-X</div>
-<div><h3 class="pname">PiCar-X (Pi separate)</h3></div>
-<div class="cmp-body">
-<div class="feat"><p>SunFounder PiCar-X (camera car kit — Raspberry Pi not included).</p></div>
-<div class="feat">
-<div><h5><span>For who?</span></h5><p>Teen with a Raspberry Pi already on the desk.</p></div>
-<div><h5><span>Strengths</span></h5><ul class="checks"><li>Camera &amp; Python projects</li></ul></div>
-<div><h5><span>Downside</span></h5><p>Pi 4/5 or Zero 2 W bought separately.</p></div>
-</div>
-</div>
-<div class="cmp-foot">
-<a class="cta v" href="/go/az-us-5d0ef9ff1c/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See PiCar-X on Amazon.com</span></a>
-<a class="cta" href="/en/raspberry-pi-3-vs-4-vs-5/"><span>Which Raspberry Pi?</span></a>
-</div>
-<p class="when rx-affl">Affiliate link on Amazon</p>
-</article>
-</div></div>
-
-## Guides by age on this site
+<h2 id="age-guides">Guides by age on this site</h2>
 
 | Age | Guide |
 |-----|--------|
@@ -231,62 +183,33 @@ LEGO families: read [LEGO CS &amp; AI vs SPIKE alternatives](/en/lego-education-
 | 8 | [Best robot for an 8-year-old](/en/best-robot-for-an-8-year-old/) |
 | 10 | [Best robot for a 10-year-old](/en/best-robot-for-a-10-year-old/) |
 | 12 | [Best robot for a 12-year-old](/en/best-robot-for-a-12-year-old/) |
-| 14 | [Best robot for a 14-year-old](/en/best-robot-for-a-14-year-old/) |
 
-## Common mistakes in 2027
+<h2 id="common-mistakes">Common mistakes in 2027</h2>
 
-1. **Buying mBot v1** because it is cheaper — stock is legacy; documentation trends toward **mBot2 Neo**.
-2. **Paying SPIKE Prime reseller premiums** without checking **CS &amp; AI** or Makeblock alternatives.
-3. **Subscription AI toys** (Vector, Miko) when the goal is **school-exportable code**.
-4. **Skipping the software evening** — install **mBlock** or LEGO apps before the gift.
+1. Buying **mBot v1** by habit — prefer **mBot2 Neo**.
+2. Paying **SPIKE Prime** reseller premiums without checking **CS &amp; AI**.
+3. Choosing **subscription AI toys** instead of exportable code.
+4. Skipping the **software install** evening before the gift.
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Our conclusion</h2>
-<div class="rx"><div class="cmp rx-one">
-<article class="cmp-c v">
-<div class="brand"><b>Makeblock</b> · mBot2 Neo</div>
-<div><span class="pname">2027 default for ages 8–12</span></div>
-<div class="cmp-body">
-<a href="/go/az-us-aa0fb23b7b/" target="_blank" rel="sponsored nofollow noopener"><img src="/images/products/mbot-neo.webp" alt="mBot2 Neo" width="300" height="300" loading="lazy" decoding="async" data-nozoom></a>
-<div class="feat">
-<div><h5><span>Why we pick it</span></h5><p>After **SPIKE direct sales ended** and **mBot v1** wound down, **mBot2 Neo** is the most documented **blocks → Python** rolling robot on this site. Younger kids: **Tale-Bot Pro**; teens: **ELEGOO V4** or **PiCar-X**.</p></div>
-</div>
-</div>
-<div class="cmp-foot">
-<a class="cta v" href="/go/az-us-aa0fb23b7b/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See mBot2 Neo on Amazon.com</span></a>
-<a class="cta" href="/en/best-educational-robot-2026/"><span>Still comparing 2026 picks?</span></a>
-</div>
-<p class="when rx-affl">Affiliate link</p>
-</article>
-</div></div>
+<p>Pick by <strong>age</strong>, <strong>screen-free vs Python</strong>, and <strong>verified stock</strong>. The seven cards above are our usual Amazon picks; the table also lists VinciBot, Edison, indi or Bittle X when you need context without a dedicated card. Install software before unboxing — compare with the <a href="/en/best-educational-robot-2026/">2026 edition</a> if you still weigh legacy mBot or SPIKE bundles.</p>
 </section>
 
 <h2 id="faq">Frequently asked questions</h2>
 
 ### Should I still buy the classic Makeblock mBot?
 
-Only if you find a **deep-discount bundle** and accept a **shorter runway**. For most families in 2027, [**mBot2 Neo**](/go/az-us-aa0fb23b7b/) is the better default.
+Only at a steep discount with a short roadmap. Default: [**mBot2 Neo**](#fiche-mbot-neo).
 
 ### What replaced LEGO SPIKE?
 
-[**LEGO Education Computer Science &amp; AI**](/en/lego-education-computer-science-ai-2026-spike-prime-alternatives/) is the successor narrative after **30 June 2026**. Reseller SPIKE exists but verify hub and curriculum fit.
+[**LEGO Education Computer Science &amp; AI**](/en/lego-education-computer-science-ai-2026-spike-prime-alternatives/) after **30 June 2026** direct sales ended.
 
-### Which robot for a child who has never coded?
+### Vector or Miko for coding?
 
-**4–6:** [Tale-Bot Pro](/go/az-us-4a46fed10c/) or [Botley 2.0](/go/az-us-03f801e971/). **8+:** mBot2 Neo with an adult for the first session.
-
-### Are Vector or Miko good for coding?
-
-They prioritise **voice AI** and **subscriptions**, not **mBlock / MakeCode / Arduino** skills. Treat them as toys, not classroom robots.
+AI companions with subscriptions — not a school coding path.
 
 ### Where is the 2026 guide?
 
-Still published: [**Best educational robot 2026**](/en/best-educational-robot-2026/).
-
-## Amazon links (affiliate) {#amazon-links-affiliate}
-
-- <a href="/go/az-us-4a46fed10c/" rel="sponsored nofollow noopener">Tale-Bot Pro — Amazon.com</a>
-- <a href="/go/az-us-aa0fb23b7b/" rel="sponsored nofollow noopener">mBot2 Neo — Amazon.com</a>
-- <a href="/go/az-us-f030be64cd/" rel="sponsored nofollow noopener">ELEGOO Robot Car V4 — Amazon.com</a>
-
-*Amazon partner — commission possible on qualifying purchases, at no extra cost to you.*
+[**Best educational robot 2026**](/en/best-educational-robot-2026/).

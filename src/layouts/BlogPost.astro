@@ -122,7 +122,10 @@ const isReviewLayout = Boolean(reviewPage?.review);
 const reviewOffer = reviewPage?.offer ?? null;
 const gscIntentRaw = articleSlug ? gscIntentForSlug(articleSlug) : gscIntentForPath(Astro.url.pathname);
 /** Pages déjà structurées avec comparatif en tête : conclusion layout seulement. */
-const GSC_LAYOUT_CONCLUSION_ONLY = new Set(['meilleur-robot-programmable-enfant-2026']);
+const GSC_LAYOUT_CONCLUSION_ONLY = new Set([
+	'meilleur-robot-programmable-enfant-2026',
+	'meilleur-robot-programmable-enfant-2027',
+]);
 const conclusionOnly = Boolean(articleSlug && gscIntentRaw && GSC_LAYOUT_CONCLUSION_ONLY.has(articleSlug));
 const gscIntent = gscIntentRaw
 	? {

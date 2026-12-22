@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/EsPost.astro
-title: "Mejor robot educativo en 2027 — guía por edad tras SPIKE y mBot"
-description: "Investigación diciembre 2026: Tale-Bot, mBot2 Neo, micro:bit, ELEGOO y PiCar-X por edad. Fin de SPIKE, LEGO CS e IA, trampas, FAQ."
+title: "Mejor robot educativo 2027: comparativa por edad"
+description: "Investigación diciembre 2026: Tale-Bot, mBot2 Neo, micro:bit, ELEGOO y PiCar-X por edad. Contexto SPIKE y mBot v1, trampas, una tabla y fichas producto."
 heroImage: "/images/products/mbot-neo.webp"
 updated: "22 de diciembre de 2026"
 schemaUpdated: "2026-12-22"
@@ -22,44 +22,45 @@ faqSchema:
 
 Algunos enlaces son de afiliado (Amazon.es). Los precios son orientativos — confirma la ficha el día de la compra.
 
-> **Respuesta directa (investigación diciembre 2026)** — **2027** cambia en tres frentes: **LEGO Education** dejó de vender **SPIKE Essential y Prime** el **30/06/2026** (sucesor: [**Computer Science e IA**](/es/lego-education-computer-science-ai-2026-alternativas-spike-prime/)); el **mBot v1** de Makeblock está **en fin de ciclo**, sustituido por **mBot2 Neo** (CyberPi, Wi-Fi, **mBlock + Python**); evita confundir **juguetes con IA en la nube** (Vector 2.0, Miko 3) con robots de código real. El distribuidor **Lextronic** cierra a **finales de diciembre de 2026** — **sin enlaces Lextronic**; usa **Amazon /go/**.
-
 <section class="gt-answer">
 <div class="gt-answer__body">
-<h2 id="cat-answer">La respuesta en 30 segundos</h2>
-<p><strong>4–6 sin pantalla:</strong> <strong>Tale-Bot Pro</strong>, <strong>Botley 2.0</strong> económico, <strong>Sphero indi</strong> (sin /go/ — <a href="/es/robot-programable-5-anos/">5 años</a>). <strong>6–8:</strong> <strong>VinciBot</strong> (<a href="/es/marca-matatalab/">Matatalab</a>), <strong>Edison V3</strong> USB-C, <strong>Thymio II Wireless</strong> / <strong>Ozobot Evo</strong> — <a href="/quel-robot-educatif-autour-de-200-euros-guide-2026/">guía ~200 €</a>. <strong>8–12:</strong> <strong>mBot2 Neo</strong>, <strong>micro:bit V2 + Maqueen</strong>, <strong>Sphero BOLT+</strong>. <strong>12–14+:</strong> <strong>ELEGOO Robot Car V4</strong>, <strong>SunFounder PiCar-X</strong>, <strong>Petoi Bittle X</strong> en <a href="/es/robot-educativo-200-500-euros/">200–500 €</a>. Hub: <a href="/es/mejor-robot-programable-para-ninos/">robot programable</a> · <a href="/es/mejor-robot-educativo-2026/">edición 2026</a> · <a href="/es/robots-educativos-2026-2027-calendario-guia-compra/">calendario 2026–2027</a>.</p>
+<h2 id="cat-answer">Veredicto rápido (diciembre 2026)</h2>
+<p>En <strong>2027</strong>: fin de venta directa <strong>SPIKE</strong>, <strong>mBot v1</strong> en fin de ciclo — elige <strong>mBot2 Neo</strong> por defecto — y evita juguetes IA en la nube. Primeras compras: <strong>Tale-Bot Pro</strong> (4–6), <strong>mBot2 Neo</strong> (8–12), <strong>ELEGOO V4</strong> (ado). Una tabla y una ficha por robot abajo.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/products/mbot-neo.webp" alt="Makeblock mBot2 Neo" width="1200" height="800" loading="eager" decoding="async" /></figure>
 </section>
 
 <section class="gt-points">
 <h2 id="points">Qué cambia en 2027</h2>
-<ul>
-<li><strong>SPIKE → CS e IA</strong> — venta directa LEGO terminada el 30/06/2026.</li>
-<li><strong>mBot v1 → mBot2 Neo</strong> — no compres mBot v1 por defecto.</li>
-<li><strong>Trampas:</strong> Vector / Miko (suscripción); <strong>Lextronic</strong> cierra — solo /go/ verificados.</li>
-</ul>
+<div class="gt-points__grid">
+<div class="gt-point"><h3>LEGO SPIKE</h3><p>Venta directa terminada el <strong>30/06/2026</strong> — <a href="/es/lego-education-computer-science-ai-2026-alternativas-spike-prime/">CS e IA</a>.</p></div>
+<div class="gt-point"><h3>mBot → Neo</h3><p><strong>mBot2 Neo</strong> sustituye al mBot v1 para un kit nuevo.</p></div>
+<div class="gt-point"><h3>Trampas</h3><p>Vector / Miko con suscripción; <strong>Lextronic</strong> cierra — solo enlaces <strong>/go/</strong> verificados.</p></div>
+</div>
 </section>
 
-## Tabla comparativa (diciembre 2026)
+<h2 id="comparatif-hub-2027">Tabla comparativa</h2>
 
-| Edad | Robot | Idiomas | Precio (orientativo) | Fortaleza | Estado 2027 |
-|------|--------|---------|----------------------|-----------|-------------|
-| 4–6 | **Tale-Bot Pro** | Botones, cartas | ~120–140 € | Sin pantalla | Top 4–6 |
-| 4–6 | Botley 2.0 | Mando | ~60–90 € | Económico | En stock |
-| 6–8 | VinciBot | Bloques | ~150–220 € | [Marca Matatalab](/es/marca-matatalab/) | Top 6–8 |
-| 8–12 | **mBot2 Neo** | mBlock, Python | ~165–210 € | Robot con ruedas | Sustituto mBot v1 |
-| 8–12 | micro:bit V2 Go | MakeCode, Python | ~25–40 € + chasis | Modular | Actual |
-| 8–12 | Sphero BOLT+ | App bloques | ~150–200 € | Sensores | Línea BOLT+ |
-| 12–14+ | ELEGOO Car V4 | Arduino C | ~70–100 € | Teen | Documentado |
-| 12–14+ | PiCar-X | Python (Pi) | ~90 € + Pi | Cámara | Pi no incluida |
+<div class="tableau empile">
+<table>
+<thead><tr><th scope="col">Edad</th><th scope="col">Robot</th><th scope="col">Idiomas</th><th scope="col">Precio</th><th scope="col">Fortaleza</th></tr></thead>
+<tbody>
+<tr><td data-label="Edad"><span class="td-val">4–6</span></td><td data-label="Robot"><span class="td-val"><strong>Tale-Bot Pro</strong></span></td><td data-label="Idiomas"><span class="td-val">Botones, cartas</span></td><td data-label="Precio"><span class="td-val">~120–140 €</span></td><td data-label="Fortaleza"><span class="td-val">Sin pantalla</span></td></tr>
+<tr><td data-label="Edad"><span class="td-val">4–6</span></td><td data-label="Robot"><span class="td-val">Botley 2.0</span></td><td data-label="Idiomas"><span class="td-val">Mando</span></td><td data-label="Precio"><span class="td-val">~60–90 €</span></td><td data-label="Fortaleza"><span class="td-val">Económico</span></td></tr>
+<tr><td data-label="Edad"><span class="td-val">6–8</span></td><td data-label="Robot"><span class="td-val">VinciBot</span></td><td data-label="Idiomas"><span class="td-val">Bloques</span></td><td data-label="Precio"><span class="td-val">~150–220 €</span></td><td data-label="Fortaleza"><span class="td-val"><a href="/es/marca-matatalab/">Matatalab</a></span></td></tr>
+<tr><td data-label="Edad"><span class="td-val">8–12</span></td><td data-label="Robot"><span class="td-val"><strong>mBot2 Neo</strong></span></td><td data-label="Idiomas"><span class="td-val">mBlock, Python</span></td><td data-label="Precio"><span class="td-val">~165–210 €</span></td><td data-label="Fortaleza"><span class="td-val"><strong>Top</strong></span></td></tr>
+<tr><td data-label="Edad"><span class="td-val">8–12</span></td><td data-label="Robot"><span class="td-val">micro:bit V2 + Maqueen</span></td><td data-label="Idiomas"><span class="td-val">MakeCode, Python</span></td><td data-label="Precio"><span class="td-val">~40–90 €</span></td><td data-label="Fortaleza"><span class="td-val">Modular</span></td></tr>
+<tr><td data-label="Edad"><span class="td-val">8–12</span></td><td data-label="Robot"><span class="td-val">Sphero BOLT+</span></td><td data-label="Idiomas"><span class="td-val">Bloques</span></td><td data-label="Precio"><span class="td-val">~150–200 €</span></td><td data-label="Fortaleza"><span class="td-val">Sensores</span></td></tr>
+<tr><td data-label="Edad"><span class="td-val">12–14+</span></td><td data-label="Robot"><span class="td-val">ELEGOO Car V4</span></td><td data-label="Idiomas"><span class="td-val">Arduino C</span></td><td data-label="Precio"><span class="td-val">~70–100 €</span></td><td data-label="Fortaleza"><span class="td-val">Adolescente</span></td></tr>
+<tr><td data-label="Edad"><span class="td-val">12–14+</span></td><td data-label="Robot"><span class="td-val">SunFounder PiCar-X</span></td><td data-label="Idiomas"><span class="td-val">Python</span></td><td data-label="Precio"><span class="td-val">~90 € + Pi</span></td><td data-label="Fortaleza"><span class="td-val">Pi no incluida</span></td></tr>
+</tbody>
+</table>
+</div>
 
-![Tale-Bot Pro](/images/products/tale-bot-pro-kit.webp)
+<h2 id="fiches-produits">Fichas producto (una por robot — Amazon primero)</h2>
 
-## 4–6 años — sin pantalla
-
-<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
-<article class="cmp-c v">
+<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n7">
+<article class="cmp-c v" id="fiche-tale-bot-pro">
 <div class="brand"><b>Matatalab</b> · Tale-Bot Pro</div>
 <div class="cmp-body">
 <img src="/images/products/tale-bot-pro-kit.webp" alt="Tale-Bot Pro" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
@@ -69,7 +70,7 @@ Algunos enlaces son de afiliado (Amazon.es). Los precios son orientativos — co
 </div>
 <p class="when rx-affl">Enlace de afiliado</p>
 </article>
-<article class="cmp-c">
+<article class="cmp-c" id="fiche-botley">
 <div class="brand"><b>Learning Resources</b> · Botley 2.0</div>
 <div class="cmp-body">
 <img src="/images/products/botley-2.webp" alt="Botley 2.0" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
@@ -79,46 +80,27 @@ Algunos enlaces son de afiliado (Amazon.es). Los precios son orientativos — co
 </div>
 <p class="when rx-affl">Enlace de afiliado</p>
 </article>
-</div></div>
-
-**Sphero indi** — sin slug /go/ en el repositorio; ver [robot 4 años](/es/robot-programable-4-anos/).
-
-## 6–8 años
-
-**VinciBot** en [marca Matatalab](/es/marca-matatalab/). **Edison V3** citado en la [guía ~200 €](/quel-robot-educatif-autour-de-200-euros-guide-2026/). **Ozobot Evo** — comprueba el listing (sin /go/):
-
-![Ozobot Evo Entry Kit](/images/blog/robots-educatif-200-euros-2026/ozobot-evo-entry-kit.jpg)
-
-## 8–12 años — mBot2 Neo
-
-Antes de pagar SPIKE Prime a revendedor: [alternativas CS e IA](/es/lego-education-computer-science-ai-2026-alternativas-spike-prime/).
-
-<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
-<article class="cmp-c v">
+<article class="cmp-c v" id="fiche-mbot-neo">
 <div class="brand"><b>Makeblock</b> · mBot2 Neo</div>
 <div class="cmp-body">
 <img src="/images/products/mbot-neo.webp" alt="mBot2 Neo" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
 </div>
 <div class="cmp-foot">
 <a class="cta v" href="/go/az-es-72047ffd34/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>mBot2 Neo en Amazon.es</span></a>
-<a class="cta" href="/es/instalar-mblock-5-windows/">Instalar mBlock</a>
 </div>
-<p class="when rx-affl">Afiliado Amazon</p>
+<p class="when rx-affl">Enlace de afiliado</p>
 </article>
-<article class="cmp-c">
-<div class="brand"><b>micro:bit</b> · V2 Go</div>
+<article class="cmp-c" id="fiche-microbit">
+<div class="brand"><b>BBC micro:bit</b> · V2 Go</div>
 <div class="cmp-body">
-<img src="/images/products/mbot2.webp" alt="Robot modular" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<img src="/images/products/mbot2.webp" alt="micro:bit — ilustración" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
 </div>
 <div class="cmp-foot">
 <a class="cta v" href="/go/az-es-6265387a66/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>micro:bit en Amazon.es</span></a>
 </div>
-<p class="when rx-affl">Afiliado</p>
+<p class="when rx-affl">Enlace de afiliado</p>
 </article>
-</div></div>
-
-<div class="rx rxm-prods"><div class="cmp rx-one">
-<article class="cmp-c v">
+<article class="cmp-c v" id="fiche-bolt">
 <div class="brand"><b>Sphero</b> · BOLT+</div>
 <div class="cmp-body">
 <img src="/images/blog/robots-educatif-plus-de-1000-euros-2026/sphero-bolt-plus-mat.jpg" alt="Sphero BOLT+" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
@@ -126,71 +108,62 @@ Antes de pagar SPIKE Prime a revendedor: [alternativas CS e IA](/es/lego-educati
 <div class="cmp-foot">
 <a class="cta v" href="/go/az-es-798d64cc43/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>BOLT+ en Amazon.es</span></a>
 </div>
-<p class="when rx-affl">Afiliado</p>
+<p class="when rx-affl">Enlace de afiliado</p>
 </article>
-</div></div>
-
-## 12–14+ años
-
-<div class="rx rxm-prods"><div class="cmp rx-picks rxm-n2">
-<article class="cmp-c v">
-<div class="brand"><b>ELEGOO</b> · Car V4</div>
+<article class="cmp-c v" id="fiche-elegoo">
+<div class="brand"><b>ELEGOO</b> · Robot Car V4</div>
 <div class="cmp-body">
-<img src="/images/products/elegoo-robot-car.webp" alt="ELEGOO" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
+<img src="/images/products/elegoo-robot-car.webp" alt="ELEGOO Robot Car" width="300" height="300" loading="lazy" decoding="async" data-nozoom>
 </div>
 <div class="cmp-foot">
 <a class="cta v" href="/go/az-es-a9cfd739c1/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>ELEGOO en Amazon.es</span></a>
 </div>
-<p class="when rx-affl">Afiliado</p>
+<p class="when rx-affl">Enlace de afiliado</p>
 </article>
-<article class="cmp-c">
+<article class="cmp-c" id="fiche-picar">
 <div class="brand"><b>SunFounder</b> · PiCar-X</div>
-<div class="feat"><p>Raspberry Pi no incluida — <a href="/es/raspberry-pi-3-vs-4-vs-5/">elegir Pi</a>.</p></div>
+<div class="cmp-body">
+<div class="feat"><p>Raspberry Pi aparte — <a href="/es/raspberry-pi-3-vs-4-vs-5/">¿qué Pi?</a></p></div>
+</div>
 <div class="cmp-foot">
 <a class="cta v" href="/go/az-es-4ed23aa399/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>PiCar-X en Amazon.es</span></a>
 </div>
-<p class="when rx-affl">Afiliado</p>
+<p class="when rx-affl">Enlace de afiliado</p>
 </article>
 </div></div>
 
-**Petoi Bittle X** — sin /go/; ver [robots 200–500 €](/es/robot-educativo-200-500-euros/).
+<h2 id="age-4-6">4–6 años</h2>
 
-## Guías por edad
+- [Tale-Bot Pro](#fiche-tale-bot-pro) · [Botley 2.0](#fiche-botley) · [5 años](/es/robot-programable-5-anos/).
 
-| Edad | Guía |
-|------|------|
-| 5 | [Robot 5 años](/es/robot-programable-5-anos/) |
-| 8 | [Robot 8 años](/es/robot-programable-8-anos/) |
-| 10 | [Robot 10 años](/es/robot-programable-10-anos/) |
-| 12 | [Robot 12 años](/es/robot-programable-12-anos/) |
+<h2 id="age-6-8">6–8 años</h2>
 
-<section class="gsc-intent-conclusion"><h2>Conclusión</h2>
-<p><strong>mBot2 Neo</strong> es el repère 8–12 tras el fin de mBot v1 y SPIKE directo. Más pequeños: Tale-Bot Pro. Adolescentes: ELEGOO o PiCar-X. Comparativa histórica: <a href="/es/mejor-robot-educativo-2026/">guía 2026</a>.</p>
-<div class="cmp-foot">
-<a class="cta v" href="/go/az-es-72047ffd34/" rel="sponsored nofollow noopener">mBot2 Neo — Amazon.es</a>
-</div>
+- [Matatalab](/es/marca-matatalab/) · guía [~200 €](/quel-robot-educatif-autour-de-200-euros-guide-2026/).
+
+![Ozobot Evo Entry Kit](/images/blog/robots-educatif-200-euros-2026/ozobot-evo-entry-kit.jpg)
+
+<h2 id="age-8-12">8–12 años</h2>
+
+- [mBot2 Neo](#fiche-mbot-neo) · [micro:bit](#fiche-microbit) · [BOLT+](#fiche-bolt).
+
+<h2 id="age-12-14">12–14+ años</h2>
+
+- [ELEGOO](#fiche-elegoo) · [PiCar-X](#fiche-picar) · Petoi: [200–500 €](/es/robot-educativo-200-500-euros/).
+
+<section class="gsc-intent-conclusion"><h2 id="gsc-intent-conclusion-title">Conclusión</h2>
+<p>Elige según <strong>edad</strong> y <strong>objetivo</strong>. Las siete fichas son nuestros enlaces habituales en Amazon.es; la tabla incluye también VinciBot sin ficha dedicada. Instala el software antes del regalo — edición 2026: <a href="/es/mejor-robot-educativo-2026/">guía 2026</a>.</p>
 </section>
 
 <h2 id="faq">Preguntas frecuentes</h2>
 
-### ¿mBot v1 o mBot2 Neo?
+### ¿Sigue valiendo el mBot clásico?
 
-**Neo** salvo oferta puntual de mBot v1. Enlace: [Amazon](/go/az-es-72047ffd34/).
+Solo con gran descuento. Por defecto: [**mBot2 Neo**](#fiche-mbot-neo).
 
 ### ¿Sustituto de SPIKE?
 
-[LEGO CS e IA y alternativas](/es/lego-education-computer-science-ai-2026-alternativas-spike-prime/).
+[**CS e IA**](/es/lego-education-computer-science-ai-2026-alternativas-spike-prime/) tras el 30/06/2026.
 
-### ¿Vector o Miko?
+### ¿Dónde está la guía 2026?
 
-Compañeros con suscripción — no sustituyen robots educativos.
-
-### ¿Guía 2026?
-
-[Mejor robot educativo 2026](/es/mejor-robot-educativo-2026/).
-
-## Enlaces Amazon (afiliado)
-
-- <a href="/go/az-es-ed0991f35b/" rel="sponsored nofollow noopener">Tale-Bot Pro — Amazon.es</a>
-- <a href="/go/az-es-72047ffd34/" rel="sponsored nofollow noopener">mBot2 Neo — Amazon.es</a>
-- <a href="/go/az-es-a9cfd739c1/" rel="sponsored nofollow noopener">ELEGOO Robot Car — Amazon.es</a>
+[**Mejor robot educativo 2026**](/es/mejor-robot-educativo-2026/).

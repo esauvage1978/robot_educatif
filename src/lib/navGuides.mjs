@@ -32,7 +32,7 @@ export const NAV_GUIDES_FR = {
 		{
 			title: 'Pour comparer',
 			links: [
-				{ href: '/meilleur-robot-programmable-enfant-2027/', label: 'Comparatif 2027 (flagship)', hint: 'SPIKE, mBot Neo' },
+				{ href: '/meilleur-robot-programmable-enfant-2027/', label: 'Comparatif 2027', hint: 'Par âge' },
 				{ href: '/meilleur-robot-programmable-enfant-2026/', label: 'Comparatif 2026', hint: '5 à 14 ans' },
 				{ href: '/equipement-robotique-locataire/', label: 'Locataire', hint: 'Sans atelier' },
 				{ href: '/robot-educatif-cadeau-noel-2026/', label: 'Guide cadeaux Noël', hint: '' },
@@ -65,7 +65,7 @@ export const NAV_GUIDES_EN = {
 		{
 			title: 'To compare',
 			links: [
-				{ href: '/en/best-educational-robot-2027/', label: '2027 flagship guide', hint: 'SPIKE, mBot Neo' },
+				{ href: '/en/best-educational-robot-2027/', label: 'Best educational robot 2027', hint: 'By age' },
 				{ href: '/en/best-educational-robot-2026/', label: '2026 edition', hint: '' },
 				{ href: '/en/best-programmable-robot-for-kids/', label: 'Evergreen hub', hint: '' },
 				{ href: '/en/educational-robot-finder/', label: 'Robot finder (filters)', hint: '' },
@@ -116,7 +116,7 @@ export const NAV_GUIDES_DE = {
 		{
 			title: 'Vergleichen',
 			links: [
-				{ href: '/de/bester-lernroboter-2027/', label: 'Flagship 2027', hint: 'SPIKE, mBot Neo' },
+				{ href: '/de/bester-lernroboter-2027/', label: 'Lernroboter 2027', hint: 'Nach Alter' },
 				{ href: '/de/bester-lernroboter-2026/', label: 'Ausgabe 2026', hint: '' },
 				{ href: '/de/bester-programmierbarer-roboter-fuer-kinder/', label: 'Dauerhafter Hub', hint: '' },
 				{ href: '/de/robotik-ausruestung-fuer-mieter/', label: 'Für Mieter', hint: 'Ohne Werkstatt' },
@@ -174,7 +174,7 @@ export const NAV_GUIDES_IT = {
 		{
 			title: 'Confrontare',
 			links: [
-				{ href: '/it/miglior-robot-educativo-2027/', label: 'Guida flagship 2027', hint: 'SPIKE, mBot Neo' },
+				{ href: '/it/miglior-robot-educativo-2027/', label: 'Robot educativo 2027', hint: 'Per età' },
 				{ href: '/it/miglior-robot-educativo-2026/', label: 'Edizione 2026', hint: '' },
 				{ href: '/it/miglior-robot-programmabile-per-bambini/', label: 'Hub permanente', hint: '' },
 				{ href: '/it/attrezzatura-robotica-per-inquilini/', label: 'Per inquilini', hint: 'Senza laboratorio' },
@@ -220,7 +220,7 @@ export const NAV_GUIDES_NL = {
 		{
 			title: 'Vergelijken',
 			links: [
-				{ href: '/nl/beste-educatieve-robot-2027/', label: 'Flagship 2027', hint: 'SPIKE, mBot Neo' },
+				{ href: '/nl/beste-educatieve-robot-2027/', label: 'Educatieve robot 2027', hint: 'Per leeftijd' },
 				{ href: '/nl/lego-education-merk/', label: 'LEGO Education merkgids', hint: '' },
 				{ href: '/en/best-programmable-robot-for-kids/', label: 'Programmeerbare robots', hint: '' },
 				{ href: '/en/robotics-equipment-for-renters/', label: 'Voor huurders', hint: 'Zonder werkplaats' },
@@ -254,7 +254,7 @@ export const NAV_GUIDES_ES = {
 		{
 			title: 'Comparar',
 			links: [
-				{ href: '/es/mejor-robot-educativo-2027/', label: 'Guía flagship 2027', hint: 'SPIKE, mBot Neo' },
+				{ href: '/es/mejor-robot-educativo-2027/', label: 'Robot educativo 2027', hint: 'Por edad' },
 				{ href: '/es/mejor-robot-programable-para-ninos/', label: 'Hub permanente', hint: '' },
 				{ href: '/es/equipo-robotica-para-inquilinos/', label: 'Para inquilinos', hint: 'Sin taller' },
 				{ href: '/es/regalo-navidad-robot-educativo-2026/', label: 'Regalos Navidad 2026', hint: '' },
