@@ -4,6 +4,7 @@ import { SMART_HOME_TOOL_LANG_PAIRS } from './smartHomeToolPaths.mjs';
 import { ROBOT_TOOL_LANG_PAIRS } from './robotToolPaths.mjs';
 import { PAIRES_PARTENAIRES } from '../data/partenaires/registre.mjs';
 import { SECTION_INDEX_LANG_PAIRS, SECTION_INDEX_PATHS } from '../data/domotiqueSectionIndexes.mjs';
+import { esp32ProjectLangPairs } from '../data/esp32Projects/index.mjs';
 
 /** en-US pointe vers la même URL que en (/en/) — déclaré dans le head et le sitemap. */
 export const OMIT_US_HREFLANG = false;
@@ -1075,7 +1076,7 @@ export const LANG_PAIRS = fusionnerPaires(
 		...PAIRES_PARTENAIRES,
 		...SECTION_INDEX_LANG_PAIRS,
 	],
-	[...EN_RATTACHEES, ...CATALOG_LANG_PAIRS, ...buildErrorCatalogLangPairs()],
+	[...EN_RATTACHEES, ...CATALOG_LANG_PAIRS, ...buildErrorCatalogLangPairs(), ...esp32ProjectLangPairs()],
 );
 
 export const langOf = (p) => {

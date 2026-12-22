@@ -109,8 +109,8 @@ const UI = {
 				<figure class="gt-hero__media rxm-hero-fig">
 					<img
 						src={withBase(guide.illustration.src)}
-						srcset={`${withBase(guide.illustration.srcSmall)} 480w, ${withBase(guide.illustration.src)} 1200w`}
-						sizes="(max-width: 900px) 100vw, 720px"
+						srcset={`${withBase(guide.illustration.srcSmall)} 800w, ${withBase(guide.illustration.src)} 1600w`}
+						sizes="(max-width: 900px) 100vw, min(100vw, 1280px)"
 						width={guide.illustration.width}
 						height={guide.illustration.height}
 						alt={guide.illustration.alt}
@@ -119,8 +119,8 @@ const UI = {
 					/>
 				</figure>
 
-				<div class="gt-body">
-					<div class="gt-body__main">
+				<div class="gt-body page-layout page-layout--sans-sommaire esp32-project-page-layout">
+					<div class="gt-body__main article-content esp32-project-article">
 						<section id="cat-answer" aria-labelledby="cat-answer-title">
 							<div class="rx">
 								<div class="ans rx-ans">
@@ -171,7 +171,7 @@ const UI = {
 									<li>
 										<a class="gt-readalso__card" href={withBase(r.href)}>
 											{r.image && (
-												<img src={withBase(r.image)} alt="" width="800" height="450" loading="lazy" decoding="async" />
+												<img src={withBase(r.image)} alt={r.title} width="800" height="450" loading="lazy" decoding="async" />
 											)}
 											<h3 class="gt-readalso__title">{r.title}</h3>
 											<span class="gt-readalso__text">{r.text}</span>
@@ -236,10 +236,23 @@ const UI = {
 	.esp32-project-guide .rxm-hero-fig img {
 		display: block;
 		width: 100%;
-		max-width: 720px;
+		max-width: none;
 		height: auto;
 		border-radius: 14px;
 		border: 1px solid var(--gt-border, #e3e6dc);
+	}
+	.esp32-project-guide .esp32-project-page-layout {
+		max-width: var(--container, 1280px);
+		width: 100%;
+		margin: 0 auto;
+	}
+	.rxm-layout main > .guide-tpl .page-layout.esp32-project-page-layout .article-content,
+	.rxm-layout main > .page-layout .article-content {
+		max-width: none !important;
+		width: 100%;
+	}
+	.catalog-pilot .esp32-project-guide .article-content {
+		max-width: none !important;
 	}
 	.esp32-project-guide #cat-answer {
 		margin-bottom: 1.5rem;
