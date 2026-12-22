@@ -64,6 +64,10 @@ export function gscIntentForPath(pathname) {
 	) {
 		intent.skipInjectTable = true;
 	}
+	if (key === 'hub-best-robot-2027') {
+		intent.skipInjectTable = true;
+		intent.skipInjectPick = true;
+	}
 	return intent;
 }
 
