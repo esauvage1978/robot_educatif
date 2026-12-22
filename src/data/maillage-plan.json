@@ -522,6 +522,20 @@
         "title": "mBot2 vs Sphero BOLT+: 2026 comparison"
       }
     ],
+    "/ca/which-educational-robot-by-age/": [
+      {
+        "href": "/ca/educational-robots-ages-8-12/",
+        "title": "Educational Robots Ages 8 12"
+      },
+      {
+        "href": "/ca/smart-home/esp32-smart-home-project-ideas/",
+        "title": "Esp32 Smart Home Project Ideas"
+      },
+      {
+        "href": "/ca/monkmakes-plant-monitor-unboxing/",
+        "title": "Monkmakes Plant Monitor Unboxing"
+      }
+    ],
     "/calculateur-budget-robot-classe/": [
       {
         "href": "/robots-technologie-college-guide/",
@@ -13148,8 +13162,8 @@
         "title": "HOW WE Measure"
       },
       {
-        "href": "/uk/mbot2-vs-sphero-bolt-plus/",
-        "title": "mBot2 vs Sphero BOLT+: 2026 comparison"
+        "href": "/uk/which-educational-robot-by-age/",
+        "title": "Which Educational Robot BY AGE"
       }
     ],
     "/uk/educational-robots-ages-6-9/": [
@@ -13458,6 +13472,20 @@
       {
         "href": "/uk/smart-home/zigbee-coverage-simulator/",
         "title": "Zigbee Coverage Simulator"
+      }
+    ],
+    "/uk/which-educational-robot-by-age/": [
+      {
+        "href": "/uk/smart-home/zigbee-coverage-simulator/",
+        "title": "Zigbee Coverage Simulator"
+      },
+      {
+        "href": "/uk/joy-pi-note-2-raspberry-pi-5-unboxing/",
+        "title": "Joy-Pi Note II unboxing: Joy-IT's Raspberry Pi 5 8 GB laptop workshop, very complete and very well made"
+      },
+      {
+        "href": "/uk/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
+        "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
       }
     ],
     "/10-projets-mbot-gratuits-classe-faciles/": [
@@ -26350,34 +26378,6 @@
       {
         "href": "/ca/smart-home/error/aqara-interview-sleep/",
         "title": "Aqara Interview Sleep"
-      }
-    ],
-    "/uk/which-educational-robot-by-age/": [
-      {
-        "href": "/uk/connect-four-python-2-display/",
-        "title": "Connect Four Python 2 Display"
-      },
-      {
-        "href": "/uk/matatalab-brand/",
-        "title": "Matatalab Brand"
-      },
-      {
-        "href": "/uk/python-hangman-5-win-or-lose/",
-        "title": "Python Hangman 5 WIN OR Lose"
-      }
-    ],
-    "/ca/which-educational-robot-by-age/": [
-      {
-        "href": "/ca/connect-four-python-2-display/",
-        "title": "Connect Four Python 2 Display"
-      },
-      {
-        "href": "/ca/matatalab-brand/",
-        "title": "Matatalab Brand"
-      },
-      {
-        "href": "/ca/python-hangman-5-win-or-lose/",
-        "title": "Python Hangman 5 WIN OR Lose"
       }
     ],
     "/uk/smart-home/projects/electric-gate-from-phone/": [

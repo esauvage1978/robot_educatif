@@ -9,41 +9,43 @@ export const QUIZ_PAGE = {
 export const QUIZ_QUESTIONS = {
 	age: {
 		label: 'Âge de l’enfant',
+		icon: '🎂',
 		options: [
-			{ id: '4-6', label: '4 à 6 ans' },
-			{ id: '7-9', label: '7 à 9 ans' },
-			{ id: '10-13', label: '10 à 13 ans' },
-			{ id: '14+', label: '14 ans et +' },
+			{ id: '4-6', label: '4 à 6 ans', icon: '🧒' },
+			{ id: '7-9', label: '7 à 9 ans', icon: '📘' },
+			{ id: '10-13', label: '10 à 13 ans', icon: '🎒' },
+			{ id: '14+', label: '14 ans et +', icon: '🚀' },
 		],
 	},
 	screen: {
 		label: 'Écran ou sans écran ?',
+		icon: '📱',
 		options: [
-			{ id: 'no-screen', label: 'Sans écran (codage physique / blocs sur robot)' },
-			{ id: 'tablet', label: 'Avec tablette ou ordinateur (Scratch, mBlock…)' },
-			{ id: 'either', label: 'Les deux me conviennent' },
+			{ id: 'no-screen', label: 'Sans écran (codage physique)', icon: '🎯' },
+			{ id: 'tablet', label: 'Avec tablette ou PC (Scratch, mBlock…)', icon: '💻' },
+			{ id: 'either', label: 'Les deux me conviennent', icon: '✨' },
 		],
 	},
 	budget: {
-		label: 'Budget approximatif',
+		label: 'Budget approximatif (TTC)',
+		icon: '💶',
 		options: [
-			{ id: 'lt100', label: 'Moins de 100 €' },
-			{ id: '100-200', label: '100 à 200 €' },
-			{ id: '200-500', label: '200 à 500 €' },
-			{ id: '500+', label: 'Plus de 500 €' },
+			{ id: 'lt100', label: 'Moins de 100 €', icon: '🪙' },
+			{ id: '100-200', label: '100 à 200 €', icon: '💳' },
+			{ id: '200-500', label: '200 à 500 €', icon: '🎁' },
+			{ id: '500+', label: 'Plus de 500 €', icon: '🏆' },
 		],
 	},
 };
 
-/** Résultats : ids produits products.json + liens internes */
+/** Robots encore disponibles en 2027 (liens /go/ via robot-finder-go.json). */
 export const QUIZ_RESULTS = {
 	'tale-bot': {
-		productId: null,
+		productId: 'tale-bot-pro',
 		name: 'Tale-Bot Pro (Matatalab)',
 		ages: '4–8 ans',
 		langs: 'Boutons / scénarios',
 		href: '/le-robot-tale-bot-de-chez-matatalab-un-outil-educatif-pour-enfants/',
-		asin: 'B09LYTM5BC',
 		summary: 'Idéal maternelle–CP : programmation sans écran, histoires et cartes.',
 	},
 	'code-and-go': {
@@ -70,13 +72,13 @@ export const QUIZ_RESULTS = {
 		href: '/robot-educatif-codey-rocky-makeblock/',
 		summary: 'Ludique, capteurs intégrés, bon pont vers Scratch.',
 	},
-	mbot: {
-		productId: 'mbot',
-		name: 'Makeblock mBot',
-		ages: '8–12 ans',
-		langs: 'Scratch / Arduino',
-		href: '/mbot-mon-premier-robot-educatif/',
-		summary: 'Classique école : montage rapide, nombreux projets mBlock.',
+	'elegoo-penguin': {
+		productId: 'elegoo-penguin',
+		name: 'ELEGOO Penguin Bot',
+		ages: '8–14 ans',
+		langs: 'Arduino C (progressif)',
+		href: '/marque-elegoo/',
+		summary: 'Petit budget, montage ludique — bon tremplin avant un kit voiture.',
 	},
 	mbot2: {
 		productId: 'mbot2',
@@ -102,7 +104,7 @@ export const QUIZ_RESULTS = {
 		href: '/meilleur-robot-educatif-arduino-kit-choisir/',
 		summary: 'Montage plus long, C sur Arduino, excellent pour lycée.',
 	},
-	'rpi5': {
+	rpi5: {
 		productId: 'raspberry-pi-5-4gb',
 		name: 'Raspberry Pi 5 (4 Go)',
 		ages: '12+ ans',
