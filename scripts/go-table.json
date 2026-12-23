@@ -1,7 +1,7 @@
 {
  "site": "robot-educatif.info",
  "updated": "2026-12-23T12:23:12.005Z",
- "count": 2441,
+ "count": 2459,
  "links": {
   "aw-100407-4c2e3e8a07": {
    "url": "https://www.awin1.com/awclick.php?mid=100407&id=3126073",
@@ -4628,11 +4628,155 @@
    "affid": "3126073"
   },
   "aw-97677-2760761fd5": {
-   "url": "https://www.awin1.com/cread.php?awinmid=97677&awinaffid=3126073&ued=https%3A%2F%2Fgeekompc.com%2Ffr%2F",
+   "url": "https://www.awin1.com/cread.php?awinmid=97677&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekom.fr%2F",
    "merchant": "awin",
-   "country": "",
+   "country": "FR",
    "mid": "97677",
-   "dest": "geekompc.com",
+   "dest": "www.geekom.fr",
+   "affid": "3126073"
+  },
+  "aw-97677-a5585ab67e": {
+   "url": "https://www.awin1.com/cread.php?awinmid=97677&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekom.fr%2Fgeekom-mini-it12-mini-pc%2F",
+   "merchant": "awin",
+   "country": "FR",
+   "mid": "97677",
+   "dest": "www.geekom.fr",
+   "affid": "3126073"
+  },
+  "aw-97677-8a0536f955": {
+   "url": "https://www.awin1.com/cread.php?awinmid=97677&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekom.fr%2Fgeekom-mini-it13-mini-pc%2F",
+   "merchant": "awin",
+   "country": "FR",
+   "mid": "97677",
+   "dest": "www.geekom.fr",
+   "affid": "3126073"
+  },
+  "aw-97677-4b0c30cc57": {
+   "url": "https://www.awin1.com/cread.php?awinmid=97677&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekom.fr%2Fgeekom-mini-fun9-mini-pc%2F",
+   "merchant": "awin",
+   "country": "FR",
+   "mid": "97677",
+   "dest": "www.geekom.fr",
+   "affid": "3126073"
+  },
+  "aw-97677-0b18a7bd07": {
+   "url": "https://www.awin1.com/cread.php?awinmid=97677&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekom.fr%2Fgeekom-mini-fun11-mini-pc%2F",
+   "merchant": "awin",
+   "country": "FR",
+   "mid": "97677",
+   "dest": "www.geekom.fr",
+   "affid": "3126073"
+  },
+  "aw-97677-5bee3b3362": {
+   "url": "https://www.awin1.com/cread.php?awinmid=97677&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekom.fr%2Fcombo-clavier-et-souris-de-jeu%2F",
+   "merchant": "awin",
+   "country": "FR",
+   "mid": "97677",
+   "dest": "www.geekom.fr",
+   "affid": "3126073"
+  },
+  "aw-97677-5e4be84f6e": {
+   "url": "https://www.awin1.com/cread.php?awinmid=97677&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekom.fr%2Fgeekom-hub-usb-c-10-en-1%2F",
+   "merchant": "awin",
+   "country": "FR",
+   "mid": "97677",
+   "dest": "www.geekom.fr",
+   "affid": "3126073"
+  },
+  "aw-97677-7397bbed4c": {
+   "url": "https://www.awin1.com/cread.php?awinmid=97677&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekom.fr%2Fgeekom-mini-air12-mini-pc%2F",
+   "merchant": "awin",
+   "country": "FR",
+   "mid": "97677",
+   "dest": "www.geekom.fr",
+   "affid": "3126073"
+  },
+  "aw-97677-3cbaeabbd8": {
+   "url": "https://www.awin1.com/cread.php?awinmid=97677&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekom.fr%2Fgeekom-a7-mini-pc%2F",
+   "merchant": "awin",
+   "country": "FR",
+   "mid": "97677",
+   "dest": "www.geekom.fr",
+   "affid": "3126073"
+  },
+  "aw-97677-6d67746b43": {
+   "url": "https://www.awin1.com/cread.php?awinmid=97677&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekom.fr%2Fgeekom-xt12-pro-mini-pc%2F",
+   "merchant": "awin",
+   "country": "FR",
+   "mid": "97677",
+   "dest": "www.geekom.fr",
+   "affid": "3126073"
+  },
+  "aw-97677-d3fbb0d3bd": {
+   "url": "https://www.awin1.com/cread.php?awinmid=97677&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekom.fr%2Fgeekom-as-5-mini-pc%2F",
+   "merchant": "awin",
+   "country": "FR",
+   "mid": "97677",
+   "dest": "www.geekom.fr",
+   "affid": "3126073"
+  },
+  "aw-97677-f066fedda4": {
+   "url": "https://www.awin1.com/cread.php?awinmid=97677&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekom.fr%2Fgeekom-xt13-pro-mini-pc%2F",
+   "merchant": "awin",
+   "country": "FR",
+   "mid": "97677",
+   "dest": "www.geekom.fr",
+   "affid": "3126073"
+  },
+  "aw-97677-4a604f088b": {
+   "url": "https://www.awin1.com/cread.php?awinmid=97677&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekom.fr%2Fgeekom-gt1-mega-mini-pc%2F",
+   "merchant": "awin",
+   "country": "FR",
+   "mid": "97677",
+   "dest": "www.geekom.fr",
+   "affid": "3126073"
+  },
+  "aw-97677-549ac7de64": {
+   "url": "https://www.awin1.com/cread.php?awinmid=97677&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekom.fr%2Fgeekom-a8-mini-pc%2F",
+   "merchant": "awin",
+   "country": "FR",
+   "mid": "97677",
+   "dest": "www.geekom.fr",
+   "affid": "3126073"
+  },
+  "aw-97677-83b3ab8de6": {
+   "url": "https://www.awin1.com/cread.php?awinmid=97677&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekom.fr%2Fgeekom-ae8-mini-pc%2F",
+   "merchant": "awin",
+   "country": "FR",
+   "mid": "97677",
+   "dest": "www.geekom.fr",
+   "affid": "3126073"
+  },
+  "aw-97677-7c12521160": {
+   "url": "https://www.awin1.com/cread.php?awinmid=97677&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekom.fr%2Fgeekom-a8-max-mini-pc%2F",
+   "merchant": "awin",
+   "country": "FR",
+   "mid": "97677",
+   "dest": "www.geekom.fr",
+   "affid": "3126073"
+  },
+  "aw-97677-78311c912e": {
+   "url": "https://www.awin1.com/cread.php?awinmid=97677&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekom.fr%2Fgeekom-a6-mini-pc%2F",
+   "merchant": "awin",
+   "country": "FR",
+   "mid": "97677",
+   "dest": "www.geekom.fr",
+   "affid": "3126073"
+  },
+  "aw-97677-6c5f55c8ee": {
+   "url": "https://www.awin1.com/cread.php?awinmid=97677&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekom.fr%2Fgeekom-mini-air-12-lite-mini-pc%2F",
+   "merchant": "awin",
+   "country": "FR",
+   "mid": "97677",
+   "dest": "www.geekom.fr",
+   "affid": "3126073"
+  },
+  "aw-97677-01c738d4ed": {
+   "url": "https://www.awin1.com/cread.php?awinmid=97677&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekom.fr%2Fgeekom-a5-mini-pc%2F",
+   "merchant": "awin",
+   "country": "FR",
+   "mid": "97677",
+   "dest": "www.geekom.fr",
    "affid": "3126073"
   },
   "aw-97777-810dfe21aa": {
