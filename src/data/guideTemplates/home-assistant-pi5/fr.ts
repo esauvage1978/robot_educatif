@@ -58,7 +58,7 @@ export const homeAssistantPi5Fr: GuideTemplate = {
 	],
 	productsTitle: 'Matériel recommandé pour ce guide',
 	productsIntro:
-		'Le Pi 5 4 Go suffit pour la plupart des foyers ; ajoutez un dongle Zigbee si vous visez capteurs et prises mesh. Prix du jour sur Amazon.fr via nos liens /go/.',
+		'Le Pi 5 4 Go suffit pour la plupart des foyers ; ajoutez un dongle Zigbee si vous visez capteurs et prises mesh. Pour une alternative mini PC x86 silencieux (SSD NVMe, Frigate), voir le GEEKOM Mini Air12 N150 ci-dessous. Prix du jour via nos liens /go/.',
 	products: [
 		{
 			id: 'raspberry-pi-5-4gb',
@@ -91,6 +91,29 @@ export const homeAssistantPi5Fr: GuideTemplate = {
 				'Antenne SMA, firmware modifiable, compatible ZHA et Zigbee2MQTT, bon rapport qualité-prix.',
 			toKnow:
 				'Brancher sur un port USB du Pi (éviter hub non alimenté). Comparatif : <a href="/domotique/meilleur-dongle-zigbee-home-assistant/">meilleur dongle Zigbee</a>.',
+		},
+		{
+			id: 'geekom-mini-air12-n150',
+			name: 'GEEKOM Mini Air12 N150 (16 Go / 512 Go)',
+			kicker: 'GEEKOM · mini PC x86 pour Home Assistant',
+			asin: 'B0CNSYWHLR',
+			image: 'https://m.media-amazon.com/images/I/61Y+o0YqJZL._SL500_.jpg',
+			imageAlt: 'GEEKOM Mini Air12 N150',
+			imageWidth: 500,
+			imageHeight: 500,
+			forWho:
+				'Ceux qui préfèrent un N150 silencieux avec SSD NVMe pour Home Assistant OS (bare metal) ou une VM, sans microSD et avec plus de marge CPU pour Frigate.',
+			strengths:
+				'Intel Twin Lake N150, 16 Go DDR5, NVMe 512 Go, Gigabit Ethernet et Wi‑Fi 6 — format bureau discret, dongle Zigbee USB en façade comme sur un Pi.',
+			toKnow:
+				'Comparer au Pi 5 sur le long format : <a href="/domotique/test-gmktec-m6-ultra-serveur-domotique-home-assistant/">test GMKtec M6 Ultra</a>. Prix à vérifier chez le vendeur.',
+			partners: [
+				{
+					label: 'Geekom FR',
+					url: '/go/aw-97677-2760761fd5/',
+					mid: '97677',
+				},
+			],
 		},
 	],
 	faqTitle: 'FAQ, questions fréquentes',
