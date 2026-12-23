@@ -1,0 +1,32 @@
+---
+/** Titre de section RXM (h2.st + icône catalogue). */
+interface Props {
+	/** Contenu HTML du bandeau (souvent du texte simple). */
+	children?: unknown;
+	/** Texte simple si pas de slot. */
+	title?: string;
+	id?: string;
+	/** Symbole rxc-ti-* dans le sprite (sans préfixe rxc-). */
+	icon: string;
+	/** Classe variante sur h2.st : y, v, fq, p, … */
+	variant?: string;
+	/** Classe additionnelle sur h2.st (ex. fq pour FAQ). */
+	extraClass?: string;
+}
+
+const { title, id, icon, variant = '', extraClass = '' } = Astro.props;
+---
+
+<div class="rx rxm-h">
+	<h2 class:list={['st', variant, extraClass]} id={id}>
+		<span class="st-bubble">
+			<svg viewBox="0 0 24 24" overflow="visible" aria-hidden="true">
+				<use width="24" height="24" href={`#rxc-${icon}`} />
+			</svg>
+		</span>
+		<span class="st-band">{Astro.slots.has('default') ? <slot /> : title}</span>
+		<svg class="sparks" viewBox="0 0 20 28" aria-hidden="true">
+			<use href="#rxc-ti-sparks" />
+		</svg>
+	</h2>
+</div>

@@ -1,0 +1,97 @@
+---
+interface Props {
+	/** Libellé du panneau (ex. Sommaire). */
+	title?: string;
+	/** Libellé du bouton mobile. */
+	toggleLabel?: string;
+}
+
+const { title = 'Sommaire', toggleLabel = "Sommaire de l'article" } = Astro.props;
+---
+
+<div class="atoc-wrap">
+	<button class="atoc-tog" type="button" aria-expanded="false">{toggleLabel}</button>
+	<nav class="atoc" aria-label={toggleLabel}>
+		<p>{title}</p>
+		<div data-rxm-atoc-links></div>
+	</nav>
+</div>
+
+<script>
+	function slugify(label: string) {
+		return label
+			.toLowerCase()
+			.normalize('NFD')
+			.replace(/[\u0300-\u036f]/g, '')
+			.replace(/[^a-z0-9]+/g, '-')
+			.replace(/(^-|-$)/g, '')
+			.slice(0, 80);
+	}
+
+	const root = document.querySelector('.catalog-pilot .atoc-content .gt-body__main.wide');
+	const navHost = document.querySelector('[data-rxm-atoc-links]');
+	const wrap = document.querySelector('.atoc-wrap');
+	if (!root || !navHost || !wrap) {
+		document.querySelector('.atoc-demo')?.classList.add('rxm-notoc');
+	} else {
+		const skip = /^(sommaire|contents|inhalt|indice|índice|sommario)$/i;
+		const headings = Array.from(root.querySelectorAll<HTMLElement>('h2.st, h2.gt-h2, h2.gsc-intent-heading')).filter(
+			(h) => {
+				const label = (h.textContent || '').replace(/\s+/g, ' ').trim();
+				return label && !skip.test(label);
+			},
+		);
+		const used = new Set<string>();
+		for (const h of headings) {
+			if (!h.id) {
+				let id = slugify(h.textContent || 'section') || 'section';
+				let n = 2;
+				while (used.has(id) || document.getElementById(id)) id = `${id.replace(/-\d+$/, '')}-${n++}`;
+				h.id = id;
+			}
+			used.add(h.id);
+		}
+		if (headings.length < 2) {
+			wrap.remove();
+			document.querySelector('.atoc-demo')?.classList.add('rxm-notoc');
+		} else {
+			headings.forEach((h, i) => {
+				const a = document.createElement('a');
+				a.href = `#${h.id}`;
+				a.textContent = (h.querySelector('.st-band') || h).textContent?.replace(/\s+/g, ' ').trim() || h.id;
+				if (i === 0) a.classList.add('active');
+				navHost.appendChild(a);
+			});
+			const btn = wrap.querySelector('.atoc-tog');
+			const nav = wrap.querySelector('.atoc');
+			btn?.addEventListener('click', () => {
+				const open = btn.getAttribute('aria-expanded') === 'true';
+				btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+				nav?.classList.toggle('open', !open);
+			});
+			const links = Array.from(wrap.querySelectorAll<HTMLAnchorElement>('a[href^="#"]'));
+			const map: Record<string, HTMLAnchorElement> = {};
+			links.forEach((a) => {
+				const id = decodeURIComponent(a.getAttribute('href')!.slice(1));
+				if (document.getElementById(id)) map[id] = a;
+			});
+			if ('IntersectionObserver' in window && Object.keys(map).length) {
+				const io = new IntersectionObserver(
+					(es) => {
+						es.forEach((e) => {
+							if (e.isIntersecting && map[e.target.id]) {
+								links.forEach((x) => x.classList.remove('active'));
+								map[e.target.id].classList.add('active');
+							}
+						});
+					},
+					{ rootMargin: '0px 0px -70% 0px' },
+				);
+				Object.keys(map).forEach((id) => {
+					const el = document.getElementById(id);
+					if (el) io.observe(el);
+				});
+			}
+		}
+	}
+</script>

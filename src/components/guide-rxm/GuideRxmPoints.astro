@@ -1,0 +1,100 @@
+---
+import type { GuideTemplate } from '../../data/guideTemplates/types';
+import GuideIcon from '../guide-template/GuideIcon.astro';
+import RxmSectionTitle from './RxmSectionTitle.astro';
+import { withBase } from '../../lib/siteUrl';
+
+interface QuickPick {
+	image: string;
+	imageAlt: string;
+	text: string;
+}
+
+interface Props {
+	pointsTitle: string;
+	pointsTitleId?: string;
+	pointsIntro?: string;
+	points: GuideTemplate['points'];
+	/** « Notre choix rapide » transformé en cartes A14 (guide 5 ans). */
+	quickSectionTitle?: string;
+	quickPicks?: QuickPick[];
+	/** Affiche uniquement le bloc « choix rapide » (après les fiches produits). */
+	quickOnly?: boolean;
+}
+
+const {
+	pointsTitle,
+	pointsTitleId = 'gt-points-title',
+	pointsIntro,
+	points,
+	quickSectionTitle,
+	quickPicks,
+	quickOnly = false,
+} = Astro.props;
+---
+
+{quickPicks?.length ? (
+	<section class="gt-points rxm-points rxm-quick" aria-labelledby="re-picks-title">
+		<RxmSectionTitle id="re-picks-title" title={quickSectionTitle ?? ''} icon="ti-star" variant="v" />
+		<div class="rx">
+			<div class="rxm-pts">
+				<div class="gt-points__grid">
+					{quickPicks.map((p) => (
+						<div class="gt-point">
+							<span class="gt-point__icon">
+								<img
+									src={withBase(p.image)}
+									alt={p.imageAlt}
+									width="120"
+									height="120"
+									loading="lazy"
+									decoding="async"
+									data-nozoom
+								/>
+							</span>
+							<p class="gt-point__text" set:html={p.text} />
+						</div>
+					))}
+				</div>
+			</div>
+		</div>
+	</section>
+) : null}
+
+{!quickOnly && (
+<section class="gt-points rxm-points" aria-labelledby={pointsTitleId}>
+	<RxmSectionTitle id={pointsTitleId} title={pointsTitle} icon="ti-target" variant="v" />
+	{pointsIntro && <p class="gt-section-intro">{pointsIntro}</p>}
+	<div class="rx">
+		<div class="rxm-pts">
+			<div class="gt-points__grid">
+				{points.map((p) => (
+					<div class="gt-point">
+						<span class="gt-point__icon">
+							<GuideIcon name={p.icon} size={26} />
+						</span>
+						<h3 class="gt-point__title">{p.title}</h3>
+						<p class="gt-point__text">{p.text}</p>
+					</div>
+				))}
+			</div>
+			<div class="gt-points__list">
+				{points.map((p) => (
+					<details class="gt-fold">
+						<summary>
+							<span class="gt-point__icon">
+								<GuideIcon name={p.icon} size={22} />
+							</span>
+							<span class="gt-fold__label">{p.title}</span>
+							<span class="gt-fold__chev">
+								<GuideIcon name="chevron" size={20} />
+							</span>
+						</summary>
+						<p>{p.text}</p>
+					</details>
+				))}
+			</div>
+		</div>
+	</div>
+</section>
+)}
