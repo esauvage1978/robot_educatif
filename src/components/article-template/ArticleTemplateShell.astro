@@ -11,6 +11,7 @@ import '../../styles/guide-template.css';
 import { getCollection } from 'astro:content';
 import { resolveRelatedThumbs } from '../../lib/sidebarRelatedThumb';
 import { withBase } from '../../lib/siteUrl';
+import Breadcrumb from '../Breadcrumb.astro';
 import HeroBands from '../article/HeroBands.astro';
 import FollowBlock from '../FollowBlock.astro';
 
@@ -115,21 +116,7 @@ const followLang = followLangFor(lang);
 		{Astro.slots.has('breadcrumb') ? (
 			<slot name="breadcrumb" />
 		) : (
-			crumbs.length > 0 && (
-				<nav class="gt-breadcrumb" aria-label={L.crumbs}>
-					<ol>
-						{crumbs.map((c, i) => (
-							<li>
-								{c.href && i < crumbs.length - 1 ? (
-									<a href={withBase(c.href)}>{c.label}</a>
-								) : (
-									<span aria-current="page">{c.label}</span>
-								)}
-							</li>
-						))}
-					</ol>
-				</nav>
-			)
+			crumbs.length > 0 && <Breadcrumb items={crumbs} ariaLabel={L.crumbs} />
 		)}
 
 		{refonteShell ? (
