@@ -18,8 +18,87 @@ function lireJson(abs) {
 
 const goLinks = lireJson(path.join(root, 'scripts/go-table.json'))?.links || {};
 const prixJour = lireJson(path.join(root, 'public/prix-du-jour.json'))?.produits || [];
+
+function normaliseGoPath(go) {
+	const g = String(go || '').trim();
+	if (!g) return '';
+	return g.endsWith('/') ? g : `${g}/`;
+}
+
+function formaterPrixMontant(prix, devise = 'EUR') {
+	if (prix == null || prix === '') return '';
+	if (typeof prix === 'string' && /[€$£]/.test(prix)) return prix.trim();
+	const n = typeof prix === 'number' ? prix : Number(String(prix).replace(/\s/g, '').replace(',', '.'));
+	if (Number.isFinite(n)) {
+		if (devise === 'EUR') {
+			return `${n.toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}\u00a0€`;
+		}
+		if (devise === 'USD') {
+			return `$${n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+		}
+		if (devise === 'GBP') {
+			return `£${n.toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+		}
+		return `${n} ${devise}`;
+	}
+	return String(prix).trim();
+}
+
+function prixDepuisChampRow(row) {
+	if (!row || typeof row !== 'object') return '';
+	if (row.prix != null && row.prix !== '') return formaterPrixMontant(row.prix, row.devise);
+	const brut = row.price ?? row.priceRange ?? row.prixLabel;
+	if (brut == null || brut === '') return '';
+	return typeof brut === 'string' ? brut.trim() : formaterPrixMontant(brut);
+}
+
+function prixDepuisCatalogueParGo(go) {
+	const cible = normaliseGoPath(go);
+	for (const row of Object.values(productsCatalog)) {
+		if (!row || typeof row !== 'object') continue;
+		for (const val of Object.values(row)) {
+			if (typeof val !== 'string' || !val.includes('/go/')) continue;
+			if (normaliseGoPath(val) !== cible) continue;
+			return prixDepuisChampRow(row);
+		}
+	}
+	return '';
+}
+
+function releveDepuisRow(row) {
+	const r = row?.releve || row?.prixReleveLe;
+	if (!r) return '';
+	return String(r).slice(0, 10);
+}
+
+function resoudrePrixProduit({ titre, go, prix: prixInline, price: priceInline }, mid) {
+	const inline = prixInline || priceInline || '';
+	if (inline) return typeof inline === 'string' ? inline : prixDepuisChampRow({ prix: inline });
+	const fromGo = prixParGo.get(normaliseGoPath(go));
+	if (fromGo) return prixDepuisChampRow(fromGo);
+	const fromNom = prixParMidNom.get(`${mid}:${normaliseProduitNom(titre).toLowerCase()}`);
+	if (fromNom) return prixDepuisChampRow(fromNom);
+	return prixDepuisCatalogueParGo(go);
+}
+
+function resoudreWhenProduit({ titre, go, when: whenInline, prix: prixInline, price: priceInline }, mid) {
+	if (whenInline) return String(whenInline);
+	if (!(prixInline || priceInline)) {
+		const fromGo = prixParGo.get(normaliseGoPath(go));
+		const releve = releveDepuisRow(fromGo);
+		if (releve) return releve;
+		const fromNom = prixParMidNom.get(`${mid}:${normaliseProduitNom(titre).toLowerCase()}`);
+		const r2 = releveDepuisRow(fromNom);
+		if (r2) return r2;
+	}
+	return '';
+}
+
 const produitsPharesJson = lireJson(path.join(root, 'public/produits-phares.json'));
 const productsCatalog = lireJson(path.join(root, 'src/data/products.json')) || {};
+
+const prixParGo = new Map();
+const prixParMidNom = new Map();
 
 const urlToGo = new Map();
 const goParMidAccueil = new Map();
@@ -125,6 +204,15 @@ function normaliseProduitNom(nom) {
 		.trim();
 }
 
+for (const row of prixJour) {
+	if (row.prix == null && row.price == null && !row.priceRange) continue;
+	const go = goDepuisHref(row.href);
+	if (go) prixParGo.set(normaliseGoPath(go), row);
+	if (row.mid && row.nom) {
+		prixParMidNom.set(`${row.mid}:${normaliseProduitNom(row.nom).toLowerCase()}`, row);
+	}
+}
+
 function scoreProduitPhare(nom) {
 	const n = nom.toLowerCase();
 	if (ACCESSOIRE_RE.test(n)) return 0;
@@ -193,7 +281,7 @@ function titreDepuisCheminProduit(pathname) {
 		.join(' ');
 }
 
-function pouserCandidat(candidats, vus, { titre, go, image = '', score }) {
+function pouserCandidat(candidats, vus, { titre, go, image = '', score, prix = '', price = '', when = '' }) {
 	const nom = normaliseProduitNom(titre);
 	const key = nom.toLowerCase();
 	if (!nom || vus.has(key)) return;
@@ -201,7 +289,7 @@ function pouserCandidat(candidats, vus, { titre, go, image = '', score }) {
 	if (scored === 0) return;
 	if (!go) return;
 	vus.add(key);
-	candidats.push({ titre: nom, go, image, score: scored });
+	candidats.push({ titre: nom, go, image, score: scored, prix, price, when });
 }
 
 function listePlateProduitsPhares(bloc) {
@@ -259,6 +347,9 @@ function candidatsDepuisLignesPhares(lignes, vus) {
 			go,
 			image: row.image || row.img || '',
 			score,
+			prix: prixDepuisChampRow(row),
+			price: typeof row.price === 'string' ? row.price.trim() : '',
+			when: row.when || row.releve || '',
 		});
 	}
 	return candidats;
@@ -343,7 +434,14 @@ export function produitsPhares(partner, limite = 6) {
 		feed.length > 0
 			? candidatsDepuisLignesPhares(feed, new Set())
 			: candidatsDepuisFallback(partner, mid, limite);
-	return candidats.slice(0, limite).map(({ titre, go, image }) => ({ titre, go, image }));
+	return candidats.slice(0, limite).map((c) => ({
+		titre: c.titre,
+		go: c.go,
+		image: c.image,
+		prix: resoudrePrixProduit(c, mid),
+		price: c.price || '',
+		when: resoudreWhenProduit(c, mid),
+	}));
 }
 
 function langPromo(lang) {

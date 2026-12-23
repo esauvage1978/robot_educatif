@@ -27,3 +27,80 @@ const { items, ariaLabel } = Astro.props;
 		))}
 	</ol>
 </nav>
+
+<style is:global>
+	/* Typographie fil d'Ariane (le cadrage vient du conteneur page .gt-wrap / .page-layout). */
+	nav.gt-breadcrumb {
+		margin: 0;
+	}
+
+	.catalog-pilot nav.gt-breadcrumb ol {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.25rem;
+		margin: 0 0 10px;
+		padding: 0;
+		list-style: none;
+		font-family: 'Nunito', var(--font-sans, system-ui), sans-serif;
+		font-size: 13px;
+		line-height: 1.35;
+		color: #5b6b7f;
+	}
+
+	.catalog-pilot nav.gt-breadcrumb li + li::before {
+		content: '›';
+		margin-right: 0.35rem;
+		color: #5b6b7f;
+		font-weight: 400;
+	}
+
+	.catalog-pilot nav.gt-breadcrumb a {
+		color: #5b6b7f;
+		font-weight: 600;
+		text-decoration: none;
+	}
+
+	.catalog-pilot nav.gt-breadcrumb a:hover {
+		color: var(--ink, #101c32);
+		text-decoration: underline;
+	}
+
+	.catalog-pilot nav.gt-breadcrumb [aria-current='page'] {
+		color: var(--ink, #101c32);
+		font-weight: 800;
+	}
+
+	/* Gabarit guide classique sans thème RXM (articles .guide-tpl seuls). */
+	body:not(.catalog-pilot) .guide-tpl nav.gt-breadcrumb ol {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.35rem;
+		margin: 0 0 1.25rem;
+		padding: 0;
+		list-style: none;
+		font-family: Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif;
+		font-size: 0.9rem;
+		color: var(--gt-muted, #56645c);
+	}
+
+	body:not(.catalog-pilot) .guide-tpl nav.gt-breadcrumb li + li::before {
+		content: '›';
+		margin-right: 0.35rem;
+		color: #9aa79f;
+	}
+
+	body:not(.catalog-pilot) .guide-tpl nav.gt-breadcrumb a {
+		color: var(--gt-muted, #56645c);
+		text-decoration: none;
+	}
+
+	body:not(.catalog-pilot) .guide-tpl nav.gt-breadcrumb a:hover {
+		color: var(--gt-green, #1f4d3a);
+		text-decoration: underline;
+	}
+
+	body:not(.catalog-pilot) .guide-tpl nav.gt-breadcrumb [aria-current='page'] {
+		color: var(--gt-text, #23302a);
+	}
+</style>

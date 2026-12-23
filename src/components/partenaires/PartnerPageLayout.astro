@@ -5,7 +5,6 @@ import '../../styles/guide-template.css';
 import BaseHead from '../BaseHead.astro';
 import Footer from '../Footer.astro';
 import Header from '../Header.astro';
-import PageColumns from '../PageColumns.astro';
 import FormattedDate from '../FormattedDate.astro';
 import StructuredDataArticle from '../StructuredDataArticle.astro';
 import StructuredDataFaq from '../StructuredDataFaq.astro';
@@ -65,23 +64,24 @@ const dateLabel =
 	</head>
 	<body class="rxm catalog-pilot rxm-layout rxm-partner">
 		<Header />
-		<main>
-			<PageColumns sommaire={false} readAlso={false} prose={false}>
+		<main class="guide-tpl rxm-partner-shell">
+			<div class="gt-wrap">
 				<slot />
 				<p class="pp-meta pp-meta--foot">
 					{dateLabel}{' '}
 					<FormattedDate date={updatedDate} locale={dateLocale} /> · {ARTICLE_AUTHOR}
 				</p>
-			</PageColumns>
+			</div>
 		</main>
 		<Footer />
 	</body>
 </html>
 
 <style is:global>
-	.rxm-partner .pp-meta {
-		max-width: none;
+	.catalog-pilot .guide-tpl.rxm-partner-shell {
+		background: #fff;
 	}
+
 	.rxm-partner .pp-meta--foot {
 		margin: 2.25rem 0 0.5rem;
 		padding-top: 1.25rem;
