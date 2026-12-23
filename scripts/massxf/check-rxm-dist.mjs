@@ -10,9 +10,6 @@ const EXCLUDE = new Set([
 	"/robot-enfant-4-ans/",
 	"/domotique/test-homey-pro-deballage-installation/",
 ]);
-/** Pas de meta rxm attendue (allow-list massxf). */
-const NO_RXM_OK = new Set(["/quel-robot-acheter-enfant-5-ans-guide-achat/"]);
-
 function urlOf(dir, base) {
 	const rel = path.relative(base, dir).replace(/\\/g, "/");
 	return rel ? `/${rel}/` : "/";
@@ -30,7 +27,6 @@ const pages = [];
 walk(dist, dist, pages);
 const missing = [];
 for (const { url, file } of pages) {
-	if (NO_RXM_OK.has(url)) continue;
 	if (EXCLUDE.has(url)) {
 		const h = fs.readFileSync(file, "utf-8");
 		if (!h.includes('name="rxm"') && !h.includes('id="hotfix-full"'))

@@ -47,7 +47,7 @@ Più piccolo: [guida 4 anni](/it/robot-programmabile-4-anni/). Quasi 6 con table
 <div class="product-badge">Learning Resources</div>
 <h3 class="product-title">Botley 2.0</h3>
 <p class="product-desc">Telecomando a frecce, ostacoli, linea — senza schermo.</p>
-<div class="product-stage"><a href="/go/az-it-a67c207b9c/"><img src="/images/products/botley-2.webp" alt="Botley 2.0" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<div class="product-stage"><a href="/go/az-it-a67c207b9c/"><img src="/images/products/cutouts/botley-2.webp" alt="Robot Botley 2.0 Learning Resources con telecomando a frecce" width="600" height="600" loading="lazy" decoding="async" /></a></div>
 <ul class="pros"><li>Senza tablet</li><li>Più profondità del topo</li><li>Logica e sequenze</li></ul>
 <div class="cons"><h4>Limite principale</h4><ul><li>Controllare contenuto scatola e pile.</li></ul></div>
 <div class="product-price">
@@ -73,7 +73,7 @@ Più piccolo: [guida 4 anni](/it/robot-programmabile-4-anni/). Quasi 6 con table
 <div class="product-badge">Learning Resources</div>
 <h3 class="product-title">Code & Go Robot Mouse</h3>
 <p class="product-desc">Pulsanti sul dorso, piastre labirinto modulari.</p>
-<div class="product-stage"><a href="/go/az-it-d2a2808279/"><img src="/images/products/code-and-go-souris.webp" alt="Code & Go" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<div class="product-stage"><a href="/go/az-it-d2a2808279/"><img src="/images/products/cutouts/code-and-go-souris.webp" alt="Topo robot Code and Go su labirinto modulare" width="600" height="600" loading="lazy" decoding="async" /></a></div>
 <ul class="pros"><li>Ingresso facile</li><li>In famiglia</li><li>Senza schermo</li></ul>
 <div class="cons"><h4>Limite principale</h4><ul><li>Meno profondità di Botley.</li></ul></div>
 <div class="product-price">

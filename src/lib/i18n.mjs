@@ -123,6 +123,7 @@ const STATIC_LANG_PAIRS = [
 		de: '/de/lernroboter-5-jahre/',
 		it: '/it/robot-programmabile-5-anni/',
 		es: '/es/robot-programable-5-anos/',
+		nl: '/nl/beste-educatieve-robot-5-jaar/',
 	},
 	{
 		fr: '/robots-educatifs-4-7-ans/',

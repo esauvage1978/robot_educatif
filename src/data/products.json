@@ -247,7 +247,7 @@
     ],
     "description": "Jeu de logique avec souris robot programmable",
     "priceRange": "68,06 €",
-    "culturaUrl": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fp-robot-souris-code-go-10951811.html",
+    "culturaUrl": "/go/aw-113876-9f1cc2866b/",
     "prixReleveLe": "04/11/2026 14:02",
     "imageAmazon": "https://m.media-amazon.com/images/I/41a8CIPkL0L._SL500_.jpg"
   },
@@ -429,7 +429,8 @@
     "description": "Robot sans écran avec cartes et narration",
     "badge": "Top 4-6 ans 2027",
     "priceRange": "121,99 €",
-    "prixReleveLe": "19/12/2026 06:14"
+    "prixReleveLe": "19/12/2026 06:14",
+    "culturaUrl": "/go/aw-113876-b86c02b158/"
   },
   "mbot-neo": {
     "id": "mbot-neo",
