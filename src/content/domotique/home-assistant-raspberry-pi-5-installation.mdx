@@ -4,6 +4,7 @@ description: "Installer Home Assistant OS sur Raspberry Pi 5 : image officielle,
 pubDate: 2026-10-18T00:00:00Z
 updatedDate: 2026-12-19T00:00:00Z
 category: "home-assistant"
+articleTheme: refonte
 products: ["raspberry-pi-5", "sonoff-zbdongle-e"]
 priority: 3
 heroImage: "/images/illustrations/home-assistant-raspberry-pi-5-installation.webp"
@@ -28,57 +29,93 @@ faqSchema:
 
 <section class="gt-points" aria-labelledby="gt-points-title">
 <h2 id="gt-points-title" class="gt-h2">Les points clés à retenir</h2>
-<ul>
-<li>SSD USB ou carte <strong>A2</strong> recommandée</li>
-<li>Même réseau LAN pour le téléphone d’appairage</li>
-<li>Sauvegarde avant gros changements</li>
-</ul>
+<div class="gt-points__grid">
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">✓</span><h3 class="gt-point__title">Stockage</h3><p class="gt-point__text">SSD NVMe ou carte microSD <strong>classe A2</strong> pour limiter les corruptions.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">ℹ</span><h3 class="gt-point__title">Réseau</h3><p class="gt-point__text">Ethernet de préférence ; le téléphone d’appairage Zigbee sur le même LAN.</p></div>
+<div class="gt-point"><span class="gt-point__icon" aria-hidden="true">⚠</span><h3 class="gt-point__title">Sauvegardes</h3><p class="gt-point__text">Snapshot Supervisor avant gros changements ou essais d’add-ons.</p></div>
+</div>
 </section>
 
-import ProductBox from '../../components/ProductBox.astro';
+import RxmProductPick from '../../components/RxmProductPick.astro';
 
 **Home Assistant OS** sur [Raspberry Pi 5](/marque-raspberry-pi/) : flash via **Pi Imager**, SSD NVMe recommandé, onboarding `homeassistant.local:8123`, puis **ZHA** ou **Zigbee2MQTT** et sauvegardes Supervisor. HAT et dongle : [tableau Pi × alimentation](/domotique/tableau-raspberry-hat/).
 
-## Matériel recommandé
+<section class="gt-products" aria-labelledby="gt-products-title">
+<h2 id="gt-products-title" class="gt-h2">Matériel recommandé</h2>
+<div class="rx rxm-prods">
+<div class="cmp rx-picks rxm-n2">
+<RxmProductPick
+  brand="Plateforme HA"
+  name="Raspberry Pi 5 4 Go"
+  badge="Kit complet"
+  image="/images/products/raspberry-pi-5-8gb.webp"
+  imageAlt="Raspberry Pi 5 4 Go"
+  imageHref="/go/az-fr-03bbe7f3f8/"
+  meta="Hub local · PCIe pour NVMe"
+  checks={[
+    'Performances adaptées à Home Assistant OS',
+    'HAT officiel NVMe ou SSD USB',
+    'Alimentation USB-C 27 W obligatoire',
+    'Communauté et tutoriels abondants',
+  ]}
+  price="145,65 €"
+  when={'Tarif indicatif\nRelevé le 19/12/2026'}
+  amazonHref="/go/az-fr-03bbe7f3f8/"
+  amazonLabel="Voir le prix du jour sur Amazon"
+/>
+<RxmProductPick
+  brand="Zigbee"
+  name="SONOFF ZBDongle-E"
+  badge="Dongle Zigbee"
+  variant={true}
+  image="/images/products/sonoff-zbdongle-e.webp"
+  imageAlt="SONOFF ZBDongle-E"
+  imageHref="/go/az-fr-06647672a3/"
+  meta="ZHA ou Zigbee2MQTT"
+  checks={[
+    'Antenne externe SMA',
+    'Compatible ZHA et Zigbee2MQTT',
+    'Firmware modifiable',
+    'Portée ~50 m en intérieur',
+  ]}
+  price="16,99 €"
+  when={'Tarif indicatif\nRelevé le 19/12/2026'}
+  amazonHref="/go/az-fr-06647672a3/"
+  amazonLabel="Voir le prix du jour sur Amazon"
+/>
+</div>
+</div>
+</section>
 
 ## Alternative : mini PC (Geekom FR)
 
-Si vous préférez un **N100 / N150 silencieux** avec SSD NVMe à **Home Assistant OS** ou une VM, les mini PC **Geekom** ([geekompc.com/fr](https://geekompc.com/fr/)) évitent les microSD et offrent plus de marge pour Frigate. Partenariat Awin accepté le 05/11/2026 — sans code vérifié.
+Si vous préférez un **N100 / N150** silencieux avec SSD NVMe pour **Home Assistant OS** (bare metal) ou une VM, un mini PC évite les microSD et laisse plus de marge CPU pour **Frigate**. Comparatif long format : [test GMKtec M6 Ultra](/domotique/test-gmktec-m6-ultra-serveur-domotique-home-assistant/).
 
-<p><a href="https://www.awin1.com/cread.php?awinmid=97677&amp;awinaffid=3126073&amp;ued=https%3A%2F%2Fgeekompc.com%2Ffr%2F" rel="sponsored nofollow noopener" target="_blank" data-awin-link data-awin-mid="97677">Geekom FR →</a> <em>(lien affilié)</em></p>
-
-
-<ProductBox
-  productId="raspberry-pi-5-4gb"
-  name="Raspberry Pi 5 4 Go + Kit"
-  searchQuery="Raspberry Pi 5 4GB kit"
-  image="/images/products/raspberry-pi-5-4gb.webp"
-  priceRange="à vérifier chez le vendeur"
-  pros={[
-    'Performances excellentes',
-    'Kit complet (alim, boîtier)',
-    'Compatible HAT et NVMe',
-    'Communauté immense'
+<div class="rx rxm-prods">
+<div class="cmp rx-picks rxm-n1">
+<RxmProductPick
+  brand="GEEKOM"
+  name="Mini Air12 (Intel Twin Lake N150, 16 Go, SSD 512 Go)"
+  badge="Mini PC domotique"
+  image="https://m.media-amazon.com/images/I/61Y+o0YqJZL._SL500_.jpg"
+  imageAlt="GEEKOM Mini Air12"
+  imageHref="/go/az-fr-eefcd38f93/"
+  meta="HA OS ou VM · Frigate léger"
+  checks={[
+    'Intel N150, 16 Go DDR5, NVMe 512 Go',
+    'Silencieux, Gigabit Ethernet, Wi-Fi 6',
+    'Plus confortable que un Pi pour plusieurs caméras',
+    'Dongle Zigbee USB en façade comme sur un Pi',
   ]}
-  badge="Kit complet"
-  position={1}
-/>
-
-<ProductBox
-  productId="sonoff-zbdongle-e"
-  name="SONOFF ZBDongle-E"
-  asin="B0B6P22YJC"
-  image="/images/products/sonoff-zbdongle-e.webp"
-  priceRange="à vérifier chez le vendeur"
-  pros={[
-    'Antenne externe SMA',
-    'Compatible ZHA et Z2M',
-    'Firmware modifiable',
-    'Portée 50m indoor'
+  price="à vérifier chez le vendeur"
+  amazonHref="/go/az-fr-eefcd38f93/"
+  amazonLabel="Voir le prix du jour sur Amazon"
+  partners={[
+    { href: '/go/aw-97677-2760761fd5/', label: 'Boutique Geekom FR', go: 'awin', rel: 'sponsored nofollow noopener' },
   ]}
-  badge="Dongle Zigbee"
-  position={2}
 />
+</div>
+</div>
 
 ## Liste complète du matériel nécessaire
 
