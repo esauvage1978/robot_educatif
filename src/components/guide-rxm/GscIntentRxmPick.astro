@@ -2,8 +2,9 @@
 /**
  * Grille RXM « Notre choix » (rx-pick rxm-prod) pour les blocs GSC intent des guides catalogue.
  */
-import productsData from '../../data/products.json';
+import { MARKET_CONFIG } from '../../lib/amazonMarket.mjs';
 import { amazonOffer } from '../../lib/amazonPriceStore.mjs';
+import { catalogForMarket } from '../../lib/marketProducts.mjs';
 import { productAffiliateHref } from '../../lib/productGoUrl.mjs';
 import { productCutoutRel } from '../../lib/productCutout.mjs';
 import RxmProductPick from '../RxmProductPick.astro';
@@ -22,7 +23,9 @@ interface Props {
 }
 
 const { picks, heading, market, locale } = Astro.props;
-const catalogMap = (productsData as Record<string, Record<string, unknown>>) || {};
+const cfg = MARKET_CONFIG[market] || MARKET_CONFIG.fr;
+const { catalog } = await catalogForMarket(market, locale);
+const catalogMap = catalog || {};
 
 const UI: Record<string, { amazon: string; checked: (d: string) => string; indicative: string }> = {
 	fr: { amazon: 'Voir le prix du jour sur Amazon', checked: (d) => `Relevé le ${d}`, indicative: 'Tarif indicatif' },
@@ -53,12 +56,20 @@ const ui = UI[locale] || UI.fr;
 				languages?: string[];
 				priceRange?: string;
 			};
-			const offer = p.asin ? amazonOffer(market, p.asin) : null;
+			const offer =
+				cfg.showPrices && market !== 'us' && p.asin ? amazonOffer(market, p.asin) : null;
 			const amazonHref = p.asin ? productAffiliateHref(p.asin, market) : '';
 			const img = p.image?.startsWith('/') ? p.image : `/images/products/${p.id}.webp`;
 			const meta = [p.ages, (p.languages || []).join(', ')].filter(Boolean).join(' · ');
-			const rawPrice = offer?.label || p.priceRange || '';
-			const price = hasNumericPriceLabel(rawPrice) ? rawPrice : offer?.label || '';
+			/** catalogue via catalogForMarket : pas de priceRange € hors FR ; hasNumericPriceLabel filtre les placeholders. */
+			const fallback =
+				market === 'fr'
+					? p.priceRange || ''
+					: cfg.showPrices && market !== 'us'
+						? p.priceRange || ''
+						: '';
+			const rawPrice = offer?.label || fallback;
+			const price = hasNumericPriceLabel(rawPrice) ? rawPrice : '';
 			const when = offer?.releve
 				? `${ui.indicative}\n${ui.checked(offer.releve.split(/\s+/)[0])}`
 				: '';
