@@ -13,7 +13,6 @@ export const CULTURA_BANNER_PATHS = new Set([
 	'/quel-robot-acheter-enfant-8-ans-guide-achat/',
 	'/quel-robot-acheter-enfant-10-ans-guide-achat/',
 	'/quel-robot-acheter-enfant-12-ans-guide-achat/',
-	'/meilleur-robot-programmable-enfant-2026/',
 	'/robot-moins-de-50-euros/',
 	'/robot-moins-de-100-euros/',
 	'/robot-educatif-pas-cher-compromis/',

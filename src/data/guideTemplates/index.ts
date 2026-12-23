@@ -11,6 +11,7 @@ import { guideKitRobotiqueAdulte } from './kit-robotique-adulte-debutant';
 import { logicielMblockGuides } from './logiciel-mblock/index';
 import { mbot2VsSpheroBoltPlusGuides } from './duels/mbot2-vs-sphero-bolt-plus-comparatif/index';
 import { thymioVsMbotGuides } from './duels/thymio-vs-mbot-comparatif/index';
+import { guideMeilleurRobotProgrammableEnfant2026 } from './meilleur-robot-programmable-enfant-2026';
 
 /**
  * Articles branchés sur le gabarit « guide d'achat » (GuideArticleLayout).
@@ -29,6 +30,7 @@ export const GUIDE_TEMPLATES: Record<string, GuideTemplate> = {
 	'logiciel-mblock-makeblock-mbot-quel-choisir': logicielMblockGuides.fr,
 	'mbot2-vs-sphero-bolt-plus-comparatif': mbot2VsSpheroBoltPlusGuides.fr,
 	'thymio-vs-mbot-comparatif': thymioVsMbotGuides.fr,
+	'meilleur-robot-programmable-enfant-2026': guideMeilleurRobotProgrammableEnfant2026,
 };
 
 export function guideTemplateFor(slug: string | undefined): GuideTemplate | null {
