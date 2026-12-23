@@ -36,7 +36,7 @@
 	box-sizing: border-box;
 }
 
-.rxm-layout .prose--rxm-full {
-	max-width: none !important;
+.rxm-layout.rxm-partner main .page-layout--sans-sommaire > article > :not(.prose) {
 	width: 100%;
+	max-width: none;
 }

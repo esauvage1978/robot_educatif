@@ -21,7 +21,7 @@ export const guideRobotEnfant5Ans: GuideTemplate = {
 	answer: {
 		title: 'La réponse en 30 secondes',
 		html:
-			"Choisissez un robot <strong>programmable sans écran</strong> : l'enfant appuie sur des flèches pour lui donner une suite de déplacements, puis lance le parcours et regarde le résultat. <strong>Botley 2.0</strong> convient bien dès 5 ans grâce à ses défis et à sa détection d'obstacles ; <strong>Code &amp; Go</strong> est une porte d'entrée plus douce et moins chère, dès 4 ans.",
+			'À <strong>5 ans</strong>, visez un robot <strong>sans écran</strong> : <strong>Code &amp; Go</strong> (~<strong>68&nbsp;€</strong>) en petit budget, <strong>Botley 2.0</strong> (~<strong>103&nbsp;€</strong>) pour des parcours plus longs. Prérequis : <strong>10–20 minutes</strong> d’attention et un adulte les premières fois. Prix du relevé <strong>19 décembre 2026</strong>.',
 		ctaLabel: 'Découvrir les modèles',
 		ctaHref: '#modeles',
 	},
