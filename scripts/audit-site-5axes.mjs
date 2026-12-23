@@ -485,7 +485,7 @@ for (const htmlFile of walkHtml(dist)) {
 		const card = m[1];
 		const links = cardGoLinks(card);
 		if (!links.length) continue;
-		if (!/^\/go\/az-/.test(links[0])) failLiens = true;
+		if (!/^\/go\/(az-|aw-)/.test(links[0])) failLiens = true;
 		if (links.length > 3) failLiens = true;
 	}
 
