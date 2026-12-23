@@ -2,6 +2,7 @@
 
 export const FICHE_COPY = {
 	fr: {
+		crumbAria: "Fil d'Ariane",
 		promosTitle: 'Codes promo du partenaire',
 		produitsTitle: 'Produits phares',
 		codeLabel: 'Code',
@@ -18,6 +19,7 @@ export const FICHE_COPY = {
 		goWirkaufens: 'Visiter WIRKAUFENS DE',
 	},
 	en: {
+		crumbAria: 'Breadcrumb',
 		promosTitle: 'Partner promo codes',
 		produitsTitle: 'Featured products',
 		codeLabel: 'Code',
@@ -34,6 +36,7 @@ export const FICHE_COPY = {
 		goWirkaufens: 'Visit WIRKAUFENS DE',
 	},
 	de: {
+		crumbAria: 'Brotkrümelnavigation',
 		promosTitle: 'Aktionscodes des Partners',
 		produitsTitle: 'Empfohlene Produkte',
 		codeLabel: 'Code',
@@ -50,6 +53,7 @@ export const FICHE_COPY = {
 		goWirkaufens: 'WIRKAUFENS DE besuchen',
 	},
 	it: {
+		crumbAria: 'Percorso',
 		promosTitle: 'Codici promo del partner',
 		produitsTitle: 'Prodotti in evidenza',
 		codeLabel: 'Codice',
@@ -65,6 +69,7 @@ export const FICHE_COPY = {
 		goWirkaufens: 'Visita WIRKAUFENS DE',
 	},
 	es: {
+		crumbAria: 'Ruta de navegación',
 		promosTitle: 'Códigos promocionales del socio',
 		produitsTitle: 'Productos destacados',
 		codeLabel: 'Código',
@@ -80,6 +85,7 @@ export const FICHE_COPY = {
 		goWirkaufens: 'Visitar WIRKAUFENS DE',
 	},
 	nl: {
+		crumbAria: 'Kruimelpad',
 		promosTitle: 'Promocodes van de partner',
 		produitsTitle: 'Uitgelichte producten',
 		codeLabel: 'Code',
