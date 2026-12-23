@@ -44,6 +44,12 @@ import WarningBand from '../components/article/WarningBand.astro';
 import ArticleMascotTip from '../components/article/ArticleMascotTip.astro';
 import HeroBands from '../components/article/HeroBands.astro';
 import DomotiqueSubNav from '../components/DomotiqueSubNav.astro';
+import GuideRxmAnswer from '../components/guide-rxm/GuideRxmAnswer.astro';
+import GuideRxmAtoc from '../components/guide-rxm/GuideRxmAtoc.astro';
+import GuideRxmPoints from '../components/guide-rxm/GuideRxmPoints.astro';
+import GuideRxmCatalogProduct from '../components/guide-rxm/GuideRxmCatalogProduct.astro';
+import GuideRxmFaq from '../components/guide-rxm/GuideRxmFaq.astro';
+import RxmSectionTitle from '../components/guide-rxm/RxmSectionTitle.astro';
 
 interface Props {
 	guide: GuideTemplate;
@@ -103,12 +109,12 @@ const {
 } = Astro.props;
 
 const UI = {
-	fr: { home: 'Accueil', crumbAria: "Fil d'Ariane", updated: 'Mis à jour le', minRead: 'min de lecture', cats: 'Catégories de l’article', related: 'Sur le même sujet', engage: 'Partager, noter et poser une question', toc: 'Sommaire', dateLocale: 'fr-FR' },
-	en: { home: 'Home', crumbAria: 'Breadcrumb', updated: 'Updated', minRead: 'min read', cats: 'Article categories', related: 'On the same topic', engage: 'Share, rate and ask a question', toc: 'Contents', dateLocale: 'en-GB' },
-	de: { home: 'Startseite', crumbAria: 'Brotkrümelnavigation', updated: 'Aktualisiert am', minRead: 'Min. Lesezeit', cats: 'Kategorien', related: 'Zum selben Thema', engage: 'Teilen, bewerten und eine Frage stellen', toc: 'Inhalt', dateLocale: 'de-DE' },
-	it: { home: 'Home', crumbAria: 'Percorso', updated: 'Aggiornato il', minRead: 'min di lettura', cats: 'Categorie', related: 'Sullo stesso argomento', engage: 'Condividi, valuta e fai una domanda', toc: 'Indice', dateLocale: 'it-IT' },
-	es: { home: 'Inicio', crumbAria: 'Ruta de navegación', updated: 'Actualizado el', minRead: 'min de lectura', cats: 'Categorías', related: 'Sobre el mismo tema', engage: 'Compartir, valorar y hacer una pregunta', toc: 'Índice', dateLocale: 'es-ES' },
-	nl: { home: 'Home', crumbAria: 'Kruimelpad', updated: 'Bijgewerkt op', minRead: 'min lezen', cats: 'Categorieën', related: 'Over hetzelfde onderwerp', engage: 'Delen, beoordelen en een vraag stellen', toc: 'Inhoud', dateLocale: 'nl-NL' },
+	fr: { home: 'Accueil', crumbAria: "Fil d'Ariane", updated: 'Mis à jour le', minRead: 'min de lecture', cats: 'Catégories de l’article', related: 'Sur le même sujet', engage: 'Partager, noter et poser une question', toc: 'Sommaire', tocTog: "Sommaire de l'article", dateLocale: 'fr-FR' },
+	en: { home: 'Home', crumbAria: 'Breadcrumb', updated: 'Updated', minRead: 'min read', cats: 'Article categories', related: 'On the same topic', engage: 'Share, rate and ask a question', toc: 'Contents', tocTog: 'Article contents', dateLocale: 'en-GB' },
+	de: { home: 'Startseite', crumbAria: 'Brotkrümelnavigation', updated: 'Aktualisiert am', minRead: 'Min. Lesezeit', cats: 'Kategorien', related: 'Zum selben Thema', engage: 'Teilen, bewerten und eine Frage stellen', toc: 'Inhalt', tocTog: 'Inhalt des Artikels', dateLocale: 'de-DE' },
+	it: { home: 'Home', crumbAria: 'Percorso', updated: 'Aggiornato il', minRead: 'min di lettura', cats: 'Categorie', related: 'Sullo stesso argomento', engage: 'Condividi, valuta e fai una domanda', toc: 'Indice', tocTog: "Indice dell'articolo", dateLocale: 'it-IT' },
+	es: { home: 'Inicio', crumbAria: 'Ruta de navegación', updated: 'Actualizado el', minRead: 'min de lectura', cats: 'Categorías', related: 'Sobre el mismo tema', engage: 'Compartir, valorar y hacer una pregunta', toc: 'Índice', tocTog: 'Índice del artículo', dateLocale: 'es-ES' },
+	nl: { home: 'Home', crumbAria: 'Kruimelpad', updated: 'Bijgewerkt op', minRead: 'min lezen', cats: 'Categorieën', related: 'Over hetzelfde onderwerp', engage: 'Delen, beoordelen en een vraag stellen', toc: 'Inhoud', tocTog: 'Inhoud van het artikel', dateLocale: 'nl-NL' },
 }[lang];
 const isFr = lang === 'fr';
 const showCulturaBanners = isFr && isFrCulturaBannerSlug(articleSlug);
@@ -147,6 +153,19 @@ const shownDate = updatedDate ?? pubDate;
 const dateLabel = shownDate.toLocaleDateString(UI.dateLocale, { day: 'numeric', month: 'long', year: 'numeric' });
 const ogImage = guide.illustration.src;
 const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
+/** Gabarit catalogue RXM natif (massxf tf_gt) — hors rubriques prose-only. */
+const rxmCatalog = !rubriqueProseOnly;
+const productTones = ['', 'v', 'y', '', 'v', 'y'] as const;
+const quickPickI18n: Record<string, string> = {
+	fr: 'Notre choix rapide',
+	en: 'Our quick picks',
+	de: 'Unsere schnelle Auswahl',
+	it: 'La nostra scelta rapida',
+	es: 'Nuestra elección rápida',
+	nl: 'Onze snelle keuze',
+};
+const compareIntroFr =
+	'Les prix bougent souvent avant Noël. Ce comparatif reprend les modèles du guide avec le dernier prix relevé sur Amazon.fr et les autres boutiques partenaires où les trouver.';
 ---
 
 <html lang={htmlLang ?? lang}>
@@ -161,6 +180,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 			updatedDate={updatedDate}
 			noIndex={preview}
 		/>
+		{rxmCatalog && <link rel="stylesheet" href={withBase('/rxm/rxm-fx-v1.css')} />}
 		{!preview && (
 			<>
 				<StructuredDataArticle
@@ -192,17 +212,17 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 			'catalog-pilot',
 			'rxm-gt',
 			'guide-tpl-body',
-			articleRefonte && 'article-refonte--on',
+			!rxmCatalog && articleRefonte && 'article-refonte--on',
 		]}
 	>
 		<Header />
 		{domotiqueSubnavCategory && <DomotiqueSubNav currentCategory={domotiqueSubnavCategory} />}
 		<main
-			class:list={['guide-tpl', articleRefonte && 'guide-tpl--refonte', guideExtraClass]}
-			data-guide-template={articleRefonte ? 'refonte-v1' : 'v1'}
+			class:list={['guide-tpl', !rxmCatalog && articleRefonte && 'guide-tpl--refonte', guideExtraClass]}
+			data-guide-template={rxmCatalog ? 'rxm-v1' : articleRefonte ? 'refonte-v1' : 'v1'}
 			data-pagefind-ignore={preview ? 'all' : undefined}
 		>
-			<div class="gt-wrap">
+			<div class:list={['gt-wrap', rxmCatalog && 'rxm-wrap']}>
 				<nav class="gt-breadcrumb" aria-label={UI.crumbAria}>
 					<ol>
 						{guide.breadcrumb.map((c, i) => (
@@ -217,7 +237,165 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 					</ol>
 				</nav>
 
-				{articleRefonte ? (
+				{rxmCatalog ? (
+				<>
+				<div class="ph-head" role="banner">
+					<div class="ttl">
+						<h1>{guide.h1}</h1>
+						{guide.lede && <span class="sub">{guide.lede}</span>}
+						<div class="by">
+							<a href={withBase(lang === 'fr' ? '/about/' : '/en/about/')}>Emmanuel Sauvage</a>
+							<span class="rxm-role">, {guide.authorRole}</span>
+							{' · '}
+							{UI.updated}{' '}
+							<time datetime={shownDate.toISOString()}>{dateLabel}</time>
+							{minutes ? <span> · {minutes} {UI.minRead}</span> : null}
+						</div>
+					</div>
+				</div>
+				{(categories.length > 0 || pinterestMediaUrl || showArticleEngagement) && (
+					<div class="rxm-meta">
+						<div class="gt-meta">
+							{categories.length > 0 && (
+								<ul class="gt-cats" aria-label={UI.cats}>
+									{categories.map((cat) => (
+										<li><a href={withBase(`/categorie/${categoryToSlug(cat)}/`)}>{cat}</a></li>
+									))}
+								</ul>
+							)}
+							{showArticleEngagement && <ArticleEngagement articleSlug={articleSlug} variant="hero" />}
+							{pinterestMediaUrl && (
+								<PinterestShare
+									url={pageUrl}
+									description={`${title} - ${shareDescription ?? description}`}
+									media={pinterestMediaUrl}
+									variant="button"
+									class="pinterest-hero-button"
+								/>
+							)}
+						</div>
+					</div>
+				)}
+				<div class="gt-body">
+					<div class="atoc-box">
+						<div class="atoc-demo">
+							<GuideRxmAtoc title={UI.toc} toggleLabel={UI.tocTog} />
+							<div class="atoc-content">
+								<div class="gt-body__main wide">
+				<GuideRxmAnswer
+					title={guide.answer.title}
+					html={guide.answer.html}
+					illustration={guide.illustration}
+					ctaLabel={guide.answer.ctaLabel}
+					ctaHref={guide.answer.ctaHref}
+					ctaProductHref={guide.answer.ctaProductHref}
+					ctaProductLabel={guide.answer.ctaProductLabel}
+				/>
+				<GuideRxmPoints pointsTitle={guide.pointsTitle} pointsIntro={guide.pointsIntro} points={guide.points} />
+				{guide.products.length > 0 && (
+					<section class="gt-products rxm-products" id="modeles" aria-labelledby="gt-products-title">
+						<RxmSectionTitle id="gt-products-title" title={guide.productsTitle} icon="ti-robot" variant="v" />
+						{guide.productsIntro && <p class="gt-section-intro">{guide.productsIntro}</p>}
+						{guide.products.some((p) => p.asin) && <AffiliateDisclosure variant="compact" locale={lang} />}
+						<div class="rx rx-cq">
+							<div class="cmp rx-cmp5">
+								{guide.products.map((product, k) => (
+									<GuideRxmCatalogProduct
+										product={product}
+										market={market}
+										lang={lang}
+										tone={productTones[k % productTones.length]}
+									/>
+								))}
+							</div>
+						</div>
+					</section>
+				)}
+				{articleRefonte && guide.quickPicks?.length ? (
+					<GuideRxmPoints
+						pointsTitle={guide.pointsTitle}
+						points={guide.points}
+						quickSectionTitle={quickPickI18n[lang] || quickPickI18n.fr}
+						quickPicks={guide.quickPicks}
+						quickOnly
+					/>
+				) : null}
+				{gscIntent && (
+					<section class="gt-compare rxm-compare" aria-labelledby="gt-compare-title">
+						<RxmSectionTitle id="gt-compare-title" title={isFr ? 'Comparer les prix du jour et les boutiques' : 'Compare today’s prices and shops'} icon="ti-cart" variant="y" />
+						<p class="gt-section-intro">{isFr ? compareIntroFr : 'This comparison lists guide models with the latest Amazon price and partner shops.'}</p>
+						<div class="gt-compare__inner">
+							{!gscIntent.skipInjectPick && (
+								<GscIntentCta config={gscIntent} phase="pick" rxm withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />
+							)}
+							{!gscIntent.skipInjectTable && (
+								<GscIntentCta config={gscIntent} phase="table" rxm withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />
+							)}
+						</div>
+					</section>
+				)}
+				<div class:list={['gt-prose prose rx-prose', proseExtraClass, `prose--slug-${articleSlug}`]}>
+					{showCulturaBanners && <CulturaBannerArticle />}
+					<PartenaireNoelEncarts />
+					<slot />
+					{gscIntent && (
+						<GscIntentCta config={gscIntent} phase="conclusion" rxm noelHref={noelHref} withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />
+					)}
+					{chooseRobotAges && <ChooseRobotBox ages={chooseRobotAges} />}
+				</div>
+				{guide.warningBandHtml && (
+					<div class="gt-prose prose rx-prose rxm-card">
+						<p set:html={guide.warningBandHtml} />
+					</div>
+				)}
+				{guide.faq.length > 0 && <GuideRxmFaq title={guide.faqTitle} items={guide.faq} />}
+				<section class="gt-readalso" aria-labelledby="gt-readalso-title">
+					<h2 id="gt-readalso-title" class="gt-h2">{guide.readAlsoTitle}</h2>
+					<ul class="gt-readalso__grid">
+						{guide.readAlso.map((r) => (
+							<li>
+								<a class="gt-readalso__card" href={withBase(r.href)}>
+									{r.image && (
+										<img src={withBase(r.image)} alt="" width="1200" height="630" loading="lazy" decoding="async" />
+									)}
+									<span class="gt-readalso__title">{r.title}</span>
+									<span class="gt-readalso__text">{r.text}</span>
+								</a>
+							</li>
+						))}
+					</ul>
+					<EditorialReadAlso pathname={articlePath} />
+					{relatedLinks.length > 0 && (
+						<div class="gt-related">
+							<h3 class="gt-related__title">{UI.related}</h3>
+							<ul>
+								{relatedLinks.map((l) => (
+									<li><a href={withBase(l.href)}>{l.title}</a></li>
+								))}
+							</ul>
+						</div>
+					)}
+				</section>
+				<section class="gt-engage" aria-label={UI.engage}>
+					<div class="gt-engage__row">
+						<ShareBarVisuel
+							url={withBase(articlePath)}
+							title={shareTitle ?? title}
+							description={shareDescription ?? description}
+							lang={lang}
+						/>
+						<FollowBlock lang={lang} />
+					</div>
+					{isFr ? <GuidePageRating /> : <PageRatingWidget lang={lang} />}
+					<ArticleQuestionForm lang={lang} pageTitle={title} />
+				</section>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				</>
+				) : articleRefonte ? (
 				<HeroBands class="gt-hero gt-hero--refonte" mascot="code">
 					<div class="gt-hero__deco" aria-hidden="true">
 						<span class="gt-hero__spark">✦</span>
@@ -509,6 +687,7 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 				</section>
 					</div>
 				</div>
+				)}
 			</div>
 		</main>
 		<Footer suppressPagePathTracking={preview} />

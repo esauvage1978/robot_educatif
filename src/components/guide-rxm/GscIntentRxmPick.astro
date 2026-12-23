@@ -1,0 +1,83 @@
+---
+/**
+ * Grille RXM « Notre choix » (rx-pick rxm-prod) pour les blocs GSC intent des guides catalogue.
+ */
+import productsData from '../../data/products.json';
+import { amazonOffer } from '../../lib/amazonPriceStore.mjs';
+import { productAffiliateHref } from '../../lib/productGoUrl.mjs';
+import { productCutoutRel } from '../../lib/productCutout.mjs';
+import RxmProductPick from '../RxmProductPick.astro';
+
+interface PickRef {
+	id: string;
+	badge?: string;
+}
+
+interface Props {
+	picks: PickRef[];
+	heading: string;
+	market: string;
+	locale: string;
+}
+
+const { picks, heading, market, locale } = Astro.props;
+const catalogMap = (productsData as Record<string, Record<string, unknown>>) || {};
+
+const UI: Record<string, { amazon: string; checked: (d: string) => string; indicative: string }> = {
+	fr: { amazon: 'Voir le prix du jour sur Amazon', checked: (d) => `Relevé le ${d}`, indicative: 'Tarif indicatif' },
+	en: { amazon: "See today's price on Amazon", checked: (d) => `Checked on ${d}`, indicative: 'Indicative price' },
+	de: { amazon: 'Tagespreis bei Amazon', checked: (d) => `Stand ${d}`, indicative: 'Richtpreis' },
+	it: { amazon: 'Prezzo del giorno su Amazon', checked: (d) => `Rilevato il ${d}`, indicative: 'Prezzo indicativo' },
+	es: { amazon: 'Precio del día en Amazon', checked: (d) => `Consultado el ${d}`, indicative: 'Precio orientativo' },
+	nl: { amazon: 'Prijs van vandaag op Amazon', checked: (d) => `Gecontroleerd op ${d}`, indicative: 'Richtprijs' },
+};
+const ui = UI[locale] || UI.fr;
+---
+
+{heading && <h3 class="rx-h3 rxm-h3">{heading}</h3>}
+<div class="rx rxm-prods">
+	<div class:list={['cmp', 'rx-picks', `rxm-n${picks.length}`]}>
+		{picks.map((item, i) => {
+			const fromCatalog =
+				catalogMap[item.id] || Object.values(catalogMap).find((p) => p && (p as { id?: string }).id === item.id);
+			if (!fromCatalog) return null;
+			const p = fromCatalog as {
+				id: string;
+				name: string;
+				asin?: string;
+				ages?: string;
+				image?: string;
+				description?: string;
+				pros?: string[];
+				languages?: string[];
+				priceRange?: string;
+			};
+			const offer = p.asin ? amazonOffer(market, p.asin) : null;
+			const amazonHref = p.asin ? productAffiliateHref(p.asin, market) : '';
+			const img = p.image?.startsWith('/') ? p.image : `/images/products/${p.id}.webp`;
+			const meta = [p.ages, (p.languages || []).join(', ')].filter(Boolean).join(' · ');
+			const price = offer?.label || p.priceRange || '';
+			const when = offer?.releve
+				? `${ui.indicative}\n${ui.checked(offer.releve.split(/\s+/)[0])}`
+				: '';
+			const brand = item.badge || '';
+			return (
+				<RxmProductPick
+					brand={brand}
+					name={p.name}
+					image={img}
+					imageAlt={p.name}
+					imageHref={amazonHref || img}
+					imageRel={productCutoutRel(img)}
+					meta={meta}
+					checks={(p.pros || []).slice(0, 4)}
+					price={price}
+					when={when}
+					amazonHref={amazonHref}
+					amazonLabel={ui.amazon}
+					variant={i % 2 === 1}
+				/>
+			);
+		})}
+	</div>
+</div>

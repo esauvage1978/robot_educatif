@@ -1,0 +1,36 @@
+---
+import GuideIcon from '../guide-template/GuideIcon.astro';
+import RxmSectionTitle from './RxmSectionTitle.astro';
+
+interface FaqItem {
+	question: string;
+	answerHtml: string;
+}
+
+interface Props {
+	title: string;
+	titleId?: string;
+	items: FaqItem[];
+}
+
+const { title, titleId = 'gt-faq-title', items } = Astro.props;
+---
+
+<section class="gt-faq rxm-faq" id="cat-faq" aria-labelledby={titleId}>
+	<RxmSectionTitle id={titleId} title={title} icon="ti-chat" variant="fq" extraClass="fq" />
+	<div class="gt-faq__list">
+		{items.map((f) => (
+			<details class="gt-fold gt-fold--faq">
+				<summary>
+					<h3 class="gt-fold__label">{f.question}</h3>
+					<span class="gt-fold__chev" aria-hidden="true">
+						<GuideIcon name="chevron" size={20} />
+					</span>
+				</summary>
+				<div class="gt-fold__answer">
+					<p set:html={f.answerHtml} />
+				</div>
+			</details>
+		))}
+	</div>
+</section>
