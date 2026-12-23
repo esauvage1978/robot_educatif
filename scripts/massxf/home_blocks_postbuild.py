@@ -37,7 +37,7 @@ def hearts(s):
         return s, 'absent'
     a, b = sp
     sec = s[a:b]
-    if 'rx-hearts' in sec:
+    if 'rx-hearts' in sec or 'home-rxm-hearts' in sec or 'rxm-prod' in sec:
         return s, 'deja'
     L = A12_L10N[page_lang(s)]
     so = BeautifulSoup(sec, 'html.parser')

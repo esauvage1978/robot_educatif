@@ -1,0 +1,114 @@
+---
+/**
+ * Fiche produit RXM (rx-pick rxm-prod) — même modèle que les guides /meilleur-robot-programmable-enfant-2027/.
+ */
+import { withBase } from '../lib/siteUrl';
+
+export interface RxmPartnerLink {
+	href: string;
+	label: string;
+	/** ex. awin pour data-go="awin" */
+	go?: string;
+	rel?: string;
+}
+
+interface Props {
+	brand: string;
+	name: string;
+	/** Pastille unique dans le titre (pas de doublon ailleurs). */
+	badge?: string;
+	image: string;
+	imageAlt: string;
+	imageHref: string;
+	imageRel?: string;
+	meta?: string;
+	checks?: string[];
+	price?: string;
+	when?: string;
+	amazonHref: string;
+	amazonLabel: string;
+	amazonRel?: string;
+	partners?: RxmPartnerLink[];
+	guideHref?: string;
+	guideLabel?: string;
+	/** Alternance bordure lilas (modèle rxm). */
+	variant?: boolean;
+}
+
+const {
+	brand,
+	name,
+	badge = '',
+	image,
+	imageAlt,
+	imageHref,
+	imageRel = 'sponsored nofollow noopener',
+	meta = '',
+	checks = [],
+	price = '',
+	when = '',
+	amazonHref,
+	amazonLabel,
+	amazonRel = 'sponsored nofollow noopener',
+	partners = [],
+	guideHref = '',
+	guideLabel = '',
+	variant = false,
+} = Astro.props;
+
+const imgSrc = image.startsWith('http') ? image : withBase(image);
+const imgHref = imageHref.startsWith('http') || imageHref.startsWith('/') ? imageHref : withBase(imageHref);
+const amazon = amazonHref.startsWith('/') ? withBase(amazonHref) : amazonHref;
+const guide = guideHref ? (guideHref.startsWith('/') ? withBase(guideHref) : guideHref) : '';
+const extraLinks = [
+	...partners.slice(0, 2),
+	...(guide && guideLabel ? [{ href: guide, label: guideLabel, rel: '', go: '' }] : []),
+].slice(0, 2);
+---
+
+<article class:list={['cmp-c', 'rx-pick', 'rxm-prod', variant && 'v']}>
+	{brand && (
+		<div class="brand">
+			<b>{brand}</b>
+		</div>
+	)}
+	<div>
+		<h3 class="pname">
+			{name}
+			{badge && <span class="rxm-badge">{badge}</span>}
+		</h3>
+	</div>
+	<a class="rx-pick-img" href={imgHref} target="_blank" rel={imageRel}>
+		<img src={imgSrc} alt={imageAlt} width="600" height="600" loading="lazy" decoding="async" data-nozoom />
+	</a>
+	{meta && <p class="when rx-meta">{meta}</p>}
+	{checks.length > 0 && (
+		<ul class="checks">
+			{checks.map((line) => (
+				<li>{line}</li>
+			))}
+		</ul>
+	)}
+	<div class="cmp-foot">
+		{price && (
+			<span class="price">
+				<b>{price}</b>
+			</span>
+		)}
+		{when && <span class="when">{when}</span>}
+		<a class="cta v" href={amazon} target="_blank" rel={amazonRel} data-go="amazon">
+			{amazonLabel}
+		</a>
+		{extraLinks.map((link) => (
+			<a
+				class="cta"
+				href={link.href.startsWith('/') ? withBase(link.href) : link.href}
+				target="_blank"
+				rel={link.rel || 'sponsored nofollow noopener'}
+				{...(link.go ? { 'data-go': link.go } : {})}
+			>
+				{link.label}
+			</a>
+		))}
+	</div>
+</article>

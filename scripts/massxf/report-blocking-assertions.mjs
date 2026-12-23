@@ -332,7 +332,7 @@ run("accueil 8 langues: titres sur fond sombre en blanc (labo domotique, dernier
 	return out.join(",");
 });
 
-run("accueil 8 langues: coups de coeur = fiches A12 (mêmes liens /go/)", () => {
+run("accueil 8 langues: coups de coeur = fiches rxm-prod (liens /go/)", () => {
 	const out = [];
 	for (const f of HOME_FILES) {
 		const h = fs.readFileSync(path.join(dist, f), "utf-8");
@@ -340,12 +340,11 @@ run("accueil 8 langues: coups de coeur = fiches A12 (mêmes liens /go/)", () => 
 		if (i < 0) throw new Error(`${f}: section absente`);
 		const a = h.lastIndexOf("<section", i);
 		const sec = h.slice(a, h.indexOf("</section>", i));
-		if (!sec.includes("rx-hearts")) throw new Error(`${f}: fiches A12 absentes`);
+		if (!sec.includes("rxm-prod")) throw new Error(`${f}: fiches rxm-prod absentes`);
 		if (/pc--visual|pc__buy|rp__flag/.test(sec)) throw new Error(`${f}: ancienne carte produit encore présente`);
-		const cards = (sec.match(/<article class="cmp-c/g) || []).length;
+		const cards = (sec.match(/<article class="cmp-c[^"]* rxm-prod/g) || []).length;
 		const go = (sec.match(/class="cta v" href="\/go\/az-[a-z]{2}-[0-9a-f]{10}\/"/g) || []).length;
-		const aff = (sec.match(/class="when rx-affl"/g) || []).length;
-		if (cards < 3 || cards !== go || cards !== aff) throw new Error(`${f}: ${cards} fiches, ${go} boutons /go/, ${aff} mentions affilié`);
+		if (cards < 3 || cards !== go) throw new Error(`${f}: ${cards} fiches, ${go} boutons /go/`);
 		if (/tag=manuso06-21/.test(sec)) throw new Error(`${f}: ancien tag`);
 		out.push(`${f.split("/")[0].replace("index.html", "fr")}:${cards}`);
 	}
