@@ -4,81 +4,13 @@ description: "Installer Home Assistant OS sur Raspberry Pi 5 : image officielle,
 pubDate: 2026-10-18T00:00:00Z
 updatedDate: 2026-12-19T00:00:00Z
 category: "home-assistant"
+articleTheme: refonte
 products: ["raspberry-pi-5", "sonoff-zbdongle-e"]
 priority: 3
 heroImage: "/images/illustrations/home-assistant-raspberry-pi-5-installation.webp"
-faqSchema:
-  - question: "homeassistant.local ne répond pas ?"
-    answer: "Essayez l’IP du Pi via votre box."
-  - question: "Boot très long ?"
-    answer: "Première installation 10–20 min — normal."
-  - question: "Zigbee ensuite ?"
-    answer: "Clé USB sur port avec alimentation suffisante."
 ---
 
-
-> **Réponse directe (décembre 2026)** — Flashez **Home Assistant OS** pour **Raspberry Pi 5** (SD ou NVMe), terminez l’onboarding, puis ajoutez une clé **Zigbee** (ZHA ou **Zigbee2MQTT**) ou des nœuds **ESPHome**. Matériel : Pi 5, alimentation, stockage. Hub **Home Assistant** natif ; **Homey**/**Jeedom** restent des alternatives. Budget ~100–150 €. **Verdict** : meilleure voie open source locale sur Pi 5.
-
-<section id="cat-answer">
-<div class="rx"><div class="ans rx-ans"><div class="ans-t">
-<h2 id="cat-answer-title">La réponse en 30 secondes</h2>
-<p>Flashez <strong>Home Assistant OS</strong> pour <strong>Raspberry Pi 5</strong> (SD ou NVMe), terminez l’onboarding, puis ajoutez une clé <strong>Zigbee</strong> (ZHA ou <strong>Zigbee2MQTT</strong>) ou des nœuds <strong>ESPHome</strong>. Matériel : Pi 5, alimentation, stockage. Hub <strong>Home Assistant</strong> natif ; <strong>Homey</strong>/<strong>Jeedom</strong> restent des alternatives. Budget ~100–150 €. <strong>Verdict</strong> : meilleure voie open source locale sur Pi 5.</p>
-</div><div class="ans-i"><img src="/images/illustrations/home-assistant-raspberry-pi-5-installation.webp" alt="Raspberry Pi 5 Home Assistant" width="1200" height="900" loading="eager" decoding="async" data-pagefind-meta="image" /></div></div></div>
-</section>
-
-<section class="gt-points" aria-labelledby="gt-points-title">
-<h2 id="gt-points-title" class="gt-h2">Les points clés à retenir</h2>
-<ul>
-<li>SSD USB ou carte <strong>A2</strong> recommandée</li>
-<li>Même réseau LAN pour le téléphone d’appairage</li>
-<li>Sauvegarde avant gros changements</li>
-</ul>
-</section>
-
-import ProductBox from '../../components/ProductBox.astro';
-
 **Home Assistant OS** sur [Raspberry Pi 5](/marque-raspberry-pi/) : flash via **Pi Imager**, SSD NVMe recommandé, onboarding `homeassistant.local:8123`, puis **ZHA** ou **Zigbee2MQTT** et sauvegardes Supervisor. HAT et dongle : [tableau Pi × alimentation](/domotique/tableau-raspberry-hat/).
-
-## Matériel recommandé
-
-## Alternative : mini PC (Geekom FR)
-
-Si vous préférez un **N100 / N150 silencieux** avec SSD NVMe à **Home Assistant OS** ou une VM, les mini PC **Geekom** ([geekompc.com/fr](https://geekompc.com/fr/)) évitent les microSD et offrent plus de marge pour Frigate. Partenariat Awin accepté le 05/11/2026 — sans code vérifié.
-
-<p><a href="https://www.awin1.com/cread.php?awinmid=97677&amp;awinaffid=3126073&amp;ued=https%3A%2F%2Fgeekompc.com%2Ffr%2F" rel="sponsored nofollow noopener" target="_blank" data-awin-link data-awin-mid="97677">Geekom FR →</a> <em>(lien affilié)</em></p>
-
-
-<ProductBox
-  productId="raspberry-pi-5-4gb"
-  name="Raspberry Pi 5 4 Go + Kit"
-  searchQuery="Raspberry Pi 5 4GB kit"
-  image="/images/products/raspberry-pi-5-4gb.webp"
-  priceRange="à vérifier chez le vendeur"
-  pros={[
-    'Performances excellentes',
-    'Kit complet (alim, boîtier)',
-    'Compatible HAT et NVMe',
-    'Communauté immense'
-  ]}
-  badge="Kit complet"
-  position={1}
-/>
-
-<ProductBox
-  productId="sonoff-zbdongle-e"
-  name="SONOFF ZBDongle-E"
-  asin="B0B6P22YJC"
-  image="/images/products/sonoff-zbdongle-e.webp"
-  priceRange="à vérifier chez le vendeur"
-  pros={[
-    'Antenne externe SMA',
-    'Compatible ZHA et Z2M',
-    'Firmware modifiable',
-    'Portée 50m indoor'
-  ]}
-  badge="Dongle Zigbee"
-  position={2}
-/>
 
 ## Liste complète du matériel nécessaire
 
@@ -92,14 +24,14 @@ Si vous préférez un **N100 / N150 silencieux** avec SSD NVMe à **Home Assista
 
 *Recommandation : 4 Go* pour débuter, upgrader vers 8 Go uniquement si besoin confirmé (multi-caméras, IA).
 
-*Liens Amazon : [Raspberry Pi 5 4 Go](https://www.amazon.fr/dp/B0CK3L9WD3?tag=manuso06-21), [Raspberry Pi 5 8 Go](https://www.amazon.fr/dp/B0CK2FCG1K?tag=manuso06-21).*
+*Liens Amazon : [Raspberry Pi 5 4 Go](/go/az-fr-7dc730fd5d/), [Raspberry Pi 5 8 Go](/go/az-fr-4b367caf26/).*
 
 **Alimentation officielle 27W USB-C**
 - **Critique** : les alimentations non-officielles 15W causent freeze aléatoires (Pi 5 consomme 12W sous charge)
 - Connecteur USB-C avec marquage rouge Raspberry Pi
 - Cable 1,5 m (assez long pour placer le Pi loin de la box)
 
-*Lien Amazon : [Alimentation officielle 27W](https://www.amazon.fr/dp/B0CM46P7MC?tag=manuso06-21).*
+*Lien Amazon : [Alimentation officielle 27W](/go/az-fr-04f520170b/).*
 
 **Carte microSD 32–64 Go** (inutile si boot NVMe direct)
 - **SanDisk Extreme 64 Go** (classe U3, A2) — la plus fiable (100 MB/s, 10 000 cycles écriture)
@@ -117,7 +49,7 @@ Si vous préférez un **N100 / N150 silencieux** avec SSD NVMe à **Home Assista
 
 *Recommandation : boîtier officiel* pour débuter (ventilateur contrôlable via GPIO). Argon NEO 5 si silence obligatoire (salon, chambre).
 
-*Lien Amazon : [Boîtier officiel Pi 5](https://www.amazon.fr/dp/B0CT4P893Q?tag=manuso06-21).*
+*Lien Amazon : [Boîtier officiel Pi 5](/go/az-fr-b21b157561/).*
 
 **Câble Ethernet**
 - Cat 5e ou Cat 6, 2–5 m selon distance box ↔ Pi
@@ -143,7 +75,7 @@ Si vous préférez un **N100 / N150 silencieux** avec SSD NVMe à **Home Assista
 
 *Recommandation : 256 Go Crucial P3* (meilleur rapport qualité/prix octobre 2026).
 
-*Liens Amazon : [HAT M.2 NVMe](https://www.amazon.fr/dp/B0CGLPF29H?tag=manuso06-21), SSD NVMe 256 Go.*
+*Liens Amazon : [HAT M.2 NVMe](/go/az-fr-4a24e445d0/), SSD NVMe 256 Go.*
 
 ### Dongle Zigbee (pour appareils Zigbee)
 
@@ -152,7 +84,7 @@ Si vous préférez un **N100 / N150 silencieux** avec SSD NVMe à **Home Assista
 - Compatible ZHA (intégré HA) et Zigbee2MQTT (addon)
 - [Comparatif dongles Zigbee complet](/domotique/meilleur-dongle-zigbee-home-assistant/)
 
-*Lien Amazon : [SONOFF ZBDongle-E](https://www.amazon.fr/dp/B0B6P22YJC?tag=manuso06-21).*
+*Lien Amazon : [SONOFF ZBDongle-E](/go/az-fr-06647672a3/).*
 
 ## Étape 1 : Préparer la carte microSD ou le SSD NVMe
 
@@ -703,7 +635,7 @@ Créer automatisation inverse :
 - **Câble USB-C défectueux**
 
 **Solutions** :
-1. **Remplacer par alimentation officielle 27W** ([lien Amazon](https://www.amazon.fr/dp/B0CM46P7MC?tag=manuso06-21))
+1. **Remplacer par alimentation officielle 27W** ([lien Amazon](/go/az-fr-04f520170b/))
 2. **Vérifier température** : `Paramètres → Système → Informations → Température` (doit être < 70 °C idle)
    - Si > 75 °C : ajouter ventilateur actif ou boîtier passif aluminium
 3. **Migrer vers NVMe** : remplacer SD corrompue par SSD (durée vie 10 ans)
@@ -754,11 +686,6 @@ Créer automatisation inverse :
    ```
 4. **Restaurer depuis sauvegarde** : reflasher SD neuve, restaurer dernier backup
 
-<div class="shelly-encart">
-<p><strong>Premiers modules Wi-Fi après l'installation</strong> — <a href="https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-plug-s-gen3" rel="sponsored nofollow" target="_blank" data-merchant="Shelly" data-product="Shelly Plug S Gen3" data-placement="encart_ha_install">Shelly Plug S Gen3</a>, une prise Wi-Fi avec mesure de consommation, et <a href="https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Fshelly-plus-i4" rel="sponsored nofollow" target="_blank" data-merchant="Shelly" data-product="Shelly Plus i4" data-placement="encart_ha_install">Shelly Plus i4</a>, pour relier des boutons à vos scénarios.</p>
-<p class="shelly-encart-note">Lien affilié : si vous achetez via ce lien, le site peut percevoir une commission, sans surcoût pour vous.</p>
-</div>
-
 ## Pour aller plus loin
 
 - [Comparatif Home Assistant Green vs Raspberry Pi 5](/domotique/home-assistant-green-vs-raspberry-pi-5/) : choisir le bon matériel selon profil
@@ -768,21 +695,12 @@ Créer automatisation inverse :
 - [ESP32 + ESPHome capteur température](/domotique/esp32-esphome-capteur-temperature/) : alternative DIY
 - [Hub domotique](/domotique/) : retour accueil section
 
----
-
-*Affiliation : liens Amazon avec tag manuso06-21, commission ~3 % catégorie Électronique. Prix octobre 2026, indicatifs. Notre sélection basée sur recherche, sans tests physiques.*
-
 ## Tutoriels capteurs sur Raspberry Pi
 
 - [Capteur CO2 SCD41 + Home Assistant](/domotique/raspberry-pi-capteur-co2-scd41-home-assistant/)
-- [Station m?t?o BME280 avec historique](/domotique/raspberry-pi-station-meteo-bme280-historique/)
-- [D?tecteur de pr?sence PIR pour l'?clairage](/domotique/raspberry-pi-detecteur-presence-pir-eclairage/)
+- [Station météo BME280 avec historique](/domotique/raspberry-pi-station-meteo-bme280-historique/)
+- [Détecteur de pr?sence PIR pour l'éclairage](/domotique/raspberry-pi-detecteur-presence-pir-eclairage/)
 - [Capteur d'ouverture de porte avec notification](/domotique/raspberry-pi-capteur-ouverture-porte-notification/)
 
 Pour garder la domotique en marche pendant une coupure de courant : [secours électrique pour Home Assistant](/domotique/secours-electrique-home-assistant-onduleur-station/).
-
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Notre conclusion</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Un Pi 5 dédié à HA reste portable : parfait pour tester avant une box Green.</p></div></article></div></section>
-<section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Questions fréquentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">homeassistant.local ne répond pas ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Essayez l’IP du Pi via votre box.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Boot très long ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Première installation 10–20 min — normal.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">Zigbee ensuite ?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Clé USB sur port avec alimentation suffisante.</p></div></details></div></section>
 
