@@ -37,6 +37,7 @@ import PartenaireNoelEncarts from '../components/PartenaireNoelEncarts.astro';
 import { isFrCulturaBannerSlug } from '../lib/culturaBannerPaths.mjs';
 import { categoryToSlug } from '../lib/categories';
 import { withBase } from '../lib/siteUrl';
+import Breadcrumb from '../components/Breadcrumb.astro';
 import type { GuideTemplate } from '../data/guideTemplates/types';
 import { isArticleRefonte } from '../lib/articleRefonte.mjs';
 import QuickPicks from '../components/article/QuickPicks.astro';
@@ -223,19 +224,7 @@ const compareIntroFr =
 			data-pagefind-ignore={preview ? 'all' : undefined}
 		>
 			<div class:list={['gt-wrap', rxmCatalog && 'rxm-wrap']}>
-				<nav class="gt-breadcrumb" aria-label={UI.crumbAria}>
-					<ol>
-						{guide.breadcrumb.map((c, i) => (
-							<li>
-								{c.href && i < guide.breadcrumb.length - 1 ? (
-									<a href={withBase(c.href)}>{c.label}</a>
-								) : (
-									<span aria-current="page">{c.label}</span>
-								)}
-							</li>
-						))}
-					</ol>
-				</nav>
+				<Breadcrumb items={guide.breadcrumb} ariaLabel={UI.crumbAria} />
 
 				{rxmCatalog ? (
 				<>

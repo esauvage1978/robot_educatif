@@ -19,6 +19,7 @@ import {
 import { FICHE_COPY, FICHE_GO_LINKS } from '../../data/partenaires/ficheEditorial.mjs';
 import { enrichirFiche } from '../../data/partenaires/ficheDonnees.mjs';
 import { withBase } from '../../lib/siteUrl';
+import Breadcrumb from '../Breadcrumb.astro';
 
 const t = textes(lang);
 const c = FICHE_COPY[lang] || FICHE_COPY.en;
@@ -41,12 +42,18 @@ const shopLabel =
 	p.slug === 'outin-germany' ? c.goOutin : p.slug === 'wirkaufens-de' ? c.goWirkaufens : p.amazon ? t.prix : t.voir(p.nom);
 const siteOfficiel = p.officiel || '';
 const fallbackImg = withBase('/images/mascotte/b0t-idee.webp');
+const filAriane = (FICHE_COPY[lang] || FICHE_COPY.en).crumbAria;
+const breadcrumbItems = [
+  { label: t.accueil, href: filAccueil },
+  { label: t.titreIndex, href: index },
+  { label: p.nom },
+];
 ---
 
 <div class="pp pp-fiche rx">
-  <p class="pp-fil"><a href={filAccueil}>{t.accueil}</a> · <a href={index}>{t.titreIndex}</a></p>
+  <Breadcrumb items={breadcrumbItems} ariaLabel={filAriane} />
 
-  <header class:list={['pp-fiche-hero', 'rxm-card', (p.amazon || p.groupe === 'amazon') && 'pp-fiche-hero--amazon']}>
+  <header class:list={['pp-fiche-hero', 'rxm-card', 'pp-fiche-hero--relief', (p.amazon || p.groupe === 'amazon') && 'pp-fiche-hero--amazon']}>
     <div class="pp-fiche-hero__logo">
       <PartnerLogo slug={p.slug} nom={p.nom} groupe={p.groupe} hub />
     </div>
@@ -70,10 +77,10 @@ const fallbackImg = withBase('/images/mascotte/b0t-idee.webp');
     </div>
   </header>
 
-  <section id="pp-promos" class="pp-fiche-section">
-    <PartnerRxmTitle id="pp-promos-title" title={c.promosTitle} tone="v" icon="rxc-ti-tag" />
-    <div class="rxm-card pp-fiche-card">
-      {fiche.promos.length > 0 ? (
+  {fiche.promos.length > 0 && (
+    <section id="pp-promos" class="pp-fiche-section">
+      <PartnerRxmTitle id="pp-promos-title" title={c.promosTitle} tone="v" icon="rxc-ti-tag" />
+      <div class="rxm-card pp-fiche-card">
         <ul class="pp-promos">
           {fiche.promos.map((promo) => (
             <li class="pp-promo">
@@ -93,11 +100,9 @@ const fallbackImg = withBase('/images/mascotte/b0t-idee.webp');
             </li>
           ))}
         </ul>
-      ) : (
-        <p class="pp-muted">{c.promosVides}</p>
-      )}
-    </div>
-  </section>
+      </div>
+    </section>
+  )}
 
   <section id="pp-produits" class="pp-fiche-section">
     <PartnerRxmTitle id="pp-produits-title" title={c.produitsTitle} tone="y" icon="rxc-ti-robot" />

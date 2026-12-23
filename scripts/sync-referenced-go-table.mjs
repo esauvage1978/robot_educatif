@@ -14,7 +14,9 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.resolve(process.argv[2] || 'dist');
 const TABLE_FILE = path.join(ROOT, 'scripts', 'go-table.json');
 const LIVE_PHP = path.join(ROOT, 'scripts', 'live-sync', 'reference', 'go-table.php.live');
+const GO_LINKS_REPORT = path.join(ROOT, 'go-links-report.json');
 const TAG_FR = 'manuso06-21';
+const TAG_CA = 'roboteducat03-20';
 const GO_ID_RE = /\/go\/([a-z0-9-]{4,40})\//gi;
 
 function walkHtml(dir, out = []) {
@@ -48,8 +50,21 @@ function amazonProductUrl(asin, searchQuery) {
 	return `https://www.amazon.fr/gp/browse.html?node=340861031&tag=${TAG_FR}`;
 }
 
+function idForPrefix(prefix, url) {
+	return `${prefix}-` + crypto.createHash('sha1').update(url).digest('hex').slice(0, 10);
+}
+
 function idFor(url) {
-	return 'az-fr-' + crypto.createHash('sha1').update(url).digest('hex').slice(0, 10);
+	return idForPrefix('az-fr', url);
+}
+
+function amazonCaProductUrl(asin, searchQuery) {
+	if (asin) return `https://www.amazon.ca/dp/${asin}?tag=${TAG_CA}`;
+	if (searchQuery) {
+		const params = new URLSearchParams({ k: searchQuery, tag: TAG_CA });
+		return `https://www.amazon.ca/s?${params.toString()}`;
+	}
+	return `https://www.amazon.ca/gp/browse.html?node=340861031&tag=${TAG_CA}`;
 }
 
 /** @type {Map<string, object>} */
@@ -64,6 +79,19 @@ for (const it of KIT_ITEMS) {
 		tag: TAG_FR,
 	};
 	classKitById.set(id, row);
+}
+
+/** @type {Map<string, object>} */
+const classKitCaById = new Map();
+for (const it of KIT_ITEMS) {
+	const url = it.asin ? amazonCaProductUrl(it.asin, null) : amazonCaProductUrl(null, it.search || it.label);
+	const kid = idForPrefix('az-ca', url);
+	classKitCaById.set(kid, {
+		url,
+		merchant: 'amazon',
+		country: 'CA',
+		tag: TAG_CA,
+	});
 }
 
 function parseLivePhp(php) {
@@ -117,6 +145,12 @@ const data = JSON.parse(fs.readFileSync(TABLE_FILE, 'utf8'));
 const links = data.links || data;
 const needed = referencedIds();
 const live = fs.existsSync(LIVE_PHP) ? parseLivePhp(fs.readFileSync(LIVE_PHP, 'utf8')) : new Map();
+/** Entrées encore citées dans dist/ après apply-go-table-search-dp (dernier passage go-links). */
+const fromReport = (() => {
+	if (!fs.existsSync(GO_LINKS_REPORT)) return {};
+	const raw = JSON.parse(fs.readFileSync(GO_LINKS_REPORT, 'utf8'));
+	return raw.links || raw;
+})();
 
 let added = 0;
 const addedIds = [];
@@ -124,6 +158,8 @@ const addedIds = [];
 for (const id of needed) {
 	if (links[id]?.url) continue;
 	let row = classKitById.get(id);
+	if (!row) row = classKitCaById.get(id);
+	if (!row && fromReport[id]?.url) row = { ...fromReport[id] };
 	if (!row && live.has(id)) row = { ...live.get(id) };
 	if (!row) continue;
 	links[id] = row;

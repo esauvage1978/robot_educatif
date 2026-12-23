@@ -19,6 +19,7 @@ function lireJson(abs) {
 const goLinks = lireJson(path.join(root, 'scripts/go-table.json'))?.links || {};
 const prixJour = lireJson(path.join(root, 'public/prix-du-jour.json'))?.produits || [];
 const produitsPharesJson = lireJson(path.join(root, 'public/produits-phares.json'));
+const productsCatalog = lireJson(path.join(root, 'src/data/products.json')) || {};
 
 const urlToGo = new Map();
 const goParMidAccueil = new Map();
@@ -56,10 +57,16 @@ for (const row of Object.values(goLinks)) {
 	}
 }
 
+const goIdsParMid = new Map();
 for (const [id, row] of Object.entries(goLinks)) {
 	const url = row?.url;
 	if (!url) continue;
 	urlToGo.set(url, `/go/${id}/`);
+	const midKey = String(row.mid || '');
+	if (midKey) {
+		if (!goIdsParMid.has(midKey)) goIdsParMid.set(midKey, []);
+		goIdsParMid.get(midKey).push(id);
+	}
 	const mid = String(row.mid || '');
 	if (!mid || !awinAffidValide(url, row.affid)) continue;
 	try {
@@ -82,6 +89,11 @@ export function midPartenaire(partner) {
 	const src = `${partner.liens || ''} ${partner.bouton || ''}`;
 	const m = src.match(/awinmid=(\d+)/i) || src.match(/(?:^|[^\d])mid=(\d+)/i);
 	return m ? m[1] : '';
+}
+
+export function goIdsPartenaire(mid) {
+	if (!mid) return [];
+	return goIdsParMid.get(String(mid)) || [];
 }
 
 export function goDepuisHref(href) {
@@ -120,26 +132,76 @@ function scoreProduitPhare(nom) {
 	return 1;
 }
 
-function titreDepuisLienAwin(url) {
+function hotesPartenaire(partner, mid) {
+	const hosts = new Set();
+	for (const href of [partner.officiel, partner.bouton, partner.liens]) {
+		if (!href) continue;
+		try {
+			hosts.add(new URL(href).hostname.toLowerCase().replace(/^www\./, ''));
+		} catch {
+			/* ignore */
+		}
+	}
+	for (const row of Object.values(goLinks)) {
+		if (String(row?.mid || '') !== mid) continue;
+		const d = String(row.dest || '').toLowerCase().replace(/^www\./, '');
+		if (d) hosts.add(d);
+	}
+	return hosts;
+}
+
+function destDepuisAwin(url) {
 	try {
 		const u = new URL(url);
 		const ued = u.searchParams.get('ued') || u.searchParams.get('p') || '';
-		if (!ued) return '';
-		return productTitleFromPartnerDestUrl(ued);
+		if (!ued) return null;
+		return new URL(ued);
 	} catch {
-		return '';
+		return null;
 	}
 }
 
-function lienAwinEstFicheProduit(url) {
-	try {
-		const u = new URL(url);
-		const ued = u.searchParams.get('ued') || u.searchParams.get('p') || '';
-		if (!ued) return false;
-		return !isNonProductPartnerPath(new URL(ued).pathname);
-	} catch {
-		return false;
-	}
+function estPageRecherche(dest) {
+	const path = dest.pathname.toLowerCase();
+	if (path.includes('/search')) return true;
+	if (dest.searchParams.has('search_query')) return true;
+	if (/\/s$/i.test(path) && dest.searchParams.has('k')) return true;
+	return false;
+}
+
+function estPageAccueil(dest) {
+	const path = dest.pathname.replace(/\/$/, '');
+	return !path || path === '';
+}
+
+function domaineAccepte(dest, hotes) {
+	if (!hotes.size) return true;
+	const host = dest.hostname.toLowerCase().replace(/^www\./, '');
+	return hotes.has(host);
+}
+
+function titreDepuisCheminProduit(pathname) {
+	let segment = pathname.replace(/\/$/, '').split('/').pop() || '';
+	segment = segment.replace(/\.html?$/i, '');
+	if (segment.startsWith('p-')) segment = segment.slice(2);
+	segment = segment.replace(/-\d{5,}$/, '');
+	if (!segment) return '';
+	return segment
+		.split('-')
+		.filter(Boolean)
+		.map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+		.join(' ');
+}
+
+function pouserCandidat(candidats, vus, { titre, go, image = '', score }) {
+	const nom = normaliseProduitNom(titre);
+	const key = nom.toLowerCase();
+	if (!nom || vus.has(key)) return;
+	const scored = score ?? scoreProduitPhare(nom);
+	if (scored === 0) return;
+	if (!go) return;
+	vus.add(key);
+	candidats.push({ titre: nom, go, image, score: scored });
 }
 
 function listePlateProduitsPhares(bloc) {
@@ -197,62 +259,90 @@ function candidatsDepuisLignesPhares(lignes, vus) {
 			go,
 			image: row.image || row.img || '',
 			score,
-			ordre: candidats.length,
 		});
 	}
 	return candidats;
 }
 
-function candidatsDepuisPrixEtGo(mid, limite, vus) {
+function candidatsDepuisFallback(partner, mid, limite) {
+	const hotes = hotesPartenaire(partner, mid);
+	const vus = new Set();
 	const candidats = [];
 	for (const row of prixJour) {
 		if (String(row.mid) !== mid) continue;
-		const titre = normaliseProduitNom(row.nom);
-		const key = titre.toLowerCase();
-		if (!titre || vus.has(key)) continue;
-		const score = scoreProduitPhare(titre);
-		if (score === 0) continue;
-		const go = goDepuisHref(row.href);
-		if (!go) continue;
-		vus.add(key);
-		candidats.push({
-			titre,
-			go,
+		pouserCandidat(candidats, vus, {
+			titre: row.nom,
+			go: goDepuisHref(row.href),
 			image: row.image || '',
-			score,
 		});
 	}
 	if (candidats.length < limite) {
-		for (const [id, row] of Object.entries(goLinks)) {
-			if (String(row?.mid || '') !== mid) continue;
-			if (!awinAffidValide(row.url, row.affid)) continue;
-			if (!lienAwinEstFicheProduit(row.url)) continue;
-			const titre = normaliseProduitNom(titreDepuisLienAwin(row.url));
-			const key = titre.toLowerCase();
-			if (!titre || vus.has(key)) continue;
-			const score = scoreProduitPhare(titre);
-			if (score === 0) continue;
-			const go = `/go/${id}/`;
-			vus.add(key);
-			candidats.push({ titre, go, image: '', score });
-			if (candidats.length >= limite * 2) break;
-		}
+		produitsDepuisGoTable(mid, hotes, candidats, vus);
+	}
+	if (candidats.length < limite) {
+		produitsDepuisCatalogue(mid, candidats, vus);
 	}
 	candidats.sort((a, b) => b.score - a.score || a.titre.localeCompare(b.titre, 'fr'));
 	return candidats;
 }
 
+function produitsDepuisGoTable(mid, hotes, candidats, vus) {
+	for (const [id, row] of Object.entries(goLinks)) {
+		if (String(row?.mid || '') !== mid) continue;
+		const url = row?.url;
+		if (!url || !awinAffidValide(url, row.affid)) continue;
+		const dest = destDepuisAwin(url);
+		if (!dest || !domaineAccepte(dest, hotes)) continue;
+		if (estPageAccueil(dest) || estPageRecherche(dest)) continue;
+		if (isNonProductPartnerPath(dest.pathname)) continue;
+		const titre =
+			productTitleFromPartnerDestUrl(dest.href) || titreDepuisCheminProduit(dest.pathname);
+		if (!titre) continue;
+		pouserCandidat(candidats, vus, {
+			titre,
+			go: `/go/${id}/`,
+			score: scoreProduitPhare(titre),
+		});
+	}
+}
+
+function midDepuisGoHref(href) {
+	const m = String(href || '').match(/\/go\/([^/]+)\//);
+	if (!m) return '';
+	return String(goLinks[m[1]]?.mid || '');
+}
+
+function produitsDepuisCatalogue(mid, candidats, vus) {
+	for (const row of Object.values(productsCatalog)) {
+		if (!row || typeof row !== 'object') continue;
+		const nom = row.name || row.nom;
+		if (!nom) continue;
+		let go = '';
+		for (const val of Object.values(row)) {
+			if (typeof val !== 'string' || !val.includes('/go/')) continue;
+			if (midDepuisGoHref(val) !== mid) continue;
+			go = val.startsWith('/go/') ? val : goDepuisHref(val) || '';
+			if (go) break;
+		}
+		if (!go) continue;
+		const image = row.image || row.imageAmazon || '';
+		pouserCandidat(candidats, vus, {
+			titre: nom,
+			go,
+			image,
+			score: scoreProduitPhare(nom) + 1,
+		});
+	}
+}
+
 export function produitsPhares(partner, limite = 6) {
 	const mid = midPartenaire(partner);
 	if (!mid) return [];
-	const vus = new Set();
 	const feed = lignesProduitsPharesFeed(partner, mid);
-	let candidats;
-	if (feed.length > 0) {
-		candidats = candidatsDepuisLignesPhares(feed, vus);
-	} else {
-		candidats = candidatsDepuisPrixEtGo(mid, limite, vus);
-	}
+	const candidats =
+		feed.length > 0
+			? candidatsDepuisLignesPhares(feed, new Set())
+			: candidatsDepuisFallback(partner, mid, limite);
 	return candidats.slice(0, limite).map(({ titre, go, image }) => ({ titre, go, image }));
 }
 
@@ -268,6 +358,18 @@ function promoActive(p) {
 }
 
 export function codesPromoPartenaire(partner, lang) {
+	const registreCode = String(partner.codePromo || '').trim();
+	if (registreCode) {
+		const shop = partner.bouton || '';
+		return [
+			{
+				code: registreCode,
+				titre: partner.nom,
+				url: shop,
+				go: shop,
+			},
+		];
+	}
 	const mid = midPartenaire(partner);
 	if (!mid) return [];
 	const ui = langPromo(lang);

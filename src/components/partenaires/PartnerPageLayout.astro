@@ -67,11 +67,11 @@ const dateLabel =
 		<Header />
 		<main>
 			<PageColumns sommaire={false} readAlso={false} prose={false}>
-				<p class="pp-meta">
+				<slot />
+				<p class="pp-meta pp-meta--foot">
 					{dateLabel}{' '}
 					<FormattedDate date={updatedDate} locale={dateLocale} /> · {ARTICLE_AUTHOR}
 				</p>
-				<slot />
 			</PageColumns>
 		</main>
 		<Footer />
@@ -80,9 +80,15 @@ const dateLabel =
 
 <style is:global>
 	.rxm-partner .pp-meta {
-		font-size: 0.9rem;
-		color: rgb(var(--gray-dark));
-		margin: 0 0 1rem;
 		max-width: none;
+	}
+	.rxm-partner .pp-meta--foot {
+		margin: 2.25rem 0 0.5rem;
+		padding-top: 1.25rem;
+		border-top: 1px solid rgba(15, 23, 42, 0.06);
+		font-size: 0.82rem;
+		line-height: 1.45;
+		color: #64748b;
+		font-weight: 500;
 	}
 </style>

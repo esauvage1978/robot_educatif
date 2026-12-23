@@ -257,15 +257,32 @@
 }
 
 /* ---------- Fiche partenaire (RXM) ---------- */
-.pp-fiche { max-width: 760px; }
-.pp-fiche .pp-fil { margin-bottom: 1.25rem; }
+.pp-fiche {
+  width: 100%;
+  max-width: none;
+}
+.pp-fiche .rxm-card {
+  background: #fff;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 22px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+  box-sizing: border-box;
+}
 .pp-fiche-hero {
   display: grid;
   grid-template-columns: auto 1fr;
-  gap: 1.25rem 1.5rem;
+  gap: 1.35rem 1.75rem;
   align-items: start;
   margin: 0 0 2rem;
-  padding: 1.35rem 1.4rem;
+  padding: 1.65rem 1.75rem;
+  border-radius: 22px;
+}
+.pp-fiche-hero--relief {
+  background: #fff;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow:
+    0 8px 24px rgba(16, 28, 50, 0.09),
+    0 2px 6px rgba(16, 28, 50, 0.05);
 }
 .pp-fiche-hero--amazon { border-color: #fcd34d; }
 .pp-fiche-hero--amazon h1,
@@ -315,8 +332,15 @@
 }
 .pp-lien-site__url { font-size: 0.82rem; color: #64748b; text-decoration: none; }
 .pp-muted { color: #64748b; margin: 0; font-size: 0.95rem; line-height: 1.5; }
-.pp-fiche-section { margin: 0 0 2.25rem; }
-.pp-fiche-card { padding: 1rem 1.15rem; margin-top: 0; }
+.pp-fiche-section { margin: 0 0 2.5rem; }
+.pp-fiche-card {
+  padding: 1.35rem 1.5rem;
+  margin-top: 0;
+  border-radius: 20px;
+}
+.pp-fiche .rxm-h {
+  margin-bottom: 0.85rem;
+}
 .pp-fiche .pp-promos,
 .pp-fiche .pp-produits { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.85rem; }
 .pp-fiche .pp-promo {
@@ -326,8 +350,20 @@
 .pp-fiche .pp-promo:last-child { border-bottom: 0; padding-bottom: 0; }
 .pp-fiche .pp-promo__titre,
 .pp-fiche .pp-promo__code { margin: 0 0 0.45rem; color: #0f172a; }
-.pp-fiche .pp-liste { color: #334155; }
-.pp-fiche .pp-liste a { color: #0f766e; font-weight: 650; }
+.pp-fiche .pp-liste {
+  color: #334155;
+  display: grid;
+  gap: 0.5rem;
+  padding-left: 1.15rem;
+  margin: 0;
+}
+.pp-fiche .pp-liste li { margin: 0; line-height: 1.45; }
+.pp-fiche .pp-liste a {
+  color: #0f766e;
+  font-weight: 650;
+  text-decoration: none;
+}
+.pp-fiche .pp-liste a:hover { text-decoration: underline; }
 .pp-fiche-section--articles .pp-fiche-articles-grid.guide-tpl {
   background: none;
   color: inherit;
