@@ -327,6 +327,54 @@
 .pp-lien-site__url { font-size: 0.82rem; color: #64748b; text-decoration: none; }
 .pp-muted { color: #64748b; margin: 0; font-size: 0.95rem; line-height: 1.5; }
 .pp-fiche-section { margin: 0 0 2.5rem; }
+
+/* Grille produits phares — même logique que l’accueil / guides RXM */
+.pp-fiche-prods.rxm-prods {
+  margin: 0.35rem 0 0;
+}
+.pp-fiche-prods .cmp.rx-picks {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+.pp-fiche-prods .cmp.rx-picks > .cmp-c {
+  min-width: 0;
+  height: 100%;
+}
+.pp-fiche-prods .rxm-prod .rx-pick-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0.35rem 0 0.5rem;
+}
+.pp-fiche-prods .rxm-prod .rx-pick-img img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 176px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+.pp-fiche-prods .rxm-prod .pname {
+  font-size: 1.15rem;
+  line-height: 1.2;
+}
+.pp-fiche-prods .rxm-prod .cmp-foot .price b {
+  font-size: 1.05rem;
+  color: #0f172a;
+}
+@media (max-width: 900px) {
+  .pp-fiche-prods .cmp.rx-picks {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 560px) {
+  .pp-fiche-prods .cmp.rx-picks {
+    grid-template-columns: 1fr;
+  }
+}
+
 .pp-fiche-card {
   padding: 1.35rem 1.5rem;
   margin-top: 0;
