@@ -1,4 +1,4 @@
-import productsData from '../data/products.json';
+import productsData from '../data/products.json' with { type: 'json' };
 import { QUIZ_QUESTIONS, QUIZ_RESULTS } from '../data/robotAgeQuiz.mjs';
 import { QUIZ_QUESTIONS_EN, QUIZ_RESULTS_EN } from '../data/robotAgeQuiz.en.mjs';
 import { goLinksForQuizResult } from './robotAgeQuizCore.mjs';

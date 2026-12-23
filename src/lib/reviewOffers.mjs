@@ -1,9 +1,9 @@
-import frFeed from '../data/amazon-latest.json';
-import deFeed from '../data/amazon-latest-de.json';
-import itFeed from '../data/amazon-latest-it.json';
-import esFeed from '../data/amazon-latest-es.json';
-import ukFeed from '../data/amazon-latest-uk.json';
-import caFeed from '../data/amazon-latest-ca.json';
+import frFeed from '../data/amazon-latest.json' with { type: 'json' };
+import deFeed from '../data/amazon-latest-de.json' with { type: 'json' };
+import itFeed from '../data/amazon-latest-it.json' with { type: 'json' };
+import esFeed from '../data/amazon-latest-es.json' with { type: 'json' };
+import ukFeed from '../data/amazon-latest-uk.json' with { type: 'json' };
+import caFeed from '../data/amazon-latest-ca.json' with { type: 'json' };
 import { MARKET_CONFIG, fmtMarketPrice, marketFromPathname } from './amazonMarket.mjs';
 
 const FEEDS = { fr: frFeed, de: deFeed, it: itFeed, es: esFeed, uk: ukFeed, ca: caFeed };

@@ -1,4 +1,4 @@
-import goCatalog from '../data/robot-finder-go.json';
+import goCatalog from '../data/robot-finder-go.json' with { type: 'json' };
 
 /** Quiz result id → clé dans robot-finder-go.json */
 export const QUIZ_GO_CATALOG_ID = {
