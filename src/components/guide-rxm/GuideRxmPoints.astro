@@ -74,7 +74,7 @@ const {
 							<GuideIcon name={p.icon} size={26} />
 						</span>
 						<h3 class="gt-point__title">{p.title}</h3>
-						<p class="gt-point__text">{p.text}</p>
+						<p class="gt-point__text" set:html={p.text} />
 					</div>
 				))}
 			</div>
@@ -90,7 +90,7 @@ const {
 								<GuideIcon name="chevron" size={20} />
 							</span>
 						</summary>
-						<p>{p.text}</p>
+						<p set:html={p.text} />
 					</details>
 				))}
 			</div>

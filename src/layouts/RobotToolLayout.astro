@@ -4,7 +4,6 @@ import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
-import Sidebar from '../components/Sidebar.astro';
 import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
 import ToolResolutionBanner from '../components/ToolResolutionBanner.astro';
 import { ARTICLE_AUTHOR } from '../consts';
@@ -108,7 +107,7 @@ const breadcrumbJsonLd = [
 	<body class="rxm catalog-pilot rxm-layout">
 		<Header />
 		<main>
-			<div class="page-layout page-layout--with-sidebar">
+			<div class="page-layout page-layout--sans-sommaire">
 			<article>
 				<header class="article-header">
 					<span class="category-badge">{hubLabel}</span>
@@ -152,7 +151,6 @@ const breadcrumbJsonLd = [
 <ArticleQuestionForm lang="fr" pageTitle={title} />
 				</div>
 			</article>
-			<Sidebar variant="guide" />
 			</div>
 		</main>
 		<Footer />
