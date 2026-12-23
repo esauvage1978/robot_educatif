@@ -15831,6 +15831,12 @@
    "merchant": "amazon",
    "country": "US",
    "tag": "roboteduus-20"
+  },
+  "az-fr-eefcd38f93": {
+   "url": "https://www.amazon.fr/dp/B0CNSYWHLR?tag=robotedu-21",
+   "merchant": "amazon",
+   "country": "FR",
+   "tag": "robotedu-21"
   }
  }
 }

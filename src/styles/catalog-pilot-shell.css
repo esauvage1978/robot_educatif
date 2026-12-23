@@ -1,4 +1,8 @@
-/* Largeur RXM unifiée (ex. règles .catalog-pilot du bundle massxf) — chargé avec global.css */
+/**
+ * Largeur et gouttières RXM — source unique pour tout le site catalog-pilot
+ * (guides .gt-wrap, hubs .page-layout, fiches partenaires, etc.).
+ * Les tokens sont lus par public/rxm/rxm-v1.css (.rxm-layout) via les mêmes noms.
+ */
 .catalog-pilot {
 	--container: 1280px;
 	--pad: clamp(16px, 4vw, 40px);
@@ -11,32 +15,43 @@
 	}
 }
 
-.catalog-pilot .gt-wrap {
+/* Conteneur horizontal commun (même bord gauche/droit que les guides d'achat). */
+.catalog-pilot :is(.gt-wrap, main > .page-layout) {
 	max-width: var(--container) !important;
 	width: 100% !important;
-	padding: 0 var(--pad) !important;
-	margin: 0 auto !important;
+	margin-inline: auto !important;
+	padding-inline: var(--pad) !important;
 	box-sizing: border-box;
 }
 
-.catalog-pilot .page-layout--sans-sommaire,
-.catalog-pilot .page-layout--with-sidebar {
-	max-width: var(--container);
-	width: 100%;
-	margin-inline: auto;
-	padding-inline: var(--pad);
-	box-sizing: border-box;
+.catalog-pilot main.guide-tpl {
+	max-width: none !important;
+	width: 100% !important;
+	margin-inline: auto !important;
+	padding-inline: 0 !important;
 }
 
-.rxm-layout .page-layout--sans-sommaire {
-	max-width: var(--container, 1280px);
-	width: 100%;
-	margin-inline: auto;
-	padding-inline: var(--pad, clamp(16px, 4vw, 40px));
-	box-sizing: border-box;
+.catalog-pilot .guide-tpl {
+	padding-top: 16px;
 }
 
-.rxm-layout.rxm-partner main .page-layout--sans-sommaire > article > :not(.prose) {
+.catalog-pilot main > .page-layout {
+	padding-top: 16px;
+	padding-bottom: 0;
+}
+
+/* Annule global.css (min(1200px, 2em)) et le padding vertical du main legacy. */
+.catalog-pilot .page-layout {
+	width: 100% !important;
+	max-width: var(--container) !important;
+}
+
+.catalog-pilot main:has(> .page-layout) {
+	padding: 0 0 2.5rem !important;
+}
+
+.rxm-layout.rxm-partner main .gt-wrap > .pp,
+.rxm-layout.rxm-partner main .gt-wrap .pp-meta {
 	width: 100%;
 	max-width: none;
 }

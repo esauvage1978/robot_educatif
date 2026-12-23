@@ -107,19 +107,23 @@ const breadcrumbItems = [
   <section id="pp-produits" class="pp-fiche-section">
     <PartnerRxmTitle id="pp-produits-title" title={c.produitsTitle} tone="y" icon="rxc-ti-robot" />
     {fiche.produits.length > 0 ? (
-      <div class="rx rxm-prods">
-        {fiche.produits.map((prod, i) => (
-          <RxmProductPick
-            brand={p.nom}
-            name={prod.titre}
-            image={prod.image || fallbackImg}
-            imageAlt={prod.titre}
-            imageHref={withBase(prod.go)}
-            amazonHref={withBase(prod.go)}
-            amazonLabel={c.voirProduit}
-            variant={i % 2 === 1}
-          />
-        ))}
+      <div class="rx rxm-prods pp-fiche-prods">
+        <div class:list={['cmp', 'rx-picks', `rxm-n${fiche.produits.length}`]}>
+          {fiche.produits.map((prod, i) => (
+            <RxmProductPick
+              brand={p.nom}
+              name={prod.titre}
+              image={prod.image || fallbackImg}
+              imageAlt={prod.titre}
+              imageHref={withBase(prod.go)}
+              amazonHref={withBase(prod.go)}
+              amazonLabel={c.voirProduit}
+              price={prod.prix || prod.price || ''}
+              when={prod.when || ''}
+              variant={i % 2 === 1}
+            />
+          ))}
+        </div>
       </div>
     ) : (
       <div class="rxm-card pp-fiche-card">
