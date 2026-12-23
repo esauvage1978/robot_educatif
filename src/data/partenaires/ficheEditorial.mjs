@@ -12,6 +12,8 @@ export const FICHE_COPY = {
 		produitsVides:
 			'Nous n’avons pas encore de sélection produit affiliée pour ce partenaire. Utilisez le lien boutique ou le site officiel.',
 		produitsVidesAvecShop: 'Parcourez la boutique via le bouton affilié pour voir le catalogue à jour.',
+		produitsVidesOffreNumerique:
+			'Aucune liste de produits physiques pour ce partenaire : utilisez le lien affilié en haut de page pour accéder au jeu, au logiciel ou au service.',
 		voirOffre: 'Voir l’offre',
 		voirProduit: 'Voir le produit',
 		boutiqueIndisponible: 'Lien boutique affilié en cours de vérification — site officiel ci-dessous si disponible.',
@@ -29,6 +31,8 @@ export const FICHE_COPY = {
 		produitsVides:
 			'We do not yet list affiliate product picks for this partner. Use the shop or official site links.',
 		produitsVidesAvecShop: 'Browse the catalog via the affiliate shop button for up-to-date listings.',
+		produitsVidesOffreNumerique:
+			'No physical product list for this partner — use the affiliate link at the top to reach the game, software or service.',
 		voirOffre: 'View offer',
 		voirProduit: 'View product',
 		boutiqueIndisponible: 'Affiliate shop link is being verified — official site below when available.',
@@ -46,6 +50,8 @@ export const FICHE_COPY = {
 		produitsVides:
 			'Noch keine Affiliate-Produktauswahl. Nutzen Sie Shop- oder offiziellen Website-Link.',
 		produitsVidesAvecShop: 'Katalog über den Affiliate-Shop-Button für aktuelle Angebote.',
+		produitsVidesOffreNumerique:
+			'Keine physische Produktliste — nutzen Sie den Affiliate-Link oben für Spiel, Software oder Dienst.',
 		voirOffre: 'Angebot ansehen',
 		voirProduit: 'Produkt ansehen',
 		boutiqueIndisponible: 'Affiliate-Shop-Link wird geprüft — offizielle Website unten, falls vorhanden.',
@@ -62,6 +68,8 @@ export const FICHE_COPY = {
 			'Nessun codice promo verificato per questo partner. Controlla il negozio sopra o la pagina offerte del sito.',
 		produitsVides: 'Nessuna selezione prodotti affiliata per ora. Usa i link negozio o sito ufficiale.',
 		produitsVidesAvecShop: 'Sfoglia il catalogo dal pulsante negozio affiliato.',
+		produitsVidesOffreNumerique:
+			'Nessun elenco di prodotti fisici: usa il link affiliato in alto per il gioco, il software o il servizio.',
 		voirOffre: 'Vedi offerta',
 		voirProduit: 'Vedi prodotto',
 		boutiqueIndisponible: 'Link affiliato in verifica — sito ufficiale sotto se disponibile.',
@@ -78,6 +86,8 @@ export const FICHE_COPY = {
 			'No hay código verificado para este socio. Consulte la tienda arriba o la página de ofertas del sitio.',
 		produitsVides: 'Aún no hay productos afiliados seleccionados. Use los enlaces de tienda o web oficial.',
 		produitsVidesAvecShop: 'Explore el catálogo con el botón de tienda afiliada.',
+		produitsVidesOffreNumerique:
+			'Sin lista de productos físicos: use el enlace afiliado arriba para el juego, software o servicio.',
 		voirOffre: 'Ver oferta',
 		voirProduit: 'Ver producto',
 		boutiqueIndisponible: 'Enlace afiliado en revisión — web oficial abajo si está disponible.',
@@ -94,6 +104,8 @@ export const FICHE_COPY = {
 			'Geen geverifieerde promocode voor deze partner. Bekijk de shop-knop of onze aanbiedingenpagina.',
 		produitsVides: 'Nog geen affiliate-productselectie. Gebruik de shop- of officiële site-link.',
 		produitsVidesAvecShop: 'Bekijk de catalogus via de affiliate shop-knop.',
+		produitsVidesOffreNumerique:
+			'Geen fysieke productlijst — gebruik de affiliate-link bovenaan voor het spel, de software of de dienst.',
 		voirOffre: 'Bekijk aanbieding',
 		voirProduit: 'Bekijk product',
 		boutiqueIndisponible: 'Affiliate shop-link wordt gecontroleerd — officiële site hieronder indien beschikbaar.',

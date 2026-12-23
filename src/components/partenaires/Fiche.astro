@@ -6,7 +6,7 @@ import PartnerLogo from './PartnerLogo.astro';
 import PartnerRxmTitle from './PartnerRxmTitle.astro';
 import RxmProductPick from '../RxmProductPick.astro';
 import GtReadAlsoCardGrid from '../GtReadAlsoCardGrid.astro';
-import { etiquettePartenaire } from '../../data/partenaires/partnerBlurbs.mjs';
+import { etiquettePartenaire, partenaireOffreNumerique } from '../../data/partenaires/partnerBlurbs.mjs';
 import {
 	PUBLIES,
 	PREFIX,
@@ -34,6 +34,7 @@ const articles = articlesPour(p, lang);
 const voisins = PUBLIES.filter((x) => x.groupe === p.groupe && x.slug !== p.slug);
 const filAccueil = lang === 'fr' ? '/' : `/${lang}/`;
 const tag = etiquettePartenaire(p, lang);
+const offreNumerique = partenaireOffreNumerique(p);
 
 const fiche = enrichirFiche(p, lang, paysDe(lang, p.marche));
 const goHref = FICHE_GO_LINKS[p.slug] || fiche.boutiqueGoHref;
@@ -127,7 +128,13 @@ const breadcrumbItems = [
       </div>
     ) : (
       <div class="rxm-card pp-fiche-card">
-        <p class="pp-muted">{shopHref ? c.produitsVidesAvecShop : c.produitsVides}</p>
+        <p class="pp-muted">
+          {offreNumerique
+            ? c.produitsVidesOffreNumerique
+            : shopHref
+              ? c.produitsVidesAvecShop
+              : c.produitsVides}
+        </p>
       </div>
     )}
   </section>

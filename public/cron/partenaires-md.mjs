@@ -287,7 +287,11 @@ function familleDe(marque) {
 
 function groupeDe(slug, marque) {
   if (/^amazon/i.test(marque)) return 'amazon';
-  return slug.replace(/-(fr|de|uk|us|it|es|nl|eu|ca|global)$/, '') || slug;
+  return (
+    slug
+      .replace(/-(france|germany|italy|spain)$/i, '')
+      .replace(/-(fr|de|uk|us|it|es|nl|eu|ca|global)$/, '') || slug
+  );
 }
 
 function urlsDe(ligne, marche) {
