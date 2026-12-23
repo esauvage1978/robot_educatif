@@ -211,15 +211,9 @@ const latestAllLabel = t.latest?.all;
 {heartProducts.length > 0 && (
 	<section class="rs rs--alt rs--picks rs--hearts" aria-labelledby="rp-hearts-title" data-home-products>
 		<div class="rs__in">
-			<header class="rs__head rs__head--visual">
-				<span class="rs__icon-badge rs__icon-badge--heart" aria-hidden="true"><ReIcon name="heart" size={26} /></span>
-				<div class="rs__head-copy">
-					<span class="rs__spark" aria-hidden="true">✦</span>
-					<p class="rs__kicker">{v2.heartsKicker}</p>
-					<h2 id="rp-hearts-title"><span class="rs__hl rs__hl--mint">{v2.heartsTitle}</span></h2>
-					<p>{v2.heartsLead}</p>
-				</div>
-				<a class="re-link rs__head-link" href={withBase(v2.priceDropsHref)}>{v2.productsPriceDrops} →</a>
+			<header class="rs__head">
+				<h2 id="rp-hearts-title">{v2.heartsTitle}</h2>
+				<p>{v2.heartsLead}</p>
 			</header>
 			<p class="rp__disc">{t.products?.disclosure}</p>
 			<RxmAssets />

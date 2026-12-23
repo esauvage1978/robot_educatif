@@ -15,6 +15,7 @@ import { rehypeRxmTables } from './src/rehype/rehype-rxm-tables.mjs';
 import { remarkReadingTime } from './src/lib/remark-reading-time.mjs';
 import { normalizeAstroBase } from './src/lib/astroBase.mjs';
 import { vitePluginDevWampUrlMirror } from './src/vite/dev-wamp-url-mirror.mjs';
+import { vitePluginDevGoRedirect } from './src/vite/dev-go-redirect.mjs';
 import { buildSitemapMetadata } from './src/lib/sitemapMetadata.mjs';
 import { isSearchPagePath } from './src/lib/siteSearch.mjs';
 import { excludeFromSitemap } from './src/lib/sitemapExclude.mjs';
@@ -163,7 +164,7 @@ export default defineConfig({
 		],
 	},
 	vite: {
-		plugins: [vitePluginDevWampUrlMirror()],
+		plugins: [vitePluginDevWampUrlMirror(), vitePluginDevGoRedirect()],
 		server: { strictPort: true },
 		preview: { strictPort: true },
 	},
