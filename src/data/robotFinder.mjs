@@ -1,5 +1,5 @@
-import catalog from './robot-finder-catalog.json';
-import goByRobot from './robot-finder-go.json';
+import catalog from './robot-finder-catalog.json' with { type: 'json' };
+import goByRobot from './robot-finder-go.json' with { type: 'json' };
 import { ROBOT_TOOL_PATHS } from '../lib/robotToolPaths.mjs';
 import { expandLangPair, findPair } from '../lib/i18n.mjs';
 import { BUDGET_LIMITS } from '../lib/robotFinderCore.mjs';

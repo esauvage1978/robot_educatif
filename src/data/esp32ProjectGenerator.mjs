@@ -1,4 +1,4 @@
-import catalog from './esp32-project-generator.json';
+import catalog from './esp32-project-generator.json' with { type: 'json' };
 import { ESP32_PROJECT_BASES } from './esp32Projects/index.mjs';
 import { domotiquePath } from '../lib/domotiqueI18n.mjs';
 import { goLinkForAsin } from '../lib/esp32ProjectGeneratorGo.mjs';

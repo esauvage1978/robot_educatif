@@ -1,4 +1,4 @@
-import catalog from '../data/esp32-project-generator.json';
+import catalog from '../data/esp32-project-generator.json' with { type: 'json' };
 
 export function currencyFor(lang) {
 	if (lang === 'uk') return { symbol: '£', key: 'priceGbp', code: 'GBP' };

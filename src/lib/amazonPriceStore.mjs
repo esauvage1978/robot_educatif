@@ -1,10 +1,10 @@
-import amazonLatestFr from '../data/amazon-latest.json';
-import amazonLatestUk from '../data/amazon-latest-uk.json';
-import amazonLatestDe from '../data/amazon-latest-de.json';
-import amazonLatestIt from '../data/amazon-latest-it.json';
-import amazonLatestEs from '../data/amazon-latest-es.json';
-import amazonLatestCa from '../data/amazon-latest-ca.json';
-import amazonLatestUs from '../data/amazon-latest-us.json';
+import amazonLatestFr from '../data/amazon-latest.json' with { type: 'json' };
+import amazonLatestUk from '../data/amazon-latest-uk.json' with { type: 'json' };
+import amazonLatestDe from '../data/amazon-latest-de.json' with { type: 'json' };
+import amazonLatestIt from '../data/amazon-latest-it.json' with { type: 'json' };
+import amazonLatestEs from '../data/amazon-latest-es.json' with { type: 'json' };
+import amazonLatestCa from '../data/amazon-latest-ca.json' with { type: 'json' };
+import amazonLatestUs from '../data/amazon-latest-us.json' with { type: 'json' };
 import { fmtMarketPrice, MARKET_CONFIG } from './amazonMarket.mjs';
 
 export {

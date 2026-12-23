@@ -1,4 +1,4 @@
-import data from './partnerLogoDark.json';
+import data from './partnerLogoDark.json' with { type: 'json' };
 
 const SLUGS = new Set(data.slugs || []);
 

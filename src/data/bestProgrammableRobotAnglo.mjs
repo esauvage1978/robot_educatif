@@ -3,7 +3,7 @@
  * Native Astro pages per market (not post-build mirror) — see scripts/mirror-en-to-uk-ca.mjs KEEP_IF_PRESENT.
  */
 import { fmtMarketPrice } from '../lib/amazonMarket.mjs';
-import amazonUk from './amazon-latest-uk.json';
+import amazonUk from './amazon-latest-uk.json' with { type: 'json' };
 
 function ukBand(ids) {
 	const items = amazonUk.items || {};

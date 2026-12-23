@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { racineProjet } from '../../lib/racine-projet.mjs';
-import promosCatalogue from '../promos.json';
+import promosCatalogue from '../promos.json' with { type: 'json' };
 import { descriptionPartenaire } from './partnerBlurbs.mjs';
 import {
 	isNonProductPartnerPath,
