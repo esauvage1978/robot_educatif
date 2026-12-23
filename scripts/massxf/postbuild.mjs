@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 /**
- * Postbuild massxf : pilotes owner, copie assets rxm, validation RXM (plus de transformation HTML visuelle).
- * Les gabarits Astro portent body.rxm + /rxm/rxm-v1.css nativement (voir BaseHead, Footer, layouts).
+ * @deprecated Phase 1 : ne plus chaîner dans npm run build.
+ * Utiliser scripts/build-pipeline.mjs (apply-owner-pilots-dist + apply-search-pagefind-dist après Pagefind).
+ * Assets RXM : prebuild/scripts/sync-rxm-public.mjs → public/rxm. Visuel : layouts Astro + verify-rxm-dist.
  */
 import { spawnSync } from "node:child_process";
 import fs from "node:fs";
