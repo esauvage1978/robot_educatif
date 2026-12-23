@@ -62,10 +62,10 @@ const dateLabel =
 		/>
 		<StructuredDataFaq items={faqSchema} />
 	</head>
-	<body class="rxm catalog-pilot rxm-layout">
+	<body class="rxm catalog-pilot rxm-layout rxm-partner">
 		<Header />
 		<main>
-			<PageColumns sommaire={false}>
+			<PageColumns sommaire={false} hub>
 				<p class="pp-meta">
 					{dateLabel}{' '}
 					<FormattedDate date={updatedDate} locale={dateLocale} /> · {ARTICLE_AUTHOR}
@@ -78,15 +78,10 @@ const dateLabel =
 </html>
 
 <style is:global>
-	.rxm-layout .page-layout--sans-sommaire {
-		display: block;
-		width: min(1180px, 100%);
-		margin-inline: auto;
-	}
-	.rxm-layout .pp-meta {
+	.rxm-partner .pp-meta {
 		font-size: 0.9rem;
 		color: rgb(var(--gray-dark));
 		margin: 0 0 1rem;
-		max-width: 1180px;
+		max-width: none;
 	}
 </style>

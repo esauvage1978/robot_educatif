@@ -35,3 +35,8 @@
 	padding-inline: var(--pad, clamp(16px, 4vw, 40px));
 	box-sizing: border-box;
 }
+
+.rxm-layout .prose--rxm-full {
+	max-width: none !important;
+	width: 100%;
+}
