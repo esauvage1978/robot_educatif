@@ -1,29 +1,19 @@
 ---
-import BaseHead from '../components/BaseHead.astro';
-import Footer from '../components/Footer.astro';
-import Header from '../components/Header.astro';
+import UtilityPageLayout from '../layouts/UtilityPageLayout.astro';
 import { COOKIE_CONSENT_STORAGE_KEY } from '../lib/cookieConsent';
 import { withBase } from '../lib/siteUrl';
-import PageColumns from '../components/PageColumns.astro';
 
 const politiqueUrl = withBase('/politique-de-confidentialite/');
 const mentionsUrl = withBase('/mentions-legales/');
 ---
 
-<!doctype html>
-<html lang="fr">
-	<head>
-		<BaseHead
-			title="Gestion des cookies"
-			description="Cookies de robot-educatif.info : traceurs utilisés, bandeau de choix, Consent Mode et mesure d’audience. Dernière mise à jour : 28 mars 2026. Choix révocable."
-		/>
-	</head>
-	<body class="rxm catalog-pilot rxm-layout">
-		<Header />
-		<main>
-<PageColumns>
-			<article class="legal-doc">
-				<h1>Gestion des cookies et traceurs</h1>
+<UtilityPageLayout
+	title="Gestion des cookies"
+	description="Cookies de robot-educatif.info : traceurs utilisés, bandeau de choix, Consent Mode et mesure d’audience. Dernière mise à jour : 28 mars 2026. Choix révocable."
+	lang="fr"
+	layoutTitle={false}
+>
+	<h1>Gestion des cookies et traceurs</h1>
 				<p class="legal-meta">
 					<time>Dernière mise à jour : 28 mars 2026</time>
 				</p>
@@ -170,42 +160,18 @@ const mentionsUrl = withBase('/mentions-legales/');
 						<strong>CC BY-SA</strong>.
 					</p>
 				</section>
-			</article>
-		</PageColumns>
-</main>
-		<Footer />
-		<script is:inline define:vars={{ COOKIE_CONSENT_STORAGE_KEY }}>
-			document.getElementById('cookie-reset-choice')?.addEventListener('click', function () {
-				try {
-					localStorage.removeItem(COOKIE_CONSENT_STORAGE_KEY);
-				} catch (e) {}
-				location.reload();
-			});
-		</script>
-	</body>
-</html>
+
+	<script slot="scripts" is:inline define:vars={{ COOKIE_CONSENT_STORAGE_KEY }}>
+		document.getElementById('cookie-reset-choice')?.addEventListener('click', function () {
+			try {
+				localStorage.removeItem(COOKIE_CONSENT_STORAGE_KEY);
+			} catch (e) {}
+			location.reload();
+		});
+	</script>
+</UtilityPageLayout>
 
 <style>
-	.legal-doc .legal-meta {
-		font-size: 0.92rem;
-		color: rgb(var(--gray));
-		margin-bottom: 2rem;
-	}
-	.legal-doc section {
-		margin-top: 2rem;
-	}
-	.legal-doc h2 {
-		font-size: 1.28rem;
-		margin-bottom: 0.65rem;
-		color: color-mix(in oklab, var(--accent) 82%, var(--accent-warm) 18%);
-	}
-	.legal-doc ul {
-		margin: 0 0 1em 1.25rem;
-		padding: 0;
-	}
-	.legal-doc li {
-		margin-bottom: 0.35em;
-	}
 	.legal-doc code {
 		font-size: 0.88em;
 		word-break: break-all;
