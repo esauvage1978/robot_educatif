@@ -20,6 +20,8 @@ import { buildSitemapMetadata } from './src/lib/sitemapMetadata.mjs';
 import { isSearchPagePath } from './src/lib/siteSearch.mjs';
 import { excludeFromSitemap } from './src/lib/sitemapExclude.mjs';
 import { SITEMAP_REDIRECTED_PATHS } from './src/lib/sitemapRedirectedPaths.mjs';
+import { redirectsPartenairesRetires } from './src/data/partenaires/partenairesRetiresRedirects.mjs';
+import { redirectsPartenairesVersMarche } from './src/data/partenaires/partenairesMarcheRedirects.mjs';
 
 // Build metadata synchronously at config time
 const { articleDates, latestDate, domotiqueLatest } = buildSitemapMetadata();
@@ -40,6 +42,8 @@ export default defineConfig({
 	// Une seule clé par chemin (avec slash final) : Astro traite /x et /x/ comme la même
 	// route statique — déclarer les deux provoque les collisions de build.
 	redirects: {
+		...redirectsPartenairesRetires(),
+		...redirectsPartenairesVersMarche(),
 		'/domotique/codes-erreurs-domotique/': '/domotique/codes-erreurs-depannage-zigbee-home-assistant-shelly/',
 		'/domotique/pieces-detachees-sav-domotique/': '/domotique/pieces-detachees-capteurs-compatibles-moins-cher/',
 		'/outils/quel-robot-educatif-choisir/': '/quel-robot-educatif-choisir/',

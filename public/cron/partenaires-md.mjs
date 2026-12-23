@@ -180,11 +180,44 @@ export function ecrireMidsClient(source, partenaires) {
 
 function estAccepte(statut) {
   const t = String(statut || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
-  return t === 'acceptee' || t === 'accepte';
+  if (t === 'acceptee' || t === 'accepte') return true;
+  if (t === 'inscrit (compte actif)') return true;
+  return false;
 }
+
+function codePromoDe(texte) {
+  const m = String(texte || '').match(/code\s+promo\s+([A-Za-z0-9]+)/i);
+  return m ? m[1].trim() : '';
+}
+
+const MARCHE_NOM_EXPLICITE = [
+  ['it-versand.com de+at', 'de'],
+  ['outin germany', 'de'],
+  ['hero wars germany', 'de'],
+  ['handy24zubehor', 'de'],
+  ['toolmacher', 'de'],
+  ['technaxx', 'de'],
+  ['powerplanet_es', 'es'],
+  ['eurekakids', 'es'],
+  ['xrshop', 'es'],
+  ['paj gps es/pt', 'es'],
+  ['paj gps italy', 'it'],
+];
 
 function marcheDe(nom) {
   const n = String(nom || '').toLowerCase();
+  const plat = n.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  for (const [needle, marche] of MARCHE_NOM_EXPLICITE) {
+    if (plat.includes(needle)) return marche;
+  }
+  if (/\bde\+at\b|\bde\s*\+\s*at\b/.test(plat)) return 'de';
+  if (/_es\b/.test(n)) return 'es';
+  if (/\bgermany\b|\bdeutschland\b/.test(n)) return 'de';
+  if (/\btienda de\b/.test(n)) return 'es';
+  if (/\bch\b|\(ch\)|\bsuisse\b/.test(n)) return 'de';
+  if (/\bat\b|\(at\)|\bosterreich\b/.test(n) && !/de\+at/.test(plat)) return 'de';
+  if (/\bie\b|\(ie\)|\birland/.test(n)) return 'uk';
+  if (/\bbe\b|\(be\)|\bbelgique\b/.test(n)) return 'fr';
   if (n.includes('amazon')) {
     if (/\bnl\b|\.nl\b/.test(n)) return 'nl';
     if (/\buk\b|co\.uk|royaume-uni/.test(n)) return 'uk';
@@ -262,7 +295,7 @@ function urlsDe(ligne, marche) {
   const trouves = [...texte.matchAll(/https?:\/\/[^\s)|]+/g)].map((m) => m[0].replace(/[.,;]+$/, ''));
   const awin = trouves.find((u) => /awin1\.com|awin\.com/i.test(u)) || '';
   const amazon = trouves.find((u) => /amazon\./i.test(u) && !/amazon\.com\.be/i.test(u)) || '';
-  const officiel = trouves.find((u) => !/awin1\.com|awin\.com|amazon\./i.test(u)) || '';
+  let officiel = trouves.find((u) => !/awin1\.com|awin\.com|amazon\./i.test(u)) || '';
   let bouton = awin;
   if (!bouton && String(ligne.plateforme || '').toLowerCase() === 'awin') {
     const mid = (texte.match(/awinmid=(\d+)/i) || texte.match(/\bmid=(\d+)/i) || [])[1];
@@ -277,19 +310,19 @@ function urlsDe(ligne, marche) {
     else if (tag && domaine) bouton = `https://${domaine}/gp/browse.html?node=340861031&tag=${tag}`;
     else bouton = '';
   }
+  if (!bouton && /^goaffpro$/i.test(String(ligne.plateforme || '').trim()) && officiel) {
+    bouton = officiel;
+    try {
+      const u = new URL(officiel);
+      u.search = '';
+      u.hash = '';
+      officiel = u.toString();
+    } catch {
+      /* ignore */
+    }
+  }
   return { bouton, officiel };
 }
-
-/** Fiches encore listées sur le sitemap live (nov. 2026) sans retrait documenté — voir scripts/data/sitemap-live-url-treatments.json */
-export const SITEMAP_HISTORIQUE_PARTNER_SLUGS = new Set([
-  'enabot-us',
-  'esseeffe-it',
-  'hifi-regler-de',
-  'paj-gps-es-pt',
-  'paj-gps-france',
-  'paj-gps-italy',
-  'circuitmess',
-]);
 
 export function partenairesPublies(registre) {
   const pris = new Set();
@@ -298,7 +331,7 @@ export function partenairesPublies(registre) {
     const marche = marcheDe(ligne.marque);
     let slug = /^amazon/i.test(ligne.marque) && NOMS_AMAZON[marche] ? `amazon-${marche}` : slugifier(nomAffiche(ligne.marque, marche));
     if (!slug) slug = 'partenaire';
-    if (!estAccepte(ligne.statut) && !SITEMAP_HISTORIQUE_PARTNER_SLUGS.has(slug)) continue;
+    if (!estAccepte(ligne.statut)) continue;
     const mid = (String(ligne.liens || '').match(/awinmid=(\d+)/i) || [])[1] || '';
     if (pris.has(slug)) slug = `${slug}-${mid || '2'}`.slice(0, 60);
     let n = 2;
@@ -320,6 +353,7 @@ export function partenairesPublies(registre) {
       date: ligne.date || '',
       bouton: bloque ? '' : urls.bouton,
       officiel: urls.officiel,
+      codePromo: codePromoDe(ligne.liens),
       amazon: /amazon/i.test(`${ligne.plateforme} ${ligne.marque}`),
     });
   }

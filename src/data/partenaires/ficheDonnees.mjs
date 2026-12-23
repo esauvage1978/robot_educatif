@@ -153,6 +153,18 @@ function promoActive(p) {
 }
 
 export function codesPromoPartenaire(partner, lang) {
+	const registreCode = String(partner.codePromo || '').trim();
+	if (registreCode) {
+		const shop = partner.bouton || '';
+		return [
+			{
+				code: registreCode,
+				titre: partner.nom,
+				url: shop,
+				go: shop,
+			},
+		];
+	}
 	const mid = midPartenaire(partner);
 	if (!mid) return [];
 	const ui = langPromo(lang);
