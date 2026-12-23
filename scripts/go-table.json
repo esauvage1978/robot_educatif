@@ -1,7 +1,7 @@
 {
  "site": "robot-educatif.info",
- "updated": "2026-12-22T20:57:46.243Z",
- "count": 2446,
+ "updated": "2026-12-23T12:23:12.005Z",
+ "count": 2441,
  "links": {
   "aw-100407-4c2e3e8a07": {
    "url": "https://www.awin1.com/awclick.php?mid=100407&id=3126073",
@@ -42,14 +42,6 @@
    "mid": "107077",
    "dest": "",
    "affid": ""
-  },
-  "aw-10951-2d6adea7f3": {
-   "url": "https://www.awin1.com/cread.php?awinmid=10951&awinaffid=2818852&ued=https%3A%2F%2Fwww.geekbuying.com%2F",
-   "merchant": "awin",
-   "country": "",
-   "mid": "10951",
-   "dest": "www.geekbuying.com",
-   "affid": "2818852"
   },
   "aw-10951-9ea4d8ce61": {
    "url": "https://www.awin1.com/cread.php?awinmid=10951&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekbuying.com%2F",
@@ -306,14 +298,6 @@
    "mid": "113876",
    "dest": "www.cultura.com",
    "affid": "3126073"
-  },
-  "aw-113876-bbaf77a8c5": {
-   "url": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=2818852&ued=https%3A%2F%2Fwww.imou.com%2F",
-   "merchant": "awin",
-   "country": "",
-   "mid": "113876",
-   "dest": "www.imou.com",
-   "affid": "2818852"
   },
   "aw-113876-bcd075ef6a": {
    "url": "https://www.awin1.com/cread.php?awinmid=113876&awinaffid=3126073&ued=https%3A%2F%2Fwww.cultura.com%2Fsearch%2Fresults%3Fsearch_query%3Dcyberpi%2Bmakeblock",
@@ -595,14 +579,6 @@
    "dest": "de.elv.com",
    "affid": "3126073"
   },
-  "aw-11447-65e3029c78": {
-   "url": "https://www.awin1.com/cread.php?awinmid=11447&awinaffid=3126073&ued=https%3A%2F%2Fwww.conrad.de%2F",
-   "merchant": "awin",
-   "country": "DE",
-   "mid": "11447",
-   "dest": "www.conrad.de",
-   "affid": "3126073"
-  },
   "aw-11447-6b315b5a6a": {
    "url": "https://www.awin1.com/cread.php?awinmid=11447&awinaffid=3126073&ued=https%3A%2F%2Fde.elv.com%2Fp%2Fhomematic-ip-smart-home-set-raumklima-mit-access-point-2-4-heizkrperthermostate-P258585%2F",
    "merchant": "awin",
@@ -698,14 +674,6 @@
    "mid": "11447",
    "dest": "de.elv.com",
    "affid": "3126073"
-  },
-  "aw-11447-b1e68a60bc": {
-   "url": "https://www.awin1.com/cread.php?awinmid=11447&awinaffid=2818852&ued=https%3A%2F%2Fwww.conrad.de%2F",
-   "merchant": "awin",
-   "country": "DE",
-   "mid": "11447",
-   "dest": "www.conrad.de",
-   "affid": "2818852"
   },
   "aw-11447-b30e190c22": {
    "url": "https://www.awin1.com/cread.php?awinmid=11447&awinaffid=3126073&ued=https%3A%2F%2Fde.elv.com%2Fp%2Ftint-smart-home-calluna-50-cm-rgbww-zigbee-e27-P254597%2F",
@@ -876,12 +844,12 @@
    "affid": "3126073"
   },
   "aw-114660-ca59be4378": {
-   "url": "https://www.awin1.com/cread.php?awinmid=114660&awinaffid=2818852&ued=https%3A%2F%2Fwww.shelly.com%2Ffr",
+   "url": "https://www.awin1.com/cread.php?awinmid=114660&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr",
    "merchant": "awin",
    "country": "",
    "mid": "114660",
    "dest": "www.shelly.com",
-   "affid": "2818852"
+   "affid": "3126073"
   },
   "aw-114660-ecfed3907c": {
    "url": "https://www.awin1.com/cread.php?awinmid=114660&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Fde%2Fproducts%2Fshelly-plus-1pm",
@@ -1868,12 +1836,12 @@
    "affid": "3126073"
   },
   "aw-12513-e5b2dc40a2": {
-   "url": "https://www.awin1.com/cread.php?awinmid=12513&awinaffid=2818852&ued=https%3A%2F%2Fwww.elv.ch%2F",
+   "url": "https://www.awin1.com/cread.php?awinmid=12513&awinaffid=3126073&ued=https%3A%2F%2Fwww.elv.ch%2F",
    "merchant": "awin",
    "country": "CH",
    "mid": "12513",
    "dest": "www.elv.ch",
-   "affid": "2818852"
+   "affid": "3126073"
   },
   "aw-125144-c14068c73e": {
    "url": "https://www.awin1.com/awclick.php?mid=125144&id=3126073",
@@ -2356,12 +2324,12 @@
    "affid": ""
   },
   "aw-14040-dbee38d372": {
-   "url": "https://www.awin1.com/cread.php?awinmid=14040&awinaffid=2818852&ued=https%3A%2F%2Fwww.mediamarkt.ch%2F",
+   "url": "https://www.awin1.com/cread.php?awinmid=14040&awinaffid=3126073&ued=https%3A%2F%2Fwww.mediamarkt.ch%2F",
    "merchant": "awin",
    "country": "CH",
    "mid": "14040",
    "dest": "www.mediamarkt.ch",
-   "affid": "2818852"
+   "affid": "3126073"
   },
   "aw-14040-f5ca78933e": {
    "url": "https://www.awin1.com/cread.php?awinmid=14040&awinaffid=3126073",
@@ -14471,12 +14439,6 @@
    "merchant": "amazon",
    "country": "US",
    "tag": "roboteduus-20"
-  },
-  "az-us-1ff0be97a8": {
-   "url": "https://www.amazon.com/dp/B083T5G5ZK?tag=roboteducatif-20",
-   "merchant": "amazon",
-   "country": "US",
-   "tag": "roboteducatif-20"
   },
   "az-us-222b040379": {
    "url": "https://www.amazon.com/dp/B0CDY2962D?tag=roboteduus-20",
