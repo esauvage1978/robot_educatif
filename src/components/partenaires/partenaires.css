@@ -1,9 +1,15 @@
 .pp {
   box-sizing: border-box;
-  width: min(1180px, 100%);
-  max-width: 1180px;
-  margin-inline: auto;
-  padding: 1.25rem 1.1rem 3rem;
+  width: 100%;
+  max-width: none;
+  margin-inline: 0;
+  padding: 0 0 3rem;
+}
+
+/* Hub / fiche partenaire : pleine largeur conteneur RXM (pas colonne prose ~760px). */
+.rxm-layout.rxm-partner main .pp-meta,
+.rxm-layout.rxm-partner .pp :where(p, li, h1, h2, h3, section, header, ul, ol, .pp-hero, .pp-bloc, .pp-promo, .pp-produit) {
+  max-width: none;
 }
 .pp-fil { margin: 0 0 1rem; font-size: 0.92rem; color: #475569; }
 .pp-fil a { color: #1a284f; text-decoration: none; font-weight: 600; }

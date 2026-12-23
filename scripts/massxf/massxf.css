@@ -86,7 +86,8 @@
 .rxm-layout main > .page-layout .article-content,.rxm-layout main > .guide-tpl .page-layout .article-content{max-width:none!important}
 .catalog-pilot .esp32-project-guide .article-content,.catalog-pilot .esp32-project-guide .esp32-project-prose{max-width:none!important}
 .rxm-layout main .prose p,.rxm-layout main .prose li{font-family:"Nunito",system-ui,sans-serif}
-.rxm-layout main .prose > p,.rxm-layout main .prose section > p,.rxm-layout main .pp p{max-width:760px}
+.rxm-layout main .prose > p:not(.pp-meta),.rxm-layout main .prose section > p{max-width:760px}
+.rxm-layout.rxm-partner main .pp,.rxm-layout.rxm-partner main .pp-meta,.rxm-layout.rxm-partner main .pp :where(p,li,h1,h2,h3,section,header,ul,ol){max-width:none!important}
 .rxm-layout main .rxm-h{margin:2.4rem 0 1rem;max-width:none}
 .rxm-layout main .rxm-h > .st{margin:0}
 .rxm-layout main .ph-head.rxm-ph{margin:0 0 1.25rem}

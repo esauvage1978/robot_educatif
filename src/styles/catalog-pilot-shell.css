@@ -35,3 +35,8 @@
 	padding-inline: var(--pad, clamp(16px, 4vw, 40px));
 	box-sizing: border-box;
 }
+
+.rxm-layout.rxm-partner main .page-layout--sans-sommaire > article > :not(.prose) {
+	width: 100%;
+	max-width: none;
+}
