@@ -17,8 +17,6 @@ import StructuredDataArticle from '../components/StructuredDataArticle.astro';
 import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
 import StructuredDataFaq from '../components/StructuredDataFaq.astro';
 import AffiliateDisclosure from '../components/AffiliateDisclosure.astro';
-import GuideIcon from '../components/guide-template/GuideIcon.astro';
-import GuideProductCard from '../components/guide-template/GuideProductCard.astro';
 import GuidePageRating from '../components/guide-template/GuidePageRating.astro';
 import PageRatingWidget from '../components/PageRatingWidget.astro';
 import ArticleQuestionForm from '../components/ArticleQuestionForm.astro';
@@ -40,10 +38,6 @@ import { withBase } from '../lib/siteUrl';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import type { GuideTemplate } from '../data/guideTemplates/types';
 import { isArticleRefonte } from '../lib/articleRefonte.mjs';
-import QuickPicks from '../components/article/QuickPicks.astro';
-import WarningBand from '../components/article/WarningBand.astro';
-import ArticleMascotTip from '../components/article/ArticleMascotTip.astro';
-import HeroBands from '../components/article/HeroBands.astro';
 import DomotiqueSubNav from '../components/DomotiqueSubNav.astro';
 import GuideRxmAnswer from '../components/guide-rxm/GuideRxmAnswer.astro';
 import GuideRxmAtoc from '../components/guide-rxm/GuideRxmAtoc.astro';
@@ -154,8 +148,8 @@ const shownDate = updatedDate ?? pubDate;
 const dateLabel = shownDate.toLocaleDateString(UI.dateLocale, { day: 'numeric', month: 'long', year: 'numeric' });
 const ogImage = guide.illustration.src;
 const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
-/** Gabarit catalogue RXM natif (massxf tf_gt) — hors rubriques prose-only. */
-const rxmCatalog = !rubriqueProseOnly;
+/** Blocs guide (réponse, points, fiches) — désactivés sur les hubs rubrique prose-only. */
+const showGuideBlocks = !rubriqueProseOnly;
 const productTones = ['', 'v', 'y', '', 'v', 'y'] as const;
 const quickPickI18n: Record<string, string> = {
 	fr: 'Notre choix rapide',
@@ -181,7 +175,6 @@ const compareIntroFr =
 			updatedDate={updatedDate}
 			noIndex={preview}
 		/>
-		{rxmCatalog && <link rel="stylesheet" href={withBase('/rxm/rxm-fx-v1.css')} />}
 		{!preview && (
 			<>
 				<StructuredDataArticle
@@ -208,25 +201,18 @@ const compareIntroFr =
 	</head>
 
 	<body
-		class:list={[
-			'rxm',
-			'catalog-pilot',
-			'rxm-gt',
-			'guide-tpl-body',
-			!rxmCatalog && articleRefonte && 'article-refonte--on',
-		]}
+		class:list={['rxm', 'catalog-pilot', 'rxm-gt', 'guide-tpl-body', articleRefonte && 'article-refonte--on']}
 	>
 		<Header />
 		{domotiqueSubnavCategory && <DomotiqueSubNav currentCategory={domotiqueSubnavCategory} />}
 		<main
-			class:list={['guide-tpl', !rxmCatalog && articleRefonte && 'guide-tpl--refonte', guideExtraClass]}
-			data-guide-template={rxmCatalog ? 'rxm-v1' : articleRefonte ? 'refonte-v1' : 'v1'}
+			class:list={['guide-tpl', guideExtraClass]}
+			data-guide-template="rxm-v1"
 			data-pagefind-ignore={preview ? 'all' : undefined}
 		>
-			<div class:list={['gt-wrap', rxmCatalog && 'rxm-wrap']}>
+			<div class="gt-wrap rxm-wrap">
 				<Breadcrumb items={guide.breadcrumb} ariaLabel={UI.crumbAria} />
 
-				{rxmCatalog ? (
 				<>
 				<div class="ph-head" role="banner">
 					<div class="ttl">
@@ -271,6 +257,8 @@ const compareIntroFr =
 							<GuideRxmAtoc title={UI.toc} toggleLabel={UI.tocTog} />
 							<div class="atoc-content">
 								<div class="gt-body__main wide">
+				{showGuideBlocks && (
+				<>
 				<GuideRxmAnswer
 					title={guide.answer.title}
 					html={guide.answer.html}
@@ -281,7 +269,9 @@ const compareIntroFr =
 					ctaProductLabel={guide.answer.ctaProductLabel}
 				/>
 				<GuideRxmPoints pointsTitle={guide.pointsTitle} pointsIntro={guide.pointsIntro} points={guide.points} />
-				{guide.products.length > 0 && (
+				</>
+				)}
+				{showGuideBlocks && guide.products.length > 0 && (
 					<section class="gt-products rxm-products" id="modeles" aria-labelledby="gt-products-title">
 						<RxmSectionTitle id="gt-products-title" title={guide.productsTitle} icon="ti-robot" variant="v" />
 						{guide.productsIntro && <p class="gt-section-intro">{guide.productsIntro}</p>}
@@ -300,7 +290,7 @@ const compareIntroFr =
 						</div>
 					</section>
 				)}
-				{articleRefonte && guide.quickPicks?.length ? (
+				{showGuideBlocks && articleRefonte && guide.quickPicks?.length ? (
 					<GuideRxmPoints
 						pointsTitle={guide.pointsTitle}
 						points={guide.points}
@@ -309,7 +299,7 @@ const compareIntroFr =
 						quickOnly
 					/>
 				) : null}
-				{gscIntent && (
+				{showGuideBlocks && gscIntent && (
 					<section class="gt-compare rxm-compare" aria-labelledby="gt-compare-title">
 						<RxmSectionTitle id="gt-compare-title" title={isFr ? 'Comparer les prix du jour et les boutiques' : 'Compare today’s prices and shops'} icon="ti-cart" variant="y" />
 						<p class="gt-section-intro">{isFr ? compareIntroFr : 'This comparison lists guide models with the latest Amazon price and partner shops.'}</p>
@@ -332,12 +322,12 @@ const compareIntroFr =
 					)}
 					{chooseRobotAges && <ChooseRobotBox ages={chooseRobotAges} />}
 				</div>
-				{guide.warningBandHtml && (
+				{showGuideBlocks && guide.warningBandHtml && (
 					<div class="gt-prose prose rx-prose rxm-card">
 						<p set:html={guide.warningBandHtml} />
 					</div>
 				)}
-				{guide.faq.length > 0 && <GuideRxmFaq title={guide.faqTitle} items={guide.faq} />}
+				{showGuideBlocks && guide.faq.length > 0 && <GuideRxmFaq title={guide.faqTitle} items={guide.faq} />}
 				<section class="gt-readalso" aria-labelledby="gt-readalso-title">
 					<h2 id="gt-readalso-title" class="gt-h2">{guide.readAlsoTitle}</h2>
 					<ul class="gt-readalso__grid">
@@ -384,302 +374,6 @@ const compareIntroFr =
 					</div>
 				</div>
 				</>
-				) : (
-				<>
-				{articleRefonte ? (
-				<HeroBands class="gt-hero gt-hero--refonte" mascot="code">
-					<div class="gt-hero__deco" aria-hidden="true">
-						<span class="gt-hero__spark">✦</span>
-					</div>
-					<div class="gt-hero__text">
-						<h1 class="gt-title">{guide.h1}</h1>
-						{guide.lede && <p class="gt-lede-pill">{guide.lede}</p>}
-						<div class="gt-author">
-							<img
-								class="gt-author__photo"
-								src={withBase('/images/authors/emmanuel-sauvage.webp')}
-								alt=""
-								width="56"
-								height="56"
-							/>
-							<div>
-								<p class="gt-author__name">
-									<a href={withBase('/about/')}>Emmanuel Sauvage</a>
-								</p>
-								<p class="gt-author__role">{guide.authorRole}</p>
-								<p class="gt-author__meta">
-									{UI.updated} <time datetime={shownDate.toISOString()}>{dateLabel}</time>
-									{minutes ? <span> · {minutes} {UI.minRead}</span> : null}
-								</p>
-							</div>
-						</div>
-						{(categories.length > 0 || pinterestMediaUrl || showArticleEngagement) && (
-							<div class="gt-meta">
-								{categories.length > 0 && (
-									<ul class="gt-cats" aria-label={UI.cats}>
-										{categories.map((cat) => (
-											<li><a href={withBase(`/categorie/${categoryToSlug(cat)}/`)}>{cat}</a></li>
-										))}
-									</ul>
-								)}
-								{showArticleEngagement && <ArticleEngagement articleSlug={articleSlug} variant="hero" />}
-								{pinterestMediaUrl && (
-									<PinterestShare
-										url={pageUrl}
-										description={`${title} - ${shareDescription ?? description}`}
-										media={pinterestMediaUrl}
-										variant="button"
-										class="pinterest-hero-button"
-									/>
-								)}
-							</div>
-						)}
-					</div>
-				</HeroBands>
-				) : (
-				<header class="gt-hero">
-					<div class="gt-hero__text">
-						<h1 class="gt-title">{guide.h1}</h1>
-						<p class="gt-lede">{guide.lede}</p>
-						<div class="gt-author">
-							<img
-								class="gt-author__photo"
-								src={withBase('/images/authors/emmanuel-sauvage.webp')}
-								alt=""
-								width="56"
-								height="56"
-							/>
-							<div>
-								<p class="gt-author__name">
-									<a href={withBase('/about/')}>Emmanuel Sauvage</a>
-								</p>
-								<p class="gt-author__role">{guide.authorRole}</p>
-								<p class="gt-author__meta">
-									{UI.updated} <time datetime={shownDate.toISOString()}>{dateLabel}</time>
-									{minutes ? <span> · {minutes} {UI.minRead}</span> : null}
-								</p>
-							</div>
-						</div>
-						{(categories.length > 0 || pinterestMediaUrl || showArticleEngagement) && (
-							<div class="gt-meta">
-								{categories.length > 0 && (
-									<ul class="gt-cats" aria-label={UI.cats}>
-										{categories.map((cat) => (
-											<li><a href={withBase(`/categorie/${categoryToSlug(cat)}/`)}>{cat}</a></li>
-										))}
-									</ul>
-								)}
-								{showArticleEngagement && <ArticleEngagement articleSlug={articleSlug} variant="hero" />}
-								{pinterestMediaUrl && (
-									<PinterestShare
-										url={pageUrl}
-										description={`${title} - ${shareDescription ?? description}`}
-										media={pinterestMediaUrl}
-										variant="button"
-										class="pinterest-hero-button"
-									/>
-								)}
-							</div>
-						)}
-					</div>
-					<figure class="gt-hero__media">
-						<img
-							src={withBase(guide.illustration.src)}
-							srcset={`${withBase(guide.illustration.srcSmall)} 720w, ${withBase(guide.illustration.src)} 1200w`}
-							sizes="(max-width: 900px) 100vw, 560px"
-							width={guide.illustration.width}
-							height={guide.illustration.height}
-							alt={guide.illustration.alt}
-							fetchpriority="high"
-							decoding="async"
-						/>
-					</figure>
-				</header>
-				)}
-
-				<div class="gt-body">
-					<div class="gt-body__main">
-				{!rubriqueProseOnly && (
-				<section class:list={['gt-answer', articleRefonte && 'gt-answer--refonte']} aria-labelledby="gt-answer-title">
-					<div class="gt-answer__copy">
-					{articleRefonte ? (
-						<div class="gt-answer__head">
-							<div class="gt-answer__icon"><GuideIcon name="clock" size={26} /></div>
-							<h2 id="gt-answer-title" class="gt-answer__title">{guide.answer.title}</h2>
-						</div>
-					) : (
-						<div class="gt-answer__icon"><GuideIcon name="bolt" size={26} /></div>
-					)}
-					<div class="gt-answer__body">
-						{!articleRefonte && <h2 id="gt-answer-title" class="gt-answer__title">{guide.answer.title}</h2>}
-						<p set:html={guide.answer.html} />
-					</div>
-					</div>
-					{articleRefonte && (
-						<figure class="gt-answer__media">
-							<img
-								src={withBase(guide.illustration.src)}
-								srcset={`${withBase(guide.illustration.srcSmall)} 720w, ${withBase(guide.illustration.src)} 1200w`}
-								sizes="(max-width: 900px) 92vw, 360px"
-								width={guide.illustration.width}
-								height={guide.illustration.height}
-								alt={guide.illustration.alt}
-								loading="lazy"
-								decoding="async"
-							/>
-						</figure>
-					)}
-					<div class="gt-answer__ctas">
-						{guide.answer.ctaProductHref && (
-							<a
-								class="gp-btn gp-btn--primary gt-answer__cta"
-								href={withBase(guide.answer.ctaProductHref)}
-								rel="sponsored nofollow noopener"
-							>
-								{guide.answer.ctaProductLabel} <GuideIcon name="arrow" size={18} />
-							</a>
-						)}
-						<a class="gp-btn gp-btn--primary gt-answer__cta" href={guide.answer.ctaHref.startsWith('#') ? guide.answer.ctaHref : withBase(guide.answer.ctaHref)}>
-							{guide.answer.ctaLabel} <GuideIcon name="arrow" size={18} />
-						</a>
-					</div>
-				</section>
-				)}
-
-				{articleRefonte && guide.pointsIntro && !rubriqueProseOnly && (
-					<ArticleMascotTip variant="idee" lang={lang}>
-						<p>{guide.pointsIntro}</p>
-					</ArticleMascotTip>
-				)}
-
-				{!rubriqueProseOnly && (
-				<section class="gt-points" aria-labelledby="gt-points-title">
-					<h2 id="gt-points-title" class="gt-h2">{guide.pointsTitle}</h2>
-					{guide.pointsIntro && !articleRefonte && <p class="gt-section-intro">{guide.pointsIntro}</p>}
-					<div class="gt-points__grid">
-						{guide.points.map((p) => (
-							<div class="gt-point">
-								<span class="gt-point__icon"><GuideIcon name={p.icon} size={26} /></span>
-								<h3 class="gt-point__title">{p.title}</h3>
-								<p class="gt-point__text">{p.text}</p>
-							</div>
-						))}
-					</div>
-					<div class="gt-points__list">
-						{guide.points.map((p) => (
-							<details class="gt-fold">
-								<summary>
-									<span class="gt-point__icon"><GuideIcon name={p.icon} size={22} /></span>
-									<span class="gt-fold__label">{p.title}</span>
-									<span class="gt-fold__chev"><GuideIcon name="chevron" size={20} /></span>
-								</summary>
-								<p>{p.text}</p>
-							</details>
-						))}
-					</div>
-				</section>
-				)}
-
-				{guide.products.length > 0 && (
-				<section class="gt-products" id="modeles" aria-labelledby="gt-products-title">
-					<h2 id="gt-products-title" class="gt-h2">{guide.productsTitle}</h2>
-					{guide.productsIntro && <p class="gt-section-intro">{guide.productsIntro}</p>}
-					{guide.products.some((p) => p.asin) && <AffiliateDisclosure variant="compact" locale={lang} />}
-					<div class="gt-products__list">
-						{guide.products.map((product) => <GuideProductCard product={product} market={market} lang={lang} />)}
-					</div>
-				</section>
-				)}
-
-				{articleRefonte && guide.quickPicks?.length ? (
-					<QuickPicks lang={lang} picks={guide.quickPicks} showMascot />
-				) : null}
-
-				{gscIntent && (
-					<section class="gt-compare" aria-labelledby="gt-compare-title">
-						<h2 id="gt-compare-title" class="gt-h2">Comparer les prix du jour et les boutiques</h2>
-						<p class="gt-section-intro">
-							Les prix bougent souvent avant Noël. Ce comparatif reprend les modèles du guide avec le dernier prix relevé sur Amazon.fr et les autres boutiques partenaires où les trouver.
-						</p>
-						<div class="gt-compare__inner prose">
-							{!gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
-							{!gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
-						</div>
-					</section>
-				)}
-
-				<div class:list={['gt-prose prose', proseExtraClass, `prose--slug-${articleSlug}`]}>
-					{showCulturaBanners && <CulturaBannerArticle />}
-					<PartenaireNoelEncarts />
-					<slot />
-					{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
-					{chooseRobotAges && <ChooseRobotBox ages={chooseRobotAges} />}
-				</div>
-
-				{articleRefonte && guide.warningBandHtml && <WarningBand html={guide.warningBandHtml} />}
-
-				{!rubriqueProseOnly && guide.faq.length > 0 && (
-				<section class="gt-faq" aria-labelledby="gt-faq-title">
-					<h2 id="gt-faq-title" class="gt-h2">{guide.faqTitle}</h2>
-					<div class="gt-faq__list">
-						{guide.faq.map((f) => (
-							<details class="gt-fold gt-fold--faq">
-								<summary>
-									<span class="gt-fold__label">{f.question}</span>
-									<span class="gt-fold__chev"><GuideIcon name="chevron" size={20} /></span>
-								</summary>
-								<div class="gt-fold__answer"><p set:html={f.answerHtml} /></div>
-							</details>
-						))}
-					</div>
-				</section>
-				)}
-
-				<section class="gt-readalso" aria-labelledby="gt-readalso-title">
-					<h2 id="gt-readalso-title" class="gt-h2">{guide.readAlsoTitle}</h2>
-					<ul class="gt-readalso__grid">
-						{guide.readAlso.map((r) => (
-							<li>
-								<a class="gt-readalso__card" href={withBase(r.href)}>
-									{r.image && (
-										<img src={withBase(r.image)} alt="" width="1200" height="630" loading="lazy" decoding="async" />
-									)}
-									<span class="gt-readalso__title">{r.title}</span>
-									<span class="gt-readalso__text">{r.text}</span>
-								</a>
-							</li>
-						))}
-					</ul>
-					<EditorialReadAlso pathname={articlePath} />
-					{relatedLinks.length > 0 && (
-						<div class="gt-related">
-							<h3 class="gt-related__title">{UI.related}</h3>
-							<ul>
-								{relatedLinks.map((l) => (
-									<li><a href={withBase(l.href)}>{l.title}</a></li>
-								))}
-							</ul>
-						</div>
-					)}
-				</section>
-
-				<section class="gt-engage" aria-label={UI.engage}>
-					<div class="gt-engage__row">
-						<ShareBarVisuel
-							url={withBase(articlePath)}
-							title={shareTitle ?? title}
-							description={shareDescription ?? description}
-							lang={lang}
-						/>
-						<FollowBlock lang={lang} />
-					</div>
-					{isFr ? <GuidePageRating /> : <PageRatingWidget lang={lang} />}
-					<ArticleQuestionForm lang={lang} pageTitle={title} />
-				</section>
-					</div>
-				</div>
-				</>
-				)}
 			</div>
 		</main>
 		<Footer suppressPagePathTracking={preview} />

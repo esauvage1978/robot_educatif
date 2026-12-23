@@ -160,7 +160,7 @@ const isHomeFr = _p === '/' || _p === '';
 	</>
 )}
 
-<RxmAssets includeFx={isHomeFr} />
+<RxmAssets includeFx={isHomeFr || ogType === 'article'} />
 
 <script is:inline>
 	document.documentElement.dataset.theme = 'light';
