@@ -43,6 +43,167 @@ binary_sensor:
       lower: 0.8                 # hysteresis: back to dry below this value
 `;
 
+const haYamlFr = `alias: Fuite d'eau — alerte et coupure prise
+description: Notification prioritaire et coupure du lave-linge si la sonde signale une fuite
+triggers:
+  - trigger: state
+    entity_id:
+      - binary_sensor.detecteur_fuite_water_leak
+    from: "off"
+    to: "on"
+    for:
+      minutes: 1
+conditions: []
+actions:
+  - action: notify.mobile_app_VOTRE_TELEPHONE
+    data:
+      title: Fuite d'eau détectée
+      message: "La sonde signale de l'eau. Vérifiez l'appareil surveillé."
+  - action: switch.turn_off
+    target:
+      entity_id: switch.PRISE_LAVE_LINGE
+mode: single`;
+
+const haYamlEn = `alias: Water leak — alert and plug cut-off
+description: Priority notification and washing-machine plug off when the probe trips
+triggers:
+  - trigger: state
+    entity_id:
+      - binary_sensor.detecteur_fuite_water_leak
+    from: "off"
+    to: "on"
+    for:
+      minutes: 1
+conditions: []
+actions:
+  - action: notify.mobile_app_YOUR_PHONE
+    data:
+      title: Water leak detected
+      message: "The probe reports water. Check the appliance under watch."
+  - action: switch.turn_off
+    target:
+      entity_id: switch.WASHING_MACHINE_PLUG
+mode: single`;
+
+const haYamlDe = `alias: Wasserleck — Alarm und Steckdose aus
+description: Priorisierte Benachrichtigung und Waschmaschinen-Steckdose aus bei Alarm
+triggers:
+  - trigger: state
+    entity_id:
+      - binary_sensor.detecteur_fuite_water_leak
+    from: "off"
+    to: "on"
+    for:
+      minutes: 1
+conditions: []
+actions:
+  - action: notify.mobile_app_IHR_TELEFON
+    data:
+      title: Wasserleck erkannt
+      message: "Die Sonde meldet Wasser. Gerät unter dem Sensor prüfen."
+  - action: switch.turn_off
+    target:
+      entity_id: switch.WASCHMASCHINEN_STECKDOSE
+mode: single`;
+
+const haYamlIt = `alias: Perdita acqua — avviso e spegnimento presa
+description: Notifica prioritaria e spegnimento presa lavatrice se scatta la sonda
+triggers:
+  - trigger: state
+    entity_id:
+      - binary_sensor.detecteur_fuite_water_leak
+    from: "off"
+    to: "on"
+    for:
+      minutes: 1
+conditions: []
+actions:
+  - action: notify.mobile_app_IL_TUO_TELEFONO
+    data:
+      title: Perdita d'acqua rilevata
+      message: "La sonda segnala acqua. Controllare l'apparecchio sorvegliato."
+  - action: switch.turn_off
+    target:
+      entity_id: switch.PRESA_LAVATRICE
+mode: single`;
+
+const haYamlEs = `alias: Fuga de agua — aviso y corte de enchufe
+description: Notificación prioritaria y corte del enchufe de la lavadora si salta la sonda
+triggers:
+  - trigger: state
+    entity_id:
+      - binary_sensor.detecteur_fuite_water_leak
+    from: "off"
+    to: "on"
+    for:
+      minutes: 1
+conditions: []
+actions:
+  - action: notify.mobile_app_TU_TELEFONO
+    data:
+      title: Fuga de agua detectada
+      message: "La sonda detecta agua. Revise el aparato vigilado."
+  - action: switch.turn_off
+    target:
+      entity_id: switch.ENCHUFE_LAVADORA
+mode: single`;
+
+const PHOTO_PROBE = {
+	fr: {
+		src: '/images/domotique/electrohobby-unboxing/04-capteur-niveau-eau.webp',
+		alt: 'Module capteur de niveau et de fuite d’eau analogique à pistes nues, vue du dessus',
+		caption: 'Module « water sensor » à trois broches (+, −, S/AO) : l’eau relie les pistes et fait monter la tension lue sur GPIO2.',
+	},
+	en: {
+		src: '/images/domotique/electrohobby-unboxing/04-capteur-niveau-eau.webp',
+		alt: 'Analog water level and leak sensor module with bare traces, top view',
+		caption: 'Three-pin “water sensor” module (+, −, S/AO): water bridges the traces and raises the voltage read on GPIO2.',
+	},
+	de: {
+		src: '/images/domotique/electrohobby-unboxing/04-capteur-niveau-eau.webp',
+		alt: 'Analoges Wassersensor-Modul mit blanken Leiterbahnen, Draufsicht',
+		caption: 'Dreiadriges Wassersensor-Modul (+, −, S/AO): Wasser überbrückt die Bahnen und erhöht die an GPIO2 gemessene Spannung.',
+	},
+	it: {
+		src: '/images/domotique/electrohobby-unboxing/04-capteur-niveau-eau.webp',
+		alt: 'Modulo sensore acqua analogico con piste nude, vista dall’alto',
+		caption: 'Modulo «water sensor» a tre pin (+, −, S/AO): l’acqua collega le piste e alza la tensione letta su GPIO2.',
+	},
+	es: {
+		src: '/images/domotique/electrohobby-unboxing/04-capteur-niveau-eau.webp',
+		alt: 'Módulo sensor de agua analógico con pistas desnudas, vista superior',
+		caption: 'Módulo «water sensor» de tres pines (+, −, S/AO): el agua une las pistas y sube la tensión leída en GPIO2.',
+	},
+};
+
+const PHOTO_BOARD = {
+	fr: {
+		src: '/images/products/esp32-c6-devkitc.webp',
+		alt: 'Carte ESP32-C6-DevKitC-1 avec port USB-C et broches GPIO alignées sur les côtés',
+		caption: 'ESP32-C6-DevKitC-1 : alimentation USB 5 V, flash ESPHome et broches GPIO18 / GPIO2 utilisées pour la sonde.',
+	},
+	en: {
+		src: '/images/products/esp32-c6-devkitc.webp',
+		alt: 'ESP32-C6-DevKitC-1 board with USB-C port and GPIO pins along the edges',
+		caption: 'ESP32-C6-DevKitC-1: 5 V USB power, ESPHome flash, and GPIO18 / GPIO2 used for the probe.',
+	},
+	de: {
+		src: '/images/products/esp32-c6-devkitc.webp',
+		alt: 'ESP32-C6-DevKitC-1 Platine mit USB-C und GPIO-Pins an den Kanten',
+		caption: 'ESP32-C6-DevKitC-1: 5-V-USB, ESPHome-Flash, GPIO18 / GPIO2 für die Sonde.',
+	},
+	it: {
+		src: '/images/products/esp32-c6-devkitc.webp',
+		alt: 'Scheda ESP32-C6-DevKitC-1 con USB-C e pin GPIO sui lati',
+		caption: 'ESP32-C6-DevKitC-1: alimentazione USB 5 V, flash ESPHome, GPIO18 / GPIO2 per la sonda.',
+	},
+	es: {
+		src: '/images/products/esp32-c6-devkitc.webp',
+		alt: 'Placa ESP32-C6-DevKitC-1 con USB-C y pines GPIO en los bordes',
+		caption: 'ESP32-C6-DevKitC-1: alimentación USB 5 V, flash ESPHome, GPIO18 / GPIO2 para la sonda.',
+	},
+};
+
 export const project = {
 	id: 'water-leak',
 	level: 'intermediate',
@@ -73,6 +234,37 @@ export const project = {
 	smallMaterialIds: ['usb', 'psu', 'dupont', 'breadboard', 'heatshrink', 'enclosure'],
 	flashAfter: 1,
 	wiring: {
+		diagramImages: {
+			gpio: '/images/domotique/projets-esp32/detecteur-fuite-eau-gpio.webp',
+			workflow: '/images/domotique/projets-esp32/detecteur-fuite-eau-ha.webp',
+		},
+		diagramAlt: {
+			fr: {
+				gpio: 'Schéma GPIO : ESP32-C6-DevKitC-1, broche GPIO18 vers + (VCC) de la sonde, GPIO2 vers S (AO), GND vers − (masse)',
+				workflow: 'Schéma Home Assistant en trois étapes : entité Water leak, notification mobile et coupure d’une prise connectée',
+				workflowCaption: 'Automatisation Home Assistant (alerte et coupure de prise)',
+			},
+			en: {
+				gpio: 'GPIO wiring: ESP32-C6-DevKitC-1, GPIO18 to probe + (VCC), GPIO2 to S (AO), GND to − (ground)',
+				workflow: 'Three-step Home Assistant flow: Water leak entity, phone notification and smart plug cut-off',
+				workflowCaption: 'Home Assistant automation (alert and plug cut-off)',
+			},
+			de: {
+				gpio: 'GPIO-Verdrahtung: ESP32-C6-DevKitC-1, GPIO18 an + (VCC) der Sonde, GPIO2 an S (AO), GND an − (Masse)',
+				workflow: 'Home-Assistant-Ablauf in drei Schritten: Water-leak-Entität, Handy-Benachrichtigung, smarte Steckdose aus',
+				workflowCaption: 'Home-Assistant-Automatisierung (Alarm und Steckdose)',
+			},
+			it: {
+				gpio: 'Cablaggio GPIO: ESP32-C6-DevKitC-1, GPIO18 su + (VCC) della sonda, GPIO2 su S (AO), GND su − (massa)',
+				workflow: 'Flusso Home Assistant in tre passi: entità Water leak, notifica sul telefono e spegnimento presa smart',
+				workflowCaption: 'Automazione Home Assistant (avviso e presa)',
+			},
+			es: {
+				gpio: 'Cableado GPIO: ESP32-C6-DevKitC-1, GPIO18 a + (VCC) de la sonda, GPIO2 a S (AO), GND a − (masa)',
+				workflow: 'Flujo Home Assistant en tres pasos: entidad Water leak, notificación al móvil y corte del enchufe smart',
+				workflowCaption: 'Automatización Home Assistant (aviso y enchufe)',
+			},
+		},
 		sensorName: { fr: 'Sonde d’eau', en: 'Water probe', de: 'Wassersonde', it: 'Sonda acqua', es: 'Sonda de agua' },
 		pins: [
 			{ gpio: 'GPIO18', signal: 'VCC (+)', color: 'power' },
@@ -112,9 +304,7 @@ export const project = {
 		fr: {
 			title: `Détecteur fuite d’eau ESP32 ESPHome`,
 			description:
-				
-				
-				`Alertez Home Assistant en cas de fuite : sonde d’eau, ESP32-C6, ESPHome, câblage, YAML et automatisations. Matériel, schéma GPIO, YAML ESPHome et Home Assi`,
+				`Alertez Home Assistant en cas de fuite : sonde d’eau, ESP32-C6, ESPHome, câblage, YAML et automatisations. Matériel, schéma GPIO, YAML ESPHome et Home Assistant.`,
 			h1: 'Détecteur de fuite d’eau',
 			objective:
 				'Vous allez poser une sonde au sol sous un lave-linge, un chauffe-eau ou un évier, et recevoir une alerte dans Home Assistant, le logiciel qui réunit vos appareils connectés, dès que de l’eau relie les pistes de la sonde. Un ESP32, une petite carte électronique équipée du Wi-Fi, ne la consulte que toutes les 30 secondes et ne l’alimente que pendant la lecture, ce qui retarde l’oxydation des pistes métalliques.',
@@ -127,12 +317,26 @@ export const project = {
 			],
 			safety:
 				'Le capteur est alimenté en 3,3 V ; il ne doit jamais être relié à une tension secteur ni servir à surveiller une cuve sous tension. L’électronique (carte et alimentation USB) doit rester au sec, en hauteur : seule la sonde est posée au sol. Pour une zone critique (chaudière, cave inondable), complétez par un détecteur de fuite du commerce certifié.',
+			photos: [PHOTO_PROBE.fr, PHOTO_BOARD.fr],
 			materials: [
 				{ name: 'ESP32-C6-DevKitC-1', qty: 1, note: 'Carte de commande (voir l’encadré plus haut).', productId: 'esp32-c6-devkitc' },
-				{ name: 'Module sonde d’eau analogique (pistes nues)', qty: 1, note: 'Sortie analogique AO : la valeur change quand l’eau relie les pistes. Les pistes finissent par s’oxyder : prévoir de remplacer la sonde.', q: true },
+				{
+					name: 'Module sonde d’eau analogique (pistes nues)',
+					qty: 1,
+					note: 'Sortie analogique AO : la valeur change quand l’eau relie les pistes. Les pistes finissent par s’oxyder : prévoir de remplacer la sonde.',
+					q: true,
+					goIds: { fr: 'az-fr-14b305dde8' },
+				},
 				{ name: 'Rallonge de fil 3 conducteurs', qty: '1 à 3 m', note: 'Permet de poser la sonde au sol et la carte en hauteur, à l’abri des éclaboussures.' },
 			],
-			smallMaterials: [],
+			smallMaterials: [
+				{
+					name: 'Prise connectée (option)',
+					qty: 1,
+					note: 'Pour couper le lave-linge ou le lave-vaisselle via Home Assistant dès l’alerte fuite.',
+					goIds: { fr: 'az-fr-107402c2b6' },
+				},
+			],
 			steps: [
 				{
 					title: 'Câbler la sonde',
@@ -170,6 +374,7 @@ export const project = {
 				'Automatisation type : à la détection, envoyer une notification prioritaire au téléphone et couper la prise connectée du lave-linge ou du lave-vaisselle.',
 				'Ajoutez « Leak probe level » au tableau de bord pour suivre la dérive de la sonde et détecter l’oxydation.',
 			],
+			haAutomationYaml: haYamlFr,
 			troubleshooting: [
 				{ problem: 'Fausse alerte permanente', solution: 'Le seuil est trop bas ou les pistes sont humides ou oxydées. Séchez et nettoyez la sonde, relevez de nouveau la valeur sèche et augmentez « upper ».' },
 				{ problem: 'La valeur ne change pas', solution: 'La broche S/AO n’est pas sur GPIO2, ou la sonde n’est pas alimentée pendant la mesure. Vérifiez GPIO18 sur le + et augmentez le délai à 500 ms.' },
@@ -185,9 +390,7 @@ export const project = {
 		en: {
 			title: `Water leak detector ESP32 ESPHome`,
 			description:
-				
-				
-				`Alert Home Assistant on a water leak: probe, ESP32-C6, ESPHome, wiring, YAML and simple automations. Parts list, GPIO wiring, ESPHome YAML and Home Assista`,
+				`Alert Home Assistant on a water leak: probe, ESP32-C6, ESPHome, wiring, YAML and simple automations. Parts list, GPIO wiring, ESPHome YAML and Home Assistant.`,
 			h1: 'Water leak detector',
 			objective:
 				'You will lay a probe on the floor under a washing machine, a water heater or a sink, and get an alert in Home Assistant, the software that gathers your connected devices, as soon as water bridges the probe’s tracks. An ESP32, a small electronic board with Wi-Fi, checks it only every 30 seconds and powers it only during the reading, which delays the corrosion of the metal tracks.',
@@ -200,12 +403,26 @@ export const project = {
 			],
 			safety:
 				'The sensor runs at 3.3 V; never connect it to mains voltage or use it to monitor a live tank. The electronics (board and USB supply) must stay dry and high up: only the probe sits on the floor. For a critical area (boiler, floodable cellar) add a certified commercial leak detector.',
+			photos: [PHOTO_PROBE.en, PHOTO_BOARD.en],
 			materials: [
 				{ name: 'ESP32-C6-DevKitC-1', qty: 1, note: 'Control board (see the box above).', productId: 'esp32-c6-devkitc' },
-				{ name: 'Analog water probe module (bare traces)', qty: 1, note: 'Analog AO output: the value changes when water bridges the traces. Bare traces eventually oxidise: plan to replace the probe.', q: true },
+				{
+					name: 'Analog water probe module (bare traces)',
+					qty: 1,
+					note: 'Analog AO output: the value changes when water bridges the traces. Bare traces eventually oxidise: plan to replace the probe.',
+					q: true,
+					goIds: { en: 'az-us-0589bdcca7', uk: 'az-gb-66bbcf27c4', ca: 'az-ca-45c26f8d92', us: 'az-us-0589bdcca7' },
+				},
 				{ name: '3-core extension wire', qty: '1 to 3 m', note: 'Lets you put the probe on the floor and the board higher, away from splashes.' },
 			],
-			smallMaterials: [],
+			smallMaterials: [
+				{
+					name: 'Smart plug (optional)',
+					qty: 1,
+					note: 'Cut power to the washing machine or dishwasher from Home Assistant when the leak trips.',
+					goIds: { en: 'az-us-80e3b71c16', uk: 'az-gb-42c2470a69', ca: 'az-ca-0dca73b174', us: 'az-us-80e3b71c16' },
+				},
+			],
 			steps: [
 				{
 					title: 'Wire the probe',
@@ -243,6 +460,7 @@ export const project = {
 				'Typical automation: on detection, send a priority phone notification and cut the smart plug of the washing machine or dishwasher.',
 				'Add “Leak probe level” to a dashboard to follow probe drift and spot oxidation.',
 			],
+			haAutomationYaml: haYamlEn,
 			troubleshooting: [
 				{ problem: 'Permanent false alarm', solution: 'The threshold is too low or the traces are damp or oxidised. Dry and clean the probe, re-measure the dry value and raise “upper”.' },
 				{ problem: 'The value never changes', solution: 'The S/AO pin is not on GPIO2, or the probe is not powered while measuring. Check GPIO18 on the + and raise the delay to 500 ms.' },
@@ -258,9 +476,7 @@ export const project = {
 		de: {
 			title: `Wasserlecksensor ESP32 ESPHome`,
 			description:
-				
-				
-				`Wasserleck an Home Assistant melden: Sonde, ESP32-C6, ESPHome, Verdrahtung, YAML und Automatisierungen. Material, GPIO-Plan, ESPHome-YAML und Home Assistan`,
+				`Wasserleck an Home Assistant melden: Sonde, ESP32-C6, ESPHome, Verdrahtung, YAML und Automatisierungen. Material, GPIO-Plan, ESPHome-YAML und Home Assistant.`,
 			h1: 'Wasserleckagesensor',
 			objective:
 				'Sie legen eine Sonde auf den Boden unter eine Waschmaschine, einen Warmwasserspeicher oder ein Spülbecken und erhalten in Home Assistant, der Software, die Ihre vernetzten Geräte vereint, eine Warnung, sobald Wasser die Leiterbahnen der Sonde überbrückt. Ein ESP32, eine kleine Elektronikplatine mit WLAN, fragt sie nur alle 30 Sekunden ab und versorgt sie nur während der Messung mit Strom, was das Korrodieren der Metallbahnen hinauszögert.',
@@ -273,12 +489,26 @@ export const project = {
 			],
 			safety:
 				'Der Sensor läuft mit 3,3 V; niemals an Netzspannung anschließen oder zur Überwachung eines spannungsführenden Behälters verwenden. Die Elektronik (Platine und USB-Netzteil) bleibt trocken und erhöht: Nur die Sonde liegt am Boden. In kritischen Bereichen (Heizkessel, überflutbarer Keller) zusätzlich einen zertifizierten Leckagemelder aus dem Handel einsetzen.',
+			photos: [PHOTO_PROBE.de, PHOTO_BOARD.de],
 			materials: [
 				{ name: 'ESP32-C6-DevKitC-1', qty: 1, note: 'Steuerplatine (siehe Kasten oben).', productId: 'esp32-c6-devkitc' },
-				{ name: 'Analoges Wassersonden-Modul (blanke Leiterbahnen)', qty: 1, note: 'Analogausgang AO: Der Wert ändert sich, wenn Wasser die Bahnen überbrückt. Blanke Bahnen oxidieren irgendwann: Ersatz einplanen.', q: true },
+				{
+					name: 'Analoges Wassersonden-Modul (blanke Leiterbahnen)',
+					qty: 1,
+					note: 'Analogausgang AO: Der Wert ändert sich, wenn Wasser die Bahnen überbrückt. Blanke Bahnen oxidieren irgendwann: Ersatz einplanen.',
+					q: true,
+					goIds: { de: 'az-de-091a99df86' },
+				},
 				{ name: 'Dreiadrige Verlängerungsleitung', qty: '1 bis 3 m', note: 'Sonde am Boden, Platine höher und spritzwassergeschützt.' },
 			],
-			smallMaterials: [],
+			smallMaterials: [
+				{
+					name: 'Smarte Steckdose (optional)',
+					qty: 1,
+					note: 'Waschmaschine oder Geschirrspüler per Home Assistant abschalten, sobald der Alarm auslöst.',
+					goIds: { de: 'az-de-e98083c4ef' },
+				},
+			],
 			steps: [
 				{
 					title: 'Sonde verdrahten',
@@ -316,6 +546,7 @@ export const project = {
 				'Typische Automatisierung: Bei Erkennung eine priorisierte Handy-Benachrichtigung senden und die smarte Steckdose von Waschmaschine oder Geschirrspüler abschalten.',
 				'„Leak probe level“ ins Dashboard legen, um die Drift der Sonde zu verfolgen und Oxidation zu erkennen.',
 			],
+			haAutomationYaml: haYamlDe,
 			troubleshooting: [
 				{ problem: 'Dauerhafter Fehlalarm', solution: 'Der Schwellwert ist zu niedrig oder die Bahnen sind feucht oder oxidiert. Sonde trocknen und reinigen, den Trockenwert neu messen und „upper“ erhöhen.' },
 				{ problem: 'Wert ändert sich nie', solution: 'Der Pin S/AO liegt nicht an GPIO2 oder die Sonde wird während der Messung nicht versorgt. GPIO18 am + prüfen und die Wartezeit auf 500 ms erhöhen.' },
@@ -331,8 +562,6 @@ export const project = {
 		it: {
 			title: `Sensore perdita acqua ESP32 ESPHome`,
 			description:
-				
-				
 				`Avvisate Home Assistant in caso di perdita: sonda, ESP32-C6, ESPHome, cablaggio, YAML e automazioni. Materiale, schema GPIO, YAML ESPHome e Home Assistant.`,
 			h1: 'Sensore di perdite d’acqua',
 			objective:
@@ -346,12 +575,26 @@ export const project = {
 			],
 			safety:
 				'Il sensore funziona a 3,3 V; non va mai collegato alla tensione di rete né usato per sorvegliare un serbatoio in tensione. L’elettronica (scheda e alimentatore USB) deve restare all’asciutto e in alto: solo la sonda sta a terra. Per una zona critica (caldaia, cantina allagabile) aggiungete un rilevatore di perdite certificato in commercio.',
+			photos: [PHOTO_PROBE.it, PHOTO_BOARD.it],
 			materials: [
 				{ name: 'ESP32-C6-DevKitC-1', qty: 1, note: 'Scheda di comando (vedi il riquadro sopra).', productId: 'esp32-c6-devkitc' },
-				{ name: 'Modulo sonda d’acqua analogica (piste nude)', qty: 1, note: 'Uscita analogica AO: il valore cambia quando l’acqua collega le piste. Le piste prima o poi si ossidano: prevedete la sostituzione.', q: true },
+				{
+					name: 'Modulo sonda d’acqua analogica (piste nude)',
+					qty: 1,
+					note: 'Uscita analogica AO: il valore cambia quando l’acqua collega le piste. Le piste prima o poi si ossidano: prevedete la sostituzione.',
+					q: true,
+					goIds: { it: 'az-it-84f0ec33bc' },
+				},
 				{ name: 'Prolunga a 3 conduttori', qty: 'da 1 a 3 m', note: 'Permette di mettere la sonda a terra e la scheda più in alto, al riparo dagli schizzi.' },
 			],
-			smallMaterials: [],
+			smallMaterials: [
+				{
+					name: 'Presa smart (opzionale)',
+					qty: 1,
+					note: 'Per spegnere lavatrice o lavastoviglie da Home Assistant alla prima allerta.',
+					goIds: { it: 'az-it-85d4474205' },
+				},
+			],
 			steps: [
 				{
 					title: 'Cablare la sonda',
@@ -389,6 +632,7 @@ export const project = {
 				'Automazione tipica: al rilevamento inviare una notifica prioritaria al telefono e spegnere la presa smart di lavatrice o lavastoviglie.',
 				'Aggiungete «Leak probe level» alla dashboard per seguire la deriva della sonda e accorgervi dell’ossidazione.',
 			],
+			haAutomationYaml: haYamlIt,
 			troubleshooting: [
 				{ problem: 'Falso allarme permanente', solution: 'La soglia è troppo bassa o le piste sono umide o ossidate. Asciugate e pulite la sonda, rimisurate il valore a secco e alzate «upper».' },
 				{ problem: 'Il valore non cambia mai', solution: 'Il pin S/AO non è su GPIO2 o la sonda non è alimentata durante la misura. Controllate GPIO18 sul + e portate il ritardo a 500 ms.' },
@@ -404,8 +648,6 @@ export const project = {
 		es: {
 			title: `Detector fuga de agua ESP32 ESPHome`,
 			description:
-				
-				
 				`Avisa a Home Assistant ante una fuga: sonda, ESP32-C6, ESPHome, cableado, YAML y automatizaciones. Material, esquema GPIO, YAML ESPHome y Home Assistant.`,
 			h1: 'Detector de fugas de agua',
 			objective:
@@ -419,12 +661,26 @@ export const project = {
 			],
 			safety:
 				'El sensor funciona a 3,3 V; no debe conectarse nunca a la tensión de red ni usarse para vigilar un depósito con tensión. La electrónica (placa y fuente USB) debe quedar seca y en alto: solo la sonda va en el suelo. Para una zona crítica (caldera, sótano inundable) añade un detector de fugas certificado del mercado.',
+			photos: [PHOTO_PROBE.es, PHOTO_BOARD.es],
 			materials: [
 				{ name: 'ESP32-C6-DevKitC-1', qty: 1, note: 'Placa de control (véase el recuadro de arriba).', productId: 'esp32-c6-devkitc' },
-				{ name: 'Módulo sonda de agua analógica (pistas desnudas)', qty: 1, note: 'Salida analógica AO: el valor cambia cuando el agua une las pistas. Las pistas acaban oxidándose: prevé cambiar la sonda.', q: true },
+				{
+					name: 'Módulo sonda de agua analógica (pistas desnudas)',
+					qty: 1,
+					note: 'Salida analógica AO: el valor cambia cuando el agua une las pistas. Las pistas acaban oxidándose: prevé cambiar la sonda.',
+					q: true,
+					goIds: { es: 'az-es-95f3b83fbe' },
+				},
 				{ name: 'Alargador de 3 conductores', qty: '1 a 3 m', note: 'Permite poner la sonda en el suelo y la placa en alto, a salvo de salpicaduras.' },
 			],
-			smallMaterials: [],
+			smallMaterials: [
+				{
+					name: 'Enchufe inteligente (opcional)',
+					qty: 1,
+					note: 'Cortar la lavadora o el lavavajillas desde Home Assistant en cuanto salte la alerta.',
+					goIds: { es: 'az-es-4b743e457a' },
+				},
+			],
 			steps: [
 				{
 					title: 'Cablear la sonda',
@@ -462,6 +718,7 @@ export const project = {
 				'Automatización típica: al detectar, enviar una notificación prioritaria al móvil y cortar el enchufe inteligente de la lavadora o del lavavajillas.',
 				'Añade «Leak probe level» al panel para seguir la deriva de la sonda y detectar la oxidación.',
 			],
+			haAutomationYaml: haYamlEs,
 			troubleshooting: [
 				{ problem: 'Falsa alarma permanente', solution: 'El umbral es demasiado bajo o las pistas están húmedas u oxidadas. Seca y limpia la sonda, vuelve a medir el valor en seco y sube «upper».' },
 				{ problem: 'El valor no cambia nunca', solution: 'El pin S/AO no está en GPIO2 o la sonda no recibe alimentación durante la medida. Revisa GPIO18 en el + y sube el retardo a 500 ms.' },

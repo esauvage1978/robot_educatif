@@ -1,49 +1,51 @@
 export const QUIZ_PAGE_EN = {
 	title: 'Which educational robot fits this age?',
 	description:
-		'Three questions — age, screen or no screen, budget — then a robot to start with, links to our buying guides, and an Amazon button for today’s price.',
+		'Three questions — age, screen or no screen, budget — then a robot to start with, links to our buying guides, and Amazon /go/ buttons.',
 	intro:
-		'Pick an age, say whether you want coding **without a screen** (buttons and cards) or **with a tablet or computer** (Scratch, mBlock, Python), and set a rough budget. The quiz suggests one robot, a couple of alternatives, and links to our [2026 buying guides](/en/best-programmable-robot-for-kids/). Use broad dollar bands below — confirm today’s price on Amazon.com.',
+		'Pick an age, say whether you want coding **without a screen** (buttons and cards) or **with a tablet or computer** (Scratch, mBlock, Python), and set a rough budget. The quiz suggests one robot, a couple of alternatives, and links to our [2026 buying guides](/en/best-programmable-robot-for-kids/).',
 };
 
 export const QUIZ_QUESTIONS_EN = {
 	age: {
 		label: 'Child’s age',
+		icon: '🎂',
 		options: [
-			{ id: '4-6', label: '4 to 6' },
-			{ id: '7-9', label: '7 to 9' },
-			{ id: '10-13', label: '10 to 13' },
-			{ id: '14+', label: '14 and up' },
+			{ id: '4-6', label: '4 to 6', icon: '🧒' },
+			{ id: '7-9', label: '7 to 9', icon: '📘' },
+			{ id: '10-13', label: '10 to 13', icon: '🎒' },
+			{ id: '14+', label: '14 and up', icon: '🚀' },
 		],
 	},
 	screen: {
 		label: 'Screen or no screen?',
+		icon: '📱',
 		options: [
-			{ id: 'no-screen', label: 'No screen (buttons, cards, or blocks on the robot)' },
-			{ id: 'tablet', label: 'With a tablet or computer (Scratch, mBlock…)' },
-			{ id: 'either', label: 'Either is fine' },
+			{ id: 'no-screen', label: 'No screen (physical coding)', icon: '🎯' },
+			{ id: 'tablet', label: 'Tablet or computer (Scratch, mBlock…)', icon: '💻' },
+			{ id: 'either', label: 'Either is fine', icon: '✨' },
 		],
 	},
 	budget: {
 		label: 'Rough budget',
+		icon: '💷',
 		options: [
-			{ id: 'lt100', label: 'Under about $110' },
-			{ id: '100-200', label: 'About $110 to $220' },
-			{ id: '200-500', label: 'About $220 to $550' },
-			{ id: '500+', label: 'Over about $550' },
+			{ id: 'lt100', label: 'Under about $110', icon: '🪙' },
+			{ id: '100-200', label: 'About $110 to $220', icon: '💳' },
+			{ id: '200-500', label: 'About $220 to $550', icon: '🎁' },
+			{ id: '500+', label: 'Over about $550', icon: '🏆' },
 		],
 	},
 };
 
-/** Same recommendation ids as the French quiz. href points at the English guide when one exists. */
+/** Same ids as French quiz; hrefs point to English guides when available. */
 export const QUIZ_RESULTS_EN = {
 	'tale-bot': {
-		productId: null,
+		productId: 'tale-bot-pro',
 		name: 'Tale-Bot Pro (Matatalab)',
 		ages: '4–8',
 		langs: 'Buttons / story cards',
 		href: '/en/matatalab-tale-bot-educational-robot/',
-		asin: 'B09LYTM5BC',
 		summary: 'A strong fit for preschool and the first year of school: stories and cards, no screen required.',
 	},
 	'code-and-go': {
@@ -70,13 +72,13 @@ export const QUIZ_RESULTS_EN = {
 		href: '/en/codey-rocky-makeblock/',
 		summary: 'Playful, with built-in sensors, and a gentle bridge into Scratch.',
 	},
-	mbot: {
-		productId: 'mbot',
-		name: 'Makeblock mBot',
-		ages: '8–12',
-		langs: 'Scratch / Arduino',
-		href: '/en/mbot-my-first-educational-robot/',
-		summary: 'The classroom classic: quick to build, and plenty of mBlock projects.',
+	'elegoo-penguin': {
+		productId: 'elegoo-penguin',
+		name: 'ELEGOO Penguin Bot',
+		ages: '8–14',
+		langs: 'Arduino C (step by step)',
+		href: '/en/elegoo-brand/',
+		summary: 'Lower price, fun build — a good step before a robot-car kit.',
 	},
 	mbot2: {
 		productId: 'mbot2',

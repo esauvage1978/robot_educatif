@@ -21,7 +21,7 @@ export const guideRobotEnfant5Ans: GuideTemplate = {
 	answer: {
 		title: 'La réponse en 30 secondes',
 		html:
-			"Choisissez un robot <strong>programmable sans écran</strong> : l'enfant appuie sur des flèches pour lui donner une suite de déplacements, puis lance le parcours et regarde le résultat. <strong>Botley 2.0</strong> convient bien dès 5 ans grâce à ses défis et à sa détection d'obstacles ; <strong>Code &amp; Go</strong> est une porte d'entrée plus douce et moins chère, dès 4 ans.",
+			'À <strong>5 ans</strong>, visez un robot <strong>sans écran</strong> : <strong>Code &amp; Go</strong> (~<strong>68&nbsp;€</strong>) en petit budget, <strong>Botley 2.0</strong> (~<strong>103&nbsp;€</strong>) pour des parcours plus longs. Prérequis : <strong>10–20 minutes</strong> d’attention et un adulte les premières fois. Prix du relevé <strong>19 décembre 2026</strong>.',
 		ctaLabel: 'Découvrir les modèles',
 		ctaHref: '#modeles',
 	},
@@ -73,6 +73,13 @@ export const guideRobotEnfant5Ans: GuideTemplate = {
 				"Une télécommande à flèches pour enregistrer une séquence jusqu'à 150 étapes, un capteur d'obstacles (un petit « œil » qui repère ce qui se trouve devant lui), 40 cartes de programmation, six plaques de jeu et 27 pièces pour construire des obstacles.",
 			toKnow:
 				"Plus cher que la souris Code & Go. Il faut un peu de place au sol, et l'adulte doit accompagner les premières séances pour expliquer les cartes de défis.",
+			partners: [
+				{
+					label: 'Cultura',
+					url: '/go/aw-113876-917273f955/',
+					mid: '113876',
+				},
+			],
 		},
 		{
 			id: 'code-and-go',
@@ -90,6 +97,13 @@ export const guideRobotEnfant5Ans: GuideTemplate = {
 				"Un plateau modulable avec murs, tunnels et cartes défis ; la souris se programme avec des boutons colorés sur son dos. Le principe se comprend en quelques minutes et le prix reste doux.",
 			toKnow:
 				"Pas de capteur : la souris suit exactement les ordres donnés, sans s'adapter. Les enfants à l'aise s'en lassent plus vite, et le labyrinthe comporte de petites pièces à ranger.",
+			partners: [
+				{
+					label: 'Cultura',
+					url: '/go/aw-113876-9f1cc2866b/',
+					mid: '113876',
+				},
+			],
 		},
 	],
 	faqTitle: 'FAQ, questions fréquentes',
@@ -102,7 +116,7 @@ export const guideRobotEnfant5Ans: GuideTemplate = {
 		{
 			question: 'Faut-il un écran ou une tablette ?',
 			answerHtml:
-				"Non. Botley 2.0, Code &amp; Go ou le <a href=\"https://www.amazon.fr/dp/B08BTJFYT3?tag=manuso06-21\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Bee-Bot</a> se programment au sol avec des boutons. Les logiciels à blocs comme Scratch, où l'on assemble des briques de code à l'écran, viennent plutôt vers 7 ou 8 ans. Notre <a href=\"/robot-educatif-sans-ecran-guide/\">guide des robots sans écran</a> détaille les autres options.",
+				"Non. Botley 2.0, Code &amp; Go ou le <a href=\"/go/az-fr-3e59444d8c/\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Bee-Bot</a> se programment au sol avec des boutons. Les logiciels à blocs comme Scratch, où l'on assemble des briques de code à l'écran, viennent plutôt vers 7 ou 8 ans. Notre <a href=\"/robot-educatif-sans-ecran-guide/\">guide des robots sans écran</a> détaille les autres options.",
 		},
 		{
 			question: 'Combien de temps peut-il jouer ?',
@@ -143,8 +157,6 @@ export const guideRobotEnfant5Ans: GuideTemplate = {
 	warningBandHtml:
 		'À 5 ans, visez la simplicité, la réussite rapide et un écran absent ou très encadré. Les prix bougent souvent, surtout avant Noël : ouvrez la fiche le jour de l’achat et vérifiez toujours l’âge indiqué par le fabricant.',
 	readAlsoTitle: 'À lire aussi',
-	// Décision du 29/11/2026 : Cultura, Eurekakids et Makerfire ne vendent pas ces modèles (liens vers une recherche ou une page d'accueil), liens retirés.
-	hidePartnerShopsInPriceBlocks: true,
 	readAlso: [
 		{
 			title: 'Quel robot pour un enfant de 4 ans ?',

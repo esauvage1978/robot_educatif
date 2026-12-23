@@ -7,6 +7,7 @@ import type { ImageMetadata } from 'astro';
 import { SITE_TITLE, PINTEREST_ENABLED, PINTEREST_DOMAIN_VERIFY, ARTICLE_AUTHOR } from '../consts';
 import { withBase } from '../lib/siteUrl';
 import GoogleConsentDefault from './GoogleConsentDefault.astro';
+import RxmAssets from './RxmAssets.astro';
 import { alternateLinksForPath } from '../lib/hreflangAlternates.mjs';
 import { ensureMetaDescription } from '../lib/metaDescription';
 import { disambiguateMarketTitle, enrichShortPageTitle, fitPageTitle } from '../lib/pageTitle';
@@ -73,6 +74,7 @@ const isDe = _p === '/de' || _p.startsWith('/de/');
 const isIt = _p === '/it/' || _p.startsWith('/it/');
 const isEs = _p === '/es/' || _p.startsWith('/es/');
 const isNl = _p === '/nl/' || _p.startsWith('/nl/');
+const isHomeFr = _p === '/' || _p === '';
 ---
 
 <!-- Global Metadata -->
@@ -157,6 +159,8 @@ const isNl = _p === '/nl/' || _p.startsWith('/nl/');
 		)}
 	</>
 )}
+
+<RxmAssets includeFx={isHomeFr} />
 
 <script is:inline>
 	document.documentElement.dataset.theme = 'light';

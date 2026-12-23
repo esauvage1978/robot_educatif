@@ -15,6 +15,7 @@ import {
 } from '../lib/siteToolUrls.mjs';
 import ChristmasBanner from './ChristmasBanner.astro';
 import SiteSearchDialog from './SiteSearchDialog.astro';
+import BlkLogoOfficial from './BlkLogoOfficial.astro';
 import { getSearchConfig, searchLocaleFromPath } from '../lib/siteSearch.mjs';
 
 const _p = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
@@ -309,17 +310,8 @@ const menuCloseLabel = isNl
 
 <header class="site-header" data-pagefind-ignore="all">
 	<nav class="header-bar" aria-label={isNl ? 'Hoofdnavigatie' : isAnglo ? 'Main' : isDe ? 'Hauptnavigation' : isIt ? 'Principale' : isEs ? 'Principal' : 'Principale'}>
-		<a class="brand" href={withBase(homeHref)}>
-			<svg class="brand-mark" width="40" height="40" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
-				<rect x="4" y="8" width="32" height="26" rx="6" fill="none" stroke="currentColor" stroke-width="2" />
-				<circle cx="14" cy="21" r="3" fill="currentColor" />
-				<circle cx="26" cy="21" r="3" fill="currentColor" />
-				<path d="M20 8V3M14 3h12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-				<path d="M8 30h24" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.55" />
-			</svg>
-			<span class="brand-text">
-				<span class="brand-name"><strong>ROBOT</strong> éducatif.</span>
-			</span>
+		<a class="brand brand--logo-official" href={withBase(homeHref)}>
+			<BlkLogoOfficial />
 			<span class="visually-hidden">{SITE_TITLE}</span>
 		</a>
 
@@ -526,37 +518,25 @@ const menuCloseLabel = isNl
 		margin-right: 0.25rem;
 	}
 
-	.brand-mark {
-		flex: none;
-		color: var(--re-mint, #48e5cb);
+	.brand.brand--logo-official {
+		flex-direction: row;
+		align-items: center;
+		gap: 0.55rem;
 	}
 
-	.brand-text {
-		display: flex;
-		flex-direction: column;
-		line-height: 1.05;
-		min-width: 0;
+	.brand .logo-svg,
+	.brand .brand__logo-img.logo-svg {
+		border-radius: 9px;
+		width: auto;
+		height: 58px;
+		max-width: none;
+		object-fit: contain;
+		display: block;
+		flex-shrink: 0;
 	}
 
-	.brand-name {
-		font-family: var(--font-heading);
-		font-weight: 800;
-		font-size: 1.2rem;
-		letter-spacing: -0.04em;
-		white-space: nowrap;
-	}
-
-	.brand-name strong {
-		font-weight: 800;
-	}
-
-	.brand-tagline {
-		margin-top: 0.2rem;
-		font-family: var(--font-mono);
-		font-size: 0.62rem;
-		font-weight: 700;
-		letter-spacing: 0.14em;
-		color: var(--re-mint, #48e5cb);
+	:global(.logo-svg--header) > rect:first-child {
+		fill: transparent;
 	}
 
 	.visually-hidden {
@@ -851,15 +831,6 @@ const menuCloseLabel = isNl
 		outline-offset: 1px;
 	}
 
-	@media (max-width: 780px) {
-		.brand-tagline {
-			display: none;
-		}
-		.brand-name {
-			font-size: 1.05rem;
-		}
-	}
-
 	.mobile-menu-toggle {
 		display: none;
 	}
@@ -950,14 +921,8 @@ const menuCloseLabel = isNl
 	}
 
 	@media (min-width: 1024px) and (max-width: 1440px) {
-		.brand-tagline {
-			display: none;
-		}
 		.brand {
 			margin-right: 0.1rem;
-		}
-		.brand-name {
-			font-size: 1.05rem;
 		}
 		.internal-links :global(a),
 		.nav-dropdown__trigger {
@@ -986,9 +951,9 @@ const menuCloseLabel = isNl
 			display: inline-flex;
 		}
 
-		.brand :global(img) {
-			height: 24px;
-			max-width: min(130px, 34vw);
+		.brand .logo-svg,
+		.brand .brand__logo-img.logo-svg {
+			height: 46px;
 		}
 
 		.header-bar {

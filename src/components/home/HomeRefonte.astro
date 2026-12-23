@@ -10,13 +10,15 @@ import { HOME_UNIVERS } from '../../data/homeUniversI18n.mjs';
 import { homeAccueilV2, HOME_V2_LEARN_INDEX } from '../../data/homeAccueilV2I18n.mjs';
 import { activeSeason } from '../../data/seasonal.mjs';
 import EdImg from './EdImg.astro';
-import ProductCardRe from '../ProductCardRe.astro';
+import RxmProductPick from '../RxmProductPick.astro';
+import RxmAssets from '../partenaires/RxmAssets.astro';
 import HomeSmartHome from '../HomeSmartHome.astro';
 import SiteQuickAccess from '../SiteQuickAccess.astro';
 import FormattedDate from '../FormattedDate.astro';
 import Mascot from '../Mascot.astro';
 import ReIcon from '../icons/ReIcon.astro';
 import HomeVisualDecor from './HomeVisualDecor.astro';
+import HomeHero2 from './HomeHero2.astro';
 
 export interface LatestItem {
 	href: string;
@@ -36,8 +38,11 @@ interface Props {
 	quickToc?: { href: string; label: string }[];
 	products?: any[];
 	latest?: LatestItem[];
+	/** Accueil FR : hero catalogue hero2 (natif) */
+	useHero2?: boolean;
 }
-const { lang, h1, h1Em, h1After, guideCount, hero, products = [], latest = [], quickToc = [] } = Astro.props;
+const { lang, h1, h1Em, h1After, guideCount, hero, products = [], latest = [], quickToc = [], useHero2 = false } =
+	Astro.props;
 const t = HOME_RE[lang] || HOME_RE.en;
 const v2 = homeAccueilV2(lang, { quizHref: t.hero.cta1Href, compareHref: t.products?.allHref });
 const univers = HOME_UNIVERS[lang] || HOME_UNIVERS.en;
@@ -74,7 +79,10 @@ const trustBlocks = v2.trust || [];
 const latestAllHref = t.latest?.allHref;
 const latestAllLabel = t.latest?.all;
 ---
-<section class="rh rh--visual" aria-labelledby="rh-title">
+<section class:list={['rh', 'rh--visual', useHero2 && 'rh--hero2']} aria-labelledby="rh-title">
+	{useHero2 ? (
+		<HomeHero2 />
+	) : (
 	<div class="rh__banner">
 		<HomeVisualDecor />
 		<div class="rh__banner-in">
@@ -160,6 +168,7 @@ const latestAllLabel = t.latest?.all;
 			</div>
 		</div>
 	</div>
+	)}
 	<nav class="rh__univers" aria-label={univers.title}>
 		<ul class="rh__univers-row">
 			{univers.items.map((u, i) => {
@@ -202,45 +211,45 @@ const latestAllLabel = t.latest?.all;
 {heartProducts.length > 0 && (
 	<section class="rs rs--alt rs--picks rs--hearts" aria-labelledby="rp-hearts-title" data-home-products>
 		<div class="rs__in">
-			<header class="rs__head rs__head--visual">
-				<span class="rs__icon-badge rs__icon-badge--heart" aria-hidden="true"><ReIcon name="heart" size={26} /></span>
-				<div class="rs__head-copy">
-					<span class="rs__spark" aria-hidden="true">✦</span>
-					<p class="rs__kicker">{v2.heartsKicker}</p>
-					<h2 id="rp-hearts-title"><span class="rs__hl rs__hl--mint">{v2.heartsTitle}</span></h2>
-					<p>{v2.heartsLead}</p>
-				</div>
-				<a class="re-link rs__head-link" href={withBase(v2.priceDropsHref)}>{v2.productsPriceDrops} →</a>
+			<header class="rs__head">
+				<h2 id="rp-hearts-title">{v2.heartsTitle}</h2>
+				<p>{v2.heartsLead}</p>
 			</header>
 			<p class="rp__disc">{t.products?.disclosure}</p>
-			<div class="rp__carousel" tabindex="0">
-				<ul class="rp rp--visual rp--carousel product-grid">
-					{heartProducts.map((p, i) => (
-						<li>
-							<span class="rp__flag">{p.tags?.length ? (t.products?.tags[p.tags[0]] || v2.flagRobot) : v2.flagRobot}</span>
-							<ProductCardRe
-								visual
+			<RxmAssets />
+			<div class="rx rxm-prods home-rxm-hearts">
+				<div class:list={['cmp', 'rx-picks', `rxm-n${heartProducts.length}`]}>
+					{heartProducts.map((p, i) => {
+						const tagKey = p.tags?.[0];
+						const badge = tagKey ? (t.products?.tags[tagKey] || '') : '';
+						const metaParts = [p.ages, Array.isArray(p.langs) && p.langs.length ? p.langs.join(', ') : ''].filter(Boolean);
+						const when =
+							p.price && p.priceDate
+								? `${t.products?.priceOn || ''} ${p.priceDate}`.trim()
+								: p.priceDate || '';
+						return (
+							<RxmProductPick
+								variant={i % 2 === 0}
+								brand={p.brand || ''}
 								name={p.name}
+								badge={badge}
 								image={p.image}
-								ages={p.ages}
-								agesLabel={t.products?.ages || ''}
-								summary={p.summary}
-								facts={(p.facts || []).slice(0, 1)}
-								codeLabel={t.products?.code}
-								langs={p.langs}
-								tags={(p.tags || []).map((k: string) => t.products?.tags[k]).filter(Boolean)}
+								imageAlt={p.name}
+								imageHref={p.href}
+								imageRel={p.rel}
+								meta={metaParts.join(' · ')}
+								checks={(p.facts || []).slice(0, 2)}
+								price={p.price}
+								when={when}
+								amazonHref={p.href}
+								amazonLabel={t.products?.buy || 'Voir sur Amazon'}
+								amazonRel={p.rel}
 								guideHref={productGuides[p.key]}
 								guideLabel={t.products?.guide}
-								buyHref={p.href}
-								buyLabel={t.products?.buy}
-								buyRel={p.rel}
-								price={p.price}
-								priceDate={p.priceDate}
-								priceOnLabel={t.products?.priceOn}
 							/>
-						</li>
-					))}
-				</ul>
+						);
+					})}
+				</div>
 			</div>
 		</div>
 	</section>
@@ -778,9 +787,22 @@ const latestAllLabel = t.latest?.all;
 	.rh__toc-in a { color: var(--re-mint-strong); text-decoration: none; font-weight: 600; }
 	.rh__toc-in a:hover { text-decoration: underline; }
 	.rp--carousel { flex-wrap: nowrap; }
-	.rp__carousel { overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; padding-bottom: 0.35rem; }
-	.rp__carousel .rp--carousel li { flex: 0 0 min(280px, 88vw); scroll-snap-align: start; }
-	.rp__carousel .rp--carousel { display: flex; gap: 1rem; }
+	.home-rxm-hearts {
+		margin-top: 0.25rem;
+	}
+	.rs--hearts .rx-picks.rxm-n4 {
+		grid-template-columns: repeat(4, minmax(0, 1fr));
+	}
+	@media (max-width: 1100px) {
+		.rs--hearts .rx-picks.rxm-n4 {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+	}
+	@media (max-width: 560px) {
+		.rs--hearts .rx-picks.rxm-n4 {
+			grid-template-columns: 1fr;
+		}
+	}
 	.rs--compact { padding: clamp(1.25rem, 2.5vw, 2rem) clamp(1rem, 4vw, 2rem); }
 	.rs--picks.rs--compact .rp { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 	.rs--picks.rs--compact .pc--visual .pc__media img { max-height: 156px; }

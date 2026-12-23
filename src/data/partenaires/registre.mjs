@@ -3,17 +3,34 @@ import path from 'node:path';
 import { racineProjet } from '../../lib/racine-projet.mjs';
 import { lireRegistre, partenairesPublies } from '../../../public/cron/partenaires-md.mjs';
 import { LANGS, PREFIX } from './site.mjs';
+import { srcLogoPartenaire } from './partnerLogo.mjs';
+import {
+	LOCALES_FICHES,
+	partenairePourLocale,
+	prefixPourLocale,
+	slugsPourLocale,
+	cheminFichePartenaire,
+} from './marcheLocale.mjs';
 
-export { LANGS, PREFIX };
+export { LANGS, PREFIX, LOCALES_FICHES, partenairePourLocale, prefixPourLocale, slugsPourLocale, cheminFichePartenaire };
 
 const root = racineProjet();
 const markdown = fs.readFileSync(path.join(root, 'PARTENAIRES.md'), 'utf8');
 export const PUBLIES = partenairesPublies(lireRegistre(markdown));
 export const SLUGS = PUBLIES.map((p) => p.slug);
 
+const HUB_LANGS = [...LANGS, 'uk', 'ca'];
 export const PAIRES_PARTENAIRES = [
-  Object.fromEntries(LANGS.map((l) => [l, PREFIX[l]])),
-  ...PUBLIES.map((p) => Object.fromEntries(LANGS.map((l) => [l, `${PREFIX[l]}${p.slug}/`]))),
+  Object.fromEntries(
+    HUB_LANGS.filter((l) => prefixPourLocale(l)).map((l) => [l, prefixPourLocale(l)]),
+  ),
+  ...PUBLIES.map((p) => {
+    const row = {};
+    for (const l of HUB_LANGS) {
+      if (partenairePourLocale(p, l)) row[l] = `${prefixPourLocale(l)}${p.slug}/`;
+    }
+    return row;
+  }).filter((row) => Object.keys(row).length > 0),
 ];
 
 export function paireDe(pathname) {
@@ -22,7 +39,10 @@ export function paireDe(pathname) {
 }
 
 export function defautMarche(lang) {
-  return lang === 'en' ? '' : lang;
+  if (lang === 'en') return '';
+  if (lang === 'uk') return 'uk';
+  if (lang === 'ca') return 'ca';
+  return lang;
 }
 
 const PAYS = {
@@ -46,7 +66,7 @@ export function textes(lang) {
       titreFiche: (nom) => `${nom}, partenaire`,
       descriptionFiche: (nom, marche) => `${nom} figure parmi les partenaires du site pour le marché ${paysDe('fr', marche)}.`,
       chapo: (nom, marche) => `${nom} figure parmi les partenaires du site pour le marché ${paysDe('fr', marche)}.`,
-      intro: 'Chaque fiche correspond à un partenariat accepté. Le filtre retient le pays de la page, les programmes européens et les programmes internationaux.',
+      intro: 'Chaque fiche correspond à un partenariat accepté pour le marché français. Seuls les partenaires France sont listés ici.',
       tous: 'Tous',
       marcheLabel: 'Pays',
       familleLabel: 'Type',
@@ -62,6 +82,10 @@ export function textes(lang) {
       autres: 'Le même partenaire sur d’autres marchés',
       affiliation: 'Comment le site parle de ses liens commerciaux',
       vide: 'Aucun partenaire accepté n’est encore publié.',
+      heroSubtitle:
+        'Marques et revendeurs avec lesquels nous travaillons — fiches détaillées, liens officiels et références sur le site.',
+      voirFiche: 'Voir la fiche →',
+      comptePartenaires: (n) => `${n} partenaire${n > 1 ? 's' : ''}`,
     },
     en: {
       titreIndex: 'Partners — robot-educatif.info',
@@ -71,7 +95,7 @@ export function textes(lang) {
       descriptionFiche: (nom, marche) => `${nom} is one of the site’s partners for the ${paysDe('en', marche)} market.`,
       chapo: (nom, marche) => `${nom} is one of the site’s partners for the ${paysDe('en', marche)} market.`,
       intro:
-        'robot-educatif.info lists each accepted partnership on its own page. Use the filter for country, European programmes, or international retailers — then open a profile for shop links and related articles.',
+        'Each profile is an accepted affiliate partnership for the US or international market covered in English. Use the filter by country, then open a partner for shop links and featured products.',
       tous: 'All',
       marcheLabel: 'Country',
       familleLabel: 'Type',
@@ -87,6 +111,10 @@ export function textes(lang) {
       autres: 'The same partner on other markets',
       affiliation: 'How this site uses commercial links',
       vide: 'No accepted partner is published yet.',
+      heroSubtitle:
+        'Brands and retailers we work with — partner profiles, official shop links, and where they appear on the site.',
+      voirFiche: 'View profile →',
+      comptePartenaires: (n) => `${n} partner${n === 1 ? '' : 's'}`,
     },
     de: {
       titreIndex: 'Partner',
@@ -110,6 +138,10 @@ export function textes(lang) {
       autres: 'Derselbe Partner auf anderen Märkten',
       affiliation: 'Wie die Website mit Werbelinks umgeht',
       vide: 'Noch kein angenommener Partner ist veröffentlicht.',
+      heroSubtitle:
+        'Marken und Händler mit Partnerschaft — Profilseiten, offizielle Shops und Erwähnungen auf der Website.',
+      voirFiche: 'Zum Profil →',
+      comptePartenaires: (n) => `${n} Partner`,
     },
     it: {
       titreIndex: 'Partner',
@@ -133,6 +165,10 @@ export function textes(lang) {
       autres: 'Lo stesso partner su altri mercati',
       affiliation: 'Come il sito usa i link commerciali',
       vide: 'Nessun partner accettato è ancora pubblicato.',
+      heroSubtitle:
+        'Marchi e rivenditori partner — schede, link ufficiali e riferimenti sul sito.',
+      voirFiche: 'Vai alla scheda →',
+      comptePartenaires: (n) => `${n} partner`,
     },
     es: {
       titreIndex: 'Socios',
@@ -156,6 +192,10 @@ export function textes(lang) {
       autres: 'El mismo socio en otros mercados',
       affiliation: 'Cómo el sitio usa los enlaces comerciales',
       vide: 'Todavía no hay un socio aceptado publicado.',
+      heroSubtitle:
+        'Marcas y tiendas asociadas — fichas, enlaces oficiales y menciones en el sitio.',
+      voirFiche: 'Ver la ficha →',
+      comptePartenaires: (n) => `${n} socio${n === 1 ? '' : 's'}`,
     },
     nl: {
       titreIndex: 'Partners — samenwerkingen per markt',
@@ -180,9 +220,14 @@ export function textes(lang) {
       autres: 'Dezelfde partner op andere markten',
       affiliation: 'Hoe de site commerciële links gebruikt',
       vide: 'Er is nog geen aanvaarde partner gepubliceerd.',
+      heroSubtitle:
+        'Merken en winkels met een partnerschap — profielen, officiële links en vermeldingen op de site.',
+      voirFiche: 'Bekijk profiel →',
+      comptePartenaires: (n) => `${n} partner${n === 1 ? '' : 's'}`,
     },
   };
-  return L[lang] || L.fr;
+  const key = lang === 'uk' || lang === 'ca' ? 'en' : lang;
+  return L[key] || L.fr;
 }
 
 export function dateAffichee(valeur, lang) {
@@ -197,11 +242,8 @@ export function dateAffichee(valeur, lang) {
 }
 
 export function logoDe(slug) {
-  const dir = path.join(root, 'public', 'images', 'partenaires');
-  for (const ext of ['svg', 'png', 'webp']) {
-    if (fs.existsSync(path.join(dir, `${slug}.${ext}`))) return `/images/partenaires/${slug}.${ext}`;
-  }
-  return '';
+  const p = PUBLIES.find((x) => x.slug === slug);
+  return srcLogoPartenaire(slug, p?.groupe);
 }
 
 export function metaPage(lang, slug) {

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" role="img" aria-label="Hero Wars">
+  <defs>
+    <linearGradient id="hwg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3d2a7a"/>
+      <stop offset="100%" stop-color="#1a284f"/>
+    </linearGradient>
+  </defs>
+  <text x="100" y="22" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-size="15" font-weight="800" fill="url(#hwg)">HERO WARS</text>
+  <text x="100" y="38" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-size="9" font-weight="700" fill="#c9a227" letter-spacing="0.12em">FRANCE</text>
+</svg>

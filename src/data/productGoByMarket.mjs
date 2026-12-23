@@ -200,5 +200,14 @@ export const PRODUCT_GO_BY_MARKET = {
     "ca": "/go/az-ca-5e68de934f/",
     "us": "/go/az-us-5d0ef9ff1c/",
     "nl": "/go/az-nl-aa1091e9fa/"
+  },
+  "esp32-c6-devkitc": {
+    "fr": "/go/az-fr-11e25c280d/",
+    "de": "/go/az-de-9e3a6b6179/",
+    "es": "/go/az-es-221f1f1ecb/",
+    "it": "/go/az-it-020e47fe31/",
+    "uk": "/go/az-gb-2f6b31ae5a/",
+    "ca": "/go/az-ca-45c26f8d92/",
+    "us": "/go/az-us-640fafff7a/"
   }
 };

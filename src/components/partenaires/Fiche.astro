@@ -2,8 +2,21 @@
 interface Props { lang: string; slug: string }
 const { lang, slug } = Astro.props;
 import './partenaires.css';
-import { PUBLIES, PREFIX, textes, logoDe, articlesPour, editorialPour, liensUtiles, dateAffichee, paysDe } from '../../data/partenaires/registre.mjs';
+import PartnerLogo from './PartnerLogo.astro';
+import PartnerRxmTitle from './PartnerRxmTitle.astro';
+import RxmProductPick from '../RxmProductPick.astro';
+import { etiquettePartenaire } from '../../data/partenaires/partnerBlurbs.mjs';
+import {
+	PUBLIES,
+	PREFIX,
+	textes,
+	articlesPour,
+	paysDe,
+	cheminFichePartenaire,
+	partenairePourLocale,
+} from '../../data/partenaires/registre.mjs';
 import { FICHE_COPY, FICHE_GO_LINKS } from '../../data/partenaires/ficheEditorial.mjs';
+import { enrichirFiche } from '../../data/partenaires/ficheDonnees.mjs';
 import { withBase } from '../../lib/siteUrl';
 
 const t = textes(lang);
@@ -12,202 +25,128 @@ const langue = (lang in PREFIX ? lang : 'fr') as keyof typeof PREFIX;
 const index = PREFIX[langue];
 const p = PUBLIES.find((x) => x.slug === slug);
 if (!p) throw new Error(`partenaire inconnu : ${slug}`);
-const articles = [...articlesPour(p, lang), ...editorialPour(p, lang)];
-const utiles = liensUtiles(lang);
+if (!partenairePourLocale(p, lang)) {
+  throw new Error(`partenaire ${slug} hors marché pour la locale ${lang}`);
+}
+const articles = articlesPour(p, lang);
 const voisins = PUBLIES.filter((x) => x.groupe === p.groupe && x.slug !== p.slug);
-const logo = logoDe(p.slug);
-const quand = dateAffichee(p.date, lang);
-const accueil = lang === 'fr' ? '/' : `/${lang}/`;
-const goHref = FICHE_GO_LINKS[p.slug];
-const shopHref = goHref ? withBase(goHref) : p.bouton;
-const showNoPriceFaq = !shopHref;
+const filAccueil = lang === 'fr' ? '/' : `/${lang}/`;
+const tag = etiquettePartenaire(p, lang);
+
+const fiche = enrichirFiche(p, lang, paysDe(lang, p.marche));
+const goHref = FICHE_GO_LINKS[p.slug] || fiche.boutiqueGoHref;
+const shopHref = goHref ? withBase(goHref) : p.bouton ? withBase(p.bouton) : '';
 const shopLabel =
 	p.slug === 'outin-germany' ? c.goOutin : p.slug === 'wirkaufens-de' ? c.goWirkaufens : p.amazon ? t.prix : t.voir(p.nom);
-const familleLabel = p.famille === 'revendeur' ? t.revendeurs : t.marques;
+const siteOfficiel = p.officiel || '';
+const fallbackImg = withBase('/images/mascotte/b0t-idee.webp');
 ---
 
-<div class="pp">
-  <p class="pp-fil"><a href={accueil}>{t.accueil}</a> · <a href={index}>{t.titreIndex}</a></p>
-  <h1>{p.nom}</h1>
-  <p class="pp-chapo">{t.chapo(p.nom, p.marche)}</p>
+<div class="pp pp-fiche rx">
+  <p class="pp-fil"><a href={filAccueil}>{t.accueil}</a> · <a href={index}>{t.titreIndex}</a></p>
 
-  <nav class="pp-sommaire" aria-label={c.tocAria}>
-    <ul>
-      <li><a href="#pp-role">{c.roleTitle}</a></li>
-      <li><a href="#pp-table">{c.tableTitle}</a></li>
-      {articles.length > 0 && <li><a href="#pp-articles">{t.articles}</a></li>}
-      <li><a href="#pp-faq">{c.faqTitle}</a></li>
-    </ul>
-  </nav>
-
-  <section id="pp-role">
-    <h2>{c.roleTitle}</h2>
-    <p>{c.roleBody}</p>
-    <figure class="pp-journey-fig">
-      <svg
-        xmlns="http://www.w3.org/2000/svg"
-        role="img"
-        aria-label={c.journeyFigAria}
-        viewBox="0 0 920 188"
-        width="920"
-        height="188"
-        focusable="false"
-      >
-        <title>{c.journeyFigCaption}</title>
-        <defs>
-          <marker id="pp-arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
-            <path d="M0 0 L8 4 L0 8 Z" fill="currentColor" />
-          </marker>
-        </defs>
-        <rect x="8" y="36" width="248" height="116" rx="12" fill="none" stroke="currentColor" stroke-width="2" opacity="0.85" />
-        <rect x="336" y="36" width="248" height="116" rx="12" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4" opacity="0.85" />
-        <rect x="664" y="36" width="248" height="116" rx="12" fill="none" stroke="currentColor" stroke-width="2" opacity="0.85" />
-        <text x="132" y="88" text-anchor="middle" font-size="15" font-family="system-ui, sans-serif" fill="currentColor">{c.journeySite}</text>
-        <text x="460" y="82" text-anchor="middle" font-size="14" font-family="system-ui, sans-serif" fill="currentColor">{c.journeySponsored}</text>
-        <text x="460" y="108" text-anchor="middle" font-size="12" font-family="system-ui, sans-serif" fill="currentColor" opacity="0.75">rel="sponsored"</text>
-        <text x="788" y="88" text-anchor="middle" font-size="15" font-family="system-ui, sans-serif" fill="currentColor">{c.journeyShop}</text>
-        <line x1="256" y1="94" x2="328" y2="94" stroke="currentColor" stroke-width="2" marker-end="url(#pp-arr)" />
-        <line x1="584" y1="94" x2="656" y2="94" stroke="currentColor" stroke-width="2" marker-end="url(#pp-arr)" />
-      </svg>
-      <figcaption>{c.journeyFigCaption}</figcaption>
-    </figure>
-  </section>
-
-  <section id="pp-table">
-    <h2>{c.tableTitle}</h2>
-    <table class="pp-table">
-      <tbody>
-        <tr>
-          <th scope="row">{c.tablePartner}</th>
-          <td>{p.nom}</td>
-        </tr>
-        <tr>
-          <th scope="row">{c.tableMarket}</th>
-          <td>{paysDe(lang, p.marche)}</td>
-        </tr>
-        <tr>
-          <th scope="row">{c.tableFamily}</th>
-          <td>{familleLabel}</td>
-        </tr>
-        {quand && (
-          <tr>
-            <th scope="row">{c.tableSince}</th>
-            <td>{quand}</td>
-          </tr>
+  <header class:list={['pp-fiche-hero', 'rxm-card', (p.amazon || p.groupe === 'amazon') && 'pp-fiche-hero--amazon']}>
+    <div class="pp-fiche-hero__logo">
+      <PartnerLogo slug={p.slug} nom={p.nom} groupe={p.groupe} hub />
+    </div>
+    <div class="pp-fiche-hero__body">
+      <p class="pp-fiche-hero__kicker">{tag}</p>
+      <h1>{p.nom}</h1>
+      <p class="pp-fiche-hero__lead">{fiche.description}</p>
+      <div class="pp-fiche-hero__actions">
+        {shopHref ? (
+          <a class="pt-go" href={shopHref} rel="sponsored nofollow noopener" target="_blank">{shopLabel}</a>
+        ) : (
+          <p class="pp-muted">{c.boutiqueIndisponible}</p>
         )}
-        <tr>
-          <th scope="row">{c.tableLink}</th>
-          <td>
-            {shopHref ? (
-              <a class="pp-bouton" href={shopHref} rel="sponsored nofollow noopener" target="_blank">{shopLabel}</a>
-            ) : (
-              <span>—</span>
-            )}
-            {p.officiel && (
-              <>
-                {' '}
-                · <a href={p.officiel} rel="noopener" target="_blank">{t.site}</a>
-              </>
-            )}
-          </td>
-        </tr>
-      </tbody>
-    </table>
+        {siteOfficiel && (
+          <a class="pp-lien-site" href={siteOfficiel} rel="noopener" target="_blank">
+            {t.site}
+            <span class="pp-lien-site__url">{siteOfficiel.replace(/^https?:\/\//, '').replace(/\/$/, '')}</span>
+          </a>
+        )}
+      </div>
+    </div>
+  </header>
+
+  <section id="pp-promos" class="pp-fiche-section">
+    <PartnerRxmTitle id="pp-promos-title" title={c.promosTitle} tone="v" icon="rxc-ti-tag" />
+    <div class="rxm-card pp-fiche-card">
+      {fiche.promos.length > 0 ? (
+        <ul class="pp-promos">
+          {fiche.promos.map((promo) => (
+            <li class="pp-promo">
+              <p class="pp-promo__titre">{promo.titre}</p>
+              {promo.code ? (
+                <p class="pp-promo__code">
+                  {c.codeLabel} : <strong>{promo.code}</strong>
+                </p>
+              ) : (
+                <p class="pp-muted">{c.promoSansCode}</p>
+              )}
+              {(promo.go || promo.url) && (
+                <a class="cta v" href={withBase(promo.go || promo.url)} rel="sponsored nofollow noopener" target="_blank">
+                  {c.voirOffre}
+                </a>
+              )}
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p class="pp-muted">{c.promosVides}</p>
+      )}
+    </div>
   </section>
 
-  <div class="pp-identite">
-    {logo && <img class="pp-logo" src={logo} alt="" width="72" height="48" />}
-  </div>
+  <section id="pp-produits" class="pp-fiche-section">
+    <PartnerRxmTitle id="pp-produits-title" title={c.produitsTitle} tone="y" icon="rxc-ti-robot" />
+    {fiche.produits.length > 0 ? (
+      <div class="rx rxm-prods">
+        {fiche.produits.map((prod, i) => (
+          <RxmProductPick
+            brand={p.nom}
+            name={prod.titre}
+            image={prod.image || fallbackImg}
+            imageAlt={prod.titre}
+            imageHref={withBase(prod.go)}
+            amazonHref={withBase(prod.go)}
+            amazonLabel={c.voirProduit}
+            variant={i % 2 === 1}
+          />
+        ))}
+      </div>
+    ) : (
+      <div class="rxm-card pp-fiche-card">
+        <p class="pp-muted">{shopHref ? c.produitsVidesAvecShop : c.produitsVides}</p>
+      </div>
+    )}
+  </section>
 
   {articles.length > 0 && (
-    <section id="pp-articles">
-      <h2>{t.articles}</h2>
-      <p>{c.findBody}</p>
-      <ul class="pp-liste">
-        {articles.map((a: { href: string; titre: string }) => (
-          <li><a href={a.href}>{a.titre}</a></li>
-        ))}
-      </ul>
+    <section id="pp-articles" class="pp-fiche-section">
+      <PartnerRxmTitle id="pp-articles-title" title={t.articles} tone="none" icon="rxc-ti-list" />
+      <div class="rxm-card pp-fiche-card">
+        <ul class="pp-liste">
+          {articles.map((a: { href: string; titre: string }) => (
+            <li><a href={a.href}>{a.titre}</a></li>
+          ))}
+        </ul>
+      </div>
     </section>
   )}
 
   {voisins.length > 0 && (
-    <section>
-      <h2>{t.autres}</h2>
-      <ul class="pp-liste">
-        {voisins.map((v) => (
-          <li>
-            <a href={`${index}${v.slug}/`}>{v.nom}</a> — {paysDe(lang, v.marche)}
-          </li>
-        ))}
-      </ul>
+    <section class="pp-fiche-section">
+      <PartnerRxmTitle id="pp-voisins-title" title={t.autres} tone="fq" icon="rxc-ti-house" />
+      <div class="rxm-card pp-fiche-card">
+        <ul class="pp-liste">
+          {voisins.map((v) => (
+            <li>
+              <a href={cheminFichePartenaire(v)}>{v.nom}</a> — {paysDe(lang, v.marche)}
+            </li>
+          ))}
+        </ul>
+      </div>
     </section>
   )}
-
-  {utiles.length > 0 && (
-    <section>
-      <h2>{c.tableEditorial}</h2>
-      <ul class="pp-liste">
-        {utiles.map((u) => (
-          <li><a href={u.href}>{u.titre}</a></li>
-        ))}
-      </ul>
-    </section>
-  )}
-
-  <section id="pp-faq">
-    <h2>{c.faqTitle}</h2>
-    <h3>{t.affiliation}</h3>
-    <p>{c.faqAff}</p>
-    {showNoPriceFaq && (
-      <>
-        <h3>{c.faqNoPriceQ}</h3>
-        <p>{c.faqNoPrice}</p>
-      </>
-    )}
-    <h3>{c.faqMultiQ}</h3>
-    <p>{c.faqMulti}</p>
-  </section>
 </div>
-
-<style>
-  .pp-sommaire {
-    margin: 1rem 0 1.5rem;
-    padding: 0.75rem 1rem;
-    border-radius: 10px;
-    background: rgba(43, 125, 233, 0.06);
-    border: 1px solid rgba(43, 125, 233, 0.2);
-  }
-  .pp-sommaire ul { margin: 0; padding-left: 1.2rem; }
-  .pp-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 0.5rem 0 1rem;
-    font-size: 0.95rem;
-  }
-  .pp-table th,
-  .pp-table td {
-    border: 1px solid var(--surface-border, #e2e8f0);
-    padding: 0.5rem 0.65rem;
-    text-align: left;
-    vertical-align: top;
-  }
-  .pp-table th { width: 38%; background: rgba(15, 23, 42, 0.04); font-weight: 600; }
-  .pp-journey-fig {
-    margin: 1.1rem 0 0;
-    max-width: 100%;
-  }
-  .pp-journey-fig svg {
-    display: block;
-    width: 100%;
-    height: auto;
-    max-width: 920px;
-    color: rgb(var(--gray-dark, 55, 65, 81));
-  }
-  .pp-journey-fig figcaption {
-    margin-top: 0.5rem;
-    font-size: 0.88rem;
-    color: rgb(var(--gray, 107, 114, 128));
-    max-width: 68ch;
-  }
-</style>

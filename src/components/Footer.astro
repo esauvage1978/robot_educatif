@@ -10,6 +10,7 @@ import { withBase } from '../lib/siteUrl';
 import logoA from '../assets/logo-a.svg';
 import { BRAND_TAGLINE, brandLangFromPath } from '../data/brandI18n.mjs';
 import { christmasGiftHref, christmasNavLabelFr } from '../lib/navSeason.mjs';
+import RxmSprite from './RxmSprite.astro';
 
 interface Props {
 	/** Pages article : true pour ne pas doubler les vues (déjà comptées par ArticleEngagement). */
@@ -601,3 +602,5 @@ const seasonLabel = christmasNavLabelFr(_p);
 <AffiliateClickTracker />
 <ManusoOutboundClickTracker />
 <ManusoAmazonChoice />
+<RxmSprite />
+<script src={withBase('/rxm/rxm-v1.js')} defer />

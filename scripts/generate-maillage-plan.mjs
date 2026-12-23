@@ -229,8 +229,14 @@ function collapseIndexOutbound(map) {
 const pages = [];
 const knownPaths = new Set();
 
+/** Composants Astro privés (_Foo.astro) : pas de route publique. */
+function isPrivateAstroPartialSource(filePath) {
+	return path.basename(filePath).startsWith('_');
+}
+
 for (const file of walkFiles(path.join(root, 'src/pages'))) {
 	if (file.includes('[...') || file.includes('[slug]') || file.includes('[partenaire]')) continue;
+	if (isPrivateAstroPartialSource(file)) continue;
 	const urlPath = urlPathFromSource(file);
 	if (MAILLAGE_EXCLUDE_PATHS.has(urlPath)) continue;
 	// Pages d'aperçu (noindex) : jamais proposées dans le maillage interne
@@ -391,6 +397,7 @@ function ensureOutbound(pagePath, targets) {
 		}
 		if (t.href === pagePath) continue;
 		if (isMaillageLinkExcluded(t.href)) continue;
+		if (/\/_[^/]+\//.test(t.href)) continue;
 		if (!knownPaths.has(t.href)) continue;
 		if (existing.has(t.href)) continue;
 		if (outbound[pagePath].length >= MAX_BLOCK_LINKS) break;

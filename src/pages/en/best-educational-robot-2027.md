@@ -50,24 +50,7 @@ Some links are affiliate links. We may earn commission at no extra cost to you. 
 
 <h2 id="comparatif-hub-2027">Master comparison (editorial picks)</h2>
 
-<div class="tableau empile">
-<table>
-<thead><tr><th scope="col">Age</th><th scope="col">Robot</th><th scope="col">Languages</th><th scope="col">Price band</th><th scope="col">Strength</th></tr></thead>
-<tbody>
-<tr><td data-label="Age"><span class="td-val">4–6</span></td><td data-label="Robot"><span class="td-val"><strong>Tale-Bot Pro</strong></span></td><td data-label="Languages"><span class="td-val">Buttons, cards</span></td><td data-label="Price"><span class="td-val">~$120–140</span></td><td data-label="Strength"><span class="td-val">Screen-free stories</span></td></tr>
-<tr><td data-label="Age"><span class="td-val">4–6</span></td><td data-label="Robot"><span class="td-val">Botley 2.0</span></td><td data-label="Languages"><span class="td-val">Remote</span></td><td data-label="Price"><span class="td-val">~$60–90</span></td><td data-label="Strength"><span class="td-val">Budget</span></td></tr>
-<tr><td data-label="Age"><span class="td-val">4–6</span></td><td data-label="Robot"><span class="td-val">Sphero indi</span></td><td data-label="Languages"><span class="td-val">Colour tiles</span></td><td data-label="Price"><span class="td-val">~$100–130</span></td><td data-label="Strength"><span class="td-val">No /go/ here — <a href="/en/best-robot-for-a-4-year-old/">age 4 guide</a></span></td></tr>
-<tr><td data-label="Age"><span class="td-val">6–8</span></td><td data-label="Robot"><span class="td-val">VinciBot</span></td><td data-label="Languages"><span class="td-val">Blocks</span></td><td data-label="Price"><span class="td-val">~$150–220</span></td><td data-label="Strength"><span class="td-val"><a href="/en/matatalab-brand/">Matatalab</a></span></td></tr>
-<tr><td data-label="Age"><span class="td-val">6–8</span></td><td data-label="Robot"><span class="td-val">Edison V3 / Ozobot</span></td><td data-label="Languages"><span class="td-val">Blocks, lines</span></td><td data-label="Price"><span class="td-val">~$50–120</span></td><td data-label="Strength"><span class="td-val"><a href="/en/educational-robot-around-200/">~$200 guide</a></span></td></tr>
-<tr><td data-label="Age"><span class="td-val">8–12</span></td><td data-label="Robot"><span class="td-val"><strong>mBot2 Neo</strong></span></td><td data-label="Languages"><span class="td-val">mBlock, Python</span></td><td data-label="Price"><span class="td-val">~$165–210</span></td><td data-label="Strength"><span class="td-val"><strong>Top pick</strong></span></td></tr>
-<tr><td data-label="Age"><span class="td-val">8–12</span></td><td data-label="Robot"><span class="td-val">micro:bit V2 + Maqueen</span></td><td data-label="Languages"><span class="td-val">MakeCode, Python</span></td><td data-label="Price"><span class="td-val">~$40–90</span></td><td data-label="Strength"><span class="td-val">Modular</span></td></tr>
-<tr><td data-label="Age"><span class="td-val">8–12</span></td><td data-label="Robot"><span class="td-val">Sphero BOLT+</span></td><td data-label="Languages"><span class="td-val">Blocks app</span></td><td data-label="Price"><span class="td-val">~$150–200</span></td><td data-label="Strength"><span class="td-val">Sensors</span></td></tr>
-<tr><td data-label="Age"><span class="td-val">12–14+</span></td><td data-label="Robot"><span class="td-val">ELEGOO Car V4</span></td><td data-label="Languages"><span class="td-val">Arduino C</span></td><td data-label="Price"><span class="td-val">~$70–100</span></td><td data-label="Strength"><span class="td-val">Teen car kit</span></td></tr>
-<tr><td data-label="Age"><span class="td-val">12–14+</span></td><td data-label="Robot"><span class="td-val">SunFounder PiCar-X</span></td><td data-label="Languages"><span class="td-val">Python</span></td><td data-label="Price"><span class="td-val">~$90 + Pi</span></td><td data-label="Strength"><span class="td-val">Pi not included</span></td></tr>
-<tr><td data-label="Age"><span class="td-val">12–14+</span></td><td data-label="Robot"><span class="td-val">Petoi Bittle X</span></td><td data-label="Languages"><span class="td-val">Python</span></td><td data-label="Price"><span class="td-val">~$250–350</span></td><td data-label="Strength"><span class="td-val"><a href="/en/educational-robot-200-500-guide/">$200–500 guide</a></span></td></tr>
-</tbody>
-</table>
-</div>
+<div class="rx rxm-b1" id="comparatif-hub-2027"><div class="tbl-wrap"><table class="rtable rx-t2" aria-labelledby="comparatif-hub-2027"><thead><tr><th scope="col" style="text-align:left;vertical-align:bottom"><span style="font:800 1rem var(--f-head);color:var(--ink)">Age</span></th><th scope="col"><b>Robot</b></th><th scope="col"><b>Languages</b></th><th scope="col"><b>Price band</b></th><th scope="col"><b>Strength</b></th></tr></thead><tbody><tr><th scope="row" data-label="Age">4–6</th><td data-label="Robot"><span class="td-val"><strong>Tale-Bot Pro</strong></span></td><td data-label="Languages"><span class="td-val">Buttons, cards</span></td><td data-label="Price"><span class="td-val">~$120–140</span></td><td data-label="Strength"><span class="td-val">Screen-free stories</span></td></tr></tbody></table></div></div>
 
 <h2 id="fiches-produits">Product cards (one per robot — Amazon first)</h2>
 
@@ -138,6 +121,7 @@ Some links are affiliate links. We may earn commission at no extra cost to you. 
 </div>
 <div class="cmp-foot">
 <a class="cta v" href="/go/az-us-f030be64cd/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>See on Amazon.com</span></a>
+<a class="cta" data-go="awin" href="/go/aw-61127-1e8516ac27/" target="_blank" rel="sponsored nofollow noopener"><span>ELEGOO store</span></a>
 </div>
 <p class="when rx-affl">Affiliate link</p>
 </article>

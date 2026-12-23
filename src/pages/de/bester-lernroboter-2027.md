@@ -41,21 +41,7 @@ Einige Links sind Werbelinks (Amazon.de). Preise sind Richtwerte — vor der Bes
 
 <h2 id="comparatif-hub-2027">Vergleichstabelle (Redaktion)</h2>
 
-<div class="tableau empile">
-<table>
-<thead><tr><th scope="col">Alter</th><th scope="col">Roboter</th><th scope="col">Sprachen</th><th scope="col">Budget</th><th scope="col">Stärke</th></tr></thead>
-<tbody>
-<tr><td data-label="Alter"><span class="td-val">4–6</span></td><td data-label="Roboter"><span class="td-val"><strong>Tale-Bot Pro</strong></span></td><td data-label="Sprachen"><span class="td-val">Tasten, Karten</span></td><td data-label="Budget"><span class="td-val">~120–140 €</span></td><td data-label="Stärke"><span class="td-val">Bildschirmfrei</span></td></tr>
-<tr><td data-label="Alter"><span class="td-val">4–6</span></td><td data-label="Roboter"><span class="td-val">Botley 2.0</span></td><td data-label="Sprachen"><span class="td-val">Fernbedienung</span></td><td data-label="Budget"><span class="td-val">~60–90 €</span></td><td data-label="Stärke"><span class="td-val">Günstig</span></td></tr>
-<tr><td data-label="Alter"><span class="td-val">6–8</span></td><td data-label="Roboter"><span class="td-val">VinciBot</span></td><td data-label="Sprachen"><span class="td-val">Blöcke</span></td><td data-label="Budget"><span class="td-val">~150–220 €</span></td><td data-label="Stärke"><span class="td-val"><a href="/de/marke-matatalab/">Matatalab</a></span></td></tr>
-<tr><td data-label="Alter"><span class="td-val">8–12</span></td><td data-label="Roboter"><span class="td-val"><strong>mBot2 Neo</strong></span></td><td data-label="Sprachen"><span class="td-val">mBlock, Python</span></td><td data-label="Budget"><span class="td-val">~165–210 €</span></td><td data-label="Stärke"><span class="td-val"><strong>Standard</strong></span></td></tr>
-<tr><td data-label="Alter"><span class="td-val">8–12</span></td><td data-label="Roboter"><span class="td-val">micro:bit V2 Go</span></td><td data-label="Sprachen"><span class="td-val">MakeCode, Python</span></td><td data-label="Budget"><span class="td-val">~25–40 € + Chassis</span></td><td data-label="Stärke"><span class="td-val">Modular</span></td></tr>
-<tr><td data-label="Alter"><span class="td-val">8–12</span></td><td data-label="Roboter"><span class="td-val">Sphero BOLT+</span></td><td data-label="Sprachen"><span class="td-val">Blöcke</span></td><td data-label="Budget"><span class="td-val">~150–200 €</span></td><td data-label="Stärke"><span class="td-val">Sensoren</span></td></tr>
-<tr><td data-label="Alter"><span class="td-val">12–14+</span></td><td data-label="Roboter"><span class="td-val">ELEGOO Car V4</span></td><td data-label="Sprachen"><span class="td-val">Arduino C</span></td><td data-label="Budget"><span class="td-val">~70–100 €</span></td><td data-label="Stärke"><span class="td-val">Teen-Einstieg</span></td></tr>
-<tr><td data-label="Alter"><span class="td-val">12–14+</span></td><td data-label="Roboter"><span class="td-val">SunFounder PiCar-X</span></td><td data-label="Sprachen"><span class="td-val">Python</span></td><td data-label="Budget"><span class="td-val">~90 € + Pi</span></td><td data-label="Stärke"><span class="td-val">Pi nicht im Karton</span></td></tr>
-</tbody>
-</table>
-</div>
+<div class="rx rxm-b1" id="comparatif-hub-2027"><div class="tbl-wrap"><table class="rtable rx-t2" aria-labelledby="comparatif-hub-2027"><thead><tr><th scope="col" style="text-align:left;vertical-align:bottom"><span style="font:800 1rem var(--f-head);color:var(--ink)">Alter</span></th><th scope="col"><b>Roboter</b></th><th scope="col"><b>Sprachen</b></th><th scope="col"><b>Budget</b></th><th scope="col"><b>Stärke</b></th></tr></thead><tbody><tr><th scope="row" data-label="Alter">4–6</th><td data-label="Roboter"><span class="td-val"><strong>Tale-Bot Pro</strong></span></td><td data-label="Sprachen"><span class="td-val">Tasten, Karten</span></td><td data-label="Budget"><span class="td-val">~120–140 €</span></td><td data-label="Stärke"><span class="td-val">Bildschirmfrei</span></td></tr></tbody></table></div></div>
 
 <h2 id="fiches-produits">Produktkarten (einmal pro Roboter — Amazon zuerst)</h2>
 
@@ -118,6 +104,7 @@ Einige Links sind Werbelinks (Amazon.de). Preise sind Richtwerte — vor der Bes
 </div>
 <div class="cmp-foot">
 <a class="cta v" href="/go/az-de-9884d8cb8a/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>ELEGOO bei Amazon.de</span></a>
+<a class="cta" data-go="awin" href="/go/aw-61127-a7eeaab8af/" target="_blank" rel="sponsored nofollow noopener"><span>ELEGOO Shop</span></a>
 </div>
 <p class="when rx-affl">Werbelink</p>
 </article>

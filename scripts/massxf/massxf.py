@@ -158,6 +158,13 @@ def values(doc):
     out = collections.Counter()
     for kind, rx in TOK:
         for m in rx.finditer(text):
+            if kind == 'note':
+                # « 4/5 » dans « Pi 3/4/5 » ou « Pi 3 / 4 / 5 », pas une note sur 5
+                if m.start() > 0 and text[m.start() - 1] == '/':
+                    continue
+                pre = text[max(0, m.start() - 16):m.start()]
+                if re.search(r'(?:Pi\s*)?\d\s*/\s*$', pre, re.I):
+                    continue
             out[(kind, m.group(0).strip())] += 1
     return out
 
@@ -281,7 +288,7 @@ def tf_footer(s, L, rep):
 # ------------------------------------------------------------------ C5 À lire aussi
 def readalso_html(seg, L, rep):
     soup = BeautifulSoup(seg, 'html.parser')
-    era = soup.select_one('section.editorial-read-also')
+    era = soup.select_one('section.editorial-read-also') or soup.select_one('div.editorial-read-also')
     h2o = soup.select_one('#gt-readalso-title') or soup.select_one('section.gt-readalso > h2')
     h2i = soup.select_one('#editorial-read-also-title') or (era.h2 if era else None)
     h = h2o or h2i
@@ -297,8 +304,14 @@ def readalso_html(seg, L, rep):
         t = txt(t_el)
         x = a.select_one('.gt-readalso__text')
         img_ok = im is not None and im.get('src') and not BAD_READALSO_IMG.search(im['src'])
-        cover = (f'<div class="ac-cover"><img src="{A(im["src"])}" alt="" width="1200" height="630" loading="lazy" decoding="async" data-nozoom></div>' if img_ok
-                 else f'<div class="ac-cover"><img src="/images/mascotte/b0t-idee.webp" alt="" width="1200" height="630" loading="lazy" decoding="async" data-nozoom></div>')
+        raw_alt = (im.get('alt') or '').strip() if im is not None else ''
+        # le h3 porte le titre : ne pas le répéter dans alt (évite faux positifs contrôle notes + redondance a11y)
+        if raw_alt and raw_alt != t:
+            alt_t = E(raw_alt)
+        else:
+            alt_t = 'Illustration de l’article lié'
+        cover = (f'<div class="ac-cover"><img src="{A(im["src"])}" alt="{alt_t}" width="1200" height="630" loading="lazy" decoding="async" data-nozoom></div>' if img_ok
+                 else f'<div class="ac-cover"><img src="/images/mascotte/b0t-idee.webp" alt="Mascotte ROBOT éducatif, idée ou conseil" width="1200" height="630" loading="lazy" decoding="async" data-nozoom></div>')
         acs += (f'<a class="ac" href="{A(a["href"])}">{cover}<div class="ac-body"><h3>{E(t)}</h3>' + (f'<p>{E(txt(x))}</p>' if x is not None else '') + '</div></a>')
     rel = soup.select_one('.gt-related')
     rl = ''
@@ -363,7 +376,7 @@ def aqf_html(aqf, L):
         return t or dflt
     chk = aqf.select_one('.aqf-check span'); btn = aqf.select_one('.aqf-btn')
     return (f'<section class="aqf" aria-labelledby="aqf-t" {attrs}>' + st(E(L['ask']), 'ti-mail', 'y', 'aqf-t') +
-            f'<div class="cf"><div class="cf-mascot"><img src="https://robot-educatif.info/images/mascotte/b0t-idee.webp" alt="" width="160" height="160" loading="lazy" data-nozoom><p><b>{E(h)}</b><br>{E(sub)}</p></div>'
+            f'<div class="cf"><div class="cf-mascot"><img src="https://robot-educatif.info/images/mascotte/b0t-idee.webp" alt="Mascotte ROBOT éducatif pour poser une question" width="160" height="160" loading="lazy" data-nozoom><p><b>{E(h)}</b><br>{E(sub)}</p></div>'
             f'<form class="aqf-form cf-form" novalidate><div class="cf-row"><div class="cf-field"><label for="aqf-name">{E(lab("name", L["name"]))}</label><input id="aqf-name" name="name" type="text" required autocomplete="name" maxlength="120"></div>'
             f'<div class="cf-field"><label for="aqf-email">{E(lab("email", L["email"]))}</label><input id="aqf-email" name="email" type="email" required autocomplete="email" maxlength="200"></div></div>'
             f'<div class="cf-field"><label for="aqf-msg">{E(lab("message", L["q"]))}</label><textarea id="aqf-msg" name="message" rows="4" required maxlength="4000"></textarea></div>'
@@ -871,9 +884,25 @@ def tf_layout(s, url, L, rep):
     s = tf_layout_hero(s, rep)
     # C5
     r = find_el(s, '<section class="editorial-read-also"')
+    if not r:
+        r = find_el(s, '<div class="editorial-read-also"')
     if r:
         h = readalso_html(s[r[0]:r[1]], L, rep)
         if h: s = s[:r[0]] + h + s[r[1]:]
+    while True:
+        extra = find_el(s, '<section class="editorial-read-also"') or find_el(s, '<div class="editorial-read-also"')
+        if not extra:
+            break
+        rep['notes'].append('C5 doublon editorial-read-also retiré')
+        s = s[:extra[0]] + s[extra[1]:]
+    first_gt = s.find('<section class="gt-readalso rx')
+    if first_gt >= 0:
+        while True:
+            dup = find_el(s, '<section class="gt-readalso rx', first_gt + 1)
+            if not dup:
+                break
+            rep['notes'].append('C5 doublon gt-readalso retiré')
+            s = s[:dup[0]] + s[dup[1]:]
     # C2 / C1 isolés
     r = find_el(s, '<section id="pr-widget"')
     if r:

@@ -42,20 +42,7 @@ Sommige links zijn affiliate-links (Amazon.nl). Prijzen zijn richtprijzen — co
 
 <h2 id="comparatif-hub-2027">Vergelijkingstabel</h2>
 
-<div class="tableau empile">
-<table>
-<thead><tr><th scope="col">Leeftijd</th><th scope="col">Robot</th><th scope="col">Talen</th><th scope="col">Prijsband</th><th scope="col">Sterkte</th></tr></thead>
-<tbody>
-<tr><td data-label="Leeftijd"><span class="td-val">4–6</span></td><td data-label="Robot"><span class="td-val"><strong>Tale-Bot Pro</strong></span></td><td data-label="Talen"><span class="td-val">Knoppen, kaarten</span></td><td data-label="Prijs"><span class="td-val">~€120–140</span></td><td data-label="Sterkte"><span class="td-val">Schermvrij — geen nl-/go/</span></td></tr>
-<tr><td data-label="Leeftijd"><span class="td-val">4–6</span></td><td data-label="Robot"><span class="td-val">Botley 2.0</span></td><td data-label="Talen"><span class="td-val">Afstandsbediening</span></td><td data-label="Prijs"><span class="td-val">~€60–90</span></td><td data-label="Sterkte"><span class="td-val">Budget</span></td></tr>
-<tr><td data-label="Leeftijd"><span class="td-val">6–8</span></td><td data-label="Robot"><span class="td-val">VinciBot</span></td><td data-label="Talen"><span class="td-val">Blokken</span></td><td data-label="Prijs"><span class="td-val">~€150–220</span></td><td data-label="Sterkte"><span class="td-val"><a href="/en/matatalab-brand/">Matatalab EN</a></span></td></tr>
-<tr><td data-label="Leeftijd"><span class="td-val">8–12</span></td><td data-label="Robot"><span class="td-val"><strong>mBot2 Neo</strong></span></td><td data-label="Talen"><span class="td-val">mBlock, Python</span></td><td data-label="Prijs"><span class="td-val">~€165–210</span></td><td data-label="Sterkte"><span class="td-val"><strong>Top</strong></span></td></tr>
-<tr><td data-label="Leeftijd"><span class="td-val">8–12</span></td><td data-label="Robot"><span class="td-val">Sphero BOLT+</span></td><td data-label="Talen"><span class="td-val">Blokken-app</span></td><td data-label="Prijs"><span class="td-val">~€150–200</span></td><td data-label="Sterkte"><span class="td-val">Sensoren</span></td></tr>
-<tr><td data-label="Leeftijd"><span class="td-val">12–14+</span></td><td data-label="Robot"><span class="td-val">ELEGOO Car V4</span></td><td data-label="Talen"><span class="td-val">Arduino C</span></td><td data-label="Prijs"><span class="td-val">~€70–100</span></td><td data-label="Sterkte"><span class="td-val">Tiener</span></td></tr>
-<tr><td data-label="Leeftijd"><span class="td-val">12–14+</span></td><td data-label="Robot"><span class="td-val">SunFounder PiCar-X</span></td><td data-label="Talen"><span class="td-val">Python</span></td><td data-label="Prijs"><span class="td-val">~€90 + Pi</span></td><td data-label="Sterkte"><span class="td-val">Pi niet inbegrepen</span></td></tr>
-</tbody>
-</table>
-</div>
+<div class="rx rxm-b1" id="comparatif-hub-2027"><div class="tbl-wrap"><table class="rtable rx-t2" aria-labelledby="comparatif-hub-2027"><thead><tr><th scope="col" style="text-align:left;vertical-align:bottom"><span style="font:800 1rem var(--f-head);color:var(--ink)">Leeftijd</span></th><th scope="col"><b>Robot</b></th><th scope="col"><b>Talen</b></th><th scope="col"><b>Prijsband</b></th><th scope="col"><b>Sterkte</b></th></tr></thead><tbody><tr><th scope="row" data-label="Leeftijd">4–6</th><td data-label="Robot"><span class="td-val"><strong>Tale-Bot Pro</strong></span></td><td data-label="Talen"><span class="td-val">Knoppen, kaarten</span></td><td data-label="Prijs"><span class="td-val">~€120–140</span></td><td data-label="Sterkte"><span class="td-val">Schermvrij — geen nl-/go/</span></td></tr></tbody></table></div></div>
 
 <p>Op Amazon.nl verwijzen we naar de Makeblock <strong>mBot2</strong>-listing voor de Neo/CyberPi-lijn — bevestig de SKU vóór betaling.</p>
 
@@ -99,6 +86,7 @@ Sommige links zijn affiliate-links (Amazon.nl). Prijzen zijn richtprijzen — co
 </div>
 <div class="cmp-foot">
 <a class="cta v" href="/go/az-nl-abd2f5377c/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>ELEGOO op Amazon.nl</span></a>
+<a class="cta" data-go="awin" href="/go/aw-61127-d52f44b4d5/" target="_blank" rel="sponsored nofollow noopener"><span>ELEGOO shop</span></a>
 </div>
 <p class="when rx-affl">Affiliatelink</p>
 </article>

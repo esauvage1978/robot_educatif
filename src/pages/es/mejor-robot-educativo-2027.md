@@ -41,21 +41,7 @@ Algunos enlaces son de afiliado (Amazon.es). Los precios son orientativos — co
 
 <h2 id="comparatif-hub-2027">Tabla comparativa</h2>
 
-<div class="tableau empile">
-<table>
-<thead><tr><th scope="col">Edad</th><th scope="col">Robot</th><th scope="col">Idiomas</th><th scope="col">Precio</th><th scope="col">Fortaleza</th></tr></thead>
-<tbody>
-<tr><td data-label="Edad"><span class="td-val">4–6</span></td><td data-label="Robot"><span class="td-val"><strong>Tale-Bot Pro</strong></span></td><td data-label="Idiomas"><span class="td-val">Botones, cartas</span></td><td data-label="Precio"><span class="td-val">~120–140 €</span></td><td data-label="Fortaleza"><span class="td-val">Sin pantalla</span></td></tr>
-<tr><td data-label="Edad"><span class="td-val">4–6</span></td><td data-label="Robot"><span class="td-val">Botley 2.0</span></td><td data-label="Idiomas"><span class="td-val">Mando</span></td><td data-label="Precio"><span class="td-val">~60–90 €</span></td><td data-label="Fortaleza"><span class="td-val">Económico</span></td></tr>
-<tr><td data-label="Edad"><span class="td-val">6–8</span></td><td data-label="Robot"><span class="td-val">VinciBot</span></td><td data-label="Idiomas"><span class="td-val">Bloques</span></td><td data-label="Precio"><span class="td-val">~150–220 €</span></td><td data-label="Fortaleza"><span class="td-val"><a href="/es/marca-matatalab/">Matatalab</a></span></td></tr>
-<tr><td data-label="Edad"><span class="td-val">8–12</span></td><td data-label="Robot"><span class="td-val"><strong>mBot2 Neo</strong></span></td><td data-label="Idiomas"><span class="td-val">mBlock, Python</span></td><td data-label="Precio"><span class="td-val">~165–210 €</span></td><td data-label="Fortaleza"><span class="td-val"><strong>Top</strong></span></td></tr>
-<tr><td data-label="Edad"><span class="td-val">8–12</span></td><td data-label="Robot"><span class="td-val">micro:bit V2 + Maqueen</span></td><td data-label="Idiomas"><span class="td-val">MakeCode, Python</span></td><td data-label="Precio"><span class="td-val">~40–90 €</span></td><td data-label="Fortaleza"><span class="td-val">Modular</span></td></tr>
-<tr><td data-label="Edad"><span class="td-val">8–12</span></td><td data-label="Robot"><span class="td-val">Sphero BOLT+</span></td><td data-label="Idiomas"><span class="td-val">Bloques</span></td><td data-label="Precio"><span class="td-val">~150–200 €</span></td><td data-label="Fortaleza"><span class="td-val">Sensores</span></td></tr>
-<tr><td data-label="Edad"><span class="td-val">12–14+</span></td><td data-label="Robot"><span class="td-val">ELEGOO Car V4</span></td><td data-label="Idiomas"><span class="td-val">Arduino C</span></td><td data-label="Precio"><span class="td-val">~70–100 €</span></td><td data-label="Fortaleza"><span class="td-val">Adolescente</span></td></tr>
-<tr><td data-label="Edad"><span class="td-val">12–14+</span></td><td data-label="Robot"><span class="td-val">SunFounder PiCar-X</span></td><td data-label="Idiomas"><span class="td-val">Python</span></td><td data-label="Precio"><span class="td-val">~90 € + Pi</span></td><td data-label="Fortaleza"><span class="td-val">Pi no incluida</span></td></tr>
-</tbody>
-</table>
-</div>
+<div class="rx rxm-b1" id="comparatif-hub-2027"><div class="tbl-wrap"><table class="rtable rx-t2" aria-labelledby="comparatif-hub-2027"><thead><tr><th scope="col" style="text-align:left;vertical-align:bottom"><span style="font:800 1rem var(--f-head);color:var(--ink)">Edad</span></th><th scope="col"><b>Robot</b></th><th scope="col"><b>Idiomas</b></th><th scope="col"><b>Precio</b></th><th scope="col"><b>Fortaleza</b></th></tr></thead><tbody><tr><th scope="row" data-label="Edad">4–6</th><td data-label="Robot"><span class="td-val"><strong>Tale-Bot Pro</strong></span></td><td data-label="Idiomas"><span class="td-val">Botones, cartas</span></td><td data-label="Precio"><span class="td-val">~120–140 €</span></td><td data-label="Fortaleza"><span class="td-val">Sin pantalla</span></td></tr></tbody></table></div></div>
 
 <h2 id="fiches-produits">Fichas producto (una por robot — Amazon primero)</h2>
 
@@ -117,6 +103,7 @@ Algunos enlaces son de afiliado (Amazon.es). Los precios son orientativos — co
 </div>
 <div class="cmp-foot">
 <a class="cta v" href="/go/az-es-a9cfd739c1/" data-go="amazon" target="_blank" rel="sponsored nofollow noopener"><span>ELEGOO en Amazon.es</span></a>
+<a class="cta" data-go="awin" href="/go/aw-61127-d52f44b4d5/" target="_blank" rel="sponsored nofollow noopener"><span>Tienda ELEGOO</span></a>
 </div>
 <p class="when rx-affl">Enlace de afiliado</p>
 </article>
