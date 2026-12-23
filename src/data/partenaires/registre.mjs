@@ -501,6 +501,48 @@ function enrichirIndexGuideTemplates(liste) {
     const page = byUrl.get(url);
     if (page) page.bas += `\n${extra}`;
   }
+  enrichirDomotiqueGuideTemplates(liste);
+}
+
+/** Gabarits domotique (ex. HA Pi 5) : contenu TS fusionné dans l’index MDX — liens /go/ des fiches produits. */
+function enrichirDomotiqueGuideTemplates(liste) {
+  const domPath = path.join(root, 'src/data/guideTemplates/domotique.ts');
+  if (!fs.existsSync(domPath)) return;
+  const domTxt = fs.readFileSync(domPath, 'utf8');
+  const debut = domTxt.indexOf('DOMOTIQUE_GUIDE_TEMPLATES');
+  const fin = domTxt.indexOf('};', debut);
+  if (debut < 0 || fin < 0) return;
+  const bloc = domTxt.slice(debut, fin);
+  for (const m of bloc.matchAll(/'([^']+)':\s*(\w+)/g)) {
+    const slug = m[1];
+    const varName = m[2];
+    const imp = new RegExp(
+      `import\\s*\\{[^}]*\\b${varName}\\b[^}]*\\}\\s*from\\s*'\\.\\/([^']+)'`,
+    );
+    const im = domTxt.match(imp);
+    if (!im) continue;
+    const baseRel = im[1].replace(/^\.\//, '');
+    const extra = lireSourcesGabaritDomotique(baseRel);
+    if (!extra) continue;
+    const url = `/domotique/${slug}/`;
+    const page = liste.find((p) => p.url === url);
+    if (page) page.bas += `\n${extra}`;
+  }
+}
+
+function lireSourcesGabaritDomotique(baseRel) {
+  const baseDir = path.join(root, 'src/data/guideTemplates', baseRel.replace(/\/index$/, ''));
+  const chunks = [];
+  if (fs.existsSync(baseDir) && fs.statSync(baseDir).isDirectory()) {
+    for (const name of fs.readdirSync(baseDir)) {
+      if (!name.endsWith('.ts')) continue;
+      chunks.push(fs.readFileSync(path.join(baseDir, name), 'utf8'));
+    }
+  } else {
+    const single = path.join(root, 'src/data/guideTemplates', `${baseRel}.ts`);
+    if (fs.existsSync(single)) chunks.push(fs.readFileSync(single, 'utf8'));
+  }
+  return chunks.join('\n').toLowerCase();
 }
 
 function echapper(s) {
