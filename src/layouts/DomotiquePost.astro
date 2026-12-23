@@ -1,6 +1,12 @@
 ---
+/**
+ * Articles domotique sans entrée dans src/data/guideTemplates/domotique.ts.
+ * Pour le visuel RXM catalogue (modèle « guide 5 ans »), enregistrer le gabarit TS
+ * et laisser src/pages/domotique/[...slug].astro brancher GuideArticleLayout.
+ */
 import '../styles/global.css';
 import '../styles/article-refonte.css';
+import { domotiqueGuideFor } from '../data/guideTemplates/domotique';
 import ArticleQuestionForm from '../components/ArticleQuestionForm.astro';
 import PageRatingWidget from '../components/PageRatingWidget.astro';
 import type { CollectionEntry } from 'astro:content';
@@ -84,6 +90,12 @@ const isReviewLayout = Boolean(reviewPage?.review);
 const reviewOffer = reviewPage?.offer ?? null;
 const gscIntent = gscIntentForPath(Astro.url.pathname);
 const noelHref = NOEL_PATHS.fr;
+const rxmGuideTemplate = domotiqueGuideFor(articleSlug, pageLang === 'fr' ? 'fr' : (pageLang as 'en' | 'de' | 'it' | 'es' | 'nl'));
+if (rxmGuideTemplate) {
+	throw new Error(
+		`[DomotiquePost] ${articleSlug} a un gabarit guide : utiliser GuideArticleLayout via domotique/[...slug].astro`,
+	);
+}
 ---
 
 <html lang={pageLang}>
