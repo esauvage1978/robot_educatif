@@ -90,23 +90,23 @@ export const homeAssistantPi5Fr: GuideTemplate = {
 			strengths:
 				'Antenne SMA, firmware modifiable, compatible ZHA et Zigbee2MQTT, bon rapport qualité-prix.',
 			toKnow:
-				'Brancher sur un port USB du Pi (éviter hub non alimenté). Comparatif : <a href="/domotique/meilleur-dongle-zigbee-home-assistant/">meilleur dongle Zigbee</a>.',
+				'Brancher sur un port USB du Pi (éviter hub non alimenté). Pour choisir un modèle, voir le guide « meilleur dongle Zigbee Home Assistant » dans la rubrique domotique.',
 		},
 		{
 			id: 'geekom-mini-air12-n150',
 			name: 'GEEKOM Mini Air12 N150 (16 Go / 512 Go)',
 			kicker: 'GEEKOM · mini PC x86 pour Home Assistant',
 			asin: 'B0CNSYWHLR',
-			image: 'https://m.media-amazon.com/images/I/61Y+o0YqJZL._SL500_.jpg',
+			image: '/images/products/geekom-mini-air12-n150.webp',
 			imageAlt: 'GEEKOM Mini Air12 N150',
-			imageWidth: 500,
-			imageHeight: 500,
+			imageWidth: 600,
+			imageHeight: 600,
 			forWho:
 				'Ceux qui préfèrent un N150 silencieux avec SSD NVMe pour Home Assistant OS (bare metal) ou une VM, sans microSD et avec plus de marge CPU pour Frigate.',
 			strengths:
 				'Intel Twin Lake N150, 16 Go DDR5, NVMe 512 Go, Gigabit Ethernet et Wi‑Fi 6 — format bureau discret, dongle Zigbee USB en façade comme sur un Pi.',
 			toKnow:
-				'Comparer au Pi 5 sur le long format : <a href="/domotique/test-gmktec-m6-ultra-serveur-domotique-home-assistant/">test GMKtec M6 Ultra</a>. Prix à vérifier chez le vendeur.',
+				'Alternative directe au Raspberry Pi 5 si tu veux un SSD NVMe natif et plus de marge CPU (Frigate, add-ons lourds). Prix à vérifier chez le vendeur.',
 			partners: [
 				{
 					label: 'Geekom FR',

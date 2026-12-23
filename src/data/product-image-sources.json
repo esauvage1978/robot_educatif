@@ -112,6 +112,13 @@
     "format": "600x600 WebP q82, white bg, ~6% padding",
     "generatedFrom": "ia-botley-like-robot-codage.jpg"
   },
+  "geekom-mini-air12-n150": {
+    "sourcePage": "https://www.amazon.fr/dp/B0CNSYWHLR",
+    "imageUrl": "https://m.media-amazon.com/images/I/712y3Dc-3pL._AC_SL1500_.jpg",
+    "manufacturer": "GEEKOM",
+    "note": "Photo principale Amazon.fr pour ASIN B0CNSYWHLR (Mini Air12 N150)",
+    "format": "600x600 WebP q85, white bg"
+  },
   "code-and-go-souris": {
     "manufacturer": "Learning Resources (produit) ; image : illustration IA générique, sans marque",
     "sourcePage": null,
