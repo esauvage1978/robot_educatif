@@ -525,3 +525,79 @@ nav.sommaire {
 	}
 }
 
+/* Sommaire RXM pleine largeur (pilules), pas de colonne sticky — aligné modèle guide 5 ans */
+.catalog-pilot .guide-tpl .atoc-box {
+	container-type: normal;
+	container-name: none;
+}
+.catalog-pilot .guide-tpl .atoc-demo {
+	display: block !important;
+	grid-template-columns: none !important;
+	gap: 0 !important;
+}
+.catalog-pilot .guide-tpl .atoc-demo:not(.rxm-notoc) .atoc-wrap {
+	position: static !important;
+	width: 100%;
+	max-width: none;
+	margin: 0 0 1.15rem;
+}
+.catalog-pilot .guide-tpl .atoc-demo:not(.rxm-notoc) .atoc-tog {
+	display: flex;
+	width: 100%;
+}
+.catalog-pilot .guide-tpl .atoc-demo:not(.rxm-notoc) .atoc {
+	width: 100%;
+	box-sizing: border-box;
+}
+@media (min-width: 1280px) {
+	.catalog-pilot .guide-tpl .atoc-demo {
+		display: block !important;
+		grid-template-columns: none !important;
+		gap: 0 !important;
+	}
+}
+@media (min-width: 900px) {
+	.catalog-pilot .guide-tpl .atoc-demo:not(.rxm-notoc) .atoc-tog {
+		display: none;
+	}
+	.catalog-pilot .guide-tpl .atoc-demo:not(.rxm-notoc) .atoc {
+		display: block;
+		margin-top: 0;
+	}
+	.catalog-pilot .guide-tpl .atoc-demo:not(.rxm-notoc) [data-rxm-atoc-links] {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.45rem 0.55rem;
+		align-items: center;
+	}
+	.catalog-pilot .guide-tpl .atoc-demo:not(.rxm-notoc) [data-rxm-atoc-links] a {
+		display: inline-flex;
+		align-items: center;
+		border-left: 0;
+		border-radius: 999px;
+		padding: 0.38rem 0.9rem;
+		background: var(--mint-pale, #c9f5ec);
+		font-size: 0.88rem;
+		line-height: 1.25;
+		white-space: normal;
+	}
+	.catalog-pilot .guide-tpl .atoc-demo:not(.rxm-notoc) [data-rxm-atoc-links] a.active {
+		background: var(--mint-strong, #087c73);
+		color: #fff;
+		border-left-color: transparent;
+	}
+}
+
+/* Carte « La réponse en 30 secondes » : badge/icône RXM non rogné */
+.catalog-pilot .rx .ans.rx-ans {
+	overflow: visible;
+}
+.catalog-pilot .rx .ans.rx-ans .ans-t {
+	overflow: visible;
+	padding-top: 1.75rem;
+}
+.catalog-pilot .rx .ans.rx-ans .ans-t h2.st {
+	overflow: visible;
+	margin-top: 0;
+}
+

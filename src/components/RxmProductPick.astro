@@ -3,6 +3,7 @@
  * Fiche produit RXM (rx-pick rxm-prod) — même modèle que les guides /meilleur-robot-programmable-enfant-2027/.
  */
 import { withBase } from '../lib/siteUrl';
+import { hasNumericPriceLabel } from '../lib/productDisplayPrice.mjs';
 
 export interface RxmPartnerLink {
 	href: string;
@@ -60,6 +61,7 @@ const imgSrc = image.startsWith('http') ? image : withBase(image);
 const imgHref = imageHref.startsWith('http') || imageHref.startsWith('/') ? imageHref : withBase(imageHref);
 const amazon = amazonHref.startsWith('/') ? withBase(amazonHref) : amazonHref;
 const guide = guideHref ? (guideHref.startsWith('/') ? withBase(guideHref) : guideHref) : '';
+const priceLabel = hasNumericPriceLabel(price) ? price : '';
 const extraLinks = [
 	...partners.slice(0, 2),
 	...(guide && guideLabel ? [{ href: guide, label: guideLabel, rel: '', go: '' }] : []),
@@ -90,9 +92,9 @@ const extraLinks = [
 		</ul>
 	)}
 	<div class="cmp-foot">
-		{price && (
+		{priceLabel && (
 			<span class="price">
-				<b>{price}</b>
+				<b>{priceLabel}</b>
 			</span>
 		)}
 		{when && <span class="when">{when}</span>}

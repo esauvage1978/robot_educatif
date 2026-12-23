@@ -8,7 +8,7 @@ import DomotiqueSubNav from '../components/DomotiqueSubNav.astro';
 import ToolResolutionBanner from '../components/ToolResolutionBanner.astro';
 import { URL_CODES_ERREURS_CANON } from '../lib/siteToolUrls.mjs';
 import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
-import DomotiqueBreadcrumbNav from '../components/DomotiqueBreadcrumbNav.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
 import { ARTICLE_AUTHOR } from '../consts';
 import { withBase } from '../lib/siteUrl';
 import StructuredDataArticle from '../components/StructuredDataArticle.astro';
@@ -86,7 +86,40 @@ const hubPath =
 								: '/es/domotica/';
 const homeCrumb =
 	lang === 'fr' ? 'Accueil' : lang === 'de' ? 'Startseite' : lang === 'it' ? 'Home' : lang === 'es' ? 'Inicio' : 'Home';
+const crumbAria =
+	lang === 'fr'
+		? "Fil d'Ariane"
+		: lang === 'de'
+			? 'Brotkrumen-Navigation'
+			: lang === 'it'
+				? 'Percorso di navigazione'
+				: lang === 'es'
+					? 'Ruta de navegación'
+					: lang === 'nl'
+						? 'Kruimelpad'
+						: 'Breadcrumb';
+const breadcrumbTail =
+	breadcrumbItems?.length && breadcrumbItems.length >= 2
+		? breadcrumbItems[breadcrumbItems.length - 1].name
+		: title;
+
+function pathFromCrumbUrl(url: string) {
+	const raw = url.startsWith('http') ? new URL(url).pathname : url;
+	return raw.replace(/^\/site_vitrine\/robot_educatif/, '') || '/';
+}
+
 const homeHref = lang === 'fr' ? '/' : lang === 'uk' ? '/uk/' : lang === 'ca' ? '/ca/' : lang === 'nl' ? '/nl/' : `/${lang}/`;
+
+const navCrumbs = breadcrumbItems?.length
+	? breadcrumbItems.map((b, i) => ({
+			label: b.name,
+			...(i < breadcrumbItems.length - 1 ? { href: pathFromCrumbUrl(b.url) } : {}),
+		}))
+	: [
+			{ label: homeCrumb, href: homeHref },
+			{ label: hubLabel, href: hubPath },
+			{ label: breadcrumbTail },
+		];
 const updatedLabel =
 	lang === 'fr'
 		? 'Mis à jour le'
@@ -200,11 +233,7 @@ import PageRatingWidget from '../components/PageRatingWidget.astro';
 		<main>
 			<div class="page-layout">
 			<article>
-				{!skipDefaultBreadcrumb && (
-				<div class="article-content" style="padding-top: 1.25rem; padding-bottom: 0;">
-					<DomotiqueBreadcrumbNav currentLabel={title} hubHref={withBase(hubPath)} hubLabel={hubLabel} />
-				</div>
-				)}
+				{!skipDefaultBreadcrumb && <Breadcrumb ariaLabel={crumbAria} items={navCrumbs} />}
 				{!contentProvidesH1 && (
 				<header class="article-header">
 					<span class="category-badge">{hubLabel}</span>
@@ -217,7 +246,13 @@ import PageRatingWidget from '../components/PageRatingWidget.astro';
 					</p>
 				</header>
 				)}
-				<div class:list={['article-content', 'prose', { 'repair-guide-page': repairGuide }]}>
+				<div
+					class:list={[
+						'article-content',
+						'prose',
+						{ wide: contentProvidesH1, 'repair-guide-page': repairGuide },
+					]}
+				>
 					{crossLinkVariant && <ToolResolutionBanner variant={crossLinkVariant} />}
 					<slot />
 					{!guideTemplateStyle && <EditorialReadAlso pathname={articlePath} />}

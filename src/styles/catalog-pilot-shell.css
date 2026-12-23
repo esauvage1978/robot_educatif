@@ -40,6 +40,12 @@
 	padding-bottom: 0;
 }
 
+/* Outils pleine largeur conteneur (configurateur, catalogues). */
+.catalog-pilot .article-content.wide {
+	max-width: none !important;
+	width: 100% !important;
+}
+
 /* Annule global.css (min(1200px, 2em)) et le padding vertical du main legacy. */
 .catalog-pilot .page-layout {
 	width: 100% !important;
