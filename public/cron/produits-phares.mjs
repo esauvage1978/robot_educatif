@@ -21,17 +21,38 @@ import { lireRegistre, affidDuSite, partenairesPrix } from './partenaires-md.mjs
 const TAILLE_CHUNK = 256 * 1024;
 
 const ACCESSOIRE_MOTS = [
-  'câble', 'cable', 'adaptateur', 'adapter', 'vis ', ' screw', 'piles', 'battery only', 'coque', 'housses', 'housse',
-  'étui', 'etui', ' case', 'film de protection', 'verre trempé', 'screen protector', 'tempered glass',
-  'brosse de rechange', 'filtre de rechange', 'sac poussière', 'dust bag', 'serpillière', 'mop pad', 'pad de rechange',
-  'pièce de rechange', 'pièces détachées', 'replacement part', 'spare part', 'replacement', 'accessoire seul',
-  'sticker', 'autocollant', 'roue de rechange', 'brosses latérales', 'side brush', 'filtre hepa seul',
+  'sac ', 'sacoche', 'housse', 'etui', 'étui', 'coque', ' bag', 'handbag', 'carry bag', 'pouch', ' case', 'cover',
+  'sleeve', 'tasche', 'schutztasche', 'canvas-tasche', 'hulle', 'borsa', 'custodia', 'sacchetti', 'bolsa', 'funda',
+  'estuche', ' tas', 'hoes',
+  'support', 'fixation', 'socle', 'mount', 'bracket', ' stand', 'dock', 'holder', 'halterung', 'wandmontage',
+  'montagesockel', 'ladedock', 'supporto', 'staffa', 'soporte', 'houder', 'beugel',
+  'piece', 'pièce', 'rechange', 'detachee', 'détachée', 'filtre', 'brosse', 'serpilliere', 'serpillière', 'panier',
+  'câble', 'cable', 'adaptateur', 'adapter', 'chargeur', 'transformateur', 'vis ', ' screw', 'adhesif', 'adhésif',
+  'bouchon', 'autocollant', 'spare', 'replacement', 'accessory', 'accessories', 'mop', ' pad', 'filter', 'brush',
+  'wire', 'adaptor', 'charger', 'tape', 'sticker', 'stopper', 'belt', 'nozzle', 'probe', 'refill', 'ersatz',
+  'filterkorb', 'zubehor', 'zubehör', 'kabel', 'trafo', 'netzteil', 'schrauben', 'ricambio', 'ricambi', 'accessori',
+  'filtro', 'spazzola', 'panno', 'cavo', 'repuesto', 'recambio', 'accesorio', 'mopa', 'cepillo', 'reserve', 'vervang',
+  'borstel', 'schroeven',
+  'piles', 'battery only', 'film de protection', 'verre trempé', 'screen protector', 'tempered glass',
+  'brosse de rechange', 'filtre de rechange', 'sac poussière', 'dust bag', 'mop pad', 'pad de rechange',
+  'pièces détachées', 'replacement part', 'spare part', 'accessoire seul',
+  'roue de rechange', 'brosses latérales', 'side brush', 'filtre hepa seul',
   'add-on', 'addon', 'add on', 'dupont wire', 'jumper wire', 'fil de câblage', 'wire kit',
   'capteur de proximité', 'proximity sensor',
   'tile pack', 'code mat', 'kit avanzato', 'pacchetto', '3.5mm', '1m sensor', 'ds18b20',
   'replacement kit', 'accessory kit',
-  'mopa', 'filtro para', 'filo dupont', 'panier de filtration',
+  'filtro para', 'filo dupont', 'panier de filtration',
   'sensore di prossimita', 'auto-nivellierungssensor', 'vibrationsausgleich-sensor',
+];
+
+const KITS_NON_ACCESSOIRES = [
+  /kit\s*robot/i,
+  /starter\s*kit/i,
+  /kit\s*solaire/i,
+  /kit\s*arduino/i,
+  /kit.*(programm|electroni|stem|coding|robot)/i,
+  /\bmbot\b/i,
+  /kit.*(nettoyage|limpieza).*piscin/i,
 ];
 
 const SUFFIXES_MARQUE_GEO = 'FR|DE|IT|ES|UK|US|EU|NL|BE|AT|CA|CH|IE|PL|PT';
@@ -59,7 +80,19 @@ export function familleMarque(marque) {
     ' ',
   );
   s = s.replace(new RegExp(`(?:\\s+(?:${SUFFIXES_MARQUE_GEO})){1,3}$`, 'i'), '');
-  return normaliserTexte(s).replace(/\s+/g, ' ').trim();
+  s = s.replace(/\s*\(US\s*&\s*CA\)\s*/gi, ' ');
+  s = s.replace(/\s+international\s*$/i, '');
+  s = s.replace(/\s*affiliate program\s*$/i, '');
+  s = s.replace(/\s*global limited\s*$/i, '');
+  s = s.replace(/\s*france\s*$/i, '');
+  s = s.replace(/\s*heim und garten\s*$/i, '');
+  s = s.replace(/\s*online-shop\s*$/i, '');
+  s = s.replace(/\s*tierapotheke online\s*$/i, '');
+  s = s.replace(/\s*3d technologies inc\s*$/i, '');
+  s = s.replace(/\s*-\s*ie\s*$/i, '');
+  let out = normaliserTexte(s).replace(/\s+/g, ' ').trim();
+  out = out.replace(/3d\s*jake/g, '3djake');
+  return out;
 }
 
 const MARQUES_CITEES_SCAN = [
@@ -80,7 +113,7 @@ export function estGeekomMiniPc(nom) {
 export function estMaterielPrincipal(nom) {
   const s = normaliserTexte(nom);
   if (/pour la série|wettersensor|wassersensor|wireless sensor\b/.test(s)) return false;
-  return /robot|aspirateur|aspirapolvere|mini\s*pc|mbot|sphero|roomba|thermostat|microbit|raspberry|arduino|domot|vacuum|staubsauger|laveur|ozobot|thymio|mindstorm|elegoo neptune|bambu/i.test(s)
+  return /robot|aspirateur|aspirapolvere|mini\s*pc|\bmbot\b|sphero|roomba|thermostat|microbit|raspberry|arduino|domot|vacuum|staubsauger|laveur|ozobot|thymio|mindstorm|elegoo neptune|bambu/i.test(s)
     || (/\bkit\b/.test(s) && /program|educat|arduino|robot/.test(s));
 }
 
@@ -92,6 +125,306 @@ export function estHorsSujetNom(nom) {
   return false;
 }
 
+function idSite(siteName) {
+  return normaliserTexte(siteName).replace(/[_\s]+/g, '-').replace(/-+/g, '-');
+}
+
+/** Profil cœur de sujet (maxSecondaire = plafond tier 2 sur maxProduits). */
+export function profilSite(siteId) {
+  const id = idSite(siteId);
+  const profils = {
+    'robot-educatif': { maxSecondaire: 10 },
+    robot_educatif: { maxSecondaire: 10 },
+    wattbalcon: {},
+    piscinebot: { maxSecondaire: Infinity },
+    saunajardin: {},
+    happypetlab: { maxSecondaire: 8 },
+    scan3dlab: { maxSecondaire: 6 },
+    '1piece1ampoule': {},
+  };
+  return profils[id] || profils[id.replace(/-/g, '_')] || {};
+}
+
+function prixSuffisant(prix, min, epingle) {
+  if (epingle) return true;
+  if (min == null) return true;
+  if (prix == null || !Number.isFinite(prix)) return true;
+  return prix >= min;
+}
+
+/**
+ * Pertinence sur produit.nom uniquement (jamais marque seule).
+ * @returns {{ retenu: boolean, tier: 0|1|2, categorie: string, motifRejet?: string }}
+ */
+export function evaluerPertinenceSite(nom, prix, siteId, concerneLeSiteFallback = () => false) {
+  const s = normaliserTexte(nom);
+  const id = idSite(siteId);
+  const rejet = (motif) => ({ retenu: false, tier: 0, categorie: '', motifRejet: motif });
+
+  const coeur = (categorie, minPrix) => {
+    if (!prixSuffisant(prix, minPrix, false)) {
+      return rejet(`prix < ${minPrix}`);
+    }
+    return { retenu: true, tier: 1, categorie };
+  };
+  const second = (categorie, minPrix) => {
+    if (!prixSuffisant(prix, minPrix, false)) {
+      return rejet(`prix < ${minPrix}`);
+    }
+    return { retenu: true, tier: 2, categorie };
+  };
+
+  if (id === 'robot-educatif' || id === 'robot_educatif') {
+    if (/funkmodul|zählersensor|zahlersensor|modulplatine|bausatz.*funk/.test(s)) {
+      return rejet('module radio ELV');
+    }
+    if (
+      /motion sensor|smoke detector|gas sensor|temperature sensor|kit-trv/.test(s)
+      && prix != null && prix < 55
+    ) {
+      return rejet('petit capteur');
+    }
+    if (/capteur/.test(s) && prix != null && prix < 55 && !/\bmbot\b|robot/.test(s)) {
+      return rejet('petit capteur');
+    }
+    if (/niimbot|impresora de etiquetas|etiqueteuse|label printer/.test(s)) {
+      return rejet('hors coeur robot-educatif');
+    }
+    if (/batterie electronique|v-drums|alesis|roland|futs|cymbales|volant|pedalier|racing|logitech g\d+|xbox|playstation|nintendo|\bswitch\b/.test(s)) {
+      return rejet('hors coeur robot-educatif');
+    }
+    if (/total kit per|kit per robot|kit de remplacement/.test(s) && /roomba/.test(s)) {
+      return rejet('kit pieces roomba');
+    }
+    if (/sacchetti|sottovuoto.*filament|filament.*sottovuoto/.test(s)) {
+      return rejet('sac filament');
+    }
+    if (/mop\s*kit|matelas|mattress|handheld|a main/.test(s)) {
+      return rejet('accessoire aspirateur');
+    }
+    if (
+      /piano|clavier.*touches|tabouret|alarma|alarme|ajax\s*systems|haptico|haptique|\bgaming\b|\bowo\s|cucina|cuisine|kitchenaid|culinaire|patissier|vortice|illuminazione|rasenmah|rasenma[häa]|tondeuse|tischtennis|pongbot|ping.?pong/.test(s)
+    ) {
+      return rejet('hors coeur robot-educatif');
+    }
+  }
+
+  if (id === 'robot-educatif' || id === 'robot_educatif') {
+    if (
+      /imprimante\s*3d|3d\s*printer|impresora|centauri\s*carbon|mars\s*5|saturn\s*[0-9s]|neptune\s*[0-9]|resina|filament|\bpla\b|fdm\s*500/.test(s)
+    ) {
+      return rejet('imprimante 3d / filament');
+    }
+    if (/barre de son|haut-parleur|caisson de basses|dolby|soundbar/.test(s)) {
+      return rejet('hors coeur robot-educatif');
+    }
+    const t1 =
+      /\bmbot\b|makeblock|sphero|ozobot|thymio|micro:?bit|mindstorm|lego\s*spike|robosen/.test(s)
+      || /arduino.*(kit|starter|uno|mega|robot)/.test(s)
+      || /raspberry\s*pi.*(kit|starter|robot|\b[45]\b)/.test(s)
+      || /codey|cyberpi|halocode|edison|botley|dash robot|photon robot/.test(s)
+      || /elegoo.*\b(robot|car|auto\s+robot)\b/.test(s)
+      || /robot.*(educat|programm|cod|stem|enfant|kid|apprenti)/.test(s)
+      || /kit.*(arduino|raspberry|micro:?bit|robot.*(educat|programm|cod|stem)|electronique.*(arduino|stem|programm|enfant|debutant)|programmation|\bcodage\b)/.test(s);
+    if (t1) return coeur('robot-educatif', 35);
+    const asp =
+      /aspirateur\s*robot|robot\s*aspirateur|robot\s*laveur|saugroboter|robot\s*vacuum|aspirapolvere\s*robot/.test(s)
+      && !/matelas|mattress|handheld|a main/.test(s);
+    if (asp) return second('aspirateur-robot', 150);
+    if (estGeekomMiniPc(nom)) return second('mini-pc', 150);
+    if (/thermostat|home assistant|homey|jeedom|hub zigbee|passerelle|serrure connect|station meteo/.test(s)) {
+      return second('domotique', 45);
+    }
+    return rejet('hors coeur robot-educatif');
+  }
+
+  if (id === 'wattbalcon') {
+    if (/golf cart|\b5v\b|\b21w\b|banque d'alimentation|powerbank|handbag|tasche|schutztasche|canvas|halterung|wandmontage|montagesockel|lichterkette|guirlande|cable|extension/.test(s)) {
+      return rejet('accessoire solaire');
+    }
+    if (/balkonkraftwerk|kit solaire|solaire.*balcon|solarbank|generateur solaire|generatore solare|generador solar|station.*electrique|power\s*station/.test(s)) {
+      return coeur('kit-balcon', 120);
+    }
+    if (/panneau solaire|solar\s*panel|solarmodul|pannello solare|panel solar/.test(s) && /\b(1\d{2}|[2-9]\d{2})\s*w|\b(1\d{2}|[2-9]\d{2})w/.test(s)) {
+      return coeur('panneau', 120);
+    }
+    if (/panneau solaire|solar\s*panel|solarmodul|pannello solare|panel solar/.test(s)) {
+      return coeur('panneau', 120);
+    }
+    if (/micro.?onduleur|micro.?inverter|wechselrichter/.test(s)) {
+      return coeur('onduleur', 120);
+    }
+    if (/lifepo4|speicher|hibattery|batterie.*stockage|storage.*battery|\bb500\b/.test(s)) {
+      return coeur('stockage', 150);
+    }
+    return rejet('hors coeur wattbalcon');
+  }
+
+  if (id === 'piscinebot') {
+    if (/haute pression|hochdruckreiniger|pressure washer|rasenmaher|rasenmäher|tondeuse|mowrator|serre|schrauben|schroeven|panier|filterkorb|ladedock|\bdock\b|caddy|bache|housse/.test(s)) {
+      return rejet('hors sujet piscine');
+    }
+    if (/robot.*piscin|piscin.*robot|pool.*robot|robot.*pool|poolreinigungsroboter|robot pulitore.*piscin|aquasense|wybot|dolphin|zodiac.*robot|aipers|maytronics/.test(s)) {
+      return coeur('robot-piscine', 150);
+    }
+    if (/pompe.*piscin|piscin.*pompe|filtre.*sable|filtration.*piscin|electrolyseur|pompe a chaleur.*piscin|kit.*(nettoyage|limpieza).*piscin|nettoyeur.*piscin/.test(s) && !/haute pression/.test(s)) {
+      return second('equipement-piscine', 40);
+    }
+    return rejet('hors coeur piscinebot');
+  }
+
+  if (id === 'saunajardin') {
+    if (/saunatur|porte de sauna/.test(s)) {
+      return rejet('porte sauna seule');
+    }
+    if (/saunabank|ruckenlehne|ruckenlehnen|banc de sauna/.test(s)) {
+      return rejet('banc sauna seul');
+    }
+    if (/saunalampe|lampe|thermometre|hygrometre|seau|louche|pierre|huile|repose-tete|dossier|coussin|tonnelle|pavillon|toile de rechange|tente|pergola|serre|tool cabinet|display cabinet|armoire|abri/.test(s)) {
+      return rejet('accessoire sauna');
+    }
+    if (/sauna|infrarotkabine|infrarotsauna|cabine.*infrarouge|sauna.*tonneau|innensauna|aussensauna|fasssauna/.test(s)) {
+      return coeur('sauna', 250);
+    }
+    if (/poele.*sauna|saunaofen|harvia|huum/.test(s)) return coeur('poele-sauna', 250);
+    if (/\bspa\b|jacuzzi|bain nordique|hot tub/.test(s)) return coeur('spa', 250);
+    if (/bain froid|baignoire froide|cold plunge|ice bath|eisbad/.test(s)) {
+      return coeur('bain-froid', 80);
+    }
+    return rejet('hors coeur saunajardin');
+  }
+
+  if (id === 'happypetlab') {
+    if (/futter|croquette|nourriture|friandise|leckerli|snack|kautabletten|litiere.*\d+l|hygienestreu|boulettes|shampoo|stiefeletten|dog tag|laisse|ersatzfilter|water filters|\bfilters\b|\bfilter\b|scalp|psoriasis|vakuumbehalter/.test(s)) {
+      return rejet('consommable animal');
+    }
+    if (
+      /litiere.*auto|selbstreinigend.*katzentoilette|self.?clean.*litter|litter.?robot|luma.*katzentoilette/.test(s)
+      || /traceur.*gps|gps.*tracker|tractive|petcube gps/.test(s)
+      || /camera.*(pet|animal|chien|chat)|petcube (cam|play)|pet.*camera|smarte.*kamera|imou.*pet|furbo/.test(s)
+      || /distributeur.*auto|smart.*futterautomat|rfid.*futterautomat|petlibro|petkit.*(smart|feeder|fountain|pura|eversweet)|surefeed|catit pixi/.test(s)
+      || /fontaine.*(smart|connect|cordless|trinkbrunnen)|petcube fountain/.test(s)
+      || /chatiere.*puce|microchip.*katzenklappe|sureflap/.test(s)
+    ) {
+      return coeur('animal-connecte', 35);
+    }
+    if (/arbre a chat|kratzbaum|hundebox|caisse de transport|transportbox|relaxopet/.test(s)) {
+      return second('equipement-animal', 45);
+    }
+    return rejet('hors coeur happypetlab');
+  }
+
+  if (id === 'scan3dlab') {
+    if (/smart grip|turntable|plateau tournant|tripod|trepied/.test(s)) {
+      return rejet('accessoire scanner 3d');
+    }
+    if (/blue tape|ruban adhesif|3dlac|stick|nozzle|buse|belt|courroie|microprobe|bltouch|uno r3|scharniere|power adaptor|tapegyseg|tápegység|sacchetti|qidi box|dry box|hotend|extruder|plate|pei|fep/.test(s)) {
+      return rejet('accessoire 3d');
+    }
+    if (
+      /imprimante\s*3d|3d\s*printer|3d-drucker|sovol\s*sv|elegoo\s*(jupiter|saturn|mars|neptune|centauri|orangestorm)|anycubic\s*(kobra|photon|i3|vyper)|creality\s*(ender|k1|k2|cr-|halot)|bambu\s*lab|qidi\s*(plus|max|q1|x-)|prusa|flsun|flashforge/.test(s)
+    ) {
+      return coeur('imprimante-3d', 150);
+    }
+    if (/scanner\s*3d|3d\s*scanner|einstar|revopoint|3dmakerpro|mini\s*2\s*3d\s*scanner|creality.*scan/.test(s)) {
+      return coeur('scanner-3d', 150);
+    }
+    if (/laser.*engrav|graveur.*laser|decoupe.*laser|atomstack|xtool|ortur|sculpfun|longer\s*ray|twotrees.*laser/.test(s)) {
+      return coeur('laser', 150);
+    }
+    if (/filament|\bpla\b|\bpetg\b|\basa\b|\btpu\b|resine|resin/.test(s)) {
+      return second('filament-resine', 18);
+    }
+    return rejet('hors coeur scan3dlab');
+  }
+
+  if (id === '1piece1ampoule') {
+    if (/etalonnage|kalibrier|detecteur de tension|trafo|transformateur|driver|demarreur|démarreur|bouchon|bottle stopper|torche uv|uv torch|lampe uv|fahrzeuglampe|ba15s|kit d'entretien|chargeur sans fil|lampenkap|abat-jour|kledinghaak|water distiller|air conditioner|handbeil|guirlande|shimmerlight|lichterkette|veilleuse|doorled|tube led|wifi-controller/.test(s)) {
+      return rejet('hors eclairage principal');
+    }
+    if (/eclairage connect|ampoule.*connect|smart.*(bulb|led|lamp|light|spot|plafonnier|ruban)|wifi.*(ampoule|led|lamp)|zigbee.*(ampoule|led|lamp)|matter.*(ampoule|led)|philips hue|\bwiz\b|ledvance smart|osram smart|ruban led/.test(s)) {
+      return coeur('eclairage-connecte', 12);
+    }
+    if (/ampoule\s*led|led.*(e27|e14|gu10|b22|par16)|base\s*led\s*par16|led-leuchtmittel/.test(s)) {
+      return coeur('ampoule-led', 10);
+    }
+    if (/plafonnier|suspension|applique|lampadaire|lampe de (table|bureau|chevet)|spot encastr|projecteur led|hanglamp|wandlamp|tafellamp|wandleuchte|deckenleuchte|stehleuchte|buitenwandlamp|aussenwandleuchte|außenwandleuchte|outdoor wall light|wall light|pendant/.test(s)) {
+      return coeur('luminaire', 25);
+    }
+    return rejet('hors coeur 1piece1ampoule');
+  }
+
+  if (!concerneLeSiteFallback(nom)) return rejet('hors theme fallback');
+  if (!prixSuffisant(prix, 15, false)) return rejet('prix < 15');
+  return { retenu: true, tier: 1, categorie: 'theme-fallback' };
+}
+
+export function detecterMarcheBoutique(produit) {
+  const pageProduit = String(produit.pageProduit || '');
+  const nom = String(produit.nom || '');
+  const marque = String(produit.marque || '');
+  const langue = String(produit.langue || '').toLowerCase();
+
+  let langueEstimee = 'autre';
+  const nomEtranger =
+    /\b(fur|für|mit|und|stuck|stück)\b/i.test(nom)
+    || /\b(per|con|senza)\b/i.test(nom)
+    || /\b(para|con)\b/i.test(nom)
+    || /\b(voor|buitenwandlamp)\b/i.test(nom);
+
+  const urlFr = /\.fr\b|\/fr\//i.test(pageProduit);
+  const marqueFr = /\bFR\b|\(FR\)/i.test(marque);
+  const marquePaysHorsFr =
+    /\b(DE|IT|ES|NL|BE|AT|UK|US|IE|CH|CA)\b|\((DE|IT|ES|NL|BE|AT|UK|US|IE|CH|CA)\)/i.test(marque);
+  const urlDe = /\.de\b|\/de\//i.test(pageProduit);
+  const urlIt = /\.it\b|\/it\//i.test(pageProduit);
+  const urlEs = /\.es\b|\/es\//i.test(pageProduit);
+  const urlNl = /\.nl\b|\/nl\//i.test(pageProduit);
+
+  let hostTldHorsFr = false;
+  try {
+    const parts = new URL(pageProduit).hostname.toLowerCase().split('.');
+    const tld = parts[parts.length - 1] || '';
+    const tld2 = parts.length >= 2 ? `${parts[parts.length - 2]}.${tld}` : '';
+    const tldEtrangerExplicite = new Set(['be', 'ch', 'de', 'at', 'nl', 'es', 'it', 'ie', 'uk', 'ca', 'us']);
+    hostTldHorsFr = tldEtrangerExplicite.has(tld) || tld2 === 'co.uk';
+  } catch {
+    /* ignore */
+  }
+
+  let boutiqueEtrangere = true;
+
+  if (urlFr || marqueFr || (langue === 'fr' && !urlDe && !urlIt && !urlEs && !urlNl)) {
+    if (!nomEtranger && !hostTldHorsFr) {
+      boutiqueEtrangere = false;
+      langueEstimee = 'fr';
+    }
+  }
+  if (marquePaysHorsFr && !urlFr && !/\/fr\//i.test(pageProduit)) {
+    boutiqueEtrangere = true;
+    const cm = marque.match(/\b(DE|IT|ES|NL|BE|AT|UK|US|IE|CH|CA)\b/i);
+    if (cm) {
+      const code = cm[1].toLowerCase();
+      if (code === 'uk') langueEstimee = 'en';
+      else langueEstimee = code;
+    }
+  }
+  if (boutiqueEtrangere) {
+    if (urlDe) langueEstimee = 'de';
+    else if (urlIt) langueEstimee = 'it';
+    else if (urlEs) langueEstimee = 'es';
+    else if (urlNl) langueEstimee = 'nl';
+    else if (/\.co\.uk|\/uk\//i.test(pageProduit)) langueEstimee = 'en';
+    else if (/\.com\b|\/en\//i.test(pageProduit)) langueEstimee = 'en';
+  }
+
+  const avertissementMarche = boutiqueEtrangere
+    ? `Fiche ou boutique étrangère (${langueEstimee.toUpperCase()}) — livraison en France non vérifiée`
+    : null;
+
+  return { langueEstimee, boutiqueEtrangere, avertissementMarche };
+}
+
 const STOCKAGE_TAILLE = /\b(\d+\s*(go|gb|to|tb|mo|mb))\b|\b(128|256|512|64|32)gb\b/gi;
 
 const GENERIC_TLD = new Set(['com', 'net', 'org', 'shop', 'store']);
@@ -100,9 +433,15 @@ const MID_GEekom_FR = '97677';
 
 const GENERALISTE_MIDS = new Set(['126615', '113876', '57897', '14433']); // 1foDiscount, Cultura, Geekbuying, Euronics…
 
-export function estAccessoire(nom, epingle = false) {
+export function estAccessoire(nom, epingle = false, options = {}) {
   if (epingle) return false;
   const s = normaliserTexte(nom);
+  const { autoriserFilamentResine = false } = options;
+  if (autoriserFilamentResine && /filament|\bpla\b|\bpetg\b|\basa\b|\btpu\b|resine|resin/.test(s)) {
+    return false;
+  }
+  if (KITS_NON_ACCESSOIRES.some((re) => re.test(s))) return false;
+  if (/-case-/.test(s) || (/\bcase\b/.test(s) && /pi\s*4|pi4|raspberry|waveshare/i.test(s))) return true;
   if (/\bstarter\s*pack\b/.test(s)) {
     if (/(arduino|raspberry|robot|student\s*kit|mbot|sphero|programm|educat)/.test(s)) return false;
     return true;
@@ -178,11 +517,20 @@ export function normaliserUrlProduit(url) {
   }
 }
 
+const VARIANTES_CLE_DEDUP =
+  /\b(duale schale|einzelne schale|single|dual|3mp|4mp|5mp|2pcs|none|wei[ßs]|schwarz|grau)\b|×\s*2|\bx\s*2\b/gi;
+
 export function cleDeduplication(mid, marque, nom, url) {
-  const base = baseNom(nom).replace(STOCKAGE_TAILLE, ' ').replace(/\s+/g, ' ').trim();
-  const marqueN = normaliserTexte(marque).replace(/\s+/g, '');
-  const urlN = normaliserUrlProduit(url);
-  return `${mid}|${marqueN}|${base || normaliserTexte(nom).slice(0, 80)}|${urlN}`;
+  void mid;
+  void url;
+  const base = baseNom(nom)
+    .replace(STOCKAGE_TAILLE, ' ')
+    .replace(VARIANTES_CLE_DEDUP, ' ')
+    .replace(/(?:-\s*|\b)1\s*(pcs|stk|st|piece|pieces|unit)\b/gi, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  const fam = familleMarque(marque).replace(/\s+/g, '');
+  return `${fam}|${base || normaliserTexte(nom).slice(0, 80)}`;
 }
 
 function scoreRepresentant(c) {
@@ -191,6 +539,8 @@ function scoreRepresentant(c) {
   if (c.devise === 'EUR') s += 200;
   if (c.langue === 'fr' || (!c.langue && /\/(fr)\b|\.fr\b|geekom\.fr/.test(c.pageProduit))) s += 100;
   if (c.prix != null) s += 50;
+  const marche = detecterMarcheBoutique(c);
+  if (!marche.boutiqueEtrangere) s += 300;
   if (GENERALISTE_MIDS.has(c.mid)) s -= 300;
   if (c.mid === MID_GEekom_FR && estGeekomMiniPc(c.nom)) s += 400;
   if (c.nom.length < 14) s -= 150;
@@ -259,6 +609,17 @@ function excluParPartenaire(nom, exclureMots) {
   return (exclureMots || []).some((mot) => s.includes(mot.toLowerCase()));
 }
 
+export function estFluxCorrompuOuPrixAberrant(nom, prix) {
+  const s = normaliserTexte(nom);
+  if (/generacios|hutoventillator|negymagos|tapegyseg|akril tok|csatlakozo/.test(s)) return true;
+  if (prix != null && Number.isFinite(prix) && prix > 1500) {
+    if (/raspberry|carte electron|carte electronique|electronic board|waveshare|gpio|\bpi\s*4\b|pi4-/.test(s)) {
+      return true;
+    }
+  }
+  return false;
+}
+
 function cleEpingle(raw) {
   return String(raw || '').replace('|', ':').trim();
 }
@@ -277,73 +638,240 @@ function hostSansWww(url) {
   }
 }
 
-function pertinentCite(produit, concerneLeSite, citations, mid) {
-  if (estAccessoire(produit.nom)) return false;
-  const host = hostSansWww(produit.pageProduit);
-  const nomN = normaliserTexte(produit.nom);
+const MODELES_DISTINCTIFS = [
+  'bolt+', 'bolt', 'indi', 'mbot2', 'mbot', 'a5', 'a6', 'a7', 'a9', 'it15', 'it13', 'it12', 'xt12', 'flow', 'freo',
+  'sv08', 'jupiter', 'saturn 4', 'neptune 4', 'solarbank 2', 'elite 200', 'aquasense', 's2', 'granary', 'dockstream',
+  'cam 360', 'pixi', 'neptune', 'saturn', 'mars', 'kobra', 'ender', 'bambu', 'photon', 'sphero', 'thymio', 'ozobot',
+];
 
-  if (citations.mids.get(mid)?.length) {
-    if (mid === MID_GEekom_FR) {
-      return estGeekomMiniPc(produit.nom);
-    }
-    return concerneLeSite(produit.nom) || concerneLeSite(produit.marque);
+const MOTS_MODELE_GENERIQUES = new Set([
+  'gu10', 'e27', 'e14', 'b22', 'ip44', 'ip65', 'ip20', 'cct', 'rgb', 'rgbic', 'tuya', 'zigbee', 'wifi', 'smart',
+  'thermostat', 'hvac', 'floor', 'heating', 'led', 'usb', 'pro', 'max', 'plus', 'mini', 'lite', 'auto', 'kit', 'pack',
+  'set', 'box', 'solar', 'panel', 'panneau', 'batterie', 'battery', 'lifepo4', 'robot', 'scanner', 'printer', 'laser',
+  'sauna', 'poele', 'spa', 'piscine', 'pool', 'ampoule', 'lampe', 'spot', 'plafonnier', 'suspension', 'applique',
+  'lampadaire', '3d', '4g', '5g', 'dual', 'lens', 'indoor', 'outdoor', 'security', 'camera', 'pet', 'dog', 'cat',
+  'chat', 'chien', 'blanc', 'noir', 'gris', 'bleu', 'white', 'black', 'grey', 'weiss', 'schwarz', 'wit', 'zwart',
+  'ultra', 'serie', 'version', 'edition', 'the', 'for', 'avec', 'and', 'series', 'home', 'print',
+]);
+
+const UNITE_MODELE_RE = /^\d+w$|^\d+v$|^\d+ah$|^\d+mp$|^\d+cm$|^\d+mm$|^\d+go$|^\d+gb$/;
+
+function estTokenModeleValide(t) {
+  if (!t || t.length < 2) return false;
+  if (MOTS_MODELE_GENERIQUES.has(t)) return false;
+  if (UNITE_MODELE_RE.test(t)) return false;
+  return true;
+}
+
+function premierMotPropreNom(nom) {
+  for (const w of String(nom || '').split(/\s+/)) {
+    const t = normaliserTexte(w.replace(/^[^a-z0-9]+|[^a-z0-9]+$/gi, ''));
+    if (t.length >= 3 && /^[a-z]/.test(t) && !MOTS_MODELE_GENERIQUES.has(t)) return t;
   }
+  return null;
+}
 
-  const pagesDomaine = citations.domaines.get(host);
-  if (pagesDomaine?.length) {
-    if (GENERALISTE_MIDS.has(mid)) {
-      return concerneLeSite(produit.nom) && !estAccessoire(produit.nom);
-    }
-    return concerneLeSite(produit.nom) || concerneLeSite(produit.marque);
+function extraireIdentifiantsModele(nom) {
+  const s = normaliserTexte(nom);
+  const ids = [];
+  for (const m of MODELES_DISTINCTIFS) {
+    const escaped = m.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+');
+    if (new RegExp(escaped, 'i').test(s)) ids.push(normaliserTexte(m).replace(/\s+/g, ' ').trim());
   }
+  for (const m of s.match(/[a-z]{2,}\d{1,4}[a-z]*|\d{1,2}[a-z]{2,}\d*/gi) || []) {
+    const t = normaliserTexte(m);
+    if (estTokenModeleValide(t)) ids.push(t);
+  }
+  const motMarque = s.split(/\s+/).find((w) => w.length >= 4 && estTokenModeleValide(w) && !MOTS_MODELE_GENERIQUES.has(w));
+  if (motMarque && /[0-9]/.test(motMarque)) ids.push(motMarque);
+  return [...new Set(ids)].filter((id) => estTokenModeleValide(id));
+}
 
-  for (const [marque, pages] of citations.marques) {
-    if (!pages.length) continue;
-    const m = normaliserTexte(marque);
-    if (m.length < 3) continue;
-    if (nomN.includes(m) || normaliserTexte(produit.marque).includes(m)) {
-      if (GENERALISTE_MIDS.has(mid)) return concerneLeSite(produit.nom);
-      if (mid === MID_GEekom_FR && m.includes('geekom')) {
-        return estGeekomMiniPc(produit.nom);
-      }
-      return concerneLeSite(produit.nom) || concerneLeSite(produit.marque);
-    }
+const PROXIMITE_CITATION = 120;
+
+function marqueEtModeleProches(texteN, marqueCherchee, id) {
+  if (!texteN || !marqueCherchee || !id) return false;
+  const idCompact = id.replace(/\s+/g, '');
+  const positions = [];
+  let p = texteN.indexOf(idCompact);
+  while (p !== -1) {
+    positions.push(p);
+    p = texteN.indexOf(idCompact, p + 1);
+  }
+  p = texteN.indexOf(id);
+  while (p !== -1) {
+    if (!positions.includes(p)) positions.push(p);
+    p = texteN.indexOf(id, p + 1);
+  }
+  for (const idx of positions) {
+    const start = Math.max(0, idx - PROXIMITE_CITATION);
+    const end = Math.min(texteN.length, idx + id.length + PROXIMITE_CITATION);
+    const fenetre = texteN.slice(start, end);
+    if (fenetre.includes(marqueCherchee)) return true;
   }
   return false;
 }
 
-function pagesCite(produit, citations, mid) {
-  const host = hostSansWww(produit.pageProduit);
-  const out = new Set();
-  if (citations.mids.get(mid)) for (const p of citations.mids.get(mid)) out.add(p);
-  const pd = citations.domaines.get(host);
-  if (pd) for (const p of pd) out.add(p);
-  const nomN = normaliserTexte(produit.nom);
-  for (const [marque, pages] of citations.marques) {
-    const m = normaliserTexte(marque);
-    if (nomN.includes(m) || normaliserTexte(produit.marque).includes(m)) {
-      for (const p of pages) out.add(p);
+function estCheminProduitNonTrivial(pathname) {
+  const p = String(pathname || '').replace(/\/$/, '') || '/';
+  if (p === '/' || p.length <= 1) return false;
+  if (/^\/[a-z]{2}(-[a-z]{2})?$/i.test(p)) return false;
+  return true;
+}
+
+function cheminProduitSignificatif(url) {
+  try {
+    const u = new URL(String(url));
+    return estCheminProduitNonTrivial(u.pathname);
+  } catch {
+    return false;
+  }
+}
+
+function classerCitationProduit(produit, citations) {
+  const pagesProduit = new Set();
+
+  if (cheminProduitSignificatif(produit.pageProduit)) {
+    const urlN = normaliserUrlProduit(produit.pageProduit);
+    const direct = citations.urls?.get(urlN);
+    if (direct?.length) {
+      for (const p of direct) pagesProduit.add(p);
+    } else if (citations.urls) {
+      try {
+        const pathN = new URL(produit.pageProduit).pathname.toLowerCase();
+        if (pathN.length > 2) {
+          for (const [u, pgs] of citations.urls) {
+            if (!cheminProduitSignificatif(u)) continue;
+            let citedPath = '';
+            try {
+              citedPath = new URL(u).pathname.toLowerCase().replace(/\/$/, '');
+            } catch {
+              continue;
+            }
+            if (!estCheminProduitNonTrivial(citedPath)) continue;
+            if (u.includes(pathN) || (citedPath.length >= 4 && pathN.includes(citedPath))) {
+              for (const p of pgs) pagesProduit.add(p);
+            }
+          }
+        }
+      } catch {
+        /* ignore */
+      }
     }
   }
-  return [...out].sort();
+
+  const nomN = normaliserTexte(produit.nom);
+  const marqueN = normaliserTexte(produit.marque);
+  const fam = familleMarque(produit.marque);
+  const ids = extraireIdentifiantsModele(produit.nom).filter(
+    (id) => id !== marqueN && id !== fam && !(fam.length >= 3 && fam.includes(id) && id.length < fam.length),
+  );
+  if (ids.length && citations.marques) {
+    for (const [marque, marquePages] of citations.marques) {
+      const m = normaliserTexte(marque);
+      if (m.length < 3) continue;
+      const marqueLiee =
+        nomN.includes(m) || marqueN.includes(m) || fam.includes(m) || marqueN.replace(/\s+/g, '').includes(m);
+      if (!marqueLiee) continue;
+      for (const page of marquePages) {
+        const texte = citations.textePages?.get(page);
+        if (!texte) continue;
+        if (
+          ids.some((id) => {
+            const modeleProche =
+              marqueEtModeleProches(texte, marqueN, id)
+              || (fam.length >= 3 && marqueEtModeleProches(texte, fam, id))
+              || marqueEtModeleProches(texte, m, id);
+            if (!modeleProche) return false;
+            const premier = premierMotPropreNom(produit.nom);
+            if (premier && premier !== fam && !marqueN.includes(premier) && !texte.includes(premier)) {
+              return false;
+            }
+            return true;
+          })
+        ) {
+          pagesProduit.add(page);
+        }
+      }
+    }
+  }
+
+  if (pagesProduit.size) {
+    return {
+      type: 'produit-cite',
+      pages: [...pagesProduit].sort().slice(0, 5),
+    };
+  }
+
+  const pagesMarque = new Set();
+  if (citations.marques) {
+    for (const [marque, marquePages] of citations.marques) {
+      const m = normaliserTexte(marque);
+      if (m.length < 3) continue;
+      if (nomN.includes(m) || marqueN.includes(m) || fam.includes(m) || marqueN.replace(/\s+/g, '').includes(m)) {
+        for (const p of marquePages) pagesMarque.add(p);
+      }
+    }
+  }
+
+  if (pagesMarque.size) {
+    return {
+      type: 'marque-citee',
+      pages: [...pagesMarque].sort().slice(0, 5),
+    };
+  }
+
+  return { type: null, pages: [] };
 }
 
 const IGNORE_SCAN = new Set(['live-import', 'css-parity', 'dist', 'node_modules']);
-const IGNORE_PATHS = [
-  'promos/publication.json',
-  'promos/partenaires-actifs.json',
-  'partenaires/partnerLogoDark.json',
+
+const SEGMENTS_NON_EDITORIAUX = [
+  'codes-promo', 'code-promo', 'baisses-de-prix', 'black-friday', 'noel',
+  'annonceur', 'annoncer', 'partenaires', 'partenariat', 'partner', 'affiliation', 'awin.ts',
+  'offres-produits', 'acces-rapide',
+  'mentions-legales', 'confidentialite', 'cookies', 'contact', 'about', 'a-propos', '404', 'accessoires',
+  'deals', 'gutscheine', 'rabatt', 'ofertas', 'sconti', 'aanbiedingen',
 ];
 
-function ignorerFichierScan(rel) {
-  return IGNORE_PATHS.some((frag) => rel.includes(frag));
+function estPageEditoriale(rel) {
+  const bas = rel.toLowerCase().replace(/\\/g, '/');
+  if (bas.startsWith('src/data/')) return false;
+  if (bas.startsWith('src/content/')) {
+    const file = bas.split('/').pop() || '';
+    if (
+      /^(home-intl|awin|site|seo|promos|annoncer|marques|hiver)\.ts$/.test(file)
+      || file === 'lang-nav-live.json'
+      || /^i18n.*\.ts$/.test(file)
+      || /^black-friday.*\.ts$/.test(file)
+    ) {
+      return false;
+    }
+    if (file.endsWith('.ts') && !/^(articles|guides|comparatifs)\.ts$/.test(file)) return false;
+    if (file.endsWith('.json') && !bas.includes('src/content/produits/')) return false;
+  }
+  if (/\/index\.astro$/.test(bas)) return false;
+  if (/politique-/.test(bas)) return false;
+  for (const seg of SEGMENTS_NON_EDITORIAUX) {
+    if (bas.includes(seg)) return false;
+  }
+  if (/\/promo\b|\/promo\.|codes-promo|code-promo/.test(bas)) return false;
+  return true;
 }
 
-export function scannerCitationsSite(siteDir) {
-  const racines = ['src/content', 'src/pages', 'src/data'].map((d) => path.join(siteDir, d));
-  const domaines = new Map();
+export function scannerCitationsSite(siteDir, marquesPartenaires = []) {
+  const racines = ['src/content', 'src/pages'].map((d) => path.join(siteDir, d));
+  const urls = new Map();
   const marques = new Map();
   const mids = new Map();
+  const textePages = new Map();
+
+  const motsMarques = [
+    ...new Set([
+      ...MARQUES_CITEES_SCAN,
+      ...marquesPartenaires.map((m) => normaliserTexte(String(m || ''))).filter((m) => m.length >= 3),
+    ]),
+  ];
 
   const ajouter = (map, cle, pageRel) => {
     if (!map.has(cle)) map.set(cle, []);
@@ -351,13 +879,23 @@ export function scannerCitationsSite(siteDir) {
   };
 
   const extraire = (texte, pageRel) => {
+    const texteN = normaliserTexte(texte);
+    textePages.set(pageRel, texteN);
     for (const m of texte.matchAll(/https?:\/\/[^\s"'<>)\]]+/gi)) {
       let url = m[0].replace(/[.,;]+$/, '');
+      try {
+        const norm = normaliserUrlProduit(url);
+        if (cheminProduitSignificatif(url)) ajouter(urls, norm, pageRel);
+      } catch {
+        /* ignore */
+      }
       const h = hostSansWww(url);
-      if (h && !h.includes('awin1.com') && !h.includes('amazon.')) ajouter(domaines, h, pageRel);
+      if (h && !h.includes('awin1.com') && !h.includes('amazon.')) {
+        void h;
+      }
     }
     for (const m of texte.matchAll(/awinmid[=:](\d+)/gi)) ajouter(mids, m[1], pageRel);
-    for (const mot of MARQUES_CITEES_SCAN) {
+    for (const mot of motsMarques) {
       if (new RegExp(`\\b${mot.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`, 'i').test(texte)) {
         ajouter(marques, mot, pageRel);
       }
@@ -370,7 +908,7 @@ export function scannerCitationsSite(siteDir) {
       if (IGNORE_SCAN.has(ent.name)) continue;
       const full = path.join(dir, ent.name);
       const rel = path.relative(siteDir, full).replace(/\\/g, '/');
-      if (ignorerFichierScan(rel)) continue;
+      if (!estPageEditoriale(rel)) continue;
       if (ent.isDirectory()) walk(full);
       else if (/\.(mdx?|astro|json|html|ts|js)$/i.test(ent.name)) {
         try {
@@ -383,7 +921,7 @@ export function scannerCitationsSite(siteDir) {
     }
   }
   for (const r of racines) walk(r);
-  return { domaines, marques, mids };
+  return { urls, marques, mids, textePages, domaines: new Map() };
 }
 
 function dernierPoint(produit) {
@@ -545,7 +1083,7 @@ function normaliserConfig(brut, cli) {
 }
 
 function eligibleBrut(produit, cle, ctx) {
-  const { midsAutorises, exclureParMid, maj, config } = ctx;
+  const { midsAutorises, exclureParMid, maj, config, siteId, concerneLeSite } = ctx;
   const mid = String(produit.mid || '');
   if (!midsAutorises.has(mid)) return null;
   if (config.exclus.has(cle) || config.exclus.has(`${mid}:${produit.id}`)) return null;
@@ -571,10 +1109,23 @@ function eligibleBrut(produit, cle, ctx) {
   const { prix, motifPrix } = verifierDeviseMarche(pageProduit, devise, Number.isFinite(prixFlux) ? prixFlux : null);
 
   const epingle = estEpingle(cle, mid, produit.id, ctx.epingles);
-  if (estAccessoire(produit.nom, epingle) && !epingle) return null;
+  const sid = idSite(siteId);
+  const autoriserFilamentResine = sid === 'scan3dlab';
+  if (estAccessoire(produit.nom, epingle, { autoriserFilamentResine }) && !epingle) return null;
   if (estHorsSujetNom(produit.nom) && !epingle) return null;
-  if (mid === MID_GEekom_FR && !estGeekomMiniPc(produit.nom) && !epingle) return null;
-  if (GENERALISTE_MIDS.has(mid) && !estMaterielPrincipal(produit.nom) && !epingle) return null;
+  if (estFluxCorrompuOuPrixAberrant(produit.nom, prix) && !epingle) return null;
+
+  const pertinence = evaluerPertinenceSite(produit.nom, prix, siteId, concerneLeSite);
+  if (!epingle && !pertinence.retenu) return null;
+  if (!epingle && mid === MID_GEekom_FR && !estGeekomMiniPc(produit.nom)) return null;
+  if (!epingle && GENERALISTE_MIDS.has(mid) && pertinence.tier !== 1 && pertinence.tier !== 2) return null;
+
+  const marche = detecterMarcheBoutique({
+    pageProduit,
+    nom: produit.nom,
+    marque,
+    langue: produit.langue || '',
+  });
 
   return {
     id: `${mid}:${produit.id}`,
@@ -590,10 +1141,29 @@ function eligibleBrut(produit, cle, ctx) {
     dateReleve,
     langue: produit.langue || '',
     epingle,
+    pertinence,
+    boutiqueEtrangere: marche.boutiqueEtrangere,
+    avertissementMarche: marche.avertissementMarche,
   };
 }
 
-export function selectionnerPhares(candidats, config, citations, concerneLeSite, horsTheme) {
+function prioriteRaison(type) {
+  if (type === 'epingle') return 0;
+  if (type === 'produit-cite') return 1;
+  return 2;
+}
+
+function scoreClassement(c) {
+  let s = c.score;
+  if (c.raison.type === 'marque-citee') s += 15;
+  const tier = c.pertinence?.tier || 0;
+  if (tier === 1) s += 10_000;
+  else if (tier === 2) s += 5000;
+  return s;
+}
+
+export function selectionnerPhares(candidats, config, citations, siteId, concerneLeSite) {
+  void concerneLeSite;
   const parCle = new Map();
   for (const c of candidats) {
     const cle = cleDeduplication(c.mid, c.marque, c.nom, c.pageProduit);
@@ -601,32 +1171,38 @@ export function selectionnerPhares(candidats, config, citations, concerneLeSite,
     if (!prev || scoreRepresentant(c) > scoreRepresentant(prev)) parCle.set(cle, { ...c, cle });
   }
 
+  const profil = profilSite(siteId);
+  const maxSecondaire = profil.maxSecondaire ?? Infinity;
+
   const classes = [];
   for (const c of parCle.values()) {
-    let type = null;
+    let raisonType;
     let detail = '';
     let pages = [];
-    let priorite = 9;
 
     if (c.epingle) {
-      type = 'epingle';
+      raisonType = 'epingle';
       detail = 'Épinglé dans la configuration';
-      priorite = 0;
-    } else if (pertinentCite(c, concerneLeSite, citations, c.mid)) {
-      type = 'cite-sur-site';
-      pages = pagesCite(c, citations, c.mid);
-      detail = pages.length ? `Cité sur le site (${pages[0]})` : 'Cité sur le site';
-      priorite = c.mid === MID_GEekom_FR && citations.mids.get(MID_GEekom_FR)?.length ? 0.5 : 1;
-    } else if (concerneLeSite(c.nom) && !horsTheme(c.nom) && !estHorsSujetNom(c.nom)) {
-      type = 'theme';
-      detail = 'Correspond au thème du site';
-      priorite = 2;
-    } else continue;
+    } else {
+      const cite = classerCitationProduit(c, citations);
+      if (cite.type === 'produit-cite') {
+        raisonType = 'produit-cite';
+        pages = cite.pages;
+        detail = pages.length ? `Produit cité (${pages[0]})` : 'Produit cité sur le site';
+      } else if (cite.type === 'marque-citee') {
+        raisonType = 'marque-citee';
+        pages = cite.pages;
+        detail = pages.length ? `Marque citée (${pages[0]})` : 'Marque citée sur le site';
+      } else if (c.pertinence?.retenu) {
+        raisonType = 'theme';
+        detail = 'Correspond au cœur de sujet du site';
+      } else continue;
+    }
 
     classes.push({
       ...c,
-      raison: { type, detail, pages },
-      priorite,
+      raison: { type: raisonType, detail, pages },
+      priorite: prioriteRaison(raisonType),
       score: scoreRepresentant(c),
     });
   }
@@ -634,6 +1210,7 @@ export function selectionnerPhares(candidats, config, citations, concerneLeSite,
   classes.sort(
     (a, b) =>
       a.priorite - b.priorite ||
+      scoreClassement(b) - scoreClassement(a) ||
       b.score - a.score ||
       a.marque.localeCompare(b.marque, 'fr') ||
       a.id.localeCompare(b.id, 'fr'),
@@ -641,22 +1218,37 @@ export function selectionnerPhares(candidats, config, citations, concerneLeSite,
 
   const retenus = [];
   const parMarque = new Map();
-  let citeSurSite = 0;
+  let epingles = 0;
+  let produitsCites = 0;
+  let marquesCitees = 0;
   let parTheme = 0;
+  let nbSecondaire = 0;
 
   for (const c of classes) {
     if (retenus.length >= config.maxProduits) break;
+    const tier = c.pertinence?.tier || 1;
+    if (tier === 2 && c.raison.type !== 'epingle') {
+      if (nbSecondaire >= maxSecondaire) continue;
+    }
     const marqueN = familleMarque(c.marque);
     const nb = parMarque.get(marqueN) || 0;
     if (nb >= config.maxParMarque) continue;
+    if (tier === 2 && c.raison.type !== 'epingle') nbSecondaire++;
     parMarque.set(marqueN, nb + 1);
-    if (c.raison.type === 'cite-sur-site') citeSurSite++;
-    if (c.raison.type === 'theme') parTheme++;
-    const { cle, priorite, score, epingle, ...rest } = c;
+    if (c.raison.type === 'epingle') epingles++;
+    else if (c.raison.type === 'produit-cite') produitsCites++;
+    else if (c.raison.type === 'marque-citee') marquesCitees++;
+    else if (c.raison.type === 'theme') parTheme++;
+    const { cle, priorite, score, epingle, pertinence, ...rest } = c;
+    void cle;
+    void priorite;
+    void score;
+    void epingle;
+    void pertinence;
     retenus.push(rest);
   }
 
-  return { retenus, citeSurSite, parTheme, marques: parMarque.size };
+  return { retenus, epingles, produitsCites, marquesCitees, parTheme, marques: parMarque.size };
 }
 
 export async function genererProduitsPhares(options) {
@@ -674,7 +1266,8 @@ export async function genererProduitsPhares(options) {
 
   const config = normaliserConfig(lireConfigProduitsPhares(configPath), options.cli || {});
   const epingles = new Set(config.epingles.map(cleEpingle));
-  const citations = scannerCitationsSite(siteDir);
+  const marquesPartenaires = partenaires.map((p) => p.marque).filter(Boolean);
+  const citations = scannerCitationsSite(siteDir, marquesPartenaires);
 
   const midsAutorises = new Set(partenaires.map((p) => String(p.mid)));
   const exclureParMid = new Map(partenaires.map((p) => [String(p.mid), p.exclure || []]));
@@ -683,7 +1276,7 @@ export async function genererProduitsPhares(options) {
   let candidatsLus = 0;
   let maj = '';
 
-  const ctx = { midsAutorises, exclureParMid, maj: '', config, epingles };
+  const ctx = { midsAutorises, exclureParMid, maj: '', config, epingles, siteId: siteName, concerneLeSite };
 
   await lireHistoriqueStream(historiquePath, (cle, produit, majFlux) => {
     ctx.maj = majFlux || ctx.maj;
@@ -696,12 +1289,12 @@ export async function genererProduitsPhares(options) {
   });
 
   const eligibles = candidats.length;
-  const { retenus, citeSurSite, parTheme, marques } = selectionnerPhares(
+  const { retenus, epingles: nbEpingles, produitsCites, marquesCitees, parTheme, marques } = selectionnerPhares(
     candidats,
     config,
     citations,
+    siteName,
     concerneLeSite,
-    horsTheme,
   );
 
   const publication = {
@@ -716,7 +1309,9 @@ export async function genererProduitsPhares(options) {
       candidatsEligibles: eligibles,
       retenus: retenus.length,
       marques,
-      citesSurSite: citeSurSite,
+      epingles: nbEpingles,
+      produitsCites,
+      marquesCitees,
       parTheme,
     },
     produits: retenus,
