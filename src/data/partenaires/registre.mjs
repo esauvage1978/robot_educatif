@@ -277,6 +277,97 @@ function titrePropre(s) {
   return t;
 }
 
+function champFrontmatter(brut, key) {
+  const quoted = brut.match(new RegExp(`^${key}:\\s*["'\`]([^"'\`]+)["'\`]`, 'm'));
+  const raw = quoted?.[1] ?? '';
+  const plain = !quoted && brut.match(new RegExp(`^${key}:\\s*([^\\n]+)$`, 'm'));
+  const text = String(raw || plain?.[1] || '')
+    .replace(/<[^>]+>/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (!text || text.length < 3) return '';
+  if (key === 'description') return text.length <= 320 ? text : `${text.slice(0, 317)}…`;
+  return titrePropre(text);
+}
+
+function metaIndexPage(brut) {
+  return {
+    description: champFrontmatter(brut, 'description'),
+    heroImage: champFrontmatter(brut, 'heroImage'),
+    pubDate: champFrontmatter(brut, 'pubDate'),
+    category: champFrontmatter(brut, 'category'),
+  };
+}
+
+const CATEGORY_LABELS = {
+  fr: {
+    'home-assistant': 'Home Assistant',
+    esp32: 'ESP32',
+    'guides-achat': "Guide d'achat",
+    debuter: 'Débuter',
+  },
+  en: {
+    'home-assistant': 'Home Assistant',
+    esp32: 'ESP32',
+    'guides-achat': 'Buying guide',
+    debuter: 'Getting started',
+  },
+  de: { 'home-assistant': 'Home Assistant', esp32: 'ESP32', debuter: 'Einstieg' },
+  it: { 'home-assistant': 'Home Assistant', esp32: 'ESP32', debuter: 'Primi passi' },
+  es: { 'home-assistant': 'Home Assistant', esp32: 'ESP32', debuter: 'Primeros pasos' },
+  nl: { 'home-assistant': 'Home Assistant', esp32: 'ESP32', debuter: 'Beginnen' },
+};
+
+function categoryLabel(category, lang) {
+  const key = lang === 'uk' || lang === 'ca' || lang === 'us' ? 'en' : lang;
+  const map = CATEGORY_LABELS[key] || CATEGORY_LABELS.fr;
+  if (category && map[category]) return map[category];
+  return '';
+}
+
+function hubLabel(url, lang) {
+  if (/\/domotique\//.test(url) || /\/domotica\//.test(url)) {
+    return lang === 'fr' ? 'Domotique' : lang === 'de' ? 'Smart Home' : lang === 'en' ? 'Smart home' : 'Domotique';
+  }
+  if (/\/smart-home\//.test(url)) return 'Smart home';
+  if (/\/programmation\//.test(url) || /\/mblock-/.test(url) || /\/mbot-/.test(url)) {
+    return lang === 'fr' ? 'Robotique' : 'Robotics';
+  }
+  return '';
+}
+
+function imageArticle(url, heroImage) {
+  if (heroImage?.startsWith('/')) return heroImage;
+  const slug = url.replace(/\/$/, '').split('/').filter(Boolean).pop() || '';
+  const candidates = [
+    path.join(root, 'public', 'images', 'illustrations', `${slug}.webp`),
+    path.join(root, 'public', 'images', 'blog-thumbnails', `${slug}.webp`),
+    path.join(root, 'public', 'images', 'blog-thumbnails', `${slug}.png`),
+  ];
+  for (const abs of candidates) {
+    if (fs.existsSync(abs)) {
+      const rel = path.relative(path.join(root, 'public'), abs).replace(/\\/g, '/');
+      return `/${rel}`;
+    }
+  }
+  return '';
+}
+
+function carteArticlePour(href, titre, pages, langue) {
+  const url = href.endsWith('/') ? href : `${href}/`;
+  const page = pages.find((p) => p.url === url);
+  return {
+    href: url,
+    titre: titre || page?.titre || url,
+    description: page?.description || '',
+    image: page ? imageArticle(page.url, page.heroImage) : '',
+    category: page
+      ? categoryLabel(page.category, langue) || hubLabel(page.url, langue)
+      : hubLabel(url, langue),
+    date: page?.pubDate || '',
+  };
+}
+
 function titreDe(brut, url) {
   const fm = brut.match(/^---\s*[\s\S]*?\ntitle:\s*(?:["']([^"']+)["']|([^\n]+))/m);
   if (fm) {
@@ -328,7 +419,13 @@ function indexerFichiers(baseDir, urlPourRel) {
       const rel = path.relative(baseDir, abs);
       const url = urlPourRel(rel);
       const brut = fs.readFileSync(abs, 'utf8').slice(0, 200_000);
-      liste.push({ url, lang: langDu(url), titre: titreDe(brut, url), bas: brut.toLowerCase() });
+      liste.push({
+        url,
+        lang: langDu(url),
+        titre: titreDe(brut, url),
+        bas: brut.toLowerCase(),
+        ...metaIndexPage(brut),
+      });
     }
   }
   walk(baseDir);
@@ -355,7 +452,13 @@ function indexer() {
       if (rel.includes('[')) continue;
       const url = urlDe(rel);
       const brut = fs.readFileSync(abs, 'utf8').slice(0, 200_000);
-      liste.push({ url, lang: langDu(url), titre: titreDe(brut, url), bas: brut.toLowerCase() });
+      liste.push({
+        url,
+        lang: langDu(url),
+        titre: titreDe(brut, url),
+        bas: brut.toLowerCase(),
+        ...metaIndexPage(brut),
+      });
     }
   }
   walk(pages);
@@ -553,6 +656,7 @@ function pageMentionneMarque(bas, nom) {
 export function articlesPour(partenaire, lang, limite = 8) {
   const pages = indexer();
   goLinksIndex();
+  const langue = lang === 'uk' || lang === 'ca' || lang === 'us' ? 'en' : lang;
   const scores = new Map();
 
   function noter(url, titre, pts) {
@@ -580,7 +684,9 @@ export function articlesPour(partenaire, lang, limite = 8) {
       nl: 'amazon.nl',
     }[partenaire.marche];
     if (!domaine) {
-      return editorialPour(partenaire, lang).slice(0, limite);
+      return editorialPour(partenaire, lang)
+        .slice(0, limite)
+        .map((link) => carteArticlePour(link.href, link.titre, pages, langue));
     }
     const motif = domaine === 'amazon.com' ? 'amazon\\.com(?!\\.be)' : echapper(domaine);
     const re = new RegExp(motif, 'i');
@@ -614,12 +720,14 @@ export function articlesPour(partenaire, lang, limite = 8) {
     .filter(([, v]) => v.score >= 4 && v.titre)
     .sort((a, b) => b[1].score - a[1].score || a[1].titre.localeCompare(b[1].titre, 'fr'))
     .slice(0, limite)
-    .map(([href, v]) => ({ href, titre: v.titre }));
+    .map(([href, v]) => carteArticlePour(href, v.titre, pages, langue));
 
   if (results.length < Math.min(3, limite)) {
     for (const link of editorialPour(partenaire, lang)) {
       if (results.length >= limite) break;
-      if (!results.some((r) => r.href === link.href)) results.push(link);
+      const url = link.href.endsWith('/') ? link.href : `${link.href}/`;
+      if (results.some((r) => r.href === url)) continue;
+      results.push(carteArticlePour(link.href, link.titre, pages, langue));
     }
   }
   return results.slice(0, limite);

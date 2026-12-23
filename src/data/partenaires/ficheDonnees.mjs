@@ -3,6 +3,10 @@ import path from 'node:path';
 import { racineProjet } from '../../lib/racine-projet.mjs';
 import promosCatalogue from '../promos.json';
 import { descriptionPartenaire } from './partnerBlurbs.mjs';
+import {
+	isNonProductPartnerPath,
+	productTitleFromPartnerDestUrl,
+} from '../../../scripts/lib/partner-product-path.mjs';
 
 const root = racineProjet();
 const SITE_AFFID = '3126073';
@@ -14,6 +18,7 @@ function lireJson(abs) {
 
 const goLinks = lireJson(path.join(root, 'scripts/go-table.json'))?.links || {};
 const prixJour = lireJson(path.join(root, 'public/prix-du-jour.json'))?.produits || [];
+const produitsPharesJson = lireJson(path.join(root, 'public/produits-phares.json'));
 const productsCatalog = lireJson(path.join(root, 'src/data/products.json')) || {};
 
 const urlToGo = new Map();
@@ -123,7 +128,7 @@ function normaliseProduitNom(nom) {
 function scoreProduitPhare(nom) {
 	const n = nom.toLowerCase();
 	if (ACCESSOIRE_RE.test(n)) return 0;
-	if (/robot|aspir|vacuum|flow|freo|deebot|mbot|imprim|printer|3d|station/i.test(n)) return 3;
+	if (/robot|aspir|vacuum|flow|freo|deebot|mbot|imprim|printer|3d|station|mini.?pc|nuc|n100|n150|geekom|air12/i.test(n)) return 3;
 	return 1;
 }
 
@@ -199,6 +204,88 @@ function pouserCandidat(candidats, vus, { titre, go, image = '', score }) {
 	candidats.push({ titre: nom, go, image, score: scored });
 }
 
+function listePlateProduitsPhares(bloc) {
+	if (!bloc) return [];
+	if (Array.isArray(bloc)) return bloc;
+	if (Array.isArray(bloc.produits)) return bloc.produits;
+	return [];
+}
+
+/** Feeds GMKtec : `public/produits-phares.json` (tableau, `{ produits }`, ou clés `mid` / slug partenaire). */
+function lignesProduitsPharesFeed(partner, mid) {
+	if (!produitsPharesJson) return [];
+	const slug = String(partner.slug || '');
+	if (!Array.isArray(produitsPharesJson) && !Array.isArray(produitsPharesJson.produits)) {
+		for (const cle of [mid, slug].filter(Boolean)) {
+			const list = listePlateProduitsPhares(produitsPharesJson[cle]);
+			if (list.length) return list;
+		}
+		return [];
+	}
+	const tout = listePlateProduitsPhares(produitsPharesJson);
+	return tout.filter((row) => {
+		const rowMid = row.mid != null ? String(row.mid) : '';
+		const rowSlug = String(row.slug || row.partnerSlug || row.idPartenaire || '');
+		if (mid && rowMid === mid) return true;
+		if (slug && rowSlug === slug) return true;
+		return false;
+	});
+}
+
+function goDepuisLignePhare(row) {
+	const brut = String(row.go || row.goHref || '').trim();
+	if (brut.startsWith('/go/')) return brut.endsWith('/') ? brut : `${brut}/`;
+	const goId = row.goId || row.goKey;
+	if (goId) {
+		const id = String(goId).replace(/^\/go\//, '').replace(/\/$/, '');
+		return id ? `/go/${id}/` : '';
+	}
+	return goDepuisHref(row.href || row.url || '');
+}
+
+function candidatsDepuisLignesPhares(lignes, vus) {
+	const candidats = [];
+	for (const row of lignes) {
+		const titre = normaliseProduitNom(row.nom || row.titre || row.name);
+		const key = titre.toLowerCase();
+		if (!titre || vus.has(key)) continue;
+		const score = scoreProduitPhare(titre);
+		if (score === 0) continue;
+		const go = goDepuisLignePhare(row);
+		if (!go) continue;
+		vus.add(key);
+		candidats.push({
+			titre,
+			go,
+			image: row.image || row.img || '',
+			score,
+		});
+	}
+	return candidats;
+}
+
+function candidatsDepuisFallback(partner, mid, limite) {
+	const hotes = hotesPartenaire(partner, mid);
+	const vus = new Set();
+	const candidats = [];
+	for (const row of prixJour) {
+		if (String(row.mid) !== mid) continue;
+		pouserCandidat(candidats, vus, {
+			titre: row.nom,
+			go: goDepuisHref(row.href),
+			image: row.image || '',
+		});
+	}
+	if (candidats.length < limite) {
+		produitsDepuisGoTable(mid, hotes, candidats, vus);
+	}
+	if (candidats.length < limite) {
+		produitsDepuisCatalogue(mid, candidats, vus);
+	}
+	candidats.sort((a, b) => b.score - a.score || a.titre.localeCompare(b.titre, 'fr'));
+	return candidats;
+}
+
 function produitsDepuisGoTable(mid, hotes, candidats, vus) {
 	for (const [id, row] of Object.entries(goLinks)) {
 		if (String(row?.mid || '') !== mid) continue;
@@ -207,7 +294,9 @@ function produitsDepuisGoTable(mid, hotes, candidats, vus) {
 		const dest = destDepuisAwin(url);
 		if (!dest || !domaineAccepte(dest, hotes)) continue;
 		if (estPageAccueil(dest) || estPageRecherche(dest)) continue;
-		const titre = titreDepuisCheminProduit(dest.pathname);
+		if (isNonProductPartnerPath(dest.pathname)) continue;
+		const titre =
+			productTitleFromPartnerDestUrl(dest.href) || titreDepuisCheminProduit(dest.pathname);
 		if (!titre) continue;
 		pouserCandidat(candidats, vus, {
 			titre,
@@ -249,24 +338,11 @@ function produitsDepuisCatalogue(mid, candidats, vus) {
 export function produitsPhares(partner, limite = 6) {
 	const mid = midPartenaire(partner);
 	if (!mid) return [];
-	const hotes = hotesPartenaire(partner, mid);
-	const vus = new Set();
-	const candidats = [];
-	for (const row of prixJour) {
-		if (String(row.mid) !== mid) continue;
-		pouserCandidat(candidats, vus, {
-			titre: row.nom,
-			go: goDepuisHref(row.href),
-			image: row.image || '',
-		});
-	}
-	if (candidats.length < limite) {
-		produitsDepuisGoTable(mid, hotes, candidats, vus);
-	}
-	if (candidats.length < limite) {
-		produitsDepuisCatalogue(mid, candidats, vus);
-	}
-	candidats.sort((a, b) => b.score - a.score || a.titre.localeCompare(b.titre, 'fr'));
+	const feed = lignesProduitsPharesFeed(partner, mid);
+	const candidats =
+		feed.length > 0
+			? candidatsDepuisLignesPhares(feed, new Set())
+			: candidatsDepuisFallback(partner, mid, limite);
 	return candidats.slice(0, limite).map(({ titre, go, image }) => ({ titre, go, image }));
 }
 

@@ -1,7 +1,7 @@
 {
  "site": "robot-educatif.info",
- "updated": "2026-12-23T12:23:12.005Z",
- "count": 2441,
+ "updated": "2026-12-23T13:49:05.331Z",
+ "count": 2444,
  "links": {
   "aw-100407-4c2e3e8a07": {
    "url": "https://www.awin1.com/awclick.php?mid=100407&id=3126073",
@@ -5975,10 +5975,10 @@
    "tag": "roboteduca-20"
   },
   "az-ca-9c5889ef12": {
-   "url": "https://www.amazon.ca/?tag=roboteducat03-20",
+   "url": "https://www.amazon.ca/?tag=roboteduca-20",
    "merchant": "amazon",
    "country": "CA",
-   "tag": "roboteducat03-20"
+   "tag": "roboteduca-20"
   },
   "az-ca-9cb4f2bc3d": {
    "url": "https://www.amazon.ca/dp/B07MFK7P2Z?tag=roboteducat03-20",
@@ -6298,6 +6298,12 @@
    "country": "CA",
    "tag": "roboteduca-20"
   },
+  "az-ca-c4b024edff": {
+   "url": "https://www.amazon.ca/dp/B0054PSH0G?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20"
+  },
   "az-ca-c55a620886": {
    "url": "https://www.amazon.ca/dp/B0CK3L9WD3?tag=roboteduca-20",
    "merchant": "amazon",
@@ -6429,6 +6435,12 @@
    "merchant": "amazon",
    "country": "CA",
    "tag": "roboteduca-20"
+  },
+  "az-ca-d4448ad7db": {
+   "url": "https://www.amazon.ca/dp/B09J1497Y4?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20"
   },
   "az-ca-d44aaecb54": {
    "url": "https://www.amazon.ca/dp/B01CO1HZJ6?tag=roboteducat03-20",
@@ -6594,6 +6606,12 @@
   },
   "az-ca-ef1ccaea89": {
    "url": "https://www.amazon.ca/dp/B0FRMQKTG7?tag=roboteducat03-20",
+   "merchant": "amazon",
+   "country": "CA",
+   "tag": "roboteducat03-20"
+  },
+  "az-ca-ef53d78cae": {
+   "url": "https://www.amazon.ca/dp/B0965J4HT5?tag=roboteducat03-20",
    "merchant": "amazon",
    "country": "CA",
    "tag": "roboteducat03-20"
@@ -11135,10 +11153,10 @@
    "tag": "roboteduuk-21"
   },
   "az-gb-143acb5307": {
-   "url": "https://www.amazon.co.uk/dp/B0G34ZTW51?tag=roboteduuk-21",
+   "url": "https://www.amazon.co.uk/dp/B0G34ZTW51?tag=roboteducatif-21",
    "merchant": "amazon",
    "country": "GB",
-   "tag": "roboteduuk-21"
+   "tag": "roboteducatif-21"
   },
   "az-gb-1614dc10ad": {
    "url": "https://www.amazon.co.uk/dp/B0BYZP8NK2?tag=roboteduuk-21",
@@ -11213,10 +11231,10 @@
    "tag": "roboteduuk-21"
   },
   "az-gb-1f7e0a8b5d": {
-   "url": "https://www.amazon.co.uk/dp/B0DT4FJJXM?tag=roboteduuk-21",
+   "url": "https://www.amazon.co.uk/dp/B0DT4FJJXM?tag=roboteducatif-21",
    "merchant": "amazon",
    "country": "GB",
-   "tag": "roboteduuk-21"
+   "tag": "roboteducatif-21"
   },
   "az-gb-21d978d2f7": {
    "url": "https://www.amazon.co.uk/?tag=roboteduuk-21",
@@ -11291,10 +11309,10 @@
    "tag": "roboteduuk-21"
   },
   "az-gb-2a149a3c37": {
-   "url": "https://www.amazon.co.uk/dp/B083T5G5ZK?tag=roboteduuk-21",
+   "url": "https://www.amazon.co.uk/dp/B083T5G5ZK?tag=roboteducatif-21",
    "merchant": "amazon",
    "country": "GB",
-   "tag": "roboteduuk-21"
+   "tag": "roboteducatif-21"
   },
   "az-gb-2a515031c2": {
    "url": "https://www.amazon.co.uk/dp/B07XR98YYQ?tag=roboteduuk-21",
@@ -11405,10 +11423,10 @@
    "tag": "roboteduuk-21"
   },
   "az-gb-3dcc52bce1": {
-   "url": "https://www.amazon.co.uk/dp/B0FJDG5R8S?tag=roboteduuk-21",
+   "url": "https://www.amazon.co.uk/dp/B0FJDG5R8S?tag=roboteducatif-21",
    "merchant": "amazon",
    "country": "GB",
-   "tag": "roboteduuk-21"
+   "tag": "roboteducatif-21"
   },
   "az-gb-3dd2e8d75e": {
    "url": "https://www.amazon.co.uk/dp/B07HH4SLZN?tag=roboteducatif-21",
@@ -11441,10 +11459,10 @@
    "tag": "roboteduuk-21"
   },
   "az-gb-42c2470a69": {
-   "url": "https://www.amazon.co.uk/dp/B0F18J6G4C?tag=roboteduuk-21",
+   "url": "https://www.amazon.co.uk/dp/B0F18J6G4C?tag=roboteducatif-21",
    "merchant": "amazon",
    "country": "GB",
-   "tag": "roboteduuk-21"
+   "tag": "roboteducatif-21"
   },
   "az-gb-44c7b8c442": {
    "url": "https://www.amazon.co.uk/dp/B0G1ZKHX1W?tag=roboteduuk-21",
@@ -11507,10 +11525,10 @@
    "tag": "roboteduuk-21"
   },
   "az-gb-4b09360789": {
-   "url": "https://www.amazon.co.uk/dp/B09B7TBSP1?tag=roboteduuk-21",
+   "url": "https://www.amazon.co.uk/dp/B09B7TBSP1?tag=roboteducatif-21",
    "merchant": "amazon",
    "country": "GB",
-   "tag": "roboteduuk-21"
+   "tag": "roboteducatif-21"
   },
   "az-gb-4b2d9375ef": {
    "url": "https://www.amazon.co.uk/dp/B0CDCLMC6W?tag=roboteducatif-21",
@@ -11609,10 +11627,10 @@
    "tag": "roboteducatif-21"
   },
   "az-gb-591f4137f4": {
-   "url": "https://www.amazon.co.uk/dp/B07GVD6GQH?tag=roboteduuk-21",
+   "url": "https://www.amazon.co.uk/dp/B07GVD6GQH?tag=roboteducatif-21",
    "merchant": "amazon",
    "country": "GB",
-   "tag": "roboteduuk-21"
+   "tag": "roboteducatif-21"
   },
   "az-gb-5986846782": {
    "url": "https://www.amazon.co.uk/dp/B083T5G5ZK?tag=roboteduuk-21",
@@ -11957,16 +11975,16 @@
    "tag": "roboteducatif-21"
   },
   "az-gb-8517d846db": {
-   "url": "https://www.amazon.co.uk/dp/B09S2PNYTY?tag=roboteduuk-21",
+   "url": "https://www.amazon.co.uk/dp/B09S2PNYTY?tag=roboteducatif-21",
    "merchant": "amazon",
    "country": "GB",
-   "tag": "roboteduuk-21"
+   "tag": "roboteducatif-21"
   },
   "az-gb-85ba07832a": {
-   "url": "https://www.amazon.co.uk/dp/B083T58PKM?tag=roboteduuk-21",
+   "url": "https://www.amazon.co.uk/dp/B083T58PKM?tag=roboteducatif-21",
    "merchant": "amazon",
    "country": "GB",
-   "tag": "roboteduuk-21"
+   "tag": "roboteducatif-21"
   },
   "az-gb-85c133fff5": {
    "url": "https://www.amazon.co.uk/dp/B09LYTM5BC?tag=roboteducatif-21",
@@ -12137,10 +12155,10 @@
    "tag": "roboteducatif-21"
   },
   "az-gb-9c43754e8c": {
-   "url": "https://www.amazon.co.uk/dp/B078Y9RYM2?tag=roboteduuk-21",
+   "url": "https://www.amazon.co.uk/dp/B078Y9RYM2?tag=roboteducatif-21",
    "merchant": "amazon",
    "country": "GB",
-   "tag": "roboteduuk-21"
+   "tag": "roboteducatif-21"
   },
   "az-gb-9c69ad56e8": {
    "url": "https://www.amazon.co.uk/dp/B0CT4P893Q?tag=roboteduuk-21",
@@ -12550,6 +12568,12 @@
    "country": "GB",
    "tag": "roboteduuk-21"
   },
+  "az-gb-c6ba99c110": {
+   "url": "https://www.amazon.co.uk/dp/B0965J4HT5?tag=roboteducatif-21",
+   "merchant": "amazon",
+   "country": "GB",
+   "tag": "roboteducatif-21"
+  },
   "az-gb-c6f26ae938": {
    "url": "https://www.amazon.co.uk/dp/B09LMS9YXX?tag=roboteduuk-21",
    "merchant": "amazon",
@@ -12611,16 +12635,16 @@
    "tag": "roboteducatif-21"
   },
   "az-gb-ceb4371dbd": {
-   "url": "https://www.amazon.co.uk/dp/B07N38NFZC?tag=roboteduuk-21",
+   "url": "https://www.amazon.co.uk/dp/B07N38NFZC?tag=roboteducatif-21",
    "merchant": "amazon",
    "country": "GB",
-   "tag": "roboteduuk-21"
+   "tag": "roboteducatif-21"
   },
   "az-gb-cf62e8ab1b": {
-   "url": "https://www.amazon.co.uk/dp/B0DGH2FH7T?tag=roboteduuk-21",
+   "url": "https://www.amazon.co.uk/dp/B0DGH2FH7T?tag=roboteducatif-21",
    "merchant": "amazon",
    "country": "GB",
-   "tag": "roboteduuk-21"
+   "tag": "roboteducatif-21"
   },
   "az-gb-d1e79bf4e3": {
    "url": "https://www.amazon.co.uk/dp/B09LYTM5BC?tag=roboteduuk-21",
@@ -12797,10 +12821,10 @@
    "tag": "roboteduuk-21"
   },
   "az-gb-e6b407b624": {
-   "url": "https://www.amazon.co.uk/dp/B0BBZY9L59?tag=roboteduuk-21",
+   "url": "https://www.amazon.co.uk/dp/B0BBZY9L59?tag=roboteducatif-21",
    "merchant": "amazon",
    "country": "GB",
-   "tag": "roboteduuk-21"
+   "tag": "roboteducatif-21"
   },
   "az-gb-e8175cf486": {
    "url": "https://www.amazon.co.uk/dp/B07474MMB5?tag=roboteduuk-21",
@@ -14440,6 +14464,12 @@
    "country": "US",
    "tag": "roboteduus-20"
   },
+  "az-us-1ff0be97a8": {
+   "url": "https://www.amazon.com/dp/B083T5G5ZK?tag=roboteducatif-20",
+   "merchant": "amazon",
+   "country": "US",
+   "tag": "roboteducatif-20"
+  },
   "az-us-222b040379": {
    "url": "https://www.amazon.com/dp/B0CDY2962D?tag=roboteduus-20",
    "merchant": "amazon",
@@ -15801,18 +15831,6 @@
    "merchant": "amazon",
    "country": "US",
    "tag": "roboteduus-20"
-  },
-  "az-ca-d4448ad7db": {
-   "url": "https://www.amazon.ca/dp/B09J1497Y4?tag=roboteducat03-20",
-   "merchant": "amazon",
-   "country": "CA",
-   "tag": "roboteducat03-20"
-  },
-  "az-ca-c4b024edff": {
-   "url": "https://www.amazon.ca/dp/B0054PSH0G?tag=roboteducat03-20",
-   "merchant": "amazon",
-   "country": "CA",
-   "tag": "roboteducat03-20"
   }
  }
 }

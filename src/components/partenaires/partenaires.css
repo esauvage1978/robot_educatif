@@ -364,6 +364,20 @@
   text-decoration: none;
 }
 .pp-fiche .pp-liste a:hover { text-decoration: underline; }
+.pp-fiche-section--articles .pp-fiche-articles-grid.guide-tpl {
+  background: none;
+  color: inherit;
+  padding: 0;
+  overflow: visible;
+}
+.pp-fiche-section--articles .gt-readalso__grid {
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+}
+@media (max-width: 900px) {
+  .pp-fiche-section--articles .gt-readalso__grid {
+    grid-template-columns: 1fr;
+  }
+}
 @media (max-width: 640px) {
   .pp-fiche-hero { grid-template-columns: 1fr; }
   .pp-fiche-hero__logo { justify-self: start; }

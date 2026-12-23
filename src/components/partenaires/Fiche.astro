@@ -5,6 +5,7 @@ import './partenaires.css';
 import PartnerLogo from './PartnerLogo.astro';
 import PartnerRxmTitle from './PartnerRxmTitle.astro';
 import RxmProductPick from '../RxmProductPick.astro';
+import GtReadAlsoCardGrid from '../GtReadAlsoCardGrid.astro';
 import { etiquettePartenaire } from '../../data/partenaires/partnerBlurbs.mjs';
 import {
 	PUBLIES,
@@ -128,15 +129,9 @@ const breadcrumbItems = [
   </section>
 
   {articles.length > 0 && (
-    <section id="pp-articles" class="pp-fiche-section">
+    <section id="pp-articles" class="pp-fiche-section pp-fiche-section--articles">
       <PartnerRxmTitle id="pp-articles-title" title={t.articles} tone="none" icon="rxc-ti-list" />
-      <div class="rxm-card pp-fiche-card">
-        <ul class="pp-liste">
-          {articles.map((a: { href: string; titre: string }) => (
-            <li><a href={a.href}>{a.titre}</a></li>
-          ))}
-        </ul>
-      </div>
+      <GtReadAlsoCardGrid items={articles} class="pp-fiche-articles-grid" />
     </section>
   )}
 
