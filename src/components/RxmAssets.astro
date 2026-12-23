@@ -1,0 +1,20 @@
+---
+import { withBase } from '../lib/siteUrl';
+
+interface Props {
+	/** Accueil FR hero2 : effets supplémentaires */
+	includeFx?: boolean;
+}
+
+const { includeFx = false } = Astro.props;
+---
+<meta name="rxm" content="rxm-v1" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+	rel="stylesheet"
+	href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&family=Montserrat:wght@800;900&display=swap"
+/>
+<link rel="stylesheet" href={withBase('/rxm/rxm-v1.css')} />
+<link rel="stylesheet" href={withBase('/rxm/rxm-hd-v1.css')} />
+{includeFx && <link rel="stylesheet" href={withBase('/rxm/rxm-fx-v1.css')} />}

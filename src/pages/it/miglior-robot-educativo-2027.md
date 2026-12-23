@@ -41,21 +41,7 @@ Alcuni link sono di affiliazione (Amazon.it). I prezzi sono indicativi — contr
 
 <h2 id="comparatif-hub-2027">Tabella comparativa</h2>
 
-<div class="tableau empile">
-<table>
-<thead><tr><th scope="col">Età</th><th scope="col">Robot</th><th scope="col">Linguaggi</th><th scope="col">Fascia</th><th scope="col">Punto di forza</th></tr></thead>
-<tbody>
-<tr><td data-label="Età"><span class="td-val">4–6</span></td><td data-label="Robot"><span class="td-val"><strong>Tale-Bot Pro</strong></span></td><td data-label="Linguaggi"><span class="td-val">Pulsanti, carte</span></td><td data-label="Fascia"><span class="td-val">~120–140 €</span></td><td data-label="Punto"><span class="td-val">Senza schermo</span></td></tr>
-<tr><td data-label="Età"><span class="td-val">4–6</span></td><td data-label="Robot"><span class="td-val">Botley 2.0</span></td><td data-label="Linguaggi"><span class="td-val">Telecomando</span></td><td data-label="Fascia"><span class="td-val">~60–90 €</span></td><td data-label="Punto"><span class="td-val">Economico</span></td></tr>
-<tr><td data-label="Età"><span class="td-val">6–8</span></td><td data-label="Robot"><span class="td-val">VinciBot</span></td><td data-label="Linguaggi"><span class="td-val">Blocchi</span></td><td data-label="Fascia"><span class="td-val">~150–220 €</span></td><td data-label="Punto"><span class="td-val"><a href="/it/marchio-matatalab/">Matatalab</a></span></td></tr>
-<tr><td data-label="Età"><span class="td-val">8–12</span></td><td data-label="Robot"><span class="td-val"><strong>mBot2 Neo</strong></span></td><td data-label="Linguaggi"><span class="td-val">mBlock, Python</span></td><td data-label="Fascia"><span class="td-val">~165–210 €</span></td><td data-label="Punto"><span class="td-val"><strong>Top</strong></span></td></tr>
-<tr><td data-label="Età"><span class="td-val">8–12</span></td><td data-label="Robot"><span class="td-val">micro:bit V2 + Maqueen</span></td><td data-label="Linguaggi"><span class="td-val">MakeCode, Python</span></td><td data-label="Fascia"><span class="td-val">~40–90 €</span></td><td data-label="Punto"><span class="td-val">Modulare</span></td></tr>
-<tr><td data-label="Età"><span class="td-val">8–12</span></td><td data-label="Robot"><span class="td-val">Sphero BOLT+</span></td><td data-label="Linguaggi"><span class="td-val">Blocchi</span></td><td data-label="Fascia"><span class="td-val">~150–200 €</span></td><td data-label="Punto"><span class="td-val">Sensori</span></td></tr>
-<tr><td data-label="Età"><span class="td-val">12–14+</span></td><td data-label="Robot"><span class="td-val">ELEGOO Car V4</span></td><td data-label="Linguaggi"><span class="td-val">Arduino C</span></td><td data-label="Fascia"><span class="td-val">~70–100 €</span></td><td data-label="Punto"><span class="td-val">Adolescente</span></td></tr>
-<tr><td data-label="Età"><span class="td-val">12–14+</span></td><td data-label="Robot"><span class="td-val">SunFounder PiCar-X</span></td><td data-label="Linguaggi"><span class="td-val">Python</span></td><td data-label="Fascia"><span class="td-val">~90 € + Pi</span></td><td data-label="Punto"><span class="td-val">Pi esclusa</span></td></tr>
-</tbody>
-</table>
-</div>
+<div class="rx rxm-b1" id="comparatif-hub-2027"><div class="tbl-wrap"><table class="rtable rx-t2" aria-labelledby="comparatif-hub-2027"><thead><tr><th scope="col" style="text-align:left;vertical-align:bottom"><span style="font:800 1rem var(--f-head);color:var(--ink)">Età</span></th><th scope="col"><b>Robot</b></th><th scope="col"><b>Linguaggi</b></th><th scope="col"><b>Fascia</b></th><th scope="col"><b>Punto di forza</b></th></tr></thead><tbody><tr><th scope="row" data-label="Età">4–6</th><td data-label="Robot"><span class="td-val"><strong>Tale-Bot Pro</strong></span></td><td data-label="Linguaggi"><span class="td-val">Pulsanti, carte</span></td><td data-label="Fascia"><span class="td-val">~120–140 €</span></td><td data-label="Punto"><span class="td-val">Senza schermo</span></td></tr></tbody></table></div></div>
 
 <h2 id="fiches-produits">Schede prodotto (una per robot — Amazon prima)</h2>
 

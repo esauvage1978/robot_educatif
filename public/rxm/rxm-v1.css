@@ -1097,8 +1097,7 @@
 .rx .rx-alt{display:block;margin-top:6px;font-size:.8rem}
 .rx .rtable thead th img{border:0!important;box-shadow:none!important;border-radius:0!important}
 /* prose : carte catalogue à la largeur de la colonne, texte à 760 px */
-.catalog-pilot.catalog-pilot .guide-tpl .gt-body__main .gt-prose:not(.gt-prose--rxm-host){max-width:none!important;width:100%!important;background:#fff!important;border:0!important;border-radius:22px!important;box-shadow:0 8px 24px rgba(16,28,50,.09),0 2px 6px rgba(16,28,50,.05)!important;padding:30px 34px!important;font-family:"Nunito",system-ui,sans-serif;color:#2b3a52;display:flow-root}
-.catalog-pilot.catalog-pilot .guide-tpl .gt-body__main .gt-prose.gt-prose--rxm-host{max-width:none!important;width:100%!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;display:block}
+.catalog-pilot.catalog-pilot .guide-tpl .gt-body__main .gt-prose{max-width:none!important;width:100%!important;background:#fff!important;border:0!important;border-radius:22px!important;box-shadow:0 8px 24px rgba(16,28,50,.09),0 2px 6px rgba(16,28,50,.05)!important;padding:30px 34px!important;font-family:"Nunito",system-ui,sans-serif;color:#2b3a52;display:flow-root}
 .catalog-pilot .guide-tpl .gt-body__main .gt-prose > :not(.gsc-intent-conclusion){max-width:760px}
 .catalog-pilot .guide-tpl .gt-body__main .gt-prose p,.catalog-pilot .guide-tpl .gt-body__main .gt-prose li{font-family:"Nunito",system-ui,sans-serif;font-size:1.0625rem;line-height:1.7;color:#2b3a52;max-width:760px}
 .catalog-pilot .guide-tpl .gt-body__main .gt-prose a{color:#087c73;font-weight:700}
@@ -1349,6 +1348,8 @@ footer.rx-footer .logo svg{height:58px;width:auto;border-radius:9px;display:bloc
 @media (min-width:1280px){.rxm-layout main > .page-layout.page-layout--with-sidebar{display:grid!important;grid-template-columns:260px minmax(0,1fr)!important;align-items:start}.rxm-layout main > .page-layout.page-layout--with-sidebar > aside{order:-1;position:sticky;top:120px;width:auto!important;max-width:none!important}}
 .rxm-layout main > .page-layout > article{max-width:none!important;width:100%!important;min-width:0}
 .rxm-layout main > .page-layout .prose{max-width:none!important}
+.rxm-layout main > .page-layout .article-content,.rxm-layout main > .guide-tpl .page-layout .article-content{max-width:none!important}
+.catalog-pilot .esp32-project-guide .article-content,.catalog-pilot .esp32-project-guide .esp32-project-prose{max-width:none!important}
 .rxm-layout main .prose p,.rxm-layout main .prose li{font-family:"Nunito",system-ui,sans-serif}
 .rxm-layout main .prose > p,.rxm-layout main .prose section > p,.rxm-layout main .pp p{max-width:760px}
 .rxm-layout main .rxm-h{margin:2.4rem 0 1rem;max-width:none}
@@ -1403,25 +1404,3 @@ footer.rx-footer .logo svg{height:58px;width:auto;border-radius:9px;display:bloc
 /* tableaux empilés (mobile) : l'en-tête masqué visuellement ne doit pas élargir la page */
 @media (width<=720px){.rxm .tableau.empile thead tr{display:block;width:1px;height:1px;overflow:hidden;position:absolute;clip:rect(0 0 0 0)}}
 @media (width<=720px){.rxm .tableau.empile td,.rxm .tableau.empile .td-val,.rxm .tableau.empile td strong{white-space:normal!important;overflow-wrap:anywhere!important;min-width:0}}
-
-/* lots modele 5 ans (12/12/2026) */
-.catalog-pilot .gt-prose--rxm-host .rx.rxm-h{margin:2.6rem 0 1rem}
-.catalog-pilot .gt-prose--rxm-host .rx.rxm-h:first-child{margin-top:0}
-.catalog-pilot .gt-prose--rxm-host .gt-prose.rxm-card{margin-top:0}
-.catalog-pilot .gt-prose--rxm-host .gt-prose.rxm-card+.rx.rxm-h{margin-top:2.6rem}
-.catalog-pilot .guide-tpl .gt-body__main .gt-prose--rxm-host>.rx.rxm-h,.catalog-pilot .guide-tpl .gt-body__main .gt-prose--rxm-host>.rxm-h{max-width:none;width:100%}
-.catalog-pilot .guide-tpl .gt-body__main .gt-prose--rxm-host .rxm-h .st,.catalog-pilot .guide-tpl .gt-body__main .gt-prose--rxm-host .rx.rxm-h .st,.catalog-pilot .guide-tpl .gt-body__main .rxm-editorial-concl .rxm-h .st,.catalog-pilot .guide-tpl .gt-body__main #cat-answer .rxm-h .st{max-width:min(100%,1160px);width:max-content}
-.catalog-pilot .guide-tpl .gt-body__main .gt-prose--rxm-host .st-band,.catalog-pilot .guide-tpl .gt-body__main .rxm-editorial-concl .st-band,.catalog-pilot .guide-tpl .gt-body__main #cat-answer .st-band{white-space:nowrap}
-@media (max-width:900px){.catalog-pilot .guide-tpl .gt-body__main .gt-prose--rxm-host .st-band,.catalog-pilot .guide-tpl .gt-body__main .rxm-editorial-concl .st-band{white-space:normal}}
-.catalog-pilot .guide-tpl .gt-body__main .gt-prose--rxm-host>.rx.rxm-h,.catalog-pilot .guide-tpl .gt-body__main .gt-prose--rxm-host>.rxm-h,.catalog-pilot .guide-tpl .gt-body__main .gt-prose--rxm-host>.gt-prose.rxm-card,.catalog-pilot .guide-tpl .gt-body__main .rxm-editorial-concl{max-width:none!important}
-.catalog-pilot .gt-compare__inner,.catalog-pilot .gt-compare__inner.prose{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}
-.catalog-pilot .gt-compare .rx .tbl-wrap,.catalog-pilot .gt-compare .tbl-wrap{box-shadow:none!important;border:0!important;border-left:0!important;background:transparent!important}
-.catalog-pilot .gt-compare .rx .tbl-wrap::before,.catalog-pilot .gt-compare .rxm-b1::before{display:none!important;content:none!important}
-.catalog-pilot .gt-editorial-conclusion.rxm-editorial-concl{margin:2rem 0 2.6rem}
-.catalog-pilot .gt-readalso .editorial-read-also,.catalog-pilot .gt-readalso--generic .editorial-read-also{margin:1.5rem 0 0;padding:0;border:0;background:none}
-.catalog-pilot .gt-readalso .editorial-read-also h2,.catalog-pilot .gt-readalso--generic .editorial-read-also h2{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.catalog-pilot .guide-tpl .gt-body__main .gt-prose.gt-prose--rxm-host > :not(.gsc-intent-conclusion){max-width:none!important}
-.catalog-pilot.article-refonte--on .guide-tpl .gt-title{font-family:Georgia,"Iowan Old Style","Palatino Linotype","Times New Roman",serif;color:var(--gt-green,#1f4d3a);letter-spacing:-.01em;font-weight:700}
-
-/* points a verifier : la grille reste visible sur mobile (pas de liste de repli) */
-@media (width<=760px){.guide-tpl .gt-points .gt-points__grid{display:grid;grid-template-columns:1fr;gap:12px}}

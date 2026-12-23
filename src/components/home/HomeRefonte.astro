@@ -18,6 +18,7 @@ import FormattedDate from '../FormattedDate.astro';
 import Mascot from '../Mascot.astro';
 import ReIcon from '../icons/ReIcon.astro';
 import HomeVisualDecor from './HomeVisualDecor.astro';
+import HomeHero2 from './HomeHero2.astro';
 
 export interface LatestItem {
 	href: string;
@@ -37,8 +38,11 @@ interface Props {
 	quickToc?: { href: string; label: string }[];
 	products?: any[];
 	latest?: LatestItem[];
+	/** Accueil FR : hero catalogue hero2 (natif) */
+	useHero2?: boolean;
 }
-const { lang, h1, h1Em, h1After, guideCount, hero, products = [], latest = [], quickToc = [] } = Astro.props;
+const { lang, h1, h1Em, h1After, guideCount, hero, products = [], latest = [], quickToc = [], useHero2 = false } =
+	Astro.props;
 const t = HOME_RE[lang] || HOME_RE.en;
 const v2 = homeAccueilV2(lang, { quizHref: t.hero.cta1Href, compareHref: t.products?.allHref });
 const univers = HOME_UNIVERS[lang] || HOME_UNIVERS.en;
@@ -75,7 +79,10 @@ const trustBlocks = v2.trust || [];
 const latestAllHref = t.latest?.allHref;
 const latestAllLabel = t.latest?.all;
 ---
-<section class="rh rh--visual" aria-labelledby="rh-title">
+<section class:list={['rh', 'rh--visual', useHero2 && 'rh--hero2']} aria-labelledby="rh-title">
+	{useHero2 ? (
+		<HomeHero2 />
+	) : (
 	<div class="rh__banner">
 		<HomeVisualDecor />
 		<div class="rh__banner-in">
@@ -161,6 +168,7 @@ const latestAllLabel = t.latest?.all;
 			</div>
 		</div>
 	</div>
+	)}
 	<nav class="rh__univers" aria-label={univers.title}>
 		<ul class="rh__univers-row">
 			{univers.items.map((u, i) => {
