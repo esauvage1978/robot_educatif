@@ -12,6 +12,8 @@ import { rehypeImageSize } from './src/lib/rehype-image-size.mjs';
 import { rehypeFaqSchema } from './src/rehype/rehype-faq-schema.mjs';
 import { rehypeFaqAccordion } from './src/rehype/rehype-faq-accordion.mjs';
 import { rehypeRxmTables } from './src/rehype/rehype-rxm-tables.mjs';
+import { rehypeDedupeQuickAnswer } from './src/rehype/rehype-dedupe-quick-answer.mjs';
+import { rehypeRxmPricePlaceholder } from './src/rehype/rehype-rxm-price-placeholder.mjs';
 import { remarkReadingTime } from './src/lib/remark-reading-time.mjs';
 import { normalizeAstroBase } from './src/lib/astroBase.mjs';
 import { vitePluginDevWampUrlMirror } from './src/vite/dev-wamp-url-mirror.mjs';
@@ -81,6 +83,8 @@ export default defineConfig({
 				rehypeFaqSchema,
 				rehypeFaqAccordion,
 				rehypeRxmTables,
+				rehypeDedupeQuickAnswer,
+				rehypeRxmPricePlaceholder,
 			],
 		}),
 		sitemap({
@@ -165,6 +169,8 @@ export default defineConfig({
 			rehypeFaqSchema,
 			rehypeFaqAccordion,
 			rehypeRxmTables,
+			rehypeDedupeQuickAnswer,
+			rehypeRxmPricePlaceholder,
 		],
 	},
 	vite: {

@@ -7,6 +7,7 @@ import { amazonOffer } from '../../lib/amazonPriceStore.mjs';
 import { productAffiliateHref } from '../../lib/productGoUrl.mjs';
 import { productCutoutRel } from '../../lib/productCutout.mjs';
 import RxmProductPick from '../RxmProductPick.astro';
+import { hasNumericPriceLabel } from '../../lib/productDisplayPrice.mjs';
 
 interface PickRef {
 	id: string;
@@ -56,7 +57,8 @@ const ui = UI[locale] || UI.fr;
 			const amazonHref = p.asin ? productAffiliateHref(p.asin, market) : '';
 			const img = p.image?.startsWith('/') ? p.image : `/images/products/${p.id}.webp`;
 			const meta = [p.ages, (p.languages || []).join(', ')].filter(Boolean).join(' · ');
-			const price = offer?.label || p.priceRange || '';
+			const rawPrice = offer?.label || p.priceRange || '';
+			const price = hasNumericPriceLabel(rawPrice) ? rawPrice : offer?.label || '';
 			const when = offer?.releve
 				? `${ui.indicative}\n${ui.checked(offer.releve.split(/\s+/)[0])}`
 				: '';
