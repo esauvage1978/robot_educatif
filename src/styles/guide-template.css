@@ -351,9 +351,8 @@
 .guide-tpl div.gt-breadcrumb .breadcrumb a { color: var(--gt-muted); text-decoration: none; }
 .guide-tpl div.gt-breadcrumb .breadcrumb a:hover { color: var(--gt-green); text-decoration: underline; }
 
-/* Articles : le texte occupe toute la colonne, sans carte, pour que les encarts du texte
-   (FAQ, prix du jour, tableaux, boîtes produits) aient la même largeur que les autres blocs. */
-.guide-tpl--article .gt-prose {
+/* Legacy sans catalog-pilot : prose pleine largeur sans carte. Sous .catalog-pilot, rxm-v1.css gère la carte. */
+body:not(.catalog-pilot) .guide-tpl--article .gt-prose {
 	background: none !important; border: 0 !important; box-shadow: none !important; border-radius: 0 !important;
 	padding: 0 !important; margin: 0 0 2.5rem;
 }

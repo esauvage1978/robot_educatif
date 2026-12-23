@@ -234,6 +234,7 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 		>
 			<Fragment slot="byline">
 				<ArticleByline
+					variant="rxm"
 					lang="fr"
 					date={updatedDate ?? pubDate}
 					updated={Boolean(updatedDate)}
@@ -294,12 +295,12 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 					<GuideOfferRail offer={reviewOffer} />
 				</Fragment>
 			)}
-			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
-			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
+			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" rxm />}
+			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" rxm />}
 			{showCulturaBanners && <CulturaBannerArticle />}
 			<PartenaireNoelEncarts />
 			<slot />
-			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
+			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" rxm noelHref={noelHref} />}
 			{chooseRobotAges && <ChooseRobotBox ages={chooseRobotAges} />}
 			{tutorialProducts && tutorialProducts.length > 0 && (
 				<TutorialProductBox
