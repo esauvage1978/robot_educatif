@@ -1,3 +1,6 @@
+import { pathsPartenairesRetires } from '../data/partenaires/partenairesRetiresRedirects.mjs';
+import { pathsPartenairesMarcheRedirects } from '../data/partenaires/partenairesMarcheRedirects.mjs';
+
 /**
  * Chemins en redirection 301 (.htaccess / astro redirects) — exclus du sitemap.
  */
@@ -41,4 +44,6 @@ export const SITEMAP_REDIRECTED_PATHS = new Set([
 	'/it/partner/gotodirect/',
 	'/es/socios/gotodirect/',
 	'/nl/partners/gotodirect/',
+	...pathsPartenairesRetires(),
+	...pathsPartenairesMarcheRedirects(),
 ]);

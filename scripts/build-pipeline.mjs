@@ -35,7 +35,7 @@ const STEPS = [
 	{
 		label: "astro build",
 		fn: () => {
-			const astroCli = path.join(root, "node_modules", "astro", "astro.js");
+			const astroCli = path.join(root, "node_modules", "astro", "bin", "astro.mjs");
 			run("astro build", process.execPath, [astroCli, "build"], { ASTRO_BASE: "" });
 		},
 	},
