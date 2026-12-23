@@ -82,6 +82,10 @@ export function textes(lang) {
       autres: 'Le même partenaire sur d’autres marchés',
       affiliation: 'Comment le site parle de ses liens commerciaux',
       vide: 'Aucun partenaire accepté n’est encore publié.',
+      heroSubtitle:
+        'Marques et revendeurs avec lesquels nous travaillons — fiches détaillées, liens officiels et références sur le site.',
+      voirFiche: 'Voir la fiche →',
+      comptePartenaires: (n) => `${n} partenaire${n > 1 ? 's' : ''}`,
     },
     en: {
       titreIndex: 'Partners — robot-educatif.info',
@@ -107,6 +111,10 @@ export function textes(lang) {
       autres: 'The same partner on other markets',
       affiliation: 'How this site uses commercial links',
       vide: 'No accepted partner is published yet.',
+      heroSubtitle:
+        'Brands and retailers we work with — partner profiles, official shop links, and where they appear on the site.',
+      voirFiche: 'View profile →',
+      comptePartenaires: (n) => `${n} partner${n === 1 ? '' : 's'}`,
     },
     de: {
       titreIndex: 'Partner',
@@ -130,6 +138,10 @@ export function textes(lang) {
       autres: 'Derselbe Partner auf anderen Märkten',
       affiliation: 'Wie die Website mit Werbelinks umgeht',
       vide: 'Noch kein angenommener Partner ist veröffentlicht.',
+      heroSubtitle:
+        'Marken und Händler mit Partnerschaft — Profilseiten, offizielle Shops und Erwähnungen auf der Website.',
+      voirFiche: 'Zum Profil →',
+      comptePartenaires: (n) => `${n} Partner`,
     },
     it: {
       titreIndex: 'Partner',
@@ -153,6 +165,10 @@ export function textes(lang) {
       autres: 'Lo stesso partner su altri mercati',
       affiliation: 'Come il sito usa i link commerciali',
       vide: 'Nessun partner accettato è ancora pubblicato.',
+      heroSubtitle:
+        'Marchi e rivenditori partner — schede, link ufficiali e riferimenti sul sito.',
+      voirFiche: 'Vai alla scheda →',
+      comptePartenaires: (n) => `${n} partner`,
     },
     es: {
       titreIndex: 'Socios',
@@ -176,6 +192,10 @@ export function textes(lang) {
       autres: 'El mismo socio en otros mercados',
       affiliation: 'Cómo el sitio usa los enlaces comerciales',
       vide: 'Todavía no hay un socio aceptado publicado.',
+      heroSubtitle:
+        'Marcas y tiendas asociadas — fichas, enlaces oficiales y menciones en el sitio.',
+      voirFiche: 'Ver la ficha →',
+      comptePartenaires: (n) => `${n} socio${n === 1 ? '' : 's'}`,
     },
     nl: {
       titreIndex: 'Partners — samenwerkingen per markt',
@@ -200,6 +220,10 @@ export function textes(lang) {
       autres: 'Dezelfde partner op andere markten',
       affiliation: 'Hoe de site commerciële links gebruikt',
       vide: 'Er is nog geen aanvaarde partner gepubliceerd.',
+      heroSubtitle:
+        'Merken en winkels met een partnerschap — profielen, officiële links en vermeldingen op de site.',
+      voirFiche: 'Bekijk profiel →',
+      comptePartenaires: (n) => `${n} partner${n === 1 ? '' : 's'}`,
     },
   };
   const key = lang === 'uk' || lang === 'ca' ? 'en' : lang;

@@ -1,5 +1,6 @@
 ---
 import { resolvePartnerLogo } from '../../data/partenaires/partnerLogo.mjs';
+import { logoSurFondSombre } from '../../data/partenaires/partnerLogoDark.mjs';
 
 interface Props {
 	slug: string;
@@ -13,18 +14,19 @@ interface Props {
 const { slug, nom, groupe, class: className, hub = false } = Astro.props;
 const logo = resolvePartnerLogo({ slug, nom, groupe });
 const alt = `${nom}`;
+const darkBox = hub && logoSurFondSombre({ slug, groupe, src: logo.src });
 ---
 
 {
 	hub ? (
-		<span class="pp-logo-box">
+		<span class:list={['pp-logo-box', darkBox && 'pp-logo-box--dark']}>
 			{logo.src ? (
 				<img
 					class:list={['pp-logo', className]}
 					src={logo.src}
 					alt={alt}
-					width="112"
-					height="56"
+					width="72"
+					height="44"
 					loading="lazy"
 					decoding="async"
 				/>

@@ -2,14 +2,14 @@
 import Sidebar from './Sidebar.astro';
 import EditorialReadAlso from './EditorialReadAlso.astro';
 
-const { sommaire = true } = Astro.props;
+const { sommaire = true, readAlso = true, prose = true } = Astro.props;
 ---
 
 <div class:list={['page-layout', sommaire ? 'page-layout--with-sidebar' : 'page-layout--sans-sommaire']}>
 	<article>
-		<div class="prose">
+		<div class:list={[prose && 'prose']}>
 			<slot />
-			<EditorialReadAlso />
+			{readAlso && <EditorialReadAlso />}
 		</div>
 	</article>
 	{sommaire && <Sidebar variant="guide" />}

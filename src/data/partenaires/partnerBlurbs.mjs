@@ -102,6 +102,85 @@ function sujetFallback(nom, famille) {
 	return famille === 'revendeur' ? 'matériel tech, robots et domotique' : 'produits tech liés à nos thèmes robots et maison connectée';
 }
 
+const ETIQUETTE_TOPIC = {
+	fr: {
+		'imprimantes 3D et fabrication numérique': 'Impression 3D & makers',
+		'robots aspirateurs, éducation ou entretien autonome': 'Robots & aspiration',
+		'domotique et objets connectés': 'Domotique & connecté',
+		'gravure laser et outils makers': 'Gravure laser & atelier',
+		'énergie portable et alimentation de secours': 'Énergie portable',
+		'matériel tech, robots et domotique': 'Tech, robots & domotique',
+		'produits tech liés à nos thèmes robots et maison connectée': 'Robots & maison connectée',
+	},
+	en: {
+		'imprimantes 3D et fabrication numérique': '3D printing & makers',
+		'robots aspirateurs, éducation ou entretien autonome': 'Robots & floor care',
+		'domotique et objets connectés': 'Smart home',
+		'gravure laser et outils makers': 'Laser & workshop tools',
+		'énergie portable et alimentation de secours': 'Portable power',
+		'matériel tech, robots et domotique': 'Tech, robots & smart home',
+		'produits tech liés à nos thèmes robots et maison connectée': 'Robots & connected home',
+	},
+	de: {
+		'imprimantes 3D et fabrication numérique': '3D-Druck & Maker',
+		'robots aspirateurs, éducation ou entretien autonome': 'Roboter & Staubsauger',
+		'domotique et objets connectés': 'Smart Home',
+		'gravure laser et outils makers': 'Laser & Werkstatt',
+		'énergie portable et alimentation de secours': 'Portable Power',
+		'matériel tech, robots et domotique': 'Tech, Roboter & Smart Home',
+		'produits tech liés à nos thèmes robots et maison connectée': 'Roboter & vernetztes Zuhause',
+	},
+	it: {
+		'imprimantes 3D et fabrication numérique': 'Stampa 3D & maker',
+		'robots aspirateurs, éducation ou entretien autonome': 'Robot & pulizia pavimenti',
+		'domotique et objets connectés': 'Smart home',
+		'gravure laser et outils makers': 'Laser & laboratorio',
+		'énergie portable et alimentation de secours': 'Energia portatile',
+		'matériel tech, robots et domotique': 'Tech, robot e domotica',
+		'produits tech liés à nos thèmes robots et maison connectée': 'Robot e casa connessa',
+	},
+	es: {
+		'imprimantes 3D et fabrication numérique': 'Impresión 3D & makers',
+		'robots aspirateurs, éducation ou entretien autonome': 'Robots & limpieza',
+		'domotique et objets connectés': 'Domótica',
+		'gravure laser et outils makers': 'Láser & taller',
+		'énergie portable et alimentation de secours': 'Energía portátil',
+		'matériel tech, robots et domotique': 'Tech, robots y domótica',
+		'produits tech liés à nos thèmes robots et maison connectée': 'Robots y hogar conectado',
+	},
+	nl: {
+		'imprimantes 3D et fabrication numérique': '3D-printen & makers',
+		'robots aspirateurs, éducation ou entretien autonome': 'Robots & vloeronderhoud',
+		'domotique et objets connectés': 'Smart home',
+		'gravure laser et outils makers': 'Laser & werkplaats',
+		'énergie portable et alimentation de secours': 'Draagbare stroom',
+		'matériel tech, robots et domotique': 'Tech, robots & domotica',
+		'produits tech liés à nos thèmes robots et maison connectée': 'Robots & slim huis',
+	},
+};
+
+const ETIQUETTE_GROUPE = {
+	amazon: {
+		fr: 'Marketplace · robots & domotique',
+		en: 'Marketplace · robots & smart home',
+		de: 'Marktplatz · Roboter & Smart Home',
+		it: 'Marketplace · robot e domotica',
+		es: 'Marketplace · robots y domótica',
+		nl: 'Marketplace · robots & domotica',
+	},
+};
+
+/** Une ligne courte pour les cartes hub (sans répéter le pays). */
+export function etiquettePartenaire(partner, lang) {
+	const ui = langueUi(lang);
+	if (partner.groupe && ETIQUETTE_GROUPE[partner.groupe]?.[ui]) {
+		return ETIQUETTE_GROUPE[partner.groupe][ui];
+	}
+	const raw = sujetFallback(partner.nom, partner.famille);
+	const table = ETIQUETTE_TOPIC[ui] || ETIQUETTE_TOPIC.en;
+	return table[raw] || raw;
+}
+
 const SENT = {
 	fr: (nom, topic, pays) =>
 		`${nom} est un partenaire affilié du site pour le marché ${pays}. La marque est connue pour ${topic} ; les liens ci-dessous mènent vers sa boutique officielle lorsque le programme le permet.`,
