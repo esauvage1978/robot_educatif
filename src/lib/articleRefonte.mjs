@@ -22,6 +22,7 @@ export const ARTICLE_REFONTE_WITNESS_PATHS = [
 	'/de/lernroboter-5-jahre/index.html',
 	'/it/robot-programmabile-5-anni/index.html',
 	'/es/robot-programable-5-anos/index.html',
+	'/nl/beste-educatieve-robot-5-jaar/index.html',
 ];
 
 const HOMEY_I18N_SLUGS = new Set([
@@ -36,6 +37,7 @@ const GUIDE_5_I18N_SLUGS = new Set([
 	'lernroboter-5-jahre',
 	'robot-programmabile-5-anni',
 	'robot-programable-5-anos',
+	'beste-educatieve-robot-5-jaar',
 ]);
 
 function normalizePath(pathname) {

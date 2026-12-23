@@ -46,7 +46,7 @@ Noch jünger oder erste große Tasten: [Guide 4 Jahre](/de/lernroboter-4-jahre/)
 <div class="product-badge">Learning Resources</div>
 <h3 class="product-title">Botley 2.0</h3>
 <p class="product-desc">Pfeilfernbedienung, Hindernisse, Linienfolge — ohne Bildschirm.</p>
-<div class="product-stage"><a href="/go/az-de-d483e8fc08/"><img src="/images/products/botley-2.webp" alt="Botley 2.0" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<div class="product-stage"><a href="/go/az-de-d483e8fc08/"><img src="/images/products/cutouts/botley-2.webp" alt="Learning Resources Botley 2.0 Lernroboter mit Pfeilfernbedienung" width="600" height="600" loading="lazy" decoding="async" /></a></div>
 <ul class="pros"><li>Ohne Tablet</li><li>Mehr Tiefe als die Maus</li><li>Logik und Reihenfolgen</li></ul>
 <div class="cons"><h4>Hauptnachteil</h4><ul><li>Packungsinhalt und passende Batterien prüfen.</li></ul></div>
 <div class="product-price">
@@ -72,7 +72,7 @@ Noch jünger oder erste große Tasten: [Guide 4 Jahre](/de/lernroboter-4-jahre/)
 <div class="product-badge">Learning Resources</div>
 <h3 class="product-title">Code & Go Robot Mouse</h3>
 <p class="product-desc">Tasten auf dem Rücken, modulares Labyrinth.</p>
-<div class="product-stage"><a href="/go/az-de-894620472c/"><img src="/images/products/code-and-go-souris.webp" alt="Code & Go" width="600" height="600" loading="lazy" decoding="async" /></a></div>
+<div class="product-stage"><a href="/go/az-de-894620472c/"><img src="/images/products/cutouts/code-and-go-souris.webp" alt="Code and Go Roboter-Maus auf modularem Labyrinth" width="600" height="600" loading="lazy" decoding="async" /></a></div>
 <ul class="pros"><li>Sehr einfacher Einstieg</li><li>Gut zu zweit</li><li>Kein Bildschirm</li></ul>
 <div class="cons"><h4>Hauptnachteil</h4><ul><li>Weniger Tiefe als Botley — schneller ausgereizt.</li></ul></div>
 <div class="product-price">

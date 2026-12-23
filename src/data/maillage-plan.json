@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-19T13:52:32.682Z",
-  "pageCount": 1303,
+  "pageCount": 1304,
   "outbound": {
     "/about/": [
       {
@@ -11864,12 +11864,12 @@
         "title": "Kerstcadeau Leerrobot 2026"
       },
       {
-        "href": "/nl/partners/",
-        "title": "Partners — samenwerkingen per markt"
+        "href": "/nl/beste-educatieve-robot-5-jaar/",
+        "title": "Beste leerrobot voor 5 jaar (2026)"
       },
       {
-        "href": "/nl/mbot-vs-lego-robot/",
-        "title": "mBot vs LEGO-robot: welke is beter?"
+        "href": "/nl/partners/",
+        "title": "Partners — samenwerkingen per markt"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -11892,6 +11892,28 @@
       {
         "href": "/nl/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
         "title": "Heatzy Pilote vs Heatzy Pilote Pro: welke stuurdraadmodule kiezen?"
+      },
+      {
+        "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
+        "title": "Ecovacs Kerstactie 2026"
+      },
+      {
+        "href": "/nl/aanbiedingen/elegoo-kerst-sale-2026/",
+        "title": "Elegoo Kerst Sale 2026"
+      }
+    ],
+    "/nl/beste-educatieve-robot-5-jaar/": [
+      {
+        "href": "/nl/heatzy-pilote-pro-test-stuurdraad-homey/",
+        "title": "Heatzy Pilote Pro getest: installatie op de stuurdraad en bediening met Homey Pro"
+      },
+      {
+        "href": "/nl/eerste-stappen-esp32-esphome-homey-pro/",
+        "title": "Eerste stappen met een ESP32 op ESPHome: de Plant Monitor aansluiten en toevoegen aan de Homey Pro (tutorial)"
+      },
+      {
+        "href": "/nl/partners/",
+        "title": "Partners — samenwerkingen per markt"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12198,8 +12220,8 @@
         "title": "Esp32 Projects"
       },
       {
-        "href": "/nl/educatieve-robot-kiezer/",
-        "title": "Educatieve Robot Kiezer"
+        "href": "/nl/smart-home/error/",
+        "title": "Error"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12344,16 +12366,16 @@
     ],
     "/nl/monkmakes-plant-monitor-bodemvochtsensor/": [
       {
-        "href": "/nl/educatieve-robot-kiezer/",
-        "title": "Educatieve Robot Kiezer"
-      },
-      {
         "href": "/nl/prijsdalingen/",
         "title": "Prijsdalingen bij partners"
       },
       {
         "href": "/nl/thymio-vs-mbot/",
         "title": "Thymio vs mBot: vergelijking"
+      },
+      {
+        "href": "/nl/unboxing-joy-pi-note-2-raspberry-pi-5/",
+        "title": "Unboxing Joy-Pi Note II: de Raspberry Pi 5-werkplaatskoffer (8 GB) van Joy-IT, zeer compleet en uitstekend afgewerkt"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12388,16 +12410,16 @@
     ],
     "/nl/partnership/": [
       {
+        "href": "/nl/beste-educatieve-robot-5-jaar/",
+        "title": "Beste leerrobot voor 5 jaar (2026)"
+      },
+      {
         "href": "/nl/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
         "title": "Heatzy Pilote vs Heatzy Pilote Pro: welke stuurdraadmodule kiezen?"
       },
       {
         "href": "/nl/arduino-alvik-uitpakken-opstarten/",
         "title": "Arduino Alvik uitpakken (deel 1): doos, hardware-rondleiding en eerste stappen zonder scherm"
-      },
-      {
-        "href": "/nl/home-assistant-vs-homey-pro/",
-        "title": "Home Assistant Green vs Homey Pro 2026"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -12718,16 +12740,16 @@
     ],
     "/nl/unboxing-monkmakes-plant-monitor/": [
       {
-        "href": "/nl/educatieve-robot-kiezer/",
-        "title": "Educatieve Robot Kiezer"
-      },
-      {
         "href": "/nl/unboxing-kit-electrohobby-esp32/",
         "title": "Unboxing van de ElectroHobby.es-kit: 2 ESP32 DevKit, ESP32-C3 Super Mini en sensors (cadeau van het merk)"
       },
       {
         "href": "/nl/ai-agent-homey-api-sleutel-advanced-flow/",
         "title": "Een AI-agent maakt mijn Homey Advanced Flows met een API-sleutel"
+      },
+      {
+        "href": "/nl/smart-home/esp32-projects/",
+        "title": "Esp32 Projects"
       },
       {
         "href": "/nl/aanbiedingen/ecovacs-kerstactie-2026/",
@@ -29506,7 +29528,7 @@
     ]
   },
   "stats": {
-    "pagesWithSupplement": 1913,
+    "pagesWithSupplement": 1914,
     "b09InKnown": 55
   }
 }

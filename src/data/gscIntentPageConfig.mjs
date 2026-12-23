@@ -267,6 +267,7 @@ export const GSC_INTENT_PATHS = {
 	'/it/robot-programmabile-5-anni/': 'guide-5',
 	'/es/robot-programable-5-anos/': 'guide-5',
 	'/en/best-robot-for-a-5-year-old/': 'guide-5',
+	'/nl/beste-educatieve-robot-5-jaar/': 'guide-5',
 	'/quel-robot-acheter-enfant-12-ans-guide-achat/': 'guide-12',
 	'/de/lernroboter-12-jahre/': 'guide-12',
 	'/it/robot-programmabile-12-anni/': 'guide-12',
