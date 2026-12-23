@@ -1,30 +1,20 @@
 ---
-import BaseHead from '../components/BaseHead.astro';
-import Footer from '../components/Footer.astro';
-import Header from '../components/Header.astro';
+import UtilityPageLayout from '../layouts/UtilityPageLayout.astro';
 import { withBase } from '../lib/siteUrl';
-import PageColumns from '../components/PageColumns.astro';
 ---
 
-<!doctype html>
-<html lang="fr">
-	<head>
-		<BaseHead
-			title="Mentions légales"
-			description="Mentions légales de robot-educatif.info : éditeur Sauvtek SARL, hébergement o2switch, affiliation et articles sponsorisés. Mise à jour : 4 décembre 2026."
-		/>
-	</head>
-	<body class="rxm catalog-pilot rxm-layout">
-		<Header />
-		<main>
-<PageColumns>
-			<article class="legal-doc">
-				<h1>Mentions légales</h1>
-				<p class="legal-meta">
-					<time>Dernière mise à jour : 4 décembre 2026</time>
-				</p>
+<UtilityPageLayout
+	title="Mentions légales"
+	description="Mentions légales de robot-educatif.info : éditeur Sauvtek SARL, hébergement o2switch, affiliation et articles sponsorisés. Mise à jour : 4 décembre 2026."
+	lang="fr"
+	layoutTitle={false}
+>
+	<h1>Mentions légales</h1>
+	<p class="legal-meta">
+		<time>Dernière mise à jour : 4 décembre 2026</time>
+	</p>
 
-				<section aria-labelledby="ml-editeur">
+	<section aria-labelledby="ml-editeur">
 					<h2 id="ml-editeur">1. Éditeur du site</h2>
 					<p>
 						Le présent site <strong>ROBOT éducatif</strong> (ci-après « le Site ») est édité par :
@@ -170,32 +160,4 @@ import PageColumns from '../components/PageColumns.astro';
 						aux consommateurs.
 					</p>
 				</section>
-			</article>
-		</PageColumns>
-</main>
-		<Footer />
-	</body>
-</html>
-
-<style>
-	.legal-doc .legal-meta {
-		font-size: 0.92rem;
-		color: rgb(var(--gray));
-		margin-bottom: 2rem;
-	}
-	.legal-doc section {
-		margin-top: 2rem;
-	}
-	.legal-doc h2 {
-		font-size: 1.28rem;
-		margin-bottom: 0.65rem;
-		color: color-mix(in oklab, var(--accent) 82%, var(--accent-warm) 18%);
-	}
-	.legal-doc ul {
-		margin: 0 0 1em 1.25rem;
-		padding: 0;
-	}
-	.legal-doc li {
-		margin-bottom: 0.35em;
-	}
-</style>
+</UtilityPageLayout>
