@@ -276,6 +276,73 @@ function titrePropre(s) {
   return t;
 }
 
+function champFrontmatter(brut, key) {
+	const quoted = brut.match(new RegExp(`^${key}:\\s*["'\`]([^"'\`]+)["'\`]`, 'm'));
+	const raw = quoted?.[1] ?? '';
+	const plain = !quoted && brut.match(new RegExp(`^${key}:\\s*([^\\n]+)$`, 'm'));
+	const text = String(raw || plain?.[1] || '')
+		.replace(/<[^>]+>/g, '')
+		.replace(/\s+/g, ' ')
+		.trim();
+	if (!text || text.length < 3) return '';
+	if (key === 'description') return text.length <= 320 ? text : text.slice(0, 317) + '…';
+	return titrePropre(text);
+}
+
+const CATEGORY_LABELS = {
+	fr: {
+		'home-assistant': 'Home Assistant',
+		esp32: 'ESP32',
+		'guides-achat': "Guide d'achat",
+		debuter: 'Débuter',
+	},
+	en: {
+		'home-assistant': 'Home Assistant',
+		esp32: 'ESP32',
+		'guides-achat': 'Buying guide',
+		debuter: 'Getting started',
+	},
+	de: { 'home-assistant': 'Home Assistant', esp32: 'ESP32', debuter: 'Einstieg' },
+	it: { 'home-assistant': 'Home Assistant', esp32: 'ESP32', debuter: 'Primi passi' },
+	es: { 'home-assistant': 'Home Assistant', esp32: 'ESP32', debuter: 'Primeros pasos' },
+	nl: { 'home-assistant': 'Home Assistant', esp32: 'ESP32', debuter: 'Beginnen' },
+};
+
+function categoryLabel(category, lang) {
+	const key = lang === 'uk' || lang === 'ca' || lang === 'us' ? 'en' : lang;
+	const map = CATEGORY_LABELS[key] || CATEGORY_LABELS.fr;
+	if (category && map[category]) return map[category];
+	return '';
+}
+
+function hubLabel(url, lang) {
+	if (/\/domotique\//.test(url) || /\/domotica\//.test(url)) {
+		return lang === 'fr' ? 'Domotique' : lang === 'de' ? 'Smart Home' : lang === 'en' ? 'Smart home' : 'Domotique';
+	}
+	if (/\/smart-home\//.test(url)) return 'Smart home';
+	if (/\/programmation\//.test(url) || /\/mblock-/.test(url) || /\/mbot-/.test(url)) {
+		return lang === 'fr' ? 'Robotique' : 'Robotics';
+	}
+	return '';
+}
+
+function imageArticle(url, heroImage) {
+	if (heroImage?.startsWith('/')) return heroImage;
+	const slug = url.replace(/\/$/, '').split('/').filter(Boolean).pop() || '';
+	const candidates = [
+		path.join(root, 'public', 'images', 'illustrations', `${slug}.webp`),
+		path.join(root, 'public', 'images', 'blog-thumbnails', `${slug}.webp`),
+		path.join(root, 'public', 'images', 'blog-thumbnails', `${slug}.png`),
+	];
+	for (const abs of candidates) {
+		if (fs.existsSync(abs)) {
+			const rel = path.relative(path.join(root, 'public'), abs).replace(/\\/g, '/');
+			return `/${rel}`;
+		}
+	}
+	return '';
+}
+
 function titreDe(brut, url) {
   const h1 = brut.match(/<h1[^>]*>([\s\S]{0,240}?)<\/h1>/i);
   const inner = h1 ? h1[1].replace(/<[^>]+>/g, '').trim() : '';
@@ -320,7 +387,16 @@ function indexer() {
       if (rel.includes('[')) continue;
       const url = urlDe(rel);
       const brut = fs.readFileSync(abs, 'utf8').slice(0, 120_000);
-      liste.push({ url, lang: langDu(url), titre: titreDe(brut, url), bas: brut.toLowerCase() });
+      liste.push({
+        url,
+        lang: langDu(url),
+        titre: titreDe(brut, url),
+        bas: brut.toLowerCase(),
+        description: champFrontmatter(brut, 'description'),
+        heroImage: champFrontmatter(brut, 'heroImage'),
+        pubDate: champFrontmatter(brut, 'pubDate'),
+        category: champFrontmatter(brut, 'category'),
+      });
     }
   }
   walk(pages);
@@ -409,10 +485,41 @@ export function articlesPour(partenaire, lang) {
   }
   const re = new RegExp(motif, 'i');
   const langue = lang === 'uk' || lang === 'ca' || lang === 'us' ? 'en' : lang;
-  return pages
-    .filter((p) => p.lang === langue && (langue !== 'en' || p.url.startsWith('/en/')) && !HORS_ARTICLE.test(p.url) && re.test(p.bas))
-    .slice(0, 6)
-    .map((p) => ({ href: p.url, titre: p.titre }));
+  const editorial = editorialPour(partenaire, lang);
+  const vus = new Set();
+  const rows = [];
+  for (const link of editorial) {
+    const href = link.href.endsWith('/') ? link.href : `${link.href}/`;
+    if (vus.has(href)) continue;
+    vus.add(href);
+    const page = pages.find((p) => p.url === href);
+    rows.push({
+      href,
+      titre: link.titre || page?.titre || href,
+      description: page?.description || '',
+      image: page ? imageArticle(page.url, page.heroImage) : '',
+      category: page ? categoryLabel(page.category, langue) || hubLabel(page.url, langue) : hubLabel(href, langue),
+      date: page?.pubDate || '',
+    });
+  }
+  for (const p of pages) {
+    if (p.lang !== langue) continue;
+    if (langue === 'en' && !p.url.startsWith('/en/')) continue;
+    if (HORS_ARTICLE.test(p.url)) continue;
+    if (!re.test(p.bas)) continue;
+    if (vus.has(p.url)) continue;
+    vus.add(p.url);
+    rows.push({
+      href: p.url,
+      titre: p.titre,
+      description: p.description || '',
+      image: imageArticle(p.url, p.heroImage),
+      category: categoryLabel(p.category, langue) || hubLabel(p.url, langue),
+      date: p.pubDate || '',
+    });
+    if (rows.length >= 6) break;
+  }
+  return rows.slice(0, 6);
 }
 
 export function liensUtiles(lang) {
