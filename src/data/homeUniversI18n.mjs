@@ -29,7 +29,7 @@ export const HOME_UNIVERS = {
 			{ kicker: 'DISCOVER.', title: 'First robots and screen-free logic', text: 'Cards, floor tracks and button robots for ages 4–7.', href: '/uk/best-robot-for-a-4-year-old/', theme: 'coral' },
 			{ kicker: 'BUILD.', title: 'Robotics and build kits', text: 'mBot, sensors and workshops for ages 8–14.', href: '/uk/10-free-mbot-classroom-projects/', theme: 'mint' },
 			{ kicker: 'CODE.', title: 'Scratch, mBlock and Python', text: 'From the first block to the first script: paths by age and tool.', href: '/uk/learn-to-code/', theme: 'violet' },
-			{ kicker: 'INVENT.', title: 'Smart home, ESP32 and maker', text: 'Wi‑Fi sensors, ESPHome and connected project ideas to go further.', href: '/uk/smart-home/esp32-smart-home-project-ideas/', theme: 'maker' },
+			{ kicker: 'INVENT.', title: 'Smart home, ESP32 and maker', text: 'Wi‑Fi sensors, ESPHome and connected project ideas to go further.', href: '/en/smart-home/esp32-smart-home-project-ideas/', theme: 'maker' },
 		],
 	},
 	ca: {
@@ -39,7 +39,7 @@ export const HOME_UNIVERS = {
 			{ kicker: 'DISCOVER.', title: 'First robots and screen-free logic', text: 'Cards, floor tracks and button robots for ages 4–7.', href: '/ca/best-robot-for-a-4-year-old/', theme: 'coral' },
 			{ kicker: 'BUILD.', title: 'Robotics and build kits', text: 'mBot, sensors and workshops for ages 8–14.', href: '/ca/10-free-mbot-classroom-projects/', theme: 'mint' },
 			{ kicker: 'CODE.', title: 'Scratch, mBlock and Python', text: 'From the first block to the first script: paths by age and tool.', href: '/ca/learn-to-code/', theme: 'violet' },
-			{ kicker: 'INVENT.', title: 'Smart home, ESP32 and maker', text: 'Wi‑Fi sensors, ESPHome and connected project ideas to go further.', href: '/ca/smart-home/esp32-smart-home-project-ideas/', theme: 'maker' },
+			{ kicker: 'INVENT.', title: 'Smart home, ESP32 and maker', text: 'Wi‑Fi sensors, ESPHome and connected project ideas to go further.', href: '/en/smart-home/esp32-smart-home-project-ideas/', theme: 'maker' },
 		],
 	},
 	de: {
@@ -58,7 +58,7 @@ export const HOME_UNIVERS = {
 		items: [
 			{ kicker: 'SCOPRIRE.', title: 'Primi robot senza schermo', text: 'Carte, percorsi a terra e robot a pulsanti per i 4–7 anni.', href: '/it/robot-programmabile-4-anni/', theme: 'coral' },
 			{ kicker: 'COSTRUIRE.', title: 'Robotica e kit da montare', text: 'mBot, sensori e laboratori per gli 8–14 anni.', href: '/it/10-progetti-mbot-gratis-classe/', theme: 'mint' },
-			{ kicker: 'PROGRAMMARE.', title: 'Scratch, mBlock e Python', text: 'Dal primo blocco al primo script: percorsi per età e strumento.', href: '/it/programmazione/', theme: 'violet' },
+			{ kicker: 'PROGRAMMARE.', title: 'Scratch, mBlock e Python', text: 'Dal primo blocco al primo script: percorsi per età e strumento.', href: '/it/miglior-robot-educativo-2027/', theme: 'violet' },
 			{ kicker: 'INVENTARE.', title: 'Domotica, ESP32 e maker', text: 'Sensori Wi‑Fi, ESPHome e idee di progetti connessi.', href: '/it/domotica/progetti-esp32-domotica/', theme: 'maker' },
 		],
 	},
@@ -68,7 +68,7 @@ export const HOME_UNIVERS = {
 		items: [
 			{ kicker: 'DESCUBRIR.', title: 'Primeros robots sin pantalla', text: 'Tarjetas, recorridos en el suelo y robots de botones para 4–7 años.', href: '/es/robot-programable-4-anos/', theme: 'coral' },
 			{ kicker: 'CONSTRUIR.', title: 'Robótica y kits para montar', text: 'mBot, sensores y talleres para 8–14 años.', href: '/es/10-proyectos-mbot-gratis-clase/', theme: 'mint' },
-			{ kicker: 'PROGRAMAR.', title: 'Scratch, mBlock y Python', text: 'Del primer bloque al primer script: rutas por edad y herramienta.', href: '/es/programacion/', theme: 'violet' },
+			{ kicker: 'PROGRAMAR.', title: 'Scratch, mBlock y Python', text: 'Del primer bloque al primer script: rutas por edad y herramienta.', href: '/es/mejor-robot-programable-para-ninos/', theme: 'violet' },
 			{ kicker: 'INVENTAR.', title: 'Domótica, ESP32 y maker', text: 'Sensores Wi‑Fi, ESPHome e ideas de proyectos conectados.', href: '/es/domotica/proyectos-esp32-domotica/', theme: 'maker' },
 		],
 	},

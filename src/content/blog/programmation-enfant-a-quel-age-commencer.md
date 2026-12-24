@@ -144,7 +144,7 @@ Non : de courts projets maison préparent la logique, à condition de rester ali
 
 ### Robot dès le premier jour ?
 
-Souvent non : Scratch seul pendant plusieurs mois suffit ; ajoutez un mBot quand boucles et événements sont compris sur l’écran, puis comparez [mBlock et Scratch](/mblock-vs-scratch/).
+Souvent non : Scratch seul pendant plusieurs mois suffit ; ajoutez un mBot quand boucles et événements sont compris sur l’écran, puis comparez [mBlock et Scratch](/mblock-vs-scratch-lequel-choisir/).
 
 ---
 

@@ -94,7 +94,7 @@ For Python homework, create a folder per child and version it with git when they
 
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">FAQ</h2>
 <details class="gt-fold gt-fold--faq"><summary>Start with an mBot?</summary><p>Install <a href="/en/install-mblock-5-windows/">mBlock 5</a>, add mBot blocks, then <a href="/en/first-mbot-program/">first program</a> — do not skip install.</p></details>
-<details class="gt-fold gt-fold--faq"><summary>Paid mBlock tier?</summary><p>Free desktop/web workflows in <a href="/en/which-mblock-software/">which software</a> — paid optional here.</p></details>
+<details class="gt-fold gt-fold--faq"><summary>Paid mBlock tier?</summary><p>Free desktop/web workflows in <a href="/en/mblock-software-which-to-choose/">which software</a> — paid optional here.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>Connects but does not move?</summary><p>Re-check upload step, then <a href="/en/mblock-bluetooth-troubleshooting/">Bluetooth troubleshooting</a> and correct COM port.</p></details>
 <details class="gt-fold gt-fold--faq"><summary>Smart home without kids?</summary><p>Yes — domotics guides target homeowners; robotics is separate navigation.</p></details>
 </section>

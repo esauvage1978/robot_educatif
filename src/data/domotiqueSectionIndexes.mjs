@@ -8,8 +8,8 @@ export const SECTION_INDEX_PATHS = {
 	'code-error': {
 		fr: '/domotique/code-erreur/',
 		en: '/en/smart-home/error/',
-		uk: '/uk/smart-home/error/',
-		ca: '/ca/smart-home/error/',
+		uk: '/en/smart-home/error/',
+		ca: '/en/smart-home/error/',
 		de: '/de/smart-home/error/',
 		it: '/it/domotica/error/',
 		es: '/es/domotica/error/',

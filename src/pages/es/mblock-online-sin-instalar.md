@@ -126,7 +126,7 @@ Los robots educativos Makeblock se programan desde `ide.mblock.cc`. Verifica el 
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
 <h2 id="gt-readalso-boost" class="visually-hidden">Preguntas frecuentes</h2>
 <div class="ac-grid">
-<a href="/es/curso-python/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Curso Python</h3></a><a href="/programmation/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/es/domotica/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Domótica</h3></a>
+<a href="/es/mejor-robot-programable-para-ninos/"><img src="/images/illustrations/python-environnement-developpement.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Curso Python</h3></a><a href="/programmation/arduino-c/"><img src="/images/lot2/arduino-uno-perspective.webp" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Arduino C</h3></a><a href="/es/domotica/"><img src="/images/blog-thumbnails/domotique-hub.png" alt="" width="120" height="63" loading="lazy" decoding="async" /><h3>Domótica</h3></a>
 </div>
 </section>
 <aside class="rx-follow"><h3>Mantente en el tema</h3><p>Tutoriales de robótica, Python y domótica en Robot Éducatif.</p></aside>

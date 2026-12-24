@@ -11,12 +11,12 @@
       "deadInternalLinks": 0
     },
     "b08": {
-      "below3": 574,
-      "atLeast3": 2589
+      "below3": 575,
+      "atLeast3": 2588
     },
     "b09": {
-      "zeroInbound": 638,
-      "atLeast3Inbound": 1718
+      "zeroInbound": 639,
+      "atLeast3Inbound": 1717
     }
   },
   "badAnchors": [],
@@ -46,10 +46,12 @@
     "/ca/smart-home/begin-smart-home-complete-guide/",
     "/ca/smart-home/connected-garage-door/",
     "/ca/smart-home/esp32-smart-home-projects/",
+    "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/",
     "/ca/smart-home/homey-pro-vs-homey-pro-mini/",
     "/ca/smart-home/projects/electric-gate-from-phone/",
     "/ca/smart-home/protocols-hubs-matrix-installation-cost/",
     "/ca/smart-home/topics/",
+    "/ca/smart-home/zigbee-coverage-simulator/",
     "/ca/sphero-blueprint-robotics-review-modular-robot/",
     "/de/arduino-alvik-auspacken-einrichtung/",
     "/de/bester-lernroboter-2027/",
@@ -244,7 +246,6 @@
     "/es/domotica/temas/",
     "/es/domotica/tendencias-domotica-2027-ces-mmwave-ia-local-energia/",
     "/es/domotica/test-gmktec-m6-ultra-servidor-domotica-home-assistant/",
-    "/es/mbot-ultrasonidos-4-ralentizar-obstaculo/",
     "/es/mbot2-vs-sphero-bolt-plus/",
     "/es/mbot3-fecha-lanzamiento-rumores-mbot2-rover-alternativas/",
     "/es/mejor-robot-educativo-2027/",
@@ -585,7 +586,6 @@
     "/it/eilik-robot-da-tavolo/",
     "/it/mbot2-vs-sphero-bolt-plus/",
     "/it/mbot3-data-uscita-voci-mbot2-rover-alternative/",
-    "/it/miglior-robot-educativo-2027/",
     "/it/partner/amazon-it/",
     "/it/partner/comet-it/",
     "/it/partner/gotodirect/",
@@ -608,6 +608,7 @@
     "/it/thymio-vs-mbot/",
     "/it/unboxing-joy-pi-note-2-raspberry-pi-5/",
     "/meilleur-robot-educatif-6-ans/",
+    "/nl/domotica/esp32-project-bom-generator/",
     "/nl/domotica/zigbee-bereik-simulator/",
     "/nl/educatieve-robot-kiezen/",
     "/nl/educatieve-robot-kiezer/",
@@ -619,7 +620,6 @@
     "/nl/partners/amazon-nl/",
     "/nl/partners/gotodirect/",
     "/nl/partners/gsmnet-nl/",
-    "/nl/partners/",
     "/nl/partners/refurbished-nl/",
     "/nl/partners/thephonelab-nl/",
     "/nl/sajuworlds-test-ai-spelmaker-kinderen/",
@@ -631,6 +631,7 @@
     "/robots-educatifs-6-9-ans/",
     "/robots-educatifs-8-12-ans/",
     "/uk/about/",
+    "/uk/accessories/",
     "/uk/advertise/",
     "/uk/arduino-alvik-unboxing-setup/",
     "/uk/best-screen-free-coding-toys/",
@@ -1117,6 +1118,7 @@
     "/nl/beste-educatieve-robot-2027/",
     "/nl/beste-educatieve-robot-5-jaar/",
     "/nl/domotica/esp32-project-bom-generator/",
+    "/nl/domotica/zigbee-bereik-simulator/",
     "/nl/educatieve-robot-kiezen/",
     "/nl/educatieve-robots-10-14-jaar/",
     "/nl/educatieve-robots-4-7-jaar/",

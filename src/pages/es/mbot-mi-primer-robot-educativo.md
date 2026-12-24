@@ -157,6 +157,7 @@ En Amazon, el enlace de producto seguido para el **mBot clásico** es este: [mBo
 ## Para ir más lejos
 
 - [Accesorios mBot: por dónde empezar](/es/accesorios-mbot-por-donde-empezar/)
+- [Sensor ultrasónico (4/4): frenar ante obstáculo](/es/mbot-ultrasonidos-4-ralentizar-obstaculo/)
 - [Proyectos mBot para hacer en una hora](/es/proyectos-mbot-una-hora/)
 - [Robot programable para un niño de 10 años](/es/robot-programable-10-anos/)
 

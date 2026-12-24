@@ -370,16 +370,16 @@
     ],
     "/ca/smart-home/esp32-project-bom-generator/": [
       {
-        "href": "/ca/smart-home/esp32-smart-home-project-ideas/",
-        "title": "Esp32 Smart Home Project Ideas"
-      },
-      {
         "href": "/ca/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
         "title": "Heatzy Pilote vs Heatzy Pilote Pro: which pilot-wire module to choose?"
       },
       {
         "href": "/ca/smart-home/install-heatzy-pilote-pilot-wire-radiator/",
         "title": "Installing Heatzy Pilote: under 6 minutes on the stopwatch"
+      },
+      {
+        "href": "/ca/smart-home/zigbee-coverage-simulator/",
+        "title": "Zigbee Coverage Simulator"
       }
     ],
     "/ca/smart-home/esp32-smart-home-project-ideas/": [
@@ -412,16 +412,16 @@
     ],
     "/ca/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/": [
       {
-        "href": "/ca/smart-home/esp32-smart-home-project-ideas/",
-        "title": "Esp32 Smart Home Project Ideas"
-      },
-      {
         "href": "/ca/smart-home/install-heatzy-pilote-pilot-wire-radiator/",
         "title": "Installing Heatzy Pilote: under 6 minutes on the stopwatch"
       },
       {
         "href": "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/",
         "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
+      },
+      {
+        "href": "/ca/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/",
+        "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
       }
     ],
     "/ca/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/": [
@@ -440,12 +440,12 @@
     ],
     "/ca/smart-home/home-assistant-vs-homey-pro/": [
       {
-        "href": "/ca/smart-home/esp32-smart-home-project-ideas/",
-        "title": "Esp32 Smart Home Project Ideas"
-      },
-      {
         "href": "/ca/smart-home/homey-pro-vs-homey-pro-mini/",
         "title": "Homey Pro 2026 vs Homey Pro mini"
+      },
+      {
+        "href": "/ca/smart-home/esp32-smart-home-project-ideas/",
+        "title": "Esp32 Smart Home Project Ideas"
       },
       {
         "href": "/ca/smart-home/esp32-project-bom-generator/",
@@ -6114,8 +6114,8 @@
         "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
-        "href": "/en/smart-home/error/z2m-data-request-207/",
-        "title": "Zigbee2MQTT — Data request failed (code 207)"
+        "href": "/en/smart-home/robot-vacuums/",
+        "title": "Robot Vacuums"
       }
     ],
     "/en/smart-home/error/": [
@@ -13366,8 +13366,8 @@
         "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
       },
       {
-        "href": "/uk/smart-home/esp32-smart-home-project-ideas/",
-        "title": "Esp32 Smart Home Project Ideas"
+        "href": "/uk/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
+        "title": "Heatzy Pilote vs Heatzy Pilote Pro: which pilot-wire module to choose?"
       }
     ],
     "/uk/smart-home/esp32-project-bom-generator/": [
@@ -13414,16 +13414,16 @@
     ],
     "/uk/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/": [
       {
-        "href": "/uk/smart-home/esp32-smart-home-project-ideas/",
-        "title": "Esp32 Smart Home Project Ideas"
-      },
-      {
         "href": "/uk/smart-home/zigbee-coverage-simulator/",
         "title": "Zigbee Coverage Simulator"
       },
       {
         "href": "/uk/smart-home/esp32-project-bom-generator/",
         "title": "Esp32 Project BOM Generator"
+      },
+      {
+        "href": "/uk/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/",
+        "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
       }
     ],
     "/uk/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/": [
@@ -13470,16 +13470,16 @@
     ],
     "/uk/smart-home/install-heatzy-pilote-pilot-wire-radiator/": [
       {
-        "href": "/uk/smart-home/esp32-smart-home-project-ideas/",
-        "title": "Esp32 Smart Home Project Ideas"
-      },
-      {
         "href": "/uk/smart-home/zigbee-coverage-simulator/",
         "title": "Zigbee Coverage Simulator"
       },
       {
         "href": "/uk/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
         "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
+      },
+      {
+        "href": "/uk/smart-home/homey-pro-vs-homey-pro-mini/",
+        "title": "Homey Pro 2026 vs Homey Pro mini"
       }
     ],
     "/uk/smart-home/zigbee-coverage-simulator/": [
@@ -24844,8 +24844,8 @@
         "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
-        "href": "/uk/smart-home/error/z2m-data-request-207/",
-        "title": "Z2M Data Request 207"
+        "href": "/uk/smart-home/robot-vacuums/",
+        "title": "Robot Vacuums"
       }
     ],
     "/ca/smart-home/electrohobby-esp32-kit-unboxing/": [
@@ -24858,8 +24858,8 @@
         "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
-        "href": "/ca/smart-home/error/z2m-data-request-207/",
-        "title": "Z2M Data Request 207"
+        "href": "/ca/smart-home/robot-vacuums/",
+        "title": "Robot Vacuums"
       }
     ],
     "/uk/smart-home/error/": [
@@ -29571,6 +29571,6 @@
   },
   "stats": {
     "pagesWithSupplement": 1917,
-    "b09InKnown": 55
+    "b09InKnown": 73
   }
 }

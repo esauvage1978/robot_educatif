@@ -7,6 +7,22 @@ import { articleSlugFromId } from '../../../lib/articleSlug';
 import { withBase } from '../../../lib/siteUrl';
 import { AMAZON_AFFILIATE_TAG } from '../../../consts';
 import PageColumns from '../../../components/PageColumns.astro';
+import StructuredDataFaq from '../../../components/StructuredDataFaq.astro';
+
+const faqSchema = [
+	{
+		question: 'Quand passer au parcours intermédiaire ?',
+		answer: 'Après les dix leçons du parcours Python débutant ou équivalent (fonctions, fichiers, listes).',
+	},
+	{
+		question: 'Faut-il utiliser un environnement virtuel (venv) ?',
+		answer: 'Oui : la leçon venv/pip du parcours montre comment isoler les dépendances par projet.',
+	},
+	{
+		question: 'Y a-t-il un projet guidé associé ?',
+		answer: 'Oui : l’<a href="/programmation/projet-python-intermediaire-agenda/">agenda personnel en CLI</a> en six parties.',
+	},
+];
 
 const bandeauPythonUrl = withBase('/images/blog/lot15/pendu-console-exemple.png');
 
@@ -25,6 +41,7 @@ const posts = all
 			title="Python intermédiaire — modules, outils, qualité"
 			description="Six leçons après le parcours débutant : modules, environnements virtuels, pathlib, POO, tests et regex, avec bonnes pratiques et 20 exercices par cours."
 		/>
+		<StructuredDataFaq items={faqSchema} />
 	</head>
 	<body class="rxm catalog-pilot rxm-layout">
 		<Header />
@@ -44,6 +61,7 @@ const posts = all
 				loading="eager"
 			/>
 			<h1>Python — parcours intermédiaire</h1>
+			<p class="chapo"><strong>Réponse directe (novembre 2026)</strong> — Six leçons pour structurer du <strong>Python 3</strong> pro : modules, <strong>venv</strong>, <strong>pathlib</strong>, POO, <strong>pytest</strong> et regex. Vingt exercices par article. Commencez après le <a href={withBase('/programmation/python/')}>parcours débutant</a>.</p>
 			<p class="lead">
 				Une fois le <a href={withBase('/programmation/python/')}>parcours débutant</a> maîtrisé (syntaxe, fichiers, débogage), ce bloc
 				aborde l’<strong>organisation du code</strong>, les <strong>outils pro</strong> (venv, pip), les
@@ -70,6 +88,15 @@ const posts = all
 					))
 				}
 			</ol>
+			<h2 id="faq">FAQ</h2>
+			{faqSchema.map((item) => (
+				<details class="gt-fold gt-fold--faq">
+					<summary>{item.question}</summary>
+					<div class="gt-fold__answer">
+						<p set:html={item.answer} />
+					</div>
+				</details>
+			))}
 			<p class="extra-series">
 				<strong>Projet guidé (intermédiaire)</strong> :{' '}
 				<a href={withBase('/programmation/projet-python-intermediaire-agenda/')}>Agenda personnel en CLI</a> — six articles pour
@@ -82,7 +109,7 @@ const posts = all
 				<a href={withBase('/programmation/carnet-todo/')}>Carnet Todo + JSON</a>.
 			</p>
 			<p class="back">
-				<a href={withBase('/programmation')}>← Toutes les rubriques programmation</a>
+				<a href={withBase('/programmation/')}>← Toutes les rubriques programmation</a>
 				{' · '}
 				<a href={withBase('/programmation/python/')}>Parcours Python débutant</a>
 				{' · '}

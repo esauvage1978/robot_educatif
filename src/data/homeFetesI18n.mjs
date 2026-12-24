@@ -43,8 +43,8 @@ export const HOME_FETES_COPY = {
 		all: 'See the full Canada Christmas gift guide →',
 		noelHref: NOEL_PATHS.ca,
 		ages: [
-			{ age: 'Ages 6–8', titre: 'First robots', texte: 'Block coding starters.', href: '/ca/best-robot-for-an-8-year-old/' },
-			{ age: 'Ages 9–11', titre: 'Sensor robots', texte: 'mBot projects at home.', href: '/ca/best-robot-for-a-10-year-old/' },
+			{ age: 'Ages 6–8', titre: 'First robots', texte: 'Block coding starters.', href: '/en/best-robot-for-an-8-year-old/' },
+			{ age: 'Ages 9–11', titre: 'Sensor robots', texte: 'mBot projects at home.', href: '/en/best-robot-for-a-10-year-old/' },
 			{ age: 'Ages 12+', titre: 'mBot2 path', texte: 'Python on CyberPi.', href: '/ca/best-robot-for-a-12-year-old/' },
 			{ age: 'Teen', titre: 'Arduino kits', texte: 'ELEGOO and Pi builds.', href: '/en/programming-gifts-for-teens/' },
 		],

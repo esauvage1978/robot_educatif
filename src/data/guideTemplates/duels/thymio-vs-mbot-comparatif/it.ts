@@ -3,7 +3,7 @@ import type { GuideTemplate } from '../../types';
 export const thymioVsMbotIt: GuideTemplate = {
 	breadcrumb: [
 		{ label: 'Home', href: '/it/' },
-		{ label: 'Comparisons', href: '/it/comparisons/' },
+		{ label: 'Comparisons', href: '/it/miglior-robot-educativo-2027/' },
 		{ label: 'Thymio vs mBot' },
 	],
 	h1: 'Thymio II/III vs Makeblock mBot: which educational robot for school and home?',
@@ -29,7 +29,7 @@ export const thymioVsMbotIt: GuideTemplate = {
 	points: [
 		{ icon: 'learn', title: 'Age band', text: 'Thymio targets <strong>primary</strong> and early secondary; mBot fits from <strong>8–10</strong> with assembly and mBlock.' },
 		{ icon: 'puzzle', title: 'Where to buy', text: 'Thymio: <strong>thymio.org shop</strong> (no ASIN on this site). mBot: <strong>Amazon</strong> — see product card ASIN B07XR98YYQ.' },
-		{ icon: 'screen', title: 'Software', text: 'Thymio Suite (VPL, blocks, Aseba). mBot: <strong>mBlock 5</strong> — <a href="/it/mblock-software-which-to-choose/">which software to choose</a>.' },
+		{ icon: 'screen', title: 'Software', text: 'Thymio Suite (VPL, blocks, Aseba). mBot: <strong>mBlock 5</strong> — <a href="/it/software-mblock-quale-scegliere/">which software to choose</a>.' },
 		{ icon: 'family', title: 'Teaching style', text: 'Thymio shines on <strong>sensors and behaviours</strong>. mBot on <strong>modular mobile robots</strong> and a path toward mBot2/CyberPi.' },
 	],
 	productsTitle: 'Thymio and mBot side by side',
@@ -72,7 +72,7 @@ export const thymioVsMbotIt: GuideTemplate = {
 	readAlso: [
 		{ title: 'Thymio 3 vs mBot2', href: '/it/thymio-3-review-price-vs-mbot2/', text: 'If you are comparing newer Makeblock hardware.', image: '/images/blog-thumbnails/thymio-3-nouveautes-prix-avis-comparatif-mbot2.webp' },
 		{ title: 'mBot vs mBot2', href: '/it/mbot-vs-mbot2/', text: 'Stepping up within Makeblock.', image: '/images/blog-thumbnails/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants.webp' },
-		{ title: 'Robot for an 8-year-old', href: '/it/best-robot-for-an-8-year-old/', text: 'Typical age for a first mBot.', image: '/images/blog-thumbnails/quel-robot-acheter-enfant-8-ans-guide-achat.webp' },
-		{ title: 'mBlock software', href: '/it/mblock-software-which-to-choose/', text: 'Connect mBot to the PC.', image: '/images/blog-thumbnails/logiciel-mblock-makeblock-mbot-quel-choisir.webp' },
+		{ title: 'Robot for an 8-year-old', href: '/it/miglior-robot-educativo-2027/', text: 'Typical age for a first mBot.', image: '/images/blog-thumbnails/quel-robot-acheter-enfant-8-ans-guide-achat.webp' },
+		{ title: 'mBlock software', href: '/it/software-mblock-quale-scegliere/', text: 'Connect mBot to the PC.', image: '/images/blog-thumbnails/logiciel-mblock-makeblock-mbot-quel-choisir.webp' },
 	],
 };

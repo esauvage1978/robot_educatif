@@ -53,4 +53,4 @@ faqSchema:
 
 **Home Assistant 2026.10** è uscito il **7 ottobre 2026** con Matter 1.6, integrazione **Reolink** più solida, **Tuya Local** e entità **batteria** più affidabili.
 
-[Matter 1.6](/it/domotica/matter-1-6-novita-nfc-configurazione/) · [Tutte le guide](/it/domotica/)
+[Matter 1.6](/it/domotica/matter-1-6-novita-nfc-smart-home/) · [Tutte le guide](/it/domotica/)

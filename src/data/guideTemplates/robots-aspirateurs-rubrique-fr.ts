@@ -22,7 +22,7 @@ export const robotsAspirateursRubriqueFrGuide: GuideTemplate = {
 		html:
 			'<strong>Par défaut :</strong> robot <strong>LiDAR</strong> d’une marque <strong>intégrée à Home Assistant</strong> (Roborock en premier). <strong>Budget sous ~200 € :</strong> Roborock Q7 M5 — vérifier le prix du jour.',
 		ctaLabel: 'Comparatif sous 200 €',
-		ctaHref: '/domotique/meilleur-robot-aspirateur-lidar-moins-200-euros/',
+		ctaHref: '/domotique/robot-aspirateur-moins-de-200-euros/',
 		ctaProductLabel: 'Voir le Q7 M5',
 		ctaProductHref: '/go/az-fr-1caf5599f8/',
 	},

@@ -101,7 +101,7 @@ Robot «serio» con app a 4 anni — l’app diventa compito degli adulti. Kit c
 
 ## Passi successivi
 
-[Matatalab](/it/marchio-matatalab/) · [Panoramica per età](/it/miglior-robot-programmabile-bambini/).
+[Matatalab](/it/marchio-matatalab/) · [Panoramica per età](/it/miglior-robot-educativo-2027/).
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">La nostra conclusione</h2>

@@ -15,7 +15,7 @@ heroImage: "/images/blog/guides-2026/mblock-online-wikimedia.png"
 
 > **Kurzantwort (Oktober 2026)** — Kostenloses Konto auf [scratch.mit.edu](https://scratch.mit.edu), **30–45 Minuten pro Woche**, **ein abschließbares Projekt** (z. B. [das Quadrat](/de/scratch-aktivitaet-quadrat/)) vor dem Roboter-Kauf.
 
-<nav class="breadcrumb" aria-label="Brotkrumen"><a href="/de/categorie/scratch/">Scratch-Artikel</a></nav>
+<nav class="breadcrumb" aria-label="Brotkrumen"><a href="/categorie/scratch/">Scratch-Artikel</a></nav>
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">
