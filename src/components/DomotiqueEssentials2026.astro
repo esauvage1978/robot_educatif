@@ -231,7 +231,7 @@ const items = c.items.map((item) => {
 					{item.shelly && (
 						<a
 							class="re-dom-essentials-btn re-dom-essentials-btn--ghost"
-							href={amazonListingUrl({ asin: item.asin, query: item.query, market: affiliateMarket })}
+							href={item.url}
 							data-amazon-query={item.query}
 							target="_blank"
 							rel="sponsored nofollow noopener"

@@ -2,7 +2,7 @@
 import type { GuideProduct } from '../../data/guideTemplates/types';
 import { withBase } from '../../lib/siteUrl';
 import { amazonOffer } from '../../lib/amazonPriceStore.mjs';
-import { MARKET_CONFIG, fmtMarketPrice } from '../../lib/amazonMarket.mjs';
+import { MARKET_CONFIG, fmtMarketPrice, amazonDpUrl } from '../../lib/amazonMarket.mjs';
 import prixSuivis from '../../data/promos/prix-suivis.json';
 
 type CardLang = 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
@@ -31,7 +31,7 @@ const ui = L[lang] || L.fr;
 const offer = product.asin ? amazonOffer(market, product.asin) : null;
 const amazonHost = cfg.host.replace(/^www\./, '');
 const amazonLabel = market === 'fr' ? 'Amazon.fr' : amazonHost.charAt(0).toUpperCase() + amazonHost.slice(1);
-const href = product.asin ? `https://${cfg.host}/dp/${product.asin}?tag=${cfg.tag}` : '';
+const href = product.asin ? amazonDpUrl(product.asin, market) : '';
 
 const kick = product.kicker;
 const brand = kick.includes(' · ') ? kick.split(' · ', 2) : [kick, ''];

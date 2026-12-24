@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-19T13:52:32.682Z",
-  "pageCount": 1306,
+  "pageCount": 1305,
   "outbound": {
     "/about/": [
       {
@@ -3684,16 +3684,16 @@
     ],
     "/en/brands/": [
       {
-        "href": "/en/contact/",
-        "title": "Contact"
-      },
-      {
         "href": "/en/smart-home/error/homey-mini-bootloop-usb/",
         "title": "Homey Mini — LED rouge fixe, bootloop (alimentation USB-C)"
       },
       {
         "href": "/en/when-to-start-coding-with-kids/",
         "title": "When to start coding with kids: age guide (2026)"
+      },
+      {
+        "href": "/en/smart-home/which-esp32-board-for-smart-home/",
+        "title": "Which ESP32 board for smart home: classic, S3, C3, C6 or H2?"
       }
     ],
     "/en/buying-guides/": [
@@ -3848,20 +3848,6 @@
       {
         "href": "/en/python-intermediate-course/",
         "title": "Intermediate Python: six lessons"
-      }
-    ],
-    "/en/contact/": [
-      {
-        "href": "/en/sajuworlds-review-ai-game-maker-kids/",
-        "title": "SajuWorlds review (2026): hands-on test of the AI 3D game maker for kids"
-      },
-      {
-        "href": "/en/stem-lab-3d-printer-2026-2027/",
-        "title": "STEM lab and fablab: wait for the Creality K3 or the Bambu H3C?"
-      },
-      {
-        "href": "/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/",
-        "title": "Smart-home protocols: Zigbee, Wi-Fi, Thread, Matter"
       }
     ],
     "/en/create-mblock-account/": [
@@ -4832,16 +4818,16 @@
     ],
     "/en/partners/": [
       {
-        "href": "/en/mbot2-vs-sphero-bolt-plus/",
-        "title": "mBot2 vs Sphero BOLT+: 2026 comparison"
-      },
-      {
         "href": "/en/robot-gift-for-a-10-year-old/",
         "title": "Robot gift for a 10-year-old: Christmas 2026 shortlist"
       },
       {
         "href": "/en/elegoo-brand/",
         "title": "ELEGOO: our take on the brand (Arduino robot kits)"
+      },
+      {
+        "href": "/en/programming-gifts-for-teens/",
+        "title": "Programming gifts for teens: Christmas 2026 shortlist"
       }
     ],
     "/en/partnership/": [
@@ -20440,23 +20426,19 @@
     ],
     "/uk/brands/": [
       {
-        "href": "/uk/contact/",
-        "title": "Contact"
-      },
-      {
         "href": "/uk/smart-home/error/homey-mini-bootloop-usb/",
         "title": "Homey Mini Bootloop USB"
       },
       {
         "href": "/uk/when-to-start-coding-with-kids/",
         "title": "When TO Start Coding With Kids"
+      },
+      {
+        "href": "/uk/smart-home/which-esp32-board-for-smart-home/",
+        "title": "Which Esp32 Board FOR Smart Home"
       }
     ],
     "/ca/brands/": [
-      {
-        "href": "/ca/contact/",
-        "title": "Contact"
-      },
       {
         "href": "/ca/smart-home/error/homey-mini-bootloop-usb/",
         "title": "Homey Mini Bootloop USB"
@@ -20464,6 +20446,10 @@
       {
         "href": "/ca/when-to-start-coding-with-kids/",
         "title": "When TO Start Coding With Kids"
+      },
+      {
+        "href": "/ca/smart-home/which-esp32-board-for-smart-home/",
+        "title": "Which Esp32 Board FOR Smart Home"
       }
     ],
     "/uk/buying-guides/": [
@@ -20772,34 +20758,6 @@
       {
         "href": "/ca/python-intermediate-course/",
         "title": "Python Intermediate Course"
-      }
-    ],
-    "/uk/contact/": [
-      {
-        "href": "/uk/sajuworlds-review-ai-game-maker-kids/",
-        "title": "Sajuworlds Review AI Game Maker Kids"
-      },
-      {
-        "href": "/uk/stem-lab-3d-printer-2026-2027/",
-        "title": "Stem LAB 3D Printer 2026 2027"
-      },
-      {
-        "href": "/uk/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/",
-        "title": "Smart Home Protocols Zigbee Wifi Thread Matter"
-      }
-    ],
-    "/ca/contact/": [
-      {
-        "href": "/ca/sajuworlds-review-ai-game-maker-kids/",
-        "title": "Sajuworlds Review AI Game Maker Kids"
-      },
-      {
-        "href": "/ca/stem-lab-3d-printer-2026-2027/",
-        "title": "Stem LAB 3D Printer 2026 2027"
-      },
-      {
-        "href": "/ca/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/",
-        "title": "Smart Home Protocols Zigbee Wifi Thread Matter"
       }
     ],
     "/uk/create-mblock-account/": [
@@ -29612,7 +29570,7 @@
     ]
   },
   "stats": {
-    "pagesWithSupplement": 1920,
+    "pagesWithSupplement": 1917,
     "b09InKnown": 55
   }
 }

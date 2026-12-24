@@ -62,6 +62,9 @@ RewriteRule ^us/(.+)$ https://robot-educatif.info/en/$1 [R=301,L]
 	# Pages WordPress auteur / contact
 	RewriteRule ^author/[^/]+/?$ /about/ [R=301,L,NC]
 	RewriteRule ^contact-us/?$ /contact/ [R=301,L,NC]
+	RewriteRule ^en/contact/?$ https://robot-educatif.info/contact/ [R=301,L,NC]
+	RewriteRule ^uk/contact/?$ https://robot-educatif.info/contact/ [R=301,L,NC]
+	RewriteRule ^ca/contact/?$ https://robot-educatif.info/contact/ [R=301,L,NC]
 
 	# ---------------------------------------------------------------------------
 	# Anciennes catégories WordPress /category/… : correspondances explicites
