@@ -533,7 +533,7 @@ export function cleDeduplication(mid, marque, nom, url) {
   return `${fam}|${base || normaliserTexte(nom).slice(0, 80)}`;
 }
 
-function scoreRepresentant(c) {
+export function scoreRepresentant(c) {
   let s = 0;
   if (c.image) s += 1000;
   if (c.devise === 'EUR') s += 200;
@@ -563,6 +563,13 @@ function parseArgs(argv) {
     config: '',
     max: null,
     maxParMarque: null,
+    parPays: false,
+    paysPartenaires: '',
+    partenairesFile: '',
+    fluxFile: '',
+    affid: '',
+    liensFile: '',
+    candidatsBoutiquesFile: '',
   };
   for (let i = 2; i < argv.length; i++) {
     const a = argv[i];
@@ -572,6 +579,13 @@ function parseArgs(argv) {
     else if (a === '--config') out.config = path.resolve(argv[++i] || '');
     else if (a === '--max') out.max = Number(argv[++i]);
     else if (a === '--max-par-marque') out.maxParMarque = Number(argv[++i]);
+    else if (a === '--par-pays') out.parPays = true;
+    else if (a === '--pays-partenaires') out.paysPartenaires = path.resolve(argv[++i] || '');
+    else if (a === '--partenaires') out.partenairesFile = path.resolve(argv[++i] || '');
+    else if (a === '--flux') out.fluxFile = path.resolve(argv[++i] || '');
+    else if (a === '--affid') out.affid = String(argv[++i] || '').trim();
+    else if (a === '--liens') out.liensFile = path.resolve(argv[++i] || '');
+    else if (a === '--candidats-boutiques') out.candidatsBoutiquesFile = path.resolve(argv[++i] || '');
   }
   if (!out.historique) out.historique = path.join(out.site, 'public/cron/historique.json');
   if (!out.outFile) out.outFile = path.join(out.site, 'public/produits-phares.json');
@@ -728,7 +742,7 @@ function cheminProduitSignificatif(url) {
   }
 }
 
-function classerCitationProduit(produit, citations) {
+export function classerCitationProduit(produit, citations) {
   const pagesProduit = new Set();
 
   if (cheminProduitSignificatif(produit.pageProduit)) {
@@ -1076,13 +1090,15 @@ function normaliserConfig(brut, cli) {
     marquesExclues: new Set(
       (Array.isArray(brut.marquesExclues) ? brut.marquesExclues : []).map((m) => normaliserTexte(m)),
     ),
+    themeAlternatif: Array.isArray(brut.themeAlternatif) ? brut.themeAlternatif.map(String) : [],
+    ignorerThemeSite: Boolean(brut.ignorerThemeSite),
   };
   if (cli.max != null && Number.isFinite(cli.max)) cfg.maxProduits = Math.min(30, Math.max(1, cli.max));
   if (cli.maxParMarque != null && Number.isFinite(cli.maxParMarque)) cfg.maxParMarque = Math.max(1, cli.maxParMarque);
   return cfg;
 }
 
-function eligibleBrut(produit, cle, ctx) {
+export function eligibleCandidatHistorique(produit, cle, ctx) {
   const { midsAutorises, exclureParMid, maj, config, siteId, concerneLeSite } = ctx;
   const mid = String(produit.mid || '');
   if (!midsAutorises.has(mid)) return null;
@@ -1115,7 +1131,11 @@ function eligibleBrut(produit, cle, ctx) {
   if (estHorsSujetNom(produit.nom) && !epingle) return null;
   if (estFluxCorrompuOuPrixAberrant(produit.nom, prix) && !epingle) return null;
 
-  const pertinence = evaluerPertinenceSite(produit.nom, prix, siteId, concerneLeSite);
+  const evalPert =
+    typeof ctx.evaluerPertinence === 'function'
+      ? ctx.evaluerPertinence
+      : (nom, px) => evaluerPertinenceSite(nom, px, siteId, concerneLeSite);
+  const pertinence = evalPert(produit.nom, prix);
   if (!epingle && !pertinence.retenu) return null;
   if (!epingle && mid === MID_GEekom_FR && !estGeekomMiniPc(produit.nom)) return null;
   if (!epingle && GENERALISTE_MIDS.has(mid) && pertinence.tier !== 1 && pertinence.tier !== 2) return null;
@@ -1140,6 +1160,7 @@ function eligibleBrut(produit, cle, ctx) {
     motifPrix,
     dateReleve,
     langue: produit.langue || '',
+    marche: produit.marche || '',
     epingle,
     pertinence,
     boutiqueEtrangere: marche.boutiqueEtrangere,
@@ -1147,13 +1168,13 @@ function eligibleBrut(produit, cle, ctx) {
   };
 }
 
-function prioriteRaison(type) {
+export function prioriteRaison(type) {
   if (type === 'epingle') return 0;
   if (type === 'produit-cite') return 1;
   return 2;
 }
 
-function scoreClassement(c) {
+export function scoreClassement(c) {
   let s = c.score;
   if (c.raison.type === 'marque-citee') s += 15;
   const tier = c.pertinence?.tier || 0;
@@ -1280,7 +1301,7 @@ export async function genererProduitsPhares(options) {
 
   await lireHistoriqueStream(historiquePath, (cle, produit, majFlux) => {
     ctx.maj = majFlux || ctx.maj;
-    const row = eligibleBrut(produit, cle, ctx);
+    const row = eligibleCandidatHistorique(produit, cle, ctx);
     if (row) candidats.push(row);
   }).then((info) => {
     maj = info.maj;
@@ -1327,6 +1348,14 @@ export async function genererProduitsPhares(options) {
 
 async function main() {
   const cli = parseArgs(process.argv);
+  if (cli.parPays) {
+    const { genererProduitsPharesParPays } = await import('./produits-phares-par-pays.mjs');
+    const publication = await genererProduitsPharesParPays({ cli, siteDir: cli.site });
+    console.error(
+      `produits-phares (par-pays): ${publication.statistiques.produitsRetenus} produits, ${publication.statistiques.couplesPartenairePays} couples → ${cli.outFile}`,
+    );
+    return;
+  }
   const { affid, partenaires, concerneLeSite, horsTheme, siteName } = await chargerModulesSite(cli.site);
   const publication = await genererProduitsPhares({
     siteDir: cli.site,
