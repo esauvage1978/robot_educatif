@@ -60,9 +60,8 @@ function cleanAmazonUrl(url) {
 	return { url: u, changed };
 }
 
-/** Ids US hors prod, suppression explicite autorisée (revue v3). */
+/** Ids hors prod, suppression explicite autorisée (revue v3). Ne pas supprimer les ids canoniques sha1(URL tag site). */
 const REMOVABLE_IDS = [
-	'az-us-1ff0be97a8',
 	// Homepages Awin erronées (mauvais marchand ou affid) — ne pas réintroduire.
 	'aw-113876-bbaf77a8c5',
 	'aw-11447-65e3029c78',

@@ -1,7 +1,7 @@
 ---
 import productsData from '../../data/products.json';
 import { amazonOffer } from '../../lib/amazonPriceStore.mjs';
-import { MARKET_CONFIG } from '../../lib/amazonMarket.mjs';
+import { amazonDpUrl, MARKET_CONFIG } from '../../lib/amazonMarket.mjs';
 import { productAffiliateHref } from '../../lib/productGoUrl.mjs';
 import RxmSectionTitle from './RxmSectionTitle.astro';
 import { withBase } from '../../lib/siteUrl';
@@ -29,7 +29,13 @@ const p = fromCatalog as {
 	pros?: string[];
 };
 const offer = p.asin ? amazonOffer(market, p.asin) : null;
-const amazonHref = p.asin ? productAffiliateHref(p.asin, market) : '';
+const amazonHref = p.asin
+	? productAffiliateHref({
+			productId,
+			market,
+			fallbackHref: amazonDpUrl(p.asin, market),
+		})
+	: '';
 const img = p.image?.startsWith('/') ? p.image : `/images/products/${productId}.webp`;
 const iconIds = ['i-kid', 'i-star', 'i-info', 'i-check'];
 const UI: Record<string, string> = {

@@ -85,6 +85,7 @@ const STEPS = [
 	{ label: "verify-go-table-awin (final)", fn: () => node("verify-go-table-awin.mjs") },
 	{ label: "emit-go-table-php", fn: () => node("emit-go-table-php.mjs", dist, "--site", GO_SITE) },
 	{ label: "verify-go-legacy-dist", fn: () => node("verify-go-legacy-dist.mjs", dist) },
+	{ label: "verify-zero-direct-amazon-dist", fn: () => node("verify-zero-direct-amazon-dist.mjs", dist) },
 	{ label: "verify-amazon-anglo-dist", fn: () => node("verify-amazon-anglo-dist.mjs", dist) },
 	{ label: "verify-sitemap-live-coverage", fn: () => node("verify-sitemap-live-coverage.mjs", dist) },
 	{ label: "audit-maillage-dist", fn: () => node("audit-maillage-dist.mjs", dist, "--strict") },
