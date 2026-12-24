@@ -74,11 +74,9 @@ const extraLinks = [
 			<b>{brand}</b>
 		</div>
 	)}
-	<div>
-		<h3 class="pname">
-			{name}
-			{badge && <span class="rxm-badge">{badge}</span>}
-		</h3>
+	<div class="rx-pick-head">
+		<h3 class="pname">{name}</h3>
+		{badge && <p class="rxm-badge">{badge}</p>}
 	</div>
 	<a class="rx-pick-img" href={imgHref} target="_blank" rel={imageRel}>
 		<img src={imgSrc} alt={imageAlt} width="600" height="600" loading="lazy" decoding="async" data-nozoom />
@@ -94,7 +92,12 @@ const extraLinks = [
 	<div class="cmp-foot">
 		{priceLabel && (
 			<span class="price">
-				<b>{priceLabel}</b>
+				<svg aria-hidden="true">
+					<use href="#rxc-i-tag" />
+				</svg>
+				<span>
+					<b>{priceLabel}</b>
+				</span>
 			</span>
 		)}
 		{when && <span class="when">{when}</span>}

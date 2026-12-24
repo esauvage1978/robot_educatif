@@ -26,6 +26,7 @@ import ShareBarVisuel from '../components/ShareBarVisuel.astro';
 import FollowBlock from '../components/FollowBlock.astro';
 import PinterestShare from '../components/PinterestShare.astro';
 import EditorialReadAlso from '../components/EditorialReadAlso.astro';
+import GtReadAlsoRxm from '../components/guide-rxm/GtReadAlsoRxm.astro';
 import GscIntentCta from '../components/GscIntentCta.astro';
 import ChooseRobotBox from '../components/ChooseRobotBox.astro';
 import { CHOOSE_ROBOT_SLUGS } from '../lib/chooseRobotLinks';
@@ -353,22 +354,17 @@ const compareIntroFr =
 					</div>
 				)}
 				{showGuideBlocks && guide.faq.length > 0 && <GuideRxmFaq title={guide.faqTitle} items={guide.faq} />}
-				<section class="gt-readalso" aria-labelledby="gt-readalso-title">
-					<h2 id="gt-readalso-title" class="gt-h2">{guide.readAlsoTitle}</h2>
-					<ul class="gt-readalso__grid">
-						{guide.readAlso.map((r) => (
-							<li>
-								<a class="gt-readalso__card" href={withBase(r.href)}>
-									{r.image && (
-										<img src={withBase(r.image)} alt="" width="1200" height="630" loading="lazy" decoding="async" />
-									)}
-									<span class="gt-readalso__title">{r.title}</span>
-									<span class="gt-readalso__text">{r.text}</span>
-								</a>
-							</li>
-						))}
-					</ul>
-					<EditorialReadAlso pathname={articlePath} />
+				<GtReadAlsoRxm
+					title={guide.readAlsoTitle}
+					cards={guide.readAlso.map((r) => ({
+						href: r.href,
+						title: r.title,
+						image: r.image,
+						text: r.text,
+					}))}
+				/>
+				<EditorialReadAlso pathname={articlePath} />
+				<section class="gt-readalso gt-readalso--tail" aria-label={UI.related}>
 					{relatedLinks.length > 0 && (
 						<div class="gt-related">
 							<h3 class="gt-related__title">{UI.related}</h3>

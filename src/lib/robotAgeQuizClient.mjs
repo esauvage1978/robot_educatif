@@ -12,7 +12,8 @@ function renderGoButtons(r, ui) {
 	return (r.goLinks || [])
 		.map((href, i) => {
 			const label = i === 0 ? ui.amazonCta : ui.partnerCta;
-			return `<a class="rqz-go${i === 0 ? ' rqz-go--primary' : ''}" href="${escapeHtml(href)}" target="_blank" rel="sponsored nofollow noopener">${escapeHtml(label)}</a>`;
+			const cls = i === 0 ? 'cta y rqz-amazon' : 'cta v rqz-partner';
+			return `<a class="${cls}" href="${escapeHtml(href)}" target="_blank" rel="sponsored nofollow noopener">${escapeHtml(label)}</a>`;
 		})
 		.join(' ');
 }
@@ -22,6 +23,10 @@ function renderResultCard(r, ui) {
 		? `<div class="rqz-pick__media"><img src="${escapeHtml(r.image)}" alt="" width="320" height="320" loading="lazy" decoding="async" /></div>`
 		: '';
 	const badge = r.badge ? `<span class="rqz-pick__badge">${escapeHtml(r.badge)}</span>` : '';
+	const price =
+		r.priceLabel
+			? `<p class="rqz-pick__price price"><svg viewBox="0 0 24 24" aria-hidden="true" class="price-ico"><use href="#rxc-i-tag" /></svg><strong>${escapeHtml(r.priceLabel)}</strong>${r.priceDate ? `<span class="price-date"> · ${escapeHtml(ui.releveLabel)} ${escapeHtml(r.priceDate)}</span>` : ''}</p>`
+			: '';
 	const goes = renderGoButtons(r, ui);
 	return `<article class="rqz-pick">
 		${img}
@@ -29,9 +34,10 @@ function renderResultCard(r, ui) {
 			${badge}
 			<h4 class="rqz-pick__title">${escapeHtml(r.name)}</h4>
 			<p class="rqz-pick__summary">${escapeHtml(r.summary)}</p>
+			${price}
 			<p class="rqz-pick__meta"><span class="rqz-chip">${escapeHtml(ui.agesLabel)} · ${escapeHtml(r.ages)}</span><span class="rqz-chip">${escapeHtml(ui.langsLabel)} · ${escapeHtml(r.langs)}</span></p>
 			<div class="rqz-pick__actions">
-				<a class="rqz-cta rqz-cta--guide" href="${escapeHtml(r.href)}">${escapeHtml(ui.guideCta)}</a>
+				<a class="cta v rqz-guide" href="${escapeHtml(r.href)}">${escapeHtml(ui.guideCta)}</a>
 				${goes}
 			</div>
 		</div>

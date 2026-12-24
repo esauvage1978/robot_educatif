@@ -1,10 +1,15 @@
 ---
 /**
- * Grille de cartes article partagée (même markup que GuideArticleLayout « À lire aussi »).
+ * Grille « À lire aussi » — délègue au bloc RXM unifié (ac-grid).
  */
-import { withBase } from '../lib/siteUrl';
-import { withImageVersion } from '../lib/imageVersion';
-import FormattedDate from './FormattedDate.astro';
+import GtReadAlsoRxm from './guide-rxm/GtReadAlsoRxm.astro';
+
+interface GtReadAlsoCard {
+	href: string;
+	title: string;
+	image?: string;
+	text?: string;
+}
 
 export interface ArticleCardItem {
 	href: string;
@@ -17,71 +22,20 @@ export interface ArticleCardItem {
 
 interface Props {
 	items: ArticleCardItem[];
+	title?: string;
 	class?: string;
 }
 
-const { items, class: className = '' } = Astro.props;
-const FALLBACK = '/images/mascotte/b0t-idee.webp';
+const { items, title = 'À lire aussi', class: className = '' } = Astro.props;
 
-function resolveImg(src: string | undefined) {
-	if (!src?.trim()) return withBase(FALLBACK);
-	if (/^https?:\/\//i.test(src)) return src;
-	const rel = src.startsWith('/') ? src : `/${src}`;
-	return withImageVersion(withBase(rel));
-}
-
-function parseDate(d: Date | string | undefined) {
-	if (!d) return null;
-	if (d instanceof Date) return d;
-	const t = Date.parse(String(d));
-	return Number.isFinite(t) ? new Date(t) : null;
-}
+const cards: GtReadAlsoCard[] = items.map((item) => ({
+	href: item.href,
+	title: item.titre,
+	image: item.image,
+	text: item.description,
+}));
 ---
 
-<div class:list={['guide-tpl', 'gt-readalso-card-grid', className]}>
-	<ul class="gt-readalso__grid">
-		{items.map((item) => {
-			const when = parseDate(item.date);
-			return (
-				<li>
-					<a class="gt-readalso__card" href={withBase(item.href)}>
-						<img src={resolveImg(item.image)} alt="" width="1200" height="630" loading="lazy" decoding="async" />
-						{(item.category || when) && (
-							<p class="gt-readalso__meta">
-								{item.category && <span class="gt-readalso__cat">{item.category}</span>}
-								{when && (
-									<time class="gt-readalso__date" datetime={when.toISOString()}>
-										<FormattedDate date={when} />
-									</time>
-								)}
-							</p>
-						)}
-						<span class="gt-readalso__title">{item.titre}</span>
-						{item.description && <span class="gt-readalso__text">{item.description}</span>}
-					</a>
-				</li>
-			);
-		})}
-	</ul>
+<div class:list={[className]}>
+	<GtReadAlsoRxm title={title} cards={cards} />
 </div>
-
-<style>
-	.gt-readalso-card-grid .gt-readalso__meta {
-		display: flex;
-		flex-wrap: wrap;
-		align-items: center;
-		gap: 0.35rem 0.65rem;
-		margin: 0;
-		padding: 0.45rem 1rem 0;
-		font-size: 0.82rem;
-		line-height: 1.35;
-		color: var(--gt-muted, #56645c);
-	}
-	.gt-readalso-card-grid .gt-readalso__cat {
-		font-weight: 700;
-		color: var(--gt-green-2, #2f6b4f);
-	}
-	.gt-readalso-card-grid .gt-readalso__date {
-		font-weight: 600;
-	}
-</style>

@@ -52,7 +52,10 @@ export async function catalogForMarket(market, locale) {
 			}
 			const currencyOk = !row.devise || row.devise === cfg.currency;
 			if (!releveFrais(meta.releve)) {
-				clone.priceRange = '';
+				if (cfg.showPrices && market !== 'us' && currencyOk && !clone.amazonIndispo && row.prix != null) {
+					clone.priceRange = fmtMarketPrice(row.prix, market);
+					clone.prixReleveLe = meta.releveAffichage || clone.prixReleveLe;
+				}
 			} else if (cfg.showPrices && market !== 'us' && currencyOk) {
 				if (!clone.amazonIndispo && row.prix != null) {
 					clone.priceRange = fmtMarketPrice(row.prix, market);
