@@ -43,7 +43,7 @@ function checkCatalog(path, label) {
 	if (styleLen(html) < minStyleBytes) {
 		errors.push(`${label}: bloc <style> ${styleLen(html)} octets (< ${minStyleBytes})`);
 	}
-	for (const m of ['"@type":"BreadcrumbList"', 'shpc-hero', 'shpc-grid', 'data-shpc-catalog']) {
+	for (const m of ['"@type":"BreadcrumbList"', 'ph-head', 'shpc-hero', 'shpc-grid', 'data-shpc-catalog']) {
 		if (!html.includes(m)) errors.push(`${label}: manque « ${m} »`);
 	}
 	checkInternalLinks(html, label);

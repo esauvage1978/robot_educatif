@@ -36,18 +36,22 @@ const categoriesJson = JSON.stringify(USE_CASE_CATEGORIES);
 const slugMapJson = JSON.stringify(USE_CASE_ID_TO_SLUG);
 ---
 
-<section class="shpc-hero" aria-labelledby="shpc-hero-title">
-	<p class="shpc-kicker">{useCaseCount} projets domotiques documentés</p>
-	<h1 id="shpc-hero-title">Quel projet domotique souhaitez-vous réaliser ?</h1>
-	<p class="shpc-lead">
-		Éclairage intelligent, volets connectés, chauffage automatisé, sécurité ou économies d'énergie : choisissez votre
-		projet et découvrez le matériel nécessaire, le budget et toutes les étapes pour le réaliser.
-	</p>
-	<p class="shpc-muted">
-		Avant de câbler des capteurs loin du coordinateur : testez la couverture avec notre{' '}
-		<a href={withBase('/domotique/simulateur-couverture-zigbee/')}>simulateur de couverture Zigbee / Wi-Fi</a>.
-	</p>
-</section>
+<div class="ph-head shpc-hero" role="banner" aria-labelledby="shpc-hero-title">
+	<div class="ttl">
+		<div class="rxm-ph-kicker">
+			<span class="category-badge">{useCaseCount} projets domotiques documentés</span>
+		</div>
+		<h1 id="shpc-hero-title">Quel projet domotique souhaitez-vous réaliser ?</h1>
+		<span class="sub">
+			Éclairage, volets, chauffage, sécurité ou économies d’énergie : filtrez les {useCaseCount} tutoriels et ouvrez la fiche
+			complète (schéma, budget, Home Assistant).
+		</span>
+	</div>
+</div>
+<p class="shpc-lead-note">
+	Avant de câbler des capteurs loin du coordinateur : testez la couverture avec notre{' '}
+	<a href={withBase('/domotique/simulateur-couverture-zigbee/')}>simulateur de couverture Zigbee / Wi-Fi</a>.
+</p>
 
 <section class="shpc-beginner" aria-labelledby="shpc-beginner-title">
 	<h2 id="shpc-beginner-title">Projets pour débuter (sans travaux 230 V complexes)</h2>
@@ -60,6 +64,7 @@ const slugMapJson = JSON.stringify(USE_CASE_ID_TO_SLUG);
 
 <DomotiqueEssentials2026 />
 
+<div class="rx shpc-catalog-wrap">
 <div
 	class="shpc-catalog"
 	data-shpc-catalog
@@ -122,7 +127,7 @@ const slugMapJson = JSON.stringify(USE_CASE_ID_TO_SLUG);
 	<div class="shpc-grid" data-shpc-grid>
 		{cards.map((c) => (
 			<article
-				class="shpc-card"
+				class="shpc-card cmp-c"
 				data-shpc-card
 				data-id={c.id}
 				data-category={c.category}
@@ -134,7 +139,7 @@ const slugMapJson = JSON.stringify(USE_CASE_ID_TO_SLUG);
 				data-beginner={c.beginner ? '1' : '0'}
 			>
 				<span class="shpc-card-emoji" aria-hidden="true">{c.emoji}</span>
-				<span class="shpc-badge">{USE_CASE_CATEGORIES.find((x) => x.id === c.category)?.label ?? c.category}</span>
+				<span class="shpc-badge chip">{USE_CASE_CATEGORIES.find((x) => x.id === c.category)?.label ?? c.category}</span>
 				<h2 class="shpc-card-title">
 					<a href={c.path}>{c.title}</a>
 				</h2>
@@ -150,15 +155,16 @@ const slugMapJson = JSON.stringify(USE_CASE_ID_TO_SLUG);
 					{c.techs.includes('maker-esp32') && <span class="shpc-tech">ESPHome</span>}
 				</div>
 				<div class="shpc-card-actions">
-					<a class="shpc-cta" href={c.path}>Voir le tutoriel &amp; schéma →</a>
-					<a class="shpc-kit" href={`${c.path}#materiel`} data-placement="shpc_kit_materiel">🛒 Kit matériel</a>
+					<a class="cta m shpc-cta" href={c.path}>Voir le tutoriel &amp; schéma →</a>
+					<a class="cta y shpc-kit" href={`${c.path}#materiel`} data-placement="shpc_kit_materiel">🛒 Kit matériel</a>
 				</div>
 			</article>
 		))}
 	</div>
 </div>
+</div>
 
-<section class="shpc-editorial" aria-labelledby="shpc-choose-title">
+<section class="shpc-editorial rx-prose" aria-labelledby="shpc-choose-title">
 	<h2 id="shpc-choose-title">Comment choisir son premier projet domotique ?</h2>
 	<p>
 		Commencez par un besoin concret (notification de courrier, fin de cycle lave-linge, veilleuses éteintes la nuit) plutôt
@@ -296,32 +302,38 @@ const slugMapJson = JSON.stringify(USE_CASE_ID_TO_SLUG);
 </script>
 
 <style is:global>
-	.shpc-hero {
-		margin: 0 0 2rem;
-		padding: 1.75rem 1.25rem;
-		border-radius: 14px;
-		background: linear-gradient(135deg, #0f766e 0%, #0b1f2a 100%);
-		color: #f8fafc;
-	}
-	.shpc-hero h1 {
-		color: #f8fafc;
-	}
-	.shpc-kicker {
-		font-size: 0.85rem;
-		font-weight: 700;
-		text-transform: uppercase;
-		letter-spacing: 0.04em;
-		color: #f8fafc;
+	/* Bandeau titre : styles de fond dans rxm-v1.css (.catalog-pilot .ph-head) */
+	.catalog-pilot .ph-head.shpc-hero .rxm-ph-kicker .category-badge {
+		display: inline-block;
 		margin: 0 0 0.5rem;
+		padding: 0.28rem 0.7rem;
+		font: 800 0.78rem var(--f-body, 'Nunito', system-ui), sans-serif;
+		text-transform: uppercase;
+		letter-spacing: 0.06em;
+		background: var(--mint, #48e5cb);
+		color: var(--ink, #101c32);
+		border-radius: 999px;
+		border: 0;
 	}
-	.shpc-lead {
+	.shpc-lead-note {
+		margin: 0 0 1.75rem;
+		font: 600 0.92rem/1.5 var(--f-body, 'Nunito', system-ui), sans-serif;
+		color: var(--muted, #5a6b82);
 		max-width: 52rem;
-		line-height: 1.55;
-		margin: 0;
-		color: #f8fafc;
+	}
+	.shpc-lead-note a {
+		color: var(--mint-strong, #087c73);
+		font-weight: 800;
 	}
 	.shpc-beginner {
 		margin-bottom: 2rem;
+	}
+	.shpc-beginner h2 {
+		font-family: var(--f-head, 'Baloo 2', system-ui), sans-serif;
+		color: var(--ink, #101c32);
+	}
+	.shpc-muted {
+		color: var(--muted, #5a6b82);
 	}
 	.shpc-quick-links {
 		display: flex;
@@ -331,7 +343,11 @@ const slugMapJson = JSON.stringify(USE_CASE_ID_TO_SLUG);
 		padding: 0;
 	}
 	.shpc-quick-links a {
-		font-weight: 600;
+		font-weight: 700;
+		color: var(--mint-strong, #087c73);
+	}
+	.shpc-catalog-wrap {
+		margin-bottom: 0.5rem;
 	}
 	.shpc-toolbar {
 		margin-bottom: 1.25rem;
@@ -340,9 +356,11 @@ const slugMapJson = JSON.stringify(USE_CASE_ID_TO_SLUG);
 		width: 100%;
 		max-width: 36rem;
 		padding: 0.65rem 0.85rem;
-		border-radius: 8px;
-		border: 1px solid var(--surface-border, #cbd5e1);
+		border-radius: 10px;
+		border: 1px solid var(--line, #e3e9f0);
 		margin-bottom: 0.75rem;
+		font: 600 0.95rem var(--f-body, 'Nunito', system-ui), sans-serif;
+		color: var(--text, #2b3a52);
 	}
 	.shpc-filter-row {
 		display: flex;
@@ -353,26 +371,32 @@ const slugMapJson = JSON.stringify(USE_CASE_ID_TO_SLUG);
 	.shpc-filter-row label {
 		display: flex;
 		flex-direction: column;
-		font-size: 0.82rem;
-		font-weight: 600;
+		font: 700 0.82rem var(--f-body, 'Nunito', system-ui), sans-serif;
+		color: var(--ink, #101c32);
 		gap: 0.25rem;
 	}
 	.shpc-filter-row select {
-		padding: 0.4rem 0.5rem;
-		border-radius: 6px;
+		padding: 0.45rem 0.55rem;
+		border-radius: 8px;
+		border: 1px solid var(--line, #e3e9f0);
+		font: 600 0.9rem var(--f-body, 'Nunito', system-ui), sans-serif;
 	}
 	.shpc-reset {
 		padding: 0.45rem 0.85rem;
-		border-radius: 8px;
-		border: 1px solid #0f766e;
-		background: transparent;
-		color: #0f766e;
-		font-weight: 700;
+		border-radius: 999px;
+		border: 1px solid var(--line, #e3e9f0);
+		background: var(--paper, #fff);
+		color: var(--ink, #101c32);
+		font: 800 0.82rem var(--f-body, 'Nunito', system-ui), sans-serif;
 		cursor: pointer;
 	}
-	
+	.shpc-reset:hover {
+		border-color: var(--mint-strong, #087c73);
+		color: var(--mint-strong, #087c73);
+	}
 	.shpc-meta {
-		font-size: 0.9rem;
+		font: 600 0.9rem var(--f-body, 'Nunito', system-ui), sans-serif;
+		color: var(--muted, #5a6b82);
 		margin: 0.75rem 0 0;
 	}
 	.shpc-grid {
@@ -380,47 +404,56 @@ const slugMapJson = JSON.stringify(USE_CASE_ID_TO_SLUG);
 		grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
 		gap: 1.25rem;
 	}
-	.shpc-card {
-		display: flex;
-		flex-direction: column;
+	.shpc-card.cmp-c {
 		gap: 0.5rem;
 		padding: 1.15rem;
-		border-radius: 12px;
-		border: 1px solid var(--surface-border, #e2e8f0);
-		background: var(--surface, #fff);
 	}
 	.shpc-card[hidden] {
 		display: none !important;
 	}
 	.shpc-card-emoji {
 		font-size: 1.75rem;
+		line-height: 1;
 	}
 	.shpc-badge {
 		align-self: flex-start;
+	}
+	.shpc-badge.chip,
+	.shpc-badge {
 		font-size: 0.72rem;
-		font-weight: 700;
+		font-weight: 800;
 		text-transform: uppercase;
 		padding: 0.2rem 0.5rem;
 		border-radius: 999px;
-		background: #ccfbf1;
-		color: #0f766e;
+		background: var(--mint-soft, #e1faf5);
+		color: var(--mint-strong, #087c73);
 	}
-	
 	.shpc-card-title {
 		font-size: 1.05rem;
 		margin: 0;
 		line-height: 1.3;
+		font-family: var(--f-head, 'Baloo 2', system-ui), sans-serif;
+	}
+	.shpc-card-title a {
+		color: var(--ink, #101c32);
+		text-decoration: none;
+	}
+	.shpc-card-title a:hover {
+		color: var(--mint-strong, #087c73);
+		text-decoration: underline;
 	}
 	.shpc-card-desc {
 		font-size: 0.92rem;
 		margin: 0;
 		flex: 1;
+		color: var(--text, #2b3a52);
 	}
 	.shpc-card-meta {
 		list-style: none;
 		padding: 0;
 		margin: 0;
 		font-size: 0.85rem;
+		color: var(--text, #2b3a52);
 	}
 	.shpc-tech-badges {
 		display: flex;
@@ -431,22 +464,9 @@ const slugMapJson = JSON.stringify(USE_CASE_ID_TO_SLUG);
 		font-size: 0.72rem;
 		padding: 0.15rem 0.45rem;
 		border-radius: 6px;
-		background: #f1f5f9;
-	}
-	
-	.shpc-cta {
-		display: inline-block;
-		margin-top: 0.35rem;
-		padding: 0.55rem 0.9rem;
-		border-radius: 8px;
-		background: #0f766e;
-		color: #fff !important;
+		background: var(--mint-pale, #c9f5ec);
+		color: var(--ink, #101c32);
 		font-weight: 700;
-		text-align: center;
-		text-decoration: none;
-	}
-	.shpc-cta:hover {
-		filter: brightness(1.08);
 	}
 	.shpc-card-actions {
 		display: flex;
@@ -455,43 +475,18 @@ const slugMapJson = JSON.stringify(USE_CASE_ID_TO_SLUG);
 		align-items: center;
 		margin-top: 0.35rem;
 	}
-	.shpc-kit {
-		display: inline-flex;
-		align-items: center;
-		padding: 0.45rem 0.75rem;
-		border-radius: 8px;
-		font-size: 0.82rem;
-		font-weight: 700;
+	.shpc-card-actions .cta {
 		text-decoration: none;
-		border: 1.5px solid #c2410c;
-		color: #c2410c !important;
-		background: transparent;
+		font-size: 0.82rem;
 	}
-	.shpc-kit:hover {
-		background: rgba(194, 65, 12, 0.08);
-	}
-	
 	.shpc-editorial {
 		margin-top: 3rem;
 	}
 	.shpc-faq details {
 		margin-bottom: 0.75rem;
-	}
-	.shpc-muted {
-		color: rgb(var(--gray-dark, 100 116 139));
-	}
-	.shpc-hero .shpc-muted {
-		margin-top: 0.85rem;
-		color: #e2e8f0;
-		line-height: 1.55;
-	}
-	.shpc-hero .shpc-muted a {
-		color: #fff;
-		font-weight: 700;
-		text-decoration: underline;
-		text-underline-offset: 3px;
-	}
-	.shpc-hero .shpc-muted a:hover {
-		color: #c9f5ec;
+		border: 1px solid var(--line, #e3e9f0);
+		border-radius: var(--r-lg, 22px);
+		padding: 0.65rem 0.85rem;
+		background: #fff;
 	}
 </style>
