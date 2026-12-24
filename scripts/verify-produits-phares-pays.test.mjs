@@ -14,6 +14,8 @@ import {
   estPertinentHistoriqueTropAncien,
   estRedirectionVersAccueil,
   estUrlPrixHufAberrant,
+  est1piece1ampouleFauxPositifParPays,
+  estConsommable3dSeulParPays,
   evaluerAccessoireHomebothubParPays,
   evaluerPertinenceParPays,
   lireCandidatsBoutiques,
@@ -416,6 +418,172 @@ test('par pays : 1piece1ampoule bulb anglais et luminaires chantier', () => {
     cfg,
   );
   assert.equal(proj.retenu, true);
+});
+
+test('par pays : corrections 6 — Vevor hors thème et luminaires conservés', () => {
+  const cfg = {};
+  assert.equal(
+    est1piece1ampouleFauxPositifParPays(
+      'VEVOR Swedish Ladder Wall Gym, 9-Level Swedish Ladder Suspension Trainer',
+    ),
+    true,
+  );
+  assert.equal(
+    evaluerPertinenceParPays(
+      'VEVOR 3 Inch Front Leveling Lift Kit for Chevy Silverado',
+      89,
+      '1piece1ampoule',
+      () => true,
+      cfg,
+    ).retenu,
+    false,
+  );
+  assert.equal(
+    evaluerPertinenceParPays(
+      'VEVOR 3-Light LED Modern Vanity Light Fixtures Bathroom Wall Lighting',
+      49,
+      '1piece1ampoule',
+      () => true,
+      cfg,
+    ).retenu,
+    true,
+  );
+  const cfgExcl = { exclusMotifs: ['suspension trainer', 'lift kit'] };
+  assert.equal(
+    estEcarteParPays('VEVOR Suspension Trainer kit', false, cfgExcl),
+    true,
+  );
+});
+
+test('par pays : corrections 6 — clé couleurs NL et ordre des mots', () => {
+  const hangA = cleDeduplicationParPays('1', 'F', 'Hanglamp Muuto E27 wit', 'https://x/a');
+  const hangB = cleDeduplicationParPays('1', 'F', 'Muuto E27 Hanglamp, rood', 'https://x/b');
+  const hangC = cleDeduplicationParPays('1', 'F', 'Hanglamp Muuto E27 oranje', 'https://x/c');
+  assert.equal(hangA, hangB);
+  assert.equal(hangB, hangC);
+  const saturn4k = cleDeduplicationParPays('1', 'ELEGOO', 'ELEGOO Saturn 4K', 'https://x/p1');
+  const saturn4 = cleDeduplicationParPays('1', 'ELEGOO', 'ELEGOO Saturn 4', 'https://x/p2');
+  assert.notEqual(saturn4k, saturn4);
+});
+
+test('par pays : corrections 6 — variantes quasi-doublons', () => {
+  const biquA = cleDeduplicationParPays(
+    '1',
+    'BIQU',
+    'BIQU Hurakan Klipper 3D Printer US warehouse 110V',
+    'https://x/a',
+  );
+  const biquB = cleDeduplicationParPays(
+    '1',
+    'BIQU',
+    'BIQU Hurakan Klipper 3D Printer EU warehouse 230V Customization',
+    'https://x/b',
+  );
+  assert.equal(biquA, biquB);
+  const ankerA = cleDeduplicationParPays(
+    '1',
+    'Anker',
+    'Anker SOLIX Solarbank 2 E1600 AC （Inkl. MwSt)',
+    'https://x/a',
+  );
+  const ankerB = cleDeduplicationParPays(
+    '1',
+    'Anker',
+    'Anker SOLIX Solarbank 2 E1600 AC （0% MwSt.） Deutschland',
+    'https://x/b',
+  );
+  assert.equal(ankerA, ankerB);
+  const bluA = cleDeduplicationParPays('1', 'BLUETTI', 'BLUETTI AC180', 'https://x/a');
+  const bluB = cleDeduplicationParPays('1', 'BLUETTI', 'BLUETTI AC180+350W Solar', 'https://x/b');
+  const bluC = cleDeduplicationParPays('1', 'BLUETTI', 'AC180 × 2', 'https://x/c');
+  assert.equal(bluA, bluB);
+  assert.equal(bluA, bluC);
+  const imouA = cleDeduplicationParPays(
+    '1',
+    'Imou',
+    'IMOU Ranger Dual Dual Lens Indoor WiFi PT Security Camera',
+    'https://x/a',
+  );
+  const imouB = cleDeduplicationParPays(
+    '1',
+    'Imou',
+    'IMOU Ranger Dual Dual Lens Indoor WiFi PT Security Camera',
+    'https://x/b',
+  );
+  assert.equal(imouA, imouB);
+  const flapA = cleDeduplicationParPays(
+    '1',
+    'SureFlap',
+    'SureFlap Chatière commandée par puce électronique blanc',
+    'https://x/a',
+  );
+  const flapB = cleDeduplicationParPays(
+    '1',
+    'SureFlap',
+    'SureFlap Chatière commandée par puce électronique marron',
+    'https://x/b',
+  );
+  assert.equal(flapA, flapB);
+  const pet2 = cleDeduplicationParPays('1', 'Petcube', 'Petcube Cam (2-Pack)', 'https://x/a');
+  const pet3 = cleDeduplicationParPays('1', 'Petcube', 'Petcube Cam (3-Pack)', 'https://x/b');
+  assert.equal(pet2, pet3);
+  const boxA = cleDeduplicationParPays(
+    '1',
+    '4pets',
+    '4pets Hunde-Transportbox Dog Box Pro Noir schwarz, Gr. 3',
+    'https://x/a',
+  );
+  const boxB = cleDeduplicationParPays(
+    '1',
+    '4pets',
+    '4pets Hunde-Transportbox Dog Box Pro Noir schwarz, Gr. 5',
+    'https://x/b',
+  );
+  assert.equal(boxA, boxB);
+  const gpsA = cleDeduplicationParPays(
+    '1',
+    'PAJ',
+    'PET Finder 4G Mini Traceur GPS pour Chat',
+    'https://x/a',
+  );
+  const gpsB = cleDeduplicationParPays(
+    '1',
+    'PAJ',
+    'PET Finder 4G Mini Traceur GPS pour Chien',
+    'https://x/b',
+  );
+  assert.equal(gpsA, gpsB);
+});
+
+test('par pays : corrections 6 — scan3dlab consommables et locaihome hebergement', () => {
+  const cfg = {};
+  assert.equal(estConsommable3dSeulParPays('Creality PLA Filament 1.75mm Black'), true);
+  assert.equal(
+    evaluerPertinenceParPays('Phrozen Aqua-Floral Resin 1kg', 35, 'scan3dlab', () => false, cfg).retenu,
+    false,
+  );
+  assert.equal(
+    evaluerPertinenceParPays(
+      'AOSEED X-MAKER JOY 3D Printer with 4 PLA Filaments',
+      299,
+      'scan3dlab',
+      () => false,
+      cfg,
+    ).retenu,
+    true,
+  );
+  assert.equal(
+    evaluerPertinenceParPays('Express GPU VPS - GT730', 29, 'locaihome', () => true, cfg).retenu,
+    false,
+  );
+  const cfgIa = {
+    ignorerThemeSite: true,
+    themeAlternatif: ['gpu'],
+  };
+  assert.equal(
+    evaluerPertinenceParPays('Express GPU VPS - GT730', 29, 'iapourmonmetier', () => false, cfgIa).retenu,
+    true,
+  );
 });
 
 test('par pays : redirection accueil traitée comme 404', () => {

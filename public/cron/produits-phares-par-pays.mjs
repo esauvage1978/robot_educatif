@@ -303,36 +303,82 @@ const STOCKAGE_TAILLE_PAR_PAYS =
   /\b(\d+\s*(go|gb|to|tb|mo|mb))\b|\b(128|256|512|64|32)gb\b/gi;
 
 const VARIANTES_CLE_PAR_PAYS =
-  /\b(blanc(?:he)?|blanco|bianco|wit|rood|olijf|groen|geel|blauw|grijs|bruin|mintgrun|mintgrün|schwarz|wei[ßs]|weiss|nero|negro|azul|grigio|grau|grey|gray|grün|grun|rot|rouge|red|bleu|blue|blau|blu|verde|green|vert|gelb|jaune|yellow|rosa|rose|pink|violett|lila|morado|orange|argent|silver|silber|gold|doré|dore|transparent|clear|natural|noir|blanc|gris|giallo|rosso|amarillo|zwart|cream|black|khaki|petrol|shifting\s+sand|anthracite|anthracit|graphite)\b/gi;
+  /\b(blanc(?:he)?|blanco|bianco|wit|rood|oranje|olijf|groen|geel|blauw|paars|beige|grijs|bruin|marron|brun|brown|mintgrun|mintgrün|schwarz|wei[ßs]|weiss|nero|negro|azul|grigio|grau|grey|gray|grün|grun|rot|rouge|red|bleu|blue|blau|blu|verde|green|vert|gelb|jaune|yellow|rosa|rose|pink|violett|lila|violetta|morado|orange|naranja|amarillo|argent|silver|silber|gold|doré|dore|oro|transparent|clear|natural|noir|blanc|gris|giallo|rosso|zwart|cream|black|khaki|petrol|shifting\s+sand|anthracite|anthracit|graphite|marrone|castano|café|cafe)\b/gi;
 
 const LOTS_TAILLES_PAR_PAYS =
-  /\b\d+er[- ]?(?:set|pack)\b|\(\s*\d+\s*[-\s]?pack\s*\)|\b\d+\s*[-\s]?pack\b|\b\d+\s*paket(?:e)?\b|\bpack\s+(?=winbot\b)|\bpack\s+(?=petcube\b)|\b\d+\s*[x×]\s*(?=\d)|\b2\s*x\s+|\b2x\b|×\s*\d+\b|\s\+\s*\d+w\s*solar\b|\bpioneer\s+na\+?\d+\s*w\b|\b(?:[2-5]\s*mp)\b|\b2\s*(?:pcs?|pezzi|stück|stk\.?)\b|\b\d{2,4}\s*x\s*\d{2,4}(?:\s*cm)?\b|\b\d{2,4}\s*cm\s*x\s*\d{2,4}\s*cm\b|\b\d+\s*\/\s*\d+\s*\/\s*\d+\b|\b(?:vantaa|innensauna)\s+\d{2,3}\b|\bfasssauna\s+nolvik\s+[lms]\b|(?:\s*\/\s*|\s*[-–]\s*)\b[lms]\b(?=\s|$)|\b(?:yearly|quarterly)\s+plan\b|\bperpetual\s+licen[sc]e\b|\bprise\s+ue\b|\bbay\s+\d{2,4}x\d{2,4}\b|\(\s*0\s*%[^)]*mwst[^)]*\)|\(\s*inkl\.?\s*mwst[^)]*\)|\bdeutschland\s*$/gi;
+  /\(\s*\d+\s*wh\s*\)|\b\d+er[- ]?(?:set|pack)\b|\(\s*\d+\s*[-\s]?pack\s*\)|\b\d+\s*[-\s]?pack\b|\b\d+\s*paket(?:e)?\b|\bpack\s+(?=winbot\b)|\bpack\s+(?=petcube\b)|\b\d+\s*[x×]\s*(?=\d)|\b2\s*x\s+|\b2x\b|×\s*\d+\b|\bac1?80p?\s*[×x]\s*\d+\b|\+\s*\d+\s*w\s*solar\b|\+\d+w\s*solar\b|\b\d+\s*w\s*solar\b|\b\d+\s*\*\s*\d+w\s*solar\b|\s\+\s*\d+w\s*solar\b|\bpioneer\s+na\+?\d+\s*w\b|\b(?:[2-5]\s*mp)\b|\b2\s*(?:pcs?|pezzi|stück|stk\.?)\b|\b\d{2,4}\s*x\s*\d{2,4}(?:\s*cm)?\b|\b\d{2,4}\s*cm\s*x\s*\d{2,4}\s*cm\b|\b\d+\s*\/\s*\d+\s*\/\s*\d+\b|\b(?:vantaa|innensauna)\s+\d{2,3}\b|\bfasssauna\s+nolvik\s+[lms]\b|(?:\s*\/\s*|\s*[-–]\s*)\b[lms]\b(?=\s|$)|\b(?:yearly|quarterly)\s+plan\b|\bperpetual\s+licen[sc]e\b|\bprise\s+ue\b|\bbay\s+\d{2,4}x\d{2,4}\b|\(\s*0\s*%[^)]*mwst[^)]*\)|[（(]\s*0\s*%[^）)]*mwst[^）)]*[）)]|\(\s*inkl\.?\s*mwst[^)]*\)|[（(]\s*inkl\.?\s*mwst[^）)]*[）)]|\b0\s*%\s*mwst\.?\b|\binkl\.?\s*mwst\.?\b|\bdeutschland\s*$/gi;
+
+const VARIANTES_ENTREPOT_TENSION_PAR_PAYS =
+  /\b(?:us|eu|ca|china|uk)\s+warehouse\b(?:\s*\/\s*[^,]+)?|\bwarehouse\s+(?:from\s+)?(?:us|eu|ca|china|uk)\b(?:\s*\/\s*[^,]+)?|\b(?:110|220|230|240)v\s+(?:us|eu|uk|british|australian)\s+plug\b|\b(?:110|220|230|240)v\b|\b(?:us|eu|uk|british|australian)\s+plug\b|\bcustomization\b|\bcustomi[sz]ation\b/gi;
+
+const TAILLES_TRANSPORT_PAR_PAYS = /\bgr\.?\s*\d+\b|\b(?:size|taille|größe|grosse)\s*\d+\b/gi;
 
 const SUFFIXES_PAR_PAYS =
   /#default\b|(?:-\s*|\b)1\s*(?:pcs|stk\.?|st\.?|piece|pieces|unit)\b/gi;
 
 const REFS_SHARKNINJA_CLE = /\|\s*RV\d+[A-Z0-9]+\s*/gi;
 
+function baseCleOrdonneeParPays(base) {
+  if (!base) return base;
+  const tokens = base.split(/\s+/).filter(Boolean);
+  if (tokens.length < 2) return base;
+  tokens.sort((a, b) => a.localeCompare(b));
+  return tokens.join(' ');
+}
+
 /** Clé de dédoublonnage renforcée (mode par pays uniquement). */
 export function cleDeduplicationParPays(mid, marque, nom, url) {
   void mid;
   void url;
-  const nomNu = String(nom || '')
+  let nomNu = String(nom || '')
+    .replace(/\s*\|[^|]*/g, ' ')
+    .replace(/\s*\/\s*[^,]+$/g, ' ')
+    .replace(/\b(\S+)\s*[×x]\s*(\d+)\s*$/gi, '$1')
     .replace(REFS_SHARKNINJA_CLE, ' ')
     .replace(VARIANTES_CLE_PAR_PAYS, ' ')
     .replace(LOTS_TAILLES_PAR_PAYS, ' ')
+    .replace(VARIANTES_ENTREPOT_TENSION_PAR_PAYS, ' ')
+    .replace(TAILLES_TRANSPORT_PAR_PAYS, ' ')
     .replace(SUFFIXES_PAR_PAYS, ' ');
+  if (/pet\s*finder|finder\s*4g/i.test(nomNu)) {
+    nomNu = nomNu.replace(/\bpour\s+(chat|chien|katze|hund)\b/gi, ' ');
+  }
   let base = baseNom(nomNu)
     .replace(STOCKAGE_TAILLE_PAR_PAYS, ' ')
     .replace(VARIANTES_CLE_PAR_PAYS, ' ')
     .replace(LOTS_TAILLES_PAR_PAYS, ' ')
+    .replace(VARIANTES_ENTREPOT_TENSION_PAR_PAYS, ' ')
+    .replace(TAILLES_TRANSPORT_PAR_PAYS, ' ')
     .replace(SUFFIXES_PAR_PAYS, ' ')
     .replace(/(?:\s*\/\s*)+/g, ' ')
     .replace(/\bwei\b/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
+  base = base.replace(/\b(\w+)\s+\1\b/gi, '$1');
   base = base.replace(/\b(\S+(?:\s+\S+){1,3})\s+\1\b/gi, '$1');
+  base = baseCleOrdonneeParPays(base);
+  if (!base) {
+    base = baseCleOrdonneeParPays(
+      baseNom(
+        normaliserTexte(nom)
+          .replace(/\b(\S+)\s*[×x]\s*(\d+)\s*$/gi, '$1')
+          .replace(LOTS_TAILLES_PAR_PAYS, ' ')
+          .replace(VARIANTES_ENTREPOT_TENSION_PAR_PAYS, ' ')
+          .replace(VARIANTES_CLE_PAR_PAYS, ' ')
+          .replace(/\s+/g, ' ')
+          .trim(),
+      ),
+    );
+  }
   const fam = familleMarque(marque).replace(/\s+/g, '');
+  const famTok = fam.toLowerCase();
+  if (famTok && base) {
+    base = base
+      .replace(new RegExp(`\\b${famTok.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'gi'), ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+    base = baseCleOrdonneeParPays(base);
+  }
   return `${fam}|${base || normaliserTexte(nom).slice(0, 80)}`;
 }
 
@@ -457,6 +503,52 @@ function evaluerAspirateurRobotEducParPays(nom, prix, rejetBase) {
     return { retenu: true, tier: 2, categorie: 'aspirateur-robot' };
   }
   return rejetBase;
+}
+
+/** Faux positifs « suspension » / catalogues généralistes (mode par pays, 1piece1ampoule). */
+export function est1piece1ampouleFauxPositifParPays(nom) {
+  const s = normaliserTexte(nom);
+  if (
+    /suspension\s+trainer|swedish\s+ladder|wall\s+gym|leveling\s+lift|lift\s+kit|torsion\s+bar|\bchevy\b|silverado|\bgmc\b|stall\s+bars|gymnastics|gym\s+equipment|level\s+kit/.test(
+      s,
+    )
+  ) {
+    return true;
+  }
+  if (
+    /\bsuspension\b/.test(s)
+    && !/(?:luminaire|lampe|lamp|light|plafonnier|hanglamp|applique|vanity|wandleuchte|deckenleuchte|wall\s+light|led|beleuchtung|illuminazione)/.test(
+      s,
+    )
+  ) {
+    return true;
+  }
+  return false;
+}
+
+/** Filaments / résines vendus seuls (scan3dlab, mode par pays). */
+export function estConsommable3dSeulParPays(nom) {
+  const s = normaliserTexte(nom);
+  if (!/filament|filamentos|\bpla\b|\bpetg\b|\basa\b|\btpu\b|resine|resin|resina/.test(s)) return false;
+  if (
+    /imprimante|printer|drucker|3d\s*printer|3d-drucker|scanner\s*3d|combo\b|with\s+\d+|avec\s+\d+|incl\.|included|\d+\s*x\s*pla|x-maker\s+joy/.test(
+      s,
+    )
+  ) {
+    return false;
+  }
+  return true;
+}
+
+function estServiceHebergementParPays(nom) {
+  const s = normaliserTexte(nom);
+  return (
+    /\bgpu\s*vps\b/.test(s)
+    || /\bvps\s*hosting\b/.test(s)
+    || /\bdedicated\s+server\b/.test(s)
+    || /\blite\s+gpu\b/.test(s)
+    || /\benterprise\s+gpu\s+vps\b/.test(s)
+  );
 }
 
 function evaluer1piece1ampouleParPays(nom, prix, rejetBase) {
@@ -614,13 +706,21 @@ export function evaluerPertinenceParPays(nom, prix, siteId, concerneLeSite, conf
     if (id === 'homebothub' && estAccessoireHomebothub(nom)) {
       return { retenu: false, tier: 0, categorie: '', motifRejet: 'accessoire aspirateur' };
     }
+    if ((id === '1piece1ampoule' || id === '1piece-1ampoule') && est1piece1ampouleFauxPositifParPays(nom)) {
+      return { retenu: false, tier: 0, categorie: '', motifRejet: 'hors eclairage 1piece1ampoule' };
+    }
+    if (id === 'scan3dlab' && estConsommable3dSeulParPays(nom)) {
+      return { retenu: false, tier: 0, categorie: '', motifRejet: 'consommable 3d' };
+    }
+    if (id === 'locaihome' && estServiceHebergementParPays(nom)) {
+      return { retenu: false, tier: 0, categorie: '', motifRejet: 'service hebergement' };
+    }
     return base;
   }
   if (id === 'robot-educatif' || id === 'robot_educatif') {
     return evaluerAspirateurRobotEducParPays(nom, prix, base);
   }
   if (id === '1piece1ampoule' || id === '1piece-1ampoule') {
-    if (base.retenu) return base;
     return evaluer1piece1ampouleParPays(nom, prix, base);
   }
   return base;
