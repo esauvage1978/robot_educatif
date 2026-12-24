@@ -167,6 +167,8 @@ const crossLinkVariant =
 					articlePath.includes('/code-erreur/'))
 			? 'to-configurator'
 			: null;
+/** Gabarit guide RXM (réf. guide 5 ans) : fil d’Ariane + contenu en pleine largeur conteneur. */
+const rxmGuideShell = contentProvidesH1;
 import PageRatingWidget from '../components/PageRatingWidget.astro';
 ---
 
@@ -227,52 +229,85 @@ import PageRatingWidget from '../components/PageRatingWidget.astro';
 			}
 		</style>
 	</head>
-	<body class="rxm catalog-pilot rxm-layout">
+	<body class:list={['rxm', 'catalog-pilot', rxmGuideShell ? 'rxm-gt guide-tpl-body' : 'rxm-layout']}>
 		<Header />
 		{lang === 'fr' && <DomotiqueSubNav currentCategory="home-assistant" />}
-		<main>
-			<div class="page-layout">
-			<article>
-				{!skipDefaultBreadcrumb && <Breadcrumb ariaLabel={crumbAria} items={navCrumbs} />}
-				{!contentProvidesH1 && (
-				<header class="article-header">
-					<span class="category-badge">{hubLabel}</span>
-					<h1>{title}</h1>
-					<p style="font-size: 1.05rem; color: rgb(var(--gray-dark));">{description}</p>
-					<p style="font-size: 0.9rem; color: rgb(var(--gray-dark)); margin-top: 0.75rem;">
-						{updatedLabel}{' '}
-						<FormattedDate date={updatedDate} locale={dateLocale} />{' '}
-						· {ARTICLE_AUTHOR}
-					</p>
-				</header>
-				)}
-				<div
-					class:list={[
-						'article-content',
-						'prose',
-						{ wide: contentProvidesH1, 'repair-guide-page': repairGuide },
-					]}
-				>
-					{crossLinkVariant && <ToolResolutionBanner variant={crossLinkVariant} />}
-					<slot />
-					{!guideTemplateStyle && <EditorialReadAlso pathname={articlePath} />}
-				</div>
-				<div class="article-content">
-					<div class:list={['rx-share', guideTemplateStyle && 'rx']}>
-						<ShareBarVisuel url={withBase(articlePath)} title={title} description={description} lang={formLang} />
+		{rxmGuideShell ? (
+			<main class="guide-tpl" data-guide-template="rxm-v1">
+				<div class="gt-wrap rxm-wrap">
+					{!skipDefaultBreadcrumb && <Breadcrumb ariaLabel={crumbAria} items={navCrumbs} />}
+					<div
+						class:list={[
+							'gt-prose',
+							'prose',
+							'rx-prose',
+							'article-content',
+							'wide',
+							{ 'repair-guide-page': repairGuide },
+						]}
+					>
+						{crossLinkVariant && <ToolResolutionBanner variant={crossLinkVariant} />}
+						<slot />
+						{!guideTemplateStyle && <EditorialReadAlso pathname={articlePath} />}
 					</div>
-					{guideTemplateStyle && (
-						<div class="rx-follow rx">
-							<FollowBlock lang={followLang} />
+					<div class="article-content wide">
+						<div class:list={['rx-share', 'rx']}>
+							<ShareBarVisuel url={withBase(articlePath)} title={title} description={description} lang={formLang} />
 						</div>
-					)}
-					<PageRatingWidget lang={formLang} />
-					<ArticleQuestionForm lang={formLang} pageTitle={title} />
+						{guideTemplateStyle && (
+							<div class="rx-follow rx">
+								<FollowBlock lang={followLang} />
+							</div>
+						)}
+						<PageRatingWidget lang={formLang} />
+						<ArticleQuestionForm lang={formLang} pageTitle={title} />
+					</div>
 				</div>
-			</article>
-			{/* modele valide : pas de colonne sommaire */}
-			</div>
-		</main>
+			</main>
+		) : (
+			<main>
+				<div class="page-layout">
+					<article>
+						{!skipDefaultBreadcrumb && <Breadcrumb ariaLabel={crumbAria} items={navCrumbs} />}
+						{!contentProvidesH1 && (
+							<header class="article-header">
+								<span class="category-badge">{hubLabel}</span>
+								<h1>{title}</h1>
+								<p style="font-size: 1.05rem; color: rgb(var(--gray-dark));">{description}</p>
+								<p style="font-size: 0.9rem; color: rgb(var(--gray-dark)); margin-top: 0.75rem;">
+									{updatedLabel}{' '}
+									<FormattedDate date={updatedDate} locale={dateLocale} />{' '}
+									· {ARTICLE_AUTHOR}
+								</p>
+							</header>
+						)}
+						<div
+							class:list={[
+								'article-content',
+								'prose',
+								{ wide: contentProvidesH1, 'repair-guide-page': repairGuide },
+							]}
+						>
+							{crossLinkVariant && <ToolResolutionBanner variant={crossLinkVariant} />}
+							<slot />
+							{!guideTemplateStyle && <EditorialReadAlso pathname={articlePath} />}
+						</div>
+						<div class="article-content">
+							<div class:list={['rx-share', guideTemplateStyle && 'rx']}>
+								<ShareBarVisuel url={withBase(articlePath)} title={title} description={description} lang={formLang} />
+							</div>
+							{guideTemplateStyle && (
+								<div class="rx-follow rx">
+									<FollowBlock lang={followLang} />
+								</div>
+							)}
+							<PageRatingWidget lang={formLang} />
+							<ArticleQuestionForm lang={formLang} pageTitle={title} />
+						</div>
+					</article>
+				</div>
+			</main>
+		)}
 		<Footer />
 	</body>
 </html>
