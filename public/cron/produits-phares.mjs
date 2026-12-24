@@ -1135,7 +1135,7 @@ export function eligibleCandidatHistorique(produit, cle, ctx) {
     typeof ctx.evaluerPertinence === 'function'
       ? ctx.evaluerPertinence
       : (nom, px) => evaluerPertinenceSite(nom, px, siteId, concerneLeSite);
-  const pertinence = evalPert(produit.nom, prix);
+  const pertinence = evalPert(produit.nom, prix, mid);
   if (!epingle && !pertinence.retenu) return null;
   if (!epingle && mid === MID_GEekom_FR && !estGeekomMiniPc(produit.nom)) return null;
   if (!epingle && GENERALISTE_MIDS.has(mid) && pertinence.tier !== 1 && pertinence.tier !== 2) return null;

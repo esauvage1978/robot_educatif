@@ -309,7 +309,14 @@ const LOTS_TAILLES_PAR_PAYS =
   /\(\s*\d+\s*wh\s*\)|\b\d+er[- ]?(?:set|pack)\b|\(\s*\d+\s*[-\s]?pack\s*\)|\b\d+\s*[-\s]?pack\b|\b\d+\s*paket(?:e)?\b|\bpack\s+(?=winbot\b)|\bpack\s+(?=petcube\b)|\b\d+\s*[x×]\s*(?=\d)|\b2\s*x\s+|\b2x\b|×\s*\d+\b|\bac1?80p?\s*[×x]\s*\d+\b|\+\s*\d+\s*w\s*solar\b|\+\d+w\s*solar\b|\b\d+\s*w\s*solar\b|\b\d+\s*\*\s*\d+w\s*solar\b|\s\+\s*\d+w\s*solar\b|\bpioneer\s+na\+?\d+\s*w\b|\b(?:[2-5]\s*mp)\b|\b2\s*(?:pcs?|pezzi|stück|stk\.?)\b|\b\d{2,4}\s*x\s*\d{2,4}(?:\s*cm)?\b|\b\d{2,4}\s*cm\s*x\s*\d{2,4}\s*cm\b|\b\d+\s*\/\s*\d+\s*\/\s*\d+\b|\b(?:vantaa|innensauna)\s+\d{2,3}\b|\bfasssauna\s+nolvik\s+[lms]\b|(?:\s*\/\s*|\s*[-–]\s*)\b[lms]\b(?=\s|$)|\b(?:yearly|quarterly)\s+plan\b|\bperpetual\s+licen[sc]e\b|\bprise\s+ue\b|\bbay\s+\d{2,4}x\d{2,4}\b|\(\s*0\s*%[^)]*mwst[^)]*\)|[（(]\s*0\s*%[^）)]*mwst[^）)]*[）)]|\(\s*inkl\.?\s*mwst[^)]*\)|[（(]\s*inkl\.?\s*mwst[^）)]*[）)]|\b0\s*%\s*mwst\.?\b|\binkl\.?\s*mwst\.?\b|\bdeutschland\s*$/gi;
 
 const VARIANTES_ENTREPOT_TENSION_PAR_PAYS =
-  /\b(?:us|eu|ca|china|uk)\s+warehouse\b(?:\s*\/\s*[^,]+)?|\bwarehouse\s+(?:from\s+)?(?:us|eu|ca|china|uk)\b(?:\s*\/\s*[^,]+)?|\b(?:110|220|230|240)v\s+(?:us|eu|uk|british|australian)\s+plug\b|\b(?:110|220|230|240)v\b|\b(?:us|eu|uk|british|australian)\s+plug\b|\bcustomization\b|\bcustomi[sz]ation\b/gi;
+  /\b(?:us|eu|ca|china|uk|european|canadian|american|german|british|australian)\s+warehouse\b(?:\s*\/\s*[^,]+)?|\bwarehouse\s+(?:from\s+)?(?:us|eu|ca|china|uk|european|canadian|american|german)\b(?:\s*\/\s*[^,]+)?|\b(?:us|eu|uk)\s+size\b(?:\s*\/\s*[^,]+)?|\b(?:110|220|230|240)v\s+(?:us|eu|uk|british|australian)\s+plug\b|\b(?:110|220|230|240)v\b|\b(?:us|eu|uk|british|australian)\s+plug\b|\bcustomization\b|\bcustomi[sz]ation\b/gi;
+
+/** Marchands généralistes sur 1piece1ampoule (règle positive mot d'éclairage). */
+const GENERALISTE_1PIECE1AMPOULE_MIDS = new Set([
+  '28831',
+  '28833',
+  '28839',
+]);
 
 const TAILLES_TRANSPORT_PAR_PAYS = /\bgr\.?\s*\d+\b|\b(?:size|taille|größe|grosse)\s*\d+\b/gi;
 
@@ -332,7 +339,7 @@ export function cleDeduplicationParPays(mid, marque, nom, url) {
   void url;
   let nomNu = String(nom || '')
     .replace(/\s*\|[^|]*/g, ' ')
-    .replace(/\s*\/\s*[^,]+$/g, ' ')
+    .replace(/\s+\/\s+[^,]+$/g, ' ')
     .replace(/\b(\S+)\s*[×x]\s*(\d+)\s*$/gi, '$1')
     .replace(REFS_SHARKNINJA_CLE, ' ')
     .replace(VARIANTES_CLE_PAR_PAYS, ' ')
@@ -505,25 +512,34 @@ function evaluerAspirateurRobotEducParPays(nom, prix, rejetBase) {
   return rejetBase;
 }
 
-/** Faux positifs « suspension » / catalogues généralistes (mode par pays, 1piece1ampoule). */
+/** Faux positifs hors éclairage (mode par pays, 1piece1ampoule). */
 export function est1piece1ampouleFauxPositifParPays(nom) {
   const s = normaliserTexte(nom);
+  if (/water\s*heater|tankless|chauffe[- ]?eau/.test(s)) return true;
   if (
-    /suspension\s+trainer|swedish\s+ladder|wall\s+gym|leveling\s+lift|lift\s+kit|torsion\s+bar|\bchevy\b|silverado|\bgmc\b|stall\s+bars|gymnastics|gym\s+equipment|level\s+kit/.test(
-      s,
-    )
-  ) {
-    return true;
-  }
-  if (
-    /\bsuspension\b/.test(s)
-    && !/(?:luminaire|lampe|lamp|light|plafonnier|hanglamp|applique|vanity|wandleuchte|deckenleuchte|wall\s+light|led|beleuchtung|illuminazione)/.test(
+    /suspension\s+trainer|suspension\s+seat|suspension\s+desk|air\s+suspension|swedish\s+ladder|wall\s+gym|leveling\s+lift|lift\s+kit|torsion\s+bar|\bchevy\b|silverado|\bgmc\b|stall\s+bars|gymnastics|gym\s+equipment|level\s+kit/.test(
       s,
     )
   ) {
     return true;
   }
   return false;
+}
+
+/** Nom contenant un indice d'éclairage (partenaires généralistes 1piece1ampoule). */
+export function est1piece1ampouleMotEclairageParPays(nom) {
+  const s = normaliserTexte(nom);
+  const suspensionAuto =
+    /suspension\s+(?:trainer|seat|desk|lift|kit\b)|\bsuspension\s+lift\b|inches?\s+of\s+suspension\s+lift/.test(s);
+  if (!suspensionAuto && /\bsuspension\b/.test(s)) return true;
+  return /(?:light|lights|lamp|lampe|luminaire|led|leuchte|leuchten|applique|plafonnier|lustre|chandelier|sconce|pendant|bulb|ampoule|spot|projecteur|lanterne|vanity\s+light|mirror\s+with\s+lights|wandleuchte|deckenleuchte|stehleuchte|hanglamp|wandlamp|tafellamp|beleuchtung|illuminazione|plafond|ceiling\s+light|wall\s+light|outdoor\s+light|\be27\b|\be14\b|\bgu10\b)/.test(
+    s,
+  );
+}
+
+export function est1piece1ampouleGeneralisteSansEclairageParPays(mid, nom) {
+  if (!GENERALISTE_1PIECE1AMPOULE_MIDS.has(String(mid || ''))) return false;
+  return !est1piece1ampouleMotEclairageParPays(nom);
 }
 
 /** Filaments / résines vendus seuls (scan3dlab, mode par pays). */
@@ -693,7 +709,7 @@ export function filtrerCandidatsPourPays(candidats, codePays) {
   return { candidats: [], fluxPartage: false, priorite: 0, remarques: [] };
 }
 
-export function evaluerPertinenceParPays(nom, prix, siteId, concerneLeSite, config) {
+export function evaluerPertinenceParPays(nom, prix, siteId, concerneLeSite, config, mid = null) {
   if (config.ignorerThemeSite && config.themeAlternatif?.length) {
     const s = normaliserTexte(nom);
     const ok = config.themeAlternatif.some((mot) => s.includes(normaliserTexte(mot)));
@@ -706,8 +722,13 @@ export function evaluerPertinenceParPays(nom, prix, siteId, concerneLeSite, conf
     if (id === 'homebothub' && estAccessoireHomebothub(nom)) {
       return { retenu: false, tier: 0, categorie: '', motifRejet: 'accessoire aspirateur' };
     }
-    if ((id === '1piece1ampoule' || id === '1piece-1ampoule') && est1piece1ampouleFauxPositifParPays(nom)) {
-      return { retenu: false, tier: 0, categorie: '', motifRejet: 'hors eclairage 1piece1ampoule' };
+    if (id === '1piece1ampoule' || id === '1piece-1ampoule') {
+      if (est1piece1ampouleFauxPositifParPays(nom)) {
+        return { retenu: false, tier: 0, categorie: '', motifRejet: 'hors eclairage 1piece1ampoule' };
+      }
+      if (est1piece1ampouleGeneralisteSansEclairageParPays(mid, nom)) {
+        return { retenu: false, tier: 0, categorie: '', motifRejet: 'hors eclairage 1piece1ampoule generaliste' };
+      }
     }
     if (id === 'scan3dlab' && estConsommable3dSeulParPays(nom)) {
       return { retenu: false, tier: 0, categorie: '', motifRejet: 'consommable 3d' };
@@ -721,12 +742,44 @@ export function evaluerPertinenceParPays(nom, prix, siteId, concerneLeSite, conf
     return evaluerAspirateurRobotEducParPays(nom, prix, base);
   }
   if (id === '1piece1ampoule' || id === '1piece-1ampoule') {
-    return evaluer1piece1ampouleParPays(nom, prix, base);
+    const etendu = evaluer1piece1ampouleParPays(nom, prix, base);
+    if (etendu.retenu && est1piece1ampouleGeneralisteSansEclairageParPays(mid, nom)) {
+      return { retenu: false, tier: 0, categorie: '', motifRejet: 'hors eclairage 1piece1ampoule generaliste' };
+    }
+    if (etendu.retenu) return etendu;
+    if (est1piece1ampouleFauxPositifParPays(nom)) {
+      return { retenu: false, tier: 0, categorie: '', motifRejet: 'hors eclairage 1piece1ampoule' };
+    }
+    if (est1piece1ampouleGeneralisteSansEclairageParPays(mid, nom)) {
+      return { retenu: false, tier: 0, categorie: '', motifRejet: 'hors eclairage 1piece1ampoule generaliste' };
+    }
+    if (
+      GENERALISTE_1PIECE1AMPOULE_MIDS.has(String(mid || ''))
+      && est1piece1ampouleMotEclairageParPays(nom)
+    ) {
+      if (prix != null && prix < 25) {
+        return { retenu: false, tier: 0, categorie: '', motifRejet: 'prix < 25' };
+      }
+      return { retenu: true, tier: 1, categorie: 'luminaire' };
+    }
+    return etendu;
   }
   return base;
 }
 
-/** Redirection vers l’accueil boutique (= page produit invalide). */
+function segmentProduitCheminUrl(url) {
+  try {
+    const u = new URL(String(url || ''));
+    const seg = u.pathname.split('/').filter(Boolean);
+    while (seg.length && /^[a-z]{2}(?:-[a-z]{2})?$/i.test(seg[0])) seg.shift();
+    if (seg[0] === 'products') seg.shift();
+    return (seg[seg.length - 1] || '').toLowerCase();
+  } catch {
+    return '';
+  }
+}
+
+/** Redirection vers l’accueil boutique ou page password (= page produit invalide). */
 export function estRedirectionVersAccueil(entree) {
   if (!entree) return false;
   if (entree.note && /accueil/i.test(String(entree.note))) return true;
@@ -737,6 +790,7 @@ export function estRedirectionVersAccueil(entree) {
     const path = u.pathname.replace(/\/$/, '') || '/';
     if (path === '/' || path === '') return true;
     const seg = path.split('/').filter(Boolean);
+    if (seg.length === 1 && seg[0].toLowerCase() === 'password') return true;
     if (seg.length === 1 && /^[a-z]{2}(?:-[a-z]{2})?$/i.test(seg[0])) return true;
   } catch {
     /* ignore */
@@ -744,12 +798,27 @@ export function estRedirectionVersAccueil(entree) {
   return false;
 }
 
+/** Redirection vers une fiche produit différente (slug final ≠ slug demandé). */
+export function estRedirectionVersAutreProduit(urlDemandee, entree) {
+  if (!entree?.urlFinale || !urlDemandee) return false;
+  const a = segmentProduitCheminUrl(urlDemandee);
+  const b = segmentProduitCheminUrl(entree.urlFinale);
+  if (!a || !b) return false;
+  return a !== b;
+}
+
 function lienStatutDeControle(pageProduit, controleLiens) {
   if (!controleLiens || !controleLiens.size) return 'non contrôlé';
   const norm = pageProduit;
   const entree = controleLiens.get(norm);
   if (!entree) return 'non contrôlé';
-  if (entree.classe === '404' || estRedirectionVersAccueil(entree)) return '404';
+  if (
+    entree.classe === '404'
+    || estRedirectionVersAccueil(entree)
+    || estRedirectionVersAutreProduit(norm, entree)
+  ) {
+    return '404';
+  }
   if (entree.classe === 'ok') return 'ok';
   if (entree.classe === 'non-confirme') return 'non confirmé';
   if (entree.classe === 'erreur') return 'non confirmé';
@@ -945,6 +1014,7 @@ function eligibleCandidatFlux(row, ctx) {
     siteId,
     concerneLeSite,
     config,
+    mid,
   );
   if (!epingle && !pertinence.retenu) return null;
 
@@ -1108,7 +1178,7 @@ export function estPertinentHistoriqueTropAncien(produit, cle, ctx, maj) {
   if (estHorsSujetNom(produit.nom) && !epingle) return false;
   if (estFluxCorrompuOuPrixAberrant(produit.nom, prix) && !epingle) return false;
 
-  const pertinence = ctx.evaluerPertinence(produit.nom, prix);
+  const pertinence = ctx.evaluerPertinence(produit.nom, prix, mid);
   return epingle || pertinence.retenu;
 }
 
@@ -1203,6 +1273,7 @@ export function eligibleCandidatBoutique(entree, ctx) {
     siteId,
     concerneLeSite,
     config,
+    mid,
   );
   if (!epingle && !pertinence.retenu) return null;
 
@@ -1331,7 +1402,8 @@ export async function genererProduitsPharesParPays({ cli, siteDir }) {
     siteName,
     concerneLeSite,
     affid,
-    evaluerPertinence: (nom, px) => evaluerPertinenceParPays(nom, px, siteName, concerneLeSite, config),
+    evaluerPertinence: (nom, px, midCand) =>
+      evaluerPertinenceParPays(nom, px, siteName, concerneLeSite, config, midCand),
   };
 
   const enrichir = (row) => {

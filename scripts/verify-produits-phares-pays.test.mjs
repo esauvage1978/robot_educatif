@@ -13,6 +13,8 @@ import {
   estEcarteParPays,
   estPertinentHistoriqueTropAncien,
   estRedirectionVersAccueil,
+  estRedirectionVersAutreProduit,
+  est1piece1ampouleMotEclairageParPays,
   estUrlPrixHufAberrant,
   est1piece1ampouleFauxPositifParPays,
   estConsommable3dSeulParPays,
@@ -435,6 +437,7 @@ test('par pays : corrections 6 — Vevor hors thème et luminaires conservés', 
       '1piece1ampoule',
       () => true,
       cfg,
+      '28831',
     ).retenu,
     false,
   );
@@ -445,6 +448,7 @@ test('par pays : corrections 6 — Vevor hors thème et luminaires conservés', 
       '1piece1ampoule',
       () => true,
       cfg,
+      '28831',
     ).retenu,
     true,
   );
@@ -453,6 +457,172 @@ test('par pays : corrections 6 — Vevor hors thème et luminaires conservés', 
     estEcarteParPays('VEVOR Suspension Trainer kit', false, cfgExcl),
     true,
   );
+});
+
+test('par pays : corrections 7 — suspensions lumineuses et Starlight Step/Wall', () => {
+  const cfg = {};
+  assert.equal(
+    est1piece1ampouleFauxPositifParPays('Suspension Trio Leuchten Pure - Noir'),
+    false,
+  );
+  assert.equal(
+    est1piece1ampouleFauxPositifParPays('Lucide FIX - Suspension - 7xE27 - Noir'),
+    false,
+  );
+  assert.equal(
+    est1piece1ampouleFauxPositifParPays('OSRAM DECOR Flip Suspension E14 Bleu'),
+    false,
+  );
+  assert.equal(
+    evaluerPertinenceParPays(
+      'Suspension Trio Leuchten Pure - Noir',
+      89,
+      '1piece1ampoule',
+      () => false,
+      cfg,
+    ).retenu,
+    true,
+  );
+  const starA = cleDeduplicationParPays(
+    '89797',
+    'Starlight Lighting',
+    'LED Step/Wall Light Louvered',
+    'https://starlightlighting.ca/p/a',
+  );
+  const starB = cleDeduplicationParPays(
+    '89797',
+    'Starlight Lighting',
+    'Minka Lavery 72174-189-L',
+    'https://starlightlighting.ca/p/b',
+  );
+  assert.notEqual(starA, starB);
+});
+
+test('par pays : corrections 7 — Vevor généraliste et chauffe-eau', () => {
+  const cfg = {};
+  assert.equal(
+    evaluerPertinenceParPays(
+      'VEVOR Propane Tankless Water Heater 16L',
+      199,
+      '1piece1ampoule',
+      () => true,
+      cfg,
+      '28831',
+    ).retenu,
+    false,
+  );
+  assert.equal(
+    evaluerPertinenceParPays(
+      'VEVOR Dual Steering Stabilizer, for 2003-2012 Dodge Ram, Suspension Lift',
+      135,
+      '1piece1ampoule',
+      () => true,
+      cfg,
+      '28831',
+    ).retenu,
+    false,
+  );
+  assert.equal(
+    evaluerPertinenceParPays(
+      'VEVOR 12 inch Vanity Mirror With Lights, LED Makeup Mirror',
+      79,
+      '1piece1ampoule',
+      () => true,
+      cfg,
+      '28831',
+    ).retenu,
+    true,
+  );
+  assert.equal(est1piece1ampouleMotEclairageParPays('VEVOR 12 inch Vanity Mirror With Lights, LED Makeup Mirror'), true);
+  assert.equal(
+    evaluerPertinenceParPays(
+      'VEVOR Solar Schwanenhals-Wandleuchte',
+      29,
+      '1piece1ampoule',
+      () => true,
+      cfg,
+      '28833',
+    ).retenu,
+    true,
+  );
+});
+
+test('par pays : corrections 7 — entrepôts BIQU B1 et BX distinct', () => {
+  const b1us = cleDeduplicationParPays(
+    '95665',
+    'BIQU',
+    'BIQU B1 3D Printer TFT35 B1 V3.0 US warehouse / 110V',
+    'https://x/a',
+  );
+  const b1eu = cleDeduplicationParPays(
+    '95665',
+    'BIQU',
+    'BIQU B1 3D Printer TFT35 B1 V3.0 European warehouse / 220V',
+    'https://x/b',
+  );
+  const b1ca = cleDeduplicationParPays(
+    '95665',
+    'BIQU',
+    'BIQU B1 3D Printer TFT35 B1 V3.0 Canadian warehouse / 110V',
+    'https://x/c',
+  );
+  assert.equal(b1us, b1eu);
+  assert.equal(b1eu, b1ca);
+  const bx = cleDeduplicationParPays('95665', 'BIQU', 'BIQU BX 3D Printer', 'https://x/d');
+  assert.notEqual(b1us, bx);
+});
+
+test('par pays : corrections 7 — liens password et autre produit', () => {
+  assert.equal(
+    estRedirectionVersAccueil({
+      statut: 200,
+      classe: 'ok',
+      urlFinale: 'https://crealitystorede.myshoplaza.com/password',
+      note: null,
+    }),
+    true,
+  );
+  assert.equal(
+    estRedirectionVersAutreProduit('https://atomstack.com/products/atomstack-a70-pro', {
+      statut: 200,
+      classe: 'ok',
+      urlFinale: 'https://atomstack.com/fr-eu/products/atomstack-a70-max',
+    }),
+    true,
+  );
+  const liens = new Map([
+    [
+      'https://atomstack.com/products/atomstack-a70-pro',
+      {
+        statut: 200,
+        classe: 'ok',
+        urlFinale: 'https://atomstack.com/fr-eu/products/atomstack-a70-max',
+        note: null,
+      },
+    ],
+    [
+      'https://boutique.fr/p/ok',
+      {
+        statut: 200,
+        classe: 'ok',
+        urlFinale: 'https://boutique.fr/p/ok',
+        note: null,
+      },
+    ],
+  ]);
+  const cBad = mkCandidat({
+    id: '100:atom',
+    nom: 'Atomstack A70 Pro laser graveur',
+    pageProduit: 'https://atomstack.com/products/atomstack-a70-pro',
+  });
+  const cOk = mkCandidat({
+    id: '100:ok',
+    nom: 'Makeblock mBot2',
+    pageProduit: 'https://boutique.fr/p/ok',
+  });
+  const retenus = selectionnerPharesParPays([cBad, cOk], citationsVides, 'scan3dlab', liens, {});
+  assert.ok(!retenus.some((p) => p.id === '100:atom'));
+  assert.ok(retenus.some((p) => p.id === '100:ok'));
 });
 
 test('par pays : corrections 6 — clé couleurs NL et ordre des mots', () => {
