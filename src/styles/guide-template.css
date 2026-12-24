@@ -526,6 +526,13 @@ nav.sommaire {
 }
 
 /* Sommaire RXM pleine largeur (pilules), pas de colonne sticky — aligné modèle guide 5 ans */
+/* Sommaire / maillage legacy dans le corps (remplacé par GuideRxmAtoc + fil d'Ariane layout). */
+.catalog-pilot .guide-tpl .gt-body__main .article-toc,
+.catalog-pilot .guide-tpl .gt-body__main .page-toc,
+.catalog-pilot .guide-tpl .gt-body__main .guide-maillage {
+	display: none !important;
+}
+
 .catalog-pilot .guide-tpl .atoc-box {
 	container-type: normal;
 	container-name: none;

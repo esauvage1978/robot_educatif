@@ -14,6 +14,7 @@ import { rehypeFaqAccordion } from './src/rehype/rehype-faq-accordion.mjs';
 import { rehypeRxmTables } from './src/rehype/rehype-rxm-tables.mjs';
 import { rehypeDedupeQuickAnswer } from './src/rehype/rehype-dedupe-quick-answer.mjs';
 import { rehypeRxmPricePlaceholder } from './src/rehype/rehype-rxm-price-placeholder.mjs';
+import { rehypeStripLegacyProseChrome } from './src/rehype/rehype-strip-legacy-prose-chrome.mjs';
 import { remarkReadingTime } from './src/lib/remark-reading-time.mjs';
 import { normalizeAstroBase } from './src/lib/astroBase.mjs';
 import { vitePluginDevWampUrlMirror } from './src/vite/dev-wamp-url-mirror.mjs';
@@ -79,6 +80,7 @@ export default defineConfig({
 				rehypeFaqAccordion,
 				rehypeRxmTables,
 				rehypeDedupeQuickAnswer,
+				rehypeStripLegacyProseChrome,
 				rehypeRxmPricePlaceholder,
 			],
 		}),

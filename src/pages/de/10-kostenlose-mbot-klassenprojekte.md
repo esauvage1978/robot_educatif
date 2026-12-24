@@ -1,5 +1,9 @@
 ---
-layout: ../../layouts/DePost.astro
+layout: ../../layouts/GuideMdxPage.astro
+lang: de
+homeHref: /de/
+market: de
+pubDate: 2026-03-15
 title: "10 mBot-Klassenprojekte: gratis PDF + Lösungen"
 description: "10 progressive mBot-Aktivitäten für die Grundschule und Sekundarstufe: Dauer, Kompetenzen und Herausforderung je Sitzung, kostenlose PDF-Schülerblätter und mBlock-Lösungen."
 updated: "30. Oktober 2026"
