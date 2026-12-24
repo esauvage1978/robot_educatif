@@ -1,0 +1,643 @@
+{
+  "version": 1,
+  "site": "robot_educatif",
+  "genereLe": "2026-12-23",
+  "awinaffid": "3126073",
+  "amazonExclu": true,
+  "regles": {
+    "maxProduits": 24,
+    "maxParMarque": 4
+  },
+  "statistiques": {
+    "candidatsLus": 286905,
+    "candidatsEligibles": 969,
+    "retenus": 24,
+    "marques": 10,
+    "epingles": 0,
+    "produitsCites": 9,
+    "marquesCitees": 15,
+    "parTheme": 0
+  },
+  "produits": [
+    {
+      "id": "129295:59801146097745",
+      "mid": "129295",
+      "marque": "Back To The Office - Ie",
+      "nom": "Sphero Mini Golf",
+      "pageProduit": "https://backtotheoffice.ie/products/sphero-mini-golf?variant=59801146097745",
+      "lienAffilie": "https://www.awin1.com/cread.php?awinmid=129295&awinaffid=3126073&ued=https%3A%2F%2Fbacktotheoffice.ie%2Fproducts%2Fsphero-mini-golf%3Fvariant%3D59801146097745",
+      "image": "https://cdn.shopify.com/s/files/1/0975/0036/4881/files/17c56f27e74694ff304f94e20df12b5c.jpg?v=1784026969",
+      "prix": 77.99,
+      "devise": "EUR",
+      "motifPrix": null,
+      "dateReleve": "2026-12-23",
+      "langue": "en",
+      "boutiqueEtrangere": true,
+      "avertissementMarche": "Fiche ou boutique étrangère (IE) — livraison en France non vérifiée",
+      "raison": {
+        "type": "produit-cite",
+        "detail": "Produit cité (src/content/blog/mbot2-vs-sphero-bolt-plus-comparatif.mdx)",
+        "pages": [
+          "src/content/blog/mbot2-vs-sphero-bolt-plus-comparatif.mdx",
+          "src/content/blog/mbot3-date-sortie-rumeurs-mbot2-rover-alternatives.mdx",
+          "src/content/blog/meilleur-robot-programmable-enfant-2027.mdx",
+          "src/content/blog/quel-robot-educatif-plus-de-1000-euros-guide-expert-2026.md",
+          "src/content/blog/robots-educatifs-2026-2027-nouveautes-calendrier-comparatif.mdx"
+        ]
+      }
+    },
+    {
+      "id": "129295:59801185222737",
+      "mid": "129295",
+      "marque": "Back To The Office - Ie",
+      "nom": "Sphero indi Student Kit",
+      "pageProduit": "https://backtotheoffice.ie/products/sphero-indi-student-kit?variant=59801185222737",
+      "lienAffilie": "https://www.awin1.com/cread.php?awinmid=129295&awinaffid=3126073&ued=https%3A%2F%2Fbacktotheoffice.ie%2Fproducts%2Fsphero-indi-student-kit%3Fvariant%3D59801185222737",
+      "image": "https://cdn.shopify.com/s/files/1/0975/0036/4881/files/476524629d0af8eea97dd906d5472ffa.jpg?v=1784027367",
+      "prix": 197.99,
+      "devise": "EUR",
+      "motifPrix": null,
+      "dateReleve": "2026-12-23",
+      "langue": "en",
+      "boutiqueEtrangere": true,
+      "avertissementMarche": "Fiche ou boutique étrangère (IE) — livraison en France non vérifiée",
+      "raison": {
+        "type": "produit-cite",
+        "detail": "Produit cité (src/content/blog/mbot2-vs-sphero-bolt-plus-comparatif.mdx)",
+        "pages": [
+          "src/content/blog/mbot2-vs-sphero-bolt-plus-comparatif.mdx",
+          "src/content/blog/mbot3-date-sortie-rumeurs-mbot2-rover-alternatives.mdx",
+          "src/content/blog/meilleur-robot-programmable-enfant-2027.mdx",
+          "src/content/blog/quel-robot-educatif-plus-de-1000-euros-guide-expert-2026.md",
+          "src/content/blog/robots-educatifs-2026-2027-nouveautes-calendrier-comparatif.mdx"
+        ]
+      }
+    },
+    {
+      "id": "129295:59801144164433",
+      "mid": "129295",
+      "marque": "Back To The Office - Ie",
+      "nom": "Sphero BOLT+ Programmable Robot",
+      "pageProduit": "https://backtotheoffice.ie/products/sphero-bolt-programmable-robot?variant=59801144164433",
+      "lienAffilie": "https://www.awin1.com/cread.php?awinmid=129295&awinaffid=3126073&ued=https%3A%2F%2Fbacktotheoffice.ie%2Fproducts%2Fsphero-bolt-programmable-robot%3Fvariant%3D59801144164433",
+      "image": "https://cdn.shopify.com/s/files/1/0975/0036/4881/files/377ce2d27b112ebdc5df21a104fb702c.jpg?v=1784026948",
+      "prix": 279.99,
+      "devise": "EUR",
+      "motifPrix": null,
+      "dateReleve": "2026-12-23",
+      "langue": "en",
+      "boutiqueEtrangere": true,
+      "avertissementMarche": "Fiche ou boutique étrangère (IE) — livraison en France non vérifiée",
+      "raison": {
+        "type": "produit-cite",
+        "detail": "Produit cité (src/content/blog/mbot2-vs-sphero-bolt-plus-comparatif.mdx)",
+        "pages": [
+          "src/content/blog/mbot2-vs-sphero-bolt-plus-comparatif.mdx",
+          "src/content/blog/mbot3-date-sortie-rumeurs-mbot2-rover-alternatives.mdx",
+          "src/content/blog/meilleur-robot-programmable-enfant-2027.mdx",
+          "src/content/blog/quel-robot-educatif-plus-de-1000-euros-guide-expert-2026.md",
+          "src/content/blog/robots-educatifs-2026-2027-nouveautes-calendrier-comparatif.mdx"
+        ]
+      }
+    },
+    {
+      "id": "129295:59801185747025",
+      "mid": "129295",
+      "marque": "Back To The Office - Ie",
+      "nom": "Sphero indi Class Pack (8 robots)",
+      "pageProduit": "https://backtotheoffice.ie/products/sphero-indi-class-pack-8-robots?variant=59801185747025",
+      "lienAffilie": "https://www.awin1.com/cread.php?awinmid=129295&awinaffid=3126073&ued=https%3A%2F%2Fbacktotheoffice.ie%2Fproducts%2Fsphero-indi-class-pack-8-robots%3Fvariant%3D59801185747025",
+      "image": "https://cdn.shopify.com/s/files/1/0975/0036/4881/files/ccd0e06e6977d8f777e74d35d99e4b3b.jpg?v=1784027372",
+      "prix": 1960.99,
+      "devise": "EUR",
+      "motifPrix": null,
+      "dateReleve": "2026-12-23",
+      "langue": "en",
+      "boutiqueEtrangere": true,
+      "avertissementMarche": "Fiche ou boutique étrangère (IE) — livraison en France non vérifiée",
+      "raison": {
+        "type": "produit-cite",
+        "detail": "Produit cité (src/content/blog/mbot2-vs-sphero-bolt-plus-comparatif.mdx)",
+        "pages": [
+          "src/content/blog/mbot2-vs-sphero-bolt-plus-comparatif.mdx",
+          "src/content/blog/mbot3-date-sortie-rumeurs-mbot2-rover-alternatives.mdx",
+          "src/content/blog/meilleur-robot-programmable-enfant-2027.mdx",
+          "src/content/blog/quel-robot-educatif-plus-de-1000-euros-guide-expert-2026.md",
+          "src/content/blog/robots-educatifs-2026-2027-nouveautes-calendrier-comparatif.mdx"
+        ]
+      }
+    },
+    {
+      "id": "61127:43605337505931",
+      "mid": "61127",
+      "marque": "elegoo",
+      "nom": "ELEGOO Smart Robot Car Kit V4.0 (With Camera)",
+      "pageProduit": "https://de.elegoo.com/products/elegoo-smart-robot-car-kit-v-4-0?variant=43605337505931",
+      "lienAffilie": "https://www.awin1.com/cread.php?awinmid=61127&awinaffid=3126073&ued=https%3A%2F%2Fde.elegoo.com%2Fproducts%2Felegoo-smart-robot-car-kit-v-4-0%3Fvariant%3D43605337505931",
+      "image": "https://cdn.shopify.com/s/files/1/0688/4687/8859/files/elegoo-uno-r3-project-smart-robot-car-kit-v-40-with-camera-arduino-stem-kits-elegoo-shop-213405_58c1b112-f35e-4a45-b0e7-a5429f93200e.jpg?v=1750937413",
+      "prix": 69.99,
+      "devise": "EUR",
+      "motifPrix": null,
+      "dateReleve": "2026-12-23",
+      "langue": "de",
+      "boutiqueEtrangere": true,
+      "avertissementMarche": "Fiche ou boutique étrangère (EN) — livraison en France non vérifiée",
+      "raison": {
+        "type": "produit-cite",
+        "detail": "Produit cité (src/content/blog/equipement-robotique-locataire.mdx)",
+        "pages": [
+          "src/content/blog/equipement-robotique-locataire.mdx",
+          "src/content/blog/meilleur-robot-programmable-enfant-2026.mdx",
+          "src/content/blog/quel-robot-acheter-enfant-10-ans-guide-achat.mdx",
+          "src/content/blog/robot-moins-de-100-euros.mdx",
+          "src/pages/de/arduino-roboter-bausatz-fuer-kinder.md"
+        ]
+      }
+    },
+    {
+      "id": "77138:118407",
+      "mid": "77138",
+      "marque": "Powerplanet_ES",
+      "nom": "Robot educativo Makeblock mBot Ranger +100 Piezas +8 años",
+      "pageProduit": "https://www.powerplanetonline.com/es/makebloc-mbot-ranger-kit-de-robotica",
+      "lienAffilie": "https://www.awin1.com/cread.php?awinmid=77138&awinaffid=3126073&ued=https%3A%2F%2Fwww.powerplanetonline.com%2Fes%2Fmakebloc-mbot-ranger-kit-de-robotica",
+      "image": "https://www.powerplanetonline.com/cdnassets/products/122750/oem-robot-educativo-makeblock-mbot-ranger-2_l.webp",
+      "prix": 229,
+      "devise": "EUR",
+      "motifPrix": null,
+      "dateReleve": "2026-12-23",
+      "langue": "es",
+      "boutiqueEtrangere": true,
+      "avertissementMarche": "Fiche ou boutique étrangère (ES) — livraison en France non vérifiée",
+      "raison": {
+        "type": "produit-cite",
+        "detail": "Produit cité (src/pages/es/a-que-edad-empezar-programacion-ninos.md)",
+        "pages": [
+          "src/pages/es/a-que-edad-empezar-programacion-ninos.md",
+          "src/pages/es/actividad-mbot-desfilar-texto.md",
+          "src/pages/es/actividad-mbot-detector-intrusion.md",
+          "src/pages/es/actividad-mbot-hacer-parpadear-leds.md",
+          "src/pages/es/actividad-mbot-medir-distancias.md"
+        ]
+      }
+    },
+    {
+      "id": "61127:45521189372180",
+      "mid": "61127",
+      "marque": "elegoo",
+      "nom": "ELEGOO Kit di auto robot intelligente v4.0 (con fotocamera)",
+      "pageProduit": "https://eu.elegoo.com/it-it/products/elegoo-smart-robot-car-kit-v-4-0?variant=45521189372180",
+      "lienAffilie": "https://www.awin1.com/cread.php?awinmid=61127&awinaffid=3126073&ued=https%3A%2F%2Feu.elegoo.com%2Fit-it%2Fproducts%2Felegoo-smart-robot-car-kit-v-4-0%3Fvariant%3D45521189372180",
+      "image": "https://cdn.shopify.com/s/files/1/0766/6450/4596/files/elegoo-uno-r3-project-smart-robot-car-kit-v-40-with-camera-arduino-stem-kits-elegoo-shop-213405_58c1b112-f35e-4a45-b0e7-a5429f93200e.jpg?v=1710986013",
+      "prix": 69.99,
+      "devise": "EUR",
+      "motifPrix": null,
+      "dateReleve": "2026-12-23",
+      "langue": "it",
+      "boutiqueEtrangere": true,
+      "avertissementMarche": "Fiche ou boutique étrangère (EN) — livraison en France non vérifiée",
+      "raison": {
+        "type": "produit-cite",
+        "detail": "Produit cité (src/content/blog/equipement-robotique-locataire.mdx)",
+        "pages": [
+          "src/content/blog/equipement-robotique-locataire.mdx",
+          "src/content/blog/meilleur-robot-programmable-enfant-2026.mdx",
+          "src/content/blog/quel-robot-acheter-enfant-10-ans-guide-achat.mdx",
+          "src/pages/de/arduino-roboter-bausatz-fuer-kinder.md",
+          "src/pages/de/bester-programmierbarer-roboter-fuer-kinder.md"
+        ]
+      }
+    },
+    {
+      "id": "16937:1068299",
+      "mid": "16937",
+      "marque": "shifter DE",
+      "nom": "Ozobot MINT Coding Roboter \"Ari Starterset\"",
+      "pageProduit": "https://www.shifter.shop/product/1068299/ozobot-mint-coding-roboter-ari-starterset?utm_source=idealo&utm_medium=psm&utm_campaign=idealo&sPartner=idealo",
+      "lienAffilie": "https://www.awin1.com/cread.php?awinmid=16937&awinaffid=3126073&ued=https%3A%2F%2Fwww.shifter.shop%2Fproduct%2F1068299%2Fozobot-mint-coding-roboter-ari-starterset%3Futm_source%3Didealo%26utm_medium%3Dpsm%26utm_campaign%3Didealo%26sPartner%3Didealo",
+      "image": "https://shifter.shop/media/image/90/df/0a/Artikel_1068299_1_1280x1280.png",
+      "prix": 349,
+      "devise": "EUR",
+      "motifPrix": null,
+      "dateReleve": "2026-12-23",
+      "langue": "de",
+      "boutiqueEtrangere": true,
+      "avertissementMarche": "Fiche ou boutique étrangère (DE) — livraison en France non vérifiée",
+      "raison": {
+        "type": "produit-cite",
+        "detail": "Produit cité (src/content/blog/meilleur-robot-programmable-enfant-2027.mdx)",
+        "pages": [
+          "src/content/blog/meilleur-robot-programmable-enfant-2027.mdx",
+          "src/content/blog/quel-robot-educatif-autour-de-200-euros-guide-2026.mdx",
+          "src/pages/de/bester-lernroboter-2027.md",
+          "src/pages/en/best-educational-robot-2027.md",
+          "src/pages/en/educational-robot-around-200.md"
+        ]
+      }
+    },
+    {
+      "id": "88345:521096",
+      "mid": "88345",
+      "marque": "Geekbuying",
+      "nom": "Raspberry Pi 4 Model B 2GB RAM BCM2711 Quad Core",
+      "pageProduit": "https://www.geekbuying.com/item/Raspberry-Pi-4-Model-B-2GB-RAM-BCM2711-Quad-Core-521096.html",
+      "lienAffilie": "https://www.awin1.com/cread.php?awinmid=88345&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekbuying.com%2Fitem%2FRaspberry-Pi-4-Model-B-2GB-RAM-BCM2711-Quad-Core-521096.html",
+      "image": "https://img.gkbcdn.com/s3/p/2023-07-01/Raspberry-Pi-4-Model-B-2GB-RAM-BCM2711-Quad-Core-521096-0.jpg",
+      "prix": 74.99,
+      "devise": "USD",
+      "motifPrix": null,
+      "dateReleve": "2026-12-23",
+      "langue": "en",
+      "boutiqueEtrangere": true,
+      "avertissementMarche": "Fiche ou boutique étrangère (EN) — livraison en France non vérifiée",
+      "raison": {
+        "type": "produit-cite",
+        "detail": "Produit cité (src/content/blog/raspberry-pi-3-vs-4-vs-5-comparatif-2026.md)",
+        "pages": [
+          "src/content/blog/raspberry-pi-3-vs-4-vs-5-comparatif-2026.md",
+          "src/pages/de/raspberry-pi-3-vs-4-vs-5.md",
+          "src/pages/en/raspberry-pi-3-vs-4-vs-5.md",
+          "src/pages/es/raspberry-pi-3-vs-4-vs-5.md",
+          "src/pages/it/raspberry-pi-3-vs-4-vs-5.md"
+        ]
+      }
+    },
+    {
+      "id": "77138:118408",
+      "mid": "77138",
+      "marque": "Powerplanet_ES",
+      "nom": "Robot educativo Makeblock Codey Rocky Education Version Desde 6 años",
+      "pageProduit": "https://www.powerplanetonline.com/es/robot-educativo-makeblock-codey-rocky",
+      "lienAffilie": "https://www.awin1.com/cread.php?awinmid=77138&awinaffid=3126073&ued=https%3A%2F%2Fwww.powerplanetonline.com%2Fes%2Frobot-educativo-makeblock-codey-rocky",
+      "image": "https://www.powerplanetonline.com/cdnassets/products/122751/oem-robot-makeblock-codey-rocky-education-2_l.webp",
+      "prix": 154.95,
+      "devise": "EUR",
+      "motifPrix": null,
+      "dateReleve": "2026-12-23",
+      "langue": "es",
+      "boutiqueEtrangere": true,
+      "avertissementMarche": "Fiche ou boutique étrangère (ES) — livraison en France non vérifiée",
+      "raison": {
+        "type": "marque-citee",
+        "detail": "Marque citée (src/content/blog/10-projets-mbot-gratuits-classe-faciles.mdx)",
+        "pages": [
+          "src/content/blog/10-projets-mbot-gratuits-classe-faciles.mdx",
+          "src/content/blog/activite-mbot-detecteur-dintrusion.md",
+          "src/content/blog/activite-mbot-faire-clignoter-les-leds.md",
+          "src/content/blog/activite-mbot-faire-defiler-un-texte.md",
+          "src/content/blog/activite-mbot-mesurer-des-distances.md"
+        ]
+      }
+    },
+    {
+      "id": "77138:119229",
+      "mid": "77138",
+      "marque": "Powerplanet_ES",
+      "nom": "Robot aspirador Dreame X60 Pro Ultra Complete Blanco AI OmniSight System 3.0 Friegasuelos",
+      "pageProduit": "https://www.powerplanetonline.com/es/dreame-x60-pro-ultra-complete-blanco",
+      "lienAffilie": "https://www.awin1.com/cread.php?awinmid=77138&awinaffid=3126073&ued=https%3A%2F%2Fwww.powerplanetonline.com%2Fes%2Fdreame-x60-pro-ultra-complete-blanco",
+      "image": "https://www.powerplanetonline.com/cdnassets/products/123573/dreame-x60-pro-ultra-complete-blanco-principal_l.webp",
+      "prix": 1198.95,
+      "devise": "EUR",
+      "motifPrix": null,
+      "dateReleve": "2026-12-23",
+      "langue": "es",
+      "boutiqueEtrangere": true,
+      "avertissementMarche": "Fiche ou boutique étrangère (ES) — livraison en France non vérifiée",
+      "raison": {
+        "type": "marque-citee",
+        "detail": "Marque citée (src/content/domotique/debuter-domotique-par-ou-commencer.mdx)",
+        "pages": [
+          "src/content/domotique/debuter-domotique-par-ou-commencer.mdx",
+          "src/content/domotique/robot-aspirateur-compatible-home-assistant.mdx",
+          "src/content/domotique/robot-aspirateur-laveur-serpilliere-station.mdx",
+          "src/content/domotique/robot-aspirateur-moins-de-200-euros.mdx",
+          "src/pages/ca/smart-home/robot-vacuum-under-200.md"
+        ]
+      }
+    },
+    {
+      "id": "11447:4250236816890",
+      "mid": "11447",
+      "marque": "ELV DE",
+      "nom": "Raspberry Pi 3B+ Starter-Set, Mini-PC, komplett montiert und betriebsbereit",
+      "pageProduit": "https://de.elv.com/p/raspberry-pi-3b-starter-set-mini-pc-komplett-montiert-und-betriebsbereit-P250054/",
+      "lienAffilie": "https://www.awin1.com/cread.php?awinmid=11447&awinaffid=3126073&ued=https%3A%2F%2Fde.elv.com%2Fp%2Fraspberry-pi-3b-starter-set-mini-pc-komplett-montiert-und-betriebsbereit-P250054%2F",
+      "image": "https://media.elv.com/pdmain/250054_w08_raspberry_hb.jpg",
+      "prix": 99.95,
+      "devise": "EUR",
+      "motifPrix": null,
+      "dateReleve": "2026-12-23",
+      "langue": "de",
+      "boutiqueEtrangere": true,
+      "avertissementMarche": "Fiche ou boutique étrangère (EN) — livraison en France non vérifiée",
+      "raison": {
+        "type": "marque-citee",
+        "detail": "Marque citée (src/content/blog/alternatives-lego-spike-comparatif-2026.mdx)",
+        "pages": [
+          "src/content/blog/alternatives-lego-spike-comparatif-2026.mdx",
+          "src/content/blog/cadeau-geek-ado-programmation.mdx",
+          "src/content/blog/decouvrez-makeblock-cyberpi-une-carte-de-developpement-electronique-polyvalente.md",
+          "src/content/blog/equipement-robotique-locataire.mdx",
+          "src/content/blog/equiper-classe-robots-budget-packs-2026.mdx"
+        ]
+      }
+    },
+    {
+      "id": "61127:44479714426983",
+      "mid": "61127",
+      "marque": "elegoo",
+      "nom": "ELEGOO Conqueror Robot Tank Kit",
+      "pageProduit": "https://us.elegoo.com/products/elegoo-conqueror-robot-tank-kit?variant=44479714426983",
+      "lienAffilie": "https://www.awin1.com/cread.php?awinmid=61127&awinaffid=3126073&ued=https%3A%2F%2Fus.elegoo.com%2Fproducts%2Felegoo-conqueror-robot-tank-kit%3Fvariant%3D44479714426983",
+      "image": "https://cdn.shopify.com/s/files/1/0684/4792/8423/files/elegoo-conqueror-robot-tank-kit-compatible-with-arduino-ide-arduino-stem-kits-elegoo-shop-764095.jpg?v=1787636873",
+      "prix": 99.98,
+      "devise": "USD",
+      "motifPrix": null,
+      "dateReleve": "2026-12-23",
+      "langue": "en",
+      "boutiqueEtrangere": true,
+      "avertissementMarche": "Fiche ou boutique étrangère (EN) — livraison en France non vérifiée",
+      "raison": {
+        "type": "marque-citee",
+        "detail": "Marque citée (src/content/blog/alternatives-lego-spike-comparatif-2026.mdx)",
+        "pages": [
+          "src/content/blog/alternatives-lego-spike-comparatif-2026.mdx",
+          "src/content/blog/cadeau-geek-ado-programmation.mdx",
+          "src/content/blog/cadeau-robot-enfant-10-ans.mdx",
+          "src/content/blog/cadeau-robot-enfant-8-ans.mdx",
+          "src/content/blog/equipement-robotique-locataire.mdx"
+        ]
+      }
+    },
+    {
+      "id": "61127:44479713149031",
+      "mid": "61127",
+      "marque": "elegoo",
+      "nom": "ELEGOO OwlBot Smart Robot Car Kit",
+      "pageProduit": "https://us.elegoo.com/products/elegoo-owlbot-smart-robot-car-kit?variant=44479713149031",
+      "lienAffilie": "https://www.awin1.com/cread.php?awinmid=61127&awinaffid=3126073&ued=https%3A%2F%2Fus.elegoo.com%2Fproducts%2Felegoo-owlbot-smart-robot-car-kit%3Fvariant%3D44479713149031",
+      "image": "https://cdn.shopify.com/s/files/1/0684/4792/8423/files/elegoo-owlbot-smart-robot-car-kit-compatible-with-arduino-ide-arduino-stem-kits-elegoo-shop-406831.jpg?v=1787636904",
+      "prix": 99.99,
+      "devise": "USD",
+      "motifPrix": null,
+      "dateReleve": "2026-12-23",
+      "langue": "en",
+      "boutiqueEtrangere": true,
+      "avertissementMarche": "Fiche ou boutique étrangère (EN) — livraison en France non vérifiée",
+      "raison": {
+        "type": "marque-citee",
+        "detail": "Marque citée (src/content/blog/alternatives-lego-spike-comparatif-2026.mdx)",
+        "pages": [
+          "src/content/blog/alternatives-lego-spike-comparatif-2026.mdx",
+          "src/content/blog/cadeau-geek-ado-programmation.mdx",
+          "src/content/blog/cadeau-robot-enfant-10-ans.mdx",
+          "src/content/blog/cadeau-robot-enfant-8-ans.mdx",
+          "src/content/blog/equipement-robotique-locataire.mdx"
+        ]
+      }
+    },
+    {
+      "id": "121790:shopify_fr_15118862844253_56330888675677",
+      "mid": "121790",
+      "marque": "Shelly FR",
+      "nom": "LinkedGo Smart HVAC thermostat",
+      "pageProduit": "https://www.shelly.com/fr/products/linkedgo-smart-thermostat-st802-b?&utm_source=awin&utm_medium=aff&utm_campaign=All%20products%20-%20FR-awin&utm_content=LinkedGo%20Smart%20HVAC%20thermostat",
+      "lienAffilie": "https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Flinkedgo-smart-thermostat-st802-b%3F%26utm_source%3Dawin%26utm_medium%3Daff%26utm_campaign%3DAll%2520products%2520-%2520FR-awin%26utm_content%3DLinkedGo%2520Smart%2520HVAC%2520thermostat",
+      "image": "https://cdn.shopify.com/s/files/1/0871/9967/8813/files/LinkedGoThermostatST802-B_-_1_-_main_c3d68b26-5473-4213-8fbb-5df0de014064.png?v=1739522474",
+      "prix": 108.9,
+      "devise": "EUR",
+      "motifPrix": null,
+      "dateReleve": "2026-12-23",
+      "langue": "fr",
+      "boutiqueEtrangere": false,
+      "avertissementMarche": null,
+      "raison": {
+        "type": "marque-citee",
+        "detail": "Marque citée (src/content/blog/mblock-depannage-codes-erreurs-mbot-arduino.mdx)",
+        "pages": [
+          "src/content/blog/mblock-depannage-codes-erreurs-mbot-arduino.mdx",
+          "src/content/domotique-i18n/de/homey-pro-mini-auspacken-einrichtung.mdx",
+          "src/content/domotique-i18n/en/esp32-esphome-temperature-sensor.mdx",
+          "src/content/domotique-i18n/en/esp32-smart-home-project-ideas.mdx",
+          "src/content/domotique-i18n/en/garage-door-smartphone-esp32-esphome.mdx"
+        ]
+      }
+    },
+    {
+      "id": "121790:shopify_fr_15115697914205_56314852671837",
+      "mid": "121790",
+      "marque": "Shelly FR",
+      "nom": "LinkedGo Smart floor heating thermostat",
+      "pageProduit": "https://www.shelly.com/fr/products/linkedgo-smart-floor-heating-thermostat?&utm_source=awin&utm_medium=aff&utm_campaign=All%20products%20-%20FR-awin&utm_content=LinkedGo%20Smart%20floor%20heating%20thermostat",
+      "lienAffilie": "https://www.awin1.com/cread.php?awinmid=121790&awinaffid=3126073&ued=https%3A%2F%2Fwww.shelly.com%2Ffr%2Fproducts%2Flinkedgo-smart-floor-heating-thermostat%3F%26utm_source%3Dawin%26utm_medium%3Daff%26utm_campaign%3DAll%2520products%2520-%2520FR-awin%26utm_content%3DLinkedGo%2520Smart%2520floor%2520heating%2520thermostat",
+      "image": "https://cdn.shopify.com/s/files/1/0871/9967/8813/files/LinkedGoThermostatST1820_-_1_-_main_1.png?v=1739884619",
+      "prix": 68.9,
+      "devise": "EUR",
+      "motifPrix": null,
+      "dateReleve": "2026-12-23",
+      "langue": "fr",
+      "boutiqueEtrangere": false,
+      "avertissementMarche": null,
+      "raison": {
+        "type": "marque-citee",
+        "detail": "Marque citée (src/content/blog/mblock-depannage-codes-erreurs-mbot-arduino.mdx)",
+        "pages": [
+          "src/content/blog/mblock-depannage-codes-erreurs-mbot-arduino.mdx",
+          "src/content/domotique-i18n/de/homey-pro-mini-auspacken-einrichtung.mdx",
+          "src/content/domotique-i18n/en/esp32-esphome-temperature-sensor.mdx",
+          "src/content/domotique-i18n/en/esp32-smart-home-project-ideas.mdx",
+          "src/content/domotique-i18n/en/garage-door-smartphone-esp32-esphome.mdx"
+        ]
+      }
+    },
+    {
+      "id": "97677:GMA5R75800-32512-EU",
+      "mid": "97677",
+      "marque": "Geekom FR",
+      "nom": "GEEKOM A5 AMD Ryzen 7 5800H - R7-5800H 32Go RAM+512Go SSD",
+      "pageProduit": "https://www.geekom.fr/geekom-a5-mini-pc/",
+      "lienAffilie": "https://www.awin1.com/cread.php?awinmid=97677&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekom.fr%2Fgeekom-a5-mini-pc%2F",
+      "image": "https://img.geekom.fr/geekomfr/2023/09/GEEKOM-A5-cpugpu.webp",
+      "prix": null,
+      "devise": "USD",
+      "motifPrix": "Devise du flux (USD) incompatible avec le marché de la page www.geekom.fr (EUR attendu)",
+      "dateReleve": "2026-12-23",
+      "langue": "en",
+      "boutiqueEtrangere": false,
+      "avertissementMarche": null,
+      "raison": {
+        "type": "marque-citee",
+        "detail": "Marque citée (src/content/domotique/home-assistant-raspberry-pi-5-installation.mdx)",
+        "pages": [
+          "src/content/domotique/home-assistant-raspberry-pi-5-installation.mdx"
+        ]
+      }
+    },
+    {
+      "id": "97677:GMAS5R95900-321T-EU",
+      "mid": "97677",
+      "marque": "Geekom FR",
+      "nom": "GEEKOM AS 5 AMD Ryzen 9 5900HX - R9-5900HX 32Go RAM +1To SSD",
+      "pageProduit": "https://www.geekom.fr/geekom-as-5-mini-pc/",
+      "lienAffilie": "https://www.awin1.com/cread.php?awinmid=97677&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekom.fr%2Fgeekom-as-5-mini-pc%2F",
+      "image": "https://www.geekom.fr/wp-content/uploads/2023/05/GEEKOM-AS-5-GPUCPU-R9-5900HX.webp",
+      "prix": null,
+      "devise": "USD",
+      "motifPrix": "Devise du flux (USD) incompatible avec le marché de la page www.geekom.fr (EUR attendu)",
+      "dateReleve": "2026-12-23",
+      "langue": "en",
+      "boutiqueEtrangere": false,
+      "avertissementMarche": null,
+      "raison": {
+        "type": "marque-citee",
+        "detail": "Marque citée (src/content/domotique/home-assistant-raspberry-pi-5-installation.mdx)",
+        "pages": [
+          "src/content/domotique/home-assistant-raspberry-pi-5-installation.mdx"
+        ]
+      }
+    },
+    {
+      "id": "97677:GMA6R77735HS-L6-EU",
+      "mid": "97677",
+      "marque": "Geekom FR",
+      "nom": "GEEKOM A6 Mini PC avec AMD Ryzen? 7 6800H - 32Go RAM + 1To SSD",
+      "pageProduit": "https://www.geekom.fr/geekom-a6-mini-pc/",
+      "lienAffilie": "https://www.awin1.com/cread.php?awinmid=97677&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekom.fr%2Fgeekom-a6-mini-pc%2F",
+      "image": "https://www.geekom.fr/wp-content/uploads/2025/01/2-768x768.webp",
+      "prix": null,
+      "devise": "USD",
+      "motifPrix": "Devise du flux (USD) incompatible avec le marché de la page www.geekom.fr (EUR attendu)",
+      "dateReleve": "2026-12-23",
+      "langue": "en",
+      "boutiqueEtrangere": false,
+      "avertissementMarche": null,
+      "raison": {
+        "type": "marque-citee",
+        "detail": "Marque citée (src/content/domotique/home-assistant-raspberry-pi-5-installation.mdx)",
+        "pages": [
+          "src/content/domotique/home-assistant-raspberry-pi-5-installation.mdx"
+        ]
+      }
+    },
+    {
+      "id": "97677:GMXT12i912900-321T-EU",
+      "mid": "97677",
+      "marque": "Geekom FR",
+      "nom": "GEEKOM XT12 Pro Mini PC Intel Core i9-12900H de 12e generation",
+      "pageProduit": "https://www.geekom.fr/geekom-xt12-pro-mini-pc/",
+      "lienAffilie": "https://www.awin1.com/cread.php?awinmid=97677&awinaffid=3126073&ued=https%3A%2F%2Fwww.geekom.fr%2Fgeekom-xt12-pro-mini-pc%2F",
+      "image": "https://www.geekom.fr/wp-content/uploads/2024/04/XT12-PRO-CPU.webp",
+      "prix": null,
+      "devise": "USD",
+      "motifPrix": "Devise du flux (USD) incompatible avec le marché de la page www.geekom.fr (EUR attendu)",
+      "dateReleve": "2026-12-23",
+      "langue": "en",
+      "boutiqueEtrangere": false,
+      "avertissementMarche": null,
+      "raison": {
+        "type": "marque-citee",
+        "detail": "Marque citée (src/content/domotique/home-assistant-raspberry-pi-5-installation.mdx)",
+        "pages": [
+          "src/content/domotique/home-assistant-raspberry-pi-5-installation.mdx"
+        ]
+      }
+    },
+    {
+      "id": "51799:53628477702491",
+      "mid": "51799",
+      "marque": "EcoFlow FR",
+      "nom": "Passerelle EcoFlow STREAM",
+      "pageProduit": "https://fr.ecoflow.com/products/stream-gateway?variant=53628477702491&om=13480",
+      "lienAffilie": "https://www.awin1.com/cread.php?awinmid=51799&awinaffid=3126073&ued=https%3A%2F%2Ffr.ecoflow.com%2Fproducts%2Fstream-gateway%3Fvariant%3D53628477702491%26om%3D13480",
+      "image": "https://cdn.shopify.com/s/files/1/0625/0718/8450/files/passerelle-ecoflow-stream-1250324474.webp?v=1784631038",
+      "prix": 499,
+      "devise": "EUR",
+      "motifPrix": null,
+      "dateReleve": "2026-12-23",
+      "langue": "fr",
+      "boutiqueEtrangere": false,
+      "avertissementMarche": null,
+      "raison": {
+        "type": "marque-citee",
+        "detail": "Marque citée (src/content/domotique/home-assistant-2026-10-nouveautes-matter-reolink-tuya-batteries.mdx)",
+        "pages": [
+          "src/content/domotique/home-assistant-2026-10-nouveautes-matter-reolink-tuya-batteries.mdx",
+          "src/content/domotique/piloter-chauffage-electrique-fil-pilote-zigbee-shelly-home-assistant.mdx",
+          "src/content/domotique/secours-electrique-home-assistant-onduleur-station-ecoflow-shelly.mdx",
+          "src/content/domotique/secours-electrique-home-assistant-onduleur-station.mdx",
+          "src/content/domotique/tendances-domotique-2027-ces-mmwave-ia-locale-energie-sans-abonnement.mdx"
+        ]
+      }
+    },
+    {
+      "id": "114674:51730469355825",
+      "mid": "114674",
+      "marque": "Narwal FR",
+      "nom": "Narwal Flow Aspirateur Robot Laveur",
+      "pageProduit": "https://fr.narwal.com/products/narwal-flow-aspirateur-robot-laveur?variant=51730469355825",
+      "lienAffilie": "https://www.awin1.com/cread.php?awinmid=114674&awinaffid=3126073&ued=https%3A%2F%2Ffr.narwal.com%2Fproducts%2Fnarwal-flow-aspirateur-robot-laveur%3Fvariant%3D51730469355825",
+      "image": "https://cdn.shopify.com/s/files/1/0916/7093/7905/files/Frame_1312319310.jpg?v=1774851506",
+      "prix": 599,
+      "devise": "EUR",
+      "motifPrix": null,
+      "dateReleve": "2026-12-23",
+      "langue": "fr",
+      "boutiqueEtrangere": false,
+      "avertissementMarche": null,
+      "raison": {
+        "type": "marque-citee",
+        "detail": "Marque citée (src/pages/it/domotica/robot-aspirapolvere-sotto-200-euro.md)",
+        "pages": [
+          "src/pages/it/domotica/robot-aspirapolvere-sotto-200-euro.md"
+        ]
+      }
+    },
+    {
+      "id": "114674:51703921377585",
+      "mid": "114674",
+      "marque": "Narwal FR",
+      "nom": "Narwal Freo S Aspirateur Robot Laveur",
+      "pageProduit": "https://fr.narwal.com/products/narwal-freo-s-aspirateur-robot-laveur?variant=51703921377585",
+      "lienAffilie": "https://www.awin1.com/cread.php?awinmid=114674&awinaffid=3126073&ued=https%3A%2F%2Ffr.narwal.com%2Fproducts%2Fnarwal-freo-s-aspirateur-robot-laveur%3Fvariant%3D51703921377585",
+      "image": "https://cdn.shopify.com/s/files/1/0916/7093/7905/files/BX3-AMZ-_bundle_1_5b6c1678-e5b7-42f7-8598-c01e303b5579.jpg?v=1772525265",
+      "prix": 204,
+      "devise": "EUR",
+      "motifPrix": null,
+      "dateReleve": "2026-12-23",
+      "langue": "fr",
+      "boutiqueEtrangere": false,
+      "avertissementMarche": null,
+      "raison": {
+        "type": "marque-citee",
+        "detail": "Marque citée (src/pages/it/domotica/robot-aspirapolvere-sotto-200-euro.md)",
+        "pages": [
+          "src/pages/it/domotica/robot-aspirapolvere-sotto-200-euro.md"
+        ]
+      }
+    },
+    {
+      "id": "114674:53737511387441",
+      "mid": "114674",
+      "marque": "Narwal FR",
+      "nom": "Narwal Flow 2 Aspirateur Robot Laveur",
+      "pageProduit": "https://fr.narwal.com/products/narwal-flow-2-aspirateur-robot-laveur?variant=53737511387441",
+      "lienAffilie": "https://www.awin1.com/cread.php?awinmid=114674&awinaffid=3126073&ued=https%3A%2F%2Ffr.narwal.com%2Fproducts%2Fnarwal-flow-2-aspirateur-robot-laveur%3Fvariant%3D53737511387441",
+      "image": "https://cdn.shopify.com/s/files/1/0916/7093/7905/files/FLOW2BLACKXMAS.png?v=1797330529",
+      "prix": 1299,
+      "devise": "EUR",
+      "motifPrix": null,
+      "dateReleve": "2026-12-23",
+      "langue": "fr",
+      "boutiqueEtrangere": false,
+      "avertissementMarche": null,
+      "raison": {
+        "type": "marque-citee",
+        "detail": "Marque citée (src/pages/it/domotica/robot-aspirapolvere-sotto-200-euro.md)",
+        "pages": [
+          "src/pages/it/domotica/robot-aspirapolvere-sotto-200-euro.md"
+        ]
+      }
+    }
+  ]
+}
