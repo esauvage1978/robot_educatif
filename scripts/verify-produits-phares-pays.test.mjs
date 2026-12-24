@@ -14,6 +14,8 @@ import {
   estPertinentHistoriqueTropAncien,
   estRedirectionVersAccueil,
   estRedirectionVersAutreProduit,
+  estRedirectionVersCollectionOuCategorie,
+  estAccessoireScan3dlabParPays,
   est1piece1ampouleMotEclairageParPays,
   estUrlPrixHufAberrant,
   est1piece1ampouleFauxPositifParPays,
@@ -623,6 +625,152 @@ test('par pays : corrections 7 — liens password et autre produit', () => {
   const retenus = selectionnerPharesParPays([cBad, cOk], citationsVides, 'scan3dlab', liens, {});
   assert.ok(!retenus.some((p) => p.id === '100:atom'));
   assert.ok(retenus.some((p) => p.id === '100:ok'));
+});
+
+test('par pays : corrections 8 — redirection slug hors Atomstack acceptée', () => {
+  const okEntree = (urlFinale) => ({ statut: 200, classe: 'ok', urlFinale, note: null });
+  assert.equal(
+    estRedirectionVersAutreProduit(
+      'https://jump.beezup.com/foo?url=sauna',
+      okEntree('https://saunajardin.fr/produit/sauna-feroe'),
+    ),
+    false,
+  );
+  assert.equal(
+    estRedirectionVersAutreProduit(
+      'https://www.geekbuying.com/item/robot-vacuum-narwal',
+      okEntree('https://fr.geekbuying.com/item/aspirateur-robot-narwal'),
+    ),
+    false,
+  );
+  assert.equal(
+    estRedirectionVersAutreProduit(
+      'https://www.utalk.com/plans/shareasaleplans?lang=en',
+      okEntree('https://www.utalk.com/fr/plans/dutch'),
+    ),
+    false,
+  );
+  assert.equal(
+    estRedirectionVersAutreProduit(
+      'https://paj-gps.fr/produit/pet-finder-4g-mini/',
+      okEntree('https://paj-gps.fr/produit/pet-finder-4g/?model=mini'),
+    ),
+    false,
+  );
+  assert.equal(
+    estRedirectionVersAutreProduit(
+      'https://de.hoymiles.com/products/hoymiles-dts-phase',
+      okEntree('https://shop.hoymiles.com/products/hoymiles-dts-3-phase'),
+    ),
+    false,
+  );
+  assert.equal(
+    estRedirectionVersAutreProduit('https://atomstack.com/products/atomstack-a70-pro', {
+      statut: 200,
+      classe: 'ok',
+      urlFinale: 'https://atomstack.com/fr-eu/products/atomstack-a70-max',
+    }),
+    true,
+  );
+  assert.equal(
+    estRedirectionVersCollectionOuCategorie({
+      statut: 200,
+      classe: 'ok',
+      urlFinale: 'https://atomstack.com/collections/laser-engravers',
+    }),
+    true,
+  );
+});
+
+test('par pays : corrections 8 — Vevor généraliste spot welding et cooled', () => {
+  const cfg = {};
+  assert.equal(
+    est1piece1ampouleMotEclairageParPays('VEVOR CNC Spindle Motor Kits Air Cooled 110V'),
+    false,
+  );
+  assert.equal(est1piece1ampouleFauxPositifParPays('VEVOR Stud Welder Dent Repair Kit, Spot Welding Machine'), true);
+  assert.equal(
+    evaluerPertinenceParPays(
+      'VEVOR Weight Sled System for Strength Training',
+      89,
+      '1piece1ampoule',
+      () => true,
+      cfg,
+      '28831',
+    ).retenu,
+    false,
+  );
+  assert.equal(
+    evaluerPertinenceParPays(
+      'VEVOR 3 KW Karosserie Ausbeulspotter Punktschweißgerät',
+      199,
+      '1piece1ampoule',
+      () => true,
+      cfg,
+      '28833',
+    ).retenu,
+    false,
+  );
+  assert.equal(
+    evaluerPertinenceParPays(
+      'VEVOR LED-Garagenleuchten 2er Pack',
+      35,
+      '1piece1ampoule',
+      () => true,
+      cfg,
+      '28833',
+    ).retenu,
+    true,
+  );
+  assert.equal(
+    evaluerPertinenceParPays(
+      'VEVOR Luce Solare da Esterno per Fienile',
+      29,
+      '1piece1ampoule',
+      () => true,
+      cfg,
+      '28831',
+    ).retenu,
+    true,
+  );
+});
+
+test('par pays : corrections 8 — scan3dlab accessoires et combo graveur', () => {
+  const cfg = {};
+  assert.equal(estAccessoireScan3dlabParPays('Creality Scan Bridge'), true);
+  assert.equal(estAccessoireScan3dlabParPays('ORTUR Smoke Purifier 10 258m³h'), true);
+  assert.equal(
+    estAccessoireScan3dlabParPays('BIGTREETECH BTT Octopus Pro V1.1 For 3D Printer'),
+    true,
+  );
+  assert.equal(
+    estAccessoireScan3dlabParPays(
+      'Graveur laser Creality Falcon2 Pro 40 W, purificateur de fumée Mecpow P150',
+    ),
+    false,
+  );
+  assert.equal(
+    evaluerPertinenceParPays('Creality Scan Bridge', 49, 'scan3dlab', () => false, cfg).retenu,
+    false,
+  );
+  const liensPwd = new Map([
+    [
+      'https://crealitystorede.myshoplaza.com/products/k1',
+      {
+        statut: 200,
+        classe: 'ok',
+        urlFinale: 'https://crealitystorede.myshoplaza.com/password',
+        note: null,
+      },
+    ],
+  ]);
+  const cPwd = mkCandidat({
+    id: 'pwd:1',
+    nom: 'Creality K1 3D Printer',
+    pageProduit: 'https://crealitystorede.myshoplaza.com/products/k1',
+  });
+  const retenusPwd = selectionnerPharesParPays([cPwd], citationsVides, 'scan3dlab', liensPwd, {});
+  assert.ok(!retenusPwd.some((p) => p.id === 'pwd:1'));
 });
 
 test('par pays : corrections 6 — clé couleurs NL et ordre des mots', () => {

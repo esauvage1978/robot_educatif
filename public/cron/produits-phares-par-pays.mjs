@@ -523,6 +523,13 @@ export function est1piece1ampouleFauxPositifParPays(nom) {
   ) {
     return true;
   }
+  if (
+    /welding|welder|schwei[sß]|spotter|ausbeulspotter|transferpresse|hei[sß]presse|incubat|\bsled\b|spindle|thermal\s+imager|emergency\s+exit|exit\s+sign|armpaar|punktschwei[sß]|spot\s+welding/.test(
+      s,
+    )
+  ) {
+    return true;
+  }
   return false;
 }
 
@@ -532,7 +539,7 @@ export function est1piece1ampouleMotEclairageParPays(nom) {
   const suspensionAuto =
     /suspension\s+(?:trainer|seat|desk|lift|kit\b)|\bsuspension\s+lift\b|inches?\s+of\s+suspension\s+lift/.test(s);
   if (!suspensionAuto && /\bsuspension\b/.test(s)) return true;
-  return /(?:light|lights|lamp|lampe|luminaire|led|leuchte|leuchten|applique|plafonnier|lustre|chandelier|sconce|pendant|bulb|ampoule|spot|projecteur|lanterne|vanity\s+light|mirror\s+with\s+lights|wandleuchte|deckenleuchte|stehleuchte|hanglamp|wandlamp|tafellamp|beleuchtung|illuminazione|plafond|ceiling\s+light|wall\s+light|outdoor\s+light|\be27\b|\be14\b|\bgu10\b)/.test(
+  return /(?:light|lights|lamp|lampe|luminaire|\bled\b|\bluce\b|leuchte|leuchten|applique|plafonnier|lustre|chandelier|sconce|pendant|bulb|ampoule|\bspots?\b|projecteur|lanterne|vanity\s+light|mirror\s+with\s+lights|wandleuchte|deckenleuchte|stehleuchte|hanglamp|wandlamp|tafellamp|beleuchtung|illuminazione|plafond|ceiling\s+light|wall\s+light|outdoor\s+light|\be27\b|\be14\b|\bgu10\b)/.test(
     s,
   );
 }
@@ -554,6 +561,17 @@ export function estConsommable3dSeulParPays(nom) {
     return false;
   }
   return true;
+}
+
+/** Accessoires / pièces détachées (scan3dlab, mode par pays) — pas les combos graveur + purificateur. */
+export function estAccessoireScan3dlabParPays(nom) {
+  const s = normaliserTexte(nom);
+  if (/scan\s*bridge/.test(s)) return true;
+  if (/mainboard|motherboard|carte\s*mere|carte-mere|\boctopus\b|btt\s*octopus/.test(s)) return true;
+  const purificateurSeul =
+    /smoke\s*purifier|purificateur(?:\s*de\s*fumee)?|\bfumee\b.*purificateur/.test(s)
+    && !/graveur|laser|engrav|falcon|sculpfun|atomstack|cutter|mecpow|ortur\s+laser|combo\b.*laser/.test(s);
+  return purificateurSeul;
 }
 
 function estServiceHebergementParPays(nom) {
@@ -730,6 +748,9 @@ export function evaluerPertinenceParPays(nom, prix, siteId, concerneLeSite, conf
         return { retenu: false, tier: 0, categorie: '', motifRejet: 'hors eclairage 1piece1ampoule generaliste' };
       }
     }
+    if (id === 'scan3dlab' && estAccessoireScan3dlabParPays(nom)) {
+      return { retenu: false, tier: 0, categorie: '', motifRejet: 'accessoire scan3dlab' };
+    }
     if (id === 'scan3dlab' && estConsommable3dSeulParPays(nom)) {
       return { retenu: false, tier: 0, categorie: '', motifRejet: 'consommable 3d' };
     }
@@ -798,13 +819,43 @@ export function estRedirectionVersAccueil(entree) {
   return false;
 }
 
-/** Redirection vers une fiche produit différente (slug final ≠ slug demandé). */
+function hostEstAtomstack(hostname) {
+  const h = String(hostname || '').toLowerCase().replace(/^www\./, '');
+  return h === 'atomstack.com' || h.endsWith('.atomstack.com');
+}
+
+/** Redirection vers collection / catégorie (= fiche produit invalide). */
+export function estRedirectionVersCollectionOuCategorie(entree) {
+  if (!entree?.urlFinale) return false;
+  try {
+    const path = new URL(String(entree.urlFinale)).pathname.toLowerCase();
+    if (/\/collections\b/.test(path)) return true;
+    if (/\/categor(y|ies)\b/.test(path)) return true;
+  } catch {
+    /* ignore */
+  }
+  return false;
+}
+
+/** Redirection Atomstack vers une autre fiche /products/ (ex. a70-pro → a70-max). */
 export function estRedirectionVersAutreProduit(urlDemandee, entree) {
   if (!entree?.urlFinale || !urlDemandee) return false;
+  let uDem;
+  let uFin;
+  try {
+    uDem = new URL(String(urlDemandee));
+    uFin = new URL(String(entree.urlFinale));
+  } catch {
+    return false;
+  }
+  if (!hostEstAtomstack(uDem.hostname) || !hostEstAtomstack(uFin.hostname)) return false;
+  const pathDem = uDem.pathname.toLowerCase();
+  const pathFin = uFin.pathname.toLowerCase();
+  if (!pathDem.includes('/products/') || !pathFin.includes('/products/')) return false;
   const a = segmentProduitCheminUrl(urlDemandee);
   const b = segmentProduitCheminUrl(entree.urlFinale);
-  if (!a || !b) return false;
-  return a !== b;
+  if (!a || !b || a === b) return false;
+  return true;
 }
 
 function lienStatutDeControle(pageProduit, controleLiens) {
@@ -815,6 +866,7 @@ function lienStatutDeControle(pageProduit, controleLiens) {
   if (
     entree.classe === '404'
     || estRedirectionVersAccueil(entree)
+    || estRedirectionVersCollectionOuCategorie(entree)
     || estRedirectionVersAutreProduit(norm, entree)
   ) {
     return '404';
