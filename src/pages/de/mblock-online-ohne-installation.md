@@ -115,9 +115,9 @@ Zum Vergleich mit der Tablet-App **mBlock Blockly** und dem **Python**-Editor si
 
 Die Makeblock-Bildungsroboter lassen sich von `ide.mblock.cc` aus programmieren. Produktname und Tagespreis vor dem Kauf prüfen:
 
-- **[Makeblock mBot (ca. 8–12 Jahre)](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21)** — Klassiker für Schulen · Scratch-Blöcke & Arduino · [Preis auf Amazon.de prüfen](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21)
-- **[Makeblock mBot2 CyberPi (ca. 10–14 Jahre)](https://www.amazon.de/dp/B0919F9CKS?tag=roboteducat00-21)** — Farbdisplay, Wi‑Fi, Akku · Blöcke & Python
-- **[Makeblock Codey Rocky (ca. 6–12 Jahre)](https://www.amazon.de/dp/B07CGH8NZ7?tag=roboteducat00-21)** — sofort spielbereit, LED-Matrix · Scratch & Python
+- **[Makeblock mBot (ca. 8–12 Jahre)](/go/az-de-022942ee9b/)** — Klassiker für Schulen · Scratch-Blöcke & Arduino · [Preis auf Amazon.de prüfen](/go/az-de-022942ee9b/)
+- **[Makeblock mBot2 CyberPi (ca. 10–14 Jahre)](/go/az-de-4ea6c3bb28/)** — Farbdisplay, Wi‑Fi, Akku · Blöcke & Python
+- **[Makeblock Codey Rocky (ca. 6–12 Jahre)](/go/az-de-336996c573/)** — sofort spielbereit, LED-Matrix · Scratch & Python
 
 <h2 id="unterricht">7. Tipps für den Unterricht mit ide.mblock.cc</h2>
 
@@ -144,19 +144,19 @@ Live eignet sich für die erste Stunde. Upload ist das Ziel, sobald das Programm
 
 Schulklassiker · Scratch-Blöcke und später Arduino. Listing prüfen: Bildungs-Kit Bluetooth/USB, keine reine Ersatzplatine.
 
-- [Amazon.de — Preis prüfen](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21)
+- [Amazon.de — Preis prüfen](/go/az-de-022942ee9b/)
 
 ### Makeblock mBot2 CyberPi (ca. 10–14 Jahre)
 
 Farbdisplay, Wi‑Fi, Akku · Blöcke und Python. Gut, wenn ein Roboter mitwachsen soll.
 
-- [Amazon.de — Preis prüfen](https://www.amazon.de/dp/B0919F9CKS?tag=roboteducat00-21)
+- [Amazon.de — Preis prüfen](/go/az-de-4ea6c3bb28/)
 
 ### Makeblock Codey Rocky (ca. 6–12 Jahre)
 
 Sofort spielbereit · ausdrucksstarke LED-Matrix · Scratch und Python.
 
-- [Amazon.de Suche](https://www.amazon.de/dp/B07CGH8NZ7?tag=roboteducat00-21)
+- [Amazon.de Suche](/go/az-de-336996c573/)
 
 Verwandte Leitfäden: [Welche mBlock-Software](/de/mblock-software-welche-waehlen/), [Erste Schritte mBlock 5](/de/erste-schritte-mblock-5/), [Bluetooth-Probleme](/de/mblock-bluetooth-probleme/).
 

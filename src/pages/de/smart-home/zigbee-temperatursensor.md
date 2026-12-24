@@ -33,7 +33,7 @@ Ein **Zigbee-Temperatursensor** überwacht Räume, steuert Heizung und warnt bei
 - Min/Max der letzten 24 h auf dem Display  
 - ZHA und Zigbee2MQTT  
 
-[SONOFF SNZB-02D bei Amazon.de](https://www.amazon.de/dp/B0BYZP8NK2?tag=roboteducat00-21) (Werbelink)
+[SONOFF SNZB-02D bei Amazon.de](/go/az-de-017ff8c5c7/) (Werbelink)
 
 ## Kurzvergleich
 

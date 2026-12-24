@@ -32,7 +32,7 @@ relatedLinks:
     href: "/programmation-enfant-a-quel-age-commencer/"
 ---
 
-À la maison, un robot sans écran se programme avec des boutons, des cartes ou une télécommande à flèches. Au relevé du **19 décembre 2026** (aligné sur le [comparatif robots](/meilleur-robot-programmable-enfant-2026/)), quatre références courantes sur Amazon.fr : le [Tale-Bot Pro](/go/az-fr-5baf9d0011/) (121,99 €, fiche indiquée 3 à 5 ans), le [kit Code & Go](/go/az-fr-94d8e0dcf5/) (68,06 €, 4 ans et plus), le [Bee-Bot](https://www.amazon.fr/dp/B08BTJFYT3?tag=manuso06-21) (88,80 €) et le [Botley 2.0](/go/az-fr-a7f91aab25/) (103,20 €, 5 ans et plus, décrit sans écran sur la fiche). Les prix bougent : le bouton ouvre la fiche du jour.
+À la maison, un robot sans écran se programme avec des boutons, des cartes ou une télécommande à flèches. Au relevé du **19 décembre 2026** (aligné sur le [comparatif robots](/meilleur-robot-programmable-enfant-2026/)), quatre références courantes sur Amazon.fr : le [Tale-Bot Pro](/go/az-fr-5baf9d0011/) (121,99 €, fiche indiquée 3 à 5 ans), le [kit Code & Go](/go/az-fr-94d8e0dcf5/) (68,06 €, 4 ans et plus), le [Bee-Bot](/go/az-fr-3e59444d8c/) (88,80 €) et le [Botley 2.0](/go/az-fr-a7f91aab25/) (103,20 €, 5 ans et plus, décrit sans écran sur la fiche). Les prix bougent : le bouton ouvre la fiche du jour.
 
 *Partenaire Amazon : une commission est possible sur un achat éligible, sans surcoût. Ce choix s’appuie sur les fiches du relevé, pas sur un essai en atelier.*
 
@@ -191,11 +191,11 @@ Prix indicatifs relevés le **19 décembre 2026** — ouvrez la fiche affiliée 
   </article>
   <article class="noel26-card">
     <div class="noel26-badge">Grille au sol</div>
-    <h3 class="noel26-name"><a href="https://www.amazon.fr/dp/B08BTJFYT3?tag=manuso06-21" target="_blank" rel="nofollow sponsored noopener">TTS Bee-Bot</a></h3>
+    <h3 class="noel26-name"><a href="/go/az-fr-3e59444d8c/" target="_blank" rel="nofollow sponsored noopener">TTS Bee-Bot</a></h3>
     <p class="noel26-desc">Robot abeille programmé par les flèches de son dos. Il avance d’une case à la fois sur un tapis quadrillé.</p>
-    <p class="noel26-price"><a href="https://www.amazon.fr/dp/B08BTJFYT3?tag=manuso06-21" target="_blank" rel="nofollow sponsored noopener">88,80 € le 9 novembre 2026</a></p>
+    <p class="noel26-price"><a href="/go/az-fr-3e59444d8c/" target="_blank" rel="nofollow sponsored noopener">88,80 € le 9 novembre 2026</a></p>
     <div class="noel26-btns">
-      <a href="https://www.amazon.fr/dp/B08BTJFYT3?tag=manuso06-21" target="_blank" rel="nofollow sponsored noopener" class="noel26-btn noel26-btn--amz">Voir le Bee-Bot sur Amazon</a>
+      <a href="/go/az-fr-3e59444d8c/" target="_blank" rel="nofollow sponsored noopener" class="noel26-btn noel26-btn--amz">Voir le Bee-Bot sur Amazon</a>
     </div>
   </article>
   <article class="noel26-card">
@@ -220,7 +220,7 @@ La fiche B0CZ6R182M indique 3 à 5 ans. Les commandes sont sur le robot, sans é
 
 ### Code & Go, pour un labyrinthe à boutons
 
-Le kit B01A5YMCH4 est indiqué 4 ans et plus. La souris mémorise les appuis sur son dos, puis elle traverse le plateau. Les murs se clipsent : il y a des pièces à ranger, sinon la séance suivante commence par les chercher. La [souris seule](https://www.amazon.fr/dp/B01B14XK00?tag=manuso06-21) (B01B14XK00) était à 40,99 € le même matin. Sa fiche indique aussi 4 ans et plus. Elle ne contient pas le labyrinthe du kit : le parcours se trace alors au sol.
+Le kit B01A5YMCH4 est indiqué 4 ans et plus. La souris mémorise les appuis sur son dos, puis elle traverse le plateau. Les murs se clipsent : il y a des pièces à ranger, sinon la séance suivante commence par les chercher. La [souris seule](/go/az-fr-1cbf3153bc/) (B01B14XK00) était à 40,99 € le même matin. Sa fiche indique aussi 4 ans et plus. Elle ne contient pas le labyrinthe du kit : le parcours se trace alors au sol.
 
 ![Souris Code & Go sur un labyrinthe à assembler](/images/products/code-and-go-souris.webp)
 

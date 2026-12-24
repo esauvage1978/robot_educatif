@@ -77,7 +77,7 @@ Verifica: movimento con <strong>bandiera verde</strong> in mBlock. Problemi: [Bl
 
 Scheda Arduino UNO, motori, sensori, <strong>camera FPV</strong>, modulo <strong>ESP8266</strong>. Montaggio <strong>1–2 h</strong>, documentazione soprattutto in inglese.
 
-<strong>Acquisto:</strong> [cerca ELEGOO Robot Car su Amazon.it](https://www.amazon.it/dp/B07474MMB5?tag=roboteducat0f-21) · [robot programmabili — Amazon.it](/go/az-it-0671e9bd00)
+<strong>Acquisto:</strong> [cerca ELEGOO Robot Car su Amazon.it](/go/az-it-040f0257e0/) · [robot programmabili — Amazon.it](/go/az-it-0671e9bd00)
 
 Per adolescenti: [robot 12 anni](/it/robot-programmabile-12-anni/). Principianti: [8 anni](/it/robot-programmabile-8-anni/).
 

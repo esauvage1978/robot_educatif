@@ -184,12 +184,12 @@ Pour un panorama des alternatives (sans écran, cartes, etc.) : [quel robot édu
 
 ## Liens Amazon (recherche affiliée)
 
-- [mBot Makeblock](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21)
-- [mBot2 Makeblock](https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21)
-- [mBot Ranger Makeblock](https://www.amazon.fr/dp/B07KG4JHBH?tag=manuso06-21)
-- [LEGO SPIKE Prime (stocks restants chez les revendeurs)](https://www.amazon.fr/dp/B07QN7ZJF9?tag=manuso06-21)
-- [LEGO SPIKE Essential (stocks restants chez les revendeurs)](https://www.amazon.fr/dp/B09LMS9YXX?tag=manuso06-21)
-- [LEGO Mindstorms Robot Inventor occasion / neuf marchands](https://www.amazon.fr/dp/B08586NDKT?tag=manuso06-21)
+- [mBot Makeblock](/go/az-fr-0b15bc9655/)
+- [mBot2 Makeblock](/go/az-be-07d440958e/)
+- [mBot Ranger Makeblock](/go/az-fr-56025dcab5/)
+- [LEGO SPIKE Prime (stocks restants chez les revendeurs)](/go/az-fr-248ff96510/)
+- [LEGO SPIKE Essential (stocks restants chez les revendeurs)](/go/az-fr-672ed11c73/)
+- [LEGO Mindstorms Robot Inventor occasion / neuf marchands](/go/az-fr-3a6bccbc69/)
 
 *Partenaire Amazon — commission possible sur achats éligibles, sans surcoût pour vous.*
 

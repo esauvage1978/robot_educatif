@@ -63,25 +63,25 @@ faqSchema:
 <td data-label="Prodotto"><span class="td-val">Home Assistant Green</span></td>
 <td data-label="Uso">Hub HA locale</td>
 <td data-label="Prezzo indicativo"><span class="td-val" data-amazon-price="1">Vedi il prezzo del giorno</span></td>
-<td data-label=""><a href="https://www.amazon.it/dp/B0CXVKSG19?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Vedi offerta →</a></td>
+<td data-label=""><a href="/go/az-it-d2a49e66a6/" rel="sponsored nofollow noopener" target="_blank">Vedi offerta →</a></td>
 </tr>
 <tr>
 <td data-label="Prodotto"><span class="td-val">SONOFF ZBDongle-E</span></td>
 <td data-label="Uso">Coordinatore Zigbee</td>
 <td data-label="Prezzo indicativo"><span class="td-val" data-amazon-price="1">25,53 €</span></td>
-<td data-label=""><a class="btn btn-action btn-sm" href="https://www.amazon.it/dp/B0B6P22YJC?tag=roboteducat0f-21" data-amazon-query="SONOFF ZBDongle-E" data-amazon-query="SONOFF ZBDongle-E" data-amazon-query="SONOFF ZBDongle-E" target="_blank" rel="sponsored nofollow noopener">Vedi offerta →</a></td>
+<td data-label=""><a class="btn btn-action btn-sm" href="/go/az-it-2207682efa/" data-amazon-query="SONOFF ZBDongle-E" data-amazon-query="SONOFF ZBDongle-E" data-amazon-query="SONOFF ZBDongle-E" target="_blank" rel="sponsored nofollow noopener">Vedi offerta →</a></td>
 </tr>
 <tr>
 <td data-label="Prodotto"><span class="td-val">Aqara FP2 / mmWave</span></td>
 <td data-label="Uso">Presenza mmWave</td>
 <td data-label="Prezzo indicativo"><span class="td-val">Presence sensor ≈ 45–90 €</span></td>
-<td data-label=""><a href="https://www.amazon.it/dp/B0BSXCLR8R?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Vedi offerta →</a></td>
+<td data-label=""><a href="/go/az-it-b65e289fac/" rel="sponsored nofollow noopener" target="_blank">Vedi offerta →</a></td>
 </tr>
 <tr>
 <td data-label="Prodotto"><span class="td-val">Tapo P110M Matter</span></td>
 <td data-label="Uso">Presa Matter</td>
 <td data-label="Prezzo indicativo"><span class="td-val">Matter plug ≈ 18–35 €</span></td>
-<td data-label=""><a href="https://www.amazon.it/dp/B0CDCLMC6W?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Vedi offerta →</a></td>
+<td data-label=""><a href="/go/az-it-1bc2b37bd8/" rel="sponsored nofollow noopener" target="_blank">Vedi offerta →</a></td>
 </tr>
 </tbody></table></div>
 <p class="re-dom-gear-note">Verificate prezzo e disponibilità il giorno dell’acquisto · link di affiliazione (`/go/`).</p>

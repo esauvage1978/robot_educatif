@@ -35,7 +35,7 @@ Kaufen Sie kein reines **mBuild**-Modul in der Erwartung, es passe an einen RJ25
 
 ### Empfohlener erster Kauf nach dem Kit
 
-Läuft der Roboter schon, ist das nützlichste Duo oft **Akkus** plus ein **Ultraschall-Entfernungsmesser** (ein Sensor, der Abstände mit Schallwellen misst), um [Entfernungen zu messen](/de/mbot-aktivitaet-entfernung-messen/). Das klassische mBot-Set enthält bereits Ultraschall, Linienfolger und Infrarot-Fernbedienung. Ein zweiter Sensor lohnt nur für einen weiteren Roboter oder als Ersatz, und nur mit dem Hinweis **RJ25**. [mBot auf Amazon.de](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21), 89,99 € am 9. November 2026.
+Läuft der Roboter schon, ist das nützlichste Duo oft **Akkus** plus ein **Ultraschall-Entfernungsmesser** (ein Sensor, der Abstände mit Schallwellen misst), um [Entfernungen zu messen](/de/mbot-aktivitaet-entfernung-messen/). Das klassische mBot-Set enthält bereits Ultraschall, Linienfolger und Infrarot-Fernbedienung. Ein zweiter Sensor lohnt nur für einen weiteren Roboter oder als Ersatz, und nur mit dem Hinweis **RJ25**. [mBot auf Amazon.de](/go/az-de-022942ee9b/), 89,99 € am 9. November 2026.
 
 ## 1. Eine sinnvolle Prioritätenreihenfolge
 
@@ -79,7 +79,7 @@ Das ist nützlich im **Club** oder an einem **Projekttag**; zu Hause reichen oft
 
 Suchen Sie getrennt nach Generation, damit RJ25- und mBuild-Teile nicht vermischt werden:
 
-- [Makeblock mBot auf Amazon.de](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21) — 89,99 € am 9. November 2026. Ultraschall ist im Set enthalten.
+- [Makeblock mBot auf Amazon.de](/go/az-de-022942ee9b/) — 89,99 € am 9. November 2026. Ultraschall ist im Set enthalten.
 
 *Amazon-Partner — Provision bei berechtigten Käufen möglich.*
 

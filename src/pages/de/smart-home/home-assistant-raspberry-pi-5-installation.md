@@ -71,7 +71,7 @@ faqSchema:
 </table>
 </div>
 
-Links: [Raspberry Pi 5 bei Amazon.de](https://www.amazon.de/dp/B0CK3L9WD3?tag=roboteducat00-21), [ZBDongle-E](https://www.amazon.de/dp/B0B6P22YJC?tag=roboteducat00-21) (Werbelinks).
+Links: [Raspberry Pi 5 bei Amazon.de](/go/az-de-524be900b3/), [ZBDongle-E](/go/az-de-268943419b/) (Werbelinks).
 
 Alternativ fertige Box: [Home Assistant Green vs. Pi 5](/de/smart-home/home-assistant-green-vs-raspberry-pi-5/).
 

@@ -49,16 +49,16 @@ export function productAmazonUrl(productKey, market = 'fr') {
 
 /** Liens directs FR pour contenus MD/MDX (réécrits en /go/ au build). */
 export const FR_PRODUCT_LINKS = {
-	beeBot: 'https://www.amazon.fr/dp/B01A5YMCH4?tag=manuso06-21',
-	blueBot: 'https://www.amazon.fr/dp/B01A5YMCH4?tag=manuso06-21',
-	taleBotPro: 'https://www.amazon.fr/dp/B09LYTM5BC?tag=manuso06-21',
-	taleBot: 'https://www.amazon.fr/dp/B09LYTM5BC?tag=manuso06-21',
-	codeGoMouse: 'https://www.amazon.fr/dp/B01A5YMCH4?tag=manuso06-21',
-	botley: 'https://www.amazon.fr/dp/B083T58PKM?tag=manuso06-21',
-	mbot: 'https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21',
-	mbot2: 'https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21',
-	codeyRocky: 'https://www.amazon.fr/dp/B07CGH8NZ7?tag=manuso06-21',
-	elegooCar: 'https://www.amazon.fr/dp/B078Y9RYM2?tag=manuso06-21',
-	elegooPenguin: 'https://www.amazon.fr/dp/B07GVD6GQH?tag=manuso06-21',
-	cyberpi: 'https://www.amazon.fr/dp/B0BBZY9L59?tag=manuso06-21',
+	beeBot: '/go/az-fr-2868446409/',
+	blueBot: '/go/az-fr-2868446409/',
+	taleBotPro: '/go/az-fr-0dbac98d92/',
+	taleBot: '/go/az-fr-0dbac98d92/',
+	codeGoMouse: '/go/az-fr-2868446409/',
+	botley: '/go/az-fr-27225e4e5c/',
+	mbot: '/go/az-fr-0b15bc9655/',
+	mbot2: '/go/az-be-07d440958e/',
+	codeyRocky: '/go/az-fr-08d5adb19d/',
+	elegooCar: '/go/az-fr-501904de2c/',
+	elegooPenguin: '/go/az-fr-3aae765c74/',
+	cyberpi: '/go/az-fr-051fc1178c/',
 };

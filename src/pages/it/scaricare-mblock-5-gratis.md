@@ -125,19 +125,19 @@ L’encart prodotti a fine pagina riassume i link mBot/mBot2. <strong>Le schede 
 
 <div class="merchant-cards-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1.25rem 0;">
   <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot (v1.1 Bluetooth)</a></h3>
+    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="/go/az-it-0ad7cc089e/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot (v1.1 Bluetooth)</a></h3>
     <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Ideale dai 8 anni · Montaggio ~15 min</p>
-    <p style="margin:0 0 0.75rem;font-weight:700;"><a href="https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">Prezzo indicativo: ~85–109 € (verificare il prezzo del giorno)</a></p>
+    <p style="margin:0 0 0.75rem;font-weight:700;"><a href="/go/az-it-0ad7cc089e/" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">Prezzo indicativo: ~85–109 € (verificare il prezzo del giorno)</a></p>
     <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
-      <a href="https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank" class="affiliate-link" data-product-id="mbot" data-placement="content" style="background:#ff9900;color:#111;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Vedi su Amazon.it</a>
+      <a href="/go/az-it-0ad7cc089e/" rel="sponsored nofollow noopener" target="_blank" class="affiliate-link" data-product-id="mbot" data-placement="content" style="background:#ff9900;color:#111;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Vedi su Amazon.it</a>
     </div>
   </div>
   <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 (con CyberPi Wi-Fi)</a></h3>
+    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="/go/az-it-069dc3af6b/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 (con CyberPi Wi-Fi)</a></h3>
     <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Ideale 10–14 anni · Batteria ~5 h</p>
-    <p style="margin:0 0 0.75rem;font-weight:700;"><a href="https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">Prezzo indicativo: ~159–179 € (verificare il prezzo del giorno)</a></p>
+    <p style="margin:0 0 0.75rem;font-weight:700;"><a href="/go/az-it-069dc3af6b/" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">Prezzo indicativo: ~159–179 € (verificare il prezzo del giorno)</a></p>
     <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
-      <a href="https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank" class="affiliate-link" data-product-id="mbot2" data-placement="content" style="background:#ff9900;color:#111;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Vedi su Amazon.it</a>
+      <a href="/go/az-it-069dc3af6b/" rel="sponsored nofollow noopener" target="_blank" class="affiliate-link" data-product-id="mbot2" data-placement="content" style="background:#ff9900;color:#111;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Vedi su Amazon.it</a>
     </div>
   </div>
 </div>

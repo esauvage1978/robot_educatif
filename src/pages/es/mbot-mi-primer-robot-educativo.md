@@ -32,7 +32,7 @@ faqSchema:
 
 > **Atención al modelo** — Este artículo trata del **mBot clásico** (placa **mCore**, conectores **RJ25**). El **mBot2** es otra generación (placa **CyberPi**, bus **mBuild**). Los enlaces de compra de abajo llevan a la búsqueda del **mBot clásico**. Para comparar ambos: [mBot vs mBot2](/es/mbot-vs-mbot2/).
 
-Puedes ver el precio del día en la ficha del [mBot Makeblock en Amazon.es](https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21) (enlace de afiliado). Los precios cambian: comprueba la ficha antes de comprar.
+Puedes ver el precio del día en la ficha del [mBot Makeblock en Amazon.es](/go/az-es-03f6bf6325/) (enlace de afiliado). Los precios cambian: comprueba la ficha antes de comprar.
 
 Para situar la marca y la serie mBot: la ficha [Makeblock en Wikipedia](https://es.wikipedia.org/wiki/Makeblock).
 
@@ -152,7 +152,7 @@ Comprueba el **dispositivo correcto** en mBlock y la **conexión** (USB para pro
 
 ### ¿Dónde comprar el mBot clásico (no el mBot2)?
 
-En Amazon, el enlace de producto seguido para el **mBot clásico** es este: [mBot Makeblock en Amazon.es](https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21). Lee el **título del anuncio** (mBot / mBot2) y las fotos antes de pedir, y compara vendedores.
+En Amazon, el enlace de producto seguido para el **mBot clásico** es este: [mBot Makeblock en Amazon.es](/go/az-es-03f6bf6325/). Lee el **título del anuncio** (mBot / mBot2) y las fotos antes de pedir, y compara vendedores.
 
 ## Para ir más lejos
 

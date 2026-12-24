@@ -20,7 +20,7 @@ categories:
 <figure class="gt-answer__media"><img src="/images/products/mbot.webp" alt="Robot éducatif Makeblock mBot assemblé, vue trois quarts" width="1200" height="675" loading="eager" decoding="async" /></figure>
 </section>
 
-Le [mBot](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21) est le kit Makeblock d’entrée de gamme : châssis à visser sans soudure, programmation dans **mBlock** (blocs proches de [Scratch](https://fr.wikipedia.org/wiki/Scratch_\(langage\))), et **89,99 €** sur Amazon.fr au relevé du 9 novembre 2026. Ce texte décrit le kit — ce n’est pas un essai en atelier. Pour le situer face aux autres marques, voir le [comparatif robots programmables 2026](/meilleur-robot-programmable-enfant-2026/).
+Le [mBot](/go/az-fr-0b15bc9655/) est le kit Makeblock d’entrée de gamme : châssis à visser sans soudure, programmation dans **mBlock** (blocs proches de [Scratch](https://fr.wikipedia.org/wiki/Scratch_\(langage\))), et **89,99 €** sur Amazon.fr au relevé du 9 novembre 2026. Ce texte décrit le kit — ce n’est pas un essai en atelier. Pour le situer face aux autres marques, voir le [comparatif robots programmables 2026](/meilleur-robot-programmable-enfant-2026/).
 
 Des accessoires (bras, chenilles, capteurs) font évoluer le robot une fois les bases acquises. Cible habituelle : **enfant d’environ 8–12 ans** avec un adulte au premier montage et au couplage USB.
 
@@ -29,7 +29,7 @@ Des accessoires (bras, chenilles, capteurs) font évoluer le robot une fois les 
 
 Liste des pièces détachés
 
-Le robot [mBot](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21) est livré en kit dans une boite solide, la première étape est donc de l’assembler mais pas d’inquiètude, aucune soudure n’est nécessaire.
+Le robot [mBot](/go/az-fr-0b15bc9655/) est livré en kit dans une boite solide, la première étape est donc de l’assembler mais pas d’inquiètude, aucune soudure n’est nécessaire.
 
 Les matériaux utilisés sont vraiment solides.
 
@@ -39,13 +39,13 @@ Les outils et la notice sont présents et très bien faits. Un enfant de 10 ans,
 
 l y a plusieurs arguments en faveur du fait qu’un enfant devrait assembler le mBot avec l’aide d’un adulte:
 
-1.  Sécurité : L’assemblage d’un [mBot](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21) nécessite l’utilisation d’outils et de composants électroniques qui peuvent être dangereux pour les enfants s’ils ne sont pas utilisés correctement. Un adulte peut aider à superviser l’utilisation des outils et à s’assurer que l’enfant travaille en toute sécurité.
+1.  Sécurité : L’assemblage d’un [mBot](/go/az-fr-0b15bc9655/) nécessite l’utilisation d’outils et de composants électroniques qui peuvent être dangereux pour les enfants s’ils ne sont pas utilisés correctement. Un adulte peut aider à superviser l’utilisation des outils et à s’assurer que l’enfant travaille en toute sécurité.
 2.  Apprentissage : L’assemblage d’un mBot peut être une excellente occasion pour l’enfant d’apprendre des compétences pratiques telles que la lecture de schémas, l’utilisation d’outils et la manipulation de composants électroniques. Un adulte peut aider à guider l’enfant à travers le processus d’assemblage et à expliquer les concepts plus complexes.
 3.  Collaboration : Travailler sur un projet de construction avec un adulte peut aider à renforcer la relation entre l’enfant et l’adulte et à encourager la collaboration. L’adulte peut aider l’enfant à résoudre les problèmes qui se posent pendant l’assemblage et à encourager l’enfant à poser des questions et à partager ses idées.
 4.  Prévention des erreurs : Un adulte peut aider à prévenir les erreurs d’assemblage qui peuvent endommager les composants ou empêcher le mBot de fonctionner correctement. L’adulte peut aider à vérifier que les étapes d’assemblage sont effectuées correctement et aider à corriger les erreurs avant qu’elles ne deviennent un problème.
 5.  Encouragement : Travailler avec un adulte peut aider à encourager l’enfant à persévérer lorsqu’il rencontre des difficultés. L’adulte peut fournir un soutien émotionnel et encourager l’enfant à continuer à travailler sur le projet, même s’il semble difficile.
 
-Dans l’ensemble, assembler un [mBot](https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21) avec l’aide d’un adulte peut être une expérience éducative et gratifiante pour un enfant, offrant une opportunité pour apprendre de nouvelles compétences, renforcer les relations et encourager la collaboration.
+Dans l’ensemble, assembler un [mBot](/go/az-fr-0b15bc9655/) avec l’aide d’un adulte peut être une expérience éducative et gratifiante pour un enfant, offrant une opportunité pour apprendre de nouvelles compétences, renforcer les relations et encourager la collaboration.
 
 ### 1.2 Les consommables
 

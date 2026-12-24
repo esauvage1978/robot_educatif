@@ -17,7 +17,7 @@ Alcuni link sono di affiliazione. Possiamo ricevere una commissione senza costi 
 
 *Informativa: i link Amazon.it di questa pagina possono farci percepire una commissione, senza costi aggiuntivi. I prezzi vengono dall’estratto Amazon.it dell’8 novembre 2026, ore 18:27 (Parigi). Cambiano.*
 
-Chi vive in affitto impara la robotica con un robot a batteria o cavo USB, che sta in una sola scatola e se ne va il giorno del trasloco. Conta lo spazio libero a terra, non la scheda più lunga. Con meno di un metro libero, il [Codey Rocky](https://www.amazon.it/dp/B07CGH8NZ7?tag=roboteducat0f-21) stava a 147,90 € l’8 novembre 2026 e resta sul tavolo. Con un metro libero, e pile da comprare a parte, l’[mBot](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21) era a 89,99 €. Un ragazzo o un adulto che vuole vedere i fili passa all’[auto ELEGOO V4](https://www.amazon.it/dp/B078Y9RYM2?tag=roboteducat0f-21), 75,99 €: il titolo italiano di quel giorno cita anche l’FPV. Resina, laser, un braccio avvitato al muro e un modulo elettrico a incasso restano fuori.
+Chi vive in affitto impara la robotica con un robot a batteria o cavo USB, che sta in una sola scatola e se ne va il giorno del trasloco. Conta lo spazio libero a terra, non la scheda più lunga. Con meno di un metro libero, il [Codey Rocky](/go/az-it-9e9361d066/) stava a 147,90 € l’8 novembre 2026 e resta sul tavolo. Con un metro libero, e pile da comprare a parte, l’[mBot](/go/az-it-0ad7cc089e/) era a 89,99 €. Un ragazzo o un adulto che vuole vedere i fili passa all’[auto ELEGOO V4](/go/az-it-34af8aecab/), 75,99 €: il titolo italiano di quel giorno cita anche l’FPV. Resina, laser, un braccio avvitato al muro e un modulo elettrico a incasso restano fuori.
 
 Le prese connesse senza lavori sono un’altra domanda: [domotica in affitto](/it/domotica/domotica-in-affitto-senza-lavori/). L’età, senza il vincolo del contratto, è nel [confronto dei robot programmabili](/it/miglior-robot-programmabile-per-bambini/).
 
@@ -72,42 +72,42 @@ Gli importi sono prezzi Amazon.it dell’8 novembre 2026, ore 18:27. Non abbiamo
 <th scope="col">Per chi</th>
 </tr></thead><tbody>
 <tr>
-<td data-label="Modello"><span class="td-val"><a href="https://www.amazon.it/dp/B07CGH8NZ7?tag=roboteducat0f-21">Codey Rocky</a></span></td>
+<td data-label="Modello"><span class="td-val"><a href="/go/az-it-9e9361d066/">Codey Rocky</a></span></td>
 <td data-label="Dove vive"><span class="td-val">Tavolo. Circa 10 cm di lato</span></td>
 <td data-label="Energia"><span class="td-val">Batteria 950 mAh inclusa</span></td>
 <td data-label="Prezzo"><span class="td-val">147,90 €</span></td>
 <td data-label="Per chi"><span class="td-val">Bambino, poco pavimento</span></td>
 </tr>
 <tr>
-<td data-label="Modello"><span class="td-val"><a href="https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21">mBot</a></span></td>
+<td data-label="Modello"><span class="td-val"><a href="/go/az-it-0ad7cc089e/">mBot</a></span></td>
 <td data-label="Dove vive"><span class="td-val">Pavimento, poi la scatola</span></td>
 <td data-label="Energia"><span class="td-val">4 stilo AA non incluse, o batteria opzionale</span></td>
 <td data-label="Prezzo"><span class="td-val">89,99 €</span></td>
 <td data-label="Per chi"><span class="td-val">Bambino, un metro libero</span></td>
 </tr>
 <tr>
-<td data-label="Modello"><span class="td-val"><a href="https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21">mBot2</a></span></td>
+<td data-label="Modello"><span class="td-val"><a href="/go/az-it-069dc3af6b/">mBot2</a></span></td>
 <td data-label="Dove vive"><span class="td-val">Pavimento. 9 × 18 × 13 cm</span></td>
 <td data-label="Energia"><span class="td-val">Batteria 2 500 mAh inclusa</span></td>
 <td data-label="Prezzo"><span class="td-val">169,99 €</span></td>
 <td data-label="Per chi"><span class="td-val">Blocchi poi Python. Wi-Fi opzionale</span></td>
 </tr>
 <tr>
-<td data-label="Modello"><span class="td-val"><a href="https://www.amazon.it/dp/B078Y9RYM2?tag=roboteducat0f-21">ELEGOO auto V4</a></span></td>
+<td data-label="Modello"><span class="td-val"><a href="/go/az-it-34af8aecab/">ELEGOO auto V4</a></span></td>
 <td data-label="Dove vive"><span class="td-val">Tavolo per il montaggio, poi il pavimento</span></td>
 <td data-label="Energia"><span class="td-val">Da leggere nel libretto del cartone ricevuto</span></td>
 <td data-label="Prezzo"><span class="td-val">75,99 €</span></td>
 <td data-label="Per chi"><span class="td-val">Ragazzo o adulto, cablaggio</span></td>
 </tr>
 <tr>
-<td data-label="Modello"><span class="td-val"><a href="https://www.amazon.it/dp/B07GVD6GQH?tag=roboteducat0f-21">Penguin Bot bianco</a></span></td>
+<td data-label="Modello"><span class="td-val"><a href="/go/az-it-977afb6a0b/">Penguin Bot bianco</a></span></td>
 <td data-label="Dove vive"><span class="td-val">Tavolo</span></td>
 <td data-label="Energia"><span class="td-val">USB</span></td>
 <td data-label="Prezzo"><span class="td-val">49,99 €</span></td>
 <td data-label="Per chi"><span class="td-val">Prova breve, budget piccolo</span></td>
 </tr>
 <tr>
-<td data-label="Modello"><span class="td-val"><a href="https://www.amazon.it/dp/B0BBZY9L59?tag=roboteducat0f-21">CyberPi</a></span></td>
+<td data-label="Modello"><span class="td-val"><a href="/go/az-it-63c3ef6ddc/">CyberPi</a></span></td>
 <td data-label="Dove vive"><span class="td-val">Tasca. Nessun telaio</span></td>
 <td data-label="Energia"><span class="td-val">USB</span></td>
 <td data-label="Prezzo"><span class="td-val">59,99 €</span></td>
@@ -129,11 +129,11 @@ Gli importi sono prezzi Amazon.it dell’8 novembre 2026, ore 18:27. Non abbiamo
 
 <strong>CyberPi.</strong> 59,99 €. È una scheda con schermo, non un robot che cammina. Entra in una borsa quando il pavimento è pieno.
 
-Due altre righe dello stesso estratto servono per l’elettronica sul tavolo. Il [kit ufficiale Arduino K000007](https://www.amazon.it/dp/B009UKZV0A?tag=roboteducat0f-21) era a 81,90 €. Il titolo precisa un manuale in inglese. Il [Super Starter ELEGOO](https://www.amazon.it/dp/B01JD2Z5XW?tag=roboteducat0f-21) era a 49,99 €. Sono sacchetti di pezzi piccoli: un sacchetto chiuso, dalla prima sera, evita di perderli al trasloco.
+Due altre righe dello stesso estratto servono per l’elettronica sul tavolo. Il [kit ufficiale Arduino K000007](/go/az-it-2dfb6d061d/) era a 81,90 €. Il titolo precisa un manuale in inglese. Il [Super Starter ELEGOO](/go/az-it-05ac9bfb5c/) era a 49,99 €. Sono sacchetti di pezzi piccoli: un sacchetto chiuso, dalla prima sera, evita di perderli al trasloco.
 
-La [Freenove 4WD ESP32](https://www.amazon.it/dp/B08X6PTQFM?tag=roboteducat0f-21) era a 69,95 €. Il titolo dice che la scheda ESP32-CAM è nella scatola, con seguito linea e ostacoli. Non l’abbiamo montata. Il titolo è in inglese, e il Wi-Fi della scheda riporta alla domanda della rete di casa.
+La [Freenove 4WD ESP32](/go/az-it-14c3ebe29d/) era a 69,95 €. Il titolo dice che la scheda ESP32-CAM è nella scatola, con seguito linea e ostacoli. Non l’abbiamo montata. Il titolo è in inglese, e il Wi-Fi della scheda riporta alla domanda della rete di casa.
 
-La [Raspberry Pi 5 da 4 GB](https://www.amazon.it/dp/B0CK3L9WD3?tag=roboteducat0f-21) era a 143,11 €, solo la scheda. Alimentatore ufficiale e microSD non sono in questo prezzo. Il [telaio Freenove 4WD per Pi](https://www.amazon.it/dp/B07YD2LT9D?tag=roboteducat0f-21) era a 69,95 €, e il titolo dice che la Pi non è inclusa. 143,11 più 69,95 fanno 213,06 €, e mancano ancora alimentatore e microSD. Non è il prezzo di un robot pronto. Memoria: [Pi 5, quale RAM](/it/raspberry-pi-5-quale-ram/). Marchio: [Raspberry Pi](/it/marchio-raspberry-pi/).
+La [Raspberry Pi 5 da 4 GB](/go/az-it-36560c425d/) era a 143,11 €, solo la scheda. Alimentatore ufficiale e microSD non sono in questo prezzo. Il [telaio Freenove 4WD per Pi](/go/az-it-3c8b86c67e/) era a 69,95 €, e il titolo dice che la Pi non è inclusa. 143,11 più 69,95 fanno 213,06 €, e mancano ancora alimentatore e microSD. Non è il prezzo di un robot pronto. Memoria: [Pi 5, quale RAM](/it/raspberry-pi-5-quale-ram/). Marchio: [Raspberry Pi](/it/marchio-raspberry-pi/).
 
 ### Due soggiorni
 
