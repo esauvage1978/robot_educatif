@@ -204,7 +204,7 @@ desfile_texto_N_N(String(distancia) + String(" cm"), 1);
 
 ## 7. Ir más lejos
 
-[Detector de intrusión](/es/actividad-mbot-detector-intrusion/), [LED](/es/actividad-mbot-hacer-parpadear-leds/), [primer programa](/es/primer-programa-mbot/), guías **mBlock** en la barra lateral.
+[Detector de intrusión](/es/actividad-mbot-detector-intrusion/), [LED](/es/actividad-mbot-hacer-parpadear-leds/), [primer programa](/es/primer-programa-mbot/), serie **ultrasonidos (4/4)** : [ralentizar ante obstáculo](/es/mbot-ultrasonidos-4-ralentizar-obstaculo/), guías **mBlock** en la barra lateral.
 
 **Clase**: [10 proyectos mBot gratis](/es/10-proyectos-mbot-gratis-clase/).
 

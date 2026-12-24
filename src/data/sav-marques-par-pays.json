@@ -2458,43 +2458,43 @@
       "name": "Arduino",
       "countries": {
         "FR": {
-          "support_url": "https://www.arduino.cc/en/contact-us/",
+          "support_url": "https://www.arduino.cc/contact/-us/",
           "email": null,
           "telephone": null,
           "procedure": "Garantie légale de conformité 2 ans (UE) + garantie commerciale constructeur. Préparez le numéro de série, la preuve d’achat, des photos ou une courte vidéo du défaut. Ouvrez un ticket sur le portail SAV officiel ou écrivez au support. Si achat chez Amazon ou un revendeur tiers, passez d’abord par la plateforme ou le magasin conformément à leurs conditions de retour."
         },
         "UK": {
-          "support_url": "https://www.arduino.cc/en/contact-us/",
+          "support_url": "https://www.arduino.cc/contact/-us/",
           "email": null,
           "telephone": null,
           "procedure": "UK consumer rights apply alongside the manufacturer warranty (typically 1–2 years on pet tech). Have your serial number, proof of purchase, and photos or a short video of the fault ready. Open a ticket on the official UK support page or email support. If you bought from Amazon.co.uk or another retailer, contact the seller first for returns."
         },
         "US": {
-          "support_url": "https://www.arduino.cc/en/contact-us/",
+          "support_url": "https://www.arduino.cc/contact/-us/",
           "email": null,
           "telephone": null,
           "procedure": "Manufacturer warranty is typically 1 year in the US. Gather serial number, proof of purchase, and photos or video of the issue. Contact official US support via their portal or email. Purchases from Amazon.com or other retailers: start with the seller’s return policy."
         },
         "CA": {
-          "support_url": "https://www.arduino.cc/en/contact-us/",
+          "support_url": "https://www.arduino.cc/contact/-us/",
           "email": null,
           "telephone": null,
           "procedure": "Manufacturer warranty is typically 1 year in Canada. Have serial number, proof of purchase, and photos or video ready. Use the official Canadian support page or email. For Amazon.ca or third-party purchases, contact the retailer first."
         },
         "DE": {
-          "support_url": "https://www.arduino.cc/en/contact-us/",
+          "support_url": "https://www.arduino.cc/contact/-us/",
           "email": null,
           "telephone": null,
           "procedure": "Gesetzliche Gewährleistung 2 Jahre (EU) plus Herstellergarantie. Seriennummer, Kaufbeleg und Fotos/Video des Fehlers bereithalten. Ticket im offiziellen Support-Portal oder E-Mail an den Hersteller. Bei Kauf über Amazon oder Händler: zuerst Verkäufer/Händler gemäß Rückgaberichtlinie."
         },
         "IT": {
-          "support_url": "https://www.arduino.cc/en/contact-us/",
+          "support_url": "https://www.arduino.cc/contact/-us/",
           "email": null,
           "telephone": null,
           "procedure": "Garanzia legale di conformità 2 anni (UE) più garanzia del produttore. Numero di serie, prova d’acquisto, foto o breve video del difetto. Apri un ticket sul portale assistenza ufficiale o scrivi al supporto. Se acquistato su Amazon o da rivenditore, contatta prima il venditore."
         },
         "ES": {
-          "support_url": "https://www.arduino.cc/en/contact-us/",
+          "support_url": "https://www.arduino.cc/contact/-us/",
           "email": null,
           "telephone": null,
           "procedure": "Garantía legal de conformidad 2 años (UE) más garantía del fabricante. Número de serie, justificante de compra, fotos o vídeo del fallo. Abre un ticket en el soporte oficial o escribe al servicio técnico. Si compraste en Amazon o en tienda, contacta primero con el vendedor."

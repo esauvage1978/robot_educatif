@@ -270,7 +270,7 @@ const READ_ALSO_BY_LANG = {
 	en: [
 		{
 			title: 'Project catalog',
-			href: '/en/smart-home/smart-home-project-catalog/',
+			href: '/domotique/configurateur-projet-domotique/',
 			text: 'Browse scenarios, budgets and wiring guides.',
 			image: '/images/products/home-assistant-green.webp',
 		},
@@ -282,7 +282,7 @@ const READ_ALSO_BY_LANG = {
 		},
 		{
 			title: 'Zigbee stick for Home Assistant',
-			href: '/en/smart-home/best-zigbee-stick-home-assistant/',
+			href: '/en/smart-home/best-zigbee-dongle-home-assistant/',
 			text: 'Pick a USB coordinator that matches your server.',
 			image: '/images/products/sonoff-zbdongle-e.webp',
 		},
@@ -290,7 +290,7 @@ const READ_ALSO_BY_LANG = {
 	de: [
 		{
 			title: 'Projekt-Katalog',
-			href: '/de/smart-home/smart-home-projekt-katalog/',
+			href: '/domotique/configurateur-projet-domotique/',
 			text: 'Szenarien, Budgets und Schaltpläne vergleichen.',
 			image: '/images/products/home-assistant-green.webp',
 		},
@@ -310,7 +310,7 @@ const READ_ALSO_BY_LANG = {
 	it: [
 		{
 			title: 'Catalogo progetti',
-			href: '/it/domotica/configuratore-progetto-domotica/',
+			href: '/domotique/configurateur-projet-domotique/',
 			text: 'Confronta scenari, budget e schemi.',
 			image: '/images/products/home-assistant-green.webp',
 		},
@@ -330,7 +330,7 @@ const READ_ALSO_BY_LANG = {
 	es: [
 		{
 			title: 'Catálogo de proyectos',
-			href: '/es/domotica/configurador-proyecto-domotica/',
+			href: '/domotique/configurateur-projet-domotique/',
 			text: 'Compara escenarios, presupuestos y esquemas.',
 			image: '/images/products/home-assistant-green.webp',
 		},
@@ -351,10 +351,10 @@ const READ_ALSO_BY_LANG = {
 
 const HUB = {
 	fr: { home: '/', hub: '/domotique/', catalog: '/domotique/configurateur-projet-domotique/' },
-	en: { home: '/en/', hub: '/en/smart-home/', catalog: '/en/smart-home/smart-home-project-catalog/' },
-	de: { home: '/de/', hub: '/de/smart-home/', catalog: '/de/smart-home/smart-home-projekt-katalog/' },
-	it: { home: '/it/', hub: '/it/domotica/', catalog: '/it/domotica/configuratore-progetto-domotica/' },
-	es: { home: '/es/', hub: '/es/domotica/', catalog: '/es/domotica/configurador-proyecto-domotica/' },
+	en: { home: '/en/', hub: '/en/smart-home/', catalog: '/domotique/configurateur-projet-domotique/' },
+	de: { home: '/de/', hub: '/de/smart-home/', catalog: '/domotique/configurateur-projet-domotique/' },
+	it: { home: '/it/', hub: '/it/domotica/', catalog: '/domotique/configurateur-projet-domotique/' },
+	es: { home: '/es/', hub: '/es/domotica/', catalog: '/domotique/configurateur-projet-domotique/' },
 };
 
 const FALLBACK_HERO = {

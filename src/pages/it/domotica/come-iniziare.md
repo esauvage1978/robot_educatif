@@ -124,7 +124,7 @@ Una casa smart non deve per forza cominciare con una grande centralina e un fine
 - Usare una presa economica senza marcatura per una stufetta o un bollitore: controllate il **carico massimo** e la **marcatura CE**.
 - Ricablare da soli gli interruttori della luce senza la qualifica necessaria.
 
-**Prossima lettura:** [Prese smart per l'Italia](/it/domotica/prese-smart/), [domotica in affitto](/it/domotica/domotica-affitto-senza-lavori/) e [protocolli Zigbee / Matter](/it/domotica/protocolli-domotica-zigbee-wifi-thread-matter/).
+**Prossima lettura:** [Prese smart per l'Italia](/it/domotica/prese-smart/), [domotica in affitto](/it/domotica/domotica-in-affitto-senza-lavori/) e [protocolli Zigbee / Matter](/it/domotica/protocolli-domotica-zigbee-wifi-thread-matter/).
 
 ## Domande frequenti {#faq}
 

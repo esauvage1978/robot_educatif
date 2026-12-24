@@ -69,9 +69,9 @@ export const homeyProVsMiniIt: GuideTemplate = {
 	],
 	readAlsoTitle: 'Read also',
 	readAlso: [
-		{ title: 'Homey Pro mini test', href: '/it/domotica/homey-pro-mini-unboxing-setup/', text: 'Our mini setup notes.', image: '/images/models/homey-mini.webp' },
-		{ title: 'Homey Pro unboxing', href: '/it/domotica/homey-pro-unboxing-setup/', text: 'Big Pro setup diary.', image: '/images/models/homey-pro-2026.webp' },
+		{ title: 'Homey Pro mini test', href: '/it/domotica/test-homey-pro-mini-unboxing-installazione/', text: 'Our mini setup notes.', image: '/images/models/homey-mini.webp' },
+		{ title: 'Homey Pro unboxing', href: '/it/domotica/test-homey-pro-unboxing-installazione/', text: 'Big Pro setup diary.', image: '/images/models/homey-pro-2026.webp' },
 		{ title: 'Home Assistant vs Homey', href: '/it/domotica/home-assistant-vs-homey-pro/', text: 'Cross-ecosystem choice.', image: '/images/products/home-assistant-green.webp' },
-		{ title: 'Getting started', href: '/it/domotica/getting-started/', text: 'First sensors.', image: '/images/domotique/homey/homey-pro-boite.webp' },
+		{ title: 'Getting started', href: '/it/domotica/come-iniziare/', text: 'First sensors.', image: '/images/domotique/homey/homey-pro-boite.webp' },
 	],
 };

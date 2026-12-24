@@ -7,12 +7,12 @@ import { currencyFor, priceForPart, bomListForProject } from '../lib/esp32Projec
 export const ESP32_BOM_PATHS = {
 	fr: '/domotique/generateur-projet-esp32-bom/',
 	en: '/en/smart-home/esp32-project-bom-generator/',
-	uk: '/uk/smart-home/esp32-project-bom-generator/',
-	ca: '/ca/smart-home/esp32-project-bom-generator/',
+	uk: '/en/smart-home/esp32-project-bom-generator/',
+	ca: '/en/smart-home/esp32-project-bom-generator/',
 	de: '/de/smart-home/esp32-projekt-stueckliste-generator/',
 	es: '/es/domotica/generador-proyecto-esp32-bom/',
 	it: '/it/domotica/generatore-progetto-esp32-bom/',
-	nl: '/nl/domotica/esp32-project-bom-generator/',
+	nl: '/nl/smart-home/esp32-project-bom-generator/',
 };
 
 export function copyLang(lang) {
@@ -96,8 +96,8 @@ const PAGE_FR = {
 	readAlso: [
 		{ title: 'Idées de projets ESP32', href: '/domotique/projets-esp32-domotique/' },
 		{ title: 'Installer ESPHome dans Home Assistant', href: '/domotique/installer-esphome-home-assistant/' },
-		{ title: 'Flasher un ESP32 avec ESPHome', href: '/domotique/flash-esp32-esphome/' },
-		{ title: 'Quelle carte ESP32 pour la domotique ?', href: '/domotique/quelle-plaque-esp32-domotique/' },
+		{ title: 'Flasher un ESP32 avec ESPHome', href: '/domotique/flasher-code-esp32-esphome/' },
+		{ title: 'Quelle carte ESP32 pour la domotique ?', href: '/domotique/quelle-carte-esp32-choisir-domotique/' },
 	],
 	faq: [
 		{
@@ -152,7 +152,7 @@ const PAGE_EN = {
 		{ title: 'ESP32 project ideas', href: '/en/smart-home/esp32-smart-home-project-ideas/' },
 		{ title: 'Install ESPHome on Home Assistant', href: '/en/smart-home/install-esphome-home-assistant/' },
 		{ title: 'Flash ESP32 with ESPHome', href: '/en/smart-home/flash-esp32-esphome/' },
-		{ title: 'Which ESP32 board?', href: '/en/smart-home/which-esp32-board-smart-home/' },
+		{ title: 'Which ESP32 board?', href: '/en/smart-home/which-esp32-board-for-smart-home/' },
 	],
 	faq: [
 		{
@@ -340,7 +340,7 @@ const PAGE_NL = {
 		{ title: 'ESP32-projectideeën (EN)', href: '/en/smart-home/esp32-smart-home-project-ideas/' },
 		{ title: 'ESPHome installeren (EN)', href: '/en/smart-home/install-esphome-home-assistant/' },
 		{ title: 'ESP32 flashen (EN)', href: '/en/smart-home/flash-esp32-esphome/' },
-		{ title: 'Welk ESP32-board? (EN)', href: '/en/smart-home/which-esp32-board-smart-home/' },
+		{ title: 'Welk ESP32-board? (EN)', href: '/en/smart-home/which-esp32-board-for-smart-home/' },
 	],
 	faq: [
 		{
