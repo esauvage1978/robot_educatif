@@ -72,6 +72,7 @@ const STEPS = [
 	{ label: "prune-sitemap-deindexed", fn: () => node("prune-sitemap-deindexed.mjs", dist) },
 	{ label: "extend-sitemap-uk-ca", fn: () => node("extend-sitemap-uk-ca.mjs", dist) },
 	{ label: "extend-sitemap-fr-ca", fn: () => node("extend-sitemap-fr-ca.mjs", dist) },
+	{ label: "prune-sitemap-redirected-paths", fn: () => node("prune-sitemap-redirected-paths.mjs", dist) },
 	{ label: "sync-sitemap-indexable-dist", fn: () => node("sync-sitemap-indexable-dist.mjs", dist) },
 	{ label: "sync-hreflang-dist", fn: () => node("sync-hreflang-dist.mjs", dist) },
 	{ label: "sitemap-hreflang", fn: () => node("sitemap-hreflang.mjs", dist) },

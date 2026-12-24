@@ -154,7 +154,7 @@ Este ejemplo no se ha ejecutado en tu instalación. Tras adaptarlo, usa la herra
 
 Una automatización debe responder a una sola necesidad, no a tres. Ponle un nombre claro, del tipo «Aviso ventana salón con radiador», para encontrarla dentro de seis meses. Pruébala primero con una simple notificación antes de confiarle una acción más pesada, como apagar la calefacción. Y para los umbrales de consumo de la lavadora, mide antes de fijarlos.
 
-Para seguir el recorrido, pasa a los [errores de principiante](/es/domotica/errores-principiante-domotica-faq/) o vuelve a la [guía completa](/es/domotica/empezar-domotica-guia-completa/).
+Para seguir el recorrido, pasa a los [errores de principiante](/es/domotica/errores-principiante-domotica-faq/) o vuelve a la [guía completa](/es/domotica/como-empezar/).
 
 ## Preguntas frecuentes
 
@@ -168,7 +168,7 @@ Para estos diez ejemplos sí: dan el mismo resultado. Los detalles cambian en la
 Las causas más frecuentes son un sensor demasiado lejos del resto de la red de radio, una pila agotada o una condición demasiado estricta. Mira el historial de estados del dispositivo y la calidad del enlace de radio.
 
 **¿Dónde encuentro más ideas de proyecto?**
-En nuestros [proyectos ESP32](/es/domotica/proyectos-esp32-domotica/) y en la [guía completa para empezar](/es/domotica/empezar-domotica-guia-completa/), que muestra todo el recorrido.
+En nuestros [proyectos ESP32](/es/domotica/proyectos-esp32-domotica/) y en la [guía completa para empezar](/es/domotica/como-empezar/), que muestra todo el recorrido.
 
 ---
 

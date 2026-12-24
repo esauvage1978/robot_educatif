@@ -167,7 +167,7 @@ Dieses Beispiel wurde auf Ihrer Installation nicht ausgeführt. Nutzen Sie nach 
 
 Eine Automatisierung sollte einen einzigen Bedarf erfüllen, nicht drei. Geben Sie ihr einen sprechenden Namen, etwa „Fensterwarnung Wohnzimmer mit Heizkörper“, damit Sie sie in sechs Monaten wiederfinden. Testen Sie sie zuerst mit einer einfachen Benachrichtigung, bevor Sie ihr eine schwerere Aktion anvertrauen, etwa die Heizung abzuschalten. Und bei den Verbrauchsschwellen der Waschmaschine gilt: erst messen, dann einstellen.
 
-Für den weiteren Weg gehen Sie zu den [Anfängerfehlern](/de/smart-home/smart-home-anfaengerfehler-faq/) oder zurück zum [kompletten Leitfaden](/de/smart-home/smart-home-einstieg-kompletter-leitfaden/).
+Für den weiteren Weg gehen Sie zu den [Anfängerfehlern](/de/smart-home/smart-home-anfaengerfehler-faq/) oder zurück zum [kompletten Leitfaden](/de/smart-home/einstieg/).
 
 ## Häufige Fragen {#faq}
 
@@ -181,7 +181,7 @@ Für diese zehn Beispiele ja: Sie führen zum selben Ergebnis. Die Details unter
 Die häufigsten Ursachen sind ein Sensor, der zu weit vom Rest Ihres Funknetzes entfernt ist, eine schwache Batterie oder eine zu strenge Bedingung. Sehen Sie sich den Zustandsverlauf des Geräts und die Qualität der Funkverbindung an.
 
 **Wo finde ich weitere Projektideen?**
-In unseren [ESP32-Projektideen](/de/smart-home/esp32-smart-home-projektideen/) und im [kompletten Einsteiger-Leitfaden](/de/smart-home/smart-home-einstieg-kompletter-leitfaden/), der den ganzen Weg aufzeigt.
+In unseren [ESP32-Projektideen](/de/smart-home/esp32-smart-home-projektideen/) und im [kompletten Einsteiger-Leitfaden](/de/smart-home/einstieg/), der den ganzen Weg aufzeigt.
 
 ---
 

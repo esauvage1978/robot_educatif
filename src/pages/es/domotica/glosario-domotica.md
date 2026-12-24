@@ -17,7 +17,7 @@ schemaUpdated: "2026-10-30"
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="respuesta-30-segundos">La respuesta en 30 segundos</h2>
-<p>Usa este glosario cuando una <strong>sigla o un término en inglés</strong> frena la lectura: cada entrada trae una definición breve y un <strong>ejemplo concreto</strong>. Recorrido completo: <a href="/es/domotica/empezar-domotica-guia-completa/">guía domótica</a>.</p>
+<p>Usa este glosario cuando una <strong>sigla o un término en inglés</strong> frena la lectura: cada entrada trae una definición breve y un <strong>ejemplo concreto</strong>. Recorrido completo: <a href="/es/domotica/como-empezar/">guía domótica</a>.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/blog-thumbnails/glossaire-domotique.webp" alt="Ilustración glosario domótica" width="960" height="540" loading="eager" decoding="async" /></figure>
 </section>
@@ -271,7 +271,7 @@ Otra forma de gestionar Zigbee en Home Assistant: traduce los mensajes Zigbee en
 <section class="gt-faq" aria-labelledby="gt-faq-title">
 <h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2>
 <div class="gt-faq__list">
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Box, hub y gateway?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Casi lo mismo en conversación; el hub centraliza, la pasarela solo traduce protocolos. [Guía para empezar](/es/domotica/empezar-domotica-guia-completa/).</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Box, hub y gateway?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Casi lo mismo en conversación; el hub centraliza, la pasarela solo traduce protocolos. [Guía para empezar](/es/domotica/como-empezar/).</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿MQTT obligatorio?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>No con ZHA; sí si usa Zigbee2MQTT o automatiza MQTT a mano.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Dónde practico estos términos?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>[Elegir caja](/es/domotica/que-box-domotica-elegir-principiante/), [protocolos](/es/domotica/protocolos-domotica-zigbee-wifi-thread-matter/), [automatizaciones](/es/domotica/primeras-automatizaciones-domotica/).</p></div></details>
 </div>
