@@ -1,3 +1,5 @@
+import { goPathForAsinMarket } from './goAmazonHref.mjs';
+
 /** Marchés Amazon affiliés robot-educatif.info (tags depuis sources / addendum-marches). */
 
 export const MARKET_CONFIG = {
@@ -138,6 +140,8 @@ export function priceMentionForLocale(releveAffichage, locale = 'fr') {
 }
 
 export function amazonDpUrl(asin, market) {
+	const go = goPathForAsinMarket(asin, market);
+	if (go) return go;
 	const cfg = MARKET_CONFIG[market] || MARKET_CONFIG.fr;
 	return `https://${cfg.host}/dp/${encodeURIComponent(asin)}?tag=${encodeURIComponent(cfg.tag)}`;
 }

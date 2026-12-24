@@ -1,4 +1,5 @@
 import { AMAZON_AFFILIATE_TAG } from '../consts';
+import { amazonDpUrl } from './amazonMarket.mjs';
 
 export { AMAZON_AFFILIATE_TAG };
 
@@ -18,7 +19,7 @@ export function amazonSearchUrl(keywords: string): string {
  */
 export function amazonProductUrl(asin: string | null, searchQuery?: string): string {
 	if (asin) {
-		return `https://www.amazon.fr/dp/${asin}?tag=${AMAZON_AFFILIATE_TAG}`;
+		return amazonDpUrl(asin, 'fr');
 	}
 	if (searchQuery) {
 		return amazonSearchUrl(searchQuery);

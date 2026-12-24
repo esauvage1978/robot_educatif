@@ -16,7 +16,7 @@ faqSchema:
 Alcuni link sono di affiliazione. Possiamo ricevere una commissione senza costi extra per te. Verificate prezzo e contenuto della scheda il giorno dell'ordine.
 
 
-<strong>Makeblock mBot</strong> — circa 8–12 anni · blocchi Scratch e Arduino · montaggio circa 15 minuti · ideale per la classe. [Amazon.it](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21)
+<strong>Makeblock mBot</strong> — circa 8–12 anni · blocchi Scratch e Arduino · montaggio circa 15 minuti · ideale per la classe. [Amazon.it](/go/az-it-0ad7cc089e/)
 
 > <strong>Glossario</strong>: <strong>Live</strong> = anteprima collegata al PC; <strong>Carica</strong> = programma scritto nella memoria del robot.
 

@@ -106,10 +106,10 @@ Der Artikel [mBot-Vorstellung](/de/mbot-mein-erster-lernroboter/) ergänzt diese
 
 ## Amazon-Links (Affiliate-Suche)
 
-- [mBot Makeblock bei Amazon.de](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21)
-- [mBot2 Makeblock bei Amazon.de](https://www.amazon.de/dp/B0919F9CKS?tag=roboteducat00-21)
-- [mBot- / Makeblock-Zubehör](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21)
-- [Scratch- / Robotik-Buch für Kinder](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21)
+- [mBot Makeblock bei Amazon.de](/go/az-de-022942ee9b/)
+- [mBot2 Makeblock bei Amazon.de](/go/az-de-4ea6c3bb28/)
+- [mBot- / Makeblock-Zubehör](/go/az-de-022942ee9b/)
+- [Scratch- / Robotik-Buch für Kinder](/go/az-de-022942ee9b/)
 
 *Amazon-Partner — bei qualifizierten Käufen kann eine Provision anfallen, **ohne Mehrkosten** für Sie. Links öffnen Produkt- oder Suchseiten: vergleichen Sie Verkäufer, Bewertungen und Konditionen vor dem Warenkorb.*
 
@@ -127,7 +127,7 @@ Der Artikel [mBot-Vorstellung](/de/mbot-mein-erster-lernroboter/) ergänzt diese
 | Sprachen | Scratch, Arduino | Scratch, Python |
 | Stärken | Schneller Aufbau, viele Sensoren | CyberPi-Display, Wi‑Fi/IoT, mBuild |
 | Ideal für | erster Roboter, Familie, AG | 2–3-Jahres-Projekt, Sekundarstufe |
-| Amazon.de | [mBot](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21) | [mBot2](https://www.amazon.de/dp/B0919F9CKS?tag=roboteducat00-21) |
+| Amazon.de | [mBot](/go/az-de-022942ee9b/) | [mBot2](/go/az-de-4ea6c3bb28/) |
 
 Tagespreis und Packungsinhalt immer auf der Angebotsseite prüfen.
 

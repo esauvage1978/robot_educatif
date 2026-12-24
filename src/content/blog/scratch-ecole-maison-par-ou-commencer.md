@@ -148,8 +148,8 @@ Quand l’enfant **explique** les blocs (boucle, événement, capteur) sans seul
 
 ## Liens Amazon (affiliation)
 
-- [Robot programmable Scratch](https://www.amazon.fr/dp/B07CGH8NZ7?tag=manuso06-21)
-- [Kit initiation programmation](https://www.amazon.fr/dp/B0BBZY9L59?tag=manuso06-21)
+- [Robot programmable Scratch](/go/az-fr-08d5adb19d/)
+- [Kit initiation programmation](/go/az-fr-051fc1178c/)
 
 *Partenaire Amazon — commission possible sur achats éligibles.*
 

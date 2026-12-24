@@ -51,7 +51,7 @@ Schülerblätter und Lösungen sind **als PDF herunterladbar**, bereit zum Druck
 
 **Sprungmarken:** Projekte 1–10 folgen weiter unten auf dieser Seite (nach den PDFs).
 
-**Makeblock mBot** — ca. 8–12 Jahre · Scratch-Blöcke und Arduino · Aufbau ca. 15 Minuten · Ideal für die Klasse. [Amazon.de](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21)
+**Makeblock mBot** — ca. 8–12 Jahre · Scratch-Blöcke und Arduino · Aufbau ca. 15 Minuten · Ideal für die Klasse. [Amazon.de](/go/az-de-022942ee9b/)
 
 Vor der ersten Sitzung: mBlock auf den Rechnern installieren ([Installationsanleitung mBlock 5](/de/mblock-5-installieren-windows/)), Firmware/Gerätewahl prüfen ([mBot-Blöcke installieren](/de/mbot-bloecke-installieren/)) und unsere [Bluetooth-Fehlerbehebung](/de/mblock-bluetooth-probleme/) bereithalten — dort entscheidet sich oft die erste Stunde.
 

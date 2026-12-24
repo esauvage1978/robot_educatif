@@ -134,8 +134,8 @@ El precio varía según las épocas y los vendedores: compruebe el importe del d
 
 El Tale-Bot Pro no es el único robot que permite programar sin pantalla. Aquí van otras dos ideas, descritas con más detalle en nuestra guía del [robot programable para 6 años](/es/robot-programable-6-anos/):
 
-- **Botley 2.0 (Learning Resources)**: se maneja con un mando de flechas, sin aplicación ni tableta. Puede seguir una línea negra y detectar un obstáculo, lo que introduce la idea de condición («si me encuentro un obstáculo, entonces giro»). Está pensado para niños de 5 años en adelante. [Ver Botley 2.0 en Amazon.es](https://www.amazon.es/dp/B083T5G5ZK?tag=roboteducat07-21).
-- **Code & Go Robot Mouse (Learning Resources)**: un juego de mesa con laberinto, muros, túneles y cartas de retos, en el que el ratón se programa con los botones de su espalda. Es una solución económica e ideal para jugar entre varios. [Ver Code & Go Robot Mouse en Amazon.es](https://www.amazon.es/dp/B01A5YMCH4?tag=roboteducat07-21).
+- **Botley 2.0 (Learning Resources)**: se maneja con un mando de flechas, sin aplicación ni tableta. Puede seguir una línea negra y detectar un obstáculo, lo que introduce la idea de condición («si me encuentro un obstáculo, entonces giro»). Está pensado para niños de 5 años en adelante. [Ver Botley 2.0 en Amazon.es](/go/az-es-64aedd504e/).
+- **Code & Go Robot Mouse (Learning Resources)**: un juego de mesa con laberinto, muros, túneles y cartas de retos, en el que el ratón se programa con los botones de su espalda. Es una solución económica e ideal para jugar entre varios. [Ver Code & Go Robot Mouse en Amazon.es](/go/az-es-75eeb7544b/).
 
 Elige el Tale-Bot Pro si a tu hijo le gustan las historias y los personajes, Botley si quieres retos más lógicos, y el ratón Code & Go si buscas un regalo de presupuesto reducido para compartir entre hermanos. Cuando tu hijo quiera programar en pantalla con bloques de colores, el [mBot](/es/mbot-mi-primer-robot-educativo/) es una etapa natural, hacia los 8 o 9 años.
 

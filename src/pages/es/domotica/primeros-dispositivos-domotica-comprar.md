@@ -101,10 +101,10 @@ Necesitas un cerebro: la caja [Home Assistant Green](/es/domotica/home-assistant
 
 El SONOFF ZBDongle-E es un coordinador USB que funciona con ZHA o Zigbee2MQTT y tiene antena externa. El SONOFF SNZB-02D mide temperatura y humedad, tiene una pequeña pantalla y funciona con pilas. El TP-Link Tapo P110 es un enchufe Wi-Fi que mide el consumo y, al principio, se puede usar sin caja. Búsquedas en Amazon.es, para comprobar el precio actualizado y el modelo:
 
-- [Home Assistant Green](https://www.amazon.es/dp/B0CXVKSG19?tag=roboteducat07-21)
-- [SONOFF ZBDongle-E](https://www.amazon.es/dp/B0B6P22YJC?tag=roboteducat07-21)
-- [SONOFF SNZB-02D](https://www.amazon.es/dp/B0BYZP8NK2?tag=roboteducat07-21)
-- [TP-Link Tapo P110](https://www.amazon.es/dp/B0CDCLMC6W?tag=roboteducat07-21)
+- [Home Assistant Green](/go/az-es-1d841ba8de/)
+- [SONOFF ZBDongle-E](/go/az-es-2035357ee8/)
+- [SONOFF SNZB-02D](/go/az-es-41a9d730f0/)
+- [TP-Link Tapo P110](/go/az-es-14dc6be0fa/)
 
 ### Con Homey
 

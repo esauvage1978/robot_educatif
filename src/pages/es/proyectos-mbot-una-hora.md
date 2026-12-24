@@ -78,9 +78,9 @@ Encadena la secuencia LED y el umbral de distancia si el grupo avanza rápido: e
 
 Cuando el método y las ideas están claros, este es el material más habitual para estos talleres. Los precios de Amazon cambian: consulta la ficha el día de la compra.
 
-**Makeblock mBot** — unos 8–12 años · Scratch y Arduino · montaje rápido para un taller · LED y sensor de ultrasonidos adecuados para retos de 1 h · [Amazon.es](https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21)
+**Makeblock mBot** — unos 8–12 años · Scratch y Arduino · montaje rápido para un taller · LED y sensor de ultrasonidos adecuados para retos de 1 h · [Amazon.es](/go/az-es-03f6bf6325/)
 
-**ELEGOO Penguin Bot** (alternativa económica, no es un mBot) — unos 8–14 años · Arduino C · robot bípedo original para talleres de otro tipo · [Amazon.es](https://www.amazon.es/dp/B07GVD6GQH?tag=roboteducat07-21)
+**ELEGOO Penguin Bot** (alternativa económica, no es un mBot) — unos 8–14 años · Arduino C · robot bípedo original para talleres de otro tipo · [Amazon.es](/go/az-es-33d331ef62/)
 
 ## 3. Prolongaciones
 
@@ -96,7 +96,7 @@ Cuando el método y las ideas están claros, este es el material más habitual p
 
 ## Enlaces Amazon (afiliación)
 
-- [Makeblock mBot](https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21)
+- [Makeblock mBot](/go/az-es-03f6bf6325/)
 
 *Socio de Amazon — comisión posible en compras elegibles, sin coste extra para ti.*
 

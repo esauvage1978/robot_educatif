@@ -115,9 +115,9 @@ Para comparar también la app de tableta **mBlock Blockly** y el editor **Python
 
 Los robots educativos Makeblock se programan desde `ide.mblock.cc`. Verifica el nombre del anuncio y el precio del día antes de comprar:
 
-- **[Makeblock mBot (aprox. 8–12 años)](https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21)** — clásico de escuelas · bloques Scratch y Arduino · [ver precio en Amazon.es](https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21)
-- **[Makeblock mBot2 CyberPi (aprox. 10–14 años)](https://www.amazon.es/dp/B0919F9CKS?tag=roboteducat07-21)** — pantalla a color, Wi‑Fi, batería · bloques y Python
-- **[Makeblock Codey Rocky (aprox. 6–12 años)](https://www.amazon.es/dp/B07CGH8NZ7?tag=roboteducat07-21)** — listo para jugar, matriz LED · Scratch y Python
+- **[Makeblock mBot (aprox. 8–12 años)](/go/az-es-03f6bf6325/)** — clásico de escuelas · bloques Scratch y Arduino · [ver precio en Amazon.es](/go/az-es-03f6bf6325/)
+- **[Makeblock mBot2 CyberPi (aprox. 10–14 años)](/go/az-es-05d92338de/)** — pantalla a color, Wi‑Fi, batería · bloques y Python
+- **[Makeblock Codey Rocky (aprox. 6–12 años)](/go/az-es-2d1866e64e/)** — listo para jugar, matriz LED · Scratch y Python
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="feat"><p>Sigue los pasos en orden, prueba cada cambio y usa los enlaces de abajo.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list">

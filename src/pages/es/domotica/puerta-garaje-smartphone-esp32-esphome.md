@@ -60,7 +60,7 @@ Abrir el garaje desde el móvil y **saber si quedó abierto** es uno de los proy
 
 ## Material
 
-- **ESP32 DevKit** ([buscar en Amazon.es](https://www.amazon.es/dp/B0B3Z7Z24M?tag=roboteducat07-21))
+- **ESP32 DevKit** ([buscar en Amazon.es](/go/az-es-0f514360b9/))
 - **Relé 1 canal 3,3 V** en la entrada IN (Amazon.es)
 - **Contacto reed** (Amazon.es)
 - Fuente USB 5 V

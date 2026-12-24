@@ -78,9 +78,9 @@ Concatena la sequenza LED e la soglia di distanza se il gruppo procede spedito: 
 
 Quando metodo e idee sono chiari, ecco il materiale più comune per questi laboratori. I prezzi Amazon cambiano: controlla la scheda il giorno dell’acquisto.
 
-<strong>Makeblock mBot</strong> — circa 8–12 anni · Scratch e Arduino · montaggio rapido per un laboratorio · LED e sensore a ultrasuoni adatti alle sfide da 1 h · [Amazon.it](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21)
+<strong>Makeblock mBot</strong> — circa 8–12 anni · Scratch e Arduino · montaggio rapido per un laboratorio · LED e sensore a ultrasuoni adatti alle sfide da 1 h · [Amazon.it](/go/az-it-0ad7cc089e/)
 
-<strong>ELEGOO Penguin Bot</strong> (alternativa economica, non è un mBot) — circa 8–14 anni · Arduino C · robot bipede originale per laboratori di altro tipo · [Amazon.it](https://www.amazon.it/dp/B07GVD6GQH?tag=roboteducat0f-21)
+<strong>ELEGOO Penguin Bot</strong> (alternativa economica, non è un mBot) — circa 8–14 anni · Arduino C · robot bipede originale per laboratori di altro tipo · [Amazon.it](/go/az-it-977afb6a0b/)
 
 ## 3. Approfondimenti
 
@@ -96,7 +96,7 @@ Quando metodo e idee sono chiari, ecco il materiale più comune per questi labor
 
 ## Link Amazon (affiliazione)
 
-- [Makeblock mBot](https://www.amazon.it/dp/B07XR98YYQ?tag=roboteducat0f-21)
+- [Makeblock mBot](/go/az-it-0ad7cc089e/)
 
 *Partner Amazon — commissione possibile sugli acquisti idonei, senza costi aggiuntivi per te.*
 

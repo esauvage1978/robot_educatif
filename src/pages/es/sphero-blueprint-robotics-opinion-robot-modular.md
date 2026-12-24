@@ -54,31 +54,31 @@ faqSchema:
 <tr>
 <td data-label="Producto"><span class="td-val"><strong>Makeblock mBot2</strong></span></td>
 <td data-label="Precio orientativo (oct. 2026)"><span class="td-val" data-amazon-price="1">205,68 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.es/dp/B0919F9CKS?tag=roboteducat07-21" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Ver precio →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-es-05d92338de/" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Ver precio →</a></span></td>
 </tr><tr>
 <td data-label="Producto"><span class="td-val"><strong>Makeblock mBot2 Rover</strong></span></td>
 <td data-label="Precio orientativo (oct. 2026)"><span class="td-val" data-amazon-price="1">Ver el precio del día</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.es/dp/B0919F9CKS?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank">Ver precio →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-es-05d92338de/" rel="sponsored nofollow noopener" target="_blank">Ver precio →</a></span></td>
 </tr><tr>
 <td data-label="Producto"><span class="td-val"><strong>Makeblock mBot Ranger</strong></span></td>
 <td data-label="Precio orientativo (oct. 2026)"><span class="td-val">~159–189 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.es/dp/B07KG4JHBH?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank">Ver precio →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-es-0e861d03f6/" rel="sponsored nofollow noopener" target="_blank">Ver precio →</a></span></td>
 </tr><tr>
 <td data-label="Producto"><span class="td-val"><strong>Sphero BOLT / Mini</strong></span></td>
 <td data-label="Precio orientativo (oct. 2026)"><span class="td-val">~49–149 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.es/dp/B08FJ7G1TG?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank">Ver precio →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-es-e342101dd0/" rel="sponsored nofollow noopener" target="_blank">Ver precio →</a></span></td>
 </tr><tr>
 <td data-label="Producto"><span class="td-val"><strong>LEGO Education STEM kit</strong></span></td>
 <td data-label="Precio orientativo (oct. 2026)"><span class="td-val">~200–350 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.es/dp/B07CGH8NZ7?tag=roboteducat07-21" rel="sponsored nofollow noopener" target="_blank">Ver precio →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-es-2d1866e64e/" rel="sponsored nofollow noopener" target="_blank">Ver precio →</a></span></td>
 </tr><tr>
 <td data-label="Producto"><span class="td-val"><strong>BBC micro:bit V2 Go</strong></span></td>
 <td data-label="Precio orientativo (oct. 2026)"><span class="td-val">~25–35 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.es/dp/B0BB949JCP?tag=roboteducat07-21" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Ver precio →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-es-6265387a66/" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Ver precio →</a></span></td>
 </tr><tr>
 <td data-label="Producto"><span class="td-val"><strong>Raspberry Pi 5 (4 GB)</strong></span></td>
 <td data-label="Precio orientativo (oct. 2026)"><span class="td-val" data-amazon-price="1">141,17 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.es/dp/B0CK3L9WD3?tag=roboteducat07-21" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Ver precio →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-es-18bd34bb34/" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Ver precio →</a></span></td>
 </tr>
 </tbody>
 </table></div>

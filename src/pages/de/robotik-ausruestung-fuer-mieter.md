@@ -15,7 +15,7 @@ updated: "8. November 2026"
 
 *Hinweis: Amazon.de-Links auf dieser Seite können uns eine Provision einbringen, ohne Mehrkosten für Sie. Die Preise stammen aus dem Amazon.de-Auszug vom 8. November 2026, 18:27 Uhr (Paris). Sie können sich ändern.*
 
-Wer zur Miete wohnt, lernt Robotik mit einem Roboter an Akku oder USB-Kabel. Er passt in eine Kiste und zieht mit um. Entscheidend ist die freie Bodenfläche, nicht die längste Datenliste. Fehlt ein freier Meter, bleibt [Codey Rocky](https://www.makeblock.com/products/buy-codey-rocky) auf dem Tisch. Den Tagespreis lesen Sie auf der Seite, die Sie öffnen. Mit einem freien Meter kostete der [mBot](https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21) am selben Tag 89,99 €. Resin-Drucker, Laser, eine an die Wand geschraubte Achse und ein Unterputz-Modul bleiben draußen.
+Wer zur Miete wohnt, lernt Robotik mit einem Roboter an Akku oder USB-Kabel. Er passt in eine Kiste und zieht mit um. Entscheidend ist die freie Bodenfläche, nicht die längste Datenliste. Fehlt ein freier Meter, bleibt [Codey Rocky](https://www.makeblock.com/products/buy-codey-rocky) auf dem Tisch. Den Tagespreis lesen Sie auf der Seite, die Sie öffnen. Mit einem freien Meter kostete der [mBot](/go/az-de-022942ee9b/) am selben Tag 89,99 €. Resin-Drucker, Laser, eine an die Wand geschraubte Achse und ein Unterputz-Modul bleiben draußen.
 
 Smarte Steckdosen ohne Bohren sind ein anderes Thema: [Smart Home in der Mietwohnung](/de/smart-home/smart-home-mietwohnung-ohne-bohren/). Das Alter, ohne die Mietfrage, steht im [Vergleich programmierbarer Roboter](/de/bester-programmierbarer-roboter-fuer-kinder/).
 
@@ -77,14 +77,14 @@ Die Beträge stammen von Amazon.de am 8. November 2026, 18:27 Uhr. Wir haben die
 <td data-label="Für wen"><span class="td-val">Kind, wenig Boden</span></td>
 </tr>
 <tr>
-<td data-label="Modell"><span class="td-val"><a href="https://www.amazon.de/dp/B07XR98YYQ?tag=roboteducat00-21">mBot</a></span></td>
+<td data-label="Modell"><span class="td-val"><a href="/go/az-de-022942ee9b/">mBot</a></span></td>
 <td data-label="Wo es steht"><span class="td-val">Boden, dann die Kiste</span></td>
 <td data-label="Energie"><span class="td-val">4 AA-Zellen, nicht enthalten, oder optionaler Akku</span></td>
 <td data-label="Preis"><span class="td-val">89,99 €</span></td>
 <td data-label="Für wen"><span class="td-val">Kind, ein freier Meter</span></td>
 </tr>
 <tr>
-<td data-label="Modell"><span class="td-val"><a href="https://www.amazon.de/dp/B0919F9CKS?tag=roboteducat00-21">mBot2</a></span></td>
+<td data-label="Modell"><span class="td-val"><a href="/go/az-de-4ea6c3bb28/">mBot2</a></span></td>
 <td data-label="Wo es steht"><span class="td-val">Boden. 9 × 18 × 13 cm</span></td>
 <td data-label="Energie"><span class="td-val">Akku 2 500 mAh, beigelegt</span></td>
 <td data-label="Preis"><span class="td-val">158,90 €</span></td>
@@ -98,7 +98,7 @@ Die Beträge stammen von Amazon.de am 8. November 2026, 18:27 Uhr. Wir haben die
 <td data-label="Für wen"><span class="td-val">Jugendliche oder Erwachsene, Verdrahtung</span></td>
 </tr>
 <tr>
-<td data-label="Modell"><span class="td-val"><a href="https://www.amazon.de/dp/B0BBZY9L59?tag=roboteducat00-21">CyberPi</a></span></td>
+<td data-label="Modell"><span class="td-val"><a href="/go/az-de-6cf37824d2/">CyberPi</a></span></td>
 <td data-label="Wo es steht"><span class="td-val">Tasche. Kein Fahrgestell</span></td>
 <td data-label="Energie"><span class="td-val">USB</span></td>
 <td data-label="Preis"><span class="td-val">59,99 €</span></td>
@@ -120,11 +120,11 @@ Die Beträge stammen von Amazon.de am 8. November 2026, 18:27 Uhr. Wir haben die
 
 **CyberPi.** 59,99 €. Eine Karte mit Display, kein fahrender Roboter. Sie passt in die Tasche, wenn der Boden voll ist. Überblick: [CyberPi](/de/makeblock-cyberpi-ueberblick/).
 
-Zwei weitere Zeilen desselben Auszugs gelten für Elektronik auf dem Tisch. Das [offizielle Arduino Starter Kit K000007](https://www.amazon.de/dp/B009UKZV0A?tag=roboteducat00-21) kostete 81,90 €. Der Titel nennt ein englisches Projektbuch. Das [ELEGOO Super-Starterset](https://www.amazon.de/dp/B01JD2Z5XW?tag=roboteducat00-21) kostete 69,99 €. Beide sind Tüten mit Kleinteilen: ein verschlossener Beutel ab dem ersten Abend verhindert, dass beim Umzug etwas fehlt.
+Zwei weitere Zeilen desselben Auszugs gelten für Elektronik auf dem Tisch. Das [offizielle Arduino Starter Kit K000007](/go/az-de-368d2aa7b5/) kostete 81,90 €. Der Titel nennt ein englisches Projektbuch. Das [ELEGOO Super-Starterset](/go/az-de-6af3e3a482/) kostete 69,99 €. Beide sind Tüten mit Kleinteilen: ein verschlossener Beutel ab dem ersten Abend verhindert, dass beim Umzug etwas fehlt.
 
-Das [Freenove-4WD-Auto mit ESP32](https://www.amazon.de/dp/B08X6PTQFM?tag=roboteducat00-21) kostete 69,95 €. Der Titel sagt, die ESP32-CAM sei enthalten, mit Linienfolge und Ausweichen. Aufgebaut haben wir es nicht. Der Titel ist englisch, und das WLAN der Karte führt zurück zur Frage, wem der Router gehört.
+Das [Freenove-4WD-Auto mit ESP32](/go/az-de-1248fa42bf/) kostete 69,95 €. Der Titel sagt, die ESP32-CAM sei enthalten, mit Linienfolge und Ausweichen. Aufgebaut haben wir es nicht. Der Titel ist englisch, und das WLAN der Karte führt zurück zur Frage, wem der Router gehört.
 
-Der [Raspberry Pi 5 mit 4 GB](https://www.amazon.de/dp/B0CK3L9WD3?tag=roboteducat00-21) kostete 142,84 €, nur die Platine. Offizielles Netzteil und microSD stecken nicht in diesem Preis. Das [Freenove-Fahrgestell für den Pi](https://www.amazon.de/dp/B07YD2LT9D?tag=roboteducat00-21) kostete 69,95 €, und der Titel sagt, der Pi sei nicht dabei. 142,84 plus 69,95 sind 212,79 €, und Netzteil sowie microSD fehlen noch. Das ist kein fertiger Roboter. Speicherwahl: [Pi 5, welcher RAM](/de/raspberry-pi-5-welcher-ram/). Marke: [Raspberry Pi](/de/marke-raspberry-pi/).
+Der [Raspberry Pi 5 mit 4 GB](/go/az-de-524be900b3/) kostete 142,84 €, nur die Platine. Offizielles Netzteil und microSD stecken nicht in diesem Preis. Das [Freenove-Fahrgestell für den Pi](/go/az-de-854e2c1c7a/) kostete 69,95 €, und der Titel sagt, der Pi sei nicht dabei. 142,84 plus 69,95 sind 212,79 €, und Netzteil sowie microSD fehlen noch. Das ist kein fertiger Roboter. Speicherwahl: [Pi 5, welcher RAM](/de/raspberry-pi-5-welcher-ram/). Marke: [Raspberry Pi](/de/marke-raspberry-pi/).
 
 ### Zwei Wohnzeiten
 

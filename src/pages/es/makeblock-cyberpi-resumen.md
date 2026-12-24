@@ -87,7 +87,7 @@ Si dudas para un niño de 10 años, nuestra guía de [robot programable para un 
 
 El precio cambia según las ofertas y los kits: consulta la tarifa actual en la ficha de Amazon antes de pedir.
 
-[Ver la CyberPi de Makeblock en Amazon.es](https://www.amazon.es/dp/B0BBZY9L59?tag=roboteducat07-21)
+[Ver la CyberPi de Makeblock en Amazon.es](/go/az-es-2bf324ef3f/)
 
 *Enlace de afiliado: el sitio recibe una pequeña comisión si compras a través de este enlace, sin coste adicional para ti. Asegúrate de que el anuncio sea la placa CyberPi y no el robot mBot2 completo.*
 

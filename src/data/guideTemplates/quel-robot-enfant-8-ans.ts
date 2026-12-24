@@ -83,7 +83,7 @@ export const guideRobotEnfant8Ans: GuideTemplate = {
 		},
 		{
 			question: 'Et ensuite, vers 10 ans ?',
-			answerHtml: "Quand l'enfant maîtrise les blocs et veut du texte, des données ou de la caméra, regardez les robots de la génération <a href=\"https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21\" rel=\"sponsored nofollow noopener\" target=\"_blank\">mBot2</a> et le guide <a href=\"/quel-robot-acheter-enfant-10-ans-guide-achat/\">Quel robot pour un enfant de 10 ans ?</a>, ainsi que le comparatif <a href=\"/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/\">mBot vs mBot2</a>.",
+			answerHtml: "Quand l'enfant maîtrise les blocs et veut du texte, des données ou de la caméra, regardez les robots de la génération <a href=\"/go/az-be-07d440958e/\" rel=\"sponsored nofollow noopener\" target=\"_blank\">mBot2</a> et le guide <a href=\"/quel-robot-acheter-enfant-10-ans-guide-achat/\">Quel robot pour un enfant de 10 ans ?</a>, ainsi que le comparatif <a href=\"/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants/\">mBot vs mBot2</a>.",
 		},
 	],
 	readAlsoTitle: 'À lire aussi',
