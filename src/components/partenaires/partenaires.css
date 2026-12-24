@@ -412,11 +412,11 @@
   padding: 0;
   overflow: visible;
 }
-.pp-fiche-section--articles .gt-readalso__grid {
+.pp-fiche-section--articles .ac-grid {
   grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
 }
 @media (max-width: 900px) {
-  .pp-fiche-section--articles .gt-readalso__grid {
+  .pp-fiche-section--articles .ac-grid {
     grid-template-columns: 1fr;
   }
 }

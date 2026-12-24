@@ -157,7 +157,7 @@ const followLang = followLangFor(lang);
 								<slot />
 							</div>
 
-							<section class="gt-readalso gt-readalso--generic" aria-labelledby="gt-readalso-title">
+							<div class="gt-readalso-slot">
 								<slot name="readalso" />
 								{related.length > 0 && (
 									<div class="gt-related" data-pagefind-ignore="all">
@@ -183,7 +183,7 @@ const followLang = followLangFor(lang);
 										</ul>
 									</div>
 								)}
-							</section>
+							</div>
 
 							<section class="gt-engage" aria-label={L.engage}>
 								{hasEngageRow && (

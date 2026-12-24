@@ -70,7 +70,7 @@ const universTileTheme: Record<string, { bg: string; border: string; icon: strin
 	violet: { bg: '#e1faf5', border: '#48e5cb', icon: '#0f766e' },
 	maker: { bg: '#ffece6', border: '#ffb4a8', icon: '#c2410c' },
 };
-const heartProducts = products.slice(0, 4);
+const heartProducts = products.slice(0, 3);
 const exploreItems = (v2.exploreItems || []).map((item) => ({
 	...item,
 	href: item.href.startsWith('#') ? item.href : withBase(item.href),
@@ -211,11 +211,11 @@ const latestAllLabel = t.latest?.all;
 {heartProducts.length > 0 && (
 	<section class="rs rs--alt rs--picks rs--hearts" aria-labelledby="rp-hearts-title" data-home-products>
 		<div class="rs__in">
-			<header class="rs__head">
+			<header class="rs__head rs__head--tight">
 				<h2 id="rp-hearts-title">{v2.heartsTitle}</h2>
-				<p>{v2.heartsLead}</p>
+				<p class="rs__lead">{v2.heartsLead}</p>
+				{t.products?.disclosure && <p class="rs__disc">{t.products.disclosure}</p>}
 			</header>
-			<p class="rp__disc">{t.products?.disclosure}</p>
 			<RxmAssets />
 			<div class="rx rxm-prods home-rxm-hearts">
 				<div class:list={['cmp', 'rx-picks', `rxm-n${heartProducts.length}`]}>
@@ -790,24 +790,54 @@ const latestAllLabel = t.latest?.all;
 	.home-rxm-hearts {
 		margin-top: 0.25rem;
 	}
-	.rs--hearts .rx-picks.rxm-n4 {
-		grid-template-columns: repeat(4, minmax(0, 1fr));
+	.rs--hearts .rs__head--tight {
+		margin-bottom: 0.85rem;
+	}
+	.rs--hearts .rs__disc {
+		margin: 0.35rem 0 0;
+		font-size: var(--re-fs-sm);
+		opacity: 0.85;
+	}
+	.rs--hearts :global(.rxm-prod .pname) {
+		background: none !important;
+		padding: 0 !important;
+		display: block !important;
+		font: 800 1.25rem/1.15 var(--f-head, var(--font-heading));
+		margin: 0 0 0.35rem;
+		color: var(--ink, var(--re-ink));
+	}
+	.rs--hearts :global(.rxm-badge) {
+		display: inline-block;
+		margin: 0 0 0.5rem;
+		padding: 0.2rem 0.55rem;
+		border-radius: 999px;
+		background: var(--mint-pale, rgba(15, 118, 110, 0.12));
+		color: var(--mint-strong, #0f766e);
+		font-size: 0.75rem;
+		font-weight: 800;
+		text-transform: uppercase;
+		letter-spacing: 0.02em;
+	}
+	.rs--hearts :global(.rx-picks.rxm-n3) {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+	.rs--hearts :global(.rx-picks.rxm-n3 > .cmp-c:last-child:nth-child(odd)) {
+		grid-column: auto;
+		width: auto;
+		justify-self: stretch;
 	}
 	@media (max-width: 1100px) {
-		.rs--hearts .rx-picks.rxm-n4 {
+		.rs--hearts :global(.rx-picks.rxm-n3) {
 			grid-template-columns: repeat(2, minmax(0, 1fr));
 		}
 	}
 	@media (max-width: 560px) {
-		.rs--hearts .rx-picks.rxm-n4 {
+		.rs--hearts :global(.rx-picks.rxm-n3) {
 			grid-template-columns: 1fr;
 		}
 	}
 	.rs--compact { padding: clamp(1.25rem, 2.5vw, 2rem) clamp(1rem, 4vw, 2rem); }
 	.rs--picks.rs--compact .rp { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-	.rs--picks.rs--compact .pc--visual .pc__media img { max-height: 156px; }
-	.rs--picks.rs--compact .pc--visual .pc__facts { display: none; }
-	.rs--picks.rs--compact .pc--visual .pc__tags { display: none; }
 	.rs__in--catalog { display: flex; flex-wrap: wrap; align-items: center; gap: 0.65rem 1.25rem; }
 	.rs__compact-title { font-family: var(--font-heading); margin: 0; font-size: 1.2rem; color: var(--re-ink); }
 	.rs__compact-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.65rem 1rem; margin-left: auto; }

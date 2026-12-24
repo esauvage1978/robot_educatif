@@ -5,6 +5,7 @@ import RepairIndicators from './RepairIndicators.astro';
 import RepairCaution from './RepairCaution.astro';
 import RepairComplianceSections from './RepairComplianceSections.astro';
 import FollowBlock from './FollowBlock.astro';
+import GtReadAlsoRxm from './guide-rxm/GtReadAlsoRxm.astro';
 import FormattedDate from './FormattedDate.astro';
 import GuideIcon from './guide-template/GuideIcon.astro';
 import {
@@ -291,19 +292,14 @@ const relatedTitle = (rel: (typeof relatedSameBrand)[number]) =>
 		</section>
 	)}
 
-	<section class="gt-readalso" aria-labelledby="gt-readalso-title">
-		<h2 id="gt-readalso-title">{locale.ui.readAlso}</h2>
-		<ul class="gt-readalso__grid">
-			{model.readAlso.map((link) => (
-				<li>
-					<a class="gt-readalso__card" href={withBase(link.href)}>
-						<img src={withBase(link.img)} alt="" width="640" height="360" loading="lazy" decoding="async" />
-						<h3>{link.title}</h3>
-					</a>
-				</li>
-			))}
-		</ul>
-	</section>
+	<GtReadAlsoRxm
+		title={locale.ui.readAlso}
+		cards={model.readAlso.map((link) => ({
+			href: link.href,
+			title: link.title,
+			image: link.img,
+		}))}
+	/>
 
 	<aside class="rx-follow">
 		<FollowBlock lang={pageLang === 'uk' || pageLang === 'ca' ? 'en' : pageLang} />
@@ -416,45 +412,6 @@ const relatedTitle = (rel: (typeof relatedSameBrand)[number]) =>
 	}
 	.error-related a {
 		color: var(--accent);
-	}
-	.gt-readalso {
-		margin-top: 2rem;
-		padding-top: 1.25rem;
-		border-top: 1px solid var(--surface-border, #e2e8f0);
-	}
-	.gt-readalso h2 {
-		font-size: 1.15rem;
-		margin: 0 0 0.85rem;
-	}
-	.gt-readalso__grid {
-		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
-		gap: 0.85rem;
-		list-style: none;
-		margin: 0;
-		padding: 0;
-	}
-	.gt-readalso__card {
-		display: flex;
-		flex-direction: column;
-		gap: 0.5rem;
-		text-decoration: none;
-		color: inherit;
-		border: 1px solid var(--surface-border, #e2e8f0);
-		border-radius: 10px;
-		overflow: hidden;
-		background: #fff;
-	}
-	.gt-readalso__card img {
-		width: 100%;
-		aspect-ratio: 16/9;
-		object-fit: cover;
-	}
-	.gt-readalso__card h3 {
-		margin: 0;
-		padding: 0 0.65rem 0.75rem;
-		font-size: 0.95rem;
-		line-height: 1.35;
 	}
 	.rx-follow {
 		margin-top: 1.5rem;

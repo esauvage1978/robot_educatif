@@ -21,6 +21,7 @@ import ArticleEngagement from '../components/ArticleEngagement.astro';
 import ShareBarVisuel from '../components/ShareBarVisuel.astro';
 import FollowBlock from '../components/FollowBlock.astro';
 import EditorialReadAlso from '../components/EditorialReadAlso.astro';
+import GtReadAlsoRxm from '../components/guide-rxm/GtReadAlsoRxm.astro';
 import GscIntentCta from '../components/GscIntentCta.astro';
 import ProductBox from '../components/ProductBox.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
@@ -253,21 +254,16 @@ const isFr = lang === 'fr';
 							</div>
 						</section>
 
-						<section class="gt-readalso" aria-labelledby="gt-readalso-title">
-							<h2 id="gt-readalso-title" class="gt-h2">{guide.readAlsoTitle}</h2>
-							<ul class="gt-readalso__grid">
-								{guide.readAlso.map((r) => (
-									<li>
-										<a class="gt-readalso__card" href={withBase(r.href)}>
-											{r.image && <img src={withBase(r.image)} alt="" width="1200" height="630" loading="lazy" decoding="async" />}
-											<span class="gt-readalso__title">{r.title}</span>
-											{r.text && <span class="gt-readalso__text">{r.text}</span>}
-										</a>
-									</li>
-								))}
-							</ul>
-							<EditorialReadAlso pathname={articlePath} />
-						</section>
+						<GtReadAlsoRxm
+							title={guide.readAlsoTitle}
+							cards={guide.readAlso.map((r) => ({
+								href: r.href,
+								title: r.title,
+								image: r.image,
+								text: r.text,
+							}))}
+						/>
+						<EditorialReadAlso pathname={articlePath} />
 
 						<section class="gt-engage" aria-label={UI.engage}>
 							<div class="gt-engage__row">
