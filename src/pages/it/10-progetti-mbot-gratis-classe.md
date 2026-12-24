@@ -1,5 +1,9 @@
 ---
-layout: ../../layouts/ItPost.astro
+layout: ../../layouts/GuideMdxPage.astro
+lang: it
+homeHref: /it/
+market: it
+pubDate: 2026-03-15
 title: "10 progetti mBot gratis per la classe (schede PDF + soluzioni)"
 description: "10 attività mBot progressive per primaria e inizio secondaria: durata, competenze e sfida per ogni sessione, schede alunni e soluzioni mBlock in PDF da scaricare gratis."
 updated: "19 dicembre 2026"

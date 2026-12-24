@@ -7,14 +7,23 @@ import GuideArticleLayout from './GuideArticleLayout.astro';
 import { domotiqueGuideFor, type GuideMarket } from '../data/guideTemplates/domotique';
 import { mblockSoftwareGuideFor } from '../data/guideTemplates/mblock-software';
 import { duelGuideFor } from '../data/guideTemplates/duel-guides';
+import { mbotClassroomGuideForSlug } from '../data/guideTemplates/mbot-classroom-projects';
 
 const fm = (Astro.props as any).frontmatter ?? Astro.props;
 const market = (fm.market || 'us') as GuideMarket;
-const guide =
-	domotiqueGuideFor(fm.guide, market) ?? mblockSoftwareGuideFor(fm.guide, market) ?? duelGuideFor(fm.guide, market);
-if (!guide) throw new Error(`[GuideMdxPage] gabarit introuvable : ${fm.guide} / ${market}`);
 const path = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
 const articlePath = path.endsWith('/') ? path : `${path}/`;
+const pageSlug = articlePath.replace(/^\/(en|uk|ca|de|it|es|nl)\//, '').replace(/\/$/, '');
+const guide =
+	domotiqueGuideFor(fm.guide, market) ??
+	mblockSoftwareGuideFor(fm.guide, market) ??
+	duelGuideFor(fm.guide, market) ??
+	mbotClassroomGuideForSlug(pageSlug, {
+		title: fm.title,
+		description: fm.description,
+		faqSchema: fm.faqSchema,
+	});
+if (!guide) throw new Error(`[GuideMdxPage] gabarit introuvable : ${fm.guide ?? pageSlug} / ${market}`);
 const minutes = Number(fm.minutesRead);
 ---
 

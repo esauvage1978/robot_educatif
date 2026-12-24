@@ -20,45 +20,10 @@ const articlePath = '/domotique/rubrique/robots-aspirateurs/';
 	{articlePath}
 	domotiqueSubnavCategory="robots-aspirateurs"
 	rubriqueProseOnly={true}
+	rubriqueShellBlocks={true}
 	proseExtraClass="gt-prose--rxm-host"
 >
 	<p>Les liens affiliés peuvent nous verser une commission sans surcoût pour vous.</p>
-
-	<nav class="breadcrumb" aria-label="Fil d'Ariane">
-		<a href={withBase('/')}>Accueil</a> · <a href={withBase('/domotique/')}>Domotique</a> · Robots aspirateurs
-	</nav>
-
-	<section class="gt-answer">
-		<div class="gt-answer__body">
-			<h2 id="cat-answer">La réponse en 30 secondes</h2>
-			<p>
-				<strong>Par défaut :</strong> robot <strong>LiDAR</strong> d’une marque <strong>intégrée à Home Assistant</strong> (Roborock en premier).{' '}
-				<strong>Budget sous ~200 € :</strong>{' '}
-				<a href="/go/az-fr-1caf5599f8/">Roborock Q7 M5 sur Amazon.fr</a> — vérifié le 19/12/2026.
-			</p>
-		</div>
-		<figure class="gt-answer__media">
-			<img
-				src="/images/blog-thumbnails/domotique-hub.png"
-				alt="Rubrique robots aspirateurs"
-				width="1200"
-				height="800"
-				loading="eager"
-				decoding="async"
-			/>
-		</figure>
-	</section>
-
-	<section class="gt-points">
-		<h2 id="points">Trois critères d’achat</h2>
-		<ul>
-			<li><strong>Navigation :</strong> le LiDAR bat l’aléatoire à prix comparable.</li>
-			<li><strong>Lavage :</strong> sous 200 €, serpillière traînée — pas de station auto-lavante.</li>
-			<li><strong>Home Assistant :</strong> privilégiez les intégrations officielles si vous avez déjà une box.</li>
-			<li><strong>Fiche Amazon.fr :</strong> liens <code>/go/az-fr-</code> et SKU exact du jour.</li>
-			<li><strong>Pas encore de serveur ?</strong> Voir la rubrique <a href={withBase('/domotique/rubrique/debuter/')}>Débuter</a>.</li>
-		</ul>
-	</section>
 
 	<p>
 		Un <strong>robot aspirateur</strong> s'achète sur trois critères : la <strong>navigation</strong>, le{' '}
@@ -72,17 +37,7 @@ const articlePath = '/domotique/rubrique/robots-aspirateurs/';
 		Revenez ici pour la cartographie des liens — pas pour le dépannage firmware (voir diagnostic si l’entité est « unavailable »).
 	</p>
 
-	<nav class="page-toc" aria-label="Sommaire">
-		<p><strong>Sommaire</strong></p>
-		<ol>
-			<li><a href="#lessentiel-en-un-tableau">Tableau des guides</a></li>
-			<li><a href="#notre-meilleur-choix">Notre meilleur choix</a></li>
-			<li><a href="#guides-connexes-robots-aspirateurs-robots-aspirateurs-maillage">Guides connexes</a></li>
-			<li><a href="#gt-faq-title">FAQ</a></li>
-		</ol>
-	</nav>
-
-	<h2 id="lessentiel-en-un-tableau">L'essentiel en un tableau</h2>
+	<h2 id="lessentiel-en-un-tableau" class="gt-h2">L'essentiel en un tableau</h2>
 	<div class="tableau empile">
 		<table>
 			<thead>
@@ -181,27 +136,4 @@ const articlePath = '/domotique/rubrique/robots-aspirateurs/';
 		</p>
 	</section>
 
-	<section class="gt-faq">
-		<h2 id="gt-faq-title">Questions que les lecteurs posent</h2>
-		<details class="gt-fold gt-fold--faq">
-			<summary>Un robot Wi-Fi sans Home Assistant est-il une erreur ?</summary>
-			<p>
-				Pas sans hub domotique. Dès que les automatisations comptent, choisissez une marque avec intégration HA officielle pour limiter les
-				silos cloud.
-			</p>
-		</details>
-		<details class="gt-fold gt-fold--faq">
-			<summary>LiDAR ou caméra pour un salon encombré ?</summary>
-			<p>
-				Préférez le <strong>LiDAR</strong> pour tapis et pieds de chaises — voir notre{' '}
-				<a href={withBase('/domotique/robot-aspirateur-navigation-lidar-camera-gyroscope/')}>guide navigation</a>.
-			</p>
-		</details>
-		<details class="gt-fold gt-fold--faq">
-			<summary>Quel robot LiDAR sous ~200 € en France ?</summary>
-			<p>
-				<strong>Roborock Q7 M5</strong> — <a href="/go/az-fr-1caf5599f8/">Amazon.fr</a>, vérifié le 19/12/2026.
-			</p>
-		</details>
-	</section>
 </GuideArticleLayout>
