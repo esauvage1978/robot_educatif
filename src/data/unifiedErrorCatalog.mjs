@@ -1371,18 +1371,18 @@ function buildReadAlsoLinks(locale) {
 	const { lang, ui, errorHubHref, hubHref } = locale;
 	const dongle = {
 		fr: '/domotique/meilleur-dongle-zigbee-home-assistant/',
-		en: '/en/smart-home/best-zigbee-usb-stick-home-assistant/',
+		en: '/en/smart-home/best-zigbee-dongle-home-assistant/',
 		de: '/de/smart-home/bester-zigbee-stick-home-assistant/',
 		es: '/es/domotica/mejor-dongle-zigbee-home-assistant/',
-		it: '/it/domotica/miglior-dongle-zigbee-home-assistant/',
+		it: '/it/domotica/miglior-chiavetta-zigbee-home-assistant/',
 		nl: '/nl/smart-home/beste-zigbee-dongle-home-assistant/',
 	}[lang];
 	const beginner = {
-		fr: '/domotique/debuter-en-domotique-guide-complet/',
+		fr: '/domotique/debuter-domotique-par-ou-commencer/',
 		en: '/en/smart-home/smart-home-beginner-guide/',
 		de: '/de/smart-home/smart-home-einstieg/',
-		es: '/es/domotica/empezar-domotica-guia-completa/',
-		it: '/it/domotica/iniziare-domotica-guida-completa/',
+		es: '/es/domotica/como-empezar/',
+		it: '/it/domotica/come-iniziare/',
 		nl: '/nl/smart-home/smart-home-beginnen/',
 	}[lang];
 	const prog = {

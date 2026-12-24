@@ -162,5 +162,5 @@ Algunos modelos exponen mapa o estado vía cloud; para HA local, comprueba la in
 ## Siguiente lectura
 
 - [Todas las guías domótica](/es/domotica/)
-- [Empezar en domótica](/es/domotica/empezar-domotica-guia-completa/)
+- [Empezar en domótica](/es/domotica/como-empezar/)
 - [Robots aspirador Home Assistant](/es/domotica/robot-aspirador-home-assistant/)

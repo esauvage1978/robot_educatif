@@ -17,7 +17,7 @@ schemaUpdated: "2026-10-30"
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="risposta-30-secondi">La risposta in 30 secondi</h2>
-<p>Consulta questo glossario quando una <strong>sigla o un termine inglese</strong> blocca la lettura: ogni voce ha una definizione breve e un <strong>esempio concreto</strong>. Per il percorso completo: <a href="/it/domotica/iniziare-domotica-guida-completa/">guida domotica</a>.</p>
+<p>Consulta questo glossario quando una <strong>sigla o un termine inglese</strong> blocca la lettura: ogni voce ha una definizione breve e un <strong>esempio concreto</strong>. Per il percorso completo: <a href="/it/domotica/come-iniziare/">guida domotica</a>.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/blog-thumbnails/glossaire-domotique.webp" alt="Illustrazione glossario domotica" width="960" height="540" loading="eager" decoding="async" /></figure>
 </section>
@@ -270,7 +270,7 @@ Un altro modo di gestire Zigbee in Home Assistant: traduce i messaggi Zigbee in 
 
 ### Box, hub e gateway sono la stessa cosa?
 
-Nel linguaggio comune, quasi. In dettaglio, il box (o hub) è il cervello della casa, mentre un gateway può essere solo un traduttore da un linguaggio radio a un altro. Per riprendere il filo generale, vedete la [guida completa per iniziare](/it/domotica/iniziare-domotica-guida-completa/).
+Nel linguaggio comune, quasi. In dettaglio, il box (o hub) è il cervello della casa, mentre un gateway può essere solo un traduttore da un linguaggio radio a un altro. Per riprendere il filo generale, vedete la [guida completa per iniziare](/it/domotica/come-iniziare/).
 
 ### Serve conoscere MQTT per iniziare?
 

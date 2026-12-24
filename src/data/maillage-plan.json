@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-19T13:52:32.682Z",
-  "pageCount": 1304,
+  "pageCount": 1306,
   "outbound": {
     "/about/": [
       {
@@ -3338,6 +3338,20 @@
         "title": "Python Battleship (2/6): grid and display"
       }
     ],
+    "/en/about/": [
+      {
+        "href": "/en/smart-home/install-heatzy-pilote-pilot-wire-radiator/",
+        "title": "Installing Heatzy Pilote: under 6 minutes on the stopwatch"
+      },
+      {
+        "href": "/en/smart-home/best-zigbee-dongle-home-assistant/",
+        "title": "Best Zigbee dongle for Home Assistant (2026): compared"
+      },
+      {
+        "href": "/en/raspberry-pi-3-getting-started/",
+        "title": "Raspberry Pi 3 kit: getting started and OS installation"
+      }
+    ],
     "/en/accessories/": [
       {
         "href": "/en/smart-home/error/sonoff-zigbee-bridge-pro-offline/",
@@ -3534,12 +3548,12 @@
         "title": "Python: a development environment (Windows, Mac, Linux)"
       },
       {
-        "href": "/en/smart-home/esp32-wiring-gpio-basics/",
-        "title": "ESP32 wiring: GPIO, 3.3 V and pull-ups"
+        "href": "/en/monkmakes-plant-monitor-soil-moisture-sensor/",
+        "title": "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
       },
       {
-        "href": "/en/sonoff-brand/",
-        "title": "SONOFF: our take on the brand (Zigbee for Home Assistant)"
+        "href": "/en/smart-home/esp32-wiring-gpio-basics/",
+        "title": "ESP32 wiring: GPIO, 3.3 V and pull-ups"
       }
     ],
     "/en/best-python-programmable-robot/": [
@@ -3670,16 +3684,16 @@
     ],
     "/en/brands/": [
       {
+        "href": "/en/contact/",
+        "title": "Contact"
+      },
+      {
         "href": "/en/smart-home/error/homey-mini-bootloop-usb/",
         "title": "Homey Mini — LED rouge fixe, bootloop (alimentation USB-C)"
       },
       {
         "href": "/en/when-to-start-coding-with-kids/",
         "title": "When to start coding with kids: age guide (2026)"
-      },
-      {
-        "href": "/en/smart-home/which-esp32-board-for-smart-home/",
-        "title": "Which ESP32 board for smart home: classic, S3, C3, C6 or H2?"
       }
     ],
     "/en/buying-guides/": [
@@ -3720,8 +3734,8 @@
         "title": "Hue Bridge — mémoire saturée (RulesFull / 50 lampes)"
       },
       {
-        "href": "/en/smart-home/error/hue-motion-red-led-zigbee/",
-        "title": "Hue Motion — LED rouge au passage (Zigbee / pile)"
+        "href": "/en/arduino-c/",
+        "title": "Learn Arduino C — beginner robotics course hub"
       }
     ],
     "/en/codey-rocky-makeblock/": [
@@ -3814,12 +3828,12 @@
         "title": "Matatalab Tale-Bot: questions and answers (FAQ)"
       },
       {
-        "href": "/en/arduino-c/",
-        "title": "Learn Arduino C — beginner robotics course hub"
-      },
-      {
         "href": "/en/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/",
         "title": "Home Assistant 2026.10 (7 Oct 2026): Matter, Reolink, Tuya local and batteries"
+      },
+      {
+        "href": "/en/scratch-activity-square/",
+        "title": "How to draw a square in Scratch (easy activity)"
       }
     ],
     "/en/connect-four-python/": [
@@ -3834,6 +3848,20 @@
       {
         "href": "/en/python-intermediate-course/",
         "title": "Intermediate Python: six lessons"
+      }
+    ],
+    "/en/contact/": [
+      {
+        "href": "/en/sajuworlds-review-ai-game-maker-kids/",
+        "title": "SajuWorlds review (2026): hands-on test of the AI 3D game maker for kids"
+      },
+      {
+        "href": "/en/stem-lab-3d-printer-2026-2027/",
+        "title": "STEM lab and fablab: wait for the Creality K3 or the Bambu H3C?"
+      },
+      {
+        "href": "/en/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/",
+        "title": "Smart-home protocols: Zigbee, Wi-Fi, Thread, Matter"
       }
     ],
     "/en/create-mblock-account/": [
@@ -3884,12 +3912,12 @@
         "title": "Python Battleship (4/6): shots and grid marks"
       },
       {
-        "href": "/en/python-hangman-2-word-list/",
-        "title": "Hangman in Python (2/6): words from a file"
+        "href": "/en/monkmakes-plant-monitor-soil-moisture-sensor/",
+        "title": "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
       },
       {
-        "href": "/en/educational-robot-200-500-guide/",
-        "title": "Educational robots $200–500: which are worth it?"
+        "href": "/en/python-hangman-2-word-list/",
+        "title": "Hangman in Python (2/6): words from a file"
       }
     ],
     "/en/educational-robot-200-500-guide/": [
@@ -4188,16 +4216,16 @@
     ],
     "/en/install-mblock-5-windows/": [
       {
+        "href": "/en/about/",
+        "title": "About"
+      },
+      {
         "href": "/en/python-battleship-4-shots/",
         "title": "Python Battleship (4/6): shots and grid marks"
       },
       {
         "href": "/en/python-journal-cli-1-architecture/",
         "title": "CLI journal project (1/6): architecture and scope"
-      },
-      {
-        "href": "/en/lego-education-brand/",
-        "title": "LEGO Education brand guide: SPIKE, WeDo and BricQ"
       }
     ],
     "/en/install-mbot-blocks/": [
@@ -4304,12 +4332,12 @@
         "title": "Connect Four in Python (1/6) — grid spec and 6×7 data structure"
       },
       {
-        "href": "/en/python-hangman-course/",
-        "title": "Hangman in Python, six chapters"
+        "href": "/en/about/",
+        "title": "About"
       },
       {
-        "href": "/en/smart-home/electrohobby-esp32-kit-unboxing/",
-        "title": "ElectroHobby.es kit unboxing: 2 ESP32 DevKit boards, ESP32-C3 Super Mini and sensors (gifted)"
+        "href": "/en/python-hangman-course/",
+        "title": "Hangman in Python, six chapters"
       }
     ],
     "/en/matatalab-brand/": [
@@ -4542,12 +4570,12 @@
         "title": "Best coding robot for an 8-year-old (2026)"
       },
       {
-        "href": "/en/python-development-environment/",
-        "title": "Python: a development environment (Windows, Mac, Linux)"
+        "href": "/en/about/",
+        "title": "About"
       },
       {
-        "href": "/en/python-advanced-asyncio/",
-        "title": "Advanced Python: asyncio, concurrency, and non-blocking I/O"
+        "href": "/en/python-development-environment/",
+        "title": "Python: a development environment (Windows, Mac, Linux)"
       }
     ],
     "/en/mbot-one-hour-project-ideas/": [
@@ -4710,12 +4738,12 @@
         "title": "HOW WE Measure"
       },
       {
-        "href": "/en/python-intermediate-modules/",
-        "title": "Intermediate Python: modules, packages, and imports"
+        "href": "/en/monkmakes-plant-monitor-soil-moisture-sensor/",
+        "title": "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
       },
       {
-        "href": "/en/educational-robots-ages-4-7/",
-        "title": "Educational Robots Ages 4 7"
+        "href": "/en/python-intermediate-modules/",
+        "title": "Intermediate Python: modules, packages, and imports"
       }
     ],
     "/en/mbot3-release-date-rumors-mbot2-rover-alternatives/": [
@@ -4804,16 +4832,16 @@
     ],
     "/en/partners/": [
       {
+        "href": "/en/mbot2-vs-sphero-bolt-plus/",
+        "title": "mBot2 vs Sphero BOLT+: 2026 comparison"
+      },
+      {
         "href": "/en/robot-gift-for-a-10-year-old/",
         "title": "Robot gift for a 10-year-old: Christmas 2026 shortlist"
       },
       {
         "href": "/en/elegoo-brand/",
         "title": "ELEGOO: our take on the brand (Arduino robot kits)"
-      },
-      {
-        "href": "/en/programming-gifts-for-teens/",
-        "title": "Programming gifts for teens: Christmas 2026 shortlist"
       }
     ],
     "/en/partnership/": [
@@ -4822,12 +4850,12 @@
         "title": "Educational robots around $200: 2026 guide"
       },
       {
-        "href": "/en/smart-home/esp32-project-bom-generator/",
-        "title": "Esp32 Project BOM Generator"
+        "href": "/en/mbot3-release-date-rumors-mbot2-rover-alternatives/",
+        "title": "mBot3 release date rumors and alternatives (mBot2 Rover, 2026)"
       },
       {
-        "href": "/en/lego-education-computer-science-ai-2026-spike-prime-alternatives/",
-        "title": "LEGO Education Computer Science & AI (2026): price and Spike alternatives"
+        "href": "/en/smart-home/esp32-project-bom-generator/",
+        "title": "Esp32 Project BOM Generator"
       }
     ],
     "/en/price-drops/how-we-measure/": [
@@ -4976,12 +5004,12 @@
         "title": "ESPHome / ESP32 — Brownout detector was triggered"
       },
       {
-        "href": "/en/mbot-one-hour-project-ideas/",
-        "title": "mBot programming in 1 hour: challenge ideas and method"
+        "href": "/en/arduino-c/",
+        "title": "Learn Arduino C — beginner robotics course hub"
       },
       {
-        "href": "/en/monkmakes-plant-monitor-unboxing/",
-        "title": "Monkmakes Plant Monitor Unboxing"
+        "href": "/en/mbot-one-hour-project-ideas/",
+        "title": "mBot programming in 1 hour: challenge ideas and method"
       }
     ],
     "/en/python-battleship-3-placing-ships/": [
@@ -5162,8 +5190,8 @@
         "title": "Door reed sensor on Raspberry Pi with phone notifications"
       },
       {
-        "href": "/en/deals/elegoo-christmas-sale-2026/",
-        "title": "Elegoo Christmas Sale 2026"
+        "href": "/en/about/",
+        "title": "About"
       }
     ],
     "/en/python-hangman-3-display/": [
@@ -5176,8 +5204,8 @@
         "title": "Educational robot at age 6: what to choose in 2026"
       },
       {
-        "href": "/en/brands/",
-        "title": "Brand pages: Makeblock, Matatalab, LEGO, Raspberry Pi, SONOFF"
+        "href": "/en/arduino-c/",
+        "title": "Learn Arduino C — beginner robotics course hub"
       }
     ],
     "/en/python-hangman-4-game-loop/": [
@@ -5914,12 +5942,12 @@
         "title": "mBot vs Codey Rocky: which Makeblock robot to choose?"
       },
       {
-        "href": "/en/",
-        "title": "Coding robots & smart home — guides for UK, US & Canada"
+        "href": "/en/about/",
+        "title": "About"
       },
       {
-        "href": "/en/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/",
-        "title": "Home Assistant 2026.10 (7 Oct 2026): Matter, Reolink, Tuya local and batteries"
+        "href": "/en/",
+        "title": "Coding robots & smart home — guides for UK, US & Canada"
       }
     ],
     "/en/sajuworlds-review-ai-game-maker-kids/": [
@@ -7070,12 +7098,12 @@
         "title": "Connect Four in Python, chapter 2: display and gravity"
       },
       {
-        "href": "/en/matatalab-brand/",
-        "title": "Matatalab: our take on the brand (Tale-Bot Pro tested)"
+        "href": "/en/about/",
+        "title": "About"
       },
       {
-        "href": "/en/python-hangman-5-win-or-lose/",
-        "title": "Hangman in Python (5/6): winning, losing and polish"
+        "href": "/en/matatalab-brand/",
+        "title": "Matatalab: our take on the brand (Tale-Bot Pro tested)"
       }
     ],
     "/es/10-proyectos-mbot-gratis-clase/": [
@@ -19794,6 +19822,34 @@
         "title": "Python Battleship 2 Grid Display"
       }
     ],
+    "/uk/about/": [
+      {
+        "href": "/uk/smart-home/install-heatzy-pilote-pilot-wire-radiator/",
+        "title": "Installing Heatzy Pilote: under 6 minutes on the stopwatch"
+      },
+      {
+        "href": "/uk/smart-home/best-zigbee-dongle-home-assistant/",
+        "title": "Best Zigbee Dongle Home Assistant"
+      },
+      {
+        "href": "/uk/raspberry-pi-3-getting-started/",
+        "title": "Raspberry PI 3 Getting Started"
+      }
+    ],
+    "/ca/about/": [
+      {
+        "href": "/ca/smart-home/install-heatzy-pilote-pilot-wire-radiator/",
+        "title": "Installing Heatzy Pilote: under 6 minutes on the stopwatch"
+      },
+      {
+        "href": "/ca/smart-home/best-zigbee-dongle-home-assistant/",
+        "title": "Best Zigbee Dongle Home Assistant"
+      },
+      {
+        "href": "/ca/raspberry-pi-3-getting-started/",
+        "title": "Raspberry PI 3 Getting Started"
+      }
+    ],
     "/uk/advertise/": [
       {
         "href": "/uk/smart-home/error/arduino-uno-r3-getsync/",
@@ -20384,19 +20440,23 @@
     ],
     "/uk/brands/": [
       {
+        "href": "/uk/contact/",
+        "title": "Contact"
+      },
+      {
         "href": "/uk/smart-home/error/homey-mini-bootloop-usb/",
         "title": "Homey Mini Bootloop USB"
       },
       {
         "href": "/uk/when-to-start-coding-with-kids/",
         "title": "When TO Start Coding With Kids"
-      },
-      {
-        "href": "/uk/smart-home/which-esp32-board-for-smart-home/",
-        "title": "Which Esp32 Board FOR Smart Home"
       }
     ],
     "/ca/brands/": [
+      {
+        "href": "/ca/contact/",
+        "title": "Contact"
+      },
       {
         "href": "/ca/smart-home/error/homey-mini-bootloop-usb/",
         "title": "Homey Mini Bootloop USB"
@@ -20404,10 +20464,6 @@
       {
         "href": "/ca/when-to-start-coding-with-kids/",
         "title": "When TO Start Coding With Kids"
-      },
-      {
-        "href": "/ca/smart-home/which-esp32-board-for-smart-home/",
-        "title": "Which Esp32 Board FOR Smart Home"
       }
     ],
     "/uk/buying-guides/": [
@@ -20476,8 +20532,8 @@
         "title": "HUE Bridge Rules Full"
       },
       {
-        "href": "/uk/smart-home/error/hue-motion-red-led-zigbee/",
-        "title": "HUE Motion RED LED Zigbee"
+        "href": "/uk/arduino-c/",
+        "title": "Arduino C"
       }
     ],
     "/ca/class-robot-budget-calculator/": [
@@ -20490,8 +20546,8 @@
         "title": "HUE Bridge Rules Full"
       },
       {
-        "href": "/ca/smart-home/error/hue-motion-red-led-zigbee/",
-        "title": "HUE Motion RED LED Zigbee"
+        "href": "/ca/arduino-c/",
+        "title": "Arduino C"
       }
     ],
     "/uk/codey-rocky-makeblock/": [
@@ -20668,12 +20724,12 @@
         "title": "Matatalab Tale BOT FAQ"
       },
       {
-        "href": "/uk/arduino-c/",
-        "title": "Arduino C"
-      },
-      {
         "href": "/uk/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/",
         "title": "Home Assistant 2026 10 Matter Reolink Tuya Batteries"
+      },
+      {
+        "href": "/uk/scratch-activity-square/",
+        "title": "Scratch Activity Square"
       }
     ],
     "/ca/connect-four-python-6-full-game/": [
@@ -20682,12 +20738,12 @@
         "title": "Matatalab Tale BOT FAQ"
       },
       {
-        "href": "/ca/arduino-c/",
-        "title": "Arduino C"
-      },
-      {
         "href": "/ca/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/",
         "title": "Home Assistant 2026 10 Matter Reolink Tuya Batteries"
+      },
+      {
+        "href": "/ca/scratch-activity-square/",
+        "title": "Scratch Activity Square"
       }
     ],
     "/uk/connect-four-python/": [
@@ -20716,6 +20772,34 @@
       {
         "href": "/ca/python-intermediate-course/",
         "title": "Python Intermediate Course"
+      }
+    ],
+    "/uk/contact/": [
+      {
+        "href": "/uk/sajuworlds-review-ai-game-maker-kids/",
+        "title": "Sajuworlds Review AI Game Maker Kids"
+      },
+      {
+        "href": "/uk/stem-lab-3d-printer-2026-2027/",
+        "title": "Stem LAB 3D Printer 2026 2027"
+      },
+      {
+        "href": "/uk/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/",
+        "title": "Smart Home Protocols Zigbee Wifi Thread Matter"
+      }
+    ],
+    "/ca/contact/": [
+      {
+        "href": "/ca/sajuworlds-review-ai-game-maker-kids/",
+        "title": "Sajuworlds Review AI Game Maker Kids"
+      },
+      {
+        "href": "/ca/stem-lab-3d-printer-2026-2027/",
+        "title": "Stem LAB 3D Printer 2026 2027"
+      },
+      {
+        "href": "/ca/smart-home/smart-home-protocols-zigbee-wifi-thread-matter/",
+        "title": "Smart Home Protocols Zigbee Wifi Thread Matter"
       }
     ],
     "/uk/create-mblock-account/": [
@@ -20808,12 +20892,12 @@
         "title": "Python Battleship 4 Shots"
       },
       {
-        "href": "/uk/python-hangman-2-word-list/",
-        "title": "Python Hangman 2 Word List"
+        "href": "/uk/monkmakes-plant-monitor-soil-moisture-sensor/",
+        "title": "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
       },
       {
-        "href": "/uk/educational-robot-200-500-guide/",
-        "title": "Educational Robot 200 500 Guide"
+        "href": "/uk/python-hangman-2-word-list/",
+        "title": "Python Hangman 2 Word List"
       }
     ],
     "/ca/download-mblock-5-free/": [
@@ -20822,12 +20906,12 @@
         "title": "Python Battleship 4 Shots"
       },
       {
-        "href": "/ca/python-hangman-2-word-list/",
-        "title": "Python Hangman 2 Word List"
+        "href": "/ca/monkmakes-plant-monitor-soil-moisture-sensor/",
+        "title": "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
       },
       {
-        "href": "/ca/educational-robot-200-500-guide/",
-        "title": "Educational Robot 200 500 Guide"
+        "href": "/ca/python-hangman-2-word-list/",
+        "title": "Python Hangman 2 Word List"
       }
     ],
     "/uk/educational-robot-200-500-guide/": [
@@ -21196,19 +21280,23 @@
     ],
     "/uk/install-mblock-5-windows/": [
       {
+        "href": "/uk/about/",
+        "title": "About"
+      },
+      {
         "href": "/uk/python-battleship-4-shots/",
         "title": "Python Battleship 4 Shots"
       },
       {
         "href": "/uk/python-journal-cli-1-architecture/",
         "title": "Python Journal CLI 1 Architecture"
-      },
-      {
-        "href": "/uk/lego-education-brand/",
-        "title": "Lego Education Brand"
       }
     ],
     "/ca/install-mblock-5-windows/": [
+      {
+        "href": "/ca/about/",
+        "title": "About"
+      },
       {
         "href": "/ca/python-battleship-4-shots/",
         "title": "Python Battleship 4 Shots"
@@ -21216,10 +21304,6 @@
       {
         "href": "/ca/python-journal-cli-1-architecture/",
         "title": "Python Journal CLI 1 Architecture"
-      },
-      {
-        "href": "/ca/lego-education-brand/",
-        "title": "Lego Education Brand"
       }
     ],
     "/uk/install-mbot-blocks/": [
@@ -21396,12 +21480,12 @@
         "title": "Python Connect Four 1 Grid Setup"
       },
       {
-        "href": "/uk/python-hangman-course/",
-        "title": "Python Hangman Course"
+        "href": "/uk/about/",
+        "title": "About"
       },
       {
-        "href": "/uk/smart-home/electrohobby-esp32-kit-unboxing/",
-        "title": "Electrohobby Esp32 KIT Unboxing"
+        "href": "/uk/python-hangman-course/",
+        "title": "Python Hangman Course"
       }
     ],
     "/ca/makeblock-cyberpi-overview/": [
@@ -21410,12 +21494,12 @@
         "title": "Python Connect Four 1 Grid Setup"
       },
       {
-        "href": "/ca/python-hangman-course/",
-        "title": "Python Hangman Course"
+        "href": "/ca/about/",
+        "title": "About"
       },
       {
-        "href": "/ca/smart-home/electrohobby-esp32-kit-unboxing/",
-        "title": "Electrohobby Esp32 KIT Unboxing"
+        "href": "/ca/python-hangman-course/",
+        "title": "Python Hangman Course"
       }
     ],
     "/uk/matatalab-brand/": [
@@ -21858,12 +21942,12 @@
         "title": "Best Robot FOR AN 8 Year OLD"
       },
       {
-        "href": "/uk/python-development-environment/",
-        "title": "Python Development Environment"
+        "href": "/uk/about/",
+        "title": "About"
       },
       {
-        "href": "/uk/python-advanced-asyncio/",
-        "title": "Python Advanced Asyncio"
+        "href": "/uk/python-development-environment/",
+        "title": "Python Development Environment"
       }
     ],
     "/ca/mbot-my-first-educational-robot/": [
@@ -21872,12 +21956,12 @@
         "title": "Best Robot FOR AN 8 Year OLD"
       },
       {
-        "href": "/ca/python-development-environment/",
-        "title": "Python Development Environment"
+        "href": "/ca/about/",
+        "title": "About"
       },
       {
-        "href": "/ca/python-advanced-asyncio/",
-        "title": "Python Advanced Asyncio"
+        "href": "/ca/python-development-environment/",
+        "title": "Python Development Environment"
       }
     ],
     "/uk/mbot-one-hour-project-ideas/": [
@@ -22306,12 +22390,12 @@
         "title": "Educational Robot Around 200"
       },
       {
-        "href": "/uk/smart-home/esp32-project-bom-generator/",
-        "title": "Esp32 Project BOM Generator"
+        "href": "/uk/mbot3-release-date-rumors-mbot2-rover-alternatives/",
+        "title": "Mbot3 Release Date Rumors Mbot2 Rover Alternatives"
       },
       {
-        "href": "/uk/lego-education-computer-science-ai-2026-spike-prime-alternatives/",
-        "title": "Lego Education Computer Science AI 2026 Spike Prime Alternatives"
+        "href": "/uk/smart-home/esp32-project-bom-generator/",
+        "title": "Esp32 Project BOM Generator"
       }
     ],
     "/ca/partnership/": [
@@ -22320,12 +22404,12 @@
         "title": "Educational Robot Around 200"
       },
       {
-        "href": "/ca/smart-home/esp32-project-bom-generator/",
-        "title": "Esp32 Project BOM Generator"
+        "href": "/ca/mbot3-release-date-rumors-mbot2-rover-alternatives/",
+        "title": "Mbot3 Release Date Rumors Mbot2 Rover Alternatives"
       },
       {
-        "href": "/ca/lego-education-computer-science-ai-2026-spike-prime-alternatives/",
-        "title": "Lego Education Computer Science AI 2026 Spike Prime Alternatives"
+        "href": "/ca/smart-home/esp32-project-bom-generator/",
+        "title": "Esp32 Project BOM Generator"
       }
     ],
     "/uk/programming-gifts-for-teens/": [
@@ -22558,12 +22642,12 @@
         "title": "Esphome Brownout Detector"
       },
       {
-        "href": "/uk/mbot-one-hour-project-ideas/",
-        "title": "Mbot ONE Hour Project Ideas"
+        "href": "/uk/arduino-c/",
+        "title": "Arduino C"
       },
       {
-        "href": "/uk/monkmakes-plant-monitor-unboxing/",
-        "title": "Monkmakes Plant Monitor Unboxing"
+        "href": "/uk/mbot-one-hour-project-ideas/",
+        "title": "Mbot ONE Hour Project Ideas"
       }
     ],
     "/ca/python-battleship-2-grid-display/": [
@@ -22572,12 +22656,12 @@
         "title": "Esphome Brownout Detector"
       },
       {
-        "href": "/ca/mbot-one-hour-project-ideas/",
-        "title": "Mbot ONE Hour Project Ideas"
+        "href": "/ca/arduino-c/",
+        "title": "Arduino C"
       },
       {
-        "href": "/ca/monkmakes-plant-monitor-unboxing/",
-        "title": "Monkmakes Plant Monitor Unboxing"
+        "href": "/ca/mbot-one-hour-project-ideas/",
+        "title": "Mbot ONE Hour Project Ideas"
       }
     ],
     "/uk/python-battleship-3-placing-ships/": [
@@ -22926,8 +23010,8 @@
         "title": "Raspberry PI Door Sensor Notification"
       },
       {
-        "href": "/uk/deals/elegoo-christmas-sale-2026/",
-        "title": "Elegoo Christmas Sale 2026"
+        "href": "/uk/about/",
+        "title": "About"
       }
     ],
     "/ca/python-hangman-2-word-list/": [
@@ -22940,8 +23024,8 @@
         "title": "Raspberry PI Door Sensor Notification"
       },
       {
-        "href": "/ca/deals/elegoo-christmas-sale-2026/",
-        "title": "Elegoo Christmas Sale 2026"
+        "href": "/ca/about/",
+        "title": "About"
       }
     ],
     "/uk/python-hangman-3-display/": [
@@ -22954,8 +23038,8 @@
         "title": "Educational Robot AGE 6"
       },
       {
-        "href": "/uk/brands/",
-        "title": "Brands"
+        "href": "/uk/arduino-c/",
+        "title": "Arduino C"
       }
     ],
     "/ca/python-hangman-3-display/": [
@@ -22968,8 +23052,8 @@
         "title": "Educational Robot AGE 6"
       },
       {
-        "href": "/ca/brands/",
-        "title": "Brands"
+        "href": "/ca/arduino-c/",
+        "title": "Arduino C"
       }
     ],
     "/uk/python-hangman-4-game-loop/": [
@@ -24434,12 +24518,12 @@
         "title": "Mbot VS Codey Rocky"
       },
       {
-        "href": "/uk/",
-        "title": "Coding robots & smart home — guides for UK, US & Canada"
+        "href": "/uk/about/",
+        "title": "About"
       },
       {
-        "href": "/uk/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/",
-        "title": "Home Assistant 2026 10 Matter Reolink Tuya Batteries"
+        "href": "/uk/",
+        "title": "Coding robots & smart home — guides for UK, US & Canada"
       }
     ],
     "/ca/robots-for-school/": [
@@ -24448,12 +24532,12 @@
         "title": "Mbot VS Codey Rocky"
       },
       {
-        "href": "/ca/",
-        "title": "Coding robots & smart home — guides for Canada"
+        "href": "/ca/about/",
+        "title": "About"
       },
       {
-        "href": "/ca/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/",
-        "title": "Home Assistant 2026 10 Matter Reolink Tuya Batteries"
+        "href": "/ca/",
+        "title": "Coding robots & smart home — guides for Canada"
       }
     ],
     "/uk/sajuworlds-review-ai-game-maker-kids/": [
@@ -29528,7 +29612,7 @@
     ]
   },
   "stats": {
-    "pagesWithSupplement": 1914,
+    "pagesWithSupplement": 1920,
     "b09InKnown": 55
   }
 }

@@ -14,7 +14,7 @@ faqSchema:
     answer: "Oui avec prises, capteurs à pile et boutons sans fil qui repartent au déménagement — voir le guide location sans travaux."
 ---
 
-Vous partez de zéro ? Le [guide complet pour débuter](/domotique/debuter-en-domotique-guide-complet/) déroule le parcours dans l'ordre : objectif, box, protocoles, premiers appareils, première automatisation. Cette page est l'index de la rubrique : quatre questions, et la réponse courte à chacune.
+Vous partez de zéro ? Le [guide complet pour débuter](/domotique/debuter-domotique-par-ou-commencer/) déroule le parcours dans l'ordre : objectif, box, protocoles, premiers appareils, première automatisation. Cette page est l'index de la rubrique : quatre questions, et la réponse courte à chacune.
 
 <section id="cat-answer">
 <div class="rx"><div class="ans rx-ans"><div class="ans-t">

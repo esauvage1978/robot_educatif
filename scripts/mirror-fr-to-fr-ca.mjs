@@ -31,6 +31,8 @@ const SKIP_TOP = new Set([
 	'fonts',
 	'cron',
 	'apercu',
+	// Fiches : canonique /partenaires/ (301 .htaccess), pas de doublon fr-ca
+	'partenaires',
 ]);
 
 const MARKET = {

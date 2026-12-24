@@ -322,7 +322,7 @@ const READ_ALSO_BY_LANG = {
 		},
 		{
 			title: 'Dongle Zigbee per Home Assistant',
-			href: '/it/domotica/miglior-dongle-zigbee-home-assistant/',
+			href: '/it/domotica/miglior-chiavetta-zigbee-home-assistant/',
 			text: 'Scegli il coordinatore USB adatto al server.',
 			image: '/images/products/sonoff-zbdongle-e.webp',
 		},

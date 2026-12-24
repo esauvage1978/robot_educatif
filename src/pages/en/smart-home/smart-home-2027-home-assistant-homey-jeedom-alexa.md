@@ -72,7 +72,7 @@ Some links are affiliate links. Prices below are from a dated Amazon check — a
 </div></div>
 </section>
 
-In **2027** four stacks still matter: **Home Assistant**, **Homey Pro**, **Jeedom**, and **Alexa/Google**. Compare subscription cost, data locality and protocols before scaling projects or a [fully local home](/en/smart-home/begin-smart-home-complete-guide/).
+In **2027** four stacks still matter: **Home Assistant**, **Homey Pro**, **Jeedom**, and **Alexa/Google**. Compare subscription cost, data locality and protocols before scaling projects or a [fully local home](/en/smart-home/getting-started/).
 
 ## Comparison on eight criteria
 

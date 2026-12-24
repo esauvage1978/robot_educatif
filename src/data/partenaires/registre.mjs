@@ -596,7 +596,7 @@ const EDITORIAL_LINKS = {
 			{ href: '/de/smart-home/kompatibilitaetsmatrix-home-assistant-homey-zigbee-matter/', titre: 'Kompatibilitätsmatrix' },
 		],
 		fr: [
-			{ href: '/domotique/debuter-en-domotique-guide-complet/', titre: 'Débuter en domotique' },
+			{ href: '/domotique/debuter-domotique-par-ou-commencer/', titre: 'Débuter en domotique' },
 			{ href: '/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/', titre: 'Matrice compatibilité' },
 		],
 	},

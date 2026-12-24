@@ -46,6 +46,6 @@ faqSchema:
 
 *Disponibile anche in [Francese](/domotique/tendances-domotique-2027-ces-mmwave-ia-locale-energie-sans-abonnement/).*
 
-**CES 2027**: **mmWave** (es. **Aqara FP300**), **IA locale** e **energia** senza abbonamento — approfondite con la [guida completa per iniziare](/it/domotica/iniziare-domotica-guida-completa/) e il [generatore progetti ESP32](/it/domotica/generatore-progetto-esp32-bom/).
+**CES 2027**: **mmWave** (es. **Aqara FP300**), **IA locale** e **energia** senza abbonamento — approfondite con la [guida completa per iniziare](/it/domotica/come-iniziare/) e il [generatore progetti ESP32](/it/domotica/generatore-progetto-esp32-bom/).
 
 [HA 2026.10](/it/domotica/home-assistant-2026-10-matter-reolink-tuya-batterie/) · [Confronto 2027](/it/domotica/casa-intelligente-2027-home-assistant-homey-jeedom-alexa/)
