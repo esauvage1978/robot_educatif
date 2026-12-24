@@ -86,7 +86,10 @@ export function initRadioCoverageSimulator(root) {
 		redraw();
 	}
 
-	function layout() {
+	/** Mise à jour taille canvas — réinitialise le contexte ; ne pas appeler pendant le dessin. */
+	let view = { w: 200, h: 200, pad: 12 };
+
+	function resizeCanvas() {
 		const rect = canvas.parentElement.getBoundingClientRect();
 		const pad = 12;
 		const maxW = Math.max(200, rect.width - pad * 2);
@@ -96,16 +99,16 @@ export function initRadioCoverageSimulator(root) {
 		canvas.width = Math.round(maxW * dpr);
 		canvas.height = Math.round(maxH * dpr);
 		ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-		return { w: maxW, h: maxH, pad };
+		view = { w: maxW, h: maxH, pad };
 	}
 
 	function toWorld(clientX, clientY) {
-		const { w, h, pad } = layout();
+		const { w, pad } = view;
 		const r = canvas.getBoundingClientRect();
 		const sx = clientX - r.left;
 		const sy = clientY - r.top;
 		const innerW = w - pad * 2;
-		const innerH = h - pad * 2;
+		const innerH = view.h - pad * 2;
 		return {
 			x: ((sx - pad) / innerW) * state.widthM,
 			y: ((sy - pad) / innerH) * state.heightM,
@@ -113,7 +116,7 @@ export function initRadioCoverageSimulator(root) {
 	}
 
 	function worldToCanvas(x, y) {
-		const { w, h, pad } = layout();
+		const { w, h, pad } = view;
 		const innerW = w - pad * 2;
 		const innerH = h - pad * 2;
 		return {
@@ -123,8 +126,8 @@ export function initRadioCoverageSimulator(root) {
 	}
 
 	function redraw() {
-		layout();
-		const { w, h, pad } = layout();
+		resizeCanvas();
+		const { w, h, pad } = view;
 		const walls = wallsForFloor(state.floor);
 		const field = sampleField({
 			protoId: state.protoId,
