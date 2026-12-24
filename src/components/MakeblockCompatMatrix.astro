@@ -22,7 +22,7 @@ function buyUrl(row) {
 			<select data-mbx-robot="">
 <option value="all">Tous</option>
 				{ROBOTS.map((r) => (
-					<option value="{r.id}">{r.label}</option>
+					<option value={r.id}>{r.label}</option>
 				))}
 			</select>
 </label>
@@ -49,14 +49,14 @@ function buyUrl(row) {
 <th>Alimentation</th>
 <th>Langages</th>
 					{ROBOTS.map((r) => (
-						<th data-mbx-col="{r.id}">{r.label}</th>
+						<th data-mbx-col={r.id}>{r.label}</th>
 					))}
 					<th>Achat</th>
 </tr>
 </thead>
 <tbody>
 				{ACCESSORY_ROWS.map((row) => (
-					<tr data-conn="{row.connector}" data-mbx-row="" data-name="{row.name.toLowerCase()}">
+					<tr data-conn={row.connector} data-mbx-row="" data-name={row.name.toLowerCase()}>
 <td>
 <strong>{row.name}</strong>
 							{row.note && <p class="mbx-note">{row.note}</p>}
@@ -65,12 +65,12 @@ function buyUrl(row) {
 <td>{row.power}</td>
 <td>{row.langs}</td>
 						{ROBOTS.map((r) => (
-							<td data-mbx-cell="{r.id}" data-status="{row.robots[r.id]}" title="{row.robots[r.id]}">
+							<td data-mbx-cell={r.id} data-status={row.robots[r.id]} title={row.robots[r.id]}>
 								{statusLabel(row.robots[r.id])}
 							</td>
 						))}
 						<td>
-<a href="{buyUrl(row)}" rel="noopener noreferrer sponsored" target="_blank">Amazon</a>
+<a href={buyUrl(row)} rel="noopener noreferrer sponsored" target="_blank">Amazon</a>
 </td>
 </tr>
 				))}

@@ -1,0 +1,83 @@
+---
+import Layout from '../../layouts/BlogPost.astro';
+import { ARTICLE_AUTHOR } from '../../consts';
+---
+
+<Layout
+	title="About — who publishes robot-educatif.info"
+	description={`Who publishes robot-educatif.info, how we test robots and smart-home gear. Site edited by ${ARTICLE_AUTHOR} for families, teachers, and clubs.`}
+	pubDate={new Date('2021-08-08')}
+	heroImage="/images/illustrations/robot-enfant-6-ans.webp"
+>
+	<p>
+		<strong>In short</strong> — <strong>robot-educatif.info</strong> is edited by <strong>{ARTICLE_AUTHOR}</strong>.
+		We help families, teachers, and clubs choose educational robots, set up <strong>mBlock</strong>, fix first-step
+		blockers, and since 2025 cover maker smart home (Home Assistant, Zigbee, ESP32) with the same clarity standards.
+	</p>
+
+	<h2>What we do well</h2>
+	<ul>
+		<li>
+			<strong>Makeblock robotics</strong>: mBot / mBot2 assembly, RJ25 and mBuild sensors, mBlock upload, Bluetooth,
+			and classroom workshops (line following, ultrasonic, Scratch → Python projects).
+		</li>
+		<li>
+			<strong>Digital pedagogy</strong>: age-based paths, honest comparisons, troubleshooting guides with manufacturer
+			sources when relevant.
+		</li>
+		<li>
+			<strong>Smart home</strong>: pilot-wire / Shelly guides, Zigbee, Raspberry Pi — only on topics we document with
+			official references (Shelly KB, Home Assistant, Makeblock support, etc.).
+		</li>
+	</ul>
+
+	<h2>How we pick recommended robots</h2>
+	<ol>
+		<li>
+			<strong>Fixed criteria</strong>: realistic age band, available software (mBlock, Scratch, Python…), manufacturer
+			doc quality, entry price and extension cost, common support issues.
+		</li>
+		<li>
+			<strong>Real-world testing</strong> when we have the hardware: assembly, first programs, Bluetooth/USB
+			troubleshooting, battery life, workshop use. Those articles say so explicitly (update dates, photos or videos
+			from our YouTube channel).
+		</li>
+		<li>
+			<strong>Documentary analysis</strong> for products we have not tested recently: comparisons from Makeblock / LEGO
+			/ Arduino specs, indicative prices and community feedback — <em>without</em> claiming long-term hands-on tests.
+		</li>
+		<li>
+			<strong>Affiliate transparency</strong>: Amazon / Awin links are disclosed; prices are indicative — check the
+			merchant at purchase time.
+		</li>
+	</ol>
+
+	<h2>What we do not do</h2>
+	<ul>
+		<li>Publish invented “reviews” or numeric scores without a reproducible method.</li>
+		<li>Promise that one robot fits every child in an age band without adult supervision.</li>
+		<li>Replace the manufacturer warranty for a hardware fault.</li>
+	</ul>
+
+	<h2>Useful guides on the site</h2>
+	<ul>
+		<li><a href="/en/best-programmable-robot-for-kids/">Choose a programmable robot by age</a></li>
+		<li><a href="/en/programming/">Programming paths (Python, Scratch, Arduino)</a></li>
+		<li><a href="/en/smart-home/getting-started/">Smart home for beginners (Home Assistant, Zigbee)</a></li>
+		<li><a href="/en/brands/">Brand hubs (Makeblock, LEGO, Raspberry Pi, SONOFF…)</a></li>
+	</ul>
+
+	<h2>FAQ</h2>
+	<p>
+		<strong>Who writes the articles?</strong> Emmanuel Sauvage (see the byline on each guide). We never sign “Manu”.
+	</p>
+	<p>
+		<strong>Are Amazon links ads?</strong> Yes when marked as partner links: the price stays the merchant’s, with no
+		extra cost to you.
+	</p>
+
+	<p>
+		Questions about a guide? Use the form at the bottom of articles or the{' '}
+		<a href="/contact/">contact</a> page (French UI, we reply in English too).
+	</p>
+</Layout>

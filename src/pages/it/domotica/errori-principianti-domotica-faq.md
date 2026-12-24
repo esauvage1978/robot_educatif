@@ -104,7 +104,7 @@ No. Due prese Wi-Fi da provare per una settimana possono bastare. Appena volete 
 
 ### Home Assistant è troppo difficile per me?
 
-C'è una curva di apprendimento: gli aggiornamenti, il vocabolario. Il [percorso breve](/it/domotica/come-iniziare/) e la [guida completa](/it/domotica/iniziare-domotica-guida-completa/) vi guidano passo dopo passo. Homey resta un'alternativa meno tecnica.
+C'è una curva di apprendimento: gli aggiornamenti, il vocabolario. Il [percorso breve](/it/domotica/come-iniziare/) e la [guida completa](/it/domotica/come-iniziare/) vi guidano passo dopo passo. Homey resta un'alternativa meno tecnica.
 
 ### Si può fare tutto solo con Matter?
 
@@ -112,7 +112,7 @@ Non ancora per tutte le esigenze: il catalogo dei dispositivi e la maturità var
 
 ### Con cosa sostituire un primo box che non va bene?
 
-Se i vostri dispositivi parlano Zigbee o Matter, passare a Home Assistant o a Homey è realistico. La vera trappola sono i dispositivi che dipendono interamente dai server della loro marca. Da qui l'importanza di scegliere bene fin dall'inizio, con la [guida completa](/it/domotica/iniziare-domotica-guida-completa/).
+Se i vostri dispositivi parlano Zigbee o Matter, passare a Home Assistant o a Homey è realistico. La vera trappola sono i dispositivi che dipendono interamente dai server della loro marca. Da qui l'importanza di scegliere bene fin dall'inizio, con la [guida completa](/it/domotica/come-iniziare/).
 
 ### I prezzi «a circa tot euro» trovati sul web sono affidabili?
 

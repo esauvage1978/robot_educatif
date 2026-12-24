@@ -37,7 +37,7 @@ faqSchema:
 
 *Auch auf [Französisch](/domotique/tendances-domotique-2027-ces-mmwave-ia-locale-energie-sans-abonnement/).*
 
-**CES 2027**: **mmWave** (z. B. **Aqara FP300**), **lokale KI**, **Energie** ohne Abo — passend zu [lokalem Smart Home](/domotique/debuter-en-domotique-guide-complet/) und [100 Projekten](/domotique/configurateur-projet-domotique/).
+**CES 2027**: **mmWave** (z. B. **Aqara FP300**), **lokale KI**, **Energie** ohne Abo — passend zu [lokalem Smart Home](/domotique/debuter-domotique-par-ou-commencer/) und [100 Projekten](/domotique/configurateur-projet-domotique/).
 
 [HA 2026.10](/de/smart-home/home-assistant-2026-10-matter-reolink-tuya-batterien/) · [Vergleich 2027](/de/smart-home/smart-home-2027-home-assistant-homey-jeedom-alexa/)
 

@@ -68,7 +68,7 @@ Comparativa orientada a **2027**: el objetivo no es «la mejor marca», sino **c
 </table>
 </div>
 
-**Combinación habitual:** central local (HA o Homey) + Alexa/Google solo como interfaz de voz. Antes de cada compra, cruce el dispositivo con la [matriz de compatibilidad](/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/). Más contexto en [protocolos 2027](/es/domotica/matter-thread-zigbee-wifi-que-protocolo-2027/) y [guía de inicio](/es/domotica/empezar-domotica-guia-completa/).
+**Combinación habitual:** central local (HA o Homey) + Alexa/Google solo como interfaz de voz. Antes de cada compra, cruce el dispositivo con la [matriz de compatibilidad](/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/). Más contexto en [protocolos 2027](/es/domotica/matter-thread-zigbee-wifi-que-protocolo-2027/) y [guía de inicio](/es/domotica/como-empezar/).
 
 <section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 <h2 id="gsc-intent-conclusion-title">Conclusión</h2>

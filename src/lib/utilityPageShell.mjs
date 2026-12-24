@@ -7,6 +7,7 @@ export const UTILITY_PAGE_PATHS = new Set([
 	'/politique-de-confidentialite/',
 	'/gestion-des-cookies/',
 	'/about/',
+	'/en/about/',
 	'/de/impressum/',
 	'/it/note-legali/',
 	'/es/aviso-legal/',

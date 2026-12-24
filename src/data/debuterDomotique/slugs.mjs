@@ -46,8 +46,8 @@ export const DEBUTER_DOMOTIQUE_SLUGS = {
 /** Chemins absolus FR des pages du pilier (et pages intégrées). */
 export const PILIER_LINKS_FR = {
 	pilier: {
-		href: '/domotique/debuter-en-domotique-guide-complet/',
-		label: 'Débuter en domotique : le guide complet',
+		href: '/domotique/debuter-domotique-par-ou-commencer/',
+		label: 'Débuter en domotique : par où commencer',
 	},
 	parOuCommencer: {
 		href: '/domotique/debuter-domotique-par-ou-commencer/',

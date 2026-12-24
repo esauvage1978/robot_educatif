@@ -133,7 +133,7 @@ Come riferimento, una presa o una lampadina Zigbee alimentata dalla rete ogni ot
 Spesso sì con Zigbee e Home Assistant, ma ogni dispositivo ha le sue piccole particolarità (metodo di associazione, pila, comportamenti propri). La [tabella di compatibilità](/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/) e gli elenchi dei dispositivi di ZHA e Zigbee2MQTT aiutano a verificare.
 
 **Dove vedo le automazioni con questo materiale?**
-Nelle nostre [prime automazioni](/it/domotica/prime-automazioni-domotica/). Per riprendere il filo generale, tornate alla [guida completa per iniziare](/it/domotica/iniziare-domotica-guida-completa/).
+Nelle nostre [prime automazioni](/it/domotica/prime-automazioni-domotica/). Per riprendere il filo generale, tornate alla [guida completa per iniziare](/it/domotica/come-iniziare/).
 
 ---
 
