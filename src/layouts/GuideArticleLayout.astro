@@ -35,7 +35,7 @@ import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
 import CulturaBannerArticle from '../components/CulturaBannerArticle.astro';
 import PartenaireNoelEncarts from '../components/PartenaireNoelEncarts.astro';
 import { isFrCulturaBannerSlug } from '../lib/culturaBannerPaths.mjs';
-import { categoryToSlug } from '../lib/categories';
+import { categoryHref } from '../lib/categories';
 import { withBase } from '../lib/siteUrl';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import type { GuideTemplate } from '../data/guideTemplates/types';
@@ -241,7 +241,7 @@ const compareIntroFr =
 							{categories.length > 0 && (
 								<ul class="gt-cats" aria-label={UI.cats}>
 									{categories.map((cat) => (
-										<li><a href={withBase(`/categorie/${categoryToSlug(cat)}/`)}>{cat}</a></li>
+										<li><a href={withBase(categoryHref(cat))}>{cat}</a></li>
 									))}
 								</ul>
 							)}

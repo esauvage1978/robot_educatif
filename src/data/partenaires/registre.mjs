@@ -30,6 +30,7 @@ export const PAIRES_PARTENAIRES = [
     for (const l of HUB_LANGS) {
       if (partenairePourLocale(p, l)) row[l] = `${prefixPourLocale(l)}${p.slug}/`;
     }
+    if (row.fr) row.frCa = row.fr;
     return row;
   }).filter((row) => Object.keys(row).length > 0),
 ];

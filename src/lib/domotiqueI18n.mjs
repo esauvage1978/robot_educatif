@@ -7,10 +7,10 @@ export const DOMOTIQUE_SLUGS = {
 		es: 'como-empezar',
 	},
 	'debuter-en-domotique-guide-complet': {
-		en: 'begin-smart-home-complete-guide',
-		de: 'smart-home-einstieg-kompletter-leitfaden',
-		it: 'iniziare-domotica-guida-completa',
-		es: 'empezar-domotica-guia-completa',
+		en: 'getting-started',
+		de: 'einstieg',
+		it: 'come-iniziare',
+		es: 'como-empezar',
 	},
 	'home-assistant-green-vs-raspberry-pi-5': {
 		en: 'home-assistant-green-vs-raspberry-pi-5',
