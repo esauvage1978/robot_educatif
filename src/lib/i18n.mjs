@@ -2,7 +2,7 @@ import { DOMOTIQUE_SLUGS, domotiquePath, frDomotiquePath } from './domotiqueI18n
 import { buildErrorCatalogLangPairs } from '../data/unifiedErrorCatalog.mjs';
 import { SMART_HOME_TOOL_LANG_PAIRS } from './smartHomeToolPaths.mjs';
 import { ROBOT_TOOL_LANG_PAIRS } from './robotToolPaths.mjs';
-import { PAIRES_PARTENAIRES } from '../data/partenaires/registre.mjs';
+import { PAIRES_PARTENAIRES, PUBLIES, slugsPourLocale } from '../data/partenaires/registre.mjs';
 import { redirectsPartenairesVersMarche } from '../data/partenaires/partenairesMarcheRedirects.mjs';
 
 const PARTNER_PATH_REDIRECTS = redirectsPartenairesVersMarche();
@@ -1106,12 +1106,28 @@ export function frPathToFrCa(frPath) {
 	return frPath.startsWith('/') ? `/fr-ca${frPath}` : `/fr-ca/${frPath}`;
 }
 
+function enPartnerSlug(enPath) {
+	const m = /^\/en\/partners\/([^/]+)\/$/.exec(enPath);
+	return m ? m[1] : null;
+}
+
+/** UK/CA ne reçoivent pas de miroir EN si la fiche partenaire n’est pas publiée sur ce marché (évite hreflang → 301). */
+function mayMirrorEnPartnerTo(locale, enPath) {
+	const slug = enPartnerSlug(enPath);
+	if (!slug) return true;
+	return slugsPourLocale(locale, PUBLIES).includes(slug);
+}
+
 /** Ajoute les chemins UK/CA/fr-CA dérivés quand ils existent en production. */
 export function expandLangPair(pair) {
 	if (!pair) return null;
 	const x = { ...pair };
-	if (x.en && !x.uk) x.uk = x.en.replace(/^\/en\//, '/uk/');
-	if (x.en && !x.ca) x.ca = x.en.replace(/^\/en\//, '/ca/');
+	if (x.en && !x.uk && mayMirrorEnPartnerTo('uk', x.en)) {
+		x.uk = x.en.replace(/^\/en\//, '/uk/');
+	}
+	if (x.en && !x.ca && mayMirrorEnPartnerTo('ca', x.en)) {
+		x.ca = x.en.replace(/^\/en\//, '/ca/');
+	}
 	if (!OMIT_US_HREFLANG && x.en && !x.us) x.us = x.en;
 	if (x.fr && !x.frCa) {
 		x.frCa = x.fr.startsWith('/partenaires/') ? x.fr : frPathToFrCa(x.fr);

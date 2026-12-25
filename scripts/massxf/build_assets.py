@@ -71,7 +71,7 @@ zoom_loader = open(os.path.join(HERE, "zoom", "zoom-loader.js"), encoding="utf-8
 for _f in ("rxm-zoom-v1.css", "rxm-zoom-v1.js"):
     shutil.copyfile(os.path.join(HERE, "zoom", _f), os.path.join(OUT, _f))
 
-PINNED_RXM_JS_SHA256 = "9a65e0c949e7767703438365b0c10eda1fd507277122e90dc16afcb4c5a34d56"  # rxm-v1.js = stfit + massxf.js + zoom/zoom-loader.js (RELightbox V2)
+PINNED_RXM_JS_SHA256 = "b2cbc9fdc63a5fd2e764c5e51a160b5e5fbfaead4564e697f279693c52359df6"  # rxm-v1.js = stfit + massxf.js + zoom/zoom-loader.js (RELightbox V2)
 pinned_js = os.path.join(OUT, "rxm-v1.js")
 js_len = 0
 if os.path.isfile(pinned_js):
