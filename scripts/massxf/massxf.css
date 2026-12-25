@@ -139,14 +139,47 @@
 /* tableaux empilés (mobile) : l'en-tête masqué visuellement ne doit pas élargir la page */
 @media (width<=720px){.rxm .tableau.empile thead tr{display:block;width:1px;height:1px;overflow:hidden;position:absolute;clip:rect(0 0 0 0)}}
 @media (width<=720px){.rxm .tableau.empile td,.rxm .tableau.empile .td-val,.rxm .tableau.empile td strong{white-space:normal!important;overflow-wrap:anywhere!important;min-width:0}}
-/* Bandeaux h2.st : pas de débordement horizontal (mobile 360–430 px) */
+/* Bandeaux h2.st : pas de chevauchement image (tous viewports, comme guide 5 ans) */
 .rx .st{box-sizing:border-box;min-width:0}
+.catalog-pilot #cat-answer .rx-ans .ans-t .st,
+.catalog-pilot #cat-answer .rx-ans .ans-t .st.y{white-space:normal!important;width:100%!important;max-width:100%!important;flex-wrap:wrap}
+.catalog-pilot #cat-answer .rx-ans .ans-t .st .st-band,
+.catalog-pilot #cat-answer .st-band{white-space:normal!important;overflow-wrap:anywhere;word-break:normal;hyphens:auto}
 .rx .rx-ans .ans-t .st{max-width:100%}
 @media (max-width:900px){
-.rx .rx-ans .ans-t .st,.rx .rx-ans .ans-t .st.y{white-space:normal!important;width:100%!important;max-width:100%!important;flex-wrap:wrap;font-size:clamp(1.35rem,5.2vw,1.85rem)!important}
-.rx .rx-ans .ans-t .st .st-band,#cat-answer .st-band{white-space:normal!important;overflow-wrap:anywhere;word-break:normal;hyphens:auto}
+.rx .rx-ans .ans-t .st,.rx .rx-ans .ans-t .st.y{font-size:clamp(1.35rem,5.2vw,1.85rem)!important}
 .rx .rx-ans .ans-t{padding-bottom:20px}
 }
+/* Gabarit RXM : pas de carte blanche englobante (réf. guide 5 ans) ; corps sur fond gris */
+.catalog-pilot.catalog-pilot .guide-tpl .gt-body__main .gt-prose:not(.gt-prose--rxm-host){max-width:none!important;width:100%!important;background:#fff!important;border:0!important;border-radius:22px!important;box-shadow:0 8px 24px rgba(16,28,50,.09),0 2px 6px rgba(16,28,50,.05)!important;padding:30px 34px!important;font-family:"Nunito",system-ui,sans-serif;color:#2b3a52;display:flow-root}
+.catalog-pilot.catalog-pilot .guide-tpl .gt-body__main .gt-prose.gt-prose--rxm-host,
+.catalog-pilot.catalog-pilot .guide-tpl .gt-wrap > .gt-prose.gt-prose--rxm-host{max-width:none!important;width:100%!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;display:block}
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose.gt-prose--rxm-host > :not(.gsc-intent-conclusion),
+.catalog-pilot .guide-tpl .gt-wrap > .gt-prose.gt-prose--rxm-host > :not(.gsc-intent-conclusion){max-width:none!important}
+/* Blocs 30 s / points / FAQ : pleine largeur conteneur (y compris MDX dans gt-prose) */
+.catalog-pilot .guide-tpl .gt-prose > #cat-answer,
+.catalog-pilot .guide-tpl .gt-prose > section#cat-answer,
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose > #cat-answer,
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose > section#cat-answer,
+.catalog-pilot .guide-tpl .gt-prose > #gt-points,
+.catalog-pilot .guide-tpl .gt-prose > section.gt-points,
+.catalog-pilot .guide-tpl .gt-body__main > #cat-answer,
+.catalog-pilot .guide-tpl .gt-body__main > #gt-points,
+.catalog-pilot .guide-tpl .gt-body__main > section.gt-faq,
+.catalog-pilot .guide-tpl .gt-body__main > .gt-faq,
+.catalog-pilot .guide-tpl .gt-wrap > .gt-prose #cat-answer,
+.catalog-pilot .guide-tpl .gt-wrap > .gt-prose section#cat-answer{width:100%;max-width:none!important}
+.catalog-pilot .guide-tpl .gt-prose > #cat-answer .rx,
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose > #cat-answer .rx,
+.catalog-pilot .guide-tpl .gt-body__main > #cat-answer .rx{width:100%;max-width:none}
+.catalog-pilot .guide-tpl .gt-prose.wide,
+.catalog-pilot .guide-tpl .gt-body__main .gt-prose.wide,
+.catalog-pilot .guide-tpl .gt-prose.gt-prose--rxm-host,
+.catalog-pilot .guide-tpl .article-content.wide{max-width:none!important;width:100%!important}
+/* Texte éditorial dans hosts RXM : colonne lisible sans carte englobante */
+.catalog-pilot .guide-tpl .gt-prose.gt-prose--rxm-host > :not(#cat-answer):not(section#cat-answer):not(#gt-points):not(section.gt-points):not(.gsc-intent-conclusion):not(.rx):not(.gt-readalso):not(.gt-compare):not([class*="gt-faq"]){max-width:760px}
+.catalog-pilot .guide-tpl .gt-prose.gt-prose--rxm-host > .gsc-intent-conclusion{max-width:none!important;width:100%}
+@media (max-width:700px){.catalog-pilot.catalog-pilot .guide-tpl .gt-body__main .gt-prose:not(.gt-prose--rxm-host){padding:20px 18px!important}}
 /* A10 : espacement image → CTA → section suivante */
 .catalog-pilot #cat-answer .rx{margin:0 0 .25rem}
 .catalog-pilot #cat-answer .rx-ans{border-radius:var(--r-lg);overflow:hidden}
