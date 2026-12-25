@@ -87,7 +87,7 @@ Si dudas para un niño de 10 años, nuestra guía de [robot programable para un 
 
 El precio cambia según las ofertas y los kits: consulta la tarifa actual en la ficha de Amazon antes de pedir.
 
-[Ver la CyberPi de Makeblock en Amazon.es](https://www.amazon.es/dp/B0BBZY9L59?tag=roboteducat07-21)
+[Ver la CyberPi de Makeblock en Amazon.es](/go/az-es-2bf324ef3f/)
 
 *Enlace de afiliado: el sitio recibe una pequeña comisión si compras a través de este enlace, sin coste adicional para ti. Asegúrate de que el anuncio sea la placa CyberPi y no el robot mBot2 completo.*
 
@@ -158,7 +158,7 @@ Ejecuta el programa en modo directo, o envíalo a la placa si quieres que siga f
 
 
 **Trampa frecuente:** comprar por precio rebajado sin comprobar la referencia exacta en la ficha Amazon.es del `/go/` del día — modelo, pilas incluidas y compatibilidad con el software que ya usáis.
-<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="brand"><b>Makeblock</b></div><div><h3 class="pname">CyberPi</h3></div><img src="/images/products/cyberpi.webp" alt="CyberPi Makeblock" width="300" height="300" loading="lazy" decoding="async" data-nozoom /><div class="feat"><p>Para el primer script: instala <a href="/es/instalar-mblock-5-windows-10/">mBlock 5</a>, conecta por USB y repite el ejemplo del botón A antes de pasar al <a href="/es/mbot-vs-mbot2/">mBot2</a>.</p></div></article></div></section>
+<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title"><h2 id="gsc-intent-conclusion-title">Nuestra conclusión</h2><div class="rx"><article class="cmp-c v"><div class="brand"><b>Makeblock</b></div><div><h3 class="pname">CyberPi</h3></div><img src="/images/products/cyberpi.webp" alt="CyberPi Makeblock" width="300" height="300" loading="lazy" decoding="async" data-nozoom /><div class="feat"><p>Para el primer script: instala <a href="/es/instalar-mblock-5-windows/">mBlock 5</a>, conecta por USB y repite el ejemplo del botón A antes de pasar al <a href="/es/mbot-vs-mbot2/">mBot2</a>.</p></div></article></div></section>
 <section class="gt-faq" aria-labelledby="gt-faq-title"><h2 id="gt-faq-title" class="gt-h2">Preguntas frecuentes</h2><div class="gt-faq__list"><details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Edad mínima?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Makeblock orienta la CyberPi a partir de unos 10 años con apoyo adulto al inicio.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Sin mBot?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Sí: la placa funciona sola en proyectos de mesa.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Python o bloques?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>mBlock permite ambos; este tutorial usa modo Python.</p></div></details></div></section>

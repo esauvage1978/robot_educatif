@@ -24,6 +24,7 @@ const SKIP_TOP = new Set([
 	'ca',
 	'us',
 	'fr-ca',
+	'partenaires',
 	'go',
 	'pagefind',
 	'downloads',
@@ -31,6 +32,8 @@ const SKIP_TOP = new Set([
 	'fonts',
 	'cron',
 	'apercu',
+	// Fiches : canonique /partenaires/ (301 .htaccess), pas de doublon fr-ca
+	'partenaires',
 ]);
 
 const MARKET = {
@@ -85,9 +88,9 @@ function frRelToPublicPath(rel) {
 }
 
 const SHARED_TOP =
-	'(?:images|_astro|fonts|rxm|capture|downloads|pagefind|cron|apercu)';
+	'(?:images|_astro|fonts|rxm|capture|downloads|pagefind|cron|apercu|programmes)';
 const ROOT_LINK_SKIP =
-	/^(?:en|de|it|es|nl|uk|ca|us|fr-ca|go|sitemap|favicon|rss|robots\.txt|site\.webmanifest|llms(?:-full)?\.txt)(?:\/|$|[?#])/i;
+	/^(?:en|de|it|es|nl|uk|ca|us|fr-ca|go|partenaires|recherche|site_vitrine|sitemap|favicon|rss|robots\.txt|site\.webmanifest|llms(?:-full)?\.txt)(?:\/|$|[?#])/i;
 
 /** Chemins relatifs (../) vers assets dist partagés → URL absolues à la racine. */
 function absolutizeSharedAssets(html) {

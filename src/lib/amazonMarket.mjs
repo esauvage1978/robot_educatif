@@ -1,3 +1,5 @@
+import { goPathForAsinMarket, goPathForStorefront } from './goAmazonHref.mjs';
+
 /** Marchés Amazon affiliés robot-educatif.info (tags depuis sources / addendum-marches). */
 
 export const MARKET_CONFIG = {
@@ -81,7 +83,7 @@ export function marketFromPathname(pathname) {
 	if (p.startsWith('/de/')) return 'de';
 	if (p.startsWith('/it/')) return 'it';
 	if (p.startsWith('/es/')) return 'es';
-	if (p.startsWith('/us/')) return 'us';
+	if (p.startsWith('/en/')) return 'us';
 	if (p.startsWith('/uk/')) return 'uk';
 	if (p.startsWith('/ca/')) return 'ca';
 	if (p.startsWith('/fr-ca/') || p === '/fr-ca') return 'ca';
@@ -139,6 +141,8 @@ export function priceMentionForLocale(releveAffichage, locale = 'fr') {
 }
 
 export function amazonDpUrl(asin, market) {
+	const go = goPathForAsinMarket(asin, market);
+	if (go) return go;
 	const cfg = MARKET_CONFIG[market] || MARKET_CONFIG.fr;
 	return `https://${cfg.host}/dp/${encodeURIComponent(asin)}?tag=${encodeURIComponent(cfg.tag)}`;
 }
@@ -146,6 +150,8 @@ export function amazonDpUrl(asin, market) {
 /** Lien affilié produit : recherche obligatoire sur US/CA (pas de /dp/ non vérifié). */
 /** Page vitrine affiliée (évite l’id /go/ partagé avec d’anciens liens produit sans ASIN). */
 export function amazonStorefrontUrl(market) {
+	const go = goPathForStorefront(market);
+	if (go) return go;
 	const cfg = MARKET_CONFIG[market] || MARKET_CONFIG.fr;
 	return `https://${cfg.host}/gp/browse.html?node=340861031&tag=${encodeURIComponent(cfg.tag)}`;
 }

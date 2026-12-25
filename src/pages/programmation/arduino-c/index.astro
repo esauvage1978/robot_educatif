@@ -7,8 +7,27 @@ import { articleSlugFromId } from '../../../lib/articleSlug';
 import { withBase } from '../../../lib/siteUrl';
 import { AMAZON_AFFILIATE_TAG } from '../../../consts';
 import PageColumns from '../../../components/PageColumns.astro';
+import StructuredDataFaq from '../../../components/StructuredDataFaq.astro';
 
 const bandeauArduinoUrl = withBase('/images/products/arduino-starter-kit.webp');
+
+const faqSchema = [
+	{
+		question: 'Le langage Arduino, est-ce du C ou du C++ ?',
+		answer:
+			'C’est du C/C++ compilé pour microcontrôleur : l’IDE génère un main() qui appelle setup() puis loop(). Vous utilisez les bibliothèques Arduino (Wire, Servo, etc.), pas une console POSIX.',
+	},
+	{
+		question: 'Par quelle leçon commencer le parcours Arduino C ?',
+		answer:
+			'Par la structure du sketch (setup/loop), puis les types et variables, avant conditions et timing avec millis() — comme indiqué dans la liste des leçons ci-dessous.',
+	},
+	{
+		question: 'Arduino C ou ESP32 / domotique ensuite ?',
+		answer:
+			'Arduino C pose les bases GPIO et timing ; pour des capteurs Wi‑Fi et Home Assistant, enchaînez avec les projets ESP32 documentés sur le hub domotique du site.',
+	},
+];
 
 const tag = AMAZON_AFFILIATE_TAG;
 const SERIE = 'Arduino C';
@@ -25,6 +44,7 @@ const posts = all
 			title="Arduino C — parcours débutant (robotique)"
 			description="Cours Arduino C robotique : variables, conditions, boucles, timing, modularité. . Leçons progressives pour passer de la structure d’un sketch aux automatismes"
 		/>
+		<StructuredDataFaq items={faqSchema} />
 	</head>
 	<body class="rxm catalog-pilot rxm-layout">
 		<Header />
@@ -44,9 +64,7 @@ const posts = all
 				loading="eager"
 			/>
 			<h1>Arduino C — parcours robotique (débutant)</h1>
-			<blockquote class="geo-direct" style="margin: 0 0 1.25rem; padding: 1rem 1.15rem; border-left: 4px solid #0d9488; background: #f0fdfa; line-height: 1.55;">
-				<strong>Réponse directe (octobre 2026)</strong> — Le « langage Arduino » est du <strong>C/C++</strong> simplifié pour microcontrôleurs : chaque programme (sketch) contient <code>setup()</code> (initialisation, une fois) et <code>loop()</code> (répété). La chaîne officielle compile avec <strong>avr-gcc</strong> via l’IDE Arduino ou l’CLI, puis téléverse le binaire sur la carte (USB). Ce n’est pas du C standard « bureau » : pas de <code>main()</code> écrit à la main, bibliothèques <code>Wire</code>, <code>Servo</code>, etc. Première leçon : <a href={withBase('/c-arduino-environnement-structure-sketch/')}>structure du sketch</a> ; types : <a href={withBase('/c-arduino-types-variables/')}>variables et types</a>.
-			</blockquote>
+			<p class="chapo"><strong>En bref</strong> — Le « langage Arduino » est du <strong>C/C++</strong> pour microcontrôleurs : chaque sketch a <code>setup()</code> (une fois) et <code>loop()</code> (en boucle). Compilation via l’IDE ou l’CLI Arduino, téléversement USB. Première leçon : <a href={withBase('/c-arduino-environnement-structure-sketch/')}>structure du sketch</a> ; ensuite <a href={withBase('/c-arduino-types-variables/')}>types et variables</a>. Prolongement domotique : <a href={withBase('/domotique/projets-esp32-domotique/')}>projets ESP32</a>.</p>
 			<p class="lead">
 				Leçons progressives pour passer de la structure d’un sketch aux automatismes utiles en robotique : types,
 				seuils, boucles, timing non-bloquant avec <code>millis()</code> et modularité. Chaque article propose du{' '}
@@ -136,8 +154,22 @@ void loop() {
 					))
 				}
 			</ol>
+			<h2>FAQ Arduino C</h2>
+			<details class="gt-fold gt-fold--faq">
+				<summary>Arduino ou C « sur PC » pour un collégien ?</summary>
+				<div class="gt-fold__answer"><p>Arduino reste plus concret (LED, moteur, capteur) que <code>printf</code> sur PC. Pour la robotique scolaire, commencez par ce parcours puis <a href={withBase('/programmation/')}>le hub programmation</a>.</p></div>
+			</details>
+			<details class="gt-fold gt-fold--faq">
+				<summary>Erreur <code>stk500_getsync()</code> au téléversement ?</summary>
+				<div class="gt-fold__answer"><p>Vérifiez le port COM, le câble données (pas charge seule), la carte sélectionnée dans l’IDE et le pilote USB (CH340/CH341).</p></div>
+			</details>
+			<details class="gt-fold gt-fold--faq">
+				<summary>Faut-il un kit officiel Arduino ?</summary>
+				<div class="gt-fold__answer"><p>Non : un clone Uno/Nano et un breadboard suffisent pour suivre les leçons ; voir le <a href={withBase('/meilleur-robot-educatif-arduino-kit-choisir/')}>guide kit Arduino</a> pour comparer les offres.</p></div>
+			</details>
+
 			<p class="back">
-				<a href={withBase('/programmation')}>← Toutes les rubriques programmation</a>
+				<a href={withBase('/programmation/')}>← Toutes les rubriques programmation</a>
 			</p>
 		</PageColumns>
 </main>

@@ -1,10 +1,14 @@
+import { pathsPartenairesRetires } from '../data/partenaires/partenairesRetiresRedirects.mjs';
+import { pathsPartenairesMarcheRedirects } from '../data/partenaires/partenairesMarcheRedirects.mjs';
+import { DEBUTER_GUIDE_SITEMAP_EXCLUDE } from './debuterGuideRedirectPaths.mjs';
+
 /**
  * Chemins en redirection 301 (.htaccess / astro redirects) — exclus du sitemap.
  */
 export const SITEMAP_REDIRECTED_PATHS = new Set([
-	'/activite-mbot-mesure-des-distances/',
-	'/meilleur-robot-programmable-enfants-2026/',
-	'/installer-mblock-windows-11-guide-facile/',
+	'/activite-mbot-mesurer-des-distances/',
+	'/meilleur-robot-programmable-enfant-2026/',
+	'/installer-mblock-5-sous-windows-10/',
 	'/projets-mbot-classe/',
 	'/robot-par-age/',
 	'/robots-budget/',
@@ -18,12 +22,11 @@ export const SITEMAP_REDIRECTED_PATHS = new Set([
 	'/domotique/codes-erreurs-domotique/',
 	'/domotique/pieces-detachees-sav-domotique/',
 	'/outils/quel-robot-educatif-choisir/',
-	'/domotique/100-projets-domotique-utiles-2026/',
 	'/domotique/maison-connectee-sans-cloud-100-pourcent-locale/',
 	'/domotique/automatiser-porte-garage-homey/',
 	'/domotique/suivre-consommation-electrique-prise-connectee/',
 	'/domotique/volet-roulant-sans-neutral/',
-	'/python-listes-et-boucles-for/',
+	'/python-boucles-for-while/',
 	'/meilleur-robot-educatif-6-ans/',
 	'/robot-enfant-6-ans/',
 	'/en/robot-for-8-year-old/',
@@ -31,8 +34,8 @@ export const SITEMAP_REDIRECTED_PATHS = new Set([
 	'/en/robot-for-12-year-old/',
 	'/en/best-screen-free-coding-toys/',
 	'/en/smart-home/esp32-smart-home-projects/',
-	'/uk/smart-home/esp32-smart-home-projects/',
-	'/ca/smart-home/esp32-smart-home-projects/',
+	'/en/smart-home/esp32-smart-home-projects/',
+	'/en/smart-home/esp32-smart-home-projects/',
 	'/partenaires/gotodirect/',
 	'/en/partners/gotodirect/',
 	'/uk/partners/gotodirect/',
@@ -41,4 +44,7 @@ export const SITEMAP_REDIRECTED_PATHS = new Set([
 	'/it/partner/gotodirect/',
 	'/es/socios/gotodirect/',
 	'/nl/partners/gotodirect/',
+	...pathsPartenairesRetires(),
+	...pathsPartenairesMarcheRedirects(),
+	...DEBUTER_GUIDE_SITEMAP_EXCLUDE,
 ]);

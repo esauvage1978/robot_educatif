@@ -5,7 +5,8 @@ import './partenaires.css';
 import PartnerLogo from './PartnerLogo.astro';
 import PartnerRxmTitle from './PartnerRxmTitle.astro';
 import RxmProductPick from '../RxmProductPick.astro';
-import { etiquettePartenaire } from '../../data/partenaires/partnerBlurbs.mjs';
+import GtReadAlsoCardGrid from '../GtReadAlsoCardGrid.astro';
+import { etiquettePartenaire, partenaireOffreNumerique } from '../../data/partenaires/partnerBlurbs.mjs';
 import {
 	PUBLIES,
 	PREFIX,
@@ -18,6 +19,8 @@ import {
 import { FICHE_COPY, FICHE_GO_LINKS } from '../../data/partenaires/ficheEditorial.mjs';
 import { enrichirFiche } from '../../data/partenaires/ficheDonnees.mjs';
 import { withBase } from '../../lib/siteUrl';
+import { mascotAlt } from '../../lib/rxmImageAlt.mjs';
+import Breadcrumb from '../Breadcrumb.astro';
 
 const t = textes(lang);
 const c = FICHE_COPY[lang] || FICHE_COPY.en;
@@ -32,6 +35,7 @@ const articles = articlesPour(p, lang);
 const voisins = PUBLIES.filter((x) => x.groupe === p.groupe && x.slug !== p.slug);
 const filAccueil = lang === 'fr' ? '/' : `/${lang}/`;
 const tag = etiquettePartenaire(p, lang);
+const offreNumerique = partenaireOffreNumerique(p);
 
 const fiche = enrichirFiche(p, lang, paysDe(lang, p.marche));
 const goHref = FICHE_GO_LINKS[p.slug] || fiche.boutiqueGoHref;
@@ -40,12 +44,18 @@ const shopLabel =
 	p.slug === 'outin-germany' ? c.goOutin : p.slug === 'wirkaufens-de' ? c.goWirkaufens : p.amazon ? t.prix : t.voir(p.nom);
 const siteOfficiel = p.officiel || '';
 const fallbackImg = withBase('/images/mascotte/b0t-idee.webp');
+const filAriane = (FICHE_COPY[lang] || FICHE_COPY.en).crumbAria;
+const breadcrumbItems = [
+  { label: t.accueil, href: filAccueil },
+  { label: t.titreIndex, href: index },
+  { label: p.nom },
+];
 ---
 
 <div class="pp pp-fiche rx">
-  <p class="pp-fil"><a href={filAccueil}>{t.accueil}</a> · <a href={index}>{t.titreIndex}</a></p>
+  <Breadcrumb items={breadcrumbItems} ariaLabel={filAriane} />
 
-  <header class:list={['pp-fiche-hero', 'rxm-card', (p.amazon || p.groupe === 'amazon') && 'pp-fiche-hero--amazon']}>
+  <header class:list={['pp-fiche-hero', 'rxm-card', 'pp-fiche-hero--relief', (p.amazon || p.groupe === 'amazon') && 'pp-fiche-hero--amazon']}>
     <div class="pp-fiche-hero__logo">
       <PartnerLogo slug={p.slug} nom={p.nom} groupe={p.groupe} hub />
     </div>
@@ -69,10 +79,10 @@ const fallbackImg = withBase('/images/mascotte/b0t-idee.webp');
     </div>
   </header>
 
-  <section id="pp-promos" class="pp-fiche-section">
-    <PartnerRxmTitle id="pp-promos-title" title={c.promosTitle} tone="v" icon="rxc-ti-tag" />
-    <div class="rxm-card pp-fiche-card">
-      {fiche.promos.length > 0 ? (
+  {fiche.promos.length > 0 && (
+    <section id="pp-promos" class="pp-fiche-section">
+      <PartnerRxmTitle id="pp-promos-title" title={c.promosTitle} tone="v" icon="rxc-ti-tag" />
+      <div class="rxm-card pp-fiche-card">
         <ul class="pp-promos">
           {fiche.promos.map((promo) => (
             <li class="pp-promo">
@@ -92,46 +102,48 @@ const fallbackImg = withBase('/images/mascotte/b0t-idee.webp');
             </li>
           ))}
         </ul>
-      ) : (
-        <p class="pp-muted">{c.promosVides}</p>
-      )}
-    </div>
-  </section>
+      </div>
+    </section>
+  )}
 
   <section id="pp-produits" class="pp-fiche-section">
     <PartnerRxmTitle id="pp-produits-title" title={c.produitsTitle} tone="y" icon="rxc-ti-robot" />
     {fiche.produits.length > 0 ? (
-      <div class="rx rxm-prods">
-        {fiche.produits.map((prod, i) => (
-          <RxmProductPick
-            brand={p.nom}
-            name={prod.titre}
-            image={prod.image || fallbackImg}
-            imageAlt={prod.titre}
-            imageHref={withBase(prod.go)}
-            amazonHref={withBase(prod.go)}
-            amazonLabel={c.voirProduit}
-            variant={i % 2 === 1}
-          />
-        ))}
+      <div class="rx rxm-prods pp-fiche-prods">
+        <div class:list={['cmp', 'rx-picks', `rxm-n${fiche.produits.length}`]}>
+          {fiche.produits.map((prod, i) => (
+            <RxmProductPick
+              brand={p.nom}
+              name={prod.titre}
+              image={prod.image || fallbackImg}
+              imageAlt={prod.image ? prod.titre : mascotAlt(lang, 'idee')}
+              imageHref={withBase(prod.go)}
+              amazonHref={withBase(prod.go)}
+              amazonLabel={c.voirProduit}
+              price={prod.prix || prod.price || ''}
+              when={prod.when || ''}
+              variant={i % 2 === 1}
+            />
+          ))}
+        </div>
       </div>
     ) : (
       <div class="rxm-card pp-fiche-card">
-        <p class="pp-muted">{shopHref ? c.produitsVidesAvecShop : c.produitsVides}</p>
+        <p class="pp-muted">
+          {offreNumerique
+            ? c.produitsVidesOffreNumerique
+            : shopHref
+              ? c.produitsVidesAvecShop
+              : c.produitsVides}
+        </p>
       </div>
     )}
   </section>
 
   {articles.length > 0 && (
-    <section id="pp-articles" class="pp-fiche-section">
+    <section id="pp-articles" class="pp-fiche-section pp-fiche-section--articles">
       <PartnerRxmTitle id="pp-articles-title" title={t.articles} tone="none" icon="rxc-ti-list" />
-      <div class="rxm-card pp-fiche-card">
-        <ul class="pp-liste">
-          {articles.map((a: { href: string; titre: string }) => (
-            <li><a href={a.href}>{a.titre}</a></li>
-          ))}
-        </ul>
-      </div>
+      <GtReadAlsoCardGrid items={articles} class="pp-fiche-articles-grid" />
     </section>
   )}
 

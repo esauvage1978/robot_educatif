@@ -223,7 +223,7 @@ mBlock reconoce el mBot (robot con ruedas de Makeblock), el mBot2 (versión avan
 
 El Makeblock mBot es el primer robot habitual para mBlock, más o menos de los 8 a los 12 años. Se programa por bloques, al estilo de Scratch, y en Arduino. Los bloques siguen siendo asequibles y el kit ya incluye varios sensores. En Amazon.es cuesta 89,99 €, consulta del 6 de noviembre de 2026.
 
-[mBot en Amazon.es](https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21) — consulta el precio y la ficha del día.
+[mBot en Amazon.es](/go/az-es-03f6bf6325/) — consulta el precio y la ficha del día.
 
 *Socio Amazon — puede generarse una comisión en compras elegibles, sin coste adicional para ti.*
 

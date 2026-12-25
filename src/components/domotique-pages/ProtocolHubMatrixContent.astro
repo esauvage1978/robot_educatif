@@ -14,6 +14,7 @@ import {
 	hubGoLinks,
 } from '../../data/smartHomeProtocolHub.mjs';
 import EditorialReadAlso from '../EditorialReadAlso.astro';
+import GtReadAlsoRxm from '../guide-rxm/GtReadAlsoRxm.astro';
 import { PROTOCOL_HUB_PATHS } from '../../data/smartHomeProtocolHub.mjs';
 import { withBase } from '../../lib/siteUrl';
 
@@ -147,19 +148,12 @@ function ecoCell(row, key) {
 	</div>
 </section>
 
-<section class="gt-readalso" aria-labelledby="phh-readalso-title">
-	<h2 id="phh-readalso-title" class="gt-h2">{meta.readAlsoTitle}</h2>
-	<ul class="gt-readalso__grid">
-		{also.map((link) => (
-			<li>
-				<a class="gt-readalso__card" href={withBase(link.href)}>
-					<span class="gt-readalso__title">{link.title}</span>
-				</a>
-			</li>
-		))}
-	</ul>
-	<EditorialReadAlso pathname={articlePath} />
-</section>
+<GtReadAlsoRxm
+	id="phh-readalso-title"
+	title={meta.readAlsoTitle}
+	cards={also.map((link) => ({ href: link.href, title: link.title }))}
+/>
+<EditorialReadAlso pathname={articlePath} />
 
 <style>
 	.phh-toc {

@@ -168,9 +168,9 @@ Una volta stabile la <strong>base di sistema</strong>, puoi passare a <strong>pr
 
 Questo tutorial riguarda il <strong>Pi 3</strong>: l’alimentazione avviene tramite <strong>micro-USB</strong> (non USB-C come sul Pi 4 e sul Pi 5) e per iniziare si consiglia un sistema a <strong>32 bit</strong>. I link qui sotto puntano a questo hardware. <strong>Verifica</strong> connettore, corrente e compatibilità su ogni scheda prodotto prima di acquistare, perché i prezzi cambiano. I link kit, microSD e libro sono ricerche per confrontare le offerte. Il link dell’alimentatore punta al riferimento ufficiale micro-USB 5 V / 2,5 A per il Pi 3; verifica comunque il connettore sulla scheda.
 
-- [Kit Raspberry Pi 3 Model B](https://www.amazon.it/dp/B01CD5VC92?tag=roboteducat0f-21)
-- [Scheda microSD 32 GB classe A1](https://www.amazon.it/dp/B073K14H8V?tag=roboteducat0f-21)
-- [Alimentatore 5 V / 2,5 A micro-USB per Pi 3](https://www.amazon.it/dp/B01CO1HZJ6?tag=roboteducat0f-21)
+- [Kit Raspberry Pi 3 Model B](/go/az-it-36c59970f9/)
+- [Scheda microSD 32 GB classe A1](/go/az-it-3a22963b33/)
+- [Alimentatore 5 V / 2,5 A micro-USB per Pi 3](/go/az-it-3512726461/)
 - Libro Raspberry Pi per principianti
 
 Per una scheda più recente (USB-C), consulta il [confronto Pi 3 vs 4 vs 5](/it/raspberry-pi-3-vs-4-vs-5/). Non confondere mai l’alimentatore di un Pi 5 con quello di un Pi 3.

@@ -1,9 +1,10 @@
 ---
 import { getCollection } from 'astro:content';
-import { withBase } from '../lib/siteUrl';
+import GtReadAlsoRxm from './guide-rxm/GtReadAlsoRxm.astro';
 import { READ_ALSO_HEADING, detectContentLang, MAILLAGE_EXCLUDE_PATHS, isPartnerHubPath } from '../lib/maillageLocales.mjs';
 import { isInvalidAnchorTitle, humanizeUrlPath, normalizeMaillageHref } from '../lib/maillagePageTitles.mjs';
 import { resolveRelatedThumbs } from '../lib/sidebarRelatedThumb';
+import { withBase } from '../lib/siteUrl';
 import planData from '../data/maillage-plan.json';
 
 type Link = { href: string; title: string };
@@ -53,109 +54,23 @@ const FALLBACK_THUMB = '/images/mascotte/b0t-idee.webp';
 const MIN_CARDS = 3;
 const MAX_CARDS = 5;
 
-function rootRelativeImage(src: string): string {
-	if (!src) return '';
-	if (/^https?:\/\//i.test(src)) return src;
-	if (src.startsWith('/')) return src;
-	const stripped = src.replace(/^(\.\.\/)+/, '');
-	return stripped.startsWith('/') ? stripped : `/${stripped}`;
-}
-
 function safeThumb(src: string): string {
 	if (!src || /blog-placeholder/i.test(src)) return withBase(FALLBACK_THUMB);
-	return withBase(rootRelativeImage(src));
+	if (/^https?:\/\//i.test(src)) return src;
+	if (src.startsWith('/')) return withBase(src);
+	const stripped = src.replace(/^(\.\.\/)+/, '');
+	return withBase(stripped.startsWith('/') ? stripped : `/${stripped}`);
 }
 
 if (merged.length < MIN_CARDS) {
 	return null;
 }
 
-let cards = resolveRelatedThumbs(merged.slice(0, MAX_CARDS), path, allPosts, domotiquePosts).map((link) => ({
-	...link,
-	imgSrc: safeThumb(link.imgSrc || ''),
+const cards = resolveRelatedThumbs(merged.slice(0, MAX_CARDS), path, allPosts, domotiquePosts).map((link) => ({
+	href: link.href,
+	title: link.title,
+	image: safeThumb(link.imgSrc || ''),
 }));
 ---
 
-<section class="editorial-read-also" data-pagefind-ignore="all" aria-labelledby="gt-readalso-title">
-	<h2 id="gt-readalso-title" class="gt-h2">{heading}</h2>
-	<ul class="gt-readalso__grid">
-		{cards.map((link) => (
-			<li>
-				<a class="gt-readalso__card" href={withBase(link.href)}>
-					<img
-						src={link.imgSrc || withBase(FALLBACK_THUMB)}
-						alt=""
-						width="1200"
-						height="630"
-						loading="lazy"
-						decoding="async"
-					/>
-					<h3 class="gt-readalso__title">{link.title}</h3>
-				</a>
-			</li>
-		))}
-	</ul>
-</section>
-
-<style>
-	.editorial-read-also {
-		margin-top: 2rem;
-	}
-
-	.editorial-read-also .gt-h2 {
-		margin: 0 0 1rem;
-		font-size: 1.35rem;
-		line-height: 1.3;
-	}
-
-	.editorial-read-also .gt-readalso__grid {
-		list-style: none;
-		padding: 0;
-		margin: 0;
-		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-		gap: 1.25rem;
-	}
-
-	.editorial-read-also .gt-readalso__grid > li {
-		list-style: none;
-		margin: 0;
-		padding: 0;
-	}
-
-	.editorial-read-also .gt-readalso__card {
-		display: flex;
-		flex-direction: column;
-		height: 100%;
-		text-decoration: none;
-		color: inherit;
-		background: #fff;
-		border: 1px solid var(--gt-border, #e3e6dc);
-		border-radius: 12px;
-		overflow: hidden;
-		box-shadow: 0 1px 2px rgba(31, 77, 58, 0.05);
-		transition: transform 0.15s ease, box-shadow 0.15s ease;
-	}
-
-	.editorial-read-also .gt-readalso__card:hover {
-		transform: translateY(-2px);
-		box-shadow: 0 6px 18px rgba(31, 77, 58, 0.12);
-	}
-
-	.editorial-read-also .gt-readalso__card img {
-		width: 100%;
-		height: auto;
-		aspect-ratio: 16 / 9;
-		object-fit: cover;
-		display: block;
-	}
-
-	.editorial-read-also h3.gt-readalso__title {
-		font-size: 0.98rem;
-		margin: 0;
-		font-weight: 700;
-		color: var(--gt-green, #1f4d3a);
-		padding: 0.85rem 1rem 1rem;
-		line-height: 1.35;
-	}
-</style>
+<GtReadAlsoRxm title={heading} cards={cards} />

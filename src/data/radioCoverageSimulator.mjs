@@ -4,12 +4,12 @@ import { SMART_HOME_TOOL_PATHS } from '../lib/smartHomeToolPaths.mjs';
 export const COVERAGE_PAGE_PATHS = {
 	fr: '/domotique/simulateur-couverture-zigbee/',
 	en: '/en/smart-home/zigbee-coverage-simulator/',
-	uk: '/uk/smart-home/zigbee-coverage-simulator/',
-	ca: '/ca/smart-home/zigbee-coverage-simulator/',
+	uk: '/en/smart-home/zigbee-coverage-simulator/',
+	ca: '/en/smart-home/zigbee-coverage-simulator/',
 	de: '/de/smart-home/zigbee-reichweiten-simulator/',
 	es: '/es/domotica/simulador-cobertura-zigbee/',
 	it: '/it/domotica/simulatore-copertura-zigbee/',
-	nl: '/nl/domotica/zigbee-bereik-simulator/',
+	nl: '/en/smart-home/zigbee-coverage-simulator/',
 };
 
 const hubFr = '/domotique/';

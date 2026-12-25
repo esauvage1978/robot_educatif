@@ -137,12 +137,12 @@ Para un panorama más amplio: [qué robot educativo en 2026](/es/mejor-robot-edu
 
 ## Enlaces Amazon (afiliados)
 
-- [mBot Makeblock](https://www.amazon.es/dp/B07XR98YYQ?tag=roboteducat07-21)
-- [mBot2 Makeblock](https://www.amazon.es/dp/B0919F9CKS?tag=roboteducat07-21)
-- [mBot Ranger Makeblock (búsqueda)](https://www.amazon.es/dp/B07KG4JHBH?tag=roboteducat07-21)
-- [LEGO SPIKE Prime stocks restantes](https://www.amazon.es/dp/B07QN7ZJF9?tag=roboteducat07-21)
-- [LEGO SPIKE Essential stocks restantes](https://www.amazon.es/dp/B09LMS9YXX?tag=roboteducat07-21)
-- [LEGO Mindstorms Robot Inventor 51515](https://www.amazon.es/dp/B08586NDKT?tag=roboteducat07-21)
+- [mBot Makeblock](/go/az-es-03f6bf6325/)
+- [mBot2 Makeblock](/go/az-es-05d92338de/)
+- [mBot Ranger Makeblock (búsqueda)](/go/az-es-0e861d03f6/)
+- [LEGO SPIKE Prime stocks restantes](/go/az-es-2d93e734c6/)
+- [LEGO SPIKE Essential stocks restantes](/go/az-es-3b4162632a/)
+- [LEGO Mindstorms Robot Inventor 51515](/go/az-es-b72d69c881/)
 
 *Socio Amazon — comisión posible en compras elegibles, sin sobrecoste.*
 

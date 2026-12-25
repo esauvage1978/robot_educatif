@@ -1,7 +1,8 @@
-import productsData from '../data/products.json';
+import productsData from '../data/products.json' with { type: 'json' };
 import { QUIZ_QUESTIONS, QUIZ_RESULTS } from '../data/robotAgeQuiz.mjs';
 import { QUIZ_QUESTIONS_EN, QUIZ_RESULTS_EN } from '../data/robotAgeQuiz.en.mjs';
-import { goLinksForQuizResult } from './robotAgeQuizCore.mjs';
+import { goLinksForQuizResult, quizMarketForLang } from './robotAgeQuizCore.mjs';
+import { resolveAmazonPriceForProduct } from './productAmazonPrice.mjs';
 import { withBase } from './siteUrl';
 
 function resolveImage(r) {
@@ -11,10 +12,12 @@ function resolveImage(r) {
 }
 
 function packResults(resultsMap, lang) {
+	const market = quizMarketForLang(lang);
 	return Object.fromEntries(
 		Object.entries(resultsMap).map(([key, r]) => {
 			const goLinks = goLinksForQuizResult(key, lang, 3).map((h) => withBase(h));
 			const image = resolveImage(r);
+			const priceInfo = r.productId ? resolveAmazonPriceForProduct(market, r.productId) : null;
 			return [
 				key,
 				{
@@ -23,6 +26,8 @@ function packResults(resultsMap, lang) {
 					image: image ? withBase(image) : null,
 					badge: r.badge || (r.productId ? productsData[r.productId]?.badge : null) || null,
 					goLinks,
+					priceLabel: priceInfo?.label || null,
+					priceDate: priceInfo?.date || null,
 				},
 			];
 		}),

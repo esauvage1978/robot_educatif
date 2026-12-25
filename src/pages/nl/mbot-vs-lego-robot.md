@@ -80,7 +80,7 @@ Met «LEGO-robot» bedoelen we vooral **[LEGO Education](/nl/lego-education-merk
 | **Bouwen** | Compacte robotkit | **LEGO Technic** — voortdurend herbouwen |
 | **Software** | **mBlock** (Scratch-achtig); Python op **mBot2** | **LEGO SPIKE**-app: Word Blocks, daarna Python |
 | **Community** | Veel mBot-tutorials | Sterk **FLL**-ecosysteem en lesmateriaal |
-| **Instaprichtprijs** | Vergelijk op [Amazon.nl](https://www.amazon.nl/) — zie ook [EN-vergelijking](/en/mbot-vs-lego-robot/) | Geen directe LEGO-verkoop meer sinds 30/06/2026; wederverkopers |
+| **Instaprichtprijs** | Vergelijk op [Amazon.nl](/go/az-nl-b3a60197ff/) — zie ook [EN-vergelijking](/en/mbot-vs-lego-robot/) | Geen directe LEGO-verkoop meer sinds 30/06/2026; wederverkopers |
 
 <h2 id="ages">2. Leeftijd en echte autonomie</h2>
 

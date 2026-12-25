@@ -10,6 +10,7 @@ import '../styles/global.css';
 import '../styles/dark-mobile-surfaces-fix.css';
 import '../styles/guide-template.css';
 import '../styles/article-refonte.css';
+import '../styles/rubrique-rxm-host.css';
 import BaseHead from '../components/BaseHead.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
@@ -17,8 +18,6 @@ import StructuredDataArticle from '../components/StructuredDataArticle.astro';
 import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
 import StructuredDataFaq from '../components/StructuredDataFaq.astro';
 import AffiliateDisclosure from '../components/AffiliateDisclosure.astro';
-import GuideIcon from '../components/guide-template/GuideIcon.astro';
-import GuideProductCard from '../components/guide-template/GuideProductCard.astro';
 import GuidePageRating from '../components/guide-template/GuidePageRating.astro';
 import PageRatingWidget from '../components/PageRatingWidget.astro';
 import ArticleQuestionForm from '../components/ArticleQuestionForm.astro';
@@ -27,6 +26,7 @@ import ShareBarVisuel from '../components/ShareBarVisuel.astro';
 import FollowBlock from '../components/FollowBlock.astro';
 import PinterestShare from '../components/PinterestShare.astro';
 import EditorialReadAlso from '../components/EditorialReadAlso.astro';
+import GtReadAlsoRxm from '../components/guide-rxm/GtReadAlsoRxm.astro';
 import GscIntentCta from '../components/GscIntentCta.astro';
 import ChooseRobotBox from '../components/ChooseRobotBox.astro';
 import { CHOOSE_ROBOT_SLUGS } from '../lib/chooseRobotLinks';
@@ -37,13 +37,16 @@ import PartenaireNoelEncarts from '../components/PartenaireNoelEncarts.astro';
 import { isFrCulturaBannerSlug } from '../lib/culturaBannerPaths.mjs';
 import { categoryToSlug } from '../lib/categories';
 import { withBase } from '../lib/siteUrl';
+import Breadcrumb from '../components/Breadcrumb.astro';
 import type { GuideTemplate } from '../data/guideTemplates/types';
 import { isArticleRefonte } from '../lib/articleRefonte.mjs';
-import QuickPicks from '../components/article/QuickPicks.astro';
-import WarningBand from '../components/article/WarningBand.astro';
-import ArticleMascotTip from '../components/article/ArticleMascotTip.astro';
-import HeroBands from '../components/article/HeroBands.astro';
 import DomotiqueSubNav from '../components/DomotiqueSubNav.astro';
+import GuideRxmAnswer from '../components/guide-rxm/GuideRxmAnswer.astro';
+import GuideRxmAtoc from '../components/guide-rxm/GuideRxmAtoc.astro';
+import GuideRxmPoints from '../components/guide-rxm/GuideRxmPoints.astro';
+import GuideRxmCatalogProduct from '../components/guide-rxm/GuideRxmCatalogProduct.astro';
+import GuideRxmFaq from '../components/guide-rxm/GuideRxmFaq.astro';
+import RxmSectionTitle from '../components/guide-rxm/RxmSectionTitle.astro';
 
 interface Props {
 	guide: GuideTemplate;
@@ -75,6 +78,8 @@ interface Props {
 	guideExtraClass?: string;
 	/** Rubrique catalogue : hero refonte + contenu MDX/prose uniquement (pas de blocs answer/points/faq guide). */
 	rubriqueProseOnly?: boolean;
+	/** Avec rubriqueProseOnly : injecte GuideRxmAnswer / Points / Faq depuis le gabarit guide (évite le HTML legacy dans le slot). */
+	rubriqueShellBlocks?: boolean;
 	/** Classe sur .gt-prose (ex. gt-prose--rxm-host pour massxf RXM). */
 	proseExtraClass?: string;
 }
@@ -99,16 +104,17 @@ const {
 	domotiqueSubnavCategory,
 	guideExtraClass,
 	rubriqueProseOnly = false,
+	rubriqueShellBlocks = false,
 	proseExtraClass,
 } = Astro.props;
 
 const UI = {
-	fr: { home: 'Accueil', crumbAria: "Fil d'Ariane", updated: 'Mis à jour le', minRead: 'min de lecture', cats: 'Catégories de l’article', related: 'Sur le même sujet', engage: 'Partager, noter et poser une question', toc: 'Sommaire', dateLocale: 'fr-FR' },
-	en: { home: 'Home', crumbAria: 'Breadcrumb', updated: 'Updated', minRead: 'min read', cats: 'Article categories', related: 'On the same topic', engage: 'Share, rate and ask a question', toc: 'Contents', dateLocale: 'en-GB' },
-	de: { home: 'Startseite', crumbAria: 'Brotkrümelnavigation', updated: 'Aktualisiert am', minRead: 'Min. Lesezeit', cats: 'Kategorien', related: 'Zum selben Thema', engage: 'Teilen, bewerten und eine Frage stellen', toc: 'Inhalt', dateLocale: 'de-DE' },
-	it: { home: 'Home', crumbAria: 'Percorso', updated: 'Aggiornato il', minRead: 'min di lettura', cats: 'Categorie', related: 'Sullo stesso argomento', engage: 'Condividi, valuta e fai una domanda', toc: 'Indice', dateLocale: 'it-IT' },
-	es: { home: 'Inicio', crumbAria: 'Ruta de navegación', updated: 'Actualizado el', minRead: 'min de lectura', cats: 'Categorías', related: 'Sobre el mismo tema', engage: 'Compartir, valorar y hacer una pregunta', toc: 'Índice', dateLocale: 'es-ES' },
-	nl: { home: 'Home', crumbAria: 'Kruimelpad', updated: 'Bijgewerkt op', minRead: 'min lezen', cats: 'Categorieën', related: 'Over hetzelfde onderwerp', engage: 'Delen, beoordelen en een vraag stellen', toc: 'Inhoud', dateLocale: 'nl-NL' },
+	fr: { home: 'Accueil', crumbAria: "Fil d'Ariane", updated: 'Mis à jour le', minRead: 'min de lecture', cats: 'Catégories de l’article', related: 'Sur le même sujet', engage: 'Partager, noter et poser une question', toc: 'Sommaire', tocTog: "Sommaire de l'article", dateLocale: 'fr-FR' },
+	en: { home: 'Home', crumbAria: 'Breadcrumb', updated: 'Updated', minRead: 'min read', cats: 'Article categories', related: 'On the same topic', engage: 'Share, rate and ask a question', toc: 'Contents', tocTog: 'Article contents', dateLocale: 'en-GB' },
+	de: { home: 'Startseite', crumbAria: 'Brotkrümelnavigation', updated: 'Aktualisiert am', minRead: 'Min. Lesezeit', cats: 'Kategorien', related: 'Zum selben Thema', engage: 'Teilen, bewerten und eine Frage stellen', toc: 'Inhalt', tocTog: 'Inhalt des Artikels', dateLocale: 'de-DE' },
+	it: { home: 'Home', crumbAria: 'Percorso', updated: 'Aggiornato il', minRead: 'min di lettura', cats: 'Categorie', related: 'Sullo stesso argomento', engage: 'Condividi, valuta e fai una domanda', toc: 'Indice', tocTog: "Indice dell'articolo", dateLocale: 'it-IT' },
+	es: { home: 'Inicio', crumbAria: 'Ruta de navegación', updated: 'Actualizado el', minRead: 'min de lectura', cats: 'Categorías', related: 'Sobre el mismo tema', engage: 'Compartir, valorar y hacer una pregunta', toc: 'Índice', tocTog: 'Índice del artículo', dateLocale: 'es-ES' },
+	nl: { home: 'Home', crumbAria: 'Kruimelpad', updated: 'Bijgewerkt op', minRead: 'min lezen', cats: 'Categorieën', related: 'Over hetzelfde onderwerp', engage: 'Delen, beoordelen en een vraag stellen', toc: 'Inhoud', tocTog: 'Inhoud van het artikel', dateLocale: 'nl-NL' },
 }[lang];
 const isFr = lang === 'fr';
 const showCulturaBanners = isFr && isFrCulturaBannerSlug(articleSlug);
@@ -147,6 +153,21 @@ const shownDate = updatedDate ?? pubDate;
 const dateLabel = shownDate.toLocaleDateString(UI.dateLocale, { day: 'numeric', month: 'long', year: 'numeric' });
 const ogImage = guide.illustration.src;
 const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
+/** Blocs guide (réponse, points, fiches) — désactivés sur les hubs rubrique prose-only. */
+const showGuideBlocks = !rubriqueProseOnly;
+const showRubriqueShell =
+	rubriqueShellBlocks && rubriqueProseOnly && Boolean(guide.answer?.title || guide.points.length > 0);
+const productTones = ['', 'v', 'y', '', 'v', 'y'] as const;
+const quickPickI18n: Record<string, string> = {
+	fr: 'Notre choix rapide',
+	en: 'Our quick picks',
+	de: 'Unsere schnelle Auswahl',
+	it: 'La nostra scelta rapida',
+	es: 'Nuestra elección rápida',
+	nl: 'Onze snelle keuze',
+};
+const compareIntroFr =
+	'Les prix bougent souvent avant Noël. Ce comparatif reprend les modèles du guide avec le dernier prix relevé sur Amazon.fr et les autres boutiques partenaires où les trouver.';
 ---
 
 <html lang={htmlLang ?? lang}>
@@ -187,301 +208,163 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 	</head>
 
 	<body
-		class:list={[
-			'rxm',
-			'catalog-pilot',
-			'rxm-gt',
-			'guide-tpl-body',
-			articleRefonte && 'article-refonte--on',
-		]}
+		class:list={['rxm', 'catalog-pilot', 'rxm-gt', 'guide-tpl-body', articleRefonte && 'article-refonte--on']}
 	>
 		<Header />
 		{domotiqueSubnavCategory && <DomotiqueSubNav currentCategory={domotiqueSubnavCategory} />}
 		<main
-			class:list={['guide-tpl', articleRefonte && 'guide-tpl--refonte', guideExtraClass]}
-			data-guide-template={articleRefonte ? 'refonte-v1' : 'v1'}
+			class:list={['guide-tpl', guideExtraClass]}
+			data-guide-template="rxm-v1"
 			data-pagefind-ignore={preview ? 'all' : undefined}
 		>
-			<div class="gt-wrap">
-				<nav class="gt-breadcrumb" aria-label={UI.crumbAria}>
-					<ol>
-						{guide.breadcrumb.map((c, i) => (
-							<li>
-								{c.href && i < guide.breadcrumb.length - 1 ? (
-									<a href={withBase(c.href)}>{c.label}</a>
-								) : (
-									<span aria-current="page">{c.label}</span>
-								)}
-							</li>
-						))}
-					</ol>
-				</nav>
+			<div class="gt-wrap rxm-wrap">
+				<Breadcrumb items={guide.breadcrumb} ariaLabel={UI.crumbAria} />
 
-				{articleRefonte ? (
-				<HeroBands class="gt-hero gt-hero--refonte" mascot="code">
-					<div class="gt-hero__deco" aria-hidden="true">
-						<span class="gt-hero__spark">✦</span>
-					</div>
-					<div class="gt-hero__text">
-						<h1 class="gt-title">{guide.h1}</h1>
-						{guide.lede && <p class="gt-lede-pill">{guide.lede}</p>}
-						<div class="gt-author">
-							<img
-								class="gt-author__photo"
-								src={withBase('/images/authors/emmanuel-sauvage.webp')}
-								alt=""
-								width="56"
-								height="56"
-							/>
-							<div>
-								<p class="gt-author__name">
-									<a href={withBase('/about/')}>Emmanuel Sauvage</a>
-								</p>
-								<p class="gt-author__role">{guide.authorRole}</p>
-								<p class="gt-author__meta">
-									{UI.updated} <time datetime={shownDate.toISOString()}>{dateLabel}</time>
-									{minutes ? <span> · {minutes} {UI.minRead}</span> : null}
-								</p>
-							</div>
+				<>
+				<div class="ph-head" role="banner">
+					<div class="ttl">
+						<h1>{guide.h1}</h1>
+						{guide.lede && <span class="sub">{guide.lede}</span>}
+						<div class="by">
+							<a href={withBase(lang === 'fr' ? '/about/' : '/en/about/')}>Emmanuel Sauvage</a>
+							<span class="rxm-role">, {guide.authorRole}</span>
+							{' · '}
+							{UI.updated}{' '}
+							<time datetime={shownDate.toISOString()}>{dateLabel}</time>
+							{minutes ? <span> · {minutes} {UI.minRead}</span> : null}
 						</div>
-						{(categories.length > 0 || pinterestMediaUrl || showArticleEngagement) && (
-							<div class="gt-meta">
-								{categories.length > 0 && (
-									<ul class="gt-cats" aria-label={UI.cats}>
-										{categories.map((cat) => (
-											<li><a href={withBase(`/categorie/${categoryToSlug(cat)}/`)}>{cat}</a></li>
-										))}
-									</ul>
-								)}
-								{showArticleEngagement && <ArticleEngagement articleSlug={articleSlug} variant="hero" />}
-								{pinterestMediaUrl && (
-									<PinterestShare
-										url={pageUrl}
-										description={`${title} - ${shareDescription ?? description}`}
-										media={pinterestMediaUrl}
-										variant="button"
-										class="pinterest-hero-button"
-									/>
-								)}
-							</div>
-						)}
 					</div>
-				</HeroBands>
-				) : (
-				<header class="gt-hero">
-					<div class="gt-hero__text">
-						<h1 class="gt-title">{guide.h1}</h1>
-						<p class="gt-lede">{guide.lede}</p>
-						<div class="gt-author">
-							<img
-								class="gt-author__photo"
-								src={withBase('/images/authors/emmanuel-sauvage.webp')}
-								alt=""
-								width="56"
-								height="56"
-							/>
-							<div>
-								<p class="gt-author__name">
-									<a href={withBase('/about/')}>Emmanuel Sauvage</a>
-								</p>
-								<p class="gt-author__role">{guide.authorRole}</p>
-								<p class="gt-author__meta">
-									{UI.updated} <time datetime={shownDate.toISOString()}>{dateLabel}</time>
-									{minutes ? <span> · {minutes} {UI.minRead}</span> : null}
-								</p>
-							</div>
+				</div>
+				{(categories.length > 0 || pinterestMediaUrl || showArticleEngagement) && (
+					<div class="rxm-meta">
+						<div class="gt-meta">
+							{categories.length > 0 && (
+								<ul class="gt-cats" aria-label={UI.cats}>
+									{categories.map((cat) => (
+										<li><a href={withBase(`/categorie/${categoryToSlug(cat)}/`)}>{cat}</a></li>
+									))}
+								</ul>
+							)}
+							{showArticleEngagement && <ArticleEngagement articleSlug={articleSlug} variant="hero" />}
+							{pinterestMediaUrl && (
+								<PinterestShare
+									url={pageUrl}
+									description={`${title} - ${shareDescription ?? description}`}
+									media={pinterestMediaUrl}
+									variant="button"
+									class="pinterest-hero-button"
+								/>
+							)}
 						</div>
-						{(categories.length > 0 || pinterestMediaUrl || showArticleEngagement) && (
-							<div class="gt-meta">
-								{categories.length > 0 && (
-									<ul class="gt-cats" aria-label={UI.cats}>
-										{categories.map((cat) => (
-											<li><a href={withBase(`/categorie/${categoryToSlug(cat)}/`)}>{cat}</a></li>
-										))}
-									</ul>
-								)}
-								{showArticleEngagement && <ArticleEngagement articleSlug={articleSlug} variant="hero" />}
-								{pinterestMediaUrl && (
-									<PinterestShare
-										url={pageUrl}
-										description={`${title} - ${shareDescription ?? description}`}
-										media={pinterestMediaUrl}
-										variant="button"
-										class="pinterest-hero-button"
-									/>
-								)}
-							</div>
-						)}
 					</div>
-					<figure class="gt-hero__media">
-						<img
-							src={withBase(guide.illustration.src)}
-							srcset={`${withBase(guide.illustration.srcSmall)} 720w, ${withBase(guide.illustration.src)} 1200w`}
-							sizes="(max-width: 900px) 100vw, 560px"
-							width={guide.illustration.width}
-							height={guide.illustration.height}
-							alt={guide.illustration.alt}
-							fetchpriority="high"
-							decoding="async"
-						/>
-					</figure>
-				</header>
 				)}
-
 				<div class="gt-body">
-					<div class="gt-body__main">
-				{!rubriqueProseOnly && (
-				<section class:list={['gt-answer', articleRefonte && 'gt-answer--refonte']} aria-labelledby="gt-answer-title">
-					<div class="gt-answer__copy">
-					{articleRefonte ? (
-						<div class="gt-answer__head">
-							<div class="gt-answer__icon"><GuideIcon name="clock" size={26} /></div>
-							<h2 id="gt-answer-title" class="gt-answer__title">{guide.answer.title}</h2>
-						</div>
-					) : (
-						<div class="gt-answer__icon"><GuideIcon name="bolt" size={26} /></div>
-					)}
-					<div class="gt-answer__body">
-						{!articleRefonte && <h2 id="gt-answer-title" class="gt-answer__title">{guide.answer.title}</h2>}
-						<p set:html={guide.answer.html} />
-					</div>
-					</div>
-					{articleRefonte && (
-						<figure class="gt-answer__media">
-							<img
-								src={withBase(guide.illustration.src)}
-								srcset={`${withBase(guide.illustration.srcSmall)} 720w, ${withBase(guide.illustration.src)} 1200w`}
-								sizes="(max-width: 900px) 92vw, 360px"
-								width={guide.illustration.width}
-								height={guide.illustration.height}
-								alt={guide.illustration.alt}
-								loading="lazy"
-								decoding="async"
-							/>
-						</figure>
-					)}
-					<div class="gt-answer__ctas">
-						{guide.answer.ctaProductHref && (
-							<a
-								class="gp-btn gp-btn--primary gt-answer__cta"
-								href={withBase(guide.answer.ctaProductHref)}
-								rel="sponsored nofollow noopener"
-							>
-								{guide.answer.ctaProductLabel} <GuideIcon name="arrow" size={18} />
-							</a>
-						)}
-						<a class="gp-btn gp-btn--primary gt-answer__cta" href={guide.answer.ctaHref.startsWith('#') ? guide.answer.ctaHref : withBase(guide.answer.ctaHref)}>
-							{guide.answer.ctaLabel} <GuideIcon name="arrow" size={18} />
-						</a>
-					</div>
-				</section>
+					<div class="atoc-box">
+						<div class="atoc-demo">
+							<GuideRxmAtoc title={UI.toc} toggleLabel={UI.tocTog} />
+							<div class="atoc-content">
+								<div class="gt-body__main wide">
+				{showGuideBlocks && (
+				<>
+				<GuideRxmAnswer
+					title={guide.answer.title}
+					html={guide.answer.html}
+					illustration={guide.illustration}
+					ctaLabel={guide.answer.ctaLabel}
+					ctaHref={guide.answer.ctaHref}
+					ctaProductHref={guide.answer.ctaProductHref}
+					ctaProductLabel={guide.answer.ctaProductLabel}
+				/>
+				<GuideRxmPoints pointsTitle={guide.pointsTitle} pointsIntro={guide.pointsIntro} points={guide.points} />
+				</>
 				)}
-
-				{articleRefonte && guide.pointsIntro && !rubriqueProseOnly && (
-					<ArticleMascotTip variant="idee" lang={lang}>
-						<p>{guide.pointsIntro}</p>
-					</ArticleMascotTip>
-				)}
-
-				{!rubriqueProseOnly && (
-				<section class="gt-points" aria-labelledby="gt-points-title">
-					<h2 id="gt-points-title" class="gt-h2">{guide.pointsTitle}</h2>
-					{guide.pointsIntro && !articleRefonte && <p class="gt-section-intro">{guide.pointsIntro}</p>}
-					<div class="gt-points__grid">
-						{guide.points.map((p) => (
-							<div class="gt-point">
-								<span class="gt-point__icon"><GuideIcon name={p.icon} size={26} /></span>
-								<h3 class="gt-point__title">{p.title}</h3>
-								<p class="gt-point__text">{p.text}</p>
+				{showGuideBlocks && guide.products.length > 0 && (
+					<section class="gt-products rxm-products" id="modeles" aria-labelledby="gt-products-title">
+						<RxmSectionTitle id="gt-products-title" title={guide.productsTitle} icon="ti-robot" variant="v" />
+						{guide.productsIntro && <p class="gt-section-intro">{guide.productsIntro}</p>}
+						{guide.products.some((p) => p.asin) && <AffiliateDisclosure variant="compact" locale={lang} />}
+						<div class="rx rx-cq">
+							<div class="cmp rx-cmp5">
+								{guide.products.map((product, k) => (
+									<GuideRxmCatalogProduct
+										product={product}
+										market={market}
+										lang={lang}
+										tone={productTones[k % productTones.length]}
+									/>
+								))}
 							</div>
-						))}
-					</div>
-					<div class="gt-points__list">
-						{guide.points.map((p) => (
-							<details class="gt-fold">
-								<summary>
-									<span class="gt-point__icon"><GuideIcon name={p.icon} size={22} /></span>
-									<span class="gt-fold__label">{p.title}</span>
-									<span class="gt-fold__chev"><GuideIcon name="chevron" size={20} /></span>
-								</summary>
-								<p>{p.text}</p>
-							</details>
-						))}
-					</div>
-				</section>
-				)}
-
-				{guide.products.length > 0 && (
-				<section class="gt-products" id="modeles" aria-labelledby="gt-products-title">
-					<h2 id="gt-products-title" class="gt-h2">{guide.productsTitle}</h2>
-					{guide.productsIntro && <p class="gt-section-intro">{guide.productsIntro}</p>}
-					{guide.products.some((p) => p.asin) && <AffiliateDisclosure variant="compact" locale={lang} />}
-					<div class="gt-products__list">
-						{guide.products.map((product) => <GuideProductCard product={product} market={market} lang={lang} />)}
-					</div>
-				</section>
-				)}
-
-				{articleRefonte && guide.quickPicks?.length ? (
-					<QuickPicks lang={lang} picks={guide.quickPicks} showMascot />
-				) : null}
-
-				{gscIntent && (
-					<section class="gt-compare" aria-labelledby="gt-compare-title">
-						<h2 id="gt-compare-title" class="gt-h2">Comparer les prix du jour et les boutiques</h2>
-						<p class="gt-section-intro">
-							Les prix bougent souvent avant Noël. Ce comparatif reprend les modèles du guide avec le dernier prix relevé sur Amazon.fr et les autres boutiques partenaires où les trouver.
-						</p>
-						<div class="gt-compare__inner prose">
-							{!gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
-							{!gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
 						</div>
 					</section>
 				)}
-
-				<div class:list={['gt-prose prose', proseExtraClass, `prose--slug-${articleSlug}`]}>
+				{showGuideBlocks && articleRefonte && guide.quickPicks?.length ? (
+					<GuideRxmPoints
+						pointsTitle={guide.pointsTitle}
+						points={guide.points}
+						quickSectionTitle={quickPickI18n[lang] || quickPickI18n.fr}
+						quickPicks={guide.quickPicks}
+						quickOnly
+					/>
+				) : null}
+				{showGuideBlocks && gscIntent && (
+					<section class="gt-compare rxm-compare" aria-labelledby="gt-compare-title">
+						<RxmSectionTitle id="gt-compare-title" title={isFr ? 'Comparer les prix du jour et les boutiques' : 'Compare today’s prices and shops'} icon="ti-cart" variant="y" />
+						<p class="gt-section-intro">{isFr ? compareIntroFr : 'This comparison lists guide models with the latest Amazon price and partner shops.'}</p>
+						<div class="gt-compare__inner">
+							{!gscIntent.skipInjectPick && (
+								<GscIntentCta config={gscIntent} phase="pick" rxm withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />
+							)}
+							{!gscIntent.skipInjectTable && (
+								<GscIntentCta config={gscIntent} phase="table" rxm withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />
+							)}
+						</div>
+					</section>
+				)}
+				<div class:list={['gt-prose prose rx-prose', proseExtraClass, `prose--slug-${articleSlug}`]}>
 					{showCulturaBanners && <CulturaBannerArticle />}
 					<PartenaireNoelEncarts />
+					{showRubriqueShell && guide.answer?.title && (
+						<GuideRxmAnswer
+							title={guide.answer.title}
+							html={guide.answer.html}
+							illustration={guide.illustration}
+							ctaLabel={guide.answer.ctaLabel}
+							ctaHref={guide.answer.ctaHref}
+							ctaProductHref={guide.answer.ctaProductHref}
+							ctaProductLabel={guide.answer.ctaProductLabel}
+						/>
+					)}
+					{showRubriqueShell && guide.points.length > 0 && (
+						<GuideRxmPoints
+							pointsTitle={guide.pointsTitle}
+							pointsIntro={guide.pointsIntro}
+							points={guide.points}
+						/>
+					)}
 					<slot />
-					{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />}
+					{showRubriqueShell && guide.faq.length > 0 && <GuideRxmFaq title={guide.faqTitle} items={guide.faq} />}
+					{gscIntent && (
+						<GscIntentCta config={gscIntent} phase="conclusion" rxm noelHref={noelHref} withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />
+					)}
 					{chooseRobotAges && <ChooseRobotBox ages={chooseRobotAges} />}
 				</div>
-
-				{articleRefonte && guide.warningBandHtml && <WarningBand html={guide.warningBandHtml} />}
-
-				{!rubriqueProseOnly && guide.faq.length > 0 && (
-				<section class="gt-faq" aria-labelledby="gt-faq-title">
-					<h2 id="gt-faq-title" class="gt-h2">{guide.faqTitle}</h2>
-					<div class="gt-faq__list">
-						{guide.faq.map((f) => (
-							<details class="gt-fold gt-fold--faq">
-								<summary>
-									<span class="gt-fold__label">{f.question}</span>
-									<span class="gt-fold__chev"><GuideIcon name="chevron" size={20} /></span>
-								</summary>
-								<div class="gt-fold__answer"><p set:html={f.answerHtml} /></div>
-							</details>
-						))}
+				{showGuideBlocks && guide.warningBandHtml && (
+					<div class="gt-prose prose rx-prose rxm-card">
+						<p set:html={guide.warningBandHtml} />
 					</div>
-				</section>
 				)}
-
-				<section class="gt-readalso" aria-labelledby="gt-readalso-title">
-					<h2 id="gt-readalso-title" class="gt-h2">{guide.readAlsoTitle}</h2>
-					<ul class="gt-readalso__grid">
-						{guide.readAlso.map((r) => (
-							<li>
-								<a class="gt-readalso__card" href={withBase(r.href)}>
-									{r.image && (
-										<img src={withBase(r.image)} alt="" width="1200" height="630" loading="lazy" decoding="async" />
-									)}
-									<span class="gt-readalso__title">{r.title}</span>
-									<span class="gt-readalso__text">{r.text}</span>
-								</a>
-							</li>
-						))}
-					</ul>
-					<EditorialReadAlso pathname={articlePath} />
+				{showGuideBlocks && guide.faq.length > 0 && <GuideRxmFaq title={guide.faqTitle} items={guide.faq} />}
+				<GtReadAlsoRxm
+					title={guide.readAlsoTitle}
+					cards={guide.readAlso.map((r) => ({
+						href: r.href,
+						title: r.title,
+						image: r.image,
+						text: r.text,
+					}))}
+				/>
+				<EditorialReadAlso pathname={articlePath} />
+				<section class="gt-readalso gt-readalso--tail" aria-label={UI.related}>
 					{relatedLinks.length > 0 && (
 						<div class="gt-related">
 							<h3 class="gt-related__title">{UI.related}</h3>
@@ -493,7 +376,6 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 						</div>
 					)}
 				</section>
-
 				<section class="gt-engage" aria-label={UI.engage}>
 					<div class="gt-engage__row">
 						<ShareBarVisuel
@@ -507,8 +389,12 @@ const lastCrumb = guide.breadcrumb[guide.breadcrumb.length - 1];
 					{isFr ? <GuidePageRating /> : <PageRatingWidget lang={lang} />}
 					<ArticleQuestionForm lang={lang} pageTitle={title} />
 				</section>
+								</div>
+							</div>
+						</div>
 					</div>
 				</div>
+				</>
 			</div>
 		</main>
 		<Footer suppressPagePathTracking={preview} />

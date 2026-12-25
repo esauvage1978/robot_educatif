@@ -8,6 +8,7 @@ import { ALL_STEM_HUB_PATHS } from '../data/stemAgeHubs/paths.mjs';
 export const ARTICLE_REFONTE_FR_SLUGS = new Set([
 	'test-homey-pro-deballage-installation',
 	'quel-robot-acheter-enfant-5-ans-guide-achat',
+	'home-assistant-raspberry-pi-5-installation',
 ]);
 
 /** Chemins dist/HTML témoins (toutes langues connues). */

@@ -38,6 +38,7 @@ const guideTemplate = domotiqueGuideFor(articleSlug, 'fr');
 		updatedDate={entry.data.updatedDate}
 		articleSlug={articleSlug}
 		articlePath={`/domotique/${articleSlug}/`}
+		domotiqueSubnavCategory={entry.data.category}
 		minutes={Number.isFinite(minutesRead) ? minutesRead : undefined}
 	>
 		<Content />

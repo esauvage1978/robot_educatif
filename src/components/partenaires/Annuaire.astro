@@ -2,12 +2,20 @@
 interface Props { lang: string }
 const { lang } = Astro.props;
 import './partenaires.css';
+import Breadcrumb from '../Breadcrumb.astro';
 import PartnerHubFaq from './PartnerHubFaq.astro';
 import PartnerLogo from './PartnerLogo.astro';
 import { etiquettePartenaire } from '../../data/partenaires/partnerBlurbs.mjs';
 import { PUBLIES, PREFIX, textes, defautMarche, paysDe, partenairePourLocale } from '../../data/partenaires/registre.mjs';
+import { FICHE_COPY } from '../../data/partenaires/ficheEditorial.mjs';
 const t = textes(lang);
 const langue = (lang in PREFIX ? lang : 'fr') as keyof typeof PREFIX;
+const accueil = lang === 'fr' ? '/' : `/${lang}/`;
+const filAriane = (FICHE_COPY[lang] || FICHE_COPY.en).crumbAria;
+const breadcrumbItems = [
+	{ label: t.accueil, href: accueil },
+	{ label: t.titreIndex },
+];
 const base = PREFIX[langue];
 const liste = [...PUBLIES]
   .filter((p) => partenairePourLocale(p, lang))
@@ -17,19 +25,18 @@ const presents = ordre.filter((m) => liste.some((p) => p.marche === m));
 const familles = [...new Set(liste.map((p) => p.famille))];
 const defaut = defautMarche(lang);
 const visible = (m: string) => !defaut || m === defaut;
-const accueil = lang === 'fr' ? '/' : `/${lang}/`;
 const showMarcheFilter = presents.length > 1;
 const compte = liste.filter((p) => visible(p.marche)).length;
 ---
 <div class="pp">
-  <p class="pp-fil"><a href={accueil}>{t.accueil}</a></p>
+  <Breadcrumb items={breadcrumbItems} ariaLabel={filAriane} />
   <header class="pp-hero">
     <h1>{t.titreIndex}</h1>
     <p class="pp-hero__lead">{t.heroSubtitle || t.intro}</p>
   </header>
   {lang === 'es' && (
     <p class="pp-intro" style="margin-top:0.75rem;">
-      Contenido del sitio que puede cruzarse con revendedores internacionales (p. ej. <a href="/es/socios/cambuy-de/">cambuy DE</a>) :{' '}
+      Contenido del sitio que puede cruzarse con revendedores internacionales (p. ej. <a href="/de/partner/cambuy-de/">cambuy DE</a>) :{' '}
       <a href="/es/domotica/como-empezar/">cómo empezar en domótica</a>,{' '}
       <a href="/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/">matriz de compatibilidad</a> y{' '}
       <a href="/es/domotica/domotica-alquiler-sin-obras/">domótica en alquiler sin obras</a>.

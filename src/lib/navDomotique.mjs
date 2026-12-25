@@ -16,9 +16,9 @@ const RUBRIQUE = {
 	debuter: {
 		fr: '/domotique/rubrique/debuter/',
 		en: '/en/smart-home/getting-started-guides/',
-		de: '/de/smart-home/smart-home-einstieg-kompletter-leitfaden/',
-		it: '/it/domotica/iniziare-domotica-guida-completa/',
-		es: '/es/domotica/empezar-domotica-guia-completa/',
+		de: '/de/smart-home/einstieg/',
+		it: '/it/domotica/come-iniziare/',
+		es: '/es/domotica/como-empezar/',
 		nl: '/en/smart-home/getting-started-guides/',
 	},
 	'home-assistant': {
@@ -135,7 +135,7 @@ function langOf(pathname) {
 		p === '/ca' ||
 		p.startsWith('/ca/') ||
 		p === '/us' ||
-		p.startsWith('/us/')
+		p.startsWith('/en/')
 	) {
 		return 'en';
 	}

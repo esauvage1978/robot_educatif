@@ -22,7 +22,7 @@ const today = new Date();
 const _p = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
 const isUk = _p === '/uk' || _p.startsWith('/uk/');
 const isCa = _p === '/ca' || _p.startsWith('/ca/');
-const isUs = _p === '/us' || _p.startsWith('/us/');
+const isUs = _p === '/us' || _p.startsWith('/en/');
 const isEn = (_p === '/en' || _p.startsWith('/en/')) && !isUk && !isCa && !isUs;
 const isAnglo = isEn || isUk || isCa || isUs;
 const isDe = _p === '/de' || _p.startsWith('/de/');

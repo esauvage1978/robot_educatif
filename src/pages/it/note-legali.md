@@ -1,18 +1,10 @@
 ---
-layout: ../../layouts/ItPost.astro
+layout: ../../layouts/UtilityPageLayout.astro
 title: "Note legali"
 description: "Note legali di Robot Éducatif: editore Sauvtek SARL, hosting, affiliazione, articoli sponsorizzati e responsabilità. Traduzione italiana delle mentions légales."
-heroImage: "/images/mascotte/b0t-idee.webp"
-updated: "19 dicembre 2026"
+lang: it
+updated: "Ultimo aggiornamento: 19 dicembre 2026"
 ---
-
-<section class="gt-answer">
-<div class="gt-answer__body">
-<h2 id="cat-answer">La risposta in 30 secondi</h2>
-<p>Queste note legali italiane riassumono editore <strong>Sauvtek SARL</strong>, hosting, affiliazione Amazon EU — senza annunci prodotto su questa pagina.</p>
-</div>
-<figure class="gt-answer__media"><img src="/images/mascotte/b0t-idee.webp" alt="" width="1200" height="675" loading="lazy" decoding="async" /></figure>
-</section>
 
 Traduzione italiana delle [mentions légales francesi](/mentions-legales/) (versione originale del 4 dicembre 2026). In caso di differenze prevale la versione francese.
 

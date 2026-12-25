@@ -1,0 +1,35 @@
+/**
+ * Hubs rubrique domotique / smart home dans .gt-prose--rxm-host (GuideArticleLayout).
+ * Aligne rh-wrap sur le conteneur gt-wrap ; titres de section homogènes avec les guides RXM.
+ */
+.catalog-pilot .guide-tpl .gt-prose--rxm-host .rh-wrap,
+.catalog-pilot .guide-tpl .gt-prose--rxm-host .rh-section > .rh-wrap {
+	width: 100%;
+	max-width: none;
+	margin-inline: 0;
+	padding-inline: 0;
+	box-sizing: border-box;
+}
+
+.catalog-pilot .guide-tpl .gt-prose--rxm-host .rh-section {
+	padding-top: clamp(1.25rem, 2.5vw, 2rem);
+}
+
+.catalog-pilot .guide-tpl .gt-prose--rxm-host .rh-section > .rh-wrap > h2,
+.catalog-pilot .guide-tpl .gt-prose--rxm-host .rh-section h2.rh-h2 {
+	font-family: var(--font-heading, 'Baloo 2', system-ui, sans-serif);
+	font-size: clamp(1.25rem, 2.2vw, 1.5rem);
+	line-height: 1.2;
+	margin: 0 0 0.65rem;
+	color: var(--re-ink, #1a284f);
+}
+
+.catalog-pilot .guide-tpl .gt-prose--rxm-host .gsc-intent-conclusion > h2 {
+	font-family: var(--font-heading, 'Baloo 2', system-ui, sans-serif);
+}
+
+.catalog-pilot .guide-tpl .gt-prose--rxm-host nav.breadcrumb,
+.catalog-pilot .guide-tpl .gt-prose--rxm-host .page-toc,
+.catalog-pilot .guide-tpl .gt-prose--rxm-host .article-toc {
+	display: none !important;
+}

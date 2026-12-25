@@ -1,6 +1,12 @@
 ---
+/**
+ * Articles domotique sans entrée dans src/data/guideTemplates/domotique.ts.
+ * Pour le visuel RXM catalogue (modèle « guide 5 ans »), enregistrer le gabarit TS
+ * et laisser src/pages/domotique/[...slug].astro brancher GuideArticleLayout.
+ */
 import '../styles/global.css';
 import '../styles/article-refonte.css';
+import { domotiqueGuideFor } from '../data/guideTemplates/domotique';
 import ArticleQuestionForm from '../components/ArticleQuestionForm.astro';
 import PageRatingWidget from '../components/PageRatingWidget.astro';
 import type { CollectionEntry } from 'astro:content';
@@ -13,7 +19,6 @@ import GuideOfferRail from '../components/GuideOfferRail.astro';
 import { reviewPageForPath } from '../lib/reviewOffers.mjs';
 import StructuredDataArticle from '../components/StructuredDataArticle.astro';
 import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
-import DomotiqueBreadcrumbNav from '../components/DomotiqueBreadcrumbNav.astro';
 import EditorialReadAlso from '../components/EditorialReadAlso.astro';
 import ShareBarVisuel from '../components/ShareBarVisuel.astro';
 import GscIntentCta from '../components/GscIntentCta.astro';
@@ -84,6 +89,12 @@ const isReviewLayout = Boolean(reviewPage?.review);
 const reviewOffer = reviewPage?.offer ?? null;
 const gscIntent = gscIntentForPath(Astro.url.pathname);
 const noelHref = NOEL_PATHS.fr;
+const rxmGuideTemplate = domotiqueGuideFor(articleSlug, pageLang === 'fr' ? 'fr' : (pageLang as 'en' | 'de' | 'it' | 'es' | 'nl'));
+if (rxmGuideTemplate) {
+	throw new Error(
+		`[DomotiquePost] ${articleSlug} a un gabarit guide : utiliser GuideArticleLayout via domotique/[...slug].astro`,
+	);
+}
 ---
 
 <html lang={pageLang}>
@@ -112,95 +123,6 @@ const noelHref = NOEL_PATHS.fr;
 			]}
 		/>
 		<StructuredDataFaq items={faqSchema} />
-		<style>
-			main {
-				width: 100%;
-				padding-top: 0;
-			}
-			
-			.article-header {
-				max-width: none;
-				width: 100%;
-				margin: 0;
-				padding: 0 0 1.5rem;
-				box-sizing: border-box;
-				min-width: 0;
-			}
-			
-			.article-header h1 {
-				font-size: clamp(1.75rem, 5vw, 2.5rem);
-				line-height: 1.2;
-				margin-bottom: 1rem;
-				color: rgb(var(--black));
-			}
-			body.article-refonte--on .re-hero-bands .gt-title {
-				font-family: var(--font-heading, 'Space Grotesk', system-ui, sans-serif);
-				font-weight: 800;
-			}
-			
-			.article-meta {
-				display: flex;
-				gap: 1rem;
-				align-items: center;
-				color: rgb(var(--gray-dark));
-				font-size: 0.9rem;
-				margin-top: 1rem;
-			}
-			
-			.category-badge {
-				display: inline-block;
-				padding: 0.25rem 0.75rem;
-				background: var(--accent);
-				color: white;
-				border-radius: 999px;
-				font-size: 0.8rem;
-				font-weight: 600;
-				text-transform: uppercase;
-				letter-spacing: 0.05em;
-			}
-			
-			.domotique-illustration { max-width: none; width: 100%; margin: 0.4rem 0 1.5rem; padding: 0; box-sizing: border-box; }
-			.domotique-illustration img { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: contain; border-radius: 1.35rem; box-shadow: 0 10px 28px rgba(11, 31, 42, 0.08); background: var(--surface, #f1f5f9); }
-			.article-content {
-				width: 100%;
-				margin: 0;
-				padding: 0 0 3rem;
-				box-sizing: border-box;
-				min-width: 0;
-				--prose-width: 100%;
-			}
-			.page-layout {
-				width: min(1200px, calc(100% - 2em));
-				margin: 0 auto;
-				display: grid;
-				grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr);
-				gap: 2rem;
-				align-items: start;
-				min-width: 0;
-				padding: 0 0 2rem;
-				box-sizing: border-box;
-			}
-			.page-layout > article {
-				min-width: 0;
-			}
-			@media (max-width: 1023px) {
-				.page-layout--with-sidebar {
-					grid-template-columns: 1fr;
-				}
-				.page-layout--with-sidebar > :global(.guide-rail),
-				.page-layout--with-sidebar > :global(.guide-sidebar) {
-					order: -1;
-				}
-			}
-			
-			@media (max-width: 768px) {
-				.article-header,
-				.article-content {
-					padding-left: 1rem;
-					padding-right: 1rem;
-				}
-			}
-		</style>
 	</head>
 	<body class:list={['rxm', 'catalog-pilot', 'rxm-gt', 'guide-tpl-body', articleRefonte && 'article-refonte--on']}>
 		<Header />
@@ -210,21 +132,59 @@ const noelHref = NOEL_PATHS.fr;
 			lang={pageLang}
 			title={title}
 			description={description}
+			crumbs={[
+				{
+					label:
+						pageLang === 'fr'
+							? 'Accueil'
+							: pageLang === 'de'
+								? 'Startseite'
+								: pageLang === 'es'
+									? 'Inicio'
+									: pageLang === 'it'
+										? 'Home'
+										: pageLang === 'nl'
+											? 'Home'
+											: 'Home',
+					href: pageLang === 'fr' ? '/' : pageLang === 'de' ? '/de/' : pageLang === 'es' ? '/es/' : pageLang === 'it' ? '/it/' : pageLang === 'nl' ? '/nl/' : '/en/',
+				},
+				{
+					label:
+						pageLang === 'fr'
+							? 'Domotique'
+							: pageLang === 'de'
+								? 'Smart Home'
+								: pageLang === 'es'
+									? 'Domótica'
+									: pageLang === 'it'
+										? 'Domotica'
+										: pageLang === 'nl'
+											? 'Domotica'
+											: 'Smart home',
+					href:
+						pageLang === 'fr'
+							? '/domotique/'
+							: pageLang === 'de'
+								? '/de/smart-home/'
+								: pageLang === 'es'
+									? '/es/domotica/'
+									: pageLang === 'it'
+										? '/it/domotica/'
+										: pageLang === 'nl'
+											? '/nl/smart-home/'
+											: '/en/smart-home/',
+				},
+				{ label: breadcrumbLabel },
+			]}
 			relatedLinks={guideRelated}
 			extraProseClass="article-content"
-			variant={articleRefonte ? 'domotique-refonte' : 'domotique'}
-			proseClass={articleRefonte ? 'guide-tpl--refonte' : undefined}
 		>
-			<Fragment slot="breadcrumb">
-				<nav class="gt-breadcrumb" aria-label={pageLang === 'fr' ? "Fil d'Ariane" : pageLang === 'de' ? 'Brotkrumen-Navigation' : pageLang === 'es' ? 'Ruta de navegación' : pageLang === 'it' ? 'Percorso di navigazione' : pageLang === 'nl' ? 'Kruimelpad' : 'Breadcrumb'}>
-					<DomotiqueBreadcrumbNav currentLabel={breadcrumbLabel} />
-				</nav>
-			</Fragment>
 			<Fragment slot="kicker">
 				<span class="category-badge">{category === 'home-assistant' ? 'Home Assistant' : category === 'esp32' ? 'ESP32' : (badgeTx[category] ?? badgeTx._)[pageLang]}</span>
 			</Fragment>
 			<Fragment slot="byline">
 				<ArticleByline
+					variant="rxm"
 					lang={pageLang}
 					date={updatedDate ?? pubDate}
 					updated={Boolean(updatedDate)}
@@ -233,12 +193,10 @@ const noelHref = NOEL_PATHS.fr;
 			</Fragment>
 			{(realHero || illustration) && (realHero || hubContentIllustration) && (
 				<Fragment slot="media">
-					<figure class="domotique-illustration">
-						<img src={thumbnailImage} alt={realHero ? title : illustration.alt} width="960" height="540" fetchpriority="high" decoding="async" />
-						{!realHero && illustration && (
-						<figcaption class="ai-illustration-caption">Illustration générée par IA</figcaption>
-						)}
-					</figure>
+					<img src={thumbnailImage} alt={realHero ? title : illustration.alt} width="960" height="540" fetchpriority="high" decoding="async" />
+					{!realHero && illustration && (
+						<figcaption class="ai-illustration-caption rxm-cap">Illustration générée par IA</figcaption>
+					)}
 				</Fragment>
 			)}
 			{reviewOffer && !articleRefonte && (
@@ -246,11 +204,11 @@ const noelHref = NOEL_PATHS.fr;
 					<GuideOfferRail offer={reviewOffer} />
 				</Fragment>
 			)}
-			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
-			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
+			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" rxm />}
+			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" rxm />}
 			<PartenaireNoelEncarts />
 			<slot />
-			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
+			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" rxm noelHref={noelHref} />}
 			<Fragment slot="readalso">
 				<EditorialReadAlso supplementalLinks={guideRelated} />
 			</Fragment>

@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-19T13:52:32.682Z",
-  "pageCount": 1304,
+  "pageCount": 1305,
   "outbound": {
     "/about/": [
       {
@@ -370,16 +370,16 @@
     ],
     "/ca/smart-home/esp32-project-bom-generator/": [
       {
-        "href": "/ca/smart-home/esp32-smart-home-project-ideas/",
-        "title": "Esp32 Smart Home Project Ideas"
-      },
-      {
         "href": "/ca/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
         "title": "Heatzy Pilote vs Heatzy Pilote Pro: which pilot-wire module to choose?"
       },
       {
         "href": "/ca/smart-home/install-heatzy-pilote-pilot-wire-radiator/",
         "title": "Installing Heatzy Pilote: under 6 minutes on the stopwatch"
+      },
+      {
+        "href": "/ca/smart-home/zigbee-coverage-simulator/",
+        "title": "Zigbee Coverage Simulator"
       }
     ],
     "/ca/smart-home/esp32-smart-home-project-ideas/": [
@@ -412,16 +412,16 @@
     ],
     "/ca/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/": [
       {
-        "href": "/ca/smart-home/esp32-smart-home-project-ideas/",
-        "title": "Esp32 Smart Home Project Ideas"
-      },
-      {
         "href": "/ca/smart-home/install-heatzy-pilote-pilot-wire-radiator/",
         "title": "Installing Heatzy Pilote: under 6 minutes on the stopwatch"
       },
       {
         "href": "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/",
         "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
+      },
+      {
+        "href": "/ca/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/",
+        "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
       }
     ],
     "/ca/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/": [
@@ -440,12 +440,12 @@
     ],
     "/ca/smart-home/home-assistant-vs-homey-pro/": [
       {
-        "href": "/ca/smart-home/esp32-smart-home-project-ideas/",
-        "title": "Esp32 Smart Home Project Ideas"
-      },
-      {
         "href": "/ca/smart-home/homey-pro-vs-homey-pro-mini/",
         "title": "Homey Pro 2026 vs Homey Pro mini"
+      },
+      {
+        "href": "/ca/smart-home/esp32-smart-home-project-ideas/",
+        "title": "Esp32 Smart Home Project Ideas"
       },
       {
         "href": "/ca/smart-home/esp32-project-bom-generator/",
@@ -1344,8 +1344,8 @@
         "title": "ESPHome-OTA-Updates ohne Kabel"
       },
       {
-        "href": "/de/smart-home/smart-home-einstieg-kompletter-leitfaden/",
-        "title": "Smart Home Einstieg: kompletter Leitfaden"
+        "href": "/de/smart-home/einstieg/",
+        "title": "Smart Home für Einsteiger (DE, AT, CH): wo anfangen 2026?"
       }
     ],
     "/de/mblock-5-installieren-windows/": [
@@ -1820,8 +1820,8 @@
         "title": "Bildungsroboter 8 12 Jahre"
       },
       {
-        "href": "/de/smart-home/smart-home-einstieg-kompletter-leitfaden/",
-        "title": "Smart Home Einstieg: kompletter Leitfaden"
+        "href": "/de/smart-home/einstieg/",
+        "title": "Smart Home für Einsteiger (DE, AT, CH): wo anfangen 2026?"
       }
     ],
     "/de/python-packaging-pyproject/": [
@@ -1896,8 +1896,8 @@
     ],
     "/de/raspberry-pi-3-vs-4-vs-5/": [
       {
-        "href": "/de/smart-home/smart-home-einstieg-kompletter-leitfaden/",
-        "title": "Smart Home Einstieg: kompletter Leitfaden"
+        "href": "/de/smart-home/einstieg/",
+        "title": "Smart Home für Einsteiger (DE, AT, CH): wo anfangen 2026?"
       },
       {
         "href": "/de/kaufberater/",
@@ -2352,8 +2352,8 @@
         "title": "ESP32-Verkabelung: GPIO, 3,3 V, Pull-up"
       },
       {
-        "href": "/de/smart-home/smart-home-einstieg-kompletter-leitfaden/",
-        "title": "Smart Home Einstieg: kompletter Leitfaden"
+        "href": "/de/smart-home/einstieg/",
+        "title": "Smart Home für Einsteiger (DE, AT, CH): wo anfangen 2026?"
       }
     ],
     "/de/smart-home/home-assistant-jeedom-homey-welche-zentrale/": [
@@ -2554,8 +2554,8 @@
     ],
     "/de/smart-home/raspberry-pi-bewegungsmelder-beleuchtung/": [
       {
-        "href": "/de/smart-home/smart-home-einstieg-kompletter-leitfaden/",
-        "title": "Smart Home Einstieg: kompletter Leitfaden"
+        "href": "/de/smart-home/einstieg/",
+        "title": "Smart Home für Einsteiger (DE, AT, CH): wo anfangen 2026?"
       },
       {
         "href": "/de/smart-home/esphome-home-assistant-installieren/",
@@ -2690,20 +2690,6 @@
       {
         "href": "/de/smart-home/zigbee2mqtt-oder-zha-home-assistant/",
         "title": "Zigbee2MQTT oder ZHA in Home Assistant: welche Lösung?"
-      }
-    ],
-    "/de/smart-home/smart-home-einstieg-kompletter-leitfaden/": [
-      {
-        "href": "/de/smart-home/",
-        "title": "Smart-Home-Ratgeber für Deutschland, Österreich und die Schweiz"
-      },
-      {
-        "href": "/de/smart-home/saugroboter-navigation-lidar-kamera-gyro/",
-        "title": "Saugroboter-Navigation: LiDAR, Kamera oder Gyro"
-      },
-      {
-        "href": "/de/smart-home/home-assistant-jeedom-homey-welche-zentrale/",
-        "title": "Home Assistant, Jeedom, Homey: FHEM-Alternative und welche Smart-Home-Zentrale?"
       }
     ],
     "/de/smart-home/smart-home-glossar/": [
@@ -3102,16 +3088,16 @@
     ],
     "/domotique/configurateur-projet-domotique/": [
       {
+        "href": "/domotique/debuter-domotique-par-ou-commencer/",
+        "title": "Débuter en domotique : par où commencer en 2026 ?"
+      },
+      {
         "href": "/domotique/code-erreur/sonoff-zbdongle-ezsp-ember-zbdongle-e/",
         "title": "Sonoff ZBDongle-E — EZSP / pilote Ember (firmware 7.4+)"
       },
       {
         "href": "/domotique/code-erreur/shelly-overtemp/",
         "title": "Shelly — ERR_OVERTEMP (> 95 °C, boîte d’encastrement)"
-      },
-      {
-        "href": "/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/",
-        "title": "Matrice Compatibilite Home Assistant Homey Zigbee Matter"
       }
     ],
     "/domotique/diagnostic-par-symptome/": [
@@ -3338,6 +3324,20 @@
         "title": "Python Battleship (2/6): grid and display"
       }
     ],
+    "/en/about/": [
+      {
+        "href": "/en/smart-home/install-heatzy-pilote-pilot-wire-radiator/",
+        "title": "Installing Heatzy Pilote: under 6 minutes on the stopwatch"
+      },
+      {
+        "href": "/en/smart-home/best-zigbee-dongle-home-assistant/",
+        "title": "Best Zigbee dongle for Home Assistant (2026): compared"
+      },
+      {
+        "href": "/en/raspberry-pi-3-getting-started/",
+        "title": "Raspberry Pi 3 kit: getting started and OS installation"
+      }
+    ],
     "/en/accessories/": [
       {
         "href": "/en/smart-home/error/sonoff-zigbee-bridge-pro-offline/",
@@ -3534,12 +3534,12 @@
         "title": "Python: a development environment (Windows, Mac, Linux)"
       },
       {
-        "href": "/en/smart-home/esp32-wiring-gpio-basics/",
-        "title": "ESP32 wiring: GPIO, 3.3 V and pull-ups"
+        "href": "/en/monkmakes-plant-monitor-soil-moisture-sensor/",
+        "title": "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
       },
       {
-        "href": "/en/sonoff-brand/",
-        "title": "SONOFF: our take on the brand (Zigbee for Home Assistant)"
+        "href": "/en/smart-home/esp32-wiring-gpio-basics/",
+        "title": "ESP32 wiring: GPIO, 3.3 V and pull-ups"
       }
     ],
     "/en/best-python-programmable-robot/": [
@@ -3566,8 +3566,8 @@
         "title": "Python terminal game: higher or lower (mini-project)"
       },
       {
-        "href": "/en/smart-home/begin-smart-home-complete-guide/",
-        "title": "Begin smart home: the complete beginner guide"
+        "href": "/en/smart-home/getting-started/",
+        "title": "Smart home for beginners (UK & US): where to start in 2026"
       }
     ],
     "/en/best-robot-for-a-12-year-old/": [
@@ -3720,8 +3720,8 @@
         "title": "Hue Bridge — mémoire saturée (RulesFull / 50 lampes)"
       },
       {
-        "href": "/en/smart-home/error/hue-motion-red-led-zigbee/",
-        "title": "Hue Motion — LED rouge au passage (Zigbee / pile)"
+        "href": "/en/arduino-c/",
+        "title": "Learn Arduino C — beginner robotics course hub"
       }
     ],
     "/en/codey-rocky-makeblock/": [
@@ -3814,12 +3814,12 @@
         "title": "Matatalab Tale-Bot: questions and answers (FAQ)"
       },
       {
-        "href": "/en/arduino-c/",
-        "title": "Learn Arduino C — beginner robotics course hub"
-      },
-      {
         "href": "/en/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/",
         "title": "Home Assistant 2026.10 (7 Oct 2026): Matter, Reolink, Tuya local and batteries"
+      },
+      {
+        "href": "/en/scratch-activity-square/",
+        "title": "How to draw a square in Scratch (easy activity)"
       }
     ],
     "/en/connect-four-python/": [
@@ -3884,12 +3884,12 @@
         "title": "Python Battleship (4/6): shots and grid marks"
       },
       {
-        "href": "/en/python-hangman-2-word-list/",
-        "title": "Hangman in Python (2/6): words from a file"
+        "href": "/en/monkmakes-plant-monitor-soil-moisture-sensor/",
+        "title": "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
       },
       {
-        "href": "/en/educational-robot-200-500-guide/",
-        "title": "Educational robots $200–500: which are worth it?"
+        "href": "/en/python-hangman-2-word-list/",
+        "title": "Hangman in Python (2/6): words from a file"
       }
     ],
     "/en/educational-robot-200-500-guide/": [
@@ -4188,16 +4188,16 @@
     ],
     "/en/install-mblock-5-windows/": [
       {
+        "href": "/en/about/",
+        "title": "About"
+      },
+      {
         "href": "/en/python-battleship-4-shots/",
         "title": "Python Battleship (4/6): shots and grid marks"
       },
       {
         "href": "/en/python-journal-cli-1-architecture/",
         "title": "CLI journal project (1/6): architecture and scope"
-      },
-      {
-        "href": "/en/lego-education-brand/",
-        "title": "LEGO Education brand guide: SPIKE, WeDo and BricQ"
       }
     ],
     "/en/install-mbot-blocks/": [
@@ -4304,12 +4304,12 @@
         "title": "Connect Four in Python (1/6) — grid spec and 6×7 data structure"
       },
       {
-        "href": "/en/python-hangman-course/",
-        "title": "Hangman in Python, six chapters"
+        "href": "/en/about/",
+        "title": "About"
       },
       {
-        "href": "/en/smart-home/electrohobby-esp32-kit-unboxing/",
-        "title": "ElectroHobby.es kit unboxing: 2 ESP32 DevKit boards, ESP32-C3 Super Mini and sensors (gifted)"
+        "href": "/en/python-hangman-course/",
+        "title": "Hangman in Python, six chapters"
       }
     ],
     "/en/matatalab-brand/": [
@@ -4542,12 +4542,12 @@
         "title": "Best coding robot for an 8-year-old (2026)"
       },
       {
-        "href": "/en/python-development-environment/",
-        "title": "Python: a development environment (Windows, Mac, Linux)"
+        "href": "/en/about/",
+        "title": "About"
       },
       {
-        "href": "/en/python-advanced-asyncio/",
-        "title": "Advanced Python: asyncio, concurrency, and non-blocking I/O"
+        "href": "/en/python-development-environment/",
+        "title": "Python: a development environment (Windows, Mac, Linux)"
       }
     ],
     "/en/mbot-one-hour-project-ideas/": [
@@ -4640,8 +4640,8 @@
         "title": "ESPHome — I2C bus NACK (capteur absent)"
       },
       {
-        "href": "/en/smart-home/begin-smart-home-complete-guide/",
-        "title": "Begin smart home: the complete beginner guide"
+        "href": "/en/smart-home/getting-started/",
+        "title": "Smart home for beginners (UK & US): where to start in 2026"
       },
       {
         "href": "/en/smart-home/error/shelly-mdns-coiot-lost/",
@@ -4710,12 +4710,12 @@
         "title": "HOW WE Measure"
       },
       {
-        "href": "/en/python-intermediate-modules/",
-        "title": "Intermediate Python: modules, packages, and imports"
+        "href": "/en/monkmakes-plant-monitor-soil-moisture-sensor/",
+        "title": "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
       },
       {
-        "href": "/en/educational-robots-ages-4-7/",
-        "title": "Educational Robots Ages 4 7"
+        "href": "/en/python-intermediate-modules/",
+        "title": "Intermediate Python: modules, packages, and imports"
       }
     ],
     "/en/mbot3-release-date-rumors-mbot2-rover-alternatives/": [
@@ -4790,8 +4790,8 @@
     ],
     "/en/osoyoo-sport-car-v1-unboxing/": [
       {
-        "href": "/en/smart-home/begin-smart-home-complete-guide/",
-        "title": "Begin smart home: the complete beginner guide"
+        "href": "/en/smart-home/getting-started/",
+        "title": "Smart home for beginners (UK & US): where to start in 2026"
       },
       {
         "href": "/en/smart-home/topics/",
@@ -4822,12 +4822,12 @@
         "title": "Educational robots around $200: 2026 guide"
       },
       {
-        "href": "/en/smart-home/esp32-project-bom-generator/",
-        "title": "Esp32 Project BOM Generator"
+        "href": "/en/mbot3-release-date-rumors-mbot2-rover-alternatives/",
+        "title": "mBot3 release date rumors and alternatives (mBot2 Rover, 2026)"
       },
       {
-        "href": "/en/lego-education-computer-science-ai-2026-spike-prime-alternatives/",
-        "title": "LEGO Education Computer Science & AI (2026): price and Spike alternatives"
+        "href": "/en/smart-home/esp32-project-bom-generator/",
+        "title": "Esp32 Project BOM Generator"
       }
     ],
     "/en/price-drops/how-we-measure/": [
@@ -4976,12 +4976,12 @@
         "title": "ESPHome / ESP32 — Brownout detector was triggered"
       },
       {
-        "href": "/en/mbot-one-hour-project-ideas/",
-        "title": "mBot programming in 1 hour: challenge ideas and method"
+        "href": "/en/arduino-c/",
+        "title": "Learn Arduino C — beginner robotics course hub"
       },
       {
-        "href": "/en/monkmakes-plant-monitor-unboxing/",
-        "title": "Monkmakes Plant Monitor Unboxing"
+        "href": "/en/mbot-one-hour-project-ideas/",
+        "title": "mBot programming in 1 hour: challenge ideas and method"
       }
     ],
     "/en/python-battleship-3-placing-ships/": [
@@ -5162,8 +5162,8 @@
         "title": "Door reed sensor on Raspberry Pi with phone notifications"
       },
       {
-        "href": "/en/deals/elegoo-christmas-sale-2026/",
-        "title": "Elegoo Christmas Sale 2026"
+        "href": "/en/about/",
+        "title": "About"
       }
     ],
     "/en/python-hangman-3-display/": [
@@ -5176,8 +5176,8 @@
         "title": "Educational robot at age 6: what to choose in 2026"
       },
       {
-        "href": "/en/brands/",
-        "title": "Brand pages: Makeblock, Matatalab, LEGO, Raspberry Pi, SONOFF"
+        "href": "/en/arduino-c/",
+        "title": "Learn Arduino C — beginner robotics course hub"
       }
     ],
     "/en/python-hangman-4-game-loop/": [
@@ -5914,12 +5914,12 @@
         "title": "mBot vs Codey Rocky: which Makeblock robot to choose?"
       },
       {
-        "href": "/en/",
-        "title": "Coding robots & smart home — guides for UK, US & Canada"
+        "href": "/en/about/",
+        "title": "About"
       },
       {
-        "href": "/en/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/",
-        "title": "Home Assistant 2026.10 (7 Oct 2026): Matter, Reolink, Tuya local and batteries"
+        "href": "/en/",
+        "title": "Coding robots & smart home — guides for UK, US & Canada"
       }
     ],
     "/en/sajuworlds-review-ai-game-maker-kids/": [
@@ -6020,20 +6020,6 @@
         "title": "mBot — moteur qui tourne à l’envers"
       }
     ],
-    "/en/smart-home/begin-smart-home-complete-guide/": [
-      {
-        "href": "/en/best-robot-for-a-10-year-old/",
-        "title": "Best robot for a 10-year-old (2026)"
-      },
-      {
-        "href": "/en/smart-home/raspberry-pi-pir-motion-sensor-lighting/",
-        "title": "Raspberry Pi PIR motion sensor for Home Assistant lighting"
-      },
-      {
-        "href": "/en/smart-home/gmktec-m6-ultra-home-assistant-server/",
-        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
-      }
-    ],
     "/en/smart-home/best-zigbee-dongle-home-assistant/": [
       {
         "href": "/en/smart-home/smart-home-trends-2027-ces-mmwave-local-ai-energy/",
@@ -6100,8 +6086,8 @@
         "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
-        "href": "/en/smart-home/error/z2m-data-request-207/",
-        "title": "Zigbee2MQTT — Data request failed (code 207)"
+        "href": "/en/smart-home/robot-vacuums/",
+        "title": "Robot Vacuums"
       }
     ],
     "/en/smart-home/error/": [
@@ -6208,20 +6194,6 @@
       {
         "href": "/en/smart-home/raspberry-pi-pir-motion-sensor-lighting/",
         "title": "Raspberry Pi PIR motion sensor for Home Assistant lighting"
-      }
-    ],
-    "/en/smart-home/esp32-smart-home-projects/": [
-      {
-        "href": "/en/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
-        "title": "Heatzy Pilote vs Heatzy Pilote Pro: which pilot-wire module to choose?"
-      },
-      {
-        "href": "/en/smart-home/error/mqtt-lwt-unavailable/",
-        "title": "Home Assistant — entités MQTT « unavailable » (LWT)"
-      },
-      {
-        "href": "/en/smart-home/getting-started-guides/",
-        "title": "Getting started in home automation: beginner guides hub"
       }
     ],
     "/en/smart-home/esp32-wiring-gpio-basics/": [
@@ -7070,12 +7042,12 @@
         "title": "Connect Four in Python, chapter 2: display and gravity"
       },
       {
-        "href": "/en/matatalab-brand/",
-        "title": "Matatalab: our take on the brand (Tale-Bot Pro tested)"
+        "href": "/en/about/",
+        "title": "About"
       },
       {
-        "href": "/en/python-hangman-5-win-or-lose/",
-        "title": "Hangman in Python (5/6): winning, losing and polish"
+        "href": "/en/matatalab-brand/",
+        "title": "Matatalab: our take on the brand (Tale-Bot Pro tested)"
       }
     ],
     "/es/10-proyectos-mbot-gratis-clase/": [
@@ -7386,8 +7358,8 @@
         "title": "Mejor dongle Zigbee para Home Assistant (2026): comparativa"
       },
       {
-        "href": "/es/domotica/empezar-domotica-guia-completa/",
-        "title": "Empezar en domótica: guía completa"
+        "href": "/es/domotica/como-empezar/",
+        "title": "Domótica para principiantes: ¿por dónde empezar en 2026?"
       },
       {
         "href": "/es/domotica/camara-vigilancia-exterior-solar-iegeek/",
@@ -7536,8 +7508,8 @@
     ],
     "/es/domotica/domotica-alquiler-sin-obras/": [
       {
-        "href": "/es/domotica/empezar-domotica-guia-completa/",
-        "title": "Empezar en domótica: guía completa"
+        "href": "/es/domotica/como-empezar/",
+        "title": "Domótica para principiantes: ¿por dónde empezar en 2026?"
       },
       {
         "href": "/es/domotica/test-homey-pro-unboxing-instalacion/",
@@ -7546,20 +7518,6 @@
       {
         "href": "/es/domotica/que-box-domotica-elegir-principiante/",
         "title": "Qué box domótica elegir: guía para principiantes"
-      }
-    ],
-    "/es/domotica/empezar-domotica-guia-completa/": [
-      {
-        "href": "/es/domotica/proyectos/",
-        "title": "Proyectos"
-      },
-      {
-        "href": "/es/domotica/home-assistant-jeedom-homey-que-sistema/",
-        "title": "Home Assistant, Jeedom, Homey o caja comercial: ¿qué «cerebro» para la domótica?"
-      },
-      {
-        "href": "/es/domotica/respaldo-electrico-home-assistant/",
-        "title": "Respaldo eléctrico Home Assistant: SAI, estación y NUT"
       }
     ],
     "/es/domotica/enchufes-inteligentes/": [
@@ -7782,8 +7740,8 @@
         "title": "Hogar inteligente 2027: comparativa Home Assistant, Homey, Jeedom y Alexa"
       },
       {
-        "href": "/es/domotica/empezar-domotica-guia-completa/",
-        "title": "Empezar en domótica: guía completa"
+        "href": "/es/domotica/como-empezar/",
+        "title": "Domótica para principiantes: ¿por dónde empezar en 2026?"
       }
     ],
     "/es/domotica/instalar-heatzy-pilote-radiador-hilo-piloto/": [
@@ -8362,16 +8320,16 @@
     ],
     "/es/instalar-bloques-mbot/": [
       {
-        "href": "/es/robot-educativo-menos-de-100-euros/",
-        "title": "Robot educativo menos de 100 €: guía 2026"
-      },
-      {
         "href": "/es/marca-matatalab/",
         "title": "Matatalab: nuestra opinión sobre la marca (Tale-Bot Pro probado)"
       },
       {
         "href": "/es/kit-robot-arduino-para-ninos/",
         "title": "Kit de robot Arduino para niños: cómo elegirlo (2026)"
+      },
+      {
+        "href": "/es/domotica/errores-principiante-domotica-faq/",
+        "title": "Errores de principiante en domótica (FAQ)"
       }
     ],
     "/es/instalar-mblock-5-windows/": [
@@ -8496,8 +8454,8 @@
         "title": "10 proyectos ESP32 para domótica con ESPHome y Home Assistant"
       },
       {
-        "href": "/es/domotica/empezar-domotica-guia-completa/",
-        "title": "Empezar en domótica: guía completa"
+        "href": "/es/domotica/como-empezar/",
+        "title": "Domótica para principiantes: ¿por dónde empezar en 2026?"
       }
     ],
     "/es/marcas/": [
@@ -9112,8 +9070,8 @@
         "title": "Zigbee, Wi-Fi, Thread o Matter: qué protocolo elegir"
       },
       {
-        "href": "/es/domotica/empezar-domotica-guia-completa/",
-        "title": "Empezar en domótica: guía completa"
+        "href": "/es/domotica/como-empezar/",
+        "title": "Domótica para principiantes: ¿por dónde empezar en 2026?"
       }
     ],
     "/es/robots-educativos-10-14-anos/": [
@@ -9132,16 +9090,16 @@
     ],
     "/es/robots-educativos-2026-2027-calendario-guia-compra/": [
       {
-        "href": "/es/robot-educativo-menos-de-100-euros/",
-        "title": "Robot educativo menos de 100 €: guía 2026"
-      },
-      {
         "href": "/es/makeblock-cyberpi-resumen/",
         "title": "CyberPi de Makeblock: opinión y tutorial de Python para empezar"
       },
       {
         "href": "/es/descargar-mblock-5-gratis/",
         "title": "Descargar mBlock 5 gratis: enlace oficial e IDE en línea"
+      },
+      {
+        "href": "/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/",
+        "title": "Matriz Compatibilidad Home Assistant Homey Zigbee Matter"
       }
     ],
     "/es/robots-educativos-4-7-anos/": [
@@ -9714,16 +9672,16 @@
     ],
     "/it/domotica/come-iniziare/": [
       {
-        "href": "/it/domotica/iniziare-domotica-guida-completa/",
-        "title": "Iniziare la domotica: guida completa"
-      },
-      {
         "href": "/it/domotica/casa-intelligente-2027-home-assistant-homey-jeedom-alexa/",
         "title": "Casa intelligente 2027: confronto Home Assistant, Homey, Jeedom e Alexa"
       },
       {
         "href": "/it/domotica/temi/",
         "title": "Temi"
+      },
+      {
+        "href": "/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/",
+        "title": "Matrice Compatibilita Home Assistant Homey Zigbee Matter"
       }
     ],
     "/it/domotica/domotica-in-affitto-senza-lavori/": [
@@ -9918,22 +9876,8 @@
         "title": "Aprire un cancello elettrico dal telefono"
       },
       {
-        "href": "/it/domotica/iniziare-domotica-guida-completa/",
-        "title": "Iniziare la domotica: guida completa"
-      }
-    ],
-    "/it/domotica/iniziare-domotica-guida-completa/": [
-      {
-        "href": "/it/domotica/prese-smart/",
-        "title": "Prese smart per Home Assistant in Italia: guida 2026"
-      },
-      {
-        "href": "/it/domotica/robot-aspirapolvere-sotto-200-euro/",
-        "title": "Robot aspirapolvere sotto 200 euro: la nostra selezione 2026"
-      },
-      {
-        "href": "/it/domotica/zigbee2mqtt-o-zha-home-assistant/",
-        "title": "Zigbee2MQTT o ZHA: quale stack per Home Assistant?"
+        "href": "/it/domotica/come-iniziare/",
+        "title": "Domotica per principianti: da dove iniziare nel 2026?"
       }
     ],
     "/it/domotica/installare-esphome-home-assistant/": [
@@ -9966,8 +9910,8 @@
     ],
     "/it/domotica/installare-home-assistant-raspberry-pi-5/": [
       {
-        "href": "/it/domotica/iniziare-domotica-guida-completa/",
-        "title": "Iniziare la domotica: guida completa"
+        "href": "/it/domotica/come-iniziare/",
+        "title": "Domotica per principianti: da dove iniziare nel 2026?"
       },
       {
         "href": "/it/domotica/generatore-progetto-esp32-bom/",
@@ -13004,8 +12948,8 @@
         "title": "Programmation enfant : à quel âge commencer ?"
       },
       {
-        "href": "/domotique/debuter-en-domotique-guide-complet/",
-        "title": "Débuter en domotique : le guide complet"
+        "href": "/domotique/debuter-domotique-par-ou-commencer/",
+        "title": "Débuter en domotique : par où commencer en 2026 ?"
       },
       {
         "href": "/sinscrire-sur-mblock/",
@@ -13352,8 +13296,8 @@
         "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
       },
       {
-        "href": "/uk/smart-home/esp32-smart-home-project-ideas/",
-        "title": "Esp32 Smart Home Project Ideas"
+        "href": "/uk/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
+        "title": "Heatzy Pilote vs Heatzy Pilote Pro: which pilot-wire module to choose?"
       }
     ],
     "/uk/smart-home/esp32-project-bom-generator/": [
@@ -13400,16 +13344,16 @@
     ],
     "/uk/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/": [
       {
-        "href": "/uk/smart-home/esp32-smart-home-project-ideas/",
-        "title": "Esp32 Smart Home Project Ideas"
-      },
-      {
         "href": "/uk/smart-home/zigbee-coverage-simulator/",
         "title": "Zigbee Coverage Simulator"
       },
       {
         "href": "/uk/smart-home/esp32-project-bom-generator/",
         "title": "Esp32 Project BOM Generator"
+      },
+      {
+        "href": "/uk/smart-home/error-codes-troubleshooting-zigbee-home-assistant-shelly/",
+        "title": "Error Codes Troubleshooting Zigbee Home Assistant Shelly"
       }
     ],
     "/uk/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/": [
@@ -13456,16 +13400,16 @@
     ],
     "/uk/smart-home/install-heatzy-pilote-pilot-wire-radiator/": [
       {
-        "href": "/uk/smart-home/esp32-smart-home-project-ideas/",
-        "title": "Esp32 Smart Home Project Ideas"
-      },
-      {
         "href": "/uk/smart-home/zigbee-coverage-simulator/",
         "title": "Zigbee Coverage Simulator"
       },
       {
         "href": "/uk/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
         "title": "Heatzy Pilote Pro review: pilot-wire installation and control with Homey Pro"
+      },
+      {
+        "href": "/uk/smart-home/homey-pro-vs-homey-pro-mini/",
+        "title": "Homey Pro 2026 vs Homey Pro mini"
       }
     ],
     "/uk/smart-home/zigbee-coverage-simulator/": [
@@ -15112,8 +15056,8 @@
         "title": "Python avancé — typage statique avancé (typing, Protocol)"
       },
       {
-        "href": "/domotique/debuter-en-domotique-guide-complet/",
-        "title": "Débuter en domotique : le guide complet"
+        "href": "/domotique/debuter-domotique-par-ou-commencer/",
+        "title": "Débuter en domotique : par où commencer en 2026 ?"
       },
       {
         "href": "/domotique/code-erreur/cyberpi-enospc-mblock/",
@@ -15256,8 +15200,8 @@
         "title": "Python avancé — packaging moderne avec pyproject.toml"
       },
       {
-        "href": "/domotique/debuter-en-domotique-guide-complet/",
-        "title": "Débuter en domotique : le guide complet"
+        "href": "/domotique/debuter-domotique-par-ou-commencer/",
+        "title": "Débuter en domotique : par où commencer en 2026 ?"
       }
     ],
     "/quel-robot-acheter-enfant-6-ans-guide-achat/": [
@@ -15304,8 +15248,8 @@
     ],
     "/quel-robot-educatif-autour-de-200-euros-guide-2026/": [
       {
-        "href": "/domotique/debuter-en-domotique-guide-complet/",
-        "title": "Débuter en domotique : le guide complet"
+        "href": "/domotique/debuter-domotique-par-ou-commencer/",
+        "title": "Débuter en domotique : par où commencer en 2026 ?"
       },
       {
         "href": "/domotique/rubrique/home-assistant/",
@@ -15850,16 +15794,16 @@
     ],
     "/domotique/agent-ia-homey-cle-api-advanced-flow/": [
       {
+        "href": "/domotique/debuter-domotique-par-ou-commencer/",
+        "title": "Débuter en domotique : par où commencer en 2026 ?"
+      },
+      {
         "href": "/domotique/projets-esp32/",
         "title": "Projets Esp32"
       },
       {
         "href": "/domotique/ouvrir-porte-garage-smartphone-esp32-esphome/",
         "title": "Ouvrir sa porte de garage depuis son smartphone avec un ESP32, ESPHome et Home Assistant"
-      },
-      {
-        "href": "/domotique/code-erreur/sonoff-zbdongle-ezsp-ember-zbdongle-e/",
-        "title": "Sonoff ZBDongle-E — EZSP / pilote Ember (firmware 7.4+)"
       }
     ],
     "/domotique/bases-cablage-esp32-gpio/": [
@@ -15916,20 +15860,6 @@
       {
         "href": "/domotique/code-erreur/shelly-offline/",
         "title": "Shelly — « Device offline » / injoignable"
-      }
-    ],
-    "/domotique/debuter-en-domotique-guide-complet/": [
-      {
-        "href": "/domotique/home-assistant-green-vs-raspberry-pi-5/",
-        "title": "Home Assistant Green vs Raspberry Pi 5 : lequel choisir en 2026 ?"
-      },
-      {
-        "href": "/domotique/code-erreur/homey-zigbee-full/",
-        "title": "Homey Pro / Mini — « Zigbee network full »"
-      },
-      {
-        "href": "/domotique/secours-electrique-home-assistant-onduleur-station-ecoflow-shelly/",
-        "title": "Secours électrique domotique (Home Assistant, Homey, box Internet) : calculer l'autonomie réelle et automatiser sur coupure avec Shelly et station EcoFlow / ALLPOWERS"
       }
     ],
     "/domotique/domotique-location-sans-travaux/": [
@@ -16032,16 +15962,16 @@
     ],
     "/domotique/home-assistant-green-vs-raspberry-pi-5/": [
       {
-        "href": "/domotique/debuter-en-domotique-guide-complet/",
-        "title": "Débuter en domotique : le guide complet"
-      },
-      {
         "href": "/domotique/code-erreur/z2m-no-route/",
         "title": "Zigbee2MQTT — « No network route » / appareil injoignable"
       },
       {
         "href": "/domotique/homey-pro-vs-homey-pro-mini-comparatif/",
         "title": "Homey Pro 2026 vs Homey Pro mini"
+      },
+      {
+        "href": "/domotique/code-erreur/sonoff-zigbee-bridge-pro-offline/",
+        "title": "Sonoff Bridge Pro — coordinateur offline (eWeLink)"
       }
     ],
     "/domotique/home-assistant-jeedom-homey-quel-systeme-choisir/": [
@@ -16298,16 +16228,16 @@
     ],
     "/domotique/projets-esp32-domotique/": [
       {
+        "href": "/domotique/debuter-domotique-par-ou-commencer/",
+        "title": "Débuter en domotique : par où commencer en 2026 ?"
+      },
+      {
         "href": "/domotique/premiers-appareils-domotique-acheter/",
         "title": "Premiers appareils à acheter en domotique"
       },
       {
         "href": "/domotique/rubrique/",
         "title": "Rubrique"
-      },
-      {
-        "href": "/domotique/code-erreur/aqara-interview-sleep/",
-        "title": "Aqara — interview failed (capteur endormi)"
       }
     ],
     "/domotique/protocoles-domotique-zigbee-wifi-thread-matter/": [
@@ -16466,16 +16396,16 @@
     ],
     "/domotique/secours-electrique-home-assistant-onduleur-station-ecoflow-shelly/": [
       {
-        "href": "/domotique/debuter-en-domotique-guide-complet/",
-        "title": "Débuter en domotique : le guide complet"
-      },
-      {
         "href": "/domotique/code-erreur/shelly-pro-3em-negative-power/",
         "title": "Shelly Pro 3EM — puissance négative (CT)"
       },
       {
         "href": "/domotique/mises-a-jour-ota-esphome/",
         "title": "Mises à jour OTA ESPHome sans câble"
+      },
+      {
+        "href": "/domotique/code-erreur/mbot-motor-reverse/",
+        "title": "mBot — moteur qui tourne à l’envers"
       }
     ],
     "/domotique/secours-electrique-home-assistant-onduleur-station/": [
@@ -16516,8 +16446,8 @@
         "title": "Quelle box domotique choisir quand on débute ?"
       },
       {
-        "href": "/domotique/debuter-en-domotique-guide-complet/",
-        "title": "Débuter en domotique : le guide complet"
+        "href": "/domotique/code-erreur/homey-mini-thread-br-unavailable/",
+        "title": "Homey Mini — ERR_THREAD_BR_UNAVAILABLE (Thread / Matter indisponible)"
       }
     ],
     "/domotique/test-heatzy-pilote-pro-fil-pilote-homey/": [
@@ -19794,6 +19724,34 @@
         "title": "Python Battleship 2 Grid Display"
       }
     ],
+    "/uk/about/": [
+      {
+        "href": "/uk/smart-home/install-heatzy-pilote-pilot-wire-radiator/",
+        "title": "Installing Heatzy Pilote: under 6 minutes on the stopwatch"
+      },
+      {
+        "href": "/uk/smart-home/best-zigbee-dongle-home-assistant/",
+        "title": "Best Zigbee Dongle Home Assistant"
+      },
+      {
+        "href": "/uk/raspberry-pi-3-getting-started/",
+        "title": "Raspberry PI 3 Getting Started"
+      }
+    ],
+    "/ca/about/": [
+      {
+        "href": "/ca/smart-home/install-heatzy-pilote-pilot-wire-radiator/",
+        "title": "Installing Heatzy Pilote: under 6 minutes on the stopwatch"
+      },
+      {
+        "href": "/ca/smart-home/best-zigbee-dongle-home-assistant/",
+        "title": "Best Zigbee Dongle Home Assistant"
+      },
+      {
+        "href": "/ca/raspberry-pi-3-getting-started/",
+        "title": "Raspberry PI 3 Getting Started"
+      }
+    ],
     "/uk/advertise/": [
       {
         "href": "/uk/smart-home/error/arduino-uno-r3-getsync/",
@@ -20168,8 +20126,8 @@
         "title": "Python Mini Terminal Game"
       },
       {
-        "href": "/uk/smart-home/begin-smart-home-complete-guide/",
-        "title": "Begin Smart Home Complete Guide"
+        "href": "/uk/smart-home/getting-started/",
+        "title": "Getting Started"
       }
     ],
     "/ca/best-robot-for-a-10-year-old/": [
@@ -20182,8 +20140,8 @@
         "title": "Python Mini Terminal Game"
       },
       {
-        "href": "/ca/smart-home/begin-smart-home-complete-guide/",
-        "title": "Begin Smart Home Complete Guide"
+        "href": "/ca/smart-home/getting-started/",
+        "title": "Getting Started"
       }
     ],
     "/uk/best-robot-for-a-12-year-old/": [
@@ -20476,8 +20434,8 @@
         "title": "HUE Bridge Rules Full"
       },
       {
-        "href": "/uk/smart-home/error/hue-motion-red-led-zigbee/",
-        "title": "HUE Motion RED LED Zigbee"
+        "href": "/uk/arduino-c/",
+        "title": "Arduino C"
       }
     ],
     "/ca/class-robot-budget-calculator/": [
@@ -20490,8 +20448,8 @@
         "title": "HUE Bridge Rules Full"
       },
       {
-        "href": "/ca/smart-home/error/hue-motion-red-led-zigbee/",
-        "title": "HUE Motion RED LED Zigbee"
+        "href": "/ca/arduino-c/",
+        "title": "Arduino C"
       }
     ],
     "/uk/codey-rocky-makeblock/": [
@@ -20668,12 +20626,12 @@
         "title": "Matatalab Tale BOT FAQ"
       },
       {
-        "href": "/uk/arduino-c/",
-        "title": "Arduino C"
-      },
-      {
         "href": "/uk/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/",
         "title": "Home Assistant 2026 10 Matter Reolink Tuya Batteries"
+      },
+      {
+        "href": "/uk/scratch-activity-square/",
+        "title": "Scratch Activity Square"
       }
     ],
     "/ca/connect-four-python-6-full-game/": [
@@ -20682,12 +20640,12 @@
         "title": "Matatalab Tale BOT FAQ"
       },
       {
-        "href": "/ca/arduino-c/",
-        "title": "Arduino C"
-      },
-      {
         "href": "/ca/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/",
         "title": "Home Assistant 2026 10 Matter Reolink Tuya Batteries"
+      },
+      {
+        "href": "/ca/scratch-activity-square/",
+        "title": "Scratch Activity Square"
       }
     ],
     "/uk/connect-four-python/": [
@@ -20808,12 +20766,12 @@
         "title": "Python Battleship 4 Shots"
       },
       {
-        "href": "/uk/python-hangman-2-word-list/",
-        "title": "Python Hangman 2 Word List"
+        "href": "/uk/monkmakes-plant-monitor-soil-moisture-sensor/",
+        "title": "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
       },
       {
-        "href": "/uk/educational-robot-200-500-guide/",
-        "title": "Educational Robot 200 500 Guide"
+        "href": "/uk/python-hangman-2-word-list/",
+        "title": "Python Hangman 2 Word List"
       }
     ],
     "/ca/download-mblock-5-free/": [
@@ -20822,12 +20780,12 @@
         "title": "Python Battleship 4 Shots"
       },
       {
-        "href": "/ca/python-hangman-2-word-list/",
-        "title": "Python Hangman 2 Word List"
+        "href": "/ca/monkmakes-plant-monitor-soil-moisture-sensor/",
+        "title": "MonkMakes Plant Monitor soil moisture sensor: real readings before and after watering"
       },
       {
-        "href": "/ca/educational-robot-200-500-guide/",
-        "title": "Educational Robot 200 500 Guide"
+        "href": "/ca/python-hangman-2-word-list/",
+        "title": "Python Hangman 2 Word List"
       }
     ],
     "/uk/educational-robot-200-500-guide/": [
@@ -21196,19 +21154,23 @@
     ],
     "/uk/install-mblock-5-windows/": [
       {
+        "href": "/uk/about/",
+        "title": "About"
+      },
+      {
         "href": "/uk/python-battleship-4-shots/",
         "title": "Python Battleship 4 Shots"
       },
       {
         "href": "/uk/python-journal-cli-1-architecture/",
         "title": "Python Journal CLI 1 Architecture"
-      },
-      {
-        "href": "/uk/lego-education-brand/",
-        "title": "Lego Education Brand"
       }
     ],
     "/ca/install-mblock-5-windows/": [
+      {
+        "href": "/ca/about/",
+        "title": "About"
+      },
       {
         "href": "/ca/python-battleship-4-shots/",
         "title": "Python Battleship 4 Shots"
@@ -21216,10 +21178,6 @@
       {
         "href": "/ca/python-journal-cli-1-architecture/",
         "title": "Python Journal CLI 1 Architecture"
-      },
-      {
-        "href": "/ca/lego-education-brand/",
-        "title": "Lego Education Brand"
       }
     ],
     "/uk/install-mbot-blocks/": [
@@ -21396,12 +21354,12 @@
         "title": "Python Connect Four 1 Grid Setup"
       },
       {
-        "href": "/uk/python-hangman-course/",
-        "title": "Python Hangman Course"
+        "href": "/uk/about/",
+        "title": "About"
       },
       {
-        "href": "/uk/smart-home/electrohobby-esp32-kit-unboxing/",
-        "title": "Electrohobby Esp32 KIT Unboxing"
+        "href": "/uk/python-hangman-course/",
+        "title": "Python Hangman Course"
       }
     ],
     "/ca/makeblock-cyberpi-overview/": [
@@ -21410,12 +21368,12 @@
         "title": "Python Connect Four 1 Grid Setup"
       },
       {
-        "href": "/ca/python-hangman-course/",
-        "title": "Python Hangman Course"
+        "href": "/ca/about/",
+        "title": "About"
       },
       {
-        "href": "/ca/smart-home/electrohobby-esp32-kit-unboxing/",
-        "title": "Electrohobby Esp32 KIT Unboxing"
+        "href": "/ca/python-hangman-course/",
+        "title": "Python Hangman Course"
       }
     ],
     "/uk/matatalab-brand/": [
@@ -21858,12 +21816,12 @@
         "title": "Best Robot FOR AN 8 Year OLD"
       },
       {
-        "href": "/uk/python-development-environment/",
-        "title": "Python Development Environment"
+        "href": "/uk/about/",
+        "title": "About"
       },
       {
-        "href": "/uk/python-advanced-asyncio/",
-        "title": "Python Advanced Asyncio"
+        "href": "/uk/python-development-environment/",
+        "title": "Python Development Environment"
       }
     ],
     "/ca/mbot-my-first-educational-robot/": [
@@ -21872,12 +21830,12 @@
         "title": "Best Robot FOR AN 8 Year OLD"
       },
       {
-        "href": "/ca/python-development-environment/",
-        "title": "Python Development Environment"
+        "href": "/ca/about/",
+        "title": "About"
       },
       {
-        "href": "/ca/python-advanced-asyncio/",
-        "title": "Python Advanced Asyncio"
+        "href": "/ca/python-development-environment/",
+        "title": "Python Development Environment"
       }
     ],
     "/uk/mbot-one-hour-project-ideas/": [
@@ -22054,8 +22012,8 @@
         "title": "Esphome I2C Nack"
       },
       {
-        "href": "/uk/smart-home/begin-smart-home-complete-guide/",
-        "title": "Begin Smart Home Complete Guide"
+        "href": "/uk/smart-home/getting-started/",
+        "title": "Getting Started"
       },
       {
         "href": "/uk/smart-home/error/shelly-mdns-coiot-lost/",
@@ -22068,8 +22026,8 @@
         "title": "Esphome I2C Nack"
       },
       {
-        "href": "/ca/smart-home/begin-smart-home-complete-guide/",
-        "title": "Begin Smart Home Complete Guide"
+        "href": "/ca/smart-home/getting-started/",
+        "title": "Getting Started"
       },
       {
         "href": "/ca/smart-home/error/shelly-mdns-coiot-lost/",
@@ -22274,8 +22232,8 @@
     ],
     "/uk/osoyoo-sport-car-v1-unboxing/": [
       {
-        "href": "/uk/smart-home/begin-smart-home-complete-guide/",
-        "title": "Begin Smart Home Complete Guide"
+        "href": "/uk/smart-home/getting-started/",
+        "title": "Getting Started"
       },
       {
         "href": "/uk/smart-home/topics/",
@@ -22288,8 +22246,8 @@
     ],
     "/ca/osoyoo-sport-car-v1-unboxing/": [
       {
-        "href": "/ca/smart-home/begin-smart-home-complete-guide/",
-        "title": "Begin Smart Home Complete Guide"
+        "href": "/ca/smart-home/getting-started/",
+        "title": "Getting Started"
       },
       {
         "href": "/ca/smart-home/topics/",
@@ -22306,12 +22264,12 @@
         "title": "Educational Robot Around 200"
       },
       {
-        "href": "/uk/smart-home/esp32-project-bom-generator/",
-        "title": "Esp32 Project BOM Generator"
+        "href": "/uk/mbot3-release-date-rumors-mbot2-rover-alternatives/",
+        "title": "Mbot3 Release Date Rumors Mbot2 Rover Alternatives"
       },
       {
-        "href": "/uk/lego-education-computer-science-ai-2026-spike-prime-alternatives/",
-        "title": "Lego Education Computer Science AI 2026 Spike Prime Alternatives"
+        "href": "/uk/smart-home/esp32-project-bom-generator/",
+        "title": "Esp32 Project BOM Generator"
       }
     ],
     "/ca/partnership/": [
@@ -22320,12 +22278,12 @@
         "title": "Educational Robot Around 200"
       },
       {
-        "href": "/ca/smart-home/esp32-project-bom-generator/",
-        "title": "Esp32 Project BOM Generator"
+        "href": "/ca/mbot3-release-date-rumors-mbot2-rover-alternatives/",
+        "title": "Mbot3 Release Date Rumors Mbot2 Rover Alternatives"
       },
       {
-        "href": "/ca/lego-education-computer-science-ai-2026-spike-prime-alternatives/",
-        "title": "Lego Education Computer Science AI 2026 Spike Prime Alternatives"
+        "href": "/ca/smart-home/esp32-project-bom-generator/",
+        "title": "Esp32 Project BOM Generator"
       }
     ],
     "/uk/programming-gifts-for-teens/": [
@@ -22558,12 +22516,12 @@
         "title": "Esphome Brownout Detector"
       },
       {
-        "href": "/uk/mbot-one-hour-project-ideas/",
-        "title": "Mbot ONE Hour Project Ideas"
+        "href": "/uk/arduino-c/",
+        "title": "Arduino C"
       },
       {
-        "href": "/uk/monkmakes-plant-monitor-unboxing/",
-        "title": "Monkmakes Plant Monitor Unboxing"
+        "href": "/uk/mbot-one-hour-project-ideas/",
+        "title": "Mbot ONE Hour Project Ideas"
       }
     ],
     "/ca/python-battleship-2-grid-display/": [
@@ -22572,12 +22530,12 @@
         "title": "Esphome Brownout Detector"
       },
       {
-        "href": "/ca/mbot-one-hour-project-ideas/",
-        "title": "Mbot ONE Hour Project Ideas"
+        "href": "/ca/arduino-c/",
+        "title": "Arduino C"
       },
       {
-        "href": "/ca/monkmakes-plant-monitor-unboxing/",
-        "title": "Monkmakes Plant Monitor Unboxing"
+        "href": "/ca/mbot-one-hour-project-ideas/",
+        "title": "Mbot ONE Hour Project Ideas"
       }
     ],
     "/uk/python-battleship-3-placing-ships/": [
@@ -22926,8 +22884,8 @@
         "title": "Raspberry PI Door Sensor Notification"
       },
       {
-        "href": "/uk/deals/elegoo-christmas-sale-2026/",
-        "title": "Elegoo Christmas Sale 2026"
+        "href": "/uk/about/",
+        "title": "About"
       }
     ],
     "/ca/python-hangman-2-word-list/": [
@@ -22940,8 +22898,8 @@
         "title": "Raspberry PI Door Sensor Notification"
       },
       {
-        "href": "/ca/deals/elegoo-christmas-sale-2026/",
-        "title": "Elegoo Christmas Sale 2026"
+        "href": "/ca/about/",
+        "title": "About"
       }
     ],
     "/uk/python-hangman-3-display/": [
@@ -22954,8 +22912,8 @@
         "title": "Educational Robot AGE 6"
       },
       {
-        "href": "/uk/brands/",
-        "title": "Brands"
+        "href": "/uk/arduino-c/",
+        "title": "Arduino C"
       }
     ],
     "/ca/python-hangman-3-display/": [
@@ -22968,8 +22926,8 @@
         "title": "Educational Robot AGE 6"
       },
       {
-        "href": "/ca/brands/",
-        "title": "Brands"
+        "href": "/ca/arduino-c/",
+        "title": "Arduino C"
       }
     ],
     "/uk/python-hangman-4-game-loop/": [
@@ -24434,12 +24392,12 @@
         "title": "Mbot VS Codey Rocky"
       },
       {
-        "href": "/uk/",
-        "title": "Coding robots & smart home — guides for UK, US & Canada"
+        "href": "/uk/about/",
+        "title": "About"
       },
       {
-        "href": "/uk/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/",
-        "title": "Home Assistant 2026 10 Matter Reolink Tuya Batteries"
+        "href": "/uk/",
+        "title": "Coding robots & smart home — guides for UK, US & Canada"
       }
     ],
     "/ca/robots-for-school/": [
@@ -24448,12 +24406,12 @@
         "title": "Mbot VS Codey Rocky"
       },
       {
-        "href": "/ca/",
-        "title": "Coding robots & smart home — guides for Canada"
+        "href": "/ca/about/",
+        "title": "About"
       },
       {
-        "href": "/ca/smart-home/home-assistant-2026-10-matter-reolink-tuya-batteries/",
-        "title": "Home Assistant 2026 10 Matter Reolink Tuya Batteries"
+        "href": "/ca/",
+        "title": "Coding robots & smart home — guides for Canada"
       }
     ],
     "/uk/sajuworlds-review-ai-game-maker-kids/": [
@@ -24652,34 +24610,6 @@
         "title": "Mbot Motor Reverse"
       }
     ],
-    "/uk/smart-home/begin-smart-home-complete-guide/": [
-      {
-        "href": "/uk/best-robot-for-a-10-year-old/",
-        "title": "Best Robot FOR A 10 Year OLD"
-      },
-      {
-        "href": "/uk/smart-home/raspberry-pi-pir-motion-sensor-lighting/",
-        "title": "Raspberry PI PIR Motion Sensor Lighting"
-      },
-      {
-        "href": "/uk/smart-home/gmktec-m6-ultra-home-assistant-server/",
-        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
-      }
-    ],
-    "/ca/smart-home/begin-smart-home-complete-guide/": [
-      {
-        "href": "/ca/best-robot-for-a-10-year-old/",
-        "title": "Best Robot FOR A 10 Year OLD"
-      },
-      {
-        "href": "/ca/smart-home/raspberry-pi-pir-motion-sensor-lighting/",
-        "title": "Raspberry PI PIR Motion Sensor Lighting"
-      },
-      {
-        "href": "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/",
-        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
-      }
-    ],
     "/uk/smart-home/best-zigbee-dongle-home-assistant/": [
       {
         "href": "/uk/smart-home/smart-home-trends-2027-ces-mmwave-local-ai-energy/",
@@ -24802,8 +24732,8 @@
         "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
-        "href": "/uk/smart-home/error/z2m-data-request-207/",
-        "title": "Z2M Data Request 207"
+        "href": "/uk/smart-home/robot-vacuums/",
+        "title": "Robot Vacuums"
       }
     ],
     "/ca/smart-home/electrohobby-esp32-kit-unboxing/": [
@@ -24816,8 +24746,8 @@
         "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
       },
       {
-        "href": "/ca/smart-home/error/z2m-data-request-207/",
-        "title": "Z2M Data Request 207"
+        "href": "/ca/smart-home/robot-vacuums/",
+        "title": "Robot Vacuums"
       }
     ],
     "/uk/smart-home/error/": [
@@ -24930,34 +24860,6 @@
       {
         "href": "/ca/smart-home/error/ha-setup-failed-integration/",
         "title": "HA Setup Failed Integration"
-      }
-    ],
-    "/uk/smart-home/esp32-smart-home-projects/": [
-      {
-        "href": "/uk/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
-        "title": "Heatzy Pilote vs Heatzy Pilote Pro: which pilot-wire module to choose?"
-      },
-      {
-        "href": "/uk/smart-home/error/mqtt-lwt-unavailable/",
-        "title": "Mqtt LWT Unavailable"
-      },
-      {
-        "href": "/uk/smart-home/getting-started-guides/",
-        "title": "Getting Started Guides"
-      }
-    ],
-    "/ca/smart-home/esp32-smart-home-projects/": [
-      {
-        "href": "/ca/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
-        "title": "Heatzy Pilote vs Heatzy Pilote Pro: which pilot-wire module to choose?"
-      },
-      {
-        "href": "/ca/smart-home/error/mqtt-lwt-unavailable/",
-        "title": "Mqtt LWT Unavailable"
-      },
-      {
-        "href": "/ca/smart-home/getting-started-guides/",
-        "title": "Getting Started Guides"
       }
     ],
     "/uk/smart-home/esp32-wiring-gpio-basics/": [
@@ -29528,7 +29430,7 @@
     ]
   },
   "stats": {
-    "pagesWithSupplement": 1914,
-    "b09InKnown": 55
+    "pagesWithSupplement": 1907,
+    "b09InKnown": 72
   }
 }

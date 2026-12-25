@@ -1,0 +1,41 @@
+---
+/**
+ * Grille « À lire aussi » — délègue au bloc RXM unifié (ac-grid).
+ */
+import GtReadAlsoRxm from './guide-rxm/GtReadAlsoRxm.astro';
+
+interface GtReadAlsoCard {
+	href: string;
+	title: string;
+	image?: string;
+	text?: string;
+}
+
+export interface ArticleCardItem {
+	href: string;
+	titre: string;
+	description?: string;
+	image?: string;
+	category?: string;
+	date?: Date | string;
+}
+
+interface Props {
+	items: ArticleCardItem[];
+	title?: string;
+	class?: string;
+}
+
+const { items, title = 'À lire aussi', class: className = '' } = Astro.props;
+
+const cards: GtReadAlsoCard[] = items.map((item) => ({
+	href: item.href,
+	title: item.titre,
+	image: item.image,
+	text: item.description,
+}));
+---
+
+<div class:list={[className]}>
+	<GtReadAlsoRxm title={title} cards={cards} />
+</div>

@@ -1,0 +1,130 @@
+---
+import productsData from '../../data/products.json';
+import { amazonOffer } from '../../lib/amazonPriceStore.mjs';
+import { amazonDpUrl, MARKET_CONFIG } from '../../lib/amazonMarket.mjs';
+import { productAffiliateHref } from '../../lib/productGoUrl.mjs';
+import RxmSectionTitle from './RxmSectionTitle.astro';
+import { withBase } from '../../lib/siteUrl';
+
+interface Props {
+	productId: string;
+	badge?: string;
+	title: string;
+	market: string;
+	locale: string;
+	noelHref?: string;
+}
+
+const { productId, badge = '', title, market, locale, noelHref = '' } = Astro.props;
+const catalogMap = (productsData as Record<string, Record<string, unknown>>) || {};
+const fromCatalog =
+	catalogMap[productId] || Object.values(catalogMap).find((p) => p && (p as { id?: string }).id === productId);
+if (!fromCatalog) {
+	throw new Error(`GscIntentRxmConclusion: product ${productId} not found`);
+}
+const p = fromCatalog as {
+	name: string;
+	asin?: string;
+	image?: string;
+	pros?: string[];
+};
+const offer = p.asin ? amazonOffer(market, p.asin) : null;
+const amazonHref = p.asin
+	? productAffiliateHref({
+			productId,
+			market,
+			fallbackHref: amazonDpUrl(p.asin, market),
+		})
+	: '';
+const img = p.image?.startsWith('/') ? p.image : `/images/products/${productId}.webp`;
+const iconIds = ['i-kid', 'i-star', 'i-info', 'i-check'];
+const UI: Record<string, string> = {
+	fr: 'Voir le prix du jour sur Amazon',
+	en: "See today's price on Amazon",
+	de: 'Tagespreis bei Amazon',
+	it: 'Prezzo del giorno su Amazon',
+	es: 'Precio del día en Amazon',
+	nl: 'Prijs van vandaag op Amazon',
+};
+const ctaLabel = UI[locale] || UI.fr;
+---
+
+<section class="gsc-intent-conclusion rxm-concl" aria-labelledby="gsc-intent-conclusion-title">
+	<RxmSectionTitle id="gsc-intent-conclusion-title" title={title} icon="ti-trophy" />
+	<div class="rx">
+		<div class="cmp rx-one">
+			<article class="cmp-c v rxm-concl-card">
+				{badge && (
+					<div class="brand">
+						<b>{badge}</b>
+					</div>
+				)}
+				<div>
+					<h3 class="pname">{p.name}</h3>
+				</div>
+				<div class="cmp-body">
+					{amazonHref ? (
+						<a href={amazonHref} target="_blank" rel="nofollow sponsored noopener">
+							<img src={withBase(img)} alt={p.name} width="600" height="600" loading="lazy" decoding="async" data-nozoom />
+						</a>
+					) : (
+						<img src={withBase(img)} alt={p.name} width="600" height="600" loading="lazy" decoding="async" data-nozoom />
+					)}
+					<div class="feat">
+						{(p.pros || []).slice(0, 4).map((line, n) => (
+							<div>
+								<h5>
+									<svg>
+										<use href={`#rxc-${iconIds[n % iconIds.length]}`} />
+									</svg>
+									<span>{line}</span>
+								</h5>
+							</div>
+						))}
+					</div>
+				</div>
+				<div class="cmp-foot">
+					{offer && (
+						<span class="price">
+							<svg>
+								<use href="#rxc-i-tag" />
+							</svg>
+							<span>
+								<b>{offer.label}</b>
+							</span>
+						</span>
+					)}
+					{amazonHref && (
+						<a class="cta v" href={amazonHref} target="_blank" rel="nofollow sponsored noopener" data-go="amazon">
+							<svg>
+								<use href="#rxc-i-cart" />
+							</svg>
+							<span>
+								{ctaLabel}
+							</span>
+							<svg>
+								<use href="#rxc-i-cr" />
+							</svg>
+						</a>
+					)}
+				</div>
+			</article>
+		</div>
+	</div>
+	{noelHref && (
+		<p class="gsc-intent-noel">
+			<a href={withBase(noelHref)} class="article-cta">
+				{
+					{
+						fr: '→ Guide cadeaux Noël 2026',
+						en: '→ Christmas 2026 gift guide',
+						de: '→ Weihnachtsgeschenke 2026',
+						it: '→ Guida regali Natale 2026',
+						es: '→ Guía regalos Navidad 2026',
+						nl: '→ Kerstcadeaugids 2026',
+					}[locale] || '→ Guide cadeaux Noël 2026'
+				}
+			</a>
+		</p>
+	)}
+</section>

@@ -21,9 +21,10 @@ import ArticleEngagement from '../components/ArticleEngagement.astro';
 import ShareBarVisuel from '../components/ShareBarVisuel.astro';
 import FollowBlock from '../components/FollowBlock.astro';
 import EditorialReadAlso from '../components/EditorialReadAlso.astro';
+import GtReadAlsoRxm from '../components/guide-rxm/GtReadAlsoRxm.astro';
 import GscIntentCta from '../components/GscIntentCta.astro';
 import ProductBox from '../components/ProductBox.astro';
-import HeroBands from '../components/article/HeroBands.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
 import { gscIntentForPath } from '../lib/gscIntentPages.mjs';
 import { withBase } from '../lib/siteUrl';
 import type { GuideTemplate } from '../data/guideTemplates/types';
@@ -107,47 +108,36 @@ const isFr = lang === 'fr';
 	</head>
 	<body class="rxm catalog-pilot rxm-gt guide-tpl-body article-refonte--on">
 		<Header />
-		<main class="guide-tpl guide-tpl--refonte" data-guide-template="stem-age-hub">
-			<div class="gt-wrap">
-				<nav class="gt-breadcrumb" aria-label={UI.crumbAria}>
-					<ol>
-						{guide.breadcrumb.map((c, i) => (
-							<li>
-								{c.href && i < guide.breadcrumb.length - 1 ? (
-									<a href={withBase(c.href)}>{c.label}</a>
-								) : (
-									<span aria-current="page">{c.label}</span>
-								)}
-							</li>
-						))}
-					</ol>
-				</nav>
+		<main class="guide-tpl" data-guide-template="rxm-v1">
+			<div class="gt-wrap rxm-wrap">
+				<Breadcrumb items={guide.breadcrumb} ariaLabel={UI.crumbAria} />
 
-				<HeroBands class="gt-hero gt-hero--refonte" mascot="code">
-					<div class="gt-hero__text ph-head">
-						<h1 class="gt-title">
-							{guide.h1}
-							{guide.lede && <span class="sub">{guide.lede}</span>}
-						</h1>
-						<div class="gt-author">
-							<img class="gt-author__photo" src={withBase('/images/authors/emmanuel-sauvage.webp')} alt="" width="56" height="56" />
-							<div>
-								<p class="gt-author__name"><a href={withBase(lang === 'fr' ? '/about/' : '/en/about/')}>Emmanuel Sauvage</a></p>
-								<p class="gt-author__role">{guide.authorRole}</p>
-								<p class="gt-author__meta">
-									{UI.updated} <time datetime={shownDate.toISOString()}>{dateLabel}</time>
-									{minutes ? <span> · {minutes} {UI.minRead}</span> : null}
-								</p>
-							</div>
+				<div class="ph-head" role="banner">
+					<div class="ttl">
+						<h1>{guide.h1}</h1>
+						{guide.lede && <span class="sub">{guide.lede}</span>}
+						<div class="by">
+							<a href={withBase(lang === 'fr' ? '/about/' : '/en/about/')}>Emmanuel Sauvage</a>
+							<span class="rxm-role">, {guide.authorRole}</span>
+							{' · '}
+							{UI.updated}{' '}
+							<time datetime={shownDate.toISOString()}>{dateLabel}</time>
+							{minutes ? <span> · {minutes} {UI.minRead}</span> : null}
 						</div>
-						{showArticleEngagement && <ArticleEngagement articleSlug={articleSlug} variant="hero" />}
 					</div>
-				</HeroBands>
+				</div>
+				{showArticleEngagement && (
+					<div class="rxm-meta">
+						<div class="gt-meta">
+							<ArticleEngagement articleSlug={articleSlug} variant="hero" />
+						</div>
+					</div>
+				)}
 
 				<AffiliateDisclosure variant="compact" locale={lang} />
 
 				<div class="gt-body">
-					<div class="gt-body__main">
+					<div class="gt-body__main wide">
 						<section id="cat-answer" class:list={['gt-answer', 'gt-answer--refonte']} aria-labelledby="gt-answer-title">
 							<div class="gt-answer__copy">
 								<div class="gt-answer__head">
@@ -177,8 +167,8 @@ const isFr = lang === 'fr';
 						{gscIntent && (
 							<section class="gt-compare gt-compare--early" aria-labelledby="gt-pick-title">
 								<div class="gt-compare__inner prose">
-									<GscIntentCta config={gscIntent} phase="pick" withoutPartnerShops={true} />
-									<GscIntentCta config={gscIntent} phase="table" withoutPartnerShops={true} />
+									<GscIntentCta config={gscIntent} phase="pick" rxm withoutPartnerShops={true} />
+									<GscIntentCta config={gscIntent} phase="table" rxm withoutPartnerShops={true} />
 								</div>
 							</section>
 						)}
@@ -195,7 +185,7 @@ const isFr = lang === 'fr';
 									<div class="gt-point">
 										<span class="gt-point__icon"><GuideIcon name={p.icon} size={26} /></span>
 										<h3 class="gt-point__title">{p.title}</h3>
-										<p class="gt-point__text">{p.text}</p>
+										<p class="gt-point__text" set:html={p.text} />
 									</div>
 								))}
 							</div>
@@ -207,7 +197,7 @@ const isFr = lang === 'fr';
 											<span class="gt-fold__label">{p.title}</span>
 											<span class="gt-fold__chev"><GuideIcon name="chevron" size={20} /></span>
 										</summary>
-										<p>{p.text}</p>
+										<p set:html={p.text} />
 									</details>
 								))}
 							</div>
@@ -218,7 +208,7 @@ const isFr = lang === 'fr';
 							<p set:html={extras.learningHtml} />
 						</section>
 
-						<section id="guides-age" class="gt-prose prose stem-hub-pillar" aria-labelledby="gt-pillar-title">
+						<section id="guides-age" class="gt-prose prose rx-prose stem-hub-pillar" aria-labelledby="gt-pillar-title">
 							<h2 id="gt-pillar-title" class="gt-h2">{extras.pillarTitle}</h2>
 							<div set:html={extras.pillarHtml} />
 						</section>
@@ -243,9 +233,9 @@ const isFr = lang === 'fr';
 							</div>
 						</section>
 
-						<div class="gt-prose prose">
+						<div class="gt-prose prose rx-prose">
 							{gscIntent && (
-								<GscIntentCta config={gscIntent} phase="conclusion" noelHref="" withoutPartnerShops={true} />
+								<GscIntentCta config={gscIntent} phase="conclusion" rxm noelHref="" withoutPartnerShops={true} />
 							)}
 						</div>
 
@@ -264,21 +254,16 @@ const isFr = lang === 'fr';
 							</div>
 						</section>
 
-						<section class="gt-readalso" aria-labelledby="gt-readalso-title">
-							<h2 id="gt-readalso-title" class="gt-h2">{guide.readAlsoTitle}</h2>
-							<ul class="gt-readalso__grid">
-								{guide.readAlso.map((r) => (
-									<li>
-										<a class="gt-readalso__card" href={withBase(r.href)}>
-											{r.image && <img src={withBase(r.image)} alt="" width="1200" height="630" loading="lazy" decoding="async" />}
-											<span class="gt-readalso__title">{r.title}</span>
-											{r.text && <span class="gt-readalso__text">{r.text}</span>}
-										</a>
-									</li>
-								))}
-							</ul>
-							<EditorialReadAlso pathname={articlePath} />
-						</section>
+						<GtReadAlsoRxm
+							title={guide.readAlsoTitle}
+							cards={guide.readAlso.map((r) => ({
+								href: r.href,
+								title: r.title,
+								image: r.image,
+								text: r.text,
+							}))}
+						/>
+						<EditorialReadAlso pathname={articlePath} />
 
 						<section class="gt-engage" aria-label={UI.engage}>
 							<div class="gt-engage__row">

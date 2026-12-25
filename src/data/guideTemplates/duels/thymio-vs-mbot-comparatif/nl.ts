@@ -3,7 +3,7 @@ import type { GuideTemplate } from '../../types';
 export const thymioVsMbotNl: GuideTemplate = {
 	breadcrumb: [
 		{ label: 'Home', href: '/nl/' },
-		{ label: 'Comparisons', href: '/nl/comparisons/' },
+		{ label: 'Comparisons', href: '/nl/beste-programmeerbare-robot-voor-kinderen/' },
 		{ label: 'Thymio vs mBot' },
 	],
 	h1: 'Thymio II/III vs Makeblock mBot: which educational robot for school and home?',
@@ -29,7 +29,7 @@ export const thymioVsMbotNl: GuideTemplate = {
 	points: [
 		{ icon: 'learn', title: 'Age band', text: 'Thymio targets <strong>primary</strong> and early secondary; mBot fits from <strong>8–10</strong> with assembly and mBlock.' },
 		{ icon: 'puzzle', title: 'Where to buy', text: 'Thymio: <strong>thymio.org shop</strong> (no ASIN on this site). mBot: <strong>Amazon</strong> — see product card ASIN B07XR98YYQ.' },
-		{ icon: 'screen', title: 'Software', text: 'Thymio Suite (VPL, blocks, Aseba). mBot: <strong>mBlock 5</strong> — <a href="/nl/mblock-software-which-to-choose/">which software to choose</a>.' },
+		{ icon: 'screen', title: 'Software', text: 'Thymio Suite (VPL, blocks, Aseba). mBot: <strong>mBlock 5</strong> — <a href="/nl/mblock-software-welke-kiezen/">which software to choose</a>.' },
 		{ icon: 'family', title: 'Teaching style', text: 'Thymio shines on <strong>sensors and behaviours</strong>. mBot on <strong>modular mobile robots</strong> and a path toward mBot2/CyberPi.' },
 	],
 	productsTitle: 'Thymio and mBot side by side',
@@ -64,15 +64,15 @@ export const thymioVsMbotNl: GuideTemplate = {
 	faqTitle: 'FAQ — Thymio or mBot?',
 	faq: [
 		{ question: 'Is Thymio on Amazon?', answerHtml: 'Not in our picks: we link the <strong>official shop</strong> thymio.org at 237 TTC.' },
-		{ question: 'Is mBot outdated vs mBot2?', answerHtml: 'Not for a <strong>first budget</strong>: see <a href="/nl/mbot-vs-mbot2/">mBot vs mBot2</a> for Python and CyberPi.' },
+		{ question: 'Is mBot outdated vs mBot2?', answerHtml: 'Not for a <strong>first budget</strong>: see <a href="/en/mbot-vs-mbot2/">mBot vs mBot2</a> for Python and CyberPi.' },
 		{ question: 'Which for a Year 5 class?', answerHtml: '<strong>Thymio</strong> if budget allows and staff know the suite. <strong>mBot</strong> for cheaper build + mBlock path.' },
 		{ question: 'Can you code in Python?', answerHtml: 'Thymio: <strong>MicroPython</strong>. Classic mBot: mainly blocks; Python with <strong>mBot2</strong>.' },
 	],
 	readAlsoTitle: 'Read also',
 	readAlso: [
-		{ title: 'Thymio 3 vs mBot2', href: '/nl/thymio-3-review-price-vs-mbot2/', text: 'If you are comparing newer Makeblock hardware.', image: '/images/blog-thumbnails/thymio-3-nouveautes-prix-avis-comparatif-mbot2.webp' },
-		{ title: 'mBot vs mBot2', href: '/nl/mbot-vs-mbot2/', text: 'Stepping up within Makeblock.', image: '/images/blog-thumbnails/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants.webp' },
-		{ title: 'Robot for an 8-year-old', href: '/nl/best-robot-for-an-8-year-old/', text: 'Typical age for a first mBot.', image: '/images/blog-thumbnails/quel-robot-acheter-enfant-8-ans-guide-achat.webp' },
-		{ title: 'mBlock software', href: '/nl/mblock-software-which-to-choose/', text: 'Connect mBot to the PC.', image: '/images/blog-thumbnails/logiciel-mblock-makeblock-mbot-quel-choisir.webp' },
+		{ title: 'Thymio 3 vs mBot2', href: '/en/thymio-3-review-price-vs-mbot2/', text: 'If you are comparing newer Makeblock hardware.', image: '/images/blog-thumbnails/thymio-3-nouveautes-prix-avis-comparatif-mbot2.webp' },
+		{ title: 'mBot vs mBot2', href: '/en/mbot-vs-mbot2/', text: 'Stepping up within Makeblock.', image: '/images/blog-thumbnails/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants.webp' },
+		{ title: 'Robot for an 8-year-old', href: '/nl/beste-programmeerbare-robot-voor-kinderen/', text: 'Typical age for a first mBot.', image: '/images/blog-thumbnails/quel-robot-acheter-enfant-8-ans-guide-achat.webp' },
+		{ title: 'mBlock software', href: '/nl/mblock-software-welke-kiezen/', text: 'Connect mBot to the PC.', image: '/images/blog-thumbnails/logiciel-mblock-makeblock-mbot-quel-choisir.webp' },
 	],
 };

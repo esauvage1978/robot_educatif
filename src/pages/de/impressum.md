@@ -1,8 +1,9 @@
 ---
-layout: ../../layouts/DePost.astro
+layout: ../../layouts/UtilityPageLayout.astro
 title: "Impressum und rechtliche Hinweise"
 description: "Impressum von Robot Éducatif: Herausgeber Sauvtek SARL, Hosting, Affiliate-Links, gesponserte Artikel, Datenschutz und Haftung. Deutsche Übersetzung der Mentions légales."
-updated: "4. Dezember 2026"
+lang: de
+updated: "Stand: 4. Dezember 2026"
 ---
 
 Deutsche Übersetzung der [französischen Mentions légales](/mentions-legales/) (Stand der französischen Originalfassung: 4. Dezember 2026). Bei Abweichungen gilt die französische Fassung.

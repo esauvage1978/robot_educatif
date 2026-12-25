@@ -8,7 +8,7 @@ import DomotiqueSubNav from '../components/DomotiqueSubNav.astro';
 import ToolResolutionBanner from '../components/ToolResolutionBanner.astro';
 import { URL_CODES_ERREURS_CANON } from '../lib/siteToolUrls.mjs';
 import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
-import DomotiqueBreadcrumbNav from '../components/DomotiqueBreadcrumbNav.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
 import { ARTICLE_AUTHOR } from '../consts';
 import { withBase } from '../lib/siteUrl';
 import StructuredDataArticle from '../components/StructuredDataArticle.astro';
@@ -74,19 +74,52 @@ const hubPath =
 		: lang === 'en'
 			? '/en/smart-home/'
 			: lang === 'uk'
-				? '/uk/smart-home/'
+				? '/en/smart-home/'
 				: lang === 'ca'
-					? '/ca/smart-home/'
+					? '/en/smart-home/'
 					: lang === 'de'
 						? '/de/smart-home/'
 						: lang === 'it'
 							? '/it/domotica/'
 							: lang === 'nl'
-								? '/nl/domotica/'
+								? '/nl/smart-home/'
 								: '/es/domotica/';
 const homeCrumb =
 	lang === 'fr' ? 'Accueil' : lang === 'de' ? 'Startseite' : lang === 'it' ? 'Home' : lang === 'es' ? 'Inicio' : 'Home';
+const crumbAria =
+	lang === 'fr'
+		? "Fil d'Ariane"
+		: lang === 'de'
+			? 'Brotkrumen-Navigation'
+			: lang === 'it'
+				? 'Percorso di navigazione'
+				: lang === 'es'
+					? 'Ruta de navegación'
+					: lang === 'nl'
+						? 'Kruimelpad'
+						: 'Breadcrumb';
+const breadcrumbTail =
+	breadcrumbItems?.length && breadcrumbItems.length >= 2
+		? breadcrumbItems[breadcrumbItems.length - 1].name
+		: title;
+
+function pathFromCrumbUrl(url: string) {
+	const raw = url.startsWith('http') ? new URL(url).pathname : url;
+	return raw.replace(/^\/site_vitrine\/robot_educatif/, '') || '/';
+}
+
 const homeHref = lang === 'fr' ? '/' : lang === 'uk' ? '/uk/' : lang === 'ca' ? '/ca/' : lang === 'nl' ? '/nl/' : `/${lang}/`;
+
+const navCrumbs = breadcrumbItems?.length
+	? breadcrumbItems.map((b, i) => ({
+			label: b.name,
+			...(i < breadcrumbItems.length - 1 ? { href: pathFromCrumbUrl(b.url) } : {}),
+		}))
+	: [
+			{ label: homeCrumb, href: homeHref },
+			{ label: hubLabel, href: hubPath },
+			{ label: breadcrumbTail },
+		];
 const updatedLabel =
 	lang === 'fr'
 		? 'Mis à jour le'
@@ -134,6 +167,8 @@ const crossLinkVariant =
 					articlePath.includes('/code-erreur/'))
 			? 'to-configurator'
 			: null;
+/** Gabarit guide RXM (réf. guide 5 ans) : fil d’Ariane + contenu en pleine largeur conteneur. */
+const rxmGuideShell = contentProvidesH1;
 import PageRatingWidget from '../components/PageRatingWidget.astro';
 ---
 
@@ -194,50 +229,85 @@ import PageRatingWidget from '../components/PageRatingWidget.astro';
 			}
 		</style>
 	</head>
-	<body class="rxm catalog-pilot rxm-layout">
+	<body class:list={['rxm', 'catalog-pilot', rxmGuideShell ? 'rxm-gt guide-tpl-body' : 'rxm-layout']}>
 		<Header />
 		{lang === 'fr' && <DomotiqueSubNav currentCategory="home-assistant" />}
-		<main>
-			<div class="page-layout">
-			<article>
-				{!skipDefaultBreadcrumb && (
-				<div class="article-content" style="padding-top: 1.25rem; padding-bottom: 0;">
-					<DomotiqueBreadcrumbNav currentLabel={title} hubHref={withBase(hubPath)} hubLabel={hubLabel} />
-				</div>
-				)}
-				{!contentProvidesH1 && (
-				<header class="article-header">
-					<span class="category-badge">{hubLabel}</span>
-					<h1>{title}</h1>
-					<p style="font-size: 1.05rem; color: rgb(var(--gray-dark));">{description}</p>
-					<p style="font-size: 0.9rem; color: rgb(var(--gray-dark)); margin-top: 0.75rem;">
-						{updatedLabel}{' '}
-						<FormattedDate date={updatedDate} locale={dateLocale} />{' '}
-						· {ARTICLE_AUTHOR}
-					</p>
-				</header>
-				)}
-				<div class:list={['article-content', 'prose', { 'repair-guide-page': repairGuide }]}>
-					{crossLinkVariant && <ToolResolutionBanner variant={crossLinkVariant} />}
-					<slot />
-					{!guideTemplateStyle && <EditorialReadAlso pathname={articlePath} />}
-				</div>
-				<div class="article-content">
-					<div class:list={['rx-share', guideTemplateStyle && 'rx']}>
-						<ShareBarVisuel url={withBase(articlePath)} title={title} description={description} lang={formLang} />
+		{rxmGuideShell ? (
+			<main class="guide-tpl" data-guide-template="rxm-v1">
+				<div class="gt-wrap rxm-wrap">
+					{!skipDefaultBreadcrumb && <Breadcrumb ariaLabel={crumbAria} items={navCrumbs} />}
+					<div
+						class:list={[
+							'gt-prose',
+							'prose',
+							'rx-prose',
+							'article-content',
+							'wide',
+							{ 'repair-guide-page': repairGuide },
+						]}
+					>
+						{crossLinkVariant && <ToolResolutionBanner variant={crossLinkVariant} />}
+						<slot />
+						{!guideTemplateStyle && <EditorialReadAlso pathname={articlePath} />}
 					</div>
-					{guideTemplateStyle && (
-						<div class="rx-follow rx">
-							<FollowBlock lang={followLang} />
+					<div class="article-content wide">
+						<div class:list={['rx-share', 'rx']}>
+							<ShareBarVisuel url={withBase(articlePath)} title={title} description={description} lang={formLang} />
 						</div>
-					)}
-					<PageRatingWidget lang={formLang} />
-					<ArticleQuestionForm lang={formLang} pageTitle={title} />
+						{guideTemplateStyle && (
+							<div class="rx-follow rx">
+								<FollowBlock lang={followLang} />
+							</div>
+						)}
+						<PageRatingWidget lang={formLang} />
+						<ArticleQuestionForm lang={formLang} pageTitle={title} />
+					</div>
 				</div>
-			</article>
-			{/* modele valide : pas de colonne sommaire */}
-			</div>
-		</main>
+			</main>
+		) : (
+			<main>
+				<div class="page-layout">
+					<article>
+						{!skipDefaultBreadcrumb && <Breadcrumb ariaLabel={crumbAria} items={navCrumbs} />}
+						{!contentProvidesH1 && (
+							<header class="article-header">
+								<span class="category-badge">{hubLabel}</span>
+								<h1>{title}</h1>
+								<p style="font-size: 1.05rem; color: rgb(var(--gray-dark));">{description}</p>
+								<p style="font-size: 0.9rem; color: rgb(var(--gray-dark)); margin-top: 0.75rem;">
+									{updatedLabel}{' '}
+									<FormattedDate date={updatedDate} locale={dateLocale} />{' '}
+									· {ARTICLE_AUTHOR}
+								</p>
+							</header>
+						)}
+						<div
+							class:list={[
+								'article-content',
+								'prose',
+								{ wide: contentProvidesH1, 'repair-guide-page': repairGuide },
+							]}
+						>
+							{crossLinkVariant && <ToolResolutionBanner variant={crossLinkVariant} />}
+							<slot />
+							{!guideTemplateStyle && <EditorialReadAlso pathname={articlePath} />}
+						</div>
+						<div class="article-content">
+							<div class:list={['rx-share', guideTemplateStyle && 'rx']}>
+								<ShareBarVisuel url={withBase(articlePath)} title={title} description={description} lang={formLang} />
+							</div>
+							{guideTemplateStyle && (
+								<div class="rx-follow rx">
+									<FollowBlock lang={followLang} />
+								</div>
+							)}
+							<PageRatingWidget lang={formLang} />
+							<ArticleQuestionForm lang={formLang} pageTitle={title} />
+						</div>
+					</article>
+				</div>
+			</main>
+		)}
 		<Footer />
 	</body>
 </html>

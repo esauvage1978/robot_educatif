@@ -10,7 +10,10 @@ interface Props {
 	label?: string; // « Illustration » : ne pas présenter comme une photo de test
 	class?: string;
 }
-const { base, alt, ratio = '16/9', sizes = '(min-width: 1100px) 380px, (min-width: 700px) 45vw, 92vw', eager = false, label, class: cls } = Astro.props;
+const { base, alt: altProp, ratio = '16/9', sizes = '(min-width: 1100px) 380px, (min-width: 700px) 45vw, 92vw', eager = false, label, class: cls } = Astro.props;
+const alt =
+	(altProp && String(altProp).trim()) ||
+	(label ? `Illustration : ${label}` : 'Illustration éditoriale ROBOT éducatif');
 const h = (w: number) => (ratio === '4/3' ? Math.round((w * 3) / 4) : Math.round((w * 9) / 16));
 const srcset = [480, 800, 1200].map((w) => `${withBase(`${base}-${w}.webp`)} ${w}w`).join(', ');
 ---

@@ -1,11 +1,11 @@
-import productsData from '../data/products.json';
-import amazonLatestFr from '../data/amazon-latest.json';
-import amazonLatestUk from '../data/amazon-latest-uk.json';
-import amazonLatestDe from '../data/amazon-latest-de.json';
-import amazonLatestIt from '../data/amazon-latest-it.json';
-import amazonLatestEs from '../data/amazon-latest-es.json';
-import amazonLatestCa from '../data/amazon-latest-ca.json';
-import amazonLatestUs from '../data/amazon-latest-us.json';
+import productsData from '../data/products.json' with { type: 'json' };
+import amazonLatestFr from '../data/amazon-latest.json' with { type: 'json' };
+import amazonLatestUk from '../data/amazon-latest-uk.json' with { type: 'json' };
+import amazonLatestDe from '../data/amazon-latest-de.json' with { type: 'json' };
+import amazonLatestIt from '../data/amazon-latest-it.json' with { type: 'json' };
+import amazonLatestEs from '../data/amazon-latest-es.json' with { type: 'json' };
+import amazonLatestCa from '../data/amazon-latest-ca.json' with { type: 'json' };
+import amazonLatestUs from '../data/amazon-latest-us.json' with { type: 'json' };
 import { NOEL_PRODUCT_COPY } from '../data/noelGuideI18n.mjs';
 import { fmtMarketPrice, MARKET_CONFIG } from './amazonMarket.mjs';
 
@@ -52,7 +52,10 @@ export async function catalogForMarket(market, locale) {
 			}
 			const currencyOk = !row.devise || row.devise === cfg.currency;
 			if (!releveFrais(meta.releve)) {
-				clone.priceRange = '';
+				if (cfg.showPrices && market !== 'us' && currencyOk && !clone.amazonIndispo && row.prix != null) {
+					clone.priceRange = fmtMarketPrice(row.prix, market);
+					clone.prixReleveLe = meta.releveAffichage || clone.prixReleveLe;
+				}
 			} else if (cfg.showPrices && market !== 'us' && currencyOk) {
 				if (!clone.amazonIndispo && row.prix != null) {
 					clone.priceRange = fmtMarketPrice(row.prix, market);

@@ -2,7 +2,6 @@
 import { getCollection } from 'astro:content';
 import BaseHead from '../../components/BaseHead.astro';
 import Footer from '../../components/Footer.astro';
-import FormattedDate from '../../components/FormattedDate.astro';
 import Header from '../../components/Header.astro';
 import StructuredDataBreadcrumb from '../../components/StructuredDataBreadcrumb.astro';
 import StructuredDataArticle from '../../components/StructuredDataArticle.astro';
@@ -13,6 +12,8 @@ import { resolvePageOgImageFromPath } from '../../lib/pageOgImageFromPath.mjs';
 import PageColumns from '../../components/PageColumns.astro';
 import CulturaBannerArticle from '../../components/CulturaBannerArticle.astro';
 import { UNPUBLISHED_CATEGORY_SLUGS } from '../../lib/unpublishedCategorySlugs.mjs';
+import CategoryPostGrid from '../../components/categorie/CategoryPostGrid.astro';
+import { categoryHeroAlt } from '../../lib/rxmImageAlt.mjs';
 
 export async function getStaticPaths() {
 	const posts = await getCollection('blog');
@@ -41,6 +42,8 @@ const pageDesc =
 const shouldNoIndex = false;
 const pagePubDate = new Date('2026-10-23T12:00:00+01:00');
 const pageUpdated = new Date('2026-11-18T12:00:00+01:00');
+const categoryHeroSrc = resolvePageOgImageFromPath(`/categorie/${entry.slug}/`) || withBase('/images/products/mbot.webp');
+const categoryHeroAltText = categoryHeroAlt(entry.label, 'fr');
 
 const POST_BLURBS: Record<string, string> = {
 	'mbot-mon-premier-robot-educatif': 'Premier montage et connexion mBlock — idéal après le choix du kit.',
@@ -96,6 +99,18 @@ const POST_BLURBS: Record<string, string> = {
 			.hero-cat-inner {
 				width: min(1140px, calc(100% - 2.5rem));
 				margin: 0 auto;
+			}
+			.hero-cat__visual {
+				margin: 0 0 1rem 0;
+				max-width: 22rem;
+			}
+			.hero-cat__visual img {
+				width: 100%;
+				height: auto;
+				border-radius: 12px;
+				object-fit: cover;
+				display: block;
+				border: 1px solid var(--surface-border);
 			}
 			.hero-cat .kicker {
 				margin: 0 0 0.5rem 0;
@@ -178,10 +193,20 @@ const POST_BLURBS: Record<string, string> = {
 	<body class="rxm catalog-pilot rxm-layout">
 		<Header />
 		<main>
-<PageColumns>
+<PageColumns sommaire={false}>
 			<section class="hero-cat">
 				<div class="hero-cat-inner">
 					<p class="kicker">Catégorie</p>
+					<figure class="hero-cat__visual">
+						<img
+							src={categoryHeroSrc.startsWith('http') ? categoryHeroSrc : withBase(categoryHeroSrc)}
+							alt={categoryHeroAltText}
+							width="640"
+							height="360"
+							loading="eager"
+							decoding="async"
+						/>
+					</figure>
 					<h1>{entry.label}</h1>
 					<p class="intro">
 						{entry.slug === 'mbot' && (
@@ -449,9 +474,9 @@ const POST_BLURBS: Record<string, string> = {
 							</p>
 							<img src={withBase('/images/illustrations/idees-cadeaux-robotique-noel-rentree-anniversaire.webp')} alt="Idées cadeaux robotique" width="320" height="180" loading="lazy" style="border-radius:8px;margin-bottom:0.85rem;" />
 							<ul style="margin:0;padding-left:1.2rem;line-height:1.55;">
-								<li><a href={withBase('/cadeau-robot-enfant-6-ans/')}>Cadeau robot 6 ans</a> · <a href={withBase('/cadeau-robot-enfant-8-ans/')}>8 ans</a> · <a href={withBase('/cadeau-robot-enfant-10-ans/')}>10 ans</a></li>
+								<li><a href={withBase('/quel-robot-acheter-enfant-6-ans-guide-achat/')}>Cadeau robot 6 ans</a> · <a href={withBase('/cadeau-robot-enfant-8-ans/')}>8 ans</a> · <a href={withBase('/cadeau-robot-enfant-10-ans/')}>10 ans</a></li>
 								<li><a href={withBase('/es/robot-programable-6-anos/')}>Robot 6 ans (ES)</a> · <a href={withBase('/en/educational-robot-christmas-gifts-2026/')}>Noël robots EN</a></li>
-								<li><a href={withBase('/robot-educatif-moins-de-100-euros/')}>Budget &lt; 100 €</a> · <a href={withBase('/idees-cadeaux-robotique-noel-rentree-anniversaire/')}>grille anniversaire / rentrée</a></li>
+								<li><a href={withBase('/robot-moins-de-100-euros/')}>Budget &lt; 100 €</a> · <a href={withBase('/idees-cadeaux-robotique-noel-rentree-anniversaire/')}>grille anniversaire / rentrée</a></li>
 							</ul>
 						</section>
 					)
@@ -482,7 +507,7 @@ const POST_BLURBS: Record<string, string> = {
 							>
 								<li style="border:1px solid var(--surface-border);border-radius:10px;padding:0.65rem;background:#fff;">
 									<a
-										href="https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21"
+										href="/go/az-fr-0b15bc9655/"
 										rel="sponsored nofollow noopener"
 										target="_blank"
 										style="display:flex;flex-direction:column;gap:0.4rem;text-decoration:none;color:inherit;"
@@ -501,7 +526,7 @@ const POST_BLURBS: Record<string, string> = {
 								</li>
 								<li style="border:1px solid var(--surface-border);border-radius:10px;padding:0.65rem;background:#fff;">
 									<a
-										href="https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21"
+										href="/go/az-be-07d440958e/"
 										rel="sponsored nofollow noopener"
 										target="_blank"
 										style="display:flex;flex-direction:column;gap:0.4rem;text-decoration:none;color:inherit;"
@@ -550,25 +575,14 @@ const POST_BLURBS: Record<string, string> = {
 						</section>
 					)
 				}
-				<ul class="post-list">
-					{
-						entry.posts.map((p) => (
-							<li>
-								<a href={withBase(`/${p.slug}/`)}>
-									<h2>{p.title}</h2>
-									{POST_BLURBS[p.slug] && (
-										<p class="date" style="color:rgb(var(--gray-dark));font-size:0.95rem;line-height:1.45;">
-											{POST_BLURBS[p.slug]}
-										</p>
-									)}
-									<p class="date">
-										<FormattedDate date={p.pubDate} />
-									</p>
-								</a>
-							</li>
-						))
-					}
-				</ul>
+				<CategoryPostGrid
+					posts={entry.posts.map((p) => ({
+						slug: p.slug,
+						title: p.title,
+						pubDate: p.pubDate,
+						blurb: POST_BLURBS[p.slug],
+					}))}
+				/>
 			</div>
 		</PageColumns>
 </main>

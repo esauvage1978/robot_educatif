@@ -11,6 +11,7 @@ import {
 	isGenericPythonBookQuery,
 	resolveSearchQuery,
 } from './lib/amazon-search-resolve.mjs';
+import { goPathForAsinMarket } from '../src/lib/goAmazonHref.mjs';
 
 const SEARCH_INDEX = buildSearchAsinIndex();
 
@@ -138,7 +139,8 @@ function mirror(market) {
 				if (!q || isGenericPythonBookQuery(q[1])) return full;
 				const asin = resolveSearchQuery(q[1], SEARCH_INDEX);
 				if (!asin) return full;
-				const href = `https://www.amazon.ca/dp/${encodeURIComponent(asin)}?tag=roboteducat03-20`;
+				const href = goPathForAsinMarket(asin, 'ca');
+				if (!href) return full;
 				return `<a${attrs.replace(/href="[^"]*"/, `href="${href}"`)}>`;
 			});
 		}

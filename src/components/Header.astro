@@ -5,7 +5,7 @@ import HeaderLink from './HeaderLink.astro';
 import NavGuides from './NavGuides.astro';
 import Drapeau from './Drapeau.astro';
 import { christmasGiftHref, christmasNavLabelFr } from '../lib/navSeason.mjs';
-import { findPair, frPathToFrCa, OMIT_US_HREFLANG } from '../lib/i18n.mjs';
+import { findPair, frPathToFrCa, canonicalEnUsHref } from '../lib/i18n.mjs';
 import { SMART_HOME_TOOL_PATHS } from '../lib/smartHomeToolPaths.mjs';
 import {
 	URL_CODES_ERREURS_DOMOTIQUE,
@@ -21,7 +21,7 @@ import { getSearchConfig, searchLocaleFromPath } from '../lib/siteSearch.mjs';
 const _p = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
 const isUk = _p === '/uk' || _p.startsWith('/uk/');
 const isCa = _p === '/ca' || _p.startsWith('/ca/');
-const isUs = _p === '/us' || _p.startsWith('/us/');
+const isUs = _p === '/us' || _p.startsWith('/en/');
 const isEn = (_p === '/en' || _p.startsWith('/en/')) && !isUk && !isCa && !isUs;
 const isAnglo = isEn || isUk || isCa || isUs;
 const pair = findPair(_p);
@@ -34,7 +34,7 @@ const geoFromEn = (loc: string) => {
 };
 const ukHref = pair && pair.uk ? pair.uk : geoFromEn('uk');
 const caHref = pair && pair.ca ? pair.ca : geoFromEn('ca');
-const usHref = pair && pair.us ? pair.us : OMIT_US_HREFLANG ? enHref : geoFromEn('us');
+const usHref = canonicalEnUsHref(pair, enHref);
 const isDe = _p === '/de' || _p.startsWith('/de/');
 const deHref = pair && pair.de ? pair.de : '/de/';
 const isIt = _p === '/it' || _p.startsWith('/it/');
@@ -50,7 +50,7 @@ const homeHref = isNl
 	? '/nl/'
 	: isAnglo
 		? isUs
-			? '/us/'
+			? '/en/'
 			: isUk
 				? '/uk/'
 				: isCa

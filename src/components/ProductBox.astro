@@ -5,6 +5,7 @@ import { amazonOffer, amazonSnapshot, priceMarket } from '../lib/amazonPriceStor
 import { withBase } from '../lib/siteUrl';
 import { productAffiliateHref } from '../lib/productGoUrl.mjs';
 import { productCutoutRel } from '../lib/productCutout.mjs';
+import { hasNumericPriceLabel } from '../lib/productDisplayPrice.mjs';
 import Button from './Button.astro';
 
 interface Props {
@@ -357,12 +358,16 @@ if (officialUrl && primary?.href !== officialUrl) extras.push({ href: officialUr
 				{descText && <p class="product-desc">{descText}</p>}
 				{metaBits.length > 0 && <p class="product-meta">{metaBits.join(' · ')}</p>}
 			</div>
-			<div class="product-price" data-mode={priceMode}>
-				{priceMode === 'amount' && <span class="product-price-kicker">{ui.indicative}</span>}
-				{priceMode === 'unavailable' && <span class="product-price-kicker">{ui.unavailable}</span>}
-				{priceValue && <strong class:list={['product-price-value', priceMode === 'phrase' && 'is-phrase']}>{priceValue}</strong>}
-				{checkedOn && <span class="product-price-date">{checkedOn}</span>}
-			</div>
+			{(priceMode === 'amount' || priceMode === 'unavailable' || (priceMode === 'phrase' && hasNumericPriceLabel(priceValue))) && (
+				<div class="product-price" data-mode={priceMode}>
+					{priceMode === 'amount' && <span class="product-price-kicker">{ui.indicative}</span>}
+					{priceMode === 'unavailable' && <span class="product-price-kicker">{ui.unavailable}</span>}
+					{priceValue && (priceMode === 'amount' || hasNumericPriceLabel(priceValue)) && (
+						<strong class:list={['product-price-value', priceMode === 'phrase' && 'is-phrase']}>{priceValue}</strong>
+					)}
+					{checkedOn && <span class="product-price-date">{checkedOn}</span>}
+				</div>
+			)}
 		</div>
 
 		{showProsCons && prosList.length > 0 && (

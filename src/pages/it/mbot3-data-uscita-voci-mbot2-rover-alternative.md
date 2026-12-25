@@ -60,31 +60,31 @@ Alcuni link Amazon possono generare una commissione senza costi aggiuntivi. I pr
 <tr>
 <td data-label="Prodotto"><span class="td-val"><strong>Makeblock mBot2</strong></span></td>
 <td data-label="Prezzo indicativo (ott. 2026)"><span class="td-val" data-amazon-price="1">170 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Vedi prezzo →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-it-069dc3af6b/" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" data-amazon-query="Makeblock mBot2" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Vedi prezzo →</a></span></td>
 </tr><tr>
 <td data-label="Prodotto"><span class="td-val"><strong>Makeblock mBot2 Rover</strong></span></td>
 <td data-label="Prezzo indicativo (ott. 2026)"><span class="td-val" data-amazon-price="1">Vedi il prezzo del giorno</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.it/dp/B0919F9CKS?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Vedi prezzo →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-it-069dc3af6b/" rel="sponsored nofollow noopener" target="_blank">Vedi prezzo →</a></span></td>
 </tr><tr>
 <td data-label="Prodotto"><span class="td-val"><strong>Makeblock mBot Ranger</strong></span></td>
 <td data-label="Prezzo indicativo (ott. 2026)"><span class="td-val">~159–189 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.it/dp/B07KG4JHBH?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Vedi prezzo →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-it-2277f68154/" rel="sponsored nofollow noopener" target="_blank">Vedi prezzo →</a></span></td>
 </tr><tr>
 <td data-label="Prodotto"><span class="td-val"><strong>Sphero BOLT / Mini</strong></span></td>
 <td data-label="Prezzo indicativo (ott. 2026)"><span class="td-val">~49–149 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.it/dp/B08FJ7G1TG?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Vedi prezzo →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-it-cd5b66463c/" rel="sponsored nofollow noopener" target="_blank">Vedi prezzo →</a></span></td>
 </tr><tr>
 <td data-label="Prodotto"><span class="td-val"><strong>LEGO Education STEM kit</strong></span></td>
 <td data-label="Prezzo indicativo (ott. 2026)"><span class="td-val">~200–350 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.it/dp/B07CGH8NZ7?tag=roboteducat0f-21" rel="sponsored nofollow noopener" target="_blank">Vedi prezzo →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-it-9e9361d066/" rel="sponsored nofollow noopener" target="_blank">Vedi prezzo →</a></span></td>
 </tr><tr>
 <td data-label="Prodotto"><span class="td-val"><strong>BBC micro:bit V2 Go</strong></span></td>
 <td data-label="Prezzo indicativo (ott. 2026)"><span class="td-val">~25–35 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.it/dp/B0BB949JCP?tag=roboteducat0f-21" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Vedi prezzo →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-it-2dee97cc6e/" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Vedi prezzo →</a></span></td>
 </tr><tr>
 <td data-label="Prodotto"><span class="td-val"><strong>Raspberry Pi 5 (4 GB)</strong></span></td>
 <td data-label="Prezzo indicativo (ott. 2026)"><span class="td-val" data-amazon-price="1">143,11 €</span></td>
-<td data-label="Amazon"><span class="td-val"><a href="https://www.amazon.it/dp/B0CK3L9WD3?tag=roboteducat0f-21" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Vedi prezzo →</a></span></td>
+<td data-label="Amazon"><span class="td-val"><a href="/go/az-it-36560c425d/" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" data-amazon-query="Raspberry Pi 5 (4 GB)" class="btn btn-action btn-sm" rel="nofollow sponsored noopener" target="_blank">Vedi prezzo →</a></span></td>
 </tr>
 </tbody>
 </table></div>

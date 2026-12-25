@@ -101,10 +101,10 @@ Necesitas un cerebro: la caja [Home Assistant Green](/es/domotica/home-assistant
 
 El SONOFF ZBDongle-E es un coordinador USB que funciona con ZHA o Zigbee2MQTT y tiene antena externa. El SONOFF SNZB-02D mide temperatura y humedad, tiene una pequeña pantalla y funciona con pilas. El TP-Link Tapo P110 es un enchufe Wi-Fi que mide el consumo y, al principio, se puede usar sin caja. Búsquedas en Amazon.es, para comprobar el precio actualizado y el modelo:
 
-- [Home Assistant Green](https://www.amazon.es/dp/B0CXVKSG19?tag=roboteducat07-21)
-- [SONOFF ZBDongle-E](https://www.amazon.es/dp/B0B6P22YJC?tag=roboteducat07-21)
-- [SONOFF SNZB-02D](https://www.amazon.es/dp/B0BYZP8NK2?tag=roboteducat07-21)
-- [TP-Link Tapo P110](https://www.amazon.es/dp/B0CDCLMC6W?tag=roboteducat07-21)
+- [Home Assistant Green](/go/az-es-1d841ba8de/)
+- [SONOFF ZBDongle-E](/go/az-es-2035357ee8/)
+- [SONOFF SNZB-02D](/go/az-es-41a9d730f0/)
+- [TP-Link Tapo P110](/go/az-es-14dc6be0fa/)
 
 ### Con Homey
 
@@ -127,7 +127,7 @@ Si tienes un proyecto concreto (garaje, persianas...), elige el material según 
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Zigbee o Wi-Fi al principio?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Wi-Fi: prueba sin caja (una app por marca). Zigbee: mejor con central y sensores de pila — ver <a href="/es/domotica/protocolos-domotica-zigbee-wifi-thread-matter/">protocolos</a>.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Cuántos repetidores Zigbee?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>Un enchufe o bombilla en red cada ~8–10 m ayuda; muros gruesos exigen más — mira LQI en ZHA o Zigbee2MQTT.</p></div></details>
 <details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Mezclar Sonoff, Aqara e IKEA?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p>A menudo sí en HA; comprueba cada SKU en la <a href="/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/">matriz</a> y listas ZHA/Z2M.</p></div></details>
-<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Automatizaciones de ejemplo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><a href="/es/domotica/primeras-automatizaciones-domotica/">Primeras automatizaciones</a>; panorama en la <a href="/es/domotica/empezar-domotica-guia-completa/">guía completa</a>.</p></div></details>
+<details class="gt-fold gt-fold--faq"><summary><span class="gt-fold__label">¿Automatizaciones de ejemplo?</span><span class="gt-fold__chev" aria-hidden="true"></span></summary><div class="gt-fold__answer"><p><a href="/es/domotica/primeras-automatizaciones-domotica/">Primeras automatizaciones</a>; panorama en la <a href="/es/domotica/como-empezar/">guía completa</a>.</p></div></details>
 </div>
 </section>
 

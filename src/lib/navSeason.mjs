@@ -8,7 +8,7 @@ export function christmasGiftHref(pathname) {
 	if (p === '/nl' || p.startsWith('/nl/')) return '/nl/kerstcadeau-leerrobot-2026/';
 	if (p === '/ca' || p.startsWith('/ca/')) return '/ca/educational-robot-christmas-gifts-2026/';
 	if (p === '/uk' || p.startsWith('/uk/')) return '/uk/educational-robot-christmas-gifts-2026/';
-	if (p === '/en' || p.startsWith('/en/') || p === '/us' || p.startsWith('/us/')) {
+	if (p === '/en' || p.startsWith('/en/') || p === '/us' || p.startsWith('/en/')) {
 		return '/en/educational-robot-christmas-gifts-2026/';
 	}
 	return '/robot-educatif-cadeau-noel-2026/';

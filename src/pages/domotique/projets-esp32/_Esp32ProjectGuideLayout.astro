@@ -19,6 +19,7 @@ import PageRatingWidget from '../../../components/PageRatingWidget.astro';
 import ArticleQuestionForm from '../../../components/ArticleQuestionForm.astro';
 import ShareBarVisuel from '../../../components/ShareBarVisuel.astro';
 import FollowBlock from '../../../components/FollowBlock.astro';
+import GtReadAlsoRxm from '../../../components/guide-rxm/GtReadAlsoRxm.astro';
 import { withBase } from '../../../lib/siteUrl';
 import { PROJECTS_DATE } from '../../../data/esp32Projects/shared.mjs';
 
@@ -164,22 +165,15 @@ const UI = {
 							</section>
 						)}
 
-						<section class="gt-readalso" aria-labelledby="gt-readalso-title">
-							<h2 id="gt-readalso-title" class="gt-h2">{guide.readAlsoTitle}</h2>
-							<ul class="gt-readalso__grid">
-								{guide.readAlso.map((r) => (
-									<li>
-										<a class="gt-readalso__card" href={withBase(r.href)}>
-											{r.image && (
-												<img src={withBase(r.image)} alt={r.title} width="800" height="450" loading="lazy" decoding="async" />
-											)}
-											<h3 class="gt-readalso__title">{r.title}</h3>
-											<span class="gt-readalso__text">{r.text}</span>
-										</a>
-									</li>
-								))}
-							</ul>
-						</section>
+						<GtReadAlsoRxm
+							title={guide.readAlsoTitle}
+							cards={guide.readAlso.map((r) => ({
+								href: r.href,
+								title: r.title,
+								image: r.image,
+								text: r.text,
+							}))}
+						/>
 
 						<section class="gt-engage" aria-label={UI.engage}>
 							<div class="rx-share">

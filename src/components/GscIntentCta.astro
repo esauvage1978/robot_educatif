@@ -1,6 +1,8 @@
 ---
 import ComparisonTable from './ComparisonTable.astro';
 import ProductBox from './ProductBox.astro';
+import GscIntentRxmPick from './guide-rxm/GscIntentRxmPick.astro';
+import GscIntentRxmConclusion from './guide-rxm/GscIntentRxmConclusion.astro';
 import { withBase } from '../lib/siteUrl';
 
 interface ProductRef {
@@ -26,14 +28,18 @@ interface Props {
 	noelHref?: string;
 	/** Masque les liens Cultura et partenaire des fiches (opt-in, false par défaut : rendu inchangé ailleurs). */
 	withoutPartnerShops?: boolean;
+	/** Rendu catalogue RXM (guides d’achat). */
+	rxm?: boolean;
 }
 
-const { config, phase, noelHref = '', withoutPartnerShops = false } = Astro.props;
+const { config, phase, noelHref = '', withoutPartnerShops = false, rxm = false } = Astro.props;
 const shopOverride = withoutPartnerShops ? { culturaUrl: '', partnerUrl: '' } : {};
 const { locale, market, ui, pick, table, conclusion, skipInjectTable } = config;
 ---
 
-{phase === 'pick' && pick?.length > 0 && (
+{phase === 'pick' && pick?.length > 0 && rxm ? (
+	<GscIntentRxmPick picks={pick} heading={ui.title} market={market} locale={locale} />
+) : phase === 'pick' && pick?.length > 0 ? (
 	<section class="gsc-intent-pick" aria-label={ui.title}>
 		<h2 class="gsc-intent-heading">{ui.title}</h2>
 		<div class="gsc-intent-pick-grid">
@@ -50,10 +56,10 @@ const { locale, market, ui, pick, table, conclusion, skipInjectTable } = config;
 			))}
 		</div>
 	</section>
-)}
+) : null}
 
 {phase === 'table' && !skipInjectTable && table?.length > 0 && (
-	<section class="gsc-intent-table" aria-label={ui.tableTitle}>
+	<div class:list={[rxm && 'gt-prose prose rx-prose rxm-card rxm-tablecard']}>
 		<ComparisonTable
 			market={market}
 			locale={locale}
@@ -61,10 +67,19 @@ const { locale, market, ui, pick, table, conclusion, skipInjectTable } = config;
 			products={table}
 			withoutPartnerShops={withoutPartnerShops}
 		/>
-	</section>
+	</div>
 )}
 
-{phase === 'conclusion' && conclusion?.id && (
+{phase === 'conclusion' && conclusion?.id && rxm ? (
+	<GscIntentRxmConclusion
+		productId={conclusion.id}
+		badge={conclusion.badge || ''}
+		title={ui.conclusionTitle}
+		market={market}
+		locale={locale}
+		noelHref={noelHref}
+	/>
+) : phase === 'conclusion' && conclusion?.id ? (
 	<section class="gsc-intent-conclusion" aria-labelledby="gsc-intent-conclusion-title">
 		<h2 id="gsc-intent-conclusion-title">{ui.conclusionTitle}</h2>
 		<ProductBox id={conclusion.id} productId={conclusion.id} badge={conclusion.badge || ''} lang={locale} preferLocalImage={true} {...shopOverride} />
@@ -85,7 +100,7 @@ const { locale, market, ui, pick, table, conclusion, skipInjectTable } = config;
 			</p>
 		)}
 	</section>
-)}
+) : null}
 
 <style>
 	.gsc-intent-heading {

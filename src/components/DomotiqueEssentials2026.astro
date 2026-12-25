@@ -231,7 +231,7 @@ const items = c.items.map((item) => {
 					{item.shelly && (
 						<a
 							class="re-dom-essentials-btn re-dom-essentials-btn--ghost"
-							href={amazonListingUrl({ asin: item.asin, query: item.query, market: affiliateMarket })}
+							href={item.url}
 							data-amazon-query={item.query}
 							target="_blank"
 							rel="sponsored nofollow noopener"
@@ -250,9 +250,10 @@ const items = c.items.map((item) => {
 	.re-dom-essentials-2026 {
 		margin: 1.75rem 0 2rem;
 		padding: 1.25rem 1.15rem;
-		border-radius: 14px;
-		border: 1px solid rgba(15, 118, 110, 0.35);
-		background: linear-gradient(135deg, rgba(15, 118, 110, 0.08), rgba(11, 31, 42, 0.04));
+		border-radius: var(--r-lg, 22px);
+		border: 1px solid var(--line, #e3e9f0);
+		background: var(--mint-pale, #c9f5ec);
+		box-shadow: var(--sh-sm, 0 1px 2px #101c320f);
 	}
 	.re-dom-essentials-2026 h2 {
 		font-size: clamp(1.05rem, 2.5vw, 1.35rem);
@@ -286,7 +287,8 @@ const items = c.items.map((item) => {
 		font-size: 0.95rem;
 		margin: 0;
 		line-height: 1.25;
-		color: var(--accent, #0f766e);
+		color: var(--ink, #101c32);
+		font-family: var(--f-head, 'Baloo 2', system-ui), sans-serif;
 	}
 	.re-dom-essentials-role {
 		margin: 0;
@@ -323,8 +325,8 @@ const items = c.items.map((item) => {
 	}
 	.re-dom-essentials-btn--ghost {
 		background: transparent;
-		color: #0f766e !important;
-		border: 1.5px solid #0f766e;
+		color: var(--mint-strong, #087c73) !important;
+		border: 1.5px solid var(--mint-strong, #087c73);
 	}
 	
 	

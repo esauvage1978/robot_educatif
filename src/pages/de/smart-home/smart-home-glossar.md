@@ -17,7 +17,7 @@ faqSchema:
 <section class="gt-answer">
 <div class="gt-answer__body">
 <h2 id="die-antwort-in-30-sekunden">Die Antwort in 30 Sekunden</h2>
-<p>Dieses <strong>Glossar</strong> erklärt Smart-Home-Begriffe (Hub, Zigbee, MQTT, Matter, Automatisierung…) mit je einem <strong>Beispiel aus dem Alltag</strong>. Alphabetischer Index unten — für den Pfad: <a href="/de/smart-home/smart-home-einstieg-kompletter-leitfaden/">Einstiegsleitfaden</a>.</p>
+<p>Dieses <strong>Glossar</strong> erklärt Smart-Home-Begriffe (Hub, Zigbee, MQTT, Matter, Automatisierung…) mit je einem <strong>Beispiel aus dem Alltag</strong>. Alphabetischer Index unten — für den Pfad: <a href="/de/smart-home/einstieg/">Einstiegsleitfaden</a>.</p>
 </div>
 <figure class="gt-answer__media"><img src="/images/blog-thumbnails/glossaire-domotique.webp" alt="Smart-Home-Glossar Überblick" width="960" height="540" loading="lazy" decoding="async" /></figure>
 </section>

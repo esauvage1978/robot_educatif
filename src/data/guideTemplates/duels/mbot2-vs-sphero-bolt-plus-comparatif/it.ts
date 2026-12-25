@@ -3,7 +3,7 @@ import type { GuideTemplate } from '../../types';
 export const mbot2VsSpheroIt: GuideTemplate = {
 	breadcrumb: [
 		{ label: 'Home', href: '/it/' },
-		{ label: 'Comparisons', href: '/it/comparisons/' },
+		{ label: 'Comparisons', href: '/it/miglior-robot-educativo-2027/' },
 		{ label: 'mBot2 vs Sphero BOLT+' },
 	],
 	h1: 'mBot2 vs Sphero BOLT+: which programmable robot should you buy in 2026?',
@@ -43,7 +43,7 @@ export const mbot2VsSpheroIt: GuideTemplate = {
 			icon: 'screen',
 			title: 'Software ecosystem',
 			text:
-				'Both use <strong>blocks</strong>, but mBot2 lives in <strong>mBlock 5</strong> (firmware, Python, IoT). Sphero uses <strong>Sphero Edu</strong> around the sphere — see <a href="/it/mblock-software-which-to-choose/">which mBlock software to choose</a> for Makeblock.',
+				'Both use <strong>blocks</strong>, but mBot2 lives in <strong>mBlock 5</strong> (firmware, Python, IoT). Sphero uses <strong>Sphero Edu</strong> around the sphere — see <a href="/it/software-mblock-quale-scegliere/">which mBlock software to choose</a> for Makeblock.',
 		},
 		{
 			icon: 'battery',
@@ -106,7 +106,7 @@ export const mbot2VsSpheroIt: GuideTemplate = {
 		{
 			question: 'Do both work on tablets?',
 			answerHtml:
-				'Mobile apps exist for both; for mBot2 firmware, the <strong>desktop app</strong> is most reliable — see <a href="/it/mblock-software-which-to-choose/">our software guide</a>.',
+				'Mobile apps exist for both; for mBot2 firmware, the <strong>desktop app</strong> is most reliable — see <a href="/it/software-mblock-quale-scegliere/">our software guide</a>.',
 		},
 	],
 	readAlsoTitle: 'Read also',
@@ -119,19 +119,19 @@ export const mbot2VsSpheroIt: GuideTemplate = {
 		},
 		{
 			title: 'Best robot for a 10-year-old',
-			href: '/it/best-robot-for-a-10-year-old/',
+			href: '/it/miglior-robot-educativo-2027/',
 			text: 'More age-matched ideas around mBot2.',
 			image: '/images/blog-thumbnails/quel-robot-acheter-enfant-10-ans-guide-achat.webp',
 		},
 		{
 			title: 'Which mBlock software?',
-			href: '/it/mblock-software-which-to-choose/',
+			href: '/it/software-mblock-quale-scegliere/',
 			text: 'App, browser or Python to connect mBot2.',
 			image: '/images/blog-thumbnails/logiciel-mblock-makeblock-mbot-quel-choisir.webp',
 		},
 		{
 			title: 'Programmable robot guide 2026',
-			href: '/it/best-programmable-robot-for-kids/',
+			href: '/it/miglior-robot-educativo-2027/',
 			text: 'Overview by age band.',
 			image: '/images/blog-thumbnails/meilleur-robot-programmable-enfant-2026.webp',
 		},

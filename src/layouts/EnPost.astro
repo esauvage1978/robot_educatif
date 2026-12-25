@@ -298,7 +298,7 @@ const noelHref =
 			relatedLinks={hubRelated}
 		>
 			<Fragment slot="byline">
-				<ArticleByline lang={pageLang} dateText={updated} updated={Boolean(updated)} minutes={readingMinutes} />
+				<ArticleByline variant="rxm" lang={pageLang} dateText={updated} updated={Boolean(updated)} minutes={readingMinutes} />
 			</Fragment>
 			{ill && (
 				<Fragment slot="media">
@@ -314,10 +314,10 @@ const noelHref =
 				</Fragment>
 			)}
 			<HubEssentials />
-			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" />}
-			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" />}
+			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" rxm />}
+			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" rxm />}
 			<slot />
-			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" noelHref={noelHref} />}
+			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" rxm noelHref={noelHref} />}
 			<Fragment slot="readalso">
 				<EditorialReadAlso supplementalLinks={hubRelated} />
 			</Fragment>

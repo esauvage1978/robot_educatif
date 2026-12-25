@@ -12,15 +12,18 @@ import { rehypeImageSize } from './src/lib/rehype-image-size.mjs';
 import { rehypeFaqSchema } from './src/rehype/rehype-faq-schema.mjs';
 import { rehypeFaqAccordion } from './src/rehype/rehype-faq-accordion.mjs';
 import { rehypeRxmTables } from './src/rehype/rehype-rxm-tables.mjs';
+import { rehypeDedupeQuickAnswer } from './src/rehype/rehype-dedupe-quick-answer.mjs';
+import { rehypeRxmPricePlaceholder } from './src/rehype/rehype-rxm-price-placeholder.mjs';
+import { rehypeStripLegacyProseChrome } from './src/rehype/rehype-strip-legacy-prose-chrome.mjs';
 import { remarkReadingTime } from './src/lib/remark-reading-time.mjs';
 import { normalizeAstroBase } from './src/lib/astroBase.mjs';
 import { vitePluginDevWampUrlMirror } from './src/vite/dev-wamp-url-mirror.mjs';
 import { vitePluginDevGoRedirect } from './src/vite/dev-go-redirect.mjs';
+import { vitePluginDevPagefind } from './src/vite/dev-pagefind.mjs';
 import { buildSitemapMetadata } from './src/lib/sitemapMetadata.mjs';
 import { isSearchPagePath } from './src/lib/siteSearch.mjs';
 import { excludeFromSitemap } from './src/lib/sitemapExclude.mjs';
 import { SITEMAP_REDIRECTED_PATHS } from './src/lib/sitemapRedirectedPaths.mjs';
-
 // Build metadata synchronously at config time
 const { articleDates, latestDate, domotiqueLatest } = buildSitemapMetadata();
 
@@ -46,7 +49,7 @@ export default defineConfig({
 		'/de/lernroboter-finden/': '/de/lernroboter-finder/',
 		'/nl/educatieve-robot-kiezen/': '/nl/educatieve-robot-kiezer/',
 		'/domotique/100-projets-domotique-utiles-2026/': '/domotique/configurateur-projet-domotique/',
-		'/domotique/maison-connectee-sans-cloud-100-pourcent-locale/': '/domotique/debuter-en-domotique-guide-complet/',
+		'/domotique/maison-connectee-sans-cloud-100-pourcent-locale/': '/domotique/debuter-domotique-par-ou-commencer/',
 		'/domotique/automatiser-porte-garage-homey/': '/domotique/ouvrir-porte-garage-smartphone-esp32-esphome/',
 		'/domotique/suivre-consommation-electrique-prise-connectee/': '/domotique/projets/suivi-consommation-electrique/',
 		'/domotique/volet-roulant-sans-neutral/': '/domotique/projets/volet-roulant-connecte/',
@@ -77,6 +80,9 @@ export default defineConfig({
 				rehypeFaqSchema,
 				rehypeFaqAccordion,
 				rehypeRxmTables,
+				rehypeDedupeQuickAnswer,
+				rehypeStripLegacyProseChrome,
+				rehypeRxmPricePlaceholder,
 			],
 		}),
 		sitemap({
@@ -161,10 +167,12 @@ export default defineConfig({
 			rehypeFaqSchema,
 			rehypeFaqAccordion,
 			rehypeRxmTables,
+			rehypeDedupeQuickAnswer,
+			rehypeRxmPricePlaceholder,
 		],
 	},
 	vite: {
-		plugins: [vitePluginDevWampUrlMirror(), vitePluginDevGoRedirect()],
+		plugins: [vitePluginDevWampUrlMirror(), vitePluginDevGoRedirect(), vitePluginDevPagefind()],
 		server: { strictPort: true },
 		preview: { strictPort: true },
 	},

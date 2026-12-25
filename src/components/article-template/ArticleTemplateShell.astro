@@ -1,17 +1,14 @@
 ---
 /**
- * Gabarit d'article commun (maquette validée par Emmanuel Sauvage le 29/11/2026).
- * Même mise en page que GuideArticleLayout, pour tous les articles du site, dans toutes les langues :
- * fil d'Ariane, en-tête (titre, chapeau, auteur, catégories, illustration), texte de l'article,
- * « À lire aussi » + « Sur le même sujet » (liens de l'ancienne colonne latérale), partage, notation, question.
- * Tous les blocs partagent la largeur du corps de l'article (.gt-wrap).
- * Seule la mise en page change : le texte, les encarts prix et tous les liens restent ceux du gabarit d'origine.
+ * Gabarit d'article RXM natif (réf. GuideArticleLayout catalogue / guide 5 ans).
+ * Fil d'Ariane, ph-head, méta, corps en carte rx-prose (gt-body__main), à lire aussi, engagement.
  */
 import '../../styles/guide-template.css';
 import { getCollection } from 'astro:content';
 import { resolveRelatedThumbs } from '../../lib/sidebarRelatedThumb';
 import { withBase } from '../../lib/siteUrl';
-import HeroBands from '../article/HeroBands.astro';
+import Breadcrumb from '../Breadcrumb.astro';
+import GuideRxmAtoc from '../guide-rxm/GuideRxmAtoc.astro';
 import FollowBlock from '../FollowBlock.astro';
 
 type Lang = 'fr' | 'en' | 'uk' | 'ca' | 'de' | 'es' | 'it' | 'nl';
@@ -23,16 +20,12 @@ interface Props {
 	lang?: Lang;
 	title: string;
 	description?: string;
-	/** Fil d'Ariane visible (le dernier élément est la page courante). Ignoré si le slot « breadcrumb » est fourni. */
 	crumbs?: Crumb[];
-	/** Liens de l'ancienne colonne latérale (même résolution que Sidebar variant="guide"). */
 	relatedLinks?: { title: string; href: string }[];
-	/** Classe(s) supplémentaire(s) du bloc texte (ex. prose--slug-…) */
 	proseClass?: string | false;
-	/** Classe du conteneur de texte d'origine (ex. article-content) */
 	extraProseClass?: string;
+	/** Conservé pour compat ; ignoré (toujours RXM natif). */
 	variant?: string;
-	/** Affiche le bloc suivi (aside.follow-block → rx-follow en prod). */
 	showFollow?: boolean;
 }
 
@@ -59,7 +52,6 @@ function chapeauText(raw: string | undefined, title: string, lang: Lang): string
 	return `${d} ${title}`.slice(0, 220).trim();
 }
 
-/** Libellés suivi (8 marchés) → FollowBlock accepte fr|en|de|es|it|nl ; uk/ca → en. */
 function followLangFor(lang: Lang): 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl' {
 	if (lang === 'uk' || lang === 'ca' || lang === 'en') return 'en';
 	return lang;
@@ -73,25 +65,26 @@ const {
 	relatedLinks,
 	proseClass,
 	extraProseClass,
-	variant = 'article',
 	showFollow = true,
 } = Astro.props;
 
 const lede = chapeauText(description, title, lang);
 
 const L = {
-	fr: { crumbs: "Fil d'Ariane", same: 'Sur le même sujet', engage: 'Partager, noter et poser une question' },
-	en: { crumbs: 'Breadcrumb', same: 'On the same topic', engage: 'Share, rate and ask a question' },
-	uk: { crumbs: 'Breadcrumb', same: 'On the same topic', engage: 'Share, rate and ask a question' },
-	ca: { crumbs: 'Breadcrumb', same: 'On the same topic', engage: 'Share, rate and ask a question' },
-	de: { crumbs: 'Brotkrumen-Navigation', same: 'Zum selben Thema', engage: 'Teilen, bewerten und eine Frage stellen' },
-	es: { crumbs: 'Ruta de navegación', same: 'Sobre el mismo tema', engage: 'Compartir, valorar y hacer una pregunta' },
-	it: { crumbs: 'Percorso di navigazione', same: 'Sullo stesso argomento', engage: 'Condividi, valuta e fai una domanda' },
-	nl: { crumbs: 'Kruimelpad', same: 'Over hetzelfde onderwerp', engage: 'Delen, beoordelen en een vraag stellen' },
+	fr: { crumbs: "Fil d'Ariane", same: 'Sur le même sujet', engage: 'Partager, noter et poser une question', toc: 'Sommaire', tocTog: "Sommaire de l'article" },
+	en: { crumbs: 'Breadcrumb', same: 'On the same topic', engage: 'Share, rate and ask a question', toc: 'Contents', tocTog: 'Article contents' },
+	uk: { crumbs: 'Breadcrumb', same: 'On the same topic', engage: 'Share, rate and ask a question', toc: 'Contents', tocTog: 'Article contents' },
+	ca: { crumbs: 'Breadcrumb', same: 'On the same topic', engage: 'Share, rate and ask a question', toc: 'Contents', tocTog: 'Article contents' },
+	de: { crumbs: 'Brotkrumen-Navigation', same: 'Zum selben Thema', engage: 'Teilen, bewerten und eine Frage stellen', toc: 'Inhalt', tocTog: 'Inhalt des Artikels' },
+	es: { crumbs: 'Ruta de navegación', same: 'Sobre el mismo tema', engage: 'Compartir, valorar y hacer una pregunta', toc: 'Índice', tocTog: 'Índice del artículo' },
+	it: { crumbs: 'Percorso di navigazione', same: 'Sullo stesso argomento', engage: 'Condividi, valuta e fai una domanda', toc: 'Indice', tocTog: "Indice dell'articolo" },
+	nl: { crumbs: 'Kruimelpad', same: 'Over hetzelfde onderwerp', engage: 'Delen, beoordelen en een vraag stellen', toc: 'Inhoud', tocTog: 'Inhoud van het artikel' },
 }[lang] ?? {
 	crumbs: "Fil d'Ariane",
 	same: 'Sur le même sujet',
 	engage: 'Partager, noter et poser une question',
+	toc: 'Sommaire',
+	tocTog: "Sommaire de l'article",
 };
 
 const pathname = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
@@ -105,114 +98,160 @@ const hasMedia = Astro.slots.has('media');
 const hasMeta = Astro.slots.has('meta');
 const hasBefore = Astro.slots.has('before');
 const hasEngageRow = Astro.slots.has('engage-row');
-const refonteShell = variant === 'domotique-refonte';
-const heroMedia = hasMedia && !refonteShell;
+const hasByline = Astro.slots.has('byline');
 const followLang = followLangFor(lang);
 ---
 
-<main class:list={['guide-tpl', 'guide-tpl--article', refonteShell && 'guide-tpl--refonte']} data-guide-template={`${variant}-v1`}>
-	<div class="gt-wrap">
+<main class="guide-tpl guide-tpl--article" data-guide-template="rxm-v1">
+	<div class="gt-wrap rxm-wrap">
 		{Astro.slots.has('breadcrumb') ? (
 			<slot name="breadcrumb" />
 		) : (
-			crumbs.length > 0 && (
-				<nav class="gt-breadcrumb" aria-label={L.crumbs}>
-					<ol>
-						{crumbs.map((c, i) => (
-							<li>
-								{c.href && i < crumbs.length - 1 ? (
-									<a href={withBase(c.href)}>{c.label}</a>
-								) : (
-									<span aria-current="page">{c.label}</span>
-								)}
-							</li>
-						))}
-					</ol>
-				</nav>
-			)
+			crumbs.length > 0 && <Breadcrumb items={crumbs} ariaLabel={L.crumbs} />
 		)}
 
-		{refonteShell ? (
-			<HeroBands class="gt-hero gt-hero--text gt-hero--refonte" mascot="smart-home">
-				<div class="gt-hero__text">
-					<slot name="kicker" />
-					<h1 class="gt-title">{title}</h1>
-					{lede ? <p class="gt-lede-pill">{lede}</p> : null}
-					<div class="gt-author gt-author--byline"><slot name="byline" /></div>
-					{hasMeta && (
-						<div class="gt-meta">
-							<slot name="meta" />
-						</div>
-					)}
-				</div>
-			</HeroBands>
-		) : (
-			<header class:list={['gt-hero', !heroMedia && 'gt-hero--text']}>
-				<div class="gt-hero__text">
-					<slot name="kicker" />
-					<h1 class="gt-title">{title}</h1>
-					{lede ? <p class="gt-lede">{lede}</p> : null}
-					<div class="gt-author gt-author--byline"><slot name="byline" /></div>
-					{hasMeta && (
-						<div class="gt-meta">
-							<slot name="meta" />
-						</div>
-					)}
-				</div>
-				{heroMedia && (
-					<div class="gt-hero__media">
-						<slot name="media" />
+		<div class="ph-head" role="banner">
+			<div class="ttl">
+				{Astro.slots.has('kicker') && (
+					<div class="rxm-ph-kicker">
+						<slot name="kicker" />
 					</div>
 				)}
-			</header>
-		)}
+				<h1>{title}</h1>
+				{lede ? <span class="sub">{lede}</span> : null}
+				{hasByline && (
+					<div class="by">
+						<slot name="byline" />
+					</div>
+				)}
+			</div>
+		</div>
 
-		{hasBefore && (
-			<div class="gt-before">
-				<slot name="before" />
+		{(hasMeta) && (
+			<div class="rxm-meta">
+				<div class="gt-meta">
+					<slot name="meta" />
+				</div>
 			</div>
 		)}
 
-		<div class:list={['gt-prose prose', proseClass, extraProseClass]}>
-			<slot />
+		<div class="gt-body">
+			<div class="atoc-box">
+				<div class="atoc-demo">
+					<GuideRxmAtoc title={L.toc} toggleLabel={L.tocTog} />
+					<div class="atoc-content">
+						<div class="gt-body__main wide">
+							{hasMedia && (
+								<figure class="rxm-hero-fig">
+									<slot name="media" />
+								</figure>
+							)}
+
+							{hasBefore && (
+								<div class="gt-before">
+									<slot name="before" />
+								</div>
+							)}
+
+							<div class:list={['gt-prose', 'prose', 'rx-prose', proseClass, extraProseClass]}>
+								<slot />
+							</div>
+
+							<div class="gt-readalso-slot">
+								<slot name="readalso" />
+								{related.length > 0 && (
+									<div class="gt-related" data-pagefind-ignore="all">
+										<h2 class="gt-related__title gt-h2">{L.same}</h2>
+										<ul>
+											{related.map((item) => (
+												<li>
+													<a href={withBase(item.href)}>
+														{item.imgSrc && (
+															<img
+																src={withBase(item.imgSrc)}
+																alt=""
+																width="112"
+																height="84"
+																loading="lazy"
+																decoding="async"
+															/>
+														)}
+														<span>{item.title}</span>
+													</a>
+												</li>
+											))}
+										</ul>
+									</div>
+								)}
+							</div>
+
+							<section class="gt-engage" aria-label={L.engage}>
+								{hasEngageRow && (
+									<div class="gt-engage__row">
+										<slot name="engage-row" />
+										{showFollow && <FollowBlock lang={followLang} />}
+									</div>
+								)}
+								<slot name="engage" />
+							</section>
+						</div>
+					</div>
+				</div>
+			</div>
 		</div>
-
-		<section class="gt-readalso gt-readalso--generic" aria-labelledby="gt-readalso-title">
-			<slot name="readalso" />
-			{related.length > 0 && (
-				<div class="gt-related" data-pagefind-ignore="all">
-					<h2 class="gt-related__title gt-h2">{L.same}</h2>
-					<ul>
-						{related.map((item) => (
-							<li>
-								<a href={withBase(item.href)}>
-									{item.imgSrc && (
-										<img
-											src={withBase(item.imgSrc)}
-											alt=""
-											width="112"
-											height="84"
-											loading="lazy"
-											decoding="async"
-										/>
-									)}
-									<span>{item.title}</span>
-								</a>
-							</li>
-						))}
-					</ul>
-				</div>
-			)}
-		</section>
-
-		<section class="gt-engage" aria-label={L.engage}>
-			{hasEngageRow && (
-				<div class="gt-engage__row">
-					<slot name="engage-row" />
-					{showFollow && <FollowBlock lang={followLang} />}
-				</div>
-			)}
-			<slot name="engage" />
-		</section>
 	</div>
 </main>
+
+<style is:global>
+	.catalog-pilot .guide-tpl.guide-tpl--article {
+		background: transparent;
+		color: #2b3a52;
+		padding-bottom: 2.5rem;
+	}
+	.catalog-pilot .ph-head .rxm-ph-kicker .category-badge {
+		display: inline-block;
+		margin: 0 0 0.5rem;
+		padding: 0.28rem 0.7rem;
+		font: 800 0.78rem 'Nunito', system-ui, sans-serif;
+		text-transform: uppercase;
+		letter-spacing: 0.06em;
+		background: #48e5cb;
+		color: #101c32;
+		border-radius: 999px;
+		border: 0;
+	}
+	.catalog-pilot .ph-head .by .article-byline--rxm {
+		display: inline;
+		margin: 0;
+		padding: 0;
+		border: 0;
+		box-shadow: none;
+		background: none;
+		max-width: none;
+	}
+	.catalog-pilot .ph-head .by .article-byline--rxm .article-byline__line {
+		display: inline;
+		margin: 0;
+		font-size: inherit;
+		color: inherit;
+	}
+	.catalog-pilot .ph-head .by .article-byline--rxm a {
+		color: #c8d4e5;
+		font-weight: 700;
+		text-decoration: none;
+	}
+	.catalog-pilot .ph-head .by .article-byline--rxm a:hover {
+		color: #fff;
+	}
+	.catalog-pilot .rxm-hero-fig .ai-illustration-caption {
+		position: absolute;
+		right: 10px;
+		bottom: 8px;
+		margin: 0;
+		font: 700 0.72rem 'Nunito', system-ui, sans-serif;
+		color: #fff;
+		background: rgba(16, 28, 50, 0.55);
+		border-radius: 999px;
+		padding: 3px 10px;
+	}
+</style>

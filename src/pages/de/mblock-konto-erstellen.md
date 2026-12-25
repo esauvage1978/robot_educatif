@@ -127,7 +127,7 @@ Spam prüfen; Link aus der Makeblock-Mail öffnen.
 <ul>
 <li><a href="/de/marke-makeblock/">Makeblock Marke</a></li>
 <li><a href="/de/mblock-online-ohne-installation/">mBlock online</a></li>
-<li><a hreflang="fr" href="/sinscrire-compte-mblock/">Anleitung auf Französisch</a></li>
+<li><a hreflang="fr" href="/sinscrire-sur-mblock/">Anleitung auf Französisch</a></li>
 </ul>
 <section class="gt-readalso" aria-labelledby="gt-readalso-boost">
 <h2 id="gt-readalso-boost" class="visually-hidden">Mehr lesen</h2>

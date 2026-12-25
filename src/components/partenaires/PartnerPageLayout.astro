@@ -1,10 +1,10 @@
 ---
 import '../../styles/global.css';
 import '../../styles/dark-mobile-surfaces-fix.css';
+import '../../styles/guide-template.css';
 import BaseHead from '../BaseHead.astro';
 import Footer from '../Footer.astro';
 import Header from '../Header.astro';
-import PageColumns from '../PageColumns.astro';
 import FormattedDate from '../FormattedDate.astro';
 import StructuredDataArticle from '../StructuredDataArticle.astro';
 import StructuredDataFaq from '../StructuredDataFaq.astro';
@@ -62,31 +62,33 @@ const dateLabel =
 		/>
 		<StructuredDataFaq items={faqSchema} />
 	</head>
-	<body class="rxm catalog-pilot rxm-layout">
+	<body class="rxm catalog-pilot rxm-layout rxm-partner">
 		<Header />
-		<main>
-			<PageColumns sommaire={false} readAlso={false} prose={false}>
-				<p class="pp-meta">
+		<main class="guide-tpl rxm-partner-shell">
+			<div class="gt-wrap">
+				<slot />
+				<p class="pp-meta pp-meta--foot">
 					{dateLabel}{' '}
 					<FormattedDate date={updatedDate} locale={dateLocale} /> · {ARTICLE_AUTHOR}
 				</p>
-				<slot />
-			</PageColumns>
+			</div>
 		</main>
 		<Footer />
 	</body>
 </html>
 
 <style is:global>
-	.rxm-layout .page-layout--sans-sommaire {
-		display: block;
-		width: min(1180px, 100%);
-		margin-inline: auto;
+	.catalog-pilot .guide-tpl.rxm-partner-shell {
+		background: #fff;
 	}
-	.rxm-layout .pp-meta {
-		font-size: 0.9rem;
-		color: rgb(var(--gray-dark));
-		margin: 0 0 1rem;
-		max-width: 1180px;
+
+	.rxm-partner .pp-meta--foot {
+		margin: 2.25rem 0 0.5rem;
+		padding-top: 1.25rem;
+		border-top: 1px solid rgba(15, 23, 42, 0.06);
+		font-size: 0.82rem;
+		line-height: 1.45;
+		color: #64748b;
+		font-weight: 500;
 	}
 </style>

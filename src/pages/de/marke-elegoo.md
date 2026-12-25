@@ -63,7 +63,7 @@ heroImage: "/images/products/elegoo-robot-car.webp"
 <h2 id="kaufen">Wo kaufen (Werbelinks)</h2>
 <p><strong>Preise vor Bestellung prüfen:</strong></p>
 <p>
-<a href="https://www.amazon.de/dp/B07474MMB5?tag=roboteducat00-21" rel="sponsored nofollow noopener" target="_blank">Smart Robot Car V4.0 bei Amazon.de</a> ·
+<a href="/go/az-de-0c9497fd55/" rel="sponsored nofollow noopener" target="_blank">Smart Robot Car V4.0 bei Amazon.de</a> ·
 <a href="https://www.elegoo.com/products/elegoo-smart-robot-car-kit-v-4-0" target="_blank" rel="noopener nofollow sponsored">Offizielle ELEGOO-Produktseite</a>
 </p>
 

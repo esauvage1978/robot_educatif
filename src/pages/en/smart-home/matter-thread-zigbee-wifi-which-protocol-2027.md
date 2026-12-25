@@ -114,7 +114,7 @@ Some links are affiliate links. We may earn a commission at no extra cost to you
 
 Before stacking protocols, cross-check devices in the <a href="/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/">Home Assistant / Homey / Zigbee / Matter matrix</a>.
 
-Deep dives: [100 projects](/domotique/configurateur-projet-domotique/), [local-only home](/domotique/debuter-en-domotique-guide-complet/), [Matter 1.6](/en/smart-home/matter-1-6-new-features-nfc-setup/).
+Deep dives: [100 projects](/domotique/configurateur-projet-domotique/), [local-only home](/domotique/debuter-domotique-par-ou-commencer/), [Matter 1.6](/en/smart-home/matter-1-6-new-features-nfc-setup/).
 
 ## Indicative prices (checked 19 December 2026)
 

@@ -68,7 +68,7 @@ const isIllustration = imagePath.includes('/images/illustrations/');
 const ogW = isIllustration ? '960' : '1200';
 const ogH = isIllustration ? '540' : '630';
 const hreflangAlternates = alternateLinksForPath(_p, { site: Astro.site?.toString() });
-const isUs = _p === '/us' || _p.startsWith('/us/');
+const isUs = _p === '/us' || _p.startsWith('/en/');
 const isEn = (_p === '/en' || _p.startsWith('/en/')) && !isUk && !isCa && !isUs;
 const isDe = _p === '/de' || _p.startsWith('/de/');
 const isIt = _p === '/it/' || _p.startsWith('/it/');
@@ -160,7 +160,7 @@ const isHomeFr = _p === '/' || _p === '';
 	</>
 )}
 
-<RxmAssets includeFx={isHomeFr} />
+<RxmAssets includeFx={isHomeFr || ogType === 'article'} />
 
 <script is:inline>
 	document.documentElement.dataset.theme = 'light';

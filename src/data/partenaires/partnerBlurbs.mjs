@@ -1,5 +1,12 @@
 /** Descriptions éditoriales par groupe de marque (pas d’offres inventées). */
 
+import {
+	etiquetteCategorie,
+	descriptionEditoriale,
+	partenaireOffreNumerique,
+	categoriePartenaire,
+} from './partnerEditorial.mjs';
+
 const BLURBS = {
 	narwal: {
 		fr: 'Narwal conçoit des robots aspirateurs-laveurs avec stations d’accueil automatiques, très suivis dans nos guides domotique et entretien des sols.',
@@ -83,82 +90,6 @@ const BLURBS = {
 	},
 };
 
-const KEYWORDS = [
-	[/\b(3d|maker|printer|imprim|stamp|druck)/i, 'imprimantes 3D et fabrication numérique'],
-	[/\b(robot|vacuum|aspir|saug|deebot|narwal|roomba)/i, 'robots aspirateurs, éducation ou entretien autonome'],
-	[/\b(smart|domot|homey|zigbee|wifi|shelly|meross)/i, 'domotique et objets connectés'],
-	[/\b(laser|graveur|engrav)/i, 'gravure laser et outils makers'],
-	[/\b(battery|batter|power|ecoflow|bluetti)/i, 'énergie portable et alimentation de secours'],
-];
-
-function langueUi(lang) {
-	if (lang === 'uk' || lang === 'ca' || lang === 'us') return 'en';
-	return lang in BLURBS.narwal ? lang : 'en';
-}
-
-function sujetFallback(nom, famille) {
-	const n = `${nom}`;
-	for (const [re, topic] of KEYWORDS) if (re.test(n)) return topic;
-	return famille === 'revendeur' ? 'matériel tech, robots et domotique' : 'produits tech liés à nos thèmes robots et maison connectée';
-}
-
-const ETIQUETTE_TOPIC = {
-	fr: {
-		'imprimantes 3D et fabrication numérique': 'Impression 3D & makers',
-		'robots aspirateurs, éducation ou entretien autonome': 'Robots & aspiration',
-		'domotique et objets connectés': 'Domotique & connecté',
-		'gravure laser et outils makers': 'Gravure laser & atelier',
-		'énergie portable et alimentation de secours': 'Énergie portable',
-		'matériel tech, robots et domotique': 'Tech, robots & domotique',
-		'produits tech liés à nos thèmes robots et maison connectée': 'Robots & maison connectée',
-	},
-	en: {
-		'imprimantes 3D et fabrication numérique': '3D printing & makers',
-		'robots aspirateurs, éducation ou entretien autonome': 'Robots & floor care',
-		'domotique et objets connectés': 'Smart home',
-		'gravure laser et outils makers': 'Laser & workshop tools',
-		'énergie portable et alimentation de secours': 'Portable power',
-		'matériel tech, robots et domotique': 'Tech, robots & smart home',
-		'produits tech liés à nos thèmes robots et maison connectée': 'Robots & connected home',
-	},
-	de: {
-		'imprimantes 3D et fabrication numérique': '3D-Druck & Maker',
-		'robots aspirateurs, éducation ou entretien autonome': 'Roboter & Staubsauger',
-		'domotique et objets connectés': 'Smart Home',
-		'gravure laser et outils makers': 'Laser & Werkstatt',
-		'énergie portable et alimentation de secours': 'Portable Power',
-		'matériel tech, robots et domotique': 'Tech, Roboter & Smart Home',
-		'produits tech liés à nos thèmes robots et maison connectée': 'Roboter & vernetztes Zuhause',
-	},
-	it: {
-		'imprimantes 3D et fabrication numérique': 'Stampa 3D & maker',
-		'robots aspirateurs, éducation ou entretien autonome': 'Robot & pulizia pavimenti',
-		'domotique et objets connectés': 'Smart home',
-		'gravure laser et outils makers': 'Laser & laboratorio',
-		'énergie portable et alimentation de secours': 'Energia portatile',
-		'matériel tech, robots et domotique': 'Tech, robot e domotica',
-		'produits tech liés à nos thèmes robots et maison connectée': 'Robot e casa connessa',
-	},
-	es: {
-		'imprimantes 3D et fabrication numérique': 'Impresión 3D & makers',
-		'robots aspirateurs, éducation ou entretien autonome': 'Robots & limpieza',
-		'domotique et objets connectés': 'Domótica',
-		'gravure laser et outils makers': 'Láser & taller',
-		'énergie portable et alimentation de secours': 'Energía portátil',
-		'matériel tech, robots et domotique': 'Tech, robots y domótica',
-		'produits tech liés à nos thèmes robots et maison connectée': 'Robots y hogar conectado',
-	},
-	nl: {
-		'imprimantes 3D et fabrication numérique': '3D-printen & makers',
-		'robots aspirateurs, éducation ou entretien autonome': 'Robots & vloeronderhoud',
-		'domotique et objets connectés': 'Smart home',
-		'gravure laser et outils makers': 'Laser & werkplaats',
-		'énergie portable et alimentation de secours': 'Draagbare stroom',
-		'matériel tech, robots et domotique': 'Tech, robots & domotica',
-		'produits tech liés à nos thèmes robots et maison connectée': 'Robots & slim huis',
-	},
-};
-
 const ETIQUETTE_GROUPE = {
 	amazon: {
 		fr: 'Marketplace · robots & domotique',
@@ -170,38 +101,35 @@ const ETIQUETTE_GROUPE = {
 	},
 };
 
+function langueUi(lang) {
+	if (lang === 'uk' || lang === 'ca' || lang === 'us') return 'en';
+	return lang in BLURBS.narwal ? lang : 'en';
+}
+
+function cleGroupe(partner) {
+	const g = partner.groupe || '';
+	if (BLURBS[g]) return g;
+	const base = g
+		.replace(/-(france|germany|italy|spain)$/i, '')
+		.replace(/-(fr|de|uk|us|it|es|nl|eu|ca|global)$/i, '');
+	return BLURBS[base] ? base : g;
+}
+
 /** Une ligne courte pour les cartes hub (sans répéter le pays). */
 export function etiquettePartenaire(partner, lang) {
 	const ui = langueUi(lang);
 	if (partner.groupe && ETIQUETTE_GROUPE[partner.groupe]?.[ui]) {
 		return ETIQUETTE_GROUPE[partner.groupe][ui];
 	}
-	const raw = sujetFallback(partner.nom, partner.famille);
-	const table = ETIQUETTE_TOPIC[ui] || ETIQUETTE_TOPIC.en;
-	return table[raw] || raw;
+	return etiquetteCategorie(partner, lang);
 }
-
-const SENT = {
-	fr: (nom, topic, pays) =>
-		`${nom} est un partenaire affilié du site pour le marché ${pays}. La marque est connue pour ${topic} ; les liens ci-dessous mènent vers sa boutique officielle lorsque le programme le permet.`,
-	en: (nom, topic, pays) =>
-		`${nom} is an affiliate partner on this site for the ${pays} market. The brand is known for ${topic}; the links below lead to its official store when the programme allows.`,
-	de: (nom, topic, pays) =>
-		`${nom} ist Affiliate-Partner dieser Website für den Markt ${pays}. Die Marke steht für ${topic}; die Links führen — sofern das Programm es erlaubt — in den offiziellen Shop.`,
-	it: (nom, topic, pays) =>
-		`${nom} è partner affiliato del sito per il mercato ${pays}. Il marchio è noto per ${topic}; i link sotto portano al negozio ufficiale quando il programma lo consente.`,
-	es: (nom, topic, pays) =>
-		`${nom} es socio afiliado del sitio para el mercado ${pays}. La marca es conocida por ${topic}; los enlaces llevan a la tienda oficial cuando el programa lo permite.`,
-	nl: (nom, topic, pays) =>
-		`${nom} is affiliatepartner van de site voor de markt ${pays}. Het merk staat bekend om ${topic}; de links gaan naar de officiële shop wanneer het programma dat toelaat.`,
-};
 
 export function descriptionPartenaire(partner, lang, paysLabel) {
 	const ui = langueUi(lang);
-	const g = partner.groupe;
+	const g = cleGroupe(partner);
 	if (g && BLURBS[g]?.[ui]) return BLURBS[g][ui];
 	if (g && BLURBS[g]?.en) return BLURBS[g].en;
-	const topic = sujetFallback(partner.nom, partner.famille);
-	const fn = SENT[ui] || SENT.en;
-	return fn(partner.nom, topic, paysLabel);
+	return descriptionEditoriale(partner, lang, paysLabel);
 }
+
+export { partenaireOffreNumerique, categoriePartenaire };

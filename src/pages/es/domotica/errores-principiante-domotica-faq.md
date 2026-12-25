@@ -85,7 +85,7 @@ No. Dos enchufes Wi-Fi para probar durante una semana pueden bastar. En cuanto q
 
 ### ¿Home Assistant es demasiado difícil para mí?
 
-Hay una curva de aprendizaje: las actualizaciones, el vocabulario. El [recorrido corto](/es/domotica/como-empezar/) y la [guía completa](/es/domotica/empezar-domotica-guia-completa/) te guían paso a paso. Homey sigue siendo una alternativa menos técnica.
+Hay una curva de aprendizaje: las actualizaciones, el vocabulario. El [recorrido corto](/es/domotica/como-empezar/) y la [guía completa](/es/domotica/como-empezar/) te guían paso a paso. Homey sigue siendo una alternativa menos técnica.
 
 ### ¿Se puede hacer todo solo con Matter?
 
@@ -93,7 +93,7 @@ Todavía no para todas las necesidades: el catálogo de dispositivos y la madure
 
 ### ¿Con qué sustituir una primera caja que no encaja?
 
-Si tus dispositivos hablan Zigbee o Matter, pasar a Home Assistant o a Homey es realista. La verdadera trampa son los dispositivos que dependen por completo de los servidores de su marca. De ahí la importancia de elegir bien desde el principio, con la [guía completa](/es/domotica/empezar-domotica-guia-completa/).
+Si tus dispositivos hablan Zigbee o Matter, pasar a Home Assistant o a Homey es realista. La verdadera trampa son los dispositivos que dependen por completo de los servidores de su marca. De ahí la importancia de elegir bien desde el principio, con la [guía completa](/es/domotica/como-empezar/).
 
 ### ¿Son fiables los precios «de unos tantos euros» que se encuentran en la web?
 

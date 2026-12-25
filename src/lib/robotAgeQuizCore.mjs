@@ -1,4 +1,4 @@
-import goCatalog from '../data/robot-finder-go.json';
+import goCatalog from '../data/robot-finder-go.json' with { type: 'json' };
 
 /** Quiz result id → clé dans robot-finder-go.json */
 export const QUIZ_GO_CATALOG_ID = {
@@ -85,6 +85,7 @@ export const QUIZ_UI = {
 		compare2027: 'Comparatif robots 2027',
 		compare2026: 'Édition 2026',
 		pickHint: 'Choisissez une réponse par ligne — la suggestion se met à jour tout de suite.',
+		releveLabel: 'Relevé le',
 	},
 	en: {
 		submit: 'See my recommendation',
@@ -100,6 +101,7 @@ export const QUIZ_UI = {
 		compare2027: 'Best educational robots 2027',
 		compare2026: '2026 edition',
 		pickHint: 'Pick one card per row — your suggestion updates instantly.',
+		releveLabel: 'Checked on',
 	},
 };
 

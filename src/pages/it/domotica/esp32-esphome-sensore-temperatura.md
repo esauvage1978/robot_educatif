@@ -122,9 +122,9 @@ Altri progetti simili: [10 idee ESP32 domotica](/it/domotica/progetti-esp32-domo
 
 **Amazon.it (affiliato tag roboteducat0f-21, prezzi da verificare)**
 
-- [ESP32-C6 DevKit](https://www.amazon.it/dp/B0CHKTWN7F?tag=roboteducat0f-21)
-- [DHT22](https://www.amazon.it/dp/B08SFH6C6W?tag=roboteducat0f-21)
-- [BME280](https://www.amazon.it/dp/B01M8KJ3VY?tag=roboteducat0f-21)
+- [ESP32-C6 DevKit](/go/az-it-0714cf7b6b/)
+- [DHT22](/go/az-it-bdffda3269/)
+- [BME280](/go/az-it-5153c3225b/)
 - Kit breadboard e jumper
 
 ## 2. Installare l’add-on ESPHome

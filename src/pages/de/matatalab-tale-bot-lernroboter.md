@@ -125,7 +125,7 @@ Wir haben den Tale-Bot Pro kostenlos von Matatalab erhalten, ohne Bedingungen an
 
 Der Preis schwankt je nach Zeitraum und Händler: Sieh dir am Bestelltag den im Amazon-Angebot angezeigten Preis an. Wenn du lieber beim Hersteller kaufst, schau in den offiziellen Shop auf der [Website von Matatalab](https://www.matatalab.com/) (der Online-Shop heißt heute MatataStudio), der eine beschränkte Garantie von einem Jahr nennt, die wir auf unserer [Seite zur Marke Matatalab](/de/marke-matatalab/) näher beschreiben.
 
-[Tale-Bot Pro auf Amazon.de ansehen](https://www.amazon.de/dp/B09LYTM5BC?tag=roboteducat00-21)
+[Tale-Bot Pro auf Amazon.de ansehen](/go/az-de-0e4056541f/)
 
 *Affiliate-Link: Wenn du über diesen Link kaufst, erhält die Seite eine kleine Provision, ohne Mehrkosten für dich. Gleiche vor der Bestellung Fotos und Namen des Angebots mit dem Tale-Bot **Pro** ab.*
 
@@ -133,8 +133,8 @@ Der Preis schwankt je nach Zeitraum und Händler: Sieh dir am Bestelltag den im 
 
 Der Tale-Bot Pro ist nicht der einzige Roboter, mit dem man ohne Bildschirm programmieren kann. Hier zwei weitere Ideen, ausführlicher im Ratgeber [Lernroboter mit 6 Jahren](/de/lernroboter-6-jahre/):
 
-- **Botley 2.0 (Learning Resources)**: wird mit einer Fernbedienung mit Pfeilen gesteuert, ohne App und ohne Tablet. Er kann einer schwarzen Linie folgen und ein Hindernis erkennen, was die Idee der Bedingung einführt („wenn ich auf ein Hindernis treffe, dann drehe ich ab“). Er richtet sich an Kinder ab 5 Jahren. [Botley 2.0 auf Amazon.de ansehen](https://www.amazon.de/dp/B083T5G5ZK?tag=roboteducat00-21).
-- **Code & Go Robot Mouse (Learning Resources)**: ein Brettspiel mit Labyrinth, Wänden, Tunneln und Aufgabenkarten, bei dem die Maus mit den Tasten auf ihrem Rücken programmiert wird. Eine günstige Lösung, ideal zum Spielen mit mehreren Kindern. [Code & Go Robot Mouse auf Amazon.de ansehen](https://www.amazon.de/dp/B01A5YMCH4?tag=roboteducat00-21).
+- **Botley 2.0 (Learning Resources)**: wird mit einer Fernbedienung mit Pfeilen gesteuert, ohne App und ohne Tablet. Er kann einer schwarzen Linie folgen und ein Hindernis erkennen, was die Idee der Bedingung einführt („wenn ich auf ein Hindernis treffe, dann drehe ich ab“). Er richtet sich an Kinder ab 5 Jahren. [Botley 2.0 auf Amazon.de ansehen](/go/az-de-98343f096a/).
+- **Code & Go Robot Mouse (Learning Resources)**: ein Brettspiel mit Labyrinth, Wänden, Tunneln und Aufgabenkarten, bei dem die Maus mit den Tasten auf ihrem Rücken programmiert wird. Eine günstige Lösung, ideal zum Spielen mit mehreren Kindern. [Code & Go Robot Mouse auf Amazon.de ansehen](/go/az-de-7f14859853/).
 
 Wähle den Tale-Bot Pro, wenn dein Kind Geschichten und Figuren mag, Botley, wenn du logischere Herausforderungen willst, und die Maus Code & Go, wenn du ein Geschenk mit kleinem Budget suchst, das sich Geschwister teilen können. Wenn dein Kind am Bildschirm mit bunten Blöcken programmieren möchte, ist der [mBot](/de/mbot-mein-erster-lernroboter/) ein natürlicher nächster Schritt, etwa mit 8 oder 9 Jahren.
 

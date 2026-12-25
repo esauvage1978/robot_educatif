@@ -165,19 +165,19 @@ Vous téléchargez mBlock 5 pour préparer un cadeau ou équiper un atelier ? Vo
 
 <div class="merchant-cards-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1.25rem 0;">
   <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot (v1.1 Bluetooth)</a></h3>
+    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="/go/az-fr-0b15bc9655/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot (v1.1 Bluetooth)</a></h3>
     <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Idéal dès 8 ans (blocs mBlock) · Montage environ 15 min</p>
-    <p style="margin:0 0 0.75rem;font-weight:700;"><a href="https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">Tarif indicatif : ~85–109 € (vérifier le prix du jour)</a></p>
+    <p style="margin:0 0 0.75rem;font-weight:700;"><a href="/go/az-fr-0b15bc9655/" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">Tarif indicatif : ~85–109 € (vérifier le prix du jour)</a></p>
     <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
-      <a href="https://www.amazon.fr/dp/B07XR98YYQ?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank" class="affiliate-link" data-product-id="mbot" data-placement="content" style="background:#ff9900;color:#111;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Voir le prix du jour sur Amazon</a>
+      <a href="/go/az-fr-0b15bc9655/" rel="sponsored nofollow noopener" target="_blank" class="affiliate-link" data-product-id="mbot" data-placement="content" style="background:#ff9900;color:#111;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Voir le prix du jour sur Amazon</a>
     </div>
   </div>
   <div style="border:1px solid #dce3ee;border-radius:12px;padding:1rem;background:#fff;">
-    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 (avec CyberPi Wi-Fi)</a></h3>
+    <h3 style="margin:0 0 0.35rem;font-size:1.1rem;"><a href="/go/az-be-07d440958e/" rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 (avec CyberPi Wi-Fi)</a></h3>
     <p style="margin:0 0 0.5rem;font-size:0.92rem;color:#475569;">Idéal 10–14 ans (blocs mBlock + Python) · Batterie environ 5 h</p>
-    <p style="margin:0 0 0.75rem;font-weight:700;"><a href="https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">Tarif indicatif : ~159–179 € (vérifier le prix du jour)</a></p>
+    <p style="margin:0 0 0.75rem;font-weight:700;"><a href="/go/az-be-07d440958e/" rel="sponsored nofollow noopener" target="_blank" style="color:#0f172a;text-decoration:underline;">Tarif indicatif : ~159–179 € (vérifier le prix du jour)</a></p>
     <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
-      <a href="https://www.amazon.fr/dp/B0919F9CKS?tag=manuso06-21" rel="sponsored nofollow noopener" target="_blank" class="affiliate-link" data-product-id="mbot2" data-placement="content" style="background:#ff9900;color:#111;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Voir le prix du jour sur Amazon</a>
+      <a href="/go/az-be-07d440958e/" rel="sponsored nofollow noopener" target="_blank" class="affiliate-link" data-product-id="mbot2" data-placement="content" style="background:#ff9900;color:#111;font-weight:700;padding:0.45rem 0.8rem;border-radius:8px;text-decoration:none;font-size:0.88rem;">Voir le prix du jour sur Amazon</a>
     </div>
   </div>
 </div>
