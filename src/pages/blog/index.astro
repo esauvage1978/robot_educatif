@@ -6,7 +6,7 @@ import Footer from '../../components/Footer.astro';
 import FormattedDate from '../../components/FormattedDate.astro';
 import Header from '../../components/Header.astro';
 import { articleSlugFromId } from '../../lib/articleSlug';
-import { categoryToSlug } from '../../lib/categories';
+import { categoryHref } from '../../lib/categories';
 import { resolveHeroImage } from '../../lib/contentHeroImage';
 import { resolveArticleThumbnail, getGeneratedThumbnailPath } from '../../lib/articleThumbnail';
 import { withImageVersion } from '../../lib/imageVersion';
@@ -322,7 +322,7 @@ const collectionJsonLd = {
 									{post.data.categories?.length ? (
 										<div class="post-categories">
 											{post.data.categories.map((cat) => (
-												<a href={withBase(`/categorie/${categoryToSlug(cat)}/`)}>{cat}</a>
+												<a href={withBase(categoryHref(cat))}>{cat}</a>
 											))}
 										</div>
 									) : null}

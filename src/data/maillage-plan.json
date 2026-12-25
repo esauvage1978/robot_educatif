@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-19T13:52:32.682Z",
-  "pageCount": 1305,
+  "pageCount": 1300,
   "outbound": {
     "/about/": [
       {
@@ -1344,8 +1344,8 @@
         "title": "ESPHome-OTA-Updates ohne Kabel"
       },
       {
-        "href": "/de/smart-home/einstieg/",
-        "title": "Smart Home für Einsteiger (DE, AT, CH): wo anfangen 2026?"
+        "href": "/de/vier-gewinnt-python/",
+        "title": "Vier gewinnt in Python: sechs Kapitel im Terminal"
       }
     ],
     "/de/mblock-5-installieren-windows/": [
@@ -1820,8 +1820,8 @@
         "title": "Bildungsroboter 8 12 Jahre"
       },
       {
-        "href": "/de/smart-home/einstieg/",
-        "title": "Smart Home für Einsteiger (DE, AT, CH): wo anfangen 2026?"
+        "href": "/de/lernroboter-12-jahre/",
+        "title": "Programmierroboter 12 Jahre: mBot2, ELEGOO oder Raspberry Pi 5"
       }
     ],
     "/de/python-packaging-pyproject/": [
@@ -1896,16 +1896,16 @@
     ],
     "/de/raspberry-pi-3-vs-4-vs-5/": [
       {
-        "href": "/de/smart-home/einstieg/",
-        "title": "Smart Home für Einsteiger (DE, AT, CH): wo anfangen 2026?"
-      },
-      {
         "href": "/de/kaufberater/",
         "title": "Kaufberater: programmierbare Roboter, Raspberry Pi und Smart Home"
       },
       {
         "href": "/de/mblock-online-ohne-installation/",
         "title": "mBlock online (ide.mblock.cc): programmieren ohne Installation (Tutorial)"
+      },
+      {
+        "href": "/de/lernroboter-200-500-euro/",
+        "title": "Lernroboter 200–500 €: welche lohnen sich?"
       }
     ],
     "/de/raspberry-pi-4-welcher-ram/": [
@@ -2352,8 +2352,8 @@
         "title": "ESP32-Verkabelung: GPIO, 3,3 V, Pull-up"
       },
       {
-        "href": "/de/smart-home/einstieg/",
-        "title": "Smart Home für Einsteiger (DE, AT, CH): wo anfangen 2026?"
+        "href": "/de/smart-home/heatzy-pilote-pro-test-steuerdraht-homey/",
+        "title": "Heatzy Pilote Pro im Test: Montage am Steuerdraht und Steuerung mit Homey Pro"
       }
     ],
     "/de/smart-home/home-assistant-jeedom-homey-welche-zentrale/": [
@@ -2554,16 +2554,16 @@
     ],
     "/de/smart-home/raspberry-pi-bewegungsmelder-beleuchtung/": [
       {
-        "href": "/de/smart-home/einstieg/",
-        "title": "Smart Home für Einsteiger (DE, AT, CH): wo anfangen 2026?"
-      },
-      {
         "href": "/de/smart-home/esphome-home-assistant-installieren/",
         "title": "ESPHome in Home Assistant installieren"
       },
       {
         "href": "/de/smart-home/themen/",
         "title": "Themen"
+      },
+      {
+        "href": "/de/smart-home/saugroboter-home-assistant/",
+        "title": "Saugroboter mit Home Assistant: Marken, Integration und lokale Steuerung"
       }
     ],
     "/de/smart-home/raspberry-pi-co2-scd41-home-assistant/": [
@@ -3092,12 +3092,12 @@
         "title": "Débuter en domotique : par où commencer en 2026 ?"
       },
       {
-        "href": "/domotique/code-erreur/sonoff-zbdongle-ezsp-ember-zbdongle-e/",
-        "title": "Sonoff ZBDongle-E — EZSP / pilote Ember (firmware 7.4+)"
-      },
-      {
         "href": "/domotique/code-erreur/shelly-overtemp/",
         "title": "Shelly — ERR_OVERTEMP (> 95 °C, boîte d’encastrement)"
+      },
+      {
+        "href": "/domotique/code-erreur/sonoff-zbdongle-ezsp-ember-zbdongle-e/",
+        "title": "Sonoff ZBDongle-E — EZSP / pilote Ember (firmware 7.4+)"
       }
     ],
     "/domotique/diagnostic-par-symptome/": [
@@ -3566,8 +3566,8 @@
         "title": "Python terminal game: higher or lower (mini-project)"
       },
       {
-        "href": "/en/smart-home/getting-started/",
-        "title": "Smart home for beginners (UK & US): where to start in 2026"
+        "href": "/en/smart-home/error/roborock-error-1-lds/",
+        "title": "Roborock / Dreame — Error 1 (LDS / lidar bloqué)"
       }
     ],
     "/en/best-robot-for-a-12-year-old/": [
@@ -4328,16 +4328,16 @@
     ],
     "/en/matatalab-tale-bot-educational-robot/": [
       {
-        "href": "/en/best-robot-for-a-12-year-old/",
-        "title": "Coding robot for a 12-year-old: mBot2, ELEGOO or Raspberry Pi 5"
+        "href": "/en/best-robot-for-a-10-year-old/",
+        "title": "Best robot for a 10-year-old (2026)"
       },
       {
         "href": "/en/python-todo-notebook-3-data-model/",
         "title": "Python todo notebook (3/6): the data model"
       },
       {
-        "href": "/en/smart-home/esphome-ota-updates/",
-        "title": "ESPHome OTA updates without a cable"
+        "href": "/en/best-robot-for-a-12-year-old/",
+        "title": "Coding robot for a 12-year-old: mBot2, ELEGOO or Raspberry Pi 5"
       }
     ],
     "/en/matatalab-tale-bot-faq/": [
@@ -4640,12 +4640,12 @@
         "title": "ESPHome — I2C bus NACK (capteur absent)"
       },
       {
-        "href": "/en/smart-home/getting-started/",
-        "title": "Smart home for beginners (UK & US): where to start in 2026"
-      },
-      {
         "href": "/en/smart-home/error/shelly-mdns-coiot-lost/",
         "title": "Shelly — Device offline (mDNS CoIoT & RPC WebSocket)"
+      },
+      {
+        "href": "/en/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/",
+        "title": "Matter, Thread, Zigbee or Wi-Fi in 2027: differences and which to choose"
       }
     ],
     "/en/mbot-vs-lego-robot/": [
@@ -4790,16 +4790,16 @@
     ],
     "/en/osoyoo-sport-car-v1-unboxing/": [
       {
-        "href": "/en/smart-home/getting-started/",
-        "title": "Smart home for beginners (UK & US): where to start in 2026"
-      },
-      {
         "href": "/en/smart-home/topics/",
         "title": "Topics"
       },
       {
         "href": "/en/python-intermediate-modules/",
         "title": "Intermediate Python: modules, packages, and imports"
+      },
+      {
+        "href": "/en/smart-home/error/roborock-error-13-charge/",
+        "title": "Roborock / Dreame — Error 13 (charge / contacts station)"
       }
     ],
     "/en/partners/": [
@@ -6044,8 +6044,8 @@
         "title": "Heatzy Pilote — Wi-Fi 2,4 GHz et fil pilote (Confort/Éco)"
       },
       {
-        "href": "/en/smart-home/error/aqara-p2-matter-pase-timeout/",
-        "title": "Aqara P2 — échec Matter (timeout PASE / Thread)"
+        "href": "/en/smart-home/error/z2m-no-route/",
+        "title": "Zigbee2MQTT — « No network route » / appareil injoignable"
       }
     ],
     "/en/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/": [
@@ -6528,8 +6528,8 @@
         "title": "Zigbee2MQTT — « No network route » / appareil injoignable"
       },
       {
-        "href": "/en/smart-home/error/aqara-hub-m3-matter-migration/",
-        "title": "Aqara Hub M3 — erreur migration Matter / perte capteurs Zigbee"
+        "href": "/en/smart-home/error/aqara-p2-matter-pase-timeout/",
+        "title": "Aqara P2 — échec Matter (timeout PASE / Thread)"
       }
     ],
     "/en/smart-home/install-home-assistant-raspberry-pi-5/": [
@@ -7358,12 +7358,12 @@
         "title": "Mejor dongle Zigbee para Home Assistant (2026): comparativa"
       },
       {
-        "href": "/es/domotica/como-empezar/",
-        "title": "Domótica para principiantes: ¿por dónde empezar en 2026?"
-      },
-      {
         "href": "/es/domotica/camara-vigilancia-exterior-solar-iegeek/",
         "title": "Cámara de vigilancia exterior solar: cómo elegir (ieGeek S7, ZY-C2, ZS-GX4S, ZY-G4)"
+      },
+      {
+        "href": "/es/domotica/test-gmktec-m6-ultra-servidor-domotica-home-assistant/",
+        "title": "GMKtec M6 Ultra como servidor de domótica: Home Assistant, Homey y asistente de voz local"
       }
     ],
     "/es/conecta-4-python-6-partida-completa/": [
@@ -7502,15 +7502,11 @@
         "title": "Proyectos"
       },
       {
-        "href": "/es/domotica/esp32-esphome-sensor-temperatura/",
-        "title": "Sensor de temperatura ESP32 + ESPHome para Home Assistant: tutorial completo"
+        "href": "/es/domotica/enchufes-inteligentes/",
+        "title": "Enchufes inteligentes para Home Assistant en España: guía 2026"
       }
     ],
     "/es/domotica/domotica-alquiler-sin-obras/": [
-      {
-        "href": "/es/domotica/como-empezar/",
-        "title": "Domótica para principiantes: ¿por dónde empezar en 2026?"
-      },
       {
         "href": "/es/domotica/test-homey-pro-unboxing-instalacion/",
         "title": "Prueba del Homey Pro: unboxing e instalación (parte 1)"
@@ -7518,6 +7514,10 @@
       {
         "href": "/es/domotica/que-box-domotica-elegir-principiante/",
         "title": "Qué box domótica elegir: guía para principiantes"
+      },
+      {
+        "href": "/es/domotica/proyectos-esp32-domotica/",
+        "title": "10 proyectos ESP32 para domótica con ESPHome y Home Assistant"
       }
     ],
     "/es/domotica/enchufes-inteligentes/": [
@@ -7526,12 +7526,12 @@
         "title": "Crear una cuenta de mBlock 5"
       },
       {
-        "href": "/es/domotica/robot-aspirador-menos-200-euros/",
-        "title": "Robot aspirador por menos de 200 €: selección 2026"
+        "href": "/es/domotica/esp32-esphome-sensor-temperatura/",
+        "title": "Sensor de temperatura ESP32 + ESPHome para Home Assistant: tutorial completo"
       },
       {
-        "href": "/es/domotica/raspberry-pi-co2-scd41-home-assistant/",
-        "title": "Sensor CO2 SCD41 en Raspberry Pi y Home Assistant"
+        "href": "/es/domotica/robot-aspirador-menos-200-euros/",
+        "title": "Robot aspirador por menos de 200 €: selección 2026"
       }
     ],
     "/es/domotica/error/": [
@@ -7554,12 +7554,12 @@
         "title": "Proyectos"
       },
       {
-        "href": "/es/domotica/esp32-esphome-sensor-temperatura/",
-        "title": "Sensor de temperatura ESP32 + ESPHome para Home Assistant: tutorial completo"
-      },
-      {
         "href": "/es/domotica/matter-thread-zigbee-wifi-que-protocolo-2027/",
         "title": "Matter, Thread, Zigbee o Wi-Fi en 2027: diferencias y qué protocolo elegir"
+      },
+      {
+        "href": "/es/domotica/primeros-dispositivos-domotica-comprar/",
+        "title": "Primeros dispositivos de domótica a comprar"
       }
     ],
     "/es/domotica/esp32-esphome-sensor-temperatura/": [
@@ -7740,8 +7740,8 @@
         "title": "Hogar inteligente 2027: comparativa Home Assistant, Homey, Jeedom y Alexa"
       },
       {
-        "href": "/es/domotica/como-empezar/",
-        "title": "Domótica para principiantes: ¿por dónde empezar en 2026?"
+        "href": "/es/domotica/camara-vigilancia-exterior-solar-iegeek/",
+        "title": "Cámara de vigilancia exterior solar: cómo elegir (ieGeek S7, ZY-C2, ZS-GX4S, ZY-G4)"
       }
     ],
     "/es/domotica/instalar-heatzy-pilote-radiador-hilo-piloto/": [
@@ -7750,12 +7750,12 @@
         "title": "Matter, Thread, Zigbee o Wi-Fi en 2027: diferencias y qué protocolo elegir"
       },
       {
-        "href": "/es/domotica/matriz-protocolos-hubs-costo-instalacion/",
-        "title": "Matriz Protocolos Hubs Costo Instalacion"
+        "href": "/es/domotica/errores-principiante-domotica-faq/",
+        "title": "Errores de principiante en domótica (FAQ)"
       },
       {
-        "href": "/es/domotica/",
-        "title": "Guías de domótica para el hogar en España"
+        "href": "/es/domotica/matriz-protocolos-hubs-costo-instalacion/",
+        "title": "Matriz Protocolos Hubs Costo Instalacion"
       }
     ],
     "/es/domotica/instalar-home-assistant-raspberry-pi-5/": [
@@ -7838,8 +7838,8 @@
         "title": "Matriz Compatibilidad Home Assistant Homey Zigbee Matter"
       },
       {
-        "href": "/es/domotica/errores-principiante-domotica-faq/",
-        "title": "Errores de principiante en domótica (FAQ)"
+        "href": "/es/domotica/enchufes-inteligentes/",
+        "title": "Enchufes inteligentes para Home Assistant en España: guía 2026"
       }
     ],
     "/es/domotica/primeras-automatizaciones-domotica/": [
@@ -8454,8 +8454,8 @@
         "title": "10 proyectos ESP32 para domótica con ESPHome y Home Assistant"
       },
       {
-        "href": "/es/domotica/como-empezar/",
-        "title": "Domótica para principiantes: ¿por dónde empezar en 2026?"
+        "href": "/es/raspberry-pi-5-que-ram/",
+        "title": "Raspberry Pi 5: ¿4, 8 o 16 GB? La elección correcta (2026)"
       }
     ],
     "/es/marcas/": [
@@ -8908,16 +8908,16 @@
     ],
     "/es/raspberry-pi-5-que-ram/": [
       {
-        "href": "/es/marca-raspberry-pi/",
-        "title": "Raspberry Pi: nuestra opinión sobre la marca (Pi 3, 4, 5)"
-      },
-      {
         "href": "/es/domotica/prueba-heatzy-pilote-pro-hilo-piloto-homey/",
         "title": "Prueba del Heatzy Pilote Pro: instalación con hilo piloto y control con Homey Pro"
       },
       {
         "href": "/es/domotica/que-box-domotica-elegir-principiante/",
         "title": "Qué box domótica elegir: guía para principiantes"
+      },
+      {
+        "href": "/es/mblock-bluetooth-solucion/",
+        "title": "mBlock Bluetooth: el mBot no se conecta (solución)"
       }
     ],
     "/es/regalo-navidad-robot-educativo-2026/": [
@@ -9034,16 +9034,16 @@
     ],
     "/es/robot-programable-6-anos/": [
       {
-        "href": "/es/marca-raspberry-pi/",
-        "title": "Raspberry Pi: nuestra opinión sobre la marca (Pi 3, 4, 5)"
-      },
-      {
         "href": "/es/domotica/robot-aspirador-home-assistant/",
         "title": "Robot aspirador compatible con Home Assistant: marcas e integración"
       },
       {
         "href": "/es/conecta-4-python-5-tablas/",
         "title": "Conecta 4 en Python, capítulo 5: tablas"
+      },
+      {
+        "href": "/es/robot-programable-4-anos/",
+        "title": "Robot programable para 4 años: guía 2026"
       }
     ],
     "/es/robot-programable-7-anos/": [
@@ -9070,8 +9070,8 @@
         "title": "Zigbee, Wi-Fi, Thread o Matter: qué protocolo elegir"
       },
       {
-        "href": "/es/domotica/como-empezar/",
-        "title": "Domótica para principiantes: ¿por dónde empezar en 2026?"
+        "href": "/es/crear-cuenta-mblock/",
+        "title": "Crear una cuenta de mBlock 5"
       }
     ],
     "/es/robots-educativos-10-14-anos/": [
@@ -9346,12 +9346,12 @@
         "title": "Actividad mBot: detector de intrusión"
       },
       {
-        "href": "/es/marca-raspberry-pi/",
-        "title": "Raspberry Pi: nuestra opinión sobre la marca (Pi 3, 4, 5)"
-      },
-      {
         "href": "/es/thymio-vs-mbot/",
         "title": "Thymio vs mBot: comparativa"
+      },
+      {
+        "href": "/es/domotica/puerta-garaje-smartphone-esp32-esphome/",
+        "title": "Puerta de garaje con ESP32, ESPHome y Home Assistant"
       }
     ],
     "/generateur-fiche-seance-robotique-pdf/": [
@@ -9876,8 +9876,8 @@
         "title": "Aprire un cancello elettrico dal telefono"
       },
       {
-        "href": "/it/domotica/come-iniziare/",
-        "title": "Domotica per principianti: da dove iniziare nel 2026?"
+        "href": "/it/domotica/robot-aspirapolvere-home-assistant/",
+        "title": "Robot aspirapolvere compatibile con Home Assistant: marche e integrazione"
       }
     ],
     "/it/domotica/installare-esphome-home-assistant/": [
@@ -9910,16 +9910,16 @@
     ],
     "/it/domotica/installare-home-assistant-raspberry-pi-5/": [
       {
-        "href": "/it/domotica/come-iniziare/",
-        "title": "Domotica per principianti: da dove iniziare nel 2026?"
-      },
-      {
         "href": "/it/domotica/generatore-progetto-esp32-bom/",
         "title": "Generatore Progetto Esp32 BOM"
       },
       {
         "href": "/it/domotica/prime-automazioni-domotica/",
         "title": "Prime automazioni domotica utili"
+      },
+      {
+        "href": "/it/domotica/progetti/",
+        "title": "Progetti"
       }
     ],
     "/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/": [
@@ -10726,12 +10726,12 @@
         "title": "Makeblock: il nostro parere sul marchio (mBot, mBot2)"
       },
       {
-        "href": "/it/mbot-recensione-vale-la-pena/",
-        "title": "Recensione mBot 2026: conviene comprarlo per un bambino?"
-      },
-      {
         "href": "/it/forza-quattro-python-2-visualizzazione/",
         "title": "Forza Quattro in Python, capitolo 2: visualizzazione e gravità"
+      },
+      {
+        "href": "/it/robot-programmabile-5-anni/",
+        "title": "Robot programmabile a 5 anni: guida 2026"
       }
     ],
     "/it/mblock-bluetooth-problemi/": [
@@ -10856,8 +10856,8 @@
         "title": "Errori dei principianti in domotica (FAQ)"
       },
       {
-        "href": "/it/forza-quattro-python-1-griglia/",
-        "title": "Forza Quattro in Python, capitolo 1: la griglia 6×7"
+        "href": "/it/mbot-il-mio-primo-robot-educativo/",
+        "title": "Robot mBot Makeblock: il mio primo robot educativo"
       }
     ],
     "/it/mbot3-data-uscita-voci-mbot2-rover-alternative/": [
@@ -11234,8 +11234,8 @@
         "title": "Tendenze domotica 2027: CES, mmWave, IA locale ed energia senza abbonamento"
       },
       {
-        "href": "/it/mbot-il-mio-primo-robot-educativo/",
-        "title": "Robot mBot Makeblock: il mio primo robot educativo"
+        "href": "/it/attivita-mbot-far-scorrere-testo/",
+        "title": "Attività mBot: far scorrere un testo sulla matrice LED"
       }
     ],
     "/it/ribassi-prezzo/": [
@@ -11290,8 +11290,8 @@
         "title": "mBot2 vs Sphero BOLT+: confronto 2026"
       },
       {
-        "href": "/it/mbot-il-mio-primo-robot-educativo/",
-        "title": "Robot mBot Makeblock: il mio primo robot educativo"
+        "href": "/it/domotica/zigbee2mqtt-o-zha-home-assistant/",
+        "title": "Zigbee2MQTT o ZHA: quale stack per Home Assistant?"
       }
     ],
     "/it/robot-educativi-6-9-anni/": [
@@ -12948,12 +12948,12 @@
         "title": "Programmation enfant : à quel âge commencer ?"
       },
       {
-        "href": "/domotique/debuter-domotique-par-ou-commencer/",
-        "title": "Débuter en domotique : par où commencer en 2026 ?"
-      },
-      {
         "href": "/sinscrire-sur-mblock/",
         "title": "Créer un compte mBlock 5 : inscription, e-mail et connexion"
+      },
+      {
+        "href": "/domotique/code-erreur/mqtt-lwt-unavailable/",
+        "title": "Home Assistant — entités MQTT « unavailable » (LWT)"
       }
     ],
     "/robots-educatifs-10-14-ans/": [
@@ -15056,12 +15056,12 @@
         "title": "Python avancé — typage statique avancé (typing, Protocol)"
       },
       {
-        "href": "/domotique/debuter-domotique-par-ou-commencer/",
-        "title": "Débuter en domotique : par où commencer en 2026 ?"
-      },
-      {
         "href": "/domotique/code-erreur/cyberpi-enospc-mblock/",
         "title": "CyberPi / mBot2 — OSError [Errno 28] ENOSPC (mBlock 5)"
+      },
+      {
+        "href": "/c-arduino-boucles-timing/",
+        "title": "Arduino C : boucles et timing (delay vs millis)"
       }
     ],
     "/python-puissance-4-2-affichage-gravite/": [
@@ -15200,8 +15200,8 @@
         "title": "Python avancé — packaging moderne avec pyproject.toml"
       },
       {
-        "href": "/domotique/debuter-domotique-par-ou-commencer/",
-        "title": "Débuter en domotique : par où commencer en 2026 ?"
+        "href": "/domotique/code-erreur/ha-yellow-poe-cm4/",
+        "title": "Home Assistant Yellow — PoE / CM4 ne démarre pas (LED jaune)"
       }
     ],
     "/quel-robot-acheter-enfant-6-ans-guide-achat/": [
@@ -15248,16 +15248,16 @@
     ],
     "/quel-robot-educatif-autour-de-200-euros-guide-2026/": [
       {
-        "href": "/domotique/debuter-domotique-par-ou-commencer/",
-        "title": "Débuter en domotique : par où commencer en 2026 ?"
-      },
-      {
         "href": "/domotique/rubrique/home-assistant/",
         "title": "Home Assistant : installation, Zigbee et projets Raspberry Pi"
       },
       {
         "href": "/raspberry-pi-5-quelle-version-memoire-acheter/",
         "title": "Raspberry Pi 5 : 4 Go, 8 Go ou 16 Go, lequel choisir en 2026 ?"
+      },
+      {
+        "href": "/domotique/robot-aspirateur-navigation-lidar-camera-gyroscope/",
+        "title": "Aspirateur robot navigation intelligente : LiDAR ou caméra ?"
       }
     ],
     "/quel-robot-educatif-choisir-2026/": [
@@ -15970,8 +15970,8 @@
         "title": "Homey Pro 2026 vs Homey Pro mini"
       },
       {
-        "href": "/domotique/code-erreur/sonoff-zigbee-bridge-pro-offline/",
-        "title": "Sonoff Bridge Pro — coordinateur offline (eWeLink)"
+        "href": "/domotique/code-erreur/homey-pro-red-ring-recovery/",
+        "title": "Homey Pro : recovery eMMC (anneau rouge)"
       }
     ],
     "/domotique/home-assistant-jeedom-homey-quel-systeme-choisir/": [
@@ -16102,16 +16102,16 @@
     ],
     "/domotique/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027/": [
       {
-        "href": "/domotique/code-erreur/sonoff-zigbee-bridge-pro-offline/",
-        "title": "Sonoff Bridge Pro — coordinateur offline (eWeLink)"
-      },
-      {
         "href": "/domotique/code-erreur/roborock-error-4-dust/",
         "title": "Roborock / Dreame — Error 4 (bac poussière / filtre)"
       },
       {
         "href": "/domotique/code-erreur/shelly-wifi-24/",
         "title": "Shelly — ne se connecte pas au Wi-Fi (5 GHz / mot de passe)"
+      },
+      {
+        "href": "/domotique/configurateur-projet-domotique/",
+        "title": "Configurateur Projet Domotique"
       }
     ],
     "/domotique/meilleur-dongle-zigbee-home-assistant/": [
@@ -20126,8 +20126,8 @@
         "title": "Python Mini Terminal Game"
       },
       {
-        "href": "/uk/smart-home/getting-started/",
-        "title": "Getting Started"
+        "href": "/uk/smart-home/error/roborock-error-1-lds/",
+        "title": "Roborock Error 1 LDS"
       }
     ],
     "/ca/best-robot-for-a-10-year-old/": [
@@ -20140,8 +20140,8 @@
         "title": "Python Mini Terminal Game"
       },
       {
-        "href": "/ca/smart-home/getting-started/",
-        "title": "Getting Started"
+        "href": "/ca/smart-home/error/roborock-error-1-lds/",
+        "title": "Roborock Error 1 LDS"
       }
     ],
     "/uk/best-robot-for-a-12-year-old/": [
@@ -21406,30 +21406,30 @@
     ],
     "/uk/matatalab-tale-bot-educational-robot/": [
       {
-        "href": "/uk/best-robot-for-a-12-year-old/",
-        "title": "Best Robot FOR A 12 Year OLD"
+        "href": "/uk/best-robot-for-a-10-year-old/",
+        "title": "Best Robot FOR A 10 Year OLD"
       },
       {
         "href": "/uk/python-todo-notebook-3-data-model/",
         "title": "Python Todo Notebook 3 Data Model"
       },
       {
-        "href": "/uk/smart-home/esphome-ota-updates/",
-        "title": "Esphome OTA Updates"
+        "href": "/uk/best-robot-for-a-12-year-old/",
+        "title": "Best Robot FOR A 12 Year OLD"
       }
     ],
     "/ca/matatalab-tale-bot-educational-robot/": [
       {
-        "href": "/ca/best-robot-for-a-12-year-old/",
-        "title": "Best Robot FOR A 12 Year OLD"
+        "href": "/ca/best-robot-for-a-10-year-old/",
+        "title": "Best Robot FOR A 10 Year OLD"
       },
       {
         "href": "/ca/python-todo-notebook-3-data-model/",
         "title": "Python Todo Notebook 3 Data Model"
       },
       {
-        "href": "/ca/smart-home/esphome-ota-updates/",
-        "title": "Esphome OTA Updates"
+        "href": "/ca/best-robot-for-a-12-year-old/",
+        "title": "Best Robot FOR A 12 Year OLD"
       }
     ],
     "/uk/matatalab-tale-bot-faq/": [
@@ -22012,12 +22012,12 @@
         "title": "Esphome I2C Nack"
       },
       {
-        "href": "/uk/smart-home/getting-started/",
-        "title": "Getting Started"
-      },
-      {
         "href": "/uk/smart-home/error/shelly-mdns-coiot-lost/",
         "title": "Shelly Mdns Coiot Lost"
+      },
+      {
+        "href": "/uk/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/",
+        "title": "Matter Thread Zigbee Wifi Which Protocol 2027"
       }
     ],
     "/ca/mbot-vs-codey-rocky/": [
@@ -22026,12 +22026,12 @@
         "title": "Esphome I2C Nack"
       },
       {
-        "href": "/ca/smart-home/getting-started/",
-        "title": "Getting Started"
-      },
-      {
         "href": "/ca/smart-home/error/shelly-mdns-coiot-lost/",
         "title": "Shelly Mdns Coiot Lost"
+      },
+      {
+        "href": "/ca/smart-home/matter-thread-zigbee-wifi-which-protocol-2027/",
+        "title": "Matter Thread Zigbee Wifi Which Protocol 2027"
       }
     ],
     "/uk/mbot-vs-lego-robot/": [
@@ -22232,23 +22232,19 @@
     ],
     "/uk/osoyoo-sport-car-v1-unboxing/": [
       {
-        "href": "/uk/smart-home/getting-started/",
-        "title": "Getting Started"
-      },
-      {
         "href": "/uk/smart-home/topics/",
         "title": "Topics"
       },
       {
         "href": "/uk/python-intermediate-modules/",
         "title": "Python Intermediate Modules"
+      },
+      {
+        "href": "/uk/smart-home/error/roborock-error-13-charge/",
+        "title": "Roborock Error 13 Charge"
       }
     ],
     "/ca/osoyoo-sport-car-v1-unboxing/": [
-      {
-        "href": "/ca/smart-home/getting-started/",
-        "title": "Getting Started"
-      },
       {
         "href": "/ca/smart-home/topics/",
         "title": "Topics"
@@ -22256,6 +22252,10 @@
       {
         "href": "/ca/python-intermediate-modules/",
         "title": "Python Intermediate Modules"
+      },
+      {
+        "href": "/ca/smart-home/error/roborock-error-13-charge/",
+        "title": "Roborock Error 13 Charge"
       }
     ],
     "/uk/partnership/": [
@@ -24648,8 +24648,8 @@
         "title": "Heatzy Wifi Pilot Wire"
       },
       {
-        "href": "/uk/smart-home/error/aqara-p2-matter-pase-timeout/",
-        "title": "Aqara P2 Matter Pase Timeout"
+        "href": "/uk/smart-home/error/z2m-no-route/",
+        "title": "Z2M NO Route"
       }
     ],
     "/ca/smart-home/buying-guides/": [
@@ -24662,8 +24662,8 @@
         "title": "Heatzy Wifi Pilot Wire"
       },
       {
-        "href": "/ca/smart-home/error/aqara-p2-matter-pase-timeout/",
-        "title": "Aqara P2 Matter Pase Timeout"
+        "href": "/ca/smart-home/error/z2m-no-route/",
+        "title": "Z2M NO Route"
       }
     ],
     "/uk/smart-home/compatibility-matrix-home-assistant-homey-zigbee-matter/": [

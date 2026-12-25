@@ -175,6 +175,8 @@ function patchHtml(html, publicFrPath) {
 			.replaceAll(`href='${publicFrPath}`, `href='${frCaPath}`);
 	}
 	out = out.replaceAll(`content="${publicFrPath}`, `content="${frCaPath}`);
+	// Fichiers .mblock : canonique à la racine /programmes/, pas sous /fr-ca/programmes/
+	out = out.replace(/href=(["'])\/fr-ca\/programmes\//g, 'href=$1/programmes/');
 
 	out = out.replace(/<html\b([^>]*)\blang="fr"/i, `<html$1lang="${MARKET.lang}"`);
 	out = out.replace(/("inLanguage"\s*:\s*")fr"/g, `$1${MARKET.lang}"`);

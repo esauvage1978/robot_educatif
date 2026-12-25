@@ -71,7 +71,7 @@ export const haVsHomeyProEs: GuideTemplate = {
 	readAlso: [
 		{ title: 'HA, Jeedom or Homey', href: '/es/domotica/home-assistant-jeedom-homey-que-sistema/', text: 'Hub landscape.', image: '/images/domotique/homey/homey-pro-boite.webp' },
 		{ title: 'Getting started', href: '/es/domotica/como-empezar/', text: 'First sensors and protocols.', image: '/images/products/home-assistant-green.webp' },
-		{ title: 'Homey Pro unboxing', href: '/es/domotica/test-homey-pro-deballage-installation/', text: 'Our setup diary.', image: '/images/models/homey-pro-2026.webp' },
+		{ title: 'Homey Pro unboxing', href: '/es/domotica/test-homey-pro-unboxing-instalacion/', text: 'Our setup diary.', image: '/images/models/homey-pro-2026.webp' },
 		{ title: 'Green vs Pi 5', href: '/es/domotica/home-assistant-green-vs-raspberry-pi-5/', text: 'Hardware to run HA.', image: '/images/products/home-assistant-green.webp' },
 	],
 };

@@ -70,7 +70,7 @@ export const homeyProVsMiniEs: GuideTemplate = {
 	readAlsoTitle: 'Read also',
 	readAlso: [
 		{ title: 'Homey Pro mini test', href: '/es/domotica/test-homey-pro-mini-unboxing-instalacion/', text: 'Our mini setup notes.', image: '/images/models/homey-mini.webp' },
-		{ title: 'Homey Pro unboxing', href: '/es/domotica/test-homey-pro-deballage-installation/', text: 'Big Pro setup diary.', image: '/images/models/homey-pro-2026.webp' },
+		{ title: 'Homey Pro unboxing', href: '/es/domotica/test-homey-pro-unboxing-instalacion/', text: 'Big Pro setup diary.', image: '/images/models/homey-pro-2026.webp' },
 		{ title: 'Home Assistant vs Homey', href: '/es/domotica/home-assistant-vs-homey-pro/', text: 'Cross-ecosystem choice.', image: '/images/products/home-assistant-green.webp' },
 		{ title: 'Getting started', href: '/es/domotica/como-empezar/', text: 'First sensors.', image: '/images/domotique/homey/homey-pro-boite.webp' },
 	],
