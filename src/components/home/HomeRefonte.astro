@@ -19,6 +19,7 @@ import Mascot from '../Mascot.astro';
 import ReIcon from '../icons/ReIcon.astro';
 import HomeVisualDecor from './HomeVisualDecor.astro';
 import HomeHero2 from './HomeHero2.astro';
+import { mascotAlt } from '../../lib/rxmImageAlt.mjs';
 
 export interface LatestItem {
 	href: string;
@@ -139,7 +140,7 @@ const latestAllLabel = t.latest?.all;
 					)}
 					<div class="rh__bot-mascot">
 						<div class="rh__halo" aria-hidden="true" />
-						<Mascot variant="accueil" size="xl" alt="" class="rh__mascot-xl" eager />
+						<Mascot variant="accueil" size="xl" alt={mascotAlt(lang, 'accueil')} class="rh__mascot-xl" eager />
 					</div>
 				</div>
 			</div>
@@ -273,7 +274,7 @@ const latestAllLabel = t.latest?.all;
 							<a class="rj__card rj__card--visual" href={p.href}>
 								<div class="rj__media">
 									{p.productImg ? (
-										<img src={withBase(p.img)} alt="" width="320" height="200" loading="lazy" decoding="async" />
+										<img src={withBase(p.img)} alt={p.name || p.title || 'Robot éducatif'} width="320" height="200" loading="lazy" decoding="async" />
 									) : (
 										<EdImg base={`/images/editorial/re-${p.img}`} ratio={p.edRatio || '16/10'} alt="" label={t.ill} sizes="(min-width: 1100px) 290px, (min-width: 700px) 45vw, 92vw" />
 									)}
@@ -294,7 +295,7 @@ const latestAllLabel = t.latest?.all;
 			</div>
 			{t.latest && (
 				<aside class="rnews">
-					<Mascot variant="newsletter" size="md" alt="" class="rnews__bot" />
+					<Mascot variant="newsletter" size="md" alt={mascotAlt(lang, 'newsletter')} class="rnews__bot" />
 					<h3 class="rnews__title">{t.latest.title}</h3>
 					<p class="rnews__text">{t.hero.lead}</p>
 					{latestAllHref && latestAllLabel && (

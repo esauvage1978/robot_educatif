@@ -1344,8 +1344,8 @@
         "title": "ESPHome-OTA-Updates ohne Kabel"
       },
       {
-        "href": "/de/smart-home/smart-home-einstieg-kompletter-leitfaden/",
-        "title": "Smart Home Einstieg: kompletter Leitfaden"
+        "href": "/de/smart-home/einstieg/",
+        "title": "Smart Home für Einsteiger (DE, AT, CH): wo anfangen 2026?"
       }
     ],
     "/de/mblock-5-installieren-windows/": [
@@ -1820,8 +1820,8 @@
         "title": "Bildungsroboter 8 12 Jahre"
       },
       {
-        "href": "/de/smart-home/smart-home-einstieg-kompletter-leitfaden/",
-        "title": "Smart Home Einstieg: kompletter Leitfaden"
+        "href": "/de/smart-home/einstieg/",
+        "title": "Smart Home für Einsteiger (DE, AT, CH): wo anfangen 2026?"
       }
     ],
     "/de/python-packaging-pyproject/": [
@@ -1896,8 +1896,8 @@
     ],
     "/de/raspberry-pi-3-vs-4-vs-5/": [
       {
-        "href": "/de/smart-home/smart-home-einstieg-kompletter-leitfaden/",
-        "title": "Smart Home Einstieg: kompletter Leitfaden"
+        "href": "/de/smart-home/einstieg/",
+        "title": "Smart Home für Einsteiger (DE, AT, CH): wo anfangen 2026?"
       },
       {
         "href": "/de/kaufberater/",
@@ -2352,8 +2352,8 @@
         "title": "ESP32-Verkabelung: GPIO, 3,3 V, Pull-up"
       },
       {
-        "href": "/de/smart-home/smart-home-einstieg-kompletter-leitfaden/",
-        "title": "Smart Home Einstieg: kompletter Leitfaden"
+        "href": "/de/smart-home/einstieg/",
+        "title": "Smart Home für Einsteiger (DE, AT, CH): wo anfangen 2026?"
       }
     ],
     "/de/smart-home/home-assistant-jeedom-homey-welche-zentrale/": [
@@ -2554,8 +2554,8 @@
     ],
     "/de/smart-home/raspberry-pi-bewegungsmelder-beleuchtung/": [
       {
-        "href": "/de/smart-home/smart-home-einstieg-kompletter-leitfaden/",
-        "title": "Smart Home Einstieg: kompletter Leitfaden"
+        "href": "/de/smart-home/einstieg/",
+        "title": "Smart Home für Einsteiger (DE, AT, CH): wo anfangen 2026?"
       },
       {
         "href": "/de/smart-home/esphome-home-assistant-installieren/",
@@ -2690,20 +2690,6 @@
       {
         "href": "/de/smart-home/zigbee2mqtt-oder-zha-home-assistant/",
         "title": "Zigbee2MQTT oder ZHA in Home Assistant: welche Lösung?"
-      }
-    ],
-    "/de/smart-home/smart-home-einstieg-kompletter-leitfaden/": [
-      {
-        "href": "/de/smart-home/",
-        "title": "Smart-Home-Ratgeber für Deutschland, Österreich und die Schweiz"
-      },
-      {
-        "href": "/de/smart-home/saugroboter-navigation-lidar-kamera-gyro/",
-        "title": "Saugroboter-Navigation: LiDAR, Kamera oder Gyro"
-      },
-      {
-        "href": "/de/smart-home/home-assistant-jeedom-homey-welche-zentrale/",
-        "title": "Home Assistant, Jeedom, Homey: FHEM-Alternative und welche Smart-Home-Zentrale?"
       }
     ],
     "/de/smart-home/smart-home-glossar/": [
@@ -3580,8 +3566,8 @@
         "title": "Python terminal game: higher or lower (mini-project)"
       },
       {
-        "href": "/en/smart-home/begin-smart-home-complete-guide/",
-        "title": "Begin smart home: the complete beginner guide"
+        "href": "/en/smart-home/getting-started/",
+        "title": "Smart home for beginners (UK & US): where to start in 2026"
       }
     ],
     "/en/best-robot-for-a-12-year-old/": [
@@ -4654,8 +4640,8 @@
         "title": "ESPHome — I2C bus NACK (capteur absent)"
       },
       {
-        "href": "/en/smart-home/begin-smart-home-complete-guide/",
-        "title": "Begin smart home: the complete beginner guide"
+        "href": "/en/smart-home/getting-started/",
+        "title": "Smart home for beginners (UK & US): where to start in 2026"
       },
       {
         "href": "/en/smart-home/error/shelly-mdns-coiot-lost/",
@@ -4804,8 +4790,8 @@
     ],
     "/en/osoyoo-sport-car-v1-unboxing/": [
       {
-        "href": "/en/smart-home/begin-smart-home-complete-guide/",
-        "title": "Begin smart home: the complete beginner guide"
+        "href": "/en/smart-home/getting-started/",
+        "title": "Smart home for beginners (UK & US): where to start in 2026"
       },
       {
         "href": "/en/smart-home/topics/",
@@ -6034,20 +6020,6 @@
         "title": "mBot — moteur qui tourne à l’envers"
       }
     ],
-    "/en/smart-home/begin-smart-home-complete-guide/": [
-      {
-        "href": "/en/best-robot-for-a-10-year-old/",
-        "title": "Best robot for a 10-year-old (2026)"
-      },
-      {
-        "href": "/en/smart-home/raspberry-pi-pir-motion-sensor-lighting/",
-        "title": "Raspberry Pi PIR motion sensor for Home Assistant lighting"
-      },
-      {
-        "href": "/en/smart-home/gmktec-m6-ultra-home-assistant-server/",
-        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
-      }
-    ],
     "/en/smart-home/best-zigbee-dongle-home-assistant/": [
       {
         "href": "/en/smart-home/smart-home-trends-2027-ces-mmwave-local-ai-energy/",
@@ -6222,20 +6194,6 @@
       {
         "href": "/en/smart-home/raspberry-pi-pir-motion-sensor-lighting/",
         "title": "Raspberry Pi PIR motion sensor for Home Assistant lighting"
-      }
-    ],
-    "/en/smart-home/esp32-smart-home-projects/": [
-      {
-        "href": "/en/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
-        "title": "Heatzy Pilote vs Heatzy Pilote Pro: which pilot-wire module to choose?"
-      },
-      {
-        "href": "/en/smart-home/error/mqtt-lwt-unavailable/",
-        "title": "Home Assistant — entités MQTT « unavailable » (LWT)"
-      },
-      {
-        "href": "/en/smart-home/getting-started-guides/",
-        "title": "Getting started in home automation: beginner guides hub"
       }
     ],
     "/en/smart-home/esp32-wiring-gpio-basics/": [
@@ -7400,8 +7358,8 @@
         "title": "Mejor dongle Zigbee para Home Assistant (2026): comparativa"
       },
       {
-        "href": "/es/domotica/empezar-domotica-guia-completa/",
-        "title": "Empezar en domótica: guía completa"
+        "href": "/es/domotica/como-empezar/",
+        "title": "Domótica para principiantes: ¿por dónde empezar en 2026?"
       },
       {
         "href": "/es/domotica/camara-vigilancia-exterior-solar-iegeek/",
@@ -7550,8 +7508,8 @@
     ],
     "/es/domotica/domotica-alquiler-sin-obras/": [
       {
-        "href": "/es/domotica/empezar-domotica-guia-completa/",
-        "title": "Empezar en domótica: guía completa"
+        "href": "/es/domotica/como-empezar/",
+        "title": "Domótica para principiantes: ¿por dónde empezar en 2026?"
       },
       {
         "href": "/es/domotica/test-homey-pro-unboxing-instalacion/",
@@ -7560,20 +7518,6 @@
       {
         "href": "/es/domotica/que-box-domotica-elegir-principiante/",
         "title": "Qué box domótica elegir: guía para principiantes"
-      }
-    ],
-    "/es/domotica/empezar-domotica-guia-completa/": [
-      {
-        "href": "/es/domotica/proyectos/",
-        "title": "Proyectos"
-      },
-      {
-        "href": "/es/domotica/home-assistant-jeedom-homey-que-sistema/",
-        "title": "Home Assistant, Jeedom, Homey o caja comercial: ¿qué «cerebro» para la domótica?"
-      },
-      {
-        "href": "/es/domotica/respaldo-electrico-home-assistant/",
-        "title": "Respaldo eléctrico Home Assistant: SAI, estación y NUT"
       }
     ],
     "/es/domotica/enchufes-inteligentes/": [
@@ -7796,8 +7740,8 @@
         "title": "Hogar inteligente 2027: comparativa Home Assistant, Homey, Jeedom y Alexa"
       },
       {
-        "href": "/es/domotica/empezar-domotica-guia-completa/",
-        "title": "Empezar en domótica: guía completa"
+        "href": "/es/domotica/como-empezar/",
+        "title": "Domótica para principiantes: ¿por dónde empezar en 2026?"
       }
     ],
     "/es/domotica/instalar-heatzy-pilote-radiador-hilo-piloto/": [
@@ -8510,8 +8454,8 @@
         "title": "10 proyectos ESP32 para domótica con ESPHome y Home Assistant"
       },
       {
-        "href": "/es/domotica/empezar-domotica-guia-completa/",
-        "title": "Empezar en domótica: guía completa"
+        "href": "/es/domotica/como-empezar/",
+        "title": "Domótica para principiantes: ¿por dónde empezar en 2026?"
       }
     ],
     "/es/marcas/": [
@@ -9126,8 +9070,8 @@
         "title": "Zigbee, Wi-Fi, Thread o Matter: qué protocolo elegir"
       },
       {
-        "href": "/es/domotica/empezar-domotica-guia-completa/",
-        "title": "Empezar en domótica: guía completa"
+        "href": "/es/domotica/como-empezar/",
+        "title": "Domótica para principiantes: ¿por dónde empezar en 2026?"
       }
     ],
     "/es/robots-educativos-10-14-anos/": [
@@ -9728,16 +9672,16 @@
     ],
     "/it/domotica/come-iniziare/": [
       {
-        "href": "/it/domotica/iniziare-domotica-guida-completa/",
-        "title": "Iniziare la domotica: guida completa"
-      },
-      {
         "href": "/it/domotica/casa-intelligente-2027-home-assistant-homey-jeedom-alexa/",
         "title": "Casa intelligente 2027: confronto Home Assistant, Homey, Jeedom e Alexa"
       },
       {
         "href": "/it/domotica/temi/",
         "title": "Temi"
+      },
+      {
+        "href": "/it/domotica/matrice-compatibilita-home-assistant-homey-zigbee-matter/",
+        "title": "Matrice Compatibilita Home Assistant Homey Zigbee Matter"
       }
     ],
     "/it/domotica/domotica-in-affitto-senza-lavori/": [
@@ -9932,22 +9876,8 @@
         "title": "Aprire un cancello elettrico dal telefono"
       },
       {
-        "href": "/it/domotica/iniziare-domotica-guida-completa/",
-        "title": "Iniziare la domotica: guida completa"
-      }
-    ],
-    "/it/domotica/iniziare-domotica-guida-completa/": [
-      {
-        "href": "/it/domotica/prese-smart/",
-        "title": "Prese smart per Home Assistant in Italia: guida 2026"
-      },
-      {
-        "href": "/it/domotica/robot-aspirapolvere-sotto-200-euro/",
-        "title": "Robot aspirapolvere sotto 200 euro: la nostra selezione 2026"
-      },
-      {
-        "href": "/it/domotica/zigbee2mqtt-o-zha-home-assistant/",
-        "title": "Zigbee2MQTT o ZHA: quale stack per Home Assistant?"
+        "href": "/it/domotica/come-iniziare/",
+        "title": "Domotica per principianti: da dove iniziare nel 2026?"
       }
     ],
     "/it/domotica/installare-esphome-home-assistant/": [
@@ -9980,8 +9910,8 @@
     ],
     "/it/domotica/installare-home-assistant-raspberry-pi-5/": [
       {
-        "href": "/it/domotica/iniziare-domotica-guida-completa/",
-        "title": "Iniziare la domotica: guida completa"
+        "href": "/it/domotica/come-iniziare/",
+        "title": "Domotica per principianti: da dove iniziare nel 2026?"
       },
       {
         "href": "/it/domotica/generatore-progetto-esp32-bom/",
@@ -13018,8 +12948,8 @@
         "title": "Programmation enfant : à quel âge commencer ?"
       },
       {
-        "href": "/domotique/debuter-en-domotique-guide-complet/",
-        "title": "Débuter en domotique : le guide complet"
+        "href": "/domotique/debuter-domotique-par-ou-commencer/",
+        "title": "Débuter en domotique : par où commencer en 2026 ?"
       },
       {
         "href": "/sinscrire-sur-mblock/",
@@ -15126,8 +15056,8 @@
         "title": "Python avancé — typage statique avancé (typing, Protocol)"
       },
       {
-        "href": "/domotique/debuter-en-domotique-guide-complet/",
-        "title": "Débuter en domotique : le guide complet"
+        "href": "/domotique/debuter-domotique-par-ou-commencer/",
+        "title": "Débuter en domotique : par où commencer en 2026 ?"
       },
       {
         "href": "/domotique/code-erreur/cyberpi-enospc-mblock/",
@@ -15270,8 +15200,8 @@
         "title": "Python avancé — packaging moderne avec pyproject.toml"
       },
       {
-        "href": "/domotique/debuter-en-domotique-guide-complet/",
-        "title": "Débuter en domotique : le guide complet"
+        "href": "/domotique/debuter-domotique-par-ou-commencer/",
+        "title": "Débuter en domotique : par où commencer en 2026 ?"
       }
     ],
     "/quel-robot-acheter-enfant-6-ans-guide-achat/": [
@@ -15318,8 +15248,8 @@
     ],
     "/quel-robot-educatif-autour-de-200-euros-guide-2026/": [
       {
-        "href": "/domotique/debuter-en-domotique-guide-complet/",
-        "title": "Débuter en domotique : le guide complet"
+        "href": "/domotique/debuter-domotique-par-ou-commencer/",
+        "title": "Débuter en domotique : par où commencer en 2026 ?"
       },
       {
         "href": "/domotique/rubrique/home-assistant/",
@@ -15930,20 +15860,6 @@
       {
         "href": "/domotique/code-erreur/shelly-offline/",
         "title": "Shelly — « Device offline » / injoignable"
-      }
-    ],
-    "/domotique/debuter-en-domotique-guide-complet/": [
-      {
-        "href": "/domotique/home-assistant-green-vs-raspberry-pi-5/",
-        "title": "Home Assistant Green vs Raspberry Pi 5 : lequel choisir en 2026 ?"
-      },
-      {
-        "href": "/domotique/code-erreur/homey-zigbee-full/",
-        "title": "Homey Pro / Mini — « Zigbee network full »"
-      },
-      {
-        "href": "/domotique/secours-electrique-home-assistant-onduleur-station-ecoflow-shelly/",
-        "title": "Secours électrique domotique (Home Assistant, Homey, box Internet) : calculer l'autonomie réelle et automatiser sur coupure avec Shelly et station EcoFlow / ALLPOWERS"
       }
     ],
     "/domotique/domotique-location-sans-travaux/": [
@@ -20210,8 +20126,8 @@
         "title": "Python Mini Terminal Game"
       },
       {
-        "href": "/uk/smart-home/begin-smart-home-complete-guide/",
-        "title": "Begin Smart Home Complete Guide"
+        "href": "/uk/smart-home/getting-started/",
+        "title": "Getting Started"
       }
     ],
     "/ca/best-robot-for-a-10-year-old/": [
@@ -20224,8 +20140,8 @@
         "title": "Python Mini Terminal Game"
       },
       {
-        "href": "/ca/smart-home/begin-smart-home-complete-guide/",
-        "title": "Begin Smart Home Complete Guide"
+        "href": "/ca/smart-home/getting-started/",
+        "title": "Getting Started"
       }
     ],
     "/uk/best-robot-for-a-12-year-old/": [
@@ -22096,8 +22012,8 @@
         "title": "Esphome I2C Nack"
       },
       {
-        "href": "/uk/smart-home/begin-smart-home-complete-guide/",
-        "title": "Begin Smart Home Complete Guide"
+        "href": "/uk/smart-home/getting-started/",
+        "title": "Getting Started"
       },
       {
         "href": "/uk/smart-home/error/shelly-mdns-coiot-lost/",
@@ -22110,8 +22026,8 @@
         "title": "Esphome I2C Nack"
       },
       {
-        "href": "/ca/smart-home/begin-smart-home-complete-guide/",
-        "title": "Begin Smart Home Complete Guide"
+        "href": "/ca/smart-home/getting-started/",
+        "title": "Getting Started"
       },
       {
         "href": "/ca/smart-home/error/shelly-mdns-coiot-lost/",
@@ -22316,8 +22232,8 @@
     ],
     "/uk/osoyoo-sport-car-v1-unboxing/": [
       {
-        "href": "/uk/smart-home/begin-smart-home-complete-guide/",
-        "title": "Begin Smart Home Complete Guide"
+        "href": "/uk/smart-home/getting-started/",
+        "title": "Getting Started"
       },
       {
         "href": "/uk/smart-home/topics/",
@@ -22330,8 +22246,8 @@
     ],
     "/ca/osoyoo-sport-car-v1-unboxing/": [
       {
-        "href": "/ca/smart-home/begin-smart-home-complete-guide/",
-        "title": "Begin Smart Home Complete Guide"
+        "href": "/ca/smart-home/getting-started/",
+        "title": "Getting Started"
       },
       {
         "href": "/ca/smart-home/topics/",
@@ -24694,34 +24610,6 @@
         "title": "Mbot Motor Reverse"
       }
     ],
-    "/uk/smart-home/begin-smart-home-complete-guide/": [
-      {
-        "href": "/uk/best-robot-for-a-10-year-old/",
-        "title": "Best Robot FOR A 10 Year OLD"
-      },
-      {
-        "href": "/uk/smart-home/raspberry-pi-pir-motion-sensor-lighting/",
-        "title": "Raspberry PI PIR Motion Sensor Lighting"
-      },
-      {
-        "href": "/uk/smart-home/gmktec-m6-ultra-home-assistant-server/",
-        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
-      }
-    ],
-    "/ca/smart-home/begin-smart-home-complete-guide/": [
-      {
-        "href": "/ca/best-robot-for-a-10-year-old/",
-        "title": "Best Robot FOR A 10 Year OLD"
-      },
-      {
-        "href": "/ca/smart-home/raspberry-pi-pir-motion-sensor-lighting/",
-        "title": "Raspberry PI PIR Motion Sensor Lighting"
-      },
-      {
-        "href": "/ca/smart-home/gmktec-m6-ultra-home-assistant-server/",
-        "title": "GMKtec M6 Ultra as a home-automation server: Home Assistant, Homey and a local voice assistant"
-      }
-    ],
     "/uk/smart-home/best-zigbee-dongle-home-assistant/": [
       {
         "href": "/uk/smart-home/smart-home-trends-2027-ces-mmwave-local-ai-energy/",
@@ -24972,34 +24860,6 @@
       {
         "href": "/ca/smart-home/error/ha-setup-failed-integration/",
         "title": "HA Setup Failed Integration"
-      }
-    ],
-    "/uk/smart-home/esp32-smart-home-projects/": [
-      {
-        "href": "/uk/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
-        "title": "Heatzy Pilote vs Heatzy Pilote Pro: which pilot-wire module to choose?"
-      },
-      {
-        "href": "/uk/smart-home/error/mqtt-lwt-unavailable/",
-        "title": "Mqtt LWT Unavailable"
-      },
-      {
-        "href": "/uk/smart-home/getting-started-guides/",
-        "title": "Getting Started Guides"
-      }
-    ],
-    "/ca/smart-home/esp32-smart-home-projects/": [
-      {
-        "href": "/ca/smart-home/heatzy-pilote-vs-heatzy-pilote-pro/",
-        "title": "Heatzy Pilote vs Heatzy Pilote Pro: which pilot-wire module to choose?"
-      },
-      {
-        "href": "/ca/smart-home/error/mqtt-lwt-unavailable/",
-        "title": "Mqtt LWT Unavailable"
-      },
-      {
-        "href": "/ca/smart-home/getting-started-guides/",
-        "title": "Getting Started Guides"
       }
     ],
     "/uk/smart-home/esp32-wiring-gpio-basics/": [
@@ -29570,7 +29430,7 @@
     ]
   },
   "stats": {
-    "pagesWithSupplement": 1917,
+    "pagesWithSupplement": 1907,
     "b09InKnown": 72
   }
 }

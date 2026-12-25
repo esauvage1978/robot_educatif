@@ -22,6 +22,7 @@ import {
 } from '../src/lib/maillagePageTitles.mjs';
 import { getAllCatalogEntries } from '../src/data/unifiedErrorCatalog.mjs';
 import { B09_ORPHAN_PATHS } from '../src/data/b09-orphan-paths.mjs';
+import { DEBUTER_GUIDE_INTERNAL_REPLACEMENTS } from '../src/lib/debuterGuideRedirectPaths.mjs';
 
 const MIN_BLOCK_LINKS = 3;
 const MAX_BLOCK_LINKS = 5;
@@ -73,6 +74,12 @@ const B09_REDIRECT_CANONICAL = new Map(
 		'/uk/best-screen-free-coding-toys/': '/uk/best-robot-for-a-6-year-old/',
 	}).map(([a, b]) => [normalizePath(a), normalizePath(b)]),
 );
+for (const [from, to] of DEBUTER_GUIDE_INTERNAL_REPLACEMENTS) {
+	B09_REDIRECT_CANONICAL.set(normalizePath(from), normalizePath(to));
+	if (from.startsWith('/domotique/')) {
+		B09_REDIRECT_CANONICAL.set(normalizePath(`/fr-ca${from}`), normalizePath(to));
+	}
+}
 
 const ACCESSORIES_PATHS = new Map(
 	[
@@ -199,8 +206,13 @@ function resolvePageTitle(page) {
 	return titleForPath(page.path, '');
 }
 
-function linkEntry(href, titleByPath) {
+function canonicalMaillagePath(href) {
 	const path = normalizeMaillageHref(normalizePath(href));
+	return B09_REDIRECT_CANONICAL.get(path) || path;
+}
+
+function linkEntry(href, titleByPath) {
+	const path = canonicalMaillagePath(href);
 	return { href: path, title: titleByPath.get(path) || titleForPath(path) };
 }
 
@@ -391,7 +403,7 @@ function ensureOutbound(pagePath, targets) {
 	if (!outbound[pagePath]) outbound[pagePath] = [];
 	const existing = new Set(outbound[pagePath].map((t) => t.href));
 	for (const t of targets) {
-		t.href = normalizeMaillageHref(t.href);
+		t.href = canonicalMaillagePath(t.href);
 		if (isInvalidAnchorTitle(t.title)) {
 			t.title = titleForPath(t.href);
 		}
@@ -601,6 +613,12 @@ topUpExpanded(expanded);
 
 collapseIndexOutbound(expanded);
 collapseIndexOutbound(outbound);
+
+/** Ne pas injecter de maillage sur les URLs « loser » (301 vers canonique). */
+for (const from of B09_REDIRECT_CANONICAL.keys()) {
+	delete expanded[from];
+	delete outbound[from];
+}
 
 assertValidAnchorTitles(expanded);
 

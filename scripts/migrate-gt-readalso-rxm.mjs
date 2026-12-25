@@ -50,7 +50,7 @@ function buildRxmSection(title, cards, id = 'gt-readalso-title') {
 	const items = cards
 		.map((c) => {
 			const img = c.image || '/images/mascotte/b0t-idee.webp';
-			return `<a class="ac" href="${escapeHtml(c.href)}"><div class="ac-cover"><img src="${escapeHtml(img)}" alt="" width="1200" height="630" loading="lazy" decoding="async" data-nozoom /></div><div class="ac-body"><h3>${escapeHtml(c.title)}</h3></div></a>`;
+			return `<a class="ac" href="${escapeHtml(c.href)}"><div class="ac-cover"><img src="${escapeHtml(img)}" alt="${escapeHtml(c.title)}" width="1200" height="630" loading="lazy" decoding="async" data-nozoom /></div><div class="ac-body"><h3>${escapeHtml(c.title)}</h3></div></a>`;
 		})
 		.join('');
 	return `<section class="gt-readalso rx ${raClass}" aria-labelledby="${id}" data-pagefind-ignore="all"><h2 class="st" id="${id}"><span class="st-bubble"><svg viewBox="0 0 24 24" overflow="visible" aria-hidden="true"><use width="24" height="24" href="#rxc-ti-robot" /></svg></span><span class="st-band">${escapeHtml(title)}</span><svg class="sparks" viewBox="0 0 20 28" aria-hidden="true"><use href="#rxc-ti-sparks" /></svg></h2><div class="ac-grid">${items}</div></section>`;

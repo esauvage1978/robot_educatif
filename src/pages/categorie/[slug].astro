@@ -2,7 +2,6 @@
 import { getCollection } from 'astro:content';
 import BaseHead from '../../components/BaseHead.astro';
 import Footer from '../../components/Footer.astro';
-import FormattedDate from '../../components/FormattedDate.astro';
 import Header from '../../components/Header.astro';
 import StructuredDataBreadcrumb from '../../components/StructuredDataBreadcrumb.astro';
 import StructuredDataArticle from '../../components/StructuredDataArticle.astro';
@@ -13,6 +12,8 @@ import { resolvePageOgImageFromPath } from '../../lib/pageOgImageFromPath.mjs';
 import PageColumns from '../../components/PageColumns.astro';
 import CulturaBannerArticle from '../../components/CulturaBannerArticle.astro';
 import { UNPUBLISHED_CATEGORY_SLUGS } from '../../lib/unpublishedCategorySlugs.mjs';
+import CategoryPostGrid from '../../components/categorie/CategoryPostGrid.astro';
+import { categoryHeroAlt } from '../../lib/rxmImageAlt.mjs';
 
 export async function getStaticPaths() {
 	const posts = await getCollection('blog');
@@ -41,6 +42,8 @@ const pageDesc =
 const shouldNoIndex = false;
 const pagePubDate = new Date('2026-10-23T12:00:00+01:00');
 const pageUpdated = new Date('2026-11-18T12:00:00+01:00');
+const categoryHeroSrc = resolvePageOgImageFromPath(`/categorie/${entry.slug}/`) || withBase('/images/products/mbot.webp');
+const categoryHeroAltText = categoryHeroAlt(entry.label, 'fr');
 
 const POST_BLURBS: Record<string, string> = {
 	'mbot-mon-premier-robot-educatif': 'Premier montage et connexion mBlock — idéal après le choix du kit.',
@@ -96,6 +99,18 @@ const POST_BLURBS: Record<string, string> = {
 			.hero-cat-inner {
 				width: min(1140px, calc(100% - 2.5rem));
 				margin: 0 auto;
+			}
+			.hero-cat__visual {
+				margin: 0 0 1rem 0;
+				max-width: 22rem;
+			}
+			.hero-cat__visual img {
+				width: 100%;
+				height: auto;
+				border-radius: 12px;
+				object-fit: cover;
+				display: block;
+				border: 1px solid var(--surface-border);
 			}
 			.hero-cat .kicker {
 				margin: 0 0 0.5rem 0;
@@ -182,6 +197,16 @@ const POST_BLURBS: Record<string, string> = {
 			<section class="hero-cat">
 				<div class="hero-cat-inner">
 					<p class="kicker">Catégorie</p>
+					<figure class="hero-cat__visual">
+						<img
+							src={categoryHeroSrc.startsWith('http') ? categoryHeroSrc : withBase(categoryHeroSrc)}
+							alt={categoryHeroAltText}
+							width="640"
+							height="360"
+							loading="eager"
+							decoding="async"
+						/>
+					</figure>
 					<h1>{entry.label}</h1>
 					<p class="intro">
 						{entry.slug === 'mbot' && (
@@ -550,25 +575,14 @@ const POST_BLURBS: Record<string, string> = {
 						</section>
 					)
 				}
-				<ul class="post-list">
-					{
-						entry.posts.map((p) => (
-							<li>
-								<a href={withBase(`/${p.slug}/`)}>
-									<h2>{p.title}</h2>
-									{POST_BLURBS[p.slug] && (
-										<p class="date" style="color:rgb(var(--gray-dark));font-size:0.95rem;line-height:1.45;">
-											{POST_BLURBS[p.slug]}
-										</p>
-									)}
-									<p class="date">
-										<FormattedDate date={p.pubDate} />
-									</p>
-								</a>
-							</li>
-						))
-					}
-				</ul>
+				<CategoryPostGrid
+					posts={entry.posts.map((p) => ({
+						slug: p.slug,
+						title: p.title,
+						pubDate: p.pubDate,
+						blurb: POST_BLURBS[p.slug],
+					}))}
+				/>
 			</div>
 		</PageColumns>
 </main>

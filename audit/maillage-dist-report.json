@@ -15,8 +15,8 @@
       "atLeast3": 2588
     },
     "b09": {
-      "zeroInbound": 639,
-      "atLeast3Inbound": 1717
+      "zeroInbound": 640,
+      "atLeast3Inbound": 1716
     }
   },
   "badAnchors": [],
@@ -462,6 +462,7 @@
     "/fr-ca/prix-mbot-mbot2-ranger-comparatif-2026/",
     "/fr-ca/programmation/",
     "/fr-ca/programmation-enfant-a-quel-age-commencer/",
+    "/fr-ca/programmes/",
     "/fr-ca/projet-av-journal-1-architecture/",
     "/fr-ca/projet-av-journal-2-parse-generateurs/",
     "/fr-ca/projet-av-journal-3-decorateurs/",

@@ -1,5 +1,6 @@
 ---
 import { withBase } from '../lib/siteUrl';
+import { authorPhotoAlt } from '../lib/rxmImageAlt.mjs';
 
 const labels = {
 	fr: { by: 'Par', role: 'Éditeur de ROBOT éducatif', read: 'min de lecture', updated: 'Mis à jour le' },
@@ -61,7 +62,7 @@ const shownMinutes = typeof minutes === 'number' && minutes > 0 ? minutes : unde
 		<img
 			class="article-byline__photo"
 			src={withBase('/images/authors/emmanuel-sauvage.webp')}
-			alt=""
+			alt={authorPhotoAlt(lang)}
 			width="56"
 			height="56"
 		/>

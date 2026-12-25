@@ -19,6 +19,7 @@ import {
 import { FICHE_COPY, FICHE_GO_LINKS } from '../../data/partenaires/ficheEditorial.mjs';
 import { enrichirFiche } from '../../data/partenaires/ficheDonnees.mjs';
 import { withBase } from '../../lib/siteUrl';
+import { mascotAlt } from '../../lib/rxmImageAlt.mjs';
 import Breadcrumb from '../Breadcrumb.astro';
 
 const t = textes(lang);
@@ -115,7 +116,7 @@ const breadcrumbItems = [
               brand={p.nom}
               name={prod.titre}
               image={prod.image || fallbackImg}
-              imageAlt={prod.titre}
+              imageAlt={prod.image ? prod.titre : mascotAlt(lang, 'idee')}
               imageHref={withBase(prod.go)}
               amazonHref={withBase(prod.go)}
               amazonLabel={c.voirProduit}

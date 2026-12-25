@@ -3,6 +3,12 @@
  * Utilisé par scripts/relink-audit-internal-src.mjs (source unique).
  */
 import { DEBUTER_GUIDE_INTERNAL_REPLACEMENTS } from './debuterGuideRedirectPaths.mjs';
+import { redirectsPartenairesVersMarche } from '../data/partenaires/partenairesMarcheRedirects.mjs';
+
+const PARTENAIRE_MARCHE_REDIRECT_PAIRS = Object.entries(redirectsPartenairesVersMarche()).map(([from, to]) => [
+	from.endsWith('/') ? from : `${from}/`,
+	to.endsWith('/') ? to : `${to}/`,
+]);
 
 /** Paires [from, to] — chemins avec slash final. */
 export const AUDIT_BROKEN_INTERNAL_REPLACEMENTS = [
@@ -134,11 +140,30 @@ export const AUDIT_BROKEN_INTERNAL_REPLACEMENTS = [
 	['/ca/smart-home/ai-agent-homey-api-key-advanced-flow/', '/en/smart-home/ai-agent-homey-api-key-advanced-flow/'],
 	['/ca/download-mblock-5-free/', '/en/download-mblock-5-free/'],
 	['/en/learn-to-code/-gifts-for-teens/', '/en/programming-gifts-for-teens/'],
+	// Comparatif Thymio 3 : slugs EN obsolètes dans les locales i18n
+	['/de/thymio-3-review-price-vs-mbot2/', '/de/thymio-3-test-preis-vs-mbot2/'],
+	['/es/thymio-3-review-price-vs-mbot2/', '/es/thymio-3-opinion-precio-vs-mbot2/'],
+	['/it/thymio-3-review-price-vs-mbot2/', '/it/thymio-3-recensione-prezzo-vs-mbot2/'],
+	['/nl/thymio-3-review-price-vs-mbot2/', '/en/thymio-3-review-price-vs-mbot2/'],
+	['/uk/thymio-3-review-price-vs-mbot2/', '/en/thymio-3-review-price-vs-mbot2/'],
+	['/ca/thymio-3-review-price-vs-mbot2/', '/en/thymio-3-review-price-vs-mbot2/'],
+	// Partenaire cambuy : fiche DE canonique
+	['/es/socios/cambuy-de/', '/de/partner/cambuy-de/'],
+	['/en/partners/cambuy-de/', '/de/partner/cambuy-de/'],
+	['/partenaires/cambuy-de/', '/de/partner/cambuy-de/'],
+	['/uk/partners/cambuy-de/', '/de/partner/cambuy-de/'],
+	['/ca/partners/cambuy-de/', '/de/partner/cambuy-de/'],
+	['/nl/partners/cambuy-de/', '/de/partner/cambuy-de/'],
+	['/it/partner/cambuy-de/', '/de/partner/cambuy-de/'],
+	// SMTAV : hub anglo → fiche EN
+	['/ca/partners/smtav/', '/en/partners/smtav/'],
+	['/uk/partners/smtav/', '/en/partners/smtav/'],
 ];
 
 /** Liens qui pointent vers une URL qui redirige en 301 (slash, alias). */
 export const AUDIT_REDIRECTED_INTERNAL_REPLACEMENTS = [
 	...DEBUTER_GUIDE_INTERNAL_REPLACEMENTS,
+	...PARTENAIRE_MARCHE_REDIRECT_PAIRS,
 	['/meilleur-robot-programmable-enfants-2026/', '/meilleur-robot-programmable-enfant-2026/'],
 	['/installer-mblock-windows-11-guide-facile/', '/installer-mblock-5-sous-windows-10/'],
 	['/activite-mbot-mesure-des-distances/', '/activite-mbot-mesurer-des-distances/'],

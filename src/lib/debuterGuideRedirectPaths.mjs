@@ -34,3 +34,15 @@ export const DEBUTER_GUIDE_LOSER_SOURCE_PATH_FRAGMENTS = [
 ];
 
 export const DEBUTER_GUIDE_CONFIG_BASENAME = 'debuterGuideRedirectPaths.mjs';
+
+/** Contenu dont l’URL publique est une 301 (ne pas lister dans les hubs / maillage éditorial). */
+export function isDebuterGuideLoserContentId(id) {
+	const base = String(id || '')
+		.replace(/\.mdx?$/i, '')
+		.split('/')
+		.pop();
+	return DEBUTER_GUIDE_LOSER_SOURCE_PATH_FRAGMENTS.some((frag) => {
+		const slug = frag.replace(/\.mdx?$/i, '');
+		return base === slug;
+	});
+}
