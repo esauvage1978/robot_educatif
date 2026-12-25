@@ -4,6 +4,10 @@
  */
 export const DEBUTER_GUIDE_INTERNAL_REPLACEMENTS = [
 	['/domotique/debuter-en-domotique-guide-complet/', '/domotique/debuter-domotique-par-ou-commencer/'],
+	[
+		'/fr-ca/domotique/debuter-en-domotique-guide-complet/',
+		'/fr-ca/domotique/debuter-domotique-par-ou-commencer/',
+	],
 	['/en/smart-home/begin-smart-home-complete-guide/', '/en/smart-home/getting-started/'],
 	['/uk/smart-home/begin-smart-home-complete-guide/', '/uk/smart-home/getting-started/'],
 	['/ca/smart-home/begin-smart-home-complete-guide/', '/ca/smart-home/getting-started/'],

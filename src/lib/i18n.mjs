@@ -3,6 +3,15 @@ import { buildErrorCatalogLangPairs } from '../data/unifiedErrorCatalog.mjs';
 import { SMART_HOME_TOOL_LANG_PAIRS } from './smartHomeToolPaths.mjs';
 import { ROBOT_TOOL_LANG_PAIRS } from './robotToolPaths.mjs';
 import { PAIRES_PARTENAIRES } from '../data/partenaires/registre.mjs';
+import { redirectsPartenairesVersMarche } from '../data/partenaires/partenairesMarcheRedirects.mjs';
+
+const PARTNER_PATH_REDIRECTS = redirectsPartenairesVersMarche();
+
+function resolvePartnerRedirect(path) {
+	if (!path) return path;
+	const n = path.endsWith('/') ? path : `${path}/`;
+	return PARTNER_PATH_REDIRECTS[n] || n;
+}
 import { SECTION_INDEX_LANG_PAIRS, SECTION_INDEX_PATHS } from '../data/domotiqueSectionIndexes.mjs';
 import { esp32ProjectLangPairs } from '../data/esp32Projects/index.mjs';
 
@@ -1104,7 +1113,12 @@ export function expandLangPair(pair) {
 	if (x.en && !x.uk) x.uk = x.en.replace(/^\/en\//, '/uk/');
 	if (x.en && !x.ca) x.ca = x.en.replace(/^\/en\//, '/ca/');
 	if (!OMIT_US_HREFLANG && x.en && !x.us) x.us = x.en;
-	if (x.fr && !x.frCa) x.frCa = frPathToFrCa(x.fr);
+	if (x.fr && !x.frCa) {
+		x.frCa = x.fr.startsWith('/partenaires/') ? x.fr : frPathToFrCa(x.fr);
+	}
+	for (const key of Object.keys(x)) {
+		if (typeof x[key] === 'string') x[key] = resolvePartnerRedirect(x[key]);
+	}
 	return x;
 }
 

@@ -6,6 +6,7 @@ import { existsSync, readdirSync, readFileSync, statSync, writeFileSync } from '
 import { join, relative } from 'node:path';
 import * as cheerio from 'cheerio';
 import { isSearchPagePath } from '../src/lib/siteSearch.mjs';
+import { MBOT2_HERO_V2_ALT } from '../src/lib/mbot2HeroMeta.mjs';
 
 const dist = process.argv[2] || 'dist';
 
@@ -125,8 +126,9 @@ function patchHtml(raw, urlPath) {
 	if (imageEl?.length) {
 		imageEl.attr('data-pagefind-meta', 'image');
 	} else if (ogPath && !isAuthorOrDecorativeSrc(ogImage)) {
+		const pfAlt = MBOT2_HERO_V2_ALT.replace(/"/g, '&quot;');
 		$main.prepend(
-			`<img data-pagefind-meta="image" src="${ogImage.replace(/"/g, '&quot;')}" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;margin:0" aria-hidden="true" />`,
+			`<img data-pagefind-meta="image" src="${ogImage.replace(/"/g, '&quot;')}" alt="${pfAlt}" width="1" height="1" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;margin:0" aria-hidden="true" />`,
 		);
 	}
 

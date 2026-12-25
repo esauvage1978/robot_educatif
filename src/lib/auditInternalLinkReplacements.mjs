@@ -25,10 +25,10 @@ export const AUDIT_BROKEN_INTERNAL_REPLACEMENTS = [
 	['/it/domotica/configuratore-progetto-domotica/', '/domotique/configurateur-projet-domotique/'],
 	// Catégories blog non publiées (UNPUBLISHED_CATEGORY_SLUGS)
 	['/categorie/domotique/', '/domotique/'],
-	['/categorie/capteurs/', '/accessoires-mbot-par-ou-commencer/'],
+	['/categorie/capteurs/', '/categorie/capteur/'],
 	['/categorie/esp32/', '/domotique/projets-esp32-domotique/'],
 	['/fr-ca/categorie/domotique/', '/domotique/'],
-	['/fr-ca/categorie/capteurs/', '/accessoires-mbot-par-ou-commencer/'],
+	['/fr-ca/categorie/capteurs/', '/categorie/capteur/'],
 	['/fr-ca/categorie/esp32/', '/domotique/projets-esp32-domotique/'],
 	// Guides achat / programmation
 	['/en/best-programmable-robot-child-2026/', '/en/best-programmable-robot-for-kids/'],
@@ -92,8 +92,10 @@ export const AUDIT_BROKEN_INTERNAL_REPLACEMENTS = [
 	['/es/domotica/homey-pro-mini-unboxing-setup/', '/es/domotica/test-homey-pro-mini-unboxing-instalacion/'],
 	['/it/domotica/homey-pro-mini-unboxing-setup/', '/it/domotica/test-homey-pro-mini-unboxing-installazione/'],
 	['/nl/smart-home/homey-pro-mini-unboxing-setup/', '/en/smart-home/homey-pro-mini-unboxing-setup/'],
-	['/de/smart-home/homey-pro-unboxing-setup/', '/de/smart-home/test-homey-pro-auspacken-einrichtung/'],
-	['/es/domotica/homey-pro-unboxing-setup/', '/es/domotica/test-homey-pro-deballage-installation/'],
+	['/de/smart-home/homey-pro-unboxing-setup/', '/de/smart-home/homey-pro-auspacken-einrichtung/'],
+	['/de/smart-home/test-homey-pro-auspacken-einrichtung/', '/de/smart-home/homey-pro-auspacken-einrichtung/'],
+	['/es/domotica/homey-pro-unboxing-setup/', '/es/domotica/test-homey-pro-unboxing-instalacion/'],
+	['/es/domotica/test-homey-pro-deballage-installation/', '/es/domotica/test-homey-pro-unboxing-instalacion/'],
 	['/it/domotica/homey-pro-unboxing-setup/', '/it/domotica/test-homey-pro-unboxing-installazione/'],
 	['/nl/smart-home/homey-pro-unboxing-setup/', '/en/smart-home/homey-pro-unboxing-setup/'],
 	['/nl/smart-home/home-assistant-green-vs-raspberry-pi-5/', '/en/smart-home/home-assistant-green-vs-raspberry-pi-5/'],
@@ -116,9 +118,9 @@ export const AUDIT_BROKEN_INTERNAL_REPLACEMENTS = [
 	['/programmation/projet-inter-agenda-cli/', '/programmation/projet-python-intermediaire-agenda/'],
 	['/programmation/morpion/', '/programmation/pendu/'],
 	// Fichiers .mblock (assets déplacés)
-	['/fr-ca/programmes/premier_programme.mblock', '/premier-programme-mbot.mblock'],
-	['/fr-ca/programmes/scratch_carre_initial.mblock', '/scratch-carre-initial.mblock'],
-	['/fr-ca/programmes/scratch_carre_simple.mblock', '/scratch-carre-simple.mblock'],
+	['/fr-ca/programmes/premier_programme.mblock', '/programmes/premier_programme.mblock'],
+	['/fr-ca/programmes/scratch_carre_initial.mblock', '/programmes/scratch_carre_initial.mblock'],
+	['/fr-ca/programmes/scratch_carre_simple.mblock', '/programmes/scratch_carre_simple.mblock'],
 	// UK / CA : hubs anglo sans page dédiée → canoniques EN
 	['/uk/best-robot-for-a-10-year-old/', '/en/best-robot-for-a-10-year-old/'],
 	['/uk/best-robot-for-an-8-year-old/', '/en/best-robot-for-an-8-year-old/'],

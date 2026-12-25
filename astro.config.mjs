@@ -68,6 +68,15 @@ export default defineConfig({
 		'/it/partner/gotodirect/': '/it/partner/',
 		'/es/socios/gotodirect/': '/es/socios/',
 		'/nl/partners/gotodirect/': '/nl/partners/',
+		'/domotique/debuter-en-domotique-guide-complet/': '/domotique/debuter-domotique-par-ou-commencer/',
+		'/fr-ca/domotique/debuter-en-domotique-guide-complet/':
+			'/fr-ca/domotique/debuter-domotique-par-ou-commencer/',
+		'/en/smart-home/begin-smart-home-complete-guide/': '/en/smart-home/getting-started/',
+		'/uk/smart-home/begin-smart-home-complete-guide/': '/uk/smart-home/getting-started/',
+		'/ca/smart-home/begin-smart-home-complete-guide/': '/ca/smart-home/getting-started/',
+		'/de/smart-home/smart-home-einstieg-kompletter-leitfaden/': '/de/smart-home/einstieg/',
+		'/it/domotica/iniziare-domotica-guida-completa/': '/it/domotica/come-iniziare/',
+		'/es/domotica/empezar-domotica-guia-completa/': '/es/domotica/como-empezar/',
 	},
 	integrations: [
 		mdx({

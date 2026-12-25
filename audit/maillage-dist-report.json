@@ -11,12 +11,12 @@
       "deadInternalLinks": 0
     },
     "b08": {
-      "below3": 575,
-      "atLeast3": 2588
+      "below3": 583,
+      "atLeast3": 2580
     },
     "b09": {
-      "zeroInbound": 640,
-      "atLeast3Inbound": 1716
+      "zeroInbound": 642,
+      "atLeast3Inbound": 1712
     }
   },
   "badAnchors": [],
@@ -117,6 +117,7 @@
     "/domotique/100-projets-domotique-utiles-2026/",
     "/domotique/automatiser-porte-garage-homey/",
     "/domotique/codes-erreurs-domotique/",
+    "/domotique/debuter-en-domotique-guide-complet/",
     "/domotique/maison-connectee-sans-cloud-100-pourcent-locale/",
     "/domotique/pieces-detachees-sav-domotique/",
     "/domotique/suivre-consommation-electrique-prise-connectee/",
@@ -306,6 +307,7 @@
     "/fr-ca/deballage-et-premier-pas-du-robot-tale-bot-de-chez-matatalab/",
     "/fr-ca/decouvrez-makeblock-cyberpi-une-carte-de-developpement-electronique-polyvalente/",
     "/fr-ca/domotique/code-erreur/",
+    "/fr-ca/domotique/debuter-en-domotique-guide-complet/",
     "/fr-ca/domotique/generateur-projet-esp32-bom/",
     "/fr-ca/domotique/",
     "/fr-ca/domotique/projets/acces-distance-securise-home-assistant-vpn/",
@@ -723,6 +725,7 @@
     "/ca/robot-for-12-year-old/",
     "/ca/robot-for-8-year-old/",
     "/ca/scratch-school-home-getting-started/",
+    "/ca/smart-home/begin-smart-home-complete-guide/",
     "/ca/smart-home/esp32-smart-home-projects/",
     "/ca/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
     "/ca/smart-home/homey-pro-vs-homey-pro-mini/",
@@ -807,6 +810,7 @@
     "/de/python-vier-gewinnt-6-komplettspiel/",
     "/de/sajuworlds-test-ki-spielemacher-kinder/",
     "/de/smart-home/projekte/elektrisches-tor-vom-telefon/",
+    "/de/smart-home/smart-home-einstieg-kompletter-leitfaden/",
     "/de/sphero-blueprint-robotics-test-modularer-roboter/",
     "/de/thymio-vs-mbot/",
     "/de/vier-gewinnt-python-1-raster/",
@@ -819,6 +823,7 @@
     "/domotique/automatiser-porte-garage-homey/",
     "/domotique/camera-surveillance-exterieure-solaire-iegeek/",
     "/domotique/codes-erreurs-domotique/",
+    "/domotique/debuter-en-domotique-guide-complet/",
     "/domotique/maison-connectee-sans-cloud-100-pourcent-locale/",
     "/domotique/pieces-detachees-sav-domotique/",
     "/domotique/suivre-consommation-electrique-prise-connectee/",
@@ -962,6 +967,7 @@
     "/en/robot-for-12-year-old/",
     "/en/robot-for-8-year-old/",
     "/en/scratch-school-home-getting-started/",
+    "/en/smart-home/begin-smart-home-complete-guide/",
     "/en/smart-home/esp32-smart-home-projects/",
     "/en/smart-home/projects/electric-gate-from-phone/",
     "/en/sphero-blueprint-robotics-review-modular-robot/",
@@ -974,6 +980,7 @@
     "/es/conecta-4-python-4-cuatro-en-linea/",
     "/es/conecta-4-python-5-tablas/",
     "/es/conecta-4-python-6-partida-completa/",
+    "/es/domotica/empezar-domotica-guia-completa/",
     "/es/domotica/home-assistant-vs-homey-pro/",
     "/es/domotica/homey-pro-vs-homey-pro-mini/",
     "/es/domotica/mejor-dongle-zigbee-home-assistant/",
@@ -1034,6 +1041,7 @@
     "/fr-ca/categorie/sonoff/",
     "/fr-ca/categorie/terminal/",
     "/fr-ca/domotique/camera-surveillance-exterieure-solaire-iegeek/",
+    "/fr-ca/domotique/debuter-en-domotique-guide-complet/",
     "/fr-ca/domotique/test-homey-pro-deballage-installation/",
     "/fr-ca/domotique/test-homey-pro-mini-deballage-installation/",
     "/fr-ca/",
@@ -1070,6 +1078,7 @@
     "/it/assemblaggio-collegamento-osoyoo-sport-car-v1/",
     "/it/domotica/home-assistant-vs-homey-pro/",
     "/it/domotica/homey-pro-vs-homey-pro-mini/",
+    "/it/domotica/iniziare-domotica-guida-completa/",
     "/it/domotica/miglior-chiavetta-zigbee-home-assistant/",
     "/it/domotica/progetti/cancello-elettrico-dal-telefono/",
     "/it/domotica/test-heatzy-pilote-pro-filo-pilota-homey/",
@@ -1234,6 +1243,7 @@
     "/uk/robot-for-12-year-old/",
     "/uk/robot-for-8-year-old/",
     "/uk/scratch-school-home-getting-started/",
+    "/uk/smart-home/begin-smart-home-complete-guide/",
     "/uk/smart-home/esp32-smart-home-projects/",
     "/uk/smart-home/heatzy-pilote-pro-review-pilot-wire-homey/",
     "/uk/smart-home/homey-pro-vs-homey-pro-mini/",

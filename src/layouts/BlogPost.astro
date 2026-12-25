@@ -20,7 +20,7 @@ import { CHOOSE_ROBOT_SLUGS } from '../lib/chooseRobotLinks';
 import PinterestShare from '../components/PinterestShare.astro';
 import ArticleByline from '../components/ArticleByline.astro';
 import ShareBarVisuel from '../components/ShareBarVisuel.astro';
-import { categoryToSlug } from '../lib/categories';
+import { categoryHref } from '../lib/categories';
 import { resolveHeroImage } from '../lib/contentHeroImage';
 import { resolveArticleImage } from '../lib/articleThumbnail';
 import { resolveArticleOgImage } from '../lib/articleOgImage.mjs';
@@ -256,7 +256,7 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 						<ul class="hero-categories gt-cats" aria-label="Catégories de l’article">
 							{categories.map((cat) => (
 								<li>
-									<a href={withBase(`/categorie/${categoryToSlug(cat)}/`)}>{cat}</a>
+									<a href={withBase(categoryHref(cat))}>{cat}</a>
 								</li>
 							))}
 						</ul>
