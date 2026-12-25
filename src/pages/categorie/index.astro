@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseHead from '../../components/BaseHead.astro';
 import Footer from '../../components/Footer.astro';
 import Header from '../../components/Header.astro';
-import { buildCategoryIndex } from '../../lib/categories';
+import { buildCategoryIndex, categoryHref } from '../../lib/categories';
 import { SITE_TITLE } from '../../consts';
 import PageColumns from '../../components/PageColumns.astro';
 
@@ -217,7 +217,7 @@ const pageUpdated = new Date('2026-11-17T12:00:00+01:00');
 								<ul class="cat-grid">
 									{blockEntries.map((e) => (
 										<li data-cat-label={e.label.toLowerCase()} data-cat-slug={e.slug}>
-											<a href={`/categorie/${e.slug}/`}>
+											<a href={categoryHref(e.label)}>
 												<span>{e.label}</span>
 												<span class="count">
 													{e.posts.length} article{e.posts.length > 1 ? 's' : ''}

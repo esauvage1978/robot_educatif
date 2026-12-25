@@ -139,3 +139,25 @@
 /* tableaux empilés (mobile) : l'en-tête masqué visuellement ne doit pas élargir la page */
 @media (width<=720px){.rxm .tableau.empile thead tr{display:block;width:1px;height:1px;overflow:hidden;position:absolute;clip:rect(0 0 0 0)}}
 @media (width<=720px){.rxm .tableau.empile td,.rxm .tableau.empile .td-val,.rxm .tableau.empile td strong{white-space:normal!important;overflow-wrap:anywhere!important;min-width:0}}
+/* Bandeaux h2.st : pas de débordement horizontal (mobile 360–430 px) */
+.rx .st{box-sizing:border-box;min-width:0}
+.rx .rx-ans .ans-t .st{max-width:100%}
+@media (max-width:900px){
+.rx .rx-ans .ans-t .st,.rx .rx-ans .ans-t .st.y{white-space:normal!important;width:100%!important;max-width:100%!important;flex-wrap:wrap;font-size:clamp(1.35rem,5.2vw,1.85rem)!important}
+.rx .rx-ans .ans-t .st .st-band,#cat-answer .st-band{white-space:normal!important;overflow-wrap:anywhere;word-break:normal;hyphens:auto}
+.rx .rx-ans .ans-t{padding-bottom:20px}
+}
+/* A10 : espacement image → CTA → section suivante */
+.catalog-pilot #cat-answer .rx{margin:0 0 .25rem}
+.catalog-pilot #cat-answer .rx-ans{border-radius:var(--r-lg);overflow:hidden}
+.catalog-pilot #cat-answer .rx-ans .ans-i{margin:0}
+.catalog-pilot #cat-answer .gt-answer__ctas{margin:1.15rem 0 2.35rem!important;padding-top:.15rem}
+.catalog-pilot .gt-body__main > #cat-answer{margin-bottom:.5rem}
+@media (max-width:900px){.catalog-pilot #cat-answer .gt-answer__ctas{margin-top:1.25rem!important;margin-bottom:2.6rem!important}}
+/* Pour continuer / à lire aussi : cartes ac sans soulignement brut */
+.guide-tpl .gt-readalso.rx a.ac,.catalog-pilot .gt-readalso.rx a.ac{text-decoration:none!important;color:inherit!important;font-weight:inherit}
+.guide-tpl .gt-readalso.rx a.ac:hover,.catalog-pilot .gt-readalso.rx a.ac:hover{text-decoration:none!important;color:inherit!important}
+.guide-tpl .gt-readalso.rx a.ac h3,.guide-tpl .gt-readalso.rx a.ac p,.catalog-pilot .gt-readalso.rx a.ac h3,.catalog-pilot .gt-readalso.rx a.ac p{text-decoration:none!important}
+.guide-tpl .gt-readalso.rx a.ac .ac-body h3,.catalog-pilot .gt-readalso.rx a.ac .ac-body h3{font:800 1.2rem/1.2 var(--f-head);color:var(--ink)}
+.guide-tpl .gt-readalso.rx a.ac .ac-body p,.catalog-pilot .gt-readalso.rx a.ac .ac-body p{font-size:.88rem;font-weight:400;color:var(--text);line-height:1.4}
+.guide-tpl .gt-readalso.rx a.ac:hover .ac-body h3,.catalog-pilot .gt-readalso.rx a.ac:hover .ac-body h3{color:var(--mint-strong)}
