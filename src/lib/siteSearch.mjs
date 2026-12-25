@@ -3,11 +3,12 @@
  * Les index Pagefind sont séparés par la balise <html lang> (pas de --force-language).
  */
 
-/** @typedef {'fr'|'en'|'uk'|'ca'|'de'|'it'|'es'|'nl'} SearchLocale */
+/** @typedef {'fr'|'frCa'|'en'|'uk'|'ca'|'de'|'it'|'es'|'nl'} SearchLocale */
 
 /** @type {Record<SearchLocale, { path: string, pagefindLang: string, htmlLang: string }>} */
 export const SEARCH_LOCALES = {
 	fr: { path: '/recherche/', pagefindLang: 'fr', htmlLang: 'fr' },
+	frCa: { path: '/fr-ca/recherche/', pagefindLang: 'fr', htmlLang: 'fr-CA' },
 	en: { path: '/en/search/', pagefindLang: 'en', htmlLang: 'en' },
 	uk: { path: '/uk/search/', pagefindLang: 'en', htmlLang: 'en-GB' },
 	ca: { path: '/ca/search/', pagefindLang: 'en', htmlLang: 'en-CA' },
@@ -37,6 +38,7 @@ export function isSearchPagePath(pathname) {
  */
 export function searchLocaleFromPath(pathname) {
 	const p = pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
+	if (p === '/fr-ca' || p.startsWith('/fr-ca/')) return 'frCa';
 	if (p === '/uk' || p.startsWith('/uk/')) return 'uk';
 	if (p === '/ca' || p.startsWith('/ca/')) return 'ca';
 	if (p === '/us' || p.startsWith('/en/')) return 'en';
@@ -68,6 +70,25 @@ const SEARCH_LABELS = {
 		fullPageLabel: 'Page complète',
 		openLabel: 'Ouvrir la recherche',
 		closeLabel: 'Fermer la recherche',
+		translations: {
+			placeholder: 'Rechercher sur le site…',
+			zero_results: 'Aucun résultat pour « [SEARCH_TERM] »',
+			many_results: '[COUNT] résultats pour « [SEARCH_TERM] »',
+			one_result: '1 résultat pour « [SEARCH_TERM] »',
+			load_more: 'Charger plus de résultats',
+			alt_search: 'Aucun résultat direct. Résultats proches pour « [SEARCH_TERM] »',
+		},
+	},
+	frCa: {
+		title: 'Recherche',
+		description:
+			'Recherche sur robot-educatif.info (Canada) : articles, tutoriels mBlock, guides Scratch et Python, comparatifs de robots éducatifs.',
+		lead: 'Tapez un mot-clé pour parcourir le contenu du site (articles, guides, pages pratiques).',
+		navLabel: 'Rechercher',
+		fullPageLabel: 'Page complète',
+		openLabel: 'Ouvrir la recherche',
+		closeLabel: 'Fermer la recherche',
+		pagefindFilters: { market: 'fr-ca' },
 		translations: {
 			placeholder: 'Rechercher sur le site…',
 			zero_results: 'Aucun résultat pour « [SEARCH_TERM] »',

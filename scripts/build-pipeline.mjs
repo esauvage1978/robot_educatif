@@ -50,8 +50,6 @@ const STEPS = [
 	},
 	{ label: "verify-blog-routes", fn: () => node("verify-blog-routes.mjs") },
 	{ label: "mirror-en-to-uk-ca", fn: () => node("mirror-en-to-uk-ca.mjs", dist) },
-	{ label: "mirror-fr-to-fr-ca", fn: () => node("mirror-fr-to-fr-ca.mjs", dist) },
-	{ label: "fix-fr-ca-relative-assets", fn: () => node("fix-fr-ca-relative-assets.mjs", dist) },
 	{ label: "apply-owner-pilots-dist", fn: () => node("apply-owner-pilots-dist.mjs", dist) },
 	{ label: "uk-ca-geo", fn: () => node("uk-ca-geo.mjs", dist, "--site", SITE) },
 	{ label: "apply-go-table-live-reference", fn: () => node("apply-go-table-live-reference.mjs") },
@@ -66,6 +64,29 @@ const STEPS = [
 	{ label: "apply-go-table-search-dp", fn: () => node("apply-go-table-search-dp.mjs") },
 	{ label: "sync-legacy-alias-urls", fn: () => node("sync-legacy-alias-urls.mjs") },
 	{ label: "apply-amazon-tags-site", fn: () => node("apply-amazon-tags-site.mjs", dist, "--site", "robot_educatif") },
+	{
+		label: "massxf/postbuild",
+		fn: () =>
+			run("massxf/postbuild", process.execPath, [path.join(root, "scripts/massxf/postbuild.mjs")]),
+	},
+	{
+		label: "live-sync/refresh-touched-src-snapshots",
+		fn: () =>
+			run("live-sync/refresh", process.execPath, [
+				path.join(root, "scripts/live-sync/refresh-touched-src-snapshots.mjs"),
+				dist,
+			]),
+	},
+	{
+		label: "live-sync/run",
+		fn: () =>
+			run("live-sync/run", process.execPath, [path.join(root, "scripts/live-sync/run.mjs")], {
+				LIVE_SYNC_SKIP_PIP: "1",
+			}),
+	},
+	{ label: "mirror-fr-to-fr-ca", fn: () => node("mirror-fr-to-fr-ca.mjs", dist) },
+	{ label: "fix-fr-ca-relative-assets", fn: () => node("fix-fr-ca-relative-assets.mjs", dist) },
+	{ label: "retarget-go-uk-ca (post fr-CA)", fn: () => node("retarget-go-uk-ca.mjs", dist) },
 	{ label: "patch-market-titles-dist", fn: () => node("patch-market-titles-dist.mjs", dist) },
 	{ label: "fix-og-placeholder-dist", fn: () => node("fix-og-placeholder-dist.mjs", dist) },
 	{ label: "apply-noindex-follow-dist", fn: () => node("apply-noindex-follow-dist.mjs", dist) },
@@ -98,7 +119,13 @@ const STEPS = [
 	{ label: "gen-llms-full", fn: () => node("gen-llms-full.mjs") },
 	{
 		label: "verify-hreflang-sitemap.test",
-		fn: () => run("verify-hreflang-sitemap.test", process.execPath, ["--test", path.join(root, "scripts/verify-hreflang-sitemap.test.mjs")]),
+		fn: () =>
+			run(
+				"verify-hreflang-sitemap.test",
+				process.execPath,
+				["--test", path.join(root, "scripts/verify-hreflang-sitemap.test.mjs")],
+				{ HREFLANG_TEST_DIST: dist },
+			),
 	},
 	{ label: "audit:site", fn: () => node("audit-site-5axes.mjs", dist) },
 ];

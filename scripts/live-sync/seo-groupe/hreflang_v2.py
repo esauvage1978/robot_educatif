@@ -19,11 +19,11 @@ def get(u):
     return 0,b''
 def fn(p): return LIVE+'/'+(p.strip('/').replace('/','__') or 'home')+'.html'
 def fpath(p): return (p.strip('/')+'/index.html') if p!='/' else 'index.html'
-LAB={'fr':'fr','en':'en','uk':'en-GB','ca':'en-CA','fr-ca':'fr-CA','de':'de','it':'it','es':'es','nl':'nl'}
+LAB={'fr':'fr','en':'en','uk':'en-GB','ca':'en-CA','frCa':'fr-CA','de':'de','it':'it','es':'es','nl':'nl'}
 ORDER=['fr','en','en-US','en-GB','en-CA','fr-CA','de','it','es','nl']
 def lang_of(p):
     pre=p.split('/')[1] if p.count('/')>=2 else ''
-    if pre=='fr-ca': return 'fr-ca'
+    if pre=='fr-ca': return 'frCa'
     return pre if pre in ('en','uk','ca','de','es','it','nl') else 'fr'
 # ---- 1. fetch
 SM=open(W+'/sm.xml','rb').read()

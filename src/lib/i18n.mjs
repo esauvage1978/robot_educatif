@@ -1100,7 +1100,6 @@ export const langOf = (p) => {
 export const slugOf = (p) => p.replace(/\/$/, '').split('/').pop();
 const norm = (p) => (p.endsWith('/') ? p : p + '/');
 
-/** Ajoute les chemins UK/CA dérivés de la version EN quand ils existent en production. */
 export function frPathToFrCa(frPath) {
 	if (!frPath) return null;
 	if (frPath === '/') return '/fr-ca/';
@@ -1129,6 +1128,7 @@ export function switcherHrefForLocale(pair, loc) {
 	return null;
 }
 
+/** Ajoute les chemins UK/CA/fr-CA dérivés quand ils existent en production. */
 export function expandLangPair(pair) {
 	if (!pair) return null;
 	const x = { ...pair };
@@ -1196,6 +1196,7 @@ export function findPair(pathname) {
 		const frP = p === '/fr-ca/' ? '/' : p.replace(/^\/fr-ca/, '') || '/';
 		const found = LANG_PAIRS.find((x) => x.fr === frP);
 		if (found) return expandLangPair(found);
+		return expandLangPair({ fr: frP });
 	}
 	const top = p.split('/').filter(Boolean)[0];
 	const localeRoots = new Set(['en', 'de', 'it', 'es', 'nl', 'uk', 'ca', 'us', 'fr-ca']);
