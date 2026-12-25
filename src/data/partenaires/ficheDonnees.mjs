@@ -459,12 +459,13 @@ export function codesPromoPartenaire(partner, lang) {
 	const registreCode = String(partner.codePromo || '').trim();
 	if (registreCode) {
 		const shop = partner.bouton || '';
+		const go = goDepuisHref(shop) || '';
 		return [
 			{
 				code: registreCode,
 				titre: partner.nom,
-				url: shop,
-				go: shop,
+				url: go,
+				go,
 			},
 		];
 	}

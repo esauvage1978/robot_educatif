@@ -34,6 +34,13 @@ test('paires i18n : fr-CA dérivé du chemin FR', () => {
 	);
 });
 
+test('fiche partenaire EN seule : pas de miroir UK/CA (sélecteur / hreflang)', () => {
+	const pair = expandLangPair(findPair('/en/partners/smtav/'));
+	assert.equal(pair?.en, '/en/partners/smtav/');
+	assert.equal(pair?.uk, undefined);
+	assert.equal(pair?.ca, undefined);
+});
+
 test('sitemap hreflang aligné sur hreflangAlternates', { skip: !existsSync(dist) }, () => {
 	const errors = [];
 	const norm = (u) => {
