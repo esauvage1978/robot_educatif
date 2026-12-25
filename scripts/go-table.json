@@ -1,7 +1,7 @@
 {
  "site": "robot-educatif.info",
- "updated": "2026-12-25T03:03:42.465Z",
- "count": 2457,
+ "updated": "2026-12-25T09:49:37.992Z",
+ "count": 2458,
  "links": {
   "aw-100407-4c2e3e8a07": {
    "url": "https://www.awin1.com/awclick.php?mid=100407&id=3126073",
@@ -4763,10 +4763,10 @@
    "tag": "roboteducat03-20"
   },
   "az-ca-0631df22f0": {
-   "url": "https://www.amazon.ca/gp/browse.html?node=340861031&tag=roboteducat03-20",
+   "url": "https://www.amazon.ca/gp/browse.html?node=340861031&tag=roboteduca-20",
    "merchant": "amazon",
    "country": "CA",
-   "tag": "roboteducat03-20"
+   "tag": "roboteduca-20"
   },
   "az-ca-0636cb8e85": {
    "url": "https://www.amazon.ca/dp/B0B8VQZQ1K?tag=roboteduca-20",
@@ -11339,10 +11339,10 @@
    "tag": "roboteduuk-21"
   },
   "az-gb-2c3ad21e25": {
-   "url": "https://www.amazon.co.uk/gp/browse.html?node=340861031&tag=roboteducatif-21",
+   "url": "https://www.amazon.co.uk/gp/browse.html?node=340861031&tag=roboteduuk-21",
    "merchant": "amazon",
    "country": "GB",
-   "tag": "roboteducatif-21"
+   "tag": "roboteduuk-21"
   },
   "az-gb-2c98d1dd3f": {
    "url": "https://www.amazon.co.uk/dp/B0B6P22YJC?tag=roboteduuk-21",
@@ -15909,6 +15909,14 @@
    "merchant": "amazon",
    "country": "US",
    "tag": "roboteduus-20"
+  },
+  "gp-smtav-31a3135453": {
+   "url": "https://www.smtav.com/?ref=toufjbmy",
+   "merchant": "goaffpro",
+   "country": "",
+   "mid": "",
+   "dest": "smtav.com",
+   "affid": ""
   }
  }
 }

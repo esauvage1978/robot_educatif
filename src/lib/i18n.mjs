@@ -1119,6 +1119,16 @@ function mayMirrorEnPartnerTo(locale, enPath) {
 	return slugsPourLocale(locale, PUBLIES).includes(slug);
 }
 
+/** Lien pour le sélecteur de langue : pas de fallback UK/CA sur fiches partenaires EN seules. */
+export function switcherHrefForLocale(pair, loc) {
+	if (!pair) return null;
+	if (pair[loc]) return pair[loc];
+	if ((loc === 'uk' || loc === 'ca') && pair.en && mayMirrorEnPartnerTo(loc, pair.en)) {
+		return pair.en.replace(/^\/en\//, `/${loc}/`);
+	}
+	return null;
+}
+
 export function expandLangPair(pair) {
 	if (!pair) return null;
 	const x = { ...pair };
@@ -1166,7 +1176,7 @@ export function findPair(pathname) {
 			x.us === p ||
 			x.frCa === p,
 	);
-	if (direct) return direct;
+	if (direct) return expandLangPair(direct);
 	if (p.startsWith('/uk/') || p === '/uk/') {
 		const enP = p.replace(/^\/uk(\/|$)/, '/en$1');
 		const found = LANG_PAIRS.find((x) => x.en === enP);

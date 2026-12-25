@@ -5,7 +5,7 @@ import HeaderLink from './HeaderLink.astro';
 import NavGuides from './NavGuides.astro';
 import Drapeau from './Drapeau.astro';
 import { christmasGiftHref, christmasNavLabelFr } from '../lib/navSeason.mjs';
-import { findPair, frPathToFrCa, canonicalEnUsHref } from '../lib/i18n.mjs';
+import { findPair, expandLangPair, frPathToFrCa, canonicalEnUsHref, switcherHrefForLocale } from '../lib/i18n.mjs';
 import { SMART_HOME_TOOL_PATHS } from '../lib/smartHomeToolPaths.mjs';
 import {
 	URL_CODES_ERREURS_DOMOTIQUE,
@@ -24,7 +24,7 @@ const isCa = _p === '/ca' || _p.startsWith('/ca/');
 const isUs = _p === '/us' || _p.startsWith('/en/');
 const isEn = (_p === '/en' || _p.startsWith('/en/')) && !isUk && !isCa && !isUs;
 const isAnglo = isEn || isUk || isCa || isUs;
-const pair = findPair(_p);
+const pair = expandLangPair(findPair(_p));
 const frHref = pair && pair.fr ? pair.fr : '/';
 const enHref = pair && pair.en ? pair.en : '/en/';
 const geoFromEn = (loc: string) => {
@@ -32,8 +32,8 @@ const geoFromEn = (loc: string) => {
 	if (enHref.startsWith('/en/')) return enHref.replace(/^\/en\//, `/${loc}/`);
 	return `/${loc}/`;
 };
-const ukHref = pair && pair.uk ? pair.uk : geoFromEn('uk');
-const caHref = pair && pair.ca ? pair.ca : geoFromEn('ca');
+const ukHref = switcherHrefForLocale(pair, 'uk') ?? geoFromEn('uk');
+const caHref = switcherHrefForLocale(pair, 'ca') ?? geoFromEn('ca');
 const usHref = canonicalEnUsHref(pair, enHref);
 const isDe = _p === '/de' || _p.startsWith('/de/');
 const deHref = pair && pair.de ? pair.de : '/de/';
@@ -257,13 +257,17 @@ const langOptions: LangOption[] = [
 	{ code: 'CA', href: frCaHref, hreflang: 'fr-CA', lang: 'fr-CA', label: 'Français (Canada)', current: isFrCa },
 	{ code: 'EN', href: enHref, hreflang: 'en', lang: 'en', label: 'English', current: isEn },
 	{ code: 'US', href: usHref, hreflang: 'en-us', lang: 'en-US', label: 'English (US)', current: isUs },
-	{ code: 'UK', href: ukHref, hreflang: 'en-gb', lang: 'en-GB', label: 'English (UK)', current: isUk },
-	{ code: 'CA', href: caHref, hreflang: 'en-ca', lang: 'en-CA', label: 'English (CA)', current: isCa },
+	switcherHrefForLocale(pair, 'uk')
+		? { code: 'UK', href: ukHref, hreflang: 'en-gb', lang: 'en-GB', label: 'English (UK)', current: isUk }
+		: null,
+	switcherHrefForLocale(pair, 'ca')
+		? { code: 'CA', href: caHref, hreflang: 'en-ca', lang: 'en-CA', label: 'English (CA)', current: isCa }
+		: null,
 	{ code: 'DE', href: deHref, hreflang: 'de', lang: 'de', label: 'Deutsch', current: isDe },
 	{ code: 'IT', href: itHref, hreflang: 'it', lang: 'it', label: 'Italiano', current: isIt },
 	{ code: 'ES', href: esHref, hreflang: 'es', lang: 'es', label: 'Español', current: isEs },
 	{ code: 'NL', href: nlHref, hreflang: 'nl', lang: 'nl', label: 'Nederlands', current: isNl },
-];
+].filter((opt): opt is LangOption => opt !== null);
 const activeLang = langOptions.find((l) => l.current) ?? langOptions[0];
 
 const menuOpenLabel = isNl
