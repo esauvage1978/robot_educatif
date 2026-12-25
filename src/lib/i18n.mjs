@@ -1118,6 +1118,16 @@ function mayMirrorEnPartnerTo(locale, enPath) {
 	return slugsPourLocale(locale, PUBLIES).includes(slug);
 }
 
+/** Lien pour le sélecteur de langue : pas de fallback UK/CA sur fiches partenaires EN seules. */
+export function switcherHrefForLocale(pair, loc) {
+	if (!pair) return null;
+	if (pair[loc]) return pair[loc];
+	if ((loc === 'uk' || loc === 'ca') && pair.en && mayMirrorEnPartnerTo(loc, pair.en)) {
+		return pair.en.replace(/^\/en\//, `/${loc}/`);
+	}
+	return null;
+}
+
 /** Ajoute les chemins UK/CA/fr-CA dérivés quand ils existent en production. */
 export function expandLangPair(pair) {
 	if (!pair) return null;

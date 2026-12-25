@@ -39,7 +39,8 @@ const offreNumerique = partenaireOffreNumerique(p);
 
 const fiche = enrichirFiche(p, lang, paysDe(lang, p.marche));
 const goHref = FICHE_GO_LINKS[p.slug] || fiche.boutiqueGoHref;
-const shopHref = goHref ? withBase(goHref) : p.bouton ? withBase(p.bouton) : '';
+const shopHref = goHref ? withBase(goHref) : '';
+const siteOfficielGoHref = goHref ? withBase(goHref) : '';
 const shopLabel =
 	p.slug === 'outin-germany' ? c.goOutin : p.slug === 'wirkaufens-de' ? c.goWirkaufens : p.amazon ? t.prix : t.voir(p.nom);
 const siteOfficiel = p.officiel || '';
@@ -70,10 +71,17 @@ const breadcrumbItems = [
           <p class="pp-muted">{c.boutiqueIndisponible}</p>
         )}
         {siteOfficiel && (
-          <a class="pp-lien-site" href={siteOfficiel} rel="noopener" target="_blank">
-            {t.site}
-            <span class="pp-lien-site__url">{siteOfficiel.replace(/^https?:\/\//, '').replace(/\/$/, '')}</span>
-          </a>
+          siteOfficielGoHref ? (
+            <a class="pp-lien-site" href={siteOfficielGoHref} rel="sponsored nofollow noopener" target="_blank">
+              {t.site}
+              <span class="pp-lien-site__url">{siteOfficiel.replace(/^https?:\/\//, '').replace(/\/$/, '')}</span>
+            </a>
+          ) : (
+            <p class="pp-lien-site pp-muted">
+              {t.site}
+              <span class="pp-lien-site__url">{siteOfficiel.replace(/^https?:\/\//, '').replace(/\/$/, '')}</span>
+            </p>
+          )
         )}
       </div>
     </div>

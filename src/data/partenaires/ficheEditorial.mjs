@@ -118,4 +118,5 @@ export const FICHE_COPY = {
 export const FICHE_GO_LINKS = {
 	'outin-germany': '/go/aw-127821-307f712f24/',
 	'wirkaufens-de': '/go/aw-14133-8e0f4a2bc1/',
+	smtav: '/go/gp-smtav-31a3135453/',
 };
