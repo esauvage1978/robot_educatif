@@ -1,6 +1,7 @@
 ---
 import { CONTACT_FORM_WEBHOOK_URL, CONTACT_EMAIL } from '../consts';
 import { withBase } from '../lib/siteUrl';
+import { mascotAlt } from '../lib/rxmImageAlt.mjs';
 
 interface Props {
 	lang?: 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
@@ -105,6 +106,7 @@ const T = {
 const head = heading || T.h;
 const sub = intro || T.p;
 const mascotte = withBase('/images/mascotte/b0t-idee.webp');
+const mascotteAlt = mascotAlt(lang, 'idee');
 ---
 
 <div class="rx rxm-engage">
@@ -134,7 +136,7 @@ const mascotte = withBase('/images/mascotte/b0t-idee.webp');
 		</h2>
 		<div class="cf">
 			<div class="cf-mascot">
-				<img src={mascotte} alt="" width="160" height="160" loading="lazy" decoding="async" data-nozoom />
+				<img src={mascotte} alt={mascotteAlt} width="160" height="160" loading="lazy" decoding="async" data-nozoom />
 				<p>
 					<b>{head}</b>
 					<br />

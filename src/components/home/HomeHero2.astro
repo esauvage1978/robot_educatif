@@ -1,6 +1,7 @@
 ---
 /** Hero accueil FR « Version 2 » (catalogue A3) — natif, remplace home_hero2_postbuild. */
 import { withBase } from '../../lib/siteUrl';
+import { heroHouseAlt } from '../../lib/rxmImageAlt.mjs';
 
 const ctaHref = '#par-age';
 ---
@@ -12,7 +13,7 @@ const ctaHref = '#par-age';
 			<img
 				class="h2-house"
 				src={withBase('/rxm/hero2/house.webp')}
-				alt=""
+				alt={heroHouseAlt('fr')}
 				width="461"
 				height="280"
 				fetchpriority="high"

@@ -83,23 +83,6 @@ export const PARCOURS_LABELS = {
 
 export const PARCOURS_STEPS = [
 	{
-		frSlug: 'debuter-en-domotique-guide-complet',
-		shortTitle: {
-			fr: 'Le guide complet',
-			en: 'Complete guide',
-			de: 'Kompletter Leitfaden',
-			it: 'Guida completa',
-			es: 'Guía completa',
-		},
-		cardBlurb: {
-			fr: 'La carte du parcours : objectifs, ordre des décisions et liens vers chaque thème.',
-			en: 'The map of the path: goals, decision order, and links to each topic.',
-			de: 'Die Landkarte: Ziele, Entscheidungsreihenfolge und Links zu jedem Thema.',
-			it: 'La mappa del percorso: obiettivi, ordine delle scelte e link verso ogni tema.',
-			es: 'El mapa del recorrido: objetivos, orden de decisiones y enlaces a cada tema.',
-		},
-	},
-	{
 		frSlug: 'quelle-box-domotique-choisir-debutant',
 		shortTitle: {
 			fr: 'Choisir sa box',

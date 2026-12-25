@@ -70,7 +70,7 @@ export const thymioVsMbotIt: GuideTemplate = {
 	],
 	readAlsoTitle: 'Read also',
 	readAlso: [
-		{ title: 'Thymio 3 vs mBot2', href: '/it/thymio-3-review-price-vs-mbot2/', text: 'If you are comparing newer Makeblock hardware.', image: '/images/blog-thumbnails/thymio-3-nouveautes-prix-avis-comparatif-mbot2.webp' },
+		{ title: 'Thymio 3 vs mBot2', href: '/it/thymio-3-recensione-prezzo-vs-mbot2/', text: 'If you are comparing newer Makeblock hardware.', image: '/images/blog-thumbnails/thymio-3-nouveautes-prix-avis-comparatif-mbot2.webp' },
 		{ title: 'mBot vs mBot2', href: '/it/mbot-vs-mbot2/', text: 'Stepping up within Makeblock.', image: '/images/blog-thumbnails/mbot-vs-mbot2-comparaison-des-robots-educatifs-pour-enfants.webp' },
 		{ title: 'Robot for an 8-year-old', href: '/it/miglior-robot-educativo-2027/', text: 'Typical age for a first mBot.', image: '/images/blog-thumbnails/quel-robot-acheter-enfant-8-ans-guide-achat.webp' },
 		{ title: 'mBlock software', href: '/it/software-mblock-quale-scegliere/', text: 'Connect mBot to the PC.', image: '/images/blog-thumbnails/logiciel-mblock-makeblock-mbot-quel-choisir.webp' },

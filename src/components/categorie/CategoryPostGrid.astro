@@ -1,0 +1,59 @@
+---
+import FormattedDate from '../FormattedDate.astro';
+import { withBase } from '../../lib/siteUrl';
+import { resolveArticleOgImage } from '../../lib/articleOgImage.mjs';
+import { readAlsoCoverAlt } from '../../lib/rxmImageAlt.mjs';
+import { withImageVersion } from '../../lib/imageVersion';
+
+interface PostRow {
+	slug: string;
+	title: string;
+	pubDate: Date;
+	blurb?: string;
+}
+
+interface Props {
+	posts: PostRow[];
+}
+
+const { posts } = Astro.props;
+
+function coverFor(slug: string) {
+	const img = resolveArticleOgImage({ articleSlug: slug, pathname: `/${slug}/` });
+	if (!img) return withBase('/images/products/mbot.webp');
+	return img.startsWith('http') ? img : withImageVersion(withBase(img.split('?')[0]));
+}
+---
+
+<div class="ac-grid category-post-grid">
+	{
+		posts.map((p) => (
+			<a class="ac" href={withBase(`/${p.slug}/`)}>
+				<div class="ac-cover">
+					<img
+						src={coverFor(p.slug)}
+						alt={readAlsoCoverAlt(p.title)}
+						width="1200"
+						height="630"
+						loading="lazy"
+						decoding="async"
+						data-nozoom
+					/>
+				</div>
+				<div class="ac-body">
+					<h3>{p.title}</h3>
+					{p.blurb && <p>{p.blurb}</p>}
+					<div class="ac-meta">
+						<FormattedDate date={p.pubDate} />
+					</div>
+				</div>
+			</a>
+		))
+	}
+</div>
+
+<style>
+	.category-post-grid {
+		margin-bottom: 2.5rem;
+	}
+</style>

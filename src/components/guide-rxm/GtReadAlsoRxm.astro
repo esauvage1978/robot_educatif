@@ -1,5 +1,6 @@
 ---
 import { withBase } from '../../lib/siteUrl';
+import { readAlsoCoverAlt } from '../../lib/rxmImageAlt.mjs';
 
 export interface GtReadAlsoCard {
 	href: string;
@@ -39,7 +40,7 @@ const FALLBACK = '/images/mascotte/b0t-idee.webp';
 					return (
 						<a class="ac" href={withBase(card.href)}>
 							<div class="ac-cover">
-								<img src={img} alt="" width="1200" height="630" loading="lazy" decoding="async" data-nozoom />
+								<img src={img} alt={readAlsoCoverAlt(card.title)} width="1200" height="630" loading="lazy" decoding="async" data-nozoom />
 							</div>
 							<div class="ac-body">
 								<h3>{card.title}</h3>

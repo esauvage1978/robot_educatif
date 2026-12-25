@@ -12,14 +12,15 @@ import DomotiqueEssentials2026 from '../../components/DomotiqueEssentials2026.as
 import StructuredDataBreadcrumb from '../../components/StructuredDataBreadcrumb.astro';
 import DomotiqueBreadcrumbNav from '../../components/DomotiqueBreadcrumbNav.astro';
 import PageColumns from '../../components/PageColumns.astro';
+import { isDebuterGuideLoserContentId } from '../../lib/debuterGuideRedirectPaths.mjs';
 
 const title = 'Domotique : la maison connectée version famille et makers';
 const description = 'Home Assistant, Zigbee, ESP32, robots aspirateurs : comprendre, bricoler, bien a. Garage, volets, éclairage, chauffage, conso, sécurité : fiches SEO avec';
 const ogImage = withImageVersion('/images/blog-thumbnails/domotique-hub.png');
 
-const domotiquePosts = (await getCollection('domotique')).sort((a, b) => 
-	(a.data.priority ?? 99) - (b.data.priority ?? 99)
-);
+const domotiquePosts = (await getCollection('domotique'))
+	.filter((post) => !isDebuterGuideLoserContentId(post.id))
+	.sort((a, b) => (a.data.priority ?? 99) - (b.data.priority ?? 99));
 
 // Await all thumbnails in frontmatter
 const postsWithThumbnails = await Promise.all(
