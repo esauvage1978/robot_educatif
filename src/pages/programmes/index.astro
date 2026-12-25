@@ -5,8 +5,27 @@ import Header from '../../components/Header.astro';
 import { withBase } from '../../lib/siteUrl';
 import { SITE_TITLE } from '../../consts';
 import PageColumns from '../../components/PageColumns.astro';
+import StructuredDataFaq from '../../components/StructuredDataFaq.astro';
 
 const pageUpdated = new Date('2026-11-17T12:00:00+01:00');
+
+const faqSchema = [
+	{
+		question: 'Comment ouvrir un fichier .mblock ?',
+		answer:
+			'Utilisez mBlock 5 (application bureau ou ide.mblock.cc) : Fichier → Ouvrir, puis sélectionnez le .mblock listé sur cette page.',
+	},
+	{
+		question: 'Faut-il télécharger le .mblock pour chaque tuto ?',
+		answer:
+			'Non : la plupart des articles se suivent en recopiant les blocs des captures. Le fichier n’est fourni que lorsqu’il est listé dans le tableau ci-dessous.',
+	},
+	{
+		question: 'Quels robots sont concernés par ces programmes ?',
+		answer:
+			'Surtout Makeblock mBot et activités Scratch liées ; voir aussi le hub programmation et les guides mBlock du site.',
+	},
+];
 ---
 
 <!doctype html>
@@ -17,6 +36,7 @@ const pageUpdated = new Date('2026-11-17T12:00:00+01:00');
 			description="Index des fichiers .mblock publiés sur Robot Éducatif : activités mBot, Scratch, capteurs — avec l’article associé et le niveau."
 			updatedDate={pageUpdated}
 		/>
+		<StructuredDataFaq items={faqSchema} />
 	</head>
 	<body class="rxm catalog-pilot rxm-layout">
 		<Header />
@@ -34,11 +54,7 @@ const pageUpdated = new Date('2026-11-17T12:00:00+01:00');
 					height="600"
 				/>
 			</figure>
-			<p class="lead">
-				<strong>Réponse directe — {SITE_TITLE}, mis à jour le 17 novembre 2026 :</strong> la plupart de nos tutoriels se suivent en <strong>reproduisant les blocs</strong> à
-				partir des captures d’écran — c’est la méthode prévue. Quand un fichier projet <strong>.mblock</strong> existe, il est
-				listé ci-dessous avec l’article correspondant. Kit matériel : <a href={withBase('/go/az-fr-02bdae0a15/')} rel="sponsored nofollow noopener">recherche robot ESP32 / mBot — Amazon.fr</a> (vérifier la fiche vendeur).
-			</p>
+			<p class="chapo"><strong>En bref</strong> — {SITE_TITLE}, mis à jour le 17 novembre 2026 : la plupart des tutoriels se suivent en <strong>recopiant les blocs</strong> des captures. Quand un <strong>.mblock</strong> existe, il est listé ci-dessous avec l’article. Kit : <a href={withBase('/go/az-fr-02bdae0a15/')} rel="sponsored nofollow noopener">recherche robot ESP32 / mBot — Amazon.fr</a> (vérifier la fiche vendeur).</p>
 			<p>
 				Parcours pédagogique : hub <a href={withBase('/programmation/python/')}>Python</a>, cours{' '}
 				<a href={withBase('/programmation/')}>programmation</a>,{' '}
@@ -126,9 +142,18 @@ const pageUpdated = new Date('2026-11-17T12:00:00+01:00');
 			</table>
 
 			<h2>FAQ</h2>
-			<p><strong>Le .mblock ne s’ouvre pas ?</strong> Utilisez <a href={withBase('/telecharger-mblock-5-gratuit-guide-2026/')}>mBlock 5</a> (bureau ou <a href="https://ide.mblock.cc/" rel="noopener noreferrer" target="_blank">ide.mblock.cc</a>) — Fichier → Ouvrir.</p>
-			<p><strong>Pas de fichier pour mon article ?</strong> Recopiez les blocs des illustrations : c’est volontaire sur les leçons Python ou Scratch longues.</p>
-			<p><strong>Robots concernés :</strong> surtout <a href={withBase('/mbot-avis-faut-il-acheter-pour-un-enfant/')}>mBot</a> et activités Makeblock ; voir aussi <a href={withBase('/programmes/')}>cette page</a> depuis le menu Programmes.</p>
+			<details class="gt-fold gt-fold--faq">
+				<summary>Le .mblock ne s’ouvre pas ?</summary>
+				<div class="gt-fold__answer"><p>Utilisez <a href={withBase('/telecharger-mblock-5-gratuit-guide-2026/')}>mBlock 5</a> (bureau ou <a href="https://ide.mblock.cc/" rel="noopener noreferrer" target="_blank">ide.mblock.cc</a>) — Fichier → Ouvrir.</p></div>
+			</details>
+			<details class="gt-fold gt-fold--faq">
+				<summary>Pas de fichier pour mon article ?</summary>
+				<div class="gt-fold__answer"><p>Recopiez les blocs des illustrations : c’est volontaire sur les leçons Python ou Scratch longues.</p></div>
+			</details>
+			<details class="gt-fold gt-fold--faq">
+				<summary>Quels robots sont concernés ?</summary>
+				<div class="gt-fold__answer"><p>Surtout <a href={withBase('/mbot-avis-faut-il-acheter-pour-un-enfant/')}>mBot</a> et activités Makeblock ; hub <a href={withBase('/programmation/')}>programmation</a> et <a href={withBase('/premier-pas-avec-mblock-5/')}>premiers pas mBlock</a>.</p></div>
+			</details>
 		</PageColumns>
 </main>
 		<Footer />

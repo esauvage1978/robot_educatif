@@ -47,7 +47,4 @@ export const SITEMAP_REDIRECTED_PATHS = new Set([
 	...pathsPartenairesRetires(),
 	...pathsPartenairesMarcheRedirects(),
 	...DEBUTER_GUIDE_SITEMAP_EXCLUDE,
-	'/en/contact/',
-	'/uk/contact/',
-	'/ca/contact/',
 ]);

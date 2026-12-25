@@ -83,7 +83,7 @@ export function marketFromPathname(pathname) {
 	if (p.startsWith('/de/')) return 'de';
 	if (p.startsWith('/it/')) return 'it';
 	if (p.startsWith('/es/')) return 'es';
-	if (p.startsWith('/us/')) return 'us';
+	if (p.startsWith('/en/')) return 'us';
 	if (p.startsWith('/uk/')) return 'uk';
 	if (p.startsWith('/ca/')) return 'ca';
 	if (p.startsWith('/nl/')) return 'nl';

@@ -3,6 +3,7 @@ import BaseHead from '../../components/BaseHead.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import PageColumns from '../../components/PageColumns.astro';
+import StructuredDataFaq from '../../components/StructuredDataFaq.astro';
 
 const title = 'Robot éducatif en Suisse romande : PER, prise T13 et données';
 const description =
@@ -16,12 +17,31 @@ const mediaMarktCh =
 	'https://www.awin1.com/cread.php?awinmid=14040&awinaffid=3126073&ued=' +
 	encodeURIComponent('https://www.mediamarkt.ch/');
 const mbot2De = '/go/az-de-4ea6c3bb28/';
+
+const faqSchema = [
+	{
+		question: 'Un guide français mBot ou Scratch est-il utilisable en Suisse romande ?',
+		answer:
+			'Oui pour le logiciel et les tutoriels Windows : mBlock et Scratch restent identiques. Les prix en euros et les prises Type E du guide France ne s’appliquent pas tels quels — prise T13 et facture en francs.',
+	},
+	{
+		question: 'Quelle prise pour un module domotique en Suisse ?',
+		answer:
+			'La prise murale courante est la T13 (Type J, 10 A). Une fiche française Type E ou Schuko ne s’insère pas sans adaptateur ; les modules derrière interrupteur se font poser par un électricien.',
+	},
+	{
+		question: 'La nLPD change-t-elle les comptes cloud en classe ?',
+		answer:
+			'La nLPD de 2023 concerne surtout le privé et les écoles privées ; l’école publique cantonale reste sous le droit cantonal. Home Assistant local n’impose pas d’abonnement cloud pour commander chez soi.',
+	},
+];
 ---
 <!doctype html>
 <html lang="fr">
 <head>
   <BaseHead title={title} description={description} />
   <link rel="canonical" href={`https://robot-educatif.info${canonical}`} />
+  <StructuredDataFaq items={faqSchema} />
 </head>
 <body class="rxm catalog-pilot rxm-layout">
   <Header />
@@ -34,7 +54,7 @@ const mbot2De = '/go/az-de-4ea6c3bb28/';
         <span>Suisse</span>
       </nav>
       <h1>Robots et domotique en Suisse romande</h1>
-      <p class="chapo"><strong>Réponse directe</strong> — En Suisse romande, le cadre scolaire est le <strong>Plan d’études romand</strong> (domaine Éducation numérique), la prise murale courante est la <strong>T13</strong> (Type J, 10 A) et non la prise française Type E, et la <strong>nouvelle loi fédérale sur la protection des données</strong> (nLPD, en vigueur le 1<sup>er</sup> septembre 2023) vise les personnes privées et les écoles privées. Les écoles publiques restent sous la loi cantonale. Les guides du site sur Scratch, mBot et Home Assistant s’utilisent tels quels pour le logiciel ; le choix de la prise et de la facture, lui, change.</p>
+      <p class="chapo"><strong>En bref</strong> — En Suisse romande, le cadre scolaire est le <strong>Plan d’études romand</strong> (Éducation numérique), la prise murale courante est la <strong>T13</strong> (Type J, 10 A), et la <strong>nLPD</strong> (depuis septembre 2023) concerne surtout le privé et les écoles privées. Les tutoriels Scratch, mBot et Home Assistant du site restent valables pour le logiciel ; prises et factures en francs changent.</p>
 
       <aside class="encart-affilie-haut" data-above-fold-cta="" data-fr-hub="CH">
         <p><strong>Acheter depuis la Suisse :</strong> <a class="cta-aff" href={elvCh} rel="sponsored nofollow noopener" target="_blank">ELV.ch</a> · <a class="cta-aff" href={mediaMarktCh} rel="sponsored nofollow noopener" target="_blank">MediaMarkt.ch</a> · <a class="cta-aff" href={mbot2De} rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 sur Amazon.de</a> · <a href="https://mystrom.ch/fr/wifi-switch/" rel="noopener noreferrer" target="_blank">myStrom WiFi Switch (fiche fabricant)</a></p>
@@ -107,13 +127,19 @@ const mbot2De = '/go/az-de-4ea6c3bb28/';
       <p>Pour une facture suisse, les vitrines partenaires déjà branchées sur le site sont <a href={elvCh} rel="sponsored nofollow noopener" target="_blank">ELV.ch</a> et <a href={mediaMarktCh} rel="sponsored nofollow noopener" target="_blank">MediaMarkt.ch</a>. Ce sont des pages d’accueil de boutique, pas une fiche d’un modèle précis : le stock et le prix du jour s’y vérifient. Le <a href={mbot2De} rel="sponsored nofollow noopener" target="_blank">Makeblock mBot2 sur Amazon.de</a> est la fiche du modèle (ASIN B0919F9CKS), en euros, avec le tag partenaire allemand. La livraison et d’éventuels frais vers la Suisse ne sont pas garantis par cette page. Il n’existe pas, dans la configuration du site, de tag pour une boutique Amazon suisse : ne pas réutiliser le tag français sur un autre domaine.</p>
       <p>Le <a href="https://mystrom.ch/fr/wifi-switch/" rel="noopener noreferrer" target="_blank">WiFi Switch CH</a> s’achète chez le fabricant. Le prix de 33 CHF TTC cité plus haut est celui affiché sur cette page le 6 novembre 2026, frais de port en sus selon les conditions myStrom. Aucune promotion n’est annoncée ici.</p>
 
-      <h2>Questions qui restent ouvertes</h2>
-      <h3>Un guide français sur mBot est-il faux en Suisse ?</h3>
-      <p>Non pour le logiciel, le câble USB et les blocs mBlock. Oui s’il affiche un prix en euros, une prise Type E ou une référence au programme de l’Éducation nationale. On garde la procédure, on change la facture et, pour la domotique, la prise.</p>
-      <h3>Puis-je encastrer un Shelly moi-même pour éviter l’adaptateur ?</h3>
-      <p>Non. Le module voit bien le 230 V, mais le travail dans le boîtier est réservé à une personne qualifiée. Un adaptateur permanent mal choisi, ou un appareil au-dessus de 10 A sur une T13, est le risque concret à éviter.</p>
-      <h3>La page couvre-t-elle la Suisse alémanique ?</h3>
-      <p>Le PER décrit ici est romand. La prise T13, elle, est la même outre-Sarine. Le rappel électrique en allemand est sur <a href="/de/smart-home/smarte-steckdosen/">les prises connectées (guide allemand)</a>.</p>
+      <h2>FAQ Suisse</h2>
+      <details class="gt-fold gt-fold--faq">
+        <summary>Un guide français sur mBot est-il faux en Suisse ?</summary>
+        <div class="gt-fold__answer"><p>Non pour le logiciel, le câble USB et les blocs mBlock. Oui s’il affiche un prix en euros, une prise Type E ou le programme de l’Éducation nationale. On garde la procédure, on change la facture et, pour la domotique, la prise.</p></div>
+      </details>
+      <details class="gt-fold gt-fold--faq">
+        <summary>Puis-je encastrer un Shelly moi-même ?</summary>
+        <div class="gt-fold__answer"><p>Le travail dans le boîtier est réservé à une personne qualifiée. Un adaptateur permanent mal choisi, ou un appareil au-dessus de 10 A sur une T13, est le risque à éviter.</p></div>
+      </details>
+      <details class="gt-fold gt-fold--faq">
+        <summary>La page couvre-t-elle la Suisse alémanique ?</summary>
+        <div class="gt-fold__answer"><p>Le PER décrit ici est romand. La prise T13 est la même outre-Sarine. Rappel électrique en allemand : <a href="/de/smart-home/smarte-steckdosen/">prises connectées (guide DE)</a>.</p></div>
+      </details>
 
       <h2>Autres guides francophones</h2>
       <p><a href="/belgique/">Belgique</a> · <a href="/luxembourg/">Luxembourg</a> · <a href="/monaco/">Monaco</a> · <a href="/">France (accueil)</a> · <a href="/about/">À propos de l’équipe</a></p>

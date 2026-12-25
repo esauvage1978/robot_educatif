@@ -56,6 +56,7 @@ pairs.sort((a, b) => b[0].length - a[0].length);
 
 let changed = 0;
 for (const file of walk(srcRoot)) {
+	const rel = path.relative(srcRoot, file);
 	let text = fs.readFileSync(file, 'utf8');
 	let next = text;
 	for (const [from, to] of pairs) {
@@ -66,6 +67,13 @@ for (const file of walk(srcRoot)) {
 			'g',
 		);
 		next = next.replace(re, to);
+	}
+	// /us/ → /en/ (301 en prod) : chemins internes absolus uniquement.
+	if (!shouldSkipFile(rel)) {
+		const usRe = /(?<=['"`(])\/us\//g;
+		if (usRe.test(next)) {
+			next = next.replace(/(?<=['"`(])\/us\//g, '/en/');
+		}
 	}
 	if (next !== text) {
 		fs.writeFileSync(file, next);

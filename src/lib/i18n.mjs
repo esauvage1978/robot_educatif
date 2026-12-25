@@ -577,7 +577,7 @@ const EN_RATTACHEES = [
 	{ fr: '/categorie/guide/', en: '/en/buying-guides/' },
 	{ fr: '/categorie/comparatif/', en: '/en/comparisons/' },
 	{ fr: '/telecharger-mblock-5-gratuit-guide-2026/', en: '/en/download-mblock-5-free/', de: '/de/mblock-5-kostenlos-herunterladen/' },
-	{ fr: '/robot-moins-de-100-euros/', en: '/en/educational-robot-under-100/' },
+	{ fr: '/robot-moins-de-100-euros/', en: '/en/educational-robot-under-100/', es: '/es/robot-educativo-menos-de-100-euros/' },
 	{ fr: '/decouvrez-makeblock-cyberpi-une-carte-de-developpement-electronique-polyvalente/', en: '/en/makeblock-cyberpi-overview/', de: '/de/makeblock-cyberpi-ueberblick/', it: '/it/makeblock-cyberpi-panoramica/' },
 	{ fr: '/le-robot-tale-bot-de-chez-matatalab-un-outil-educatif-pour-enfants/', en: '/en/matatalab-tale-bot-educational-robot/', de: '/de/matatalab-tale-bot-lernroboter/', it: '/it/matatalab-tale-bot-robot-educativo/' },
 	{ fr: '/mblock-en-ligne-programmer-sans-installer/', en: '/en/mblock-online-no-install/', de: '/de/mblock-online-ohne-installation/', it: '/it/mblock-online-senza-installazione/' },
@@ -990,6 +990,7 @@ export const ES_PAGES = [
 	{ href: '/es/black-friday/', fr: '/black-friday/', title: 'Black Friday 2026: robots educativos y domótica' },
 	{ href: '/es/regalo-navidad-robot-educativo-2026/', fr: '/robot-educatif-cadeau-noel-2026/', title: 'Regalo Navidad 2026: robots educativos programables' },
 	{ href: '/es/mejor-robot-programable-para-ninos/', fr: '/meilleur-robot-programmable-enfant-2026/', title: 'Mejor robot programable para niños: cómo elegir según la edad' },
+	{ href: '/es/robot-educativo-menos-de-100-euros/', fr: '/robot-moins-de-100-euros/', title: 'Robot educativo menos de 100 €: guía 2026' },
 	{ href: '/es/equipo-robotica-para-inquilinos/', fr: '/equipement-robotique-locataire/', title: 'Equipo de robótica para inquilinos: qué elegir sin taller' },
 	{ href: '/es/kit-robot-arduino-para-ninos/', fr: '/meilleur-robot-educatif-arduino-kit-choisir/', title: 'Kit de robot Arduino para niños: cómo elegirlo' },
 	{ href: '/es/unboxing-osoyoo-sport-car-v1/', fr: '/unboxing-osoyoo-sport-car-v1-arduino/', title: 'Unboxing OSOYOO Sport Car V1.0: batería incluida y 6 lecciones gratis' },
@@ -1107,6 +1108,14 @@ export function expandLangPair(pair) {
 	return x;
 }
 
+/** Lien canonique pour le sélecteur en-US (évite /us/ qui redirige en 301). */
+export function canonicalEnUsHref(pair, enHref = '/en/') {
+	const expanded = expandLangPair(pair);
+	if (expanded?.us) return expanded.us;
+	if (expanded?.en) return expanded.en;
+	return enHref;
+}
+
 export function findPair(pathname) {
 	const p = norm(pathname);
 	for (const paths of Object.values(SECTION_INDEX_PATHS)) {
@@ -1138,7 +1147,7 @@ export function findPair(pathname) {
 		const found = LANG_PAIRS.find((x) => x.en === enP);
 		if (found) return expandLangPair(found);
 	}
-	if (p.startsWith('/us/') || p === '/us/') {
+	if (p.startsWith('/en/') || p === '/en/') {
 		const enP = p.replace(/^\/us(\/|$)/, '/en$1');
 		const found = LANG_PAIRS.find((x) => x.en === enP);
 		if (found) return expandLangPair(found);

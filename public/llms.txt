@@ -27,7 +27,7 @@ Version intégrale des pages listées ci-dessous (texte extrait, sans menus) : h
 - [Meilleur robot programmable enfant 2026](https://robot-educatif.info/meilleur-robot-programmable-enfant-2026/): comparatif par âge et budget
 - [Quel robot éducatif choisir en 2026](https://robot-educatif.info/quel-robot-educatif-choisir-2026/): panorama des gammes Makeblock, LEGO, ELEGOO
 - [Hub domotique — par où commencer](https://robot-educatif.info/domotique/): Home Assistant, Zigbee, ESP32, robots aspirateurs
-- [Débuter en domotique (guide complet)](https://robot-educatif.info/domotique/debuter-en-domotique-guide-complet/): première installation sans cloud obligatoire
+- [Débuter en domotique (par où commencer)](https://robot-educatif.info/domotique/debuter-domotique-par-ou-commencer/): première installation sans cloud obligatoire
 
 ## Guides par âge détaillés (FR)
 - [Robot enfant 4 ans](https://robot-educatif.info/robot-enfant-4-ans/)

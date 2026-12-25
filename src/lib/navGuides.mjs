@@ -292,7 +292,7 @@ export function noelSeasonalPromo(pathname) {
 	if (p === '/uk' || p.startsWith('/uk/')) {
 		return { href: '/uk/educational-robot-christmas-gifts-2026/', title: 'Christmas gifts 2026', text: 'UK robotics gift guide' };
 	}
-	if (p === '/en' || p.startsWith('/en/') || p === '/us' || p.startsWith('/us/')) {
+	if (p === '/en' || p.startsWith('/en/') || p === '/us' || p.startsWith('/en/')) {
 		return { href: '/en/educational-robot-christmas-gifts-2026/', title: 'Christmas gifts 2026', text: 'Robots by age and budget' };
 	}
 	return {
@@ -320,7 +320,7 @@ export function navGuidesForPath(pathname) {
 	const isEn = p === '/en' || p.startsWith('/en/');
 	const isUk = p === '/uk' || p.startsWith('/uk/');
 	const isCa = p === '/ca' || p.startsWith('/ca/');
-	const isUs = p === '/us' || p.startsWith('/us/');
+	const isUs = p === '/us' || p.startsWith('/en/');
 	const promo = christmasPromo(pathname);
 	const patch = (base) => ({ ...base, promo, groups: guidesWithMbot(base, pathname) });
 	if (isEn || isUk || isCa || isUs) return patch(NAV_GUIDES_EN);

@@ -26,9 +26,10 @@ const heroMbot2 = catalog.mbot2;
 const heroMbot2Price = heroMbot2 && !heroMbot2.amazonIndispo ? heroMbot2.priceRange : '';
 const heroMbot2Href = heroMbot2?.asin && !heroMbot2.amazonIndispo ? amazonDpUrl(heroMbot2.asin, 'es') : '';
 const heroImage = withImageVersion(withBase('/mbot2-hero-v2.webp'));
-const comparisons = ['/es/regalo-navidad-robot-educativo-2026/', '/es/raspberry-pi-3-vs-4-vs-5/', '/es/shelly-gen4-que-modulo-elegir/'].map(card);
+const comparisons = ['/es/regalo-navidad-robot-educativo-2026/', '/es/robot-educativo-menos-de-100-euros/', '/es/raspberry-pi-3-vs-4-vs-5/', '/es/shelly-gen4-que-modulo-elegir/'].map(card);
 const tutorials = ['/es/kit-robot-arduino-para-ninos/', '/es/marcas/'].map(card);
 const ages = [
+	{ badge: '<100 €', title: 'Robot educativo ajustado', text: 'Comparativa mBot, ELEGOO y opciones de entrada con presupuesto limitado', href: '/es/robot-educativo-menos-de-100-euros/' },
 	{ badge: '6–8 años', title: 'Primer robot programable', text: 'Programación por bloques, robot casi montado, actividades sencillas con sensores', href: '/es/mejor-robot-programable-para-ninos/' },
 	{ badge: '9–12 años', title: 'De los bloques a Python', text: 'Primero bloques tipo Scratch, luego Python en el mBot2', href: '/es/mejor-robot-programable-para-ninos/' },
 	{ badge: 'Desde 13 años', title: 'Kits de robot Arduino', text: 'Cableado, C/C++ en el Arduino IDE, proyectos más largos', href: '/es/kit-robot-arduino-para-ninos/' },

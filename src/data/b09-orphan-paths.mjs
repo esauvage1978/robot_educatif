@@ -80,7 +80,6 @@ export const B09_ORPHAN_PATHS = [
 	'/es/domotica/proyectos/porton-electrico-desde-el-telefono/',
 	'/es/eilik-robot-de-mesa/',
 	'/es/python-conecta-4-1-cuadricula/',
-	'/es/robot-educativo-menos-de-100-euros/',
 	'/it/accessori/',
 	'/it/creare-account-mblock/',
 	'/it/domotica/porta-garage-connessa/',

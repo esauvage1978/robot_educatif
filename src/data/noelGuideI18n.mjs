@@ -77,7 +77,7 @@ export const NOEL_PATHS = {
 	en: '/en/educational-robot-christmas-gifts-2026/',
 	uk: '/uk/educational-robot-christmas-gifts-2026/',
 	ca: '/ca/educational-robot-christmas-gifts-2026/',
-	us: '/us/educational-robot-christmas-gifts-2026/',
+	us: '/en/educational-robot-christmas-gifts-2026/',
 	de: '/de/lernroboter-weihnachtsgeschenke-2026/',
 	it: '/it/regalo-natale-robot-educativo-2026/',
 	es: '/es/regalo-navidad-robot-educativo-2026/',
