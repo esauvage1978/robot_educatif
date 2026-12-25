@@ -67,6 +67,10 @@ export const AUDIT_BROKEN_INTERNAL_REPLACEMENTS = [
 	['/de/categorie/scratch/', '/categorie/scratch/'],
 	['/de/kategorie/mbot/', '/categorie/mbot/'],
 	['/nl/mbot-vs-mbot2/', '/en/mbot-vs-mbot2/'],
+	['/nl/smart-home/esp32-project-bom-generator/', '/en/smart-home/esp32-project-bom-generator/'],
+	['/nl/smart-home/zigbee-bereik-simulator/', '/en/smart-home/zigbee-coverage-simulator/'],
+	['/nl/domotica/esp32-project-bom-generator/', '/en/smart-home/esp32-project-bom-generator/'],
+	['/nl/domotica/zigbee-bereik-simulator/', '/en/smart-home/zigbee-coverage-simulator/'],
 	// Domotique : guides débutant (slug EN dans contenus ES/IT/DE/NL)
 	['/de/smart-home/getting-started/', '/de/smart-home/einstieg/'],
 	['/es/domotica/getting-started/', '/es/domotica/como-empezar/'],

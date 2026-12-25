@@ -39,7 +39,7 @@ export function searchLocaleFromPath(pathname) {
 	const p = pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
 	if (p === '/uk' || p.startsWith('/uk/')) return 'uk';
 	if (p === '/ca' || p.startsWith('/ca/')) return 'ca';
-	if (p === '/us' || p.startsWith('/us/')) return 'en';
+	if (p === '/us' || p.startsWith('/en/')) return 'en';
 	if (p === '/en' || p.startsWith('/en/')) return 'en';
 	if (p === '/de' || p.startsWith('/de/')) return 'de';
 	if (p === '/it/' || p.startsWith('/it/')) return 'it';

@@ -135,7 +135,7 @@ function langOf(pathname) {
 		p === '/ca' ||
 		p.startsWith('/ca/') ||
 		p === '/us' ||
-		p.startsWith('/us/')
+		p.startsWith('/en/')
 	) {
 		return 'en';
 	}

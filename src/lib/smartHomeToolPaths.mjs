@@ -32,7 +32,7 @@ export const SMART_HOME_TOOL_PATHS = {
 		de: '/de/smart-home/zigbee-reichweiten-simulator/',
 		it: '/it/domotica/simulatore-copertura-zigbee/',
 		es: '/es/domotica/simulador-cobertura-zigbee/',
-		nl: '/nl/smart-home/zigbee-bereik-simulator/',
+		nl: '/en/smart-home/zigbee-coverage-simulator/',
 	},
 	protocolHub: {
 		fr: '/domotique/matrice-protocoles-hubs-domotique/',
@@ -52,7 +52,7 @@ export const SMART_HOME_TOOL_PATHS = {
 		de: '/de/smart-home/esp32-projekt-stueckliste-generator/',
 		it: '/it/domotica/generatore-progetto-esp32-bom/',
 		es: '/es/domotica/generador-proyecto-esp32-bom/',
-		nl: '/nl/smart-home/esp32-project-bom-generator/',
+		nl: '/en/smart-home/esp32-project-bom-generator/',
 	},
 };
 

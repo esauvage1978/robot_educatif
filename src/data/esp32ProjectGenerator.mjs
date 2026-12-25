@@ -12,7 +12,7 @@ export const ESP32_BOM_PATHS = {
 	de: '/de/smart-home/esp32-projekt-stueckliste-generator/',
 	es: '/es/domotica/generador-proyecto-esp32-bom/',
 	it: '/it/domotica/generatore-progetto-esp32-bom/',
-	nl: '/nl/smart-home/esp32-project-bom-generator/',
+	nl: '/en/smart-home/esp32-project-bom-generator/',
 };
 
 export function copyLang(lang) {

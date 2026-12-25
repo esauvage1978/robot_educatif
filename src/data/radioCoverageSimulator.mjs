@@ -9,7 +9,7 @@ export const COVERAGE_PAGE_PATHS = {
 	de: '/de/smart-home/zigbee-reichweiten-simulator/',
 	es: '/es/domotica/simulador-cobertura-zigbee/',
 	it: '/it/domotica/simulatore-copertura-zigbee/',
-	nl: '/nl/smart-home/zigbee-bereik-simulator/',
+	nl: '/en/smart-home/zigbee-coverage-simulator/',
 };
 
 const hubFr = '/domotique/';

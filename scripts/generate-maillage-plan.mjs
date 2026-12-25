@@ -49,7 +49,7 @@ const B09_REDIRECT_CANONICAL = new Map(
 		'/domotique/100-projets-domotique-utiles-2026/': '/domotique/configurateur-projet-domotique/',
 		'/domotique/automatiser-porte-garage-homey/': '/domotique/ouvrir-porte-garage-smartphone-esp32-esphome/',
 		'/domotique/codes-erreurs-domotique/': '/domotique/codes-erreurs-depannage-zigbee-home-assistant-shelly/',
-		'/domotique/maison-connectee-sans-cloud-100-pourcent-locale/': '/domotique/debuter-en-domotique-guide-complet/',
+		'/domotique/maison-connectee-sans-cloud-100-pourcent-locale/': '/domotique/debuter-domotique-par-ou-commencer/',
 		'/domotique/pieces-detachees-sav-domotique/': '/domotique/pieces-detachees-capteurs-compatibles-moins-cher/',
 		'/domotique/suivre-consommation-electrique-prise-connectee/': '/domotique/projets/suivi-consommation-electrique/',
 		'/domotique/volet-roulant-sans-neutral/': '/domotique/projets/volet-roulant-connecte/',

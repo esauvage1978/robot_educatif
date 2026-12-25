@@ -3102,16 +3102,16 @@
     ],
     "/domotique/configurateur-projet-domotique/": [
       {
+        "href": "/domotique/debuter-domotique-par-ou-commencer/",
+        "title": "Débuter en domotique : par où commencer en 2026 ?"
+      },
+      {
         "href": "/domotique/code-erreur/sonoff-zbdongle-ezsp-ember-zbdongle-e/",
         "title": "Sonoff ZBDongle-E — EZSP / pilote Ember (firmware 7.4+)"
       },
       {
         "href": "/domotique/code-erreur/shelly-overtemp/",
         "title": "Shelly — ERR_OVERTEMP (> 95 °C, boîte d’encastrement)"
-      },
-      {
-        "href": "/domotique/matrice-compatibilite-home-assistant-homey-zigbee-matter/",
-        "title": "Matrice Compatibilite Home Assistant Homey Zigbee Matter"
       }
     ],
     "/domotique/diagnostic-par-symptome/": [
@@ -8376,16 +8376,16 @@
     ],
     "/es/instalar-bloques-mbot/": [
       {
-        "href": "/es/robot-educativo-menos-de-100-euros/",
-        "title": "Robot educativo menos de 100 €: guía 2026"
-      },
-      {
         "href": "/es/marca-matatalab/",
         "title": "Matatalab: nuestra opinión sobre la marca (Tale-Bot Pro probado)"
       },
       {
         "href": "/es/kit-robot-arduino-para-ninos/",
         "title": "Kit de robot Arduino para niños: cómo elegirlo (2026)"
+      },
+      {
+        "href": "/es/domotica/errores-principiante-domotica-faq/",
+        "title": "Errores de principiante en domótica (FAQ)"
       }
     ],
     "/es/instalar-mblock-5-windows/": [
@@ -9146,16 +9146,16 @@
     ],
     "/es/robots-educativos-2026-2027-calendario-guia-compra/": [
       {
-        "href": "/es/robot-educativo-menos-de-100-euros/",
-        "title": "Robot educativo menos de 100 €: guía 2026"
-      },
-      {
         "href": "/es/makeblock-cyberpi-resumen/",
         "title": "CyberPi de Makeblock: opinión y tutorial de Python para empezar"
       },
       {
         "href": "/es/descargar-mblock-5-gratis/",
         "title": "Descargar mBlock 5 gratis: enlace oficial e IDE en línea"
+      },
+      {
+        "href": "/es/domotica/matriz-compatibilidad-home-assistant-homey-zigbee-matter/",
+        "title": "Matriz Compatibilidad Home Assistant Homey Zigbee Matter"
       }
     ],
     "/es/robots-educativos-4-7-anos/": [
@@ -15864,16 +15864,16 @@
     ],
     "/domotique/agent-ia-homey-cle-api-advanced-flow/": [
       {
+        "href": "/domotique/debuter-domotique-par-ou-commencer/",
+        "title": "Débuter en domotique : par où commencer en 2026 ?"
+      },
+      {
         "href": "/domotique/projets-esp32/",
         "title": "Projets Esp32"
       },
       {
         "href": "/domotique/ouvrir-porte-garage-smartphone-esp32-esphome/",
         "title": "Ouvrir sa porte de garage depuis son smartphone avec un ESP32, ESPHome et Home Assistant"
-      },
-      {
-        "href": "/domotique/code-erreur/sonoff-zbdongle-ezsp-ember-zbdongle-e/",
-        "title": "Sonoff ZBDongle-E — EZSP / pilote Ember (firmware 7.4+)"
       }
     ],
     "/domotique/bases-cablage-esp32-gpio/": [
@@ -16046,16 +16046,16 @@
     ],
     "/domotique/home-assistant-green-vs-raspberry-pi-5/": [
       {
-        "href": "/domotique/debuter-en-domotique-guide-complet/",
-        "title": "Débuter en domotique : le guide complet"
-      },
-      {
         "href": "/domotique/code-erreur/z2m-no-route/",
         "title": "Zigbee2MQTT — « No network route » / appareil injoignable"
       },
       {
         "href": "/domotique/homey-pro-vs-homey-pro-mini-comparatif/",
         "title": "Homey Pro 2026 vs Homey Pro mini"
+      },
+      {
+        "href": "/domotique/code-erreur/sonoff-zigbee-bridge-pro-offline/",
+        "title": "Sonoff Bridge Pro — coordinateur offline (eWeLink)"
       }
     ],
     "/domotique/home-assistant-jeedom-homey-quel-systeme-choisir/": [
@@ -16312,16 +16312,16 @@
     ],
     "/domotique/projets-esp32-domotique/": [
       {
+        "href": "/domotique/debuter-domotique-par-ou-commencer/",
+        "title": "Débuter en domotique : par où commencer en 2026 ?"
+      },
+      {
         "href": "/domotique/premiers-appareils-domotique-acheter/",
         "title": "Premiers appareils à acheter en domotique"
       },
       {
         "href": "/domotique/rubrique/",
         "title": "Rubrique"
-      },
-      {
-        "href": "/domotique/code-erreur/aqara-interview-sleep/",
-        "title": "Aqara — interview failed (capteur endormi)"
       }
     ],
     "/domotique/protocoles-domotique-zigbee-wifi-thread-matter/": [
@@ -16480,16 +16480,16 @@
     ],
     "/domotique/secours-electrique-home-assistant-onduleur-station-ecoflow-shelly/": [
       {
-        "href": "/domotique/debuter-en-domotique-guide-complet/",
-        "title": "Débuter en domotique : le guide complet"
-      },
-      {
         "href": "/domotique/code-erreur/shelly-pro-3em-negative-power/",
         "title": "Shelly Pro 3EM — puissance négative (CT)"
       },
       {
         "href": "/domotique/mises-a-jour-ota-esphome/",
         "title": "Mises à jour OTA ESPHome sans câble"
+      },
+      {
+        "href": "/domotique/code-erreur/mbot-motor-reverse/",
+        "title": "mBot — moteur qui tourne à l’envers"
       }
     ],
     "/domotique/secours-electrique-home-assistant-onduleur-station/": [
@@ -16530,8 +16530,8 @@
         "title": "Quelle box domotique choisir quand on débute ?"
       },
       {
-        "href": "/domotique/debuter-en-domotique-guide-complet/",
-        "title": "Débuter en domotique : le guide complet"
+        "href": "/domotique/code-erreur/homey-mini-thread-br-unavailable/",
+        "title": "Homey Mini — ERR_THREAD_BR_UNAVAILABLE (Thread / Matter indisponible)"
       }
     ],
     "/domotique/test-heatzy-pilote-pro-fil-pilote-homey/": [
@@ -29571,6 +29571,6 @@
   },
   "stats": {
     "pagesWithSupplement": 1917,
-    "b09InKnown": 73
+    "b09InKnown": 72
   }
 }

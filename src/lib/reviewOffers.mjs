@@ -237,7 +237,7 @@ function localeFromPath(pathname) {
 	if (p.startsWith('/de/')) return 'de';
 	if (p.startsWith('/it/')) return 'it';
 	if (p.startsWith('/es/')) return 'es';
-	if (p.startsWith('/en/') || p.startsWith('/uk/') || p.startsWith('/ca/') || p.startsWith('/us/')) return 'en';
+	if (p.startsWith('/en/') || p.startsWith('/uk/') || p.startsWith('/ca/') || p.startsWith('/en/')) return 'en';
 	return 'fr';
 }
 
