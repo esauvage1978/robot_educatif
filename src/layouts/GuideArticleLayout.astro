@@ -320,34 +320,34 @@ const compareIntroFr =
 						</div>
 					</section>
 				)}
+				{showRubriqueShell && guide.answer?.title && (
+					<GuideRxmAnswer
+						title={guide.answer.title}
+						html={guide.answer.html}
+						illustration={guide.illustration}
+						ctaLabel={guide.answer.ctaLabel}
+						ctaHref={guide.answer.ctaHref}
+						ctaProductHref={guide.answer.ctaProductHref}
+						ctaProductLabel={guide.answer.ctaProductLabel}
+					/>
+				)}
+				{showRubriqueShell && guide.points.length > 0 && (
+					<GuideRxmPoints
+						pointsTitle={guide.pointsTitle}
+						pointsIntro={guide.pointsIntro}
+						points={guide.points}
+					/>
+				)}
 				<div class:list={['gt-prose prose rx-prose', proseExtraClass, `prose--slug-${articleSlug}`]}>
 					{showCulturaBanners && <CulturaBannerArticle />}
 					<PartenaireNoelEncarts />
-					{showRubriqueShell && guide.answer?.title && (
-						<GuideRxmAnswer
-							title={guide.answer.title}
-							html={guide.answer.html}
-							illustration={guide.illustration}
-							ctaLabel={guide.answer.ctaLabel}
-							ctaHref={guide.answer.ctaHref}
-							ctaProductHref={guide.answer.ctaProductHref}
-							ctaProductLabel={guide.answer.ctaProductLabel}
-						/>
-					)}
-					{showRubriqueShell && guide.points.length > 0 && (
-						<GuideRxmPoints
-							pointsTitle={guide.pointsTitle}
-							pointsIntro={guide.pointsIntro}
-							points={guide.points}
-						/>
-					)}
 					<slot />
-					{showRubriqueShell && guide.faq.length > 0 && <GuideRxmFaq title={guide.faqTitle} items={guide.faq} />}
 					{gscIntent && (
 						<GscIntentCta config={gscIntent} phase="conclusion" rxm noelHref={noelHref} withoutPartnerShops={guide.hidePartnerShopsInPriceBlocks} />
 					)}
 					{chooseRobotAges && <ChooseRobotBox ages={chooseRobotAges} />}
 				</div>
+				{showRubriqueShell && guide.faq.length > 0 && <GuideRxmFaq title={guide.faqTitle} items={guide.faq} />}
 				{showGuideBlocks && guide.warningBandHtml && (
 					<div class="gt-prose prose rx-prose rxm-card">
 						<p set:html={guide.warningBandHtml} />
