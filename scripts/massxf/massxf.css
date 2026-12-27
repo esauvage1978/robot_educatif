@@ -59,6 +59,7 @@
 .catalog-pilot .gt-body__main > .gt-readalso.rx,.catalog-pilot .gt-body__main > .gt-engage.rx{margin-top:2.6rem}
 .catalog-pilot .gt-body__main > .gt-readalso.rx > .st{margin-top:0}
 .catalog-pilot .gt-body__main > .gt-engage.rx .rx-share > .st{margin-top:0}
+.catalog-pilot .guide-tpl .gt-body__main .gt-readalso-slot,.catalog-pilot .guide-tpl .gt-body__main .gt-engage,.catalog-pilot .guide-tpl .gt-body__main .gt-engage__row,.catalog-pilot .guide-tpl .gt-body__main .gt-engage .sbv,.catalog-pilot .guide-tpl .gt-body__main .gt-engage .follow-block{width:100%;max-width:none;box-sizing:border-box}
 /* pubs partenaires conservées */
 .catalog-pilot .gt-body__main > .cultura-article-ads{margin:18px 0}
 /* bloc affiliation */

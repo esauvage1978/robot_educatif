@@ -234,7 +234,6 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 			title={title}
 			description={description}
 			crumbs={articleSlug ? [{ label: 'Accueil', href: '/' }, { label: 'Blog', href: '/blog/' }, { label: title }] : []}
-			relatedLinks={relatedLinks}
 			proseClass={articleSlug ? `prose--slug-${articleSlug}` : false}
 		>
 			<Fragment slot="byline">

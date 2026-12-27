@@ -4,9 +4,6 @@
  * Fil d'Ariane, ph-head, méta, corps en carte rx-prose (gt-body__main), à lire aussi, engagement.
  */
 import '../../styles/guide-template.css';
-import { getCollection } from 'astro:content';
-import { resolveRelatedThumbs } from '../../lib/sidebarRelatedThumb';
-import { withBase } from '../../lib/siteUrl';
 import Breadcrumb from '../Breadcrumb.astro';
 import GuideRxmAtoc from '../guide-rxm/GuideRxmAtoc.astro';
 import FollowBlock from '../FollowBlock.astro';
@@ -21,7 +18,6 @@ interface Props {
 	title: string;
 	description?: string;
 	crumbs?: Crumb[];
-	relatedLinks?: { title: string; href: string }[];
 	proseClass?: string | false;
 	extraProseClass?: string;
 	/** Conservé pour compat ; ignoré (toujours RXM natif). */
@@ -62,7 +58,6 @@ const {
 	title,
 	description,
 	crumbs = [],
-	relatedLinks,
 	proseClass,
 	extraProseClass,
 	showFollow = true,
@@ -71,29 +66,21 @@ const {
 const lede = chapeauText(description, title, lang);
 
 const L = {
-	fr: { crumbs: "Fil d'Ariane", same: 'Sur le même sujet', engage: 'Partager, noter et poser une question', toc: 'Sommaire', tocTog: "Sommaire de l'article" },
-	en: { crumbs: 'Breadcrumb', same: 'On the same topic', engage: 'Share, rate and ask a question', toc: 'Contents', tocTog: 'Article contents' },
-	uk: { crumbs: 'Breadcrumb', same: 'On the same topic', engage: 'Share, rate and ask a question', toc: 'Contents', tocTog: 'Article contents' },
-	ca: { crumbs: 'Breadcrumb', same: 'On the same topic', engage: 'Share, rate and ask a question', toc: 'Contents', tocTog: 'Article contents' },
-	de: { crumbs: 'Brotkrumen-Navigation', same: 'Zum selben Thema', engage: 'Teilen, bewerten und eine Frage stellen', toc: 'Inhalt', tocTog: 'Inhalt des Artikels' },
-	es: { crumbs: 'Ruta de navegación', same: 'Sobre el mismo tema', engage: 'Compartir, valorar y hacer una pregunta', toc: 'Índice', tocTog: 'Índice del artículo' },
-	it: { crumbs: 'Percorso di navigazione', same: 'Sullo stesso argomento', engage: 'Condividi, valuta e fai una domanda', toc: 'Indice', tocTog: "Indice dell'articolo" },
-	nl: { crumbs: 'Kruimelpad', same: 'Over hetzelfde onderwerp', engage: 'Delen, beoordelen en een vraag stellen', toc: 'Inhoud', tocTog: 'Inhoud van het artikel' },
+	fr: { crumbs: "Fil d'Ariane", engage: 'Partager, noter et poser une question', toc: 'Sommaire', tocTog: "Sommaire de l'article" },
+	en: { crumbs: 'Breadcrumb', engage: 'Share, rate and ask a question', toc: 'Contents', tocTog: 'Article contents' },
+	uk: { crumbs: 'Breadcrumb', engage: 'Share, rate and ask a question', toc: 'Contents', tocTog: 'Article contents' },
+	ca: { crumbs: 'Breadcrumb', engage: 'Share, rate and ask a question', toc: 'Contents', tocTog: 'Article contents' },
+	de: { crumbs: 'Brotkrumen-Navigation', engage: 'Teilen, bewerten und eine Frage stellen', toc: 'Inhalt', tocTog: 'Inhalt des Artikels' },
+	es: { crumbs: 'Ruta de navegación', engage: 'Compartir, valorar y hacer una pregunta', toc: 'Índice', tocTog: 'Índice del artículo' },
+	it: { crumbs: 'Percorso di navigazione', engage: 'Condividi, valuta e fai una domanda', toc: 'Indice', tocTog: "Indice dell'articolo" },
+	nl: { crumbs: 'Kruimelpad', engage: 'Delen, beoordelen en een vraag stellen', toc: 'Inhoud', tocTog: 'Inhoud van het artikel' },
 }[lang] ?? {
 	crumbs: "Fil d'Ariane",
-	same: 'Sur le même sujet',
 	engage: 'Partager, noter et poser une question',
 	toc: 'Sommaire',
 	tocTog: "Sommaire de l'article",
 };
 
-const pathname = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
-let related: { href: string; title: string; imgSrc: string; imgAlt: string }[] = [];
-if (relatedLinks?.length) {
-	const allPosts = await getCollection('blog');
-	const domotiquePosts = await getCollection('domotique');
-	related = resolveRelatedThumbs(relatedLinks, pathname, allPosts, domotiquePosts);
-}
 const hasMedia = Astro.slots.has('media');
 const hasMeta = Astro.slots.has('meta');
 const hasBefore = Astro.slots.has('before');
@@ -169,30 +156,6 @@ const followLang = followLangFor(lang);
 
 							<div class="gt-readalso-slot">
 								<slot name="readalso" />
-								{related.length > 0 && (
-									<div class="gt-related" data-pagefind-ignore="all">
-										<h2 class="gt-related__title gt-h2">{L.same}</h2>
-										<ul>
-											{related.map((item) => (
-												<li>
-													<a href={withBase(item.href)}>
-														{item.imgSrc && (
-															<img
-																src={withBase(item.imgSrc)}
-																alt=""
-																width="112"
-																height="84"
-																loading="lazy"
-																decoding="async"
-															/>
-														)}
-														<span>{item.title}</span>
-													</a>
-												</li>
-											))}
-										</ul>
-									</div>
-								)}
 							</div>
 
 							<section class="gt-engage" aria-label={L.engage}>
