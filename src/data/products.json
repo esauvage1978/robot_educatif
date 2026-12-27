@@ -129,8 +129,8 @@
     "description": "Nano-ordinateur puissant pour robotique avancée",
     "badge": "Recommandé",
     "priceRange": "139,23 €",
-    "partnerLabel": "Voir chez SparkFun",
-    "partnerUrl": "https://www.sparkfun.com/?aff=WRBz4h1uMN",
+    "partnerLabel": "",
+    "partnerUrl": "",
     "prixReleveLe": "04/11/2026 14:02",
     "imageAmazon": "https://m.media-amazon.com/images/I/41WpP-0tXnL._SL500_.jpg"
   },
@@ -154,8 +154,8 @@
     "description": "Version 8GB pour projets gourmands en mémoire",
     "badge": "Version avancée",
     "priceRange": "209,09 €",
-    "partnerLabel": "Voir chez SparkFun",
-    "partnerUrl": "https://www.sparkfun.com/?aff=WRBz4h1uMN",
+    "partnerLabel": "",
+    "partnerUrl": "",
     "prixReleveLe": "04/11/2026 14:02",
     "imageAmazon": "https://m.media-amazon.com/images/I/41UfoxQnTDL._SL500_.jpg"
   },
@@ -302,8 +302,8 @@
     ],
     "description": "Voiture robot Python pour Raspberry Pi (carte non incluse)",
     "priceRange": "69,95 €",
-    "partnerLabel": "Voir chez SunFounder",
-    "partnerUrl": "https://www.sunfounder.com/?ref=acxklqal",
+    "partnerLabel": "",
+    "partnerUrl": "",
     "prixReleveLe": "04/11/2026 14:02",
     "imageAmazon": "https://m.media-amazon.com/images/I/417x1duoSzL._SL500_.jpg"
   },
@@ -323,8 +323,8 @@
     ],
     "description": "Robot voiture IA pour Raspberry Pi (carte non incluse)",
     "priceRange": "89,99 €",
-    "partnerLabel": "Voir chez SunFounder",
-    "partnerUrl": "https://www.sunfounder.com/?ref=acxklqal",
+    "partnerLabel": "",
+    "partnerUrl": "",
     "prixReleveLe": "04/11/2026 14:02",
     "imageAmazon": "https://m.media-amazon.com/images/I/41ptc+fHxaL._SL500_.jpg"
   },
@@ -472,6 +472,45 @@
     "badge": "Résistance / capteurs",
     "priceRange": "",
     "prixReleveLe": "19/12/2026"
+  },
+  "sonoff-zbdongle-e": {
+    "id": "sonoff-zbdongle-e",
+    "name": "SONOFF ZBDongle-E",
+    "asin": "B0B6P22YJC",
+    "image": "/images/products/sonoff-zbdongle-e.webp",
+    "description": "Clé USB coordinateur Zigbee 3.0 pour Home Assistant (ZHA ou Zigbee2MQTT).",
+    "pros": [
+      "Zigbee 3.0 fiable",
+      "Compatible ZHA et Z2M",
+      "Prix accessible"
+    ],
+    "priceRange": ""
+  },
+  "home-assistant-green": {
+    "id": "home-assistant-green",
+    "name": "Home Assistant Green",
+    "asin": "B0CXVKSG19",
+    "image": "/images/products/home-assistant-green.webp",
+    "description": "Box Home Assistant prête à l’emploi, sans Raspberry Pi à assembler.",
+    "pros": [
+      "Home Assistant préinstallé",
+      "Silencieux et compact",
+      "Mises à jour officielles"
+    ],
+    "priceRange": ""
+  },
+  "esp32-c6-devkitc": {
+    "id": "esp32-c6-devkitc",
+    "name": "ESP32-C6-DevKitC-1",
+    "asin": "B0C8HL2X9K",
+    "image": "/images/products/esp32-c6-devkitc.webp",
+    "description": "Carte de développement ESP32-C6 pour projets Wi-Fi, Thread et ESPHome.",
+    "pros": [
+      "Wi-Fi 6 et Bluetooth LE",
+      "Idéal ESPHome / Home Assistant",
+      "Prix modique"
+    ],
+    "priceRange": ""
   },
   "microbit-v2-go": {
     "id": "microbit-v2-go",

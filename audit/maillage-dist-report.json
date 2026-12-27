@@ -11,8 +11,8 @@
       "deadInternalLinks": 0
     },
     "b08": {
-      "below3": 583,
-      "atLeast3": 2580
+      "below3": 585,
+      "atLeast3": 2578
     },
     "b09": {
       "zeroInbound": 642,
@@ -668,6 +668,7 @@
     "/uk/sphero-blueprint-robotics-review-modular-robot/"
   ],
   "b08Low": [
+    "/atelier-stem-imprimante-3d-neuheiten-2026-2027/",
     "/c-arduino-conditions-capteurs-actionneurs/",
     "/ca/best-screen-free-coding-toys/",
     "/ca/class-robot-budget-calculator/",
@@ -1018,6 +1019,7 @@
     "/es/sphero-blueprint-robotics-opinion-robot-modular/",
     "/es/thymio-3-opinion-precio-vs-mbot2/",
     "/es/thymio-vs-mbot/",
+    "/fr-ca/atelier-stem-imprimante-3d-neuheiten-2026-2027/",
     "/fr-ca/c-arduino-conditions-capteurs-actionneurs/",
     "/fr-ca/categorie/6e-a-3e/",
     "/fr-ca/categorie/a-partir-de-4-ans/",

@@ -2,10 +2,12 @@
 /**
  * Grille RXM « Notre choix » (rx-pick rxm-prod) pour les blocs GSC intent des guides catalogue.
  */
-import { MARKET_CONFIG } from '../../lib/amazonMarket.mjs';
+import { MARKET_CONFIG, amazonDpUrl } from '../../lib/amazonMarket.mjs';
 import { amazonOffer } from '../../lib/amazonPriceStore.mjs';
 import { catalogForMarket } from '../../lib/marketProducts.mjs';
 import { productAffiliateHref } from '../../lib/productGoUrl.mjs';
+import { resolvePartnerShopLinks } from '../../lib/productOffersResolver.mjs';
+import { withBase } from '../../lib/siteUrl';
 import { productCutoutRel } from '../../lib/productCutout.mjs';
 import RxmProductPick from '../RxmProductPick.astro';
 import { hasNumericPriceLabel } from '../../lib/productDisplayPrice.mjs';
@@ -58,7 +60,18 @@ const ui = UI[locale] || UI.fr;
 			};
 			const offer =
 				cfg.showPrices && market !== 'us' && p.asin ? amazonOffer(market, p.asin) : null;
-			const amazonHref = p.asin ? productAffiliateHref(p.asin, market) : '';
+			const amazonHref = p.asin
+				? productAffiliateHref({
+						productId: p.id,
+						market,
+						fallbackHref: amazonDpUrl(p.asin, market),
+					})
+				: '';
+			const partnerLinks = resolvePartnerShopLinks(p.id, market, p).map((pt) => ({
+				href: pt.href.startsWith('/') ? withBase(pt.href) : pt.href,
+				label: pt.label,
+				go: pt.go,
+			}));
 			const img = p.image?.startsWith('/') ? p.image : `/images/products/${p.id}.webp`;
 			const meta = [p.ages, (p.languages || []).join(', ')].filter(Boolean).join(' · ');
 			/** catalogue via catalogForMarket : pas de priceRange € hors FR ; hasNumericPriceLabel filtre les placeholders. */
@@ -88,6 +101,7 @@ const ui = UI[locale] || UI.fr;
 					when={when}
 					amazonHref={amazonHref}
 					amazonLabel={ui.amazon}
+					partners={partnerLinks}
 					variant={i % 2 === 1}
 				/>
 			);

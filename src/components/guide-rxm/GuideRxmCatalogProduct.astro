@@ -3,6 +3,7 @@ import type { GuideProduct } from '../../data/guideTemplates/types';
 import { withBase } from '../../lib/siteUrl';
 import { amazonOffer } from '../../lib/amazonPriceStore.mjs';
 import { MARKET_CONFIG, fmtMarketPrice, amazonDpUrl } from '../../lib/amazonMarket.mjs';
+import { productAffiliateHref } from '../../lib/productGoUrl.mjs';
 import prixSuivis from '../../data/promos/prix-suivis.json';
 
 type CardLang = 'fr' | 'en' | 'de' | 'it' | 'es' | 'nl';
@@ -31,7 +32,13 @@ const ui = L[lang] || L.fr;
 const offer = product.asin ? amazonOffer(market, product.asin) : null;
 const amazonHost = cfg.host.replace(/^www\./, '');
 const amazonLabel = market === 'fr' ? 'Amazon.fr' : amazonHost.charAt(0).toUpperCase() + amazonHost.slice(1);
-const href = product.asin ? amazonDpUrl(product.asin, market) : '';
+const href = product.asin
+	? productAffiliateHref({
+			productId: product.id,
+			market,
+			fallbackHref: amazonDpUrl(product.asin, market),
+		})
+	: '';
 
 const kick = product.kicker;
 const brand = kick.includes(' · ') ? kick.split(' · ', 2) : [kick, ''];
@@ -112,7 +119,13 @@ for (const pt of product.partners || []) {
 			</>
 		)}
 		{href && (
-			<a class="cta v" href={href} target="_blank" rel="sponsored nofollow noopener" data-go="amazon">
+			<a
+				class="cta v"
+				href={href.startsWith('/') ? withBase(href) : href}
+				target="_blank"
+				rel="sponsored nofollow noopener"
+				data-go="amazon"
+			>
 				<svg>
 					<use href="#rxc-i-cart" />
 				</svg>

@@ -23,6 +23,8 @@ import EditorialReadAlso from '../components/EditorialReadAlso.astro';
 import ShareBarVisuel from '../components/ShareBarVisuel.astro';
 import GscIntentCta from '../components/GscIntentCta.astro';
 import { gscIntentForPath } from '../lib/gscIntentPages.mjs';
+import EditorialProductRail from '../components/EditorialProductRail.astro';
+import { editorialMonetizationProductIds } from '../lib/editorialMonetization.mjs';
 import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
 import PartenaireNoelEncarts from '../components/PartenaireNoelEncarts.astro';
 import StructuredDataFaq from '../components/StructuredDataFaq.astro';
@@ -88,6 +90,7 @@ const reviewPage = reviewPageForPath(`/domotique/${articleSlug}/`);
 const isReviewLayout = Boolean(reviewPage?.review);
 const reviewOffer = reviewPage?.offer ?? null;
 const gscIntent = gscIntentForPath(Astro.url.pathname);
+const editorialAffiliateIds = editorialMonetizationProductIds(Astro.url.pathname);
 const noelHref = NOEL_PATHS.fr;
 const rxmGuideTemplate = domotiqueGuideFor(articleSlug, pageLang === 'fr' ? 'fr' : (pageLang as 'en' | 'de' | 'it' | 'es' | 'nl'));
 if (rxmGuideTemplate) {
@@ -208,6 +211,9 @@ if (rxmGuideTemplate) {
 			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" rxm />}
 			<PartenaireNoelEncarts />
 			<slot />
+			{!gscIntent && editorialAffiliateIds.length > 0 && (
+				<EditorialProductRail productIds={editorialAffiliateIds} lang={pageLang} />
+			)}
 			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" rxm noelHref={noelHref} />}
 			<Fragment slot="readalso">
 				<EditorialReadAlso supplementalLinks={guideRelated} />
