@@ -47,7 +47,13 @@ const guideTemplate = guideTemplateFor(articleSlug);
 		<Content />
 	</GuideArticleLayout>
 ) : (
-	<BlogPost {...post.data} articleSlug={articleSlug} faqSchema={remarkPluginFrontmatter?.faqSchema} minutes={Number.isFinite(minutesRead) ? minutesRead : undefined}>
+	<BlogPost
+		{...post.data}
+		articleSlug={articleSlug}
+		faqSchema={remarkPluginFrontmatter?.faqSchema}
+		minutes={Number.isFinite(minutesRead) ? minutesRead : undefined}
+		hideHeroMedia={/\bclass=["'][^"']*gt-answer\b|id=["']cat-answer["']/.test(rawBody)}
+	>
 		<Content />
 	</BlogPost>
 )}

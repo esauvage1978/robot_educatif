@@ -32,6 +32,7 @@ import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
 import { isArticleRefonte } from '../lib/articleRefonte.mjs';
 const fm = Astro.props.frontmatter ?? Astro.props;
 const { title, description, updated } = fm;
+const hideHeroMedia = Boolean(fm.hideHeroMedia);
 const minutesRead = Number(fm.minutesRead);
 const readingMinutes = Number.isFinite(minutesRead) && minutesRead > 0 ? minutesRead : undefined;
 const _p = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
@@ -294,7 +295,7 @@ const noelHref = NOEL_PATHS.es;
 			<Fragment slot="byline">
 				<ArticleByline variant="rxm" lang="es" dateText={updated} updated={Boolean(updated)} minutes={readingMinutes} />
 			</Fragment>
-			{ill && (
+			{ill && !hideHeroMedia && (
 				<Fragment slot="media">
 					<img src={withBase(ill.src)} alt={`Ilustración: ${title}`} width="960" height="540" fetchpriority="high" decoding="async" />
 					{!ill.real && (
