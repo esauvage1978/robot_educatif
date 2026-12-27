@@ -4,6 +4,7 @@ import { MARKET_CONFIG, amazonListingUrl, marketFromPathname } from '../lib/amaz
 import { amazonOffer, amazonSnapshot, priceMarket } from '../lib/amazonPriceStore.mjs';
 import { withBase } from '../lib/siteUrl';
 import { productAffiliateHref } from '../lib/productGoUrl.mjs';
+import { resolveProductOffers } from '../lib/productOffersResolver.mjs';
 import { productCutoutRel } from '../lib/productCutout.mjs';
 import { hasNumericPriceLabel } from '../lib/productDisplayPrice.mjs';
 import Button from './Button.astro';
@@ -229,17 +230,27 @@ const amazonUrl = productAffiliateHref({
 });
 const toHref = (href: string) => (href.startsWith('/') ? withBase(href) : href);
 
-const showFrPartners = affiliateMarket === 'fr';
-const culturaUrl = marketCfg.showCultura
-	? (propCulturaUrl !== undefined ? propCulturaUrl : (fromCatalog?.culturaUrl || ''))
-	: '';
-const partnerUrl = showFrPartners
-	? propPartnerUrl !== undefined
-		? propPartnerUrl
-		: product.partnerUrl || ''
-	: '';
+const offersBundle = resolveProductOffers({
+	productId: pidForGo,
+	market: affiliateMarket,
+	catalogRow: fromCatalog || product,
+	asin: finalAsin,
+	searchQuery,
+});
+
+const culturaUrl =
+	marketCfg.showCultura && affiliateMarket === 'fr'
+		? propCulturaUrl !== undefined
+			? propCulturaUrl
+			: fromCatalog?.culturaUrl || ''
+		: '';
+const legacyPartnerUrl =
+	propPartnerUrl !== undefined ? propPartnerUrl : product.partnerUrl || '';
 const partnerLabel = propPartnerLabel || product.partnerLabel || ui.maker;
-const partnerIsSponsored = partnerSponsored ?? sponsoredUrl(partnerUrl);
+const resolvedPartners = offersBundle.partners;
+const partnerUrl = resolvedPartners[0]?.href || (legacyPartnerUrl.startsWith('/go/') ? legacyPartnerUrl : '');
+const partnerIsSponsored =
+	partnerSponsored ?? resolvedPartners[0]?.sponsored ?? sponsoredUrl(partnerUrl);
 
 const placeholderPrice = (value: string) =>
 	!value || /vérifier|voir prix|see today|to check|tagespreis|precio del día|prezzo del giorno|consultar el precio|consulter le prix/i.test(value);
@@ -328,8 +339,23 @@ const primary: ShopLink | null = amazonUrl
 				: null;
 
 const extras: ShopLink[] = [];
-if (culturaUrl && primary?.href !== culturaUrl) extras.push({ href: culturaUrl, label: 'Cultura', sponsored: true });
-if (partnerUrl && primary?.href !== partnerUrl) extras.push({ href: partnerUrl, label: partnerLabel, sponsored: partnerIsSponsored });
+const amazonHrefNorm = amazonUrl ? toHref(amazonUrl) : '';
+for (const pt of resolvedPartners) {
+	const href = pt.href.startsWith('/') ? toHref(pt.href) : pt.href;
+	if (href && href !== amazonHrefNorm && href !== primary?.href) {
+		extras.push({ href, label: pt.label, sponsored: pt.sponsored ?? true });
+	}
+}
+if (culturaUrl && primary?.href !== culturaUrl && !extras.some((e) => e.href === culturaUrl)) {
+	extras.push({ href: culturaUrl, label: 'Cultura', sponsored: true });
+}
+if (
+	partnerUrl &&
+	primary?.href !== partnerUrl &&
+	!extras.some((e) => e.href === (partnerUrl.startsWith('/') ? toHref(partnerUrl) : partnerUrl))
+) {
+	extras.push({ href: partnerUrl, label: partnerLabel, sponsored: partnerIsSponsored });
+}
 if (officialUrl && primary?.href !== officialUrl) extras.push({ href: officialUrl, label: ui.official, sponsored: false });
 
 ---

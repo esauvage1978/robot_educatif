@@ -1,0 +1,66 @@
+---
+/**
+ * Carte produit RXM après la résolution sur les fiches code erreur domotique (630 pages).
+ */
+import ProductBox from './ProductBox.astro';
+import { ERROR_CATALOG_PRODUCT_META, resolveErrorCatalogProductId } from '../data/errorCatalogProductMeta.mjs';
+import { marketFromPathname } from '../lib/amazonMarket.mjs';
+
+type PageLang = 'fr' | 'en' | 'uk' | 'ca' | 'de' | 'it' | 'es' | 'nl';
+
+interface Props {
+	pageLang: PageLang;
+	productSlug: string | null;
+	categorySlug: string;
+	productName: string;
+	brandName?: string;
+}
+
+const TITLES: Record<PageLang, string> = {
+	fr: 'Matériel lié à cette fiche',
+	en: 'Gear related to this fix',
+	uk: 'Gear related to this fix',
+	ca: 'Gear related to this fix',
+	de: 'Passendes Gerät zu dieser Anleitung',
+	it: 'Materiale collegato a questa scheda',
+	es: 'Material relacionado con esta ficha',
+	nl: 'Materiaal bij deze foutcode',
+};
+
+const { pageLang, productSlug, categorySlug, productName, brandName = '' } = Astro.props;
+const market = marketFromPathname(Astro.url.pathname);
+const locale = pageLang === 'uk' || pageLang === 'ca' ? 'en' : pageLang;
+const catalogId = resolveErrorCatalogProductId(productSlug, categorySlug);
+const meta = productSlug ? ERROR_CATALOG_PRODUCT_META[productSlug] : null;
+const title = TITLES[pageLang] || TITLES.en;
+const displayName = productName || brandName;
+---
+
+<section class="troubleshoot-product-rail" aria-labelledby="troubleshoot-product-rail-title">
+	<h2 id="troubleshoot-product-rail-title" class="troubleshoot-product-rail__title">{title}</h2>
+	<ProductBox
+		id={catalogId}
+		productId={catalogId}
+		name={displayName}
+		asin={meta?.asin}
+		image={meta?.image}
+		lang={locale}
+		layout="row"
+		showProsCons={false}
+		description=""
+	/>
+</section>
+
+<style>
+	.troubleshoot-product-rail {
+		margin: 2rem 0 1.25rem;
+		padding-top: 1.25rem;
+		border-top: 1px solid var(--surface-border, #e2e8f0);
+		max-width: 52rem;
+	}
+	.troubleshoot-product-rail__title {
+		font-size: 1.15rem;
+		margin: 0 0 1rem;
+		color: var(--accent);
+	}
+</style>

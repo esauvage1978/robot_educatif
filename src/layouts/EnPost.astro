@@ -26,6 +26,8 @@ import EditorialReadAlso from '../components/EditorialReadAlso.astro';
 import ShareBarVisuel from '../components/ShareBarVisuel.astro';
 import GscIntentCta from '../components/GscIntentCta.astro';
 import { gscIntentForPath } from '../lib/gscIntentPages.mjs';
+import EditorialProductRail from '../components/EditorialProductRail.astro';
+import { editorialMonetizationProductIds } from '../lib/editorialMonetization.mjs';
 import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
 import { isArticleRefonte } from '../lib/articleRefonte.mjs';
 const fm = Astro.props.frontmatter ?? Astro.props;
@@ -54,6 +56,7 @@ const reviewPage = reviewPageForPath(_n);
 const isReviewLayout = Boolean(reviewPage?.review);
 const reviewOffer = reviewPage?.offer ?? null;
 const gscIntent = gscIntentForPath(Astro.url.pathname);
+const editorialAffiliateIds = editorialMonetizationProductIds(Astro.url.pathname);
 const homeUrl = isNlPage ? '/nl/' : _n.startsWith('/uk/') ? '/uk/' : _n.startsWith('/ca/') ? '/ca/' : '/en/';
 const articleRefonte = isArticleRefonte({ slug: articleSlug, pathname: _n, frontmatter: fm });
 const noelHref =
@@ -317,6 +320,9 @@ const noelHref =
 			{gscIntent && !gscIntent.skipInjectPick && <GscIntentCta config={gscIntent} phase="pick" rxm />}
 			{gscIntent && !gscIntent.skipInjectTable && <GscIntentCta config={gscIntent} phase="table" rxm />}
 			<slot />
+			{!gscIntent && editorialAffiliateIds.length > 0 && (
+				<EditorialProductRail productIds={editorialAffiliateIds} lang="en" />
+			)}
 			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" rxm noelHref={noelHref} />}
 			<Fragment slot="readalso">
 				<EditorialReadAlso supplementalLinks={hubRelated} />

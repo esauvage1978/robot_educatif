@@ -28,6 +28,7 @@ import { withBase } from '../lib/siteUrl';
 import { ARTICLE_AUTHOR } from '../consts';
 import { buildErrorCodeSeoTitle } from '../lib/pageTitle';
 import { resolveErrorCodeOgImage } from '../lib/errorCodeOgImage';
+import TroubleshootingProductRail from './TroubleshootingProductRail.astro';
 
 type PageLang = 'fr' | 'en' | 'uk' | 'ca' | 'de' | 'it' | 'es' | 'nl';
 
@@ -246,6 +247,14 @@ const relatedTitle = (rel: (typeof relatedSameBrand)[number]) =>
 	)}
 
 	<p class="error-assist">{assistText}</p>
+
+	<TroubleshootingProductRail
+		pageLang={pageLang}
+		productSlug={entry.product_slug}
+		categorySlug={entry.category_slug}
+		productName={productLabel}
+		brandName={brand?.name}
+	/>
 
 	<RepairComplianceSections
 		lang={pageLang === 'uk' || pageLang === 'ca' ? 'en' : pageLang}

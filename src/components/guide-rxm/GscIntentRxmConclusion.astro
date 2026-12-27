@@ -3,6 +3,7 @@ import productsData from '../../data/products.json';
 import { amazonOffer } from '../../lib/amazonPriceStore.mjs';
 import { amazonDpUrl, MARKET_CONFIG } from '../../lib/amazonMarket.mjs';
 import { productAffiliateHref } from '../../lib/productGoUrl.mjs';
+import { resolvePartnerShopLinks } from '../../lib/productOffersResolver.mjs';
 import RxmSectionTitle from './RxmSectionTitle.astro';
 import { withBase } from '../../lib/siteUrl';
 
@@ -47,6 +48,7 @@ const UI: Record<string, string> = {
 	nl: 'Prijs van vandaag op Amazon',
 };
 const ctaLabel = UI[locale] || UI.fr;
+const partnerLinks = resolvePartnerShopLinks(productId, market, p).slice(0, 2);
 ---
 
 <section class="gsc-intent-conclusion rxm-concl" aria-labelledby="gsc-intent-conclusion-title">
@@ -107,6 +109,23 @@ const ctaLabel = UI[locale] || UI.fr;
 							</svg>
 						</a>
 					)}
+					{partnerLinks.map((pt) => (
+						<a
+							class="cta"
+							href={pt.href.startsWith('/') ? withBase(pt.href) : pt.href}
+							target="_blank"
+							rel="nofollow sponsored noopener"
+							{...(pt.go ? { 'data-go': pt.go } : {})}
+						>
+							<svg>
+								<use href="#rxc-i-cart" />
+							</svg>
+							<span>{pt.label}</span>
+							<svg>
+								<use href="#rxc-i-cr" />
+							</svg>
+						</a>
+					))}
 				</div>
 			</article>
 		</div>

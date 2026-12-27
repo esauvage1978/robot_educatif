@@ -35,6 +35,8 @@ import PartenaireNoelEncarts from '../components/PartenaireNoelEncarts.astro';
 import { gscIntentForPath, gscIntentForSlug } from '../lib/gscIntentPages.mjs';
 import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
 import { isFrCulturaBannerSlug } from '../lib/culturaBannerPaths.mjs';
+import EditorialProductRail from '../components/EditorialProductRail.astro';
+import { editorialMonetizationProductIds } from '../lib/editorialMonetization.mjs';
 
 type Props = CollectionEntry<'blog'>['data'] & {
 	/** Obligatoire pour les articles ; sur les pages type « À propos », laisser vide pour des suggestions générales */
@@ -127,6 +129,7 @@ const GSC_LAYOUT_CONCLUSION_ONLY = new Set([
 	'meilleur-robot-programmable-enfant-2027',
 ]);
 const conclusionOnly = Boolean(articleSlug && gscIntentRaw && GSC_LAYOUT_CONCLUSION_ONLY.has(articleSlug));
+const editorialAffiliateIds = editorialMonetizationProductIds(Astro.url.pathname);
 const gscIntent = gscIntentRaw
 	? {
 			...gscIntentRaw,
@@ -300,6 +303,9 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 			{showCulturaBanners && <CulturaBannerArticle />}
 			<PartenaireNoelEncarts />
 			<slot />
+			{!gscIntent && editorialAffiliateIds.length > 0 && (
+				<EditorialProductRail productIds={editorialAffiliateIds} lang="fr" />
+			)}
 			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" rxm noelHref={noelHref} />}
 			{chooseRobotAges && <ChooseRobotBox ages={chooseRobotAges} />}
 			{tutorialProducts && tutorialProducts.length > 0 && (
