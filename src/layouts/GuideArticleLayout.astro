@@ -109,12 +109,12 @@ const {
 } = Astro.props;
 
 const UI = {
-	fr: { home: 'Accueil', crumbAria: "Fil d'Ariane", updated: 'Mis à jour le', minRead: 'min de lecture', cats: 'Catégories de l’article', related: 'Sur le même sujet', engage: 'Partager, noter et poser une question', toc: 'Sommaire', tocTog: "Sommaire de l'article", dateLocale: 'fr-FR' },
-	en: { home: 'Home', crumbAria: 'Breadcrumb', updated: 'Updated', minRead: 'min read', cats: 'Article categories', related: 'On the same topic', engage: 'Share, rate and ask a question', toc: 'Contents', tocTog: 'Article contents', dateLocale: 'en-GB' },
-	de: { home: 'Startseite', crumbAria: 'Brotkrümelnavigation', updated: 'Aktualisiert am', minRead: 'Min. Lesezeit', cats: 'Kategorien', related: 'Zum selben Thema', engage: 'Teilen, bewerten und eine Frage stellen', toc: 'Inhalt', tocTog: 'Inhalt des Artikels', dateLocale: 'de-DE' },
-	it: { home: 'Home', crumbAria: 'Percorso', updated: 'Aggiornato il', minRead: 'min di lettura', cats: 'Categorie', related: 'Sullo stesso argomento', engage: 'Condividi, valuta e fai una domanda', toc: 'Indice', tocTog: "Indice dell'articolo", dateLocale: 'it-IT' },
-	es: { home: 'Inicio', crumbAria: 'Ruta de navegación', updated: 'Actualizado el', minRead: 'min de lectura', cats: 'Categorías', related: 'Sobre el mismo tema', engage: 'Compartir, valorar y hacer una pregunta', toc: 'Índice', tocTog: 'Índice del artículo', dateLocale: 'es-ES' },
-	nl: { home: 'Home', crumbAria: 'Kruimelpad', updated: 'Bijgewerkt op', minRead: 'min lezen', cats: 'Categorieën', related: 'Over hetzelfde onderwerp', engage: 'Delen, beoordelen en een vraag stellen', toc: 'Inhoud', tocTog: 'Inhoud van het artikel', dateLocale: 'nl-NL' },
+	fr: { home: 'Accueil', crumbAria: "Fil d'Ariane", updated: 'Mis à jour le', minRead: 'min de lecture', cats: 'Catégories de l’article', engage: 'Partager, noter et poser une question', toc: 'Sommaire', tocTog: "Sommaire de l'article", dateLocale: 'fr-FR' },
+	en: { home: 'Home', crumbAria: 'Breadcrumb', updated: 'Updated', minRead: 'min read', cats: 'Article categories', engage: 'Share, rate and ask a question', toc: 'Contents', tocTog: 'Article contents', dateLocale: 'en-GB' },
+	de: { home: 'Startseite', crumbAria: 'Brotkrümelnavigation', updated: 'Aktualisiert am', minRead: 'Min. Lesezeit', cats: 'Kategorien', engage: 'Teilen, bewerten und eine Frage stellen', toc: 'Inhalt', tocTog: 'Inhalt des Artikels', dateLocale: 'de-DE' },
+	it: { home: 'Home', crumbAria: 'Percorso', updated: 'Aggiornato il', minRead: 'min di lettura', cats: 'Categorie', engage: 'Condividi, valuta e fai una domanda', toc: 'Indice', tocTog: "Indice dell'articolo", dateLocale: 'it-IT' },
+	es: { home: 'Inicio', crumbAria: 'Ruta de navegación', updated: 'Actualizado el', minRead: 'min de lectura', cats: 'Categorías', engage: 'Compartir, valorar y hacer una pregunta', toc: 'Índice', tocTog: 'Índice del artículo', dateLocale: 'es-ES' },
+	nl: { home: 'Home', crumbAria: 'Kruimelpad', updated: 'Bijgewerkt op', minRead: 'min lezen', cats: 'Categorieën', engage: 'Delen, beoordelen en een vraag stellen', toc: 'Inhoud', tocTog: 'Inhoud van het artikel', dateLocale: 'nl-NL' },
 }[lang];
 const isFr = lang === 'fr';
 const showCulturaBanners = isFr && isFrCulturaBannerSlug(articleSlug);
@@ -363,19 +363,7 @@ const compareIntroFr =
 						text: r.text,
 					}))}
 				/>
-				<EditorialReadAlso pathname={articlePath} />
-				<section class="gt-readalso gt-readalso--tail" aria-label={UI.related}>
-					{relatedLinks.length > 0 && (
-						<div class="gt-related">
-							<h3 class="gt-related__title">{UI.related}</h3>
-							<ul>
-								{relatedLinks.map((l) => (
-									<li><a href={withBase(l.href)}>{l.title}</a></li>
-								))}
-							</ul>
-						</div>
-					)}
-				</section>
+				<EditorialReadAlso pathname={articlePath} supplementalLinks={relatedLinks} />
 				<section class="gt-engage" aria-label={UI.engage}>
 					<div class="gt-engage__row">
 						<ShareBarVisuel

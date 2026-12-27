@@ -27,6 +27,7 @@
 .catalog-pilot .ph2{margin-top:0}
 .catalog-pilot .gt-body__main,.catalog-pilot .gt-prose,.catalog-pilot .article-content{max-width:var(--prose)}
 .catalog-pilot .gt-body__main.wide{max-width:none}
+.catalog-pilot .guide-tpl .gt-body__main .gt-readalso-slot,.catalog-pilot .guide-tpl .gt-body__main .gt-engage,.catalog-pilot .guide-tpl .gt-body__main .gt-engage__row,.catalog-pilot .guide-tpl .gt-body__main .gt-engage .sbv,.catalog-pilot .guide-tpl .gt-body__main .gt-engage .follow-block{width:100%;max-width:none;box-sizing:border-box}
 .catalog-pilot .ph-head{background:radial-gradient(600px 260px at 50% 0, #22386b, transparent 70%), var(--ink);border-radius:var(--r-lg);color:#fff;grid-template-columns:1fr;align-items:center;gap:0;margin-bottom:1.25rem;padding:22px 30px;display:grid;position:relative;overflow:hidden}
 .catalog-pilot .ph-head .ttl{text-align:center}
 .catalog-pilot .ph-head h1{color:#fff;font-family:"Montserrat", var(--f-head);margin:0;font-size:clamp(1.55rem,3.4vw,2.35rem);font-weight:900;line-height:1.08}
