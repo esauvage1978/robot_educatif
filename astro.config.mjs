@@ -15,7 +15,9 @@ import { rehypeRxmTables } from './src/rehype/rehype-rxm-tables.mjs';
 import { rehypeDedupeQuickAnswer } from './src/rehype/rehype-dedupe-quick-answer.mjs';
 import { rehypeRxmPricePlaceholder } from './src/rehype/rehype-rxm-price-placeholder.mjs';
 import { rehypeStripLegacyProseChrome } from './src/rehype/rehype-strip-legacy-prose-chrome.mjs';
+import { rehypePromoteLegacyRxmBlocks } from './src/rehype/rehype-promote-legacy-rxm-blocks.mjs';
 import { remarkReadingTime } from './src/lib/remark-reading-time.mjs';
+import { remarkFlagRxmAnswerHero } from './src/lib/remark-flag-rxm-answer-hero.mjs';
 import { normalizeAstroBase } from './src/lib/astroBase.mjs';
 import { vitePluginDevWampUrlMirror } from './src/vite/dev-wamp-url-mirror.mjs';
 import { vitePluginDevGoRedirect } from './src/vite/dev-go-redirect.mjs';
@@ -80,6 +82,7 @@ export default defineConfig({
 	},
 	integrations: [
 		mdx({
+			remarkPlugins: [remarkReadingTime, remarkFlagRxmAnswerHero],
 			rehypePlugins: [
 				rehypeRepairMarkdownLinks,
 				rehypeAmazonExternalLinks,
@@ -90,6 +93,7 @@ export default defineConfig({
 				rehypeFaqAccordion,
 				rehypeRxmTables,
 				rehypeDedupeQuickAnswer,
+				rehypePromoteLegacyRxmBlocks,
 				rehypeStripLegacyProseChrome,
 				rehypeRxmPricePlaceholder,
 			],
@@ -166,7 +170,7 @@ export default defineConfig({
 		inlineStylesheets: 'always',
 	},
 	markdown: {
-		remarkPlugins: [remarkReadingTime],
+		remarkPlugins: [remarkReadingTime, remarkFlagRxmAnswerHero],
 		rehypePlugins: [
 			rehypeRepairMarkdownLinks,
 			rehypeAmazonExternalLinks,
@@ -177,6 +181,8 @@ export default defineConfig({
 			rehypeFaqAccordion,
 			rehypeRxmTables,
 			rehypeDedupeQuickAnswer,
+			rehypePromoteLegacyRxmBlocks,
+			rehypeStripLegacyProseChrome,
 			rehypeRxmPricePlaceholder,
 		],
 	},

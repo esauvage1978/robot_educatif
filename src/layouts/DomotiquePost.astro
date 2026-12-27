@@ -42,6 +42,7 @@ type Props = CollectionEntry<'domotique'>['data'] & {
 	/** Rubriques hub : ne pas afficher la vignette IA/générique au-dessus du texte. */
 	hubContentIllustration?: boolean;
 	articleTheme?: 'refonte';
+	hideHeroMedia?: boolean;
 };
 
 const DOMOTIQUE_READ_ALSO = [
@@ -63,6 +64,7 @@ const {
 	minutes,
 	hubContentIllustration = true,
 	articleTheme,
+	hideHeroMedia = false,
 } = Astro.props;
 const articleRefonte = isArticleRefonte({ slug: articleSlug, pathname: Astro.url.pathname, frontmatter: { articleTheme } });
 const _pp = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
@@ -194,7 +196,7 @@ if (rxmGuideTemplate) {
 					minutes={minutes}
 				/>
 			</Fragment>
-			{(realHero || illustration) && (realHero || hubContentIllustration) && (
+			{!hideHeroMedia && (realHero || illustration) && (realHero || hubContentIllustration) && (
 				<Fragment slot="media">
 					<img src={thumbnailImage} alt={realHero ? title : illustration.alt} width="960" height="540" fetchpriority="high" decoding="async" />
 					{!realHero && illustration && (

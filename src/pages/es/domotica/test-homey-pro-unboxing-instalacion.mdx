@@ -14,8 +14,6 @@ faqSchema:
 ---
 
 import ProductBox from '../../../components/ProductBox.astro';
-import QuickAnswer from '../../../components/article/QuickAnswer.astro';
-import TestedProductCard from '../../../components/article/TestedProductCard.astro';
 import InTheBox from '../../../components/article/InTheBox.astro';
 import ProtocolBadges from '../../../components/article/ProtocolBadges.astro';
 
@@ -73,7 +71,7 @@ export const Photo = ({src, alt, caption, portrait}) => (
 
 *Prueba empezada el 3 de noviembre de 2026.*
 
-<TestedProductCard lang="es" transparency="Athom me envió este Homey Pro sin cobrármelo para que lo probara en casa. Escribo lo que encuentro. No es un anuncio." />
+<p class="gt-section-intro">Athom me envió este Homey Pro sin cobrármelo para que lo probara en casa. Escribo lo que encuentro. No es un anuncio.</p>
 
 <InTheBox lang="es" items={['Hub Homey Pro', 'Guía rápida (QR setup.homey.app)', 'Fuente y cable']}>
   <strong>El adaptador Ethernet no viene en la caja.</strong> Para red por cable hace falta el USB-C oficial. El Wi-Fi basta para empezar.

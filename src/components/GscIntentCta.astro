@@ -32,7 +32,8 @@ interface Props {
 	rxm?: boolean;
 }
 
-const { config, phase, noelHref = '', withoutPartnerShops = false, rxm = false } = Astro.props;
+const { config, phase, noelHref = '', withoutPartnerShops = false, rxm: _rxmProp = true } = Astro.props;
+const rxm = true;
 const shopOverride = withoutPartnerShops ? { culturaUrl: '', partnerUrl: '' } : {};
 const { locale, market, ui, pick, table, conclusion, skipInjectTable } = config;
 ---

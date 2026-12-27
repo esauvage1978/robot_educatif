@@ -12,7 +12,6 @@ import ArticleTemplateShell from '../components/article-template/ArticleTemplate
 import StructuredDataArticle from '../components/StructuredDataArticle.astro';
 import StructuredDataBreadcrumb from '../components/StructuredDataBreadcrumb.astro';
 import StructuredDataFaq from '../components/StructuredDataFaq.astro';
-import TutorialProductBox from '../components/TutorialProductBox.astro';
 import GuideOfferRail from '../components/GuideOfferRail.astro';
 import { reviewPageForPath } from '../lib/reviewOffers.mjs';
 import ChooseRobotBox from '../components/ChooseRobotBox.astro';
@@ -44,6 +43,8 @@ type Props = CollectionEntry<'blog'>['data'] & {
 	/** Questions/réponses de la FAQ visible (rehype-faq-schema) → JSON-LD FAQPage */
 	faqSchema?: { question: string; answer: string }[];
 	minutes?: number;
+	/** Pas de bannière héros quand l’article a déjà un bloc #cat-answer (alignement guide 5 ans). */
+	hideHeroMedia?: boolean;
 };
 
 const {
@@ -60,6 +61,7 @@ const {
 	articleSlug = '',
 	faqSchema = [],
 	minutes,
+	hideHeroMedia = false,
 } = Astro.props;
 
 // Résoudre l'image pour la bannière et og:image selon les mêmes priorités
@@ -276,12 +278,12 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 					)}
 				</Fragment>
 			)}
-			{heroIsImageMetadata && (
+			{heroIsImageMetadata && !hideHeroMedia && (
 				<Fragment slot="media">
 					<Image width={1600} height={760} src={resolvedImageForMeta} alt={title} data-pagefind-meta="image" />
 				</Fragment>
 			)}
-			{!heroIsImageMetadata && heroImagePathWithVersion && (
+			{!hideHeroMedia && !heroIsImageMetadata && heroImagePathWithVersion && (
 				<Fragment slot="media">
 					{illustration ? (
 						<>
@@ -309,11 +311,7 @@ if (categoryLower.some(c => c.includes('mblock') || c.includes('mbot'))) {
 			{gscIntent && <GscIntentCta config={gscIntent} phase="conclusion" rxm noelHref={noelHref} />}
 			{chooseRobotAges && <ChooseRobotBox ages={chooseRobotAges} />}
 			{tutorialProducts && tutorialProducts.length > 0 && (
-				<TutorialProductBox
-					productIds={tutorialProducts}
-					guideUrl={tutorialGuide?.url}
-					guideTitle={tutorialGuide?.title}
-				/>
+				<EditorialProductRail productIds={tutorialProducts} lang="fr" />
 			)}
 			<Fragment slot="readalso">
 				<EditorialReadAlso pathname={Astro.url.pathname} supplementalLinks={relatedLinks} />

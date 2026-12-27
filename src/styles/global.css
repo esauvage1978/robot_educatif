@@ -242,7 +242,7 @@ html[data-theme='light'] .prose {
   Liens du corps d’article : teal du site, soulignement plus clair.
   Boutons, cartes produit et images cliquables restent hors de ce traitement.
 */
-.prose a:not(:has(img)):not(.article-cta):not(.ui-btn):not(.product-primary):not(.affiliate-link):not(.tutorial-product-btn):not(.tutorial-product-image-link):not(.guide-link-btn):not(.product-title-link):not(.price-link):not(.model-link):not(.merchant-btn):not(.pinterest-img-overlay-btn):not([class*='btn']):not([class*='cta']) {
+.prose a:not(:has(img)):not(.article-cta):not(.ui-btn):not(.product-primary):not(.affiliate-link):not(.guide-link-btn):not(.product-title-link):not(.price-link):not(.model-link):not(.merchant-btn):not(.pinterest-img-overlay-btn):not([class*='btn']):not([class*='cta']) {
 	color: var(--prose-link);
 	font-weight: 500;
 	text-decoration-line: underline;
@@ -252,7 +252,7 @@ html[data-theme='light'] .prose {
 	text-decoration-skip-ink: auto;
 }
 
-.prose a:not(:has(img)):not(.article-cta):not(.ui-btn):not(.product-primary):not(.affiliate-link):not(.tutorial-product-btn):not(.tutorial-product-image-link):not(.guide-link-btn):not(.product-title-link):not(.price-link):not(.model-link):not(.merchant-btn):not(.pinterest-img-overlay-btn):not([class*='btn']):not([class*='cta']):hover {
+.prose a:not(:has(img)):not(.article-cta):not(.ui-btn):not(.product-primary):not(.affiliate-link):not(.guide-link-btn):not(.product-title-link):not(.price-link):not(.model-link):not(.merchant-btn):not(.pinterest-img-overlay-btn):not([class*='btn']):not([class*='cta']):hover {
 	color: var(--prose-link-hover);
 	text-decoration-color: var(--prose-link);
 }
@@ -1282,8 +1282,7 @@ html[data-theme='light'] .card-light,
 html[data-theme='light'] .prod-card,
 html[data-theme='light'] .robot-card,
 html[data-theme='light'] .comparison-table tbody tr,
-html[data-theme='light'] .tutorial-product-box,
-html[data-theme='light'] .tutorial-product-card,
+html[data-theme='light'] .editorial-product-rail,
 html[data-theme='light'] [class*="surface-light"],
 html[data-theme='light'] main .card:not([class*="dark"]),
 html[data-theme='light'] main [style*="background:#fff"],
@@ -1301,8 +1300,7 @@ html[data-theme='light'] main [style*="background: #f1f5f9"] {
   html:not([data-theme='dark']) .prod-card,
   html:not([data-theme='dark']) .robot-card,
   html:not([data-theme='dark']) .comparison-table tbody tr,
-  html:not([data-theme='dark']) .tutorial-product-box,
-  html:not([data-theme='dark']) .tutorial-product-card,
+  html:not([data-theme='dark']) .editorial-product-rail,
   html:not([data-theme='dark']) [class*="surface-light"],
   html:not([data-theme='dark']) main .card:not([class*="dark"]),
   html:not([data-theme='dark']) main [style*="background:#fff"],
@@ -1316,35 +1314,6 @@ html[data-theme='light'] main [style*="background: #f1f5f9"] {
     color: #0f172a;
   }
 }
-html[data-theme='light'] .tutorial-product-box,
-html[data-theme='light'] .tutorial-product-card {
-  color: #0f172a !important;
-}
-@media (prefers-color-scheme: light) {
-  html:not([data-theme='dark']) .tutorial-product-box,
-  html:not([data-theme='dark']) .tutorial-product-card {
-    color: #0f172a !important;
-  }
-}
-html[data-theme='light'] .tutorial-box-title,
-html[data-theme='light'] .tutorial-product-name,
-html[data-theme='light'] .tutorial-product-price {
-  color: #0f172a !important;
-}
-html[data-theme='light'] .tutorial-product-price {
-  color: #334155 !important;
-}
-@media (prefers-color-scheme: light) {
-  html:not([data-theme='dark']) .tutorial-box-title,
-  html:not([data-theme='dark']) .tutorial-product-name,
-  html:not([data-theme='dark']) .tutorial-product-price {
-    color: #0f172a !important;
-  }
-  html:not([data-theme='dark']) .tutorial-product-price {
-    color: #334155 !important;
-  }
-}
-
 /* Blocs dont le fond est déjà sombre : texte clair */
 [style*="background:#0f172a"],
 [style*="background: #0f172a"],
@@ -1362,9 +1331,7 @@ html[data-theme='light'] .tutorial-product-price {
 .btn-action,
 .btn-amazon,
 .aff-btn,
-a.btn.btn-action,
-.tutorial-product-btn,
-a.tutorial-product-btn {
+a.btn.btn-action {
   background: var(--re-yellow, #ffd35a) !important;
   background-image: none !important;
   color: var(--re-ink, #101c32) !important;
@@ -1373,8 +1340,7 @@ a.tutorial-product-btn {
 }
 .btn-action:hover,
 .btn-amazon:hover,
-.aff-btn:hover,
-.tutorial-product-btn:hover {
+.aff-btn:hover {
   background: #f5c84a !important;
   color: #101c32 !important;
 }
@@ -1382,9 +1348,7 @@ a.tutorial-product-btn {
 /* Vignettes tutoriel / produits — pas de chevauchement image / titre */
 .tuto-robots .robot-card img,
 .prod-card img,
-.robot-card img,
-.tutorial-product-card .tutorial-img,
-.tutorial-product-image-link img {
+.robot-card img {
   display: block !important;
   max-width: 120px !important;
   width: auto !important;
@@ -1393,17 +1357,6 @@ a.tutorial-product-btn {
   position: static !important;
   object-fit: contain !important;
 }
-.tutorial-product-image-link {
-  display: block !important;
-  width: auto !important;
-  height: auto !important;
-  flex-shrink: 0 !important;
-  margin: 0 auto !important;
-  position: static !important;
-}
-.tutorial-product-name,
-.tutorial-product-card h3,
-.tutorial-product-card h4,
 .prod-card h3,
 .robot-card h3,
 .tuto-robots .robot-card h3 {
@@ -1414,7 +1367,6 @@ a.tutorial-product-btn {
   z-index: 1 !important;
 }
 @media (max-width: 720px) {
-  .tutorial-product-card,
   .tuto-robots .robot-card,
   .prod-card,
   .robot-card {
@@ -1423,10 +1375,6 @@ a.tutorial-product-btn {
     align-items: center !important;
     text-align: center !important;
     overflow: visible !important;
-  }
-  .tutorial-product-info {
-    width: 100% !important;
-    margin-top: 4px !important;
   }
 }
 
@@ -1446,7 +1394,6 @@ a.tutorial-product-btn {
 .shuc-price,
 .shpp-top-materiel-price,
 .re-dom-essentials-price,
-.tutorial-product-price,
 .sticky-price,
 td[data-label='Prix'] .td-val,
 td[data-label*='Prix'] .td-val,

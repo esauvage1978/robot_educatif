@@ -8,8 +8,6 @@ articleTheme: refonte
 ---
 
 import ProductBox from '../../../components/ProductBox.astro';
-import QuickAnswer from '../../../components/article/QuickAnswer.astro';
-import TestedProductCard from '../../../components/article/TestedProductCard.astro';
 import InTheBox from '../../../components/article/InTheBox.astro';
 import ProtocolBadges from '../../../components/article/ProtocolBadges.astro';
 import ArticleMascotTip from '../../../components/article/ArticleMascotTip.astro';
@@ -30,7 +28,7 @@ export const Photo = ({src, alt, caption, portrait}) => (
 
 *Review started on 3 November 2026.*
 
-<TestedProductCard lang="en" transparency="Athom sent me this Homey Pro at no charge so I could try it at home. I write what I find; this is not an advert." />
+<p class="gt-section-intro">Athom sent me this Homey Pro at no charge so I could try it at home. I write what I find; this is not an advert.</p>
 
 <InTheBox lang="en" items={['The Homey Pro hub', 'The quick start guide (QR code to setup.homey.app)', 'The mains power supply and cable']}>
   <strong>The Ethernet adapter is not in this box.</strong> The full-size hub has no RJ45 port; buy the official USB-C adapter if you want wired networking. Wi-Fi is enough to start.

@@ -38,7 +38,7 @@
 			if (a.dataset.productName) return clean(a.dataset.productName);
 			if (url.searchParams.get('k')) return clean(url.searchParams.get('k'));
 			if (a.dataset.productId) return clean(a.dataset.productId);
-			var box = a.closest('.product-box, .tutorial-product-box, .comparison-table tr, .promo-code, li');
+			var box = a.closest('.product-box, .editorial-product-rail, .rx-picks, .comparison-table tr, .promo-code, li');
 			if (box) {
 				var h = box.querySelector('h2, h3, h4, .product-name, .product-name-cell');
 				if (h) return clean(h.textContent);
@@ -49,7 +49,7 @@
 			if (a.dataset.placement) return clean(a.dataset.placement);
 			if (a.closest('.comparison-table')) return 'comparison_table';
 			if (a.closest('.mobile-sticky-cta')) return 'mobile_sticky';
-			if (a.closest('.tutorial-product-box')) return 'tutorial_box';
+			if (a.closest('.editorial-product-rail')) return 'editorial_rail';
 			if (a.closest('.product-box')) return 'product_box';
 			if (a.closest('.promo-code')) return 'promo_code';
 			if (a.closest('.editorial-verdict-offer, .editorial-selection-bref')) return 'editorial_block';

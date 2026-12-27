@@ -35,12 +35,13 @@ const { title = 'Sommaire', toggleLabel = "Sommaire de l'article" } = Astro.prop
 		document.querySelector('.atoc-demo')?.classList.add('rxm-notoc');
 	} else {
 		const skip = /^(sommaire|contents|inhalt|indice|índice|sommario)$/i;
-		const headings = Array.from(root.querySelectorAll<HTMLElement>('h2.st, h2.gt-h2, h2.gsc-intent-heading')).filter(
-			(h) => {
-				const label = (h.textContent || '').replace(/\s+/g, ' ').trim();
-				return label && !skip.test(label);
-			},
-		);
+		const headingSel =
+			'h2.st, h2.gt-h2, h2.gsc-intent-heading, .gt-prose h2, .rx-prose h2, .gt-prose h3, .rx-prose h3';
+		const headings = Array.from(root.querySelectorAll<HTMLElement>(headingSel)).filter((h) => {
+			if (h.closest('#cat-answer')) return false;
+			const label = (h.textContent || '').replace(/\s+/g, ' ').trim();
+			return label && !skip.test(label);
+		});
 		const used = new Set<string>();
 		for (const h of headings) {
 			if (!h.id) {
