@@ -41,6 +41,11 @@ Tout ce qu'il faut pour installer Home Assistant, le relier à vos appareils et 
 <td data-label="Ce que vous obtenez"><span class="td-val">un serveur HA fonctionnel, pas à pas</span></td>
 </tr>
 <tr>
+<td data-label="Guide"><span class="td-val"><a href="/domotique/raspberry-pi-5-nvme-serveur-domotique-home-assistant-zigbee2mqtt/">Pi 5 + SSD NVMe, Docker, Zigbee2MQTT</a></span></td>
+<td data-label="Type"><span class="td-val">projet</span></td>
+<td data-label="Ce que vous obtenez"><span class="td-val">stack Mosquitto + Zigbee2MQTT + Home Assistant sur NVMe</span></td>
+</tr>
+<tr>
 <td data-label="Guide"><span class="td-val"><a href="/domotique/home-assistant-green-vs-raspberry-pi-5/">Home Assistant Green vs Raspberry Pi 5</a></span></td>
 <td data-label="Type"><span class="td-val">comparatif</span></td>
 <td data-label="Ce que vous obtenez"><span class="td-val">quel matériel choisir, caractéristiques officielles</span></td>

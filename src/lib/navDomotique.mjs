@@ -78,6 +78,7 @@ const GROUPS = [
 		seeAll: RUBRIQUE['home-assistant'],
 		links: [
 			article('home-assistant-raspberry-pi-5-installation', L('Installer sur Pi 5', 'Install on Pi 5', 'Auf dem Pi 5 installieren', 'Installare sul Pi 5', 'Instalar en la Pi 5', 'Installeren op Pi 5')),
+			onlyFr('/domotique/raspberry-pi-5-nvme-serveur-domotique-home-assistant-zigbee2mqtt/', L('Pi 5 + NVMe + Docker HA', '', '', '', '')),
 			article('home-assistant-green-vs-raspberry-pi-5', L('Green ou Pi 5', 'Green or Pi 5', 'Green oder Pi 5', 'Green o Pi 5', 'Green o Pi 5', 'Green of Pi 5')),
 			article('home-assistant-zigbee2mqtt-ou-zha', L('Zigbee2MQTT ou ZHA', 'Zigbee2MQTT or ZHA', 'Zigbee2MQTT oder ZHA', 'Zigbee2MQTT o ZHA', 'Zigbee2MQTT o ZHA', 'Zigbee2MQTT of ZHA')),
 			article('home-assistant-2026-10-nouveautes-matter-reolink-tuya-batteries', L('Version 2026.10', 'Release 2026.10', 'Version 2026.10', 'Versione 2026.10', 'Versión 2026.10', 'Versie 2026.10')),

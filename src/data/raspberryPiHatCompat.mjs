@@ -51,7 +51,7 @@ export const HAT_ROWS = [
 		name: 'HAT M.2 NVMe (boot SSD Pi 5)',
 		category: 'hat',
 		note: 'Recommandé pour Home Assistant 24/7.',
-		guide: '/domotique/home-assistant-raspberry-pi-5-installation/',
+		guide: '/domotique/raspberry-pi-5-nvme-serveur-domotique-home-assistant-zigbee2mqtt/',
 		search: 'Raspberry Pi 5 M.2 HAT',
 		models: { pi3: 'no', pi4: 'no', pi5: 'ok', zero2w: 'no' },
 	},
