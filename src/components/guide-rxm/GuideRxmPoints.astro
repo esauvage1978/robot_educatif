@@ -78,22 +78,6 @@ const {
 					</div>
 				))}
 			</div>
-			<div class="gt-points__list">
-				{points.map((p) => (
-					<details class="gt-fold">
-						<summary>
-							<span class="gt-point__icon">
-								<GuideIcon name={p.icon} size={22} />
-							</span>
-							<span class="gt-fold__label">{p.title}</span>
-							<span class="gt-fold__chev">
-								<GuideIcon name="chevron" size={20} />
-							</span>
-						</summary>
-						<p set:html={p.text} />
-					</details>
-				))}
-			</div>
 		</div>
 	</div>
 </section>

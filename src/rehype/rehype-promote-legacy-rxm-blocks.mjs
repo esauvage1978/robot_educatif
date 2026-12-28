@@ -227,39 +227,8 @@ function promotePoints(section) {
 			properties: { className: ['gt-points__grid'] },
 			children: points,
 		};
-		const folds = points.map((p) => {
-			const body = p.children.find((c) => isEl(c, 'p'));
-			const label = textContent(body).slice(0, 72).trim();
-			return {
-				type: 'element',
-				tagName: 'details',
-				properties: { className: ['gt-fold'] },
-				children: [
-					{
-						type: 'element',
-						tagName: 'summary',
-						properties: {},
-						children: [
-							p.children.find((c) => hasClass(c, 'gt-point__icon')),
-							{
-								type: 'element',
-								tagName: 'span',
-								properties: { className: ['gt-fold__label'] },
-								children: [{ type: 'text', value: label }],
-							},
-						],
-					},
-					body || { type: 'element', tagName: 'p', properties: {}, children: [] },
-				],
-			};
-		});
-		const list = {
-			type: 'element',
-			tagName: 'div',
-			properties: { className: ['gt-points__list'] },
-			children: folds,
-		};
-		ptsInner = [grid, list];
+		// Grille RXM seule (réf. guide 5 ans) : pas de gt-points__list en doublon desktop/mobile.
+		ptsInner = [grid];
 	} else {
 		ptsInner = rest;
 	}
