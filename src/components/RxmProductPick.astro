@@ -34,6 +34,8 @@ interface Props {
 	guideLabel?: string;
 	/** Alternance bordure lilas (modèle rxm). */
 	variant?: boolean;
+	/** Ancre HTML (ex. fiche-mbot-neo) pour liens internes et audits dist. */
+	anchorId?: string;
 }
 
 const {
@@ -55,6 +57,7 @@ const {
 	guideHref = '',
 	guideLabel = '',
 	variant = false,
+	anchorId = '',
 } = Astro.props;
 
 const imgSrc = image.startsWith('http') ? image : withBase(image);
@@ -68,7 +71,7 @@ const extraLinks = [
 ].slice(0, 2);
 ---
 
-<article class:list={['cmp-c', 'rx-pick', 'rxm-prod', 'product-box', variant && 'v']}>
+<article id={anchorId || undefined} class:list={['cmp-c', 'rx-pick', 'rxm-prod', 'product-box', variant && 'v']}>
 	{brand && (
 		<div class="brand">
 			<b>{brand}</b>
