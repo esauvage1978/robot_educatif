@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-19T13:52:32.682Z",
-  "pageCount": 1300,
+  "pageCount": 1301,
   "outbound": {
     "/about/": [
       {
@@ -3092,12 +3092,12 @@
         "title": "Débuter en domotique : par où commencer en 2026 ?"
       },
       {
-        "href": "/domotique/code-erreur/shelly-overtemp/",
-        "title": "Shelly — ERR_OVERTEMP (> 95 °C, boîte d’encastrement)"
-      },
-      {
         "href": "/domotique/code-erreur/sonoff-zbdongle-ezsp-ember-zbdongle-e/",
         "title": "Sonoff ZBDongle-E — EZSP / pilote Ember (firmware 7.4+)"
+      },
+      {
+        "href": "/domotique/code-erreur/shelly-overtemp/",
+        "title": "Shelly — ERR_OVERTEMP (> 95 °C, boîte d’encastrement)"
       }
     ],
     "/domotique/diagnostic-par-symptome/": [
@@ -15970,8 +15970,8 @@
         "title": "Homey Pro 2026 vs Homey Pro mini"
       },
       {
-        "href": "/domotique/code-erreur/homey-pro-red-ring-recovery/",
-        "title": "Homey Pro : recovery eMMC (anneau rouge)"
+        "href": "/domotique/code-erreur/sonoff-zigbee-bridge-pro-offline/",
+        "title": "Sonoff Bridge Pro — coordinateur offline (eWeLink)"
       }
     ],
     "/domotique/home-assistant-jeedom-homey-quel-systeme-choisir/": [
@@ -16102,16 +16102,16 @@
     ],
     "/domotique/matter-thread-zigbee-wifi-differences-quel-protocole-choisir-2027/": [
       {
+        "href": "/domotique/code-erreur/sonoff-zigbee-bridge-pro-offline/",
+        "title": "Sonoff Bridge Pro — coordinateur offline (eWeLink)"
+      },
+      {
         "href": "/domotique/code-erreur/roborock-error-4-dust/",
         "title": "Roborock / Dreame — Error 4 (bac poussière / filtre)"
       },
       {
         "href": "/domotique/code-erreur/shelly-wifi-24/",
         "title": "Shelly — ne se connecte pas au Wi-Fi (5 GHz / mot de passe)"
-      },
-      {
-        "href": "/domotique/configurateur-projet-domotique/",
-        "title": "Configurateur Projet Domotique"
       }
     ],
     "/domotique/meilleur-dongle-zigbee-home-assistant/": [
@@ -16214,16 +16214,16 @@
     ],
     "/domotique/prise-connectee-zigbee-home-assistant/": [
       {
-        "href": "/domotique/configurateur-projet-domotique/",
-        "title": "Configurateur Projet Domotique"
-      },
-      {
         "href": "/domotique/home-assistant-green-vs-raspberry-pi-5/",
         "title": "Home Assistant Green vs Raspberry Pi 5 : lequel choisir en 2026 ?"
       },
       {
         "href": "/domotique/code-erreur/switchbot-hub2-matter-sync/",
         "title": "SwitchBot Hub 2 — Matter bridge sync error (limite entités)"
+      },
+      {
+        "href": "/domotique/test-heatzy-pilote-pro-fil-pilote-homey/",
+        "title": "Test Heatzy Pilote Pro : installation sur fil pilote et pilotage avec Homey Pro"
       }
     ],
     "/domotique/projets-esp32-domotique/": [
@@ -16490,6 +16490,20 @@
       {
         "href": "/domotique/code-erreur/roborock-error-4-dust/",
         "title": "Roborock / Dreame — Error 4 (bac poussière / filtre)"
+      }
+    ],
+    "/domotique/testeur-portee-zigbee-homey-pro-esp32-c6/": [
+      {
+        "href": "/domotique/configurateur-projet-domotique/",
+        "title": "Configurateur Projet Domotique"
+      },
+      {
+        "href": "/domotique/code-erreur/arduino-uno-r3-getsync/",
+        "title": "Arduino Uno R3 — avrdude stk500_getsync(): not in sync"
+      },
+      {
+        "href": "/domotique/pieces-detachees-capteurs-compatibles-moins-cher/",
+        "title": "Pieces Detachees Capteurs Compatibles Moins Cher"
       }
     ],
     "/domotique/unboxing-kit-electrohobby-esp32/": [
@@ -29430,7 +29444,7 @@
     ]
   },
   "stats": {
-    "pagesWithSupplement": 1907,
+    "pagesWithSupplement": 1908,
     "b09InKnown": 72
   }
 }
