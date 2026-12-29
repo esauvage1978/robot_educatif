@@ -172,7 +172,7 @@ Two methods:
 
 - **USB NVMe enclosure**: connect the SSD to your PC, open **Raspberry Pi Imager**, pick *Raspberry Pi 5*, **Raspberry Pi OS Lite (64-bit)**, and the SSD as target. In options, enable SSH, create your user, and set Wi-Fi if needed.
 
-> **Field note**: we ultimately prepared the SSD **via microSD**. Raspberry Pi OS Lite (64-bit) was written with **Raspberry Pi Imager v2.1.0**, the Pi 5 booted from SD, then we cloned to NVMe (see § 4.1).
+> **Field note**: we ultimately prepared the SSD **via microSD**. Raspberry Pi OS Lite (64-bit) was written with **Raspberry Pi Imager v2.1.0**, the Pi 5 booted from SD, then we cloned to NVMe.
 
 ![Raspberry Pi Imager v2.1.0: Raspberry Pi OS Lite (64-bit) selected](/images/domotique/raspberry-pi-5-nvme-serveur/08-imager-os-lite-64bit.png)
 
@@ -283,7 +283,7 @@ sudo lspci -vv | grep -i -A 20 nvme | grep -i lnksta
 | Measurement | Value recorded |
 | --- | --- |
 | System root | `/dev/nvme0n1p2` (100% NVMe boot, no microSD) |
-| SSD | Lexar SSD NM610 PRO 500GB, `465,8 Go`, firmware `GT4bf8e2` |
+| SSD | Lexar SSD NM610 PRO 500GB, `465.8 GB`, firmware `GT4bf8e2` |
 | PCIe link | **PCIe Gen 3**: `Speed 8GT/s, Width x1` |
 | EEPROM | `BOOT_ORDER=0xf461` (microSD tried first, then NVMe, then USB) |
 | `smartctl` health | `PASSED`, `Critical Warning: 0x00`, `30 °C`, wear `0 %`, `0` integrity errors |
@@ -296,8 +296,8 @@ sudo lspci -vv | grep -i -A 20 nvme | grep -i lnksta
 
 | Medium | Measured sequential read |
 | --- | --- |
-| **Lexar NM610 PRO SSD (NVMe, PCIe Gen 3)** | **`888,70 Mo/s`** |
-| microSD card | **`87,51 Mo/s`** |
+| **Lexar NM610 PRO SSD (NVMe, PCIe Gen 3)** | **`888.70 MB/s`** |
+| microSD card | **`87.51 MB/s`** |
 
 Roughly **10.1× faster** than the microSD card.
 
