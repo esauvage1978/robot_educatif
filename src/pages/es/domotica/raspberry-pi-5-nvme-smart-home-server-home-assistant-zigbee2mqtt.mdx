@@ -57,8 +57,8 @@ Un servidor de casa inteligente funciona 24/7 y escribe constantemente: Home Ass
 
 Pasar a un **SSD NVMe** en el puerto **PCIe** del Raspberry Pi 5 cambia el panorama:
 
-- **Reliability**: un controlador SSD NVMe tolera mucho más escritos que microSD, con nivelación de desgaste y, en algunos modelos, protección de pérdida de energía.
-- **Responsiveness**: bota más rápida, snappier Home Assistant UI, consultas de historia más rápidas. Pi 5 **PCIe Gen 3** ofrece un rendimiento mucho mayor que el autobús SD.
+- **Fiabilidad**: un controlador NVMe tolera muchas más escrituras que una microSD, con nivelación de desgaste y, en algunos modelos, protección ante cortes de corriente.
+- **Reactividad**: arranque más rápido, interfaz de Home Assistant más fluida y consultas al historial más ágiles. El **PCIe Gen 3** del Pi 5 ofrece mucho más rendimiento que el bus SD.
 - **Capacidad**: **500 GB** deja espacio para larga historia, respaldos locales y servicios adicionales (Frigate, Grafana, InfluxDB...) en artículos posteriores.
 - **Simplicidad**: el sistema arranca directamente desde SSD, sin tarjeta SD.
 
@@ -86,7 +86,7 @@ En este artículo montamos el hardware, fijamos la bota NVMe y PCIe Gen 3, luego
 | Red | Cable Ethernet | Preferir Ethernet cableado para un servidor |
 | Facultativo | Enclosure USB NVMe, tarjeta microSD | Flash el SSD de un PC, o instalar a través de la tarjeta SD |
 
-**Zigbee dongle note**: the source pack defaults to a **Silicon Labs** adapter (`adapter: ember`, ZBDongle-E). Para **ZBDongle-P** (Texas Instruments CC2652), se establece `ZIGBEE_ADAPTER=zstack` en las `.env`.
+> **Nota sobre el dongle Zigbee**: el paquete de fuentes viene por defecto para un adaptador **Silicon Labs** (`adapter: ember`, caso ZBDongle-E). Con **ZBDongle-P** (Texas Instruments CC2652), establezca `ZIGBEE_ADAPTER=zstack` en el archivo `.env`.
 
 ## 3. El montaje físico paso paso
 
@@ -155,7 +155,7 @@ Enchufe el dongle Zigbee en un puerto **USB 2.0** (negro), idealmente en un cabl
 
 *Primera bota de Raspberry Pi 5 con NVMe HAT y Lexar NM610 PRO SSD: verde Pi LED en, azul HAT `ACT` LED en, Ethernet conectado.*
 
-**Field note on power**: on our first try the Pi 5 was fed from a **PC USB port**. El LED verde se mantuvo sólido pero la bota nunca terminó: RJ45 LEDs se quedó fuera y el Pi nunca apareció en la red. Un puerto de PC o cargador de teléfono no proporciona suficiente corriente para un Pi 5 con SSD NVMe.
+**Nota de campo sobre la alimentación**: en el primer intento alimentamos el Pi 5 desde un **puerto USB del PC**. El LED verde permaneció encendido pero el arranque no terminó: los LED del RJ45 no se encendieron y el Pi no apareció en la red. Un puerto de PC o un cargador de móvil no aporta suficiente corriente para un Pi 5 con SSD NVMe.
 
 En un adaptador **real 5 V / 3 Un adaptador de red**, arranque completado y Ethernet encendido. Presupuesto **5 V / 3 Un mínimo**; el PSU oficial 27 W (5 V / 5 A) es más seguro con el equipo USB extra. Después de la bota, `vcgencmd get_throttled` regresa **TT1**: no hay subtensión.
 
