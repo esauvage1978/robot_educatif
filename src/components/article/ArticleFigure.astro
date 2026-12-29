@@ -33,18 +33,16 @@ const { src, alt, width, height, caption, maxWidth = width } = Astro.props;
 		max-width: min(760px, var(--article-figure-max)) !important;
 	}
 	.article-figure img,
-	.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rx-prose .article-figure img,
-	.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rx-prose img[src*="/tutoriels-mblock/"] {
+	.catalog-pilot .guide-tpl .gt-body__main .gt-prose.rx-prose .article-figure img {
 		display: block;
 		width: auto;
-		max-width: min(100%, var(--article-figure-max, 760px));
+		max-width: min(100%, var(--article-figure-max));
 		box-sizing: border-box;
 		height: auto;
 		max-height: none;
 		border: 1px solid #e2e8f0;
 		border-radius: 12px;
 		background: #fff;
-		margin-inline: auto;
 	}
 	.article-figure figcaption {
 		margin-top: 0.45rem;

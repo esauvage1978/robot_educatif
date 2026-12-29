@@ -30,7 +30,6 @@ import EditorialProductRail from '../components/EditorialProductRail.astro';
 import { editorialMonetizationProductIds } from '../lib/editorialMonetization.mjs';
 import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
 import { isArticleRefonte } from '../lib/articleRefonte.mjs';
-import { mbot2SeriesReadingMinutes } from '../lib/mbot2SeriesExtras.mjs';
 const fm = Astro.props.frontmatter ?? Astro.props;
 const { title, description, updated, shareTitle, shareDescription, lang: htmlLang = 'en' } = fm;
 const pageLang =
@@ -38,10 +37,8 @@ const pageLang =
 const isNlPage = pageLang === 'nl';
 const hideHeroMedia = Boolean(fm.hideHeroMedia);
 const minutesRead = Number(fm.minutesRead);
+const readingMinutes = Number.isFinite(minutesRead) && minutesRead > 0 ? minutesRead : undefined;
 const _p = Astro.url.pathname.replace(/^\/site_vitrine\/robot_educatif/, '');
-const mbot2Minutes = mbot2SeriesReadingMinutes(_p);
-const readingMinutes =
-	Number.isFinite(minutesRead) && minutesRead > 0 ? minutesRead : mbot2Minutes;
 const { pubDate, updatedDate } = guideArticleDates(fm);
 const articleSlug = _p.replace(/^\/(en|uk|ca|us)\//, '').replace(/\/$/, '') || 'page';
 const pair = findPair(_p);

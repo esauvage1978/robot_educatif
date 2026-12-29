@@ -1,7 +1,6 @@
 ---
 import '../styles/global.css';
 import '../styles/dark-mobile-surfaces-fix.css';
-import '../styles/article-refonte.css';
 import ArticleQuestionForm from '../components/ArticleQuestionForm.astro';
 import { Image } from 'astro:assets';
 import { getCollection, type CollectionEntry } from 'astro:content';
@@ -37,8 +36,6 @@ import { NOEL_PATHS } from '../data/noelGuideI18n.mjs';
 import { isFrCulturaBannerSlug } from '../lib/culturaBannerPaths.mjs';
 import EditorialProductRail from '../components/EditorialProductRail.astro';
 import { findMbot2SeriesPage } from '../data/mbot2Series.mjs';
-import { isArticleRefonte } from '../lib/articleRefonte.mjs';
-import { mbot2SeriesReadingMinutes } from '../lib/mbot2SeriesExtras.mjs';
 import { editorialMonetizationProductIds } from '../lib/editorialMonetization.mjs';
 
 type Props = CollectionEntry<'blog'>['data'] & {
@@ -49,7 +46,6 @@ type Props = CollectionEntry<'blog'>['data'] & {
 	minutes?: number;
 	/** Pas de bannière héros quand l’article a déjà un bloc #cat-answer (alignement guide 5 ans). */
 	hideHeroMedia?: boolean;
-	articleTheme?: string;
 };
 
 const {
@@ -67,16 +63,7 @@ const {
 	faqSchema = [],
 	minutes,
 	hideHeroMedia = false,
-	articleTheme,
 } = Astro.props;
-
-const articleRefonte = isArticleRefonte({
-	slug: articleSlug,
-	pathname: Astro.url.pathname,
-	frontmatter: { articleTheme },
-});
-const mbot2Minutes = mbot2SeriesReadingMinutes(Astro.url.pathname);
-const displayMinutes = minutes ?? mbot2Minutes;
 
 // Résoudre l'image pour la bannière et og:image selon les mêmes priorités
 // 1. heroImage si spécifique (pas générique)
@@ -243,7 +230,7 @@ if (findMbot2SeriesPage(Astro.url.pathname)) tutorialProducts = null;
 		)}
 	</head>
 
-	<body class:list={['rxm', 'catalog-pilot', 'rxm-gt', 'guide-tpl-body', articleRefonte && 'article-refonte--on']}>
+	<body class="rxm catalog-pilot rxm-gt guide-tpl-body">
 		<Header />
 		<ArticleTemplateShell
 			lang="fr"
@@ -258,7 +245,7 @@ if (findMbot2SeriesPage(Astro.url.pathname)) tutorialProducts = null;
 					lang="fr"
 					date={updatedDate ?? pubDate}
 					updated={Boolean(updatedDate)}
-					minutes={displayMinutes}
+					minutes={minutes}
 				/>
 			</Fragment>
 			{(categories.length > 0 || showArticleEngagement || articleSlug) && (
